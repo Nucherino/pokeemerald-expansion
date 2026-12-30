@@ -1,0 +1,43 @@
+---
+id: TLS-137
+team: tools
+owner_team: engineering
+title: A job for players or the simulator names a commit that dev holds
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
+evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 7 (confirmed)
+depends_on: TLS-121
+paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests
+tokens: 0
+---
+
+## What
+A pool machine takes the queue from `dev` as GitHub has it at that moment and runs the code of the commit a job
+names, wherever that commit is. For a check of a commit that is on its way to `dev` this is meant. For a job
+that plays or simulates it means results of a commit that was never reviewed.
+
+## Expected outcome
+A job of a kind that makes results for a round runs only on a commit that `dev` holds; a check job may name any
+commit.
+
+## Proposed change
+A setting for each kind in `agents/config/resources.yaml` (`commit: on dev` or `any`); `run_job.py --slot`
+refuses a job whose commit is not in `dev`'s history when its kind says `on dev`.
+
+## Accepted when
+- A test for each kind of setting, with a made-up repository.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.

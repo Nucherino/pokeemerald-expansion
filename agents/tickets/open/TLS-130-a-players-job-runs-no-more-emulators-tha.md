@@ -1,0 +1,45 @@
+---
+id: TLS-130
+team: tools
+owner_team: engineering
+title: A players job runs no more emulators than its kind counts, and starts only itself
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
+evidence: agents/results/audit-dec30/audit/engineering.json, findings appr-1 (partly) and queue-6 (confirmed) and the verifier's "missed" 2 of locks and queue
+depends_on: -
+paths: agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py; python3 -m unittest discover -s agents/orchestrator/tests
+tokens: 0
+---
+
+## What
+An authorized play job may ask for four games at once (`J=4`), but the queue's two kinds for players count three
+emulators: beside it the queue may start a job with one more, five on a machine of four. And a queued players
+job's command may name any authorized job (`JOB=other`), not only itself.
+
+## Expected outcome
+The number of games a job asks for and the emulators its kind counts are one number, and a queue entry starts
+the job of its own name.
+
+## Proposed change
+`J` is held to the kind's emulators (or the two kinds count four: the owner chooses), and the queue's pattern
+for a players job asks for `JOB=` and the entry's own id. This changes a rule of what a play job may ask for, so
+it waits for the owner's yes.
+
+## Accepted when
+- A test for each: a job with `J` above its kind's count is refused; a queue entry that names another job is
+  refused.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.

@@ -214,7 +214,7 @@ priority: high
 size: hard
 seen: 1
 needs_owner: yes
-evidence: agents/results/audit-dec30/ledger.md, section 4, O2; agents/results/checks/6eb092b031c1e7b8a6e9c1bb6f5d5d0f0e2a5c6e/ (18 checks in about 27 minutes, the story check about 100 more)
+evidence: agents/results/audit-dec30/ledger.md, section 4, O2; agents/results/checks/6eb092b0315dae1be9f48e2ed2bbeff0f248638b/ (18 checks in about 27 minutes, the story check about 100 more)
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml, agents/config/resources.yaml
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list; python3 agents/orchestrator/check_config.py
 

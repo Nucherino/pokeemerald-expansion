@@ -1,0 +1,42 @@
+---
+id: TLS-136
+team: tools
+owner_team: engineering
+title: The simulator's worker gives up after failures in a row
+status: proposed
+resume: -
+priority: low
+needs_owner: yes
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
+evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 13 (confirmed); agents/sim/sim.py lines 244-248 and 745
+depends_on: -
+paths: agents/sim/sim.py
+assignee: -
+reviewer: -
+tests: uv run tests/play/check_sim.py
+tokens: 0
+---
+
+## What
+When an emulator cannot be started for a reason that does not pass (a full disk, a missing program), the
+simulator's worker asks again every five seconds with no count. What ends it is outside it: the queue's limit of
+120 minutes. `agents/sim/sim.py` is one of the files whose hash names a set of results, so it is frozen.
+
+## Expected outcome
+The worker ends after a number of failures in a row and says why.
+
+## Proposed change
+Count failures in a row in `worker()`. The file's hash changes with it, so this waits for the owner and for the
+next change that moves the hash anyway.
+
+## Accepted when
+- A test with a stand-in emulator that never starts: the worker ends within the count.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.

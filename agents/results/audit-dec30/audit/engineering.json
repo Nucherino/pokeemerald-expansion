@@ -1,0 +1,1308 @@
+{
+ "audits": {
+  "evidence": {
+   "subsystem": "evidence",
+   "responsibility": "Shows that stored evidence has not changed, collects a round's games, jobs and interview answers into files, and draws a balanced fleet.",
+   "depends_on": [
+    "git history holding the audit's commit 68370714",
+    "agents/saved_runs/",
+    "agents/results/playthrough_runs.csv",
+    "agents/results/rounds/ROUND/round.json",
+    "job records written by run_job.py",
+    "agents/config/test-routing.yaml (evidence check)"
+   ],
+   "entry_points": [
+    "python3 tests/evidence_check.py",
+    "python3 agents/orchestrator/aggregate.py ROUND [--check] [--from-branch REF]",
+    "python3 agents/orchestrator/digest.py ROUND [--check]",
+    "python3 agents/orchestrator/draw.py ROUND [--seed] [--out] | --check FILE"
+   ],
+   "tests": "agents/orchestrator/tests has test_aggregate.py (14 tests), test_digest.py (5) and test_draw.py (8); the stored record of the whole folder took 58.7 s and the evidence check 3.1 s. I ran none of these test files. tools_check.py and test_scheduler.py mention evidence_check, and I did not read what they cover. The r4 manifest and interviews file are compared with a fresh collection by tests, but no test does that for later rounds.",
+   "baseline": "At d5928b57 the evidence check passes (4135 stored files, 251 closed tickets, 1 pinned record, 0 changed). The r4 round is complete but comparability is unknown, the stored manifest equals a fresh collection, and digest --check reads 959 answers. Draws for 20 seeds all passed --check with 0 faults. No later round has been collected. Of the fifteen unsafe paths none belongs to this part. Items 3, 4 and 5 touch stored evidence (hand-written check records, changes to the check's own allow list), and item 11 touches tickets.",
+   "unsafe_items": [],
+   "findings": [
+    {
+     "key": "ev-1",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "tests/evidence_check.py:143",
+     "what": "Only files present at the audit's commit, plus one pinned record, are watched. Records added since (check records, rounds/r4, any new saved game) and tickets closed since can change or vanish unnoticed.",
+     "evidence": "files and tickets come from at(BASE, ...). A lookup showed rounds/r4/round.json, manifest.json, a story.json check record and audit-delta.md as NOT watched. The archive held 251 tickets at BASE and holds 274 now. The script's first lines say new files are not watched.",
+     "smallest_fix": "Also fail on a deleted or altered file that origin/dev or the merge base already held under these folders and the archive, subject to ALLOWED.",
+     "owner_gated": false,
+     "covered_by": "none (TLS-107 covers changes to the script, not this)"
+    },
+    {
+     "key": "ev-2",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/orchestrator/aggregate.py:82,185-192",
+     "what": "Any non-empty string or integer is accepted as a commit or ROM hash, so junk that agrees across games reads as comparable.",
+     "evidence": "A temporary game with 'x' in each needed file and status {state: done, commit: x, rom_sha1: x} gave missing=[], state done, commit x, rom x.",
+     "smallest_fix": "Accept only 40 hex digits for commit and rom_sha1, and treat anything else as unknown.",
+     "owner_gated": false,
+     "covered_by": "none (TLS-110 writes these facts; it does not validate them on reading)"
+    },
+    {
+     "key": "ev-3",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/orchestrator/aggregate.py:185-192",
+     "what": "A manifest can say comparable: yes while planned games or jobs are missing, because only those found are compared. --check still fails, but the stored manifest reads as comparable.",
+     "evidence": "The commits and ROMs sets are built from found games and from each job's last try. A missing job has tries [] and a missing game has no entry, and comparable never looks at the missing lists.",
+     "smallest_fix": "Make comparable unknown whenever a planned game or job is missing.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "ev-4",
+     "category": "reliability",
+     "severity": "low",
+     "where": "agents/orchestrator/aggregate.py:117; tests/evidence_check.py:45",
+     "what": "A second row with the same run name in playthrough_runs.csv silently replaces the first in the manifest, and the evidence check allows appended rows.",
+     "evidence": "report = {row['run']: row for row in csv.DictReader(rows)} keeps the last row, and the CSV is marked 'grows'. There are no duplicate names today.",
+     "smallest_fix": "Report a duplicate run name as a fault.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "ev-5",
+     "category": "documents",
+     "severity": "low",
+     "where": "docs/WORKFLOWS.md:87; tests/README.md:8",
+     "what": "Both say stored games, results and closed tickets are checked as unchanged, but this holds only for those that existed at the audit's commit.",
+     "evidence": "The row in WORKFLOWS says they 'are as at the audit's commit' and tests/README says 'the stored games and results ... are unchanged'. See ev-1 for the unwatched files.",
+     "smallest_fix": "Say 'those stored at the audit's commit; later ones are not watched', or close ev-1.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "ev-6",
+     "category": "workflow",
+     "severity": "low",
+     "where": "agents/orchestrator/digest.py:66,116-120",
+     "what": "digest --check passes even when the answer count differs from the manifest's, and it takes the game list from the stored manifest without checking that the manifest is current.",
+     "evidence": "--check compares only the text of interviews.json with a regeneration and returns 0. The mismatch appears only as a printed 'THE MANIFEST SAYS' note.",
+     "smallest_fix": "Return 1 from --check when answers differ from answers_in_manifest.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "I ran no test file, --from-branch, or any emulator or simulator. I did not try damaged CSV or round.json bytes, or read the job records run_job.py writes (no round has any). The draw was tried with 20 seeds only."
+  },
+  "launchers": {
+   "subsystem": "launchers",
+   "responsibility": "Start, resume, watch and back up paid player and interviewer sessions, and give each game its emulator.",
+   "depends_on": [
+    "agents/mcp (MCP server, emulator, harness.lua)",
+    "the claude CLI, uv, git, pgrep, the built ROM",
+    "agents/orchestrator/job_auth.py, authorized_jobs.json and resources.yaml (fleet.sh play only)",
+    "agents/config/models.yaml"
+   ],
+   "entry_points": [
+    "agents/players/fleet.sh play JOB=ID | check",
+    "sh agents/players/batch.sh",
+    "uv run agents/players/playthrough.py TYPE [--report]",
+    "uv run agents/players/interview.py [--once]",
+    "keep.sh, backup.py save|restore|prune, move_run.sh NAME, watch_usage.sh"
+   ],
+   "tests": "tests/tools_check.py covers the fleet.sh and batch.sh lines (74 tests, 23.8 s in the stored record at d8f436bd). check_play.py covers which fights the interviewer is told of, and check_server.py the client settings. I found no test of playthrough.py's play, session or hold, of backup.py, keep.sh's commit or move_run.sh. I ran no test.",
+   "baseline": "Model sessions: playthrough.py runs `claude -p` with only the gba tools (`--tools \"\"`). Through batch.sh it is Haiku, high effort; by hand it is Sonnet, low. Limits are 40 turns a session, 400 sessions a game, a 20-minute stall stop, and six sessions without progress; there is no dollar, token or time cap. interview.py runs Sonnet, low, with no tools and a 600 s timeout, about every 20 minutes while a launcher lives. The other scripts start none.\nReplaced machine: games restart from scratch unless restored by hand. Ended shell: setsid games run on. Started twice: batch.sh refuses only the same tag.\nCost defaults: hand runs (Sonnet, 9 games) and an absent STOP_AT (no end).\nEnvironment trusted: PATH, the whole environment passed to `claude` (API key, base URL, model aliases), MGBA_QT, STOP_AT, HOLD_*, TRAVEL, EVERY, ROUNDS.\nUnproven: resume on a new machine, and a players job through the queue.",
+   "unsafe_items": [
+    {
+     "item": 2,
+     "status": "open",
+     "verified_how": "A grep for job_auth and authoriz in players/*.py, batch.sh and keep.sh printed nothing. batch.sh runs playthrough.py directly, and interview.py calls claude directly. settings.json allows only fleet.sh play.",
+     "threat": "A session or person starts paid players, or a keeper that commits and pushes, without the owner's yes.",
+     "likelihood": "medium",
+     "blast_radius": "By hand, `playthrough.py ALL` is 153 Sonnet games of up to 400 sessions each.",
+     "mitigation_today": "Sessions ask before running these commands, and the documents forbid it. A person at a terminal is not asked.",
+     "gap": "No authorization check in batch.sh, playthrough.py, interview.py or keep.sh.",
+     "remediation": "playthrough.py and interview.py refuse to start a model unless an authorized job, or an explicit owner flag, is given.",
+     "owner_gated": false,
+     "ticket": "TLS-108 in part, if its holding scripts include these"
+    }
+   ],
+   "findings": [
+    {
+     "key": "L-1",
+     "category": "cost",
+     "severity": "high",
+     "where": "agents/players/playthrough.py:224-239; batch.sh:11-12",
+     "what": "A second launcher on the same games keeps paying. Its sessions are refused the run folder, but the first game's play time advances, so they never count as fruitless. Session logs also share numbers and overwrite each other.",
+     "evidence": "There is no launcher lock. batch.sh refuses only the same TAG, and a hand run is not checked. `fruitless` compares status.json playtime, which the other game writes. This was read, not run.",
+     "smallest_fix": "play() takes a flock on a per-run launcher file and skips the run if it is held.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "L-2",
+     "category": "reliability",
+     "severity": "high",
+     "where": "agents/players/fleet_machine.md, step 3",
+     "what": "The caretaker's wait loop matches its own shell, so it does not end when the games do.",
+     "evidence": "`bash -c 'pgrep -f \"zzqaudit.py .*--tag\" ...; :'` printed matched-itself; with `[-]-tag` it printed no-match. The brief has `.*--tag`.",
+     "smallest_fix": "Write `[-]-tag` in the brief, as the scripts do.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "L-3",
+     "category": "reliability",
+     "severity": "high",
+     "where": "playthrough.py:173,230; backup.py:75-92; fleet_machine.md",
+     "what": "On a replaced machine the start line begins new games, and backup.save then overwrites the saved game and session logs of the same names.",
+     "evidence": "Only `game.gba` in runs/ decides `fresh`, and save() copies over saved_runs. The brief says the line 'resumes the games' and never mentions restore; only WORKFLOWS.md warns.",
+     "smallest_fix": "play() refuses a run that has saved_runs/NAME/game.sav but no runs/NAME, and says to restore.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "L-4",
+     "category": "cost",
+     "severity": "high",
+     "where": "playthrough.py:437-439; batch.sh:13-14; job_auth.py:75; fleet.sh:48",
+     "what": "Nothing bounds one game's cost except 400 sessions of 40 turns, and an authorized job need not name an end.",
+     "evidence": "--budget defaults to 0 and batch.sh passes no budget, turns or sessions. STOP_AT is not in REQUIRED, and fleet.sh exports 0.",
+     "smallest_fix": "Require STOP_AT and a per-game session or token cap in a job.",
+     "owner_gated": true,
+     "covered_by": "TLS-108 (the end only)"
+    },
+    {
+     "key": "L-5",
+     "category": "cost",
+     "severity": "medium",
+     "where": "playthrough.py:433-435; docs/WORKFLOWS.md:234",
+     "what": "The documented bare command starts nine Sonnet games to the Hall of Fame, while rounds use one Haiku game a type.",
+     "evidence": "The defaults are model sonnet, all three levels, starters 0 1 2. WORKFLOWS says only that it 'starts the type's games'.",
+     "smallest_fix": "Require --model and --starters unless --report.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "L-6",
+     "category": "workflow",
+     "severity": "medium",
+     "where": "agents/players/keep.sh:9-15",
+     "what": "The keeper commits the whole index, not only the backup, and pushes whatever branch is checked out, under a fixed old model and session trailer.",
+     "evidence": "`git diff --cached --quiet || git commit` has no paths, followed by `git push -q origin HEAD`.",
+     "smallest_fix": "Commit with an explicit path list, refuse dev and master, and drop the fixed trailer.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "L-7",
+     "category": "documents",
+     "severity": "low",
+     "where": "agents/players/batch.sh:4,15",
+     "what": "The stop instruction does not stop every line: each tag overwrites batch.pid.",
+     "evidence": "`echo $! > agents/results/batch.pid`, while fleet_machine.md runs several tags on one machine.",
+     "smallest_fix": "Write batch-TAG.pid and name it in the comment.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "I ran no launcher, emulator or test, so L-1 and L-3 come from reading. I did not check harness.lua's quit on a lost connection, what the claude CLI does with these flags, or talk, lab, try_play, album, grind, bosses and moves. The ticket files for TLS-108 and TLS-110 are not in this commit."
+  },
+  "cost": {
+   "subsystem": "cost",
+   "responsibility": "It keeps each seat's model, effort and limits as the settings say, and counts what the session's agents cost.",
+   "depends_on": [
+    "agents/config/models.yaml",
+    ".claude/agents/*.md",
+    "agents/teams/README.md",
+    "agents/players launchers",
+    "the runtime's transcripts",
+    "ticket file names"
+   ],
+   "entry_points": [
+    "python3 agents/orchestrator/check_config.py [ROOT] [--only RULE]",
+    "python3 agents/orchestrator/agent_cost.py FOLDER [--by-ticket] [--json]",
+    "python3 agents/orchestrator/conf.py FILE"
+   ],
+   "tests": "agents/orchestrator/tests has 31 agent_cost, 16 check_config and 7 conf test methods. The whole folder took about 60 s in stored records; I ran no test file. Not covered: the .claude settings files, unlisted launchers, weights per model, and runtime enforcement of role files.",
+   "baseline": "agent_cost: it counts cache tokens and, per the code, any agent-*.jsonl under the folder, including workflow agents; a run on this session's records counted 13. It misses the session's own turns (TLS-117) and players and other headless sessions. It dedupes by path, so a copied transcript would count twice; none of the 13 shared a message id. One-hour cache writes are noted but not added to the sum. conf.py: my probes of odd lines were refused loudly or read as YAML would; no fault found. Only words until a seat is started: maxTurns in all seven role files, disallowedTools on the real project, and every limit that exists only in a brief.",
+   "unsafe_items": [
+    {
+     "item": 10,
+     "status": "open",
+     "verified_how": "Probes on a scratch copy gave 0 faults for a .claude/settings.json env with ANTHROPIC_MODEL and an effort, a model in settings.local.json, and new .py or .sh launchers passing --model opus. 'export MODEL=opus' in fleet.sh was caught. job_auth.py:64 accepts any model name from a job.",
+     "threat": "A seat or player runs a dearer model or another effort than the settings say.",
+     "likelihood": "low",
+     "blast_radius": "Allowance spent by every agent or game started that way.",
+     "mitigation_today": "Three launchers, role files and the guide table are compared; a players job needs the owner's yes; the guide admits command lines and jobs are unseen.",
+     "gap": "Wider than listed: not only names built at run time, but also project settings env and unlisted launchers.",
+     "remediation": "Fail on model or effort keys in .claude/settings*.json (including env) and on any unlisted script that passes --model to claude.",
+     "owner_gated": false,
+     "ticket": "none"
+    },
+    {
+     "item": 12,
+     "status": "open",
+     "verified_how": "docs/HANDOFF.md:122-126 still asks for the inspector probe, and implementation-status.md:42-43 puts it in phase 7. This agent, briefed with the code-reviewer text, is offered none of the six withheld tools, but I cannot tell whether it was started from the role file or what its parent had.",
+     "threat": "An agent starts cloud sessions or scheduled tasks.",
+     "likelihood": "low",
+     "blast_radius": "Unbounded paid sessions.",
+     "mitigation_today": "Header line checked by check_config, a sentence in each brief, and a measurement on a scratch project (agents/teams/README.md).",
+     "gap": "No recorded probe of any seat on this project.",
+     "remediation": "Start one seat, record the tools it is offered, and update the guide.",
+     "owner_gated": true,
+     "ticket": "none"
+    }
+   ],
+   "findings": [
+    {
+     "key": "cost-1",
+     "category": "cost",
+     "severity": "medium",
+     "where": "agents/orchestrator/agent_cost.py:27,95,174",
+     "what": "The weighted sum has no factor for the model, so Opus, Sonnet and Haiku tokens add up as equal, also within one ticket's row. The guide says Opus costs twice as much and that the coder rule changes on these numbers.",
+     "evidence": "Two made-up transcripts with equal tokens, one Opus and one Sonnet, both gave weighted 1500 with no note. WEIGHTS holds token kinds only.",
+     "smallest_fix": "Show sums per model, or add a price-weighted column, and say in the guide which one decides.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "cost-2",
+     "category": "security",
+     "severity": "medium",
+     "where": ".claude/agents/*.md headers; agents/orchestrator/check_config.py:61-71",
+     "what": "No role file has a tools allowlist; only six session tools are withheld. Limits such as 'change nothing' or 'do not open anything you were not given' are words, and every seat may get publishing, messaging and emulator tools.",
+     "evidence": "All seven headers have only disallowedTools with the same six entries. This reviewer agent is offered Edit, Write, artifact publish and delete, SendMessage and the gba emulator tools.",
+     "smallest_fix": "Give the inspector and the other narrow seats a tools line, then confirm it with the item 12 probe.",
+     "owner_gated": false,
+     "covered_by": "none (unsafe item 12 covers only whether withholding works)"
+    },
+    {
+     "key": "cost-3",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/orchestrator/check_config.py:122-171",
+     "what": "The seats rule compares only three named launchers and never reads model or effort from .claude/settings*.json, so a seat can run otherwise with 0 faults.",
+     "evidence": "The scratch-copy probes under item 10 printed [] for four such changes.",
+     "smallest_fix": "As in item 10.",
+     "owner_gated": false,
+     "covered_by": "unsafe item 10, only in part"
+    },
+    {
+     "key": "cost-4",
+     "category": "reliability",
+     "severity": "low",
+     "where": "agents/orchestrator/agent_cost.py:32,118,144-147",
+     "what": "A running agent is noticed only if its transcript changed in the last 120 s. An agent waiting longer on a command, such as a build or check, is counted as final with exit 0.",
+     "evidence": "A transcript 600 s old whose last message is a tool call gave rows and an empty notes list.",
+     "smallest_fix": "Also note a transcript whose last message ends in a tool call with no result.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "I ran no test file, make or emulator, and started no agent. Whether the runtime enforces maxTurns, effort or disallowedTools, and whether settings env overrides a role file, is not shown here. TLS-109 and TLS-117 are not in this worktree, so I relied on the brief's one-line descriptions."
+  },
+  "approval": {
+   "subsystem": "approval",
+   "responsibility": "It decides whether the one unasked command, `fleet.sh play JOB=ID`, may start paid players. It does this through job_auth.py, the job list on `dev` and the allow rule.",
+   "depends_on": [
+    "origin's dev branch: authorized_jobs.json and resources.yaml",
+    "agents/orchestrator/conf.py",
+    "batch.sh, playthrough.py, interview.py, keep.sh",
+    "the built ROM and the job's commit",
+    "GitHub branch rules (not set)"
+   ],
+   "entry_points": [
+    "agents/players/fleet.sh play JOB=ID",
+    "agents/players/fleet.sh check NAME=value",
+    "python3 agents/orchestrator/job_auth.py play|list",
+    "python3 agents/orchestrator/scheduler.py authorize"
+   ],
+   "tests": "The Fleet class in tests/tools_check.py has 9 tests; I read them and did not run them. The whole file passed in 23.8 s (stored record). They do not cover a failing batch.sh, J against the job kind's emulator count, or the allow rule itself.",
+   "baseline": "Today the approved line starts nothing: the job list is empty, and spending_fault on resources.yaml returned \"spending.approved is not true\".\n\nWays a player session could start without the owner's dated yes:\n(a) batch.sh, playthrough.py, interview.py or `claude -p` by hand: only a permission prompt and a written rule hold this, and nothing holds a person at a terminal.\n(b) A changed fleet.sh or job_auth.py run by the approved line: nothing holds it beyond the permission to edit files. The Fleet test marked ITS OWN expects players to start.\n(c) A job and approval pushed to `dev`: only a rule.\n(d) `origin` or global git config repointed: job_auth.py fetches from there, and only a permission prompt holds it.\n\nValues: every play-job setting is matched with fullmatch before export, and the job id is quoted and then checked; a trailing newline and `$(x)` were refused. `check` values are not validated, but that mode is not pre-approved and starts no players.\n\nAllow rule: two forms of one prefix, `agents/players/fleet.sh play` followed by anything. It matches the command's text, relative to whatever folder or checkout the session is in, not a particular file. The matching semantics are the harness's and were not tested.\n\nTLS-115: the unasked file becomes run_job.py, which reads the queue from `dev`, and players still pass job_auth.py. It is still the checkout's own script, so item 1 stays. The unasked line would then cover every queued job kind, and a queue yes has no end date (item 8).\n\nUnproven: a real play job.",
+   "unsafe_items": [
+    {
+     "item": 1,
+     "status": "partly-mitigated",
+     "verified_how": "Read .claude/settings.json (both rule forms), fleet.sh lines 18-27 and job_auth.py lines 30-35.",
+     "threat": "A checkout with a changed fleet.sh or job_auth.py starts paid players unasked.",
+     "likelihood": "low",
+     "blast_radius": "Unbounded token spend in any session of the project.",
+     "mitigation_today": "The unchanged script starts only an authorized job of this commit and ROM.",
+     "gap": "The rule names a path, not reviewed content. STOP_AT is optional and `expires` limits only the start (TLS-108).",
+     "remediation": "The owner removes the rule, or points it at a checker installed outside the checkout. TLS-115 alone does not close this.",
+     "owner_gated": true,
+     "ticket": "TLS-115 (replaces the command, does not close the gap)"
+    },
+    {
+     "item": 3,
+     "status": "open",
+     "verified_how": "Read job_auth.py jobs_on_dev and spending_on_dev, and run_job.py main. GitHub's settings were not queried.",
+     "threat": "Anyone who can push `dev` writes both the job and the spending approval.",
+     "likelihood": "low",
+     "blast_radius": "Players on any machine that matches the job's branch, commit and ROM.",
+     "mitigation_today": "Only a rule. A play job always reads `dev` from origin, even through run_job.py --here, so a local queue yes alone starts no players.",
+     "gap": "No branch rules and no way to tell who wrote a yes. The register's 'nothing needs pushing' does not hold for play jobs unless origin is repointed.",
+     "remediation": "The owner protects `dev`, or requires a second party's review for the two approval files.",
+     "owner_gated": true,
+     "ticket": "TLS-118 (force-push and deletion only; it does not stop an ordinary push)"
+    }
+   ],
+   "findings": [
+    {
+     "key": "appr-1",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/orchestrator/job_auth.py:68; agents/config/resources.yaml, kinds targeted-play and fleet-share",
+     "what": "A play job may set J=4, but its queue kind locks only 3 emulators. The queue can then run another emulator job beside it, five on a four-emulator machine.",
+     "evidence": "RULES has `\"J\": r\"[1-4]\"`; both players kinds have `emulators: 3`. J sits in authorized_jobs.json, so the command patterns that hold other tools' -j cannot see it.",
+     "smallest_fix": "Limit J to [1-3] in job_auth.RULES, or count 4 for both kinds, and add one test.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "appr-2",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/players/fleet.sh:50-56",
+     "what": "`fleet.sh play` ends with exit code 0 even when batch.sh starts nothing. run_job can then record the job as done.",
+     "evidence": "`sh agents/players/batch.sh` has no `|| exit`, and the last command is `sleep 60; tail -n 8 agents/results/batch.log`. batch.sh line 13 exits 1 when the tag already runs, and a launcher that dies at once is not checked either. The test's batch.sh stand-in always succeeds.",
+     "smallest_fix": "Exit when batch.sh fails, check that batch.pid is alive after the wait, and test a failing stand-in.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "appr-3",
+     "category": "documents",
+     "severity": "low",
+     "where": "docs/HANDOFF.md:113-114",
+     "what": "The open decision D6 tells the owner that the unasked command passes values on unchecked, which is no longer true.",
+     "evidence": "It reads \"`fleet.sh play`, is allowed in every session of the project and passes values on unchecked\". job_auth.settings_of checks every value, and agents/teams/README.md says the line starts only authorized jobs since TLS-099.",
+     "smallest_fix": "Replace the clause with what still holds: the rule runs whatever fleet.sh the checkout has.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "appr-4",
+     "category": "workflow",
+     "severity": "low",
+     "where": "agents/players/keep.sh:11-14",
+     "what": "The keeper writes one fixed session link and model name into every backup commit of every machine. Backups are therefore attributed to a session that did not make them, and the public history gains that id each time.",
+     "evidence": "The commit message in keep.sh hard-codes `Co-Authored-By: Claude Fable 5.2` and a literal `Claude-Session:` URL.",
+     "smallest_fix": "Drop both trailers, or take them from the environment.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "I ran no tests, no fleet.sh and no `job_auth.py list` (it fetches and writes a ref). I did not query GitHub's branch rules or test the harness's permission matching. interview.py and playthrough.py were read only in part."
+  },
+  "tickets": {
+   "subsystem": "tickets",
+   "responsibility": "Numbers the tickets, holds their fields and states, allows only legal moves, writes BOARD.md and, with `check`, reports tickets that break a rule.",
+   "depends_on": [
+    "git (to detect a linked worktree)",
+    "agents/tickets/migration.tsv",
+    "agents/config/test-routing.yaml (runs check on ticket changes)",
+    "tests/evidence_check.py (closed tickets only gain lines)",
+    "fcntl lock on the tickets folder"
+   ],
+   "entry_points": [
+    "python3 agents/tickets/ticket.py new|propose|set|yes|move|log|check|board",
+    "python3 agents/tickets/migrate.py [--write]"
+   ],
+   "tests": "agents/orchestrator/tests/test_tickets.py has 29 tests; my one run passed in 3.8 s. They do not cover two clones, a hand-edited earlier builder or dependency, a --by containing a newline, or behaviour with many tickets or faults.",
+   "baseline": "Works: `check` prints \"274 tickets, 0 faults\" in 0.14 s, and the 29 tests pass. This commit holds 274 closed tickets, all migrated, and none open, so the new-form rules have not been exercised on real data here (the brief's 289 are not in it).\n\nSelf-review: no spelling gets through. Case, marks and a leading \"the\" collapse to one name; `coder-01` and \"coder-1 agent\" count as different, which is by design. Only names from \"assignee set to\" lines are remembered.\n\nTime: `faults()` takes about 39 ms and one full read about 10 ms. Reading grows linearly, `ids.count` (line 238) quadratically but negligibly, and BOARD.md linearly.\n\nIllegal states through the tool: an unmet dependency on a ticket being built, and rejection from testing by way of blocked or deferred.",
+   "unsafe_items": [
+    {
+     "item": 11,
+     "status": "open",
+     "verified_how": "ticket.py:310 numbers from local file names only; line 589 locks only this folder; main_checkout (539-544) detects only linked worktrees; faults() checks fields, not history.",
+     "threat": "Two clones give out one number, or a hand edit sets a state or reviewer the tool would refuse.",
+     "likelihood": "low",
+     "blast_radius": "Ticket records: duplicate ids (find acts on the first) or a false approval or review on file.",
+     "mitigation_today": "`check` reports duplicate ids after a merge and runs through test-routing.yaml:33; the rule that only the orchestrator writes.",
+     "gap": "Nothing prevents the duplicate, no command renumbers, and `check` passes many hand edits.",
+     "remediation": "Have `new` and `propose` also count the ticket file names on the fetched origin/dev, and add the missing rules to `check`.",
+     "owner_gated": false,
+     "ticket": "none"
+    }
+   ],
+   "findings": [
+    {
+     "key": "tix-1",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/tickets/ticket.py:222-287 (252, 278-280); README.md:21-25; ticket.py:16-17",
+     "what": "`check` does not notice an earlier builder as reviewer, an unfinished or circular dependency, or a state reached without its moves (empty 'Accepted when', no Log line). The documents say it reports what is not as the tool would have left it. `set depends_on` on an implementing ticket is also accepted.",
+     "evidence": "faults() never calls earlier_builders. On made-up rows it returned [] for an implementing ticket depending on a discovered one, for a two-ticket cycle and for a hand-made complete ticket.",
+     "smallest_fix": "Add rules for earlier builders, complete dependencies from implementing on, cycles and non-empty 'Accepted when' (migrated tickets exempt).",
+     "owner_gated": false,
+     "covered_by": "unsafe item 11 (partly)"
+    },
+    {
+     "key": "tix-2",
+     "category": "cost",
+     "severity": "medium",
+     "where": "agents/tickets/ticket.py:521-533; CLAUDE.md 'At the start of a session'",
+     "what": "BOARD.md lists every closed ticket in full, and each session is told to look at it. It grows with every ticket ever filed.",
+     "evidence": "wc -c gives 55,075 bytes (roughly 14k tokens) over 287 lines; all 274 rows are complete or rejected.",
+     "smallest_fix": "Put only counts and a link for closed tickets on the board, or move their tables to a second file.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "tix-3",
+     "category": "workflow",
+     "severity": "medium",
+     "where": "agents/tickets/ticket.py:550-558, 392-398",
+     "what": "No command writes 'What' or 'Accepted when'. A ticket made with `new` cannot reach proposed or approved without a hand edit, which is the unguarded path of item 11.",
+     "evidence": "`new` has no section options and `set` covers header fields only; `move` requires both sections.",
+     "smallest_fix": "Add a `section ID NAME TEXT` command.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "tix-4",
+     "category": "documents",
+     "severity": "low",
+     "where": "agents/tickets/ticket.py:43-55; README.md state table, 'rejected' row",
+     "what": "A ticket in testing cannot be rejected directly, but can be by way of blocked or deferred, although the table says rejection is from before testing or from review.",
+     "evidence": "MOVES['testing'] includes blocked and deferred, and MOVES['blocked'] is ['rejected'].",
+     "smallest_fix": "Allow rejection from a held ticket only if its resume state allows it, or correct the table.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "tix-5",
+     "category": "security",
+     "severity": "low",
+     "where": "agents/tickets/ticket.py:300-301, 577",
+     "what": "`--by` is not validated, so a newline in it writes extra lines or '##' headings into a ticket's Log. The `text` and `--why` arguments are collapsed to one line.",
+     "evidence": "log_line inserts `who` as given, and write() checks only header fields (read, not run).",
+     "smallest_fix": "Require `--by` to match WHO or 'the orchestrator'.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "tix-6",
+     "category": "performance",
+     "severity": "low",
+     "where": "agents/tickets/ticket.py:330",
+     "what": "`faults(before)` is recomputed for every fault in `after`, so a write costs one full scan more per existing fault, all under the lock with its 30 s wait.",
+     "evidence": "The call sits in the comprehension's condition; one scan took 39 ms on 274 tickets, so 100 standing faults would add about 4 s.",
+     "smallest_fix": "Compute faults(before) once into a set.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "tix-7",
+     "category": "reliability",
+     "severity": "low",
+     "where": "agents/tickets/ticket.py:427-428, 607-619",
+     "what": "If moving the file or writing BOARD.md fails after the ticket was written, the call prints 'refused:' although the ticket changed. The README says a refused call changed nothing.",
+     "evidence": "write() runs before file_all() and board(), and the same OSError handler prints 'refused:' (read, not run).",
+     "smallest_fix": "Report a failure after the write as 'done, but the board was not written'.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "No writing command was run, so the moves were judged from the code, pure calls on made-up rows and the existing tests. I did not run migrate.py, check BOARD.md row by row, test two real clones, or see the tickets filed today."
+  },
+  "locks": {
+   "subsystem": "locks",
+   "responsibility": "locks.py keeps jobs started through it apart: one job per run-folder group per checkout, a machine-wide emulator count, and limits on waiting and running. The build guard in app/Makefile refuses a build beside something that plays the ROM.",
+   "depends_on": [
+    "agents/config/resources.yaml",
+    "agents/orchestrator/conf.py",
+    "/proc and flock",
+    "~/.cache/monotype-locks or MONOTYPE_LOCKS",
+    "callers run_job.py and pre_push.py"
+   ],
+   "entry_points": [
+    "locks.py status",
+    "locks.py busy",
+    "locks.py run --job ID --kind KIND [--wait MIN] -- COMMAND",
+    "make (the guard)"
+   ],
+   "tests": "agents/orchestrator/tests/test_locks.py has 31 tests; the whole orchestrator folder took about 58 to 64 s in stored records, and I did not run it. From the test names, nothing covers a reused session number, a clock set back, a nested job, child process groups or a players job's own emulators in the count.",
+   "baseline": "Answers, from reading and pure-function probes with stand-ins. Two jobs on one group: not while the holder is visible; exceptions are a `run` killed between starting its command and bind(), or leftovers it cannot see. More than 4 emulators: tools started by hand are not held back. Killed `run`: held until the kind's minutes, then stopped by the next asker. Restart: taken over, except for finding lk-1. Half-written holders file: writes are atomic (no fsync); a damaged file stops every job until a person fixes it. Clock set back: finding lk-4. Nested job: finding lk-5. Worst wait: 10 minutes plus up to 30 s on the guard, bounded unless the clock moves or --wait is large.",
+   "unsafe_items": [
+    {
+     "item": 9,
+     "status": "open",
+     "verified_how": "locks.py lines 32-37 and 147-164; scheduler.py accepts `done` on a running job with no evidence.",
+     "threat": "A hand-started tool or an unmarked program runs beside a job, or a false `done` is believed.",
+     "likelihood": "medium",
+     "blast_radius": "Spoiled results or an overloaded machine.",
+     "mitigation_today": "Visible emulators are counted, and gba's run-folder lock refuses a folder in use.",
+     "gap": "Hand-run tools take no lock, and a tool between two emulators is not counted.",
+     "remediation": "Count tool scripts in acquire as busy() does.",
+     "owner_gated": false,
+     "ticket": "none"
+    },
+    {
+     "item": 13,
+     "status": "partly-mitigated",
+     "verified_how": "sim.py 244-248 and 745; mcp_server.py 286-298 gives a folder up after 3 refusals or 60 s.",
+     "threat": "The simulator worker retries without end.",
+     "likelihood": "low",
+     "blast_radius": "Four emulator places held until the 120-minute limit, or for ever by hand.",
+     "mitigation_today": "A taken folder now ends the worker, and the run then fails as MISSING.",
+     "gap": "Any other persistent ToolError or OSError (full disk, missing emulator) still retries every 5 s with no count.",
+     "remediation": "Count failures in a row; sim.py is hashed, so do it at the next hash change.",
+     "owner_gated": false,
+     "ticket": "TLS-098 covers the taken folder only"
+    },
+    {
+     "item": 15,
+     "status": "changed",
+     "verified_how": "app/Makefile 73-78; locks.py 337-356 and 464-469.",
+     "threat": "A rebuild changes the ROM under a running game.",
+     "likelihood": "low",
+     "blast_radius": "Results filed under the wrong ROM hash.",
+     "mitigation_today": "The /proc scan runs first; an unreadable holders file skips only the check of jobs between emulators.",
+     "gap": "The whole guard is skipped only if locks.py fails or python3 is absent. It looks once, and a hand `make` takes no lock, so a job can start during a build.",
+     "remediation": "Correct the item's last sentence; optionally count a running make in acquire.",
+     "owner_gated": false,
+     "ticket": "none"
+    }
+   ],
+   "findings": [
+    {
+     "key": "lk-1",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/orchestrator/locks.py:171, 235-236",
+     "what": "A holder's command session is a bare number with no start time or boot check. After a restart or number reuse, an unrelated session counts as the job's, holds the lock, and is killed once the limit is past.",
+     "evidence": "Probe: a stale holder pointing at my unrelated `sleep`, limit past; acquire printed 'stopped what was left' and the sleep exited -15.",
+     "smallest_fix": "Store the boot id and treat holders from another boot as gone; require the job mark on a session member before stopping it.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "lk-2",
+     "category": "performance",
+     "severity": "medium",
+     "where": "agents/orchestrator/locks.py:248-250; agents/players/batch.sh:14",
+     "what": "A players job's emulators run in setsid sessions, so they are counted again as outside the locks. Jobs that should fit wait and time out.",
+     "evidence": "Probe with targeted-play held and 3 stand-in emulators in another session: '6 of this machine's 4 emulators are in use', so a 1-emulator job is refused.",
+     "smallest_fix": "Do not count as loose an emulator whose MONOTYPE_JOB names a holder.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "lk-3",
+     "category": "workflow",
+     "severity": "low",
+     "where": "agents/config/resources.yaml unit-tests and build groups; locks.py:358",
+     "what": "The locks let a `build` job start beside a `unit-tests` job, then the Makefile guard refuses it, so it fails instead of waiting.",
+     "evidence": "Probe: in_the_way(build) with unit-tests held gave []; busy() refuses for any live holder with emulators in the checkout.",
+     "smallest_fix": "Give unit-tests a group that build also takes.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "lk-4",
+     "category": "reliability",
+     "severity": "low",
+     "where": "agents/orchestrator/locks.py:283-284, 399",
+     "what": "The wait limit and a killed job's `until` use the wall clock, so a clock set back stretches both by the same amount.",
+     "evidence": "Stand-in clock set back 3600 s: the job slept 4200 s against a 600 s limit.",
+     "smallest_fix": "Measure the wait with time.monotonic.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "lk-5",
+     "category": "workflow",
+     "severity": "low",
+     "where": "agents/orchestrator/locks.py:272-287",
+     "what": "A job asking from inside a job that holds the same group or the emulators waits the full limit for its own parent and fails.",
+     "evidence": "Probe: inner unit-tests under a held unit-tests gave up with '4 of 4 emulators are in use'; nothing reads MONOTYPE_JOB here.",
+     "smallest_fix": "Fail at once when the blocking holder is os.environ's MONOTYPE_JOB.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "lk-6",
+     "category": "reliability",
+     "severity": "low",
+     "where": "agents/orchestrator/locks.py:431-442, 420-424",
+     "what": "stop() signals only the leader's process group. A child in its own group within the session survives, and the lock is freed anyway, although line 17 says the session is ended. `timeout` makes such groups.",
+     "evidence": "Probe: after stop() on a session with a child started with process_group=0, 1 process was left.",
+     "smallest_fix": "Signal every pid that session_alive returns.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "I ran no tests, make, emulator or real restart. I did not check which tools inside a real job create their own process groups, or how scheduler.py places jobs."
+  },
+  "queue": {
+   "subsystem": "queue",
+   "responsibility": "Records which job may run where and under whose yes, and on a machine checks the job, its sources and ROM before running its command. It starts no sessions.",
+   "depends_on": [
+    "agents/config/resources.yaml",
+    "agents/orchestrator: locks.py, job_auth.py, conf.py",
+    "agents/orchestrator/queue.json as dev has it",
+    "agents/players/fleet.sh for players jobs",
+    "a built ROM and git with origin/dev"
+   ],
+   "entry_points": [
+    "scheduler.py status|add|plan [--dry-run]|event|replay|authorize",
+    "run_job.py ID --slot N | --here"
+   ],
+   "tests": "agents/orchestrator/tests/test_scheduler.py has 40 tests with made-up jobs; the whole orchestrator folder took 58.7 s in a stored check record. I ran no test file. No test covers a real pool machine, a real players job, a second --slot run, or approval that differs between dev and the checkout.",
+   "baseline": "queue.json is absent and authorized_jobs.json is empty at this commit, so no real job is shown to have run through it. Probes of command_fault across every kind refused extra goals, paths, variables and large -j. The allowed exceptions were any JOB name, unbounded -n, --fights and --step (held only by the time limit), and harmless TESTS=a.sh. Run unapproved: not through the plan, but approval is read from this checkout's files. Run twice: locks refuse a concurrent run, but a fresh machine can rerun while dev still says assigned (read from the code). Other commit or ROM: sources and ROM are compared; the commit need not be on dev.",
+   "unsafe_items": [
+    {
+     "item": 7,
+     "status": "open",
+     "verified_how": "run_job.py queue_on_dev (line 61) fetches refs/heads/dev and checks no signature or ancestry; SOURCES (line 49) makes the checking code that of the job's commit.",
+     "threat": "Anyone who can push dev queues a job, including one whose commit carries an altered check.",
+     "likelihood": "low",
+     "blast_radius": "Paid or altered work on pool machines.",
+     "mitigation_today": "Command patterns, and a session must be started by the orchestrator.",
+     "gap": "Nothing ties the queue or the commit to a trusted author.",
+     "remediation": "Protect dev on GitHub and require the job's commit to be an ancestor of origin/dev.",
+     "owner_gated": true,
+     "ticket": "TLS-118 (branch protection, partly)"
+    },
+    {
+     "item": 8,
+     "status": "open",
+     "verified_how": "A probe with a changed command and commit and a yes a year old: held() returned ''. dated_yes (job_auth.py 91) has no end.",
+     "threat": "An old yes starts a changed or retried job.",
+     "likelihood": "medium",
+     "blast_radius": "Tokens or simulator time not approved for that work.",
+     "mitigation_today": "Spending approval and the orchestrator's care.",
+     "gap": "The yes has no expiry and no hash of the job.",
+     "remediation": "Have owner_yes carry an end date and a digest of kind, command, commit and ROM, checked in held().",
+     "owner_gated": false,
+     "ticket": "none (TLS-108 scopes the spending approval, not a job's yes)"
+    },
+    {
+     "item": 14,
+     "status": "open",
+     "verified_how": "run_job.py and WORKER.md say none has run; resources.yaml gives players jobs 120 and 300 minutes; authorized_jobs.json is empty.",
+     "threat": "A players job is cut off at the two-hour background limit, leaving no record while games continue.",
+     "likelihood": "high",
+     "blast_radius": "One slot's spending and unrecorded games.",
+     "mitigation_today": "WORKER.md says to give no players job to a slot; only prose holds it.",
+     "gap": "The scheduler would still plan such a job onto a slot.",
+     "remediation": "Have held() refuse players kinds on pool slots until a measured run exists.",
+     "owner_gated": false,
+     "ticket": "none"
+    }
+   ],
+   "findings": [
+    {
+     "key": "queue-1",
+     "category": "security",
+     "severity": "high",
+     "where": "agents/orchestrator/run_job.py:164",
+     "what": "A pool machine reads the spending approval, idle permission and command patterns from its own checkout (the job's commit), not from dev. Withdrawing approval on dev does not stop a sim or check job, and an approval newer than the job's commit holds it on the machine while plan says START. implementation-status section 5 item 3 says a pool machine reads the approval from dev.",
+     "evidence": "settings = conf.load(REPO / ...resources.yaml), then checked() calls queue.held(); only queue_on_dev() reads dev, and SOURCES forces agents/config to equal the job's commit.",
+     "smallest_fix": "For --slot, apply held() with the spending and pool sections read from origin/dev.",
+     "owner_gated": false,
+     "covered_by": "none (TLS-108 and TLS-115 do not say where it is read)"
+    },
+    {
+     "key": "queue-2",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/orchestrator/run_job.py:128-150",
+     "what": "A second --slot run of a running job writes record-try1.json as lock-timeout and deletes the first run's still-running.json. The false record can be committed and read as the job's end.",
+     "evidence": "Probe with real locks in a scratch lock folder printed 'a job runs once', then record lock-timeout, still-running left: False, record file: True.",
+     "smallest_fix": "On a lock refusal, write no record and leave still-running.json alone.",
+     "owner_gated": false,
+     "covered_by": "none (matters more with TLS-113)"
+    },
+    {
+     "key": "queue-3",
+     "category": "workflow",
+     "severity": "medium",
+     "where": "agents/orchestrator/scheduler.py:412-461",
+     "what": "No command withdraws, approves, requeues or repairs a job. An assigned entry made invalid by a settings change cannot be changed by any event and blocks every start until queue.json is edited by hand.",
+     "evidence": "Every event on waiting is refused, as is every failed, slot-lost or done on stopped and done. A retired profile on an assigned job: event refused 'not whole', and the other job got WAITS.",
+     "smallest_fix": "Add 'event cancel --job ID --reason' that works on any not-running or invalid entry, with --session-ended for a slot.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "queue-4",
+     "category": "cost",
+     "severity": "medium",
+     "where": "agents/config/resources.yaml:120",
+     "what": "Players kinds have retries 1, so a failed or timed-out paid job goes back to waiting and is planned again under the same yes.",
+     "evidence": "retries: 1 at lines 120 and 143; scheduler.py:454 requeues and keeps owner_yes; job_auth.authorized() records no use of a job.",
+     "smallest_fix": "Set retries to 0 for targeted-play and fleet-share.",
+     "owner_gated": true,
+     "covered_by": "none"
+    },
+    {
+     "key": "queue-5",
+     "category": "workflow",
+     "severity": "medium",
+     "where": "agents/orchestrator/scheduler.py:412-448",
+     "what": "Between plan and done the orchestrator must push queue.json to dev, start the session, and type started, heartbeat, then done or failed from the record on the machine's branch. Forgetting the push leaves the machine refusing; a mistyped done for a failed record is believed.",
+     "evidence": "run_job.py --slot reads dev and never writes the queue; event() takes no record and checks none.",
+     "smallest_fix": "Let event take the record file and derive the outcome, including started.",
+     "owner_gated": false,
+     "covered_by": "TLS-113 (done and failed only)"
+    },
+    {
+     "key": "queue-6",
+     "category": "security",
+     "severity": "low",
+     "where": "agents/config/resources.yaml:125",
+     "what": "A players job's JOB= name is not tied to the queue job, so a queued, approved entry can start any other authorized job.",
+     "evidence": "command_fault allowed 'fleet.sh play JOB=other-job' for queue job j1, for both players kinds.",
+     "smallest_fix": "In command_fault require JOB= to equal the queue job's id.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "queue-7",
+     "category": "reliability",
+     "severity": "low",
+     "where": "agents/orchestrator/run_job.py:176-188",
+     "what": "With --here, if recording done or failed is refused after the command ran, the message says the job 'does not run'.",
+     "evidence": "queue.event() at 182-184 sits in the same try whose handler at 187 prints 'does not run' and returns 3.",
+     "smallest_fix": "Handle the post-run write separately and name the record file.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "No pool machine, emulator, simulator, player or test file was run. A rerun on a fresh machine and queue-7 are read from code. I did not check locks.py's detached-program handling or what sim.py does with a --config file's contents."
+  },
+  "gate": {
+   "subsystem": "gate",
+   "responsibility": "Decides which checks a change needs by the paths it touches, runs and records them, and refuses a push to dev or master that lacks them.",
+   "depends_on": [
+    "agents/config/test-routing.yaml",
+    "agents/config/resources.yaml",
+    "agents/orchestrator/conf.py and locks.py",
+    "git config core.hooksPath .githooks",
+    "records under agents/results/checks/",
+    "the check scripts themselves"
+   ],
+   "entry_points": [
+    "python3 agents/orchestrator/pre_push.py --list [--base REF]",
+    "python3 agents/orchestrator/pre_push.py [--only NAME]",
+    "python3 agents/orchestrator/pre_push.py --skip NAME --by WHO --why ...",
+    ".githooks/pre-push (runs --gate)",
+    ".github/workflows/ci.yml"
+   ],
+   "tests": "agents/orchestrator/tests/test_pre_push.py has 29 tests. They run inside the orchestrator-tests check, which took 58 s for the whole folder in the stored records. I did not run them. They do not test whether the real table asks for every check that reads a changed file.",
+   "baseline": "A read-only gate run from 3934c781 to d5928b57 exits 0. The records for 239fcb8f hold ten passes and nine owner skips. The 18 passes on 6eb092b0 (no story result) name a commit this repository no longer has, so the gate cannot use them again. A record for the pushed commit holds command, kind, exit code, judged lines and ROM hash, which is enough to judge it again.\n\nA change can reach dev with a check it needs never asked for (gate-1, gate-2). Of over 40 paths tried, most are routed rightly. Four tracked files match no rule and get every check, which is safe. A documents-only push costs about 3 s, and a push of agents/orchestrator/queue.json about 61 s.",
+   "unsafe_items": [
+    {
+     "item": 4,
+     "status": "open",
+     "verified_how": "The hook is a local file, and the pre_push.py docstring names --no-verify, hand-written records and a changed script. test_a_record_by_hand accepts a well-formed hand record. master.pushes_allowed is true.",
+     "threat": "An unchecked change is pushed to dev or master.",
+     "likelihood": "medium",
+     "blast_radius": "Both lasting branches, one of them public.",
+     "mitigation_today": "The hook is installed in this checkout, and records are judged again from their lines.",
+     "gap": "Nothing on the server side checks a push.",
+     "remediation": "Protect the branches on GitHub and require the workflow's result.",
+     "owner_gated": true,
+     "ticket": "TLS-116, TLS-118, TLS-119"
+    },
+    {
+     "item": 5,
+     "status": "open",
+     "verified_how": "The gate compares only the table's DEFINES keys. tests/evidence_check.py routes to tools and the always-run checks, with no second party.",
+     "threat": "A check is weakened in the same push as the fault it should catch.",
+     "likelihood": "medium",
+     "blast_radius": "Any check, including stored evidence.",
+     "mitigation_today": "A reviewer reads the diff before dev.",
+     "gap": "No script guards the check scripts.",
+     "remediation": "A guards list in the routing file that needs a second party's word.",
+     "owner_gated": false,
+     "ticket": "TLS-107"
+    },
+    {
+     "item": 6,
+     "status": "open",
+     "verified_how": "A gh api read shows the newest CI run on Dec 25 at 23:22 UTC, and the last two master runs failed. dev and master both report protected=false.",
+     "threat": "A fault that only a clean machine shows reaches master, and the branches can be overwritten or deleted.",
+     "likelihood": "high",
+     "blast_radius": "The public branch and its history.",
+     "mitigation_today": "The local hook only.",
+     "gap": "No server-side run or protection. The Actions setting itself could not be read (403 from the proxy).",
+     "remediation": "The owner switches Actions on, sees a green run and protects both branches.",
+     "owner_gated": true,
+     "ticket": "TLS-118, TLS-119"
+    }
+   ],
+   "findings": [
+    {
+     "key": "gate-1",
+     "category": "reliability",
+     "severity": "high",
+     "where": "agents/config/test-routing.yaml:131-136, 172-174",
+     "what": "Changes to what the story check runs on do not ask for it. agents/mcp/** asks for neither story nor double-ko, and story_check.py asks for neither double-ko nor harness, which import it.",
+     "evidence": "story_check.py:33-38 imports mcp_server and play.story, and check_double_ko.py:16 and check_harness.py:11 import story_check. needed() for agents/mcp/play/story.py gives tools, build, smoke, server, play-tools and the always-run checks. For story_check.py it gives tools, build and story plus those.",
+     "smallest_fix": "Add agents/mcp/** to the story and double-ko rules, and tests/play/story_check.py to the double-ko and harness rules.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "gate-2",
+     "category": "reliability",
+     "severity": "medium",
+     "where": "agents/config/test-routing.yaml:154-167",
+     "what": "config and orchestrator-tests are not asked for several files they read. A push can turn them red unnoticed.",
+     "evidence": "needed() gives fleet.sh and keep.sh only tools, and gives app/Makefile and agents/saved_runs/ neither check. test_check_config.py:145 expects a fault for an EFFORT line in fleet.sh. test_locks.py:542 reads app/Makefile, and test_aggregate.py:34 lists agents/saved_runs.",
+     "smallest_fix": "Add agents/players/**, app/Makefile and agents/saved_runs/** to a rule that asks for these two checks.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "gate-3",
+     "category": "documents",
+     "severity": "medium",
+     "where": "docs/WORKFLOWS.md:103-106",
+     "what": "The text says the hook refuses every push to master until GitHub's checks and protection are verified. It does not.",
+     "evidence": "test-routing.yaml has pushes_allowed: true, and WORKFLOWS.md:60 says the same. Both branches report protected=false.",
+     "smallest_fix": "Rewrite the paragraph to the Dec 30 state.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "gate-4",
+     "category": "performance",
+     "severity": "medium",
+     "where": "agents/config/test-routing.yaml:131-133",
+     "what": "A README edit under agents/mcp runs the build and the emulator checks, about 15 minutes. Rules only add, so the documents rule does not lower this.",
+     "evidence": "needed() for agents/mcp/README.md gives tools, build, smoke, server and play-tools. Stored times are play-tools 731 s, smoke 63 s and server 49 s.",
+     "smallest_fix": "Add except: [\"agents/mcp/**/*.md\"] to that rule.",
+     "owner_gated": false,
+     "covered_by": "none"
+    },
+    {
+     "key": "gate-5",
+     "category": "cost",
+     "severity": "low",
+     "where": "agents/config/test-routing.yaml:154-167",
+     "what": "Every push of a ticket file or of the queue file runs orchestrator-tests, about 60 s against 3 s, although the tickets check already runs on every change.",
+     "evidence": "needed() for a ticket file gives config and orchestrator-tests. Stored times are 58 s for orchestrator-tests and 2.7 s for the three always-run checks.",
+     "smallest_fix": "Exclude agents/tickets/**/*.md and the queue file from that rule, keeping ticket.py in it.",
+     "owner_gated": false,
+     "covered_by": "none"
+    }
+   ],
+   "not_checked": "I ran no check and no test file, and no push through the hook. I did not read conf.py or locks.py. The checkout is shallow, so older history could not be compared. The GitHub Actions setting could not be read. Imports were traced only for the story, double-ko, harness, smoke and sets scripts."
+  }
+ },
+ "verifies": [
+  [
+   null,
+   {
+    "verdicts": [
+     {
+      "key": "item-11",
+      "verdict": "confirmed",
+      "evidence": "Code read as cited. A made-up duplicate on a scratch copy is flagged by `check`, but only once both files are in one tree.",
+      "correction": ""
+     },
+     {
+      "key": "tix-1",
+      "verdict": "confirmed",
+      "evidence": "On a scratch copy faults() gave [] for a dependency cycle, an implementing ticket with an unfinished dependency and empty 'Accepted when', and a hand-set earlier builder as reviewer. `move` still guards these; only `set depends_on` and hand edits get past.",
+      "correction": ""
+     },
+     {
+      "key": "tix-2",
+      "verdict": "confirmed",
+      "evidence": "BOARD.md is 55,075 bytes and 287 lines: 254 complete, 20 rejected, nothing open.",
+      "correction": ""
+     },
+     {
+      "key": "tix-3",
+      "verdict": "partly",
+      "evidence": "`new` and `set` write no sections, but `propose` writes What, Expected outcome, Proposed change and Accepted when.",
+      "correction": "No command edits the sections of an existing ticket. A ticket made with `new`, or proposed without 'Accepted when', needs a hand edit."
+     },
+     {
+      "key": "tix-4",
+      "verdict": "confirmed",
+      "evidence": "testing to rejected was refused; testing to blocked to rejected worked. The 'blocked, deferred' row allows the second hop, so the two table rows disagree.",
+      "correction": ""
+     },
+     {
+      "key": "tix-5",
+      "verdict": "confirmed",
+      "evidence": "`log(..., by='x\\n## Decided\\nfake')` wrote a new heading into the Log; `check` stayed clean.",
+      "correction": ""
+     },
+     {
+      "key": "tix-6",
+      "verdict": "confirmed",
+      "evidence": "With 3 standing faults one `set` called faults() 4 times; one scan took 47 ms.",
+      "correction": ""
+     },
+     {
+      "key": "tix-7",
+      "verdict": "confirmed",
+      "evidence": "With board() raising OSError, `log` returned 1 and printed 'refused: disk', yet the line was in the ticket.",
+      "correction": ""
+     },
+     {
+      "key": "item-10",
+      "verdict": "confirmed",
+      "evidence": "Scratch probes: 0 faults for settings env or model keys and for new .py/.sh launchers; `export MODEL=opus` in fleet.sh is caught. job_auth MODEL takes any model-like name. The guide already admits command-line and job models.",
+      "correction": "The settings-env probe is weaker than stated: an explicit --model or role-file model should override ANTHROPIC_MODEL (client precedence, not measured)."
+     },
+     {
+      "key": "item-12",
+      "verdict": "confirmed",
+      "evidence": "HANDOFF.md:122 still asks for the probe; audit-delta T22 records only a scratch-project measurement.",
+      "correction": ""
+     },
+     {
+      "key": "cost-1",
+      "verdict": "confirmed",
+      "evidence": "Equal Opus and Sonnet transcripts both gave 1500; by_ticket summed them to 3000, listing both model names.",
+      "correction": ""
+     },
+     {
+      "key": "cost-2",
+      "verdict": "partly",
+      "evidence": "All seven headers have only disallowedTools with the same six entries. What a seat is really offered is unmeasured (item 12); the auditor's own tool list does not show it.",
+      "correction": "No allowlist exists. A tools line alone would not limit seats that keep a shell, which agents/teams/README.md already says."
+     },
+     {
+      "key": "cost-3",
+      "verdict": "partly",
+      "evidence": "The check reads only three launchers and no settings values: 0 faults in the probes. playthrough.py starts games with `--setting-sources project`, so project settings reach them. But it passes --model explicitly.",
+      "correction": "Unlisted launchers and settings files are unchecked. That an ANTHROPIC_MODEL env changes a seat that names its model is not shown."
+     },
+     {
+      "key": "cost-4",
+      "verdict": "confirmed",
+      "evidence": "A 600 s old transcript ending in a tool call gave a row and no note. The docstring does say to count only after the run has ended.",
+      "correction": ""
+     }
+    ],
+    "missed": [
+     "agents/tickets/ticket.py find() and refuse_new_faults (the fallout of item 11): with two files of one id, `log`, `set` and `move` act on whichever name sorts first and print no refusal. On a scratch copy, a log line and a move meant for one ticket landed in the other. The duplicate is already a standing fault, so nothing blocks the write.",
+     "agents/orchestrator/agent_cost.py ticket_pattern/by_ticket: shorthand labels naming several tickets (`review:TLS-097..106`, `TLS-097, 098, 099`, `TLS-097-099`, `TLS-097/098`) all book the whole cost to TLS-097 with no note, although the docstring says such a label is not shared out. Run on by_ticket."
+    ]
+   }
+  ],
+  [
+   null,
+   {
+    "verdicts": [
+     {
+      "key": "item-9",
+      "verdict": "confirmed",
+      "evidence": "Hand-run tools take no lock; only live emulators are counted; event() accepts done with no record.",
+      "correction": ""
+     },
+     {
+      "key": "item-13",
+      "verdict": "confirmed",
+      "evidence": "sim.py one_emulator calls launch() before its try, and worker() retries every 5 s with no count.",
+      "correction": "This is for failures before a fight is taken. A fight that fails in progress is requeued at most twice."
+     },
+     {
+      "key": "item-15",
+      "verdict": "partly",
+      "evidence": "Makefile 73-78 and busy() read as cited. The status file was written after the last locks.py change.",
+      "correction": "Nothing material changed: the risk stands (partly mitigated). The document only omits that run folders and emulator-holding jobs are seen. A sole `check` or `generated` goal also skips the guard."
+     },
+     {
+      "key": "lk-1",
+      "verdict": "confirmed",
+      "evidence": "Probe: a stale holder naming my own sleep's session, limit past. acquire stopped it (exit -15). No boot or start check on session members.",
+      "correction": ""
+     },
+     {
+      "key": "lk-2",
+      "verdict": "confirmed",
+      "evidence": "in_the_way with 3 stand-in emulators in another session: '6 of 4', and a 1-emulator job is refused. batch.sh uses setsid.",
+      "correction": ""
+     },
+     {
+      "key": "lk-3",
+      "verdict": "confirmed",
+      "evidence": "in_the_way(build) with unit-tests held gave []; busy() then refuses `make -j4`.",
+      "correction": ""
+     },
+     {
+      "key": "lk-4",
+      "verdict": "confirmed",
+      "evidence": "Code: acquire waits on time.time, and until = time.time()+limit. Not re-probed.",
+      "correction": ""
+     },
+     {
+      "key": "lk-5",
+      "verdict": "confirmed",
+      "evidence": "Code: in_the_way never reads MONOTYPE_JOB, so the parent blocks the child until the wait limit. No shipped command nests like this.",
+      "correction": ""
+     },
+     {
+      "key": "lk-6",
+      "verdict": "confirmed",
+      "evidence": "Probe: one process left after stop().",
+      "correction": ""
+     },
+     {
+      "key": "item-7",
+      "verdict": "confirmed",
+      "evidence": "queue_on_dev checks no signature or ancestry; SOURCES ties the checking code to the job's commit.",
+      "correction": ""
+     },
+     {
+      "key": "item-8",
+      "verdict": "confirmed",
+      "evidence": "Probe: a year-old yes, with spending approved in a stand-in, gave held() ''. As stored today the job is held for spending.",
+      "correction": ""
+     },
+     {
+      "key": "item-14",
+      "verdict": "partly",
+      "evidence": "No run recorded and the list is empty. held() refuses the job as stored (spending.approved false).",
+      "correction": "Open, but the scheduler would plan it onto a slot only once a yes and the spending approval are recorded."
+     },
+     {
+      "key": "queue-1",
+      "verdict": "confirmed",
+      "evidence": "run_job.py:164 loads the checkout's resources.yaml for held(); only the queue comes from dev. Section 5 item 3 says dev. TLS-108 does not change where it is read.",
+      "correction": "Medium rather than high: the queue on dev can still pull the job."
+     },
+     {
+      "key": "queue-2",
+      "verdict": "partly",
+      "evidence": "Probe in a scratch root: the second run wrote a lock-timeout record and removed still-running.json. 1.5 s later the file was back, and when the first run ended its record read done.",
+      "correction": "Both effects heal: the next beat (60 s) restores the file and the first run overwrites the record. The false record stays only if committed in that window or the first run is killed. It needs the queue still 'assigned'. Low."
+     },
+     {
+      "key": "queue-3",
+      "verdict": "partly",
+      "evidence": "No cancel, approve or requeue command. An invalid assigned entry is refused by event() and blocks through unread().",
+      "correction": "Not every event on waiting is refused: `started` is allowed for a waiting job that runs here (scheduler.py:421)."
+     },
+     {
+      "key": "queue-4",
+      "verdict": "confirmed",
+      "evidence": "retries: 1 for both players kinds; the requeue keeps owner_yes.",
+      "correction": "The retry still passes job_auth: same branch name and unexpired authorization."
+     },
+     {
+      "key": "queue-5",
+      "verdict": "confirmed",
+      "evidence": "--slot never writes the queue; event() reads no record. TLS-113 covers done and failed only.",
+      "correction": ""
+     },
+     {
+      "key": "queue-6",
+      "verdict": "confirmed",
+      "evidence": "Probe: command_fault returned '' for JOB=other-job on job j1, both kinds.",
+      "correction": "The other job must still pass job_auth (branch, commit, ROM, expiry)."
+     },
+     {
+      "key": "queue-7",
+      "verdict": "confirmed",
+      "evidence": "Code: the post-run event() sits in the try whose handler prints 'does not run' and returns 3. Not probed.",
+      "correction": ""
+     }
+    ],
+    "missed": [
+     "A players job that fails to start is recorded done. agents/players/fleet.sh (play branch) ignores batch.sh's exit status (including 'already running', exit 1), has no set -e and ends with `tail`, so it exits 0. batch.sh backgrounds playthrough.py, so an early crash is also unseen. With nothing detached left, run_job.py records state done, which is final: no retry and no ticket. Found by reading the code, not run.",
+     "Players jobs can run more emulators than their lock counts. job_auth.py RULES allows J=1-4, but targeted-play and fleet-share in resources.yaml count 3, and neither run_job.py nor locks.py compares them (the queue command is only JOB=ID). With J=4, a 1-emulator job admitted before the games start makes 5 on a 4-emulator machine."
+    ]
+   }
+  ],
+  [
+   null,
+   {
+    "verdicts": [
+     {
+      "key": "item-4",
+      "verdict": "confirmed",
+      "evidence": "The hook file and pre_push.py's docstring admit --no-verify, hand-written records and a changed script. pushes_allowed is true. GitHub shows dev and master protected=false, rulesets empty.",
+      "correction": ""
+     },
+     {
+      "key": "item-5",
+      "verdict": "confirmed",
+      "evidence": "gate() compares only the DEFINES keys. tests/evidence_check.py routes to tools and the always-run checks, with no second party. Open at d5928b57; TLS-107 is 'implementing' on an unmerged branch.",
+      "correction": ""
+     },
+     {
+      "key": "item-6",
+      "verdict": "confirmed",
+      "evidence": "Newest CI run Dec 25 23:22 UTC; the last two master runs failed; both branches unprotected. The Actions permission read returned 403.",
+      "correction": ""
+     },
+     {
+      "key": "gate-1",
+      "verdict": "confirmed",
+      "evidence": "needed() gives agents/mcp/play/story.py and mcp_server.py no story or double-ko, and story_check.py no double-ko or harness. The imports are as described.",
+      "correction": ""
+     },
+     {
+      "key": "gate-2",
+      "verdict": "confirmed",
+      "evidence": "fleet.sh and keep.sh get only tools; app/Makefile gets no config or orchestrator-tests; a new saved game gets only the always-run checks. check_config reads these scripts and Makefile; test_aggregate.py:34 compares the saved_runs listing.",
+      "correction": ""
+     },
+     {
+      "key": "gate-3",
+      "verdict": "confirmed",
+      "evidence": "WORKFLOWS 'The checks on GitHub' says the hook refuses every push to master. The routing file and the gate section say it is allowed.",
+      "correction": ""
+     },
+     {
+      "key": "gate-4",
+      "verdict": "confirmed",
+      "evidence": "needed() for agents/mcp/README.md gives tools, build, smoke, server, play-tools. Stored play-tools 731 s, smoke 63 s, server 49 s.",
+      "correction": ""
+     },
+     {
+      "key": "gate-5",
+      "verdict": "partly",
+      "evidence": "The routing is as said. But ticket.py check does not compare BOARD.md with the tickets; only test_tickets.py test_the_board_lists_every_ticket does, in orchestrator-tests. The 'queue file' is under agents/orchestrator/ and none exists now.",
+      "correction": "The run is not redundant. Excluding agents/tickets/**/*.md (which includes BOARD.md) would drop the only board check, unless it moves into ticket.py check or a small separate check."
+     },
+     {
+      "key": "ev-1",
+      "verdict": "confirmed",
+      "evidence": "files and tickets come from at(BASE). BASE holds no rounds/ files; the archive held 251 tickets then, 274 now. The docstring says new files are not watched, so this is a stated limit. Some r4 files are still covered by orchestrator-tests when those run.",
+      "correction": ""
+     },
+     {
+      "key": "ev-2",
+      "verdict": "confirmed",
+      "evidence": "Reproduced in a temporary folder: commit 'x' and rom 'x' gave complete yes, comparable yes. Latent, since no launcher writes these facts yet.",
+      "correction": ""
+     },
+     {
+      "key": "ev-3",
+      "verdict": "confirmed",
+      "evidence": "Reproduced with a missing game and job: complete no, comparable yes. --check still fails because it needs both.",
+      "correction": "Low rather than medium: 'complete: no' is stored beside it."
+     },
+     {
+      "key": "ev-4",
+      "verdict": "confirmed",
+      "evidence": "The dict comprehension keeps the last row; the CSV is 'grows'; 285 names, no duplicates.",
+      "correction": ""
+     },
+     {
+      "key": "ev-5",
+      "verdict": "partly",
+      "evidence": "Both texts say 'as at / against the audit's commit', and tests/README names PINNED for later records. They do not say outright that later files are unwatched.",
+      "correction": "A wording nit, not a false statement."
+     },
+     {
+      "key": "ev-6",
+      "verdict": "confirmed",
+      "evidence": "digest.py --check compares only the regenerated text and returns 0; a count mismatch is only the printed 'THE MANIFEST SAYS' note. It never checks that the manifest is current.",
+      "correction": ""
+     }
+    ],
+    "missed": [
+     "Round records can be edited with no test asked. agents/results/rounds/r4/{manifest,round,interviews}.json and playthrough_runs.csv get only docs, evidence, tickets (needed() run), though test_aggregate.py:49 and test_digest.py:73 compare the real r4 files in orchestrator-tests. evidence_check does not watch rounds/ (added after BASE).",
+     ".github/workflows/ci.yml runs none of evidence, tickets, config, orchestrator-tests, tools, sim-tests, calibration-tests or calibration-check, though its comment says 'Every automatic check'. So turning Actions on would not guard items 4 or 5 for these. Ticketed as TLS-119 on an unmerged branch.",
+     "test-routing.yaml asks for the story check only for app/data, app/src/monotype, include/monotype* and dev_scripts. The hack's scene and New Game+ code in base files, e.g. app/src/new_game.c:176-217 (story_check scene 'n'), asks only build, unit-tests and smoke."
+    ]
+   }
+  ],
+  [
+   null,
+   {
+    "verdicts": [
+     {
+      "key": "item-1",
+      "verdict": "confirmed",
+      "evidence": "Both rule forms are in settings.json; STOP_AT is not in REQUIRED and fleet.sh defaults it to 0.",
+      "correction": "TLS-108 does not mention STOP_AT or ending a started game. The rule itself is TLS-115's subject (not in this commit)."
+     },
+     {
+      "key": "item-2",
+      "verdict": "confirmed",
+      "evidence": "Read batch.sh, playthrough.py, interview.py, keep.sh: no job_auth call.",
+      "correction": "keep.sh starts nothing paid."
+     },
+     {
+      "key": "item-3",
+      "verdict": "partly",
+      "evidence": "run_job --here reads the local queue and settings; job_auth reads dev.",
+      "correction": "The register already says the play line reads dev. 'No branch rules' was verified by nobody."
+     },
+     {
+      "key": "appr-1",
+      "verdict": "partly",
+      "evidence": "J allows 4 against a lock of 3. But in_the_way with stand-in emulators also counts live player emulators as loose: with 1 up picture-sheets is refused, with 4 up it says 7 of 4; with none up it is admitted.",
+      "correction": "Five emulators only if a 1-emulator job starts while no player emulator is up (start-up, plan hold)."
+     },
+     {
+      "key": "appr-2",
+      "verdict": "confirmed",
+      "evidence": "Read: batch.sh exit status is ignored, last command is tail, python dying after `echo started` is unseen, and the test stand-in always succeeds.",
+      "correction": ""
+     },
+     {
+      "key": "appr-3",
+      "verdict": "partly",
+      "evidence": "The sentence is in HANDOFF's dated, superseded block 'Before that (Dec 29)'.",
+      "correction": "A historical record, stale only if read as current; TLS-115 now carries D6."
+     },
+     {
+      "key": "appr-4",
+      "verdict": "confirmed",
+      "evidence": "keep.sh hard-codes both trailers; 50 commits across refs carry that literal link.",
+      "correction": ""
+     },
+     {
+      "key": "L-1",
+      "verdict": "partly",
+      "evidence": "Code read: no launcher lock, session files numbered from a count and opened with 'w', progress read from the shared status.json.",
+      "correction": "batch.sh refuses a second same-tag launcher, so it takes a hand-run playthrough.py. Never-fruitless is inferred, not run. Medium."
+     },
+     {
+      "key": "L-2",
+      "verdict": "refuted",
+      "evidence": "The session shell wraps pgrep with --ignore-ancestors. The brief's loop with an unused name, run through the shell tool (foreground and background), ended at once. Only a plain `bash -c` child, as the auditor used, matches itself.",
+      "correction": "Works as written in Claude Code; [-]-tag is optional hardening for other shells."
+     },
+     {
+      "key": "L-3",
+      "verdict": "partly",
+      "evidence": "fresh depends on runs/NAME/game.gba; backup.save copies over saved_runs; the fleet brief never mentions restore.",
+      "correction": "HANDOFF 'A lost machine' and job_auth's docstring also warn, not only WORKFLOWS. Overwritten files remain in git history."
+     },
+     {
+      "key": "L-4",
+      "verdict": "partly",
+      "evidence": "--budget 0, batch.sh passes no cap, STOP_AT optional.",
+      "correction": "Other bounds exist: two fruitless sessions, six without progress, 120 play-minutes without progress, and the queue's 120/300-minute limit via run_job. No token cap is true. TLS-108 does not cover the end."
+     },
+     {
+      "key": "L-5",
+      "verdict": "confirmed",
+      "evidence": "Defaults: sonnet, three levels, starters 0 1 2; WORKFLOWS says only 'starts the type's games'.",
+      "correction": "The docstring does say nine runs, and models.yaml records the sonnet default, so a fix must update it."
+     },
+     {
+      "key": "L-6",
+      "verdict": "confirmed",
+      "evidence": "keep.sh commits with no paths and pushes HEAD with no branch check.",
+      "correction": ""
+     },
+     {
+      "key": "L-7",
+      "verdict": "confirmed",
+      "evidence": "batch.sh line 15 writes one batch.pid for every tag.",
+      "correction": ""
+     }
+    ],
+    "missed": [
+     "The approved ROM is not the ROM a resumed game plays. job_auth.this_checkout hashes only app/pokeemerald.gba, but an existing runs/NAME keeps its own game.gba (open_emulator with keep=True; WORKFLOWS says so). A later job reusing TAG, types and starters plays the old build under the new job's commit and rom_sha1. Read, not run.",
+     "agents/players/keep.sh line 15: `git push -q origin HEAD 2>&1 | tail -n 1` discards the failure. A rejected or unauthenticated push only leaves a line in keep.log, the loop goes on, and the fleet brief checks only that the keeper runs, so a lost machine can lose every game with no alarm. Read, not run."
+    ]
+   }
+  ]
+ ]
+}

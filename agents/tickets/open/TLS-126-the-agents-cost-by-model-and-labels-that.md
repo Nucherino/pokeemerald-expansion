@@ -1,0 +1,49 @@
+---
+id: TLS-126
+team: tools
+owner_team: engineering
+title: The agents' cost by model, and labels that name several tickets
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
+evidence: agents/results/audit-dec30/audit/engineering.json, findings cost-1 and cost-4 (confirmed) and the verifier's "missed" 2
+depends_on: TLS-117
+paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests
+tokens: 0
+---
+
+## What
+`agent_cost.py` adds the weighted tokens of Opus, Sonnet, Haiku and Fable agents as if they cost the same, also
+within one ticket's row, while `agents/teams/README.md` says the rule for coders changes on these numbers. A
+label that names several tickets in a short form ("TLS-097..106", "TLS-097, 098") books the whole cost to the
+first. An agent that has waited on a command for more than two minutes is counted as finished.
+
+## Expected outcome
+The table shows the tokens of each model apart, a label that names several tickets is shared out or marked, and
+an agent whose last message is a call without a result is marked as still running.
+
+## Proposed change
+- A line for each model under the sum, in the table and in `--json`; `--by-ticket` shows each model's part of a
+  ticket's row. No prices are invented: the tokens are shown by model, not turned into money.
+- Labels that name several tickets in the short forms above are shared out evenly, like a label that names them
+  in full, or marked "not shared out" when the form is not understood.
+- A transcript whose last message is a tool call with no result gets the note the tool gives a running agent.
+
+## Accepted when
+- One test for each line above that fails on today's script.
+- Every test of `agents/orchestrator/tests` passes.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work

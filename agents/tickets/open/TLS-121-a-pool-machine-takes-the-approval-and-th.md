@@ -1,0 +1,54 @@
+---
+id: TLS-121
+team: tools
+owner_team: engineering
+title: A pool machine takes the approval and the kinds from dev, and a refused second run writes no record
+status: approved
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
+evidence: agents/results/audit-dec30/audit/engineering.json, findings queue-1 (confirmed, medium), queue-2 (partly, low), queue-7 (confirmed)
+depends_on: TLS-108
+paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests
+tokens: 0
+---
+
+## What
+`run_job.py ID --slot N` reads the queue from `dev` on GitHub, but the spending approval, the pool's settings and
+the kinds' command patterns from its own checkout, which is the job's commit. So an approval taken back on `dev`
+does not stop a job on a machine, and `agents/results/implementation-status.md` (section 5, item 3) says a pool
+machine reads the approval from `dev`: it does not. A second `--slot` run of a job that is running writes a
+record that says `lock-timeout` and removes the first run's `still-running.json`. And with `--here`, when the
+queue refuses the last event after the command ran, the message says the job "does not run".
+
+## Expected outcome
+What a pool machine may run is decided by `dev` alone: the queue, the approval and the patterns. A refused run
+leaves no trace that reads as an end.
+
+## Proposed change
+- With `--slot`: the sections `spending`, `pool` and `job_kinds` come from `agents/config/resources.yaml` as the
+  fetched `dev` holds it (the fetch that reads the queue); the machine's own sections (`machine`, `locks`,
+  `groups`) from the checkout. `--here` is unchanged.
+- A run that the locks refuse because the job already runs writes no record and leaves `still-running.json`.
+- The write of the last event has its own message, which names the record file and says the command ran.
+
+## Accepted when
+- Tests with a made-up repository and a made-up `dev`: an approval that only the checkout holds does not start
+  the job; an approval taken back on `dev` stops it; a kind that only the checkout defines is refused; a second
+  run beside a running one leaves the first run's files as they were and writes none of its own.
+- Every test of `agents/orchestrator/tests` passes; no emulator and no session is started by the tests.
+- The builder's report gives the sentence that corrects item 3 for docs/WORKFLOWS.md.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work

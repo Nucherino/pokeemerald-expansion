@@ -1,0 +1,56 @@
+---
+id: TLS-127
+team: tools
+owner_team: engineering
+title: The locks do not take a stranger for a job's program, and end every program of a job
+status: approved
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: hard
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
+evidence: agents/results/audit-dec30/audit/engineering.json, findings lk-1 and lk-6 (confirmed by a probe each); the review of the lock test of Dec 30 (a launcher that puts its program in the background and returns at once)
+depends_on: -
+paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests
+tokens: 0
+---
+
+## What
+A holder's record names its command's session by a bare number. After a restart of the machine, or when the
+number is given out again, a program that has nothing to do with the job counts as the job's: it holds the lock
+and, once the job's time is over, it is stopped (a probe stopped an unrelated `sleep`). `stop()` signals one
+process group, so a program of the session that made a group of its own (`timeout` does) lives on while the lock
+is freed. And when a launcher puts `setsid nohup PROGRAM` in the background and returns at once, `run` can look
+while the child is still the shell, `setsid` or `nohup`: it misses the program, ends the job and frees the locks
+(9 of 20 tries in the reviewer's script).
+
+## Expected outcome
+A lock is held by, and a stop reaches, the programs of the job and no other; a job's detached program is seen
+however fast its launcher returns.
+
+## Proposed change
+- A holder's record carries the machine's boot id and the start time of the session's first program; a record
+  of another boot, or of a number that now belongs to a program started later, is a holder that is gone. A
+  program is stopped for a job only when it carries the job's mark.
+- `stop()` signals every program the session holds, and says how many were left.
+- `run` looks for the job's detached programs until none is in the middle of being started (a program of the job
+  whose command is a shell, `setsid` or `nohup` counts as not yet started), within a short limit.
+
+## Accepted when
+- One test for each line that fails on today's `locks.py`, with stand-in programs, started without the caller's
+  mark as the tests do since `2c0fabee`.
+- No test reads the machine's real emulators: the two that do today (the status test and one of the queue's)
+  get a stand-in, so the folder passes while a story check runs on the machine.
+- Every test of `agents/orchestrator/tests` passes three times in a row.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work

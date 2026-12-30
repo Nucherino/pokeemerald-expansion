@@ -1,0 +1,48 @@
+---
+id: TLS-133
+team: tools
+owner_team: engineering
+title: A replaced machine does not overwrite saved games, and a backup that fails is seen
+status: proposed
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
+evidence: agents/results/audit-dec30/audit/engineering.json, findings L-3 (partly), L-6 and appr-4 (confirmed) and the verifier's two "missed" of approval and launchers
+depends_on: TLS-132
+paths: agents/players/playthrough.py, agents/players/backup.py, agents/players/keep.sh, agents/players/fleet_machine.md, tests/tools_check.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py
+tokens: 0
+---
+
+## What
+On a machine that was replaced, the start line begins the games anew, and the next backup writes over the saved
+game and the session logs of the same names in `agents/saved_runs` (the old ones remain in git's history only).
+The keeper commits whatever is staged, pushes whichever branch is checked out, under a model's name and a
+session's link that are fixed in the script, and when its push is refused only a line in its log says so. And a
+game that is resumed keeps the ROM it began with, while the job's record names the ROM of today's build.
+
+## Expected outcome
+Saved games are not written over by a new game of the same name; a backup that cannot be pushed stops the batch
+or is reported where the caretaker looks; a resumed game's record names the ROM it really plays.
+
+## Proposed change
+`play()` refuses a run that has a saved game but no run folder and says how to restore it; `keep.sh` commits
+only the backup's paths, refuses `dev` and `master`, carries no fixed trailer, and leaves a file the brief tells
+the caretaker to look for when a push fails; a resumed run compares its ROM with the job's and refuses or
+records the difference.
+
+## Accepted when
+- Tests with stand-ins for each. No saved game of the repository is touched by the tests.
+- Before the next round of players.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
