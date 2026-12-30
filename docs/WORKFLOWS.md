@@ -409,7 +409,12 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
 - A job runs on a machine through `python3 agents/orchestrator/run_job.py ID --here` (the orchestrator's machine,
   this checkout's queue) or `… ID --slot N` (a pool machine, the queue as `dev` has it): it refuses a job that is
   not the queue's, is not whole, is held, is of another commit or another ROM; then it takes the locks, runs the
-  tool unchanged and writes the job's record. A pool machine's brief is `agents/orchestrator/WORKER.md`. No pool
+  tool unchanged and writes the job's record. With `--slot` the sections `spending`, `pool`, `job_kinds` and
+  `retired_profiles` of `agents/config/resources.yaml` come from `dev` as well, from the same fetch (a `dev`
+  without `retired_profiles` retires nothing, and one where it is anything but a list of names runs nothing);
+  `priorities`, the machine's own sections, and the locks with the job's time limit are the checkout's. With
+  `--here` all of it is this checkout's. A second run of a job that already runs on the machine is refused and
+  writes nothing. A pool machine's brief is `agents/orchestrator/WORKER.md`. No pool
   machine has run a job yet, and no players job has been run this way: a full game lasts longer than the two
   hours a cloud session's background command may last, and how a machine keeps `run_job.py` alive that long is
   not settled. That is the validation round's first step.

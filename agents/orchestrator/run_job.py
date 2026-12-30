@@ -3,6 +3,12 @@
     python3 agents/orchestrator/run_job.py ID --slot N     on a pool machine: the queue as the branch `dev` has it on GitHub
     python3 agents/orchestrator/run_job.py ID --here       on the orchestrator's machine: this checkout's own queue
 
+On a pool machine `dev` alone decides what may run: the queue, and from agents/config/resources.yaml the sections
+`spending` (the approval), `pool`, `job_kinds` (the kinds with their command patterns) and `retired_profiles` (DEVS),
+all as one fetch holds them; a `dev` with no `retired_profiles` retires nothing, and one where it is anything but a
+list of names runs nothing. `priorities`, the machine's own sections, and the locks a job takes with its time limit,
+are this checkout's. With --here all of it is.
+
 Nothing runs (exit 3, one line that says why) unless all of this holds:
 - the queue has the job, and its entry is whole (scheduler.py, `fault`: its kind, where it runs, its state, its
   tries, its commit and ROM, and a command that is one its kind may run, to the last word);
@@ -12,7 +18,8 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
 - the folders a game is made of, played with and checked with (SOURCES) are in this checkout exactly those of the
   job's commit, with nothing changed and nothing new in them, and the built ROM has the job's sha1; a file of the
   stored results that the command names (a simulator job's levels, shapes or options) is the commit's as well;
-- this try of the job has no record here yet.
+- this try of the job has no record here yet;
+- no run of the job is already under way on this machine. Such a second run writes nothing in the job's folder.
 
 Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). A job whose command
 leaves programs running (the players: `detached` in its kind) lasts until those have ended; it is not recorded as
@@ -29,13 +36,17 @@ is not settled.
 Where the record goes: agents/results/rounds/ROUND/jobs/ID/ when the job names its round, else agents/runs/jobs/ID/
 (not in git). With --here the job's start and end are also written into this checkout's queue. With --slot the
 queue is not written: the orchestrator records what happened (scheduler.py event) from the record a machine pushes.
+When a job ran here and the queue does not take its end, one line says so and names the record (exit 1).
 """
 import argparse
+import contextlib
+import fcntl
 import hashlib
 import json
 import subprocess
 import sys
 import threading
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -46,6 +57,7 @@ import scheduler  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 QUEUE = "agents/orchestrator/queue.json"
+DEVS = ("spending", "pool", "job_kinds", "retired_profiles")  # the sections of the settings that a pool machine takes from `dev`
 SOURCES = ["Makefile", "app", "tests", "agents/mcp", "agents/players", "agents/sim", "agents/config", "agents/orchestrator",
            "agents/tickets/ticket.py",  # every folder and file a job's command can run or read as a setting
            f":(exclude){QUEUE}", f":(exclude){job_auth.FILE}"]  # the two lists change while jobs run; they are read, not run
@@ -58,8 +70,8 @@ class No(Exception):
     """Why the job does not run."""
 
 
-def queue_on_dev() -> dict:
-    """The queue as `dev` has it on GitHub now."""
+def on_dev() -> tuple[dict, dict]:
+    """The queue as `dev` has it on GitHub now, and the sections DEVS of its settings, from the same fetch."""
     try:
         fetched = job_auth.git("fetch", "--quiet", "--no-tags", "origin", f"+refs/heads/{job_auth.BRANCH}:{job_auth.REF}")
     except subprocess.TimeoutExpired:
@@ -72,7 +84,21 @@ def queue_on_dev() -> dict:
         assert isinstance(data["jobs"], list) and all(isinstance(job, dict) for job in data["jobs"])
     except (ValueError, KeyError, TypeError, AssertionError, RecursionError):
         raise No(f"{QUEUE} on `{job_auth.BRANCH}` cannot be read as a queue") from None
-    return data
+    unread = f"{job_auth.RESOURCES} on `{job_auth.BRANCH}` cannot be read, so nothing says what may run here"
+    try:
+        shown = job_auth.git("show", f"{job_auth.REF}:{job_auth.RESOURCES}")
+        if shown.returncode:
+            raise No(f"`{job_auth.BRANCH}` has no {job_auth.RESOURCES}, so nothing says what may run here")
+        settings = conf.loads(shown.stdout, job_auth.RESOURCES)
+        assert isinstance(settings, dict)
+    except (ValueError, TypeError, AssertionError, RecursionError, subprocess.TimeoutExpired):
+        raise No(unread) from None
+    # retired_profiles may be left out, as scheduler.py reads it; without one of the others nothing runs. scheduler.py
+    # checks the shape of the others and goes through this one as it is, so a text or a mapping would retire nothing
+    retired = settings.get("retired_profiles", [])
+    if not isinstance(retired, list) or not all(isinstance(name, str) for name in retired):
+        raise No(f"{job_auth.RESOURCES} on `{job_auth.BRANCH}`: retired_profiles is not a list of names")
+    return data, {**{name: settings.get(name) for name in DEVS}, "retired_profiles": retired}
 
 
 def this_checkout(job: dict) -> None:
@@ -121,6 +147,32 @@ def folder_of(job: dict) -> Path:
     return REPO / (f"agents/results/rounds/{job['round']}/jobs/{job['id']}" if job.get("round") else f"agents/runs/jobs/{job['id']}")
 
 
+@contextlib.contextmanager
+def only_run(job: dict):
+    """No, when a run of the job is under way on this machine; otherwise none other starts until this one is left. A run
+    holds a file's lock from before it writes anything, also while it waits for the job's locks. The holders of those
+    locks say what a run that was killed left behind; past its limit that is for the locks to stop and take over."""
+    running = No("it already runs on this machine")
+    folder = locks.folder()
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / f"job-{job['id']}.lock", "w") as handle:
+        try:
+            fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            raise running from None
+        held = locks.Locks(REPO)
+        try:
+            with held.guarded():
+                holders = held.read()
+        except locks.LocksDamaged as damaged:
+            raise No(f"no locks: {damaged}") from None
+        for h in holders:
+            over = locks.started(h["pid"]) != h["started"] and h.get("until") is not None and time.time() > h["until"]
+            if h["job"] == job["id"] and locks.alive(h) and not over:
+                raise running
+        yield
+
+
 def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
     """Runs the checked job and returns its record, which is also written."""
     folder, attempt = folder_of(job), job["tries"] + 1
@@ -160,32 +212,44 @@ def main(arguments: list[str] | None = None) -> int:
     where.add_argument("--here", action="store_true")
     args = parser.parse_args(arguments)
     now, local = scheduler.now_text(), REPO / QUEUE
+    record = None
     try:
         settings = conf.load(REPO / "agents/config/resources.yaml")
-        if args.here:  # one writer of the queue at a time, from the read to the write: a second run of the job finds it running
-            with scheduler.locked(local):
-                queue = scheduler.Queue(scheduler.load(local), settings)
-                job = dict(checked(queue, args.job, None, now))
+        with contextlib.ExitStack() as claim:  # the job is this run's from before its first file to its last word
+            if args.here:  # one writer of the queue at a time, from the read to the write: a second run of the job finds it running
+                with scheduler.locked(local):
+                    queue = scheduler.Queue(scheduler.load(local), settings)
+                    job = dict(checked(queue, args.job, None, now))
+                    if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
+                        raise No(f"try {job['tries'] + 1} of it already has a record here")
+                    claim.enter_context(only_run(job))
+                    queue.event("started", job["id"], now)
+                    local.write_text(json.dumps(queue.data, indent=1) + "\n")
+            else:
+                data, devs = on_dev()
+                job = checked(scheduler.Queue(data, {**settings, **devs}), args.job, args.slot, now)
+                if job["kind"] not in (settings.get("job_kinds") or {}):  # the locks and the time limit are read here
+                    raise No(f"this checkout's {job_auth.RESOURCES} has no kind {job['kind']}, so its locks cannot be taken")
                 if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
                     raise No(f"try {job['tries'] + 1} of it already has a record here")
-                queue.event("started", job["id"], now)
-                local.write_text(json.dumps(queue.data, indent=1) + "\n")
-        else:
-            job = checked(scheduler.Queue(queue_on_dev(), settings), args.job, args.slot, now)
-            if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
-                raise No(f"try {job['tries'] + 1} of it already has a record here")
-        record = run(job, None if args.here else args.slot)
-        if args.here:  # read again: the queue may have had other changes while the command ran
-            with scheduler.locked(local):
-                queue = scheduler.Queue(scheduler.load(local), settings)
-                if record["state"] == "done":
-                    queue.event("done", job["id"], record["ended"])
-                else:
-                    queue.event("failed", job["id"], record["ended"], reason=f"{record['state']}, exit code {record['exit_code']}")
-                local.write_text(json.dumps(queue.data, indent=1) + "\n")
+                claim.enter_context(only_run(job))
+            record = run(job, None if args.here else args.slot)
+            if args.here:  # read again: the queue may have had other changes while the command ran
+                with scheduler.locked(local):
+                    queue = scheduler.Queue(scheduler.load(local), settings)
+                    if record["state"] == "done":
+                        queue.event("done", job["id"], record["ended"])
+                    else:
+                        queue.event("failed", job["id"], record["ended"], reason=f"{record['state']}, exit code {record['exit_code']}")
+                    local.write_text(json.dumps(queue.data, indent=1) + "\n")
     except (No, scheduler.No, conf.ConfError, OSError, ValueError, KeyError, TypeError) as why:
-        print(f"job {args.job!r} does not run: {why}", file=sys.stderr)
-        return REFUSED
+        if record is None:
+            print(f"job {args.job!r} does not run: {why}", file=sys.stderr)
+            return REFUSED
+        print(f"job {args.job!r} ran ({record['state']}, exit code {record['exit_code']}) and its record is "
+              f"{(folder_of(job) / ('record-try%d.json' % record['try'])).relative_to(REPO)}, but the queue did not take that it ended: {why}",
+              file=sys.stderr)
+        return 1
     print(f"{record['job']}: {record['state']} after {record['minutes']} minutes, exit code {record['exit_code']}; the record is "
           f"{(folder_of(job) / ('record-try%d.json' % record['try'])).relative_to(REPO)}")
     return 0 if record["state"] == "done" else 1

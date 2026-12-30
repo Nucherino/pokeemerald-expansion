@@ -1,0 +1,307 @@
+"""agents/orchestrator/run_job.py on a pool machine: what `dev` alone decides, a second run of a job that runs,
+and a last event the queue does not take. A made-up `dev` on a made-up origin, two made-up checkouts (the
+orchestrator's `desk`, which pushes `dev`, and the machine's `work`, which stays on the job's commit), and
+stand-in tools. Nothing is fetched from GitHub and nothing paid is started.
+
+    python3 -m unittest agents/orchestrator/tests/test_run_job.py
+"""
+import hashlib
+import json
+import os
+import re
+import signal
+import subprocess
+import sys
+import tempfile
+import time
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
+RESOURCES, QUEUE = "agents/config/resources.yaml", "agents/orchestrator/queue.json"
+PAST_YES = {"date": "2026-12-01", "words": "yes, run it"}  # run_job.py reads the machine's own clock
+NOT_APPROVED = "spending:\n  approved: false\n  marks: []\n"
+APPROVED = ('spending:\n  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "made up"\n  allowance_checked: "made up"\n'
+            '  marks: [1000000]\n  covers:\n    kinds: [script-check]\n    machines: 5\n    until: "2099-01-01T00:00:00Z"\n')
+# a made-up kind with a group of run folders, so that a job of it can be made to wait for its locks
+MADE_UP = ('  made-up:\n    priority: blocking-test\n    emulators: 0\n    cores: 1\n    groups: [sim]\n    minutes: 20\n    retries: 1\n'
+           '    needs_model: false\n    commands:\n      - start: [python3, tests/made_up.py]\n        rest: ""\n')
+WAITS = ("import pathlib, time\npathlib.Path('agents/runs').mkdir(exist_ok=True)\npathlib.Path('agents/runs/slow.txt').write_text('started')\n"
+         "until = time.monotonic() + 30\nwhile time.monotonic() < until and not pathlib.Path('agents/runs/release').exists():\n    time.sleep(0.05)\n")
+SLOW = ["python3", "tests/evidence_check.py"]
+
+
+def settings(spending: str = APPROVED, more_kinds: str = "") -> str:
+    """The real settings with a made-up spending approval, or none, and more made-up kinds."""
+    text = (REPO / RESOURCES).read_text()
+    text, found = re.subn(r"(?ms)^spending:\n.*?(?=^machine:)", spending, text)
+    assert found == 1 and "\njob_kinds:\n" in text
+    return text.replace("\njob_kinds:\n", "\njob_kinds:\n" + more_kinds).replace("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
+
+
+def retiring(*profiles: str) -> str:
+    """The settings with these as the retired tuning profiles; with none, without the key."""
+    block = "".join(["retired_profiles:\n", *(f"  - {name}\n" for name in profiles)]) if profiles else ""
+    text, found = re.subn(r"(?m)^retired_profiles:\n(?:  - .*\n)+", block, settings())
+    assert found == 1
+    return text
+
+
+def retired_written(block: str) -> str:
+    """The settings with this text in the place of the list of retired tuning profiles."""
+    text, found = re.subn(r"(?m)^retired_profiles:\n(?:  - .*\n)+", lambda _: block, settings())
+    assert found == 1
+    return text
+
+
+# what `dev` may not hold as retired_profiles: anything but a list of texts
+NOT_NAMES = {"a text": "retired_profiles: qqq\n", "the job's profile as a text": "retired_profiles: zzz_new\n",
+             "an empty text": 'retired_profiles: ""\n', "a mapping": "retired_profiles:\n  name: zzz_new\n",
+             "a list that holds a mapping": "retired_profiles:\n  - name: zzz_new\n", "a list that holds a number": "retired_profiles:\n  - 7\n",
+             "a list that holds a list": "retired_profiles:\n  - [zzz_new]\n", "a name and then a number": "retired_profiles: [zzz_old, 7]\n",
+             "nothing": "retired_profiles:\n", "null": "retired_profiles: null\n", "false": "retired_profiles: false\n",
+             "a number": "retired_profiles: 5\n"}
+
+
+class Made(unittest.TestCase):
+    def setUp(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name).resolve()
+        self.desk, self.work, self.origin = self.root / "desk", self.root / "work", self.root / "origin.git"
+        self.env = {**{k: v for k, v in os.environ.items() if not k.startswith("GIT_")}, "MONOTYPE_LOCKS": str(self.root / "locks"),
+                    "GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"}
+        subprocess.run(["git", "init", "-q", "--bare", "-b", "dev", str(self.origin)], check=True, env=self.env)
+        subprocess.run(["git", "init", "-q", "-b", "dev", str(self.desk)], check=True, env=self.env)
+        self.git(self.desk, "remote", "add", "origin", str(self.origin))
+
+    def game(self, resources: str) -> None:
+        """The job's commit, pushed to `dev` and checked out on the machine with its built ROM."""
+        for name in ("run_job.py", "scheduler.py", "locks.py", "conf.py", "job_auth.py"):
+            self.write(self.desk, f"agents/orchestrator/{name}", (HERE.parent / name).read_text())
+        self.write(self.desk, RESOURCES, resources)
+        self.write(self.desk, "tests/tools_check.py", "import pathlib\npathlib.Path('agents/runs').mkdir(exist_ok=True)\npathlib.Path('agents/runs/ran.txt').write_text('ran')\n")
+        self.write(self.desk, "tests/evidence_check.py", WAITS)
+        self.write(self.desk, "tests/made_up.py", "")
+        self.write(self.desk, "Makefile", "all:\n")
+        self.write(self.desk, "agents/tickets/ticket.py", "")
+        self.write(self.desk, "app/main.c", "int main(void) { return 0; }\n")
+        self.write(self.desk, ".gitignore", "app/pokeemerald.gba\nagents/runs/\n__pycache__/\n")
+        self.commit = self.push("the made-up game")
+        subprocess.run(["git", "clone", "-q", str(self.origin), str(self.work)], check=True, env=self.env)
+        self.write(self.work, "app/pokeemerald.gba", "a made-up ROM")
+
+    def write(self, checkout: Path, path: str, text: str) -> None:
+        (checkout / path).parent.mkdir(parents=True, exist_ok=True)
+        (checkout / path).write_text(text)
+
+    def git(self, checkout: Path, *words: str) -> str:
+        done = subprocess.run(["git", "-C", str(checkout), "-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false", *words],
+                              capture_output=True, text=True, env=self.env)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return done.stdout.strip()
+
+    def push(self, message: str) -> str:
+        self.git(self.desk, "add", "-A")
+        self.git(self.desk, "commit", "-q", "-m", message)
+        self.git(self.desk, "push", "-q", "origin", "HEAD:dev")
+        return self.git(self.desk, "rev-parse", "HEAD")
+
+    def job(self, name: str = "tools", **more) -> dict:
+        made = {"id": name, "kind": "script-check", "where": "pool", "commit": self.commit, "rom_sha1": hashlib.sha1(b"a made-up ROM").hexdigest(),
+                "command": ["python3", "tests/tools_check.py"], "key": name, "state": "assigned", "tries": 0, "slot": 3, "owner_yes": dict(PAST_YES), "history": []}
+        return {**made, **more}
+
+    def assign(self, *jobs: dict) -> None:
+        """The queue, onto `dev`."""
+        self.write(self.desk, QUEUE, json.dumps({"jobs": list(jobs)}, indent=1) + "\n")
+        self.push("the queue")
+
+    def line(self, *words: str) -> list[str]:
+        return [sys.executable, str(self.work / "agents/orchestrator/run_job.py"), *words]
+
+    def run_job(self, *words: str) -> subprocess.CompletedProcess:
+        return subprocess.run(self.line(*words), capture_output=True, text=True, env=self.env, timeout=60)
+
+    def start(self, command: list[str]) -> subprocess.Popen:
+        """A process that runs beside the test; its stand-in tool is let go and it is ended when the test ends."""
+        running = subprocess.Popen(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, env=self.env)
+        self.addCleanup(lambda: (self.write(self.work, "agents/runs/release", ""), running.kill(), running.wait()))
+        return running
+
+    def until(self, path: Path) -> None:
+        deadline = time.monotonic() + 30
+        while not path.exists() or not path.stat().st_size:  # a file is there before its text is
+            self.assertLess(time.monotonic(), deadline, f"{path} did not appear")
+            time.sleep(0.02)
+
+    def files(self, name: str) -> dict[str, bytes]:
+        return {path.name: path.read_bytes() for path in (self.work / f"agents/runs/jobs/{name}").glob("*")}
+
+
+class DevDecides(Made):
+    """A pool machine: the approval, the pool's settings and the kinds are `dev`'s, not the checkout's."""
+
+    def refused(self, why: str, *words: str) -> None:
+        done = self.run_job(*words or ("tools", "--slot", "3"))
+        self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+        self.assertIn(why, done.stderr)
+        self.assertFalse((self.work / "agents/runs/ran.txt").exists())
+        self.assertFalse((self.work / "agents/runs/jobs").exists())
+
+    def test_an_approval_taken_back_on_dev_stops_the_job(self) -> None:
+        self.game(settings(APPROVED))
+        self.write(self.desk, RESOURCES, settings(NOT_APPROVED))  # the machine stays on the job's commit, which says approved
+        self.assign(self.job())
+        self.refused("no spending approval is recorded")
+
+    def test_an_approval_only_the_checkout_holds_does_not_start_the_job(self) -> None:
+        self.game(settings(NOT_APPROVED))
+        self.write(self.work, RESOURCES, settings(APPROVED))
+        self.git(self.work, "commit", "-q", "-am", "an approval that `dev` never had")
+        self.assign(self.job(commit=self.git(self.work, "rev-parse", "HEAD")))
+        self.refused("no spending approval is recorded")
+
+    def test_an_approval_that_dev_holds_starts_the_job(self) -> None:
+        self.game(settings(NOT_APPROVED))
+        self.write(self.desk, RESOURCES, settings(APPROVED))
+        self.assign(self.job())
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["state"], "done")
+
+    def test_a_kind_that_only_the_checkout_defines_is_refused(self) -> None:
+        self.game(settings(more_kinds=MADE_UP))
+        self.write(self.desk, RESOURCES, settings())
+        self.assign(self.job(kind="made-up", command=["python3", "tests/made_up.py"]))
+        self.refused("'made-up' is not a kind of job")
+
+    def test_a_pattern_and_the_pool_are_as_dev_has_them(self) -> None:
+        self.game(settings())
+        narrowed = settings().replace("      - start: [python3, tests/tools_check.py]\n", "      - start: [python3, tests/other_check.py]\n")
+        self.write(self.desk, RESOURCES, narrowed)
+        self.assign(self.job())
+        self.refused("its command does not start as a script-check may")
+        smaller, found = re.subn(r"(?m)^  slots: 18 ", "  slots: 2 ", settings())
+        self.assertEqual(found, 1)
+        self.write(self.desk, RESOURCES, smaller)
+        self.push("a smaller pool")
+        self.refused("its slot is not one of the pool's slots")
+
+    def test_a_kind_whose_locks_the_checkout_does_not_know_is_refused(self) -> None:
+        self.game(settings())
+        self.write(self.desk, RESOURCES, settings(APPROVED.replace("[script-check]", "[script-check, made-up]"), MADE_UP))
+        self.assign(self.job(kind="made-up", command=["python3", "tests/made_up.py"]))
+        self.refused("this checkout's agents/config/resources.yaml has no kind made-up")
+
+    def test_a_profile_retired_only_on_dev_stops_the_job(self) -> None:
+        self.game(retiring("zzz_old"))
+        self.write(self.desk, RESOURCES, retiring("zzz_old", "zzz_new"))
+        self.assign(self.job(profile="zzz_new"))
+        self.refused("it uses the tuning profile zzz_new")
+
+    def test_a_profile_retired_only_in_the_checkout_does_not_stop_the_job(self) -> None:
+        self.game(retiring("zzz_new"))
+        self.write(self.desk, RESOURCES, retiring("zzz_old"))
+        self.assign(self.job(profile="zzz_new"))
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["state"], "done")
+
+    def test_a_dev_that_has_no_retired_profiles_retires_nothing(self) -> None:
+        self.game(retiring("zzz_new"))
+        self.write(self.desk, RESOURCES, retiring())
+        self.assign(self.job(profile="zzz_new"))
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["state"], "done")
+
+    def test_retired_profiles_on_dev_that_are_not_a_list_of_names_run_nothing(self) -> None:
+        self.game(settings())
+        self.assign(self.job(profile="zzz_new"))
+        for shape, block in NOT_NAMES.items():
+            with self.subTest(shape):
+                self.write(self.desk, RESOURCES, retired_written(block))
+                self.push(f"retired_profiles is {shape}")
+                self.refused("job 'tools' does not run: agents/config/resources.yaml on `dev`: retired_profiles is not a list of names")
+                self.assertFalse((self.root / "locks").exists())  # no lock was taken either
+
+    def test_dev_without_settings_that_can_be_read_runs_nothing(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        self.write(self.desk, RESOURCES, "spending:\n\tapproved: true\n")
+        self.push("settings with a tab")
+        self.refused("agents/config/resources.yaml on `dev` cannot be read")
+        (self.desk / RESOURCES).unlink()
+        self.push("no settings")
+        self.refused("`dev` has no agents/config/resources.yaml")
+
+
+class SecondRun(Made):
+    """A job that already runs on this machine: a second run of it writes nothing and takes nothing away."""
+
+    def refused_beside(self, name: str) -> None:
+        before = self.files(name)
+        self.assertEqual(list(before), ["still-running.json"])
+        second = self.run_job(name, "--slot", "3")
+        self.assertEqual((second.returncode, second.stdout, len(second.stderr.splitlines())), (3, "", 1), second.stderr)
+        self.assertIn(f"job '{name}' does not run: it already runs on this machine", second.stderr)
+        self.assertEqual(self.files(name), before)
+
+    def test_beside_a_running_one(self) -> None:
+        self.game(settings())
+        self.assign(self.job(command=SLOW))
+        first = self.start(self.line("tools", "--slot", "3"))
+        self.until(self.work / "agents/runs/slow.txt")
+        self.refused_beside("tools")
+        self.write(self.work, "agents/runs/release", "")
+        self.assertEqual(first.wait(timeout=60), 0)
+        self.assertEqual(sorted(self.files("tools")), ["record-try1.json"])
+        self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["state"], "done")
+
+    def test_beside_one_that_still_waits_for_its_locks(self) -> None:
+        self.game(settings(APPROVED.replace("[script-check]", "[made-up]"), MADE_UP))
+        self.assign(self.job(kind="made-up", command=["python3", "tests/made_up.py"]))
+        self.start([sys.executable, str(self.work / "agents/orchestrator/locks.py"), "run", "--job", "holder", "--kind", "made-up", "--", *SLOW])
+        self.until(self.work / "agents/runs/slow.txt")
+        first = self.start(self.line("tools", "--slot", "3"))
+        self.until(self.work / "agents/runs/jobs/tools/still-running.json")
+        self.refused_beside("tools")
+        self.write(self.work, "agents/runs/release", "")
+        self.assertEqual(first.wait(timeout=60), 0)
+
+    def test_beside_the_command_of_a_run_that_was_killed_until_its_limit_is_past(self) -> None:
+        self.game(settings())
+        self.assign(self.job(command=SLOW))
+        first = self.start(self.line("tools", "--slot", "3"))
+        self.until(self.work / "agents/runs/slow.txt")
+        first.send_signal(signal.SIGKILL)
+        first.wait()
+        self.refused_beside("tools")
+        holders = self.root / "locks/holders.json"
+        held = json.loads(holders.read_text())
+        holders.write_text(json.dumps([{**h, "until": 1} for h in held]))  # the job's limit is long past: the next run stops what is left
+        (self.work / "agents/runs/slow.txt").unlink()
+        second = self.start(self.line("tools", "--slot", "3"))
+        self.until(self.work / "agents/runs/slow.txt")
+        self.write(self.work, "agents/runs/release", "")
+        self.assertEqual(second.wait(timeout=60), 0)
+
+
+class LastEvent(Made):
+    def test_a_queue_that_refuses_the_last_event_is_told_apart_from_a_job_that_does_not_run(self) -> None:
+        self.game(settings())
+        self.write(self.desk, "tests/tools_check.py", "open('agents/orchestrator/queue.json', 'w').write('{\"jobs\": []}')\n")  # the job is gone when it ends
+        self.commit = self.push("a tool that empties the queue")
+        self.git(self.work, "pull", "-q")
+        self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(where="here", state="waiting", slot=None)]}))
+        done = self.run_job("tools", "--here")
+        self.assertEqual((done.returncode, done.stdout, done.stderr.count("\n")), (1, "", 1), done.stderr)
+        self.assertRegex(done.stderr, r"^job 'tools' ran \(done, exit code 0\) and its record is agents/runs/jobs/tools/record-try1\.json, "
+                                      r"but the queue did not take that it ended: the queue has no job tools")
+        self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["state"], "done")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -39,7 +39,9 @@ own agents is running: no cloud machine, no player, no simulator job.**
   tokens (a pool slot or model sessions), players and pool simulator jobs included, and the play line refuses
   because the approval does not cover players. A simulator job that runs on the orchestrator's own machine costs
   no tokens, so the approval does not bind it: it is held by its own dated yes of the owner alone. The five are counted within one
-  queue file, and each job still needs its own dated yes. On `dev` it is still false until the first landing.
+  queue file, and each job still needs its own dated yes. On `dev` it is still false until the first landing, and
+  a pool machine reads the approval, the pool's settings, the kinds and the retired profiles from `dev` (TLS-121):
+  until then no pool job runs.
 - **A rule that is easy to break.** A check's record that `dev` holds is a stored result (TLS-125): a second run
   of that check for the same commit writes the file again and the evidence check then refuses the push. Run only
   what is missing (`pre_push.py --only NAME`); TLS-147 will make the gate hold to it by itself.
