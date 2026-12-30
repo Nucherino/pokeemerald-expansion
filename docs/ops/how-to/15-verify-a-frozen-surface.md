@@ -2,8 +2,9 @@
 
 Show that what nobody may change was not changed. Two different things protect these files:
 
-- **Watched by a check, on every push:** [`tests/evidence_check.py`](../../../tests/evidence_check.py). Its
-  first lines and its lists (`FOLDERS`, `FILES`, `ALLOWED`, `PINNED`) say exactly what.
+- **Watched by a check:** [`tests/evidence_check.py`](../../../tests/evidence_check.py). Its first lines and its
+  lists (`FOLDERS`, `FILES`, `ALLOWED`, `PINNED`) say exactly what. The push gate does not run it: it asks every
+  push for the check's record ([`pre_push.py`](../../../agents/orchestrator/pre_push.py), `gate`).
 - **Frozen by the audit of Dec 30, for its own length:**
   [the ledger](../../../agents/results/audit-dec30/ledger.md), section 3, with a fingerprint for each surface.
 
@@ -24,13 +25,23 @@ git cat-file -t 68370714
 commit
 ```
 
+- `origin/dev` has been fetched. This prints its commit's id, which is different for you:
+
+```
+git rev-parse --verify origin/dev
+```
+
+```
+d5928b5788ae962e58021f9ac197312bcee04335
+```
+
 - Nothing is built for this guide. The ROM's row needs a ROM that is already there.
 
 ## Command or action
 
 | Surface | Command | Expected value recorded in | The check watches it |
 |---|---|---|---|
-| Stored results, saved games, calibration data, closed tickets | 1 | the script's compare commit | yes |
+| Stored results, saved games, calibration data, closed tickets | 1 | the audit's commit and `origin/dev` | yes |
 | The game's source, `app/` | 2 | ledger, section 3 | `sim.c`, `monotype_sim.h` only |
 | `app/Makefile` | 3 | ledger, section 3 | no |
 | The simulator's files | 1 and 3 | ledger, section 3 | yes |
@@ -71,8 +82,11 @@ grep '"rom_sha1"' agents/results/audit-dec30/baseline/checks/build.json
 Command 1:
 
 ```
-4135 stored files and 251 closed tickets against 68370714b7, 1 later records: 0 changed or missing
+compared with the audit's commit 68370714b7 and with origin/dev as last fetched, d5928b5788
+4135 stored files and 251 closed tickets against 68370714b7, 4191 stored files and 274 closed tickets against origin/dev d5928b5788, 1 later records: 0 changed or missing
 ```
+
+The id of `origin/dev` and the counts against it move with each fetch.
 
 Command 2: the first line prints the one difference the ledger records; the second prints nothing.
 
@@ -112,20 +126,34 @@ check's record under `agents/results/checks/` is for that record's commit.
   once that lands, the file no longer has the start value.
 - [The audit's risks](../../../agents/results/audit-dec30/risks.md): what is not held, path by path.
 - What the commands do not see:
-  - the evidence check does not watch new files, or files added after its compare commit (beyond `PINNED`);
+  - the evidence check does not watch a file that neither the audit's commit nor the fetched `origin/dev` holds
+    (beyond `PINNED`);
   - `agents/sim/` as a whole is not frozen by these fingerprints: only the files named above;
   - `git status` does not list files that git ignores.
 
 ## If it fails
 
-A value that differs, a listed path, or a line from `git status` that you cannot explain:
+A value that differs, a listed path, or a line from `git status` that you cannot explain. One case first: a
+branch that is behind the fetched `origin/dev` lacks what `dev` gained since, and command 1 reports that as
+missing or altered. It is not a fault of the stored files. If `git rev-list --count HEAD..origin/dev` does not
+print `0`, take `origin/dev` into your own branch and run command 1 again. For what is left:
 
 1. Stop. Do not restore, rewrite or regenerate the file, and do not edit the check or its lists.
 2. Check the ledger for an approved change (section 4) and its "Now" value.
 3. Report it as it is, with the command and its output. The orchestrator has a red check put right before
    anything else ([`CLAUDE.md`](../../../CLAUDE.md), rules 1 and 7).
 
-`not run: ...` from command 1 (exit code 3) is not a pass. The script names the command that fetches the history.
+`not run: ...` from command 1 (exit code 3) is not a pass. It has two messages; `WHY` stands for the script's
+reason:
+
+```
+not run: the audit's commit 68370714b7 is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.
+not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin`.
+```
+
+Deleting the ref and fetching write the clone's refs, which all its worktrees share. Where others work in the
+clone, tell the orchestrator first. A first line `no origin/dev in this clone: ...` means that only the audit's
+commit was compared, also with exit 0: run `git fetch origin`, then command 1 again.
 
 The repository defines no command that puts a changed frozen file back.
 
@@ -134,12 +162,14 @@ owner-gated work), not as an edit.
 
 ## Blast radius
 
-None: every command only reads. Building a ROM to get a fingerprint is not part of this guide
+None from the commands under "Command or action": each only reads. A fetch or a merge under "If it fails" changes
+your clone and your branch. Building a ROM to get a fingerprint is not part of this guide
 ([`CLAUDE.md`](../../../CLAUDE.md), rule 2: never rebuild while a simulation, a story check or a player runs).
 
 ## Rollback
 
-Nothing to roll back: the guide only reads.
+The commands under "Command or action" only read: nothing to roll back. The fetch and the merge under "If it
+fails" write to your clone and your branch; this guide defines no rollback for them.
 
 ## Escalation
 

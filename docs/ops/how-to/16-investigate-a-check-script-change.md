@@ -28,6 +28,7 @@ guard gate: a second party's word (--approve gate): the gate, its hook and this 
 guard check-scripts: a second party's word (--approve check-scripts): the scripts the checks run: ...
     agents/orchestrator/check_config.py
     agents/tickets/ticket.py
+    tests/evidence_check.py
     tests/tools_check.py
 ...
 ```
@@ -52,14 +53,19 @@ EOF
 gate
     agents/config/test-routing.yaml
     agents/orchestrator/pre_push.py
-...
+check-scripts
+    agents/orchestrator/check_config.py
+    agents/tickets/ticket.py
+    tests/evidence_check.py
+    tests/tools_check.py
 test-folders
     agents/orchestrator/tests/lost-slot.json
 ...
     agents/orchestrator/tests/test_tickets.py
 ```
 
-The guards and their paths are `guards` in [`test-routing.yaml`](../../../agents/config/test-routing.yaml).
+Which files show depends on what your branch changed. The guards and their paths are `guards` in
+[`test-routing.yaml`](../../../agents/config/test-routing.yaml).
 What a guard does not cover: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change".
 
 ### 2. Read the change (reads)
@@ -71,8 +77,8 @@ git diff --stat origin/dev HEAD -- tests/tools_check.py
 ```
 
 ```text
- tests/tools_check.py | 275 ++++++++...-
- 1 file changed, 274 insertions(+), 1 deletion(-)
+ tests/tools_check.py | 428 ++++++++...-
+ 1 file changed, 425 insertions(+), 3 deletions(-)
 ```
 
 Leave out `--stat` to read it. Ask of each part: does the check now refuse less? Look for a test taken out, a
@@ -101,10 +107,14 @@ python3 agents/tickets/ticket.py check
 ```
 
 ```text
-42 documents checked, 0 missing paths, 0 stale commands
-4135 stored files and 251 closed tickets against 68370714b7, 1 later records: 0 changed or missing
-324 tickets, 0 faults
+67 documents checked, 0 missing paths, 0 stale commands
+compared with the audit's commit 68370714b7 and with origin/dev as last fetched, d5928b5788
+4135 stored files and 251 closed tickets against 68370714b7, 4191 stored files and 274 closed tickets ...
+347 tickets, 0 faults
 ```
+
+The second script prints two lines. Its count line is cut here; it ends with
+`1 later records: 0 changed or missing`. The counts and the commit id of `origin/dev` differ over time.
 
 Do not run another check for a look. A check that plays the ROM starts emulators and takes locks.
 
@@ -123,7 +133,8 @@ second_parties: [owner, code-reviewer, qa-release]
 ### 5. The word (writes; a second party only)
 
 First: you are one of those names, you did not build the change, you have read the difference of every path
-step 1 prints, and the change is committed. Run it once for each guard `--list` names:
+step 1 prints, and the change is committed. Run it once for each guard `--list` names, but not for a word `dev`
+already holds (the look below):
 
 ```sh
 python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..." [--base REF]
@@ -133,7 +144,19 @@ It writes `agents/results/checks/<commit>/guard-NAME.json`: `guard`, `commit`, `
 `why`, `paths` and `recorded`. Commit it with the records. The script cannot know who typed `WHO`.
 
 The word is for one commit and the files it names. After another commit (other than one that adds only
-records) it is given again. A batch for `master` needs it once more, with `--base origin/master`.
+records) it is given again. A batch for `master` is asked again, counted from `master`
+(`--base origin/master`).
+
+**Before you write, look whether `dev` already holds this commit's word** (step 4 of
+[status](01-check-branch-and-gate-status.md) gives `<commit>`):
+
+```sh
+git ls-tree --name-only origin/dev agents/results/checks/<commit>/
+```
+
+No output means it holds nothing for this commit. If it lists `guard-NAME.json`, do not run `--approve` for that
+guard: the file is a stored record. With the paths this push changes, the word already counts. With other paths,
+report it to the orchestrator: that case cannot be done yet (ticket TLS-147 builds the way).
 
 ## Expected result
 
@@ -145,7 +168,8 @@ guard check-scripts: approved for ce3249f9d2 by qa-release, for
 The record is agents/results/checks/<commit>/guard-check-scripts.json
 ```
 
-The [gate's answer](12-triage-a-failed-push-gate.md) then has no `guard` line. The checks still need records.
+Once the word is committed, the [gate's answer](12-triage-a-failed-push-gate.md) has no `guard` line. The checks
+still need records.
 
 ## Evidence to inspect
 
@@ -163,19 +187,23 @@ The [gate's answer](12-triage-a-failed-push-gate.md) then has no `guard` line. T
 
 - `refused: a word on guarded files is given with ...`: the name is not a second party's, or the reason is empty.
 - `refused: ... touches no path of a guard named NAME ...`: the line says which guards the change asks for.
-- `its word is for other paths than the push changes ...`: another guarded file changed after the word. The
-  second party reads again and gives it again.
+- `its word is for other paths than the push changes ...`: the word was given against another start than the
+  push has (another `--base`, or an older `origin/dev`). The second party reads again and gives it with the
+  push's base, unless `dev` already holds that word file (step 5): then report it.
+- `... holds no second party's word for <commit> ...` although a word was given: it is for an earlier commit,
+  as when a later commit changed a guarded file, or it is not committed.
 - Two faults are open (ticket TLS-140). An empty `NAME` is not refused: the script runs the checks instead. A
   `--base` that Git does not know writes a word for every guarded file.
 
 ## Blast radius
 
-`--approve` writes one file. With it, the gate lets those files of that commit through.
+`--approve` writes one file. Once it is committed, the gate lets those files of that commit through.
 
 ## Rollback
 
 No rollback is defined for a word: the script has no option to withdraw one. A later `--approve` for the same
-guard and commit writes over the file. If a word looks wrong, tell the orchestrator before the push.
+guard and commit writes over the file, so never run one for a word `dev` holds (step 5). If a word looks wrong,
+tell the orchestrator before the push.
 
 ## Escalation
 

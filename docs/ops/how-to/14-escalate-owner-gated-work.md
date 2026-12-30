@@ -4,7 +4,8 @@ Bring the owner a decision that only the owner may make, and do not mistake some
 
 ## Preconditions
 
-- You have read [`CLAUDE.md`](../../../CLAUDE.md), "Who decides" and "Talking to the owner".
+- You have read [`CLAUDE.md`](../../../CLAUDE.md), "Who decides" and "Talking to the owner", and
+  [the ledger](../../../agents/results/audit-dec30/ledger.md), section 4.
 - Only the owner's word is a yes. The orchestrator asks for it and records it.
 - Only the orchestrator writes tickets, and only in the main checkout
   ([`agents/tickets/README.md`](../../../agents/tickets/README.md)).
@@ -29,7 +30,33 @@ Bring the owner a decision that only the owner may make, and do not mistake some
 sed -n '/^## Who decides/,/^## Rules for changes/p' CLAUDE.md
 ```
 
-It prints that section. If in doubt, ask.
+It prints that section. Then read the owner's list of what stays closed, in the ledger
+(`agents/results/audit-dec30/ledger.md`, section 4):
+
+```
+sed -n '/^### What stays closed/,/^- "Making game-design/p' agents/results/audit-dec30/ledger.md
+```
+
+```
+### What stays closed without the owner's approval (the brief of Dec 30, word for word)
+
+"The following operations are prohibited until the required explicit, dated owner approval is present and
+verified:"
+
+- "Running `fleet.sh play`."
+- "Starting cloud/player/simulator jobs."
+- "Running Phase 7 paid validation."
+- "Changing `.claude/settings.json`."
+- "Changing the `fleet.sh play` authorization rule."
+- "Modifying frozen game, ROM, simulator, calibration, saved-game, or stored-result surfaces."
+- "Enabling GitHub checks or changing branch protection."
+- "Authorizing a new player round."
+- "Making game-design decisions that are explicitly owner-gated."
+```
+
+This list is stricter than "tool fixes" in "Who decides", and wins where both apply: an item on it needs the
+owner's approval also when the change is a fix. The ledger's table in the same section holds the approvals given
+so far; an operation on the list that no row covers is closed. If in doubt, ask.
 
 2. Look at the ticket (`TLS-131` is an example):
 

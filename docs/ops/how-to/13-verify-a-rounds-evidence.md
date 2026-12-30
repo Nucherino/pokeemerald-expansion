@@ -7,7 +7,7 @@ evidence".
 ## Preconditions
 
 - You are at the repository's root, with `python3` and `git`. Anyone may run these commands.
-- The commit the evidence check compares with is in your clone:
+- The audit's commit, which the evidence check compares with, is in your clone:
 
 ```
 git cat-file -t 68370714
@@ -15,6 +15,17 @@ git cat-file -t 68370714
 
 ```
 commit
+```
+
+- `origin/dev` has been fetched. The check compares with it too, as last fetched. This prints its commit's id,
+  which is different for you:
+
+```
+git rev-parse --verify origin/dev
+```
+
+```
+d5928b5788ae962e58021f9ac197312bcee04335
 ```
 
 ## Command or action
@@ -51,7 +62,7 @@ GAP: not shown comparable: whether every game and job ran on one commit and one 
 1
 ```
 
-(Shortened at `...`: the end of one long line, and four `GAP` lines.)
+(Shortened at `...`: the end of one long line, and three `GAP` lines.)
 
 **Exit code 1 is the right answer for `r4`.** Nothing is missing, but no file records which commit and ROM the
 games ran on. Do not fill those facts in. An empty `missing` list is not a pass.
@@ -65,11 +76,12 @@ games ran on. Do not fill those facts in. An empty `missing` list is not a pass.
 Command 2:
 
 ```
-4135 stored files and 251 closed tickets against 68370714b7, 1 later records: 0 changed or missing
+compared with the audit's commit 68370714b7 and with origin/dev as last fetched, d5928b5788
+4135 stored files and 251 closed tickets against 68370714b7, 4191 stored files and 274 closed tickets against origin/dev d5928b5788, 1 later records: 0 changed or missing
 0
 ```
 
-The counts change only when the script's compare commit or its lists change.
+The id of `origin/dev` and the counts against it move with each fetch.
 
 ## Evidence to inspect
 
@@ -88,20 +100,28 @@ grep -E '"(complete|comparable)"' agents/results/rounds/r4/manifest.json
 
 - [`rounds.md`](../../../agents/results/rounds.md): the round's row, with what it cost and found.
 
-**What command 2 does not see.** It watches the files that existed at its compare commit, and a few named later
-ones. Round 4's folder is newer than that commit: this prints nothing.
+**What command 2 does not see.** It watches what the audit's commit and `origin/dev`, as last fetched, hold. A
+file that neither holds is not watched, but for those the script's `PINNED` list names (records written since the
+audit's commit, kept as they are). Round 4's files are held by `origin/dev`:
 
 ```
-git ls-tree -r --name-only 68370714 -- agents/results/rounds
+git ls-tree -r --name-only origin/dev -- agents/results/rounds
 ```
 
-For newer files, look for changes that are not committed, then for stored files that your own commits changed,
-removed, moved or turned into links since your branch left `origin/dev` (as last fetched). A moved file shows as
-`D` at its old path. In an unchanged checkout both print nothing.
+```
+agents/results/rounds/r4/interviews.json
+agents/results/rounds/r4/manifest.json
+agents/results/rounds/r4/round.json
+```
+
+To see what your checkout has of its own there, look for changes that are not committed, then for what your
+branch holds beyond the fetched `origin/dev` (added, changed or removed; commits of `dev` that are not yet pushed
+count too). A moved file shows as `D` and `A`. Where
+you have neither, both print nothing.
 
 ```
 git status --short -- agents/results agents/saved_runs
-git diff --no-renames --diff-filter=MDT --name-status origin/dev...HEAD -- agents/results agents/saved_runs
+git diff --no-renames --name-status origin/dev...HEAD -- agents/results agents/saved_runs
 ```
 
 ## If it fails
@@ -110,8 +130,32 @@ git diff --no-renames --diff-filter=MDT --name-status origin/dev...HEAD -- agent
 |---|---|
 | `MISSING` or `FAILED` lines, exit 1 | Report the lines as printed. Do not edit `round.json` or a job's record |
 | `refused:`, exit 2 | Read the reason; check the round's name |
-| `changed`, `missing` or another fault, then exit 1 | A stored file differs: guide 15, verify a frozen surface |
-| `not run: ...`, exit 3 | **Not run is not a pass.** The script names the command that fetches the history |
+| `changed`, `missing` or another fault, then exit 1 | First see below whether your branch is behind `origin/dev`. If it is not, a stored file differs: guide 15, verify a frozen surface |
+| `no origin/dev in this clone: compared with the audit's commit 68370714b7 only` | What was stored after the audit's commit is not watched, also with exit 0. Run `git fetch origin`, then the check again |
+| `not run: ...`, exit 3 | **Not run is not a pass.** See below |
+
+A branch that is behind the fetched `origin/dev` lacks what `dev` gained since. The check reports that as missing
+or altered. It is not a fault of the stored files. This counts the commits your branch lacks (`0`: not behind):
+
+```
+git rev-list --count HEAD..origin/dev
+```
+
+```
+0
+```
+
+If it is not 0, take `origin/dev` into your own branch and run the check again. What it still reports is a fault.
+
+Exit code 3 has two messages. `WHY` stands for the script's reason:
+
+```
+not run: the audit's commit 68370714b7 is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.
+not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin`.
+```
+
+Deleting the ref and fetching write the clone's refs, which all its worktrees share. Where others work in the
+clone, tell the orchestrator first.
 
 An example of `refused:` (there is no round `r9`):
 
@@ -125,12 +169,16 @@ refused: agents/results/rounds/r9/round.json is missing or does not describe the
 
 ## Blast radius
 
-None: with `--check`, `aggregate.py` writes nothing, and the evidence check only reads. The push gate also runs
-the evidence check on every push ([`test-routing.yaml`](../../../agents/config/test-routing.yaml), `always`).
+None from the commands under "Command or action": with `--check`, `aggregate.py` writes nothing, and the evidence
+check only reads. A fetch or a merge under "If it fails" changes your clone and your branch. The push gate does not
+run the evidence check: it asks every push for the check's record
+([`test-routing.yaml`](../../../agents/config/test-routing.yaml), `always`;
+[`pre_push.py`](../../../agents/orchestrator/pre_push.py), `gate`).
 
 ## Rollback
 
-Nothing to roll back: every command here only reads.
+The commands under "Command or action" only read: nothing to roll back. The fetch and the merge under "If it
+fails" write to your clone and your branch; this guide defines no rollback for them.
 
 ## Escalation
 
