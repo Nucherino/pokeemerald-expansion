@@ -61,8 +61,8 @@ If one is missing, stop: go to step 8 and say which.
    `ID: failed`, `ID: lock-timeout` or `ID: timed-out`. Go on to step 7 with each of these: a failed check is a
    result. When it prints `does not run` (for one, because `dev` does not hold the job, its kind or the approval
    that covers it yet), or your command was cut off before that line, go to step 8. Go to step 8 too when it prints
-   a line that starts with `job 'ID' ran` and says that its record could not be written: the command ran, there is
-   no record of the job to publish, and you do not run it again.
+   a line that starts with `job 'ID'` and says that the record could not be written: whether the command ran or
+   not, there is no record of the job to publish, and you do not run it again.
 7. **Publish.** `python3 agents/orchestrator/gate_parts.py publish --branch BRANCH --job ID`
    It must print a line that ends with `published on BRANCH as` and the id of a commit. It refuses a BRANCH that is
    not the one of the slot the job ran on. The record of a failed part is published like any other. A failed

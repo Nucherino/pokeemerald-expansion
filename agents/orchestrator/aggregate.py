@@ -34,8 +34,16 @@ A job's result files are those its command names after `--out` and `--summary` (
 and for a command that runs sim.py also the settings file sim.py writes beside its `--out` (the same name, ending in
 .json). The rules below hold for it as for the others.
 The manifest lists them for every job from its newest record: `results` with size and sha1, `missing_results` for
-one that is not there, is empty, cannot be read, or is not a file of the job's own folder (no other path is read or
-written). A job with a missing result file is listed as failed. From the branches, the records of all of them are taken
+one that is not there, is empty, cannot be read, is not a file of the job's own folder (no other path is read or
+written), or is not the file its record names. A job with a missing result file is listed as failed.
+run_job.py writes into the record of a try that ended as done the size and sha1 of the files the command left
+(`results`). Where the newest record has this field, a file here with other bytes than it names, or that it does not
+name, is also a fault of the round. Where it has none (every record from before the field), nothing shows that a file
+here is the one the machine wrote: a gap names the files, and it changes neither `complete`, `comparable` nor what
+--check says. With --from-branch, a file here that differs from the branch's is also a fault in the manifest that this
+run writes, where the branch has a record under the name of the newest one here (one with the same content counts only
+when it says done); a later run without --from-branch finds only what the record shows.
+From the branches, the records of all of them are taken
 first, and a job's result files only when the newest of its records here says `done` with exit code 0, and only from a branch
 that has that record as it is here. So what a try that did not end as done left behind is not taken, and does not
 stand in for a later try's files, also when the tries are collected by separate commands.
@@ -62,8 +70,12 @@ one from more than CALL_MINUTES after the last recorded end of its machine's gam
 machine with no players' row). Where one of those games records no end, the row is counted and a gap says so. A row
 of either table that is not whole (cut short: no newline after it, or not the header's number of fields) is in no
 total and is named. No file records a caretaker's tokens: they are `unknown`. A game no machine has a row for is counted from this
-checkout's table, under the machine `unknown`. One row on several machines is counted once, under them together; a
-run whose rows differ between machines, or that one machine names twice, is counted nowhere. A machine without rows
+checkout's table, under the machine `unknown`. One row on several machines is counted under them together, once, or as
+often as the one of them that holds a call most often holds it; a run for which the machines' rows give different
+`ktokens`, or that one machine names twice, is counted nowhere (rows that differ only in other columns count once).
+A machine is its branch, however it is written (X, origin/X, remotes/origin/X, refs/...): a REF that names no branch (a
+commit's id, X^{commit}, a tag) gives records and result files and no token rows. A REF whose token file would have a
+longer name than the file system allows is refused before anything is copied. A machine without rows
 and whatever is left out are gaps; none of them changes `complete`, `comparable` or what --check says. A round with
 no `machines`, no rows from a branch and no game that records a fact of its own has no `tokens`: it was stored
 before they were collected.
@@ -91,6 +103,7 @@ WRITES = ("--out", "--summary")  # the options of a job's command that name a fi
 SIM = "agents/sim/sim.py"  # its command also writes a settings file beside its --out, which the command does not name
 ASKED = ("mode", "seed", "skill", "healed", "teams", "replay", "after_loss", "levels", "levers")  # of a settings file: the setting; the rest is what it was fought with
 UNKNOWN = "unknown"
+NOT_ITS = "not the file its record names"
 HASHES = ("commit", "rom_sha1")  # the facts that say which game was played
 SHA = r"[0-9a-f]{40}"
 TOKENS = {"players": "agents/results/playthrough_runs.csv", "interviewers": "agents/results/interview_cost.csv"}  # as a machine's branch holds them
@@ -224,9 +237,21 @@ def bytes_of(path: Path) -> bytes | None:
         return None
 
 
-def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str]]:
-    """(the result files of a job's newest record that are there, with size and sha1; those that are not)."""
-    there, missing, records = [], [], records_of(folder)
+def recorded_results(record: Path) -> list | None:
+    """The `results` of a job's record, as run_job.py writes them: path, size and sha1 of each file its command left.
+    None for a record without the field; [] for one that holds no list there, and so names no file."""
+    try:
+        said = json.loads(record.read_text())["results"]
+    except (OSError, ValueError, KeyError, TypeError, RecursionError):
+        return None
+    return said if isinstance(said, list) else []
+
+
+def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str], list[str], bool]:
+    """(the result files of a job's newest record that are there, with size and sha1; those that are not; the files here
+    that are not the ones that record names, which the second list holds too; whether that record has `results`)."""
+    there, missing, other, records = [], [], [], records_of(folder)
+    said = recorded_results(records[-1]) if records else None
     own = folder.relative_to(root).as_posix()
     for word in named_results(records[-1], own) if records else []:
         if not own_file(word, root, own):
@@ -235,11 +260,17 @@ def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str]]:
             missing.append(word)
         elif (data := bytes_of(root / word)) is None:
             missing.append(f"{word} (cannot be read)")
-        elif not data:
-            missing.append(f"{word} (empty)")
         else:
-            there.append({"path": word, "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()})
-    return there, missing
+            found = {"path": word, "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()}
+            named = [one for one in said or [] if isinstance(one, dict) and one.get("path") == word]
+            if said is not None and (not named or any(one != found for one in named)):  # also a file emptied since
+                other.append(word)
+                missing.append(f"{word} ({NOT_ITS})")
+            elif not data:
+                missing.append(f"{word} (empty)")
+            else:
+                there.append(found)
+    return there, missing, other, said is not None
 
 
 def runs_in(settings_file: Path) -> list[dict] | str:
@@ -284,15 +315,20 @@ def tries_of(folder: Path) -> list[dict]:
     return tries
 
 
-def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], list[str], list[str], dict[str, set[str]]]:
+def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], list[str], list[str], dict[str, set[str]], list[str], list[str]]:
     """(the planned jobs with their tries and result files, the ids with no record, the ids whose newest try did not
-    end as done or whose result files are not all there, the ROMs each simulator job's settings file names)."""
-    jobs, missing, failed, roms = [], [], [], {}
+    end as done or whose result files are not all there, the ROMs each simulator job's settings file names, the faults
+    of files that are not the ones their record names, the gaps for files whose record names none)."""
+    jobs, missing, failed, roms, faults, gaps = [], [], [], {}, [], []
     planned = description.get("jobs", [])
     extra = sorted(p.name for p in (folder / "jobs").iterdir() if p.is_dir() and p.name not in planned) if (folder / "jobs").is_dir() else []
     for job_id in [*planned, *extra]:
         tries = tries_of(folder / "jobs" / job_id)
-        there, without = results_of(folder / "jobs" / job_id, root)
+        there, without, other, says = results_of(folder / "jobs" / job_id, root)
+        faults += [f"job {job_id}: {word} is {NOT_ITS}" for word in other]
+        if there and not says:
+            gaps.append(f"job {job_id}: its record names no `results`, so these files are not shown to be the machine's: "
+                        + ", ".join(Path(result["path"]).name for result in there))
         if job_id not in planned:
             state = "not planned"
         elif not tries:
@@ -311,7 +347,7 @@ def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], li
             entry["sim"] = runs_in(root / read[-1]) if read else UNKNOWN
             roms[job_id] = roms_in(root / read[-1]) if read else set()
         jobs.append(entry)
-    return jobs, missing, failed, roms
+    return jobs, missing, failed, roms, faults, gaps
 
 
 def shown(setting: str) -> str:
@@ -353,7 +389,19 @@ def setting_gaps(jobs: list[dict]) -> list[str]:
 
 def machine_name(ref: str) -> str:
     """A machine is its branch: the same name whether it is read here or as it was fetched."""
-    return re.sub(r"^(refs/(heads|remotes)/)?(origin/)?", "", ref)
+    return re.sub(r"^(refs/)?((heads|remotes)/)?(origin/)?", "", ref)
+
+
+def branch_of(root: Path, ref: str) -> str:
+    """The machine of a REF that names a branch, however it is written; "" for one that names none."""
+    full = subprocess.run(["git", "-C", str(root), "rev-parse", "--verify", "--quiet", "--symbolic-full-name", "--end-of-options", ref],
+                          capture_output=True, text=True).stdout.strip()
+    return machine_name(full) if full.startswith(("refs/heads/", "refs/remotes/")) else ""
+
+
+def token_file(machine: str) -> str:
+    """The name of the file a machine's token rows are kept in."""
+    return re.sub(r"[^A-Za-z0-9._-]", "_", machine.replace("/", "__")) + ".json"
 
 
 def of_round(run, description: dict) -> bool:
@@ -406,20 +454,23 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
     for path in files:
         try:
             data = json.loads(path.read_text())
-            assert isinstance(data["branch"], str)
+            unreadable = data.get("unreadable", [])
+            assert isinstance(data["branch"], str) and isinstance(unreadable, list)  # a file that is not whole is in no total
             held[data["branch"]] = {kind: [dict(row) for row in data[kind]] for kind in TOKENS}
-            broken[data["branch"]] = [str(where) for where in data.get("unreadable", [])]
+            broken[data["branch"]] = [str(where) for where in unreadable]
         except (OSError, ValueError, KeyError, TypeError, AssertionError, RecursionError):
             gaps.append(f"tokens/{path.name} cannot be read: its rows are in no total")
     if "machines" not in description:
         gaps.append("round.json names no `machines`, the branches the round's players ran on: a machine that sent no rows cannot be named")
-    counted, shared, unread = [], {}, []  # (kind, machine, family, tokens); machines -> rows they all hold; rows without a number
+    counted, shared, repeated = [], {}, {}  # (kind, machine, family, tokens); machines -> rows they all hold, once or more often
+    unread, unread_rows = [], 0  # the games and calls with a row that holds no number, and how many rows hold none
     sent = {kind: set() for kind in TOKENS}
 
-    def count(kind: str, of, model: str, tokens: int) -> None:
+    def count(kind: str, of, model: str, tokens: int, most: int = 1) -> None:
         owner = " and ".join(sorted(of))
         if len(of) > 1:
-            shared[owner] = shared.get(owner, 0) + 1
+            found = repeated if most > 1 else shared
+            found[owner] = found.get(owner, 0) + 1
         counted.append((kind, owner, model, tokens))
 
     runs = {}  # run -> machine -> its rows of the run
@@ -441,6 +492,7 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
         said = {machine: number(rows[0].get("ktokens")) for machine, rows in of.items()}
         if None in said.values():
             unread.append(run)
+            unread_rows += list(said.values()).count(None)
         elif len(set(said.values())) > 1:
             gaps.append(f"the players' rows of {run} differ between machines, and are counted nowhere: "
                         + ", ".join(f"{machine} says {said[machine]} thousand" for machine in sorted(said)))
@@ -482,9 +534,10 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
         sent["interviewers"].update(of)
         if number(tokens) is None:
             unread.append(f"the interviewer's call of {time}")
+            unread_rows += sum(of.values())
         else:
             unbounded += not all(until)
-            count("interviewers", of, UNKNOWN, number(tokens) * max(of.values()))
+            count("interviewers", of, UNKNOWN, number(tokens) * max(of.values()), max(of.values()))
 
     # A branch that holds only rows of an earlier round (a job's machine, say) is no machine of this one.
     machines = sorted({*map(machine_name, description.get("machines", [])), *sent["players"], *sent["interviewers"]})
@@ -496,10 +549,12 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
     if here:
         gaps.append(f"{len(here)} games have a players' token row only in this checkout's table: counted under the machine unknown")
     gaps += [f"{number_of} token rows are the same on {owner}: each is counted once, under them together" for owner, number_of in shared.items()]
+    gaps += [f"{number_of} interviewers' calls are on {owner}, more than once on one of them: each is counted under them together, as often as the one "
+             "that holds it most often holds it" for owner, number_of in repeated.items()]
     gaps += [f"{len(rows)} token rows of {where} are not whole (cut short, or not the header's number of fields) and are in no total: {', '.join(rows[:5])}"
              for where, rows in sorted(broken.items()) if rows]
     if unread:
-        gaps.append(f"{len(unread)} token rows hold no whole number of tokens and are in no total: {', '.join(unread[:5])}")
+        gaps.append(f"{unread_rows} token rows hold no whole number of tokens and are in no total: {', '.join(unread[:5])}")
     if any(kind == "interviewers" for kind, *_ in counted):
         gaps.append("the interviewers' rows name no model: their model family is unknown")
     if calls and not first:
@@ -528,7 +583,8 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
                          for machine in sorted({*machines, *(owner for _, owner, *_ in counted)})}}, gaps
 
 
-def collect(round_id: str, root: Path = REPO) -> dict:
+def collect(round_id: str, root: Path = REPO, *, differs: list[str] = ()) -> dict:
+    """The round's manifest. `differs`: what the --from-branch of this run found to differ (from_branches), each a fault."""
     folder = root / ROUNDS / round_id
     try:
         description = json.loads((folder / "round.json").read_text())
@@ -538,8 +594,9 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     except (OSError, ValueError, AssertionError, RecursionError):
         raise No(f"{ROUNDS}/{round_id}/round.json is missing or does not describe the round {round_id}") from None
     games, missing_games, faults = games_of(description, root)
-    jobs, missing_jobs, failed_jobs, job_roms = jobs_of(description, folder, root)
+    jobs, missing_jobs, failed_jobs, job_roms, job_faults, unshown = jobs_of(description, folder, root)
     failed_games = [g["name"] for g in games if g["files"]["missing"] or g["state"] != "done"]  # playing, parked, new, stuck: none of them is a finished game
+    faults += [*job_faults, *differs]
     faults += [f"{g['name']}: its status.json says type {g['type_in_status']}, and its folder's name says {g['type']}" for g in games if "type_in_status" in g]
     if not games and not missing_games and not description.get("jobs"):
         faults.append("the round plans no game and no job: there is nothing to be complete")
@@ -559,7 +616,7 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     if no_report:
         gaps.append(f"{len(no_report)} games have no row in agents/results/playthrough_runs.csv: {', '.join(no_report[:5])}")
     another_rom = other_roms(jobs, job_roms)
-    gaps += another_rom + setting_gaps(jobs)
+    gaps += another_rom + setting_gaps(jobs) + unshown
     tokens, token_gaps = tokens_of(description, folder, root, games)
     gaps += token_gaps
     commits, roms = ({row[fact] if is_hash(row[fact]) else UNKNOWN for _, row in compared} for fact in HASHES)
@@ -629,10 +686,11 @@ def on_branch(root: Path, ref: str, path: str) -> bytes | None:
     return subprocess.run(["git", "-C", str(root), "cat-file", "blob", entry.split()[2].decode()], capture_output=True, check=True).stdout
 
 
-def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
+def results_from_branch(round_id: str, ref: str, root: Path = REPO, *, differs: list[str] | None = None) -> list[str]:
     """Copies out of one branch the result files of the newest record here of each job (named_results), when that record
     says done and the branch has it as it is here. Returns what it did, line by line; a file that is here with other
-    bytes is kept."""
+    bytes is kept, and its line is also added to `differs`, also where the branch's record of that try has other
+    content than the one here."""
     base = f"{ROUNDS}/{round_id}/jobs"
 
     lines = []
@@ -641,7 +699,8 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]
         if not records:
             continue
         own, newest, done = f"{base}/{folder.name}", records[-1], says_done(tries_of(folder)[-1])
-        same_run = on_branch(root, ref, f"{own}/{newest.name}") == newest.read_bytes()
+        theirs = on_branch(root, ref, f"{own}/{newest.name}")  # the branch's record of that try
+        same_run = theirs == newest.read_bytes()
         for word in named_results(newest, own):
             if not own_file(word, root, own):
                 if same_run:
@@ -650,12 +709,14 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]
             data, target = on_branch(root, ref, word), root / word
             if data is None or target.is_file() and bytes_of(target) == data:
                 continue
-            if not same_run:
+            if not same_run and (theirs is None or not target.exists()):
                 lines.append(f"{ref}: {word} not taken: the branch does not have the job's newest record here ({newest.name})")
-            elif not done:
+            elif same_run and not done:
                 lines.append(f"{ref}: {word} not taken: the job's newest record here ({newest.name}) does not say done with exit code 0")
             elif target.exists():
                 lines.append(f"{ref}: {word} is here already with other content: kept as it is, not overwritten")
+                if differs is not None:
+                    differs.append(lines[-1])
             else:
                 target.write_bytes(data)
                 lines.append(f"{ref}: took {word}")
@@ -664,14 +725,15 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]
 
 def tokens_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
     """Keeps one branch's token rows of the round in the round's folder, in a file of its own. Returns what it did; a
-    file that is here already with other rows is kept (delete it to take the newer ones)."""
+    file that is here already with other rows is kept. Delete it to take the newer ones, and only before it is
+    committed: once `dev` holds it, it is a stored result that the evidence check holds to its bytes, and it stays."""
     try:
         description = json.loads((root / ROUNDS / round_id / "round.json").read_text())
         planned = [machine_name(machine) for machine in description.get("machines", [])]
         tags = description.get("games", {})
     except (OSError, ValueError, AttributeError, TypeError, RecursionError):
         return []  # collect() says what is wrong with round.json
-    name, lines, rows, broken = machine_name(ref), [], {}, []
+    name, lines, rows, broken = branch_of(root, ref), [], {}, []
     for kind, path in TOKENS.items():
         data = on_branch(root, ref, path)
         found = ([], []) if data is None else table_rows(data)
@@ -683,20 +745,39 @@ def tokens_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
     if broken:
         lines.append(f"{ref}: rows that are not whole, and in no total: {', '.join(broken[:5])}")
     if not any(rows.values()) and not broken:
-        return lines + ([f"{ref}: no token row of the round {round_id}"] if name in planned else [])
-    kept = f"{ROUNDS}/{round_id}/tokens/{re.sub(r'[^A-Za-z0-9._-]', '_', name.replace('/', '__'))}.json"
+        return lines + ([f"{ref}: no token row of the round {round_id}"] if (name or machine_name(ref)) in planned else [])
+    if not name:
+        return lines + [f"{ref}: its token rows are not taken: it names no branch, and a machine is its branch (name the branch, or make one here)"]
+    kept = f"{ROUNDS}/{round_id}/tokens/{token_file(name)}"
     target, text = root / kept, json.dumps({"branch": name, **rows, "unreadable": broken}, indent=1) + "\n"
     if target.exists():
-        return lines + ([] if bytes_of(target) == text.encode() else [f"{ref}: {kept} is here already with other rows: kept as it is, not overwritten"])
+        if bytes_of(target) == text.encode():
+            return lines
+        try:  # two branches can have one file name: a/b and a__b
+            here = json.loads(target.read_text())
+            other, same = here.pop("branch"), here == {**rows, "unreadable": broken}
+        except (OSError, ValueError, KeyError, TypeError, AttributeError, RecursionError):
+            other, same = name, False
+        if other == name:
+            return lines + [f"{ref}: {kept} is here already with other rows: kept as it is, not overwritten"]
+        return lines + [f"{ref}: {kept} is here already as the file of the branch {other!r}, with {'the same' if same else 'other'} rows: kept as it is, "
+                        f"and the rows of {name!r} are not kept beside it"]
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(text)
     return lines + [f"{ref}: took {len(rows['players'])} players' and {len(rows['interviewers'])} interviewers' token rows into {kept}"]
 
 
-def from_branches(round_id: str, refs: list[str], root: Path = REPO) -> list[str]:
+def from_branches(round_id: str, refs: list[str], root: Path = REPO, *, differs: list[str] | None = None) -> list[str]:
     """The records of every branch first, then the result files: these are judged by the newest record of all. Then each
-    branch's token rows."""
-    return [line for take in (from_branch, results_from_branch, tokens_from_branch) for ref in refs for line in take(round_id, ref, root)]
+    branch's token rows. No, before anything is copied, for a branch whose token file the file system cannot name.
+    `differs` gets the line of each result file here that differs from a branch's."""
+    longest = os.pathconf(root, "PC_NAME_MAX")
+    for ref in refs:
+        if (length := len(token_file(branch_of(root, ref)))) > longest:
+            raise No(f"{ref}: the file for its token rows would have a name of {length} characters, and this file system allows {longest}: nothing is copied")
+    lines = [line for ref in refs for line in from_branch(round_id, ref, root)]
+    lines += [line for ref in refs for line in results_from_branch(round_id, ref, root, differs=differs)]
+    return lines + [line for ref in refs for line in tokens_from_branch(round_id, ref, root)]
 
 
 def summary(manifest: dict) -> list[str]:
@@ -731,9 +812,10 @@ def main(arguments: list[str] | None = None) -> int:
     try:
         if args.check and args.from_branch:
             raise No("--check writes nothing, so it takes no --from-branch")
+        differs = []
         if args.from_branch:
-            print("\n".join(from_branches(args.round, args.from_branch)))
-        manifest = collect(args.round)
+            print("\n".join(from_branches(args.round, args.from_branch, differs=differs)))
+        manifest = collect(args.round, differs=differs)
     except No as why:
         print(f"refused: {why}", file=sys.stderr)
         return 2

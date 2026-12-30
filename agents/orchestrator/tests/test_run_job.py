@@ -1055,6 +1055,16 @@ class WhatGitShows(Made):
         self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(commit=tag, where="here", state="waiting", slot=None)]}))
         self.refused(why, "tools", "--here")
 
+    def test_the_id_of_a_tree_a_file_or_a_tag_of_a_tree_is_not_a_commit_that_is_missing(self) -> None:
+        self.game(settings())
+        tree = self.git(self.work, "rev-parse", "HEAD^{tree}")
+        self.git(self.work, "tag", "-a", "-m", "a made-up tag of a tree", "of-a-tree", tree)
+        for what, name, kind in (("a tree", tree, "tree"), ("a file", self.git(self.work, "rev-parse", "HEAD:app/main.c"), "blob"),
+                                 ("a tag of a tree", self.git(self.work, "rev-parse", "of-a-tree"), "tag")):
+            with self.subTest(what):
+                self.assign(self.job(commit=name))
+                self.refused(f"its commit {name[:10]} is the id of a {kind}, not of a commit: a job names the commit itself")
+
 
 class RecordNotWritten(Made):
     """The command ran and its record cannot be written. The tool puts something in the record's way itself."""
@@ -1087,6 +1097,171 @@ class RecordNotWritten(Made):
         self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(where="here", state="waiting", slot=None)]}))
         self.ran(self.run_job("tools", "--here"), "; the queue still has it as running")
         self.assertEqual(json.loads((self.work / QUEUE).read_text())["jobs"][0]["state"], "running")
+
+
+class NotStarted(Made):
+    """A record that cannot be written where the command was never started, or ends with a code the locks also give."""
+
+    def made(self, wait_minutes: str) -> None:
+        text = settings(APPROVED.replace("[script-check]", "[made-up]"), MADE_UP)
+        self.game(text.replace("  wait_minutes: 10 ", f"  wait_minutes: {wait_minutes} "))
+        self.assign(self.job(kind="made-up", command=["python3", "tests/made_up.py"]))
+
+    def in_the_way(self) -> None:
+        """A folder takes the record's place while the run goes on."""
+        self.until(self.work / "agents/runs/jobs/tools/still-running.json")
+        (self.work / "agents/runs/jobs/tools/record-try1.json").mkdir()
+
+    def waiting_run(self, env: dict) -> tuple[subprocess.Popen, subprocess.Popen]:
+        """(a job that holds the group, this job's run, which waits for it with its record's place taken)."""
+        holder = self.start([sys.executable, str(self.work / "agents/orchestrator/locks.py"), "run", "--job", "holder", "--kind", "made-up", "--", *SLOW])
+        self.until(self.work / "agents/runs/slow.txt")
+        run = subprocess.Popen(self.line("tools", "--slot", "3"), stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=env)
+        self.addCleanup(lambda: run.returncode is None and (run.kill(), run.communicate()))
+        self.in_the_way()
+        return holder, run
+
+    def said(self, run: subprocess.Popen, start: str) -> None:
+        out, err = run.communicate(timeout=60)
+        self.assertEqual((run.returncode, out), (1, ""), err)
+        self.assertIn(f"{start} agents/runs/jobs/tools/record-try1.json could not be written: ", err.splitlines()[-1])
+
+    def test_the_line_says_that_the_command_did_not_run_when_the_locks_were_not_had(self) -> None:
+        self.made("0.05")  # the wait gives up after three seconds
+        _, run = self.waiting_run(self.env)
+        self.said(run, "job 'tools' did not run its command (lock-timeout, exit code 74), and its record")
+
+    def test_and_when_the_command_could_not_be_started(self) -> None:
+        self.made("1")
+        (self.root / "bin").mkdir()
+        os.symlink(shutil.which("git"), self.root / "bin/git")  # git and no python3, so the command cannot be started
+        holder, run = self.waiting_run({**self.env, "PATH": str(self.root / "bin")})
+        self.write(self.work, "agents/runs/release", "")
+        self.assertEqual(holder.wait(timeout=60), 0)
+        self.said(run, "job 'tools' did not run its command (failed, exit code 127), and its record")
+
+    def test_a_command_that_ends_with_the_locks_own_code_did_run(self) -> None:
+        self.game(settings())
+        self.write(self.desk, "tests/tools_check.py", "import os, sys\nos.makedirs('agents/runs/jobs/tools/record-try1.json')\nsys.exit(74)\n")
+        self.commit = self.push("a tool that ends with 74")
+        self.git(self.work, "pull", "-q")
+        self.assign(self.job())
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual(done.returncode, 1)
+        self.assertIn("job 'tools' ran (lock-timeout, exit code 74), but its record", done.stderr)
+
+
+class RecordCanBeKept(Made):
+    """A job whose record cannot be kept does not start: the same line would run its command again."""
+
+    def refused(self, why: str, *words: str) -> None:
+        done = self.run_job(*words or ("tools", "--slot", "3"))
+        self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+        self.assertIn(f"job 'tools' does not run: its record agents/runs/jobs/tools/record-try1.json {why}", done.stderr)
+        self.assertFalse((self.work / "agents/runs/ran.txt").exists())
+
+    def link(self, path: str) -> None:
+        (self.work / path).parent.mkdir(parents=True, exist_ok=True)
+        os.symlink(self.root / "nowhere/at-all", self.work / path)
+
+    def test_a_link_to_nothing_in_the_records_place_stops_every_start(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        self.link("agents/runs/jobs/tools/record-try1.json")
+        for attempt in (1, 2):
+            with self.subTest(attempt):
+                self.refused("is a link, so it cannot be kept")
+
+    def test_a_file_that_cannot_be_made_beside_it_stops_the_job(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        (self.work / "agents/runs/jobs/tools/record-try1.json.part").mkdir(parents=True)
+        self.refused("cannot be kept: ")
+
+    def test_here_the_queue_is_left_as_it_was(self) -> None:
+        for shape in ("a link to nothing", "a file in the folder's place"):
+            with self.subTest(shape):
+                self.setUp()
+                self.game(settings())
+                self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(where="here", state="waiting", slot=None)]}))
+                before = (self.work / QUEUE).read_bytes()
+                if shape == "a link to nothing":
+                    self.link("agents/runs/jobs/tools/record-try1.json")
+                    self.refused("is a link, so it cannot be kept", "tools", "--here")
+                else:
+                    self.write(self.work, "agents/runs/jobs/tools", "")
+                    self.refused("cannot be kept: ", "tools", "--here")
+                self.assertEqual((self.work / QUEUE).read_bytes(), before)
+
+    def test_the_second_try_is_asked_about_its_own_record_and_a_cut_off_probe_does_not_stop_it(self) -> None:
+        self.game(settings())
+        self.assign(self.job(tries=1))
+        self.write(self.work, "agents/runs/jobs/tools/record-try1.json", "of the first try")
+        self.link("agents/runs/jobs/tools/record-try2.json")
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual(done.returncode, 3, done.stderr)
+        self.assertIn("record-try2.json is a link", done.stderr)
+        (self.work / "agents/runs/jobs/tools/record-try2.json").unlink()
+        self.write(self.work, "agents/runs/jobs/tools/record-try2.json.part", "left by a run that was cut off")
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(sorted(self.files("tools")), ["record-try1.json", "record-try2.json"])
+
+
+# a made-up kind that runs a stand-in for sim.py under its own name, and writes what sim.py writes
+AS_SIM = ('  made-results:\n    priority: blocking-test\n    emulators: 0\n    cores: 1\n    groups: [sim]\n    minutes: 20\n    retries: 1\n'
+          '    needs_model: false\n    commands:\n      - start: [python3, agents/sim/sim.py]\n'
+          '        rest: " --out agents/results/rounds/[a-z0-9/_.-]+[.]csv --summary agents/results/rounds/[a-z0-9/_.-]+[.]csv( [a-z]+)?"\n')
+STAND_IN_SIM = """import os, sys
+out, summary = sys.argv[sys.argv.index('--out') + 1], sys.argv[sys.argv.index('--summary') + 1]
+open(out, 'w').write('rows\\n')
+open(out[:-4] + '.json', 'w').write('settings\\n')
+if 'link' in sys.argv:
+    os.symlink('sim.csv', summary)
+elif 'none' not in sys.argv:
+    open(summary, 'w').write('table\\n')
+sys.exit(1 if 'fail' in sys.argv else 0)
+"""
+
+
+class ResultsInRecord(Made):
+    """The record of a try that ended as done holds the size and sha1 of each file its command left."""
+
+    def ran(self, name: str, *more: str) -> dict:
+        folder = f"agents/results/rounds/r1/jobs/{name}"
+        self.assign(self.job(name, kind="made-results", round="r1",
+                             command=["python3", "agents/sim/sim.py", "--out", f"{folder}/sim.csv", "--summary", f"{folder}/sum.csv", *more]))
+        done = self.run_job(name, "--slot", "3")
+        self.assertEqual(done.returncode, 1 if "fail" in more else 0, done.stderr)
+        return json.loads((self.work / folder / "record-try1.json").read_text())
+
+    def made(self) -> None:
+        self.game(settings(APPROVED.replace("[script-check]", "[script-check, made-results]"), AS_SIM))
+        self.write(self.desk, "agents/sim/sim.py", STAND_IN_SIM)
+        self.commit = self.push("the stand-in simulator")
+        self.git(self.work, "pull", "-q")
+
+    def result(self, name: str, file: str, text: bytes) -> dict:
+        return {"path": f"agents/results/rounds/r1/jobs/{name}/{file}", "bytes": len(text), "sha1": sha(text)}
+
+    def test_a_done_try_names_the_files_after_out_and_summary_and_the_settings_file(self) -> None:
+        self.made()
+        self.assertEqual(self.ran("whole")["results"], [self.result("whole", "sim.csv", b"rows\n"), self.result("whole", "sum.csv", b"table\n"),
+                                                        self.result("whole", "sim.json", b"settings\n")])
+
+    def test_a_file_that_is_not_there_or_is_a_link_is_not_listed(self) -> None:
+        self.made()
+        for name, more in (("without", "none"), ("linked", "link")):
+            with self.subTest(name):
+                self.assertEqual([r["path"].rsplit("/", 1)[1] for r in self.ran(name, more)["results"]], ["sim.csv", "sim.json"])
+                (self.work / "agents/results/rounds/r1/jobs" / name / "sum.csv").unlink(missing_ok=True)
+
+    def test_a_try_that_did_not_end_as_done_and_a_command_that_names_no_file_give_no_results(self) -> None:
+        self.made()
+        self.assign(self.job())  # first: a script-check runs only where nothing is new, and the other job leaves files
+        self.assertEqual(self.run_job("tools", "--slot", "3").returncode, 0)
+        self.assertNotIn("results", json.loads(self.files("tools")["record-try1.json"]))
+        self.assertNotIn("results", self.ran("failed", "fail"))
 
 
 class LastEvent(Made):

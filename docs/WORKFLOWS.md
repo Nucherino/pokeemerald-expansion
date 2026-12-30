@@ -746,10 +746,17 @@ plans. The file starts nothing.
   That is the validation round's first step.
   - Starts with `--slot` in one repository, worktrees included, take turns to fetch, and a fetch that ends with
     an error is tried once more. `run_job.py` also refuses an id that two entries of the queue have, and a file
-    that it compares and that is marked assume-unchanged or skip-worktree. A record that cannot be written ends
-    with a line that says the command ran (exit 1); with `--here` the queue then still has the job as running.
-    Not held: a checkout whose remote, refs, index, ignore rules or git settings were changed on purpose in
-    another way, and a job whose commit has an older `run_job.py`.
+    that it compares and that is marked assume-unchanged or skip-worktree. A job whose record cannot be kept does
+    not start (exit 3): the record's place is a link, or no file can be made and written in its folder. A record
+    that still cannot be written at the end gives one line that says whether the command ran (it did not where the
+    locks were not had in time, or it could not be started) and which file could not be written (exit 1); with
+    `--here` the queue then still has the job as running. Not held: a checkout whose remote, refs, index, ignore
+    rules or git settings were changed on purpose in another way, and a job whose commit has an older
+    `run_job.py`.
+  - The record of a try that ended as done also holds `results`: path, size and sha1 of each file the command
+    names after `--out` and `--summary`, and of the settings file that `sim.py` writes beside its `--out`. Only a
+    plain file of the job's own folder is read; one that is not there or cannot be read is not listed. A command
+    that names no such file gives no `results`.
   - For a job with `builds_on`, `run_job.py` writes the rows of the named files under the `--out` name before the
     start, unpacked, the header once and the files in the order named, and beside them the first file's settings
     file; the job's record names the files. Each named file needs beside it the settings file the simulator
@@ -808,7 +815,9 @@ records (`jobs/ID/record-tryN.json`, as `run_job.py` writes them), and writes `m
 each planned one that is missing as missing, and every fact that no file records as the word `unknown`. A game is
 done only when its status says `done` and its four files are there and not empty; a job only when its newest
 record says `done` with exit code 0; anything else (still playing, parked, stuck, cut short) is listed as failed
-with its state. It moves and changes no stored file.
+with its state. It moves and changes none of the files it reads, but it writes `manifest.json` over the one that is
+there: look at a stored round with `--check`. The stored manifest of `audit-dec30-sim` does not hold the gap line
+that a run now prints for its result files.
 A commit or a ROM's hash is 40 hex digits, the letters small as git writes them: anything else but `unknown`, in a
 game, a job's newest record or `round.json`, is a fault and is never compared. A round with a planned game or job
 missing is never `comparable: yes`. A run of the round that `playthrough_runs.csv` names more than once is a fault
@@ -821,25 +830,36 @@ command names after `--out` and `--summary` (a simulator job's two CSV files), a
 `sim.py` the settings file it writes beside its `--out` (the same name, ending in `.json`), under the same rules.
 A result file is taken only when it is a plain file of the job's own folder, the job's newest record says `done`
 with exit code 0, and the branch holds that record; a file that is here already is never overwritten: one with
-other bytes is reported and kept, and whoever collects decides what to do with it. The manifest lists for every
-job its `results` (path, size, sha1) and `missing_results`; a job with a result file that is missing, empty,
-cannot be read or is not a file of the job's own folder is listed as failed.
+other bytes is reported and kept, and whoever collects decides what to do with it. Such a file is also a fault
+in the manifest that this run writes, where the branch has a record under the name of the newest one here (one
+with the same content counts only when it says `done`); a later run without `--from-branch` finds only what the
+record shows. The manifest lists for every job its `results` (path, size, sha1) and `missing_results`; a job with
+a result file that is missing, empty, cannot be read, is not a file of the job's own folder or is not the file
+its record names is listed as failed. Where the newest record holds `results`, a file here with other bytes than
+it names, or that it does not name, is also a fault of the round, with and without `--from-branch`. Where that
+record has none, a gap names the files as not shown to be the machine's; it changes neither `complete`,
+`comparable` nor what `--check` says.
 
 **A round's tokens.** `--from-branch` also keeps each branch's token rows in the round's folder, in
 `tokens/NAME.json`: the rows of its `agents/results/playthrough_runs.csv` for the round's tags, and every row of
 its interviewer's table, `interview_cost.csv`. NAME is the branch's name without `origin/`: a `/` becomes `__`,
-and any other character that is not a letter A to Z, a digit, `.`, `_` or `-` becomes `_`. A token file that is
-here already is never overwritten: one with other rows is reported and kept, and newer rows are taken only when
-it is gone. Delete it for that only before it is committed. Once `dev` holds it, it is a stored result under
-`agents/results/`: the evidence check (`tests/evidence_check.py`) holds it to its bytes and reports one that is
-gone. It stays, and newer rows of that branch are not taken into it.
+and any other character that is not a letter A to Z, a digit, `.`, `_` or `-` becomes `_`. A branch is one
+machine however REF writes it (`X`, `origin/X`, `remotes/origin/X`, `refs/...`). A REF that names no branch (a
+commit's id, `X^{commit}`, a tag) gives the records and result files and no token rows. A REF whose token file
+would have a longer name than the file system allows is refused before anything is copied. Two branches can have
+one file name (`a/b` and `a__b`, or `x+y` and `x_y`): the second is reported and its rows are not kept. A token
+file that is here already is never overwritten: one with other rows is reported and kept, and newer rows are taken
+only when it is gone. Delete it for that only before it is committed. Once `dev` holds it, it is a stored result
+under `agents/results/`: the evidence check (`tests/evidence_check.py`) holds it to its bytes and reports one that
+is gone. It stays, and newer rows of that branch are not taken into it.
 
 The manifest's `tokens` totals the files in weighted tokens, for each machine and model family. A game's family
 is that of the model its `status.json` records; an interviewer's row names no model, so its family is `unknown`.
 
 - A game no machine has a row for is counted from this checkout's table, under the machine `unknown`; with no row
   there either, it is in no total. An interviewer's row that is only here is not counted.
-- A game or an interviewer's row that several machines hold is counted once, under them together. A game whose
+- A game that several machines hold is counted once, under them together; an interviewer's row that several hold
+  is counted under them together, as often as the one that holds it most often holds it. A game whose
   `ktokens` differ between machines, or that one machine names twice, is counted nowhere.
 - An interviewer's row names no round. One from before the round's first recorded start is left out, and so is
   one from more than 10 minutes after the last recorded end of its machine's games (of all the round's games, for
@@ -855,8 +875,7 @@ round whose `round.json` lists no `machines`, that has no token file and whose g
 Limits: `interview.py` writes the machine's local time and a game records UTC, so on a machine that is not set to
 UTC both time bounds are off by the difference. A table cut just after a newline reads as whole: a game lost that
 way still shows in a gap, an interviewer's row lost that way does not. An interviewer's row that one branch holds
-twice is counted twice. Two branches whose names give one file name (`x/y` and `x__y`, or `x+y` and `x_y`)
-share it, and the second is not taken.
+twice is counted twice.
 
 For a simulator job the manifest also lists under `sim` each run's configuration hash, ROM and setting from the
 settings file, or holds the word `unknown` there when the file is not there, cannot be read or does not say all

@@ -114,9 +114,12 @@ is the role [`qa-release`](../../../.claude/agents/qa-release.md), which checks 
 to look for the same things again. QA starts from the claims ("these tests pass", "this is refused"), runs the
 checks again in a checkout of its own, with the changes merged together, and compares. On record: the reviewer of
 a change to the script that gathers a round's results accepted it, with a note: when a result file already in the
-round's folder differs from the one of the machine that ran the work, the script only prints a line and lists no
-fault. QA then showed what follows: with that as the only problem, the round is still marked complete (ticket
-TLS-143, not built). A **round** is one piece of work by one team.
+round's folder differed from the one of the machine that ran the work, the script only printed a line and listed
+no fault. QA then showed what follows: with that as the only problem, the round was still marked complete. That
+became ticket TLS-143. Since its change, a job's **record**, the small file that says how the job ran, also names
+what each result file held, and a file that holds something else is a fault. A record made before the change
+names none of this, and the script says that such files are not shown to be the ones the job wrote. A **round** is
+one piece of work by one team.
 
 **What enforces it.** One rule of a script. A ticket has no field for QA. QA's verdict is a line in the ticket's
 Log, written by the orchestrator. Since December 30, 2026, `agents/tickets/ticket.py` moves a ticket to `complete`

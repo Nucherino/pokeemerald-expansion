@@ -81,7 +81,7 @@ first step of the validation round, which the owner starts. Until it is settled,
    emulators; it does not see everything, so the rule is yours to keep. Keep your own turns short and few.
 5. **When the line ends,** it prints the job's state (done, failed, lock-timeout, timed-out) and its record's path.
    If your command was cut off before the line ended, the job is not done: go to step 6 and say that, and do not
-   start it again. When the line says that the job ran and its record could not be written, there is no record to
+   start it again. When the line says that the job's record could not be written, there is no record to
    commit: go to step 6 with that line, and do not run the job again. Otherwise commit the record, then push it. Add
    the job's own folder with `-f`, the one the line's record path is in:
    `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a round (git ignores that

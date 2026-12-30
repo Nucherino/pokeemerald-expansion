@@ -32,7 +32,8 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
   of these files is marked assume-unchanged or skip-worktree, which would hide a change of it;
 - for a kind of job that says `reads: everything` in `job_kinds`, every tracked file is the job's commit's and nothing
   in the whole checkout is changed or new (whole_checkout says what is left out); another word there runs nothing;
-- this try of the job has no record here yet;
+- this try of the job has no record here yet, and one can be kept: the record's place is no link, and a file can be made
+  and written in its folder. A job whose record cannot be kept would run again for the same line;
 - each file that its `builds_on` names (a top-up's earlier results) is here, is no link and is reached through none, has
   the sha1 the job names (of the file as stored, packed or not), is the commit's, is unpacked where it is packed (.gz)
   and has the first one's header line; beside it lies the simulator's settings file (the same name, ending .json),
@@ -53,7 +54,9 @@ gives the job's own. A packed result's settings file has the name the plain one'
 The named files are only read. What an earlier try left under these two names is kept when it begins with these rows
 and these runs, so a retry has each row once and keeps what that try fought. The record has the job's `builds_on`: a
 file with such a record holds rows of earlier runs. A row that two named files both hold is written twice: to tell
-that two rows are one fight takes the simulator's key, and its readers count such a fight once.
+that two rows are one fight takes the simulator's key. The scripts of agents/sim/calibration/ count such a fight
+once; bands.py, fit.py, floor.py, gym_level.py and rival_shift.py read no row of the controlled mode, the only one
+a top-up runs in.
 
 A top-up runs in the controlled mode only: the last `--mode` of its command is `--mode controlled`, in these two words,
 and it names no `--config`, whose saved runs bring their own mode. As the last word for the mode, or anywhere for
@@ -68,7 +71,11 @@ leaves programs running (the players: `detached` in its kind) lasts until those 
 done before. Beside the record there is a file `still-running.json`, written again every minute while the job
 lasts and removed when it ends. The record says how the job ended: its exit code and one of the states done,
 failed, lock-timeout, timed-out. An exit code of 0 says the tool ended, not that its result is good: the
-collection reads the tool's own files.
+collection reads the tool's own files. The record of a try that ended as done also says which files the tool
+left: `results`, the size and sha1 of each file the command names after --out and --summary, and of the settings
+file sim.py writes beside its --out (the same name, ending .json), as they are when the record is written. Only a
+plain file of the job's own folder is read; one that is not there or cannot be read is not listed. A command that
+names no file gives no `results`.
 
 A players job (`fleet.sh play JOB=ID`) is also checked by job_auth.py, against the list of authorized jobs and the
 spending approval on `dev`. None has been run through this script on a real machine: a full game lasts longer than
@@ -79,8 +86,9 @@ Where the record goes: agents/results/rounds/ROUND/jobs/ID/ when the job names i
 (not in git). With --here the job's start and end are also written into this checkout's queue. With --slot the
 queue is not written: the orchestrator records what happened (scheduler.py event) from the record a machine pushes.
 When a job ran here and the queue does not take its end, one line says so and names the record (exit 1). A record
-that cannot be written is one line too (exit 1): the command ran, and which file could not be written; the queue is
-then not told that the job ended.
+that cannot be written is one line too (exit 1): whether the command ran (it did not where the locks were not had
+in time, or it could not be started), and which file could not be written; the queue is then not told that the job
+ended.
 """
 import argparse
 import contextlib
@@ -114,6 +122,7 @@ STILL_RUNNING_SECONDS = 60
 FETCH_AGAIN_SECONDS = 2  # a fetch that failed (another git may have been writing the ref) is tried once more, after this
 LIMITS = ("minutes", "emulators", "groups", "retries", "detached")  # what of a job's kind must be `dev`'s on a slot
 REFUSED = 3
+SIM = "agents/sim/sim.py"  # it also writes a settings file beside its --out, which its command does not name
 # What sim.py hashes into a run's `config`, and `config` is all it compares before it goes on with a result
 # (agents/sim/sim.py: settings_of() makes them, save_run() stops a controlled run under another one). Not imported: it
 # loads the emulators' helpers. test_run_job.py reads its text and fails when its settings are others than these.
@@ -127,7 +136,7 @@ class No(Exception):
 
 
 class Unwritten(Exception):
-    """The command ran and its record could not be written: the record, its file and why."""
+    """A job's record could not be written: the record, its file, why, and whether the command was started."""
 
 
 def git(*words: str) -> subprocess.CompletedProcess:
@@ -213,6 +222,8 @@ def whole_checkout(commit: str, reads, alive: str) -> None:
     """For a kind of job with the setting `reads`: No, unless every tracked file of the last commit here is as the job's
     commit has it and nothing is changed or new. Left out: the queue, the list of authorized jobs, and in the record
     folders the committed files that the job's commit does not have (the records of earlier jobs on this branch).
+    Not seen, because git does not show them: a new file that git ignores (a .gitignore, .git/info/exclude,
+    core.excludesFile), a new empty folder, and a changed mode where core.fileMode is false.
     `alive`: the job's own still-running.json, which the line names for what it is."""
     if reads != "everything":
         raise No(f"its kind's setting `reads` is {reads!r}, and only `everything` is defined")
@@ -233,10 +244,12 @@ def whole_checkout(commit: str, reads, alive: str) -> None:
 
 def this_checkout(job: dict, kind: dict) -> None:
     commit = job["commit"]
+    # asked first: a tree's or a file's id, or a tag of a tree, would else read as a commit that is not here. git peels a
+    # tag of a commit, so everything below would pass on the commit it names
+    if other := scheduler.not_a_commit(commit):
+        raise No(other)
     if git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
         raise No(f"this checkout does not have the job's commit {commit[:10]}")
-    if other := scheduler.not_a_commit(commit):  # git peels a tag, so everything below would pass on the commit it names
-        raise No(other)
     if "reads" in kind:  # more than the comparison of SOURCES below, which every kind still passes
         whole_checkout(commit, kind["reads"], f"{folder_of(job).relative_to(REPO)}/still-running.json")
     if git("diff", "--quiet", commit, "HEAD", "--", *SOURCES).returncode:
@@ -377,7 +390,9 @@ def earlier_rows(job: dict) -> tuple[bytes, bytes] | None:
 def put_earlier(job: dict, earlier: tuple[bytes, bytes] | None) -> None:
     """Writes earlier_rows() before the start: the rows under the name of the command's --out, in the job's own folder,
     and the settings file beside them, where sim.py looks for it. What an earlier try left there and begins with them is
-    kept; anything else, or a link, is No, and then neither is written and what is there is left as it is."""
+    kept; anything else, or a link, is No, and then neither is written and what is there is left as it is. A write that
+    fails by itself (a full disk) refuses the job too: the settings file, written first, may then be there, and a later
+    try keeps it."""
     if earlier is None:
         return
     rows, settings = earlier
@@ -416,6 +431,26 @@ def put_earlier(job: dict, earlier: tuple[bytes, bytes] | None) -> None:
             os.replace(part, path)
 
 
+def record_can_be_kept(job: dict) -> None:
+    """No, unless the record of this try can be written where it goes: without it the same line would run the command
+    again. A file is made and written beside the record's place and taken away, so that nothing is left behind."""
+    record = folder_of(job) / f"record-try{job['tries'] + 1}.json"
+    this = f"its record {record.relative_to(REPO)}"
+    if record.is_symlink():
+        raise No(f"{this} is a link, so it cannot be kept")
+    probe = record.with_name(f"{record.name}.part")
+    try:
+        record.parent.mkdir(parents=True, exist_ok=True)
+        probe.unlink(missing_ok=True)  # what a run that was cut off left
+        try:
+            with open(probe, "x") as file:
+                file.write("{}\n")  # a full disk lets a file be made and not written
+        finally:
+            probe.unlink(missing_ok=True)
+    except OSError as why:
+        raise No(f"{this} cannot be kept: {why}") from None
+
+
 @contextlib.contextmanager
 def only_run(job: dict):
     """No, when a run of the job is under way on this machine; otherwise none other starts until this one is left. A run
@@ -442,6 +477,43 @@ def only_run(job: dict):
         yield
 
 
+def results_of(job: dict) -> list[dict] | None:
+    """The record's `results`: path, size and sha1 of each file the command names after --out and --summary, and of the
+    settings file beside sim.py's --out. Only a plain file of the job's own folder is read, no link and reached through
+    none; one that is not there or cannot be read is left out. None for a command that names no file."""
+    command = job["command"]
+    named = [word for option, word in zip(command, command[1:]) if option in scheduler.WRITES]
+    if not named:
+        return None
+    if any(os.path.normpath(word) == SIM for word in command):
+        named += [os.path.splitext(word)[0] + ".json" for option, word in zip(command, command[1:]) if option == "--out"]
+    found = []
+    for word in dict.fromkeys(named):
+        path = REPO / word
+        with contextlib.suppress(OSError, ValueError):  # the command has ended: nothing here may cost its record
+            if path.parent == folder_of(job) and not linked(path) and path.is_file():
+                data = path.read_bytes()
+                found.append({"path": word, "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()})
+    return found
+
+
+@contextlib.contextmanager
+def noting_starts():
+    """A list that gets an entry when locks.run has started a command: it binds the session of a command it has
+    started to the job's locks, and binds nothing where it started none."""
+    began, bind = [], locks.Locks.bind
+
+    def noted(held, job: str, session: int, until: float | None = None) -> None:
+        began.append(session)
+        bind(held, job, session, until)
+
+    locks.Locks.bind = noted
+    try:
+        yield began
+    finally:
+        locks.Locks.bind = bind
+
+
 def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
     """Runs the checked job and returns its record, which is also written."""
     folder, attempt = folder_of(job), job["tries"] + 1
@@ -465,7 +537,8 @@ def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
     beat = threading.Thread(target=still_running, daemon=True)
     beat.start()
     try:
-        code = locks.run(job["id"], job["kind"], job["command"], root=REPO)
+        with noting_starts() as began:
+            code = locks.run(job["id"], job["kind"], job["command"], root=REPO)
     finally:
         ended.set()
         beat.join()
@@ -473,10 +546,12 @@ def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
             alive_file.unlink(missing_ok=True)
     record.update(ended=clock(), exit_code=code, state=STATES.get(code, "failed"))
     record["minutes"] = round(scheduler.minutes(record["ended"], record["started"]), 1)
+    if record["state"] == "done" and (left := results_of(job)) is not None:
+        record["results"] = left
     try:
         record_file.write_text(json.dumps(record, indent=1) + "\n")
-    except OSError as why:
-        raise Unwritten(record, record_file.relative_to(REPO), why) from None
+    except OSError as why:  # a command may end with one of locks.run's own codes: then it was started
+        raise Unwritten(record, record_file.relative_to(REPO), why, bool(began) or code not in (locks.LOCK_TIMEOUT, 2, 127)) from None
     return record
 
 
@@ -502,6 +577,7 @@ def main(arguments: list[str] | None = None) -> int:
                     earlier = earlier_rows(job)  # read before the queue says it runs, written only once it may
                     queue.event("started", job["id"], now)
                     put_earlier(job, earlier)
+                    record_can_be_kept(job)
                     local.write_text(json.dumps(queue.data, indent=1) + "\n")
             else:
                 data, devs, dev = on_dev()
@@ -513,6 +589,7 @@ def main(arguments: list[str] | None = None) -> int:
                     raise No(f"try {job['tries'] + 1} of it already has a record here")
                 claim.enter_context(only_run(job))
                 put_earlier(job, earlier_rows(job))
+                record_can_be_kept(job)
             record = run(job, None if args.here else args.slot)
             if args.here:  # read again: the queue may have had other changes while the command ran
                 with scheduler.locked(local):
@@ -523,8 +600,10 @@ def main(arguments: list[str] | None = None) -> int:
                         queue.event("failed", job["id"], record["ended"], reason=f"{record['state']}, exit code {record['exit_code']}")
                     local.write_text(json.dumps(queue.data, indent=1) + "\n")
     except Unwritten as lost:
-        ran, path, why = lost.args
-        print(f"job {args.job!r} ran ({ran['state']}, exit code {ran['exit_code']}), but its record {path} could not be written: {why}"
+        ran, path, why, started = lost.args
+        how = f"({ran['state']}, exit code {ran['exit_code']})"
+        said = f"ran {how}, but its record" if started else f"did not run its command {how}, and its record"
+        print(f"job {args.job!r} {said} {path} could not be written: {why}"
               + ("; the queue still has it as running" if args.here else ""), file=sys.stderr)
         return 1
     except (No, scheduler.No, conf.ConfError, OSError, ValueError, KeyError, TypeError) as why:
