@@ -135,8 +135,9 @@ The orchestrator starts it and decides what happens with what it finds.
 
 **The rule.** "A push that changes a guarded file needs a second party's word for exactly those files"
 ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change"). A **guarded file** is one that a
-check, or the gate, runs from. The **gate** is the script `agents/orchestrator/pre_push.py`, which decides whether
-a push may go. A **second party** is someone other than the builder, from a fixed list.
+check, or the gate, runs from, or one that decides whether a job that costs money may start. The **gate** is the
+script `agents/orchestrator/pre_push.py`, which decides whether a push may go. A **second party** is someone other
+than the builder, from a fixed list.
 
 **Without it.** A check is a program in the same repository as the work it judges. One push can change both: the
 work, and the check that would have refused it. The changed check then passes, and its pass says nothing. On
@@ -163,9 +164,12 @@ The tests `test_a_changed_guarded_script_needs_a_second_partys_word` and
 change before giving its word is a matter of that party.
 
 **Limits.** A guard covers the files it names, not what they import or run. A file that a check's command reaches
-without naming it is not caught. The files that decide whether a paid job may start are not guarded (ticket
-TLS-141, approved and not built). The gate runs on the machine that pushes, with that checkout's own scripts,
-which is the subject of the last rule on [page 3](3-machines-that-fail.md).
+without naming it is not caught. Since ticket TLS-141 the guard `approvals` names seven files that decide
+whether a job that costs money may start. It does not name all that starts players: `agents/players/batch.sh`
+and `agents/players/playthrough.py` still start them for whoever runs them by hand. What holds those two is what
+a session may run without asking a person, and who may start a session at all, not this guard. The gate runs on
+the machine that pushes, with that checkout's own scripts, which is the subject of the last rule on
+[page 3](3-machines-that-fail.md).
 
 A comparison: a student who may rewrite the answer key can pass any exam, so a change to the key needs a second
 teacher's signature. It stops fitting because this signature is a name in a file, which nothing proves.

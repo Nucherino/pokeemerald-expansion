@@ -1,7 +1,8 @@
 # Look into a change to a check's own script
 
 A changed check can pass what it should refuse, and its own pass then says nothing. So the gate guards the files
-a check runs from: a push that changes one needs a second party's word for exactly those files.
+a check runs from: a push that changes one needs a second party's word for exactly those files. The files that
+decide whether a job that costs money may start are guarded in the same way (guard `approvals`).
 
 **A test or a check is never changed only so that it passes.**
 

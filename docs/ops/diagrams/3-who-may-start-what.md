@@ -5,7 +5,7 @@
 flowchart TD
     OWN["owner: a dated yes<br/>(guide 14)"] --> ORC["orchestrator<br/>records it (writes)"]
     ORC --> SP["spending approval<br/>recorded: covers script-only<br/>kinds, 5 machines, until<br/>2026-12-31 19:00 UTC"]
-    P141{{"PROPOSED TLS-141<br/>(implementing, not built):<br/>a change needs a second<br/>party's word"}} -.->|"would add"| SP
+    G141["guard approvals (TLS-141):<br/>a push that changes it needs<br/>a second party's word"] -->|"guards"| SP
     ORC --> LIST["authorized jobs file:<br/>EMPTY (Dec 30)"]
     ORC --> Q["the queue:<br/>no file yet<br/>(guide 07)"]
 
@@ -39,7 +39,7 @@ flowchart TD
     ROLE["agent from<br/>a role file"] -.-x|"not offered"| START
 
     classDef prop fill:#fff8e1,stroke-dasharray:6 4
-    class P141,P132,P131,P129,P130 prop
+    class P132,P131,P129,P130 prop
 ```
 
 ## How to read it
@@ -71,8 +71,8 @@ dated yes. The owner's list of what stays closed still names player and simulato
 `agents/orchestrator/CHECKER.md`) or the orchestrator. Never type the play line to try it: an authorized job
 starts paid players.
 
-**The dashed boxes.** Each one waits, and none is built in this checkout: TLS-141 is `implementing`, TLS-129 is
-`approved`, and TLS-130, TLS-131 and TLS-132 are `proposed` (the board of Dec 30). There is no other dashed box.
+**The dashed boxes.** Each one waits, and none is built in this checkout: TLS-129 is `approved`, and TLS-130,
+TLS-131 and TLS-132 are `proposed` (the board of Dec 30). There is no other dashed box.
 
 **Starting sessions.** What a session is offered was measured, not promised. Every agent also has a shell, and a
 shell can run the `claude` program and the launchers. There a rule holds, not a lock.
@@ -104,7 +104,7 @@ the third prints nothing and the first prints `approved: true`.
 |---|---|---|---|
 | owner | orchestrator records it | only the owner's word is a yes | `CLAUDE.md`, "Who decides" |
 | orchestrator records it | spending approval | writes `spending` | `agents/config/resources.yaml`, `spending`; the ledger, section 4, O2 and O16 |
-| PROPOSED TLS-141 | spending approval | would add: a change to the approval needs a second party's word (implementing, not built) | `agents/tickets/open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md` |
+| guard `approvals` | spending approval | a push that changes it needs a second party's word | `agents/config/test-routing.yaml`, `guards`; `pre_push.py`, `unapproved` |
 | orchestrator records it | authorized jobs | writes a play job | `scheduler.py`, `authorize`; `job_auth.py`, first lines |
 | orchestrator records it | the queue | adds jobs | `scheduler.py`, first lines (`add`) |
 | settings.json | fleet.sh play | no arrow to run: a dotted cross, the file allows no command | `.claude/settings.json`, `permissions.allow` (empty); `agents/orchestrator/check_config.py`, rule `unasked` |

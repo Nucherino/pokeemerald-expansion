@@ -138,10 +138,10 @@ guard gate: a second party's word (--approve gate): the gate, its hook and this 
 Yours will differ. On a branch equal to `dev` it asks for few checks. Here the change alters the table of checks
 itself, so every check is asked.
 
-A **guard** is a list of files that the checks or the gate run from. A script that judges a change could be
-edited by that same change to approve it. So a change of a guarded file also needs the word of a **second
-party**: the owner (the person who decides about the game), a reviewer or QA (quality assurance), never the one
-who built the change.
+A **guard** is a list of files that need a second look: those the checks or the gate run from, and those that
+decide whether a job that costs money may start. A script that judges a change could be edited by that same
+change to approve it. So a change of a guarded file also needs the word of a **second party**: the owner (the
+person who decides about the game), a reviewer or QA (quality assurance), never the one who built the change.
 
 ## Step 5: a passed record
 

@@ -61,8 +61,9 @@ change, so that nobody excuses their own work. It is the owner, the reviewer (an
 did not build) or QA (quality assurance: another one, which checks merged work once more).
 
 The gate asks one more thing when a push changes a **guarded** file (the gate's own files, the scripts and test
-folders of the checks, and the files that say how the game is built and what each job may use): a second party's
-recorded word for those files, which the picture calls "vouched for".
+folders of the checks, the files that say how the game is built and what each job may use, and the files that
+decide whether a job that costs money may start): a second party's recorded word for those files, which the
+picture calls "vouched for".
 Without it the push is refused, also when every check passed. When this page was written (Dec 30) the guards were
 on a working branch and not yet on `dev`.
 

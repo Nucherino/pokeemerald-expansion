@@ -65,6 +65,16 @@ TOOLS_READS = [
     "app/include/constants/pokemon.h", "app/include/constants/species.h",  # mcp_server.py reads them when it is loaded
     "app/src/monotype/trials.c",  # the story check's trials, taken out of its source
 ]
+# What decides whether a job that costs money may start: the guard `approvals` holds these seven, no file beside them.
+APPROVALS = [
+    "agents/orchestrator/job_auth.py",  # reads the owner's dated yes
+    "agents/orchestrator/scheduler.py", "agents/orchestrator/run_job.py",  # the queue and the job runner
+    "agents/config/resources.yaml",  # the recorded spending approval
+    "agents/orchestrator/authorized_jobs.json",  # the authorized play jobs
+    ".claude/settings.json",  # the line that lets a command run unasked
+    "agents/players/fleet.sh",  # the play line
+]
+BESIDE_APPROVALS = ["agents/orchestrator/aggregate.py", "agents/players/fleet_machine.md", "agents/config/models.yaml"]
 # The rules as they were at d30a5046 (TLS-120), kept here because a shallow checkout does not hold that commit: no
 # tracked file asks for fewer checks than under these, the documents under agents/mcp/ excepted. A change that means
 # to ask for fewer changes this copy too and says why.
@@ -160,6 +170,12 @@ def needs(path: str, table: dict = TABLE) -> set[str]:
     return set(pre_push.needed([path], table)[0])
 
 
+def guards(path: str) -> set[str]:
+    """The guards a push that changes this path alone needs a word for, as the gate asks (git's listing is given)."""
+    with mock.patch.object(pre_push, "file_names", return_value=[path]):
+        return set(pre_push.guarded("HEAD", "HEAD", TABLE, TABLE))
+
+
 def imports(file: str) -> set[str]:
     """The repository's files that this file's import statements name."""
     own, out = str(PurePosixPath(file).parent), set()
@@ -223,6 +239,20 @@ class Routing(unittest.TestCase):
     def test_a_document_under_agents_mcp_asks_for_no_emulator_and_no_build(self) -> None:
         checks = needs("agents/mcp/README.md")
         self.assertEqual(sorted(name for name in checks if TABLE["checks"][name]["tier"] != "quick" or TABLE["checks"][name].get("needs_rom")), [])
+
+    def test_what_approves_a_paid_job_is_guarded_and_the_files_beside_it_are_not(self) -> None:
+        for path in [*APPROVALS, *BESIDE_APPROVALS]:
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertEqual("approvals" in guards(path), path in APPROVALS)
+
+    def test_the_spending_approval_needs_the_word_of_both_guards_that_name_it(self) -> None:
+        self.assertEqual(guards("agents/config/resources.yaml"), {"approvals", "gate-inputs"})
+
+    def test_a_makefile_that_gnu_make_reads_first_is_a_gate_input(self) -> None:  # none of the three exists today
+        for path in ("GNUmakefile", "makefile", "app/GNUmakefile"):
+            with self.subTest(path=path):
+                self.assertIn("gate-inputs", guards(path))
 
     def test_each_file_a_checks_script_imports_asks_for_that_check(self) -> None:
         missing = []
