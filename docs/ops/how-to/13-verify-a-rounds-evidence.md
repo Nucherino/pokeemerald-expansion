@@ -131,7 +131,7 @@ git diff --no-renames --name-status origin/dev...HEAD -- agents/results agents/s
 | `MISSING` or `FAILED` lines, exit 1 | Report the lines as printed. Do not edit `round.json` or a job's record |
 | `refused:`, exit 2 | Read the reason; check the round's name |
 | `changed`, `missing` or another fault, then exit 1 | First see below whether your branch is behind `origin/dev`. If it is not, a stored file differs: guide 15, verify a frozen surface |
-| `no origin/dev in this clone: compared with the audit's commit 68370714b7 only` | What was stored after the audit's commit is not watched. With no fault the check still ends with 0, but its last line says that it was not compared with `origin/dev`, and the push gate does not count the run. Run `git fetch origin dev:refs/remotes/origin/dev`, then the check again |
+| `no origin/dev in this clone: compared with the audit's commit 68370714b7 only` | What was stored after the audit's commit is not watched. With no fault the check still ends with 0, but its last line says that it was not compared with `origin/dev`, and the push gate does not count the run. Run `git fetch origin dev:refs/remotes/origin/dev`, then the check again. Where the last line goes on `after you remove by hand ...`, a packed ref below the name `origin/dev` is in the way of that fetch: remove what the line names first |
 | `not run: ...`, exit 3 | **Not run is not a pass.** See below |
 
 A branch that is behind the fetched `origin/dev` lacks what `dev` gained since. The check reports that as missing
@@ -147,17 +147,22 @@ git rev-list --count HEAD..origin/dev
 
 If it is not 0, take `origin/dev` into your own branch and run the check again. What it still reports is a fault.
 
-Exit code 3 has three messages. `WHY` stands for the script's reason and `ID` for the first ten characters of a
-commit's id:
+Exit code 3 has four messages. `WHY` stands for the script's reason, `ID` for the first ten characters of an
+object's id, `PATH` for a file of the repository and `XX/REST` for its object's file:
 
 ```
 not run: the audit's commit 68370714b7 is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.
-not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`.
-not run: refs/remotes/origin/dev names ID, and a tree of that commit is not in this clone or is damaged. Clone again, or try `git fetch --refetch origin`.
+not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Remove WHAT by hand, in the clone's .git (a worktree uses the main checkout's), then `FETCH`.
+not run: refs/remotes/origin/dev names ID, and a tree of that commit is not in this clone or is damaged. Clone again, or try `git fetch --refetch origin dev:refs/remotes/origin/dev` (it brings a missing object, not a damaged one).
+not run: git cannot read PATH (blob ID), which the check has to compare: the object is not in this clone or is damaged. Remove the file objects/XX/REST in the clone's .git if it is there, then `git fetch --refetch origin dev:refs/remotes/origin/dev`, or clone again. A fetch does not bring what only this clone had.
 ```
 
-Deleting the ref and fetching write the clone's refs, which all its worktrees share. Where others work in the
-clone, tell the orchestrator first.
+`WHAT` is what the script says to remove. `FETCH` is `git fetch origin dev:refs/remotes/origin/dev`, with
+`--refetch` where the object the ref names is lost. Where removing does not mend the fault (such as a
+`packed-refs` that may not be read), the line says `Put that right` in place of `Remove WHAT`.
+
+Removing what a line names, and fetching, change the clone's `.git`, which all its worktrees share. Where others
+work in the clone, tell the orchestrator first.
 
 An example of `refused:` (there is no round `r9`):
 
@@ -172,15 +177,15 @@ refused: agents/results/rounds/r9/round.json is missing or does not describe the
 ## Blast radius
 
 None from the commands under "Command or action": with `--check`, `aggregate.py` writes nothing, and the evidence
-check only reads. A fetch or a merge under "If it fails" changes your clone and your branch. The push gate does not
-run the evidence check: it asks every push for the check's record
+check only reads. A removal by hand, a fetch or a merge under "If it fails" changes your clone and your branch. The
+push gate does not run the evidence check: it asks every push for the check's record
 ([`test-routing.yaml`](../../../agents/config/test-routing.yaml), `always`;
 [`pre_push.py`](../../../agents/orchestrator/pre_push.py), `gate`).
 
 ## Rollback
 
-The commands under "Command or action" only read: nothing to roll back. The fetch and the merge under "If it
-fails" write to your clone and your branch; this guide defines no rollback for them.
+The commands under "Command or action" only read: nothing to roll back. The removal by hand, the fetch and the
+merge under "If it fails" write to your clone and your branch; this guide defines no rollback for them.
 
 ## Escalation
 

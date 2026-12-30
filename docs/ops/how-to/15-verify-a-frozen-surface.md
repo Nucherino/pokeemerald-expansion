@@ -145,19 +145,27 @@ print `0`, take `origin/dev` into your own branch and run command 1 again. For w
 3. Report it as it is, with the command and its output. The orchestrator has a red check put right before
    anything else ([`CLAUDE.md`](../../../CLAUDE.md), rules 1 and 7).
 
-`not run: ...` from command 1 (exit code 3) is not a pass. It has three messages; `WHY` stands for the script's
-reason and `ID` for the first ten characters of a commit's id:
+`not run: ...` from command 1 (exit code 3) is not a pass. It has four messages. `WHY` stands for the script's
+reason, `ID` for the first ten characters of an object's id, `PATH` for a file of the repository and `XX/REST`
+for its object's file:
 
 ```
 not run: the audit's commit 68370714b7 is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.
-not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`.
-not run: refs/remotes/origin/dev names ID, and a tree of that commit is not in this clone or is damaged. Clone again, or try `git fetch --refetch origin`.
+not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Remove WHAT by hand, in the clone's .git (a worktree uses the main checkout's), then `FETCH`.
+not run: refs/remotes/origin/dev names ID, and a tree of that commit is not in this clone or is damaged. Clone again, or try `git fetch --refetch origin dev:refs/remotes/origin/dev` (it brings a missing object, not a damaged one).
+not run: git cannot read PATH (blob ID), which the check has to compare: the object is not in this clone or is damaged. Remove the file objects/XX/REST in the clone's .git if it is there, then `git fetch --refetch origin dev:refs/remotes/origin/dev`, or clone again. A fetch does not bring what only this clone had.
 ```
 
-Deleting the ref and fetching write the clone's refs, which all its worktrees share. Where others work in the
-clone, tell the orchestrator first. A first line `no origin/dev in this clone: ...` means that only the audit's
-commit was compared, also with exit 0. With no fault the last line then says so in place of the count, and the
-push gate does not count the run: run `git fetch origin dev:refs/remotes/origin/dev`, then command 1 again.
+`WHAT` is what the script says to remove. `FETCH` is `git fetch origin dev:refs/remotes/origin/dev`, with
+`--refetch` where the object the ref names is lost. Where removing does not mend the fault (such as a
+`packed-refs` that may not be read), the line says `Put that right` in place of `Remove WHAT`.
+
+Removing what a line names, and fetching, change the clone's `.git`, which all its worktrees share. Where others
+work in the clone, tell the orchestrator first. A first line `no origin/dev in this clone: ...` means that only the
+audit's commit was compared, also with exit 0. With no fault the last line then says so in place of the count, and
+the push gate does not count the run: run `git fetch origin dev:refs/remotes/origin/dev`, then command 1 again.
+Where the last line goes on `after you remove by hand ...`, a packed ref below the name `origin/dev` is in the way
+of that fetch: remove what the line names first.
 
 The repository defines no command that puts a changed frozen file back.
 
@@ -166,14 +174,14 @@ owner-gated work), not as an edit.
 
 ## Blast radius
 
-None from the commands under "Command or action": each only reads. A fetch or a merge under "If it fails" changes
-your clone and your branch. Building a ROM to get a fingerprint is not part of this guide
+None from the commands under "Command or action": each only reads. A removal by hand, a fetch or a merge under "If
+it fails" changes your clone and your branch. Building a ROM to get a fingerprint is not part of this guide
 ([`CLAUDE.md`](../../../CLAUDE.md), rule 2: never rebuild while a simulation, a story check or a player runs).
 
 ## Rollback
 
-The commands under "Command or action" only read: nothing to roll back. The fetch and the merge under "If it
-fails" write to your clone and your branch; this guide defines no rollback for them.
+The commands under "Command or action" only read: nothing to roll back. The removal by hand, the fetch and the
+merge under "If it fails" write to your clone and your branch; this guide defines no rollback for them.
 
 ## Escalation
 

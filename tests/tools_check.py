@@ -10,6 +10,7 @@ import argparse
 import ast
 import contextlib
 import datetime
+import errno
 import fcntl
 import hashlib
 import importlib.util
@@ -21,6 +22,7 @@ import re
 import runpy
 import shutil
 import signal
+import stat
 import subprocess
 import sys
 import tempfile
@@ -1655,12 +1657,23 @@ class Evidence(Folder):
         do_as_told(line)
         compared_with_dev()
 
-    def not_run(self, why: str) -> None:
-        code, said = self.check()
+    DEV = "refs/remotes/origin/dev"
+    FETCH = "git fetch origin dev:refs/remotes/origin/dev"
+    REFETCH = "git fetch --refetch origin dev:refs/remotes/origin/dev"
+    THE_REF = f"the file {DEV} and its line in packed-refs, each if it is there"
+    BELOW = f"each line of packed-refs for a name below {DEV}/ and the folder logs/{DEV}, each if it is there"
+    FOLDER = f"the folder {DEV} with what it holds, {BELOW}"
+
+    def not_run_line(self, why: str, remove: str = THE_REF, fetch: str = FETCH) -> str:
+        return (f"not run: refs/remotes/origin/dev is there but cannot be read as a commit ({why}). Remove {remove} by "
+                f"hand, in the clone's .git (a worktree uses the main checkout's), then `{fetch}`.")
+
+    def not_run(self, why: str, remove: str = THE_REF, fetch: str = FETCH, folder: Path = None) -> str:
+        code, said = self.check(folder)
         self.assertEqual(code, 3, said)
-        self.assertEqual(said.splitlines(), [f"not run: refs/remotes/origin/dev is there but cannot be read as a commit "
-                                             f"({why}). Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`."])
+        self.assertEqual(said.splitlines(), [self.not_run_line(why, remove, fetch)])
         self.assertNotIn(": 0 changed or missing", said)  # the line the push gate reads a pass from
+        return said
 
     def ref_to_spoil(self) -> Path:
         """A made-up dev with a file only it holds deleted. Returns the ref's file, to be written by hand, as a damaged
@@ -1674,7 +1687,8 @@ class Evidence(Folder):
         for name in ("1" * 40, "0" * 40):
             with self.subTest(name=name):
                 ref.write_text(f"{name}\n")
-                self.not_run(f"the object it names, {name[:10]}, is not in this clone or is damaged")
+                self.not_run(f"the object it names, {name[:10]}, is not in this clone or is damaged",
+                             f"{self.THE_REF}, and the file objects/{name[:2]}/{name[2:]} if it is there", self.REFETCH)
 
     def test_origin_dev_names_what_is_not_a_commit(self) -> None:
         ref = self.ref_to_spoil()
@@ -1693,6 +1707,10 @@ class Evidence(Folder):
         ref.unlink()  # no ref at all: that alone goes on, and compares with the audit's commit
         self.passes()
 
+    def tree_line(self, dev: str) -> str:
+        return (f"not run: refs/remotes/origin/dev names {dev[:10]}, and a tree of that commit is not in this clone or is "
+                f"damaged. Clone again, or try `{self.REFETCH}` (it brings a missing object, not a damaged one).")
+
     def test_a_tree_of_dev_s_commit_is_missing(self) -> None:
         dev = self.made_up_dev()
         git(self.repo, "reset", "-q", "--soft", self.base)  # HEAD keeps its own trees
@@ -1705,9 +1723,7 @@ class Evidence(Folder):
                 try:
                     code, said = self.check()
                     self.assertEqual(code, 3, said)
-                    self.assertEqual(said.splitlines(), [f"not run: refs/remotes/origin/dev names {dev[:10]}, and a tree "
-                                                         "of that commit is not in this clone or is damaged. Clone "
-                                                         "again, or try `git fetch --refetch origin`."])
+                    self.assertEqual(said.splitlines(), [self.tree_line(dev)])
                 finally:
                     held.write_bytes(kept)
 
@@ -1720,7 +1736,7 @@ class Evidence(Folder):
             with self.subTest(held=held):
                 make()
                 try:
-                    self.not_run(f"refs/remotes/origin/dev {why}")
+                    self.not_run(f"refs/remotes/origin/dev {why}", self.FOLDER if held == "a folder" else self.THE_REF)
                 finally:
                     ref.rmdir() if held == "a folder" else ref.unlink()
         above = ref.parent
@@ -1731,7 +1747,7 @@ class Evidence(Folder):
             with self.subTest(above=held):
                 make()
                 try:
-                    self.not_run(f"refs/remotes/origin {why}")
+                    self.not_run(f"refs/remotes/origin {why}", "refs/remotes/origin")
                 finally:
                     above.unlink()
         self.passes()  # nothing left there
@@ -1754,10 +1770,10 @@ class Evidence(Folder):
         for line in spoilt:  # git passes over these
             with self.subTest(line=line):
                 packed.write_bytes(good.replace(f"{dev} {ref}\n", line).encode())  # the other refs stay
-                self.not_run("packed-refs has a line with its name, and git cannot read it")
+                self.not_run("packed-refs has a line with its name, and git cannot read it", "that line of packed-refs")
         packed.unlink()
         packed.symlink_to(self.root / "gone")
-        self.not_run("packed-refs is a link to nowhere")
+        self.not_run("packed-refs is a link to nowhere", "packed-refs")
 
     def test_a_link_to_nowhere_seen_from_a_worktree(self) -> None:
         ref = self.ref_to_spoil()
@@ -1789,6 +1805,229 @@ class Evidence(Folder):
         git(self.repo, "update-ref", "refs/remotes/origin/dev/x", "HEAD")
         git(self.repo, "pack-refs", "--all")  # a branch below the name, packed, is not the ref either
         self.passes()
+
+    # The advice of a line, in a clone of one branch, where a plain `git fetch origin` does not bring dev: what the
+    # line says is removed by hand is removed here, then the command it prints is run.
+
+    def clone_of_one_branch(self) -> tuple[Path, str]:
+        """A clone of the made-up repository's one branch, a commit past its dev, with the objects in files of their
+        own (a clone by path copies them so) and dev fetched. Returns (the clone, dev's commit)."""
+        dev = self.made_up_dev()
+        git(self.repo, "branch", "dev")
+        write(self.repo / "later", "later\n")
+        commit_all(self.repo)
+        shown = git(self.repo, "symbolic-ref", "--short", "HEAD").strip()
+        clone = self.root / "clone"
+        git(self.root, "clone", "-q", "--single-branch", "--branch", shown, str(self.repo), str(clone))
+        self.do_as_told(clone, f"`{self.FETCH}`")
+        self.compared(clone, dev)
+        return clone, dev
+
+    def do_as_told(self, clone: Path, line: str) -> None:
+        """Runs the fetch a line prints between backticks."""
+        subprocess.run(re.search("`(git fetch [^`]+)`", line)[1], shell=True, cwd=clone, env=GIT_ENV, check=True,
+                       capture_output=True)
+
+    def compared(self, clone: Path, dev: str) -> None:
+        code, said = self.check(clone)
+        self.assertEqual(code, 0, said)
+        self.assertIn(f"against origin/dev {dev[:10]}", said)
+        self.assertIn(": 0 changed or missing", said)
+
+    @staticmethod
+    def object_of(clone: Path, name: str) -> Path:
+        return clone / ".git/objects" / name[:2] / name[2:]
+
+    def remove_below(self, clone: Path) -> None:
+        packed = clone / ".git/packed-refs"
+        if packed.exists():
+            packed.write_text("".join(line for line in packed.read_text().splitlines(True) if f" {self.DEV}/" not in line))
+        shutil.rmtree(clone / ".git/logs" / self.DEV, ignore_errors=True)
+
+    def test_a_blob_the_check_has_to_compare_is_missing(self) -> None:
+        clone, dev = self.clone_of_one_branch()
+        # a file that may grow and a ticket with a line more, which are read; then a clone as it was checked out, where
+        # dev's rounds.md is what the last commit holds and is read to be compared with the audit's
+        for path, more in (("agents/results/rounds.md", "| four |\n"), (self.LATER, "- seen again\n"),
+                           ("agents/results/rounds.md", "")):
+            for held in (None, b"junk"):
+                with self.subTest(path=path, more=more, held=held):
+                    name = git(clone, "rev-parse", f"{dev}:{path}").strip()
+                    before = (clone / path).read_text()
+                    write(clone / path, before + more)
+                    lost = self.object_of(clone, name)
+                    lost.unlink()
+                    if held:
+                        lost.write_bytes(held)
+                    code, said = self.check(clone)
+                    self.assertEqual(code, 3, said)
+                    self.assertEqual(said.splitlines(), [
+                        f"not run: git cannot read {path} (blob {name[:10]}), which the check has to compare: the object "
+                        f"is not in this clone or is damaged. Remove the file objects/{name[:2]}/{name[2:]} in the "
+                        f"clone's .git if it is there, then `{self.REFETCH}`, or clone again. A fetch does not bring what "
+                        "only this clone had."])
+                    lost.unlink(missing_ok=True)
+                    self.do_as_told(clone, said)
+                    self.compared(clone, dev)
+                    write(clone / path, before)
+
+    def test_a_tree_of_dev_s_commit_comes_back_with_the_command_named(self) -> None:
+        clone, dev = self.clone_of_one_branch()
+        self.object_of(clone, git(clone, "rev-parse", f"{dev}:agents/results/rounds").strip()).unlink()
+        git(clone, "reset", "-q", "--soft", "HEAD")
+        code, said = self.check(clone)
+        self.assertEqual((code, said.splitlines()), (3, [self.tree_line(dev)]))
+        self.do_as_told(clone, said)
+        self.compared(clone, dev)
+
+    def check_within(self, folder: Path, seconds: int = 10) -> tuple[int, str]:
+        """As `check`, with a time limit of its own: a check that waits fails this test, not the run."""
+        run = subprocess.Popen([sys.executable, "tests/evidence_check.py"], cwd=folder, env=GIT_ENV, text=True,
+                               stdout=subprocess.PIPE, stderr=subprocess.PIPE, start_new_session=True)
+        try:
+            said, errors = run.communicate(timeout=seconds)
+        except subprocess.TimeoutExpired:
+            os.killpg(run.pid, signal.SIGKILL)  # the git that waits goes with it
+            run.communicate()
+            self.fail(f"the check has not ended after {seconds} seconds")
+        self.assertEqual(errors, "")
+        return run.returncode, said
+
+    def test_a_pipe_a_socket_or_a_device_where_origin_dev_should_be(self) -> None:
+        clone, dev = self.clone_of_one_branch()
+        ref, packed, pipe = clone / ".git" / self.DEV, clone / ".git/packed-refs", self.root / "pipe"
+        os.mkfifo(pipe)
+        for held, at, make, why in (
+                ("a pipe", ref, lambda: os.mkfifo(ref), "is a named pipe"),
+                ("a link to a pipe", ref, lambda: ref.symlink_to(pipe), "is a named pipe"),
+                ("a socket", ref, lambda: os.mknod(ref, stat.S_IFSOCK | 0o600), "is a socket"),
+                ("a device", ref, lambda: ref.symlink_to(os.devnull), "is a device"),
+                ("a pipe for packed-refs", packed, lambda: os.mkfifo(packed), "is a named pipe")):
+            with self.subTest(held=held):
+                at.unlink(missing_ok=True)
+                make()
+                name = self.DEV if at == ref else "packed-refs"
+                code, said = self.check_within(clone)
+                self.assertEqual(code, 3, said)
+                self.assertEqual(said.splitlines(),
+                                 [self.not_run_line(f"{name} {why}", self.THE_REF if at == ref else "packed-refs")])
+                at.unlink()
+                self.do_as_told(clone, said)
+                self.compared(clone, dev)
+
+    def test_a_folder_where_origin_dev_should_be_is_removed_as_the_line_says(self) -> None:
+        clone, dev = self.clone_of_one_branch()
+        ref = clone / ".git" / self.DEV
+
+        def below(pack: bool) -> None:
+            git(clone, "update-ref", "-d", self.DEV)
+            git(clone, "update-ref", f"{self.DEV}/x", "HEAD")
+            if pack:
+                git(clone, "pack-refs", "--all")
+                ref.mkdir(exist_ok=True)
+
+        def empty() -> None:
+            ref.unlink()
+            ref.mkdir()
+
+        for held, make in (("a branch below it", lambda: below(False)), ("a packed one and a folder", lambda: below(True)),
+                           ("an empty folder", empty)):
+            with self.subTest(held=held):
+                make()
+                said = self.not_run(f"{self.DEV} is a folder", self.FOLDER, folder=clone)
+                shutil.rmtree(ref)
+                self.remove_below(clone)
+                self.do_as_told(clone, said)
+                self.compared(clone, dev)
+
+    def test_a_packed_branch_below_origin_dev_is_named_with_the_command(self) -> None:
+        clone, dev = self.clone_of_one_branch()
+        git(clone, "update-ref", "-d", self.DEV)
+        git(clone, "update-ref", f"{self.DEV}/x", "HEAD")
+        git(clone, "pack-refs", "--all")  # no folder is left where the ref would be
+        code, said = self.check(clone)
+        self.assertEqual(code, 0, said)
+        self.assertTrue(said.splitlines()[-1].endswith(f"brings the comparison, after you remove by hand {self.BELOW}"), said)
+        self.remove_below(clone)
+        self.do_as_told(clone, said)
+        self.compared(clone, dev)
+
+    def test_a_packed_refs_that_may_not_be_read_is_not_to_be_removed(self) -> None:
+        self.made_up_dev()
+        spec = importlib.util.spec_from_file_location("evidence_checked", self.script)
+        checked = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checked)
+        # stood in for: a run as root may read every file
+        with mock.patch.object(Path, "read_bytes", side_effect=PermissionError(errno.EACCES, "Permission denied")):
+            git(self.repo, "update-ref", "-d", self.DEV)
+            why, remove = checked.in_its_place()
+        self.assertEqual((why, remove), ("packed-refs: Permission denied", ""))
+        self.assertTrue(checked.by_hand(remove).startswith("Put that right by hand, in the clone's .git "), checked.by_hand(remove))
+
+    def test_the_advice_for_a_damaged_ref_works_where_it_is_printed(self) -> None:
+        clone, dev = self.clone_of_one_branch()
+        ref, packed = clone / ".git" / self.DEV, clone / ".git/packed-refs"
+
+        def drop_ref() -> None:  # the file and the line in packed-refs, each if it is there
+            ref.unlink(missing_ok=True)
+            packed.write_text("".join(line for line in packed.read_text().splitlines(True) if self.DEV not in line))
+
+        broken = "git cannot read the ref: it is broken, or points to nothing"
+        ref.write_text("garbage\n")
+        with self.subTest("a broken loose ref, which git update-ref -d refuses"):
+            said = self.not_run(broken, folder=clone)
+            self.assertNotEqual(subprocess.run(["git", "update-ref", "-d", self.DEV], cwd=clone, env=GIT_ENV,
+                                               capture_output=True).returncode, 0)
+            drop_ref()
+            self.do_as_told(clone, said)
+            self.compared(clone, dev)
+        with self.subTest("a ref that names a blob"):
+            name = git(clone, "rev-parse", "HEAD:later").strip()
+            ref.write_text(f"{name}\n")
+            said = self.not_run(f"it names a blob, {name[:10]}", folder=clone)
+            drop_ref()
+            self.do_as_told(clone, said)
+            self.compared(clone, dev)
+        for held in (None, b"junk"):  # dev's commit, which the clone's own branch has a later one of
+            with self.subTest("dev's commit is lost", held=held):
+                lost = self.object_of(clone, dev)
+                lost.unlink()
+                if held:
+                    lost.write_bytes(held)
+                said = self.not_run(f"the object it names, {dev[:10]}, is not in this clone or is damaged",
+                                    f"{self.THE_REF}, and the file objects/{dev[:2]}/{dev[2:]} if it is there",
+                                    self.REFETCH, folder=clone)
+                drop_ref()
+                lost.unlink(missing_ok=True)
+                self.do_as_told(clone, said)
+                self.compared(clone, dev)
+        with self.subTest("a bad line of packed-refs"):
+            git(clone, "pack-refs", "--all")
+            packed.write_text(packed.read_text().replace(f"{dev} {self.DEV}\n", f"{dev}{self.DEV}\n"))
+            said = self.not_run("packed-refs has a line with its name, and git cannot read it", "that line of packed-refs",
+                                folder=clone)
+            packed.write_text(packed.read_text().replace(f"{dev}{self.DEV}\n", ""))
+            self.do_as_told(clone, said)
+            self.compared(clone, dev)
+        above = ref.parent
+        with self.subTest("a file where the folder above should be"):
+            shutil.rmtree(above)
+            above.write_text("")
+            said = self.not_run("refs/remotes/origin is a file where a folder should be", "refs/remotes/origin",
+                                folder=clone)
+            above.unlink()
+            self.do_as_told(clone, said)
+            self.compared(clone, dev)
+        with self.subTest("packed-refs is a link to nowhere"):
+            # HEAD's branch keeps a file of its own, so that it stays readable without packed-refs
+            write(clone / ".git" / git(clone, "symbolic-ref", "HEAD").strip(), git(clone, "rev-parse", "HEAD"))
+            drop_ref()
+            packed.unlink()
+            packed.symlink_to(self.root / "gone")
+            said = self.not_run("packed-refs is a link to nowhere", "packed-refs", folder=clone)
+            packed.unlink()
+            self.do_as_told(clone, said)
+            self.compared(clone, dev)
 
 if __name__ == "__main__":
     unittest.main()

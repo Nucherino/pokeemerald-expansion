@@ -5,6 +5,9 @@ when the clone has it. What dev already holds is as fixed as what the audit's co
 output says which were used; without origin/dev it is the audit's commit alone, and what was stored after it is not
 watched. DEV is that very ref, never a tag or a branch of the same name. A clone where something stands where that ref
 would be and cannot be read as a commit with its trees is not checked (exit code 3).
+What is not told apart: a line of packed-refs damaged into another name git allows, or damaged inside the name, is taken
+for another ref's, and the clone for one without origin/dev. In a clone of one branch a later plain `git fetch` does not
+refresh origin/dev: the command that brought it is run again.
 Watched, of each of the two commits:
 - every file it holds under agents/saved_runs/, agents/results/, agents/sim/calibration/ or agents/mcp/saves/, and
   each of FILES: it is still there with the same bytes and the same mode;
@@ -24,11 +27,13 @@ ALLOWED names what may differ from either commit: add a line there, with the dat
 is meant to be.
 
 Exit code 0: nothing changed. 1: each changed or missing path is printed. 3: not run, BASE is not in this clone (a
-shallow clone), or something stands where DEV should be that cannot be read as a commit, or a tree of DEV's commit
-cannot be read. Not run is not a pass.
+shallow clone), or something stands where DEV should be that cannot be read as a commit, or a tree of DEV's commit, or
+a file the check has to compare, cannot be read. Not run is not a pass.
 The last line counts what is changed or missing. A clone without origin/dev that has no fault ends with 0 too, but its
 last line has no such count: it says that nothing differs from the audit's commit and that it was not compared with
 origin/dev. The push gate reads a pass from the count, so it does not count that run.
+A caller that reads the exit code alone cannot tell that run from one that compared with dev: it reads the count in the
+last line, as the gate does. (The checks on GitHub run this after a full-depth checkout, which brings the ref.)
 """
 import errno
 import os
@@ -75,6 +80,17 @@ def git(*args: str, **more) -> bytes:
 LINK = "120000"  # the mode git gives a link
 
 
+class Lost(Exception):
+    """A file the check has to compare, whose bytes git cannot give: (its path, its blob's id)."""
+
+
+def blob(name: str, path: str) -> bytes:
+    try:
+        return git("cat-file", "blob", name)
+    except subprocess.CalledProcessError:
+        raise Lost(path, name) from None
+
+
 def at(commit: str, *paths: str) -> dict[str, tuple[str, str]]:
     """path -> (mode, id) of what git holds at a commit, for every file and link under the paths (none: everything)."""
     entries = git("ls-tree", "-r", "-z", commit, "--", *paths).decode().split("\0")
@@ -82,33 +98,68 @@ def at(commit: str, *paths: str) -> dict[str, tuple[str, str]]:
 
 
 BROKEN = "git cannot read the ref: it is broken, or points to nothing"
+FETCH = "git fetch origin dev:refs/remotes/origin/dev"  # creates the ref, in a clone of one branch too
+REFETCH = "git fetch --refetch origin dev:refs/remotes/origin/dev"  # and brings objects the clone has lost
+# What a person removes by hand before a fetch: `git update-ref -d` refuses a broken ref and leaves a bad line.
+THE_REF = f"the file {DEV} and its line in packed-refs, each if it is there"
+# A ref below DEV's name leaves no place for it, and neither does that ref's log.
+BELOW = f"each line of packed-refs for a name below {DEV}/ and the folder logs/{DEV}, each if it is there"
 
 
-def in_its_place() -> str:
-    """Why DEV cannot be read, where something stands in its place; "" where nothing does. git says "no such ref" of a
-    link to nowhere, a link loop, a folder and some bad lines of packed-refs, as of a ref that was never there."""
+def by_hand(remove: str, fetch: str = FETCH) -> str:
+    """remove: "" where the fault is not mended by removing, such as a packed-refs that may not be read: it holds the
+    clone's other refs too."""
+    what = f"Remove {remove}" if remove else "Put that right"
+    return f"{what} by hand, in the clone's .git (a worktree uses the main checkout's), then `{fetch}`."
+
+
+def not_to_be_opened() -> tuple[str, str]:
+    """(why, what to remove) where what git would open for DEV is neither a file nor a folder, else ("", ""). Looked at
+    with stat, which opens nothing, and before any git command that reads a ref: git waits for a writer to a named pipe,
+    and so would this script."""
+    found = subprocess.run(["git", "rev-parse", "--git-common-dir"], cwd=ROOT, capture_output=True, text=True)
+    if found.returncode:  # no clone at all: the look for BASE says so
+        return "", ""
+    for name in (DEV, "packed-refs"):
+        try:
+            mode = (ROOT / found.stdout.rstrip("\n") / name).stat().st_mode  # of a link: what it leads to
+        except OSError:  # nothing there, or a link that leads nowhere: in_its_place says which
+            continue
+        if not (stat.S_ISREG(mode) or stat.S_ISDIR(mode)):
+            kind = "a named pipe" if stat.S_ISFIFO(mode) else "a socket" if stat.S_ISSOCK(mode) else "a device"
+            return f"{name} is {kind}", THE_REF if name == DEV else name
+    return "", ""
+
+
+def in_its_place() -> tuple[str, str]:
+    """(why DEV cannot be read, what to remove) where something stands in its place; ("", "") where nothing does. git
+    says "no such ref" of a link to nowhere, a link loop, a folder and some bad lines of packed-refs, as of a ref that
+    was never there."""
     common = ROOT / git("rev-parse", "--git-common-dir").decode().rstrip("\n")
     for name in way(DEV):  # the folders above it, from the top, then the ref
         path = common / name
+        remove = THE_REF if name == DEV else name
         try:
             folder = stat.S_ISDIR(path.stat().st_mode)  # of a link: what it leads to
         except FileNotFoundError:
             if path.is_symlink():
-                return f"{name} is a link to nowhere"
+                return f"{name} is a link to nowhere", remove
             break  # nothing there; packed-refs may still name it
         except OSError as error:
-            return f"{name} is a link loop" if error.errno == errno.ELOOP else f"{name}: {error.strerror}"
+            if error.errno == errno.ELOOP:
+                return f"{name} is a link loop", remove
+            return f"{name}: {error.strerror}", remove if name == DEV else ""
         if name == DEV:
-            return f"{name} is a folder" if folder else BROKEN
+            return (f"{name} is a folder", f"the folder {DEV} with what it holds, {BELOW}") if folder else (BROKEN, remove)
         if not folder:
-            return f"{name} is a file where a folder should be"
+            return f"{name} is a file where a folder should be", remove
     packed = common / "packed-refs"
     try:
         lines = packed.read_bytes()
     except FileNotFoundError:
-        return "packed-refs is a link to nowhere" if packed.is_symlink() else ""
+        return ("packed-refs is a link to nowhere", "packed-refs") if packed.is_symlink() else ("", "")
     except OSError as error:
-        return f"packed-refs: {error.strerror}"
+        return f"packed-refs: {error.strerror}", "packed-refs" if error.errno == errno.ELOOP else ""
     # A word that holds the name is another ref's, such as a tag that ends in it, only if it starts "refs/" and is a name
     # git allows. Whatever else holds it is taken for DEV's own line, spoilt beside the name (a NUL, a ".lock", the id
     # glued on). Damage inside the name, or that leaves another name git allows, is not told apart.
@@ -117,32 +168,35 @@ def in_its_place() -> str:
             continue
         if (word == DEV.encode() or not word.startswith(b"refs/") or b"\0" in word  # no argument may hold a NUL
                 or subprocess.run(["git", "check-ref-format", os.fsdecode(word)], cwd=ROOT).returncode):
-            return "packed-refs has a line with its name, and git cannot read it"
-    return ""
+            return "packed-refs has a line with its name, and git cannot read it", "that line of packed-refs"
+    return "", ""
 
 
-def fetched_dev() -> tuple[str, str]:
-    """(the commit DEV names, "") in this clone, ("", "") where it has no such ref, ("", why) where something stands
-    in the ref's place and it cannot be read as a commit."""
+def fetched_dev() -> tuple[str, str, str]:
+    """(the commit DEV names, "", "") in this clone, ("", "", "") where it has no such ref, ("", why, what to do) where
+    something stands in the ref's place and it cannot be read as a commit."""
     def ask(*args: str):
         return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
 
     # show-ref takes that very name. rev-parse alone, where git reads no such ref, takes a tag or branch of the name.
     exact = ask("show-ref", "--verify", "--quiet", DEV)
     if exact.returncode == 1:  # git reads no such ref: there is none, or it cannot read what is there
-        return "", in_its_place()
+        why, remove = in_its_place()
+        return "", why, by_hand(remove)
     if exact.returncode == 0:
         commit = ask("rev-parse", "--verify", "--quiet", f"{DEV}^{{commit}}")
         if commit.returncode == 0:
-            return commit.stdout.strip(), ""
+            return commit.stdout.strip(), "", ""
     named = ask("rev-parse", "--verify", "--quiet", DEV)  # the id the ref holds, whether the object is there or not
     if named.returncode:
-        return "", BROKEN
+        return "", BROKEN, by_hand(THE_REF)
     name = named.stdout.strip()
     kind = ask("cat-file", "-t", name).stdout.strip()
     if kind not in ("", "commit"):
-        return "", f"it names a {kind}, {name[:10]}"
-    return "", f"the object it names, {name[:10]}, is not in this clone or is damaged"
+        return "", f"it names a {kind}, {name[:10]}", by_hand(THE_REF)
+    # a plain fetch does not bring back a commit that another branch of this clone holds a later one of
+    gone = f"{THE_REF}, and the file objects/{name[:2]}/{name[2:]} if it is there"
+    return "", f"the object it names, {name[:10]}, is not in this clone or is damaged", by_hand(gone, REFETCH)
 
 
 def way(path: str) -> list[str]:
@@ -209,7 +263,7 @@ def faults(state: dict, read, files: dict, tickets: dict) -> list[str]:
         if may != "grows":
             out.append(f"changed: {path}")
         # with their endings: a line whose ending changed is an altered line
-        elif not only_added(git("cat-file", "blob", was).splitlines(True), read(path).splitlines(True)):
+        elif not only_added(blob(was, path).splitlines(True), read(path).splitlines(True)):
             out.append(f"lines taken out or altered: {path}")
     for path, was in PINNED.items():
         if link_to(path):
@@ -226,28 +280,28 @@ def faults(state: dict, read, files: dict, tickets: dict) -> list[str]:
             out.append(f"missing: {path}")
         elif link_to(now):
             out.append(f"a link where a file was: {link_to(now)}")
-        elif state[now][1] != was and not only_added(text(git("cat-file", "blob", was)), text(read(now))):
+        elif state[now][1] != was and not only_added(text(blob(was, path)), text(read(now))):
             out.append(f"text taken out or altered: {path}")
     return list(dict.fromkeys(out))  # a linked folder is named once, not once for every file behind it
 
 
 def main() -> int:
-    if subprocess.run(["git", "cat-file", "-e", f"{BASE}^{{commit}}"], cwd=ROOT, capture_output=True).returncode:
-        print(f"not run: the audit's commit {BASE[:10]} is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.")
-        return 3
-    dev, unreadable = fetched_dev()
-    if unreadable:  # to go on would leave out what dev holds, and pass
-        print(f"not run: {DEV} is there but cannot be read as a commit ({unreadable}). "
-              "Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`.")
+    why, remove = not_to_be_opened()  # before the first command of git's that would open it
+    dev, advice = "", by_hand(remove)
+    if not why:
+        if subprocess.run(["git", "cat-file", "-e", f"{BASE}^{{commit}}"], cwd=ROOT, capture_output=True).returncode:
+            print(f"not run: the audit's commit {BASE[:10]} is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.")
+            return 3
+        dev, why, advice = fetched_dev()
+    if why:  # to go on would leave out what dev holds, and pass
+        print(f"not run: {DEV} is there but cannot be read as a commit ({why}). {advice}")
         return 3
     # without its trees dev's files cannot be listed: a damaged or partial clone
     listed = ["git", "ls-tree", "-r", dev, "--", *FOLDERS, *FILES, ARCHIVE]
     if dev and subprocess.run(listed, cwd=ROOT, capture_output=True).returncode:
         print(f"not run: {DEV} names {dev[:10]}, and a tree of that commit is not in this clone or is damaged. "
-              "Clone again, or try `git fetch --refetch origin`.")
+              f"Clone again, or try `{REFETCH}` (it brings a missing object, not a damaged one).")
         return 3
-    print(f"compared with the audit's commit {BASE[:10]} and with origin/dev as last fetched, {dev[:10]}" if dev else
-          f"no origin/dev in this clone: compared with the audit's commit {BASE[:10]} only")
     # name -> (its stored files, its closed tickets)
     held = {name: (at(commit, *FOLDERS, *FILES), at(commit, ARCHIVE))
             for name, commit in ((BASE[:10], BASE), (f"origin/dev {dev[:10]}", dev)) if commit}
@@ -257,11 +311,21 @@ def main() -> int:
     disk = on_disk(list(dict.fromkeys(paths)))
     head = at("HEAD")
     found = {}
-    for where, state, read in (("in the working tree", disk, lambda path: (ROOT / path).read_bytes()),
-                               ("in the last commit", head, lambda path: git("cat-file", "blob", head[path][1]))):
-        # a fault that both comparisons find is one fault
-        for fault in dict.fromkeys(f for files, tickets in held.values() for f in faults(state, read, files, tickets)):
-            found.setdefault(fault, []).append(where)
+    try:
+        for where, state, read in (("in the working tree", disk, lambda path: (ROOT / path).read_bytes()),
+                                   ("in the last commit", head, lambda path: blob(head[path][1], path))):
+            # a fault that both comparisons find is one fault
+            for fault in dict.fromkeys(f for files, tickets in held.values()
+                                       for f in faults(state, read, files, tickets)):
+                found.setdefault(fault, []).append(where)
+    except Lost as lost:
+        path, name = lost.args
+        print(f"not run: git cannot read {path} (blob {name[:10]}), which the check has to compare: the object is not in "
+              f"this clone or is damaged. Remove the file objects/{name[:2]}/{name[2:]} in the clone's .git if it is "
+              f"there, then `{REFETCH}`, or clone again. A fetch does not bring what only this clone had.")
+        return 3
+    print(f"compared with the audit's commit {BASE[:10]} and with origin/dev as last fetched, {dev[:10]}" if dev else
+          f"no origin/dev in this clone: compared with the audit's commit {BASE[:10]} only")
     bad = [f"{fault} ({' and '.join(where)})" for fault, where in found.items()]
     print(*bad, sep="\n", end="\n" if bad else "")
     counted = ", ".join(f"{len(files)} stored files and {len(tickets)} closed tickets against {name}"
@@ -269,7 +333,10 @@ def main() -> int:
     count = f"{len(bad)} changed or missing"
     if not (dev or bad):  # the push gate reads a pass from this count: only a run that compared with dev may print 0 of it
         count = ("nothing differs from the audit's commit. Not compared with origin/dev, so the push gate does not count "
-                 "this run: `git fetch origin dev:refs/remotes/origin/dev` brings the comparison")
+                 f"this run: `{FETCH}` brings the comparison")
+        # packed, so no folder stands there, and the fetch fails all the same. A git that cannot list them changes nothing.
+        if subprocess.run(["git", "for-each-ref", f"{DEV}/"], cwd=ROOT, capture_output=True).stdout:
+            count += f", after you remove by hand {BELOW}"
     print(f"{counted}, {len(PINNED)} later records: {count}")
     return 1 if bad else 0
 
