@@ -1,0 +1,56 @@
+---
+id: TLS-212
+team: tools
+owner_team: engineering
+title: A command that works through a folder: one rule in the teams' guide and in every role file
+status: proposed
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: from an accident on the orchestrator's machine and from five reviews
+evidence: the ledger of the audit, section 10, 18:38:53 to 18:39:20 UTC (Dec 30): a coder's probe script failed on a relative path and its later lines ran `chmod -R u+rwX`, as root, in the parents of its scratch folder up to the machine's root; by the entries' change times the command went through nearly all of the main checkout, 838,004 entries of the worktrees' folder, /root, /tmp and most of /usr; no tracked file changed (every worktree's `git status` was empty) and the evidence check was clean; TLS-195's Log (the builder's own report and the orchestrator's note)
+depends_on: -
+paths: agents/teams/README.md, .claude/agents/coder.md, .claude/agents/senior-coder.md, .claude/agents/code-reviewer.md, .claude/agents/qa-release.md, .claude/agents/doc-keeper.md, .claude/agents/team-lead.md, .claude/agents/analyst.md, .claude/agents/artist.md, .claude/agents/inspector.md, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
+assignee: -
+reviewer: -
+tests: python3 agents/orchestrator/check_config.py; cd agents/orchestrator/tests && python3 -m unittest test_check_config; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+Every agent on the orchestrator's machine works as root, beside every other agent's worktree and the one
+`.git` they all share. Nothing but its brief keeps a command of its own inside its folder. On Dec 30 a coder's
+cleanup line, written with a relative path after a step that had failed, changed file modes from the machine's
+root down. It did no harm that was found: root is not bound by the bits it added, git saw no change, and the
+frozen files were intact. A line of the same shape with `rm -r` would have removed the repository, every
+worktree and the session's records. Since then the orchestrator's launch texts carry a rule; a role file does
+not, so an agent started without such a text does not have it.
+
+## Expected outcome
+Every seat that may run commands has the rule in its own role file, in the same words, and the teams' guide
+says it once for people. The settings check faults a role file that lacks it, so it cannot be dropped silently.
+
+## Proposed change
+One paragraph, the same in each role file under `.claude/agents/` and in `agents/teams/README.md`: a command
+that works through a folder and everything below it (`chmod -R`, `rm -r`, `find` with `-delete` or `-exec`,
+`git clean`) is run only with an absolute path that begins with the agent's own scratch folder or worktree,
+after `test -d` on that path; never with a relative path, a variable that could be empty, or after a `cd`
+whose failure the line does not stop at; a script of several lines begins with `set -eu`; a command that
+changed something outside the agent's own folders is reported first, with the command and the time.
+`agents/orchestrator/check_config.py`: one rule more, a role file without that paragraph is a fault.
+It changes what every seat is told and adds a rule to the settings check: the owner's yes.
+
+## Accepted when
+- Each role file and the teams' guide hold the paragraph; the settings check names a role file from which it
+  is taken out (a test in a made-up repository), and gives 0 faults on the repository.
+- No other line of a role file changes: not its model, its effort, its tools or its turns.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ap.md.
+- 2026-12-30, orchestrator: Filed after the accident of Dec 30, 18:38:53 to 18:39:20 UTC (the ledger's log; TLS-195's Log). The owner's yes is needed (it changes what every seat is told and adds a rule to the settings check). Until then the rule stands in every launch text and in the 21 prepared notes files (since 18:58 UTC), which only the orchestrator's own launches carry. It goes to the owner with two other ways (the audit's questions, page 3): builders on machines of their own, which costs tokens beyond this session; or the launch texts alone, as now.
