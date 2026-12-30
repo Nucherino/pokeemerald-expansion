@@ -794,3 +794,26 @@ Times are UTC, Dec 30.
   46 of the audit's 96 tickets are closed.
 - 10:36: TLS-167 is accepted by its reviewer (one test file; the workflow is unchanged). The reviewers of TLS-135
   and TLS-137 each ask for a fix; another coder is at each.
+- 10:38 to 10:42: decided from the code, for TLS-137 (each kind of job says which commit it may run on): a check
+  machine reads the kinds of job from `dev` as fetched, and a kind without the new setting reads as "on `dev`".
+  So the second landing is cut without TLS-137, whole: with the rule and without the settings on `dev`, the
+  machines would refuse the parts of the landing that brings it. The last landing brings both together, with its
+  story check run on this machine (about 93 minutes, no tokens), or after a small landing of the settings alone
+  if machines are wanted then. Its reviewer names the same order. Also decided: TLS-127 (the load-dependent
+  tests) no longer waits for a quiet machine. Its own acceptance is that the folder passes while a story check
+  runs, so a busy machine is the right place; it waits only for TLS-137 to leave `test_locks.py`.
+- 10:40: an integration branch for the next batch, `t/w3c`, holds TLS-167's code as `ddef7aa5` (the test file is
+  the same as at `8d9c4e44`; its 19 tests pass there).
+- 10:43: three builders report. TLS-171 (the ticket tool holds a verdict to its commit; `cd1f2ac9`) and TLS-141
+  (a guard over the files that approve a paid job; `c8f0b1eb`) are with their reviewers. TLS-165's reviewer asks
+  for a fix (a damaged line for `origin/dev` in `packed-refs` still passes); another coder is at it.
+- 10:45: decided from the code, for TLS-165's open item (a clone with no `origin/dev` passes the gate's
+  `evidence` check without a comparison with `dev`): neither of the two ways the ticket's Log named. Exit code 3
+  would undo what TLS-125 built on purpose; a new passing line in the table of checks would redefine the check,
+  and the gate then asks a second party to skip it for that push and for the push to `master`, which the owner's
+  rule for `master` (all 19 checks with real passing records) does not allow. The third way stays in the
+  script: it prints the words the table's passing line holds only when it compared with `origin/dev`; without
+  one it still ends with 0, and its last line says the gate does not count the run. A further round builds it
+  once the present fix is confirmed.
+- 10:47: TLS-182 (the queue after a withdrawal) goes to a builder (coder-69). Three coders are at work, which is
+  the most CLAUDE.md allows: coder-60 (TLS-137's fix), coder-68 (TLS-165's fix), coder-69.
