@@ -108,13 +108,19 @@ Before it reports, the builder runs two things from its own checkout. Look at th
 make -j4
 ```
 
-- The command in the ticket's `tests:` line, and the checks that [WORKFLOWS](../../WORKFLOWS.md), "Which checks for
-  which change", names for what the change touched. The three of step 6 are among them.
+- The command in the ticket's `tests:` line, and the checks that [WORKFLOWS](../../WORKFLOWS.md), "Which checks
+  for which change", names for what the change touched. The three of step 6 come from the routing file's
+  `always` list (`agents/config/test-routing.yaml`), so `--list` names them for every change.
+- The story check, when WORKFLOWS or the ticket's `tests:` line names it for what the change touched (a change
+  to dialogue, scenes or map scripts): `uv run tests/play/story_check.py -j 4`. It starts emulators and took 93
+  minutes on four cores at the baseline of Dec 30
+  ([the baseline's tests](../../../agents/results/audit-dec30/baseline/tests.md)). Look at the lock of step 2
+  first, and start no build while it runs.
 
 What stays with the orchestrator: the gate's whole run and its records
 ([run the push gate](10-run-the-push-gate.md)). A player and a paid job are never a builder's to start: they cost
-tokens beyond the session, so the owner says yes first ([`CLAUDE.md`](../../../CLAUDE.md), "Who decides"). This
-guide, which is for a change that costs nothing, does not run the story check. A check or a `tests:` line that the
+tokens beyond the session, so the owner says yes first ([`CLAUDE.md`](../../../CLAUDE.md), "Who decides"). The
+story check is in the bullets above, and runs only when a source names it. A check or a `tests:` line that the
 builder cannot run is reported as not run.
 
 ### 6. Run the three checks that every change gets
