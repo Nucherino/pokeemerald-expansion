@@ -1,0 +1,20 @@
+{
+ "guard": "test-folders",
+ "commit": "c8204d5b5a24deef1014afd03b267571a111f25d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l4-2, seat qa-release, the whole range): 27f8bf6a..c21b6ed7: tests are added; loosened: sim-share now passes as covered by the spending approval (test_locks, test_scheduler, test_sim_jobs; TLS-205) and pre_push's wording is no longer pinned (one test_gate_parts test replaced by a kinds test; TLS-177); no other expectation is loosened, and no other test is removed, skipped or weakened. QA of batch H (h1), seat qa-release: 9c55710b..12f784b2: my three files only add tests (test_routing +84, test_reference +10) and widen seven expected lists or assertions in test_pre_push with config and orchestrator-tests; no test is removed, skipped or weakened. QA of batch H (h2), seat qa-release: 9c55710b..12f784b2: only adds tests (builds_on, `detached`, --rate); none is removed or skipped and no older expectation changes; the two removed lines are docstrings of test_run_job.py, reworded. QA of batch I (qa-i2), seat qa-release: 12f784b2..a02565ae: test_pre_push.py only gains. In test_gate_parts.py the wording-sorting test is replaced by a kinds test, as strict on sorting though it no longer pins the sentences, and one test is added. No other expectation changes, no test is skipped. Not loosened. QA of batch J (j1), seat qa-release: a02565ae..ec07588b: In these three files one assertion and eight tests are added; none removed or skipped, no older expectation changed. The one edit to older code, TopUp.stored, now also stores a settings file beside each earlier result; older assertions are as before. Nothing loosened. QA of batch J (j2), seat qa-release: a02565ae..ec07588b: in test_routing and test_check_config, 12 tests added, none removed or skipped. Older expectations: settings_check_reads() also lists command and skill heads (stricter) and the unknown-path test gains 4 paths. Nothing is weakened. QA of batch K (k1), seat qa-release: ec07588b..38e95653: in 4 files (locks, run_job, scheduler, sim_jobs) no test is removed or skipped; 2 runner tests added. Older expectations follow the sim-share approval (covered list, slot, hold lines); top-up fixtures now run controlled. Not loosened. QA of batch K (k2), seat qa-release: ec07588b..38e95653: test_routing.py and test_check_config.py only gain tests; no older test is removed, skipped, weakened or has a changed expectation; two new tests skip without PyYAML. Nothing is loosened. QA of batch K (k3), seat qa-release: ec07588b..38e95653: test_tickets.py +7 tests, none removed or skipped. Older: to() closes on docs/ paths; free_text uses docs/; verdict_for_one_commit and same_files tests add QA ready; ChangedSinceClosed.closed() logs accept+ready. No assert lost; no weakening. The orchestrator: no file of this guard differs between dev's commit 27f8bf6a and the third landing's candidate 9c55710b, where the batches' ranges begin, nor between 38e95653, where they end, and the checked commit c8204d5b, which is the candidate c21b6ed7 with dev's queue and records merged in (git diff --stat over the guard's 10 files, empty both times).",
+ "paths": [
+  "agents/orchestrator/tests/test_check_config.py",
+  "agents/orchestrator/tests/test_gate_parts.py",
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_pre_push.py",
+  "agents/orchestrator/tests/test_reference.py",
+  "agents/orchestrator/tests/test_routing.py",
+  "agents/orchestrator/tests/test_run_job.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_sim_jobs.py",
+  "agents/orchestrator/tests/test_tickets.py"
+ ],
+ "recorded": "2026-12-30T22:23:24Z"
+}

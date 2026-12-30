@@ -259,15 +259,20 @@
     "date": "2026-12-30",
     "words": "Heavily recommended: fresh ones. I archive the five old machines now. At each landing I start five new ones on the same five branch names, with the new instructions. Never more than five at once, same end day (Dec 31 19:00 UTC), about the same cost: an old machine has lost its container and rebuilds anyway."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 1,
+   "slot": null,
    "added": "2026-12-30T21:06:21Z",
    "history": [
     "2026-12-30T21:06:21Z queued",
-    "2026-12-30T21:06:21Z assigned to slot 1"
+    "2026-12-30T21:06:21Z assigned to slot 1",
+    "2026-12-30T21:19:35Z started on slot 1",
+    "2026-12-30T21:44:25Z done; its record frees slot 1, and the session was kept"
    ],
-   "assigned": "2026-12-30T21:06:21Z"
+   "assigned": "2026-12-30T21:06:21Z",
+   "started": "2026-12-30T21:19:35Z",
+   "heartbeat": "2026-12-30T21:19:35Z",
+   "ended": "2026-12-30T21:44:25Z"
   },
   {
    "id": "story-2-of-5-c21b6ed7-27f8bf6a",
@@ -291,15 +296,17 @@
     "date": "2026-12-30",
     "words": "Heavily recommended: fresh ones. I archive the five old machines now. At each landing I start five new ones on the same five branch names, with the new instructions. Never more than five at once, same end day (Dec 31 19:00 UTC), about the same cost: an old machine has lost its container and rebuilds anyway."
    },
-   "state": "assigned",
-   "tries": 0,
-   "slot": 2,
+   "state": "stopped",
+   "tries": 1,
+   "slot": null,
    "added": "2026-12-30T21:06:21Z",
    "history": [
     "2026-12-30T21:06:21Z queued",
-    "2026-12-30T21:06:21Z assigned to slot 2"
+    "2026-12-30T21:06:21Z assigned to slot 2",
+    "2026-12-30T22:24:06Z slot-lost (the slot was lost), try 1: stopped, a ticket is asked for"
    ],
-   "assigned": "2026-12-30T21:06:21Z"
+   "assigned": "2026-12-30T21:06:21Z",
+   "reason": "the slot was lost"
   },
   {
    "id": "story-3-of-5-c21b6ed7-27f8bf6a",
@@ -323,15 +330,20 @@
     "date": "2026-12-30",
     "words": "Heavily recommended: fresh ones. I archive the five old machines now. At each landing I start five new ones on the same five branch names, with the new instructions. Never more than five at once, same end day (Dec 31 19:00 UTC), about the same cost: an old machine has lost its container and rebuilds anyway."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 3,
+   "slot": null,
    "added": "2026-12-30T21:06:21Z",
    "history": [
     "2026-12-30T21:06:21Z queued",
-    "2026-12-30T21:06:21Z assigned to slot 3"
+    "2026-12-30T21:06:21Z assigned to slot 3",
+    "2026-12-30T21:18:04Z started on slot 3",
+    "2026-12-30T21:33:35Z done; its record frees slot 3, and the session was kept"
    ],
-   "assigned": "2026-12-30T21:06:21Z"
+   "assigned": "2026-12-30T21:06:21Z",
+   "started": "2026-12-30T21:18:04Z",
+   "heartbeat": "2026-12-30T21:18:04Z",
+   "ended": "2026-12-30T21:33:35Z"
   },
   {
    "id": "story-4-of-5-c21b6ed7-27f8bf6a",
@@ -355,15 +367,20 @@
     "date": "2026-12-30",
     "words": "Heavily recommended: fresh ones. I archive the five old machines now. At each landing I start five new ones on the same five branch names, with the new instructions. Never more than five at once, same end day (Dec 31 19:00 UTC), about the same cost: an old machine has lost its container and rebuilds anyway."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 4,
+   "slot": null,
    "added": "2026-12-30T21:06:21Z",
    "history": [
     "2026-12-30T21:06:21Z queued",
-    "2026-12-30T21:06:21Z assigned to slot 4"
+    "2026-12-30T21:06:21Z assigned to slot 4",
+    "2026-12-30T21:19:08Z started on slot 4",
+    "2026-12-30T21:38:23Z done; its record frees slot 4, and the session was kept"
    ],
-   "assigned": "2026-12-30T21:06:21Z"
+   "assigned": "2026-12-30T21:06:21Z",
+   "started": "2026-12-30T21:19:08Z",
+   "heartbeat": "2026-12-30T21:19:08Z",
+   "ended": "2026-12-30T21:38:23Z"
   },
   {
    "id": "story-5-of-5-c21b6ed7-27f8bf6a",
@@ -387,15 +404,20 @@
     "date": "2026-12-30",
     "words": "Heavily recommended: fresh ones. I archive the five old machines now. At each landing I start five new ones on the same five branch names, with the new instructions. Never more than five at once, same end day (Dec 31 19:00 UTC), about the same cost: an old machine has lost its container and rebuilds anyway."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 5,
+   "slot": null,
    "added": "2026-12-30T21:06:21Z",
    "history": [
     "2026-12-30T21:06:21Z queued",
-    "2026-12-30T21:06:21Z assigned to slot 5"
+    "2026-12-30T21:06:21Z assigned to slot 5",
+    "2026-12-30T21:19:19Z started on slot 5",
+    "2026-12-30T21:38:45Z done; its record frees slot 5, and the session was kept"
    ],
-   "assigned": "2026-12-30T21:06:21Z"
+   "assigned": "2026-12-30T21:06:21Z",
+   "started": "2026-12-30T21:19:19Z",
+   "heartbeat": "2026-12-30T21:19:19Z",
+   "ended": "2026-12-30T21:38:45Z"
   }
  ]
 }

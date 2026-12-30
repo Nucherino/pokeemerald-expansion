@@ -1,0 +1,23 @@
+{
+ "check": "calibration-check",
+ "commit": "c8204d5b5a24deef1014afd03b267571a111f25d",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/sim/calibration/check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T21:22:14Z",
+ "ended": "2026-12-30T21:23:04Z",
+ "seconds": 50.2,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "6 report folders checked, 0 faults"
+ ],
+ "last_lines": [
+  "6 report folders checked, 0 faults"
+ ]
+}

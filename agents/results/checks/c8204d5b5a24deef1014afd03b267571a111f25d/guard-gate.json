@@ -1,0 +1,12 @@
+{
+ "guard": "gate",
+ "commit": "c8204d5b5a24deef1014afd03b267571a111f25d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l4-1, seat qa-release, the whole range): 27f8bf6a..c21b6ed7: the table only gains rules and guarded paths; pre_push.py tags each gate reason with kind, check and part, refuses an empty --only and counts not-run checks apart; conf.py, locks.py and .githooks are unchanged; no loosening found; no check, guard, rule, refusal or test is removed. QA of batch H (h1), seat qa-release: 9c55710b..12f784b2: the gate's table only gains four rules (81 lines added, none changed or removed) that ask config or orchestrator-tests for more paths; checks, guards, always-run checks and older rules are as before, and no path is asked for less. QA of batch I (qa-i2), seat qa-release: 12f784b2..a02565ae: every gate reason is the same sentence in the same order, now tagged with kind, check and part; no refusal, record test or guard changes. A run also refuses an empty --only, and its last line counts not-run checks apart. Nothing is loosened. QA of batch J (j2), seat qa-release: a02565ae..ec07588b: two new rules ask for config (.claude in any case; a dotless file under agents/results/) and approvals gains three paid-session scripts. No path asks for fewer checks or guards, and no check's command, tier or record rule changes: nothing is loosened. QA of batch K (k2), seat qa-release: ec07588b..38e95653: gate-inputs also names app/*.mk and the make files in and below app/libagbsyscall/ and app/tools/ (25 tracked files gain it). No check, rule or other guard changes; nothing is loosened. The orchestrator: no file of this guard differs between dev's commit 27f8bf6a and the third landing's candidate 9c55710b, where the batches' ranges begin, nor between 38e95653, where they end, and the checked commit c8204d5b, which is the candidate c21b6ed7 with dev's queue and records merged in (git diff --stat over the guard's 2 files, empty both times).",
+ "paths": [
+  "agents/config/test-routing.yaml",
+  "agents/orchestrator/pre_push.py"
+ ],
+ "recorded": "2026-12-30T22:23:23Z"
+}

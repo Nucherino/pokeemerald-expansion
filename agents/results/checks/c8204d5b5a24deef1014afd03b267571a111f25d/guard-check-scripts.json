@@ -1,0 +1,15 @@
+{
+ "guard": "check-scripts",
+ "commit": "c8204d5b5a24deef1014afd03b267571a111f25d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l4-2, seat qa-release, the whole range): 27f8bf6a..c21b6ed7: check_config.py and ticket.py only add faults and refusals; evidence_check.py ends 3, not a traceback's 1, on an unreadable file; docs_check.py changes only the --since listing (now ends 0 if its reader stops); tools_check.py only gains tests; no loosening of a check found, and no check, rule, refusal or test is removed. QA of batch H (h2), seat qa-release: 9c55710b..12f784b2: only adds the class AnimSheet (166 lines added, none removed; 4 tests with stand-ins); no older test or rule changes, so the check passes nothing it refused before. QA of batch I (qa-i1), seat qa-release: 12f784b2..a02565ae: docs_check.py changes only its --since list (also reads paths from inside app/; exit 0 when the reader stops); the plain check prints and refuses as before. tools_check.py only gains tests, none removed, skipped or weakened (one new one needs Pillow). Nothing is loosened. QA of batch J (j2), seat qa-release: a02565ae..ec07588b: the settings check gains the rule module_names and takes its own folder off the import path while it loads modules. What it faulted before it still faults, with the same line and exit code; nothing is loosened. QA of batch K (k2), seat qa-release: ec07588b..38e95653: check_config.py only faults more (a linked .claude, hooks, allowed-tools, keys only YAML reads or written another way, unreadable heads); older faults still fault, with and without PyYAML. Nothing is loosened. QA of batch K (k3), seat qa-release: ec07588b..38e95653: ticket.py only adds a refusal (complete needs QA's ready unless all paths are documents or records); evidence_check.py gives not run (3) for an unreadable file, was a traceback (1); tools_check.py only adds 4 tests, 3 skipped as root. Nothing loosened in these three. The orchestrator: no file of this guard differs between dev's commit 27f8bf6a and the third landing's candidate 9c55710b, where the batches' ranges begin, nor between 38e95653, where they end, and the checked commit c8204d5b, which is the candidate c21b6ed7 with dev's queue and records merged in (git diff --stat over the guard's 5 files, empty both times).",
+ "paths": [
+  "agents/orchestrator/check_config.py",
+  "agents/tickets/ticket.py",
+  "tests/docs_check.py",
+  "tests/evidence_check.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2026-12-30T22:23:24Z"
+}
