@@ -1,4 +1,4 @@
-# The orchestrator, the audit of Dec 30: what TLS-131 needs beside it to be merged (its build and its review, Dec 30, 22:40 UTC)
+# The orchestrator, the audit of Dec 30: what TLS-131 needs beside it to be merged (its build and its review; filed Dec 30, 22:38 UTC)
 
 ## The simulator's planner names the last day of the owner's yes, and the stored replay follows
 team: tools

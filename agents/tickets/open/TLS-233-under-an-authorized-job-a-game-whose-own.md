@@ -10,7 +10,7 @@ needs_owner: yes
 owner_yes: -
 size: small
 seen: 1
-found_by: The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (Dec 30, 22:33 UTC)
+found_by: The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (filed Dec 30, 22:32 UTC)
 evidence: the build of TLS-133 (Dec 30, commit `8cd58aec` of its branch): its builder records a game's second ROM (`rom_sha1_begun`, `rom_sha1_playing`, `rom_sha1` `unknown`, a line in the report) and stops there: the launcher `agents/players/playthrough.py` is not told which ROM the job named, and telling it needs a line in the play block of `agents/players/fleet.sh`, which is outside TLS-133's files and outside the owner's yes of Dec 30, 20:00 UTC (the launcher, the backup script, the keeper script, the players' machine brief)
 depends_on: TLS-133
 paths: agents/players/fleet.sh, agents/players/playthrough.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md
@@ -50,3 +50,4 @@ not refused. The play block is part of the rule that starts players, so this nee
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-au.md.
+- 2026-12-30, orchestrator: found_by set to 'The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (filed Dec 30, 22:32 UTC)' (it was 'The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (Dec 30, 22:33 UTC)').
