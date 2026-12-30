@@ -1,0 +1,50 @@
+---
+id: TLS-191
+team: tools
+owner_team: engineering
+title: The guard over the build files names `app/makefile` too
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: found by the writer and the reviewer of batch C's documents
+evidence: the writer and the reviewer of the documents of TLS-141, Dec 30, at `8601cd6a`: the guard `gate-inputs` in `agents/config/test-routing.yaml` holds `GNUmakefile`, `makefile`, `Makefile`, `app/GNUmakefile` and `app/Makefile`, and not `app/makefile`; the root `Makefile` runs `$(MAKE) -C app`, and GNU make reads `GNUmakefile`, `makefile` and `Makefile` in that order; the opening text of `agents/orchestrator/pre_push.py` still says "the two Makefiles"
+depends_on: -
+paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/pre_push.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_routing.py agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/reference.py --check
+tokens: 0
+---
+
+## What
+TLS-141 added to the guard over the build files the names GNU make reads before `Makefile`. The list it was
+given by the orchestrator was one short: a file `app/makefile` would be read by the build before `app/Makefile`
+and is in no guard, so a push could change what `build` and `unit-tests` run without a second party's word. The
+gate's own opening text still speaks of "the two Makefiles".
+
+## Expected outcome
+Every name GNU make reads in the two folders the build uses is guarded: three names in the root and three in
+`app/`. The gate's opening text says what the table says.
+
+## Proposed change
+- `gate-inputs` gains `app/makefile`.
+- The test of the guard's names in `test_routing.py` holds all six and fails when one is missing.
+- In `pre_push.py` only the opening text changes (the sentence on the guarded build files); no line of code.
+
+## Accepted when
+- A test, failing without the change: a change list that holds `app/makefile` asks for the guard `gate-inputs`.
+- `git diff` of `pre_push.py` shows lines of the opening text only, and the script's tests pass unchanged.
+- After `python3 agents/orchestrator/reference.py` at the merge the page of the gate's checks names the new
+  file with "(no such file today)", and `python3 tests/docs_check.py` finds 0 missing paths.
+- `docs/WORKFLOWS.md`, "Which checks for which change", names the same six (the writer's, at the merge).
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-z.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix that completes TLS-141, which the owner's answer O22 covers: the list of names the orchestrator gave that ticket was one short. It adds one spelling of a build file to a guard that exists and makes no new kind of rule; it loosens nothing. Approved under CLAUDE.md (tool fixes are built without asking) and reported to the owner in the questions page, point 26, as outside the set that was put before them, with the note that it asks a second party's word of a push that adds that file. Its paths name no frozen surface of the audit (no game source: `app/makefile` is named in a table, and no such file is made). It waits for TLS-138, which holds the table now
