@@ -1,0 +1,165 @@
+{
+ "about": "The queue of jobs. Written by agents/orchestrator/scheduler.py only.",
+ "jobs": [
+  {
+   "id": "story-1-of-5-a28f6a81-ea2b242d",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "a28f6a81d31a917739e5ffc763330857271247e2",
+   "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "ea2b242d607b6d471a1fe0d48962c14223333b37",
+    "--only",
+    "story",
+    "--part",
+    "1/5"
+   ],
+   "key": "gate-part story 1/5 of a28f6a81d31a917739e5ffc763330857271247e2 from ea2b242d607b6d471a1fe0d48962c14223333b37",
+   "pin_slot": 1,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 1,
+   "added": "2026-12-30T11:31:46Z",
+   "history": [
+    "2026-12-30T11:31:46Z queued",
+    "2026-12-30T11:31:50Z assigned to slot 1"
+   ],
+   "assigned": "2026-12-30T11:31:50Z"
+  },
+  {
+   "id": "story-2-of-5-a28f6a81-ea2b242d",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "a28f6a81d31a917739e5ffc763330857271247e2",
+   "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "ea2b242d607b6d471a1fe0d48962c14223333b37",
+    "--only",
+    "story",
+    "--part",
+    "2/5"
+   ],
+   "key": "gate-part story 2/5 of a28f6a81d31a917739e5ffc763330857271247e2 from ea2b242d607b6d471a1fe0d48962c14223333b37",
+   "pin_slot": 2,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 2,
+   "added": "2026-12-30T11:31:46Z",
+   "history": [
+    "2026-12-30T11:31:46Z queued",
+    "2026-12-30T11:31:50Z assigned to slot 2"
+   ],
+   "assigned": "2026-12-30T11:31:50Z"
+  },
+  {
+   "id": "story-3-of-5-a28f6a81-ea2b242d",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "a28f6a81d31a917739e5ffc763330857271247e2",
+   "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "ea2b242d607b6d471a1fe0d48962c14223333b37",
+    "--only",
+    "story",
+    "--part",
+    "3/5"
+   ],
+   "key": "gate-part story 3/5 of a28f6a81d31a917739e5ffc763330857271247e2 from ea2b242d607b6d471a1fe0d48962c14223333b37",
+   "pin_slot": 3,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 3,
+   "added": "2026-12-30T11:31:46Z",
+   "history": [
+    "2026-12-30T11:31:46Z queued",
+    "2026-12-30T11:31:50Z assigned to slot 3"
+   ],
+   "assigned": "2026-12-30T11:31:50Z"
+  },
+  {
+   "id": "story-4-of-5-a28f6a81-ea2b242d",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "a28f6a81d31a917739e5ffc763330857271247e2",
+   "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "ea2b242d607b6d471a1fe0d48962c14223333b37",
+    "--only",
+    "story",
+    "--part",
+    "4/5"
+   ],
+   "key": "gate-part story 4/5 of a28f6a81d31a917739e5ffc763330857271247e2 from ea2b242d607b6d471a1fe0d48962c14223333b37",
+   "pin_slot": 4,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 4,
+   "added": "2026-12-30T11:31:46Z",
+   "history": [
+    "2026-12-30T11:31:46Z queued",
+    "2026-12-30T11:31:50Z assigned to slot 4"
+   ],
+   "assigned": "2026-12-30T11:31:50Z"
+  },
+  {
+   "id": "story-5-of-5-a28f6a81-ea2b242d",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "a28f6a81d31a917739e5ffc763330857271247e2",
+   "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "ea2b242d607b6d471a1fe0d48962c14223333b37",
+    "--only",
+    "story",
+    "--part",
+    "5/5"
+   ],
+   "key": "gate-part story 5/5 of a28f6a81d31a917739e5ffc763330857271247e2 from ea2b242d607b6d471a1fe0d48962c14223333b37",
+   "pin_slot": 5,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 5,
+   "added": "2026-12-30T11:31:46Z",
+   "history": [
+    "2026-12-30T11:31:46Z queued",
+    "2026-12-30T11:31:50Z assigned to slot 5"
+   ],
+   "assigned": "2026-12-30T11:31:50Z"
+  }
+ ]
+}

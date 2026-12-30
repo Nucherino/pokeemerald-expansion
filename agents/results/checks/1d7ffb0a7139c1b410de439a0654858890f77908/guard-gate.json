@@ -1,0 +1,12 @@
+{
+ "guard": "gate",
+ "commit": "1d7ffb0a7139c1b410de439a0654858890f77908",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "qa-release read both gate diffs in full, the same at 1d7ffb0a as at 6d72b281; each loosening found is recorded (TLS-112, 114, 120, 147), and the new guards and count check refuse more.",
+ "paths": [
+  "agents/config/test-routing.yaml",
+  "agents/orchestrator/pre_push.py"
+ ],
+ "recorded": "2026-12-30T11:28:57Z"
+}

@@ -1,0 +1,43 @@
+{
+ "check": "play-tools",
+ "commit": "1d7ffb0a7139c1b410de439a0654858890f77908",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_play.py"
+ ],
+ "kind": "play-checks",
+ "exit_code": 0,
+ "started": "2026-12-30T09:21:16Z",
+ "ended": "2026-12-30T09:31:54Z",
+ "seconds": 638.0,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "ok: stats, POK\u00e9BLOCK, Lv and every item and move are read as the screen shows them"
+ ],
+ "last_lines": [
+  "ok: catch says caught when another battle follows at once, and throws nothing at it; battles.csv has each, and a one-turn one",
+  "ok: a wild one of the run's type that the player lacks is told of and handed back by catch, go, train and sweep, never fought",
+  "ok: a lost battle and a draw are said, by `train`, on a trip and by `catch`; a drawn boss fight is a loss",
+  "ok: a shut road is named; no short cut through a storm cave; Wally from Route 111 to \"Gym\"",
+  "ok: the reply tells of a guardian that joined and of an item handed over",
+  "ok: a long box arrives whole, from `interact` and from a trip",
+  "ok: heal picks the Center by the way there and back, flies when that is shorter, and names the town",
+  "ok: go and heal push on out of Shoal Cave's way out and up the Abandoned Ship's stairs",
+  "ok: a beaten Leader is walked to, the reply tells of their rematch; the quest line at the League and after the Champion",
+  "ok: buy and heal in the League's hall, a boulder pushed or named as a puzzle, catch with only Master Balls",
+  "ok: go rides the Mach Bike up the muddy slope to Route 115's storm cave, and says so without one",
+  "ok: a picture chosen at run time is named: a guardian, your rival, in `look`, `go` and a blocked road",
+  "ok: switch refuses the one out and the fainted, sends in the number asked for in STEVEN's tag battle, says when no one is left",
+  "ok: go to a tile by map, to who is there now, into a storm's cave and the Seafloor Cavern, through Petalburg Gym, past the League's rival, into the Sealed Chamber, through Rusturf Tunnel; shut doors are said to be shut; a room's search hands back; a far legendary is listed; a trip that takes no step",
+  "WINONA_1 from the door: one call, 1 s",
+  "TATE_AND_LIZA_1 from the door: one call, 8 s",
+  "ok: Fortree's gates and Mossdeep's statues are worked out, not searched",
+  "ok: badges by name, a walking trainer met, names and the rival, `buy` from anywhere and why not, `heal`'s reason and its next Center, the WAILMER's line, a TM's forgotten move, the naming screen, a braille sign, a town's triggers, the open trial's whole line",
+  "ok: scenes play on, their lines are kept, far trips fly first and hand back in time, and replies name no screen, trainer or fight that is not there",
+  "ok: held items are given and taken, the stone's line is said again when its species comes, a boss's holder is named, `fight N mega` and `auto` Mega Evolve, two fights' Mega lines are one"
+ ]
+}
