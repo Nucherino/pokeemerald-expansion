@@ -3,7 +3,7 @@ id: TLS-141
 team: tools
 owner_team: engineering
 title: A change to what approves a paid job needs a second party's word
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what the reviewer and QA of TLS
 evidence: agents/results/audit-dec30/risks.md, items 1, 3 and 5 (who may approve, and where the approval is read); agents/results/audit-dec30/audit/engineering.json, findings queue-1 and appr-2 (confirmed)
 depends_on: TLS-120, TLS-140
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py
-assignee: -
+assignee: coder-65
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -49,3 +49,6 @@ reason in one line. No script changes.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-e.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the reviewer and QA of TLS-107, or the script for the probe the owner approved on Dec 30; no decision about the game
 - 2026-12-30, orchestrator: From QA of TLS-140 (Dec 30, at `40f51b6a`), two points for this ticket, which changes the guards next: (1) `docs/learn/explanation/2-how-a-change-earns-trust.md`, lines 159 to 160, says "The files that decide whether a paid job may start are not guarded (ticket TLS-141...)". Since TLS-140 that is false in part: `agents/config/resources.yaml` holds the spending approval and the guard `gate-inputs` names it. Put the sentence right with this ticket's documents. (2) `gate-inputs` names `Makefile` and `app/Makefile` and not `GNUmakefile`, `makefile` or `app/GNUmakefile`, which GNU make reads before `Makefile` (its documented order; QA did not run make): a file of one of those names would change what the build does without a guard's word. Add them to the guard's paths, with a test.
+- 2026-12-30, orchestrator: Made exact before the build. (1) The guard `approvals` names the seven paths of "What". One of them, `agents/config/resources.yaml`, is since TLS-140 also in the guard `gate-inputs`, for another reason (the gate reads the locks of each kind of job from it): it stays in both, and a push that changes it needs a word for each. (2) From QA of TLS-140: `gate-inputs` gains `GNUmakefile`, `makefile` and `app/GNUmakefile`, with a test that a change to each asks for that guard; none of the three exists today. (3) The ticket changes no script: if a test shows that the gate's script cannot hold a path in two guards, or a guard whose paths do not exist, the builder says so and stops; that would be a ticket of its own (TLS-177 is the next on that script). (4) The sentence of the student's lesson 2 that QA found false in part is put right by the writer at the merge, not by the builder.
+- 2026-12-30, orchestrator: assignee set to 'coder-65' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

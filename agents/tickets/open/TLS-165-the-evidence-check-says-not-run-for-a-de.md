@@ -3,7 +3,7 @@ id: TLS-165
 team: tools
 owner_team: engineering
 title: The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA found in the seat probe
 evidence: the Log of TLS-125, the reviewer's and QA's notes of Dec 30 (three edge cases, none of them a pass that hides a change)
 depends_on: -
 paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
-assignee: -
+assignee: coder-67
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -46,3 +46,5 @@ today passes.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-j.md.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, orchestrator: also, from the writer of guides 13 to 15 (Dec 30): with no origin/dev ref at all the evidence check says it compared with the audit's commit only and can end with 0, and the routing table's pass line (': 0 changed or missing') accepts that run, so the gate's record 'evidence: passed' can stand for a run that never compared with dev. Decide and build: either that run is 'not run' (exit 3), or the pass line asks for the words that name origin/dev; with a test.
+- 2026-12-30, orchestrator: assignee set to 'coder-67' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
