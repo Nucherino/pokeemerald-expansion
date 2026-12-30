@@ -12,7 +12,8 @@ one of six tempers, and each Badge ends with a review. --plain is the old way: n
 AFTER A CRASH, run the same command again. Everything a run needs is in agents/runs/NAME/:
   status.json    playing, done, stuck, spent (its sessions used the tokens one game may use) or parked (set by hand: left
                  for later); all but playing are skipped. A spent game keeps its saves and notes: it goes on when its
-                 state is set to playing by hand and the next start names a higher bound, or is typed by hand without one.
+                 state is set to playing by hand and the next start names a bound above what the game has used, or is typed
+                 by hand without one.
                  Also what its sessions have used so far (used_before()), which goes with the game to another machine
   states/auto.*  snapshots about every 30 seconds of play: the game goes back to the last one
   journal.md     the agent's own notes: the next session reads them first
@@ -23,6 +24,9 @@ AFTER A CRASH, run the same command again. Everything a run needs is in agents/r
   ../NAME.sessions/session-N.json   each session's tool calls and what it cost
   ../NAME.sessions/lock             held by the launcher that plays the game; another one skips the game meanwhile
   ../NAME.sessions/player           the process of its last player session: while it lives no other session starts (player_lives())
+
+A machine that was replaced puts its games back first (`backup.py restore`): a start that names a game saved in
+agents/saved_runs/ with none in agents/runs/ to go on with starts nothing (unrestored()). A new game takes a new --tag.
 
 A start names the model and the starters; there is no default for either:
   uv run agents/players/playthrough.py FIRE --model sonnet --effort medium --starters 0 1 2 --tag sonnet   runs named fire-average-0-sonnet, ...
@@ -35,6 +39,8 @@ The table only, which needs neither:
   uv run agents/players/playthrough.py --report FIRE
 A game's status.json also holds its facts, under the names agents/orchestrator/aggregate.py reads: commit, rom_sha1,
 model, effort, temper, slot (SLOT), session_title (SESSION_TITLE), started and, once it is done, stuck or spent, ended.
+A game that no longer plays the ROM it began with (put back on another build, move_run.sh) has rom_sha1 unknown and
+both in rom_sha1_begun and rom_sha1_playing, and the report names it.
 Results: agents/results/playthrough_runs.csv and playthrough_battles.csv (the second is not in git).
 """
 
@@ -262,21 +268,30 @@ def facts_before(name: str, model: str, effort: str, temper_name: str) -> dict |
             said = status(name)
             if "started" not in said:
                 return None
-            facts = {key: said[key] for key in ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_title", "started") if key in said}
+            facts = {key: said[key] for key in ("commit", "rom_sha1", "rom_sha1_begun", "model", "effort", "temper", "slot", "session_title", "started") if key in said}
+            facts.setdefault("rom_sha1", UNKNOWN)  # it has been played, and on which ROM it began is not written: none is made up
     facts.pop("ended", None)  # it is being played
     for key, value in (("model", model), ("effort", effort), ("temper", temper_name)):
         same_fact(facts, key, value)
     return facts
 
 
-def write_facts(name: str, facts: dict) -> None:
+def write_facts(name: str, facts: dict | None) -> None:
     """Into the file beside the sessions' logs and into the run's status.json. Only between sessions: during one the
-    game's tools hold status.json, and they keep what they found in it."""
-    rom = RUNS / name / "game.gba"
-    if rom.exists():  # the game's own copy of the ROM
-        same_fact(facts, "rom_sha1", hashlib.sha1(rom.read_bytes()).hexdigest())
-    facts_file(name).parent.mkdir(parents=True, exist_ok=True)
-    facts_file(name).write_text(json.dumps(facts))
+    game's tools hold status.json, and they keep what they found in it. facts None (the game has none): only the ROM it
+    plays goes into status.json, and the one it began with is unknown."""
+    rom = RUNS / name / "game.gba"  # the game's own copy of the ROM: the one it really plays
+    playing = hashlib.sha1(rom.read_bytes()).hexdigest() if rom.exists() else None
+    if facts is None:
+        more = {"rom_sha1_begun": UNKNOWN, "rom_sha1_playing": playing} if playing else {}
+    else:
+        if playing:
+            begun = facts.get("rom_sha1_begun") or facts.setdefault("rom_sha1", playing)
+            if "rom_sha1_begun" in facts or begun != playing:  # the game has had two
+                facts.update(rom_sha1=UNKNOWN, rom_sha1_begun=begun, rom_sha1_playing=playing)
+        facts_file(name).parent.mkdir(parents=True, exist_ok=True)
+        facts_file(name).write_text(json.dumps(facts))
+        more = facts
     path = RUNS / name / "status.json"
     try:
         said = json.loads(path.read_text())
@@ -284,7 +299,7 @@ def write_facts(name: str, facts: dict) -> None:
         return
     said.pop("ended", None)
     temporary = path.with_name("status.json.launcher")
-    temporary.write_text(json.dumps({**said, **facts}))
+    temporary.write_text(json.dumps({**said, **more}))
     temporary.replace(path)
 
 
@@ -366,10 +381,27 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
                     process.kill()
 
 
+def unrestored(name: str) -> bool:
+    """A saved game of this name, and none in runs/ to go on with, as on a machine that was replaced: a session would
+    begin a new game under the name of the saved one."""
+    return backup.saved_game(name) and not all((RUNS / name / file).exists() for file in ("game.gba", "game.sav"))
+
+
+def put_back(names: list[str]) -> str:
+    return (f"{', '.join(names)}: saved in agents/saved_runs/ with no game in agents/runs/ to go on with; put it back with "
+            f"`uv run agents/players/backup.py restore {' '.join(names)}` (first move aside any folder of that name in agents/runs/), "
+            "or start a new game under a new --tag")
+
+
+def keep_backup(name: str) -> None:
+    if why := backup.save(name):
+        print(f"{time.strftime('%H:%M')} {name}: NOT backed up, the saved game stays as it is: {why}", flush=True)
+
+
 def play(name: str, *job) -> bool:
     """One game, by one launcher: the lock is the kernel's, so a launcher that dies frees it, and the file it leaves
     means nothing. A player session can outlive its launcher: the game waits for that one too, or it would be paid for
-    twice. False: the game is played already, and it was left alone."""
+    twice. False: the game is played already, or it has to be put back first (unrestored()), and it was left alone."""
     path = RUNS / f"{name}.sessions" / "lock"  # not in the run's own folder: the player's first `start` empties that one
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "a") as lock:
@@ -380,6 +412,9 @@ def play(name: str, *job) -> bool:
             return False
         if player_lives(name):  # under the lock: nobody else starts one meanwhile
             print(f"{time.strftime('%H:%M')} {name}: skipped, a player session whose launcher has ended still plays it", flush=True)
+            return False
+        if unrestored(name):  # main() has looked before the first game; a folder can go while this one waits its turn
+            print(f"{time.strftime('%H:%M')} skipped, {put_back([name])}", flush=True)
             return False
         play_on(name, *job)
     return True
@@ -416,7 +451,7 @@ def spend_out(name: str, used: int, bound: int) -> None:
     temporary = path.with_name("status.json.launcher")
     temporary.write_text(json.dumps({**said, **ended}))
     temporary.replace(path)
-    backup.save(name)
+    keep_backup(name)
 
 
 def play_on(name: str, kind: str, level: str, starter: int, model: str, until: int, sessions: int, budget: float, turns: int, effort: str = "low", plain: bool = False, bound: int = 0) -> None:
@@ -432,20 +467,19 @@ def play_on(name: str, kind: str, level: str, starter: int, model: str, until: i
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
         facts = facts_before(name, model, effort, temper(kind, starter, level))
-        if facts:
-            write_facts(name, facts)
+        write_facts(name, facts)
         note_used(name, used, here)
         session(name, kind, level, starter, model, until, number, budget, turns, effort, plain)
         paid = round(weighted(name, f"session-{number}.json")[1])
         used, here = used + paid, here + paid
         note_used(name, used, here)
-        if facts:
-            if status(name)["state"] in ("done", "stuck"):
-                facts["ended"] = utc()
-            write_facts(name, facts)
-        if (RUNS / name / "status.json").exists():
-            backup.save(name)  # saved_runs/ is in git: commit it now and then, a cloud machine can go at any time
-        if status(name).get("type", kind) not in (kind, "?", "NONE"):  # the agent picked another type at the start (NONE: not yet): begin again
+        if facts and status(name)["state"] in ("done", "stuck"):
+            facts["ended"] = utc()
+        write_facts(name, facts)
+        other = status(name).get("type", kind) not in (kind, "?", "NONE")  # the agent picked another type at the start (NONE: not yet)
+        if (RUNS / name / "status.json").exists() and not other:  # one that is thrown away is not saved: the next could not take its place
+            keep_backup(name)  # saved_runs/ is in git: commit it now and then, a cloud machine can go at any time
+        if other:  # begin again
             print(f"{time.strftime('%H:%M')} {name}: picked {status(name)['type']}, not {kind}; starting over", flush=True)
             shutil.rmtree(RUNS / name, ignore_errors=True)  # its sessions' logs stay: they were paid for and count toward the bound
             fruitless = 0
@@ -464,12 +498,12 @@ def play_on(name: str, kind: str, level: str, starter: int, model: str, until: i
             (RUNS / name / "status.json").write_text(json.dumps({**now, "state": "stuck", "why": "six sessions without a new trainer, level, Badge or place"}))
             if facts:
                 write_facts(name, {**facts, "ended": utc()})
-                backup.save(name)
+                keep_backup(name)
     again = "stopped by the launcher: run the command again to go on"
     if at_bound() and status(name)["state"] not in OVER:
         print(f"{time.strftime('%H:%M')} {name}: no further session, {round(used / 1000)} of its {bound} thousand weighted tokens are used", flush=True)
         spend_out(name, round(used / 1000), bound)
-        again = "at its bound, no game begun: this command starts nothing more, it goes on only when a person names a higher bound, or none"
+        again = "at its bound, no game begun: this command starts nothing more, it goes on only when a person names a bound above what the game has used, or none"
     now = status(name)
     print(f"{time.strftime('%H:%M')} {name}: {now['state']}" + (f" ({now.get('why')})" if now.get("why") else "") +
           ("" if now["state"] in OVER else f", {again}"), flush=True)
@@ -612,7 +646,7 @@ def hold(name: str) -> bool:
 def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
     """The table and the CSVs, without the runs in `others`: another launcher's, whose numbers are its own to report."""
     RESULTS.mkdir(exist_ok=True)
-    runs, battles, tries = [], [], []
+    runs, battles, tries, moved = [], [], [], []
     for folder in sorted(RUNS.glob("*-*-[0-2]*")):
         named = re.fullmatch(r"([a-z]+)-(\w+)-([0-2])(?:-(\w+))?", folder.name)  # the last part is --tag
         if not named or named[2] not in LEVELS or (kinds and named[1].upper() not in kinds) or folder.name in others:
@@ -621,6 +655,9 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
         spent = cost(folder.name)
         lines = lambda file: len((folder / file).read_text().splitlines()) if (folder / file).exists() else 0
         s = status(folder.name)
+        begun, playing = s.get("rom_sha1_begun", UNKNOWN), s.get("rom_sha1_playing", UNKNOWN)
+        if UNKNOWN not in (begun, playing) and begun != playing:
+            moved.append(f"{folder.name}: began on ROM {begun[:10]}, plays ROM {playing[:10]}")
         rows = list(csv.DictReader(open(folder / "battles.csv"), restkey="rest")) if (folder / "battles.csv").exists() else []
         # a row the PC's faulty RAM garbled (Dragon, Dec 18: "1\x10309\x0cRouTe116") is left out
         rows = [r for r in rows if "rest" not in r and (r["start"] or "").isdigit() and (r["end"] or "").isdigit()]
@@ -645,6 +682,8 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
     filed = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "bugs.md").exists() for line in (RUNS / r["run"] / "bugs.md").read_text().splitlines()]
     with open(RESULTS / "agent_reports.md", "w") as file:  # by kind, then by run: short lines for a phone
         file.write(f"# Agent reports, {time.strftime('%b %-d %H:%M')}\n\nUnchecked claims by the agents unless a ticket says otherwise.\n\n")
+        if moved:
+            file.write(f"## On another ROM than they began with ({len(moved)})\n" + "".join(f"- {line}\n" for line in moved) + "\n")
         lost = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "hints.md").exists() for line in (RUNS / r["run"] / "hints.md").read_text().splitlines()]
         for title, tag in (("Bugs", None), ("Issues", "] (issue) "), ("Ideas", "] (idea) "), ("Reviews", "] (review) "), ("Screens and menus", "] (ui) "), ("Lost, and asked for help", "lost")):
             rows = lost if tag == "lost" else [(run, line) for run, line in filed if (tag in line if tag else not re.search(r"\] \((issue|idea|review|ui)\) ", line))]
@@ -659,6 +698,8 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
     print(f"{'run':<22}{'state':<9}{'badges':>6}{'hours':>7}{'battles':>8}{'losses':>7}{'caught':>7}{'calls':>7}{'ktok':>7}{'$':>7}{'bugs':>5}{'hints':>6}")
     for r in runs:
         print(f"{r['run']:<22}{r['state']:<9}{r['badges']:>6}{r['play_hours']:>7}{r['battles']:>8}{r['trainer_losses']:>7}{r['caught']:>7}{r['calls']:>7}{r['ktokens']:>7}{r['dollars']:>7}{r['bugs']:>5}{r['hints']:>6}")
+    for line in moved:
+        print(line)
 
 
 def ktokens(text: str) -> int:
@@ -711,6 +752,10 @@ def main() -> None:
         # One pool over every type, so -j runs are always going (50 runs: 17 types x 3 starters, -j 16).
         jobs = [(f"{kind.lower()}-{level}-{starter}" + (f"-{args.tag}" if args.tag else ""), kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns, args.effort, args.plain, args.game_ktokens)
                 for level in args.levels for starter in starters for kind in kinds]
+        # Before the first session, and for every game of the start: a start with some of them would hold their tag, and
+        # the others could not be started beside it (batch.sh).
+        if lost := [job[0] for job in jobs if unrestored(job[0])]:
+            parser.exit(3, f"playthrough.py: nothing is started: {put_back(lost)}\n")
         with ThreadPoolExecutor(args.j) as pool:
             played = list(pool.map(lambda job: play(*job), jobs))
         mine = {job[0] for job, was_mine in zip(jobs, played) if was_mine}

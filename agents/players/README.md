@@ -6,10 +6,10 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 | Script | What |
 |---|---|
 | `playthrough.py` | the launcher: starts a type's games, resumes them after a crash, collects reports (`--report`); `--draw FILE` takes each game's temper and way of travel from a draw; a start names `--model` and `--starters` |
-| `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet (`batch.sh DRAW=FILE` is `--draw`); `batch.sh` starts nothing without `MODEL` and `STARTERS` |
+| `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet (`batch.sh DRAW=FILE` is `--draw`); `batch.sh` starts nothing without `MODEL` and `STARTERS`; `keep.sh` commits and pushes the backup and the reports while the games run |
 | `interview.py` | a third party that asks the running players about bosses, party and fun, about a fight only if the running session played it (checked by `tests/play/check_play.py`, check_interview; `INTERVIEW=1` with `fleet.sh play`; `--once`: one round); answers in the run's `interview.md`, cost in `../results/interview_cost.csv` |
 | `fleet_machine.md` | the brief of the cloud session that looks after one machine of a fleet |
-| `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `prune` drops the pictures and talk of runs whose round has been read |
+| `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `save` first checks that a run is not another game than the saved one, or less of it (`docs/WORKFLOWS.md`, "Players"); `prune` drops the pictures and talk of runs whose round has been read |
 | `move_run.sh NAME` | put a run on the current build of the ROM |
 | `talk.py RUN [FIRST LAST]` | read what a player said, called and got back |
 | `lab.py`, `try_play.py` | try a tool on a copy of a run |
@@ -32,7 +32,10 @@ It has the launcher read the draw before it starts anything, so a refused draw i
 `temper`, `slot` and `session_title` (`SLOT`, `SESSION_TITLE`: one line of letters, digits, spaces and `. _ -`; a value
 with a slash or an `@`, or with what looks like a session's id, is `unknown`), `started` and, once it is done,
 stuck or spent (its sessions used the tokens one game may use), `ended` (UTC). A resumed game keeps its `started`;
-a model, effort, temper or ROM that changed since becomes `unknown`.
-They reach `status.json` when the first session ends.
+a model, effort, temper or ROM that changed since becomes `unknown`. The facts reach `status.json` when the first
+session ends.
+For a changed ROM, `rom_sha1_begun` and `rom_sha1_playing` hold the two sha1s, and the report (`--report`) names
+the game while they differ. Where the ROM a game began with was never written down, as in a game from before these
+facts, `rom_sha1_begun` is `unknown` and the report does not name the game.
 
 Commands: `docs/WORKFLOWS.md`, "Players".

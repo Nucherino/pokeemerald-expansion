@@ -11,7 +11,9 @@
 Without names: every agent run. Commit and push after `save`; the launcher (playthrough.py) saves by itself after every
 session. What is left out: the ROM (build it), the album's pictures (look at the sheets while the machine lives) and the emulator's snapshots (they only fit the ROM they were made on), so
 a restored run goes on from its last save in the game, at most a few battles back. The repository is public: the
-sessions' logs are cut down to what was said, called and answered and what it cost; no ids, paths or account lines."""
+sessions' logs are cut down to what was said, called and answered and what it cost; no ids, paths or account lines.
+A saved game is not written over by another game of its name, or by less of the same one (over_saved()): `save` names
+such a run, writes nothing of it and ends with 1."""
 import json
 import re
 import shutil
@@ -32,6 +34,8 @@ def slim(path: Path) -> str:
         try:
             row = json.loads(line)
         except ValueError:
+            continue
+        if not isinstance(row, dict):  # a bare number, word or list is JSON too
             continue
         if row.get("type") == "result":
             usage = {k: v for k, v in (row.get("usage") or {}).items() if k.endswith("_tokens")}
@@ -54,7 +58,48 @@ def slim(path: Path) -> str:
     return "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows)
 
 
-def save(name: str) -> None:
+def said(folder: Path) -> dict | None:
+    """A game's status.json. {}: there is none. None: it cannot be read as one."""
+    if not (folder / "status.json").exists():
+        return {}
+    try:
+        status = json.loads((folder / "status.json").read_text())
+    except (OSError, ValueError):
+        return None
+    return status if isinstance(status, dict) else None
+
+
+def saved_game(name: str) -> bool:
+    """Whether saved_runs/ holds a game of this name that could be lost: its save file, unless its state says that no
+    type had been chosen in it yet."""
+    return (SAVED / name / "game.sav").exists() and (said(SAVED / name) or {}).get("type") != "NONE"
+
+
+def over_saved(name: str) -> str:
+    """Why nothing of runs/NAME is written over the saved game of its name ("": it may be). The same game, no less far:
+    `started` is written once, and a game's badges, trainers and used tokens never go down."""
+    run, kept = RUNS / name, SAVED / name
+    if not saved_game(name):
+        return ""
+    if not (run / "game.sav").exists():
+        return "agents/runs/ has no save file of it"
+    if (run / "game.sav").stat().st_size < (kept / "game.sav").stat().st_size:
+        return "its save file is shorter than the saved one"
+    old, new = said(kept), said(run)
+    if old is None or new is None:
+        return f"{'the saved' if old is None else 'its own'} status.json cannot be read"
+    if old and old.get("started") != new.get("started"):
+        return "it is not the saved game: the two did not begin at the same time"
+    for key in ("badges", "trainers", "used_tokens"):
+        if isinstance(old.get(key), int) and not (isinstance(new.get(key), int) and new[key] >= old[key]):
+            return f"the saved game is further: its {key} is {old[key]}, and this one's is {new.get(key, 'not recorded')}"
+    return ""
+
+
+def save(name: str) -> str:
+    """"" once saved, else why nothing of the run was written (over_saved())."""
+    if why := over_saved(name):
+        return why
     run, to = RUNS / name, SAVED / name
     to.mkdir(parents=True, exist_ok=True)
     for file in FILES:
@@ -72,6 +117,7 @@ def save(name: str) -> None:
     for log in (RUNS / f"{name}.sessions").glob("session-*.json"):
         (to / "sessions").mkdir(exist_ok=True)
         (to / "sessions" / log.name).write_text(slim(log))
+    return ""
 
 
 def restore(name: str) -> str:
@@ -96,9 +142,13 @@ def restore(name: str) -> str:
 def main() -> None:
     what, names = (sys.argv[1] if len(sys.argv) > 1 else ""), sys.argv[2:]
     if what == "save":
+        kept_back = 0
         for name in names or sorted(p.name for p in RUNS.iterdir() if p.is_dir() and not SCRATCH.match(p.name)):
-            save(name)
-            print(name, "saved")
+            why = save(name)
+            print(name, f"NOT saved, the saved game stays as it is: {why}" if why else "saved")
+            kept_back += bool(why)
+        if kept_back:
+            sys.exit(1)
     elif what == "prune":
         for run in sorted(SAVED.iterdir()):
             if run.is_dir() and (not names or run.name in names):

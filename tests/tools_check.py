@@ -2,7 +2,8 @@
 """Checks of the tools that need no build and no emulator: python3 tests/tools_check.py
 
 The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), the names fleet.sh takes,
-that a start of the emulator that fails leaves none running, that the players' scripts and screens.py stop when not told
+that a start of the emulator that fails leaves none running, that no saved game of the players' is written over and what
+their keeper commits and pushes, that the players' scripts and screens.py stop when not told
 what to read, how the story check reads `--bosses`, worktree.sh's look at the build, what docs_check.py says of a
 document's commands, what evidence_check.py says of changed evidence, and that no tracked Python file imports the
 simulator's file, which runs when it is imported. What would need the ROM or an emulator is stood in for."""
@@ -785,6 +786,7 @@ class Launcher(Folder):
         for each, sessions in ((49, 3), (50, 2), (51, 2), (400, 1)):  # under, at, over the bound; one session above it
             with self.subTest(each=each):
                 shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                shutil.rmtree(self.root / "agents/saved_runs", ignore_errors=True)  # a saved game alone starts nothing
                 said = self.one_game("--game-ktokens", "100", sessions=20, PLAYER_KTOKENS=str(each))
                 self.assertEqual((self.logs(), said["state"]), (sessions, "spent"))
                 self.assertEqual(said["why"], f"its sessions used {each * sessions} thousand weighted tokens, and one game may use 100")
@@ -868,6 +870,7 @@ class Launcher(Folder):
                                            ("another boot", mine, "another", True), ("cut short", mine[:9], "", True)):
             with self.subTest(case=case):
                 shutil.rmtree(self.root / "agents/runs/fire-average-0-r9a")
+                shutil.rmtree(self.root / "agents/saved_runs", ignore_errors=True)  # a saved game alone starts nothing
                 write(sessions / "player", f"{said}\n{boot_id}\n")
                 self.typed(*words[:-2], "--sessions", str(self.logs() + 1))
                 self.assertEqual(bool(self.started()), plays)
@@ -917,7 +920,7 @@ class Launcher(Folder):
         done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", PLAYER_KTOKENS="100", PLAYER_ENDS="unbegun")
         self.assertEqual((done.returncode, self.logs()), (0, 1), done.stdout + done.stderr)
         self.assertIn("fire-average-0-r9a: new, at its bound, no game begun: this command starts nothing more, it goes on only when a "
-                      "person names a higher bound, or none\n", done.stdout)
+                      "person names a bound above what the game has used, or none\n", done.stdout)
         self.assertNotIn("run the command again", done.stdout)
         self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100")
         self.assertEqual(self.started(), {})
@@ -933,6 +936,166 @@ class Launcher(Folder):
                 done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", PLAYER_KTOKENS="50", PLAYER_SAYS=line, PLAYER_ENDS="unbegun")
                 self.assertEqual((done.returncode, self.logs()), (0, 2), done.stdout + done.stderr)
                 self.assertIn("100 of its 100 thousand weighted tokens are used", done.stdout)
+
+    def backup(self, *words: str) -> subprocess.CompletedProcess:
+        """backup.py in this folder, with a built ROM to put a game back on."""
+        for name in ("pokeemerald.map", "pokeemerald.elf"):
+            write(self.root / "app" / name, "")
+        write(self.root / "bin/nm", "#!/bin/sh\n")
+        (self.root / "bin/nm").chmod(0o755)
+        env = {**os.environ, "PATH": f"{self.root / 'bin'}:/usr/bin:/bin"}
+        return subprocess.run([sys.executable, self.root / "agents/players/backup.py", *words],
+                              cwd=self.root, env=env, capture_output=True, text=True, timeout=60)
+
+    def saved(self) -> dict[str, bytes]:
+        folder = self.root / "agents/saved_runs"
+        return {str(path.relative_to(folder)): path.read_bytes() for path in sorted(folder.rglob("*")) if path.is_file()}
+
+    def test_a_saved_game_that_is_not_here_starts_nothing(self) -> None:
+        """A machine that was replaced: the start line begins no game anew, also not the start's other games."""
+        run = self.root / "agents/runs/fire-average-0-r9a"
+        self.one_game()
+        kept = self.saved()
+        shutil.rmtree(self.root / "agents/runs")
+        words = ("FIRE", "--tag", "r9a", "--sessions", "1")
+        done = self.launch(*words)
+        self.assertEqual((done.returncode, done.stdout, self.started()), (3, "", {}), done.stderr)
+        self.assertEqual(len(done.stderr.splitlines()), 1, done.stderr)
+        self.assertIn("nothing is started: fire-average-0-r9a: saved in agents/saved_runs/", done.stderr)
+        self.assertIn("`uv run agents/players/backup.py restore fire-average-0-r9a`", done.stderr)
+        self.assertFalse((self.root / "agents/runs").exists())
+        for files in ((), ("game.gba",), ("game.sav", "status.json")):  # a folder that holds no game to go on with
+            with self.subTest(files=files):
+                shutil.rmtree(run, ignore_errors=True)
+                run.mkdir(parents=True)
+                for file in files:
+                    write(run / file, "{}")
+                done = self.launch(*words)
+                self.assertEqual((done.returncode, self.started()), (3, {}), done.stdout + done.stderr)
+                self.assertEqual(sorted(path.name for path in run.iterdir()), sorted(files))
+        self.assertEqual(self.saved(), kept)
+        shutil.rmtree(run)
+        self.assertEqual(self.backup("restore", "fire-average-0-r9a").stdout, "fire-average-0-r9a restored\n")
+        done = self.launch(*words[:-1], "2")
+        self.assertEqual((done.returncode, len(self.started())), (0, 3), done.stdout + done.stderr)
+
+    def test_a_game_that_goes_while_the_start_waits_is_not_begun_anew(self) -> None:
+        """play() looks again, under the game's lock: with -j a game can wait hours for its turn."""
+        self.one_game()
+        shutil.rmtree(self.root / "agents/runs/fire-average-0-r9a")
+        said = io.StringIO()
+        with mock.patch.object(sys, "path", [str(self.root / "agents/players"), *sys.path]), mock.patch.dict(sys.modules):
+            sys.modules.pop("backup", None)
+            play = runpy.run_path(str(self.root / "agents/players/playthrough.py"), run_name="launcher")["play"]
+            with contextlib.redirect_stdout(said):
+                self.assertFalse(play("fire-average-0-r9a"))
+        self.assertRegex(said.getvalue(), r"\A\d\d:\d\d skipped, fire-average-0-r9a: saved in agents/saved_runs/ [^\n]*\n\Z")
+        self.assertFalse((self.root / "agents/runs/fire-average-0-r9a").exists())
+
+    def test_the_backup_writes_over_no_saved_game_with_a_lesser_one(self) -> None:
+        name = "fire-average-0-r9a"
+        run = self.root / "agents/runs" / name
+        said = {**self.one_game(PLAYER_KTOKENS="30"), "badges": 2, "trainers": 9}
+        write(run / "status.json", json.dumps(said))
+        self.assertEqual(self.backup("save", name).stdout, f"{name} saved\n")  # further: written
+        kept, save = self.saved(), (run / "game.sav").read_text()
+        state = lambda **change: write(run / "status.json", json.dumps({**said, **change}))  # noqa: E731
+        cases = {"agents/runs/ has no save file of it": lambda: (run / "game.sav").unlink(),
+                 "its save file is shorter than the saved one": lambda: write(run / "game.sav", "a"),
+                 "the two did not begin at the same time": lambda: state(started="2026-01-01T00:00:00Z"),
+                 "its badges is 2, and this one's is 1": lambda: state(badges=1),
+                 "its trainers is 9, and this one's is 8": lambda: state(trainers=8),
+                 "its used_tokens is 30000, and this one's is 7": lambda: state(used_tokens=7),
+                 "its own status.json cannot be read": lambda: write(run / "status.json", '{"state": "pla'),
+                 "did not begin at the same time": lambda: write(run / "status.json", json.dumps({"state": "playing", "badges": 0}))}
+        for why, change in cases.items():
+            with self.subTest(why=why):
+                change()
+                done = self.backup("save", name)
+                self.assertEqual(done.returncode, 1, done.stdout + done.stderr)
+                self.assertRegex(done.stdout, rf"\A{name} NOT saved, the saved game stays as it is: [^\n]*{re.escape(why)}\n\Z")
+                self.assertEqual(self.saved(), kept)
+                write(run / "game.sav", save)
+                state()
+        shutil.rmtree(run)  # begun anew by hand, and another game of the same save
+        write(run / "game.sav", save)
+        write(self.root / "agents/runs/water-average-0-r9a/game.sav", "another game")
+        done = self.backup("save")
+        self.assertEqual((done.returncode, done.stdout.splitlines()[1]), (1, "water-average-0-r9a saved"), done.stdout + done.stderr)
+        self.assertEqual({path: data for path, data in self.saved().items() if path.startswith(name)}, kept)
+
+    def test_the_launcher_says_when_a_game_is_not_backed_up(self) -> None:
+        status = self.root / "agents/saved_runs/fire-average-0-r9a/status.json"
+        write(status, json.dumps({**self.one_game(), "badges": 5}))  # the saved game is further than the one here
+        kept = self.saved()
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", "2")
+        self.assertEqual((done.returncode, list(self.started())), (0, ["fire-average-0-r9a"]), done.stdout + done.stderr)
+        self.assertIn("fire-average-0-r9a: NOT backed up, the saved game stays as it is: the saved game is further", done.stdout)
+        self.assertEqual(self.saved(), kept)
+
+    def test_a_game_that_is_begun_again_leaves_no_saved_game_behind(self) -> None:
+        """A game of another type is thrown away: saved, it would keep the one begun anew from being saved."""
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", "1", PLAYER_TYPE="WATER")
+        self.assertIn("picked WATER, not FIRE; starting over", done.stdout)
+        self.assertEqual(self.saved(), {})
+        self.assertEqual(self.one_game(sessions=2)["type"], "FIRE")
+        self.assertIn("fire-average-0-r9a/game.sav", self.saved())
+        shutil.rmtree(self.root / "agents/runs")
+        shutil.rmtree(self.root / "agents/saved_runs")
+        self.one_game(PLAYER_TYPE="NONE")  # no type chosen yet: saved, and nothing that could be lost
+        shutil.rmtree(self.root / "agents/runs")
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", "1")
+        self.assertEqual((done.returncode, list(self.started())), (0, ["fire-average-0-r9a"]), done.stdout + done.stderr)
+        self.assertNotIn("NOT backed up", done.stdout)
+
+    def test_a_line_of_a_log_that_is_no_object_does_not_end_the_backup(self) -> None:
+        log = self.root / "agents/saved_runs/fire-average-0-r9a/sessions/session-1.json"
+        for line in ("[]", "5", "null", '"a word"'):
+            with self.subTest(line=line):
+                shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                shutil.rmtree(self.root / "agents/saved_runs", ignore_errors=True)
+                self.one_game(PLAYER_SAYS=line, PLAYER_KTOKENS="7")
+                self.assertEqual([json.loads(row)["type"] for row in log.read_text().splitlines()], ["result"])
+                done = self.backup("save", "fire-average-0-r9a")
+                self.assertEqual((done.returncode, done.stdout), (0, "fire-average-0-r9a saved\n"), done.stderr)
+
+    def test_a_game_on_another_rom_than_it_began_with_says_both(self) -> None:
+        name, old, new = "fire-average-0-r9a", hashlib.sha1(b"the ROM").hexdigest(), hashlib.sha1(b"a newer ROM").hexdigest()
+        first = self.one_game()
+        self.assertEqual((first["rom_sha1"], "rom_sha1_begun" in first, "rom_sha1_playing" in first), (old, False, False))
+        shutil.rmtree(self.root / "agents/runs")  # another machine, with another build
+        write(self.root / "app/pokeemerald.gba", "a newer ROM")
+        self.backup("restore", name)
+        line = f"{name}: began on ROM {old[:10]}, plays ROM {new[:10]}"
+        for sessions in (2, 3):
+            with self.subTest(sessions=sessions):
+                done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", str(sessions))
+                said = json.loads((self.root / "agents/runs" / name / "status.json").read_text())
+                self.assertEqual([said[key] for key in ("rom_sha1", "rom_sha1_begun", "rom_sha1_playing")], ["unknown", old, new])
+                self.assertEqual(json.loads((self.root / "agents/saved_runs" / name / "status.json").read_text()), said)
+                self.assertIn(line + "\n", done.stdout)
+                self.assertIn(f"## On another ROM than they began with (1)\n- {line}\n",
+                              (self.root / "agents/results/agent_reports.md").read_text())
+                (self.root / "agents/runs" / f"{name}.sessions/facts").unlink()  # then as put back once more
+
+    def test_a_rom_that_was_never_recorded_is_unknown(self) -> None:
+        name, older = "fire-average-0-r9a", hashlib.sha1(b"an older ROM").hexdigest()
+        run = self.root / "agents/runs" / name
+        write(run / "game.gba", "an older ROM")
+        write(run / "game.sav", "a save")
+        write(run / "status.json", json.dumps({"state": "playing", "badges": 2, "trainers": 9, "playtime": 50, "progress_at": 0, "losses": {}}))
+        said = self.one_game()  # a game from before the facts: played, not refused
+        self.assertEqual(([said[key] for key in ("rom_sha1_begun", "rom_sha1_playing")], "rom_sha1" in said, len(self.started())),
+                         (["unknown", older], False, 1))
+        self.assertNotIn("On another ROM", (self.root / "agents/results/agent_reports.md").read_text())
+        shutil.rmtree(self.root / "agents/runs")
+        shutil.rmtree(self.root / "agents/saved_runs")
+        said = self.one_game()
+        write(run / "status.json", json.dumps({key: value for key, value in said.items() if key != "rom_sha1"}))  # and facts that name none
+        (self.root / "agents/runs" / f"{name}.sessions/facts").unlink()
+        write(run / "game.gba", "an older ROM")
+        said = self.one_game(sessions=2)
+        self.assertEqual([said[key] for key in ("rom_sha1", "rom_sha1_begun", "rom_sha1_playing")], ["unknown", "unknown", older])
 
     def test_one_game_has_one_launcher(self) -> None:
         """A second launcher skips the game the first one plays, plays the other one, and reports only that. The first
@@ -1008,10 +1171,109 @@ class Launcher(Folder):
         for environment, unknown in (({"SLOT": "2", "SESSION_TITLE": "r9 fire"}, []), ({}, ["slot", "session_title"])):
             with self.subTest(environment=environment):
                 shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                shutil.rmtree(self.root / "agents/saved_runs", ignore_errors=True)  # a saved game alone starts nothing
                 self.one_game(PLAYER_ENDS="done", **environment)
                 made = aggregate.collect("r9", self.root)
                 self.assertEqual((made["complete"], made["comparable"]), ("yes", "yes"))
                 self.assertEqual([fact for fact in FACTS if made["games"][0][fact] == "unknown"], unknown)
+
+
+class Keeper(Folder):
+    """keep.sh in a made-up repository with a bare remote of its own, and stand-ins for pgrep, sleep and uv: no launcher,
+    no wait and no player."""
+    PATHS = ["agents/results/agent_reports.md", "agents/results/playthrough_runs.csv", "agents/saved_runs/fire-average-0-r9a/game.sav"]
+    FAILED = "agents/results/backup-failed.log"
+    MESSAGE = "Playtest: backup and reports of the running games\n\n"
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.repo, self.remote = self.root / "checkout", self.root / "origin.git"
+        copy("agents/players/keep.sh", self.repo)
+        copy("agents/.gitignore", self.repo)
+        write(self.repo / self.PATHS[2], "a save")
+        write(self.repo / "other.txt", "one")
+        git(self.root, "init", "-q", "--bare", "origin.git")
+        git(self.repo, "init", "-q", "-b", "master")
+        git(self.repo, "remote", "add", "origin", str(self.remote))
+        git(self.repo, "add", "-A")
+        git(self.repo, "commit", "-qm", "one", "--author=owner <o@o>")
+        git(self.repo, "push", "-q", "origin", "master")
+        git(self.repo, "checkout", "-q", "-b", "claude/r9")
+        write(self.repo / "agents/results/batch.log", "started\n")
+        for name, text in {"pgrep": "exit 0", "sleep": "exit 0",
+                           "uv": "mkdir -p agents/results; echo reports > agents/results/agent_reports.md; "
+                                 "echo row > agents/results/playthrough_runs.csv; echo the table"}.items():
+            write(self.root / "bin" / name, f"#!/bin/sh\n{text}\n")
+            (self.root / "bin" / name).chmod(0o755)
+
+    def keep(self) -> subprocess.CompletedProcess:
+        env = {**GIT_ENV, "PATH": f"{self.root / 'bin'}:{os.environ['PATH']}", "ROUNDS": "1"}
+        for name in ("pgrep", "sleep", "uv"):
+            self.assertEqual(shutil.which(name, path=env["PATH"]), str(self.root / "bin" / name))
+        return subprocess.run(["sh", self.repo / "agents/players/keep.sh"], capture_output=True, text=True, env=env, timeout=60)
+
+    def at(self, ref: str = "HEAD", folder: Path = None) -> str:
+        return git(folder or self.repo, "rev-parse", ref).strip()
+
+    def failed(self) -> str | None:
+        path = self.repo / self.FAILED
+        return path.read_text() if path.exists() else None
+
+    def test_it_commits_the_backups_paths_and_nothing_else(self) -> None:
+        write(self.repo / "other.txt", "two")
+        write(self.repo / "agents/results/notes.md", "mine")
+        git(self.repo, "add", "other.txt", "agents/results/notes.md")
+        done = self.keep()
+        self.assertEqual((done.returncode, done.stderr, self.failed()), (0, "", None), done.stdout)
+        self.assertEqual(git(self.repo, "show", "--name-only", "--format=", "HEAD").split(), self.PATHS[:2])
+        self.assertEqual(git(self.repo, "diff", "--cached", "--name-only").split(), ["agents/results/notes.md", "other.txt"])
+        self.assertEqual(git(self.repo, "log", "-1", "--format=%an <%ae>%n%B"), "owner <o@o>\n" + self.MESSAGE)
+        self.assertEqual(self.at("claude/r9", self.remote), self.at())
+        write(self.repo / self.PATHS[2], "a later save")
+        self.keep()
+        self.assertEqual(git(self.repo, "show", "--name-only", "--format=", "HEAD").split(), self.PATHS[2:])
+        self.assertEqual(done.stdout.splitlines(), ["the table", "started", "BATCH STILL RUNNING: start keep.sh again"])
+
+    def test_it_pushes_neither_dev_nor_master_nor_from_no_branch(self) -> None:
+        git(self.repo, "tag", "dev")  # a tag of the name: git then calls the branch heads/dev
+        remote = git(self.remote, "for-each-ref")
+        head = self.at()
+        for name, words in (("master", ["checkout", "-q", "master"]), ("dev", ["checkout", "-q", "-B", "dev"]),
+                            ("no branch", ["checkout", "-q", "--detach"])):
+            with self.subTest(name=name):
+                git(self.repo, *words)
+                write(self.repo / self.PATHS[2], f"a save on {name}")
+                done = self.keep()
+                self.assertEqual((done.returncode, done.stdout), (1, "NO BACKUP: keep.sh commits and pushes a session's own "
+                                 f"branch only, and this checkout is on {name}\n"), done.stderr)
+                self.assertEqual((self.at(), git(self.remote, "for-each-ref")), (head, remote))
+                self.assertEqual(git(self.repo, "diff", "--cached", "--name-only"), "")
+                self.assertIn(f" {name}: no backup", self.failed())
+                git(self.repo, "checkout", "-q", "--", self.PATHS[2])
+
+    def assert_failed(self, done: subprocess.CompletedProcess, why: str) -> None:
+        said = self.failed()
+        self.assertRegex(said or "", rf"\A\d{{4}}-\d\d-\d\dT\d\d:\d\d:\d\dZ claude/r9: {why}[^\n]*\n\Z")
+        self.assertEqual(done.stdout.splitlines()[-2:], [f"BACKUP FAILED ({self.FAILED}): {said.strip()}",
+                                                         "BATCH STILL RUNNING: start keep.sh again"])
+        self.assertNotIn("backup-failed", git(self.repo, "ls-files") + git(self.repo, "status", "--porcelain"))
+
+    def test_a_backup_that_fails_is_said_until_one_works(self) -> None:
+        for why, path, hook in (("git push failed: error: failed to push some refs to ", self.remote / "hooks/pre-receive", "exit 1"),
+                                ("git commit failed: ", self.repo / ".git/hooks/pre-commit", "echo refused >&2; exit 1"),
+                                ("git add failed: ", self.repo / ".git/index.lock", "")):
+            with self.subTest(why=why):
+                write(self.repo / self.PATHS[2], why)
+                write(path, f"#!/bin/sh\n{hook}\n")
+                path.chmod(0o755)
+                self.assert_failed(self.keep(), why)
+                path.unlink()
+                done = self.keep()
+                self.assertEqual((done.returncode, self.failed()), (0, None), done.stdout + done.stderr)
+                self.assertNotIn("BACKUP FAILED", done.stdout)
+                self.assertEqual(self.at("claude/r9", self.remote), self.at())
+        self.remote.rename(self.root / "gone.git")
+        self.assert_failed(self.keep(), "git push failed: ")
 
 
 class BatchDraw(Folder):

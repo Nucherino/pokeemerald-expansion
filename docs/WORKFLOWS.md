@@ -547,9 +547,25 @@ Players cost tokens: **never start one without the owner's word.**
   tempers, and reviews each stretch after a Badge. `--plain` is the old way. `hint` gives the story hints and writes
   each use to the run's `hints.md`.
 - Each run keeps its own copy of the ROM (`agents/runs/NAME/game.gba`) and plays that build until
-  `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run).
+  `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run). A game that
+  no longer plays the ROM it began with has that recorded (`agents/players/README.md`, "A game's facts"). No job
+  refuses it: a job checks the built ROM, not the game's copy.
 - `agents/runs/` is not in git. `uv run agents/players/backup.py save` copies the runs to `agents/saved_runs/` (the
   launcher does it after every session); then commit and push.
+- A saved game is a folder in `agents/saved_runs/` with a `game.sav`, unless its type is still `NONE`. Nothing is
+  written over it from a run that has no save file or a shorter one, began at another time, or has fewer badges,
+  trainers or used tokens, nor when one of the two has a `status.json` that cannot be read. `save` prints
+  `NOT saved` and why, saves the other runs and ends with 1. The launcher's own save prints `NOT backed up` in its
+  output (`agents/results/batch.log` under `batch.sh`). A saved game without a `status.json` is compared by its
+  save file's size only. Do not run `save` during a game's first session: the start time is not yet in its
+  `status.json`, and later saves of that game can be refused until a person mends the saved copy.
+- A start that names a saved game whose folder in `agents/runs/` lacks `game.gba` or `game.sav` starts nothing,
+  none of its other games either: one line, `nothing is started: ...`, with the `backup.py restore` command, and
+  exit code 3. A new game under a used name takes a new `--tag`.
+- `keep.sh`, which the play line starts, commits and pushes the backup and the reports every 15 minutes while the
+  games run. It commits their paths only, and refuses `dev`, `master` and a checkout with no branch. A backup that
+  did not reach GitHub is said in `backup-failed.log` in `agents/results/` (the time, the branch and what went
+  wrong); the next round that works removes the file.
 - One game a run folder. A start on a folder another job holds, or on which an emulator still runs, waits 10
   seconds and is refused; nothing in the folder is changed. After three refusals in a row, or 60 seconds, the name is
   given up: every later start of it, by any process, is refused at once while the folder is in use, and one line in
@@ -575,7 +591,8 @@ Players cost tokens: **never start one without the owner's word.**
   named. No further session starts once the game's sessions have used it, so a game can end over it by its last
   session (`--turns`, 40 unless named; no token count ends a session). A game that had begun is then `spent`, and
   its saves and notes stay (one that no session ever began stays `new`). A `spent` game goes on only when a person
-  sets `state` in its `status.json` to `playing` and starts it with a higher bound, or by hand without one.
+  sets `state` in its `status.json` to `playing` and starts it with a bound above what the game has used, or by
+  hand without one.
   What a game has used is kept in its `status.json` (`used_tokens`, in single tokens), which `backup.py` saves and
   restores, so a prune or a restore on another machine does not begin the bound again. That number can be lost: a
   `status.json` cut short leaves only the logs on the machine to count, and a game saved without `game.sav` is not
@@ -618,7 +635,8 @@ Players cost tokens: **never start one without the owner's word.**
   at that moment; the approval of Dec 30 covers neither. The branch
   ties a job to a name, not to a machine: a second clone on a branch of that name starts it too. Started again where
   its games are, a job resumes them by their names; a machine that was replaced must put its games back first
-  (`backup.py restore`), or it plays them a second time. After a change of the sources or after its last day a job
+  (`backup.py restore`), or its launcher starts nothing and the line ends with 4. Where the checkout holds no saved
+  game of a name, the job plays that game a second time. After a change of the sources or after its last day a job
   starts nothing, and the machine reports that instead.
   `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. The list is empty:
   nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which is what GitHub's
