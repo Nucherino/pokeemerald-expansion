@@ -1,0 +1,14 @@
+{
+ "guard": "check-scripts",
+ "commit": "1d7ffb0a7139c1b410de439a0654858890f77908",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "qa-release read all four check-script diffs in full, the same at 1d7ffb0a as at 6d72b281; the loosenings in check_config and evidence_check are recorded (TLS-109, TLS-125); no other change found weakens a check.",
+ "paths": [
+  "agents/orchestrator/check_config.py",
+  "agents/tickets/ticket.py",
+  "tests/evidence_check.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2026-12-30T11:28:58Z"
+}
