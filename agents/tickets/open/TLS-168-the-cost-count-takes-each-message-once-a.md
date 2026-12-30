@@ -3,7 +3,7 @@ id: TLS-168
 team: tools
 owner_team: engineering
 title: The cost count takes each message once, also when an agent was asked again
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four group audits, the seat probe, and the reviews of the gate's and the check machines' tickets
 evidence: agents/results/audit-dec30/audit/groups.json (the documentation group's verifier, and the orchestrator group's findings 6 and 7: 14 agents with two transcripts); the orchestrator's count of Dec 30, 07:10 UTC: 137 of the agents' messages are in two transcript files, 3,466,765 weighted tokens counted twice of 69,857,692
 depends_on: -
-paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py, docs/WORKFLOWS.md
-assignee: -
+paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py
+assignee: coder-39
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_agent_cost.py; python3 tests/docs_check.py
 tokens: 0
@@ -51,3 +51,7 @@ how many repeated messages were left out.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
 - 2026-12-30, orchestrator: proposed to approved. a fault of a tool shown by a run of Dec 30 (its evidence line); tool fixes are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work; not started under the audit's present scope
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py' (it was 'agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py, docs/WORKFLOWS.md').
+- 2026-12-30, orchestrator: docs/WORKFLOWS.md is taken out of the paths so that this ticket can be built beside TLS-169, which named it too: the builder gives the sentence for the commands document in its report and the orchestrator applies it at the merge, where the reviewer reads it.
+- 2026-12-30, orchestrator: assignee set to 'coder-39' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

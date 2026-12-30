@@ -3,7 +3,7 @@ id: TLS-169
 team: tools
 owner_team: engineering
 title: The check machines' script reads a later record of the same name
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four group audits, the seat probe, and the reviews of the gate's and the check machines' tickets
 evidence: the Log of TLS-147 (the reviewer's should-fix of Dec 30: `gate_parts.py` reads the base names only); the Log of TLS-114 (the reviewer's notes of its fourth and sixth looks, and QA's gaps of Dec 30)
 depends_on: TLS-114, TLS-147
-paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/README.md, docs/WORKFLOWS.md
-assignee: -
+paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/README.md
+assignee: coder-41
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_gate_parts.py agents/orchestrator/tests/test_pre_push.py; python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,7 @@ record, and what `collect` prints does not depend on the wording of another scri
 - 2026-12-30, orchestrator: proposed to approved. a fault of a tool shown by a run of Dec 30 (its evidence line); tool fixes are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work; not started under the audit's present scope
 - 2026-12-30, orchestrator: From the reviewer of TLS-114 (its third look, 1fde3394): the paragraph on a machine 1 that does not pass frees only the jobs of machines never sent a message; a machine 1 that reports without having run its job (another ROM, or the check refuses to run) wrote no job record either, and its job stays assigned. The text should say: every job without a published record gets slot-lost. To be written with this ticket.
 - 2026-12-30, orchestrator: From QA of TLS-147 (d518b2c2): with a committed failed build.json and a passing build.run-2.json, gate_parts.py plan refuses and says to run --only build, which answers 'not run': a dead end until this ticket reads the newest build record. Until then: retry a failed build before its record is committed.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/README.md' (it was 'agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/README.md, docs/WORKFLOWS.md').
+- 2026-12-30, orchestrator: docs/WORKFLOWS.md is taken out of the paths (TLS-168 named it too, and both are built side by side): the builder gives the text for the commands document in its report and the orchestrator applies it at the merge, where the reviewer reads it. pre_push.py is not in the paths: the builder uses what that script already offers and changes nothing in it.
+- 2026-12-30, orchestrator: assignee set to 'coder-41' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

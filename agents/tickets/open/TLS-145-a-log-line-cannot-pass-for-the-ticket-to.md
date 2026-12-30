@@ -3,7 +3,7 @@ id: TLS-145
 team: tools
 owner_team: engineering
 title: A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: the Log of TLS-124, QA's line of Dec 30 (two should-fix points and a note)
 depends_on: -
 paths: agents/tickets/ticket.py, agents/tickets/README.md, agents/orchestrator/tests/test_tickets.py
-assignee: -
+assignee: coder-40
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check
 tokens: 0
@@ -48,3 +48,5 @@ recorded yes.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
+- 2026-12-30, orchestrator: assignee set to 'coder-40' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
