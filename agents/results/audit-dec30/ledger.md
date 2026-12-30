@@ -78,6 +78,36 @@ How O2, O10 and O12 fit together: the seat probe has its yes (O10). The first ch
 machine with a test job", so it waits for the exact request of O12; after it has passed, the five check machines
 run under O2 and O16. A simulator job and players stay closed.
 
+### What stays closed without the owner's approval (the brief of Dec 30, word for word)
+
+"The following operations are prohibited until the required explicit, dated owner approval is present and
+verified:"
+
+- "Running `fleet.sh play`."
+- "Starting cloud/player/simulator jobs."
+- "Running Phase 7 paid validation."
+- "Changing `.claude/settings.json`."
+- "Changing the `fleet.sh play` authorization rule."
+- "Modifying frozen game, ROM, simulator, calibration, saved-game, or stored-result surfaces."
+- "Enabling GitHub checks or changing branch protection."
+- "Authorizing a new player round."
+- "Making game-design decisions that are explicitly owner-gated."
+
+"Do not infer approval from:"
+
+- "A previous recommendation."
+- "An empty or permissive configuration."
+- "A ticket marked ready."
+- "A successful dry run."
+- "An agent's suggestion."
+- "A prior conversation."
+- "The presence of an available allowance."
+
+"If an approval is missing, mark the corresponding work BLOCKED and continue with independent authorized work."
+
+The table above holds every approval given so far, with what each does not cover. An operation of the first list
+that no row of the table covers is closed.
+
 ## 5. This audit's tickets
 
 Filed with `agents/tickets/ticket.py`; the board is `agents/tickets/BOARD.md`. This table says who built,

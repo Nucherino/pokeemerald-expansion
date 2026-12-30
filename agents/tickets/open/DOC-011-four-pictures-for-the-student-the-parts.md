@@ -3,7 +3,7 @@ id: DOC-011
 team: docs
 owner_team: documentation
 title: Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails
-status: review
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -68,3 +68,5 @@ Four new pages, each with one Mermaid diagram (GitHub draws it), a paragraph on 
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).
+- 2026-12-30, qa-release: QA of the merged commit ac594dd1, read at 8f6f667d in a checkout of its own: NOT READY. Must-fix: page 1, 'visitors see a state that has been through every step' is false on record: the gate lets a second party leave checks out, and the commit on master has 10 checks passed and 9 left out. The four pictures draw and every label is readable; 64 arrows all have a row, and every row read is true (one lacks the players' exception). Ten should-fix: QA's place and the missing first step (a ticket is filed) in picture B; the guard's word in picture C; 'each clone' not 'each checkout'; 'the only automatic layer'; the players' exception where locks are freed; a build does not wait for a loose emulator but make may still refuse; 'nothing acts on it until the next job asks'; 'in the ordinary case'; nothing says what fails together (job, checkout, machine); words without an explanation.
+- 2026-12-30, orchestrator: review to implementing. QA's findings on the merged pages go to another writer for one fix round, then to the reviewer and back to QA

@@ -3,7 +3,7 @@ id: DOC-010
 team: docs
 owner_team: documentation
 title: Why the work is arranged this way: ten rules and the reason for each
-status: review
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -68,3 +68,5 @@ where it stops fitting. Every technical word is explained at first use.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).
+- 2026-12-30, qa-release: QA of the merged commit ac594dd1, read at 8f6f667d in a checkout of its own: no must-fix. The ten rules each have a heading with the rule, the harm and the enforcement; about 85 statements on what enforces a rule were read against the scripts on this commit, none false or overstated; no control is claimed that is not there; 3 of 4 shown commands run and match (ticket.py check not run by QA). Should-fix: words used without an explanation (path as a listed risk, probe, audit, Log, job, second party, default branch, detaches). Notes: a 'written rule' with no file named; the sentence on what is not a yes names no source; page 2 does not say that the guards are not on dev yet; page 3 states what GitHub lets through without its mark.
+- 2026-12-30, orchestrator: review to implementing. QA's findings on the merged pages go to another writer for one fix round, then to the reviewer and back to QA
