@@ -3,7 +3,7 @@ id: TLS-177
 team: tools
 owner_team: engineering
 title: The check machines' script sorts the gate's reasons without reading their wording
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the builds and 
 evidence: the build and the review of TLS-169 (its Log, Dec 30, commit 06c646f0): the third line of its "Accepted when" (a collected record whose reason has another wording is still sorted right) is not met, because `gate` of `pre_push.py` gives its reasons as texts only and `gate_parts.py` (`judged`, `cannot_count`) sorts them by their wording; the builder's test `test_collect_sorts_the_gates_reasons_by_the_wording_pre_push_has` holds the two files together and fails when one of five wordings changes. From the same review's notes: when a part's newest record cannot count, `collect` leaves it out, copies the older passing one, and ends with "the gate counts what is here" beside exit code 1; a record under the plain name that a fresh machine publishes after a `run-2` of the same part ranks below that older `run-2`
 depends_on: TLS-169
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/reference.py, agents/orchestrator/README.md, docs/WORKFLOWS.md, docs/ops/reference/push-gate-checks.md, docs/ops/reference/commands.md
-assignee: -
+assignee: coder-130
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_pre_push.py agents/orchestrator/tests/test_gate_parts.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -69,3 +69,5 @@ last line never reads as a clean result when a record was left out.
 - 2026-12-30, orchestrator: From the review of TLS-191 (Dec 30, at `9a767277`), for this ticket's builder: no test ties the list of guards in the opening text of `agents/orchestrator/pre_push.py` to the table, so a new guard could go unnamed there again (it happened with `approvals`). One test in test_pre_push.py: every guard the table holds is named in the opening text.
 - 2026-12-30, orchestrator: From QA of TLS-166 (Dec 30, at `e0f314fd`, made-up folders), for this ticket's builder, in the text of `handed_on` in `agents/orchestrator/reference.py` (text only, unless the fix is one line and has a test): the script does not see a loop over a SLICE of a list of lists that changes the rows (`for row in SIZES[:]: row.append(...)` writes the pages), nor `vars()["SIZES"]` and `locals()["SIZES"]`, the twins of the refused `globals()`, nor a helper that is decorated, assigned again or defined twice, nor a built-in name defined again. Its text says a loop over the lists a table holds is found: name these limits there, in the words of the text's other limits.
 - 2026-12-30, orchestrator: Found by the orchestrator in the gate's own run for the third landing (Dec 30, 14:42 to 14:51 UTC, `pre_push.py --base` at `6cb9ff45`, a run of all 19 checks), for this ticket's builder, in `agents/orchestrator/pre_push.py`: one quick check failed (`orchestrator-tests`), nine passed, and the nine checks of the tiers after it were each printed as 'not run (a check of the tier quick failed); no record'. The run's last line then said '18 of 19 checks passed for 6cb9ff45d7; failed: orchestrator-tests.': it counts what was not run as passed. Nothing gets through by it (the hook reads the records, and those nine have none), but the line is untrue. It must count what passed, what failed and what was not run, each as it is, with a test that fails without the change.
+- 2026-12-30, the orchestrator: assignee set to 'coder-130' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.

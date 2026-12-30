@@ -3,7 +3,7 @@ id: TLS-203
 team: tools
 owner_team: engineering
 title: A top-up's earlier rows come with their settings, and the same rows are one work
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-1
 evidence: the review of TLS-151 (`00f542df`) and the review of its documents (`d1a6f53a`), each by reading the code and by runs in made-up rounds: `run_job.py` (`put_earlier`) copies the rows of the earlier result files and not the `.json` that lies beside each (the settings the simulator wrote for them: the ROM, the simulator's version, the switches), so the simulator's own stop for 'had other settings' does not fire for the copied rows; in played mode a fight's key holds no `config`, so a hand-written played-mode job with `builds_on` counts rows of another ROM as fought and does not fight them (the planner `sim_jobs.py` writes controlled lines only, where such rows are fought again); the same rows stored packed and plain have two sha1 and count as two works (a made-up queue printed 'same rows packed and plain: both queued'); rows of two earlier files that both hold a fight are stored twice (counted once by the readers)
 depends_on: -
 paths: agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+assignee: coder-134
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_run_job test_scheduler test_sim_jobs; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -61,3 +61,5 @@ packed or plain. The simulator's files are not changed.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ag.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix that two reviews of TLS-151 found, of the kind the owner's answer O27 names (it only adds refusals to the job runner and changes no rule of the gate); filed after that answer and approved under CLAUDE.md (tool fixes are built without asking), and reported to the owner as outside the set that was put before them (page 3 of the questions); its paths name no frozen surface of the audit: no file under agents/sim/ (the simulator is read, not changed), no calibration data, no saved game, no stored result, not .claude/settings.json; no simulator is run. It is built before the queue's other open tickets, because it concerns how balance numbers would be put together.
+- 2026-12-30, the orchestrator: assignee set to 'coder-134' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.

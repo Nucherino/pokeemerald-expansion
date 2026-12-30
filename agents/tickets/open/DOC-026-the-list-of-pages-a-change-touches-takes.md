@@ -3,7 +3,7 @@ id: DOC-026
 team: docs
 owner_team: documentation
 title: The list of pages a change touches takes a path written from inside `app/`
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: a follow-up from QA of DOC-021 
 evidence: QA of DOC-021 (its Log, Dec 30, commit bf392aae): `named()` called with the changed file returns nothing for docs/DESIGN.md, lines 324 and 330; read again by the orchestrator on the audit's branch (the function reads a name from the repository's root and from the page's own folder only)
 depends_on: DOC-021
 paths: tests/docs_check.py, tests/tools_check.py, tests/README.md, agents/teams/docs.md
-assignee: -
+assignee: coder-132
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -54,3 +54,5 @@ that is cut short ends without a traceback. The brief says what the list still m
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-t.md.
 - 2026-12-30, orchestrator: proposed to approved. a fix of the documents check's new option that QA of DOC-021 asks for; no decision about the game, the story or paid work; filed after the owner's answer O27 and approved under CLAUDE.md (bug fixes and tool fixes are built without asking); its paths name no frozen surface (it reads the game's files and changes none); it waits for the other tickets on the tools' tests, one after another
+- 2026-12-30, the orchestrator: assignee set to 'coder-132' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
