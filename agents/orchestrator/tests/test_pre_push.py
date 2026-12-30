@@ -424,6 +424,15 @@ class Gate(unittest.TestCase):
                 self.commit("the records")
                 judged = gate()
                 self.assertEqual((judged.returncode != 0, refused_for in judged.stderr), (bool(refused_for), True), judged.stderr)
+        self.git("reset", "-q", "--hard", self.first)  # a check the push adds needs no second party: it runs and passes like the others
+        self.write("agents/config/test-routing.yaml", MADE_UP.replace("  units:\n    tier: build", '  extra:\n    tier: quick\n    kind: script-check\n    command: [python3, tests/say.py, lint]\n'
+                                                                      '    pass: "^lint: 0 faults$"\n  units:\n    tier: build').replace("always: [lint]", "always: [lint, extra]"))
+        self.commit("the table with one check more")
+        ran = self.tool()
+        self.assertIn("4 of 4 checks passed", ran.stdout, ran.stderr)
+        self.commit("the records")
+        judged = gate()
+        self.assertEqual((judged.returncode, judged.stderr), (0, ""))
         self.git("reset", "-q", "--hard", self.first)
         self.write("agents/config/test-routing.yaml", MADE_UP + "# a comment changes no check\n")
         self.commit("the table's comments alone")

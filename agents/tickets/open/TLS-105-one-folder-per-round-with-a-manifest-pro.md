@@ -16,7 +16,7 @@ depends_on: -
 paths: `agents/orchestrator/aggregate.py`, `agents/orchestrator/tests/`, `agents/results/rounds/`, `tests/evidence_check.py` (the new folder may grow), `docs/WORKFLOWS.md`, `docs/README.md`
 assignee: orchestrator
 reviewer: code-reviewer
-tests: agents/orchestrator/tests/test_aggregate.py (10 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py
+tests: agents/orchestrator/tests/test_aggregate.py (14 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py
 tokens: 0
 ---
 
@@ -50,3 +50,5 @@ The audit's steps 3.6 and 5.4: a round's results are spread over two folders and
 - 2026-12-29, the orchestrator: testing to review.
 - 2026-12-29, orchestrator: Review: accept with fixes. Must-fix: a game still playing or parked counted as done, and the round's own commit and ROM were never compared. Fixed: a game is done only with state done and its four files not empty, a job only with done and exit code 0; the round's own commit and ROM are compared; a game in another type's folder and a round that plans nothing are faults; a game's own facts are read from its status.json when it holds them (no launcher writes them yet). Outside its paths, its commit also changed agents/README.md.
 - 2026-12-30, orchestrator: Second look: accept. Test gap closed: an exit code of false or 0.0 is not 0.
+- 2026-12-30, the orchestrator: tests set to 'agents/orchestrator/tests/test_aggregate.py (14 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py' (it was 'agents/orchestrator/tests/test_aggregate.py (10 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py').
+- 2026-12-30, orchestrator: QA: ready. The reviewer on the one-line test change: accept.

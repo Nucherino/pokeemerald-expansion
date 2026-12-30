@@ -340,6 +340,11 @@ class ByHand(unittest.TestCase):
                 self.assertEqual((queue.job("second")["state"], queue.job("here-2")["state"]), ("waiting", "waiting"))
                 with self.assertRaisesRegex(scheduler.No, f"here-2 may not start: the queue's entry {name} cannot be read and may be running"):
                     queue.event("started", "here-2", NOW)  # a start typed by hand (run_job.py --here) is held by the same rule
+        queue = queue_of(approved(), job("first", "story-check"), job("second", "story-check"), job("here-1", "unit-tests", "here", yes=False))
+        queue.plan(NOW, record=True)
+        queue.job("here-1").update(state="Running")
+        self.assertEqual(queue.event("started", "second", NOW, slot=2), "started on slot 2")  # it had its slot before: what its machine does is still recorded,
+        self.assertEqual(queue.event("heartbeat", "second", NOW), "still running")            # so the plan does not take it for a session that never started
 
     def test_one_id_twice_and_one_slot_twice(self) -> None:
         queue = queue_of(approved(), job("first", "story-check"), job("second", "story-check"), job("third", "story-check"))

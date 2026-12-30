@@ -50,7 +50,9 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a change is judged by two tables, the one it brings and the one the branch already has: a commit cannot empty
   the rules for itself. A push that changes the table (anything but its comments) needs every check of both
   tables, so that it cannot weaken a rule for the push after it either; a check it takes out or changes (its
-  command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. A branch that has
+  command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. That is the
+  check's entry in the table: the script a check runs is a file like any other, and a push can change it
+  together with what it checks (the list of allowed changes in `tests/evidence_check.py`, for one). A branch that has
   no table yet gets every check;
 - a record must be of the table's command with exit code 0, hold the passing line, and say the tree was clean; a
   check that plays the ROM counts only when it names the ROM the build's record names;
@@ -64,8 +66,8 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 
 Install it once per checkout: `git config core.hooksPath .githooks`. This is a hook on the machine that pushes. It
 is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook, records written by hand
-to say all the right things, or a commit that changes the script itself (the hook runs the script of the checkout
-that pushes) get past it.
+to say all the right things, or a commit that changes the script or what it runs from (the hook runs the scripts
+of the checkout that pushes) get past it.
 
 | Changed | Run |
 |---|---|
@@ -345,7 +347,9 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   - a pool job's slot is free again only when the orchestrator says its session has been ended, however the job
     ended; an entry that is not whole, an id two entries have and a slot two entries hold are reported as INVALID
     and never planned, and while such an entry says it is assigned or running (or its state cannot be read)
-    nothing else starts.
+    nothing else is given a slot and nothing starts on this machine; a pool job that had its slot before is
+    still recorded. The way out is a hand in the queue file: put the entry right, set its state to waiting,
+    done or stopped, or take it out. There is no command for it.
 
   `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json` plays a made-up day
   with a made-up clock: a slot lost twice, a run that takes too long, a second failure that asks for a ticket.
@@ -375,7 +379,8 @@ that no file records as the word `unknown`. A game is done only when its status 
 there and not empty; a job only when its newest record says `done` with exit code 0; anything else (still playing,
 parked, stuck, cut short) is listed as failed with its state. It moves and changes no stored file.
 `… ROUND --check` writes nothing and passes only for a round that plans something, is complete, and is shown to
-share one commit and one ROM (the round's own, where `round.json` records them). `… ROUND --from-branch REF` first copies the round's job records out of a machine's branch, never over a
+share one commit and one ROM (the round's own, where `round.json` records them); for any other it ends with
+exit code 1 and says which of the three is missing. `… ROUND --from-branch REF` first copies the round's job records out of a machine's branch, never over a
 record that is here already.
 
 Round 4 (`r4`) is described there after the fact: 126 of 126 games with their files, 959 interview answers, 2,186

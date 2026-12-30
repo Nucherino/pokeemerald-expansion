@@ -16,7 +16,7 @@ depends_on: -
 paths: agents/orchestrator/draw.py, agents/orchestrator/digest.py, agents/orchestrator/tests/test_draw.py, agents/orchestrator/tests/test_digest.py, agents/config/questions.proposed.yaml, agents/results/rounds/r4/interviews.json, docs/WORKFLOWS.md, agents/README.md
 assignee: orchestrator
 reviewer: code-reviewer
-tests: python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 7 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py
+tests: python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 8 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
 ---
 
@@ -51,3 +51,4 @@ The audit's steps 5.2 and 5.3 (the part without a model): a game's temper follow
 - 2026-12-29, the orchestrator: testing to review.
 - 2026-12-29, orchestrator: Review: accept with fixes, now made: the seed printed for an empty seed; a seed that is not UTF-8 is a refusal; tests for the last check before a draw is given out and for a type with four games; the guide no longer says travel follows from type and starter today (it does only with TRAVEL=mixed), and says the 139 is a floor.
 - 2026-12-30, orchestrator: Second look: accept.
+- 2026-12-30, the orchestrator: tests set to 'python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 8 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py' (it was 'python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 7 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py').

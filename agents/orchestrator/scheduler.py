@@ -422,7 +422,7 @@ class Queue:
                 raise No(f"{job_id} is {job['state']}: only a job that has a slot, or one that runs here, is started")
             if self.held(job, at):
                 raise No(f"{job_id} may not start: {self.held(job, at)}")
-            if self.unread():
+            if not pool and self.unread():  # a pool job got its slot from the plan, which is held by the same rule; its start is only recorded here
                 raise No(f"{job_id} may not start: the queue's entry {self.unread()[0]} cannot be read and may be running: nothing starts until it is put right")
             if slot is not None and job.get("slot") not in (None, slot):
                 raise No(f"{job_id} was given slot {job['slot']}, not slot {slot}")

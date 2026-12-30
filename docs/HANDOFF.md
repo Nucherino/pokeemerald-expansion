@@ -15,15 +15,19 @@ started.**
   validation (phase 7) before the owner's word; few agents, by a written rule; `fleet.sh play` not a free way to
   start players.
 - **The state.** `master`: `68370714` (the audit's commit). `dev`: `2df2e20ca3` (phase 1). The session's branch
-  is ahead of `dev` by tickets TLS-098 to TLS-106 and DOC-006 (`git log origin/dev..HEAD`), all in `review` on
-  the board (TLS-103 `approved`: built, and waits for TLS-102 to be complete). Worktrees: none kept. Cloud
-  sessions, scheduled tasks, players, simulator jobs: none running, none started. There is no queue file and no
-  list of authorized play jobs yet: both read as empty. `spending.approved` is false and its marks are empty
+  is ahead of `dev` by eleven tickets, TLS-097 to TLS-106 and DOC-006 (`git log origin/dev..HEAD`): TLS-098 to
+  TLS-106 and DOC-006 are in `review` on the board (TLS-103 `approved`: built, and waits for TLS-102 to be
+  complete); TLS-097 was closed as `complete` on the board before it reached `dev`, which was too early, and
+  goes there with the rest. Worktrees: none kept. Cloud sessions, scheduled tasks, players, simulator jobs: none
+  running, none started. There is no queue file, and the list of authorized play jobs
+  (`agents/orchestrator/authorized_jobs.json`) is empty. `spending.approved` is false and its marks are empty
   (`agents/config/resources.yaml`). `CLAUDE.md` is unchanged: its diff waits for the owner.
 - **Why `dev` has not moved yet.** The gate before a push (`agents/orchestrator/pre_push.py`, the hook
   `.githooks/pre-push`) gives a branch that has no routing table every check, and `dev` has none: 19 checks,
-  the story check for all 18 types among them. They are run once the reviewers' second look is in, on the
-  final commit; their records go to `agents/results/checks/<commit>/`. Until then there is no check record.
+  the story check for all 18 types among them. The reviewers accept every ticket; QA (a `qa-release` seat, in
+  a checkout of its own) found the last fixes unread by a reviewer and three sentences that said too much, all
+  put right. The 19 checks run on the final commit; their records go to `agents/results/checks/<commit>/`.
+  Until then there is no check record, and no record is not a pass.
 - **Next safe task:** `python3 agents/orchestrator/pre_push.py --list`, then the same without `--list` (nothing
   else may build or use the emulator meanwhile), commit the records, `git push origin HEAD:dev`. Never `master`.
 

@@ -16,7 +16,7 @@ depends_on: -
 paths: `agents/config/resources.yaml`, `agents/orchestrator/locks.py`, `agents/orchestrator/tests/`, `app/Makefile`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`
 assignee: orchestrator
 reviewer: code-reviewer
-tests: agents/orchestrator/tests/test_locks.py (18 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py
+tests: agents/orchestrator/tests/test_locks.py (31 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py
 tokens: 0
 ---
 
@@ -52,3 +52,4 @@ The audit's step 3.2: nothing says how many emulators a machine may run, which j
 - 2026-12-29, the orchestrator: Second review, fixes: run handles TERM, HUP and INT (stops its command, frees its locks); a players job lasts until the programs it leaves behind end and is stopped at its limit; a killed run's leftover is stopped by the next job once its limit is past; a damaged holders file stops every job instead of being read as empty; the guard lock has a limit; the timeout's exit code is 74 (75 was the MCP server's); the build's guard also sees an emulator by any spelling of the path and a tool between two emulators.
 - 2026-12-29, orchestrator: Second review: accept with fixes. Must-fix: run waited for, and at the limit stopped, any process that merely named one of the kind's detached files (a tail, an editor, a players line started by hand). Fixed: only an interpreter that runs the program and carries this job's mark in its environment (MONOTYPE_JOB) counts. Also: a holder with odd entries is a damaged file, not a traceback. Note kept in the guide: busy refuses a build beside any script of agents/sim, tests/play or agents/players, also one that plays no ROM.
 - 2026-12-30, orchestrator: Third look: accept. The reviewer repeated its tail and hand-started-player tries: none was waited for or stopped; the job's own detached player was. Kept as said in the script: a player started with an emptied environment is not seen and outlives its job.
+- 2026-12-30, the orchestrator: tests set to 'agents/orchestrator/tests/test_locks.py (31 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py' (it was 'agents/orchestrator/tests/test_locks.py (18 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py').

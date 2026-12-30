@@ -49,3 +49,4 @@ A commit that only deletes or moves a source under `app/` leaves no file newer t
 - 2026-12-29, the orchestrator: reviewer set to 'code-reviewer' (it was 'unknown').
 - 2026-12-29, the orchestrator: tests set to 'tests/tools_check.py (Worktree); a real worktree made and removed' (it was 'unknown').
 - 2026-12-29, the orchestrator: review to complete. accepted by the reviewer at its second look; every step of the log since the build is read, 14 tests pass, and a real worktree was made and removed. Left as it is and said in the script: a ROM whose time was set by hand.
+- 2026-12-30, orchestrator: A correction, found by QA on Dec 30: this ticket was moved to complete on Dec 29 although its commit was only on the session's branch, not in dev (complete means merged into dev). Its code is unchanged since the reviewer's second look; it reaches dev with tickets TLS-098 to TLS-106 and DOC-006.

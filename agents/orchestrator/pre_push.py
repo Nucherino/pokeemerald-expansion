@@ -13,8 +13,9 @@ the pushed one: a check either asks for is needed, a check the branch's table as
 defines it (the same command, judged by its lines), and the second parties are the branch's. A push that changes
 the table itself (anything but its comments) is asked for every check of both tables. So a push cannot empty the
 table, redefine a check or name its own second party for itself, neither at once nor for the push after it;
-changing what a check runs takes a second party's word for that commit (--skip). A branch that holds no table yet
-gets every check.
+changing a check's entry in the table (its command, its kind, its lines) takes a second party's word for that
+commit (--skip). The script a check runs is a file like any other: a push can change it together with what it
+checks, and only a reader of the diff sees that. A branch that holds no table yet gets every check.
 
 A check has passed only when its command ended with exit code 0 AND its output has the line a pass prints AND none
 of the lines a fault prints. Its record is agents/results/checks/COMMIT/NAME.json: the commit it ran on, the
@@ -41,7 +42,8 @@ to: the play checks then need a second party's word too.
 What this is, and is not: a hook on this machine that keeps an unchecked change from being pushed by mistake. It
 is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook installed
 (`git config core.hooksPath .githooks`), a record written by hand in the right form, or a commit that changes this
-script itself (the hook runs the script of the checkout that pushes) all get past it. Rules that hold on GitHub
+script or what it runs from (the hook's file, conf.py; the hook runs the scripts of the checkout that pushes) all
+get past it. Rules that hold on GitHub
 are the owner's setting there.
 """
 import argparse
@@ -391,7 +393,7 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
         elif record.get("state") != "passed":
             problems.append(f"{name}: {record.get('state')}: {record.get('why')}")
         else:
-            defined = [table["checks"].get(name)] + ([older["checks"].get(name)] if name in asked_before else [])
+            defined = [table["checks"].get(name)] + ([older["checks"][name]] if name in asked_before and name in older["checks"] else [])  # a check the push adds has one definition
             if None in defined or any({key: one.get(key) for key in DEFINES} != {key: defined[0].get(key) for key in DEFINES} for one in defined):
                 problems.append(f"{name}: this push takes it out of the table or changes what it runs, and the branch's table asks for it: "
                                 f"a second party leaves it out for this commit (--skip), or the table changes in a push that does not need it")
