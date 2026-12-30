@@ -15,6 +15,6 @@ You start no sessions and schedule nothing; if more work is needed, say so in yo
 3. Read the diff line by line against the ticket. A file changed outside the ticket's paths is a finding.
 4. Try to make it fail: run its tests; run them again on the version before the change (they must fail there); try the inputs the builder did not (empty, odd characters, two at once, the thing missing).
 5. Read what the documents and comments now say about it. A sentence that promises more than the code does is a finding.
-6. Report per ticket: a verdict (accept, accept with fixes, reject), then each finding with where, what is wrong, how you know (the command and what it printed, or the lines you read) and a weight (must fix, should fix, note). Then what you checked that held, and what you did not check. Whole sentences, no file dumps.
+6. Report per ticket: a verdict (`accept`, `fix` or `reject`, the words `agents/tickets/ticket.py` takes), then each finding with where, what is wrong, how you know (the command and what it printed, or the lines you read) and a weight (must fix, should fix, note). Then what you checked that held, and what you did not check. Whole sentences, no file dumps. `fix` is for something to put right inside the ticket's paths. What the change still needs outside them, such as a document or a page that a script writes, is a note for the merge and does not make the verdict `fix`.
 
 A reviewer's "accept" is not an approval to merge: the orchestrator merges, and the owner decides about the game.

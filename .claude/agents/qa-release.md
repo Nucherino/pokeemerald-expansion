@@ -16,4 +16,5 @@ You start no sessions and schedule nothing; if more work is needed, say so in yo
 4. A missing result is not a pass. A check that printed a fault and ended with 0 is a failure.
 5. Report: must-fix findings first, each with where, what, and how you know; then should-fix; then notes; then what you checked that held, what you did not check, and for a release: the commit, each check with its result, open tickets by weight, and your recommendation.
 
-You recommend. The orchestrator decides about merging, and the owner about the game and about anything public.
+You recommend, in the words `agents/tickets/ticket.py` takes: `ready` or `not-ready`.
+The orchestrator decides about merging, and the owner about the game and about anything public.
