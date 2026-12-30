@@ -3,6 +3,7 @@
     python3 agents/sim/calibration/plan.py … | python3 agents/orchestrator/sim_jobs.py - --round ROUND --commit SHA --rate N
     python3 agents/orchestrator/sim_jobs.py FILE… --round ROUND --commit SHA --rate N [--minutes M] [--where pool|here]
                                             [--built FOLDER] [--yes-date DAY --yes-words "..."] [--out FILE] [--queue FILE]
+                                            [--builds-on RESULT…]
 
 It writes the plan's file for `scheduler.py add` and nothing else: it starts no fight, no machine and no session,
 and it reads the queue without writing it. FILE holds the lines agents/sim/calibration/plan.py prints (`-`: they
@@ -10,10 +11,18 @@ are piped in); comments and empty lines are passed over, any other line refuses 
 
 One line is one job of the kind `sim-share`, because a job runs one command. The words are put in the order the
 kind's pattern wants (--out and --summary right after -j), and the two result files are in the job's own folder of
-its round, agents/results/rounds/ROUND/jobs/ID/, their names in small letters. So a job finds no earlier fights
-there: it fights all of its line, a top-up too. The job's key is its line's words without -j and the result files,
-with the commit and the ROM, so the queue takes the same fights once as long as they are cut the same way: with
-another --rate or --minutes the parts of a cut line can get other keys.
+its round, agents/results/rounds/ROUND/jobs/ID/, their names in small letters. So a job that names no earlier files
+finds no earlier fights there and fights all of its line. The job's key is its line's words without -j and the result
+files, with the commit, the ROM and the sha1 of each earlier file, so the queue takes the same line, cut the same way,
+once (for the same earlier files): with another --rate or --minutes the parts of a cut line can get other keys, and
+two lines that share some fights are two jobs.
+
+A top-up names them with --builds-on: result files of earlier jobs of the same round, .csv or .csv.gz, under
+agents/results/rounds/ROUND/ in the --built checkout. A file goes, with its sha1, to every job of the lines whose
+--out has its name (sim_ctl_FIRE.csv and a stored sim_ctl_fire.csv.gz are one name); a file whose name no line writes
+into refuses the run. run_job.py puts their rows where the job writes before it starts, and sim.py then fights only
+what they lack of the same game, simulator and switches. The commit must hold the files: run_job.py refuses the job
+otherwise. The fights and minutes this script prints are of the whole lines.
 
 A line with more fights than fit the kind's minutes at --rate is cut into several jobs, by its types, then its
 bosses, advice and levels. sim.py draws a team from its type, boss and number alone, so the parts fight the line's
@@ -33,7 +42,7 @@ import math
 import re
 import shlex
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -99,16 +108,43 @@ def cut(line: dict, most: int) -> list[dict]:
     raise No(f"{fights(line):,} fights of one boss, type, advice and level do not fit one job ({most:,}), and -n cannot be cut")
 
 
-def job(line: dict, round_id: str, where: str, commit: str, rom: str, rate: float, yes: dict | None) -> dict:
+def file_name(path: str) -> str:
+    """A result file's name as a job's folder has it, without .csv or .csv.gz: what joins an earlier file to a line."""
+    return re.sub(r"[^a-z0-9_-]", "_", re.sub(r"[.]csv([.]gz)?$", "", Path(path).name).lower())
+
+
+def earlier_files(files: list[Path], built: Path, round_id: str) -> dict[str, list[list[str]]]:
+    """{a name: [[a file of the round in the built checkout, its sha1], ...]} of the files given with --builds-on."""
+    root, found = built.resolve(), defaultdict(dict)
+    for file in files:
+        if file.is_symlink():
+            raise No(f"--builds-on {file} is a link: name the file itself")
+        if not file.is_file():
+            raise No(f"--builds-on {file} is no file here")
+        path = file.resolve()
+        if not path.is_relative_to(root / scheduler.ROUNDS / round_id):
+            raise No(f"--builds-on {file} is not a file of the round {round_id} ({scheduler.ROUNDS}/{round_id}/ in {root})")
+        if not path.name.endswith((".csv", ".csv.gz")):
+            raise No(f"--builds-on {file} is no .csv or .csv.gz file")
+        found[file_name(path.name)][path.relative_to(root).as_posix()] = hashlib.sha1(path.read_bytes()).hexdigest()
+    return {name: [[path, sha1] for path, sha1 in sorted(files_of.items())] for name, files_of in found.items()}
+
+
+def job(line: dict, round_id: str, where: str, commit: str, rom: str, rate: float, yes: dict | None, earlier: list) -> dict:
     work = [word for option, values in line.items() if option not in ("-j", *scheduler.WRITES) for word in (option, *values)]
     key = f"{KIND} {' '.join(work)} at {commit} rom {rom}"
+    if earlier:
+        key += f" on {' '.join(sorted({sha1 for _, sha1 in earlier}))}"
     types = f"{line['--types'][0].lower()}-" if len(line["--types"]) == 1 else ""
     name = f"{round_id}-{types}{hashlib.sha1(key.encode()).hexdigest()[:10]}"
-    stem = re.sub(r"[^a-z0-9_-]", "_", Path(line["--out"][0]).stem.lower())
+    stem = file_name(line["--out"][0])
     folder = f"{scheduler.ROUNDS}/{round_id}/jobs/{name}"
     command = [*START, "-j", *line["-j"], "--out", f"{folder}/{stem}.csv", "--summary", f"{folder}/summary_{stem}.csv", *work]
     made = {"id": name, "kind": KIND, "where": where, "commit": commit, "rom_sha1": rom, "command": command, "key": key, "round": round_id,
             "note": f"{fights(line)} fights, about {math.ceil(fights(line) / rate / 60)} minutes at {rate:g} a second"}
+    if earlier:
+        made["builds_on"] = earlier
+        made["note"] += f"; that is the whole line, and it builds on {len(earlier)} earlier files"
     return {**made, "owner_yes": yes} if yes else made
 
 
@@ -119,8 +155,8 @@ def plan(args) -> int:
     queue = scheduler.Queue(scheduler.load(args.queue), settings)
     limit = settings["job_kinds"][KIND]["minutes"]
     minutes = limit if args.minutes is None else args.minutes
-    if not 0 < args.rate < math.inf:
-        raise No("--rate is a number of fights a second above 0")
+    if not args.rate > 0 or not math.isfinite(args.rate * limit * 60):  # a job's share of fights is rate x minutes x 60
+        raise No(f"--rate is a number of fights a second above 0, and {args.rate:g} is none or too large to reckon with")
     if not 0 < minutes <= limit:
         raise No(f"--minutes is above 0 and at most the {limit} a {KIND} job may take")
     now = scheduler.now_text()
@@ -138,9 +174,14 @@ def plan(args) -> int:
     lines = [line for name in args.files for line in planner_lines(sys.stdin.read() if name == "-" else Path(name).read_text())]
     if not lines:
         raise No("no sim.py line was given: the planner prints none when nothing is needed")
+    earlier = earlier_files(args.builds_on, args.built, args.round)
+    written = {file_name(line["--out"][0]) for line in lines}
+    if unused := [pairs[0][0] for name, pairs in earlier.items() if name not in written]:
+        raise No(f"--builds-on {unused[0]}: no line writes into a file of its name (the lines write into {', '.join(sorted(written))[:200]})")
     most = int(args.rate * minutes * 60)
     parts = [cut(line, most) for line in lines]
-    jobs = [job(part, args.round, args.where, commit, rom, args.rate, yes) for own in parts for part in own]
+    jobs = [job(part, args.round, args.where, commit, rom, args.rate, yes, earlier.get(file_name(part["--out"][0]), []))
+            for own in parts for part in own]
     queue.add(jobs, now)  # in memory: what the queue would refuse is refused here
 
     text = json.dumps({"jobs": jobs}, indent=1) + "\n"
@@ -155,7 +196,11 @@ def plan(args) -> int:
     longest = max(fights(part) for own in parts for part in own)
     print(f"{len(lines):,} lines, {total:,} fights: {len(jobs):,} jobs in the round {args.round} ({sum(len(own) > 1 for own in parts):,} lines cut). "
           f"At {args.rate:g} fights a second about {total / args.rate / 3600:,.1f} machine-hours, the longest job {math.ceil(longest / args.rate / 60)} minutes.")
-    print("Each job writes into a folder of its own, so it fights all of its line: a top-up's earlier fights are fought again.")
+    if topped := sum("builds_on" in one for one in jobs):
+        print(f"{topped:,} of the jobs build on earlier files: their rows are put into the job's folder before it starts, and sim.py fights only what "
+              "they lack (of the same game, simulator and switches). Any other job fights all of its line. The fights and times above are of the whole lines.")
+    else:
+        print("Each job writes into a folder of its own, so it fights all of its line: a top-up's earlier fights are fought again, unless it names their files (--builds-on).")
     for why, count in Counter(filter(None, (queue.held(one, now) for one in jobs))).items():
         print(f"the queue would hold {count:,} of them now: {why}")
     print(f"Written to {out}. Nothing is queued: python3 agents/orchestrator/scheduler.py add {shlex.quote(str(out))}")
@@ -170,6 +215,8 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--rate", type=float, required=True, help="fights a second of one machine; no default, since no stored run measured it")
     parser.add_argument("--minutes", type=float, help="the minutes a job is cut to (default: the kind's)")
     parser.add_argument("--where", choices=("pool", "here"), default="pool")
+    parser.add_argument("--builds-on", type=Path, nargs="+", action="extend", default=[], metavar="RESULT",
+                        help="a top-up's earlier result files of the round (.csv, .csv.gz): each goes to the lines that write into a file of its name")
     parser.add_argument("--built", type=Path, default=REPO, help="the checkout the commit was built in (default: this one)")
     parser.add_argument("--yes-date", help="the day of the owner's yes, with --yes-words")
     parser.add_argument("--yes-words", help="the owner's words")

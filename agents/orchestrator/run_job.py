@@ -8,7 +8,7 @@ On a pool machine `dev` alone decides what may run: the queue, and from agents/c
 all read from the one commit one fetch brought; a `dev` with no `retired_profiles` retires nothing, and one where it is
 anything but a list of names runs nothing. `priorities` and the machine's own sections are this checkout's. A kind's
 limits are `dev`'s too: the locks and the time limit are read from this checkout, so a job whose kind has other
-`minutes`, `emulators`, `groups` or `retries` here than on `dev` does not run on a slot. With --here all of the settings
+`minutes`, `emulators`, `groups`, `retries` or `detached` here than on `dev` does not run on a slot. With --here all of the settings
 are this checkout's and nothing is compared. Starts of this script in one repository take turns to fetch, and a fetch
 that fails is tried once more after a short wait.
 
@@ -33,11 +33,20 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
 - for a kind of job that says `reads: everything` in `job_kinds`, every tracked file is the job's commit's and nothing
   in the whole checkout is changed or new (whole_checkout says what is left out); another word there runs nothing;
 - this try of the job has no record here yet;
+- each file that its `builds_on` names (a top-up's earlier results) is here, is no link and is reached through none, has
+  the sha1 the job names (of the file as stored, packed or not), is the commit's, is unpacked where it is packed (.gz)
+  and has the first one's header line; and its --out file, if an earlier try left one, begins with their rows;
 - no run of the job is already under way on this machine. Such a second run writes nothing in the job's folder.
 
 Replace refs (`git replace`) are ignored by this script's own git calls. Not held: a checkout whose remote, refs,
 index, ignore rules or git settings were changed on purpose in another way, and a job whose commit has an older copy of
 this script, since the machine runs the copy of the job's commit.
+
+A top-up (`builds_on`) finds its earlier rows where its command writes: before the start they are written under the
+name of its --out, in the job's own folder, the header once and then the rows of each file in the order named, so that
+sim.py does not fight again what they hold. The named files are only read. A file that an earlier try left under that
+name and that begins with these rows is kept, so a retry has each row once and keeps what that try fought. The record
+has the job's `builds_on`: a file with such a record holds rows of earlier runs.
 
 Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). A job whose command
 leaves programs running (the players: `detached` in its kind) lasts until those have ended; it is not recorded as
@@ -61,6 +70,7 @@ then not told that the job ended.
 import argparse
 import contextlib
 import fcntl
+import gzip
 import hashlib
 import json
 import os
@@ -69,6 +79,7 @@ import subprocess
 import sys
 import threading
 import time
+import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -86,7 +97,7 @@ SOURCES = ["Makefile", "app", "tests", "agents/mcp", "agents/players", "agents/s
 RECORDS = re.compile(r"agents/(results/rounds/[^/]+/jobs|runs/jobs)/")  # where folder_of() puts a job's record
 STILL_RUNNING_SECONDS = 60
 FETCH_AGAIN_SECONDS = 2  # a fetch that failed (another git may have been writing the ref) is tried once more, after this
-LIMITS = ("minutes", "emulators", "groups", "retries")  # what of a job's kind must be `dev`'s on a slot
+LIMITS = ("minutes", "emulators", "groups", "retries", "detached")  # what of a job's kind must be `dev`'s on a slot
 REFUSED = 3
 STATES = {0: "done", locks.LOCK_TIMEOUT: "lock-timeout", locks.TIMED_OUT: "timed-out"}
 
@@ -266,6 +277,68 @@ def folder_of(job: dict) -> Path:
     return REPO / (f"agents/results/rounds/{job['round']}/jobs/{job['id']}" if job.get("round") else f"agents/runs/jobs/{job['id']}")
 
 
+def linked(path: Path) -> bool:
+    """Whether the file, or a folder of this checkout that it is reached through, is a link."""
+    return any(part.is_symlink() for part in (path, *path.parents) if part != REPO and part.is_relative_to(REPO))
+
+
+def earlier_rows(job: dict) -> bytes | None:
+    """The header line and the rows of the files a top-up builds on, in the order named; None for a job without
+    `builds_on`; No when one of them is not as it must be. The files are only read, and nothing is written."""
+    if "builds_on" not in job:
+        return None
+    text, header = b"", None
+    for name, sha1 in job["builds_on"]:
+        path, this = REPO / name, f"it builds on {name}, which"
+        if linked(path):
+            raise No(f"{this} is a link or is reached through one")
+        if not path.is_file():
+            raise No(f"{this} is not here as a file")
+        data = path.read_bytes()
+        found = hashlib.sha1(data).hexdigest()
+        if found != sha1:
+            raise No(f"it builds on {name}, whose sha1 (of the file as stored, packed or not) is {found[:10]} here and not the {sha1[:10]} the job names")
+        if git("ls-files", "--error-unmatch", "--", name).returncode or git("diff", "--quiet", job["commit"], "--", name).returncode:
+            raise No(f"{this} is not here as the job's commit {job['commit'][:10]} has it")
+        not_hidden(name)
+        if name.endswith(".gz"):
+            try:
+                data = gzip.decompress(data)
+            except (OSError, EOFError, zlib.error):
+                raise No(f"{this} cannot be unpacked as gzip") from None
+        first, _, rows = data.partition(b"\n")
+        if not first.strip():
+            raise No(f"{this} has no header line")
+        if header is None:
+            header, rows = first.rstrip(b"\r"), data  # the first file as it is, its header with it
+        elif first.rstrip(b"\r") != header:
+            raise No(f"it builds on {name}, whose columns are not those of the first file it names: one file cannot hold both")
+        text += rows if not rows or rows.endswith(b"\n") else rows + b"\r\n"  # the next row must not join the last one
+    return text
+
+
+def put_earlier(job: dict, rows: bytes | None) -> None:
+    """Writes earlier_rows() under the name of the command's --out, in the job's own folder, before the start. A file
+    there that begins with them is an earlier try's and is kept; any other, or a link, is No and is left as it is."""
+    if rows is None:
+        return
+    command = job["command"]
+    out = REPO / command[max(place for place, word in enumerate(command[:-1]) if word == "--out") + 1]  # sim.py takes the last one
+    name = out.relative_to(REPO)
+    if linked(out):
+        raise No(f"its --out {name} is a link or is reached through one, so the rows it builds on are not written there")
+    if out.exists():
+        if out.is_file() and out.read_bytes().startswith(rows):
+            return
+        raise No(f"its --out {name} is there already and does not begin with the rows it builds on: it is left as it is")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    part = out.with_name(f"{out.name}.part")  # moved into place whole: a copy that was cut off leaves no half a file
+    part.unlink(missing_ok=True)
+    with open(part, "xb") as file:
+        file.write(rows)
+    os.replace(part, out)
+
+
 @contextlib.contextmanager
 def only_run(job: dict):
     """No, when a run of the job is under way on this machine; otherwise none other starts until this one is left. A run
@@ -301,6 +374,8 @@ def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
     folder.mkdir(parents=True, exist_ok=True)
     record = {"job": job["id"], "kind": job["kind"], "try": attempt, "slot": slot if slot is not None else "here", "commit": job["commit"],
               "rom_sha1": job["rom_sha1"], "command": job["command"], "started": clock()}
+    if "builds_on" in job:  # its --out file holds rows of earlier runs: these files'
+        record["builds_on"] = job["builds_on"]
     ended = threading.Event()
 
     def still_running() -> None:
@@ -347,7 +422,9 @@ def main(arguments: list[str] | None = None) -> int:
                     if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
                         raise No(f"try {job['tries'] + 1} of it already has a record here")
                     claim.enter_context(only_run(job))
+                    rows = earlier_rows(job)  # read before the queue says it runs, written only once it may
                     queue.event("started", job["id"], now)
+                    put_earlier(job, rows)
                     local.write_text(json.dumps(queue.data, indent=1) + "\n")
             else:
                 data, devs, dev = on_dev()
@@ -358,6 +435,7 @@ def main(arguments: list[str] | None = None) -> int:
                 if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
                     raise No(f"try {job['tries'] + 1} of it already has a record here")
                 claim.enter_context(only_run(job))
+                put_earlier(job, earlier_rows(job))
             record = run(job, None if args.here else args.slot)
             if args.here:  # read again: the queue may have had other changes while the command ran
                 with scheduler.locked(local):

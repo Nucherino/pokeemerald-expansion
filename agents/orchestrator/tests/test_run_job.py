@@ -1,11 +1,13 @@
 """agents/orchestrator/run_job.py on a pool machine: what `dev` alone decides, what a kind that reads everything is
 compared in, a second run of a job that runs, starts at once, a record that cannot be written, a last event the queue
-does not take, a kind's limits, and a checkout whose git shows something else than it holds. A made-up `dev` on a made-up
+does not take, a kind's limits, a top-up's earlier result files, and a checkout whose git shows something else than it
+holds. A made-up `dev` on a made-up
 origin, two made-up checkouts (the orchestrator's `desk`, which pushes `dev`, and the machine's `work`, which stays
 on the job's commit), and stand-in tools. Nothing is fetched from GitHub and nothing paid is started.
 
     python3 -m unittest agents/orchestrator/tests/test_run_job.py
 """
+import gzip
 import hashlib
 import json
 import os
@@ -526,7 +528,7 @@ def with_kind(key: str, value: str, kind: str = "script-check") -> str:
 
 
 class LimitsAreDevs(Made):
-    """A pool machine: the job's kind has `dev`'s minutes, emulators, groups and retries, or the job does not run."""
+    """A pool machine: the job's kind has `dev`'s minutes, emulators, groups, retries and detached, or the job does not run."""
 
     def refused(self, why: str) -> None:
         done = self.run_job("tools", "--slot", "3")
@@ -559,12 +561,206 @@ class LimitsAreDevs(Made):
                 self.push(f"dev has other {limit}")
                 self.refused(self.differs(limit, here, on_dev))
 
+    def test_a_detached_list_that_differs_is_named_with_both_values(self) -> None:
+        def listing(value: str) -> str:
+            return settings().replace("  script-check:\n", f"  script-check:\n    detached: {value}\n") if value else settings()
+
+        self.game(listing("[tests/a.sh]"))
+        self.assign(self.job())
+        for theirs, on_dev in (("", "None"), ("[tests/b.sh]", "['tests/b.sh']"), ("[tests/a.sh, tests/b.sh]", "['tests/a.sh', 'tests/b.sh']")):
+            with self.subTest(on_dev=on_dev):
+                self.write(self.desk, RESOURCES, listing(theirs))
+                self.assertIn("\njob_kinds:\n", listing(theirs))
+                self.push(f"dev lists {on_dev}")
+                self.refused(self.differs("detached", "['tests/a.sh']", on_dev))
+
+    def test_a_detached_list_that_only_dev_has_refuses_the_job(self) -> None:
+        self.game(settings())
+        self.write(self.desk, RESOURCES, settings().replace("  script-check:\n", "  script-check:\n    detached: [tests/a.sh]\n"))
+        self.assign(self.job())
+        self.refused(self.differs("detached", "None", "['tests/a.sh']"))
+
     def test_another_kinds_limits_do_not_matter(self) -> None:
         self.game(settings())
         self.write(self.desk, RESOURCES, with_kind("minutes", "1", "smoke"))
         self.assign(self.job())
         done = self.run_job("tools", "--slot", "3")
         self.assertEqual((done.returncode, done.stderr), (0, ""))
+
+
+# a made-up simulator kind, and a stand-in that reads its --out as sim.py does: a fight whose row the file has is not
+# fought again, and the new rows are appended to it
+SIM_KIND = ('  made-sim:\n    priority: blocking-test\n    emulators: 0\n    cores: 1\n    groups: [sim]\n    minutes: 20\n    retries: 1\n'
+            '    needs_model: false\n    commands:\n      - start: [python3, tests/made_sim.py]\n'
+            '        rest: " -n [0-9]+ --out agents/results/rounds/[a-z0-9/_.-]+[.]csv"\n')
+MADE_SIM = """import csv, os, sys
+out, teams = sys.argv[sys.argv.index('--out') + 1], int(sys.argv[sys.argv.index('-n') + 1])
+new = not os.path.exists(out)
+done = set() if new else {row['pair'] for row in csv.DictReader(open(out, newline=''))}
+os.makedirs(os.path.dirname(out), exist_ok=True)
+os.makedirs('agents/runs', exist_ok=True)
+with open(out, 'a', newline='') as file, open('agents/runs/fought.txt', 'a') as fought:
+    writer = csv.DictWriter(file, ['pair', 'outcome'])
+    if new:
+        writer.writeheader()
+    for pair in range(teams):
+        if str(pair) not in done:
+            if pair >= 4 and os.path.exists('agents/runs/breaks'):
+                sys.exit(1)
+            writer.writerow({'pair': pair, 'outcome': 'won'})
+            fought.write(f'{pair} ')
+"""
+JOBS = "agents/results/rounds/r1/jobs"
+EARLIER = f"{JOBS}/first/sim.csv"
+
+
+def rows(*pairs: int, header: bool = True) -> bytes:
+    return (b"pair,outcome\r\n" if header else b"") + b"".join(b"%d,won\r\n" % pair for pair in pairs)
+
+
+def sha(data: bytes) -> str:
+    return hashlib.sha1(data).hexdigest()
+
+
+class TopUp(Made):
+    """A top-up names earlier result files of its round with their sha1; their rows are in its folder before it starts."""
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.made = settings(APPROVED.replace("[script-check]", "[made-sim]"), SIM_KIND)
+
+    def game(self, resources: str = "") -> None:
+        super().game(resources or self.made)
+        self.write(self.desk, "tests/made_sim.py", MADE_SIM)
+        self.commit = self.push("the stand-in simulator")
+        self.git(self.work, "pull", "-q")
+
+    def stored(self, files: dict[str, bytes], links: dict[str, str] | None = None) -> None:
+        """These files in a commit that `dev` holds and the machine has checked out: the job's commit from here on."""
+        for path, data in files.items():
+            (self.desk / path).parent.mkdir(parents=True, exist_ok=True)
+            (self.desk / path).write_bytes(data)
+        for path, target in (links or {}).items():
+            (self.desk / path).parent.mkdir(parents=True, exist_ok=True)
+            os.symlink(target, self.desk / path)
+        self.commit = self.push("stored results")
+        self.git(self.work, "pull", "-q")
+
+    def sim(self, name: str, teams: int, **more) -> dict:
+        command = ["python3", "tests/made_sim.py", "-n", str(teams), "--out", f"{JOBS}/{name}/sim.csv"]
+        return self.job(name, kind="made-sim", command=command, round="r1", **more)
+
+    def done(self, name: str, *words: str) -> None:
+        done = self.run_job(name, *words or ("--slot", "3"))
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+
+    def record(self, name: str, attempt: int = 1) -> dict:
+        return json.loads((self.work / JOBS / name / f"record-try{attempt}.json").read_text())
+
+    def fought(self) -> list[int]:
+        path = self.work / "agents/runs/fought.txt"
+        return [int(word) for word in path.read_text().split()] if path.exists() else []
+
+    def refused(self, why: str, *words: str) -> None:
+        done = self.run_job(*words or ("second", "--slot", "3"))
+        self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+        self.assertIn(why, done.stderr)
+        self.assertFalse((self.work / JOBS / "second").exists())  # nothing was written into the job's folder
+        self.assertEqual(self.fought(), [])
+
+    def test_the_second_job_holds_the_first_ones_rows_and_is_asked_only_for_the_new_ones(self) -> None:
+        self.game()
+        self.assign(self.sim("first", 3))
+        self.done("first")
+        first = (self.work / EARLIER).read_bytes()
+        self.assertEqual((first, self.fought()), (rows(0, 1, 2), [0, 1, 2]))
+        self.assertNotIn("builds_on", self.record("first"))
+        shutil.rmtree(self.work / "agents/results")  # the orchestrator collects it into a commit that `dev` holds
+        self.stored({EARLIER: first})
+        self.assign(self.sim("second", 5, builds_on=[[EARLIER, sha(first)]]))
+        self.done("second")
+        self.assertEqual(self.fought(), [0, 1, 2, 3, 4])  # the second job fought 3 and 4 and nothing else
+        self.assertEqual((self.work / JOBS / "second/sim.csv").read_bytes(), rows(0, 1, 2, 3, 4))
+        self.assertEqual(self.record("second")["builds_on"], [[EARLIER, sha(first)]])
+        self.assertEqual((self.work / EARLIER).read_bytes(), first)
+
+    def test_a_packed_file_and_a_second_one_go_into_one_file_with_one_header(self) -> None:
+        packed, plain = gzip.compress(rows(0, 1), mtime=0), rows(2)[:-2]  # the last one without its line's end
+        self.game()
+        self.stored({f"{EARLIER}.gz": packed, f"{JOBS}/more/sim.csv": plain})
+        self.assign(self.sim("second", 4, builds_on=[[f"{EARLIER}.gz", sha(packed)], [f"{JOBS}/more/sim.csv", sha(plain)]]))
+        self.done("second")
+        self.assertEqual((self.work / JOBS / "second/sim.csv").read_bytes(), rows(0, 1, 2, 3))
+        self.assertEqual(self.fought(), [3])
+        self.assertEqual((self.work / f"{EARLIER}.gz").read_bytes(), packed)
+
+    def test_a_file_that_is_not_as_the_job_names_it_refuses_the_job_before_anything_is_written(self) -> None:
+        other, broken, packed = b"team,outcome\r\n7,won\r\n", b"not packed at all\r\n", gzip.compress(rows(0), mtime=0)
+        self.game()
+        self.stored({EARLIER: rows(0, 1), f"{JOBS}/other/sim.csv": other, f"{JOBS}/broken/sim.csv.gz": broken,
+                     f"{JOBS}/cut/sim.csv.gz": packed[:-6], f"{JOBS}/empty/sim.csv": b"", f"{JOBS}/packed/sim.csv.gz": packed,
+                     "agents/results/rounds/r2/jobs/first/sim.csv": rows(0, 1)},
+                    links={f"{JOBS}/link/sim.csv": "../first/sim.csv", f"{JOBS}/linked": "first"})
+        (self.work / JOBS / "local").mkdir()
+        (self.work / JOBS / "local/sim.csv").write_bytes(rows(0))  # the right bytes, in no commit
+        good = [EARLIER, sha(rows(0, 1))]
+        for why, builds_on in (
+                ("whose sha1", [[EARLIER, "0" * 40]]),
+                ("whose sha1", [[f"{JOBS}/packed/sim.csv.gz", sha(rows(0))]]),  # the unpacked rows' sha1: the stored file's is named
+                ("whose sha1", [good, [f"{JOBS}/other/sim.csv", "0" * 40]]),
+                ("is not here as a file", [[f"{JOBS}/gone/sim.csv", "0" * 40]]),
+                ("is a link or is reached through one", [[f"{JOBS}/link/sim.csv", sha(rows(0, 1))]]),
+                ("is a link or is reached through one", [[f"{JOBS}/linked/sim.csv", sha(rows(0, 1))]]),
+                ("is not here as the job's commit", [[f"{JOBS}/local/sim.csv", sha(rows(0))]]),
+                ("cannot be unpacked", [[f"{JOBS}/broken/sim.csv.gz", sha(broken)]]),
+                ("cannot be unpacked", [[f"{JOBS}/cut/sim.csv.gz", sha(packed[:-6])]]),
+                ("has no header line", [[f"{JOBS}/empty/sim.csv", sha(b"")]]),
+                ("whose columns are not those of the first", [good, [f"{JOBS}/other/sim.csv", sha(other)]]),
+                ("the queue's entry is not whole", [["agents/results/rounds/r2/jobs/first/sim.csv", sha(rows(0, 1))]]),
+                ("the queue's entry is not whole", [[f"{JOBS}/../../r2/jobs/first/sim.csv", sha(rows(0, 1))]]),
+                ("the queue's entry is not whole", [[str(self.work / EARLIER), sha(rows(0, 1))]])):
+            with self.subTest(why, builds_on=builds_on):
+                self.assign(self.sim("second", 3, builds_on=builds_on))
+                self.refused(why)
+
+    def test_a_job_that_runs_here_is_not_said_to_run_when_its_earlier_file_is_refused(self) -> None:
+        self.game()
+        self.stored({EARLIER: rows(0)})
+        queue = json.dumps({"jobs": [self.sim("second", 3, where="here", state="waiting", slot=None, builds_on=[[EARLIER, "0" * 40]])]})
+        self.write(self.work, QUEUE, queue)
+        self.refused("whose sha1", "second", "--here")
+        self.assertEqual((self.work / QUEUE).read_text(), queue)
+
+    def test_a_retry_has_the_earlier_rows_once_and_keeps_what_the_failed_try_fought(self) -> None:
+        self.game()
+        self.stored({EARLIER: rows(0, 1, 2)})
+        self.write(self.work, "agents/runs/breaks", "")
+        self.assign(self.sim("second", 6, builds_on=[[EARLIER, sha(rows(0, 1, 2))]]))
+        self.assertEqual(self.run_job("second", "--slot", "3").returncode, 1)
+        self.assertEqual((self.work / JOBS / "second/sim.csv").read_bytes(), rows(0, 1, 2, 3))
+        (self.work / "agents/runs/breaks").unlink()
+        self.assign(self.sim("second", 6, builds_on=[[EARLIER, sha(rows(0, 1, 2))]], tries=1))
+        self.done("second")
+        self.assertEqual((self.work / JOBS / "second/sim.csv").read_bytes(), rows(0, 1, 2, 3, 4, 5))
+        self.assertEqual(self.fought(), [3, 4, 5])
+        self.assertEqual(self.record("second", 2)["builds_on"], [[EARLIER, sha(rows(0, 1, 2))]])
+
+    def test_an_out_file_that_is_there_and_is_not_the_copy_is_left_as_it_is(self) -> None:
+        self.game()
+        self.stored({EARLIER: rows(0, 1)})
+        self.assign(self.sim("second", 3, builds_on=[[EARLIER, sha(rows(0, 1))]]))
+        out = self.work / JOBS / "second/sim.csv"
+        out.parent.mkdir(parents=True)
+        for why, make in (("does not begin with the rows it builds on", lambda: out.write_bytes(rows(7))),
+                          ("is a link or is reached through one", lambda: os.symlink("../first/sim.csv", out))):
+            with self.subTest(why):
+                out.unlink(missing_ok=True)
+                make()
+                before = out.read_bytes()
+                done = self.run_job("second", "--slot", "3")
+                self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+                self.assertIn(why, done.stderr)
+                self.assertEqual((out.read_bytes(), (self.work / EARLIER).read_bytes(), self.fought()), (before, rows(0, 1), []))
 
 
 class OneStateOfDev(Made):

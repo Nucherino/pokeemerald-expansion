@@ -371,6 +371,61 @@ class Refused(unittest.TestCase):
             self.queue.add(["x"], NOW)
 
 
+class TopUps(unittest.TestCase):
+    """builds_on: a simulator job names earlier result files of its own round, each with its sha1."""
+
+    FILE, ONE, TWO = "agents/results/rounds/r6/jobs/first/sim.csv", "a" * 40, "b" * 40
+
+    def top_up(self, name: str, builds_on, **more) -> dict:
+        command = [*COMMANDS["sim-share"], *results(name), "--seed", "1"]
+        made = job(name, "sim-share", command=command, **more)
+        return made if builds_on is None else {**made, "builds_on": builds_on}
+
+    def test_the_field_is_kept_and_checked(self) -> None:
+        named = [[self.FILE, self.ONE], [f"{self.FILE}.gz", self.TWO]]
+        queue = queue_of(approved(), self.top_up("second", named))
+        self.assertEqual(queue.job("second")["builds_on"], named)
+        self.assertEqual(short(queue.plan(NOW)), ["START 3 second"])
+        not_a_list = "its builds_on is not a list of pairs, each a file and its sha1"
+        no_file = r"a \.csv or \.csv\.gz file under agents/results/rounds/r6/, not one of the job's own folder"
+        no_sha1 = "a sha1 of 40 hex digits"
+        for builds_on, why in ((None, not_a_list), ([], not_a_list), ("a.csv", not_a_list), ({self.FILE: self.ONE}, not_a_list),
+                               ([self.FILE, self.ONE], not_a_list), ([[self.FILE]], not_a_list), ([[self.FILE, self.ONE, "x"]], not_a_list),
+                               ([[self.FILE, 7]], not_a_list), ([[self.FILE, "A" * 40]], no_sha1), ([[self.FILE, "a" * 39]], no_sha1),
+                               ([[self.FILE, "g" * 40]], no_sha1), ([[f"/{self.FILE}", self.ONE]], no_file),
+                               ([["agents/results/rounds/r6/../r5/x.csv", self.ONE]], no_file), ([["agents/results/rounds/r6//x.csv", self.ONE]], no_file),
+                               ([["agents/results/rounds/r6/./x.csv", self.ONE]], no_file), ([["agents/results/rounds/r5/jobs/first/sim.csv", self.ONE]], no_file),
+                               ([["agents/results/sim.csv", self.ONE]], no_file), ([["agents/results/rounds/r6/a b.csv", self.ONE]], no_file),
+                               ([["agents/results/rounds/r6/a\nb.csv", self.ONE]], no_file), ([["agents/results/rounds/r6/x.json", self.ONE]], no_file),
+                               ([["agents/results/rounds/r6/jobs/bad/sim.csv", self.ONE]], no_file),
+                               ([[self.FILE, self.ONE], [self.FILE, self.TWO]], "its builds_on names a file twice")):
+            with self.subTest(builds_on=builds_on):
+                made = self.top_up("bad", None)
+                made["builds_on"] = builds_on
+                queue = queue_of(approved())
+                with self.assertRaisesRegex(scheduler.No, why):
+                    queue.add([made], NOW)
+                queue.data["jobs"].append({**made, "state": "waiting", "tries": 0, "slot": None, "history": []})  # written by hand
+                orders = queue.plan(NOW, record=True)
+                self.assertEqual((short(orders), len(orders[0].splitlines())), (["INVALID bad"], 1), orders)
+        smoke = queue_of(approved())
+        with self.assertRaisesRegex(scheduler.No, "a smoke job has no builds_on"):
+            smoke.add([job("smoke", "smoke", builds_on=named)], NOW)
+        no_round = self.top_up("loose", named)
+        del no_round["round"]
+        with self.assertRaisesRegex(scheduler.No, "writes its results into its own folder"):
+            queue_of(approved(), no_round)
+
+    def test_the_earlier_files_are_part_of_what_the_work_is(self) -> None:
+        queue = queue_of(approved(), self.top_up("first", None))
+        queue.add([self.top_up("second", [[self.FILE, self.ONE]])], NOW)  # the same line, on the first one's file
+        queue.add([self.top_up("third", [[self.FILE, self.TWO]])], NOW)  # and on another file
+        for name, builds_on, same in (("again", None, "first"), ("moved", [[f"{self.FILE}.gz", self.ONE]], "second"),
+                                      ("twice", [[self.FILE, self.ONE], [f"{self.FILE}.gz", self.ONE]], "second")):
+            with self.subTest(name), self.assertRaisesRegex(scheduler.No, f"the job {same} already has its kind, command, commit and ROM"):
+                queue.add([self.top_up(name, builds_on)], NOW)
+
+
 class ByHand(unittest.TestCase):
     """A queue file is a file: someone can write into it. Every rule is checked again at each plan and each start,
     so an entry that was changed by hand is judged like a new one; and one that may be running holds everything up."""

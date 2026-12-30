@@ -58,6 +58,10 @@ what the script cannot see is a hand that sets a running job's state to done or 
   does name is allowed, so a pattern is as safe as it is narrow. A simulator job writes its two result files into
   its own folder of its round (agents/results/rounds/ROUND/jobs/ID/) and nowhere else, and reads levels, shapes
   and an earlier run's options only from CSV and JSON files under agents/results and agents/sim;
+- a top-up names the earlier result files it builds on: `builds_on`, a list of pairs, each a file and its sha1 (of the
+  file as it is stored, packed or not). Only a simulator job has it, and only .csv and .csv.gz files under its own
+  round's folder, outside the job's own, each named once. run_job.py checks the files themselves and puts their rows
+  under the job's --out before the start. Two jobs that build on other contents are not the same work;
 - a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
   hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
   and after that it is stopped and the plan asks for a ticket;
@@ -107,7 +111,7 @@ STATES = ("waiting", "assigned", "running", "done", "stopped", "withdrawn")
 MOST_TRIES = 9
 FAILED = ("failed", "lock-timeout", "timed-out")  # the states run_job.py records for a job that did not end well
 LOCK_SECONDS = 30  # how long a command waits for another that is writing the queue
-KEPT = ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose", "pin_slot", "owner_yes", "round", "note")
+KEPT = ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose", "pin_slot", "owner_yes", "round", "note", "builds_on")
 
 
 class No(Exception):
@@ -385,6 +389,30 @@ class Queue:
             return "its owner_yes is not a day and the owner's words"
         if job.get("repeat_on_purpose") not in (None, True, False):
             return "repeat_on_purpose is true or false"
+        return self.builds_on_fault(job)
+
+    def builds_on_fault(self, job: dict) -> str:
+        """'' unless the entry has a `builds_on` that is not a simulator job's list of earlier result files of its own
+        round, each with its sha1. The files themselves are run_job.py's to check, in the checkout that runs the job."""
+        if "builds_on" not in job:
+            return ""
+        named, round_id, command = job["builds_on"], job.get("round"), job["command"]
+        if not self.is_sim(job):
+            return f"a {job['kind']} job has no builds_on: only a simulator job builds on earlier result files"
+        if not round_id or "--out" not in command[:-1]:
+            return "builds_on needs a round and a --out: the earlier files are the round's, and their rows go under the --out name"
+        if not isinstance(named, list) or not named or not all(
+                isinstance(pair, list) and len(pair) == 2 and all(isinstance(word, str) for word in pair) for pair in named):
+            return "its builds_on is not a list of pairs, each a file and its sha1"
+        folder, own = f"{ROUNDS}/{round_id}/", f"{ROUNDS}/{round_id}/jobs/{job['id']}/"
+        for path, sha1 in named:
+            if not re.fullmatch(WORD, path) or not path.startswith(folder) or {"", ".", ".."} & set(path.split("/")) \
+                    or not path.endswith((".csv", ".csv.gz")) or path.startswith(own):
+                return f"its builds_on names {path[:120]!r}: not a .csv or .csv.gz file under {folder}, not one of the job's own folder"
+            if not re.fullmatch(SHA, sha1):
+                return f"its builds_on does not give {path[:120]} a sha1 of 40 hex digits (small letters)"
+        if len({path for path, _ in named}) != len(named):
+            return "its builds_on names a file twice"
         return ""
 
     def held(self, job: dict, now: str, taken: set | None = None) -> str:
@@ -415,11 +443,15 @@ class Queue:
 
     # -- adding ----------------------------------------------------------------------------------------------------
     def same_work(self, job: dict) -> tuple:
-        """What a job does, without where it writes its results: two jobs that differ only in that are the same work."""
+        """What a job does, without where it writes its results: two jobs that differ only in that are the same work.
+        A top-up does what the files it builds on lack, so their contents (not their names) are part of it."""
         command = job.get("command")
         command = command if isinstance(command, list) else []  # written by hand: no command, so the same work as nothing
         named = {place + 1 for place, word in enumerate(command) if word in WRITES}
-        return (job.get("kind"), tuple(word for place, word in enumerate(command) if place not in named), job.get("commit"), job.get("rom_sha1"))
+        files = job.get("builds_on")
+        earlier = {str(pair[1]) for pair in files if isinstance(pair, list) and len(pair) == 2} if isinstance(files, list) else set()
+        return (job.get("kind"), tuple(word for place, word in enumerate(command) if place not in named), job.get("commit"), job.get("rom_sha1"),
+                tuple(sorted(earlier)))
 
     def refusal(self, job) -> str:
         """Why a job may not be queued; '' when it may."""

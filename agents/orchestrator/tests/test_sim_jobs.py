@@ -5,6 +5,8 @@ temporary folder. plan.py only prints; nothing is fought or started, and the sto
 """
 import contextlib
 import copy
+import gzip
+import hashlib
 import io
 import itertools
 import json
@@ -196,6 +198,66 @@ class Cut(Folder):
         code, said = self.run_script(self.lines(line), rate="0.4", more=("--minutes", "1"))
         self.assertEqual(code, 2, said)
         self.assertIn("-n cannot be cut", said)
+
+
+class TopUp(Folder):
+    """--builds-on: the earlier result files a top-up builds on, in a made-up round of a made-up checkout."""
+
+    LINE = ("uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types FIRE --advice full --delta 0 -n 63 "
+            "--out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv")
+    WATER = LINE.replace("FIRE", "WATER")
+
+    def stored(self, path: str, data: bytes = b"pair,outcome\r\n") -> Path:
+        file = self.root / path
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_bytes(data)
+        return file
+
+    def test_a_line_names_the_files_of_its_out_name_with_their_sha1(self) -> None:
+        folder = "agents/results/rounds/made-up/jobs"
+        packed = gzip.compress(b"pair,outcome\r\n1,won\r\n", mtime=0)
+        plain, other = self.stored(f"{folder}/one/sim_ctl_fire.csv"), self.stored(f"{folder}/two/sim_ctl_fire.csv.gz", packed)
+        both = self.lines(f"{self.LINE}\n{self.WATER}\n")
+        code, said = self.run_script(both, out=self.root / "without.json")
+        self.assertEqual(code, 0, said)
+        self.assertIn("a top-up's earlier fights are fought again, unless it names their files (--builds-on)", said)
+        without = self.jobs(self.root / "without.json")
+        code, said = self.run_script(both, more=("--builds-on", str(other), str(plain), str(plain)))
+        self.assertEqual(code, 0, said)
+        self.assertIn("1 of the jobs build on earlier files", said)
+        fire, water = self.jobs()
+        self.assertEqual(fire["builds_on"], [[f"{folder}/one/sim_ctl_fire.csv", hashlib.sha1(b"pair,outcome\r\n").hexdigest()],
+                                             [f"{folder}/two/sim_ctl_fire.csv.gz", hashlib.sha1(packed).hexdigest()]])
+        self.assertEqual(water, without[1])  # no file of its name: as without the option, to the last byte
+        self.assertNotEqual((fire["key"], fire["id"]), (without[0]["key"], without[0]["id"]))
+        self.assertEqual(kept(fire["command"]), kept(without[0]["command"]))
+        self.assertIn(f"{len(self.jobs())} waiting", self.add())
+
+    def test_a_file_that_cannot_be_built_on_writes_no_plan(self) -> None:
+        folder = "agents/results/rounds/made-up/jobs/one"
+        good = self.stored(f"{folder}/sim_ctl_fire.csv")
+        os.symlink("sim_ctl_fire.csv", self.root / f"{folder}/link.csv")
+        for file, why in ((self.stored("agents/results/rounds/another/jobs/one/sim_ctl_fire.csv"), "is not a file of the round made-up"),
+                          (self.stored("agents/results/sim_ctl_fire.csv"), "is not a file of the round made-up"),
+                          (self.root / f"{folder}/gone.csv", "is no file here"), (self.root / folder, "is no file here"),
+                          (self.root / f"{folder}/link.csv", "is a link"),
+                          (self.stored(f"{folder}/sim_ctl_fire.json"), "is no .csv or .csv.gz file"),
+                          (self.stored(f"{folder}/sim_ctl_water.csv"), "no line writes into a file of its name")):
+            with self.subTest(file=file.name, why=why):
+                code, said = self.run_script(self.lines(self.LINE), more=("--builds-on", str(good), str(file)))
+                self.assertEqual((code, len(said.splitlines())), (2, 1), said)
+                self.assertIn(why, said)
+                self.assertFalse(self.out.exists())
+
+    def test_a_rate_that_overflows_is_refused_in_one_line(self) -> None:
+        for rate in ("1e308", "1e305"):  # times the kind's 120 minutes and 60 it is no number any more
+            with self.subTest(rate=rate):
+                code, said = self.run_script(self.lines(self.LINE), rate=rate)
+                self.assertEqual((code, len(said.splitlines())), (2, 1), said)
+                self.assertIn("refused: --rate is a number of fights a second above 0", said)
+                self.assertFalse(self.out.exists())
+        code, said = self.run_script(self.lines(self.LINE), rate="1e304")
+        self.assertEqual(code, 0, said)
 
 
 class Refused(Folder):

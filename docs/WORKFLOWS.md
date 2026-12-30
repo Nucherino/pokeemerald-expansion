@@ -462,9 +462,15 @@ the emulator starts. `--side foe` has a "before" of its own. `--replace-before` 
   agents/orchestrator/sim_jobs.py - --round ROUND --commit SHA --rate N`, then `python3
   agents/orchestrator/scheduler.py add PLAN.json` with the file it names. The script starts no fight and queues
   nothing. One line of the planner is one job of the kind `sim-share`; a line with more fights than the kind's
-  minutes hold at `--rate` is cut into several. Each job writes into its own folder of the round, so a top-up
-  fights its earlier fights again. `--rate`, the fights a second of one machine, has no default: no stored run says how
-  long it took (`plan.py` reckons with 2.5). The script takes the ROM's sha1 from this checkout's build (or
+  minutes hold at `--rate` is cut into several. Each job writes into its own folder of the round. A top-up names
+  the earlier result files it builds on, `--builds-on FILE…`: `.csv` or `.csv.gz` files under
+  `agents/results/rounds/ROUND/` in the `--built` checkout. A file goes to the jobs of each line whose `--out` has
+  its name (capitals and `.gz` do not count), and a name no line writes into refuses the run. So the name decides,
+  not the cells a file holds: a line skips nothing that only a file of another name holds. The rows are put where
+  the job writes before it starts, and `sim.py` fights what they lack ("Jobs and locks"). The job's commit must
+  hold the files, which the script does not check. It cuts and times whole lines. A top-up that names no file
+  fights its earlier fights again. `--rate`, the fights a second of one machine, has no default: no stored run says
+  how long it took (`plan.py` reckons with 2.5). The script takes the ROM's sha1 from this checkout's build (or
   `--built FOLDER`) and does not check that the ROM was built from `--commit`. The owner's dated yes is given with
   `--yes-date` and `--yes-words`, or left out, and then the queue holds the jobs ("Jobs and locks": what else
   holds a job).
@@ -633,17 +639,21 @@ plans. The file starts nothing.
     the jobs the queue would hold leaves this hold out. A job given its slot by a hand in the queue file gets no
     order and no recorded start, but a machine whose commit has a `run_job.py` from before this rule would still
     run it;
-  - the same work is not queued twice (the same key, or the same kind, command, commit and ROM) unless the job
-    says it is a repeat on purpose; a retired profile is refused, and a `retired_profiles` that is not a list of
-    names is a fault of the settings, with which the queue is not read. The key is the planner's name for the
-    work, and the queue does not compute it (`sim_jobs.py` makes a simulator job's from the planner's line,
-    without `-j` and the result files, with the commit and the ROM);
+  - the same work is not queued twice (the same key, or the same kind, command, commit, ROM and sha1s of the
+    earlier files it builds on) unless the job says it is a repeat on purpose; a retired profile is refused, and a
+    `retired_profiles` that is not a list of names is a fault of the settings, with which the queue is not read.
+    The key is the planner's name for the work, and the queue does not compute it (`sim_jobs.py` makes a
+    simulator job's from the planner's line, without `-j` and the result files, with the commit, the ROM and the
+    sha1 of each earlier file);
   - a command must start, word for word, as one of its kind's, and every word after that must fit that command's
     pattern: what the pattern does not name is refused, and no more emulators (`-j`) than its kind is counted
     with. A simulator job names its two result files, in its own folder of its round
     (`agents/results/rounds/ROUND/jobs/ID/`) and nowhere else ("Balance" has the script that writes such jobs);
     what it reads (levels, shapes, an earlier run's options) is a CSV or JSON file under `agents/results` or
     `agents/sim`;
+  - a simulator job may name earlier result files to build on, `builds_on`: a list of pairs, each a file and its
+    sha1 (of the file as stored, packed or not). They are `.csv` or `.csv.gz` files under its own round's folder,
+    not in the job's own, each named once, and such a job has a round and a `--out`;
   - a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
     (`--session-ended`), however the job ended. Or, for `done` and `failed`, it gives the job's own record as
     `run_job.py` wrote it, taken from the branch the machine pushed (`--record FILE`): the session is kept and
@@ -686,9 +696,9 @@ plans. The file starts nothing.
   commit that one fetch brought (a `dev` without `retired_profiles` retires nothing, and one where it is
   anything but a list of names runs nothing); `priorities` and the machine's own sections are the checkout's.
   The locks and the time limit are read from the checkout, so a job whose kind has other `minutes`, `emulators`,
-  `groups` or `retries` there than on `dev` is refused, with the setting and both values. With `--here` all of it
-  is this checkout's, nothing is compared, and `dev` is not asked about the commit. A second run of a job that
-  already runs on the machine is refused and writes nothing. A pool machine's brief is
+  `groups`, `retries` or `detached` there than on `dev` is refused, with the setting and both values. With
+  `--here` all of it is this checkout's, nothing is compared, and `dev` is not asked about the commit. A second run
+  of a job that already runs on the machine is refused and writes nothing. A pool machine's brief is
   `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is
   `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". No pool machine has
   run a job yet, and no players job has been run this way: a full game lasts longer than the two hours a cloud
@@ -700,6 +710,16 @@ plans. The file starts nothing.
     with a line that says the command ran (exit 1); with `--here` the queue then still has the job as running.
     Not held: a checkout whose remote, refs, index, ignore rules or git settings were changed on purpose in
     another way, and a job whose commit has an older `run_job.py`.
+  - For a job with `builds_on`, `run_job.py` writes the rows of the named files under the `--out` name before the
+    start, unpacked, the header once and the files in the order named; the job's record names them. It refuses the
+    job, before it writes anything, when a file is missing, is or is reached through a link, has another sha1, is
+    not as the job's commit has it (or is marked assume-unchanged or skip-worktree), cannot be unpacked, has no
+    header line or has other columns than the first; or when the `--out` is a link, or is there and does not begin
+    with those rows. A `--out` that does begin with them, as after an earlier try, is kept. `sim.py` does not fight
+    what it finds there. In the controlled mode, the planner's, only rows of its own `config` count
+    (`agents/sim/README.md`, "Settings and repeating"): others are fought again without a warning. In the played
+    mode it does not compare `config`, so a row of another ROM counts as fought. The `.json` beside an earlier file
+    is not copied, so the job's own does not describe those rows.
   - "Of another commit" means that the folders and files of `run_job.py`'s list `SOURCES` differ from the job's
     commit or hold something changed or new (not a file git ignores), or that a stored result which the command
     names is not the commit's. For a kind that says `reads: everything` (`script-check`) every tracked file must

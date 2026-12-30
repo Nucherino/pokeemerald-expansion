@@ -109,6 +109,7 @@ are in `agents/orchestrator/tests/test_scheduler.py`.
 
 | Written | Where | When |
 |---|---|---|
+| for a job with `builds_on`, the rows of the files it names, the header once | the file its `--out` names, in the job's folder | before the command starts and before its locks are taken; a file there that begins with these rows is kept |
 | the job's record, `record-tryN.json`: state `done`, `failed`, `lock-timeout` or `timed-out` | `agents/results/rounds/ROUND/jobs/ID/` if the job names a round, else `agents/runs/jobs/ID/` | the try ends |
 | `still-running.json` | beside the record | every minute, removed at the end |
 | the job's state, tries, slot, reason and history | `queue.json` in `agents/orchestrator/` | by `scheduler.py`; by `run_job.py` only with `--here` |

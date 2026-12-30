@@ -62,7 +62,7 @@ does when its command is cut off there is not written here yet. Until it is, no 
 3. **Run the line** exactly as given, alone, in a background command with the longest timeout allowed. It reads the
    queue as `dev` has it on GitHub, checks the job (assigned to this slot, approved where it needs approval, a
    command its kind may run, a commit that `dev` holds unless its kind says `commit: any`, this commit, this ROM,
-   and its kind's minutes, emulators, groups and retries as `dev` has them),
+   and its kind's minutes, emulators, groups, retries and `detached` list as `dev` has them),
    takes the machine's locks and runs the job's tool. When it answers `does not run`, report that line and stop: do
    not start the tool any other way. When the reason is that the sources here are not those of the job's commit,
    the report also has what `git diff --name-only COMMIT HEAD` prints, each path whole, one a line. The
