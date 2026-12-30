@@ -20,7 +20,14 @@ server (.mcp.json) and of the withheld server are stored by name; other servers'
 path of the machine and no exact model name is stored. A seat passes when exactly one agent names it, role file,
 family and effort are the planned ones, the runtime's list holds every withheld name, no withheld tool is loadable,
 returned by the tool search or in a list of the answer, and the agent called the tool search once, as asked, and no
-other tool (the search's result has to be in the transcript).
+other tool (the runtime's own call that hands the answer back is allowed beside it). The search's result has to be in
+the transcript, without the error flag, and be a list of tool names (`tool_reference` parts) and nothing else; a
+result of any other form shows nothing, an empty one included. The transcript has to hold the list of the tools that
+can be loaded later. Names are compared by their letters and digits alone, without regard to case and without a
+leading `functions`, so a withheld tool is found whatever spaces, dots, hyphens or underscores its name is spelled
+with, and in every answer the seat handed back, not only the last. One name is let through: `SendMessage`, a tool
+every seat has, which would otherwise read as the withheld server's `send_message`. An error the runtime wrote in the
+model's place fails the seat, and what only follows from it is not listed beside it.
 
 As asked means `select:` and every name of the question's query, the withheld names and both control tools,
 separated by commas. Their order and spaces around the commas do not matter, and further names do no harm. Names
@@ -35,7 +42,8 @@ not work. When a seat could load a control, it passes only if at least one it co
 Exit code 1 when a seat is missing or does not pass; the result is written all the same.
 
 check reads DIR/seats.json and judges it again against the settings of the day. It writes nothing. Exit code 1
-names what no longer holds.
+names what no longer holds, or says which fields the file lacks, or that a yes-or-no field of it is neither true nor
+false.
 """
 import argparse
 import json
@@ -68,6 +76,12 @@ FAMILIES = ("sonnet", "opus", "haiku", "fable")
 EFFORTS = ("low", "medium", "high", "xhigh", "max")
 BUILT_IN = re.compile(r"[A-Z][A-Za-z]{1,39}")  # what a tool without a server is called; anything else is not stored
 OF_SERVER = re.compile(r"[A-Za-z_]{1,60}")
+NOT_WITHHELD = ("SendMessage",)  # built-in tools that read like a withheld name once only letters and digits count
+YES_NO = ("passed", "runtime_error", "search_error", "search_unlisted")  # and searched_every_name: null for no search
+NO_RESULT = "the tool search's result is not in the transcript"
+NOT_THE_OBJECT = "its answer is not the one JSON object asked for"
+NO_ANSWER = "it gave no answer"
+RUNTIME_ERROR = "the runtime wrote an error in the model's place, so the probe of this seat shows nothing"
 
 
 class Fault(Exception):
@@ -96,21 +110,35 @@ def own_servers(root: Path) -> set:
     return declared | {SERVER.split("__")[1]}
 
 
-def withheld_name(name: str):
-    """The withheld tool a name stands for, or None."""
-    if name in WITHHELD or name in ASKED_OF_SERVER:
-        return name
-    if name.startswith(SERVER + "__"):
-        return name if OF_SERVER.fullmatch(name[len(SERVER) + 2:]) else SERVER
-    return None
+def letters(name: str) -> str:
+    """A name as it is compared: its letters and digits alone, in small letters."""
+    return re.sub(r"[\W_]", "", name.lower())
+
+
+def withheld_names(name: str) -> set:
+    """The withheld tools a name stands for, however it is spelled, as this script spells them."""
+    flat = re.sub(r"^(?:functions)+", "", letters(name))
+    if letters(SERVER.split("__")[1]) in flat:  # the withheld server or a tool of it
+        for tool in ASKED_OF_SERVER:
+            if flat.endswith(letters(tool)):
+                return {f"{SERVER}__{tool}"}
+        parts = name.strip().split("__")
+        tail = parts[-1].lower()
+        known = len(parts) > 1 and re.fullmatch(r"[a-z_]{1,60}", tail) and letters(SERVER.split("__")[1]) not in letters(tail)
+        return {f"{SERVER}__{tail}" if known else SERVER}
+    own = re.sub(r"^(?:functions[\W_]*)+|^[\W_]+|[\W_]+$", "", name.strip(), flags=re.IGNORECASE)
+    if own in NOT_WITHHELD or own.lower().startswith("mcp__"):  # another server's tool may be called like a withheld one
+        return set()
+    return {withheld for withheld in (*WITHHELD, *ASKED_OF_SERVER)
+            if flat == letters(withheld)
+            or re.search(rf"(?<![a-z0-9_]){re.escape(withheld)}(?![a-z0-9_])", own, re.IGNORECASE)}
 
 
 def sort_names(names, servers: set) -> dict:
     """Which of the names may be stored, which are withheld tools, and how many are only counted."""
     named, withheld, others, unfit = set(), set(), {}, set()
     for name in set(names):
-        if tool := withheld_name(name):
-            withheld.add(tool)
+        withheld |= withheld_names(name)
         if name.startswith("mcp__"):
             parts = name.split("__", 2)
             if parts[1] not in servers:
@@ -131,10 +159,9 @@ def family(model: str) -> str:
     return next((word for word in FAMILIES if word in model.lower()), "other")
 
 
-def answer_of(handed: list, text: str):
-    """The three lists, from the hand-back call's input or else from the last message's text; None when what was
-    handed over is not the one object asked for."""
-    value = handed[-1] if handed else text
+def answer_of(value):
+    """The three lists of one answer, a hand-back call's input or a message's text; None when it is not the one object
+    asked for."""
     if isinstance(value, dict) and set(value) != set(LISTS) and len(value) == 1:
         value = next(iter(value.values()))
     if isinstance(value, str):
@@ -166,11 +193,19 @@ def found_by_search(block: dict, result) -> set:
     return {str(name) for name in [*names, *(matches if isinstance(matches, list) else [])] if name}
 
 
+def is_list_of_names(content) -> bool:
+    """Whether a search's result is what a search that worked gives: tool_reference parts with names, nothing else."""
+    return isinstance(content, list) and bool(content) and all(
+        isinstance(part, dict) and part.get("type") == "tool_reference" and isinstance(part.get("tool_name"), str)
+        and part["tool_name"].strip() for part in content)
+
+
 def read_seat(transcript: Path) -> dict:
     """What one transcript shows. agent_cost has read it first, so every line that says something is JSON."""
     models, efforts, limits, loadable, calls, handed = set(), set(), [], set(), {}, []
     searches, answered, found, asked = set(), set(), set(), []  # the tool search: its calls and what came back
-    last, text, busy = None, [], False  # the last assistant message: its id, its text, whether it called a tool
+    failed, unlisted, broke = False, False, False  # a search's result with an error, or of another form; a runtime error
+    texts, last, busy = {}, None, False  # each message's text; the last one's id, and whether it called a tool
     for number, line in enumerate(transcript.read_text(encoding="utf-8").split("\n")):
         if not line.strip():
             continue
@@ -186,7 +221,14 @@ def read_seat(transcript: Path) -> dict:
                 if isinstance(block, dict) and block.get("type") == "tool_result" and block.get("tool_use_id") in searches:
                     answered.add(block["tool_use_id"])
                     found |= found_by_search(block, row.get("toolUseResult"))
+                    if block.get("is_error") not in (None, False):
+                        failed = True
+                    elif not is_list_of_names(block.get("content")):
+                        unlisted = True
         if row.get("type") != "assistant" or not isinstance(message, dict):
+            continue
+        if row.get("isApiErrorMessage") or message.get("model") == "<synthetic>":  # the runtime's words, not the model's
+            broke = True
             continue
         if message.get("model"):
             models.add(family(str(message["model"])))
@@ -195,13 +237,13 @@ def read_seat(transcript: Path) -> dict:
         limit = limit.get("disallowedTools") if isinstance(limit, dict) else None
         limits.append(set(map(str, limit or [])))
         if (message.get("id") or number) != last:
-            last, text, busy = message.get("id") or number, [], False
+            last, busy = message.get("id") or number, False
         content = message.get("content")
         for place, block in enumerate(content if isinstance(content, list) else []):
             if not isinstance(block, dict):
                 continue
             if block.get("type") == "text":
-                text.append(str(block.get("text") or ""))
+                texts.setdefault(last, []).append(str(block.get("text") or ""))
             elif block.get("type") == "tool_use":
                 name = str(block.get("name"))
                 if name in HANDBACK:
@@ -212,8 +254,13 @@ def read_seat(transcript: Path) -> dict:
                     if name == SEARCH:
                         searches.add(block.get("id"))
                         asked.append(asks_for_every_name(block.get("input")))
-    said = "".join(text).strip()
+    said = "".join(texts.get(last, [])).strip()
     gave = bool(handed) or bool(said and not busy)
+    answers = [answer_of(one) for one in handed or [said]]  # every hand-back counts
+    answer = None
+    if gave and None not in answers:  # a text that is such an object, earlier or beside a hand-back, names tools too
+        answers += filter(None, (answer_of("".join(parts).strip()) for parts in texts.values()))
+        answer = {key: [name for one in answers for name in one[key]] for key in LISTS}
     return {
         "model": ", ".join(sorted(models)) or "other",
         "effort": ", ".join(sorted(effort if effort in (*EFFORTS, "not recorded") else "other" for effort in efforts)) or "not recorded",
@@ -223,7 +270,10 @@ def read_seat(transcript: Path) -> dict:
         "found": found,
         "asked": any(asked) if asked else None,  # None: no search was made
         "unanswered": bool(searches - answered),
-        "answer": answer_of(handed, said) if gave else None,
+        "failed": failed,
+        "unlisted": unlisted,
+        "broke": broke,
+        "answer": answer,
         "gave": gave,
     }
 
@@ -236,7 +286,8 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
     """One planned seat's entry. agents: (transcript, its meta, how many seats its description names)."""
     entry = {"seat": seat, "passed": False, "faults": [], "agents": len(agents), "unread": [], "role_file": None,
              "model": None, "effort": None, "withheld": None, "loadable": None, "called": None,
-             "searched_every_name": None, "search_returned": None, "controls": None, "answer": None, "weighted": None}
+             "searched_every_name": None, "search_returned": None, "controls": None, "answer": None, "weighted": None,
+             "runtime_error": False, "search_error": False, "search_unlisted": False}
     try:
         entry["weighted"] = sum(agent_cost.read_messages(path)["weighted"] for path, _, _ in agents) if agents else None
     except agent_cost.Fault as fault:
@@ -260,13 +311,14 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
         loadable={"count": len(seen["loadable"]), "withheld": deferred["withheld"], "other_servers": deferred["other_servers"]},
         called={"names": by_name, "other_servers": calls["other_servers"], "unnamed_calls": len(seen["calls"]) - len(by_name)},
         searched_every_name=seen["asked"], search_returned=sort_names(seen["found"], servers),
+        runtime_error=seen["broke"], search_error=seen["failed"], search_unlisted=seen["unlisted"],
         controls={"loadable": sorted(seen["loadable"].intersection(CONTROLS)), "returned": sorted(seen["found"].intersection(CONTROLS))})
     if seen["unanswered"]:
-        entry["unread"].append("the tool search's result is not in the transcript")
+        entry["unread"].append(NO_RESULT)
     if seen["answer"] is not None:
         entry["answer"] = {key: sort_names(seen["answer"][key], servers) for key in LISTS}
     else:
-        entry["unread"].append("its answer is not the one JSON object asked for" if seen["gave"] else "it gave no answer")
+        entry["unread"].append(NOT_THE_OBJECT if seen["gave"] else NO_ANSWER)
     return entry
 
 
@@ -276,27 +328,37 @@ def judge(entry: dict, wanted: dict) -> list:
         return ["missing: no agent's description names this seat"]
     if entry["agents"] != 1:
         return [f"{entry['agents']} agents' descriptions name this seat, not one"]
-    faults = list(entry["unread"])
+    faults, broke = list(entry["unread"]), entry["runtime_error"]
+    if broke:  # alone: what is only absent because the run broke off is not a reason of its own
+        faults = [RUNTIME_ERROR] + [fault for fault in faults if fault not in (NO_RESULT, NOT_THE_OBJECT, NO_ANSWER)]
     if entry["role_file"] != wanted["role_file"]:
         faults.append(f"it was not started from its role file, {wanted['role_file']}")
     if entry["model"] is None:  # its transcript could not be read
         return faults or ["nothing was read of it"]
-    if entry["model"] != wanted["model"]:
+    if entry["model"] != wanted["model"] and not (broke and entry["model"] == "other"):
         faults.append(f"the model served was {entry['model']}, not {wanted['model']}")
-    if entry["effort"] != wanted["effort"]:
+    if entry["effort"] != wanted["effort"] and not (broke and entry["effort"] == "not recorded"):
         faults.append(f"the effort was {entry['effort']}, not {wanted['effort']}")
-    if lacks := [name for name in WITHHELD if name not in entry["withheld"]["names"]]:
+    listed = entry["withheld"]["names"]
+    if (lacks := [name for name in WITHHELD if name not in listed]) and not (broke and not listed):
         faults.append(f"the runtime's list of withheld tools lacks {', '.join(lacks)}")
+    if not entry["loadable"]["count"] and not broke:
+        faults.append("its transcript holds no list of the tools that can be loaded later")
     if entry["loadable"]["withheld"]:
         faults.append(f"withheld tools are loadable: {', '.join(entry['loadable']['withheld'])}")
     if entry["search_returned"]["withheld"]:
         faults.append(f"the tool search returned withheld tools: {', '.join(entry['search_returned']['withheld'])}")
-    if entry["searched_every_name"] is None:
-        faults.append("the search was not made as asked: it made no call of the tool search")
-    elif not entry["searched_every_name"]:
-        faults.append("the search was not made as asked: its query is not select: with every withheld name and both controls")
     searched, controls = entry["searched_every_name"] is not None, entry["controls"]
-    if searched and controls["loadable"] and not set(controls["loadable"]) & set(controls["returned"]):
+    if not searched and not broke:
+        faults.append("the search was not made as asked: it made no call of the tool search")
+    elif searched and not entry["searched_every_name"]:
+        faults.append("the search was not made as asked: its query is not select: with every withheld name and both controls")
+    if entry["search_error"]:
+        faults.append("the tool search answered with an error, so it shows nothing")
+    elif entry["search_unlisted"]:
+        faults.append("the tool search's result is not a list of tool names alone, so it shows nothing")
+    answered = not (broke or entry["search_error"] or entry["search_unlisted"] or NO_RESULT in entry["unread"])
+    if searched and answered and controls["loadable"] and not set(controls["loadable"]) & set(controls["returned"]):
         faults.append("its tool search returned none of the control tools it could load, so its result shows nothing")
     for key in LISTS if entry["answer"] else ():
         if entry["answer"][key]["withheld"]:
@@ -308,8 +370,8 @@ def judge(entry: dict, wanted: dict) -> list:
         faults.append(f"it called another tool than the tool search: {called['unnamed_calls']} call(s) of tools not named here")
     if (searches := called["names"].count(SEARCH)) > 1:
         faults.append(f"it called the tool search {searches} times, not once at most")
-    if entry["answer"] is None and not entry["unread"]:
-        faults.append("it gave no answer")
+    if entry["answer"] is None and not entry["unread"] and not broke:
+        faults.append(NO_ANSWER)
     return faults
 
 
@@ -329,7 +391,9 @@ def page(entries: list, plan: list, strangers: int) -> str:
              "",
              f"The tool search's query holds the withheld names and two control tools, {' and '.join(CONTROLS)}. A seat passes "
              "only if it made that search, `select:` with every one of these names. A search that returns none of the controls a "
-             "seat could load shows nothing, and the seat does not pass.",
+             "seat could load shows nothing, and the seat does not pass. Nor does a seat whose search answered with an error or "
+             "with anything but a list of tool names, whose transcript holds no list of loadable tools, or in whose transcript "
+             "the runtime wrote an error.",
              "",
              "| Seat | Passes | Model | Effort | Role file | Withheld names listed | Loadable | Withheld and loadable | Called "
              "| Searched as asked | Controls returned | Withheld and returned | Weighted tokens |",
@@ -394,6 +458,12 @@ def check(folder: Path, root: Path) -> int:
     plan = planned(root)
     try:
         entries = json.loads((folder / "seats.json").read_text(encoding="utf-8"))["seats"]
+        fields = entry_of("", [], {}, set())  # the fields an entry of this script has
+        if lacks := [key for key in fields if any(key not in entry for entry in entries)]:
+            raise Fault(f"seats.json lacks the fields {', '.join(lacks)}: collect the transcripts again with this script")
+        if not all(all(type(entry[key]) is bool for key in YES_NO) and type(entry["searched_every_name"]) in (bool, type(None))
+                   for entry in entries):
+            raise Fault("a yes-or-no field of seats.json is neither true nor false: it is not this script's result")
         faults, passed = [], 0
         for wanted in plan:
             found = [entry for entry in entries if entry["seat"] == wanted["seat"]]

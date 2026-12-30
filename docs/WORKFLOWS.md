@@ -505,18 +505,27 @@ script starts nothing: starting the seats costs tokens and needs the owner's yes
 the seat's name as its description and the question as its whole task. `… collect FOLDER --out DIR` reads the
 transcripts of the session that started them and writes `DIR/seats.json` and `DIR/README.md`, with no id, no path
 of the machine and no exact model name in them; `… check DIR` judges a stored result against the settings of the
-day and writes nothing.
+day and writes nothing; it refuses a file that lacks a field, naming it, or in which a yes-or-no field holds
+anything but true or false (whether the search was made may also be empty: no search was made).
 
 A seat passes when exactly one agent names it, its role file, model family and effort are the planned ones, the
-runtime's own list holds every withheld name, no withheld tool is loadable, returned by the tool search or named
-in its answer, and it called the tool search once, as asked, and no other tool. The search's result has to be in
-the transcript, and the answer has to be the one JSON object the question asks for, with no words and no code
-fence around it. As asked means `select:` and every name of the query that `plan` prints, separated by commas:
-the withheld names and two harmless control tools, NotebookEdit and WebSearch. Their order and the spaces around
-the commas do not matter. A seat that made no search, or asked anything else, does not pass, and its fault says
-that the search was not made as asked. The controls are there because an empty result alone shows nothing: a
-seat that could load a control does not pass unless one it could load came back. A seat that could load neither
-is judged without them, and the table says so. Exit code 1 means a seat is missing or does not pass.
+runtime's own list holds every withheld name, no withheld tool is loadable, returned by the tool search or named in
+its answer, and it called the tool search once, as asked, and no other tool; the runtime's own call that hands the
+answer back is allowed beside that one search. The search's result has to be in the transcript, without the error
+flag, and be a list of tool names and nothing else: an error fails the seat, and so does an empty or plain-text
+result. The transcript has to hold the list of the tools that can be loaded later. Names are compared by their
+letters and digits alone, without regard to case and without a leading `functions`, so a withheld name is found
+whatever spaces, dots, hyphens or underscores it is spelled with; `SendMessage`, a tool every seat has, is let
+through although it reads like the withheld server's `send_message`. Every answer the seat handed back counts, not
+only the last. The answer has to be the one JSON object the question asks for, with no words and no code fence
+around it. As asked means `select:` and every name of the query that `plan` prints, separated by commas: the
+withheld names and two harmless control tools, NotebookEdit and WebSearch. Their order and the spaces around the
+commas do not matter. A seat that made no search, or asked anything else, does not pass, and its fault says that
+the search was not made as asked. The controls are there because a result alone shows little: a seat that could
+load a control does not pass unless one it could load came back. A seat that could load neither is judged without
+them, and the table says so; its search still has to answer with names and without an error. Where the runtime
+wrote an error in the model's place, the seat fails and what only follows from the error is not listed beside it.
+Exit code 1 means a seat is missing or does not pass.
 What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
 result is of the day it was taken.
 

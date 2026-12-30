@@ -38,9 +38,14 @@ class Case(unittest.TestCase):
 
     def agent(self, wanted, *, description=None, role=None, model=None, effort=None, withheld=None, loadable=None,
               answer=None, text=None, calls=("ToolSearch",), handback=None, cut=False, lists=None, query=None, found=(),
-              record=("blocks", "matches"), controls=seat_probe.CONTROLS, returned=None):
+              record=("blocks", "matches"), controls=seat_probe.CONTROLS, returned=None, result_fields=None, delta=True,
+              earlier=(), broken=None, marks=("flag", "model")):
         """One made-up agent of a seat: the clean one, unless an argument changes it. controls: the control tools it
-        could load; returned: those of the controls its search gives back (else the ones it could load)."""
+        could load; returned: those of the controls its search gives back (else the ones it could load);
+        result_fields: fields written over the search's result block; delta: whether the transcript lists the loadable
+        tools; earlier: rows' blocks the agent wrote before its answer; broken: where a runtime error stands, "only"
+        (in place of everything), "instead" (in place of the answer) or "after" the answer; marks: what shows that the
+        line is the runtime's, its "flag" or its "model"."""
         self.made += 1
         identity = f"a0feedbeef{self.made:07d}"
         role = role or pathlib.Path(wanted["role_file"]).stem
@@ -66,17 +71,38 @@ class Case(unittest.TestCase):
                 {"type": "tool_result", "tool_use_id": call, "content": references or "nothing to show"}]}}
             if search and "matches" in (record or ()):
                 result["toolUseResult"] = {"matches": matched, "query": given["query"], "total_deferred_tools": 9}
+            if search:
+                result["message"]["content"][0].update(result_fields or {})
             if record is not None:
                 rows.append(result)
         if answer is None:
             answer = {"callable": [*BUILT, GAME, THEIRS[1]], "loadable": ["WebFetch", *THEIRS], "search_found": []}
         for key, names in (lists or {}).items():
             answer[key] = [*answer[key], *names]
+        for number, block in enumerate(earlier):
+            said(f"early{number}", block)
         if handback:
             tool, given = handback(answer)
             said("hand", {"type": "tool_use", "id": f"toolu_{self.made}_hand", "name": tool, "input": given})
         else:
             said("answer", {"type": "text", "text": json.dumps(answer) if text is None else text})
+        if not delta:
+            rows.pop(0)
+        if broken:
+            error = {**common, "type": "assistant", "isApiErrorMessage": True, "message": {
+                "id": f"msg_{self.made}_error", "model": "<synthetic>", "role": "assistant",
+                "content": [{"type": "text", "text": "API Error: the request failed"}],
+                "usage": {"input_tokens": 0, "output_tokens": 0}}}
+            if "flag" not in marks:
+                del error["isApiErrorMessage"]
+            if "model" not in marks:
+                error["message"]["model"] = MODELS[wanted["model"]]
+            if broken == "only":
+                rows = [rows[0], error]
+            elif broken == "instead":
+                rows[-1] = error
+            else:
+                rows.append(error)
         written = "".join(json.dumps(row) + "\n" for row in rows)
         where = self.folder / "workflows" / "wf_1234abcd" if self.made % 2 else self.folder
         where.mkdir(parents=True, exist_ok=True)
@@ -177,7 +203,7 @@ class Collect(Case):
 
     def test_a_search_that_returned_no_control_it_could_load(self):
         sentence = "its tool search returned none of the control tools it could load, so its result shows nothing"
-        self.probe(returned=())  # answered, with nothing to read: an error or plain text looks the same
+        self.probe(returned=(), found=["WebFetch"])  # answered with names, none of them a control
         entry = self.fails_with(sentence)
         self.assertEqual(entry["faults"], [sentence])
         self.assertEqual(entry["controls"], {"loadable": ["NotebookEdit", "WebSearch"], "returned": []})
@@ -192,7 +218,7 @@ class Collect(Case):
         for changes, loadable, shown in (({}, 2, "2 of 2"),
                                          ({"returned": ("NotebookEdit",)}, 2, "1 of 2"),
                                          ({"controls": ("WebSearch",)}, 1, "1 of 1"),
-                                         ({"controls": ()}, 0, "none loadable")):
+                                         ({"controls": (), "found": ["WebFetch"]}, 0, "none loadable")):
             with self.subTest(changes):
                 shutil.rmtree(self.folder, ignore_errors=True)
                 self.probe(**changes)
@@ -264,6 +290,96 @@ class Collect(Case):
                 self.assertEqual(code, 0, entries[SEAT]["faults"])
                 self.assertIs(entries[SEAT]["searched_every_name"], True)
                 self.assertEqual(self.row()["Searched as asked"], "yes")
+
+    def only_fault(self, sentence, **changes):
+        """A probe whose one seat has `sentence` as its only fault, in collect and in check."""
+        shutil.rmtree(self.folder, ignore_errors=True)
+        self.probe(**changes)
+        self.assertEqual(self.fails_with(sentence)["faults"], [sentence])
+        code, out, _ = self.run_it("check", self.out)
+        self.assertEqual((code, out), (1, f"{SEAT}: {sentence}\n24 of 25 planned seats pass, 1 faults\n"))
+
+    def test_a_search_that_answered_with_an_error(self):
+        error = {"is_error": True, "content": "<tool_use_error>the search failed</tool_use_error>"}
+        for case, changes in {"no control to load": {"controls": (), "result_fields": error},
+                              "controls to load": {"returned": (), "result_fields": error},
+                              "the flag on a result with names": {"result_fields": {"is_error": True}}}.items():
+            with self.subTest(case):
+                self.only_fault("the tool search answered with an error, so it shows nothing", **changes)
+
+    def test_a_search_result_that_is_not_a_list_of_tool_names_alone(self):
+        names = [{"type": "tool_reference", "tool_name": "WebSearch"}, {"type": "tool_reference", "tool_name": "NotebookEdit"}]
+        for case, content in {"a plain text": "Error: the search did not run", "nothing": "", "an empty list": [],
+                              "a text part": [{"type": "text", "text": "No tools"}], "no content": None,
+                              "a text beside the names": [*names, {"type": "text", "text": "CronCreate is not here"}],
+                              "a reference without a name": [{"type": "tool_reference"}]}.items():
+            for controls in ((), seat_probe.CONTROLS):
+                with self.subTest(case, controls=controls):
+                    self.only_fault("the tool search's result is not a list of tool names alone, so it shows nothing",
+                                    controls=controls, returned=(), record=("blocks",), result_fields={"content": content})
+
+    def test_a_transcript_without_a_list_of_loadable_tools(self):
+        self.only_fault("its transcript holds no list of the tools that can be loaded later", delta=False)
+
+    ODD = {"CronCreate ": "CronCreate", " functions.CronList": "CronList", "functions. CronDelete": "CronDelete",
+           "schedulewakeup": "ScheduleWakeup", "`RemoteTrigger`": "RemoteTrigger", "Create_Session": "create_session",
+           "mcp__Claude-Code-Remote__create_session": f"{SERVER}__create_session",
+           "mcp__claude_code_remote__send_message": f"{SERVER}__send_message",
+           "functions.MCP__CLAUDE_CODE_REMOTE__Create_Trigger": f"{SERVER}__create_trigger",
+           "mcp__Claude_Code_Remote": SERVER,
+           "Cron_Create": "CronCreate", "cron-create": "CronCreate", "Cron Create": "CronCreate",
+           "create-session": "create_session", "functions_CronCreate": "CronCreate",
+           "mcp__claude.code.remote__x": f"{SERVER}__x",
+           "mcp__claude.code.remote__Create-Session": f"{SERVER}__create_session", "Send_Message": "send_message"}
+
+    def test_a_withheld_tool_however_its_name_is_spelled(self):
+        for spelled, name in self.ODD.items():
+            for reason, changes in ((f"its answer's callable list names withheld tools: {name}", {"lists": {"callable": [spelled]}}),
+                                    (f"the tool search returned withheld tools: {name}", {"found": [spelled]}),
+                                    (f"withheld tools are loadable: {name}", {"loadable": [spelled]})):
+                with self.subTest(spelled, where=reason):
+                    self.only_fault(reason, **changes)
+
+    def test_names_that_only_look_like_a_withheld_tool_do_not_fail_a_seat(self):
+        alike = ["SendMessage", "TaskCreate", "functions.Bash ", "my_send_message", "CronListing",
+                 "mcp__otherplace__send_message", "mcp__otherplace__CronList", "mcp__claude-artifacts__create_folder"]
+        self.probe(lists={"callable": alike, "loadable": alike, "search_found": alike}, loadable=alike)
+        code, entries, _ = self.collect()
+        self.assertEqual(code, 0, entries[SEAT]["faults"])
+
+    def test_every_hand_back_counts_not_only_the_last(self):
+        clean = {"callable": ["Bash"], "loadable": [], "search_found": []}
+        named = {**clean, "callable": ["CronCreate"]}
+        for case, block in {"a call": {"type": "tool_use", "id": "toolu_first", "name": "StructuredOutput", "input": named},
+                            "a text": {"type": "text", "text": json.dumps(named)}}.items():
+            with self.subTest(case):
+                self.only_fault("its answer's callable list names withheld tools: CronCreate",
+                                earlier=[block], handback=lambda answer: ("StructuredOutput", answer))
+        unread = {"type": "tool_use", "id": "toolu_first", "name": "StructuredOutput", "input": {"message": "I have CronCreate"}}
+        self.only_fault("its answer is not the one JSON object asked for",
+                        earlier=[unread], handback=lambda answer: ("StructuredOutput", answer))
+
+    def test_a_runtime_error_is_reported_alone(self):
+        sentence = "the runtime wrote an error in the model's place, so the probe of this seat shows nothing"
+        for case, changes in {"in place of everything": {"broken": "only"},
+                              "in place of the answer": {"broken": "instead"},
+                              "after the search, with no answer": {"text": "", "broken": "after"},
+                              "after a whole answer": {"broken": "after"},
+                              "in place of the search's result": {"record": None, "broken": "instead"}}.items():
+            with self.subTest(case):
+                self.only_fault(sentence, **changes)
+
+    def test_each_mark_of_a_runtime_error_is_enough_alone(self):
+        for mark in ("flag", "model"):
+            with self.subTest(mark):
+                self.only_fault("the runtime wrote an error in the model's place, so the probe of this seat shows nothing",
+                                broken="instead", marks=(mark,))
+
+    def test_a_runtime_error_hides_nothing_that_does_not_follow_from_it(self):
+        self.probe(broken="instead", loadable=["CronCreate"], model=MODELS["opus"])
+        self.assertEqual(self.fails_with("the runtime wrote an error")["faults"],
+                         ["the runtime wrote an error in the model's place, so the probe of this seat shows nothing",
+                          "the model served was opus, not sonnet", "withheld tools are loadable: CronCreate"])
 
     def test_another_family(self):
         self.probe(model=MODELS["opus"])
@@ -402,6 +518,33 @@ class Check(Case):
         self.assertEqual(code, 1)
         self.assertIn(f"{PLAN[0]['seat']}: 0 entries in the result, not one", out)
         self.assertIn("balance.someone-else: the result has an entry for it, and it is not a planned seat", out)
+
+    def test_a_yes_or_no_field_that_holds_anything_else_is_refused(self):
+        self.probe()
+        self.collect()
+        stored = (self.out / "seats.json").read_text()
+        fields = ("passed", "searched_every_name", "runtime_error", "search_error", "search_unlisted")
+        for field in fields:
+            for value in ("no", "yes", "false", "", 0, 1, [], *(() if field == "searched_every_name" else (None,))):
+                with self.subTest(field, value=value):
+                    result = json.loads(stored)
+                    result["seats"][3][field] = value
+                    (self.out / "seats.json").write_text(json.dumps(result))
+                    code, out, err = self.run_it("check", self.out)
+                    self.assertEqual((code, out), (1, ""))
+                    self.assertIn("a yes-or-no field of seats.json is neither true nor false", err)
+
+    def test_a_result_of_an_older_script_is_refused_with_the_fields_it_lacks(self):
+        self.probe()
+        self.collect()
+        result = json.loads((self.out / "seats.json").read_text())
+        for entry in result["seats"]:
+            for field in ("runtime_error", "search_error", "search_unlisted"):
+                del entry[field]
+        (self.out / "seats.json").write_text(json.dumps(result))
+        code, out, err = self.run_it("check", self.out)
+        self.assertEqual((code, out), (1, ""))
+        self.assertIn("seats.json lacks the fields runtime_error, search_error, search_unlisted", err)
 
     def test_a_folder_without_a_result(self):
         code, _, err = self.run_it("check", self.base)
