@@ -2095,3 +2095,74 @@ Times are UTC, Dec 30.
   reached the repository; the launch text of 20:49 was corrected before it was sent); the slip of 19:13 (two
   tickets whose shared file a later merge had changed were found only after QA) is prevented since by a script
   that is run before QA.
+- 20:56. The owner's page (`owner-questions-3.md`) rewritten: every point the owner answered from 19:29 to 20:21
+  in one line with its row here and its ticket; still open are points 34, 46, 47, 48 and 10.
+- 21:02. QA of the six merged tickets (3 agents, 641,644 tokens), each in a checkout of its own at `38e95653`:
+  ready for all six, no must-fix and no should-fix; every check as claimed. TLS-205, TLS-206, TLS-199, TLS-193,
+  TLS-172 and TLS-195 closed on QA's word (not yet on dev). QA's notes on the orchestrator's own records were put
+  right first, each by a line of its own: a sentence on TLS-172 (a path word that is too long ends in the
+  one-line refusal, not in a traceback), a sentence on TLS-214 (`reference.py` is under no guard of the gate),
+  and two places where the merge message of TLS-195 said more than the change does (the message stays, history is
+  not rewritten). Eight guard sentences stored for the landing. QA's other notes become follow-up tickets.
+- 21:03. The handoff brought up to date (a new first block). The fourth landing's candidate cut: `c21b6ed7`,
+  which holds everything that was closed on QA's word by then: 22 tickets of four batches since the third
+  landing. Four tickets whose code was accepted but not yet merged (TLS-143, TLS-127, TLS-212, TLS-132) stay out
+  of it.
+- 21:05:17 to 21:05:20. Landing 4, step 1: the build check at the candidate in the landing's checkout: passed in
+  2.0 s; the ROM's sha1 is `015f9ed3…`, the same as dev's (nothing under `app/` differs in the range). Its
+  record: `7c70e5b9`.
+- 21:06 to 21:12. Step 2: the story check planned in five parts with the owner's words of 19:38 (O47), five jobs
+  `story-K-of-5-c21b6ed7-27f8bf6a`, one on each of slots 1 to 5; the queue's commit `ae3205f5` in the dev
+  checkout; its five checks there from 21:06:38 to 21:11:46 (docs 0.2 s, evidence 2.7 s, tickets 0.3 s, config
+  0.6 s, the orchestrator's tests 303.6 s), all passed; records `b1c92487`; pushed to `dev` at 21:12:04 through
+  the hook (`27f8bf6a..b1c92487`).
+- 21:12:11. Step 3: `dev` merged into the candidate in the landing's checkout: the commit that is checked is
+  `c8204d5b`; it is on the audit branch, pushed at 21:12:22. The merge brought the queue's commit and the six
+  check records only; its message also names the third landing's and the simulator job's records, which the
+  candidate held already: a sentence that says more than the merge does (a slip; the message stays).
+- 21:08:14 to 21:11:40. The landing's guard readers (2 QA agents that built and reviewed nothing of it, 344,375
+  tokens) read every changed line of the guarded files over the whole range `27f8bf6a..c21b6ed7`: a word of yes
+  for each of the five guards. Loosenings they name, each known and intended: the spending approval covers the
+  simulator's kind until Dec 31 19:00 UTC (TLS-205, the owner's O32); at `add`, simulator jobs that differ only
+  in the files they build on are not the same work (TLS-151); one test that pinned the gate's wording is replaced
+  by a test of its kinds (TLS-177). Old table against new over 49,979 tracked and made-up paths: no path asks for
+  fewer checks or guards. Their notes: the settings allow more than the owner's one simulator job (any job of the
+  kind with a dated yes, on up to five slots, with one retry): only the orchestrator's procedure holds that,
+  until TLS-131 is built; the ticket tool counts everything under `agents/results/` as a record, scripts among it
+  (those files are held still by the evidence check).
+- 21:14:28 to 21:14:36. Step 4: five fresh check machines created (O47), one for each slot, all five at once,
+  each with the brief as the checked commit holds it and its seven words. At 21:14:53 the 18 other checks started
+  here at `c8204d5b`.
+- 21:15 to 21:18. TLS-143 merged onto the audit branch as one commit (`651f44ef`: code as reviewed at `c3786953`,
+  documents as reviewed at `2ab569c3`; 4 agents wrote and read the documents, 377,725 tokens); its four test
+  files' run on the merged state from 21:15:37 to 21:18:19: 216 tests, OK. In review.
+- 21:18 to 21:19. Two builders started: TLS-215 (the guard over the build's files also names the scripts the
+  build runs, not the music list; O40) and TLS-180 (what a recorded yes holds still, and the word that takes a
+  yes back; O43). The commands document is taken out of both tickets' paths: the batch's one writer writes it.
+- 21:09:55 to about 21:21. The documents of TLS-127 and TLS-212 on the integration branch (5 agents, 548,770
+  tokens): two writers one after the other, a review (one must-fix in a learn page of TLS-127; TLS-212 accepted),
+  a fixer, a second look: accept for both at `d756d139`. Before that the two lines' own results: TLS-127 accepted
+  at `4b06b6ca` (4 agents, 492,100 tokens), TLS-212 at `119afde3` (2 agents, 255,498 tokens), TLS-132's second
+  round at `cc4f3af6` (2 agents, 331,330 tokens).
+- 21:22. TLS-127 (`85d511d0`) and TLS-212 (`7f9f76cb`) merged, one commit each; the one document both change took
+  each ticket's own lines in turn and is as the reviewed tip holds it; every code file is byte for byte its
+  reviewed commit's. The settings check prints five lines now.
+- 21:23:02 to 21:26:36 and 21:27:10 to 21:28:39. TLS-127's tests on the merged state: 204 tests, OK; then the run
+  that was owed since the ticket was accepted: the lock tests and the job runner's tests beside five real
+  emulators of the landing's unit tests (alive before and after, load 7.16): 58 tests in 88.0 s, OK. In review.
+- 21:24. The documents of TLS-132 started (one writer, on top of the others on the integration branch), with the
+  builder's one line of `test_scheduler.py` that the merge needs as a commit of its own for the reviewer to
+  confirm.
+- 21:28:53. O53 started: the two lines of round 4's players compared from stored evidence only. A script counted
+  the stored reports first (line S, tag `r4s`: 18 games, 318 reports, 61.11 dollars; line H, tags `r4e` and
+  `r4f`: 108 games, 1,868 reports, 56.14 dollars; the counts equal the table's) and drew a blinded sample of 161;
+  then two blind raters, a blind matcher of all 103 reports labelled as bugs against the tickets, a reader of the
+  24 tickets that came from the round, and a QA agent that recomputes and joins the key. No player, no emulator,
+  no session.
+- TLS-181 (a list of tools for the seats that only read; O45) is put at the end of the queue by the orchestrator:
+  a wrong list in a reviewer's or QA's role file would stop the review and QA of every other ticket in the
+  audit's last hours, and its proof needs the changed role files in the orchestrator's own session. It stays
+  approved; if it is not built before the last landing, it is the first ticket of the next session.
+- The orchestrator's recording slips since 20:51 (O78): the ledger's count row first said 20:55 where the clock
+  said 20:53, and the handoff's block 21:04 where it said 21:03 (both corrected by a commit of their own); a
+  launch text of 21:09 named 21:10 before the clock was read; the merge message of 21:12:11 named above.
