@@ -3,7 +3,7 @@ id: DOC-011
 team: docs
 owner_team: documentation
 title: Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -70,3 +70,8 @@ Four new pages, each with one Mermaid diagram (GitHub draws it), a paragraph on 
 - 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).
 - 2026-12-30, qa-release: QA of the merged commit ac594dd1, read at 8f6f667d in a checkout of its own: NOT READY. Must-fix: page 1, 'visitors see a state that has been through every step' is false on record: the gate lets a second party leave checks out, and the commit on master has 10 checks passed and 9 left out. The four pictures draw and every label is readable; 64 arrows all have a row, and every row read is true (one lacks the players' exception). Ten should-fix: QA's place and the missing first step (a ticket is filed) in picture B; the guard's word in picture C; 'each clone' not 'each checkout'; 'the only automatic layer'; the players' exception where locks are freed; a build does not wait for a loose emulator but make may still refuse; 'nothing acts on it until the next job asks'; 'in the ordinary case'; nothing says what fails together (job, checkout, machine); words without an explanation.
 - 2026-12-30, orchestrator: review to implementing. QA's findings on the merged pages go to another writer for one fix round, then to the reviewer and back to QA
+- 2026-12-30, orchestrator: doc-keeper-17 (7515dae2): QA's must-fix (what visitors get is what the push gate let through, a check left out with a reason included) and the should-fix points put right on the four pages: a box 'a ticket is filed' with the two filing words, QA before dev as practice, the guard's word in the labels and rows, each clone, the players' exception for freed locks, make may still refuse, what fails together (a job, a checkout, a machine, a lost cloud machine); all four drawn and looked at.
+- 2026-12-30, code-reviewer: review of 7515dae2: ACCEPT. Counted for the commit on master: 10 records passed, 9 left out; the new arrows go to the states the two filing words create; the fault domains name states of locks.py and scheduler.py; four pictures drawn and looked at, every arrow has a row; four notes (the hook's limit on page 1, the guards drawn in a built layer while the text gives the date, 'lead' unexplained, the writing form of plan named).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as f334e39d. At the merge the orchestrator applied three notes with the reviewer's words (page 1: it holds only for a push from a clone where the gate's hook is installed; page 2: a team has one agent that leads it; page 4: plan --dry-run, which only reads) and drew all four again (each OK). The second note stays: the text under the picture gives the date. For the commands document: 'the push hook, once per checkout' should read once per clone (its worktrees share the setting).

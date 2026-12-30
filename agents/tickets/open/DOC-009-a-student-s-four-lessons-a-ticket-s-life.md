@@ -3,7 +3,7 @@ id: DOC-009
 team: docs
 owner_team: documentation
 title: A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -83,3 +83,8 @@ the queue or a result; any that builds, plays the ROM or starts a player, a simu
 - 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).
 - 2026-12-30, qa-release: QA of the merged commit ac594dd1, read at 8f6f667d in a checkout of its own: NOT READY. Every command of the four lessons runs (36 command lines), prints what the page shows or a difference the page covers, and writes nothing tracked; no step builds, plays, starts an agent or reaches the network; names, options, paths, tests and states exist as written; all links resolve. Must-fix: lesson 2 says in three places (lines 174, 232-233, 251) that a done or failed pool job gives its slot back only when its session has been ended: false since TLS-113 (the job's own record frees it too). Five should-fix (what the named test shows; what must be true before authorize; the shell tools and Git among the prerequisites; the warning about leaving out --list comes too late; passed takes at least three things), four notes, and words used without an explanation in each lesson.
 - 2026-12-30, orchestrator: review to implementing. QA's findings on the merged pages go to another writer for one fix round, then to the reviewer and back to QA
+- 2026-12-30, orchestrator: doc-keeper-15 (30f1c454): QA's must-fix (a job's own record frees its slot too: three places of lesson 2), five should-fix points and the unexplained words put right in the four lessons; every step run again, the replay 35 of 35 lines, docs check 0 and 0, tree clean.
+- 2026-12-30, code-reviewer: review of 30f1c454: ACCEPT. The must-fix and the should-fix points are fixed and read against scheduler.py; the lessons' commands print what the pages show (the count of tickets differs, as the page says); the diff touches only the four lessons. Three notes: the cores sentence, the script's older refusal text (a tool's wording, not the lesson's), two conditions on part records left out at this reader's level.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as f334e39d. At the merge the orchestrator applied the reviewer's first note with the reviewer's words (cores: no script holds a job to it). The second note is a tool's message (TLS-148); the third stays as it is. QA reads the merged pages again.

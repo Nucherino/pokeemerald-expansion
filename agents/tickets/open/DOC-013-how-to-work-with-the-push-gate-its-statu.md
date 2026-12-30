@@ -3,7 +3,7 @@ id: DOC-013
 team: docs
 owner_team: documentation
 title: How to work with the push gate: its status, running it, a refusal, a changed check script
-status: review
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -62,3 +62,5 @@ check is never changed only to turn it green.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 66f7aa8a; in the main checkout the documents' check reads 61 documents with 0 missing paths and 0 stale commands. DOC-018 runs every shown output once more on the merged state.
+- 2026-12-30, qa-release: QA of the merged guides, read at fa64aab4 in a checkout of its own: NOT READY. Must-fix: guide 16 gives a false cause for 'its word is for other paths' (it comes from a word given against another start than the push has; a guarded file changed by a later commit gives 'holds no second party's word' instead), presents giving a word again as routine although that writes over a stored record when dev holds it (TLS-147), and shows the evidence check's old output; guide 10 says a push is refused after a record was written over (it is not: only a run of every check in between refuses). Should-fix: guide 10 (the ROM case that cannot be done yet, the look at git status in step 4, locks.py busy exits 0 when it could not read the locks). What held: every name, option, test and refusal line quoted exists (72 names in the four guides), eight parts in order, no made-up rollback, links resolve, 21 read-only commands run.
+- 2026-12-30, orchestrator: review to implementing. QA found two false statements and one unsafe routine step in guides 16 and 10; one fix round

@@ -3,7 +3,7 @@ id: DOC-010
 team: docs
 owner_team: documentation
 title: Why the work is arranged this way: ten rules and the reason for each
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -70,3 +70,8 @@ where it stops fitting. Every technical word is explained at first use.
 - 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).
 - 2026-12-30, qa-release: QA of the merged commit ac594dd1, read at 8f6f667d in a checkout of its own: no must-fix. The ten rules each have a heading with the rule, the harm and the enforcement; about 85 statements on what enforces a rule were read against the scripts on this commit, none false or overstated; no control is claimed that is not there; 3 of 4 shown commands run and match (ticket.py check not run by QA). Should-fix: words used without an explanation (path as a listed risk, probe, audit, Log, job, second party, default branch, detaches). Notes: a 'written rule' with no file named; the sentence on what is not a yes names no source; page 2 does not say that the guards are not on dev yet; page 3 states what GitHub lets through without its mark.
 - 2026-12-30, orchestrator: review to implementing. QA's findings on the merged pages go to another writer for one fix round, then to the reviewer and back to QA
+- 2026-12-30, orchestrator: doc-keeper-16 (a46df092): QA's should-fix points and notes put right on the three pages: words explained at first use, the rule files and the owner's list of what is not an approval named, the guards said to be not yet on dev (Dec 30), the GitHub sentence names its stored ruleset file; docs check 0 and 0.
+- 2026-12-30, code-reviewer: review of a46df092: ACCEPT. The four findings are fixed and each new statement was read against the file it names (the ledger's seven items, dev's table without guards, the stored ruleset); no enforcement statement became wider. Two notes on page 1: 'the audit's register' unexplained; the cited row lists merging among the orchestrator's duties but does not say 'only'.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as f334e39d. At the merge the orchestrator applied both notes: the sentence names risks.md with its link, and says that the row does not say 'only', so that nobody else merges is practice. For DOC-007's last diff of CLAUDE.md (the owner sees it first): no guide says who may push dev; a sentence could.
