@@ -3,7 +3,7 @@ id: TLS-155
 team: tools
 owner_team: player-experience
 title: The digest lists the first-hand answers
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -38,6 +38,7 @@ count, in a new file for new rounds; round 4's stored files are not changed.
 - The ticket's Log names the first interviewed round as the place where TLS-078's fix is measured.
 
 ## Decided
+2026-12-30: complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit
 
 
 ## Log
@@ -56,3 +57,6 @@ count, in a new file for new rounds; round 4's stored files are not changed.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 9f8253b3c266d3c880c4737ceed08c37c716bdfb: QA of TLS-155 at 9f8253b3: ready; r4 recounted 959/276; interviews.json same bytes old and new, r4 gets no new file; first-hand + marked = all per theme; --check ends 1 on a missing or stale first_hand.json; 2 of 3 new tests fail on the old script (the third holds r4).
+- 2026-12-30, orchestrator: The line above is QA's own (qa-release, a checkout of its own at 8f013533). Not checked by anyone: the measurement on a first interviewed round, which cannot exist yet. Closing on the reviewer's accept, the documents' reviewer's accept and this ready.
+- 2026-12-30, orchestrator: review to complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit

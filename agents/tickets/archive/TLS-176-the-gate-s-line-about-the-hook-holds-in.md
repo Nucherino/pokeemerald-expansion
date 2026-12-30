@@ -3,7 +3,7 @@ id: TLS-176
 team: tools
 owner_team: engineering
 title: The gate's line about the hook holds in three more cases
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -42,6 +42,7 @@ printed whenever the script ends.
 - `reference.py --check` ends with 0 differ.
 
 ## Decided
+2026-12-30: complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit
 
 
 ## Log
@@ -61,3 +62,6 @@ printed whenever the script ends.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit f2ec9db2df360a4b45ad51589119237e814443c9: QA of TLS-176 at f2ec9db2: ready; exit codes as before with git, and without git a run ends 2 again (1 before the batch); spellings read as claimed; --gate prints no line; 5 of 6 new tests fail on the old script. Note: "not checked" can print while another checkout's hook runs.
+- 2026-12-30, orchestrator: The line above is QA's own (qa-release, a checkout of its own at 8f013533). Its notes, decided: the commit message's 'no exit code changes' is untrue where git is not on PATH (a bare run, --only, --part and --without went from a traceback's 1 to a refusal's 2): this is what the ticket asked for, and the record says it here; with core.hooksPath set to another checkout's absolute .githooks the line says the hook is not installed and the push is not checked, while git still runs that hook: the old script read it the same way, the line errs toward a warning, and it stays. 'Two expectations of older tests' in the reports means this ticket's own first round; no test that existed at 0e2e32ce changed. Closing on the reviewer's accept, the documents' reviewer's accept and this ready.
+- 2026-12-30, orchestrator: review to complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit

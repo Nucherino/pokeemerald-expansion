@@ -2,16 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-189](open/TLS-189-the-page-of-the-gate-s-checks-names-a-gu.md) | tools | engineering | The page of the gate's checks names a guarded file that is not there without saying it exists | high | 1 | small |  | coder-80 | code-reviewer |
-| [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  | coder-65 | code-reviewer |
-| [TLS-152](open/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 | code-reviewer |
-| [TLS-176](open/TLS-176-the-gate-s-line-about-the-hook-holds-in.md) | tools | engineering | The gate's line about the hook holds in three more cases | low | 2 | small |  | coder-71 | code-reviewer |
-| [TLS-155](open/TLS-155-the-digest-lists-the-first-hand-answers.md) | tools | player-experience | The digest lists the first-hand answers | low | 1 | small |  | coder-75 | code-reviewer |
-
 ## Implementing (9)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -77,5 +67,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 309, in [CLOSED.md](CLOSED.md)
+- Complete: 314, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

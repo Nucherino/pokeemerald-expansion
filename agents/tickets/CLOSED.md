@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (309)
+## Complete (314)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-121](archive/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 | code-reviewer |
 | [TLS-147](archive/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |
+| [TLS-189](archive/TLS-189-the-page-of-the-gate-s-checks-names-a-gu.md) | tools | engineering | The page of the gate's checks names a guarded file that is not there without saying it exists | high | 1 | small |  | coder-80 | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [TLS-117](archive/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
@@ -60,14 +61,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-134](archive/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  | coder-51 | code-reviewer |
 | [TLS-135](archive/TLS-135-the-settings-check-sees-a-model-wherever.md) | tools | engineering | The settings check sees a model wherever one can be set | normal | 1 | normal |  | coder-61 | code-reviewer |
 | [TLS-137](archive/TLS-137-a-job-for-players-or-the-simulator-names.md) | tools | engineering | A job for players or the simulator names a commit that dev holds | normal | 1 | small |  | coder-78 | code-reviewer |
+| [TLS-141](archive/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  | coder-65 | code-reviewer |
 | [TLS-144](archive/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  | coder-21 | code-reviewer |
 | [TLS-145](archive/TLS-145-a-log-line-cannot-pass-for-the-ticket-to.md) | tools | engineering | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | normal | 1 | small |  | coder-40 | code-reviewer |
 | [TLS-150](archive/TLS-150-a-planned-simulation-can-be-queued-the-p.md) | tools | balance | A planned simulation can be queued: the planner's lines become jobs the queue accepts | normal | 1 | normal |  | coder-47 | code-reviewer |
+| [TLS-152](archive/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
 | [DOC-028](archive/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |
+| [TLS-176](archive/TLS-176-the-gate-s-line-about-the-hook-holds-in.md) | tools | engineering | The gate's line about the hook holds in three more cases | low | 2 | small |  | coder-71 | code-reviewer |
 | [DOC-020](archive/DOC-020-animation-proposals-get-the-cheap-checks.md) | docs | art | Animation proposals get the cheap checks before the owner's pick | low | 1 | small |  | doc-keeper-30 | code-reviewer |
 | [DOC-022](archive/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-48 | code-reviewer |
+| [TLS-155](archive/TLS-155-the-digest-lists-the-first-hand-answers.md) | tools | player-experience | The digest lists the first-hand answers | low | 1 | small |  | coder-75 | code-reviewer |
 | [TLS-165](archive/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  | coder-79 | code-reviewer |
 | [TLS-167](archive/TLS-167-the-workflow-s-test-reads-a-line-as-gith.md) | tools | engineering | The workflow's test reads a line as GitHub would, whatever spaces it starts with | low | 1 | small |  | coder-57 | code-reviewer |
 | [TLS-170](archive/TLS-170-the-seat-probe-s-check-refuses-four-made.md) | tools | engineering | The seat probe's check refuses four made-up answers that pass today | low | 1 | small |  | coder-52 | code-reviewer |

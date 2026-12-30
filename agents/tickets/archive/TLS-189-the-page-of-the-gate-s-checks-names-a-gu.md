@@ -3,7 +3,7 @@ id: TLS-189
 team: tools
 owner_team: engineering
 title: The page of the gate's checks names a guarded file that is not there without saying it exists
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -50,6 +50,7 @@ passes on the page as the script writes it, with TLS-141's table as with today's
   page passes the documents check, and the three names are marked.
 
 ## Decided
+2026-12-30: complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit
 
 
 ## Log
@@ -66,3 +67,6 @@ passes on the page as the script writes it, with TLS-141's table as with today's
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 25b7b7cfd01965c4d77701106028d98f5cc673c3: QA of TLS-189 at 25b7b7cf: ready; the page marks exactly the 3 names no tracked file has; deleted, untracked, other-case, split and sparse index cases as claimed; the index reader equals git ls-files; 3 of 3 new tests fail on the old script.
+- 2026-12-30, orchestrator: The line above is QA's own (qa-release, a checkout of its own at 8f013533). Its notes: the rule pattern app/src/data/pokemon_graphics/** matches no tracked file and stays in a code span, as patterns are written as before (nothing to fix: the documents check reads paths, not patterns); a SHA-256 repository's index is misread without a refusal (already with TLS-166). Closing on the reviewer's accept, the documents' reviewer's accept and this ready.
+- 2026-12-30, orchestrator: review to complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit

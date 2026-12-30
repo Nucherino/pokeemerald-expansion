@@ -3,7 +3,7 @@ id: TLS-152
 team: tools
 owner_team: balance
 title: A collected simulator job keeps its settings file, and the manifest sets the jobs side by side
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -39,6 +39,7 @@ jobs of different settings, which differ on purpose).
 - `python3 agents/orchestrator/aggregate.py r4 --check` prints what it prints today.
 
 ## Decided
+2026-12-30: complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit
 
 
 ## Log
@@ -61,3 +62,6 @@ jobs of different settings, which differ on purpose).
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0a90e881eac3d7113aa13d4b6ee0f1df46b7d172: QA of TLS-152 at 0a90e881: ready; the 8 new and 4 changed tests fail on the old script; r4 --check as before (exit 1); 1500 made-up rounds never read better than with the old script; linked and other jobs' settings files are not taken. Note: a half-bad settings file hides its other ROM.
+- 2026-12-30, orchestrator: The line above is QA's own (qa-release, a checkout of its own at 8f013533; it built and reviewed nothing of this). Its notes, decided: a settings file with one run on another ROM and a second run with a bad config reads 'unknown' (the documents say the script does not say all three of every run): stays, passed to TLS-154; a command spelled ./agents/sim/sim.py gets no simulator entry and needs no settings file (the planner writes agents/sim/sim.py): passed to TLS-154; a missing settings file also fails the job, so 'only another ROM changes the exit code' is true of the three gaps only: the documents say what a missing file does. Closing on the reviewer's accept, the documents' reviewer's accept and this ready.
+- 2026-12-30, orchestrator: review to complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit

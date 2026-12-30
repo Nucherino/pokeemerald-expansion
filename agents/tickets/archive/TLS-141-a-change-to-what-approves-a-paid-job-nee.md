@@ -3,7 +3,7 @@ id: TLS-141
 team: tools
 owner_team: engineering
 title: A change to what approves a paid job needs a second party's word
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -43,6 +43,7 @@ reason in one line. No script changes.
 - Every test of `agents/orchestrator/tests` passes; `check_config.py` reports no fault.
 
 ## Decided
+2026-12-30: complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit
 
 
 ## Log
@@ -67,3 +68,6 @@ reason in one line. No script changes.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 16933118cfcef31337f4cd1afcf56c667521bba6: QA of TLS-141 at 16933118: ready; each of the 7 files asks approvals; no tracked file lost a guard or a check against the old table; resources.yaml needs both words; 3 of 3 new tests fail on the old table. Note: pre_push.py's opening text omits the guard approvals.
+- 2026-12-30, orchestrator: The line above is QA's own (qa-release, a checkout of its own at 8f013533). Its one should-fix, which can follow the batch: pre_push.py's opening text lists the guards without 'approvals' and says 'the two Makefiles'. Both halves go to TLS-191 (approved; its paths hold pre_push.py for that text). Its other notes: app/makefile is TLS-191 (filed after QA's checkout was made); the three scripts that start players are TLS-185 (proposed, the owner's); .claude/settings.local.json is TLS-175 (built, in review next); lesson 2 and the learners' third diagram are with DOC-018. Closing on the reviewer's accept, the documents' reviewer's accept and this ready.
+- 2026-12-30, orchestrator: review to complete. built by a coder, accepted by a reviewer that did not build it, merged with its documents (their own review: accept), and found ready by QA in a checkout of its own at the merged commit
