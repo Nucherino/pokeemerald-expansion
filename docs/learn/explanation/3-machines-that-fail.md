@@ -46,10 +46,15 @@ paths**, ways in which something unsafe could happen).
 
 If every process of a holder is gone, the next job takes the lock over and says so. If only the `run` process was
 killed and its command goes on, the lock stays held until the job's limit; then the next job that asks stops what
-is left. The tests `test_two_jobs_of_one_group_the_second_waits_and_fails_at_its_limit`,
-`test_a_command_that_runs_too_long_is_stopped_with_what_it_started` and
-`test_a_lock_whose_holder_died_is_taken_over_and_said_so` in `agents/orchestrator/tests/test_locks.py` show
-these. [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks", holds the whole behaviour.
+is left, if it can show that it is the job's. The proof is the job's **mark**: `run` gives its command the job's
+name, and the programs started from there are given it too. What cannot be shown to be the job's, or cannot be
+stopped, is named, and the lock stays held. The tests
+`test_two_jobs_of_one_group_the_second_waits_and_fails_at_its_limit`,
+`test_a_command_that_runs_too_long_is_stopped_with_what_it_started`,
+`test_a_lock_whose_holder_died_is_taken_over_and_said_so` and
+`test_a_program_without_the_jobs_mark_is_not_stopped_and_the_lock_stays_held` in
+`agents/orchestrator/tests/test_locks.py` show these. [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and
+locks", holds the whole behaviour.
 
 To see what holds a lock on your machine (the first run creates the locks' folder; it takes no job's lock):
 
@@ -68,8 +73,9 @@ takes no lock and has no limit from it; its emulators are still counted.
 
 **Limits.** A program that **detaches**, that is, cuts itself loose from the job's processes to run on by
 itself, and that the settings do not name, is not seen. A job whose `run` was killed is cleared only when another
-job asks. The script can take an unrelated program for a job's (ticket TLS-127), and it measures a wait by the
-machine's clock, which can be set back (ticket TLS-128).
+job asks. For a job that leaves programs running after its command has ended, a **shell** (a program that runs
+commands) that carries the same job's name from somewhere else is taken for this job's. And the script measures a
+wait by the machine's clock, which can be set back (ticket TLS-128).
 
 A comparison: a study room booked "from 2 to 3" is free at 3 even if the last group forgot to hand back the key.
 It stops fitting because a booking ends by itself, and here a process has to notice the time and stop the holder.

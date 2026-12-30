@@ -85,7 +85,7 @@ The holder's state says what the repository does by itself:
 |---|---|---|
 | `running` | the job goes on and frees its locks when it ends | wait for it |
 | `gone (the next job takes over)` | the next job that asks takes over and says `took over from the job ...` | nothing to the locks |
-| ``its `run` is gone and its command still runs`` (or `what its command left behind still runs`) | the lock stays held until the job's limit; then the next job that asks stops what is left, says `stopped what was left of the job ...` and takes over | wait for the limit, or tell the orchestrator |
+| ``its `run` is gone and its command still runs`` (or `what its command left behind still runs`) | the lock stays held until the job's limit; then the next job that asks stops what is left, says `stopped what was left of the job ...` and takes over; what it may not stop, or could not, it names with `could not stop all that was left of the job ...`, and the lock stays held | wait for the limit, or tell the orchestrator |
 | `an emulator outside the locks: ...` | it is counted; a job waits while there is no room | find whose it is; do not stop another's |
 
 **Recovery that the repository defines:**
@@ -123,18 +123,15 @@ The holder's state says what the repository does by itself:
 
   Leave the deleting to the orchestrator.
 
-**What the locks do not hold today** (ticket TLS-127, `agents/tickets/open/TLS-127-*.md`, approved and not built
-on Dec 30):
+**What the locks do not hold:**
 
-- After a restart, or when a process number is given out again, an unrelated program can count as the job's,
-  and be stopped when the job's time is over.
-- A program that made a process group of its own can live on after a stop, while the lock is freed.
-- A program that a launcher puts in the background can be missed: the job ends and frees the locks early.
+- For a kind with `detached` programs, a shell, `setsid` or `nohup` counts as a job's by the job's id alone,
+  whatever its checkout ([`WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks").
+- When `run` could not write its command's session into the record and then cannot stop the command, the holder
+  reads as gone while the command still runs. It takes both faults at once.
 
 A program that someone starts by hand takes no lock: only `run` takes one (the first lines of
-[`locks.py`](../../../agents/orchestrator/locks.py)). TLS-127 (`agents/tickets/open/TLS-127-*.md`, "What" and
-"Proposed change") changes which programs count as a job's and how far a stop reaches; it adds no lock for a
-program that someone starts by hand.
+[`locks.py`](../../../agents/orchestrator/locks.py)).
 
 ## Evidence to inspect
 
@@ -152,12 +149,16 @@ program that someone starts by hand.
     `test_a_job_whose_run_was_killed_holds_on_while_its_command_runs`,
     `test_what_a_killed_run_left_behind_is_stopped_after_its_limit_by_the_next_job`,
     `test_a_run_that_is_asked_to_stop_stops_its_command_and_frees_its_locks`;
+  - what is not stopped or not freed:
+    `test_a_program_without_the_jobs_mark_is_not_stopped_and_the_lock_stays_held`,
+    `test_the_lock_stays_held_while_something_could_not_be_stopped`,
+    `test_a_holders_file_damaged_after_the_command_was_started`,
+    `test_a_full_disk_when_the_locks_are_freed_does_not_hide_that_the_command_ran`;
   - other lines: `test_a_job_runs_once_and_an_unknown_kind_is_an_error`,
     `test_an_emulator_started_outside_the_locks_is_counted`, `test_an_emulator_on_this_checkouts_rom`,
     `test_a_build_beside_an_emulator_is_refused_with_one_line` (needs `make` and the compiler).
 - The gate's record of a job that got no locks:
   [`test_pre_push.py`](../../../agents/orchestrator/tests/test_pre_push.py), `test_a_check_that_never_ran`.
-- Some tests of the locks depend on what else runs on the machine (TLS-127).
 
 ## If it fails
 
@@ -169,13 +170,17 @@ program that someone starts by hand.
 | `'<kind>' is not a kind of job in agents/config/resources.yaml: ...` (exit 2) | take a kind from the reference page |
 | `stopped: the job ID was asked to stop (...)` | someone's signal stopped it; find out whose before a new run |
 | `timed-out` again | tell the orchestrator; do not raise the limit |
-| a holder names a process that has nothing to do with the job | TLS-127: start no job; tell the orchestrator |
+| a holder names a process that has nothing to do with the job | start no job; tell the orchestrator. A session without the job's mark is not stopped, and the lock stays held while it lives |
+| `could not stop all that was left of the job ...` | the lock stays held; find whose the named process is; tell the orchestrator |
+| `the job ID is over, and of its programs N still alive (process ...)` | `status` shows whether the lock is still held; tell the orchestrator |
+| `the locks of the job ID could not be freed: ... Its command ...` | the end of the line says what became of the command; tell the orchestrator, who has the disk freed or the holders file put right; the next job takes the locks over once `run` and what it started have ended |
+| `no locks: the command of the job ID was started, then the locks could not be written: ...` | the end of the line says whether the command ran to its end, was stopped, or could not be stopped (then it still runs); tell the orchestrator; no new run before the cause is put right |
 
 ## Blast radius
 
 `status` and `busy` take and free nothing; they can create the lock folder, which is outside the checkout. A
-`run` that asks for locks is another matter: it can stop what is left of a killed job whose limit is past, and by
-TLS-127 possibly a program that is not the job's.
+`run` that asks for locks is another matter: it can stop what is left of a killed job whose limit is past, and only
+in a session where a program carries that job's mark (`MONOTYPE_JOB`).
 
 ## Rollback
 

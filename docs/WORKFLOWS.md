@@ -597,8 +597,8 @@ Players cost tokens: **never start one without the owner's word.**
   orchestrator looks before anything is started again. This holds the queue only: the play line does not read the
   queue, so typed again it can still start an authorized job. Nothing in the repository stops the player sessions
   that a launcher which died left running: `playthrough.py` ties none of them to the launcher's life, and a job
-  stops only its command's own process session and those of the `detached` programs that still run. Not checked:
-  whether the `claude` program then ends by itself.
+  stops only the sessions that "Jobs and locks" names. Not checked: whether the `claude` program then ends by
+  itself.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 
@@ -625,17 +625,36 @@ plans. The file starts nothing.
 - A job that cannot have its locks waits ten minutes (`locks.wait_minutes`, or `--wait`), then fails with the
   state `lock-timeout` and exit code 74; one line in `failures.jsonl` beside the locks says what held them. It is
   not tried again by itself.
-- A job that lasts longer than its kind's minutes is stopped: state `timed-out`, code 76. Stopped are the
-  command's own session and the programs its kind names as `detached` that the job started; a program the command
-  started in yet another session, which the settings do not name, is not seen.
+- A job that lasts longer than its kind's minutes is stopped: state `timed-out`, code 76. Stopped are the job's
+  programs in the command's own session, whatever process group they are in, and those in the sessions of the
+  programs its kind names as `detached` that the job started; a program the command started in yet another session,
+  which the settings do not name, is not seen.
+- A session is stopped only when it is shown to be the job's: `run` still holds its command's process, or a live
+  program in the session carries the job's mark (`MONOTYPE_JOB` in its environment, the job's id, which what the
+  command starts inherits). Then every program of the session is stopped, also one that was started without the
+  mark. What is still alive afterwards is counted and said, and the locks stay held while a program of the
+  command's session is. A kernel before 5.3 has no way to signal safely, so there nothing is signalled.
 - A players job is not over when its command returns: the launcher returns at once and the games go on. The job
   keeps its locks, its slot and its limit until none of the kind's `detached` programs (the launcher, the players,
-  the interviews, the keeper) that it started still runs. `run` knows its own by a mark in their environment
-  (`MONOTYPE_JOB`); a players line someone started by hand, or an editor open on one of those files, is neither
-  waited for nor stopped.
+  the interviews, the keeper) that it started still runs. `run` knows its own by that mark; a players line someone
+  started by hand, or an editor open on one of those files, is neither waited for nor stopped. A program of the
+  job that is still a shell, `setsid` or `nohup` is on its way to be one of them: it is waited for at most ten
+  seconds after the command returned or one of them was last seen, and stopped with them at the end. The mark is
+  the job's id and nothing else, and no checkout is looked at for these three: one that carries the same id from
+  elsewhere (a job of that id under another `MONOTYPE_LOCKS`, a mark set by hand) counts as this job's, and is
+  waited for and stopped with its session.
 - `run` asked to stop (SIGTERM, SIGHUP, Ctrl-C) stops its command and frees its locks. `run` killed outright
   leaves the command running and the lock held; once the job's limit is past, the next job that asks for locks
-  stops what is left and says so. A lock whose holder is gone altogether is taken over, and the taker says so.
+  stops what is left and says so. What it may not stop, or could not, it names (`could not stop all that was left
+  of the job ...`), and the lock stays held while a program of the command's session, or one of the job's
+  `detached` programs, is alive. A lock whose holder is gone altogether is taken over, and the taker says so.
+- The holder's record names the machine's boot and when its processes started, so after a restart, or when a
+  process number was given out again, another program does not count as the holder. Where those cannot be read, or
+  an older version of the script wrote the record, the number alone says who holds; what is stopped still needs
+  the proof above.
+- When the locks cannot be freed (a full disk, a damaged holders file), `run` says so and returns the same exit
+  code as otherwise. When they cannot be written right after the command started, `run` stops the command, says so
+  and ends with 2, or with the command's own code if it had already ended and its kind has no `detached` programs.
 - The locks are in `~/.cache/monotype-locks` (or where `MONOTYPE_LOCKS` says), outside every checkout. A holders
   file that cannot be read stops every job until it is put right; a deleted one reads as "nothing is held".
 - The queue: `python3 agents/orchestrator/scheduler.py status`, `… add PLAN.json`, `… plan --dry-run`, `… plan`,

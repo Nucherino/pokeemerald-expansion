@@ -63,8 +63,9 @@ while the machine's emulators would be too many. The numbers are the settings' o
 `worktree.sh` and `run` write. The orchestrator makes worktrees
 ([assign a builder](../how-to/04-assign-a-builder.md), which also lists the script's other refusals). `busy` and
 `status` only read. When something here failed, go to
-[triage a failed lock](../how-to/11-triage-a-failed-lock.md): no command frees a lock by hand. A players job, and
-what the locks do not see, are in [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks".
+[triage a failed lock](../how-to/11-triage-a-failed-lock.md): no command frees a lock by hand. Case 4 shows a
+stop that reaches all that is left. When the next job may not or cannot stop it, the lock stays held. That, a
+players job, and what the locks do not see, are in [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks".
 
 ## Where each line comes from
 

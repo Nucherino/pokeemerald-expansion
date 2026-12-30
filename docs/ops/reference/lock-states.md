@@ -31,9 +31,9 @@ One line for each job that holds locks. A job that still waits has no line. Test
 | The line ends with | Means | What ends it | Shown by |
 |---|---|---|---|
 | `running` | its `run` process is alive | the command and its detached programs end, or the time limit | `test_the_commands_exit_code_and_the_lock_while_it_runs` |
-| "its `run` is gone and its command still runs (process N)" | `run` was killed | the command ends; past the limit, the next job that asks stops it | `test_a_job_whose_run_was_killed_holds_on_while_its_command_runs` |
+| "its `run` is gone and its command still runs (process N)" | `run` was killed, or it ended and could not stop a program of its command's session | the command ends; past the limit, the next job that asks stops it if a program in that session carries the job's mark; if not, or if the stop fails, it says `could not stop all that was left of the job ...` and the lock stays held | `test_a_job_whose_run_was_killed_holds_on_while_its_command_runs`, `test_a_program_without_the_jobs_mark_is_not_stopped_and_the_lock_stays_held`, `test_the_lock_stays_held_while_something_could_not_be_stopped` |
 | "its `run` is gone and what its command left behind still runs (process N)" | `run` was killed; detached programs go on | the same | `test_a_killed_run_of_such_a_job_holds_its_lock_while_the_program_runs` |
-| `gone (the next job takes over)` | nothing of the holder is left | the next job that asks takes over and says so | `test_a_lock_whose_holder_died_is_taken_over_and_said_so` |
+| `gone (the next job takes over)` | nothing of the holder is left, or the machine was started again since, or its numbers now belong to later programs | the next job that asks takes over and says so | `test_a_lock_whose_holder_died_is_taken_over_and_said_so`, `test_a_holder_of_another_boot_is_gone_and_what_has_its_numbers_now_is_left_alone`, `test_a_session_number_that_was_given_out_again_is_not_the_holders` |
 
 A line that starts `an emulator outside the locks:` is not a holder: an emulator that no lock accounts for. It is
 counted (`test_an_emulator_started_outside_the_locks_is_counted`).
@@ -42,13 +42,13 @@ counted (`test_an_emulator_started_outside_the_locks_is_counted`).
 
 | Exit code | State | When | Written beside the locks | Shown by |
 |---|---|---|---|---|
-| the command's own | - | the command and its detached programs ended | - | `test_the_commands_exit_code_and_the_lock_while_it_runs` |
+| the command's own | - | the command and its detached programs ended; if the locks then cannot be freed, one line says so | - | `test_the_commands_exit_code_and_the_lock_while_it_runs`, `test_a_full_disk_when_the_locks_are_freed_does_not_hide_that_the_command_ran` |
 | 74 | `lock-timeout` | no locks within the wait; the command did not start | a line in `failures.jsonl` | `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state` |
 | 74 | `lock-timeout` | the same job id already holds locks | nothing | `test_a_job_runs_once_and_an_unknown_kind_is_an_error` |
 | 76 | `timed-out` | longer than the kind's minutes; stopped | a line in `failures.jsonl` | `test_a_command_that_runs_too_long_is_stopped_with_what_it_started` |
-| 128 + N | - | `run` got SIGTERM, SIGHUP or Ctrl-C; command stopped, locks freed | - | `test_a_run_that_is_asked_to_stop_stops_its_command_and_frees_its_locks` |
+| 128 + N | - | `run` got SIGTERM, SIGHUP or Ctrl-C; command stopped, locks freed (held while a program of the command's session is still alive) | - | `test_a_run_that_is_asked_to_stop_stops_its_command_and_frees_its_locks` |
 | 127 | - | the command could not be started | - | `locks.py`, `run` |
-| 2 | - | unknown kind, or the locks' files cannot be used | - | `test_no_command_and_an_unknown_kind` |
+| 2 | - | unknown kind, or a damaged holders file or a guard that is not let go: the command does not start. The locks cannot be written right after the start: the command is stopped (one that had already ended keeps its own code if its kind has no `detached` programs) | - | `test_no_command_and_an_unknown_kind`, `test_a_holders_file_damaged_after_the_command_was_started`, `test_a_full_disk_right_after_the_start_is_not_a_command_that_could_not_start` |
 | none | - | `run` was killed (SIGKILL): the command goes on, the lock stays held | - | `test_a_run_that_is_killed_leaves_its_lock_held_while_its_command_runs` |
 
 `python3 agents/orchestrator/locks.py busy` ends with 1 and a `no build now:` line when something plays this

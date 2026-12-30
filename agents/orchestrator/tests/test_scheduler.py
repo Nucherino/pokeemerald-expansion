@@ -26,6 +26,7 @@ import job_auth  # noqa: E402
 import locks  # noqa: E402
 import run_job  # noqa: E402
 import scheduler  # noqa: E402
+from test_locks import of_a_made_up_machine  # noqa: E402
 
 REAL = conf.load(REPO / "agents/config/resources.yaml")
 COMMIT, ROM = "1" * 40, "2" * 40
@@ -1574,6 +1575,7 @@ class RunJob(unittest.TestCase):
         self.write("agents/players/playthrough.py", "import sys, time\nopen('agents/runs/playing.txt', 'w').write('playing')\ntime.sleep(float(sys.argv[-1]))\n")
         self.write("agents/players/fleet.sh", "#!/bin/sh\nmkdir -p agents/runs\nsetsid nohup python3 agents/players/playthrough.py --tag r6 3 > /dev/null 2>&1 < /dev/null &\necho started\n")
         os.chmod(self.work / "agents/players/fleet.sh", 0o755)
+        self.write("agents/orchestrator/locks.py", of_a_made_up_machine(self.root))  # the job needs emulators: this machine's real ones do not count
         self.commit = self.save("a made-up spending approval and made-up players")
         self.queue(self.job("one-game", kind="targeted-play", command=["agents/players/fleet.sh", "play", "JOB=one-game"], owner_yes=dict(PAST_YES)))
         began = time.monotonic()
@@ -1599,6 +1601,7 @@ class RunJob(unittest.TestCase):
         self.env["PATH"] = f"{self.root / 'bin'}:{self.env['PATH']}"
         self.write("agents/sim/sim.py", "import pathlib, sys\nword = lambda name: sys.argv[sys.argv.index(name) + 1]\npathlib.Path(word('--out')).write_text(pathlib.Path(word('--levels')).read_text())\n")
         self.write("agents/results/levels.csv", "boss,type,level\n")
+        self.write("agents/orchestrator/locks.py", of_a_made_up_machine(self.root))  # the job needs emulators: this machine's real ones do not count
         commit = self.save("a stand-in simulator and the levels it reads")
         sim = lambda name, levels: self.job(name, kind="sim-share", round="r9", commit=commit, owner_yes=dict(PAST_YES), command=[  # noqa: E731
             "uv", "run", "agents/sim/sim.py", "-j", "4", *results(name, "r9"), "--levels", levels])
