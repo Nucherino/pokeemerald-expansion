@@ -2,25 +2,25 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
+## Review (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-174](open/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  | coder-118 | code-reviewer |
 | [TLS-151](open/TLS-151-a-top-up-as-a-queue-job-fights-only-what.md) | tools | balance | A top-up as a queue job fights only what is new | normal | 1 | normal |  | coder-124 | code-reviewer |
 | [DOC-026](open/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  | coder-132 | code-reviewer |
+| [DOC-032](open/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 | code-reviewer |
 | [TLS-162](open/TLS-162-an-animation-sheet-keeps-the-picture-fro.md) | tools | art | An animation sheet keeps the picture from before the change | low | 1 | small |  | coder-126 | code-reviewer |
 | [TLS-201](open/TLS-201-the-page-of-the-queue-shows-each-kind-s.md) | tools | engineering | The page of the queue shows each kind's `commit` and `reads` | low | 1 | small |  | coder-128 | code-reviewer |
+| [TLS-202](open/TLS-202-the-animation-sheet-s-before-four-inputs.md) | tools | engineering | The animation sheet's "before": four inputs that end badly or mislead | low | 1 | small |  | coder-140 | code-reviewer |
 
-## Implementing (5)
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-203](open/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  | coder-130 |  |
-| [DOC-032](open/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 |  |
-| [TLS-202](open/TLS-202-the-animation-sheet-s-before-four-inputs.md) | tools | engineering | The animation sheet's "before": four inputs that end badly or mislead | low | 1 | small |  | coder-140 |  |
 
 ## Approved (19)
 
