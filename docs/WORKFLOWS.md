@@ -608,6 +608,18 @@ plans. The file starts nothing.
     limit named. An approval without `covers` covers nothing, and a job that already runs is not stopped. The
     slots are counted within one queue file: what a second queue file holds is not seen. A yes in the queue is the
     orchestrator's record of the owner's words; the script cannot know who said them;
+  - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit. For the queue,
+    `dev` is `refs/remotes/origin/dev` of the checkout that runs it: GitHub's `dev` as that checkout last fetched
+    or pushed it, not the local branch. The queue runs no fetch (in a partial clone git itself fetches a missing
+    commit when asked about it). Without that ref, without the commit, where a shallow clone does not show that
+    `dev` holds it, or where git cannot be asked, the job is held too, and the line says which. `add` takes such a
+    job, held. A job for this machine is not asked, and `replay` asks about no commit. The queue asks first, and
+    `run_job.py --slot` asks again on the machine. What is left open: the queue reads a kind's `commit` from its
+    own checkout's settings, the machine from `dev`; an annotated tag's id written as the commit passes, here and
+    on a machine that has the tag; a replace ref (`git replace`) of its own checkout can make a commit count,
+    which a machine without that ref refuses; and `sim_jobs.py`'s count of the jobs the queue would hold leaves
+    this hold out. A job given its slot by a hand in the queue file gets no order and no recorded start, but a
+    machine whose commit has a `run_job.py` from before this rule would still run it;
   - the same work is not queued twice (the same key, or the same kind, command, commit and ROM) unless the job
     says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work, and
     the queue does not compute it (`sim_jobs.py` makes a simulator job's from the planner's line, without `-j` and
@@ -651,11 +663,12 @@ plans. The file starts nothing.
   not the queue's, is not whole, is held, is of another commit or another ROM, and, with `--slot`, one whose commit
   `dev` does not hold, unless its kind says `commit: any`. The kinds that check a commit on its way to `dev`, such
   as `gate-part` and `story-check`, say `any`; the kinds for the work of a round, such as players and the
-  simulator, say `on dev`, and a kind without the setting, or with another word, is read as `on dev`. Then it takes
-  the locks, runs the tool unchanged and writes the job's record. With `--slot` the sections `spending`, `pool`,
-  `job_kinds` and `retired_profiles` of `agents/config/resources.yaml` come from `dev` as well, from the same fetch
-  (a `dev` without `retired_profiles` retires nothing, and one where it is anything but a list of names runs
-  nothing); `priorities`, the machine's own sections, and the locks with the job's time limit are the checkout's.
+  simulator, say `on dev`, and a kind without the setting, or with another word, is read as `on dev`. The queue
+  asks by the same rule before a job gets a slot (above). Then `run_job.py` takes the locks, runs the tool
+  unchanged and writes the job's record. With `--slot` the sections `spending`, `pool`, `job_kinds` and
+  `retired_profiles` of `agents/config/resources.yaml` come from `dev` as well, from the same fetch (a `dev`
+  without `retired_profiles` retires nothing, and one where it is anything but a list of names runs nothing);
+  `priorities`, the machine's own sections, and the locks with the job's time limit are the checkout's.
   With `--here` all of it is this checkout's, and `dev` is not asked about the commit. A second run of a job that
   already runs on the machine is refused and writes nothing. A pool machine's brief is
   `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is

@@ -982,6 +982,121 @@ class GatePart(unittest.TestCase):
         self.assertEqual(queue.plan("2027-01-05T10:22:00Z", record=True), [])
 
 
+@unittest.skipUnless(shutil.which("git"), "needs git")
+class OnlyWhatDevHolds(unittest.TestCase):
+    """A slot only for a commit that `dev` holds: scheduler.py's command line in a made-up repository with no remote,
+    where refs/remotes/origin/dev is written by hand."""
+    DEV = "refs/remotes/origin/dev"
+
+    def setUp(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name).resolve()
+        self.work, self.queue = self.root / "work", self.root / "queue.json"
+        self.env = {**{k: v for k, v in os.environ.items() if not k.startswith("GIT_")}, "MONOTYPE_LOCKS": str(self.root / "locks"), "GIT_CONFIG_GLOBAL": "/dev/null",
+                    "GIT_CONFIG_SYSTEM": "/dev/null"}
+        subprocess.run(["git", "init", "-q", "-b", "side", str(self.work)], check=True, env=self.env)
+        (self.work / "agents/orchestrator").mkdir(parents=True)
+        (self.work / "agents/config").mkdir()
+        for name in ("scheduler.py", "locks.py", "conf.py", "job_auth.py"):
+            shutil.copy(HERE.parent / name, self.work / "agents/orchestrator" / name)
+        approval = ('spending:\n  approved: true\n  approved_on: "2027-01-05"\n  owner_words: "made up"\n  allowance_checked: "made up"\n  marks: [1000000]\n'
+                    '  covers:\n    kinds: [gate-part, sim-share, targeted-play]\n    machines: 18\n    until: "2027-02-01T00:00:00Z"\n')
+        settings, spending = re.subn(r"(?ms)^spending:\n.*?(?=^machine:)", approval, (REPO / "agents/config/resources.yaml").read_text())
+        settings, bare = re.subn(r"(?ms)(^  targeted-play:\n.*?)^    commit: on dev\n", r"\1", settings)  # a kind that names no commit
+        self.assertEqual((spending, bare), (1, 1))
+        (self.work / "agents/config/resources.yaml").write_text(settings)
+        self.on = self.save("on dev")
+        self.git("update-ref", self.DEV, self.on)
+        self.off = self.save("off dev")
+        self.git("checkout", "-q", "-b", "check", self.on)
+        self.git("merge", "-q", "--no-ff", "-m", "a merge to be checked", "side")
+        self.merge = self.git("rev-parse", "HEAD")
+
+    def git(self, *words: str, at: Path | None = None) -> str:
+        done = subprocess.run(["git", "-C", str(at or self.work), "-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false", *words],
+                              capture_output=True, text=True, env=self.env)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return done.stdout.strip()
+
+    def save(self, message: str) -> str:
+        (self.work / "note").write_text(message)
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", message)
+        return self.git("rev-parse", "HEAD")
+
+    def tool(self, *words: str, at: Path | None = None, **env: str) -> subprocess.CompletedProcess:
+        script = (at or self.work) / "agents/orchestrator/scheduler.py"
+        return subprocess.run([sys.executable, str(script), "--queue", str(self.queue), *words], capture_output=True, text=True, env={**self.env, **env}, timeout=60)
+
+    def add(self, *jobs: dict) -> None:
+        (self.root / "plan.json").write_text(json.dumps({"jobs": list(jobs)}))
+        done = self.tool("add", str(self.root / "plan.json"), "--now", NOW)
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+
+    def plan(self, at: Path | None = None, **env: str) -> list[str]:
+        done = self.tool("plan", "--now", NOW, at=at, **env)
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        return done.stdout.splitlines()
+
+    def given(self, orders: list[str]) -> list[str]:
+        return sorted(re.sub(r"^START \d+ ", "START ", order) for order in short(orders) if order != "nothing to do")
+
+    @staticmethod
+    def held(name: str, kind: str, why: str) -> str:
+        return f"HELD: {name} ({kind}): a {kind} job runs on a slot only on a commit that `dev` holds, and {why}."
+
+    def test_no_start_until_dev_holds_the_commit(self) -> None:
+        self.add(job("sim-off", "sim-share", commit=self.off), job("sim-on", "sim-share", commit=self.on), job("part", "gate-part", commit=self.merge),
+                 job("bare", "targeted-play", commit=self.off), job("here", "sim-share", "here", commit=self.off))
+        self.git("branch", "dev", self.merge)  # a local dev that holds it and was never pushed does not count: no machine sees it
+        orders = self.plan()
+        self.assertEqual(self.given(orders), ["HELD bare", "HELD sim-off", "RUN HERE here", "START part", "START sim-on"])
+        why = f"origin/dev does not hold its commit {self.off[:10]}"
+        self.assertIn(self.held("sim-off", "sim-share", why), orders)
+        self.assertIn(self.held("bare", "targeted-play", why), orders)
+        left = {j["id"]: (j["state"], j["slot"]) for j in json.loads(self.queue.read_text())["jobs"]}
+        self.assertEqual((left["sim-off"], left["bare"]), (("waiting", None), ("waiting", None)))
+        self.git("update-ref", self.DEV, self.merge)  # dev takes the merge, and with it the commit
+        self.assertEqual([order for order in self.given(self.plan()) if order.startswith(("START", "HELD"))], ["START bare", "START sim-off"])
+
+    def test_a_job_that_has_its_slot_already(self) -> None:
+        taken = {**job("taken", "sim-share", commit=self.off), "state": "assigned", "slot": 3, "tries": 0}
+        self.queue.write_text(json.dumps({"jobs": [taken]}))
+        refused = self.tool("event", "started", "--job", "taken", "--at", NOW)
+        self.assertEqual((refused.returncode, refused.stderr),
+                         (1, f"refused: taken may not start: a sim-share job runs on a slot only on a commit that `dev` holds, and origin/dev does not hold its commit {self.off[:10]}\n"))
+        self.queue.write_text(json.dumps({"jobs": [{**taken, "state": "running", "started": NOW}]}))
+        self.assertEqual(self.plan(), ["nothing to do"])  # it runs: nothing is said or done about its commit
+        self.assertEqual(self.tool("status").stdout.splitlines()[0], "taken: running, sim-share, slot 3, try 0")
+        self.assertEqual(self.tool("event", "failed", "--job", "taken", "--session-ended", "--at", NOW).returncode, 0)
+        self.assertEqual(self.given(self.plan()), ["HELD taken"])  # back in the queue, and judged like a new one
+
+    def test_what_cannot_be_asked_holds_the_job(self) -> None:
+        self.add(job("gone", "sim-share", commit="3" * 40))
+        self.assertEqual(self.plan(), [self.held("gone", "sim-share", "this repository does not have its commit 3333333333")])
+        self.queue.unlink()
+        self.add(job("one", "sim-share", commit=self.on), job("part", "gate-part", commit=self.merge, pin_slot=7))
+        unasked = self.plan(PATH=str(self.root / "nothing"))  # no git to be found
+        self.assertIn(self.held("one", "sim-share", f"git could not be asked about its commit {self.on[:10]}"), unasked)
+        self.git("update-ref", "-d", self.DEV)
+        self.assertEqual(self.plan(), [self.held("one", "sim-share", f"this checkout has no origin/dev to show that it holds its commit {self.on[:10]} "
+                                                                     f"(`git fetch origin +refs/heads/dev:{self.DEV}` brings it)")])
+
+    def test_a_shallow_clone_holds_what_it_cannot_show(self) -> None:
+        self.git("checkout", "-q", "-b", "dev", self.on)
+        tip = self.save("dev goes on")
+        self.git("branch", "old", self.on)
+        shallow = self.root / "shallow"
+        subprocess.run(["git", "clone", "-q", "--depth", "1", "--branch", "dev", self.work.as_uri(), str(shallow)], check=True, env=self.env)
+        self.git("fetch", "-q", "--depth", "1", "origin", "old", at=shallow)  # the commit is here, and the history that joins it to dev is not
+        self.add(job("old", "sim-share", commit=self.on), job("tip", "sim-share", commit=tip))
+        orders = self.plan(at=shallow)
+        self.assertEqual(self.given(orders), ["HELD old", "START tip"])
+        self.assertIn(self.held("old", "sim-share", f"this checkout is shallow and does not show that origin/dev holds its commit {self.on[:10]} "
+                                                    "(`git fetch --unshallow origin` brings the history)"), orders)
+
+
 class CommandLine(unittest.TestCase):
     def setUp(self) -> None:
         folder = tempfile.TemporaryDirectory()

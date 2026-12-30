@@ -88,7 +88,7 @@ What `plan` prints and that moves no state:
 
 | Order | Means |
 |---|---|
-| `HELD` | the job lacks a yes or an approval that covers it, or a limit is reached |
+| `HELD` | the job lacks a yes or an approval that covers it, a limit is reached, or it is for a slot, without `commit: any`, and `dev` does not show its commit |
 | `WAITS` | no slot, or another job runs here, or an entry of the queue cannot be read |
 | `RUN HERE` | the command to run it on this machine |
 | `LOOK` | a slot's job has not started, or sends no "still running" file, for over 30 minutes |

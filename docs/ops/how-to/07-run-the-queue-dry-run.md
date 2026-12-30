@@ -11,6 +11,8 @@ here only reads. What the queue keeps to: [`docs/WORKFLOWS.md`](../../WORKFLOWS.
 - The queue read is your checkout's file `queue.json` in `agents/orchestrator/`. No such file reads as an empty
   queue. A pool machine reads the copy that `dev` holds on GitHub, so your checkout's answer can differ from it.
 - The settings read are your checkout's `agents/config/resources.yaml`.
+- A job for a slot can also be held for its commit, which is looked up in your checkout's `origin/dev` as you
+  last fetched or pushed it.
 - Type `--dry-run`. `plan` without it records each job that it gives a slot as assigned.
 
 ## Command or action

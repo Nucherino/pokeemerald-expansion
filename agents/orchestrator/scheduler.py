@@ -33,6 +33,13 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - the spending approval covers only what its `covers` names: kinds of job, a number of pool slots at once and a
   last moment. A job of another kind, one slot more, or a job planned or started after that moment is held, with
   the limit. An approval without `covers` covers nothing. A job that runs already is not stopped by it;
+- a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit: an ancestor of
+  refs/remotes/origin/dev, GitHub's `dev` as this checkout last fetched or pushed it (the local branch may hold
+  merges that no machine can see; nothing is fetched here). Without that ref, without the commit, or in a shallow
+  clone that does not show it, the job is held too, and the line says which. `add` takes such a job, held, and it
+  is planned once `dev` holds the commit. run_job.py asks again on the machine. A job for this machine is not
+  asked, as `run_job.py --here` does not ask. `replay` has no repository to ask: it plans every job as if `dev`
+  held its commit;
 - idle simulator work: only when `idle_simulator_allowed` is true, on at most `idle_simulator_slots` slots, after
   everything else that waits has been placed;
 - the same work is queued once: a job with the key of another (compared without case and spaces), or with the
@@ -70,6 +77,7 @@ import fcntl
 import hashlib
 import json
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -83,6 +91,7 @@ REPO = Path(__file__).resolve().parents[2]
 QUEUE = REPO / "agents/orchestrator/queue.json"
 HEARTBEAT_MINUTES = 15  # a machine writes its "still running" file at least this often; two missed: look
 ROUNDS = "agents/results/rounds"
+DEV = f"refs/remotes/origin/{job_auth.BRANCH}"  # `dev` for the queue: GitHub's, as this checkout last fetched or pushed it
 WRITES = ("--out", "--summary")  # the options of a job's command that name a file it writes
 SHA = r"[0-9a-f]{40}"
 NAME = r"[a-z0-9][a-z0-9._-]{0,63}"
@@ -129,6 +138,26 @@ def spending_ok(settings: dict, kind: str, now: str) -> str:
 
 def plain(text) -> str:
     return re.sub(r"\s+", "", str(text)).casefold()
+
+
+def not_on_dev(commit: str) -> str:
+    """'' when this repository shows that `dev`, as DEV has it, holds the commit; else what stands in the way.
+    Nothing is fetched."""
+    short = commit[:10]
+    try:
+        if not job_auth.git("merge-base", "--is-ancestor", commit, DEV).returncode:
+            return ""
+        if job_auth.git("rev-parse", "--verify", "--quiet", f"{DEV}^{{commit}}").returncode:
+            return (f"this checkout has no origin/{job_auth.BRANCH} to show that it holds its commit {short} "
+                    f"(`git fetch origin +refs/heads/{job_auth.BRANCH}:{DEV}` brings it)")
+        if job_auth.git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
+            return f"this repository does not have its commit {short}"
+        if job_auth.git("rev-parse", "--is-shallow-repository").stdout.strip() == "true":  # git's no may be for want of history
+            return (f"this checkout is shallow and does not show that origin/{job_auth.BRANCH} holds its commit {short} "
+                    "(`git fetch --unshallow origin` brings the history)")
+    except (OSError, subprocess.TimeoutExpired):
+        return f"git could not be asked about its commit {short}"
+    return f"origin/{job_auth.BRANCH} does not hold its commit {short}"
 
 
 @contextlib.contextmanager
@@ -212,14 +241,15 @@ def record_fault(job: dict, what: str, record: dict) -> str:
 
 class Queue:
     """The queue as a dict ({"jobs": [...]}) with the settings it is judged by. Every time is given, never taken
-    from the machine's clock, so a made-up day plays the same every time."""
+    from the machine's clock, so a made-up day plays the same every time. With `ask_dev`, a job for a slot is also
+    held by what this repository says of its commit (not_on_dev)."""
 
-    def __init__(self, data: dict, settings: dict) -> None:
+    def __init__(self, data: dict, settings: dict, ask_dev: bool = False) -> None:
         if not isinstance(data, dict) or not isinstance(data.setdefault("jobs", []), list):
             raise No("the queue is not a list of jobs")
         if settings_fault(settings):
             raise No(settings_fault(settings))
-        self.data, self.settings = data, settings
+        self.data, self.settings, self.ask_dev = data, settings, ask_dev
 
     # -- reading ---------------------------------------------------------------------------------------------------
     def kind(self, job: dict) -> dict:
@@ -351,6 +381,9 @@ class Queue:
             most = self.settings["spending"]["covers"]["machines"]
             if len(others) >= most:
                 return f"the spending approval covers {most} machines at once, and {len(others)} pool slots are in use (spending.covers.machines)"
+            lacks = not_on_dev(job["commit"]) if self.ask_dev and kind.get("commit") != "any" else ""  # as run_job.py asks on the machine
+            if lacks:
+                return f"a {job['kind']} job runs on a slot only on a commit that `{job_auth.BRANCH}` holds, and {lacks}"
         return ""
 
     # -- adding ----------------------------------------------------------------------------------------------------
@@ -708,7 +741,7 @@ def main(arguments: list[str] | None = None) -> int:
                   f"It can start only once that file is on `dev`, and only while `dev` records a spending approval that covers players.")
             return 0
         if args.word == "status" or (args.word == "plan" and args.dry_run):
-            queue = Queue(load(args.queue), settings)
+            queue = Queue(load(args.queue), settings, ask_dev=True)
             if args.word == "status":
                 print("\n".join(queue.status()))
                 return 0
@@ -717,7 +750,7 @@ def main(arguments: list[str] | None = None) -> int:
             print("dry run: nothing was recorded, and nothing was started")
             return 0
         with locked(args.queue):
-            queue = Queue(load(args.queue), settings)
+            queue = Queue(load(args.queue), settings, ask_dev=True)
             if args.word == "add":
                 plan = json.loads(args.file.read_text())
                 queue.add(plan.get("jobs") if isinstance(plan, dict) else None, now)
