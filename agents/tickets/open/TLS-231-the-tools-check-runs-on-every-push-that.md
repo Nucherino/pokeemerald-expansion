@@ -1,0 +1,49 @@
+---
+id: TLS-231
+team: tools
+owner_team: engineering
+title: The `tools` check runs on every push that changes a tracked Python file outside `app/`
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the review of TLS-213 and from the comparison of round 4's players (Dec 30, 22:08 UTC)
+evidence: the build and both code reviews of TLS-213 (Dec 30, at `5812461f` and `92176728`): `tests/tools_check.py` reads every tracked Python file outside `app/` for an import of `agents/sim/sim.py` (class `SimulatorImports`), but `agents/config/test-routing.yaml` runs the `tools` check only for some paths: a push that changes only a script under `agents/orchestrator/`, `agents/tickets/` or `showcase/`, or most of `tests/play/*.py`, does not run it; the builder's proposed rule (`**/*.py` except `app/**`) is untried and misses a Python file without the ending
+depends_on: TLS-213, TLS-218
+paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/pre_push.py --list
+tokens: 0
+---
+
+## What
+Since TLS-213 the `tools` check holds a rule about every tracked Python file outside `app/`: none imports the
+simulator's file. The gate's table runs that check only when a push changes one of the paths it names for it.
+A new import in a script outside those paths passes a push that changes only that script. It is caught at the
+next landing, where all 19 checks run, and not before.
+
+## Expected outcome
+A push that changes a tracked Python file outside `app/` runs the `tools` check, so the rule speaks where the
+change is made.
+
+## Proposed change
+`agents/config/test-routing.yaml`: one more rule that asks for `tools` when a `.py` file outside `app/`
+changes, with its why. A test in `test_routing.py`: every tracked Python file the check reads asks for `tools`.
+Say in the rule's why what it misses (a Python file without the ending, if that stays so). The generated page
+follows from its script. It adds a check for more paths and takes none away.
+
+## Accepted when
+- A test that fails before: a changed script under `agents/orchestrator/`, `agents/tickets/` and `showcase/`
+  each asks for `tools`.
+- Over every tracked path, and over made-up ones, no path asks for fewer checks or guards than before.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-at.md.
+- 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report): the gate's table asks for one check on more paths and takes none away
