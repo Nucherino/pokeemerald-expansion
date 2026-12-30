@@ -1,0 +1,46 @@
+---
+id: TLS-229
+team: tools
+owner_team: engineering
+title: `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews of TLS-180 and TLS-215 (Dec 30, 21:35 UTC)
+evidence: the code review of TLS-180 at `efb5bdb2` (Dec 30), two notes: on a ticket whose head has a yes and a status the tool does not know (typed by hand), `unyes` ends in a traceback and not in a line that begins "refused:" (nothing is written); a ticket held from `implementing` whose paths another ticket is now building cannot be moved back, so its yes cannot be taken back until the other ticket leaves; the builder's note: the state table of `docs/ops/reference/ticket-states.md` shows `move` only, so the step from approved to proposed that `unyes` takes is not on it
+depends_on: TLS-180
+paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/ticket-states.md
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check
+tokens: 0
+---
+
+## What
+Three small points left by TLS-180. `unyes` on a ticket with an unknown status ends in a traceback. A held
+ticket whose way back is blocked by another ticket's paths keeps its yes until that ticket leaves, and the
+refusal does not say so. The generated page of the ticket states does not show that `unyes` takes an approved
+ticket back to proposed.
+
+## Expected outcome
+Each refusal of `unyes` is one line that says what to do, and the page shows the step.
+
+## Proposed change
+Test the status before the tool looks it up. Where the way back is refused for a shared path, say in the
+refusal which ticket holds it. Add the step to the page through its script, with its pin in the script's test.
+No refusal of the tool is taken away.
+
+## Accepted when
+- Tests in made-up ticket folders for the first two points that fail before.
+- `reference.py --check`: 0 differ; the page names the step; `ticket.py check` on the repository: 0 faults.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-as.md.
+- 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report)
