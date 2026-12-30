@@ -7,7 +7,10 @@ PyYAML is installed, one test more holds the reader against it.
 
 The reader takes for a space and for a comment only what YAML does, so that it judges a line the same with and without
 PyYAML. A line that starts with any other space is refused, and so is a line it cannot place: one that stands deeper
-than a `|` block's key after a comment at that indent or less has ended the block.
+than a `|` block's key after a comment at that indent or less has ended the block. So are U+FFFE and U+FFFF anywhere,
+and a line of spaces above a `|` block's first line of text that is longer than that line's indent, none of which
+PyYAML takes. After a block's last line of text, a line of spaces longer than the indent is part of the script, as YAML
+has it.
 
 A line of a step that names a check's script, or runs make, must be the table's command and nothing else but what
 GitHub needs: `xvfb-run [-a]` before it; `-O` and `-j$(nproc)` after make's; `${{ matrix.X }}` after a check with
@@ -272,10 +275,13 @@ def indent_of(line: str) -> int:
 
 def astray(lines: list[str]) -> int | None:
     """The number of the first line that stands deeper than a `|` block's key after a comment at the key's indent or less
-    has ended the block: it is no part of the script for YAML, and the reader below would take it for one."""
+    has ended the block: it is no part of the script for YAML, and the reader below would take it for one. A line of
+    spaces after such a comment is no part of it either, and is emptied in `lines`."""
     key, ended = None, False
     for number, line in enumerate(lines, 1):
         if not line.strip(" "):
+            if ended:
+                lines[number - 1] = ""
             continue
         if key is not None:
             if indent_of(line) > key:
@@ -309,11 +315,15 @@ def mapping(lines: list[str], indent: int, where: str) -> dict[str, tuple[str, l
 def scalar(value: str, under: list[str], where: str) -> str:
     """A value on one line, or a `|` block."""
     if value in ("|", "|-"):
-        inside = next((indent_of(line) for line in under if line.strip()), 0)
+        first = next((at for at, line in enumerate(under) if line.strip()), len(under))
+        inside = indent_of(under[first]) if first < len(under) else 0
         end = next((at for at, line in enumerate(under) if line.strip() and indent_of(line) < inside), len(under))
-        if not inside or any(said(line) for line in under[end:]):
+        if not inside or any(len(line) > inside for line in under[:first]) or any(said(line) for line in under[end:]):
             raise Unread(f"{where}: cannot read its block of text")
-        return "\n".join(line[inside:] for line in under[:end]).rstrip() + ("\n" if value == "|" else "")
+        script = [line[inside:] for line in under[:end]]
+        while script and not script[-1]:  # YAML drops the empty lines at the end, not the spaces past the indent
+            script.pop()
+        return "\n".join(script) + ("\n" if value == "|" else "")
     if not value or value[0] in ">|'\"&*[{" or any(said(line) for line in under):
         raise Unread(f"{where}: cannot read the value `{value}` (one plain line or a `|` block is read)")
     return value.split(" #")[0].strip(" ")
@@ -516,7 +526,8 @@ def described(step: dict) -> str:
 
 def top_faults(text: str) -> list[str]:
     """What stands outside the jobs: odd characters, secrets, the triggers, the permissions, the values of `env`."""
-    out = ["the workflow: a character that is not plain text, which may end a line for GitHub"] if conf.ODD.search(text) else []
+    odd = conf.ODD.search(text) or re.search("[\ufffe\uffff]", text)  # the last two: conf.ODD takes them, YAML does not
+    out = ["the workflow: a character that is not plain text, which may end a line for GitHub"] if odd else []
     out += [f"line {number}: `{line.strip()}` uses a secret or the run's token: no step needs one"
             for number, line in enumerate(text.split("\n"), 1) if SECRET.search(line)]
     try:
@@ -956,6 +967,36 @@ class Workflow(unittest.TestCase):
                 self.assertTrue(old in self.text, f"the workflow no longer holds {old!r}, which this test changes")
                 edited = self.text.replace(old, new)
                 self.assertEqual((passes(here, edited), passes(other, edited)), (good, good), "(with, without) the package")
+
+    def test_what_yaml_refuses_or_keeps_is_judged_the_same_with_and_without_the_package(self) -> None:
+        other = without_the_package()
+        here = sys.modules[__name__]
+        evidence = "run: python3 tests/evidence_check.py\n"
+        # the first and last line of a check's script, and the last of a script written out in EXPECTED
+        first, last, written = "          set -o pipefail\n", "          test ! -s sets.txt\n", "          ls -l built.tar.gz\n"
+        level, deeper = " " * 10 + "\n", " " * 11 + "\n"  # lines of spaces alone: as long as the script's indent, and longer
+        cases = {
+            "above a script, as long as its indent": (first, level + first, True),
+            "above a script, longer than its indent": (first, deeper + first, False),
+            "the same, then an empty line": (first, deeper + "\n" + first, False),
+            "after a check's script, longer than its indent": (last, last + deeper, True),
+            "after a written-out script, as long as its indent": (written, written + level, True),
+            "after a written-out script, longer than its indent": (written, written + deeper, False),
+            "after a comment that ended a check's script": (last, last + "      # a note\n" + deeper, True),
+            "after a comment that ended a written-out script": (written, written + "      # a note\n" + deeper, True),
+            "U+FFFD in a comment": (evidence, evidence + "          # \ufffd\n", True),
+            "U+FFFE in a comment": (evidence, evidence + "          # \ufffe\n", False),
+            "U+FFFF in a comment": (evidence, evidence + "          # \uffff\n", False),
+        }
+        for case, (old, new, good) in cases.items():
+            with self.subTest(case):
+                self.assertTrue(old in self.text, f"the workflow no longer holds {old!r}, which this test changes")
+                edited = self.text.replace(old, new)
+                self.assertEqual((passes(here, edited), passes(other, edited)), (good, good), "(with, without) the package")
+
+    def test_a_script_is_read_to_its_last_line_of_text(self) -> None:
+        under = ["  a", "      ", "  ", ""]  # to YAML the spaces past the indent are text, the empty lines after are not
+        self.assertEqual((scalar("|", under, "x"), scalar("|-", under, "x")), ("a\n    \n", "a\n    "))
 
     @unittest.skipUnless(yaml, "PyYAML is not installed here")
     def test_read_the_same_as_by_another_reader(self) -> None:
