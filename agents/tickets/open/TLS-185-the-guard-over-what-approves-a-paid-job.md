@@ -3,7 +3,7 @@ id: TLS-185
 team: tools
 owner_team: engineering
 title: The guard over what approves a paid job also names the scripts that start players
-status: testing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -62,3 +62,5 @@ changes what approves the job.
 - 2026-12-30, orchestrator: The line above is the documents' reviewer's own (the documents' pass: 2 agents, 159,675 tokens; nothing to put right, so no second writer). The writer (doc-keeper-115) gave no line of its own; from its report: the commands document's list of the guard's files, the opening of guide 16, and on the student's side the page on how a change earns trust (what a guarded file is; 'Limits': the guard asks for a second party's word and stops no run) and the picture of the layers now name the three scripts; it wrote 'paid sessions' where the builder proposed 'players', because `interview.py` starts a session that asks the players questions and not a player. Both pages of the student's set still say, dated Dec 30, that the guards are not yet on `dev`: older than this ticket and kept in DOC-018's Log for the last pass (what `dev` holds on that day). Merged onto the audit's branch as ONE commit, code and documents (5693749b): each of the seven files is the same as at the commit the documents' reviewer read (a677be53), and the three files under the ticket's paths are the same as at the commit the code's reviewer accepted (d6ceb9f8) (compared). On the merged state: reference 0 differ, documents check clean, the settings check's four lines 0 faults, the evidence check 0 changed or missing.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: On the merged state (5693749b), run by the orchestrator in the main checkout, 18:20:22 to 18:23:16 UTC, while another checkout's four emulators played: `python3 -m unittest test_routing test_pre_push test_reference`: 'Ran 135 tests in 173.680s', OK.
+- 2026-12-30, the orchestrator: testing to review.
