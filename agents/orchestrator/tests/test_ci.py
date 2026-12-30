@@ -5,6 +5,10 @@ python3 -m unittest agents/orchestrator/tests/test_ci.py
 PyYAML is not installed everywhere. What the reader cannot read is a fault that names its job, never a skip. Where
 PyYAML is installed, one test more holds the reader against it.
 
+The reader takes for a space and for a comment only what YAML does, so that it judges a line the same with and without
+PyYAML. A line that starts with any other space is refused, and so is a line it cannot place: one that stands deeper
+than a `|` block's key after a comment at that indent or less has ended the block.
+
 A line of a step that names a check's script, or runs make, must be the table's command and nothing else but what
 GitHub needs: `xvfb-run [-a]` before it; `-O` and `-j$(nproc)` after make's; `${{ matrix.X }}` after a check with
 `parts`; `| tee FILE` under `set -o pipefail`. A check has its step only where nothing else in the step, its `if` or
@@ -23,12 +27,14 @@ time limit, the values of `env`, and every step: a check of the table run as the
 with its `run`, `uses` and `with` word for word. .github/ holds the workflow and nothing else. Last, one test
 compares the whole workflow with EXPECTED, so that any other edit fails too until this file changes with it.
 """
+import importlib.util
 import re
 import shlex
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
@@ -85,7 +91,7 @@ RESULTS = re.compile(r'test "((?:\$\{\{ needs\.[\w-]+\.result \}\})+)" = ((?:suc
 JOB_KEYS = {"name", "runs-on", "needs", "if", "timeout-minutes", "strategy", "steps"}
 STEP_KEYS = {"name", "uses", "with", "run", "if", "shell"}
 ALWAYS = (None, "${{ !cancelled() }}")  # the conditions of a step that runs although one before it failed, or as usual
-KEY = re.compile(r"([A-Za-z_][A-Za-z0-9_-]*):(?:\s+(.*))?$")
+KEY = re.compile(r"([A-Za-z_][A-Za-z0-9_-]*):(?: +(.*))?$")
 # The workflow as it is meant to be: without the blank lines and comments outside its `|` blocks, and with [TYPES] for
 # the story job's matrix, which is held to the routing table's parts.
 EXPECTED = r"""name: CI
@@ -255,11 +261,34 @@ class Unread(Exception):
 
 
 def said(line: str) -> bool:
-    return bool(line.strip()) and not line.strip().startswith("#")
+    """Neither blank nor a comment, as YAML has it: any other space than the plain one is text to it."""
+    rest = line.lstrip(" ")
+    return bool(rest) and not rest.startswith("#")
 
 
 def indent_of(line: str) -> int:
     return len(line) - len(line.lstrip(" "))
+
+
+def astray(lines: list[str]) -> int | None:
+    """The number of the first line that stands deeper than a `|` block's key after a comment at the key's indent or less
+    has ended the block: it is no part of the script for YAML, and the reader below would take it for one."""
+    key, ended = None, False
+    for number, line in enumerate(lines, 1):
+        if not line.strip(" "):
+            continue
+        if key is not None:
+            if indent_of(line) > key:
+                if ended:
+                    return number
+                continue
+            if not said(line):
+                ended = True
+                continue
+            key, ended = None, False
+        if said(line) and re.search(r": +\|-? *$", line):
+            key = indent_of(line) + (2 if line.lstrip(" ").startswith("- ") else 0)
+    return None
 
 
 def mapping(lines: list[str], indent: int, where: str) -> dict[str, tuple[str, list[str]]]:
@@ -272,7 +301,7 @@ def mapping(lines: list[str], indent: int, where: str) -> dict[str, tuple[str, l
             found = KEY.match(line[indent:]) if indent_of(line) == indent else None
             if not found or found[1] in out:
                 raise Unread(f"{where}: cannot read the line `{line.strip()}`")
-            value, under = (found[2] or "").strip(), []
+            value, under = (found[2] or "").strip(" "), []
             out[found[1]] = ("" if value.startswith("#") else value, under)
     return out
 
@@ -287,7 +316,7 @@ def scalar(value: str, under: list[str], where: str) -> str:
         return "\n".join(line[inside:] for line in under[:end]).rstrip() + ("\n" if value == "|" else "")
     if not value or value[0] in ">|'\"&*[{" or any(said(line) for line in under):
         raise Unread(f"{where}: cannot read the value `{value}` (one plain line or a `|` block is read)")
-    return re.split(r"\s#", value)[0].strip()
+    return value.split(" #")[0].strip(" ")
 
 
 def matrix_of(value: str, under: list[str], where: str) -> dict[str, list[str]]:
@@ -299,11 +328,11 @@ def matrix_of(value: str, under: list[str], where: str) -> dict[str, list[str]]:
         raise Unread(f"{where}: cannot read its strategy (fail-fast, max-parallel and matrix are read)")
     axes = {}
     for axis, (first, rest) in mapping(keys["matrix"][1], 8, where).items():
-        flow = " ".join([first, *(line.strip() for line in rest if said(line))])
-        found = re.fullmatch(r"\[\s*([A-Za-z0-9_-]+(?:\s*,\s*[A-Za-z0-9_-]+)*)\s*\]", flow)
+        flow = " ".join([first, *(line.strip(" ") for line in rest if said(line))])
+        found = re.fullmatch(r"\[ *([A-Za-z0-9_-]+(?: *, *[A-Za-z0-9_-]+)*) *\]", flow)
         if not found:
             raise Unread(f"{where}: cannot read the matrix's `{axis}` (a list of words in brackets is read)")
-        axes[axis] = [word.strip() for word in found[1].split(",")]
+        axes[axis] = [word.strip(" ") for word in found[1].split(",")]
     return axes
 
 
@@ -326,7 +355,14 @@ def read(text: str) -> dict[str, dict]:
     """The jobs: name -> {"if", "needs", "matrix", "steps"}."""
     if "\t" in text:
         raise Unread("the workflow: a tab")
-    top = mapping(text.split("\n"), 0, "the workflow")
+    lines = text.split("\n")
+    for number, line in enumerate(lines, 1):
+        if line[:len(line) - len(line.lstrip())].strip(" "):
+            raise Unread(f"the workflow, line {number}: it starts with a space that is not the plain one, which YAML reads as text")
+    if number := astray(lines):
+        raise Unread(f"the workflow, line {number}: cannot place `{lines[number - 1].strip()}`: a comment above it has ended "
+                     f"the block of text it stands in")
+    top = mapping(lines, 0, "the workflow")
     if set(top) - TOP_KEYS or "jobs" not in top or top["jobs"][0]:
         raise Unread(f"the workflow: cannot read it (keys that are not read: {sorted(set(top) - TOP_KEYS)}; one `jobs:`)")
     value, under = top.get("env", ("", []))
@@ -379,7 +415,9 @@ def target_of(line: str, checks: dict) -> list[str]:
 def command_line(line: str, check: dict, pipefail: bool) -> tuple[str | None, str | None, str | None]:
     """(what is wrong with the line that runs a check, the matrix axis it takes its part from, the file it tees to)."""
     try:
-        words = shlex.split(re.sub(r"\$\{\{\s*matrix\.([\w-]+)\s*\}\}", r"@matrix.\1", line), comments=True)
+        # `#` starts a comment only after a space, for YAML as for the shell: shlex would take `4#` for `4` and a comment
+        line = re.sub(r"(^| )#.*", r"\1", line)
+        words = shlex.split(re.sub(r"\$\{\{\s*matrix\.([\w-]+)\s*\}\}", r"@matrix.\1", line))
     except ValueError:
         return "cannot be read", None, None
     tee = axis = None
@@ -427,8 +465,8 @@ def checkouts(body: dict) -> list[dict]:
 
 
 def lines_of(step: dict) -> list[str]:
-    script = re.sub(r"\\\n\s*", " ", step.get("run", ""))
-    return [line.strip() for line in script.split("\n") if said(line)]
+    script = re.sub(r"\\\n *", " ", step.get("run", ""))
+    return [line.strip(" ") for line in script.split("\n") if said(line)]
 
 
 def built_from(jobs: dict, build: dict) -> dict[str, int]:
@@ -548,8 +586,8 @@ def significant(text: str) -> str:
     """The workflow as EXPECTED writes it."""
     out, block = [], None
     for line in text.split("\n"):
-        if block is not None and (not line.strip() or indent_of(line) > block):
-            if line.strip():  # in a `|` block a line that starts with # is part of what runs
+        if block is not None and (not line.strip(" ") or indent_of(line) > block):
+            if line.strip(" "):  # in a `|` block a line that starts with # is part of what runs
                 out.append(line)
             continue
         block = None
@@ -625,6 +663,29 @@ def faults(text: str, table: dict) -> list[str]:
             if not asked or any(one.get("fetch-depth") != "0" for one in asked):
                 out.append(f"check {name}: job {job} does not check out the whole history (`fetch-depth: 0`)")
     return out
+
+
+# The tests that judge the workflow's file.
+JUDGES = ("test_it_runs_the_checks_of_the_table", "test_it_is_the_workflow_written_out_here",
+          "test_read_the_same_as_by_another_reader")
+
+
+def without_the_package():
+    """This file loaded once more, its import of PyYAML made to fail."""
+    spec = importlib.util.spec_from_file_location("test_ci_without_yaml", __file__)
+    module = importlib.util.module_from_spec(spec)
+    with mock.patch.dict(sys.modules, {"yaml": None}):
+        spec.loader.exec_module(module)
+    return module
+
+
+def passes(module, text: str) -> bool:
+    """Whether the module's tests that judge the workflow pass when the file holds this text."""
+    with tempfile.TemporaryDirectory() as folder, mock.patch.object(module, "WORKFLOW", Path(folder) / "ci.yml"):
+        module.WORKFLOW.write_text(text, encoding="utf-8")
+        result = unittest.TestResult()
+        unittest.TestSuite(module.Workflow(name) for name in JUDGES).run(result)
+    return result.wasSuccessful()
 
 
 class Workflow(unittest.TestCase):
@@ -842,6 +903,59 @@ class Workflow(unittest.TestCase):
 
     def test_what_github_needs_may_stand_around_the_words(self) -> None:
         self.assertEqual(self.changed("run: make check -j4\n", "run: xvfb-run -a make check -j4 -j$(nproc) -O\n"), [])
+
+    def test_a_space_that_yaml_reads_as_text_is_named(self) -> None:
+        evidence, pipefail = "run: python3 tests/evidence_check.py\n", "          set -o pipefail\n"
+        for space in ("\u3000", "\u2003"):
+            hidden = f"          {space}# || true\n"
+            cases = {
+                "under a check": (evidence, evidence + hidden, "space"),
+                "in a script": (pipefail, pipefail + hidden, "space"),
+                "as the only text of a line": (evidence, f"{evidence}          {space}\n", "space"),
+                "before an end-of-line comment": (evidence, evidence[:-1] + f"{space}# || true\n", "check evidence", "other words"),
+                "after a key": (evidence, evidence.replace("run: ", f"run:{space}"), "job scripts", "cannot read"),
+                "in the list of types": (", FAIRY]", f",{space}FAIRY]", "job story", "matrix"),
+            }
+            for case, (old, new, *words) in cases.items():
+                with self.subTest(case, space=ascii(space)):
+                    self.assert_fault(self.changed(old, new), *words)
+
+    def test_a_hash_that_starts_no_comment_is_named(self) -> None:
+        self.assert_fault(self.changed("smoke.py -j 4\n", "smoke.py -j 4# || true\n"), "check smoke", "other words")
+
+    def test_a_comment_that_ends_a_script_is_named(self) -> None:
+        for indent in (0, 6, 8):
+            note = " " * indent + "# a note\n"
+            cases = {
+                "between two lines": ('          test "', f'{note}          test "'),
+                "before the first line": ("          set -o pipefail\n", f"{note}          set -o pipefail\n"),
+                "before a deeper comment": ("          test ! -s sets.txt\n",
+                                            f"          test ! -s sets.txt\n{note}          # || true\n"),
+            }
+            for case, (old, new) in cases.items():
+                with self.subTest(case, indent=indent):
+                    self.assert_fault(self.changed(old, new), "line", "cannot place")
+
+    def test_a_line_is_judged_the_same_with_and_without_the_package(self) -> None:
+        other = without_the_package()
+        self.assertIsNone(other.yaml)
+        here = sys.modules[__name__]  # with the package, where it is installed
+        evidence, last = "run: python3 tests/evidence_check.py\n", '          test "'
+        cases = {
+            "the workflow as it is": ("name: CI\n", "name: CI\n", True),
+            "a comment of its own under a check": (evidence, evidence + "          # || true\n", True),
+            "U+3000 under a check": (evidence, evidence + "          \u3000# || true\n", False),
+            "U+2003 under a check": (evidence, evidence + "          \u2003# || true\n", False),
+            "U+3000 in the list of types": (", FAIRY]", ",\u3000FAIRY]", False),
+            "a comment at the indent of `run:` in a script": (last, "        # a note\n" + last, False),
+            "a deeper comment after one that ended a script": (
+                "          test ! -s sets.txt\n", "          test ! -s sets.txt\n      # a note\n          # more\n", False),
+        }
+        for case, (old, new, good) in cases.items():
+            with self.subTest(case):
+                self.assertTrue(old in self.text, f"the workflow no longer holds {old!r}, which this test changes")
+                edited = self.text.replace(old, new)
+                self.assertEqual((passes(here, edited), passes(other, edited)), (good, good), "(with, without) the package")
 
     @unittest.skipUnless(yaml, "PyYAML is not installed here")
     def test_read_the_same_as_by_another_reader(self) -> None:

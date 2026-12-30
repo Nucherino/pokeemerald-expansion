@@ -321,11 +321,14 @@ check as one job a type: the table's command with that type after it), and the r
 `agents/orchestrator/tests/test_ci.py` fails on this machine when the table and the workflow part ways, and on any
 other change of what the workflow runs or may do: its triggers, its permissions, a job, a step, an action or a
 value, and a second file in `.github/`. A change of `.github/workflows/ci.yml` therefore comes with the same
-change in that test (blank lines, comments outside a step's script, and the story job's list of types, which is
-held to the table, excepted). The push gate runs it for a change of `.github/`, with the settings
-check and the orchestrator's other tests. The workflow judges each command by its exit code (the
-`sets` check also by printing nothing), not by the table's `pass`, `fail` and `equal` lines, and it runs every
-check whatever the change touches.
+change in that test (excepted: blank lines, comments on a line of their own outside a step's script, and the
+story job's list of types, which is held to the table). A comment at the end of a line is compared like any other
+text. The test takes for a space and for a comment only what YAML does: it refuses a line that starts with any
+other space, and a line indented deeper than `run:` after a comment at the indent of `run:` or less, because that
+comment has ended the script. Such a line is refused even when it is a comment too, which YAML would take. The
+push gate runs the test for a change of `.github/`, with the settings check and the orchestrator's other tests.
+The workflow judges each command by its exit code (the `sets` check also by printing nothing), not by the table's
+`pass`, `fail` and `equal` lines, and it runs every check whatever the change touches.
 
 | Job | What it runs |
 |---|---|
