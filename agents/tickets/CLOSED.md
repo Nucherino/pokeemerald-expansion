@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (287)
+## Complete (288)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,6 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-114](archive/TLS-114-check-machines-their-brief-the-plan-of-a.md) | tools | engineering | Check machines: their brief, the plan of a check's parts, and how the parts come back | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 | code-reviewer |
 | [TLS-115](archive/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-33 | code-reviewer |
 | [TLS-118](archive/TLS-118-master-and-dev-refuse-a-force-push-and-a.md) | tools | engineering | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | high | 1 | small | **yes** 2026-12-30 | owner | orchestrator |
+| [TLS-120](archive/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  | coder-34 | code-reviewer |
 | [TLS-121](archive/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 | code-reviewer |
 | [TLS-147](archive/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |

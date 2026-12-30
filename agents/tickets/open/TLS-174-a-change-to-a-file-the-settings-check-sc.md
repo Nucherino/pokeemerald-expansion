@@ -35,6 +35,10 @@ orchestrator's tests; the test of the table names how it knows.
 - List what `check_config.py` opens (as TLS-120 did for `tests/tools_check.py`: by reading the code, with an
   audit hook on its own process as a second look), and add rules for those paths.
 - A rule for `app/*.mk`.
+- A rule that makes a change of `agents/mcp/cloud_setup.sh` ask for `orchestrator-tests`: the class `Setup` of
+  `test_pre_push.py` reads that file (the line that switches the push hook on, TLS-116), and today a change of
+  it asks for the play checks only (found by QA of TLS-120). The same look for every other file a test under
+  `agents/orchestrator/tests/` opens outside its own folder.
 - `test_routing.py` names the files in a test of its own; the expected lists of `test_pre_push.py` that change
   are corrected in the same commit, and only by additions.
 - The table of `docs/WORKFLOWS.md`, "Which checks for which change", and the generated reference page follow.
@@ -52,3 +56,5 @@ orchestrator's tests; the test of the table names how it knows.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-m.md.
+- 2026-12-30, orchestrator: QA of TLS-120 (08:22 UTC, Dec 30) found one more path of this kind: `agents/mcp/cloud_setup.sh` is read by `agents/orchestrator/tests/test_pre_push.py` (class `Setup`, the test of the line that switches the push hook on, TLS-116), but a change of it asks for no `orchestrator-tests`. The Proposed change gains a line for it. The ticket has no yes and is not approved, so its text may change.
+- 2026-12-30, the orchestrator: section 'Proposed change' written.

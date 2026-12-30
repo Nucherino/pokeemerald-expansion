@@ -3,7 +3,7 @@ id: TLS-120
 team: tools
 owner_team: engineering
 title: The routing table asks for every check that reads a changed file
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -53,6 +53,7 @@ A change cannot reach `dev` without a check that reads the changed file, and a d
 - The builder's report gives the text for the table in docs/WORKFLOWS.md, "Which checks for which change".
 
 ## Decided
+2026-12-30: complete. built by coder-33, fixed by coder-37 and (documents, the stored patch of the nine expected lists) put together by the orchestrator; two reviewers that built none of it read it, the second accepted its last commit a347416e; merged as 904d2d34 byte for byte; QA found the merged state ready in a checkout of its own (424 orchestrator tests OK, only one document asks for fewer checks than before). Not on dev yet: the first landing takes it
 
 
 ## Log
@@ -74,3 +75,6 @@ A change cannot reach `dev` without a check that reads the changed file, and a d
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of 904d2d34 (TLS-120): READY, A1-A6 hold at 6d72b281 (424 tests OK); follow-ups: cloud_setup.sh asks no orchestrator-tests; TLS-174 still open.
+- 2026-12-30, orchestrator: The line above is QA's own, from its report on the merged state read at 6d72b281 in a checkout of its own. What its report says beside it. No must-fix. A1: only `rules` differs between the old and the new table (parsed). A2: over 33461 paths only `agents/mcp/README.md` asks for fewer checks than before (build, play-tools, server, smoke, tools). A3: the 7 new tests pass, and with the old table 32 subtests fail, all for routing. A4: the nine expected lists gained checks and lost none; the stored patch matches but for one hunk header. A5: about 50 paths agree with the changed rows of the two documents. A6: reference 0 differ, 83 documents with 0 missing and 0 stale, 424 orchestrator tests OK. Its two follow-ups: `agents/mcp/cloud_setup.sh` is read by `test_pre_push.py` (class `Setup`) but a change of it asks for no `orchestrator-tests`, so the line that installs the hook could be taken out untested (added to TLS-174's text today); and TLS-174 itself is still proposed (the settings check opened 1327 files in QA's run, 1268 of which ask for no `config`). Its two notes go to DOC-018's Log: a new `.md` under `app/data`, `app/src/monotype` or `app/dev_scripts` would no longer ask for the story check (no tracked file is affected), and the unchanged cell for `check_play`/`check_server` in `tests/README.md` is narrower than the table. The same agent also read, as the gate's second party, every guarded file of the whole change from `dev` to 6d72b281 and gave its word for the three guards the change asks for (`gate`, `check-scripts`, `test-folders`); its three sentences are in the ledger (section 10, 08:22) and are recorded with `pre_push.py --approve` at the landing commit only if the guarded files there are byte for byte those of 6d72b281.
+- 2026-12-30, orchestrator: review to complete. built by coder-33, fixed by coder-37 and (documents, the stored patch of the nine expected lists) put together by the orchestrator; two reviewers that built none of it read it, the second accepted its last commit a347416e; merged as 904d2d34 byte for byte; QA found the merged state ready in a checkout of its own (424 orchestrator tests OK, only one document asks for fewer checks than before). Not on dev yet: the first landing takes it
