@@ -3,7 +3,7 @@ id: TLS-133
 team: tools
 owner_team: engineering
 title: A replaced machine does not overwrite saved games, and a backup that fails is seen
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, findings L-3 (partl
 depends_on: TLS-132
 paths: agents/players/playthrough.py, agents/players/backup.py, agents/players/keep.sh, tests/tools_check.py
 assignee: coder-187
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -67,3 +67,7 @@ records the difference.
 - 2026-12-30, doc-keeper-146: doc-keeper-146, TLS-133: TLS-133 finding: fixed. In /home/user/wt/docs-j15/agents/players/README.md, "They reach `status.json` when the first session ends." followed the new ROM sentences, so "They" pointed at the wrong thing. It now reads "The facts reach `status.json` when the first session ends." and sits before those sentences. I checked it against play_on() and write_facts() in playthrough.py: a new game has no status.json before its first session, so the facts are written into it after that session. The commit carries no Co-Authored-By line and no session link, as the task asked and CLAUDE.md rule 9 (no ids or addresses in the public repository) supports. Nothing pushed. No scratch files made and no process left running. `git status --short` prints nothing.
 - 2026-12-30, code-reviewer: verdict accept for commit e6be70ae39f3de9a1a3e87612d5a2ed456011c18: Second look at the documents of TLS-133 at e6be70ae: accept. The "They reach status.json" finding is fixed and true of the code; the documents' diff since d89ff56a touches no code and no generated page; docs_check, reference --check and ticket.py check pass.
 - 2026-12-30, orchestrator: The four lines above are the agents' own: one writer on the integration branch t/docs-j15 (its base d89ff56a is this ticket's code as reviewed at c89203e8, compared file by file), a reviewer that wrote none of it, a second writer for the one should-fix (a sentence of agents/players/README.md that had lost what it refers to) and the reviewer's second look (by reading; the first review tried the launcher, `save`, the keeper and the two-ROM report in made-up checkouts). The writer departed from the builder's proposed wording in six places, named in its line, where the code says less than the proposal did. The first review says its first run of four read-only checks ran in the main checkout by mistake; they only read (the main checkout's `git status` was empty when the orchestrator looked after it). Three notes of the two reviews change nothing now and are passed on to TLS-157, the next ticket that changes the players' scripts and so their documents: the table row of `backup.py` in agents/players/README.md says more than the code does for a saved game without status.json; step 2 of the machine brief ("Without that the launcher starts nothing") holds only where the checkout holds the saved games; "A game that no longer plays the ROM it began with has that recorded" in docs/WORKFLOWS.md is true only once the launcher next runs a session of that game. The writer's note on the opening text of `job_auth.py` is already on TLS-216. docs/HANDOFF.md still lists this ticket as not built: the orchestrator's own file, put right with the next handoff commit.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing. merged onto the audit branch as one commit (fd3713b4): the code as reviewed at c89203e8, compared file by file, and its documents as accepted at e6be70ae
+- 2026-12-30, orchestrator: Tests on the merged state (fd3713b4, in the orchestrator's own test checkout, Dec 30, started 23:08:24, ended 23:09:36 UTC): `python3 tests/tools_check.py`: "Ran 178 tests in 71.494s", "OK (skipped=4)", exit code 0. On the merged state also: `reference.py --check` 0 differ, `tests/docs_check.py` 0 missing paths and 0 stale commands, `check_config.py` five lines with 0 faults, `ticket.py check` 0 faults, `tests/evidence_check.py` 0 changed or missing. The four code files are the reviewed commit's, blob for blob; the three documents are the accepted commit's. Not yet read by QA; not on dev.
+- 2026-12-30, the orchestrator: testing to review.
