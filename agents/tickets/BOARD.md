@@ -2,17 +2,22 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (11)
+## Review (3)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  | coder-45 | code-reviewer |
+| [TLS-122](open/TLS-122-the-queue-can-withdraw-a-job.md) | tools | engineering | The queue can withdraw a job | normal | 1 | small |  | coder-46 | code-reviewer |
+| [TLS-150](open/TLS-150-a-planned-simulation-can-be-queued-the-p.md) | tools | balance | A planned simulation can be queued: the planner's lines become jobs the queue accepts | normal | 1 | normal |  | coder-47 | code-reviewer |
+
+## Implementing (8)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-021](open/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 |  |
-| [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  | coder-45 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [TLS-122](open/TLS-122-the-queue-can-withdraw-a-job.md) | tools | engineering | The queue can withdraw a job | normal | 1 | small |  | coder-46 |  |
 | [TLS-134](open/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  | coder-51 |  |
 | [TLS-137](open/TLS-137-a-job-for-players-or-the-simulator-names.md) | tools | engineering | A job for players or the simulator names a commit that dev holds | normal | 1 | small |  | coder-59 |  |
-| [TLS-150](open/TLS-150-a-planned-simulation-can-be-queued-the-p.md) | tools | balance | A planned simulation can be queued: the planner's lines become jobs the queue accepts | normal | 1 | normal |  | coder-47 |  |
 | [DOC-023](open/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 |  |
 | [DOC-022](open/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-39 |  |
 | [TLS-167](open/TLS-167-the-workflow-s-test-reads-a-line-as-gith.md) | tools | engineering | The workflow's test reads a line as GitHub would, whatever spaces it starts with | low | 1 | small |  | coder-57 |  |

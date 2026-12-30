@@ -3,7 +3,7 @@ id: TLS-140
 team: tools
 owner_team: engineering
 title: The guards catch every form in which a check's command names a script
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: TLS-107's Log (the reviewer's two should-fix findings and four notes; 
 depends_on: TLS-112
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml, agents/orchestrator/reference.py, docs/ops/reference/push-gate-checks.md, docs/ops/reference/commands.md
 assignee: coder-45
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -69,3 +69,10 @@ above is a refusal with one line that says why.
 - 2026-12-30, coder-45: TLS-140 built (4d391123): a pushed table is whole only when every form of naming a script, module or test folder is guarded; new guard gate-inputs; the five faults refuse with one line; 3 tests now get an unknown start by removing origin/dev. 433 orchestrator tests, check_config, docs_check and reference --check pass; the gate's heavy checks not run.
 - 2026-12-30, code-reviewer: Reviewer, TLS-140 at 4d391123: accept. The new tests fail on the old code and table, 81 gate tests pass, and the whole folder has 3 failures under load outside the change. At the merge, update docs/WORKFLOWS.md "Not guarded" and the "two faults are open" bullet in docs/ops/how-to/16.
 - 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (the review at `4d391123`, verdict accept). The reviewer's run of the whole test folder ended with 2 failures and 1 error of 433, all three in the tests of the queue and the locks while another run's four emulators played (TLS-127); the builder's own run had passed. The reviewer's notes: a module named with uv's `-n` written together with `-m` is not read as a module (no command of the table has that form), and the rule on what a command names depends on what exists in the checkout and errs on the strict side. The builder names three things it did not fix because the ticket does not ask for them: `--only ""` still runs every check, `--skip` does not look at file names, and `unittest discover` with no folder names nothing. The documents (four files) are written at the merge by a writer and read by another reviewer.
+- 2026-12-30, doc-keeper-37: doc-keeper-37: documents of TLS-140 written on the integration branch (commit a5f00371): the guard list, the sentence on what is not guarded and the three refusals in docs/WORKFLOWS.md; the Limits paragraph and the guards in the student's diagram 3; the 'If it fails' bullets of guides 01 and 16 and guide 16's two sample outputs, now with gate-inputs. docs_check 0 missing and 0 stale, reference --check 0 differ.
+- 2026-12-30, code-reviewer: Review of the documents of TLS-140 at bf3e1954: accept; the changed sentences hold against the code (refusals and table forms tried in a made-up repository), reference and docs checks clean, pre_push and routing tests 70 OK.
+- 2026-12-30, orchestrator: The two lines above are the documents' writer's own report in short (from its hand-back; the orchestrator's wording of it) and the documents' reviewer's own line. Merged on the audit's branch as `40f51b6a`: the code as the first reviewer accepted it (`4d391123`) and the documents as their reviewer accepted them, in one commit; the merged tree is the integration branch's tree (`bf3e1954`) outside the ticket files and the records (compared: no difference). The table of checks changed, so the next landing asks for every check again and for a second party's word for the guards `gate`, `test-folders` and the new `gate-inputs`.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: A correction of this Log: the line above that is marked doc-keeper-37 is not that writer's own wording. The orchestrator wrote it from the writer's report and should have put it under its own name. The writer's own words for this ticket, from its report, are: "TLS-140: rewrote the guard list, the 'not guarded' sentence and the refusals in WORKFLOWS; updated the Limits paragraph, the guard parenthesis in learn diagram 3, the 'If it fails' bullets of how-tos 01 and 16, and how-to 16's two sample outputs (now with gate-inputs)." The reviewer's line and the facts are as they stand.

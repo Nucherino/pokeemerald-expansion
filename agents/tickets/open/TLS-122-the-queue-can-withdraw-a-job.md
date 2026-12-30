@@ -3,7 +3,7 @@ id: TLS-122
 team: tools
 owner_team: engineering
 title: The queue can withdraw a job
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, finding queue-3 (pa
 depends_on: TLS-113
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
 assignee: coder-46
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
 ---
@@ -51,3 +51,10 @@ its reason and is never planned again.
 - 2026-12-30, coder-46: coder-46: `scheduler.py event withdrawn` added (commit 9be46eec, two files, 9 new tests); replay unchanged, check_config, docs_check and reference --check pass; full folder 432 of 433, the one failure is test_locks seeing the concurrent gate's emulators; docs text and commands.md regeneration left to the orchestrator.
 - 2026-12-30, code-reviewer: Review of TLS-122 (9be46eec): accept. The new tests fail without the change; scope is the two ticket paths. To do with the merge: update WORKFLOWS.md and lock-states.md. Should fix: `add` still fails after withdrawing an entry whose command is not a list. Full folder: 431 of 433 passed, with one known load timeout and one test_locks failure caused by the gate's emulators.
 - 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (the review at `9be46eec`, verdict accept with two points to fix). The first point is the documents, written at the merge by a writer and read by another reviewer; with it the usage line of `event withdrawn` moves into the first block of the script's opening text, so that the generated page of commands shows it. The second point is a fault of the code that was there before: after a withdrawal of an entry whose `command` is not a list, `add` still fails. It is filed as a ticket of its own with the reviewer's four notes. The reviewer's run of the whole folder: 431 of 433, with one known timeout under load and the lock status test (TLS-127).
+- 2026-12-30, doc-keeper-37: doc-keeper-37: documents of TLS-122 written on the integration branch (commit b2c7a99d): the event, the state, a rule for withdrawing and the way out of an entry that is not whole in docs/WORKFLOWS.md; three rows in lock-states.md; the student's lesson 2; the usage line of `event withdrawn` moved up in scheduler.py's opening text and commands.md written again by reference.py. Nothing says a withdrawal frees `add`.
+- 2026-12-30, code-reviewer: Review of the documents of TLS-122 at bf3e1954: accept; event and state rules tried in made-up queues, scheduler.py code unchanged, Withdrawn 9 OK; follow-up: add still crashes after withdrawing an entry whose command is not a list.
+- 2026-12-30, orchestrator: The two lines above are the documents' writer's own report in short (from its hand-back; the orchestrator's wording of it) and the documents' reviewer's own line. Merged on the audit's branch as `6438eb65`: the code as its reviewer accepted it (`9be46eec`), the usage line moved inside the script's opening text (the documents' reviewer compared the script's code with and without that change: the same), and the documents, in one commit; the merged tree is the integration branch's tree (`bf3e1954`) outside the ticket files and the records. The fault of `add` after a withdrawal, which both reviewers found, is TLS-182.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: A correction of this Log: the line above that is marked doc-keeper-37 is not that writer's own wording. The orchestrator wrote it from the writer's report and should have put it under its own name. The writer's own words for this ticket, from its report, are: "TLS-122: added the event, the state, a withdraw rule and the new way out of an INVALID entry; three rows in lock-states; lesson 2; the usage line moved up in scheduler.py and commands.md regenerated." The reviewer's line and the facts are as they stand.
