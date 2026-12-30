@@ -1,0 +1,264 @@
+# Lesson 2: read what the job queue would do
+
+One computer can run only so much at once, and some work costs money. So work here is written down as **jobs**
+(one piece of work each, with the command that does it) in a **queue** (a list of jobs that wait their turn). A
+script reads the queue and says which job should go where. You watch it decide, and nothing is started. About
+fifteen minutes.
+
+## What you need
+
+- A clone of the repository (your own copy of the project's folder).
+- Python 3.10 or newer on Linux (the outputs here come from 3.13). The script uses a part of Python (`fcntl`)
+  that Windows does not have.
+- A terminal in the top folder of the clone.
+
+You need no build of the game and no emulator (a program that runs the game's file on a computer). Every command
+below only reads.
+
+Work can run "here", on the machine of the **orchestrator** (the one AI session that runs the project), or in the
+**pool**: up to 18 rented cloud computers. A **slot** is the place of one of them. Each is looked after by a
+**session** (a running AI agent: a program that an AI model drives), and that costs **tokens** (the units in
+which the use of an AI model is paid).
+
+## Step 1: what is in the queue now
+
+```
+python3 agents/orchestrator/scheduler.py status
+```
+
+```
+0 jobs: 0 waiting, 0 assigned, 0 running, 0 done, 0 stopped
+```
+
+This is a true result, not an error. The queue is a file, `queue.json`, beside the script; when there is no such
+file, the queue is empty. The five counts are the states of a job: **waiting** for a place, **assigned** a slot
+and not yet started, **running**, **done**, or **stopped** (it failed and will not be tried again). If jobs have
+been queued since this was written, you see one line for each job above the counts.
+
+## Step 2: what would be ordered now
+
+A **dry run** is a rehearsal: the program says what it would do and does none of it.
+
+```
+python3 agents/orchestrator/scheduler.py plan --dry-run
+```
+
+```
+nothing to do
+dry run: nothing was recorded, and nothing was started
+```
+
+With an empty queue there is nothing to order. Without `--dry-run`, `plan` writes into the queue which job got
+which slot. That is for the orchestrator alone.
+
+Keep one thing in mind for the rest of this lesson: the script never starts anything. It prints **orders**, and
+the orchestrator carries them out. A dry run that says "start this" is not permission to start it.
+
+## Step 3: what one kind of job may take
+
+Every job has a kind, and the kind is described in a settings file. Here is one:
+
+```
+sed -n '/^  story-check:/,/^  play-checks:/p' agents/config/resources.yaml
+```
+
+```
+  story-check:
+    priority: blocking-test
+    emulators: 4
+    cores: 4
+    groups: [story]
+    minutes: 150
+    retries: 1
+    needs_model: false
+    commands:
+      - start: [uv, run, tests/play/story_check.py]
+        rest: " -j [1-4]( --scenes [a-z]+)?( --bosses( [A-Z0-9_]+)+)?( [A-Z]+)*"
+      - start: [uv, run, tests/play/check_harness.py]
+        rest: ""
+      - start: [uv, run, tests/play/check_double_ko.py]
+        rest: ""
+  play-checks:
+```
+
+(The last line is only where the next kind begins.) The **story check** is a script that plays every scene of the
+game.
+
+- `priority` sets the order in which waiting jobs get a place.
+- `emulators` and `groups` are what the job must **lock**. A lock is a mark that says "in use", so that a second
+  job waits. One machine runs at most four emulators, and two jobs of the group `story` would write into the
+  same working folders and spoil each other.
+- `minutes` is the time limit, and `retries` how often a failed job goes back into the queue.
+- `commands` are all that such a job may run: the first words exactly, the rest matching a pattern (a regular
+  expression). Otherwise a job could smuggle in any command.
+
+## Step 4: play a made-up day
+
+The queue is empty, so to see it work you use `replay`. It reads a file with invented jobs, events and times, and
+prints every decision. It writes nothing and starts nothing. The times are taken from the file, not from your
+clock, so you get the same lines on any day.
+
+```
+python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
+```
+
+The output is one run of 35 lines. It is shown below in six pieces, in order, and `...` marks where a long line
+is cut.
+
+### Jobs come in and get slots
+
+```
+2027-01-05T09:00:00Z added sim-fire, sim-water, story
+2027-01-05T09:01:00Z START: slot 1 takes story (story-check) at commit 1111111111: a session with ...
+2027-01-05T09:01:00Z START: slot 3 takes sim-fire (sim-share) at commit 1111111111: a session with ...
+2027-01-05T09:01:00Z START: slot 4 takes sim-water (sim-share) at commit 1111111111: a session with ...
+2027-01-05T09:05:00Z sim-fire: started on slot 3
+2027-01-05T09:05:00Z sim-water: started on slot 4
+2027-01-05T09:05:00Z story: started on slot 1
+2027-01-05T09:20:00Z sim-fire: still running
+2027-01-05T09:20:00Z sim-water: still running
+2027-01-05T09:20:00Z story: still running
+2027-01-05T09:35:00Z sim-water: still running
+2027-01-05T09:35:00Z story: still running
+```
+
+- Each line begins with the time in UTC (the `Z`).
+- `added`: three jobs enter the queue. The two `sim` jobs are for the **simulator**, which fights thousands of
+  boss battles inside the game, without AI.
+- `START` is an order: give this job this slot. A **commit** (a saved version of the project, named by an id)
+  says which version of the game it works on; the ids here are invented.
+- `story` was added last and is ordered first, because a test that blocks other work comes before an experiment.
+  The simulator jobs get slots 3 and 4, not 2: the first two slots are kept free of simulation for tests.
+- `started` and `still running` are reports that came back. A machine sends a "still running" note (a
+  **heartbeat**) at least every 15 minutes, so that silence can be noticed.
+
+### A machine falls silent
+
+```
+2027-01-05T09:40:00Z nothing to do
+2027-01-05T09:55:00Z LOOK: sim-fire on slot 3 has sent no 'still running' file for 35 minutes ...
+2027-01-05T09:56:00Z REFUSED: sim-fire: end the session of slot 3 first ...
+2027-01-05T09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: back in the queue
+```
+
+- At 09:40 one note is missing, which is not enough: `nothing to do`.
+- `LOOK`: two notes are missing. The script only asks for someone to look.
+- `REFUSED`: the job was reported lost while its session may still be alive. A note that does not arrive looks
+  the same as a dead machine. If the slot were given away now, two machines could do one job.
+- After the session was ended, the loss is recorded. This kind allows one retry, so the job waits again.
+
+### The same work is not queued twice
+
+```
+2027-01-05T09:59:00Z REFUSED: sim-fire-again: the job sim-fire already has its key (hash-aaaa:FIRE): ...
+2027-01-05T10:00:00Z START: slot 3 takes sim-fire (sim-share) at commit 1111111111: a session with ...
+2027-01-05T10:02:00Z sim-fire: started on slot 3
+2027-01-05T10:05:00Z story: still running
+```
+
+A job's **key** is a short name for what it measures. A second job with the same key would pay for the same
+answer again, so it is refused, unless it says that it is a repeat on purpose. The first one gets a slot for its
+second try.
+
+### A second failure
+
+```
+2027-01-05T10:09:00Z REFUSED: sim-water: end the session of slot 4 first ...
+2027-01-05T10:10:00Z sim-water: done
+2027-01-05T10:35:00Z story: still running
+2027-01-05T10:40:00Z sim-fire: slot-lost (the slot was lost), try 2: stopped, a ticket is asked for
+2027-01-05T10:41:00Z TICKET: sim-fire failed 2 times (the slot was lost) and is stopped: open a ticket for it.
+2027-01-05T10:42:00Z nothing to do
+```
+
+Even a job that is `done` gives its slot back only when its session has been ended. A job that fails past its
+retries stops. `TICKET` asks the orchestrator to write the fault down as a **ticket** (a small file that holds
+one finding), and it asks once: the next plan has nothing to add.
+
+### A job takes too long
+
+```
+2027-01-05T11:05:00Z story: still running
+2027-01-05T11:40:00Z story: still running
+2027-01-05T11:40:00Z STOP: story on slot 1 has run 155 minutes, and a story-check may take 150: ...
+2027-01-05T11:41:00Z story: failed (timed-out), try 1: back in the queue
+2027-01-05T11:42:00Z START: slot 1 takes story (story-check) at commit 1111111111: a session with ...
+```
+
+The machine still sends its notes, yet it is past the 150 minutes of its kind. `STOP` is again an order to the
+orchestrator. The job fails as `timed-out` and gets its one retry.
+
+### The end of the day
+
+```
+end: sim-fire: stopped, sim-share, pool, try 2, the slot was lost
+end: sim-water: done, sim-share, pool, try 0
+end: story: assigned, story-check, slot 1, try 1, timed-out
+end: 3 jobs: 0 waiting, 1 assigned, 0 running, 1 done, 1 stopped
+```
+
+The lines that begin with `end:` are what `status` would print for this made-up queue.
+
+## Step 5: held, or waiting
+
+Two more words of a plan do not occur on that day. `HELD` means that a job may not start, however much room there
+is, and the line says why. A test of the script shows one:
+
+```
+grep -o 'HELD: one (story-check)[^"]*' agents/orchestrator/tests/test_scheduler.py
+```
+
+```
+HELD: one (story-check): it costs tokens (a cloud slot or model sessions) and has no dated yes of the owner.
+```
+
+(This is from `test_every_job_still_needs_its_own_dated_yes`.) The **owner** is the person who decides about the
+game and the money. A job that costs tokens needs the owner's dated yes and a recorded spending approval that
+covers its kind. The other word, `WAITS`, means that a job is allowed but cannot start yet, for example because
+no slot is free.
+
+## The words that write (not part of this lesson)
+
+`add`, `plan` without `--dry-run`, `event` and `authorize` change files. Only the orchestrator runs them. Their
+forms are, for example:
+
+```
+python3 agents/orchestrator/scheduler.py add PLAN.json
+python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost --job ID
+```
+
+Something must be true first. For `add`, the queue takes every job in the file: if it refuses one, it adds none.
+For `event`, the thing has happened and the job is in a state that fits it (only a running job can be `done`).
+A job of the pool that is `done`, `failed` or `slot-lost` also needs its session ended before, and the command
+says so with `--session-ended`: its slot is given away next.
+
+The test `test_add_a_dry_run_a_plan_and_what_happened` in the same file shows what they print, in a temporary
+folder.
+
+## If something looks different
+
+- A line `refused: ...` and exit code 1 (the number a program leaves behind when it ends; 0 means all is well):
+  the script could not do what was asked, and the line says why. Check that you typed the command as shown and
+  that you are in the top folder.
+- `status` or the dry run shows jobs: the queue is not empty any more. Read the lines with what you learned
+  here. Do not edit the queue file.
+- The replay differs: the script, the settings or the made-up day has changed since this was written.
+
+## What you saw
+
+The queue is a file, and the script is a judge of it: it orders, refuses, holds and asks, and starts nothing.
+Locks and slots keep jobs from getting in each other's way, and a lost or slow job is noticed by the clock. You
+succeeded if you can say why a slot is not given away before its session has been ended.
+
+## Check that nothing changed
+
+```
+git status --short
+```
+
+It prints nothing. (`git status --short` lists every changed or new file, one a line.)
+
+## Where the whole is
+
+[`WORKFLOWS.md`](../../WORKFLOWS.md), section "Jobs and locks", describes the queue, the locks and what each rule
+is; the numbers are in `agents/config/resources.yaml`.

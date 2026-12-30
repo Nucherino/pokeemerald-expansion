@@ -1,0 +1,160 @@
+# Who may start work, and who may decide
+
+This project is a game that one person and several AI agents change together. This page gives three of its rules
+and the reason for each. The next pages are [how a change earns trust](2-how-a-change-earns-trust.md) and
+[machines that fail](3-machines-that-fail.md). What is built and what is missing is as of December 30, 2026; a
+ticket's own file says where it stands now.
+
+Words for all three rules:
+
+- A **repository** is the folder of the project's files together with their history, kept by the program Git.
+- An **agent** is an AI model that works with **tools**: actions it may call, such as reading a file or running a
+  command. A **session** is one running conversation with such a model.
+- The **owner** is the person who decides what the game should be.
+- The **orchestrator** is the one main session, which starts the other agents and reviews their work.
+- A **ticket** is a small file about one fault or wish, with its state.
+- A **team** is a few agents that look at one side of the game, such as its bugs. A **round** is one piece of
+  work by one team.
+- A **script** is a program kept as a text file, run by typing a command.
+- A **server** is a machine that others send their work to and fetch it from.
+
+## One orchestrator runs the project
+
+**The rule.** "One AI session (the **orchestrator**) runs the project" ([`docs/README.md`](../../README.md), at
+the top). About tickets: "Only the orchestrator runs the words that write, and only in the main checkout: the tool
+gives out the numbers" ([`agents/tickets/README.md`](../../../agents/tickets/README.md), at the top). A
+**checkout** is a folder with the repository's files at one point of their history. A **worktree** is an extra
+checkout of the same repository, so that two changes can be built side by side.
+
+**Without it.** Two sessions can each read "the last bug ticket is number 40" and both make number 41. Two can give
+two builders the same file, or give the owner two different pictures of the project. This is the familiar problem
+of two writers and one piece of shared data. No such accident is on record. The audit of December 30 found the
+way it could still happen: two clones of the repository each give out numbers, and neither sees the other
+([`risks.md`](../../../agents/results/audit-dec30/risks.md), path 11). A **clone** is a second full copy of the
+repository.
+
+**What enforces it.** `agents/tickets/ticket.py` is the script that writes tickets.
+
+- In a linked worktree it refuses every word that writes, with `refused: this is a linked worktree: ...`. The test
+  `test_a_linked_worktree_reads_and_does_not_write` in `agents/orchestrator/tests/test_tickets.py` shows this.
+- While it writes it holds a **lock**: a mark that lets only one program at a time do something. A second writer
+  waits, and after a time limit is refused.
+- It refuses to move a ticket to "being built" while another ticket that is being built or tested names a
+  path in common.
+
+**What only words or a person hold.** No script knows who the orchestrator is. The script looks at the folder it
+runs in, not at who runs it. That only the orchestrator merges, pushes the branch `dev` and writes the list of
+paid jobs is a written rule. A **branch** is a named line of history, a **merge** joins two of them, and to
+**push** is to send commits to the server. A **commit** is one saved step of the history.
+
+**Limits.** A session that works in the main checkout and is not the orchestrator is not stopped. A second clone
+is not seen. A ticket is a file, and whoever can write files can write into it without the script.
+
+A comparison: a club has one person who keeps the list of members, so that no number is given twice. It stops
+fitting here because the club knows that person's face, and the script knows only the folder it is run in.
+
+## Only the orchestrator starts agents
+
+**The rule.** "only the orchestrator starts agents, cloud sessions and scheduled tasks; no lead, coder, reviewer
+or other agent does" ([`agents/teams/README.md`](../../../agents/teams/README.md), "Rules that keep the cost
+down"). A **lead** heads one team, a **coder** builds a ticket and a **reviewer** reads a change before it is
+accepted. A **cloud session** is a session that runs on a rented machine. A **scheduled task** is work set to
+start by itself at a later time.
+
+**Without it.** Every agent costs **tokens**, the units in which a model's work is counted and paid. If an agent
+can start agents, and those can start more, the number running has no upper bound and no single place counts it.
+The same guide records an audit and its follow-up that used 75 agents and about 42.8 million weighted tokens,
+after which the owner set how many agents a kind of work may start. ("Weighted" means that each sort of token
+counts with its own factor.) That record is about how many agents were started, not about an agent starting
+another. No case of the latter is on record.
+
+**What enforces it.** Each agent with a fixed role has a **role file** in
+[`.claude/agents/`](../../../.claude/agents). Its **header**, the settings at the top of the file, has a line
+`disallowedTools`. It names the tools the agent is not to be given: the ones that start cloud sessions and
+scheduled tasks. `agents/orchestrator/check_config.py` fails when a role file lacks one of those names. It only
+reads files, so you can run it:
+
+```
+python3 agents/orchestrator/check_config.py
+```
+
+It prints this (the first line is shortened here; the count of role files can differ for you):
+
+```
+checked 9 role files (analyst, ..., team-lead) for the session tools: ...: 0 faults
+checked agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
+```
+
+This shows what the files ask for, not what the running agent gets. About the tool that starts another agent
+inside a session: the header line does not name it. The teams guide records, as measured on December 29, that no
+agent the orchestrator starts has that tool ("Who does what", "What an agent can really do"). What the Claude
+product itself withholds from a started agent is [UNVERIFIED]: it cannot be read from this repository.
+[`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "The seat probe", says how the tools of a started agent are to be asked
+for and judged. A **seat** is one job with its own model setting. No result of the probe of all seats is stored
+yet. For agents of three of the role files, a record shows the session and scheduling tools withheld
+([`registry.md`](../../../agents/results/audit-dec30/registry.md), section 6).
+
+**What only words or a person hold.** Every role file says "You start no sessions and schedule nothing". An agent
+started without a role file is offered the tools for sessions and scheduled tasks; the teams guide says so. Its
+brief, the text that tells it what to do, is then all that asks it not to use them.
+
+**Limits.** Every agent that the orchestrator starts from a role file has a **shell**, a command line in which
+it can run any program on the machine. That includes the scripts that start paid players (agents that play the
+game). Players and the **interviewer** (the agent that writes the questions put to them) are started without a
+shell: `agents/players/playthrough.py` and `agents/players/interview.py` pass `--tools ""`, which asks for none
+of the built-in tools. About starting sessions the teams guide states it plainly: where a setting does not hold
+an agent, "a rule" does, "not a lock".
+
+## The owner's yes is not the same as ready to build
+
+**The rule.** "A ticket marked `needs_owner: yes` is not built before the yes."
+([`CLAUDE.md`](../../../CLAUDE.md), "Who decides", which also lists what needs the yes.)
+
+**Without it.** "Ready" says that the work is understood: what is wrong, what to change and how to tell that it is
+done. The yes says that the person who owns the game, and pays for the work, wants it. A change can be perfectly
+described and still be unwanted: a fight made easier, or a round of paid players. If readiness counted as
+permission, an agent that writes a good ticket would have given itself permission. So an `approved` ticket, a
+**dry run** (a trial that only shows what would happen) that passes, or a setting that allows something is not
+the owner's yes. Not every ticket needs one: the same section says what is built without asking.
+
+The audit of December 30 drew up a list of unsafe paths. It records no change to the game built without the yes.
+Two findings show how the line could be crossed. Old tuning scripts rewrote boss teams and levels as soon as
+they were run, and the documents listed them as ordinary commands
+([ticket TLS-088](../../../agents/tickets/archive/TLS-088-the-old-tuning-scripts-change-bosses-wit.md); they
+have since been made to ask). And the audit tried a queued job and found that a yes a year old still let it
+through after its command and commit had changed
+([`risks.md`](../../../agents/results/audit-dec30/risks.md), path 8; the ticket TLS-131, only proposed, is
+about it). A **queue** is a list of jobs that wait their turn.
+
+**What enforces it.** For tickets, `agents/tickets/ticket.py`:
+
+- it refuses the state `approved` for a ticket with `needs_owner: yes` and no recorded yes;
+- its word `yes` records the day and the owner's words, and refuses a day after today or empty words;
+- its word `set` turns `needs_owner` to `yes` and never back to `no`;
+- its word `check` reports a ticket that is `approved` or further without the yes.
+
+The test `test_the_owners_yes` in `agents/orchestrator/tests/test_tickets.py` shows the refusal. For work that
+costs money there are more barriers, apart from the tickets:
+
+- `agents/orchestrator/scheduler.py`, which plans the queue, holds a paid job that has no dated yes, or that the
+  recorded spending approval does not cover. That approval is the block `spending` in
+  [`resources.yaml`](../../../agents/config/resources.yaml): kinds of job, a number of machines and an end.
+- `agents/players/fleet.sh play` asks `agents/orchestrator/job_auth.py` first. Among other conditions, the job
+  must be listed on `dev` with a dated yes that is not out of date, and the spending approval must cover the
+  kinds of job that start players. A refused job ends the command with **exit code** 3, the number a program
+  returns to say how it ended (0 means success). [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Players", records
+  that the list is empty and that the approval does not cover players.
+
+**What only words or a person hold.** The script records words; it cannot know who said them. Whether a ticket is
+marked `needs_owner` at all is the judgement of whoever files it. That the orchestrator asks the owner and writes
+down the true answer is a rule.
+
+**Limits.** With a wrong `needs_owner: no`, the ticket script asks for no yes. The recorded yes is not tied to
+the ticket's text: the word `section` can still rewrite a ticket that is not yet `approved`, also one that has a
+yes. And `fleet.sh play` is not the only way to start players. It runs `agents/players/batch.sh`, which runs
+`agents/players/playthrough.py`, and these two, run by themselves, ask for no approval: they start players for
+whoever runs them (path 2 of the same list).
+
+A comparison: a builder's finished drawing of a new kitchen says how it can be built, and your signature says that
+you want it and will pay. It stops fitting because a signature is hard to forge, and the recorded words here are
+a line of text that any writer of the file could type.

@@ -1,0 +1,147 @@
+# 15. Verify a frozen surface
+
+Show that what nobody may change was not changed. Two different things protect these files:
+
+- **Watched by a check, on every push:** [`tests/evidence_check.py`](../../../tests/evidence_check.py). Its
+  first lines and its lists (`FOLDERS`, `FILES`, `ALLOWED`, `PINNED`) say exactly what.
+- **Frozen by the audit of Dec 30, for its own length:**
+  [the ledger](../../../agents/results/audit-dec30/ledger.md), section 3, with a fingerprint for each surface.
+
+A change made through a generator, a fixture, a script or a build step **is a change of the file.** The commands
+here compare bytes, not who wrote them. For example, a players' report run writes the stored tables again, and
+generated files under `app/` (rule 3 of [`CLAUDE.md`](../../../CLAUDE.md)) are part of the game's source.
+
+## Preconditions
+
+- You are at the repository's root, with `git`, `python3` and `sha1sum`. Anyone may run these commands.
+- The audit's compare commit is in your clone:
+
+```
+git cat-file -t 68370714
+```
+
+```
+commit
+```
+
+- Nothing is built for this guide. The ROM's row needs a ROM that is already there.
+
+## Command or action
+
+| Surface | Command | Expected value recorded in | The check watches it |
+|---|---|---|---|
+| Stored results, saved games, calibration data, closed tickets | 1 | the script's compare commit | yes |
+| The game's source, `app/` | 2 | ledger, section 3 | `sim.c`, `monotype_sim.h` only |
+| `app/Makefile` | 3 | ledger, section 3 | no |
+| The simulator's files | 1 and 3 | ledger, section 3 | yes |
+| `.claude/settings.json` | 3 | ledger, section 3 | no |
+| The ROM, `app/pokeemerald.gba` | 4 | ledger, section 3; a check's record | no |
+
+1. What the check watches:
+
+```
+python3 tests/evidence_check.py
+```
+
+2. The game's source: committed differences from the compare commit, then what is not committed.
+
+```
+git diff --stat 68370714 HEAD -- app
+git status --short -- app
+```
+
+3. Fingerprints of single files:
+
+```
+sha1sum app/Makefile
+sha1sum agents/sim/sim.py agents/sim/real_teams.py
+sha1sum .claude/settings.json
+git status --short -- agents/sim agents/mcp/saves agents/results agents/saved_runs .claude
+```
+
+4. The ROM, only where one is built:
+
+```
+sha1sum app/pokeemerald.gba
+grep '"rom_sha1"' agents/results/audit-dec30/baseline/checks/build.json
+```
+
+## Expected result
+
+Command 1:
+
+```
+4135 stored files and 251 closed tickets against 68370714b7, 1 later records: 0 changed or missing
+```
+
+Command 2: the first line prints the one difference the ledger records; the second prints nothing.
+
+```
+ app/Makefile | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+```
+
+Command 3: compare each value with the ledger. The hashes are cut short here. The last line prints nothing.
+
+```
+52565ff7...  app/Makefile
+13716b7e...  agents/sim/sim.py
+0cd94ba3...  agents/sim/real_teams.py
+fd792a1a...  .claude/settings.json
+```
+
+Command 4 needs a build. In a checkout without one, the first line prints:
+
+```
+sha1sum: app/pokeemerald.gba: No such file or directory
+```
+
+The second prints the ROM that the audit's build check recorded (cut short here):
+
+```
+ "rom_sha1": "015f9ed3...",
+```
+
+With a built ROM, compare the two. A recorded ROM belongs to the source it was built from: the same field in a
+check's record under `agents/results/checks/` is for that record's commit.
+
+## Evidence to inspect
+
+- [The ledger](../../../agents/results/audit-dec30/ledger.md), section 3: the fingerprints, at the start and
+  "Now". Section 4 holds the owner's approvals. It names one approved change of `.claude/settings.json` (O4):
+  once that lands, the file no longer has the start value.
+- [The audit's risks](../../../agents/results/audit-dec30/risks.md): what is not held, path by path.
+- What the commands do not see:
+  - the evidence check does not watch new files, or files added after its compare commit (beyond `PINNED`);
+  - `agents/sim/` as a whole is not frozen by these fingerprints: only the files named above;
+  - `git status` does not list files that git ignores.
+
+## If it fails
+
+A value that differs, a listed path, or a line from `git status` that you cannot explain:
+
+1. Stop. Do not restore, rewrite or regenerate the file, and do not edit the check or its lists.
+2. Check the ledger for an approved change (section 4) and its "Now" value.
+3. Report it as it is, with the command and its output. The orchestrator has a red check put right before
+   anything else ([`CLAUDE.md`](../../../CLAUDE.md), rules 1 and 7).
+
+`not run: ...` from command 1 (exit code 3) is not a pass. The script names the command that fetches the history.
+
+The repository defines no command that puts a changed frozen file back.
+
+A change that someone wants in a frozen surface goes as a ticket with the owner's yes (guide 14, escalate
+owner-gated work), not as an edit.
+
+## Blast radius
+
+None: every command only reads. Building a ROM to get a fingerprint is not part of this guide
+([`CLAUDE.md`](../../../CLAUDE.md), rule 2: never rebuild while a simulation, a story check or a player runs).
+
+## Rollback
+
+Nothing to roll back: the guide only reads.
+
+## Escalation
+
+To the orchestrator: the surface, the command, its output and the commit (`git rev-parse --short HEAD`). What
+needs the owner goes to the owner through the orchestrator.
