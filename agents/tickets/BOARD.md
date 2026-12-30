@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (7)
+## Review (8)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,15 +13,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-012](open/DOC-012-how-to-work-with-tickets-file-one-move-i.md) | docs | documentation | How to work with tickets: file one, move it, give it a builder, a reviewer and QA | normal | 1 | normal |  | doc-keeper-4 | code-reviewer |
 | [DOC-013](open/DOC-013-how-to-work-with-the-push-gate-its-statu.md) | docs | documentation | How to work with the push gate: its status, running it, a refusal, a changed check script | normal | 1 | normal |  | doc-keeper-5 | code-reviewer |
 | [DOC-015](open/DOC-015-how-to-check-evidence-and-limits-a-round.md) | docs | documentation | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | normal | 1 | normal |  | doc-keeper-6 | code-reviewer |
+| [TLS-144](open/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  | coder-21 | code-reviewer |
 
-## Implementing (4)
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-114](open/TLS-114-check-machines-their-brief-the-plan-of-a.md) | tools | engineering | Check machines: their brief, the plan of a check's parts, and how the parts come back | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  | coder-24 |  |
-| [TLS-144](open/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  | coder-21 |  |
 
 ## Approved (25)
 
