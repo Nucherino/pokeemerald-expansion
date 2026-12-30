@@ -3,7 +3,7 @@ id: TLS-149
 team: tools
 owner_team: engineering
 title: The job runner says what happened when starts collide or a record cannot be written
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-121, the reviewer's notes (Dec 30)
 depends_on: TLS-121
 paths: agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py
 assignee: coder-114
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_run_job.py
 tokens: 0
 ---
@@ -62,3 +62,7 @@ ticket (from `dev`, as the other three sections, unless a reason is found) and b
 - 2026-12-30, code-reviewer: verdict accept for commit db2c0d49d021b931f7c0b0ab406a5d0d958c4128: Review of the documents of TLS-149 at db2c0d49: accept; the changed sentences in WORKFLOWS, WORKER.md and lock-states match the code (tried in made-up repositories; test_run_job 44 OK, test_scheduler 80 OK); should-fix: CHECKER.md step 6 has no step for the line that says a record could not be written.
 - 2026-12-30, code-reviewer: verdict accept for commit 1687a255a8aaa33fa637ec9ab7d966c34af0de57: Second look at the documents of TLS-149 at 1687a255: accept; CHECKER.md step 6 now covers the unwritten-record line as run_job.py prints it, the other changed passages agree with the code by reading, and docs_check, reference --check and ticket check pass.
 - 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own (an agent that wrote none of them and built none of the code): the first read of what a writer (doc-keeper-70) wrote on the integration branch `t/w3k` (`0c8d694d`: docs/WORKFLOWS.md 'Jobs and locks' and the pool's step in 'Which checks', the machine's brief steps 3, 5 and 6, two rows of the page of lock states): accept, with one should-fix (the check machine's brief had no step for the line that says a record could not be written); and the second look after a second writer (doc-keeper-71, `1687a255`) added it to step 6 of agents/orchestrator/CHECKER.md: accept. Where the writer differs from the builder's proposed sentences, each by a try in a made-up repository: the queue holds a tag's id only when its own repository has that object; only a file that `run_job.py` compares is refused when marked, not any file; a fetch that ends with an error is tried once more, one that times out is not.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: Merged as `4cb823fe` on the audit's branch: the builder's two commits and the documents (the writer's and the second writer's) as one commit; the four files under the paths and the three documents of its own are the same as in the reviewed `1687a255`, and docs/WORKFLOWS.md holds the writer's lines for this ticket and no others. There: test_run_job and test_scheduler 'Ran 124 tests', 'OK'; the page check 0 differ; the documents' check clean; the real queue's status unchanged (5 jobs, all done). The whole folder of the orchestrator's tests on the merged state, run by the orchestrator, after all five merges of this batch, in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0.
+- 2026-12-30, the orchestrator: testing to review.

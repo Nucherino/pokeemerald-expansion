@@ -3,7 +3,7 @@ id: TLS-188
 team: tools
 owner_team: engineering
 title: The settings check sees a model in a command or a skill file, and a second effort in a launcher
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-135 at eebcf072 (its Log, Dec 30), in made-up folders: `mode
 depends_on: TLS-175
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
 assignee: coder-109
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -64,3 +64,7 @@ or the teams guide says which places it does not see.
 - 2026-12-30, code-reviewer: verdict accept for commit db2c0d49d021b931f7c0b0ab406a5d0d958c4128: Review of the documents of TLS-188 at db2c0d49: accept; command and skill heads are faulted as written (test_check_config 53 OK); should-fix for the orchestrator: the HANDOFF sentence that the settings check sees a model or an effort wherever one can be set is untrue.
 - 2026-12-30, code-reviewer: verdict accept for commit 1687a255a8aaa33fa637ec9ab7d966c34af0de57: Second look at the documents of TLS-188 at 1687a255: accept; the HANDOFF sentence no longer claims every place is seen; add TLS-188 to the closed list when it closes.
 - 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own: the first read of what a writer (doc-keeper-70) wrote on `t/w3k` (`db2c0d49`: the row of the page on approvals, the two short descriptions of the settings check, the list in docs/WORKFLOWS.md 'Which checks'): accept, with one should-fix for the orchestrator's own file (the handoff said the settings check sees a model or an effort wherever one can be set, which is untrue: an escaped key in a command's head passes); and the second look after a second writer (doc-keeper-71, `3a2600ef`) corrected that sentence: accept. The handoff's sentence is merged in the reviewed words, by hand, because the handoff was rewritten on the audit's branch in between; when this ticket closes, the handoff's list of what is closed names it.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: Merged as `1d3b8922` on the audit's branch: the builder's commit, the second coder's and the documents as one commit; the three files under the paths and the four documents are the same as in the reviewed `1687a255`. The handoff's sentence, which the second writer changed on the integration branch, is set by the orchestrator into the paragraph as it stands now, in the reviewed words (the paragraph had been re-wrapped since, so the writer's lines did not apply). There: test_check_config 'Ran 53 tests', 'OK'; the settings check three lines '0 faults'. The whole folder of the orchestrator's tests on the merged state, run by the orchestrator, after all five merges of this batch, in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0.
+- 2026-12-30, the orchestrator: testing to review.

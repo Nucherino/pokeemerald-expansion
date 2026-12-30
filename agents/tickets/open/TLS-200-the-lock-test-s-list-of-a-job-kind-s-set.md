@@ -3,7 +3,7 @@ id: TLS-200
 team: tools
 owner_team: engineering
 title: The lock test's list of a job kind's settings knows `reads`
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the gate's run of the check `orchestrator-tests` at the third landing'
 depends_on: -
 paths: agents/orchestrator/tests/test_locks.py
 assignee: coder-122
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_locks; cd agents/orchestrator/tests && python3 -m unittest test_run_job test_scheduler test_check_config
 tokens: 0
 ---
@@ -56,3 +56,10 @@ else of the test, and no other file, changes.
 - 2026-12-30, orchestrator: proposed to approved. a red check is put right before anything else (CLAUDE.md, rule 1; the owner's O14): the gate's own run for the third landing failed on this test. A correction of one test whose list a reviewed and accepted change (TLS-186) made out of date; it changes no rule of a push, no setting and no script; built by a coder, read by a reviewer, checked by QA on the merged state, and named for the second party of the guard `test-folders`
 - 2026-12-30, orchestrator: assignee set to 'coder-122' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, coder-122: coder-122: test_what_the_owner_set_and_what_must_agree now knows `reads` (value `everything`, on `script-check` alone); commit 5bf9c50e. test_locks 32 OK, test_run_job + test_scheduler + test_check_config 155 OK, check_config 0 faults; the base test fails on the list difference, and the new one fails for an extra setting, `reads: some` and a second kind with `reads`. Whole folder not run (merged state).
+- 2026-12-30, code-reviewer: verdict accept for commit 5bf9c50e34fc060b1b45784c60c6998d2b6b6a04: TLS-200 review of 5bf9c50e: accept. One test changed, nothing else weakened; the builder's five cases and nine more inputs behave as they should; test_locks 32 OK, the three other files 155 OK, check_config 0 faults. Open: the whole folder on the merged state. Note: reference.py's job-kind table does not show `reads`.
+- 2026-12-30, orchestrator: The two lines above are their agents' own: the builder's (coder-122, `5bf9c50e` in a worktree of its own) and a reviewer's that did not build it (accept: one test changed, four lines; on an in-memory copy it took out each of the two new assertions in turn and the test then let through `reads: some` and `reads` on a second kind, so both carry weight; nine more inputs of its own fail as they should; it found no other test that lists a kind's settings). Merged as `2fdafba3` on the audit's branch, the file the same as reviewed; the test's class passes there. Open and not the builder's: the whole folder of the orchestrator's tests on the merged state, which the orchestrator runs (its result follows in a line of its own) and QA runs again in a checkout of its own. The reviewer's note (the generated page of the queue shows neither a kind's `reads` nor its `commit`) is true and older than this ticket: it goes into a ticket of its own.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: The whole folder of the orchestrator's tests on the merged state, run by the orchestrator in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0. That is this ticket's third point of 'Accepted when'; no test failed, so none had to be shown to pass alone. For comparison, the same command on the integration branch of TLS-149, TLS-146 and TLS-188 WITHOUT this correction (`1687a255`, 14:53 to 14:59 UTC): 'Ran 617 tests in 360.410s', 'FAILED (failures=1)', the one failure this test. From now on the orchestrator runs the whole folder once on the merged state after each batch's merges, before QA: a builder, a reviewer and QA each run a change's own test files, and a test in a file outside a ticket's paths is otherwise seen first by the gate.
+- 2026-12-30, the orchestrator: testing to review.

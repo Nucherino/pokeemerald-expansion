@@ -3,7 +3,7 @@ id: TLS-146
 team: tools
 owner_team: player-experience
 title: The players' launcher refuses an empty draw and names the file it could not read
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-110, QA's line of Dec 30 (one should-fix point and thre
 depends_on: -
 paths: agents/players/playthrough.py, agents/players/batch.sh, tests/tools_check.py
 assignee: coder-115
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -53,3 +53,7 @@ draw (or asks the launcher to) before it prints "started". No player is started 
 - 2026-12-30, code-reviewer: verdict accept for commit db2c0d49d021b931f7c0b0ab406a5d0d958c4128: Review of the documents of TLS-146 at db2c0d49: accept; the draw refusals and batch.sh's draw check read true (stand-ins only; tools_check BatchDraw Launcher 13 OK); note: two contrived files are not refused in one line that names them.
 - 2026-12-30, code-reviewer: verdict accept for commit 1687a255a8aaa33fa637ec9ab7d966c34af0de57: Second look at the documents of TLS-146 at 1687a255: accept; the two added passages agree with batch.sh and playthrough.py by reading (one note on two contrived draw files); nothing was started.
 - 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own: the first read of what a writer (doc-keeper-70) wrote on `t/w3k` (`604ef3d5`: docs/WORKFLOWS.md 'Who plays what in a fleet' and the players' guide, 'A draw'): accept, a note only; and the second look at the branch's last commit: accept. The note stays as decided above: two contrived files (very deep nesting, a number of thousands of digits) are refused without one line that names them; neither starts anything.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: Merged as `fb43409c` on the audit's branch: the builder's commit and the writer's documents as one commit; the three files under the paths and the players' guide are the same as in the reviewed `1687a255`, and docs/WORKFLOWS.md holds the writer's lines for this ticket and no others. There: `tests/tools_check.py` 'Ran 127 tests', 'OK'; `fleet.sh` and `job_auth.py` unchanged. No player was started. The whole folder of the orchestrator's tests on the merged state, run by the orchestrator, after all five merges of this batch, in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0.
+- 2026-12-30, the orchestrator: testing to review.
