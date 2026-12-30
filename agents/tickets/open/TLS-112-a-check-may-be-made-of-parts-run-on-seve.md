@@ -3,7 +3,7 @@ id: TLS-112
 team: tools
 owner_team: engineering
 title: A check may be made of parts run on several machines: the story check first
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/ledger.md, section 4, O2; agents/results/ch
 depends_on: TLS-107
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml
 assignee: senior-coder-1
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -72,3 +72,7 @@ part records that fit together. Nothing weaker than today passes.
 - 2026-12-30, orchestrator: assignee set to 'senior-coder-1' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
 - 2026-12-30, orchestrator: decided by the orchestrator, Dec 30, after reading how the gate uses DEFINES: parts does NOT join DEFINES. A check whose definition differs between the pushed table and the branch's table can only be left out by a second party (--skip), and the owner's rule for the landing is real records for all 19 checks, no skips. Instead: a whole record is judged as today and satisfies both tables; a set of part records counts only when the branch's own table (the older one) names the same parts for that check. So the push that adds or changes parts is judged by a whole record, as the ticket's first bullet wants, without any skip. Also decided: when a whole record exists for the commit it alone is judged and the part records are not consulted; and for a check with parts, the number its pass line counts must be the number of words it was run with (all of them for a whole record, the share's for a part)
+- 2026-12-30, code-reviewer: built by senior-coder-1 (abdd2459): parts in the routing table (the story check's 18 types), one share rule for runner and gate (every N-th word from the K-th on), --only NAME --part K/N with a record NAME.part-K-of-N.json, --without NAME, and the gate's judging of a set. First review: accept; no way found to get a set through with a share not run; five of six one-line breaks of the rule were caught by the tests, the sixth (a gate that never asks for the last part) was not; a record with lines that are not lists ended the gate in a traceback. Fixed by coder-13 (f8f09d54): the last part of a set is tested for N = 2, 3, 5 and fails against the broken gate; such a record is refused in one sentence. Second review: accept; 44 gate tests OK; the whole folder 230 tests with the one known load failure. Notes kept for later tickets: a record that is not UTF-8 still ends in a traceback (the push is refused); a number inside judged_on is dropped as before. Merged as 03ab674c with the text for docs/WORKFLOWS.md. After the merge: test_pre_push.py 44 OK, docs_check 0 faults, check_config 0 faults, --list 19 of 19. No real part has been run
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
