@@ -3,7 +3,7 @@ id: TLS-119
 team: tools
 owner_team: engineering
 title: The workflow on GitHub runs the checks of the routing table
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/implementation-status.md, section 9, item 5; .github/wo
 depends_on: TLS-112
 paths: .github/workflows/ci.yml, agents/orchestrator/tests/test_ci.py
 assignee: coder-24
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -55,3 +55,9 @@ machine fails as soon as the table and the workflow part ways.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: assignee set to 'coder-24' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: coder-24 (94007668): the workflow runs every check of the routing table with its command words; test_ci.py, 6 tests, fails on the old workflow with 19 faults. coder-26 (2419d0df): the checks that need no build in a job of their own (scripts), which the job 'all' requires; the test holds the top-level env, the checkout's settings, the whole history for the evidence check, the verdict of 'all' and one job a check. coder-26 (3fda7673): a check that needs the build runs only in a job that has it; a step that writes GITHUB_ENV or GITHUB_PATH is refused but for the one line that puts uv on the path; 9 tests.
+- 2026-12-30, code-reviewer: Review: ACCEPT with three should-fix points at 94007668; FIX asked at 2419d0df (one point: a check that needs the build could move into the job without one); ACCEPT at 3fda7673: the four moves into 'scripts', a check placed before the build step, a wrong cache key, a pack never unpacked, the GITHUB_ENV line and three spellings of it, an extra directory on the uv line are each named; 'on' and 'permissions' are byte for byte those of 987194af. Notes: the test reads text, so it guards against drift, not against someone hiding a change (contrived spellings of GITHUB_ENV, tar with -C elsewhere, a step that replaces make pass); the first failing check in 'scripts' leaves the later ones there unrun; a failure of palettes, sets or tools in 'build' still skips the jobs that play. The workflow has not been run.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 84a4281d with the section 'The checks on GitHub' of docs/WORKFLOWS.md (a table of six jobs, no time stated as measured since Dec 25). In the main checkout: test_ci.py 9 OK, documents' check 67 documents 0 faults, config check 0 faults. The push of the session's branch with the changed workflow file was accepted by GitHub (the risk noted in the plan did not occur on this branch). Nothing ran on GitHub: the workflow starts on a push to master or by hand, and the checks there are off.

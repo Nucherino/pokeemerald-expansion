@@ -3,7 +3,7 @@ id: TLS-164
 team: tools
 owner_team: engineering
 title: The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA found in the seat probe
 evidence: the Log of TLS-142, QA's line of Dec 30 on the merged fix 9361bb45 (two should-fix points and five notes)
 depends_on: -
 paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py
-assignee: -
+assignee: coder-27
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_seat_probe.py; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
@@ -54,3 +54,5 @@ else is a fault with one true reason.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-j.md.
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-27' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
