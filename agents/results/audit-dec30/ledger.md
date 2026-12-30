@@ -1513,3 +1513,64 @@ Times are UTC, Dec 30.
   batch changes that document after it, until a reviewer reads the ticket's files at QA's commit (TLS-174 today;
   DOC-026 and TLS-177 will need the same). One reviewer at each batch's last commit, before QA, gives those lines
   from now on.
+- 17:01: a reviewer read DOC-026's files at `a02565ae`, the commit QA reads (1 agent, 51,834 tokens; read-only):
+  accept. `tests/tools_check.py` differs from the reviewed file only by TLS-202's 88 added lines, all inside the
+  class AnimSheet; the ticket's other three files are the same. Its own line is in the ticket's Log with the
+  commit.
+- 17:02: TLS-204 (coder-138) to its builder at `aa72ef07`, a code line. The builder was done in six minutes
+  (`f635a60a`: two rules in the table, 189 lines for the 63 other spellings of `.claude`, three new tests; old
+  table against new for 33,605 tracked and 1,580 made-up paths: none asks for fewer checks); its reviewer reads
+  it.
+- 17:03: TLS-206 filed and approved by the orchestrator under O29 (a follow-up that changes no rule): a top-up is
+  refused unless it runs in the simulator's controlled mode. Both reviews of TLS-203 had left that one point open
+  on purpose. Notes passed on in the tickets' Logs: the planner's own text to TLS-194, three sentences to
+  DOC-031. 400 tickets, 0 faults.
+- 17:07: the whole folder of the orchestrator's tests on batch I's merged state (`a02565ae`, in a checkout of its
+  own, 16:55 to 17:07, beside the landing's story check): 'Ran 650 tests in 669.378s', 'FAILED (failures=2,
+  errors=1)': the three tests of TLS-127's list and no other (the simulator job that waits 120 seconds for a free
+  emulator; the lock's status text, which has a line more while emulators outside the locks run; the players'
+  job's bound). Not run alone this time: the first cannot pass while the landing's check plays. They are run
+  alone after the landing.
+- 17:07: TLS-203 merged as one commit (`4edf9a11`; code `afd4da06`, documents `a6da8f32`): the four code files
+  and the lock states' page are the same as reviewed; `docs/WORKFLOWS.md`, which is not among its paths, also
+  holds what TLS-177 and TLS-202 changed. On the merged state: `test_run_job`, `test_scheduler` and
+  `test_sim_jobs` 'Ran 151 tests in 372.074s', 'FAILED (failures=1, errors=1)', two of the same three tests;
+  reference 0 differ, the documents check clean, the settings check 0 faults three times, the evidence check 0
+  changed or missing, the real queue read as before (5 jobs, 5 done). In review; QA reads it with the next batch.
+  Its six lines are in its Log, one of them put together by the orchestrator from the writer's report, and named
+  so.
+- 17:07: QA of batch I started: two QA agents new to it, each in a checkout of its own at `a02565ae` (DOC-026,
+  TLS-202 and DOC-032; TLS-177 alone, with the question whether any state the old gate refused now passes). The
+  second also gives the sentences for the guards `gate` and `test-folders` for `12f784b2..a02565ae`, the first
+  for `check-scripts`.
+- 17:08: the count: 290.07M weighted tokens (287.36M of this session, each message once and the one-hour cache at
+  2: the orchestrator 106.68M, 446 agents 180.68M; the probe 1.61M; the five machines about 1.10M). By role:
+  coders 50.39M, QA 46.95M, reviewers 41.46M, writers of documents 36.39M, senior coders 3.14M, leads 2.14M,
+  helpers 0.20M. The second mark (300M) is 9.9M away.
+- 17:09: DOC-031 (doc-keeper-82) to its writer at `7108d002`, the one writer of documents now. At 17:12 that
+  agent ended without a report and without a change (the workflow: 'completed without calling StructuredOutput';
+  its transcript stops after a tool result; 170,398 tokens, 62 tool calls, the worktree clean). Why is not known;
+  nothing of it was kept but its scratch folder, which the orchestrator deleted. Started again at 17:13 with the
+  same brief.
+- 17:10 to 17:12: the simulator job's steps, read before the day's one start (nothing was queued and no fight was
+  started). The planner's first line for a Fire team against Roxanne is the job the owner approved: 'uv run
+  agents/sim/sim.py -j 4 --mode controlled --bosses ROXANNE_1 --types FIRE --advice full partial none --delta 0
+  -n 20', 60 fights. `sim_jobs.py` with that line, against the landing's candidate and its built ROM, writing
+  only a plan file into the orchestrator's scratch folder, with words marked as not the owner's: '1 lines, 60
+  fights: 1 jobs in the round audit-dec30-sim (0 lines cut)', kind `sim-share`, ROM `015f9ed3`; that file is
+  deleted. `uv run agents/sim/sim.py --help` prints its options (the packages come from this machine's cache).
+  The lock script's limit for waiting is ten minutes. The runbook is in the scratch folder (`sim/runbook.md`):
+  the order O32 gives, each line of success read from a file, one start, and after a failure nothing again
+  without the owner.
+- 17:14: TLS-172's builder (coder-156) stopped and said NOT DONE, rightly: the reference script keeps a
+  fingerprint of the ticket tool's `move()` and was not among the ticket's paths, so the page of the ticket
+  states could not be written (the orchestrator read the refusal itself). The orchestrator's miss when it set the
+  paths. Decided at 17:16: the script and its page join the paths; a second coder (coder-157) goes on from the
+  builder's two commits (`f803c601`, `6b13f8cc`) since 17:17; and one correction of the orchestrator's own
+  reading of O33: nothing under `.claude/` counts as a document (role files, command and skill files steer the
+  agents and are read by the settings check), which asks for more QA, never less, and goes to the owner with the
+  reading itself. Also the orchestrator's: its notes file and its launch brief said two things about who writes
+  the READMEs; the builder followed the brief, and its READMEs stay.
+- 17:16: the handoff's block for the audit is current (`745061d9`): the owner's six answers, batch H closed,
+  batch I with QA, the simulator job's order, the one-writer rule, the cost at 17:08. Its two time stamps said
+  17:25 for a few minutes, a time not read from the clock; they are 17:16 now, the commit's time.

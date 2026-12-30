@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 17:25 UTC): the owner's audit of Dec 30 is running on the branch
+**Start here (Dec 30, 17:16 UTC): the owner's audit of Dec 30 is running on the branch
 `claude/nifty-ramanujan-kb2tzk`. Two landings are on `dev` (11:29 and 12:46 UTC; `dev` is `daba5eda`), and a third is
 being checked on this machine for the second time: 18 of its 19 checks have passed and the last, the story check,
 plays until about 18:05 UTC. Its first candidate failed one check at 14:48 UTC, a test that an earlier ticket had made
@@ -163,7 +163,7 @@ ends). No player and no simulator job has been started. One simulator job is app
   run of it. For the push to `master` at the end a second party gives its word for the guarded files of the whole
   change: the gate takes one word for each list of paths. From 06:45 to 08:35 UTC this file said `master` would be
   pushed at each landing; that went against O1 and was corrected before any push.
-- **In hand now (17:25 UTC).** `dev` takes no commit but a landing's. Every page under `agents/results/` that a
+- **In hand now (17:16 UTC).** `dev` takes no commit but a landing's. Every page under `agents/results/` that a
   landing's candidate holds stays as it is after the cut, unless the evidence check's own list allows it (the ledger,
   the plan, the registry, the risk register, the tests' record): the questions page was changed after the second cut,
   the evidence check named it once `dev` held it, and the list now goes on in page 2 (after the third landing: in a
