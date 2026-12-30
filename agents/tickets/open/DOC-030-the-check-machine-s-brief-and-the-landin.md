@@ -3,7 +3,7 @@ id: DOC-030
 team: docs
 owner_team: documentation
 title: The check machine's brief and the landing's steps, after the first run on real machines
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the second landing of Dec 30 (`agents/results/audit-dec30/ledger.md`, 
 depends_on: -
 paths: agents/orchestrator/CHECKER.md, docs/WORKFLOWS.md
 assignee: doc-keeper-84
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check; python3 -m unittest agents/orchestrator/tests/test_gate_parts.py
 tokens: 0
 ---
@@ -65,3 +65,12 @@ four things again.
 - 2026-12-30, orchestrator: proposed to approved. a correction of two documents after the first run on real machines (the second landing of Dec 30); the tests of the scripts are unchanged; approved under CLAUDE.md (documents are built without asking) and reported to the owner in the questions page, point 26
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-84' (it was '-').
 - 2026-12-30, the orchestrator: approved to implementing.
+- 2026-12-30, doc-keeper-84: doc-keeper-84, part 1: CHECKER.md sends no message (step 8 is the machine's last words) and says what was followed on Dec 30 and what was not (74fcf28e, 302ef129); docs, config, reference and gate-parts checks pass.
+- 2026-12-30, doc-keeper-85: doc-keeper-85, part 2: DOC-030 points 3-6 written in docs/WORKFLOWS.md (d10c764b..95112bfd): branch not message, Dec 30 run and untried, stored files after step 1, red evidence check behind dev. All checks pass. 'No pool machine has run a job yet' is still untrue.
+- 2026-12-30, code-reviewer: verdict fix for commit 95112bfdc043a05732315dac69ffd292ec9a8e22: Review of DOC-030 at 95112bfd: fix. CHECKER.md and the Dec 30 facts hold, checks pass. WORKFLOWS.md: name the files ALLOWED lets differ (the table row's "documents of the audit" would allow owner-questions.md); no test reads CHECKER.md, so do not call its changes tested.
+- 2026-12-30, doc-keeper-114: Fix pass of DOC-030: the landing's steps name the files that may differ after the cut, and say made-up repositories test the scripts and the orchestrator's side, not the brief's changed sentences (5ceff73c, 50bc03eb).
+- 2026-12-30, code-reviewer: verdict accept for commit 50bc03eb9c6b3cdaddc68e06999dade59d953f17: Second look at DOC-030 at 50bc03eb: accept. Both findings are put right: the named files match ALLOWED (tried in a made-up repository), and the tests claimed are only for scripts and the orchestrator's side. The notes' checks pass.
+- 2026-12-30, orchestrator: The five lines above are the agents' own: two writers, one after another on one branch (part 2's line has its writer's name put before it by the orchestrator: the writer gave none), the reviewer, a third writer that put the two should-fix findings right, and the second look (5 agents, 464,737 tokens). Accepted at 50bc03eb. Merged onto the audit's branch as ONE commit (b86a0cb4): both files are the same as at the commit the second look read (compared). On the merged state: the documents check clean, reference 0 differ, the settings check's four lines 0 faults, the evidence check 0 changed or missing, `test_gate_parts`: 'Ran 15 tests', OK. No guard is named by the gate's list for this change. Notes kept for other work: (1) 'No pool machine has run a job yet' in the commands document, 'Jobs and locks', is untrue since the five jobs of Dec 30; and 'The first run on real machines is one machine, then the others' reads as ahead of us: both go to the last documents pass (DOC-018's Log); (2) the pool machine's brief (agents/orchestrator/WORKER.md, step 6) still tells a machine to report by a message: a ticket of its own, before the one simulator job's run on a cloud machine; (3) the brief's list of what was not tried leaves out publishing a failed part's record (the commands document names it); (4) the sentence that names the five files of the audit that may differ goes when those lines leave the evidence check at the audit's end; (5) the documents check takes a folder's path with a placeholder for missing where the same path with a file name passes (a note for TLS-195's line, which changes that check's tests).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: testing to review.

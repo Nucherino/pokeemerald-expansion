@@ -2,23 +2,23 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
+## Review (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-198](open/TLS-198-a-players-job-that-fails-at-its-start-wh.md) | tools | engineering | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | high | 2 | normal | **yes** 2026-12-30 | coder-158 | code-reviewer |
 | [TLS-203](open/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 | code-reviewer |
+| [DOC-030](open/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  | doc-keeper-84 | code-reviewer |
 | [TLS-184](open/TLS-184-a-file-named-like-a-standard-module-cann.md) | tools | engineering | A file named like a standard module cannot stand beside the gate's scripts unnoticed | normal | 1 | small |  | coder-154 | code-reviewer |
 | [TLS-204](open/TLS-204-the-gate-s-table-asks-for-the-settings-c.md) | tools | engineering | The gate's table asks for the settings check for a `.claude` folder written in any case | low | 2 | small |  | coder-138 | code-reviewer |
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  | doc-keeper-82 | code-reviewer |
 
-## Implementing (6)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-205](open/TLS-205-the-spending-approval-covers-the-one-kin.md) | tools | engineering | The spending approval covers the one kind of simulator job the owner approved | high | 1 | small | **yes** 2026-12-30 | coder-160 |  |
+| [TLS-205](open/TLS-205-the-spending-approval-covers-the-one-kin.md) | tools | engineering | The spending approval covers the one kind of simulator job the owner approved | high | 1 | small | **yes** 2026-12-30 | coder-161 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [DOC-030](open/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  | doc-keeper-84 |  |
 | [TLS-172](open/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** 2026-12-30 | coder-156 |  |
 | [TLS-206](open/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  | coder-169 |  |
 | [TLS-185](open/TLS-185-the-guard-over-what-approves-a-paid-job.md) | tools | engineering | The guard over what approves a paid job also names the scripts that start players | low | 2 | small |  | coder-164 |  |
