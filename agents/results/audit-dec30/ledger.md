@@ -410,7 +410,7 @@ reviewed and checked each, as it happens.
 | TLS-233 | Under an authorized job, a game whose own ROM is not the job's is refused |  |  |  | proposed |
 | TLS-234 | The simulator's planner names the last day of the owner's yes, and the stored replay follows | coder-189 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-235 | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session |  |  |  | approved |
-| TLS-236 | One test of the locks fails whenever an emulator that no lock holds runs on the machine | coder-193 |  |  | implementing |
+| TLS-236 | One test of the locks fails whenever an emulator that no lock holds runs on the machine | coder-193 |  |  | rejected |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -702,16 +702,17 @@ weighted (179,180 with the cache writes at 2) and $0.018 by its own estimate (an
 bound of 0.6 million. Nothing beyond the job was started.
 
 **Not yet on `dev`.** The record, the result files, the manifest and the queue's two events are commit `3c1c507b`
-(22:50:36) on the landing checkout's branch. Of its five checks four passed; `orchestrator-tests` failed twice
-(22:52:14 to 23:00:56, and alone 23:08:24 to 23:15:54: 702 tests and one failure each time, the same test of
-`test_locks.py`), both times because another agent's emulator ran on the machine at that minute and the test's
-pattern leaves no room for the line that `locks.py status` rightly prints for it. Both records are kept
-(`evidence/sim-run2-record-orchestrator-tests-failed.json` and
-`evidence/sim-run2-record-orchestrator-tests-failed-2.json`). The test was not changed to make the push go and the
-check was not gone around: TLS-236 corrects the test, with a builder, a reviewer that did not build it and QA, and
-the commit goes to `dev` when the check has passed on a quiet machine, at the latest with the fifth landing. Until
-then the job's four files are also on the machine's own branch on GitHub (`claude/pool-slot-3`), and `dev`'s queue
-still shows the job as handed out.
+(22:50:36) on the landing checkout's branch, merged into the audit's branch as `851cd7a2`. Of its five checks four
+passed; `orchestrator-tests` failed twice (22:52:14 to 23:00:56, and alone 23:08:24 to 23:15:54: 702 tests and one
+failure each time, the same test of `test_locks.py`), both times because another agent's emulator ran on the
+machine at that minute. It is the first of the three machine-dependent tests this audit found early (the tests'
+record, section 4): at `dev`'s state the test's copy of the lock script reads the machine's real programs. TLS-127
+corrected that on the audit's branch (closed at `56ca01e6` on QA's word), and `dev` gets it with the fifth landing.
+Both failed records are kept (`evidence/sim-run2-record-orchestrator-tests-failed.json` and
+`evidence/sim-run2-record-orchestrator-tests-failed-2.json`). Nothing was changed to make the push go and the check
+was not gone around. The commit goes to `dev` when the check has passed there while no emulator runs on the
+machine, or with the fifth landing. Until then the job's four files are also on the machine's own branch on GitHub
+(`claude/pool-slot-3`), and `dev`'s queue still shows the job as handed out.
 
 **What O32 does not cover (unchanged):** another boss, type or number of fights, another run, another machine,
 players, a balance round, and any change of the game from the result. Each needs the owner's own dated yes.
@@ -2505,3 +2506,17 @@ Times are UTC, Dec 30.
   check was run a second time while another agent's review with emulators was to be expected: a second failed
   record and eight minutes of one core, no harm, the record is kept. (3) DOC-035 was moved to `implementing`
   before it was certain that its writer could start (see above).
+- 23:29. A CORRECTION of the entry of 23:16 and a mistake of the orchestrator's. TLS-236 was filed for a fault
+  that TLS-127 had already corrected. Its builder (coder-193, 23:23:11 to about 23:28, one agent, 104,492 tokens)
+  changed nothing and said why: the two failed records were made at `3c1c507b`, which is `dev` plus one commit
+  and lacks TLS-127 (`85d511d0`); there the test's helper copies the lock script as it is, so its `status` reads
+  the machine's real programs; since TLS-127 the helper writes a copy that sees only the test's made-up checkout,
+  and the file passes beside a real emulator (49 tests, twice, with and without a stand-in of its own). The
+  orchestrator checked it (`git merge-base --is-ancestor`: not in `3c1c507b`, not in `dev`, in the audit's
+  branch; the helper's lines at both commits) and rejected the ticket as already corrected. The failing test is
+  the first of the three machine-dependent tests the tests' record has named since the morning (section 4), and
+  the owner's rule for them (O77) is the one that applies: run alone once the machine is quiet. What the mistake
+  cost: one builder's run and about ten minutes; no file of the repository was changed by it. What it shows:
+  before a ticket is filed for a failing test, the failing commit is compared with the audit's branch for that
+  test's file. The push of `3c1c507b` to `dev` waits for a moment without an emulator on the machine (the builder
+  and reviewer of TLS-232 play the game in their worktree), or goes with the fifth landing.

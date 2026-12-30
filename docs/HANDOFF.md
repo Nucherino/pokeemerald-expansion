@@ -19,13 +19,14 @@ does not say otherwise.**
 - **A red check holds one push.** The commit that records the cloud run (`3c1c507b`: the queue's two events and the
   round's files) is on the audit's branch (merged as `851cd7a2`) and NOT on `dev`: of its five checks
   `orchestrator-tests` failed twice, each time at one test of `agents/orchestrator/tests/test_locks.py`, because
-  another agent's emulator ran on the machine at that minute and the test's pattern leaves no room for the line
-  `locks.py status` rightly prints for it. Both failed records are kept under
-  `agents/results/audit-dec30/evidence/`. The test is corrected by TLS-236 (a builder, a reviewer that did not
-  build it, QA); nothing was changed to make the push go. To finish: in the landing checkout, `python3
-  agents/orchestrator/pre_push.py --base 531e5929 --only orchestrator-tests` while no emulator runs (`pgrep -af
-  mgba` prints nothing), add the five records, push to `dev`, merge `dev` back. Until then `dev`'s queue shows that
-  job as handed out; the files are also on the machine's own branch (`claude/pool-slot-3`).
+  another agent's emulator ran on the machine at that minute. At `dev`'s state that test reads the machine's real
+  programs; TLS-127 corrected it on the audit's branch, and `dev` gets TLS-127 with the next landing. Both failed
+  records are kept under `agents/results/audit-dec30/evidence/`; nothing was changed to make the push go. To
+  finish: in the landing checkout, `python3 agents/orchestrator/pre_push.py --base 531e5929 --only
+  orchestrator-tests` while no emulator runs (`pgrep -af mgba` prints nothing), add the five records, push to
+  `dev`, merge `dev` back; or let it reach `dev` with the next landing. Until then `dev`'s queue shows that job as
+  handed out; the files are also on the machine's own branch (`claude/pool-slot-3`). (A ticket filed for this,
+  TLS-236, was rejected within minutes: its builder found that TLS-127 had already corrected the test.)
 - **A trap at the next landing.** A check machine reads the kinds' settings from `dev`. TLS-131's new queue script
   refuses `dev`'s present setting (`sim-share` with one second try). So the push that puts the next landing's jobs
   into `dev`'s queue must carry TLS-131's lines of `agents/config/resources.yaml` as well, with a second party's
@@ -40,7 +41,7 @@ does not say otherwise.**
   planner writes such a yes): both accepted by their reviewers, their documents are being written on one branch
   (`t/docs-j16`), TLS-131 merges first. TLS-232: built, in review; by its builder's report the Badges and money
   that read wrongly after a lost fight are a fault of the play tools, which read the saved game on the one frame
-  the game moves it, not a fault of the game. TLS-236 (above). DOC-035 (the owner's rules of Dec 30 into the
+  the game moves it, not a fault of the game. DOC-035 (the owner's rules of Dec 30 into the
   guides): assigned, starts when TLS-131's documents are merged, because both write the same passage. DOC-008 (the
   orchestrator's own records). **Approved, not built yet:** TLS-128, TLS-130, TLS-153, TLS-157, TLS-158, TLS-160,
   TLS-161, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-214, TLS-216, TLS-218, TLS-219, TLS-221, TLS-222,
@@ -66,8 +67,10 @@ does not say otherwise.**
   plan` has named the slot (the cloud round's says slot 1, the record says 3; it is stored and stays). A cloud
   session created from `dev` starts on `dev`: its launch text must tell it to make its slot's branch first (DOC-037
   carries the brief's wording). A time in a record comes from a clock or a file read just before, never from
-  memory. A builder that plays the game in its worktree runs real emulators outside the locks: do not run the push
-  gate's `orchestrator-tests` at that time until TLS-236 is merged.
+  memory. A builder that plays the game in its worktree runs real emulators outside
+  the locks: at a commit without TLS-127 (`dev` until the next landing) the push gate's `orchestrator-tests` fails
+  beside one, so run it there only while none is alive. And before a ticket is filed for a failing test, compare
+  the failing commit with the audit's branch for that test's file.
 
 **Before that (Dec 30, 21:03 UTC): the owner's audit of Dec 30 is in its last day on the branch `claude/nifty-
 ramanujan-kb2tzk`. `dev` is `27f8bf6a` (three landings and two small pushes); a fourth landing is being cut now,

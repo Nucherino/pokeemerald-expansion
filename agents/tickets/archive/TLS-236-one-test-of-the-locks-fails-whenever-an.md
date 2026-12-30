@@ -3,7 +3,7 @@ id: TLS-236
 team: tools
 owner_team: engineering
 title: One test of the locks fails whenever an emulator that no lock holds runs on the machine
-status: implementing
+status: rejected
 resume: -
 priority: high
 needs_owner: no
@@ -55,6 +55,7 @@ the test is a new ticket, not this one.
   that the old expectation was the test's fault and not the script's; QA has run the file on the merged state.
 
 ## Decided
+2026-12-30: rejected. already corrected by TLS-127 (85d511d0, closed on QA's word at 56ca01e6, on dev with the next landing); the commit the two failed records were made at lacks it; the builder found this and changed nothing
 
 
 ## Log
@@ -62,3 +63,6 @@ the test is a new ticket, not this one.
 - 2026-12-30, orchestrator: proposed to approved. a test's own fault, shown twice by the push gate's records of Dec 30; it changes no rule and no script, only one file of tests (the owner's word of Dec 30 on follow-ups that change no rule). A correction of a test: built by a coder, read by a reviewer that did not build it, run by QA, the two records of the failure kept; the push gate asks a second party's word for the test folder at the landing
 - 2026-12-30, the orchestrator: assignee set to 'coder-193' (it was '-').
 - 2026-12-30, the orchestrator: approved to implementing. coder-193 in a worktree of its own; a reviewer that did not build it; coder-194 for what the review finds
+- 2026-12-30, coder-193: no change made. The two failed records are from 3c1c507b, which lacks TLS-127 (85d511d0); in fee08ccb the test's copy of locks.py already ignores the machine's emulators, and test_locks passes (49 tests) with and without an unheld stand-in; propose closing as fixed by TLS-127 once that reaches dev.
+- 2026-12-30, orchestrator: The line above is the builder's own (its run of Dec 30, 23:23 to 23:28 UTC; no commit). The orchestrator checked it: 85d511d0 (TLS-127) is not an ancestor of 3c1c507b nor of dev, and is one of the audit branch; at 3c1c507b the test's helper copies locks.py as it is, so its `status` reads the machine's real programs; since TLS-127 the helper writes a copy that sees only the made-up checkout. This is the first of the three machine-dependent tests the tests' record names (section 4), already corrected by TLS-127 with its own reviewer and QA (closed at 56ca01e6). The ticket was filed by the orchestrator without that look: its mistake. Nothing is built; the two stored records stay as the evidence of how dev's present test fails beside an emulator. The push that waited is made when no emulator runs on the machine, or reaches dev with the next landing, which brings TLS-127.
+- 2026-12-30, orchestrator: implementing to rejected. already corrected by TLS-127 (85d511d0, closed on QA's word at 56ca01e6, on dev with the next landing); the commit the two failed records were made at lacks it; the builder found this and changed nothing
