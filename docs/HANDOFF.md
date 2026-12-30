@@ -55,10 +55,10 @@ simulator job has been started.**
   tooling (TLS-114) has passed QA: one whole run of the 19 checks at the landing commit in a worktree of its own
   (about two hours, and nothing else builds meanwhile), a QA agent's word for each guarded file after it has read
   the diff, the records committed, then the two pushes.
-- **A rule that is easy to break.** A check's record that `dev` holds is a stored result (TLS-125), and nothing
-  yet stops a second run of that check for the same commit from writing the file again (TLS-147, being built). Run
-  only what is missing (`pre_push.py --only NAME`) and see that `git status --short agents/results/checks` shows
-  new files only.
+- **What a second run of a check does** (TLS-147, merged on the audit's branch, QA to come). The gate never
+  writes over a check's record that the branch holds: a committed pass is not run again, and a run after a skip
+  or a failure writes `NAME.run-2.json` beside it, which the gate reads. A second party's word for `master` is a
+  file beside the one for `dev` (`docs/WORKFLOWS.md`, "Which checks for which change").
 - **Being built or checked now.** The check machines' tooling (TLS-114: `agents/orchestrator/gate_parts.py`, the
   brief `agents/orchestrator/CHECKER.md`, the kind `gate-part` with no second try) is merged and with QA. Two
   coders build TLS-115 (the settings) and TLS-147 (the gate keeps stored records). The seat probe's session runs.

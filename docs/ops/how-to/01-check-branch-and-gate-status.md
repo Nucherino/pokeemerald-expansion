@@ -135,6 +135,7 @@ Anything else, or nothing, means it is not. `--list` says the same in its last l
 
 - In a record: `why`, `command`, `exit_code`, `tree_clean`, `rom_sha1`, `judged_on`, `last_lines`. A skip
   has `by` and `why`. A file `guard-NAME.json` is a second party's word and lists its `paths`.
+  A `.run-N` before `.json` marks a later record of the same name; the highest number is the newest.
 - [`test_pre_push.py`](../../../agents/orchestrator/tests/test_pre_push.py):
   `test_a_checked_change_goes_to_dev_and_an_unchecked_one_does_not` shows the list and the records;
   `test_a_branch_without_a_table_gets_every_check` shows a start the script does not know.

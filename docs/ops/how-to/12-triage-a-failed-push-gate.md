@@ -63,8 +63,8 @@ hook does: given a name such as `HEAD`, the script may look for records under th
 - **`failed`**: copy the record first. If the change is at fault, fix it in a new commit and run for that commit.
   If the cause is outside the commit (no emulator, a lock), run `--only NAME` again. If you think the check is at
   fault, see [a changed check script](16-investigate-a-check-script-change.md).
-- **Run again** (a check or a part) only while `dev` does not hold its record: see
-  [run the push gate](10-run-the-push-gate.md), "Preconditions". When `dev` holds it, report it.
+- **Run again** (a check or a part): a committed record stays, and the new one beside it is the one the gate
+  reads ([run the push gate](10-run-the-push-gate.md), "Preconditions").
 - **`build` rebuilds the ROM.** Never run it while a simulation, a story check or a player runs. Look first:
   [run the push gate](10-run-the-push-gate.md), "Preconditions".
 - **The table line** ends by naming a second party's decision, or a table change in another push. Neither is the

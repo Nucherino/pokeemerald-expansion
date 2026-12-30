@@ -21,15 +21,9 @@ with a `locks.py busy: ...` or `locks.py busy could not look ...` line on the er
 do not build, and give the line to the orchestrator.
 
 - The compiler and the emulator are set up ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine").
-- `dev` does not already hold the record of a check you are about to run
-  ([status](01-check-branch-and-gate-status.md), step 6). Such a record is a stored result, and nothing keeps a
-  second run from writing it again. The gate does not run the evidence check, so after `--only NAME` for such a
-  commit the push goes through, and once `dev` holds the new file the evidence check has nothing to report. Only
-  a run of the evidence check between the write and the push reports it: a run of every check does that, and
-  the push is refused. So run only what is missing, with `--only NAME`.
-- Two cases cannot be done that way yet (ticket TLS-147); report them to the orchestrator. One: `dev` holds a
-  second party's word for this commit with other paths than a push to `master` changes. Two: a ROM check on a
-  machine whose build of the commit is not the ROM the stored `build.json` names.
+- Records that the branch holds need no care: the gate never writes over a record that `HEAD` holds, and does
+  not run a check again whose committed record is a pass ([status](01-check-branch-and-gate-status.md), step 6,
+  shows what `dev` holds).
 
 ## Command or action
 
@@ -97,8 +91,8 @@ play story needs-ROM no record
 
 ### 3. Run (writes records)
 
-Every check the change needs, in the order quick, build, play. Only when `dev` holds none of the records this
-run would write (Preconditions); else run only what is missing, with `--only NAME`:
+Every check the change needs, in the order quick, build, play. A check whose committed record is a pass is not
+run again (one line says so):
 
 ```sh
 python3 agents/orchestrator/pre_push.py
@@ -110,8 +104,9 @@ One check, `NAME` as `--list` prints it:
 python3 agents/orchestrator/pre_push.py --only NAME
 ```
 
-A check that needs the ROM runs with `--only` only after `--only build` for the same commit (not when `dev` holds
-`build.json` for it: see Preconditions, and report it). `--base REF` sets where the change starts (default
+A check that needs the ROM runs with `--only` only after `--only build` for the same commit (when the branch
+holds `build.json` for it, that run makes the ROM here and writes no record). `--base REF` sets where the change
+starts (default
 `origin/dev`; for a batch to `master`, `origin/master`).
 
 ### 4. Commit the records, then push
@@ -187,13 +182,14 @@ Exit code: 0 all passed, 1 a check failed, 2 the script refused to run.
 |---|---|
 | `refused: commit first: ...` | commit, then run |
 | `refused: NAME is not a check this change needs (...)` | use a name from `--list`, with the same `--base` |
-| `refused: NAME plays the ROM: run the build for this commit first ...` | `--only build`, then the check; not when `dev` holds `build.json` (Preconditions): report it |
+| `refused: NAME plays the ROM: run the build for this commit first ...` | `--only build`, then the check |
+| `refused: the build here gives another ROM ...`, or `... the build record the branch holds ... names ... and the ROM here is ...` | this machine's build differs from the recorded one: report it |
 | `NAME: not run (a check of the tier ... failed); no record` | settle the failure in the earlier tier |
 | `lock-timeout` or `timed-out` | [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks" |
 | in `build.json`: `no build now: ...`, from `locks.py` | wait for what it names; do not stop another's job |
 
 The script does not keep a check's whole output. For a `failed` check, copy its record file out of the
-repository before you run it again: the new run writes over it (never for a record `dev` holds). Then see
+repository before you run it again: the new run writes over it unless `HEAD` holds it. Then see
 [a refused push](12-triage-a-failed-push-gate.md), or
 [a changed check script](16-investigate-a-check-script-change.md) when you think the check is wrong.
 
@@ -205,8 +201,8 @@ repository before you run it again: the new run writes over it (never for a reco
 
 ## Rollback
 
-No rollback is defined. A record is one file for one commit. The script removes none; a later run of the same
-check for the same commit writes over it.
+No rollback is defined. The script removes no record. A later run of the same check for the same commit writes
+beside a record that `HEAD` holds (`NAME.run-2.json`), and over the newest one when it is only in the folder.
 
 ## Escalation
 

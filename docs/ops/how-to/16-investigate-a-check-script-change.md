@@ -89,8 +89,8 @@ looser pattern, a new entry in a list of allowed changes (`ALLOWED` in `tests/ev
 Do this before anything is changed.
 
 1. **Keep what is left of the original failure.** The script does not keep the whole output. The record holds
-   `why`, `judged_on` and `last_lines` (at most 20), and a later run or `--skip` writes over it. Copy the
-   record file out of the repository first, for the ticket's evidence.
+   `why`, `judged_on` and `last_lines` (at most 20), and a later run or `--skip` writes over it unless it is
+   committed. Copy the record file out of the repository first, for the ticket's evidence.
 2. **Inspect the behaviour separately.** Look at the file or behaviour the check names, without the check.
 3. If the behaviour is wrong, it is a real fault: fix the change, not the check.
 4. If the check is wrong, its correction has a ticket, an independent review and QA
@@ -154,9 +154,9 @@ records) it is given again. A batch for `master` is asked again, counted from `m
 git ls-tree --name-only origin/dev agents/results/checks/<commit>/
 ```
 
-No output means it holds nothing for this commit. If it lists `guard-NAME.json`, do not run `--approve` for that
-guard: the file is a stored record. With the paths this push changes, the word already counts. With other paths,
-report it to the orchestrator: that case cannot be done yet (ticket TLS-147 builds the way).
+No output means it holds nothing for this commit. If it lists `guard-NAME.json` with the paths this push changes,
+the word already counts. With other paths, `--approve` writes `guard-NAME.run-2.json` beside it: the stored word
+stays, and the gate takes whichever names exactly the paths the push changes.
 
 ## Expected result
 
@@ -189,7 +189,7 @@ still need records.
 - `refused: ... touches no path of a guard named NAME ...`: the line says which guards the change asks for.
 - `its word is for other paths than the push changes ...`: the word was given against another start than the
   push has (another `--base`, or an older `origin/dev`). The second party reads again and gives it with the
-  push's base, unless `dev` already holds that word file (step 5): then report it.
+  push's base.
 - `... holds no second party's word for <commit> ...` although a word was given: it is for an earlier commit,
   as when a later commit changed a guarded file, or it is not committed.
 - Two faults are open (ticket TLS-140). An empty `NAME` is not refused: the script runs the checks instead. A
@@ -202,8 +202,8 @@ still need records.
 ## Rollback
 
 No rollback is defined for a word: the script has no option to withdraw one. A later `--approve` for the same
-guard and commit writes over the file, so never run one for a word `dev` holds (step 5). If a word looks wrong,
-tell the orchestrator before the push.
+guard and commit writes over the file only while it is not committed; a committed word stays. If a word looks
+wrong, tell the orchestrator before the push.
 
 ## Escalation
 

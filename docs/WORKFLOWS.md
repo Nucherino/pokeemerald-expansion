@@ -126,9 +126,10 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   check that plays the ROM counts only when it names the ROM the build's record names;
 - a check with `parts` counts with its whole record or, when the commit has none, with a full set of part
   records: one N, each K from 1 to N, each run with exactly its share of the words, passed like any record and on
-  the ROM the build's record names. A whole record that is there is judged alone, also when it failed: run the
-  whole check again or take that file out before a set can count. With an `equal` line, the number counted must
-  be the number of words it was run with. A part is never left out by itself (`--skip` is for the whole check);
+  the ROM the build's record names. A whole record that is there is judged alone (the newest one), also when it
+  failed: run the whole check again, or take its files out, before a set can count. With an `equal` line, the
+  number counted must be the number of words it was run with. A part is never left out by itself (`--skip` is
+  for the whole check);
 - a set counts only when the branch's own table already names the same parts in the same order. The push that
   adds or changes `parts` cannot be covered by part records: it needs the whole check's own record (the whole
   check run once, or left out whole on a second party's `--skip`); `master` asks the same by its own table;
@@ -138,16 +139,25 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   everything since `master`: a batch of several pushes to `dev` needs, for its last commit, a record of every
   check the whole batch asks for (`python3 agents/orchestrator/pre_push.py --list --base origin/master` names
   them) and those records pushed to `dev` first;
-- a check's record that `dev` already holds is a stored result, and nothing keeps a second run from writing the
-  file again. The gate reads records and does not run the evidence check, so after `--only NAME` for such a
-  commit the push goes through, and once `dev` holds the new file the evidence check has nothing to report. Only
-  a run of the evidence check between the write and the push reports it: a run of every check does that, its
-  evidence check fails and the push is refused. So a check is not run again for a commit whose record `dev`
-  holds: run only what is missing, each with `--base ... --only NAME`, and before records are committed
-  `git status --short agents/results/checks` shows new files only, none changed. Two cases cannot be done that
-  way yet: a second party's word for `master` when `dev` holds, for the same commit, a word for another list of
-  paths (the word is one file a commit and must name exactly the paths the push changes), and a ROM check on a
-  machine whose build of that commit is not the ROM the stored `build.json` names. All of it is TLS-147's;
+- a record that the branch's history holds (committed at `HEAD`) is a stored result and is never written over. A
+  new record of the same name goes beside it, `NAME.run-2.json`, then `run-3` and so on (part records and a second
+  party's words too), and the gate reads the highest number. The highest-numbered file is written again when it is
+  only in the folder, not committed, so no file left there stays newer than a later run. A check whose newest
+  committed record is a pass the gate would count (or, with no whole record, a full set of part records) is not
+  run: one line says so with the record's time. After a skip or a failure it runs, and the new record is the one
+  that counts (if it fails, a skip has to be given again);
+- so the run of every check before `master` (`--base origin/master`) runs only what has no passing record the
+  gate would count for the last commit: read its `not run` lines, with their times, beside the results of what
+  did run, then commit the new files. A second party's word for `master` that names another list of paths than
+  the word for `dev` is a file beside the first (`--approve NAME ... --base origin/master`); the gate takes any
+  of them that names exactly the paths the push changes;
+- a committed passing build is run again only to make the ROM on this machine (there is none or another one, and
+  a check that plays it is still to run, or with `--only build`): no record is written. A build that gives
+  another ROM than `build.json` names is refused with both hashes, and nothing that plays the ROM runs here for
+  that commit;
+- what this does not hold: a record is a file anyone with the checkout can write. A well-formed file written by
+  hand beside a committed record is read as the newest, and the evidence check does not report a file that is
+  only added (TLS-125 reports a changed or missing one);
 - a build that was left out (`--skip`) leaves no ROM to tie a play check to: the play checks need a second
   party's word then as well.
 

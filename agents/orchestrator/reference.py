@@ -274,7 +274,7 @@ def seats_and_models(root: Path) -> str:
 NEEDED_SHA256 = "d9f7773931cce437388f4888e6e64512466b118a2f192eea8d45874fec10d9c5"
 # What the page says of gate() and unapproved(): "A push that changes a guarded file needs a second party's word."
 GATE_SHA256 = "e104948774837bbf813ea28ccc88112709ab087f36df0ae32f084e1ea7af4945"
-UNAPPROVED_SHA256 = "243d5615223e51062591e2e56d6fc3090aaccac93931e389308ac3391609f416"
+UNAPPROVED_SHA256 = "a214febcd377b86a7370bbc9c33e94e1f6e970aa3ad7fa135f70cd6f65408a8f"
 
 
 def push_gate_checks(root: Path) -> str:

@@ -42,6 +42,17 @@ there is none, a full set of parts: one N, each K from 1 to N, each judged like 
 branch's own table names the same parts in the same order: the push that adds or changes them needs the whole check
 once. Where the check has `equal`, the number it counts must be the number of words it was run with.
 
+A record that the branch's history holds (the file is committed at HEAD) is a stored result and is never written over.
+A new record of the same name goes beside it, NAME.run-2.json, then run-3 and so on (part records and guard words
+alike), and the one with the highest number is the newest, which the gate reads. A check whose newest committed record
+is a pass the gate would count (or a full set of part records) is not run: one line says so with the record's time.
+After a record of a skip or a failure it runs. A committed build that passed is run only to make the ROM here, when
+this one is another or none and a check that plays it is still to run (or with --only build): no record is written,
+and a build that gives another ROM than the record names is refused. A second party's word for another list of paths
+(the run before `master`) is a file beside the first; the gate takes any of them that names exactly the paths the
+push changes. The highest-numbered file of a name is written again when it is only in the folder, not committed: no
+file left there stays newer than a later run.
+
 The gate reads the records from the commit that is pushed, not from the folder on disk. They may be for the pushed
 commit itself or for an ancestor from which the pushed commit differs only by files under agents/results/checks/
 (so the records can be committed after the checks ran; a later run or `--skip` writes for that same commit). The
@@ -84,6 +95,7 @@ DEFINES = ("command", "kind", "tier", "pass", "fail", "equal", "needs_rom")  # w
 RECORDS = "agents/results/checks"
 ZEROS = "0" * 40
 KEPT_LINES = 20
+AGAIN = r"\.run-([2-9]|[1-9][0-9]+)"  # in a record's name, after one that the branch's history holds
 NO_RECORD = "no record"
 REDEFINED = ("this push takes it out of the table or changes what it runs, and the branch's table asks for it: "
              "a second party leaves it out for this commit (--skip), or the table changes in a push that does not need it")
@@ -324,8 +336,43 @@ def stamp() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 
+def numbered(files: list[str], stem: str) -> list[str]:
+    """Of these file names, the records called `stem`, oldest first: STEM.json, then STEM.run-2.json and so on."""
+    found = {}
+    for file in files:
+        if said := re.fullmatch(rf"{re.escape(stem)}(?:{AGAIN})?\.json", file):
+            found[int(said[1] or 1)] = file
+    return [found[run] for run in sorted(found)]
+
+
+def held(tip: str, commit: str, root: Path = REPO) -> list[str]:
+    """The names of the files that `tip` holds in the records' folder of `commit`."""
+    listed = git("ls-tree", "--name-only", "-z", tip, f"{RECORDS}/{commit}/", root=root).stdout.split("\0")
+    return [path.rsplit("/", 1)[-1] for path in listed if path]
+
+
+def newest_here(commit: str, stem: str, root: Path = REPO) -> dict:
+    """The newest record of this name in the folder, committed or not; empty when there is none that reads."""
+    files = numbered([path.name for path in (root / RECORDS / commit).glob("*.json")], stem)
+    try:
+        record = json.loads((root / RECORDS / commit / files[-1]).read_text()) if files else {}
+    except (OSError, ValueError):
+        return {}
+    return record if isinstance(record, dict) else {}
+
+
 def write_record(root: Path, commit: str, name: str, record: dict) -> Path:
-    path = root / RECORDS / commit / f"{name}.json"
+    """Never over a record that HEAD holds. The gate reads the highest number, so the folder's files count too: the
+    highest one is written again when HEAD does not hold it, else the new one goes beside it. So no file left in the
+    folder stays newer than this record."""
+    folder, stored = root / RECORDS / commit, held("HEAD", commit, root)
+    files = numbered([*stored, *(path.name for path in folder.glob("*.json"))], name)
+    if not files:
+        path = folder / f"{name}.json"
+    elif files[-1] not in stored:
+        path = folder / files[-1]
+    else:
+        path = folder / f"{name}.run-{int(re.search(rf'(?:{AGAIN})?[.]json$', files[-1])[1] or 1) + 1}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(record, indent=1) + "\n")
     return path
@@ -347,8 +394,27 @@ def same_parts(name: str, table: dict, older: dict | None) -> bool:
     return bool(parts) and older is not None and older["checks"].get(name, {}).get("parts") == parts
 
 
-def run_check(name: str, check: dict, commit: str, root: Path = REPO, part: tuple[int, int] | None = None) -> dict:
-    """Runs one check, or one part (K, N) of it, under its kind's locks and writes its record."""
+def passed_before(name: str, table: dict, older: dict | None, commit: str, root: Path = REPO, part: tuple[int, int] | None = None) -> str:
+    """The time of the pass that HEAD holds for the check or the part, when the gate would count it; else ''."""
+    check = table["checks"][name]
+    words = share(check["parts"], *part) if part else None
+    record, fault = record_at("HEAD", commit, f"{name}.part-{part[0]}-of-{part[1]}" if part else name, root)
+    records = [record] if record else []
+    if not part and fault == NO_RECORD and check.get("parts"):  # no whole record: a full set of parts counts as one
+        found, faults = part_records(name, table, older, "HEAD", commit, root)
+        records = [] if faults else list(found.values())
+    elif not record or record.get("check") != name or record.get("commit") != commit or record.get("state") != "passed" or vouches(record, check, words):
+        return ""
+    if name != "build" and check.get("needs_rom"):
+        built = newest_here(commit, "build", root)
+        if built.get("state") != "passed" or any(one.get("rom_sha1") != built.get("rom_sha1") or not re.fullmatch(r"[0-9a-f]{40}", str(one.get("rom_sha1")))
+                                                 for one in records):
+            return ""
+    return max((str(one.get("ended")) for one in records), default="")
+
+
+def run_check(name: str, check: dict, commit: str, root: Path = REPO, part: tuple[int, int] | None = None, keep: bool = True) -> dict:
+    """Runs one check, or one part (K, N) of it, under its kind's locks and writes its record (`keep`)."""
     words = share(check["parts"], *part) if part else None
     command, file = [*check["command"], *(words or [])], f"{name}.part-{part[0]}-of-{part[1]}" if part else name
     started, clock = stamp(), time.monotonic()
@@ -364,7 +430,8 @@ def run_check(name: str, check: dict, commit: str, root: Path = REPO, part: tupl
               "last_lines": [line[:300] for line in plain.splitlines() if line.strip()][-KEPT_LINES:]}
     if part:
         record["part"] = {"k": part[0], "n": part[1], "words": words}
-    write_record(root, commit, file, record)
+    if keep:
+        write_record(root, commit, file, record)
     return record
 
 
@@ -385,23 +452,35 @@ def run(base: str | None, only: str | None, root: Path = REPO, part: str | None 
         checks = {name: reasons for name, reasons in checks.items() if name != without}
     if only:
         share_of = the_part(part, only, table["checks"][only]) if part is not None else None
-        if table["checks"][only].get("needs_rom") and only != "build":
-            built = root / RECORDS / commit / "build.json"
-            try:
-                record = json.loads(built.read_text())
-            except (OSError, ValueError):
-                record = {}
-            if not isinstance(record, dict) or record.get("state") != "passed" or record.get("commit") != commit or record.get("rom_sha1") != rom_sha1(root):
+        if table["checks"][only].get("needs_rom") and only != "build" and not passed_before(only, table, older, commit, root, share_of):
+            record, rom = newest_here(commit, "build", root), rom_sha1(root)
+            if record.get("state") != "passed" or record.get("commit") != commit or record.get("rom_sha1") != rom:
+                stored = record_at("HEAD", commit, "build", root)[0] or {}
+                if stored.get("state") == "passed" and stored.get("rom_sha1") != rom and rom != "no ROM built":
+                    raise No(f"{only} plays the ROM: the build record the branch holds for {commit[:10]} names {str(stored.get('rom_sha1'))[:10]} and the ROM here is {rom[:10]}. "
+                             "--only build builds the commit here and leaves that record")
                 raise No(f"{only} plays the ROM: run the build for this commit first (--only build); its record must name the ROM that is here now")
         checks = {only: checks[only]}
     failed, stopped_at = [], None
     for name in checks:
-        tier = table["checks"][name]["tier"]
+        tier, label = table["checks"][name]["tier"], f"{name} part {part}" if share_of else name
+        before = passed_before(name, table, older, commit, root, share_of)
+        stored = (record_at("HEAD", commit, name, root)[0] or {}).get("rom_sha1") if before and name == "build" else None
+        # a build that passed is run again only to make the ROM here, for what is still to play it
+        rebuild = stored is not None and stored != rom_sha1(root) and (only == "build" or any(
+            other != "build" and table["checks"][other].get("needs_rom") and not passed_before(other, table, older, commit, root) for other in checks))
+        if before and not rebuild:
+            print(f"{label}: not run: the branch holds its passing record for {commit[:10]}, of {before}; no record is written")
+            continue
         if failed and tier != stopped_at:
             print(f"{name}: not run (a check of the tier {stopped_at} failed); no record")
             continue
-        record = run_check(name, table["checks"][name], commit, root, share_of)
-        print(f"{name}{f' part {part}' if share_of else ''}: {record['state']} in {record['seconds']} s" + (f": {record['why']}" if record["why"] else ""), flush=True)
+        record = run_check(name, table["checks"][name], commit, root, share_of, keep=not rebuild)
+        if rebuild and record["state"] == "passed" and record["rom_sha1"] != stored:
+            raise No(f"the build here gives another ROM ({record['rom_sha1'][:10]}) than the one the build record the branch holds for {commit[:10]} names "
+                     f"({str(stored)[:10]}): no record of the build is written, and nothing that plays the ROM runs here for this commit")
+        print(f"{label}: {record['state']} in {record['seconds']} s" + (f": {record['why']}" if record["why"] else "")
+              + (f"; the branch holds its passing record of {before}, so none is written" if rebuild else ""), flush=True)
         if record["state"] != "passed":
             failed.append(name)
             stopped_at = tier
@@ -521,8 +600,11 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
 
 
 def record_at(tip: str, commit: str, file: str, root: Path = REPO) -> tuple[dict | None, str]:
-    """(the record, '') as the pushed commit holds it, or (None, why there is none)."""
-    shown = git("show", f"{tip}:{RECORDS}/{commit}/{file}.json", root=root)
+    """(the newest record of this name, '') as the pushed commit holds it, or (None, why there is none)."""
+    files = numbered(held(tip, commit, root), file)
+    if not files:
+        return None, NO_RECORD
+    shown = git("show", f"{tip}:{RECORDS}/{commit}/{files[-1]}", root=root)
     if shown.returncode:
         return None, NO_RECORD
     try:
@@ -534,8 +616,8 @@ def record_at(tip: str, commit: str, file: str, root: Path = REPO) -> tuple[dict
 
 def part_records(name: str, table: dict, older: dict | None, tip: str, commit: str, root: Path = REPO) -> tuple[dict[str, dict], list[str]]:
     """The part records of a check without a whole record, by "K/N", and why they are not a full set that passes."""
-    listed = git("ls-tree", "--name-only", "-z", tip, f"{RECORDS}/{commit}/", root=root).stdout.split("\0")
-    files = [file for file in (path.rsplit("/", 1)[-1].removesuffix(".json") for path in listed if path.endswith(".json")) if file.startswith(f"{name}.part-")]
+    stems = (re.sub(rf"{AGAIN}$", "", file.removesuffix(".json")) for file in held(tip, commit, root) if file.endswith(".json"))
+    files = list(dict.fromkeys(stem for stem in stems if stem.startswith(f"{name}.part-")))
     none = f"no record for {commit[:10]} in the pushed commit (a check without a record has not passed)"
     if not files:
         return {}, [none]
@@ -572,23 +654,29 @@ def part_records(name: str, table: dict, older: dict | None, tip: str, commit: s
 
 
 def unapproved(name: str, paths: list[str], commit: str, tip: str, second_parties: list[str], root: Path = REPO) -> str:
-    """'' when the pushed commit holds a second party's word for exactly these guarded paths; else what is missing."""
+    """'' when the pushed commit holds a second party's word for exactly these guarded paths; else what is missing.
+    There may be a word for each list of paths (a push to dev, the batch to master): any of them may be the one."""
     ask = f"(pre_push.py --approve {name} --by WHO --why \"...\", one of {', '.join(second_parties)})"
-    shown = git("show", f"{tip}:{RECORDS}/{commit}/guard-{name}.json", root=root)
-    if shown.returncode:
+
+    def fault(file: str) -> str:
+        shown = git("show", f"{tip}:{RECORDS}/{commit}/{file}", root=root)
+        try:
+            record = json.loads(shown.stdout)
+            assert isinstance(record, dict)
+        except (ValueError, AssertionError):
+            return "its record cannot be read"
+        if record.get("commit") != commit or record.get("guard") != name or record.get("state") != "approved":
+            return f"its record is not a word for this guard and for {commit[:10]} {ask}"
+        if record.get("by") not in second_parties or not isinstance(record.get("why"), str) or not record["why"].strip():
+            return f"its record lacks the name of a second party ({', '.join(second_parties)}) or a reason"
+        if record.get("paths") != paths:
+            return f"its word is for other paths than the push changes: it names {record.get('paths')}, the push changes {', '.join(paths)} {ask}"
+        return ""
+
+    faults = [fault(file) for file in numbered(held(tip, commit, root), f"guard-{name}")]
+    if not faults:
         return f"the push changes {', '.join(paths)} and the pushed commit holds no second party's word for {commit[:10]} {ask}"
-    try:
-        record = json.loads(shown.stdout)
-        assert isinstance(record, dict)
-    except (ValueError, AssertionError):
-        return "its record cannot be read"
-    if record.get("commit") != commit or record.get("guard") != name or record.get("state") != "approved":
-        return f"its record is not a word for this guard and for {commit[:10]} {ask}"
-    if record.get("by") not in second_parties or not isinstance(record.get("why"), str) or not record["why"].strip():
-        return f"its record lacks the name of a second party ({', '.join(second_parties)}) or a reason"
-    if record.get("paths") != paths:
-        return f"its word is for other paths than the push changes: it names {record.get('paths')}, the push changes {', '.join(paths)} {ask}"
-    return ""
+    return "" if "" in faults else faults[-1]
 
 
 def main(arguments: list[str] | None = None) -> int:

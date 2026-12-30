@@ -635,6 +635,24 @@ class Gate(unittest.TestCase):
         self.assertEqual(judged.returncode, 1 if lines else 0)
         return lines
 
+    def test_committed_parts_are_not_written_over_and_a_full_set_is_not_run_again(self) -> None:
+        change = self.parted_dev()
+        self.assertEqual(self.tool("--without", "long").returncode, 0)
+        self.assertEqual(self.tool("--only", "long", "--part", "1/2").returncode, 0)
+        self.assertEqual(self.tool("--only", "long", "--part", "2/2", SAY_LONG_CODE="1").returncode, 1)
+        self.commit("one part passed, one failed")
+        folder = self.work / "agents/results/checks" / change
+        kept = {file.name: file.read_bytes() for file in folder.iterdir()}
+        again = self.tool("--only", "long", "--part", "1/2")
+        self.assertIn(f"long part 1/2: not run: the branch holds its passing record for {change[:10]}", again.stdout, again.stderr)
+        self.parts(2)
+        self.assertEqual({name: (folder / name).read_bytes() for name in kept}, kept)
+        self.assertEqual(self.record(change, "long.part-2-of-2.run-2")["state"], "passed")
+        self.assertEqual(self.refusals("the second try of part 2"), [])
+        whole = self.tool()
+        self.assertIn(f"long: not run: the branch holds its passing record for {change[:10]}", whole.stdout, whole.stderr)
+        self.assertFalse((folder / "long.json").exists())
+
     def test_a_full_set_of_parts_goes_to_dev(self) -> None:
         change = self.parted_dev()
         without = self.tool("--without", "long")
@@ -803,7 +821,7 @@ class Gate(unittest.TestCase):
         self.assertIn("play: failed: exit code 1", self.push().stderr)
         again = self.tool("--only", "play")  # HEAD is the records' commit now; the record is still the change's
         self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
-        self.assertEqual(self.record(change, "play")["state"], "passed")
+        self.assertEqual((self.record(change, "play")["state"], self.record(change, "play.run-2")["state"]), ("failed", "passed"))  # beside, not over it
         self.assertFalse((self.work / "agents/results/checks" / records).exists())
         self.commit("the record of the second run")
         self.assertEqual(self.push().returncode, 0)
@@ -813,7 +831,7 @@ class Gate(unittest.TestCase):
         self.tool(SAY_PLAY_CODE="1")
         self.commit("its records")
         self.assertEqual(self.tool("--skip", "play", "--by", "owner", "--why", "seen by the owner on another machine").returncode, 0)
-        self.assertEqual(self.record(second, "play")["state"], "skipped")
+        self.assertEqual((self.record(second, "play")["state"], self.record(second, "play.run-2")["state"]), ("failed", "skipped"))
         self.commit("the owner's word")
         self.assertEqual(self.push().returncode, 0)
 
@@ -1072,6 +1090,179 @@ class Gate(unittest.TestCase):
         gate = self.tool("--gate", self.first, change, "--ref", "refs/heads/dev")
         self.assertEqual(gate.returncode, 1)
         self.assertIn("agents/config/test-routing.yaml here is not the one in the pushed commit", gate.stderr)
+
+
+    def stored(self) -> dict:
+        """Every record in the folder, with its bytes."""
+        return {str(file.relative_to(self.work)): file.read_bytes() for file in (self.work / "agents/results/checks").rglob("*.json")}
+
+    def unchanged_evidence(self) -> None:
+        """The real evidence check, on a made-up repository whose own first commit stands for the audit's."""
+        script = (REPO / "tests/evidence_check.py").read_text()
+        audit = re.search(r'^BASE = "([0-9a-f]{40})"', script, re.M)[1]
+        script = script.replace(audit, self.first)
+        script = re.sub(r"^PINNED = \{\n.*?^\}", "PINNED = {}", script, flags=re.M | re.S)
+        copy = self.root / "evidence" / "tests" / "evidence_check.py"  # outside the tree: the checkout stays clean
+        copy.parent.mkdir(parents=True, exist_ok=True)
+        copy.write_text(script.replace("ROOT = Path(__file__).resolve().parent.parent", f"ROOT = Path({str(self.work)!r})"))
+        done = subprocess.run([sys.executable, str(copy)], capture_output=True, text=True, env=self.env)
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertIn(": 0 changed or missing", done.stdout)
+        self.assertRegex(done.stdout, r"[1-9][0-9]* stored files and 0 closed tickets against origin/dev")  # it did watch records
+
+    def dev_holds_the_records(self) -> None:
+        pushed = self.push()
+        self.assertEqual(pushed.returncode, 0, pushed.stderr)
+        self.git("fetch", "-q", "origin")
+
+    def test_a_second_run_at_a_committed_pass_changes_no_file(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.checked()
+        self.dev_holds_the_records()
+        before, tip = self.stored(), self.git("rev-parse", "HEAD").stdout
+        for words in (("--base", self.first), ("--base", "no-such-branch"), ("--base", self.first, "--only", "play")):  # as the run before master
+            again = self.tool(*words)
+            with self.subTest(words=words):
+                self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
+                for name in ("play",) if "--only" in words else ("lint", "units", "play"):
+                    self.assertIn(f"{name}: not run: the branch holds its passing record for {change[:10]}, of {self.record(change, name)['ended']}; no record is written", again.stdout)
+                self.assertNotIn(" passed in ", again.stdout)
+                self.assertEqual((self.stored(), self.git("status", "--porcelain").stdout, self.git("rev-parse", "HEAD").stdout), (before, "", tip))
+        self.unchanged_evidence()
+
+    def test_a_record_that_is_only_in_the_folder_is_written_again(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool().returncode, 0)
+        self.assertEqual(self.tool("--only", "play", SAY_PLAY_CODE="1").returncode, 1)
+        self.assertEqual(self.record(change, "play")["state"], "failed")
+        self.assertEqual(sorted(Path(path).name for path in self.stored()), ["lint.json", "play.json", "units.json"])
+
+    def test_a_file_left_in_the_folder_never_stays_newer_than_the_run(self) -> None:
+        """A higher number that only the folder holds (a reset records commit, a copy, a hand): the run writes over it."""
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool(SAY_PLAY_CODE="1").returncode, 1)
+        self.commit("the records, play failed")
+        for held, names in ((True, ["play.json", "play.run-9.json"]), (False, ["play.run-9.json"])):  # HEAD holds a record of the name, or none
+            if not held:
+                self.write("src/game.c", "int main(void) { return 2; }\n")
+                change = self.commit("another change")
+            folder = self.work / "agents/results/checks" / change
+            stored = (folder / "play.json").read_bytes() if held else None
+            passing = {"check": "play", "commit": change, "state": "passed", "why": "", "command": ["python3", "tests/say.py", "play"], "kind": "script-check",
+                       "exit_code": 0, "tree_clean": True, "last_lines": ["3/3 passed"]}
+            self.write(f"agents/results/checks/{change}/play.run-9.json", json.dumps(passing))
+            self.assertEqual(self.tool("--only", "play", SAY_PLAY_CODE="2").returncode, 1)
+            with self.subTest(held=held):
+                self.assertEqual(sorted(path.name for path in folder.glob("play.*")), names)
+                self.assertEqual(self.record(change, "play.run-9")["why"], "exit code 2")
+                if held:
+                    self.assertEqual((folder / "play.json").read_bytes(), stored)
+                self.commit("the folder, with what was left in it")
+                self.assertIn("play: failed: exit code 2", self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev").stderr)
+
+    def test_a_real_run_after_a_committed_skip_keeps_the_skip_and_counts(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool("--skip", "play", "--by", "owner", "--why", "not on this machine").returncode, 0)
+        self.checked("the records, play left out", "--only", "lint")
+        self.checked("units", "--only", "units")
+        self.dev_holds_the_records()
+        skip = (self.work / "agents/results/checks" / change / "play.json").read_bytes()
+        self.checked("play, run for real", "--base", self.first)
+        self.assertEqual((self.work / "agents/results/checks" / change / "play.json").read_bytes(), skip)
+        self.assertEqual(self.record(change, "play.run-2")["state"], "passed")
+        self.assertEqual(self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev").returncode, 0)
+        self.dev_holds_the_records()
+        self.assertIn(f"of {self.record(change, 'play.run-2')['ended']};", self.tool("--base", self.first, "--only", "play").stdout)  # the newest is read
+        self.unchanged_evidence()
+        record = self.work / "agents/results/checks" / change / "play.run-2.json"  # the push counts that record, not the skip
+        record.write_text(json.dumps({**json.loads(record.read_text()), "state": "failed", "why": "made up"}))
+        self.commit("the newest record says failed")
+        self.assertIn("play: failed: made up", self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev").stderr)
+
+    def test_a_pass_after_a_committed_failure_counts_as_passed(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        folder = self.work / "agents/results/checks" / change
+        for said in ("1", "2"):  # two failures, each kept
+            self.assertEqual(self.tool(SAY_PLAY_CODE=said).returncode, 1)
+            self.commit(f"a failed play, {said}")
+        failures = (folder / "play.json").read_bytes(), (folder / "play.run-2.json").read_bytes()
+        self.assertIn("play: failed: exit code 2", self.push().stderr)
+        self.checked("play passes")
+        self.assertEqual(((folder / "play.json").read_bytes(), (folder / "play.run-2.json").read_bytes()), failures)
+        self.assertEqual(self.record(change, "play.run-3")["state"], "passed")
+        self.dev_holds_the_records()
+        self.unchanged_evidence()
+
+    def test_a_word_for_another_pushed_branch_has_a_file_of_its_own(self) -> None:
+        base = self.guarded_dev()
+        self.write("tests/unit/one.c", "// one\n")
+        self.commit("a test")
+        self.checked()
+        self.word("unit-tests")
+        self.commit("the word for dev")
+        self.dev_holds_the_records()
+        first_dev = self.on_dev()
+        self.write("tests/unit/two.c", "// two\n")
+        change = self.commit("another test")
+        self.checked()
+        self.word("unit-tests")
+        self.commit("the word for this push to dev")
+        self.dev_holds_the_records()
+        dev_word = (self.work / "agents/results/checks" / change / "guard-unit-tests.json").read_bytes()
+        refused = self.judged(base)  # the batch: everything since `base`, which `master` would hold
+        self.assertIn("guard unit-tests: its word is for other paths than the push changes", refused.stderr)
+        word = self.tool("--approve", "unit-tests", "--by", "qa-release", "--why", "read by QA, for the batch", "--base", base)
+        self.assertEqual(word.returncode, 0, word.stdout + word.stderr)
+        self.commit("the word for the batch")
+        self.assertEqual((self.work / "agents/results/checks" / change / "guard-unit-tests.json").read_bytes(), dev_word)
+        self.assertEqual(self.record(change, "guard-unit-tests.run-2")["paths"], ["tests/unit/one.c", "tests/unit/two.c"])
+        for start in (base, first_dev):  # each of the two words still names its own push's paths
+            judged = self.judged(start)
+            with self.subTest(start=start):
+                self.assertEqual((judged.returncode, judged.stderr), (0, ""))
+        self.unchanged_evidence()
+
+    def test_a_build_that_gives_another_rom_writes_nothing(self) -> None:
+        self.write("agents/config/test-routing.yaml", WITH_ROM)
+        self.commit("a table with a build and a check that plays the ROM")
+        self.checked()
+        self.assertEqual(self.push("HEAD:dev", "--no-verify").returncode, 0)  # the set-up: this table is the branch's from here on
+        self.git("fetch", "-q", "origin")
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool("--skip", "rom-play", "--by", "owner", "--why", "later").returncode, 0)
+        self.assertEqual(self.tool("--only", "build").returncode, 0)
+        self.commit("the build, and rom-play left out")
+        rom, game = self.work / "app/pokeemerald.gba", hashlib.sha1(b"rom").hexdigest()[:10]
+        other = hashlib.sha1(b"not the same").hexdigest()[:10]
+        rom.unlink()  # another machine: no ROM yet, and its build gives the same one
+        built = self.tool("--only", "build")
+        self.assertEqual((built.returncode, rom.read_bytes()), (0, b"rom"), built.stdout + built.stderr)
+        self.assertIn(f"the branch holds its passing record of {self.record(change, 'build')['ended']}, so none is written", built.stdout)
+        self.assertIn("build: not run: the branch holds its passing record", self.tool("--only", "build").stdout)
+        self.assertEqual(self.git("status", "--porcelain").stdout, "")
+        # its build gives another ROM
+        self.write("src/rom.says", "not the same")
+        (self.work / ".git/info/exclude").write_text("src/rom.says\n")
+        rom.write_text("not the same")
+        before = self.stored()
+        for words, said in ((("--only", "rom-play"), f"refused: rom-play plays the ROM: the build record the branch holds for {change[:10]} names {game} and the ROM here is {other}"),
+                            (("--only", "build"), f"refused: the build here gives another ROM ({other}) than the one the build record the branch holds for {change[:10]} names ({game})"),
+                            ((), f"refused: the build here gives another ROM ({other}) than the one the build record the branch holds for {change[:10]} names ({game})")):
+            answer = self.tool(*words)
+            with self.subTest(words=words):
+                self.assertEqual(answer.returncode, 2, answer.stdout + answer.stderr)
+                self.assertIn(said, answer.stderr)
+                self.assertNotIn("rom-play: passed", answer.stdout)
+        written = {path: content for path, content in self.stored().items() if before.get(path) != content}
+        self.assertEqual(sorted(Path(path).name for path in written), ["lint.json"])  # the run of every check stops at the build
+        self.assertEqual({path: self.stored()[path] for path in before}, before)
+        self.unchanged_evidence()
 
 
 class Hook(unittest.TestCase):
