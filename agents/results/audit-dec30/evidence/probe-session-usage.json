@@ -1,0 +1,15 @@
+{
+ "what": "The seat probe's one cloud session (Dec 30, 06:42 to 06:50 UTC): the tokens of the whole session, by model family, from the session's own result record.",
+ "read_with": "the product's list of a session's events, kind result (read only); read again on 2026-12-30 at 08:46 UTC",
+ "the_session": "one turn, 46 steps, ended without an error; 25 agents started, 25 completed, none failed, none started by an agent",
+ "tokens": {
+  "fable":  {"input": 36,  "cache_write": 119028, "cache_write_one_hour": 0,      "cache_read": 475295,  "output": 23576},
+  "haiku":  {"input": 4,   "cache_write": 34575,  "cache_write_one_hour": 0,      "cache_read": 31201,   "output": 3308},
+  "opus":   {"input": 4,   "cache_write": 34697,  "cache_write_one_hour": 0,      "cache_read": 31516,   "output": 2088},
+  "sonnet": {"input": 106, "cache_write": 337345, "cache_write_one_hour": 117648, "cache_read": 4004566, "output": 52561}
+ },
+ "weights": "input 1, cache write 1.25, cache read 0.1, output 5 (agents/orchestrator/agent_cost.py)",
+ "weighted": {"fable": 314230, "haiku": 62883, "opus": 56967, "sonnet": 1085049, "all": 1519129},
+ "weighted_with_the_one_hour_cache_at_2": 1607365,
+ "note": "probe/README.md gives 954,623: that is the 25 seats' agents alone. probe/driver.md gives 1,391,563 (1,475,453 with the one-hour cache at 2): the driver printed it while the session was still running. The audit's totals carry this session as 1.60M; the exact figure here is 1.61M."
+}

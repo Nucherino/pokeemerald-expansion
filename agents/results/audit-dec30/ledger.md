@@ -85,8 +85,8 @@ A game fix is allowed only as section 4, O14 says: a red check whose fault is in
 How O2, O10, O12, O19 and O24 fit together: the seat probe had its yes (O10, O18) and has run. The first check
 machine is the "one real pool machine with a test job" of O12; the owner gave its yes with O19, on the condition
 that the split story check is built, reviewed, QA'd and on `dev`, and added O24. After its one part has passed on
-the same ROM and everything it did has been read, the other four run under O2, O15 and O16. A simulator job and
-players stay closed.
+the same ROM, everything it did has been read and it is seen to have started nothing else (O24), the other four
+run under O2, O15 and O16. A simulator job and players stay closed.
 
 The number in O22. The question of 06:58 UTC said "all 22 approved tickets". The board held 23 approved tickets at
 that minute [V: `git grep -l "^status: approved" 87fc3cc7 -- agents/tickets/open`]: DOC-016 to DOC-020, TLS-116,
@@ -275,7 +275,7 @@ Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a ma
 machine until the owner's reading). The first mark needs no pause: the owner's reading of 06:53 UTC counts as its
 check-in (O23); it is reported when it is passed. Since O28 (about 08:37 UTC) there is no pause at 300M and
 450M either: the orchestrator reports at each mark and carries on, and plans to end by 90% of its estimate of
-the week (about 405M of this count).
+the week (about 405M of this count by the first reading alone; about 660M since the second reading, below).
 
 | When (UTC) | Orchestrator | Agents | Check machines | Total | Note |
 |---|---|---|---|---|---|
@@ -285,21 +285,35 @@ the week (about 405M of this count).
 | 05:32 | 17.84M (16.26M and 1.58M for the one-hour cache counted at 2) | 32.99M (102 agents: 29 coders and fixers 9.73M, 45 reviewers 7.58M, 14 QA 6.50M, 8 writers of documents 6.48M, 3 leads 2.14M, 2 senior coders 0.44M, 1 helper 0.11M; 14 still running, so their numbers are not final) | 0 (none started) | 50.84M [V] | no mark passed; the first (150M) is 99.16M away; 8.5% of the 600M planning number [U]. Nothing was turned into money |
 | 06:06 | 22.95M (20.92M and 2.03M for the one-hour cache counted at 2) | 48.98M (146 agents: 34 coders and fixers 11.94M, 21 QA 11.22M, 65 reviewers 11.07M, 18 writers of documents 11.00M, 3 leads 2.14M, 4 senior coders 1.48M, 1 helper 0.11M; some still running, so their numbers are not final) | 0 (none started) | 71.93M [V] | no mark passed; the first (150M) is 78.07M away; 12.0% of the 600M planning number [U]. 21.1M in the 34 minutes since the last count, most of it the two sets of documents (writers, reviewers, QA) and their fix rounds. By model family: sonnet 45.24M, fable 23.07M, opus 1.48M, haiku 0.11M. An agent that is asked again by a message costs a fifth to a half of a fresh one (0.07M to 0.10M against 0.2M to 0.5M): used since 05:55 for every small fix round and second look |
 | 06:42 | 27.48M (25.06M and 2.42M for the one-hour cache counted at 2) | 61.70M (159 agents: 21 QA 16.08M, 37 coders and fixers 14.13M, 71 reviewers 13.82M, 21 writers of documents 12.98M, 4 senior coders 2.35M, 3 leads 2.14M, 2 helpers 0.20M; some still running, so their numbers are not final) | 0 (none started; the seat probe's session was created at 06:42 and is not in this count: its own cost comes with its result) | 89.17M [V] | no mark passed; the first (150M) is 60.83M away; 14.9% of the 600M planning number [U]. By model family, rows as counted: sonnet 57.00M, fable 27.21M, opus 2.35M, haiku 0.20M. 17.2M in the 36 minutes since the last count: an agent that is asked again with a long history behind it costs about 1M each time, so from here a fresh agent with a short brief is used where the history is not needed |
-| 07:33 | 33.89M (30.97M and 2.92M for the one-hour cache counted at 2) | 74.63M (176 agents, each message once: QA 20.40M, reviewers 16.77M, writers of documents 16.69M, coders and fixers 15.29M, senior coders 3.14M, leads 2.14M, helpers 0.20M; some still running) | 0 (none started). The seat probe's one cloud session: 1.60M (1.52M and the one-hour cache at 2; `probe/README.md`) | 110.12M [V] | **The rows above are too high**: `agent_cost.py` adds a message twice when its agent was asked again (3.47M in 137 messages by 07:20; TLS-168 is filed and approved). Counted again with each message once (a scratch script over the same records), orchestrator and agents together: 04:27 20.26M, 04:49 29.54M, 05:03 35.11M, 05:32 51.03M, 06:06 70.93M, 06:42 85.80M. No mark passed; the first (150M) is 39.88M away; 18.4% of the 600M planning number [U]. By model family: sonnet 69.14M, fable 33.12M, opus 3.14M, haiku 0.20M (the probe not included) |
+| 07:33 | 33.89M (30.97M and 2.92M for the one-hour cache counted at 2) | 74.63M (176 agents, each message once: QA 20.40M, reviewers 16.77M, writers of documents 16.69M, coders and fixers 15.29M, senior coders 3.14M, leads 2.14M, helpers 0.20M; some still running) | 0 (none started). The seat probe's one cloud session: 1.60M (1.52M and the one-hour cache at 2; the source is `evidence/probe-session-usage.json`, not `probe/README.md` as this row said until 08:55: the figure there is 1,607,365, so 1.61M, and this row and the two below are 0.01M low) | 110.12M [V] | **The rows above are too high**: `agent_cost.py` adds a message twice when its agent was asked again (3.47M in 137 messages by 07:20; TLS-168 is filed and approved). Counted again with each message once (a scratch script over the same records), orchestrator and agents together: 04:27 20.26M, 04:49 29.54M, 05:03 35.11M, 05:32 51.03M, 06:06 70.93M, 06:42 85.80M. No mark passed; the first (150M) is 39.88M away; 18.4% of the 600M planning number [U]. By model family: sonnet 69.14M, fable 33.12M, opus 3.14M, haiku 0.20M (the probe not included) |
 | 08:14 | 39.21M (35.89M and 3.31M for the one-hour cache counted at 2) | 82.74M (187 agents, each message once: QA 23.59M, writers of documents 19.17M, reviewers 18.50M, coders and fixers 15.99M, senior coders 3.14M, leads 2.14M, helpers 0.20M; one still running) | 0 (none started). The seat probe's one cloud session: 1.60M, as above | 123.55M [V] | no mark passed; the first (150M) is 26.45M away; about 27% of the week by the one reading [E]; the stop at 181M is 57.45M away. 13.43M in the 41 minutes since 07:33 (0.33M a minute): the last rounds of four documentation tickets, QA of five tickets, and the orchestrator's own turns. By model family, agents and orchestrator: sonnet 74.77M, fable 38.04M, opus 3.14M, haiku 2.69M (without the probe and the cache's second count) |
 | 08:27 | 40.70M (37.25M and 3.45M for the one-hour cache counted at 2) | 86.25M (195 agents, each message once: QA 24.85M, reviewers 19.40M, writers of documents 19.17M, coders and fixers 17.34M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders still running) | 0 (none started). The seat probe's one cloud session: 1.60M, as above | 128.56M [V] | no mark passed; the first (150M) is 21.44M away; about 28% of the week by the one reading [E]. 5.01M in the 13 minutes since 08:14 (0.39M a minute): QA of the routing table's change with the three guard words (1.03M), three readers of the orchestrator's own records (1.02M), three coders and two reviewers of the next tickets. The stop at 181M no longer holds (O25). By model family: sonnet 78.28M, fable 39.39M, opus 3.14M, haiku 2.69M (without the probe and the cache's second count) |
+| 08:44 | 42.86M (39.27M and 3.58M for the one-hour cache counted at 2) | 87.81M (196 agents, each message once: QA 25.24M, reviewers 20.44M, writers of documents 19.17M, coders and fixers 17.47M, senior coders 3.14M, leads 2.14M, helpers 0.20M; none running) | 0 (none started). The seat probe's one cloud session: 1.61M (`evidence/probe-session-usage.json`) | 132.27M [V] | no mark passed; the first (150M) is 17.73M away. The owner's second reading came at 08:43:44: 24% of the week (below). 3.71M in the 17 minutes since 08:27 (0.22M a minute): the three readers' second look at these records, the last of the second wave's three builds and reviews |
 
-The owner's reading (O5), and what it says about this count [E]. At about 06:53 UTC the owner read 20% of the
-week's usage in the product. This count stood at 90.39M then (each message once, the one-hour cache at 2), and
-the probe's session had used a part of its 1.60M: 20% is 90.4M to 92.0M of this count, so one percent is about
-4.5M to 4.6M. The product's own weights are not public and the 20% may hold other use of the same week, so this is
-an estimate from one reading, not a measure [U]. By it, 25% is about 113M to 115M and 40% about 181M to 184M.
-The stop the owner set at 40% (O23) was taken at the lower end, 181M of this count, until about 08:27 UTC, when
-the owner lifted it (O25): the whole week may be used. By the same estimate the whole week is about 452M to 460M
-of this count [U]. One reading cannot tell the week's other use from this session's, so the orchestrator plans to
-end by 90% of the lower figure (about 405M of this count; the owner agreed to that plan in O28), reports at
-each mark, and has asked the owner for a second reading. At 07:33 the count is 110.12M: about 24%. At 08:14:
-123.55M, about 27%. At 08:27: 128.56M, about 28%.
+The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
+week's usage in the product. This count stood at 90.39M then (each message once, the one-hour cache at 2), 91.99M
+with the probe's session, which had ended at 06:50. At 08:43:44 UTC the owner read again: "Just crossed 24%".
+This count stood at about 130.45M then (130.01M at 08:42:30, 130.66M at 08:44:21), 132.06M with the probe's
+session. So four percent of the week were 40.07M of this count in 110 minutes: one percent is about 10.0M, and
+this session uses about 2.2 percent of the week an hour. The readings are whole percents: the first may have
+stood anywhere from 20.0 to 20.99, the second, by the owner's words, just over 24, so the step was between 3
+and a little over 4 percent, and 5 at the very most. One percent is then between 8.0M (a step of 5) and 13.4M (a
+step of 3). The product's own weights are not public [U]: these are estimates from two readings, not a measure.
+
+What the second reading corrects. The estimate from the first reading alone (one percent about 4.5M to 4.6M, the
+whole week about 452M to 460M, the 40% stop at 181M) took all of the 20% for this session's. By the two readings
+this session had used about 9 of those 20 percent; the other 11 are use that this count does not see (the
+owner's other use of the same week), or a difference between the product's weights and these [U]. So the
+percentages this section gave from 07:33 to 08:27 ("about 24%", "about 27%", "about 28%") were too high: by the
+two readings the week stood at about 22%, 23% and 24% at those times. The stop the owner set at 40% (O23) was
+taken at 181M of this count until about 08:27 UTC, when the owner lifted it (O25): the whole week may be used.
+
+The plan since (O28: the end at 90% of the orchestrator's estimate). From 24% at 132.06M, 90% is 66 percent
+further: at the cautious end (8.0M a percent) that is about 660M of this count, at the middle (10.0M) about 790M.
+The orchestrator plans by 660M and no longer by 405M. The marks of 150M, 300M and 450M stay as they are
+(`agents/config/resources.yaml`); each is reported to the owner when it is passed. The owner will read once more
+in a few hours (the owner's words with the second reading); when the week's count starts again is not known here
+[U], and the owner was asked for it.
 
 What asking an agent again cost, measured for the 14 agents that were asked again by a message (each message
 once): their first runs took 3.47M together, all their later turns 5.66M in 105 messages. One agent took a third
@@ -332,6 +346,7 @@ million weighted tokens):
 | 06:42 | 26 (and TLS-144, TLS-164, TLS-119, DOC-009, DOC-010, DOC-011, DOC-012, DOC-013, DOC-015: each built, read by a reviewer that did not build it, and found ready by QA on the merged state) | 73: the 64, and 9 that QA found on the merged state with a run or a quote and that a second agent confirmed when it accepted the fix (the probe's script passed a seat whose search had answered with an error, and a withheld name in another spelling: TLS-164; the workflow's test passed plain edits of the workflow: TLS-119; in the engineer's guides: the evidence check's output and scope as they were before TLS-125, a false cause for a refused push, a routine step that could write over a stored record, the missing list of what stays closed without the owner; in the student's pages: a slot that only an ended session frees, and the workflow called shorter than the table). Counted with care: the other must-fix points of the same QA looks are not counted one by one, and what a reviewer found before a merge is part of that change, not a finding | 89.17M | 1.1 (99 / 89.17); changes alone: 0.29 |
 | 07:33 | 28 (and TLS-142, the seat probe with its one run and result; TLS-114, the check machines' tooling and order of events: builder, reviewer and QA agree on its last commit). Merged and reviewed but not counted: TLS-147 (QA: the code is ready, seven sentences of its documents were wrong) and DOC-014 (QA: not ready) | 79: the 73; 4 of the four group audits' findings that their verifiers confirmed in full and that are a ticket or an entry of `risks.md` (a caretaker machine can move `dev`: path 3; a plain cloud session is offered the session tools: path 12; a verdict is a typed line that names no commit: TLS-171; the orchestrator's own changes have no reader: DOC-008); and 2 that a reviewer or QA found in merged or built work and that a second agent confirmed when it accepted the fix (a given-up candidate could not free its slots: TLS-114; a record left in the folder outranked a real failed run: TLS-147). Not counted: 12 findings of the group audits confirmed only in part, 6 confirmed in full that are neither a ticket nor an entry of the register yet, 10 points the verifiers added, and the cost script's double count, which the orchestrator measured and nobody else has confirmed | 110.12M (each message once) | 0.97 (107 / 110.12); changes alone: 0.25. With the earlier rows counted the same way: 04:27 2.4, 04:49 1.9, 05:32 1.5, 06:06 1.1, 06:42 1.2 (99 / 85.80) |
 | 08:14 | 34 (and TLS-147, DOC-014, TLS-115, TLS-116, DOC-016, DOC-017: each built by one agent, read by a reviewer that did not build it, and found ready by QA on the merged state). Merged and reviewed but not counted: TLS-120 (QA is reading it) | 85: the 79, and 6 that a reviewer or QA found in built or merged work and that a second agent confirmed, by accepting the fix or by finding the same on its own: seven wrong sentences in the documents the orchestrator applied with TLS-147 (QA; a reviewer and QA read the correction); three faults in the orchestrator's wording and instructions for the four guides (QA of DOC-014; another writer fixed them, the reviewer and QA's third look confirmed); the tools check not asked for files it reads by path (the first reviewer of TLS-120; another coder fixed it and a second reviewer confirmed); the settings check not asked for files it scans (both reviewers of TLS-120: TLS-174); a committed local settings file or a role file's own permission mode passes the settings rule (the reviewer and QA of TLS-115, each on its own: TLS-175); the hook's line changes one exit code and misreads other spellings of the path (the reviewer and QA of TLS-116, each on its own: TLS-176). Not counted: the reviewer's findings on the diagrams, which the same reviewer confirmed as fixed; the points QA left for DOC-018 | 123.55M (each message once) | 0.96 (119 / 123.55); changes alone: 0.28 |
+| 08:44 | 35 (and TLS-120: built by one coder, fixed by another, read by two reviewers, found ready by QA on the merged state). Built and accepted by their reviewers but not counted: TLS-145, TLS-168, TLS-169 (not merged, no QA yet) | 98: the 85, and 13 more. 11 are the must-fix points that two reviewers and a QA agent found in the orchestrator's own records at `ee0cb1bc` (three by the reviewer of the ledger, the plan and the handoff; eight by the reviewer of the registers and the test log, one of which QA found on its own too): each is corrected, and each is confirmed as fixed at `9572a4ad` by an agent that did not find it, or was found by two agents each on its own (DOC-008's Log). Three of the eleven are wrong counts in a record and weigh little; the others are false statements, the heaviest that the handoff would have pushed `master` at each landing against the owner's O1. One is the cost script's double count, which the orchestrator measured and the builder and the reviewer of TLS-168 have now each confirmed on the real records (162 messages in 17 files). One is QA's of TLS-120: the setup script asks for no `orchestrator-tests` although a test there reads it, which the orchestrator confirmed by command (TLS-174). Not counted: the nine smaller points of the three readers' second look, which are corrected and not yet looked at again; the reviewers' notes on the three tool fixes, which are tickets (TLS-177 to TLS-180) and nobody else has confirmed | 132.27M (each message once) | 1.01 (133 / 132.27); changes alone: 0.26 |
 
 ## 9. Blocked, and what unblocks it
 
@@ -579,3 +594,22 @@ Times are UTC, Dec 30.
   same rule of three parties; no pause at the marks, a report at each, and the end planned at 90% of the
   estimate. Still closed: the ten tickets that need a yes of their own, anything that touches a frozen surface,
   players, the simulator, a release.
+- 08:42 to 08:44: the three readers looked again at these records at `9572a4ad` (1.07M together). QA: ready, all
+  of its points and the reviewers' ten fixed. The two reviewers: fix, small. Nine points between the three, two
+  of them found twice: this section's paragraph on O24 left out "started nothing else"; the handoff still said
+  the orchestrator stops and asks at the marks; the handoff called TLS-145 and TLS-168 accepted before their
+  Logs held the reviewers' lines; two rows of the registry counted their approved tickets wrong; two ticket
+  counts in the registry were old; the test log gave the builder of TLS-120 the fixer's 413 tests (it had 412);
+  and the probe session's 1.60M named a file that does not hold it.
+- 08:43:44: the owner's second reading, sent with the product's `/usage` word: "Just crossed 24% so you can
+  compare to the 20% usage, I will run it one more time in a few hours then you should be able to calculate
+  usage yourself correct". Tenth count at 08:44: 132.27M. One percent of the week is about 10M of this count,
+  not 4.5M (section 8).
+- 08:46: the probe session's own result record read (read only) and stored as
+  `evidence/probe-session-usage.json`: 1,519,129 weighted, 1,607,365 with the one-hour cache at 2.
+- By 08:55: the second wave's results recorded. TLS-145, TLS-168 and TLS-169 are built and each is accepted by
+  its reviewer (their Logs hold the builders' and the reviewers' own lines); none is merged. TLS-169 does not
+  meet the third line of its "Accepted when" (the sort still reads the gate's wording, under a test): the line
+  is not waived, it is TLS-177. A second coder puts two sentences of TLS-169 right. Four follow-up tickets
+  filed from the three reviews (`agents/tickets/proposals/audit-dec30-o.md`): TLS-177 to TLS-180; TLS-180 (what
+  a recorded yes holds still, and how a yes is taken back) needs the owner's yes.

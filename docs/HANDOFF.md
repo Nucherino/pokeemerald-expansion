@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 08:40 UTC): the owner's audit of Dec 30 is running on the branch
+**Start here (Dec 30, 08:55 UTC): the owner's audit of Dec 30 is running on the branch
 `claude/nifty-ramanujan-kb2tzk`. Nothing of it is on `dev` or `master` yet. One paid thing beyond the session's
 own agents has run, on the owner's yes of Dec 30: one cloud session that started every seat once and asked which
 tools it was offered (the seat probe; it is ended). No check machine, no player and no simulator job has been
@@ -50,28 +50,28 @@ started.**
   rows in
   `docs/README.md` and one pass over both sets with every shown output run again (DOC-018, whose Log holds every
   wording point the reviewers and QA left).
-- **What the owner approved for the audit** (the ledger's section 4 has the words). The work goes to `dev`
-  after review, QA and the gate's checks on this machine; `dev` goes to `master` once, at the end, only when all
-  19 checks have real passing records (O1). Up to five cloud machines that run scripts only may play parts of
-  the story check until Dec 31, 19:00 UTC: the first one as a test, once the split check is on `dev`, and the
-  other four only if its record passed on the same ROM and it started nothing but its job (O19, O24). One fresh
-  session may start every seat once (done). Both `fleet.sh play` rules leave the settings and none is added
-  (done, TLS-115). The audit builds the tickets that stood approved when the owner was asked at 06:58 UTC: 23 by
-  the board, "all 22" in the question's words (the ledger's note on O22); 19 of them are open. Three more were
-  approved by the orchestrator after the question, as tool fixes (TLS-168, TLS-169, TLS-173); two of them are
-  being built, and the owner said at about 08:37 UTC that both stay (O26). After the approved tickets the
-  proposed tool fixes and documents that need no yes of the owner's are built too, under the same rule of three
-  parties (O27). The stop at 40% of the week is lifted since about 08:27 UTC: the whole week may be used (O25),
-  with no pause at the marks, a report at each, and the end planned at 90% of the orchestrator's estimate (O28).
-  That is the budget only. Not approved: a simulator job (its exact request comes later), players, a release,
-  GitHub's checks, the ten tickets that need a yes of their own, and any change of a frozen file.
+- **What the owner approved for the audit** (the ledger's section 4 has the words). The work goes to `dev` after
+  review, QA and the gate's checks on this machine; `dev` goes to `master` once, at the end, only when all 19
+  checks have real passing records (O1). Up to five cloud machines that run scripts only may play parts of the
+  story check until Dec 31, 19:00 UTC: the first one as a test, once the split check is on `dev`, and the other
+  four only if its record passed on the same ROM and it started nothing but its job (O19, O24). One fresh session
+  may start every seat once (done). Both `fleet.sh play` rules leave the settings and none is added (done,
+  TLS-115). The audit builds the tickets that stood approved when the owner was asked at 06:58 UTC: 23 by the
+  board, "all 22" in the question's words (the ledger's note on O22); 19 of them are open. Three more were approved
+  by the orchestrator after the question, as tool fixes (TLS-168, TLS-169, TLS-173); two of them are being built,
+  and the owner said at about 08:37 UTC that both stay (O26). After the approved tickets the proposed tool fixes
+  and documents that need no yes of the owner's are built too, under the same rule of three parties (O27). The stop
+  at 40% of the week is lifted since about 08:27 UTC: the whole week may be used (O25), with no pause at the marks,
+  a report at each, and the end planned at 90% of the orchestrator's estimate (O28). That is the budget only. Not
+  approved: a simulator job (its exact request comes later), players, a release, GitHub's checks, the tickets that
+  need a yes of their own (ten when the owner was asked; TLS-180 since), and any change of a frozen file.
 - **The spending approval (TLS-108).** On the audit's branch `spending.approved` is true and covers script-only
   check jobs only (since TLS-114 also the kind `gate-part`: one part of a check through `pre_push.py`), on at most
-  five machines, until Dec 31 19:00 UTC, with marks at 150, 300 and 450 million weighted tokens, where the
-  orchestrator stops and asks. The queue holds every other job that costs tokens, players and pool simulator jobs
-  included. A simulator job on the orchestrator's own machine costs no tokens, so the approval does not bind it:
-  it is held by its own dated yes of the owner alone. On `dev` the approval is still false until the first
-  landing: until then no pool job runs.
+  five machines, until Dec 31 19:00 UTC, with marks at 150, 300 and 450 million weighted tokens. At a mark the
+  orchestrator tells the owner and carries on (O28; until then it stopped and asked). The queue holds every other
+  job that costs tokens, players and pool simulator jobs included. A simulator job on the orchestrator's own
+  machine costs no tokens, so the approval does not bind it: it is held by its own dated yes of the owner alone. On
+  `dev` the approval is still false until the first landing: until then no pool job runs.
 - **Landings.** `dev` takes two; `master` takes `dev` once, at the end (O1). The first landing on `dev` takes
   everything that is merged, reviewed and found ready by QA: one whole run of the 19 checks at the landing commit
   in a worktree of its own (about two hours, and nothing else builds meanwhile), the three guard words a QA agent
@@ -81,26 +81,32 @@ started.**
   word for the guarded files of the whole change: the gate takes one word for each list of paths. From 06:45 to
   08:35 UTC this file said `master` would be pushed at each landing; that went against O1 and was corrected
   before any push.
-- **Being checked now.** Three agents that wrote none of it read the orchestrator's own records (DOC-008) at
-  08:21 UTC: two reviewers said fix and QA said not ready (the points are in the ledger's log). They are
-  corrected in this commit and go back to the same three. Three coders build the next tool fixes, each in a
-  worktree of its own: the cost count that takes a message twice (TLS-168) and the ticket tool's two gaps
-  (TLS-145) are built and accepted by their reviewers; the check machines' later records (TLS-169) are being
-  built. None of the three is merged.
+- **Being checked now.** The three agents that wrote none of the orchestrator's own records (DOC-008) read them
+  twice. At 08:43 UTC, on the corrected records: QA says ready; the two reviewers found nine small points more
+  (the ledger's log, 08:42). Those are corrected in this commit and shown to the three once more. The second
+  wave's three tool fixes are built, each in a worktree of its own, and each is accepted by its reviewer (their
+  Logs hold the lines): the cost count that took a message twice (TLS-168), the ticket tool's two gaps (TLS-145)
+  and the check machines' later records (TLS-169). In TLS-169 a second coder puts two sentences right, and one
+  line of its "Accepted when" is not met: the sort still reads the gate's wording, under a test, and the line is
+  a ticket of its own (TLS-177). None of the three is merged: they are merged after the first landing's
+  candidate is fixed, and QA reads them then. Four follow-up tickets came from their reviews (TLS-177 to
+  TLS-180); TLS-180 needs the owner's yes.
 - **Next.** The first landing on `dev`, when the three have confirmed the corrections. Then the approved tickets
   in waves of at most three coders, check machine 1 with one part as the test and four more after it (the order
   of events is in `docs/WORKFLOWS.md`, "Which checks for which change"), the documents' last pass, the second
   landing, `master`, and the audit's report.
-- **What it has cost.** 129.5 million weighted tokens at 08:34 UTC, each message counted once (the ledger,
-  section 8; at 08:27: the orchestrator 40.7 million, 195 agents 86.3 million, the probe's session 1.6 million).
-  No mark is passed; the first is at 150 million. By the owner's one reading (20% of the week at 06:53 UTC) this
-  is about 28% [an estimate]. The stop at 40% no longer holds (O25); the orchestrator plans to end by 90% of its
-  estimate of the week, about 405 million of this count (O28), and has asked for a second reading.
-- **Waiting for the owner** (none of it stops the work above): a second reading of the week's usage; what the
-  three leads and the four groups ask
+- **What it has cost.** 132.3 million weighted tokens at 08:44 UTC, each message counted once (the ledger,
+  section 8: the orchestrator 42.9 million, 196 agents 87.8 million, the probe's session 1.6 million). No mark is
+  passed; the first is at 150 million. The owner read the week's usage twice: 20% at 06:53 UTC and 24% at 08:44
+  UTC. By the two, one percent of the week is about 10 million of this count (8 to 13), and the session uses
+  about 2 percent of the week an hour [an estimate]; the figure from the first reading alone, 4.5 million a
+  percent, was too cautious. The stop at 40% no longer holds (O25); the orchestrator plans to end by 90% of the
+  week, about 660 million of this count at the cautious end (O28).
+- **Waiting for the owner** (none of it stops the work above): a third reading of the week's usage in a few hours
+  (the owner's word), and when the week's count starts again; what the three leads and the four groups ask
   (`audit/leads.json` and `audit/groups.json`, `for_the_owner`), the tickets that need a yes (TLS-130, TLS-131,
-  TLS-132, TLS-136, TLS-156 to TLS-160, TLS-172), the hook's line in the stored cloud environment (TLS-116), and
-  later the exact request for one simulator job.
+  TLS-132, TLS-136, TLS-156 to TLS-160, TLS-172, TLS-180), the hook's line in the stored cloud environment
+  (TLS-116), and later the exact request for one simulator job.
 
 **Before that (Dec 30, 03:00 UTC): phases 2 to 5 of the owner's directive are in `dev` and on `master`, on the
 owner's word of Dec 30. Nothing paid was started. The owner means to delete every branch but `master`.**
