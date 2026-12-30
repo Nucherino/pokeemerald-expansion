@@ -26,24 +26,29 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 |---|---|---|---|
 | Owner | the person | decides what the game should be; starts rounds; says yes to balance, story, wild lists, new art, redesigns | |
 | Orchestrator | the main Claude session | starts every agent (leads, inspectors, coders), reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
-| Team lead | `team-lead`: Sonnet, medium effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them) | changes the game, starts players or other agents, runs `ticket.py` |
+| Team lead | `team-lead`: Fable, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them) | changes the game, starts players or other agents, runs `ticket.py` |
+| Analyst | `analyst`: Sonnet, high effort; some seats differ ("The seats") | analyses stored evidence for one team, returns findings and proposals | changes anything, starts a simulator run or a player |
+| Artist | `artist`: Sonnet, high effort; the art director differs ("The seats") | proposes and validates art | puts new art into the game |
 | Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead (the orchestrator starts it), returns a short list | files tickets itself |
 | Coder | `coder`: Sonnet, high effort | builds one small or normal ticket and runs its checks | commits to `dev` or `master` |
 | Senior coder | `senior-coder`: Opus, medium effort | builds a hard ticket, or one a coder could not finish | |
-| Doc-keeper | `doc-keeper`: Sonnet, medium effort | fixes documents after a merge | changes the game |
+| Doc-keeper | `doc-keeper`: Haiku, medium effort; more for the architecture's documents ("The seats") | fixes documents after a merge | changes the game |
 | Code reviewer | `code-reviewer`: Sonnet, medium effort | reads one change it did not build against its ticket, tries to make it fail, reports findings | changes or approves anything |
 | QA | `qa-release`: Sonnet, high effort | checks merged work it neither built nor reviewed, in a checkout of its own; runs the checks again | commits to the branch the work is on |
 | Player | Haiku, high effort, started by `agents/players/playthrough.py` | plays like a person and reports through the `bug` tool | reads the code |
 
 The roles are defined in [`.claude/agents/`](../../.claude/agents), and
-[`agents/config/models.yaml`](../config/models.yaml) lists every seat with its model and effort as they are today,
-the players, the interviewer and the machines' sessions included. `check_config.py` fails when a role file, a
-launcher's own default, the file's two entries for one seat or this table disagree, or when a launcher sets a model
-in a second way; it reads files, so it does not see a model given on a command line or by a job. The seats the owner proposed on Dec 29 are in
-`agents/config/models.proposed.yaml` and two drafted role files in `agents/config/proposed-roles/`: not in force
-until the owner decides (D4). Claude Code reads the role files when a session starts; in a
-session that does not list them, start a general-purpose agent with the role file's text as its brief and the role's
-model and effort. Such an agent is not held by the role file's header: it is offered the tools that start cloud
+[`agents/config/models.yaml`](../config/models.yaml) holds the seats in force (the owner's table, decided Dec 30):
+every seat with its model and effort, the role file that serves it, and the launchers' own defaults. "The seats"
+below says the same. A role file has one model and one effort: it carries the setting most of its seats have, and
+where a seat's own differs the orchestrator gives the seat's model and effort at each start. `check_config.py` fails
+when a role file, a seat's launcher or a table here says something else, when a seat has no role file and is not one
+of those listed without, or when a launcher sets a model in a second way; it reads files, so it does not see a model
+given on a command line, by a job or at an agent's start. `playthrough.py` run by hand keeps a default of its own
+(Sonnet at low effort); rounds are started through `batch.sh`. Claude Code reads the role files when a session
+starts; in a session that began before a role file existed, start a general-purpose agent with the file's text as its
+brief and the seat's model and effort (a session that began before a file changed gives them at the start too).
+Such an agent is not held by the role file's header: it is offered the tools that start cloud
 sessions and scheduled tasks, which every role file withholds
 (`python3 agents/orchestrator/check_config.py`). Only the orchestrator starts those; say so in the brief.
 
@@ -73,6 +78,28 @@ for second tries, where one right answer is cheaper than three wrong ones. This 
 the orchestrator reads each ticket's tokens from its agents' own records with
 `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` (builder, reviewer and fixer together; tickets from
 before Dec 29 have a coder's own number or none), and the rule changes when the numbers say so.
+
+### The seats
+
+| Seats | Runs with | Role file |
+|---|---|---|
+| balance.lead, player-experience.lead, art.lead, engineering.lead | Fable, high effort | `team-lead` |
+| balance.research-lead, player-experience.research-lead, engineering.architect | Fable, high effort | `analyst` |
+| balance.simulation-analyst | Fable, medium effort | `analyst` |
+| balance.encounter-analyst, balance.experiment-analyst, player-experience.playtest-coordinator, player-experience.research-analyst | Sonnet, high effort | `analyst` |
+| art.art-director | Fable, high effort | `artist` |
+| art.sprite-artist, art.animation-artist, art.environment-artist | Sonnet, high effort | `artist` |
+| art.visual-qa | Sonnet, low effort | `inspector` |
+| engineering.gameplay-programmer, engineering.infrastructure-programmer, engineering.graphics-programmer | Sonnet, high effort | `coder` |
+| engineering.senior-coder | Opus, medium effort | `senior-coder` |
+| engineering.code-reviewer | Sonnet, medium effort | `code-reviewer` |
+| documentation-routine | Haiku, medium effort | `doc-keeper` |
+| documentation-architectural | Sonnet, high effort | `doc-keeper` |
+| qa-release | Sonnet, high effort | `qa-release` |
+| orchestrator | Fable, session effort | none |
+| player-experience.player | Haiku, high effort | none |
+| player-experience.interviewer | Haiku, medium effort | none |
+| caretaker | Haiku, medium effort | none |
 
 ## A round
 

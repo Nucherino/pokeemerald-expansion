@@ -10,13 +10,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-118](open/TLS-118-master-and-dev-refuse-a-force-push-and-a.md) | tools | engineering | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | high | 1 | small | **yes** 2026-12-30 | owner | orchestrator |
 | [DOC-007](open/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 
-## Implementing (4)
+## Testing (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-109](open/TLS-109-the-seats-the-owner-proposed-on-dec-29-a.md) | tools | engineering | The seats the owner proposed on Dec 29 are in force (decision D4) | high | 1 | normal | **yes** 2026-12-30 | coder-3 | code-reviewer |
+
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-139](open/TLS-139-the-ticket-tests-judge-the-real-tickets.md) | tools | engineering | The ticket tests judge the real tickets by the day the tests were written | blocker | 2 | small |  | coder-4 |  |
 | [TLS-108](open/TLS-108-the-spending-approval-says-what-it-cover.md) | tools | engineering | The spending approval says what it covers, and the scripts hold to it | high | 1 | normal | **yes** 2026-12-30 | coder-2 |  |
-| [TLS-109](open/TLS-109-the-seats-the-owner-proposed-on-dec-29-a.md) | tools | engineering | The seats the owner proposed on Dec 29 are in force (decision D4) | high | 1 | normal | **yes** 2026-12-30 | coder-3 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
 ## Approved (17)

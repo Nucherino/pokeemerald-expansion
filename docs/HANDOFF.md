@@ -107,8 +107,8 @@ owner's word of Dec 30. Nothing paid was started. The owner means to delete ever
 - **Waiting for the owner** (`agents/results/audit-delta.md`, section 8). D1: rounds and cost (four teams side by
   side; players only on the owner's word; simulator time on idle machines from an approved list, **and its
   limit**; a nightly run on GitHub). D3: GitHub's checks have not run since Dec 25 and neither `master` nor `dev`
-  is protected; both are settings only the owner can see and change. D4: the models and efforts of the directive's
-  table (today's real settings stay until the yes). D5: nothing paid without a yes: starting each seat once, a real
+  is protected; both are settings only the owner can see and change. D4 is closed (Dec 30): the owner's table of
+  seats is in force in `agents/config/models.yaml` (TLS-109). D5: nothing paid without a yes: starting each seat once, a real
   machine, the four teams' round, players. D6: what a pool machine may run unasked (and today's unasked command,
   `fleet.sh play`, is allowed in every session of the project and passes values on unchecked). D8: does the owner
   have a copy of round 5's games? D9: where a fixed copy of the emulator may be kept. Closed by the directive: D2

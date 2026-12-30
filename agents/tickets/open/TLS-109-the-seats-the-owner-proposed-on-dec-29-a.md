@@ -3,7 +3,7 @@ id: TLS-109
 team: tools
 owner_team: engineering
 title: The seats the owner proposed on Dec 29 are in force (decision D4)
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/config/models.proposed.yaml; agents/results/audit-dec30/ledger.
 depends_on: -
 paths: agents/config/models.yaml, agents/config/models.proposed.yaml, agents/config/proposed-roles/, .claude/agents/, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md, agents/players/interview.py
 assignee: coder-3
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -63,3 +63,8 @@ they do not; nothing reads or mentions the proposed file any more.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: assignee set to 'coder-3' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, coder-3: built in its own worktree (commit 825be471 on the ticket's branch): the owner's seats are in force in models.yaml (29 seats, each [model, effort]; the role files that serve them; the seats without one; the launchers), the role files (team-lead Fable high, doc-keeper Haiku medium, new analyst and artist), the interviewer (Haiku medium), check_config.py and the teams guide's two tables; the proposed table and the draft folder are deleted. tools_check and docs_check pass; test_check_config 20 tests pass; check_config printed 2 faults, both for a sentence of agents/README.md outside the ticket's paths
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, code-reviewer: review of 825be471: FIX. Must fix: agents/README.md line 13 still names the retired proposed table and folder, so check_config.py prints 2 faults. Should fix: docs/HANDOFF.md still lists D4 as waiting. Notes: a launcher is compared only when a seat without a role file names it; only the first section 'The seats' of the guide is read; a seat can be moved to no_role_file and then no role file's header holds it. A second coder could change nothing: every finding is in a file outside the ticket's paths
+- 2026-12-30, orchestrator: the orchestrator put the reviewer's two fixes in with the merge commit, as the documents' text (agents/README.md row config/, docs/HANDOFF.md D4, the header of agents/config/questions.proposed.yaml, the role-file row of docs/WORKFLOWS.md). On the merged tree: check_config.py 0 faults, test_check_config 20 tests OK, tools_check OK, docs_check clean. A reviewer that wrote none of it reads the merged commit before this ticket closes

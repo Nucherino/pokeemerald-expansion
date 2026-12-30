@@ -1,6 +1,6 @@
 ---
 name: artist
-description: NOT IN FORCE (a draft; see README.md beside it). Proposes and technically validates art for one seat of the Art team (direction, sprites, animation, environments). It cannot authorize new game art.
+description: Proposes and technically validates art for one seat of the Art team (direction, sprites, animation, environments). It cannot authorize new game art. Give it its seat, and the seat's own model and effort where `agents/config/models.yaml` differs from this file.
 model: sonnet
 effort: high
 maxTurns: 80

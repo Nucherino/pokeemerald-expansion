@@ -98,104 +98,155 @@ class Seats(unittest.TestCase):
     def test_the_copy_as_it_is(self) -> None:
         self.assertEqual(self.faults(), [])
 
-    def test_one_thing_changed_by_hand(self) -> None:
-        for file, old, new, said in (
-                (".claude/agents/coder.md", "model: sonnet", "model: opus", ".claude/agents/coder.md: model is 'opus', and models.yaml says 'sonnet'"),
-                (".claude/agents/team-lead.md", "effort: medium", "effort: high", ".claude/agents/team-lead.md: effort is 'high'"),
-                (".claude/agents/inspector.md", "maxTurns: 30", "maxTurns: 300", ".claude/agents/inspector.md: maxTurns is '300'"),
-                ("agents/players/batch.sh", "--model ${MODEL:-haiku}", "--model ${MODEL:-sonnet}", "agents/players/batch.sh: its own model is 'haiku and sonnet', and models.yaml says 'haiku'"),
-                ("agents/players/batch.sh", "--effort ${EFFORT:-high}", "--effort ${EFFORT:-low}", "agents/players/batch.sh: its own effort is 'high and low'"),
-                ("agents/players/interview.py", '"--model", "sonnet"', '"--model", "haiku"', "agents/players/interview.py: its own model is 'haiku'"),
-                ("agents/players/playthrough.py", 'add_argument("--effort", default="low"', 'add_argument("--effort", default="high"',
-                 "agents/players/playthrough.py: its own effort is 'high'"),
-                ("agents/config/models.yaml", "    model: opus\n", "    model: fable\n", ".claude/agents/senior-coder.md: model is 'opus', and models.yaml says 'fable'"),
-                ("agents/config/models.yaml", "in_force: true", "in_force: false", "models.yaml cannot be used"),
-                ("agents/config/models.yaml", "  agents/players/interview.py:\n    seat: interviewer\n    model: sonnet\n    effort: low\n", "",
-                 "the launcher agents/players/interview.py carries a model of its own and is not listed"),
-                ("agents/config/models.proposed.yaml", "in_force: false", "in_force: true", "models.proposed.yaml: it must say in_force: false"),
-                ("agents/teams/README.md", "`coder`: Sonnet, high effort", "`coder`: Opus, high effort", "agents/teams/README.md: for the seat coder it says Opus, high, and models.yaml says Sonnet, high"),
-                ("agents/teams/README.md", "| Player | Haiku, high effort", "| Player | Sonnet, low effort", "agents/teams/README.md: for the seat player it says Sonnet, low, and models.yaml says Haiku, high")):
-            with self.subTest(file=file, new=new):
-                before = (self.root / file).read_text()
-                self.change(file, old, new)
-                faults = self.faults()
-                (self.root / file).write_text(before)
-                self.assertTrue(any(said in fault for fault in faults), faults)
-
-    def test_what_got_past_the_first_version(self) -> None:
-        """The reviewer's hand-made changes of Dec 29, each of which the rule then called 0 faults."""
-        player = "    launcher: agents/players/batch.sh\n    model: haiku\n    effort: high\n"
-        listed = "  agents/players/batch.sh:\n    seat: player\n    model: haiku\n"
-        add = lambda text: (lambda before: before + text)  # noqa: E731
-        swap = lambda old, new: (lambda before: self.swapped(before, old, new))  # noqa: E731
-        for file, change, said in (
-                ("agents/config/models.yaml", swap(player, player.replace("haiku", "sonnet").replace("high", "medium")),
-                 "the seat player says sonnet, medium, and its launcher agents/players/batch.sh is listed with haiku, high"),
-                ("agents/config/models.yaml", swap("    launcher: agents/players/interview.py\n    model: sonnet\n", "    launcher: agents/players/interview.py\n    model: opus\n"),
-                 "the seat interviewer says opus, low, and its launcher agents/players/interview.py is listed with sonnet, low"),
-                ("agents/config/models.yaml", swap(listed, listed.replace("haiku", "opus")),
-                 "the seat player says haiku, high, and its launcher agents/players/batch.sh is listed with opus, high"),
-                ("agents/config/models.yaml", swap("    launcher: agents/players/batch.sh\n", "    launcher: agents/players/keep.sh\n"),
-                 "the seat player names the launcher agents/players/keep.sh, which is not listed for it"),
-                ("agents/config/models.yaml", swap("seats:\n", "seats:\n  shadow:\n    role_file: .claude/agents/coder.md\n    model: opus\n    effort: high\n    max_turns: 150\n"),
-                 "the seats shadow and coder name one role file: .claude/agents/coder.md"),
-                ("agents/players/batch.sh", lambda before: before.replace("--tag ${TAG:-high}", "--tag ${TAG:-high} --model opus"),
-                 "agents/players/batch.sh: its model is set in a way this check does not know"),
-                ("agents/players/batch.sh", add("MODEL=opus\n"), "agents/players/batch.sh: a line sets MODEL or EFFORT itself: MODEL=opus"),
-                ("agents/players/fleet.sh", add("    export EFFORT=low\n"), "agents/players/fleet.sh: a line sets MODEL or EFFORT itself: export EFFORT=low"),
-                ("agents/players/interview.py", add('more = ["--model", "opus"]\n'), "agents/players/interview.py: its own model is 'opus and sonnet'"),
-                ("agents/players/playthrough.py", add('command += ["--model", "opus"]\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
-                (".claude/agents/coder.md", swap("model: sonnet\n", "model: opus\nmodel: sonnet\n"), ".claude/agents/coder.md: its header says model 2 times, not once"),
-                ("agents/teams/README.md", add("| Second coder | `coder`: Opus, high effort | | |\n"),
-                 "agents/teams/README.md: for the seat coder it says Opus, high and Sonnet, high, and models.yaml says Sonnet, high"),
-                ("agents/mcp/reads_it.py", add("open('agents/config/models.proposed.yaml')\n"), "agents/mcp/reads_it.py: it names models.proposed.yaml"),
-                (".claude/settings.local.json", add('{"env": {"SEATS": "agents/config/models.proposed.yaml"}}\n'), ".claude/settings.local.json: it names models.proposed.yaml")):
+    def assert_each(self, cases: tuple) -> None:
+        """Each (file, change, words): the file is changed by hand, one fault says the words, and the file is put back."""
+        for file, change, said in cases:
             with self.subTest(file=file, said=said):
                 path = self.root / file
                 before = path.read_text() if path.exists() else None
+                made = [folder for folder in path.parents if not folder.exists()]  # deepest first
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(change(before or ""))
                 faults = self.faults()
                 path.write_text(before) if before is not None else path.unlink()
+                for folder in made:  # an empty folder left behind would still count as the thing being there
+                    folder.rmdir()
                 self.assertTrue(any(said in fault for fault in faults), faults)
         self.assertEqual(self.faults(), [])
 
+    def swap(self, old: str, new: str):
+        return lambda before: self.swapped(before, old, new)
+
+    @staticmethod
+    def add(text: str):
+        return lambda before: before + text
+
+    def test_a_role_file_with_another_setting(self) -> None:
+        """A header that says other than its seats allow, and a table that lets a role file say other than most of them."""
+        swap = self.swap
+        self.assert_each((
+            (".claude/agents/coder.md", swap("model: sonnet", "model: opus"), ".claude/agents/coder.md: model is 'opus', and models.yaml says 'sonnet'"),
+            (".claude/agents/team-lead.md", swap("effort: high", "effort: medium"), ".claude/agents/team-lead.md: effort is 'medium'"),
+            (".claude/agents/doc-keeper.md", swap("model: haiku", "model: opus"), ".claude/agents/doc-keeper.md: model is 'opus', and models.yaml says 'haiku'"),
+            (".claude/agents/inspector.md", swap("maxTurns: 30", "maxTurns: 300"), ".claude/agents/inspector.md: maxTurns is '300'"),
+            ("agents/config/models.yaml", swap("    model: opus\n", "    model: fable\n"), ".claude/agents/senior-coder.md: model is 'opus', and models.yaml says 'fable'"),
+            ("agents/config/models.yaml", swap("    model: opus\n", "    model: fable\n"),
+             "the role file .claude/agents/senior-coder.md says fable, medium, and most of its seats have opus, medium"),
+            ("agents/config/models.yaml", swap("engineering.senior-coder: [opus, medium]", "engineering.senior-coder: [fable, medium]"),
+             "the role file .claude/agents/senior-coder.md says opus, medium, and most of its seats have fable, medium"),
+            # two seats, one each: the one listed first counts
+            ("agents/config/models.yaml", swap("    model: haiku\n    effort: medium\n    max_turns: 60\n", "    model: sonnet\n    effort: high\n    max_turns: 60\n"),
+             "the role file .claude/agents/doc-keeper.md says sonnet, high, and most of its seats have haiku, medium")))
+
+    def test_a_seat_without_a_role_file(self) -> None:
+        swap = self.swap
+        self.assert_each((
+            ("agents/config/models.yaml", swap("seats:\n  balance.lead", "seats:\n  art.new-artist: [sonnet, high]\n  balance.lead"),
+             "the seat art.new-artist has no role file and is not listed under no_role_file"),
+            ("agents/config/models.yaml", swap(", engineering.architect]", "]"), "the seat engineering.architect has no role file"),
+            ("agents/config/models.yaml", swap("  caretaker:                #", "  caretakers:                #"), "the seat caretaker has no role file"),
+            ("agents/config/models.yaml", swap("seats: [art.visual-qa]", "seats: [art.visual-qa, engineering.senior-coder]"),
+             "the seat engineering.senior-coder is served 2 times, not once"),
+            ("agents/config/models.yaml", swap("seats: [art.visual-qa]", "seats: [art.visual-qa, art.ghost]"), "art.ghost is given a role file or listed without one, and is not a seat"),
+            ("agents/config/models.yaml", swap("seats: [qa-release]", "seats: []"), "the role file .claude/agents/qa-release.md serves no seat"),
+            ("agents/config/models.yaml", swap("  qa-release: [sonnet, high]\n", "  qa-release: sonnet\n"), "models.yaml cannot be used")))
+
+    def test_the_guides_tables(self) -> None:
+        swap, add, guide = self.swap, self.add, "agents/teams/README.md"
+        director = "| art.art-director | Fable, high effort | `artist` |\n"
+        self.assert_each((
+            (guide, swap("`coder`: Sonnet, high effort", "`coder`: Opus, high effort"), "for the role coder it says Opus, high, and models.yaml says Sonnet, high"),
+            (guide, swap("`analyst`: Sonnet, high effort", "`analyst`: Fable, high effort"), "for the role analyst it says Fable, high"),
+            (guide, swap("| Player | Haiku, high effort", "| Player | Sonnet, low effort"), "for the role player it says Sonnet, low, and models.yaml says Haiku, high"),
+            (guide, swap(director, director.replace("Fable", "Sonnet")), "under The seats, art.art-director is Sonnet, high, artist, and models.yaml says Fable, high, artist"),
+            (guide, swap(director, director.replace("high", "medium")), "under The seats, art.art-director is Fable, medium"),
+            (guide, swap(director, director.replace("`artist`", "`coder`")), "under The seats, art.art-director is Fable, high, coder"),
+            (guide, swap(director, ""), "the seat art.art-director is listed 0 times, not once"),
+            (guide, swap(director, director * 2), "the seat art.art-director is listed 2 times, not once"),
+            (guide, swap(director, director.replace("art.art-director", "art.ghost")), "it names art.ghost, which is not a seat in models.yaml"),
+            (guide, swap(director, director.replace("Fable, high effort", "Fable at high effort")), "a line of the table under The seats cannot be read"),
+            (guide, swap("### The seats\n", "### Seats\n"), "the seat balance.lead is listed 0 times, not once"),
+            (guide, add("| Second coder | `coder`: Opus, high effort | | |\n"), "for the role coder it says Opus, high and Sonnet, high, and models.yaml says Sonnet, high"),
+            (guide, add("| Planner | `planner`: Opus, high effort | | |\n"), "it gives a model and an effort for planner, which is not a role file in models.yaml"),
+            (guide, add("| Coder | `coder`: opus at high effort | | |\n"), "1 of its lines about the role coder do not give its model and effort as `Model, effort effort`"),
+            (guide, add("| Player | Opus at max effort | | |\n"), "1 of its lines about the role player do not give its model and effort")))
+
+    def test_the_launchers(self) -> None:
+        swap, settings = self.swap, "agents/config/models.yaml"
+        batch, interview, through = ("agents/players/batch.sh", "agents/players/interview.py", "agents/players/playthrough.py")
+        listed = "  agents/players/batch.sh:\n    seat: player-experience.player\n    model: haiku\n"
+        self.assert_each((
+            (batch, swap("--model ${MODEL:-haiku}", "--model ${MODEL:-sonnet}"), "agents/players/batch.sh: its own model is 'haiku and sonnet', and models.yaml says 'haiku'"),
+            (batch, swap("--effort ${EFFORT:-high}", "--effort ${EFFORT:-low}"), "agents/players/batch.sh: its own effort is 'high and low'"),
+            (interview, swap('"--model", "haiku"', '"--model", "sonnet"'), "agents/players/interview.py: its own model is 'sonnet', and models.yaml says 'haiku'"),
+            (interview, swap('"CLAUDE_CODE_EFFORT_LEVEL": "medium"', '"CLAUDE_CODE_EFFORT_LEVEL": "low"'), "agents/players/interview.py: its own effort is 'low'"),
+            (through, swap('add_argument("--effort", default="low"', 'add_argument("--effort", default="high"'), "agents/players/playthrough.py: its own effort is 'high'"),
+            (settings, swap("  agents/players/interview.py:\n    seat: player-experience.interviewer\n    model: haiku\n    effort: medium\n", ""),
+             "the launcher agents/players/interview.py carries a model of its own and is not listed"),
+            (settings, swap("player-experience.player: [haiku, high]", "player-experience.player: [sonnet, medium]"),
+             "the seat player-experience.player says sonnet, medium, and its launcher agents/players/batch.sh is listed with haiku, high"),
+            (settings, swap("player-experience.interviewer: [haiku, medium]", "player-experience.interviewer: [opus, medium]"),
+             "the seat player-experience.interviewer says opus, medium, and its launcher agents/players/interview.py is listed with haiku, medium"),
+            (settings, swap(listed, listed.replace("haiku", "opus")),
+             "the seat player-experience.player says haiku, high, and its launcher agents/players/batch.sh is listed with opus, high"),
+            (settings, swap("    launcher: agents/players/batch.sh\n", "    launcher: agents/players/keep.sh\n"),
+             "the seat player-experience.player names the launcher agents/players/keep.sh, which is not listed for it"),
+            (settings, swap("in_force: true", "in_force: false"), "models.yaml cannot be used")))
+
+    def test_what_got_past_the_first_version(self) -> None:
+        """The reviewer's hand-made changes of Dec 29, each of which the rule then called 0 faults."""
+        swap, add = self.swap, self.add
+        self.assert_each((
+            ("agents/players/batch.sh", lambda before: before.replace("--tag ${TAG:-high}", "--tag ${TAG:-high} --model opus"),
+             "agents/players/batch.sh: its model is set in a way this check does not know"),
+            ("agents/players/batch.sh", add("MODEL=opus\n"), "agents/players/batch.sh: a line sets MODEL or EFFORT itself: MODEL=opus"),
+            ("agents/players/fleet.sh", add("    export EFFORT=low\n"), "agents/players/fleet.sh: a line sets MODEL or EFFORT itself: export EFFORT=low"),
+            ("agents/players/interview.py", add('more = ["--model", "opus"]\n'), "agents/players/interview.py: its own model is 'haiku and opus'"),
+            ("agents/players/playthrough.py", add('command += ["--model", "opus"]\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
+            (".claude/agents/coder.md", swap("model: sonnet\n", "model: opus\nmodel: sonnet\n"), ".claude/agents/coder.md: its header says model 2 times, not once")))
+
     def test_what_got_past_the_second_version(self) -> None:
         """More of the reviewer's hand-made changes, each called 0 faults until the rule knew them."""
-        add = lambda text: (lambda before: before + text)  # noqa: E731
+        add = self.add
         sets = "a line sets MODEL or EFFORT itself"
-        for file, change, said in (
-                ("agents/players/batch.sh", add(": ${MODEL:=opus}\n"), sets), ("agents/players/batch.sh", add('export X=1 "MODEL=opus"\n'), sets),
-                ("agents/players/batch.sh", add("read MODEL < /tmp/model\n"), sets), ("agents/players/batch.sh", add("read -r EFFORT\n"), sets),
-                ("agents/players/fleet.sh", add("declare -x MODEL=opus\n"), sets), ("agents/players/fleet.sh", add("export ANTHROPIC_MODEL=opus\n"), sets),
-                ("agents/players/fleet.sh", add("CLAUDE_CODE_EFFORT_LEVEL=max claude -p hi\n"), sets), ("agents/players/keep.sh", add("MODEL+=x\n"), sets),
-                ("agents/players/batch.sh", lambda before: before.replace("--tag ${TAG:-high}", "--tag ${TAG:-high} -m opus"), "agents/players/batch.sh: its model is set in a way this check does not know"),
-                ("agents/players/playthrough.py", add('args.model = "opus"\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
-                ("agents/players/playthrough.py", add('parser.set_defaults(model="opus")\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
-                ("agents/players/playthrough.py", add('os.environ["ANTHROPIC_MODEL"] = "opus"\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
-                ("agents/players/playthrough.py", add('args.effort = "max"\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
-                ("agents/players/playthrough.py", add('command += ["--effort=max"]\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
-                ("agents/players/interview.py", add('command += ["-m", "opus"]\n'), "agents/players/interview.py: its model is set in a way this check does not know"),
-                ("agents/players/interview.py", add('command += ["--model=opus"]\n'), "agents/players/interview.py: its model is set in a way this check does not know"),
-                ("agents/teams/README.md", add("| Analyst | `analyst`: Opus, high effort | | |\n"), "agents/teams/README.md: it gives a model and an effort for analyst, which is not a seat in models.yaml"),
-                ("agents/teams/README.md", add("| Coder | `coder`: opus at high effort | | |\n"), "agents/teams/README.md: 1 of its lines about the seat coder do not give its model and effort as `Model, effort effort`"),
-                ("agents/teams/README.md", add("| Player | Opus at max effort | | |\n"), "agents/teams/README.md: 1 of its lines about the seat player do not give its model and effort"),
-                ("agents/players/playthrough.py", add('os.environ["CLAUDE_CODE_EFFORT_LEVEL"] = "high"\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
-                ("agents/players/playthrough.py", add('os.putenv("CLAUDE_CODE_EFFORT_LEVEL", "max")\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
-                ("Makefile", add("SEATS := agents/config/models.proposed.yaml\n"), "Makefile: it names models.proposed.yaml"),
-                ("app/Makefile", add("SEATS := agents/config/models.proposed.yaml\n"), "app/Makefile: it names models.proposed.yaml"),
-                (".github/workflows/ci.yml", add("      run: cat agents/config/models.proposed.yaml\n"), ".github/workflows/ci.yml: it names models.proposed.yaml"),
-                ("start.sh", add("cat agents/config/models.proposed.yaml\n"), "start.sh: it names models.proposed.yaml"),
-                ("agents/config/seats.json", add('{"read": "models.proposed.yaml"}\n'), "agents/config/seats.json: it names models.proposed.yaml"),
-                ("agents/config/resources.yaml", add("# see models.proposed.yaml\n"), "agents/config/resources.yaml: it names models.proposed.yaml")):
-            with self.subTest(file=file, said=said):
-                path = self.root / file
-                before = path.read_text() if path.exists() else None
-                path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(change(before or ""))
-                faults = self.faults()
-                path.write_text(before) if before is not None else path.unlink()
-                self.assertTrue(any(said in fault for fault in faults), faults)
+        self.assert_each((
+            ("agents/players/batch.sh", add(": ${MODEL:=opus}\n"), sets), ("agents/players/batch.sh", add('export X=1 "MODEL=opus"\n'), sets),
+            ("agents/players/batch.sh", add("read MODEL < /tmp/model\n"), sets), ("agents/players/batch.sh", add("read -r EFFORT\n"), sets),
+            ("agents/players/fleet.sh", add("declare -x MODEL=opus\n"), sets), ("agents/players/fleet.sh", add("export ANTHROPIC_MODEL=opus\n"), sets),
+            ("agents/players/fleet.sh", add("CLAUDE_CODE_EFFORT_LEVEL=max claude -p hi\n"), sets), ("agents/players/keep.sh", add("MODEL+=x\n"), sets),
+            ("agents/players/batch.sh", lambda before: before.replace("--tag ${TAG:-high}", "--tag ${TAG:-high} -m opus"), "agents/players/batch.sh: its model is set in a way this check does not know"),
+            ("agents/players/playthrough.py", add('args.model = "opus"\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
+            ("agents/players/playthrough.py", add('parser.set_defaults(model="opus")\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
+            ("agents/players/playthrough.py", add('os.environ["ANTHROPIC_MODEL"] = "opus"\n'), "agents/players/playthrough.py: its model is set in a way this check does not know"),
+            ("agents/players/playthrough.py", add('args.effort = "max"\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
+            ("agents/players/playthrough.py", add('command += ["--effort=max"]\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
+            ("agents/players/interview.py", add('command += ["-m", "opus"]\n'), "agents/players/interview.py: its model is set in a way this check does not know"),
+            ("agents/players/interview.py", add('command += ["--model=opus"]\n'), "agents/players/interview.py: its model is set in a way this check does not know"),
+            ("agents/players/playthrough.py", add('os.environ["CLAUDE_CODE_EFFORT_LEVEL"] = "high"\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know"),
+            ("agents/players/playthrough.py", add('os.putenv("CLAUDE_CODE_EFFORT_LEVEL", "max")\n'), "agents/players/playthrough.py: its effort is set in a way this check does not know")))
+
+    def test_a_file_that_still_names_the_proposal(self) -> None:
+        """Scripts and documents alike, by the table's name and by the folder of its draft roles."""
+        add, table, drafts = self.add, "it names models.proposed", "it names proposed-roles"
+        said = add("See agents/config/models.proposed.yaml.\n")
+        self.assert_each((
+            ("agents/mcp/reads_it.py", add("open('agents/config/models.proposed.yaml')\n"), "agents/mcp/reads_it.py: " + table),
+            (".claude/settings.local.json", add('{"env": {"SEATS": "agents/config/models.proposed.yaml"}}\n'), ".claude/settings.local.json: " + table),
+            ("Makefile", said, "Makefile: " + table), ("app/Makefile", said, "app/Makefile: " + table),
+            (".github/workflows/ci.yml", said, ".github/workflows/ci.yml: " + table), ("start.sh", said, "start.sh: " + table),
+            ("agents/config/seats.json", said, "agents/config/seats.json: " + table),
+            ("agents/config/models.yaml", add("# see models.proposed.yaml\n"), "agents/config/models.yaml: " + table),
+            ("agents/teams/README.md", said, "agents/teams/README.md: " + table),
+            (".claude/agents/coder.md", said, ".claude/agents/coder.md: " + table),
+            ("agents/README.md", add("`proposed-roles/`\n"), "agents/README.md: " + drafts),
+            ("docs/HANDOFF.md", said, "docs/HANDOFF.md: " + table), ("CLAUDE.md", said, "CLAUDE.md: " + table),
+            ("agents/config/models.proposed.yaml", add("in_force: false\n"), "agents/config/models.proposed.yaml: it is back"),
+            ("agents/config/proposed-roles/analyst.md", add("A draft.\n"), "agents/config/proposed-roles: it is back")))
+
+    def test_dated_records_may_name_the_proposal(self) -> None:
+        for file in ("agents/results/audit/ledger.md", "agents/tickets/open/TLS-000.md", "agents/saved_runs/a/notes.md"):
+            (self.root / file).parent.mkdir(parents=True, exist_ok=True)
+            (self.root / file).write_text("agents/config/models.proposed.yaml and proposed-roles/\n")
         self.assertEqual(self.faults(), [])
 
     def swapped(self, text: str, old: str, new: str) -> str:
@@ -203,16 +254,12 @@ class Seats(unittest.TestCase):
         return text.replace(old, new)
 
     def test_a_role_file_no_seat_names(self) -> None:
-        (self.root / ".claude/agents/analyst.md").write_text("---\nname: analyst\nmodel: fable\neffort: high\n---\n")
-        self.assertIn(".claude/agents/analyst.md: no seat in models.yaml names this role file", self.faults())
+        (self.root / ".claude/agents/made-up.md").write_text("---\nname: made-up\nmodel: fable\neffort: high\n---\n")
+        self.assertIn(".claude/agents/made-up.md: no seat in models.yaml names this role file", self.faults())
 
     def test_a_seat_whose_role_file_is_gone(self) -> None:
         (self.root / ".claude/agents/doc-keeper.md").unlink()
-        self.assertTrue(any("the seat doc-keeper names a role file that is not there" in fault for fault in self.faults()))
-
-    def test_a_script_that_reads_the_proposal(self) -> None:
-        (self.root / "agents/players/new.py").write_text('SEATS = "agents/config/models.proposed.yaml"\n')
-        self.assertEqual(self.faults(), ["agents/players/new.py: it names models.proposed.yaml, which nothing that runs may read"])
+        self.assertIn("models.yaml: it names a role file that is not there: .claude/agents/doc-keeper.md", self.faults())
 
     def test_no_settings_file(self) -> None:
         (self.root / "agents/config/models.yaml").unlink()

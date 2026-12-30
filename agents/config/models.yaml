@@ -1,86 +1,113 @@
-# The seats as they are today (Dec 29, 2026): which model and effort each agent really runs with.
-# This file is in force. It records what is; it changes nothing by itself. A role file, a launcher's default or
-# the table in agents/teams/README.md that says something else makes `python3 agents/orchestrator/check_config.py`
-# fail. The owner decides models and efforts (decision D4): until then nothing here changes, and the table the owner
-# proposed on Dec 29 is kept in models.proposed.yaml, which nothing that runs may read.
+# The seats in force: which model and effort each agent runs with (the owner's table, decision D4, Dec 30, 2026).
+# A role file, a launcher's own default or a table in agents/teams/README.md that says something else makes
+# `python3 agents/orchestrator/check_config.py` fail. The owner decides models and efforts.
+#
+# A role file has one model and one effort, and several seats share one. The file carries the setting most of its
+# seats have (in a tie, that of the first in its list). Where a seat's own setting differs, the orchestrator gives
+# the seat's model and effort at each start.
 in_force: true
-as_of: "2026-12-29"
+as_of: "2026-12-30"
+# Every seat, as [model, effort]. "session": the main session's own effort, chosen by the owner when starting it.
 seats:
-  orchestrator:
-    role_file: none
-    model: session          # the main session's own model and effort; the owner chooses them when starting it
-    effort: session
-    started_by: the owner
-  team-lead:
-    role_file: .claude/agents/team-lead.md
-    model: sonnet
-    effort: medium
+  balance.lead: [fable, high]
+  balance.research-lead: [fable, high]
+  balance.simulation-analyst: [fable, medium]
+  balance.encounter-analyst: [sonnet, high]
+  balance.experiment-analyst: [sonnet, high]
+  player-experience.lead: [fable, high]
+  player-experience.research-lead: [fable, high]
+  player-experience.playtest-coordinator: [sonnet, high]
+  player-experience.interviewer: [haiku, medium]
+  player-experience.research-analyst: [sonnet, high]
+  player-experience.player: [haiku, high]
+  art.lead: [fable, high]
+  art.art-director: [fable, high]
+  art.sprite-artist: [sonnet, high]
+  art.animation-artist: [sonnet, high]
+  art.environment-artist: [sonnet, high]
+  art.visual-qa: [sonnet, low]
+  engineering.lead: [fable, high]
+  engineering.architect: [fable, high]
+  engineering.gameplay-programmer: [sonnet, high]
+  engineering.infrastructure-programmer: [sonnet, high]
+  engineering.graphics-programmer: [sonnet, high]
+  engineering.senior-coder: [opus, medium]
+  engineering.code-reviewer: [sonnet, medium]
+  documentation-routine: [haiku, medium]
+  documentation-architectural: [sonnet, high]
+  qa-release: [sonnet, high]
+  orchestrator: [fable, session]
+  caretaker: [haiku, medium]
+# The role files, with the seats each serves and what its header says. The orchestrator starts these agents.
+role_files:
+  .claude/agents/team-lead.md:
+    seats: [balance.lead, player-experience.lead, art.lead, engineering.lead]
+    model: fable
+    effort: high
     max_turns: 60
-    started_by: the orchestrator
-  inspector:
-    role_file: .claude/agents/inspector.md
+  .claude/agents/analyst.md:
+    seats: [balance.research-lead, balance.simulation-analyst, balance.encounter-analyst, balance.experiment-analyst, player-experience.research-lead, player-experience.playtest-coordinator, player-experience.research-analyst, engineering.architect]
+    model: sonnet
+    effort: high
+    max_turns: 80
+  .claude/agents/artist.md:
+    seats: [art.art-director, art.sprite-artist, art.animation-artist, art.environment-artist]
+    model: sonnet
+    effort: high
+    max_turns: 80
+  .claude/agents/inspector.md:
+    seats: [art.visual-qa]
     model: sonnet
     effort: low
     max_turns: 30
-    started_by: the orchestrator
-  coder:
-    role_file: .claude/agents/coder.md
+  .claude/agents/coder.md:
+    seats: [engineering.gameplay-programmer, engineering.infrastructure-programmer, engineering.graphics-programmer]
     model: sonnet
     effort: high
     max_turns: 150
-    started_by: the orchestrator
-  senior-coder:
-    role_file: .claude/agents/senior-coder.md
+  .claude/agents/senior-coder.md:
+    seats: [engineering.senior-coder]
     model: opus
     effort: medium
     max_turns: 150
-    started_by: the orchestrator
-  doc-keeper:
-    role_file: .claude/agents/doc-keeper.md
+  .claude/agents/code-reviewer.md:
+    seats: [engineering.code-reviewer]
     model: sonnet
+    effort: medium
+    max_turns: 150
+  .claude/agents/doc-keeper.md:
+    seats: [documentation-routine, documentation-architectural]
+    model: haiku
     effort: medium
     max_turns: 60
-    started_by: the orchestrator
-  code-reviewer:            # until Dec 29 a plain agent with this model and effort; the role file adds the withheld tools, a brief and a limit of turns
-    role_file: .claude/agents/code-reviewer.md
-    model: sonnet
-    effort: medium
-    max_turns: 150
-    started_by: the orchestrator
-  qa-release:               # the same: it checks merged work it neither built nor reviewed
-    role_file: .claude/agents/qa-release.md
+  .claude/agents/qa-release.md:
+    seats: [qa-release]
     model: sonnet
     effort: high
     max_turns: 150
-    started_by: the orchestrator
-  player:
-    role_file: none
+# The seats that have no role file, and who starts each.
+no_role_file:
+  orchestrator:
+    started_by: the owner
+  player-experience.player:
     launcher: agents/players/batch.sh
-    model: haiku
-    effort: high
     started_by: "agents/players/playthrough.py, one process a session of a game. By rule only for a job the owner authorized; the script itself starts for whoever runs it"
-  interviewer:
-    role_file: none
+  player-experience.interviewer:
     launcher: agents/players/interview.py
-    model: sonnet
-    effort: low
     started_by: "agents/players/fleet.sh play, when the job says INTERVIEW=1"
-  caretaker:
-    role_file: none         # the cloud session that looks after one machine of a fleet or of the simulator
-    model: not fixed        # whatever the orchestrator gives the session; round 5 used sonnet
-    effort: not fixed
+  caretaker:                # the cloud session that looks after one machine of a fleet or of the simulator
     started_by: the orchestrator
 # Where a script carries a model and an effort of its own. check_config.py reads each file and compares.
 launchers:
   agents/players/batch.sh:
-    seat: player
+    seat: player-experience.player
     model: haiku
     effort: high
   agents/players/playthrough.py:
-    seat: player
+    seat: player-experience.player
     model: sonnet           # its own default when it is run by hand without --model; rounds are started through batch.sh
     effort: low
   agents/players/interview.py:
-    seat: interviewer
-    model: sonnet
-    effort: low
+    seat: player-experience.interviewer
+    model: haiku
+    effort: medium

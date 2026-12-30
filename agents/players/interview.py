@@ -128,10 +128,10 @@ def ask(told: str, asked: int) -> str:
     """One headless call for all the runs together, started as playthrough.py starts a player, without tools. Its cost
     is written down whatever it answered. Returns its answer's text."""
     HOME.mkdir(parents=True, exist_ok=True)
-    command = ["claude", "-p", told, "--model", "sonnet", "--system-prompt", BRIEF, "--strict-mcp-config",
+    command = ["claude", "-p", told, "--model", "haiku", "--system-prompt", BRIEF, "--strict-mcp-config",
                "--setting-sources", "project", "--tools", "", "--output-format", "json"]
     done = subprocess.run(command, cwd=HOME, capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=600,
-                          env={**os.environ, "CLAUDE_CODE_EFFORT_LEVEL": "low", **CLIENT_ENV})
+                          env={**os.environ, "CLAUDE_CODE_EFFORT_LEVEL": "medium", **CLIENT_ENV})
     try:
         result = json.loads(done.stdout)
         used = result.get("usage") or {}

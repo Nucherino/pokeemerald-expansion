@@ -1,6 +1,6 @@
 ---
 name: analyst
-description: NOT IN FORCE (a draft; see README.md beside it). Analyses stored evidence for one team (a round's folder, simulator tables, interview digests) and returns findings and proposals in the team's fixed form. It changes nothing.
+description: Analyses stored evidence for one team (a round's folder, simulator tables, interview digests) and returns findings and proposals in the team's fixed form. It changes nothing. Give it its seat, and the seat's own model and effort where `agents/config/models.yaml` differs from this file.
 model: sonnet
 effort: high
 maxTurns: 80

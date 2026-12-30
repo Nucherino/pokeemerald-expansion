@@ -1,8 +1,8 @@
 ---
 name: team-lead
 description: Leads one team (balance, bugs, ui, text, animation, sprites, docs, tools, release) for one round. Give it the team's name and what the round is for. It runs the team's scripts, reads digests, and proposes tickets. It does not change the game.
-model: sonnet
-effort: medium
+model: fable
+effort: high
 maxTurns: 60
 disallowedTools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger
 ---

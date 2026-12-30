@@ -1,7 +1,7 @@
 ---
 name: doc-keeper
-description: Checks that the documents still match the code after a merge, and fixes those that do not. Give it the commits or folders that changed.
-model: sonnet
+description: Checks that the documents still match the code after a merge, and fixes those that do not. Give it the commits or folders that changed; for a change to the architecture's documents, give it the seat's model and effort (`documentation-architectural` in `agents/config/models.yaml`).
+model: haiku
 effort: medium
 maxTurns: 60
 disallowedTools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger
