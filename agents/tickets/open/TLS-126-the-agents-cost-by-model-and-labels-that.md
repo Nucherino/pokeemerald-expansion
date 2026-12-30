@@ -3,7 +3,7 @@ id: TLS-126
 team: tools
 owner_team: engineering
 title: The agents' cost by model, and labels that name several tickets
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, findings cost-1 and
 depends_on: TLS-117
 paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py
 assignee: coder-12
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -50,3 +50,7 @@ an agent whose last message is a call without a result is marked as still runnin
 - 2026-12-30, orchestrator: decision before the build: no cost is shared out between tickets. A short form (a range like TLS-097..106, a list like 'TLS-097, 098') is read as the ids it names, and the label gets the row '(several: ...)' that a label naming them in full gets today; a form that is not understood is marked 'not shared out' and booked to no ticket. The orchestrator's own row (TLS-117) stays apart
 - 2026-12-30, orchestrator: assignee set to 'coder-12' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, code-reviewer: built by coder-12 (829a1884): a line for each model family under the sum and under a row with several, the parts under models with --json, short forms read (a range, a list), the row (not shared out), the note for a call without a result; 11 new tests (59), one earlier test renamed and extended. Review: accept; four one-line breaks each failed a test; sums by hand on made-up transcripts of two families matched; only the two files changed. Its should-fix (forms such as TLS-097-98 or 'and/or 098' are booked to the first ticket) is decided by the orchestrator as it is built: the tool writes every id with three digits, so a shorter number after an id is a count ('TLS-110, 3 findings'), and docs/WORKFLOWS.md now says so; the first lines of agent_cost.py say 'its further numbers in three digits'. Notes kept: a range has no size limit; with tiny made-up numbers a family's part can be -1 by rounding. Merged as 092d367e with the text for docs/WORKFLOWS.md, section Tickets. After the merge: test_agent_cost.py 59 OK, docs_check 0 faults, and a run over this session's own records gives the family lines (the rows add up to the sum)
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
