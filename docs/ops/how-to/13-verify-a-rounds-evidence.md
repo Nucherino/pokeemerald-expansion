@@ -131,7 +131,7 @@ git diff --no-renames --name-status origin/dev...HEAD -- agents/results agents/s
 | `MISSING` or `FAILED` lines, exit 1 | Report the lines as printed. Do not edit `round.json` or a job's record |
 | `refused:`, exit 2 | Read the reason; check the round's name |
 | `changed`, `missing` or another fault, then exit 1 | First see below whether your branch is behind `origin/dev`. If it is not, a stored file differs: guide 15, verify a frozen surface |
-| `no origin/dev in this clone: compared with the audit's commit 68370714b7 only` | What was stored after the audit's commit is not watched, also with exit 0. Run `git fetch origin`, then the check again |
+| `no origin/dev in this clone: compared with the audit's commit 68370714b7 only` | What was stored after the audit's commit is not watched. With no fault the check still ends with 0, but its last line says that it was not compared with `origin/dev`, and the push gate does not count the run. Run `git fetch origin dev:refs/remotes/origin/dev`, then the check again |
 | `not run: ...`, exit 3 | **Not run is not a pass.** See below |
 
 A branch that is behind the fetched `origin/dev` lacks what `dev` gained since. The check reports that as missing
@@ -147,11 +147,13 @@ git rev-list --count HEAD..origin/dev
 
 If it is not 0, take `origin/dev` into your own branch and run the check again. What it still reports is a fault.
 
-Exit code 3 has two messages. `WHY` stands for the script's reason:
+Exit code 3 has three messages. `WHY` stands for the script's reason and `ID` for the first ten characters of a
+commit's id:
 
 ```
 not run: the audit's commit 68370714b7 is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.
-not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin`.
+not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`.
+not run: refs/remotes/origin/dev names ID, and a tree of that commit is not in this clone or is damaged. Clone again, or try `git fetch --refetch origin`.
 ```
 
 Deleting the ref and fetching write the clone's refs, which all its worktrees share. Where others work in the

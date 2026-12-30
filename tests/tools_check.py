@@ -1592,15 +1592,74 @@ class Evidence(Folder):
         git(self.repo, "tag", "origin/dev")  # a name like it is not the fetched dev
         write(self.repo / self.MANIFEST, '{"round": 10}\n')  # not in the audit's commit: not watched here
         self.assertEqual(self.passes(), f"8 stored files and 1 closed tickets against {self.base[:10]}, 0 later records: "
-                                        "0 changed or missing")
+                                        "nothing differs from the audit's commit. Not compared with origin/dev, so the push "
+                                        "gate does not count this run: `git fetch origin dev:refs/remotes/origin/dev` brings the "
+                                        "comparison")
         write(self.repo / "agents/results/sim.csv", "other\n")
         self.found("changed: agents/results/sim.csv")
+
+    def test_the_gate_counts_only_a_run_that_compared_with_dev(self) -> None:
+        # the gate's own reading of a run, with the entry its own table has for this check
+        spec = importlib.util.spec_from_file_location("pre_push_checked", REPO / "agents/orchestrator/pre_push.py")
+        pre_push = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(pre_push)
+        check = pre_push.conf.load(REPO / pre_push.ROUTING)["checks"]["evidence"]
+
+        def judged(code: int) -> str:
+            run, said = self.check()
+            self.assertEqual(run, code, said)
+            return pre_push.judge(check, run, said)[0]
+
+        dev = self.made_up_dev()
+        git(self.repo, "update-ref", "-d", "refs/remotes/origin/dev")
+        self.assertEqual(judged(0), "failed")  # nothing differs, and nothing was compared with dev
+        self.assertNotRegex(self.check()[1], re.compile(check["pass"], re.M))
+        write(self.repo / "agents/results/sim.csv", "other\n")
+        self.assertEqual(judged(1), "failed")
+        write(self.repo / "agents/results/sim.csv", "kept\n")
+        git(self.repo, "update-ref", "refs/remotes/origin/dev", dev)
+        self.assertEqual(judged(0), "passed")
+
+    def test_the_command_the_check_names_brings_dev_into_a_clone_of_one_branch(self) -> None:
+        dev = self.made_up_dev()
+        git(self.repo, "branch", "dev")
+        write(self.repo / "later", "later\n")
+        commit_all(self.repo)  # the other branch holds all that dev holds, and a commit more
+        shown = git(self.repo, "symbolic-ref", "--short", "HEAD").strip()
+        clone = self.root / "clone"
+        git(self.root, "clone", "-q", "--single-branch", "--branch", shown, self.repo.as_uri(), str(clone))
+
+        def last_line(code: int) -> str:
+            run, said = self.check(clone)
+            self.assertEqual(run, code, said)
+            return said.splitlines()[-1]
+
+        def do_as_told(line: str) -> None:  # the command as the line prints it, between the backticks
+            subprocess.run(re.search("`(git [^`]+)`", line)[1], shell=True, cwd=clone, env=GIT_ENV, check=True,
+                           capture_output=True)
+
+        def compared_with_dev() -> None:
+            line = last_line(0)
+            self.assertIn(f"against origin/dev {dev[:10]}", line)
+            self.assertIn(": 0 changed or missing", line)  # the words the push gate reads a pass from
+
+        line = last_line(0)
+        self.assertIn("Not compared with origin/dev", line)
+        do_as_told(line)
+        compared_with_dev()
+        ref = clone / ".git/refs/remotes/origin/dev"
+        ref.write_text("garbage\n")
+        line = last_line(3)
+        self.assertIn("not run: ", line)
+        ref.unlink()
+        do_as_told(line)
+        compared_with_dev()
 
     def not_run(self, why: str) -> None:
         code, said = self.check()
         self.assertEqual(code, 3, said)
         self.assertEqual(said.splitlines(), [f"not run: refs/remotes/origin/dev is there but cannot be read as a commit "
-                                             f"({why}). Delete the ref, then `git fetch origin`."])
+                                             f"({why}). Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`."])
         self.assertNotIn(": 0 changed or missing", said)  # the line the push gate reads a pass from
 
     def ref_to_spoil(self) -> Path:
@@ -1632,6 +1691,103 @@ class Evidence(Folder):
                 ref.write_text(held)
                 self.not_run("git cannot read the ref: it is broken, or points to nothing")
         ref.unlink()  # no ref at all: that alone goes on, and compares with the audit's commit
+        self.passes()
+
+    def test_a_tree_of_dev_s_commit_is_missing(self) -> None:
+        dev = self.made_up_dev()
+        git(self.repo, "reset", "-q", "--soft", self.base)  # HEAD keeps its own trees
+        for name in (f"{dev}^{{tree}}", f"{dev}:agents/results/rounds/r9"):
+            with self.subTest(name=name):
+                tree = git(self.repo, "rev-parse", name).strip()
+                held = self.repo / ".git/objects" / tree[:2] / tree[2:]
+                kept = held.read_bytes()
+                held.unlink()
+                try:
+                    code, said = self.check()
+                    self.assertEqual(code, 3, said)
+                    self.assertEqual(said.splitlines(), [f"not run: refs/remotes/origin/dev names {dev[:10]}, and a tree "
+                                                         "of that commit is not in this clone or is damaged. Clone "
+                                                         "again, or try `git fetch --refetch origin`."])
+                finally:
+                    held.write_bytes(kept)
+
+    def test_a_link_or_a_folder_where_origin_dev_should_be(self) -> None:
+        ref = self.ref_to_spoil()
+        ref.unlink()
+        for held, make, why in (("a link to nowhere", lambda: ref.symlink_to(self.root / "gone"), "is a link to nowhere"),
+                                ("a link loop", lambda: ref.symlink_to(ref.name), "is a link loop"),
+                                ("a folder", ref.mkdir, "is a folder")):
+            with self.subTest(held=held):
+                make()
+                try:
+                    self.not_run(f"refs/remotes/origin/dev {why}")
+                finally:
+                    ref.rmdir() if held == "a folder" else ref.unlink()
+        above = ref.parent
+        above.rmdir()
+        for held, make, why in (("a link to nowhere", lambda: above.symlink_to(self.root / "gone"), "is a link to nowhere"),
+                                ("a link loop", lambda: above.symlink_to(above.name), "is a link loop"),
+                                ("a file", lambda: above.write_text(""), "is a file where a folder should be")):
+            with self.subTest(above=held):
+                make()
+                try:
+                    self.not_run(f"refs/remotes/origin {why}")
+                finally:
+                    above.unlink()
+        self.passes()  # nothing left there
+
+    def test_a_bad_line_for_origin_dev_in_packed_refs(self) -> None:
+        dev = self.made_up_dev()
+        git(self.repo, "pack-refs", "--all")
+        self.passes(dev)  # a good line is read
+        # HEAD's branch gets a file of its own again, so that it stays readable whatever packed-refs holds
+        write(self.repo / ".git" / git(self.repo, "symbolic-ref", "HEAD").strip(), f"{dev}\n")
+        (self.repo / self.MANIFEST).unlink()
+        packed = self.repo / ".git/packed-refs"
+        ref = "refs/remotes/origin/dev"
+        good = packed.read_text()
+        self.assertIn(f"{dev} {ref}\n", good)
+        spoilt = [f"{dev}  {ref}\n", f"{dev} {ref} \n", f"{dev} {ref}\r\n", f"{dev}{ref}\n"]
+        # damage right after the name, or right before it: what is left is no ref's name
+        spoilt += [f"{dev} {ref}{end}\n" for end in ("\0", "\0\0\0", "\x01", "\x7f", ".", "/", ":", "~", ".lock")]
+        spoilt += [f"{dev} {start}{ref}\n" for start in ("\0", "\x01", "/", ".", "x")]
+        for line in spoilt:  # git passes over these
+            with self.subTest(line=line):
+                packed.write_bytes(good.replace(f"{dev} {ref}\n", line).encode())  # the other refs stay
+                self.not_run("packed-refs has a line with its name, and git cannot read it")
+        packed.unlink()
+        packed.symlink_to(self.root / "gone")
+        self.not_run("packed-refs is a link to nowhere")
+
+    def test_a_link_to_nowhere_seen_from_a_worktree(self) -> None:
+        ref = self.ref_to_spoil()
+        tree = self.root / "tree"
+        git(self.repo, "worktree", "add", "-q", "--detach", str(tree))
+        write(tree / "tests/evidence_check.py", self.script.read_text())
+        ref.unlink()
+        ref.symlink_to(self.root / "gone")
+        code, said = self.check(tree)
+        self.assertEqual(code, 3, said)
+        self.assertIn("(refs/remotes/origin/dev is a link to nowhere)", said)
+
+    def test_a_tag_of_that_name_is_not_the_fetched_dev(self) -> None:
+        self.made_up_dev()
+        git(self.repo, "update-ref", "-d", "refs/remotes/origin/dev")
+        git(self.repo, "tag", "refs/remotes/origin/dev")  # refs/tags/refs/remotes/origin/dev
+        git(self.repo, "branch", "refs/remotes/origin/dev")
+        git(self.repo, "update-ref", "refs/remotes/origin/dev2", "HEAD")  # a name that only starts like it
+        (self.repo / self.MANIFEST).unlink()  # only the tag and the branch hold it: not watched here
+        self.passes()
+        git(self.repo, "pack-refs", "--all")  # their lines in packed-refs are not lines for the ref
+        self.passes()
+        ref = self.repo / ".git/refs/remotes/origin/dev"
+        for held in ("garbage\n", "ref: refs/remotes/origin/gone\n"):  # the tag is not taken in a broken ref's place
+            with self.subTest(held=held):
+                write(ref, held)
+                self.not_run("git cannot read the ref: it is broken, or points to nothing")
+        ref.unlink()
+        git(self.repo, "update-ref", "refs/remotes/origin/dev/x", "HEAD")
+        git(self.repo, "pack-refs", "--all")  # a branch below the name, packed, is not the ref either
         self.passes()
 
 if __name__ == "__main__":

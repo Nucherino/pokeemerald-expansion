@@ -3,7 +3,8 @@
 Against two commits, with git only: the audit's commit (BASE), and origin/dev as this machine last fetched it (DEV),
 when the clone has it. What dev already holds is as fixed as what the audit's commit holds. The first line of the
 output says which were used; without origin/dev it is the audit's commit alone, and what was stored after it is not
-watched. A clone that has the ref but cannot read it as a commit is not checked (exit code 3).
+watched. DEV is that very ref, never a tag or a branch of the same name. A clone where something stands where that ref
+would be and cannot be read as a commit with its trees is not checked (exit code 3).
 Watched, of each of the two commits:
 - every file it holds under agents/saved_runs/, agents/results/, agents/sim/calibration/ or agents/mcp/saves/, and
   each of FILES: it is still there with the same bytes and the same mode;
@@ -23,8 +24,15 @@ ALLOWED names what may differ from either commit: add a line there, with the dat
 is meant to be.
 
 Exit code 0: nothing changed. 1: each changed or missing path is printed. 3: not run, BASE is not in this clone (a
-shallow clone), or DEV is there and cannot be read as a commit. Not run is not a pass.
+shallow clone), or something stands where DEV should be that cannot be read as a commit, or a tree of DEV's commit
+cannot be read. Not run is not a pass.
+The last line counts what is changed or missing. A clone without origin/dev that has no fault ends with 0 too, but its
+last line has no such count: it says that nothing differs from the audit's commit and that it was not compared with
+origin/dev. The push gate reads a pass from the count, so it does not count that run.
 """
+import errno
+import os
+import stat
 import subprocess
 import sys
 from pathlib import Path
@@ -73,21 +81,63 @@ def at(commit: str, *paths: str) -> dict[str, tuple[str, str]]:
     return {path: (meta.split()[0], meta.split()[2]) for meta, path in (e.split("\t", 1) for e in entries if e)}
 
 
+BROKEN = "git cannot read the ref: it is broken, or points to nothing"
+
+
+def in_its_place() -> str:
+    """Why DEV cannot be read, where something stands in its place; "" where nothing does. git says "no such ref" of a
+    link to nowhere, a link loop, a folder and some bad lines of packed-refs, as of a ref that was never there."""
+    common = ROOT / git("rev-parse", "--git-common-dir").decode().rstrip("\n")
+    for name in way(DEV):  # the folders above it, from the top, then the ref
+        path = common / name
+        try:
+            folder = stat.S_ISDIR(path.stat().st_mode)  # of a link: what it leads to
+        except FileNotFoundError:
+            if path.is_symlink():
+                return f"{name} is a link to nowhere"
+            break  # nothing there; packed-refs may still name it
+        except OSError as error:
+            return f"{name} is a link loop" if error.errno == errno.ELOOP else f"{name}: {error.strerror}"
+        if name == DEV:
+            return f"{name} is a folder" if folder else BROKEN
+        if not folder:
+            return f"{name} is a file where a folder should be"
+    packed = common / "packed-refs"
+    try:
+        lines = packed.read_bytes()
+    except FileNotFoundError:
+        return "packed-refs is a link to nowhere" if packed.is_symlink() else ""
+    except OSError as error:
+        return f"packed-refs: {error.strerror}"
+    # A word that holds the name is another ref's, such as a tag that ends in it, only if it starts "refs/" and is a name
+    # git allows. Whatever else holds it is taken for DEV's own line, spoilt beside the name (a NUL, a ".lock", the id
+    # glued on). Damage inside the name, or that leaves another name git allows, is not told apart.
+    for word in lines.split():
+        if DEV.encode() not in word:
+            continue
+        if (word == DEV.encode() or not word.startswith(b"refs/") or b"\0" in word  # no argument may hold a NUL
+                or subprocess.run(["git", "check-ref-format", os.fsdecode(word)], cwd=ROOT).returncode):
+            return "packed-refs has a line with its name, and git cannot read it"
+    return ""
+
+
 def fetched_dev() -> tuple[str, str]:
-    """(the commit DEV names, "") in this clone, ("", "") where it has no such ref, ("", why) where it has the ref and
-    it cannot be read as a commit."""
+    """(the commit DEV names, "") in this clone, ("", "") where it has no such ref, ("", why) where something stands
+    in the ref's place and it cannot be read as a commit."""
     def ask(*args: str):
         return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
 
-    commit = ask("rev-parse", "--verify", "--quiet", f"{DEV}^{{commit}}")
-    if commit.returncode == 0:
-        return commit.stdout.strip(), ""
+    # show-ref takes that very name. rev-parse alone, where git reads no such ref, takes a tag or branch of the name.
+    exact = ask("show-ref", "--verify", "--quiet", DEV)
+    if exact.returncode == 1:  # git reads no such ref: there is none, or it cannot read what is there
+        return "", in_its_place()
+    if exact.returncode == 0:
+        commit = ask("rev-parse", "--verify", "--quiet", f"{DEV}^{{commit}}")
+        if commit.returncode == 0:
+            return commit.stdout.strip(), ""
     named = ask("rev-parse", "--verify", "--quiet", DEV)  # the id the ref holds, whether the object is there or not
-    # no such ref is git's exit 1 without a word about it: of a broken or dangling one it warns, and names it
-    if named.returncode == 1 and DEV not in named.stderr:
-        return "", ""
     if named.returncode:
-        return "", "git cannot read the ref: it is broken, or points to nothing"
+        return "", BROKEN
     name = named.stdout.strip()
     kind = ask("cat-file", "-t", name).stdout.strip()
     if kind not in ("", "commit"):
@@ -187,7 +237,14 @@ def main() -> int:
         return 3
     dev, unreadable = fetched_dev()
     if unreadable:  # to go on would leave out what dev holds, and pass
-        print(f"not run: {DEV} is there but cannot be read as a commit ({unreadable}). Delete the ref, then `git fetch origin`.")
+        print(f"not run: {DEV} is there but cannot be read as a commit ({unreadable}). "
+              "Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`.")
+        return 3
+    # without its trees dev's files cannot be listed: a damaged or partial clone
+    listed = ["git", "ls-tree", "-r", dev, "--", *FOLDERS, *FILES, ARCHIVE]
+    if dev and subprocess.run(listed, cwd=ROOT, capture_output=True).returncode:
+        print(f"not run: {DEV} names {dev[:10]}, and a tree of that commit is not in this clone or is damaged. "
+              "Clone again, or try `git fetch --refetch origin`.")
         return 3
     print(f"compared with the audit's commit {BASE[:10]} and with origin/dev as last fetched, {dev[:10]}" if dev else
           f"no origin/dev in this clone: compared with the audit's commit {BASE[:10]} only")
@@ -209,7 +266,11 @@ def main() -> int:
     print(*bad, sep="\n", end="\n" if bad else "")
     counted = ", ".join(f"{len(files)} stored files and {len(tickets)} closed tickets against {name}"
                         for name, (files, tickets) in held.items())
-    print(f"{counted}, {len(PINNED)} later records: {len(bad)} changed or missing")
+    count = f"{len(bad)} changed or missing"
+    if not (dev or bad):  # the push gate reads a pass from this count: only a run that compared with dev may print 0 of it
+        count = ("nothing differs from the audit's commit. Not compared with origin/dev, so the push gate does not count "
+                 "this run: `git fetch origin dev:refs/remotes/origin/dev` brings the comparison")
+    print(f"{counted}, {len(PINNED)} later records: {count}")
     return 1 if bad else 0
 
 

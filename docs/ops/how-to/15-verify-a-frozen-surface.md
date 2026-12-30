@@ -145,17 +145,19 @@ print `0`, take `origin/dev` into your own branch and run command 1 again. For w
 3. Report it as it is, with the command and its output. The orchestrator has a red check put right before
    anything else ([`CLAUDE.md`](../../../CLAUDE.md), rules 1 and 7).
 
-`not run: ...` from command 1 (exit code 3) is not a pass. It has two messages; `WHY` stands for the script's
-reason:
+`not run: ...` from command 1 (exit code 3) is not a pass. It has three messages; `WHY` stands for the script's
+reason and `ID` for the first ten characters of a commit's id:
 
 ```
 not run: the audit's commit 68370714b7 is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.
-not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin`.
+not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Delete the ref, then `git fetch origin dev:refs/remotes/origin/dev`.
+not run: refs/remotes/origin/dev names ID, and a tree of that commit is not in this clone or is damaged. Clone again, or try `git fetch --refetch origin`.
 ```
 
 Deleting the ref and fetching write the clone's refs, which all its worktrees share. Where others work in the
 clone, tell the orchestrator first. A first line `no origin/dev in this clone: ...` means that only the audit's
-commit was compared, also with exit 0: run `git fetch origin`, then command 1 again.
+commit was compared, also with exit 0. With no fault the last line then says so in place of the count, and the
+push gate does not count the run: run `git fetch origin dev:refs/remotes/origin/dev`, then command 1 again.
 
 The repository defines no command that puts a changed frozen file back.
 
