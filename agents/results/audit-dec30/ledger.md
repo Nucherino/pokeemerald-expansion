@@ -444,6 +444,8 @@ the week (about 405M of this count by the first reading alone; about 660M since 
 | 15:28 | 96.16M (88.39M and 7.77M for the one-hour cache counted at 2) | 167.76M (406 agents, each message once: coders and fixers 45.30M, QA 44.02M, reviewers 38.45M, writers of documents 34.50M, senior coders 3.14M, leads 2.14M, helpers 0.20M; one reviewer still running) | As at 13:16: the five check machines about 1.10M together, the seat probe's one cloud session 1.61M; none has run since | 266.62M [V but for machine 2]: 263.91M of this session, 1.61M of the probe, 1.10M of the five machines | `cost_dedupe.py` at 15:28. By family: sonnet 156.52M, fable 90.53M, haiku 5.95M, opus 3.14M (without the cloud sessions, which are haiku). The 300M mark is about 33M away. About 17.8M in the 50 minutes since the last row: 21M an hour |
 | 16:16 | 101.17M (93.07M and 8.10M for the one-hour cache counted at 2) | 172.81M (421 agents, each message once: coders and fixers 47.56M, QA 45.11M, reviewers 39.40M, writers of documents 35.25M, senior coders 3.14M, leads 2.14M, helpers 0.20M; two coders, two QA agents and one writer still running) | As at 13:16: the five check machines about 1.10M together, the seat probe's one cloud session 1.61M; none has run since | 276.69M [V but for machine 2]: 273.98M of this session, 1.61M of the probe, 1.10M of the five machines | `cost_dedupe.py` for 16:16:48, the second of the owner's third reading (37% of the week; the paragraph "The third reading" below). By family: sonnet 161.57M, fable 95.22M, haiku 5.95M, opus 3.14M (without the cloud sessions, which are haiku). The 300M mark is about 23M away. About 10.1M in the 48 minutes since 15:28 (12.6M an hour: two long runs, QA and the builders, had not reported yet) |
 | 17:31 | 110.24M (101.34M and 8.90M for the one-hour cache counted at 2) | 188.02M (456 agents, each message once: coders and fixers 52.16M, QA 48.42M, reviewers 42.42M, writers of documents 39.53M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders, two QA agents, one writer and one reviewer of documents still running) | As at 13:16: the five check machines about 1.10M together, the seat probe's one cloud session 1.61M; none has run since | 300.96M [V but for machine 2]: 298.26M of this session, 1.61M of the probe, 1.10M of the five machines | `cost_dedupe.py` for 17:31:43. By family: sonnet 174.32M, fable 103.49M, haiku 8.41M, opus 3.14M (without the cloud sessions, which are haiku). **The 300M mark (O28: report and carry on) was passed between 17:23 and 17:31 UTC**; the owner is told in the next message, and the work goes on. About 24.3M since 16:16 (19.4M an hour: three builders, QA of four tickets and the writers of one big documents ticket) |
+| 20:15 | 126.81M (116.69M and 10.12M for the one-hour cache counted at 2) | 213.12M (511 agents, each message once: coders and fixers 59.47M, QA 54.62M, reviewers 48.39M, writers of documents 43.74M, senior coders 4.55M, leads 2.14M, helpers 0.20M; three coders and one reviewer still running) | As at 13:16: the five check machines about 1.10M together, the seat probe's one cloud session 1.61M; none has run since (the five machines were archived at 20:28 UTC) | 342.65M [V but for machine 2]: 339.94M of this session, 1.61M of the probe, 1.10M of the five machines | `cost_dedupe.py` for 20:15:07. By family: sonnet 198.02M, fable 118.84M, haiku 8.41M, opus 4.55M (without the cloud sessions, which are haiku). The owner's fourth reading, 45%, came at 20:14:58 (below). About 41.7M since 17:31 (15.3M an hour: three builders, QA of eight tickets, the writers and reviewers of five tickets' documents, and fifty-one questions put to the owner) |
+| 20:55 | 131.60M (121.06M and 10.55M for the one-hour cache counted at 2) | 220.25M (531 agents, each message once: coders and fixers 60.64M, QA 56.56M, reviewers 50.02M, writers of documents 44.80M, senior coders 5.89M, leads 2.14M, helpers 0.20M; three coders, three QA agents and one writer still running) | As at 20:15 | 354.57M [V but for machine 2]: 351.86M of this session, 1.61M of the probe, 1.10M of the five machines | `cost_dedupe.py` for 20:55. By family: sonnet 203.80M, fable 123.20M, haiku 8.41M, opus 5.89M. The next mark is 450M (O28: report and carry on) |
 
 The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.62M at that second (each message once, the one-hour cache at
@@ -496,6 +498,28 @@ documents' last pass, the cross-team report, one landing, `master`) is about fiv
 about 100M to 135M, so the week would stand near 46% to 50% at the audit's end [E], if the owner's other use
 stays as small as between the readings. None of this is a measure of the product's own count [U], and the room it
 shows is not a yes for anything that needs the owner's word.
+
+The fourth reading [E]. At 20:14:58 UTC the owner read the week's usage again: 45% (sent with the product's
+`/usage` word: "45% currently"). This count stood at 342.65M nine seconds later (339.94M of this session, each
+message once and the one-hour cache at 2, the probe's 1.61M and the five machines' 1.10M). From the third reading:
+8 percent in 65.96M and 3 hours 58 minutes, so one percent was about 8.2M of this count, and the week went up by
+about 2.0 percent an hour. The readings are whole percents, so the step since the third was between 7.0 and 9.0
+percent: one percent between 7.3M and 9.4M, less than between the earlier readings (10.3M to 11.3M). From the
+first reading: 25 percent in 250.42M, 10.0M a percent. So the week's count rose faster against this count in the
+last four hours than before: either the owner's other use of the same week was larger in those hours, or the
+product weighs this session's messages more heavily than this count does (this session's own share, the
+orchestrator's, grew in those hours of questions and merges) [U]. What it changes in the plan (O28, the end at
+90%): from 45% at 342.65M, 90% is 45 percent further; at the cautious end (7.3M a percent) that is about 329M
+more, which puts the line at about 670M of this count, no longer at 820M; the orchestrator plans by 670M. At 2.0
+percent an hour the 22.75 hours from the fourth reading to the week's restart (Dec 31, 19:00 UTC) would use about
+46 percent more: the week would stand near 91% if the audit ran at this pace to the last hour, AT the line. It
+does not run at this pace to the end: by the owner's schedule (O60) no new build starts after about 08:00 UTC on
+Dec 31, after which the documents' last pass, the cross-team report, one landing, `master` and the final report
+use far less an hour. Expected [E]: about 68% at 08:00, about 74% at 12:00 and 76% to 80% at the final report,
+if the owner's other use stays as between the readings. If a reading or this count shows the week past 85%
+before the last landing, the orchestrator starts no further agent that is not needed for the landing, `master`
+and the report, and says so in the handoff. None of this is a measure of the product's own count [U], and the
+room it shows is not a yes for anything that needs the owner's word.
 
 What asking an agent again cost, measured for the 14 agents that were asked again by a message (each message
 once): their first runs took 3.47M together, all their later turns 5.66M in 105 messages. One agent took a third
@@ -1983,3 +2007,91 @@ Times are UTC, Dec 30.
   accepted changes as one commit each, every file the same as its reviewed one): one writer a ticket, ONE AFTER
   THE OTHER, then one reviewer for both. A single writer for both would have had about twenty sentences to try,
   and the seat ends an agent at 60 turns without a report.
+- 19:15:45 to 19:20:43. The three merged tickets' own tests in a checkout of their own at `6323d3d5` (TLS-205,
+  TLS-206, TLS-199: `python3 -m unittest test_locks test_scheduler test_sim_jobs test_run_job test_routing
+  test_reference`): "Ran 323 tests in 297.939s", OK. The three moved to review.
+- 19:21. A reviewer that built none of it read, at the batch's tip, the files of TLS-204 and DOC-030 that later
+  merges had changed again (the second such look of the day): accept for both. The two closed on QA's word of
+  19:07 and that look.
+- 19:26:49 to 19:29:16. Five messages arrived from the five check machines of the second landing: each says that
+  its story part is done with exit code 0 and published on its branch. They report what was collected from the
+  branches at 12:44 to 12:52 and change nothing. They arrived seven hours late because each waited in its
+  machine's session for the owner's tap (the owner approved them at about 19:27). Data, not an approval. The
+  orchestrator read them at 20:15.
+- 19:27. Two builders started: TLS-127 (a senior coder: the tests that depend on the machine) and TLS-143 (a
+  coder: a result file that is not the machine's).
+- 19:28 to 20:21. The owner was present, asked for every open question and answered fifty-one points on question
+  cards and three in their own words: section 4, rows O35 to O86. At about 19:53 the owner approved, on the
+  product's own card, two lines in the cloud environment's setup script (O58a); it is unproven until a fresh
+  session starts on the environment.
+- 20:14:58. The owner's fourth reading of the week's usage: 45% (section 8). This count stood at 342.65M.
+- 20:21. The owner asked how long the audit still takes and said what follows it: large player tests and battle
+  simulations with every team, with what other ROM hacks and forums say and the simulator's own numbers for
+  difficulty, and asked for a handoff and a master prompt for a fresh session (O86). Answered with the schedule:
+  the final report before the week's restart, about 17:00 UTC on Dec 31. The order of what is still built changed
+  with it: what large rounds need comes first (a bound for one game's cost, a yes that names its job and its end
+  day, the save guard, the approval's new form).
+- 20:24. TLS-143's first builder had stopped, as its brief told it to, before the ticket's core comparison: the
+  comparison prints one more line for the stored round `audit-dec30-sim`, whose record was made before the
+  change, and the brief had asked for unchanged output there. The orchestrator decided that the one new gap line
+  is right (the exit code stays 0, nothing stored is rewritten), wrote the decision on the ticket and started a
+  second builder on the first one's commits.
+- 20:24 to 20:27. The documents of TLS-172 and TLS-195 came back (3 agents, 438,088 tokens: two writers one after
+  the other, one reviewer; accept for both, two notes on TLS-172 kept for a follow-up). MERGED as one commit a
+  ticket: TLS-172 `9b186656` (the ticket tool refuses to close a ticket without QA's `ready` unless every path is
+  a document or a record) and TLS-195 `03882150`. Every code file is the same as its reviewed one; the five quick
+  checks are clean on the merged state. Their tests in a checkout of their own at `03882150`: `test_tickets
+  test_reference`, 20:24:50 to 20:25:11, "Ran 117 tests in 20.951s", OK; `tests/tools_check.py`, 20:25:11 to
+  20:25:56, "Ran 144 tests in 44.888s", OK (skipped=4). Both moved to review. From this merge on the tool itself
+  asks for QA's word before a ticket of code closes.
+- 20:27. TLS-132 (a bound for one game's cost, one launcher a game, a start by hand names its model and starters)
+  approved on the owner's words (O51) and given to a senior coder.
+- 20:28:48 to 20:28:51. The five check machines of the second landing archived (O47). A landing from now on
+  starts five fresh ones on the same five branch names.
+- 20:33. Sixteen tickets approved on the owner's recorded words of 19:29 to 20:03 (each ticket's file holds the
+  words): TLS-212, TLS-213, TLS-215, TLS-180, TLS-181, TLS-130, TLS-131, TLS-133, TLS-157, TLS-158, TLS-160,
+  DOC-024, DOC-025, and three that wait for after the audit by the owner's own words (TLS-156, TLS-136, TLS-163).
+  TLS-131's proposed change was written out before its approval to hold the owner's answer on a second try (none
+  for the simulator's kind). TLS-159 stays proposed (O53: measure first).
+- 20:33. TLS-193 (the settings check faults more ways in which a setting could be written elsewhere) MERGED as
+  `d67b2c95` after its line (4 agents, 491,856 tokens: builder, a review that asked for a fix, a fixer, the
+  second look: accept at `c80a2928`) and its documents (4 agents, 389,687 tokens: accept at `88b22bb2` after one
+  fix). Its tests in a checkout of their own at `d67b2c95`: `test_check_config test_routing`, 20:33:27 to
+  20:34:02, "Ran 104 tests in 35.606s", OK. In review.
+- 20:34:43 to 20:41:07. The orchestrator's whole test folder once on the merged state (O73), in a checkout of its
+  own at `9c993473`, beside three builders' own tests: "Ran 702 tests in 384.375s", FAILED (failures=1). The one
+  failure is `test_locks.Taking.test_a_job_whose_run_was_killed_holds_on_while_its_command_runs`, one of the
+  tests that depend on the machine (TLS-127); alone at 20:41:20: "Ran 1 test in 0.051s", OK.
+- 20:37. A third look at a batch's tip (1 agent, 73,775 tokens): TLS-193's documents had changed one file under
+  TLS-205's paths and one under TLS-172's again; a reviewer that built none of it read both at `9c993473`: accept
+  for both, nothing to fix. The orchestrator's own script (`diff_check.py`) named the two tickets before QA; the
+  slip of 19:13, when two such tickets were found only after QA, did not repeat.
+- 20:42. QA of the six merged tickets started: three QA agents that built and reviewed none of them, each in a
+  checkout of its own at `38e95653` (TLS-205 and TLS-206; TLS-199 and TLS-193; TLS-172 and TLS-195), each with
+  the guards' sentences for the next landing.
+- 20:46. Seven tickets filed from the owner's answers and one review (proposals file `audit-dec30-aq.md`):
+  TLS-216 (the spending approval's new form: checks in parts with no end day, a paid round by its own entry,
+  machines beyond five for a large round; O66, O82, O83, O85), TLS-217 (a ticket's builder or reviewer may not be
+  the QA seat; O41), TLS-218 (the guard over what may start paid work also names what the players' starters load,
+  and the queue's file; O52, O67), TLS-219 (the old brief in the calibration folder no longer asks a machine for
+  a message; O65), DOC-035 (eight rules the owner settled, written where each lives), DOC-036 (CLAUDE.md after
+  the audit; O48, O69), TLS-220 (the gate asks for the settings check when a link named like a settings folder
+  changes; it waits for the owner). The owner's words are recorded on five; six are approved.
+- 20:46 to 20:49. Two builders' lines ended. TLS-143: the second builder, a review (accept, one should-fix), a
+  fixer and the second look: accept at `c3786953` (4 agents, 448,969 tokens; the first builder 241,008); its
+  documents started with one writer on a new integration branch. TLS-132: built by a senior coder and accepted by
+  its reviewer at `27df93eb` (2 agents, 311,597 tokens), with notes. The orchestrator decided on the notes and
+  sent the ticket to a second senior coder for six points before anything is merged: `batch.sh` typed by hand
+  names the model and the starters too (the owner's words are about every command typed by hand); an untrue line
+  of the launcher; no second paid session of a game while a session that a killed launcher started still plays;
+  what a game has used is kept in the game's own state, so that the bound holds across a prune and a restore on
+  another machine; two sentences that say more than the code; one odd line of a session file no longer stops a
+  game.
+- 20:51. TLS-212 (the rule for a command that works through a folder, in every role file and the teams' guide,
+  held by the settings check; O38) given to a coder. Three builders work now (TLS-127, TLS-132, TLS-212), with
+  three QA agents and one writer beside them.
+- The orchestrator's recording slips since 19:00, as the owner asked them listed (O78): at 20:28 to 20:31 three
+  times of day written from memory into two launch texts and one task line (found at 20:33 by a `date -u`; none
+  reached the repository; the launch text of 20:49 was corrected before it was sent); the slip of 19:13 (two
+  tickets whose shared file a later merge had changed were found only after QA) is prevented since by a script
+  that is run before QA.
