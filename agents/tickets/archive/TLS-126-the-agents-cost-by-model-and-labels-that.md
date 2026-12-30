@@ -3,7 +3,7 @@ id: TLS-126
 team: tools
 owner_team: engineering
 title: The agents' cost by model, and labels that name several tickets
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -42,6 +42,7 @@ an agent whose last message is a call without a result is marked as still runnin
 - Every test of `agents/orchestrator/tests` passes.
 
 ## Decided
+2026-12-30: complete. built by a coder (829a1884), accepted by a code-reviewer that did not build it, found ready by QA in its own checkout; merged as 092d367e. The sentence QA found too wide is corrected by the orchestrator in the documents
 
 
 ## Log
@@ -54,3 +55,5 @@ an agent whose last message is a call without a result is marked as still runnin
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of the merged commit 092d367e, read at 55f1ed44 in a checkout of its own: READY. No must-fix. 59 tests OK; made-up transcripts with two families, both kinds of cache and the session's row matched sums done by hand, but for rounding (a family's part can differ by one token from its own weight; the parts add up to the row). Should-fix: the sentence in docs/WORKFLOWS.md, 'Tickets', and the script's first lines say more than the script does: a label such as 'TLS-097 and/or 098' or 'TLS-097 (098)' is booked wholly to the first ticket, not to '(not shared out)'.
+- 2026-12-30, orchestrator: review to complete. built by a coder (829a1884), accepted by a code-reviewer that did not build it, found ready by QA in its own checkout; merged as 092d367e. The sentence QA found too wide is corrected by the orchestrator in the documents

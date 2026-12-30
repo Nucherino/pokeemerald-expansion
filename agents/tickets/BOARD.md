@@ -2,15 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (4)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-112](open/TLS-112-a-check-may-be-made-of-parts-run-on-seve.md) | tools | engineering | A check may be made of parts run on several machines: the story check first | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 | code-reviewer |
-| [TLS-110](open/TLS-110-the-launcher-reads-a-draw-and-writes-eac.md) | tools | engineering | The launcher reads a draw and writes each game's facts | normal | 1 | normal |  | coder-10 | code-reviewer |
-| [TLS-124](open/TLS-124-the-ticket-tool-s-check-finds-what-its-m.md) | tools | engineering | The ticket tool's check finds what its moves refuse | normal | 1 | normal |  | coder-11 | code-reviewer |
-| [TLS-126](open/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  | coder-12 | code-reviewer |
-
 ## Implementing (12)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -65,5 +56,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 263, in [CLOSED.md](CLOSED.md)
+- Complete: 267, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

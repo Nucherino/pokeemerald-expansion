@@ -3,7 +3,7 @@ id: TLS-110
 team: tools
 owner_team: engineering
 title: The launcher reads a draw and writes each game's facts
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -51,6 +51,7 @@ A launcher started with a draw gives each game the temper and travel the draw na
 - The builder's report gives the text for docs/WORKFLOWS.md ("Players"); the orchestrator puts it in with the merge.
 
 ## Decided
+2026-12-30: complete. built by a coder, accepted by a code-reviewer that did not build it after one fix by another coder (377cd381), found ready by QA in its own checkout with stand-ins only; merged as a3753b93. No game has been played from a draw: that needs the owner's word for a round
 
 
 ## Log
@@ -63,3 +64,5 @@ A launcher started with a draw gives each game the temper and travel the draw na
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of the merged commit a3753b93, read at 55f1ed44 in a checkout of its own: READY. No must-fix. tools_check 85 OK (1 skipped: it needs a built table), draw and aggregate 26 OK; with stand-ins only (no player, session, emulator or build): an empty, binary, duplicate or wrong draw stops before any player; a DRAW in the environment changes nothing; odd words to batch.sh run no injected command; paths, addresses and the usual id forms become 'unknown'; temper and travel are equal to the old rule for all 54 games under five settings; fleet.sh, job_auth.py, scheduler.py, the settings, app/, the simulator and the saved games are untouched. Should-fix, for a follow-up ticket: 'playthrough.py --draw ""' (an unset variable) plays by the old rule without a word, while batch.sh refuses 'DRAW='. Notes: batch.sh prints 'started' for a draw the launcher then refuses (the refusal is in batch.log only); an empty or binary draw is refused without naming the file; if the launcher dies as a game turns done, 'ended' is never written.
+- 2026-12-30, orchestrator: review to complete. built by a coder, accepted by a code-reviewer that did not build it after one fix by another coder (377cd381), found ready by QA in its own checkout with stand-ins only; merged as a3753b93. No game has been played from a draw: that needs the owner's word for a round

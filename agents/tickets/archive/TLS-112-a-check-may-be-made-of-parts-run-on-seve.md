@@ -3,7 +3,7 @@ id: TLS-112
 team: tools
 owner_team: engineering
 title: A check may be made of parts run on several machines: the story check first
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -58,6 +58,7 @@ part records that fit together. Nothing weaker than today passes.
 - The builder's report gives the text for docs/WORKFLOWS.md; the orchestrator puts it in with the merge.
 
 ## Decided
+2026-12-30: complete. built by a coder (the branch's commits up to f8f09d54), accepted by a code-reviewer that did not build it after one fix by another coder, found ready by QA in its own checkout; merged as 03ab674c. One part was then run for real on this machine: two types in 709.1 s on the baseline's ROM (agents/results/audit-dec30/baseline/trial/)
 
 
 ## Log
@@ -76,3 +77,5 @@ part records that fit together. Nothing weaker than today passes.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of the merged commit 03ab674c, read at 69fd24e5 in a checkout of its own: READY. No must-fix, no should-fix. 44 gate tests OK; own attacks on part sets in made-up repositories (a part missing; fewer words in the part, the lines or the command; broken record shapes; sets of two N together; another commit or ROM; the same push adding, reordering or dropping parts; a skip by someone who is no second party) were all refused with a reason, with one traceback that the Log already knows (a record that is not UTF-8). By reading, nothing the gate refused before is let through. Notes: the push that brings 'parts' still needs the whole story check once; a part record without a state is refused with a thin message; no part has run on a second machine, so whether another machine's build gives the same ROM is not shown.
+- 2026-12-30, orchestrator: review to complete. built by a coder (the branch's commits up to f8f09d54), accepted by a code-reviewer that did not build it after one fix by another coder, found ready by QA in its own checkout; merged as 03ab674c. One part was then run for real on this machine: two types in 709.1 s on the baseline's ROM (agents/results/audit-dec30/baseline/trial/)

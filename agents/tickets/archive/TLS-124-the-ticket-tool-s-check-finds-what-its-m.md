@@ -3,7 +3,7 @@ id: TLS-124
 team: tools
 owner_team: engineering
 title: The ticket tool's check finds what its moves refuse
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -53,6 +53,7 @@ write a line of its own.
 - Every test of `agents/orchestrator/tests` passes.
 
 ## Decided
+2026-12-30: complete. built by a coder, accepted by a code-reviewer that did not build it after one fix by another coder (1a2ea901), found ready by QA in its own checkout; merged as 473968b9. QA's two should-fix points go to a follow-up ticket
 
 
 ## Log
@@ -64,3 +65,5 @@ write a line of its own.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of the merged commit 473968b9, read at 55f1ed44 in a checkout of its own: READY. No must-fix. 42 ticket tests OK, check 313 tickets and 0 faults, evidence 0 changed; against the scripts of 69fd24e5 the new tests fail (40 failures, 9 errors). On a scratch copy every new fault built by hand was reported, bad --by values and heading lines were refused, and 279 of 283 archived tickets were reopened, written into and closed again without losing a line (4 refused to reopen because tickets being built depend on them, as decided). Should-fix, for a follow-up ticket: a Log text that quotes the tool's own words "assignee set to" with the reviewer's name makes a fault that only a hand edit cures; 'section' can still rewrite a ticket's text after the owner's yes is recorded; the README's row for 'assignee' and one refusal leave out the underscore.
+- 2026-12-30, orchestrator: review to complete. built by a coder, accepted by a code-reviewer that did not build it after one fix by another coder (1a2ea901), found ready by QA in its own checkout; merged as 473968b9. QA's two should-fix points go to a follow-up ticket
