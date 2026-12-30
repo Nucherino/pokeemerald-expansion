@@ -17,15 +17,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-215](open/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 | code-reviewer |
 | [TLS-224](open/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |
 
-## Implementing (3)
+## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-232](open/TLS-232-after-a-lost-fight-the-play-tools-show-0.md) | tools | engineering | After a lost fight the play tools show 0 Badges and money far above the cap: find out why | high | 7 | normal |  | coder-191 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-035](open/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 |  |
+| [TLS-157](open/TLS-157-a-fleet-job-can-end-its-games-at-a-badge.md) | tools | player-experience | A fleet job can end its games at a Badge | normal | 1 | normal | **yes** 2026-12-30 | coder-197 |  |
 
-## Approved (31)
+## Approved (30)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,7 +38,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-036](open/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-130](open/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** 2026-12-30 |  |  |
-| [TLS-157](open/TLS-157-a-fleet-job-can-end-its-games-at-a-badge.md) | tools | player-experience | A fleet job can end its games at a Badge | normal | 1 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-160](open/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
 | [TLS-163](open/TLS-163-the-move-animations-the-hack-changed-are.md) | tools | art | The move animations the hack changed are played by a standing check | normal | 1 | normal |  |  |  |
