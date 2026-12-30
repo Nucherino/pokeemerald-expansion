@@ -26,7 +26,7 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 |---|---|---|---|
 | Owner | the person | decides what the game should be; starts rounds; says yes to balance, story, wild lists, new art, redesigns | |
 | Orchestrator | the main Claude session | starts every agent (leads, inspectors, coders), reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
-| Team lead | `team-lead`: Fable, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them) | changes the game, starts players or other agents, runs `ticket.py` |
+| Team lead | `team-lead`: Fable, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them) | changes the game, starts players, a simulator run or other agents, runs `ticket.py` |
 | Analyst | `analyst`: Sonnet, high effort; some seats differ ("The seats") | analyses stored evidence for one team, returns findings and proposals | changes anything, starts a simulator run or a player |
 | Artist | `artist`: Sonnet, high effort; the art director differs ("The seats") | proposes and validates art | puts new art into the game |
 | Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead (the orchestrator starts it), returns a short list | files tickets itself |
