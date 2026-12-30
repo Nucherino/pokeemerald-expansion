@@ -3,7 +3,7 @@ id: DOC-017
 team: docs
 owner_team: documentation
 title: Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -53,6 +53,7 @@ from":
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. merged at 70b294e3; the reviewer accepted 8bd298ab (fifth look) and QA found the merge ready; one should-fix point and three notes go to DOC-018
 
 
 ## Log
@@ -78,3 +79,6 @@ from":
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of 70b294e3 (DOC-017): ready; four pictures drawn and read, arrows match, proposals unbuilt; should-fix: picture 3 does not say the play line and pool jobs read `dev`'s spending approval.
+- 2026-12-30, orchestrator: The line above is QA's own (a checkout of its own at 639b8131; it drew and looked at all four pictures and checked all 29 arrows of picture 3). No must-fix. Not built here, for DOC-018: picture 3 (lines 7, 18, 115, 124) draws the approval node as this checkout holds it, while job_auth.py (`spending_on_dev`) and run_job.py --slot (`on_dev`) read `dev`'s: the arrows and rows should say which file is read from where; its text at line 78, 'Every agent also has a shell', is not true of players and the interviewer (agents/teams/README.md); picture 2's case 4 leaves out the line `living` writes to failures.jsonl, and says `status` and `busy` only read although both can create the locks folder.
+- 2026-12-30, orchestrator: review to complete. merged at 70b294e3; the reviewer accepted 8bd298ab (fifth look) and QA found the merge ready; one should-fix point and three notes go to DOC-018

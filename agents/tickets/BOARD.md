@@ -2,13 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (3)
+## Review (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-120](open/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  | coder-34 | code-reviewer |
-| [DOC-016](open/DOC-016-the-engineer-s-reference-where-each-fact.md) | docs | documentation | The engineer's reference: where each fact is held, and the pages no document held yet | normal | 1 | normal |  | doc-keeper-24 | code-reviewer |
-| [DOC-017](open/DOC-017-four-pictures-for-the-engineer-the-push.md) | docs | documentation | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | normal | 1 | normal |  | doc-keeper-26 | code-reviewer |
 
 ## Implementing (1)
 
@@ -79,5 +77,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 285, in [CLOSED.md](CLOSED.md)
+- Complete: 287, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

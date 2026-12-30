@@ -3,7 +3,7 @@ id: DOC-016
 team: docs
 owner_team: documentation
 title: The engineer's reference: where each fact is held, and the pages no document held yet
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -54,6 +54,7 @@ to look things up in, each row with the file that proves it.
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. merged at 302637d8; the reviewer accepted 6f78e71b (third look) and QA found the merge ready; two should-fix points and two notes go to DOC-018
 
 
 ## Log
@@ -73,3 +74,6 @@ to look things up in, each row with the file that proves it.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of 302637d8 (DOC-016): ready; docs_check 83/0/0, evidence 0 changed; should-fix: teams.md output lacks the settings line, frozen-surfaces.md overstates the settings check.
+- 2026-12-30, orchestrator: The line above is QA's own (a checkout of its own at 639b8131; all eleven claims checked, ten hold, the first but for one block of output). No must-fix. Its two should-fix points are not built here, because the pages were accepted by the reviewer as they are; they go to DOC-018: teams.md lines 26 and 27 show two of the three lines check_config.py prints (the third, on the settings file, came with TLS-115); frozen-surfaces.md lines 100 to 102 say the settings check fails for any other content, but the rule compares the parsed JSON, so another layout passes (the reviewer's note, the same). QA did not run ticket.py (its brief barred ticket edits and it took the tool as a whole to be barred): the README's rows 2 and 3 were run by the reviewer at 6f78e71b.
+- 2026-12-30, orchestrator: review to complete. merged at 302637d8; the reviewer accepted 6f78e71b (third look) and QA found the merge ready; two should-fix points and two notes go to DOC-018
