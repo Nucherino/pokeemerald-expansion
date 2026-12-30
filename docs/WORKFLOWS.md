@@ -666,13 +666,14 @@ plans. The file starts nothing.
 ## A round's evidence
 
 One folder per round: `agents/results/rounds/ROUND/`. Its `round.json` (written by the orchestrator) says what was
-planned: which games by tag, which jobs, and what is recorded about the round as a whole. `python3
-agents/orchestrator/aggregate.py ROUND` reads the games where they lie (`agents/saved_runs/`, with their rows of
-`agents/results/playthrough_runs.csv`) and the jobs' records (`jobs/ID/record-tryN.json`, as `run_job.py` writes
-them), and writes `manifest.json`: every game and job, each planned one that is missing as missing, and every fact
-that no file records as the word `unknown`. A game is done only when its status says `done` and its four files are
-there and not empty; a job only when its newest record says `done` with exit code 0; anything else (still playing,
-parked, stuck, cut short) is listed as failed with its state. It moves and changes no stored file.
+planned: which games by tag, which jobs, which machines (`machines`: the branches the round's players ran on),
+and what is recorded about the round as a whole. `python3 agents/orchestrator/aggregate.py ROUND` reads the games
+where they lie (`agents/saved_runs/`, with their rows of `agents/results/playthrough_runs.csv`) and the jobs'
+records (`jobs/ID/record-tryN.json`, as `run_job.py` writes them), and writes `manifest.json`: every game and job,
+each planned one that is missing as missing, and every fact that no file records as the word `unknown`. A game is
+done only when its status says `done` and its four files are there and not empty; a job only when its newest
+record says `done` with exit code 0; anything else (still playing, parked, stuck, cut short) is listed as failed
+with its state. It moves and changes no stored file.
 A commit or a ROM's hash is 40 hex digits, the letters small as git writes them: anything else but `unknown`, in a
 game, a job's newest record or `round.json`, is a fault and is never compared. A round with a planned game or job
 missing is never `comparable: yes`. A run of the round that `playthrough_runs.csv` names more than once is a fault
@@ -688,6 +689,39 @@ with exit code 0, and the branch holds that record; a file that is here already 
 other bytes is reported and kept, and whoever collects decides what to do with it. The manifest lists for every
 job its `results` (path, size, sha1) and `missing_results`; a job with a result file that is missing, empty,
 cannot be read or is not a file of the job's own folder is listed as failed.
+
+**A round's tokens.** `--from-branch` also keeps each branch's token rows in the round's folder, in
+`tokens/NAME.json`: the rows of its `agents/results/playthrough_runs.csv` for the round's tags, and every row of
+its interviewer's table, `interview_cost.csv`. NAME is the branch's name without `origin/`: a `/` becomes `__`,
+and any other character that is not a letter A to Z, a digit, `.`, `_` or `-` becomes `_`. A token file that is
+here already is never overwritten: one with other rows is reported and kept, and newer rows are taken only when
+it is gone. Delete it for that only before it is committed. Once `dev` holds it, it is a stored result under
+`agents/results/`: the evidence check (`tests/evidence_check.py`) holds it to its bytes and reports one that is
+gone. It stays, and newer rows of that branch are not taken into it.
+
+The manifest's `tokens` totals the files in weighted tokens, for each machine and model family. A game's family
+is that of the model its `status.json` records; an interviewer's row names no model, so its family is `unknown`.
+
+- A game no machine has a row for is counted from this checkout's table, under the machine `unknown`; with no row
+  there either, it is in no total. An interviewer's row that is only here is not counted.
+- A game or an interviewer's row that several machines hold is counted once, under them together. A game whose
+  `ktokens` differ between machines, or that one machine names twice, is counted nowhere.
+- An interviewer's row names no round. One from before the round's first recorded start is left out, and so is
+  one from more than 10 minutes after the last recorded end of its machine's games (of all the round's games, for
+  a machine with no players' row). Where one of those games records no end, the row is counted and a gap says so.
+- A row that is not whole (no newline after it, or not the header's number of fields), or that holds no whole
+  number of tokens, is in no total.
+
+Gaps name each machine without players' or without interviewers' rows, say what is left out, and say that no file
+records the caretakers' tokens. None of these gaps changes `complete`, `comparable` or what `--check` says. A
+round whose `round.json` lists no `machines`, that has no token file and whose games record no fact of their own
+(round 4) has no `tokens`.
+
+Limits: `interview.py` writes the machine's local time and a game records UTC, so on a machine that is not set to
+UTC both time bounds are off by the difference. A table cut just after a newline reads as whole: a game lost that
+way still shows in a gap, an interviewer's row lost that way does not. An interviewer's row that one branch holds
+twice is counted twice. Two branches whose names give one file name (`x/y` and `x__y`, or `x+y` and `x_y`)
+share it, and the second is not taken.
 
 For a simulator job the manifest also lists under `sim` each run's configuration hash, ROM and setting from the
 settings file, or holds the word `unknown` there when the file is not there, cannot be read or does not say all

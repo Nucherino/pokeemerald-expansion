@@ -407,6 +407,232 @@ class MadeUp(unittest.TestCase):
         saved.write_bytes(b"")
         self.assertEqual(aggregate.collect("r9", self.root)["jobs"][0]["missing_results"], [self.own("sim-fire", "sim.json") + " (empty)"])
 
+    def table(self, file: str, header: str, *rows: str) -> None:
+        path = self.root / "agents/results" / file
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("".join(f"{line}\n" for line in (header, *rows)))
+
+    def players(self, *rows: str) -> None:
+        """A machine's table of games, as playthrough.py writes it (the columns that matter here)."""
+        self.table("playthrough_runs.csv", "run,state,sessions,ktokens", *rows)
+
+    def interviewers(self, *rows: str) -> None:
+        """A machine's table of the interviewer's calls, as interview.py writes it."""
+        self.table("interview_cost.csv", "time,runs,tokens,dollars", *rows)
+
+    FOUR = [f"{kind}-average-0-r9a" for kind in ("fire", "water", "grass", "ice")]
+
+    def four_games(self, **parts) -> None:
+        self.describe(games={"r9a": self.FOUR}, jobs=[], **parts)
+        for name, model in zip(self.FOUR, ("haiku", "claude-haiku-x", "claude-sonnet-x", "")):
+            self.game(name, model=model, started="2027-01-05T09:00:00Z")
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_the_tokens_of_two_machines_are_the_sums_of_their_rows_and_a_machine_without_rows_is_a_gap(self) -> None:
+        fire, water, grass, ice = self.FOUR
+        self.four_games(machines=["slot-3", "slot-4", "origin/slot-5"])
+        self.repository()
+
+        def first() -> None:
+            self.players(f"{fire},done,3,120", f"{water},done,2,30", "fire-average-0-r8z,done,9,9999")  # the last is another round's
+            self.interviewers("2027-01-04 23:00,4,70000,0.1", "2027-01-05 09:20,2,1500,0.01", "2027-01-05 09:40,1,500,0.01")  # the first: an earlier round's
+
+        def second() -> None:
+            self.players(f"{grass},done,4,800", f"{ice},done,1,7")
+            self.interviewers("2027-01-05 09:30,2,2000,0.02")
+
+        self.branch("slot-3", first)
+        self.branch("slot-4", second)
+        self.branch("slot-5", lambda: (self.root / "notes.txt").write_text("no games ran here\n"))
+        lines = aggregate.from_branches("r9", ["slot-3", "slot-4", "slot-5"], self.root)
+        kept = "agents/results/rounds/r9/tokens"
+        self.assertEqual(lines[3:], [f"slot-3: took 2 players' and 3 interviewers' token rows into {kept}/slot-3.json",
+                                     f"slot-4: took 2 players' and 1 interviewers' token rows into {kept}/slot-4.json",
+                                     "slot-5: no token row of the round r9"])
+        self.assertFalse(any((self.root / "agents/results" / name).exists() for name in ("playthrough_runs.csv", "interview_cost.csv")))  # no table is written
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual({key: value for key, value in m["tokens"].items() if key != "unit"}, {
+            "players": {"haiku": 150000, "sonnet": 800000, "unknown": 7000}, "interviewers": {"unknown": 4000}, "caretakers": "unknown",
+            "total_without_caretakers": 961000,
+            "machines": {"slot-3": {"players": {"haiku": 150000}, "interviewers": {"unknown": 2000}},
+                         "slot-4": {"players": {"sonnet": 800000, "unknown": 7000}, "interviewers": {"unknown": 2000}},
+                         "slot-5": {"players": "unknown", "interviewers": "unknown"}}})
+        for gap in ("machines with no players' token row of the round: slot-5", "machines with no interviewers' token row of the round: slot-5",
+                    "the interviewers' rows name no model: their model family is unknown",
+                    "1 interviewers' rows are from before the round's first recorded start (2027-01-05 09:00) and are left out",
+                    "the caretakers' tokens are recorded in no file: they are unknown, and in no total"):
+            self.assertIn(gap, m["gaps"])
+        self.assertIn("tokens (weighted): players 957000 (haiku 150000, sonnet 800000, unknown 7000); interviewers 4000 (unknown 4000); caretakers unknown",
+                      aggregate.summary(m))
+        self.assertEqual((m["complete"], m["comparable"]), ("yes", "unknown"))  # no token gap changes either
+        self.assertEqual(aggregate.from_branches("r9", ["slot-3", "slot-4"], self.root), [f"{ref}: no record of the round r9" for ref in ("slot-3", "slot-4")])
+        before = (self.root / kept / "slot-3.json").read_bytes()
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "what was collected")
+        self.branch("origin/slot-3", lambda: self.players(f"{fire},done,4,121"))  # the same machine, as fetched, with a newer row
+        self.assertIn(f"origin/slot-3: {kept}/slot-3.json is here already with other rows: kept as it is, not overwritten",
+                      aggregate.from_branches("r9", ["origin/slot-3"], self.root))
+        self.assertEqual((self.root / kept / "slot-3.json").read_bytes(), before)
+
+    def rows_of(self, machine: str, players: list = (), interviewers: list = ()) -> None:
+        """A machine's rows as --from-branch keeps them."""
+        path = self.round / "tokens" / f"{machine}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"branch": machine, "players": [{"run": run, "ktokens": tokens} for run, tokens in players],
+                                    "interviewers": [dict(zip(aggregate.INTERVIEW, row)) for row in interviewers]}))
+
+    def test_one_row_on_two_machines_counts_once_and_rows_that_differ_count_nowhere(self) -> None:
+        fire, water, grass, ice = self.FOUR
+        self.four_games()
+        call = ("2027-01-05 09:20", "2", "1000", "0.01")
+        self.rows_of("slot-3", [(fire, "100"), (water, "20"), (grass, "5"), (grass, "5")], [call])
+        self.rows_of("slot-4", [(fire, "100"), (water, "21"), (ice, "?")], [call])
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["tokens"]["machines"], {"slot-3": {"players": "unknown", "interviewers": "unknown"},
+                                                   "slot-3 and slot-4": {"players": {"haiku": 100000}, "interviewers": {"unknown": 1000}},
+                                                   "slot-4": {"players": "unknown", "interviewers": "unknown"}})
+        self.assertEqual(m["tokens"]["total_without_caretakers"], 101000)
+        for gap in ("round.json names no `machines`, the branches the round's players ran on: a machine that sent no rows cannot be named",
+                    f"a machine names {grass} more than once (slot-3): its players' tokens are counted nowhere",
+                    f"the players' rows of {water} differ between machines, and are counted nowhere: slot-3 says 20 thousand, slot-4 says 21 thousand",
+                    "2 token rows are the same on slot-3 and slot-4: each is counted once, under them together",
+                    f"1 token rows hold no whole number of tokens and are in no total: {ice}"):
+            self.assertIn(gap, m["gaps"])
+        self.assertNotIn("have no players' token row", " ".join(m["gaps"]))
+
+    def test_rows_that_are_only_here_and_rows_that_are_nowhere(self) -> None:
+        fire, water, grass, ice = self.FOUR
+        self.four_games(machines=["slot-3"])
+        self.players(f"{water},done,2,30", f"{fire},done,1,999")  # merged here by hand; fire's machine row is the one that counts
+        self.interviewers("2027-01-04 23:00,4,70000,0.1", "2027-01-05 09:20,2,1500,0.01", "2027-01-05 09:30,2,2000,0.02")
+        self.rows_of("slot-3", [(fire, "100")], [("2027-01-05 09:20", "2", "1500", "0.01")])
+        self.rows_of("a-jobs-branch", interviewers=[("2027-01-04 23:00", "4", "70000", "0.1")])  # only an earlier round's row: no machine of this one
+        (self.round / "tokens/broken.json").write_bytes(b"[" * 200000)
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["tokens"]["machines"], {"slot-3": {"players": {"haiku": 100000}, "interviewers": {"unknown": 1500}},
+                                                   "unknown": {"players": {"haiku": 30000}, "interviewers": "unknown"}})
+        for gap in ("tokens/broken.json cannot be read: its rows are in no total",
+                    f"2 games have no players' token row, on a machine or here, and are in no total: {grass}, {ice}",
+                    "1 games have a players' token row only in this checkout's table: counted under the machine unknown",
+                    "1 rows of agents/results/interview_cost.csv here are on no collected branch: they name no machine, and are not counted"):
+            self.assertIn(gap, m["gaps"])
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_a_row_that_was_cut_short_gives_no_number_and_is_named(self) -> None:
+        fire, water, grass, ice = self.FOUR
+        self.four_games(machines=["slot-3", "slot-4"])
+        self.repository()
+        games, calls = "agents/results/playthrough_runs.csv", "agents/results/interview_cost.csv"
+
+        def cut(file: str, end: str) -> None:
+            with open(self.root / file, "a") as table:
+                table.write(end)
+
+        def first() -> None:
+            self.players(f"{fire},done,3,120")
+            cut(games, f"{water},done,2,8")  # meant 800: no newline after it
+            self.interviewers("2027-01-05 09:20,2,1500,0.01", "2027-01-05 09:30,2,50",  # meant 50000: no dollars field
+                              "2027-01-05 09:40,1,52027-01-05 09:50,1,500,0.01")  # a cut row with the next one written onto it
+
+        def second() -> None:  # nothing whole at all
+            self.players()
+            cut(games, f"{grass},done,4,8")
+
+        self.branch("slot-3", first)
+        self.branch("slot-4", second)
+        lines = aggregate.from_branches("r9", ["slot-3", "slot-4"], self.root)
+        self.assertIn(f"slot-4: rows that are not whole, and in no total: {games}, line 2 (starts '{grass}')", lines)
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["tokens"]["players"], m["tokens"]["interviewers"], m["tokens"]["total_without_caretakers"]),
+                         ({"haiku": 120000}, {"unknown": 1500}, 121500))
+        for gap in (f"3 token rows of slot-3 are not whole (cut short, or not the header's number of fields) and are in no total: "
+                    f"{games}, line 3 (starts '{water}'), {calls}, line 3 (starts '2027-01-05 09:30'), {calls}, line 4 (starts '2027-01-05 09:40')",
+                    f"1 token rows of slot-4 are not whole (cut short, or not the header's number of fields) and are in no total: {games}, line 2 (starts '{grass}')",
+                    "machines with no players' token row of the round: slot-4"):
+            self.assertIn(gap, m["gaps"])
+
+    def test_a_row_cut_short_in_this_checkouts_table_is_not_counted_either(self) -> None:
+        fire, water, grass, ice = self.FOUR
+        self.four_games(machines=["slot-3"])
+        self.players(f"{fire},done,3,120")
+        with open(self.root / "agents/results/playthrough_runs.csv", "a") as table:
+            table.write(f"{water},done,2,8")
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["tokens"]["players"], {"haiku": 120000})
+        for gap in (f"3 games have no players' token row, on a machine or here, and are in no total: {grass}, {ice}, {water}",
+                    "1 token rows of this checkout are not whole (cut short, or not the header's number of fields) and are in no total: "
+                    f"agents/results/playthrough_runs.csv, line 3 (starts '{water}')"):
+            self.assertIn(gap, m["gaps"])
+
+    def test_an_interviewers_call_after_the_machines_games_ended_is_another_rounds(self) -> None:
+        fire, water, grass, ice = self.FOUR
+        self.describe(games={"r9a": self.FOUR}, jobs=[], machines=["slot-3", "slot-4"])
+        for name, ended in zip(self.FOUR, ("10:00", "11:00", "20:00", "20:00")):
+            self.game(name, started="2027-01-05T09:00:00Z", ended=f"2027-01-05T{ended}:00Z")
+        self.rows_of("slot-3", [(fire, "1"), (water, "1")], [("2027-01-05 11:10", "1", "10", "0"),  # under way as its last game ended
+                                                             ("2027-01-05 11:11", "1", "999", "0"),  # its machine plays another round
+                                                             ("2027-03-01 09:00", "1", "999999", "0")])
+        self.rows_of("slot-4", [(grass, "1"), (ice, "1")], [("2027-01-05 15:00", "1", "200", "0")])  # this one still plays then
+        self.rows_of("no-games", interviewers=[("2027-01-05 20:10", "1", "3000", "0"), ("2027-01-05 20:11", "1", "999", "0")])  # by all the round's games
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["tokens"]["interviewers"], {"unknown": 3210})
+        self.assertIn("3 interviewers' rows are from more than 10 minutes after the last recorded end of their machine's games and are left out", m["gaps"])
+        self.assertNotIn("records no end", " ".join(m["gaps"]))
+        self.game(water, again=True, started="2027-01-05T09:00:00Z")  # slot-3 has a game without an end now
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["tokens"]["interviewers"], {"unknown": 3210 + 999 + 999 + 999999})
+        self.assertIn("5 interviewers' rows are counted though a game they could be about records no end: a later round's call cannot be told from this one's", m["gaps"])
+
+    def test_a_round_stored_before_tokens_were_collected_has_none_and_a_new_one_always_says(self) -> None:
+        self.describe(games={"r9a": self.FOUR}, jobs=[])
+        for name in self.FOUR:
+            self.game(name)
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(("tokens" in m, [gap for gap in m["gaps"] if "token" in gap]), (False, []))
+        self.game(self.FOUR[0], again=True, slot="3")  # one fact of its own: a game of a round that is collected now
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["tokens"]["players"], m["tokens"]["total_without_caretakers"], m["tokens"]["caretakers"]), ("unknown", "unknown", "unknown"))
+        self.assertIn("tokens (weighted): players unknown; interviewers unknown; caretakers unknown", aggregate.summary(m))
+        self.describe(games={"r9a": self.FOUR}, jobs=[], machines="slot-3")
+        with self.assertRaisesRegex(aggregate.No, "round.json is missing or does not describe"):
+            aggregate.collect("r9", self.root)
+
+    def test_a_rom_named_by_one_run_counts_though_another_run_does_not_say(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"])
+        other = "3" * 40
+        runs = [json.loads(settings_file(rom=other))["runs"][0], json.loads(settings_file("x"))["runs"][0]]  # the second: no configuration
+        self.fought("sim-fire", json.dumps({"runs": runs}).encode())
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["jobs"][0]["sim"], m["comparable"], self.check()), ("unknown", "unknown", 1))
+        self.assertIn(f"simulator job sim-fire: its record says ROM {ROM[:10]} and its settings file says ROM {other[:10]}", m["gaps"])
+
+    def test_sim_py_is_known_however_its_path_is_spelled(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"])
+        self.fought("sim-fire", settings_file(), command=["python3", "./agents/sim/sim.py", "--out", self.own("sim-fire", "sim.csv")])
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["jobs"][0]["sim"][0]["config"], [r["path"] for r in m["jobs"][0]["results"]]),
+                         (CONFIG, [self.own("sim-fire", "sim.csv"), self.own("sim-fire", "sim.json")]))
+        (self.root / self.own("sim-fire", "sim.json")).unlink()
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["complete"], m["jobs"][0]["missing_results"]), ("no", [self.own("sim-fire", "sim.json")]))
+
+    def test_a_job_record_nested_too_deep_is_one_that_cannot_be_read(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"])
+        self.record("sim-fire", 1, "done")
+        (self.root / self.own("sim-fire", "record-try1.json")).write_bytes(b"[" * 200000)
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["failed"]["jobs"], m["jobs"][0]["state"]), (["sim-fire"], "unreadable record"))
+        self.assertEqual(aggregate.command_of(self.root / self.own("sim-fire", "record-try1.json")), [])
+
+    def test_a_setting_that_cannot_be_written_into_the_manifest_is_unknown(self) -> None:
+        """An older Python reads deeper than it writes with an indent; here the writing is made to fail so."""
+        self.describe(games={}, jobs=["sim-fire"])
+        self.fought("sim-fire", settings_file())
+        saved = self.root / self.own("sim-fire", "sim.json")
+        self.assertNotEqual(aggregate.runs_in(saved), "unknown")
+        with mock.patch.object(aggregate.json, "dumps", side_effect=RecursionError):
+            self.assertEqual(aggregate.runs_in(saved), "unknown")
+
     def test_a_missing_job_is_missing_and_a_failed_job_is_failed(self) -> None:
         self.record("sim-fire", 1, "done")
         self.record("sim-water", 1, "failed")

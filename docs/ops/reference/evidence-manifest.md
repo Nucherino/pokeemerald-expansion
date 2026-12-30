@@ -52,6 +52,7 @@ The orchestrator writes it. "Read by" names functions of `aggregate.py`.
 | `about` | one text about the round | `collect` |
 | `games` | for each tag: `every type with every starter`, `one game a type`, or a list of names | `planned_names` |
 | `jobs` | the ids of the planned jobs | `jobs_of` |
+| `machines` | the branches the round's players ran on; may be left out; anything but a list of names is refused (`recorded` has a key of the same name, a fact about the round) | `collect`, `tokens_of`, `tokens_from_branch` |
 | `recorded` | `commit`, `rom_sha1`, `build`, `simulator`, `models`, `dates`, `machines`; a key not there is `unknown` | `collect` |
 
 ## `manifest.json`: top keys
@@ -66,7 +67,8 @@ The orchestrator writes it. "Read by" names functions of `aggregate.py`.
 | `missing` | `games` and `jobs`: planned and not there | `collect` |
 | `failed` | `games` and `jobs`: there and not done | `collect` |
 | `faults` | what contradicts the plan or a game's folder; a commit or ROM's hash that is neither 40 hex digits (the letters small) nor `unknown`; a run of the round that the table of games names more than once | `collect`, `games_of` |
-| `gaps` | the facts no file records; why not comparable; each settings file that names another ROM than its job's record; simulator jobs of one setting that differ in configuration or ROM, or whose `sim` is `unknown` | `collect`, `other_roms`, `setting_gaps` |
+| `gaps` | the facts no file records; why not comparable; each settings file that names another ROM than its job's record; simulator jobs of one setting that differ in configuration or ROM, or whose `sim` is `unknown`; what the token totals lack (machines, games and rows), and the caretakers | `collect`, `other_roms`, `setting_gaps`, `tokens_of` |
+| `tokens` | `unit`; `players` and `interviewers`: weighted tokens by model family, or `unknown`; `caretakers`: `unknown`; `total_without_caretakers`; `machines`: `players` and `interviewers` of each (a name can be `unknown`, or several joined with `and`); not there for a round stored before token rows were collected | `tokens_of` |
 | `games` | one entry a game (below) | `game` |
 | `jobs` | one entry a job (below) | `jobs_of` |
 
@@ -100,6 +102,10 @@ A game is done when its status says `done` and `files.missing` is empty.
 A job is done when its newest record says `done` with exit code 0 and no result file is missing. The records are
 `jobs/ID/record-tryN.json` in the round's folder ([Lock and job states](lock-states.md), "`run_job.py`: what it
 returns and writes"). Round 4 has no job.
+
+`--from-branch` keeps the token rows of one branch in `tokens/NAME.json`: `branch`, `players` (rows of its table
+of games, by column), `interviewers` (rows of its interviewer's table) and `unreadable` (where each row that is
+not whole stands). Round 4 has no such file, and its stored manifest has no `tokens`.
 
 The third file of round 4's folder, `interviews.json`, is not part of the manifest
 ([`WORKFLOWS.md`](../../WORKFLOWS.md), "A round's evidence").

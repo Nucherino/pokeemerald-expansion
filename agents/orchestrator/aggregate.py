@@ -12,6 +12,7 @@ What a round is, is in agents/results/rounds/ROUND/round.json, written by the or
   agents/results/playthrough_runs.csv. No stored file is moved, copied or changed.
 - `jobs`: the ids of the planned jobs. Their records are agents/results/rounds/ROUND/jobs/ID/record-tryN.json, as
   run_job.py writes them; the newest try counts, and the tries before it stay in the manifest.
+- `machines`: the branches the round's players ran on.
 - `recorded`: what is known about the round as a whole (commit, ROM, build, simulator, models), each with where it
   is recorded, or the word unknown.
 
@@ -50,10 +51,28 @@ two gaps change neither `comparable` nor what --check says. Jobs of different se
 A game's own facts (commit, ROM, model, effort, temper, slot, session, start, end) are read from its status.json
 when it holds them under those names. playthrough.py writes them for games started from now on; for a game started
 before they are unknown.
+
+The tokens of players and interviewers are in two tables a machine writes and pushes on its own branch:
+agents/results/playthrough_runs.csv (playthrough.py: one row a game, `ktokens` in thousands) and
+agents/results/interview_cost.csv (interview.py: one row a call, `tokens`), both weighted. --from-branch keeps a
+branch's rows of the round in agents/results/rounds/ROUND/tokens/, and the manifest's `tokens` totals them for each
+machine and model family. A game's family is that of the model its status.json records; an interviewer's row names
+none. An interviewer's row names no round either: one from before the round's first recorded start is left out, and
+one from more than CALL_MINUTES after the last recorded end of its machine's games (of all the round's games, for a
+machine with no players' row). Where one of those games records no end, the row is counted and a gap says so. A row
+of either table that is not whole (cut short: no newline after it, or not the header's number of fields) is in no
+total and is named. No file records a caretaker's tokens: they are `unknown`. A game no machine has a row for is counted from this
+checkout's table, under the machine `unknown`. One row on several machines is counted once, under them together; a
+run whose rows differ between machines, or that one machine names twice, is counted nowhere. A machine without rows
+and whatever is left out are gaps; none of them changes `complete`, `comparable` or what --check says. A round with
+no `machines`, no rows from a branch and no game that records a fact of its own has no `tokens`: it was stored
+before they were collected.
 """
 import argparse
 import csv
+import datetime
 import hashlib
+import io
 import json
 import os
 import re
@@ -74,6 +93,10 @@ ASKED = ("mode", "seed", "skill", "healed", "teams", "replay", "after_loss", "le
 UNKNOWN = "unknown"
 HASHES = ("commit", "rom_sha1")  # the facts that say which game was played
 SHA = r"[0-9a-f]{40}"
+TOKENS = {"players": "agents/results/playthrough_runs.csv", "interviewers": "agents/results/interview_cost.csv"}  # as a machine's branch holds them
+INTERVIEW = ("time", "runs", "tokens", "dollars")  # the columns interview.py writes
+FAMILIES = ("haiku", "sonnet", "opus", "fable")
+CALL_MINUTES = 10  # interview.py writes a call's row once it has answered, and gives it this long
 
 
 class No(Exception):
@@ -160,7 +183,7 @@ def command_of(record: Path) -> list:
     try:
         command = json.loads(record.read_text())["command"]
         return command if isinstance(command, list) else []
-    except (OSError, ValueError, KeyError, TypeError):
+    except (OSError, ValueError, KeyError, TypeError, RecursionError):
         return []
 
 
@@ -169,10 +192,15 @@ def plain_name(word: str, own: str) -> bool:
     return word.startswith(f"{own}/") and re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.-]*", word[len(own) + 1:]) is not None
 
 
+def runs_sim(command: list) -> bool:
+    """The command names sim.py, however its path is spelled (./agents/sim/sim.py is the same file)."""
+    return any(isinstance(word, str) and os.path.normpath(word) == SIM for word in command)
+
+
 def settings_files(command: list, own: str) -> list[str]:
     """The settings file sim.py writes beside its --out; none for another command, or an --out that is not in `own`."""
     return [os.path.splitext(word)[0] + ".json" for option, word in zip(command, command[1:])
-            if SIM in command and option == "--out" and isinstance(word, str) and plain_name(word, own)]
+            if runs_sim(command) and option == "--out" and isinstance(word, str) and plain_name(word, own)]
 
 
 def named_results(record: Path, own: str) -> list[str]:
@@ -227,6 +255,15 @@ def runs_in(settings_file: Path) -> list[dict] | str:
     return runs
 
 
+def roms_in(settings_file: Path) -> set[str]:
+    """Every ROM a settings file's runs name, also where another run of the file does not say all it should."""
+    try:
+        return {rom for run in json.loads(settings_file.read_text())["runs"]
+                if isinstance(run, dict) and isinstance(run.get("settings"), dict) and is_hash(rom := run["settings"].get("rom"))}
+    except (OSError, ValueError, KeyError, TypeError, RecursionError):
+        return set()
+
+
 def says_done(record: dict) -> bool:
     """The one end of a try that counts as done: the state `done` with exit code 0."""
     return record["state"] == "done" and type(record["exit_code"]) is int and record["exit_code"] == 0
@@ -239,17 +276,18 @@ def tries_of(folder: Path) -> list[dict]:
         try:
             record = json.loads(path.read_text())
             assert isinstance(record, dict)
-        except (OSError, ValueError, AssertionError):
+            json.dumps([[[[record]]]], indent=1)  # as runs_in: what is too deep to write into the manifest is not read
+        except (OSError, ValueError, AssertionError, RecursionError):
             record = {"state": "unreadable record"}
         tries.append({"try": int(re.sub(r"\D", "", path.stem) or 0), **{key: record.get(key, UNKNOWN) for key in
                                                                         ("state", "exit_code", "commit", "rom_sha1", "kind", "slot", "started", "ended", "minutes")}})
     return tries
 
 
-def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], list[str], list[str]]:
+def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], list[str], list[str], dict[str, set[str]]]:
     """(the planned jobs with their tries and result files, the ids with no record, the ids whose newest try did not
-    end as done or whose result files are not all there)."""
-    jobs, missing, failed = [], [], []
+    end as done or whose result files are not all there, the ROMs each simulator job's settings file names)."""
+    jobs, missing, failed, roms = [], [], [], {}
     planned = description.get("jobs", [])
     extra = sorted(p.name for p in (folder / "jobs").iterdir() if p.is_dir() and p.name not in planned) if (folder / "jobs").is_dir() else []
     for job_id in [*planned, *extra]:
@@ -267,12 +305,13 @@ def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], li
         entry = {"id": job_id, "state": state, "tries": tries, "results": there, "missing_results": without}
         records = records_of(folder / "jobs" / job_id)
         command = command_of(records[-1]) if records else []
-        if SIM in command:
+        if runs_sim(command):
             beside = settings_files(command, (folder / "jobs" / job_id).relative_to(root).as_posix())
             read = [result["path"] for result in there if result["path"] in beside]  # only a file that passed as a result file is read
             entry["sim"] = runs_in(root / read[-1]) if read else UNKNOWN
+            roms[job_id] = roms_in(root / read[-1]) if read else set()
         jobs.append(entry)
-    return jobs, missing, failed
+    return jobs, missing, failed, roms
 
 
 def shown(setting: str) -> str:
@@ -280,13 +319,13 @@ def shown(setting: str) -> str:
     return setting if len(setting) <= 200 else f"{setting[:200]}... (cut; sha1 of the whole {hashlib.sha1(setting.encode()).hexdigest()[:12]})"
 
 
-def other_roms(jobs: list[dict]) -> list[str]:
+def other_roms(jobs: list[dict], roms: dict[str, set[str]]) -> list[str]:
     """One line for each simulator job whose settings file names another ROM than its newest record."""
     lines = []
     for job in jobs:
-        if job.get("sim", UNKNOWN) == UNKNOWN or not is_hash(record := job["tries"][-1]["rom_sha1"]):  # one of the two names no ROM
+        if not roms.get(job["id"]) or not is_hash(record := job["tries"][-1]["rom_sha1"]):  # one of the two names no ROM
             continue
-        if others := sorted({run["rom_sha1"] for run in job["sim"]} - {record}):
+        if others := sorted(roms[job["id"]] - {record}):
             lines.append(f"simulator job {job['id']}: its record says ROM {record[:10]} and its settings file says ROM {', '.join(rom[:10] for rom in others)}")
     return lines
 
@@ -312,15 +351,194 @@ def setting_gaps(jobs: list[dict]) -> list[str]:
     return gaps
 
 
+def machine_name(ref: str) -> str:
+    """A machine is its branch: the same name whether it is read here or as it was fetched."""
+    return re.sub(r"^(refs/(heads|remotes)/)?(origin/)?", "", ref)
+
+
+def of_round(run, description: dict) -> bool:
+    return any(str(run).endswith(f"-{tag}") for tag in description.get("games", {}))
+
+
+def table_rows(data: bytes) -> tuple[list[dict], list[str]] | None:
+    """(the whole rows of a CSV file's bytes, those that are not whole, each by its line and how it starts); None when
+    the bytes are no table. A row is whole with as many fields as the header and a newline after it: the writers end
+    every row so, and a number that was cut short still reads as a number."""
+    text = data.decode(errors="replace")
+    reader = csv.reader(io.StringIO(text, newline=""))
+    try:
+        records = [(reader.line_num, fields) for fields in reader if fields]
+    except csv.Error:
+        return None
+    header, rows, broken = records[0][1] if records else [], [], []
+    for at, (line, fields) in enumerate(records):
+        if len(fields) != len(header) or at == len(records) - 1 and not text.endswith("\n"):
+            broken.append(f"line {line} (starts {fields[0][:60]!r})")
+        elif at:
+            rows.append(dict(zip(header, fields)))
+    return rows, broken
+
+
+def number(value) -> int | None:
+    return int(value) if re.fullmatch(r"[0-9]{1,15}", str(value)) else None
+
+
+def minute_of(said, later: int = 0) -> str:
+    """A game's recorded time as interview.py writes one, `later` minutes on; "" where it records none."""
+    try:
+        when = datetime.datetime.strptime(str(said), "%Y-%m-%dT%H:%M:%SZ")
+    except ValueError:
+        return ""
+    return f"{when + datetime.timedelta(minutes=later):%Y-%m-%d %H:%M}"
+
+
+def family(model) -> str:
+    return next((name for name in FAMILIES if name in str(model).lower()), UNKNOWN)
+
+
+def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) -> tuple[dict | None, list[str]]:
+    """(the round's tokens for each machine and model family, the gaps about them), from the rows kept in the round's
+    folder; (None, []) for a round that was stored before they were collected (see above)."""
+    files = sorted((folder / "tokens").glob("*.json"))
+    if "machines" not in description and not files and all(game[fact] == UNKNOWN for game in games for fact in PER_GAME):
+        return None, []
+    held, broken, gaps = {}, {}, []  # machine -> kind -> its rows; machine -> its rows that are not whole
+    for path in files:
+        try:
+            data = json.loads(path.read_text())
+            assert isinstance(data["branch"], str)
+            held[data["branch"]] = {kind: [dict(row) for row in data[kind]] for kind in TOKENS}
+            broken[data["branch"]] = [str(where) for where in data.get("unreadable", [])]
+        except (OSError, ValueError, KeyError, TypeError, AssertionError, RecursionError):
+            gaps.append(f"tokens/{path.name} cannot be read: its rows are in no total")
+    if "machines" not in description:
+        gaps.append("round.json names no `machines`, the branches the round's players ran on: a machine that sent no rows cannot be named")
+    counted, shared, unread = [], {}, []  # (kind, machine, family, tokens); machines -> rows they all hold; rows without a number
+    sent = {kind: set() for kind in TOKENS}
+
+    def count(kind: str, of, model: str, tokens: int) -> None:
+        owner = " and ".join(sorted(of))
+        if len(of) > 1:
+            shared[owner] = shared.get(owner, 0) + 1
+        counted.append((kind, owner, model, tokens))
+
+    runs = {}  # run -> machine -> its rows of the run
+    for machine, kinds in held.items():
+        for row in kinds["players"]:
+            if of_round(row.get("run"), description):
+                runs.setdefault(str(row["run"]), {}).setdefault(machine, []).append(row)
+                sent["players"].add(machine)
+    local, broken["this checkout"] = {}, []  # kind -> the whole rows of the table here
+    for kind, path in TOKENS.items():
+        found = table_rows(bytes_of(root / path) or b"") if (root / path).is_file() else None
+        local[kind], not_whole = found or ([], [])
+        broken["this checkout"] += [f"{path}, {where}" for where in not_whole]
+    models = {game["name"]: game["model"] for game in games}
+    for run, of in sorted(runs.items()):
+        if any(len(rows) > 1 for rows in of.values()):
+            gaps.append(f"a machine names {run} more than once ({', '.join(sorted(of))}): its players' tokens are counted nowhere")
+            continue
+        said = {machine: number(rows[0].get("ktokens")) for machine, rows in of.items()}
+        if None in said.values():
+            unread.append(run)
+        elif len(set(said.values())) > 1:
+            gaps.append(f"the players' rows of {run} differ between machines, and are counted nowhere: "
+                        + ", ".join(f"{machine} says {said[machine]} thousand" for machine in sorted(said)))
+        else:
+            count("players", of, family(models.get(run)), 1000 * next(iter(said.values())))
+    here, without = [], []  # games no machine has a row for: counted from this checkout's table, or from nowhere
+    whole = {row.get("run") for row in local["players"]}
+    for game in games:
+        if game["name"] not in runs:
+            value = None if game["report"] == UNKNOWN or game["name"] not in whole else number(game["report"].get("ktokens"))
+            if value is None:
+                without.append(game["name"])
+            else:
+                here.append(game["name"])
+                counted.append(("players", UNKNOWN, family(game["model"]), 1000 * value))
+
+    calls = {}  # an interviewer's row -> machine -> how often it has it
+    for machine, kinds in held.items():
+        for row in kinds["interviewers"]:
+            seen = calls.setdefault(tuple(str(row.get(column)) for column in INTERVIEW), {})
+            seen[machine] = seen.get(machine, 0) + 1
+    first = min(filter(None, (minute_of(game["started"]) for game in games)), default="")
+    ends = {game["name"]: minute_of(game["ended"], CALL_MINUTES) for game in games}
+
+    def last_end(machine: str) -> str:
+        """After this no call of the machine is about the round; "" where a game it could be about records no end."""
+        its = [ends.get(run, "") for run, of in runs.items() if machine in of] or list(ends.values())
+        return max(its) if all(its) else ""
+
+    earlier, later, unbounded = 0, 0, 0
+    for (time, _, tokens, _), of in sorted(calls.items()):
+        until = [last_end(machine) for machine in of]
+        if time < first:
+            earlier += 1
+            continue
+        if all(until) and time > max(until):
+            later += 1
+            continue
+        sent["interviewers"].update(of)
+        if number(tokens) is None:
+            unread.append(f"the interviewer's call of {time}")
+        else:
+            unbounded += not all(until)
+            count("interviewers", of, UNKNOWN, number(tokens) * max(of.values()))
+
+    # A branch that holds only rows of an earlier round (a job's machine, say) is no machine of this one.
+    machines = sorted({*map(machine_name, description.get("machines", [])), *sent["players"], *sent["interviewers"]})
+    for kind, whose in (("players", "players'"), ("interviewers", "interviewers'")):
+        if silent := [machine for machine in machines if machine not in sent[kind]]:
+            gaps.append(f"machines with no {whose} token row of the round: {', '.join(silent)}")
+    if without:
+        gaps.append(f"{len(without)} games have no players' token row, on a machine or here, and are in no total: {', '.join(without[:5])}")
+    if here:
+        gaps.append(f"{len(here)} games have a players' token row only in this checkout's table: counted under the machine unknown")
+    gaps += [f"{number_of} token rows are the same on {owner}: each is counted once, under them together" for owner, number_of in shared.items()]
+    gaps += [f"{len(rows)} token rows of {where} are not whole (cut short, or not the header's number of fields) and are in no total: {', '.join(rows[:5])}"
+             for where, rows in sorted(broken.items()) if rows]
+    if unread:
+        gaps.append(f"{len(unread)} token rows hold no whole number of tokens and are in no total: {', '.join(unread[:5])}")
+    if any(kind == "interviewers" for kind, *_ in counted):
+        gaps.append("the interviewers' rows name no model: their model family is unknown")
+    if calls and not first:
+        gaps.append("no game records its start: an interviewer's row of another round cannot be told from this one's, and every one is counted")
+    if earlier:
+        gaps.append(f"{earlier} interviewers' rows are from before the round's first recorded start ({first}) and are left out")
+    if later:
+        gaps.append(f"{later} interviewers' rows are from more than {CALL_MINUTES} minutes after the last recorded end of their machine's games and are left out")
+    if unbounded:
+        gaps.append(f"{unbounded} interviewers' rows are counted though a game they could be about records no end: a later round's call cannot be told from this one's")
+    if loose := [row for row in local["interviewers"] if tuple(str(row.get(c)) for c in INTERVIEW) not in calls and str(row.get("time")) >= first]:
+        gaps.append(f"{len(loose)} rows of {TOKENS['interviewers']} here are on no collected branch: they name no machine, and are not counted")
+    gaps.append("the caretakers' tokens are recorded in no file: they are unknown, and in no total")
+
+    def by_family(kind: str, machine: str | None = None) -> dict | str:
+        total = {}
+        for found_kind, owner, model, tokens in counted:
+            if found_kind == kind and machine in (None, owner):
+                total[model] = total.get(model, 0) + tokens
+        return dict(sorted(total.items())) or UNKNOWN
+
+    return {"unit": "weighted tokens (input 1, cache writes 1.25, cache reads 0.1, output 5), by model family; a players' row holds thousands",
+            "players": by_family("players"), "interviewers": by_family("interviewers"), "caretakers": UNKNOWN,
+            "total_without_caretakers": sum(tokens for *_, tokens in counted) if counted else UNKNOWN,
+            "machines": {machine: {kind: by_family(kind, machine) for kind in TOKENS}
+                         for machine in sorted({*machines, *(owner for _, owner, *_ in counted)})}}, gaps
+
+
 def collect(round_id: str, root: Path = REPO) -> dict:
     folder = root / ROUNDS / round_id
     try:
         description = json.loads((folder / "round.json").read_text())
         assert isinstance(description, dict) and description.get("round") == round_id
-    except (OSError, ValueError, AssertionError):
+        machines = description.get("machines", [])
+        assert isinstance(machines, list) and all(isinstance(machine, str) for machine in machines)
+    except (OSError, ValueError, AssertionError, RecursionError):
         raise No(f"{ROUNDS}/{round_id}/round.json is missing or does not describe the round {round_id}") from None
     games, missing_games, faults = games_of(description, root)
-    jobs, missing_jobs, failed_jobs = jobs_of(description, folder, root)
+    jobs, missing_jobs, failed_jobs, job_roms = jobs_of(description, folder, root)
     failed_games = [g["name"] for g in games if g["files"]["missing"] or g["state"] != "done"]  # playing, parked, new, stuck: none of them is a finished game
     faults += [f"{g['name']}: its status.json says type {g['type_in_status']}, and its folder's name says {g['type']}" for g in games if "type_in_status" in g]
     if not games and not missing_games and not description.get("jobs"):
@@ -340,8 +558,10 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     no_report = [g["name"] for g in games if g["report"] == UNKNOWN and "report_lines" not in g]
     if no_report:
         gaps.append(f"{len(no_report)} games have no row in agents/results/playthrough_runs.csv: {', '.join(no_report[:5])}")
-    another_rom = other_roms(jobs)
+    another_rom = other_roms(jobs, job_roms)
     gaps += another_rom + setting_gaps(jobs)
+    tokens, token_gaps = tokens_of(description, folder, root, games)
+    gaps += token_gaps
     commits, roms = ({row[fact] if is_hash(row[fact]) else UNKNOWN for _, row in compared} for fact in HASHES)
     own = {fact: recorded[fact] if is_hash(recorded[fact]) else UNKNOWN for fact in HASHES}  # the round's, as far as it can be compared
     if not commits:
@@ -374,7 +594,7 @@ def collect(round_id: str, root: Path = REPO) -> dict:
                        "answers": sum(g["files"]["answers"] for g in games), "pictures": sum(g["files"]["pictures"] for g in games),
                        "states": {state: sum(1 for g in games if g["state"] == state) for state in sorted({str(g["state"]) for g in games})}},
             "missing": {"games": missing_games, "jobs": missing_jobs}, "failed": {"games": failed_games, "jobs": failed_jobs}, "faults": faults, "gaps": gaps,
-            "games": games, "jobs": jobs}
+            **({} if tokens is None else {"tokens": tokens}), "games": games, "jobs": jobs}
 
 
 def from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
@@ -401,18 +621,19 @@ def from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
     return lines or [f"{ref}: nothing new ({same} records that are here already)" if same else f"{ref}: no record of the round {round_id}"]
 
 
+def on_branch(root: Path, ref: str, path: str) -> bytes | None:
+    """The bytes of a plain file of the branch; None for what is not there, a link or a folder."""
+    entry = subprocess.run(["git", "-C", str(root), "ls-tree", "-z", ref, "--", path], capture_output=True).stdout
+    if not entry.startswith((b"100644 blob ", b"100755 blob ")):
+        return None
+    return subprocess.run(["git", "-C", str(root), "cat-file", "blob", entry.split()[2].decode()], capture_output=True, check=True).stdout
+
+
 def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
     """Copies out of one branch the result files of the newest record here of each job (named_results), when that record
     says done and the branch has it as it is here. Returns what it did, line by line; a file that is here with other
     bytes is kept."""
     base = f"{ROUNDS}/{round_id}/jobs"
-
-    def on_branch(path: str) -> bytes | None:
-        """The bytes of a plain file of the branch; None for what is not there, a link or a folder."""
-        entry = subprocess.run(["git", "-C", str(root), "ls-tree", "-z", ref, "--", path], capture_output=True).stdout
-        if not entry.startswith((b"100644 blob ", b"100755 blob ")):
-            return None
-        return subprocess.run(["git", "-C", str(root), "cat-file", "blob", entry.split()[2].decode()], capture_output=True, check=True).stdout
 
     lines = []
     for folder in sorted((root / base).glob("*")):
@@ -420,13 +641,13 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]
         if not records:
             continue
         own, newest, done = f"{base}/{folder.name}", records[-1], says_done(tries_of(folder)[-1])
-        same_run = on_branch(f"{own}/{newest.name}") == newest.read_bytes()
+        same_run = on_branch(root, ref, f"{own}/{newest.name}") == newest.read_bytes()
         for word in named_results(newest, own):
             if not own_file(word, root, own):
                 if same_run:
                     lines.append(f"{ref}: {own}/{newest.name} names {word}, which is not a file of the job's own folder: not taken")
                 continue
-            data, target = on_branch(word), root / word
+            data, target = on_branch(root, ref, word), root / word
             if data is None or target.is_file() and bytes_of(target) == data:
                 continue
             if not same_run:
@@ -441,9 +662,41 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]
     return lines
 
 
+def tokens_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
+    """Keeps one branch's token rows of the round in the round's folder, in a file of its own. Returns what it did; a
+    file that is here already with other rows is kept (delete it to take the newer ones)."""
+    try:
+        description = json.loads((root / ROUNDS / round_id / "round.json").read_text())
+        planned = [machine_name(machine) for machine in description.get("machines", [])]
+        tags = description.get("games", {})
+    except (OSError, ValueError, AttributeError, TypeError, RecursionError):
+        return []  # collect() says what is wrong with round.json
+    name, lines, rows, broken = machine_name(ref), [], {}, []
+    for kind, path in TOKENS.items():
+        data = on_branch(root, ref, path)
+        found = ([], []) if data is None else table_rows(data)
+        if found is None:
+            lines.append(f"{ref}: {path} cannot be read as a table: not taken")
+            found = ([], [])
+        rows[kind] = [row for row in found[0] if kind != "players" or of_round(row.get("run"), {"games": tags})]
+        broken += [f"{path}, {where}" for where in found[1]]
+    if broken:
+        lines.append(f"{ref}: rows that are not whole, and in no total: {', '.join(broken[:5])}")
+    if not any(rows.values()) and not broken:
+        return lines + ([f"{ref}: no token row of the round {round_id}"] if name in planned else [])
+    kept = f"{ROUNDS}/{round_id}/tokens/{re.sub(r'[^A-Za-z0-9._-]', '_', name.replace('/', '__'))}.json"
+    target, text = root / kept, json.dumps({"branch": name, **rows, "unreadable": broken}, indent=1) + "\n"
+    if target.exists():
+        return lines + ([] if bytes_of(target) == text.encode() else [f"{ref}: {kept} is here already with other rows: kept as it is, not overwritten"])
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(text)
+    return lines + [f"{ref}: took {len(rows['players'])} players' and {len(rows['interviewers'])} interviewers' token rows into {kept}"]
+
+
 def from_branches(round_id: str, refs: list[str], root: Path = REPO) -> list[str]:
-    """The records of every branch first, then the result files: these are judged by the newest record of all."""
-    return [line for take in (from_branch, results_from_branch) for ref in refs for line in take(round_id, ref, root)]
+    """The records of every branch first, then the result files: these are judged by the newest record of all. Then each
+    branch's token rows."""
+    return [line for take in (from_branch, results_from_branch, tokens_from_branch) for ref in refs for line in take(round_id, ref, root)]
 
 
 def summary(manifest: dict) -> list[str]:
@@ -452,6 +705,10 @@ def summary(manifest: dict) -> list[str]:
              f"games: {counts['games_found']} of {counts['games_planned']} planned found, {counts['games_missing']} missing, {counts['games_failed']} failed or without their files"
              f"; {counts['answers']} interview answers, {counts['pictures']} pictures",
              f"jobs: {counts['jobs_planned']} planned, {counts['jobs_missing']} missing, {counts['jobs_failed']} failed"]
+    if "tokens" in manifest:
+        said = lambda part: part if part == UNKNOWN else f"{sum(part.values())} ({', '.join(f'{name} {n}' for name, n in part.items())})"  # noqa: E731
+        tokens = manifest["tokens"]
+        lines.append(f"tokens (weighted): players {said(tokens['players'])}; interviewers {said(tokens['interviewers'])}; caretakers {tokens['caretakers']}")
     lines += [f"MISSING game: {name}" for name in manifest["missing"]["games"]] + [f"MISSING job: {name} has no record" for name in manifest["missing"]["jobs"]]
     lines += [f"FAILED game: {g['name']}: " + (f"without {', '.join(g['files']['missing'])}" if g["files"]["missing"] else f"its state is {g['state']}, not done")
               for g in manifest["games"] if g["name"] in manifest["failed"]["games"]]
