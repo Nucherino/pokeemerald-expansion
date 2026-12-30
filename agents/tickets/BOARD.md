@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
+## Review (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,8 +11,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-217](open/TLS-217-a-ticket-s-builder-or-reviewer-may-not-b.md) | tools | engineering | A ticket's builder or reviewer may not be the QA seat | normal | 1 | small | **yes** 2026-12-30 | coder-183 | code-reviewer |
 | [DOC-034](open/DOC-034-the-players-machine-brief-sends-no-messa.md) | docs | engineering | The players' machine brief sends no message, and the pool brief says what to do when a push is refused | low | 1 | small |  | doc-keeper-136 | code-reviewer |
 | [TLS-215](open/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 | code-reviewer |
+| [TLS-224](open/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |
 
-## Implementing (6)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -21,7 +22,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-133](open/TLS-133-a-replaced-machine-does-not-overwrite-sa.md) | tools | engineering | A replaced machine does not overwrite saved games, and a backup that fails is seen | high | 1 | normal |  | coder-187 |  |
 | [TLS-234](open/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  | coder-189 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [TLS-224](open/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 |  |
 
 ## Approved (32)
 

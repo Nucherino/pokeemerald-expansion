@@ -3,7 +3,7 @@ id: TLS-224
 team: tools
 owner_team: engineering
 title: A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the code reviews of TLS-143 (accepted at `c3786953`, Dec 30): `agents/
 depends_on: TLS-143
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/run_job.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/tests/test_run_job.py
 assignee: coder-185
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_aggregate test_run_job test_scheduler test_sim_jobs
 tokens: 0
 ---
@@ -56,3 +56,7 @@ with the branch's, not only its name. Reword the opening text. Remove the job's 
 - 2026-12-30, doc-keeper-143: doc-keeper-143, TLS-224: TLS-224 documents are committed as a062a830 on t/docs-j13; nothing pushed. Changed: WORKFLOWS.md (runner: when a record cannot be kept, and the leftover `.part` with `reads: everything`; round evidence: deleted or linked result and settings files, files named by the branch's record, a branch named twice, "exit code of `--check`"); guide 13's FAULT row; WORKER.md (one sentence); evidence-manifest.md (`comparable`, `faults`); lock-states.md (the `.part` row). Branch records and twice-named branches are told only in WORKFLOWS.md. Left as they were: docs/learn/, ARCHITECTURE.md, agents READMEs, CHECKER.md, HANDOFF.md, generated pages. Checked: 17 targeted tests OK; stored rounds `--check`: audit-dec30-sim 0, r4 1. One command was blocked by auto mode (Destructive or Unwanted Actions). It ended with `pre_push.py --help`, outside my `--list`-only limit: my mistake. Nothing from it ran and I dropped that call; the reflow and the named checks were run separately.
 - 2026-12-30, code-reviewer: verdict accept for commit a062a830d090eaaefebd6ff8ca6ce2e7e3deaf81: Review of the documents of TLS-224 at a062a830d090eaaefebd6ff8ca6ce2e7e3deaf81: accept. The changed sentences match the code, tried in made-up rounds and repositories; reference, docs, ticket and config checks clean; test_aggregate and test_run_job 135 OK; stored rounds --check exit 0 (audit-dec30-sim) and 1 (r4); only the five document files differ from 423e30ec.
 - 2026-12-30, orchestrator: The two lines above are the agents' own: one writer on the integration branch t/docs-j13 (its base 423e30ec is this ticket's code as reviewed at d5ab93e9, compared file by file), and a reviewer that wrote none of it. The writer departed from the builder's proposed wording in four places where the proposal said more than the code does (a leftover `.part` file is seen only where git shows it; a swapped settings file is a fault only where the newest record's `results` shows it); the reviewer tried each in made-up rounds and they hold. The reviewer's one note (the runner also refuses where git itself cannot list the files; the sentence promises nothing extra) stays a note. One command of the writer's was refused by the machine's own check before it ran, and the writer says so itself. r4 reads with exit 1 as it did before this ticket (its known gaps).
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (e582b43d): the code as reviewed at d5ab93e9, compared file by file, and its documents as accepted at a062a830
+- 2026-12-30, orchestrator: Tests on the merged state (e582b43d, in the orchestrator's own test checkout, Dec 30, started 22:48:50, ended 22:51:31 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_aggregate test_run_job test_scheduler test_sim_jobs`: "Ran 229 tests in 161.274s", OK, exit code 0. The two stored rounds read as before this ticket: `aggregate.py audit-dec30-sim --check` exit code 0, `aggregate.py r4 --check` exit code 1 (its known gaps); nothing in the checkout changed. The four code files are the same as at the reviewed commit d5ab93e9 (compared blob by blob). Machine-dependent: the tests of test_scheduler and test_run_job that wait on a clock ran beside two builders and one other test run on four cores, and passed. Reference pages 0 differ, documents check clean, settings check five lines of 0 faults, 433 tickets with 0 faults.
+- 2026-12-30, orchestrator: testing to review.
