@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 10:35 UTC): the owner's audit of Dec 30 is running on the branch
+**Start here (Dec 30, 10:33 UTC): the owner's audit of Dec 30 is running on the branch
 `claude/nifty-ramanujan-kb2tzk`. Nothing of it is on `dev` or `master` yet. One paid thing beyond the session's
 own agents has run, on the owner's yes of Dec 30: one cloud session that started every seat once and asked which
 tools it was offered (the seat probe; it is ended). No check machine, no player and no simulator job has been
@@ -97,7 +97,7 @@ started.**
   08:35 UTC this file said `master` would be pushed at each landing; that went against O1 and was corrected
   before any push.
 - **Being checked now.** The first landing's candidate is `1d7ffb0a`: all 19 checks run at it in a worktree of
-  its own since 09:01 UTC. Eighteen had passed by 09:39; the story check, the longest, was still running at 10:35
+  its own since 09:01 UTC. Eighteen had passed by 09:39; the story check, the longest, was still running at 10:33
   and is expected to end between 11:10 and 11:15 UTC [an estimate]. The candidate reaches `dev` only with their
   passing records and the three guard words.
   Since the candidate, on the audit's branch. Closed after QA: the second wave (TLS-168, TLS-145 and TLS-169, the

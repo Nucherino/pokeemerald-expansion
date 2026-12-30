@@ -766,13 +766,14 @@ Times are UTC, Dec 30.
   that are not put right there are on the next tickets' Logs (TLS-141, TLS-177, TLS-182, TLS-151). QA's run of the
   whole test folder: 462 tests, 2 failures and 1 error, the three known ones. One sentence the orchestrator added
   to a note of QA's without a run (how the new script refuses a rate that is no number) is corrected in the next
-  line of that Log, with the run. 42 of the audit's 95 tickets are closed (this line said 43 until 10:36: that is
+  line of that Log, with the run. 42 of the audit's 95 tickets are closed (this line said 43 until 10:33: that is
   the count of verified changes in section 8, which holds one correction of a test that is none of the 95).
 - 10:28 to 10:31: the pool machine's brief is accepted at its fourth writer's commit (`899a5a95`; the one option
   the orchestrator's decision had named wrongly, `git diff --stat`, which cuts long paths, is `--name-only` now)
   and merged as `7f179568`; DOC-022 is in review and waits for QA. Its reviewer's two notes are on TLS-148's Log.
 - 10:29 to 10:32: TLS-141 (made exact in its Log first) and TLS-165 go to builders (coder-65, coder-67).
-- 10:33: TLS-137's builder reports its ticket built but not done: the new setting of each kind of job
+- 10:31: TLS-137's builder's report is read. It gives the ticket as built but not done: the new setting of each
+  kind of job
   (`commit:`) breaks a test outside the ticket's paths that pins each kind's keys, and it names an order the
   landings must keep (the settings reach `dev` before the rule that reads them, or the check machines refuse the
   parts of the landing that brings the rule). Its reviewer is still reading; nothing is merged.
