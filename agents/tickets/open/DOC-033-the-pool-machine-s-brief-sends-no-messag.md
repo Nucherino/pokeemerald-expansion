@@ -3,7 +3,7 @@ id: DOC-033
 team: docs
 owner_team: engineering
 title: The pool machine's brief sends no message: its branch is the report
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -62,3 +62,5 @@ that a pool job has ended say the branch, not a message. No script and no test c
 - 2026-12-30, orchestrator: The four lines above are the agents' own: the writer (five points, one commit each; the orchestrator put its name before its line), the reviewer (fix: one sentence beside the rewritten ones was untrue since Dec 30, 'The first real slot belongs to the validation round'), a second writer that put it right, and the second look (accept at 121c1aba; 4 agents, 309,679 tokens). Merged onto the audit's branch as ONE commit (fa231e72): both files are the same as at the commit the second look read (compared). On the merged state: reference 0 differ, the documents check clean, the settings check's four lines 0 faults, the evidence check 0 changed or missing; the gate's list names no guard for the change. The orchestrator's decisions on the notes: (1) agents/players/fleet_machine.md still tells a machine with a players job to send a message, against this brief's 'never'; no players job is given to a slot today (the brief says so): a documents ticket of its own, with the next point; (2) the brief's step 4 does not say what the machine does when the push of `still-running.json` is refused (older than this ticket): the same follow-up; (3) two wordings that are slightly wide ('these words are all there is of the job' where `still-running.json` may already be on the branch; 'when its command is cut off there is not written here yet', which means a players job and can be read against step 5): kept for the last documents pass (DOC-018). This brief must be on `dev` before the one approved simulator job's run on a cloud machine.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: On the merged state (fa231e72 with the ticket records on top), by the orchestrator: `cd agents/orchestrator/tests && python3 -m unittest test_run_job test_scheduler`: "Ran 142 tests in 55.489s", OK (18:40:33 to 18:41:29 UTC, no emulator playing). To review; QA reads it with the batch's other documents.
+- 2026-12-30, the orchestrator: testing to review.
