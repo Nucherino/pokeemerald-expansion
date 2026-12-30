@@ -3,7 +3,7 @@ id: TLS-206
 team: tools
 owner_team: engineering
 title: A top-up is refused unless it runs in the simulator's controlled mode
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review of TLS-203 at `afd4da06` and its second look (both in that 
 depends_on: -
 paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
 assignee: coder-169
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_run_job test_scheduler test_sim_jobs; python3 tests/evidence_check.py
 tokens: 0
 ---
@@ -78,3 +78,9 @@ may not have left.
 - 2026-12-30, coder-170: coder-170: the review's one should-fix fixed in 04b18526 (run_job.py's opening text: another spelling refuses a top-up as the last mode word, or anywhere for --config; no code changed). 153 tests: 1 failure and 1 error, the two known load-dependent RunJob tests, both failed again alone (emulators busy); the read-only checks of the brief pass. The simulator-job test needs one run with free emulators.
 - 2026-12-30, code-reviewer: verdict accept for commit 04b18526de7bbc835642dea8bfbca68b09c27d5e: Re-review of TLS-206 at 04b18526: accept. The opening-text finding is fixed; the new tests fail on the base and with the refusal broken. 151 of 153 tests pass; the two known load-dependent ones do not, and the simulator job's test still needs a run with free emulators. docs/WORKFLOWS.md needs its `builds_on` bullet updated.
 - 2026-12-30, orchestrator: The four lines above are the agents' own: the builder, its reviewer (accept, with one should-fix in the script's opening text), a second coder that put that sentence right, and the second look (4 agents, 374,257 tokens). Accepted at 04b18526. What the builder chose beyond the ticket's words, and the reviewer checked: a top-up that names `--config` (or a shortened spelling of it) is refused too, because a saved run's settings bring their own mode; and `--mode=controlled` or a shortened `--mo` is refused although the simulator's own reader would take it, because the runner reads the two words only. Both only refuse more. Not yet passed on this branch: the two load-dependent tests of the queue's test file (a players job's bound of 20 seconds; a made-up simulator job that waits for a free emulator of this machine, while the third landing's story check held all four): neither job has `builds_on`, so the new code returns before it; they are run alone when the landing's emulators are gone, on the merged state. The documents (the commands document's bullet 'For a job with `builds_on`') are written by the batch's one writer; then the merge as one commit.
+- 2026-12-30, doc-keeper-119: TLS-206: the top-up bullet states the controlled-only refusal; the false played-mode sentence is gone.
+- 2026-12-30, code-reviewer: verdict accept for commit 443a26d18d84856e9ed5fc2d27741e83e030c969: Review of the documents of TLS-206 at 443a26d1: accept. The top-up sentences match run_job.py and test_run_job's made-up runs (60 passed); HANDOFF.md still says "not built" (for the merge).
+- 2026-12-30, code-reviewer: verdict accept for commit 57b0066f0d4d265f211fd264c5eb471e8187c9d8: Second look at the documents of TLS-206 at 57b0066f: accept; the top-up paragraph in docs/WORKFLOWS.md matches the refusal in run_job.py, and the docs, reference and ticket checks pass.
+- 2026-12-30, orchestrator: The three lines above are the agents' own, about this ticket's DOCUMENTS (the code was accepted at 04b18526, above): the writer of the batch's documents (its sentence on this ticket; its commit f6d0dbfc on the integration branch), the reviewer (accept) and its second look after another ticket's fix (accept at 57b0066f). MERGED onto the audit's branch as ONE commit, edb1a389 (19:15 UTC, the code and its documents). Each of the three files is the same as on the reviewed branch at 57b0066f; the quick checks on the merged state are clean.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.

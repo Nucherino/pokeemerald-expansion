@@ -3,7 +3,7 @@ id: TLS-199
 team: tools
 owner_team: engineering
 title: The guard over the build files names the make files the build includes and runs in other folders
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-191, Dec 30, at `fd73b723`: `app/Makefile` line 601 runs `$(
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-166
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -65,3 +65,9 @@ does. No check is asked for fewer files and no guard is narrowed.
 - 2026-12-30, coder-166: TLS-199 built (225800e0): gate-inputs also names app/*.mk and the make files in app/libagbsyscall/ and app/tools/ (25 tracked files gain the guard, none asks for less); new test failed 35 times on the old table; 137 tests OK, reference 0 differ, config and docs checks clean; docs/WORKFLOWS.md and pre_push.py's docstring still need their sentences; midi.cfg and build scripts stay unguarded.
 - 2026-12-30, code-reviewer: verdict accept for commit 225800e090d3b83246d7811fd90f74a972c37ae1: Review of TLS-199 at 225800e0: accept. The new tests fail on the old table (35 failures) and pass now; 137 tests OK; no path asks for fewer checks or guards; 25 make files gain gate-inputs. For the merge: docs/WORKFLOWS.md and the docstring of pre_push.py still give the .mk files as unguarded. Note: the test would silently skip the tool folders if the tool lists in make_tools.mk changed form.
 - 2026-12-30, orchestrator: The two lines above are the builder's own and the reviewer's own (2 agents, 189,360 tokens). Accepted at 225800e0; nothing inside the paths to put right. The guard `gate-inputs` gains `app/*.mk` and every `GNUmakefile`, `makefile` or `Makefile` in or below `app/libagbsyscall/` and `app/tools/`: 25 tracked files gain the guard and no path asks for fewer checks or guards (old table against new over all 33,619 tracked paths, by the builder and again by the reviewer). The orchestrator's decisions: (1) docs/WORKFLOWS.md's list of the guarded files and its example of what is not guarded are written by the batch's one writer (the builder's old and new sentences are kept with the result); (2) the opening text of agents/orchestrator/pre_push.py holds the same list and the same example, now untrue, and the file is outside this ticket's paths: it goes to TLS-207, whose paths hold the file and whose builder changes its first lines anyway (a Log line there says which two sentences); until then that text is behind the table, and the table is what the gate reads; (3) the new test reads the build's two make files for `include`, `-f` and `-C`: it would not see `--directory=`, `${MAKE}`, `-Cdir`, `cd dir && $(MAKE)` or tool lists built with `addprefix` (the patterns themselves would still guard every make file under app/tools/): kept as a known limit; (4) `app/sound/songs/midi/midi.cfg` (each of its lines becomes a make rule) and the scripts the build runs (`app/check_history.sh`, the Python under app/tools/) need no second party's word: a follow-up ticket for the owner's list, since it widens what the guard asks of a push that changes the game's music list.
+- 2026-12-30, doc-keeper-119: TLS-199: added `app/*.mk` and the tool makefiles; the unguarded example is now `midi.cfg`.
+- 2026-12-30, code-reviewer: verdict accept for commit 443a26d18d84856e9ed5fc2d27741e83e030c969: Review of the documents of TLS-199 at 443a26d1: accept. The guarded and unguarded examples match the patterns of gate-inputs as tried on paths; test_routing and test_pre_push passed; pre_push.py's docstring stays with TLS-207.
+- 2026-12-30, code-reviewer: verdict accept for commit 57b0066f0d4d265f211fd264c5eb471e8187c9d8: Second look at the documents of TLS-199 at 57b0066f: accept; the list of guarded make files in docs/WORKFLOWS.md matches the gate-inputs patterns, and the docs, reference and ticket checks pass.
+- 2026-12-30, orchestrator: The three lines above are the agents' own, about this ticket's DOCUMENTS (the code was accepted at 225800e0, above): the writer of the batch's documents (its sentence on this ticket; its commit 443a26d1 on the integration branch), the reviewer (accept) and its second look after another ticket's fix (accept at 57b0066f). The opening text of pre_push.py still lists the guard's files as they were: TLS-207's builder puts it right (its Log). MERGED onto the audit's branch as ONE commit, 6323d3d5 (19:15 UTC, the code, the generated page and its documents). Each of the four files is the same as on the reviewed branch at 57b0066f; `reference.py --check`: 0 differ; the quick checks on the merged state are clean.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
