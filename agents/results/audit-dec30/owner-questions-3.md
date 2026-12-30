@@ -293,15 +293,16 @@ orchestrator's for batch I), failed only in the three tests of point 39; the two
 - C: as before: the gate alone, at each landing; a failure then costs a landing's cut, about half an hour.
 
 **36. Follow-ups the orchestrator approved itself since your answer to point 26.** That answer lets the orchestrator
-approve a follow-up itself only when it changes no rule. Two so far, each from a reviewer's report. TLS-206: the job
-runner refuses a simulator job that adds fights to an earlier table unless it runs in the same, controlled mode,
-since such a job would mix two kinds of rows; one refusal more, for a job that could not be right. TLS-207: the push
-gate's and the queue's scripts load Python's own modules whatever file stands beside them, and the rule you said yes
-to as TLS-184 also looks into `app/dev_scripts`, where the story check loads from; one folder more for a rule you
-approved. A is heavily recommended.
-- A: as done: both are built with builder, reviewer and QA, and each such ticket is listed for you here.
-- B: the two are built; from now on a follow-up that adds any refusal waits for your yes.
-- C: both are held until you say yes to each.
+approve a follow-up itself only when it changes no rule. Three so far, each from a reviewer's or QA's report.
+TLS-206: the job runner refuses a simulator job that adds fights to an earlier table unless it runs in the same,
+controlled mode, since such a job would mix two kinds of rows; one refusal more, for a job that could not be right.
+TLS-207: the push gate's and the queue's scripts load Python's own modules whatever file stands beside them, and the
+rule you said yes to as TLS-184 also looks into `app/dev_scripts`, where the story check loads from; one folder more
+for a rule you approved. TLS-209: one test of the documents check is made to fail as it should on a machine that
+sets its programs to write without a buffer; no rule and no script changes. A is heavily recommended.
+- A: as done: the three are built with builder, reviewer and QA, and each such ticket is listed for you here.
+- B: the three are built; from now on a follow-up that adds any refusal waits for your yes.
+- C: TLS-206 and TLS-207 are held until you say yes to each.
 
 **37. One writer at a time for the documents of code tickets.** Until 16:50 UTC each code ticket ended with a
 documents pass of its own, and two writers could work in the same document at once, each in its own worktree.
