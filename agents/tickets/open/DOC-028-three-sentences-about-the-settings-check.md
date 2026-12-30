@@ -3,7 +3,7 @@ id: DOC-028
 team: docs
 owner_team: documentation
 title: Three sentences about the settings check say what the check does
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-135 at eebcf072 (its Log, Dec 30): in made-up folders a mode
 depends_on: -
 paths: agents/teams/README.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/ops/reference/teams.md
 assignee: doc-keeper-49
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -46,3 +46,9 @@ A reader who runs the check sees what the page shows, and knows which folders th
 - 2026-12-30, orchestrator: proposed to approved. A document fix: three sentences are made true of the script. O27.
 - 2026-12-30, orchestrator: assignee set to 'doc-keeper-49' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, code-reviewer: verdict accept for commit a08ca6d212841c65915d84aafd8e5707a73a4595: Review of the documents of DOC-028 at a08ca6d212841c65915d84aafd8e5707a73a4595: accept. The unread folders and the third output line match check_config.py, tried in a copy; its own docstring still says 'the two folders of tests'.
+- 2026-12-30, code-reviewer: verdict accept for commit 94d37a2b8b2fc2f323e17227496a2b34c7e0d581: Second look at the documents of DOC-028 at 94d37a2b: accept; the three sentences match check_config.py and its three printed lines.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own. Written by doc-keeper-49 (`5e826cdd`): the teams' guide names what the settings check does not read, and the lesson and the reference page show the third line it prints. Merged onto the audit's branch as `d2571acd`, the three files as reviewed. The reviewer's note (the script's own opening text still says 'the two folders of tests') is code and goes to TLS-188, which changes that script.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

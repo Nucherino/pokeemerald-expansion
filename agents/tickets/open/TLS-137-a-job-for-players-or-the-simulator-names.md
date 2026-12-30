@@ -3,7 +3,7 @@ id: TLS-137
 team: tools
 owner_team: engineering
 title: A job for players or the simulator names a commit that dev holds
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 7 (conf
 depends_on: TLS-121
 paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py
 assignee: coder-78
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -59,3 +59,9 @@ refuses a job whose commit is not in `dev`'s history when its kind says `on dev`
 - 2026-12-30, orchestrator: The line above is the fixer's own (coder-78, `1eae3bfe`). Read by the orchestrator in the diff `9060a845..1eae3bfe`: in `test_locks.py` the expected list gains "commit" and one assertion is added, nothing is removed; in `resources.yaml` three comment lines above `job_kinds`, no value changed (the fixer's comparison: with the comment and the fourteen `commit:` lines taken out, the file is the base's). A reviewer reads it now.
 - 2026-12-30, code-reviewer: TLS-137 re-review of 1eae3bfe: accept; both findings fixed, Settings test OK and fails on a missing or wrong `commit`, full folder shows only the 3 known load failures; open note: WORKFLOWS.md and WORKER.md still need the sentence about `on dev`.
 - 2026-12-30, orchestrator: The line above is the third reviewer's own (at `1eae3bfe`, verdict accept): both findings of the round before are fixed, and the fix changes one expectation of `test_locks.py` (the list of a kind's keys gains `commit`, one assertion is added) and comment lines of `resources.yaml`. Its note is the documents' at the merge (docs/WORKFLOWS.md 'Jobs and locks' and step 2 of the pool machine's brief do not yet say that a slot refuses a kind `on dev` whose commit `dev` does not hold). The code goes onto an integration branch with the other three tickets of its batch; a writer adds the documents there and a reviewer reads all of it together.
+- 2026-12-30, code-reviewer: verdict fix for commit a08ca6d212841c65915d84aafd8e5707a73a4595: Review of the documents of TLS-137 at a08ca6d212841c65915d84aafd8e5707a73a4595: fix. The commit rule matches run_job.py, but diagram 3, in a sentence this pass edited, calls TLS-129 proposed; it is approved and not built.
+- 2026-12-30, code-reviewer: verdict accept for commit 94d37a2b8b2fc2f323e17227496a2b34c7e0d581: Second look at the documents of TLS-137 at 94d37a2b: accept; the diagram's TLS-129 and TLS-141 labels match their tickets and the commit rule matches run_job.py; one older line about TLS-141 in the trust lesson is noted.
+- 2026-12-30, orchestrator: The three lines above are the documents' reviewer's own. The code (`1eae3bfe`, accepted at its third review) and its documents (doc-keeper-49, `a08ca6d2`: docs/WORKFLOWS.md, the pool machine's brief step 3, lesson 2, diagram 3; doc-keeper-50, `94d37a2b`: the diagram's labels for TLS-129 and TLS-141) are merged onto the audit's branch as one commit, `3ea38f80`; every file as reviewed. After the merge: test_run_job 23 tests OK, the build-guard test OK alone (the documents' reviewer saw it fail once in a never-built worktree while the machine's disk was full). The order to keep at the landings stands: the kinds' `commit:` lines are on `dev` one landing before a slot runs the rule.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

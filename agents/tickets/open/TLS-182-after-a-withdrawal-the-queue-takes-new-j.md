@@ -3,7 +3,7 @@ id: TLS-182
 team: tools
 owner_team: engineering
 title: After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review of TLS-122 (its Log, Dec 30, commit 9be46eec): one point to
 depends_on: TLS-122
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
 assignee: coder-69
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
 ---
@@ -68,3 +68,9 @@ the caller says that it does not.
 - 2026-12-30, coder-69: TLS-182 (1a3bf628): a non-list command is the same work as nothing; `withdrawn` refuses a non-list history, a reason with a line break and --slot in one line; a not-whole entry that may run here needs --session-ended. 4 new tests fail on dd9f31dc and pass now; replay and status unchanged; check_config, reference --check, docs_check pass; orchestrator tests 475 with only the 3 known load failures; docs text for WORKFLOWS.md and lock-states.md is for a doc-keeper.
 - 2026-12-30, code-reviewer: Review of TLS-182 at 1a3bf628: fix. The code and its tests hold (old against new: nothing newly accepted but `add` beside a non-list command; replay and status identical); docs/WORKFLOWS.md and docs/ops/reference/lock-states.md still need the new refusals before dev. Only the three known load failures.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-69, `1a3bf628`) and its reviewer's own (verdict fix). The reviewer finds the code and its tests right (old against new on made-up queues: nothing newly accepted but `add` beside a command that is not a list) and names one thing to fix, outside the ticket's paths: the two documents on withdrawal, which a writer writes at the merge. The orchestrator's workflow started a coder (coder-70) on that verdict by itself; the orchestrator stopped that run at about 11:24 UTC, before it changed anything (the worktree is clean at `1a3bf628`), and changed the workflow's script: a review now marks each finding as inside or outside the ticket's paths, and only a finding inside them starts a coder. Four notes of the review are follow-ups for the queue's next tickets (TLS-148, TLS-149).
+- 2026-12-30, code-reviewer: verdict accept for commit a08ca6d212841c65915d84aafd8e5707a73a4595: Review of the documents of TLS-182 at a08ca6d212841c65915d84aafd8e5707a73a4595: accept. The refusals and the --session-ended rule match scheduler.py, tried on made-up queues.
+- 2026-12-30, code-reviewer: verdict accept for commit 94d37a2b8b2fc2f323e17227496a2b34c7e0d581: Second look at the documents of TLS-182 at 94d37a2b: accept; the withdrawal refusals and the --session-ended rule match scheduler.py.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own. The code (`1a3bf628`; its reviewer found code and tests right and asked for the documents) and its documents (doc-keeper-49, `86795e0d`: docs/WORKFLOWS.md, the lock states' page and lesson 2) are merged onto the audit's branch as one commit, `07ff329a`; every file as reviewed. With the documents accepted, nothing of the first review's verdict stays open: its only must-fix points were the two documents.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

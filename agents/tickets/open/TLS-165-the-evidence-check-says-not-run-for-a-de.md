@@ -3,7 +3,7 @@ id: TLS-165
 team: tools
 owner_team: engineering
 title: The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-125, the reviewer's and QA's notes of Dec 30 (three edg
 depends_on: -
 paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
 assignee: coder-79
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -63,3 +63,9 @@ today passes.
 - 2026-12-30, orchestrator: The line above is the last round's coder's own (coder-79, `20740309`). Its report says which existing expectations changed and why: `test_without_origin_dev` and the helper that six 'not run' tests share now hold the new command, and nothing else of them changed. Its open remark (a clone of one branch must run the command again to refresh `origin/dev`) goes to TLS-183. A reviewer reads the round now.
 - 2026-12-30, code-reviewer: - 2026-12-30, reviewer: accept 20740309; the advised fetch command works in one-branch, damaged-ref and shallow clones (a bad packed-refs line must be removed by hand first); tools_check 113 OK; guides 13 and 15 to be updated at the merge.
 - 2026-12-30, orchestrator: The line above is the last round's reviewer's own (at `20740309`, verdict accept). Its should-fix is outside the ticket's paths and is the writer's at the merge: the guides 13 and 15 still quote the old command. Its two notes go to TLS-183 (a damaged line of `packed-refs` must be taken out by hand before the command works; in a clone of one branch a plain fetch does not refresh `origin/dev`, and the command has no leading `+`).
+- 2026-12-30, code-reviewer: verdict accept for commit a08ca6d212841c65915d84aafd8e5707a73a4595: Review of the documents of TLS-165 at a08ca6d212841c65915d84aafd8e5707a73a4595: accept. The three 'not run' lines, the no-origin/dev behaviour and the fetch command match evidence_check.py, tried in made-up clones; 'Delete the ref' in the script's line does not work for a bad packed-refs line.
+- 2026-12-30, code-reviewer: verdict accept for commit 94d37a2b8b2fc2f323e17227496a2b34c7e0d581: Second look at the documents of TLS-165 at 94d37a2b: accept; the three 'not run' messages and the fetch advice match tests/evidence_check.py.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own. The code (`20740309`, accepted by its reviewer) and its documents (doc-keeper-49, `b0062373`: docs/WORKFLOWS.md and the guides 13 and 15, each quoted line run in a made-up clone) are merged onto the audit's branch as one commit, `0a81a9fc`; every file as reviewed. After the merge: the tools check 113 tests OK, the evidence check 0 changed or missing, the documents check and the reference pages clean. The reviewer's note (the script's advice 'Delete the ref' does not work for a bad line of packed-refs) goes to TLS-183.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

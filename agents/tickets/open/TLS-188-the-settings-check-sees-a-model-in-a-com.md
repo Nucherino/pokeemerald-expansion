@@ -50,3 +50,4 @@ or the teams guide says which places it does not see.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-w.md.
 - 2026-12-30, orchestrator: proposed to approved. A tool fix inside the rule TLS-135 built (a model or an effort wherever one can be set): two places QA found the rule does not look. The repository holds no such file and no such line, so nothing that passes today fails. O27.
+- 2026-12-30, orchestrator: One more for this ticket, from the documents' reviewer of DOC-028 (Dec 30): the script's own opening text (`agents/orchestrator/check_config.py`, about line 18) still says 'the two folders of tests', while its list `NOT_READ` names `tests/` and `agents/orchestrator/tests/` only; a model set under `agents/sim/tests` was a fault in the reviewer's copy. The documents were put right by DOC-028; the script's text is this ticket's.

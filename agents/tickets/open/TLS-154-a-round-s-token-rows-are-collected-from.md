@@ -45,3 +45,4 @@ instead of leaving them out.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-152' (it was '-').
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
+- 2026-12-30, orchestrator: For this ticket's builder, from the second look at TLS-152 (Dec 30), which changes the same script before it: a job record (not a settings file) that is nested too deep would probably still end the collection in a traceback, because `command_of` and `tries_of` do not catch RecursionError; and one line of `runs_in` (the depth line) fails no test when it is taken out.

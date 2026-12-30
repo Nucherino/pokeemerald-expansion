@@ -3,7 +3,7 @@ id: DOC-027
 team: docs
 owner_team: documentation
 title: The reviewer's role file names the verdicts the ticket tool takes
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the documents' pass of TLS-171 (its Log, Dec 30: the writer's note and
 depends_on: -
 paths: .claude/agents/code-reviewer.md, .claude/agents/qa-release.md
 assignee: doc-keeper-49
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -48,3 +48,9 @@ a script writes) is named without making the verdict `fix`.
 - 2026-12-30, orchestrator: proposed to approved. A document fix: two role files name the verdict words the ticket tool takes since TLS-171. No line of a role file's head changes (name, tools, model, effort). O27.
 - 2026-12-30, orchestrator: assignee set to 'doc-keeper-49' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, code-reviewer: verdict fix for commit a08ca6d212841c65915d84aafd8e5707a73a4595: Review of the documents of DOC-027 at a08ca6d212841c65915d84aafd8e5707a73a4595: fix. The reviewer's sentence matches ticket.py, but qa-release.md still names no `ready` or `not-ready`, which the ticket's 'Accepted when' asks.
+- 2026-12-30, code-reviewer: verdict accept for commit 94d37a2b8b2fc2f323e17227496a2b34c7e0d581: Second look at the documents of DOC-027 at 94d37a2b: accept; qa-release.md names ready and not-ready, as ticket.py takes them, and both role files' heads are unchanged.
+- 2026-12-30, orchestrator: The three lines above are the documents' reviewer's own, twice, and between them nothing of the orchestrator's. Written by doc-keeper-49 (`f2ea9b27` on the integration branch: the reviewer's file names `accept`, `fix`, `reject` and says what `fix` is for); the reviewer found QA's file naming no verdict words; doc-keeper-50 added `ready` and `not-ready` there (`1fba0c87`); the second look accepts at `94d37a2b`. Neither file's head is changed. Merged onto the audit's branch as `96c06d89`, both files as reviewed (the merged tree differs from `94d37a2b` in no file outside the tickets and the audit's records). After the merge: the settings check prints three lines, each with 0 faults.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
