@@ -39,9 +39,9 @@ simulator job has been started.**
 - **What the owner approved for the audit** (the ledger's section 4 has the words). The work lands on `dev`, then
   `master`, only when all 19 checks have real passing records. Up to five cloud machines that run scripts only may
   play parts of the story check until Dec 31, 19:00 UTC, the first one as a test. One fresh session may start
-  every seat once and ask which tools it is offered (running now). The settings' unasked play rule is replaced by
-  the queue's one command (TLS-115, being built). Not approved: a simulator job (its exact request comes later)
-  and players.
+  every seat once and ask which tools it is offered (done: 25 of 25 as configured). The settings' two unasked play
+  rules are gone and none replaced them: the project's settings allow no command (TLS-115, the owner's O21). Not
+  approved: a simulator job (its exact request comes later) and players.
 - **The spending approval (TLS-108).** On the audit's branch `spending.approved` is true and covers script-only
   check jobs only (since TLS-114 also the kind `gate-part`: one part of a check through `pre_push.py`), on at most
   five machines, until Dec 31 19:00 UTC, with marks at 150, 300 and 450 million weighted tokens, where the
@@ -148,7 +148,7 @@ owner's word of Dec 30. Nothing paid was started. The owner means to delete ever
     own records, as the allowance counts them.
   - TLS-094: the evidence check also looks at the last commit, and finds links, changed line endings and modes.
   - TLS-095: `fleet.sh` takes only the thirteen settings it knows (it took any `NAME=value`, `PATH` included, and
-    its play line runs without a question).
+    its play line then ran without a question).
   - TLS-096: a start of the emulator that fails ends its mGBA; tests for the four scripts DOC-003 changed.
   - DOC-003, DOC-004, DOC-005: places where documents, briefs and role files contradicted the code or each other.
 - **The last checks, on the final tree.** Commit `e1b4cb7d18` (the code; only tickets and documents changed after
@@ -179,8 +179,8 @@ owner's word of Dec 30. Nothing paid was started. The owner means to delete ever
   turning them on is a setting only the owner can change; `master` and `dev` refuse a force-push and a deletion
   since Dec 30 (the owner's ruleset, TLS-118). D4 is closed (Dec 30): the owner's table of
   seats is in force in `agents/config/models.yaml` (TLS-109). D5: nothing paid without a yes: starting each seat once, a real
-  machine, the four teams' round, players. D6: what a pool machine may run unasked (and today's unasked command,
-  `fleet.sh play`, is allowed in every session of the project and passes values on unchecked). D8: does the owner
+  machine, the four teams' round, players. D6 is closed (Dec 30, the owner's O21): the
+  project's settings allow no command; both `fleet.sh play` rules are gone and none was added. D8: does the owner
   have a copy of round 5's games? D9: where a fixed copy of the emulator may be kept. Closed by the directive: D2
   (the owner authorizes art and balance; teams recommend) and D7 (the five lever families of Dec 29; levels are a
   dimension of measurement).
@@ -459,7 +459,7 @@ block is what a new session needs about the game; the Dec 28 block below is how 
   17 of the 18 machines play (51 games, since about 11:56 UTC). The Bug machine's permission check refused the start
   line twice; the other 17 had been sent the owner's word and this note before they reached that step, and started.
   Asked how to get past such a refusal, the owner chose a rule in the repository over allowing it session by
-  session: `.claude/settings.json` allows `agents/players/fleet.sh play NAME=value ...`, run alone (`fleet.sh` takes
+  session: `.claude/settings.json` allowed (until Dec 30) `agents/players/fleet.sh play NAME=value ...`, run alone (`fleet.sh` takes
   its settings as words for this). That commit (`7dcb8a79e5`) went onto `master` by itself and was merged into
   `dev`; the Bug machine was started again from it at 12:06 UTC. (`master`'s copy of this note says every machine
   was refused: only Bug's refusal was seen.)

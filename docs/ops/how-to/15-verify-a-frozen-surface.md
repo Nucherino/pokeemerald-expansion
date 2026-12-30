@@ -45,7 +45,7 @@ d5928b5788ae962e58021f9ac197312bcee04335
 | The game's source, `app/` | 2 | ledger, section 3 | `sim.c`, `monotype_sim.h` only |
 | `app/Makefile` | 3 | ledger, section 3 | no |
 | The simulator's files | 1 and 3 | ledger, section 3 | yes |
-| `.claude/settings.json` | 3 | ledger, section 3 | no |
+| `.claude/settings.json` | 3 | ledger, section 3 (start) and section 4, O21 (one change) | no |
 | The ROM, `app/pokeemerald.gba` | 4 | ledger, section 3; a check's record | no |
 
 1. What the check watches:
@@ -95,13 +95,14 @@ Command 2: the first line prints the one difference the ledger records; the seco
  1 file changed, 12 insertions(+)
 ```
 
-Command 3: compare each value with the ledger. The hashes are cut short here. The last line prints nothing.
+Command 3: compare each value with the ledger (`.claude/settings.json`: with the value under "Evidence to
+inspect"). The hashes are cut short here. The last line prints nothing.
 
 ```
 52565ff7...  app/Makefile
 13716b7e...  agents/sim/sim.py
 0cd94ba3...  agents/sim/real_teams.py
-fd792a1a...  .claude/settings.json
+b5cd8983...  .claude/settings.json
 ```
 
 Command 4 needs a build. In a checkout without one, the first line prints:
@@ -122,8 +123,9 @@ check's record under `agents/results/checks/` is for that record's commit.
 ## Evidence to inspect
 
 - [The ledger](../../../agents/results/audit-dec30/ledger.md), section 3: the fingerprints, at the start and
-  "Now". Section 4 holds the owner's approvals. It names one approved change of `.claude/settings.json` (O4):
-  once that lands, the file no longer has the start value.
+  "Now". Section 4 holds the owner's approvals. `.claude/settings.json` changed once, on the owner's yes of Dec 30
+  recorded there as O21 (it replaces O4): the two rules of the play line were taken out. The file's sha1 is since
+  `b5cd898327a430f1eee888e0da1654409b0027de`, not the start value `fd792a1a...`.
 - [The audit's risks](../../../agents/results/audit-dec30/risks.md): what is not held, path by path.
 - What the commands do not see:
   - the evidence check does not watch a file that neither the audit's commit nor the fetched `origin/dev` holds

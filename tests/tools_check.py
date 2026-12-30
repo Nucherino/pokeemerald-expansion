@@ -199,7 +199,7 @@ class Fleet(Folder):
         self.assertFalse((self.root / "ran").exists())
 
     def test_play_without_a_job(self) -> None:
-        """The play line runs unasked: without one authorized job in its words it starts nothing, whatever else is said."""
+        """The play line's own check is the gate: without one authorized job in its words it starts nothing, whatever else is said."""
         self.authorize()
         for words, environment in (((), {}), (("TYPES=FIRE", "TAG=r5"), {}), ((), {"TYPES": "FIRE", "TAG": "r5", "JOB": "r6-fire"}),
                                    (("JOB=r6-fire", "MODEL=opus"), {}), (("MODEL=opus", "JOB=r6-fire"), {}), (("JOB=",), {}),

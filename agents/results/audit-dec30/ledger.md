@@ -45,7 +45,7 @@ tool's rules and the allowed commands; the repository as it is; the audit's brie
 | `agents/sim/sim.py` | sha1 `13716b7eae574c12d2c19beb6125a156f7390c7c` | [V] |
 | `agents/sim/real_teams.py` | sha1 `0cd94ba3b72aea4323a9153fe44907dafe3faecc` | [V] |
 | Calibration data, saved games, stored results | `tests/evidence_check.py`: 0 changed or missing | [V] |
-| `.claude/settings.json` | sha1 `fd792a1a3613a64c48c6dc647adef19f0662d2d9` | [V] unchanged at 07:40 UTC. One owner-approved change is being built: both `fleet.sh play` rules go and none is added (section 4, O21, which replaces O4; TLS-115). The row is rewritten with the new fingerprint when that change is merged |
+| `.claude/settings.json` | sha1 `fd792a1a3613a64c48c6dc647adef19f0662d2d9` at the audit's start; sha1 `b5cd898327a430f1eee888e0da1654409b0027de` since TLS-115 | [V] changed once, on the owner's dated yes (section 4, O21, which replaces O4): both `fleet.sh play` rules removed, none added; the file is `{"permissions": {"allow": []}}` in five lines. The settings check's rule `unasked` fails for any other content. No other change is approved |
 
 A game fix is allowed only as section 4, O14 says: a red check whose fault is in the game.
 

@@ -15,22 +15,22 @@ otherwise.
 
 ## The register
 
-### 1. The settings let `fleet.sh play` run without a question, in every session
+### 1. The settings let `fleet.sh play` run without a question, in every session (until Dec 30)
 
 | | |
 |---|---|
-| Surface | `.claude/settings.json` (two forms of one rule), `agents/players/fleet.sh`, `agents/orchestrator/job_auth.py` |
+| Surface | `.claude/settings.json` (two forms of one rule at the audit's start; an empty `allow` list since TLS-115), `agents/players/fleet.sh`, `agents/orchestrator/job_auth.py` |
 | Status | partly held: confirmed |
 | Threat | a checkout with a changed `fleet.sh` or `job_auth.py` starts paid players unasked |
 | Likelihood, reach | low; tokens without a bound, in any session of the project |
-| Held today by | the unchanged script starts only a job authorized on `dev`, of this commit and ROM; the list is empty and the spending approval is not given for players |
+| Held today by | the unchanged script starts only a job authorized on `dev`, of this commit and ROM; the list is empty and the spending approval is not given for players. Since TLS-115: the settings name no command (`check_config.py`, rule `unasked`) |
 | Gap | the rule names a path, not reviewed content; an authorized job need not name where its games end |
-| Remediation | the rule is replaced by the queue's one command (O4), which reads the queue, the approval and the kinds from `dev` |
-| Owner | yes: given (O4) |
+| Remediation | first agreed (O4): the rule replaced by the queue's one command. Decided instead (O21): both play rules removed, none added |
+| Owner | yes: given (O21, which replaces O4) |
 | Verification | the settings file read word for word; the Fleet tests of `tests/tools_check.py` |
 | Tickets | TLS-115 (the rule), TLS-121 (the approval from `dev`), TLS-132 (a bound for a game: proposed) |
-| Disposition | built, in part: the unasked line stays a script of the checkout, so the path is narrowed, not closed |
-| Since (Dec 30, 07:35 UTC) | the owner decided at 07:22 UTC (the ledger, O21): both `fleet.sh play` rules go and none is added. TLS-115 builds that; until it is merged the settings file is unchanged and still holds the two rules. TLS-121 is complete: the queue's command with `--slot` reads the approval, the pool, the kinds and the retired profiles from `dev`. TLS-132 waits for the owner |
+| Disposition | built: the project's settings allow no command. Not closed: a session whose own mode does not ask can still run the line, so the line's own check of an authorized job stays the gate |
+| Since (Dec 30, 07:45 UTC) | the owner decided at 07:22 UTC (the ledger, O21): both `fleet.sh play` rules go and none is added. TLS-115 built that and its reviewer accepted it: the settings file holds an empty `allow` list (sha1 `b5cd898327a430f1eee888e0da1654409b0027de`), and the settings check fails for anything else in it; QA of the merged change is still to come. TLS-121 is complete: the queue's command with `--slot` reads the approval, the pool, the kinds and the retired profiles from `dev`. TLS-132 waits for the owner |
 
 ### 2. The launchers under it have no check of their own
 

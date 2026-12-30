@@ -10,10 +10,18 @@ which seats have none. A role file, a launcher's own default or a table in agent
 something else is a fault, and so is a script or a document that still names the proposed table of Dec 29 or the
 folder of its draft role files.
 
+The project's settings (the rule `unasked`, the owner's yes of Dec 30, TLS-115): .claude/settings.json lets nothing run
+without a question. It is JSON whose one key is `permissions`, whose one key is `allow`, an empty list; anything else
+there is a fault. It does not hold what else a session is given: .claude/settings.local.json, a user's own settings and
+a session's permission mode are not read. A session whose mode does not ask can still run a command; the evidence the
+repository has for that is the cloud session of agents/results/audit-dec30/probe/driver.md, which ran its job's commands
+at a commit whose settings named none of them.
+
 The header line is a setting, not yet a proof. This reads what a file asks for. Whether the runtime really
 withholds the tools (also those loaded later through a search) is shown only by starting each role once, which
 waits for the owner's yes.
 """
+import json
 import re
 import sys
 from collections import Counter
@@ -25,6 +33,7 @@ import conf  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 SERVER = "mcp__claude-code-remote"  # withholds every tool of that server
 WITHHELD = [SERVER, "CronCreate", "CronDelete", "CronList", "ScheduleWakeup", "RemoteTrigger"]
+SETTINGS = ".claude/settings.json"
 
 
 def header(text: str) -> dict[str, str]:
@@ -240,7 +249,31 @@ def seats(root: Path) -> tuple[str, list[str]]:
     return checked, faults
 
 
-RULES = [session_tools, seats]  # each takes the root and returns what it checked and the faults it found
+def once(pairs: list) -> dict:
+    """A key written twice would leave only its last value to be read here."""
+    if twice := [key for key, times in Counter(key for key, _ in pairs).items() if times > 1]:
+        raise ValueError(f"the key {twice[0]} is written twice")
+    return dict(pairs)
+
+
+def unasked(root: Path) -> tuple[str, list[str]]:
+    """The project's settings let nothing run without a question: an empty permissions.allow, and nothing else."""
+    checked = f"{SETTINGS} for an empty permissions.allow and nothing else"
+    try:
+        settings = json.loads((root / SETTINGS).read_text(), object_pairs_hook=once)
+    except (OSError, ValueError, RecursionError) as error:
+        return checked, [f"{SETTINGS} cannot be read: {error}"]
+    permissions = settings.get("permissions") if isinstance(settings, dict) else None
+    allow = permissions.get("allow") if isinstance(permissions, dict) else None
+    if not isinstance(allow, list):
+        return checked, [f"{SETTINGS}: it has no list permissions.allow; it says {json.dumps(settings)[:200]}"]
+    faults = [f"{SETTINGS}: the key {key} may not be there" for key in settings if key != "permissions"]
+    faults += [f"{SETTINGS}: the key permissions.{key} may not be there" for key in permissions if key != "allow"]
+    faults += [f"{SETTINGS}: permissions.allow holds {json.dumps(entry)}, and it must be empty" for entry in allow]
+    return checked, faults
+
+
+RULES = [session_tools, seats, unasked]  # each takes the root and returns what it checked and the faults it found
 
 if __name__ == "__main__":
     words = sys.argv[1:]

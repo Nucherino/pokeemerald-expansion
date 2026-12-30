@@ -6,7 +6,7 @@ Status and Disposition are what the audit recorded, not today's: a ticket's stat
 
 | Number | Path | Status | Disposition | Tickets |
 | --- | --- | --- | --- | --- |
-| 1 | The settings let `fleet.sh play` run without a question, in every session | partly held: confirmed | built, in part: the unasked line stays a script of the checkout, so the path is narrowed, not closed | TLS-115, TLS-121, TLS-132 |
+| 1 | The settings let `fleet.sh play` run without a question, in every session (until Dec 30) | partly held: confirmed | built: the project's settings allow no command. Not closed: a session whose own mode does not ask can still run the line, so the line's own check of an authorized job stays the gate | TLS-115, TLS-121, TLS-132 |
 | 2 | The launchers under it have no check of their own | open: confirmed (`keep.sh` starts nothing paid) | proposed | TLS-132 |
 | 3 | Who can push `dev` can authorize; on the orchestrator's machine nothing needs pushing | open: partly confirmed. Correction: a play job always reads `dev`, also through `--here`, so a yes typed into a local queue starts no players; and a pool machine reads the approval from its own checkout, not from `dev` as the list of Dec 29 said | built, in part; a required review on GitHub is the owner's to add | TLS-108, TLS-121, TLS-118 |
 | 4 | The hook is this machine's, not GitHub's | open: confirmed | built, in part: it keeps a mistake out, not an intent, until GitHub requires a check | TLS-116, TLS-119 |

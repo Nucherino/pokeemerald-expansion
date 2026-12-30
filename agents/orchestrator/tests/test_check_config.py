@@ -1,5 +1,6 @@
-"""check_config.py on made-up role files and on this repository's own:
+"""check_config.py on made-up role files and settings and on this repository's own:
 python3 -m unittest discover -s agents/orchestrator/tests"""
+import json
 import shutil
 import subprocess
 import sys
@@ -67,6 +68,80 @@ class CheckConfig(unittest.TestCase):
             done = run(folder)
         self.assertEqual(done.returncode, 1, done.stdout + done.stderr)
         self.assertIn("no role file found", done.stdout)
+
+
+class Unasked(unittest.TestCase):
+    """The rule `unasked`: on this repository's own settings and on made-up ones."""
+    PLAY = ["Bash(agents/players/fleet.sh play *)", "Bash(agents/players/fleet.sh play:*)"]
+    QUEUE = "Bash(python3 agents/orchestrator/run_job.py * --slot *)"
+
+    def check(self, settings: object) -> subprocess.CompletedProcess:
+        """Runs the rule on a folder whose .claude/settings.json is this: a text as it is, else as JSON; None: none."""
+        with tempfile.TemporaryDirectory() as folder:
+            if settings is not None:
+                (Path(folder) / ".claude").mkdir()
+                text = settings if isinstance(settings, str) else json.dumps(settings)
+                (Path(folder) / ".claude/settings.json").write_text(text)
+            return run(folder, "--only", "unasked")
+
+    def assert_fault(self, settings: object, *words: str) -> None:
+        done = self.check(settings)
+        self.assertEqual(done.returncode, 1, done.stdout + done.stderr)
+        for word in (".claude/settings.json", *words):
+            self.assertIn(word, done.stdout)
+
+    def allow(self, *entries: object) -> dict:
+        return {"permissions": {"allow": list(entries)}}
+
+    def test_the_repository_lets_nothing_run_unasked(self) -> None:
+        done = run("--only", "unasked")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertIn(".claude/settings.json for an empty permissions.allow and nothing else: 0 faults", done.stdout)
+
+    def test_an_empty_list(self) -> None:
+        done = self.check(self.allow())
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertIn("0 faults", done.stdout)
+
+    def test_any_entry(self) -> None:
+        for entry in (*self.PLAY, self.QUEUE, "Bash(make *)", "Bash", ""):
+            with self.subTest(entry):
+                self.assert_fault(self.allow(entry), f"permissions.allow holds {json.dumps(entry)}, and it must be empty", "1 faults")
+        both = [f"holds {json.dumps(entry)}" for entry in self.PLAY]
+        self.assert_fault(self.allow(*self.PLAY), *both, "2 faults")
+
+    def test_no_list_of_rules(self) -> None:
+        for settings in ({}, [], {"permissions": []}, {"permissions": {}}, {"permissions": {"allow": None}},
+                         {"permissions": {"allow": ""}}, {"permissions": {"allow": {}}}, {"permissions": {"allow": "Bash"}},
+                         {"hooks": {}}):
+            with self.subTest(settings=settings):
+                self.assert_fault(settings, "no list permissions.allow", json.dumps(settings))
+
+    def test_a_list_inside_the_list(self) -> None:
+        for inner in ([], ["Bash"]):
+            with self.subTest(inner=inner):
+                self.assert_fault(self.allow(inner), f"permissions.allow holds {json.dumps(inner)}")
+
+    def test_another_key(self) -> None:
+        for key, value in (("deny", []), ("ask", ["Bash(make *)"]), ("defaultMode", "bypassPermissions"), ("hooks", {})):
+            with self.subTest(key):
+                self.assert_fault({"permissions": {"allow": [], key: value}}, f"the key permissions.{key} may not be there")
+        for key, value in (("deny", []), ("ask", []), ("defaultMode", "bypassPermissions"), ("hooks", {}), ("env", {})):
+            with self.subTest(at_the_top=key):
+                self.assert_fault({**self.allow(), key: value}, f"the key {key} may not be there")
+
+    def test_a_key_written_twice(self) -> None:
+        """Only the last value of the two would be read."""
+        self.assert_fault('{"permissions": {"allow": ["Bash"], "allow": []}}', "the key allow is written twice")
+        self.assert_fault('{"permissions": {"allow": ["Bash"]}, "permissions": {"allow": []}}', "the key permissions is written twice")
+
+    def test_text_that_is_not_json(self) -> None:
+        for settings in ("{", "", '{"permissions": {"allow": []},}', '// a comment\n{"permissions": {"allow": []}}'):
+            with self.subTest(settings=settings):
+                self.assert_fault(settings, "cannot be read")
+
+    def test_no_file(self) -> None:
+        self.assert_fault(None, "cannot be read")
 
 
 class Seats(unittest.TestCase):

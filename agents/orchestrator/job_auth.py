@@ -3,10 +3,11 @@
     python3 agents/orchestrator/job_auth.py play ID     the job's settings as NAME=value lines, or one line that says why not (exit 3)
     python3 agents/orchestrator/job_auth.py list        the jobs `dev` has, and for each whether it could start here
 
-The play line starts paid players and runs without a question (`.claude/settings.json`), so what it starts is not in
-its words. It is a job in agents/orchestrator/authorized_jobs.json as the branch `dev` has it on GitHub. The file is
-fetched from there each time; this checkout's own copy of the list is not read. A job starts players only when all
-of this holds:
+The play line starts paid players. The project's settings (`.claude/settings.json`) let no command run without a
+question, but a session whose own mode does not ask can still run the line, so this check stays the gate. What the line
+starts is not in its words. It is a job in agents/orchestrator/authorized_jobs.json as the branch `dev` has it on
+GitHub. The file is fetched from there each time; this checkout's own copy of the list is not read. A job starts
+players only when all of this holds:
 
 - the branch `dev` records the owner's spending approval in agents/config/resources.yaml, in full: `approved: true`,
   its day (not after today), the owner's words, how the allowance was checked, and the marks at which to stop and
@@ -30,9 +31,9 @@ By rule only the orchestrator writes that list, on the owner's word (`scheduler.
 without the recorded spending approval), and pushes it to `dev`. Whoever can push to `dev` can write a job and the
 spending approval: that is what GitHub's branch rules are for, and they are the owner's setting (decision D3).
 
-What this is, and is not. It keeps the approved line from starting players by mistake or outside a plan: with the
+What this is, and is not. It keeps the play line from starting players by mistake or outside a plan: with the
 scripts as they are, nothing but an authorized job starts. It is not a lock against a session that changes the
-checkout. The approved line runs whatever `fleet.sh` the checkout holds, so a session that may write files without
+checkout. The play line runs whatever `fleet.sh` the checkout holds, so a session that may write files without
 a question can change that script or this one, hide a change from git, or point `origin` elsewhere. And
 `playthrough.py` and `batch.sh` still start players for whoever runs them by hand. What holds those is the
 session's permission mode and who may start sessions at all, not this file.

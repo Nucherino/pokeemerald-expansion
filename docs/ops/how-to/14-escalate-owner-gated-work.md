@@ -15,7 +15,7 @@ Bring the owner a decision that only the owner may make, and do not mistake some
 | Not a yes | For example |
 |---|---|
 | an earlier recommendation | "recommended" beside an option the owner has not chosen |
-| an empty or permissive setting | `.claude/settings.json` lets the players' play line run without a question |
+| an empty or permissive setting | until Dec 30, `.claude/settings.json` let the players' play line run without a question; a round still needed the owner's word |
 | a ticket marked ready | a review or QA verdict "ready"; `approved` on a ticket with `needs_owner: no` |
 | a successful dry run | the queue's plan says nothing is wrong |
 | an agent's suggestion | a lead's proposal, a coder's report |

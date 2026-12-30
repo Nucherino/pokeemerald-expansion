@@ -464,12 +464,14 @@ Players cost tokens: **never start one without the owner's word.**
   would walk passes no trainer left to beat, and else walks past them and beats them (to a Pokémon Center either of them
   flies where that is shorter, as `heal` does); `mixed` gives half the games each, by type and starter).
   A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play JOB=ID`.
-  `.claude/settings.json` allows that form, so a machine does not stop to ask; the owner approved that rule on Dec
-  28, and a round still starts only on their word. Because the line runs unasked, it takes that one word and none of
-  its settings from the environment: they are those of the job as the branch `dev` has it on GitHub in
-  `agents/orchestrator/authorized_jobs.json` (this checkout's own copy of the list is not read). A job starts players
-  only with the owner's dated yes and its words, until the end of its last day (UTC, a week after the yes at most),
-  on the one branch it names, on the job's commit and ROM, with every setting named and of a known form. `dev` must also record
+  `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30, which ended a rule of Dec
+  28 for this line; `python3 agents/orchestrator/check_config.py` holds the file to it). A session whose own
+  permission mode does not ask can still run the line, so the line's own check stays the gate, and a round still
+  starts only on the owner's word. The line takes that one word and none of its settings from the environment: they
+  are those of the job as the branch `dev` has it on GitHub in `agents/orchestrator/authorized_jobs.json` (this
+  checkout's own copy of the list is not read). A job starts players only with the owner's dated yes and its words,
+  until the end of its last day (UTC, a week after the yes at most), on the one branch it names, on the job's commit
+  and ROM, with every setting named and of a known form. `dev` must also record
   a spending approval that covers both kinds of job that start players, at that moment; the approval of Dec 30
   covers neither. The branch
   ties a job to a name, not to a machine: a second clone on a branch of that name starts it too. Started again where
@@ -480,7 +482,7 @@ Players cost tokens: **never start one without the owner's word.**
   nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which is what GitHub's
   branch rules are for (the owner's setting). `fleet.sh check` takes its settings as `NAME=value` words, the
   thirteen names its header lists only.
-  What this does not hold, said in `job_auth.py` too: the approved line runs whatever `fleet.sh` the checkout has,
+  What this does not hold, said in `job_auth.py` too: the play line runs whatever `fleet.sh` the checkout has,
   so a session that may change files without a question can change the script or the check; and `batch.sh` and
   `playthrough.py` still start players for whoever runs them by hand. Those are held by the session's permission
   mode and by who may start sessions, not by this check.

@@ -9,11 +9,13 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    `agents/mcp/mgba/` is missing. Then `uv run tests/play/smoke.py TYPES` must pass for every starter.
 2. **Start the games** with the line the orchestrator gave: `agents/players/fleet.sh play JOB=ID`, one word and
    nothing else. Run it exactly as written and alone: one command, nothing before it, nothing chained after it. The
-   repository's `.claude/settings.json` allows that form (the owner's rule), and a changed or chained line is not
-   that form. The line starts players only for a job the orchestrator has authorized on `dev`, of this commit and
-   this ROM; when it answers `no players`, report that line and stop: do not start the games any other way. It
-   starts the games and a keeper that commits and pushes a backup to this session's branch every 15 minutes. In a
-   second command, `tail agents/results/batch.log` should show the sessions starting.
+   repository's `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30), so whether
+   you are asked first depends on your session's permission mode (what a fleet's cloud machine is asked: [UNVERIFIED]).
+   When the answer is no, or none comes, report that and stop. The line starts players only for a job the orchestrator
+   has authorized on `dev`, of this commit and this ROM; when it answers `no players`, report that line and stop: do
+   not start the games any other way. It starts the games and a keeper that commits and pushes a backup to this
+   session's branch every 15 minutes. In a second command, `tail agents/results/batch.log` should show the sessions
+   starting.
 3. **Keep the machine awake until the games end.** Wait in a background command on the games
    (`while pgrep -f "playthrough.py .*--tag" > /dev/null; do sleep 60; done`, with the longest timeout allowed). When
    it ends or times out, look at `tail -n 5 agents/results/batch.log` and whether the keeper runs (`pgrep -f keep.sh`),

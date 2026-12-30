@@ -3,11 +3,12 @@
 #   agents/players/fleet.sh check TYPES="FIRE WATER"   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
 #                                                      ends with a failure when either of the two did
 #   agents/players/fleet.sh play JOB=ID                the games of one authorized job, until STOP_AT; backups are pushed every 15 minutes without the session
-# play starts paid players, and a cloud session runs that line without a question (`.claude/settings.json`, the owner's
-# rule of Dec 28). So it takes one word, JOB=ID, and none of its settings from the environment: they are the job's, as
-# the branch dev has them in agents/orchestrator/authorized_jobs.json, and agents/orchestrator/job_auth.py says when a
-# job may start (the owner's dated yes, this machine's branch, this commit, this ROM, every value checked) and what
-# that check cannot hold. Without such a job it starts nothing.
+# play starts paid players. The project's settings (`.claude/settings.json`) let no command run without a question, but
+# a session whose own mode does not ask can still run this line, so its own check of an authorized job stays the gate.
+# It takes one word, JOB=ID, and none of its settings from the environment: they are the job's, as the branch dev has
+# them in agents/orchestrator/authorized_jobs.json, and agents/orchestrator/job_auth.py says when a job may start (the
+# owner's dated yes, this machine's branch, this commit, this ROM, every value checked) and what that check cannot
+# hold. Without such a job it starts nothing.
 # check takes its settings as NAME=value words after the mode (or the environment), these names only: TYPES TAG MODEL
 # EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES. Any other ends it with 2.
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
