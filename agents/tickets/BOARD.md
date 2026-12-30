@@ -11,7 +11,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-186](open/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  | coder-103 | code-reviewer |
 | [TLS-190](open/TLS-190-the-queue-gives-no-start-to-a-job-whose.md) | tools | engineering | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | normal | 1 | normal |  | coder-102 | code-reviewer |
 
-## Implementing (5)
+## Implementing (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -20,8 +20,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  | coder-104 |  |
 | [TLS-188](open/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  | coder-109 |  |
 | [TLS-196](open/TLS-196-the-ticket-check-names-an-archived-ticke.md) | tools | engineering | The ticket check names an archived ticket it cannot read, and goes on | normal | 1 | small |  | coder-110 |  |
+| [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 |  |
+| [TLS-149](open/TLS-149-the-job-runner-says-what-happened-when-s.md) | tools | engineering | The job runner says what happened when starts collide or a record cannot be written | low | 1 | small |  | coder-114 |  |
 
-## Approved (19)
+## Approved (17)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -41,8 +43,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [DOC-026](open/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  |  |  |
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  |  |  |
-| [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  |  |  |
-| [TLS-149](open/TLS-149-the-job-runner-says-what-happened-when-s.md) | tools | engineering | The job runner says what happened when starts collide or a record cannot be written | low | 1 | small |  |  |  |
 | [TLS-162](open/TLS-162-an-animation-sheet-keeps-the-picture-fro.md) | tools | art | An animation sheet keeps the picture from before the change | low | 1 | small |  |  |  |
 
 ## Proposed (20)
