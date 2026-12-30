@@ -1,0 +1,230 @@
+"""agents/orchestrator/sim_jobs.py: the stored planner lines and the planner's own printing, into made-up queues in a
+temporary folder. plan.py only prints; nothing is fought or started, and the stored results are only read.
+
+    python3 -m unittest agents/orchestrator/tests/test_sim_jobs.py
+"""
+import contextlib
+import copy
+import io
+import itertools
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+from collections import Counter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
+sys.path.insert(0, str(HERE.parent))
+import conf  # noqa: E402
+import scheduler  # noqa: E402
+import sim_jobs  # noqa: E402
+
+REAL = conf.load(REPO / "agents/config/resources.yaml")
+NOW = "2027-01-05T10:00:00Z"
+YES = {"date": "2026-12-01", "words": "yes, run it"}
+# an approval that covers the simulator's jobs, which the real one does not: here only the owner's yes can hold a job
+COVERED = {**REAL, "spending": {"approved": True, "approved_on": "2027-01-05", "owner_words": "yes, up to the first mark", "allowance_checked": "read from the account's page",
+                                "marks": [1000000], "covers": {"kinds": list(REAL["job_kinds"]), "machines": 18, "until": "2027-02-01T00:00:00Z"}}}
+LEVERS = sorted(REPO.glob("agents/results/lever_lines/first/*.sh"))
+
+
+def planner_words(lines: str) -> list[list[str]]:
+    return [line.split() for line in lines.splitlines() if line.startswith("uv run agents/sim/sim.py ")]
+
+
+def after(words: list[str], option: str) -> list[str]:
+    """An option's words; read here on its own, so that the script's reading is not what checks itself."""
+    rest = words[words.index(option) + 1:]
+    return list(itertools.takewhile(lambda word: not re.match(r"--?[a-z]", word), rest))
+
+
+def kept(words: list[str]) -> list[str]:
+    """A line's or command's words apart from -j, --out and --summary, which the script places itself."""
+    rest = list(words)
+    for option in ("-j", "--out", "--summary"):
+        at = rest.index(option)
+        del rest[at:at + 2]
+    return rest
+
+
+def cells(commands: list[list[str]]) -> Counter:
+    """Every (flags, boss, type, advice, level, teams) the commands fight, as often as they fight it."""
+    return Counter((tuple(after(c, "--lever") if "--lever" in c else after(c, "--profile") if "--profile" in c else ()), *cell, after(c, "-n")[0])
+                   for c in commands for cell in itertools.product(*(after(c, option) for option in ("--bosses", "--types", "--advice", "--delta"))))
+
+
+def fought(commands: list[list[str]]) -> int:
+    return sum(int(after(c, "-n")[0]) for c in commands for _ in itertools.product(*(after(c, option) for option in ("--bosses", "--types", "--advice", "--delta"))))
+
+
+class Folder(unittest.TestCase):
+    def setUp(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        (self.root / "app").mkdir()
+        (self.root / "app/pokeemerald.gba").write_bytes(b"a made-up ROM")
+        self.queue, self.out = self.root / "queue.json", self.root / "plan.json"
+
+    def run_script(self, *files, rate: str | None = "2.5", more: tuple = (), out: Path | None = None) -> tuple[int, str]:
+        words = [*map(str, files), "--round", "made-up", "--commit", "HEAD", "--built", str(self.root), "--queue", str(self.queue),
+                 "--out", str(out or self.out), *(("--rate", rate) if rate else ()), *more]
+        said = io.StringIO()
+        with contextlib.redirect_stdout(said), contextlib.redirect_stderr(said):
+            try:
+                code = sim_jobs.main(words)
+            except SystemExit as stop:
+                code = stop.code
+        return code, said.getvalue()
+
+    def lines(self, text: str) -> Path:
+        path = self.root / "lines.txt"
+        path.write_text(text)
+        return path
+
+    def jobs(self, path: Path | None = None) -> list[dict]:
+        return json.loads((path or self.out).read_text())["jobs"]
+
+    def add(self) -> str:
+        """`scheduler.py add` of the plan, into this folder's queue with this folder's locks."""
+        done = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(self.queue), "add", str(self.out)],
+                              capture_output=True, text=True, env={**os.environ, "MONOTYPE_LOCKS": str(self.root / "locks")})
+        self.assertEqual(done.returncode, 0, done.stderr[-2000:])
+        return done.stdout
+
+
+class Stored(Folder):
+    def test_every_stored_line_is_queued_and_none_gets_a_slot_without_a_yes(self) -> None:
+        # a queue for each run that was made, as the rounds were: the queue's own checks grow with its square
+        rounds = [*(sorted(REPO.glob(f"agents/results/calibration_ctl/topup{n}/*.sh")) for n in (1, 2, 3)), LEVERS]
+        self.assertEqual([len(files) for files in rounds], [18] * 4)
+        keys, taken = [], 0
+        for number, files in enumerate(rounds):
+            with self.subTest(round=files[0].parent.name):
+                self.queue, self.out = self.root / f"queue-{number}.json", self.root / f"plan-{number}.json"
+                lines = [words for path in files for words in planner_words(path.read_text())]
+                code, said = self.run_script(*files)
+                self.assertEqual(code, 0, said[-2000:])
+                jobs = self.jobs()
+                self.assertEqual(len(jobs), len(lines))  # none of them is longer than a job may take
+                self.assertNotIn("owner_yes", {name for job in jobs for name in job})
+                self.assertIn(f"{len(jobs)} jobs: {len(jobs)} waiting", self.add())
+                commands = [job["command"] for job in jobs]
+                self.assertEqual(cells(commands), cells(lines))
+                for job, words in zip(jobs, lines):
+                    self.assertEqual(kept(job["command"]), kept(words))  # --mode too: without it sim.py fights played mode
+                    self.assertEqual(after(job["command"], "-j"), after(words, "-j"))
+                    folder = f"agents/results/rounds/made-up/jobs/{job['id']}/"
+                    self.assertEqual(job["command"][3:8:2], ["-j", "--out", "--summary"])
+                    self.assertTrue(job["command"][6].startswith(folder) and job["command"][8].startswith(folder), job["command"])
+                keys += [job["key"] for job in jobs]
+                taken += len(lines)
+                if files is LEVERS:  # what agents/sim/README.md counts as the rows of the first lever run
+                    self.assertEqual(fought(commands), 1008720)
+                self.no_slot_without_a_yes(jobs)
+        self.assertEqual((taken, len(set(keys))), (2713, 2713))
+
+    def no_slot_without_a_yes(self, jobs: list[dict]) -> None:
+        data = json.loads(self.queue.read_text())
+        queue = scheduler.Queue(copy.deepcopy(data), COVERED)
+        orders = queue.plan(NOW, record=True)
+        self.assertEqual(len(orders), len(jobs))
+        self.assertEqual([order for order in orders if not (order.startswith("HELD: ") and "no dated yes of the owner" in order)], [])
+        self.assertEqual(queue.busy_slots(), {})
+        # the same queue with a yes: nothing but the yes held them
+        for job in data["jobs"]:
+            job["owner_yes"] = YES
+        queue = scheduler.Queue(data, COVERED)
+        queue.plan(NOW, record=True)
+        self.assertEqual(len(queue.busy_slots()), REAL["pool"]["slots"] - REAL["pool"]["test_slots"])
+
+    def test_a_job_for_here_without_a_yes_does_not_run(self) -> None:
+        code, said = self.run_script(LEVERS[0], more=("--where", "here"))
+        self.assertEqual(code, 0, said[-2000:])
+        self.assertIn("the queue would hold", said)
+        self.add()
+        orders = scheduler.Queue(json.loads(self.queue.read_text()), COVERED).plan(NOW)
+        self.assertTrue(orders and all(order.startswith("HELD: ") for order in orders), orders[:3])
+
+    def test_the_yes_is_the_callers_and_is_written_as_given(self) -> None:
+        code, said = self.run_script(LEVERS[0], more=("--yes-date", YES["date"], "--yes-words", YES["words"]))
+        self.assertEqual(code, 0, said[-2000:])
+        self.assertEqual([job["owner_yes"] for job in self.jobs()], [YES] * len(self.jobs()))
+        self.assertIn("approval", said)  # the real spending approval covers no simulator job on a cloud machine
+        for more in (("--yes-date", YES["date"]), ("--yes-words", YES["words"]), ("--yes-date", "2999-01-01", "--yes-words", "yes"),
+                     ("--yes-date", YES["date"], "--yes-words", "  ")):
+            code, said = self.run_script(LEVERS[0], more=more, out=self.root / "refused.json")
+            self.assertEqual(code, 2, said)
+        self.assertFalse((self.root / "refused.json").exists())
+
+
+class Cut(Folder):
+    def test_a_long_share_is_cut_and_its_parts_add_up(self) -> None:
+        # plan.py only prints; without a file a type it puts all 18 types into one line, far over one job
+        printed = subprocess.run([sys.executable, "agents/sim/calibration/plan.py", "--first", "60"], cwd=REPO, capture_output=True, text=True, check=True).stdout
+        lines = planner_words(printed)
+        asked = int(re.search(r": ([0-9,]+) fights,", printed)[1].replace(",", ""))
+        self.assertEqual(fought(lines), asked)
+        for rate, minutes in (("2.5", None), ("0.5", None), ("2.5", "10")):
+            most = int(float(rate) * float(minutes or REAL["job_kinds"]["sim-share"]["minutes"]) * 60)
+            self.assertGreater(max(fought([line]) for line in lines), most)
+            out = self.root / f"plan-{rate}-{minutes}.json"
+            code, said = self.run_script(self.lines(printed), rate=rate, out=out, more=("--minutes", minutes) if minutes else ())
+            self.assertEqual(code, 0, said[-2000:])
+            commands = [job["command"] for job in self.jobs(out)]
+            self.assertLessEqual(max(fought([command]) for command in commands), most)
+            self.assertEqual(fought(commands), asked)
+            self.assertEqual(cells(commands), cells(lines))  # each fight of the planner's once, none besides
+        self.out = out
+        self.assertIn(f"{len(commands)} waiting", self.add())
+
+    def test_a_line_that_just_fits_is_not_cut_and_one_cell_cannot_be(self) -> None:
+        line = ("uv run agents/sim/sim.py -j 4 --mode controlled --lever made_up=1 other=-1 --bosses SIDNEY --types FIRE --advice full --delta 0 -1 -n 30 "
+                "--out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv")
+        for rate, jobs in (("60", 1), ("59", 2)):  # one minute: 3,600 and 3,540 fights a second's worth against the line's 60
+            out = self.root / f"{rate}.json"
+            code, said = self.run_script(self.lines(line), rate=str(int(rate) / 60), out=out, more=("--minutes", "1"))
+            self.assertEqual((code, len(self.jobs(out))), (0, jobs), said)
+        self.assertEqual(kept(self.jobs(self.root / "60.json")[0]["command"]), kept(line.split()))  # --lever: no stored line has it
+        self.assertEqual([after(job["command"], "--delta") for job in self.jobs(out)], [["0"], ["-1"]])
+        self.assertTrue(self.jobs(out)[0]["command"][6].endswith("/sim_ctl_fire.csv"))  # the kind takes small letters only
+        code, said = self.run_script(self.lines(line), rate="0.4", more=("--minutes", "1"))
+        self.assertEqual(code, 2, said)
+        self.assertIn("-n cannot be cut", said)
+
+
+class Refused(Folder):
+    LINE = ("uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types FIRE --advice full --delta 0 -n 63 "
+            "--out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv")
+
+    def test_what_is_no_plan_writes_no_file(self) -> None:
+        for text, more, why in (("# 0 pooled cells need fights\n", (), "no sim.py line"), ("echo hello\n", (), "not a line of the planner"),
+                                (self.LINE + " --replay", (), "--replay"), (self.LINE.replace(" -n 63", ""), (), "no -n"),
+                                (self.LINE.replace("controlled", "played"), (), "controlled"), (self.LINE.replace("-j 4", "-j 6"), (), "may only go on"),
+                                (self.LINE + "\n" + self.LINE, (), "already has a job"), (self.LINE, ("--minutes", "121"), "at most the 120")):
+            code, said = self.run_script(self.lines(text), more=more)
+            self.assertEqual(code, 2, said)
+            self.assertIn(why, said)
+            self.assertFalse(self.out.exists())
+        for rate in ("0", "-1", "nan", "inf", None):  # no rate is assumed
+            self.assertEqual(self.run_script(self.lines(self.LINE), rate=rate)[0], 2)
+        self.assertFalse(self.out.exists())
+
+    def test_the_same_fights_are_not_queued_twice_and_a_plan_is_not_written_over(self) -> None:
+        self.assertEqual(self.run_script(self.lines(self.LINE))[0], 0)
+        code, said = self.run_script(self.lines(self.LINE))
+        self.assertEqual(code, 2)
+        self.assertIn("is there already", said)
+        self.add()
+        code, said = self.run_script(self.lines(self.LINE.replace("sim_ctl_FIRE", "another")), out=self.root / "again.json")
+        self.assertEqual(code, 2, said)
+        self.assertIn("already", said)
+
+
+if __name__ == "__main__":
+    unittest.main()

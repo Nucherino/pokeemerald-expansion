@@ -12,11 +12,12 @@ against the boss's strongest).
    CSVs (those of past runs are in `agents/results`; `sim.csv` and `summary.csv` are not in git).
 3. A new simulation of the fights in question (no tokens). The lead does not start it. It names the fights in its
    report, with the `plan.py` call that prints their lines (`python3 agents/sim/calibration/plan.py CSV… --machines 18`,
-   or `--lever` or `--profile` for a what-if run). The orchestrator turns each printed line into a job for the queue:
-   the line is written in the form `agents/config/resources.yaml` gives the kind `sim-share`, its result files go to the
-   job's own folder, and the queue refuses a line given in any other form. A simulator job starts on the owner's dated
-   yes. How a simulation is queued, locked and held: `docs/WORKFLOWS.md`, "Balance" and "Jobs and locks", which also give
-   the levels, the advice and the number of fights. Never while a build runs.
+   or `--lever` or `--profile` for a what-if run). The orchestrator turns the printed lines into jobs for the queue
+   with `agents/orchestrator/sim_jobs.py`: each line is written in the form `agents/config/resources.yaml` gives
+   the kind `sim-share`, its result files go to the job's own folder, and the queue refuses a line given in any other
+   form. A simulator job starts on the owner's dated yes. How a simulation is queued, locked and held:
+   `docs/WORKFLOWS.md`, "Balance" and "Jobs and locks", which also give the levels, the advice and the number of
+   fights. Never while a build runs.
 4. Real first tries (tokens: ask the orchestrator): one Haiku player per type, from the beginning of the game.
 
 **Propose a ticket when** a fight is outside its band for a type in real games, or in the simulator by more than 10

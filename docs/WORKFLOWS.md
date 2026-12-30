@@ -429,6 +429,16 @@ move's script. The printed line and the sheet's title say from which frame the m
   `uv run agents/sim/calibration/levers.py BASE… --variant CSV… --out DIR` for what each moves, and
   `python3 agents/sim/calibration/pacing.py CSV… --out DIR` for where real players stand beside it. A DIR in
   `agents/results/` whose name begins `calibration_` is checked by `check.py`, while its input files are there.
+- Planned fights go to the queue through `sim_jobs.py`: `python3 agents/sim/calibration/plan.py … | python3
+  agents/orchestrator/sim_jobs.py - --round ROUND --commit SHA --rate N`, then `python3
+  agents/orchestrator/scheduler.py add PLAN.json` with the file it names. The script starts no fight and queues
+  nothing. One line of the planner is one job of the kind `sim-share`; a line with more fights than the kind's
+  minutes hold at `--rate` is cut into several. Each job writes into its own folder of the round, so a top-up
+  fights its earlier fights again. `--rate`, the fights a second of one machine, has no default: no stored run says how
+  long it took (`plan.py` reckons with 2.5). The script takes the ROM's sha1 from this checkout's build (or
+  `--built FOLDER`) and does not check that the ROM was built from `--commit`. The owner's dated yes is given with
+  `--yes-date` and `--yes-words`, or left out, and then the queue holds the jobs ("Jobs and locks": what else
+  holds a job).
 - `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py FIRE` shows the
   teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn (the Leaders,
   the Elite Four and the Champion, or the trainers you name) and ends with 1 when it lists one.
@@ -565,13 +575,15 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
     slots are counted within one queue file: what a second queue file holds is not seen. A yes in the queue is the
     orchestrator's record of the owner's words; the script cannot know who said them;
   - the same work is not queued twice (the same key, or the same kind, command, commit and ROM) unless the job
-    says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work
-    (a simulator share: its experiment hash and lines, as `sim.py` prints them); the script does not compute it;
+    says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work, and
+    the queue does not compute it (`sim_jobs.py` makes a simulator job's from the planner's line, without `-j` and
+    the result files, with the commit and the ROM);
   - a command must start, word for word, as one of its kind's, and every word after that must fit that command's
     pattern: what the pattern does not name is refused, and no more emulators (`-j`) than its kind is counted
     with. A simulator job names its two result files, in its own folder of its round
-    (`agents/results/rounds/ROUND/jobs/ID/`) and nowhere else; what it reads (levels, shapes, an earlier run's
-    options) is a CSV or JSON file under `agents/results` or `agents/sim`;
+    (`agents/results/rounds/ROUND/jobs/ID/`) and nowhere else ("Balance" has the script that writes such jobs);
+    what it reads (levels, shapes, an earlier run's options) is a CSV or JSON file under `agents/results` or
+    `agents/sim`;
   - a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
     (`--session-ended`), however the job ended. Or, for `done` and `failed`, it gives the job's own record as
     `run_job.py` wrote it, taken from the branch the machine pushed (`--record FILE`): the session is kept and

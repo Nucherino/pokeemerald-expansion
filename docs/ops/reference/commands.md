@@ -138,6 +138,16 @@ python3 agents/orchestrator/seat_probe.py check DIR
 
 Options: `--json`, `--out`.
 
+## `agents/orchestrator/sim_jobs.py`
+
+```text
+python3 agents/sim/calibration/plan.py … | python3 agents/orchestrator/sim_jobs.py - --round ROUND --commit SHA --rate N
+python3 agents/orchestrator/sim_jobs.py FILE… --round ROUND --commit SHA --rate N [--minutes M] [--where pool|here]
+                                        [--built FOLDER] [--yes-date DAY --yes-words "..."] [--out FILE] [--queue FILE]
+```
+
+Options: `--round`, `--commit`, `--rate`, `--minutes`, `--where`, `--built`, `--yes-date`, `--yes-words`, `--out`, `--queue`.
+
 ## `agents/tickets/ticket.py`
 
 ```text
