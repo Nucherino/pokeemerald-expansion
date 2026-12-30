@@ -110,7 +110,13 @@ Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a ma
 
 ## 10. Log
 
-- 02:30 UTC: the audit began; the facts of section 1.
-- 02:51 UTC: the nine skipped checks started in a worktree at `d5928b57` (P1).
-- 03:05 to 03:25 UTC: the owner answered sixteen questions (section 4).
-- 03:35 UTC: branch protection tried through the API, refused twice (section 9).
+Times are UTC, Dec 30.
+
+- 02:30: the audit began; the facts of section 1.
+- 02:51: the nine skipped checks started in a worktree at `d5928b57` (P1).
+- 02:55 to 03:10: the owner answered sixteen questions (section 4).
+- 03:12: eight of the nine checks had passed; the story check began.
+- 03:20: branch protection tried through the API, refused twice (section 9; TLS-118 is blocked).
+- 03:25: fifteen tickets filed (TLS-107 to TLS-119, DOC-007, DOC-008); the owner's yes recorded on each that needs one.
+- 03:28: three coders started, one ticket and one worktree each (TLS-107, TLS-108, TLS-109), each followed by a
+  reviewer that did not build it; an independent reviewer and then QA started on the lock test's correction.

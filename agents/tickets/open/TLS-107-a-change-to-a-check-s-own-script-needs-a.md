@@ -3,7 +3,7 @@ id: TLS-107
 team: tools
 owner_team: engineering
 title: A change to a check's own script needs a second party's word
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 5, item 5, and section 9, item 5
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
-assignee: -
+assignee: coder-1
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -60,3 +60,5 @@ refused unless the pushed commit holds a second party's word for exactly those c
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-1' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

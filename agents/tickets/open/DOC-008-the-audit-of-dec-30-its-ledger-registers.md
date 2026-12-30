@@ -3,7 +3,7 @@ id: DOC-008
 team: docs
 owner_team: documentation
 title: The audit of Dec 30: its ledger, registers and reports
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md
 depends_on: -
 paths: agents/results/audit-dec30/, docs/HANDOFF.md, agents/results/rounds.md
-assignee: -
+assignee: orchestrator
 reviewer: -
 tests: python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
@@ -41,3 +41,5 @@ verified claim backed by a file or a command; QA runs the commands of a sample a
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

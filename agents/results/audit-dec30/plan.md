@@ -1,0 +1,100 @@
+# The audit of Dec 30: the plan of work and the decisions of design
+
+What the orchestrator decided about how the work is built and in which order, with the reasons, so that a later
+session can go on from here. The state itself is in `ledger.md`; the owner's decisions are there in section 4.
+
+## 1. Waves of building (three coders at once at most, one ticket and one worktree each)
+
+A ticket's paths decide what can be built side by side. Shared documents (`docs/WORKFLOWS.md`, `agents/README.md`,
+`docs/ARCHITECTURE.md`) are in no coder's paths: a coder gives the text in its report and the orchestrator puts it
+in with the ticket's merge commit, so two coders never edit one file.
+
+| Wave | Tickets (seat) | Needs first |
+|---|---|---|
+| 1 | TLS-107 guards (coder), TLS-108 scoped spending (coder), TLS-109 the seats of D4 (coder) | |
+| 2 | TLS-112 a check of parts (senior coder), TLS-113 kept sessions (coder), TLS-110 launcher and draw (coder) | wave 1 merged |
+| 3 | TLS-114 check machines (senior coder), TLS-115 the unasked command (coder), TLS-111 simulator results (coder) | TLS-112, TLS-113, TLS-109 |
+| 4 | TLS-119 the workflow on GitHub (coder), TLS-116 the hook (coder), TLS-117 the session's cost (coder) | TLS-112 |
+| by the orchestrator | DOC-007 (four sentences of `CLAUDE.md`, the diff shown to the owner first), DOC-008 (this folder) | |
+
+Every ticket: builder, then a `code-reviewer` that did not build it, one round of fixes by another coder, a second
+look; then the orchestrator reads the diff and merges it into the session's branch as one commit with its
+documents; `qa-release` checks each merged batch in a checkout of its own. The ticket's states are moved by the
+orchestrator with `agents/tickets/ticket.py` as each step ends.
+
+Worktrees: `/home/user/wt/TICKET` on branch `t/TICKET` (a plain `git worktree add`, since none of these tickets
+needs a ROM). The auditors read `/home/user/wt/audit` (detached at `d5928b57`).
+
+## 2. Landing
+
+- `dev` takes a batch by fast-forward after review, QA and the gate's checks for the batch (the owner, O1).
+- A push that changes the routing table needs all 19 checks. TLS-107 and TLS-112 change it, and the branch's own
+  table judges a check that the push redefines: the first push that gives the story check `parts` needs the whole
+  story check (about 100 minutes on one machine, no tokens). So everything that touches the table lands in one
+  batch with one whole run.
+- `master` takes `dev` once, at the end, with 19 real records for the final commit (O1). Documents and the handoff
+  are finished before that run; after it only records are committed.
+
+## 3. The story check on several machines: the order of events
+
+The queue is read by a machine from `dev` on GitHub, and a commit cannot be on `dev` before its checks have passed.
+So the queue's commit and the checked commit meet in a merge:
+
+1. The candidate commit C sits on the session's branch (reviewed, QA'd), with its ROM built here.
+2. In a checkout of `dev`: `gate_parts.py plan` (N jobs that name C and its ROM), `scheduler.py add`, `scheduler.py
+   plan`; that commit Q goes to `dev` with the five quick checks a queue change needs.
+3. `dev` is merged into the candidate: M (C plus the queue's file). The session's branch is pushed. A job names C;
+   `run_job.py` accepts a checkout whose sources are C's, which M's are.
+4. Each check machine checks out M, finishes the build, and runs `python3 agents/orchestrator/run_job.py ID --slot N`:
+   the job's command is `pre_push.py --only story --part K/N`, which writes a part record for M. This machine runs
+   every other check on M at the same time (`pre_push.py --without story`).
+5. Each machine publishes its records on its own branch (`gate_parts.py publish`); here `gate_parts.py collect`
+   brings them in. One commit of records on M; the gate is asked; `dev` is pushed, then (at the end) `master`.
+6. The queue's events (started, done) are recorded after the push, in the commit that queues the next run or in a
+   last commit of their own: any commit after M that is not records would make M's records count for nothing.
+
+Not built, and proposed for later: the gate counting a record for a later commit when no path routed to that check
+has changed since (records by content). It would remove step 6's limit and save repeated runs; it changes how the
+gate judges, so it is a decision for the owner with a ticket of its own.
+
+A check machine is a cloud session with the caretaker's seat (Haiku, medium effort), its own branch
+`claude/check-slot-N`, the brief `agents/orchestrator/CHECKER.md`, kept for the audit (O15). The first one is the
+"one real pool machine with a test job" of O12: it starts only on the owner's exact yes. Until then every gate run
+is done on this machine.
+
+## 4. The audit of teams and tooling (O7)
+
+- Eight narrow auditors on the `code-reviewer` seat read the tooling at `d5928b57` (gate, locks, queue, job
+  approval, launchers, tickets, evidence, cost and seats); four verifiers on the `qa-release` seat try to refute
+  them. Reading only while the baseline's story check runs.
+- Three leads (balance, player experience, art) follow when TLS-109 has put the seats in force (Fable, high
+  effort), each fed summaries made by scripts.
+- Their results become `risks.md` (the 15 unsafe paths), `registry.md` (teams, seats, subsystems) and proposed
+  tickets.
+
+## 5. Things to do that are easy to forget
+
+- The baseline's records (nine checks at `d5928b57`) are written in `/home/user/wt/baseline` and are committed from
+  there as one commit of records, then that worktree is removed.
+- After TLS-116 is merged: propose the same line for the stored cloud environment (the owner approves in a prompt).
+- After TLS-109 is merged: `docs/HANDOFF.md` and other live documents that still name the proposed table.
+- The seat probe (O10) needs a fresh session that has read the new role files: after TLS-109 is on the session's
+  branch.
+- At 150M, 300M and 450M weighted tokens: post the count, start no new agent or machine until the owner's reading
+  (O9). Count: the orchestrator's transcript plus `agents/orchestrator/agent_cost.py` over the agents' folder.
+- `agents/results/rounds.md` gets this audit's row at the end; `docs/HANDOFF.md` is kept current with each batch.
+
+## 6. What the product's documentation says about the unasked command (for TLS-115)
+
+Looked up on Dec 30 in the permissions and settings pages of Claude Code's documentation, by a helper agent (its
+quotes are extractions, to be read again on the page before they are relied on):
+
+- A `*` in a `Bash(...)` rule may stand anywhere and matches any text, spaces included; `Bash(cmd:*)` is the same
+  as `Bash(cmd *)`. So a rule cannot hold an argument to one word or one number.
+- Shell operators are understood: with `&&`, `||`, `;`, `|`, `&` or a new line, every part must be allowed.
+- A cloud session with one repository reads that repository's `.claude/settings.json`.
+- Not documented: whether a command an allow rule matches skips the classifier in auto mode, and whether agents
+  started inside a session take the project's allow rules. Both are to be tried, not assumed.
+
+So the rule for `run_job.py` is the `--slot` form, with a deny rule for any line that names `--here`; the script
+itself refuses the two together.

@@ -42,3 +42,4 @@ The read-only call shows the ruleset, and the ledger records what it shows.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: no-force, no-delete. Protect both branches against force-push and deletion today. Works without Actions and does not block our fast-forward pushes. The required check is added to master later, once a GitHub run has been seen green."
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, orchestrator: approved to blocked. the session's GitHub access may not write branch rules (HTTP 403 from the proxy on the rulesets call and on the branch protection call, Dec 30 03:35 UTC): the owner sets the ruleset by hand, ledger section 9
+- 2026-12-30, orchestrator: correction of the line above: the two refused calls were made at about 03:20 UTC on Dec 30, not 03:35

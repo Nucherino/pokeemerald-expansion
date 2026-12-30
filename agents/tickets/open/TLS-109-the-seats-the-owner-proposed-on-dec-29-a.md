@@ -3,7 +3,7 @@ id: TLS-109
 team: tools
 owner_team: engineering
 title: The seats the owner proposed on Dec 29 are in force (decision D4)
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/config/models.proposed.yaml; agents/results/audit-dec30/ledger.md, section 4, O8
 depends_on: -
 paths: agents/config/models.yaml, agents/config/models.proposed.yaml, agents/config/proposed-roles/, .claude/agents/, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md, agents/players/interview.py
-assignee: -
+assignee: coder-3
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -61,3 +61,5 @@ they do not; nothing reads or mentions the proposed file any more.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best practice: decide D4 now. Put the table you proposed on Dec 29 in force (Fable leads at high effort, analysts, artists and so on). I move it into models.yaml and the role files in one reviewed ticket, so every agent runs from a checked seat."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-3' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

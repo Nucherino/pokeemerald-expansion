@@ -3,7 +3,7 @@ id: TLS-108
 team: tools
 owner_team: engineering
 title: The spending approval says what it covers, and the scripts hold to it
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 4, O2 and O16; agents/config/resources.yaml, spending
 depends_on: -
 paths: agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py
-assignee: -
+assignee: coder-2
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -62,3 +62,5 @@ job it does not name, a sixth machine, a job after its last moment, and so every
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-2' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
