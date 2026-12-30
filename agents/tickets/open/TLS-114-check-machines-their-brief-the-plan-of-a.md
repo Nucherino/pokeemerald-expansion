@@ -3,7 +3,7 @@ id: TLS-114
 team: tools
 owner_team: engineering
 title: Check machines: their brief, the plan of a check's parts, and how the parts come back
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/ledger.md, section 4, O2, O12 and O15; agen
 depends_on: TLS-108, TLS-112, TLS-113
 paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_locks.py
 assignee: senior-coder-1
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -84,3 +84,8 @@ with made-up repositories, so that a gate run on five machines is a list of comm
 - 2026-12-30, orchestrator: The line above is the reviewer's own. Its report also says: 199e3d0d changes only prose and the first lines; the ticket's files in 7c1c40d5 are those of 199e3d0d; a gate-part job runs only pre_push.py --base SHA --only NAME --part K/N, and only checks with parts (today the story script alone), so the approval's list still holds script-only checks, and a check later given parts in test-routing.yaml would be covered too. The first two corrections are in docs/WORKFLOWS.md as 11f5002f, in the reviewer's words. The third (after a failed part the queue offers the job once more) goes back to the builder: the kind's retries is asked to be 0, so that the queue itself does what the documents say; the stop command the reviewer proposed was not run by it and would record a session as ended that is kept.
 - 2026-12-30, orchestrator: senior-coder-2 (dcccedf8): gate-part has retries 0, so the first failed event stops the part and no plan offers it again; new test fails with retries 1; README, header and reference page agree; all eight checks pass.
 - 2026-12-30, orchestrator: Taken into the audit's branch as 3d140c68 with the builder's two sentences for docs/WORKFLOWS.md (the queue stops a failed part at its first failed event; a run on a check machine after all takes a new plan, new jobs, a new merge commit and every check again). The builder also says: a lock-timeout or a lost slot now stops the part at once as well, even when the check never ran. On the merged state: test_gate_parts 10 OK, test_scheduler 54 OK, test_locks 31 OK, test_reference 24 OK, reference --check 0 differ, check_config 0 faults, docs_check 69 documents 0/0. The reviewer's fifth look (this fix, and the three corrections of its fourth look as merged) is asked for now; the ticket stays in implementing until it has answered.
+- 2026-12-30, code-reviewer: Fifth look: accept; `gate-part` now stops at its first failure, its test fails with one retry, and the documents match.
+- 2026-12-30, orchestrator: The line above is the reviewer's own, on dcccedf8 and on the merged 11f5002f and 3d140c68. Its report also says: after a failed event, a slot-lost event and a lock-timeout record the plan printed one TICKET line each and no START; a new plan with the new base of dev took slots 1 to 3, and the old base is refused; the ticket's files are identical in 3d140c68. Its optional sentence (a lost slot or a lock-timeout stops the part too; when it left no record, run it on the orchestrator's machine) is in docs/WORKFLOWS.md as 92ff52d7, in its words. Not checked by the reviewer: a real lock-timeout run, a real machine, the whole test folder. QA of the merged state is asked for now.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
