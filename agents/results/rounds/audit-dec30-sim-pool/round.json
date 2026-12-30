@@ -1,0 +1,18 @@
+{
+ "round": "audit-dec30-sim-pool",
+ "about": "The second run of the one simulator job the owner approved on Dec 30, 2026 (the audit's request: agents/results/audit-dec30/phase7.md, section 4; the owner's words are in the queue's entry of the job): the same 60 fights as the round audit-dec30-sim (a Fire team against Roxanne, three levels of advice, 20 fights each), this time once on one cloud machine of the pool. It shows that the path a balance round would use on cloud machines works with real fights; it decides nothing about the game. The owner chose a round folder of its own for this run (Dec 30, 19:29 UTC), so that nothing stored is changed. This description was written by the orchestrator on Dec 30 at 22:34 UTC, BEFORE the run, from the job's plan file as the planner's script wrote it (the job's id, its commit and its ROM); the run's own times are in the job's record.",
+ "games": {},
+ "jobs": [
+  "audit-dec30-sim-pool-fire-fdb71b55b1"
+ ],
+ "machines": [],
+ "recorded": {
+  "commit": "71b41f16df11479667c646f6f7e8392a0d3b16d0",
+  "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+  "build": "the cloud machine builds the ROM itself (`make -j4`, the pool brief's step 2), and the job runner compares its sha1 with the job's before the job starts; the job's ROM is the one the fourth landing's build check recorded (agents/results/checks/c8204d5b5a24deef1014afd03b267571a111f25d/build.json), the game being unchanged since",
+  "simulator": "agents/sim/sim.py of the job's commit, started once by agents/orchestrator/run_job.py under the locks; its configuration is in the settings file calibration_m1.json beside the result",
+  "models": "none for the fights: a simulator job starts no model (job_kinds.sim-share.needs_model is false in agents/config/resources.yaml); the session that looks after the cloud machine is the seat caretaker of agents/config/models.yaml (haiku, medium effort)",
+  "dates": "jobs/audit-dec30-sim-pool-fire-fdb71b55b1/record-try1.json holds the run's start and end; planned for Dec 30, 2026, before the approval's end (Dec 31, 19:00 UTC)",
+  "machines": "one cloud machine of the pool, slot 1; its records reach the repository on its own branch (claude/pool-slot-1)"
+ }
+}

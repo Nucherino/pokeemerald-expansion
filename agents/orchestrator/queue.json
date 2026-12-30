@@ -306,7 +306,8 @@
     "2026-12-30T22:24:06Z slot-lost (the slot was lost), try 1: stopped, a ticket is asked for"
    ],
    "assigned": "2026-12-30T21:06:21Z",
-   "reason": "the slot was lost"
+   "reason": "the slot was lost",
+   "ticket_asked": true
   },
   {
    "id": "story-3-of-5-c21b6ed7-27f8bf6a",
@@ -418,6 +419,54 @@
    "started": "2026-12-30T21:19:19Z",
    "heartbeat": "2026-12-30T21:19:19Z",
    "ended": "2026-12-30T21:38:45Z"
+  },
+  {
+   "id": "audit-dec30-sim-pool-fire-fdb71b55b1",
+   "kind": "sim-share",
+   "where": "pool",
+   "commit": "71b41f16df11479667c646f6f7e8392a0d3b16d0",
+   "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "command": [
+    "uv",
+    "run",
+    "agents/sim/sim.py",
+    "-j",
+    "4",
+    "--out",
+    "agents/results/rounds/audit-dec30-sim-pool/jobs/audit-dec30-sim-pool-fire-fdb71b55b1/calibration_m1.csv",
+    "--summary",
+    "agents/results/rounds/audit-dec30-sim-pool/jobs/audit-dec30-sim-pool-fire-fdb71b55b1/summary_calibration_m1.csv",
+    "--mode",
+    "controlled",
+    "--bosses",
+    "ROXANNE_1",
+    "--types",
+    "FIRE",
+    "--advice",
+    "full",
+    "partial",
+    "none",
+    "--delta",
+    "0",
+    "-n",
+    "20"
+   ],
+   "key": "sim-share --mode controlled --bosses ROXANNE_1 --types FIRE --advice full partial none --delta 0 -n 20 at 71b41f16df11479667c646f6f7e8392a0d3b16d0 rom 015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "4) B [the option chosen, as it was put to the owner on Dec 30 at 16:21 UTC: \"B (best fit): this machine, then once on one cloud machine, about 0.2\u20130.5 million tokens; it needs the simulator job type added to your spending approval, as a reviewed change, until Dec 31 19:00 UTC.\"]"
+   },
+   "round": "audit-dec30-sim-pool",
+   "note": "60 fights, about 1 minutes at 2.5 a second",
+   "state": "assigned",
+   "tries": 0,
+   "slot": 3,
+   "added": "2026-12-30T22:34:17Z",
+   "history": [
+    "2026-12-30T22:34:17Z queued",
+    "2026-12-30T22:34:40Z assigned to slot 3"
+   ],
+   "assigned": "2026-12-30T22:34:40Z"
   }
  ]
 }
