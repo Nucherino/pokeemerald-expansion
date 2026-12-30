@@ -3,7 +3,7 @@ id: TLS-204
 team: tools
 owner_team: engineering
 title: The gate's table asks for the settings check for a `.claude` folder written in any case
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by two reviewers of TLS-1
 evidence: the first review of TLS-174 (at `459ddd8c`, a note: `check_config.py`, lines 51 and 52, matches role files and settings files under `.claude/` without regard to case) and the review of its merge (at `b2189db9`, by runs: in a made-up folder the settings check's `head_faults` names `app/.Claude/commands/x.md` for a model in its head, while `pre_push.needed()` gives that path, `app/.CLAUDE/skills/y/SKILL.md` and `.Claude/commands/x.md` only the three checks every change gets); the same review, a note: `settings_check_reads()` in `agents/orchestrator/tests/test_routing.py` does not use the pattern for the heads of command and skill files that came with TLS-188
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
-assignee: -
+assignee: coder-138
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -59,3 +59,5 @@ test's list of what the settings check reads is the check's own, so that a later
 - 2026-12-30, orchestrator: proposed to approved. a tool fix that two reviews of TLS-174 found, of the kind the owner's answer O27 names: it makes the gate ask for MORE (the settings check for a `.claude` folder written in any case) and for less nowhere; filed after that answer and approved under CLAUDE.md (tool fixes are built without asking), and reported to the owner as outside the set that was put before them (page 3 of the questions); its paths name no frozen surface of the audit (not .claude/settings.json itself: the table that says which checks a change of it asks for). It waits for TLS-174 and TLS-177, which hold the same files.
 - 2026-12-30, orchestrator: From QA of TLS-174 (Dec 30, at 12f784b2), its one should-fix, for this ticket's builder: a script without a file ending that begins with #! under agents/results/ is read whole by the settings check (check_config.set_elsewhere finds 'it holds --model' in a made-up agents/results/a/run) and asks for no settings check at the gate (pre_push.needed gives 3 checks, config not among them); test_routing's settings_check_reads() takes any #! file outside NOT_READ, so a later push that holds such a file and runs the orchestrator's tests would fail on it. No such file exists today. It is the third gap of the table beside this ticket's two (the folder in capitals, the heads): close it here, with a test that fails without it.
 - 2026-12-30, orchestrator: The third gap named in the line above belongs to what this ticket builds, although the section 'Accepted when' cannot be written again after the approval (the tool: 'its sections are written only before it is approved'): a made-up agents/results/a/run, a script without a file ending, asks for the settings check, shown by a new test that fails without the change; a stored record there that the settings check does not read (notes.md, data.csv, a .json record) asks for no more than before. If the table's patterns cannot name a file without an ending, this part is not built, the other parts are, and the builder's report says what the pattern function would need. The reviewer reads the change against this line too.
+- 2026-12-30, the orchestrator: assignee set to 'coder-138' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
