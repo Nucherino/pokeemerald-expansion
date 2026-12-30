@@ -1,6 +1,6 @@
 # The usage the cloud sessions of Dec 28 to 29 report about themselves: the simulator machines of rows 18 to 20
 # of agents/results/rounds.md (one machine a type, all three rows' work in the same sessions) and the check
-# machines of Dec 28, 22:37 UTC. Read by the audit's orchestrator on Dec 30 between 22:58 and 23:01 UTC with the
+# machines of Dec 28, 22:37 UTC. Read by the audit's orchestrator on Dec 30 from 23:00:07 to 23:01:02 UTC with the
 # session tool's `get_session`, field `external_metadata.usage`; the tool says of `cost_usd`: "An estimate, not a
 # bill. What the person pays depends on their plan." No session id is kept here (CLAUDE.md, rule 9).
 # weighted = input + 1.25 x cache_write + 0.1 x cache_read + 5 x output (the weights of agents/orchestrator/agent_cost.py).

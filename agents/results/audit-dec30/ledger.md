@@ -267,17 +267,20 @@ reviewed and checked each, as it happens.
 | DOC-021 | A page is listed when a file it names changed after it | coder-53 | code-reviewer: accept | ready | complete |
 | DOC-022 | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | doc-keeper-48 | code-reviewer: accept | ready | complete |
 | DOC-023 | The teams' guide and the lead's role file say that a lead starts no simulator run | doc-keeper-35 | code-reviewer: accept | ready | complete |
-| DOC-024 | Who may start a simulation by hand: the commands document says one thing and the queue another |  |  |  | proposed |
-| DOC-025 | Who builds an animation proposal before the owner picks, and where |  |  |  | proposed |
+| DOC-024 | Who may start a simulation by hand: the commands document says one thing and the queue another |  |  |  | approved |
+| DOC-025 | Who builds an animation proposal before the owner picks, and where |  |  |  | approved |
 | DOC-026 | The list of pages a change touches takes a path written from inside `app/` | coder-132 | code-reviewer: accept | ready | complete |
 | DOC-027 | The reviewer's role file names the verdicts the ticket tool takes | doc-keeper-49 | code-reviewer: accept | ready | complete |
 | DOC-028 | Three sentences about the settings check say what the check does | doc-keeper-49 | code-reviewer: accept | ready | complete |
 | DOC-029 | The reviewer's role file says which verdict a change outside the ticket's paths gets | doc-keeper-53 | code-reviewer: accept | ready | complete |
-| DOC-030 | The check machine's brief and the landing's steps, after the first run on real machines | doc-keeper-84 | code-reviewer: accept |  | review |
-| DOC-031 | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | doc-keeper-82 | code-reviewer: accept |  | review |
+| DOC-030 | The check machine's brief and the landing's steps, after the first run on real machines | doc-keeper-84 | code-reviewer: accept | ready | complete |
+| DOC-031 | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | doc-keeper-82 | code-reviewer: accept | ready | complete |
 | DOC-032 | The teams' guide says who counts toward the three that build at once | doc-keeper-106 | code-reviewer: accept | ready | complete |
-| DOC-033 | The pool machine's brief sends no message: its branch is the report | doc-keeper-117 | code-reviewer: accept |  | review |
-| DOC-034 | The players' machine brief sends no message, and the pool brief says what to do when a push is refused |  |  |  | approved |
+| DOC-033 | The pool machine's brief sends no message: its branch is the report | doc-keeper-117 | code-reviewer: accept | ready | complete |
+| DOC-034 | The players' machine brief sends no message, and the pool brief says what to do when a push is refused | doc-keeper-136 | code-reviewer: accept |  | review |
+| DOC-035 | The rules the owner settled on Dec 30, written where each lives | doc-keeper-147 |  |  | implementing |
+| DOC-036 | CLAUDE.md after the audit: the lines the owner approved on Dec 30 |  |  |  | approved |
+| DOC-037 | Two sentences of the commands document say more than the scripts do |  |  |  | approved |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -298,23 +301,23 @@ reviewed and checked each, as it happens.
 | TLS-124 | The ticket tool's check finds what its moves refuse | coder-11 | code-reviewer: accept | ready | complete |
 | TLS-125 | The evidence check also watches what dev already holds | coder-19 | code-reviewer: accept | ready | complete |
 | TLS-126 | The agents' cost by model, and labels that name several tickets | coder-12 | code-reviewer: accept | ready | complete |
-| TLS-127 | The locks do not take a stranger for a job's program, and end every program of a job |  |  |  | approved |
+| TLS-127 | The locks do not take a stranger for a job's program, and end every program of a job | senior-coder-2 | code-reviewer: accept | ready | complete |
 | TLS-128 | The locks: waiting and counting |  |  |  | approved |
 | TLS-129 | A players job that does not start is not recorded as done | coder-98 | code-reviewer: accept | ready | complete |
-| TLS-130 | A players job runs no more emulators than its kind counts, and starts only itself |  |  |  | proposed |
-| TLS-131 | A paid job is not started a second time by itself, and its yes has an end |  |  |  | proposed |
-| TLS-132 | One game has a bound, and a second launcher does not pay for the same games |  |  |  | proposed |
-| TLS-133 | A replaced machine does not overwrite saved games, and a backup that fails is seen |  |  |  | proposed |
+| TLS-130 | A players job runs no more emulators than its kind counts, and starts only itself |  |  |  | approved |
+| TLS-131 | A paid job is not started a second time by itself, and its yes has an end | coder-179 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-132 | One game has a bound, and a second launcher does not pay for the same games | senior-coder-5 | code-reviewer: accept | ready | complete |
+| TLS-133 | A replaced machine does not overwrite saved games, and a backup that fails is seen | coder-187 | code-reviewer: accept |  | review |
 | TLS-134 | A round's collection does not call junk comparable | coder-51 | code-reviewer: accept | ready | complete |
 | TLS-135 | The settings check sees a model wherever one can be set | coder-61 | code-reviewer: accept | ready | complete |
-| TLS-136 | The simulator's worker gives up after failures in a row |  |  |  | proposed |
+| TLS-136 | The simulator's worker gives up after failures in a row |  |  |  | approved |
 | TLS-137 | A job for players or the simulator names a commit that dev holds | coder-78 | code-reviewer: accept | ready | complete |
 | TLS-138 | A ticket or queue change asks for seconds of checks, not a minute | coder-94 | code-reviewer: accept | ready | complete |
 | TLS-139 | The ticket tests judge the real tickets by the day the tests were written | coder-4 | code-reviewer: accept | ready | complete |
 | TLS-140 | The guards catch every form in which a check's command names a script | coder-45 | code-reviewer: accept | ready | complete |
 | TLS-141 | A change to what approves a paid job needs a second party's word | coder-65 | code-reviewer: accept | ready | complete |
 | TLS-142 | The seat probe is a script, and the probe the owner approved is run with it | coder-9 | code-reviewer: accept | ready | complete |
-| TLS-143 | A result file that is not the machine's is a fault of the round |  |  |  | approved |
+| TLS-143 | A result file that is not the machine's is a fault of the round | coder-136 | code-reviewer: accept | ready | complete |
 | TLS-144 | The engineer's reference tables are written from the files that hold the facts | coder-21 | code-reviewer: accept | ready | complete |
 | TLS-145 | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | coder-40 | code-reviewer: accept | ready | complete |
 | TLS-146 | The players' launcher refuses an empty draw and names the file it could not read | coder-115 | code-reviewer: accept | ready | complete |
@@ -327,14 +330,14 @@ reviewed and checked each, as it happens.
 | TLS-153 | The check of the sets says that the build is missing |  |  |  | approved |
 | TLS-154 | A round's token rows are collected from every machine | coder-96 | code-reviewer: accept | ready | complete |
 | TLS-155 | The digest lists the first-hand answers | coder-75 | code-reviewer: accept | ready | complete |
-| TLS-156 | A game can start from a saved game at a Badge |  |  |  | proposed |
-| TLS-157 | A fleet job can end its games at a Badge |  |  |  | proposed |
-| TLS-158 | The interviewer asks a player that reads the game as text nothing about looks |  |  |  | proposed |
+| TLS-156 | A game can start from a saved game at a Badge |  |  |  | approved |
+| TLS-157 | A fleet job can end its games at a Badge |  |  |  | approved |
+| TLS-158 | The interviewer asks a player that reads the game as text nothing about looks |  |  |  | approved |
 | TLS-159 | A fleet job plays with Haiku unless the owner's yes names another model and why |  |  |  | proposed |
-| TLS-160 | A picture that a ticket cites is kept where a clone can see it |  |  |  | proposed |
+| TLS-160 | A picture that a ticket cites is kept where a clone can see it |  |  |  | approved |
 | TLS-161 | A check redraws each generated screen and compares it with the file in the game |  |  |  | approved |
 | TLS-162 | An animation sheet keeps the picture from before the change | coder-126 | code-reviewer: accept | ready | complete |
-| TLS-163 | The move animations the hack changed are played by a standing check |  |  |  | proposed |
+| TLS-163 | The move animations the hack changed are played by a standing check |  |  |  | approved |
 | TLS-164 | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | coder-27 | code-reviewer: accept | ready | complete |
 | TLS-165 | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | coder-79 | code-reviewer: accept | ready | complete |
 | TLS-166 | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | coder-104 | code-reviewer: accept | ready | complete |
@@ -343,7 +346,7 @@ reviewed and checked each, as it happens.
 | TLS-169 | The check machines' script reads a later record of the same name | coder-41 | code-reviewer: accept | ready | complete |
 | TLS-170 | The seat probe's check refuses four made-up answers that pass today | coder-52 | code-reviewer: accept | ready | complete |
 | TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | coder-63 | code-reviewer: accept | ready | complete |
-| TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator | coder-156 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator | coder-156 | code-reviewer: accept | ready | complete |
 | TLS-173 | The lock script's message for a damaged file says what can be checked | coder-93 | code-reviewer: accept | ready | complete |
 | TLS-174 | A change to a file the settings check scans asks for the settings check | coder-118 | code-reviewer: accept | ready | complete |
 | TLS-175 | The settings check reads a committed local settings file too | coder-84 | code-reviewer: accept | ready | complete |
@@ -351,12 +354,12 @@ reviewed and checked each, as it happens.
 | TLS-177 | The check machines' script sorts the gate's reasons without reading their wording | coder-130 | code-reviewer: accept | ready | complete |
 | TLS-178 | The seat probe counts a message once, and the cost script's opening text says what a row is | coder-88 | code-reviewer: accept | ready | complete |
 | TLS-179 | The ticket tool refuses a yes that would leave a ticket stuck | coder-120 | code-reviewer: accept | ready | complete |
-| TLS-180 | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back |  |  |  | proposed |
-| TLS-181 | The seats that only read are given a list of tools, and it is shown that each still does its work |  |  |  | proposed |
+| TLS-180 | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back | coder-177 | code-reviewer: accept |  | review |
+| TLS-181 | The seats that only read are given a list of tools, and it is shown that each still does its work |  |  |  | approved |
 | TLS-182 | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | coder-69 | code-reviewer: accept | ready | complete |
 | TLS-183 | The evidence check: the edges its reviewers left open | coder-90 | code-reviewer: accept | ready | complete |
-| TLS-184 | A file named like a standard module cannot stand beside the gate's scripts unnoticed | coder-154 | code-reviewer: accept |  | review |
-| TLS-185 | The guard over what approves a paid job also names the scripts that start players | coder-164 | code-reviewer: accept |  | review |
+| TLS-184 | A file named like a standard module cannot stand beside the gate's scripts unnoticed | coder-154 | code-reviewer: accept | ready | complete |
+| TLS-185 | The guard over what approves a paid job also names the scripts that start players | coder-164 | code-reviewer: accept | ready | complete |
 | TLS-186 | A job's record names the commit whose files its command read | coder-103 | code-reviewer: accept | ready | complete |
 | TLS-187 | The workflow's test says where its two readers still differ | coder-86 | code-reviewer: accept | ready | complete |
 | TLS-188 | The settings check sees a model in a command or a skill file, and a second effort in a launcher | coder-109 | code-reviewer: accept | ready | complete |
@@ -364,29 +367,50 @@ reviewed and checked each, as it happens.
 | TLS-190 | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | coder-102 | code-reviewer: accept | ready | complete |
 | TLS-191 | The guard over the build files names `app/makefile` too | coder-108 | code-reviewer: accept | ready | complete |
 | TLS-192 | The evidence check's opening text says which lost tree is "not run" | coder-97 | code-reviewer: accept | ready | complete |
-| TLS-193 | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way | coder-162 |  |  | implementing |
+| TLS-193 | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way | coder-162 | code-reviewer: accept | ready | complete |
 | TLS-194 | The queue's script: four edges of entries written by hand |  |  |  | approved |
-| TLS-195 | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | coder-146 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-195 | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | coder-146 | code-reviewer: accept | ready | complete |
 | TLS-196 | The ticket check names an archived ticket it cannot read, and goes on | coder-110 | code-reviewer: accept | ready | complete |
 | TLS-197 | The interviewers' cost rows record the time in UTC |  |  |  | approved |
-| TLS-198 | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | coder-158 | code-reviewer: accept |  | review |
-| TLS-199 | The guard over the build files names the make files the build includes and runs in other folders | coder-166 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-198 | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | coder-158 | code-reviewer: accept | ready | complete |
+| TLS-199 | The guard over the build files names the make files the build includes and runs in other folders | coder-166 | code-reviewer: accept | ready | complete |
 | TLS-200 | The lock test's list of a job kind's settings knows `reads` | coder-122 | code-reviewer: accept | ready | complete |
 | TLS-201 | The page of the queue shows each kind's `commit` and `reads` | coder-128 | code-reviewer: accept | ready | complete |
 | TLS-202 | The animation sheet's "before": four inputs that end badly or mislead | coder-140 | code-reviewer: accept | ready | complete |
-| TLS-203 | A top-up's earlier rows come with their settings, and the same rows are one work | coder-134 | code-reviewer: accept |  | review |
-| TLS-204 | The gate's table asks for the settings check for a `.claude` folder written in any case | coder-138 | code-reviewer: accept |  | review |
-| TLS-205 | The spending approval covers the one kind of simulator job the owner approved | coder-161 | code-reviewer (Log; not merged): accept |  | implementing |
-| TLS-206 | A top-up is refused unless it runs in the simulator's controlled mode | coder-169 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-203 | A top-up's earlier rows come with their settings, and the same rows are one work | coder-134 | code-reviewer: accept | ready | complete |
+| TLS-204 | The gate's table asks for the settings check for a `.claude` folder written in any case | coder-138 | code-reviewer: accept | ready | complete |
+| TLS-205 | The spending approval covers the one kind of simulator job the owner approved | coder-161 | code-reviewer: accept | ready | complete |
+| TLS-206 | A top-up is refused unless it runs in the simulator's controlled mode | coder-169 | code-reviewer: accept | ready | complete |
 | TLS-207 | The gate's own scripts cannot be made to load a file beside them in a standard module's place |  |  |  | approved |
 | TLS-208 | Two broken draw files are refused without the file's name |  |  |  | proposed |
 | TLS-209 | The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED |  |  |  | approved |
 | TLS-210 | A check record that is not UTF-8 ends the gate with a traceback and not with a reason |  |  |  | proposed |
 | TLS-211 | A part's record committed as executable is skipped by collect without a line |  |  |  | proposed |
-| TLS-212 | A command that works through a folder: one rule in the teams' guide and in every role file |  |  |  | proposed |
-| TLS-213 | No script imports the simulator's file: importing it starts the simulator |  |  |  | proposed |
+| TLS-212 | A command that works through a folder: one rule in the teams' guide and in every role file | coder-173 | code-reviewer: accept | ready | complete |
+| TLS-213 | No script imports the simulator's file: importing it starts the simulator | coder-181 | code-reviewer: accept |  | review |
 | TLS-214 | The page of the ticket states also follows the rule that says what a document is |  |  |  | approved |
-| TLS-215 | The guard over the build's files: the data file and the scripts that the build turns into rules or runs |  |  |  | proposed |
+| TLS-215 | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | coder-175 | code-reviewer: accept |  | review |
+| TLS-216 | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry |  |  |  | approved |
+| TLS-217 | A ticket's builder or reviewer may not be the QA seat | coder-183 | code-reviewer: accept |  | review |
+| TLS-218 | The guard over what may start paid work also names what the players' starters load, and the queue's file |  |  |  | approved |
+| TLS-219 | The old brief of the simulator's first cloud pass no longer asks a machine for a message |  |  |  | approved |
+| TLS-220 | The gate asks for the settings check when a link named like a settings folder changes |  |  |  | proposed |
+| TLS-221 | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph |  |  |  | approved |
+| TLS-222 | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout |  |  |  | approved |
+| TLS-223 | Tests that make a queue leave no lock file in the machine's real lock folder |  |  |  | approved |
+| TLS-224 | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | coder-185 | code-reviewer: accept |  | review |
+| TLS-225 | At `add`, the files a simulator job builds on are looked at |  |  |  | approved |
+| TLS-226 | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row |  |  |  | proposed |
+| TLS-227 | Which files under the stored results count as records when a ticket closes |  |  |  | proposed |
+| TLS-228 | The script that writes the reference pages is under a guard of the push gate |  |  |  | proposed |
+| TLS-229 | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes |  |  |  | approved |
+| TLS-230 | A file with a standard module's name beside a script the build runs is a fault of the settings check |  |  |  | approved |
+| TLS-231 | The `tools` check runs on every push that changes a tracked Python file outside `app/` |  |  |  | approved |
+| TLS-232 | After a lost fight the play tools show 0 Badges and money far above the cap: find out why | coder-191 |  |  | implementing |
+| TLS-233 | Under an authorized job, a game whose own ROM is not the job's is refused |  |  |  | proposed |
+| TLS-234 | The simulator's planner names the last day of the owner's yes, and the stored replay follows | coder-189 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-235 | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session |  |  |  | approved |
+| TLS-236 | One test of the locks fails whenever an emulator that no lock holds runs on the machine | coder-193 |  |  | implementing |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -644,16 +668,53 @@ no use of the approval's new kind has been tried yet. Not checked by it: the own
 queue's words with O32 above), and that nothing else heavy ran during the 27 seconds (the orchestrator's notes say
 so).
 
-**Run 2, on one cloud machine: not yet, and only when all of this is true.** (1) `sim-share` is in what the
-spending approval covers, by a reviewed change on `dev`: TLS-205, accepted by its reviewer at `0ea32f6f`, waits for
-its documents, the merge and QA, and goes to `dev` with the fourth landing; (2) the pool machine's brief no longer
-asks for a message (DOC-033, merged, with QA) and is on `dev` with the same landing; (3) it is before Dec 31, 19:00
-UTC. Then: a new job for the pool at `dev`'s tip from the same line with the same dated yes, in the round
-`audit-dec30-sim-pool`, whose description is written BEFORE the run; the planner hands it one slot; ONE caretaker
-session follows `agents/orchestrator/WORKER.md`; its record is read from its branch. It fails if anything beyond
-the job is started or if it costs more than 0.6 million weighted tokens. After ANY failure the job is withdrawn at
-once (`scheduler.py event withdrawn`) and no `plan` is run: the kind's `retries: 1` would otherwise let the queue
-hand it out a second time under the same yes, which O32 does not cover.
+**Run 2, on one cloud machine: done, and it passed (Dec 30, 22:46:56 to 22:47:16 UTC).** The three conditions were
+read true at 22:33:52 (`sim-share` in what the spending approval covers and the pool machine's brief without a
+message, both on `dev` since the fourth landing; before Dec 31, 19:00 UTC). The job:
+`audit-dec30-sim-pool-fire-fdb71b55b1`, the same line and the same dated yes as run 1, for the pool at `dev`'s tip,
+in the round `audit-dec30-sim-pool`. The planner gave it slot 3. The round's description was written at 22:34,
+before the run, and before the planner had named the slot: its sentence on the machine says slot 1 and
+`claude/pool-slot-1`, which is wrong (the record and the branch say 3); it is a stored file on `dev` and stays as
+it is. The queue's entry went to `dev` as `531e5929` (its commit: 22:41:50) after its five checks (22:34:44 to
+22:41:32; all passed). ONE session was created at 22:42:43 (the caretaker's seat: the Haiku family, medium effort)
+and looked at three times (22:43:09, 22:45:34, 22:48:50: completed). By its own timestamps it began at 22:45:42,
+found the push hook already set by the environment's setup script (`core.hooksPath` read `.githooks` before its
+first step), found itself on `dev` and made its slot's branch once (the launch text said so; the brief's first step
+alone would have stopped there: a note on DOC-037), read the queue, fetched and merged ("Already up to date"), made
+its clone whole after that first fetch (a departure from the brief's order, which it named), built the ROM (`make
+-j4`: the same ROM, sha1 `015f9ed3b7`), ran the line from 22:46:53, and pushed the record and the three result
+files as one commit of its own branch (`a6760c23`, 22:47:29); its turn ended at 22:47:35. It called no tool of the
+session's connector, started no agent and no scheduled task, and was refused nothing (10 turns). The record:
+started 22:46:56Z, ended 22:47:16Z, exit code 0, state done, 0.3 minutes. The orchestrator collected the four files
+from the branch at 22:49:31 (`aggregate.py audit-dec30-sim-pool --from-branch origin/claude/pool-slot-3`:
+"complete: yes; comparable: yes; jobs: 1 planned, 0 missing, 0 failed"; `--check`: exit code 0; one gap, by design:
+a caretaker's tokens are recorded in no file, TLS-235), archived the session at 22:50:13 and recorded `started` and
+`done` in the queue at 22:50:17 ("0 jobs hold locks; 0 of 4 emulators in use").
+
+**Against run 1: the same fights.** `summary_calibration_m1.csv` is byte for byte the same file (Roxanne against a
+Fire team: 95, 80 and 40 in its column `d0` for full, partial and no advice, 20 fights each); `calibration_m1.csv`
+holds the same 60 rows in another order (sorted, the two files are identical); `calibration_m1.json` differs only
+in the checkout's commit and the run's id. So the simulator gave the same fights on a cloud machine as on the
+orchestrator's: `[VERIFIED]` for this one line of 60 fights, and for no more than that.
+
+**Cost.** The session reports 20 input, 4,094 output, 865,263 cache-read and 36,082 cache-write tokens: 152,119
+weighted (179,180 with the cache writes at 2) and $0.018 by its own estimate (an estimate, not a bill), under the
+bound of 0.6 million. Nothing beyond the job was started.
+
+**Not yet on `dev`.** The record, the result files, the manifest and the queue's two events are commit `3c1c507b`
+(22:50:36) on the landing checkout's branch. Of its five checks four passed; `orchestrator-tests` failed twice
+(22:52:14 to 23:00:56, and alone 23:08:24 to 23:15:54: 702 tests and one failure each time, the same test of
+`test_locks.py`), both times because another agent's emulator ran on the machine at that minute and the test's
+pattern leaves no room for the line that `locks.py status` rightly prints for it. Both records are kept
+(`evidence/sim-run2-record-orchestrator-tests-failed.json` and
+`evidence/sim-run2-record-orchestrator-tests-failed-2.json`). The test was not changed to make the push go and the
+check was not gone around: TLS-236 corrects the test, with a builder, a reviewer that did not build it and QA, and
+the commit goes to `dev` when the check has passed on a quiet machine, at the latest with the fifth landing. Until
+then the job's four files are also on the machine's own branch on GitHub (`claude/pool-slot-3`), and `dev`'s queue
+still shows the job as handed out.
+
+**What O32 does not cover (unchanged):** another boss, type or number of fights, another run, another machine,
+players, a balance round, and any change of the game from the result. Each needs the owner's own dated yes.
 
 ## 10. Log
 
@@ -2374,3 +2435,73 @@ Times are UTC, Dec 30.
   22:32:38, 22:40 for 22:38:09): corrected to the commits' times (`7efae75e`). (4) The ledger had no entry from
   22:18:32 to this one: the entries above were written at 22:56 from the commits', the runs' and the
   sessions' own times.
+- 23:02. TLS-133's documents: the workflow ran from 22:54:18 to 23:01:32 (four agents, 401,506 tokens by the
+  workflow's count): doc-keeper-145 wrote three files as f95496ae (it departed from the builder's proposed
+  wording in six places where the code says less), the reviewer accepted with one should-fix (a sentence of
+  agents/players/README.md that had lost what it refers to), doc-keeper-146 put it right as e6be70ae, and the
+  reviewer's second look accepted. The first review tried the launcher, `save`, the keeper and the two-ROM report
+  in made-up checkouts; it also says that its first run of four read-only checks ran in the main checkout by
+  mistake (they only read; the main checkout's `git status` was empty afterwards). Three notes went to TLS-157.
+  The ticket's lines: e8db5b4f (23:07:42).
+- 23:08. TLS-133 merged onto the audit branch as ONE commit, fd3713b4 (23:07:56; seven files: the four code files
+  are the blobs reviewed at c89203e8, the three documents those accepted at e6be70ae). On the merged state:
+  `reference.py --check` 0 differ, the documents check 0 and 0, the settings check five times 0 faults, the
+  ticket check 0 faults, the evidence check 0 changed or missing. Its test on the merged state in the
+  orchestrator's own test checkout, 23:08:24 to 23:09:36: `python3 tests/tools_check.py`: "Ran 178 tests in
+  71.494s", "OK (skipped=4)", exit code 0. In review since fc312e57 (23:10:25). Not yet read by QA; not on dev.
+- 23:10. O80, the cost of the simulator machines of Dec 28 to 29 (rows 18 to 20 of agents/results/rounds.md said
+  "not yet totalled"): read from the sessions' own usage with the session tool, from 23:00:07 to 23:01:02 (the
+  transcript's times), at no cost. All three rows' simulator work ran in the same sessions, one a type, so there
+  is one total. 16 of the 18 are still in the account's list of sessions; the two for Grass and Rock are not (the
+  two gaps in the creation times are where the type order puts them): `[UNVERIFIED]`. The 16: 12,541 input,
+  409,038 output, 191,992,737 cache-read and 6,511,244 cache-write tokens: 29,396,060 weighted (34,279,493 with
+  every cache write at 2), 65% of it cache reads; $49.51 by the sessions' own estimates (an estimate, not a
+  bill); a machine 1.84 million and $3.09 on average. With the two missing ones at that mean: about 33.1 million
+  and $55.69 (an estimate). Of the four check machines of Dec 28, 22:37 UTC, one reports usage (90,571 weighted,
+  $0.16) and three report none: `[UNVERIFIED]`. The table only grows (the evidence check holds that), so the
+  total is a new last row; the usage lines are stored without session ids in evidence/old-sim-machines-usage.tsv,
+  summed twice by two scripts with the same result; a QA agent adds them once more in the next QA pass. Commit
+  c08b4483 (23:10:11). For the next rounds: a simulator machine of that design cost about 1.8 million weighted
+  tokens for its share of the three rows; the one job that ran through the new runner today cost 0.15 million.
+- 23:16. A red check, and what was done. The five checks for the commit that records the cloud run (3c1c507b) ran
+  from 22:52:07 to 23:00:57: docs, evidence, tickets and config passed; `orchestrator-tests` failed: "Ran 702
+  tests in 522.518s", one failure, `test_locks.Run.test_the_commands_exit_code_and_the_lock_while_it_runs`: the
+  text it read from `locks.py status` held the job's line, then "an emulator outside the locks: process 20432,
+  ..." (the emulator of TLS-232's builder, in its own worktree), where the test's pattern expects "1 jobs hold
+  locks" straight after the job's line. Run again alone from 23:08:24, started while no emulator was alive:
+  failed the same way at 23:15:54 ("Ran 702 tests in 449.240s"; process 31767, the emulator of TLS-232's
+  reviewer: its builder had ended at 23:07:48). Nothing was pushed to `dev`. The test asks `locks.py status` as a
+  program of its own, which reads the machine's real programs; its own comment says real emulators do not matter
+  to it; the lock script's line is right. Neither the test nor the gate was touched to make the push go. Both
+  records are stored under evidence/. TLS-236 (filed from audit-dec30-ax.md, approved by the orchestrator as a
+  follow-up that changes no rule, a correction of a test with builder, reviewer and QA; one file of tests) was
+  started at 23:23:11 (coder-193; coder-194 for a finding). The push of 3c1c507b waits for a quiet machine or
+  goes with the fifth landing.
+- 23:18. TLS-234: its line ran from 22:39:28 to 23:14:54 (two agents, 273,748 tokens): coder-189 built it at
+  7e2d0127 (the planner takes `--yes-until`, all three yes options or none, and refuses a yes the queue would not
+  take; the stored replay's three simulator yeses have a last day and the replay runs to its end: a simulator job
+  that loses its slot stops at that first failure); the reviewer accepted with no finding inside the three paths.
+  The ticket's lines: 8961b974 (23:17:37). A new integration branch at that tip (t/docs-j16) holds TLS-131's code
+  as reviewed at 558a5d99 (1c89c8fa, blob for blob), the generated page after it (70bb8c32, by `reference.py`),
+  TLS-234's code as reviewed (31e5e088, blob for blob) and the generated page after it (667e1ca2). On that tip,
+  23:18:14 to 23:23:42: `python3 -m unittest test_scheduler test_sim_jobs test_run_job test_gate_parts
+  test_aggregate test_reference test_check_config test_routing`: "Ran 415 tests in 327.913s", OK; the replay:
+  exit code 0, 35 lines; `reference.py --check` 0 differ. The documents of both tickets: one workflow, started
+  23:20:30, two writers one after another (doc-keeper-150 for TLS-131, doc-keeper-151 for TLS-234), one reviewer,
+  doc-keeper-152 for what it finds.
+- 23:24. TLS-232's builder ended at 23:07:48 with a commit (463ac5ff) and a cause, by its own report: the fault
+  is in the play tools, not in the game. The game moves its saved-game blocks at every map load and battle start,
+  and after a lost fight on one frame of the white-out; a command of the play tools that ended on that frame read
+  the saved game while it was being moved (0 or 1 Badges, a money figure of billions, a wrong place) and read it
+  rightly one frame later. The fix waits until the blocks are still before it reads; a new part of the play check
+  fails with the old tools and passes with the new ones. Its reviewer is at work; nothing of this is accepted
+  yet.
+- 23:25. DOC-035 (the owner's eight rules of Dec 30 into the guides) is assigned and has its worktree and its
+  notes, and was NOT started: its sentences beside the spending approval stand in the passage that the documents
+  of TLS-131 change, so it starts when those are merged. Until then the board shows it as being built although
+  nobody works on it.
+- 23:25. Slips, 22:55 to 23:25. (1) The evidence file of the old machines' usage said the usage was read "between
+  22:58 and 23:01", written from memory; the transcript says 23:00:07 to 23:01:02; corrected. (2) The failed
+  check was run a second time while another agent's review with emulators was to be expected: a second failed
+  record and eight minutes of one core, no harm, the record is kept. (3) DOC-035 was moved to `implementing`
+  before it was certain that its writer could start (see above).
