@@ -2,16 +2,17 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (4)
+## Review (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-021](open/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [TLS-134](open/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  | coder-51 | code-reviewer |
 | [DOC-023](open/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
+| [DOC-022](open/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-39 | code-reviewer |
 | [TLS-170](open/TLS-170-the-seat-probe-s-check-refuses-four-made.md) | tools | engineering | The seat probe's check refuses four made-up answers that pass today | low | 1 | small |  | coder-52 | code-reviewer |
 
-## Implementing (8)
+## Implementing (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -20,7 +21,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-135](open/TLS-135-the-settings-check-sees-a-model-wherever.md) | tools | engineering | The settings check sees a model wherever one can be set | normal | 1 | normal |  | coder-61 |  |
 | [TLS-137](open/TLS-137-a-job-for-players-or-the-simulator-names.md) | tools | engineering | A job for players or the simulator names a commit that dev holds | normal | 1 | small |  | coder-59 |  |
 | [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  | coder-65 |  |
-| [DOC-022](open/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-39 |  |
 | [TLS-165](open/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  | coder-67 |  |
 | [TLS-167](open/TLS-167-the-workflow-s-test-reads-a-line-as-gith.md) | tools | engineering | The workflow's test reads a line as GitHub would, whatever spaces it starts with | low | 1 | small |  | coder-57 |  |
 

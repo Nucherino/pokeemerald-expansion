@@ -3,7 +3,7 @@ id: DOC-022
 team: docs
 owner_team: engineering
 title: The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/groups.json (the caretaker group's fi
 depends_on: -
 paths: agents/orchestrator/WORKER.md, agents/players/fleet_machine.md
 assignee: doc-keeper-39
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/scheduler.py status
 tokens: 0
 ---
@@ -58,3 +58,9 @@ a number of machines that a file of the repository contradicts.
 - 2026-12-30, doc-keeper-43: DOC-022: WORKER.md back on the session's branch; the job's commit merged in by exact steps; record push fixed for no-round jobs (ebc6b571).
 - 2026-12-30, code-reviewer: DOC-022 re-review at ebc6b571: the four findings are fixed; one should-fix remains (use `git diff --name-only` in WORKER.md step 1, because `--stat` shortens paths).
 - 2026-12-30, orchestrator: The two lines above are the third writer's and its reviewer's own (the review at `ebc6b571`, verdict fix). The reviewer played the brief's git steps in made-up repositories and found every line of "Accepted when" met; what remains is one option the orchestrator's own decision had named: `git diff --stat` cuts a long path down to `.../`, so the machine cannot tell whether a listed file lies under one of the three folders. The reviewer's two notes go to the same round: a job whose commit is older than one the branch already holds stops at the listing (safe, but that session cannot run that job), and nothing stops a machine whose branch is `dev` or `master`. A fourth writer (doc-keeper-44) puts the three right and another reviewer reads it; `agents/players/fleet_machine.md` stays as accepted at `7b347ac6`.
+- 2026-12-30, doc-keeper-44: DOC-022: step 1 of WORKER.md lists paths whole with --name-only, says Already up to date. is not ready, and stops on dev or master (899a5a95 on t/DOC-022)
+- 2026-12-30, code-reviewer: DOC-022: re-review of 899a5a95 accepts; the three findings are fixed (step 1 played in scratch repositories), checks green, only the two briefs changed; two wording notes, none blocking.
+- 2026-12-30, orchestrator: The two lines above are the fourth writer's and its reviewer's own (the review at `899a5a95`, verdict accept). Four writers and four reviews in all: the first writer (doc-keeper-39) and three that put right what a review found (doc-keeper-42, 43, 44), each read by a reviewer that wrote none of it; the design between the second and third was the orchestrator's decision from the code (the Log above). Merged on the audit's branch as `7f179568`: the two briefs there are the same files as at `899a5a95` (compared, no difference), and `reference.py --check`, `docs_check.py` and `check_config.py` end with 0 differ and 0 faults. The reviewer's two notes are not put right here and go to TLS-148's Log, the next ticket on this brief. No pool machine has run, and no test plays the brief: its git steps were played in made-up repositories only.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
