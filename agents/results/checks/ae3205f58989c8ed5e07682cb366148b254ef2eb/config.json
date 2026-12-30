@@ -1,0 +1,25 @@
+{
+ "check": "config",
+ "commit": "ae3205f58989c8ed5e07682cb366148b254ef2eb",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/orchestrator/check_config.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T21:06:42Z",
+ "ended": "2026-12-30T21:06:42Z",
+ "seconds": 0.6,
+ "tree_clean": true,
+ "rom_sha1": "no ROM built",
+ "judged_on": [
+  "checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults"
+ ],
+ "last_lines": [
+  "checked 9 role files (analyst, artist, code-reviewer, coder, doc-keeper, inspector, qa-release, senior-coder, team-lead) for the session tools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger: 0 faults",
+  "checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults",
+  "checked the role files for a permission mode, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults"
+ ]
+}

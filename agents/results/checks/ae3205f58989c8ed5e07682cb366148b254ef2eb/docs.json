@@ -1,0 +1,23 @@
+{
+ "check": "docs",
+ "commit": "ae3205f58989c8ed5e07682cb366148b254ef2eb",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "tests/docs_check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T21:06:38Z",
+ "ended": "2026-12-30T21:06:39Z",
+ "seconds": 0.2,
+ "tree_clean": true,
+ "rom_sha1": "no ROM built",
+ "judged_on": [
+  "83 documents checked, 0 missing paths, 0 stale commands"
+ ],
+ "last_lines": [
+  "83 documents checked, 0 missing paths, 0 stale commands"
+ ]
+}
