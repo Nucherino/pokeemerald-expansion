@@ -51,8 +51,8 @@ It prints (the number of tickets grows with time):
 324 tickets, 0 faults
 ```
 
-Lines that start with `note:` may follow. They are about finished tickets whose files changed later, and they are
-not faults.
+Lines that start with `note:` may stand before that line. They are about finished tickets whose files changed
+later, and they are not faults.
 
 This check is also asked for at every push to `dev` or `master` from a machine that has the project's push
 script installed ([page 3](3-machines-that-fail.md)).
@@ -86,7 +86,8 @@ There the builder was the orchestrator itself: its own work gets the same review
 - it refuses `review` and `complete` without a reviewer, and `check` reports the same faults;
 - once the Log holds a **verdict line** (what a reviewer or QA said about one commit, in a form the script writes
   and reads), it refuses those two moves unless the move names a commit and the reviewer's newest such line accepts
-  that commit, or one in which the ticket's files are the same.
+  that commit, or one in which the ticket's files are the same. Where the ticket's list of those files was set
+  after the reviewer's line was written, only the commit that the line names counts.
 
 The test `test_the_builder_is_not_the_reviewer` in `agents/orchestrator/tests/test_tickets.py` shows it.
 

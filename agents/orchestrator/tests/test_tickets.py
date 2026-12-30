@@ -254,7 +254,7 @@ class States(Made):
         """What got past the second version: a builder named o'neil was not found in the Log again, and reviewed its own work."""
         one = self.new()
         for name in ("o'neil", "a|b", "x\ny", "`coder`", "-"):
-            with self.subTest(name=name), self.refused("a builder's or a reviewer's name is letters, digits, spaces, dots and dashes"):
+            with self.subTest(name=name), self.refused("a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores"):
                 self.t.set_field(one, "assignee", name)
         self.assertEqual(self.get(one)["assignee"], "-")
         self.t.set_field(one, "assignee", "theo")
@@ -974,6 +974,7 @@ class Audit(Made):
         self.t.owner_yes(one, "2026-12-29", "Yes, with the other words.")
         self.assertEqual(self.t.faults(), [])
         two = self.new("No yes needed")  # a yes that is recorded holds the text also where none was needed
+        self.t.set_section(two, "Accepted when", "- the check passes")
         self.t.owner_yes(two, "2026-12-29", "Yes.")
         with self.refused("has the owner's yes recorded"):
             self.t.set_section(two, "What", "Other words.")
@@ -1015,6 +1016,12 @@ class History(Made):
     def verdict(self, ticket_id: str, verdict: str, commit: str, by: str = "code-reviewer") -> None:
         self.assertEqual(self.command("log", ticket_id, "read it", "--by", by, "--verdict", verdict, "--commit", commit)[::2], (0, ""))
 
+    def written(self, ticket_id: str, verdict: str, commit: str, by: str = "code-reviewer") -> None:
+        """A verdict line as a Log may already hold it, written past `log`, which writes `ready` and `not-ready` for
+        QA only."""
+        path, t = self.t.find(ticket_id)
+        self.t.write(path, t, self.t.add_to(self.t.body_of(path), "Log", f"- 2026-12-29, {by}: verdict {verdict} for commit {commit}: read it"))
+
     def refuses(self, why: str, *words: str) -> None:
         """One line on stderr, and no ticket changed."""
         before = self.snapshot()
@@ -1054,7 +1061,7 @@ class Verdicts(History):
         self.assertEqual(self.command("move", one, "review", "--commit", commit)[0], 0)
         complete = ("move", one, "complete", "--why", "done", "--commit", commit)
         for verdict in ("fix", "reject", "not-ready"):
-            self.verdict(one, verdict, commit)
+            (self.written if verdict == "not-ready" else self.verdict)(one, verdict, commit)
             with self.subTest(verdict=verdict):
                 self.refuses(f"newest verdict of code-reviewer is {verdict} for commit {commit[:10]}, and only accept or ready", *complete)
         self.verdict(one, "accept", commit)
@@ -1069,7 +1076,7 @@ class Verdicts(History):
         one = self.reviewed()
         self.verdict(one, "accept", new, by="orchestrator")  # another's word is not the reviewer's
         self.refuses("its Log holds no verdict of its reviewer code-reviewer", "move", one, "review", "--commit", new)
-        self.verdict(one, "ready", new, by="The Code-Reviewer")  # the same one, however it is written
+        self.written(one, "ready", new, by="The Code-Reviewer")  # the same one, however it is written
         self.verdict(one, "not-ready", old, by="qa-release")  # QA is not asked for a move to review
         self.assertEqual(self.command("move", one, "review", "--commit", new)[0], 0)
         complete = ("move", one, "complete", "--why", "done", "--commit", new)
@@ -1269,6 +1276,134 @@ class CheckPages(History):
         self.check_beside_a_wrong_board(folder)
 
 
+class NothingStuckAndNothingUnseen(History):
+    def alone(self, *words: str, **more) -> subprocess.CompletedProcess:
+        """A copy of the tool in the made-up folder, run as a process of its own: one that waits for ever is stopped."""
+        shutil.copy(TOOL, self.here / "ticket.py")
+        return subprocess.run([sys.executable, str(self.here / "ticket.py"), *words], text=True, timeout=20, **more)
+
+    def test_a_yes_is_refused_on_a_ticket_without_accepted_when(self) -> None:
+        one = self.new(owner=True)
+        self.t.move(one, "analyzed")
+        self.t.move(one, "proposed")
+        path = self.t.find(one)[0]
+        before = path.read_bytes()
+        self.refuses(f"{one} has nothing under 'Accepted when'.*add it first \\(`section {one} \"Accepted when\" ",
+                     "yes", one, "2026-12-29", "Yes.")
+        self.assertEqual(path.read_bytes(), before)
+        for words in (("section", one, "Accepted when", "- the check passes"), ("yes", one, "2026-12-29", "Yes."), ("move", one, "approved")):
+            self.assertEqual(self.command(*words)[0], 0)  # the way the refusal names leads on
+        self.assertEqual(self.t.faults(), [])
+
+    def test_a_yes_refused_past_approval_does_not_advise_a_section_that_cannot_be_written(self) -> None:
+        one = self.new()
+        path, t = self.t.find(one)
+        (self.here / "migration.tsv").write_text(f"id\told status\tnew state\n{one}\topen\tdiscovered\n")
+        self.t.write(path, {**t, "status": "blocked", "resume": "implementing", "assignee": "coder-1", "paths": "app/x/"},
+                     "\n## What\nSomething.\n\n## Proposed change\nSomething else.\n\n## Log\n")
+        self.assertEqual(self.t.faults(), [])
+        before = path.read_bytes()
+        self.refuses(f"{one} has nothing under 'Accepted when' and is blocked: the section is written only before a ticket is "
+                     "approved, so this ticket takes no yes as it is; put the work into a new ticket$",
+                     "yes", one, "2026-12-29", "Yes.")
+        self.assertEqual(path.read_bytes(), before)
+        self.refuses("its sections are written only before it is approved", "section", one, "Accepted when", "- the check passes")
+
+    def test_the_refusal_of_a_name_names_the_underscore_it_accepts(self) -> None:
+        one = self.new()
+        self.refuses("name is letters, digits, spaces, dots, dashes and underscores$", "set", one, "assignee", "o'neil")
+        self.assertEqual(self.command("set", one, "assignee", "coder_1")[0], 0)
+
+    def test_the_opening_text_says_that_section_is_refused_under_a_yes(self) -> None:
+        self.assertIn("of a ticket that is not yet approved; refused under a recorded yes of the owner)", " ".join(self.t.__doc__.split()))
+
+    def test_after_the_paths_are_set_an_earlier_verdict_counts_only_for_its_own_commit(self) -> None:
+        first = self.commit(app__x="one")
+        same = self.commit(other="two")  # nothing under app/ differs
+        one = self.reviewed()
+        self.verdict(one, "accept", first)
+        self.verdict(one, "ready", first, by="qa-release")
+        self.assertEqual(self.command("move", one, "review", "--commit", same)[0], 0)  # as before: the files are the same
+        self.assertEqual(self.command("set", one, "paths", "app/x")[0], 0)
+        complete = ("move", one, "complete", "--why", "done", "--commit", same)
+        after = "the ticket's paths were set after that verdict, so it counts only for the commit it names"
+        self.refuses(f"verdict of code-reviewer is accept for commit {first[:10]}, not for {same[:10]}: {after}", *complete)
+        self.verdict(one, "accept", first)  # logged after the change: it counts as before
+        self.refuses(f"verdict of qa-release is ready for commit {first[:10]}, not for {same[:10]}: {after}", *complete)
+        self.verdict(one, "ready", first, by="qa-release")
+        self.assertEqual(self.command(*complete)[0], 0)
+        two = self.reviewed(title="Another")  # an earlier verdict still counts for the commit it names
+        self.verdict(two, "accept", first)
+        self.assertEqual(self.command("set", two, "paths", "docs/")[0], 0)
+        self.assertEqual(self.command("move", two, "review", "--commit", first)[0], 0)
+        self.assertEqual(self.command("move", two, "complete", "--why", "done", "--commit", first)[0], 0)
+
+    def test_ready_and_not_ready_are_logged_under_qas_name_only(self) -> None:
+        commit = self.commit(app__x="one")
+        one = self.reviewed()
+        line = ("log", one, "read it", "--commit", commit)
+        for verdict in ("ready", "not-ready"):
+            for by in ("qa", "qa-release-2", "QA-release", "qa-release ", "code-reviewer", "the orchestrator"):
+                with self.subTest(verdict=verdict, by=by):
+                    self.refuses("ready and not-ready are QA's verdicts, logged `--by qa-release`", *line, "--by", by, "--verdict", verdict)
+            self.verdict(one, verdict, commit, by="qa-release")
+        for verdict in ("accept", "fix", "reject"):
+            for by in ("code-reviewer", "qa", "qa-release"):
+                self.verdict(one, verdict, commit, by=by)
+        self.written(one, "ready", commit, by="qa")  # a line that is in a Log already makes no fault
+        self.assertEqual(self.command("board")[0], 0)
+        self.assertEqual(self.command("check", "--base", "HEAD")[:2], (0, "1 tickets, 0 faults"))
+
+    def test_the_count_is_the_last_line_also_where_the_two_streams_are_joined(self) -> None:
+        self.commit("start")
+        self.new()
+        self.assertEqual(self.command("board")[0], 0)
+        joined = {"stdout": subprocess.PIPE, "stderr": subprocess.STDOUT}
+        for code, count, stray in ((0, "1 tickets, 0 faults", False), (1, "1 tickets, 1 faults", True)):
+            if stray:
+                (self.here / "open/notes.txt").write_text("x")
+            done = self.alone("check", "--base", "nothing", **joined)
+            lines = done.stdout.splitlines()
+            with self.subTest(count=count):
+                self.assertEqual((done.returncode, len(lines), lines[-1]), (code, 3 if stray else 2, count), done.stdout)
+                self.assertTrue(lines[-2].startswith("note: "), done.stdout)
+
+    def test_a_migration_table_that_is_not_utf8_is_one_fault_and_check_goes_on(self) -> None:
+        one = self.new()
+        path, t = self.t.find(one)
+        self.t.write(path, t, "\n## What\nSomething.\n\n## Proposed change\n\n## Log\n")  # whole only as a migrated ticket
+        rows = f"id\told status\tnew state\n{one}\topen\tdiscovered\n".encode()
+        (self.here / "migration.tsv").write_bytes(rows)
+        self.assertEqual(self.command("board")[0], 0)
+        (self.here / "open/notes.txt").write_text("x")
+        named = "migration.tsv: it is not UTF-8 text"
+        for more, gone in ((b"TLS-900\t\xff\topen\n", True), (b"\xff\xfe\nno tabs\n", False)):
+            (self.here / "migration.tsv").write_bytes(rows + more)
+            code, said, errors = self.command("check", "--base", "HEAD")
+            lines = said.splitlines()
+            with self.subTest(more=more):
+                self.assertEqual((code, len(lines)), (1, 4 if gone else 3), said + errors)
+                self.assertTrue(lines[0].startswith(named), said)
+                self.assertTrue(lines[1].startswith("open/notes.txt: not a ticket's file"), said)
+                self.assertEqual(lines[2:-1], ["TLS-900: the ticket was migrated and its file is gone"] if gone else [])
+                self.assertEqual(lines[-1], f"1 tickets, {len(lines) - 1} faults")
+            self.refuses("can't decode", "set", one, "size", "hard")  # nothing is written from such a table
+            self.refuses("can't decode", "move", one, "analyzed")
+
+    def test_a_pipe_or_a_device_named_like_a_ticket_is_a_fault_and_is_never_opened(self) -> None:
+        self.new()
+        (self.here / "archive").mkdir()
+        os.mkfifo(self.here / "open/TLS-002-a-pipe.md")
+        os.mkfifo(self.here / "archive/TLS-003-a-pipe.md")
+        (self.here / "open/TLS-004-a-device.md").symlink_to(os.devnull)
+        self.assertEqual(self.alone("board", capture_output=True).returncode, 1)  # it writes the pages and waits for nothing
+        done = self.alone("check", "--base", "HEAD", capture_output=True)
+        why = ": it is a pipe, a socket or a device, not a regular file, so it is not opened: a ticket is a file"
+        self.assertEqual((done.returncode, done.stdout.splitlines()),
+                         (1, [f"{name}{why}" for name in ("TLS-002-a-pipe.md", "TLS-003-a-pipe.md", "TLS-004-a-device.md")]
+                             + ["4 tickets, 3 faults"]), done.stderr)
+
+
 class RealDay(Made):
     """Made-up tickets on a copy of the tool that keeps the real day, as Real's does."""
 
@@ -1280,6 +1415,7 @@ class RealDay(Made):
         with self.refused("not a day up to today"):
             self.t.owner_yes(one, tomorrow, "Yes.")
         self.assertEqual(self.get(one)["owner_yes"], "-")
+        self.t.set_section(one, "Accepted when", "- the check passes")
         self.t.owner_yes(one, today, "Yes.")
         self.assertEqual(self.get(one)["owner_yes"], f"{today}: Yes.")
         self.assertEqual(self.t.faults(), [])

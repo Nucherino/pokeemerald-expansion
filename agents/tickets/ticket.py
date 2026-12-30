@@ -8,7 +8,8 @@
     python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
                                      [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)
     python3 agents/tickets/ticket.py section ID NAME "TEXT" [--by WHO]   (What, Expected outcome, Proposed change or
-                                                            Accepted when of a ticket that is not yet approved)
+                                                            Accepted when of a ticket that is not yet approved;
+                                                            refused under a recorded yes of the owner)
     python3 agents/tickets/ticket.py check [--base COMMIT]   (tickets against the rules, board and closed list; changes nothing)
     python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 
@@ -83,6 +84,10 @@ VERDICTS = ["accept", "fix", "reject", "ready", "not-ready"]
 PASSING = ["accept", "ready"]  # the verdicts that let a move through
 VERDICT = rf"verdict ({'|'.join(VERDICTS)}) for commit ([0-9a-f]{{40}}): [^\n]*"
 QA = "qa-release"  # whose verdict also counts for a move to complete, where the Log has one
+QA_VERDICTS = ["ready", "not-ready"]  # QA's own words: `log` writes them under no other name
+# What `set ID paths ...` says after its Log line's day and `by`. A verdict logged before such a line was given for
+# other paths: it counts only for the commit it names.
+PATHS_SET = r"paths set to '[^\n]*' \(it was '[^\n]*'\)\."
 DEV = "refs/remotes/origin/dev"  # dev as last fetched, as tests/evidence_check.py names it: `check` lists what closed since
 ALWAYS = ["What", "Proposed change", "Log"]  # the sections every ticket has, also one migrated from the old form
 PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
@@ -109,11 +114,23 @@ def folders() -> tuple[Path, Path]:
     return HERE / "open", HERE / "archive"
 
 
+def special(path: Path) -> bool:
+    """Is it a pipe, a socket or a device, or a link to one? Such a path is never opened: a pipe makes its reader wait."""
+    return os.path.exists(path) and not (os.path.isfile(path) or os.path.isdir(path))  # False, not an error, where unreadable
+
+
+def text_of(path: Path) -> str:
+    """The text of a file named like a ticket: every such file is read through here."""
+    if special(path):
+        raise OSError(f"{path.name} is not a regular file")
+    return path.read_text()
+
+
 def read(path: Path) -> dict:
     """A ticket's fields as its header has them. A header that cannot be read comes back as far as it can be, with
     `?` names for what is not a `name: value` line: `whole` is then false, and `check` and `find` say so."""
     try:
-        found = HEAD.match(path.read_text())
+        found = HEAD.match(text_of(path))
     except (OSError, UnicodeDecodeError):
         found = None
     fields = {}
@@ -128,7 +145,7 @@ def whole(fields: dict) -> bool:
 
 
 def body_of(path: Path) -> str:
-    text = path.read_text()
+    text = text_of(path)
     found = HEAD.match(text)
     return text[found.end():] if found else ""
 
@@ -147,13 +164,16 @@ def tickets() -> list[tuple[Path, dict]]:
     return [(p, read(p)) for p in sorted(found, key=lambda p: p.name)]
 
 
-def migrated() -> dict[str, tuple[str, str]]:
-    """id: (the status it had in the old form, the state it was given), for every ticket migrated on Dec 29, 2026."""
+def migrated(damaged: bool = False) -> dict[str, tuple[str, str]]:
+    """id: (the status it had in the old form, the state it was given), for every ticket migrated on Dec 29, 2026.
+    `damaged` reads a table that is not UTF-8 as far as it can be, its short lines left out: only for `check`, which
+    names the file and goes on. Whoever writes is refused."""
     table = HERE / "migration.tsv"
-    rows = [line.split("\t") for line in table.read_text().splitlines()[1:] if line.strip()] if table.exists() else []
-    if any(len(row) < 3 for row in rows):
+    text = table.read_text(errors="replace" if damaged else "strict") if table.exists() else ""
+    rows = [line.split("\t") for line in text.splitlines()[1:] if line.strip()]
+    if not damaged and any(len(row) < 3 for row in rows):
         raise No("migration.tsv cannot be read: each of its lines is a ticket's id, its old status and its new state, with tabs between them")
-    return {row[0]: (row[1], row[2]) for row in rows}
+    return {row[0]: (row[1], row[2]) for row in rows if len(row) >= 3}
 
 
 def find(ticket_id: str) -> tuple[Path, dict]:
@@ -265,9 +285,13 @@ def same_files(paths: str, one: str, other: str) -> bool:
     return differ(one, other) == "" and bool(differ(empty, one) or differ(empty, other))
 
 
-def verdicts(body: str) -> list[tuple[str, str, str]]:
-    """(who, verdict, commit) of each verdict line of the Log, the oldest first."""
-    return re.findall(rf"^- \d{{4}}-\d{{2}}-\d{{2}}, ([^:\n]+): {VERDICT}$", section(body, "Log"), re.M)
+def verdicts(body: str, after_paths: bool = False) -> list[tuple[str, str, str]]:
+    """(who, verdict, commit) of each verdict line of the Log, the oldest first; with `after_paths`, only of the lines
+    after the last one that set the ticket's paths (of all of them where none did)."""
+    log = section(body, "Log")
+    if after_paths:
+        log = re.split(rf"(?m)^- \d{{4}}-\d{{2}}-\d{{2}}, [^:\n]+: {PATHS_SET}$", log)[-1]
+    return re.findall(rf"^- \d{{4}}-\d{{2}}-\d{{2}}, ([^:\n]+): {VERDICT}$", log, re.M)
 
 
 def changed_since_closed(base: str) -> list[str]:
@@ -309,9 +333,9 @@ def changed_since_closed(base: str) -> list[str]:
         return [unread + str(why)]
 
 
-def closed_once(ticket_id: str, body: str, states: list[str]) -> bool:
+def closed_once(ticket_id: str, body: str, states: list[str], table: dict | None = None) -> bool:
     """Was the ticket ever closed as one of `states`? Its "Decided" section says so, or the migration's table."""
-    old = migrated().get(ticket_id)
+    old = (migrated() if table is None else table).get(ticket_id)
     return bool(old and old[1] in states) or bool(re.search(rf"^\d{{4}}-\d{{2}}-\d{{2}}: ({'|'.join(states)})\.", section(body, "Decided"), re.M))
 
 
@@ -348,10 +372,18 @@ def in_common(one: dict, other: dict) -> str | None:
     return next((f"{a} and {b}" for a in names(one["paths"]) for b in names(other["paths"]) if overlap(a, b)), None)
 
 
-def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
-    """Everything that is wrong with the tickets as they are on disk."""
+def faults(rows: list[tuple[Path, dict]] | None = None, checking: bool = False) -> list[str]:
+    """Everything that is wrong with the tickets as they are on disk. With `checking`, a migration.tsv that is not
+    UTF-8 is one of the faults; without it, as before a write, it raises and the write is refused."""
     rows = tickets() if rows is None else rows
-    old, out = migrated(), []
+    out = []
+    try:
+        old = migrated()
+    except UnicodeDecodeError:
+        if not checking:
+            raise
+        out.append("migration.tsv: it is not UTF-8 text. It is read here as far as it can be, and nothing is written from it")
+        old = migrated(damaged=True)
     open_folder, archive = folders()
     ids = [t.get("id", "") for _, t in rows]
     by_id = {t["id"]: (p, t) for p, t in rows if whole(t)}
@@ -367,7 +399,8 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
     for path, t in rows:
         name, no = path.name, out.append
         if not whole(t):
-            no(f"{name}: its fields are not {', '.join(FIELDS)}")
+            no(f"{name}: it is a pipe, a socket or a device, not a regular file, so it is not opened: a ticket is a file" if special(path)
+               else f"{name}: its fields are not {', '.join(FIELDS)}")
             continue
         was_old = t["id"] in old
         if not name.startswith(t["id"] + "-") or t["id"].split("-")[0] != TEAMS.get(t["team"]) or ids.count(t["id"]) != 1:
@@ -425,7 +458,7 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
             # A ticket that is set aside is not being built. What was complete stays so when a dependency is reopened.
             if t["status"] in ORDER[ORDER.index("implementing"):] and other in by_id and by_id[other][1]["status"] != "complete":
                 there_too = on_disk(by_id[other][0])
-                if not (t["status"] == "complete" and there_too and closed_once(other, body_of(there_too), ["complete"])):
+                if not (t["status"] == "complete" and there_too and closed_once(other, body_of(there_too), ["complete"], old)):
                     no(f"{name}: it is {t['status']} and depends on {other}, which is not complete")
     building = [(p, t) for p, t in rows if whole(t) and t["status"] in ("implementing", "testing")]
     for index, (path, t) in enumerate(building):
@@ -512,10 +545,15 @@ def set_field(ticket_id: str, field: str, value: str, by: str = "the orchestrato
     if field == "reviewer" and person(value) in {person(name) for name in earlier_builders(body)}:
         raise No(f"{value} built {ticket_id} at some time (its Log says so) and cannot be its reviewer")
     if field in ("assignee", "reviewer") and value and not re.fullmatch(WHO, value):
-        raise No("a builder's or a reviewer's name is letters, digits, spaces, dots and dashes")
+        raise No("a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores")
     was, t[field] = t[field], value or NONE
     refuse_new_faults(ticket_id, t, path)
     write(path, t, body if field in QUIET else add_to(body, "Log", log_line(by, f"{field} set to '{t[field]}' (it was '{was}').")))
+
+
+def approved_or_later(t: dict) -> bool:
+    """Is it `approved` or further, a held ticket by the state it goes back to? Then its sections are not written."""
+    return (t["resume"] if t["status"] in HELD else t["status"]) not in ORDER[:ORDER.index("approved")]
 
 
 def owner_yes(ticket_id: str, date: str, words: str, by: str = "the orchestrator") -> None:
@@ -526,6 +564,12 @@ def owner_yes(ticket_id: str, date: str, words: str, by: str = "the orchestrator
         raise No("the owner's yes is recorded with the owner's own words, on one line")
     if t["status"] in CLOSED:
         raise No(f"{ticket_id} is {t['status']}")
+    if not section(body_of(path), "Accepted when"):  # `section` is refused under a yes: it could never be written
+        if approved_or_later(t):  # only a ticket from the old form: `section` is refused there too, so it is not advised
+            raise No(f"{ticket_id} has nothing under 'Accepted when' and is {t['status']}: the section is written only before "
+                     "a ticket is approved, so this ticket takes no yes as it is; put the work into a new ticket")
+        raise No(f"{ticket_id} has nothing under 'Accepted when', which cannot be written under a recorded yes: add it first "
+                 f"(`section {ticket_id} \"Accepted when\" \"...\"`), then record the yes")
     t["owner_yes"] = f"{date}: {words.strip()}"
     write(path, t, add_to(body_of(path), "Log", log_line(by, f"the owner's yes of {date} recorded: \"{words.strip()}\"")))
 
@@ -544,6 +588,9 @@ def log(ticket_id: str, text: str, by: str = "the orchestrator", verdict: str | 
     if verdict is not None:
         if verdict not in VERDICTS:
             raise No(f"a verdict is one of {', '.join(VERDICTS)}")
+        if verdict in QA_VERDICTS and by != QA:
+            raise No(f"{' and '.join(QA_VERDICTS)} are QA's verdicts, logged `--by {QA}` and under no other name: "
+                     "a reviewer's are accept, fix and reject")
         text = f"verdict {verdict} for commit {named_commit(commit)}: {text}"
     write(path, t, add_to(body_of(path), "Log", log_line(by, text)))
 
@@ -555,7 +602,7 @@ def set_section(ticket_id: str, name: str, text: str, by: str = "the orchestrato
     if name not in PROPOSAL_SECTIONS:
         raise No(f"'{name}' is not a section this writes: {', '.join(PROPOSAL_SECTIONS)}")
     path, t = find(ticket_id)
-    if (t["resume"] if t["status"] in HELD else t["status"]) not in ORDER[:ORDER.index("approved")]:
+    if approved_or_later(t):
         raise No(f"{ticket_id} is {t['status']}: its sections are written only before it is approved")
     if t["owner_yes"] not in (NONE, UNKNOWN):
         raise No(f"{ticket_id} has the owner's yes recorded: its text does not change under it. To take the yes back: "
@@ -633,6 +680,9 @@ def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = ""
                     raise No(f"{said}, and only {' or '.join(PASSING)} lets it move to {state}")
                 if at != named and not commit_of(at):
                     raise No(f"{said}, which git does not know here: it does not count for commit {named[:10]}")
+                if at != named and person(name) not in {person(who) for who, _, _ in verdicts(body, after_paths=True)}:
+                    raise No(f"{said}, not for {named[:10]}: the ticket's paths were set after that verdict, "
+                             "so it counts only for the commit it names")
                 if at != named and not same_files(t["paths"], at, named):
                     raise No(f"{said}, not for {named[:10]}: the files under the ticket's paths are not the same in both")
     t["status"], t["resume"] = state, (was if state in HELD else NONE)
@@ -860,10 +910,11 @@ def main(arguments: list[str] | None = None) -> int:
     WRITTEN.clear()
     try:
         if a.command == "check":
-            wrong = faults() + unread_builders() + stale_pages()
-            print("\n".join(wrong + [f"{len(tickets())} tickets, {len(wrong)} faults"]), flush=True)
-            # On stderr, after the usual lines: the last line of the output that is read stays the count.
-            print("".join(f"{note}\n" for note in changed_since_closed(a.base)), end="", file=sys.stderr)
+            wrong = faults(checking=True) + unread_builders() + stale_pages()
+            print("".join(f"{fault}\n" for fault in wrong), end="", flush=True)
+            # On stderr, and before the count: the count is the last line also for a reader that joins the two streams.
+            print("".join(f"{note}\n" for note in changed_since_closed(a.base)), end="", file=sys.stderr, flush=True)
+            print(f"{len(tickets())} tickets, {len(wrong)} faults", flush=True)
             return 1 if wrong else 0
         if not main_checkout():
             raise No("this is a linked worktree: tickets are written in the main checkout only, by the orchestrator")

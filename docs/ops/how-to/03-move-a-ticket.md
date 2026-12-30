@@ -108,6 +108,11 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
   Write the section.
 - `refused: <ID> has nothing under 'Accepted when': what must be true, and which checks must pass`
   Write the section.
+- ``refused: <ID> has nothing under 'Accepted when', which cannot be written under a recorded yes: add it first
+  (`section <ID> "Accepted when" "..."`), then record the yes`` (from `yes`)
+  Write the section, then record the yes. `section` is taken only before `approved`.
+- `refused: <ID> has nothing under 'Accepted when' and is <state>: the section is written only before a ticket is approved, so this ticket takes no yes as it is; put the work into a new ticket` (from `yes`)
+  Only a ticket from the old form can say this. Open the new ticket ([guide 02](02-create-a-ticket.md)).
 - ``refused: <ID> needs the owner's yes, and none is recorded (`yes <ID> DATE "WORDS"`)``
   Ask the owner. See "Escalation".
 - ``refused: <ID> has no builder or no paths (`set <ID> assignee NAME`, `set <ID> paths ...`)``

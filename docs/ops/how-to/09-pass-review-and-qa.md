@@ -84,18 +84,18 @@ grep -n -A5 'if state in ("review", "complete"):' agents/tickets/ticket.py
 ```
 
 ```text
-604:    if state in ("review", "complete"):
-605-        if t["reviewer"] in (NONE, UNKNOWN):
-606-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
-607-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
-608-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
-609-        named, given = named_commit(commit) if commit else "", verdicts(body)
+652:    if state in ("review", "complete"):
+653-        if t["reviewer"] in (NONE, UNKNOWN):
+654-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
+655-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
+656-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+657-        named, given = named_commit(commit) if commit else "", verdicts(body)
 ```
 
 That is what the two moves ask about who built and who reviews. Names are compared, not agents. The lines after
 these read the **verdict lines**, the Log lines that `log --verdict` writes. Once the Log holds one, the move needs
 `--commit`, and the reviewer's newest verdict (for `complete` also QA's, where there is one) must be `accept` or
-`ready` for the files of that commit.
+`ready` and count for that commit ([guide 05](05-assign-a-reviewer.md)).
 
 | Rule | What holds it |
 |---|---|
@@ -120,9 +120,9 @@ python3 agents/tickets/ticket.py check
 python3 agents/orchestrator/pre_push.py --list
 ```
 
-The first prints `... tickets, 0 faults`. Lines that start with `note:` may follow on the error stream (closed
-tickets whose files changed later); they are no faults. In the second, each `guard` line asks for a second
-party's word ([a changed check script](16-investigate-a-check-script-change.md)).
+The first prints `... tickets, 0 faults` as its last line. Before it, lines that start with `note:` may stand on
+the error stream (closed tickets whose files changed later); they are no faults. In the second, each `guard` line
+asks for a second party's word ([a changed check script](16-investigate-a-check-script-change.md)).
 
 ## Expected result
 

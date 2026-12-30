@@ -30,6 +30,11 @@ board and the closed list again and says what is not as the tool would have left
   line names it and says its fields are not the tool's, and the rest is still checked), a missing section (What,
   Proposed change and Log for a ticket from the old form; all six for a new one), a file in `open/` or `archive/` that
   is no ticket;
+- a path named like a ticket that is a pipe, a socket or a device, or a link to one: the line names it, and no word
+  of the tool opens it;
+- a `migration.tsv` that is not UTF-8 text: the line names it, and the rest is still checked, reading the table as
+  far as it can be read. Nothing is written from the table: `set`, `move`, `section`, `propose` and `board` are
+  refused, and `new`, `log` and `yes` write their ticket and then answer `not finished:`;
 - a reviewer who is the builder, or whom the Log names as an earlier builder;
 - two tickets being built on one path, or two files with one id;
 - a ticket from `implementing` on whose dependency is not complete (one set aside as `blocked` or `deferred` is not
@@ -49,6 +54,12 @@ orchestrator files both.
 `approved`, in place of what the section said; on a ticket that was closed once it adds under it, since such a text
 only gains lines. A line of the text does not start a heading (`#`). `--by` is one line of letters, digits, spaces,
 dots, dashes and underscores (so `new --by` takes no comma; `propose` names the finder from the file's title). `log`, `set`, `move`, `yes` and `section` refuse an id that two files share, and name both.
+
+`yes` is refused on a ticket with nothing under Accepted when: the move to `approved` asks for that section, and
+under a recorded yes it could not be written. Write it first (`section ID "Accepted when" "..."`), then record the
+yes. On a ticket that is `approved` or further (a held one: by its `resume` state), which only one from the old form
+can be with that section empty, the refusal says instead that the section is written only before a ticket is
+approved, so this ticket takes no yes as it is; put the work into a new ticket.
 
 A yes of the owner is for the words the owner saw: on a ticket that has one recorded, `section` is refused. To change
 the text, the yes is taken back by closing the ticket and reopening it (`move ID rejected --why ...`, then
@@ -128,6 +139,10 @@ branch's name or `HEAD` is refused. The line in the Log has this one form, with 
 Only a whole line in this form is a verdict: any other line is a free line, whatever it says, and `log` refuses a
 free text that would be one.
 
+`ready` and `not-ready` are QA's words: `log` refuses them under any other `--by` than `qa-release`, written
+exactly so. A reviewer's are `accept`, `fix` and `reject`. A line that is in a Log already is not a fault, whoever
+it names.
+
 Once a ticket's Log holds a verdict line, `move ID review` and `move ID complete` need `--commit SHA`, the commit the
 move is about. A move to `review` looks at the newest verdict of the ticket's `reviewer`; a move to `complete` at that
 one and at the newest verdict of `qa-release`, where there is one. Each must be there (the reviewer's), be `accept`
@@ -135,16 +150,19 @@ or `ready`, and count for the move's commit: it names that commit, or every file
 same, byte for byte and in its mode, in both commits. So a verdict on a builder's commit holds for its merge as long
 as no file under the paths differs, the generated ones too. Paths are read as git reads them: a folder with all that
 is in it, and in a pattern `*` also goes through folders. Where `paths` is `-` or cannot be read, or names no file of
-either commit, only the same commit counts. A ticket whose Log holds no verdict line moves without `--commit`, as
-before; a ticket's older free lines stay as they are.
+either commit, only the same commit counts. A verdict logged before the ticket's paths were last set (the Log line
+`paths set to ...` that `set ID paths` writes, also where the value stayed the same) counts only for the commit it
+names. A ticket whose Log holds no verdict line moves without `--commit`, as before; a ticket's older free lines
+stay as they are.
 
 ## Closed tickets whose files changed
 
-After its usual lines, `check` prints a note (on stderr) for each ticket in `archive/` that was closed in a commit
-after `origin/dev` as last fetched (`--base COMMIT` names another start) and one of whose `paths` has a later commit
-than that closing: the ticket's id, one such path, the first later commit and how many follow it. These are not
-faults: the last line on standard output and the exit code do not change. It says that what was verified may not
-be what is there now, not that something is wrong. Where git knows no such start, one note says so.
+After its faults and before its count line, `check` prints a note (on stderr) for each ticket in `archive/` that
+was closed in a commit after `origin/dev` as last fetched (`--base COMMIT` names another start) and one of whose
+`paths` has a later commit than that closing: the ticket's id, one such path, the first later commit and how many
+follow it. These are not faults: the count stays the last line, also where both streams are read as one, and the
+exit code does not change. It says that what was verified may not be what is there now, not that something is
+wrong. Where git knows no such start, one note says so.
 
 ## A proposals file
 

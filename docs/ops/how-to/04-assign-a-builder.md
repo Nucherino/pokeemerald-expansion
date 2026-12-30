@@ -84,7 +84,7 @@ The tool (`refused:`, nothing changed):
 - `refused: <ID>: its paths are files, folders or patterns of the repository, written from its root, with commas
   between them: '<word>' is not one`
   Write each path from the root, without `./`, `..` or other marks.
-- `refused: a builder's or a reviewer's name is letters, digits, spaces, dots and dashes`
+- `refused: a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores`
 - `refused: <ID> is <state>: its builder does not change now. Move it back to implementing first`
 - `refused: <ID> depends on <ID>, which is not complete`
 - `refused: <ID> and <ID>, which is <state>, share a path: <path> and <path>`

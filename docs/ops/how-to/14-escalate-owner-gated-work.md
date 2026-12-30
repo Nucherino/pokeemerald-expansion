@@ -93,7 +93,8 @@ python3 agents/tickets/ticket.py move ID blocked --why TEXT
 ```
 
 6. After the owner has answered yes, **the orchestrator** records the day and the owner's own words, then moves
-   the ticket back to the state it was in (its `resume` field). Never before the answer.
+   the ticket back to the state it was in (its `resume` field). Never before the answer. `yes` is refused on a
+   ticket with nothing under "Accepted when" ([move a ticket](03-move-a-ticket.md), "If it fails").
 
 ```
 python3 agents/tickets/ticket.py yes ID DATE "WORDS"

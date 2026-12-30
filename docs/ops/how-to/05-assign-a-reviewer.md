@@ -56,7 +56,8 @@ are two different agents is the orchestrator's doing.
 
 **What the tool asks of verdicts.** While the Log holds no verdict line, the move to `review` looks at the field
 only. Once it holds one, anyone's, the move needs `--commit`, and the reviewer's newest verdict must be `accept`
-or `ready` and count for that commit: it names that commit, or one with the same files under the ticket's `paths`
+or `ready` and count for that commit: it names that commit, or one with the same files under the ticket's `paths`.
+The second way is closed to a verdict logged before `set <ID> paths` was last run
 ([the tickets guide](../../../agents/tickets/README.md), "A verdict and its commit"). The tool does not check that
 a review took place, or that the commit named is the last one.
 
@@ -82,7 +83,7 @@ build the change.
 - `refused: <WHO> built <ID> and cannot be its reviewer` (at the move to `review` or `complete`)
 - A refusal about a verdict or a commit: [guide 03](03-move-a-ticket.md), "If it fails".
 - `` refused: <ID> has no reviewer (`set <ID> reviewer NAME`) ``
-- `refused: a builder's or a reviewer's name is letters, digits, spaces, dots and dashes`
+- `refused: a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores`
 - `` refused: <ID> is <state>: reopen it first (`move <ID> discovered --why ...`) ``
 
 Lines of `check` (the ticket was written without the tool):

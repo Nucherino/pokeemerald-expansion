@@ -159,7 +159,8 @@ python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT] [--commit
 python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
                                  [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)
 python3 agents/tickets/ticket.py section ID NAME "TEXT" [--by WHO]   (What, Expected outcome, Proposed change or
-                                                        Accepted when of a ticket that is not yet approved)
+                                                        Accepted when of a ticket that is not yet approved;
+                                                        refused under a recorded yes of the owner)
 python3 agents/tickets/ticket.py check [--base COMMIT]   (tickets against the rules, board and closed list; changes nothing)
 python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 ```

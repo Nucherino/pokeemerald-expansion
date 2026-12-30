@@ -323,9 +323,9 @@ def ticket_tables(text: str) -> dict:
 
 
 # What the page says of move(): the column "A move to it needs `--why`" and the sentences under "## States".
-MOVE_SHA256 = "5f63f4463ee3504d4afa21c0b993859b41570bfbccc99f5d7d59825a74dce796"
+MOVE_SHA256 = "8983b9431b0a095ce29bb5076fe28d11ca764167640613ea0cf65758891ae055"
 # What the page says of set_field(): the column "Changed with `ticket.py set`".
-SET_FIELD_SHA256 = "e3b4403e18242ffca8869ad72ddf02b6507f5d1dbe1746cd474fd0ca8dc0bbc5"
+SET_FIELD_SHA256 = "fc4a2cd4b8e52bf60a62f16d14cb0cc32817a5fe349eefc2ad418d29723a76df"
 
 
 def ticket_states(root: Path) -> str:
@@ -345,7 +345,8 @@ def ticket_states(root: Path) -> str:
         "## States", "A held state also moves back to the state in its `resume` field, and to `rejected` only where that state may be rejected.",
         "Once a ticket's Log holds a verdict line, a move to `review` or `complete` names a commit (`--commit`) and is "
         "refused unless the newest verdict of the reviewer, and for `complete` also that of `qa-release` where there is "
-        "one, is `accept` or `ready` for that commit, or for one with the same files under the ticket's paths.",
+        "one, is `accept` or `ready` for that commit, or for one with the same files under the ticket's paths; a verdict "
+        "logged before `set ID paths` was last run counts only for the commit it names.",
         states,
         "## Fields", table(["Field", "Changed with `ticket.py set`"], [[code(f), cell(f in t["SETTABLE"])] for f in t["FIELDS"]]),
         "## Sizes and priorities", table(["Field", "Values"], [[code("size"), codes(t["SIZES"])], [code("priority"), codes(t["PRIORITIES"])]]),

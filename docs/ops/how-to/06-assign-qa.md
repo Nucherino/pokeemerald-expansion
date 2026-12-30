@@ -52,9 +52,9 @@ The reviewer's verdict has to count for this commit too. Where the merge changed
 state it starts from, a reviewer who is not a builder, and `--why`. Once the Log holds a verdict line, it also asks
 for `--commit` and for the reviewer's `accept` or `ready` for that commit. Where one of the verdict lines is
 `qa-release`'s, its newest must be `accept` or `ready` for that commit too: a `not-ready`, or a verdict for other
-files, refuses the move. So a ticket with no QA verdict line closes without QA, a QA verdict under another name is
-not asked, and a ticket with no verdict line at all moves as before. `--by qa-release` is text: whoever runs the
-command can write it. Read the Log before you close.
+files, refuses the move. So a ticket with no QA verdict line closes without QA, and a ticket with no verdict line
+at all moves as before. `log` writes `ready` and `not-ready` only under `--by qa-release`. That name is text:
+whoever runs the command can write it. Read the Log before you close.
 
 ## Expected result
 

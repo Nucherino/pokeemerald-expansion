@@ -213,8 +213,8 @@ echo $?
 0
 ```
 
-Lines that start with `note:` may follow the count. They are about finished tickets whose files changed later.
-They are not faults, and the exit code stays 0.
+Lines that start with `note:` may stand before the count. They are about finished tickets whose files changed
+later. They are not faults, and the exit code stays 0.
 
 Your count of tickets will differ. `echo $?` prints the **exit code** of the command before it: a number that a
 program leaves behind when it ends, where 0 means that all went well.
