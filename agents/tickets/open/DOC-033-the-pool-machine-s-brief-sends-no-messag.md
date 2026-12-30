@@ -3,7 +3,7 @@ id: DOC-033
 team: docs
 owner_team: engineering
 title: The pool machine's brief sends no message: its branch is the report
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the writing and the review
 evidence: DOC-030's Log (Dec 30): its first writer and its reviewer each named `agents/orchestrator/WORKER.md`, step 6 ("Report once to the session that created you (`send_message`, session_id `@parent`)"); the ledger of the audit, section 10, 11:37 to 12:52: the five check machines' reports by message did not arrive (each waited in its own session for a permission), and the orchestrator read their branches
 depends_on: -
 paths: agents/orchestrator/WORKER.md, docs/WORKFLOWS.md
-assignee: -
+assignee: doc-keeper-117
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_run_job
 tokens: 0
@@ -53,3 +53,5 @@ that a pool job has ended say the branch, not a message. No script and no test c
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ao.md.
 - 2026-12-30, orchestrator: Filed from DOC-030's writer and reviewer, who both named this brief. Approved by the orchestrator under the owner's answer of Dec 30, 16:25 UTC (the audit's ledger, O29: a follow-up is self-approved only when it changes no rule): it is the correction DOC-030 made to the check machines' brief, for the brief beside it; no script, test, setting or rule changes, and nothing is started. It must be on `dev` before the one approved simulator job's run on a cloud machine, whose machine follows this brief. Named to the owner in the questions' page 3, point 36.
 - 2026-12-30, the orchestrator: proposed to approved. a document's correction that changes no rule (O27, O29): the pool machine's brief no longer asks for a message that does not arrive
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-117' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
