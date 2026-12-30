@@ -3,7 +3,7 @@ id: TLS-120
 team: tools
 owner_team: engineering
 title: The routing table asks for every check that reads a changed file
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, findings gate-1, ga
 depends_on: TLS-112
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_pre_push.py, docs/WORKFLOWS.md, tests/README.md, docs/ops/reference/push-gate-checks.md
 assignee: coder-34
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list
 tokens: 0
 ---
@@ -68,3 +68,9 @@ A change cannot reach `dev` without a check that reads the changed file, and a d
 - 2026-12-30, code-reviewer: Re-review of TLS-120 at ae752ba3: fix. The tools rule is fixed and tested; test_pre_push.py still has 9 failing lists (the patch is ready and passes), the WORKFLOWS text must go in with the merge, and the `config` gap needs a follow-up ticket.
 - 2026-12-30, orchestrator: The four lines above are the builder's, the fixer's and the reviewers' own (two reviewers, each one look: fix, for the same reason). What is open is a change to an existing test, so it is recorded here before it is made. The test: test_twelve_changes_get_the_checks_the_table_names in agents/orchestrator/tests/test_pre_push.py, which holds, for twelve sample changes, the list of checks the repository's table gives. Why it fails: this ticket changes the table on purpose, so nine of the twelve lists no longer match (Ran 413 tests, FAILED (failures=9); the builder and the fixer each stopped there, because the file was outside the ticket's paths, and reported it). Why the test is corrected and not the table: both reviewers compared the old and the new table over every tracked file and found that only agents/mcp/README.md asks for fewer checks, as the ticket's 'Accepted when' says it must; each of the nine new lists is the old list with checks added and none taken away (pokemon.c, battle_main.c, trainers.party and normal.pal gain story; Route101's script gains orchestrator-tests and tools; harness.lua gains double-ko and story; play_tools.py gains harness, double-ko and story; fleet.sh gains config and orchestrator-tests; the triple with app/Makefile gains config, orchestrator-tests, harness, double-ko and story). So the corrected test asks for more than the old one, not less. The correction is the fixer's patch, word for word; the second reviewer applied it in a scratch clone and saw the file pass. It is stored as agents/results/audit-dec30/evidence/tls-120-expected-lists.patch, which also keeps the nine old lists. The paths are widened by the files this needs. Next: the patch and the documents' text are committed in the ticket's worktree on top of the audit's branch, a reviewer reads that whole state, then the merge, then QA; the push needs a second party's word for the guarded test folder as for every change there. Follow-up filed: TLS-174 (files the settings check scans; app/*.mk).
 - 2026-12-30, orchestrator: paths set to 'agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_pre_push.py, docs/WORKFLOWS.md, tests/README.md, docs/ops/reference/push-gate-checks.md' (it was 'agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py').
+- 2026-12-30, code-reviewer: Review of 5e0c628d (TLS-120): fix; the nine lists only gain checks and 424 tests pass, but the commands table omits `tools` for files under `agents/players/` and `agents/teams/`.
+- 2026-12-30, code-reviewer: Review of a347416e (TLS-120): accept; the four document edits match the routing table and nothing else changed; no `make` or play checks were run.
+- 2026-12-30, orchestrator: The two lines above are the second reviewer's own (its third and fourth look; the fourth: accept, for the whole of the ticket at a347416e). What it read: the orchestrator moved the branch onto the audit's tip 9779ea44 without a change of content (the reviewer checked that), then committed 5e0c628d, which holds the fixer's patch of the nine expected lists word for word (the reviewer compared it with the stored patch and named, list by list, what each gained; none lost a check) and the two builders' text for docs/WORKFLOWS.md and tests/README.md as the orchestrator put it together, each new row checked against needed() for 32 paths; then a347416e, the orchestrator's answer to the reviewer's finding on those rows (documents only). The reviewer's whole-folder run at 5e0c628d: 424 tests, OK. All five lines of 'Accepted when' are met by its count. Merged at 904d2d34: each of the six files is byte for byte the one of a347416e (`cmp`); test_routing.py, test_pre_push.py and test_reference.py 85 tests OK; reference.py --check 0 differ; docs_check 83 documents, 0 missing paths, 0 stale commands. What this changes for every later push: a change under app/ or to the code under agents/mcp/ asks for the story check (93 minutes on this machine's four cores, or its parts on the check machines). Next: QA, in a checkout of its own.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
