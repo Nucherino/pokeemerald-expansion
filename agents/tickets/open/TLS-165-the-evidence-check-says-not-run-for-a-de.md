@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA found in the seat probe
 evidence: the Log of TLS-125, the reviewer's and QA's notes of Dec 30 (three edge cases, none of them a pass that hides a change)
 depends_on: -
 paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
-assignee: coder-67
+assignee: coder-79
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -57,3 +57,5 @@ today passes.
 - 2026-12-30, coder-77: 2026-12-30, coder-77: in a clone without origin/dev a faultless run of the evidence check still ends with 0 but no longer prints ': 0 changed or missing', so the gate judges it failed (48085289); tools_check 112 OK, pre_push and routing tests 70 OK, real repository's output unchanged; open: `git fetch origin dev` does not create origin/dev in a single-branch clone.
 - 2026-12-30, code-reviewer: Review of 48085289 (TLS-165): accept; a run without origin/dev no longer prints the words the gate reads a pass from, and tests show it; one note: `git fetch origin dev` does not create origin/dev in a single-branch clone.
 - 2026-12-30, orchestrator: The two lines above are the third round's builder's and its reviewer's own (the review at `48085289`, verdict accept). The open note is the orchestrator's own wording, which the builder built as asked and then showed to be wrong: `git fetch origin dev` creates no `origin/dev` in a clone made with one branch only, the likeliest clone to lack it. The orchestrator tried it in made-up repositories (git 2.43): there `git fetch origin dev` leaves the ref missing, and `git fetch origin dev:refs/remotes/origin/dev` creates it, in such a clone and in an ordinary one. One more small round is asked to put that command into the script's last line, the test's expectation and the row of `tests/README.md`; the guides' sentences come with the documents at the merge.
+- 2026-12-30, orchestrator: assignee set to 'coder-79' (it was 'coder-67').
+- 2026-12-30, orchestrator: A coder (coder-79) is asked to put `git fetch origin dev:refs/remotes/origin/dev` into both lines of advice (the last line of a run that was not compared, and the 'not run' line's 'Delete the ref, then ...'), into the two expectations that hold them and into the row of `tests/README.md`, with a test that takes the command out of the printed line and shows that it works in a clone made with one branch. No logic and no exit code changes. The fourth point of TLS-183 (the 'not run' line's advice) is the same change and is done with it if the round is accepted.
