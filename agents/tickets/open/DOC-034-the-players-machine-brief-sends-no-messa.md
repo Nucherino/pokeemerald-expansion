@@ -3,7 +3,7 @@ id: DOC-034
 team: docs
 owner_team: engineering
 title: The players' machine brief sends no message, and the pool brief says what to do when a push is refused
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: DOC-033's Log (Dec 30): its writer, its reviewer and the orchestrator'
 depends_on: -
 paths: agents/players/fleet_machine.md, agents/orchestrator/WORKER.md, agents/orchestrator/CHECKER.md, docs/WORKFLOWS.md
 assignee: doc-keeper-136
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -58,3 +58,7 @@ its own session. Step 4 names what follows a refused push. Nothing about how pla
 - 2026-12-30, doc-keeper-138: Fix pass of DOC-034: docs/WORKFLOWS.md now runs a part here and records slot-lost only for a waiting session whose branch holds no record of it; a published one is only ended and collected (13f949e5). The listed checks passed.
 - 2026-12-30, code-reviewer: verdict accept for commit 13f949e5b55fec17bb714734479da8e021552a4d: Second look at DOC-034 at 13f949e5: accept. The finding is put right: only a waiting session with no record of its part is run here and recorded slot-lost; checked against collect and the queue's events; docs, config, reference, unit (86) and tools (157) checks pass.
 - 2026-12-30, orchestrator: The five lines above are the agents' own: two writers one after the other on the branch t/DOC-034 (base 1d5ec3b3), a reviewer that wrote none of it, a third writer for its one finding, and the reviewer's second look. The reviewer's notes that lie outside this ticket's four files are passed on: docs/HANDOFF.md's two sentences on players' machines that send a message (the orchestrator's own file: put right with the next handoff commit); the three briefs say that EVERY call of a tool of the session's connector waits for a person, which was seen for two kinds of call only, a message and a stop (a note on DOC-037: say what was seen); CHECKER.md's and WORKFLOWS.md's sentences that say a step was not tried on a real machine, after the fourth landing's five machines (DOC-008, the orchestrator's records of what the check machines did); the tools check ends with three skipped tests in these worktrees where the notes gave four (which test is skipped depends on the machine's state; named in the tests' record). Merged next as one commit.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (28055ff5: the four files byte for byte as reviewed at 13f949e5 of the ticket's branch)
+- 2026-12-30, orchestrator: Checks on the merged state (the orchestrator, Dec 30): at 28055ff5 in the main checkout `tests/docs_check.py`: 83 documents, 0 missing paths, 0 stale commands; `check_config.py`: five lines, each 0 faults; `reference.py --check`: 6 pages, 0 differ; `ticket.py check`: 432 tickets, 0 faults; the evidence check: 0 changed or missing. In a checkout of its own at the same commit, ended 22:37 UTC, beside one reviewer's tests: `python3 tests/tools_check.py`: 'Ran 167 tests in 56.724s', 'OK (skipped=4)', exit 0 (the writers' worktrees, made from an older commit, ran 157 tests with 3 skipped). Machine-dependent: the skipped tests are those that need a state of the machine. QA has not read it yet.
+- 2026-12-30, orchestrator: testing to review.
