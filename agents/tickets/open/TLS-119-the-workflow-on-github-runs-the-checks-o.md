@@ -3,7 +3,7 @@ id: TLS-119
 team: tools
 owner_team: engineering
 title: The workflow on GitHub runs the checks of the routing table
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: the checks on GitHub
 evidence: agents/results/implementation-status.md, section 9, item 5; .github/workflows/ci.yml; agents/config/test-routing.yaml
 depends_on: TLS-112
 paths: .github/workflows/ci.yml, agents/orchestrator/tests/test_ci.py
-assignee: -
+assignee: coder-24
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py
 tokens: 0
@@ -53,3 +53,5 @@ machine fails as soon as the table and the workflow part ways.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-b.md.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-112' (it was '-').
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-24' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
