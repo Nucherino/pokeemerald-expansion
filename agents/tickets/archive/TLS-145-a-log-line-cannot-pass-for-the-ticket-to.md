@@ -3,7 +3,7 @@ id: TLS-145
 team: tools
 owner_team: engineering
 title: A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -43,6 +43,7 @@ recorded yes.
 - `python3 agents/tickets/ticket.py check`: 0 faults on the repository's tickets.
 
 ## Decided
+2026-12-30: complete. built by coder-40 (`a325aff9`), accepted by a reviewer that did not build it; its documents written by doc-keeper-27 and accepted by another reviewer; merged on the audit's branch as `a41ade7a`; QA in a checkout of its own: ready, both acceptance lines hold. Not yet on `dev`: the second landing brings it, after all checks. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127). Follow-ups: TLS-179 (two texts), TLS-180 (needs the owner).
 
 
 ## Log
@@ -59,3 +60,6 @@ recorded yes.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of TLS-145 at a41ade7a: ready; both acceptance lines hold, 46 tests pass and 365 tickets check with 0 faults; the notes on stale help and refusal wording go to TLS-179.
+- 2026-12-30, orchestrator: The line above is QA's own, from a checkout of its own at `7f283828` (the audit's branch after the three merges). QA also ran the whole folder of the orchestrator's tests once on the merged state (`7f283828`): 437 tests, 2 failures and 1 error, which QA calls "not a pass". All three are in the tests of the queue and the locks, which none of the three merged changes touches; each failed again alone, and QA traced them to the four emulators of the first landing's check run, which fill this machine's count of four (two pass with a process list of their own; the third passes when the count is raised; TLS-127 holds all three). A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA found that one of the four new tests (`test_every_builder_of_an_archived_ticket_is_still_read`) passes on the old script too: it pins what holds today, so "the new tests fail without the change" is true of three of the four.
+- 2026-12-30, orchestrator: review to complete. built by coder-40 (`a325aff9`), accepted by a reviewer that did not build it; its documents written by doc-keeper-27 and accepted by another reviewer; merged on the audit's branch as `a41ade7a`; QA in a checkout of its own: ready, both acceptance lines hold. Not yet on `dev`: the second landing brings it, after all checks. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127). Follow-ups: TLS-179 (two texts), TLS-180 (needs the owner).

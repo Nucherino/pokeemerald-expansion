@@ -2,12 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (288)
+## Complete (291)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-139](archive/TLS-139-the-ticket-tests-judge-the-real-tickets.md) | tools | engineering | The ticket tests judge the real tickets by the day the tests were written | blocker | 2 | small |  | coder-4 | code-reviewer |
 | [TLS-107](archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) | tools | engineering | A change to a check's own script needs a second party's word | high | 2 | normal |  | coder-1 | code-reviewer |
+| [TLS-168](archive/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-098](archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | engineering | A refused run folder has a time limit and a failure state; no job retries without end | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-099](archive/TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | engineering | fleet.sh play starts players only for a validated, authorized job | high | 1 | normal |  | orchestrator | code-reviewer |
@@ -25,6 +26,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |
 | [TLS-117](archive/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
 | [TLS-142](archive/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 | code-reviewer |
+| [TLS-169](archive/TLS-169-the-check-machines-script-reads-a-later.md) | tools | engineering | The check machines' script reads a later record of the same name | normal | 2 | normal |  | coder-41 | code-reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-009](archive/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md) | docs | documentation | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | normal | 1 | normal |  | doc-keeper-1 | code-reviewer |
@@ -51,6 +53,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-125](archive/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 | code-reviewer |
 | [TLS-126](archive/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  | coder-12 | code-reviewer |
 | [TLS-144](archive/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  | coder-21 | code-reviewer |
+| [TLS-145](archive/TLS-145-a-log-line-cannot-pass-for-the-ticket-to.md) | tools | engineering | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | normal | 1 | small |  | coder-40 | code-reviewer |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |
 | [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | balance | Wallace is won 92% of first tries, target 70 to 75 |  | 118 | normal | **yes** |  |  |

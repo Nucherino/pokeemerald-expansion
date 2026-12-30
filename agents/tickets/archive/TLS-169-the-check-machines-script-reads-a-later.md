@@ -3,7 +3,7 @@ id: TLS-169
 team: tools
 owner_team: engineering
 title: The check machines' script reads a later record of the same name
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -48,6 +48,7 @@ record, and what `collect` prints does not depend on the wording of another scri
 - The existing tests of both files pass unchanged.
 
 ## Decided
+2026-12-30: complete. closed with one line of "Accepted when" NOT met: lines 1, 2 and 4 hold (QA, in a checkout of its own: 68 tests pass, the new tests fail on the old script); line 3, sorting the gate's reasons without reading their wording, is not met and not waived: it is TLS-177, approved, which can be built only after this ticket is closed. Built by coder-41 (`06c646f0`) and put right by coder-44 (`155840fb`), accepted by reviewers that built none of it; documents by doc-keeper-27, accepted by another reviewer; merged as `ccffd199`. Not yet on `dev`. One wrong sentence on a committed failed record stays in two documents until TLS-177.
 
 
 ## Log
@@ -71,3 +72,6 @@ record, and what `collect` prints does not depend on the wording of another scri
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of TLS-169 at ccffd199: ready to close with one line open; lines 1, 2 and 4 hold and 68 tests pass, but line 3 (sorting a reworded reason) is not met and stays with TLS-177, as does one wrong sentence on taking out a committed failed record.
+- 2026-12-30, orchestrator: The line above is QA's own, from a checkout of its own at `7f283828` (the audit's branch after the three merges). QA also ran the whole folder of the orchestrator's tests once on the merged state (`7f283828`): 437 tests, 2 failures and 1 error, which QA calls "not a pass". All three are in the tests of the queue and the locks, which none of the three merged changes touches; each failed again alone, and QA traced them to the four emulators of the first landing's check run, which fill this machine's count of four (two pass with a process list of their own; the third passes when the count is raised; TLS-127 holds all three). A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. The third line of "Accepted when" is not met and is not waived: the gate's reasons are still sorted by their wording, under a test that fails when a wording changes. It is TLS-177, approved, which depends on this ticket and so can be built only once this one is closed.
+- 2026-12-30, orchestrator: review to complete. closed with one line of "Accepted when" NOT met: lines 1, 2 and 4 hold (QA, in a checkout of its own: 68 tests pass, the new tests fail on the old script); line 3, sorting the gate's reasons without reading their wording, is not met and not waived: it is TLS-177, approved, which can be built only after this ticket is closed. Built by coder-41 (`06c646f0`) and put right by coder-44 (`155840fb`), accepted by reviewers that built none of it; documents by doc-keeper-27, accepted by another reviewer; merged as `ccffd199`. Not yet on `dev`. One wrong sentence on a committed failed record stays in two documents until TLS-177.

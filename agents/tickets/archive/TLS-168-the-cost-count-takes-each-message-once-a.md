@@ -3,7 +3,7 @@ id: TLS-168
 team: tools
 owner_team: engineering
 title: The cost count takes each message once, also when an agent was asked again
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -46,6 +46,7 @@ how many repeated messages were left out.
 - The existing tests pass unchanged.
 
 ## Decided
+2026-12-30: complete. built by coder-39 (`76125cd9`), accepted by a reviewer that did not build it; its documents written by doc-keeper-27 and accepted by another reviewer; merged on the audit's branch as `dfb0de66`; QA in a checkout of its own: ready, all three acceptance lines hold. Not yet on `dev`: the second landing brings it, after all checks. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127).
 
 
 ## Log
@@ -64,3 +65,6 @@ how many repeated messages were left out.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of TLS-168 at dfb0de66: ready; all three acceptance lines hold, 65 tests pass, 5 of 6 new tests fail on the old script, and the live count leaves out the 162 repeats in 17 files the builder reported.
+- 2026-12-30, orchestrator: The line above is QA's own, from a checkout of its own at `7f283828` (the audit's branch after the three merges). QA also ran the whole folder of the orchestrator's tests once on the merged state (`7f283828`): 437 tests, 2 failures and 1 error, which QA calls "not a pass". All three are in the tests of the queue and the locks, which none of the three merged changes touches; each failed again alone, and QA traced them to the four emulators of the first landing's check run, which fill this machine's count of four (two pass with a process list of their own; the third passes when the count is raised; TLS-127 holds all three). A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA's one note (if two copies of a message ever differed in their numbers, the first file by path would win) goes to TLS-178.
+- 2026-12-30, orchestrator: review to complete. built by coder-39 (`76125cd9`), accepted by a reviewer that did not build it; its documents written by doc-keeper-27 and accepted by another reviewer; merged on the audit's branch as `dfb0de66`; QA in a checkout of its own: ready, all three acceptance lines hold. Not yet on `dev`: the second landing brings it, after all checks. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127).
