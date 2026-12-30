@@ -2,19 +2,18 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (1)
+## Review (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-147](open/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
 | [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  | doc-keeper-22 | code-reviewer |
 
-## Implementing (4)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-114](open/TLS-114-check-machines-their-brief-the-plan-of-a.md) | tools | engineering | Check machines: their brief, the plan of a check's parts, and how the parts come back | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 | code-reviewer |
-| [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-29 |  |
-| [TLS-147](open/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
 ## Approved (23)
@@ -70,6 +69,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-138](open/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  |  |  |
 | [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  |  |  |
 | [TLS-158](open/TLS-158-the-interviewer-asks-a-player-that-reads.md) | tools | player-experience | The interviewer asks a player that reads the game as text nothing about looks | low | 1 | small | **yes** |  |  |
+
+## Blocked (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-29 |  |
 
 ## Closed
 
