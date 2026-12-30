@@ -3,7 +3,7 @@ id: DOC-026
 team: docs
 owner_team: documentation
 title: The list of pages a change touches takes a path written from inside `app/`
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of DOC-021 (its Log, Dec 30, commit bf392aae): `named()` called wit
 depends_on: DOC-021
 paths: tests/docs_check.py, tests/tools_check.py, tests/README.md, agents/teams/docs.md
 assignee: coder-132
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -56,3 +56,14 @@ that is cut short ends without a traceback. The brief says what the list still m
 - 2026-12-30, orchestrator: proposed to approved. a fix of the documents check's new option that QA of DOC-021 asks for; no decision about the game, the story or paid work; filed after the owner's answer O27 and approved under CLAUDE.md (bug fixes and tool fixes are built without asking); its paths name no frozen surface (it reads the game's files and changes none); it waits for the other tickets on the tools' tests, one after another
 - 2026-12-30, the orchestrator: assignee set to 'coder-132' (it was '-').
 - 2026-12-30, the orchestrator: approved to implementing.
+- 2026-12-30, coder-132: DOC-026: `docs_check.py --since` now reads a path of two parts or more from inside `app/` (docs/DESIGN.md:324 and :330 are listed) and ends with 0, no traceback, when cut short; docs team's brief says what it misses; 4 new tests fail on the old script; tools_check 135 OK, plain run byte for byte the same; whole orchestrator folder not run; one-part names such as `data/` left out on purpose.
+- 2026-12-30, code-reviewer: verdict accept for commit 9c7fd9394310dd5fc5a831f0a6cbb998b5fd7d4d: Review of DOC-026 (9c7fd939): accept; the 4 new tests fail on the base script and pass on the branch, the plain run is byte for byte unchanged; should-fix: `--since` with stdout closed now ends in a traceback (the added sys.stdout.flush()).
+- 2026-12-30, coder-133: DOC-026, review finding fixed (6a769fa8): `--since` with standard output closed ended in AttributeError (rc 1); it ends with 0 again (flush=True on the last print). tools_check 135 tests OK, docs_check 0 missing and 0 stale, plain run unchanged; orchestrator-tests folder not run; guard check-scripts still needs a second party's word.
+- 2026-12-30, code-reviewer: verdict accept for commit 6a769fa8f949fc7e1dfd37825465472cf3647a99: Review of DOC-026 fixes (6a769fa8): accept. The closed-stdout fault is fixed (rc=0; no test covers it, a note), the four new tests fail on the base script, the plain run is unchanged, and the listed checks pass; the check-scripts guard still needs a second party's word.
+- 2026-12-30, doc-keeper-78: Documents of DOC-026 (no commit; HEAD stays 6a769fa8): no document changed. docs/WORKFLOWS.md (the paragraph on --since) is still true: it does not say where names are read from, and 'ends with 0 whatever it lists' holds (rc 0 with `| head -1`, no traceback). docs/ops/ and docs/learn/ do not describe --since. tests/README.md and agents/teams/docs.md left as instructed; step 4's new sentence agrees with named(). docs_check 0 missing and 0 stale, reference.py --check 0 differ, ticket.py check 0 faults. Not checked: no tests run, and no test of the closed-stdout case.
+- 2026-12-30, code-reviewer: verdict accept for commit 6a769fa8f949fc7e1dfd37825465472cf3647a99: Review of the documents of DOC-026 at 6a769fa8: accept. No document commit is needed; step 4 of agents/teams/docs.md and the script's opening text match the code (tried in a made-up repository); tests/README.md and docs/WORKFLOWS.md still hold; reference.py --check 0 differ, docs_check 0 missing and 0 stale, ticket.py check 0 faults, tools_check 135 tests OK. Not run: the orchestrator's tests.
+- 2026-12-30, orchestrator: The six lines above: the builder's own (coder-132), the reviewer's own (accept at 9c7fd939, one should-fix: the list ended in a traceback with standard output closed), the second coder's own (coder-133, that finding put right in 6a769fa8), the reviewer's own second look (accept at 6a769fa8), a line the orchestrator put together from the document writer's report (the writer gave no line of its own; every clause is the report's), and the documents' reviewer's own (accept; no document commit was needed). Merged as ONE commit on the audit's branch, edb1c702a7603d9fa77ba479b96cf8739be4989b: the two commits applied cleanly, and tests/docs_check.py, tests/tools_check.py and agents/teams/docs.md are the same there as at 6a769fa8 (git rev-parse of each); tests/README.md, the ticket's fourth path, was not changed (builder, writer and both reviewers: it still holds). The orchestrator read the whole change. On the merged state, by the orchestrator: tools_check 'Ran 135 tests in 75.092s' 'OK'; docs_check '83 documents checked, 0 missing paths, 0 stale commands'; `--since origin/dev | head -1` with codes 0 0; with standard output closed 0; test_reference 'Ran 42 tests' 'OK'; reference.py --check 0 differ; check_config three times 0 faults; evidence check 0 changed or missing; ticket check 0 faults. NOT yet run on the merged state: the whole folder of the orchestrator's tests; it is run once for this batch (with TLS-177 and TLS-203) before QA reads it. Left open, as the reviewers' notes: no test covers the list with standard output closed (the fault could come back unseen); a name written through the link app/test (`test/...`) is still not matched to a change under tests/unit (it was so before). The guard check-scripts needs a second party's word at the landing (tests/docs_check.py, tests/tools_check.py): QA of this batch gives its sentence.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: To review on the checks named in the line above (the ticket's own tests and the reference tests on the merged state); the whole folder of the orchestrator's tests follows once for the batch, before QA. The next ticket that shares tests/tools_check.py (TLS-202) is built on top of this merge.
+- 2026-12-30, the orchestrator: testing to review.

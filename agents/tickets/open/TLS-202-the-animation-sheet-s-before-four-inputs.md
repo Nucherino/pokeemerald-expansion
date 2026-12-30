@@ -3,7 +3,7 @@ id: TLS-202
 team: tools
 owner_team: engineering
 title: The animation sheet's "before": four inputs that end badly or mislead
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the reviewer of TLS-16
 evidence: the review of TLS-162 (`ecf4e3f4`), four notes, each tried by the reviewer with stand-ins for the emulator: a "before" picture that is cut short passes the check that it is whole (the check only asks whether the file exists), the move is then played and the run ends in a traceback, and an older comparison sheet stays in `--out`; when both runs' last frame number is a multiple of `--step` the last column of the comparison is drawn twice (the plain sheet drops that column); a move named twice with `--before` and nothing kept yet keeps the first play and compares the run with itself; `--before ""` (an unset shell variable) is taken and keeps the "before" in the current folder, and a folder that cannot be made ends in a traceback
 depends_on: -
 paths: tests/play/anim_sheet.py, tests/tools_check.py
-assignee: -
+assignee: coder-140
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -56,3 +56,5 @@ is played.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-af.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix that a review found (four inputs of a picture tool's new option), of the kind the owner's answer O27 names; filed after that answer and approved under CLAUDE.md (tool fixes are built without asking), and reported to the owner as outside the set that was put before them (page 3 of the questions, the point that continues point 26); it changes no rule of the gate; its paths name no frozen surface of the audit (no game source, no ROM, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json); the script starts an emulator only when a person runs it, and the tests use stand-ins. It waits its turn behind the tickets that hold tests/tools_check.py.
+- 2026-12-30, the orchestrator: assignee set to 'coder-140' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
