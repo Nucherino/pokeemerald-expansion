@@ -3,7 +3,7 @@ id: TLS-193
 team: tools
 owner_team: engineering
 title: The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-1
 evidence: the review of TLS-175, Dec 30, at `76b8c306`, in made-up repositories: a committed link `.claude -> cfg` with a tracked `cfg/settings.local.json` that allows Bash gives 0 faults; a linked subfolder of role files with `permissionMode: auto` gives 0 faults; the key written as `"permission\x4dode"` or folded over two lines gives 0 faults; `git check-ignore -v app/.claude/settings.local.json` ends with 1. The builder of TLS-175: `hooks` in a role file's head and `allowed-tools` in a command's or a skill's file are not read
 depends_on: -
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, .gitignore
-assignee: -
+assignee: coder-162
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -60,3 +60,5 @@ the four ways above.
 - 2026-12-30, orchestrator: From QA of TLS-188 (batch G, Dec 30), tried on made-up copies: `x = "claude -p hi -m opus"` and `x = ["--mo" "del", "opus"]` appended to `playthrough.py` or `interview.py` give 0 faults with the old check and the new. Both are on this ticket's list already; when it is built, the check's opening text (lines 26 to 29) and the teams guide name what is still not seen, so that neither reads as a whole list.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "B (best fit): build all four now, with reviewer and QA as always. (The owner's "2) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "Four follow-ups that make a check stricter (TLS-184, 185, 193, 199 — not approved, not built)"; the audit's ledger, section 4, O30.)"
 - 2026-12-30, the orchestrator: proposed to approved. The owner's yes of Dec 30 (O30): the four follow-ups that make a check stricter are built now, with reviewer and QA.
+- 2026-12-30, the orchestrator: assignee set to 'coder-162' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
