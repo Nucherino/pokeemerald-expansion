@@ -147,10 +147,10 @@ reviewed and checked each, as it happens.
 | DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | complete |
 | DOC-012 | How to work with tickets: file one, move it, give it a builder, a reviewer and QA | doc-keeper-4 | code-reviewer: accept | ready | complete |
 | DOC-013 | How to work with the push gate: its status, running it, a refusal, a changed check script | doc-keeper-5 | code-reviewer: accept | ready | complete |
-| DOC-014 | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | doc-keeper-28 | code-reviewer: accept | ready | implementing |
+| DOC-014 | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | doc-keeper-28 | code-reviewer: accept | ready | complete |
 | DOC-015 | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | doc-keeper-6 | code-reviewer: accept | ready | complete |
-| DOC-016 | The engineer's reference: where each fact is held, and the pages no document held yet | doc-keeper-24 |  |  | implementing |
-| DOC-017 | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | doc-keeper-26 |  |  | implementing |
+| DOC-016 | The engineer's reference: where each fact is held, and the pages no document held yet | doc-keeper-24 | code-reviewer |  | complete |
+| DOC-017 | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | doc-keeper-26 | code-reviewer |  | complete |
 | DOC-018 | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents |  |  |  | approved |
 | DOC-019 | The balance brief sends a simulation through the queue, as the teams' guide says |  |  |  | approved |
 | DOC-020 | Animation proposals get the cheap checks before the owner's pick |  |  |  | approved |
@@ -164,12 +164,12 @@ reviewed and checked each, as it happens.
 | TLS-112 | A check may be made of parts run on several machines: the story check first | senior-coder-1 | code-reviewer | ready | complete |
 | TLS-113 | A pool job's own record frees its slot, so one session can serve a slot's next job | coder-15 | code-reviewer: accept | ready | complete |
 | TLS-114 | Check machines: their brief, the plan of a check's parts, and how the parts come back | senior-coder-1 | code-reviewer |  | complete |
-| TLS-115 | The command that runs without a question is the queue's (decision D6) | coder-33 |  |  | implementing |
-| TLS-116 | The push hook is installed by a machine's setup, and the gate says when it is missing | coder-35 |  |  | implementing |
+| TLS-115 | The command that runs without a question is the queue's (decision D6) | coder-33 | code-reviewer |  | complete |
+| TLS-116 | The push hook is installed by a machine's setup, and the gate says when it is missing | coder-35 | code-reviewer |  | complete |
 | TLS-117 | The orchestrator's own turns are counted with the agents' | coder-6 | code-reviewer: accept | ready | complete |
 | TLS-118 | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | owner | orchestrator | ready | complete |
 | TLS-119 | The workflow on GitHub runs the checks of the routing table | coder-24 | code-reviewer: accept | ready | complete |
-| TLS-120 | The routing table asks for every check that reads a changed file | coder-34 |  |  | implementing |
+| TLS-120 | The routing table asks for every check that reads a changed file | coder-34 | code-reviewer |  | review |
 | TLS-121 | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | coder-16 | code-reviewer: accept | ready | complete |
 | TLS-122 | The queue can withdraw a job |  |  |  | approved |
 | TLS-123 | The board shows what is open | coder-7 | code-reviewer: accept | ready | complete |
@@ -196,7 +196,7 @@ reviewed and checked each, as it happens.
 | TLS-144 | The engineer's reference tables are written from the files that hold the facts | coder-21 | code-reviewer: accept | ready | complete |
 | TLS-145 | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes |  |  |  | approved |
 | TLS-146 | The players' launcher refuses an empty draw and names the file it could not read |  |  |  | proposed |
-| TLS-147 | The gate does not write over a check's record that the branch already holds | coder-31 | code-reviewer | ready | review |
+| TLS-147 | The gate does not write over a check's record that the branch already holds | coder-31 | code-reviewer: accept | ready | complete |
 | TLS-148 | The queue's words name both ways a slot comes free, and a record names its slot |  |  |  | approved |
 | TLS-149 | The job runner says what happened when starts collide or a record cannot be written |  |  |  | approved |
 | TLS-150 | A planned simulation can be queued: the planner's lines become jobs the queue accepts |  |  |  | approved |
@@ -223,6 +223,9 @@ reviewed and checked each, as it happens.
 | TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards |  |  |  | proposed |
 | TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator |  |  |  | proposed |
 | TLS-173 | The lock script's message for a damaged file says what can be checked |  |  |  | approved |
+| TLS-174 | A change to a file the settings check scans asks for the settings check |  |  |  | proposed |
+| TLS-175 | The settings check reads a committed local settings file too |  |  |  | proposed |
+| TLS-176 | The gate's line about the hook holds in three more cases |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -259,6 +262,7 @@ Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a ma
 | 06:06 | 22.95M (20.92M and 2.03M for the one-hour cache counted at 2) | 48.98M (146 agents: 34 coders and fixers 11.94M, 21 QA 11.22M, 65 reviewers 11.07M, 18 writers of documents 11.00M, 3 leads 2.14M, 4 senior coders 1.48M, 1 helper 0.11M; some still running, so their numbers are not final) | 0 (none started) | 71.93M [V] | no mark passed; the first (150M) is 78.07M away; 12.0% of the 600M planning number [U]. 21.1M in the 34 minutes since the last count, most of it the two sets of documents (writers, reviewers, QA) and their fix rounds. By model family: sonnet 45.24M, fable 23.07M, opus 1.48M, haiku 0.11M. An agent that is asked again by a message costs a fifth to a half of a fresh one (0.07M to 0.10M against 0.2M to 0.5M): used since 05:55 for every small fix round and second look |
 | 06:42 | 27.48M (25.06M and 2.42M for the one-hour cache counted at 2) | 61.70M (159 agents: 21 QA 16.08M, 37 coders and fixers 14.13M, 71 reviewers 13.82M, 21 writers of documents 12.98M, 4 senior coders 2.35M, 3 leads 2.14M, 2 helpers 0.20M; some still running, so their numbers are not final) | 0 (none started; the seat probe's session was created at 06:42 and is not in this count: its own cost comes with its result) | 89.17M [V] | no mark passed; the first (150M) is 60.83M away; 14.9% of the 600M planning number [U]. By model family, rows as counted: sonnet 57.00M, fable 27.21M, opus 2.35M, haiku 0.20M. 17.2M in the 36 minutes since the last count: an agent that is asked again with a long history behind it costs about 1M each time, so from here a fresh agent with a short brief is used where the history is not needed |
 | 07:33 | 33.89M (30.97M and 2.92M for the one-hour cache counted at 2) | 74.63M (176 agents, each message once: QA 20.40M, reviewers 16.77M, writers of documents 16.69M, coders and fixers 15.29M, senior coders 3.14M, leads 2.14M, helpers 0.20M; some still running) | 0 (none started). The seat probe's one cloud session: 1.60M (1.52M and the one-hour cache at 2; `probe/README.md`) | 110.12M [V] | **The rows above are too high**: `agent_cost.py` adds a message twice when its agent was asked again (3.47M in 137 messages by 07:20; TLS-168 is filed and approved). Counted again with each message once (a scratch script over the same records), orchestrator and agents together: 04:27 20.26M, 04:49 29.54M, 05:03 35.11M, 05:32 51.03M, 06:06 70.93M, 06:42 85.80M. No mark passed; the first (150M) is 39.88M away; 18.4% of the 600M planning number [U]. By model family: sonnet 69.14M, fable 33.12M, opus 3.14M, haiku 0.20M (the probe not included) |
+| 08:14 | 39.21M (35.89M and 3.31M for the one-hour cache counted at 2) | 82.74M (187 agents, each message once: QA 23.59M, writers of documents 19.17M, reviewers 18.50M, coders and fixers 15.99M, senior coders 3.14M, leads 2.14M, helpers 0.20M; one still running) | 0 (none started). The seat probe's one cloud session: 1.60M, as above | 123.55M [V] | no mark passed; the first (150M) is 26.45M away; about 27% of the week by the one reading [E]; the stop at 181M is 57.45M away. 13.43M in the 41 minutes since 07:33 (0.33M a minute): the last rounds of four documentation tickets, QA of five tickets, and the orchestrator's own turns. By model family, agents and orchestrator: sonnet 74.77M, fable 38.04M, opus 3.14M, haiku 2.69M (without the probe and the cache's second count) |
 
 The owner's reading (O5), and what it says about this count [E]. At about 06:53 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.39M then (each message once, the one-hour cache at 2), and
@@ -266,7 +270,8 @@ the probe's session had used a part of its 1.60M: 20% is 90.4M to 92.0M of this 
 4.5M to 4.6M. The product's own weights are not public and the 20% may hold other use of the same week, so this is
 an estimate from one reading, not a measure [U]. By it, 25% is about 113M to 115M and 40% about 181M to 184M.
 The stop the owner set at 40% (O23) is taken at the lower end: **at 181M of this count no new agent and no
-machine is started, and the owner is told.** At 07:33 the count is 110.12M: about 24%.
+machine is started, and the owner is told.** At 07:33 the count is 110.12M: about 24%. At 08:14 it is
+123.55M: about 27%.
 
 What asking an agent again cost, measured for the 14 agents that were asked again by a message (each message
 once): their first runs took 3.47M together, all their later turns 5.66M in 105 messages. One agent took a third
@@ -293,12 +298,14 @@ million weighted tokens):
 | 06:06 | 17 (and TLS-125, TLS-121) | 64: the 63, and 1 that a writer of documents and QA found independently of each other, QA by a run with the real gate in a made-up repository (a second run of one check for a commit whose record `dev` holds is pushed without a refusal: TLS-147). Not counted yet: what QA found in the merged lessons, pictures and the seat probe's script, until the fix is confirmed by someone else | 71.93M | 1.1 (81 / 71.93); changes alone: 0.24. The measure fell because eleven tickets of documents and tools are merged and reviewed but not closed: their QA found faults (see the log), and a ticket counts only when QA says ready |
 | 06:42 | 26 (and TLS-144, TLS-164, TLS-119, DOC-009, DOC-010, DOC-011, DOC-012, DOC-013, DOC-015: each built, read by a reviewer that did not build it, and found ready by QA on the merged state) | 73: the 64, and 9 that QA found on the merged state with a run or a quote and that a second agent confirmed when it accepted the fix (the probe's script passed a seat whose search had answered with an error, and a withheld name in another spelling: TLS-164; the workflow's test passed plain edits of the workflow: TLS-119; in the engineer's guides: the evidence check's output and scope as they were before TLS-125, a false cause for a refused push, a routine step that could write over a stored record, the missing list of what stays closed without the owner; in the student's pages: a slot that only an ended session frees, and the workflow called shorter than the table). Counted with care: the other must-fix points of the same QA looks are not counted one by one, and what a reviewer found before a merge is part of that change, not a finding | 89.17M | 1.1 (99 / 89.17); changes alone: 0.29 |
 | 07:33 | 28 (and TLS-142, the seat probe with its one run and result; TLS-114, the check machines' tooling and order of events: builder, reviewer and QA agree on its last commit). Merged and reviewed but not counted: TLS-147 (QA: the code is ready, seven sentences of its documents were wrong) and DOC-014 (QA: not ready) | 79: the 73; 4 of the four group audits' findings that their verifiers confirmed in full and that are a ticket or an entry of `risks.md` (a caretaker machine can move `dev`: path 3; a plain cloud session is offered the session tools: path 12; a verdict is a typed line that names no commit: TLS-171; the orchestrator's own changes have no reader: DOC-008); and 2 that a reviewer or QA found in merged or built work and that a second agent confirmed when it accepted the fix (a given-up candidate could not free its slots: TLS-114; a record left in the folder outranked a real failed run: TLS-147). Not counted: 12 findings of the group audits confirmed only in part, 6 confirmed in full that are neither a ticket nor an entry of the register yet, 10 points the verifiers added, and the cost script's double count, which the orchestrator measured and nobody else has confirmed | 110.12M (each message once) | 0.97 (107 / 110.12); changes alone: 0.25. With the earlier rows counted the same way: 04:27 2.4, 04:49 1.9, 05:32 1.5, 06:06 1.1, 06:42 1.2 (99 / 85.80) |
+| 08:14 | 34 (and TLS-147, DOC-014, TLS-115, TLS-116, DOC-016, DOC-017: each built by one agent, read by a reviewer that did not build it, and found ready by QA on the merged state). Merged and reviewed but not counted: TLS-120 (QA is reading it) | 85: the 79, and 6 that a reviewer or QA found in built or merged work and that a second agent confirmed, by accepting the fix or by finding the same on its own: seven wrong sentences in the documents the orchestrator applied with TLS-147 (QA; a reviewer and QA read the correction); three faults in the orchestrator's wording and instructions for the four guides (QA of DOC-014; another writer fixed them, the reviewer and QA's third look confirmed); the tools check not asked for files it reads by path (the first reviewer of TLS-120; another coder fixed it and a second reviewer confirmed); the settings check not asked for files it scans (both reviewers of TLS-120: TLS-174); a committed local settings file or a role file's own permission mode passes the settings rule (the reviewer and QA of TLS-115, each on its own: TLS-175); the hook's line changes one exit code and misreads other spellings of the path (the reviewer and QA of TLS-116, each on its own: TLS-176). Not counted: the reviewer's findings on the diagrams, which the same reviewer confirmed as fixed; the points QA left for DOC-018 | 123.55M (each message once) | 0.96 (119 / 123.55); changes alone: 0.28 |
 
 ## 9. Blocked, and what unblocks it
 
 | What | Why | What unblocks it |
 |---|---|---|
-| (none now) The settings change (TLS-115) was blocked from 07:09 to 07:22 UTC | the session's own safety check had refused a coder's edit of `.claude/settings.json`, and the coder had shown that the rule agreed in O4 may let a second form of the command through: a decision of the owner's | done: the owner chose that both rules go and none is added (O21); a coder builds it |
+| The hook line in the setup script kept with the cloud environment (the last step of TLS-116; the ticket is complete for the repository) | a change of the stored environment is the owner's, asked in the product's own approval prompt; the orchestrator keeps that request for the end of the session, with the other decisions, so that the work does not wait on it | the owner's approval there; until then `docs/WORKFLOWS.md`, "Set up a machine", says that the stored script and the repository's copy differ by this line, and a new cloud machine comes up without the hook (a run of the checks there says so in its last line) |
+| (none now) The settings change (TLS-115) was blocked from 07:09 to 07:22 UTC | the session's own safety check had refused a coder's edit of `.claude/settings.json`, and the coder had shown that the rule agreed in O4 may let a second form of the command through: a decision of the owner's | done: the owner chose that both rules go and none is added (O21); built and merged (`071a1835`), and QA found it ready at 08:05 |
 | (none now) Branch protection (O3) was blocked from 03:20 to 03:49 UTC | the session's GitHub access may not write branch rules | done: the owner set the ruleset by hand (O20); read back at 03:52 UTC (P3) |
 
 ## 10. Log
@@ -310,12 +317,13 @@ Times are UTC, Dec 30.
 - 02:55 to 03:10: the owner answered sixteen questions (section 4).
 - 03:12: eight of the nine checks had passed; the story check began.
 - 03:20: branch protection tried through the API, refused twice (section 9; TLS-118 is blocked).
-- 03:25: fifteen tickets filed (TLS-107 to TLS-119, DOC-007, DOC-008); the owner's yes recorded on each that needs one.
+- 03:25: fifteen tickets filed (TLS-107 to TLS-119, DOC-007, DOC-008); the owner's yes recorded on each that
+  needs one.
 - 03:28: three coders started, one ticket and one worktree each (TLS-107, TLS-108, TLS-109), each followed by a
   reviewer that did not build it; an independent reviewer and then QA started on the lock test's correction.
-- 03:31 to 03:36: eight auditors read the tooling at `d5928b57` and four verifiers tried to refute them: 61 verdicts
-  (45 confirmed, 15 partly, 1 refuted) and 9 faults the auditors had missed. Their results become `risks.md`,
-  `registry.md` and new proposed tickets.
+- 03:31 to 03:36: eight auditors read the tooling at `d5928b57` and four verifiers tried to refute them: 61
+  verdicts (45 confirmed, 15 partly, 1 refuted) and 9 faults the auditors had missed. Their results become
+  `risks.md`, `registry.md` and new proposed tickets.
 - 03:45: the owner answered four more questions (O17 to O20). `CLAUDE.md`'s four sentences changed (DOC-007).
 - 03:49: the owner set the branch ruleset by hand; 03:52: read back and stored (P3 passes; TLS-118 in review).
 - 03:55: a reviewer found that one test fails by the calendar on every commit that holds a yes of Dec 30
@@ -369,25 +377,25 @@ Times are UTC, Dec 30.
   rightly, that part records do not count for this push: the branch's own table names no parts yet. The record and
   the log are in `baseline/trial/`.
 - 05:03: third count, 34.81M weighted tokens.
-- 05:10 to 05:18: the two sets of documents planned (`plan.md`, section 7) and filed as tickets (DOC-009 to DOC-018,
-  TLS-144); six of them given to writers (the seat for documents that describe architecture), three at once, each
-  in a worktree of its own, each to be checked by a reviewer that wrote none of it.
+- 05:10 to 05:18: the two sets of documents planned (`plan.md`, section 7) and filed as tickets (DOC-009 to
+  DOC-018, TLS-144); six of them given to writers (the seat for documents that describe architecture), three at
+  once, each in a worktree of its own, each to be checked by a reviewer that wrote none of it.
 - 05:18: QA found TLS-112, TLS-124, TLS-126 and TLS-110 ready: closed. It found the seat probe's script ready with
   one point to fix before the one probe (a seat that ran no search still passed): to a coder.
-- 05:21 to 05:29: TLS-113 merged (`a79ebc4b`), found ready by QA (1,200 events without a record behave as before; no
-  record that did not fit freed a slot), closed. Fifteen of the audit's tickets are closed.
+- 05:21 to 05:29: TLS-113 merged (`a79ebc4b`), found ready by QA (1,200 events without a record behave as before;
+  no record that did not fit freed a slot), closed. Fifteen of the audit's tickets are closed.
 - 05:22: the reviewers' points on TLS-121 (retired profiles come from `dev` too) and TLS-125 (a `dev` ref that is
   no commit must not read as "no dev") given to another coder each; TLS-144 (the script that writes the reference
   tables) and TLS-119 (GitHub's workflow against the table of checks) given to coders.
 - 05:26: three sentences of `docs/WORKFLOWS.md` that QA found inexact corrected.
-- 05:30: the three leads' audits stored with their verifiers' verdicts (`audit/leads.json`): 85 claims, 51 confirmed,
-  33 confirmed in part (each with its correction), 1 not checkable, 11 points the leads had missed. 21 follow-up
-  tickets filed (TLS-145 to TLS-163, DOC-019, DOC-020): 12 approved as tool fixes or corrections of a brief, 5 need
-  the owner, 4 wait.
+- 05:30: the three leads' audits stored with their verifiers' verdicts (`audit/leads.json`): 85 claims, 51
+  confirmed, 33 confirmed in part (each with its correction), 1 not checkable, 11 points the leads had missed. 21
+  follow-up tickets filed (TLS-145 to TLS-163, DOC-019, DOC-020): 12 approved as tool fixes or corrections of a
+  brief, 5 need the owner, 4 wait.
 - 05:31: TLS-114 (check machines: the plan of a check's parts, publishing, collecting, the brief) given to the
   senior coder. Fourth count at 05:32: 50.84M weighted tokens.
-- 05:45: TLS-121 (a pool machine takes the approval, the pool, the kinds and the retired profiles from `dev`) merged
-  after its second fix; QA at 05:55: READY, with three points for a follow-up (TLS-149). Closed.
+- 05:45: TLS-121 (a pool machine takes the approval, the pool, the kinds and the retired profiles from `dev`)
+  merged after its second fix; QA at 05:55: READY, with three points for a follow-up (TLS-149). Closed.
 - 05:48: DOC-009, DOC-010, DOC-011 and DOC-015 (the student's lessons, rules and pictures; three engineer's guides)
   merged after review; 05:56: DOC-012 and DOC-013 (nine guides for tickets and the push gate) merged.
 - 05:52: QA of TLS-125 and TLS-142. The evidence check itself is ready; one sentence of `docs/WORKFLOWS.md` merged
@@ -476,3 +484,22 @@ Times are UTC, Dec 30.
   it added to guide 09 at the merge misstate guides 03 and 05 and weaken the rule of 06:30, and it did not
   correct guide 11 when it applied TLS-147's text. Back to a writer that did not write the pages. Seventh
   count, at 07:33: 110.12M weighted tokens with each message once (section 8).
+- 07:45: the settings change is merged (`071a1835`, TLS-115): on the owner's dated yes (O21) both `fleet.sh play`
+  rules left `.claude/settings.json` and none was added; the reviewer had accepted the coder's commit. 07:48: the
+  push hook's ticket is merged (`f824cb6d`, TLS-116), and the four guides' corrections (`6160bb4c`, DOC-014).
+- 07:53: the gate's stored-records fix (TLS-147) and the four guides (DOC-014) are complete: QA found the
+  corrected documents and the guides ready. The handoff's state section was written again.
+- 07:57: the routing table's ticket (TLS-120): its second reviewer asks for a fix for the same reason as the
+  first: nine expected lists of the gate's test, outside the ticket's paths, still held the old table. The reason
+  for correcting an existing test was written into the ticket's Log before the correction was made, and the old
+  lists are kept (`evidence/tls-120-expected-lists.patch`). Follow-up TLS-174.
+- 08:05: QA of the settings change and of the push hook: both ready; both tickets complete. Follow-ups TLS-175 (a
+  committed local settings file would pass the rule) and TLS-176 (three edge cases of the hook's line). The
+  student's page and the risk register say what TLS-116 built (`c6d08474`).
+- 08:06: the six reference pages (DOC-016, the reviewer's third look) and the four diagrams (DOC-017, the fifth
+  look) are merged, each file byte for byte as the reviewer accepted it. 08:12: QA of both: ready; both complete;
+  their open points are in DOC-018's Log.
+- 08:10: the routing table's change is merged (`904d2d34`) after the reviewer's accept of its last commit. A QA
+  agent reads it and, as the gate's second party, the guarded files of the whole change from `dev` (20 files).
+- 08:14: eighth count: 123.55M weighted tokens with each message once (section 8). The registry's state table and
+  the test log's rows are brought up to date for the orchestrator's own review (DOC-008).
