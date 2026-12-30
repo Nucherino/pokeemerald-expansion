@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (293)
+## Complete (296)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -25,6 +25,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-147](archive/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |
 | [TLS-117](archive/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
+| [TLS-140](archive/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  | coder-45 | code-reviewer |
 | [TLS-142](archive/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 | code-reviewer |
 | [TLS-169](archive/TLS-169-the-check-machines-script-reads-a-later.md) | tools | engineering | The check machines' script reads a later record of the same name | normal | 2 | normal |  | coder-41 | code-reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
@@ -49,12 +50,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-111](archive/TLS-111-simulator-results-are-collected-from-a-m.md) | tools | engineering | Simulator results are collected from a machine's branch | normal | 1 | small |  | coder-5 | code-reviewer |
 | [TLS-116](archive/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 | coder-35 | code-reviewer |
 | [TLS-119](archive/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  | coder-24 | code-reviewer |
+| [TLS-122](archive/TLS-122-the-queue-can-withdraw-a-job.md) | tools | engineering | The queue can withdraw a job | normal | 1 | small |  | coder-46 | code-reviewer |
 | [TLS-123](archive/TLS-123-the-board-shows-what-is-open.md) | tools | engineering | The board shows what is open | normal | 1 | small |  | coder-7 | code-reviewer |
 | [TLS-124](archive/TLS-124-the-ticket-tool-s-check-finds-what-its-m.md) | tools | engineering | The ticket tool's check finds what its moves refuse | normal | 1 | normal |  | coder-11 | code-reviewer |
 | [TLS-125](archive/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 | code-reviewer |
 | [TLS-126](archive/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  | coder-12 | code-reviewer |
 | [TLS-144](archive/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  | coder-21 | code-reviewer |
 | [TLS-145](archive/TLS-145-a-log-line-cannot-pass-for-the-ticket-to.md) | tools | engineering | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | normal | 1 | small |  | coder-40 | code-reviewer |
+| [TLS-150](archive/TLS-150-a-planned-simulation-can-be-queued-the-p.md) | tools | balance | A planned simulation can be queued: the planner's lines become jobs the queue accepts | normal | 1 | normal |  | coder-47 | code-reviewer |
 | [DOC-020](archive/DOC-020-animation-proposals-get-the-cheap-checks.md) | docs | art | Animation proposals get the cheap checks before the owner's pick | low | 1 | small |  | doc-keeper-30 | code-reviewer |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |

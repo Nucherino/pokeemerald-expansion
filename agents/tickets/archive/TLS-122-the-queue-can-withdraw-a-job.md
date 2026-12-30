@@ -3,7 +3,7 @@ id: TLS-122
 team: tools
 owner_team: engineering
 title: The queue can withdraw a job
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -40,6 +40,7 @@ its reason and is never planned again.
 - Every test of `agents/orchestrator/tests` passes.
 
 ## Decided
+2026-12-30: complete. built by coder-46 (`9be46eec`), accepted by a reviewer that did not build it; its documents and one usage line of the script's opening text by doc-keeper-37, accepted by another reviewer, who showed the code unchanged; merged on the audit's branch as `6438eb65`; QA in a checkout of its own: READY, the 9 tests fail without the change and the replay of the stored queue is unchanged. Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127). Follow-up: TLS-182 (`add` after a withdrawal; two refusals that end in a traceback).
 
 
 ## Log
@@ -58,3 +59,6 @@ its reason and is never planned again.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: A correction of this Log: the line above that is marked doc-keeper-37 is not that writer's own wording. The orchestrator wrote it from the writer's report and should have put it under its own name. The writer's own words for this ticket, from its report, are: "TLS-122: added the event, the state, a withdraw rule and the new way out of an INVALID entry; three rows in lock-states; lesson 2; the usage line moved up in scheduler.py and commands.md regenerated." The reviewer's line and the facts are as they stand.
+- 2026-12-30, qa-release: QA of TLS-122 at 6438eb65: READY; 9 tests fail without the change, the replay of lost-slot.json is unchanged, made-up queues behave as documented; notes on a damaged history and a newline in --reason.
+- 2026-12-30, orchestrator: The line above is QA's own. QA read the three in a checkout of its own at `7909f130` (the audit's branch after the three merges) and ran the whole folder of the orchestrator's tests once there: 462 tests, `FAILED (failures=2, errors=1)`, the three tests known to fail while another run's four emulators play (TLS-127). With a process list of their own the lock test and the simulator job's test passed; the players' test still failed, 18 ms over its limit of 20 seconds at a load of 13. A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA's two notes (a `history` damaged by hand gives a traceback and writes nothing; a line break in `--reason` adds a line to `status` that looks like one of the tool's) are the two that TLS-182 already holds from this ticket's first review: confirmed now by a second agent.
+- 2026-12-30, orchestrator: review to complete. built by coder-46 (`9be46eec`), accepted by a reviewer that did not build it; its documents and one usage line of the script's opening text by doc-keeper-37, accepted by another reviewer, who showed the code unchanged; merged on the audit's branch as `6438eb65`; QA in a checkout of its own: READY, the 9 tests fail without the change and the replay of the stored queue is unchanged. Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127). Follow-up: TLS-182 (`add` after a withdrawal; two refusals that end in a traceback).

@@ -62,3 +62,4 @@ the caller says that it does not.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-s.md.
 - 2026-12-30, orchestrator: proposed to approved. a fix of the queue's script that the review of TLS-122 asks for; no decision about the game, the story or paid work; filed after the owner's answer O27 and approved under CLAUDE.md (bug fixes and tool fixes are built without asking); its paths name no frozen surface; it waits for TLS-122 and for the other tickets of the queue's script, one after another
+- 2026-12-30, orchestrator: From QA of TLS-122 (Dec 30, at `6438eb65`): QA found two of this ticket's points on its own, by runs in made-up queues: a `history` damaged by hand (a string or null) gives an AttributeError traceback from `withdraw` and nothing is written; a line break in `--reason` adds a line to `status` that reads like one of the tool's.

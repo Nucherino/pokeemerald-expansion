@@ -3,7 +3,7 @@ id: TLS-150
 team: tools
 owner_team: balance
 title: A planned simulation can be queued: the planner's lines become jobs the queue accepts
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -43,6 +43,7 @@ each fits the kind's minutes, the planner's key carried over. It starts nothing 
 - No file under `agents/sim/` or the stored results changes.
 
 ## Decided
+2026-12-30: complete. built by coder-47 (`4553de9f`), put right by coder-50 (`98aff206`), read by two reviewers that built none of it; its documents and one sentence of the script's opening text by doc-keeper-37, accepted by another reviewer; merged on the audit's branch as `9493a316`; QA in a checkout of its own: READY, all 2,713 stored lines queue into made-up queues and none gets a slot without a yes. No simulation was queued or run. Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127). Follow-ups in TLS-151 (one sentence of the script's text; `--rate` without bound) and TLS-148 (one sentence of the queue's text).
 
 
 ## Log
@@ -62,3 +63,6 @@ each fits the kind's minutes, the planner's key carried over. It starts nothing 
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: A correction of this Log: the line above that is marked doc-keeper-37 is not that writer's own wording. The orchestrator wrote it from the writer's report and should have put it under its own name. The writer's own words for this ticket, from its report, are: "TLS-150: bullet under 'Balance', pointer under 'Jobs and locks', README row, sim README sentence, brief step 3, sim_jobs.py opening sentence, commands.md section. Also fixed an unnamed stale sentence: the queue key was described as the simulator's experiment hash, but sim_jobs.py builds it from the line, commit and ROM." The reviewer's line and the facts are as they stand.
+- 2026-12-30, qa-release: QA of TLS-150 at 9493a316: READY; all 2,713 stored lines queue into made-up queues and none gets a slot without a yes, the script writes only its plan file; note on an absurd --rate.
+- 2026-12-30, orchestrator: The line above is QA's own. QA read the three in a checkout of its own at `7909f130` (the audit's branch after the three merges) and ran the whole folder of the orchestrator's tests once there: 462 tests, `FAILED (failures=2, errors=1)`, the three tests known to fail while another run's four emulators play (TLS-127). With a process list of their own the lock test and the simulator job's test passed; the players' test still failed, 18 ms over its limit of 20 seconds at a load of 13. A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA's note (`--rate 1e308` ends in a traceback) goes to TLS-151's Log, the next ticket on this script. No simulation was queued or run: QA ran the planner only inside the tests and the queue only on made-up files.
+- 2026-12-30, orchestrator: review to complete. built by coder-47 (`4553de9f`), put right by coder-50 (`98aff206`), read by two reviewers that built none of it; its documents and one sentence of the script's opening text by doc-keeper-37, accepted by another reviewer; merged on the audit's branch as `9493a316`; QA in a checkout of its own: READY, all 2,713 stored lines queue into made-up queues and none gets a slot without a yes. No simulation was queued or run. Not yet on `dev`. A clean run of the whole test folder is owed with the second landing (TLS-127). Follow-ups in TLS-151 (one sentence of the script's text; `--rate` without bound) and TLS-148 (one sentence of the queue's text).

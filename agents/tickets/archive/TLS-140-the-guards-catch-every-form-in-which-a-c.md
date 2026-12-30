@@ -3,7 +3,7 @@ id: TLS-140
 team: tools
 owner_team: engineering
 title: The guards catch every form in which a check's command names a script
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -57,6 +57,7 @@ above is a refusal with one line that says why.
 - The builder's report gives the sentence for docs/WORKFLOWS.md that replaces "Not guarded: ...".
 
 ## Decided
+2026-12-30: complete. built by coder-45 (`4d391123`), accepted by a reviewer that did not build it; its documents written by doc-keeper-37 and accepted by another reviewer; merged on the audit's branch as `40f51b6a`; QA in a checkout of its own: READY, the 9 new tests fail on the old code, and nothing the gate refused before passes now. Not yet on `dev`: the second landing brings it, after all checks and a second party's word for the guards. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127). Follow-ups in TLS-141 (one sentence of lesson 2; three more names for the new guard) and TLS-177.
 
 
 ## Log
@@ -76,3 +77,6 @@ above is a refusal with one line that says why.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: A correction of this Log: the line above that is marked doc-keeper-37 is not that writer's own wording. The orchestrator wrote it from the writer's report and should have put it under its own name. The writer's own words for this ticket, from its report, are: "TLS-140: rewrote the guard list, the 'not guarded' sentence and the refusals in WORKFLOWS; updated the Limits paragraph, the guard parenthesis in learn diagram 3, the 'If it fails' bullets of how-tos 01 and 16, and how-to 16's two sample outputs (now with gate-inputs)." The reviewer's line and the facts are as they stand.
+- 2026-12-30, qa-release: QA of TLS-140 at 40f51b6a: READY; 9 new tests fail on the old code and pass now, nothing found that was refused before and passes now; should fix the "not guarded" sentence in lesson 2 and add GNUmakefile/makefile to gate-inputs.
+- 2026-12-30, orchestrator: The line above is QA's own. QA read the three in a checkout of its own at `7909f130` (the audit's branch after the three merges) and ran the whole folder of the orchestrator's tests once there: 462 tests, `FAILED (failures=2, errors=1)`, the three tests known to fail while another run's four emulators play (TLS-127). With a process list of their own the lock test and the simulator job's test passed; the players' test still failed, 18 ms over its limit of 20 seconds at a load of 13. A clean run of the whole folder is still owed: it comes with the checks of the second landing, which must pass before `dev` takes any of this. QA's two points to fix are not put right in this ticket and go to TLS-141's Log, the next ticket on the table of checks: the student's lesson 2 still says that the files which decide whether a paid job may start are not guarded, which is false in part now (the new guard names `agents/config/resources.yaml`); and the new guard misses `GNUmakefile`, `makefile` and `app/GNUmakefile`, which make reads before `Makefile` (QA did not run make). QA's three notes on the gate's script go to TLS-177's Log.
+- 2026-12-30, orchestrator: review to complete. built by coder-45 (`4d391123`), accepted by a reviewer that did not build it; its documents written by doc-keeper-37 and accepted by another reviewer; merged on the audit's branch as `40f51b6a`; QA in a checkout of its own: READY, the 9 new tests fail on the old code, and nothing the gate refused before passes now. Not yet on `dev`: the second landing brings it, after all checks and a second party's word for the guards. A clean run of the whole test folder is owed with that landing (three load failures outside this change, TLS-127). Follow-ups in TLS-141 (one sentence of lesson 2; three more names for the new guard) and TLS-177.
