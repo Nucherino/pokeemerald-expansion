@@ -1155,3 +1155,32 @@ Times are UTC, Dec 30.
   reviewed: `test_run_job` and `test_scheduler` together 105 tests OK, the generated pages 0 differ. A writer
   (doc-keeper-61) writes their documents. Noted for a ticket: the generated page of the queue's kinds shows
   neither a kind's `commit` nor its `reads`.
+- 13:56 to 14:00: the second writer (doc-keeper-60, `7256b995`, `09b9e0b7`) put the four points right. The
+  reviewer's second look: TLS-129 accept; TLS-154 fix (one new half-sentence said more than the script does).
+  14:01 to 14:02: a third writer (doc-keeper-63, `a9b32788` and `3755e89d`) corrected that half-sentence and one
+  step of the machine's brief; the look accepted both tickets at `3755e89d`.
+- 14:03: the documents of TLS-190 and TLS-186 (doc-keeper-61, `23d8c7c0` and `7ac0fdc5` on `t/w3i`) are accepted
+  by a reviewer that wrote none of them, notes only. The writer found that an annotated tag's object id, written
+  as a job's commit, passes on a made-up machine: given to TLS-149; three sentences to DOC-031; TLS-194 keeps the
+  simulator job's count.
+- 14:04 to 14:07: four merges on the audit's branch, one commit a ticket, code and documents together, every file
+  as reviewed: TLS-154 (`8ed00929`, `test_aggregate` 40 OK, `aggregate.py r4 --check` prints the same bytes as
+  before), TLS-129 (`a02ffc67`, `tools_check.py` 124 OK; with the ignore line for the launcher's pid file and the
+  register's new line for path 14), TLS-190 (`79b15029`, `test_scheduler` 76 OK, the live queue reads as before),
+  TLS-186 (`7ed9a17e`, four test files 166 OK; with the handoff's sentence on `script-check` jobs). After each:
+  reference pages 0 differ, documents check clean, settings check 0 faults, evidence check 0 changed.
+- 14:08: the four are in `review` (`b2cd1cca`). 14:09: QA of this batch (E) started: two agents that built and
+  reviewed none of it, each in a checkout of its own at `b2cd1cca`.
+- 14:10: wave 6's results recorded (`25eba9a0`), each agent's own line first. TLS-166: the fix round (coder-107,
+  `ca8b27c3`) accepted at the second look. TLS-191 (coder-108, `9a767277`) and TLS-196 (coder-110, `263c3cab`):
+  accept, notes only. TLS-188 (coder-109, `0e2f6078`): accept with one should-fix, a comment that says more than
+  the code does; a second coder (coder-112) corrects the comment, no line of code. Findings passed on: to TLS-177
+  (no test ties the gate's opening text to its table), TLS-174 (`agents/.gitignore` asks for every check),
+  TLS-193 (what was measured behind linked folders) and TLS-179 (two forms the ticket check still ends or hangs
+  on). TLS-149's open question is decided in its Log: on a slot a kind's limits are `dev`'s, and a difference is
+  refused.
+- 14:11: wave 7 started: TLS-149 (coder-114), TLS-146 (coder-115) and the comment of TLS-188 (coder-112), three
+  coders at once. 14:13: TLS-166, TLS-191 and TLS-196 stand together on the integration branch `t/w3j`
+  (`b7fd9d79`), every file as reviewed, the two generated pages written by the script (the page of unsafe paths
+  now has its Since column): `test_reference`, `test_routing` and `test_tickets` together 111 tests OK. A writer
+  (doc-keeper-64) writes their documents.
