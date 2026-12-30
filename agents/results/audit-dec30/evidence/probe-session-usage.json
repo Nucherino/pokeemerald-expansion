@@ -8,6 +8,7 @@
   "opus":   {"input": 4,   "cache_write": 34697,  "cache_write_one_hour": 0,      "cache_read": 31516,   "output": 2088},
   "sonnet": {"input": 106, "cache_write": 337345, "cache_write_one_hour": 117648, "cache_read": 4004566, "output": 52561}
  },
+ "how_to_read_the_tokens": "cache_write is every token written to a cache, the one-hour ones among them; cache_write_one_hour is that part of it, named apart because the plan counts it at 2 and not at 1.25. Do not add the two.",
  "weights": "input 1, cache write 1.25, cache read 0.1, output 5 (agents/orchestrator/agent_cost.py)",
  "weighted": {"fable": 314230, "haiku": 62883, "opus": 56967, "sonnet": 1085049, "all": 1519129},
  "weighted_with_the_one_hour_cache_at_2": 1607365,
