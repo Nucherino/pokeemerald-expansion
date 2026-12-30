@@ -3,7 +3,7 @@ id: TLS-186
 team: tools
 owner_team: engineering
 title: A job's record names the commit whose files its command read
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of DOC-022 at 625ec4aa (its Log, Dec 30): in made-up repositories, 
 depends_on: TLS-137
 paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/WORKER.md, agents/config/resources.yaml
 assignee: coder-103
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_run_job.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -73,3 +73,8 @@ Nothing that is refused today runs afterwards.
 - 2026-12-30, coder-103: coder-103: `script-check` has `reads: everything`; run_job.py then refuses a checkout that differs from the job's commit in any tracked file, or holds anything uncommitted or new, naming the first file (records added under the two jobs/ folders excepted); 672f73aa; test_run_job 29 OK (the 6 new tests fail on 3c077eda's script), test_scheduler 72 OK, check_config/routing 61 OK, config, reference and docs checks clean.
 - 2026-12-30, code-reviewer: verdict accept for commit 672f73aa877cfe843d1fce6e4d2e2f2ca13f30a9: 2026-12-30, reviewer: TLS-186 at 672f73aa accepted; it only adds refusals (nothing refused before runs now, the guard `approvals` file gains one setting and one comment line), the new tests fail on 3c077eda's script (27 failures), test_run_job 29 OK; notes only.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-103, `672f73aa`) and its reviewer's own (accept: `whole_checkout` can only refuse; the comparison of the list, the status, the results file and the ROM after it are unchanged and still run for every kind; the settings file gains one comment line and `reads: everything` under `script-check`, nothing else). Decided on the notes: (1) a file hidden from git by the checkout's own exclude list, or an edit marked assume-unchanged, is not seen, as the list's comparison never saw it: a limit, named in the documents. (2) Any committed file added under a round's `jobs/` folder or `agents/runs/jobs/` passes, whatever it holds: that is the exception the decision ordered. (3) A slot's branch that holds an earlier job's committed output outside those two folders (a check's record, a saved run, a result table) is refused for `script-check`: such a job needs a slot whose branch holds none, and the documents say so. (4) On a slot the rule holds only once `reads: everything` is on `dev` (a slot reads the kinds from `dev`) and for a job whose commit holds this script: until then no `script-check` job is given to a pool slot, and the handoff says so.
+- 2026-12-30, code-reviewer: verdict accept for commit 7ac0fdc59b28e9a9ff90e40ed2dfcdb6889957e5: Review of the documents of TLS-186 at 7ac0fdc5: accept; the WORKFLOWS text matches whole_checkout and this_checkout and was tried in made-up repositories; test_run_job.py 29 OK, document checks clean; notes only (HANDOFF's condition is the orchestrator's).
+- 2026-12-30, orchestrator: The line above is the documents' reviewer's own, about what a writer (doc-keeper-61) wrote on the integration branch `t/w3i`. Merged as `7ed9a17e` on the audit's branch with every file as reviewed (`run_job.py`, its test, the worker's brief and the settings file as at `672f73aa`; docs/WORKFLOWS.md 'Jobs and locks' as at `7ac0fdc5`) and the handoff's sentence, which is the orchestrator's: no `script-check` job goes to a pool slot before `reads: everything` is on `dev`, and then only to a slot whose branch holds no earlier job's committed output outside the two record folders. On the merged state: test_run_job, test_scheduler, test_check_config and test_routing together 166 tests OK; the settings check 0 faults; reference pages 0 differ. Two small gaps of the document (an edit marked skip-worktree; 'which the job's commit lacks') go to DOC-031. Noted for a ticket: the generated page of the queue's kinds shows neither a kind's `commit` nor its `reads`.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

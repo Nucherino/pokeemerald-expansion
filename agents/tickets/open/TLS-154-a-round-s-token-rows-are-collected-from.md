@@ -3,7 +3,7 @@ id: TLS-154
 team: tools
 owner_team: player-experience
 title: A round's token rows are collected from every machine
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/leads.json, player-experience: PLA-F5
 depends_on: TLS-152
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py
 assignee: coder-96
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_aggregate.py; python3 agents/orchestrator/aggregate.py r4 --check
 tokens: 0
 ---
@@ -54,3 +54,10 @@ instead of leaving them out.
 - 2026-12-30, coder-99: coder (fix after review): a token row that was cut short gives no number and is named; interviewer calls after the machine's games ended are left out and named. test_aggregate.py 40 OK (3 new, failing before), r4 --check output unchanged, evidence_check 0 changed, docs_check and reference --check clean; unsure: interview.py writes local time, games record UTC.
 - 2026-12-30, code-reviewer: verdict accept for commit c3d0b9d243ad1af5791308c4d15ff10d0a04e0c4: Reviewer: accept at c3d0b9d2; both findings fixed and shown by tests that fail on 9dbe55eb, 40 tests OK, r4 --check output unchanged, evidence 0 changed; notes for the merge: interviewer times are local and game times UTC, and docs/ops/reference does not yet describe `machines` or `tokens`.
 - 2026-12-30, orchestrator: The four lines above are the builder's (coder-96, `9dbe55eb`), its reviewer's (fix: a token table cut in the middle of a row was counted as a smaller number with no gap; a later round's interviewer rows were counted silently), the fixer's (coder-99, `c3d0b9d2`) and the second look's own (accept). Decided on what is left: (1) rows with more fields than the header are refused too, which is stricter than asked, and stays; (2) interview.py writes local time and the games record UTC, so on a machine that is not set to UTC both time bounds are off by the offset: the documents say so, and a ticket for interview.py to record UTC is proposed; (3) a table cut exactly after a newline cannot be told from a whole one (a missing game still shows as a game without a row; missing interviewer rows do not show): a limit the documents name; (4) two branches whose names differ only in `/` against `__` keep their rows in one file, and the second is refused with a line: a limit, and the orchestrator names the slots' branches; (5) one interviewer row written twice on one branch is counted twice: a limit the documents name; (6) round 4's stored manifest has no `tokens` and stays as it is (stored results are not written again). With both builds on the integration branch (`92307423`): test_aggregate, test_check_config, test_routing and test_pre_push 170 tests OK, `aggregate.py r4 --check` prints what it printed before (compared byte for byte, exit 1 both), reference --check 0 differ, evidence check 0 changed.
+- 2026-12-30, code-reviewer: verdict accept for commit f2b81bdc5769c28eabee9e7a8065098d6bd6ea61: Review of the documents of TLS-154 at f2b81bdc5769c28eabee9e7a8065098d6bd6ea61: accept; the sentences of f8a1c02c were checked against aggregate.py and tried in a made-up repository, test_aggregate.py 40 OK; one should-fix: players' rows count as differing only when `ktokens` differ.
+- 2026-12-30, code-reviewer: verdict fix for commit 09b9e0b7c4417908a5a1c6d3f1c81c43c79d2aaa: Second look at the documents of TLS-154 at 09b9e0b7: fix; the three findings are fixed, but "rows that came later stay out of the round's totals" is too wide, because a game no token file holds is still counted from this checkout's table.
+- 2026-12-30, code-reviewer: verdict accept for commit 3755e89d8fe37bd908dd3f47fd4be3da417576ea: Second look at the documents of TLS-154 at 3755e89d: accept. The sentence on a kept token file (docs/WORKFLOWS.md, "A round's tokens") is now true of tokens_from_branch and agrees with the first bullet; only the document changed; docs_check, reference --check and ticket check pass.
+- 2026-12-30, orchestrator: The three lines above are the documents' reviewers' own: the first read of what a writer (doc-keeper-59) wrote on the integration branch (accept, one should-fix sentence), the second look after a second writer (doc-keeper-60) corrected it and two more points by the orchestrator's decision (the file name's characters; a token file is removed only before it is committed), which found one new half-sentence too wide, and the look after a third writer (doc-keeper-63) put that right (accept). Merged as `8ed00929` on the audit's branch with every file as reviewed: `aggregate.py` and its test as at `c3d0b9d2`, the documents as at `3755e89d` (its own parts of docs/WORKFLOWS.md; the whole file is the reviewed one from the next merge on). On the merged state: test_aggregate 40 tests OK; `aggregate.py r4 --check` prints what it printed before, byte for byte; reference pages 0 differ; the evidence check 0 changed. Two texts inside the script (which rows count as differing; when a token file may be deleted) go to TLS-143's builder.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

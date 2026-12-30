@@ -3,7 +3,7 @@ id: TLS-190
 team: tools
 owner_team: engineering
 title: The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-137, Dec 30, at `3ea38f80`, in made-up repositories: with th
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/lost-slot.json
 assignee: coder-102
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -64,3 +64,8 @@ line of defence.
 - 2026-12-30, coder-102: coder-102: the queue now holds a pool job whose kind is not `commit: any` unless origin/dev holds its commit (scheduler.py, 4 new tests, commit 24b162a4); 76 tests in test_scheduler with one known load failure that passed alone, gate_parts and sim_jobs 21 OK, replay, status and dry-run unchanged, reference and docs checks clean; to confirm: in a shallow clone a commit that git does show under origin/dev is planned.
 - 2026-12-30, code-reviewer: verdict accept for commit 24b162a4603b2b1d44086db8a6f7680b4f390b3e: Reviewer of TLS-190 at 24b162a4: accept. The change only adds a hold (guard `approvals`: nothing held or refused before is planned now). The 4 new tests fail on 3c077eda, test_scheduler ran 76 OK, and replay, status and plan --dry-run are unchanged. Notes for the merge: the WORKFLOWS text, sim_jobs.py:119 leaving ask_dev off, and the shallow-clone reading.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-102, `24b162a4`) and its reviewer's own (accept: the change only adds a hold at the end of `held()`; no line of `authorize`, of the reading of the owner's yes or the spending approval, or of an order to start changed; four deliberate breaks of a scratch copy were each caught by the new tests). Decided: (1) `dev` is `refs/remotes/origin/dev` of the checkout that runs the queue, as last fetched or pushed, not the local branch: accepted, a local `dev` can hold merges GitHub does not have. (2) `add` takes such a job as held: accepted. (3) In a shallow clone a commit that the history at hand shows under `dev` is planned and only what it cannot show is held, which differs from the brief's words (hold everything): accepted knowingly, because a yes cannot come from missing history, and this cloud checkout is itself shallow. (4) Limits the documents name: a partial clone fetches a missing commit when asked (the script's text says nothing is fetched); an annotated tag's id passes as a commit `dev` holds; a local replace ref can make a commit count; the machine asks again in each case. (5) `sim_jobs.py` builds its queue without the new question, so its count of jobs the queue would hold leaves this hold out: given to TLS-194 with the file added to its paths.
+- 2026-12-30, code-reviewer: verdict accept for commit 7ac0fdc59b28e9a9ff90e40ed2dfcdb6889957e5: Review of the documents of TLS-190 at 7ac0fdc5: accept; the changed sentences in WORKFLOWS, how-to 07 and lock-states match scheduler.py and the limits were tried in made-up repositories; test_scheduler.py 76 OK, document checks clean; notes only.
+- 2026-12-30, orchestrator: The line above is the documents' reviewer's own, about what a writer (doc-keeper-61) wrote on the integration branch `t/w3i`. Merged as `79b15029` on the audit's branch with every file as reviewed (`scheduler.py` and its test as at `24b162a4`; docs/WORKFLOWS.md 'Jobs and locks', the how-to for a dry run and the page of lock states as at `7ac0fdc5`). On the merged state: test_scheduler 76 tests OK; the live queue's `status` and `plan --dry-run` read as before; reference pages 0 differ. The writer found, in a made-up repository, that an annotated tag's object id passes on the machine too (exit 0), so 'the machine asks again' does not hold for it: the document says so, and the refusal on both sides goes to TLS-149, which has both scripts in its paths. The script's own words 'nothing is fetched' (untrue in a partial clone) go there too. One sentence of the document that is easy to misread goes to DOC-031.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
