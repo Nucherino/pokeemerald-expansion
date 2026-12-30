@@ -369,6 +369,10 @@ million weighted tokens):
 
 ## 9. Blocked, and what unblocks it
 
+What waits for the owner's decision, each point with three options, is in `owner-questions.md` beside this file
+(written at 10:17 UTC; a point leaves it when it is answered). The rows below are what is blocked for another
+reason, or was.
+
 | What | Why | What unblocks it |
 |---|---|---|
 | The hook line in the setup script kept with the cloud environment (the last step of TLS-116; the ticket is complete for the repository) | a change of the stored environment is the owner's, asked in the product's own approval prompt; the orchestrator keeps that request for the end of the session, with the other decisions, so that the work does not wait on it | the owner's approval there; until then `docs/WORKFLOWS.md`, "Set up a machine", says that the stored script and the repository's copy differ by this line, and a new cloud machine comes up without the hook (a run of the checks there says so in its last line) |
