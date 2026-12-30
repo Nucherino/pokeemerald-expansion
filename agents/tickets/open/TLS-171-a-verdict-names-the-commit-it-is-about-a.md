@@ -3,7 +3,7 @@ id: TLS-171
 team: tools
 owner_team: engineering
 title: A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four
 evidence: agents/results/audit-dec30/audit/groups.json (the QA group's findings 2 and 6, the orchestrator group's finding 1); agents/results/audit-dec30/ledger.md, section 10 (06:30 UTC: the orchestrator recorded a reviewer's accept for a commit the reviewer had not seen); commit d203ebf7 (three lines of `agent_cost.py` changed after TLS-126 was closed, read by no reviewer)
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md, agents/orchestrator/reference.py, docs/ops/reference/ticket-states.md, docs/ops/reference/commands.md
-assignee: -
+assignee: coder-63
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check; python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,6 @@ for another commit than the one named, and `ticket.py check` lists closed ticket
 - 2026-12-30, orchestrator: paths set to 'agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md, agents/orchestrator/reference.py, docs/ops/reference/ticket-states.md, docs/ops/reference/commands.md' (it was 'agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md').
 - 2026-12-30, orchestrator: The change reaches `move`, whose text `agents/orchestrator/reference.py` holds a fingerprint of, and two pages that script writes: all three added to the paths before the approval (the pages are written by the script, never by hand).
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: Made exact before the build, in three points the Proposed change leaves open. (1) When does a verdict count for the commit a move names? When it names that commit, or when every file of the ticket's `paths` is the same, byte for byte, in both commits (git compares them). The audit's own way of working needs this: a reviewer reads the builder's commit in a worktree, the merge on the branch is another commit with the same files, and QA reads the merged state. A verdict for a commit whose files differ in the ticket's paths does not count. (2) `--commit` on `move ID review` and `move ID complete` is asked for as soon as the ticket's Log holds a verdict line in the fixed form; a ticket whose Log holds none moves as it does today, so the existing tests pass unchanged and tickets with free lines keep them. (3) The list of closed tickets whose files changed afterwards is printed by `check` after its usual lines, as notes: it changes neither the last line's form nor the exit code, and where the base cannot be read it says so in one line or prints nothing (the builder chooses and says which, so that the existing tests pass unchanged).
+- 2026-12-30, orchestrator: assignee set to 'coder-63' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
