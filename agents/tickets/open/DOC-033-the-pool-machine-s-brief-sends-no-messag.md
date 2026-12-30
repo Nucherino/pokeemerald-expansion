@@ -3,7 +3,7 @@ id: DOC-033
 team: docs
 owner_team: engineering
 title: The pool machine's brief sends no message: its branch is the report
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: DOC-030's Log (Dec 30): its first writer and its reviewer each named `
 depends_on: -
 paths: agents/orchestrator/WORKER.md, docs/WORKFLOWS.md
 assignee: doc-keeper-117
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_run_job
 tokens: 0
 ---
@@ -55,3 +55,10 @@ that a pool job has ended say the branch, not a message. No script and no test c
 - 2026-12-30, the orchestrator: proposed to approved. a document's correction that changes no rule (O27, O29): the pool machine's brief no longer asks for a message that does not arrive
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-117' (it was '-').
 - 2026-12-30, the orchestrator: approved to implementing.
+- 2026-12-30, doc-keeper-117: doc-keeper-117: Writer: points 1-5 written in WORKER.md and docs/WORKFLOWS.md (5 commits, last 1ee44bf7); docs and settings checks clean; test_run_job OK; test_scheduler 82 of 84, the 2 load failures the notes name. Not tried on a real machine.
+- 2026-12-30, code-reviewer: verdict fix for commit 1ee44bf79488f89a63d9c3aa7e8279e27a80229d: Review of DOC-033 at 1ee44bf7: fix. The five points hold and no path in WORKER.md sends a message; its sentence "The first real slot belongs to the validation round" is untrue since Dec 30 and is in the ticket's paths. Note: fleet_machine.md still asks for messages.
+- 2026-12-30, doc-keeper-118: Fix pass of DOC-033: the brief no longer says the first real slot is the validation round's (pool slots 1 to 5 have run jobs); the open players-job point names that round as where it is settled (121c1aba); checks pass.
+- 2026-12-30, code-reviewer: verdict accept for commit 121c1abad179884eedb1af62c369cf02f90203f9: Second look at DOC-033 at 121c1aba: accept. The untrue sentence on the first real slot is gone, the open point reads right against run_job.py and WORKFLOWS.md, only the two files changed, and all checks pass.
+- 2026-12-30, orchestrator: The four lines above are the agents' own: the writer (five points, one commit each; the orchestrator put its name before its line), the reviewer (fix: one sentence beside the rewritten ones was untrue since Dec 30, 'The first real slot belongs to the validation round'), a second writer that put it right, and the second look (accept at 121c1aba; 4 agents, 309,679 tokens). Merged onto the audit's branch as ONE commit (fa231e72): both files are the same as at the commit the second look read (compared). On the merged state: reference 0 differ, the documents check clean, the settings check's four lines 0 faults, the evidence check 0 changed or missing; the gate's list names no guard for the change. The orchestrator's decisions on the notes: (1) agents/players/fleet_machine.md still tells a machine with a players job to send a message, against this brief's 'never'; no players job is given to a slot today (the brief says so): a documents ticket of its own, with the next point; (2) the brief's step 4 does not say what the machine does when the push of `still-running.json` is refused (older than this ticket): the same follow-up; (3) two wordings that are slightly wide ('these words are all there is of the job' where `still-running.json` may already be on the branch; 'when its command is cut off there is not written here yet', which means a players job and can be read against step 5): kept for the last documents pass (DOC-018). This brief must be on `dev` before the one approved simulator job's run on a cloud machine.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
