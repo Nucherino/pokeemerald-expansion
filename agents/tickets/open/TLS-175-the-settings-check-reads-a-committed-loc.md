@@ -3,7 +3,7 @@ id: TLS-175
 team: tools
 owner_team: engineering
 title: The settings check reads a committed local settings file too
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -63,3 +63,5 @@ without the settings check failing.
 - 2026-12-30, orchestrator: The two lines above are the own lines of the reviewers of this ticket's documents (written by doc-keeper-57 on the integration branch; the first reviewer accepted the six tickets' documents as a whole and asked for one passage here to be put right, which is why its line is stored with `fix`; the second look is by a reviewer that wrote none of it). The first reviewer's one should-fix (the dated output block of the approvals page held a line that was not printed at that observation) was put right by doc-keeper-58, who chose a sentence over a second run: the block's lead-in now says that the line that starts `checked` is as the script prints it since TLS-175. The writer wrote the settings limit as what the rule does not read, not as how the product decides, and did not write `.claude/settings.local.json` as one path in the documents because the documents' check faults a path that does not exist. Merged on the audit's branch as `1de9bb32`: the code as its reviewer accepted it and the documents as accepted at `d192ace1`; reference --check 0 differ, docs_check 0 missing, check_config 0 faults on its three lines, the ticket check 0 faults and the evidence check 0 changed before the commit. After this merge every file outside the tickets and my own records is the same on the audit's branch as at `d192ace1` (git diff --stat names only those). The whole folder of the orchestrator's tests passed on the integration branch with all six fixes together (558 tests, at `a4ca1ef7`).
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as 1de9bb32; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: The move to `review` names `a5275e75` (TLS-138's merge, the next commit on the audit's branch) and not this ticket's own merge `1de9bb32`: this ticket's paths hold a page that TLS-138's documents also change, so only from `a5275e75` on are all its files what the second look accepted at `d192ace1`. The same was so for TLS-178.

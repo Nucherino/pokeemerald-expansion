@@ -3,7 +3,7 @@ id: TLS-178
 team: tools
 owner_team: engineering
 title: The seat probe counts a message once, and the cost script's opening text says what a row is
-status: testing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -61,3 +61,4 @@ A seat's cost is counted the way the whole count is, and the cost script's openi
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as f5b26da9; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: The move to `review` was refused once, rightly: this ticket's paths hold the generated page docs/ops/reference/commands.md, which on the integration branch (the documents' reviewed commit `4d6f103d`) already holds TLS-138's new usage line, and on the audit's branch does not until TLS-138 is merged. The ticket stays in `testing` until then and moves on with the commit that holds both.
+- 2026-12-30, orchestrator: testing to review.
