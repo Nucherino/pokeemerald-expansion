@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (278)
+## Complete (279)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -36,6 +36,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-106](archive/TLS-106-the-balanced-draw-of-players-and-a-diges.md) | tools | engineering | The balanced draw of players, and a digest of interview answers proven on round 4 | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-110](archive/TLS-110-the-launcher-reads-a-draw-and-writes-eac.md) | tools | engineering | The launcher reads a draw and writes each game's facts | normal | 1 | normal |  | coder-10 | code-reviewer |
 | [TLS-111](archive/TLS-111-simulator-results-are-collected-from-a-m.md) | tools | engineering | Simulator results are collected from a machine's branch | normal | 1 | small |  | coder-5 | code-reviewer |
+| [TLS-119](archive/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  | coder-24 | code-reviewer |
 | [TLS-123](archive/TLS-123-the-board-shows-what-is-open.md) | tools | engineering | The board shows what is open | normal | 1 | small |  | coder-7 | code-reviewer |
 | [TLS-124](archive/TLS-124-the-ticket-tool-s-check-finds-what-its-m.md) | tools | engineering | The ticket tool's check finds what its moves refuse | normal | 1 | normal |  | coder-11 | code-reviewer |
 | [TLS-125](archive/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 | code-reviewer |

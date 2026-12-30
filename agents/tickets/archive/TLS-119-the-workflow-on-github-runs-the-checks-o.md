@@ -3,7 +3,7 @@ id: TLS-119
 team: tools
 owner_team: engineering
 title: The workflow on GitHub runs the checks of the routing table
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -47,6 +47,7 @@ machine fails as soon as the table and the workflow part ways.
   with the merge.
 
 ## Decided
+2026-12-30: complete. QA's second look found the merged workflow and its hardened test ready, with no must-fix; the workflow itself has not run on GitHub, which is the owner's to turn on; the should-fix on non-ASCII spaces goes to a follow-up ticket
 
 
 ## Log
@@ -68,3 +69,6 @@ machine fails as soon as the table and the workflow part ways.
 - 2026-12-30, orchestrator: The line above is the reviewer's own, on 6a20028b. Its report also says: only test_ci.py changed and ci.yml is the same blob as at 84a4281d; 15 tests OK; its own edits were named (a step between checks, a step's env, if: always() on a job, a removed matrix entry, persist-credentials, ref, a check's option, defaults, a new job, artifact retention, cancel-in-progress, a timeout, reordered checks, a comment inside run); a full-line comment, a blank line in run and a reordered matrix pass, all harmless; a new check needs the table, the step and the test's own EXPECTED. Not checked by the reviewer: the builder's 28 edits, docs_check, check_config, the whole folder, a run on GitHub. Merged into the audit's branch as 3352bc17 with the sentence for docs/WORKFLOWS.md, its list of exceptions as the reviewer worded it; on the merged state: test_ci 15 OK, docs_check 69 documents 0/0, reference --check 0 differ, check_config 0 faults.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA second look at d5f322e7: ready; every edit QA got through before now fails with a reason, `ci.yml` is unchanged; left: non-ASCII spaces can hide `|| true` where PyYAML is missing.
+- 2026-12-30, orchestrator: The line above is QA's own, on the merged 3352bc17 read in a checkout of its own. Its report also says: no must-fix; all edits of its first report fail with a reason that names the line, step, block or file; eight more of its own fail too (restore-keys, fail-on-cache-miss, submodules, environment, container, || true on the sets verdict and the release build, a second YAML document, ci.yml as a link); a comment in the types list and CRLF pass, harmless; test_ci 15 OK, docs_check, check_config and reference --check pass. Should-fix, for a follow-up ticket: a line of U+3000 or U+2003 and then '# || true' under a check counts as a comment in the test where PyYAML is missing, and bash would then end with 0 on a failure. Notes: the comment exception of docs/WORKFLOWS.md holds for whole-line comments only (an end-of-line comment fails the test, the safe side). Not checked: anything on GitHub, make, emulators, the whole folder.
+- 2026-12-30, orchestrator: review to complete. QA's second look found the merged workflow and its hardened test ready, with no must-fix; the workflow itself has not run on GitHub, which is the owner's to turn on; the should-fix on non-ASCII spaces goes to a follow-up ticket
