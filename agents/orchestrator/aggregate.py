@@ -74,7 +74,7 @@ none. An interviewer's row names no round either: one from before the round's fi
 one from more than CALL_MINUTES after the last recorded end of its machine's games (of all the round's games, for a
 machine with no players' row). Where one of those games records no end, the row is counted and a gap says so. A row
 of either table that is not whole (cut short: no newline after it, or not the header's number of fields) is in no
-total and is named. No file records a caretaker's tokens: they are `unknown`. A game no machine has a row for is counted from this
+total and is named. A game no machine has a row for is counted from this
 checkout's table, under the machine `unknown`. One row on several machines is counted under them together, once, or as
 often as the one of them that holds a call most often holds it; a run for which the machines' rows give different
 `ktokens`, or that one machine names twice, is counted nowhere (rows that differ only in other columns count once).
@@ -84,6 +84,22 @@ longer name than the file system allows is refused before anything is copied. A 
 and whatever is left out are gaps; none of them changes `complete`, `comparable` or --check's exit code. A round with
 no `machines`, no rows from a branch and no game that records a fact of its own has no `tokens`: it was stored
 before they were collected.
+
+The tokens of caretakers (the session that looks after one cloud machine) are in caretakers.json in the round's folder,
+which the orchestrator writes by hand when it ends each machine's session; --from-branch takes none. It is a list of
+rows, one a session: `machine`, `family` (haiku, sonnet, opus or fable), the session's usage in whole tokens
+(`input_tokens`, `cache_creation_input_tokens`, `cache_read_input_tokens`, `output_tokens`), `dollars` and `day` (the
+session's own estimate, not a bill, which is in no total, and the day it was read). A row is to hold no session's id,
+title or name, and is weighed as agent_cost.py weighs. `machine` is the machine's branch or its pool slot (3 or
+"slot-3"). A slot's number stands for the one branch of the round that ends in -slot-3; a slot that only a job's record
+names may be written as such a branch too.
+`caretakers` is the rows' sum, and `total_with_caretakers` the total with it, only where the file is a list of whole
+rows, every machine of the round that the stored files name (round.json's, one that sent token rows, the slot of each
+try of a job) has a row, and no machine is left that cannot be named (a job with no record or a try with no slot, games
+in a round with no `machines`, a token file that cannot be read). Otherwise both are `unknown`, and a gap says why. The
+total is `unknown` too where the round plans games and no token of a player or an interviewer is counted. Like the other
+token gaps, these change no verdict and no exit code. A round without the file has `caretakers` `unknown`, and no
+`total_with_caretakers`.
 """
 import argparse
 import csv
@@ -96,6 +112,9 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # tests/tools_check.py loads this script by its path
+import agent_cost  # noqa: E402  (the weights of the four counts, and nothing runs on import)
 
 REPO = Path(__file__).resolve().parents[2]
 ROUNDS = "agents/results/rounds"
@@ -116,6 +135,7 @@ SHA = r"[0-9a-f]{40}"
 TOKENS = {"players": "agents/results/playthrough_runs.csv", "interviewers": "agents/results/interview_cost.csv"}  # as a machine's branch holds them
 INTERVIEW = ("time", "runs", "tokens", "dollars")  # the columns interview.py writes
 FAMILIES = ("haiku", "sonnet", "opus", "fable")
+CARETAKERS = "caretakers.json"  # in the round's folder
 CALL_MINUTES = 10  # interview.py writes a call's row once it has answered, and gives it this long
 
 
@@ -466,13 +486,78 @@ def family(model) -> str:
     return next((name for name in FAMILIES if name in str(model).lower()), UNKNOWN)
 
 
-def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) -> tuple[dict | None, list[str]]:
+def slot_in(name: str) -> int | None:
+    """The slot a machine's name says: 3 for "3", "slot-3" and a branch that ends in -slot-3; None for another name."""
+    found = re.fullmatch(r"(?:(?:.*[/_-])?slot[ -]?)?([1-9][0-9]{0,2})", name)
+    return int(found.group(1)) if found else None
+
+
+def caretaker_machine(said, branches: list[str]) -> str | None:
+    """The machine a caretaker's row names, under the name the round knows it by; None where it names none."""
+    said = str(said) if type(said) is int and 0 < said < 1000 else said
+    if isinstance(said, str) and machine_name(said) in branches:  # whatever a branch's name holds
+        return machine_name(said)
+    if not isinstance(said, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._/ -]{0,99}", said):
+        return None
+    name = machine_name(said)
+    slot = slot_in(name)
+    if slot is None:
+        return name
+    of_slot = [branch for branch in branches if slot_in(branch) == slot]
+    if not of_slot:
+        return f"slot-{slot}"  # as the slot of a job's record is named
+    return of_slot[0] if len(of_slot) == 1 and re.fullmatch(r"(?:slot[ -]?)?[0-9]+", name) else name  # another branch is another machine
+
+
+def caretaker_rows(path: Path, branches: list[str]) -> tuple[list[tuple[str, str, int]] | None, list[str], set[str | None]]:
+    """((machine, family, weighted tokens) of each whole row of the caretakers' file, the gaps about the file and its
+    rows, the machines of the rows that are in no total; None among them for one whose machine cannot be told). The
+    first is None where the file is no list of rows."""
+    try:
+        assert path.is_file()
+        rows = json.loads(path.read_bytes())
+        assert isinstance(rows, list)
+    except (OSError, ValueError, AssertionError, RecursionError):
+        return None, [f"{CARETAKERS} cannot be read as a list of rows: the caretakers' tokens are unknown"], {None}
+    counted, gaps, spoiled, seen = [], [], set(), {}
+    for place, row in enumerate(rows, 1):
+        if not isinstance(row, dict):
+            gaps.append(f"{CARETAKERS}, row {place} is no object: it is in no total")
+            spoiled.add(None)
+            continue
+        machine = caretaker_machine(row.get("machine"), branches)
+        where = f"{CARETAKERS}, row {place}" + (f" ({machine})" if machine else "")
+        counts = {kind: row.get(kind) for kind in agent_cost.KINDS}
+        why = [] if machine else ["names no machine"]
+        if wrong := [kind for kind, value in counts.items() if type(value) is not int or not 0 <= value < 10 ** 15]:
+            why.append(f"holds no whole number of tokens as {', '.join(wrong)}")
+        elif not any(counts.values()):
+            why.append("holds 0 tokens of every kind, and a session that ran used some")
+        if why:
+            gaps.append(f"{where} {' and '.join(why)}: it is in no total")
+            spoiled.add(machine)
+            continue
+        model = row.get("family") if row.get("family") in FAMILIES else UNKNOWN
+        key = (machine, model, *counts.values())
+        if key in seen:
+            gaps.append(f"{where} is row {seen[key]} again (the same machine, family and counts): counted once")
+            continue
+        seen[key] = place
+        if model == UNKNOWN:
+            gaps.append(f"{where} names none of the families {', '.join(FAMILIES)}: counted under unknown")
+        counted.append((machine, model, agent_cost.weighted(counts)))
+    return counted, gaps, spoiled
+
+
+def tokens_of(description: dict, folder: Path, root: Path, games: list[dict], jobs: list[dict]) -> tuple[dict | None, list[str]]:
     """(the round's tokens for each machine and model family, the gaps about them), from the rows kept in the round's
     folder; (None, []) for a round that was stored before they were collected (see above)."""
     files = sorted((folder / "tokens").glob("*.json"))
-    if "machines" not in description and not files and all(game[fact] == UNKNOWN for game in games for fact in PER_GAME):
+    theirs = os.path.lexists(folder / CARETAKERS)  # the round has a caretakers' file, whole or not
+    if "machines" not in description and not files and not theirs and all(game[fact] == UNKNOWN for game in games for fact in PER_GAME):
         return None, []
     held, broken, gaps = {}, {}, []  # machine -> kind -> its rows; machine -> its rows that are not whole
+    lost = False  # a token file cannot be read: its machine may be named nowhere else
     for path in files:
         try:
             data = json.loads(path.read_text())
@@ -483,6 +568,7 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
             broken[data["branch"]] = [str(where) for where in unreadable]
         except (OSError, ValueError, KeyError, TypeError, AssertionError, RecursionError):
             gaps.append(f"tokens/{path.name} cannot be read: its rows are in no total")
+            lost = True
     if "machines" not in description:
         gaps.append("round.json names no `machines`, the branches the round's players ran on: a machine that sent no rows cannot be named")
     counted, shared, repeated = [], {}, {}  # (kind, machine, family, tokens); machines -> rows they all hold, once or more often
@@ -590,7 +676,33 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
         gaps.append(f"{unbounded} interviewers' rows are counted though a game they could be about records no end: a later round's call cannot be told from this one's")
     if loose := [row for row in local["interviewers"] if tuple(str(row.get(c)) for c in INTERVIEW) not in calls and str(row.get("time")) >= first]:
         gaps.append(f"{len(loose)} rows of {TOKENS['interviewers']} here are on no collected branch: they name no machine, and are not counted")
-    gaps.append("the caretakers' tokens are recorded in no file: they are unknown, and in no total")
+    caretakers, spoiled = UNKNOWN, set()
+    if not theirs:
+        gaps.append("the caretakers' tokens are recorded in no file: they are unknown, and in no total")
+    else:
+        rows, said, spoiled = caretaker_rows(folder / CARETAKERS, machines)
+        gaps += said
+        counted += [("caretakers", *row) for row in rows or []]
+        tries = [(job["id"], one["slot"]) for job in jobs for one in job["tries"]]
+        slots = {slot for _, slot in tries if type(slot) is int and slot > 0}
+        needed = {*machines, *(f"slot-{slot}" for slot in slots if not any(slot_in(machine) == slot for machine in machines))}
+        named = {machine for machine, *_ in rows or []}
+        nameless = dict.fromkeys([job["id"] for job in jobs if job["state"] == "missing"]
+                                 + [job for job, slot in tries if slot != "here" and not (type(slot) is int and slot > 0)])
+        why = []  # why the rows' sum is not the round's
+        if rows is not None and (silent := sorted(needed - named - spoiled)):
+            why.append(f"{CARETAKERS} has no row for these machines of the round: {', '.join(silent)}")
+        if nameless:
+            why.append(f"{len(nameless)} jobs have no record that says on which machine each try ran: {', '.join(list(nameless)[:5])}")
+        if description.get("games") and "machines" not in description:
+            why.append("round.json names no `machines`, so it cannot be told that every machine has a row")
+        if lost:
+            why.append("a token file cannot be read, so it cannot be told that every machine has a row")
+        if rows == [] and not (why or spoiled):
+            why.append(f"{CARETAKERS} holds no row")
+        gaps += [f"the caretakers' tokens are unknown: {reason}" for reason in why]
+        if unnamed := sorted(named - needed):
+            gaps.append(f"{CARETAKERS} has rows for machines the round's files do not name, counted with the others: {', '.join(unnamed)}")
 
     def by_family(kind: str, machine: str | None = None) -> dict | str:
         total = {}
@@ -599,10 +711,24 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
                 total[model] = total.get(model, 0) + tokens
         return dict(sorted(total.items())) or UNKNOWN
 
+    kinds = [*TOKENS, *(["caretakers"] if theirs else [])]
+    without_them = [tokens for kind, *_, tokens in counted if kind != "caretakers"]
+    total = sum(without_them) if without_them else UNKNOWN
+    with_them = {}
+    if theirs:
+        if not (why or spoiled):
+            caretakers = by_family("caretakers")
+        short = caretakers == UNKNOWN or total == UNKNOWN and bool(description.get("games"))  # a round of jobs has no players
+        with_them = {"total_with_caretakers": UNKNOWN if short else sum(caretakers.values()) + (0 if total == UNKNOWN else total)}
+
+    def share(kind: str, machine: str) -> dict | str:
+        """One machine's; a caretaker's is unknown where a row that is in no total is, or may be, its own."""
+        return UNKNOWN if kind == "caretakers" and spoiled & {machine, None} else by_family(kind, machine)
+
     return {"unit": "weighted tokens (input 1, cache writes 1.25, cache reads 0.1, output 5), by model family; a players' row holds thousands",
-            "players": by_family("players"), "interviewers": by_family("interviewers"), "caretakers": UNKNOWN,
-            "total_without_caretakers": sum(tokens for *_, tokens in counted) if counted else UNKNOWN,
-            "machines": {machine: {kind: by_family(kind, machine) for kind in TOKENS}
+            "players": by_family("players"), "interviewers": by_family("interviewers"), "caretakers": caretakers,
+            "total_without_caretakers": total, **with_them,
+            "machines": {machine: {kind: share(kind, machine) for kind in kinds}
                          for machine in sorted({*machines, *(owner for _, owner, *_ in counted)})}}, gaps
 
 
@@ -640,7 +766,7 @@ def collect(round_id: str, root: Path = REPO, *, differs: list[str] = ()) -> dic
         gaps.append(f"{len(no_report)} games have no row in agents/results/playthrough_runs.csv: {', '.join(no_report[:5])}")
     another_rom = other_roms(jobs, job_roms)
     gaps += another_rom + setting_gaps(jobs) + unshown
-    tokens, token_gaps = tokens_of(description, folder, root, games)
+    tokens, token_gaps = tokens_of(description, folder, root, games, jobs)
     gaps += token_gaps
     commits, roms = ({row[fact] if is_hash(row[fact]) else UNKNOWN for _, row in compared} for fact in HASHES)
     own = {fact: recorded[fact] if is_hash(recorded[fact]) else UNKNOWN for fact in HASHES}  # the round's, as far as it can be compared
@@ -826,7 +952,7 @@ def summary(manifest: dict) -> list[str]:
     if "tokens" in manifest:
         said = lambda part: part if part == UNKNOWN else f"{sum(part.values())} ({', '.join(f'{name} {n}' for name, n in part.items())})"  # noqa: E731
         tokens = manifest["tokens"]
-        lines.append(f"tokens (weighted): players {said(tokens['players'])}; interviewers {said(tokens['interviewers'])}; caretakers {tokens['caretakers']}")
+        lines.append(f"tokens (weighted): players {said(tokens['players'])}; interviewers {said(tokens['interviewers'])}; caretakers {said(tokens['caretakers'])}")
     lines += [f"MISSING game: {name}" for name in manifest["missing"]["games"]] + [f"MISSING job: {name} has no record" for name in manifest["missing"]["jobs"]]
     lines += [f"FAILED game: {g['name']}: " + (f"without {', '.join(g['files']['missing'])}" if g["files"]["missing"] else f"its state is {g['state']}, not done")
               for g in manifest["games"] if g["name"] in manifest["failed"]["games"]]

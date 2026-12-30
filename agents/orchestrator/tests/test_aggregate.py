@@ -1195,6 +1195,185 @@ class MadeUp(unittest.TestCase):
         self.assertEqual(aggregate.from_branch("r9", "slot-4", self.root), ["slot-4: nothing new (1 records that are here already)"])
         self.assertEqual(aggregate.from_branch("r9", "main", self.root), ["main: no record of the round r9"])
 
+    # -- the caretakers' file --------------------------------------------------------------------------------------
+
+    def caretakers(self, *rows) -> None:
+        self.round.mkdir(parents=True, exist_ok=True)
+        (self.round / "caretakers.json").write_text(json.dumps(list(rows)))
+
+    def about_caretakers(self) -> tuple[object, list[str]]:
+        """(the manifest's `caretakers`, the gaps that speak of them)."""
+        m = aggregate.collect("r9", self.root)
+        return m["tokens"]["caretakers"], [gap for gap in m["gaps"] if "caretaker" in gap]
+
+    def pool_round(self) -> None:
+        """A round of two jobs on the pool's slots 3 and 4: round.json names no machine."""
+        self.describe(games={}, jobs=["sim-fire", "sim-water"], machines=[])
+        self.record("sim-fire", 1, "done")
+        self.record("sim-water", 1, "done", slot=4)
+
+    NO_FILE = "the caretakers' tokens are recorded in no file: they are unknown, and in no total"
+    NO_ROW = "the caretakers' tokens are unknown: caretakers.json has no row for these machines of the round: "
+
+    def test_a_caretakers_row_for_every_machine_gives_their_sum_and_one_machine_without_gives_unknown(self) -> None:
+        self.pool_round()
+        before = aggregate.collect("r9", self.root)
+        self.assertEqual(before["tokens"], {"unit": before["tokens"]["unit"], "players": "unknown", "interviewers": "unknown", "caretakers": "unknown",
+                                            "total_without_caretakers": "unknown", "machines": {}})  # without the file: as it read before there was one
+        self.assertIn(self.NO_FILE, before["gaps"])
+        # 1000 + 1.25 * 2000 + 0.1 * 30000 + 5 * 400 = 8500
+        self.caretakers(caretaker("claude/pool-slot-3"), caretaker(4, "sonnet", output_tokens=1000, dollars=1.5, day="2027-01-05"))
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual({key: value for key, value in m["tokens"].items() if key != "unit"}, {
+            "players": "unknown", "interviewers": "unknown", "caretakers": {"haiku": 8500, "sonnet": 11500},
+            "total_without_caretakers": "unknown", "total_with_caretakers": 20000,
+            "machines": {"slot-3": {"players": "unknown", "interviewers": "unknown", "caretakers": {"haiku": 8500}},
+                         "slot-4": {"players": "unknown", "interviewers": "unknown", "caretakers": {"sonnet": 11500}}}})
+        self.assertEqual([gap for gap in m["gaps"] if "caretaker" in gap], [])
+        self.assertIn("tokens (weighted): players unknown; interviewers unknown; caretakers 20000 (haiku 8500, sonnet 11500)", aggregate.summary(m))
+        self.assertEqual((m["complete"], m["comparable"], self.check()), ("yes", "yes", 0))
+        self.caretakers(caretaker("slot-3"))
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["tokens"]["caretakers"], m["tokens"]["total_with_caretakers"], self.about_caretakers()[1]), ("unknown", "unknown", [self.NO_ROW + "slot-4"]))
+        self.assertEqual((m["complete"], m["comparable"], self.check()), ("yes", "yes", 0))
+
+    def test_the_caretakers_stand_in_the_total_of_a_players_round(self) -> None:
+        self.four_games(machines=["slot-3", "origin/play-slot-4"])
+        fire, water, grass, ice = self.FOUR
+        self.rows_of("slot-3", players=[(fire, "100"), (water, "20")])
+        self.rows_of("play-slot-4", players=[(grass, "3"), (ice, "1")])
+        self.caretakers(caretaker("slot-3"), caretaker(4))  # a slot's number is the branch that ends in it
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["tokens"]["caretakers"], m["tokens"]["total_without_caretakers"], m["tokens"]["total_with_caretakers"]), ({"haiku": 17000}, 124000, 141000))
+        self.assertEqual(m["tokens"]["machines"]["play-slot-4"]["caretakers"], {"haiku": 8500})
+        self.caretakers(caretaker("slot-3"))
+        self.assertEqual(self.about_caretakers(), ("unknown", [self.NO_ROW + "play-slot-4"]))
+        self.caretakers(caretaker("slot-3"), caretaker("claude/check-slot-4"))  # another branch is another machine
+        self.assertEqual(self.about_caretakers(), ("unknown", [self.NO_ROW + "play-slot-4",
+                                                               "caretakers.json has rows for machines the round's files do not name, counted with the others: claude/check-slot-4"]))
+        shutil.rmtree(self.round / "tokens")  # no player's row arrived: the caretakers alone are no total of the round
+        self.caretakers(caretaker("slot-3"), caretaker(4))
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["tokens"]["caretakers"], m["tokens"]["total_with_caretakers"]), ({"haiku": 17000}, "unknown"))
+
+    def test_a_slot_is_one_machine_however_a_row_writes_it(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"], machines=[])
+        self.record("sim-fire", 1, "done")
+        for machine in (3, "3", "slot 3", "slot-3", "claude/pool-slot-3", "origin/claude/pool-slot-3"):
+            with self.subTest(machine=machine):
+                self.caretakers(caretaker(machine))
+                self.assertEqual(self.about_caretakers(), ({"haiku": 8500}, []))
+
+    def test_every_try_of_a_job_names_a_machine_that_needs_a_row(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"], machines=[])
+        self.record("sim-fire", 1, "failed", slot=5)
+        self.record("sim-fire", 2, "done")
+        self.caretakers(caretaker(3))
+        self.assertEqual(self.about_caretakers(), ("unknown", [self.NO_ROW + "slot-5"]))
+        self.caretakers(caretaker(3), caretaker(5))
+        self.assertEqual(self.about_caretakers(), ({"haiku": 17000}, []))
+        self.record("sim-fire", 1, "done", slot="here")  # this machine has no caretaker
+        self.assertEqual(self.about_caretakers()[1], ["caretakers.json has rows for machines the round's files do not name, counted with the others: slot-5"])
+        self.assertEqual(self.about_caretakers()[0], {"haiku": 17000})
+
+    def test_a_machine_that_cannot_be_named_leaves_the_caretakers_unknown(self) -> None:
+        nameless = "the caretakers' tokens are unknown: 1 jobs have no record that says on which machine each try ran: sim-fire"
+        self.describe(games={}, jobs=["sim-fire"], machines=[])
+        self.caretakers(caretaker(3))
+        unnamed = "caretakers.json has rows for machines the round's files do not name, counted with the others: slot-3"
+        self.assertEqual(self.about_caretakers(), ("unknown", [nameless, unnamed]))  # no record
+        for slot in (None, "3", 0, True):
+            with self.subTest(slot=slot):
+                self.record("sim-fire", 1, "done", slot=slot)
+                self.assertEqual(self.about_caretakers(), ("unknown", [nameless, unnamed]))
+        self.record("sim-fire", 1, "done")
+        self.assertEqual(self.about_caretakers(), ({"haiku": 8500}, []))
+        (self.round / "tokens").mkdir()
+        (self.round / "tokens/slot-4.json").write_text("{")
+        self.assertEqual(self.about_caretakers(), ("unknown", ["the caretakers' tokens are unknown: a token file cannot be read, so it cannot be told that every machine has a row"]))
+        self.four_games()  # games, and no `machines`; the round had no tokens at all without the file
+        shutil.rmtree(self.round / "tokens")
+        shutil.rmtree(self.round / "jobs")
+        self.assertEqual(self.about_caretakers(), ("unknown", ["the caretakers' tokens are unknown: round.json names no `machines`, so it cannot be told that every machine has a row",
+                                                               unnamed]))
+        self.assertEqual(aggregate.collect("r9", self.root)["tokens"]["total_with_caretakers"], "unknown")
+
+    def test_a_caretakers_file_that_cannot_be_read_is_one_gap_and_no_traceback(self) -> None:
+        self.pool_round()
+        path = self.round / "caretakers.json"
+        gap = "caretakers.json cannot be read as a list of rows: the caretakers' tokens are unknown"
+
+        def held(data: bytes) -> None:
+            path.write_bytes(data)
+
+        for name, make in (("no JSON", lambda: held(b"{")), ("no text", lambda: held(b"\xff")), ("an object", lambda: held(b"{}")), ("a number", lambda: held(b"7")),
+                           ("too deep", lambda: held(b"[" * 200000)), ("a folder", path.mkdir), ("a link to nothing", lambda: path.symlink_to("not-there"))):
+            with self.subTest(name):
+                make()
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["tokens"]["caretakers"], m["tokens"]["total_with_caretakers"], self.about_caretakers()[1]), ("unknown", "unknown", [gap]))
+                self.assertEqual((m["complete"], m["comparable"], self.check()), ("yes", "yes", 0))
+                path.rmdir() if path.is_dir() else path.unlink()
+        path.write_bytes(b"\xef\xbb\xbf" + json.dumps([caretaker(3), caretaker(4)]).encode())  # a byte-order mark is read
+        self.assertEqual(self.about_caretakers(), ({"haiku": 17000}, []))
+
+    def test_a_caretakers_row_that_is_not_whole_is_named_and_the_sum_is_unknown(self) -> None:
+        self.pool_round()
+        short = caretaker(4)
+        del short["output_tokens"]
+        no_number = "caretakers.json, row 3 (slot-4) holds no whole number of tokens as "
+        cases = [(7, "caretakers.json, row 3 is no object: it is in no total"),
+                 (short, no_number + "output_tokens: it is in no total"),
+                 (caretaker(4, input_tokens=-1), no_number + "input_tokens: it is in no total"),
+                 (caretaker(4, input_tokens=1.5), no_number + "input_tokens: it is in no total"),
+                 (caretaker(4, input_tokens="1000"), no_number + "input_tokens: it is in no total"),
+                 (caretaker(4, input_tokens="9" * 100000), no_number + "input_tokens: it is in no total"),
+                 (caretaker(4, input_tokens=True), no_number + "input_tokens: it is in no total"),
+                 (caretaker(4, input_tokens=10 ** 30), no_number + "input_tokens: it is in no total"),
+                 (caretaker(4, input_tokens=None, output_tokens=float("nan")), no_number + "input_tokens, output_tokens: it is in no total"),
+                 (caretaker(4, input_tokens=0, cache_creation_input_tokens=0, cache_read_input_tokens=0, output_tokens=0),
+                  "caretakers.json, row 3 (slot-4) holds 0 tokens of every kind, and a session that ran used some: it is in no total"),
+                 *((caretaker(machine), "caretakers.json, row 3 names no machine: it is in no total") for machine in (None, "", [], True, -4, 10 ** 30, "x" * 101, "a\nb"))]
+        for bad, gap in cases:
+            with self.subTest(bad=str(bad)[:200]):
+                self.caretakers(caretaker(3), caretaker(4), bad)  # slot 4 has a whole row too: its sum would leave this one out
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["tokens"]["caretakers"], m["tokens"]["total_with_caretakers"], self.about_caretakers()[1]), ("unknown", "unknown", [gap]))
+                self.assertEqual(m["tokens"]["machines"]["slot-4"]["caretakers"], "unknown")
+                self.assertEqual((m["complete"], m["comparable"], self.check()), ("yes", "yes", 0))
+        self.caretakers(caretaker(3), caretaker(4, output_tokens="x"))  # the one row of its machine: one line, not a second for "no row"
+        self.assertEqual(self.about_caretakers()[1], ["caretakers.json, row 2 (slot-4) holds no whole number of tokens as output_tokens: it is in no total"])
+        self.assertEqual(aggregate.collect("r9", self.root)["tokens"]["machines"]["slot-3"]["caretakers"], {"haiku": 8500})
+
+    def test_two_caretakers_of_one_machine_count_and_one_row_twice_counts_once(self) -> None:
+        self.pool_round()
+        second = caretaker(3, output_tokens=0, extra="kept out")
+        self.caretakers(caretaker(3), second, caretaker(4), caretaker("slot-3"))
+        self.assertEqual(self.about_caretakers(), ({"haiku": 8500 + 6500 + 8500},
+                                                   ["caretakers.json, row 4 (slot-3) is row 1 again (the same machine, family and counts): counted once"]))
+
+    def test_a_family_that_is_not_one_of_the_four_counts_under_unknown(self) -> None:
+        self.pool_round()
+        for said in ("gpt", "claude-haiku-9", "", None, ["haiku"]):
+            with self.subTest(said=said):
+                self.caretakers(caretaker(3, said), caretaker(4))
+                self.assertEqual(self.about_caretakers(), ({"haiku": 8500, "unknown": 8500},
+                                                           ["caretakers.json, row 1 (slot-3) names none of the families haiku, sonnet, opus, fable: counted under unknown"]))
+
+    def test_an_empty_caretakers_file_is_unknown(self) -> None:
+        self.pool_round()
+        self.caretakers()
+        self.assertEqual(self.about_caretakers(), ("unknown", [self.NO_ROW + "slot-3, slot-4"]))
+        shutil.rmtree(self.round / "jobs")
+        self.describe(games={}, jobs=[], machines=[])
+        self.assertEqual(self.about_caretakers(), ("unknown", ["the caretakers' tokens are unknown: caretakers.json holds no row"]))
+
+
+def caretaker(machine, family="haiku", **counts) -> dict:
+    """A row of the caretakers' file, of 8500 weighted tokens unless a count is given."""
+    return {"machine": machine, "family": family, "input_tokens": 1000, "cache_creation_input_tokens": 2000, "cache_read_input_tokens": 30000,
+            "output_tokens": 400, **counts}
+
 
 if __name__ == "__main__":
     unittest.main()

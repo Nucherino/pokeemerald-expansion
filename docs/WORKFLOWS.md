@@ -129,6 +129,10 @@ may differ. For any other, once `dev` holds the candidate's version, the check t
 prints `changed: PATH (in the working tree and in the last commit)`. After the push, the evidence check is red in
 every worktree that is behind `dev`, until it takes `dev` in: the records that `dev` has gained are missing there.
 
+Before it ends or archives a check machine's session, at whatever point of this order, the orchestrator adds the
+session's row to the round's `caretakers.json` ("A round's evidence"). A check's round has no `round.json`, and
+without one `aggregate.py` does not read the row.
+
 The first run on real machines is one machine, then the others (the owner's yes of Dec 30: "one, then five"). No
 script holds this; it is the orchestrator's duty. Step 2's `scheduler.py plan` prints a START line for every slot:
 only the one for slot 1 is followed. When machine 1's branch holds its record, do step 6's fetch and `collect` with
@@ -794,7 +798,9 @@ plans. The file starts nothing.
     does (`done`: state done with exit code 0; `failed`: failed, lock-timeout or timed-out). For a job of this
     machine the record's slot is `here`. Its times are not compared, and the script reads the file it is given:
     that it is the one the machine pushed is the orchestrator's doing. `slot-lost` needs `--session-ended`, and
-    so does any event without a record. No session has been kept for a second job on a real machine yet (Dec 30);
+    so does any event without a record. No session has been kept for a second job on a real machine yet (Dec 30).
+    Before it ends or archives a machine's session, the orchestrator adds the session's row to the round's
+    `caretakers.json` ("A round's evidence"); the queue does not check that;
   - a job that is not wanted any more is withdrawn: `event withdrawn --job ID --reason TEXT` takes one that waits,
     is assigned or is stopped, or whose entry is not whole. It refuses one that is running, done or already
     withdrawn, an id that two entries have, a reason with a line break, `--slot`, and an entry whose history is not
@@ -975,15 +981,47 @@ is that of the model its `status.json` records; an interviewer's row names no mo
 - A row that is not whole (no newline after it, or not the header's number of fields), or that holds no whole
   number of tokens, is in no total.
 
-Gaps name each machine without players' or without interviewers' rows, say what is left out, and say that no file
-records the caretakers' tokens. None of these gaps changes `complete`, `comparable` or the exit code of
-`--check`. A round whose `round.json` lists no `machines`, that has no token file and whose games record no fact
-of their own (round 4) has no `tokens`.
+Gaps name each machine without players' or without interviewers' rows and say what is left out. None of these gaps
+changes `complete`, `comparable` or the exit code of `--check`. A round whose `round.json` lists no `machines`,
+that has no token file and no `caretakers.json`, and whose games record no fact of their own (round 4) has no
+`tokens`.
 
 Limits: `interview.py` writes the machine's local time and a game records UTC, so on a machine that is not set to
 UTC both time bounds are off by the difference. A table cut just after a newline reads as whole: a game lost that
 way still shows in a gap, an interviewer's row lost that way does not. An interviewer's row that one branch holds
 twice is counted twice.
+
+**The caretakers' tokens.** A caretaker is the session that looks after one cloud machine. When the orchestrator
+ends or archives that session, it reads the session's usage and adds a row to the round's `caretakers.json`. It
+does so by hand: no script writes the file, and `--from-branch` takes none. The file is a list, one row a session:
+
+- `machine`: the branch as `round.json` names it, or the pool slot (3 or `slot-3`). A slot stands for the one
+  branch of the round that ends in `-slot-3`. Where `round.json` itself says `slot-3`, write that: a full branch
+  would count as a second machine. Nothing but the branch or the slot goes here, because the word is copied into
+  the manifest. No key holds a session's id, title or name.
+- `family`: `haiku`, `sonnet`, `opus` or `fable`.
+- `input_tokens`, `cache_creation_input_tokens`, `cache_read_input_tokens`, `output_tokens`: whole tokens, not
+  thousands.
+- `dollars` and `day`: the session's own estimate, not a bill, and the day it was read. `aggregate.py` reads
+  neither.
+
+The rows are weighed as the manifest's `unit` says. `caretakers` is their sum by model family, and
+`total_with_caretakers` that sum with `total_without_caretakers`, only where all of this holds:
+
+- the file is a list with at least one row, and every row is whole: it names a machine and holds the four counts
+  as whole numbers, not all 0;
+- every machine that the round's files name has a row: those of `round.json`, those that sent token rows, and the
+  slot of each try of a job (a try with the slot `here` ran on the orchestrator's machine and needs none);
+- no machine is left that cannot be named: a job with no record or a try with no slot, games in a round with no
+  `machines`, a token file that cannot be read.
+
+Otherwise both are `unknown`, and a gap says why. `total_with_caretakers` is also `unknown` where the round plans
+games and no player's or interviewer's token is counted. Where only some of their rows are missing, it can still
+be a number, and the gaps name what it lacks. A row for a machine that the files do not name is counted, with a
+gap. A row that repeats another's machine, family and counts is counted once, with a gap. Another word for
+`family` counts under `unknown`, with a gap. None of these gaps changes `complete`, `comparable` or the exit code
+of `--check`. A round without the file has `caretakers` `unknown`, a gap that says no file records them, and no
+`total_with_caretakers`.
 
 For a simulator job the manifest also lists under `sim` each run's configuration hash, ROM and setting from the
 settings file, or holds the word `unknown` there when the file is not there, cannot be read or does not say all
