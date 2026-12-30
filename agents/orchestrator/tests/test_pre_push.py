@@ -172,6 +172,8 @@ class Judged(unittest.TestCase):
         self.assertEqual(self.judge("sets", 0, ""), ("passed", ""))  # what the gate's first real run found: this script prints nothing when all is well
         self.assertIn("a line no passing run prints: ROXANNE: Nosepass cannot learn Surf", self.judge("sets", 0, "ROXANNE: Nosepass cannot learn Surf\n")[1])
         self.assertEqual(self.judge("sets", 1, "")[0], "failed")
+        self.assertEqual(self.judge("palettes", 0, "1218 built palettes compared\n"), ("passed", ""))
+        self.assertEqual([self.judge("palettes", 0, text)[0] for text in ("0 built palettes compared\n", "1218 built palettes compared\nFAIL TREECKO: 15 colours\n")], ["failed", "failed"])
         self.assertEqual(pre_push.vouches({"command": TABLE["checks"]["sets"]["command"], "kind": "script-check", "exit_code": 0, "tree_clean": True,
                                            "judged_on": pre_push.judged_on(TABLE["checks"]["sets"], ""), "last_lines": []}, TABLE["checks"]["sets"]), "")
         self.assertEqual(self.judge("config", 0, "checked 7 role files: 2 faults\nchecked agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults\n"),

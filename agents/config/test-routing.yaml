@@ -89,7 +89,8 @@ checks:
     tier: build
     kind: script-check
     command: [python3, app/dev_scripts/monotype_rich_palettes.py, "--check"]
-    pass: "[0-9]+ built palettes compared"
+    pass: "^[1-9][0-9]* built palettes compared"
+    fail: "^FAIL"
     needs_rom: true
   smoke:
     tier: play
