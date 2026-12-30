@@ -14,6 +14,7 @@ ones found by reading the scripts: the list is not proven complete, and a new on
 """
 import ast
 import functools
+import itertools
 import re
 import subprocess
 import sys
@@ -200,10 +201,11 @@ TESTS_READ = [
 ]
 
 
-def settings_check_reads() -> set[str]:
-    """The tracked files check_config.py reads whole, by its own lists: a script (for a model or an effort), a file of the
-    folders and patterns it searches for a retired name, and a settings or role file of any .claude/ folder. Not the files
-    it opens for their first two bytes alone, to see whether they are scripts."""
+def settings_check_reads(files: list[str] = FILES) -> set[str]:
+    """The files of `files` (the tracked ones) that check_config.py reads whole, by its own lists: a script (for a model or
+    an effort), a file of the folders and patterns it searches for a retired name, a settings or role file of any .claude/
+    folder, and a command or skill file of one (for the model or the effort in its head). Not the files it opens for their
+    first two bytes alone, to see whether they are scripts."""
     def script(name: str) -> bool:
         if name.startswith(check_config.NOT_READ) and not name.startswith("app/dev_scripts/") or not (REPO / name).is_file():
             return False
@@ -214,9 +216,9 @@ def settings_check_reads() -> set[str]:
 
     searched = tuple(f"{folder}/" for folder in check_config.SCANNED)
     also = [pre_push.pattern(glob) for glob in check_config.ALSO]
-    return {name for name in FILES if script(name)
+    return {name for name in files if script(name)
             or (name.startswith(searched) or any(glob.fullmatch(name) for glob in also)) and not name.startswith(check_config.NOT_SCANNED)
-            or re.search(check_config.SECOND, name) or re.search(check_config.ROLE_FILE, name)}
+            or any(re.search(read, name) for read in (check_config.SECOND, check_config.ROLE_FILE, check_config.HEADS))}
 
 
 def needs(path: str, table: dict = TABLE) -> set[str]:
@@ -295,8 +297,42 @@ class Routing(unittest.TestCase):
                 self.assertIn("config", needs(path))
         self.assertLessEqual({"build", "unit-tests", "smoke", "story"}, needs("app/.claude/settings.local.json"))
 
+    def test_a_claude_folder_written_in_any_case_asks_for_the_settings_check(self) -> None:
+        # the last of these three asked before the rules for the other cases: the folder itself is in small letters
+        named = [".Claude/commands/x.md", "app/.CLAUDE/skills/y/SKILL.md", "docs/.claude/Commands/x.md"]
+        folders = (".Claude", ".CLAUDE", ".cLaUdE")
+        made_up = [f"{depth}{folder}/{file}" for folder in folders for depth, file in
+                   (("", "commands/x.md"), ("app/", "skills/y/run"), ("agents/results/a/b/", "settings.local.json"))]
+        every = ["." + "".join(letters) for letters in itertools.product(*((letter, letter.upper()) for letter in "claude"))]
+        self.assertEqual(len(set(every)), 64)
+        made_up += [path for folder in every for path in (f"{folder}/agents/x.md", f"docs/a/{folder}/agents/x.md",
+                    f"app/{folder}/settings.json", f"app/src/a/{folder}/commands/x",
+                    f"agents/results/{folder}/settings.json", f"agents/results/a/b/{folder}/skills/y/z.txt")]
+        self.assertEqual([path for path in [*named, *made_up] if "config" not in needs(path)][:10], [])
+        for path in ("app/.claudex/x.h", "app/x.Claude/x.h", "app/.Claude", "agents/results/.Claudex/x.json"):
+            with self.subTest(beside=path):
+                self.assertNotIn("config", needs(path))
+
+    def test_the_list_of_what_the_settings_check_reads_holds_the_heads_of_command_and_skill_files(self) -> None:
+        # none is tracked today, so the list is asked about made-up names, which only the heads' pattern takes
+        heads = ["app/.claude/commands/x.md", "app/.Claude/commands/x.md", "app/.CLAUDE/skills/y/SKILL.md", "app/a/.claude/skills/y/run"]
+        beside = ["app/.claude/other/x.md", "app/.claudex/commands/x.md", "app/commands/x.md"]
+        self.assertEqual(settings_check_reads([*heads, *beside]), set(heads))
+        self.assertEqual([path for path in heads if "config" not in needs(path)], [])
+        with mock.patch.object(check_config, "HEADS", r"^app/commands/"):  # the pattern is the check's own, not a copy
+            self.assertEqual(settings_check_reads([*heads, *beside]), {"app/commands/x.md"})
+
+    def test_a_stored_file_without_an_ending_asks_for_the_settings_check_and_a_record_beside_it_does_not(self) -> None:
+        for path in ("agents/results/a/run", "agents/results/run", "agents/results/a.b/c/run"):
+            with self.subTest(path=path):
+                self.assertIn("config", needs(path))
+        for path in ("agents/results/x/notes.md", "agents/results/x/data.csv", "agents/results/x/record.json", "agents/results/run/notes.md"):
+            with self.subTest(record=path):
+                self.assertEqual(needs(path), set(TABLE["always"]))
+
     def test_a_path_beside_the_new_rules_that_no_rule_knows_still_gets_every_check(self) -> None:
-        for path in ("new_folder/.claude/settings.json", "agents/new/.claude/settings.json", "agents/new/tool.py", "tests/play/new.py", "new.mk"):
+        for path in ("new_folder/.claude/settings.json", "agents/new/.claude/settings.json", "agents/new/tool.py", "tests/play/new.py", "new.mk",
+                     ".Claude/settings.json", ".CLAUDE/commands/run", "new_folder/.Claude/settings.json", "agents/new/.cLaUdE/settings.local.json"):
             with self.subTest(path=path):
                 self.assertEqual(needs(path), set(TABLE["checks"]))
 
