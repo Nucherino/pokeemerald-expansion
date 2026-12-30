@@ -14,6 +14,7 @@ ones found by reading the scripts: the list is not proven complete, and a new on
 """
 import ast
 import functools
+import re
 import subprocess
 import sys
 import unittest
@@ -23,6 +24,7 @@ from unittest import mock
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
+import check_config  # noqa: E402
 import conf  # noqa: E402
 import pre_push  # noqa: E402
 import reference  # noqa: E402
@@ -170,6 +172,53 @@ rules:
 '''
 
 
+# What check_config.py reads and can fault: files that asked for no `config` before TLS-174, one or more for each folder,
+# pattern and kind of script. How they are known: settings_check_reads() below, by the script's own lists (an audit hook
+# on the script's process showed the same files being opened).
+CONFIG_READS = [
+    "Makefile", "app/config.mk",
+    "app/dev_scripts/monotype_mentor_text.py", "app/dev_scripts/followers/rename.sh",
+    "agents/mcp/mcp_server.py", "agents/mcp/harness.lua", "agents/mcp/cloud_setup.sh",
+    "agents/sim/bands.py", "agents/sim/overnight.sh",
+    "agents/teams/worktree.sh",
+    "agents/results/calibration_ctl/topup1/BUG.sh",
+    "docs/team-setup.html", "showcase/index.html", "showcase/showcase_data.py",
+    "tests/docs_check.py", "tests/play/story_check.py", "tests/unit/bag.c",
+    # documents, searched for a retired name
+    "README.md", "CLAUDE.md", "app/README.md", "agents/README.md", "agents/mcp/README.md", "docs/STORY.md", "tests/README.md",
+]
+# What the orchestrator's tests read outside their own folder and did not ask for them before TLS-174. Found by reading
+# the tests, with a trace of the files they open (strace) as a second look.
+TESTS_READ = [
+    "app/config.mk",  # test_locks.py, through `make -n`
+    "agents/mcp/cloud_setup.sh",  # test_pre_push.py, the line that switches the push hook on
+    ".gitignore",  # test_check_config.py copies it
+    "agents/sim/calibration/plan.py", "agents/sim/calibration/matchups_measured.csv", "agents/sim/calibration/targets.json",  # test_sim_jobs.py runs plan.py
+    "agents/results/calibration_ctl/topup1/BUG.sh", "agents/results/lever_lines/first/BUG.sh",  # test_sim_jobs.py plans their lines
+    "agents/mcp/mcp_server.py", "agents/sim/overnight.sh",  # test_digest.py reads every script under agents/ and tests/
+    "tests/play/smoke.py", "app/dev_scripts/monotype_boss_text.py", "app/dev_scripts/monotype_rich_palettes.py",  # this file reads what each check imports
+]
+
+
+def settings_check_reads() -> set[str]:
+    """The tracked files check_config.py reads whole, by its own lists: a script (for a model or an effort), a file of the
+    folders and patterns it searches for a retired name, and a settings or role file of any .claude/ folder. Not the files
+    it opens for their first two bytes alone, to see whether they are scripts."""
+    def script(name: str) -> bool:
+        if name.startswith(check_config.NOT_READ) and not name.startswith("app/dev_scripts/") or not (REPO / name).is_file():
+            return False
+        if name.endswith(check_config.SCRIPTS) or PurePosixPath(name).name == "Makefile" or name.startswith(".github/") and name.endswith((".yml", ".yaml")):
+            return True
+        with (REPO / name).open("rb") as file:
+            return file.read(2) == b"#!"
+
+    searched = tuple(f"{folder}/" for folder in check_config.SCANNED)
+    also = [pre_push.pattern(glob) for glob in check_config.ALSO]
+    return {name for name in FILES if script(name)
+            or (name.startswith(searched) or any(glob.fullmatch(name) for glob in also)) and not name.startswith(check_config.NOT_SCANNED)
+            or re.search(check_config.SECOND, name) or re.search(check_config.ROLE_FILE, name)}
+
+
 def needs(path: str, table: dict = TABLE) -> set[str]:
     return set(pre_push.needed([path], table)[0])
 
@@ -228,6 +277,41 @@ class Routing(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertIn(path, FILES)  # a case whose file is gone proves nothing
                 self.assertEqual(sorted(set(checks) - needs(path)), [], "not asked for")
+
+    def test_what_the_settings_check_reads_asks_for_it(self) -> None:
+        for path in CONFIG_READS:
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertIn("config", needs(path))
+
+    def test_every_file_the_settings_check_reads_whole_asks_for_it(self) -> None:
+        read = settings_check_reads()
+        self.assertLessEqual(set(CONFIG_READS), read)  # the lists taken from the script reach the files named above
+        self.assertEqual(sorted(name for name in read if "config" not in needs(name))[:10], [])
+
+    def test_a_file_in_a_claude_folder_anywhere_asks_for_the_settings_check(self) -> None:
+        for path in ("docs/.claude/settings.local.json", "app/.claude/agents/x.md", "showcase/.claude/settings.json", "app/.claude/settings.local.json"):
+            with self.subTest(path=path):
+                self.assertIn("config", needs(path))
+        self.assertLessEqual({"build", "unit-tests", "smoke", "story"}, needs("app/.claude/settings.local.json"))
+
+    def test_a_path_beside_the_new_rules_that_no_rule_knows_still_gets_every_check(self) -> None:
+        for path in ("new_folder/.claude/settings.json", "agents/new/.claude/settings.json", "agents/new/tool.py", "tests/play/new.py", "new.mk"):
+            with self.subTest(path=path):
+                self.assertEqual(needs(path), set(TABLE["checks"]))
+
+    def test_what_the_orchestrators_tests_read_asks_for_them(self) -> None:
+        for path in TESTS_READ:
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertIn("orchestrator-tests", needs(path))
+        makes = [name for name in FILES if PurePosixPath(name).parent == PurePosixPath("app") and name.endswith(".mk")]
+        imported = set().union(*(reached(entry["command"]) for entry in TABLE["checks"].values()))
+        # test_digest.py's three patterns
+        scripts = {name for name in FILES if (name.startswith("agents/") and name.endswith((".py", ".sh")) or name.startswith("tests/") and name.endswith(".py"))
+                   and not {"saved_runs", "runs"} & set(PurePosixPath(name).parts)}
+        self.assertTrue(makes and imported and scripts)
+        self.assertEqual(sorted(name for name in {*makes, *imported, *scripts} if "orchestrator-tests" not in needs(name))[:10], [])
 
     def test_what_tools_check_reads_by_path_asks_for_tools(self) -> None:
         for path in TOOLS_READS:

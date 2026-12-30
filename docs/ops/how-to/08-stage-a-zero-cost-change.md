@@ -85,15 +85,17 @@ The first prints nothing on a clean tree. Every file the second names is inside 
 python3 agents/orchestrator/pre_push.py --list
 ```
 
-It compares commits, so commit first. From a commit that changes only documents (here with `--base HEAD~1`):
+It compares commits, so commit first. From a commit that changes only `docs/STORY.md` (here with `--base HEAD~1`):
 
 ```text
 docs (quick): python3 tests/docs_check.py
     run for every change
     the table the branch holds now asks for it (run for every change)
-evidence (quick): python3 tests/evidence_check.py
 ...
-3 of 19 checks for the change from HEAD~1 to HEAD. The hook is installed in this checkout (...).
+config (quick): python3 agents/orchestrator/check_config.py
+    the settings check reads them: docs/STORY.md
+    the table the branch holds now asks for it (the settings check reads them: docs/STORY.md)
+4 of 19 checks for the change from HEAD~1 to HEAD. The hook is installed in this checkout (...).
 ```
 
 This list is the answer; make no list of your own. A `guard` line asks for a second party's word, which the

@@ -136,20 +136,20 @@ class Routing(unittest.TestCase):
             (["app/src/battle_main.c"], ["build", "unit-tests", "smoke", "double-ko", "story"]),
             (["app/src/data/trainers.party"], ["sets", "build", "unit-tests", "smoke", "story"]),
             (["app/graphics/pokemon/treecko/normal.pal"], ["build", "unit-tests", "palettes", "smoke", "story"]),
-            (["agents/mcp/harness.lua"], ["tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
-            (["agents/mcp/play_tools.py"], ["tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
+            (["agents/mcp/harness.lua"], ["config", "tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
+            (["agents/mcp/play_tools.py"], ["config", "orchestrator-tests", "tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
             (["agents/players/fleet.sh"], ["config", "orchestrator-tests", "tools"]),
             ([".claude/agents/coder.md", "agents/config/models.yaml"], ["config", "orchestrator-tests"]),
-            (["agents/sim/calibration/report.py"], ["tools", "sets", "sim-tests", "calibration-tests", "calibration-check"]),
-            (["docs/STORY.md", "agents/results/rounds.md", "README.md"], []),
-            (["tests/unit/monotype.c"], ["unit-tests"]),
-            (["app/README.md"], []),
+            (["agents/sim/calibration/report.py"], ["config", "orchestrator-tests", "tools", "sets", "sim-tests", "calibration-tests", "calibration-check"]),
+            (["docs/STORY.md", "agents/results/rounds.md", "README.md"], ["config"]),
+            (["tests/unit/monotype.c"], ["config", "unit-tests"]),
+            (["app/README.md"], ["config"]),
             (["app/Makefile", "agents/mcp/mcp_server.py", "tests/play/check_server.py"], ["config", "orchestrator-tests", "tools", "build", "unit-tests", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
         ):
             with self.subTest(paths=paths):
                 self.assertEqual(self.needs(*paths), expected)
                 self.assertEqual(pre_push.needed(paths, TABLE)[1], [])
-        self.assertEqual(list(pre_push.needed(["docs/STORY.md"], TABLE)[0]), ALWAYS)  # the three that read the whole repository run for everything
+        self.assertEqual(list(pre_push.needed(["docs/STORY.md"], TABLE)[0]), [*ALWAYS, "config"])  # the three that read the whole repository run for everything
 
     def test_a_path_no_rule_knows_gets_every_check(self) -> None:
         for path in ("tests/play/check_save.py", "new_folder/thing.py", "pyproject.toml", "agentsx/file", "docs.txt", ".mcp.json"):

@@ -302,3 +302,84 @@ rules:
   - paths: ["showcase/**"]
     checks: []
     why: "the showcase's page has no check of its own; it is looked at before it is updated"
+  # What check_config.py reads whole, where no rule above asks for `config` (its lists SCANNED, ALSO, NOT_SCANNED,
+  # NOT_READ and SCRIPTS): every script, for a model or an effort, and these folders and root files, for a retired name.
+  # Not named: a path no rule knows, which gets every check anyway (a rule naming it would ask for less), and a file the
+  # script opens for its first two bytes alone, to see whether it is a script.
+  - paths:
+      - Makefile
+      - "app/*.mk"
+      - "app/dev_scripts/**"
+      - "agents/mcp/**"
+      - "agents/sim/**"
+      - "agents/teams/**"
+      - "agents/results/**/*.sh"
+      - "agents/results/**/*.bash"
+      - "agents/results/**/*.zsh"
+      - "agents/results/**/*.py"
+      - "agents/results/**/*.js"
+      - "agents/results/**/*.mjs"
+      - "agents/results/**/*.cjs"
+      - "agents/results/**/*.ts"
+      - "agents/results/**/*.mk"
+      - "agents/results/**/Makefile"
+      - "docs/**"
+      - "showcase/**"
+      - "tests/unit/**"
+      - tests/docs_check.py
+      - tests/evidence_check.py
+      - tests/tools_check.py
+      - tests/play/anim_sheet.py
+      - tests/play/check_double_ko.py
+      - tests/play/check_harness.py
+      - tests/play/check_play.py
+      - tests/play/check_server.py
+      - tests/play/lag_survey.py
+      - tests/play/screens.py
+      - tests/play/smoke.py
+      - tests/play/story_check.py
+    except: ["**/*.md"]
+    checks: [config]
+    why: "the settings check reads them"
+  # A role file or a second settings file under a .claude/ folder further down. No `agents/**` or `**/.claude/**` here:
+  # either would name a path no rule knows today, and take checks from it.
+  - paths: ["**/.claude/**/*.md", "app/**/.claude/**", "agents/results/**/.claude/**"]
+    checks: [config]
+    why: "the settings check reads every .claude/ folder in the tree"
+  # The documents it searches for a retired name. Every .md is a path a rule knows, so none of these patterns takes a
+  # check from a path. Left out, as the script leaves them out: the dated records (runs, saved games, results, tickets).
+  - paths: ["*.md", "app/*.md", "app/dev_scripts/**/*.md", "agents/**/*.md", "docs/**/*.md", "showcase/**/*.md", "tests/**/*.md"]
+    except: ["agents/runs/**", "agents/saved_runs/**", "agents/results/**", "agents/tickets/**"]
+    checks: [config]
+    why: "the settings check reads them"
+  # What the orchestrator's tests read outside their own folder, where no rule above asks for them: test_locks.py
+  # (app/*.mk, through `make -n`), test_check_config.py (.gitignore), test_sim_jobs.py (plan.py and what it reads, and
+  # the stored command files), test_digest.py (every script under agents/ and tests/; test_pre_push.py reads
+  # cloud_setup.sh) and test_routing.py (what each check's script imports).
+  - paths:
+      - "app/*.mk"
+      - .gitignore
+      - "agents/mcp/**/*.py"
+      - "agents/mcp/**/*.sh"
+      - "agents/sim/**/*.py"
+      - "agents/sim/**/*.sh"
+      - agents/sim/calibration/matchups_measured.csv
+      - agents/sim/calibration/targets.json
+      - "agents/results/**/*.py"
+      - "agents/results/**/*.sh"
+      - "agents/teams/**/*.py"
+      - "agents/teams/**/*.sh"
+      - "tests/unit/**/*.py"
+      - tests/play/anim_sheet.py
+      - tests/play/check_double_ko.py
+      - tests/play/check_harness.py
+      - tests/play/check_play.py
+      - tests/play/check_server.py
+      - tests/play/lag_survey.py
+      - tests/play/screens.py
+      - tests/play/smoke.py
+      - tests/play/story_check.py
+      - app/dev_scripts/monotype_boss_text.py
+      - app/dev_scripts/monotype_rich_palettes.py
+    checks: [orchestrator-tests]
+    why: "the orchestrator's tests read them"
