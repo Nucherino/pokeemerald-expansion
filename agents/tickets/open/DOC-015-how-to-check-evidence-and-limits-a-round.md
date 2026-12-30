@@ -3,7 +3,7 @@ id: DOC-015
 team: docs
 owner_team: documentation
 title: How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -67,3 +67,8 @@ fails; Blast radius; Rollback; Escalation).
 - 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).
 - 2026-12-30, qa-release: QA of the merged guides, read at fa64aab4 in a checkout of its own: NOT READY. Must-fix: guides 13 and 15 describe the evidence check as it was before it compared with origin/dev as well (what it watches, its two output lines, counts that move with each fetch, origin/dev as a precondition); guide 14 lacks the ledger's first list (what stays closed without an explicit, dated approval), so a newcomer who reads only CLAUDE.md's 'tool fixes' could change the settings file or the play line's rule unasked. Should-fix: exit 3 has two messages now; the gate asks for the evidence check's record and does not run it on a push; three GAP lines are cut, not four. What held: all seven 'not a yes' items with true examples, every frozen surface of the ledger with matching hashes, no step changes a frozen file, no made-up rollback, 25 read-only commands run.
 - 2026-12-30, orchestrator: review to implementing. QA found statements about the evidence check that the merged TLS-125 made false, and a missing list in guide 14; one fix round
+- 2026-12-30, orchestrator: doc-keeper-12 (e0fb2eee): QA's seven points on guides 13 to 15 put right: what the evidence check watches (the audit's commit and origin/dev as last fetched, and PINNED), its two-line output and counts that move with each fetch, origin/dev as a precondition, both exit-3 messages, the push gate reads the check's record and runs no check, three GAP lines; guide 14 shows the ledger's list of what stays closed word for word and says it is stricter than 'tool fixes' and wins. One correction of QA: a missing origin/dev is not exit 3 (the check says it compared with the audit's commit only and can end with 0).
+- 2026-12-30, code-reviewer: review of e0fb2eee: ACCEPT. All seven points fixed and checked against the scripts and the ledger; in a scratch copy: origin/dev deleted gives 'compared with the audit's commit only' and exit 0, a ref holding garbage gives 'not run' and exit 3, a copy one commit behind reports missing files; guide 14's list is byte for byte what the ledger holds; guide 15 still has all seven frozen surfaces with matching fingerprints and no step changes a frozen file. One should-fix (the 'only reads' sentences are no longer true where 'If it fails' says to fetch and merge) and two notes.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 886ce777. At the merge the orchestrator applied the reviewer's should-fix and both notes with the reviewer's words (guides 13 and 15: the commands under 'Command or action' only read, the fetch and the merge under 'If it fails' write to the clone and the branch and have no rollback defined here; 'origin/dev' where a branch takes dev in; what a branch holds beyond the fetched origin/dev). QA reads the merged guides again.

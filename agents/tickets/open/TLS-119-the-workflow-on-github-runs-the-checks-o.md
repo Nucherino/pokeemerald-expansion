@@ -3,7 +3,7 @@ id: TLS-119
 team: tools
 owner_team: engineering
 title: The workflow on GitHub runs the checks of the routing table
-status: review
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -61,3 +61,5 @@ machine fails as soon as the table and the workflow part ways.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 84a4281d with the section 'The checks on GitHub' of docs/WORKFLOWS.md (a table of six jobs, no time stated as measured since Dec 25). In the main checkout: test_ci.py 9 OK, documents' check 67 documents 0 faults, config check 0 faults. The push of the session's branch with the changed workflow file was accepted by GitHub (the risk noted in the plan did not occur on this branch). Nothing ran on GitHub: the workflow starts on a push to master or by hand, and the checks there are off.
+- 2026-12-30, qa-release: QA of the merged change (84a4281d), read at fa64aab4 in a checkout of its own: NOT READY. The merged workflow is right today: each of the 19 checks in exactly one job with the table's words, 18 story types, the release build, on/permissions/concurrency equal to dev's, no new action, no secret. But the test does not hold it: each of these plain edits, made alone in a copy, still ends OK: a top-level permissions of write-all or contents: write, or the block removed; pull_request_target, a schedule or every branch added to 'on', or 'push' removed; an upload of the ROM as an artifact; a git push step; a third-party action; a step that uses a secret; a fixed cache key or BUILT name (later runs would play an old ROM); the compiler install removed (the Makefile test is then skipped); 'git checkout HEAD~1' or 'rm -rf tests/unit' before the checks; a second workflow file; runs-on: self-hosted. Also: a push of ci.yml alone runs only docs, evidence and tickets, so no push runs this test (TLS-120). Notes: 28 faults on the old workflow with the final test; a failure of colours, sets or tools in 'build' skips play and story; check_sets is also judged by empty output; the cache sentence and 'about two hours' are older and not measured again.
+- 2026-12-30, orchestrator: review to implementing. QA: the workflow is right, but its test lets plain edits through that widen what the workflow may do or could turn a red check green; one fix round on the test

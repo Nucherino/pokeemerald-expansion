@@ -7,10 +7,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 | code-reviewer |
-| [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  | coder-24 | code-reviewer |
-| [TLS-144](open/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  | coder-21 | code-reviewer |
+| [DOC-013](open/DOC-013-how-to-work-with-the-push-gate-its-statu.md) | docs | documentation | How to work with the push gate: its status, running it, a refusal, a changed check script | normal | 1 | normal |  | doc-keeper-5 | code-reviewer |
+| [DOC-015](open/DOC-015-how-to-check-evidence-and-limits-a-round.md) | docs | documentation | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | normal | 1 | normal |  | doc-keeper-6 | code-reviewer |
 
-## Implementing (6)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -18,8 +18,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-164](open/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-011](open/DOC-011-four-pictures-for-the-student-the-parts.md) | docs | documentation | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | normal | 1 | normal |  | doc-keeper-3 | code-reviewer |
-| [DOC-013](open/DOC-013-how-to-work-with-the-push-gate-its-statu.md) | docs | documentation | How to work with the push gate: its status, running it, a refusal, a changed check script | normal | 1 | normal |  | doc-keeper-5 | code-reviewer |
-| [DOC-015](open/DOC-015-how-to-check-evidence-and-limits-a-round.md) | docs | documentation | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | normal | 1 | normal |  | doc-keeper-6 | code-reviewer |
+| [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  | coder-24 | code-reviewer |
 
 ## Approved (24)
 
@@ -78,5 +77,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 273, in [CLOSED.md](CLOSED.md)
+- Complete: 274, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

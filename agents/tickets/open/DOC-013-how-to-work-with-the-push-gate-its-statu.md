@@ -3,7 +3,7 @@ id: DOC-013
 team: docs
 owner_team: documentation
 title: How to work with the push gate: its status, running it, a refusal, a changed check script
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -64,3 +64,8 @@ check is never changed only to turn it green.
 - 2026-12-30, orchestrator: merged as 66f7aa8a; in the main checkout the documents' check reads 61 documents with 0 missing paths and 0 stale commands. DOC-018 runs every shown output once more on the merged state.
 - 2026-12-30, qa-release: QA of the merged guides, read at fa64aab4 in a checkout of its own: NOT READY. Must-fix: guide 16 gives a false cause for 'its word is for other paths' (it comes from a word given against another start than the push has; a guarded file changed by a later commit gives 'holds no second party's word' instead), presents giving a word again as routine although that writes over a stored record when dev holds it (TLS-147), and shows the evidence check's old output; guide 10 says a push is refused after a record was written over (it is not: only a run of every check in between refuses). Should-fix: guide 10 (the ROM case that cannot be done yet, the look at git status in step 4, locks.py busy exits 0 when it could not read the locks). What held: every name, option, test and refusal line quoted exists (72 names in the four guides), eight parts in order, no made-up rollback, links resolve, 21 read-only commands run.
 - 2026-12-30, orchestrator: review to implementing. QA found two false statements and one unsafe routine step in guides 16 and 10; one fix round
+- 2026-12-30, orchestrator: doc-keeper-13 (f6473706): QA's points on guides 10 and 16 put right: the true cause of 'its word is for other paths' (a word given against another start than the push has), never write over a word or a record dev holds (with the look that shows it; report it, TLS-147), today's two-line output of the evidence check and today's counts, the paragraph on a stored record now follows the commands document, both cases that cannot be done yet named, locks.py busy exits 0 also when it could not read the locks. Guides 01 and 12 needed no change.
+- 2026-12-30, code-reviewer: review of f6473706: FIX, two small edits; QA's eight points are fixed and true (unapproved() and its tests read; the git ls-tree look tried; both exit-0 lines of locks.py found; no contradiction with the commands document). To fix: guide 10's row and sentence '--only build, then the check' without the condition that dev does not hold build.json; a line of 157 characters in guide 16.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 886ce777. At the merge the orchestrator applied the reviewer's two edits with the reviewer's words (guide 10, the row and the sentence: not when dev holds build.json, report it; guide 16, the long line broken). QA reads the merged guides again.

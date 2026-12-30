@@ -3,7 +3,7 @@ id: TLS-144
 team: tools
 owner_team: engineering
 title: The engineer's reference tables are written from the files that hold the facts
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -67,6 +67,7 @@ a test fails when a page is not what the script would write today.
 - Every test of `agents/orchestrator/tests` passes.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, and found ready by QA in its own checkout (fa64aab4); QA's should-fix points go to a follow-up ticket
 
 
 ## Log
@@ -81,3 +82,5 @@ a test fails when a page is not what the script would write today.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as ac427428 with a section 'Reference pages' in docs/WORKFLOWS.md and a line in agents/README.md; the pages were written again in the main checkout (commands.md changed: the queue's new --record), --check reads 6 pages, 0 differ; test_reference.py 24 OK; documents' check 67 documents, 0 faults. Decided at the merge: the unsafe-paths page gives the register's own Status and Disposition and points to the board for a ticket's state today, because a page that held each ticket's state would be stale after every move.
+- 2026-12-30, qa-release: QA of the merged change (ac427428), read at fa64aab4 in a checkout of its own: READY. 24 tests OK and 11 deliberate breaks of the script each failed them; --check 0 differ; strace shows no other program started and nothing opened for writing; the same bytes under another directory, locale and time zone; 503 facts of the seats, gate, queue and unsafe-path pages compared, 0 differ; all moves match ticket.py; options of 11 scripts match their --help; every required change of a source was named or ended the run with a clear line. For a follow-up ticket: the fixed sentence on commands.md about the how-to guides; a table changed through a loop, a second name, dict.update or an import passes; a 16th path under a later heading is left out; '###16.' without a space is merged into path 15.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, and found ready by QA in its own checkout (fa64aab4); QA's should-fix points go to a follow-up ticket
