@@ -786,6 +786,12 @@ whose name is not a plain text, a range of tickets it cannot read). A hand edit 
 `risks.md`, to the three `tests/*_check.py` scripts or to `worktree.sh`, is not yet found by the push that makes
 it: the routing table does not ask for the orchestrator's tests there (TLS-120).
 
+The push gate's table may name a file that is not there, as a guard does so that nobody adds it unseen. The page
+writes such a name outside a code span, with "(no such file today)", so that the documents check does not ask for
+it. Which files are there is what git's index lists, not what lies in the folder: after `git add` or `git rm` of a
+file that the table names, run the script again. With a split or sparse index the script writes no page and says
+so in one line.
+
 ## Tickets
 
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,

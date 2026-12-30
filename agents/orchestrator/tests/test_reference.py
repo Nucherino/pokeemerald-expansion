@@ -2,11 +2,14 @@
 python3 -m unittest discover -s agents/orchestrator/tests"""
 import ast
 import hashlib
+import importlib.util
+import os
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 SCRIPT = Path(__file__).resolve().parents[1] / "reference.py"
 REPO = Path(__file__).resolve().parents[3]
@@ -175,6 +178,22 @@ for file, function, *_ in PINNED:
 
 def run(*words: object) -> subprocess.CompletedProcess:
     return subprocess.run([sys.executable, SCRIPT, *map(str, words)], capture_output=True, text=True, timeout=60)
+
+
+def git(folder: Path, *words: str) -> None:
+    """git in a made-up folder: the variables a hook sets would point it at this repository."""
+    plain = {name: value for name, value in os.environ.items() if not name.startswith("GIT_")}
+    subprocess.run(["git", "-C", str(folder), *words], env=plain, capture_output=True, text=True, check=True, timeout=60)
+
+
+def documents_check(root: Path, doc: str) -> list[str]:
+    """What tests/docs_check.py's rule for paths finds missing in a document of the folder `root`."""
+    spec = importlib.util.spec_from_file_location("docs_check", REPO / "tests/docs_check.py")
+    check = importlib.util.module_from_spec(spec)
+    with mock.patch.object(sys, "dont_write_bytecode", True):
+        spec.loader.exec_module(check)
+    check.ROOT = root
+    return check.missing(root / doc)
 
 
 class Reference(unittest.TestCase):
@@ -388,6 +407,48 @@ class Reference(unittest.TestCase):
         self.assert_no_page("push-gate-checks.md", "needed() is not in agents/orchestrator/pre_push.py", "NEEDED_SHA256")
         (self.root / "agents/orchestrator/pre_push.py").write_text("def (:\n")
         self.assert_no_page("push-gate-checks.md", "agents/orchestrator/pre_push.py cannot be read")
+
+    def test_a_guarded_name_that_no_file_has(self) -> None:
+        routing, page = "agents/config/test-routing.yaml", f"{FOLDER}/push-gate-checks.md"
+        (self.root / "agents/orchestrator/reference.py").write_text("")  # the page's head names it
+        self.change(routing, "paths: [agents/orchestrator/pre_push.py]",  # with the three names of TLS-141's guard
+                    'paths: [agents/orchestrator/pre_push.py, GNUmakefile, makefile, app/GNUmakefile, ".githooks/**", agents/teams]')
+        self.change(routing, 'paths: ["docs/**"]', 'paths: ["docs/**", tests/__gone__.py]\n    except: [docs/gone.md]')
+        text = self.written()["push-gate-checks.md"]
+        self.assertIn("| `gate` | `agents/orchestrator/pre_push.py`, GNUmakefile (no such file today), "
+                      "makefile (no such file today), app/GNUmakefile (no such file today), `.githooks/**`, `agents/teams` |", text)
+        self.assertIn(r"| `docs/**`, tests/\_\_gone\_\_.py (no such file today) | docs/gone.md (no such file today) |", text)
+        self.assertEqual(documents_check(self.root, page), [])
+        self.change(page, "app/GNUmakefile (no such file today)", "`app/GNUmakefile`")  # the check does see one
+        self.assertEqual(documents_check(self.root, page), ["app/GNUmakefile"])
+
+    def test_the_page_follows_git_and_not_what_lies_in_the_folder(self) -> None:
+        self.change("agents/config/test-routing.yaml", "paths: [agents/orchestrator/pre_push.py]",
+                    "paths: [agents/orchestrator/pre_push.py, GNUmakefile, agents/teams]")
+        marked = "`agents/orchestrator/pre_push.py`, GNUmakefile (no such file today), `agents/teams` |"
+        kept = tempfile.TemporaryDirectory()  # git's folder lies elsewhere and `.git` is a file, as in a linked worktree
+        self.addCleanup(kept.cleanup)
+        git(self.root, "init", "--quiet", f"--separate-git-dir={kept.name}/git")
+        git(self.root, "add", "--all")
+        self.assertIn(marked, self.written()["push-gate-checks.md"])
+        (self.root / "GNUmakefile").write_text("")  # in this checkout only
+        for version in ("2", "4"):  # the two ways git's index writes a name
+            git(self.root, "update-index", "--index-version", version)
+            self.assertIn(marked, self.written()["push-gate-checks.md"])
+        done = run(self.root, "--check")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        git(self.root, "add", "GNUmakefile")
+        for version in ("4", "2"):
+            git(self.root, "update-index", "--index-version", version)
+            self.assertIn("`GNUmakefile`, `agents/teams` |", self.written()["push-gate-checks.md"])
+
+    def test_an_index_that_does_not_list_every_file(self) -> None:
+        git(self.root, "init", "--quiet")
+        git(self.root, "add", "--all")
+        git(self.root, "update-index", "--split-index")
+        self.assert_no_page("push-gate-checks.md", "git's index is split or sparse")
+        (self.root / ".git/index").write_bytes(b"cut short")
+        self.assert_no_page("push-gate-checks.md", "git's index of this checkout cannot be read")
 
     def test_a_change_beside_a_pinned_function(self) -> None:
         self.change("agents/orchestrator/locks.py", "class Locks:\n", "class Locks:\n    OTHER = 1\n")

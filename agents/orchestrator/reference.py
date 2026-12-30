@@ -15,6 +15,10 @@ this script says something about whose text is not the one the sentence was writ
 below: read the function, put the sentence right, set the constant to the fingerprint the line gives). A script
 whose text cannot be read is only listed as such in commands.md, unless a sentence stands on it. A new fact in a
 source is on its page only if the page has a place for it: the functions below say which.
+
+A path of the gate's table that names one file which is not in the repository is marked on its page. "In the
+repository" is what git's index lists (committed or added), so every checkout of a commit writes the same page,
+whatever else lies in it; a folder that is no checkout is read as it lies.
 """
 import argparse
 import ast
@@ -280,6 +284,55 @@ GATE_SHA256 = "e104948774837bbf813ea28ccc88112709ab087f36df0ae32f084e1ea7af4945"
 UNAPPROVED_SHA256 = "a214febcd377b86a7370bbc9c33e94e1f6e970aa3ad7fa135f70cd6f65408a8f"
 
 
+def repository_files(root: Path) -> set[str] | None:
+    """The files git's index lists for the checkout at `root`, read from its bytes (no program is started); None when
+    `root` is not a checkout. No for an index that does not list every file by itself (split or sparse)."""
+    git = root / ".git"
+    try:
+        if git.is_file():  # a linked worktree: the file names the folder
+            git = root / git.read_text(encoding="utf-8").removeprefix("gitdir:").strip()
+        if not git.is_dir():
+            return None
+        data = (git / "index").read_bytes()
+        version, count = int.from_bytes(data[4:8], "big"), int.from_bytes(data[8:12], "big")
+        if data[:4] != b"DIRC" or version not in (2, 3, 4):
+            raise ValueError
+        names, name, at = set(), b"", 12
+        for _ in range(count):  # 62 bytes of numbers, 2 more with the extended flag, then the name and its NUL
+            start = at + (64 if data[at + 60] & 0x40 else 62)
+            if version == 4:  # the name is the one before with its end cut off (a varint) and another put on
+                byte, start = data[start], start + 1
+                cut = byte & 127
+                while byte & 128:
+                    byte, start = data[start], start + 1
+                    cut = ((cut + 1) << 7) + (byte & 127)
+                end = data.index(0, start)
+                name, at = name[:len(name) - cut] + data[start:end], end + 1
+            else:  # an entry is filled with NULs to a multiple of 8 bytes
+                end = data.index(0, start)
+                name, at = data[start:end], at + (end - at + 8) // 8 * 8
+            names.add(name.decode("utf-8", "surrogateescape"))
+        while at < len(data) - 20:  # the extensions, before the checksum
+            if data[at:at + 4] in (b"link", b"sdir"):
+                raise No("git's index is split or sparse, so the page cannot tell which files are in the repository")
+            at += 8 + int.from_bytes(data[at + 4:at + 8], "big")
+    except (OSError, ValueError, IndexError):
+        raise No("git's index of this checkout cannot be read") from None
+    return names
+
+
+def table_paths(values: list, root: Path, files: set[str] | None) -> str:
+    """The paths of a guard or a rule, as codes() writes them: patterns, files and folders. A name that is none of these
+    in the repository stands outside a code span with a note, so that no reader and no check takes it for a file."""
+    out = []
+    for value in values or []:
+        name = str(value).rstrip("/")
+        there = "*" in name or ((root / name).exists() if files is None else
+                                name in files or any(file.startswith(name + "/") for file in files))
+        out.append(code(value) if there else re.sub(r"([\\`*_\[\]<>~])", r"\\\1", cell(value)) + " (no such file today)")
+    return ", ".join(out) or "-"
+
+
 def push_gate_checks(root: Path) -> str:
     routing = conf.load(root / ROUTING)
     unchanged(root, PRE_PUSH, ("needed", "NEEDED_SHA256"), ("gate", "GATE_SHA256"), ("unapproved", "UNAPPROVED_SHA256"))
@@ -287,11 +340,13 @@ def push_gate_checks(root: Path) -> str:
                    [[code(name), cell(check["tier"]), code(check["kind"]), code(shlex.join(check["command"])),
                      cell(bool(check.get("needs_rom"))), cell(", ".join(check.get("parts", [])))]
                     for name, check in routing["checks"].items()])
+    files = repository_files(root)
     rules = table(["Paths", "Except", "Checks", "Why"],
-                  [[codes(rule["paths"]), codes(rule.get("except")), codes(rule["checks"], "only those of every change"), cell(rule["why"])]
-                   for rule in routing["rules"]])
+                  [[table_paths(rule["paths"], root, files), table_paths(rule.get("except"), root, files),
+                    codes(rule["checks"], "only those of every change"), cell(rule["why"])] for rule in routing["rules"]])
     guards = table(["Guard", "Paths", "Why"],
-                   [[code(guard["name"]), codes(guard["paths"]), cell(guard["why"])] for guard in routing.get("guards", [])])
+                   [[code(guard["name"]), table_paths(guard["paths"], root, files), cell(guard["why"])]
+                    for guard in routing.get("guards", [])])
     return page(
         "The push gate's checks", [ROUTING],
         table(["Setting", "Value"], [
