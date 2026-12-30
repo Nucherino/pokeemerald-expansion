@@ -3,7 +3,7 @@ id: TLS-172
 team: tools
 owner_team: engineering
 title: QA before a ticket closes: asked for by the tool, or left to the orchestrator
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -63,3 +63,5 @@ Built only after the owner's choice, as the chosen form.
 - 2026-12-30, orchestrator: The two lines above are the writer's and the documents' reviewer's own (the pass on the branch t/docs-j5: two writers one after the other, one reviewer; 3 agents, 438,088 tokens for both tickets). The reviewer's two notes are kept for a follow-up and change nothing now: two pages for students say 'files' where the tool judges the listed paths (the tickets' guide, which they point to, has it right), and 'Nothing in a .claude/ folder is either' is wider than the code for a path that lies above a deeper .claude/ folder. Merged with its documents as ONE commit, 9b18665641af87968b5816c3e97ac13161d3bedd: each of its 14 files as at the reviewed tip, and ticket.py, test_tickets.py and reference.py byte for byte as at the commit the code's reviewer accepted (9b6f8111).
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: Tests on the merged state, in a checkout of its own at 03882150 (20:24:50 to 20:25:11 UTC): `python3 -m unittest test_tickets test_reference`: 'Ran 117 tests in 20.951s', OK; before it in the main checkout: reference.py --check 0 differ, the documents' check 83 documents 0/0, the settings check 0 faults on its four lines, the ticket check 411 tickets 0 faults, the evidence check 0 changed or missing.
+- 2026-12-30, orchestrator: testing to review.

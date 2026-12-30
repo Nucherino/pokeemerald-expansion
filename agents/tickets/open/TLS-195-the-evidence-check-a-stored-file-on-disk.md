@@ -3,7 +3,7 @@ id: TLS-195
 team: tools
 owner_team: engineering
 title: The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -69,3 +69,5 @@ check with one line that names the file, not with a traceback.
 - 2026-12-30, orchestrator: The two lines above are the writer's and the documents' reviewer's own (the pass on the branch t/docs-j5: two writers one after the other, one reviewer; 3 agents, 438,088 tokens for both tickets). Merged with its documents as ONE commit, 03882150062182bad32c538302845c922eb803bb: each of its 5 files as at the reviewed tip, and evidence_check.py and tools_check.py byte for byte as at the commit the code's reviewer accepted (8a4fef78).
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: Tests on the merged state, in a checkout of its own at 03882150 (20:25:11 to 20:25:56 UTC): `python3 tests/tools_check.py`: 'Ran 144 tests in 44.888s', OK (skipped=4); `python3 tests/evidence_check.py`: 0 changed or missing; before them in the main checkout: reference.py --check 0 differ, the documents' check 83 documents 0/0, the ticket check 0 faults.
+- 2026-12-30, orchestrator: testing to review.
