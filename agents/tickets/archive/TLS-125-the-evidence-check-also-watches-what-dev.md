@@ -3,7 +3,7 @@ id: TLS-125
 team: tools
 owner_team: engineering
 title: The evidence check also watches what dev already holds
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -48,6 +48,7 @@ changed or missing, unless the list of allowed changes names it.
   so.
 
 ## Decided
+2026-12-30: complete. built by a coder (e6d7b5d3), one reviewer's point fixed by another coder (48aefc9d), accepted by a code-reviewer that built none of it, merged as e860f212; QA in a checkout of its own: the check READY (every change tried on stored files refused; an unreadable origin/dev gives 'not run', exit 3), one false sentence of the merged document corrected in 9474d250 and read again by QA: READY. Follow-ups: TLS-147 (the gate itself must not write over a stored record), TLS-165 (three edge cases of reading the ref).
 
 
 ## Log
@@ -64,3 +65,5 @@ changed or missing, unless the list of allowed changes names it.
 - 2026-12-30, orchestrator: merged as e860f212 with the two sentences of docs/WORKFLOWS.md (what the check compares with; a check is not run again for a commit whose record dev holds, TLS-147). After the merge, in the main checkout: tools_check 97 OK, evidence_check 0 changed or missing against both commits, docs_check 0 faults.
 - 2026-12-30, qa-release: QA of the merged commit e860f212, read at d1646b1a in a checkout of its own: the check is READY (tools_check 97 OK; 0 changed; every change tried on stored files that only dev holds or only the audit's commit holds was refused: changed, deleted, linked, mode changed, also committed and put back; a branch behind dev; a ref that cannot be read as a commit gives 'not run', exit 3). NOT READY for one sentence of docs/WORKFLOWS.md merged with it: 'and the push is refused' is false: in a made-up repository with the real gate, hook and check, a second --only docs, --only evidence or --only tickets for a commit whose record dev holds was pushed, and after a fetch the evidence check reported 0 changed. Notes: three edge cases of reading the ref (TLS-165).
 - 2026-12-30, orchestrator: The sentence is corrected in 9474d250 (docs/WORKFLOWS.md, 'Which checks for which change', and docs/HANDOFF.md): nothing keeps a second run from writing a stored record again; only a run of the evidence check between the write and the push reports it; the two cases that cannot be done by running only what is missing are named. QA reads it once more.
+- 2026-12-30, qa-release: QA of the corrected sentence, read at 9474d250: READY. No clause of the bullet in docs/WORKFLOWS.md is false: the order is docs, evidence, then the rest, so a run of every check fails at the evidence check and is refused; records carry their start and end times, so a second run changes the file's bytes; the two cases that cannot be done by running only what is missing were read in unapproved() and run(). One overstatement in docs/HANDOFF.md (a run by hand only reports), corrected in the commit after.
+- 2026-12-30, orchestrator: review to complete. built by a coder (e6d7b5d3), one reviewer's point fixed by another coder (48aefc9d), accepted by a code-reviewer that built none of it, merged as e860f212; QA in a checkout of its own: the check READY (every change tried on stored files refused; an unreadable origin/dev gives 'not run', exit 3), one false sentence of the merged document corrected in 9474d250 and read again by QA: READY. Follow-ups: TLS-147 (the gate itself must not write over a stored record), TLS-165 (three edge cases of reading the ref).
