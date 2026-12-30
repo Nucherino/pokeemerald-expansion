@@ -11,6 +11,11 @@ the runtime recorded for its messages, the number of messages, the four kinds of
 sum the allowance counts (input 1, cache write 1.25, cache read 0.1, output 5, as
 agents/players/playthrough.py weights a game).
 
+Under the sum stands a line for each model's family (sonnet, opus, haiku, fable, other) with its tokens: the
+weighted sum does not tell one model's tokens from another's, and nothing here is turned into money. A row whose
+messages are of more than one family has its parts below it in the same way. With --json every row carries its
+parts under "models".
+
 --session FILE is the session's own transcript: the orchestrator's turns, which no agent's transcript
 holds. Its messages are counted as an agent's are, in one row `orchestrator`. FILE and the session's folder of
 agents together give the whole session; --by-ticket keeps that row apart, as no agent and no ticket's. It is
@@ -22,10 +27,14 @@ counts them at 2, as the plan does, and the line says so: the rows keep 1.25. Wi
 error stream, and the rows stay plain JSON.
 
 --by-ticket adds up the agents whose label names one ticket's id (`build:TLS-088`, `review:TLS-088`). A
-label that names several is not shared out: it gets a row of its own.
+label that names several is not shared out: it gets a row of its own, `(several: ...)`, also where it names
+them in a short form: a range (`TLS-097..106`, `TLS-097-099`) or a list (`TLS-097, 098`, `TLS-097/098`, `+`,
+`&`, `and`), its further numbers in three digits. Where a label goes on to a number in a way that is not read (a range
+that runs backwards, `TLS-097..9`, `TLS-097 to 099`), it goes to the row `(not shared out)`, no ticket's.
 
 Count a run after it has ended. A transcript whose last line is cut short refuses the whole count; one
-written in the last two minutes is counted, with a note that its numbers may not be final.
+written in the last two minutes is counted, with a note that its numbers may not be final, and so is one
+whose last message is a tool call that has no result yet: its agent may be waiting on it.
 
 Nothing that names the session, an agent or the machine is printed, not in a fault's message either: the
 rows go into tickets and into agents/results/rounds.md, and the repository is public. A label is written
@@ -48,6 +57,8 @@ import conf
 
 WEIGHTS = {"input_tokens": 1, "cache_creation_input_tokens": 1.25, "cache_read_input_tokens": 0.1, "output_tokens": 5}
 KINDS = list(WEIGHTS)
+COUNTS = ["messages", *KINDS, "weighted"]
+FAMILIES = ["sonnet", "opus", "haiku", "fable", "other"]  # a model's family: the lines under the sum
 TICKETS = pathlib.Path(__file__).resolve().parent.parent / "tickets"
 FRESH = 120  # seconds: a transcript written this recently may belong to a run that is still going
 MARKS_FILE = pathlib.Path(__file__).resolve().parent.parent / "config" / "resources.yaml"
@@ -70,6 +81,41 @@ def prefixes(folder: pathlib.Path = TICKETS) -> list:
 def ticket_pattern(known: list) -> re.Pattern:
     letters = "|".join(map(re.escape, known)) if known else "[A-Z]{2,4}"
     return re.compile(rf"(?<![A-Za-z0-9])(?:{letters})-\d{{3}}(?!\d)")
+
+
+# The short forms in which a label goes on from one ticket's id to the next number.
+ENDS = r"(?![A-Za-z0-9_%]|\.\d)"  # what follows a ticket's number: no more of a word or of a figure
+DOTS = re.compile(r"\s*(?:\.{2,}|…)\s*(?=\d|[A-Z]{2,4}-\d)")  # two dots before something numbered
+JOINED = re.compile(r"(?:(?P<to>[-–])"                                       # TLS-097-099
+                    r"|(?P<and>\s*[,/+&]\s*(?:and\s+)?|\s+and\s+)"           # TLS-097, 098
+                    r"|\s*(?:->|→|[|;~—])\s*|\s+(?:to|through|thru|[-–])\s+)"    # not read
+                    r"(?P<number>\d{3})" + ENDS)
+
+
+def named(label: str, pattern: re.Pattern) -> tuple:
+    """(the ids a label names, in full or in a short form; False if it goes on in a way that is not read)."""
+    ids = set()
+    for found in pattern.finditer(label):
+        letters, number = found.group().split("-")
+        ids.add(found.group())
+        last, at = int(number), found.end()
+        while True:
+            dots = DOTS.match(label, at)
+            more = None if dots else JOINED.match(label, at)
+            if dots:
+                end = re.compile(rf"(?:{letters}-)?(?P<number>\d{{3}}){ENDS}").match(label, dots.end())
+            elif more:
+                end = more
+            else:
+                break
+            if not end or (more and not (more["to"] or more["and"])):
+                return ids, False
+            number, spans = int(end["number"]), bool(dots or more["to"])
+            if spans and number <= last:
+                return ids, False
+            ids.update(f"{letters}-{each:03}" for each in range(last + 1 if spans else number, number + 1))
+            last, at = number, end.end()
+    return ids, True
 
 
 def plain(text) -> str:
@@ -95,6 +141,37 @@ def weighted(tokens: dict) -> int:
     return round(sum(WEIGHTS[kind] * tokens.get(kind, 0) for kind in KINDS))
 
 
+def family(model) -> str:
+    name = str(model or "").lower()
+    return next((word for word in FAMILIES if word in name), "other")
+
+
+def add_parts(many) -> dict:
+    """The parts by family of several rows, added up, in the order of FAMILIES."""
+    total = {}
+    for parts in many:
+        for word, part in parts.items():
+            into = total.setdefault(word, dict.fromkeys(COUNTS, 0))
+            for key in COUNTS:
+                into[key] += part[key]
+    return {word: total[word] for word in FAMILIES if word in total}
+
+
+def open_calls(message: dict, key: str, last: tuple) -> tuple:
+    """(the id of the last message that was the agent's, its tool calls that have no result yet), after one more
+    message. The stream writes each block of an answer as a line of its own, and a result may stand between two."""
+    asked, calls = last
+    content = message.get("content")
+    blocks = [block for block in content if isinstance(block, dict)] if isinstance(content, list) else []
+    results = {str(block.get("tool_use_id")) for block in blocks if block.get("type") == "tool_result"}
+    if message.get("role") == "assistant":
+        made = {str(block.get("id")) for block in blocks if block.get("type") == "tool_use"}
+        return key, (calls if key == asked else set()) | made
+    if results:
+        return asked, calls - results
+    return None, set()
+
+
 def read_messages(transcript: pathlib.Path) -> dict:
     """What one transcript adds up to, an agent's or the session's own. The stream writes a message once per block
     of its answer, each time with the same id and the same usage: a message is counted once, by its id, with the
@@ -106,7 +183,7 @@ def read_messages(transcript: pathlib.Path) -> dict:
     except OSError:
         raise Fault("a transcript cannot be read")
     filled = [number for number, line in enumerate(lines, 1) if line.strip()]
-    usage, models, started = {}, [], ""
+    usage, models, started, families, last = {}, [], "", {}, (None, set())
     for number in filled:
         try:
             row = json.loads(lines[number - 1])
@@ -118,13 +195,19 @@ def read_messages(transcript: pathlib.Path) -> dict:
             continue
         started = started or str(row.get("timestamp") or "")
         message = row.get("message")
-        if not isinstance(message, dict) or not isinstance(message.get("usage"), dict):
+        if not isinstance(message, dict):
             continue
-        usage[message.get("id") or f"line {number}"] = message["usage"]
+        key = message.get("id") or f"line {number}"
+        last = open_calls(message, key, last)
+        if not isinstance(message.get("usage"), dict):
+            continue
+        usage[key], families[key] = message["usage"], family(message.get("model"))
         if message.get("model") and message["model"] not in models:
             models.append(message["model"])
     try:
-        tokens = {kind: sum(int(used.get(kind) or 0) for used in usage.values()) for kind in KINDS}
+        parts = add_parts({families[key]: {"messages": 1, **{kind: int(used.get(kind) or 0) for kind in KINDS}, "weighted": 0}}
+                          for key, used in usage.items())
+        tokens = {kind: sum(part[kind] for part in parts.values()) for kind in KINDS}
         hour = sum(int((used.get("cache_creation") or {}).get("ephemeral_1h_input_tokens") or 0) for used in usage.values()
                    if isinstance(used.get("cache_creation"), dict))
     except (TypeError, ValueError):
@@ -133,12 +216,18 @@ def read_messages(transcript: pathlib.Path) -> dict:
         fresh = time.time() - transcript.stat().st_mtime < FRESH
     except OSError:
         raise Fault("a transcript cannot be read")
+    for part in parts.values():
+        part["weighted"] = weighted(part)
+    if parts:  # rounded one by one, the parts could miss the row's sum by a token: the largest takes the difference
+        largest = max(parts.values(), key=lambda part: part["weighted"])
+        largest["weighted"] += weighted(tokens) - sum(part["weighted"] for part in parts.values())
     return {
         "model": ", ".join(sorted(plain(model) for model in models)) or "(no message with a model)",
         "messages": len(usage),
         **tokens,
         "weighted": weighted(tokens),
-        "_started": started, "_hour": hour, "_fresh": fresh,
+        "models": parts,
+        "_started": started, "_hour": hour, "_fresh": fresh, "_waiting": bool(last[1]),
     }
 
 
@@ -200,6 +289,10 @@ def read_all(folders: list, session: pathlib.Path = None, extra: dict = None) ->
     if fresh:
         notes.append(f"{fresh} of {len(rows)} transcripts were written in the last two minutes: a run may still be going, "
                      "and its numbers are then not final")
+    waiting = sum(row["_waiting"] and not row["_fresh"] for row in rows)
+    if waiting:
+        notes.append(f"{waiting} of {len(rows)} transcripts end in a tool call with no result: the agent may still be running, "
+                     "and its numbers are then not final")
     hour = sum(row["_hour"] for row in rows)
     low = round(0.75 * hour)
     if hour:
@@ -212,21 +305,25 @@ def read_all(folders: list, session: pathlib.Path = None, extra: dict = None) ->
 
 def by_ticket(rows: list, known: list = None) -> list:
     """One row per ticket id that labels name. An agent whose label names no ticket goes to "(no ticket)";
-    one whose label names several is not shared out: it gets a row "(several: A, B)". The session's own row stays
-    apart and counts as no agent."""
+    one whose label names several is not shared out: it gets a row "(several: A, B)", and one whose label is not
+    read to its end goes to "(not shared out)". The session's own row stays apart and counts as no agent."""
     pattern, sums = ticket_pattern(prefixes() if known is None else known), {}
     for row in rows:
-        ids = sorted(set(pattern.findall(row["label"])))
+        ids, clear = named(row["label"], pattern)
+        ids = sorted(ids)
         ticket = ids[0] if len(ids) == 1 else f"(several: {', '.join(ids)})" if ids else "(no ticket)"
+        if not clear:
+            ticket = "(not shared out)"
         own = (row["label"], row["role"]) == (ORCHESTRATOR, ORCHESTRATOR)
         if own:
             ticket = ORCHESTRATOR
         total = sums.setdefault(ticket, {"label": ticket, "agents": 0, "role": set(), "model": set(), "messages": 0,
-                                         **{kind: 0 for kind in KINDS}, "weighted": 0})
+                                         **{kind: 0 for kind in KINDS}, "weighted": 0, "models": {}})
+        total["models"] = add_parts([total["models"], row["models"]])
         total["role"].add(row["role"])
         total["model"].update(row["model"].split(", "))
         total["agents"] += 0 if own else 1
-        for key in ("messages", *KINDS, "weighted"):
+        for key in COUNTS:
             total[key] += row[key]
     return [{**total, "role": ", ".join(sorted(total["role"])), "model": ", ".join(sorted(total["model"]))}
             for _, total in sorted(sums.items(), key=lambda item: (item[0].startswith("("), item[0]))]
@@ -261,11 +358,18 @@ def against(summed: int, marks: list, low: int = 0) -> str:
 def table(rows: list, first: str) -> str:
     grouped = bool(rows) and "agents" in rows[0]
     words = ["label", *(["agents"] if grouped else []), "role", "model"]
-    numbers = ["messages", *KINDS, "weighted"]
     lines = [[first, *words[1:], "msgs", "input", "cache write", "cache read", "output", "weighted"]]
-    lines += [[short(str(row[key])) for key in words] + [f"{row[key]:,}" for key in numbers] for row in rows]
+
+    def below(parts: dict) -> list:
+        return [["  " + word, *[""] * (len(words) - 1), *(f"{part[key]:,}" for key in COUNTS)] for word, part in parts.items()]
+
+    for row in rows:
+        lines.append([short(str(row[key])) for key in words] + [f"{row[key]:,}" for key in COUNTS])
+        if len(row["models"]) > 1:
+            lines += below(row["models"])
     lines.append(["all", *([str(sum(row["agents"] for row in rows))] if grouped else []), "", ""]
-                 + [f"{sum(row[key] for row in rows):,}" for key in numbers])
+                 + [f"{sum(row[key] for row in rows):,}" for key in COUNTS])
+    lines += below(add_parts(row["models"] for row in rows))
     widths = [max(len(line[column]) for line in lines) for column in range(len(lines[0]))]
     return "\n".join("  ".join(cell.ljust(width) if column < len(words) else cell.rjust(width)  # words left, numbers right
                                for column, (cell, width) in enumerate(zip(line, widths))).rstrip() for line in lines)

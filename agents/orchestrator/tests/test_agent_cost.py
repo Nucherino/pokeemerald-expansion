@@ -2,7 +2,8 @@
 
 agent_cost.py on made-up folders of transcripts: the sums and the weights, a message the stream wrote three
 times counted once, the adding-up by ticket, the faults, the session's own transcript and the spending marks,
-and that nothing naming a session, an agent or the machine is printed, whatever goes wrong."""
+and that nothing naming a session, an agent or the machine is printed, whatever goes wrong. Also the tokens by
+model, the short forms of a label that names several tickets, and the note for a call still without a result."""
 import contextlib
 import io
 import json
@@ -105,10 +106,11 @@ class Counting(Case):
         self.write("a0feedbeef0000000", line("x", "2026-01-01T12:00:00Z", used("msg_8", "model-b", 1, 0, 0, 1)), {"description": "a late one"})
         self.assertEqual([row["label"] for row in self.rows(self.folder)], ["(no label)", "build:TLS-001", "review:TLS-001", "a late one"])
 
-    def test_the_table_ends_with_the_sum_of_all_rows(self):
+    def test_the_table_ends_with_the_sum_of_all_rows_and_its_parts_by_model(self):
         _, out, _ = self.run_it(self.folder)
-        last = out.strip().splitlines()[-1].split()
-        self.assertEqual((last[0], last[-1]), ("all", f"{8265 + 901 + 22:,}"))
+        total, parts = [line.split() for line in out.strip().splitlines()[-2:]]
+        self.assertEqual((total[0], total[-1]), ("all", f"{8265 + 901 + 22:,}"))
+        self.assertEqual((parts[0], parts[1:]), ("other", total[1:]))  # these made-up models are of no family
 
     def test_transcripts_below_the_folder_count_and_one_reached_twice_counts_once(self):
         below = self.folder / "workflows" / "run-1"
@@ -332,6 +334,139 @@ class Notes(Case):
         self.assertEqual((code, json.loads(out)[0]["weighted"]), (0, 1250))
         self.assertIn("400 tokens were written to the one-hour cache", err)
         self.assertIn("low by 300", err)
+
+
+class Models(Case):
+    """The tokens of each model's family, apart."""
+
+    def setUp(self):
+        super().setUp()
+        for number, (label, models) in enumerate([("build:TLS-001", ["claude-sonnet-9-9"]),
+                                                  ("review:TLS-001", ["claude-opus-9-9", "claude-haiku-9-9"]),
+                                                  ("probe", ["claude-fable-9"])]):
+            self.write(f"a0feedbeef00002{number:02}",
+                       "\n".join(line("x", f"2026-01-01T1{number}:00:0{each}Z", used(f"msg_{number}{each}", model, 0, 0, 0, 100 * (each + 1)))
+                                 for each, model in enumerate(models)), {"description": label})
+
+    def under(self, out, row):
+        """The lines under a row of the table: {family: (messages, output, weighted)}."""
+        lines, found = out.splitlines(), {}
+        start = next(number for number, text in enumerate(lines) if text.startswith(row))
+        for text in lines[start + 1:]:
+            if not text.startswith("  "):
+                break
+            words = text.split()
+            found[words[0]] = (words[1], words[-2], words[-1])
+        return found
+
+    def test_under_the_sum_stands_a_line_for_each_model(self):
+        _, out, _ = self.run_it(self.folder)
+        self.assertEqual(self.under(out, "all "), {"sonnet": ("1", "100", "500"), "opus": ("1", "100", "500"),
+                                                   "haiku": ("1", "200", "1,000"), "fable": ("1", "100", "500")})
+        self.assertEqual([words.split()[0] for words in out.splitlines()[-4:]], ["sonnet", "opus", "haiku", "fable"])
+        # the family only: the exact name stands where it stood, in the model column
+        self.assertEqual(out.count("claude-sonnet-9-9"), 1)
+        self.assertEqual(self.under(out, "build:TLS-001"), {})  # one model: the row is its own part
+
+    def test_json_gives_each_rows_parts_by_model(self):
+        rows = {row["label"]: row for row in self.rows(self.folder)}
+        self.assertEqual({family: (part["messages"], part["output_tokens"], part["weighted"])
+                          for family, part in rows["review:TLS-001"]["models"].items()},
+                         {"opus": (1, 100, 500), "haiku": (1, 200, 1000)})
+        self.assertEqual(sorted(rows["build:TLS-001"]["models"]), ["sonnet"])
+
+    def test_by_ticket_shows_each_models_part_of_a_tickets_row(self):
+        row = {row["label"]: row for row in self.rows(self.folder, "--by-ticket")}["TLS-001"]
+        self.assertEqual({family: part["weighted"] for family, part in row["models"].items()}, {"sonnet": 500, "opus": 500, "haiku": 1000})
+        _, out, _ = self.run_it(self.folder, "--by-ticket")
+        self.assertEqual(self.under(out, "TLS-001"), {"sonnet": ("1", "100", "500"), "opus": ("1", "100", "500"),
+                                                      "haiku": ("1", "200", "1,000")})
+
+    def test_the_parts_add_up_to_the_row_to_the_token(self):
+        self.write("a0feedbeef0000300", "\n".join([line("x", "2026-01-01T13:00:00Z", used("msg_a", "claude-opus-9", 0, 2, 0, 0)),  # 2.5
+                                                    line("x", "2026-01-01T13:00:01Z", used("msg_b", "claude-sonnet-9", 0, 2, 0, 0))]),
+                   {"description": "halves"})
+        row = {row["label"]: row for row in self.rows(self.folder)}["halves"]
+        self.assertEqual((row["weighted"], sum(part["weighted"] for part in row["models"].values())), (5, 5))
+
+
+class ShortForms(Case):
+    """Labels that name several tickets without writing every id in full."""
+
+    def booked(self, label):
+        row = {"label": label, "role": "coder", "model": "m", "models": {}, **dict.fromkeys(agent_cost.COUNTS, 1)}
+        return agent_cost.by_ticket([row], known=["BUG", "TLS"])[0]["label"]
+
+    def several(self, *numbers):
+        return f"(several: {', '.join(f'TLS-{number:03}' for number in numbers)})"
+
+    def test_a_short_form_is_read_as_the_ids_it_names(self):
+        for label, numbers in [
+            ("review:TLS-097..106", range(97, 107)), ("TLS-097...099", range(97, 100)), ("TLS-097…099", range(97, 100)),
+            ("TLS-097 .. 099", range(97, 100)), ("TLS-097..TLS-099", range(97, 100)), ("build:TLS-097-099", range(97, 100)),
+            ("TLS-097, 098, 099", [97, 98, 99]), ("TLS-097,098", [97, 98]), ("TLS-097/098", [97, 98]),
+            ("TLS-097 + 099", [97, 99]), ("TLS-097 & 099", [97, 99]), ("TLS-097 and 099", [97, 99]),
+            ("TLS-097, 099, and 101", [97, 99, 101]), ("fix:TLS-097..099, 101 (2)", [97, 98, 99, 101]),
+        ]:
+            self.assertEqual(self.booked(label), self.several(*numbers), label)
+        self.assertEqual(self.booked("BUG-004, TLS-097/098"), "(several: BUG-004, TLS-097, TLS-098)")
+
+    def test_a_form_that_is_not_read_is_booked_to_no_ticket(self):
+        for label in ["TLS-097..99", "TLS-097..1060", "TLS-106..097", "TLS-097-097", "TLS-097..BUG-004",
+                      "TLS-097 to 099", "TLS-097 - 099", "TLS-097 -> 099", "TLS-097; 098", "TLS-097 | 098",
+                      "TLS-097, 098 through 100"]:
+            self.assertEqual(self.booked(label), "(not shared out)", label)
+
+    def test_a_number_that_is_no_tickets_leaves_the_label_with_its_one(self):
+        for label in ["TLS-001 (2)", "TLS-001, 2 fixes", "TLS-001-2", "TLS-001 100 cases", "TLS-001, 50% done",
+                      "TLS-001 and 2nd try", "TLS-001, 2026-12-30", "TLS-001 - the draw", "waiting on TLS-001...",
+                      "TLS-001 to review", "TLS-001/v2"]:
+            self.assertEqual(self.booked(label), "TLS-001", label)
+
+
+class Waiting(Case):
+    """A transcript whose last message is a tool call without a result: its agent may be waiting on it."""
+
+    NOTE = "1 of 1 transcripts end in a tool call with no result: the agent may still be running"
+
+    def said(self, *steps):
+        """The notes for one made-up transcript. A step is ("call" or "result", id), ("say" or "ask", words)."""
+        lines = []
+        for number, (kind, value) in enumerate(steps):
+            if kind in ("call", "say"):
+                block = {"type": "tool_use", "id": value, "name": "Bash", "input": {}} if kind == "call" else {"type": "text", "text": value}
+                # the calls of one test belong to one message, as the stream writes a message's blocks one a line
+                message = {**used("msg_c" if kind == "call" else f"msg_{number}", "model-b", 0, 0, 0, 1), "content": [block]}
+                lines.append(line("x", f"2026-01-01T10:00:{number:02}Z", message))
+            else:
+                content = [{"type": "tool_result", "tool_use_id": value, "content": "done"}] if kind == "result" else value
+                lines.append(line("x", f"2026-01-01T10:00:{number:02}Z", {"role": "user", "content": content}, "user"))
+        self.write("a0feedbeef0000001", "\n".join(lines) + "\n")
+        code, _, err = self.run_it(self.folder)
+        self.assertEqual(code, 0, err)
+        return err
+
+    def test_a_call_without_a_result_is_noted_as_still_running(self):
+        self.assertIn(self.NOTE, self.said(("ask", "go"), ("call", "toolu_a")))
+
+    def test_of_several_calls_one_still_without_a_result_is_enough(self):
+        self.assertIn(self.NOTE, self.said(("call", "toolu_a"), ("call", "toolu_b"), ("result", "toolu_a")))
+        self.assertIn(self.NOTE, self.said(("call", "toolu_a"), ("result", "toolu_a"), ("call", "toolu_b")))
+
+    def test_an_answered_call_and_a_call_left_behind_get_no_note(self):
+        for steps in [(("call", "toolu_a"), ("result", "toolu_a")),
+                      (("call", "toolu_a"), ("call", "toolu_b"), ("result", "toolu_b"), ("result", "toolu_a")),
+                      (("call", "toolu_a"), ("result", "toolu_a"), ("say", "done")),
+                      (("call", "toolu_a"), ("say", "done")),
+                      (("call", "toolu_a"), ("ask", "[stopped]"))]:
+            self.assertEqual(self.said(*steps), "", steps)
+
+    def test_one_written_just_now_is_noted_once(self):
+        self.write("a0feedbeef0000001", line("x", "2026-01-01T10:00:00Z", {**used("msg_c", "model-b", 0, 0, 0, 1),
+                   "content": [{"type": "tool_use", "id": "toolu_a"}]}), age=5)
+        err = self.run_it(self.folder)[2]
+        self.assertIn("written in the last two minutes", err)
+        self.assertNotIn("tool call", err)
 
 
 class Session(Case):
