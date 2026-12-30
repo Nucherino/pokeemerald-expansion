@@ -1,0 +1,102 @@
+{
+ "round": "audit-dec30-sim-pool",
+ "about": "The second run of the one simulator job the owner approved on Dec 30, 2026 (the audit's request: agents/results/audit-dec30/phase7.md, section 4; the owner's words are in the queue's entry of the job): the same 60 fights as the round audit-dec30-sim (a Fire team against Roxanne, three levels of advice, 20 fights each), this time once on one cloud machine of the pool. It shows that the path a balance round would use on cloud machines works with real fights; it decides nothing about the game. The owner chose a round folder of its own for this run (Dec 30, 19:29 UTC), so that nothing stored is changed. This description was written by the orchestrator on Dec 30 at 22:34 UTC, BEFORE the run, from the job's plan file as the planner's script wrote it (the job's id, its commit and its ROM); the run's own times are in the job's record.",
+ "written_by": "agents/orchestrator/aggregate.py, from the stored files; nothing here is a guess",
+ "recorded": {
+  "commit": "71b41f16df11479667c646f6f7e8392a0d3b16d0",
+  "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+  "build": "the cloud machine builds the ROM itself (`make -j4`, the pool brief's step 2), and the job runner compares its sha1 with the job's before the job starts; the job's ROM is the one the fourth landing's build check recorded (agents/results/checks/c8204d5b5a24deef1014afd03b267571a111f25d/build.json), the game being unchanged since",
+  "simulator": "agents/sim/sim.py of the job's commit, started once by agents/orchestrator/run_job.py under the locks; its configuration is in the settings file calibration_m1.json beside the result",
+  "models": "none for the fights: a simulator job starts no model (job_kinds.sim-share.needs_model is false in agents/config/resources.yaml); the session that looks after the cloud machine is the seat caretaker of agents/config/models.yaml (haiku, medium effort)",
+  "dates": "jobs/audit-dec30-sim-pool-fire-fdb71b55b1/record-try1.json holds the run's start and end; planned for Dec 30, 2026, before the approval's end (Dec 31, 19:00 UTC)",
+  "machines": "one cloud machine of the pool, slot 1; its records reach the repository on its own branch (claude/pool-slot-1)"
+ },
+ "complete": "yes",
+ "comparable": "yes",
+ "counts": {
+  "games_planned": 0,
+  "games_found": 0,
+  "games_missing": 0,
+  "games_failed": 0,
+  "jobs_planned": 1,
+  "jobs_missing": 0,
+  "jobs_failed": 0,
+  "answers": 0,
+  "pictures": 0,
+  "states": {}
+ },
+ "missing": {
+  "games": [],
+  "jobs": []
+ },
+ "failed": {
+  "games": [],
+  "jobs": []
+ },
+ "faults": [],
+ "gaps": [
+  "the caretakers' tokens are recorded in no file: they are unknown, and in no total"
+ ],
+ "tokens": {
+  "unit": "weighted tokens (input 1, cache writes 1.25, cache reads 0.1, output 5), by model family; a players' row holds thousands",
+  "players": "unknown",
+  "interviewers": "unknown",
+  "caretakers": "unknown",
+  "total_without_caretakers": "unknown",
+  "machines": {}
+ },
+ "games": [],
+ "jobs": [
+  {
+   "id": "audit-dec30-sim-pool-fire-fdb71b55b1",
+   "state": "done",
+   "tries": [
+    {
+     "try": 1,
+     "state": "done",
+     "exit_code": 0,
+     "commit": "71b41f16df11479667c646f6f7e8392a0d3b16d0",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "kind": "sim-share",
+     "slot": 3,
+     "started": "2026-12-30T22:46:56Z",
+     "ended": "2026-12-30T22:47:16Z",
+     "minutes": 0.3
+    }
+   ],
+   "results": [
+    {
+     "path": "agents/results/rounds/audit-dec30-sim-pool/jobs/audit-dec30-sim-pool-fire-fdb71b55b1/calibration_m1.csv",
+     "bytes": 21151,
+     "sha1": "ca4ed2b22632efcd69a722802e76df6bd8cbbb27"
+    },
+    {
+     "path": "agents/results/rounds/audit-dec30-sim-pool/jobs/audit-dec30-sim-pool-fire-fdb71b55b1/summary_calibration_m1.csv",
+     "bytes": 113,
+     "sha1": "13fe3f957feb2cd72d8e0f830f64f2c3c1361ae5"
+    },
+    {
+     "path": "agents/results/rounds/audit-dec30-sim-pool/jobs/audit-dec30-sim-pool-fire-fdb71b55b1/calibration_m1.json",
+     "bytes": 1285,
+     "sha1": "5e60c6e9a020b2456df71bc574c5cea68361644b"
+    }
+   ],
+   "missing_results": [],
+   "sim": [
+    {
+     "config": "9b677ef88bda",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "setting": {
+      "mode": "controlled",
+      "seed": 0,
+      "skill": "average",
+      "healed": false,
+      "levers": {
+       "all": {}
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

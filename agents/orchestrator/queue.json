@@ -458,15 +458,20 @@
    },
    "round": "audit-dec30-sim-pool",
    "note": "60 fights, about 1 minutes at 2.5 a second",
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 3,
+   "slot": null,
    "added": "2026-12-30T22:34:17Z",
    "history": [
     "2026-12-30T22:34:17Z queued",
-    "2026-12-30T22:34:40Z assigned to slot 3"
+    "2026-12-30T22:34:40Z assigned to slot 3",
+    "2026-12-30T22:46:56Z started on slot 3",
+    "2026-12-30T22:50:17Z done"
    ],
-   "assigned": "2026-12-30T22:34:40Z"
+   "assigned": "2026-12-30T22:34:40Z",
+   "started": "2026-12-30T22:46:56Z",
+   "heartbeat": "2026-12-30T22:46:56Z",
+   "ended": "2026-12-30T22:50:17Z"
   }
  ]
 }
