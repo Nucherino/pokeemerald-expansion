@@ -12,7 +12,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-204](open/TLS-204-the-gate-s-table-asks-for-the-settings-c.md) | tools | engineering | The gate's table asks for the settings check for a `.claude` folder written in any case | low | 2 | small |  | coder-138 | code-reviewer |
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  | doc-keeper-82 | code-reviewer |
 
-## Implementing (4)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -20,8 +20,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-172](open/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** 2026-12-30 | coder-156 |  |
 | [TLS-206](open/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  | coder-169 |  |
+| [TLS-185](open/TLS-185-the-guard-over-what-approves-a-paid-job.md) | tools | engineering | The guard over what approves a paid job also names the scripts that start players | low | 2 | small |  | coder-164 |  |
 
-## Approved (16)
+## Approved (15)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -38,7 +39,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-207](open/TLS-207-the-gate-s-own-scripts-cannot-be-made-to.md) | tools | engineering | The gate's own scripts cannot be made to load a file beside them in a standard module's place | normal | 1 | normal |  |  |  |
 | [TLS-209](open/TLS-209-the-documents-check-s-reader-stops-test.md) | tools | engineering | The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED | normal | 1 | small |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
-| [TLS-185](open/TLS-185-the-guard-over-what-approves-a-paid-job.md) | tools | engineering | The guard over what approves a paid job also names the scripts that start players | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 
