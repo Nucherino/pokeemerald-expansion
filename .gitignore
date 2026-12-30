@@ -21,3 +21,6 @@ Pokemon Emerald Monotype.html
 
 # git worktrees of coders working on this machine
 .claude/worktrees/
+
+# a machine's own settings for Claude: never committed (check_config.py, rule `unasked`)
+.claude/settings.local.json

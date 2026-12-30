@@ -24,7 +24,7 @@ the orchestrator.
 | Players through `fleet.sh play` | owner, each job; spending approval too | `agents/orchestrator/authorized_jobs.json` on `dev` | `agents/orchestrator/job_auth.py`, `authorized` |
 | Players by hand (`batch.sh`, `playthrough.py`) | owner | nowhere | no script ([the unsafe paths](unsafe-paths.md), path 2) |
 | Change a seat's model or effort | owner | `agents/config/models.yaml` | `check_config.py` checks that files agree and that no project settings file or other tracked script sets one, not the yes |
-| Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`; it does not check the yes |
+| Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`, for a tracked second settings file and for a role file that names a permission mode; it does not check the yes |
 | Give `fleet.sh play` a rule in `.claude/settings.json` | owner | none: O21 added none | `check_config.py`, rule `unasked`: a rule there is a fault |
 | Change a frozen surface | owner | ledger, section 4 (O14: one kind of fix) | no script checks the yes; [Frozen surfaces](frozen-surfaces.md) |
 | Turn GitHub's checks on, change branch protection | owner | ledger, section 4 (O3, O20) | no script |
@@ -56,7 +56,8 @@ git show origin/dev:.claude/settings.json | sha1sum
 ```
 
 On Dec 30, with `dev` at d5928b57 (lines 3, 4, 6) and the audit's branch checked out (lines 1, 2, 5), they printed
-(comments cut at `...`):
+what follows (comments cut at `...`), all but the line that starts `checked`: that one is line 5's as the script
+prints it since TLS-175.
 
 ```
   approved: true
@@ -67,7 +68,7 @@ On Dec 30, with `dev` at d5928b57 (lines 3, 4, 6) and the audit's branch checked
   approved: false                 # no spending approval is recorded: ...
   marks: []                       # weighted tokens at which the orchestrator stops and asks; ...
  "jobs": []
-checked .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+checked the role files for a permission mode, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 fd792a1a3613a64c48c6dc647adef19f0662d2d9  -
 ```
 
@@ -79,8 +80,9 @@ fd792a1a3613a64c48c6dc647adef19f0662d2d9  -
 | The play line (line 5) | the settings allow no command: the check's line says `0 faults`. The play line's own check of an authorized job (`job_auth.py`) is the gate |
 | The settings on `dev` (line 6) | `fd79...`: `dev` holds the file with the two `fleet.sh play` rules (Dec 30). `b5cd...`: the file without them (TLS-115, the value of `sha1sum .claude/settings.json` in a checkout of the audit's branch). The line shows `b5cd...` once that branch is on `dev` |
 
-What the settings file does not cover: a session's own mode, a user's own settings and the product's behaviour are
-not read by any script here ([UNVERIFIED]). A session whose mode does not ask can still run a command.
+What the settings file does not cover: a session's own mode, a user's own settings, local settings that git does
+not track and the product's behaviour ([UNVERIFIED]); the rule `unasked` reads none of them. A session whose
+mode does not ask can still run a command.
 
 Branch protection: the ruleset was read back on Dec 30
 ([the stored answer](../../../agents/results/audit-dec30/evidence/branch-ruleset.json)). Whether it stands

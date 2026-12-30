@@ -148,6 +148,91 @@ class Unasked(unittest.TestCase):
         self.assert_fault(None, "cannot be read")
 
 
+class Carried(unittest.TestCase):
+    """The rule `unasked` on what a repository could carry beside an empty settings file: made-up folders."""
+    def setUp(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        self.write(".claude/settings.json", '{"permissions": {"allow": []}}')
+
+    def write(self, file: str, text: str) -> None:
+        (self.root / file).parent.mkdir(parents=True, exist_ok=True)
+        (self.root / file).write_text(text)
+
+    def git(self, *words: str) -> None:
+        subprocess.run(["git", "-C", self.root, *words], check=True, capture_output=True)
+
+    def faults(self) -> list[str]:
+        done = run(self.root, "--only", "unasked")
+        lines = done.stdout.splitlines()
+        self.assertEqual(done.returncode, 1 if len(lines) > 1 else 0, done.stdout + done.stderr)
+        return lines[:-1]
+
+    def one(self, file: str, text: str, *words: str) -> None:
+        """With this file added there is one fault, naming the file and saying the words; with no words, none."""
+        with self.subTest(file=file, text=text):
+            self.write(file, text)
+            faults = self.faults()
+            (self.root / file).unlink()
+            self.assertEqual(len(faults), 1 if words else 0, faults)
+            for word in words:
+                self.assertTrue(faults[0].startswith(file + ": ") and word in faults[0], faults)
+
+    def test_a_second_settings_file(self) -> None:
+        for file in (".claude/settings.local.json", ".claude/Settings.Local.json", ".claude/settings.more.json",
+                     ".claude/old/settings.json", "app/.claude/settings.json", "app/.claude/settings.local.json"):
+            for text in ('{"permissions": {"allow": ["Bash(make *)"]}}', "{}"):
+                self.one(file, text, "a second settings file")
+
+    def test_what_is_no_second_settings_file(self) -> None:
+        for file in ("settings.local.json", "app/settings.json", ".claude/agents/settings.md", ".claude/notes.json"):
+            self.one(file, "{}" if file.endswith(".json") else "---\nname: settings\n---\n")
+
+    def test_in_a_checkout_only_a_tracked_one_counts(self) -> None:
+        self.git("init", "-q")
+        self.write(".claude/settings.local.json", '{"permissions": {"allow": ["Bash"]}}')
+        self.assertEqual(self.faults(), [])
+        self.git("add", "-f", ".claude/settings.local.json")
+        self.assertEqual([fault.split(": ")[0] for fault in self.faults()], [".claude/settings.local.json"])
+
+    def test_a_checkout_whose_files_cannot_be_listed(self) -> None:
+        self.write(".git", "gitdir: nowhere\n")
+        self.assertEqual([fault.split(",")[0] for fault in self.faults()], ["the tracked files cannot be listed"])
+
+    def test_beside_a_settings_file_that_cannot_be_used(self) -> None:
+        self.write(".claude/settings.local.json", "{}")
+        for text in ("{", "{}"):
+            with self.subTest(text):
+                self.write(".claude/settings.json", text)
+                self.assertEqual([fault.split(":")[0].split(" cannot")[0] for fault in self.faults()],
+                                 [".claude/settings.local.json", ".claude/settings.json"])
+
+    def test_a_role_file_with_a_permission_mode(self) -> None:
+        """Every value, the asking one and one nobody knows too, and the ways YAML has of writing the key."""
+        role = ".claude/agents/made-up.md"
+        for value in ("bypassPermissions", "acceptEdits", "auto", "dontAsk", "plan", "default", "something-new", ""):
+            self.one(role, f"---\nname: made-up\npermissionMode: {value}\n---\nA job.\n", "permissionMode")
+        for text in ('---\n"permissionMode": auto\n---\n', "---\nname: a\n'permissionMode' : auto\n---\n",
+                     "---\n  name: a\n  permissionMode: auto\n---\n", "---\n{name: a, permissionMode: auto}\n---\n",
+                     "\ufeff---\nname: a\npermissionMode: auto\n---\n", "--- \nname: a\npermissionMode: auto\n--- \n",
+                     "---\r\nname: a\r\npermissionMode: auto\r\n---\r\n"):
+            self.one(role, text, "permissionMode")
+        head = "---\nname: made-up\npermissionMode: bypassPermissions\n---\n"
+        for file in (".claude/agents/more/made-up.md", "app/.claude/agents/made-up.md"):
+            self.one(file, head, "permissionMode")
+
+    def test_a_role_file_without_one(self) -> None:
+        self.one(".claude/agents/made-up.md",
+                 "---\nname: made-up\ndescription: asks in the session's permission mode\n---\nSet no permissionMode.\n")
+
+    def test_git_ignores_the_local_settings(self) -> None:
+        """This repository's own .gitignore, alone: no list of the machine's is read."""
+        shutil.copy(REPO / ".gitignore", self.root / ".gitignore")
+        self.git("init", "-q", "--template=")
+        self.git("-c", "core.excludesFile=" + str(self.root / "none"), "check-ignore", "-q", ".claude/settings.local.json")
+
+
 class Seats(unittest.TestCase):
     """The rule `seats` on a copy of this repository's own role files, launchers, guide and settings."""
     FILES = [".claude/agents", "agents/config", "agents/players/batch.sh", "agents/players/playthrough.py",

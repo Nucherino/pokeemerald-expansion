@@ -87,13 +87,16 @@ python3 agents/orchestrator/check_config.py
 
 It prints this (the first line is shortened here; the counts of role files and scripts can differ for you). The
 second line is about each agent's model and its **effort**, how hard the model is set to think. The third is about
-[`.claude/settings.json`](../../../.claude/settings.json), the project's settings file for the Claude product: its
-list of commands that may run without a question is empty, and it holds nothing else.
+what may run without a question.
+[`.claude/settings.json`](../../../.claude/settings.json), the project's settings file for the Claude product, has
+an empty list of commands that may run so, and holds nothing else. Git **tracks** no second settings file under a
+`.claude/` folder: a tracked file is one that Git keeps in the history. And no role file's header names a
+**permission mode**, the setting for whether a session asks before it acts.
 
 ```
 checked 9 role files (analyst, ..., team-lead) for the session tools: ...: 0 faults
 checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
-checked .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+checked the role files for a permission mode, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 ```
 
 This shows what the files ask for, not what the running agent gets. About the tool that starts another agent

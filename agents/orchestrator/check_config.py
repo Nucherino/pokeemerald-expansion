@@ -20,10 +20,14 @@ put together at run time, handed to another script that hands it on, or -m befor
 
 The project's settings (the rule `unasked`, the owner's yes of Dec 30, TLS-115): .claude/settings.json lets nothing run
 without a question. It is JSON whose one key is `permissions`, whose one key is `allow`, an empty list; anything else
-there is a fault. It does not hold what else a session is given: for this rule .claude/settings.local.json, a user's
-own settings and a session's permission mode are not read. A session whose mode does not ask can still run a command; the evidence the
-repository has for that is the cloud session of agents/results/audit-dec30/probe/driver.md, which ran its job's commands
-at a commit whose settings named none of them.
+there is a fault. Since TLS-175 also what the repository could carry beside it: a second settings file under a .claude/
+folder that git tracks (a .json whose name holds "settings", such as settings.local.json), and a role file whose header
+names a permission mode. No value of that key is listed as one that asks, so every value, known or not, is a fault; no
+role file needs the key. It does not hold what else a session is given: local settings that git does not track, a user's
+own settings and a session's permission mode are not read. Nor is another header key of a role file (its hooks), a
+command's or a skill's file, or a key written with YAML escapes. A session whose mode does not ask can still run a
+command; the evidence the repository has for that is the cloud session of agents/results/audit-dec30/probe/driver.md,
+which ran its job's commands at a commit whose settings named none of them.
 
 The header line is a setting, not yet a proof. This reads what a file asks for. Whether the runtime really
 withholds the tools (also those loaded later through a search) is shown only by starting each role once, which
@@ -44,6 +48,9 @@ ROOT = Path(__file__).resolve().parents[2]
 SERVER = "mcp__claude-code-remote"  # withholds every tool of that server
 WITHHELD = [SERVER, "CronCreate", "CronDelete", "CronList", "ScheduleWakeup", "RemoteTrigger"]
 SETTINGS = ".claude/settings.json"
+SECOND = r"(?i)(?:^|/)\.claude/(?:.*/)?[^/]*settings[^/]*\.json$"  # a settings file; only SETTINGS itself may be tracked
+ROLE_FILE = r"(?i)(?:^|/)\.claude/agents/.*\.md$"  # also of a .claude/ folder further down
+MODE = r"(?i)permission[_-]?mode"  # the key, however it is quoted, spaced, indented or put between braces
 
 
 def header(text: str) -> dict[str, str]:
@@ -348,18 +355,42 @@ def once(pairs: list) -> dict:
     return dict(pairs)
 
 
+def carried(root: Path) -> list[str]:
+    """Beside SETTINGS: a second settings file that git tracks, and a role file with a permission mode of its own."""
+    faults = []
+    try:
+        files = tracked(root)
+    except (OSError, subprocess.CalledProcessError) as error:
+        files, faults = [], [f"the tracked files cannot be listed, so no second settings file was looked for: {error}"]
+    faults += [f"{name}: git tracks it, a second settings file; only {SETTINGS} may be committed"
+               for name in files if name != SETTINGS and re.search(SECOND, name)]
+    roles = {path.relative_to(root).as_posix() for path in (root / ".claude/agents").rglob("*.md")}
+    for name in sorted(roles | {name for name in files if re.search(ROLE_FILE, name)}):
+        if not (root / name).is_file():
+            continue
+        text = (root / name).read_text(errors="replace")
+        lines = text.split("\n")
+        head = "\n".join(lines[1:lines.index("---", 1)]) if header(text) else text  # no header to tell apart: all of it
+        if key := re.search(MODE, head):
+            faults.append(f"{name}: its header names {key[0]}: a role file may not set a permission mode, whatever the value")
+    return faults
+
+
 def unasked(root: Path) -> tuple[str, list[str]]:
-    """The project's settings let nothing run without a question: an empty permissions.allow, and nothing else."""
-    checked = f"{SETTINGS} for an empty permissions.allow and nothing else"
+    """The repository lets nothing run without a question: an empty permissions.allow and nothing else in the project's
+    settings, and nothing that carried() finds."""
+    checked = (f"the role files for a permission mode, the tracked files for a second settings file, and "
+               f"{SETTINGS} for an empty permissions.allow and nothing else")
+    faults = carried(root)
     try:
         settings = json.loads((root / SETTINGS).read_text(), object_pairs_hook=once)
     except (OSError, ValueError, RecursionError) as error:
-        return checked, [f"{SETTINGS} cannot be read: {error}"]
+        return checked, faults + [f"{SETTINGS} cannot be read: {error}"]
     permissions = settings.get("permissions") if isinstance(settings, dict) else None
     allow = permissions.get("allow") if isinstance(permissions, dict) else None
     if not isinstance(allow, list):
-        return checked, [f"{SETTINGS}: it has no list permissions.allow; it says {json.dumps(settings)[:200]}"]
-    faults = [f"{SETTINGS}: the key {key} may not be there" for key in settings if key != "permissions"]
+        return checked, faults + [f"{SETTINGS}: it has no list permissions.allow; it says {json.dumps(settings)[:200]}"]
+    faults += [f"{SETTINGS}: the key {key} may not be there" for key in settings if key != "permissions"]
     faults += [f"{SETTINGS}: the key permissions.{key} may not be there" for key in permissions if key != "allow"]
     faults += [f"{SETTINGS}: permissions.allow holds {json.dumps(entry)}, and it must be empty" for entry in allow]
     return checked, faults
