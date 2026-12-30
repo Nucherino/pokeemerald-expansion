@@ -23,15 +23,20 @@
     "date": "2026-12-30",
     "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 1,
+   "slot": null,
    "added": "2026-12-30T11:31:46Z",
    "history": [
     "2026-12-30T11:31:46Z queued",
-    "2026-12-30T11:31:50Z assigned to slot 1"
+    "2026-12-30T11:31:50Z assigned to slot 1",
+    "2026-12-30T11:39:59Z started on slot 1",
+    "2026-12-30T12:02:53Z done; its record frees slot 1, and the session was kept"
    ],
-   "assigned": "2026-12-30T11:31:50Z"
+   "assigned": "2026-12-30T11:31:50Z",
+   "started": "2026-12-30T11:39:59Z",
+   "heartbeat": "2026-12-30T11:39:59Z",
+   "ended": "2026-12-30T12:02:53Z"
   },
   {
    "id": "story-2-of-5-a28f6a81-ea2b242d",
@@ -55,15 +60,20 @@
     "date": "2026-12-30",
     "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 2,
+   "slot": null,
    "added": "2026-12-30T11:31:46Z",
    "history": [
     "2026-12-30T11:31:46Z queued",
-    "2026-12-30T11:31:50Z assigned to slot 2"
+    "2026-12-30T11:31:50Z assigned to slot 2",
+    "2026-12-30T12:18:55Z started on slot 2",
+    "2026-12-30T12:44:44Z done; its record frees slot 2, and the session was kept"
    ],
-   "assigned": "2026-12-30T11:31:50Z"
+   "assigned": "2026-12-30T11:31:50Z",
+   "started": "2026-12-30T12:18:55Z",
+   "heartbeat": "2026-12-30T12:18:55Z",
+   "ended": "2026-12-30T12:44:44Z"
   },
   {
    "id": "story-3-of-5-a28f6a81-ea2b242d",
@@ -87,15 +97,20 @@
     "date": "2026-12-30",
     "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 3,
+   "slot": null,
    "added": "2026-12-30T11:31:46Z",
    "history": [
     "2026-12-30T11:31:46Z queued",
-    "2026-12-30T11:31:50Z assigned to slot 3"
+    "2026-12-30T11:31:50Z assigned to slot 3",
+    "2026-12-30T12:18:29Z started on slot 3",
+    "2026-12-30T12:36:37Z done; its record frees slot 3, and the session was kept"
    ],
-   "assigned": "2026-12-30T11:31:50Z"
+   "assigned": "2026-12-30T11:31:50Z",
+   "started": "2026-12-30T12:18:29Z",
+   "heartbeat": "2026-12-30T12:18:29Z",
+   "ended": "2026-12-30T12:36:37Z"
   },
   {
    "id": "story-4-of-5-a28f6a81-ea2b242d",
@@ -119,15 +134,20 @@
     "date": "2026-12-30",
     "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 4,
+   "slot": null,
    "added": "2026-12-30T11:31:46Z",
    "history": [
     "2026-12-30T11:31:46Z queued",
-    "2026-12-30T11:31:50Z assigned to slot 4"
+    "2026-12-30T11:31:50Z assigned to slot 4",
+    "2026-12-30T12:18:49Z started on slot 4",
+    "2026-12-30T12:36:27Z done; its record frees slot 4, and the session was kept"
    ],
-   "assigned": "2026-12-30T11:31:50Z"
+   "assigned": "2026-12-30T11:31:50Z",
+   "started": "2026-12-30T12:18:49Z",
+   "heartbeat": "2026-12-30T12:18:49Z",
+   "ended": "2026-12-30T12:36:27Z"
   },
   {
    "id": "story-5-of-5-a28f6a81-ea2b242d",
@@ -151,15 +171,20 @@
     "date": "2026-12-30",
     "words": "Best for us: one, then five: Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run."
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 5,
+   "slot": null,
    "added": "2026-12-30T11:31:46Z",
    "history": [
     "2026-12-30T11:31:46Z queued",
-    "2026-12-30T11:31:50Z assigned to slot 5"
+    "2026-12-30T11:31:50Z assigned to slot 5",
+    "2026-12-30T12:18:41Z started on slot 5",
+    "2026-12-30T12:39:37Z done; its record frees slot 5, and the session was kept"
    ],
-   "assigned": "2026-12-30T11:31:50Z"
+   "assigned": "2026-12-30T11:31:50Z",
+   "started": "2026-12-30T12:18:41Z",
+   "heartbeat": "2026-12-30T12:18:41Z",
+   "ended": "2026-12-30T12:39:37Z"
   }
  ]
 }
