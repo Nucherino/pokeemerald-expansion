@@ -10,11 +10,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-212](open/TLS-212-a-command-that-works-through-a-folder-on.md) | tools | engineering | A command that works through a folder: one rule in the teams' guide and in every role file | high | 1 | small | **yes** 2026-12-30 | coder-173 | code-reviewer |
 | [TLS-143](open/TLS-143-a-result-file-that-is-not-the-machine-s.md) | tools | engineering | A result file that is not the machine's is a fault of the round | normal | 2 | small |  | coder-136 | code-reviewer |
 
-## Implementing (4)
+## Testing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-132](open/TLS-132-one-game-has-a-bound-and-a-second-launch.md) | tools | engineering | One game has a bound, and a second launcher does not pay for the same games | high | 1 | hard | **yes** 2026-12-30 | senior-coder-5 |  |
+| [TLS-132](open/TLS-132-one-game-has-a-bound-and-a-second-launch.md) | tools | engineering | One game has a bound, and a second launcher does not pay for the same games | high | 1 | hard | **yes** 2026-12-30 | senior-coder-5 | code-reviewer |
+
+## Implementing (3)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
 | [TLS-180](open/TLS-180-what-a-recorded-yes-of-the-owner-holds-s.md) | tools | engineering | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back | normal | 2 | small | **yes** 2026-12-30 | coder-177 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-215](open/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 |  |
