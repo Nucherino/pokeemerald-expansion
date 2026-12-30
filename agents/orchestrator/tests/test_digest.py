@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
@@ -52,6 +53,18 @@ class Made(unittest.TestCase):
         path = self.root / "agents/results/rounds/t1/manifest.json"
         path.write_text(path.read_text().replace('"answers": 5', '"answers": 9'))
         self.assertIn("5 answers from 3 games (THE MANIFEST SAYS 9)", digest.summary(digest.collect("t1", self.root))[0])
+
+    def test_the_check_fails_on_a_count_that_is_not_the_manifests(self) -> None:
+        path = self.root / "agents/results/rounds/t1/manifest.json"
+        stored = path.with_name("interviews.json")
+        with mock.patch.object(digest, "REPO", self.root), mock.patch.object(digest.collect, "__defaults__", (self.root,)), contextlib.redirect_stdout(io.StringIO()) as said:
+            self.assertEqual((digest.main(["t1"]), digest.main(["t1", "--check"])), (0, 0))
+            path.write_text(path.read_text().replace('"answers": 5', '"answers": 9'))
+            self.assertEqual(digest.main(["t1"]), 0)  # the stored digest is what the answers give, and still not the manifest's number
+            before = stored.read_bytes()
+            self.assertEqual(digest.main(["t1", "--check"]), 1)
+        self.assertIn("agents/results/rounds/t1/manifest.json counts 9 answers and the stored ones are 5", said.getvalue())
+        self.assertEqual(stored.read_bytes(), before)
 
     def test_no_manifest(self) -> None:
         with self.assertRaisesRegex(digest.No, "manifest.json cannot be read: run `python3 agents/orchestrator/aggregate.py t2` first"):

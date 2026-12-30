@@ -12,7 +12,8 @@ answer counts as second-hand when it says, in a few known phrases, that the play
 that count is a floor. A line of interview.md that is not a question and an answer is counted as not read, never
 dropped. The answers' number is compared with the manifest's.
 
---check writes nothing and ends with 1 when the stored interviews.json is not what the stored answers give.
+--check writes nothing and ends with 1 when the stored interviews.json is not what the stored answers give, or when
+their number is not the manifest's.
 It starts nothing and costs nothing.
 """
 import argparse
@@ -114,10 +115,13 @@ def main(arguments: list[str] | None = None) -> int:
         text = json.dumps(made, indent=1, ensure_ascii=False) + "\n"
         print("\n".join(summary(made)))
         if a.check:
+            faults = []
             if not path.is_file() or path.read_text() != text:
-                print(f"{ROUNDS}/{a.round}/interviews.json is not what the stored answers give: run digest.py {a.round} again")
-                return 1
-            return 0
+                faults.append(f"{ROUNDS}/{a.round}/interviews.json is not what the stored answers give: run digest.py {a.round} again")
+            if made["answers"] != made["answers_in_manifest"]:
+                faults.append(f"{ROUNDS}/{a.round}/manifest.json counts {made['answers_in_manifest']} answers and the stored ones are {made['answers']}")
+            print("".join(f"{fault}\n" for fault in faults), end="")
+            return 1 if faults else 0
         path.write_text(text)
     except No as why:
         print(f"refused: {why}", file=sys.stderr)

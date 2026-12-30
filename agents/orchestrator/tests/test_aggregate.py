@@ -267,6 +267,65 @@ class MadeUp(unittest.TestCase):
         self.describe(games={}, jobs=["sim-fire", "sim-water", "sim-grass", "sim-ice"], recorded={"commit": "unknown", "rom_sha1": "unknown"})
         self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "yes")  # shown by the records themselves
 
+    def test_only_40_hex_digits_are_a_commit_or_a_roms_hash(self) -> None:
+        """What agrees without being a hash shows nothing: two games that both say "x" ran on no known commit."""
+        names = ["fire-average-0-r9a", "water-average-0-r9a"]
+        self.describe(games={"r9a": names}, jobs=[], recorded={})
+        for name in names:
+            self.game(name, commit="x", rom_sha1="x")
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["comparable"], m["complete"]), ("unknown", "no"))
+        self.assertEqual(m["faults"], [f"{name}: its {fact} is 'x', not 40 hex digits: not compared" for name in names for fact in ("commit", "rom_sha1")])
+        for junk in ("1" * 39, "1" * 41, "g" * 40, "A" * 40, COMMIT + "\n", "", None, 7, ["x"]):
+            with self.subTest(junk=junk):
+                for name in names:
+                    self.game(name, again=True, commit=junk, rom_sha1=ROM)
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["comparable"], len(m["faults"])), ("unknown", 2))
+        for name in names:
+            self.game(name, again=True, commit="unknown", rom_sha1=ROM)  # what playthrough.py writes for a fact it cannot know
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["comparable"], m["faults"]), ("unknown", []))
+        for name in names:
+            self.game(name, again=True, commit=COMMIT, rom_sha1=ROM)
+        self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "yes")
+        self.describe(games={"r9a": names}, jobs=["sim-fire"], recorded={})
+        self.record("sim-fire", 1, "done", commit="x")
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["comparable"], m["faults"]), ("unknown", ["job sim-fire: its commit is 'x', not 40 hex digits: not compared"]))
+        self.record("sim-fire", 2, "done")
+        self.describe(games={"r9a": names}, jobs=["sim-fire"], recorded={"commit": "x", "rom_sha1": ROM})
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["comparable"], m["faults"]), ("unknown", ["round.json: its commit is 'x', not 40 hex digits: not compared"]))
+
+    def test_a_round_with_something_missing_is_not_shown_comparable(self) -> None:
+        names = ["fire-average-0-r9a", "water-average-0-r9a"]
+        self.describe(games={"r9a": names}, jobs=[])
+        self.game(names[0], commit=COMMIT, rom_sha1=ROM)
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["comparable"], m["gaps"][-1]), ("unknown", "not shown comparable: 1 planned games and 0 planned jobs are missing"))
+        self.game(names[1], commit=COMMIT, rom_sha1=ROM)
+        self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "yes")
+        self.describe(games={"r9a": names}, jobs=["sim-fire"])
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["comparable"], m["gaps"][-1]), ("unknown", "not shown comparable: 0 planned games and 1 planned jobs are missing"))
+        self.record("sim-fire", 1, "done", commit="3" * 40)
+        self.describe(games={"r9a": names}, jobs=["sim-fire", "sim-ice"])
+        self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "no")  # two commits are seen, whatever is missing
+
+    def test_a_run_named_twice_in_the_table_of_games_is_a_fault(self) -> None:
+        names = ["fire-average-0-r9a", "water-average-0-r9a"]
+        self.describe(games={"r9a": names}, jobs=[])
+        for name in names:
+            self.game(name)
+        table = self.root / "agents/results/playthrough_runs.csv"
+        table.write_text(f"run,dollars\n{names[0]},1\n{names[1]},2\nanother-rounds-game,3\nanother-rounds-game,3\n{names[0]},9\n")
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["faults"], [f"{names[0]}: agents/results/playthrough_runs.csv names it more than once, at lines 2 and 6: no row is taken"])
+        self.assertEqual([g["report"] for g in m["games"]], ["unknown", {"dollars": "2"}])
+        self.assertEqual(m["complete"], "no")
+        self.assertNotIn("have no row", " ".join(m["gaps"]))
+
     def test_a_job_is_done_only_with_exit_code_0(self) -> None:
         for job in ("sim-fire", "sim-water", "sim-grass"):
             self.record(job, 1, "done")

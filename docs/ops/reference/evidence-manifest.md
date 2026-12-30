@@ -61,11 +61,11 @@ The orchestrator writes it. "Read by" names functions of `aggregate.py`.
 | `round`, `about`, `recorded` | from `round.json` | `collect` |
 | `written_by` | the script's name | `collect` |
 | `complete` | `yes` or `no`: nothing missing or failed, no fault, and the round plans something | `collect` |
-| `comparable` | `yes`, `no` or `unknown`: one commit and one ROM for every game and job, the recorded ones where recorded | `collect` |
+| `comparable` | `yes`, `no` or `unknown`: one commit and one ROM for every game and job, the recorded ones where recorded; never `yes` while a planned game or job is missing | `collect` |
 | `counts` | `games_planned`, `games_found`, `games_missing`, `games_failed`, `jobs_planned`, `jobs_missing`, `jobs_failed`, `answers`, `pictures`, `states` | `collect` |
 | `missing` | `games` and `jobs`: planned and not there | `collect` |
 | `failed` | `games` and `jobs`: there and not done | `collect` |
-| `faults` | what contradicts the plan, or a game's folder | `collect`, `games_of` |
+| `faults` | what contradicts the plan or a game's folder; a commit or ROM's hash that is neither 40 hex digits nor `unknown`; a run of the round that the table of games names more than once | `collect`, `games_of` |
 | `gaps` | the facts no file records, and why not comparable | `collect` |
 | `games` | one entry a game (below) | `game` |
 | `jobs` | one entry a job (below) | `jobs_of` |
@@ -77,8 +77,9 @@ The orchestrator writes it. "Read by" names functions of `aggregate.py`.
 | `name`, `type`, `skill`, `starter`, `tag` | which game | the folder's name in `agents/saved_runs/` |
 | `state`, `why`, `badges`, `travel` | where the game stands | the game's `status.json` |
 | `type_in_status` | there only when `status.json` names another type | `status.json` |
-| `commit`, `rom_sha1`, `model`, `effort`, `temper`, `slot`, `session_title`, `started`, `ended` | the game's facts, or `unknown` | `status.json` |
+| `commit`, `rom_sha1`, `model`, `effort`, `temper`, `slot`, `session_title`, `started`, `ended` | the game's facts, or `unknown`; `commit` and `rom_sha1` are kept as the file writes them, a fault or not | `status.json` |
 | `report` | `play_hours`, `sessions`, `calls`, `ktokens`, `dollars`, `bugs`, `hints`, `trainer_losses`, or `unknown` | `agents/results/playthrough_runs.csv` |
+| `report_lines` | there only when the table names the run more than once: the lines that name it; `report` is then `unknown` | `agents/results/playthrough_runs.csv` |
 | `files.missing` | of `status.json`, `game.sav`, `journal.md`, `battles.csv`: not there or empty | the folder |
 | `files.also` | which of `interview.md`, `bugs.md`, `hints.md`, `stops.log` are there | the folder |
 | `files.pictures`, `files.answers` | how many | `shots/`, `interview.md` |

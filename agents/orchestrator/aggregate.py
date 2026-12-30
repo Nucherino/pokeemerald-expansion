@@ -20,9 +20,12 @@ manifest's `gaps` say which facts those are. A planned game or job that is not t
 counts as done only when its status says `done` and its four files are there and not empty; a job only when its
 newest record says `done` with exit code 0. Anything else (still playing, parked, stuck, cut short, a record that
 cannot be read) is listed as failed with its state; none is left out, and none is counted as done. A round is
-complete when it plans something and nothing is missing or failed. It is comparable only when its games and jobs
-are shown to share one commit and one ROM, and those are the round's own where it records them: where that was
-never recorded, the manifest says "unknown", and --check does not pass.
+complete when it plans something and nothing is missing, failed or at fault. It is comparable only when its games
+and jobs are shown to share one commit and one ROM, and those are the round's own where it records them: where that
+was never recorded, or a planned game or job is missing, the manifest says "unknown", and --check does not pass.
+A commit or a ROM's hash is 40 hex digits (small letters, as git writes them): anything else but "unknown", in a
+game, a job's newest record or round.json, is a fault and is never compared. A run that the table of games names
+more than once is a fault that names the lines, and none of its rows is taken.
 
 A job's result files are those its command names after `--out` and `--summary` (a simulator job's two CSV files).
 The manifest lists them for every job from its newest record: `results` with size and sha1, `missing_results` for
@@ -54,6 +57,8 @@ PER_GAME = ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_
 FROM_REPORT = ("play_hours", "sessions", "calls", "ktokens", "dollars", "bugs", "hints", "trainer_losses")
 WRITES = ("--out", "--summary")  # the options of a job's command that name a file it writes, as in scheduler.py
 UNKNOWN = "unknown"
+HASHES = ("commit", "rom_sha1")  # the facts that say which game was played
+SHA = r"[0-9a-f]{40}"
 
 
 class No(Exception):
@@ -71,7 +76,11 @@ def planned_names(tag: str, plan) -> tuple[list[str], str]:
     raise No(f"the plan of the tag {tag} is not one this script knows: {plan!r}")
 
 
-def game(folder: Path, name: str, report: dict[str, dict]) -> dict:
+def is_hash(value) -> bool:
+    return isinstance(value, str) and re.fullmatch(SHA, value) is not None
+
+
+def game(folder: Path, name: str, report: dict[str, list]) -> dict:
     """What the stored files of one game say, and nothing else."""
     found = re.fullmatch(r"([a-z]+)-([a-z]+)-([0-2])-([a-z0-9_]+)", name)
     entry = {"name": name, "type": found.group(1).upper() if found else UNKNOWN, "skill": found.group(2) if found else UNKNOWN,
@@ -90,8 +99,11 @@ def game(folder: Path, name: str, report: dict[str, dict]) -> dict:
         entry["type_in_status"] = status["type"]  # said, not put right
     said = lambda fact: status.get(fact) if type(status.get(fact)) in (str, int) and status.get(fact) != "" else UNKNOWN  # noqa: E731
     entry.update({fact: said(fact) for fact in PER_GAME})  # the game's own word, where it has one; nothing is filled in for it
-    row = report.get(name)
-    entry["report"] = {key: row[key] for key in FROM_REPORT if key in row} if row else UNKNOWN
+    entry.update({fact: status.get(fact, UNKNOWN) for fact in HASHES})  # as written, so that what is no hash is seen and named
+    rows = report.get(name, [])  # (line, row) for every row of the table that names this run
+    entry["report"] = {key: rows[0][1][key] for key in FROM_REPORT if key in rows[0][1]} if len(rows) == 1 else UNKNOWN
+    if len(rows) > 1:
+        entry["report_lines"] = [line for line, _ in rows]  # none of them is taken for the others
     entry["files"] = {"missing": missing, "also": [file for file in ALSO if (folder / file).is_file()],
                       "pictures": sum(1 for _ in (folder / "shots").rglob("*.png")) if (folder / "shots").is_dir() else 0,
                       "answers": sum(1 for line in (folder / "interview.md").read_text(errors="replace").splitlines() if line.startswith("- ["))
@@ -105,8 +117,10 @@ def games_of(description: dict, root: Path) -> tuple[list[dict], list[str], list
     saved = root / "agents/saved_runs"
     report = {}
     if (root / "agents/results/playthrough_runs.csv").is_file():
-        with open(root / "agents/results/playthrough_runs.csv", newline="") as rows:
-            report = {row["run"]: row for row in csv.DictReader(rows)}
+        with open(root / "agents/results/playthrough_runs.csv", newline="") as table:
+            rows = csv.DictReader(table)
+            for row in rows:
+                report.setdefault(row["run"], []).append((rows.line_num, row))
     games, missing, faults = [], [], []
     for tag, plan in plans.items():
         names, rule = planned_names(tag, plan)
@@ -211,29 +225,40 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     faults += [f"{g['name']}: its status.json says type {g['type_in_status']}, and its folder's name says {g['type']}" for g in games if "type_in_status" in g]
     if not games and not missing_games and not description.get("jobs"):
         faults.append("the round plans no game and no job: there is nothing to be complete")
+    faults += [f"{g['name']}: agents/results/playthrough_runs.csv names it more than once, at lines {' and '.join(map(str, g['report_lines']))}: no row is taken"
+               for g in games if "report_lines" in g]
     recorded = {key: description.get("recorded", {}).get(key, UNKNOWN) for key in ("commit", "rom_sha1", "build", "simulator", "models", "dates", "machines")}
+    compared = [(g["name"], g) for g in games] + [(f"job {j['id']}", j["tries"][-1]) for j in jobs if j["tries"]]
+    junk = [f"{who}: its {fact} is {str(row[fact])[:60]!r}, not 40 hex digits: not compared" for who, row in [*compared, ("round.json", recorded)]
+            for fact in HASHES if row[fact] != UNKNOWN and not is_hash(row[fact])]
+    faults += junk
     gaps = []
     never = [fact for fact in PER_GAME if games and all(g[fact] == UNKNOWN for g in games)]
     if never:
         gaps.append(f"no game of the round records its {', '.join(never)}: each is unknown")
     gaps += [f"the round's {key} is unknown" for key, value in recorded.items() if value == UNKNOWN]
-    no_report = [g["name"] for g in games if g["report"] == UNKNOWN]
+    no_report = [g["name"] for g in games if g["report"] == UNKNOWN and "report_lines" not in g]
     if no_report:
         gaps.append(f"{len(no_report)} games have no row in agents/results/playthrough_runs.csv: {', '.join(no_report[:5])}")
-    commits = {t["commit"] for j in jobs for t in j["tries"][-1:]} | {g["commit"] for g in games}
-    roms = {t["rom_sha1"] for j in jobs for t in j["tries"][-1:]} | {g["rom_sha1"] for g in games}
+    commits, roms = ({row[fact] if is_hash(row[fact]) else UNKNOWN for _, row in compared} for fact in HASHES)
+    own = {fact: recorded[fact] if is_hash(recorded[fact]) else UNKNOWN for fact in HASHES}  # the round's, as far as it can be compared
     if not commits:
         comparable = UNKNOWN
     elif UNKNOWN in commits or UNKNOWN in roms:
         comparable = UNKNOWN
     else:
-        comparable = "yes" if len(commits) == 1 and len(roms) == 1 and recorded["commit"] in (UNKNOWN, *commits) and recorded["rom_sha1"] in (UNKNOWN, *roms) else "no"
+        comparable = "yes" if len(commits) == 1 and len(roms) == 1 and own["commit"] in (UNKNOWN, *commits) and own["rom_sha1"] in (UNKNOWN, *roms) else "no"
+    why_unknown = "whether every game and job ran on one commit and one ROM is not recorded"
+    if comparable == "yes" and (missing_games or missing_jobs):  # what is not here has not been compared
+        comparable, why_unknown = UNKNOWN, f"{len(missing_games)} planned games and {len(missing_jobs)} planned jobs are missing"
+    elif comparable == "yes" and junk:
+        comparable = UNKNOWN
     if comparable == "no":
         gaps.append(f"not comparable: {len(commits)} commits and {len(roms)} ROMs among the round's games and jobs"
-                    + ("" if recorded["commit"] in (UNKNOWN, *commits) else f"; none is the commit the round records ({str(recorded['commit'])[:10]})")
-                    + ("" if recorded["rom_sha1"] in (UNKNOWN, *roms) else f"; none is the ROM the round records ({str(recorded['rom_sha1'])[:10]})"))
+                    + ("" if own["commit"] in (UNKNOWN, *commits) else f"; none is the commit the round records ({own['commit'][:10]})")
+                    + ("" if own["rom_sha1"] in (UNKNOWN, *roms) else f"; none is the ROM the round records ({own['rom_sha1'][:10]})"))
     elif comparable == UNKNOWN:
-        gaps.append("not shown comparable: whether every game and job ran on one commit and one ROM is not recorded")
+        gaps.append(f"not shown comparable: {why_unknown}")
     return {"round": round_id, "about": description.get("about", ""), "written_by": "agents/orchestrator/aggregate.py, from the stored files; nothing here is a guess",
             "recorded": recorded,
             "complete": "yes" if not (missing_games or missing_jobs or failed_games or failed_jobs or faults) else "no", "comparable": comparable,

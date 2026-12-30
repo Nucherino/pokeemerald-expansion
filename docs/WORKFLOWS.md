@@ -642,13 +642,17 @@ them), and writes `manifest.json`: every game and job, each planned one that is 
 that no file records as the word `unknown`. A game is done only when its status says `done` and its four files are
 there and not empty; a job only when its newest record says `done` with exit code 0; anything else (still playing,
 parked, stuck, cut short) is listed as failed with its state. It moves and changes no stored file.
-`… ROUND --check` writes nothing and passes only for a round that plans something, is complete, and is shown to
-share one commit and one ROM (the round's own, where `round.json` records them); for any other it ends with
-exit code 1 and says which of the three is missing. `… ROUND --from-branch REF` (once for each machine's branch, all in one command) first copies the
-round's job records out of those branches, never over a record that is here already, and then the result files a
-record's command names after `--out` and `--summary` (a simulator job's two CSV files). A result file is taken only
-when it is a plain file of the job's own folder, the job's newest record says `done` with exit code 0, and the branch
-holds that record; a file that is here already is never overwritten: one with other bytes is reported and kept, and
+A commit or a ROM's hash is 40 hex digits, the letters small as git writes them: anything else but `unknown`, in a
+game, a job's newest record or `round.json`, is a fault and is never compared. A round with a planned game or job
+missing is never `comparable: yes`. A run of the round that `playthrough_runs.csv` names more than once is a fault
+that names the lines, and none of its rows is taken. `… ROUND --check` writes nothing and passes only for a round
+that plans something, is complete, and is shown to share one commit and one ROM (the round's own, where
+`round.json` records them); for any other it ends with exit code 1 and says which of the three is missing.
+`… ROUND --from-branch REF` (once for each machine's branch, all in one command) first copies the round's job
+records out of those branches, never over a record that is here already, and then the result files a record's
+command names after `--out` and `--summary` (a simulator job's two CSV files). A result file is taken only when it
+is a plain file of the job's own folder, the job's newest record says `done` with exit code 0, and the branch holds
+that record; a file that is here already is never overwritten: one with other bytes is reported and kept, and
 whoever collects decides what to do with it. The manifest lists for every job its `results` (path, size, sha1) and
 `missing_results`; a job with a result file that is missing or empty is listed as failed. The settings file
 `sim.py` writes beside its CSV is not named by the command and is not collected.
@@ -665,10 +669,12 @@ not be known is `unknown`. No game has been started since, so no stored game hol
 games and writes `interviews.json` beside the manifest: how many by Badge, by type and by theme, and how many of
 each theme at each Badge. A theme is given by the words of the question, not by understanding it; a question can
 carry several themes or none, and both numbers are printed. A lead reads the counts to find the answers, then reads
-those. Round 4: 959 answers, the manifest's number, none left unread; at least 139 of the 194 answers about how a
-fight looked say the player did not see it (a session remembers only itself; the count is of answers with one of
-a few such phrases, so it is a floor). Twelve questions with a scale are written
-down as a proposal in `agents/config/questions.proposed.yaml`; no script reads it and no player has been asked.
+those. `… ROUND --check` writes nothing and ends with exit code 1 when the stored `interviews.json` is not what the
+stored answers give, or when their number is not the manifest's. Round 4: 959 answers, the manifest's number, none
+left unread; at least 139 of the 194 answers about how a fight looked say the player did not see it (a session
+remembers only itself; the count is of answers with one of a few such phrases, so it is a floor). Twelve questions
+with a scale are written down as a proposal in `agents/config/questions.proposed.yaml`; no script reads it and no
+player has been asked.
 
 **Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets only
 two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and then

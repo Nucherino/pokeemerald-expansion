@@ -206,7 +206,8 @@ refused: agents/results/rounds/r9/round.json is missing or does not describe the
 ```
 
 - For a round that exists, lines may also begin with `MISSING`, `FAILED` or `FAULT`: a planned game or job is not
-  there, did not finish, or does not fit the plan. Report these lines to the orchestrator.
+  there, did not finish or does not fit the plan, or a file holds what cannot be right. Report these lines to the
+  orchestrator.
 - Do not put a value into `round.json` or the manifest to make a `GAP` go away. A fact that was never recorded
   stays `unknown`.
 
