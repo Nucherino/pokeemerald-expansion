@@ -3,7 +3,7 @@ id: TLS-217
 team: tools
 owner_team: engineering
 title: A ticket's builder or reviewer may not be the QA seat
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the ledger of the audit, section 4, row O41 (the owner, Dec 30 19:31 U
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md, agents/orchestrator/reference.py, docs/ops/reference/ticket-states.md, docs/ops/how-to/06-assign-qa.md
 assignee: coder-183
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -61,3 +61,7 @@ It adds a refusal to the ticket tool: the owner's yes.
 - 2026-12-30, doc-keeper-142: Documents, second part, written in de4be475: guide 09 (step 4's shown lines are the tool's own again; its command is now `grep -A9 ... | cut -c1-110`, because `-A5` stopped inside the new condition; one table row; the tests' class), the first tutorial (step 6's shown lines and one paragraph), the explanation page on trust (the second rule and its limit: names, not agents), guides 03, 04 and 05 (one item each under "If it fails", the lines as the tool printed them in a made-up tickets folder). Found outside my files and not changed: docs/learn/diagrams/2-a-changes-way.md, the row 'review to complete', lists what that move needs without the new refusal.
 - 2026-12-30, code-reviewer: verdict accept for commit de4be475477a844d02615c6b995cfb8326660696: Review of the documents of TLS-217 at de4be475: ACCEPT. The changed sentences and shown outputs of the six pages match the tool; reference check 0 differ, docs check 0 missing and 0 stale, ticket check 0 faults, test_tickets 84 OK. Notes only: diagrams page 2 (row review to complete) and guide 05's list of check lines do not name the QA-seat refusal.
 - 2026-12-30, orchestrator: The two lines above are the second writer's (doc-keeper-142) and the reviewer's (accept at de4be475; 2 agents, 208,476 tokens). Their two notes (the diagram's row 'review to complete' and guide 05's list of `check` lines are incomplete, not untrue) are passed on to DOC-018. The ticket is merged onto the audit branch as ONE commit: the code as reviewed at ce2c704b and both parts of its documents.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (20dc63f3: the code as reviewed at ce2c704b and the documents as reviewed at 0efd28cd and de4be475; the four code files compared byte for byte with the reviewed commit, the twelve merged files as at the integration branch's tip)
+- 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at 20dc63f3, Dec 30, from 22:22 UTC, beside three builders): `cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference`: 'Ran 126 tests in 23.796s', 'OK', exit 0. On the same commit: `ticket.py check`: 431 tickets, 0 faults (the main checkout's tool is the merged one from here on); `reference.py --check`: 6 pages, 0 differ; `tests/docs_check.py`: 83 documents, 0 missing paths, 0 stale commands; `check_config.py`: five lines, each 0 faults; the evidence check: 0 changed or missing. Nothing machine-dependent in these tests. QA has not read it yet.
+- 2026-12-30, orchestrator: testing to review.
