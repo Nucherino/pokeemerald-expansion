@@ -522,16 +522,47 @@ s), their records are `27f8bf6a`, `--gate` printed nothing, and `dev` went `f61d
 reads the run's files against the request's lines (started 19:00 UTC); its word is added to the log and to the
 tests' record.
 
+**What an agent of the QA seat found (19:11 UTC; it ran nothing of the job and read its files at `27f8bf6a`;
+133,881 tokens): ready.** Its own line: "QA of the simulator job's run on the orchestrator's machine at 27f8bf6a:
+ready; done, exit 0, 60 fights (19/16/8 wins of 20), same ROM, --check 0, evidence clean, no lock; the checkout's
+HEAD was f61dacb6 (same sources); round.json written after the run." It counted the rows itself (60 distinct, 20
+seeds), computed the settings file's configuration and run numbers again from the files, compared the stored
+manifest with a fresh collection (equal), ran the whole folder of the orchestrator's tests at that commit (626, OK)
+and the gate's look at both pushes (silent). Two points it asks to be put right, both in the record and neither in
+the result:
+
+1. The checkout the job ran in was at `f61dacb6`, two commits ahead of the job's commit `89575ef3`: the queue's
+entry and its five check records. So the settings file beside the result names the commit `f61dacb6` and says
+`uncommitted: true` (the job runner writes the job's start into the queue's file before the command runs), while
+the record and the manifest name the job's commit. The request's words "in a built checkout of the job's commit"
+are therefore not met to the letter. The job runner compares the sources and the ROM with the job's commit before
+it starts, and they were the same; the result is not touched by it. The stored files stay as they are.
+
+2. The cloud run must not be added to this round: its description and its manifest are stored files on `dev` now,
+and the evidence check would report both as changed. The second run gets a round of its own,
+`audit-dec30-sim-pool`, whose description is written before the job starts. The request names one round for both
+runs; this departs from it in the folder's name only, because a stored file is not changed.
+
+Its notes: with one job, and a description written after the run, the collection's "comparable: yes" proves little
+by itself; what stays independent is the queue's entry pushed before the run, the ROM's hash that the simulator
+computed into the settings file, the result files and the exit code. `--check` collects again and does not read the
+stored manifest. On `dev` the queue's entry is the only record of the owner's yes until the next landing brings
+this ledger; `phase7.md` beside this file is the request as the owner read it, is stored, and so still ends before
+this run. The run shows the path on this machine only: no pool machine, no brief, no collection from a branch and
+no use of the approval's new kind has been tried yet. Not checked by it: the owner's own message (it compared the
+queue's words with O32 above), and that nothing else heavy ran during the 27 seconds (the orchestrator's notes say
+so).
+
 **Run 2, on one cloud machine: not yet, and only when all of this is true.** (1) `sim-share` is in what the
 spending approval covers, by a reviewed change on `dev`: TLS-205, accepted by its reviewer at `0ea32f6f`, waits for
 its documents, the merge and QA, and goes to `dev` with the fourth landing; (2) the pool machine's brief no longer
 asks for a message (DOC-033, merged, with QA) and is on `dev` with the same landing; (3) it is before Dec 31, 19:00
-UTC. Then: a new job for the pool at `dev`'s tip from the same line with the same dated yes, in a round of its own
-whose description is written BEFORE the run; the planner hands it one slot; ONE caretaker session follows
-`agents/orchestrator/WORKER.md`; its record is read from its branch. It fails if anything beyond the job is started
-or if it costs more than 0.6 million weighted tokens. After ANY failure the job is withdrawn at once (`scheduler.py
-event withdrawn`) and no `plan` is run: the kind's `retries: 1` would otherwise let the queue hand it out a second
-time under the same yes, which O32 does not cover.
+UTC. Then: a new job for the pool at `dev`'s tip from the same line with the same dated yes, in the round
+`audit-dec30-sim-pool`, whose description is written BEFORE the run; the planner hands it one slot; ONE caretaker
+session follows `agents/orchestrator/WORKER.md`; its record is read from its branch. It fails if anything beyond
+the job is started or if it costs more than 0.6 million weighted tokens. After ANY failure the job is withdrawn at
+once (`scheduler.py event withdrawn`) and no `plan` is run: the kind's `retries: 1` would otherwise let the queue
+hand it out a second time under the same yes, which O32 does not cover.
 
 ## 10. Log
 
@@ -1844,3 +1875,44 @@ Times are UTC, Dec 30.
   writes `agents/results/sim.csv` and `summary.csv`, stored results. The file is one of the fingerprinted
   simulator files, so a guard of two lines is a change of a frozen file: a point for the owner. Until then the
   briefs say: never import that file.
+- 19:05. Five follow-up tickets filed (the proposals file `audit-dec30-ap.md`). Approved by the orchestrator
+  under O29, as follow-ups that change no rule: TLS-214 (the reference pages' script notices a change of the
+  ticket tool's rule for what a document is) and DOC-034 (the players' machine brief says the same about
+  reporting as the pool machine's). Waiting for the owner: TLS-212 (the rule for a command that works through a
+  folder, in every role file and the settings check), TLS-213 (no script imports the simulator's file; it adds a
+  rule to a check, so O29 does not cover it) and TLS-215 (how far the guard over the build's files reaches). The
+  owner's page 3 has them as points 43, 44 and 45, each with three options.
+- 19:07. The count (section 8): 329.4M weighted, each message once: the orchestrator 121.9M with its one-hour
+  cache at 2 (112.1M at the plain weights), 499 agents 204.8M, the probe 1.6M, the five check machines about
+  1.1M. By role: coder 57.6M, QA 52.5M, reviewer 46.7M, document writers 42.6M, senior coder 3.1M, leads 2.1M. By
+  family: sonnet 191.1M, fable 114.3M, haiku 8.4M, opus 3.1M. The next mark is 450M.
+- 19:11. An agent of the QA seat read the simulator job's run (section 9a): ready, with two points for the
+  record, both taken: the job's checkout was two commits ahead of the job's commit (the same sources), and the
+  cloud run gets a round of its own, since the first round's files are stored.
+- 19:13 to 19:14. QA of the eight merged tickets at `ec07588b` (three agents, 743,452 tokens): all eight ready,
+  no must-fix. CLOSED on QA's word, each with its reviewer's verdict counting for that commit: TLS-203 and
+  DOC-031 (their merge review of 19:01), TLS-198, TLS-184, TLS-185, DOC-033. NOT closed: TLS-204 and DOC-030. The
+  ticket tool refused TLS-204's closing, rightly: TLS-185's merge had changed all three files under its paths
+  after its reviewer's verdict, and DOC-033's and TLS-185's merges had changed one of DOC-030's. The orchestrator
+  had asked the batch's merge reviewer for two tickets and had missed these two: its slip, found by the tool; the
+  orchestrator's line in TLS-204's Log that said "closed" is corrected by the line after it. A second merge
+  review for the two started at 19:14. From now on the orchestrator computes that list with the tool's own
+  comparison (the files under each ticket's paths at its reviewer's commit against the batch's tip) and no longer
+  by reading the merges' file lists. QA's five guard sentences for `a02565ae..ec07588b` are kept for the fourth
+  landing. Its notes went on: to TLS-143's builder (two sentences of the job runner's opening text), TLS-207's (a
+  `conf/` folder beside the scripts is loaded in place of conf.py), DOC-018's Log (three wordings) and DOC-034,
+  whose paths gain the check machines' brief (one sentence there). One should-fix lies in a frozen folder and
+  goes to the owner: `agents/sim/calibration/MACHINE.md` still asks a machine for a message.
+- 19:15. The documents of TLS-205, TLS-206 and TLS-199: one writer, one reviewer (accept, with two should-fix
+  sentences of one picture's page), a second writer, the second look (accept at `57b0066f`); 4 agents, 428,619
+  tokens. MERGED onto the audit's branch as one commit a ticket, code and documents: TLS-205 `16d7b2d7` (only now
+  that the simulator job's run here has passed and QA has read it), TLS-206 `edb1a389`, TLS-199 `6323d3d5`. All
+  fourteen files are the same as on the reviewed branch; the reference pages, the documents' check, the settings
+  check, the ticket check and the evidence check are clean on the merged state. The three are in testing; their
+  own test files run in a checkout of their own. On the audit's branch the spending approval now also covers the
+  kind `sim-share` until Dec 31 19:00 UTC; a slot reads the approval from `dev`, which has it only after the
+  fourth landing.
+- 19:20. The documents of TLS-172 and TLS-195 started on a new integration branch (the audit's tip and the two
+  accepted changes as one commit each, every file the same as its reviewed one): one writer a ticket, ONE AFTER
+  THE OTHER, then one reviewer for both. A single writer for both would have had about twenty sentences to try,
+  and the seat ends an agent at 60 turns without a report.
