@@ -3,7 +3,7 @@ id: TLS-190
 team: tools
 owner_team: engineering
 title: The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -54,6 +54,7 @@ line of defence.
   and names the limit that is left, if one is (the writer's, at the merge).
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
 
 
 ## Log
@@ -69,3 +70,6 @@ line of defence.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit b2cd1ccaa0686d9e9fab9ab9f85fe9b2fb080331: QA of TLS-190 at 79b15029: ready; old against new in made-up repos, the 4 new tests fail on 883a601c's script; notes: a job held by the machines limit can now get the slot (limit unchanged); a local branch named refs/remotes/origin/dev answers when that ref is missing.
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `b2cd1cca`, made-up repositories, old script against new): ready, no must-fix, no should-fix. A correction of this ticket's 'Proposed change' and of the merge's message, from QA's first note: 'nothing held or refused before is planned now' is not true word for word. A job that is now held for its commit takes no slot, so another job that the machines limit held can get that slot; the limit itself is kept, which is why it is no loosening. QA's second note (with `refs/remotes/origin/dev` missing, a local branch of exactly that long name answers in its place) goes to TLS-194's builder.
+- 2026-12-30, orchestrator: review to complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change

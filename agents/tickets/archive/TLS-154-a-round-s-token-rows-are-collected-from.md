@@ -3,7 +3,7 @@ id: TLS-154
 team: tools
 owner_team: player-experience
 title: A round's token rows are collected from every machine
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -39,6 +39,7 @@ instead of leaving them out.
 - No stored row of the two tables of games changes; `python3 tests/evidence_check.py` passes.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
 
 
 ## Log
@@ -61,3 +62,6 @@ instead of leaving them out.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit b2cd1ccaa0686d9e9fab9ab9f85fe9b2fb080331: QA of TLS-154 at 8ed00929: ready; 40 tests OK, 10 of 11 new fail on the old script (the 11th guards a line already there), r4 --check byte for byte the same, sums checked by hand; notes on a hand-broken token file, a very long branch name and ref aliases.
+- 2026-12-30, orchestrator: The line above is QA's own (an agent that built and reviewed none of it, in a checkout of its own at `b2cd1cca`): ready, no must-fix, no should-fix. Its notes go to TLS-143's builder (a hand-broken token file whose `unreadable` is not a list is counted although its gap says it is not; a branch whose token file name is longer than a file name may be ends in a traceback after the job records are copied; a ref written another way becomes a second machine; three gap wordings). For information, as QA says: the two simulator cases this ticket's Log asked for do change what `--check` says against the script before it; 'no gap changes the verdicts' is true of the token gaps.
+- 2026-12-30, orchestrator: review to complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change

@@ -155,9 +155,10 @@ started.**
   that reads it, or that landing's story check runs on this machine: the third landing brings both at once,
   so its story check runs here, and the landings after it can use the machines. No job of the kind
   `script-check` goes to a pool slot before TLS-186's setting `reads: everything` is on `dev` (a slot reads
-  the kinds from `dev`; without it the job's record could name a commit whose files were not read), and then
-  only to a slot whose branch holds no earlier job's committed output outside the two record folders. And
-  TLS-141 lands only after TLS-189.
+  the kinds from `dev`; without it the job's record could name a commit whose files were not read). After
+  that, only a job whose own commit holds the `run_job.py` that reads the setting (an older script at the
+  job's commit compares the listed files only, whatever `dev` says), and only to a slot whose branch holds no
+  earlier job's committed output outside the two record folders. And TLS-141 lands only after TLS-189.
 - **What it has cost.** 218.9 million weighted tokens at 13:16 UTC, each message counted once (the ledger,
   section 8: the orchestrator 79.2 million, 330 agents 137.1 million, the probe's session 1.6 million, the five
   check machines about 1.1 million together). The first mark, 150 million, was passed between 09:50 and 09:55 UTC

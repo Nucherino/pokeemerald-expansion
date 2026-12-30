@@ -3,7 +3,7 @@ id: TLS-186
 team: tools
 owner_team: engineering
 title: A job's record names the commit whose files its command read
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -60,6 +60,7 @@ Nothing that is refused today runs afterwards.
 - The brief's sentence is true of the script; `python3 tests/docs_check.py` finds nothing.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
 
 
 ## Log
@@ -78,3 +79,6 @@ Nothing that is refused today runs afterwards.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit b2cd1ccaa0686d9e9fab9ab9f85fe9b2fb080331: QA of TLS-186 at 7ed9a17e: ready; only adds refusals, the 6 new tests fail on 883a601c's script; should-fix: HANDOFF omits that a job's commit must hold this run_job.py (older script ran exit 0 on a branch ahead in docs/ with the setting on dev).
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `b2cd1cca`): ready, no must-fix; one should-fix in the handoff, which is the orchestrator's sentence: it left out that the job's commit must itself hold the `run_job.py` that reads the setting (an older script at the job's commit compares the listed files only, even with the setting on `dev`). The orchestrator corrects the handoff in a commit of its own. QA's notes: three more things the comparison does not see (a new file hidden by the account's own excludes file, a mode change where the checkout ignores modes, a new empty folder) go to DOC-031; nothing checks the setting's key or word before a machine does (a misspelt key is the old comparison in silence; a wrong word is refused only on the machine) goes to TLS-194's builder.
+- 2026-12-30, orchestrator: review to complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change

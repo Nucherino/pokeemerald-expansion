@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (323)
+## Complete (327)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -22,6 +22,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-118](archive/TLS-118-master-and-dev-refuse-a-force-push-and-a.md) | tools | engineering | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | high | 1 | small | **yes** 2026-12-30 | owner | orchestrator |
 | [TLS-120](archive/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  | coder-34 | code-reviewer |
 | [TLS-121](archive/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 | code-reviewer |
+| [TLS-129](archive/TLS-129-a-players-job-that-does-not-start-is-not.md) | tools | engineering | A players job that does not start is not recorded as done | high | 1 | small |  | coder-98 | code-reviewer |
 | [TLS-147](archive/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |
 | [TLS-189](archive/TLS-189-the-page-of-the-gate-s-checks-names-a-gu.md) | tools | engineering | The page of the gate's checks names a guarded file that is not there without saying it exists | high | 1 | small |  | coder-80 | code-reviewer |
@@ -67,6 +68,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-145](archive/TLS-145-a-log-line-cannot-pass-for-the-ticket-to.md) | tools | engineering | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | normal | 1 | small |  | coder-40 | code-reviewer |
 | [TLS-150](archive/TLS-150-a-planned-simulation-can-be-queued-the-p.md) | tools | balance | A planned simulation can be queued: the planner's lines become jobs the queue accepts | normal | 1 | normal |  | coder-47 | code-reviewer |
 | [TLS-152](archive/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 | code-reviewer |
+| [TLS-154](archive/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  | coder-96 | code-reviewer |
+| [TLS-186](archive/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  | coder-103 | code-reviewer |
+| [TLS-190](archive/TLS-190-the-queue-gives-no-start-to-a-job-whose.md) | tools | engineering | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | normal | 1 | normal |  | coder-102 | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
 | [DOC-028](archive/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |

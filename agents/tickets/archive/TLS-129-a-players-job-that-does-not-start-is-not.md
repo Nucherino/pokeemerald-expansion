@@ -3,7 +3,7 @@ id: TLS-129
 team: tools
 owner_team: engineering
 title: A players job that does not start is not recorded as done
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -39,6 +39,7 @@ not alive after the wait; `batch.sh` writes `batch-TAG.pid`. The rules of what m
 - Before the next round of players. Nothing is started by the tests.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
 
 
 ## Log
@@ -56,3 +57,6 @@ not alive after the wait; `batch.sh` writes `batch-TAG.pid`. The rules of what m
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit b2cd1ccaa0686d9e9fab9ab9f85fe9b2fb080331: QA of TLS-129 at a02ffc67: ready; 124 tests OK, the 4 new ones fail on the old scripts, stand-ins only: a refusing batch starts nothing, a dead launcher gives 4; a failed job now gets the queue's one retry (TLS-198); notes on the ps check and the ignore line.
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `b2cd1cca`, stand-ins only, nothing started): ready, no must-fix, no should-fix. Its notes: the `ps` line asks whether the process id in the file is alive, not whether it is the launcher (not reachable while batch.sh writes the file; stays); the register's sentence for path 14 said more than the code checks and is corrected by the orchestrator (the launcher is alive after the wait: that is all the line knows); the old file name `results/batch.pid` is no longer ignored (nothing to do: no script writes that name any more and a machine's checkout is new). QA's word for the guard `approvals` names the consequence the owner decides in TLS-198: a players job that fails at its start now gets the queue's one second try.
+- 2026-12-30, orchestrator: review to complete. QA found it ready on the merged state (`b2cd1cca`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
