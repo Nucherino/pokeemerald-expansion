@@ -796,7 +796,10 @@ def unread_builders() -> list[str]:
     for path, _ in tickets():
         if path.parent != folders()[1]:
             continue
-        body = body_of(path)
+        try:
+            body = body_of(path)
+        except (OSError, UnicodeDecodeError):
+            continue  # `faults` names it: `read` cannot read it either, so its fields are not a ticket's
         begun = re.findall(r"(?m)^- [0-9-]+, [^:\n]+: assignee set to '([^']*)'", section(body, "Log"))
         if begun != earlier_builders(body):
             out.append(f"{path.name}: a line of its Log begins as the tool's line for a builder and is not that line, so no builder is read from it")

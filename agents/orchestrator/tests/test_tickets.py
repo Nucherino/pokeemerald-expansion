@@ -1237,6 +1237,37 @@ class CheckPages(History):
         self.assertEqual((code, said.splitlines()), (1, [f"{name}: a line of its Log begins as the tool's line for a builder and is not that line, "
                                                          "so no builder is read from it", "1 tickets, 1 faults"]))
 
+    def check_beside_a_wrong_board(self, unreadable) -> None:
+        """`unreadable` is given an archived ticket's file and makes one in archive/ that cannot be read, which it
+        returns. `check` names that one, still reads the board and counts both."""
+        done, _ = self.new("Done"), self.new("Open")
+        self.to(done, "complete")
+        name = unreadable(self.t.find(done)[0]).name
+        self.assertEqual(self.command("board")[0], 1)  # the pages as the tickets are now: only the change below differs
+        board = self.here / "BOARD.md"
+        board.write_text(board.read_text().replace("| Open |", "| Gone |"))
+        code, said, errors = self.command("check")
+        lines = said.splitlines()
+        self.assertEqual((code, len(lines)), (1, 3), said + errors)
+        self.assertEqual(lines[0], f"{name}: its fields are not {', '.join(self.t.FIELDS)}")
+        self.assertTrue(lines[1].startswith("BOARD.md: line "), said)
+        self.assertEqual(lines[2], f"{len(self.t.tickets())} tickets, 2 faults")
+
+    def test_an_archived_ticket_that_is_not_utf8_is_one_fault_and_check_goes_on(self) -> None:
+        def cut(path: Path) -> Path:
+            path.write_bytes(path.read_bytes() + b"\xff\n")
+            return path
+
+        self.check_beside_a_wrong_board(cut)
+
+    def test_a_folder_named_like_an_archived_ticket_is_one_fault_and_check_goes_on(self) -> None:
+        def folder(path: Path) -> Path:
+            made = path.parent / "TLS-003-a-folder.md"
+            made.mkdir()
+            return made
+
+        self.check_beside_a_wrong_board(folder)
+
 
 class RealDay(Made):
     """Made-up tickets on a copy of the tool that keeps the real day, as Real's does."""

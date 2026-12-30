@@ -26,8 +26,10 @@ repository; there the rule is what holds. A ticket is a file, and whoever can wr
 without the tool: the rules below are what the tool does when it is asked, and `check` reads every ticket, the
 board and the closed list again and says what is not as the tool would have left it:
 
-- a header that cannot be read, a missing section (What, Proposed change and Log for a ticket from the old form; all
-  six for a new one), a file in `open/` that is no ticket;
+- a header that cannot be read (also a ticket's file that is not UTF-8 text, and a folder named like a ticket: the
+  line names it and says its fields are not the tool's, and the rest is still checked), a missing section (What,
+  Proposed change and Log for a ticket from the old form; all six for a new one), a file in `open/` or `archive/` that
+  is no ticket;
 - a reviewer who is the builder, or whom the Log names as an earlier builder;
 - two tickets being built on one path, or two files with one id;
 - a ticket from `implementing` on whose dependency is not complete (one set aside as `blocked` or `deferred` is not
