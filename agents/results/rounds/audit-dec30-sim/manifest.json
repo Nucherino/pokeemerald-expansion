@@ -1,0 +1,102 @@
+{
+ "round": "audit-dec30-sim",
+ "about": "The one simulator job the owner approved on Dec 30, 2026 (the audit's request: agents/results/audit-dec30/phase7.md, section 4; the owner's words are in the queue's entry of the job): 60 fights, a Fire team against Roxanne, three levels of advice, 20 fights each. It shows that the path a balance round would use works with real fights; it decides nothing about the game. This description was written by the orchestrator on Dec 30 at 18:47 UTC, AFTER the job's run of 18:45 UTC, from the queue's entry as it was committed before the run (commit 820d0148, 18:38 UTC: the job's id, its commit and its ROM): the orchestrator's steps for the run had no line for this file, and the first collection refused for want of it.",
+ "written_by": "agents/orchestrator/aggregate.py, from the stored files; nothing here is a guess",
+ "recorded": {
+  "commit": "89575ef3f0d4e81a911694daa9b9421c143535ed",
+  "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+  "build": "agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/build.json: the checkout the job ran in was built for the third landing's checks (`make -j4`, passed, the ROM's sha1 as above); the job's commit differs from that one in check records only, and the job runner compared the built ROM with the job's before it started",
+  "simulator": "agents/sim/sim.py of the job's commit, started once by agents/orchestrator/run_job.py under the locks; configuration 9b677ef88bda (the settings file calibration_m1.json beside the result)",
+  "models": "none: a simulator job starts no model (job_kinds.sim-share.needs_model is false in agents/config/resources.yaml), and this run was on the orchestrator's machine",
+  "dates": "jobs/audit-dec30-sim-fire-92c1543dcd/record-try1.json: 2026-12-30, 18:45:15 to 18:45:42 UTC",
+  "machines": "the orchestrator's machine (the record's slot is `here`); no cloud machine"
+ },
+ "complete": "yes",
+ "comparable": "yes",
+ "counts": {
+  "games_planned": 0,
+  "games_found": 0,
+  "games_missing": 0,
+  "games_failed": 0,
+  "jobs_planned": 1,
+  "jobs_missing": 0,
+  "jobs_failed": 0,
+  "answers": 0,
+  "pictures": 0,
+  "states": {}
+ },
+ "missing": {
+  "games": [],
+  "jobs": []
+ },
+ "failed": {
+  "games": [],
+  "jobs": []
+ },
+ "faults": [],
+ "gaps": [
+  "the caretakers' tokens are recorded in no file: they are unknown, and in no total"
+ ],
+ "tokens": {
+  "unit": "weighted tokens (input 1, cache writes 1.25, cache reads 0.1, output 5), by model family; a players' row holds thousands",
+  "players": "unknown",
+  "interviewers": "unknown",
+  "caretakers": "unknown",
+  "total_without_caretakers": "unknown",
+  "machines": {}
+ },
+ "games": [],
+ "jobs": [
+  {
+   "id": "audit-dec30-sim-fire-92c1543dcd",
+   "state": "done",
+   "tries": [
+    {
+     "try": 1,
+     "state": "done",
+     "exit_code": 0,
+     "commit": "89575ef3f0d4e81a911694daa9b9421c143535ed",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "kind": "sim-share",
+     "slot": "here",
+     "started": "2026-12-30T18:45:15Z",
+     "ended": "2026-12-30T18:45:42Z",
+     "minutes": 0.5
+    }
+   ],
+   "results": [
+    {
+     "path": "agents/results/rounds/audit-dec30-sim/jobs/audit-dec30-sim-fire-92c1543dcd/calibration_m1.csv",
+     "bytes": 21151,
+     "sha1": "1cc1506dff1c3b8e017cc870d634df4541e790bf"
+    },
+    {
+     "path": "agents/results/rounds/audit-dec30-sim/jobs/audit-dec30-sim-fire-92c1543dcd/summary_calibration_m1.csv",
+     "bytes": 113,
+     "sha1": "13fe3f957feb2cd72d8e0f830f64f2c3c1361ae5"
+    },
+    {
+     "path": "agents/results/rounds/audit-dec30-sim/jobs/audit-dec30-sim-fire-92c1543dcd/calibration_m1.json",
+     "bytes": 1284,
+     "sha1": "82627f890d617534b8eb1b5a78749d3f97957922"
+    }
+   ],
+   "missing_results": [],
+   "sim": [
+    {
+     "config": "9b677ef88bda",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "setting": {
+      "mode": "controlled",
+      "seed": 0,
+      "skill": "average",
+      "healed": false,
+      "levers": {
+       "all": {}
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
