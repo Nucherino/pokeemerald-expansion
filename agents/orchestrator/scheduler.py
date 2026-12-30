@@ -5,6 +5,7 @@
     python3 agents/orchestrator/scheduler.py plan --dry-run [--now T] which waiting job would go where now, what is held and why; writes nothing
     python3 agents/orchestrator/scheduler.py plan [--now T]           the same, and records each job it gives a slot as assigned
     python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost --job ID [--at T] [--reason WHY] [--session-ended] [--record FILE]
+    python3 agents/orchestrator/scheduler.py event withdrawn --job ID --reason TEXT [--at T] [--session-ended]   takes a job out of the queue for good
     python3 agents/orchestrator/scheduler.py replay FILE              a made-up queue and a made-up day, with a made-up clock: prints every decision, writes nothing
     python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...
                                                                       a play job for `fleet.sh play JOB=ID`, written into authorized_jobs.json
@@ -17,7 +18,7 @@ orchestrator has pushed it there.
 
 What the queue keeps to (agents/config/resources.yaml has the numbers). Every rule is checked when a job is added
 AND again each time the queue is planned or a job is started. An entry changed by hand is judged like a new one;
-what the script cannot see is a hand that sets a running job's state to done:
+what the script cannot see is a hand that sets a running job's state to done or withdrawn:
 - an entry that is not whole (its kind, where it runs, its state, its tries, its commit and ROM, its command), two
   entries with one id, and two entries that hold one slot are reported as INVALID and never planned; and while
   such an entry says it is assigned or running, or its state cannot be read, it may hold a slot or this machine,
@@ -50,7 +51,11 @@ what the script cannot see is a hand that sets a running job's state to done:
   (--session-ended), whether the job was done, failed or lost. Or, for done and failed, it gives the job's own record
   as run_job.py wrote it (--record FILE), which shows that the job has ended: the session is kept and can serve the
   slot's next job. The record counts only when it names this job, this try, the entry's commit, ROM and command,
-  and an end, and says the job ended as the event does. A lost slot has no record and needs --session-ended.
+  and an end, and says the job ended as the event does. A lost slot has no record and needs --session-ended;
+- a job that is not wanted any more is withdrawn: one that waits, is assigned or is stopped, or whose entry is not
+  whole; not one that is running or done, and not an id two entries have. An assigned pool job's slot is free only
+  with --session-ended. The entry stays in the file, with its id, key and tries, and nothing is recorded on it or
+  planned for it again: no other job gets its id, so no record of a try of it can count for another slot.
 """
 import argparse
 import contextlib
@@ -77,7 +82,7 @@ WRITES = ("--out", "--summary")  # the options of a job's command that name a fi
 SHA = r"[0-9a-f]{40}"
 NAME = r"[a-z0-9][a-z0-9._-]{0,63}"
 WORD = r"[A-Za-z0-9_./=,:+@%-]+"  # what a word of a job's command may be made of
-STATES = ("waiting", "assigned", "running", "done", "stopped")
+STATES = ("waiting", "assigned", "running", "done", "stopped", "withdrawn")
 MOST_TRIES = 9
 FAILED = ("failed", "lock-timeout", "timed-out")  # the states run_job.py records for a job that did not end well
 LOCK_SECONDS = 30  # how long a command waits for another that is writing the queue
@@ -224,6 +229,11 @@ class Queue:
     def name(job) -> str:
         """What to call an entry that may not even be a job."""
         return str(job.get("id")) if isinstance(job, dict) else repr(job)[:40]
+
+    @staticmethod
+    def withdrawn(job) -> bool:
+        """Out of the queue for good, whole entry or not."""
+        return isinstance(job, dict) and job.get("state") == "withdrawn"
 
     def rank(self, job: dict) -> int:
         return self.settings["priorities"].index(self.kind(job)["priority"])
@@ -383,6 +393,8 @@ class Queue:
         orders, pool = [], self.settings["pool"]
         whole, unread, together = [], self.unread(), self.not_alone()
         for place, job in enumerate(self.data["jobs"]):
+            if self.withdrawn(job):
+                continue
             why = self.fault(job) or together.get(place, "")
             if why:
                 orders.append(f"INVALID: {self.name(job)}: {why}. It is not planned: put the queue's entry right.")
@@ -456,7 +468,7 @@ class Queue:
         cannot be counted, so nothing starts beside them, neither by the plan nor by a start typed by hand."""
         together = self.not_alone()
         return [self.name(job) for place, job in enumerate(self.data["jobs"])
-                if (self.fault(job) or together.get(place)) and (not isinstance(job, dict) or job.get("state") not in ("waiting", "done", "stopped"))]
+                if (self.fault(job) or together.get(place)) and (not isinstance(job, dict) or job.get("state") not in ("waiting", "done", "stopped", "withdrawn"))]
 
     # -- what happened ---------------------------------------------------------------------------------------------
     def event(self, what: str, job_id: str, at: str, reason: str = "", session_ended: bool = False, slot: int | None = None,
@@ -464,6 +476,10 @@ class Queue:
         """Records one thing that happened to a job. Returns what became of the job."""
         job = self.job(job_id)
         moment(at)
+        if what == "withdrawn":
+            return self.withdraw(job, at, reason, session_ended, record)
+        if self.withdrawn(job):
+            raise No(f"{job_id} is withdrawn: nothing more is recorded on it")
         why = self.fault(job)
         if why:
             raise No(f"{job_id}: the queue's entry is not whole ({why}); nothing is recorded on it")
@@ -513,15 +529,48 @@ class Queue:
         job.setdefault("history", []).append(f"{at} {said}")
         return said
 
+    def withdraw(self, job: dict, at: str, reason: str, session_ended: bool, record: dict | None) -> str:
+        """`withdrawn`: the entry stays and is never planned or started again. An entry that is not whole may be
+        withdrawn: that is the way out of one."""
+        job_id, state, slot = job["id"], job.get("state"), job.get("slot")
+        if sum(isinstance(other, dict) and other.get("id") == job_id for other in self.data["jobs"]) > 1:
+            raise No(f"{job_id}: the queue has more than one entry with its id, and which one is meant cannot be told: put the queue's file right by hand")
+        if state == "running":
+            raise No(f"{job_id} is running and is not withdrawn: a running job ends as `failed` or `slot-lost`"
+                     + (f"; its entry is not whole either ({self.fault(job)}), so put it right by hand first" if self.fault(job) else ""))
+        if state in ("done", "withdrawn"):
+            raise No(f"{job_id} is {state}: there is nothing to withdraw")
+        if not reason.strip():
+            raise No(f"{job_id}: say why with --reason: the queue's history keeps it")
+        if record is not None:
+            raise No(f"{job_id}: {record_fault(job, 'withdrawn', record)}")
+        # a slot's session may be alive unless the job waits or is stopped, or it surely runs here and names no slot
+        held_a_slot = state not in ("waiting", "stopped") and (job.get("where") != "here" or slot is not None)
+        if held_a_slot and not session_ended:
+            raise No(f"{job_id}: end " + (f"the session of slot {slot}" if slot is not None else "any session it has")
+                     + " first (a slot is free only when its session has been ended), then say --session-ended")
+        job.update(state="withdrawn", slot=None, reason=reason.strip()[:200])
+        said = f"withdrawn by the orchestrator ({job['reason']})"
+        if held_a_slot and slot is not None:
+            said += f"; it had slot {slot}, and its session was ended"
+        job.setdefault("history", []).append(f"{at} {said}")
+        return said
+
     def status(self) -> list[str]:
-        out = []
+        out, gone = [], []
         for job in self.data["jobs"]:
+            if self.withdrawn(job):
+                gone.append(f"  {self.name(job)}: {job.get('kind')}, {job.get('where')}, try {job.get('tries')}, {job.get('reason', 'no reason given')}")
+                continue
             if self.fault(job):
                 out.append(f"{self.name(job)}: INVALID: {self.fault(job)}")
                 continue
             where = "here" if job["where"] == "here" else f"slot {job['slot']}" if job.get("slot") else "pool"
             out.append(f"{job['id']}: {job['state']}, {job['kind']}, {where}, try {job['tries']}" + (f", {job['reason']}" if job.get("reason") else ""))
-        counts = ", ".join(f"{sum(isinstance(job, dict) and job.get('state') == state for job in self.data['jobs'])} {state}" for state in STATES)
+        if gone:
+            out += ["withdrawn, never planned again:", *gone]
+        counts = ", ".join(f"{sum(isinstance(job, dict) and job.get('state') == state for job in self.data['jobs'])} {state}"
+                           for state in STATES if state != "withdrawn" or gone)
         return out + [f"{len(self.data['jobs'])} jobs: {counts}"]
 
 
@@ -605,7 +654,7 @@ def main(arguments: list[str] | None = None) -> int:
     p = words.add_parser("plan")
     p.add_argument("--dry-run", action="store_true")
     e = words.add_parser("event")
-    e.add_argument("what", choices=["started", "heartbeat", "done", "failed", "slot-lost"])
+    e.add_argument("what", choices=["started", "heartbeat", "done", "failed", "slot-lost", "withdrawn"])
     e.add_argument("--job", required=True)
     e.add_argument("--slot", type=int)
     e.add_argument("--reason", default="")

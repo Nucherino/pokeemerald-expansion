@@ -60,8 +60,8 @@ is and is not defined.
 
 ## A job in the queue
 
-States: `waiting`, `assigned`, `running`, `done`, `stopped`. By rule only the orchestrator queues a job and
-records what happens to it; these words write the queue. Tests are in
+States: `waiting`, `assigned`, `running`, `done`, `stopped`, `withdrawn`. By rule only the orchestrator queues a
+job and records what happens to it; these words write the queue. Tests are in
 `agents/orchestrator/tests/test_scheduler.py`.
 
 | From | What happens | To | Condition | Shown by |
@@ -75,8 +75,11 @@ records what happens to it; these words write the queue. Tests are in
 | `assigned`, `running` | `event failed` | `waiting` | a retry is left; pool: with `--session-ended` or `--record` | `test_failed_puts_the_job_back_and_then_stops_it` |
 | `assigned`, `running` | `event slot-lost --session-ended` | `waiting` | pool only; a retry is left | `test_a_job_that_got_a_slot_and_never_started_is_reported`, `test_what_may_follow_what` |
 | `assigned`, `running` | `event failed` or `event slot-lost` | `stopped` | no retry is left; pool: `failed` with `--session-ended` or `--record`, `slot-lost` (pool only) with `--session-ended` | `test_a_kind_without_a_retry_stops_at_its_first_failure` |
+| `waiting`, `stopped` | `event withdrawn --reason` | `withdrawn` | a reason; one entry has the id | `test_a_job_that_waits_on_a_slot_or_here`, `test_a_job_that_failed_or_is_stopped` |
+| `assigned` | `event withdrawn --reason` | `withdrawn` | a reason; one entry has the id; pool: with `--session-ended` | `test_an_assigned_pool_job_frees_its_slot_only_when_its_session_was_ended` |
+| not whole, and not `running`, `done` or `withdrawn` | `event withdrawn --reason` | `withdrawn` | a reason; one entry has the id; `--session-ended` where it may hold a slot | `test_an_entry_that_is_not_whole_blocks_nothing_once_withdrawn` |
 
-No event moves a `done` or a `stopped` job.
+No event moves a `done` or a `withdrawn` job. A `stopped` job can only be withdrawn.
 
 What `plan` prints and that moves no state:
 

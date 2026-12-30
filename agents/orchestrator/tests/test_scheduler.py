@@ -679,6 +679,156 @@ class TheRecordFreesTheSlot(unittest.TestCase):
             self.assertIsNone(json.loads(queue.read_text())["jobs"][0]["slot"])
 
 
+class Withdrawn(unittest.TestCase):
+    """`event withdrawn`: the entry stays, with who and why, and is never planned again."""
+    LATER = "2027-01-05T10:30:00Z"
+
+    def refused(self, queue: scheduler.Queue, name: str, why: str, reason: str = "replaced", **more) -> None:
+        before = copy.deepcopy(queue.data)
+        with self.assertRaisesRegex(scheduler.No, why):
+            queue.event("withdrawn", name, self.LATER, reason=reason, **more)
+        self.assertEqual(queue.data, before)
+
+    def gone(self, queue: scheduler.Queue, name: str, said: str, **more) -> None:
+        self.assertEqual(queue.event("withdrawn", name, self.LATER, reason="replaced", **more), said)
+        entry = queue.job(name)
+        self.assertEqual((entry["state"], entry["slot"], entry["reason"], entry["history"][-1]), ("withdrawn", None, "replaced", f"{self.LATER} {said}"))
+        for what in ("started", "heartbeat", "done", "failed", "slot-lost"):
+            with self.subTest(after=what), self.assertRaisesRegex(scheduler.No, f"{name} is withdrawn: nothing more is recorded on it"):
+                queue.event(what, name, self.LATER, session_ended=True)
+        self.refused(queue, name, f"{name} is withdrawn: there is nothing to withdraw")
+
+    def test_a_job_that_waits_on_a_slot_or_here(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"), job("here", "unit-tests", "here", yes=False), job("held", "fleet-share", yes=False), job("b", "story-check"))
+        for name in ("a", "here", "held"):
+            with self.subTest(name=name):
+                self.gone(queue, name, "withdrawn by the orchestrator (replaced)")
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["START 1 b"])  # not planned, not run here, not held
+        self.assertEqual([queue.job(name)["state"] for name in ("a", "here", "held")], ["withdrawn"] * 3)
+
+    def test_an_assigned_pool_job_frees_its_slot_only_when_its_session_was_ended(self) -> None:
+        queue = queue_of(approved(slots=1, test_slots=0), job("a", "story-check"), job("b", "story-check"))
+        queue.plan(NOW, record=True)
+        self.refused(queue, "a", r"a: end the session of slot 1 first \(a slot is free only when its session has been ended\), then say --session-ended")
+        self.assertEqual((queue.busy_slots(), short(queue.plan(NOW))), ({1: "a"}, ["WAITS b"]))
+        self.gone(queue, "a", "withdrawn by the orchestrator (replaced); it had slot 1, and its session was ended", session_ended=True)
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["START 1 b"])
+
+    def test_a_job_that_failed_or_is_stopped(self) -> None:
+        queue = queue_of(approved(idle_simulator_allowed=True), job("back", "story-check"), job("stopped", "idle-sim"))
+        queue.plan(NOW, record=True)
+        for name in ("back", "stopped"):
+            queue.event("failed", name, NOW, reason="exit code 1", session_ended=True)
+        self.assertEqual((queue.job("back")["state"], queue.job("stopped")["state"]), ("waiting", "stopped"))
+        for name in ("back", "stopped"):
+            with self.subTest(name=name):
+                self.gone(queue, name, "withdrawn by the orchestrator (replaced)")
+                self.assertEqual(queue.job(name)["tries"], 1)
+        self.assertEqual(queue.plan(NOW, record=True), [])  # and no ticket is asked for a job that is not wanted
+
+    def test_not_a_running_or_a_done_job_and_not_without_a_reason(self) -> None:
+        queue = queue_of(approved(), job("pool", "story-check"), job("here", "unit-tests", "here", yes=False), job("waits", "story-check"))
+        for reason in ("", "   "):
+            self.refused(queue, "waits", "waits: say why with --reason", reason=reason)
+        self.refused(queue, "waits", "waits: a record goes with done or failed, not with withdrawn", record={"job": "waits"})
+        self.refused(queue, "nobody", "the queue has no job nobody")
+        queue.plan(NOW, record=True)
+        queue.event("started", "pool", NOW)
+        queue.event("started", "here", NOW)
+        for name in ("pool", "here"):
+            for session_ended in (False, True):
+                with self.subTest(running=name, session_ended=session_ended):
+                    self.refused(queue, name, f"{name} is running and is not withdrawn: a running job ends as `failed` or `slot-lost`$", session_ended=session_ended)
+        queue.job("pool")["command"] = ["rm"]  # running and not whole: still not withdrawn
+        self.refused(queue, "pool", r"pool is running and is not withdrawn.*its entry is not whole either .*put it right by hand first", session_ended=True)
+        queue.event("done", "here", NOW)
+        self.refused(queue, "here", "here is done: there is nothing to withdraw", session_ended=True)
+
+    def test_an_entry_that_is_not_whole_blocks_nothing_once_withdrawn(self) -> None:
+        def day(settings: dict | None = None, **fields) -> scheduler.Queue:
+            queue = queue_of(approved(), job("old", "story-check"))
+            queue.plan(NOW, record=True)  # assigned to slot 1
+            queue.add([job("next", "smoke"), job("here", "unit-tests", "here", yes=False)], NOW)
+            queue.job("old").update(fields)
+            return scheduler.Queue(queue.data, settings or queue.settings)
+
+        narrowed = approved()
+        narrowed["job_kinds"]["story-check"]["commands"] = [{"start": ["uv", "run", "tests/play/other.py"], "rest": ""}]
+        dropped = approved()
+        del dropped["job_kinds"]["story-check"]  # and a kind that the spending approval still names
+        dropped["spending"]["covers"] = {**SPENDING["covers"], "kinds": [name for name in REAL["job_kinds"] if name != "story-check"]}
+        for label, queue in (("a narrowed command", day(narrowed)), ("a kind that is gone", day(dropped)), ("a damaged commit", day(commit="HEAD")),
+                             ("an unreadable state", day(state="Running")), ("a damaged slot", day(slot="1")), ("no slot", day(slot=None)),
+                             ("a damaged place", day(where="Pool")), ("no place", day(where=None))):
+            with self.subTest(label):
+                self.assertEqual(short(queue.plan(NOW)), ["INVALID old", "WAITS here", "WAITS next"])
+                self.refused(queue, "old", "old: end .* first .*--session-ended")  # its session may be alive
+                queue.event("withdrawn", "old", self.LATER, reason="replaced", session_ended=True)
+                self.assertEqual(short(queue.plan(self.LATER, record=True)), ["RUN HERE here", "START 1 next"])
+                self.assertFalse(any("INVALID" in line for line in queue.status()))
+
+    def test_two_entries_of_one_slot_and_of_one_id(self) -> None:
+        queue = queue_of(approved(), job("first", "story-check"), job("second", "story-check"), job("third", "story-check"))
+        queue.plan(NOW, record=True)
+        queue.job("second")["slot"] = 1
+        queue.event("withdrawn", "second", self.LATER, reason="replaced", session_ended=True)
+        self.assertEqual((queue.busy_slots(), queue.plan(NOW)), ({1: "first", 3: "third"}, []))  # first is whole again and keeps slot 1
+        queue.data["jobs"].append(copy.deepcopy(queue.job("third")))
+        self.refused(queue, "third", "third: the queue has more than one entry with its id", session_ended=True)
+        queue.data["jobs"][-1].update(id="second", state="waiting", slot=None)  # a withdrawn job's id, written in again by hand
+        self.assertEqual(short(queue.plan(NOW))[0], "INVALID second")
+
+    def test_no_try_of_a_withdrawn_job_is_used_again(self) -> None:
+        """From the review of TLS-113: a job's record is not compared with the entry's slot, so a try must not come back."""
+        queue = queue_of(approved(slots=2, test_slots=0), job("a", "story-check"))
+        queue.plan(NOW, record=True)
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(run_job, "REPO", Path(folder)), mock.patch.object(run_job.locks, "run", return_value=0):
+            record = run_job.run(queue.job("a"), 1, clock=lambda: self.LATER)  # try 1, on slot 1
+        queue.event("withdrawn", "a", self.LATER, reason="replaced", session_ended=True)
+        for more in ({}, {"repeat_on_purpose": True}):
+            with self.subTest(again=more), self.assertRaisesRegex(scheduler.No, "the queue already has a job a"):
+                queue.add([job("a", "story-check", **more)], self.LATER)
+        self.assertEqual(queue.plan(self.LATER, record=True), [])
+        for what in ("done", "failed"):
+            with self.subTest(what=what), self.assertRaisesRegex(scheduler.No, "a is withdrawn"):
+                queue.event(what, "a", self.LATER, record=record)
+        queue.add([job("b", "story-check")], self.LATER)
+        self.assertEqual(short(queue.plan(self.LATER, record=True)), ["START 1 b"])  # the slot it had goes to another job
+        queue.event("started", "b", self.LATER)
+        with self.assertRaisesRegex(scheduler.No, "b: the record does not count: its job is not"):
+            queue.event("done", "b", self.LATER, record=record)
+        self.assertEqual((queue.job("a")["tries"], queue.job("a")["state"]), (0, "withdrawn"))
+
+    def test_status_shows_withdrawn_jobs_apart(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"), job("b", "smoke"))
+        self.assertEqual(queue.status()[-1], "2 jobs: 2 waiting, 0 assigned, 0 running, 0 done, 0 stopped")
+        queue.event("withdrawn", "a", self.LATER, reason="replaced")
+        self.assertEqual(queue.status(), ["b: waiting, smoke, pool, try 0", "withdrawn, never planned again:", "  a: story-check, pool, try 0, replaced",
+                                          "2 jobs: 1 waiting, 0 assigned, 0 running, 0 done, 0 stopped, 1 withdrawn"])
+
+    def test_the_command_line_and_a_replay_give_the_same_queue(self) -> None:
+        with tempfile.TemporaryDirectory() as folder, mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(Path(folder) / "locks")}):
+            queue, plan, made = Path(folder) / "queue.json", Path(folder) / "plan.json", Path(folder) / "day.json"
+            jobs = [job("tests", "unit-tests", "here", yes=False), job("other", "unit-tests", "here", yes=False)]
+            plan.write_text(json.dumps({"jobs": jobs}))
+            tool = lambda *words: subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(queue), *words], capture_output=True, text=True)  # noqa: E731
+            self.assertEqual(tool("add", str(plan), "--now", NOW).returncode, 0)
+            no_reason = tool("event", "withdrawn", "--job", "tests", "--at", NOW)
+            self.assertEqual((no_reason.returncode, no_reason.stderr), (1, "refused: tests: say why with --reason: the queue's history keeps it\n"))
+            done = tool("event", "withdrawn", "--job", "tests", "--reason", "replaced", "--at", self.LATER)
+            self.assertEqual((done.returncode, done.stdout), (0, "tests: withdrawn by the orchestrator (replaced)\n"), done.stderr)
+            self.assertEqual(tool("plan", "--now", self.LATER).stdout, "RUN HERE: other (unit-tests): `python3 agents/orchestrator/run_job.py other --here`.\n")
+            made.write_text(json.dumps({"steps": [{"at": NOW, "add": jobs}, {"at": self.LATER, "event": {"what": "withdrawn", "job": "tests", "reason": "replaced"}},
+                                                  {"at": self.LATER, "plan": True}]}))
+            replayed = tool("replay", str(made)).stdout.splitlines()
+            self.assertIn(f"{self.LATER} tests: withdrawn by the orchestrator (replaced)", replayed)
+            self.assertEqual([line[len("end: "):] for line in replayed if line.startswith("end: ")], tool("status").stdout.splitlines())
+            again = scheduler.Queue({"jobs": []}, REAL)
+            again.add(jobs, NOW)
+            again.event("withdrawn", "tests", self.LATER, reason="replaced")
+            self.assertEqual(json.loads(queue.read_text())["jobs"], again.data["jobs"])
+
+
 class GatePart(unittest.TestCase):
     def test_its_start_names_the_check_machines_brief_and_every_other_kind_the_workers(self) -> None:
         queue = queue_of(approved(), job("part", "gate-part", pin_slot=1), job("story", "story-check", pin_slot=2))

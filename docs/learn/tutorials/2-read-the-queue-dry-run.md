@@ -32,9 +32,10 @@ python3 agents/orchestrator/scheduler.py status
 ```
 
 This is a true result, not an error. The queue is a file, `queue.json`, beside the script; when there is no such
-file, the queue is empty. The five counts are the states of a job: **waiting** for a place, **assigned** a slot
-and not yet started, **running**, **done**, or **stopped** (it failed and will not be tried again). If jobs have
-been queued since this was written, you see one line for each job above the counts.
+file, the queue is empty. The five counts are states of a job: **waiting** for a place, **assigned** a slot
+and not yet started, **running**, **done**, or **stopped** (it failed and will not be tried again). A sixth
+state, **withdrawn** (the orchestrator took the job out for good), is counted only when a job has it. If jobs
+have been queued since this was written, you see one line for each job above the counts.
 
 ## Step 2: what would be ordered now
 
@@ -232,16 +233,17 @@ forms are, for example (in them `a|b` means one of the words):
 
 ```
 python3 agents/orchestrator/scheduler.py add PLAN.json
-python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost --job ID
+python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost|withdrawn --job ID
 ```
 
 Something must be true first. For `add`, the queue takes every job in the file: if it refuses one, it adds none.
 For `event`, the thing has happened and the job is in a state that fits it (only a running job can be `done`).
 For a job of the pool, `done`, `failed` or `slot-lost` frees its slot. So its session is ended first and the
 command says `--session-ended`; or, for `done` and `failed` only, the command gets the job's own record of this
-try with `--record FILE`, and the session is kept. For `authorize`, which writes down a job that may start
-players, there must be the owner's dated yes with its words, a spending approval that covers the kinds of job that
-start players, and a built ROM (the game's file, made from its sources).
+try with `--record FILE`, and the session is kept. `withdrawn` is for a job that is not wanted any more. It
+needs `--reason TEXT`, and `--session-ended` where the job may still have a session. For `authorize`, which writes
+down a job that may start players, there must be the owner's dated yes with its words, a spending approval that
+covers the kinds of job that start players, and a built ROM (the game's file, made from its sources).
 
 The test `test_add_a_dry_run_a_plan_and_what_happened` in the same file shows what `add`, `plan --dry-run` and
 `event` print, in a temporary folder.

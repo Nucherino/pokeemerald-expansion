@@ -546,13 +546,13 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
 - The locks are in `~/.cache/monotype-locks` (or where `MONOTYPE_LOCKS` says), outside every checkout. A holders
   file that cannot be read stops every job until it is put right; a deleted one reads as "nothing is held".
 - The queue: `python3 agents/orchestrator/scheduler.py status`, `… add PLAN.json`, `… plan --dry-run`, `… plan`,
-  `… event started|heartbeat|done|failed|slot-lost --job ID` (`done` and `failed` also take `--record FILE`),
-  `… replay FILE`. It decides and records; it starts
+  `… event started|heartbeat|done|failed|slot-lost|withdrawn --job ID` (`done` and `failed` also take
+  `--record FILE`; `withdrawn` needs `--reason TEXT`), `… replay FILE`. It decides and records; it starts
   nothing and does not run by itself: `plan` prints orders (START on a slot, RUN HERE, HELD with the reason, WAITS,
   LOOK, STOP, TICKET, INVALID), and the orchestrator's session carries them out. No session of the orchestrator
   awake: no plan, and nothing noticed. What it keeps to, checked when a job is added and again at every plan and
   every start, so that an entry changed by hand is judged like a new one (what it cannot see: a hand that sets a
-  running job to done):
+  running job to done or withdrawn):
   - the order is the settings' `priorities`; simulation never takes the two test slots of the pool; on this
     machine one queued job runs at a time, in that order, so here a test waits for a simulation that already runs;
   - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated
@@ -581,11 +581,18 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
     its times are not compared, and the script reads the file it is given: that it is the one the machine
     pushed is the orchestrator's doing. `slot-lost` needs `--session-ended`, and so does any event without a
     record. No session has been kept for a second job on a real machine yet (Dec 30);
+  - a job that is not wanted any more is withdrawn: `event withdrawn --job ID --reason TEXT` takes one that
+    waits, is assigned or is stopped, or whose entry is not whole. It refuses one that is running, done or already
+    withdrawn, and an id that two entries have. An assigned pool job needs `--session-ended`, as for `slot-lost`,
+    and so does any other entry that may hold a slot. The entry stays in the file as `withdrawn`, with its reason,
+    id and tries. It is never planned again, takes no later event, and `status` lists it apart. Its id stays
+    taken, and the same work is queued again only by a job that says `repeat_on_purpose`;
   - an entry that is not whole, an id two entries have and a slot two entries hold are reported as INVALID
     and never planned, and while such an entry says it is assigned or running (or its state cannot be read)
     nothing else is given a slot and nothing starts on this machine; a pool job that had its slot before is
-    still recorded. The way out is a hand in the queue file: put the entry right, set its state to waiting,
-    done or stopped, or take it out. There is no command for it.
+    still recorded. A job that is not wanted is taken out of the plan with `event withdrawn`. To keep the job,
+    and where that command refuses or the entry has no id to name, the way out is a hand in the queue file: put
+    the entry right, set its state, or take it out.
 
   `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json` plays a made-up day
   with a made-up clock: a slot lost twice, a run that takes too long, a second failure that asks for a ticket.
