@@ -3,7 +3,7 @@ id: DOC-015
 team: docs
 owner_team: documentation
 title: How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -50,6 +50,7 @@ fails; Blast radius; Rollback; Escalation).
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (b86dc1b3)
 
 
 ## Log
@@ -72,3 +73,5 @@ fails; Blast radius; Rollback; Escalation).
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 886ce777. At the merge the orchestrator applied the reviewer's should-fix and both notes with the reviewer's words (guides 13 and 15: the commands under 'Command or action' only read, the fetch and the merge under 'If it fails' write to the clone and the branch and have no rollback defined here; 'origin/dev' where a branch takes dev in; what a branch holds beyond the fetched origin/dev). QA reads the merged guides again.
+- 2026-12-30, qa-release: QA of the merged guides, read at b86dc1b3 in a checkout of its own (second look): READY. All four must-fix points are fixed; the writer's correction holds (QA ran the evidence check with its refs swapped: no origin/dev gives 'compared with the audit's commit only' and exit 0; a ref that is not a commit and an absent audit commit give exit 3); guide 14 holds the ledger's list word for word, as the owner's and as stricter than 'tool fixes'; every read-only command of guides 13 to 15 run again and as shown. The scope sentence of guide 13, the rollback wording and the title numbers go to DOC-018.
+- 2026-12-30, orchestrator: review to complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (b86dc1b3)

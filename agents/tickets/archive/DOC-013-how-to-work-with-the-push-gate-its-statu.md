@@ -3,7 +3,7 @@ id: DOC-013
 team: docs
 owner_team: documentation
 title: How to work with the push gate: its status, running it, a refusal, a changed check script
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -48,6 +48,7 @@ check is never changed only to turn it green.
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (b86dc1b3)
 
 
 ## Log
@@ -69,3 +70,5 @@ check is never changed only to turn it green.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 886ce777. At the merge the orchestrator applied the reviewer's two edits with the reviewer's words (guide 10, the row and the sentence: not when dev holds build.json, report it; guide 16, the long line broken). QA reads the merged guides again.
+- 2026-12-30, qa-release: QA of the merged guides, read at b86dc1b3 in a checkout of its own (second look): READY. All four must-fix points are fixed and the new sentences match pre_push.py, locks.py, the commands document and the ledger; no step gives a second party's word without saying who may; writing over a stored record is warned against in guides 10 and 16; every read-only command of guides 10 and 16 run again and as shown. Four wording points of guide 10 go to DOC-018.
+- 2026-12-30, orchestrator: review to complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (b86dc1b3)
