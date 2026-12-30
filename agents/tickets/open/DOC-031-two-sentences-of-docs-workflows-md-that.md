@@ -3,7 +3,7 @@ id: DOC-031
 team: docs
 owner_team: engineering
 title: Two sentences of `docs/WORKFLOWS.md` that QA found inexact
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-178 and TLS-138, Dec 30, at `0f5d5bf5`: `docs/WORKFLOWS.md` 
 depends_on: -
 paths: docs/WORKFLOWS.md, agents/README.md, agents/orchestrator/README.md
 assignee: doc-keeper-82
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -59,3 +59,13 @@ Both sentences say what the scripts do.
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-82' (it was '-').
 - 2026-12-30, the orchestrator: approved to implementing.
 - 2026-12-30, orchestrator: Two writers were started for this ticket (17:09 and 17:13 UTC, both under the name doc-keeper-82) and both ended without a report and without a change, after 62 and 61 tool calls (170,398 and 154,168 tokens): the seat's role file ends a doc-keeper at 60 turns, and trying thirteen sentences against their scripts takes more. The orchestrator's mistake: it gave one writer of that seat a task of that size (the other document tickets of this audit were smaller, or were split). Nothing was lost but the tokens: the worktree was clean both times. Now written in three parts by three writers, one after another on the same branch, each told of the limit and committing after each sentence: part 1 (doc-keeper-82): sentences 1, 2, 3, 7, 8, 9; part 2 (doc-keeper-83): 4, 5, 6; part 3 (doc-keeper-108): 10 to 13; a fix round, if one is needed, by doc-keeper-109. The writers run with the seat documentation-architectural's model and effort (agents/config/models.yaml), as the role file says for documents of the architecture; the two that ended ran with the role file's own.
+- 2026-12-30, doc-keeper-82: doc-keeper-82, part 1 of 3: sentences 1, 2, 3, 7, 8, 9 written on t/DOC-031, each tried in a made-up folder; docs_check 0/0, check_config 0 faults, reference 0 differ. Two more rows (the two READMEs, check_config) still say 'no other tracked script'.
+- 2026-12-30, doc-keeper-83: doc-keeper-83, part 2 of 3: sentences 4, 5, 6 written on t/DOC-031, each tried in made-up repositories; skip-worktree edits are now refused; docs_check 0/0, check_config 0 faults, reference 0 differ.
+- 2026-12-30, doc-keeper-108: Part 3 of 3: sentences 10-13 written on t/DOC-031, each tried in made-up folders; docs_check 0/0, check_config 0 faults, reference 0 differ. run_job.py's 'readers count such a fight once' holds for the calibration scripts only.
+- 2026-12-30, code-reviewer: verdict fix for commit 120d402eef76170e2ba8ccedf51fa202e3c0ca8e: Review of DOC-031 at 120d402e: fix. 12 of 13 sentences hold in made-up folders. Sentence 13: bands, fit, floor, gym_level and rival_shift count both rows only for played fights; they read no controlled row. Small: 'those tests' in 'Reference pages' has no antecedent.
+- 2026-12-30, doc-keeper-109: Fix pass of DOC-031: sentence 13 now says bands, fit, floor, gym_level and rival_shift count both rows of a played fight they take and no controlled row (be04662f); tried on made-up CSVs; docs, config and reference checks 0 faults.
+- 2026-12-30, code-reviewer: verdict accept for commit be04662f45860bea58c83eeaad1b9248baf23890: Second look at DOC-031 at be04662f: accept. The finding is put right: in a made-up folder the five readers in agents/sim/ counted both copies of each played row they take and no controlled row. Only that sentence changed; the notes' checks pass.
+- 2026-12-30, orchestrator: The six lines above are the agents' own: three writers, one after another on one branch (the seat ends a writer at 60 turns: two earlier writers of the whole ticket were ended without a report), a reviewer that wrote none of it, a fourth writer for its one finding, and the reviewer's second look (6 agents, 650,715 tokens; 17 commits, 7108d002..be04662f; three files, all under the ticket's paths). Each of the thirteen sentences was tried against its script in a made-up folder by its writer and again by the reviewer; twelve held, the thirteenth was corrected and holds on the second look. The orchestrator's decisions on what the writers and the reviewer found beside the ticket: 'those tests' without its antecedent in 'Reference pages', and the two READMEs' rows that still say 'no other tracked script sets a model or an effort', go to the one writer of this batch's documents (TLS-184's documents change the same two rows); the gate's table does not ask for the orchestrator's tests for an added app/makefile or app/GNUmakefile or a removed root Makefile or .gitattributes, so the generated page of the gate's checks can go out of date unseen: a note in TLS-199's Log for its builder (the make files' ticket, same table); run_job.py's opening text says of a doubled row that 'its readers count such a fight once', which holds for the calibration scripts only, and its text on `reads: everything` does not name the three things the comparison does not see: notes in TLS-206's and TLS-143's Logs; playthrough.py's reading of a draw file ends in a traceback for a file nested very deep and gives a line without the file's name for a number of more than 4300 digits (both start nothing): filed as a ticket of its own, low. Merged onto the audit's branch as one commit; QA reads it with the batch.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: testing to review.

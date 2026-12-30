@@ -72,3 +72,4 @@ may not have left.
 - 2026-12-30, the orchestrator: proposed to approved. a tool fix that needs no yes of the owner's (O27, O29): one more refusal before a simulator job starts, for a job the planner never writes
 - 2026-12-30, the orchestrator: assignee set to 'coder-169' (it was '-').
 - 2026-12-30, the orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: For its reviewer, its fixer or the next builder in run_job.py (TLS-143), from the writing of DOC-031 (Dec 30): the opening text of run_job.py says of a row that two named files hold that 'its readers count such a fight once'. That holds for the scripts of agents/sim/calibration/ only; bands.py, fit.py, floor.py, gym_level.py and rival_shift.py count both rows of a played fight they take, and read no controlled row (tried by a writer, the reviewer and the second look, each with made-up tables). Once a top-up is refused outside the controlled mode, the sentence can say so exactly.
