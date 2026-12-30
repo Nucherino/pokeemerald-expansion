@@ -68,7 +68,8 @@ TOOLS_READS = [
     "app/include/constants/pokemon.h", "app/include/constants/species.h",  # mcp_server.py reads them when it is loaded
     "app/src/monotype/trials.c",  # the story check's trials, taken out of its source
 ]
-# What decides whether a job that costs money may start: the guard `approvals` holds these seven, no file beside them.
+# What decides whether a job that costs money may start: the guard `approvals` holds these seven and the three of
+# STARTERS below, no file beside them.
 APPROVALS = [
     "agents/orchestrator/job_auth.py",  # reads the owner's dated yes
     "agents/orchestrator/scheduler.py", "agents/orchestrator/run_job.py",  # the queue and the job runner
@@ -78,6 +79,10 @@ APPROVALS = [
     "agents/players/fleet.sh",  # the play line
 ]
 BESIDE_APPROVALS = ["agents/orchestrator/aggregate.py", "agents/players/fleet_machine.md", "agents/config/models.yaml"]
+# What in the end starts a paid session (TLS-185): the play line starts the first, which starts the second, and the
+# third beside them. The same guard holds these three, not a file that lies beside them.
+STARTERS = ["agents/players/batch.sh", "agents/players/playthrough.py", "agents/players/interview.py"]
+BESIDE_STARTERS = ["agents/players/README.md", "agents/players/album.py"]
 # The rules as they were at d30a5046 (TLS-120), kept here because a shallow checkout does not hold that commit: no
 # tracked file asks for fewer checks than under these, the documents under agents/mcp/ excepted. A change that means
 # to ask for fewer changes this copy too and says why.
@@ -389,6 +394,12 @@ class Routing(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertIn(path, FILES)
                 self.assertEqual("approvals" in guards(path), path in APPROVALS)
+
+    def test_the_scripts_that_start_players_are_guarded_and_the_files_beside_them_are_not(self) -> None:
+        for path in [*STARTERS, *BESIDE_STARTERS]:
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertEqual("approvals" in guards(path), path in STARTERS)
 
     def test_the_spending_approval_needs_the_word_of_both_guards_that_name_it(self) -> None:
         self.assertEqual(guards("agents/config/resources.yaml"), {"approvals", "gate-inputs"})

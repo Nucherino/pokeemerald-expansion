@@ -158,6 +158,11 @@ guards:
       - agents/orchestrator/authorized_jobs.json
       - .claude/settings.json
       - agents/players/fleet.sh
+      # What in the end starts a paid session (TLS-185): fleet.sh's play line starts batch.sh, which starts
+      # playthrough.py, and interview.py beside it. A change to one of them could start players that no job allows.
+      - agents/players/batch.sh
+      - agents/players/playthrough.py
+      - agents/players/interview.py
     why: "what decides whether a job that costs money may start: the owner's yes, what reads it, and what starts the job"
   - name: check-scripts
     paths:
