@@ -209,7 +209,8 @@ reviewed and checked each, as it happens.
 | DOC-030 | The check machine's brief and the landing's steps, after the first run on real machines | doc-keeper-84 | code-reviewer: accept |  | review |
 | DOC-031 | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | doc-keeper-82 | code-reviewer: accept |  | review |
 | DOC-032 | The teams' guide says who counts toward the three that build at once | doc-keeper-106 | code-reviewer: accept | ready | complete |
-| DOC-033 | The pool machine's brief sends no message: its branch is the report | doc-keeper-117 |  |  | implementing |
+| DOC-033 | The pool machine's brief sends no message: its branch is the report | doc-keeper-117 | code-reviewer: accept |  | review |
+| DOC-034 | The players' machine brief sends no message, and the pool brief says what to do when a push is refused |  |  |  | approved |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -275,7 +276,7 @@ reviewed and checked each, as it happens.
 | TLS-169 | The check machines' script reads a later record of the same name | coder-41 | code-reviewer: accept | ready | complete |
 | TLS-170 | The seat probe's check refuses four made-up answers that pass today | coder-52 | code-reviewer: accept | ready | complete |
 | TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | coder-63 | code-reviewer: accept | ready | complete |
-| TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator | coder-156 |  |  | implementing |
+| TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator | coder-156 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-173 | The lock script's message for a damaged file says what can be checked | coder-93 | code-reviewer: accept | ready | complete |
 | TLS-174 | A change to a file the settings check scans asks for the settings check | coder-118 | code-reviewer: accept | ready | complete |
 | TLS-175 | The settings check reads a committed local settings file too | coder-84 | code-reviewer: accept | ready | complete |
@@ -296,25 +297,29 @@ reviewed and checked each, as it happens.
 | TLS-190 | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | coder-102 | code-reviewer: accept | ready | complete |
 | TLS-191 | The guard over the build files names `app/makefile` too | coder-108 | code-reviewer: accept | ready | complete |
 | TLS-192 | The evidence check's opening text says which lost tree is "not run" | coder-97 | code-reviewer: accept | ready | complete |
-| TLS-193 | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way |  |  |  | approved |
+| TLS-193 | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way | coder-162 |  |  | implementing |
 | TLS-194 | The queue's script: four edges of entries written by hand |  |  |  | approved |
-| TLS-195 | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs |  |  |  | approved |
+| TLS-195 | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | coder-146 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-196 | The ticket check names an archived ticket it cannot read, and goes on | coder-110 | code-reviewer: accept | ready | complete |
 | TLS-197 | The interviewers' cost rows record the time in UTC |  |  |  | approved |
 | TLS-198 | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | coder-158 | code-reviewer: accept |  | review |
-| TLS-199 | The guard over the build files names the make files the build includes and runs in other folders |  |  |  | approved |
+| TLS-199 | The guard over the build files names the make files the build includes and runs in other folders | coder-166 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-200 | The lock test's list of a job kind's settings knows `reads` | coder-122 | code-reviewer: accept | ready | complete |
 | TLS-201 | The page of the queue shows each kind's `commit` and `reads` | coder-128 | code-reviewer: accept | ready | complete |
 | TLS-202 | The animation sheet's "before": four inputs that end badly or mislead | coder-140 | code-reviewer: accept | ready | complete |
 | TLS-203 | A top-up's earlier rows come with their settings, and the same rows are one work | coder-134 | code-reviewer: accept |  | review |
 | TLS-204 | The gate's table asks for the settings check for a `.claude` folder written in any case | coder-138 | code-reviewer: accept |  | review |
-| TLS-205 | The spending approval covers the one kind of simulator job the owner approved | coder-161 |  |  | implementing |
-| TLS-206 | A top-up is refused unless it runs in the simulator's controlled mode | coder-169 |  |  | implementing |
+| TLS-205 | The spending approval covers the one kind of simulator job the owner approved | coder-161 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-206 | A top-up is refused unless it runs in the simulator's controlled mode | coder-169 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-207 | The gate's own scripts cannot be made to load a file beside them in a standard module's place |  |  |  | approved |
 | TLS-208 | Two broken draw files are refused without the file's name |  |  |  | proposed |
 | TLS-209 | The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED |  |  |  | approved |
 | TLS-210 | A check record that is not UTF-8 ends the gate with a traceback and not with a reason |  |  |  | proposed |
 | TLS-211 | A part's record committed as executable is skipped by collect without a line |  |  |  | proposed |
+| TLS-212 | A command that works through a folder: one rule in the teams' guide and in every role file |  |  |  | proposed |
+| TLS-213 | No script imports the simulator's file: importing it starts the simulator |  |  |  | proposed |
+| TLS-214 | The page of the ticket states also follows the rule that says what a document is |  |  |  | approved |
+| TLS-215 | The guard over the build's files: the data file and the scripts that the build turns into rules or runs |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 

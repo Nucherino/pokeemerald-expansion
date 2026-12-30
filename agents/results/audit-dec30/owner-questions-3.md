@@ -17,16 +17,20 @@ is the list of jobs that `agents/orchestrator/scheduler.py` keeps.
 
 ## 0. Answered on Dec 30, 16:25 UTC (ledger, section 4, O29 to O34)
 
-- Point 1, QA before a ticket closes: B. Being built as TLS-172; the exact line it draws is point 34.
-- Point 6, the first simulator job: B. One job, 60 fights, first on this machine after the third landing, then once
-  on one cloud machine, after the simulator's kind of job is added to what the spending approval covers (TLS-205)
-  and before Dec 31 19:00 UTC. After a failure nothing runs again without you.
+- Point 1, QA before a ticket closes: B. Built as TLS-172 and accepted by its reviewer; it is merged after its
+  documents are written, and from then on the tool asks for QA's word. The exact line it draws is point 34.
+- Point 6, the first simulator job: B. One job, 60 fights. **Its run on this machine passed** (Dec 30, 18:45 UTC: 60
+  of 60 fights in 27 seconds, exit code 0, the same ROM, no frozen file changed, no lock left; the ledger, section
+  9a, with one slip of the orchestrator's: point 25). It decides nothing about the game. Still to come, once: the
+  same job on one cloud machine, after the simulator's kind of job is added to what the spending approval covers
+  (TLS-205: accepted by its reviewer, then QA and a landing) and before Dec 31 19:00 UTC. After a failure nothing
+  runs again without you.
 - Point 26, tickets the orchestrator approved itself: B. The 28 are confirmed together; TLS-184, TLS-185, TLS-193
   and TLS-199 are built on your yes (O30); what was approved under the new rule since is point 36.
 - Point 27, how many build at once: B. Three coders, and writers of documents beside them while their files do not
   overlap; the teams' guide says so (DOC-032).
 - Point 31, a players job that fails at its start: A. No second try for a paid players job; built as TLS-198 (merged
-  on the audit's branch; QA reads it with the next batch). What it leaves open is point 40.
+  on the audit's branch; QA is reading it). What it leaves open is point 40.
 
 ## 1. Decisions that let work go on inside this audit
 
@@ -69,11 +73,15 @@ for tickets that touch the game, a check or the push gate, and documents close o
 needs an exact line between the two. As it is being built, a ticket closes without QA only when every file it names
 is a document or a record: a file whose name ends in `.md`, or anything under `docs/`, `agents/results/` or
 `agents/tickets/proposals/`. Nothing under `.claude/` counts: the role files there end in `.md` but say what an
-agent may do. In this audit every change gets QA either way.
+agent may do. In this audit every change gets QA either way. The reviewer of the change (accepted on Dec 30; merged
+after its documents) named three limits of it, none of them new with this change: QA's `ready` counts whoever gave
+it (point 35); the paths of a ticket in review can still be set to documents alone, after which the tool asks for no
+QA; and a ticket closed by an edit of its file, not by the tool, is not found by the tool's `check`.
 - A (usual practice): narrower: only `docs/` and the stored records count. A brief, a guide beside code (a
   `README.md` under `agents/` or `tests/`) and `CLAUDE.md` ask for QA.
 - B (best fit): as built, and the briefs that agents work by ask for QA too (`agents/teams/`, the players' and the
-  two machines' briefs): a wrong sentence there steers agents that cost tokens. One small follow-up ticket.
+  two machines' briefs): a wrong sentence there steers agents that cost tokens. And the paths of a ticket are
+  refused a change once it is in review. One small follow-up ticket.
 - C: as built.
 
 **35. QA is a third agent, and the ticket tool cannot tell (found while building TLS-172).** The tool takes QA's
@@ -96,6 +104,17 @@ The parts of a check that ran on those machines already say no second try.
   out should not stop a landing, and each try is small and inside the approval's five machines and end day); none
   for the simulator's kind, whose every job needs your dated yes.
 - C: no change.
+
+**45. How far the guard over the build's files reaches (found while building TLS-199).** Since TLS-199 a push that
+changes a make file of the game's build needs a second party's word. Two more kinds of file can change what the
+build does and need no such word: the list of music (`app/sound/songs/midi/midi.cfg`), each line of which the build
+turns into a rule with its options, and the scripts the build runs (`app/check_history.sh` and the Python tools
+under `app/tools/`). The music list changes whenever a song is added, so a guard on it asks a second party's word
+for ordinary game work. TLS-215 holds the three ways.
+- A (usual practice): the guard names both kinds.
+- B (best fit): the guard names the scripts the build runs, not the music list; the limit is written where the guard
+  is described.
+- C: no change; the limit is written where the guard is described.
 
 ## 2. Rules for paid player jobs
 
@@ -254,8 +273,13 @@ tool refused until another reviewer had read the merge (14:22); a ticket's list 
 keeps a fingerprint of the changed function, so its builder had to stop and a second builder went on (17:14); a
 launch brief and a notes file that said two things about who writes two guides (17:14); a time in the handoff and in
 one commit message that was not read from the clock (17:16); a writer started a second time with the same brief
-before the cause of its end was known (17:17; point 38). Each was put right in the record, and none changed what was
-merged.
+before the cause of its end was known (17:17; point 38); the handoff of 17:16 said of one ticket what was true of
+another (put right at 18:10); a log entry took a time and a verdict from a list of running steps and not from the
+agent's stored result (put right at 18:20); a builder's launch text and its notes file said two different things
+about one setting, and the builder rightly stopped (17:50; a second builder went on from the notes); and the
+orchestrator's steps for the one simulator job had no line for the round's description, a file the orchestrator
+writes, so the job's collection refused twice until the file was written after the run (18:47; the ledger, section
+9a, says what that takes from the comparison). Each was put right in the record, and none changed what was merged.
 - A (usual practice): verdict lines only in a fixed form with their commit (TLS-171, built), and agents' own lines
   written by a script from their stored reports, never typed.
 - B (best fit): TLS-171 alone.
@@ -305,17 +329,20 @@ orchestrator's for batch I), failed only in the three tests of point 39; the two
 - C: as before: the gate alone, at each landing; a failure then costs a landing's cut, about half an hour.
 
 **36. Follow-ups the orchestrator approved itself since your answer to point 26.** That answer lets the orchestrator
-approve a follow-up itself only when it changes no rule. Four so far, each from a reviewer's or QA's report.
-TLS-206: the job runner refuses a simulator job that adds fights to an earlier table unless it runs in the same,
-controlled mode, since such a job would mix two kinds of rows; one refusal more, for a job that could not be right.
-TLS-207: the push gate's and the queue's scripts load Python's own modules whatever file stands beside them, and the
-rule you said yes to as TLS-184 also looks into `app/dev_scripts`, where the story check loads from; one folder more
-for a rule you approved. TLS-209: one test of the documents check is made to fail as it should on a machine that
-sets its programs to write without a buffer; no rule and no script changes. DOC-033: the brief a pool machine
-follows no longer asks for a report by message, which does not arrive (the same correction as for the check
-machines' brief). A is heavily recommended.
-- A: as done: the four are built with builder, reviewer and QA, and each such ticket is listed for you here.
-- B: the four are built; from now on a follow-up that adds any refusal waits for your yes.
+approve a follow-up itself only when it changes no rule. Six so far, each from a reviewer's or QA's report. TLS-206:
+the job runner refuses a simulator job that adds fights to an earlier table unless it runs in the same, controlled
+mode, since such a job would mix two kinds of rows; one refusal more, for a job that could not be right. TLS-207:
+the push gate's and the queue's scripts load Python's own modules whatever file stands beside them, and the rule you
+said yes to as TLS-184 also looks into `app/dev_scripts`, where the story check loads from; one folder more for a
+rule you approved. TLS-209: one test of the documents check is made to fail as it should on a machine that sets its
+programs to write without a buffer; no rule and no script changes. DOC-033: the brief a pool machine follows no
+longer asks for a report by message, which does not arrive (the same correction as for the check machines' brief).
+TLS-214: the script that writes the reference pages notices a change of the ticket tool's rule for what a document
+is, as it notices a change of the moves today. DOC-034: the brief a players' machine follows says the same about
+reporting as the pool machine's brief (no message; sentences only, and no machine reads it before you open players).
+A is heavily recommended.
+- A: as done: the six are built with builder, reviewer and QA, and each such ticket is listed for you here.
+- B: the six are built; from now on a follow-up that adds any refusal waits for your yes.
 - C: TLS-206 and TLS-207 are held until you say yes to each.
 
 **37. One writer at a time for the documents of code tickets.** Until 16:50 UTC each code ticket ended with a
@@ -341,7 +368,9 @@ tokens. Since then such a ticket is written in parts, by writers one after anoth
 **39. Three tests that depend on what else the machine does (TLS-127).** Three of the orchestrator's 650 tests read
 the machine's real emulators or hold a bound of 20 seconds. They pass on a quiet machine (the push gate's own run
 for the third landing passed) and fail while a story check plays in four emulators beside them, as in every run of
-the whole folder since 16:00 UTC. TLS-127 (approved, marked hard) makes them independent of the machine.
+the whole folder since 16:00 UTC. At 18:28 UTC, beside the landing's last two emulators, one of the three failed in
+the whole folder (670 tests); at 18:37, on the quiet machine, each of the three passed alone, and the gate's own two
+runs of the folder after that passed. TLS-127 (approved, marked hard) makes them independent of the machine.
 - A (usual practice): nothing is merged while a known test fails: merges wait for the landing's check to end (about
   two hours a landing).
 - B (best fit): as now: each record names the three, they are run alone once the machine is quiet, and TLS-127 is
@@ -359,6 +388,40 @@ link of an old session, and a model's name, into every commit it makes.
 - B (best fit): the link stays in the orchestrator's commits, as before; rule 9 gets one sentence that says so; the
   keeper's fixed lines go, because they name a session that is not the one that commits.
 - C: no change.
+
+**43. An agent's command went outside its folder (Dec 30, 18:38 UTC).** Every agent the orchestrator starts on its
+cloud machine works as the machine's administrator, beside every other agent's folder and the one git store they
+share. A coder's cleanup line, written with a relative path after a step that had failed, changed file permissions
+from the top of the machine down for 27 seconds. The coder reported it at once. Checked: no tracked file changed in
+any of the 23 working folders, the stored evidence and the game's ROM are intact, and the permissions of the git
+store's files were put back. Three stray copies of that coder's script lie outside the project (`/new.py`,
+`/tmp/new.py`, `/tmp/claude-0/s/new.py`); the session's safety check refused their removal and was not worked
+around; they go when the machine goes. A line of the same shape with a delete in it would have removed the
+repository's working copy and the session's unpushed records. Since 18:58 every launch text of the orchestrator
+carries a rule for such commands.
+- A (usual practice): each builder works on a machine of its own, so that no command of its can reach another's
+  files. Here that means a cloud session a coder (about 0.2 to 0.4 million tokens more a ticket, as the check
+  machines measured), a new kind of job in your spending approval, and it is a change of how the teams build: not in
+  this audit.
+- B (best fit): the rule goes into every role file and the teams' guide, and the settings check faults a role file
+  without it (TLS-212, filed; it needs your yes because it changes what every seat is told). The orchestrator pushes
+  before each wave of builders, as it does now.
+- C: the launch texts alone, as since 18:58.
+
+**44. Importing the simulator's file starts the simulator (found Dec 30, 19:01 UTC).** `agents/sim/sim.py` ends with
+a plain call of its main function. A script that imports the file to read one of its tables starts a full run: every
+boss and type, six emulators, and it writes into two stored result files, with no lock, no job and no yes of yours.
+A reviewer's try script did it by mistake, in a folder without a built ROM, where the run stopped before its first
+fight; nothing was written. No script in the repository imports the file. The usual cure, two lines at the file's
+end, is not free: the file is frozen in this audit, and its own bytes are part of every run's configuration number,
+so after the cure no new run could continue or be set beside a stored one of today's configuration.
+- A (usual practice): the two lines in the simulator's file, with your yes for a change of a frozen file; the next
+  calibration starts a new configuration anyway, so it is best done together with the next change of the simulator,
+  not now.
+- B (best fit): the file stays as it is; one check more faults any tracked script that imports it, and the
+  simulator's guide says why (TLS-213, filed, not approved: it adds a rule to a check). The agents' briefs say it
+  since 19:05.
+- C: the briefs alone.
 
 ## 5. Comes at the end, in the product's own prompt
 
