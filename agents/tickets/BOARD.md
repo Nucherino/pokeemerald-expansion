@@ -2,12 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (3)
+## Review (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-33 | code-reviewer |
-| [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  | doc-keeper-28 | code-reviewer |
 | [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 | coder-35 | code-reviewer |
 
 ## Implementing (4)
@@ -79,5 +78,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 282, in [CLOSED.md](CLOSED.md)
+- Complete: 283, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

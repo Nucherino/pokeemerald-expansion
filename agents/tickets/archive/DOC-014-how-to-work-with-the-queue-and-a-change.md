@@ -3,7 +3,7 @@ id: DOC-014
 team: docs
 owner_team: documentation
 title: How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -46,6 +46,7 @@ action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollbac
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. Writer (doc-keeper-22, fixes by doc-keeper-28), reviewer (accept at bba02111) and QA (ready at 5fdf0802, third look) agree on the last state of the four guides; docs_check 0 missing paths, 0 stale commands
 
 
 ## Log
@@ -80,3 +81,6 @@ action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollbac
 - 2026-12-30, orchestrator: The three lines above are QA's, the writer's and the reviewer's own. The sentence QA's second look found wrong (that the guide does not run the story check) was written on the orchestrator's instruction to the writer, which followed a reviewer's note and was not checked against the commands document: the third fault in these four guides that came from the orchestrator and not from a writer. Merged as 5fdf0802; guide 08 on the audit's branch is the same as at bba02111. The reviewer's question whether the story check as a builder's conditional step breaks 'no guide starts a job as a step': it does not; the step is a script the builder's role file asks for (.claude/agents/coder.md, step 3), it costs no tokens, and nothing is queued or started on another machine. QA's third look is to come.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of 5fdf0802: READY: guide 08 step 5 is true against its sources, docs_check 0 missing, 0 stale; two wording notes (step 5 says "two things" above three bullets; guide 11 uses N twice in a record's name).
+- 2026-12-30, orchestrator: The line above is QA's own (the same QA agent, third look, in its own checkout at 76cf41bb; it says ready for the four guides as a whole). Writer: doc-keeper-22; the fixes after QA by doc-keeper-28; reviewer: accept at bba02111, which is what the audit's branch holds for these four pages; QA: ready at 5fdf0802. The two wording notes go to DOC-018.
+- 2026-12-30, orchestrator: review to complete. Writer (doc-keeper-22, fixes by doc-keeper-28), reviewer (accept at bba02111) and QA (ready at 5fdf0802, third look) agree on the last state of the four guides; docs_check 0 missing paths, 0 stale commands
