@@ -22,7 +22,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-143](open/TLS-143-a-result-file-that-is-not-the-machine-s.md) | tools | engineering | A result file that is not the machine's is a fault of the round | normal | 2 | small |  | coder-136 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
-## Approved (26)
+## Approved (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -31,10 +31,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** 2026-12-30 |  |  |
 | [TLS-212](open/TLS-212-a-command-that-works-through-a-folder-on.md) | tools | engineering | A command that works through a folder: one rule in the teams' guide and in every role file | high | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-213](open/TLS-213-no-script-imports-the-simulator-s-file-i.md) | tools | engineering | No script imports the simulator's file: importing it starts the simulator | high | 1 | small |  |  |  |
+| [TLS-216](open/TLS-216-the-spending-approval-says-what-the-owne.md) | tools | engineering | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry | high | 1 | hard | **yes** 2026-12-30 |  |  |
 | [DOC-024](open/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 |  |  |
 | [TLS-180](open/TLS-180-what-a-recorded-yes-of-the-owner-holds-s.md) | tools | engineering | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back | normal | 2 | small | **yes** 2026-12-30 |  |  |
 | [DOC-018](open/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  |  |  |
 | [DOC-025](open/DOC-025-who-builds-an-animation-proposal-before.md) | docs | art | Who builds an animation proposal before the owner picks, and where | normal | 1 | small | **yes** 2026-12-30 |  |  |
+| [DOC-035](open/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  |  |  |
+| [DOC-036](open/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-130](open/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-157](open/TLS-157-a-fleet-job-can-end-its-games-at-a-badge.md) | tools | player-experience | A fleet job can end its games at a Badge | normal | 1 | normal | **yes** 2026-12-30 |  |  |
@@ -45,6 +48,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-207](open/TLS-207-the-gate-s-own-scripts-cannot-be-made-to.md) | tools | engineering | The gate's own scripts cannot be made to load a file beside them in a standard module's place | normal | 1 | normal |  |  |  |
 | [TLS-209](open/TLS-209-the-documents-check-s-reader-stops-test.md) | tools | engineering | The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED | normal | 1 | small |  |  |  |
 | [TLS-214](open/TLS-214-the-page-of-the-ticket-states-also-follo.md) | tools | engineering | The page of the ticket states also follows the rule that says what a document is | normal | 1 | small |  |  |  |
+| [TLS-217](open/TLS-217-a-ticket-s-builder-or-reviewer-may-not-b.md) | tools | engineering | A ticket's builder or reviewer may not be the QA seat | normal | 1 | small | **yes** 2026-12-30 |  |  |
+| [TLS-218](open/TLS-218-the-guard-over-what-may-start-paid-work.md) | tools | engineering | The guard over what may start paid work also names what the players' starters load, and the queue's file | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
@@ -52,8 +57,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-158](open/TLS-158-the-interviewer-asks-a-player-that-reads.md) | tools | player-experience | The interviewer asks a player that reads the game as text nothing about looks | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-215](open/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 |  |  |
+| [TLS-219](open/TLS-219-the-old-brief-of-the-simulator-s-first-c.md) | tools | engineering | The old brief of the simulator's first cloud pass no longer asks a machine for a message | low | 1 | small | **yes** 2026-12-30 |  |  |
 
-## Proposed (4)
+## Proposed (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -61,6 +67,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
 | [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small |  |  |  |
+| [TLS-220](open/TLS-220-the-gate-asks-for-the-settings-check-whe.md) | tools | engineering | The gate asks for the settings check when a link named like a settings folder changes | low | 1 | small | **yes** |  |  |
 
 ## Closed
 

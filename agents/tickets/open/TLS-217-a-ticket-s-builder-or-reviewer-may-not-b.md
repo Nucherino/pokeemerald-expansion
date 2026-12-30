@@ -1,0 +1,52 @@
+---
+id: TLS-217
+team: tools
+owner_team: engineering
+title: A ticket's builder or reviewer may not be the QA seat
+status: approved
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: 2026-12-30: Best for us: small refusal. One small refusal: a ticket's builder or reviewer may not be the QA seat. [The option the owner chose, as it was put to them on Dec 30; answered at 19:31 UTC.]
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 19:29 to 20:21 UTC and from one review
+evidence: the ledger of the audit, section 4, row O41 (the owner, Dec 30 19:31 UTC); `agents/tickets/ticket.py`: `QA = "qa-release"` is the one name whose `ready` closes a ticket (TLS-172), `set ID assignee NAME` and `set ID reviewer NAME` take that name like any other, and the tool refuses a reviewer who is the builder but not a builder or reviewer who is the QA seat; TLS-172's Log (QA's note that the tool does not check that QA is a third agent)
+depends_on: -
+paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md, agents/orchestrator/reference.py, docs/ops/reference/ticket-states.md, docs/ops/how-to/06-assign-qa.md
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+Since TLS-172 the tool closes a ticket of code only on the QA seat's `ready`. It knows that seat by its name.
+Nothing stops the same name from being set as the ticket's builder or its reviewer: then one name builds or
+reviews a change and also gives the word that closes it, and the tool sees three steps where there were two.
+
+## Expected outcome
+The name of the QA seat cannot be a ticket's builder or reviewer, and a ticket that already has it there
+cannot be closed on QA's word. The limit is said where the rule is described: the tool knows names, not
+agents, so it cannot prove that QA was a third agent; the orchestrator's records do.
+
+## Proposed change
+`agents/tickets/ticket.py`: `set ID assignee NAME` and `set ID reviewer NAME` are refused when the name is the
+QA seat's (with or without a number after it), with a line that says why; `move ID complete` is refused, where
+QA's word is asked, when the ticket's builder, an earlier builder or its reviewer is the QA seat. `check`
+names an open ticket in that state; a closed ticket is history and is not judged. The tool's guide, the
+generated page of states and the guide on assigning QA say it.
+It adds a refusal to the ticket tool: the owner's yes.
+
+## Accepted when
+- Tests: each of the two `set` words is refused for the QA seat's name and for the name with a number; a
+  made-up ticket whose reviewer is the QA seat is not closed on a `ready`; every older test passes unchanged.
+- `ticket.py check` gives 0 faults on the repository; no move that was refused before is allowed.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aq.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: small refusal. One small refusal: a ticket's builder or reviewer may not be the QA seat. [The option the owner chose, as it was put to them on Dec 30; answered at 19:31 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved. the owner's words of Dec 30 are recorded on it

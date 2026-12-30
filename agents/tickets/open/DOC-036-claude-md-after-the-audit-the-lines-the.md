@@ -1,0 +1,55 @@
+---
+id: DOC-036
+team: docs
+owner_team: engineering
+title: CLAUDE.md after the audit: the lines the owner approved on Dec 30
+status: approved
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: 2026-12-30: Best for us: approve as shown. I commit it at the end, as shown. A line whose ticket is not closed by then (the simulation rule, the three-agents rule, the folder rule) is left out and named in the handoff. [The option the owner chose on the diff shown to them on Dec 30; answered at 19:43 UTC.] Best for us: commands document. It goes into docs/WORKFLOWS.md beside the spending approval, and CLAUDE.md gets one more line that points to it (added to the change you approved today). [The option the owner chose at 20:01 UTC.]
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 19:29 to 20:21 UTC and from one review
+evidence: the ledger of the audit, section 4, rows O11 (CLAUDE.md is changed at the start and at the end, each change shown first), O36, O48 (the owner, Dec 30 19:43 UTC: approved as shown; a line whose ticket is not closed by the end is left out and named in the handoff) and O69 (one more line, a pointer to the standing list of what stays closed)
+depends_on: -
+paths: CLAUDE.md
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+The audit changed how the work is done: two more guides, simulations only as jobs of the queue, three
+different agents for building, reviewing and QA, a rule for commands that work through a folder, cloud
+machines that send no message, the owner's three-options form. CLAUDE.md is what every session and every
+agent reads first, and it says none of it. The owner saw the change as a diff on Dec 30 and approved it.
+
+## Expected outcome
+CLAUDE.md holds the approved lines and nothing else new. Each line is true of the repository on the day it
+is committed: a line about a rule whose ticket is not closed is left out and named in the handoff.
+
+## Proposed change
+The approved diff, as shown to the owner on Dec 30, with the one line of O69: the guides' row names the
+student's and the engineer's guide; a follow-up ticket that changes no rule may be approved by the
+orchestrator; every simulation is a job of the queue and starts on the owner's dated yes, and no script
+imports the simulator's file; a commit message may end with the link to its session; writers of documents
+work beside the coders; builder, reviewer and QA are three different agents; the rule for a command that
+works through a folder; a cloud machine sends no message and check machines are started fresh for each
+landing; the three-options form for a question to the owner; a pointer to the standing list of what stays
+closed in `docs/WORKFLOWS.md`.
+It changes the project's first instructions: the owner's yes, given on the diff.
+
+## Accepted when
+- The committed change holds only lines of the approved diff and the one line of O69; a reviewer has compared
+  it with the diff as shown and each line with the repository.
+- Each line left out is named in `docs/HANDOFF.md` with the ticket it waits for.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aq.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: approve as shown. I commit it at the end, as shown. A line whose ticket is not closed by then (the simulation rule, the three-agents rule, the folder rule) is left out and named in the handoff. [The option the owner chose on the diff shown to them on Dec 30; answered at 19:43 UTC.] Best for us: commands document. It goes into docs/WORKFLOWS.md beside the spending approval, and CLAUDE.md gets one more line that points to it (added to the change you approved today). [The option the owner chose at 20:01 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved. the owner's words of Dec 30 are recorded on it
