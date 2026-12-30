@@ -536,8 +536,9 @@ What one machine may run at once, what the eighteen cloud slots are for, and how
 `agents/config/resources.yaml`: 18 slots, two of them never taken by simulation, at most two for approved idle
 simulator work (not allowed yet: no list of such work is approved, and the spending approval does not cover it),
 four emulators a machine,
-and for each kind of job its emulators, its groups of run folders, its minutes, its retries and the commands it
-may run. The scripts keep to all of those but `cores`, which is a note for whoever plans. The file starts nothing.
+and for each kind of job its emulators, its groups of run folders, its minutes, its retries, the commands it may
+run and the commit a slot may run it on. The scripts keep to all of those but `cores`, which is a note for whoever
+plans. The file starts nothing.
 
 | Command | What it does |
 |---|---|
@@ -623,17 +624,21 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   with a made-up clock: a slot lost twice, a run that takes too long, a second failure that asks for a ticket.
 - A job runs on a machine through `python3 agents/orchestrator/run_job.py ID --here` (the orchestrator's machine,
   this checkout's queue) or `… ID --slot N` (a pool machine, the queue as `dev` has it): it refuses a job that is
-  not the queue's, is not whole, is held, is of another commit or another ROM; then it takes the locks, runs the
-  tool unchanged and writes the job's record. With `--slot` the sections `spending`, `pool`, `job_kinds` and
-  `retired_profiles` of `agents/config/resources.yaml` come from `dev` as well, from the same fetch (a `dev`
-  without `retired_profiles` retires nothing, and one where it is anything but a list of names runs nothing);
-  `priorities`, the machine's own sections, and the locks with the job's time limit are the checkout's. With
-  `--here` all of it is this checkout's. A second run of a job that already runs on the machine is refused and
-  writes nothing. A pool machine's brief is `agents/orchestrator/WORKER.md`. The brief of a check machine that is
-  kept for several parts of a check is `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks
-  for which change". No pool machine has run a job yet, and no players job has been run this way: a full game
-  lasts longer than the two hours a cloud session's background command may last, and how a machine keeps
-  `run_job.py` alive that long is not settled. That is the validation round's first step.
+  not the queue's, is not whole, is held, is of another commit or another ROM, and, with `--slot`, one whose commit
+  `dev` does not hold, unless its kind says `commit: any`. The kinds that check a commit on its way to `dev`, such
+  as `gate-part` and `story-check`, say `any`; the kinds for the work of a round, such as players and the
+  simulator, say `on dev`, and a kind without the setting, or with another word, is read as `on dev`. Then it takes
+  the locks, runs the tool unchanged and writes the job's record. With `--slot` the sections `spending`, `pool`,
+  `job_kinds` and `retired_profiles` of `agents/config/resources.yaml` come from `dev` as well, from the same fetch
+  (a `dev` without `retired_profiles` retires nothing, and one where it is anything but a list of names runs
+  nothing); `priorities`, the machine's own sections, and the locks with the job's time limit are the checkout's.
+  With `--here` all of it is this checkout's, and `dev` is not asked about the commit. A second run of a job that
+  already runs on the machine is refused and writes nothing. A pool machine's brief is
+  `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is
+  `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". No pool machine has
+  run a job yet, and no players job has been run this way: a full game lasts longer than the two hours a cloud
+  session's background command may last, and how a machine keeps `run_job.py` alive that long is not settled. That
+  is the validation round's first step.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
   writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
   this checkout's commit and ROM, checked as the play line will check it. It refuses unless the recorded

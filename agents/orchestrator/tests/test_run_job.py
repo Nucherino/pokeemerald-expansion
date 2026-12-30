@@ -9,6 +9,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import signal
 import subprocess
 import sys
@@ -19,6 +20,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
+sys.path.insert(0, str(HERE.parent))
+import conf  # noqa: E402
 RESOURCES, QUEUE = "agents/config/resources.yaml", "agents/orchestrator/queue.json"
 PAST_YES = {"date": "2026-12-01", "words": "yes, run it"}  # run_job.py reads the machine's own clock
 NOT_APPROVED = "spending:\n  approved: false\n  marks: []\n"
@@ -236,6 +239,105 @@ class DevDecides(Made):
         (self.desk / RESOURCES).unlink()
         self.push("no settings")
         self.refused("`dev` has no agents/config/resources.yaml")
+
+
+def kinds_of(**commit: str) -> str:
+    """Made-up kinds, one for each name given, each with that as its `commit` setting; with "" it has none."""
+    return "".join(MADE_UP.replace("  made-up:", f"  {name}:").replace("    needs_model: false\n", "    needs_model: false\n" + (f"    commit: {value}\n" if value else ""))
+                   for name, value in commit.items())
+
+
+KINDS = {"reviewed": "on dev", "any-commit": "any", "unsaid": "", "misspelt": "anny"}
+
+
+class ReviewedCommit(Made):
+    """A pool machine: whether a kind's job may be of a commit that `dev` does not hold."""
+
+    def made(self, **commit: str) -> str:
+        return settings(APPROVED.replace("[script-check]", f"[{', '.join(commit)}]"), kinds_of(**commit))
+
+    def of_kind(self, name: str, **more) -> dict:
+        return self.job(kind=name, command=["python3", "tests/made_up.py"], **more)
+
+    def side_commit(self) -> str:
+        """A commit of the game that the machine has checked out and `dev` never had."""
+        self.write(self.work, "app/main.c", "int main(void) { return 1; }\n")
+        self.git(self.work, "commit", "-q", "-am", "a commit that nobody reviewed")
+        return self.git(self.work, "rev-parse", "HEAD")
+
+    def ran(self, name: str = "tools") -> None:
+        done = self.run_job(name, "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(json.loads(self.files(name)["record-try1.json"])["state"], "done")
+
+    def refused(self, why: str) -> None:
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+        self.assertIn(f"job 'tools' does not run: {why}", done.stderr)
+        self.assertFalse((self.work / "agents/runs/jobs").exists())
+        self.assertFalse((self.root / "locks").exists())
+
+    def does_not_hold(self, commit: str, kind: str) -> str:
+        return f"`dev` does not hold its commit {commit[:10]}, and a {kind} job runs only on one that it holds"
+
+    def test_on_dev_refuses_a_commit_that_dev_does_not_hold(self) -> None:
+        self.game(self.made(**KINDS))
+        commit = self.side_commit()
+        self.git(self.work, "push", "-q", "origin", "HEAD:candidate")  # on the remote, on another branch: still not `dev`'s
+        self.assign(self.of_kind("reviewed", commit=commit))
+        self.refused(self.does_not_hold(commit, "reviewed"))
+
+    def test_on_dev_runs_a_commit_that_dev_holds_and_has_moved_on_from(self) -> None:
+        self.game(self.made(**KINDS))
+        self.assign(self.of_kind("reviewed"))
+        self.assertNotEqual(self.git(self.desk, "rev-parse", "HEAD"), self.commit)
+        self.ran()
+
+    def test_any_runs_a_commit_that_dev_does_not_hold(self) -> None:
+        self.game(self.made(**KINDS))
+        self.assign(self.of_kind("any-commit", commit=self.side_commit()))
+        self.ran()
+
+    def test_a_kind_that_does_not_say_any_is_read_as_on_dev(self) -> None:
+        self.game(self.made(**KINDS))
+        commit = self.side_commit()
+        for name in ("unsaid", "misspelt"):
+            with self.subTest(name):
+                self.assign(self.of_kind(name, commit=commit))
+                self.refused(self.does_not_hold(commit, name))
+
+    def test_the_setting_is_dev_s_and_not_the_checkout_s(self) -> None:
+        self.game(self.made(reviewed="any"))  # what the job's commit says
+        commit = self.side_commit()
+        self.write(self.desk, RESOURCES, self.made(reviewed="on dev"))
+        self.assign(self.of_kind("reviewed", commit=commit))
+        self.refused(self.does_not_hold(commit, "reviewed"))
+
+    def test_a_shallow_checkout_that_cannot_show_it_says_so_and_runs_once_it_has_the_history(self) -> None:
+        self.game(self.made(**KINDS))
+        self.assign(self.of_kind("reviewed"))
+        shutil.rmtree(self.work)  # a machine that has `dev`'s tip and the job's commit, and nothing that joins them
+        self.git(self.root, "clone", "-q", "--depth", "1", self.origin.as_uri(), str(self.work))
+        self.git(self.work, "fetch", "-q", "--depth", "1", "origin", self.commit)
+        self.git(self.work, "checkout", "-q", self.commit)
+        self.write(self.work, "app/pokeemerald.gba", "a made-up ROM")
+        self.refused(f"this checkout is shallow and does not show that `dev` holds its commit {self.commit[:10]}, "
+                     "and a reviewed job runs only on one that it holds: run `git fetch --unshallow origin`, then this again")
+        self.git(self.work, "fetch", "-q", "--unshallow", "origin")
+        self.ran()
+
+    def test_a_dev_that_cannot_be_fetched_runs_not_even_an_any_job(self) -> None:
+        self.game(self.made(**KINDS))
+        self.assign(self.of_kind("any-commit"))
+        self.git(self.work, "fetch", "-q", "origin", "+refs/heads/dev:refs/job-auth/dev")  # an earlier copy holds job and commit
+        self.git(self.work, "remote", "set-url", "origin", str(self.root / "gone.git"))
+        self.refused("`dev` could not be fetched")
+
+    def test_the_real_kinds_that_make_results_for_a_round_say_on_dev(self) -> None:
+        kinds = conf.load(REPO / RESOURCES)["job_kinds"]
+        said = {name: kind.get("commit") for name, kind in kinds.items()}
+        checks = {"unit-tests", "story-check", "play-checks", "smoke", "build", "script-check", "gate-part"}
+        self.assertEqual(said, {name: "any" if name in checks else "on dev" for name in kinds})
 
 
 class SecondRun(Made):

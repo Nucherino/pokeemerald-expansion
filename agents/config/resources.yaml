@@ -63,6 +63,9 @@ groups:
 # An empty list: the job is a session's own work, with no command.
 # detached: programs the command leaves running when it returns. The job lasts, with its locks and its time limit,
 # until none of them that the job started still runs; at the limit those are stopped (locks.py says how it knows).
+# commit: `any` lets a pool machine run the kind on a commit that `dev` does not hold yet (the checks on the way to
+# `dev`); `on dev` runs it only on a commit that `dev` holds (what makes results for a round). A kind without the
+# setting is read as `on dev`.
 job_kinds:
   unit-tests:
     priority: blocking-test
@@ -72,6 +75,7 @@ job_kinds:
     minutes: 30
     retries: 1
     needs_model: false
+    commit: any
     commands:
       - start: [make, check]
         rest: "( -j[1-4])?( TESTS=[A-Za-z0-9_/-]+([.][a-z]+)?)?"
@@ -83,6 +87,7 @@ job_kinds:
     minutes: 150
     retries: 1
     needs_model: false
+    commit: any
     commands:
       - start: [uv, run, tests/play/story_check.py]
         rest: " -j [1-4]( --scenes [a-z]+)?( --bosses( [A-Z0-9_]+)+)?( [A-Z]+)*"
@@ -98,6 +103,7 @@ job_kinds:
     minutes: 20
     retries: 1
     needs_model: false
+    commit: any
     commands:
       - start: [uv, run, tests/play/check_play.py]
         rest: "( --only [a-z_,]+)?"
@@ -111,6 +117,7 @@ job_kinds:
     minutes: 10
     retries: 1
     needs_model: false
+    commit: any
     commands:
       - start: [uv, run, tests/play/smoke.py]
         rest: " -j [1-4]( [A-Z]+)*"
@@ -122,6 +129,7 @@ job_kinds:
     minutes: 60
     retries: 1
     needs_model: false
+    commit: on dev
     commands:
       - start: [agents/players/fleet.sh, check]
         rest: "( TYPES=[A-Z]+)?"
@@ -133,6 +141,7 @@ job_kinds:
     minutes: 120
     retries: 1
     needs_model: true
+    commit: on dev
     detached: [agents/players/batch.sh, agents/players/playthrough.py, agents/players/interview.py, agents/players/keep.sh]
     commands:
       - start: [agents/players/fleet.sh, play]
@@ -145,6 +154,7 @@ job_kinds:
     minutes: 120
     retries: 1
     needs_model: false            # the fights need none; the session that looks after a cloud machine does
+    commit: on dev
     commands:
       - start: [uv, run, agents/sim/sim.py]
         rest: " -j [1-4] --out agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv --summary agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|shapes) agents/(results|sim)/[A-Za-z0-9_/-]+[.]csv|--config agents/results/[A-Za-z0-9_/-]+[.]json))*"
@@ -156,6 +166,7 @@ job_kinds:
     minutes: 300
     retries: 1
     needs_model: true
+    commit: on dev
     detached: [agents/players/batch.sh, agents/players/playthrough.py, agents/players/interview.py, agents/players/keep.sh]
     commands:
       - start: [agents/players/fleet.sh, play]
@@ -168,6 +179,7 @@ job_kinds:
     minutes: 30
     retries: 1
     needs_model: false
+    commit: on dev
     commands:
       - start: [uv, run, tests/play/screens.py]
         rest: " (tests/play/results|agents/runs)/[A-Za-z0-9_/-]+( --run [a-z0-9-]+)?( --scale [1-4])?( [a-z_]+)*"
@@ -181,6 +193,7 @@ job_kinds:
     minutes: 60
     retries: 0
     needs_model: true
+    commit: on dev
     commands: []
   build:
     priority: blocking-test
@@ -190,6 +203,7 @@ job_kinds:
     minutes: 30
     retries: 1
     needs_model: false
+    commit: any
     commands:
       - start: [make, "-j4"]
         rest: ""
@@ -201,6 +215,7 @@ job_kinds:
     minutes: 20
     retries: 1
     needs_model: false
+    commit: any
     commands:
       - start: [python3, tests/tools_check.py]
         rest: ""
@@ -235,6 +250,7 @@ job_kinds:
     # or fixes the candidate (agents/orchestrator/README.md).
     retries: 0
     needs_model: false
+    commit: any
     commands:
       - start: [python3, agents/orchestrator/pre_push.py, "--base"]
         rest: " [0-9a-f]{40} --only [a-z][a-z0-9-]* --part [1-9][0-9]?/[1-9][0-9]?"
@@ -246,6 +262,7 @@ job_kinds:
     minutes: 120
     retries: 0
     needs_model: false
+    commit: on dev
     commands:
       - start: [uv, run, agents/sim/sim.py]
         rest: " -j [1-4] --out agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv --summary agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|shapes) agents/(results|sim)/[A-Za-z0-9_/-]+[.]csv|--config agents/results/[A-Za-z0-9_/-]+[.]json))*"

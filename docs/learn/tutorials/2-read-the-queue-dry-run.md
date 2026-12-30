@@ -73,6 +73,7 @@ sed -n '/^  story-check:/,/^  play-checks:/p' agents/config/resources.yaml
     minutes: 150
     retries: 1
     needs_model: false
+    commit: any
     commands:
       - start: [uv, run, tests/play/story_check.py]
         rest: " -j [1-4]( --scenes [a-z]+)?( --bosses( [A-Z0-9_]+)+)?( [A-Z]+)*"
@@ -93,6 +94,10 @@ game.
 - `cores` counts the processor's computing units the job takes. It is a note for planning; no script holds a
   job to it.
 - `minutes` is the time limit, and `retries` how often a failed job goes back into the queue.
+- `commit` says on which saved version of the project a cloud machine may run such a job. A **commit** is one
+  saved version, named by an id, and `dev` is the line of saved versions where the project's work is gathered.
+  `any` means every commit, also one that `dev` does not hold yet: a check has to run before the work goes there.
+  A kind that says `on dev` runs only on a commit that `dev` holds.
 - `commands` are all that such a job may run: the first words exactly, the rest matching a pattern (a regular
   expression, a notation that describes which texts fit). Otherwise a job could smuggle in any command.
 
@@ -129,9 +134,9 @@ is cut.
 - Each line begins with the time in UTC (the common clock that time zones are counted from; the `Z` says so).
 - `added`: three jobs enter the queue. The two `sim` jobs are for the **simulator**, which fights thousands of
   boss battles inside the game, without AI.
-- `START` is an order: give this job this slot. A **commit** (a saved version of the project, named by an id)
-  says which version of the game it works on; the ids here are invented. The cut end of the line names the
-  session's **brief** (the written instructions it starts with).
+- `START` is an order: give this job this slot. The commit says which version of the game it works on; the ids
+  here are invented. The cut end of the line names the session's **brief** (the written instructions it starts
+  with).
 - `story` was added last and is ordered first, because a test that blocks other work comes before an experiment.
   The simulator jobs get slots 3 and 4, not 2: the first two slots are kept free of simulation for tests.
 - `started` and `still running` are reports that came back. A machine sends a "still running" note (a

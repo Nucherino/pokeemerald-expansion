@@ -9,10 +9,16 @@ all as one fetch holds them; a `dev` with no `retired_profiles` retires nothing,
 list of names runs nothing. `priorities`, the machine's own sections, and the locks a job takes with its time limit,
 are this checkout's. With --here all of it is.
 
+A kind of job says on which commit a slot may run it (`commit` in `job_kinds`, read from `dev`). `any`: every commit,
+also one on its way to `dev`, as the checks need. `on dev`, and a kind without the setting or with another word: only a
+commit that `dev`, as that same fetch brought it, holds, so that no result of a round is of a commit that did not reach
+`dev`. A `dev` that cannot be fetched runs nothing of either sort. --here does not ask this.
+
 Nothing runs (exit 3, one line that says why) unless all of this holds:
 - the queue has the job, and its entry is whole (scheduler.py, `fault`: its kind, where it runs, its state, its
   tries, its commit and ROM, and a command that is one its kind may run, to the last word);
 - for a slot, it is assigned to that slot; here, it is a job for here that waits, and no other queued job runs here;
+- for a slot, unless its kind says `commit: any`, `dev` holds its commit;
 - it is not held: it has the owner's dated yes where it needs one, and the spending approval is recorded where it
   costs tokens (scheduler.py, `held`);
 - the folders a game is made of, played with and checked with (SOURCES) are in this checkout exactly those of the
@@ -123,6 +129,17 @@ def this_checkout(job: dict) -> None:
         raise No("the ROM built here is not the job's ROM")
 
 
+def on_reviewed_commit(job: dict, kind: dict) -> None:
+    """No, unless the job's kind says `commit: any` or `dev`, as on_dev() has just fetched it, holds the job's commit."""
+    if kind.get("commit") == "any" or not job_auth.git("merge-base", "--is-ancestor", job["commit"], job_auth.REF).returncode:
+        return
+    only = f"and a {job['kind']} job runs only on one that it holds"
+    if job_auth.git("rev-parse", "--is-shallow-repository").stdout.strip() == "true":  # git's no may be for want of history
+        raise No(f"this checkout is shallow and does not show that `{job_auth.BRANCH}` holds its commit {job['commit'][:10]}, "
+                 f"{only}: run `git fetch --unshallow origin`, then this again")
+    raise No(f"`{job_auth.BRANCH}` does not hold its commit {job['commit'][:10]}, {only}")
+
+
 def checked(queue: scheduler.Queue, job_id: str, slot: int | None, now: str) -> dict:
     """The job, or No with the first thing that is not as it must be."""
     try:
@@ -228,6 +245,7 @@ def main(arguments: list[str] | None = None) -> int:
             else:
                 data, devs = on_dev()
                 job = checked(scheduler.Queue(data, {**settings, **devs}), args.job, args.slot, now)
+                on_reviewed_commit(job, devs["job_kinds"][job["kind"]])
                 if job["kind"] not in (settings.get("job_kinds") or {}):  # the locks and the time limit are read here
                     raise No(f"this checkout's {job_auth.RESOURCES} has no kind {job['kind']}, so its locks cannot be taken")
                 if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():

@@ -5,7 +5,7 @@
 flowchart TD
     OWN["owner: a dated yes<br/>(guide 14)"] --> ORC["orchestrator<br/>records it (writes)"]
     ORC --> SP["spending approval<br/>recorded: covers script-only<br/>kinds, 5 machines, until<br/>2026-12-31 19:00 UTC"]
-    P141{{"PROPOSED TLS-141<br/>(approved, not built):<br/>a change needs a second<br/>party's word"}} -.->|"would add"| SP
+    P141{{"PROPOSED TLS-141<br/>(implementing, not built):<br/>a change needs a second<br/>party's word"}} -.->|"would add"| SP
     ORC --> LIST["authorized jobs file:<br/>EMPTY (Dec 30)"]
     ORC --> Q["the queue:<br/>no file yet<br/>(guide 07)"]
 
@@ -24,15 +24,14 @@ flowchart TD
     HAND -->|"only the session's<br/>own mode [UNVERIFIED]"| GO
 
     SES -->|"asks or not: its own<br/>mode [UNVERIFIED]"| RJ["run_job.py ID<br/>the queue's command<br/>--slot N or --here"]
-    RJ --> HELD{"queued, not<br/>held, this<br/>commit and<br/>ROM?"}
+    RJ --> HELD{"queued, not<br/>held, this<br/>commit and<br/>ROM? A slot:<br/>on dev, or<br/>commit: any?"}
     Q --> HELD
     SP -->|"what it covers: the same"| HELD
     P131{{"PROPOSED TLS-131<br/>(proposed): a paid job is<br/>not started a second time;<br/>its yes has an end"}} -.->|"would add"| HELD
-    P137{{"PROPOSED TLS-137<br/>(proposed): a job of a results<br/>kind runs only on a commit<br/>dev holds; a check<br/>may name any commit"}} -.->|"would add"| HELD
     HELD -->|"no"| NR(["does not run"])
     HELD -->|"yes"| CMD["the job's command<br/>under its locks"]
     CMD -->|"a players job"| PLAY
-    P129{{"PROPOSED TLS-129<br/>(proposed): a players job<br/>that does not start is not<br/>recorded as done"}} -.->|"would add"| CMD
+    P129{{"PROPOSED TLS-129<br/>(approved, not built): a players job<br/>that does not start is not<br/>recorded as done"}} -.->|"would add"| CMD
     P130{{"PROPOSED TLS-130<br/>(proposed): a players job runs<br/>no more emulators than its<br/>kind counts"}} -.->|"would add"| CMD
 
     ORC -->|"by rule, only it"| START["start a cloud<br/>session or<br/>a schedule"]
@@ -40,13 +39,13 @@ flowchart TD
     ROLE["agent from<br/>a role file"] -.-x|"not offered"| START
 
     classDef prop fill:#fff8e1,stroke-dasharray:6 4
-    class P141,P137,P132,P131,P129,P130 prop
+    class P141,P132,P131,P129,P130 prop
 ```
 
 ## How to read it
 
 Shapes and lines carry the difference. A solid box or diamond is what this checkout holds. A hexagon with a dashed
-border is a proposal: each one names one ticket that is `proposed` or `approved` and not built (the board of
+border is a proposal: each one names one ticket that is not built in this checkout (the board of
 Dec 30, [`agents/tickets/BOARD.md`](../../../agents/tickets/BOARD.md)), and its id is in the label and in the table.
 A slanted box is a way that no job check guards. A dotted line with a cross means the thing is not there. "CLOSED",
 "EMPTY" and "no file yet" are states of Dec 30. The script names are in `agents/players/` and `agents/orchestrator/`.
@@ -72,8 +71,8 @@ dated yes. The owner's list of what stays closed still names player and simulato
 `agents/orchestrator/CHECKER.md`) or the orchestrator. Never type the play line to try it: an authorized job
 starts paid players.
 
-**The dashed boxes.** Each one is a proposal that waits: TLS-141 is `approved` and not built; TLS-129, TLS-130,
-TLS-131, TLS-132 and TLS-137 are `proposed` (the board of Dec 30). Nothing else here is proposed.
+**The dashed boxes.** Each one waits, and none is built in this checkout: TLS-141 is `implementing`, TLS-129 is
+`approved`, and TLS-130, TLS-131 and TLS-132 are `proposed` (the board of Dec 30). There is no other dashed box.
 
 **Starting sessions.** What a session is offered was measured, not promised. Every agent also has a shell, and a
 shell can run the `claude` program and the launchers. There a rule holds, not a lock.
@@ -105,7 +104,7 @@ the third prints nothing and the first prints `approved: true`.
 |---|---|---|---|
 | owner | orchestrator records it | only the owner's word is a yes | `CLAUDE.md`, "Who decides" |
 | orchestrator records it | spending approval | writes `spending` | `agents/config/resources.yaml`, `spending`; the ledger, section 4, O2 and O16 |
-| PROPOSED TLS-141 | spending approval | would add: a change to the approval needs a second party's word (approved, not built) | `agents/tickets/open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md` |
+| PROPOSED TLS-141 | spending approval | would add: a change to the approval needs a second party's word (implementing, not built) | `agents/tickets/open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md` |
 | orchestrator records it | authorized jobs | writes a play job | `scheduler.py`, `authorize`; `job_auth.py`, first lines |
 | orchestrator records it | the queue | adds jobs | `scheduler.py`, first lines (`add`) |
 | settings.json | fleet.sh play | no arrow to run: a dotted cross, the file allows no command | `.claude/settings.json`, `permissions.allow` (empty); `agents/orchestrator/check_config.py`, rule `unasked` |
@@ -119,15 +118,14 @@ the third prints nothing and the first prints `approved: true`.
 | PROPOSED TLS-132 | batch.sh, playthrough.py | would add: a bound for a game and no second payment (proposed) | `agents/tickets/open/TLS-132-one-game-has-a-bound-and-a-second-launch.md`; `agents/results/audit-dec30/risks.md`, path 2 |
 | batch.sh, playthrough.py | players start | no job is checked; only the session's own mode can hold it [UNVERIFIED] | `agents/results/audit-dec30/risks.md`, path 2; `job_auth.py`, first lines |
 | a session | run_job.py | runs the queue's command; whether it asks is the mode's [UNVERIFIED] | `run_job.py`, first lines |
-| run_job.py | queued, not held | checks the job first | `run_job.py`, `checked`; `job_auth.py`, `this_checkout` |
+| run_job.py | queued, not held | checks the job first; with `--slot`, a job whose kind does not say `commit: any` runs only on a commit `dev` holds | `run_job.py`, `checked`, `on_reviewed_commit`; `job_auth.py`, `this_checkout` |
 | the queue | queued, not held | `--slot` reads the queue from `dev`; `--here` this checkout's | `run_job.py`, `on_dev`, `main`; `job_auth.py`, `BRANCH = "dev"` |
 | spending approval | queued, not held | a paid job with no approval, or one the approval does not cover or that is past `until`, is held | `scheduler.py`, `held` (`spending_ok`) |
 | PROPOSED TLS-131 | queued, not held | would add: a paid job starts once, and its yes has an end (proposed) | `agents/tickets/open/TLS-131-a-paid-job-is-not-started-a-second-time.md`; `agents/results/audit-dec30/risks.md`, path 8 |
-| PROPOSED TLS-137 | queued, not held | would add: a job of a results kind runs only on a commit `dev` holds; a check may name any commit (proposed) | `agents/tickets/open/TLS-137-a-job-for-players-or-the-simulator-names.md`; `run_job.py`, `checked` (`--slot`) |
 | queued, not held | does not run | exit code 3 with one line | `run_job.py`, `REFUSED` |
 | queued, not held | the job's command | runs through the locks | `run_job.py`, `run` |
 | the job's command | fleet.sh play | a players job's command is the play line | `agents/config/resources.yaml`, `job_kinds`, `targeted-play`, `fleet-share` |
-| PROPOSED TLS-129 | the job's command | would add: a players job that does not start is not recorded as done (proposed) | `agents/tickets/open/TLS-129-a-players-job-that-does-not-start-is-not.md` |
+| PROPOSED TLS-129 | the job's command | would add: a players job that does not start is not recorded as done (approved, not built) | `agents/tickets/open/TLS-129-a-players-job-that-does-not-start-is-not.md` |
 | PROPOSED TLS-130 | the job's command | would add: a players job runs no more emulators than its kind counts (proposed) | `agents/tickets/open/TLS-130-a-players-job-runs-no-more-emulators-tha.md` |
 | orchestrator records it | start a session or schedule | the orchestrator alone starts them | the teams' guide, "Rules that keep the cost down" |
 | plain session | start a session or schedule | offered the tools | the teams' guide, "What an agent can really do"; `agents/results/audit-dec30/probe/driver.md` |

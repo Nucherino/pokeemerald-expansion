@@ -51,10 +51,11 @@ does when its command is cut off there is not written here yet. Until it is, no 
    with its reason. A stored result that the command names is compared as well.
 3. **Run the line** exactly as given, alone, in a background command with the longest timeout allowed. It reads the
    queue as `dev` has it on GitHub, checks the job (assigned to this slot, approved where it needs approval, a
-   command its kind may run, this commit, this ROM), takes the machine's locks and runs the job's tool. When it
-   answers `does not run`, report that line and stop: do not start the tool any other way. When the reason is that
-   the sources here are not those of the job's commit, the report also has what `git diff --name-only COMMIT HEAD`
-   prints, each path whole, one a line. The orchestrator reads that listing; this session does not judge by it.
+   command its kind may run, a commit that `dev` holds unless its kind says `commit: any`, this commit, this ROM),
+   takes the machine's locks and runs the job's tool. When it answers `does not run`, report that line and stop: do
+   not start the tool any other way. When the reason is that the sources here are not those of the job's commit,
+   the report also has what `git diff --name-only COMMIT HEAD` prints, each path whole, one a line. The
+   orchestrator reads that listing; this session does not judge by it.
 4. **While it runs,** every 15 minutes: `git add -f` the job's `still-running.json` (it is beside the record:
    `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a round). ROUND is the `round`
    of the job's entry in the queue, the entry step 1 reads; a job whose entry has none has no round. Then
