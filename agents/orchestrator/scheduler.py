@@ -4,7 +4,7 @@
     python3 agents/orchestrator/scheduler.py add PLAN.json            jobs into the queue; a job that may not be queued refuses the whole file
     python3 agents/orchestrator/scheduler.py plan --dry-run [--now T] which waiting job would go where now, what is held and why; writes nothing
     python3 agents/orchestrator/scheduler.py plan [--now T]           the same, and records each job it gives a slot as assigned
-    python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost --job ID [--at T] [--reason WHY] [--session-ended]
+    python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost --job ID [--at T] [--reason WHY] [--session-ended] [--record FILE]
     python3 agents/orchestrator/scheduler.py replay FILE              a made-up queue and a made-up day, with a made-up clock: prints every decision, writes nothing
     python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...
                                                                       a play job for `fleet.sh play JOB=ID`, written into authorized_jobs.json
@@ -45,8 +45,12 @@ what the script cannot see is a hand that sets a running job's state to done:
   and an earlier run's options only from CSV and JSON files under agents/results and agents/sim;
 - a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
   hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
-  and after that it is stopped and the plan asks for a ticket; a pool job's slot is free again only when the
-  orchestrator says its session has been ended (--session-ended), whether the job was done, failed or lost.
+  and after that it is stopped and the plan asks for a ticket;
+- a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
+  (--session-ended), whether the job was done, failed or lost. Or, for done and failed, it gives the job's own record
+  as run_job.py wrote it (--record FILE), which shows that the job has ended: the session is kept and can serve the
+  slot's next job. The record counts only when it names this job, this try, the entry's commit, ROM and command,
+  and an end, and says the job ended as the event does. A lost slot has no record and needs --session-ended.
 """
 import argparse
 import contextlib
@@ -75,6 +79,7 @@ NAME = r"[a-z0-9][a-z0-9._-]{0,63}"
 WORD = r"[A-Za-z0-9_./=,:+@%-]+"  # what a word of a job's command may be made of
 STATES = ("waiting", "assigned", "running", "done", "stopped")
 MOST_TRIES = 9
+FAILED = ("failed", "lock-timeout", "timed-out")  # the states run_job.py records for a job that did not end well
 LOCK_SECONDS = 30  # how long a command waits for another that is writing the queue
 KEPT = ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose", "pin_slot", "owner_yes", "round", "note")
 
@@ -162,6 +167,35 @@ def settings_fault(settings) -> str:
     spending = settings.get("spending")
     if isinstance(spending, dict) and spending.get("covers") is not None and job_auth.covers_fault(spending["covers"], kinds):
         return f"{where}: {job_auth.covers_fault(spending['covers'], kinds)}"  # without covers it is no fault: it covers nothing
+    return ""
+
+
+def read_record(path: Path) -> dict:
+    """A job's record from a file. Only that it is one: whether it is the job's is record_fault's."""
+    try:
+        record = json.loads(path.read_text())
+    except (OSError, ValueError, RecursionError):
+        raise No(f"the record {path.name} cannot be read as JSON") from None
+    if not isinstance(record, dict):
+        raise No(f"the record {path.name} is not a JSON object")
+    return record
+
+
+def record_fault(job: dict, what: str, record: dict) -> str:
+    """'' when the record is of this job's present try and says that it ended as the event `what` says."""
+    if what not in ("done", "failed"):
+        return f"a record goes with done or failed, not with {what}"
+    for name, ours in (("job", job["id"]), ("try", job["tries"] + 1), ("commit", job["commit"]), ("rom_sha1", job["rom_sha1"]), ("command", job["command"])):
+        if type(record.get(name)) is not type(ours) or record[name] != ours:  # by type too: true is not try 1
+            return f"the record does not count: its {name} is not that of the queue's entry" + (f" (try {ours})" if name == "try" else "")
+    try:
+        moment(record.get("ended"))
+    except (No, OverflowError):
+        return "the record does not count: it has no end (ended, a time)"
+    if what == "done" and (record.get("state") != "done" or type(record.get("exit_code")) is not int or record["exit_code"] != 0):
+        return "the record does not count for done: its state is not done with exit code 0"
+    if what == "failed" and record.get("state") not in FAILED:
+        return f"the record does not count for failed: its state is not one of {', '.join(FAILED)}"
     return ""
 
 
@@ -424,7 +458,8 @@ class Queue:
                 if (self.fault(job) or together.get(place)) and (not isinstance(job, dict) or job.get("state") not in ("waiting", "done", "stopped"))]
 
     # -- what happened ---------------------------------------------------------------------------------------------
-    def event(self, what: str, job_id: str, at: str, reason: str = "", session_ended: bool = False, slot: int | None = None) -> str:
+    def event(self, what: str, job_id: str, at: str, reason: str = "", session_ended: bool = False, slot: int | None = None,
+              record: dict | None = None) -> str:
         """Records one thing that happened to a job. Returns what became of the job."""
         job = self.job(job_id)
         moment(at)
@@ -457,18 +492,21 @@ class Queue:
                 raise No(f"{job_id} is {job['state']}: only a job with a slot, or one that runs, fails or loses its slot")
             if what == "slot-lost" and not pool:
                 raise No(f"{job_id} runs here and has no slot to lose")
-            if pool and not session_ended:
+            if pool and not session_ended and (record is None or what == "slot-lost"):
                 raise No(f"{job_id}: end the session of slot {job.get('slot')} first (a slot is free only when its session has been ended; a failed push looks the same as a dead "
                          f"machine), then say --session-ended")
+            if record is not None and record_fault(job, what, record):
+                raise No(f"{job_id}: {record_fault(job, what, record)}")
+            kept = f"; its record frees slot {job['slot']}, and the session was kept" if pool and not session_ended else ""
             if what == "done":
                 job.update(state="done", ended=at, slot=None)
-                said = "done"
+                said = "done" + kept
             else:
                 job["tries"] += 1
                 job["reason"] = (reason or ("the slot was lost" if what == "slot-lost" else "no reason given"))[:200]
                 again = job["tries"] <= self.kind(job)["retries"]
                 job.update(state="waiting" if again else "stopped", slot=None)
-                said = f"{what} ({job['reason']}), try {job['tries']}: " + ("back in the queue" if again else "stopped, a ticket is asked for")
+                said = f"{what} ({job['reason']}), try {job['tries']}: " + ("back in the queue" if again else "stopped, a ticket is asked for") + kept
         else:
             raise No(f"'{what}' is not something that happens to a job")
         job.setdefault("history", []).append(f"{at} {said}")
@@ -571,6 +609,7 @@ def main(arguments: list[str] | None = None) -> int:
     e.add_argument("--slot", type=int)
     e.add_argument("--reason", default="")
     e.add_argument("--session-ended", action="store_true")
+    e.add_argument("--record", type=Path, help="the job's own record (run_job.py): with done or failed it frees the slot without the session being ended")
     r = words.add_parser("replay")
     r.add_argument("file", type=Path)
     z = words.add_parser("authorize")
@@ -611,7 +650,8 @@ def main(arguments: list[str] | None = None) -> int:
                 orders = queue.plan(now, record=True)
                 print("\n".join(orders) if orders else "nothing to do")
             elif args.word == "event":
-                print(f"{args.job}: {queue.event(args.what, args.job, now, args.reason, args.session_ended, args.slot)}")
+                record = None if args.record is None else read_record(args.record)
+                print(f"{args.job}: {queue.event(args.what, args.job, now, args.reason, args.session_ended, args.slot, record)}")
             args.queue.write_text(json.dumps(queue.data, indent=1) + "\n")
     except (No, conf.ConfError, ValueError, KeyError, TypeError, OSError) as why:
         print(f"refused: {why}", file=sys.stderr)

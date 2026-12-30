@@ -1,9 +1,14 @@
 # One machine of the pool: the brief
 
 The orchestrator starts one cloud session per slot and gives it this file and one line:
-`python3 agents/orchestrator/run_job.py ID --slot N`. The session looks after the machine for that one job. It does
-not change the game, the tools or the queue, starts no session, no scheduled task and no agent, and opens no pull
+`python3 agents/orchestrator/run_job.py ID --slot N`. The session looks after the machine for one job at a time. It
+does not change the game, the tools or the queue, starts no session, no scheduled task and no agent, and opens no pull
 request. A pool session costs tokens: one starts only on the owner's word, and only the orchestrator starts it.
+
+When the job has ended, its slot is free in one of two ways. The orchestrator gives the queue the record this session
+pushed (`scheduler.py event done|failed --job ID --record FILE`) and keeps the session, which may then get the line of
+the slot's next job: it brings its checkout to that job's commit and does the same again from step 1. Or the
+orchestrator ends the session (`--session-ended`), as it must when there is no record.
 
 This brief has not been followed on a real machine yet: `run_job.py` is tested with made-up jobs in a made-up
 checkout (`agents/orchestrator/tests/test_scheduler.py`). The first real slot belongs to the validation round, which
@@ -32,7 +37,7 @@ does when its command is cut off there is not written here yet. Until it is, no 
 5. **Report once** to the session that created you (`send_message`, session_id `@parent`): the job, its state, its
    exit code, its minutes, and the branch's last commit. Send an earlier message only if something is broken that
    you cannot put right: the build fails, or the line answers `does not run`. Do not end your session yourself:
-   the orchestrator ends it, and only then counts the slot as free.
+   the orchestrator ends it or keeps it for the slot's next job.
 
 A job whose command is `agents/players/fleet.sh play JOB=ID` starts players; for what such a machine does while
 games run, `agents/players/fleet_machine.md` holds. The repository is public: nothing private in commits.

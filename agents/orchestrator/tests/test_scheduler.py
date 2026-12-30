@@ -14,12 +14,15 @@ import tempfile
 import time
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import conf  # noqa: E402
 import job_auth  # noqa: E402
+import locks  # noqa: E402
+import run_job  # noqa: E402
 import scheduler  # noqa: E402
 
 REAL = conf.load(REPO / "agents/config/resources.yaml")
@@ -565,6 +568,114 @@ class WhatHappened(unittest.TestCase):
             queue.event("started", "tests", NOW)
         queue.event("done", "sim", NOW)
         self.assertEqual(short(queue.plan(NOW, record=True)), ["RUN HERE tests", "WAITS story", "HELD idle"])
+
+
+class TheRecordFreesTheSlot(unittest.TestCase):
+    """A pool job's own record shows that it has ended: its slot is free and its session is kept."""
+    ENDED = "2027-01-05T10:30:00Z"
+
+    def running(self, *names: str) -> scheduler.Queue:
+        """A pool of one slot: the first job runs on it, the others wait."""
+        queue = queue_of(approved(slots=1, test_slots=0), *(job(name, "story-check") for name in names or ("a",)))
+        queue.plan(NOW, record=True)
+        queue.event("started", (names or ("a",))[0], NOW)
+        return queue
+
+    def record(self, queue: scheduler.Queue, name: str = "a", code: int = 0) -> dict:
+        """The record run_job.py itself writes for the queue's entry, its tool a stand-in that ends with `code`."""
+        entry = queue.job(name)
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(run_job, "REPO", Path(folder)), mock.patch.object(run_job.locks, "run", return_value=code):
+            return run_job.run(entry, entry["slot"], clock=lambda: self.ENDED)
+
+    def refused(self, queue: scheduler.Queue, what: str, why: str, record: dict, **more) -> None:
+        before = copy.deepcopy(queue.data)
+        with self.assertRaisesRegex(scheduler.No, why):
+            queue.event(what, "a", self.ENDED, record=record, **more)
+        self.assertEqual((queue.data, queue.busy_slots()), (before, {1: "a"}))
+
+    def test_done_frees_the_slot_and_the_next_plan_gives_it_again(self) -> None:
+        queue = self.running("a", "b")
+        self.assertEqual(short(queue.plan(NOW)), ["WAITS b"])
+        said = "done; its record frees slot 1, and the session was kept"
+        self.assertEqual(queue.event("done", "a", self.ENDED, record=self.record(queue)), said)
+        self.assertEqual((queue.job("a")["state"], queue.job("a")["slot"], queue.job("a")["history"][-1]), ("done", None, f"{self.ENDED} {said}"))
+        self.assertEqual(short(queue.plan(self.ENDED, record=True)), ["START 1 b"])
+
+    def test_a_record_that_is_not_this_jobs_this_try_is_refused(self) -> None:
+        queue = self.running()
+        fits = self.record(queue)
+        for name, value in (("job", "b"), ("job", None), ("try", 2), ("try", 0), ("try", True), ("try", 1.0), ("try", "1"), ("commit", "3" * 40), ("rom_sha1", "4" * 40),
+                            ("command", fits["command"] + ["--more"]), ("command", " ".join(fits["command"])), ("command", None)):
+            for what, session_ended in (("done", False), ("done", True), ("failed", False)):
+                with self.subTest(name=name, value=value, what=what, session_ended=session_ended):
+                    self.refused(queue, what, f"a: the record does not count: its {name} is not that of the queue's entry", {**fits, name: value}, session_ended=session_ended)
+        for name in ("job", "try", "commit", "rom_sha1", "command"):
+            with self.subTest(left_out=name):
+                self.refused(queue, "done", f"its {name} is not", {key: value for key, value in fits.items() if key != name})
+
+    def test_a_record_without_an_end_is_refused(self) -> None:
+        queue = self.running()
+        fits = self.record(queue)
+        self.refused(queue, "done", "it has no end", {key: value for key, value in fits.items() if key != "ended"})
+        for ended in (None, "", "soon", 7, ["x"], "9999-12-31T23:59:59-14:00"):
+            for what in ("done", "failed"):
+                with self.subTest(ended=ended, what=what):
+                    self.refused(queue, what, "a: the record does not count: it has no end", {**fits, "ended": ended})
+
+    def test_the_records_state_is_the_events(self) -> None:
+        queue = self.running()
+        fits = self.record(queue)
+        for changed in ({"state": "failed"}, {"state": None}, {"exit_code": 1}, {"exit_code": False}, {"exit_code": "0"}, {"exit_code": None}):
+            with self.subTest(done=changed):
+                self.refused(queue, "done", "its state is not done with exit code 0", {**fits, **changed})
+        for state in ("done", "running", None, ["failed"]):
+            with self.subTest(failed=state):
+                self.refused(queue, "failed", "its state is not one of failed, lock-timeout, timed-out", {**fits, "state": state})
+
+    def test_failed_puts_the_job_back_and_then_stops_it(self) -> None:
+        for code, state in ((1, "failed"), (locks.LOCK_TIMEOUT, "lock-timeout"), (locks.TIMED_OUT, "timed-out")):
+            with self.subTest(state=state):
+                queue = self.running()
+                first = self.record(queue, code=code)
+                self.assertEqual(first["state"], state)
+                self.assertEqual(queue.event("failed", "a", self.ENDED, reason=state, record=first),
+                                 f"failed ({state}), try 1: back in the queue; its record frees slot 1, and the session was kept")
+                self.assertEqual((queue.busy_slots(), short(queue.plan(self.ENDED, record=True))), ({}, ["START 1 a"]))
+                self.refused(queue, "failed", "its try is not that of the queue's entry \\(try 2\\)", first)  # the try before frees nothing
+                self.assertIn("stopped, a ticket is asked for; its record frees slot 1", queue.event("failed", "a", self.ENDED, record=self.record(queue, code=code)))
+                self.assertEqual((queue.job("a")["state"], queue.job("a")["tries"], queue.busy_slots()), ("stopped", 2, {}))
+
+    def test_a_lost_slot_still_needs_its_session_ended(self) -> None:
+        queue = self.running()
+        fits = self.record(queue)
+        for record in (None, fits):
+            with self.subTest(record=record is not None):
+                self.refused(queue, "slot-lost", "a: end the session of slot 1 first", record)
+        self.refused(queue, "slot-lost", "a: a record goes with done or failed, not with slot-lost", fits, session_ended=True)
+        self.refused(queue, "done", "a: end the session of slot 1 first", None)
+
+    def test_the_command_line_reads_the_record_from_its_file(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            queue, made = root / "queue.json", self.running()
+            queue.write_text(json.dumps(made.data))
+            before, fits = queue.read_bytes(), self.record(made)
+            tool = lambda name: subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(queue), "event", "done", "--job", "a",  # noqa: E731
+                                                "--at", self.ENDED, "--record", str(root / name)], capture_output=True, text=True)
+            for name, text, why in (("none.json", None, "the record none.json cannot be read as JSON"), ("cut.json", '{"job": "a"', "the record cut.json cannot be read as JSON"),
+                                    ("bytes.json", b"\xff\xfe\x00", "the record bytes.json cannot be read as JSON"), ("deep.json", "[" * 100000, "the record deep.json cannot be read as JSON"),
+                                    ("null.json", "null", "the record null.json is not a JSON object"), ("list.json", "[]", "the record list.json is not a JSON object"),
+                                    ("other.json", json.dumps({**fits, "job": "b"}), "a: the record does not count: its job is not that of the queue's entry")):
+                if text is not None:
+                    (root / name).write_bytes(text if isinstance(text, bytes) else text.encode())
+                with self.subTest(name=name):
+                    done = tool(name)
+                    self.assertEqual((done.returncode, done.stdout, done.stderr), (1, "", f"refused: {why}\n"))
+                    self.assertEqual(queue.read_bytes(), before)
+            (root / "fits.json").write_text(json.dumps(fits))
+            done = tool("fits.json")
+            self.assertEqual((done.returncode, done.stdout), (0, "a: done; its record frees slot 1, and the session was kept\n"), done.stderr)
+            self.assertIsNone(json.loads(queue.read_text())["jobs"][0]["slot"])
 
 
 class CommandLine(unittest.TestCase):
