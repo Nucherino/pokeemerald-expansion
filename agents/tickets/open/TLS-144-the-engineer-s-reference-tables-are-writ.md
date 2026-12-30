@@ -3,7 +3,7 @@ id: TLS-144
 team: tools
 owner_team: engineering
 title: The engineer's reference tables are written from the files that hold the facts
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: two sets of documents for two r
 evidence: docs/README.md ("A fact lives in one document"); CLAUDE.md, rule 3 (generated files are changed in their script); agents/results/audit-dec30/plan.md, section 7
 depends_on: -
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/ticket-states.md, docs/ops/reference/seats-and-models.md, docs/ops/reference/push-gate-checks.md, docs/ops/reference/queue-and-locks.md, docs/ops/reference/commands.md, docs/ops/reference/unsafe-paths.md
-assignee: -
+assignee: coder-21
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_reference.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -72,3 +72,5 @@ a test fails when a page is not what the script would write today.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool for the documents: it writes reference pages from the files that hold the facts; no decision about the game or about paid work
+- 2026-12-30, the orchestrator: assignee set to 'coder-21' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

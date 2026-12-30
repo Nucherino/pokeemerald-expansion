@@ -3,7 +3,7 @@ id: DOC-010
 team: docs
 owner_team: documentation
 title: Why the work is arranged this way: ten rules and the reason for each
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: two sets of documents for two r
 evidence: agents/results/audit-dec30/plan.md, section 7; the rules are stated in CLAUDE.md, agents/teams/README.md and agents/tickets/README.md without their reasons
 depends_on: -
 paths: docs/learn/explanation/
-assignee: -
+assignee: doc-keeper-2
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -59,3 +59,6 @@ where it stops fitting. Every technical word is explained at first use.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
+- 2026-12-30, orchestrator: Decision: 'can be found from docs/learn/README.md' is met by DOC-018, which writes that page after every page of the set is merged. This ticket's three pages carry the ten headings.
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-2' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

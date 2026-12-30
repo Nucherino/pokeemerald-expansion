@@ -1,0 +1,9 @@
+start 2026-12-30T05:01:22Z
+build: passed in 1.4 s
+1 of 1 checks passed for 69fd24e52d. The records are in agents/results/checks/69fd24e52dbf9df0b371041e28070e331d28faaa/: commit them before the push.
+story part 1/9: passed in 709.1 s
+1 of 1 part (1/9 of story) passed for 69fd24e52d. The records are in agents/results/checks/69fd24e52dbf9df0b371041e28070e331d28faaa/: commit them before the push.
+story: the branch's own table does not name the same parts yet, so part records do not count for this push: it needs the whole check once (--only story).
+end 2026-12-30T05:13:13Z
+build.json
+story.part-1-of-9.json

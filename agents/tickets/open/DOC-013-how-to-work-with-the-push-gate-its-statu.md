@@ -3,7 +3,7 @@ id: DOC-013
 team: docs
 owner_team: documentation
 title: How to work with the push gate: its status, running it, a refusal, a changed check script
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: two sets of documents for two r
 evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "Which checks for which change", is the gate's reference and has no recipe for a refusal
 depends_on: -
 paths: docs/ops/how-to/01-check-branch-and-gate-status.md, docs/ops/how-to/10-run-the-push-gate.md, docs/ops/how-to/12-triage-a-failed-push-gate.md, docs/ops/how-to/16-investigate-a-check-script-change.md
-assignee: -
+assignee: doc-keeper-5
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -53,3 +53,6 @@ check is never changed only to turn it green.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
+- 2026-12-30, orchestrator: Decision: a page that another ticket writes is named in plain words, without a link or a code span (the documents' check fails a link whose target is not in this checkout), and listed in the builder's report; DOC-018 turns those into links.
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-5' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

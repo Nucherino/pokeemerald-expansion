@@ -1,0 +1,34 @@
+{
+ "check": "build",
+ "commit": "69fd24e52dbf9df0b371041e28070e331d28faaa",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "make",
+  "-j4"
+ ],
+ "kind": "build",
+ "exit_code": 0,
+ "started": "2026-12-30T05:01:22Z",
+ "ended": "2026-12-30T05:01:24Z",
+ "seconds": 1.4,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "tools/gbafix/gbafix pokeemerald.gba -p --silent"
+ ],
+ "last_lines": [
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < test/battle/trainer_control.party | tools/trainerproc/trainerproc -o test/battle/trainer_control.h -i test/battle/trainer_control.party -",
+  "arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < test/battle/partner_control.party | tools/trainerproc/trainerproc -o test/battle/partner_control.h -i test/battle/partner_control.party -",
+  "Memory region         Used Size  Region Size  %age Used",
+  "           EWRAM:      234304 B       256 KB     89.38%",
+  "           IWRAM:       27996 B        32 KB     85.44%",
+  "             ROM:    27415956 B        32 MB     81.71%",
+  "cd build/emerald && arm-none-eabi-ld -Map ../../pokeemerald.map --print-memory-usage --gc-sections -T ../../ld_script_modern.ld -o ../../pokeemerald.elf <objs> <libs> | cat",
+  "tools/gbafix/gbafix pokeemerald.elf -t\"POKEMON EMER\" -cBPEE -m01 -r0 --silent",
+  "arm-none-eabi-objcopy -O binary pokeemerald.elf pokeemerald.gba",
+  "tools/gbafix/gbafix pokeemerald.gba -p --silent"
+ ]
+}

@@ -3,7 +3,7 @@ id: DOC-015
 team: docs
 owner_team: documentation
 title: How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
 evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "A round's evidence"; CLAUDE.md, "Who decides"
 depends_on: -
-paths: docs/ops/README.md, docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md
-assignee: -
+paths: docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md
+assignee: doc-keeper-6
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,7 @@ fails; Blast radius; Rollback; Escalation).
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
+- 2026-12-30, the orchestrator: paths set to 'docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md' (it was 'docs/ops/README.md, docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md').
+- 2026-12-30, orchestrator: Decision: the set's start page is written by DOC-018, after every page of the set is merged, because a link to a page that another ticket writes cannot be checked in this ticket's checkout. This ticket writes the three guides only (its paths say so now). A guide of another ticket is named by its number and title in plain words, without a link or a code span, and listed in the builder's report.
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-6' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

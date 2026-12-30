@@ -3,7 +3,7 @@ id: DOC-012
 team: docs
 owner_team: documentation
 title: How to work with tickets: file one, move it, give it a builder, a reviewer and QA
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: two sets of documents for two r
 evidence: agents/results/audit-dec30/plan.md, section 7; agents/tickets/README.md is the tool's reference and has no step-by-step recipe
 depends_on: -
 paths: docs/ops/how-to/02-create-a-ticket.md, docs/ops/how-to/03-move-a-ticket.md, docs/ops/how-to/04-assign-a-builder.md, docs/ops/how-to/05-assign-a-reviewer.md, docs/ops/how-to/06-assign-qa.md
-assignee: -
+assignee: doc-keeper-4
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -54,3 +54,6 @@ rollback is defined" and what that means. Basic Git and programming are not expl
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
+- 2026-12-30, orchestrator: Decision: a page that another ticket writes is named in plain words, without a link or a code span (the documents' check fails a link whose target is not in this checkout), and listed in the builder's report; DOC-018 turns those into links.
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-4' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
