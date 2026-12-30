@@ -391,8 +391,14 @@ there and not empty; a job only when its newest record says `done` with exit cod
 parked, stuck, cut short) is listed as failed with its state. It moves and changes no stored file.
 `… ROUND --check` writes nothing and passes only for a round that plans something, is complete, and is shown to
 share one commit and one ROM (the round's own, where `round.json` records them); for any other it ends with
-exit code 1 and says which of the three is missing. `… ROUND --from-branch REF` first copies the round's job records out of a machine's branch, never over a
-record that is here already.
+exit code 1 and says which of the three is missing. `… ROUND --from-branch REF` (once for each machine's branch, all in one command) first copies the
+round's job records out of those branches, never over a record that is here already, and then the result files a
+record's command names after `--out` and `--summary` (a simulator job's two CSV files). A result file is taken only
+when it is a plain file of the job's own folder, the job's newest record says `done` with exit code 0, and the branch
+holds that record; a file that is here already is never overwritten: one with other bytes is reported and kept, and
+whoever collects decides what to do with it. The manifest lists for every job its `results` (path, size, sha1) and
+`missing_results`; a job with a result file that is missing or empty is listed as failed. The settings file
+`sim.py` writes beside its CSV is not named by the command and is not collected.
 
 Round 4 (`r4`) is described there after the fact: 126 of 126 games with their files, 959 interview answers, 2,186
 pictures; no game recorded its commit, ROM, model, effort, temper, machine, start or end, so each is `unknown` and

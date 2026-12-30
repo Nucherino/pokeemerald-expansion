@@ -3,7 +3,8 @@
     python3 agents/orchestrator/aggregate.py ROUND                       writes agents/results/rounds/ROUND/manifest.json, prints the summary
     python3 agents/orchestrator/aggregate.py ROUND --check               writes nothing; exit 1 unless the round is complete and shown comparable
     python3 agents/orchestrator/aggregate.py ROUND --from-branch REF ... first copies the round's job records out of those branches (a machine
-                                                                         pushes its records to its own branch); a record is never overwritten
+                                                                         pushes its records to its own branch), and the result files the records'
+                                                                         commands name; a file that is here already is never overwritten
 
 What a round is, is in agents/results/rounds/ROUND/round.json, written by the orchestrator:
 - `games`: for each tag, which games were planned ("every type with every starter", "one game a type", or a list of
@@ -23,11 +24,20 @@ complete when it plans something and nothing is missing or failed. It is compara
 are shown to share one commit and one ROM, and those are the round's own where it records them: where that was
 never recorded, the manifest says "unknown", and --check does not pass.
 
+A job's result files are those its command names after `--out` and `--summary` (a simulator job's two CSV files).
+The manifest lists them for every job from its newest record: `results` with size and sha1, `missing_results` for
+one that is not there, is empty, or is not a file of the job's own folder (no other path is read or written). A job
+with a missing result file is listed as failed. From the branches, the records of all of them are taken first, and
+a job's result files only when the newest of its records here says `done` with exit code 0, and only from a branch
+that has that record as it is here. So what a try that did not end as done left behind is not taken, and does not
+stand in for a later try's files, also when the tries are collected by separate commands.
+
 A game's own facts (commit, ROM, model, effort, temper, slot, session, start, end) are read from its status.json
 when it holds them under those names. No launcher writes them yet, so for every game so far they are unknown.
 """
 import argparse
 import csv
+import hashlib
 import json
 import re
 import subprocess
@@ -41,6 +51,7 @@ NEEDED = ("status.json", "game.sav", "journal.md", "battles.csv")  # without the
 ALSO = ("interview.md", "bugs.md", "hints.md", "stops.log")
 PER_GAME = ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_title", "started", "ended")  # what a launcher must write, and none did until now
 FROM_REPORT = ("play_hours", "sessions", "calls", "ktokens", "dollars", "bugs", "hints", "trainer_losses")
+WRITES = ("--out", "--summary")  # the options of a job's command that name a file it writes, as in scheduler.py
 UNKNOWN = "unknown"
 
 
@@ -110,10 +121,50 @@ def games_of(description: dict, root: Path) -> tuple[list[dict], list[str], list
     return games, missing, faults
 
 
+def records_of(folder: Path) -> list[Path]:
+    """The record files of one job, oldest try first."""
+    return sorted(folder.glob("record-try*.json"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
+
+
+def named_results(record: Path) -> list[str]:
+    """The paths a record's command names after --out and --summary, as they are written there."""
+    try:
+        command = json.loads(record.read_text())["command"]
+        return list(dict.fromkeys(word for option, word in zip(command, command[1:]) if option in WRITES and isinstance(word, str)))
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+
+
+def own_file(word: str, root: Path, own: str) -> bool:
+    """The path is a file's plain name in the job's own folder `own`, and no symlink lies on the way to it."""
+    return (word.startswith(f"{own}/") and re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.-]*", word[len(own) + 1:]) is not None
+            and (root / word).resolve() == root.resolve() / word)
+
+
+def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str]]:
+    """(the result files of a job's newest record that are there, with size and sha1; those that are not)."""
+    there, missing, records = [], [], records_of(folder)
+    for word in named_results(records[-1]) if records else []:
+        if not own_file(word, root, folder.relative_to(root).as_posix()):
+            missing.append(f"{word} (not a file of the job's own folder)")
+        elif not (root / word).is_file():
+            missing.append(word)
+        elif not (data := (root / word).read_bytes()):
+            missing.append(f"{word} (empty)")
+        else:
+            there.append({"path": word, "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()})
+    return there, missing
+
+
+def says_done(record: dict) -> bool:
+    """The one end of a try that counts as done: the state `done` with exit code 0."""
+    return record["state"] == "done" and type(record["exit_code"]) is int and record["exit_code"] == 0
+
+
 def tries_of(folder: Path) -> list[dict]:
     """Every record of one job, oldest try first; a record that cannot be read is a try that failed to be recorded."""
     tries = []
-    for path in sorted(folder.glob("record-try*.json"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0)):
+    for path in records_of(folder):
         try:
             record = json.loads(path.read_text())
             assert isinstance(record, dict)
@@ -124,22 +175,26 @@ def tries_of(folder: Path) -> list[dict]:
     return tries
 
 
-def jobs_of(description: dict, folder: Path) -> tuple[list[dict], list[str], list[str]]:
-    """(the planned jobs with their tries, the ids with no record, the ids whose newest try did not end as done)."""
+def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], list[str], list[str]]:
+    """(the planned jobs with their tries and result files, the ids with no record, the ids whose newest try did not
+    end as done or whose result files are not all there)."""
     jobs, missing, failed = [], [], []
     planned = description.get("jobs", [])
-    for job_id in planned:
-        tries = tries_of(folder / "jobs" / job_id)
-        if not tries:
-            missing.append(job_id)
-            jobs.append({"id": job_id, "state": "missing", "tries": []})
-            continue
-        newest = tries[-1]
-        if newest["state"] != "done" or newest["exit_code"] != 0 or type(newest["exit_code"]) is not int:
-            failed.append(job_id)
-        jobs.append({"id": job_id, "state": newest["state"], "tries": tries})
     extra = sorted(p.name for p in (folder / "jobs").iterdir() if p.is_dir() and p.name not in planned) if (folder / "jobs").is_dir() else []
-    return jobs + [{"id": job_id, "state": "not planned", "tries": tries_of(folder / "jobs" / job_id)} for job_id in extra], missing, failed
+    for job_id in [*planned, *extra]:
+        tries = tries_of(folder / "jobs" / job_id)
+        there, without = results_of(folder / "jobs" / job_id, root)
+        if job_id not in planned:
+            state = "not planned"
+        elif not tries:
+            state = "missing"
+            missing.append(job_id)
+        else:
+            state = tries[-1]["state"]
+            if not says_done(tries[-1]) or without:
+                failed.append(job_id)
+        jobs.append({"id": job_id, "state": state, "tries": tries, "results": there, "missing_results": without})
+    return jobs, missing, failed
 
 
 def collect(round_id: str, root: Path = REPO) -> dict:
@@ -150,7 +205,7 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     except (OSError, ValueError, AssertionError):
         raise No(f"{ROUNDS}/{round_id}/round.json is missing or does not describe the round {round_id}") from None
     games, missing_games, faults = games_of(description, root)
-    jobs, missing_jobs, failed_jobs = jobs_of(description, folder)
+    jobs, missing_jobs, failed_jobs = jobs_of(description, folder, root)
     failed_games = [g["name"] for g in games if g["files"]["missing"] or g["state"] != "done"]  # playing, parked, new, stuck: none of them is a finished game
     faults += [f"{g['name']}: its status.json says type {g['type_in_status']}, and its folder's name says {g['type']}" for g in games if "type_in_status" in g]
     if not games and not missing_games and not description.get("jobs"):
@@ -214,6 +269,51 @@ def from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
     return lines or [f"{ref}: nothing new ({same} records that are here already)" if same else f"{ref}: no record of the round {round_id}"]
 
 
+def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
+    """Copies out of one branch the result files that the newest record here of each job names, when that record says
+    done and the branch has it as it is here. Returns what it did, line by line; a file that is here with other bytes
+    is kept."""
+    base = f"{ROUNDS}/{round_id}/jobs"
+
+    def on_branch(path: str) -> bytes | None:
+        """The bytes of a plain file of the branch; None for what is not there, a link or a folder."""
+        entry = subprocess.run(["git", "-C", str(root), "ls-tree", "-z", ref, "--", path], capture_output=True).stdout
+        if not entry.startswith((b"100644 blob ", b"100755 blob ")):
+            return None
+        return subprocess.run(["git", "-C", str(root), "cat-file", "blob", entry.split()[2].decode()], capture_output=True, check=True).stdout
+
+    lines = []
+    for folder in sorted((root / base).glob("*")):
+        records = records_of(folder)
+        if not records:
+            continue
+        own, newest, done = f"{base}/{folder.name}", records[-1], says_done(tries_of(folder)[-1])
+        same_run = on_branch(f"{own}/{newest.name}") == newest.read_bytes()
+        for word in named_results(newest):
+            if not own_file(word, root, own):
+                if same_run:
+                    lines.append(f"{ref}: {own}/{newest.name} names {word}, which is not a file of the job's own folder: not taken")
+                continue
+            data, target = on_branch(word), root / word
+            if data is None or target.is_file() and target.read_bytes() == data:
+                continue
+            if not same_run:
+                lines.append(f"{ref}: {word} not taken: the branch does not have the job's newest record here ({newest.name})")
+            elif not done:
+                lines.append(f"{ref}: {word} not taken: the job's newest record here ({newest.name}) does not say done with exit code 0")
+            elif target.exists():
+                lines.append(f"{ref}: {word} is here already with other content: kept as it is, not overwritten")
+            else:
+                target.write_bytes(data)
+                lines.append(f"{ref}: took {word}")
+    return lines
+
+
+def from_branches(round_id: str, refs: list[str], root: Path = REPO) -> list[str]:
+    """The records of every branch first, then the result files: these are judged by the newest record of all."""
+    return [line for take in (from_branch, results_from_branch) for ref in refs for line in take(round_id, ref, root)]
+
+
 def summary(manifest: dict) -> list[str]:
     counts = manifest["counts"]
     lines = [f"round {manifest['round']}: complete: {manifest['complete']}; comparable: {manifest['comparable']}",
@@ -224,6 +324,7 @@ def summary(manifest: dict) -> list[str]:
     lines += [f"FAILED game: {g['name']}: " + (f"without {', '.join(g['files']['missing'])}" if g["files"]["missing"] else f"its state is {g['state']}, not done")
               for g in manifest["games"] if g["name"] in manifest["failed"]["games"]]
     lines += [f"FAILED job: {job['id']}: {job['state']} with exit code {job['tries'][-1]['exit_code']} at try {job['tries'][-1]['try']}"
+              + (f", without its result files: {', '.join(job['missing_results'])}" if job["missing_results"] else "")
               for job in manifest["jobs"] if job["id"] in manifest["failed"]["jobs"]]
     lines += [f"FAULT: {fault}" for fault in manifest["faults"]] + [f"GAP: {gap}" for gap in manifest["gaps"]]
     return lines
@@ -241,8 +342,8 @@ def main(arguments: list[str] | None = None) -> int:
     try:
         if args.check and args.from_branch:
             raise No("--check writes nothing, so it takes no --from-branch")
-        for ref in args.from_branch:
-            print("\n".join(from_branch(args.round, ref)))
+        if args.from_branch:
+            print("\n".join(from_branches(args.round, args.from_branch)))
         manifest = collect(args.round)
     except No as why:
         print(f"refused: {why}", file=sys.stderr)

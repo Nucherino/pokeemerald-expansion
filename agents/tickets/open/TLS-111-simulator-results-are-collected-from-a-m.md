@@ -3,7 +3,7 @@ id: TLS-111
 team: tools
 owner_team: engineering
 title: Simulator results are collected from a machine's branch
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/implementation-status.md, section 9, item 5; agents/orc
 depends_on: -
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py
 assignee: coder-5
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/aggregate.py r4 --check; python3 tests/evidence_check.py
 tokens: 0
 ---
@@ -53,3 +53,7 @@ there with their size and sha1, or missing.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, orchestrator: assignee set to 'coder-5' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, code-reviewer: built in its own worktree (fbda8269): aggregate.py --from-branch also takes the files a job's newest record names after --out and --summary, only plain files of the job's own folder, never over a file that is here; the manifest lists results (size, sha1) and missing_results, and a job without its result files is failed. Review: FIX: a timed-out try collected first left its partial files listed under a later done job. Fixed by a second coder (90f903c7): result files are taken only when the job's newest record says done with exit code 0; a two-run test shows it. Second review: ACCEPT; 18 tests pass, the summary of r4 --check is unchanged, evidence_check passes. Notes kept: a differing local file of a done job is only printed, not listed in faults; a command written as --out=PATH names no result file (the queue pairs option and word the same way); the simulator's settings file beside the CSV is not collected
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
