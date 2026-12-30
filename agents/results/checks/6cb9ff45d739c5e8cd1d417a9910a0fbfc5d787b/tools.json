@@ -1,0 +1,29 @@
+{
+ "check": "tools",
+ "commit": "6cb9ff45d739c5e8cd1d417a9910a0fbfc5d787b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "tests/tools_check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T14:48:09Z",
+ "ended": "2026-12-30T14:48:58Z",
+ "seconds": 48.9,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "........................................................................................................../usr/local/lib/python3.13/unittest/suite.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpcc40vuiz/runs/.run.lock' mode='a' encoding='UTF-8'>",
+  "  for index, test in enumerate(self):",
+  "ResourceWarning: Enable tracemalloc to get the object allocation traceback",
+  "..................",
+  "----------------------------------------------------------------------",
+  "Ran 124 tests in 48.701s",
+  "OK"
+ ]
+}
