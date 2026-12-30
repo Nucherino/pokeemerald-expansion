@@ -3,7 +3,7 @@ id: TLS-164
 team: tools
 owner_team: engineering
 title: The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -49,6 +49,7 @@ else is a fault with one true reason.
 - No test starts a session or an agent.
 
 ## Decided
+2026-12-30: complete. QA found the merged script ready for the probe, with no must-fix and no should-fix; its notes on contrived answer entries go to a follow-up ticket
 
 
 ## Log
@@ -63,3 +64,6 @@ else is a fault with one true reason.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 6be0ba49 with the section 'The seat probe' of the commands document. On the merged state: test_seat_probe 44 OK; collect on the one real transcript: 1 of 25 planned seats pass, 24 faults (all never started), exit code 1; plan prints 34 lines, exit code 0; check_config 0 faults; docs check 0 and 0; reference pages 0 differ.
+- 2026-12-30, qa-release: QA: READY FOR THE PROBE; no must-fix or should-fix; 44 tests OK, altered copies judged as stated, the real transcript and a made-up 25-seat run as before; the probe session notes its own withheld tools, other servers' tool names and any unaccepted, duplicate or misspelled seat before it ends.
+- 2026-12-30, orchestrator: The line above is QA's own, on the merged 6be0ba49 read at 848e8a2b in a checkout of its own. Its notes, kept for a follow-up ticket: an answer entry that starts with another server's mcp__ name and has a withheld name after it passes (the answer lists are the seat's own words; the loadable list, the search result and the runtime's list are judged apart); SendMessage with a trailing space or a prefix passes too; shapes a real run may show and what the report then says (a seat without the tool search; a hand-back by another tool; an answer over two messages; a seat started twice; a misspelled description). Not checked by QA: the probe itself; what seats of other families than the one real record write.
+- 2026-12-30, orchestrator: review to complete. QA found the merged script ready for the probe, with no must-fix and no should-fix; its notes on contrived answer entries go to a follow-up ticket

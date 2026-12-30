@@ -3,7 +3,7 @@ id: DOC-011
 team: docs
 owner_team: documentation
 title: Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -54,6 +54,7 @@ Four new pages, each with one Mermaid diagram (GitHub draws it), a paragraph on 
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. QA's third look found the merged pictures ready, with no must-fix; the remaining wording points are in DOC-018's Log
 
 
 ## Log
@@ -82,3 +83,6 @@ Four new pages, each with one Mermaid diagram (GitHub draws it), a paragraph on 
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as f32e4a8e. At the merge the orchestrator applied the reviewer's sentence on the register with the reviewer's words and its first note (the workflow 'is written to run' every check and to judge each by its exit code, the sets check also by printing nothing; the same clause in the commands document), and drew all four again (each OK). QA reads the merged pictures a third time.
+- 2026-12-30, qa-release: third look at 5aa2d2a6: DOC-011 ready; no must-fix, one small should-fix (page 3, "exit code" explained late), three notes; four pictures drawn and read; `ticket.py check` not run.
+- 2026-12-30, orchestrator: The line above is QA's own, from its report on the merged pictures read in a checkout of its own. Its report also says: 21 links, 0 bad, none into the engineer's set; twelve read-only commands run and as the pages show; not checked: GitHub's state today and GitHub's own drawing of the pictures. The should-fix and the three notes are in DOC-018's Log.
+- 2026-12-30, orchestrator: review to complete. QA's third look found the merged pictures ready, with no must-fix; the remaining wording points are in DOC-018's Log
