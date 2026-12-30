@@ -44,3 +44,4 @@ No refusal of the tool is taken away.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-as.md.
 - 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report)
+- 2026-12-30, orchestrator: For this ticket's builder and writer, from the documents' review of TLS-180 (Dec 30): docs/learn/diagrams/2-a-changes-way.md (the picture and the table of moves) does not show that `unyes` takes an approved ticket back to proposed; docs/ops/how-to/14-escalate-owner-gated-work.md (Rollback) and agents/tickets/README.md (the paragraph on `unyes`) do not say that a ticket held from implementing cannot go back while another ticket is building its paths. Both are written with this ticket's documents.
