@@ -3,7 +3,7 @@ id: TLS-164
 team: tools
 owner_team: engineering
 title: The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-142, QA's line of Dec 30 on the merged fix 9361bb45 (tw
 depends_on: -
 paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py
 assignee: coder-27
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_seat_probe.py; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -57,3 +57,9 @@ else is a fault with one true reason.
 - 2026-12-30, the orchestrator: assignee set to 'coder-27' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
 - 2026-12-30, orchestrator: coder-27 (3929046c): an errored, missing or non-name search result fails the seat, as does a transcript without the list of loadable tools; withheld names are found in more spellings and in every hand-back; a runtime error is reported alone; check refuses a yes-or-no field that is not true or false. 42 tests (9 new; 8 of them fail on the old script). Review: ACCEPT, with two should-fix (the sentences for the commands document at the merge; the docstring promises more spellings than the code matches: six got past it) and three notes. The coder was asked again by message for the wider match and two notes before the merge.
+- 2026-12-30, orchestrator: coder-27 (e163a705, on top of 3929046c): names are compared by their letters and digits alone (lower case, a leading 'functions' dropped), so the reviewer's six spellings fail the seat; the built-in SendMessage, which every seat has, is let through by its exact name; each of the two marks of a runtime error is tested alone; check names the fields an older result lacks. 44 tests OK; the one real transcript: the code reviewer's seat without a fault, 24 never started.
+- 2026-12-30, code-reviewer: review of 3929046c: ACCEPT (the new tests fail on the old script, 96 subtests; six altered copies of the real transcript fail as they should; clean variants pass; no transcript text, session id, machine path or exact model name in the diff). Review of e163a705: ACCEPT (all six spellings fail in the callable, loadable and search places; the exception is one name, case-exact; each runtime-error mark tested alone; 22 failures of the new tests on 3929046c). One should-fix left by decision of the orchestrator: a single list entry that holds punctuation before 'mcp__' and a withheld name beside it now passes; the runtime writes one tool name an entry, so it cannot come from a real transcript; it goes to a follow-up. Note: CreateTrigger, CreateSession and 'Cron List' would now fail a seat; none is among the 130 names of the real transcript.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 6be0ba49 with the section 'The seat probe' of the commands document. On the merged state: test_seat_probe 44 OK; collect on the one real transcript: 1 of 25 planned seats pass, 24 faults (all never started), exit code 1; plan prints 34 lines, exit code 0; check_config 0 faults; docs check 0 and 0; reference pages 0 differ.
