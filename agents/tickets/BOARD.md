@@ -9,24 +9,26 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-183](open/TLS-183-the-evidence-check-the-edges-its-reviewe.md) | tools | engineering | The evidence check: the edges its reviewers left open | low | 2 | small |  | coder-90 | code-reviewer |
 | [DOC-029](open/DOC-029-the-reviewer-s-role-file-says-which-verd.md) | docs | documentation | The reviewer's role file says which verdict a change outside the ticket's paths gets | low | 1 | small |  | doc-keeper-53 | code-reviewer |
 
-## Implementing (7)
+## Implementing (10)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-129](open/TLS-129-a-players-job-that-does-not-start-is-not.md) | tools | engineering | A players job that does not start is not recorded as done | high | 1 | small |  | coder-98 |  |
 | [TLS-175](open/TLS-175-the-settings-check-reads-a-committed-loc.md) | tools | engineering | The settings check reads a committed local settings file too | normal | 2 | small |  | coder-84 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
+| [TLS-154](open/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  | coder-96 |  |
 | [TLS-173](open/TLS-173-the-lock-script-s-message-for-a-damaged.md) | tools | engineering | The lock script's message for a damaged file says what can be checked | low | 2 | small |  | coder-93 |  |
 | [TLS-178](open/TLS-178-the-seat-probe-counts-a-message-once-and.md) | tools | engineering | The seat probe counts a message once, and the cost script's opening text says what a row is | low | 2 | small |  | coder-88 |  |
 | [TLS-187](open/TLS-187-the-workflow-s-test-says-where-its-two-r.md) | tools | engineering | The workflow's test says where its two readers still differ | low | 2 | small |  | coder-86 |  |
+| [TLS-192](open/TLS-192-the-evidence-check-s-opening-text-says-w.md) | tools | engineering | The evidence check's opening text says which lost tree is "not run" | low | 2 | small |  | coder-97 |  |
 | [TLS-138](open/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  | coder-94 |  |
 | [TLS-148](open/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  | coder-82 |  |
 
-## Approved (24)
+## Approved (21)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
-| [TLS-129](open/TLS-129-a-players-job-that-does-not-start-is-not.md) | tools | engineering | A players job that does not start is not recorded as done | high | 1 | small |  |  |  |
 | [TLS-143](open/TLS-143-a-result-file-that-is-not-the-machine-s.md) | tools | engineering | A result file that is not the machine's is a fault of the round | normal | 2 | small |  |  |  |
 | [TLS-174](open/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  |  |  |
 | [TLS-191](open/TLS-191-the-guard-over-the-build-files-names-app.md) | tools | engineering | The guard over the build files names `app/makefile` too | normal | 2 | small |  |  |  |
@@ -34,7 +36,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-030](open/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-151](open/TLS-151-a-top-up-as-a-queue-job-fights-only-what.md) | tools | balance | A top-up as a queue job fights only what is new | normal | 1 | normal |  |  |  |
-| [TLS-154](open/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
 | [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  |  |  |
 | [TLS-186](open/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  |  |  |
@@ -43,7 +44,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  |  |  |
 | [TLS-179](open/TLS-179-the-ticket-tool-refuses-a-yes-that-would.md) | tools | engineering | The ticket tool refuses a yes that would leave a ticket stuck | low | 2 | small |  |  |  |
-| [TLS-192](open/TLS-192-the-evidence-check-s-opening-text-says-w.md) | tools | engineering | The evidence check's opening text says which lost tree is "not run" | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [DOC-026](open/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  |  |  |
 | [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  |  |  |

@@ -3,7 +3,7 @@ id: TLS-192
 team: tools
 owner_team: engineering
 title: The evidence check's opening text says which lost tree is "not run"
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-1
 evidence: the second look at the documents of TLS-183, Dec 30, at `2d6a31bc`: in a made-up repository a lost tree of `docs/` that `origin/dev` shares ends in a traceback with exit code 1, and a lost tree of `agents/results` ends with 3; lines 7 and 30 of `tests/evidence_check.py` say that a tree of dev's commit that cannot be read is "not run"; the first look, at `601a5e19`: a `packed-refs` cut in the middle of a line prints "the audit's commit is not in this clone (a shallow clone?)" with exit code 3 in a clone that is not shallow
 depends_on: -
 paths: tests/evidence_check.py
-assignee: -
+assignee: coder-97
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -53,3 +53,5 @@ The opening text of the script says what the code does, in the words `tests/READ
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aa.md.
 - 2026-12-30, orchestrator: proposed to approved. a correction of the opening text of the evidence check, found by the reviewer of TLS-183's documents; no line of code and no message changes; approved under CLAUDE.md (tool fixes and documents are built without asking) and reported to the owner in the questions page, point 26
+- 2026-12-30, the orchestrator: assignee set to 'coder-97' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

@@ -3,7 +3,7 @@ id: TLS-154
 team: tools
 owner_team: player-experience
 title: A round's token rows are collected from every machine
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: agents/results/audit-dec30/audit/leads.json, player-experience: PLA-F5 and PLA-O5 (partly: no existing ticket covers it), ART-F6
 depends_on: TLS-152
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py
-assignee: -
+assignee: coder-96
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_aggregate.py; python3 agents/orchestrator/aggregate.py r4 --check
 tokens: 0
@@ -47,3 +47,5 @@ instead of leaving them out.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
 - 2026-12-30, orchestrator: For this ticket's builder, from the second look at TLS-152 (Dec 30), which changes the same script before it: a job record (not a settings file) that is nested too deep would probably still end the collection in a traceback, because `command_of` and `tries_of` do not catch RecursionError; and one line of `runs_in` (the depth line) fails no test when it is taken out.
 - 2026-12-30, orchestrator: From QA of TLS-152 (qa-release, at 8f013533), for the builder: (1) in aggregate.py's reading of a job's settings file (runs_in), a file with one run on another ROM and a second run with a bad config reads 'unknown': comparable yes, --check 0, only the general gap line; (2) a job whose command is spelled ./agents/sim/sim.py gets no simulator entry and needs no settings file (complete yes), while the planner writes agents/sim/sim.py. Say for each whether this ticket's change covers it; if it does not and it is small, build it with a test, else name it as left.
+- 2026-12-30, the orchestrator: assignee set to 'coder-96' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

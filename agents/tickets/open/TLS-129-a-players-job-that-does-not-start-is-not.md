@@ -3,7 +3,7 @@ id: TLS-129
 team: tools
 owner_team: engineering
 title: A players job that does not start is not recorded as done
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings appr-2 and L-7 (confirmed) and the verifier's "missed" 1 of locks and queue
 depends_on: TLS-110, TLS-115
 paths: agents/players/fleet.sh, agents/players/batch.sh, tests/tools_check.py
-assignee: -
+assignee: coder-98
 reviewer: -
 tests: python3 tests/tools_check.py
 tokens: 0
@@ -44,3 +44,5 @@ not alive after the wait; `batch.sh` writes `batch-TAG.pid`. The rules of what m
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json). It changes the players' launchers and is tested with stand-in scripts only: no player is started, and what may be started does not change.
+- 2026-12-30, the orchestrator: assignee set to 'coder-98' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
