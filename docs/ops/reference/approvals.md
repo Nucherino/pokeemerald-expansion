@@ -55,7 +55,7 @@ python3 agents/orchestrator/check_config.py | grep "settings.json"
 git show origin/dev:.claude/settings.json | sha1sum
 ```
 
-On Dec 30 at 20:27 UTC, with `dev` at 27f8bf6a (lines 3, 4, 6) and a checkout that holds TLS-193 (lines 1, 2, 5),
+On Dec 30 at 21:15 UTC, with `dev` at b1c92487 (lines 3, 4, 6) and a checkout that holds TLS-212 (lines 1, 2, 5),
 they printed what follows (comments cut at `...`).
 
 ```
@@ -67,7 +67,7 @@ they printed what follows (comments cut at `...`).
   approved: true
   marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
  "jobs": []
-checked the .claude/ folders for a link, the heads of the role, command and skill files (by YAML's reader and its own) for a permission mode, hooks and allowed tools, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+checked the .claude/ folders for a link, the heads of the role files for a permission mode and hooks and those of the command and skill files for allowed tools (by YAML's reader and its own), the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 b5cd898327a430f1eee888e0da1654409b0027de  -
 ```
 

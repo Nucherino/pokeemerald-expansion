@@ -92,6 +92,19 @@ sentence in its role file or brief, and "players only on the owner's word"): not
 tightly: `playthrough.py` starts it with no tools but the game's (the list is in the script, and a novice gets no
 type chart), and the interviewer with none at all.
 
+**What every seat is told about commands that work through a folder.** Every agent has a shell, so every role file
+holds the paragraph below (the owner's yes of Dec 30). Its words are kept in `check_config.py` (`FOLDER_RULE`), which
+fails when a role file in `.claude/agents/` or this guide does not hold them word for word, as a paragraph of their
+own. An agent started without a role file has them only if its brief says so.
+
+A command that works through a folder and everything below it (`chmod -R`, `rm -r`, `find` with `-delete` or `-exec`,
+`git clean`, and any other like them) is run only with an absolute path that begins with your own scratch folder or
+your own worktree and has no `..` in it, and only after `test -d` on that path has succeeded. Never give it a relative
+path or `.`. Never give it a variable that could be empty (with `D` empty, `rm -r "$D/old"` removes `/old`). Never run
+it after a `cd` whose failure the line does not stop at: write `cd X && ...`, not `cd X; ...`. A script of several
+lines begins with `set -eu`. Nothing outside your own scratch folder and worktree is yours to change; if a command of
+yours did change something there, report that first, with the command and the time.
+
 **Why Sonnet at high effort for code.** Opus costs twice as much per token, and medium effort does not halve the
 tokens a change takes, so Sonnet at high effort is the default. Opus at medium effort is for tickets marked `hard` and
 for second tries, where one right answer is cheaper than three wrong ones. This is a starting rule, not a measurement:

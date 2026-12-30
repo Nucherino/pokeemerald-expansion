@@ -25,8 +25,9 @@ ls agents/results/audit-dec30/audit
 ```
 checked 9 role files (analyst, ...) for the session tools: ...: 0 faults
 checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
-checked the .claude/ folders for a link, the heads of the role, command and skill files (by YAML's reader and its own) for a permission mode, hooks and allowed tools, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+checked the .claude/ folders for a link, the heads of the role files for a permission mode and hooks and those of the command and skill files for allowed tools (by YAML's reader and its own), the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 checked the tracked Python files outside app/ for a name of a module of Python 3.13's standard library: 0 faults
+checked 9 role files and agents/teams/README.md for the paragraph on commands that work through a folder: 0 faults
 README.md
 ...
 worktree.sh

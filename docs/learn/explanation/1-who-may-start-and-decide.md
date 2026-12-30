@@ -102,13 +102,18 @@ fault. Without the add-on the line says that the script's own reader read alone.
 files written in **Python**, the language of this script. A **module** is a file of ready code that a script can
 load, and Python's **standard library** is the set of modules that come with Python. A script can load a file that
 lies beside it in place of that set's module of the same name. The line says that no tracked Python file outside
-`app/`, the game's folder, is named like a module of that library.
+`app/`, the game's folder, is named like a module of that library. The fifth is about one paragraph of words: how
+an agent may run a command that works through a folder and everything below it, such as one that removes the
+folder. It says that every role file, below its header, and the teams' guide,
+[`agents/teams/README.md`](../../../agents/teams/README.md), hold that paragraph word for word. That a file holds
+the words does not show that an agent follows them.
 
 ```
 checked 9 role files (analyst, ..., team-lead) for the session tools: ...: 0 faults
 checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
-checked the .claude/ folders for a link, the heads of the role, command and skill files (by YAML's reader and its own) for a permission mode, hooks and allowed tools, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+checked the .claude/ folders for a link, the heads of the role files for a permission mode and hooks and those of the command and skill files for allowed tools (by YAML's reader and its own), the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 checked the tracked Python files outside app/ for a name of a module of Python 3.13's standard library: 0 faults
+checked 9 role files and agents/teams/README.md for the paragraph on commands that work through a folder: 0 faults
 ```
 
 This shows what the files ask for, not what the running agent gets. About the tool that starts another agent

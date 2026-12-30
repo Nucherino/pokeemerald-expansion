@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import textwrap
 import unittest
 from pathlib import Path
 
@@ -876,6 +877,124 @@ class RoleKeys(unittest.TestCase):
             for bare in (False, True):
                 with self.subTest(rule=rule, bare=bare):
                     self.assertEqual(self.faults(rule, bare=bare), "")
+
+
+class FolderRule(unittest.TestCase):
+    """The rule `folder_commands` (TLS-212): a copy of this repository's role files and teams' guide."""
+    FILES, setUp = [".claude/agents", "agents/teams/README.md"], Seats.setUp
+    CODER, GUIDE = ".claude/agents/coder.md", "agents/teams/README.md"
+    START = "A command that works through a folder and everything below it"
+    CHECKED = "role files and agents/teams/README.md for the paragraph on commands that work through a folder"
+
+    def named(self) -> list[str]:
+        """The files of the faults; the last line counts them and the exit code says whether there is one."""
+        done = run(self.root, "--only", "folder_commands")
+        lines = done.stdout.splitlines()
+        self.assertEqual((done.returncode, done.stderr), (1 if len(lines) > 1 else 0, ""), done.stdout)
+        self.assertTrue(lines and lines[-1].endswith(f"{self.CHECKED}: {len(lines) - 1} faults"), done.stdout)
+        return [line.split(": ")[0].split(" cannot")[0] for line in lines[:-1]]
+
+    def roles(self) -> list[str]:
+        return sorted(path.relative_to(self.root).as_posix() for path in (self.root / ".claude/agents").glob("*.md"))
+
+    def parts(self, file: str) -> tuple[list[str], int]:
+        """The file between its blank lines, and which of these parts is the paragraph."""
+        parts = (self.root / file).read_text().split("\n\n")
+        at = [number for number, part in enumerate(parts) if part.startswith(self.START)]
+        self.assertEqual(len(at), 1, file)
+        return parts, at[0]
+
+    def edited(self, file: str, edit) -> list[str]:
+        """The faults with this file's paragraph changed by hand; then the file is put back."""
+        before = (self.root / file).read_text()
+        parts, at = self.parts(file)
+        parts[at] = edit(parts[at])
+        (self.root / file).write_text("\n\n".join(parts))
+        named = self.named()
+        (self.root / file).write_text(before)
+        return named
+
+    def test_the_repository_holds_it(self) -> None:
+        done = run("--only", "folder_commands")
+        self.assertEqual((done.returncode, done.stdout), (0, f"checked 9 {self.CHECKED}: 0 faults\n"), done.stderr)
+
+    def test_each_seats_file_without_it_is_named(self) -> None:
+        self.assertEqual(len(self.roles()), 9)
+        for file in self.roles():
+            with self.subTest(file):
+                self.assertEqual(self.edited(file, lambda part: ""), [file])
+        self.assertEqual(self.named(), [])
+
+    def test_the_guide_without_it(self) -> None:
+        self.assertEqual(self.edited(self.GUIDE, lambda part: ""), [self.GUIDE])
+
+    def test_other_words(self) -> None:
+        """One word changed, one clause taken out, a sentence added to the paragraph."""
+        def swap(old: str, new: str):
+            def edit(part: str) -> str:
+                words = " ".join(part.split())
+                self.assertEqual(words.count(old), 1, old)
+                return words.replace(old, new)
+            return edit
+
+        for file in (self.CODER, self.GUIDE):
+            for old, new in (("Never give it a relative", "Rarely give it a relative"), ("`set -eu`", "`set -e`"),
+                             (" and has no `..` in it", ""), (" Never give it a relative path or `.`.", ""),
+                             (", and only after `test -d` on that path has succeeded", ""),
+                             ("the command and the time.", "the command and the time. None of this holds in a hurry.")):
+                with self.subTest(file=file, old=old, new=new):
+                    self.assertEqual(self.edited(file, swap(old, new)), [file])
+
+    def test_where_it_does_not_count(self) -> None:
+        """In a comment, in a block of code or a quote, or cut in two."""
+        for file in (self.CODER, self.GUIDE):
+            for name, edit in (("comment", lambda part: f"<!-- {part} -->"), ("comment apart", lambda part: f"<!--\n\n{part}\n\n-->"),
+                               ("comment never closed", lambda part: f"<!--\n\n{part}"),
+                               ("a comment inside", lambda part: part.replace("Never", "<!-- Never -->", 1)),
+                               ("fence", lambda part: f"```\n\n{part}\n\n```"), ("fence of tildes", lambda part: f"~~~text\n\n{part}\n\n~~~"),
+                               ("a longer fence", lambda part: f"````\n```\n\n{part}\n\n````"),
+                               ("indented", lambda part: "    " + part.replace("\n", "\n    ")),
+                               ("quoted", lambda part: "> " + part.replace("\n", "\n> ")),
+                               ("cut in two", lambda part: part.replace("Never", "\n\nNever", 1))):
+                with self.subTest(file=file, name=name):
+                    self.assertEqual(self.edited(file, edit), [file])
+
+    def test_in_the_head_only(self) -> None:
+        """As a text of a key, quoted or folded, and in a head that does not close."""
+        path = self.root / self.CODER
+        parts, at = self.parts(self.CODER)
+        paragraph = parts.pop(at)
+        rest = "\n\n".join(parts)
+        for said in (f"note: |\n\n{paragraph}\n", f"note: '\n\n{paragraph}\n\n  '", f'# a comment\n\n{paragraph}\n'):
+            with self.subTest(said=said[:20]):
+                path.write_text(rest.replace("---\n", f"---\n{said}\n", 1))
+                self.assertEqual(self.named(), [self.CODER])
+        path.write_text(f"---\nname: coder\n\n{paragraph}\n")
+        self.assertEqual(self.named(), [self.CODER])
+
+    def test_wrapped_otherwise_is_no_fault(self) -> None:
+        for file in (self.CODER, self.GUIDE):
+            for name, edit in (("a word to a line", lambda part: "\n".join(part.split())),
+                               ("narrow", lambda part: textwrap.fill(" ".join(part.split()), 40, break_long_words=False,
+                                                                     break_on_hyphens=False)),
+                               ("one line", lambda part: " ".join(part.split()))):
+                with self.subTest(file=file, name=name):
+                    self.assertEqual(self.edited(file, edit), [])
+        for file in (self.CODER, self.GUIDE):  # Windows line ends, and the mark some editors put first
+            (self.root / file).write_bytes(b"\xef\xbb\xbf" + (self.root / file).read_bytes().replace(b"\n", b"\r\n"))
+        self.assertEqual(self.named(), [])
+
+    def test_a_role_file_more_and_a_link_to_nowhere(self) -> None:
+        more = ".claude/agents/more/made-up.md"
+        (self.root / more).parent.mkdir()
+        (self.root / more).write_text("---\nname: made-up\n---\nA job.\n")
+        self.assertEqual(self.named(), [more])
+        parts, at = self.parts(self.CODER)
+        (self.root / more).write_text(f"---\nname: made-up\n---\n{parts[at]}\n")
+        self.assertEqual(self.named(), [])
+        (self.root / more).unlink()
+        (self.root / more).symlink_to("nowhere.md")
+        self.assertEqual(self.named(), [more])
 
 
 if __name__ == "__main__":

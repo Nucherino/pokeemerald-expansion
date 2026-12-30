@@ -36,8 +36,8 @@ folder that git tracks (a .json whose name holds "settings", such as settings.lo
 names a permission mode. No value of that key is listed as one that asks, so every value, known or not, is a fault; no
 role file needs the key. Since TLS-193 also: a link that git tracks in place of a .claude/ folder or anywhere in one, in
 any case of its letters (what is behind it is another path); `hooks` as a key in a role file's head; a command's or a
-skill's file whose head names allowed-tools; and a head of one of those three kinds of file that YAML's reader cannot
-read.
+skill's file whose head names allowed-tools; and a head of one of those three kinds of file that holds a !!binary text,
+which can spell any key, or that YAML's reader cannot read.
 
 How a head is read: by this script's own reader, which undoes YAML's escapes and a line joined by `\\` before it looks,
 and, where the PyYAML package is installed, by YAML's own reader too; what either of them finds counts. Without the
@@ -65,6 +65,11 @@ and `test`, the standard library's own tests, is not among them. Not looked at: 
 although other scripts put some of those folders on their path), a .pyw, .pyc or compiled module, and a file git does
 not track. Run by its path, this script keeps its own folder off the path while it imports, so that the file it looks
 for cannot take the place of a module it uses.
+
+Commands that work through a folder (the rule `folder_commands`, the owner's yes of Dec 30, TLS-212): every role file
+in .claude/agents/, below its head, and agents/teams/README.md hold FOLDER_RULE as a paragraph of its own, word for
+word; where its lines break makes no difference. The words are kept here alone. Not counted: what stands in a head, in
+an HTML comment or in a block of code. That a file holds the words does not show that an agent follows them.
 
 The header line is a setting, not yet a proof. This reads what a file asks for. Whether the runtime really
 withholds the tools (also those loaded later through a search) is shown only by starting each role once, which
@@ -103,6 +108,16 @@ MODE = r"(?i)permission[_-]?mode"  # the key, however it is quoted, spaced, inde
 ALLOWED = r"(?i)allowed[_-]?tools"  # in a command's or a skill's head: what may run without a question
 IN_CLAUDE = r"(?i)(?:^|/)\.claude(?:/|$)"  # a .claude/ folder itself, or anything in one: none of it may be a link
 BINARY = r"!(?:!binary|<tag:yaml\.org,2002:binary>)"  # a text that only YAML's reader can turn back into letters
+# What every role file and the teams' guide say (the rule `folder_commands`). Changed here, it is changed there too.
+FOLDER_RULE = " ".join("""
+A command that works through a folder and everything below it (`chmod -R`, `rm -r`, `find` with `-delete` or `-exec`,
+`git clean`, and any other like them) is run only with an absolute path that begins with your own scratch folder or your
+own worktree and has no `..` in it, and only after `test -d` on that path has succeeded. Never give it a relative path or
+`.`. Never give it a variable that could be empty (with `D` empty, `rm -r "$D/old"` removes `/old`). Never run it after a
+`cd` whose failure the line does not stop at: write `cd X && ...`, not `cd X; ...`. A script of several lines begins with
+`set -eu`. Nothing outside your own scratch folder and worktree is yours to change; if a command of yours did change
+something there, report that first, with the command and the time.
+""".split())
 
 
 def header(text: str) -> dict[str, str]:
@@ -613,9 +628,9 @@ def unasked(root: Path) -> tuple[str, list[str]]:
     """The repository lets nothing run without a question: an empty permissions.allow and nothing else in the project's
     settings, and nothing that carried() finds."""
     reader = "YAML's reader and its own" if yaml else "its own reader alone, PyYAML not being installed"
-    checked = (f"the .claude/ folders for a link, the heads of the role, command and skill files (by {reader}) for a "
-               f"permission mode, hooks and allowed tools, the tracked files for a second settings file, and "
-               f"{SETTINGS} for an empty permissions.allow and nothing else")
+    checked = (f"the .claude/ folders for a link, the heads of the role files for a permission mode and hooks and those "
+               f"of the command and skill files for allowed tools (by {reader}), the tracked files for a second settings "
+               f"file, and {SETTINGS} for an empty permissions.allow and nothing else")
     faults = carried(root)
     try:
         settings = json.loads((root / SETTINGS).read_text(), object_pairs_hook=once)
@@ -657,7 +672,41 @@ def module_names(root: Path) -> tuple[str, list[str]]:
     return checked, faults
 
 
-RULES = [session_tools, seats, unasked, module_names]  # each takes the root and returns what it checked and the faults it found
+def body_of(text: str) -> str:
+    """What stands below a role file's closed head; nothing where there is no such head."""
+    if not front_of(text)[1]:
+        return ""
+    return re.split(r"(?m)^---[^\S\n]*$", text.removeprefix("\ufeff"), maxsplit=2)[2]
+
+
+def paragraphs(text: str) -> list[str]:
+    """The paragraphs of a Markdown text, each with its words one space apart. A comment and a fenced block of code
+    become one sign each, so that a paragraph inside one, or with one inside it, is another; an indented block of code is
+    left out."""
+    for hidden in (r"(?s)<!--.*?(?:-->|\Z)", r"(?ms)^ {0,3}(`{3,}|~{3,}).*?(?:^ {0,3}\1[`~ \t]*$|\Z)"):
+        text = re.sub(hidden, "\0", text)
+    return [" ".join(part.split()) for part in re.split(r"\n\s*\n", text) if not re.match(r"\n*(?: {4}|\t)", part)]
+
+
+def folder_commands(root: Path) -> tuple[str, list[str]]:
+    """Every role file, below its head, and agents/teams/README.md hold FOLDER_RULE as a paragraph of its own."""
+    files = sorted((root / ".claude/agents").rglob("*.md"))
+    guide = root / "agents/teams/README.md"
+    faults = []
+    for path in [*files, guide]:
+        name = path.relative_to(root).as_posix()
+        if not path.is_file():
+            faults.append(f"{name} cannot be read: it is no file")
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        if FOLDER_RULE not in paragraphs(text if path == guide else body_of(text)):
+            faults.append(f"{name}: it lacks the paragraph on commands that work through a folder, word for word and on "
+                          f"its own (FOLDER_RULE in agents/orchestrator/check_config.py)")
+    return f"{len(files)} role files and agents/teams/README.md for the paragraph on commands that work through a folder", faults
+
+
+# each takes the root and returns what it checked and the faults it found
+RULES = [session_tools, seats, unasked, module_names, folder_commands]
 
 if __name__ == "__main__":
     words = sys.argv[1:]
