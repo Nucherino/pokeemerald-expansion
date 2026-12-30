@@ -13,6 +13,8 @@ A failed part is not run again on a check machine for the same merge commit. The
   record that `collect` copied, `agents/results/checks/COMMIT/NAME.part-K-of-N.json` (the output names it), out by
   hand, then runs `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`;
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
+  Before that it gives the queue the records of the old jobs, or their slots stay in use (`docs/WORKFLOWS.md`,
+  "When the candidate is given up").
 
 The queue stops a failed part at once and does not offer it again (its kind has `retries: 0`). To have it run on a
 check machine after all takes a new plan with new jobs, a new merge commit and every check again.

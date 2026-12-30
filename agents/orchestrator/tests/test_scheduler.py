@@ -680,6 +680,11 @@ class TheRecordFreesTheSlot(unittest.TestCase):
 
 
 class GatePart(unittest.TestCase):
+    def test_its_start_names_the_check_machines_brief_and_every_other_kind_the_workers(self) -> None:
+        queue = queue_of(approved(), job("part", "gate-part", pin_slot=1), job("story", "story-check", pin_slot=2))
+        line = "START: slot {0} takes {1} ({2}) at commit 1111111111: a session with the brief agents/orchestrator/{3} and the line `python3 agents/orchestrator/run_job.py {1} --slot {0}`."
+        self.assertEqual(queue.plan(NOW), [line.format(1, "part", "gate-part", "CHECKER.md"), line.format(2, "story", "story-check", "WORKER.md")])
+
     def test_a_failed_part_is_stopped_and_gets_no_slot_again(self) -> None:
         """A second try could not count: the merge commit that is checked does not hold the event that would allow it."""
         queue = queue_of(approved(), job("part", "gate-part"))

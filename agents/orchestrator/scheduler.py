@@ -443,8 +443,9 @@ class Queue:
             free.remove(slot)
             taken.add(slot)
             idle_now += self.is_idle(job)
+            brief = "CHECKER.md" if job["kind"] == "gate-part" else "WORKER.md"  # a check machine is kept, and publishes in its own way
             orders.append(f"START: slot {slot} takes {job['id']} ({job['kind']}) at commit {job['commit'][:10]}: a session with the brief "
-                          f"agents/orchestrator/WORKER.md and the line `python3 agents/orchestrator/run_job.py {job['id']} --slot {slot}`.")
+                          f"agents/orchestrator/{brief} and the line `python3 agents/orchestrator/run_job.py {job['id']} --slot {slot}`.")
             if record:
                 job.update(state="assigned", slot=slot, assigned=now)
                 job.setdefault("history", []).append(f"{now} assigned to slot {slot}")

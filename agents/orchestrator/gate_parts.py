@@ -28,20 +28,22 @@ history and leave its tip. Run again, it says that the records are there already
 `collect` copies the part records of the commit that is checked out here from the fetched branches into this
 checkout, never over a file that differs, and says which parts are here and which are missing. Run the other checks
 here first: a part counts only on the ROM that the build's record here names. Before a record is copied the gate is
-asked about it alone: one that cannot count (another commit, ROM, command or share) is not copied, and a line says
-why. With --parts only records of that N are taken; without it all of them must be of one N. The record of a failed
-part is copied, a true result; nothing here deletes a file or writes over one that differs. A failed part is not run
-again on a check machine for the same merge commit: the orchestrator takes that one file out by hand (the output
-names it) and runs the part on its own machine (pre_push.py --base BASE --only NAME --part K/N), or fixes the
-candidate: a new commit, a new plan, new jobs. The queue stops a failed part at once and does not offer it again; to
-have it run on a check machine after all takes a new plan with new jobs, a new merge commit and every check again.
-Whether the set counts
-is asked of the gate itself (pre_push.py, `gate`): it judges a commit that no branch holds, made of HEAD and the
-records that lie here now. With --round (after the push: a commit that holds more than check records starts the
-checks anew) it also copies the jobs' own records into the round's folder and prints the queue's events for them,
-only of the jobs that wrote a part record of this commit: a branch may still hold an earlier run's. After the push
---base must be the commit the runs had; origin/dev, the default, holds the change by then.
-Exit code 0: the gate counts the set. 1: it does not, or a file was not copied. 2: refused.
+asked about it alone: one that cannot count (another commit, ROM or share, or a passed one of another command) is
+not copied, and a line says why. (Of a failed record the gate does not compare the command, so it is copied.) With
+--parts only records of that N are taken; without it all of them must be of one N. The record of a failed part is
+copied, a true result; nothing here deletes a file or writes over one that differs. A failed part is not run again
+on a check machine for the same merge commit: the orchestrator takes that one file out by hand (the output names it)
+and runs the part on its own machine (pre_push.py --base BASE --only NAME --part K/N), or fixes the candidate: a new
+commit, a new plan, new jobs. The queue stops a failed part at once and does not offer it again; to have it run on a
+check machine after all takes a new plan with new jobs, a new merge commit and every check again. Whether the set
+counts is asked of the gate itself (pre_push.py, `gate`): it judges a commit that no branch holds, made of HEAD and
+the records that lie here now. With --round (after the push, because a commit that holds more than check records
+starts the checks anew; or when the candidate is given up, before it is left) it also copies the jobs' own records
+into the round's folder and prints the queue's events for them, only of the jobs that wrote a part record of this
+commit: a branch may still hold an earlier run's. After the push --base must be the commit the runs had; origin/dev,
+the default, holds the change by then.
+Exit code 0: the gate counts the set (records that --parts leaves out do not matter). 1: it does not, or another
+record was not copied. 2: refused.
 """
 import argparse
 import json

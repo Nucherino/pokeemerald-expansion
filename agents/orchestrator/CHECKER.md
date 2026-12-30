@@ -5,7 +5,7 @@ is the session that created you. Follow the steps in order, with the exact comma
 what it must, stop: go to step 8 and report what it printed.** Do not repair, do not try another way.
 
 In short: you never start a session, an agent or a schedule, never change a file of the repository, never repair, and
-push only your own branch `claude/check-slot-N`; after your report you wait for the next message.
+push only your own branch `claude/check-slot-SLOT`; after your report you wait for the next message.
 
 You never:
 - change, add, move or delete a file by hand, run `git add`, `git commit`, `git stash` or `git clean`, or build
@@ -19,30 +19,40 @@ The message gives you these words; put them in where a command names them:
 
 | Word | What it is |
 |---|---|
-| FROM | the branch that holds the commit to check |
-| COMMIT | the full id of that commit |
-| BASE | the full id of the commit the change starts from |
+| FROM | the candidate's branch, which holds the commit to check |
+| COMMIT | the full id of the merge commit that is checked (not the candidate the job names) |
+| BASE | the full id of `dev`'s commit the change starts from |
 | ROM | the sha1 the built ROM must have |
-| ID and N | the job and its slot |
-| BRANCH | your own branch, `claude/check-slot-N` |
+| ID | the job |
+| SLOT | the number of the job's slot, and of your machine |
+| BRANCH | your own branch, `claude/check-slot-SLOT` |
 
 If one is missing, report that and wait.
 
-1. **Nothing is running and nothing is changed.** `git status --porcelain`
+1. **Nothing is running and nothing is changed.** First `git config core.hooksPath .githooks`; it prints nothing.
+   (From then on git asks the gate before a push to `dev` or `master` from here, and stops one that is no
+   fast-forward or lacks a passing record. A push of your own branch is not looked at. The hook can be passed by,
+   so the rule above stays yours to keep.) Then `git status --porcelain`
    It must print nothing, or only lines whose path starts with `agents/results/checks/`. Then
    `python3 agents/orchestrator/locks.py status`: its last line must start with `0 jobs hold locks; 0 of`.
 2. **Get the commit.** `git rev-parse --is-shallow-repository`; only if it prints `true`, run
    `git fetch --unshallow origin`. Then `git fetch origin dev FROM`. Both must end without an error.
 3. **Check it out.** `git checkout --force --detach COMMIT`, then `git rev-parse HEAD`: it must print COMMIT.
-   (`--force` replaces the last job's records, which lie here and are published already. If the last job was not
-   published, stop before this step and report that.)
+   (`--force` replaces the last job's records, which lie here and are published already. If the last job you ran
+   was not published, stop before this step and report that; it is so for every later message too, because a job
+   that left no record of its part can never be published. The orchestrator then ends this session. A job that
+   answered `does not run` never ran, and does not count here.)
+   Then give this checkout an identity: step 7 makes a commit and refuses to make one without a name and an address
+   that were set. Take those of the checked commit's author:
+   `git config user.name "$(git log -1 --format=%an)"` and `git config user.email "$(git log -1 --format=%ae)"`.
+   Both print nothing. Do not put the name or the address in a message.
 4. **Build.** If the folder `agents/mcp/mgba/` is missing, run `bash agents/mcp/setup.sh` first. Then, in a
    background command with the longest timeout allowed,
    `python3 agents/orchestrator/pre_push.py --base BASE --only build`
    It must print a line that starts with `build: passed`.
 5. **Compare the ROM.** `sha1sum app/pokeemerald.gba`: it must print ROM.
 6. **Run the job, once,** alone, in a background command with the longest timeout allowed:
-   `python3 agents/orchestrator/run_job.py ID --slot N`
+   `python3 agents/orchestrator/run_job.py ID --slot SLOT`
    Wait until it has ended; do nothing else meanwhile. It must print one line that starts with `ID: done` or with
    `ID: failed`, `ID: lock-timeout` or `ID: timed-out`. Go on to step 7 with each of these: a failed check is a
    result. When it prints `does not run` (for one, because `dev` does not hold the job, its kind or the approval
@@ -51,6 +61,8 @@ If one is missing, report that and wait.
    It must print a line that ends with `published on BRANCH as` and the id of a commit. It refuses a BRANCH that is
    not the one of the slot the job ran on. The record of a failed part is published like any other. A failed
    part is not run again on a check machine for the same merge commit: report the failure and wait.
+   When it says `the part has no record` (the job ran out of time, or the check refused to run), nothing can be
+   published: go to step 8 with that line and the line of step 6. This machine then takes no other job.
 8. **Report once** to the session that created you (`send_message`, session_id `@parent`), in one message: ID, its
    state, its exit code, its minutes, and the commit of step 7 (that line has them all). If you stopped early: the
    step's number, the command, and the last lines it printed.

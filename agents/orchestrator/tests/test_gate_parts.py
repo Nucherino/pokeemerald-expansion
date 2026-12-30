@@ -449,6 +449,44 @@ class Parts(unittest.TestCase):
         (self.here / file).unlink()
         self.assertIn("again: long.part-1-of-2.json (passed): copied", collected(again))
 
+    def test_a_candidate_that_is_given_up_frees_its_slots_for_the_next_plan(self) -> None:
+        """docs/WORKFLOWS.md, "When the candidate is given up": nothing was pushed, and the same machines take the new jobs.
+        The third machine left nothing: no part record, and so no branch."""
+        base, merge, jobs = self.ready(3)
+        for slot, job in enumerate(jobs[:2], 1):
+            at, bad = self.machine(slot, merge, base), slot == 1
+            self.tool("run_job.py", job["id"], "--slot", str(slot), at=at, code=int(bad), **({"SAY_LONG_CODE": "1"} if bad else {}))
+            self.published(slot, at, job)
+        self.tool("pre_push.py", "--base", base, "--without", "long")
+        refs = self.fetched()
+        self.assertEqual(refs, ["origin/claude/check-slot-1", "origin/claude/check-slot-2"])
+        said = self.tool("gate_parts.py", "collect", "long", "--from", *refs, "origin/claude/check-slot-3", "--base", base, "--round", "given-up", code=2)
+        self.assertEqual(said, "refused: this checkout has no commit origin/claude/check-slot-3\n")  # no event command, no folder
+        self.assertFalse((self.here / "agents/results/rounds").exists())
+        said = self.tool("gate_parts.py", "collect", "long", "--from", *refs, "--base", base, "--round", "given-up", code=1)
+        self.assertNotIn(jobs[2]["id"], said)
+        rounds = self.dev / "agents/results/rounds"
+        rounds.mkdir(parents=True)
+        shutil.move(self.here / "agents/results/rounds/given-up", rounds)
+        for line in said.splitlines():
+            if line.startswith("  python3 agents/orchestrator/scheduler.py event "):
+                self.tool("scheduler.py", *line.split()[2:], at=self.dev)
+        self.tool("scheduler.py", "event", "slot-lost", "--job", jobs[2]["id"], "--session-ended", at=self.dev)
+        self.assertIn("1 done, 2 stopped", self.tool("scheduler.py", "status", at=self.dev))
+        self.commit("what became of the jobs", at=self.dev)
+        self.git("push", "-q", "origin", "dev", at=self.dev)
+        base = self.git("rev-parse", "HEAD", at=self.dev)
+        self.git("fetch", "-q", "origin", "dev")
+        jobs = self.queued(self.candidate("fixed\n"), base, 3)  # it asserts three START lines
+        self.assertEqual([job["slot"] for job in json.loads((self.dev / "agents/orchestrator/queue.json").read_text())["jobs"]], [None] * 3 + [1, 2, 3])
+        merge = self.merged()
+        for slot, job in enumerate(jobs, 1):
+            at = self.machine(slot, merge, base)
+            self.assertIn(f"{job['id']}: done", self.tool("run_job.py", job["id"], "--slot", str(slot), at=at))
+            self.published(slot, at, job)
+        self.tool("pre_push.py", "--base", base, "--without", "long")
+        self.assertIn("the gate counts what is here", self.tool("gate_parts.py", "collect", "long", "--from", *self.fetched(), "--base", base))
+
     # -- the order of events, agents/results/audit-dec30/plan.md, section 3 ----------------------------------------
     def test_the_order_of_events_twice_on_the_same_two_machines(self) -> None:
         self.git("config", "core.hooksPath", ".githooks")

@@ -56,54 +56,119 @@ records of several machines reach the branch as files in one plain commit (copy 
 machines' branches is a commit of its own, and no record counts for it. No part has been run on a second machine
 yet (Dec 30).
 
-The parts of one check on several machines, in this order (`agents/orchestrator/gate_parts.py`; BASE is the full
-id of `dev`'s commit before step 2, the same one in every command):
+The parts of one check on several machines, in this order (`agents/orchestrator/gate_parts.py`). The words, the
+same here and in `agents/orchestrator/CHECKER.md`:
+
+| Word | What it is |
+|---|---|
+| CANDIDATE | the full id of the commit that is built and planned (steps 1 and 2); the jobs name it |
+| FROM | the candidate's branch |
+| BASE | the full id of `dev`'s commit before step 2, the same one in every command |
+| COMMIT | the full id of the merge commit of step 3, which is checked; the records are of it |
+| ROM | the sha1 of the ROM built for the candidate; `plan` prints it |
+| ID, SLOT | a job and the number of its slot |
+| BRANCH | the machine's own branch, `claude/check-slot-SLOT` |
+| K/N | part K of N parts |
+
 1. The candidate commit is on its own branch and built here: `python3 agents/orchestrator/pre_push.py --base BASE
    --only build`, and its record is committed.
-2. In a checkout of `dev`: `python3 agents/orchestrator/gate_parts.py plan story N --commit COMMIT --base BASE
-   --built FOLDER --yes-date DAY --yes-words "..."` writes a plan of N jobs of the kind `gate-part` (COMMIT: the
-   candidate; FOLDER: the checkout it was built in; the yes is the owner's, copied). It refuses a ROM that is not
-   the one the build's record names. Then `python3 agents/orchestrator/scheduler.py add PLAN.json` and `python3
-   agents/orchestrator/scheduler.py plan`; the queue's commit goes to `dev` with its own checks. The kind and the
-   approval that covers it must be on `dev` too, because a machine reads them there.
-3. `dev` is merged into the candidate and that branch is pushed. The merge commit is the one that is checked:
-   nothing but records may be committed on it until the push.
-4. Each machine follows `agents/orchestrator/CHECKER.md` for the merge commit: it builds, compares the ROM and
-   runs `python3 agents/orchestrator/run_job.py ID --slot N`. Here, meanwhile: `python3
-   agents/orchestrator/pre_push.py --base BASE --without story`. It must have ended before step 6: a part counts
-   only on the ROM that the build's record here names.
-5. Each machine runs `python3 agents/orchestrator/gate_parts.py publish --branch claude/check-slot-N --job ID`:
-   one commit with the part's record and the job's, on its own branch; its checkout stays as it is. Any other
-   branch, and the branch of another slot than the job ran on, is refused. The branches are used again for the
-   next run; an earlier run's records stay in the branch's history and leave its tip.
-6. Here, with those branches fetched: `python3 agents/orchestrator/gate_parts.py collect story --from REF ...
-   --base BASE` asks the gate about each part record alone and copies in those that can count, names the missing
-   parts and says whether the gate would count the set (exit code 0: yes, and every file was taken; 1 otherwise).
-   A record of another commit, ROM or share, or a passed one of another command, is not copied, and a line says
-   which and why. When the branches hold records of more than one N for the commit, say which with `--parts N`.
-   Commit the records and push to `dev`.
-7. After the push: the same `collect`, with the same `--base BASE` and with `--round ROUND`, stores the jobs'
-   records in the round's folder and prints the queue's `event` commands, only for the jobs of this commit.
-   (Without `--base` it starts from `origin/dev`, which holds the change by then: it ends with 1 and says which
-   commit to give.) Run them and commit the result; before the push that commit would make the records count for
-   nothing.
+2. In a second checkout, of `dev`: `python3 agents/orchestrator/gate_parts.py plan story N --commit CANDIDATE
+   --base BASE --built FOLDER --yes-date DAY --yes-words "..."` writes a plan of N jobs of the kind `gate-part`
+   (FOLDER: the checkout the candidate was built in; the yes is the owner's, copied). It refuses a ROM that is
+   not the one the build's record names. Then `python3 agents/orchestrator/scheduler.py add PLAN.json` and
+   `python3 agents/orchestrator/scheduler.py plan`; the queue's commit goes to `dev` with its own checks. The
+   kind and the approval that covers it must be on `dev` too, because a machine reads them there.
+3. In the candidate's checkout `dev` is merged into the candidate and that branch is pushed. The merge commit is
+   the one that is checked: nothing but records may be committed on it until the push. From here to the push of
+   step 6 `dev` takes no other commit, no queue's event either: the push would be no fast-forward any more, and
+   merging `dev` again makes a new merge commit and every check again.
+4. The orchestrator sends each machine the brief `agents/orchestrator/CHECKER.md` and its words: FROM, COMMIT,
+   BASE, ROM, ID, SLOT, BRANCH. The machine builds, compares the ROM and runs `python3
+   agents/orchestrator/run_job.py ID --slot SLOT`. Here, meanwhile: `python3 agents/orchestrator/pre_push.py
+   --base BASE --without story`. It must have ended before step 6: a part counts only on the ROM that the build's
+   record here names.
+5. Each machine runs `python3 agents/orchestrator/gate_parts.py publish --branch BRANCH --job ID`: one commit
+   with the part's record and the job's, on its own branch; its checkout stays as it is. Any other branch, and
+   the branch of another slot than the job ran on, is refused. The branches are used again for the next run; an
+   earlier run's records stay in the branch's history and leave its tip.
+6. Here, in the candidate's checkout: `git fetch origin
+   "+refs/heads/claude/check-slot-*:refs/remotes/origin/claude/check-slot-*"`, then `python3
+   agents/orchestrator/gate_parts.py collect story --from origin/claude/check-slot-1 origin/claude/check-slot-2
+   ... --base BASE` (one name for each branch the fetch brought: a name that is not there is refused, exit code
+   2, and nothing is collected). It asks the gate about each part record alone and copies in those that can
+   count, names the missing parts and says whether the gate would count the set. A record of another commit, ROM
+   or share, or a passed one of another command, is not copied, and a line says which and why. When the branches
+   hold records of more than one N for the commit, say which with `--parts N`: those of another N are left out,
+   with a line each. Exit code 0: the gate counts the set, and no record was turned down but those `--parts`
+   leaves out; 1: otherwise; 2: refused. After each `collect`: `git fetch origin dev` and `git rev-parse
+   origin/dev`, which must print the commit the orchestrator pushed last. If it prints anything else, stop the
+   machines and tell the owner: a machine can write to the repository, and only its brief and the hook, which can
+   be passed by, keep it from `dev`. Then commit the records and push to `dev`.
+7. After the push, in the same checkout, which now holds what `dev` holds: the same `collect`, with the same
+   `--base BASE` and with `--round ROUND`, stores the jobs' records in the round's folder and prints the queue's
+   `event` commands, only for the jobs of this commit. (Without `--base` it starts from `origin/dev`, which holds
+   the change by then: it ends with 1 and says which commit to give.) Run them here, where those records lie: in
+   the `dev` checkout of step 2 `started` would be recorded and `done` refused, because the record's file is not
+   there. Commit the result, let its own checks run and push it to `dev`; before the push of step 6 that commit
+   would make the records count for nothing. Bring the `dev` checkout up to date (`git pull --ff-only origin
+   dev`) before the next plan.
+
+The first run on real machines is one machine, then the others (the owner's yes of Dec 30: "one, then five"). No
+script holds this; it is the orchestrator's duty. Step 2's `scheduler.py plan` prints a START line for every
+slot: only the one for slot 1 is followed. When machine 1 has reported, do step 6's fetch and `collect` with
+`origin/claude/check-slot-1` alone: it must say `story.part-1-of-N.json (passed): copied`. It says so only when
+the part passed on the ROM that the build's record here names. It ends with 1, because the other parts are
+missing. Only then the other START lines are followed, for the same merge commit. If machine 1 did not pass, no
+other machine is started.
+
+While the machines work, `scheduler.py plan` prints `LOOK: ... has not started ...` for each part from 30 minutes
+after it got its slot. For a part this is expected, since nothing is recorded before the push: do not follow that
+line. Whether a machine is alive the orchestrator reads from the session's state. A part counts as lost when its
+session is gone, or when it has not reported after the build's time and the kind's `minutes` (150), counted from
+the message. Then end the session, and record its event with the others, in step 7 or when the candidate is given
+up.
 
 When a part fails, its record is copied like any other: it is a true result, and the gate says no. `collect` never
 deletes a file and never writes over one that differs. A failed part is not run again on a check machine for the
 same merge commit. The orchestrator does one of two things:
 - it runs that one part on its own machine for the same commit, with no change of the queue: it takes the failed
   record that `collect` copied, `agents/results/checks/COMMIT/NAME.part-K-of-N.json` (the output names it), out by
-  hand, then runs `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`;
+  hand, then runs `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`. (A later `collect`
+  leaves the new record alone, says of the branch's failed one `NOT copied: a different file is here`, and so ends
+  with 1; its last line says whether the gate counts the set);
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
 
-The queue stops a failed part at its first `failed` event ("stopped, a ticket is asked for") and does not offer it
-again: the next `scheduler.py plan` prints one `TICKET:` line for it, and no `START`. A lost slot or a
-lock-timeout stops the part too; when it left no record, run it on the orchestrator's machine with the same
-`pre_push.py --part` command. To have it run on a check machine after all takes a new plan with new jobs, a new
-merge commit and every check again.
+When the candidate is given up (a part or a check here failed for a real fault), nothing is pushed, and the queue
+still holds its slots: a new plan would print `WAITS: ... slot 1 is in use`. So, before anything new is committed
+on the candidate's branch and before the new plan:
+1. Wait until every machine that got a job has reported or counts as lost. Do step 6's fetch, then in the
+   candidate's checkout, still at the merge commit, the same `collect` with `--base BASE --round ROUND` (ROUND: a
+   new name for each candidate). Name only the branches the fetch brought: a machine that left no record of its
+   part may have none, and a name that is not there is refused (exit code 2) before any `event` command is
+   printed. With exit code 0 or 1 the commands of the jobs it found are printed. If the fetch brought no branch,
+   or `collect` ended with 0 or 1 and printed no `event` command, no folder was written: go straight to the
+   `slot-lost` events of step 3. After a refusal (exit code 2) put the command right and run it again first:
+   a published job must not be recorded as lost.
+2. Move the folder it wrote into the `dev` checkout: `mv agents/results/rounds/ROUND DEV/agents/results/rounds/`
+   (DEV: that checkout). Left behind, it would keep the next checks from running.
+3. In the `dev` checkout run the printed `event` commands. A job that they do not name has no published record: end
+   its session, if it has one, then `python3 agents/orchestrator/scheduler.py event slot-lost --job ID
+   --session-ended`. Commit, let its own checks run, and push to `dev`.
+4. Fix the candidate and begin at step 1 of the order, with `dev`'s new commit as BASE. The machines whose records
+   were recorded are kept and take the new jobs of their slots; a slot whose session was ended needs a new one.
 
-This order is tested with made-up repositories only, and without the second try; no real machine has run it yet
-(Dec 30).
+A job that left no record of its part (it ran out of time, or the check refused to run) cannot be published. Its
+machine reports that and takes no other job, because the queue frees its slot only when the session has been ended.
+The orchestrator ends it, and records `slot-lost` for the job as above: with the others after the push, if the part
+was run here instead, or when the candidate is given up.
+
+The queue stops a failed part at its first `failed` event ("stopped, a ticket is asked for") and does not offer
+it again: the next `scheduler.py plan` prints one `TICKET:` line for each stopped job, and no `START` for it. A
+lost slot or a lock-timeout stops the part too; when it left no record, run it on the orchestrator's machine with
+the same `pre_push.py --part` command. To have it run on a check machine after all takes a new plan with new
+jobs, a new merge commit and every check again.
+
+This order is tested with made-up repositories only; no real machine has run it yet (Dec 30).
 
 Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`):
 - the push must be a fast-forward, and every needed check must have a passing record in the pushed commit;
