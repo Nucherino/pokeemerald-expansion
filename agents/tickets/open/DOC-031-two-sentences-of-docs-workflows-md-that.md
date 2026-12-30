@@ -1,0 +1,50 @@
+---
+id: DOC-031
+team: docs
+owner_team: engineering
+title: Two sentences of `docs/WORKFLOWS.md` that QA found inexact
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: found by QA of nine merged tool fixes and by the reviewers of TLS-154 and TLS-129
+evidence: QA of TLS-178 and TLS-138, Dec 30, at `0f5d5bf5`: `docs/WORKFLOWS.md` line 785 ("The seat probe") says a stranger's object inside a larger one is not seen, but `gives_the_object` returns True for a larger object with one field (`{"result": obj}`) and a made-up stranger answering so gave `answers_naming_no_seat=1`, while a larger object of two or more fields is not seen; line 287 says any other file in `agents/tickets/` also asks for the settings check and the orchestrator's tests, but a `.md` file directly in `agents/tickets/open/` or the archive that is not a ticket asks for the always-run checks only (`ticket.py check` faults such a file, so no push passes with it)
+depends_on: -
+paths: docs/WORKFLOWS.md
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check
+tokens: 0
+---
+
+## What
+QA of the merged batch tried the documents' new sentences against the scripts and found two in
+`docs/WORKFLOWS.md` that say a little more or less than the code does. Neither hides a way past a check: the
+seat probe errs towards a fault, and the ticket check still faults a file in the tickets' folders that is not
+a ticket.
+
+## Expected outcome
+Both sentences say what the scripts do.
+
+## Proposed change
+- "The seat probe": a stranger's object inside a larger object of two or more fields is not seen; inside a
+  larger object of one field it is.
+- "Which checks for which change": the row for the tickets' files says which files of `agents/tickets/` ask
+  for the always-run checks only (every `.md` directly in the open folder and the archive, the board and the
+  closed list) and that the ticket check faults one that is not a ticket.
+- The writer reads the rule in `agents/config/test-routing.yaml` and `gives_the_object` in
+  `agents/orchestrator/seat_probe.py` and tries each sentence before writing it.
+
+## Accepted when
+- A reviewer that did not write them tries both sentences against the scripts in made-up folders.
+- `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ab.md.
+- 2026-12-30, orchestrator: proposed to approved. a follow-up of the kind the owner's answer O27 names (a tool fix or a document that needs no yes), found by QA of the merged batch on Dec 30 with runs in made-up folders; approved under CLAUDE.md (tool fixes and documents are built without asking) and reported to the owner in the questions page, point 26; its paths name no frozen surface of the audit; built under the three-party rule

@@ -3,7 +3,7 @@ id: TLS-173
 team: tools
 owner_team: engineering
 title: The lock script's message for a damaged file says what can be checked
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -42,6 +42,7 @@ operating system's own list.
   written again.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as fc95ffab, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -61,3 +62,6 @@ operating system's own list.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as fc95ffab; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of TLS-173 at fc95ffab: ready; new test fails on the old script; 7 kinds of damage: status, run, busy exit codes as before; the named grep only reads, lists made-up job processes, not unrelated ones. A damage before bind still ends run in a traceback (older, on TLS-127).
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d2, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. One note, older than this ticket and already in TLS-127's Log: a holders file damaged before `bind` ends `run` in a traceback.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as fc95ffab, and found ready by QA on the merged state 0f5d5bf5

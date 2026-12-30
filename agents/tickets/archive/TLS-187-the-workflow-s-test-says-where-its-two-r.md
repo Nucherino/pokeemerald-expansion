@@ -3,7 +3,7 @@ id: TLS-187
 team: tools
 owner_team: engineering
 title: The workflow's test says where its two readers still differ
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -43,6 +43,7 @@ shapes on which the answers differ.
 - `python3 -m unittest agents/orchestrator/tests/test_ci.py` passes with and without PyYAML.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as fcb9d53e, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -58,3 +59,6 @@ shapes on which the answers differ.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as fcb9d53e; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of TLS-187 at fcb9d53e: ready; 21 tests with PyYAML and hidden; 2 new fail on the old readers; 29 shapes: old readers differ on 5, new on 0; 700 random blank/comment edits: no difference, nothing newly accepted; .github unchanged.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d2, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. No finding: 29 shapes, on which the old readers differed in 5 and the new in none.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as fcb9d53e, and found ready by QA on the merged state 0f5d5bf5

@@ -54,3 +54,4 @@ reason.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aa.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix of four edges of the queue's script that the builder and the reviewer of TLS-182 found: a traceback becomes a refusal in one line and a stored reason is one printable line; it adds no check to the push gate and loosens nothing; approved under CLAUDE.md (tool fixes are built without asking) and reported to the owner in the questions page, point 26
+- 2026-12-30, orchestrator: From QA of TLS-148 (Dec 30, at `0f5d5bf5`), for this ticket's builder, text only: the opening text of scheduler.py says a record must name the entry's slot and does not name `here` for a job of this machine; the refusal does (`(slot here)`) and docs/WORKFLOWS.md does. One clause.

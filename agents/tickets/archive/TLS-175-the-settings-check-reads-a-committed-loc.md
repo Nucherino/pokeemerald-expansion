@@ -3,7 +3,7 @@ id: TLS-175
 team: tools
 owner_team: engineering
 title: The settings check reads a committed local settings file too
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -47,6 +47,7 @@ without the settings check failing.
 - The existing tests pass unchanged.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as a5275e75, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -65,3 +66,6 @@ without the settings check failing.
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as 1de9bb32; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: The move to `review` names `a5275e75` (TLS-138's merge, the next commit on the audit's branch) and not this ticket's own merge `1de9bb32`: this ticket's paths hold a page that TLS-138's documents also change, so only from `a5275e75` on are all its files what the second look accepted at `d192ace1`. The same was so for TLS-178.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of TLS-175 at 1de9bb32: ready; 6 of 8 new tests fail on the old code (2 are controls), nothing faulted before passes; should-fix: the gate runs no config check for app/ or docs/.claude files; a linked .claude folder passes and the opening text does not say so.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d1, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. Two should-fix findings, neither in what this ticket built: the gate's table asks for the settings check only for some folders, so a `.claude/` file below `app/`, `docs/` or `showcase/` would be pushed without it (the table is unchanged by this ticket; given to TLS-174's builder in that ticket's Log); and a committed link in place of `.claude` passes while docs/WORKFLOWS.md says the script's first lines name what else is not read (the text goes to TLS-188's builder, the rule is TLS-193 and waits for the owner). Two notes (a role file deleted from disk, one in UTF-16) are on TLS-193.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as a5275e75, and found ready by QA on the merged state 0f5d5bf5

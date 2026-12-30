@@ -3,7 +3,7 @@ id: DOC-029
 team: docs
 owner_team: documentation
 title: The reviewer's role file says which verdict a change outside the ticket's paths gets
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -43,6 +43,7 @@ give, without a brief having to say it.
   file is byte for byte what it was.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 52073610, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -56,3 +57,6 @@ give, without a brief having to say it.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged as 52073610; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of DOC-029 at 52073610: ready; one sentence in step 6, head byte-identical, agrees with 'paths: what the builder may change' in the tickets' README and with coder.md; check_config 0 faults, docs_check 0 missing.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d1, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. No finding.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 52073610, and found ready by QA on the merged state 0f5d5bf5

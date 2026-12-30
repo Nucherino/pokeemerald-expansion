@@ -3,7 +3,7 @@ id: TLS-138
 team: tools
 owner_team: engineering
 title: A ticket or queue change asks for seconds of checks, not a minute
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -37,6 +37,7 @@ file asks for the always-run checks only.
 - A board that lacks a ticket fails `ticket.py check`; `needed()` for a ticket file holds no `orchestrator-tests`.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as a5275e75, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -56,3 +57,6 @@ file asks for the always-run checks only.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as a5275e75; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of TLS-138 at a5275e75: ready; 3 new tests fail without the change; 388 files ask fewer checks, all tickets/board/closed, none more; should-fix: an archived ticket that is not UTF-8 ends check in 'refused:' with no file name and no other faults.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d1, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. One should-fix goes to TLS-196, approved: an archived ticket that is not UTF-8 now ends the check in one line `refused:` with no file name and no other faults (exit code 1 as before). QA's sentence for the guard `gate` names the one loosening, which is what this ticket was approved to do: a ticket's file, the board and the closed list ask for the always-run checks only, and the ticket check now holds what the orchestrator's tests held for those files; the floor test's one expectation is lowered with it, on purpose. Both are put before the owner in the questions page. Two notes: a sentence of docs/WORKFLOWS.md goes to DOC-031; a board with other line ends was decided before.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as a5275e75, and found ready by QA on the merged state 0f5d5bf5

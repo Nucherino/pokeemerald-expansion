@@ -3,7 +3,7 @@ id: TLS-192
 team: tools
 owner_team: engineering
 title: The evidence check's opening text says which lost tree is "not run"
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -48,6 +48,7 @@ The opening text of the script says what the code does, in the words `tests/READ
   the merge.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 50573675, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -61,3 +62,6 @@ The opening text of the script says what the code does, in the words `tests/READ
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged as 50573675; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of TLS-192 at 50573675: ready; same syntax tree without the opening text; lost tree inside (3) and outside (1) the listing and a cut packed-refs (shallow line, 3, in a complete clone) behave as the text says.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d1, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. No finding.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 50573675, and found ready by QA on the merged state 0f5d5bf5

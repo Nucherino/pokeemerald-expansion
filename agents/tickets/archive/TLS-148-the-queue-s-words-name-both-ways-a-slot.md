@@ -3,7 +3,7 @@ id: TLS-148
 team: tools
 owner_team: engineering
 title: The queue's words name both ways a slot comes free, and a record names its slot
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -39,6 +39,7 @@ lines only, and the report shows the difference.
 - The replay of `lost-slot.json` differs from today's output only in the lines that name the ways.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 756fee1d, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -58,3 +59,6 @@ lines only, and the report shows the difference.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as 756fee1d; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of TLS-148 at 756fee1d: ready; 72 tests OK, 4 new fail on the old script; made-up queues, old vs new: nothing newly accepted; replay differs in 2 lines; no line of authorize, approval or job start changed. Note: opening text does not name 'here'.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d2, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. One note, text only: the script's opening text does not name `here`; given to TLS-194's builder in that ticket's Log.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 756fee1d, and found ready by QA on the merged state 0f5d5bf5

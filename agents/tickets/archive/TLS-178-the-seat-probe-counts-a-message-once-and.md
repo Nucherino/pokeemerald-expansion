@@ -3,7 +3,7 @@ id: TLS-178
 team: tools
 owner_team: engineering
 title: The seat probe counts a message once, and the cost script's opening text says what a row is
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -42,6 +42,7 @@ A seat's cost is counted the way the whole count is, and the cost script's openi
 - The existing tests of both files pass unchanged.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as a5275e75, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -62,3 +63,6 @@ A seat's cost is counted the way the whole count is, and the cost script's openi
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as f5b26da9; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: The move to `review` was refused once, rightly: this ticket's paths hold the generated page docs/ops/reference/commands.md, which on the integration branch (the documents' reviewed commit `4d6f103d`) already holds TLS-138's new usage line, and on the audit's branch does not until TLS-138 is merged. The ticket stays in `testing` until then and moves on with the commit that holds both.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0f5d5bf5cbea9ac17d53831ba782b66552bcf91e: QA of TLS-178 at f5b26da9: ready; 4 new seat_probe tests fail on the old script; shared message counted once; stored probe 25/25, same as old; agent_cost.py same syntax tree. Note: a one-field wrapper around a stranger's object is seen, unlike the doc's words.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d2, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. Two notes: the documents' sentence on an object inside a larger one is inexact for a larger object of one field (it is seen; DOC-031 puts it right); a message held by the transcripts of two seats counts for both, which is contrived and stays.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as a5275e75, and found ready by QA on the merged state 0f5d5bf5

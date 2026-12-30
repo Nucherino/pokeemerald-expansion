@@ -3,7 +3,7 @@ id: TLS-183
 team: tools
 owner_team: engineering
 title: The evidence check: the edges its reviewers left open
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -53,6 +53,7 @@ what the check does.
 - `python3 tests/evidence_check.py` prints on the repository what it prints today.
 
 ## Decided
+2026-12-30: complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 3fe0cc80, and found ready by QA on the merged state 0f5d5bf5
 
 
 ## Log
@@ -74,3 +75,6 @@ what the check does.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged with its documents as 3fe0cc80; QA follows in a checkout of its own
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 3fe0cc8080d9b967db7ef55b5ba30da617fc41d7: QA of TLS-183 at 3fe0cc80: ready; 7 new tests fail on the old script, pipe/socket/device end in 3, nothing failing now passes; should-fix: an unreadable file on disk still tracebacks (1), guides wrongly give 'Put that right' for an unreadable packed-refs.
+- 2026-12-30, orchestrator: The line above is QA's own (the agent qa-d1, which built and reviewed none of the batch, in a checkout of its own at `0f5d5bf5`): every claimed result was reproduced, the new tests fail on the old code, and nothing that was refused before passes now. Two should-fix findings go to TLS-195, approved: a stored file on disk that may not be read still ends in a traceback with 1 (as before the change; it fails closed) while the texts say `not run`, and guides 13 and 15 name the wrong line for a `packed-refs` that may not be read. QA's two notes: a `packed-refs` linked to a device now ends with 3 where it ended with 1 or 0, never a pass; a pipe in place of a compared loose object or of `.git/HEAD` still hangs the check (TLS-195 names it). QA's checkout was at `0f5d5bf5`, where this ticket's script also holds TLS-192's opening text (the same code by its syntax tree, which QA compared itself); its verdict is stored for this ticket's own commit, as its line says.
+- 2026-12-30, orchestrator: review to complete. built, reviewed by an agent that did not build it, its documents written and reviewed by two others, merged as 3fe0cc80, and found ready by QA on the merged state 0f5d5bf5
