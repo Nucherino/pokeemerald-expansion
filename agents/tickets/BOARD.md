@@ -12,14 +12,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 | code-reviewer |
 | [TLS-149](open/TLS-149-the-job-runner-says-what-happened-when-s.md) | tools | engineering | The job runner says what happened when starts collide or a record cannot be written | low | 1 | small |  | coder-114 | code-reviewer |
 
-## Implementing (2)
+## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-174](open/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  | coder-118 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
+| [TLS-151](open/TLS-151-a-top-up-as-a-queue-job-fights-only-what.md) | tools | balance | A top-up as a queue job fights only what is new | normal | 1 | normal |  | coder-124 |  |
+| [TLS-162](open/TLS-162-an-animation-sheet-keeps-the-picture-fro.md) | tools | art | An animation sheet keeps the picture from before the change | low | 1 | small |  | coder-126 |  |
 
-## Approved (15)
+## Approved (13)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -29,7 +31,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-018](open/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  |  |  |
 | [DOC-030](open/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
-| [TLS-151](open/TLS-151-a-top-up-as-a-queue-job-fights-only-what.md) | tools | balance | A top-up as a queue job fights only what is new | normal | 1 | normal |  |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  |  |  |
@@ -37,7 +38,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [DOC-026](open/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  |  |  |
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  |  |  |
-| [TLS-162](open/TLS-162-an-animation-sheet-keeps-the-picture-fro.md) | tools | art | An animation sheet keeps the picture from before the change | low | 1 | small |  |  |  |
 
 ## Proposed (22)
 

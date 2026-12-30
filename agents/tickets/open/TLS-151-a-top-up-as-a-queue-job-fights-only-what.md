@@ -3,7 +3,7 @@ id: TLS-151
 team: tools
 owner_team: balance
 title: A top-up as a queue job fights only what is new
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
 evidence: agents/results/audit-dec30/audit/leads.json, balance: BAL-F2 and BAL-O2 (partly: the verifier's corrections), and the verifier's missed point on packed result files
 depends_on: TLS-150, TLS-121
-paths: agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+paths: agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py
+assignee: coder-124
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -51,3 +51,7 @@ the names as it checks every other word. A job without the field runs as today.
 - 2026-12-30, orchestrator: From QA of TLS-150 (Dec 30, at `9493a316`): `sim_jobs.py --rate 1e308` ends in an OverflowError traceback (`--rate 0` and a rate that is no number are refused in one line). Give `--rate` a bound, or refuse what overflows in one line, with a test.
 - 2026-12-30, orchestrator: To the line above, from the orchestrator's own run at `24198783` (the script starts nothing and wrote no file): `--rate 0` answers `refused: --rate is a number of fights a second above 0`; `--rate abc` is refused by the option parser, with its usage lines and one error line, not in one line as the line above says. QA reported `--rate 0` and the overflow; the words about a rate that is no number were the orchestrator's.
 - 2026-12-30, orchestrator: From the review of TLS-149 (Dec 30, at `7ad20e9a`), decided for this ticket's builder: on a slot, `run_job.py` compares a kind's `detached` list with `dev`'s as it compares `minutes`, `emulators`, the groups and `retries` (the tuple `LIMITS`): a job whose kind has another `detached` there than on `dev` is refused, with both values. Why: the list says which programs a job leaves running, so a commit without it could record a players job as done while its games run. A test that fails without it.
+- 2026-12-30, the orchestrator: paths set to 'agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_sim_jobs.py' (it was 'agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py').
+- 2026-12-30, orchestrator: The paths gain `agents/orchestrator/sim_jobs.py` and its test, as the line from the review of the documents of TLS-150 said they would when TLS-150 was closed (it is; the script is no fingerprinted file of the simulator: those are `agents/sim/sim.py` and `agents/sim/real_teams.py`). For the builder (coder-124, a worktree of its own): four parts in one commit: the top-up (an entry names earlier result files of its own round with their sha1; the queue checks the field; the runner copies each, unpacked, into the job's folder before the start and refuses a wrong sha1 before anything is written); whether the earlier files are part of a job's key; `sim_jobs.py` (an option for the earlier files, the sentence on the same fights, a bound for `--rate`); and the comparison of a kind's `detached` list on a slot. Not to be changed: `agents/config/resources.yaml`, anything under `agents/sim/`, `job_auth.py`, `locks.py`. No simulator is run: every try is a made-up round with a stand-in command.
+- 2026-12-30, the orchestrator: assignee set to 'coder-124' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
