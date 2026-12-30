@@ -3,7 +3,7 @@ id: DOC-014
 team: docs
 owner_team: documentation
 title: How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed
-status: review
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: two sets of documents for two r
 evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "Jobs and locks"
 depends_on: TLS-113, TLS-121
 paths: docs/ops/how-to/07-run-the-queue-dry-run.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/how-to/09-pass-review-and-qa.md, docs/ops/how-to/11-triage-a-failed-lock.md
-assignee: doc-keeper-22
+assignee: doc-keeper-28
 reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -62,3 +62,7 @@ action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollbac
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of edfbcec2: NOT READY: 24 read-only commands matched, docs_check 0 missing, 0 stale; must-fix: guide 09 point 3 misstates guides 03/05 and the ledger's review rule, guide 11 still forbids a rerun for a record that dev holds (changed by d518b2c2); should-fix: guide 11 names only NAME.json, guide 08 has no step that builds or runs the ticket's checks.
+- 2026-12-30, orchestrator: The line above is QA's own (a fresh QA agent in a checkout of its own at e0a50bfa). Both must-fix points are about text the orchestrator is answerable for: the two wordings it added to guide 09 at the merge (they say that guide 05 has the reviewer read in review, which it does not, and they give the ledger's rule in a weaker form), and guide 11's ban, which the gate's change d518b2c2 made untrue and which the orchestrator did not correct when it applied that ticket's text. QA's notes: guide 11 cites the first lines of locks.py for a statement about TLS-127 that they do not make; guide 07's table gives another prefix than the script prints for a settings file that cannot be read. Back to a writer that did not write these pages; then the reviewer, then QA again.
+- 2026-12-30, orchestrator: review to implementing. QA: not ready, two must-fix and two should-fix points in the merged guides
+- 2026-12-30, orchestrator: assignee set to 'doc-keeper-28' (it was 'doc-keeper-22').
