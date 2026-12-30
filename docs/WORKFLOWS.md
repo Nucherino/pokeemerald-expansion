@@ -285,7 +285,9 @@ Players cost tokens: **never start one without the owner's word.**
   its settings from the environment: they are those of the job as the branch `dev` has it on GitHub in
   `agents/orchestrator/authorized_jobs.json` (this checkout's own copy of the list is not read). A job starts players
   only with the owner's dated yes and its words, until the end of its last day (UTC, a week after the yes at most),
-  on the one branch it names, on the job's commit and ROM, with every setting named and of a known form. The branch
+  on the one branch it names, on the job's commit and ROM, with every setting named and of a known form. `dev` must also record
+  a spending approval that covers both kinds of job that start players, at that moment; the approval of Dec 30
+  covers neither. The branch
   ties a job to a name, not to a machine: a second clone on a branch of that name starts it too. Started again where
   its games are, a job resumes them by their names; a machine that was replaced must put its games back first
   (`backup.py restore`), or it plays them a second time. After a change of the sources or after its last day a job
@@ -305,7 +307,8 @@ Players cost tokens: **never start one without the owner's word.**
 
 What one machine may run at once, what the eighteen cloud slots are for, and how long a job may wait or take is in
 `agents/config/resources.yaml`: 18 slots, two of them never taken by simulation, at most two for approved idle
-simulator work (not allowed yet: no list of such work and no spending are approved), four emulators a machine,
+simulator work (not allowed yet: no list of such work is approved, and the spending approval does not cover it),
+four emulators a machine,
 and for each kind of job its emulators, its groups of run folders, its minutes, its retries and the commands it
 may run. The scripts keep to all of those but `cores`, which is a note for whoever plans. The file starts nothing.
 
@@ -344,9 +347,14 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   - the order is the settings' `priorities`; simulation never takes the two test slots of the pool; on this
     machine one queued job runs at a time, in that order, so here a test waits for a simulation that already runs;
   - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated
-    yes, and one that does not run here or has model sessions also without the recorded spending approval (today:
-    none, so every such job is held). A yes in the queue is the orchestrator's record of the owner's words; the
-    script cannot know who said them;
+    yes, and one that does not run here or has model sessions also unless the recorded spending approval covers
+    it. The approval covers only what `spending.covers` names: kinds of job, a number of pool slots at once and a
+    last moment (the approval of Dec 30: `script-check`, `build`, `unit-tests`, `smoke`, `play-checks` and
+    `story-check`, five slots, until Dec 31 19:00 UTC). A job of another kind, one slot more, or a job planned or
+    started after that moment is held, with the limit named. An approval without `covers` covers nothing, and a
+    job that already runs is not stopped. The slots are counted within one queue file: what a second queue file
+    holds is not seen. A yes in the queue is the orchestrator's record of the owner's words; the script cannot
+    know who said them;
   - the same work is not queued twice (the same key, or the same kind, command, commit and ROM) unless the job
     says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work
     (a simulator share: its experiment hash and lines, as `sim.py` prints them); the script does not compute it;
@@ -373,8 +381,11 @@ may run. The scripts keep to all of those but `cores`, which is a note for whoev
   not settled. That is the validation round's first step.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
   writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
-  this checkout's commit and ROM, checked as the play line will check it. It refuses without the recorded
-  spending approval, and so does the play line itself, which reads that approval from `dev` on GitHub. The tool
+  this checkout's commit and ROM, checked as the play line will check it. It refuses unless the recorded
+  spending approval covers, at that moment, both kinds of job that start players (`targeted-play`,
+  `fleet-share`), and so does the play line itself, which reads that approval from `dev` on GitHub. Neither of
+  them counts machines. The approval of Dec 30 covers neither kind, so no players job can be written or started.
+  The tool
   cannot know the owner said the words: the orchestrator answers for that.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.

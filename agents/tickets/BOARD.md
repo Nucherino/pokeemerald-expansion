@@ -2,11 +2,16 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (4)
+## Review (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-108](open/TLS-108-the-spending-approval-says-what-it-cover.md) | tools | engineering | The spending approval says what it covers, and the scripts hold to it | high | 1 | normal | **yes** 2026-12-30 | coder-2 |  |
+| [TLS-108](open/TLS-108-the-spending-approval-says-what-it-cover.md) | tools | engineering | The spending approval says what it covers, and the scripts hold to it | high | 1 | normal | **yes** 2026-12-30 | coder-2 | code-reviewer |
+
+## Implementing (3)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
 | [TLS-112](open/TLS-112-a-check-may-be-made-of-parts-run-on-seve.md) | tools | engineering | A check may be made of parts run on several machines: the story check first | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 |  |
 | [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |

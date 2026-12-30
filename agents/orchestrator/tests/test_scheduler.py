@@ -28,12 +28,13 @@ YES = {"date": "2027-01-05", "words": "yes, run it"}
 NOW = "2027-01-05T10:00:00Z"
 PAST_YES = {"date": "2026-12-01", "words": "yes, run it"}  # for run_job.py, which reads the machine's own clock
 SPENDING = {"approved": True, "approved_on": "2027-01-05", "owner_words": "yes, up to the first mark", "allowance_checked": "read from the account's page",
-            "marks": [1000000]}
+            "marks": [1000000], "covers": {"kinds": list(REAL["job_kinds"]), "machines": 18, "until": "2027-02-01T00:00:00Z"}}
 COMMANDS = {"unit-tests": ["make", "check", "-j4"], "story-check": ["uv", "run", "tests/play/story_check.py", "-j", "4"],
             "smoke": ["uv", "run", "tests/play/smoke.py", "-j", "4"], "targeted-play": ["agents/players/fleet.sh", "play", "JOB=one-fire"],
             "sim-share": ["uv", "run", "agents/sim/sim.py", "-j", "4"], "fleet-share": ["agents/players/fleet.sh", "play", "JOB=r6-fire"],
             "picture-sheets": ["uv", "run", "tests/play/screens.py", "tests/play/results/sheets"], "research": [], "idle-sim": ["uv", "run", "agents/sim/sim.py", "-j", "4"],
-            "script-check": ["python3", "tests/tools_check.py"], "build": ["make", "-j4"]}
+            "script-check": ["python3", "tests/tools_check.py"], "build": ["make", "-j4"],
+            "play-checks": ["uv", "run", "tests/play/check_play.py"], "fleet-check": ["agents/players/fleet.sh", "check"]}
 
 
 def results(name: str, round_id: str = "r6") -> list[str]:
@@ -67,6 +68,13 @@ def approved(**pool) -> dict:
     return settings
 
 
+def unapproved() -> dict:
+    """The real settings with no spending approval. In memory only."""
+    settings = copy.deepcopy(REAL)
+    settings["spending"] = {"approved": False, "marks": []}
+    return settings
+
+
 def queue_of(settings: dict, *jobs: dict) -> scheduler.Queue:
     queue = scheduler.Queue({"jobs": []}, settings)
     queue.add(list(jobs), "2027-01-05T09:00:00Z")
@@ -82,11 +90,11 @@ def short(orders: list[str]) -> list[str]:
     return out
 
 
-class AsThingsAre(unittest.TestCase):
-    """With agents/config/resources.yaml as it is in the repository: nothing that costs tokens is ever planned."""
+class Unapproved(unittest.TestCase):
+    """With no spending approval recorded: nothing that costs tokens is ever planned."""
 
     def test_only_free_work_on_this_machine_is_planned(self) -> None:
-        queue = queue_of(REAL, job("fleet", "fleet-share"), job("sim-pool", "sim-share"), job("story-pool", "story-check"), job("idle", "idle-sim"),
+        queue = queue_of(unapproved(), job("fleet", "fleet-share"), job("sim-pool", "sim-share"), job("story-pool", "story-check"), job("idle", "idle-sim"),
                          job("one-game", "targeted-play", "here"), job("sim-here", "sim-share", "here"), job("sim-no-yes", "sim-share", "here", yes=False),
                          job("tests", "unit-tests", "here", yes=False), job("thinking", "research"))
         orders = queue.plan(NOW, record=True)
@@ -102,24 +110,112 @@ class AsThingsAre(unittest.TestCase):
         self.assertFalse(any(order.startswith("START") for order in orders))
 
     def test_a_spending_approval_must_be_whole(self) -> None:
-        self.assertIn("spending.approved is not true", scheduler.spending_ok(REAL, NOW))
+        self.assertIn("spending.approved is not true", scheduler.spending_ok(unapproved(), "fleet-share", NOW))
         for left_out, said in (("approved_on", "no day and no words"), ("owner_words", "no day and no words"), ("allowance_checked", "how the allowance was checked"),
-                               ("marks", "no marks")):
+                               ("marks", "no marks"), ("covers", "does not say what it covers (spending.covers), so it covers nothing")):
             settings = approved()
             del settings["spending"][left_out]
             with self.subTest(left_out=left_out):
-                self.assertIn(said, scheduler.spending_ok(settings, NOW))
+                self.assertIn(said, scheduler.spending_ok(settings, "fleet-share", NOW))
                 self.assertEqual(short(queue_of(settings, job("fleet", "fleet-share")).plan(NOW)), ["HELD fleet"])
         late = approved()
         late["spending"]["approved_on"] = "2027-01-06"  # dated tomorrow
-        self.assertIn("no day and no words", scheduler.spending_ok(late, NOW))
-        self.assertEqual(scheduler.spending_ok(approved(), NOW), "")
+        self.assertIn("no day and no words", scheduler.spending_ok(late, "fleet-share", NOW))
+        self.assertEqual(scheduler.spending_ok(approved(), "fleet-share", NOW), "")
 
     def test_a_yes_must_be_dated_and_not_after_today(self) -> None:
         queue = queue_of(approved(), job("a", "sim-share", owner_yes={"date": "2027-01-06", "words": "yes"}), job("b", "sim-share", yes=False), job("c", "sim-share"))
         self.assertEqual(short(queue.plan(NOW)), ["HELD a", "HELD b", "START 3 c"])
         with self.assertRaisesRegex(scheduler.No, "its owner_yes is not a day and the owner's words"):
             queue.add([job("d", "sim-share", owner_yes={"date": "soon", "words": "yes"})], NOW)
+
+
+class AsRecorded(unittest.TestCase):
+    """The owner's approval as agents/config/resources.yaml has it: script-only checks, five machines, until Dec 31
+    19:00 UTC. A new approval changes these."""
+    AT, LAST, AFTER = "2026-12-30T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
+    COVERED = ("script-check", "build", "unit-tests", "smoke", "play-checks", "story-check")
+
+    def job(self, name: str, kind: str, where: str = "pool") -> dict:
+        return job(name, kind, where, owner_yes={"date": "2026-12-30", "words": "yes, run it"})
+
+    def test_a_covered_kind_runs_on_a_pool_slot_until_the_last_moment(self) -> None:
+        for kind in self.COVERED:
+            with self.subTest(kind=kind):
+                queue = queue_of(REAL, self.job("one", kind))
+                slot = 3 if kind == "build" else 1  # a build shares the simulator's run folders, so it takes no test slot
+                for now in (self.AT, self.LAST):
+                    self.assertEqual(short(queue.plan(now)), [f"START {slot} one"])
+                (held,) = queue.plan(self.AFTER)
+                self.assertEqual(held, f"HELD: one ({kind}): the spending approval covers jobs until {self.LAST}, and it is {self.AFTER} (spending.covers.until).")
+                queue.plan(self.AT, record=True)
+                with self.assertRaisesRegex(scheduler.No, "one may not start: the spending approval covers jobs until"):
+                    queue.event("started", "one", self.AFTER)  # planned in time, started too late
+                self.assertEqual(queue.event("started", "one", self.LAST), f"started on slot {slot}")
+
+    def test_a_sixth_machine(self) -> None:
+        jobs = [self.job(f"story-{letter}", "story-check") for letter in "abcdef"]
+        most = "HELD: story-f (story-check): the spending approval covers 5 machines at once, and 5 pool slots are in use (spending.covers.machines)."
+        queue = queue_of(REAL, *jobs)
+        for record in (False, True):  # a dry run counts what it would give, too
+            with self.subTest(record=record):
+                orders = queue.plan(self.AT, record=record)
+                self.assertEqual(short(orders), [f"START {n} story-{letter}" for n, letter in enumerate("abcde", 1)] + ["HELD story-f"])
+                self.assertEqual(orders[-1], most)
+        self.assertEqual(queue.plan(self.AT, record=True), [most])
+        queue.event("started", "story-a", self.AT)  # the five that have their slots start
+        queue.event("done", "story-a", self.AT, session_ended=True)
+        self.assertEqual(short(queue.plan(self.AT, record=True)), ["START 1 story-f"])
+        queue = queue_of(REAL, *jobs)
+        queue.plan(self.AT, record=True)
+        queue.job("story-f").update(state="assigned", slot=6)  # a sixth slot written in by hand starts nothing either
+        with self.assertRaisesRegex(scheduler.No, "story-f may not start: the spending approval covers 5 machines at once"):
+            queue.event("started", "story-f", self.AT)
+
+    def test_a_kind_it_does_not_name(self) -> None:
+        for kind in ("sim-share", "idle-sim", "fleet-share", "targeted-play", "fleet-check", "picture-sheets", "research"):
+            settings = copy.deepcopy(REAL)
+            settings["pool"]["idle_simulator_allowed"] = True  # so that only the approval holds the idle work
+            with self.subTest(kind=kind):
+                queue = queue_of(settings, self.job("one", kind))
+                (held,) = queue.plan(self.AT, record=True)
+                self.assertEqual(held, f"HELD: one ({kind}): the spending approval does not cover {kind} jobs: it covers {', '.join(self.COVERED)} (spending.covers.kinds).")
+                self.assertEqual(queue.busy_slots(), {})
+        (held,) = queue_of(REAL, self.job("one", "idle-sim")).plan(self.AT)
+        self.assertIn("idle simulator work is not allowed yet (pool.idle_simulator_allowed)", held)  # and as the settings are, this first
+
+    def test_every_job_still_needs_its_own_dated_yes(self) -> None:
+        queue = queue_of(REAL, job("one", "story-check", yes=False))
+        self.assertEqual(queue.plan(self.AT), ["HELD: one (story-check): it costs tokens (a cloud slot or model sessions) and has no dated yes of the owner."])
+
+    def test_an_approval_without_covers_holds_everything(self) -> None:
+        settings = copy.deepcopy(REAL)
+        del settings["spending"]["covers"]
+        self.assertEqual(scheduler.settings_fault(settings), "")
+        queue = queue_of(settings, *(self.job(f"one-{n}", kind) for n, kind in enumerate(self.COVERED)))
+        orders = queue.plan(self.AT, record=True)
+        self.assertEqual(sorted(short(orders)), [f"HELD one-{n}" for n in range(len(self.COVERED))])
+        for order in orders:
+            self.assertIn("the spending approval does not say what it covers (spending.covers), so it covers nothing", order)
+
+    def test_a_covers_that_is_not_whole_is_a_settings_fault(self) -> None:
+        for change, why in (({"kinds": ["story-check", "mining"]}, "covers a kind of job that job_kinds does not have: mining (spending.covers.kinds)"),
+                            ({"kinds": []}, "names no kinds of job"), ({"kinds": "story-check"}, "names no kinds of job"), ({"kinds": None}, "names no kinds of job"),
+                            ({"machines": None}, "no number of machines at once"), ({"machines": "5"}, "no number of machines at once"),
+                            ({"machines": True}, "no number of machines at once"), ({"machines": 0}, "no number of machines at once"),
+                            ({"until": None}, "no last moment"), ({"until": "2026-12-31"}, "no last moment"), ({"until": "2026-12-31T19:00:00"}, "no last moment"),
+                            ({"until": "2026-13-31T19:00:00Z"}, "no last moment"), ({"until": "soon"}, "no last moment")):
+            settings = copy.deepcopy(REAL)
+            settings["spending"]["covers"].update(change)
+            with self.subTest(change=change):
+                self.assertIn(why, scheduler.settings_fault(settings))
+                if "mining" not in str(change):  # job_auth.py reads dev's copy without settings_fault: it must refuse it too
+                    self.assertIn(why, scheduler.spending_ok(settings, "story-check", self.AT))
+                with self.assertRaisesRegex(scheduler.No, re.escape(why)):
+                    scheduler.Queue({"jobs": []}, settings)
+        settings = copy.deepcopy(REAL)
+        settings["spending"]["covers"] = "everything"
+        self.assertIn("does not say what it covers", scheduler.settings_fault(settings))
 
 
 class Order(unittest.TestCase):
@@ -377,7 +473,7 @@ class ByHand(unittest.TestCase):
         self.assertEqual(scheduler.settings_fault(REAL), "")
 
     def test_a_yes_written_in_by_hand_still_needs_the_spending_approval(self) -> None:
-        queue = queue_of(REAL, job("fleet", "fleet-share", yes=False))
+        queue = queue_of(unapproved(), job("fleet", "fleet-share", yes=False))
         queue.job("fleet")["owner_yes"] = dict(YES)
         self.assertEqual(short(queue.plan(NOW, record=True)), ["HELD fleet"])
         queue.job("fleet").update(state="assigned", slot=5)  # and a slot written in by hand starts nothing either
@@ -487,7 +583,8 @@ class CommandLine(unittest.TestCase):
         self.assertEqual(self.tool("add", str(plan), "--now", NOW).stdout, "3 jobs: 3 waiting, 0 assigned, 0 running, 0 done, 0 stopped\n")
         before = self.queue.read_bytes()
         dry = self.tool("plan", "--dry-run", "--now", NOW)
-        self.assertIn("HELD: fleet (fleet-share): no spending approval is recorded in agents/config/resources.yaml (spending.approved is not true).", dry.stdout.splitlines())
+        self.assertIn("HELD: fleet (fleet-share): the spending approval does not cover fleet-share jobs: it covers script-check, build, unit-tests, smoke, play-checks, "
+                      "story-check (spending.covers.kinds).", dry.stdout.splitlines())
         self.assertEqual(len(dry.stdout.splitlines()), 4)
         self.assertEqual(dry.stdout.splitlines()[-1], "dry run: nothing was recorded, and nothing was started")
         self.assertIn("RUN HERE: tests (unit-tests): `python3 agents/orchestrator/run_job.py tests --here`.", dry.stdout)
@@ -547,17 +644,24 @@ class Authorize(unittest.TestCase):
         self.file.parent.mkdir(parents=True)
         self.file.write_text('{"jobs": []}\n')
 
-    def authorize(self, settings: dict, pairs: list[str] | None = None, **changed) -> dict:
+    def authorize(self, settings: dict, pairs: list[str] | None = None, **changed) -> dict:  # at NOW
         words = {"job_id": "r6-fire-water", "branch": "claude/slot-3", "date": "2027-01-05", "words": "yes, the two types", "expires": "2027-01-08", **changed}
-        return scheduler.authorize(pairs=self.SETTINGS if pairs is None else pairs, settings=settings, today="2027-01-05", root=self.root, **words)
+        return scheduler.authorize(pairs=self.SETTINGS if pairs is None else pairs, settings=settings, now=NOW, root=self.root, **words)
 
     def test_not_without_the_spending_approval(self) -> None:
         with self.assertRaisesRegex(scheduler.No, "no spending approval is recorded"):
+            self.authorize(unapproved())
+        with self.assertRaisesRegex(scheduler.No, "the spending approval does not cover targeted-play jobs"):
             self.authorize(REAL)
+        one = approved()
+        one["spending"]["covers"] = {**SPENDING["covers"], "kinds": ["targeted-play"]}  # a play job may be either kind: both are asked
+        with self.assertRaisesRegex(scheduler.No, "the spending approval does not cover fleet-share jobs"):
+            self.authorize(one)
         self.assertEqual(self.file.read_text(), '{"jobs": []}\n')
         refused = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "authorize", "r6", "--branch", "b", "--date", "2026-12-29", "--words", "yes",
                                   "--expires", "2026-12-30", *self.SETTINGS], capture_output=True, text=True)
-        self.assertEqual((refused.returncode, refused.stderr[:38]), (1, "refused: no spending approval is recorded"[:38]))
+        self.assertEqual(refused.returncode, 1)
+        self.assertIn("refused: the spending approval does not cover targeted-play jobs", refused.stderr)
 
     def test_a_job_the_play_line_accepts(self) -> None:
         made = self.authorize(approved())
@@ -593,7 +697,8 @@ class RunJob(unittest.TestCase):
         for name in ("run_job.py", "scheduler.py", "locks.py", "conf.py", "job_auth.py"):
             self.write(f"agents/orchestrator/{name}", (HERE.parent / name).read_text())
         settings = (REPO / "agents/config/resources.yaml").read_text()
-        self.assertEqual(settings.count("  approved: false"), 1)
+        settings, found = re.subn(r"(?ms)^spending:\n.*?(?=^machine:)", "spending:\n  approved: false\n  marks: []\n", settings)  # none yet
+        self.assertEqual(found, 1)
         self.write("agents/config/resources.yaml", settings)
         self.write("tests/tools_check.py", "import pathlib, sys\npathlib.Path('agents/runs').mkdir(exist_ok=True)\npathlib.Path('agents/runs/ran.txt').write_text('ran' + ' '.join(sys.argv[1:]))\n")
         self.write("tests/docs_check.py", "import sys\nsys.exit(5)\n")
@@ -718,7 +823,7 @@ class RunJob(unittest.TestCase):
         self.save("the queue")
         self.refused("no spending approval is recorded in agents/config/resources.yaml", "tools", "--slot", "3")  # as the settings are
         settings = (self.work / "agents/config/resources.yaml").read_text().replace(
-            "  approved: false", '  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "made up"\n  allowance_checked: "made up"').replace("  marks: []", "  marks: [1000000]")
+            "  approved: false", '  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "made up"\n  allowance_checked: "made up"\n  covers:\n    kinds: [script-check, targeted-play]\n    machines: 5\n    until: "2099-01-01T00:00:00Z"').replace("  marks: []", "  marks: [1000000]")
         self.write("agents/config/resources.yaml", settings)
         self.commit = self.save("a made-up spending approval")
         self.queue(dict(assigned, commit=self.commit), self.job("unassigned", where="pool", owner_yes=dict(PAST_YES), commit=self.commit))
@@ -773,7 +878,7 @@ class RunJob(unittest.TestCase):
     def test_a_players_job_is_not_over_while_its_players_run(self) -> None:
         """The players' launcher returns at once. The job is done, its record written and its lock free only when the games have ended."""
         settings = (self.work / "agents/config/resources.yaml").read_text().replace(
-            "  approved: false", '  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "made up"\n  allowance_checked: "made up"').replace(
+            "  approved: false", '  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "made up"\n  allowance_checked: "made up"\n  covers:\n    kinds: [script-check, targeted-play]\n    machines: 5\n    until: "2099-01-01T00:00:00Z"').replace(
             "  marks: []", "  marks: [1000000]").replace("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
         self.write("agents/config/resources.yaml", settings)
         self.write("agents/players/playthrough.py", "import sys, time\nopen('agents/runs/playing.txt', 'w').write('playing')\ntime.sleep(float(sys.argv[-1]))\n")

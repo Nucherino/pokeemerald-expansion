@@ -29,6 +29,9 @@ what the script cannot see is a hand that sets a running job's state to done:
   yes, and one that does not run here or has model sessions also the recorded spending approval; without them it
   is held, with the reason, and never planned. A yes in the queue is the orchestrator's record of the owner's
   words: the script cannot know who said them, it has no last day, and it is not tied to the job's command;
+- the spending approval covers only what its `covers` names: kinds of job, a number of pool slots at once and a
+  last moment. A job of another kind, one slot more, or a job planned or started after that moment is held, with
+  the limit. An approval without `covers` covers nothing. A job that runs already is not stopped by it;
 - idle simulator work: only when `idle_simulator_allowed` is true, on at most `idle_simulator_slots` slots, after
   everything else that waits has been placed;
 - the same work is queued once: a job with the key of another (compared without case and spaces), or with the
@@ -104,9 +107,9 @@ def dated_yes(yes, today: str) -> bool:
     return job_auth.dated_yes(yes, today)
 
 
-def spending_ok(settings: dict, today: str) -> str:
-    """'' when the owner's spending approval is recorded in full; otherwise what is missing."""
-    return job_auth.spending_fault(settings, today)
+def spending_ok(settings: dict, kind: str, now: str) -> str:
+    """'' when the owner's spending approval is recorded in full and covers a job of this kind at this moment."""
+    return job_auth.spending_fault(settings, kind, moment(now))
 
 
 def plain(text) -> str:
@@ -156,6 +159,9 @@ def settings_fault(settings) -> str:
                 re.compile(entry["rest"])
             except (re.error, RecursionError, OverflowError):
                 return f"{where}: the kind {name} has a rest that is not a pattern: {entry['rest'][:60]}"
+    spending = settings.get("spending")
+    if isinstance(spending, dict) and spending.get("covers") is not None and job_auth.covers_fault(spending["covers"], kinds):
+        return f"{where}: {job_auth.covers_fault(spending['covers'], kinds)}"  # without covers it is no fault: it covers nothing
     return ""
 
 
@@ -276,8 +282,9 @@ class Queue:
             return "repeat_on_purpose is true or false"
         return ""
 
-    def held(self, job: dict, now: str) -> str:
-        """Why a whole entry may not be planned or started; '' when it may. Anything that does not run here costs."""
+    def held(self, job: dict, now: str, taken: set | None = None) -> str:
+        """Why a whole entry may not be planned or started; '' when it may. Anything that does not run here costs.
+        `taken`: the pool slots in use, where the plan has given some it did not record; else those the queue names."""
         kind, yes = self.kind(job), dated_yes(job.get("owner_yes"), now)
         paid = job.get("where") != "here" or kind["needs_model"] is not False
         if self.is_idle(job) and self.settings["pool"].get("idle_simulator_allowed") is not True:
@@ -286,8 +293,14 @@ class Queue:
             return "no simulator work without the owner's approval: the job has no dated yes of the owner"
         if paid and not yes:
             return "it costs tokens (a cloud slot or model sessions) and has no dated yes of the owner"
-        if paid and spending_ok(self.settings, now):
-            return spending_ok(self.settings, now)
+        if paid and spending_ok(self.settings, job["kind"], now):
+            return spending_ok(self.settings, job["kind"], now)
+        if job["where"] == "pool":
+            own = {job.get("slot")} if job.get("state") in ("assigned", "running") else set()
+            others = (set(self.busy_slots()) if taken is None else taken) - own
+            most = self.settings["spending"]["covers"]["machines"]
+            if len(others) >= most:
+                return f"the spending approval covers {most} machines at once, and {len(others)} pool slots are in use (spending.covers.machines)"
         return ""
 
     # -- adding ----------------------------------------------------------------------------------------------------
@@ -361,13 +374,14 @@ class Queue:
                 if record:
                     job["ticket_asked"] = True
         busy = self.busy_slots()
+        taken = set(busy)
         free = [slot for slot in range(1, pool["slots"] + 1) if slot not in busy]
         idle_now = sum(1 for job in whole if job["state"] in ("assigned", "running") and self.is_idle(job))
         here_now = [job["id"] for job in whole if job["where"] == "here" and job["state"] == "running"]
         here_next = ""
         waiting = sorted((job for job in whole if job["state"] == "waiting"), key=lambda job: (self.rank(job), self.data["jobs"].index(job)))
         for job in waiting:
-            why = self.held(job, now)
+            why = self.held(job, now, taken)
             if why:
                 orders.append(f"HELD: {job['id']} ({job['kind']}): {why}.")
                 continue
@@ -393,6 +407,7 @@ class Queue:
                 continue
             slot = fits[0]
             free.remove(slot)
+            taken.add(slot)
             idle_now += self.is_idle(job)
             orders.append(f"START: slot {slot} takes {job['id']} ({job['kind']}) at commit {job['commit'][:10]}: a session with the brief "
                           f"agents/orchestrator/WORKER.md and the line `python3 agents/orchestrator/run_job.py {job['id']} --slot {slot}`.")
@@ -496,13 +511,15 @@ def replay(script: dict, settings: dict) -> list[str]:
     return lines + [f"end: {line}" for line in queue.status()]
 
 
-def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pairs: list[str], settings: dict, today: str, root: Path = REPO) -> dict:
+def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pairs: list[str], settings: dict, now: str, root: Path = REPO) -> dict:
     """A play job for `fleet.sh play JOB=ID`, of this checkout's commit and ROM, checked as job_auth.py will check
     it, and written into this checkout's authorized_jobs.json. It reaches a machine only when the orchestrator
-    pushes that file to `dev`, and it starts players there only while `dev` also records the spending approval.
-    The tool cannot know that the owner said the words: the orchestrator answers for that."""
-    if spending_ok(settings, today):
-        raise No(spending_ok(settings, today))
+    pushes that file to `dev`, and it starts players there only while `dev` also records a spending approval that
+    covers players. The tool cannot know that the owner said the words: the orchestrator answers for that."""
+    when = moment(now)
+    if job_auth.play_fault(settings, when):
+        raise No(job_auth.play_fault(settings, when))
+    today = when.strftime("%Y-%m-%d")
     rom = root / "app/pokeemerald.gba"
     if not rom.is_file():
         raise No("there is no built ROM here")
@@ -571,9 +588,9 @@ def main(arguments: list[str] | None = None) -> int:
             return 0
         now = text_of(moment(args.now)) if getattr(args, "now", None) else now_text()
         if args.word == "authorize":
-            job = authorize(args.id, args.branch, args.date, args.words, args.expires, args.settings, settings, now[:10])
+            job = authorize(args.id, args.branch, args.date, args.words, args.expires, args.settings, settings, now)
             print(f"{job['id']}: {job['games']} games on the branch {job['branch']} until {job['expires']}, written into {job_auth.FILE}. "
-                  f"It can start only once that file is on `dev`, and only while `dev` records the spending approval.")
+                  f"It can start only once that file is on `dev`, and only while `dev` records a spending approval that covers players.")
             return 0
         if args.word == "status" or (args.word == "plan" and args.dry_run):
             queue = Queue(load(args.queue), settings)

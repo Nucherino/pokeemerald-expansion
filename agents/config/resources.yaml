@@ -3,16 +3,27 @@
 # emulators, the minutes, the retries and the commands; `cores` is a note for whoever plans, and no script reads it.
 # An emulator count is what a kind is counted with: the commands' patterns hold a tool's -j to it. Nothing here
 # starts anything. The owner decides the slots, what idle machines may do and what may be spent (decision D1).
-as_of: "2026-12-29"
+as_of: "2026-12-30"
 pool:
   slots: 18                       # cloud sessions a round may use at once (the owner's number)
   orchestrator_counts: unknown    # whether the orchestrator's own session is one of the sessions an account runs at once: not recorded
   test_slots: 2                   # pool slots that simulation never takes. On this machine a queued test still waits for a queued simulation that runs
   idle_simulator_slots: 2         # at most this many slots for approved idle simulator work (the owner, Dec 29)
   idle_simulator_allowed: false   # none starts before the owner approves a list of such work and what it may spend
+# The owner's spending approval (O2 and O16 in agents/results/audit-dec30/ledger.md). It covers what `covers` names and
+# nothing else: the scripts hold a job of any other kind or after `until`, and without `covers` it covers nothing.
+# `machines` is counted by the queue alone, within one queue file; the play line's check (job_auth.py) counts none.
+# No job starts by it alone: each still needs its own dated yes in the queue.
 spending:
-  approved: false                 # no spending approval is recorded: no job that costs tokens may be planned as started
-  marks: []                       # weighted tokens at which the orchestrator stops and asks; empty until the owner names them
+  approved: true
+  approved_on: "2026-12-30"
+  owner_words: "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings. | Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed."
+  allowance_checked: "not read by the session: the owner reads /usage at each mark; the session reports only that the weekly window is allowed and resets Dec 31 19:00 UTC"
+  marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
+  covers:
+    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check]   # script-only checks: no players, no simulator
+    machines: 5                   # pool slots at once
+    until: "2026-12-31T19:00:00Z"
 machine:
   cores: 4
   emulators: 4                    # at once on one machine, every checkout and worktree counted together

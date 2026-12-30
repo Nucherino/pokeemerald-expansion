@@ -11,6 +11,8 @@ of this holds:
 - the branch `dev` records the owner's spending approval in agents/config/resources.yaml, in full: `approved: true`,
   its day (not after today), the owner's words, how the allowance was checked, and the marks at which to stop and
   ask. Read from `dev` as GitHub has it, like the list; this checkout's own copy of that file is not read;
+- that approval covers, at this moment, both kinds of job that start players (PLAY_KINDS): it names them in
+  `covers.kinds`, and its `covers.until` has not passed. An approval without `covers` covers nothing;
 - it is of kind `play`, in state `authorized`, with the owner's yes: its date (not after today) and its words;
 - today (UTC) is not after its `expires`, which is at most MOST_DAYS after the yes;
 - this checkout is on the job's `branch`. That ties a job to a branch's name, not to a machine: a second clone
@@ -54,6 +56,7 @@ REF = "refs/job-auth/dev"  # where the fetched copy is kept, apart from every br
 RESOURCES = "agents/config/resources.yaml"
 SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim", "agents/orchestrator/job_auth.py", "agents/orchestrator/conf.py"]
 MOST_DAYS = 7  # a yes is good for a week at most
+PLAY_KINDS = ("targeted-play", "fleet-share")  # the kinds of job that start players: a play line may be either
 TYPES = ("NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK "
          "FAIRY").split()
 # The settings of a play line, in the order they are printed, each with what its value may be. No value can hold a
@@ -75,6 +78,7 @@ RULES = {
 REQUIRED = ["TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "HOLD_FIVE", "HOLD_WEEK", "TRAVEL", "INTERVIEW"]
 SHA = r"[0-9a-f]{40}"
 DATE = r"20\d\d-\d\d-\d\d"
+TIME = DATE + r"T\d\d:\d\d:\d\dZ"
 
 
 class No(Exception):
@@ -94,27 +98,67 @@ def dated_yes(yes, today: str) -> bool:
             and isinstance(yes.get("words"), str) and bool(yes["words"].strip()))
 
 
-def spending_fault(settings, today: str) -> str:
-    """'' when the owner's spending approval is recorded in full; otherwise what is missing."""
+def moment_of(text) -> datetime.datetime | None:
+    """The moment a text like 2026-12-31T19:00:00Z names, or None."""
+    try:
+        return datetime.datetime.fromisoformat(text[:-1] + "+00:00") if isinstance(text, str) and re.fullmatch(TIME, text) else None
+    except ValueError:
+        return None
+
+
+def covers_fault(covers, known=None) -> str:
+    """'' when spending.covers is whole: kinds of job (each one of `known`, when that is given), a number of pool slots
+    and a last moment."""
+    if not isinstance(covers, dict):
+        return "the spending approval does not say what it covers (spending.covers), so it covers nothing"
+    kinds = covers.get("kinds")
+    if not isinstance(kinds, list) or not kinds or not all(isinstance(kind, str) for kind in kinds):
+        return "the spending approval names no kinds of job (spending.covers.kinds)"
+    unknown = [kind for kind in kinds if known is not None and kind not in known]
+    if unknown:
+        return f"the spending approval covers a kind of job that job_kinds does not have: {unknown[0]} (spending.covers.kinds)"
+    if type(covers.get("machines")) is not int or covers["machines"] < 1:
+        return "the spending approval has no number of machines at once (spending.covers.machines)"
+    if moment_of(covers.get("until")) is None:
+        return "the spending approval has no last moment like 2026-12-31T19:00:00Z (spending.covers.until)"
+    return ""
+
+
+def spending_fault(settings, kind: str, when: datetime.datetime) -> str:
+    """'' when the owner's spending approval is recorded in full and covers a job of this kind at this moment;
+    otherwise what is missing, or what of the job is outside it. How many machines it covers is the queue's to count."""
     s = settings.get("spending") if isinstance(settings, dict) else None
     if not isinstance(s, dict) or s.get("approved") is not True:
         return f"no spending approval is recorded in {RESOURCES} (spending.approved is not true)"
-    if not dated_yes({"date": s.get("approved_on"), "words": s.get("owner_words")}, today):
+    when = when.astimezone(datetime.timezone.utc)
+    if not dated_yes({"date": s.get("approved_on"), "words": s.get("owner_words")}, when.strftime("%Y-%m-%d")):
         return "the spending approval has no day and no words of the owner (spending.approved_on, spending.owner_words)"
     if not isinstance(s.get("allowance_checked"), str) or not s["allowance_checked"].strip():
         return "the spending approval does not say how the allowance was checked (spending.allowance_checked)"
     if not isinstance(s.get("marks"), list) or not s["marks"] or not all(type(mark) is int and mark > 0 for mark in s["marks"]):
         return "the spending approval has no marks at which to stop and ask (spending.marks)"
+    covers = s.get("covers")
+    if covers_fault(covers):
+        return covers_fault(covers)
+    if kind not in covers["kinds"]:
+        return f"the spending approval does not cover {kind} jobs: it covers {', '.join(covers['kinds'])} (spending.covers.kinds)"
+    if when > moment_of(covers["until"]):
+        return f"the spending approval covers jobs until {covers['until']}, and it is {when:%Y-%m-%dT%H:%M:%SZ} (spending.covers.until)"
     return ""
 
 
-def spending_on_dev(today: str) -> None:
-    """No, unless `dev` (as fetched just before, by jobs_on_dev) records the spending approval in full."""
+def play_fault(settings, when: datetime.datetime) -> str:
+    """'' when the spending approval covers players at this moment: every kind of job that starts them."""
+    return next(filter(None, (spending_fault(settings, kind, when) for kind in PLAY_KINDS)), "")
+
+
+def spending_on_dev(when: datetime.datetime) -> None:
+    """No, unless `dev` (as fetched just before, by jobs_on_dev) records a spending approval that covers players now."""
     shown = git("show", f"{REF}:{RESOURCES}")
     if shown.returncode:
         raise No(f"`{BRANCH}` has no {RESOURCES}, so no spending approval is recorded")
     try:
-        why = spending_fault(conf.loads(shown.stdout, RESOURCES), today)
+        why = play_fault(conf.loads(shown.stdout, RESOURCES), when)
     except (ValueError, TypeError, RecursionError):
         raise No(f"{RESOURCES} on `{BRANCH}` cannot be read, so no spending approval is recorded") from None
     if why:
@@ -216,24 +260,25 @@ def this_checkout(job: dict) -> None:
         raise No("the ROM built here is not the job's ROM")
 
 
-def authorized(job_id: str, today: str) -> dict:
+def authorized(job_id: str, when: datetime.datetime) -> dict:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", job_id):
         raise No("a job's name is letters, digits, '.', '_' and '-'")
     found = [job for job in jobs_on_dev() if job.get("id") == job_id]
-    spending_on_dev(today)
+    spending_on_dev(when)
     if len(found) != 1:
         raise No(f"`{BRANCH}` has {len(found)} jobs of that name in {FILE}")
-    settings = settings_of(found[0], today)
+    settings = settings_of(found[0], when.strftime("%Y-%m-%d"))
     this_checkout(found[0])
     return settings
 
 
 if __name__ == "__main__":
-    today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    now = datetime.datetime.now(datetime.timezone.utc)
+    today = now.strftime("%Y-%m-%d")
     words = sys.argv[1:]
     if len(words) == 2 and words[0] == "play":
         try:
-            settings = authorized(words[1], today)
+            settings = authorized(words[1], now)
         except No as why:
             print(f"no players for job {words[1]!r}: {why}")
             sys.exit(3)
@@ -244,7 +289,7 @@ if __name__ == "__main__":
         except No as why:
             sys.exit(f"{why}")
         try:
-            spending_on_dev(today)
+            spending_on_dev(now)
             spending = ""
         except No as why:
             spending = str(why)

@@ -3,7 +3,7 @@ id: TLS-108
 team: tools
 owner_team: engineering
 title: The spending approval says what it covers, and the scripts hold to it
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/ledger.md, section 4, O2 and O16; agents/co
 depends_on: -
 paths: agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, agents/orchestrator/tests/lost-slot.json, agents/orchestrator/tests/test_locks.py
 assignee: coder-2
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -66,3 +66,7 @@ job it does not name, a sixth machine, a job after its last moment, and so every
 - 2026-12-30, orchestrator: approved to implementing.
 - 2026-12-30, orchestrator: paths set to 'agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, agents/orchestrator/tests/lost-slot.json, agents/orchestrator/tests/test_locks.py' (it was 'agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py').
 - 2026-12-30, code-reviewer: built in its own worktree (commit e98a21c9): spending.covers (kinds, machines, until) recorded and enforced by the queue and by job_auth.py. Review of e98a21c9: FIX. The code holds (five breakages each turned a test red; odd inputs all hold the job); must fix, both in test files outside the ticket's first paths: the replay file lost-slot.json has a made-up approval without covers, so its jobs are all held now, and test_locks.py line 515 still asserts that nothing is approved. Should fix: three sentences of docs/WORKFLOWS.md and docs/HANDOFF.md. Note: the five-machine limit is counted within one queue file. The paths are widened by the two test files, and a coder that did not build the ticket makes the two edits
+- 2026-12-30, code-reviewer: built in its own worktree (e98a21c9): spending.covers (kinds of job, pool slots at once, a last moment) in resources.yaml; job_auth.py and scheduler.py hold a job of another kind, a sixth slot and a job after the last moment, and the play line refuses unless both kinds that start players are covered; the approval of Dec 30 is recorded as the owner gave it (O2, O16). Review: FIX: the replay's made-up approval had no covers (its 35 lines became 49), one assertion of test_locks.py still said nothing is approved, and a comment said more than the code does. A first fixer was stopped by the orchestrator: both files were outside the ticket's paths; the paths were widened. Fixed by a second coder (54758bf2). Second review: ACCEPT: the replay prints the same 35 lines as before the ticket; the locks test fails when a players' or simulator kind is added to covers, when machines is 6 and when until is moved; switching off the machine count or the until check turns tests red. Notes kept: the five machines are counted within one queue file, and the play line counts none. Isolated folder run: 228 tests, 1 failure (the players-job timing test, which fails on the base commit too while the story check runs: TLS-127)
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.

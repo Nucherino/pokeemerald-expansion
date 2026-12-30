@@ -139,7 +139,8 @@ class Fleet(Folder):
         return subprocess.run(["sh", self.script, *words], capture_output=True, text=True, env=env, timeout=60)
 
     SPENDING = ('spending:\n  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "yes, up to the first mark"\n'
-                '  allowance_checked: "read from the account page"\n  marks: [5000000]\n')
+                '  allowance_checked: "read from the account page"\n  marks: [5000000]\n'
+                '  covers:\n    kinds: [targeted-play, fleet-share]\n    machines: 1\n    until: "2099-01-01T00:00:00Z"\n')
 
     def authorize(self, spending: str | None = SPENDING, **changes) -> dict:
         """This folder as a checkout with a built ROM, and a GitHub stand-in whose `dev` records the spending approval
@@ -272,6 +273,12 @@ class Fleet(Folder):
                               (ok.replace('"read from the account page"', '" "'), "does not say how the allowance was checked"),
                               (ok.replace("[5000000]", "[]"), "no marks at which to stop and ask"),
                               (ok.replace("[5000000]", "[0]"), "no marks at which to stop and ask"),
+                              (ok.split("  covers:")[0], "does not say what it covers"),
+                              (ok.replace("[targeted-play, fleet-share]", "[story-check]"), "does not cover targeted-play jobs"),
+                              (ok.replace("[targeted-play, fleet-share]", "[targeted-play]"), "does not cover fleet-share jobs"),
+                              (ok.replace("2099-01-01T00:00:00Z", "2026-12-02T00:00:00Z"), "covers jobs until 2026-12-02T00:00:00Z"),
+                              (ok.replace("machines: 1", "machines: many"), "no number of machines at once"),
+                              ((REPO / "agents/config/resources.yaml").read_text(), "does not cover targeted-play jobs"),  # as recorded
                               ("spending: [approved\n", "cannot be read")):
             with self.subTest(spending=spending):
                 for left in ("origin.git", ".git", "agents/orchestrator/authorized_jobs.json", "agents/config/resources.yaml"):

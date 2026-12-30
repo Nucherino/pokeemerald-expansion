@@ -25,6 +25,11 @@ done, and commit it with the work. The repository is public: no names, addresses
   play parts of the story check until Dec 31, 19:00 UTC, the first one as a test. One fresh session may start
   every seat once and ask which tools it is offered (TLS-142). Not approved: a simulator job (its exact request
   comes later) and players.
+- **The spending approval (TLS-108).** On the audit's branch `spending.approved` is true and covers script-only
+  check jobs only, on at most five machines, until Dec 31 19:00 UTC, with marks at 150, 300 and 450 million
+  weighted tokens, where the orchestrator stops and asks. The queue holds everything else, players and simulator
+  included, and the play line refuses because the approval does not cover players. The five are counted within one
+  queue file, and each job still needs its own dated yes. On `dev` it is still false until the first landing.
 - **Next.** The story check in parts (TLS-112, TLS-113, TLS-114), the first landing on `dev` with one whole run of
   the 19 checks on this machine, the check machines, then the registry of teams and the two sets of documents.
 
