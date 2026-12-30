@@ -16,6 +16,9 @@ tiers: [quick, build, play]
 # fail: a line no passing run prints. equal: two numbers in one line that must be the same (12/12 passed).
 # needs_rom: it plays or reads the built ROM. The check named build runs before it, and its record counts only when it
 # names the same ROM as the build's record for the commit.
+# parts: the plain words the command can be run with, in the order they are shared out (pre_push.py --only NAME --part
+# K/N). The whole check runs without them and plays them all; with `equal`, the number counted must be theirs. A push
+# that adds or changes parts needs the whole check once.
 checks:
   docs:
     tier: quick
@@ -130,6 +133,7 @@ checks:
     tier: play
     kind: story-check
     command: [uv, run, tests/play/story_check.py, "-j", "4"]
+    parts: [BUG, DARK, DRAGON, ELECTRIC, FAIRY, FIGHTING, FIRE, FLYING, GHOST, GRASS, GROUND, ICE, NORMAL, POISON, PSYCHIC, ROCK, STEEL, WATER]
     pass: "[0-9]+/[0-9]+ types clean"
     equal: "([0-9]+)/([0-9]+) types clean"
     fail: "FAIL"

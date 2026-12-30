@@ -6,6 +6,7 @@ made-up checks and a made-up origin. No real check is run and nothing is pushed 
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -62,7 +63,8 @@ rules:
 SAY = '''import os, pathlib, sys
 name = sys.argv[1]
 says = pathlib.Path(f"src/{name}.says")
-print(says.read_text() if says.exists() else {"lint": "lint: 0 faults", "units": "units ok", "play": "3/3 passed", "build": "built", "rom-play": "played the ROM"}[name])
+print(says.read_text() if says.exists() else {"lint": "lint: 0 faults", "units": "units ok", "play": "3/3 passed", "build": "built", "rom-play": "played the ROM",
+      "long": f"{len(sys.argv[2:]) or 5}/{len(sys.argv[2:]) or 5} clean"}[name])
 if name == "build":  # the made-up ROM: what src/rom.says holds
     pathlib.Path("app").mkdir(exist_ok=True)
     pathlib.Path("app/pokeemerald.gba").write_text(pathlib.Path("src/rom.says").read_text() if pathlib.Path("src/rom.says").exists() else "rom")
@@ -83,6 +85,16 @@ WITH_ROM = MADE_UP.replace("always: [lint]", '''  build:
     pass: "^played the ROM$"
     needs_rom: true
 always: [lint]''').replace("checks: [units, play]", "checks: [units, play, rom-play]")
+# The table with a check that plays the ROM and can be run in parts; ONE_PIECE is the same table before it names them.
+ONE_PIECE = WITH_ROM.replace("always: [lint]", '''  long:
+    tier: play
+    kind: script-check
+    command: [python3, tests/say.py, long]
+    pass: "[0-9]+/[0-9]+ clean"
+    equal: "([0-9]+)/([0-9]+) clean"
+    needs_rom: true
+always: [lint]''').replace("checks: [units, play, rom-play]", "checks: [units, long]")
+PARTED = ONE_PIECE.replace("tests/say.py, long]\n", "tests/say.py, long]\n    parts: [ONE, TWO, THREE, FOUR, FIVE]\n")
 # The made-up table with guards, and a check of the kind QA got past on Dec 29: its script lists the changes it allows.
 GUARDS = '''guards:
   - name: gate
@@ -162,6 +174,24 @@ class Routing(unittest.TestCase):
                 self.assertEqual(queue.command_fault({"kind": check["kind"], "command": check["command"]}), "")
                 self.assertTrue((REPO / next(word for word in check["command"] if "/" in word)).exists() if name not in ("build", "unit-tests") else True)
 
+    def test_the_story_checks_parts_are_the_types_it_plays(self) -> None:
+        story, queue = TABLE["checks"]["story"], scheduler.Queue({"jobs": []}, conf.load(REPO / "agents/config/resources.yaml"))
+        self.assertEqual(story["parts"], sorted(re.findall(r"\[TYPE_(\w+)\]\s*= TRIALS\(", (REPO / "app/src/monotype/trials.c").read_text())))
+        self.assertEqual([name for name in EVERY if "parts" in TABLE["checks"][name]], ["story"])
+        for k in range(1, 6):  # a part's command is one the check's kind of job may run
+            self.assertEqual(queue.command_fault({"kind": story["kind"], "command": [*story["command"], *pre_push.share(story["parts"], k, 5)]}), "")
+
+    def test_the_shares_are_disjoint_complete_and_even(self) -> None:
+        words = TABLE["checks"]["story"]["parts"]
+        self.assertEqual(len(words), 18)
+        for n in range(1, len(words) + 1):
+            shares = [pre_push.share(words, k, n) for k in range(1, n + 1)]
+            with self.subTest(n=n):
+                self.assertEqual(sorted(word for one in shares for word in one), sorted(words))  # every word once
+                self.assertLessEqual(max(map(len, shares)) - min(map(len, shares)), 1)
+                self.assertTrue(all(one == [word for word in words if word in one] for one in shares))  # in the table's order
+        self.assertEqual(pre_push.share(words, 2, 5), ["DARK", "FIRE", "ICE", "STEEL"])  # the rule itself: a set is made on several machines
+
     def test_the_gate_the_check_scripts_and_the_test_folders_are_guarded(self) -> None:
         for name, paths in (("gate", ["agents/orchestrator/pre_push.py", "agents/orchestrator/conf.py", "agents/orchestrator/locks.py", ".githooks/pre-push", "agents/config/test-routing.yaml"]),
                             ("check-scripts", ["tests/evidence_check.py", "tests/docs_check.py", "agents/tickets/ticket.py", "tests/play/story_check.py"]),
@@ -193,7 +223,9 @@ class Routing(unittest.TestCase):
             for change, why in ((("    pass: \"^lint: 0 faults$\"\n", ""), "does not say which line a passing run prints"), (("checks: [units, play]", "checks: [units, plays]"), "routes to checks it does not define: plays"),
                                 (("    kind: script-check\n    command: [python3, tests/say.py, lint]", "    kind: mining\n    command: [python3, tests/say.py, lint]"), "needs a tier of"),
                                 (("    why: \"the game\"\n", ""), "every rule has paths, checks"), (('equal: "([0-9]+)/([0-9]+) passed"', 'equal: "[0-9]+ passed"'), "`equal` needs two numbers in brackets"),
-                                (('fail: "FAULT"', 'fail: "(FAULT"'), "its `fail` is not a pattern")):
+                                (('fail: "FAULT"', 'fail: "(FAULT"'), "its `fail` is not a pattern"),
+                                *((('    fail: "FAULT"\n', f"    parts: {parts}\n"), "`parts` is a list of plain words, each one once")
+                                  for parts in ("[]", "ONE", "null", "[ONE, ONE]", "[ONE, 2]", '[ONE, "--scenes"]', '["ONE TWO"]', "[ONE, tests/other.py]", '[""]'))):
                 (root / "agents/config/test-routing.yaml").write_text(MADE_UP.replace(*change))
                 with self.subTest(why=why), self.assertRaisesRegex(pre_push.No, why):
                     pre_push.routing(root)
@@ -245,6 +277,9 @@ class Judged(unittest.TestCase):
         self.assertIn("a line no passing run prints: WATER  1 torchic  FAIL: the starter", self.judge("smoke", 0, "WATER  1 torchic  FAIL: the starter\n\n55/55 passed in 9s\n")[1])
         self.assertEqual(self.judge("story", 0, "\n18/18 types clean in 6000s; sheets in tests/play/results/story/\n")[0], "passed")
         self.assertEqual(self.judge("story", 0, "\n17/18 types clean in 6000s\n")[0], "failed")
+        self.assertEqual(self.judge("story", 0, "\n17/17 types clean in 6000s\n"), ("failed", "exit code 0, and it counted 17 where it should have run 18: 17/17 types clean"))
+        four = TABLE["checks"]["story"]["parts"][:4]
+        self.assertEqual([pre_push.judge(TABLE["checks"]["story"], 0, f"\n{said} types clean in 900s\n", four)[0] for said in ("4/4", "3/4", "3/3", "18/18")], ["passed", "failed", "failed", "failed"])
         coloured = "- Tests \x1b[33mKNOWN_FAILING\x1b[0m:   12\n- Tests \x1b[32mPASSED\x1b[0m:          9321\n- Tests \x1b[34mTOTAL\x1b[0m:           9333\n"
         self.assertEqual(self.judge("unit-tests", 0, coloured)[0], "passed")
         self.assertEqual(self.judge("unit-tests", 0, "- Tests \x1b[31mFAILED\x1b[0m:          1    Add TESTS='X'\n" + coloured)[0], "failed")
@@ -398,6 +433,8 @@ class Gate(unittest.TestCase):
                             ({**good, "last_lines": ["all fine"]}, "the lines it holds do not: exit code 0, and its output does not have the line a passing run prints"),
                             ({**good, "last_lines": "lint: 0 faults"}, "the lines it holds do not"),
                             ({k: v for k, v in good.items() if k != "last_lines"}, "the lines it holds do not"),
+                            *(({**good, key: value}, f"lint: its record says passed, and the lines it holds do not read: `{key}` is not a list\n")
+                              for key in ("judged_on", "last_lines") for value in (5, True, None)),
                             ({"check": "lint", "commit": change, "state": "skipped", "by": "orchestrator", "why": "no time"}, "left out without the name of a second party (owner, qa-release)"),
                             ({"check": "lint", "commit": change, "state": "skipped", "by": "owner", "why": " "}, "left out without the name of a second party"),
                             ("[1, 2]", "its record cannot be read"), ("not json", "its record cannot be read")):
@@ -576,6 +613,187 @@ class Gate(unittest.TestCase):
         path.write_text(honest)
         self.commit("the record as it was written")
         self.assertEqual(self.push().returncode, 0)
+
+    def parted_dev(self, table: str = PARTED) -> str:
+        """The made-up dev with a check that has parts, and on top of it a change that needs the check."""
+        self.write("agents/config/test-routing.yaml", table)
+        self.base = self.commit("a table with a long check")
+        self.git("push", "-q", "--no-verify", "origin", "HEAD:dev")
+        self.git("fetch", "-q", "origin")
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        return self.commit("a change to the game")
+
+    def parts(self, n: int) -> None:
+        for k in range(1, n + 1):
+            ran = self.tool("--only", "long", "--part", f"{k}/{n}")
+            self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
+
+    def refusals(self, message: str) -> list[str]:
+        self.commit(message)
+        judged = self.tool("--gate", self.base, "HEAD", "--ref", "refs/heads/dev")
+        lines = [line.removeprefix("no push to refs/heads/dev: ") for line in judged.stderr.splitlines()]
+        self.assertEqual(judged.returncode, 1 if lines else 0)
+        return lines
+
+    def test_a_full_set_of_parts_goes_to_dev(self) -> None:
+        change = self.parted_dev()
+        without = self.tool("--without", "long")
+        self.assertEqual(without.returncode, 0, without.stdout + without.stderr)
+        self.assertEqual([line.split(":")[0] for line in without.stdout.splitlines()[:3]], ["lint", "build", "units"])
+        self.assertIn("3 of 3 checks passed", without.stdout)
+        self.assertEqual(without.stdout.splitlines()[-1], f"long: not run; its parts are still to come: python3 agents/orchestrator/pre_push.py --base {self.base} --only long --part K/N, "
+                         "for each K from 1 to one N (at most 5).")
+        self.assertNotIn("does not name the same parts", without.stdout)
+        folder = self.work / "agents/results/checks" / change
+        self.assertEqual(sorted(path.name for path in folder.iterdir()), ["build.json", "lint.json", "units.json"])
+        self.assertEqual(self.refusals("no part yet"), [f"long: no record for {change[:10]} in the pushed commit (a check without a record has not passed)"])
+        self.parts(2)
+        self.assertEqual({key: self.record(change, "long.part-2-of-2")[key] for key in ("check", "commit", "state", "command", "part", "rom_sha1", "last_lines")},
+                         {"check": "long", "commit": change, "state": "passed", "command": ["python3", "tests/say.py", "long", "TWO", "FOUR"], "part": {"k": 2, "n": 2, "words": ["TWO", "FOUR"]},
+                          "rom_sha1": hashlib.sha1(b"rom").hexdigest(), "last_lines": ["2/2 clean"]})
+        self.assertFalse((folder / "long.json").exists())
+        self.commit("the parts")
+        pushed = self.push()
+        self.assertEqual(pushed.returncode, 0, pushed.stderr)
+
+    def test_a_set_of_parts_that_does_not_fit_together(self) -> None:
+        change = self.parted_dev()
+        self.assertEqual(self.tool("--without", "long").returncode, 0)
+        self.parts(2)
+        self.assertEqual(self.refusals("a full set"), [])
+        folder = self.work / "agents/results/checks" / change
+        path = folder / "long.part-1-of-2.json"
+        honest = path.read_text()
+        good = json.loads(honest)
+        run, share = ["python3", "tests/say.py", "long"], ["ONE", "THREE", "FIVE"]
+        self.assertEqual((good["command"], good["part"]["words"]), ([*run, *share], share))
+        another = "long: part 1/2: its record is of another command than the table defines for it"
+        for record, why in (({**good, "command": [*run, "--scenes", "m", *share]}, another), ({**good, "command": [*run, "ONE", "THREE"]}, another), ({**good, "command": run}, another),
+                            ({**good, "command": [*run, *share, "TWO"]}, another), ({**good, "command": [*run, "THREE", "ONE", "FIVE"]}, another),
+                            ({**good, "part": {"k": 1, "n": 2, "words": ["ONE", "TWO"]}}, "long: part 1/2: its record is of another part or of other words than its share (ONE THREE FIVE)"),
+                            (json.loads((folder / "long.part-2-of-2.json").read_text()), "long: part 1/2: its record is of another part or of other words"),  # part 2 twice
+                            ({k: v for k, v in good.items() if k != "part"}, "long: part 1/2: its record is of another part or of other words"),
+                            ({**good, "commit": self.base}, "long: part 1/2: its record is for another commit or another check"),
+                            ({**good, "check": "play"}, "long: part 1/2: its record is for another commit or another check"),
+                            ({**good, "exit_code": 1}, "long: part 1/2: its record says passed with exit code 1"),
+                            ({**good, "tree_clean": False}, "long: part 1/2: it ran on a tree with changes"),
+                            ({**good, "state": "failed", "why": "exit code 1"}, "long: part 1/2: failed: exit code 1"),
+                            ({**good, "state": "skipped", "by": "owner", "why": "no time"}, "long: part 1/2: a part is not left out by itself"),
+                            ({**good, "judged_on": ["2/3 clean"], "last_lines": []}, "long: part 1/2: its record says passed, and the lines it holds do not: exit code 0, and not everything passed"),
+                            ({**good, "judged_on": ["2/2 clean"], "last_lines": []}, "it counted 2 where it should have run 3"),
+                            ({**good, "rom_sha1": "a" * 40}, "long: part 1/2: it played a ROM (aaaaaaaaaa) that the build's record for this commit does not name"),
+                            *(({**good, key: 5}, f"long: part 1/2: its record says passed, and the lines it holds do not read: `{key}` is not a list") for key in ("judged_on", "last_lines")),
+                            ("[1, 2]", "long: part 1/2: its record cannot be read")):
+            path.write_text(record if isinstance(record, str) else json.dumps(record))
+            with self.subTest(why=why):
+                refused = self.refusals("a part that does not fit")
+                self.assertEqual(len(refused), 1, refused)
+                self.assertIn(why, refused[0])
+        path.unlink()
+        self.assertEqual(self.refusals("a part missing"), [f"long: part 1/2: no record for {change[:10]} in the pushed commit (a check without a record has not passed)"])
+        path.write_text(honest)
+        for name, why in (("long.part-1-of-3", "long: its part records are of more than one N (2, 3) and make no set: keep those of one N"),
+                          ("long.part-01-of-2", "long: long.part-01-of-2: no part of its 5 words has this name"), ("long.part-3-of-2", "long: long.part-3-of-2: no part of its 5 words has this name"),
+                          ("long.part-0-of-2", "long: long.part-0-of-2: no part"), ("long.part-1-of-6", "long: long.part-1-of-6: no part"), ("long.part-1", "long: long.part-1: no part")):
+            (folder / f"{name}.json").write_text(honest)
+            with self.subTest(name=name):
+                refused = self.refusals("a file too many")
+                self.assertEqual(len(refused), 1, refused)
+                self.assertTrue(refused[0].startswith(why), refused)
+            (folder / f"{name}.json").unlink()
+        self.assertEqual(self.refusals("the full set again"), [])
+        for whole, why in (({**good, "command": run, "state": "failed", "why": "exit code 1"}, ["long: failed: exit code 1"]), ("not json", ["long: its record cannot be read"]),
+                           (good, ["long: its record is of another command than the table defines for it"]),  # a part's record under the whole check's name
+                           ({**good, "command": run, "judged_on": ["4/4 clean"], "last_lines": []},
+                            ["long: its record says passed, and the lines it holds do not: exit code 0, and it counted 4 where it should have run 5: 4/4 clean"])):
+            (folder / "long.json").write_text(whole if isinstance(whole, str) else json.dumps(whole))
+            with self.subTest(whole=why):  # the whole record alone is judged, beside a full set
+                self.assertEqual(self.refusals("a whole record beside the set"), why)
+        path.unlink()
+        self.assertEqual(self.tool("--only", "long").returncode, 0)  # and a whole one that passed needs no set
+        self.assertEqual(self.record(change, "long")["command"], run)
+        self.assertEqual(self.refusals("the whole check, beside half a set"), [])
+
+    def test_the_last_part_of_a_set_is_asked_for(self) -> None:
+        change = self.parted_dev()
+        self.assertEqual(self.tool("--without", "long").returncode, 0)
+        folder = self.work / "agents/results/checks" / change
+        for n in (2, 3, 5):
+            with self.subTest(n=n):
+                for old in folder.glob("long.part-*.json"):
+                    old.unlink()
+                self.parts(n)
+                self.assertEqual(self.refusals(f"a full set of {n}"), [])
+                (folder / f"long.part-{n}-of-{n}.json").unlink()
+                self.assertEqual(self.refusals(f"a set of {n} without its last part"),
+                                 [f"long: part {n}/{n}: no record for {change[:10]} in the pushed commit (a check without a record has not passed)"])
+
+    def test_the_push_that_names_the_parts_needs_the_whole_check(self) -> None:
+        self.parted_dev(ONE_PIECE)
+        for name, table in (("added", PARTED), ("in another order", PARTED.replace("ONE, TWO", "TWO, ONE")), ("another word", PARTED.replace("FIVE", "SIX"))):
+            with self.subTest(parts=name):
+                self.git("reset", "-q", "--hard", self.base)
+                self.write("agents/config/test-routing.yaml", table)
+                change = self.commit(f"the table's parts: {name}")
+                without = self.tool("--without", "long")
+                self.assertEqual(without.returncode, 0, without.stderr)
+                self.assertIn("long: the branch's own table does not name the same parts yet, so part records do not count for this push: it needs the whole check once (--only long).", without.stdout)
+                self.parts(2)
+                self.assertEqual(self.refusals("a full set of parts"), [f"long: no record for {change[:10]} in the pushed commit (a check without a record has not passed); its part records do not count: "
+                                                                       "the branch's own table does not name the same parts for it, so this push needs the whole check"])
+                self.assertEqual(self.tool("--only", "long").returncode, 0)
+                self.assertEqual(self.refusals("the whole check"), [])  # one whole record, and no second party's word
+                self.assertEqual(self.push("HEAD:dev").returncode, 0)
+                self.git("fetch", "-q", "origin")
+                self.base = self.on_dev()
+                self.write("src/game.c", f"int main(void) {{ return 2; }} // {name}\n")
+                self.commit("the next change")
+                self.assertEqual(self.tool("--without", "long").returncode, 0)
+                self.parts(3)
+                self.assertEqual(self.refusals("a full set for the next push"), [])
+        unknown = self.tool("--gate", "0" * 40, "HEAD", "--ref", "refs/heads/dev")  # a branch without a table names no parts
+        self.assertIn("long: no record for", unknown.stderr)
+        self.write("agents/config/test-routing.yaml", ONE_PIECE)
+        change = self.commit("a table that names no parts any more")
+        self.assertEqual(self.tool().returncode, 0)
+        folder = self.work / "agents/results/checks" / change
+        (folder / "long.json").rename(folder / "long.part-1-of-1.json")
+        self.assertEqual(len(refused := self.refusals("a part record for a check without parts")), 1, refused)
+        self.assertIn("its part records do not count: the table names no parts for it", refused[0])
+
+    def test_a_part_that_cannot_be_is_refused_before_anything_runs(self) -> None:
+        change = self.parted_dev()
+        only = ("--only", "long")
+        for words, why in ((("--part", "1/2"), "name it with --only"), (("--only", "units", "--part", "1/2"), "units has no `parts`"), (("--only", "nothing", "--part", "1/2"), "nothing is not a check"),
+                           *(((*only, "--part", text), "K/N, with N from 1 to 5 (the words of long) and K from 1 to N") for text in ("0/2", "3/2", "1/6", "1/0", "1", "", "a/b", "01/2", "1/2/3")),
+                           ((*only, "--part", "1/2"), "refused: long plays the ROM: run the build for this commit first (--only build)"),
+                           (("--without", "units"), "units has no `parts`"), (("--without", "nothing"), "nothing is not a check"), (("--without", ""), "--without names the one check"),
+                           (("--without", "long", *only), "does not go with --only"), (("--without", "long", "--part", "1/2"), "name it with --only"),
+                           (("--without", "long", "--list"), "are for a run of the checks"), ((*only, "--part", "1/2", "--skip", "long"), "are for a run of the checks")):
+            with self.subTest(words=words):
+                refused = self.tool(*words)
+                self.assertEqual((refused.returncode, refused.stdout), (2, ""))
+                self.assertIn(why, refused.stderr)
+        self.assertFalse((self.work / "agents/results/checks" / change).exists())
+        self.assertEqual(self.tool("--only", "build").returncode, 0)
+        self.assertEqual(self.tool(*only, "--part", "1/2").returncode, 0)
+        (self.work / "app/pokeemerald.gba").write_text("another ROM, from somewhere")
+        self.assertEqual(self.tool(*only, "--part", "2/2").returncode, 2)  # the ROM here is not the build record's
+        self.assertFalse((self.work / "agents/results/checks" / change / "long.part-2-of-2.json").exists())
+
+    def test_a_failed_part_and_a_run_without_a_check_that_fails(self) -> None:
+        self.parted_dev()
+        self.write("src/lint.code", "1")
+        change = self.commit("a change that lint fails")
+        without = self.tool("--without", "long")
+        self.assertEqual(without.returncode, 1)
+        self.assertIn("build: not run (a check of the tier quick failed); no record", without.stdout)
+        self.assertIn("long: not run; its parts are still to come", without.stdout.splitlines()[-1])
+        self.assertEqual(self.tool("--only", "build").returncode, 0)
+        failed = self.tool("--only", "long", "--part", "2/5", SAY_LONG_CODE="1")
+        self.assertEqual(failed.returncode, 1)
+        self.assertIn("long part 2/5: failed in", failed.stdout)
+        self.assertEqual((self.record(change, "long.part-2-of-5")["state"], self.record(change, "long.part-2-of-5")["part"]["words"]), ("failed", ["TWO"]))
 
     def test_a_later_run_and_a_later_skip_are_for_the_same_commit(self) -> None:
         self.write("src/game.c", "int main(void) { return 1; }\n")

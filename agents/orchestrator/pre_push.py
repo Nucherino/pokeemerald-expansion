@@ -2,6 +2,8 @@
 
     python3 agents/orchestrator/pre_push.py --list [--base REF]        the checks this change needs, and which path asked for each
     python3 agents/orchestrator/pre_push.py [--base REF] [--only NAME] runs them (the tree must be committed); one record per check
+    python3 agents/orchestrator/pre_push.py --only NAME --part K/N [--base REF]   one of N shares of a check that has `parts`, with a record of its own
+    python3 agents/orchestrator/pre_push.py --without NAME [--base REF]   every needed check but that one, whose parts run elsewhere
     python3 agents/orchestrator/pre_push.py --skip NAME --by WHO --why "..."   a second party leaves one check out for this commit
     python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..." [--base REF]   a second party's word for the guarded files changed
     python3 agents/orchestrator/pre_push.py --gate BASE TIP --ref REF [--remote NAME]   what .githooks/pre-push asks: may TIP go to REF? (exit 1: no)
@@ -32,6 +34,13 @@ built, the lines it was judged on and the last lines it printed. A check that di
 record is never a pass. The gate judges a record again from what it holds: a record that says `passed` beside
 another command, another exit code or lines that do not pass is refused. A check that plays the ROM counts only
 with the sha1 of the ROM the build's record names; `--only` runs such a check only after that build.
+
+A check whose table entry names `parts` (the words its command can be run with) can be shared out over machines. Part
+K of N runs the table's command with its share of the words after it (`share`) and writes NAME.part-K-of-N.json: a
+record as above, with the part. The gate takes the whole record, NAME.json, when there is one, whatever it says; when
+there is none, a full set of parts: one N, each K from 1 to N, each judged like a record. A set counts only when the
+branch's own table names the same parts in the same order: the push that adds or changes them needs the whole check
+once. Where the check has `equal`, the number it counts must be the number of words it was run with.
 
 The gate reads the records from the commit that is pushed, not from the folder on disk. They may be for the pushed
 commit itself or for an ancestor from which the pushed commit differs only by files under agents/results/checks/
@@ -75,6 +84,9 @@ DEFINES = ("command", "kind", "tier", "pass", "fail", "equal", "needs_rom")  # w
 RECORDS = "agents/results/checks"
 ZEROS = "0" * 40
 KEPT_LINES = 20
+NO_RECORD = "no record"
+REDEFINED = ("this push takes it out of the table or changes what it runs, and the branch's table asks for it: "
+             "a second party leaves it out for this commit (--skip), or the table changes in a push that does not need it")
 
 
 class No(Exception):
@@ -123,6 +135,10 @@ def whole(table, kinds) -> dict:
                 raise No(f"{ROUTING}: the check {name}: its `{key}` is not a pattern") from None
             if key == "equal" and groups not in (None, 2):
                 raise No(f"{ROUTING}: the check {name}: `equal` needs two numbers in brackets")
+        if "parts" in check:  # plain words: an option or a path among them would change what the command does
+            parts = check["parts"]
+            if not isinstance(parts, list) or not parts or not all(isinstance(word, str) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", word) for word in parts) or len(set(parts)) != len(parts):
+                raise No(f"{ROUTING}: the check {name}: `parts` is a list of plain words, each one once")
     listed = [name for rule in table.get("rules", []) for name in rule.get("checks", [])] + list(table.get("always", []))
     unknown = sorted({name for name in listed if name not in checks})
     if unknown:
@@ -226,8 +242,14 @@ def guarded(base: str | None, tip: str, table: dict, older: dict | None, root: P
     return found
 
 
-def judge(check: dict, exit_code: int, output: str) -> tuple[str, str]:
-    """(state, why): passed only on exit code 0 with the pass line and without a fault line."""
+def share(words: list[str], k: int, n: int) -> list[str]:
+    """Share K of N: every N-th word from the K-th on, in the table's order. The runner and the gate both ask here."""
+    return words[k - 1::n]
+
+
+def judge(check: dict, exit_code: int, output: str, words: list[str] | None = None) -> tuple[str, str]:
+    """(state, why): passed only on exit code 0 with the pass line and without a fault line. `words`: the share a part
+    was run with; None: the whole check, which plays every word of its `parts`."""
     text = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", output)
     if exit_code == locks.LOCK_TIMEOUT:
         return "failed", "lock-timeout: it could not have its locks in time and did not run"
@@ -245,6 +267,9 @@ def judge(check: dict, exit_code: int, output: str) -> tuple[str, str]:
             return "failed", f"exit code 0, and its output has no line like /{check['equal']}/"
         if pair.group(1) != pair.group(2):
             return "failed", f"exit code 0, and not everything passed: {pair.group(0)[:200]}"
+        ran_with = words or check.get("parts")
+        if ran_with and pair.group(2) != str(len(ran_with)):
+            return "failed", f"exit code 0, and it counted {pair.group(2)[:20]} where it should have run {len(ran_with)}: {pair.group(0)[:200]}"
     if not re.search(check["pass"], text, re.M):
         return "failed", f"exit code 0, and its output does not have the line a passing run prints (/{check['pass']}/)"
     return "passed", ""
@@ -266,14 +291,18 @@ def rom_sha1(root: Path = REPO) -> str:
     return hashlib.sha1(rom.read_bytes()).hexdigest() if rom.is_file() else "no ROM built"
 
 
-def vouches(record: dict, check: dict) -> str:
-    """'' when a record that says `passed` is one of this check as it is defined; else what does not fit."""
-    if record.get("command") != check["command"] or record.get("kind") != check["kind"]:
+def vouches(record: dict, check: dict, words: list[str] | None = None) -> str:
+    """'' when a record that says `passed` is one of this check as it is defined (`words`: of the part with this
+    share); else what does not fit."""
+    if record.get("command") != [*check["command"], *(words or [])] or record.get("kind") != check["kind"]:
         return "its record is of another command than the table defines for it"
     if record.get("exit_code") != 0 or type(record.get("exit_code")) is not int:
         return f"its record says passed with exit code {record.get('exit_code')}"
-    lines = [line for line in [*(record.get("judged_on") or []), *(record.get("last_lines") or [])] if isinstance(line, str)]
-    state, why = judge(check, 0, "\n".join(lines))
+    for key in ("judged_on", "last_lines"):  # a record broken by hand is refused with a sentence, not a traceback
+        if not isinstance(record.get(key, []), list):
+            return f"its record says passed, and the lines it holds do not read: `{key}` is not a list"
+    lines = [line for line in [*record.get("judged_on", []), *record.get("last_lines", [])] if isinstance(line, str)]
+    state, why = judge(check, 0, "\n".join(lines), words)
     if state != "passed":
         return f"its record says passed, and the lines it holds do not: {why}"
     if record.get("tree_clean") is not True:
@@ -302,33 +331,60 @@ def write_record(root: Path, commit: str, name: str, record: dict) -> Path:
     return path
 
 
-def run_check(name: str, check: dict, commit: str, root: Path = REPO) -> dict:
-    """Runs one check under its kind's locks and writes its record."""
+def the_part(text: str, name: str, check: dict) -> tuple[int, int]:
+    """(K, N) of --part K/N, or No."""
+    parts, said = check.get("parts"), re.fullmatch(r"([1-9][0-9]{0,5})/([1-9][0-9]{0,5})", text)
+    if not parts:
+        raise No(f"{name} has no `parts` in {ROUTING}: it runs as a whole")
+    if not said or not int(said[1]) <= int(said[2]) <= len(parts):
+        raise No(f"--part {text}: K/N, with N from 1 to {len(parts)} (the words of {name}) and K from 1 to N")
+    return int(said[1]), int(said[2])
+
+
+def same_parts(name: str, table: dict, older: dict | None) -> bool:
+    """Whether a set of part records can count: the branch's own table names the same parts, in the same order."""
+    parts = table["checks"].get(name, {}).get("parts")
+    return bool(parts) and older is not None and older["checks"].get(name, {}).get("parts") == parts
+
+
+def run_check(name: str, check: dict, commit: str, root: Path = REPO, part: tuple[int, int] | None = None) -> dict:
+    """Runs one check, or one part (K, N) of it, under its kind's locks and writes its record."""
+    words = share(check["parts"], *part) if part else None
+    command, file = [*check["command"], *(words or [])], f"{name}.part-{part[0]}-of-{part[1]}" if part else name
     started, clock = stamp(), time.monotonic()
     with tempfile.TemporaryFile("w+", errors="replace") as out:
-        code = locks.run(f"check-{name}-{commit[:10]}", check["kind"], check["command"], root=root, output=out)
+        code = locks.run(f"check-{file}-{commit[:10]}", check["kind"], command, root=root, output=out)
         out.seek(0)
         output = out.read()
-    state, why = judge(check, code, output)
+    state, why = judge(check, code, output, words)
     plain = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", output)
-    record = {"check": name, "commit": commit, "state": state, "why": why, "command": check["command"], "kind": check["kind"], "exit_code": code,
+    record = {"check": name, "commit": commit, "state": state, "why": why, "command": command, "kind": check["kind"], "exit_code": code,
               "started": started, "ended": stamp(), "seconds": round(time.monotonic() - clock, 1), "tree_clean": not dirty(root),
               "rom_sha1": rom_sha1(root), "judged_on": judged_on(check, plain),
               "last_lines": [line[:300] for line in plain.splitlines() if line.strip()][-KEPT_LINES:]}
-    write_record(root, commit, name, record)
+    if part:
+        record["part"] = {"k": part[0], "n": part[1], "words": words}
+    write_record(root, commit, file, record)
     return record
 
 
-def run(base: str, only: str | None, root: Path = REPO) -> int:
+def run(base: str | None, only: str | None, root: Path = REPO, part: str | None = None, without: str | None = None) -> int:
     table = routing(root)
     if dirty(root):
         raise No(f"commit first: a record is for a commit, and this tree has changes ({dirty(root)[0]})")
     commit = covered(head(root), root)  # after the records were committed, a later run is still for the commit they are for
-    checks, unknown = both(changed(base, commit, root), table, table_at(base, root))
+    older, share_of = table_at(base, root), None
+    checks, unknown = both(changed(base, commit, root), table, older)
     checks = {name: reasons for name, reasons in checks.items() if name in table["checks"]}  # one the pushed table lost cannot run: the gate asks a second party
+    for name in (only, without):
+        if name and name not in checks:
+            raise No(f"{name} is not a check this change needs ({', '.join(checks)})")
+    if without:
+        if not table["checks"][without].get("parts"):
+            raise No(f"{without} has no `parts` in {ROUTING}: it runs with the others, or a second party leaves it out (--skip)")
+        checks = {name: reasons for name, reasons in checks.items() if name != without}
     if only:
-        if only not in checks:
-            raise No(f"{only} is not a check this change needs ({', '.join(checks)})")
+        share_of = the_part(part, only, table["checks"][only]) if part is not None else None
         if table["checks"][only].get("needs_rom") and only != "build":
             built = root / RECORDS / commit / "build.json"
             try:
@@ -344,13 +400,19 @@ def run(base: str, only: str | None, root: Path = REPO) -> int:
         if failed and tier != stopped_at:
             print(f"{name}: not run (a check of the tier {stopped_at} failed); no record")
             continue
-        record = run_check(name, table["checks"][name], commit, root)
-        print(f"{name}: {record['state']} in {record['seconds']} s" + (f": {record['why']}" if record["why"] else ""), flush=True)
+        record = run_check(name, table["checks"][name], commit, root, share_of)
+        print(f"{name}{f' part {part}' if share_of else ''}: {record['state']} in {record['seconds']} s" + (f": {record['why']}" if record["why"] else ""), flush=True)
         if record["state"] != "passed":
             failed.append(name)
             stopped_at = tier
-    print(f"{len(checks) - len(failed)} of {len(checks)} checks passed for {commit[:10]}" + (f"; failed: {', '.join(failed)}" if failed else "")
+    print(f"{len(checks) - len(failed)} of {len(checks)} {f'part ({part} of {only})' if share_of else 'checks'} passed for {commit[:10]}" + (f"; failed: {', '.join(failed)}" if failed else "")
           + f". The records are in {RECORDS}/{commit}/: commit them before the push.")
+    parted = without or (only if share_of else None)
+    if parted and not same_parts(parted, table, older):
+        print(f"{parted}: the branch's own table does not name the same parts yet, so part records do not count for this push: it needs the whole check once (--only {parted}).")
+    if without:
+        print(f"{without}: not run; its parts are still to come: python3 agents/orchestrator/pre_push.py {f'--base {base} ' if base else ''}--only {without} --part K/N, "
+              f"for each K from 1 to one N (at most {len(table['checks'][without]['parts'])}).")
     return 1 if failed else 0
 
 
@@ -419,17 +481,19 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
     asked_before = set(asked(changed(base, tip, root), table, older)) if older else set()
     second_parties = (older or table).get("second_parties", [])  # a push does not name its own second party
     commit = covered(tip, root)
-    records = {}
+    records, parts = {}, {}
     for name in checks:
-        shown = git("show", f"{tip}:{RECORDS}/{commit}/{name}.json", root=root)
-        if shown.returncode:
-            problems.append(f"{name}: no record for {commit[:10]} in the pushed commit (a check without a record has not passed)")
-            continue
-        try:
-            record = json.loads(shown.stdout)
-            assert isinstance(record, dict)
-        except (ValueError, AssertionError):
-            problems.append(f"{name}: its record cannot be read")
+        defined = [table["checks"].get(name)] + ([older["checks"][name]] if name in asked_before and name in older["checks"] else [])  # a check the push adds has one definition
+        redefined = None in defined or any({key: one.get(key) for key in DEFINES} != {key: defined[0].get(key) for key in DEFINES} for one in defined)
+        record, fault = record_at(tip, commit, name, root)
+        if record is None:
+            if fault == NO_RECORD:  # a whole record, whatever it says, is judged alone; without one the parts are
+                parts[name], faults = part_records(name, table, older, tip, commit, root)
+                problems += [f"{name}: {one}" for one in faults]
+                if parts[name] and redefined:
+                    problems.append(f"{name}: {REDEFINED}")
+            else:
+                problems.append(f"{name}: {fault}")
             continue
         records[name] = record
         if record.get("commit") != commit or record.get("check") != name:
@@ -439,23 +503,72 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
                 problems.append(f"{name}: left out without the name of a second party ({', '.join(second_parties)}) and a reason")
         elif record.get("state") != "passed":
             problems.append(f"{name}: {record.get('state')}: {record.get('why')}")
-        else:
-            defined = [table["checks"].get(name)] + ([older["checks"][name]] if name in asked_before and name in older["checks"] else [])  # a check the push adds has one definition
-            if None in defined or any({key: one.get(key) for key in DEFINES} != {key: defined[0].get(key) for key in DEFINES} for one in defined):
-                problems.append(f"{name}: this push takes it out of the table or changes what it runs, and the branch's table asks for it: "
-                                f"a second party leaves it out for this commit (--skip), or the table changes in a push that does not need it")
-            elif fault := vouches(record, defined[0]):
-                problems.append(f"{name}: {fault}")
+        elif redefined:
+            problems.append(f"{name}: {REDEFINED}")
+        elif fault := vouches(record, defined[0]):
+            problems.append(f"{name}: {fault}")
     built = records.get("build", {})
-    for name, record in records.items():
+    for name, label, record in [*((name, name, record) for name, record in records.items()),
+                                *((name, f"{name}: part {which}", record) for name, those in parts.items() for which, record in those.items())]:
         if name != "build" and record.get("state") == "passed" and (table["checks"].get(name) or {}).get("needs_rom"):
             if built.get("state") != "passed" or built.get("rom_sha1") != record.get("rom_sha1") or not re.fullmatch(r"[0-9a-f]{40}", str(record.get("rom_sha1"))):
-                problems.append(f"{name}: it played a ROM ({str(record.get('rom_sha1'))[:10]}) that the build's record for this commit does not name "
+                problems.append(f"{label}: it played a ROM ({str(record.get('rom_sha1'))[:10]}) that the build's record for this commit does not name "
                                 f"({str(built.get('rom_sha1', 'no passing build'))[:10]})")
     for name, (paths, _) in guarded(base, tip, table, older, root).items():
         if fault := unapproved(name, paths, commit, tip, second_parties, root):
             problems.append(f"guard {name}: {fault}")
     return problems
+
+
+def record_at(tip: str, commit: str, file: str, root: Path = REPO) -> tuple[dict | None, str]:
+    """(the record, '') as the pushed commit holds it, or (None, why there is none)."""
+    shown = git("show", f"{tip}:{RECORDS}/{commit}/{file}.json", root=root)
+    if shown.returncode:
+        return None, NO_RECORD
+    try:
+        record = json.loads(shown.stdout)
+    except ValueError:
+        record = None
+    return (record, "") if isinstance(record, dict) else (None, "its record cannot be read")
+
+
+def part_records(name: str, table: dict, older: dict | None, tip: str, commit: str, root: Path = REPO) -> tuple[dict[str, dict], list[str]]:
+    """The part records of a check without a whole record, by "K/N", and why they are not a full set that passes."""
+    listed = git("ls-tree", "--name-only", "-z", tip, f"{RECORDS}/{commit}/", root=root).stdout.split("\0")
+    files = [file for file in (path.rsplit("/", 1)[-1].removesuffix(".json") for path in listed if path.endswith(".json")) if file.startswith(f"{name}.part-")]
+    none = f"no record for {commit[:10]} in the pushed commit (a check without a record has not passed)"
+    if not files:
+        return {}, [none]
+    words = table["checks"].get(name, {}).get("parts")
+    if not words:
+        return {}, [f"{none}; its part records do not count: the table names no parts for it"]
+    if not same_parts(name, table, older):
+        return {}, [f"{none}; its part records do not count: the branch's own table does not name the same parts for it, so this push needs the whole check"]
+    found = {file: re.fullmatch(r"part-([1-9][0-9]*)-of-([1-9][0-9]*)", file.removeprefix(f"{name}.")) for file in files}
+    if odd := [file for file, said in found.items() if not said or not int(said[1]) <= int(said[2]) <= len(words)]:
+        return {}, [f"{', '.join(odd)}: no part of its {len(words)} words has this name"]
+    sizes = sorted({int(said[2]) for said in found.values()})
+    if len(sizes) > 1:
+        return {}, [f"its part records are of more than one N ({', '.join(map(str, sizes))}) and make no set: keep those of one N"]
+    n, records, faults = sizes[0], {}, []
+    for k in range(1, n + 1):
+        record, fault = record_at(tip, commit, f"{name}.part-{k}-of-{n}", root)
+        mine = share(words, k, n)
+        if record is not None:
+            records[f"{k}/{n}"] = record
+            if record.get("commit") != commit or record.get("check") != name:
+                fault = "its record is for another commit or another check"
+            elif record.get("part") != {"k": k, "n": n, "words": mine}:
+                fault = f"its record is of another part or of other words than its share ({' '.join(mine)})"
+            elif record.get("state") == "skipped":
+                fault = f"a part is not left out by itself: a second party leaves out the whole check (--skip {name})"
+            elif record.get("state") != "passed":
+                fault = f"{record.get('state')}: {record.get('why')}"
+            else:
+                fault = vouches(record, table["checks"][name], mine)
+        if fault:
+            faults.append(f"part {k}/{n}: " + (none if fault == NO_RECORD else fault))
+    return records, faults
 
 
 def unapproved(name: str, paths: list[str], commit: str, tip: str, second_parties: list[str], root: Path = REPO) -> str:
@@ -483,6 +596,8 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--base", default="origin/dev", help="where the change starts (default: origin/dev)")
     parser.add_argument("--list", action="store_true")
     parser.add_argument("--only")
+    parser.add_argument("--part", metavar="K/N", help="with --only: the K-th of N shares of the check's `parts`")
+    parser.add_argument("--without", metavar="NAME", help="every needed check but this one, whose parts run elsewhere")
     parser.add_argument("--skip")
     parser.add_argument("--approve")
     parser.add_argument("--by")
@@ -492,6 +607,12 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--remote", help="the remote's name, as the hook gets it (a push to master is read against its dev)")
     args = parser.parse_args(arguments)
     try:
+        if (args.part is not None or args.without is not None) and (args.gate or args.list or args.skip or args.approve):
+            raise No("--part and --without are for a run of the checks")
+        if args.part is not None and not args.only:
+            raise No("--part K/N is a part of one check: name it with --only")
+        if args.without is not None and (args.only or not args.without):
+            raise No("--without names the one check that is not run, and does not go with --only")
         if args.gate:
             problems = gate(args.gate[0], args.gate[1], args.ref, remote=args.remote)
             for problem in problems:
@@ -535,7 +656,7 @@ def main(arguments: list[str] | None = None) -> int:
                   + (f"; {len(unknown)} paths no rule knows" if unknown else "")
                   + f". The hook is {'installed' if hook == '.githooks' else 'NOT installed'} in this checkout (git config core.hooksPath .githooks).")
             return 0
-        return run(base, args.only)
+        return run(base, args.only, part=args.part, without=args.without)
     except (No, conf.ConfError, OSError) as why:
         print(f"refused: {why}", file=sys.stderr)
         return 2

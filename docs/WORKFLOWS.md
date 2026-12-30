@@ -45,6 +45,16 @@ pass. `--skip NAME --by WHO --why "..."` leaves one check out for one commit, an
 second party (the owner, the reviewer, QA), never the one who built the change; the script cannot know who typed
 the name.
 
+A check whose entry in the routing file names `parts` (the story check: its 18 types) can be shared out over
+machines. `python3 agents/orchestrator/pre_push.py --without story` runs every other needed check;
+`python3 agents/orchestrator/pre_push.py --only story --part K/N` runs share K of N (N from 1 to 18; every N-th
+type from the K-th on, so the shares are the same on every machine) and writes `story.part-K-of-N.json` beside the
+other records. As with `--only`, a part that plays the ROM runs only where the build's record for this commit
+names the ROM that is there. Use one N for all parts of a commit, and give every run the same `--base`. The part
+records of several machines reach the branch as files in one plain commit (copy them in): a merge of the
+machines' branches is a commit of its own, and no record counts for it. No part has been run on a second machine
+yet (Dec 30).
+
 Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`):
 - the push must be a fast-forward, and every needed check must have a passing record in the pushed commit;
 - a change is judged by two tables, the one it brings and the one the branch already has: a commit cannot empty
@@ -64,6 +74,14 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   drop a guard for itself. A guard covers the files it names, not what those files import or read;
 - a record must be of the table's command with exit code 0, hold the passing line, and say the tree was clean; a
   check that plays the ROM counts only when it names the ROM the build's record names;
+- a check with `parts` counts with its whole record or, when the commit has none, with a full set of part
+  records: one N, each K from 1 to N, each run with exactly its share of the words, passed like any record and on
+  the ROM the build's record names. A whole record that is there is judged alone, also when it failed: run the
+  whole check again or take that file out before a set can count. With an `equal` line, the number counted must
+  be the number of words it was run with. A part is never left out by itself (`--skip` is for the whole check);
+- a set counts only when the branch's own table already names the same parts in the same order. The push that
+  adds or changes `parts` needs the whole check once, without a second party's `--skip`; `master` asks the same
+  by its own table;
 - a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
 - `master` takes no push while `master.pushes_allowed` in the routing file is false (it is true since Dec 30, on
   the owner's word; the branches' protection was verified later that day, GitHub's checks were not), and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
