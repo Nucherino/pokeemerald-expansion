@@ -180,7 +180,7 @@ reviewed and checked each, as it happens.
 | DOC-023 | The teams' guide and the lead's role file say that a lead starts no simulator run | doc-keeper-35 | code-reviewer: accept | ready | complete |
 | DOC-024 | Who may start a simulation by hand: the commands document says one thing and the queue another |  |  |  | proposed |
 | DOC-025 | Who builds an animation proposal before the owner picks, and where |  |  |  | proposed |
-| DOC-026 | The list of pages a change touches takes a path written from inside `app/` |  |  |  | approved |
+| DOC-026 | The list of pages a change touches takes a path written from inside `app/` | coder-132 |  |  | implementing |
 | DOC-027 | The reviewer's role file names the verdicts the ticket tool takes | doc-keeper-49 | code-reviewer: accept | ready | complete |
 | DOC-028 | Three sentences about the settings check say what the check does | doc-keeper-49 | code-reviewer: accept | ready | complete |
 | DOC-029 | The reviewer's role file says which verdict a change outside the ticket's paths gets | doc-keeper-53 | code-reviewer: accept | ready | complete |
@@ -230,7 +230,7 @@ reviewed and checked each, as it happens.
 | TLS-148 | The queue's words name both ways a slot comes free, and a record names its slot | coder-82 | code-reviewer: accept | ready | complete |
 | TLS-149 | The job runner says what happened when starts collide or a record cannot be written | coder-114 | code-reviewer: accept | ready | complete |
 | TLS-150 | A planned simulation can be queued: the planner's lines become jobs the queue accepts | coder-47 | code-reviewer: accept | ready | complete |
-| TLS-151 | A top-up as a queue job fights only what is new | coder-124 |  |  | implementing |
+| TLS-151 | A top-up as a queue job fights only what is new | coder-124 | code-reviewer: accept |  | review |
 | TLS-152 | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | coder-73 | code-reviewer: accept | ready | complete |
 | TLS-153 | The check of the sets says that the build is missing |  |  |  | approved |
 | TLS-154 | A round's token rows are collected from every machine | coder-96 | code-reviewer: accept | ready | complete |
@@ -241,7 +241,7 @@ reviewed and checked each, as it happens.
 | TLS-159 | A fleet job plays with Haiku unless the owner's yes names another model and why |  |  |  | proposed |
 | TLS-160 | A picture that a ticket cites is kept where a clone can see it |  |  |  | proposed |
 | TLS-161 | A check redraws each generated screen and compares it with the file in the game |  |  |  | approved |
-| TLS-162 | An animation sheet keeps the picture from before the change | coder-126 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-162 | An animation sheet keeps the picture from before the change | coder-126 | code-reviewer: accept |  | review |
 | TLS-163 | The move animations the hack changed are played by a standing check |  |  |  | proposed |
 | TLS-164 | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | coder-27 | code-reviewer: accept | ready | complete |
 | TLS-165 | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | coder-79 | code-reviewer: accept | ready | complete |
@@ -253,10 +253,10 @@ reviewed and checked each, as it happens.
 | TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | coder-63 | code-reviewer: accept | ready | complete |
 | TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator |  |  |  | proposed |
 | TLS-173 | The lock script's message for a damaged file says what can be checked | coder-93 | code-reviewer: accept | ready | complete |
-| TLS-174 | A change to a file the settings check scans asks for the settings check | coder-118 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-174 | A change to a file the settings check scans asks for the settings check | coder-118 | code-reviewer: accept |  | review |
 | TLS-175 | The settings check reads a committed local settings file too | coder-84 | code-reviewer: accept | ready | complete |
 | TLS-176 | The gate's line about the hook holds in three more cases | coder-71 | code-reviewer: accept | ready | complete |
-| TLS-177 | The check machines' script sorts the gate's reasons without reading their wording |  |  |  | approved |
+| TLS-177 | The check machines' script sorts the gate's reasons without reading their wording | coder-130 |  |  | implementing |
 | TLS-178 | The seat probe counts a message once, and the cost script's opening text says what a row is | coder-88 | code-reviewer: accept | ready | complete |
 | TLS-179 | The ticket tool refuses a yes that would leave a ticket stuck | coder-120 | code-reviewer: accept | ready | complete |
 | TLS-180 | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back |  |  |  | proposed |
@@ -280,7 +280,10 @@ reviewed and checked each, as it happens.
 | TLS-198 | A players job that fails at its start: whether the queue tries once more, and what the second try may meet |  |  |  | proposed |
 | TLS-199 | The guard over the build files names the make files the build includes and runs in other folders |  |  |  | proposed |
 | TLS-200 | The lock test's list of a job kind's settings knows `reads` | coder-122 | code-reviewer: accept | ready | complete |
-| TLS-201 | The page of the queue shows each kind's `commit` and `reads` | coder-128 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-201 | The page of the queue shows each kind's `commit` and `reads` | coder-128 | code-reviewer: accept |  | review |
+| TLS-202 | The animation sheet's "before": four inputs that end badly or mislead |  |  |  | approved |
+| TLS-203 | A top-up's earlier rows come with their settings, and the same rows are one work | coder-134 |  |  | implementing |
+| TLS-204 | The gate's table asks for the settings check for a `.claude` folder written in any case |  |  |  | approved |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -1340,3 +1343,50 @@ Times are UTC, Dec 30.
   orchestrator's). 81 of the audit's 120 tickets are closed.
 - 15:28: the count (section 8): 266.62M, 21M an hour; 82 changes and 166 findings verified, 0.93. The 300M mark
   is about 33M away.
+- 15:31:42 [V: the commit's time] The third landing's second candidate is cut: `9c55710b` (batch G closed on QA's
+  word, the records to 15:30). 15:31:53: all 19 checks started in the landing's worktree, detached, one run. By
+  15:55 the quick and the build tier had passed, `orchestrator-tests` (the check that failed at the first
+  candidate) in 320.9 s and `unit-tests` in 806.5 s, then `smoke` and `server`; the story check follows the three
+  short play checks and ends at about 18:05 by the earlier landings' times [E].
+- 15:36 TLS-202 filed and approved by the orchestrator (four inputs of the animation sheet's new option that its
+  reviewer found; none starts anything). 15:39: TLS-203 filed and approved (a top-up's earlier rows travel
+  without the settings they were fought under: found by both reviews of TLS-151; no simulator job has run and
+  none runs without the owner's dated yes; built before the queue's other tickets). 15:47: TLS-204 filed and
+  approved (the gate's table names the `.claude` folder in small letters, the settings check takes any case:
+  found by two reviewers of TLS-174). All three are tool fixes that only add refusals or checks; they are outside
+  the set the owner saw at O27 and go on the next page of questions.
+- About 15:37 the line of TLS-151 came back: code accepted at `00f542df`, its documents at `f86a78ca` after one
+  point put right (six agents, 654,304 tokens). One thing is wider and is named for the guard `approvals`: `add`
+  takes a job that differs from a queued one only in the contents of the files it builds on. Its lines are stored
+  15:39.
+- 15:45:54 [V: the transcript] A reviewer that built nothing of it accepted the orchestrator's hand-made merge of
+  TLS-174 (`b2189db9` on a side branch): the five files equal the reviewed commit, docs/WORKFLOWS.md gains just
+  the three rows, 127 tests pass, over 33,596 tracked files 1,341 ask for more and none for less. It CORRECTED a
+  count the orchestrator had written: 82 documents gain the settings check, of which 58 go from 3 checks to 4, 22
+  from 4 to 5 and 2 from 8 to 9 (not all 82 from 3 to 4). The correction is in the ticket's Log and in the
+  merge's message.
+- 15:47:13 [V: the commits' times] Batch H is merged on the audit's branch, one commit a ticket with its
+  documents: TLS-174 `19e25532`, TLS-201 `f9b07f2e` (with one sample row of guide 11 brought to the page by the
+  orchestrator, as its reviewer had asked), TLS-162 `ab8ffe16`, TLS-151 `16cb8d68`. They were prepared in a side
+  checkout while the landing's candidate was cut, so that no ticket without QA's word is in a candidate. On the
+  merged state: reference pages 0 differ, documents' check and settings check without a fault, stored evidence 0
+  changed or missing.
+- 15:38:44 to 15:50:24 [V: the run's own lines] The whole folder of the orchestrator's tests on the merged state
+  of batch H, by the orchestrator, beside the landing's checks on the same four cores: Ran 645 tests in 699.708s,
+  FAILED (failures=2, errors=1). The three are of TLS-127's list (a 20 s bound passed by 0.006 s; an expected
+  text followed by 'an emulator outside the locks'; a made-up simulator job that ran into its 120 s limit). Each
+  passed alone straight after (111.1 s, 3.3 s, 0.2 s). The third was then timed with each call of the job runner
+  measured: the one call that runs the made-up job took 0.1 s on the merged state and 15.2 s on the state before
+  the batch within one minute, after 111 s and 66 s minutes earlier; the four refusals took 0.1 s each time. The
+  lock script counts every live program named mgba* on the machine, so the test's time follows what the landing's
+  checks play, not the batch [V: the measurements; the cause by reading locks.py]. NOT verified: which emulators
+  were live at each measurement; the brief for QA H says of the 0.1 s 'when no other emulator was live', which
+  was not looked at.
+- 15:56 The four tickets of batch H are in review. 16:02:08 [V: the transcript] QA H started: two agents in
+  checkouts of their own at `12f784b2` (TLS-174 and TLS-201; TLS-151 and TLS-162), with the guard sentences for
+  `gate`, `approvals`, `check-scripts` and `test-folders` asked of them. Its briefs name the test that cannot
+  pass while the landing's four emulators play, and say that the orchestrator runs it again afterwards.
+- 16:03:41 [V: the transcript] Three builders started, each in a worktree of its own at `174143ba`, paths apart:
+  TLS-177 (the gate's problems as kinds, the run's last line, `--only ""`; coder-130), DOC-026 (the list of pages
+  a change touches; coder-132), TLS-203 (coder-134). Three coders is the limit. Eight finished worktrees were
+  removed (39 GB free).
