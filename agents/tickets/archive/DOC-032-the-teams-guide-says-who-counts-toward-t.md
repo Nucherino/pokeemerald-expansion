@@ -3,7 +3,7 @@ id: DOC-032
 team: docs
 owner_team: documentation
 title: The teams' guide says who counts toward the three that build at once
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -43,6 +43,7 @@ have to decide it again.
 - `python3 tests/docs_check.py` ends with 0 missing paths and 0 stale commands.
 
 ## Decided
+2026-12-30: complete. QA ready at a02565ae with no must-fix and no should-fix; not yet on dev
 
 
 ## Log
@@ -59,3 +60,6 @@ have to decide it again.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit a02565ae2143ae41ee7d6ad5e89bee63a1dde49d: QA of DOC-032 at c4023b09: ready; step 5 says the three points in the owner's sense, the five pages named in the Log are quoted truly; docs/team-setup.png, the picture of one of them, shows the limit too.
+- 2026-12-30, orchestrator: The line above is QA's own (the same QA agent, at a02565ae). No must-fix and no should-fix: step 5 of the teams' guide says the owner's three points (three coders; writers beside them while no file overlaps; one writer at a time in a file), and the five pages its Log names for the last pass are quoted truly; the picture docs/team-setup.png shows the limit too and agrees. Closed on QA's word; not yet on `dev`.
+- 2026-12-30, the orchestrator: review to complete. QA ready at a02565ae with no must-fix and no should-fix; not yet on dev

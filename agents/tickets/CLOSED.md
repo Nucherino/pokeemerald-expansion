@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (339)
+## Complete (342)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -90,7 +90,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-192](archive/TLS-192-the-evidence-check-s-opening-text-says-w.md) | tools | engineering | The evidence check's opening text says which lost tree is "not run" | low | 2 | small |  | coder-97 | code-reviewer |
 | [DOC-020](archive/DOC-020-animation-proposals-get-the-cheap-checks.md) | docs | art | Animation proposals get the cheap checks before the owner's pick | low | 1 | small |  | doc-keeper-30 | code-reviewer |
 | [DOC-022](archive/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-48 | code-reviewer |
+| [DOC-026](archive/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  | coder-132 | code-reviewer |
 | [DOC-029](archive/DOC-029-the-reviewer-s-role-file-says-which-verd.md) | docs | documentation | The reviewer's role file says which verdict a change outside the ticket's paths gets | low | 1 | small |  | doc-keeper-53 | code-reviewer |
+| [DOC-032](archive/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 | code-reviewer |
 | [TLS-138](archive/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  | coder-94 | code-reviewer |
 | [TLS-146](archive/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 | code-reviewer |
 | [TLS-148](archive/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  | coder-82 | code-reviewer |
@@ -102,6 +104,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-170](archive/TLS-170-the-seat-probe-s-check-refuses-four-made.md) | tools | engineering | The seat probe's check refuses four made-up answers that pass today | low | 1 | small |  | coder-52 | code-reviewer |
 | [TLS-182](archive/TLS-182-after-a-withdrawal-the-queue-takes-new-j.md) | tools | engineering | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | low | 1 | small |  | coder-69 | code-reviewer |
 | [TLS-201](archive/TLS-201-the-page-of-the-queue-shows-each-kind-s.md) | tools | engineering | The page of the queue shows each kind's `commit` and `reads` | low | 1 | small |  | coder-128 | code-reviewer |
+| [TLS-202](archive/TLS-202-the-animation-sheet-s-before-four-inputs.md) | tools | engineering | The animation sheet's "before": four inputs that end badly or mislead | low | 1 | small |  | coder-140 | code-reviewer |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |
 | [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | balance | Wallace is won 92% of first tries, target 70 to 75 |  | 118 | normal | **yes** |  |  |

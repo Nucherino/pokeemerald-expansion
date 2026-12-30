@@ -3,7 +3,7 @@ id: TLS-202
 team: tools
 owner_team: engineering
 title: The animation sheet's "before": four inputs that end badly or mislead
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -51,6 +51,7 @@ is played.
 - `python3 tests/tools_check.py` passes; no file of the game, no emulator script and no stored result changes.
 
 ## Decided
+2026-12-30: complete. QA ready at a02565ae with no must-fix; notes kept for the documents' last pass; not yet on dev
 
 
 ## Log
@@ -66,3 +67,6 @@ is played.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit a02565ae2143ae41ee7d6ad5e89bee63a1dde49d: QA of TLS-202 at 32f4175a: ready; damaged files refused before the stand-in emulator, no column twice, plain output byte for byte, old script fails 22+4. Note: with a folder in place of a kept file, --replace-before still ends in a traceback after the play.
+- 2026-12-30, orchestrator: The line above is QA's own (the same QA agent, at a02565ae, behind stand-ins for the emulator and with the real picture library). No must-fix. Notes kept and not acted on: with a folder where a kept file should be, `--replace-before` plays the move and then ends in a traceback (contrived; the old script did the same; one sentence of docs/WORKFLOWS.md says 'whatever is there'): for the last pass of the documents; the refusal is argparse's four usage lines and one error line, as every refusal of that script. Not checked by QA and said so: no sheet was drawn from a real game, and one test of the file was skipped because QA's checkout has no build. Closed on QA's word; not yet on `dev`.
+- 2026-12-30, the orchestrator: review to complete. QA ready at a02565ae with no must-fix; notes kept for the documents' last pass; not yet on dev

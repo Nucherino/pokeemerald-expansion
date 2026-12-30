@@ -3,7 +3,7 @@ id: DOC-026
 team: docs
 owner_team: documentation
 title: The list of pages a change touches takes a path written from inside `app/`
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -49,6 +49,7 @@ that is cut short ends without a traceback. The brief says what the list still m
 - `python3 tests/docs_check.py --since origin/dev | head -1` ends without a traceback.
 
 ## Decided
+2026-12-30: complete. QA ready at a02565ae with no must-fix; reviewer's accept at a02565ae; its should-fix goes on as TLS-209; not yet on dev
 
 
 ## Log
@@ -69,3 +70,6 @@ that is cut short ends without a traceback. The brief says what the list still m
 - 2026-12-30, the orchestrator: testing to review.
 - 2026-12-30, code-reviewer: verdict accept for commit a02565ae2143ae41ee7d6ad5e89bee63a1dde49d: Review of DOC-026's files at a02565ae: accept. docs_check.py, docs.md (and tests/README.md) are as at 6a769fa8; tools_check.py differs only by TLS-202's 88 added lines (32f4175a), all in AnimSheet; DocumentsSince and its helpers are unchanged, nothing shared is affected, and its 13 tests pass from a scratch copy.
 - 2026-12-30, orchestrator: The line above is a reviewer's own (an agent that built and reviewed none of this ticket before, read-only; 1 agent, 51,834 tokens), asked for before QA because one file under this ticket's paths, tests/tools_check.py, was changed again after this ticket's merge by TLS-202 (32f4175a, five tests added to the class AnimSheet): the earlier accept (at 6a769fa8, the same files as edb1c702) would not count for the commit QA reads. The reviewer compared the files (one hunk of 88 added lines inside AnimSheet, identical to TLS-202's commit; by the syntax tree AnimSheet is the only top-level item that differs), looked for what the two classes share (the module's Folder, write, REPO and imports; AnimSheet's change of folder is undone before its temporary folder goes, its patches are context-managed) and ran DocumentsSince from a scratch copy (13 tests, OK). It also read tests/README.md, the ticket's fourth path, which the orchestrator's brief had left out of its list: the same in both commits. Not run by it: the whole tools check (QA does, at the same commit).
+- 2026-12-30, qa-release: verdict ready for commit a02565ae2143ae41ee7d6ad5e89bee63a1dde49d: QA of DOC-026 at edb1c702: ready; no old line lost, plain check unchanged, 4 new tests fail on the old script. Should-fix: with PYTHONUNBUFFERED=1 (set on this machine) the reader-stops test still passes with flush=True removed.
+- 2026-12-30, orchestrator: The line above is QA's own (one QA agent new to the ticket, in a checkout of its own at a02565ae, where it ran; its line names the ticket's merge commit). No must-fix. Its one should-fix is about the ticket's own test, not its behaviour: on a machine that sets PYTHONUNBUFFERED the reader-stops test passes even with the final flush taken out, because the test hands the machine's environment on; the behaviour is right with and without the variable (QA tried both). It goes on as a ticket of its own, TLS-209 (a test made stronger; no expectation loosened). Notes kept and not acted on: the plain check with a stopped reader or a full disk still ends in a traceback, old and new alike (not this ticket's); the opening text's 'a path of two parts or more' is narrower than the code for three contrived spellings. Closed on QA's word; not yet on `dev`.
+- 2026-12-30, the orchestrator: review to complete. QA ready at a02565ae with no must-fix; reviewer's accept at a02565ae; its should-fix goes on as TLS-209; not yet on dev
