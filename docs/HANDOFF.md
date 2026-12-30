@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 21:04 UTC): the owner's audit of Dec 30 is in its last day on the branch `claude/nifty-
+**Start here (Dec 30, 21:03 UTC): the owner's audit of Dec 30 is in its last day on the branch `claude/nifty-
 ramanujan-kb2tzk`. `dev` is `27f8bf6a` (three landings and two small pushes); a fourth landing is being cut now,
 with the story check in five parts on five fresh check machines. `master` is untouched and takes `dev` once, at the
 end. The audit ends before the plan's week begins again (Dec 31, 19:00 UTC), with the final report, this handoff and
