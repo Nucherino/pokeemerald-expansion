@@ -26,6 +26,8 @@ Once a ticket's Log holds a verdict line, a move to `review` or `complete` names
 
 ## Fields
 
+Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes `paths` only where every entry of the new list is an entry of the old one and the list is not empty; `unyes ID --why TEXT` takes the yes back.
+
 | Field | Changed with `ticket.py set` |
 | --- | --- |
 | `id` | no |

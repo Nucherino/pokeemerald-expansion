@@ -327,8 +327,8 @@ def ticket_tables(text: str) -> dict:
 
 # What the page says of move(): the column "A move to it needs `--why`" and the sentences under "## States".
 MOVE_SHA256 = "0de9847f832155b0bef1fa74dc73167a003b9aeb6a7b0ffe33452288fe92ddf9"
-# What the page says of set_field(): the column "Changed with `ticket.py set`".
-SET_FIELD_SHA256 = "fc4a2cd4b8e52bf60a62f16d14cb0cc32817a5fe349eefc2ad418d29723a76df"
+# What the page says of set_field(): the column "Changed with `ticket.py set`" and the sentence under "## Fields".
+SET_FIELD_SHA256 = "578e68d4dbcf8019eac312a96ceab1a41cf3af653d83b41c243d9df59b480fe1"
 
 
 def ticket_states(root: Path) -> str:
@@ -355,7 +355,10 @@ def ticket_states(root: Path) -> str:
         "Nothing in a `.claude/` folder is either, whatever its ending or letter case, and nor is a pattern that stops "
         "inside that name.",
         states,
-        "## Fields", table(["Field", "Changed with `ticket.py set`"], [[code(f), cell(f in t["SETTABLE"])] for f in t["FIELDS"]]),
+        "## Fields",
+        "Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes `paths` only where every entry "
+        "of the new list is an entry of the old one and the list is not empty; `unyes ID --why TEXT` takes the yes back.",
+        table(["Field", "Changed with `ticket.py set`"], [[code(f), cell(f in t["SETTABLE"])] for f in t["FIELDS"]]),
         "## Sizes and priorities", table(["Field", "Values"], [[code("size"), codes(t["SIZES"])], [code("priority"), codes(t["PRIORITIES"])]]),
         "## Teams", table(["Team that finds it", "Id prefix"], [[code(team), code(prefix)] for team, prefix in t["TEAMS"].items()]),
         table(["Owner teams"], [[code(team)] for team in t["OWNER_TEAMS"]]),

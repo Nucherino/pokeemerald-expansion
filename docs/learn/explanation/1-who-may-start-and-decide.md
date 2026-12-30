@@ -186,8 +186,11 @@ marked `needs_owner` at all is the judgement of whoever files it. That the orche
 down the true answer is a rule.
 
 **Limits.** With a wrong `needs_owner: no`, the ticket script asks for no yes. The recorded yes does not freeze the
-whole ticket: the word `section`, which writes the parts of a ticket's text, is refused on a ticket with a yes,
-but the word `set` still changes its title. And `fleet.sh play` is not the only way to start players. It runs
+whole ticket. On a ticket with a yes, the word `section`, which writes the parts of a ticket's text, is refused.
+The word `set` then takes no new title and no new tests (the checks the change needs), and the list of files to be
+changed may lose an entry but not gain one. It still changes other things, such as who builds the ticket. To change
+what is held, the yes is first taken back and the owner asked again. And `fleet.sh play` is not the only way to
+start players. It runs
 `agents/players/batch.sh`, which runs `agents/players/playthrough.py`, and these two, run by themselves, ask for
 no approval: they start players for whoever runs them (path 2 of the same list).
 

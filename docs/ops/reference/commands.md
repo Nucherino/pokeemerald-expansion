@@ -154,8 +154,11 @@ Options: `--round`, `--commit`, `--rate`, `--minutes`, `--where`, `--builds-on`,
 ```text
 python3 agents/tickets/ticket.py new TEAM "Title" [--seen N] [--owner] [--size hard] [--priority high] [--by WHO]
 python3 agents/tickets/ticket.py propose FILE          (files every proposal of one team's proposals file)
-python3 agents/tickets/ticket.py set ID FIELD VALUE    (any field but id, team, status, resume, owner_yes)
+python3 agents/tickets/ticket.py set ID FIELD VALUE    (any field but id, team, status, resume, owner_yes; under a
+                                                        recorded yes not title or tests, and paths only lose entries)
 python3 agents/tickets/ticket.py yes ID DATE "WORDS"   (the owner's yes: its day and its words)
+python3 agents/tickets/ticket.py unyes ID --why TEXT [--by WHO]   (takes a yes back: of a proposed or approved ticket,
+                                                        which is proposed afterwards; the Log keeps the yes)
 python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT] [--commit SHA]   (--commit: review, complete)
 python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
                                  [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)

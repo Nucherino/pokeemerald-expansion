@@ -963,12 +963,12 @@ class Audit(Made):
                 code, said = self.command("section", one, name, "Other words.")
                 self.assertEqual(code, 1)
                 self.assertTrue(said.startswith(f"refused: {one} has the owner's yes recorded"), said)
-                self.assertIn(f"`move {one} rejected --why ...`, then `move {one} discovered --why ...`", said)
+                self.assertIn(f"`unyes {one} --why ...`", said)
                 self.assertEqual(path.read_bytes(), before)
         self.t.move(one, "blocked", why="later")
         with self.refused("has the owner's yes recorded"):
             self.t.set_section(one, "What", "Other words.")
-        self.t.move(one, "rejected", why="its text changes")  # the way the refusal names
+        self.t.move(one, "rejected", why="its text changes")  # the other way to set a yes aside, which still works
         self.t.move(one, "discovered", why="to be asked again")
         self.assertEqual(self.get(one)["owner_yes"], "-")
         self.t.set_section(one, "What", "Other words.")
@@ -1510,6 +1510,151 @@ class NothingStuckAndNothingUnseen(History):
         self.assertEqual((done.returncode, done.stdout.splitlines()),
                          (1, [f"{name}{why}" for name in ("TLS-002-a-pipe.md", "TLS-003-a-pipe.md", "TLS-004-a-device.md")]
                              + ["4 tickets, 3 faults"]), done.stderr)
+
+
+class UnderAYes(History):
+    """TLS-180, the owner's choice of Dec 30, 2026: under a recorded yes the title and the tests are held still, the list
+    of files may lose an entry but never gain one, and `unyes` takes a yes back."""
+    PATHS = "app/src/, docs/a.md, tests/*.py"
+
+    def approved_by_the_owner(self, words: str = "Yes, as it stands.", state: str = "proposed") -> str:
+        one = self.new(f"Ticket {len(self.t.tickets())}", owner=True)
+        self.t.move(one, "analyzed")
+        self.t.move(one, "proposed")
+        self.t.set_section(one, "Accepted when", "- the check passes")
+        self.t.set_field(one, "paths", self.PATHS)
+        self.t.set_field(one, "tests", "make check")
+        self.t.owner_yes(one, "2026-12-28", words)
+        if state == "approved":
+            self.t.move(one, "approved")
+        return one
+
+    def held(self, ticket_id: str, field: str, value: str, what: str) -> None:
+        path = self.t.find(ticket_id)[0]
+        before = path.read_bytes()
+        self.refuses(f"{ticket_id}: the owner's yes of 2026-12-28 holds its {what}.*take the yes back \\(`unyes {ticket_id} --why ...`",
+                     "set", ticket_id, field, value)
+        self.assertEqual(path.read_bytes(), before)
+
+    def accepted(self, *words: str) -> None:
+        self.assertEqual(self.command(*words)[::2], (0, ""), words)
+
+    def test_the_title_and_the_tests_are_held_under_a_yes_and_free_without_one(self) -> None:
+        free = self.new("No yes")
+        for field, values in (("title", ("Another title", "A third")), ("tests", ("make check", "true")),
+                              ("paths", ("app/", "app/, docs/, tests/"))):
+            for value in values:
+                self.accepted("set", free, field, value)
+        one = self.approved_by_the_owner()
+        for state in ("proposed", "approved", "blocked"):
+            if state == "approved":
+                self.t.move(one, "approved")
+            elif state == "blocked":
+                self.t.move(one, "blocked", why="later")
+            title = self.get(one)["title"]
+            for field, value in (("title", "Other words"), ("title", title), ("title", title + "."), ("title", ""),
+                                 ("tests", "true"), ("tests", "make check"), ("tests", "")):
+                with self.subTest(state=state, field=field, value=value):
+                    self.held(one, field, value, f"{field} still")
+        self.accepted("set", one, "priority", "high")  # the other fields are as before
+
+    def test_the_paths_lose_entries_under_a_yes_and_never_gain_one(self) -> None:
+        one = self.approved_by_the_owner()
+        for value in (self.PATHS + ", agents/", "agents/", "app/src/, docs/a.md, tests/", "app/, docs/a.md", "app/src/x.c, docs/a.md",
+                      "app/src, docs/a.md", "App/src/, docs/a.md", "./app/src/", "app/src/, docs/b.md", "app/src/,docs/a.md,x,y",
+                      "", " , ", "`,`", "-", "unknown"):
+            with self.subTest(value=value):
+                self.held(one, "paths", value, "paths \\(")
+        self.accepted("set", one, "paths", "tests/*.py app/src/ `docs/a.md`")  # the same entries, in another order
+        self.accepted("set", one, "paths", "docs/a.md, app/src/")  # one taken out
+        self.held(one, "paths", self.PATHS, "paths \\(")  # what was taken out is not put back
+        self.accepted("set", one, "paths", "docs/a.md")
+        self.assertEqual((self.get(one)["paths"], self.get(one)["owner_yes"], self.t.faults()),
+                         ("docs/a.md", "2026-12-28: Yes, as it stands.", []))
+
+    def test_unyes_keeps_the_yes_word_for_word_and_the_ticket_is_asked_again(self) -> None:
+        words = 'He said "yes": lower it by two. Nothing else | --- \'so\' ## Pok\u00e9mon \\1'
+        one = self.approved_by_the_owner(words)
+        path = self.t.find(one)[0]
+        before = self.body(one).splitlines()
+        self.accepted("unyes", one, "--why", "recorded on\n the wrong  ticket")
+        t = self.get(one)
+        self.assertEqual((t["status"], t["owner_yes"], t["paths"], t["tests"], self.t.faults()),
+                         ("proposed", "-", self.PATHS, "make check", []))
+        self.assertEqual(self.body(one).splitlines(),
+                         [*before, f'- 2026-12-29, the orchestrator: the owner\'s yes taken back: "2026-12-28: {words}". '
+                                   "Reason: recorded on the wrong ticket"])
+        self.assertIn(f"[{one}]({path.relative_to(self.here).as_posix()})", (self.here / "BOARD.md").read_text())
+        self.accepted("section", one, "What", "Other words.")
+        self.accepted("set", one, "title", "Another title")
+        self.accepted("yes", one, "2026-12-29", "Yes, with the other words.")
+        self.accepted("move", one, "approved")
+        log = self.t.section(self.body(one), "Log")
+        order = [log.index(part) for part in ("yes of 2026-12-28 recorded", "yes taken back", "yes of 2026-12-29 recorded")]
+        self.assertEqual((order, self.t.section(self.body(one), "Decided"), "rejected" in log), (sorted(order), "", False))
+        self.assertEqual(self.command("check")[:2], (0, "1 tickets, 0 faults"))
+
+    def test_unyes_takes_an_approved_ticket_back_to_proposed(self) -> None:
+        one = self.approved_by_the_owner(state="approved")
+        self.accepted("unyes", one, "--why", "asked about another thing", "--by", "orchestrator")
+        self.assertEqual((self.get(one)["status"], self.get(one)["owner_yes"]), ("proposed", "-"))
+        self.assertEqual(self.t.section(self.body(one), "Log").splitlines()[-1],
+                         '- 2026-12-29, orchestrator: the owner\'s yes taken back, approved to proposed: '
+                         '"2026-12-28: Yes, as it stands.". Reason: asked about another thing')
+        self.assertEqual(self.command("check")[:2], (0, "1 tickets, 0 faults"))
+        self.refuses("needs the owner's yes, and none is recorded", "move", one, "approved")
+
+    def test_where_unyes_is_refused(self) -> None:
+        one = self.new("No yes")
+        self.refuses(f"{one} has no recorded yes of the owner to take back", "unyes", one, "--why", "x")
+        one = self.approved_by_the_owner()
+        for words in (("unyes", one), ("unyes", one, "--why", ""), ("unyes", one, "--why", "  \n\t ")):
+            with self.subTest(words=words):
+                self.refuses("a yes is taken back with its reason \\(--why\\)", *words)
+        ways = {"implementing": f"move it back to `approved` first \\(`move {{0}} approved`\\)",
+                "testing": f"move it back to `approved` first \\(`move {{0}} implementing`, then `move {{0}} approved`\\)",
+                "review": f"move it back to `approved` first \\(`move {{0}} implementing`, then `move {{0}} approved`\\)",
+                "complete": "a closed ticket keeps its yes"}
+        for state, why in ways.items():
+            other = self.approved_by_the_owner(state="approved")
+            self.t.set_field(other, "assignee", "coder-1")
+            self.t.set_field(other, "reviewer", "code-reviewer")
+            for step in self.t.ORDER[self.t.ORDER.index("implementing"):self.t.ORDER.index(state) + 1]:
+                if step == "complete":
+                    path, t = self.t.find(other)  # past the tool: what is tried is the closed ticket, not the closing
+                    self.t.write(path, {**t, "status": step}, self.t.body_of(path))
+                    self.t.file_all()
+                else:
+                    self.t.move(other, step)
+            with self.subTest(state=state):
+                self.refuses(f"{other} is {state}: {why.format(other)}", "unyes", other, "--why", "x")
+            if state != "complete":  # the way the line names leads on
+                for step in ([] if state == "implementing" else ["implementing"]) + ["approved"]:
+                    self.accepted("move", other, step)
+                self.accepted("unyes", other, "--why", "x")
+        for state in ("blocked", "deferred"):
+            self.t.move(one, state, why="later")
+            with self.subTest(state=state):
+                self.refuses(f"{one} is {state}: .*move it on first \\(`move {one} proposed`\\)", "unyes", one, "--why", "x")
+            self.t.move(one, "proposed")
+        self.t.move(one, "rejected", why="not wanted")
+        self.refuses(f"{one} is rejected: a closed ticket keeps its yes", "unyes", one, "--why", "x")
+        early = self.new("A yes before it was proposed")
+        self.t.set_section(early, "Accepted when", "- the check passes")
+        self.t.owner_yes(early, "2026-12-28", "Yes.")
+        for state, after in (("discovered", "analyzed"), ("analyzed", "proposed")):
+            with self.subTest(state=state):
+                self.refuses(f"{early} is {state}: .*\\(`move {early} {after}`\\)", "unyes", early, "--why", "x")
+            self.t.move(early, after)
+
+    def test_log_refuses_a_text_that_would_be_the_tools_line_for_a_yes_taken_back(self) -> None:
+        one = self.new()
+        for text in ('the owner\'s yes taken back: "2026-12-28: Yes.". Reason: x',
+                     '  the owner\'s yes taken back, approved to proposed:\n"2026-12-28: Yes.". Reason: x '):
+            with self.subTest(text=text):
+                self.refuses("that text is the tool's own line for a yes taken back", "log", one, text)
+        for text in ("the owner's yes taken back: by mistake", 'read: the owner\'s yes taken back: "a". Reason: b'):
+            self.accepted("log", one, text)
 
 
 class RealDay(Made):

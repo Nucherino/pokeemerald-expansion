@@ -9,6 +9,7 @@ python3 agents/tickets/ticket.py new ui "The clock overlaps the money" --seen 3 
 python3 agents/tickets/ticket.py propose agents/tickets/proposals/r6-balance.md
 python3 agents/tickets/ticket.py set UI-009 paths "app/src/monotype/ui/"
 python3 agents/tickets/ticket.py yes BAL-041 2026-12-30 "Yes, lower Nosepass by two levels."
+python3 agents/tickets/ticket.py unyes BAL-041 --why "recorded on the wrong ticket"
 python3 agents/tickets/ticket.py move UI-009 approved
 python3 agents/tickets/ticket.py log UI-009 "built: the clock moved two tiles left, the unit tests pass" --by coder-1
 python3 agents/tickets/ticket.py log UI-009 "the picture is right" --by code-reviewer --verdict accept --commit 1a2b3c4d5e
@@ -35,7 +36,7 @@ board and the closed list again and says what is not as the tool would have left
   of the tool opens it;
 - a `migration.tsv` that is not UTF-8 text: the line names it, and the rest is still checked, reading the table as
   far as it can be read. Nothing is written from the table: `set`, `move`, `section`, `propose` and `board` are
-  refused, and `new`, `log` and `yes` write their ticket and then answer `not finished:`;
+  refused, and `new`, `log`, `yes` and `unyes` write their ticket and then answer `not finished:`;
 - a reviewer who is the builder, or whom the Log names as an earlier builder;
 - two tickets being built on one path, or two files with one id;
 - a ticket from `implementing` on whose dependency is not complete (one set aside as `blocked` or `deferred` is not
@@ -54,7 +55,8 @@ orchestrator files both.
 `section ID NAME TEXT` writes What, Expected outcome, Proposed change or Accepted when of a ticket that is not yet
 `approved`, in place of what the section said; on a ticket that was closed once it adds under it, since such a text
 only gains lines. A line of the text does not start a heading (`#`). `--by` is one line of letters, digits, spaces,
-dots, dashes and underscores (so `new --by` takes no comma; `propose` names the finder from the file's title). `log`, `set`, `move`, `yes` and `section` refuse an id that two files share, and name both.
+dots, dashes and underscores (so `new --by` takes no comma; `propose` names the finder from the file's title).
+`log`, `set`, `move`, `yes`, `unyes` and `section` refuse an id that two files share, and name both.
 
 `yes` is refused on a ticket with nothing under Accepted when: the move to `approved` asks for that section, and
 under a recorded yes it could not be written. Write it first (`section ID "Accepted when" "..."`), then record the
@@ -62,10 +64,18 @@ yes. On a ticket that is `approved` or further (a held one: by its `resume` stat
 can be with that section empty, the refusal says instead that the section is written only before a ticket is
 approved, so this ticket takes no yes as it is; put the work into a new ticket.
 
-A yes of the owner is for the words the owner saw: on a ticket that has one recorded, `section` is refused. To change
-the text, the yes is taken back by closing the ticket and reopening it (`move ID rejected --why ...`, then
-`move ID discovered --why ...`, which sets the yes aside into the Log), the section is written (added under what it
-said, as on every ticket that was closed once), and the owner is asked again (`yes`).
+A yes of the owner is for the ticket as the owner saw it. On a ticket that has one recorded, `section`,
+`set ID title` and `set ID tests` are refused, and `set ID paths` is taken only where the list is not empty and
+every entry of it is an entry of the old one, compared as written (`app/src` and `app/src/` are two): the files
+only shrink. So `paths` and `tests` are set before `yes`: where one is `-`, it cannot be set under a yes. The yes
+holds no other field.
+
+`unyes ID --why TEXT [--by WHO]` takes a yes back. It writes one line into the Log, with the yes word for word and
+the reason, and empties `owner_yes`. It takes a `proposed` or `approved` ticket; an `approved` one is `proposed`
+again in the same step, which is no `move`. A ticket in `implementing`, `testing` or `review` is first moved back
+to `approved`, a held one first goes back to its `resume` state, and a `discovered` or `analyzed` one first moves
+on to `proposed`. A closed ticket keeps its yes, which a reopening sets aside. Then the ticket is changed and the
+owner is asked again (`yes`). `log` refuses a text that is the line `unyes` writes.
 
 Who built a ticket is read only from the Log line `set ID assignee NAME` writes, taken as a whole line, so a text that
 quotes the words names nobody. `log` refuses a text that is that line and nothing more.
@@ -78,7 +88,7 @@ quotes the words names nobody. `log` refuses a text that is that line and nothin
 | `owner_team` | who owns it: `balance`, `player-experience`, `art`, `engineering`, or a specialist, `documentation` or `qa`. Filled from the lens (bugs and tools to engineering; ui, animation and sprites to art; text to player-experience; docs to documentation; release to qa); `set` changes it |
 | `status`, `resume` | the state (below). `resume` is the state a blocked or deferred ticket goes back to, `-` otherwise |
 | `priority` | `blocker`, `high`, `normal`, `low` |
-| `needs_owner`, `owner_yes` | `yes`: not built before the owner says so (balance, story, wild lists, new art, redesigns, anything public or that costs tokens). `set` makes it `yes` and never `no` again. `owner_yes` is the day of that yes and the owner's words, written by `yes`; a ticket that needs one does not become `approved` without it. The tool records the words; it cannot know who said them |
+| `needs_owner`, `owner_yes` | `yes`: not built before the owner says so (balance, story, wild lists, new art, redesigns, anything public or that costs tokens). `set` makes it `yes` and never `no` again. `owner_yes` is the day of that yes and the owner's words, written by `yes`; a ticket that needs one does not become `approved` without it. `unyes` takes a recorded yes back and keeps it in the Log. The tool records the words; it cannot know who said them |
 | `size` | `small` (one place), `normal`, `hard` (crosses systems: goes to the senior coder) |
 | `seen` | how many games or checks showed it. A repeat raises this; it does not get a new ticket |
 | `found_by`, `evidence` | who, and a file, line, picture or table row that shows it |

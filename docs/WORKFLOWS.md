@@ -1060,8 +1060,10 @@ writes no page and says so in one line.
 
 ## Tickets
 
-`python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,
-`… move ID STATE [--commit SHA]`, `… log ID "TEXT" [--verdict accept|fix|reject|ready|not-ready --commit SHA]`,
+`python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE` (under a recorded yes
+of the owner not the title or the tests, and `paths` only loses entries), `… yes ID DATE "WORDS"`,
+`… unyes ID --why TEXT` (takes a yes back), `… move ID STATE [--commit SHA]`,
+`… log ID "TEXT" [--verdict accept|fix|reject|ready|not-ready --commit SHA]`,
 `… section ID NAME "TEXT"` (the text of a ticket that is not yet approved and has no yes of the owner recorded),
 `… check [--base COMMIT]`, `… board`. The fields, the states, which moves are legal, what each needs and what
 `check` finds: `agents/tickets/README.md`.

@@ -94,7 +94,9 @@ python3 agents/tickets/ticket.py move ID blocked --why TEXT
 
 6. After the owner has answered yes, **the orchestrator** records the day and the owner's own words, then moves
    the ticket back to the state it was in (its `resume` field). Never before the answer. `yes` is refused on a
-   ticket with nothing under "Accepted when" ([move a ticket](03-move-a-ticket.md), "If it fails").
+   ticket with nothing under "Accepted when" ([move a ticket](03-move-a-ticket.md), "If it fails"). Set the
+   ticket's `paths` and `tests` before `yes` (`ticket.py set`, which writes): under the recorded yes `tests`
+   cannot be changed and `paths` only loses entries.
 
 ```
 python3 agents/tickets/ticket.py yes ID DATE "WORDS"
@@ -146,6 +148,11 @@ the tickets folder). A blocked ticket shows `status: blocked` and `resume:` its 
 `fleet.sh` asks `job_auth.py`. The ticket tests are in `agents/orchestrator/tests/test_tickets.py`, the queue's in
 `agents/orchestrator/tests/test_scheduler.py`, the play line's in `tests/tools_check.py`.
 
+Under a recorded yes, `ticket.py` also refuses `section`, a `set` of `title` or `tests`, and a `set` of `paths`
+that adds an entry or empties the list (`test_section_is_refused_under_a_recorded_yes`,
+`test_the_title_and_the_tests_are_held_under_a_yes_and_free_without_one`,
+`test_the_paths_lose_entries_under_a_yes_and_never_gain_one`).
+
 **What only a rule holds:**
 
 - That the words are the owner's. `ticket.py` and `scheduler.py` record what they are given.
@@ -195,13 +202,19 @@ the game, something public, or paid jobs.
 
 ## Rollback
 
-The read steps have nothing to roll back. For a yes recorded in error on an open ticket, `ticket.py` has no word
-that only removes it. **The orchestrator** takes it back by closing the ticket and reopening it
-(`move ID rejected --why TEXT`, then `move ID discovered --why TEXT`; both write). The reopening sets the yes aside
-into the Log, with the builder, the reviewer and the tests. The ticket starts again at `discovered`, its rejection
-stays under Decided, and from then on `section` only adds to a section's text. A ticket in `testing` goes to
-`implementing` before it can be rejected ([how to move a ticket](03-move-a-ticket.md)). Do not edit the ticket by
-hand; tell the orchestrator and the owner.
+The read steps have nothing to roll back. A yes recorded in error is taken back by **the orchestrator**. This
+writes the ticket and the board:
+
+```
+python3 agents/tickets/ticket.py unyes ID --why TEXT
+```
+
+The Log keeps the yes word for word with the reason, `owner_yes` is `-` again, an `approved` ticket is `proposed`
+again, and nothing is rejected. `unyes` takes a `proposed` or `approved` ticket. A ticket in `implementing` goes
+back with `move ID approved` first, and one in `testing` or `review` with `move ID implementing`, then
+`move ID approved`. A held one first goes back to its `resume` state, and a `discovered` or `analyzed` one first
+moves on to `proposed` ([how to move a ticket](03-move-a-ticket.md)). A closed ticket keeps its yes, which a
+reopening sets aside. Do not edit the ticket by hand; tell the orchestrator and the owner.
 
 ## Escalation
 

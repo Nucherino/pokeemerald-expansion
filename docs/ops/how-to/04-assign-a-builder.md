@@ -41,9 +41,10 @@ python3 agents/tickets/ticket.py set <ID> assignee coder-1
 python3 agents/tickets/ticket.py move <ID> implementing
 ```
 
-`paths` is everything the builder may change. The name is a seat's, never a person's. The tool commits nothing:
-commit the ticket change, because the worktree is made from the current commit. Then make the worktree
-(**this writes**; orchestrator only):
+`paths` is everything the builder may change. Under a recorded yes of the owner it only loses entries, so a ticket
+that needs a yes has its `paths` set before the `yes` line ([guide 03](03-move-a-ticket.md)). The name is a seat's,
+never a person's. The tool commits nothing: commit the ticket change, because the worktree is made from the current
+commit. Then make the worktree (**this writes**; orchestrator only):
 
 ```sh
 sh agents/teams/worktree.sh <ID>
@@ -84,6 +85,9 @@ The tool (`refused:`, nothing changed):
 - `refused: <ID>: its paths are files, folders or patterns of the repository, written from its root, with commas
   between them: '<word>' is not one`
   Write each path from the root, without `./`, `..` or other marks.
+- `refused: <ID>: the owner's yes of <DATE> holds its paths (an entry may be taken out, none added, the list not
+  emptied). ...`
+  Keep to the entries the ticket has, or take the yes back ("Escalation").
 - `refused: a builder's or a reviewer's name is letters, digits, spaces, dots, dashes and underscores`
 - `refused: <ID> is <state>: its builder does not change now. Move it back to implementing first`
 - `refused: <ID> depends on <ID>, which is not complete`
@@ -130,4 +134,6 @@ Log, and the tool never takes that name as this ticket's reviewer.
 - A ticket with `needs_owner: yes` cannot reach `approved` without the owner's recorded yes. Spending tokens
   beyond the session also needs the owner ([CLAUDE.md](../../../CLAUDE.md), "Who decides").
 - A builder that needs a decision or a file outside `paths` stops and says so. The orchestrator widens the paths
-  or asks the owner. A second try or a hard ticket can go to `senior-coder`: the orchestrator's call.
+  or asks the owner. A recorded yes holds the paths: the orchestrator then moves the ticket back to `approved`,
+  takes the yes back ([guide 14](14-escalate-owner-gated-work.md), "Rollback"), sets the paths and asks the owner
+  again. A second try or a hard ticket can go to `senior-coder`: the orchestrator's call.

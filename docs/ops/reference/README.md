@@ -53,7 +53,7 @@ That is what it printed on Dec 30, before TLS-109 reached `dev`. `as_of: "2026-1
 |---|---|---|
 | 1 | `grep -c "^. [0-9]" docs/ops/reference/unsafe-paths.md` | `15` (the rows of the table) |
 | 2 | `python3 agents/tickets/ticket.py check` | `357 tickets, 0 faults` |
-| 3 | `python3 agents/tickets/ticket.py --help` | `usage: ticket.py [-h] {new,propose,set,yes,move,log,section,check,board} ...` |
+| 3 | `python3 agents/tickets/ticket.py --help` | `usage: ticket.py [-h]` `{new,propose,set,yes,unyes,move,log,section,check,board} ...` |
 | 4 | `python3 agents/orchestrator/check_config.py` | `checked the settings files and ... agents/teams/README.md: 0 faults` |
 | 5 | `grep -e "^in_force:" -e "^as_of:" agents/config/models.yaml` | `in_force: true`, `as_of: "2026-12-30"` |
 | 6 | `python3 tests/evidence_check.py` | `...: 0 changed or missing` |
@@ -71,6 +71,7 @@ That is what it printed on Dec 30, before TLS-109 reached `dev`. `as_of: "2026-1
 - Row 1 counts the rows of the fifteen-path table. The state of each path is in
   [The unsafe paths](unsafe-paths.md): its Status and Disposition columns are what the audit recorded on Dec 30,
   not today's, and its Since column holds the register's line on what changed afterwards, as of the time it names.
-- Rows 3 and 8 show the first line of the help. Row 8 asks one script; put another script's name in its place.
+- Row 3 shows the usage, which takes two lines, and row 8 the first line of the help. Row 8 asks one script; put
+  another script's name in its place.
 - Row 12 can make the locks' folder and its guard file, outside the checkout; it takes no lock.
 - Row 15: no script prints a team's dependencies.

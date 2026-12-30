@@ -2,8 +2,11 @@
 
     python3 agents/tickets/ticket.py new TEAM "Title" [--seen N] [--owner] [--size hard] [--priority high] [--by WHO]
     python3 agents/tickets/ticket.py propose FILE          (files every proposal of one team's proposals file)
-    python3 agents/tickets/ticket.py set ID FIELD VALUE    (any field but id, team, status, resume, owner_yes)
+    python3 agents/tickets/ticket.py set ID FIELD VALUE    (any field but id, team, status, resume, owner_yes; under a
+                                                            recorded yes not title or tests, and paths only lose entries)
     python3 agents/tickets/ticket.py yes ID DATE "WORDS"   (the owner's yes: its day and its words)
+    python3 agents/tickets/ticket.py unyes ID --why TEXT [--by WHO]   (takes a yes back: of a proposed or approved ticket,
+                                                            which is proposed afterwards; the Log keeps the yes)
     python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT] [--commit SHA]   (--commit: review, complete)
     python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
                                      [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)
@@ -96,6 +99,9 @@ STEERING = ".claude"
 # What `set ID paths ...` says after its Log line's day and `by`. A verdict logged before such a line was given for
 # other paths: it counts only for the commit it names.
 PATHS_SET = r"paths set to '[^\n]*' \(it was '[^\n]*'\)\."
+# What `unyes` says after its Log line's day and `by`: the yes as the header had it, its day and its words, and why it
+# was taken back. `log` refuses a text that is this.
+UNYES = r"the owner's yes taken back(, approved to proposed)?: \"[^\n]*\"\. Reason: [^\n]*"
 DEV = "refs/remotes/origin/dev"  # dev as last fetched, as tests/evidence_check.py names it: `check` lists what closed since
 ALWAYS = ["What", "Proposed change", "Log"]  # the sections every ticket has, also one migrated from the old form
 PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
@@ -553,6 +559,12 @@ def set_field(ticket_id: str, field: str, value: str, by: str = "the orchestrato
     if t["status"] in CLOSED and field != "tokens":
         raise No(f"{ticket_id} is {t['status']}: reopen it first (`move {ticket_id} discovered --why ...`)")
     value, body = value.strip(), body_of(path)
+    # The owner's choice of Dec 30, 2026 (TLS-180): under a yes the title and the tests stay, and the files only shrink.
+    if field in ("title", "tests", "paths") and t["owner_yes"] not in (NONE, UNKNOWN):
+        if field != "paths" or not names(value) or not set(names(value)) <= set(names(t["paths"])):
+            held = "paths (an entry may be taken out, none added, the list not emptied)" if field == "paths" else f"{field} still"
+            raise No(f"{ticket_id}: the owner's yes of {t['owner_yes'][:10]} holds its {held}. To change that, take the yes back "
+                     f"(`unyes {ticket_id} --why ...`, on a ticket that is proposed or approved) and ask the owner again")
     if field == "seen" and not re.fullmatch(NUMBER, value):
         raise No("seen is a number: how many games or checks showed it")
     if field == "tokens" and not re.fullmatch(NUMBER, value):
@@ -596,6 +608,29 @@ def owner_yes(ticket_id: str, date: str, words: str, by: str = "the orchestrator
     write(path, t, add_to(body_of(path), "Log", log_line(by, f"the owner's yes of {date} recorded: \"{words.strip()}\"")))
 
 
+def unyes(ticket_id: str, why: str, by: str = "the orchestrator") -> None:
+    """Takes a recorded yes back from a `proposed` or `approved` ticket, which is `proposed` afterwards: it was approved
+    with that yes. One line of the Log holds the yes word for word and the reason."""
+    path, t = find(ticket_id)
+    was, why = t["status"], " ".join(why.split())
+    if t["owner_yes"] in (NONE, UNKNOWN):
+        raise No(f"{ticket_id} has no recorded yes of the owner to take back")
+    if was in CLOSED:
+        raise No(f"{ticket_id} is {was}: a closed ticket keeps its yes; a reopening sets it aside (`move {ticket_id} discovered --why ...`)")
+    if was in ("implementing", "testing", "review"):
+        steps = ([] if was == "implementing" else ["implementing"]) + ["approved"]
+        raise No(f"{ticket_id} is {was}: move it back to `approved` first (" + ", then ".join(f"`move {ticket_id} {step}`" for step in steps) + ")")
+    if was not in ("proposed", "approved"):
+        raise No(f"{ticket_id} is {was}: a yes is taken back from a `proposed` or `approved` ticket only; move it on first "
+                 f"(`move {ticket_id} {t['resume'] if was in HELD else ORDER[ORDER.index(was) + 1]}`)")
+    if not why:
+        raise No("a yes is taken back with its reason (--why)")
+    back = ", approved to proposed" if was == "approved" else ""
+    line = f"the owner's yes taken back{back}: \"{t['owner_yes']}\". Reason: {why}"
+    t["owner_yes"], t["status"] = NONE, "proposed"
+    write(path, t, add_to(body_of(path), "Log", log_line(by, line)))
+
+
 def log(ticket_id: str, text: str, by: str = "the orchestrator", verdict: str | None = None, commit: str | None = None) -> None:
     path, t = find(ticket_id)
     text = " ".join(text.split())
@@ -605,6 +640,8 @@ def log(ticket_id: str, text: str, by: str = "the orchestrator", verdict: str | 
         raise No("that text is the tool's own line for a builder, which `set ID assignee NAME` writes: say it in other words")
     if re.fullmatch(VERDICT, text):
         raise No("that text is the tool's own line for a verdict, which `log ID TEXT --verdict V --commit SHA` writes: say it in other words")
+    if re.fullmatch(UNYES, text):
+        raise No("that text is the tool's own line for a yes taken back, which `unyes ID --why TEXT` writes: say it in other words")
     if (verdict is None) != (commit is None):
         raise No("--verdict and --commit go together: a verdict is for one commit")
     if verdict is not None:
@@ -628,7 +665,7 @@ def set_section(ticket_id: str, name: str, text: str, by: str = "the orchestrato
         raise No(f"{ticket_id} is {t['status']}: its sections are written only before it is approved")
     if t["owner_yes"] not in (NONE, UNKNOWN):
         raise No(f"{ticket_id} has the owner's yes recorded: its text does not change under it. To take the yes back: "
-                 f"`move {ticket_id} rejected --why ...`, then `move {ticket_id} discovered --why ...`; then write the section and ask the owner again")
+                 f"`unyes {ticket_id} --why ...` (on a ticket that is proposed or approved); then write the section and ask the owner again")
     lines = "\n".join(line.rstrip() for line in text.splitlines()).strip("\n")  # every kind of line end becomes one kind
     if not lines:
         raise No("a section says something")
@@ -913,6 +950,9 @@ def main(arguments: list[str] | None = None) -> int:
     y.add_argument("id")
     y.add_argument("date")
     y.add_argument("words")
+    u = commands.add_parser("unyes")
+    u.add_argument("id")
+    u.add_argument("--why", default="")
     m = commands.add_parser("move")
     m.add_argument("id")
     m.add_argument("state", choices=STATES)
@@ -927,7 +967,7 @@ def main(arguments: list[str] | None = None) -> int:
     c.add_argument("id")
     c.add_argument("name")
     c.add_argument("text")
-    for command in (s, y, m, g, c):
+    for command in (s, y, u, m, g, c):
         command.add_argument("--by", default="the orchestrator")
     k = commands.add_parser("check")
     k.add_argument("--base", default=DEV)
@@ -965,6 +1005,8 @@ def main(arguments: list[str] | None = None) -> int:
             set_field(a.id, a.field, a.value, a.by)
         elif a.command == "yes":
             owner_yes(a.id, a.date, a.words, a.by)
+        elif a.command == "unyes":
+            unyes(a.id, a.why, a.by)
         elif a.command == "move":
             move(a.id, a.state, a.by, a.why, a.commit)
         elif a.command == "log":

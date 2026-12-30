@@ -228,9 +228,9 @@ tickets that the tool writes into `agents/tickets/BOARD.md` and, for the closed 
 
 ## The words that write (not part of this lesson)
 
-`check` is the only word of this tool that you run here. The others (`new`, `propose`, `set`, `yes`, `move`,
-`log`, `section`, `board`) change files. Only the orchestrator runs them, and only in the main checkout (the
-first working folder of its clone). A move has this form:
+`check` is the only word of this tool that you run here. The others (`new`, `propose`, `set`, `yes`, `unyes`,
+`move`, `log`, `section`, `board`) change files. Only the orchestrator runs them, and only in the main checkout
+(the first working folder of its clone). A move has this form:
 
 ```
 python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT] [--commit SHA]

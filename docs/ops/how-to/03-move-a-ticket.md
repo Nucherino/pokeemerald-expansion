@@ -36,20 +36,22 @@ return of a ticket set aside there), and is optional elsewhere.
 ([guide 05](05-assign-a-reviewer.md)), both moves need it.
 
 The way forward, in order, each line run only when its condition is true. `section` replaces what the section
-holds (on a ticket that was closed once, it adds under it). It is refused once the owner's yes is recorded, so
-write the sections before the `yes` line. Read the ticket's file first, and run a `section` line only for a section
-that is empty.
+holds (on a ticket that was closed once, it adds under it). It is refused once the owner's yes is recorded, and
+under that yes `tests` cannot be changed and `paths` only loses entries. So write the sections and set `paths` and
+`tests` before the `yes` line. Read the ticket's file first, and run a `section` line only for a section that is
+empty.
 
 ```sh
 python3 agents/tickets/ticket.py move <ID> analyzed
 python3 agents/tickets/ticket.py section <ID> What "<what is wrong>"                # `proposed` needs it; if empty
 python3 agents/tickets/ticket.py move <ID> proposed
 python3 agents/tickets/ticket.py section <ID> "Accepted when" "<what must be true>" # `approved` needs it; if empty
+python3 agents/tickets/ticket.py set <ID> paths "<path>, <path>"                    # what the builder may change
+python3 agents/tickets/ticket.py set <ID> tests "<the checks the change needs>"
 python3 agents/tickets/ticket.py yes <ID> <DATE> "<the owner's own words>"       # only if needs_owner is yes
 python3 agents/tickets/ticket.py move <ID> approved
-# set paths and assignee: guide 04
+# set assignee: guide 04
 python3 agents/tickets/ticket.py move <ID> implementing
-python3 agents/tickets/ticket.py set <ID> tests "<the checks the change needs>"
 python3 agents/tickets/ticket.py move <ID> testing
 # set reviewer: guide 05
 python3 agents/tickets/ticket.py move <ID> review --commit <SHA>
@@ -117,6 +119,10 @@ For QA's `ready` at `complete`: the class `ClosingAsksForQa`.
   Only a ticket from the old form can say this. Open the new ticket ([guide 02](02-create-a-ticket.md)).
 - ``refused: <ID> needs the owner's yes, and none is recorded (`yes <ID> DATE "WORDS"`)``
   Ask the owner. See "Escalation".
+- `refused: <ID>: the owner's yes of <DATE> holds its tests still. ...`
+  From `set`; the same for `title` (for `paths`, [guide 04](04-assign-a-builder.md)).
+  Leave the field, or take the yes back and ask the owner again
+  ([guide 14](14-escalate-owner-gated-work.md), "Rollback").
 - ``refused: <ID> has no builder or no paths (`set <ID> assignee NAME`, `set <ID> paths ...`)``
   [Guide 04](04-assign-a-builder.md).
 - `refused: <ID> depends on <ID>, which is not complete`
@@ -158,9 +164,10 @@ the builder, the reviewer and the tests aside into the Log: they are given again
 
 Only these moves go back: `implementing` to `approved`; `testing` or `review` to `implementing`; `blocked` or
 `deferred` to the state in `resume`; `complete` or `rejected` to `discovered` (not to the state before).
-From `analyzed`, `proposed` or `approved` there is no step back: no rollback is defined; such a ticket goes on,
-is set aside or is rejected. No rollback is defined for a Log line or a Decided line: no word of the tool removes
-one.
+One step back is no move: `unyes` takes an `approved` ticket with a recorded yes back to `proposed`
+([guide 14](14-escalate-owner-gated-work.md), "Rollback"). From `analyzed`, `proposed`, or `approved` without a
+yes, there is no step back: no rollback is defined; such a ticket goes on, is set aside or is rejected. No
+rollback is defined for a Log line or a Decided line: no word of the tool removes one.
 
 ## Escalation
 
