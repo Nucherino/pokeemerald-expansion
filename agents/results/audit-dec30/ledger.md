@@ -142,7 +142,7 @@ test reads the machine's real emulators). [VERIFIED] by their runs; the orchestr
 
 | Id | Requirement | How it is checked | Expected | Actual | Evidence | Status | Owner approval |
 |---|---|---|---|---|---|---|---|
-| P1 | The commit on `master` passes the nine checks that were skipped on Dec 30 | `pre_push.py --only NAME` for each, in a worktree at `d5928b57` | nine `passed` records | 7 passed so far (build, palettes, unit-tests, smoke, server, harness, double-ko); play-tools and story running | `agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4/` | NOT RUN (in progress) | not needed |
+| P1 | The commit on `master` passes the nine checks that were skipped on Dec 30 | `pre_push.py --only NAME` for each, in a worktree at `d5928b57` | nine `passed` records | nine passed: build, palettes, unit-tests (6,271 tests), smoke (55/55), server, harness, double-ko, play-tools, and the story check ("18/18 types clean in 5566s", ended 04:44:54 UTC), all on the ROM `015f9ed3…` | `agents/results/audit-dec30/baseline/checks/` (nine new files; the records stored at that commit, which say "skipped" on the owner's word, are left as they are); `baseline/tests.md`, section 1 | PASS | not needed |
 | P2 | Frozen surfaces unchanged | section 3 | same fingerprints | same | section 3 | PASS | |
 | P3 | `master` and `dev` refuse a force-push and a deletion | `gh api` reads the ruleset and the rules of each branch | a rule on both | the ruleset `ProtectionRules` (made by the owner by hand, 03:49 UTC): active; `master`, `dev` and the default branch; `deletion` and `non_fast_forward`; no bypass. Each branch lists both rules | `agents/results/audit-dec30/evidence/branch-ruleset.json` | PASS (the session's own two tries were refused, HTTP 403; QA reads it again before TLS-118 closes) | O3, O20 |
 
@@ -217,3 +217,18 @@ Times are UTC, Dec 30.
   put right in the same commit. Its run of the whole folder of orchestrator tests had 2 failures, both known to
   depend on the load of the story check that runs beside it (TLS-127): the folder is run again on an idle machine
   before the landing.
+- 04:36: TLS-108 merged after its second review (accept). By mistake the same commit also carries nine files of
+  this audit (the test records `baseline/tests.md` and eight copied check records): they were staged with it.
+  QA of TLS-108 started in a checkout of its own.
+- 04:38: three more tickets given to coders (TLS-110, TLS-124, TLS-126), three coders at once at most.
+- 04:40: the seat probe's script accepted at its second review (TLS-142). Before the one probe the owner approved,
+  the orchestrator tried the script on one agent of this session (one start, the probe's question with two
+  harmless control tools added to the search): the script read the real record and passed the seat, the search
+  returned the two controls and none of the withheld tools. The controls are being built into the script, so that
+  no seat can pass on a search that shows nothing.
+- 04:43: the balance lead's audit came back (10 findings, 4 optimizations, 13 baseline rows); its verifier and the
+  player-experience lead started.
+- 04:44: the baseline's story check ended: 18 of 18 types clean in 5,566 s. All nine checks that were skipped on
+  Dec 30 have real passing records for the commit on `master` (P1 passes). The baseline's worktree was removed.
+- 04:45: TLS-112 (a check in parts) came back from the senior coder with its review: accept, one test gap to close
+  (no test removes the last part of a set) and one refusal that ends in a traceback; a coder closes both.

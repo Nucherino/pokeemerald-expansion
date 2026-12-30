@@ -38,10 +38,13 @@ audit reads these records (not done yet).
 | S-MCP, L-TLS | `harness`: `uv run tests/play/check_harness.py` | the same | 03:02:13, 03:02:21 | 0 | passed, 8.2 s | `checks/harness.json` | none |
 | S-PLAY | `double-ko`: `uv run tests/play/check_double_ko.py` | the same | 03:02:21, 03:02:39 | 0 | passed, 17.6 s (3 of 3) | `checks/double-ko.json` | none |
 | S-MCP, S-PLAYERS, L-TLS | `play-tools`: `uv run tests/play/check_play.py` | the same | 03:02:39, 03:12:04 | 0 | passed, 565.1 s | `checks/play-tools.json` | none |
-| S-PLAY, L-TXT, L-BUG | `story`: `uv run tests/play/story_check.py -j 4` | the same; coders' and reviewers' tests ran beside it from 03:28 | 03:12:05, running at 04:40 | 0 | running (its record at that commit says "skipped" on the owner's word of Dec 30) | to come: `checks/story.json` | to come |
+| S-PLAY, L-TXT, L-BUG | `story`: `uv run tests/play/story_check.py -j 4` | the same; coders' and reviewers' tests ran beside it from 03:28 | 03:12:05, 04:44:54 | 0 | passed, 5,569.2 s ("18/18 types clean in 5566s"); the record stored at that commit says "skipped" on the owner's word of Dec 30 and is left as it is | `checks/story.json` here | none |
 
-The eighteen finished checks add up to 1,379 s (23 minutes) one after another on four cores [V, summed from the
-records].
+The eighteen other checks add up to 1,379 s (23 minutes) one after another on four cores, and the story check
+alone took 5,569 s (93 minutes): 6,948 s, 116 minutes, for all nineteen [V, summed from the records]. The story
+check ran beside the tests of up to four coders and reviewers; on an idle machine it may be faster [U: not
+measured idle]. Its four batches of types ended at 03:29, 03:52, 04:13 and 04:33, and the last two types at 04:44
+[V, from the times of its sheets]: about 20 minutes for four types at once.
 
 ## 2. The audit's inspections (no file changed)
 
