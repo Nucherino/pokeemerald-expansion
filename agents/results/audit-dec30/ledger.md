@@ -206,9 +206,10 @@ reviewed and checked each, as it happens.
 | DOC-027 | The reviewer's role file names the verdicts the ticket tool takes | doc-keeper-49 | code-reviewer: accept | ready | complete |
 | DOC-028 | Three sentences about the settings check say what the check does | doc-keeper-49 | code-reviewer: accept | ready | complete |
 | DOC-029 | The reviewer's role file says which verdict a change outside the ticket's paths gets | doc-keeper-53 | code-reviewer: accept | ready | complete |
-| DOC-030 | The check machine's brief and the landing's steps, after the first run on real machines |  |  |  | approved |
+| DOC-030 | The check machine's brief and the landing's steps, after the first run on real machines | doc-keeper-84 | code-reviewer: accept |  | review |
 | DOC-031 | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | doc-keeper-82 | code-reviewer: accept |  | review |
 | DOC-032 | The teams' guide says who counts toward the three that build at once | doc-keeper-106 | code-reviewer: accept | ready | complete |
+| DOC-033 | The pool machine's brief sends no message: its branch is the report | doc-keeper-117 |  |  | implementing |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -279,7 +280,7 @@ reviewed and checked each, as it happens.
 | TLS-174 | A change to a file the settings check scans asks for the settings check | coder-118 | code-reviewer: accept | ready | complete |
 | TLS-175 | The settings check reads a committed local settings file too | coder-84 | code-reviewer: accept | ready | complete |
 | TLS-176 | The gate's line about the hook holds in three more cases | coder-71 | code-reviewer: accept | ready | complete |
-| TLS-177 | The check machines' script sorts the gate's reasons without reading their wording | coder-130 | code-reviewer: accept |  | review |
+| TLS-177 | The check machines' script sorts the gate's reasons without reading their wording | coder-130 | code-reviewer: accept | ready | complete |
 | TLS-178 | The seat probe counts a message once, and the cost script's opening text says what a row is | coder-88 | code-reviewer: accept | ready | complete |
 | TLS-179 | The ticket tool refuses a yes that would leave a ticket stuck | coder-120 | code-reviewer: accept | ready | complete |
 | TLS-180 | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back |  |  |  | proposed |
@@ -287,7 +288,7 @@ reviewed and checked each, as it happens.
 | TLS-182 | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | coder-69 | code-reviewer: accept | ready | complete |
 | TLS-183 | The evidence check: the edges its reviewers left open | coder-90 | code-reviewer: accept | ready | complete |
 | TLS-184 | A file named like a standard module cannot stand beside the gate's scripts unnoticed | coder-154 | code-reviewer: accept |  | review |
-| TLS-185 | The guard over what approves a paid job also names the scripts that start players | coder-164 |  |  | implementing |
+| TLS-185 | The guard over what approves a paid job also names the scripts that start players | coder-164 | code-reviewer: accept |  | review |
 | TLS-186 | A job's record names the commit whose files its command read | coder-103 | code-reviewer: accept | ready | complete |
 | TLS-187 | The workflow's test says where its two readers still differ | coder-86 | code-reviewer: accept | ready | complete |
 | TLS-188 | The settings check sees a model in a command or a skill file, and a second effort in a launcher | coder-109 | code-reviewer: accept | ready | complete |
@@ -300,18 +301,20 @@ reviewed and checked each, as it happens.
 | TLS-195 | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs |  |  |  | approved |
 | TLS-196 | The ticket check names an archived ticket it cannot read, and goes on | coder-110 | code-reviewer: accept | ready | complete |
 | TLS-197 | The interviewers' cost rows record the time in UTC |  |  |  | approved |
-| TLS-198 | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | coder-158 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-198 | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | coder-158 | code-reviewer: accept |  | review |
 | TLS-199 | The guard over the build files names the make files the build includes and runs in other folders |  |  |  | approved |
 | TLS-200 | The lock test's list of a job kind's settings knows `reads` | coder-122 | code-reviewer: accept | ready | complete |
 | TLS-201 | The page of the queue shows each kind's `commit` and `reads` | coder-128 | code-reviewer: accept | ready | complete |
 | TLS-202 | The animation sheet's "before": four inputs that end badly or mislead | coder-140 | code-reviewer: accept | ready | complete |
 | TLS-203 | A top-up's earlier rows come with their settings, and the same rows are one work | coder-134 | code-reviewer: accept |  | review |
 | TLS-204 | The gate's table asks for the settings check for a `.claude` folder written in any case | coder-138 | code-reviewer: accept |  | review |
-| TLS-205 | The spending approval covers the one kind of simulator job the owner approved |  |  |  | approved |
+| TLS-205 | The spending approval covers the one kind of simulator job the owner approved | coder-161 |  |  | implementing |
 | TLS-206 | A top-up is refused unless it runs in the simulator's controlled mode | coder-169 |  |  | implementing |
 | TLS-207 | The gate's own scripts cannot be made to load a file beside them in a standard module's place |  |  |  | approved |
 | TLS-208 | Two broken draw files are refused without the file's name |  |  |  | proposed |
 | TLS-209 | The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED |  |  |  | approved |
+| TLS-210 | A check record that is not UTF-8 ends the gate with a traceback and not with a reason |  |  |  | proposed |
+| TLS-211 | A part's record committed as executable is skipped by collect without a line |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
