@@ -12,7 +12,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-032](open/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 | code-reviewer |
 | [TLS-202](open/TLS-202-the-animation-sheet-s-before-four-inputs.md) | tools | engineering | The animation sheet's "before": four inputs that end badly or mislead | low | 1 | small |  | coder-140 | code-reviewer |
 
-## Implementing (6)
+## Implementing (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -20,6 +20,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-172](open/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** 2026-12-30 | coder-156 |  |
 | [TLS-184](open/TLS-184-a-file-named-like-a-standard-module-cann.md) | tools | engineering | A file named like a standard module cannot stand beside the gate's scripts unnoticed | normal | 1 | small |  | coder-154 |  |
+| [TLS-206](open/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  | coder-169 |  |
 | [TLS-204](open/TLS-204-the-gate-s-table-asks-for-the-settings-c.md) | tools | engineering | The gate's table asks for the settings check for a `.claude` folder written in any case | low | 2 | small |  | coder-138 |  |
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  | doc-keeper-82 |  |
 
@@ -37,7 +38,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
 | [TLS-199](open/TLS-199-the-guard-over-the-build-files-names-the.md) | tools | engineering | The guard over the build files names the make files the build includes and runs in other folders | normal | 1 | small |  |  |  |
-| [TLS-206](open/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  |  |  |
+| [TLS-207](open/TLS-207-the-gate-s-own-scripts-cannot-be-made-to.md) | tools | engineering | The gate's own scripts cannot be made to load a file beside them in a standard module's place | normal | 1 | normal |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-185](open/TLS-185-the-guard-over-what-approves-a-paid-job.md) | tools | engineering | The guard over what approves a paid job also names the scripts that start players | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |

@@ -3,7 +3,7 @@ id: TLS-206
 team: tools
 owner_team: engineering
 title: A top-up is refused unless it runs in the simulator's controlled mode
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the review of TLS-203
 evidence: the review of TLS-203 at `afd4da06` and its second look (both in that ticket's Log, Dec 30): a top-up in played mode whose skill, seed, levels file or healed setting differs from the earlier rows' starts and mixes them; `agents/sim/sim.py`, `save_run`, stops a run under other settings only `if others and args.mode == "controlled"`; `agents/orchestrator/run_job.py`, `earlier_rows`, compares of the job's own settings only the ROM; `agents/orchestrator/sim_jobs.py` writes controlled lines only
 depends_on: -
 paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
-assignee: -
+assignee: coder-169
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_run_job test_scheduler test_sim_jobs; python3 tests/evidence_check.py
 tokens: 0
@@ -70,3 +70,5 @@ may not have left.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aj.md.
 - 2026-12-30, orchestrator: Filed from the two reviews of TLS-203 (both left one should-fix open on purpose: closing it takes a refusal that ticket did not ask for). Approved by the orchestrator under the owner's answer of Dec 30, 16:25 UTC (the audit's ledger, O29: a follow-up is self-approved only when it changes no rule): it adds one refusal to the job runner for a job that only a hand-written command makes (the planner writes controlled lines only), changes no rule of the project, no setting, nothing under agents/sim/ and nothing of the game or its balance. Built after TLS-143, which changes the same script.
 - 2026-12-30, the orchestrator: proposed to approved. a tool fix that needs no yes of the owner's (O27, O29): one more refusal before a simulator job starts, for a job the planner never writes
+- 2026-12-30, the orchestrator: assignee set to 'coder-169' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
