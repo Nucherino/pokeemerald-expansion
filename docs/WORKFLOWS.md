@@ -199,9 +199,14 @@ before anything else.
 
 The workflow runs every check of `agents/config/test-routing.yaml` with that table's command words (the story
 check as one job a type: the table's command with that type after it), and the release build.
-`agents/orchestrator/tests/test_ci.py` fails on this machine when the table and the workflow part ways. The
-workflow judges each command by its exit code (the `sets` check also by printing nothing), not by the table's
-`pass`, `fail` and `equal` lines, and it runs every check whatever the change touches.
+`agents/orchestrator/tests/test_ci.py` fails on this machine when the table and the workflow part ways, and on any
+other change of what the workflow runs or may do: its triggers, its permissions, a job, a step, an action or a
+value, and a second file in `.github/`. A change of `.github/workflows/ci.yml` therefore comes with the same
+change in that test (blank lines, comments outside a step's script, and the story job's list of types, which is
+held to the table, excepted). The push gate does not run it for a change of `.github/` alone: run `python3 -m
+unittest agents/orchestrator/tests/test_ci.py` by hand. The workflow judges each command by its exit code (the
+`sets` check also by printing nothing), not by the table's `pass`, `fail` and `equal` lines, and it runs every
+check whatever the change touches.
 
 | Job | What it runs |
 |---|---|

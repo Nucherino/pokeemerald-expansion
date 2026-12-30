@@ -16,10 +16,17 @@ for the depth of the history, all of it where a check of HISTORY runs; and the j
 every other job and fails unless each one's result is success; GITHUB_ENV and GITHUB_PATH, which change the steps
 after, are named by no step but PATH_LINE. A check that needs the build stands, after it, in the job that builds the
 ROM, or in a job that needs that one and has unpacked its pack.
+
+Beyond the checks, the workflow is held to what EXPECTED writes out. faults() names why an edit is refused: the
+triggers (ON) and what a run may do (PERMISSIONS), a secret, the actions (ACTIONS), a job's runner, needs, `if` and
+time limit, the values of `env`, and every step: a check of the table run as the table does, or a step of EXPECTED
+with its `run`, `uses` and `with` word for word. .github/ holds the workflow and nothing else. Last, one test
+compares the whole workflow with EXPECTED, so that any other edit fails too until this file changes with it.
 """
 import re
 import shlex
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -35,14 +42,34 @@ except ImportError:  # not installed everywhere: the workflow is read without it
 
 WORKFLOW = REPO / ".github/workflows/ci.yml"
 TABLE = REPO / "agents/config/test-routing.yaml"
+GITHUB = REPO / ".github"
 JOBS = ["scripts", "build", "unit", "play", "story", "all"]
+# When the workflow runs and what a run may do. Held apart from EXPECTED: each is a decision of its own.
+TOP_BLOCKS = {
+    "on": (["  push:", "    branches: [master]", "  workflow_dispatch:"],
+           "it starts on a push to master and by hand, and on nothing else"),
+    "permissions": (["  contents: read"], "a run may read the repository and nothing more"),
+    "concurrency": (["  group: ci-${{ github.ref }}", "  cancel-in-progress: true"],
+                    "a newer push replaces the run of the one before, of the same branch only"),
+}
+# The actions the workflow uses, at their versions, each with what its steps are held to.
+ACTIONS = {
+    "actions/checkout@v4": "it checks out the commit that started the run",
+    "actions/cache/save@v4": "only built.tar.gz goes in, under a key with this run's commit in it: a fixed key keeps an old ROM",
+    "actions/cache/restore@v4": "only built.tar.gz comes out, under a key with this run's commit in it: not an old ROM",
+    "actions/upload-artifact@v4": "only the story check's sheets leave a run: no ROM leaves the machine that built it",
+}
+SECRET = re.compile(r"\bsecrets\b\s*[.\[)}]|\bgithub_token\b|\bgithub\s*\.\s*token\b", re.IGNORECASE)
+# The checks that pass, but check less, without the compiler.
+NEEDS_COMPILER = {"orchestrator-tests": "the Makefile test of test_locks.py is skipped without it, and the check passes"}
+MATRIX = re.compile(r"(\n      matrix:\n        type: )\[[^\[\]]*\]")
 TOP_KEYS = {"name", "on", "permissions", "concurrency", "env", "jobs"}
 # The variables every step of every job sees. make takes each variable of its environment as one of its own, so one
 # more (MAKEFLAGS, TESTS) can change what a check does: a new one is named here, with why it cannot.
 ENV = {
     "COMPILER": "package names, which only the workflow's own apt-get lines read; neither a Makefile nor a script does",
     "EMULATOR": "package names, which only the workflow's own apt-get lines read; neither a Makefile nor a script does",
-    "BUILT": "the name of the built ROM's cache entry, which only the cache steps read",
+    "BUILT": "the built ROM's cache entry, named by commit and run: without them a later run would play an old ROM",
 }
 HISTORY = ["evidence"]  # the checks that compare with an old commit, so their checkout takes the whole history
 # The checks that read what the build writes: those the table marks `needs_rom`, and these, held here with their reason.
@@ -59,6 +86,168 @@ JOB_KEYS = {"name", "runs-on", "needs", "if", "timeout-minutes", "strategy", "st
 STEP_KEYS = {"name", "uses", "with", "run", "if", "shell"}
 ALWAYS = (None, "${{ !cancelled() }}")  # the conditions of a step that runs although one before it failed, or as usual
 KEY = re.compile(r"([A-Za-z_][A-Za-z0-9_-]*):(?:\s+(.*))?$")
+# The workflow as it is meant to be: without the blank lines and comments outside its `|` blocks, and with [TYPES] for
+# the story job's matrix, which is held to the routing table's parts.
+EXPECTED = r"""name: CI
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  COMPILER: binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
+  EMULATOR: squashfs-tools xvfb libegl1 libopengl0 libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libpulse0 libasound2t64
+  BUILT: built-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+jobs:
+  scripts:
+    name: Checks that need no build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check that the documents name only files that exist and commands that can run
+        run: python3 tests/docs_check.py
+      - name: Check that the stored evidence and the simulator's files are unchanged
+        run: python3 tests/evidence_check.py
+      - name: Check the tickets
+        run: python3 agents/tickets/ticket.py check
+      - name: Check the roles, seats and settings of the teams
+        run: python3 agents/orchestrator/check_config.py
+      - name: The tests of the simulator
+        run: python3 -m unittest discover -s agents/sim/tests
+      - name: The tests of the calibration
+        run: python3 -m unittest discover -s agents/sim/calibration/tests
+      - name: Check the calibration reports
+        run: python3 agents/sim/calibration/check.py
+      - name: Install the compiler
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
+      - name: The tests of the orchestrator's scripts
+        run: python3 -m unittest discover -s agents/orchestrator/tests
+  build:
+    name: Build the ROM, once
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the compiler
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
+      - name: Build the ROM
+        run: make -j4 -O
+      - name: Check the Pokémon's richer colours
+        run: python3 app/dev_scripts/monotype_rich_palettes.py --check
+      - name: Check that the Leaders', the Elite Four's and the Champion's moves are ones their Pokémon can learn
+        run: |
+          set -o pipefail
+          python3 agents/sim/check_sets.py | tee sets.txt
+          test ! -s sets.txt
+      - name: The tests of the tools
+        run: python3 tests/tools_check.py
+      - name: Pack what the jobs that play the ROM need
+        run: |
+          { printf 'app/pokeemerald.%s\n' gba elf map
+            git ls-files -o -i --exclude-standard app/include app/src app/data | grep -E '\.(h|inc|json)$'; } > built.txt
+          tar -czf built.tar.gz -T built.txt
+          ls -l built.tar.gz
+      - uses: actions/cache/save@v4
+        with:
+          path: built.tar.gz
+          key: ${{ env.BUILT }}
+  unit:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the compiler
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
+      - name: Build the test ROM and run the unit tests
+        run: make check -j4
+  play:
+    name: Smoke test, the players' tools and the release build
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the compiler and what the emulator needs
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER $EMULATOR
+      - uses: actions/cache/restore@v4
+        with:
+          path: built.tar.gz
+          key: ${{ env.BUILT }}
+          fail-on-cache-miss: true
+      - name: Unpack the ROM
+        run: tar -xzmf built.tar.gz && rm built.tar.gz
+      - name: Install the emulator
+        run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Smoke test (every type and starter through the first battle)
+        run: uv run tests/play/smoke.py -j 4
+      - name: The script inside the emulator
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_harness.py
+      - name: The emulator server
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_server.py
+      - name: The players' tools
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_play.py
+      - name: A double battle after a knock-out (BUG-017)
+        if: ${{ !cancelled() }}
+        run: uv run tests/play/check_double_ko.py
+      - name: Build the release ROM
+        if: ${{ !cancelled() }}
+        run: make -j$(nproc) -O release
+      - name: Smoke test on the release ROM
+        if: ${{ !cancelled() }}
+        run: |
+          for end in gba elf map; do cp app/pokeemerald-release.$end app/pokeemerald.$end; done
+          uv run tests/play/smoke.py -j 4
+  story:
+    name: Story check (${{ matrix.type }})
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        type: [TYPES]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the preprocessor and what the emulator needs
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER $EMULATOR
+      - uses: actions/cache/restore@v4
+        with:
+          path: built.tar.gz
+          key: ${{ env.BUILT }}
+          fail-on-cache-miss: true
+      - name: Unpack the ROM
+        run: tar -xzmf built.tar.gz && rm built.tar.gz
+      - name: Install the emulator
+        run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Play every scene as ${{ matrix.type }}
+        run: uv run tests/play/story_check.py -j 4 ${{ matrix.type }}
+      - name: Keep the sheet of text boxes when the type failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: story-${{ matrix.type }}
+          path: tests/play/results/story/
+          retention-days: 7
+          if-no-files-found: ignore
+  all:
+    name: All checks
+    needs: [scripts, build, unit, play, story]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Did every check pass?
+        run: |
+          echo "scripts ${{ needs.scripts.result }}, build ${{ needs.build.result }}, unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}"
+          test "${{ needs.scripts.result }}${{ needs.build.result }}${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}" = successsuccesssuccesssuccesssuccess
+"""
 
 
 class Unread(Exception):
@@ -150,6 +339,8 @@ def read(text: str) -> dict[str, dict]:
     for name, (value, under) in mapping(top["jobs"][1], 2, "the workflow's jobs").items():
         where = f"job {name}"
         keys = mapping(under, 4, where)
+        if "permissions" in keys:
+            raise Unread(f"{where}: has `permissions` of its own: only the top block grants, `contents: read`")
         if value or set(keys) - JOB_KEYS or "steps" not in keys or keys["steps"][0]:
             raise Unread(f"{where}: cannot read it (its keys: {', '.join(keys)})")
         items = []
@@ -160,7 +351,9 @@ def read(text: str) -> dict[str, dict]:
                 items[-1].append(line)
             elif said(line):
                 raise Unread(f"{where}: cannot read the line `{line.strip()}` among its steps")
-        jobs[name] = {"if": scalar(*keys["if"], where) if "if" in keys else None,
+        jobs[name] = {**{key: scalar(*keys[key], f"{where}, {key}") if key in keys else None
+                         for key in ("runs-on", "timeout-minutes")},
+                      "if": scalar(*keys["if"], where) if "if" in keys else None,
                       "needs": keys["needs"][0] if "needs" in keys else None,
                       "matrix": matrix_of(*keys["strategy"], where) if "strategy" in keys else {},
                       "steps": [step_of(item, f"{where}, step {number}") for number, item in enumerate(items, 1)]}
@@ -265,16 +458,120 @@ def built_from(jobs: dict, build: dict) -> dict[str, int]:
     return out
 
 
+def check_of(step: dict, checks: dict) -> str | None:
+    """The check a step runs, when it does nothing else beside; else None."""
+    lines = lines_of(step)
+    named = [(at, names) for at, line in enumerate(lines) if (names := target_of(line, checks))]
+    if ("uses" in step or "with" in step or step.get("shell") not in (None, "bash")
+            or len(named) != 1 or len(named[0][1]) != 1 or named[0][1] == ["?"]):
+        return None
+    at, name = named[0][0], named[0][1][0]
+    why, _, tee = command_line(lines[at], checks[name], "set -o pipefail" in lines[:at] or step.get("shell") == "bash")
+    return None if why or set(lines) - {lines[at], "set -o pipefail", f"test ! -s {tee}"} else name
+
+
+def described(step: dict) -> str:
+    if "uses" in step:
+        return f"`{step['uses']}` with {step.get('with', {})}"
+    return "`" + step.get("run", "").strip().replace("\n", "; ") + "`"
+
+
+def top_faults(text: str) -> list[str]:
+    """What stands outside the jobs: odd characters, secrets, the triggers, the permissions, the values of `env`."""
+    out = ["the workflow: a character that is not plain text, which may end a line for GitHub"] if conf.ODD.search(text) else []
+    out += [f"line {number}: `{line.strip()}` uses a secret or the run's token: no step needs one"
+            for number, line in enumerate(text.split("\n"), 1) if SECRET.search(line)]
+    try:
+        top = mapping(text.split("\n"), 0, "the workflow")
+        env = mapping(top.get("env", ("", []))[1], 2, "the workflow's env")
+    except Unread:  # read() says so
+        return out
+    for key, (wanted, why) in TOP_BLOCKS.items():
+        value, under = top.get(key, (None, []))
+        has = [line.rstrip() for line in under if said(line)]
+        if value != "" or has != wanted:
+            says = "there is none" if value is None else f"it says {value or [line.strip() for line in has]}"
+            out.append(f"the workflow's `{key}`: {says}: {why}")
+    meant = mapping(mapping(EXPECTED.split("\n"), 0, "EXPECTED")["env"][1], 2, "EXPECTED's env")
+    out += [f"the workflow's env {key}: `{env[key][0]}`, not `{meant[key][0]}`: {why}"
+            for key, why in ENV.items() if key in env and env[key][0] != meant[key][0]]
+    return out
+
+
+def held_faults(jobs: dict, checks: dict) -> list[str]:
+    """Where a job or a step is not what EXPECTED writes out. A check's own step may stand where the table lets it."""
+    meant = read(EXPECTED)
+    out = [f"job {job}: it is gone" for job in meant if job not in jobs]
+    for job, body in jobs.items():
+        if job not in meant:
+            out.append(f"job {job}: this test does not know it: every job and step is written out in EXPECTED")
+        wanted = meant.get(job, {"steps": []})
+        out += [f"job {job}: its `{key}` is `{body[key]}`, where this test has `{wanted[key]}`"
+                for key in ("runs-on", "needs", "if", "timeout-minutes") if job in meant and body[key] != wanted[key]]
+        ifs = {check_of(step, checks): step.get("if") for step in wanted["steps"]}
+        left = [step for step in wanted["steps"] if check_of(step, checks) is None]
+        installed = False
+        for number, step in enumerate(body["steps"], 1):
+            where = f"job {job}, step {number} ({step.get('name', 'no name')})"
+            name, pinned = check_of(step, checks), None
+            if "shell" in step:
+                out.append(f"{where}: names a shell (`{step['shell']}`), which no step does")
+            if "uses" in step and step["uses"] not in ACTIONS:
+                out.append(f"{where}: `{step['uses']}` is none of the actions the workflow may use: {', '.join(ACTIONS)}")
+            if name is None:
+                pinned = next((one for one in left if all(one.get(key) == step.get(key) for key in ("run", "uses", "with"))), None)
+                if pinned is None:
+                    why = ACTIONS.get(step.get("uses"), "add it to EXPECTED only with a second party's word")
+                    out.append(f"{where}: {described(step)} is neither a check of the table, run as the table does, nor a "
+                               f"step this test has: {why}")
+                    continue
+                left.remove(pinned)
+            meant_if = ifs.get(name) if name else pinned.get("if")
+            if step.get("if") != meant_if:
+                out.append(f"{where}: its `if` is `{step.get('if')}`, where this test has `{meant_if}`")
+            if name in NEEDS_COMPILER and not installed:
+                out.append(f"check {name}: {where} runs it without the compiler installed before it: {NEEDS_COMPILER[name]}")
+            installed = installed or ("if" not in step and bool(re.search(r"apt-get install .*\$COMPILER\b", step.get("run", ""))))
+        out += [f"job {job}: a step this test has is gone or changed: {described(step)}" for step in left]
+    return out
+
+
+def folder_faults(folder: Path) -> list[str]:
+    """What is in .github/ beside the workflow: another workflow, an action or dependabot would run or be granted."""
+    found = {path.relative_to(folder).as_posix(): path for path in folder.rglob("*") if path.is_symlink() or not path.is_dir()}
+    out = [f".github/{name}: .github/ holds workflows/ci.yml and nothing else" for name in sorted(found) if name != "workflows/ci.yml"]
+    ci = found.get("workflows/ci.yml")
+    return out if ci and not ci.is_symlink() else [*out, ".github/workflows/ci.yml: it is not there as a file of its own"]
+
+
+def significant(text: str) -> str:
+    """The workflow as EXPECTED writes it."""
+    out, block = [], None
+    for line in text.split("\n"):
+        if block is not None and (not line.strip() or indent_of(line) > block):
+            if line.strip():  # in a `|` block a line that starts with # is part of what runs
+                out.append(line)
+            continue
+        block = None
+        if said(line):
+            out.append(line)
+            if re.search(r":\s*\|[-+]?\s*$", line):
+                block = indent_of(line) + (2 if line.lstrip().startswith("- ") else 0)
+    return MATRIX.sub(r"\1[TYPES]", "\n".join(out) + "\n")
+
+
 def faults(text: str, table: dict) -> list[str]:
     """Why the workflow does not run the table's checks as the table does; nothing when it does."""
     checks = table["checks"]
     out = [f"check {name}: its command names no script or folder, so no step can be told to be its step"
            for name, check in checks.items() if check["command"][0] != "make" and not any("/" in word for word in check["command"])]
+    out += top_faults(text)
     try:
         jobs = read(text)
     except Unread as error:
         return [*out, str(error)]
     out += verdict_faults(jobs)
+    out += held_faults(jobs, checks)
     out += [f"check {name}: this test says it needs the build, and the table has no such check"
             for name in NEEDS_BUILD if name not in checks]
     needs_build = {name for name, check in checks.items() if check.get("needs_rom") or name in NEEDS_BUILD}
@@ -291,11 +588,10 @@ def faults(text: str, table: dict) -> list[str]:
             if STEERS.search(step.get("run", "")) and step["run"].strip() != PATH_LINE:
                 out.append(f"{where}: names GITHUB_ENV or GITHUB_PATH, which change what the steps after it run "
                            f"(only the line `{PATH_LINE}` may)")
-            good, tees, rest = [], [], []
+            good = []
             for at, line in enumerate(lines):
                 named = target_of(line, checks)
                 if not named:
-                    rest.append(line)
                     continue
                 if len(named) != 1 or named == ["?"]:
                     out.append(f"{where}: `{line}` runs make or several checks in a way that is no check of the table")
@@ -305,7 +601,7 @@ def faults(text: str, table: dict) -> list[str]:
                 if name in needs_build and number <= built.get(job, number):
                     out.append(f"check {name}: {where} runs it without the build: the job has neither built the ROM nor "
                                f"unpacked the build's pack before that step")
-                why, axis, tee = command_line(line, check, "set -o pipefail" in lines[:at] or step.get("shell") == "bash")
+                why, axis, _ = command_line(line, check, "set -o pipefail" in lines[:at] or step.get("shell") == "bash")
                 if not why and "parts" in check:
                     words = body["matrix"].get(axis, [])
                     if job != "story" or set(body["matrix"]) != {axis} or sorted(words) != sorted(check["parts"]):
@@ -317,11 +613,9 @@ def faults(text: str, table: dict) -> list[str]:
                 else:
                     good.append(name)
                     ran_in[name].add(job)
-                    tees.append(tee)
-            alone = {"set -o pipefail", *(f"test ! -s {tee}" for tee in tees if tee)}
-            if (len(good) == 1 and set(rest) <= alone and body["if"] is None and step.get("if") in ALWAYS
-                    and step.get("shell") in (None, "bash")):
-                covered.add(good[0])
+            only = check_of(step, checks)
+            if only in good and body["if"] is None and step.get("if") in ALWAYS:
+                covered.add(only)
     out += [f"check {name}: no step of its own runs `{' '.join(check['command'])}` every time"
             for name, check in checks.items() if name not in covered]
     out += [f"check {name}: more than one job runs it: {sorted(where)}" for name, where in ran_in.items() if len(where) > 1]
@@ -340,6 +634,101 @@ class Workflow(unittest.TestCase):
 
     def test_it_runs_the_checks_of_the_table(self) -> None:
         self.assertEqual(faults(self.text, self.table), [], "the workflow and the routing table have parted ways")
+
+    def test_it_is_the_workflow_written_out_here(self) -> None:
+        self.maxDiff = None
+        self.assertEqual(significant(self.text), EXPECTED, "ci.yml changed: EXPECTED in this file changes with it")
+        self.assertEqual(folder_faults(GITHUB), [])
+
+    def test_any_other_edit_is_seen(self) -> None:
+        for old, new in (("name: CI\n", "name: CI2\n"), ("      fail-fast: false\n", "      fail-fast: true\n"),
+                         ("        run: make -j4 -O\n", "        run: xvfb-run make -j4 -O\n"),
+                         ('          test ! -s sets.txt\n', '          # ${{ github.actor }}\n          test ! -s sets.txt\n')):
+            with self.subTest(new):
+                self.assertTrue(old in self.text, f"the workflow no longer holds {old!r}, which this test changes")
+                self.assertNotEqual(significant(self.text.replace(old, new)), EXPECTED)
+        self.assertEqual(significant(self.text.replace("jobs:\n", "# a note\n\njobs:\n")), EXPECTED)
+
+    def test_what_the_workflow_may_do_and_when_it_runs(self) -> None:
+        grant, push = "permissions:\n  contents: read\n", "  push:\n    branches: [master]\n"
+        by_hand = "  workflow_dispatch:\n"
+        cases = {
+            "write-all": (grant, "permissions: write-all\n", "`permissions`", "write-all"),
+            "contents: write": (grant, "permissions:\n  contents: write\n", "`permissions`", "contents: write"),
+            "one permission more": (grant, grant + "  packages: write\n", "`permissions`", "packages"),
+            "no permissions block": (grant, "", "`permissions`", "none"),
+            "permissions of one job": ("  unit:\n", "  unit:\n    permissions: write-all\n", "job unit", "permissions"),
+            "pull_request_target": (by_hand, by_hand + "  pull_request_target:\n", "`on`", "pull_request_target"),
+            "pull_request": (by_hand, by_hand + "  pull_request:\n", "`on`", "pull_request"),
+            "a schedule": (by_hand, by_hand + "  schedule:\n    - cron: '0 * * * *'\n", "`on`", "schedule"),
+            "every branch": (push, "  push:\n", "`on`", "master"),
+            "another branch": (push, "  push:\n    branches: [master, dev]\n", "`on`", "dev"),
+            "no push": (push, "", "`on`", "master"),
+            "triggers on one line": ("on:\n" + push + by_hand, "on: [push, pull_request]\n", "`on`", "pull_request"),
+        }
+        for case, (old, new, *words) in cases.items():
+            with self.subTest(case):
+                self.assert_fault(self.changed(old, new), *words)
+
+    def test_a_step_that_is_no_check_and_not_written_out_is_named(self) -> None:
+        def first(step: str) -> tuple[str, str]:  # a step before the build's own
+            return "      - name: Build the ROM\n", step + "      - name: Build the ROM\n"
+        sheets = "          path: tests/play/results/story/\n"
+        cases = {
+            "the ROM uploaded": (*first("      - uses: actions/upload-artifact@v4\n        with:\n"
+                                        "          path: app/pokeemerald.gba\n"), "job build", "pokeemerald.gba", "no ROM"),
+            "the sheets' path widened": (sheets, "          path: app/\n", "job story", "app/", "no ROM"),
+            "a push": (*first("      - run: git push origin HEAD:master\n"), "job build", "git push"),
+            "a push before a check": ("        run: python3 tests/docs_check.py\n",
+                                      "        run: |\n          git push\n          python3 tests/docs_check.py\n",
+                                      "job scripts", "git push"),
+            "someone else's action": (*first("      - uses: someone/thing@v1\n"), "job build", "someone/thing@v1", "actions"),
+            "another version": ("actions/cache/save@v4", "actions/cache/save@main", "job build", "cache/save@main"),
+            "a secret": (*first("      - run: curl -d ${{ secrets.TOKEN }} example.invalid\n"), "secret"),
+            "the token by hand": (*first("      - run: ./x\n        env:\n          T: ${{ github.token }}\n"), "token"),
+            "the token by name": (*first("      - run: echo $GITHUB_TOKEN\n"), "token"),
+            "another commit": (*first("      - run: git checkout HEAD~1\n"), "job build", "git checkout HEAD~1"),
+            "tests taken away": ("      - name: Build the test ROM and run the unit tests\n",
+                                 "      - run: rm -rf tests/unit\n      - name: Build the test ROM and run the unit tests\n",
+                                 "job unit", "rm -rf tests/unit"),
+        }
+        for case, (old, new, *words) in cases.items():
+            with self.subTest(case):
+                self.assert_fault(self.changed(old, new), *words)
+
+    def test_a_check_that_could_come_out_green_is_named(self) -> None:
+        install = ("      - name: Install the compiler\n        run: sudo apt-get update && sudo apt-get install -y "
+                   "--no-install-recommends $COMPILER\n      - name: The tests of the orchestrator's scripts\n")
+        keep = "      - name: The tests of the orchestrator's scripts\n"
+        unit = "  unit:\n    name: Unit tests\n    runs-on: ubuntu-latest\n"
+        build_step = "        run: make -j4 -O\n"
+        cases = {
+            "a fixed cache key": ("key: ${{ env.BUILT }}", "key: built", "job build", "'key': 'built'", "old ROM"),
+            "a fixed cache name": ("BUILT: built-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}", "BUILT: built",
+                                   "env BUILT", "old ROM"),
+            "no compiler for the Makefile's test": (install, keep, "orchestrator-tests", "compiler", "skipped"),
+            "the compiler never installed": (install, install.replace("        run:", "        if: false\n        run:"),
+                                             "job scripts", "`if` is `false`"),
+            "the compiler installed too late": (install, keep + "        run: python3 -m unittest discover -s "
+                                                "agents/orchestrator/tests\n" + install, "orchestrator-tests", "compiler"),
+            "an `if` on a check": (build_step, build_step + "        if: ${{ !cancelled() }}\n", "job build", "`if`"),
+            "an `if` on a job": (unit, unit + "    if: github.ref == 'refs/heads/x'\n", "job unit", "`if`"),
+            "another runner": (unit, unit.replace("ubuntu-latest", "self-hosted"), "job unit", "runs-on", "self-hosted"),
+            "a failure that does not count": (unit, unit + "    continue-on-error: true\n", "job unit", "continue-on-error"),
+            "no time at all": (unit, unit + "    timeout-minutes: 0\n", "job unit", "timeout-minutes"),
+            "a shell that runs nothing": (build_step, build_step + "        shell: bash -n {0}\n", "job build", "shell"),
+        }
+        for case, (old, new, *words) in cases.items():
+            with self.subTest(case):
+                self.assert_fault(self.changed(old, new), *words)
+
+    def test_another_file_in_the_folder_is_named(self) -> None:
+        for name in ("workflows/other.yml", "dependabot.yml", "actions/own/action.yml"):
+            with self.subTest(name), tempfile.TemporaryDirectory() as folder:
+                for file in ("workflows/ci.yml", name):
+                    (Path(folder) / file).parent.mkdir(parents=True, exist_ok=True)
+                    (Path(folder) / file).write_text("on: push\n", encoding="utf-8")
+                self.assert_fault(folder_faults(Path(folder)), name)
 
     def test_its_jobs(self) -> None:
         jobs = read(self.text)
