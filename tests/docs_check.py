@@ -12,7 +12,17 @@ a comment (`#` or `//`) is not read.
 
 Run it after moving, renaming or removing anything, a script's option and a `make` target included. Exit code 1
 lists what is wrong.
+
+`--since BASE` does none of these checks. It lists for a reader each line of a document that names a file the commits
+from BASE to HEAD changed, removed or renamed, or a folder that holds one, so that those pages are read again. A name
+is taken from a code span, a fenced block or a relative link: a path from the root or from the document's folder (both,
+when both are there), or a file name that only one file has. A folder counts in code only when written with a `/`, and
+a top folder (TOP) named alone does not count: something under it changes with almost every commit. The lines of one
+page stand together, and the pages that name a changed file come before those that only name a folder. It writes
+nothing and ends with 0 whatever it lists, and with 2 when BASE is empty or git cannot compare with it.
 """
+import argparse
+import posixpath
 import re
 import subprocess
 import sys
@@ -133,7 +143,77 @@ def stale(doc: Path) -> list[tuple[int, str]]:
     return out
 
 
+def git_names(*command: str) -> list[str]:
+    done = subprocess.run(["git", command[0], "-z", *command[1:]], cwd=ROOT, capture_output=True, text=True, check=True)
+    return [name for name in done.stdout.split("\0") if name]
+
+
+def named(doc: Path, changed: set[str], folders: set[str], only: dict[str, str]) -> list[tuple[int, str]]:
+    """(line, path) for each changed file, or folder of one, that the document names."""
+    out, folder = set(), doc.parent.relative_to(ROOT).as_posix()
+
+    def look(number: int, written: str, names: list[str], a_folder: bool) -> None:
+        there = False  # the root and the document's folder may both have the name: each is looked at
+        for name in map(posixpath.normpath, names):
+            if name in changed:
+                out.add((number, name))
+            elif a_folder and name in folders:
+                out.add((number, name + "/"))
+            elif not (ROOT / name).exists():
+                continue
+            there = True
+        if not there and written in only:
+            out.add((number, only[written]))
+
+    for number, line, fenced in lines(doc.read_text()):
+        def at(place: int) -> int:
+            return number + line.count("\n", 0, place)
+
+        code = [(0, line)] if fenced else [(span.start(1), span[1]) for span in re.finditer(r"`([^`]+)`", line)]
+        for start, text in code:
+            for word in re.finditer(r"\S+", text):
+                token = re.sub(r"(:\d+(-\d+)?)+$", "", word[0].strip("\"'()[],;:").rstrip("."))
+                if token not in ("", ".", "..", "./", "../"):
+                    look(at(start + word.start()), token, [token, posixpath.join(folder, token)], "/" in token)
+        for link in [] if fenced else re.finditer(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", line):
+            if "://" not in link[1]:
+                target = link[1].lstrip("/") if link[1].startswith("/") else posixpath.join(folder, link[1])
+                look(at(link.start(1)), "", [target], True)
+    return sorted(out)
+
+
+def since(base: str) -> int:
+    if not base.strip():  # git would read it as HEAD and find no change
+        print("docs_check.py: --since was given an empty base (is the variable set?)", file=sys.stderr)
+        return 2
+    try:
+        changed = set(git_names("diff", "--name-only", "--no-renames", "--end-of-options", f"{base}...HEAD", "--"))
+    except subprocess.CalledProcessError:
+        print(f"docs_check.py: git cannot compare {base} with HEAD (unknown commit, or no history in common)",
+              file=sys.stderr)
+        return 2
+    folders = {name[:end] for name in changed for end, char in enumerate(name) if char == "/"}
+    folders -= {top.rstrip("/") for top in TOP}
+    files: dict[str, list[str]] = {}
+    for name in changed.union(git_names("ls-files")):
+        files.setdefault(posixpath.basename(name), []).append(name)
+    only = {short: names[0] for short, names in files.items()
+            if "." in short and len(names) == 1 and names[0] in changed}
+    pages = [(doc, found) for doc in documents() if (found := named(doc, changed, folders, only))]
+    pages.sort(key=lambda page: all(path.endswith("/") for _, path in page[1]))  # those that name a file first
+    for doc, found in pages:
+        for number, path in found:
+            print(f"{doc.relative_to(ROOT)}:{number}: {path}")
+    print(f"{len(pages)} documents to read: they name what changed since {base}")
+    return 0
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Check that the documents name files that exist and commands that can run.")
+    parser.add_argument("--since", metavar="BASE", help="only list the documents that name what changed since this commit")
+    options = parser.parse_args()
+    if options.since is not None:
+        sys.exit(since(options.since))
     docs = documents()
     bad = {doc.relative_to(ROOT): paths for doc in docs if (paths := missing(doc))}
     for doc, paths in bad.items():

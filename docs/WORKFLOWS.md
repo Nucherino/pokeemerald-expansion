@@ -285,6 +285,12 @@ can stop asking for the guards too) get past it.
 | documents, anything moved or renamed, or a script's options or a `make` target | `python3 tests/docs_check.py` (every path a document names must exist, and its commands' options and `make` targets), and the commands they name |
 | the committed calibration reports or the fights they are made from (`agents/results/calibration_*`, `agents/results/sim_*`), or anything in `agents/sim/` | `python3 agents/sim/calibration/check.py` (the reports still say what their fights say; about a minute) |
 
+Before a merge that changes a script, also run `python3 tests/docs_check.py --since origin/dev` on the branch and
+read the pages it lists; the docs team runs it after a batch (`agents/teams/docs.md`). It is a list for a reader,
+not a check of the push gate, and ends with 0 whatever it lists. It sees committed changes only. For a long range
+the list is long and can name most of the documents. It is of most use for a short range, such as one ticket's
+commits, with the commit before them in place of `origin/dev`.
+
 **Never rebuild the ROM while a simulation, a story check or a player runs**: the emulators load it.
 
 `check_play.py --only check_switch,check_faint` runs only those parts of the check on the players' tools.

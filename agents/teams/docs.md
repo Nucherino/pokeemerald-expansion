@@ -7,8 +7,17 @@ in a document works; no document says what is no longer true.
 1. `git diff --stat LAST..HEAD`, where LAST is the commit of the last docs round (`agents/results/rounds.md`).
 2. A `doc-keeper` gets the diff and fixes the documents it touches.
 3. Run the commands the changed documents name, once each (not the long ones: check their script's `--help`).
+4. After a batch, run `python3 tests/docs_check.py --since LAST` and read each line it lists against the change: a page
+   can be untrue although nobody edited it. The pages that name a changed file come first, then those that only name a
+   folder with a change under it. The list holds the names of files and folders only, not a subject that a page
+   describes in words alone, and not a page that names no more than a top folder (`agents/`, `tests/`).
+
+**Before a merge that changes a script**, run `python3 tests/docs_check.py --since origin/dev` on the branch and read
+the pages it lists.
 
 **The documents and what each owns**: `docs/README.md`. A fact lives in one document; the others point to it.
 
 **Rules.** `CLAUDE.md` holds rules, not how-tos, and stays under 80 lines. Every top folder has a README of what it is
 and how it connects to the rest. The repository is public: no names, addresses, ids or raw session logs anywhere.
+A page shows a command's output only where the output does not move: no counts of tickets, no commit ids, no line
+numbers.

@@ -171,7 +171,7 @@ Options: `--seen`, `--owner`, `--size`, `--priority`, `--by`, `--evidence`, `--w
 Check that the documents name only files that exist, and commands that can run: python3 tests/docs_check.py
 ```
 
-Options: none.
+Options: `--since`.
 
 ## `tests/evidence_check.py`
 

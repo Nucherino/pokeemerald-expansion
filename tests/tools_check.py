@@ -1217,6 +1217,95 @@ class DocumentCommands(Folder):
         self.assertIn(" 2 stale commands", said)
 
 
+class DocumentsSince(Folder):
+    """docs_check.py --since on a made-up repository: which documents name what changed after a commit."""
+
+    def base(self, pages: dict[str, str]) -> str:
+        copy("tests/docs_check.py", self.root)
+        for script in ("tools/run.py", "tools/sub/deep.py", "tools/still.py", "tools/gone.py"):
+            write(self.root / script, "one\n")
+        for page, text in pages.items():
+            write(self.root / page, text)
+        git(self.root, "init", "-q")
+        return commit_all(self.root)
+
+    def since(self, base: str) -> subprocess.CompletedProcess:
+        return subprocess.run([sys.executable, "tests/docs_check.py", "--since", base], cwd=self.root, env=GIT_ENV,
+                              capture_output=True, text=True)
+
+    def listed(self, base: str) -> str:
+        done = self.since(base)
+        self.assertEqual((done.returncode, done.stderr), (0, ""), done.stdout)
+        return done.stdout
+
+    def test_the_page_that_names_the_changed_script(self) -> None:
+        base = self.base({"one.md": "Title\n\nRun `python3 tools/run.py`.\n", "two.md": "Run `tools/still.py`.\n"})
+        write(self.root / "tools/run.py", "two\n")
+        commit_all(self.root)
+        self.assertEqual(self.listed(base), f"one.md:3: tools/run.py\n1 documents to read: they name what changed since {base}\n")
+        self.assertEqual(git(self.root, "status", "--porcelain"), "")
+
+    def test_a_page_that_names_a_folder(self) -> None:
+        base = self.base({"one.md": "All of `tools/sub/` here.\n", "two.md": "`tools/other/`, and the word `tools`.\n"})
+        write(self.root / "tools/sub/deep.py", "two\n")
+        commit_all(self.root)
+        self.assertEqual(self.listed(base), f"one.md:1: tools/sub/\n1 documents to read: they name what changed since {base}\n")
+
+    def test_the_ways_a_page_names_a_file(self) -> None:
+        base = self.base({"tools/README.md": "`run.py` and\n[the other](sub/deep.py#top).\n\n"
+                                             "```sh\npython3 tools/run.py:12\n```\nWas `gone.py`; `still.py` stays.\n"})
+        write(self.root / "tools/run.py", "two\n")
+        write(self.root / "tools/sub/deep.py", "two\n")
+        (self.root / "tools/gone.py").unlink()
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1],
+                         ["tools/README.md:1: tools/run.py", "tools/README.md:2: tools/sub/deep.py",
+                          "tools/README.md:5: tools/run.py", "tools/README.md:7: tools/gone.py"])
+
+    def test_a_name_at_the_root_and_beside_the_page(self) -> None:
+        base = self.base({"tools/README.md": "`run.py`\n`still.py`\n", "run.py": "one\n", "still.py": "one\n"})
+        write(self.root / "tools/run.py", "two\n")  # changed beside the page, not at the root
+        write(self.root / "still.py", "two\n")  # and the other way round
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1], ["tools/README.md:1: tools/run.py",
+                                                               "tools/README.md:2: still.py"])
+
+    def test_a_file_name_that_only_one_file_has(self) -> None:
+        base = self.base({"one.md": "`deep.py` and `twice.py`\n", "a/twice.py": "one\n", "b/twice.py": "one\n"})
+        write(self.root / "tools/sub/deep.py", "two\n")
+        write(self.root / "a/twice.py", "two\n")
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1], ["one.md:1: tools/sub/deep.py"])
+
+    def test_a_renamed_file(self) -> None:
+        base = self.base({"one.md": "`tools/run.py`\n"})
+        git(self.root, "mv", "tools/run.py", "tools/moved.py")
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1], ["one.md:1: tools/run.py"])
+
+    def test_a_top_folder_alone_and_the_order_of_pages(self) -> None:
+        base = self.base({"a.md": "`agents/` and [all](agents/).\n", "b.md": "`agents/sim/`\n",
+                          "c.md": "`agents/sim/`\n`agents/sim/x.py`\n", "agents/sim/x.py": "one\n"})
+        write(self.root / "agents/sim/x.py", "two\n")
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1],
+                         ["c.md:1: agents/sim/", "c.md:2: agents/sim/x.py", "b.md:1: agents/sim/"])
+
+    def test_an_empty_base(self) -> None:
+        self.base({"one.md": "`tools/run.py`\n"})
+        done = self.since("")
+        self.assertEqual((done.returncode, done.stdout), (2, ""), done.stderr)
+        self.assertEqual(done.stderr.count("\n"), 1, done.stderr)
+        self.assertIn("empty base", done.stderr)
+
+    def test_a_base_that_git_does_not_know(self) -> None:
+        self.base({"one.md": "`tools/run.py`\n"})
+        done = self.since("no-such-commit")
+        self.assertEqual((done.returncode, done.stdout), (2, ""), done.stderr)
+        self.assertEqual(done.stderr.count("\n"), 1, done.stderr)
+        self.assertIn("no-such-commit", done.stderr)
+
+
 class Evidence(Folder):
     """evidence_check.py on a made-up repository whose first commit stands in for the audit's."""
     TICKET = "agents/tickets/archive/BUG-001-a.md"
