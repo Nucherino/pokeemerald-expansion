@@ -3,7 +3,7 @@ id: TLS-114
 team: tools
 owner_team: engineering
 title: Check machines: their brief, the plan of a check's parts, and how the parts come back
-status: review
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -100,3 +100,8 @@ with made-up repositories, so that a gate run on five machines is a list of comm
 - 2026-12-30, orchestrator: The four lines above are the builder's and the reviewer's own (a fresh reviewer, two looks). Taken into the audit's branch as d4306405, one commit for the builder's two, with one sentence of the orchestrator's in docs/WORKFLOWS.md from the reviewer's last note (after a refused collect, exit code 2, the command is put right and run again before any job is recorded as lost). On the merged state: test_gate_parts and test_scheduler 66 OK, reference.py --check 0 differ, check_config 0 faults, docs_check 73 documents 0 missing paths 0 stale commands. The reviewer's notes that stay open are in TLS-169. Not run by anyone: a real machine, a real session's state, a real time-out. QA's second look at the merged state is asked for.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of d4306405: ready; the given-up path works end to end by hand and the earlier findings are settled; two sentences to add (slots of never-sent jobs when machine 1 fails without giving up the candidate; which branches to name after a fetch).
+- 2026-12-30, orchestrator: The line above is QA's own (its second look, the same QA agent, its checkout at 21893a5a, the fix as merged in d4306405). Its report: the must-fix is settled (one machine first; then a failed part and a machine that left no record: a missing branch name ends with 2 and writes nothing, the fetched ones give the event commands; the round's folder moved, the events run in dev, slot-lost, checks and push; the second plan printed two TICKET and three START lines, two kept machines and a new third ran, collect ended with 0, step 7 recorded all, and the next plan had nothing to do); the unpublishable job, the START line's brief, where events run, the table of words, the fetch command, the exit codes, the identity, the LOOK line at 31 minutes, machine 1's required line and the comparison of origin/dev are settled; the orchestrator's sentence on exit code 2 matches what happens. 66 tests OK, reference 0 differ, docs_check 73 documents 0/0, check_config 0 faults. Not checked: a real machine. Its two should-fix sentences go back to the builder now, and the ticket is not closed on this verdict: the reviewer and QA read the new commit first.
+- 2026-12-30, orchestrator: review to implementing. QA is ready and asks for two more sentences in the order of events; they are written before the ticket closes
+- 2026-12-30, senior-coder-2: (7e51da2a): docs/WORKFLOWS.md says who runs the parts when the first check machine does not pass and the candidate is kept (all here), that jobs never sent get `slot-lost --session-ended` with step 7's events, and that `collect` is given every check-slot branch the checkout has. Played in a made-up repository; docs_check clean.
+- 2026-12-30, orchestrator: The line above is the builder's own. Taken into the audit's branch as 1fde3394 with no word changed (docs/WORKFLOWS.md there is byte for byte the builder's 7e51da2a); docs_check: 73 documents, 0 missing paths, 0 stale commands. The reviewer and QA are each asked to read this one commit.
