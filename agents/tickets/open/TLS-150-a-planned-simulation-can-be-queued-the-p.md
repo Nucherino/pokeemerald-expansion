@@ -3,7 +3,7 @@ id: TLS-150
 team: tools
 owner_team: balance
 title: A planned simulation can be queued: the planner's lines become jobs the queue accepts
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: agents/results/audit-dec30/audit/leads.json, balance: BAL-F1, BAL-F3 and BAL-O1 (confirmed by the verifier)
 depends_on: -
 paths: agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_sim_jobs.py
-assignee: -
+assignee: coder-47
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_sim_jobs.py
 tokens: 0
@@ -48,3 +48,5 @@ each fits the kind's minutes, the planner's key carried over. It starts nothing 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
+- 2026-12-30, orchestrator: assignee set to 'coder-47' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

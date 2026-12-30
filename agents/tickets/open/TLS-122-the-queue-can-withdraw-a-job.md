@@ -3,7 +3,7 @@ id: TLS-122
 team: tools
 owner_team: engineering
 title: The queue can withdraw a job
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, finding queue-3 (partly: `started` is allowed for a waiting job that runs here)
 depends_on: TLS-113
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+assignee: coder-46
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
@@ -46,3 +46,5 @@ its reason and is never planned again.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
 - 2026-12-30, orchestrator: From the review of TLS-113 (Dec 30): a job's record is not compared with the entry's slot; with today's commands a try number is not reused on another slot. Withdrawing a job must keep it so, or TLS-148 (the record names its slot) is built first.
+- 2026-12-30, orchestrator: assignee set to 'coder-46' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

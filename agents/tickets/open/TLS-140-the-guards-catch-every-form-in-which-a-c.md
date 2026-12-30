@@ -3,7 +3,7 @@ id: TLS-140
 team: tools
 owner_team: engineering
 title: The guards catch every form in which a check's command names a script
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: what the reviewer and QA of TLS-107 found, and the seat probe
 evidence: TLS-107's Log (the reviewer's two should-fix findings and four notes; QA's wording finding); docs/WORKFLOWS.md, "Which checks for which change", the sentence that lists what is not guarded
 depends_on: TLS-112
-paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml
-assignee: -
+paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml, agents/orchestrator/reference.py, docs/ops/reference/push-gate-checks.md, docs/ops/reference/commands.md
+assignee: coder-45
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
@@ -62,3 +62,7 @@ above is a refusal with one line that says why.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-e.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the reviewer and QA of TLS-107, or the script for the probe the owner approved on Dec 30; no decision about the game
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml, agents/orchestrator/reference.py, docs/ops/reference/push-gate-checks.md, docs/ops/reference/commands.md' (it was 'agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml').
+- 2026-12-30, orchestrator: Three paths added before the build: agents/orchestrator/reference.py holds the fingerprints of three of the gate's functions (needed, gate, unapproved) and writes the two reference pages named; a change of the table's guards changes the generated page of the gate's checks. The builder touches reference.py only where one of the three functions had to change, and writes the pages with the script, never by hand. docs/WORKFLOWS.md stays outside the paths: the builder gives its sentence in the report and it is applied at the merge, where a reviewer reads it.
+- 2026-12-30, orchestrator: assignee set to 'coder-45' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
