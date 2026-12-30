@@ -1,0 +1,45 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "c8204d5b5a24deef1014afd03b267571a111f25d",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T21:15:00Z",
+ "ended": "2026-12-30T21:21:29Z",
+ "seconds": 389.3,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "............................................................................................................................................................................................................................................................................................................",
+  "note: DOC-030 (complete in 334a3483bd): docs/WORKFLOWS.md has a later commit, 9b18665641, and 1 more after it",
+  "note: DOC-031 (complete in 2043050ac8): docs/WORKFLOWS.md has a later commit, 16d7b2d7c6, and 4 more after it",
+  "note: DOC-032 (complete in f599770899): agents/teams/README.md has a later commit, 9b18665641, and 1 more after it",
+  "note: DOC-033 (complete in 2043050ac8): docs/WORKFLOWS.md has a later commit, 16d7b2d7c6, and 4 more after it",
+  "note: TLS-151 (complete in 255cd06444): agents/orchestrator/run_job.py has a later commit, 4edf9a110d, and 3 more after it",
+  "note: TLS-162 (complete in 255cd06444): tests/tools_check.py has a later commit, 0388215006",
+  "note: TLS-174 (complete in e1088d4587): docs/WORKFLOWS.md has a later commit, 4edf9a110d, and 12 more after it",
+  "note: TLS-177 (complete in 8d30a0267e): docs/WORKFLOWS.md has a later commit, b86a0cb46f, and 7 more after it",
+  "note: TLS-184 (complete in 2043050ac8): agents/orchestrator/check_config.py has a later commit, d67b2c95b8",
+  "note: TLS-185 (complete in 2043050ac8): agents/config/test-routing.yaml has a later commit, 6323d3d5c6",
+  "note: TLS-198 (complete in 2043050ac8): agents/config/resources.yaml has a later commit, 16d7b2d7c6",
+  "note: TLS-201 (complete in 255cd06444): agents/orchestrator/reference.py has a later commit, 2fe0ab962a, and 3 more after it",
+  "note: TLS-202 (complete in f599770899): tests/tools_check.py has a later commit, 0388215006",
+  "note: TLS-203 (complete in 2043050ac8): agents/orchestrator/tests/test_scheduler.py has a later commit, 16d7b2d7c6, and 1 more after it",
+  "...........................",
+  "----------------------------------------------------------------------",
+  "Ran 702 tests in 388.911s",
+  "OK"
+ ]
+}

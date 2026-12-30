@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "c8204d5b5a24deef1014afd03b267571a111f25d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l4-1, seat qa-release, the whole range): 27f8bf6a..c21b6ed7: resources.yaml adds sim-share to the spending approval (TLS-205, the one loosening) and drops players' retries to 0; locks, limits, commands and pool stay; the guard covers 25 more make files and nothing under app/ differs; no check, guard, rule, refusal or test is removed. QA of batch J (j1), seat qa-release: a02565ae..ec07588b: Only `retries` of targeted-play and fleet-share goes from 1 to 0. No kind's groups, emulators, cores, minutes or commands, nor the spending block, changes, so the checks' locks and the approval are as before. Nothing loosened. QA of batch K (k1), seat qa-release: ec07588b..38e95653: resources.yaml adds sim-share to spending.covers.kinds, with the owner's words and comments; no job kind, lock, pool or build input changes. Only the spending approval is loosened, by that one kind, until Dec 31 19:00 UTC. The orchestrator: no file of this guard differs between dev's commit 27f8bf6a and the third landing's candidate 9c55710b, where the batches' ranges begin, nor between 38e95653, where they end, and the checked commit c8204d5b, which is the candidate c21b6ed7 with dev's queue and records merged in (git diff --stat over the guard's 1 files, empty both times).",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2026-12-30T22:23:24Z"
+}

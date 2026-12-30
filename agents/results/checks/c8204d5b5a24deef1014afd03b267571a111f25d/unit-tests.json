@@ -1,0 +1,43 @@
+{
+ "check": "unit-tests",
+ "commit": "c8204d5b5a24deef1014afd03b267571a111f25d",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "make",
+  "check",
+  "-j4"
+ ],
+ "kind": "unit-tests",
+ "exit_code": 0,
+ "started": "2026-12-30T21:23:07Z",
+ "ended": "2026-12-30T21:36:44Z",
+ "seconds": 817.7,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "- Tests PASSED:          5833"
+ ],
+ "last_lines": [
+  "  - test/battle/evolution_tracker.c:6: Evolution Tracker: Bisharp KO-ing a Bisharp that holds Leader's Crest increases tracker: ",
+  "  - test/battle/evolution_tracker.c:6: Evolution Tracker: Bisharp KO-ing eligible battler with bursting flames doesn't increase tracker: 6: ASSUME failed",
+  "  - test/battle/evolution_tracker.c:6: Evolution Tracker: Pawniard KO-ing a Bisharp that holds Leader's Crest doesn't increase tracker: ",
+  "  - test/battle/evolution_tracker.c:6: Evolution Tracker: Bisharp KO-ing multiple Bisharps holding Leader's Crest increases tracker multiple times: ",
+  "  - test/battle/ability/swarm.c:4: Swarm boosts Bug-type moves in a pinch: 11: ASSUME failed",
+  "  - test/battle/ai/ai.c:126: AI prefers moves which deal more damage instead of moves which are super-effective but deal less damage: 146: ASSUME failed",
+  "  - test/battle/ai/ai_calc_best_move_score.c:146: Clangorous Soul - gets best move boost when player does under 67 pct damage: 158: ASSUME failed",
+  "  - test/battle/ai/ai_doubles.c:413: AI will not choose Earthquake if its ally has Levitate but both foes are immune to Ground: 416: ASSUME failed",
+  "  - test/battle/hold_effect/leek.c:4: Leek increases critical hit ratio by 2 stages for the Farfetch'd Family: 25: ASSUME failed",
+  "  - test/battle/move_effect/change_type_on_item.c:21: Judgment changes type depending on the Plate the user holds: 21: ASSUME failed",
+  "  - test/battle/move_effect/change_type_on_item.c:21: Multi-Attack changes type depending on the Memory the user holds: 21: ASSUME failed",
+  "  - test/battle/move_effect/change_type_on_item.c:21: Techno Blast changes type depending on the drive the user holds: ",
+  "  - test/battle/starting_status/hazards.c:90: Starting Stealth Rock damages the opposing switch-in: 96: ASSUME failed",
+  "  - test/battle/starting_status/hazards.c:220: Starting Stealth Rock damages the player's switch-in: 226: ASSUME failed",
+  "- Tests KNOWN_FAILING:   18",
+  "- ASSUMPTIONS_FAILED:    18",
+  "- Tests TO_DO:           393",
+  "- Tests EXPECT_FAILING:  9",
+  "- Tests PASSED:          5833",
+  "- Tests TOTAL:           6271"
+ ]
+}
