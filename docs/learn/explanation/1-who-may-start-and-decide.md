@@ -159,8 +159,10 @@ they were run, and the documents listed them as ordinary commands
 ([ticket TLS-088](../../../agents/tickets/archive/TLS-088-the-old-tuning-scripts-change-bosses-wit.md); they
 have since been made to ask). And the audit tried a queued job and found that a yes a year old still let it
 through after its command and commit had changed
-([`risks.md`](../../../agents/results/audit-dec30/risks.md), path 8; the ticket TLS-131, only proposed, is
-about it). A **queue** is a list of jobs that wait their turn.
+([`risks.md`](../../../agents/results/audit-dec30/risks.md), path 8). A **queue** is a list of jobs that wait
+their turn. Since the ticket TLS-131, the queue notes in a yes which job it was given for. It holds a job whose
+command or version of the game was changed afterwards, or whose yes is past its last day. Someone who also edits
+that note by hand is not stopped.
 
 **What enforces it.** For tickets, `agents/tickets/ticket.py`:
 

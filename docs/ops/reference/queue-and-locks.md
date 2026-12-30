@@ -16,7 +16,7 @@ As of 2026-12-30.
 | `smoke` | `ticket-test` | 4 | 4 | `smoke` | 10 | 1 | no | - | `any` | - | `uv run tests/play/smoke.py` |
 | `fleet-check` | `blocking-test` | 4 | 4 | `story`, `sim` | 60 | 1 | no | - | `on dev` | - | `agents/players/fleet.sh check` |
 | `targeted-play` | `targeted-play` | 3 | 4 | `players` | 120 | 0 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `on dev` | - | `agents/players/fleet.sh play` |
-| `sim-share` | `balance-experiment` | 4 | 4 | `sim` | 120 | 1 | no | - | `on dev` | - | `uv run agents/sim/sim.py` |
+| `sim-share` | `balance-experiment` | 4 | 4 | `sim` | 120 | 0 | no | - | `on dev` | - | `uv run agents/sim/sim.py` |
 | `fleet-share` | `full-fleet` | 3 | 4 | `players` | 300 | 0 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `on dev` | - | `agents/players/fleet.sh play` |
 | `picture-sheets` | `picture-inspection` | 1 | 1 | `pictures` | 30 | 1 | no | - | `on dev` | - | `uv run tests/play/screens.py`; `uv run tests/play/anim_sheet.py` |
 | `research` | `research` | 0 | 1 | - | 60 | 0 | yes | - | `on dev` | - | - |
@@ -78,6 +78,7 @@ One checkout holds a group for one job at a time.
 | `test_slots` | 2 |
 | `idle_simulator_slots` | 2 |
 | `idle_simulator_allowed` | no |
+| `players_run_measured` | no |
 
 ## Spending
 

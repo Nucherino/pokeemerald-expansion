@@ -34,8 +34,18 @@ what the script cannot see is a hand that sets a running job's state to done or 
   machine one queued job runs at a time, in the same order, so a test is not ordered beside a simulation;
 - every job that does not run here, every job with model sessions and every simulator job needs the owner's dated
   yes, and one that does not run here or has model sessions also the recorded spending approval; without them it
-  is held, with the reason, and never planned. A yes in the queue is the orchestrator's record of the owner's
-  words: the script cannot know who said them, it has no last day, and it is not tied to the job's command;
+  is held, with the reason, and never planned;
+- `add` writes into the entry's `owner_yes` a `digest` of the job the yes was given for: the sha256, in hex, of
+  the JSON text of its kind, where, command, commit, rom_sha1, round, builds_on (an absent one as null) and the
+  yes's `until`, keys sorted, with no space, in ASCII (digest_of). `add` refuses a yes that already holds another
+  digest. A job whose digest is not the entry's is held. Some kinds need the owner's own yes for each job
+  (job_auth.needs_own_yes: a simulator's job, a job that starts players, a job with model sessions): a yes of such
+  a job without a digest is held too. A yes of any other kind, a script-only check, without one is taken as it is;
+- a yes has a last day, `until`: of an own-yes kind it must be given, of the others it may be. It is a day from
+  the yes's own date to job_auth.MOST_DAYS after it, and from the first moment after it (UTC) the job is held;
+- a yes in the queue is the orchestrator's record of the owner's words: the script cannot know who said them. The
+  digest catches an entry that was changed afterwards; a hand that writes a new digest as well, or takes the
+  digest of a script-only check away, is not stopped by it;
 - the spending approval covers only what its `covers` names: kinds of job, a number of pool slots at once and a
   last moment. A job of another kind, one slot more, or a job planned or started after that moment is held, with
   the limit. An approval without `covers` covers nothing. A job that runs already is not stopped by it;
@@ -66,7 +76,10 @@ what the script cannot see is a hand that sets a running job's state to done or 
   counts by its stored sha1 alone where this repository cannot show it;
 - a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
   hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
-  and after that it is stopped and the plan asks for a ticket;
+  and after that it is stopped and the plan asks for a ticket. An own-yes kind has no retry, and settings that give
+  it one are refused: a failed paid job waits for the owner;
+- a job that starts players (job_auth.PLAY_KINDS) gets no pool slot while pool.players_run_measured is not true:
+  no such run on a pool machine has been measured;
 - a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
   (--session-ended), whether the job was done, failed or lost. Or, for done and failed, it gives the job's own record
   as run_job.py wrote it (--record FILE), which shows that the job has ended: the session is kept and can serve the
@@ -151,6 +164,16 @@ def dated_yes(yes, today: str) -> bool:
 def spending_ok(settings: dict, kind: str, now: str) -> str:
     """'' when the owner's spending approval is recorded in full and covers a job of this kind at this moment."""
     return job_auth.spending_fault(settings, kind, moment(now))
+
+
+NAMED = ("kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")  # what of a job its yes names
+
+
+def digest_of(job: dict) -> str:
+    """The job as a yes is given for it: the NAMED keys (an absent one as null) and the yes's `until`."""
+    named = {name: job.get(name) for name in NAMED}
+    named["until"] = job["owner_yes"].get("until")
+    return hashlib.sha256(json.dumps(named, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
 def plain(text) -> str:
@@ -251,6 +274,9 @@ def settings_fault(settings) -> str:
                 re.compile(entry["rest"])
             except (re.error, RecursionError, OverflowError):
                 return f"{where}: the kind {name} has a rest that is not a pattern: {entry['rest'][:60]}"
+        if job_auth.needs_own_yes(name, kind) and (type(kind.get("retries")) is not int or kind["retries"] != 0):
+            return (f"{where}: the kind {name} has retries {kind.get('retries')!r}, and a kind whose every job needs the "
+                    "owner's own yes has 0: a failed paid job waits for the owner")
     retired = settings.get("retired_profiles", [])  # left out: nothing is retired. A text or a mapping would retire nothing too
     if not isinstance(retired, list) or not all(isinstance(name, str) for name in retired):
         return f"{where}: retired_profiles is not a list of names"
@@ -442,14 +468,20 @@ class Queue:
         `taken`: the pool slots in use, where the plan has given some it did not record; else those the queue names."""
         kind, yes = self.kind(job), dated_yes(job.get("owner_yes"), now)
         paid = job.get("where") != "here" or kind["needs_model"] is not False
+        own = job_auth.needs_own_yes(job["kind"], kind)
         if self.is_idle(job) and self.settings["pool"].get("idle_simulator_allowed") is not True:
             return "idle simulator work is not allowed yet (pool.idle_simulator_allowed): the owner has approved no list of it"
         if self.is_sim(job) and not yes:
             return "no simulator work without the owner's approval: the job has no dated yes of the owner"
-        if paid and not yes:
+        if (paid or own) and not yes:
             return "it costs tokens (a cloud slot or model sessions) and has no dated yes of the owner"
         if paid and spending_ok(self.settings, job["kind"], now):
             return spending_ok(self.settings, job["kind"], now)
+        if why := self.yes_fault(job, now):
+            return why
+        if job["where"] == "pool" and job["kind"] in job_auth.PLAY_KINDS and self.settings["pool"].get("players_run_measured") is not True:
+            return ("no players job gets a pool slot before one such run on a pool machine was measured "
+                    "(pool.players_run_measured in agents/config/resources.yaml is not true)")
         if job["where"] == "pool":
             own = {job.get("slot")} if job.get("state") in ("assigned", "running") else set()
             others = (set(self.busy_slots()) if taken is None else taken) - own
@@ -461,6 +493,24 @@ class Queue:
             lacks = not_on_dev(job["commit"]) if self.ask_dev and kind.get("commit") != "any" else ""  # as run_job.py asks on the machine
             if lacks:
                 return f"a {job['kind']} job runs on a slot only on a commit that `{job_auth.BRANCH}` holds, and {lacks}"
+        return ""
+
+    def yes_fault(self, job: dict, now: str) -> str:
+        """'' unless the entry's yes is not one for this job, or has ended. A job with no yes is held()'s other rules'."""
+        yes = job.get("owner_yes")
+        if not isinstance(yes, dict):
+            return ""
+        own = job_auth.needs_own_yes(job["kind"], self.kind(job))
+        again = "withdraw it and add the job again with the owner's yes for it"
+        if "digest" in yes:
+            if yes["digest"] != digest_of(job):
+                return f"the owner's yes was given for another job than this entry now is: {again}"
+        elif own:
+            return f"its yes names no job (it has no digest): {again}"
+        if why := job_auth.until_fault(yes, own):
+            return f"{why}: {again}"
+        if yes.get("until") is not None and moment(now).date() > job_auth.day(yes["until"]):
+            return f"the owner's yes for it was good until {yes['until']} (UTC), and that day is over: {again}"
         return ""
 
     # -- adding ----------------------------------------------------------------------------------------------------
@@ -494,6 +544,12 @@ class Queue:
                     and any(self.same_work(other, how) == self.same_work(job, how) for how in (False, True))]
             if same:
                 return f"the job {same[0].get('id')} already has its kind, command, commit and ROM: the same work is not queued twice unless the job says repeat_on_purpose"
+        yes = job.get("owner_yes")
+        if isinstance(yes, dict):
+            if why := job_auth.until_fault(yes, job_auth.needs_own_yes(job["kind"], self.kind(job))):
+                return why
+            if "digest" in yes and yes["digest"] != digest_of(job):
+                return "its owner_yes holds a digest that is not this job's: the queue writes it itself when the job is added"
         return ""
 
     def add(self, jobs: list, now: str) -> None:
@@ -508,6 +564,8 @@ class Queue:
                 self.data["jobs"] = before
                 raise No(f"{job.get('id', 'a job') if isinstance(job, dict) else 'a job'}: {why}")
             kept = {name: job[name] for name in KEPT if name in job}
+            if isinstance(kept.get("owner_yes"), dict):
+                kept["owner_yes"] = {**kept["owner_yes"], "digest": digest_of(kept)}  # a copy: the caller's yes stays its own
             self.data["jobs"].append({**kept, "state": "waiting", "tries": 0, "slot": None, "added": now, "history": [f"{now} queued"]})
 
     # -- planning --------------------------------------------------------------------------------------------------

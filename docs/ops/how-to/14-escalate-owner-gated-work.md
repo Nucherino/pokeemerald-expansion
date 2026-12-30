@@ -160,7 +160,9 @@ that adds an entry or empties the list (`test_section_is_refused_under_a_recorde
 - A round of a team that the orchestrator starts itself ([the teams' guide](../../../agents/teams/README.md)).
 - Players started by hand through `batch.sh` or `playthrough.py`
   ([the audit's risks](../../../agents/results/audit-dec30/risks.md), path 2).
-- A yes on a queued job has no last day and is not tied to the job's command (path 8 there).
+- That a queued job's digest is the one the queue wrote. The queue holds a job that no longer matches the digest
+  in its yes, but a hand that changes the job and writes a new digest is not stopped
+  ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks").
 - A tuning script's `--owner-yes` or `OWNER_YES=1` is a switch that anyone can type.
 
 A dry run is not evidence of a yes. This one prints no word about an approval when the queue is empty:

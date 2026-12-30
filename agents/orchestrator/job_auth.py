@@ -60,6 +60,7 @@ RESOURCES = "agents/config/resources.yaml"
 SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim", "agents/orchestrator/job_auth.py", "agents/orchestrator/conf.py"]
 MOST_DAYS = 7  # a yes is good for a week at most
 PLAY_KINDS = ("targeted-play", "fleet-share")  # the kinds of job that start players: a play line may be either
+SIM = "agents/sim/sim.py"  # the simulator, as a kind's command names it
 TYPES = ("NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK "
          "FAIRY").split()
 # The settings of a play line, in the order they are printed, each with what its value may be. No value can hold a
@@ -110,6 +111,18 @@ def moment_of(text) -> datetime.datetime | None:
         return datetime.datetime.fromisoformat(text[:-1] + "+00:00") if isinstance(text, str) and re.fullmatch(TIME, text) else None
     except ValueError:
         return None
+
+
+def needs_own_yes(name: str, kind: dict) -> bool:
+    """Whether every job of the kind needs the owner's own yes for it: a simulator's job (the idle kind too), a job
+    that starts players (PLAY_KINDS) and a job with model sessions. Every other kind is a script-only check, which the
+    spending approval covers as a whole. A simulator's kind runs emulators, and either holds the simulator's run
+    folders alone or runs SIM itself: `build` and `fleet-check` hold the group `sim` beside others, so that no
+    simulation runs beside them, and are checks."""
+    if name in PLAY_KINDS or kind.get("needs_model") is not False:
+        return True
+    simulates = kind.get("groups") == ["sim"] or any(SIM in entry["start"] for entry in kind.get("commands") or [])
+    return simulates and kind.get("emulators") != 0
 
 
 def covers_fault(covers, known=None) -> str:
@@ -200,6 +213,22 @@ def day(text) -> datetime.date | None:
         return datetime.date.fromisoformat(text) if isinstance(text, str) and re.fullmatch(DATE, text) else None
     except ValueError:
         return None
+
+
+def until_fault(yes: dict, required: bool) -> str:
+    """'' when the yes's `until`, the last day it is good for, is a day from the yes's own date to MOST_DAYS after it.
+    A yes without one is at fault only where it is `required`."""
+    until = yes.get("until")
+    if until is None:
+        return "its owner_yes has no `until`, the last day it is good for (like 2026-12-31)" if required else ""
+    said, last = day(yes.get("date")), day(until)
+    if not last:
+        return f"the `until` of its owner_yes is not a day like 2026-12-31: {str(until)[:40]!r}"
+    if not said or last < said:
+        return f"the `until` of its owner_yes, {last}, is before the day of the yes"
+    if (last - said).days > MOST_DAYS:
+        return f"its owner_yes runs {(last - said).days} days, until {last}, and a yes is good for {MOST_DAYS} at most"
+    return ""
 
 
 def settings_of(job: dict, today: str) -> dict:

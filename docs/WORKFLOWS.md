@@ -737,6 +737,22 @@ plans. The file starts nothing.
     moment is held, with the limit named. An approval without `covers` covers nothing, and a job that already
     runs is not stopped. The slots are counted within one queue file: what a second queue file holds is not seen.
     A yes in the queue is the orchestrator's record of the owner's words; the script cannot know who said them;
+  - some kinds need the owner's own yes for each job: a simulator's (`sim-share`, `idle-sim`), one that starts
+    players and one with model sessions. Every other kind is a script-only check, where one yes of the owner may
+    serve many jobs (`fleet-check` is one, though it also runs a short simulation). `add` writes into a job's
+    `owner_yes` a `digest` of the job the yes was given for: its kind, where, command, commit, ROM, round,
+    `builds_on` and the yes's `until`. A job that no longer matches its digest is held, and so is a job of those
+    first kinds whose yes has none: it is withdrawn and, with the owner's yes for it, added again (under a new
+    id, with `repeat_on_purpose`; below).
+    A script-only check's yes without a digest is taken as it is. `add` refuses a yes that already holds another
+    digest. A hand that writes a new digest, or takes a script-only check's away, is not stopped;
+  - a yes names its last day, `until`. A job of those kinds must have it, a script-only check may. It is a day
+    from the yes's own date to seven days after it, and `add` refuses any other. From the first moment after that
+    day (UTC) the job is held; one that already runs is not stopped;
+  - a kind that needs its own yes has `retries: 0`, and the script refuses settings that give it one: such a
+    failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot too;
+  - a job that starts players gets no pool slot while `pool.players_run_measured` in `resources.yaml` is not
+    `true`. It is `false`: no players' run on a pool machine has been measured;
   - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit. For the queue,
     `dev` is `refs/remotes/origin/dev` of the checkout that runs it: GitHub's `dev` as that checkout last fetched
     or pushed it, not the local branch. The queue runs no fetch (in a partial clone git itself fetches a missing
@@ -810,7 +826,10 @@ plans. The file starts nothing.
   commit that one fetch brought (a `dev` without `retired_profiles` retires nothing, and one where it is
   anything but a list of names runs nothing); `priorities` and the machine's own sections are the checkout's.
   The locks and the time limit are read from the checkout, so a job whose kind has other `minutes`, `emulators`,
-  `groups`, `retries` or `detached` there than on `dev` is refused, with the setting and both values. With
+  `groups`, `retries` or `detached` there than on `dev` is refused, with the setting and both values. No job
+  runs with `--slot` where the checkout's `scheduler.py` refuses `dev`'s settings: a change of settings that new
+  scripts require is on `dev` before a pool machine runs those scripts, or that landing's checks run on the
+  orchestrator's machine. With
   `--here` all of it is this checkout's, nothing is compared, and `dev` is not asked about the commit. A second run
   of a job that already runs on the machine is refused and writes nothing. A pool machine's brief is
   `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is

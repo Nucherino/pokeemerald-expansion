@@ -27,7 +27,6 @@ flowchart TD
     RJ --> HELD{"queued, not<br/>held, this<br/>commit and<br/>ROM? A slot:<br/>on dev, or<br/>commit: any?"}
     Q --> HELD
     SP -->|"what it covers: the same"| HELD
-    P131{{"PROPOSED TLS-131<br/>(proposed): a paid job is<br/>not started a second time;<br/>its yes has an end"}} -.->|"would add"| HELD
     HELD -->|"no"| NR(["does not run"])
     HELD -->|"yes"| CMD["the job's command<br/>under its locks"]
     CMD -->|"a players job"| PLAY
@@ -38,7 +37,7 @@ flowchart TD
     ROLE["agent from<br/>a role file"] -.-x|"not offered"| START
 
     classDef prop fill:#fff8e1,stroke-dasharray:6 4
-    class P131,P130 prop
+    class P130 prop
 ```
 
 ## How to read it
@@ -69,8 +68,7 @@ without writing: [run the queue's dry run](../how-to/07-run-the-queue-dry-run.md
 `agents/orchestrator/CHECKER.md`) or the orchestrator. Never type the play line to try it: an authorized job
 starts paid players.
 
-**The dashed boxes.** Each one waits, and neither is built in this checkout: TLS-130 and TLS-131. There is no
-other dashed box.
+**The dashed box.** It waits and is not built in this checkout: TLS-130. There is no other dashed box.
 
 **Starting sessions.** What a session is offered was measured, not promised. Every agent also has a shell, and a
 shell can run the `claude` program and the launchers. There a rule holds, not a lock.
@@ -115,9 +113,8 @@ two `fleet.sh play` rules. At `d5928b57` the first printed `approved: false` and
 | players start | each game | the launcher holds it: one launcher and one living player session in a checkout, and no further session once a named bound is used (a job must name one) | `playthrough.py`, `play`, `player_lives`, `play_on`; `job_auth.py`, `REQUIRED` |
 | a session | run_job.py | runs the queue's command; whether it asks is the mode's [UNVERIFIED] | `run_job.py`, first lines |
 | run_job.py | queued, not held | checks the job first; with `--slot`, a job whose kind does not say `commit: any` runs only on a commit `dev` holds | `run_job.py`, `checked`, `on_reviewed_commit`; `job_auth.py`, `this_checkout` |
-| the queue | queued, not held | `--slot` reads the queue from `dev`; `--here` this checkout's | `run_job.py`, `on_dev`, `main`; `job_auth.py`, `BRANCH = "dev"` |
+| the queue | queued, not held | `--slot` reads the queue from `dev`, `--here` this checkout's; a yes for another job than the entry, or one that has ended, holds it | `run_job.py`, `on_dev`, `main`; `job_auth.py`, `BRANCH = "dev"`; `scheduler.py`, `held` (`yes_fault`) |
 | spending approval | queued, not held | a paid job with no approval, or one the approval does not cover or that is past `until`, is held | `scheduler.py`, `held` (`spending_ok`) |
-| PROPOSED TLS-131 | queued, not held | would add: a paid job starts once, and its yes has an end (proposed) | `agents/tickets/open/TLS-131-a-paid-job-is-not-started-a-second-time.md`; `agents/results/audit-dec30/risks.md`, path 8 |
 | queued, not held | does not run | exit code 3 with one line | `run_job.py`, `REFUSED` |
 | queued, not held | the job's command | runs through the locks | `run_job.py`, `run` |
 | the job's command | fleet.sh play | a players job's command is the play line | `agents/config/resources.yaml`, `job_kinds`, `targeted-play`, `fleet-share` |

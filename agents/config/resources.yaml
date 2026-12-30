@@ -10,6 +10,7 @@ pool:
   test_slots: 2                   # pool slots that simulation never takes. On this machine a queued test still waits for a queued simulation that runs
   idle_simulator_slots: 2         # at most this many slots for approved idle simulator work (the owner, Dec 29)
   idle_simulator_allowed: false   # none starts before the owner approves a list of such work and what it may spend
+  players_run_measured: false     # no players job gets a pool slot while this is not true. Changed only on the owner's dated decision, after one players' run on a pool machine was measured (TLS-131)
 # The owner's spending approval (O2, O16 and O32 in agents/results/audit-dec30/ledger.md). It covers what `covers` names and
 # nothing else: the scripts hold a job that costs tokens when its kind is another one or `until` is past, and without
 # `covers` it covers nothing. (A simulator job that runs here without model sessions is held by its own dated yes.)
@@ -52,7 +53,9 @@ groups:
   players: "games played by players: the run folders TYPE-TEMPER-STARTER-TAG"
   pictures: "the screen, animation and boss-team sheets: the run folders screens, anim-SIDE, boss-teams"
 # What a job of each kind takes. minutes: after this long it has failed (state timed-out). retries: how often it goes
-# back in the queue after a failure; a failure after the last one stops the job and opens a ticket.
+# back in the queue after a failure; a failure after the last one stops the job and opens a ticket. A kind whose every
+# job needs the owner's own yes (a simulator's, one that starts players, one with model sessions; job_auth.py) has 0,
+# and scheduler.py refuses the settings otherwise: a failed paid job waits for the owner.
 # needs_model: it starts model sessions that cost tokens, so it needs the owner's yes each time.
 # commands: what a job of the kind may run. `start`: its first words, word for word. `rest`: a pattern that all the
 # words after them, each with a space before it, must match as a whole; so no other goal, option, variable or folder
@@ -153,7 +156,7 @@ job_kinds:
     cores: 4
     groups: [sim]
     minutes: 120
-    retries: 1
+    retries: 0                    # no second try: every job of it needs the owner's dated yes (the owner, Dec 30, 19:31 UTC)
     needs_model: false            # the fights need none; the session that looks after a cloud machine does
     commit: on dev
     commands:

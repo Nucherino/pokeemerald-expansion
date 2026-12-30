@@ -4,6 +4,7 @@
 """
 import contextlib
 import copy
+import datetime
 import gzip
 import hashlib
 import json
@@ -58,20 +59,27 @@ def own(kind: str, name: str) -> list[str]:
     return [f"JOB={name}" if word.startswith("JOB=") else word for word in command]
 
 
+OWN_YES = ("sim-share", "idle-sim", "targeted-play", "fleet-share", "research")  # every job of these needs the owner's own yes, with its last day
+
+
 def job(name: str, kind: str, where: str = "pool", yes: bool = True, **more) -> dict:
     made = {"id": name, "kind": kind, "where": where, "commit": COMMIT, "rom_sha1": ROM, "command": own(kind, name), "key": name, **more}
     if kind in ("sim-share", "idle-sim"):
         made.setdefault("round", "r6")
     if yes:
         made.setdefault("owner_yes", dict(YES))
+    said = job_auth.day(made["owner_yes"].get("date")) if kind in OWN_YES and isinstance(made.get("owner_yes"), dict) else None
+    if said:  # good for as long as a yes may be, unless the test says otherwise
+        made["owner_yes"] = {"until": (said + datetime.timedelta(days=job_auth.MOST_DAYS)).isoformat(), **made["owner_yes"]}
     return made
 
 
 def approved(**pool) -> dict:
-    """The real settings with a made-up spending approval, and the pool changed as asked. In memory only."""
+    """The real settings with a made-up spending approval, a players' run on a pool machine taken as measured, and
+    the pool changed as asked. In memory only."""
     settings = copy.deepcopy(REAL)
     settings["spending"] = dict(SPENDING)
-    settings["pool"].update(pool)
+    settings["pool"].update({"players_run_measured": True, **pool})
     return settings
 
 
@@ -80,6 +88,29 @@ def unapproved() -> dict:
     settings = copy.deepcopy(REAL)
     settings["spending"] = {"approved": False, "marks": []}
     return settings
+
+
+def as_added(made: dict) -> dict:
+    """The entry as `add` writes it, its yes naming the job: for a queue file that a test writes by hand."""
+    queue = scheduler.Queue({"jobs": []}, approved())
+    queue.add([made], NOW)
+    return queue.data["jobs"][0]
+
+
+def fresh_yes() -> dict:
+    """A yes of the machine's own today, for run_job.py, which reads that clock."""
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    return {"date": today.isoformat(), "words": "yes, run it", "until": (today + datetime.timedelta(days=2)).isoformat()}
+
+
+def lost_slot() -> dict:
+    """lost-slot.json, with the last day that a simulator job's yes needs."""
+    script = json.loads((HERE / "lost-slot.json").read_text())
+    for step in script["steps"]:
+        for made in step.get("add", []):
+            if made["kind"] == "sim-share":
+                made["owner_yes"].setdefault("until", "2027-01-06")
+    return script
 
 
 def queue_of(settings: dict, *jobs: dict) -> scheduler.Queue:
@@ -581,27 +612,27 @@ class ByHand(unittest.TestCase):
 
 class WhatHappened(unittest.TestCase):
     def test_a_lost_slot_a_long_run_and_the_second_failure(self) -> None:
-        lines = scheduler.replay(json.loads((HERE / "lost-slot.json").read_text()), REAL)
+        lines = scheduler.replay(lost_slot(), REAL)
         said = "\n".join(lines)
         for expected in ("09:40:00Z nothing to do",  # one 'still running' file missed: not yet
                          "09:55:00Z LOOK: sim-fire on slot 3 has sent no 'still running' file for 35 minutes",
                          "09:56:00Z REFUSED: sim-fire: end the session of slot 3 first",
                          "10:09:00Z REFUSED: sim-water: end the session of slot 4 first",  # done, too, when no record is given
                          "10:10:00Z sim-water: done",
-                         "09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: back in the queue",
+                         "09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: stopped, a ticket is asked for",
                          "09:59:00Z REFUSED: sim-fire-again: the job sim-fire already has its key",
-                         "10:00:00Z START: slot 3 takes sim-fire",
-                         "10:40:00Z sim-fire: slot-lost (the slot was lost), try 2: stopped, a ticket is asked for",
-                         "10:41:00Z TICKET: sim-fire failed 2 times (the slot was lost) and is stopped: open a ticket for it.",
+                         "10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.",
+                         "10:02:00Z REFUSED: sim-fire is stopped: only a job that has a slot",
+                         "10:40:00Z REFUSED: sim-fire is stopped: only a job with a slot",
                          "11:40:00Z STOP: story on slot 1 has run 155 minutes, and a story-check may take 150",
                          "11:41:00Z story: failed (timed-out), try 1: back in the queue",
                          "11:42:00Z START: slot 1 takes story",
-                         "end: sim-fire: stopped, sim-share, pool, try 2, the slot was lost",
+                         "end: sim-fire: stopped, sim-share, pool, try 1, the slot was lost",
                          "end: 3 jobs: 0 waiting, 1 assigned, 0 running, 1 done, 1 stopped"):
             with self.subTest(expected=expected):
                 self.assertIn(expected, said)
         self.assertEqual(said.count("TICKET:"), 1)  # asked for once
-        self.assertEqual(lines, scheduler.replay(json.loads((HERE / "lost-slot.json").read_text()), REAL))  # the same every time
+        self.assertEqual(lines, scheduler.replay(lost_slot(), REAL))  # the same every time
         self.assertEqual(conf.load(REPO / "agents/config/resources.yaml"), REAL)  # the replay's settings stayed in the replay
 
     def test_what_may_follow_what(self) -> None:
@@ -642,8 +673,9 @@ class WhatHappened(unittest.TestCase):
         self.assertEqual(queue.plan(NOW, record=True), [])
 
     def test_a_failed_players_job_is_not_tried_again(self) -> None:
-        """The owner, Dec 30: "no automatic second try for paid jobs; a failed start comes back to me" (TLS-198). The
-        retries are the real settings'; a simulator job and a check job go back in the queue as before."""
+        """The owner, Dec 30: "no automatic second try for paid jobs; a failed start comes back to me" (TLS-198), and
+        none for the simulator's kind either (TLS-131). The retries are the real settings'; a check job goes back in the
+        queue as before."""
         queue = queue_of(approved(), job("one-game", "targeted-play"), job("fleet", "fleet-share"), job("sim", "sim-share"), job("story", "story-check"))
         queue.plan(NOW, record=True)
         said = {}
@@ -651,9 +683,9 @@ class WhatHappened(unittest.TestCase):
             queue.event("started", name, NOW)
             said[name] = queue.event("failed", name, NOW, reason="exit code 1", session_ended=True)
         stopped, again = "failed (exit code 1), try 1: stopped, a ticket is asked for", "failed (exit code 1), try 1: back in the queue"
-        self.assertEqual(said, {"one-game": stopped, "fleet": stopped, "sim": again, "story": again})
+        self.assertEqual(said, {"one-game": stopped, "fleet": stopped, "sim": stopped, "story": again})
         orders = queue.plan(NOW, record=True)
-        self.assertEqual(short(orders), ["TICKET one-game", "TICKET fleet", "START 1 story", "START 3 sim"])
+        self.assertEqual(short(orders), ["TICKET one-game", "TICKET fleet", "TICKET sim", "START 1 story"])
         self.assertEqual(orders[0], "TICKET: one-game failed 1 times (exit code 1) and is stopped: open a ticket for it.")
 
     def test_a_job_that_got_a_slot_and_never_started_is_reported(self) -> None:
@@ -1114,7 +1146,165 @@ class ShapesAndLines(unittest.TestCase):
                     with self.assertRaisesRegex(scheduler.No, "^a: the reason holds a line break: give it as one line$"):
                         queue.event(what, "a", NOW, reason=reason, session_ended=True)
                     self.assertEqual(queue.data, before)
-        self.assertIn("back in the queue", queue.event("failed", "a", NOW, reason="timed-out", session_ended=True))
+        self.assertIn("stopped, a ticket is asked for", queue.event("failed", "a", NOW, reason="timed-out", session_ended=True))
+
+
+class PaidWork(unittest.TestCase):
+    """TLS-131, the owner's words of Dec 30: a yes names its end day and the exact job; a failed paid job waits; no
+    players job on a cloud machine before one such run was measured."""
+    ANOTHER = "the owner's yes was given for another job than this entry now is: withdraw it and add the job again with the owner's yes for it"
+
+    def held(self, queue: scheduler.Queue, name: str, why: str, now: str = NOW) -> None:
+        """Held with that one line, by the plan and by a start on a slot written in by hand."""
+        orders = queue.plan(now)
+        self.assertIn(f"HELD {name}", short(orders), orders)
+        (order,) = [order for order in orders if order.startswith(f"HELD: {name} (")]
+        self.assertIn(why, order)
+        self.assertEqual(len(order.splitlines()), 1)
+        entry = queue.job(name)
+        before = dict(entry)
+        entry.update(state="assigned", slot=3) if entry["where"] == "pool" else None
+        with self.assertRaisesRegex(scheduler.No, f"{name} may not start: .*{re.escape(why)}"):
+            queue.event("started", name, now)
+        entry.update(before)
+
+    def test_add_writes_what_the_yes_was_given_for(self) -> None:
+        given = dict(YES, until="2027-01-08")
+        queue = queue_of(approved(), job("sim", "sim-share", owner_yes=given), job("story", "story-check", round="r6"), job("free", "unit-tests", "here", yes=False))
+        for name in ("sim", "story"):
+            entry = queue.job(name)
+            named = {key: entry.get(key) for key in ("kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")}
+            named["until"] = entry["owner_yes"].get("until")
+            text = json.dumps(named, sort_keys=True, separators=(",", ":"))
+            self.assertEqual(entry["owner_yes"]["digest"], hashlib.sha256(text.encode()).hexdigest(), name)
+        self.assertEqual(given, dict(YES, until="2027-01-08"))  # the caller's yes stays its own
+        self.assertNotIn("owner_yes", queue.job("free"))
+        queue.data["jobs"][0] = dict(reversed(list(queue.job("sim").items())))  # the order of an entry's keys says nothing
+        self.assertEqual(short(queue.plan(NOW)), ["START 1 story", "RUN HERE free", "START 3 sim"])
+
+    def test_the_audits_probe_and_every_other_change_under_an_old_yes(self) -> None:
+        sim, story = job("a", "sim-share"), job("a", "story-check")
+        built = {**job("a", "sim-share", command=[*COMMANDS["sim-share"], *results("a"), "--seed", "1"]), "builds_on": [["agents/results/rounds/r6/jobs/first/sim.csv", "a" * 40]]}
+        for label, made, change in (("command and commit", sim, {"command": [*sim["command"], "--types", "FIRE"], "commit": "3" * 40}), ("command", sim, {"command": [*sim["command"], "--healed"]}),
+                                    ("commit", sim, {"commit": "3" * 40}), ("ROM", sim, {"rom_sha1": "4" * 40}), ("where", sim, {"where": "here"}),
+                                    ("builds_on", built, {"builds_on": [["agents/results/rounds/r6/jobs/first/sim.csv", "b" * 40]]}),
+                                    ("kind", story, {"kind": "smoke", "command": COMMANDS["smoke"]}), ("a check's command", story, {"command": [*story["command"], "FIRE"]}),
+                                    ("round", story, {"round": "r7"}), ("a check's commit", story, {"commit": "3" * 40})):
+            with self.subTest(label):
+                queue = queue_of(approved(), made)
+                queue.job("a").update(change)
+                self.held(queue, "a", self.ANOTHER)
+
+    def test_a_digest_is_not_believed_when_it_is_added(self) -> None:
+        other = queue_of(approved(), job("other", "sim-share")).job("other")["owner_yes"]["digest"]
+        for digest in ("0" * 64, other, None, 5):
+            with self.subTest(digest=digest), self.assertRaisesRegex(scheduler.No, "a: its owner_yes holds a digest that is not this job's"):
+                queue_of(approved(), job("a", "sim-share", owner_yes=dict(YES, until="2027-01-08", digest=digest)))
+        mine = queue_of(approved(), job("a", "sim-share")).job("a")["owner_yes"]
+        self.assertEqual(queue_of(approved(), job("a", "sim-share", owner_yes=mine)).job("a")["owner_yes"], mine)
+
+    def test_a_yes_that_names_no_job(self) -> None:
+        for kind in ("sim-share", "idle-sim", "targeted-play", "fleet-share", "research"):
+            for where in ("pool", "here"):
+                with self.subTest(kind=kind, where=where):
+                    queue = queue_of(approved(idle_simulator_allowed=True), job("a", kind, where))
+                    queue.job("a")["owner_yes"].pop("digest", None)
+                    self.held(queue, "a", "its yes names no job (it has no digest)")
+        for kind in ("story-check", "gate-part", "build", "script-check", "fleet-check", "picture-sheets"):  # a script-only check: as before
+            with self.subTest(kind=kind):
+                queue = queue_of(approved(), job("a", kind))
+                queue.job("a")["owner_yes"].pop("digest", None)
+                self.assertEqual(short(queue.plan(NOW, record=True))[0].split()[0], "START")
+                self.assertTrue(queue.event("started", "a", NOW).startswith("started"))
+
+    def test_the_last_day_of_a_yes_is_asked_of_a_paid_job(self) -> None:
+        for kind in ("sim-share", "fleet-share"):
+            for until, why in ((None, "has no `until`, the last day it is good for"), ("2027-01-04", "is before the day of the yes"),
+                               ("2027-01-13", "runs 8 days, until 2027-01-13, and a yes is good for 7 at most"), ("2027-02-30", "is not a day like"),
+                               ("2027-01-08T00:00:00Z", "is not a day like"), (["2027-01-08"], "is not a day like"), (20270108, "is not a day like")):
+                yes = dict(YES) if until is None else dict(YES, until=until)
+                made = job("a", kind)
+                made["owner_yes"] = yes
+                with self.subTest(kind=kind, until=until):
+                    with self.assertRaisesRegex(scheduler.No, why):
+                        queue_of(approved(), made)
+                    queue = queue_of(approved(), job("a", kind))  # and the same written in by hand
+                    queue.job("a")["owner_yes"] = {**yes, "digest": scheduler.digest_of({**queue.job("a"), "owner_yes": yes})}
+                    self.held(queue, "a", why)
+            for until in ("2027-01-05", "2027-01-12"):  # the yes's own day, and as far as a yes goes
+                with self.subTest(kind=kind, until=until):
+                    self.assertEqual(short(queue_of(approved(), job("a", kind, owner_yes=dict(YES, until=until))).plan(NOW))[0].split()[0], "START")
+
+    def test_the_yes_ends_after_its_last_day(self) -> None:
+        for kind in ("sim-share", "fleet-share", "story-check"):
+            with self.subTest(kind=kind):
+                queue = queue_of(approved(), job("a", kind, owner_yes=dict(YES, until="2027-01-08")))
+                for now in ("2027-01-08T23:59:59Z", "2027-01-09T00:59:59+01:00"):
+                    self.assertEqual(short(queue.plan(now))[0].split()[0], "START", now)
+                for now in ("2027-01-09T00:00:00Z", "2027-01-08T23:00:00-05:00", "2027-01-20T10:00:00Z"):
+                    self.held(queue, "a", "the owner's yes for it was good until 2027-01-08 (UTC), and that day is over", now)
+                queue.job("a")["owner_yes"]["until"] = "2027-01-11"  # moved later by hand
+                self.held(queue, "a", self.ANOTHER, "2027-01-09T00:00:00Z")
+
+    def test_a_check_needs_no_last_day_and_one_it_has_is_checked(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"))
+        self.assertNotIn("until", queue.job("a")["owner_yes"])
+        self.assertEqual(short(queue.plan("2028-01-05T10:00:00Z")), ["HELD a"])  # the made-up spending approval has ended
+        self.assertEqual(short(queue.plan("2027-01-31T10:00:00Z")), ["START 1 a"])  # the yes has not
+        for until, why in (("2027-01-04", "is before the day of the yes"), ("2027-01-13", "a yes is good for 7 at most"), ("soon", "is not a day like")):
+            with self.subTest(until=until), self.assertRaisesRegex(scheduler.No, why):
+                queue_of(approved(), job("a", "story-check", owner_yes=dict(YES, until=until)))
+
+    def test_a_failed_simulator_job_is_stopped(self) -> None:
+        for what, reason in (("failed", "exit code 1"), ("failed", "timed-out"), ("slot-lost", "")):
+            with self.subTest(what=what, reason=reason):
+                queue = queue_of(approved(), job("a", "sim-share"))
+                queue.plan(NOW, record=True)
+                queue.event("started", "a", NOW)
+                self.assertIn("try 1: stopped, a ticket is asked for", queue.event(what, "a", NOW, reason=reason, session_ended=True))
+                self.assertEqual(short(queue.plan(NOW, record=True)), ["TICKET a"])
+                self.assertEqual((queue.plan(NOW, record=True), queue.job("a")["state"], queue.busy_slots()), ([], "stopped", {}))
+
+    def test_settings_that_give_a_paid_kind_a_retry_are_refused(self) -> None:
+        def with_retries(name: str, value, **kind) -> dict:
+            settings = approved()
+            settings["job_kinds"][name] = {**settings["job_kinds"].get(name, settings["job_kinds"]["story-check"]), "retries": value, **kind}
+            return settings
+
+        refused = [(name, with_retries(name, value)) for name in OWN_YES for value in (1, False, None, "0")]
+        refused += [("thinking-more", with_retries("thinking-more", 1, needs_model=True)),
+                    ("sim-renamed", with_retries("sim-renamed", 1, **{key: REAL["job_kinds"]["sim-share"][key] for key in ("groups", "commands")})),
+                    ("sim-beside", with_retries("sim-beside", 1, groups=["story", "sim"], commands=REAL["job_kinds"]["sim-share"]["commands"]))]
+        for name, settings in refused:
+            with self.subTest(kind=name, retries=settings["job_kinds"][name]["retries"]):
+                why = scheduler.settings_fault(settings)
+                self.assertIn(f"the kind {name} has retries", why)
+                self.assertIn("a failed paid job waits for the owner", why)
+                self.assertEqual(len(why.splitlines()), 1)
+                with self.assertRaisesRegex(scheduler.No, "a failed paid job waits for the owner"):
+                    scheduler.Queue({"jobs": []}, settings)
+        self.assertEqual(scheduler.settings_fault(REAL), "")
+        for name in ("unit-tests", "story-check", "play-checks", "smoke", "fleet-check", "picture-sheets", "build", "script-check"):
+            with self.subTest(check=name):  # the script-only checks keep their second try (the owner, Dec 30, 19:31 UTC)
+                self.assertEqual((REAL["job_kinds"][name]["retries"], scheduler.settings_fault(with_retries(name, 1))), (1, ""))
+
+    def test_no_players_job_on_a_pool_machine_before_one_was_measured(self) -> None:
+        why = "(pool.players_run_measured in agents/config/resources.yaml is not true)"
+        self.assertIs(REAL["pool"]["players_run_measured"], False)
+        for kind in job_auth.PLAY_KINDS:
+            for value in (False, "true", 1, None, "missing"):
+                settings = approved(players_run_measured=value)
+                if value == "missing":
+                    del settings["pool"]["players_run_measured"]
+                    settings["players_run_measured"] = True  # anywhere else it says nothing
+                with self.subTest(kind=kind, value=value):
+                    queue = queue_of(settings, job("a", kind))
+                    self.held(queue, "a", why)
+                    self.assertEqual(queue.busy_slots(), {})
+                    self.assertEqual(short(queue_of(settings, job("a", kind, "here")).plan(NOW)), ["RUN HERE a"])
+            with self.subTest(kind=kind, value=True):
+                self.assertEqual(short(queue_of(approved(players_run_measured=True), job("a", kind)).plan(NOW)), ["START 1 a"])
+        self.assertEqual(short(queue_of(approved(players_run_measured=False), job("a", "research")).plan(NOW)), ["START 1 a"])  # it starts no players
 
 
 class GatePart(unittest.TestCase):
@@ -1153,10 +1343,11 @@ class OnlyWhatDevHolds(unittest.TestCase):
         for name in ("scheduler.py", "locks.py", "conf.py", "job_auth.py"):
             shutil.copy(HERE.parent / name, self.work / "agents/orchestrator" / name)
         approval = ('spending:\n  approved: true\n  approved_on: "2027-01-05"\n  owner_words: "made up"\n  allowance_checked: "made up"\n  marks: [1000000]\n'
-                    '  covers:\n    kinds: [gate-part, sim-share, targeted-play]\n    machines: 18\n    until: "2027-02-01T00:00:00Z"\n')
+                    '  covers:\n    kinds: [gate-part, sim-share, targeted-play, fleet-check]\n    machines: 18\n    until: "2027-02-01T00:00:00Z"\n')
         settings, spending = re.subn(r"(?ms)^spending:\n.*?(?=^machine:)", approval, (REPO / "agents/config/resources.yaml").read_text())
         settings, bare = re.subn(r"(?ms)(^  targeted-play:\n.*?)^    commit: on dev\n", r"\1", settings)  # a kind that names no commit
-        self.assertEqual((spending, bare), (1, 1))
+        settings, measured = re.subn(r"(?m)^(  players_run_measured: )false", r"\1true", settings)  # targeted-play is here as a kind that names no commit
+        self.assertEqual((spending, bare, measured), (1, 1, 1))
         (self.work / "agents/config/resources.yaml").write_text(settings)
         self.on = self.save("on dev")
         self.git("update-ref", self.DEV, self.on)
@@ -1213,7 +1404,7 @@ class OnlyWhatDevHolds(unittest.TestCase):
         self.assertEqual([order for order in self.given(self.plan()) if order.startswith(("START", "HELD"))], ["START bare", "START sim-off"])
 
     def test_a_job_that_has_its_slot_already(self) -> None:
-        taken = {**job("taken", "sim-share", commit=self.off), "state": "assigned", "slot": 3, "tries": 0}
+        taken = {**as_added(job("taken", "sim-share", commit=self.off)), "state": "assigned", "slot": 3, "tries": 0}
         self.queue.write_text(json.dumps({"jobs": [taken]}))
         refused = self.tool("event", "started", "--job", "taken", "--at", NOW)
         self.assertEqual((refused.returncode, refused.stderr),
@@ -1222,7 +1413,10 @@ class OnlyWhatDevHolds(unittest.TestCase):
         self.assertEqual(self.plan(), ["nothing to do"])  # it runs: nothing is said or done about its commit
         self.assertEqual(self.tool("status").stdout.splitlines()[0], "taken: running, sim-share, slot 3, try 0")
         self.assertEqual(self.tool("event", "failed", "--job", "taken", "--session-ended", "--at", NOW).returncode, 0)
-        self.assertEqual(self.given(self.plan()), ["HELD taken"])  # back in the queue, and judged like a new one
+        self.assertEqual(self.given(self.plan()), ["TICKET taken"])  # the simulator's kind has no second try
+        self.queue.write_text(json.dumps({"jobs": [{**job("check", "fleet-check", commit=self.off), "state": "running", "slot": 3, "tries": 0, "started": NOW}]}))
+        self.assertEqual(self.tool("event", "failed", "--job", "check", "--session-ended", "--at", NOW).returncode, 0)
+        self.assertEqual(self.given(self.plan()), ["HELD check"])  # back in the queue, and judged like a new one
 
     def test_what_cannot_be_asked_holds_the_job(self) -> None:
         self.add(job("gone", "sim-share", commit="3" * 40))
@@ -1312,7 +1506,10 @@ class CommandLine(unittest.TestCase):
 
     def test_the_real_queue_and_the_replay_write_nothing(self) -> None:
         listed = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--", "agents/orchestrator/queue.json", "agents/config"], capture_output=True, text=True).stdout
-        replayed = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "replay", str(HERE / "lost-slot.json")], capture_output=True, text=True)
+        with tempfile.TemporaryDirectory() as folder:
+            day = Path(folder) / "day.json"
+            day.write_text(json.dumps(lost_slot()))
+            replayed = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "replay", str(day)], capture_output=True, text=True)
         self.assertEqual((replayed.returncode, len(replayed.stdout.splitlines())), (0, 35))
         dry = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "plan", "--dry-run"], capture_output=True, text=True)
         self.assertEqual((dry.returncode, dry.stdout.splitlines()[-1]), (0, "dry run: nothing was recorded, and nothing was started"))
@@ -1577,7 +1774,7 @@ class RunJob(unittest.TestCase):
         os.chmod(self.work / "agents/players/fleet.sh", 0o755)
         self.write("agents/orchestrator/locks.py", of_a_made_up_machine(self.root))  # the job needs emulators: this machine's real ones do not count
         self.commit = self.save("a made-up spending approval and made-up players")
-        self.queue(self.job("one-game", kind="targeted-play", command=["agents/players/fleet.sh", "play", "JOB=one-game"], owner_yes=dict(PAST_YES)))
+        self.queue(as_added(self.job("one-game", kind="targeted-play", command=["agents/players/fleet.sh", "play", "JOB=one-game"], owner_yes=fresh_yes())))
         began = time.monotonic()
         running = subprocess.Popen([sys.executable, str(self.work / "agents/orchestrator/run_job.py"), "one-game", "--here"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=self.env)
         self.addCleanup(lambda: (running.kill(), running.wait(), running.stdout.close(), running.stderr.close()))
@@ -1603,8 +1800,8 @@ class RunJob(unittest.TestCase):
         self.write("agents/results/levels.csv", "boss,type,level\n")
         self.write("agents/orchestrator/locks.py", of_a_made_up_machine(self.root))  # the job needs emulators: this machine's real ones do not count
         commit = self.save("a stand-in simulator and the levels it reads")
-        sim = lambda name, levels: self.job(name, kind="sim-share", round="r9", commit=commit, owner_yes=dict(PAST_YES), command=[  # noqa: E731
-            "uv", "run", "agents/sim/sim.py", "-j", "4", *results(name, "r9"), "--levels", levels])
+        sim = lambda name, levels: as_added(self.job(name, kind="sim-share", round="r9", commit=commit, owner_yes=fresh_yes(), command=[  # noqa: E731
+            "uv", "run", "agents/sim/sim.py", "-j", "4", *results(name, "r9"), "--levels", levels]))
         self.write("agents/results/new.csv", "boss,type,level\nROXANNE_1,FIRE,99\n")  # a file git does not hold
         self.write("agents/results/rounds/r9/jobs/sim-d/in.csv", "boss,type,level\nROXANNE_1,FIRE,99\n")  # not in git either, in the job's own folder
         self.queue(sim("sim-a", "agents/results/levels.csv"), sim("sim-b", "agents/results/new.csv"), sim("sim-c", "agents/results/none.csv"),
