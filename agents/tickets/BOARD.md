@@ -2,23 +2,23 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (1)
+## Review (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-33 | code-reviewer |
 | [TLS-147](open/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
+| [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  | doc-keeper-28 | code-reviewer |
+| [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 | coder-35 | code-reviewer |
 
-## Implementing (7)
+## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-33 |  |
 | [TLS-120](open/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  | coder-34 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  | doc-keeper-28 | code-reviewer |
 | [DOC-016](open/DOC-016-the-engineer-s-reference-where-each-fact.md) | docs | documentation | The engineer's reference: where each fact is held, and the pages no document held yet | normal | 1 | normal |  | doc-keeper-24 |  |
 | [DOC-017](open/DOC-017-four-pictures-for-the-engineer-the-push.md) | docs | documentation | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | normal | 1 | normal |  | doc-keeper-26 |  |
-| [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 | coder-35 |  |
 
 ## Approved (22)
 

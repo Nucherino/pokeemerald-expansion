@@ -3,7 +3,7 @@ id: TLS-116
 team: tools
 owner_team: engineering
 title: The push hook is installed by a machine's setup, and the gate says when it is missing
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/ledger.md, section 1 (the hook was not inst
 depends_on: TLS-112
 paths: agents/mcp/cloud_setup.sh, agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
 assignee: coder-35
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; sh -n agents/mcp/cloud_setup.sh
 tokens: 0
 ---
@@ -50,3 +50,9 @@ can miss.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: assignee set to 'coder-35' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, coder-35: TLS-116 (94ff0ffc): the repository's copy of the cloud setup script installs the push hook before the build, and a gate run without the hook says so in its last line (--list already did); exit codes unchanged. 408 orchestrator tests, tools_check, docs_check, reference --check and sh -n pass. Not checked: the setup script on a real new machine; the stored environment is not yet changed.
+- 2026-12-30, code-reviewer: Review of 94ff0ffc: accept, nothing must be fixed; six deliberate breaks each failed a new test, 408 orchestrator tests OK; three notes (other spellings of the hooks path read as not installed; without git a run exits 1, not 2; a refused --list omits the line). Open: the stored environment's line, and checking the setting on a new machine.
+- 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (one look: accept at 94ff0ffc). Merged as f824cb6d: the builder's commit unchanged, with three sentences for docs/WORKFLOWS.md and guide 01 (two from the builder's report; one of the orchestrator's own in 'Set up a machine': the repository's script has the line, the stored environment's script gets it only when the owner approves that change, and until then the two differ by it). On the merged state: 54 tests of test_pre_push OK, reference 0 differ (the pinned functions are unchanged), docs_check 0/0, sh -n on the setup script. Not done by this ticket: the stored environment. Changing it shows the owner an approval prompt; it is asked at the audit's end with the other decisions. QA of the merged change is to come.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.

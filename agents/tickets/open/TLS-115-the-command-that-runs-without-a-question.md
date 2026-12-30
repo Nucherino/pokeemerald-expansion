@@ -3,7 +3,7 @@ id: TLS-115
 team: tools
 owner_team: engineering
 title: The command that runs without a question is the queue's (decision D6)
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/implementation-status.md, section 5, items 1 and 2; age
 depends_on: TLS-108, TLS-109, TLS-121
 paths: .claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md, tests/tools_check.py
 assignee: coder-33
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -70,3 +70,9 @@ when a session types it; a players job reaches it only as the command of a queue
 - 2026-12-30, orchestrator: paths set to '.claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md, tests/tools_check.py' (it was '.claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md').
 - 2026-12-30, the orchestrator: assignee set to 'coder-33' (it was 'coder-29').
 - 2026-12-30, orchestrator: blocked to implementing. the owner answered (O21, Dec 30, 07:22 UTC): nothing runs without a question; a new coder builds that form from the present tip, the earlier try stays at b077cd97
+- 2026-12-30, coder-33: cbb1dc18 removes both fleet.sh play rules from .claude/settings.json (none added), adds check_config rule `unasked` with 9 tests, updates comments and documents (no code change in the play line); check_config 0 faults, test_check_config, tools_check, docs_check, reference pass; orchestrator tests 415 with 1 failure from another worktree's emulator (passes alone); HANDOFF, ledger and risks.md text is in the report.
+- 2026-12-30, code-reviewer: Review of TLS-115 at cbb1dc18: accept; settings lose exactly the two play rules, the other code files change comments only, check_config 0 faults, orchestrator tests 415 OK, tools_check, docs_check and reference pass, four deliberate breaks each make a test fail; before or with the merge, correct the two HANDOFF sentences that still say the queue's command replaces the rule and that `fleet.sh play` is allowed.
+- 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (one look: accept at cbb1dc18, nothing to fix). Merged as 071a1835: the builder's commit unchanged, and with it the text the builder gave for documents outside its paths, applied by the orchestrator: four sentences of docs/HANDOFF.md (the two the reviewer named among them), the ledger's row for the settings file (the new fingerprint, sha1 b5cd898327a430f1eee888e0da1654409b0027de; changed once, on O21), the risk register's first path, and the reference page written again from it by reference.py. The orchestrator read the diff: the settings file differs by exactly the two removed entries; fleet.sh changes lines that start with # only. On the merged state: check_config 0 faults (both rules), 29 tests of test_check_config OK, tools_check OK, docs_check 73 documents 0/0, reference 0 differ. The reviewer's two notes are not built: the docstring's word 'evidence' for the probe's session, which is indirect, and 'let no command run without a question', which is true of the file and wider than the repository shows of the product [UNVERIFIED]; the engineer's reference pages say 'allow no command' (DOC-016). QA of the merged change is to come.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.

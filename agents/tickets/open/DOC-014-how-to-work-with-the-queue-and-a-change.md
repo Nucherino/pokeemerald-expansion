@@ -3,7 +3,7 @@ id: DOC-014
 team: docs
 owner_team: documentation
 title: How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -66,3 +66,10 @@ action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollbac
 - 2026-12-30, orchestrator: The line above is QA's own (a fresh QA agent in a checkout of its own at e0a50bfa). Both must-fix points are about text the orchestrator is answerable for: the two wordings it added to guide 09 at the merge (they say that guide 05 has the reviewer read in review, which it does not, and they give the ledger's rule in a weaker form), and guide 11's ban, which the gate's change d518b2c2 made untrue and which the orchestrator did not correct when it applied that ticket's text. QA's notes: guide 11 cites the first lines of locks.py for a statement about TLS-127 that they do not make; guide 07's table gives another prefix than the script prints for a settings file that cannot be read. Back to a writer that did not write these pages; then the reviewer, then QA again.
 - 2026-12-30, orchestrator: review to implementing. QA: not ready, two must-fix and two should-fix points in the merged guides
 - 2026-12-30, orchestrator: assignee set to 'doc-keeper-28' (it was 'doc-keeper-22').
+- 2026-12-30, doc-keeper-28: DOC-014 guides 07-09 and 11 corrected to the code (review order, gate records, settings refusal, TLS-127 citation); guide 08 gains the build and tests step; commit 81d874ae.
+- 2026-12-30, code-reviewer: Review of 81d874ae (DOC-014): FIX; no must-fix; guide 08's step 5 (a false "needs no build", the builder's checks), guide 07's dropped wrong-setting row and guide 09's weaker recording rule are should-fix; docs_check 0 missing, 0 stale.
+- 2026-12-30, doc-keeper-28: DOC-014 guides 07-09 and 11 corrected to the code (review order, the build and checks step, settings refusals, gate records, TLS-127 citation); commits 023db1e2, c6cfc4cb, 5a8cc536.
+- 2026-12-30, code-reviewer: Review of 5a8cc536 (DOC-014): ACCEPT; the five should-fix points and the note are answered; two notes on guide 08, step 5; docs_check 0 missing, 0 stale.
+- 2026-12-30, orchestrator: The four lines above are the writer's and the reviewer's own (two looks; accept at 5a8cc536). Merged as 6160bb4c in one commit; the four pages on the audit's branch are the same as at 5a8cc536 (git diff: nothing). The orchestrator added no wording this time. The reviewer's two notes on guide 08, step 5 go to DOC-018 (the set's last pass). QA's second look is to come.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
