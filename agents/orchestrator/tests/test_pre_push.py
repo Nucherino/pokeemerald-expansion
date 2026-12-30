@@ -129,21 +129,21 @@ class Routing(unittest.TestCase):
 
     def test_twelve_changes_get_the_checks_the_table_names(self) -> None:
         for paths, expected in (
-            (["app/src/pokemon.c"], ["build", "unit-tests", "smoke"]),
-            (["app/data/maps/Route101/scripts.inc"], ["build", "unit-tests", "smoke", "story"]),
+            (["app/src/pokemon.c"], ["build", "unit-tests", "smoke", "story"]),
+            (["app/data/maps/Route101/scripts.inc"], ["orchestrator-tests", "tools", "build", "unit-tests", "smoke", "story"]),
             (["app/src/monotype/mentor.c"], ["build", "unit-tests", "smoke", "double-ko", "story"]),
-            (["app/src/battle_main.c"], ["build", "unit-tests", "smoke", "double-ko"]),
-            (["app/src/data/trainers.party"], ["sets", "build", "unit-tests", "smoke"]),
-            (["app/graphics/pokemon/treecko/normal.pal"], ["build", "unit-tests", "palettes", "smoke"]),
-            (["agents/mcp/harness.lua"], ["tools", "build", "smoke", "server", "play-tools", "harness"]),
-            (["agents/mcp/play_tools.py"], ["tools", "build", "smoke", "server", "play-tools"]),
-            (["agents/players/fleet.sh"], ["tools"]),
+            (["app/src/battle_main.c"], ["build", "unit-tests", "smoke", "double-ko", "story"]),
+            (["app/src/data/trainers.party"], ["sets", "build", "unit-tests", "smoke", "story"]),
+            (["app/graphics/pokemon/treecko/normal.pal"], ["build", "unit-tests", "palettes", "smoke", "story"]),
+            (["agents/mcp/harness.lua"], ["tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
+            (["agents/mcp/play_tools.py"], ["tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
+            (["agents/players/fleet.sh"], ["config", "orchestrator-tests", "tools"]),
             ([".claude/agents/coder.md", "agents/config/models.yaml"], ["config", "orchestrator-tests"]),
             (["agents/sim/calibration/report.py"], ["tools", "sets", "sim-tests", "calibration-tests", "calibration-check"]),
             (["docs/STORY.md", "agents/results/rounds.md", "README.md"], []),
             (["tests/unit/monotype.c"], ["unit-tests"]),
             (["app/README.md"], []),
-            (["app/Makefile", "agents/mcp/mcp_server.py", "tests/play/check_server.py"], ["tools", "build", "unit-tests", "smoke", "server", "play-tools"]),
+            (["app/Makefile", "agents/mcp/mcp_server.py", "tests/play/check_server.py"], ["config", "orchestrator-tests", "tools", "build", "unit-tests", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
         ):
             with self.subTest(paths=paths):
                 self.assertEqual(self.needs(*paths), expected)

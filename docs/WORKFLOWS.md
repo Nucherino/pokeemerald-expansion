@@ -249,16 +249,21 @@ can stop asking for the guards too) get past it.
 
 | Changed | Run |
 |---|---|
-| anything in `app/` that the game runs | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) |
-| dialogue, scenes, map scripts | also `uv run tests/play/story_check.py -j 4`; then update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
+| anything in `app/` that the game runs, or the root `Makefile` | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) and `uv run tests/play/story_check.py -j 4` |
+| dialogue, scenes, map scripts | also update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
 | a screen | also a picture of it: `uv run tests/play/screens.py OUT --run RUN` (`RUN`: a game in `agents/saved_runs/`, such as `water-average-0-r4e`), and look at it |
 | the Pokémon's colours, or a Pokémon's picture or palette | also `python3 app/dev_scripts/monotype_rich_palettes.py --check` (after `make`), and look at the sprites |
 | a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE`, and look at it (and the GIF, for the timing) |
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
-| `agents/mcp/harness.lua` | `uv run tests/play/check_harness.py`, then the smoke test |
-| `agents/sim/check_sets.py`, `agents/players/fleet.sh`, `agents/players/bosses.py`, `agents/players/moves.py`, `agents/players/grind.py`, `agents/teams/worktree.sh`, `screens.py`, `lag_survey.py`, the story check's `--bosses`, `tests/docs_check.py`, `tests/evidence_check.py`, a start of the emulator that fails (`agents/mcp/mcp_server.py`, with the two checks of its own row) | `python3 tests/tools_check.py` |
-| `agents/mcp/play_tools.py`, `play/`, `mcp_server.py` | `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` |
+| anything in `agents/mcp/` but its documents (the server, its script inside the emulator, the players' tools, the setup scripts) | `make -j4` and `python3 tests/tools_check.py`, then `uv run tests/play/smoke.py`, `check_server.py`, `check_play.py`, `check_harness.py`, `check_double_ko.py` and `story_check.py -j 4`; for `play/common.py` and `play/__init__.py` also `python3 agents/sim/check_sets.py` |
+| anything in `agents/players/` or `agents/teams/` (the check tests `fleet.sh`, `bosses.py`, `moves.py`, `grind.py` and `worktree.sh`), `agents/sim/check_sets.py`, `screens.py`, `lag_survey.py`, `anim_sheet.py`, the story check (its `--bosses`), `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` itself, and what the check loads or reads by path: `agents/config/resources.yaml`, `agents/orchestrator/authorized_jobs.json`, `aggregate.py`, `conf.py`, `draw.py`, `job_auth.py`, `app/data/maps/Route101/scripts.inc`, `app/include/constants/pokemon.h`, `species.h`, `app/src/monotype/trials.c` | `python3 tests/tools_check.py` |
+| `tests/play/story_check.py` | the story check, `uv run tests/play/check_double_ko.py` and `uv run tests/play/check_harness.py` (both import it), and `python3 tests/tools_check.py` |
+| `agents/players/playthrough.py` or `backup.py` | also `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` (they import them) |
+| `agents/players/bosses.py` or `interview.py` | also `uv run tests/play/check_play.py` (it imports them) |
+| `app/dev_scripts/monotype_boss_text.py` | also `uv run tests/play/check_harness.py` and `uv run tests/play/check_double_ko.py` (the story check imports it, and they import the story check) |
+| anything in `agents/players/`, `agents/saved_runs/` or `agents/results/rounds/`, `agents/results/playthrough_runs.csv`, `app/Makefile`, anything in `.github/` | also `python3 agents/orchestrator/check_config.py` and `python3 -m unittest discover -s agents/orchestrator/tests` (they read them) |
+| anything in `docs/ops/reference/`, `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py`, `agents/teams/worktree.sh`, `agents/results/audit-dec30/risks.md`, `app/src/monotype/trials.c`, `app/data/maps/Route101/scripts.inc` | also `python3 -m unittest discover -s agents/orchestrator/tests` (its tests read them) |
 | a role file in `.claude/agents/`, a file in `agents/config/`, a model or effort in `agents/players/batch.sh`, `playthrough.py` or `interview.py`, the role table in `agents/teams/README.md`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those; role files, launchers and the teams guide's two tables say what `agents/config/models.yaml` says; and no script or document names the retired proposed table) and `python3 -m unittest discover -s agents/orchestrator/tests` |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | the tuning scripts from before the 27 bands ("Balance") and `agents/sim/owner_yes.py` | `python3 -m unittest discover -s agents/sim/tests` |
@@ -297,8 +302,8 @@ check as one job a type: the table's command with that type after it), and the r
 other change of what the workflow runs or may do: its triggers, its permissions, a job, a step, an action or a
 value, and a second file in `.github/`. A change of `.github/workflows/ci.yml` therefore comes with the same
 change in that test (blank lines, comments outside a step's script, and the story job's list of types, which is
-held to the table, excepted). The push gate does not run it for a change of `.github/` alone: run `python3 -m
-unittest agents/orchestrator/tests/test_ci.py` by hand. The workflow judges each command by its exit code (the
+held to the table, excepted). The push gate runs it for a change of `.github/`, with the settings
+check and the orchestrator's other tests. The workflow judges each command by its exit code (the
 `sets` check also by printing nothing), not by the table's `pass`, `fail` and `equal` lines, and it runs every
 check whatever the change touches.
 

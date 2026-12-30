@@ -42,26 +42,31 @@ A changed path that no rule names gets every check.
 
 | Paths | Except | Checks | Why |
 | --- | --- | --- | --- |
-| `app/**`, `Makefile` | `app/**/*.md` | `unit-tests`, `smoke` | what the game is built from |
-| `app/data/**`, `app/src/monotype/**`, `app/include/monotype*`, `app/dev_scripts/**` | - | `story` | dialogue, scenes and map scripts, and the scripts that write them |
+| `app/**`, `Makefile` | `app/**/*.md` | `unit-tests`, `smoke`, `story` | what the game is built from |
 | `app/src/battle*`, `app/src/monotype/**`, `app/data/battle_*`, `app/include/battle*` | - | `double-ko` | the battle's turns, its menus and the knock-out animations |
 | `app/src/data/**`, `app/src/monotype/data/**`, `app/include/constants/**`, `app/include/config/**` | - | `sets` | teams, moves, stats and levels |
 | `app/graphics/**`, `app/dev_scripts/monotype_rich_palettes.py`, `app/src/data/graphics/**`, `app/src/data/pokemon_graphics/**` | - | `palettes` | the Pokémon's colours, pictures and palettes |
-| `agents/mcp/**` | - | `play-tools`, `server`, `tools`, `smoke` | the emulator server and the players' tools |
-| `agents/mcp/harness.lua` | - | `harness` | the script inside the emulator |
+| `agents/mcp/**` | `agents/mcp/**/*.md` | `play-tools`, `server`, `tools`, `smoke`, `harness`, `double-ko`, `story` | the emulator server, its script inside the emulator and the players' tools |
+| `agents/mcp/play/__init__.py`, `agents/mcp/play/common.py` | - | `sets` | check_sets.py imports them for the names it prints |
+| `app/dev_scripts/monotype_boss_text.py` | - | `double-ko`, `harness` | story_check.py imports it, and these two checks import story_check.py |
+| `agents/players/playthrough.py`, `agents/players/backup.py` | - | `server`, `play-tools` | check_server.py and check_play.py import them |
+| `agents/players/bosses.py`, `agents/players/interview.py` | - | `play-tools` | check_play.py imports them |
 | `agents/players/**`, `agents/teams/**`, `agents/sim/check_sets.py`, `tests/tools_check.py`, `tests/docs_check.py`, `tests/evidence_check.py`, `tests/play/screens.py`, `tests/play/lag_survey.py`, `tests/play/anim_sheet.py`, `tests/play/story_check.py` | - | `tools` | tools that have their tests in tests/tools_check.py |
-| `.claude/**`, `agents/config/**`, `agents/orchestrator/**`, `agents/tickets/**`, `agents/teams/README.md`, `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `.githooks/**` | - | `config`, `orchestrator-tests` | roles, seats, settings, tickets and the orchestrator's scripts |
+| `agents/config/resources.yaml`, `agents/orchestrator/authorized_jobs.json`, `agents/orchestrator/aggregate.py`, `agents/orchestrator/conf.py`, `agents/orchestrator/draw.py`, `agents/orchestrator/job_auth.py`, `app/data/maps/Route101/scripts.inc`, `app/include/constants/pokemon.h`, `app/include/constants/species.h`, `app/src/monotype/trials.c` | - | `tools` | tests/tools_check.py loads, copies or reads them by path |
+| `.claude/**`, `agents/config/**`, `agents/orchestrator/**`, `agents/tickets/**`, `agents/teams/README.md`, `.githooks/**` | - | `config`, `orchestrator-tests` | roles, seats, settings, tickets and the orchestrator's scripts |
+| `agents/players/**`, `app/Makefile`, `agents/saved_runs/**`, `agents/results/rounds/**`, `agents/results/playthrough_runs.csv` | - | `config`, `orchestrator-tests` | the settings check or the orchestrator's tests read them |
+| `docs/ops/reference/**`, `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py`, `agents/teams/worktree.sh`, `agents/results/audit-dec30/risks.md`, `app/src/monotype/trials.c`, `app/data/maps/Route101/scripts.inc` | - | `orchestrator-tests` | the orchestrator's tests read them |
 | `agents/sim/**` | - | `sim-tests`, `sets`, `tools`, `calibration-tests`, `calibration-check` | the simulator and the scripts that read its results |
 | `agents/results/calibration*/**`, `agents/results/sim_*` | - | `calibration-check` | the committed calibration reports and the fights they are made from |
 | `tests/unit/**` | - | `unit-tests` | the tests inside the game |
 | `tests/play/smoke.py` | - | `smoke` | the check itself |
-| `tests/play/story_check.py` | - | `story` | the check itself |
+| `tests/play/story_check.py` | - | `story`, `double-ko`, `harness` | the story check, which check_double_ko.py and check_harness.py import |
 | `tests/play/check_play.py` | - | `play-tools` | the check itself |
 | `tests/play/check_server.py` | - | `server` | the check itself |
 | `tests/play/check_harness.py` | - | `harness` | the check itself |
 | `tests/play/check_double_ko.py` | - | `double-ko` | the check itself |
 | `docs/**`, `**/*.md`, `*.md`, `agents/results/**`, `agents/saved_runs/**`, `.gitignore`, `.gitattributes` | - | only those of every change | documents and stored results: the checks run for every change read them |
-| `.github/**` | - | only those of every change | the workflow runs on GitHub's machines; no check here can run it, so a change to it is proven only by a run there |
+| `.github/**` | - | `config`, `orchestrator-tests` | the orchestrator's tests hold the workflow against this table; it runs on GitHub's machines, so only a run there proves the rest |
 | `showcase/**` | - | only those of every change | the showcase's page has no check of its own; it is looked at before it is updated |
 
 ## Guards

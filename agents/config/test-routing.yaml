@@ -174,11 +174,8 @@ always: [docs, evidence, tickets]
 rules:
   - paths: ["app/**", Makefile]
     except: ["app/**/*.md"]
-    checks: [unit-tests, smoke]
+    checks: [unit-tests, smoke, story]
     why: "what the game is built from"
-  - paths: ["app/data/**", "app/src/monotype/**", "app/include/monotype*", "app/dev_scripts/**"]
-    checks: [story]
-    why: "dialogue, scenes and map scripts, and the scripts that write them"
   - paths: ["app/src/battle*", "app/src/monotype/**", "app/data/battle_*", "app/include/battle*"]
     checks: [double-ko]
     why: "the battle's turns, its menus and the knock-out animations"
@@ -189,11 +186,21 @@ rules:
     checks: [palettes]
     why: "the Pokémon's colours, pictures and palettes"
   - paths: ["agents/mcp/**"]
-    checks: [play-tools, server, tools, smoke]
-    why: "the emulator server and the players' tools"
-  - paths: [agents/mcp/harness.lua]
-    checks: [harness]
-    why: "the script inside the emulator"
+    except: ["agents/mcp/**/*.md"]
+    checks: [play-tools, server, tools, smoke, harness, double-ko, story]
+    why: "the emulator server, its script inside the emulator and the players' tools"
+  - paths: [agents/mcp/play/__init__.py, agents/mcp/play/common.py]
+    checks: [sets]
+    why: "check_sets.py imports them for the names it prints"
+  - paths: [app/dev_scripts/monotype_boss_text.py]
+    checks: [double-ko, harness]
+    why: "story_check.py imports it, and these two checks import story_check.py"
+  - paths: [agents/players/playthrough.py, agents/players/backup.py]
+    checks: [server, play-tools]
+    why: "check_server.py and check_play.py import them"
+  - paths: [agents/players/bosses.py, agents/players/interview.py]
+    checks: [play-tools]
+    why: "check_play.py imports them"
   - paths:
       - "agents/players/**"
       - "agents/teams/**"
@@ -208,17 +215,41 @@ rules:
     checks: [tools]
     why: "tools that have their tests in tests/tools_check.py"
   - paths:
+      - agents/config/resources.yaml
+      - agents/orchestrator/authorized_jobs.json
+      - agents/orchestrator/aggregate.py
+      - agents/orchestrator/conf.py
+      - agents/orchestrator/draw.py
+      - agents/orchestrator/job_auth.py
+      - app/data/maps/Route101/scripts.inc
+      - app/include/constants/pokemon.h
+      - app/include/constants/species.h
+      - app/src/monotype/trials.c
+    checks: [tools]
+    why: "tests/tools_check.py loads, copies or reads them by path"
+  - paths:
       - ".claude/**"
       - "agents/config/**"
       - "agents/orchestrator/**"
       - "agents/tickets/**"
       - agents/teams/README.md
-      - agents/players/batch.sh
-      - agents/players/playthrough.py
-      - agents/players/interview.py
       - ".githooks/**"
     checks: [config, orchestrator-tests]
     why: "roles, seats, settings, tickets and the orchestrator's scripts"
+  - paths: ["agents/players/**", app/Makefile, "agents/saved_runs/**", "agents/results/rounds/**", agents/results/playthrough_runs.csv]
+    checks: [config, orchestrator-tests]
+    why: "the settings check or the orchestrator's tests read them"
+  - paths:
+      - "docs/ops/reference/**"
+      - tests/docs_check.py
+      - tests/evidence_check.py
+      - tests/tools_check.py
+      - agents/teams/worktree.sh
+      - agents/results/audit-dec30/risks.md
+      - app/src/monotype/trials.c
+      - app/data/maps/Route101/scripts.inc
+    checks: [orchestrator-tests]
+    why: "the orchestrator's tests read them"
   - paths: ["agents/sim/**"]
     checks: [sim-tests, sets, tools, calibration-tests, calibration-check]
     why: "the simulator and the scripts that read its results"
@@ -232,8 +263,8 @@ rules:
     checks: [smoke]
     why: "the check itself"
   - paths: [tests/play/story_check.py]
-    checks: [story]
-    why: "the check itself"
+    checks: [story, double-ko, harness]
+    why: "the story check, which check_double_ko.py and check_harness.py import"
   - paths: [tests/play/check_play.py]
     checks: [play-tools]
     why: "the check itself"
@@ -250,8 +281,8 @@ rules:
     checks: []
     why: "documents and stored results: the checks run for every change read them"
   - paths: [".github/**"]
-    checks: []
-    why: "the workflow runs on GitHub's machines; no check here can run it, so a change to it is proven only by a run there"
+    checks: [config, orchestrator-tests]
+    why: "the orchestrator's tests hold the workflow against this table; it runs on GitHub's machines, so only a run there proves the rest"
   - paths: ["showcase/**"]
     checks: []
     why: "the showcase's page has no check of its own; it is looked at before it is updated"
