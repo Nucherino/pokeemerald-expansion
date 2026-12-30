@@ -87,20 +87,21 @@ script reads git's own log of the commits since the build, and refuses.
 A fault reaches as far as what is shared. The picture follows one job; this is what stands around it.
 
 - **One job** has its own locks. Its time limit ends them: `timed-out`. `run` sees to that or, if `run` was killed,
-  the next job that asks. A job that never got its locks ends as `lock-timeout` and held none.
+  the next job that asks. A job that never got its locks held none: it ends as `lock-timeout`, or with `no locks:`
+  (below).
 - **One checkout** shares a ROM and run folders. A second job of the same group waits, and may end as
   `lock-timeout`. While something plays this ROM, `make` refuses to build it. That is no state of a job: `make`
   stops with a line that starts `no build now`. Another checkout has its own ROM and run folders.
 - **One machine** shares its emulators and one file of locks among all its checkouts. A job that needs emulators
   waits when too few are left. If that file cannot be read, every `run` ends with a line that starts `no locks:`
   and exit code 2.
-- **A lost cloud machine** takes its locks with it, but not its entry in the **queue** (`scheduler.py`, the list
-  of jobs that wait or run). The queue gives a job for a cloud machine a **slot**, a numbered place for one
-  machine. The entry stays `assigned` or `running` until the **orchestrator** (the main AI, which runs the
-  project) records the event `slot-lost`. Then the queue has the job as `waiting` again, or as `stopped` once its
-  retries are used up, and the slot is free. Nothing notices by itself: `scheduler.py plan --dry-run`, which only
-  reads, says to look when it is run. When this page was written (Dec 30), no cloud machine had run a job of
-  the queue yet.
+- **A lost cloud machine** takes its locks with it, but not its entry in the **queue** (`scheduler.py`, the list of
+  jobs that wait or run). The queue gives a job for a cloud machine a **slot**, a numbered place for one machine.
+  The entry stays `assigned` or `running` until the **orchestrator** (the main AI, which runs the project) ends
+  that session and records the event `slot-lost` (`--session-ended`). Then the queue has the job as `waiting`
+  again, or as `stopped` once its retries are used up, and the slot is free. Nothing notices by itself:
+  `scheduler.py plan --dry-run`, which only reads, says to look when it is run. When this page was written (Dec
+  30), no cloud machine had run a job of the queue yet.
 
 ## An everyday comparison
 

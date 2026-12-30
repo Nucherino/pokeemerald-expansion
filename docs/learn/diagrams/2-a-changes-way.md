@@ -60,14 +60,14 @@ a builder tends to test only what it had in mind. **QA** (quality assurance) is 
 reviewed none of it and runs the checks again in a **checkout** (a copy of the files on disk) of its own.
 
 QA has no state in the tool. Neither the tool nor the push gate asks for it: that QA comes before a change reaches
-`dev` is practice (the audit's plan, [`plan.md`](../../../agents/results/audit-dec30/plan.md), "Landing"). QA reads
-work that is already **merged** (brought in) into the branch where a **batch** (several changes that move on
-together) is gathered, which is not yet `dev`. The diagram draws QA in `review`, where a ticket waits for the
-reviewer and for the **orchestrator** (the main AI **session**, one running conversation with an agent, which runs
-the project). The orchestrator decides on the findings, merges, and closes the ticket. The Logs (the dated lines at
-each ticket's end) show QA unevenly: in a line of its own, only inside a line of the orchestrator (often the
-closing one), or nowhere, as in most closed tickets. In TLS-107, shown below, the reviewer's line stands just
-before the move to `review` and QA's line just after it.
+`dev` is practice (the audit's plan, [`plan.md`](../../../agents/results/audit-dec30/plan.md), "Landing"). In the
+audit of December 30, QA read work already **merged** (brought in) into the branch where a **batch** (several
+changes that move on together) was gathered, which was not yet `dev`. The diagram draws QA in `review`, where a
+ticket waits for the reviewer and for the **orchestrator** (the main AI **session**, one running conversation with
+an agent, which runs the project). The orchestrator decides on the findings, merges, and closes the ticket. The
+Logs (the dated lines at each ticket's end) show QA unevenly: in a line of its own, only inside a line of the
+orchestrator (often the closing one), or nowhere, as in most closed tickets. In TLS-107, shown below, the
+reviewer's line stands just before the move to `review` and QA's line just after it.
 
 The **push gate** is a script that git runs before a **push**, which sends **commits** (saved steps of the
 history) to another copy of the repository (see [the layers of safety](3-layers-of-safety.md)). The documents

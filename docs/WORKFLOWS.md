@@ -155,8 +155,8 @@ before anything else.
 The workflow runs every check of `agents/config/test-routing.yaml` with that table's command words (the story
 check as one job a type: the table's command with that type after it), and the release build.
 `agents/orchestrator/tests/test_ci.py` fails on this machine when the table and the workflow part ways. The
-workflow judges each command by its exit code only, not by the table's `pass`, `fail` and `equal` lines, and it
-runs every check whatever the change touches.
+workflow judges each command by its exit code (the `sets` check also by printing nothing), not by the table's
+`pass`, `fail` and `equal` lines, and it runs every check whatever the change touches.
 
 | Job | What it runs |
 |---|---|

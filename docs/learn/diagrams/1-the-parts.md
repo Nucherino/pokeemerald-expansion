@@ -45,9 +45,9 @@ A **branch** is a line of history. A change is made on a short branch and is **m
 brought over) when it has passed its checks; `dev` moves into `master` in batches. The split lets work go on while
 visitors, who see `master`, get only what the push gate (below) let through: each needed check passed, or someone
 who did not build the change left it out, with a reason. So it does not mean that every check passed, and it holds
-only for a push from a clone where the gate's hook is installed ([the layers of safety](3-layers-of-safety.md)). A
-**fast-forward** is a move of a branch that only adds new commits on top of it (a **commit** is one saved step of
-the history), so nothing that was there is rewritten.
+only where the hook ran: not from a clone without it, and not with `--no-verify` ([the layers of
+safety](3-layers-of-safety.md)). A **fast-forward** is a move of a branch that only adds new commits on top of it
+(a **commit** is one saved step of the history), so nothing that was there is rewritten.
 
 The **ROM** is the single file that the game is. `make`, a program that runs the build steps a project has written
 down, builds it from `app/`. An **emulator** is a program that behaves like the Game Boy Advance and runs a ROM.

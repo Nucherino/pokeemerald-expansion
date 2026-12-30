@@ -71,10 +71,11 @@ made with `git clone`, which has its own settings) has to be told to use it. All
 folders with files of the same clone) share that setting. That is why the hook keeps a mistake out, not someone who
 means to get past it. A **checkout** is one copy of the repository's files on disk.
 
-**Layer 2** is GitHub's own checks: the same kind of tests on a clean machine that nobody has set up by hand.
-The workflow file (the list of steps GitHub would run) exists and holds fewer checks than the gate's table. The
-repository records that these checks have not run since Dec 25, and that turning them on is the owner's.
-Whether that is still so today: [UNVERIFIED], only GitHub shows it.
+**Layer 2** is GitHub's own checks: the same kind of tests on a clean machine that nobody has set up by hand. The
+workflow file (the list of steps GitHub would run) exists. It is written to run every check of the gate's table
+and the release build, and to judge each by its exit code (the `sets` check also by printing nothing). The
+repository records that these checks have not run since Dec 25, so the workflow has never run in this form, and
+that turning them on is the owner's. Whether that is still so today: [UNVERIFIED], only GitHub shows it.
 
 **Layer 3** is a **ruleset**, a setting on GitHub that binds everyone who pushes. When it was read back on
 Dec 30 it refused to delete `dev` and `master` and refused a push that rewrites their history, with no one
@@ -93,11 +94,13 @@ its own:
    a real run. Nor can it know who typed the second party's name on a left-out check.
 3. **Changed scripts.** The hook runs the scripts of the checkout that pushes. A changed gate can stop asking.
 
-A fourth gap is narrowed, not closed: the word for guarded files stops a check's own script from changing unseen.
-The script cannot know who typed the name, and a guard does not cover what a guarded file imports or reads.
+A fourth gap is narrowed, not closed: the gate asks for a second party's name before a check's own script can
+change. The script cannot know who typed the name, and a guard does not cover what a guarded file imports or reads.
 
 The whole list, with what would close each gap, is the audit's risk register (its list of unsafe paths, with what
 holds each one today), [`risks.md`](../../../agents/results/audit-dec30/risks.md), "The register", rows 4, 5 and 6.
+The register describes `master` as read on Dec 30 (commit `d5928b57`): the workflow and the guards this page
+describes came later, so rows 5 and 6 still call them missing or partial.
 
 ## Where each line comes from
 
@@ -141,7 +144,7 @@ grep -n 'branches:' .github/workflows/ci.yml
 ```
 
 ```
-10:    branches: [master]
+13:    branches: [master]
 ```
 
 The file says what would run. It does not say that anything does.
