@@ -3,7 +3,7 @@ id: TLS-114
 team: tools
 owner_team: engineering
 title: Check machines: their brief, the plan of a check's parts, and how the parts come back
-status: implementing
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -60,6 +60,7 @@ with made-up repositories, so that a gate run on five machines is a list of comm
 - Every test of `agents/orchestrator/tests` passes. No session, machine or emulator is started by the tests.
 
 ## Decided
+2026-12-30: complete. built by the senior coder; accepted by a reviewer that did not build it at 1fde3394, the last commit of its files; found ready by QA, which neither built nor reviewed it, on the merged state after following the order of events by hand three times in made-up repositories; tests 66 OK, reference 0 differ, docs check clean
 
 
 ## Log
@@ -105,3 +106,9 @@ with made-up repositories, so that a gate run on five machines is a list of comm
 - 2026-12-30, orchestrator: review to implementing. QA is ready and asks for two more sentences in the order of events; they are written before the ticket closes
 - 2026-12-30, senior-coder-2: (7e51da2a): docs/WORKFLOWS.md says who runs the parts when the first check machine does not pass and the candidate is kept (all here), that jobs never sent get `slot-lost --session-ended` with step 7's events, and that `collect` is given every check-slot branch the checkout has. Played in a made-up repository; docs_check clean.
 - 2026-12-30, orchestrator: The line above is the builder's own. Taken into the audit's branch as 1fde3394 with no word changed (docs/WORKFLOWS.md there is byte for byte the builder's 7e51da2a); docs_check: 73 documents, 0 missing paths, 0 stale commands. The reviewer and QA are each asked to read this one commit.
+- 2026-12-30, code-reviewer: Review of 1fde3394: accept: both sentences match `scheduler.py` and `collect`, docs check passes; one note: a machine 1 that reports without having run its job also needs `slot-lost` when the candidate is kept.
+- 2026-12-30, qa-release: QA of 1fde3394: ready; both sentences hold by hand (the never-sent jobs' slots are free for the next plan with no LOOK line, and collect is given every check-slot branch the checkout has).
+- 2026-12-30, orchestrator: The two lines above are the reviewer's own (its third look, the one commit 1fde3394) and QA's own (the same QA agent as before, its checkout at 7bef7f26, which holds 1fde3394 and one commit of records). QA rebuilt its made-up repository and followed the new text: machine 1 failed part 1, parts 1 to 3 run on the orchestrator's side, pushed, step 7's events, slot-lost for jobs 2 and 3; at 31 minutes 0 assigned, three TICKET lines, no LOOK; a new candidate's plan gave START for slots 1, 2 and 3. Builder, reviewer and QA are three different agents; the last commit of the ticket's files is the one both verdicts name. The reviewer's note (a machine 1 that reports without having run its job also needs slot-lost when the candidate is kept) is recorded in TLS-169, the follow-up for the check machines' script and text. Not verified by anyone: a real machine, a real session's state, a real time-out; that is the test the owner approved (O19, O24) and comes after the landing on dev.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: review to complete. built by the senior coder; accepted by a reviewer that did not build it at 1fde3394, the last commit of its files; found ready by QA, which neither built nor reviewed it, on the merged state after following the order of events by hand three times in made-up repositories; tests 66 OK, reference 0 differ, docs check clean

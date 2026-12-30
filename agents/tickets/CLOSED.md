@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (280)
+## Complete (281)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -16,6 +16,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-109](archive/TLS-109-the-seats-the-owner-proposed-on-dec-29-a.md) | tools | engineering | The seats the owner proposed on Dec 29 are in force (decision D4) | high | 1 | normal | **yes** 2026-12-30 | coder-3 | code-reviewer |
 | [TLS-112](archive/TLS-112-a-check-may-be-made-of-parts-run-on-seve.md) | tools | engineering | A check may be made of parts run on several machines: the story check first | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 | code-reviewer |
 | [TLS-113](archive/TLS-113-a-pool-job-s-own-record-frees-its-slot-s.md) | tools | engineering | A pool job's own record frees its slot, so one session can serve a slot's next job | high | 1 | normal | **yes** 2026-12-30 | coder-15 | code-reviewer |
+| [TLS-114](archive/TLS-114-check-machines-their-brief-the-plan-of-a.md) | tools | engineering | Check machines: their brief, the plan of a check's parts, and how the parts come back | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 | code-reviewer |
 | [TLS-118](archive/TLS-118-master-and-dev-refuse-a-force-push-and-a.md) | tools | engineering | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | high | 1 | small | **yes** 2026-12-30 | owner | orchestrator |
 | [TLS-121](archive/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 | code-reviewer |
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |

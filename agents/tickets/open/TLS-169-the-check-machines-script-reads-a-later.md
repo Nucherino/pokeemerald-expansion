@@ -53,3 +53,4 @@ record, and what `collect` prints does not depend on the wording of another scri
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
 - 2026-12-30, orchestrator: proposed to approved. a fault of a tool shown by a run of Dec 30 (its evidence line); tool fixes are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work; not started under the audit's present scope
+- 2026-12-30, orchestrator: From the reviewer of TLS-114 (its third look, 1fde3394): the paragraph on a machine 1 that does not pass frees only the jobs of machines never sent a message; a machine 1 that reports without having run its job (another ROM, or the check refuses to run) wrote no job record either, and its job stays assigned. The text should say: every job without a published record gets slot-lost. To be written with this ticket.
