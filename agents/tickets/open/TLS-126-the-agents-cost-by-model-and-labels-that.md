@@ -3,7 +3,7 @@ id: TLS-126
 team: tools
 owner_team: engineering
 title: The agents' cost by model, and labels that name several tickets
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings cost-1 and cost-4 (confirmed) and the verifier's "missed" 2
 depends_on: TLS-117
 paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py
-assignee: -
+assignee: coder-12
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -47,3 +47,6 @@ an agent whose last message is a call without a result is marked as still runnin
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
+- 2026-12-30, orchestrator: decision before the build: no cost is shared out between tickets. A short form (a range like TLS-097..106, a list like 'TLS-097, 098') is read as the ids it names, and the label gets the row '(several: ...)' that a label naming them in full gets today; a form that is not understood is marked 'not shared out' and booked to no ticket. The orchestrator's own row (TLS-117) stays apart
+- 2026-12-30, orchestrator: assignee set to 'coder-12' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

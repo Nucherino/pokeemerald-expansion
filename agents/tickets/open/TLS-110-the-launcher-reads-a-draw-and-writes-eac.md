@@ -3,7 +3,7 @@ id: TLS-110
 team: tools
 owner_team: engineering
 title: The launcher reads a draw and writes each game's facts
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 9, item 5; agents/orchestrator/draw.py and agents/orchestrator/aggregate.py, their first lines
 depends_on: -
 paths: agents/players/playthrough.py, agents/players/batch.sh, agents/players/README.md, agents/orchestrator/draw.py, agents/orchestrator/tests/test_draw.py, tests/tools_check.py
-assignee: -
+assignee: coder-10
 reviewer: -
 tests: python3 tests/tools_check.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py
 tokens: 0
@@ -56,3 +56,5 @@ A launcher started with a draw gives each game the temper and travel the draw na
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: assignee set to 'coder-10' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
