@@ -164,15 +164,15 @@ the seat probe (ended) and those five machines. No player and no simulator job h
   TLS-141 lands only after TLS-189.
 - **What it has cost.** 202.2 million weighted tokens at 12:26 UTC, each message counted once (the ledger,
   section 8: the orchestrator 71.8 million, 306 agents 128.6 million, the probe's session 1.6 million, check
-  machine 1 about 0.2 million; machines 2 to 5 are added when they have ended). The first mark, 150 million,
-  was passed between 09:50 and 09:55 UTC and told to the owner; the next are at 300 and 450 million, with no pause at either (O28). The owner
-  read the week's usage twice: 20% at 06:53 UTC and 24% at 08:44 UTC. By the two, one percent of the week is
-  about 10 million of this count (8 to 13) [an estimate]. The session used about 0.3 million a minute between
-  11:46 and 12:26. The stop at 40% no longer holds (O25); the orchestrator plans to end by 90% of the week,
-  about 660 million of this count at the cautious end (O28). The week's count starts again on Dec 31 at 19:00
-  UTC: check machine 1's own session record names that moment for its seven-day limit. The work that is left
-  is far smaller than what is left to that line [an estimate: the open tickets at about 2 million each, two
-  landings and the report].
+  machine 1 about 0.2 million; machines 2 to 5 are added when they have ended). The first mark, 150 million, was
+  passed between 09:50 and 09:55 UTC and told to the owner; the next are at 300 and 450 million, with no pause at
+  either (O28). The owner read the week's usage twice: 20% at 06:53 UTC and 24% at 08:44 UTC. By the two, one
+  percent of the week is about 10 million of this count (8 to 13) [an estimate]. The session used about 0.3
+  million a minute between 11:46 and 12:26. The stop at 40% no longer holds (O25); the orchestrator plans to end
+  by 90% of the week, about 660 million of this count at the cautious end (O28). The week's count starts again on
+  Dec 31 at 19:00 UTC: check machine 1's own session record names that moment for its seven-day limit. The work
+  that is left is far smaller than what is left to that line [an estimate: the open tickets at about 2 million
+  each, two landings and the report].
 - **Waiting for the owner** (none of it stops the work above): a third reading of the week's usage in a few hours
   (the owner's word); and the thirty points of `agents/results/audit-dec30/owner-questions.md`, each with three
   options: the fourteen tickets that need a yes (TLS-130, TLS-131, TLS-132, TLS-136, TLS-156 to TLS-160, TLS-172,
