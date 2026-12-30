@@ -1,5 +1,5 @@
 {
- "about": "A made-up day for `scheduler.py replay`: a slot is lost twice, a job runs too long, and no slot is free again before its session has been ended. The settings below exist only inside this replay; nothing here is approved, and nothing is started.",
+ "about": "A made-up day for `scheduler.py replay`: a slot is lost twice, a job runs too long, and no slot is free again before its session has been ended (a done or failed job's own record, given with --record, would free its slot too; this day gives none). The settings below exist only inside this replay; nothing here is approved, and nothing is started.",
  "settings": {
   "pool": {"slots": 6, "idle_simulator_allowed": false},
   "spending": {"approved": true, "approved_on": "2027-01-05", "owner_words": "made up for the replay", "allowance_checked": "made up for the replay", "marks": [1000000], "covers": {"kinds": ["sim-share", "story-check"], "machines": 6, "until": "2027-01-06T00:00:00Z"}}

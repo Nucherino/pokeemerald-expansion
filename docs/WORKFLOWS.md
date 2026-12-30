@@ -603,11 +603,11 @@ plans. The file starts nothing.
     (`--session-ended`), however the job ended. Or, for `done` and `failed`, it gives the job's own record as
     `run_job.py` wrote it, taken from the branch the machine pushed (`--record FILE`): the session is kept and
     can serve the slot's next job, and the job's history says so. The record counts only when it names this
-    job, this try, the entry's commit, ROM and command, and an end, and says the job ended as the event does
-    (`done`: state done with exit code 0; `failed`: failed, lock-timeout or timed-out); the record's slot and
-    its times are not compared, and the script reads the file it is given: that it is the one the machine
-    pushed is the orchestrator's doing. `slot-lost` needs `--session-ended`, and so does any event without a
-    record. No session has been kept for a second job on a real machine yet (Dec 30);
+    job, this try, the entry's slot, commit, ROM and command, and an end, and says the job ended as the event
+    does (`done`: state done with exit code 0; `failed`: failed, lock-timeout or timed-out). For a job of this
+    machine the record's slot is `here`. Its times are not compared, and the script reads the file it is given:
+    that it is the one the machine pushed is the orchestrator's doing. `slot-lost` needs `--session-ended`, and
+    so does any event without a record. No session has been kept for a second job on a real machine yet (Dec 30);
   - a job that is not wanted any more is withdrawn: `event withdrawn --job ID --reason TEXT` takes one that waits,
     is assigned or is stopped, or whose entry is not whole. It refuses one that is running, done or already
     withdrawn, an id that two entries have, a reason with a line break, `--slot`, and an entry whose history is not

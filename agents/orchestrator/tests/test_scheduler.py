@@ -493,7 +493,7 @@ class WhatHappened(unittest.TestCase):
         for expected in ("09:40:00Z nothing to do",  # one 'still running' file missed: not yet
                          "09:55:00Z LOOK: sim-fire on slot 3 has sent no 'still running' file for 35 minutes",
                          "09:56:00Z REFUSED: sim-fire: end the session of slot 3 first",
-                         "10:09:00Z REFUSED: sim-water: end the session of slot 4 first",  # done, too: the slot is free when its session has ended
+                         "10:09:00Z REFUSED: sim-water: end the session of slot 4 first",  # done, too, when no record is given
                          "10:10:00Z sim-water: done",
                          "09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: back in the queue",
                          "09:59:00Z REFUSED: sim-fire-again: the job sim-fire already has its key",
@@ -572,6 +572,11 @@ class WhatHappened(unittest.TestCase):
         self.assertEqual(short(queue.plan(NOW, record=True)), ["RUN HERE tests", "WAITS story", "HELD idle"])
 
 
+def run_job_record(entry: dict, slot: int | None, ended: str, code: int = 0) -> dict:
+    with tempfile.TemporaryDirectory() as folder, mock.patch.object(run_job, "REPO", Path(folder)), mock.patch.object(run_job.locks, "run", return_value=code):
+        return run_job.run(entry, slot, clock=lambda: ended)
+
+
 class TheRecordFreesTheSlot(unittest.TestCase):
     """A pool job's own record shows that it has ended: its slot is free and its session is kept."""
     ENDED = "2027-01-05T10:30:00Z"
@@ -586,8 +591,7 @@ class TheRecordFreesTheSlot(unittest.TestCase):
     def record(self, queue: scheduler.Queue, name: str = "a", code: int = 0) -> dict:
         """The record run_job.py itself writes for the queue's entry, its tool a stand-in that ends with `code`."""
         entry = queue.job(name)
-        with tempfile.TemporaryDirectory() as folder, mock.patch.object(run_job, "REPO", Path(folder)), mock.patch.object(run_job.locks, "run", return_value=code):
-            return run_job.run(entry, entry["slot"], clock=lambda: self.ENDED)
+        return run_job_record(entry, entry["slot"], self.ENDED, code)
 
     def refused(self, queue: scheduler.Queue, what: str, why: str, record: dict, **more) -> None:
         before = copy.deepcopy(queue.data)
@@ -655,6 +659,51 @@ class TheRecordFreesTheSlot(unittest.TestCase):
                 self.refused(queue, "slot-lost", "a: end the session of slot 1 first", record)
         self.refused(queue, "slot-lost", "a: a record goes with done or failed, not with slot-lost", fits, session_ended=True)
         self.refused(queue, "done", "a: end the session of slot 1 first", None)
+
+    def test_a_record_made_on_another_slot_is_refused(self) -> None:
+        queue = self.running()
+        fits = self.record(queue)
+        self.assertEqual(fits["slot"], 1)
+        others = (run_job_record(queue.job("a"), 2, self.ENDED), *({**fits, "slot": slot} for slot in (2, 0, "here", "1", 1.0, True, None)),
+                  {key: value for key, value in fits.items() if key != "slot"})
+        for record in others:
+            for what, session_ended in (("done", False), ("done", True), ("failed", False), ("failed", True)):
+                with self.subTest(slot=record.get("slot", "left out"), what=what, session_ended=session_ended):
+                    record = {**record, "state": "done" if what == "done" else "failed", "exit_code": int(what != "done")}
+                    self.refused(queue, what, r"a: the record does not count: its slot is not that of the queue's entry \(slot 1\)$", record, session_ended=session_ended)
+        self.assertEqual(queue.event("done", "a", self.ENDED, record=fits), "done; its record frees slot 1, and the session was kept")
+
+    def test_a_job_of_this_machine_takes_only_a_record_made_here(self) -> None:
+        queue = queue_of(approved(), job("a", "unit-tests", "here", yes=False))
+        queue.event("started", "a", NOW)
+        made = run_job_record(queue.job("a"), None, self.ENDED)
+        before = copy.deepcopy(queue.data)
+        with self.assertRaisesRegex(scheduler.No, r"its slot is not that of the queue's entry \(slot here\)$"):
+            queue.event("done", "a", self.ENDED, record={**made, "slot": 1})
+        self.assertEqual(queue.data, before)
+        self.assertEqual(queue.event("done", "a", self.ENDED, record=made), "done")
+
+    def test_the_refusal_without_a_record_names_both_ways(self) -> None:
+        queue = self.running()
+        both = ("a: end the session of slot 1 first, then say --session-ended (a failed push looks the same as a dead machine), or give the job's own record, "
+                "as run_job.py wrote it, with --record FILE: the session is then kept")
+        lost = ("a: end the session of slot 1 first (a slot is free only when its session has been ended; a failed push looks the same as a dead machine), "
+                "then say --session-ended")  # a lost slot has no record, so it has one way
+        for what, said in (("done", both), ("failed", both), ("slot-lost", lost)):
+            with self.subTest(what=what), self.assertRaises(scheduler.No) as refused:
+                queue.event(what, "a", self.ENDED)
+            self.assertEqual(str(refused.exception), said)
+        self.assertEqual(queue.busy_slots(), {1: "a"})
+
+    def test_the_stop_order_names_both_ways_for_a_slot_and_neither_for_this_machine(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"), job("here", "unit-tests", "here", yes=False))
+        queue.plan(NOW, record=True)
+        for name in ("a", "here"):
+            queue.event("started", name, NOW)
+        stop = {line.split()[1]: line for line in queue.plan("2027-01-06T10:00:00Z") if line.startswith("STOP:")}
+        self.assertTrue(stop["a"].endswith("stop it, then `event failed --job a --reason timed-out` with --session-ended once its session is ended, or with "
+                                           "--record FILE, the job's own record, if its machine pushed one: the session is then kept."), stop["a"])
+        self.assertTrue(stop["here"].endswith("stop it, then `event failed --job here --reason timed-out`."), stop["here"])
 
     def test_the_command_line_reads_the_record_from_its_file(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
@@ -780,7 +829,7 @@ class Withdrawn(unittest.TestCase):
         self.assertEqual(short(queue.plan(NOW))[0], "INVALID second")
 
     def test_no_try_of_a_withdrawn_job_is_used_again(self) -> None:
-        """From the review of TLS-113: a job's record is not compared with the entry's slot, so a try must not come back."""
+        """From the review of TLS-113: a try must not come back, or a record of it could count again."""
         queue = queue_of(approved(slots=2, test_slots=0), job("a", "story-check"))
         queue.plan(NOW, record=True)
         with tempfile.TemporaryDirectory() as folder, mock.patch.object(run_job, "REPO", Path(folder)), mock.patch.object(run_job.locks, "run", return_value=0):

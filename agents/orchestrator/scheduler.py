@@ -37,8 +37,8 @@ what the script cannot see is a hand that sets a running job's state to done or 
   everything else that waits has been placed;
 - the same work is queued once: a job with the key of another (compared without case and spaces), or with the
   kind, command, commit and ROM of another, is refused unless it says it is a repeat on purpose. The key is what
-  the planner names the work by (for a simulator share: its experiment hash and its lines, which sim.py prints);
-  the script does not compute it. A retired tuning profile is refused;
+  the planner names the work by (a simulator share's is made by sim_jobs.py from the planner's line, without -j and
+  the result files, with the commit and the ROM); the script does not compute it. A retired tuning profile is refused;
 - a command must start, word for word, as one of its kind's commands, and all its other words must match that
   command's pattern as a whole: a goal, an option or a path the pattern does not name is refused. What the pattern
   does name is allowed, so a pattern is as safe as it is narrow. A simulator job writes its two result files into
@@ -50,8 +50,8 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
   (--session-ended), whether the job was done, failed or lost. Or, for done and failed, it gives the job's own record
   as run_job.py wrote it (--record FILE), which shows that the job has ended: the session is kept and can serve the
-  slot's next job. The record counts only when it names this job, this try, the entry's commit, ROM and command,
-  and an end, and says the job ended as the event does. A lost slot has no record and needs --session-ended;
+  slot's next job. The record counts only when it names this job, this try, the entry's slot, commit, ROM and
+  command, and an end, and says the job ended as the event does. A lost slot has no record and needs --session-ended;
 - a job that is not wanted any more is withdrawn: one that waits, is assigned or is stopped, or whose entry is not
   whole; not one that is running or done, and not an id two entries have. An assigned pool job's slot is free only
   with --session-ended. The entry stays in the file, with its id, key and tries, and nothing is recorded on it or
@@ -192,12 +192,13 @@ def read_record(path: Path) -> dict:
 
 
 def record_fault(job: dict, what: str, record: dict) -> str:
-    """'' when the record is of this job's present try and says that it ended as the event `what` says."""
+    """'' when the record is of this job's present try, made on its slot, and says that it ended as the event `what` says."""
     if what not in ("done", "failed"):
         return f"a record goes with done or failed, not with {what}"
-    for name, ours in (("job", job["id"]), ("try", job["tries"] + 1), ("commit", job["commit"]), ("rom_sha1", job["rom_sha1"]), ("command", job["command"])):
+    slot = job.get("slot") if job["where"] == "pool" else "here"  # as run_job.py writes it
+    for name, ours in (("job", job["id"]), ("try", job["tries"] + 1), ("slot", slot), ("commit", job["commit"]), ("rom_sha1", job["rom_sha1"]), ("command", job["command"])):
         if type(record.get(name)) is not type(ours) or record[name] != ours:  # by type too: true is not try 1
-            return f"the record does not count: its {name} is not that of the queue's entry" + (f" (try {ours})" if name == "try" else "")
+            return f"the record does not count: its {name} is not that of the queue's entry" + (f" ({name} {ours})" if name in ("try", "slot") else "")
     try:
         moment(record.get("ended"))
     except (No, OverflowError):
@@ -418,8 +419,10 @@ class Queue:
                 orders.append(f"LOOK: {job['id']} on {where} has sent no 'still running' file for {round(silent)} minutes (two are missed after "
                               f"{2 * HEARTBEAT_MINUTES}): look at that session. If it is gone: end it, then `event slot-lost --job {job['id']} --session-ended`.")
             if ran > self.kind(job)["minutes"]:
+                ways = (" with --session-ended once its session is ended, or with --record FILE, the job's own record, if its machine pushed one: "
+                        "the session is then kept." if job.get("slot") else ".")
                 orders.append(f"STOP: {job['id']} on {where} has run {round(ran)} minutes, and a {job['kind']} may take {self.kind(job)['minutes']}: "
-                              f"stop it, then `event failed --job {job['id']} --reason timed-out`" + (" with --session-ended once its session is ended." if job.get("slot") else "."))
+                              f"stop it, then `event failed --job {job['id']} --reason timed-out`{ways}")
         for job in whole:
             if job["state"] == "stopped" and not job.get("ticket_asked"):
                 orders.append(f"TICKET: {job['id']} failed {job['tries']} times ({job.get('reason', 'no reason given')}) and is stopped: open a ticket for it.")
@@ -518,8 +521,11 @@ class Queue:
             if what == "slot-lost" and not pool:
                 raise No(f"{job_id} runs here and has no slot to lose")
             if pool and not session_ended and (record is None or what == "slot-lost"):
-                raise No(f"{job_id}: end the session of slot {job.get('slot')} first (a slot is free only when its session has been ended; a failed push looks the same as a dead "
-                         f"machine), then say --session-ended")
+                first = f"{job_id}: end the session of slot {job.get('slot')} first"
+                if what == "slot-lost":
+                    raise No(f"{first} (a slot is free only when its session has been ended; a failed push looks the same as a dead machine), then say --session-ended")
+                raise No(f"{first}, then say --session-ended (a failed push looks the same as a dead machine), or give the job's own record, as run_job.py "
+                         f"wrote it, with --record FILE: the session is then kept")
             if record is not None and record_fault(job, what, record):
                 raise No(f"{job_id}: {record_fault(job, what, record)}")
             kept = f"; its record frees slot {job['slot']}, and the session was kept" if pool and not session_ended else ""

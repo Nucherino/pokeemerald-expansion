@@ -71,8 +71,11 @@ does when its command is cut off there is not written here yet. Until it is, no 
    wrote under `agents/results` and `agents/saved_runs` without `-f`, on those two whole folders, because `-f`
    there would also add the ignored files lying in them, such as logs. Then the commit and the push:
    `git add -f FOLDER`, then `git add -A agents/results agents/saved_runs`, then `git commit -m "ID: the record"`,
-   then `git push origin NAME`. Do not run the job again: a second try is the orchestrator's decision, and
-   `run_job.py` refuses a try that already has a record.
+   then `git push origin NAME`. A session that is kept pushes its next job's commits to the same NAME in the
+   same way: NAME still holds the earlier jobs' commits, so the push adds to the branch on GitHub, and makes it
+   anew where it was deleted there. If a push is refused, do not force it: report its last lines, as step 6
+   says, and wait. Do not run the job again: a second try is the orchestrator's decision, and `run_job.py`
+   refuses a try that already has a record.
 6. **Report once** to the session that created you (`send_message`, session_id `@parent`): the job, its state, its
    exit code, its minutes, the branch (NAME), and the branch's last commit. Send an earlier message only if
    something is broken that you cannot put right: the build fails, or the line answers `does not run`. Do not end
