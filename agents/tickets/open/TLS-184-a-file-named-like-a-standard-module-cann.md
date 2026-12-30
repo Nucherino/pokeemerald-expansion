@@ -3,7 +3,7 @@ id: TLS-184
 team: tools
 owner_team: engineering
 title: A file named like a standard module cannot stand beside the gate's scripts unnoticed
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -57,3 +57,4 @@ wherever a script is run from, so it cannot reach `dev` unnoticed.
 - 2026-12-30, orchestrator: Not approved by the orchestrator: this ticket adds a rule to the settings check (a file's name alone becomes a fault), so it changes what every later push is asked. The questions page, point 26, asks the owner whether a follow-up found in a review may be filed as approved only when it changes no rule; until that answer this ticket stays proposed. Nothing is built for it.
 - 2026-12-30, the orchestrator: proposed to approved. The owner's answer of Dec 30, 16:25 UTC (O30, "2) B": "B (best fit): build all four now, with reviewer and QA as always.", of TLS-184, TLS-185, TLS-193 and TLS-199).
 - 2026-12-30, the orchestrator: assignee set to 'coder-154' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.

@@ -3,7 +3,7 @@ id: TLS-172
 team: tools
 owner_team: engineering
 title: QA before a ticket closes: asked for by the tool, or left to the orchestrator
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four
 evidence: agents/results/audit-dec30/audit/groups.json (the QA group's finding 1: `ticket.py` closes a ticket with a reviewer and no QA, and the gate asks for none; TLS-103 to TLS-106 were closed before the audit with no QA line)
 depends_on: TLS-171
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md, agents/teams/README.md
-assignee: -
+assignee: coder-156
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check
 tokens: 0
@@ -48,3 +48,5 @@ Built only after the owner's choice, as the chosen form.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "B (best fit): it refuses for tickets that touch the game, a check or the push gate; documents close on the reviewer's word. (The owner's "5) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "QA before a ticket closes"; the audit's ledger, section 4, O33.)"
 - 2026-12-30, the orchestrator: proposed to approved. The owner chose the form on Dec 30 (O33): the tool refuses to close a ticket whose paths touch the game, a check or the push gate without QA's verdict for its last commit; documents and records close on the reviewer's word.
 - 2026-12-30, orchestrator: What is built, by the owner's choice: the middle form of 'Proposed change'. The other two forms are not built. In the audit of Dec 30 every change, documents too, still gets QA before it closes (the brief of that day asks it of the audit's own work); the tool's rule asks less of a document and forbids nothing.
+- 2026-12-30, the orchestrator: assignee set to 'coder-156' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
