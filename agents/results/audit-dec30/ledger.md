@@ -1630,3 +1630,31 @@ Times are UTC, Dec 30.
   proposals file of the scratch folder. The writer is told of its seat's 60 turns. TLS-198's builder has reported
   and its reviewer reads; TLS-172's second coder and TLS-206's builder work; QA of batch I has one of its two
   groups done.
+- 17:37 to 17:40: QA of batch I, first group (DOC-026, TLS-202, DOC-032), in a checkout of its own at `a02565ae`:
+  all three ready, no must-fix. Its own lines are in the tickets' Logs; the three were closed at 17:39 on its
+  word (88 of the audit's tickets closed). One should-fix became TLS-209 (a test of the documents check that is
+  weaker on a machine that sets PYTHONUNBUFFERED; a test is made stronger, no rule changes): filed and approved
+  by the orchestrator under O29, named to the owner on page 3 of the questions, point 36. TLS-208 was filed as
+  proposed (two broken draw files are refused without the file's name; low). QA's guard sentence for the fourth
+  landing is kept. The second group (TLS-177) still reads.
+- 17:36 to 17:42: the documents of TLS-204 and TLS-184, by ONE writer on an integration branch that held both
+  tickets' accepted code (4 agents, 315,624 tokens): written, read by a reviewer that wrote none of it (accept,
+  one should-fix), the should-fix put right by a second writer, looked at again (accept). The should-fix was the
+  orchestrator's own slip: the handoff of 17:16 described TLS-184 with TLS-193's words ('two ways of writing a
+  flag'); corrected in a commit of its own (`6486c779`). Both tickets were merged at 17:42, one commit each with
+  code and documents (`3651860c`, `c52e2ec9`): every file the same as the reviewers read; on the merged state the
+  four test files of the two tickets, 195 tests, OK (17:42 to 17:45). Both are in review and wait for QA.
+- 17:45: TLS-198's builder and reviewer ended (2 agents, 207,738 tokens): accept at `a8b30780`, notes only. The
+  settings' whole change is two numbers: the two kinds of job that start players say `retries: 0`. A note of both
+  agents became point 40 of page 3 (17:48): nine other kinds keep one second try, and on a cloud machine each try
+  is one more paid session; the owner's. Its documents were written by one writer on a second integration branch
+  (17:48 to 17:51; 2 agents, 169,544 tokens; accept, nothing to put right), with the risk register's sentence on
+  path 14 and the page written from it; merged at 17:51 as one commit (`db5aa329`), in testing: the two test
+  files run on the merged state while the landing's story check still holds the emulators.
+- 17:48: TLS-185 to its builder (the guard `approvals` also names the three scripts that start players; the
+  generated page joined its paths). Three code lines run: TLS-172 (second coder done at 17:51, its reviewer
+  reads), TLS-206 (its reviewer asked for a fix; the second coder works), TLS-185. A gap the documents' reviewer
+  of TLS-204 found in the gate's table (a script named like `agents/results/.x` asks for no settings check) is
+  kept in TLS-185's Log as outside that ticket, and in this record for the cross-team findings.
+- 17:49: the tests' record gained batch I's three rows and the run of 17:42; the ledger's ticket table and the
+  registry's states were written again from the tickets (129 audit tickets: 88 complete).
