@@ -3,7 +3,7 @@ id: TLS-189
 team: tools
 owner_team: engineering
 title: The page of the gate's checks names a guarded file that is not there without saying it exists
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found when TLS-141 was put on a
 evidence: the orchestrator, Dec 30, on the integration branch with TLS-141's table (c8f0b1eb) and the page written anew by `python3 agents/orchestrator/reference.py`: `python3 tests/docs_check.py` prints "docs/ops/reference/push-gate-checks.md: app/GNUmakefile" and "83 documents checked, 1 missing paths, 0 stale commands", exit code 1; without the table's change it prints 0 missing paths
 depends_on: -
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py
-assignee: -
+assignee: coder-80
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_reference.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,5 @@ passes on the page as the script writes it, with TLS-141's table as with today's
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-x.md.
 - 2026-12-30, orchestrator: proposed to approved. A tool fix that adds no rule: the script that writes a reference page marks a guarded name that no file has, so that the page stays true and the documents check passes on it. Found by the orchestrator when TLS-141 was put on an integration branch; TLS-141 cannot land before it (the gate's check `docs` would fail). O27 (the owner, Dec 30).
+- 2026-12-30, orchestrator: assignee set to 'coder-80' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
