@@ -2153,7 +2153,7 @@ Times are UTC, Dec 30.
 - 21:24. The documents of TLS-132 started (one writer, on top of the others on the integration branch), with the
   builder's one line of `test_scheduler.py` that the merge needs as a commit of its own for the reviewer to
   confirm.
-- 21:28:53. O53 started: the two lines of round 4's players compared from stored evidence only. A script counted
+- 21:29:00. O53 started: the two lines of round 4's players compared from stored evidence only. A script counted
   the stored reports first (line S, tag `r4s`: 18 games, 318 reports, 61.11 dollars; line H, tags `r4e` and
   `r4f`: 108 games, 1,868 reports, 56.14 dollars; the counts equal the table's) and drew a blinded sample of 161;
   then two blind raters, a blind matcher of all 103 reports labelled as bugs against the tickets, a reader of the
