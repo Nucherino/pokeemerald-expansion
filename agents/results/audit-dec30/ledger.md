@@ -1699,3 +1699,19 @@ Times are UTC, Dec 30.
   minutes): the machine's load stood near 12 on four cores all afternoon.
 - 18:18: TLS-185's documents with one writer on a third integration branch. Running beside it: TLS-172 and
   TLS-206, each with a second coder for its reviewer's findings, and TLS-205's second coder.
+- 18:33:36 [V: the record's time] THE THIRD LANDING'S LAST CHECK PASSED: the story check, 8,716 s (145 min) on
+  this machine beside the audit's other work; the run's own last line: "19 of 19 checks passed for 9c55710bf1".
+  18:35:10: the second party's words for the five guards recorded, each with its reader's name (two QA agents for
+  `daba5eda..6cb9ff45`, QA of batch G for the files changed since). 18:35:18: the 24 record files committed on
+  the landing's branch (`89575ef3`). The gate's own look (`--gate`, read-only): no line, exit 0. 18:35:36: PUSHED
+  TO `dev` through the hook, a fast-forward, `daba5eda..89575ef3`: thirty-five more closed tickets are on `dev`.
+  18:35:50: `dev` merged back into the audit's branch (`86cae4da`); the evidence check there: 4322 stored files
+  and 355 closed tickets against `origin/dev`, 0 changed or missing. `master` is untouched (`d5928b57`). The
+  numbers of the 19 checks: `baseline/tests.md`, section 1a.
+- 18:26 to 18:33: TLS-206's line ended (accept at `04b18526` after one corrected sentence of the job runner's
+  opening text; 4 agents, 374,257 tokens); it waits for the batch's one writer. Two more builders started:
+  TLS-199 (the guard over the build files, 18:27) and TLS-195 (the evidence check and files it cannot read,
+  18:32); DOC-033 with its writer since 18:24. TLS-185 merged with its documents at 18:20 (`5693749b`) and in
+  review after its tests passed on the merged state (135 tests). At 18:28 the whole folder of the orchestrator's
+  tests was started on the merged state of seven tickets (`c1fb305e`), in a checkout of its own, before QA reads
+  them.

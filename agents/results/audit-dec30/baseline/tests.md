@@ -185,6 +185,42 @@ that is untrue when two faults meet: TLS-143; line numbers quoted in guide 09: D
 QA's sentences for the three guards whose files changed since `6cb9ff45` go into the landing's record beside the
 two readers'.
 
+**The third landing, the second try: `9c55710b`** (cut at 15:31:42 after batch G; the landing's worktree, the ROM's
+sha1 `015f9ed3…`, as stored; started 15:31:54). The run's own last line: "19 of 19 checks passed for 9c55710bf1." All
+19 ran on this machine, the story check too, because this landing brought a setting of the job kinds and the rule that
+reads it to `dev` at once (the handoff's "Three orders to keep"); builders, reviewers and QA worked beside it in
+worktrees of their own, and the machine's load stood between 8 and 12 on four cores. The story check took 8,716 s (145
+min); at the first landing it took 6,923 s under load, at the baseline 5,569 s. The second party's words for the five
+guards were recorded at 18:35:10, each with its reader's name: two QA agents had read every guarded file of
+`daba5eda..6cb9ff45` (14:44 to 14:52), and QA of batch G the files that changed from there to `9c55710b`. The records
+were committed on the landing's branch (`89575ef3`, 18:35:18); `pre_push.py --gate daba5eda… 89575ef3… --ref
+refs/heads/dev` printed nothing and ended with 0; the push went through the hook at 18:35:36 as a fast-forward,
+`daba5eda..89575ef3`; `dev` was merged back into the audit's branch (`86cae4da`), where the evidence check then
+printed "4322 stored files and 355 closed tickets against origin/dev 89575ef3f0, 1 later records: 0 changed or
+missing". `master` was not touched (`d5928b57`).
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, busy | 15:31:54, 15:31:54 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, busy | 15:31:54, 15:31:57 | none (a script) | **passed**, exit 0, 2.7 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, busy | 15:31:57, 15:31:57 | none (a script) | **passed**, exit 0, 0.4 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 15:31:57, 15:32:00 | none (a script) | **passed**, exit 0, 2.5 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 15:32:00, 15:37:21 | none (a script) | **passed**, exit 0, 320.9 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/orchestrator-tests.json` | none |
+| S-TOOLS | `tools`: `python3 tests/tools_check.py` | M, busy | 15:37:21, 15:38:08 | none (a script) | **passed**, exit 0, 47.2 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/tools.json` | none |
+| S-SIM | `sets`: `python3 agents/sim/check_sets.py` | M, busy | 15:38:08, 15:38:09 | none (a script) | **passed**, exit 0, 0.4 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/sets.json` | none |
+| S-SIM | `sim-tests`: `python3 -m unittest discover -s agents/sim/tests` | M, busy | 15:38:09, 15:38:09 | none (a script) | **passed**, exit 0, 0.6 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/sim-tests.json` | none |
+| S-CAL | `calibration-tests`: `python3 -m unittest discover -s agents/sim/calibration/tests` | M, busy | 15:38:09, 15:38:11 | none (a script) | **passed**, exit 0, 1.8 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/calibration-tests.json` | none |
+| S-CAL | `calibration-check`: `python3 agents/sim/calibration/check.py` | M, busy | 15:38:11, 15:39:07 | none (a script) | **passed**, exit 0, 56.1 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/calibration-check.json` | none |
+| S-GAME | `build`: `make -j4` | M, busy | 15:39:08, 15:39:09 | none (a script) | **passed**, exit 0, 1.8 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/build.json` | none |
+| S-UNIT | `unit-tests`: `make check -j4` | M, busy | 15:39:10, 15:52:36 | none (a script) | **passed**, exit 0, 806.5 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/unit-tests.json` | none |
+| S-GAME | `palettes`: `python3 app/dev_scripts/monotype_rich_palettes.py --check` | M, busy | 15:52:36, 15:52:45 | none (a script) | **passed**, exit 0, 8.4 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/palettes.json` | none |
+| S-PLAY | `smoke`: `uv run tests/play/smoke.py -j 4` | M, busy | 15:52:45, 15:53:57 | none (a script) | **passed**, exit 0, 71.9 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/smoke.json` | none |
+| S-MCP | `server`: `uv run tests/play/check_server.py` | M, busy | 15:53:57, 15:54:47 | none (a script) | **passed**, exit 0, 50.6 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/server.json` | none |
+| S-MCP | `play-tools`: `uv run tests/play/check_play.py` | M, busy | 15:54:47, 16:07:41 | none (a script) | **passed**, exit 0, 773.2 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/play-tools.json` | none |
+| S-PLAY | `harness`: `uv run tests/play/check_harness.py` | M, busy | 16:07:41, 16:07:51 | none (a script) | **passed**, exit 0, 10.1 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/harness.json` | none |
+| S-PLAY | `double-ko`: `uv run tests/play/check_double_ko.py` | M, busy | 16:07:51, 16:08:20 | none (a script) | **passed**, exit 0, 28.6 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/double-ko.json` | none |
+| S-PLAY | `story`: `uv run tests/play/story_check.py -j 4` | M, busy | 16:08:20, 18:33:36 | none (a script) | **passed**, exit 0, 8715.7 s | `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/story.json` | none |
+
 **What the split bought, and what it cost.** [V] from the records and the sessions' own timestamps:
 
 | | First landing (this machine, whole) | Second landing (five machines, one part each) |
