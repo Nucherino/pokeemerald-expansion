@@ -3,7 +3,7 @@ id: TLS-198
 team: tools
 owner_team: engineering
 title: A players job that fails at its start: whether the queue tries once more, and what the second try may meet
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -13,8 +13,8 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: found by QA of nine merged tool fixes and by the reviewers of TLS-154 and TLS-129
 evidence: the review of TLS-129, Dec 30, at `5c6182cc`, read from the code and not reproduced (no players job may run): since TLS-129 `agents/players/fleet.sh play` ends with a failure when the batch refuses or its launcher is not running after the wait, and `run_job.py` then records the job as failed; `agents/config/resources.yaml` gives the kinds `targeted-play` and `fleet-share` `retries: 1`, so the queue gives such a job one more try, through the same check of the owner's approval (`agents/orchestrator/job_auth.py`); `agents/players/playthrough.py` starts its sessions without a session of their own (about line 310), so sessions of a launcher that died may outlive it, and the second try starts the games by their names again; `job_auth.py`'s own text says a job started again on a machine that has not put its games back plays them from the start, a second time
 depends_on: -
-paths: agents/config/resources.yaml, agents/players/fleet.sh, agents/players/batch.sh, agents/players/fleet_machine.md, tests/tools_check.py, docs/WORKFLOWS.md
-assignee: -
+paths: agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, agents/players/fleet_machine.md, docs/ops/reference/queue-and-locks.md
+assignee: coder-158
 reviewer: -
 tests: python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py; cd agents/orchestrator/tests && python3 -m unittest test_scheduler
 tokens: 0
@@ -59,3 +59,7 @@ One of these, on the owner's word:
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "A (heavily recommended): no automatic second try for paid jobs; a failed start comes back to me. (The owner's "6) A" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "A paid player job that fails at its start"; the audit's ledger, section 4, O34.)"
 - 2026-12-30, the orchestrator: proposed to approved. The owner chose the form on Dec 30 (O34): the two players kinds get retries: 0; a failed start comes back to the orchestrator.
 - 2026-12-30, orchestrator: What is built, by the owner's choice: the first form of 'Proposed change' (retries: 0 for the two players kinds; a failed players job stops and comes back to the orchestrator). The start line's own refusal (the second form) is not built. No players job may start: nothing is started to show it; the queue's rule is shown in a made-up queue with the real settings.
+- 2026-12-30, the orchestrator: paths set to 'agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, agents/players/fleet_machine.md, docs/ops/reference/queue-and-locks.md' (it was 'agents/config/resources.yaml, agents/players/fleet.sh, agents/players/batch.sh, agents/players/fleet_machine.md, tests/tools_check.py, docs/WORKFLOWS.md').
+- 2026-12-30, orchestrator: The paths above are those of the form the owner chose (the first form of 'Proposed change': the two players kinds get `retries: 0`); the launcher's scripts and the tools' tests, which only the second form would change, are out. docs/WORKFLOWS.md is out as well: its sentence is written by the batch's one writer of documents, with the builder's old and new sentence, and goes into this ticket's one commit.
+- 2026-12-30, the orchestrator: assignee set to 'coder-158' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
