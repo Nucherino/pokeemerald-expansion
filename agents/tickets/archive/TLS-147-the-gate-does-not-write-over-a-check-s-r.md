@@ -3,7 +3,7 @@ id: TLS-147
 team: tools
 owner_team: engineering
 title: The gate does not write over a check's record that the branch already holds
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -45,6 +45,7 @@ already has a passing record is not run again unasked, and a real run after a sk
 - `python3 tests/evidence_check.py` passes after each of the three cases in the made-up repository.
 
 ## Decided
+2026-12-30: complete. Builder (coder-31, a fix by coder-32), reviewer (accept at f84fe974; the corrected documents at 7bcb8b9d) and QA (ready at d518b2c2 for the code, at 7bcb8b9d for the documents) agree on the last state; the gate's tests, the pinned functions and the document checks pass on the merged state
 
 
 ## Log
@@ -67,3 +68,6 @@ already has a passing record is not run again unasked, and a real run after a sk
 - 2026-12-30, code-reviewer: Review of f7bc3e17, the documents (TLS-147): FIX; five of six points fixed; must-fix: the WORKFLOWS parts bullet says a set can count after the whole check is run again, and `gate` never reads parts beside a whole record; docs_check 0 missing, 0 stale.
 - 2026-12-30, code-reviewer: Review of 7bcb8b9d, the documents (TLS-147): ACCEPT; the must-fix and both notes are answered; one note (guide 16 names run-2 where the next number is written); docs_check 0 missing, 0 stale.
 - 2026-12-30, orchestrator: The two lines above are the reviewer's own (a reviewer that wrote none of it; two looks). What it read: the orchestrator's corrections of the six sentences QA had found wrong in docs/WORKFLOWS.md and guides 10 and 16 (f7bc3e17), and of the one sentence the reviewer then found still false with its two notes (7bcb8b9d). The code is as QA found it ready at d518b2c2: neither commit touches it. QA's seventh point, the handoff's stale line, is rewritten with the handoff before the first landing. The reviewer's last note (guide 16: the word is written to the next number, which is run-3 when run-2 is committed) goes to DOC-018. QA's look at the corrected text is to come; the ticket is not closed before it.
+- 2026-12-30, qa-release: QA of 7bcb8b9d, the documents: READY; findings 1-6 corrected and true against pre_push.py, docs_check 0 missing and 0 stale; one nit in guide 16 ("run-2" is the next number); the handoff line waits for the rewrite.
+- 2026-12-30, orchestrator: The line above is QA's own (the same QA agent that found the code ready at d518b2c2, in its own checkout at c138c026). The handoff's stale line (QA's finding 7) is gone with the handoff's rewrite (76cf41bb). Builder: coder-31, with one fix by coder-32 (the ticket's Log); reviewer: accept at f84fe974 for the code, and accept at 7bcb8b9d for the corrected documents; QA: ready for the code at d518b2c2 and for the documents at 7bcb8b9d; neither later commit touches the gate's code except TLS-116's last line of a run, which has its own review. Open after this ticket, each in a ticket: a failed rebuild keeps no record and prints only its exit code; gate_parts.py reads only build.json (TLS-169); records sorted by number above 9 and passed_before's ROM comparison have no test; the nit in guide 16 (DOC-018).
+- 2026-12-30, orchestrator: review to complete. Builder (coder-31, a fix by coder-32), reviewer (accept at f84fe974; the corrected documents at 7bcb8b9d) and QA (ready at d518b2c2 for the code, at 7bcb8b9d for the documents) agree on the last state; the gate's tests, the pinned functions and the document checks pass on the merged state
