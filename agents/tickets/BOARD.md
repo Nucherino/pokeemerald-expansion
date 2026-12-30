@@ -14,13 +14,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-215](open/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 | code-reviewer |
 | [TLS-224](open/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |
 
-## Implementing (6)
+## Testing (2)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-131](open/TLS-131-a-paid-job-is-not-started-a-second-time.md) | tools | engineering | A paid job is not started a second time by itself, and its yes has an end | high | 1 | normal | **yes** 2026-12-30 | coder-179 | code-reviewer |
+| [TLS-234](open/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  | coder-189 | code-reviewer |
+
+## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-232](open/TLS-232-after-a-lost-fight-the-play-tools-show-0.md) | tools | engineering | After a lost fight the play tools show 0 Badges and money far above the cap: find out why | high | 7 | normal |  | coder-191 |  |
-| [TLS-131](open/TLS-131-a-paid-job-is-not-started-a-second-time.md) | tools | engineering | A paid job is not started a second time by itself, and its yes has an end | high | 1 | normal | **yes** 2026-12-30 | coder-179 |  |
-| [TLS-234](open/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  | coder-189 |  |
 | [TLS-235](open/TLS-235-a-round-s-manifest-counts-its-caretakers.md) | tools | engineering | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session | normal | 2 | normal |  | coder-195 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-035](open/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 |  |

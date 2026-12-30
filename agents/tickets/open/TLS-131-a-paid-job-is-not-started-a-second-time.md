@@ -3,7 +3,7 @@ id: TLS-131
 team: tools
 owner_team: engineering
 title: A paid job is not started a second time by itself, and its yes has an end
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, unsafe items 8 and 
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/tests/test_scheduler.py
 assignee: coder-179
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -55,3 +55,5 @@ goes to a pool machine only after one has been measured.
 - 2026-12-30, doc-keeper-152: All three findings are fixed in one commit, TLS-131. There was no TLS-234 finding. 1. Fixed. docs/WORKFLOWS.md now says "such a failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot too". Checked against `held` and `event` in scheduler.py, not replayed. 2. Fixed. The diagram source now says `class P130 prop`. 3. Fixed. The learn page now says the queue holds a job "whose command or version of the game was changed afterwards, or whose yes is past its last day". Left as script text: scheduler.py's opening text and settings error, and the job_kinds comment in agents/config/resources.yaml, still say "a failed paid job waits for the owner", which is just as broad. The new commit has no co-author or session lines, as asked. The two earlier document commits, 45cc6c85 and b7bdfeb9, carry both. I did not rewrite them; decide before any push. Nothing was pushed. No scratch files were created.
 - 2026-12-30, code-reviewer: verdict accept for commit 63da7115f6813e477e930bc3abff410c96e05308: Second look at the documents of TLS-131 at 63da7115: accept; the three review findings are fixed and true of the code, no code or generated page is touched by the fix, and docs_check, reference --check and ticket.py check pass.
 - 2026-12-30, orchestrator: The four lines above are the agents' own (the documents' writer, their reviewer, the second writer that put the three findings right, and the reviewer's second look; integration branch t/docs-j16, where this ticket's code stands as reviewed at 558a5d99: the four files are the same blobs). Decided on the notes: (1) the scripts' own texts still say 'a failed paid job waits for the owner' (scheduler.py's opening text and its settings error, the comment in resources.yaml), as broad as the sentence the writer narrowed: a script-only check on a pool slot is retried as its kind says; no behaviour is wrong; the words go to TLS-216, which changes these files next (logged there), and QA is told. (2) The generated page of the unsafe paths still shows path 8 as open: its source is the audit's risk register, which the orchestrator brings up to date at the end (DOC-008). (3) docs/HANDOFF.md is the orchestrator's and is corrected right after the merge. (4) The writers' commits carry the harness's own trailer lines and are pushed nowhere: the merge is one new commit with the orchestrator's message. (5) The first writer's slip (two edit scripts in the scratch folder's root, removed by it) is listed in the audit's ledger.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged on the audit's branch as bd39248d (one commit: the code as reviewed at 558a5d99, the regenerated page of the queue and the locks, and its documents as accepted at 63da7115 of the integration branch); TLS-234, which it needs beside it, is the next commit (47e1458f); the whole orchestrator test folder runs on that merged state now

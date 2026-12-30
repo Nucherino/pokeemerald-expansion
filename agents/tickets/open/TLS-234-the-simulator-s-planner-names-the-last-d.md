@@ -3,7 +3,7 @@ id: TLS-234
 team: tools
 owner_team: engineering
 title: The simulator's planner names the last day of the owner's yes, and the stored replay follows
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the build and the review of TLS-131 (Dec 30, commit `558a5d99` of its 
 depends_on: -
 paths: agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_sim_jobs.py, agents/orchestrator/tests/lost-slot.json
 assignee: coder-189
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_sim_jobs test_scheduler test_run_job; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
 ---
@@ -63,3 +63,5 @@ this carries the rule of TLS-131 into the tool that writes the yes.
 - 2026-12-30, code-reviewer: verdict accept for commit b7bdfeb922a7e5a43ae0bd82075c00028f385455: Review of the documents of TLS-234 at b7bdfeb922a7e5a43ae0bd82075c00028f385455: accept. The sim_jobs.py bullet matches six tries with its yes options, the replay output on both pages matches the replay line for line, and the generated pages, document checks and orchestrator tests pass.
 - 2026-12-30, code-reviewer: verdict accept for commit 63da7115f6813e477e930bc3abff410c96e05308: Second look at the documents of TLS-234 at 63da7115: accept; there was no finding to fix, the planner's and replay's passages read true, the replay runs with exit code 0, and docs_check, reference --check and ticket.py check pass.
 - 2026-12-30, orchestrator: The three lines above are the agents' own (the documents' writer, their reviewer and the reviewer's second look after the other ticket's sentences were put right; integration branch t/docs-j16, where this ticket's code stands as reviewed at 7e2d0127: the three files are the same blobs). Decided on the notes: (1) steps 1 and 2 of the tutorial and of guide 07 show an empty queue, while the stored queue holds 12 jobs and the dry run prints a LOOK line: not from this change; it goes to the last pass over the two document sets (logged on DOC-018). (2) The writer read the planner's refusals in the code and its help text; the reviewer tried them (six tries with the yes options) and they held. (3) The writers' commits are pushed nowhere: the merge is one new commit with the orchestrator's message.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged on the audit's branch as 47e1458f (one commit: the code as reviewed at 7e2d0127, the regenerated commands page, and its documents as accepted at 63da7115 of the integration branch), right after TLS-131 (bd39248d); its tests run on the merged state now
