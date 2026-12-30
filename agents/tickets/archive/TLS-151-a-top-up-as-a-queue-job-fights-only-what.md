@@ -3,7 +3,7 @@ id: TLS-151
 team: tools
 owner_team: balance
 title: A top-up as a queue job fights only what is new
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -40,6 +40,7 @@ the names as it checks every other word. A job without the field runs as today.
 - No stored result changes; `python3 tests/evidence_check.py` passes.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`12f784b2`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the new tests fail without the change and the one widening at add keeps every check before a run
 
 
 ## Log
@@ -66,3 +67,6 @@ the names as it checks every other word. A job without the field runs as today.
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: The orchestrator's checks on the merged state of the four tickets of this batch (TLS-174, TLS-201, TLS-162, TLS-151; the side checkout at b7f1a298, whose code and documents are those of the audit's branch at 16cb8d68): the reference pages 0 differ, the documents' check and the settings check without a fault, the stored-evidence check 0 changed or missing; the whole folder of the orchestrator's tests once, 15:38:44 to 15:50:24 UTC, while the third landing's checks ran beside it on the same four cores: Ran 645 tests in 699.708s, FAILED (failures=2, errors=1). The three are three of the tests TLS-127 names as dependent on what else the machine does: test_scheduler RunJob test_a_players_job_is_not_over_while_its_players_run (a 20 s bound passed by 0.006 s), test_locks Run test_the_commands_exit_code_and_the_lock_while_it_runs (its expected text was followed by 'an emulator outside the locks': the landing's unit tests ran their emulators then), and test_scheduler RunJob test_what_a_simulator_job_reads_is_its_commits_and_what_it_writes_is_its_own (its made-up simulator job waits for a free emulator of the machine; the 120 s limit ran out). Each passed alone straight after (111.1 s, 3.3 s, 0.2 s); the third was timed again with each call of the runner measured: 0.6 s on this state and 15.6 s on the state before the batch within the same minute, 66 s on the state before the batch two minutes earlier. Its time follows the landing's emulators, not this batch.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 12f784b24276313a12acfeed12317d8c4cd9045d: QA of TLS-151 at 16cb8d68: ready; 144 tests (one load-dependent error), evidence 0 changed, 13 new tests fail on the old scripts, made-up probes old against new: only the named widening at add (a job with no earlier files beside a top-up included); notes only, no simulator run.
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `12f784b2`, an agent that built and reviewed none of it): ready, no must-fix and no should-fix; the 13 new tests fail on the scripts before, the refusals write nothing in every made-up case, and old against new the scripts differ only in the named widening at `add`. That widening, said as QA found it: two jobs that differ only in the earlier files they build on are no longer the same work, and that holds for none against some too, so a job with no earlier files can be queued beside a top-up of the same line and their new fights can then be fought twice; each job still needs the owner's dated yes, the approval, the commit on dev, the locks and the limits. QA marks the guard approvals as loosened in exactly this and nothing else; its sentences for approvals and test-folders are kept for the next landing. Three tests failed in QA's run of the whole folder (645 tests, failures=2, errors=1) while the landing's story check held four emulators on this machine; all three fail the same way on the files before this batch (TLS-127's list), and the simulator one passed alone once (45.7 s); the other two were not seen passing and are run again when the landing's check has ended. Notes: for a line cut into parts each part's note says its own count 'is the whole line' (untrue; passed to TLS-194, which changes sim_jobs.py); run_job.py's lines 46 and 47 say sim.py does not fight again what the earlier files hold, untrue for rows of another config in controlled mode (TLS-203 rewrites that text). No simulator job was run.
+- 2026-12-30, the orchestrator: review to complete. QA found it ready on the merged state (`12f784b2`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the new tests fail without the change and the one widening at add keeps every check before a run

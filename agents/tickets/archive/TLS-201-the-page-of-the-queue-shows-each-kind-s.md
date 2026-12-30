@@ -3,7 +3,7 @@ id: TLS-201
 team: tools
 owner_team: engineering
 title: The page of the queue shows each kind's `commit` and `reads`
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -47,6 +47,7 @@ comments use. A kind without `reads` shows an empty cell. The page is written by
 - No other page of the six changes.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`12f784b2`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the page equals the settings for all 14 kinds and the new test fails without the change
 
 
 ## Log
@@ -62,3 +63,6 @@ comments use. A kind without `reads` shows an empty cell. The page is written by
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: The orchestrator's checks on the merged state of this batch's four tickets (the whole folder of the orchestrator's tests once, under the third landing's load: 645 tests, three failed, all three among the tests TLS-127 names, each passed alone): written out in the Log of TLS-151.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 12f784b24276313a12acfeed12317d8c4cd9045d: QA of TLS-201 at f9b07f2e: ready; Commit and Reads equal the settings for all 14 kinds in name and order (0 differ), the new test fails on the old script, odd made-up values give rows with no traceback, the two sentences and guide 11's row are true.
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `12f784b2`, an agent that built and reviewed none of it): ready, no must-fix and no should-fix; the page's Commit and Reads cells equal the settings for all 14 kinds, and the new test fails on the script before (ValueError: 'Commit' is not in list). One note kept: a `commit:` or `reads:` written with no value shows as a dash in backticks, close to the bare dash of a setting left out, although the job runner refuses a job with empty `reads`; only made-up settings show it.
+- 2026-12-30, the orchestrator: review to complete. QA found it ready on the merged state (`12f784b2`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the page equals the settings for all 14 kinds and the new test fails without the change

@@ -3,7 +3,7 @@ id: TLS-162
 team: tools
 owner_team: art
 title: An animation sheet keeps the picture from before the change
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -36,6 +36,7 @@ for the emulator.
 - No emulator is started by the test.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`12f784b2`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; refusals before the emulator, the output without --before as before, the new tests fail without the change
 
 
 ## Log
@@ -53,3 +54,6 @@ for the emulator.
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: The orchestrator's checks on the merged state of this batch's four tickets (the whole folder of the orchestrator's tests once, under the third landing's load: 645 tests, three failed, all three among the tests TLS-127 names, each passed alone): written out in the Log of TLS-151.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 12f784b24276313a12acfeed12317d8c4cd9045d: QA of TLS-162 at ab8ffe16: ready; tools_check 131 OK, the 4 new tests fail on the old script, stand-in probes refuse before the emulator, sheets without --before same bytes as before; notes: a missing before .gif passes silently, links planted in DIR are written through; no emulator run.
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `12f784b2`, an agent that built and reviewed none of it): ready, no must-fix and no should-fix; the refusals come before the stand-in emulator is called, the sheets without --before are byte for byte the old script's (with a stand-in for Pillow, not the real one), and the four new tests fail on the old script. No emulator was started. Two notes: a 'before' whose .gif is gone was compared without a word (since put right by TLS-202, which reads the GIF too); only DIR itself is kept out of agents/results/, so a link planted by hand inside DIR is written through with --replace-before (kept as a known limit: the evidence check finds a stored file that changed). QA's sentence for the guard check-scripts is kept for the next landing.
+- 2026-12-30, the orchestrator: review to complete. QA found it ready on the merged state (`12f784b2`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; refusals before the emulator, the output without --before as before, the new tests fail without the change
