@@ -14,11 +14,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-215](open/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 | code-reviewer |
 | [TLS-224](open/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |
 
-## Implementing (5)
+## Implementing (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-232](open/TLS-232-after-a-lost-fight-the-play-tools-show-0.md) | tools | engineering | After a lost fight the play tools show 0 Badges and money far above the cap: find out why | high | 7 | normal |  | coder-191 |  |
+| [TLS-236](open/TLS-236-one-test-of-the-locks-fails-whenever-an.md) | tools | engineering | One test of the locks fails whenever an emulator that no lock holds runs on the machine | high | 2 | small |  | coder-193 |  |
 | [TLS-131](open/TLS-131-a-paid-job-is-not-started-a-second-time.md) | tools | engineering | A paid job is not started a second time by itself, and its yes has an end | high | 1 | normal | **yes** 2026-12-30 | coder-179 |  |
 | [TLS-234](open/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  | coder-189 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
