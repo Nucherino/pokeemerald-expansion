@@ -169,9 +169,11 @@ first. Turning on GitHub's checks and requiring them is the owner's decision.
 None of these is a way to get a change through: the project's rule is that both pushes are checked
 ([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes", rule 1), and the server would not notice a breach. Since
 ticket TLS-116 a missing hook is at least visible: a run of the checks in a checkout without the hook says so in
-its last line, and the repository's script that prepares a new machine switches the hook on. The copy of that
-script kept with the cloud environment is separate and changes only when the owner approves it
-([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine").
+its last line. The same ticket added the line that switches the hook on to the repository's copy of the script
+that prepares a new cloud machine (`agents/mcp/cloud_setup.sh`). A new cloud machine does not run that copy: it
+runs the script stored in the settings of the service that rents the machines out. That stored script does not
+have the line yet, so a new cloud machine still comes up without the hook; the stored script changes only when
+the owner approves the change there ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine").
 
 A comparison: an alarm clock you set yourself wakes you only if you set it; the building's doors are locked
 whether you remember or not. It stops fitting because the server's lock guards only the past: the ruleset, as

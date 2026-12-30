@@ -1,0 +1,13 @@
+{
+ "read_with": "gh api repos/OWNER/REPO/rules/branches/BRANCH (read only), once for each branch",
+ "read_at": "2026-12-30T08:30Z",
+ "dev": [
+  {"type": "deletion", "ruleset_source_type": "Repository"},
+  {"type": "non_fast_forward", "ruleset_source_type": "Repository"}
+ ],
+ "master": [
+  {"type": "deletion", "ruleset_source_type": "Repository"},
+  {"type": "non_fast_forward", "ruleset_source_type": "Repository"}
+ ],
+ "note": "Each answer held exactly these two rules. The ruleset itself is in branch-ruleset.json."
+}

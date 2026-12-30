@@ -35,6 +35,16 @@ needs a ROM). The auditors read `/home/user/wt/audit` (detached at `d5928b57`).
 - `master` takes `dev` once, at the end, with 19 real records for the final commit (O1). Documents and the handoff
   are finished before that run; after it only records are committed.
 
+Changed on Dec 30 (said here; the lines above are the plan as first written). `dev` takes two landings, not one
+batch. The first takes everything that is merged, reviewed and found ready by QA by about 08:35 UTC, the table's
+changes of TLS-107, TLS-112 and TLS-120 among it, with one whole run of the 19 checks on this machine. The second
+takes what is built after it; it changes the table again (TLS-140, TLS-141), so it asks for every check again,
+and its story check runs in parts on the check machines (section 3). `master` still takes `dev` once, at the end
+(O1); the gate lets a second party give a word for each list of guarded paths, so the push to `master` gets its
+own word for the whole change. From 06:45 to 08:35 UTC the handoff said that `master` would be pushed at
+each landing: that was the orchestrator's own plan, it went against O1, and a reviewer of these records found it
+before anything was pushed.
+
 ## 3. The story check on several machines: the order of events
 
 The queue is read by a machine from `dev` on GitHub, and a commit cannot be on `dev` before its checks have passed.
@@ -59,8 +69,10 @@ gate judges, so it is a decision for the owner with a ticket of its own.
 
 A check machine is a cloud session with the caretaker's seat (Haiku, medium effort), its own branch
 `claude/check-slot-N`, the brief `agents/orchestrator/CHECKER.md`, kept for the audit (O15). The first one is the
-"one real pool machine with a test job" of O12: it starts only on the owner's exact yes. Until then every gate run
-is done on this machine.
+"one real pool machine with a test job" of O12. The owner gave its yes on Dec 30 (O19, and O24 after the seat
+probe): it may start when the split story check is built, reviewed, QA'd and on `dev`; it runs one part as the
+test; the other four follow only if its record passed on the same ROM and everything it did was read and it had
+started nothing else. Until then every gate run is done on this machine.
 
 ## 4. The audit of teams and tooling (O7)
 
@@ -98,6 +110,9 @@ quotes are extractions, to be read again on the page before they are relied on):
 
 So the rule for `run_job.py` is the `--slot` form, with a deny rule for any line that names `--here`; the script
 itself refuses the two together.
+
+Superseded on Dec 30, 07:22 UTC: the owner chose that both `fleet.sh play` rules go and none is added (O21). The
+settings allow no command since TLS-115, and the rule of this section was never written.
 
 ## 7. The two sets of documents (phase 8 of the owner's brief)
 
