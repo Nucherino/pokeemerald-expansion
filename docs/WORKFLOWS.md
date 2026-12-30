@@ -80,8 +80,8 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   whole check again or take that file out before a set can count. With an `equal` line, the number counted must
   be the number of words it was run with. A part is never left out by itself (`--skip` is for the whole check);
 - a set counts only when the branch's own table already names the same parts in the same order. The push that
-  adds or changes `parts` needs the whole check once, without a second party's `--skip`; `master` asks the same
-  by its own table;
+  adds or changes `parts` cannot be covered by part records: it needs the whole check's own record (the whole
+  check run once, or left out whole on a second party's `--skip`); `master` asks the same by its own table;
 - a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
 - `master` takes no push while `master.pushes_allowed` in the routing file is false (it is true since Dec 30, on
   the owner's word; the branches' protection was verified later that day, GitHub's checks were not), and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
@@ -262,7 +262,9 @@ Players cost tokens: **never start one without the owner's word.**
 
 - `uv run agents/players/playthrough.py FIRE` starts the type's games and resumes them after a crash
   (`--until 1 --turns 150 --sessions 2` for a trial, `--model haiku --effort high --tag NAME` to name the model,
-  `--report` for the table and the collected reports in `agents/results/agent_reports.md`).
+  `--report` for the table and the collected reports in `agents/results/agent_reports.md`). `--draw FILE` gives
+  each game the temper and way of travel a draw names for it: "Who plays what in a fleet", under "A round's
+  evidence".
 - A player is shown a picture of every new place, boss, catch and menu, gets the quest log's line, has one of six
   tempers, and reviews each stretch after a Badge. `--plain` is the old way. `hint` gives the story hints and writes
   each use to the run's `hints.md`.
@@ -501,8 +503,11 @@ of the machine; count a run after it has ended. Under the sum stands a line for 
 haiku, fable, other) with its tokens, and a row with more than one family has its parts below it; with `--json`
 each row carries them under `models`. Nothing is turned into money. A label that names several tickets, in full or
 in short (`TLS-097..106`, `TLS-097, 098`), is not shared out: it gets a row `(several: ...)`. A further number
-counts as a ticket only in three digits (a shorter one is read as a count); where a label goes on to a number in a
-way the script does not read (`TLS-097..9`, `TLS-097 to 099`), it goes to the row `(not shared out)`, no ticket's.
+counts as a ticket only in three digits (a shorter one is read as a count). A label goes to the row
+`(not shared out)`, no ticket's, where two dots lead to a number that is no ticket's or a range runs backwards
+(`TLS-097..9`), or where an arrow, a bar, a semicolon or a word such as `to` leads to three digits
+(`TLS-097 to 099`). Any other word before a further number is not read (`TLS-097 or 098`, `TLS-097 (098)`): such
+an agent is booked to the first ticket alone, so name one ticket in a label, or several in a form above.
 An agent whose record ends in a call without a result is noted as perhaps still running.
 
 What the whole session cost: `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` adds the

@@ -31,6 +31,9 @@ label that names several is not shared out: it gets a row of its own, `(several:
 them in a short form: a range (`TLS-097..106`, `TLS-097-099`) or a list (`TLS-097, 098`, `TLS-097/098`, `+`,
 `&`, `and`), its further numbers in three digits. Where a label goes on to a number in a way that is not read (a range
 that runs backwards, `TLS-097..9`, `TLS-097 to 099`), it goes to the row `(not shared out)`, no ticket's.
+Not read means: two dots before a number that is no ticket's, or an arrow, a bar, a semicolon or a word such as
+`to` before three digits (JOINED). Any other word before a further number (`TLS-097 or 098`, `TLS-097 (098)`) is
+not looked at: such an agent is booked to the first ticket alone.
 
 Count a run after it has ended. A transcript whose last line is cut short refuses the whole count; one
 written in the last two minutes is counted, with a note that its numbers may not be final, and so is one

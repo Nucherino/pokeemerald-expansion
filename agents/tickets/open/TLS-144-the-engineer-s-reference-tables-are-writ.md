@@ -74,3 +74,4 @@ a test fails when a page is not what the script would write today.
 - 2026-12-30, orchestrator: proposed to approved. a tool for the documents: it writes reference pages from the files that hold the facts; no decision about the game or about paid work
 - 2026-12-30, the orchestrator: assignee set to 'coder-21' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: Decision: the page of the unsafe paths does not copy the tickets' states. A ticket's state has its home in BOARD.md and CLOSED.md, which the ticket tool writes on every change; a copy would make the page wrong after every move of a ticket (a fact lives in one document). The page gives each path's number, title, status and disposition as agents/results/audit-dec30/risks.md records them and the ids of its tickets, and says where a ticket's state is read. Its only source is risks.md. The script may import conf.py to read the settings, as the folder's scripts do.
