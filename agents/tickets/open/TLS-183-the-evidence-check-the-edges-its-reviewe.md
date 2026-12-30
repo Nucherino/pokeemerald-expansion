@@ -3,7 +3,7 @@ id: TLS-183
 team: tools
 owner_team: engineering
 title: The evidence check: the edges its reviewers left open
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews of 
 evidence: the two reviews of TLS-165 (its Log, Dec 30, commits 53da69d6 and 6cd4320f): each case tried by a reviewer in a made-up clone, on the old script and on the new one
 depends_on: TLS-165
 paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
-assignee: -
+assignee: coder-90
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py
 tokens: 0
@@ -62,3 +62,6 @@ what the check does.
 - 2026-12-30, orchestrator: From the last review of TLS-165 (at `20740309`): (1) for a damaged line of `packed-refs` the advice 'Delete the ref' cannot be followed with git: `git update-ref -d` ends with 0 and leaves the line, and the advised fetch then fails with 'packed refname is dangerous' until the line is taken out by hand; the line of advice should say so for that case. (2) The advised command has no leading `+`, so by git's rules it would refuse a rewritten `dev` (not tried; `dev` cannot be rewritten on GitHub since the branch rules of Dec 30).
 - 2026-12-30, orchestrator: One more for this ticket, from the documents' reviewer of TLS-165 (Dec 30): the script's advice 'Delete the ref' does not work when the bad ref is a line of packed-refs. In a made-up clone `git update-ref -d` ended with 0, the advised fetch then ended with 128 ('packed refname is dangerous'), and it worked after the line was taken out of packed-refs by hand. The guides 13 and 15 quote the script's line as it is, so they change with it.
 - 2026-12-30, orchestrator: From QA of TLS-165 (Dec 30, at `0a81a9fc`), three points more: (1) in a clone made with one branch only, `git fetch --refetch origin` ends 0 and the check still says 'not run', because that fetch does not bring `dev`; the line that offers it also offers 'Clone again'. (2) 'Delete the ref': `git update-ref -d` refuses a broken loose ref ('reference broken'), and without deleting the file the advised fetch fails ('did not send all necessary objects'); a person deletes the file by hand. Say so in the line. (3) A tag of the name origin/dev (the ticket asked for it), and a broken tag or a broken branch of that name, now end 0 where the old script failed; the gate judges each such run failed because the pass words are missing, but GitHub's check reads the exit code alone. Decide here whether a run that was not compared with `dev` may end 0 at all when the caller is a check, and say it in the script's opening text.
+- 2026-12-30, orchestrator: The orchestrator's ruling before the build, on point (3) of the line above: no exit code changes. A clone without `refs/remotes/origin/dev` ends 0 without the count, as TLS-165 decided, as the opening text says and as the gate already refuses to count; a tag or a branch that is only named like it is not that ref, broken or not. The opening text gains one sentence for a caller that reads the exit code alone (the checks on GitHub run the script after a full-depth checkout, which brings the ref): such a caller is told to read the last line's count, as the gate does. The fourth point of 'What' is built already (TLS-165's last round); this ticket's builder leaves it out and builds the first three, the fifth, and the advice for the three cases the notes name (a bad line of packed-refs, a broken loose ref that `git update-ref -d` refuses, and the tree message's fetch in a clone of one branch).
+- 2026-12-30, orchestrator: assignee set to 'coder-90' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

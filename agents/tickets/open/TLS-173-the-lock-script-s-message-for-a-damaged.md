@@ -3,7 +3,7 @@ id: TLS-173
 team: tools
 owner_team: engineering
 title: The lock script's message for a damaged file says what can be checked
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four
 evidence: the Log of DOC-014 (the writer's and the reviewer's note of Dec 30 on guide 11); agents/orchestrator/locks.py (the message for a status file it cannot read)
 depends_on: -
 paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, docs/ops/how-to/11-triage-a-failed-lock.md
-assignee: -
+assignee: coder-92
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_locks.py; python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -47,3 +47,5 @@ operating system's own list.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
 - 2026-12-30, orchestrator: proposed to approved. a fault of a tool shown by a run of Dec 30 (its evidence line); tool fixes are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work; not started under the audit's present scope
+- 2026-12-30, orchestrator: assignee set to 'coder-92' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
