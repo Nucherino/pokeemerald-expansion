@@ -3,7 +3,7 @@ id: DOC-023
 team: docs
 owner_team: balance
 title: The teams' guide and the lead's role file say that a lead starts no simulator run
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -48,3 +48,4 @@ The three texts a lead works by say the same: a lead starts no simulator run.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-q.md.
 - 2026-12-30, orchestrator: proposed to approved. a correction of two texts that DOC-019's build and review ask for; no decision about the game, the story or paid work; filed after the owner's answer O27 and approved under CLAUDE.md (documents are built without asking); its paths name no frozen surface, and no model, effort or tool of the seat changes
 - 2026-12-30, orchestrator: assignee set to 'doc-keeper-35' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

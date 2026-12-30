@@ -3,7 +3,7 @@ id: DOC-020
 team: docs
 owner_team: art
 title: Animation proposals get the cheap checks before the owner's pick
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -35,6 +35,7 @@ checks once, on the batch the owner approved.
 - The brief says so in its steps; `python3 tests/docs_check.py` and `python3 tests/tools_check.py` pass.
 
 ## Decided
+2026-12-30: complete. written by doc-keeper-30 (`158cc21d`), put right by doc-keeper-32 (`d25ea66a`) and doc-keeper-34 (`d13b871e`), each read by a reviewer that wrote none of it; merged on the audit's branch as `ff024f0a` (the same bytes as `d13b871e`); QA in a checkout of its own: ready, the acceptance line holds. Not yet on `dev`. The steps were never run (no build, no narrowed test, no sheet). Follow-up DOC-025 (who builds a proposal before the pick, and where) needs the owner.
 
 
 ## Log
@@ -52,3 +53,6 @@ checks once, on the batch the owner approved.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of DOC-020 at ff024f0a: ready; the acceptance line holds and the named files, lines and tests exist, but the brief should say who builds a proposal before the pick and keep each in its own worktree; the narrowed test was not run.
+- 2026-12-30, orchestrator: The line above is QA's own, from a checkout of its own at `d0e33b43` (the audit's branch; the brief there is the merged one, `ff024f0a`). QA's two points are not faults of this ticket's one acceptance line and are filed as DOC-025, which needs the owner: the brief names nobody who makes the change before the pick and no place for it, against the rule that a ticket that needs the owner is not built before the yes; and putting the shared script file back for a proposal that was not picked also throws away one that was. Its two notes are in DOC-025 too. Nobody ran the narrowed game test, built or made a sheet: the steps are written from the files.
+- 2026-12-30, orchestrator: review to complete. written by doc-keeper-30 (`158cc21d`), put right by doc-keeper-32 (`d25ea66a`) and doc-keeper-34 (`d13b871e`), each read by a reviewer that wrote none of it; merged on the audit's branch as `ff024f0a` (the same bytes as `d13b871e`); QA in a checkout of its own: ready, the acceptance line holds. Not yet on `dev`. The steps were never run (no build, no narrowed test, no sheet). Follow-up DOC-025 (who builds a proposal before the pick, and where) needs the owner.

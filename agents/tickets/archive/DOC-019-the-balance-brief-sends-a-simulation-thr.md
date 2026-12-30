@@ -3,7 +3,7 @@ id: DOC-019
 team: docs
 owner_team: balance
 title: The balance brief sends a simulation through the queue, as the teams' guide says
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -38,6 +38,7 @@ Step 3 becomes: the lead names the fights and the `plan.py` call in its report, 
 - `python3 tests/docs_check.py` and `python3 tests/tools_check.py` pass.
 
 ## Decided
+2026-12-30: complete. written by doc-keeper-29 (`ac37408d`), put right by doc-keeper-33 (`552ff494`), each accepted by a reviewer that wrote none of it; merged on the audit's branch as `497ab682` (the same bytes as `552ff494`); QA in a checkout of its own: ready, both acceptance lines hold. Not yet on `dev`: the second landing brings it. Follow-ups: DOC-023 (the lead's guide and role file), DOC-024 (hand-run simulations, the owner's).
 
 
 ## Log
@@ -53,3 +54,6 @@ Step 3 becomes: the lead names the fights and the `plan.py` call in its report, 
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of DOC-019 at 497ab682: ready; both acceptance lines hold, the named scripts and sections exist, and the queue accepts the rewritten plain, lever and profile lines while refusing the printed one.
+- 2026-12-30, orchestrator: The line above is QA's own, from a checkout of its own at `d0e33b43` (the audit's branch; the brief there is the merged one, `497ab682`). QA ran the planner with `--first` and with `--lever` (it only prints lines and plays nothing) and gave the lines to the queue's check of a command. Its one note, from reading the code: a top-up line that is moved into a new job's folder fights that cell again from zero, which loses time and counts no fight twice; that is on TLS-151. Nobody started a simulation.
+- 2026-12-30, orchestrator: review to complete. written by doc-keeper-29 (`ac37408d`), put right by doc-keeper-33 (`552ff494`), each accepted by a reviewer that wrote none of it; merged on the audit's branch as `497ab682` (the same bytes as `552ff494`); QA in a checkout of its own: ready, both acceptance lines hold. Not yet on `dev`: the second landing brings it. Follow-ups: DOC-023 (the lead's guide and role file), DOC-024 (hand-run simulations, the owner's).

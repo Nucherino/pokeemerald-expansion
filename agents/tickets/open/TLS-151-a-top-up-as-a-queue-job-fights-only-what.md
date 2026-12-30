@@ -46,3 +46,4 @@ the names as it checks every other word. A job without the field runs as today.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-150, TLS-121' (it was '-').
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: From QA of DOC-019 (Dec 30, code read only): a top-up line moved into a new job's folder fights that cell again from zero (`agents/sim/calibration/plan.py`, line 24, counts what the folder already holds); `data.py` counts each fight once, so only time is lost, no fight is counted twice. The builder of TLS-150 says the same of its script: a top-up job fights all of `-n`.
