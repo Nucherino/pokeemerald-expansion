@@ -3,7 +3,7 @@ id: TLS-175
 team: tools
 owner_team: engineering
 title: The settings check reads a committed local settings file too
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews and
 evidence: QA of TLS-115 (the ticket's Log, Dec 30): `.claude/settings.local.json` is not git-ignored, and a committed one with rules in `permissions.allow` gives 0 faults; the reviewer of TLS-115 (same Log): a permissive `settings.local.json` beside an empty `settings.json` gives 0 faults, and a role file with `permissionMode: bypassPermissions` gives 0 faults (no role file has that key today)
 depends_on: -
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, .gitignore, docs/WORKFLOWS.md, agents/teams/README.md, agents/players/fleet_machine.md
-assignee: -
+assignee: coder-84
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 tests/docs_check.py
 tokens: 0
@@ -53,3 +53,5 @@ without the settings check failing.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-n.md.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
 - 2026-12-30, orchestrator: From the reviews of TLS-135 (Dec 30, at `b953f32a`), for this ticket's builder, the next on `agents/orchestrator/check_config.py`: `claude -m=opus` and `-m "$M"` in a script are not found, and in a script that names `claude` a line `git commit -m "best effort"` is a false fault (the message starts with a word the rule reads as an effort). No tracked file trips either today.
+- 2026-12-30, orchestrator: assignee set to 'coder-84' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

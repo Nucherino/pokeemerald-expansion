@@ -3,7 +3,7 @@ id: TLS-187
 team: tools
 owner_team: engineering
 title: The workflow's test says where its two readers still differ
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from QA of TLS-167, 
 evidence: QA of TLS-167 at 72fd07f1 (its Log, Dec 30) and the ticket's reviewer before it: a `run: |` whose first line is only spaces, more of them than the script's indent, and U+FFFE in a comment, are each refused by PyYAML and taken by the test's own reader; both differed before TLS-167 too
 depends_on: -
 paths: agents/orchestrator/tests/test_ci.py
-assignee: -
+assignee: coder-86
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_ci.py
 tokens: 0
@@ -48,3 +48,5 @@ shapes on which the answers differ.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-w.md.
 - 2026-12-30, orchestrator: proposed to approved. A tool fix that adds no rule: a test's two readers are made to agree on two shapes, or its opening text says where they differ. O27 (the owner, Dec 30).
+- 2026-12-30, orchestrator: assignee set to 'coder-86' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

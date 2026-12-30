@@ -3,7 +3,7 @@ id: TLS-148
 team: tools
 owner_team: engineering
 title: The queue's words name both ways a slot comes free, and a record names its slot
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: the Log of TLS-113, the reviewer's notes (Dec 30)
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/WORKER.md
-assignee: -
+assignee: coder-82
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
@@ -48,3 +48,5 @@ lines only, and the report shows the difference.
 - 2026-12-30, orchestrator: From the review of the documents of TLS-150 (Dec 30, at `bf3e1954`): this script's opening text, in its rule on the same work, still says that a simulator share's key is "its experiment hash and its lines, which sim.py prints". Since TLS-150 the key is made by `agents/orchestrator/sim_jobs.py` from the planner's line (without `-j` and the result files), the commit and the ROM's hash, as `docs/WORKFLOWS.md` says. This ticket changes the queue's words: put that sentence right with them.
 - 2026-12-30, orchestrator: From the last review of DOC-022 (Dec 30, at `899a5a95`), two notes on step 1 of `agents/orchestrator/WORKER.md`, for this ticket, which changes that brief next: (1) "a source file among them stops this session" is narrower than the stop rule of the next sentence, which stops on any path outside the three folders: a newer commit that differs only in a document also stops the session, though `run_job.py` would accept it (the reviewer's made-up run: `Already up to date.`, the listing named `docs/x.md`, the comparison of the sources returned 0). (2) "(the orchestrator gives it to another session)": the queue puts a failed or lost job back only while it has tries left; for a kind with `retries: 0` the job is stopped and a ticket is asked for, so no other session gets it (`scheduler.py`: `waiting` if tries <= retries, else `stopped`). Soften both sentences to what the code does.
 - 2026-12-30, orchestrator: From the build and the review of TLS-182 (Dec 30, `1a3bf628`), for the next tickets of the queue's script: (1) `plan` and every event but `withdrawn` still end in a traceback on a whole entry whose `history` is not a list (`event started`: AttributeError). (2) `failed` and `slot-lost` still store a reason with line breaks, which `status` prints; `withdrawn` now refuses one. (3) A reason with terminal escape sequences is one line to the check and is printed raw by `status`. (4) A whole entry for this machine written by hand as `assigned` is withdrawn without `--session-ended` (the ticket spoke only of entries that are not whole). None is built here unless this ticket's own text asks for it: the builder says which of them fall inside its change.
+- 2026-12-30, orchestrator: assignee set to 'coder-82' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
