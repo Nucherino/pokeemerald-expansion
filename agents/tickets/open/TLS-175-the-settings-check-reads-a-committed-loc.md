@@ -3,7 +3,7 @@ id: TLS-175
 team: tools
 owner_team: engineering
 title: The settings check reads a committed local settings file too
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-115 (the ticket's Log, Dec 30): `.claude/settings.local.json
 depends_on: -
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, .gitignore, docs/WORKFLOWS.md, agents/teams/README.md, agents/players/fleet_machine.md
 assignee: coder-84
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -58,3 +58,8 @@ without the settings check failing.
 - 2026-12-30, coder-84: TLS-175, coder-84: 76b8c306 makes check_config's rule `unasked` fault a tracked second settings file under .claude/ and any permissionMode in a role file's header, and ignores .claude/settings.local.json; 8 new tests (6 fail on the old script or .gitignore, 2 are no-fault controls), check 3 x 0 faults, test_check_config 50 OK, orchestrator folder 517 OK, reference, docs and evidence checks clean; open: role-file hooks and command or skill allowed-tools are not read; documents' sentences are in the report.
 - 2026-12-30, code-reviewer: verdict accept for commit 76b8c306181e67eeda83ec81f7c4211d37c87ba0: Review of TLS-175 at 76b8c306: accept; new tests fail without the change, 517 orchestrator tests OK; at the merge, update the three limit passages and the three pages quoting the old output line; follow-up notes: symlinked .claude folder, hooks and YAML escapes.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-84, `76b8c306`) and its reviewer's own (accept: the new tests fail without the change; the repository gives 0 faults on three lines). Decided on the notes: the ways past the rule that both found (a `.claude` folder or a folder of role files reached through a committed link, `hooks` in a role file's head, `allowed-tools` in a command's or a skill's file, a key written with YAML escapes or folded, a `settings.local.json` below another folder) are TLS-193, proposed: each would be a new rule of a check of the gate, so it waits for the owner. None is used in the repository today, and the script's opening text names them as limits. The documents are written on the integration branch before the merge; `check_config.py` is a check script, so the push needs a second party's word for the guard `check-scripts`.
+- 2026-12-30, code-reviewer: verdict fix for commit 4d6f103d39e6e5b66ea3a8e8200cfab0d153fdd5: Review of the documents of TLS-175 at 4d6f103d: accept; one should-fix, the dated output block in approvals.md now holds a line that was not printed at that observation.
+- 2026-12-30, code-reviewer: verdict accept for commit d192ace1cff147f1dd2e09681cca70b75468bae6: Second look at the documents of TLS-175 at d192ace1: accept. The dated block now says its `checked` line is as the script prints it since TLS-175; HEAD prints that line word for word, and lines 3, 4 and 6 match dev at d5928b57.
+- 2026-12-30, orchestrator: The two lines above are the own lines of the reviewers of this ticket's documents (written by doc-keeper-57 on the integration branch; the first reviewer accepted the six tickets' documents as a whole and asked for one passage here to be put right, which is why its line is stored with `fix`; the second look is by a reviewer that wrote none of it). The first reviewer's one should-fix (the dated output block of the approvals page held a line that was not printed at that observation) was put right by doc-keeper-58, who chose a sentence over a second run: the block's lead-in now says that the line that starts `checked` is as the script prints it since TLS-175. The writer wrote the settings limit as what the rule does not read, not as how the product decides, and did not write `.claude/settings.local.json` as one path in the documents because the documents' check faults a path that does not exist. Merged on the audit's branch as `1de9bb32`: the code as its reviewer accepted it and the documents as accepted at `d192ace1`; reference --check 0 differ, docs_check 0 missing, check_config 0 faults on its three lines, the ticket check 0 faults and the evidence check 0 changed before the commit. After this merge every file outside the tickets and my own records is the same on the audit's branch as at `d192ace1` (git diff --stat names only those). The whole folder of the orchestrator's tests passed on the integration branch with all six fixes together (558 tests, at `a4ca1ef7`).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged with its documents as 1de9bb32; QA follows in a checkout of its own

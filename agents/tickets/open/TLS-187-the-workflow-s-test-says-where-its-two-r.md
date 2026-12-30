@@ -3,7 +3,7 @@ id: TLS-187
 team: tools
 owner_team: engineering
 title: The workflow's test says where its two readers still differ
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-167 at 72fd07f1 (its Log, Dec 30) and the ticket's reviewer 
 depends_on: -
 paths: agents/orchestrator/tests/test_ci.py
 assignee: coder-86
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_ci.py
 tokens: 0
 ---
@@ -53,3 +53,8 @@ shapes on which the answers differ.
 - 2026-12-30, coder-86: TLS-187 (98f30cb6): test_ci.py's two readers now agree on the two shapes (U+FFFE, a long line of spaces above a script) and on a third found while building (such a line after a script); 2 tests added, 19 to 21, pass with PyYAML and with it hidden (1 skip); reference.py --check and docs_check.py pass; the other orchestrator tests not run.
 - 2026-12-30, code-reviewer: verdict accept for commit 98f30cb6cdc29d082de762abe24acf951d58a480: Review of TLS-187 at 98f30cb6: accept. test_ci.py passes 21 tests with PyYAML and with it hidden (1 skipped); four one-line breaks each fail the new tests; old/new comparison shows no difference left between the readers on the shapes tried; one note for docs/WORKFLOWS.md on blank lines.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-86, `98f30cb6`) and its reviewer's own (accept: 21 tests with PyYAML and with it hidden; four one-line breaks each fail the new tests). Decided: the third shape the builder found (a long line of spaces after a script's last line) is kept as part of the script, as PyYAML has it, and the document says that such a line under a step that is no check of the table makes a changed step. One sentence of docs/WORKFLOWS.md is written on the integration branch before the merge. The file is in a test folder the gate guards: the push needs a second party's word for `test-folders`.
+- 2026-12-30, code-reviewer: verdict accept for commit 4d6f103d39e6e5b66ea3a8e8200cfab0d153fdd5: Review of the documents of TLS-187 at 4d6f103d: accept; the two refused shapes and the kept blank line behave as written.
+- 2026-12-30, orchestrator: The line above is the own line of the reviewer of this ticket's documents (written by doc-keeper-57 on the integration branch; the reviewer wrote none of it and built nothing). The writer added that a comment which ended the script keeps a long blank line out of it. Merged on the audit's branch as `fcb9d53e`: the code as its reviewer accepted it and the documents as accepted at `4d6f103d`; reference --check 0 differ, docs_check 0 missing, check_config 0 faults, the ticket check 0 faults and the evidence check 0 changed before the commit. The whole folder of the orchestrator's tests passed on the integration branch with all six fixes together (558 tests, at `a4ca1ef7`).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged with its documents as fcb9d53e; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: testing to review.

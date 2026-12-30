@@ -3,7 +3,7 @@ id: TLS-173
 team: tools
 owner_team: engineering
 title: The lock script's message for a damaged file says what can be checked
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of DOC-014 (the writer's and the reviewer's note of Dec 30 on 
 depends_on: -
 paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, docs/ops/how-to/11-triage-a-failed-lock.md
 assignee: coder-93
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_locks.py; python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -56,3 +56,8 @@ operating system's own list.
 - 2026-12-30, coder-93: coder-93: TLS-173: `find` left the damaged-holders message (old condition, the jobs' `grep`, read-only and empty-list sentences stay); the new test waits for bind before damaging the file (10/10 with a 0.05 s delay in bind, 20/20 without); it fails on d0b45bbc; test_locks 32 OK, reference --check 0 differ, docs_check clean (0be16297). Guide 11 still to be written at the merge.
 - 2026-12-30, code-reviewer: verdict accept for commit 0be162975fbbf7f8589a20a1c7d347c51613f5eb: 2026-12-30, reviewer: TLS-173 fix 0be16297 accepted. Both findings are fixed; test_locks.py 32 OK, the new test 20 of 20, and 10 of 10 with bind delayed (0 of 10 without the wait); the printed grep lists the holder. Guide 11 is still to be written at the merge.
 - 2026-12-30, orchestrator: The two lines above are the fixer's (coder-93, `0be16297`; it did not build the first round) and the second look's own (accept: both findings fixed; the new test 20 of 20, and 10 of 10 with bind delayed, 0 of 10 without the wait). Decided on the notes: the printed `grep` also lists a process whose command line only mentions the names; that errs towards not deleting and stays. That `run` ends in a traceback when the holders file is damaged before bind reads it (LocksDamaged is not caught there) is older than this change: passed to TLS-127, the next ticket on this script. Guide 11 is written on the integration branch before the merge.
+- 2026-12-30, code-reviewer: verdict accept for commit 4d6f103d39e6e5b66ea3a8e8200cfab0d153fdd5: Review of the documents of TLS-173 at 4d6f103d: accept; guide 11 shows the message the script prints.
+- 2026-12-30, orchestrator: The line above is the own line of the reviewer of this ticket's documents (written by doc-keeper-57 on the integration branch; the reviewer wrote none of it and built nothing). The guide shows the message as the script prints it, got by damaging the status file of a made-up locks folder. Merged on the audit's branch as `fc95ffab`: the code as accepted at the second look (`0be16297`) and guide 11 as accepted at `4d6f103d`; reference --check 0 differ, docs_check 0 missing, check_config 0 faults, the ticket check 0 faults and the evidence check 0 changed before the commit. The whole folder of the orchestrator's tests passed on the integration branch with all six fixes together (558 tests, at `a4ca1ef7`).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged with its documents as fc95ffab; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: testing to review.

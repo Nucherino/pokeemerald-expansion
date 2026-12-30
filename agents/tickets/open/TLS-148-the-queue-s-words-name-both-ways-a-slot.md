@@ -3,7 +3,7 @@ id: TLS-148
 team: tools
 owner_team: engineering
 title: The queue's words name both ways a slot comes free, and a record names its slot
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-113, the reviewer's notes (Dec 30)
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/WORKER.md
 assignee: coder-82
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
 ---
@@ -53,3 +53,8 @@ lines only, and the report shows the difference.
 - 2026-12-30, coder-82: TLS-148 built (225fbb5e): the done/failed refusal and the STOP order name --record beside --session-ended; a record must name the entry's slot ("here" on this machine); the script's opening text and lost-slot.json's 'about' corrected. test_scheduler.py 72 OK (4 new, all fail on the old script), orchestrator folder 513 OK, replay differs in two lines, reference and docs checks 0 faults. Left: documents (writer), TLS-182's four notes.
 - 2026-12-30, code-reviewer: verdict accept for commit 225fbb5e12a685179ccd2e7d9ec1315bdbb075bc: Review of TLS-148 at 225fbb5e: accept. The new tests fail without the change, the replay differs in two lines only, and 513 orchestrator tests pass. For the merge: WORKFLOWS "Jobs and locks" still says the record's slot is not compared, and the WORKER.md sentence on a kept session's next push is not written.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-82, `225fbb5e`) and its reviewer's own (accept: the new tests fail without the change, the replay differs in two lines only). Decided on what they left: the four notes this Log carries from TLS-182 are not built here; they are TLS-194 (filed and approved today). A record that names no slot is refused now, which the ticket asks. The documents (the sentence of 'Jobs and locks' on the record's slot, and the brief's sentence on a kept session's next push if the ticket asks for it) are written by a doc-keeper on the integration branch and read by a reviewer before the merge.
+- 2026-12-30, code-reviewer: verdict accept for commit 4d6f103d39e6e5b66ea3a8e8200cfab0d153fdd5: Review of the documents of TLS-148 at 4d6f103d: accept; WORKFLOWS.md and WORKER.md match record_fault and the push behaviour.
+- 2026-12-30, orchestrator: The line above is the own line of the reviewer of this ticket's documents (written by doc-keeper-57 on the integration branch; the reviewer wrote none of it and built nothing). The writer left out the builder's optional sentence for the page of the lock states (nothing there is untrue) and wrote the brief's sentence on a kept session's next push shorter. Merged on the audit's branch as `756fee1d`: the code as its reviewer accepted it and the documents as accepted at `4d6f103d`; reference --check 0 differ, docs_check 0 missing, check_config 0 faults, the ticket check 0 faults and the evidence check 0 changed before the commit. The whole folder of the orchestrator's tests passed on the integration branch with all six fixes together (558 tests, at `a4ca1ef7`).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged with its documents as 756fee1d; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: testing to review.

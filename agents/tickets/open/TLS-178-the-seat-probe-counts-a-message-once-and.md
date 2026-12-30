@@ -3,7 +3,7 @@ id: TLS-178
 team: tools
 owner_team: engineering
 title: The seat probe counts a message once, and the cost script's opening text says what a row is
-status: implementing
+status: testing
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review of TLS-168 (its Log, Dec 30, commit 76125cd9): `agents/orch
 depends_on: TLS-168
 paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py, agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py, docs/ops/reference/commands.md
 assignee: coder-88
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_seat_probe.py agents/orchestrator/tests/test_agent_cost.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -56,3 +56,8 @@ A seat's cost is counted the way the whole count is, and the cost script's openi
 - 2026-12-30, coder-88: TLS-178 built (00e5ef4f): a seat's two transcripts count a shared message once; names inside names, fenced or worded stranger answers and objects beside a bad answer are now caught; both opening texts corrected. 122 tests of the two files and 517 of the folder pass, stored probe check unchanged 25/25, reference and docs checks pass. Open: two hand-backs still pass (an existing test holds it); a stranger that only quotes the object now raises a fault.
 - 2026-12-30, code-reviewer: verdict accept for commit 00e5ef4f92bf6265f491b118cd6011509543c4c2: 2026-12-30, reviewer: TLS-178 accepted at 00e5ef4f (122 tests and the folder's 517 OK; new tests fail when the change is broken). At the merge, docs/WORKFLOWS.md "The seat probe" must drop its now-false lines on CronCreateTool / "the Cron Create tool" passing and on fenced or worded stranger answers raising nothing. Notes: a stranger's object nested in a larger object is not seen; two clean hand-backs still pass, as the text says.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-88, `00e5ef4f`) and its reviewer's own (accept: 122 tests of the two files and 517 of the folder; the new tests fail when the change is broken; the stored probe still checks 25 of 25; agent_cost.py's code is the same by its syntax tree). Decided on the open points: two clean hand-backs, and the object as words before a hand-back, still pass: the opening text says what 'answered once' covers and an existing test holds it, so it stays. An agent that names no seat and only quotes the object now raises a fault: it errs towards a fault and the text says so; it stays. A stranger's object nested inside a larger object is not seen, before and after: a limit, named in the document. The two sections of docs/WORKFLOWS.md are written on the integration branch before the merge.
+- 2026-12-30, code-reviewer: verdict accept for commit 4d6f103d39e6e5b66ea3a8e8200cfab0d153fdd5: Review of the documents of TLS-178 at 4d6f103d: accept; the seat probe and agent cost sentences match the code.
+- 2026-12-30, orchestrator: The line above is the own line of the reviewer of this ticket's documents (written by doc-keeper-57 on the integration branch; the reviewer wrote none of it and built nothing). The writer added the limit the code's reviewer found (a stranger's object nested in a larger one is not seen). Merged on the audit's branch as `f5b26da9`: the code as its reviewer accepted it and the documents as accepted at `4d6f103d`; reference --check 0 differ, docs_check 0 missing, check_config 0 faults, the ticket check 0 faults and the evidence check 0 changed before the commit. The whole folder of the orchestrator's tests passed on the integration branch with all six fixes together (558 tests, at `a4ca1ef7`).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged with its documents as f5b26da9; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: The move to `review` was refused once, rightly: this ticket's paths hold the generated page docs/ops/reference/commands.md, which on the integration branch (the documents' reviewed commit `4d6f103d`) already holds TLS-138's new usage line, and on the audit's branch does not until TLS-138 is merged. The ticket stays in `testing` until then and moves on with the commit that holds both.
