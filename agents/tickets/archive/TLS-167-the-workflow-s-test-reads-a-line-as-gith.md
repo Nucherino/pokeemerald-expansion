@@ -3,7 +3,7 @@ id: TLS-167
 team: tools
 owner_team: engineering
 title: The workflow's test reads a line as GitHub would, whatever spaces it starts with
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -43,6 +43,7 @@ The test judges the workflow's lines the same with and without the YAML package,
 - The 15 existing tests pass unchanged, and the unedited workflow gives no fault.
 
 ## Decided
+2026-12-30: complete. Reviewed (accept, by a reviewer that built none of it) and checked by QA (ready for 72fd07f1). On the audit's branch as 72fd07f1; not yet on `dev`. Follow-up: TLS-187.
 
 
 ## Log
@@ -63,3 +64,6 @@ The test judges the workflow's lines the same with and without the YAML package,
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 72fd07f136341b965f11d162474ea2352dd5dc72: QA of 72fd07f1: both Accepted-when lines hold. 19 tests pass with PyYAML, 19 with it hidden (1 skip); the 4 new ones fail on the old reader (27 failures). Space, tab and comment cases behave as WORKFLOWS says. Two old, narrow cases still differ without PyYAML, neither lets a shell text through. ci.yml unchanged; GitHub not run.
+- 2026-12-30, orchestrator: The verdict line above is QA's own: one agent that built and reviewed none of this batch read its three merged tickets in a checkout of its own at `c05b689b`, ran each ticket's tests on the old script and on the new one, and tried cases of its own in made-up folders. Its notes are filed as TLS-187 (the two shapes on which the test's two readers still differ: a `run: |` whose first line is only spaces, and U+FFFE in a comment). Its answer on the guarded test folder: no existing test line was removed, the 15 older tests pass, and every changed line of the reader is as strict or stricter.
+- 2026-12-30, orchestrator: review to complete. Reviewed (accept, by a reviewer that built none of it) and checked by QA (ready for 72fd07f1). On the audit's branch as 72fd07f1; not yet on `dev`. Follow-up: TLS-187.

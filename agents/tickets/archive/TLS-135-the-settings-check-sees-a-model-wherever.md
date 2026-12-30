@@ -3,7 +3,7 @@ id: TLS-135
 team: tools
 owner_team: engineering
 title: The settings check sees a model wherever one can be set
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -40,6 +40,7 @@ The second half of this ticket as it was filed, a `tools` line for the seats tha
 - The repository as it is gives 0 faults; the existing tests pass unchanged; `.claude/settings.json` and the role files are not changed.
 
 ## Decided
+2026-12-30: complete. Reviewed (accept, by a reviewer that built none of it) and checked by QA (ready for eebcf072). On the audit's branch as eebcf072; not yet on `dev`. Follow-ups: DOC-028, TLS-188.
 
 
 ## Log
@@ -66,3 +67,6 @@ The second half of this ticket as it was filed, a `tools` line for the seats tha
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit eebcf07232f8395f64bd4d914ef5e420fcb3ecb6: QA of eebcf072: Accepted-when holds. The four probes fault in made-up folders, the repository gives 0 faults, 42 tests pass, settings and role files unchanged, the gate's pattern reads a pass. The new tests fail on the old script, and the fix's tests on e7cd284a. Follow-ups: model set in a command or skill file, a second --effort in a launcher, "two folders of tests".
+- 2026-12-30, orchestrator: The verdict line above is QA's own: one agent that built and reviewed none of this batch read its three merged tickets in a checkout of its own at `c05b689b`, ran each ticket's tests on the old script and on the new one, and tried cases of its own in made-up folders. Its notes are filed as DOC-028 (three sentences of the documents that are not exact: which test folders the check leaves out, and two pages that show two of the three lines the command prints) and TLS-188 (a model in the head of a command or a skill file, and a second effort in a launcher, give no fault); its note on the gate's table is on TLS-174's Log already. Its answer on the guarded script: `check_config.py` only adds faults, and the changed output line keeps the ending that the gate's `config` pass line reads (`pre_push.judge`: passed); the test file only gained lines.
+- 2026-12-30, orchestrator: review to complete. Reviewed (accept, by a reviewer that built none of it) and checked by QA (ready for eebcf072). On the audit's branch as eebcf072; not yet on `dev`. Follow-ups: DOC-028, TLS-188.

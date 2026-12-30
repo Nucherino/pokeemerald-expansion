@@ -1,0 +1,52 @@
+---
+id: TLS-188
+team: tools
+owner_team: engineering
+title: The settings check sees a model in a command or a skill file, and a second effort in a launcher
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: follow-ups from QA of TLS-167, TLS-135 and TLS-171
+evidence: QA of TLS-135 at eebcf072 (its Log, Dec 30), in made-up folders: `model:` or `effort:` in the head of `.claude/commands/x.md` or `.claude/skills/x/SKILL.md` gives 0 faults; `"--effort", "max"` added to `agents/players/interview.py` or `agents/players/playthrough.py` gives 0 faults; the repository holds no such file and no such line
+depends_on: TLS-175
+paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+Since TLS-135 the settings check faults a model or an effort that is set outside `agents/config/models.yaml`:
+in the settings files and in a script that is no launcher. QA found two places it does not look:
+- the head of a command file or a skill file under `.claude/`, where the client may read `model:` (not tried
+  with the client; the repository has none);
+- a launcher itself: the three launchers are compared with the table for the model and the effort they carry,
+  and a second `--effort` or `--model` further down the same file is not counted.
+
+## Expected outcome
+The rule `seats` names every place in the repository where a model or an effort would be set beside the table,
+or the teams guide says which places it does not see.
+
+## Proposed change
+- A `model:` or `effort:` in the head of a file under `.claude/commands/` or `.claude/skills/` is a fault of the
+  rule `seats`, as it is in a settings file.
+- In a launcher, a model or an effort flag beyond the one the table is compared with is a fault.
+- `agents/teams/README.md` (the paragraph on what the check does not see) says what is left.
+- Nothing that is a fault today passes afterwards; the repository still gives `0 faults`.
+
+## Accepted when
+- A test in a made-up folder for each of the two, failing on the script as it is.
+- `python3 agents/orchestrator/check_config.py` prints three lines that end `0 faults`; the existing tests pass
+  unchanged.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-w.md.
+- 2026-12-30, orchestrator: proposed to approved. A tool fix inside the rule TLS-135 built (a model or an effort wherever one can be set): two places QA found the rule does not look. The repository holds no such file and no such line, so nothing that passes today fails. O27.

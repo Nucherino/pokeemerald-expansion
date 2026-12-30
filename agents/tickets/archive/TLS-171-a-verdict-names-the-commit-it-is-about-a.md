@@ -3,7 +3,7 @@ id: TLS-171
 team: tools
 owner_team: engineering
 title: A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -48,6 +48,7 @@ for another commit than the one named, and `ticket.py check` lists closed ticket
 - The existing tests pass unchanged.
 
 ## Decided
+2026-12-30: complete. Reviewed (accept, by a reviewer that built none of it) and checked by QA (ready for 7a8f0f60). On the audit's branch as 7a8f0f60; not yet on `dev`. Follow-up: DOC-027.
 
 
 ## Log
@@ -69,3 +70,6 @@ for another commit than the one named, and `ticket.py check` lists closed ticket
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 7a8f0f604d22e34507528d636544e16de0471ed1: QA of 7a8f0f60: Accepted-when holds. 55 tests pass, the 9 new ones fail on the old script, check gives 373 tickets and 0 faults and lists TLS-126. In a made-up repository every refusal tried held: fix, not-ready, other files, HEAD, a branch, an unknown commit, imitated lines. The verdict lines of the four tickets in review have the README's form and count for c05b689b.
+- 2026-12-30, orchestrator: The verdict line above is QA's own: one agent that built and reviewed none of this batch read its three merged tickets in a checkout of its own at `c05b689b`, ran each ticket's tests on the old script and on the new one, and tried cases of its own in made-up folders. Its note on the reviewer's role file ('accept with fixes', a verdict the tool has no word for) is DOC-027. Its answer on the guarded script: `move` only gains refusals, the count line and the exit code of `check` are unchanged and its notes go to stderr (`pre_push.judge` on `tickets`: passed); the tests only gained lines; `reference.py`'s pin of `move` was set again because `move` changed.
+- 2026-12-30, orchestrator: review to complete. Reviewed (accept, by a reviewer that built none of it) and checked by QA (ready for 7a8f0f60). On the audit's branch as 7a8f0f60; not yet on `dev`. Follow-up: DOC-027.
