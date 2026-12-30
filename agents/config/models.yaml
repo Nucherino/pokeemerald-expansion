@@ -99,14 +99,16 @@ no_role_file:
     started_by: the orchestrator
 # Where a script carries a model and an effort of its own. check_config.py reads each file and compares.
 launchers:
+  # batch.sh starts nothing when MODEL or STARTERS is not named: haiku is the seat's model, which the check above wants
+  # here and in the script's line, and never a default. high is its own default when EFFORT is not named.
   agents/players/batch.sh:
     seat: player-experience.player
     model: haiku
     effort: high
   agents/players/playthrough.py:
     seat: player-experience.player
-    model: sonnet           # its own default when it is run by hand without --model; rounds are started through batch.sh
-    effort: low
+    model: none             # it has no model of its own: run by hand without --model it starts nothing. Rounds are started through batch.sh
+    effort: low             # its own default when it is run by hand without --effort
   agents/players/interview.py:
     seat: player-experience.interviewer
     model: haiku

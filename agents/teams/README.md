@@ -62,8 +62,10 @@ a link (a tracked link in or in place of a `.claude/` folder is a fault of its o
 YAML escapes, a tag, an anchor or `?`; without the PyYAML package, some rarer forms that only YAML's reader knows
 are not found. Nor does the check see a model typed
 on a command line, put into a job, given at an agent's start or held in a user's own settings, commands or skills.
-`playthrough.py` run by hand keeps a default of its own (Sonnet at low effort); rounds are started through
-`batch.sh`. Claude Code reads the role files when a
+Run by hand, neither `playthrough.py` nor `batch.sh` has a default model: a start names it. The effort, unless
+named, is low in `playthrough.py` and high in `batch.sh`. For `playthrough.py`, `models.yaml` says `none`; for
+`batch.sh` it says the seat's own model, which `check_config.py` wants there and which never reaches the launcher.
+Rounds are started through `batch.sh`. Claude Code reads the role files when a
 session starts; in a session that began before a role file existed, start a general-purpose agent with the file's
 text as its brief and the seat's model and effort (a session that began before a file changed gives them at the
 start too).

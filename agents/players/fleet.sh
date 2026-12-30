@@ -2,7 +2,7 @@
 # One machine of a fleet (each a cloud session on its own branch). TYPES="FIRE WATER": this machine's share.
 #   agents/players/fleet.sh check TYPES="FIRE WATER"   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
 #                                                      ends with a failure when either of the two did
-#   agents/players/fleet.sh play JOB=ID                the games of one authorized job, until STOP_AT; backups are pushed every 15 minutes without the session
+#   agents/players/fleet.sh play JOB=ID                the games of one authorized job, until its STOP_AT (0: to their end); a game that has used its GAME_KTOKENS gets no further session, so its last one can end over them; backups are pushed every 15 minutes without the session
 #                                                      ends with batch.sh's failure, and with 4 when its launcher is not running after the wait
 # play starts paid players. The project's settings (`.claude/settings.json`) let no command run without a question, but
 # a session whose own mode does not ask can still run this line, so its own check of an authorized job stays the gate.
@@ -11,7 +11,7 @@
 # owner's dated yes, this machine's branch, this commit, this ROM, every value checked) and what that check cannot
 # hold. Without such a job it starts nothing.
 # check takes its settings as NAME=value words after the mode (or the environment), these names only: TYPES TAG MODEL
-# EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES. Any other ends it with 2.
+# EFFORT LEVELS STARTERS J STOP_AT GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES. Any other ends it with 2.
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
 # INTERVIEW=1: one interviewer a machine asks the running players about bosses, party and fun (interview.py).
 # The session that started the fleet collects both: git fetch, checkout of saved_runs and results/fleet, backup.py restore, --report.
@@ -19,7 +19,7 @@ cd "$(dirname "$0")/../.." || exit 1
 mode=$1; [ $# -gt 0 ] && shift
 if [ "$mode" = play ]; then
     case "$#$1" in 1JOB=?*) ;; *) echo "no players: the play line is 'agents/players/fleet.sh play JOB=ID' and nothing else"; exit 2 ;; esac
-    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES EVERY  # EVERY: interview.py's
+    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES EVERY  # EVERY: interview.py's
     # -I: Python loads no module from this folder or the environment
     settings=$(python3 -I agents/orchestrator/job_auth.py play "${1#JOB=}") || { printf '%s\n' "${settings:-no players: job_auth.py failed}"; exit 3; }
     while IFS= read -r word; do export "$word"; done <<SETTINGS
@@ -29,8 +29,8 @@ SETTINGS
 fi
 for word in "$@"; do
     case "$word" in
-    TYPES=*|TAG=*|MODEL=*|EFFORT=*|LEVELS=*|STARTERS=*|J=*|STOP_AT=*|HOLD_FIVE=*|HOLD_WEEK=*|TRAVEL=*|INTERVIEW=*|BOSSES=*) ;;
-    *=*) echo "unknown name in $word. It takes: TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES"; exit 2 ;;
+    TYPES=*|TAG=*|MODEL=*|EFFORT=*|LEVELS=*|STARTERS=*|J=*|STOP_AT=*|GAME_KTOKENS=*|HOLD_FIVE=*|HOLD_WEEK=*|TRAVEL=*|INTERVIEW=*|BOSSES=*) ;;
+    *=*) echo "unknown name in $word. It takes: TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES"; exit 2 ;;
     *) echo "not NAME=value: $word"; exit 1 ;;
     esac
 done
@@ -47,7 +47,7 @@ check)
     tail -n 5 "agents/results/fleet/story-$name.txt"; wc -l "agents/results/fleet/sim-$name.csv" || failed=1
     exit $failed ;;
 play)
-    export STOP_AT="${STOP_AT:-0}"  # every other setting is the job's: job_auth.py lets none of them fall to a default
+    # Every setting is the job's: job_auth.py lets none of them fall to a default.
     mkdir -p agents/results
     sh agents/players/batch.sh || exit $?  # no batch: nothing is started beside it
     sleep 5

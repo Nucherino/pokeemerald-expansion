@@ -520,9 +520,12 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
 
 Players cost tokens: **never start one without the owner's word.**
 
-- `uv run agents/players/playthrough.py FIRE` starts the type's games and resumes them after a crash
-  (`--until 1 --turns 150 --sessions 2` for a trial, `--model haiku --effort high --tag NAME` to name the model,
-  `--report` for the table and the collected reports in `agents/results/agent_reports.md`). `--draw FILE` gives
+- `uv run agents/players/playthrough.py FIRE --model haiku --effort high --starters 0 --tag NAME` starts the
+  type's games and resumes them after a crash. A start typed by hand names the model and the starters, with
+  `--model` and `--starters`, or for `batch.sh` with `MODEL` and `STARTERS` in its environment. A start that lacks
+  one of the two ends with exit code 2 and one line, and starts nothing. `--levels average` plays one kind of
+  player instead of three, and `--until 1 --turns 150 --sessions 2` makes a trial. `--report` is for the table and
+  the collected reports in `agents/results/agent_reports.md`, and needs neither of the two. `--draw FILE` gives
   each game the temper and way of travel a draw names for it: "Who plays what in a fleet", under "A round's
   evidence".
 - A player is shown a picture of every new place, boss, catch and menu, gets the quest log's line, has one of six
@@ -543,6 +546,28 @@ Players cost tokens: **never start one without the owner's word.**
   are). A player's server answers the player and goes on. A count that cannot be written is given up at the first
   refusal. The numbers are above `claim_folder()` in `agents/mcp/mcp_server.py`. Not limited: how often someone
   starts a process that asks once and ends.
+- One launcher and one player session a game, in one checkout. The launcher holds a lock on
+  `agents/runs/NAME.sessions/lock` while it plays the game. Another launcher skips that game with one line and
+  starts no session of it. The report it writes after its other games, `agents/results/playthrough_runs.csv` among
+  it, lacks that game until the holder reports or someone runs `--report`. A launcher that dies frees the lock.
+  Its player session can play on: `NAME.sessions/player` says which process that is, and while it lives the next
+  launcher skips the game too. When neither lives, the next launcher plays the game, and no file has to be
+  removed. A tool server or an emulator that outlives its session does not hold the game: the next session starts,
+  and is refused the run folder while it is in use ("One game a run folder"). The launcher needs Linux's `/proc`:
+  without it no player starts.
+- A bound for one game: `--game-ktokens N` (`GAME_KTOKENS=N` for `batch.sh`), 1 to 20000 thousand weighted tokens,
+  counted as the report's `ktokens` counts them. A job must name one; a start by hand has one only when it is
+  named. No further session starts once the game's sessions have used it, so a game can end over it by its last
+  session (`--turns`, 40 unless named; no token count ends a session). A game that had begun is then `spent`, and
+  its saves and notes stay (one that no session ever began stays `new`). A `spent` game goes on only when a person
+  sets `state` in its `status.json` to `playing` and starts it with a higher bound, or by hand without one.
+  What a game has used is kept in its `status.json` (`used_tokens`, in single tokens), which `backup.py` saves and
+  restores, so a prune or a restore on another machine does not begin the bound again. That number can be lost: a
+  `status.json` cut short leaves only the logs on the machine to count, and a game saved without `game.sav` is not
+  restored, so on another machine it counts from 0. A game last played before Dec 30, 2026 has no such number and
+  counts from the logs the machine holds, which a prune may have dropped. The sessions of a player that picked
+  another type and was started over count too. An interviewer's tokens do not. Both rules are tried with stand-ins
+  only: no player has played under a bound or beside a second launcher (Dec 30).
 - `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
   run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
   (`--new`: only what no earlier sheet showed).
@@ -555,10 +580,11 @@ Players cost tokens: **never start one without the owner's word.**
   `python3 agents/players/moves.py 'r4?'` writes `moves_r4.md` (the moves used, from the sessions in `agents/runs`).
 - `agents/players/fleet.sh check TYPES="FIRE WATER"` runs one machine's story check and short boss simulation, and ends
   with a failure when either of them did.
-- Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `STARTERS`, `LEVELS`, `TYPES`, `STOP_AT`;
-  `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far trips; an explorer's flies only where the way it
-  would walk passes no trainer left to beat, and else walks past them and beats them (to a Pokémon Center either of them
-  flies where that is shorter, as `heal` does); `mixed` gives half the games each, by type and starter).
+- Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `MODEL`, `STARTERS`, `LEVELS`, `TYPES`,
+  `STOP_AT`, `GAME_KTOKENS`; `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far trips; an
+  explorer's flies only where the way it would walk passes no trainer left to beat, and else walks past them and
+  beats them (to a Pokémon Center either of them flies where that is shorter, as `heal` does); `mixed` gives half
+  the games each, by type and starter).
   A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play JOB=ID`.
   `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30, which ended a rule of Dec
   28 for this line; `python3 agents/orchestrator/check_config.py` holds the file to it, and fails on some
@@ -571,9 +597,10 @@ Players cost tokens: **never start one without the owner's word.**
   are those of the job as the branch `dev` has it on GitHub in `agents/orchestrator/authorized_jobs.json` (this
   checkout's own copy of the list is not read). A job starts players only with the owner's dated yes and its words,
   until the end of its last day (UTC, a week after the yes at most), on the one branch it names, on the job's commit
-  and ROM, with every setting named and of a known form. `dev` must also record
-  a spending approval that covers both kinds of job that start players, at that moment; the approval of Dec 30
-  covers neither. The branch
+  and ROM, with every setting named and of a known form, among them where its games end (`STOP_AT`: a moment in
+  seconds since 1970, or `0` written out for games that run to their end) and what one game may use
+  (`GAME_KTOKENS`). `dev` must also record a spending approval that covers both kinds of job that start players,
+  at that moment; the approval of Dec 30 covers neither. The branch
   ties a job to a name, not to a machine: a second clone on a branch of that name starts it too. Started again where
   its games are, a job resumes them by their names; a machine that was replaced must put its games back first
   (`backup.py restore`), or it plays them a second time. After a change of the sources or after its last day a job
@@ -581,7 +608,7 @@ Players cost tokens: **never start one without the owner's word.**
   `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. The list is empty:
   nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which is what GitHub's
   branch rules are for (the owner's setting). `fleet.sh check` takes its settings as `NAME=value` words, the
-  thirteen names its header lists only.
+  fourteen names its header lists only.
   What this does not hold, said in `job_auth.py` too: the play line runs whatever `fleet.sh` the checkout has,
   so a session that may change files without a question can change the script or the check; and `batch.sh` and
   `playthrough.py` still start players for whoever runs them by hand. Those are held by the session's permission
@@ -596,9 +623,9 @@ Players cost tokens: **never start one without the owner's word.**
   started. The next `plan` prints `TICKET: ID failed 1 times (REASON) and is stopped: open a ticket for it.` The
   orchestrator looks before anything is started again. This holds the queue only: the play line does not read the
   queue, so typed again it can still start an authorized job. Nothing in the repository stops the player sessions
-  that a launcher which died left running: `playthrough.py` ties none of them to the launcher's life, and a job
-  stops only the sessions that "Jobs and locks" names. Not checked: whether the `claude` program then ends by
-  itself.
+  that a launcher which died left running (the next launcher only leaves their games alone until they end):
+  `playthrough.py` ties none of them to the launcher's life, and a job stops only the sessions that "Jobs and
+  locks" names. Not checked: whether the `claude` program then ends by itself.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 
@@ -833,10 +860,10 @@ where they lie (`agents/saved_runs/`, with their rows of `agents/results/playthr
 records (`jobs/ID/record-tryN.json`, as `run_job.py` writes them), and writes `manifest.json`: every game and job,
 each planned one that is missing as missing, and every fact that no file records as the word `unknown`. A game is
 done only when its status says `done` and its four files are there and not empty; a job only when its newest
-record says `done` with exit code 0; anything else (still playing, parked, stuck, cut short) is listed as failed
-with its state. It moves and changes none of the files it reads, but it writes `manifest.json` over the one that is
-there: look at a stored round with `--check`. The stored manifest of `audit-dec30-sim` does not hold the gap line
-that a run now prints for its result files.
+record says `done` with exit code 0; anything else (still playing, parked, stuck, spent, cut short) is listed as
+failed with its state. It moves and changes none of the files it reads, but it writes `manifest.json` over the one
+that is there: look at a stored round with `--check`. The stored manifest of `audit-dec30-sim` does not hold the
+gap line that a run now prints for its result files.
 A commit or a ROM's hash is 40 hex digits, the letters small as git writes them: anything else but `unknown`, in a
 game, a job's newest record or `round.json`, is a fault and is never compared. A round with a planned game or job
 missing is never `comparable: yes`. A run of the round that `playthrough_runs.csv` names more than once is a fault

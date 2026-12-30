@@ -24,8 +24,10 @@ players only when all of this holds:
   the job's commit, as git sees it, with nothing changed and nothing new in them;
 - the built ROM has the job's sha1;
 - every setting has a name and a value this file knows (RULES), with no type, temper or starter twice, the settings
-  that decide what a game costs are all there (REQUIRED), and types x tempers x starters is the number of games the
-  job was authorized for.
+  that decide what a game costs are all there (REQUIRED), among them where the games end (STOP_AT, 0 written out for
+  games that run to their end) and how many thousand weighted tokens one game may use (GAME_KTOKENS: no further
+  session starts once they are used, so a game can end over it by its last session), and types x tempers x starters is
+  the number of games the job was authorized for.
 
 By rule only the orchestrator writes that list, on the owner's word (`scheduler.py authorize`, which refuses
 without the recorded spending approval), and pushes it to `dev`. Whoever can push to `dev` can write a job and the
@@ -70,13 +72,16 @@ RULES = {
     "LEVELS": r"(?:novice|average|expert)(?: (?:novice|average|expert))*",
     "STARTERS": r"[012](?: [012])*",
     "J": r"[1-4]",
-    "STOP_AT": r"[0-9]{1,10}",
+    "STOP_AT": r"0|[1-9][0-9]{9}",  # seconds since 1970, or 0: no moment, the games run to their end. Said either way
+    # 1 to 20000: about twice the dearest game of rounds 1 to 4 (9,442 in agents/results/playthrough_runs.csv); more bounds nothing
+    "GAME_KTOKENS": r"[1-9][0-9]{0,3}|1[0-9]{4}|20000",
     "HOLD_FIVE": r"0(?:\.[0-9]{1,2})?|1(?:\.0{1,2})?",
     "HOLD_WEEK": r"0(?:\.[0-9]{1,2})?|1(?:\.0{1,2})?",
     "TRAVEL": r"flyer|explorer|mixed",
     "INTERVIEW": r"[01]",
 }
-REQUIRED = ["TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "HOLD_FIVE", "HOLD_WEEK", "TRAVEL", "INTERVIEW"]
+REQUIRED = ["TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "STOP_AT", "GAME_KTOKENS", "HOLD_FIVE", "HOLD_WEEK", "TRAVEL",
+            "INTERVIEW"]
 SHA = r"[0-9a-f]{40}"
 DATE = r"20\d\d-\d\d-\d\d"
 TIME = DATE + r"T\d\d:\d\d:\d\dZ"

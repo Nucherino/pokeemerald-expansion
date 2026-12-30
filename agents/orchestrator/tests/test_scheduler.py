@@ -1323,7 +1323,7 @@ class CommandLine(unittest.TestCase):
 class Authorize(unittest.TestCase):
     """The word that writes a play job for `fleet.sh play JOB=ID`."""
     SETTINGS = ["TYPES=FIRE WATER", "TAG=r6", "MODEL=sonnet", "EFFORT=medium", "LEVELS=average", "STARTERS=0 1 2", "J=3", "HOLD_FIVE=0.9", "HOLD_WEEK=0.8",
-                "TRAVEL=mixed", "INTERVIEW=1"]
+                "TRAVEL=mixed", "INTERVIEW=1", "STOP_AT=0", "GAME_KTOKENS=9000"]
 
     def setUp(self) -> None:
         folder = tempfile.TemporaryDirectory()

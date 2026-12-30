@@ -9,6 +9,7 @@ stood in for."""
 import argparse
 import ast
 import contextlib
+import csv
 import datetime
 import errno
 import fcntl
@@ -103,10 +104,11 @@ class CheckSets(Folder):
 
 
 class Fleet(Folder):
-    NAMES = ("TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "STOP_AT", "HOLD_FIVE", "HOLD_WEEK",
+    NAMES = ("TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "STOP_AT", "GAME_KTOKENS", "HOLD_FIVE", "HOLD_WEEK",
              "TRAVEL", "INTERVIEW", "BOSSES")  # the settings a fleet line may set, as `fleet.sh` lists them
     SETTINGS = {"TYPES": "FIRE WATER", "TAG": "r6", "MODEL": "haiku", "EFFORT": "high", "LEVELS": "average",
-                "STARTERS": "0 1 2", "J": "3", "HOLD_FIVE": "0.85", "HOLD_WEEK": "0.80", "TRAVEL": "mixed", "INTERVIEW": "1"}
+                "STARTERS": "0 1 2", "J": "3", "STOP_AT": "4070908800", "GAME_KTOKENS": "9000", "HOLD_FIVE": "0.85",
+                "HOLD_WEEK": "0.80", "TRAVEL": "mixed", "INTERVIEW": "1"}
 
     BASICS = ("sh", "dirname", "tr", "mkdir", "env", "cat", "tail", "wc", "ps", "grep", "mv", "git", "python3")
 
@@ -233,7 +235,7 @@ class Fleet(Folder):
         self.assertNotIn("EVERY=", (self.root / "given").read_text())
         self.assertIn("the games", done.stdout)  # the log's last lines: the script's own end
         given = dict(line.split("=", 1) for line in (self.root / "given").read_text().splitlines() if "=" in line)
-        self.assertEqual({name: given.get(name) for name in self.NAMES}, {**self.SETTINGS, "STOP_AT": "0", "BOSSES": None})
+        self.assertEqual({name: given.get(name) for name in self.NAMES}, {**self.SETTINGS, "BOSSES": None})
         self.assertEqual(sorted(self.started.read_text().splitlines()),
                          ["batch", "nohup sh agents/players/keep.sh", "nohup uv run agents/players/interview.py"])
 
@@ -272,7 +274,7 @@ class Fleet(Folder):
         results, noted = self.root / "agents/results", self.root / "launchers"
         results.mkdir(parents=True)
         for tag in ({"TAG": "r6a"}, {"TAG": "r6b"}, {}):
-            done = self.fleet(script=batch, **tag)
+            done = self.fleet(script=batch, MODEL="haiku", STARTERS="0", **tag)
             self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
         for _ in range(500):  # the launchers' stand-ins run beside the script
             if noted.exists() and len(noted.read_text().splitlines()) == 3:
@@ -306,7 +308,7 @@ class Fleet(Folder):
                     if lines:
                         break
                     time.sleep(0.01)
-                self.assertEqual(lines, [launcher + "FIRE WATER --levels average --starters 0 1 2 -j 3 --model haiku --effort high --tag r6"])
+                self.assertEqual(lines, [launcher + "FIRE WATER --levels average --starters 0 1 2 -j 3 --game-ktokens 9000 --model haiku --effort high --tag r6"])
 
     def test_play_a_job_that_may_not_start(self) -> None:
         tomorrow = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)).strftime("%Y-%m-%d")
@@ -348,6 +350,32 @@ class Fleet(Folder):
                 self.authorize(**changes)
                 self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, why)
                 self.assertTrue(self.fleet("play", "JOB=r6-fire").stdout.startswith("no players for job 'r6-fire': "))
+
+    def test_a_job_says_where_its_games_end_and_what_one_may_use(self) -> None:
+        """STOP_AT and GAME_KTOKENS: named by the job, or no players. The environment's do not stand in for them."""
+        without = lambda *names: {name: value for name, value in self.SETTINGS.items() if name not in names}  # noqa: E731
+        open_, not_one = "it leaves open what decides the cost of its games: ", "is not a value"
+        for settings, why in ((without("STOP_AT"), open_ + "STOP_AT"), (without("GAME_KTOKENS"), open_ + "GAME_KTOKENS"),
+                              (without("STOP_AT", "GAME_KTOKENS"), open_ + "STOP_AT GAME_KTOKENS"),
+                              *(({**self.SETTINGS, "GAME_KTOKENS": value}, f"its GAME_KTOKENS {not_one}")
+                                for value in ("0", "", "-5", "many", "09", "1.5", "1e3", "20001", "99999", "100000", "5 --budget", "5\n", 9000)),
+                              *(({**self.SETTINGS, "STOP_AT": value}, f"its STOP_AT {not_one}")
+                                for value in ("", "00", "77", "-1", "never", "4070908800000", 0)),
+                              ({**self.SETTINGS, "STOP_AT": "0", "GAME_KTOKENS": "1"}, None), ({**self.SETTINGS, "GAME_KTOKENS": "20000"}, None)):
+            with self.subTest(settings=settings):
+                for left in ("origin.git", ".git"):
+                    shutil.rmtree(self.root / left, ignore_errors=True)
+                self.authorize(settings=settings)
+                done = self.fleet("play", "JOB=r6-fire", STOP_AT="0", GAME_KTOKENS="9000")
+                if why:
+                    self.assert_no_players(done, 3, why)
+                    continue
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                given = (self.root / "given").read_text().splitlines()
+                for name in ("STOP_AT", "GAME_KTOKENS"):
+                    self.assertIn(f"{name}={settings[name]}", given)
+                self.started.unlink()
+                shutil.rmtree(self.root / "agents/results")
 
     def test_play_without_the_spending_approval_on_dev(self) -> None:
         """An authorized job starts no players while `dev` does not record the owner's spending approval in full."""
@@ -423,7 +451,7 @@ class Fleet(Folder):
 class Batch(Folder):
     def test_a_setting_brings_no_option(self) -> None:
         script = copy("agents/players/batch.sh", self.root)
-        write(self.root / "bin/setsid", f'#!/bin/sh\necho "$*" > "{self.root}/started"\n')
+        write(self.root / "bin/setsid", f'#!/bin/sh\necho "$*" > "{self.root}/words"\nmv "{self.root}/words" "{self.root}/started"\n')
         write(self.root / "bin/pgrep", "#!/bin/sh\nexit 1\n")
         for name in ("setsid", "pgrep"):
             (self.root / "bin" / name).chmod(0o755)
@@ -447,11 +475,48 @@ class Batch(Folder):
         self.assertEqual((self.root / "started").read_text().strip(),
                          "nohup uv run agents/players/playthrough.py FIRE WATER --levels average --starters 0 1 2 -j 3 "
                          "--model claude-haiku-5-5 --effort high --tag r6")
+        (self.root / "started").unlink()
+        for value in ("0", "", "-5", "many", "5 6", "5 --budget", "09", "20001", "1000000"):
+            with self.subTest(GAME_KTOKENS=value):
+                done = run(GAME_KTOKENS=value)
+                self.assertEqual((done.returncode, len(done.stdout.splitlines())), (2, 1), done.stdout + done.stderr)
+                self.assertRegex(done.stdout, "not a number from 1 to 20000 in GAME_KTOKENS|not a plain word in a setting")
+                self.assertFalse((self.root / "started").exists())
+        self.assertEqual(run(GAME_KTOKENS="9000", MODEL="haiku", STARTERS="0").returncode, 0)
+        for _ in range(200):
+            if (self.root / "started").exists():
+                break
+            time.sleep(0.01)
+        self.assertEqual((self.root / "started").read_text().strip(), "nohup uv run agents/players/playthrough.py ALL --levels average "
+                         "--starters 0 -j 4 --game-ktokens 9000 --model haiku --effort high --tag high")
+
+    def test_a_start_by_hand_names_the_model_and_the_starters(self) -> None:
+        script = copy("agents/players/batch.sh", self.root)
+        write(self.root / "a.json", "{}")
+        for name in ("setsid", "uv", "pgrep", "nohup"):  # nothing at all is started, not even to look or to check a draw
+            write(self.root / "bin" / name, f'#!/bin/sh\necho "{name} $*" >> "{self.root}/started"\nexit 1\n')
+            (self.root / "bin" / name).chmod(0o755)
+        (self.root / "agents/results").mkdir(parents=True)
+        env = {name: value for name, value in os.environ.items() if name not in (*Fleet.NAMES, "DRAW")}
+        env["PATH"] = f"{self.root / 'bin'}:{os.environ['PATH']}"
+        for given, named in (({}, "MODEL and STARTERS"), ({"MODEL": "haiku"}, "STARTERS"), ({"STARTERS": "0 1 2"}, "MODEL"),
+                             ({"MODEL": "", "STARTERS": "0"}, "MODEL"), ({"MODEL": "none", "STARTERS": "0"}, "MODEL"),
+                             ({"MODEL": "haiku", "STARTERS": " "}, "STARTERS")):
+            for words in ((), ("DRAW=a.json",)):
+                with self.subTest(given=given, words=words):
+                    done = subprocess.run(["sh", script, *words], capture_output=True, text=True, timeout=30, env={**env, "TYPES": "FIRE", **given})
+                    self.assertEqual((done.returncode, done.stdout, done.stderr),
+                                     (2, f"batch.sh: a start must name {named}: there is no default\n", ""))
+                    self.assertFalse((self.root / "started").exists())
+                    self.assertEqual(list((self.root / "agents/results").iterdir()), [])  # no log, no process id
+
 
 # In place of `claude`: a player whose session does to the run's folder what the game's tools would (a new game empties
 # it and copies the ROM; status.json is read, gone on with and written whole). It notes in `players` what it was given.
+# PLAYER_KTOKENS: what its session costs, in thousand weighted tokens. PLAYER_TYPE: the type it picks. PLAYER_WAITS: it
+# goes on only once a file `go` is there. PLAYER_SAYS: a line of its session's log. PLAYER_ENDS=unbegun: it never starts the game.
 PLAYER = """#!{python}
-import json, os, shutil, sys
+import json, os, shutil, sys, time
 from pathlib import Path
 word = lambda option: sys.argv[sys.argv.index(option) + 1]
 server = json.loads(word("--mcp-config"))["mcpServers"]["gba"]
@@ -459,6 +524,15 @@ env, root = server["env"], Path(server["args"][-1]).parents[2]
 run = root / "agents/runs" / env["PLAY_RUN"]
 with open(root / "players", "a") as log:
     log.write(json.dumps({{"run": run.name, "system": word("--system-prompt"), "travel": env["PLAY_TRAVEL"]}}) + "\\n")
+if os.environ.get("PLAYER_KTOKENS"):  # a token written counts five
+    print(json.dumps({{"type": "result", "usage": {{"output_tokens": 200 * int(os.environ["PLAYER_KTOKENS"])}}}}), flush=True)
+print(os.environ.get("PLAYER_SAYS", ""), flush=True)
+for _ in range(3000 if os.environ.get("PLAYER_WAITS") else 0):
+    if (root / "go").exists():
+        break
+    time.sleep(0.02)
+if os.environ.get("PLAYER_ENDS") == "unbegun":
+    sys.exit()
 if not (run / "game.gba").exists():
     shutil.rmtree(run, ignore_errors=True)
     run.mkdir(parents=True)
@@ -469,7 +543,7 @@ if not (run / "game.gba").exists():
 status = run / "status.json"
 said = json.loads(status.read_text()) if status.exists() else {{"state": "playing", "badges": 0, "trainers": 0,
                                                                "playtime": 0, "progress_at": 0, "losses": {{}}}}
-said.update(playtime=said["playtime"] + 100, type=run.name.split("-")[0].upper(), state=os.environ.get("PLAYER_ENDS", "playing"))
+said.update(playtime=said["playtime"] + 100, type=os.environ.get("PLAYER_TYPE") or run.name.split("-")[0].upper(), state=os.environ.get("PLAYER_ENDS", "playing"))
 status.write_text(json.dumps(said))
 """
 # The launcher, with its 30-second looks at a running session made short.
@@ -503,13 +577,19 @@ class Launcher(Folder):
         self.types = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "app/data/maps/Route101/scripts.inc").read_text())
 
     def launch(self, *words: str, **environment: str) -> subprocess.CompletedProcess:
+        """A start as a person types it, with the model and the starters it must name; `words` may name others."""
+        return self.typed("--model", "sonnet", "--starters", "0", "1", "2", "--levels", "average", "-j", "1", *words, **environment)
+
+    def typed(self, *words: str, wait: bool = True, **environment: str) -> subprocess.CompletedProcess | subprocess.Popen:
         # nothing of this machine's environment, and a PATH on which the only `claude` is the stand-in
         env = {"PATH": f"{self.root / 'bin'}:/usr/bin:/bin", "HOME": str(self.root / "home"),
                "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1", **environment}
         self.assertEqual(shutil.which("claude", path=env["PATH"]), str(self.root / "bin/claude"))
+        command = [sys.executable, "-c", SOON, str(self.root / "agents/players/playthrough.py"), *words]
+        if not wait:
+            return subprocess.Popen(command, cwd=self.root, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         (self.root / "players").unlink(missing_ok=True)
-        return subprocess.run([sys.executable, "-c", SOON, str(self.root / "agents/players/playthrough.py"), "--levels", "average",
-                               "-j", "1", *words], cwd=self.root, env=env, capture_output=True, text=True, timeout=120)
+        return subprocess.run(command, cwd=self.root, env=env, capture_output=True, text=True, timeout=120)
 
     def one_game(self, *words: str, sessions: int = 1, **environment: str) -> dict:
         """The status.json of fire-average-0-r9a after a launch."""
@@ -612,7 +692,8 @@ class Launcher(Folder):
             write(self.root / "bin" / name, "#!/bin/sh\n" + script)
             (self.root / "bin" / name).chmod(0o755)
         (self.root / "agents/results").mkdir(parents=True, exist_ok=True)
-        env = {"PATH": f"{self.root / 'bin'}:/usr/bin:/bin", "HOME": str(self.root / "home"), "TYPES": "FIRE"}
+        env = {"PATH": f"{self.root / 'bin'}:/usr/bin:/bin", "HOME": str(self.root / "home"), "TYPES": "FIRE",
+               "MODEL": "haiku", "STARTERS": "0"}
         for name in ("uv", "setsid", "pgrep", "claude"):
             self.assertEqual(shutil.which(name, path=env["PATH"]), str(self.root / "bin" / name))
         return subprocess.run(["sh", self.root / "agents/players/batch.sh", *words], cwd=self.root, env=env,
@@ -695,6 +776,211 @@ class Launcher(Folder):
         self.assertRegex(said["ended"], self.MOMENT)
         self.assertEqual(json.loads((self.root / "agents/saved_runs/fire-average-0-r9a/status.json").read_text()), said)
 
+    def logs(self) -> int:
+        return len(list((self.root / "agents/runs/fire-average-0-r9a.sessions").glob("session-*.json")))
+
+    def test_a_game_at_its_bound_gets_no_further_session(self) -> None:
+        folder, saved = self.root / "agents/runs/fire-average-0-r9a", self.root / "agents/saved_runs/fire-average-0-r9a"
+        for each, sessions in ((49, 3), (50, 2), (51, 2), (400, 1)):  # under, at, over the bound; one session above it
+            with self.subTest(each=each):
+                shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                said = self.one_game("--game-ktokens", "100", sessions=20, PLAYER_KTOKENS=str(each))
+                self.assertEqual((self.logs(), said["state"]), (sessions, "spent"))
+                self.assertEqual(said["why"], f"its sessions used {each * sessions} thousand weighted tokens, and one game may use 100")
+                self.assertRegex(said["ended"], self.MOMENT)
+                self.assertEqual(((folder / "game.sav").read_text(), (folder / "journal.md").read_text()), ("a save", "a note\n"))
+                self.assertEqual(json.loads((saved / "status.json").read_text()), said)
+        with open(self.root / "agents/results/playthrough_runs.csv") as table:
+            self.assertEqual([(row["state"], row["ktokens"]) for row in csv.DictReader(table)], [("spent", "400")])
+        self.assertEqual(self.one_game("--game-ktokens", "9000", sessions=20), said)  # over until a person says otherwise
+        self.assertEqual(self.started(), {})
+        said["state"] = "playing"
+        write(folder / "status.json", json.dumps(said))
+        self.assertEqual(self.one_game("--game-ktokens", "400", sessions=20)["state"], "spent")  # and then its bound still holds
+        self.assertEqual(self.started(), {})
+        write(folder / "status.json", json.dumps(said))
+        self.assertEqual(self.one_game("--game-ktokens", "401", sessions=20, PLAYER_KTOKENS="1")["state"], "spent")
+        self.assertEqual(self.logs(), 2)
+
+    def test_a_game_that_ends_in_its_last_session_is_done_not_spent(self) -> None:
+        said = self.one_game("--game-ktokens", "100", sessions=20, PLAYER_KTOKENS="400", PLAYER_ENDS="done")
+        self.assertEqual((said["state"], "why" in said, self.logs()), ("done", False, 1))
+
+    def test_a_game_begun_again_does_not_begin_its_bound_again(self) -> None:
+        """A player that picks another type is started over: what its sessions cost still counts."""
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", PLAYER_KTOKENS="40", PLAYER_TYPE="WATER")
+        self.assertEqual((done.returncode, self.logs()), (0, 3), done.stdout + done.stderr)
+        self.assertEqual(done.stdout.count("picked WATER, not FIRE; starting over"), 3)
+        self.assertIn("no further session, 120 of its 100 thousand weighted tokens are used", done.stdout)
+
+    def test_a_bound_that_is_none_is_refused(self) -> None:
+        for value in ("0", "", "-5", "many", "09", "1.5", "20001"):
+            with self.subTest(value=value):
+                done = self.launch("FIRE", f"--game-ktokens={value}")
+                self.assertEqual(done.returncode, 2, done.stdout + done.stderr)
+                self.assertIn("is not a whole number from 1 to 20000", done.stderr)
+                self.assertFalse((self.root / "players").exists())
+
+    def player_gone(self) -> None:
+        """Waits until the game's last player has ended (Z: nobody has collected it yet)."""
+        player = (self.root / "agents/runs/fire-average-0-r9a.sessions/player").read_text().split()[0]
+        for _ in range(1000):
+            if subprocess.run(["ps", "-o", "stat=", "-p", player], capture_output=True, text=True).stdout.strip()[:1] in ("", "Z"):
+                return
+            time.sleep(0.02)
+        self.fail("the stand-in for the player still runs")
+
+    def test_a_player_that_outlives_its_launcher_is_not_paid_twice(self) -> None:
+        """kill -9 of a launcher whose player plays on: the next launchers leave the game alone until that player has
+        ended, and then play it with no file removed. What the player used meanwhile counts."""
+        players, sessions = self.root / "players", self.root / "agents/runs/fire-average-0-r9a.sessions"
+        words = ("FIRE", "--model", "sonnet", "--levels", "average", "--tag", "r9a", "--starters", "0", "--game-ktokens", "100")
+        first = self.typed(*words, "--sessions", "1", wait=False, PLAYER_WAITS="1", PLAYER_KTOKENS="60")
+        try:
+            for _ in range(1000):
+                if players.exists() and players.read_text().endswith("\n"):
+                    break
+                time.sleep(0.02)
+            self.assertEqual(list(self.started()), ["fire-average-0-r9a"])
+            first.kill()  # -9
+            first.wait(30)
+            for launcher in ("second", "third"):
+                with self.subTest(launcher=launcher):
+                    done = self.typed(*words, "--sessions", "9")
+                    self.assertEqual((done.returncode, done.stderr), (0, ""))
+                    self.assertRegex(done.stdout, r"\A\d\d:\d\d fire-average-0-r9a: skipped, a player session whose launcher has ended still plays it\n\Z")
+                    self.assertEqual((self.started(), self.logs()), ({}, 1))
+                    self.assertFalse((self.root / "agents/results").exists())
+        finally:
+            first.kill()
+            first.wait(30)
+            write(self.root / "go", "")  # the player, left alone, ends by itself
+        self.player_gone()
+        done = self.typed(*words, "--sessions", "9", PLAYER_KTOKENS="40")
+        self.assertEqual((done.returncode, list(self.started()), self.logs()), (0, ["fire-average-0-r9a"], 2), done.stdout + done.stderr)
+        self.assertIn("no further session, 100 of its 100 thousand", done.stdout)
+        # a process that lives and is the one written down; then its id with another start, as after the id came round again
+        stat, boot = (sessions / "player").read_text().splitlines()
+        mine = Path("/proc/self/stat").read_text().strip()
+        fields = mine.rpartition(")")[2].split()
+        for case, said, boot_id, plays in (("lives", mine, boot, False), ("another start", mine.replace(f" {fields[19]} ", " 1 "), boot, True),
+                                           ("another boot", mine, "another", True), ("cut short", mine[:9], "", True)):
+            with self.subTest(case=case):
+                shutil.rmtree(self.root / "agents/runs/fire-average-0-r9a")
+                write(sessions / "player", f"{said}\n{boot_id}\n")
+                self.typed(*words[:-2], "--sessions", str(self.logs() + 1))
+                self.assertEqual(bool(self.started()), plays)
+                write(self.root / "agents/runs/fire-average-0-r9a/kept", "")
+
+    def test_no_claude_ends_the_launcher(self) -> None:
+        """As before the session was started through a shell: fleet.sh looks whether the launcher still runs."""
+        (self.root / "bin/claude").unlink()
+        done = subprocess.run([sys.executable, "-c", SOON, str(self.root / "agents/players/playthrough.py"), "FIRE", "--model", "haiku", "--starters", "0"],
+                              cwd=self.root, env={"PATH": str(self.root / "bin"), "HOME": str(self.root / "home")}, capture_output=True, text=True, timeout=60)
+        self.assertEqual(done.returncode, 1, done.stdout)
+        self.assertIn("claude is not installed here", done.stderr)
+
+    def test_the_bound_goes_with_the_game(self) -> None:
+        """What a game has used is in its status.json, which the backup keeps: a prune, a lost folder and a restore on
+        another machine do not begin the bound again, and what it uses there is added."""
+        run, sessions = self.root / "agents/runs/fire-average-0-r9a", self.root / "agents/runs/fire-average-0-r9a.sessions"
+        for name in ("pokeemerald.map", "pokeemerald.elf"):
+            write(self.root / "app" / name, "")
+        write(self.root / "bin/nm", "#!/bin/sh\n")
+        (self.root / "bin/nm").chmod(0o755)
+        env = {**os.environ, "PATH": f"{self.root / 'bin'}:/usr/bin:/bin"}
+        backup = lambda word: subprocess.run([sys.executable, self.root / "agents/players/backup.py", word, "fire-average-0-r9a"],  # noqa: E731
+                                             check=True, env=env, capture_output=True, text=True).stdout
+        said = self.one_game(sessions=2, PLAYER_KTOKENS="30")  # no bound: what it uses is written down all the same
+        self.assertEqual((said["state"], said["used_tokens"]), ("playing", 60000))
+        for machine, used in (("second", 90000), ("third", 120000)):
+            with self.subTest(machine=machine):
+                backup("prune")
+                shutil.rmtree(self.root / "agents/runs")
+                self.assertIn("restored", backup("restore"))
+                self.assertFalse(sessions.exists())
+                said = self.one_game("--game-ktokens", "110", sessions=1, PLAYER_KTOKENS="30")
+                self.assertEqual((said["used_tokens"], said["state"]), (used, "spent" if used > 110000 else "playing"))
+        self.assertIn("its sessions used 120 thousand", said["why"])
+        shutil.rmtree(sessions)  # at its bound, and no log is left
+        write(run / "status.json", json.dumps({**said, "state": "playing"}))
+        self.assertEqual(self.one_game("--game-ktokens", "120", sessions=9)["state"], "spent")
+        self.assertEqual(self.started(), {})
+        # a session whose launcher was killed is in the logs and not yet in the state: it is added, once
+        write(run / "status.json", json.dumps({**said, "state": "playing", "used_tokens": 50000, "used_tokens_here": 0}))
+        write(sessions / "session-1.json", json.dumps({"type": "result", "usage": {"output_tokens": 2000}}))
+        for _ in range(2):
+            self.assertEqual(self.one_game("--game-ktokens", "900", sessions=2, PLAYER_KTOKENS="7")["used_tokens"], 67000)
+
+    def test_a_game_never_begun_and_at_its_bound_is_not_told_to_run_again(self) -> None:
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", PLAYER_KTOKENS="100", PLAYER_ENDS="unbegun")
+        self.assertEqual((done.returncode, self.logs()), (0, 1), done.stdout + done.stderr)
+        self.assertIn("fire-average-0-r9a: new, at its bound, no game begun: this command starts nothing more, it goes on only when a "
+                      "person names a higher bound, or none\n", done.stdout)
+        self.assertNotIn("run the command again", done.stdout)
+        self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100")
+        self.assertEqual(self.started(), {})
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "101", "--sessions", "2")
+        self.assertEqual(len(self.started()), 1)
+        self.assertIn("playing, stopped by the launcher: run the command again to go on", done.stdout)
+
+    def test_a_line_of_a_log_that_is_no_object_is_passed_over(self) -> None:
+        for line in ("7", "null", '"a word"', "[1]", "no JSON"):
+            with self.subTest(line=line):
+                shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                # (a game that begins is also saved by backup.py, which reads the logs in its own way)
+                done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", PLAYER_KTOKENS="50", PLAYER_SAYS=line, PLAYER_ENDS="unbegun")
+                self.assertEqual((done.returncode, self.logs()), (0, 2), done.stdout + done.stderr)
+                self.assertIn("100 of its 100 thousand weighted tokens are used", done.stdout)
+
+    def test_one_game_has_one_launcher(self) -> None:
+        """A second launcher skips the game the first one plays, plays the other one, and reports only that. The first
+        one's lock goes with it when it is killed, although its file stays."""
+        players, lock = self.root / "players", self.root / "agents/runs/fire-average-0-r9a.sessions/lock"
+        words = ("--model", "sonnet", "--levels", "average", "--tag", "r9a", "--sessions", "1")
+        first = self.typed("FIRE", *words, "--starters", "0", wait=False, PLAYER_WAITS="1", PLAYER_KTOKENS="7")
+        try:
+            for _ in range(1000):
+                if players.exists() and players.read_text().endswith("\n"):
+                    break
+                time.sleep(0.02)
+            self.assertEqual(list(self.started()), ["fire-average-0-r9a"])
+            second = self.typed("FIRE", *words[:-1], "9", "--starters", "0")
+            self.assertEqual((second.returncode, second.stderr), (0, ""))
+            self.assertRegex(second.stdout, r"\A\d\d:\d\d fire-average-0-r9a: skipped, another launcher plays it\n\Z")
+            self.assertEqual((self.started(), self.logs()), ({}, 1))
+            self.assertFalse((self.root / "agents/results").exists())  # it played nothing and reports nothing
+            both = self.typed("FIRE", *words, "--starters", "0", "1", PLAYER_ENDS="done")
+            self.assertEqual((both.returncode, list(self.started())), (0, ["fire-average-1-r9a"]), both.stdout + both.stderr)
+            with open(self.root / "agents/results/playthrough_runs.csv") as table:
+                self.assertEqual([row["run"] for row in csv.DictReader(table)], ["fire-average-1-r9a"])
+        finally:
+            first.kill()  # -9
+            first.wait(30)
+            write(self.root / "go", "")  # its player, left alone, ends by itself
+        self.player_gone()
+        self.assertTrue(lock.exists())
+        third = self.typed("FIRE", *words[:-1], "2", "--starters", "0")
+        self.assertEqual((third.returncode, list(self.started()), self.logs()), (0, ["fire-average-0-r9a"], 2), third.stdout + third.stderr)
+
+    def test_a_start_by_hand_names_the_model_and_the_starters(self) -> None:
+        model, starters = ("--model", "haiku"), ("--starters", "0")
+        for words, named in (((), "--model and --starters"), (model, "--starters"), (starters, "--model"),
+                             ((*starters, "--model", ""), "--model"), ((*starters, "--model", "none"), "--model")):
+            with self.subTest(words=words):
+                done = self.typed("FIRE", *words)
+                self.assertEqual((done.returncode, done.stdout, done.stderr),
+                                 (2, "", f"playthrough.py: a start must name {named}: there is no default\n"))
+                for left in ("players", "agents/runs", "agents/results"):
+                    self.assertFalse((self.root / left).exists(), left)
+        done = self.typed("FIRE", "--check-draw", "--levels", "average", "--draw", self.draw()[0])
+        self.assertEqual((done.returncode, done.stdout, done.stderr), (0, "", ""))
+        done = self.typed("--report", "FIRE")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertFalse((self.root / "players").exists())
+        done = self.typed("FIRE", *model, *starters, "--levels", "average", "--sessions", "1")
+        self.assertEqual((done.returncode, list(self.started())), (0, ["fire-average-0"]), done.stdout + done.stderr)
+
     def test_no_path_address_or_id_comes_in_by_the_environment(self) -> None:
         with mock.patch.object(sys, "path", [str(self.root / "agents/players"), *sys.path]), mock.patch.dict(sys.modules):
             sys.modules.pop("backup", None)
@@ -738,7 +1024,7 @@ class BatchDraw(Folder):
         (self.root / "agents/results").mkdir(parents=True)
         write(self.root / "a draw *.json", "{}")
         env = {name: value for name, value in os.environ.items() if name not in (*Fleet.NAMES, "DRAW")}
-        env["PATH"] = f"{self.root / 'bin'}:{os.environ['PATH']}"
+        env.update(PATH=f"{self.root / 'bin'}:{os.environ['PATH']}", MODEL="haiku", STARTERS="0")
         run = lambda *words, **environment: subprocess.run(  # noqa: E731
             ["sh", script, *words], capture_output=True, text=True, timeout=30, env={**env, **environment})
         for word, why in (("DRAW=--report", "not a file in DRAW"), ("DRAW=no-such.json", "no such draw"),

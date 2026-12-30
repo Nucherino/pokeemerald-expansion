@@ -19,9 +19,9 @@ flowchart TD
     AUTH -->|"no: every call today"| NOP(["no players"])
     AUTH -->|"yes"| GO(["players start<br/>CLOSED today"])
 
-    SES -->|"by hand"| HAND[/"batch.sh,<br/>playthrough.py:<br/>no job check"/]
-    P132{{"PROPOSED TLS-132<br/>(proposed): one game has<br/>a bound; a second launcher<br/>does not pay again"}} -.->|"would add"| HAND
+    SES -->|"by hand"| HAND[/"batch.sh,<br/>playthrough.py: no job check;<br/>a model and starters named"/]
     HAND -->|"only the session's<br/>own mode [UNVERIFIED]"| GO
+    GO --> ONE["each game: one launcher,<br/>one player session, no new one<br/>past a named bound (TLS-132)"]
 
     SES -->|"asks or not: its own<br/>mode [UNVERIFIED]"| RJ["run_job.py ID<br/>the queue's command<br/>--slot N or --here"]
     RJ --> HELD{"queued, not<br/>held, this<br/>commit and<br/>ROM? A slot:<br/>on dev, or<br/>commit: any?"}
@@ -38,7 +38,7 @@ flowchart TD
     ROLE["agent from<br/>a role file"] -.-x|"not offered"| START
 
     classDef prop fill:#fff8e1,stroke-dasharray:6 4
-    class P132,P131,P130 prop
+    class P131,P130 prop
 ```
 
 ## How to read it
@@ -69,8 +69,8 @@ without writing: [run the queue's dry run](../how-to/07-run-the-queue-dry-run.md
 `agents/orchestrator/CHECKER.md`) or the orchestrator. Never type the play line to try it: an authorized job
 starts paid players.
 
-**The dashed boxes.** Each one waits, and none is built in this checkout: TLS-130, TLS-131 and TLS-132 are
-`proposed` (the board of Dec 30). There is no other dashed box.
+**The dashed boxes.** Each one waits, and neither is built in this checkout: TLS-130 and TLS-131. There is no
+other dashed box.
 
 **Starting sessions.** What a session is offered was measured, not promised. Every agent also has a shell, and a
 shell can run the `claude` program and the launchers. There a rule holds, not a lock.
@@ -106,13 +106,13 @@ two `fleet.sh play` rules. At `d5928b57` the first printed `approved: false` and
 | settings.json | fleet.sh play | no arrow to run: a dotted cross, the file allows no command | `.claude/settings.json`, `permissions.allow` (empty); `agents/orchestrator/check_config.py`, rule `unasked` |
 | a session | fleet.sh play | types the line | the teams' guide, "What an agent can really do" |
 | fleet.sh play | job_auth.py | asks before it starts anything | `fleet.sh`, the `play` branch |
-| authorized jobs | job_auth.py | read from `dev`, fetched each time | `job_auth.py`, `BRANCH = "dev"` (line 55), `jobs_on_dev` |
+| authorized jobs | job_auth.py | read from `dev`, fetched each time | `job_auth.py`, `BRANCH = "dev"` (line 57), `jobs_on_dev` |
 | spending approval | job_auth.py | checks what it covers (kinds, `until`) and the job's own dated yes and its expiry | `job_auth.py`, `spending_fault`, `play_fault`, `settings_of` (the expiry), `authorized` |
 | job_auth.py | no players | exit code 3 with the reason | `job_auth.py`, `authorized`; `fleet.sh` |
 | job_auth.py | players start | the job's settings, then `batch.sh` | `fleet.sh`, the `play` case |
-| a session | batch.sh, playthrough.py | runs a launcher directly | `job_auth.py`, first lines |
-| PROPOSED TLS-132 | batch.sh, playthrough.py | would add: a bound for a game and no second payment (proposed) | `agents/tickets/open/TLS-132-one-game-has-a-bound-and-a-second-launch.md`; `agents/results/audit-dec30/risks.md`, path 2 |
+| a session | batch.sh, playthrough.py | runs a launcher directly, with a model and starters named | `job_auth.py`, first lines; `batch.sh`; `playthrough.py`, `main` |
 | batch.sh, playthrough.py | players start | no job is checked; only the session's own mode can hold it [UNVERIFIED] | `agents/results/audit-dec30/risks.md`, path 2; `job_auth.py`, first lines |
+| players start | each game | the launcher holds it: one launcher and one living player session in a checkout, and no further session once a named bound is used (a job must name one) | `playthrough.py`, `play`, `player_lives`, `play_on`; `job_auth.py`, `REQUIRED` |
 | a session | run_job.py | runs the queue's command; whether it asks is the mode's [UNVERIFIED] | `run_job.py`, first lines |
 | run_job.py | queued, not held | checks the job first; with `--slot`, a job whose kind does not say `commit: any` runs only on a commit `dev` holds | `run_job.py`, `checked`, `on_reviewed_commit`; `job_auth.py`, `this_checkout` |
 | the queue | queued, not held | `--slot` reads the queue from `dev`; `--here` this checkout's | `run_job.py`, `on_dev`, `main`; `job_auth.py`, `BRANCH = "dev"` |

@@ -1,4 +1,4 @@
-"""Send agents to play the whole game, and pick up where they left off: uv run agents/players/playthrough.py FIRE
+"""Send agents to play the whole game, and pick up where they left off (agents/players/playthrough.py)
 
 One run is one agent playing one save from Prof. Birch's bag to the Hall of Fame, every trainer fought.
 A type has nine runs: three kinds of player (novice, average, expert) with each of the three starters.
@@ -10,7 +10,10 @@ the story's hints come only from `hint` (every use is written down as a place wh
 one of six tempers, and each Badge ends with a review. --plain is the old way: no pictures, hints in every `state`.
 
 AFTER A CRASH, run the same command again. Everything a run needs is in agents/runs/NAME/:
-  status.json    playing, done, stuck or parked (set by hand: left for later); all but playing are skipped
+  status.json    playing, done, stuck, spent (its sessions used the tokens one game may use) or parked (set by hand: left
+                 for later); all but playing are skipped. A spent game keeps its saves and notes: it goes on when its
+                 state is set to playing by hand and the next start names a higher bound, or is typed by hand without one.
+                 Also what its sessions have used so far (used_before()), which goes with the game to another machine
   states/auto.*  snapshots about every 30 seconds of play: the game goes back to the last one
   journal.md     the agent's own notes: the next session reads them first
   battles.csv    every battle so far
@@ -18,21 +21,27 @@ AFTER A CRASH, run the same command again. Everything a run needs is in agents/r
   hints.md       where it was lost and asked for help
   album/         a picture of everything it saw for the first time: `album.py` makes sheets of them to look through
   ../NAME.sessions/session-N.json   each session's tool calls and what it cost
+  ../NAME.sessions/lock             held by the launcher that plays the game; another one skips the game meanwhile
+  ../NAME.sessions/player           the process of its last player session: while it lives no other session starts (player_lives())
 
-  uv run agents/players/playthrough.py FIRE --until 1 --levels average --starters 0   a trial: one run, to badge 1
-  uv run agents/players/playthrough.py FIRE -j 3                                      the nine runs, three at a time
-  uv run agents/players/playthrough.py FIRE --model sonnet --effort medium --tag sonnet   another model: runs named fire-average-0-sonnet
-  uv run agents/players/playthrough.py --report FIRE                                  the table only
-  uv run agents/players/playthrough.py ALL --levels average --draw FILE               temper and travel from a draw
-                                                  (agents/orchestrator/draw.py); a game the draw does not name is refused
+A start names the model and the starters; there is no default for either:
+  uv run agents/players/playthrough.py FIRE --model sonnet --effort medium --starters 0 1 2 --tag sonnet   runs named fire-average-0-sonnet, ...
+Added to such a line:
+  --levels average --until 1   a trial: one kind of player, to badge 1
+  -j 3                         three runs at a time
+  --game-ktokens 9000          no further session of a game that has used 9,000 thousand weighted tokens (cost() counts them)
+  --draw FILE                  temper and travel from a draw (agents/orchestrator/draw.py); a game the draw does not name is refused
+The table only, which needs neither:
+  uv run agents/players/playthrough.py --report FIRE
 A game's status.json also holds its facts, under the names agents/orchestrator/aggregate.py reads: commit, rom_sha1,
-model, effort, temper, slot (SLOT), session_title (SESSION_TITLE), started and, once it is done or stuck, ended.
+model, effort, temper, slot (SLOT), session_title (SESSION_TITLE), started and, once it is done, stuck or spent, ended.
 Results: agents/results/playthrough_runs.csv and playthrough_battles.csv (the second is not in git).
 """
 
 import argparse
 import csv
 import datetime
+import fcntl
 import functools
 import hashlib
 import json
@@ -57,6 +66,8 @@ LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "app/data/maps/Route101/scripts.inc").read_text())  # the type menu's order
 STOP_AT = float(os.environ.get("STOP_AT", 0))  # seconds since 1970: no session starts after this, the runs keep their saves
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
+OVER = ("done", "stuck", "spent", "parked")  # the states in which no session starts
+MOST_KTOKENS = 20000  # the largest --game-ktokens, about twice the dearest game of rounds 1 to 4 (job_auth.py has the same)
 UNKNOWN = "unknown"  # a fact of a game that cannot be known
 # What looks like a session's id: session_… or cse_…, a UUID with or without its dashes, or the long bare form 01….
 SESSION_ID = r"(?i)(session|cse)[_-]\w{6}|[0-9a-f]{8}-[0-9a-f]{4}-|[0-9a-f]{32}|01[0-9a-z]{20}"
@@ -277,6 +288,32 @@ def write_facts(name: str, facts: dict) -> None:
     temporary.replace(path)
 
 
+def player_file(name: str) -> Path:
+    return RUNS / f"{name}.sessions" / "player"
+
+
+# What a player session is started through: the process writes down which one it is (its own line in /proc and this boot
+# of the machine) and then becomes `claude`. So no session runs that is not written down, whenever its launcher dies.
+WRITTEN_DOWN = 'cat "/proc/$$/stat" /proc/sys/kernel/random/boot_id > "$0" && exec "$@"'
+
+
+def which_process(stat: str, boot: str) -> tuple[str, str, str]:
+    """(process id, when it started, this boot): the id alone comes round again. The name, in brackets, may hold spaces."""
+    return stat.split()[0], stat.rpartition(")")[2].split()[19], boot.strip()
+
+
+def player_lives(name: str) -> bool:
+    """Whether the last player session that a launcher started for this game still runs, its launcher dead or not. Only
+    the session itself counts, not a tool server or an emulator that it left behind."""
+    try:
+        written = which_process(*player_file(name).read_text().splitlines())
+        stat = Path("/proc", written[0], "stat").read_text()
+        boot = Path("/proc/sys/kernel/random/boot_id").read_text()
+        return which_process(stat, boot) == written and stat.rpartition(")")[2].split()[0] not in ("Z", "X")  # ended, not yet collected
+    except (OSError, ValueError, IndexError, TypeError):  # none was started, it is gone, or it died before it was `claude`
+        return False
+
+
 def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int, effort: str = "low", plain: bool = False) -> None:
     """One headless Claude Code session. It ends when the agent stops, or here when the game clock stalls."""
     HOME.mkdir(parents=True, exist_ok=True)
@@ -302,13 +339,15 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
         command += ["--max-turns", str(turns)]
     (RUNS / f"{name}.sessions").mkdir(parents=True, exist_ok=True)  # beside the run's folder: a fresh `start` empties that one
     out = RUNS / f"{name}.sessions" / f"session-{number}.json"
+    if not shutil.which("claude"):  # the shell below would only end, and the launcher go on to the next game
+        raise FileNotFoundError("claude is not installed here")
     with open(out, "w") as log:
         # Little thinking: the tools do the planning a turn needs. Haiku always thinks (two thirds of what the ten runs of
         # Dec 17 wrote), and low effort is its minimum. (MAX_THINKING_TOKENS=0, sent until Dec 23, turns thinking off, which the
         # newest models refuse.)
         # The 5-minute cache: a session's turns are seconds apart, and the 1-hour cache a subscription gets by default
         # is priced at 2x a token written against 1.25x.
-        process = subprocess.Popen(command, cwd=HOME, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+        process = subprocess.Popen(["sh", "-c", WRITTEN_DOWN, str(player_file(name)), *command], cwd=HOME, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
                                    env={**os.environ, "CLAUDE_CODE_EFFORT_LEVEL": effort, **CLIENT_ENV})
         clock, moved = status(name)["playtime"], time.monotonic()
         while process.poll() is None:
@@ -316,7 +355,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
             now = status(name)
             if now["playtime"] != clock:
                 clock, moved = now["playtime"], time.monotonic()
-            if now["state"] in ("done", "stuck", "parked") and time.monotonic() - moved > 300 or time.monotonic() - moved > STALL_SECONDS:
+            if now["state"] in OVER and time.monotonic() - moved > 300 or time.monotonic() - moved > STALL_SECONDS:
                 if now["state"] == "playing":  # the game clock stood still for 20 minutes: a hang is a finding
                     with open(folder / "bugs.md", "a") as file:
                         file.write(f"- [(auto) session {number}, {now['badges']} badges] the game clock stood still for {STALL_SECONDS // 60} minutes: a hang or a tool that never came back.\n")
@@ -327,19 +366,79 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
                     process.kill()
 
 
-def play(name: str, kind: str, level: str, starter: int, model: str, until: int, sessions: int, budget: float, turns: int, effort: str = "low", plain: bool = False) -> None:
-    """Sessions one after the other until the run is done or stuck. Two in a row without play time: give up."""
+def play(name: str, *job) -> bool:
+    """One game, by one launcher: the lock is the kernel's, so a launcher that dies frees it, and the file it leaves
+    means nothing. A player session can outlive its launcher: the game waits for that one too, or it would be paid for
+    twice. False: the game is played already, and it was left alone."""
+    path = RUNS / f"{name}.sessions" / "lock"  # not in the run's own folder: the player's first `start` empties that one
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "a") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            print(f"{time.strftime('%H:%M')} {name}: skipped, another launcher plays it", flush=True)
+            return False
+        if player_lives(name):  # under the lock: nobody else starts one meanwhile
+            print(f"{time.strftime('%H:%M')} {name}: skipped, a player session whose launcher has ended still plays it", flush=True)
+            return False
+        play_on(name, *job)
+    return True
+
+
+def used_before(name: str) -> tuple[int, int]:
+    """(weighted tokens this game's sessions have used, those of them whose logs are in this machine's folder). The logs
+    can be pruned or left on another machine, so the game's status.json keeps the first number, and the second as it was
+    then: what the logs hold beyond that is of a session nobody added up (its launcher was killed)."""
+    here, said = round(weighted(name)[1]), status(name)
+    kept, logs_then = (value if isinstance(value, (int, float)) else None for value in (said.get("used_tokens"), said.get("used_tokens_here")))
+    return max(here, (kept or 0) + max(0, here - (here if logs_then is None else logs_then))), here
+
+
+def note_used(name: str, used: int, here: int) -> None:
+    """Into status.json, which backup.py keeps and restores. Only between sessions, as write_facts()."""
+    path = RUNS / name / "status.json"
+    try:
+        said = json.loads(path.read_text())
+    except (OSError, ValueError):  # not there before the player's first `start`, or cut short
+        return
+    temporary = path.with_name("status.json.launcher")
+    temporary.write_text(json.dumps({**said, "used_tokens": used, "used_tokens_here": here}))
+    temporary.replace(path)
+
+
+def spend_out(name: str, used: int, bound: int) -> None:
+    """The run's state says that its bound ended it; its saves and notes stay."""
+    path, said = RUNS / name / "status.json", status(name)
+    if not path.exists():  # its sessions never began a game: a status.json here would keep a later one from beginning it
+        return
+    said.update(state="spent", why=f"its sessions used {used} thousand weighted tokens, and one game may use {bound}")
+    ended = {"ended": utc()} if "started" in said else {}  # a game without facts gets none
+    temporary = path.with_name("status.json.launcher")
+    temporary.write_text(json.dumps({**said, **ended}))
+    temporary.replace(path)
+    backup.save(name)
+
+
+def play_on(name: str, kind: str, level: str, starter: int, model: str, until: int, sessions: int, budget: float, turns: int, effort: str = "low", plain: bool = False, bound: int = 0) -> None:
+    """Sessions one after the other until the run is done or stuck, or has used `bound` thousand weighted tokens (0: no
+    bound). Two in a row without play time: give up."""
     folder = RUNS / f"{name}.sessions"
     number, fruitless = len(list(folder.glob("session-*.json"))) if folder.exists() else 0, 0
     idle, progress = 0, status(name).get("progress_at")
-    while status(name)["state"] not in ("done", "stuck", "parked") and number < sessions and fruitless < 2 and not (STOP_AT and time.time() > STOP_AT):
+    used, here = used_before(name)
+    at_bound = lambda: bool(bound) and round(used / 1000) >= bound  # noqa: E731
+    while status(name)["state"] not in OVER and number < sessions and fruitless < 2 and not (STOP_AT and time.time() > STOP_AT) and not at_bound():
         before = status(name)["playtime"]
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
         facts = facts_before(name, model, effort, temper(kind, starter, level))
         if facts:
             write_facts(name, facts)
+        note_used(name, used, here)
         session(name, kind, level, starter, model, until, number, budget, turns, effort, plain)
+        paid = round(weighted(name, f"session-{number}.json")[1])
+        used, here = used + paid, here + paid
+        note_used(name, used, here)
         if facts:
             if status(name)["state"] in ("done", "stuck"):
                 facts["ended"] = utc()
@@ -348,10 +447,11 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
             backup.save(name)  # saved_runs/ is in git: commit it now and then, a cloud machine can go at any time
         if status(name).get("type", kind) not in (kind, "?", "NONE"):  # the agent picked another type at the start (NONE: not yet): begin again
             print(f"{time.strftime('%H:%M')} {name}: picked {status(name)['type']}, not {kind}; starting over", flush=True)
-            shutil.rmtree(RUNS / name, ignore_errors=True)
-            shutil.rmtree(RUNS / f"{name}.sessions", ignore_errors=True)
-            number, fruitless = 0, 0
+            shutil.rmtree(RUNS / name, ignore_errors=True)  # its sessions' logs stay: they were paid for and count toward the bound
+            fruitless = 0
             continue
+        if at_bound():  # before hold(): no waiting for a plan's window that no session will use
+            break
         if hold(name) and status(name)["playtime"] == before:  # the plan's limit stopped it, not the game
             continue
         fruitless = fruitless + 1 if status(name)["playtime"] == before else 0
@@ -365,22 +465,35 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
             if facts:
                 write_facts(name, {**facts, "ended": utc()})
                 backup.save(name)
+    again = "stopped by the launcher: run the command again to go on"
+    if at_bound() and status(name)["state"] not in OVER:
+        print(f"{time.strftime('%H:%M')} {name}: no further session, {round(used / 1000)} of its {bound} thousand weighted tokens are used", flush=True)
+        spend_out(name, round(used / 1000), bound)
+        again = "at its bound, no game begun: this command starts nothing more, it goes on only when a person names a higher bound, or none"
     now = status(name)
     print(f"{time.strftime('%H:%M')} {name}: {now['state']}" + (f" ({now.get('why')})" if now.get("why") else "") +
-          ("" if now["state"] in ("done", "stuck", "parked") else ", stopped by the launcher: run the command again to go on"), flush=True)
+          ("" if now["state"] in OVER else f", {again}"), flush=True)
 
 
 def cost(name: str) -> tuple[int, int, float]:
     """(tool calls, weighted tokens in thousands, list price in dollars of the sessions that ended by themselves) over a run's sessions. Weighted as the plan counts them:
     input 1, cache writes 1.25, cache reads 0.1, output 5. A session that was stopped wrote no summary: its
     turns' own usage lines are added up instead."""
+    calls, tokens, dollars = weighted(name)
+    return calls, round(tokens / 1000), round(dollars, 2)
+
+
+def weighted(name: str, logs: str = "session-*.json") -> tuple[int, float, float]:
+    """cost() before it is rounded, over the session logs of that name."""
     calls, tokens, dollars = 0, 0.0, 0.0
-    for path in (RUNS / f"{name}.sessions").glob("session-*.json"):
+    for path in (RUNS / f"{name}.sessions").glob(logs):
         seen, last = {}, None
         for line in path.read_text().splitlines():
             try:
                 row = json.loads(line)
             except ValueError:
+                continue
+            if not isinstance(row, dict):  # a bare number or word is JSON too
                 continue
             if row.get("type") == "assistant":
                 message = row["message"]
@@ -392,7 +505,7 @@ def cost(name: str) -> tuple[int, int, float]:
         for u in [last] if last else seen.values():
             tokens += (u.get("input_tokens", 0) + 1.25 * u.get("cache_creation_input_tokens", 0)
                        + 0.1 * u.get("cache_read_input_tokens", 0) + 5 * u.get("output_tokens", 0))
-    return calls, round(tokens / 1000), round(dollars, 2)
+    return calls, tokens, dollars
 
 
 LEADERS = re.compile(r"(ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE_AND_LIZA|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE)(_|$)")
@@ -496,12 +609,13 @@ def hold(name: str) -> bool:
     return waited
 
 
-def report(kinds: list[str]) -> None:
+def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
+    """The table and the CSVs, without the runs in `others`: another launcher's, whose numbers are its own to report."""
     RESULTS.mkdir(exist_ok=True)
     runs, battles, tries = [], [], []
     for folder in sorted(RUNS.glob("*-*-[0-2]*")):
         named = re.fullmatch(r"([a-z]+)-(\w+)-([0-2])(?:-(\w+))?", folder.name)  # the last part is --tag
-        if not named or named[2] not in LEVELS or (kinds and named[1].upper() not in kinds):
+        if not named or named[2] not in LEVELS or (kinds and named[1].upper() not in kinds) or folder.name in others:
             continue
         kind, level, starter, _ = named.groups()
         spent = cost(folder.name)
@@ -547,15 +661,25 @@ def report(kinds: list[str]) -> None:
         print(f"{r['run']:<22}{r['state']:<9}{r['badges']:>6}{r['play_hours']:>7}{r['battles']:>8}{r['trainer_losses']:>7}{r['caught']:>7}{r['calls']:>7}{r['ktokens']:>7}{r['dollars']:>7}{r['bugs']:>5}{r['hints']:>6}")
 
 
+def ktokens(text: str) -> int:
+    if not re.fullmatch(r"[1-9][0-9]{0,4}", text) or int(text) > MOST_KTOKENS:
+        raise argparse.ArgumentTypeError(f"{text!r} is not a whole number from 1 to {MOST_KTOKENS}")
+    return int(text)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("types", nargs="*", help="types to play: FIRE WATER, or ALL")
     parser.add_argument("-j", type=int, default=3, help="runs at the same time (default 3)")
     parser.add_argument("--levels", nargs="+", default=list(LEVELS), choices=LEVELS)
-    parser.add_argument("--starters", nargs="+", type=int, default=[0, 1, 2], choices=[0, 1, 2])
-    parser.add_argument("--model", default="sonnet")
+    parser.add_argument("--starters", nargs="+", type=int, choices=[0, 1, 2], help="which starters: a start must say")
+    # "none" is no model but the mark that none was named, and a start is refused with it. A default at all, because
+    # check_config.py reads one here and compares it with agents/config/models.yaml.
+    parser.add_argument("--model", default="none", help="the players' model: a start must say")
     parser.add_argument("--until", type=int, default=9, help="end a run at this many badges (a trial); default: the Hall of Fame")
     parser.add_argument("--sessions", type=int, default=400, help="most sessions for one run")
+    parser.add_argument("--game-ktokens", type=ktokens, default=0, metavar="N", help="no further session of a run whose sessions "
+                        f"have used this many thousand weighted tokens, 1 to {MOST_KTOKENS} (default: no bound)")
     parser.add_argument("--budget", type=float, default=0, help="most dollars one session may spend (default: no limit)")
     parser.add_argument("--turns", type=int, default=40, help="turns in one session before a fresh one takes over from the notes "
                         "(a session re-reads its whole history at every turn, so short ones cost less)")
@@ -570,22 +694,28 @@ def main() -> None:
     if not args.report:
         if not kinds:
             parser.error("name a type")
+        missing = [f"--{name}" for name, given in (("model", args.model not in ("", "none")), ("starters", args.starters)) if not given]
+        if missing and not args.check_draw:
+            parser.exit(2, f"playthrough.py: a start must name {' and '.join(missing)}: there is no default\n")
+        starters = args.starters or [0, 1, 2]  # only --check-draw comes here without them
         if args.draw is not None:  # before any player starts; a refusal is one line
             if not args.draw:  # an unset variable in a line: not the same as no draw
                 parser.exit(2, 'playthrough.py: --draw "" names no file\n')
             try:
-                DRAWN.update(read_draw(args.draw, [(kind, level, starter) for level in args.levels for starter in args.starters for kind in kinds]))
+                DRAWN.update(read_draw(args.draw, [(kind, level, starter) for level in args.levels for starter in starters for kind in kinds]))
             except ValueError as why:
                 parser.exit(2, f"playthrough.py: --draw: {why}\n")
         if args.check_draw:
             return
         checkout_commit()  # asked once, before the games run
         # One pool over every type, so -j runs are always going (50 runs: 17 types x 3 starters, -j 16).
-        jobs = [(f"{kind.lower()}-{level}-{starter}" + (f"-{args.tag}" if args.tag else ""), kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns, args.effort, args.plain)
-                for level in args.levels for starter in args.starters for kind in kinds]
+        jobs = [(f"{kind.lower()}-{level}-{starter}" + (f"-{args.tag}" if args.tag else ""), kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns, args.effort, args.plain, args.game_ktokens)
+                for level in args.levels for starter in starters for kind in kinds]
         with ThreadPoolExecutor(args.j) as pool:
-            list(pool.map(lambda job: play(*job), jobs))
-        report(kinds)
+            played = list(pool.map(lambda job: play(*job), jobs))
+        mine = {job[0] for job, was_mine in zip(jobs, played) if was_mine}
+        if mine:  # a launcher that played nothing has nothing to report
+            report(kinds, frozenset(job[0] for job in jobs) - mine)
     else:
         report(kinds)
 
