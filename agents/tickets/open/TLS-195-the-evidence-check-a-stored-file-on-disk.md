@@ -3,7 +3,7 @@ id: TLS-195
 team: tools
 owner_team: engineering
 title: The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: found by QA of nine merged tool fixes and by the reviewers of TLS-154 and TLS-129
 evidence: QA of TLS-183, Dec 30, at `0f5d5bf5`, in made-up clones: a stored file, a closed ticket or a folder of a saved run on disk with no read permission ends `tests/evidence_check.py` in a traceback with exit code 1 (`CalledProcessError ... git hash-object`, `PermissionError ... game.sav`), old script and new alike, while the script's opening text and `docs/WORKFLOWS.md` say a file the check has to compare and cannot read is "not run" (3); a `packed-refs` with no read permission prints the shallow-clone line (3), and `git fetch --unshallow`, which that line advises, fails in a complete clone, while guides 13 and 15 say the line says "Put that right"; a named pipe where a compared loose object or `.git/HEAD` stands still hangs the check
 depends_on: -
-paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/15-verify-a-frozen-surface.md
-assignee: -
+paths: tests/evidence_check.py, tests/tools_check.py
+assignee: coder-146
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -57,3 +57,7 @@ check with one line that names the file, not with a traceback.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ab.md.
 - 2026-12-30, orchestrator: proposed to approved. a follow-up of the kind the owner's answer O27 names (a tool fix or a document that needs no yes), found by QA of the merged batch on Dec 30 with runs in made-up folders; approved under CLAUDE.md (tool fixes and documents are built without asking) and reported to the owner in the questions page, point 26; its paths name no frozen surface of the audit; built under the three-party rule
+- 2026-12-30, orchestrator: At the assignment: the documents leave the ticket's paths (tests/README.md, docs/WORKFLOWS.md and the two guides of docs/ops/how-to/, 13 and 15). Since Dec 30, 16:50 UTC the documents of a batch's code tickets are written by one writer at a time, after the code is accepted; the builder gives the old and the new sentence for each place in its report, and the merge's one commit still carries the documents. The builder is told one rule for a test or a file outside the paths that would have to change: stop and say so. A note from DOC-030's review for this line: the documents check takes a folder's path with a placeholder for missing where the same path with a file name passes; that is tests/docs_check.py, not this ticket's script: kept as a note only.
+- 2026-12-30, the orchestrator: paths set to 'tests/evidence_check.py, tests/tools_check.py' (it was 'tests/evidence_check.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/15-verify-a-frozen-surface.md').
+- 2026-12-30, the orchestrator: assignee set to 'coder-146' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.

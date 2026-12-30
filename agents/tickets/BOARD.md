@@ -14,25 +14,25 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-204](open/TLS-204-the-gate-s-table-asks-for-the-settings-c.md) | tools | engineering | The gate's table asks for the settings check for a `.claude` folder written in any case | low | 2 | small |  | coder-138 | code-reviewer |
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  | doc-keeper-82 | code-reviewer |
 
-## Implementing (6)
+## Implementing (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-205](open/TLS-205-the-spending-approval-covers-the-one-kin.md) | tools | engineering | The spending approval covers the one kind of simulator job the owner approved | high | 1 | small | **yes** 2026-12-30 | coder-161 |  |
+| [TLS-195](open/TLS-195-the-evidence-check-a-stored-file-on-disk.md) | tools | engineering | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | normal | 2 | small |  | coder-146 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-033](open/DOC-033-the-pool-machine-s-brief-sends-no-messag.md) | docs | engineering | The pool machine's brief sends no message: its branch is the report | normal | 1 | small |  | doc-keeper-117 |  |
 | [TLS-172](open/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** 2026-12-30 | coder-156 |  |
 | [TLS-199](open/TLS-199-the-guard-over-the-build-files-names-the.md) | tools | engineering | The guard over the build files names the make files the build includes and runs in other folders | normal | 1 | small |  | coder-166 |  |
 | [TLS-206](open/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  | coder-169 |  |
 
-## Approved (12)
+## Approved (11)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
 | [TLS-143](open/TLS-143-a-result-file-that-is-not-the-machine-s.md) | tools | engineering | A result file that is not the machine's is a fault of the round | normal | 2 | small |  |  |  |
 | [TLS-193](open/TLS-193-the-settings-check-a-linked-claude-folde.md) | tools | engineering | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way | normal | 2 | normal | **yes** 2026-12-30 |  |  |
-| [TLS-195](open/TLS-195-the-evidence-check-a-stored-file-on-disk.md) | tools | engineering | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | normal | 2 | small |  |  |  |
 | [DOC-018](open/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
