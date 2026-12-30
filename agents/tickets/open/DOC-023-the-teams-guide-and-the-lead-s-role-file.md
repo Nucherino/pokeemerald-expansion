@@ -1,0 +1,49 @@
+---
+id: DOC-023
+team: docs
+owner_team: balance
+title: The teams' guide and the lead's role file say that a lead starts no simulator run
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the builds and reviews of DOC-019 (the balance brief)
+evidence: the build and the first review of DOC-019 (its Log, Dec 30, commit ac37408d): the balance brief now says that the lead does not start a simulation; agents/teams/README.md ("Who does what", the row Team lead, column "Never") and .claude/agents/team-lead.md do not
+depends_on: DOC-019
+paths: agents/teams/README.md, .claude/agents/team-lead.md
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+Since DOC-019 the balance team's brief says that its lead names the fights and does not start the simulator. The
+teams' guide still lists for a lead, under "Never": "changes the game, starts players or other agents, runs
+`ticket.py`". A simulator run is not in the list, and the lead's role file does not forbid one either. The same
+guide forbids an analyst to start one. A lead of another round reads the guide and the role file, not the balance
+brief.
+
+## Expected outcome
+The three texts a lead works by say the same: a lead starts no simulator run.
+
+## Proposed change
+- `agents/teams/README.md`, the row Team lead, column "Never": "changes the game, starts players, a simulator run
+  or other agents, runs `ticket.py`".
+- `.claude/agents/team-lead.md`: its line of what the seat never does names a simulator run too. No model, effort
+  or tool of the seat changes.
+
+## Accepted when
+- Both texts name a simulator run among what a lead never starts.
+- `python3 tests/docs_check.py` and `python3 agents/orchestrator/check_config.py` pass (the settings check reads
+  the role file against the guide's table).
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-q.md.
+- 2026-12-30, orchestrator: proposed to approved. a correction of two texts that DOC-019's build and review ask for; no decision about the game, the story or paid work; filed after the owner's answer O27 and approved under CLAUDE.md (documents are built without asking); its paths name no frozen surface, and no model, effort or tool of the seat changes
