@@ -546,8 +546,10 @@ class Settings(unittest.TestCase):
         self.assertGreater(s["locks"]["wait_minutes"], 0)
         for name, kind in s["job_kinds"].items():
             with self.subTest(kind=name):
-                self.assertEqual(sorted(set(kind) - {"detached"}), ["commands", "commit", "cores", "emulators", "groups", "minutes", "needs_model", "priority", "retries"])
+                self.assertEqual(sorted(set(kind) - {"detached", "reads"}), ["commands", "commit", "cores", "emulators", "groups", "minutes", "needs_model", "priority", "retries"])
                 self.assertIn(kind["commit"], ("any", "on dev"))
+                if "reads" in kind:  # TLS-186: run_job.py takes no other word
+                    self.assertEqual(kind["reads"], "everything")
                 for entry in kind["commands"]:
                     self.assertEqual(sorted(entry), ["rest", "start"])
                 for program in kind.get("detached", []):
@@ -559,6 +561,7 @@ class Settings(unittest.TestCase):
                 self.assertIs(type(kind["needs_model"]), bool)
                 self.assertIn(kind["retries"], (0, 1))  # a second failure stops a job
         self.assertEqual([name for name, kind in s["job_kinds"].items() if kind["priority"] == "idle-simulator"], ["idle-sim"])
+        self.assertEqual([name for name, kind in s["job_kinds"].items() if "reads" in kind], ["script-check"])  # TLS-186
         players = ["agents/players/batch.sh", "agents/players/interview.py", "agents/players/keep.sh", "agents/players/playthrough.py"]
         for name, kind in s["job_kinds"].items():  # every kind that starts players lasts until all that a play line starts has ended
             if any(entry["start"][:1] == ["agents/players/fleet.sh"] and entry["start"][1:] == ["play"] for entry in kind["commands"]):
