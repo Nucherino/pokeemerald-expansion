@@ -3,7 +3,7 @@ id: DOC-031
 team: docs
 owner_team: engineering
 title: Two sentences of `docs/WORKFLOWS.md` that QA found inexact
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by QA of nine merged tool
 evidence: QA of TLS-178 and TLS-138, Dec 30, at `0f5d5bf5`: `docs/WORKFLOWS.md` line 785 ("The seat probe") says a stranger's object inside a larger one is not seen, but `gives_the_object` returns True for a larger object with one field (`{"result": obj}`) and a made-up stranger answering so gave `answers_naming_no_seat=1`, while a larger object of two or more fields is not seen; line 287 says any other file in `agents/tickets/` also asks for the settings check and the orchestrator's tests, but a `.md` file directly in `agents/tickets/open/` or the archive that is not a ticket asks for the always-run checks only (`ticket.py check` faults such a file, so no push passes with it)
 depends_on: -
 paths: docs/WORKFLOWS.md, agents/README.md, agents/orchestrator/README.md
-assignee: -
+assignee: doc-keeper-82
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -56,3 +56,5 @@ Both sentences say what the scripts do.
 - 2026-12-30, orchestrator: One more sentence for this ticket, from the documents of TLS-174: the `.claude/` row of docs/WORKFLOWS.md, 'Which checks for which change', says 'nor a tracked script outside the three launchers', which is wider than what the settings check reads (it skips scripts in tests/, in the orchestrator's tests and in app/ outside app/dev_scripts/; TLS-174's own row says it exactly).
 - 2026-12-30, orchestrator: Two more made-up cases for the sentence on a draw in docs/WORKFLOWS.md, 'Who plays what in a fleet' ('a file that is ... no draw is one line that names the file'), from QA of TLS-146: a draw nested very deep ends in a traceback and exit 1, and a number of more than 4300 digits ends in one line without the file's name. Nothing starts in either case; say what is true in as few words as the page allows.
 - 2026-12-30, orchestrator: Three more sentences for this ticket, from reviews of Dec 30 after it was filed (each is in the writer's notes as a numbered point): (11) docs/WORKFLOWS.md, 'The run's last line counts the checks that passed, names those that failed and counts those that were not run' (written by TLS-177) does not hold for a run with --without: the check left out is not in that count, and the count line is not the last line there. (12) docs/WORKFLOWS.md, 'Jobs and locks', the builds_on bullet: '`sim.py` does not fight what it finds in the `--out`' is a little wide: sim.py skips only rows whose outcome counts and whose key matches, so a row that ended in a timeout is fought again. (13) The same bullet does not say that a row which two named files both hold is written twice and that the readers count such a fight once (run_job.py's opening text says it).
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-82' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
