@@ -731,10 +731,15 @@ plans. The file starts nothing.
   `--here` all of it is this checkout's, nothing is compared, and `dev` is not asked about the commit. A second run
   of a job that already runs on the machine is refused and writes nothing. A pool machine's brief is
   `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is
-  `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". No pool machine has
-  run a job yet, and no players job has been run this way: a full game lasts longer than the two hours a cloud
-  session's background command may last, and how a machine keeps `run_job.py` alive that long is not settled. That
-  is the validation round's first step.
+  `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". The orchestrator learns
+  that a pool job has ended, or stopped early, from the branch the machine pushed, which holds the job's record, and
+  from the machine's session: its state and what it last said (by `WORKER.md`, the branch's name among it). No message
+  comes: `WORKER.md` has the machine send none. Where no record was pushed (the build failed, the line answered `does
+  not run`, the record could not be written), only the session tells. The only jobs pool machines have run are five of
+  the kind `gate-part` on Dec 30, by `CHECKER.md` (their records: `agents/results/rounds/landing-dec30-2/jobs/`); none
+  has run one by `WORKER.md`, and no players job has been run this way: a full game lasts longer than the two hours a
+  cloud session's background command may last, and how a machine keeps `run_job.py` alive that long is not settled.
+  That is the validation round's first step.
   - Starts with `--slot` in one repository, worktrees included, take turns to fetch, and a fetch that ends with
     an error is tried once more. `run_job.py` also refuses an id that two entries of the queue have, and a file
     that it compares and that is marked assume-unchanged or skip-worktree. A record that cannot be written ends
