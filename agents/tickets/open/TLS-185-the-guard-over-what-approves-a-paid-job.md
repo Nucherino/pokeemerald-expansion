@@ -3,7 +3,7 @@ id: TLS-185
 team: tools
 owner_team: engineering
 title: The guard over what approves a paid job also names the scripts that start players
-status: implementing
+status: testing
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the build and the review of TLS-141 (its Log, Dec 30, commit c8f0b1eb)
 depends_on: TLS-141
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-164
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_routing.py agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/pre_push.py --list --base origin/dev
 tokens: 0
 ---
@@ -58,3 +58,7 @@ changes what approves the job.
 - 2026-12-30, coder-164: TLS-185 built (d6ceb9f8): the guard `approvals` also names batch.sh, playthrough.py and interview.py; new test in test_routing.py fails 3 times on the old table and passes now (135 tests of test_routing, test_pre_push, test_reference OK); page regenerated, reference.py 0 differ, check_config 0 faults, docs_check 0 missing. No fourth script starts the paid program; keep.sh, backup.py and mcp_server.py stay unguarded (finding). Needs guard words gate and test-folders.
 - 2026-12-30, code-reviewer: verdict accept for commit d6ceb9f8782814f19a4150fadd8d7a9ea6a1c8a3: Review of TLS-185 at d6ceb9f8: accept. The new test fails on the old table and on a dropped or widened line; 135 tests OK; old against new table, only the three scripts ask for one guard more; no missed starter found. For the merge: docs/WORKFLOWS.md and docs/learn/explanation/2 still describe seven guarded files; guard words gate and test-folders (approvals too against origin/dev).
 - 2026-12-30, orchestrator: The two lines above are the builder's own and the reviewer's own (2 agents, 212,524 tokens). Accepted; nothing to put right inside the ticket's paths. The reviewer compared the old table with the new over every tracked file and 43 made-up paths: the checks asked are the same, and exactly the three scripts ask for one guard more; the new test fails on the old table, on a dropped line and on a widened one. The two should-fix findings are documents (the commands document's list of the guard's files; the student's page 2, which says seven files): written by the batch's one writer before the merge. The orchestrator's decisions on the notes: (1) the guard names what starts the paid program today, not what those scripts import or start (`backup.py`, `keep.sh`, the players' tool server): outside this ticket, kept for the audit's cross-team findings and brought to the owner with the other open points; (2) `agents/players/keep.sh` writes a session link into the commits it makes: older than the audit; the same question as the session link in the orchestrator's own commit messages, which the tool that runs the session asks for: brought to the owner as one point; (3) the gap for a file named like agents/results/.x stays as recorded above. Not merged yet.
+- 2026-12-30, code-reviewer: verdict accept for commit a677be53ba393affde7afb4555c2db680692fa1a: Review of the documents of TLS-185 at a677be53: accept. The four changed documents match the table (10 guarded files); in a made-up repository a change to each starting script asks for the word approvals and is refused without it; reference, docs, ticket and config checks show 0 faults. Note only: the learn pages' dated "guards not yet on dev" sentences need updating at the next landing.
+- 2026-12-30, orchestrator: The line above is the documents' reviewer's own (the documents' pass: 2 agents, 159,675 tokens; nothing to put right, so no second writer). The writer (doc-keeper-115) gave no line of its own; from its report: the commands document's list of the guard's files, the opening of guide 16, and on the student's side the page on how a change earns trust (what a guarded file is; 'Limits': the guard asks for a second party's word and stops no run) and the picture of the layers now name the three scripts; it wrote 'paid sessions' where the builder proposed 'players', because `interview.py` starts a session that asks the players questions and not a player. Both pages of the student's set still say, dated Dec 30, that the guards are not yet on `dev`: older than this ticket and kept in DOC-018's Log for the last pass (what `dev` holds on that day). Merged onto the audit's branch as ONE commit, code and documents (5693749b): each of the seven files is the same as at the commit the documents' reviewer read (a677be53), and the three files under the ticket's paths are the same as at the commit the code's reviewer accepted (d6ceb9f8) (compared). On the merged state: reference 0 differ, documents check clean, the settings check's four lines 0 faults, the evidence check 0 changed or missing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
