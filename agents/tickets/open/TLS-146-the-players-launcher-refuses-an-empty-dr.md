@@ -1,0 +1,46 @@
+---
+id: TLS-146
+team: tools
+owner_team: player-experience
+title: The players' launcher refuses an empty draw and names the file it could not read
+status: proposed
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
+evidence: the Log of TLS-110, QA's line of Dec 30 (one should-fix point and three notes)
+depends_on: -
+paths: agents/players/playthrough.py, agents/players/batch.sh, tests/tools_check.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py
+tokens: 0
+---
+
+## What
+`playthrough.py --draw ""` (an unset variable in a line) plays by the old rule without a word, while `batch.sh`
+refuses `DRAW=`. `batch.sh` prints "started" for a draw the launcher then refuses, and the refusal is only in
+`batch.log`. An empty or binary draw is refused without the file's name.
+
+## Expected outcome
+A line that names a draw either plays from that draw or starts nothing and says why, where the one who typed it
+sees it.
+
+## Proposed change
+An empty `--draw` is refused before any player starts; a refused draw's line names the file; `batch.sh` reads the
+draw (or asks the launcher to) before it prints "started". No player is started by any test: stand-ins only.
+
+## Accepted when
+- New tests with stand-ins: an empty draw, a binary one and one the launcher refuses each start nothing, end with
+  a code that is not 0 and print one line that names the file.
+- `python3 tests/tools_check.py` passes; `agents/players/fleet.sh` and `agents/orchestrator/job_auth.py` are
+  unchanged.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.

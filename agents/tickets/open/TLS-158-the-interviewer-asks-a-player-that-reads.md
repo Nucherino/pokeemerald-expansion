@@ -1,0 +1,43 @@
+---
+id: TLS-158
+team: tools
+owner_team: player-experience
+title: The interviewer asks a player that reads the game as text nothing about looks
+status: proposed
+resume: -
+priority: low
+needs_owner: yes
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
+evidence: agents/results/audit-dec30/audit/leads.json, player-experience: the verifier's missed points (139 of 194 answers on looks are second-hand; the next round's interviewer is another model)
+depends_on: -
+paths: agents/players/interview.py, tests/tools_check.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py
+tokens: 0
+---
+
+## What
+Players read the game as text and see pictures only of new places, bosses, catches and menus. The interviewer's
+brief still asks about animations, the aura and the VS screen, and the answers on looks have the highest share of
+second-hand ones. What a round asks its players is part of the round, which the owner starts.
+
+## Expected outcome
+An interview asks only what its player could have seen.
+
+## Proposed change
+The questions about looks are asked only of what a player was shown a picture of; the rest go to the picture
+sheets and an inspector. The owner sees the changed list of questions first.
+
+## Accepted when
+- A test: the brief built for a text player holds no question about an animation.
+- The owner's yes for the changed questions is recorded in the ticket.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.

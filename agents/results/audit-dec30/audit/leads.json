@@ -1,0 +1,1423 @@
+{
+ "how": "Three team leads (the seat team-lead, started by the orchestrator with the table's model and effort for a lead) each audited one group read-only on Dec 30; three verifiers that audited none of it attacked each claim. No simulator, emulator, player or build was started. A verdict is confirmed, partly (with the correction) or not checkable.",
+ "audits": {
+  "balance": {
+   "team": "balance",
+   "summary": "1. The measured results can be trusted: 1,535,664 controlled fights in 37 files, each with one configuration and one ROM across 18 machines, and the calibration check passed today (6 folders, 0 faults). What no stored file says is how long any run took or on how many emulators.\n2. A simulation cannot go through the new queue as it stands: the planner's lines do not fit the queue's pattern, a top-up cannot write where the earlier fights are, the settings file is not collected, and every pool job is held (no spending approval, no dated yes).\n3. Of the five balance seats only the lead has stored work (7 of 34 tickets, two overruns with no tokens reported); the four analyst seats have none.",
+   "architecture": "Owner names the round -> orchestrator starts the lead -> lead reads gym_attempts and agents/results/calibration_bal034, runs check_sets.py -> for new fights plan.py prints sim.py lines (nothing runs) -> sim.py fights them (one ROM a machine, 4 emulators), writes CSV, summary CSV and a settings JSON -> report.py / levers.py write a calibration_* folder -> check.py proves the folder is what its fights give -> lead proposes; orchestrator files; owner's yes for every balance change (21 of 34 tickets) -> coder in a worktree -> reviewer, push gate -> confirmation run (sim_bal034) -> closed.\nWaits: the owner twice (start, yes); the orchestrator for every start and for collecting machine branches; the build before any fight. All stored runs went the old way (calibration/MACHINE.md: a branch a type, lines run by hand); none went through scheduler.py, run_job.py or the locks.",
+   "performance": "Stored: 329,304 fights (measured run, first pass 197,640 plus top-ups 59,360, 33,668, 38,636), 1,008,720 (16 lever profiles), 3 x 65,880 (combined_1, combined_2, bal034); every stored line says -j 4, on 18 machines. Minutes are in no file: sim.py prints its rate and saves neither it nor -j. At the planner's 2.5 fights a second that is about 171 machine-hours; the lever run about 6.2 hours a machine, over the queue's 120-minute limit for one job.\nSide by side: fights (config has no commit or machine in it; rows add up), reports per folder. Not: build then fight on one checkout (group sim, one ROM); a lever run before its baseline on the same build; check.py needs all inputs in one place (41 s).",
+   "reliability": "Failed or repeated: 10 of 1,535,664 rows have no result (timeouts); the balance lead was stopped twice when it overran (rounds.md lines 9, 15); BAL-034 was built in two passes; two lever files hold a 19th machine commit (a restart or a replaced machine).\nUnseen today: a run fought twice (the JSON counts fights asked, not fought); a change to the emulator's driver (not in the config hash); check_sets.py crashing in an unbuilt checkout with the exit code of a real fault; a worker asking for an emulator for ever (TLS-136); simulator-machine cost for three rows of rounds.md (\"not yet totalled\").",
+   "security": "Costs beyond a session: players' first tries and pool simulator jobs. Refused by scheduler.py:285-286 (no simulator job without the owner's dated yes) and 289-290 (spending; resources.yaml:14 approved: false). Changes the game: the old tuning scripts, refused by owner_yes.py:34-38 (exit 2), overnight.sh:10, tune_loop.sh:7; a balance ticket by needs_owner.\nCan start without it: sim.py by hand takes no lock and asks nothing (WORKFLOWS.md:379), and balance.md:13 sends the lead there; MACHINE.md's by-hand path on cloud machines is held by a rule only; OWNER_YES=1 is a word any shell can set, and overnight.sh then runs 11 emulators and make -j12 on a 4-core machine.",
+   "cost": "Tickets: 22 complete ones carry tokens, 5,721,425 together, 260,064 each; the five hard ones are 3,315,168 (58%). BAL-001 carries 99,011,000 (18 players). Six complete and all five rejected carry 0: what finding them cost is on no ticket.\nSimulated tables: about $5.2 for 26,100 fights and $9.7 for 33,300 (rounds.md:17), so $0.20 to $0.29 per 1,000 fights in cloud sessions that only watch; the 1.5 million controlled fights are not totalled.\nSeats: no evidence to judge any model or effort. Four seats never ran; the lead's two overruns have no tokens recorded.",
+   "registry_corrections": [
+    "G-BAL, known tickets: add TLS-134 and TLS-137 (both about simulator jobs); only 7 of 34 tickets were found by the balance lead (found_by), 14 by the orchestrator, 6 by the owner.",
+    "G-BAL, seats: four of five (research-lead and the three analysts) appear in models.yaml and agents/teams/README.md only; no stored work.",
+    "S-SIM: check_sets.py needs a built checkout (the generated teachable_learnsets.h); unbuilt it ends with a traceback, exit 1. The sim-tests (4) test the tuning guard only, not sim.py.",
+    "S-SIM, hashed: the config hash covers ROM, save, shapes, emulator binary, sim.py and real_teams.py (sim.py:475-476), not mcp_server.py or harness.lua.",
+    "L-BAL, free sources: a simulation on cloud machines is not free (rounds.md:17: about $5.2 and $9.7).",
+    "S-CAL: calibration-check took 41.3 s today, not 47.7."
+   ],
+   "baseline": [
+    {
+     "metric": "time of the team's checks",
+     "value": "check_sets 0.26 s (crashed, exit 1); sim tests 4 in 0.8 s; calibration tests 42 in 1.8 s; check.py 41.3 s, 6 folders, 0 faults",
+     "label": "VERIFIED",
+     "source": "the four commands, run today"
+    },
+    {
+     "metric": "fights stored",
+     "value": "1,535,664 rows in 37 files with settings; 60,526 rows in 38 files without",
+     "label": "VERIFIED",
+     "source": "own read-only script over agents/results/sim_*.csv* and lever_*.csv.gz"
+    },
+    {
+     "metric": "time of a simulation",
+     "value": "about 171 machine-hours for all controlled fights; 6.2 hours a machine for the lever run",
+     "label": "ESTIMATED",
+     "source": "rows / 2.5 fights a second (plan.py:41); no file keeps seconds (sim.py:460, 742)"
+    },
+    {
+     "metric": "emulators used",
+     "value": "4 a machine, 18 machines",
+     "label": "VERIFIED",
+     "source": "2,713 stored lines, all -j 4 (calibration_ctl/topup*/, lever_lines/first/); agents/sim/README.md"
+    },
+    {
+     "metric": "tokens per completed ticket",
+     "value": "260,064 (22 tickets, 5,721,425)",
+     "label": "VERIFIED",
+     "source": "tokens: in agents/tickets/archive/BAL-*.md"
+    },
+    {
+     "metric": "agents",
+     "value": "5 seats, 1 with stored work",
+     "label": "VERIFIED",
+     "source": "models.yaml:12-16; grep of the seat names: 2 files"
+    },
+    {
+     "metric": "failure rate of fights",
+     "value": "10 of 1,535,664 rows without result",
+     "label": "VERIFIED",
+     "source": "outcome column, same script"
+    },
+    {
+     "metric": "retry rate",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "the settings JSON counts fights asked, not fought (sim.py:493); no run log is in git"
+    },
+    {
+     "metric": "waiting for a lock or the queue",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "no simulator job has gone through the queue (docs/WORKFLOWS.md, 'No pool machine has run a job yet')"
+    },
+    {
+     "metric": "time of review and QA",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "reviewer: unknown in all 34 tickets; no times kept"
+    },
+    {
+     "metric": "rework",
+     "value": "5 of 34 tickets rejected; BAL-034 built in two passes",
+     "label": "VERIFIED",
+     "source": "status: in the tickets; BAL-034's log"
+    },
+    {
+     "metric": "reproducibility",
+     "value": "one ROM sha1 and one config per run over 18 machines, three ROMs in all",
+     "label": "VERIFIED",
+     "source": "own script over the 37 settings files"
+    },
+    {
+     "metric": "correctness of the output",
+     "value": "reports equal their fights: 0 faults; simulator against real first tries: gap 2 to 29 points over the first eight bosses",
+     "label": "VERIFIED",
+     "source": "check.py today; agents/results/sim_fit_r5b.md"
+    }
+   ],
+   "findings": [
+    {
+     "id": "BAL-F1",
+     "area": "architecture",
+     "severity": "high",
+     "what": "The planner's lines are refused by the queue: plan.py puts --out and --summary last, the sim-share pattern wants them right after -j.",
+     "evidence": "plan.py:169-170; resources.yaml sim-share rest; own test: as printed False, reordered True",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-F2",
+     "area": "architecture",
+     "severity": "high",
+     "what": "A top-up cannot be a queue job: it must write where the earlier fights are, and a job may write only into its own folder, so it fights everything again (a stored line asks 63 to add 3).",
+     "evidence": "plan.py:249; scheduler.py:218-222; calibration_ctl/topup1/FIRE.sh line 1",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-F3",
+     "area": "performance",
+     "severity": "medium",
+     "what": "No stored run says how long it took or on how many emulators.",
+     "evidence": "sim.py:460 (j not saved), 742 (rate printed only); git ls-files agents/results: no log",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-F4",
+     "area": "reliability",
+     "severity": "medium",
+     "what": "The settings file beside a CSV is not collected from a machine's branch, so a collected run loses its ROM, config and options.",
+     "evidence": "docs/WORKFLOWS.md:400-401",
+     "label": "VERIFIED",
+     "existing_ticket": "TLS-111 leaves it out"
+    },
+    {
+     "id": "BAL-F5",
+     "area": "reliability",
+     "severity": "medium",
+     "what": "60,526 rows (sim_r5b, sim_r5t, replay, shaped) have no settings file and no config column; the owner's baseline tables were made from r5t.",
+     "evidence": "own script: json 0, configs 0 for those 38 files",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-F6",
+     "area": "reliability",
+     "severity": "medium",
+     "what": "The commit in a settings file tells little: 16 of 17 lever files hold 18 or 19 machine commits, all marked uncommitted; only the ROM's sha1 and the config join them, and the config leaves out the emulator's driver.",
+     "evidence": "own script over lever_*.json; sim.py:475-476, 492-493",
+     "label": "VERIFIED",
+     "existing_ticket": "TLS-137 (in part)"
+    },
+    {
+     "id": "BAL-F7",
+     "area": "security",
+     "severity": "medium",
+     "what": "The brief sends the lead to start sim.py by hand, which takes no lock and needs no yes, while the queue holds every simulator job without the owner's dated yes.",
+     "evidence": "agents/teams/balance.md:13; docs/WORKFLOWS.md:379; scheduler.py:285-286",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-F8",
+     "area": "reliability",
+     "severity": "low",
+     "what": "check_sets.py in a checkout without a build ends with a traceback and exit 1, the code of a real fault; it is listed as a check that needs nothing.",
+     "evidence": "run today: FileNotFoundError teachable_learnsets.h; resources.yaml script-check",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-F9",
+     "area": "cost",
+     "severity": "medium",
+     "what": "Four balance seats have no stored work; the lead overran twice with no tokens reported, and its reports balance_r2x54.md and balance_r3x54.md, cited by 8 tickets, are not in the repository.",
+     "evidence": "grep of seat names; rounds.md:9, 15; git ls-files",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-F10",
+     "area": "reliability",
+     "severity": "low",
+     "what": "TLS-136 names a test that does not exist (tests/play/check_sim.py), and no test fights a known battle through sim.py.",
+     "evidence": "ls tests/play; agents/sim/tests holds test_tuning_guard.py only",
+     "label": "VERIFIED",
+     "existing_ticket": "TLS-136"
+    }
+   ],
+   "optimizations": [
+    {
+     "id": "BAL-O1",
+     "problem": "The planner's lines cannot be queued (BAL-F1), and a type's lever share is over one job's 120 minutes.",
+     "evidence": "own pattern test; resources.yaml:131; 56,040 fights a machine at 2.5 a second",
+     "proposed_change": "A new script in agents/orchestrator that turns plan.py's printed lines into queue jobs: words in the pattern's order, results in the job's folder, shares cut under the limit, the key filled in. plan.py and sim.py stay untouched.",
+     "expected_benefit": "A planned simulation can be queued without hand editing; 2,713 lines were placed by hand so far",
+     "expected_cost": "one small ticket, a coder and a reviewer",
+     "risk": "low: it starts nothing",
+     "dependencies": "TLS-137",
+     "rollback": "delete the script",
+     "verification": "a test: every line of the stored top-up files becomes a job that scheduler.py accepts",
+     "confidence": "high",
+     "needs_owner": false,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-O2",
+     "problem": "A top-up as a queue job fights the earlier fights again (BAL-F2).",
+     "evidence": "plan.py:249; scheduler.py:218-222",
+     "proposed_change": "A job may name earlier result files of its round; run_job.py copies them into the job's folder before the start, only when their sha1 is the one named.",
+     "expected_benefit": "A top-up fights only what is new: the three stored top-ups were 131,664 fights after 197,640",
+     "expected_cost": "one normal ticket in run_job.py and scheduler.py, with a second review (TLS-138)",
+     "risk": "medium: it touches what the queue lets a job write",
+     "dependencies": "TLS-111, BAL-O1",
+     "rollback": "revert the commit; jobs without the field run as today",
+     "verification": "a test with a made-up round: the second job's CSV holds the first job's rows and only new ones are asked",
+     "confidence": "medium",
+     "needs_owner": false,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "BAL-O3",
+     "problem": "A collected simulator job loses its settings file (BAL-F4), and nothing sets two jobs' configs side by side.",
+     "evidence": "docs/WORKFLOWS.md:400-401",
+     "proposed_change": "aggregate.py --from-branch also takes the JSON beside each --out; the manifest lists each job's config and ROM, and --check fails when a round's simulator jobs differ.",
+     "expected_benefit": "Every collected table can be told apart by ROM and configuration and fought again with --config",
+     "expected_cost": "one small ticket after TLS-111",
+     "risk": "low",
+     "dependencies": "TLS-111, TLS-134",
+     "rollback": "revert the commit",
+     "verification": "a test with made-up branches; aggregate.py r4 --check prints what it prints today",
+     "confidence": "high",
+     "needs_owner": false,
+     "existing_ticket": "TLS-111 (excludes it)"
+    },
+    {
+     "id": "BAL-O4",
+     "problem": "The brief tells the lead to start a simulation itself, past the locks and the owner's yes (BAL-F7).",
+     "evidence": "agents/teams/balance.md:13; scheduler.py:285-286",
+     "proposed_change": "In balance.md, step 3 becomes: name the fights and the plan.py call in the report; the orchestrator queues them. Say the same in the tools paragraph.",
+     "expected_benefit": "One way for a simulation to start, the one that is recorded and locked",
+     "expected_cost": "a document edit by the orchestrator, no agent",
+     "risk": "low: a lead waits for the orchestrator for small runs",
+     "dependencies": "none",
+     "rollback": "revert the edit",
+     "verification": "tests/docs_check.py; read the brief",
+     "confidence": "high",
+     "needs_owner": false,
+     "existing_ticket": "none"
+    }
+   ],
+   "commands_run": [
+    {
+     "command": "python3 agents/sim/check_sets.py",
+     "last_line": "FileNotFoundError: [Errno 2] No such file or directory: 'app/src/data/pokemon/teachable_learnsets.h' (exit 1)",
+     "seconds": 0.3
+    },
+    {
+     "command": "python3 -m unittest discover -s agents/sim/tests",
+     "last_line": "Ran 4 tests in 0.707s OK",
+     "seconds": 0.8
+    },
+    {
+     "command": "python3 -m unittest discover -s agents/sim/calibration/tests",
+     "last_line": "Ran 42 tests in 1.691s OK",
+     "seconds": 1.8
+    },
+    {
+     "command": "python3 agents/sim/calibration/check.py",
+     "last_line": "6 report folders checked, 0 faults",
+     "seconds": 41.3
+    },
+    {
+     "command": "python3 agents/orchestrator/aggregate.py r4 --check",
+     "last_line": "GAP: not shown comparable: whether every game and job ran on one commit and one ROM is not recorded (exit 1, known)",
+     "seconds": 0.1
+    },
+    {
+     "command": "own read-only scripts (settings, rows, tickets, pattern)",
+     "last_line": "as plan.py prints -> False; reordered -> True"
+    }
+   ],
+   "for_the_owner": [
+    "A simulation on pool machines needs two things from you before anything can start: the spending approval (resources.yaml:14 says false) and a dated yes for each simulator job.",
+    "Should the four analyst seats stay? None has ever run, so there is nothing to judge their models by; a first balance round with only the lead would give the numbers.",
+    "The cost of the cloud machines for the 1.5 million controlled fights was never totalled (three rows of rounds.md). Say if you want it worked out."
+   ],
+   "not_done": "No simulator, emulator, build or player was started, so speed, lock waits and retries are unmeasured. plan.py was not run: its line was rebuilt from plan.py:169 for the pattern test. Only the first 8 rows of sim_fit_r5b.md and the first lines of the other reports were read. The checkout is shallow, so file history was not checked. The unit tests left ignored __pycache__ folders in the checkout; nothing tracked changed."
+  },
+  "player-experience": {
+   "team": "player-experience",
+   "summary": "1. Yield fell while cost rose: real tickets per fleet round went 62, 31, 22, 24, and round 4 cost about $146 against $28 for the first 54-game round. Its 18 Sonnet games cost $61, more than its 108 Haiku games ($56), for the same number of reports per game.\n2. Every game starts at the beginning: a median 75% of a game's clock passes before the first fight with 8 Badges. At least 276 of the 959 interview answers (28.8%) are second-hand.\n3. Only `fleet.sh play` asks for the owner's yes; `batch.sh`, `playthrough.py` and `interview.py` start paid sessions for whoever runs them. Three of the six seats have no brief and no stored work.",
+   "architecture": "Owner's yes -> orchestrator records the spending approval and a job on `dev` (`scheduler.py authorize`) and starts one cloud session per machine with `fleet_machine.md` -> caretaker builds, runs the smoke test, runs `fleet.sh play JOB=ID` -> `job_auth.py` -> `batch.sh` -> `playthrough.py` (a new session every 40 turns; writes `agents/runs/`) with `interview.py` every 20 minutes and `keep.sh` pushing a backup every 15 -> `backup.py save`, album, push to the machine's branch -> orchestrator collects (`aggregate.py`, `digest.py`, `bosses.py`, `--report`) -> lead reads counts and `agent_reports.md`, proposes -> orchestrator files, asks the owner -> coder, reviewer, gate. Waits: on the owner twice (round, `needs_owner` tickets), on the orchestrator for every start and every inspector. By hand: the job, one session per machine, the collection from branches.",
+   "performance": "A game takes a median 11.1 to 13.6 hours of game clock by tag and 31 to 34 sessions (Haiku). Wall-clock time is stored nowhere. Games run side by side (round 4: 126 on 18 machines, 7 a machine). The build cannot run beside games; one launcher a tag a machine; four emulators a machine. Collection and digest are single steps of under a second each. The lead's reading is the serial step: 8,522 lines of reports and 959 answers.",
+   "reliability": "Stored: 1 game of 285 stuck, none of round 4's 126; one type started four hours late and was left out of the next round (51 of 54); a first start of round 5 played nothing (about $5). Unseen today: `fleet.sh play` ends 0 whatever the batch did (TLS-129); a refused backup push shows only in a log (TLS-133); round 5's 54 games are in no branch and its tokens are not totalled; `interview_cost.csv` does not exist.",
+   "security": "Costs tokens: players, interviewers, caretakers. Refusing: `agents/players/fleet.sh:20,23`, `agents/orchestrator/job_auth.py:100-101,172-173,238-239`, `scheduler.py:504-505`; the job list is empty and `resources.yaml:14` says `approved: false`. Not refusing: `batch.sh:14`, `playthrough.py` and `interview.py:131` by hand; a second clone on the job's branch name. No step of this team changes the game.",
+   "cost": "A Haiku game: 5.1 to 5.6M weighted tokens, $0.50 to $0.56 (range 2.9M to 9.4M). A Sonnet game: 2.35M, $3.39. Players of the five stored rounds: about 1,551M and $212 for 172 real tickets of 182 filed. Text tickets: 3.97M over 25 with a number (8 have 0), about 159k each, 0 of 33 rejected. Round 4's caretakers ($23) were 41% of its Haiku players' cost and are counted by no script. Seats: Sonnet as player costs 6.6 times Haiku with no stored gain in reports.",
+   "registry_corrections": [
+    "G-PX: the team has no brief of its own; `text.md` is a lens brief. research-lead, playtest-coordinator and research-analyst are named only in `models.yaml:17-21` and `agents/teams/README.md:87-89`.",
+    "G-PX: 'interviewer Haiku, medium' is the setting, not what ran: round 4's interviewers were Sonnet at low (TLS-109 line 42; rounds.md, Dec 27).",
+    "G-PX: rounds.md has six player rounds (357 games); 285 have a row in `playthrough_runs.csv`, 126 have files, round 5 has neither.",
+    "G-PX tickets: add TLS-134 (the digest the lead reads) and TLS-137.",
+    "S-APPROVAL: `tools_check.py` today: 74 tests, 32.3 s under load, 1 skipped (needs the build)."
+   ],
+   "baseline": [
+    {
+     "metric": "tokens for a Haiku game",
+     "value": "mean 5.1-5.6M weighted by tag; min 2.9M, max 9.4M; 267 games",
+     "label": "VERIFIED",
+     "source": "own script over agents/results/playthrough_runs.csv, column ktokens"
+    },
+    {
+     "metric": "tokens for a Sonnet game",
+     "value": "mean 2.35M, $3.39; 18 games",
+     "label": "VERIFIED",
+     "source": "same script, tag r4s"
+    },
+    {
+     "metric": "time of a game (game clock)",
+     "value": "median 11.1-13.6 h by tag",
+     "label": "VERIFIED",
+     "source": "same script, column play_hours"
+    },
+    {
+     "metric": "wall-clock time of a game or a round",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "no game records start or end (aggregate.py r4 --check, first GAP); the checkout's history is shallow"
+    },
+    {
+     "metric": "evidence scripts",
+     "value": "aggregate 0.12 s, digest 0.24 s, tools_check 32.3 s",
+     "label": "VERIFIED",
+     "source": "run today with time"
+    },
+    {
+     "metric": "emulators",
+     "value": "J defaults to 4; the players' kinds count 3; 7 games a machine in round 4",
+     "label": "VERIFIED",
+     "source": "agents/players/batch.sh:8; agents/config/resources.yaml, fleet-share; rounds.md Dec 27"
+    },
+    {
+     "metric": "agents in round 4",
+     "value": "126 players, 18 interviewers, 18 machines, 6 lead runs, 3 research agents",
+     "label": "VERIFIED",
+     "source": "agents/results/rounds.md, Dec 27 row"
+    },
+    {
+     "metric": "failure rate of games",
+     "value": "1 stuck of 285; 0 of 126 saved",
+     "label": "VERIFIED",
+     "source": "csv column state; status.json of agents/saved_runs"
+    },
+    {
+     "metric": "sessions a game (restart from notes)",
+     "value": "median 31-34 Haiku, 14 Sonnet",
+     "label": "VERIFIED",
+     "source": "csv column sessions"
+    },
+    {
+     "metric": "waiting for a lock or the queue",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "no players job has run through the queue (agents/orchestrator/WORKER.md:8-12); refused.jsonl is not in git"
+    },
+    {
+     "metric": "time of review and QA",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "reviewer is 'unknown' in all 33 TXT tickets; no times stored"
+    },
+    {
+     "metric": "rework",
+     "value": "276 of 959 answers second-hand (28.8%, a floor); 10 of 182 tickets not real; 0 of 33 TXT rejected",
+     "label": "ESTIMATED",
+     "source": "digest.py's phrases counted once an answer; sums of rounds.md rows; ticket headers"
+    },
+    {
+     "metric": "reproducibility",
+     "value": "round 4 comparable: unknown; session logs not stored, so tokens cannot be recounted",
+     "label": "VERIFIED",
+     "source": "aggregate.py r4 --check; ls agents/saved_runs"
+    }
+   ],
+   "findings": [
+    {
+     "id": "PLA-F1",
+     "area": "cost",
+     "severity": "high",
+     "what": "Real tickets per fleet round fell 62, 31, 22, 24 while round 4 cost about $146 (players $56 and $61, interviewers $6, caretakers $23) against $28 for the first.",
+     "evidence": "agents/results/rounds.md, rows Dec 25-26 to Dec 27",
+     "label": "ESTIMATED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-F2",
+     "area": "cost",
+     "severity": "high",
+     "what": "18 Sonnet games cost $61, 108 Haiku games $56; reports per game 17.7 against 17.3.",
+     "evidence": "playthrough_runs.csv, tags r4s, r4e, r4f: dollars, bugs",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-F3",
+     "area": "performance",
+     "severity": "high",
+     "what": "A median 75% of a game's clock passes before the first fight with 8 Badges, 44% before 6 (108 Haiku games of round 4).",
+     "evidence": "battles.csv and status.json of agents/saved_runs, own script",
+     "label": "ESTIMATED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-F4",
+     "area": "reliability",
+     "severity": "medium",
+     "what": "At least 276 of 959 answers are second-hand (139 of 194 on how a fight looked; 39 of 84 from Sonnet games). The fix was built after round 4 and no round stored since holds answers, so it is unmeasured.",
+     "evidence": "digest.py r4 --check; own count with its phrases",
+     "label": "ESTIMATED",
+     "existing_ticket": "TLS-078"
+    },
+    {
+     "id": "PLA-F5",
+     "area": "reliability",
+     "severity": "medium",
+     "what": "Round 5's 54 games survive only as bosses_r5b.csv; its players' tokens are 'not totalled'; interview_cost.csv is absent.",
+     "evidence": "docs/WORKFLOWS.md:405; rounds.md Dec 28; ls agents/results",
+     "label": "VERIFIED",
+     "existing_ticket": "TLS-110"
+    },
+    {
+     "id": "PLA-F6",
+     "area": "security",
+     "severity": "high",
+     "what": "batch.sh, playthrough.py and interview.py have no approval check; a job is tied to a branch name, not a machine.",
+     "evidence": "agents/players/batch.sh:14; interview.py:131; job_auth.py docstring",
+     "label": "VERIFIED",
+     "existing_ticket": "TLS-132"
+    },
+    {
+     "id": "PLA-F7",
+     "area": "architecture",
+     "severity": "medium",
+     "what": "Three analyst seats have no brief and no stored work; the interviewer as Haiku at medium has never run.",
+     "evidence": "grep of the seat names: two config files only; TLS-109 line 42",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-F8",
+     "area": "cost",
+     "severity": "medium",
+     "what": "16 of the 22 text tickets found by players or the lead were seen by 11 or more games (up to 61); 3 by four or fewer.",
+     "evidence": "seen and found_by of agents/tickets/archive/TXT-*.md",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    }
+   ],
+   "optimizations": [
+    {
+     "id": "PLA-O1",
+     "problem": "The lead cannot tell first-hand answers from second-hand without reading all 959.",
+     "evidence": "PLA-F4; interviews.json holds counts by theme only",
+     "proposed_change": "digest.py lists, for each theme, the answers not marked second-hand (run and line) and their total, in a new file for new rounds.",
+     "expected_benefit": "At least 276 fewer answers to read, about 29% of 524k characters.",
+     "expected_cost": "One small script ticket; TLS-078 cost 102k tokens.",
+     "risk": "The phrases are a floor (a wider set gives 341).",
+     "dependencies": "TLS-134 (same file)",
+     "rollback": "Revert the script.",
+     "verification": "A test on round 4: 276 marked.",
+     "confidence": "high",
+     "needs_owner": false,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-O2",
+     "problem": "A fleet of 54 mostly repeats what a few games report.",
+     "evidence": "PLA-F1, PLA-F8",
+     "proposed_change": "A round's plan names its question and its games: by default 18 (one a type), ending at the Badge the question concerns (`--until N`).",
+     "expected_benefit": "About 187M weighted tokens and $19 a fleet (36 games at 5.2M, $0.52).",
+     "expected_cost": "A rule in the guides; no code.",
+     "risk": "Faults few games meet are missed (3 of 22).",
+     "dependencies": "TLS-110 for a balanced draw of 18",
+     "rollback": "Plan 54 again.",
+     "verification": "Real tickets per million tokens in rounds.md.",
+     "confidence": "medium",
+     "needs_owner": true,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-O3",
+     "problem": "A question about late bosses pays for the whole game before them.",
+     "evidence": "PLA-F3; agents/teams/README.md:137 (planned, not built)",
+     "proposed_change": "The launcher keeps a save at each Badge and can start a game from one.",
+     "expected_benefit": "Up to about 75% of a League round's player tokens, if tokens follow the clock (312-512k an hour, p10-p90).",
+     "expected_cost": "A hard tools ticket; not measured.",
+     "risk": "A player on a save it did not play answers second-hand; saves of an older build may not fit a changed game.",
+     "dependencies": "TLS-132, TLS-133",
+     "rollback": "Start at the beginning as today.",
+     "verification": "A trial of one game from Badge 7, on the owner's yes.",
+     "confidence": "medium",
+     "needs_owner": true,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-O4",
+     "problem": "The Sonnet line cost more than all Haiku games of round 4.",
+     "evidence": "PLA-F2",
+     "proposed_change": "A fleet job names Haiku unless the owner's yes names another model and why.",
+     "expected_benefit": "$61 of round 4's $146.",
+     "expected_cost": "A line in the guides.",
+     "risk": "Loses the stronger player (3.3 losses a game against about 10).",
+     "dependencies": "none",
+     "rollback": "Name the model in the yes.",
+     "verification": "The job's MODEL in authorized_jobs.json.",
+     "confidence": "high",
+     "needs_owner": true,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "PLA-O5",
+     "problem": "Players', interviewers' and caretakers' tokens of a round are not collected.",
+     "evidence": "PLA-F5; agents/teams/README.md:140",
+     "proposed_change": "The collection takes each machine's rows of playthrough_runs.csv and interview_cost.csv from its branch; the manifest totals them.",
+     "expected_benefit": "A round's cost from files, not an estimate.",
+     "expected_cost": "A normal tools ticket.",
+     "risk": "Low.",
+     "dependencies": "TLS-110, TLS-111",
+     "rollback": "Revert the script.",
+     "verification": "A test with two made-up branches.",
+     "confidence": "medium",
+     "needs_owner": false,
+     "existing_ticket": "TLS-110 and TLS-111 in part"
+    }
+   ],
+   "commands_run": [
+    {
+     "command": "python3 agents/orchestrator/aggregate.py r4 --check",
+     "last_line": "GAP: not shown comparable: whether every game and job ran on one commit and one ROM is not recorded (exit 1)",
+     "seconds": 0.12
+    },
+    {
+     "command": "python3 agents/orchestrator/digest.py r4 --check",
+     "last_line": "by type: BUG 49, DARK 47, ... WATER 55 (exit 0)",
+     "seconds": 0.24
+    },
+    {
+     "command": "python3 tests/tools_check.py",
+     "last_line": "OK (skipped=1), 74 tests",
+     "seconds": 32.3
+    },
+    {
+     "command": "own read-only scripts over playthrough_runs.csv, agents/saved_runs and the TXT tickets (in the scratch folder)",
+     "last_line": "answers 959 second-hand (digest phrases) 276 28.8%"
+    }
+   ],
+   "for_the_owner": [
+    "Should a fleet still include a Sonnet line ($61 for 18 games in round 4)?",
+    "May a round be 18 games that end at the Badge its question concerns, instead of 54 full games?",
+    "Should starting from a save at a Badge be built before the next fleet?",
+    "Do the three analyst seats without a brief stay, and who writes the team's brief?"
+   ],
+   "not_done": "Nothing was started: no emulator, player or agent. Wall-clock times, lock waits and review times are not stored, so not measured. I did not read docs/HANDOFF.md, the 959 answers one by one or the 8,522 report lines. Whether round 5 ran interviewers is unknown. tools_check ran while a story check loaded the machine."
+  },
+  "art": {
+   "team": "art (lens teams ui, animation, sprites)",
+   "summary": "1. The evidence does not survive. 46 of the 76 tickets cite a sheet or picture; 44 of those are in no clone (album, screen and animation sheets are git-ignored). The sprites team's first source, the album, exists only on a machine that played, so a sprite round today needs paid players.\n2. Rejection is taste, not error. All 13 rejected tickets were dropped on the owner's word, all among the 63 that needed a yes (21%). Four animation proposals were built and fully checked before the pick, then restored.\n3. The pipeline as written has never run. In four rounds the leads looked at sheets themselves; four of the six seats (the artists) have no stored work. Only 1 of 19 generator scripts has a check.",
+   "architecture": "1. The owner names the team (a rule: agents/teams/README.md:5, 134).\n2. The orchestrator starts the art lead.\n3. The lead reads the cheapest source. ui: agents/results/agent_reports.md, then tests/play/screens.py (built ROM, one emulator, a saved game from agents/saved_runs, 126 in git). animation: tests/play/anim_sheet.py (built ROM, one emulator, agents/mcp/saves/route101-bag.sav; --list-shared needs neither). sprites: agents/players/album.py (Pillow only, but reads agents/runs/*/album, which no clone has).\n4. The lead names sheets and waits: the orchestrator starts an inspector per sheet (at most 20 lines back).\n5. The lead returns proposals; the orchestrator files them (ticket.py propose) and checks duplicates.\n6. Waits for the owner: 63 of 76 tickets needed a yes; a redrawn screen needs three options as pictures, drawn by a coder first.\n7. A coder in a worktree changes the generator or battle_anim_scripts.s; a reviewer reads it; pre_push.py runs the checks its paths ask for (test-routing.yaml:170-186); a new picture is looked at.\n8. The orchestrator closes the ticket and writes rounds.md.",
+   "performance": "Stored step times exist only for checks: palettes 5.8 s (4.9 s today), tools 23.2 s (it tests screens.py on a stand-in). No sheet run, lead run, inspector call or review has a stored time; a picture job's limit is 30 minutes, one emulator, one retry (resources.yaml:149-155). By tokens, about five sixths went to building: 13.67M on tickets against roughly 2.6M for about 12 art lead runs (estimated at 0.2M a run).\nSide by side: sheets on several machines (each needs the built ROM; one picture job per checkout, lock group `pictures`); inspectors, one sheet each. Not side by side: animation tickets, which all change app/data/battle_anim_scripts.s and were batched to one coder; the owner's pick.",
+   "reliability": "Done twice: Brick Break, Aerial Ace, Mud Shot and Knock Off were built with full checks, rejected, then restored byte for byte (ANI-024 log, Dec 26). ANI-008 (141k) repaired moves that shared scripts reworked by the first six animation tickets. UI-029 was filed as not reproduced, then fixed as real (227k); rounds.md still counts it as not real. `found_by` spells three leads eight ways.\nWould fail unseen today: a hand edit of a redrawn screen (no check compares a generated picture with its script); a cited sheet lost with its machine; `album.py --new` on a new machine repeating everything (album_done.txt is git-ignored); a lead opening sheets itself.",
+   "security": "Refused by a file: paid players without a recorded approval (scheduler.py:282-290, job_auth.py:100, resources.yaml:14 `approved: false`; authorized_jobs.json is empty); a needs-yes ticket becoming approved without the yes (ticket.py:268). Picture jobs are `needs_model: false` and cost no tokens.\nHeld by a rule only: starting a lead, inspector or artist (the README's rules; role files withhold only cloud and scheduling tools, inspector.md:6, artist.md:6); `monotype_sprite_looks.py --apply` (line 1593) and the *_gfx.py generators, which write game pictures for whoever runs them. The push gate checks tests, not the yes. All 63 needs-yes art tickets carry `owner_yes: unknown`; by reading, ticket.py:268 compares only with \"-\", so a reopened one would pass.",
+   "cost": "Recorded on the 76 tickets, as coders reported: 13.67M (ui 5.28M, animation 6.22M, sprites 2.17M). Per completed ticket with a number (53): mean 244k, median 213k. By size: small 187k, normal 219k, hard 661k, so small and normal barely differ. Lead: about 0.2M a run, 34k to 73k per filed art ticket (estimated). Rework floor: 0.75M on rejected tickets plus 0.14M for ANI-008, 6.5%; a floor because 7 of 13 rejected tickets record 0 though options or proposals were made. No number is stored for an inspector, a sheet or any single seat, so no seat's model or effort can be judged.",
+   "registry_corrections": [
+    "G-ART and L-SPR: 'sheets need the emulator' is wrong for the album. album.py needs only Pillow but reads agents/runs/*/album, git-ignored and left out of saved games (backup.py:63): it depends on S-PLAYERS, a paid round on a machine still alive.",
+    "L-ANI owner_gate 'new art': the brief says every change needs the yes, and changes are script-only (animation.md:10, 13).",
+    "S-GEN test_method 'the check palettes': it covers 1 of 19 monotype_* scripts; the story check reads monotype_boss_text (story_check.py:36); the ten *_gfx.py have no check.",
+    "G-ART 'palettes (5.0 s)': the newest commit's record is `skipped` on the owner's word; the last run stored is 5.8 s (agents/results/checks/6eb092b0/palettes.json).",
+    "G-ART: of 6 seats only the lead and visual QA have stored work; artist.md was added Dec 30 (TLS-109).",
+    "S-PLAY: the sheets are the job kind picture-sheets (resources.yaml:149), tested by `tools`; no time is stored for them."
+   ],
+   "baseline": [
+    {
+     "metric": "time: palettes check",
+     "value": "4.9 s today, exit 0, '0 built palettes compared' (no build in this checkout, so the gate's pass pattern would not match); 5.8 s stored",
+     "label": "VERIFIED",
+     "source": "python3 app/dev_scripts/monotype_rich_palettes.py --check; agents/results/checks/6eb092b0/palettes.json"
+    },
+    {
+     "metric": "time: one sheet run (screens.py, anim_sheet.py)",
+     "value": "limit 30 minutes, 1 retry; real time unknown",
+     "label": "UNVERIFIED",
+     "source": "no record stored; needs an emulator, which this audit may not start (resources.yaml:149-155)"
+    },
+    {
+     "metric": "emulators and cores per picture job",
+     "value": "1 and 1; one job per checkout",
+     "label": "VERIFIED",
+     "source": "agents/config/resources.yaml:39, 151-153"
+    },
+    {
+     "metric": "tokens per completed ticket (coder)",
+     "value": "mean 244k, median 213k (53 tickets)",
+     "label": "ESTIMATED",
+     "source": "sum of the `tokens` fields of agents/tickets/archive/{UI,ANI,SPR}-*.md"
+    },
+    {
+     "metric": "tokens per lead run",
+     "value": "about 0.2M to 0.24M",
+     "label": "ESTIMATED",
+     "source": "rounds.md: 1.7M/8, 1.4M/7, 1.7M/7 lead runs, all teams"
+    },
+    {
+     "metric": "tokens per inspected sheet",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "rounds.md gives inspectors only inside 'subagents'; no per-agent record of those days is stored"
+    },
+    {
+     "metric": "agents: seats with stored work",
+     "value": "2 of 6 (lead: 52 tickets found; visual QA: ANI-008)",
+     "label": "VERIFIED",
+     "source": "grep found_by; agents/config/models.yaml:23-28"
+    },
+    {
+     "metric": "failure rate: rejected tickets",
+     "value": "13 of 76 (17%); 13 of 63 needing a yes; 0 of 13 without",
+     "label": "VERIFIED",
+     "source": "grep status and needs_owner over the 76 tickets"
+    },
+    {
+     "metric": "rework",
+     "value": "at least 0.89M of 13.67M (6.5%)",
+     "label": "ESTIMATED",
+     "source": "tokens of the 13 rejected tickets plus ANI-008"
+    },
+    {
+     "metric": "waiting for a lock or queue",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "no picture job has a stored record; the queue did not exist in the rounds of Dec 25 to 27"
+    },
+    {
+     "metric": "time of review and QA",
+     "value": "unknown",
+     "label": "UNVERIFIED",
+     "source": "assignee, reviewer, tests and paths are `unknown` on all 76 tickets"
+    },
+    {
+     "metric": "reproducibility of evidence",
+     "value": "2 of 46 cited pictures are in git (UI-028, UI-029, under agents/saved_runs, not the agents/runs path written)",
+     "label": "VERIFIED",
+     "source": "git ls-files against each ticket's evidence line"
+    },
+    {
+     "metric": "correctness of the output",
+     "value": "0 of 13 rejections called the fault unreal; inspector accuracy unknown",
+     "label": "UNVERIFIED",
+     "source": "no inspector's list is stored; judging one needs looking at a sheet"
+    }
+   ],
+   "findings": [
+    {
+     "id": "ART-F1",
+     "area": "reliability",
+     "severity": "high",
+     "what": "44 of the 46 tickets that cite a sheet or picture cite one no clone holds. 22 animation tickets give the command instead, which now draws the reworked move, not the one judged.",
+     "evidence": "git ls-files has no album, screen or animation sheet ('album' matches only album.py); agents/.gitignore:8-15; tests/play/.gitignore",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-F2",
+     "area": "architecture",
+     "severity": "high",
+     "what": "The sprites team's first source cannot be made from the repository: the album's pictures are left out of saved games, and agents/results/album/ is absent.",
+     "evidence": "agents/players/backup.py:12, 63; agents/teams/sprites.md:6",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-F3",
+     "area": "reliability",
+     "severity": "medium",
+     "what": "Only 1 of 19 monotype_* generators has a check; no check compares a generated picture with its script, so the rule 'never by hand' is enforced by nothing for the redrawn screens.",
+     "evidence": "grep -l -- --check app/dev_scripts/*.py gives monotype_rich_palettes.py only; test-routing.yaml:184-185",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-F4",
+     "area": "architecture",
+     "severity": "medium",
+     "what": "The flow in the briefs (the lead names sheets, the orchestrator starts an inspector) has no stored run: in four rounds the leads looked at sheets themselves.",
+     "evidence": "agents/results/rounds.md, row Dec 25-26: 'leads cannot start inspectors, so they looked at sheets themselves'",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-F5",
+     "area": "cost",
+     "severity": "medium",
+     "what": "All 13 rejections are the owner's taste. Four animation proposals ran the full test suite before the pick and were then restored byte for byte.",
+     "evidence": "last log line of each rejected ticket; ANI-012 log (full make check before the pick); ANI-024 log, Dec 26",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-F6",
+     "area": "cost",
+     "severity": "medium",
+     "what": "Token records are incomplete: 17 of 76 tickets record 0 (7 of the 13 rejected), 18 share five batch values, and nothing is stored per inspector or sheet.",
+     "evidence": "scratch script over the tickets' `tokens` fields: 25135 seven times, 57051, 68722 and 168518 three times each",
+     "label": "VERIFIED",
+     "existing_ticket": "TLS-126 (partly)"
+    },
+    {
+     "id": "ART-F7",
+     "area": "architecture",
+     "severity": "low",
+     "what": "A picture-sheets job can write only into git-ignored folders, and the round's collection takes only a simulator job's files: sheets made on a pool machine reach no inspector.",
+     "evidence": "agents/config/resources.yaml:158-161; docs/WORKFLOWS.md, 'A round's evidence'",
+     "label": "VERIFIED",
+     "existing_ticket": "TLS-111 (simulator results only)"
+    },
+    {
+     "id": "ART-F8",
+     "area": "reliability",
+     "severity": "low",
+     "what": "Eight archived tickets say the option sheets stay in app/dev_scripts/monotype_ui_options.py; the file is not in the repository, and no stored script draws three options for a screen.",
+     "evidence": "git ls-files | grep -c monotype_ui_options gives 0; UI-018, UI-020, UI-021, UI-024, UI-026 last log lines",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-F9",
+     "area": "security",
+     "severity": "medium",
+     "what": "Starting a lead, inspector or artist, and running a generator or `--apply` that writes game pictures, are held by rules, not by a file that refuses.",
+     "evidence": "agents/teams/README.md:77-80 ('not a lock'); app/dev_scripts/monotype_sprite_looks.py:1593",
+     "label": "VERIFIED",
+     "existing_ticket": "none"
+    }
+   ],
+   "optimizations": [
+    {
+     "id": "ART-O1",
+     "problem": "A sheet cited as evidence is lost with its machine (ART-F1, F2, F7).",
+     "evidence": "44 of 46 cited pictures not in git; resources.yaml:158-161",
+     "proposed_change": "A picture job may write into the round's job folder, and the collection lists the sheets as results. When a ticket is filed, the one cited sheet is copied there, as backup.py already keeps the shots a report points to.",
+     "expected_benefit": "Every new art ticket's picture is visible from a clone; a pool machine's sheets reach an inspector.",
+     "expected_cost": "One tools ticket (the median art ticket cost 213k; a tools ticket is unmeasured here). Storage per sheet unknown.",
+     "risk": "The public repository grows.",
+     "dependencies": "TLS-111, TLS-125",
+     "rollback": "Remove the pattern and the copied files.",
+     "verification": "A script counts tickets whose evidence path resolves in git ls-files.",
+     "confidence": "medium",
+     "needs_owner": false,
+     "existing_ticket": "none (TLS-111 is the sibling for simulator files)"
+    },
+    {
+     "id": "ART-O2",
+     "problem": "A hand-edited or stale generated picture is found by nothing (ART-F3).",
+     "evidence": "1 of 19 generators has a check",
+     "proposed_change": "A check outside app/ runs each *_gfx.py in a scratch copy and compares its output with the committed files.",
+     "expected_benefit": "CLAUDE.md's rule 3 gets a check for ten screen generators.",
+     "expected_cost": "One tools ticket; no tokens per run.",
+     "risk": "A generator may not reproduce today's files; that is unknown until first run and would itself be a finding.",
+     "dependencies": "Pillow; routing in test-routing.yaml",
+     "rollback": "Remove the check from the routing table.",
+     "verification": "Change one pixel of a generated picture: the check fails.",
+     "confidence": "medium",
+     "needs_owner": false,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-O3",
+     "problem": "Proposals needing a yes ran the full suite before the owner's pick; 21% of such tickets were rejected (ART-F5).",
+     "evidence": "ANI-012 log; ANI-024 log, where the approved batch ran the full suite again",
+     "proposed_change": "In animation.md: before the pick only the build, the narrowed animation test and the sheet; the full checks once, on the batch the owner approved.",
+     "expected_benefit": "One full unit-test run (541.4 s, the machine full) fewer per proposal branch.",
+     "expected_cost": "A brief's edit.",
+     "risk": "A proposal shown to the owner has a fault found only later, before any merge.",
+     "dependencies": "none",
+     "rollback": "Restore the brief.",
+     "verification": "The next animation round's ticket logs.",
+     "confidence": "medium",
+     "needs_owner": false,
+     "existing_ticket": "none"
+    },
+    {
+     "id": "ART-O4",
+     "problem": "No cost is known per sheet, inspector or seat (ART-F6).",
+     "evidence": "17 tickets record 0; rounds.md lumps inspectors into 'subagents'",
+     "proposed_change": "Each lead, inspector and artist start carries a label with the lens team and the sheet, so agent_cost.py can report per sheet and seat.",
+     "expected_benefit": "The seats' models can be judged with numbers after one round.",
+     "expected_cost": "Part of TLS-126.",
+     "risk": "none known",
+     "dependencies": "TLS-126, TLS-117",
+     "rollback": "Drop the labels.",
+     "verification": "agent_cost.py --by-ticket shows a row per sheet.",
+     "confidence": "medium",
+     "needs_owner": false,
+     "existing_ticket": "TLS-126"
+    }
+   ],
+   "commands_run": [
+    {
+     "command": "python3 app/dev_scripts/monotype_rich_palettes.py --check",
+     "last_line": "guard rails: 0 failures",
+     "seconds": 4.9
+    },
+    {
+     "command": "git ls-files | grep -E '\\.(png|gif|jpg)$' | grep -vc '^app/'",
+     "last_line": "2298 (2186 players' shots in agents/saved_runs, 58 tests/unit, 51 calibration charts, 3 others)"
+    },
+    {
+     "command": "git ls-files | grep -ci album",
+     "last_line": "1"
+    },
+    {
+     "command": "python3 (scratch script: header fields of the 76 tickets)",
+     "last_line": "complete 63, rejected 13; tokens 13671958; zero 17"
+    },
+    {
+     "command": "grep -lE -- '--check' app/dev_scripts/*.py",
+     "last_line": "app/dev_scripts/monotype_rich_palettes.py"
+    },
+    {
+     "command": "git rev-parse --is-shallow-repository",
+     "last_line": "true"
+    }
+   ],
+   "for_the_owner": [
+    "A sprite round cannot start from the repository: the album exists only on a machine that played. Either sheets that tickets cite are kept (the repository grows), or each sprite round follows a round of players.",
+    "One in five things that needed your yes was drawn or built before you said no. Should animation proposals get only the cheap checks before your pick?",
+    "Four of the six art seats (art director and three artists) have never worked; there is no number yet to say whether their models fit."
+   ],
+   "not_done": "No picture was opened, no sheet script or emulator run. This clone is shallow (72 commits, from Dec 29), so how often a generated file changed, and when monotype_ui_options.py left, were not measured. For an inspector: agents/saved_runs/fire-average-1-r4s/shots/bug-4.png and agents/saved_runs/ghost-average-1-r4f/shots/bug-12.png, the only ticket pictures in git: do they show what UI-028 and UI-029 describe? The ticket.py:268 remark is from reading, not from a run."
+  }
+ },
+ "verifies": [
+  {
+   "verdicts": [
+    {
+     "id": "BAL-F1",
+     "verdict": "confirmed",
+     "evidence": "plan.py:169-170 puts --out/--summary last; my fullmatch of the sim-share rest (resources.yaml:136) gives False as printed, True reordered.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-F2",
+     "verdict": "partly",
+     "evidence": "Command words may only write into the job's folder (scheduler.py:218-222). But run_job.py refuses only an existing record, not an existing CSV, agents/results is not in SOURCES, and sim.py skips rows already in --out.",
+     "correction": "An earlier CSV placed or committed in the job's folder first would be topped up. No queue step does that; 'cannot be a queue job' is too strong."
+    },
+    {
+     "id": "BAL-F3",
+     "verdict": "confirmed",
+     "evidence": "j is in NOT_SAVED (sim.py:460), the rate is only printed (742-743), and no .log file is tracked.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-F4",
+     "verdict": "partly",
+     "evidence": "WORKFLOWS.md says the settings file is not collected. But every CSV row carries config, and the job record holds rom_sha1, commit and command.",
+     "correction": "What is lost is the expanded settings (save, shapes, emulator and script hashes) and the seeds hash, not the config, ROM or options."
+    },
+    {
+     "id": "BAL-F5",
+     "verdict": "confirmed",
+     "evidence": "38 files with 60,526 rows have no JSON and no config column; sim/README says the owner's tables came from r5t.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-F6",
+     "verdict": "partly",
+     "evidence": "There are 18 lever JSONs: 17 hold 18 or 19 commits, all uncommitted; lever_baseline holds 1. The hash (sim.py:473-474) omits harness.lua and mcp_server.py.",
+     "correction": "17 of 18, not 16 of 17."
+    },
+    {
+     "id": "BAL-F7",
+     "verdict": "confirmed",
+     "evidence": "balance.md step 3 gives a sim.py line to run by hand; WORKFLOWS says tools run by hand take no lock; scheduler.py:285-286 holds sim jobs without a dated yes.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-F8",
+     "verdict": "confirmed",
+     "evidence": "Run: FileNotFoundError teachable_learnsets.h (a gitignored build product), exit 1; test-routing.yaml's 'sets' check has no needs_rom.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-F9",
+     "verdict": "confirmed",
+     "evidence": "The four seat names occur only in models.yaml and teams/README; rounds.md:9 and 15 show overruns; 8 tickets cite the two reports, which no commit holds.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-F10",
+     "verdict": "confirmed",
+     "evidence": "tests/play has no check_sim.py; agents/sim/tests has only test_tuning_guard.py; nothing under tests/ fights a battle through sim.py.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-B1",
+     "verdict": "confirmed",
+     "evidence": "My runs: check_sets 0.21 s exit 1; 4 tests 0.55 s; 42 tests 1.5 s; check.py 42.2 s, 6 folders, 0 faults.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-B2",
+     "verdict": "partly",
+     "evidence": "Row and file counts match, but 90,413 of the 1,535,664 rows have outcome 'impossible' (no team can stand at that level).",
+     "correction": "1,445,251 fought battles in the 37 files."
+    },
+    {
+     "id": "BAL-B3",
+     "verdict": "partly",
+     "evidence": "rows/2.5 per second gives 171 h and 56,040 per type gives 6.2 h, but both count impossible rows (86,691 of 1,140,480 lever rows).",
+     "correction": "About 161 h for controlled fights; the lever figure is also overstated."
+    },
+    {
+     "id": "BAL-B4",
+     "verdict": "partly",
+     "evidence": "2,713 stored lines all say -j 4, but they are planned command lines, not run records (cf. BAL-F3); rounds.md also shows 4 helper machines in round 5.",
+     "correction": "Planned: 4 a machine, 18 machines for the controlled runs; actual emulator use is not recorded."
+    },
+    {
+     "id": "BAL-B5",
+     "verdict": "partly",
+     "evidence": "5,721,425 over 22 matches the nonzero tokens without BAL-001, but 29 tickets are complete.",
+     "correction": "Mean of the 22 tickets with a recorded nonzero count, excluding BAL-001 (99M); not per completed ticket."
+    },
+    {
+     "id": "BAL-B6",
+     "verdict": "confirmed",
+     "evidence": "models.yaml lists 5 balance seats; the other four names occur only there and in teams/README.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-B7",
+     "verdict": "partly",
+     "evidence": "Timeouts in the 37 files are 10, but 'impossible' rows (90,413) also have no result and sit in the denominator.",
+     "correction": "10 timeouts in 1,445,251 fought battles."
+    },
+    {
+     "id": "BAL-B8",
+     "verdict": "partly",
+     "evidence": "5 rejected of 34 holds, but rejected tickets were never built (tokens 0). BAL-034's second pass followed an owner's choice; BAL-015 has a 'second step, after the review'.",
+     "correction": "Rejections are not rework; BAL-015 is rework the claim omits."
+    },
+    {
+     "id": "BAL-B9",
+     "verdict": "confirmed",
+     "evidence": "Each of the 37 JSONs holds one config and one ROM; three ROMs overall (18, 18 and 1 files).",
+     "correction": ""
+    },
+    {
+     "id": "BAL-B10",
+     "verdict": "partly",
+     "evidence": "sim_fit_r5b.md gaps for the first eight run 2 to 29, but the 29 (Route 110) is starred as not comparable and left out of the means.",
+     "correction": "2 to 12 without it, and measured against an older game than today's."
+    },
+    {
+     "id": "BAL-O1",
+     "verdict": "confirmed",
+     "evidence": "The refusal reproduces; 56,040 fights per type is about 6.2 h against a 120-minute limit; I found no open ticket. Each profile alone is about 25 minutes and already has its own lines, so cutting is easy.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-O2",
+     "verdict": "partly",
+     "evidence": "No ticket found. A top-up works today if the earlier CSV is already in the job's folder, so the gap is that no step puts it there with a checked sha1.",
+     "correction": "Do not state that such a job necessarily fights everything again."
+    },
+    {
+     "id": "BAL-O3",
+     "verdict": "partly",
+     "evidence": "TLS-111's log notes the JSON is not collected. aggregate.py:223-231 already fails on differing commits or ROMs, and cells.py never adds two configs. A what-if round has different configs on purpose.",
+     "correction": "Failing --check on any config difference would fail every lever round; compare per lever setting."
+    },
+    {
+     "id": "BAL-O4",
+     "verdict": "confirmed",
+     "evidence": "balance.md step 3 tells the reader to run sim.py; no open ticket names balance.md. The proposed queue route depends on O1.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-R1",
+     "verdict": "partly",
+     "evidence": "found_by counts 7, 14 and 6 (plus 7 others) match. TLS-134 is about round collection in general; TLS-137 is about players or simulator jobs.",
+     "correction": "Neither is only about simulator jobs."
+    },
+    {
+     "id": "BAL-R2",
+     "verdict": "confirmed",
+     "evidence": "git grep of the four seat names finds models.yaml and teams/README only.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-R3",
+     "verdict": "confirmed",
+     "evidence": "The unbuilt run tracebacks with exit 1; the 4 sim tests are all in test_tuning_guard.py.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-R4",
+     "verdict": "partly",
+     "evidence": "The hash facts hold (at sim.py:473-474; sim.c is covered through the ROM). But the registry's '(hashed)' matches evidence_check.py FILES, which does include harness.lua and sim.c.",
+     "correction": "Not a registry error; at most clarify that '(hashed)' is not the config hash."
+    },
+    {
+     "id": "BAL-R5",
+     "verdict": "confirmed",
+     "evidence": "rounds.md:17 records simulator machines at about $5.2 and $9.7; L-BAL lists the simulator under reads-first, described as costing no tokens.",
+     "correction": ""
+    },
+    {
+     "id": "BAL-R6",
+     "verdict": "confirmed",
+     "evidence": "My run took 42.2 s against the registry's 47.7.",
+     "correction": "This is run-to-run timing, not an error in the recorded figure."
+    }
+   ],
+   "missed": [
+    {
+     "what": "The first input balance.md names, gym_attempts, has no round r5b games, and the simulator-versus-real fit predates BAL-034. No real-game evidence in these files describes the current game.",
+     "evidence": "gym_attempts.csv run tags are only all54, r2x54, r3x54, r4e, r4f, r4s; sim_fit_r5b.md; rounds.md shows no player round after r5b."
+    },
+    {
+     "what": "The team guide forbids analysts to start a simulator run, while balance.md step 3 tells the team to start one; three of the five seats are analysts.",
+     "evidence": "agents/teams/README.md:30 versus agents/teams/balance.md step 3."
+    },
+    {
+     "what": "Run times were meant to be kept: each machine was told to commit a log with its fights a minute, and none reached this branch.",
+     "evidence": "agents/sim/calibration/MACHINE.md step 4 (git add -f ... sim_ctl_TYPE.log); git log --all shows no such file in the fetched refs."
+    },
+    {
+     "what": "Stored controlled and lever CSVs are gzipped, but the stored top-up lines write the plain .csv and sim.py skips only rows in that exact file. Rerun from a checkout, they find nothing to skip unless the file is unzipped first.",
+     "evidence": "sim.py 'new_file = not ... Path(args.out).exists()'; calibration_ctl/topup1/FIRE.sh; agents/results/sim_ctl_FIRE.csv.gz."
+    }
+   ],
+   "summary": "30 claims checked: most core findings hold. The main corrections: F2 overstated, F4 and F6 wrong in part, row counts include 90,413 'impossible' non-fights (B2, B3, B7), B5 is not per completed ticket, and R4 is not a registry error. I ran the four named test and check commands; I did not run the simulator or an emulator, and changed nothing in the repository.",
+   "team": "balance"
+  },
+  {
+   "verdicts": [
+    {
+     "id": "PLA-F1",
+     "verdict": "partly",
+     "evidence": "rounds.md gives real tickets 62, 31, 22, 24 and round 4 at $56+$61+$6+$23=$146 against $28.",
+     "correction": "22 to 24 is a rise. $146 includes interviewers and caretakers while $28 is players only (players alone: $117). Round 4 had 126 games against 54, its 24 includes owner-decision and cleanup tickets, and round 5 (3 tickets, another question) is left out."
+    },
+    {
+     "id": "PLA-F2",
+     "verdict": "confirmed",
+     "evidence": "CSV: r4s 18 games, $61.11, 17.67 reports a game; r4e+r4f 108 games, $56.1, 17.30.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-F3",
+     "verdict": "confirmed",
+     "evidence": "My script over battles.csv and status.json of the 108 Haiku games: median 74.7% of the clock before the first fight with 8 Badges, 43.9% before 6.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-F4",
+     "verdict": "confirmed",
+     "evidence": "digest.py's phrases give 276/959, look and feel 139/194, Sonnet games 39/84. TLS-078's log says the fixed questions were not tried, and only r4 is stored under results/rounds.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-F5",
+     "verdict": "partly",
+     "evidence": "WORKFLOWS.md:405, the Dec 28 'not totalled' and the absent interview_cost.csv hold.",
+     "correction": "Round 5 also survives as bosses_r5b.md, levels_r5b.csv, real_teams_r5b.csv/.md, teams_r5b.md and simulator files made from it, not only bosses_r5b.csv."
+    },
+    {
+     "id": "PLA-F6",
+     "verdict": "confirmed",
+     "evidence": "batch.sh, playthrough.py and interview.py contain no approval check, and the job_auth.py docstring says a job is tied to a branch name, not a machine, and that batch.sh and playthrough.py start for whoever runs them.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-F7",
+     "verdict": "partly",
+     "evidence": "The three seat names occur only in models.yaml and agents/teams/README.md (audit files aside). interview.py became haiku/medium on Dec 30 (7659aa17), after the last round; TLS-109 line 42 gives the old setting.",
+     "correction": "It is one config file and one guide, not two config files."
+    },
+    {
+     "id": "PLA-F8",
+     "verdict": "confirmed",
+     "evidence": "22 TXT tickets have found_by players or text lead; 16 have seen>=11 (max 61) and 3 have seen<=4.",
+     "correction": "'seen' counts games or checks (tickets README:38), not strictly games."
+    },
+    {
+     "id": "PLA-B1",
+     "verdict": "confirmed",
+     "evidence": "267 non-r4s rows: tag means 5.10 to 5.64M, min 2.92M, max 9.44M.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-B2",
+     "verdict": "confirmed",
+     "evidence": "r4s: 18 games, mean 2,351.6 ktokens, $3.395.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-B3",
+     "verdict": "partly",
+     "evidence": "Haiku tag medians of play_hours are 11.14 to 13.62.",
+     "correction": "'By tag' leaves out r4s (Sonnet), whose median is 10.14 h."
+    },
+    {
+     "id": "PLA-B4",
+     "verdict": "not checkable",
+     "evidence": "No stored output of those timings. My runs under a story check: aggregate 0.06 s, digest 0.13 s, tools_check 20.7 s (registry: 23.2 s).",
+     "correction": "Present them as one-off wall times under load, not a baseline."
+    },
+    {
+     "id": "PLA-B5",
+     "verdict": "confirmed",
+     "evidence": "batch.sh:8 has ${J:-4}; fleet-share has emulators 3; 126 games on 18 machines is 7.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-B6",
+     "verdict": "confirmed",
+     "evidence": "The Dec 27 row lists 126 players, 18 interviewers, 18 machines, 6 lead runs and 3 research agents (it also lists coders and check sessions, not counted here).",
+     "correction": ""
+    },
+    {
+     "id": "PLA-B7",
+     "verdict": "confirmed",
+     "evidence": "CSV state: 284 done, 1 stuck of 285; all 126 status.json say done.",
+     "correction": "Covers only games with a row or files; the r5e start that played nothing is outside it."
+    },
+    {
+     "id": "PLA-B8",
+     "verdict": "confirmed",
+     "evidence": "Haiku tag medians of sessions are 31, 32, 32, 32.5 and 34; r4s is 14.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-B9",
+     "verdict": "partly",
+     "evidence": "276/959 holds; five player rounds sum to 182 filed and 172 real; all 33 TXT are complete. The UI-029 ticket log says 'Dec 27: a real fault, fixed'.",
+     "correction": "The 10 'not real' include UI-029, which turned out real. 182 excludes round 5 (3 tickets)."
+    },
+    {
+     "id": "PLA-B10",
+     "verdict": "confirmed",
+     "evidence": "aggregate.py r4 --check prints 'comparable: unknown'; the saved game folders listed hold no session logs.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-O1",
+     "verdict": "partly",
+     "evidence": "interviews.json and digest.py give counts by theme only, and no open ticket asks for a list. TLS-078 (complete) fixes the source, and TLS-134 touches digest.py for another fault.",
+     "correction": "'Without reading all 959' is overstated: themes come from the questions and SECOND_HAND is in digest.py. Value depends on a new round with interviews."
+    },
+    {
+     "id": "PLA-O2",
+     "verdict": "partly",
+     "evidence": "No ticket covers it, and teams README rule 6 (line 138) already says a team bringing mostly repeats sleeps. F1 and F8 suggest repeats but do not test what 18 games would miss.",
+     "correction": "It is not only a plan change: fleet.sh and job_auth.py accept no UNTIL and batch.sh passes no --until (only playthrough.py has it)."
+    },
+    {
+     "id": "PLA-O3",
+     "verdict": "confirmed",
+     "evidence": "teams README:137 says planned, not built; no open ticket matches.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-O4",
+     "verdict": "confirmed",
+     "evidence": "$61.11 against $56.1; job_auth RULES accept any MODEL name, and no open ticket read restricts it.",
+     "correction": "The job already names MODEL (REQUIRED). The new part is refusing non-Haiku without a stated reason, and the evidence does not say why Sonnet was chosen."
+    },
+    {
+     "id": "PLA-O5",
+     "verdict": "partly",
+     "evidence": "The problem holds (Dec 28 row; README:140: the CSV holds only the writing machine's games; no interview_cost.csv).",
+     "correction": "TLS-110 (game facts) and TLS-111 (simulator results) cover neither token file; TLS-117 counts the orchestrator only. No existing ticket covers it."
+    },
+    {
+     "id": "PLA-R1",
+     "verdict": "partly",
+     "evidence": "No player-experience brief exists in agents/teams; the three names are in models.yaml 18, 19, 21 and README 87-89.",
+     "correction": "They are also in models.yaml line 49 (analyst role file's seats); line 17 is the lead."
+    },
+    {
+     "id": "PLA-R2",
+     "verdict": "confirmed",
+     "evidence": "Diff of 7659aa17 changes interview.py from sonnet/low to haiku/medium; TLS-109:42 says the same; the Dec 27 row says 18 Sonnet interviewers.",
+     "correction": "rounds.md gives no effort for the interviewers; 'low' rests on the code and TLS-109."
+    },
+    {
+     "id": "PLA-R3",
+     "verdict": "confirmed",
+     "evidence": "18+54+54+51+126+54=357; the CSV has 285 rows, saved_runs 126 folders, and round 5 has neither.",
+     "correction": ""
+    },
+    {
+     "id": "PLA-R4",
+     "verdict": "confirmed",
+     "evidence": "Registry line 28 lacks both; TLS-134 concerns aggregate.py and digest.py, TLS-137 jobs for players or the simulator (both proposed).",
+     "correction": ""
+    },
+    {
+     "id": "PLA-R5",
+     "verdict": "partly",
+     "evidence": "My run: 74 tests OK, 1 skipped; the skip at tools_check.py:97 needs a build-written header.",
+     "correction": "32.3 s is not reproducible from any stored output (mine 20.7 s, registry 23.2 s)."
+    }
+   ],
+   "missed": [
+    {
+     "what": "Second-hand answers already had a ticket, TLS-078 (complete, seen 121: 230 to 333 of 909 answers), and its fix has never been tried with a model. F4 and O1 should name it and ask for that check in the next interviewed round.",
+     "evidence": "agents/tickets/archive/TLS-078, What and Log: 'the questions themselves are not tried'."
+    },
+    {
+     "what": "Players that read the game as text cannot answer questions about looks, yet the interviewer's brief still asks about animations, aura and VS screen; look and feel has the highest second-hand share (139 of 194).",
+     "evidence": "docs/HANDOFF.md:553-554; BRIEF in agents/players/interview.py; digest.py r4 --check."
+    },
+    {
+     "what": "The next round's interviewer is a different model (Haiku medium, was Sonnet low), so round 4's answer quality and the $6 interview cost are not a baseline for it.",
+     "evidence": "git show 7659aa17 -- agents/players/interview.py; rounds.md Dec 27."
+    }
+   ],
+   "summary": "Most numbers reproduce from the repository. Nothing was refuted outright. The main faults: F1 calls 22 to 24 a fall and compares unlike cost totals; B9 counts UI-029 as not real although it was later fixed as a real fault; O5 credits TLS-110 and TLS-111 with coverage they do not have; O2 needs launcher code for --until in fleet jobs; the timing figures (B4, R5) have no stored output. I changed nothing in the repository; I ran aggregate.py r4 --check, digest.py r4 --check, tools_check.py and read-only scripts.",
+   "team": "player-experience"
+  },
+  {
+   "verdicts": [
+    {
+     "id": "ART-F1",
+     "verdict": "partly",
+     "evidence": "By `evidence:` line I count 52 UI/ANI/SPR tickets citing a sheet or picture, and only UI-028 and UI-029 have the picture in git. 20 lines give an anim_sheet.py command, not 22.",
+     "correction": "About 50 of 52; 20 tickets give the command. For the rejected ANI-012, 019, 022 and 027 the original move was restored, so the command still draws the judged move."
+    },
+    {
+     "id": "ART-F2",
+     "verdict": "confirmed",
+     "evidence": "backup.py:12 and 63 leave the album out, agents/results/album/ is absent and ignored, and sprites.md:6 names it as source 1.",
+     "correction": ""
+    },
+    {
+     "id": "ART-F3",
+     "verdict": "confirmed",
+     "evidence": "There are 19 monotype_*.py scripts and only rich_palettes has --check. I found no Makefile, test or check that regenerates a *_gfx.py picture and compares it; monotype.c:4792 covers the rich palettes only.",
+     "correction": ""
+    },
+    {
+     "id": "ART-F4",
+     "verdict": "partly",
+     "evidence": "Only the Dec 25-26 row (8 lead runs) says the leads looked themselves. The Dec 25 rows record inspectors, and ANI-008 is found_by inspector. architecture-audit.md:258 says it without a count.",
+     "correction": "'In four rounds' is not backed by rounds.md."
+    },
+    {
+     "id": "ART-F5",
+     "verdict": "confirmed",
+     "evidence": "The logs of the 13 show the owner's keep or not-wanted word. ANI-012, 019, 022 and 027 record a full make check before the pick, and ANI-024 (Dec 26) records them restored byte for byte.",
+     "correction": ""
+    },
+    {
+     "id": "ART-F6",
+     "verdict": "confirmed",
+     "evidence": "My script gives 17 zeros, 7 of them rejected. 18 tickets share 25135 (7), 57051, 68722, 168518 (3 each) and 46770 (2).",
+     "correction": "The evidence line omits the fifth value, 46770."
+    },
+    {
+     "id": "ART-F7",
+     "verdict": "confirmed",
+     "evidence": "resources.yaml:154-161 writes to tests/play/results or agents/runs, both ignored. WORKFLOWS 'A round's evidence' collects only the --out and --summary files of a simulator job.",
+     "correction": ""
+    },
+    {
+     "id": "ART-F8",
+     "verdict": "partly",
+     "evidence": "The file is on no local or remote-tracking ref. Eight tickets mention it, but only UI-018, 020, 021, 024 and 026 say the option sheet stays there.",
+     "correction": "UI-009, 023 and 025 say the options were drawn from it. Five say it stays, eight mention it."
+    },
+    {
+     "id": "ART-F9",
+     "verdict": "confirmed",
+     "evidence": "README.md:77-80 says 'not a lock' (about starting sessions), and sprite_looks.py:1593 calls apply() with no guard. .claude/settings.json has only an allow rule for fleet.sh play.",
+     "correction": ""
+    },
+    {
+     "id": "ART-B1",
+     "verdict": "confirmed",
+     "evidence": "My run took 4.8 s, exit 0, '0 built palettes compared'. The stored record says 5.8 s and 2883 compared.",
+     "correction": "The record's folder is the full hash (6eb092b0315d...), not 6eb092b0/."
+    },
+    {
+     "id": "ART-B2",
+     "verdict": "confirmed",
+     "evidence": "resources.yaml:149-153 gives emulators 1, cores 1, group pictures; line 39 gives fixed run folders per checkout.",
+     "correction": ""
+    },
+    {
+     "id": "ART-B3",
+     "verdict": "confirmed",
+     "evidence": "Over the 53 complete tickets with nonzero tokens: mean 243.8k, median 212.8k.",
+     "correction": "10 complete tickets with 0 are left out, and several values are batch splits."
+    },
+    {
+     "id": "ART-B4",
+     "verdict": "confirmed",
+     "evidence": "The rounds.md rows give 212k, 200k and 243k per lead run, across all teams.",
+     "correction": ""
+    },
+    {
+     "id": "ART-B5",
+     "verdict": "confirmed",
+     "evidence": "found_by names a lead on 52 tickets and the inspector on 1; models.yaml:23-28 lists the 6 art seats.",
+     "correction": ""
+    },
+    {
+     "id": "ART-B6",
+     "verdict": "confirmed",
+     "evidence": "13 rejected of 76; needs_owner yes: 50 complete and 13 rejected; no: 13 complete and 0 rejected.",
+     "correction": ""
+    },
+    {
+     "id": "ART-B7",
+     "verdict": "confirmed",
+     "evidence": "Rejected 748,132 plus ANI-008 140,944 is 889k of 13,671,958, or 6.5%.",
+     "correction": ""
+    },
+    {
+     "id": "ART-B8",
+     "verdict": "partly",
+     "evidence": "The pictures of UI-028 and UI-029 are tracked under agents/saved_runs. I count 52 citing tickets, not 46.",
+     "correction": "2 of 52."
+    },
+    {
+     "id": "ART-O1",
+     "verdict": "confirmed",
+     "evidence": "The loss is real (F1, F7), backup.py keeps bug shots, and no open ticket mentions sheets. TLS-111 (in review) covers simulator files only.",
+     "correction": "The fix would not reach album sheets, because album.py is in no job kind."
+    },
+    {
+     "id": "ART-O2",
+     "verdict": "confirmed",
+     "evidence": "No comparison of generated pictures exists, and no open ticket mentions generators or _gfx.",
+     "correction": ""
+    },
+    {
+     "id": "ART-O3",
+     "verdict": "partly",
+     "evidence": "ANI-012 and ANI-024 show the full suite before the pick and again on the approved batch; no ticket covers it.",
+     "correction": "The suite ran once per batch, not per proposal. The 21% includes UI and SPR option tickets, for which I saw no full-suite evidence."
+    },
+    {
+     "id": "ART-O4",
+     "verdict": "partly",
+     "evidence": "No per-sheet or per-seat cost is stored. TLS-126 covers cost per model, labels naming several tickets and still-running agents, not lens-team or sheet labels.",
+     "correction": "Existing ticket: none covers it; TLS-126 is only a neighbour. New labels would not fill the old zeros."
+    },
+    {
+     "id": "ART-R1",
+     "verdict": "partly",
+     "evidence": "album.py needs only Pillow and reads agents/runs/*/album. Only the G-ART row says 'sheets need the emulator'; the L-SPR row just names album.py.",
+     "correction": "The pictures still come from an emulator run with PLAY_RUN set (players, or lab.py)."
+    },
+    {
+     "id": "ART-R2",
+     "verdict": "partly",
+     "evidence": "animation.md:14 (not 10 or 13) says every change needs the yes. ANI-012 says 'Not script only', and ANI-024 is C code in mega_anim.c.",
+     "correction": "The gate is every animation change; changes are not script-only."
+    },
+    {
+     "id": "ART-R3",
+     "verdict": "confirmed",
+     "evidence": "Only rich_palettes has --check, story_check.py:36 imports monotype_boss_text, and the ten *_gfx.py have no check.",
+     "correction": ""
+    },
+    {
+     "id": "ART-R4",
+     "verdict": "confirmed",
+     "evidence": "The 239fcb8f record is 'skipped', by owner; the 6eb092b0315d record passed in 5.8 s.",
+     "correction": "'Newest commit' means the newest with records; HEAD has none. The path needs the full hash."
+    },
+    {
+     "id": "ART-R5",
+     "verdict": "confirmed",
+     "evidence": "Stored work is by leads and the one inspector, none by the artist or director seats. artist.md was added 2026-12-30 in the TLS-109 commit.",
+     "correction": ""
+    },
+    {
+     "id": "ART-R6",
+     "verdict": "partly",
+     "evidence": "resources.yaml:149 is picture-sheets. test-routing sends screens.py and anim_sheet.py to `tools`, but tools_check.py tests screens.py only; I found no time record.",
+     "correction": "The job kind itself is exercised by the orchestrator tests (test_locks, test_scheduler). anim_sheet.py has no test in tools_check.py."
+    }
+   ],
+   "missed": [
+    {
+     "what": "No standing check exercises move animations: the animation tests are compiled out by default, and art tickets enabled and narrowed them by hand, then reverted.",
+     "evidence": "app/include/config/test.h:1146 T_SHOULD_RUN_MOVE_ANIM FALSE; all_anims.c:441; logs of ANI-012, 022 and 027."
+    },
+    {
+     "what": "Proposal branches that the tickets cite for unmerged or rejected work are not present locally or on origin. The clone is shallow, so I could not tell whether their commits survive in history.",
+     "evidence": "Tickets name t/ANI-009, 011, 013, 024, 025; git branch -a has none, and git ls-remote --heads shows no t/ branch."
+    },
+    {
+     "what": "The picture-sheets job kind cannot make sprite sheets: it allows neither album.py nor monotype_sprite_looks.py --sheet.",
+     "evidence": "resources.yaml:154-161 lists only screens.py and anim_sheet.py."
+    },
+    {
+     "what": "animation.md asks for before and after sheets, but anim_sheet.py writes to one ignored folder per move and stores no 'before' to compare against.",
+     "evidence": "animation.md:14; anim_sheet.py:332 --out default tests/play/results/anim; architecture-audit.md:323 notes no comparison exists."
+    }
+   ],
+   "summary": "Of the 28 claims, the main corrections are these. The '44 of 46' and '2 of 46' counts do not reproduce (I get 52 citing tickets, and 20 command tickets, not 22). 'Four rounds' in F4 is backed by one row only. 'Eight tickets say the sheets stay' is five. TLS-126 does not cover O4. The other points largely hold. I ran only reads and the palettes --check, and changed nothing.",
+   "team": "art"
+  }
+ ]
+}

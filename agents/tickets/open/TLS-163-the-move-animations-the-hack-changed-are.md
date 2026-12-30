@@ -1,0 +1,44 @@
+---
+id: TLS-163
+team: tools
+owner_team: art
+title: The move animations the hack changed are played by a standing check
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
+evidence: agents/results/audit-dec30/audit/leads.json, art: the verifier's missed point (the animation tests are compiled out; art tickets switched them on by hand and back)
+depends_on: -
+paths: tests/unit/, agents/config/test-routing.yaml
+assignee: -
+reviewer: -
+tests: make check -j4
+tokens: 0
+---
+
+## What
+The base project's animation tests are compiled out by default. Each animation ticket switched them on, narrowed
+them to its move by hand, and switched them off again, so no check plays the animations the hack changed after
+their ticket is closed.
+
+## Expected outcome
+A later change that breaks one of the hack's changed animations fails a check.
+
+## Proposed change
+To be analysed first: what a narrowed, standing animation test costs in minutes of `make check`, and whether it
+can live in the hack's own test file without a change to the base's settings. Built only after that analysis is
+in the ticket.
+
+## Accepted when
+- The analysis (minutes, files touched) is in the ticket's Log before a builder starts.
+- A deliberately broken animation of one changed move fails the check.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.

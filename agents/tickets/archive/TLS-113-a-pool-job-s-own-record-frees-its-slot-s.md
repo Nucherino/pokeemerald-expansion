@@ -3,7 +3,7 @@ id: TLS-113
 team: tools
 owner_team: engineering
 title: A pool job's own record frees its slot, so one session can serve a slot's next job
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -45,6 +45,7 @@ ended. A job nobody has a record of still needs `--session-ended`.
 - Every test of `agents/orchestrator/tests` passes; the replay of `lost-slot.json` prints what it printed before.
 
 ## Decided
+2026-12-30: complete. built by a coder (d32675cf), accepted by a code-reviewer that did not build it, found ready by QA in its own checkout; merged as a79ebc4b. No session has been kept for a second job on a real machine: that belongs to the first check machine
 
 
 ## Log
@@ -59,3 +60,5 @@ ended. A job nobody has a record of still needs `--session-ended`.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as a79ebc4b with the text of docs/WORKFLOWS.md, 'Jobs and locks' (the two ways a slot comes free). After the merge: test_scheduler.py 53 tests OK, the replay prints 35 lines, docs_check and check_config 0 faults.
+- 2026-12-30, qa-release: QA of the merged commit a79ebc4b, read at 33e7d19c in a checkout of its own: READY. No must-fix, no should-fix. test_scheduler.py 53 OK, the whole folder 319 OK under unshare, the replay's 35 lines identical to the script of e280698d, the document, settings, ticket and evidence checks 0 faults. With made-up queues no record that did not fit freed a slot (another job, try, commit, ROM or command; no end; a wrong state or exit code; a record for slot-lost; a waiting, done or stopped job; the same record twice; a file that is missing, empty, a folder, a list, 50 MB of zeros, deeply nested or not UTF-8), each refused in one line with the queue unchanged; 1,200 combinations of events without a record gave the same exit code, output and queue bytes on both versions. Notes: 'started' and 'heartbeat' ignore --record; for 'failed' only the state is checked; a record shows that the job ended, not that the machine is clean (after lock-timeout or timed-out, ending the session is the safer habit); the queue keeps no list of kept sessions, so idle ones are the orchestrator's to track.
+- 2026-12-30, orchestrator: review to complete. built by a coder (d32675cf), accepted by a code-reviewer that did not build it, found ready by QA in its own checkout; merged as a79ebc4b. No session has been kept for a second job on a real machine: that belongs to the first check machine

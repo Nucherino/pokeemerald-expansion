@@ -1,0 +1,46 @@
+---
+id: TLS-155
+team: tools
+owner_team: player-experience
+title: The digest lists the first-hand answers
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
+evidence: agents/results/audit-dec30/audit/leads.json, player-experience: PLA-F4 (confirmed), PLA-O1 (partly) and the verifier's missed point on TLS-078
+depends_on: TLS-134
+paths: agents/orchestrator/digest.py, agents/orchestrator/tests/test_digest.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_digest.py; python3 agents/orchestrator/digest.py r4 --check
+tokens: 0
+---
+
+## What
+At least 276 of round 4's 959 interview answers are second-hand (139 of 194 on how a fight looked). The digest
+counts answers by theme and does not tell the lead which are first-hand. The fix to the questions (TLS-078) was
+built after round 4 and has never been tried with a model.
+
+## Expected outcome
+For a new round the lead reads the first-hand answers of a theme, and the share of second-hand answers is a number
+of the round.
+
+## Proposed change
+For each theme the digest lists the answers its phrases do not mark as second-hand (run and line) and their
+count, in a new file for new rounds; round 4's stored files are not changed.
+
+## Accepted when
+- A test on round 4's answers: 276 are marked, and the stored `interviews.json` is byte for byte as before.
+- The ticket's Log names the first interviewed round as the place where TLS-078's fix is measured.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
+- 2026-12-30, the orchestrator: depends_on set to 'TLS-134' (it was '-').
+- 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work

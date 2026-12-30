@@ -40,3 +40,4 @@ next change that moves the hash anyway.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: From the balance lead's audit of Dec 30 (BAL-F10, confirmed by its verifier): the ticket names a test that does not exist (tests/play/check_sim.py), and no test fights a known battle through sim.py (agents/sim/tests holds test_tuning_guard.py only). The builder writes the test it needs; the ticket's 'tests' line is corrected when it is approved.
