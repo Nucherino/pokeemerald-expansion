@@ -1,0 +1,25 @@
+The ticket tests on the session's branch, Dec 30 2026, 03:59 UTC (commit cf3526b4 with nine tickets whose owner's yes is dated 2026-12-30).
+Command: python3 -m unittest agents/orchestrator/tests/test_tickets.py
+`python3 agents/tickets/ticket.py check` on the same tickets: 308 tickets, 0 faults.
+The test file sets every loaded copy of the tool to the day 2026-12-29 (line 68), the real tickets' test included.
+
+..........F..................
+======================================================================
+FAIL: test_check (agents.orchestrator.tests.test_tickets.Real.test_check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "agents/orchestrator/tests/test_tickets.py", line 630, in test_check
+    self.assertEqual(self.t.faults(), [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['DOC-007-four-sentences-of-claude-md-that[842 chars]day'] != []
+
+First list contains 9 additional elements.
+First extra element 0:
+'DOC-007-four-sentences-of-claude-md-that-are-no.md: owner_yes is dated 2026-12-30, after today'
+
+Diff is 975 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.990s
+
+FAILED (failures=1)
