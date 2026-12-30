@@ -3,7 +3,7 @@ id: TLS-117
 team: tools
 owner_team: engineering
 title: The orchestrator's own turns are counted with the agents'
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/rounds.md, the two rows of Dec 29 ("Not in these numbers: the orchestrator's own turns"); agents/tickets/README.md, tokens
 depends_on: -
 paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py
-assignee: -
+assignee: coder-6
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py
 tokens: 0
@@ -47,3 +47,5 @@ workflow run; with the marks of `agents/config/resources.yaml` beside the total.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: assignee set to 'coder-6' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

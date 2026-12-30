@@ -3,7 +3,7 @@ id: TLS-123
 team: tools
 owner_team: engineering
 title: The board shows what is open
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, finding tix-2 (confirmed): BOARD.md is 55,075 bytes, all of it closed tickets, and every session is told to look at it
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md
-assignee: -
+assignee: coder-7
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/tickets/ticket.py check
 tokens: 0
@@ -47,3 +47,5 @@ board, every closed one in the second file, and the counts fit.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
+- 2026-12-30, orchestrator: assignee set to 'coder-7' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

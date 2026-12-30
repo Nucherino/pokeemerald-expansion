@@ -3,7 +3,7 @@ id: TLS-111
 team: tools
 owner_team: engineering
 title: Simulator results are collected from a machine's branch
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 9, item 5; agents/orchestrator/aggregate.py, its first lines
 depends_on: -
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py
-assignee: -
+assignee: coder-5
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/aggregate.py r4 --check; python3 tests/evidence_check.py
 tokens: 0
@@ -51,3 +51,5 @@ there with their size and sha1, or missing.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: assignee set to 'coder-5' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
