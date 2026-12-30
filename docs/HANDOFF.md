@@ -4,12 +4,12 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 11:50 UTC): the owner's audit of Dec 30 is running on the branch
+**Start here (Dec 30, 12:30 UTC): the owner's audit of Dec 30 is running on the branch
 `claude/nifty-ramanujan-kb2tzk`. Its first landing is on `dev` since 11:29 UTC; `master` is untouched and takes
 `dev` once, at the end. The second landing is being checked: check machine 1, a cloud session that runs scripts
-only, plays one part of the story check since 11:37 UTC on the owner's yes of Dec 30, and the other four start
-only when its part has passed. Beyond the session's own agents two paid things have run: the seat probe (ended)
-and that one machine. No player and no simulator job has been started.**
+only, played one part of the story check on the owner's yes of Dec 30 and it passed (12:02 UTC); machines 2 to
+5 play the other four parts since 12:16 UTC. Beyond the session's own agents two kinds of paid thing have run:
+the seat probe (ended) and those five machines. No player and no simulator job has been started.**
 - **Where its state is.** `agents/results/audit-dec30/`: `ledger.md` (the repository at the start, the owner's
   twenty-eight decisions word for word, the postconditions, the budget, the log), `plan.md` (the order of the work,
   the two landings, the two sets of documents), `risks.md` (the fifteen unsafe paths, each with its ticket and a
@@ -27,7 +27,8 @@ and that one machine. No player and no simulator job has been started.**
   table says and offered none of the session tools (TLS-142); a change to a check's own script needs a second
   party's word (TLS-107); the story check can be run in parts, each with a record of its own (TLS-112; one real
   part passed here: two types in 709 s), and a set of parts from several machines is planned, published and
-  collected by `agents/orchestrator/gate_parts.py` (TLS-114; no machine has run yet), which also reads a later
+  collected by `agents/orchestrator/gate_parts.py` (TLS-114; the first real machine ran one part on Dec 30 and
+  its record passed, "Being checked now" below), which also reads a later
   record of the same name (TLS-169); the gate never writes over
   a record the branch holds (TLS-147); a pool job's own record frees its slot (TLS-113) and a pool machine reads
   the approval, the kinds and the retired profiles from `dev` (TLS-121); the launcher reads a draw (TLS-110, tried
@@ -56,10 +57,16 @@ and that one machine. No player and no simulator job has been started.**
   reads a space and a comment as YAML does (TLS-167); the settings check sees a model or an effort wherever one
   can be set (TLS-135); a reviewer's or QA's verdict is a line of a fixed form that names its commit, and the
   moves to `review` and `complete` rest on it (TLS-171); the pool machine's brief says how the job's commit gets
-  into the checkout (DOC-022; no pool machine has run a job of it). **Where each of these is:** `dev` holds,
+  into the checkout (DOC-022; no pool machine has run a job of it); the evidence check says "not run" for a
+  `dev` it cannot read, and its advice works in a clone of one branch (TLS-165); withdrawing a job from the
+  queue refuses what would hide a running job or break the queue's history (TLS-182); a pool slot runs a job
+  only on a commit that `dev` holds, unless the job's kind says `commit: any` (TLS-137); the reviewer's and QA's
+  role files name the verdict words the ticket tool takes (DOC-027); and three sentences about the settings
+  check are exact (DOC-028). **Where each of these is:** `dev` holds,
   since the first landing, everything of this paragraph up to TLS-120; the second landing's candidate adds
   TLS-168, TLS-145, TLS-169, DOC-019, DOC-020, TLS-140, TLS-122, TLS-150, TLS-134, TLS-170, DOC-021 and DOC-023;
-  TLS-167, TLS-135, TLS-171 and DOC-022 wait for the third. Fifty of the audit's 105 tickets are closed.
+  TLS-167, TLS-135, TLS-171, DOC-022, TLS-165, TLS-182, TLS-137, DOC-027 and DOC-028 wait for the third.
+  Fifty-five of the audit's 105 tickets are closed.
   Each was built by one party, read by a
   reviewer that did not build it and found ready by QA that did neither, with one exception: the branch rules
   (TLS-118) were set by the owner by hand and read back by the orchestrator. One is closed with a line of its
@@ -113,41 +120,55 @@ and that one machine. No player and no simulator job has been started.**
   (`agents/runs/gate-parts/story-5-a28f6a81-ea2b242d.json`), queued and given slots 1 to 5; the queue's commit
   on `dev` with its five checks (`381c8c0d`, which is `dev` now); `dev` merged into the candidate. That merge
   commit, `50fe7d8f`, is what is checked; it is on the local branch `t/land-2` in the worktree
-  `/home/user/wt/land-1` and, through a merge, on the audit's branch. Running since 11:37 UTC: check machine 1
-  with part 1 of 5, and on this machine `pre_push.py --without story` for the other eighteen checks.
-  **Until this landing's push `dev` takes no other commit.** What is left: when machine 1 has reported, fetch
-  its branch `claude/check-slot-1` and collect its record; read everything the machine did; only if its part
-  passed on the same ROM and it started nothing else, start machines 2 to 5 with the same brief (O19, O24); the
-  guard words of a second party for the merge commit; all five records collected; the records committed and
-  `dev` pushed; then the collection's `--round` step, which stores the jobs' records and frees the slots. If
-  machine 1 fails, the parts run on this machine (`pre_push.py --only story --part K/5`) and the unused jobs are
-  marked lost in the queue. The machines are archived when the audit ends (O15).
-  **In hand besides.** On the integration branch `t/w3d` (local), each accepted by a reviewer and with a writer
-  for its documents: three edge cases of the evidence check (TLS-165), three faults of the queue's `add` and
-  history (TLS-182), and the commit a slot may run a job on (TLS-137); with them two corrections of documents
-  (DOC-027, DOC-028). Accepted and waiting: the guard for the files that approve a paid job (TLS-141: its
-  table makes the documents check fail on the page a script writes, so it lands after TLS-189, which a coder
-  builds now); the digest's list of first-hand answers (TLS-155). Accepted with one more round asked: a
-  collected simulator job keeps its settings (TLS-152), the gate's line about a missing hook (TLS-176).
+  `/home/user/wt/land-1` and, through a merge, on the audit's branch.
+  Done since (all in that worktree): the other eighteen checks ran on this machine and passed (11:37 to 12:12
+  UTC); check machine 1's part passed on the same ROM and is collected; the orchestrator read everything the
+  machine did, and it started nothing but its job; QA's three sentences for the guards `gate`, `check-scripts`
+  and `test-folders` are recorded with `--approve`. Machines 2 to 5 run parts 2 to 5 since 12:16 UTC.
+  **Until this landing's push `dev` takes no other commit.** What is left: watch the four branches
+  `claude/check-slot-2` to `-5` with `git ls-remote` (a machine's message to the orchestrator waits in the
+  machine's own session for a permission of the owner's and does not arrive by itself: the branch is the
+  report); fetch them and run `gate_parts.py collect story` with all five `--from`, which must end with 0;
+  check that `origin/dev` is still `381c8c0d`; commit the records on `t/land-2`; ask the gate (`--gate`, which
+  only reads) and push `dev`; then the collection's `--round` step, which stores the jobs' records and prints the
+  queue's `event` commands, in the `dev` checkout; then merge `dev` into the audit's branch. A part that has no
+  record 150 minutes after its machine started runs on this machine (`pre_push.py --only story --part K/5`), and
+  its job is marked lost in the queue. The machines are archived when the audit ends (O15); before a machine
+  takes a second job, its waiting message is cleared (the owner answers it, or the orchestrator interrupts the
+  turn).
+  **In hand besides.** On the integration branch `t/w3e` (local), each accepted by a reviewer that did not
+  build it, with a writer at their documents: a collected simulator job keeps its settings (TLS-152), the
+  digest's list of first-hand answers (TLS-155), the gate's line about a missing hook (TLS-176), the page of
+  the gate's checks marks a guarded name that no file has (TLS-189), and with it the guard for the files that
+  approve a paid job (TLS-141, which could not land before TLS-189). With builders: the queue's words for a
+  freed slot (TLS-148), then a committed local settings file and a role file's permission mode (TLS-175), the
+  workflow's test (TLS-187) and the seat probe's count (TLS-178), one after another; the evidence check's last
+  edges (TLS-183); the lock script's message for a damaged file (TLS-173).
   QA's two runs of the whole folder of the orchestrator's tests on merged states were not a pass under load
   (three tests of the queue and the locks: TLS-127); the gate's own run of that folder passed for the first
-  landing and for the queue's commit.
+  landing, for the queue's commit and for the second landing's candidate.
+  **Housekeeping, learned at 11:57 UTC:** the disk filled up from finished agents' scratch copies of the
+  repository. A brief now gives an agent at most 50 MB of scratch (made-up repositories of a few files, no copy
+  or clone of this one), and the orchestrator deletes a wave's scratch folders and the worktrees of closed
+  tickets when it has read the results (`df -h /` before a wave of builders).
 - **Next.** The second landing's remaining steps, above. Then the approved tickets in waves of at most three
   coders, those that share a file one after another (the table of checks, the gate's script, the queue's script,
   the ticket tool, the tools' own tests, the settings check, the script that writes the reference pages);
   TLS-127 (hard: the locks) when no long run is on this machine; the documents' last pass (DOC-018); the third
   landing; `master`; and the audit's report. Three orders to keep. A slot reads the kinds of job from `dev`, so
   TLS-137's new setting of each kind (`commit:`) must be on `dev` one landing before the rule in `run_job.py`
-  that reads it, or that landing's story check runs on this machine. No job of the kind `script-check` goes to
+  that reads it, or that landing's story check runs on this machine: the third landing brings both at once,
+  so its story check runs here, and the landings after it can use the machines. No job of the kind
+  `script-check` goes to
   a pool slot before TLS-186 is complete (its record could name a commit whose files were not read). And
   TLS-141 lands only after TLS-189.
-- **What it has cost.** 190.8 million weighted tokens at 11:46 UTC, each message counted once (the ledger,
-  section 8: the orchestrator 67.0 million, 291 agents 122.2 million, the probe's session 1.6 million; check
-  machine 1's own use is added when it has ended). The first mark, 150 million, was passed between 09:50 and
-  09:55 UTC and told to the owner; the next are at 300 and 450 million, with no pause at either (O28). The owner
+- **What it has cost.** 202.2 million weighted tokens at 12:26 UTC, each message counted once (the ledger,
+  section 8: the orchestrator 71.8 million, 306 agents 128.6 million, the probe's session 1.6 million, check
+  machine 1 about 0.2 million; machines 2 to 5 are added when they have ended). The first mark, 150 million,
+  was passed between 09:50 and 09:55 UTC and told to the owner; the next are at 300 and 450 million, with no pause at either (O28). The owner
   read the week's usage twice: 20% at 06:53 UTC and 24% at 08:44 UTC. By the two, one percent of the week is
   about 10 million of this count (8 to 13) [an estimate]. The session used about 0.3 million a minute between
-  11:11 and 11:46. The stop at 40% no longer holds (O25); the orchestrator plans to end by 90% of the week,
+  11:46 and 12:26. The stop at 40% no longer holds (O25); the orchestrator plans to end by 90% of the week,
   about 660 million of this count at the cautious end (O28). The week's count starts again on Dec 31 at 19:00
   UTC: check machine 1's own session record names that moment for its seven-day limit. The work that is left
   is far smaller than what is left to that line [an estimate: the open tickets at about 2 million each, two
