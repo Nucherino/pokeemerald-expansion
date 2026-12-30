@@ -97,8 +97,10 @@ same merge commit. The orchestrator does one of two things:
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
 
 The queue stops a failed part at its first `failed` event ("stopped, a ticket is asked for") and does not offer it
-again: the next `scheduler.py plan` prints one `TICKET:` line for it, and no `START`. To have it run on a check
-machine after all takes a new plan with new jobs, a new merge commit and every check again.
+again: the next `scheduler.py plan` prints one `TICKET:` line for it, and no `START`. A lost slot or a
+lock-timeout stops the part too; when it left no record, run it on the orchestrator's machine with the same
+`pre_push.py --part` command. To have it run on a check machine after all takes a new plan with new jobs, a new
+merge commit and every check again.
 
 This order is tested with made-up repositories only, and without the second try; no real machine has run it yet
 (Dec 30).
