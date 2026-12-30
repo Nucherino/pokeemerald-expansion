@@ -3,7 +3,7 @@ id: TLS-182
 team: tools
 owner_team: engineering
 title: After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: a follow-up from the review of 
 evidence: the review of TLS-122 (its Log, Dec 30, commit 9be46eec): one point to fix and three notes on agents/orchestrator/scheduler.py, each tried by the reviewer in a made-up queue; none is a fault of TLS-122's own acceptance lines
 depends_on: TLS-122
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+assignee: coder-69
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
@@ -63,3 +63,5 @@ the caller says that it does not.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-s.md.
 - 2026-12-30, orchestrator: proposed to approved. a fix of the queue's script that the review of TLS-122 asks for; no decision about the game, the story or paid work; filed after the owner's answer O27 and approved under CLAUDE.md (bug fixes and tool fixes are built without asking); its paths name no frozen surface; it waits for TLS-122 and for the other tickets of the queue's script, one after another
 - 2026-12-30, orchestrator: From QA of TLS-122 (Dec 30, at `6438eb65`): QA found two of this ticket's points on its own, by runs in made-up queues: a `history` damaged by hand (a string or null) gives an AttributeError traceback from `withdraw` and nothing is written; a line break in `--reason` adds a line to `status` that reads like one of the tool's.
+- 2026-12-30, orchestrator: assignee set to 'coder-69' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
