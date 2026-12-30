@@ -78,9 +78,10 @@ id of `dev`'s commit before step 2, the same one in every command):
    next run; an earlier run's records stay in the branch's history and leave its tip.
 6. Here, with those branches fetched: `python3 agents/orchestrator/gate_parts.py collect story --from REF ...
    --base BASE` asks the gate about each part record alone and copies in those that can count, names the missing
-   parts and says whether the gate would count the set (exit code 0: yes). A record of another commit, ROM,
-   command or share is not copied, and a line says which and why. When the branches hold records of more than one
-   N for the commit, say which with `--parts N`. Commit the records and push to `dev`.
+   parts and says whether the gate would count the set (exit code 0: yes, and every file was taken; 1 otherwise).
+   A record of another commit, ROM or share, or a passed one of another command, is not copied, and a line says
+   which and why. When the branches hold records of more than one N for the commit, say which with `--parts N`.
+   Commit the records and push to `dev`.
 7. After the push: the same `collect`, with the same `--base BASE` and with `--round ROUND`, stores the jobs'
    records in the round's folder and prints the queue's `event` commands, only for the jobs of this commit.
    (Without `--base` it starts from `origin/dev`, which holds the change by then: it ends with 1 and says which
