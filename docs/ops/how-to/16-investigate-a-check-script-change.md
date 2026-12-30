@@ -161,9 +161,10 @@ file:
 git show origin/dev:agents/results/checks/<commit>/guard-NAME.json
 ```
 
-If its `paths` are the paths this push changes, the word already counts. With other paths, `--approve` writes
-`guard-NAME.run-2.json` beside it: the stored word stays, and the gate takes whichever names exactly the paths
-the push changes.
+If the list also names `guard-NAME.run-2.json` or a higher number, read each the same way: any of them may be the
+one that counts. If the `paths` of one are the paths this push changes, the word already counts. With other
+paths, `--approve` writes `guard-NAME.run-2.json` beside it: the stored word stays, and the gate takes whichever
+names exactly the paths the push changes.
 
 ## Expected result
 

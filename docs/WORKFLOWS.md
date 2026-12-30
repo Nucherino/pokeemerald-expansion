@@ -202,8 +202,9 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a check with `parts` counts with its whole record or, when the commit has none, with a full set of part
   records: one N, each K from 1 to N, each run with exactly its share of the words, passed like any record and on
   the ROM the build's record names. A whole record that is there is judged alone (the newest one), also when it
-  failed: run the whole check again before a set can count. A whole record that was never committed may be taken
-  out of the folder instead; a committed one stays (it is a stored result). With an `equal` line, the
+  failed, and a set of parts beside it never counts: run the whole check again. A whole record that was never
+  committed may be taken out of the folder instead, and then a set can count; a committed one stays (it is a
+  stored result). With an `equal` line, the
   number counted must be the number of words it was run with. A part is never left out by itself (`--skip` is
   for the whole check);
 - a set counts only when the branch's own table already names the same parts in the same order. The push that

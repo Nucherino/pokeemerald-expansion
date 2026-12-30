@@ -202,8 +202,9 @@ repository before you run it again: the new run writes over it unless `HEAD` hol
 
 ## Rollback
 
-No rollback is defined. The script removes no record. A check whose record `HEAD` holds as a pass is not run
-again. Any other later run of the same check for the same commit writes beside a record that `HEAD` holds
+No rollback is defined. The script removes no record. A check whose record `HEAD` holds as a pass the gate
+would count is not run again (step 3 names the one exception, the build that is run again to make the ROM
+here). Any other later run of the same check for the same commit writes beside a record that `HEAD` holds
 (`NAME.run-2.json`), and over the newest one when it is only in the folder.
 
 ## Escalation
