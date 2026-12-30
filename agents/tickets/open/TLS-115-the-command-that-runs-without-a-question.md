@@ -3,7 +3,7 @@ id: TLS-115
 team: tools
 owner_team: engineering
 title: The command that runs without a question is the queue's (decision D6)
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 5, items 1 and 2; agents/results/audit-dec30/ledger.md, section 4, O4
 depends_on: TLS-108, TLS-109, TLS-121
 paths: .claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
-assignee: -
+assignee: coder-29
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -56,3 +56,5 @@ when a session types it; a players job reaches it only as the command of a queue
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-108, TLS-109, TLS-121' (it was 'TLS-108, TLS-109').
 - 2026-12-30, the orchestrator: sequenced by the orchestrator: built after TLS-121, because the one command the settings will allow (run_job.py ID --slot N) must first read the approval, the pool's settings and the kinds from dev (QA of TLS-108 showed that today it reads them from the job's own checkout)
+- 2026-12-30, the orchestrator: assignee set to 'coder-29' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

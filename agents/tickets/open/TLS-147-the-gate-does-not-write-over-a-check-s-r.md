@@ -3,7 +3,7 @@ id: TLS-147
 team: tools
 owner_team: engineering
 title: The gate does not write over a check's record that the branch already holds
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: the Log of TLS-125, the reviewer's first point (Dec 30); docs/WORKFLOWS.md, "Which checks for which change" (the run before master)
 depends_on: TLS-125
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
-assignee: -
+assignee: coder-31
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/pre_push.py --list
 tokens: 0
@@ -52,3 +52,5 @@ already has a passing record is not run again unasked, and a real run after a sk
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-125' (it was '-').
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
 - 2026-12-30, orchestrator: From QA of TLS-125 (Dec 30), tried in a made-up repository with the real gate, hook and evidence check: (1) this ticket's What says 'and the push is refused': that holds only when the evidence check runs between the write and the push (a run of every check: refused); after a second --only docs, --only evidence or --only tickets the push went through, and after a fetch the evidence check reported nothing: a stored record was replaced and nothing says so. The fix must therefore be in the gate itself (it refuses to write over a record the branch's history holds), not in the evidence check finding it afterwards. (2) A second party's word is one file a commit (guard-NAME.json) and must name exactly the paths the push changes (unapproved() compares for equality): for master the list is everything since master, for the last push to dev only that push's files, so after several pushes to dev the word for master must replace the word dev holds for the same commit. The builder gives the word for another pushed branch a file of its own, or another way that keeps 'exactly these paths' and writes over nothing. (3) A play check needs the ROM the stored build.json names; on a machine whose build of that commit differs, build.json would be written again: the builder says what the gate does there (refuse, with the two hashes) and tests it. Accepted-when gains a test for each.
+- 2026-12-30, the orchestrator: assignee set to 'coder-31' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
