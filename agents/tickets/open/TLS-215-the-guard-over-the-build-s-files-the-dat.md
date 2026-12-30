@@ -3,7 +3,7 @@ id: TLS-215
 team: tools
 owner_team: engineering
 title: The guard over the build's files: the data file and the scripts that the build turns into rules or runs
-status: testing
+status: review
 resume: -
 priority: low
 needs_owner: yes
@@ -58,3 +58,5 @@ scripts (not the music list); or nothing changes and the limit stays written in 
 - 2026-12-30, orchestrator: The two lines above are the documents' writer's (doc-keeper-133) and the reviewer's (accept at 7d0da186, nothing to fix; the pass for this ticket and TLS-180 together: 3 agents, 389,580 tokens). Decisions on the notes: (1) the student's page of the layers of safety sums the guard up as 'the files that say how the game is built and the scripts these run' without the exception of the list of music; the page says elsewhere that a guard does not cover what a guarded file reads, and the commands document states the limit in full: kept, a wording note for the last pass over the two sets (DOC-018); (2) the opening text of pre_push.py: TLS-207, noted there. Merged as ONE commit (code and documents).
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged as 07fd1d0f (code as reviewed at d0806baf, documents as reviewed at 7d0da186); its tests run on the merged state
+- 2026-12-30, orchestrator: Tests on the merged state, in the orchestrator's own test checkout at 1c180c82 (this ticket's merge 07fd1d0f and TLS-180's on top; no file of this ticket's paths differs between the two): the three test files of the ticket's tests line ran in two commands, test_reference with test_tickets from 21:51:36 to 21:52:09 (Ran 123 tests in 32.198s, OK) and test_routing, test_pre_push and test_gate_parts from 21:52:09 to 21:56:32 (Ran 114 tests in 263.622s, OK), both beside four real emulators of the landing's story part and a load above 10; `reference.py --check`: 6 reference pages checked, 0 differ. Each of the three code files is byte for byte the reviewed commit's (d0806baf).
+- 2026-12-30, orchestrator: testing to review. its tests passed on the merged state; QA reads it next

@@ -3,7 +3,7 @@ id: TLS-180
 team: tools
 owner_team: engineering
 title: What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -69,3 +69,5 @@ One of three, as the owner chooses:
 - 2026-12-30, orchestrator: The two lines above are the documents' writer's (doc-keeper-134) and the reviewer's (accept at 7d0da186, nothing to fix). Decisions on the notes: (1) the student's diagram of a change's way shows only `move` steps and not the step from approved to proposed that `unyes` takes: nothing on it is false; it goes with the page of the ticket states in TLS-229; (2) neither guide 14 nor the tickets' guide says that a ticket held from implementing cannot go back while another ticket builds its paths: TLS-229 makes the refusal say it, and its writer adds the sentence. Merged as ONE commit (code and documents).
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged as 1c180c82 (code as reviewed at efb5bdb2, documents as reviewed at 7d0da186); its tests run on the merged state
+- 2026-12-30, orchestrator: Tests on the merged state, in the orchestrator's own test checkout at 1c180c82: test_tickets with test_reference from 21:51:36 to 21:52:09 (Ran 123 tests in 32.198s, OK; beside four real emulators of the landing's story part); in the main checkout at the merge: `ticket.py check` 429 tickets, 0 faults; `reference.py --check` 6 reference pages checked, 0 differ; `tests/docs_check.py` 83 documents checked, 0 missing paths, 0 stale commands. Each of the five code files is byte for byte the reviewed commit's (efb5bdb2). From here on this repository's own tickets live under the new rule: paths and tests are set before a yes is recorded.
+- 2026-12-30, orchestrator: testing to review. its tests passed on the merged state; QA reads it next
