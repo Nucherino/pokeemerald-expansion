@@ -12,16 +12,17 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-162](open/TLS-162-an-animation-sheet-keeps-the-picture-fro.md) | tools | art | An animation sheet keeps the picture from before the change | low | 1 | small |  | coder-126 | code-reviewer |
 | [TLS-201](open/TLS-201-the-page-of-the-queue-shows-each-kind-s.md) | tools | engineering | The page of the queue shows each kind's `commit` and `reads` | low | 1 | small |  | coder-128 | code-reviewer |
 
-## Implementing (4)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-203](open/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  | coder-130 |  |
+| [DOC-032](open/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 |  |
 | [TLS-202](open/TLS-202-the-animation-sheet-s-before-four-inputs.md) | tools | engineering | The animation sheet's "before": four inputs that end badly or mislead | low | 1 | small |  | coder-140 |  |
 
-## Approved (20)
+## Approved (19)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -44,7 +45,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-204](open/TLS-204-the-gate-s-table-asks-for-the-settings-c.md) | tools | engineering | The gate's table asks for the settings check for a `.claude` folder written in any case | low | 2 | small |  |  |  |
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  |  |  |
-| [DOC-032](open/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 |  |  |
 
 ## Proposed (15)
 

@@ -3,7 +3,7 @@ id: DOC-032
 team: docs
 owner_team: documentation
 title: The teams' guide says who counts toward the three that build at once
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 16:
 evidence: the owner's answer of Dec 30, 16:25 UTC ("3) B") to point 27 of `agents/results/audit-dec30/owner-questions-2.md` (the ledger of the audit, section 4, O31); `agents/teams/README.md`, "A round's steps", step 5 ("three at most on one machine"); `CLAUDE.md`, "Rules for the teams" ("at most three at once, and side by side only when their tickets' paths do not overlap"); in the audit three coders worked at times beside one to three writers of documents, each in a worktree of its own on files no other touched (the ledger's log)
 depends_on: -
 paths: agents/teams/README.md
-assignee: -
+assignee: doc-keeper-106
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -49,3 +49,5 @@ have to decide it again.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ai.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "B (best fit): three coders, plus document writers beside them when their files don't overlap. (The owner's "3) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "How many agents build at once (CLAUDE.md says three coders)"; the audit's ledger, section 4, O31.)"
 - 2026-12-30, the orchestrator: proposed to approved. The owner's choice of Dec 30 (O31): three coders, and writers of documents beside them while their files do not overlap.
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-106' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
