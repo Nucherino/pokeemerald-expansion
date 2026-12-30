@@ -454,6 +454,25 @@ inside every temper. The same seed gives the same draw anywhere; `… --check FI
 draw. Every game is of the `average` level. **The launcher does not read a draw yet**: until `playthrough.py` does,
 a draw is a plan on paper.
 
+## The seat probe
+
+`python3 agents/orchestrator/seat_probe.py plan` lists the seats of `agents/config/models.yaml` that have a role
+file, says which need their model and effort given at the start, and prints the one question each is asked. The
+script starts nothing: starting the seats costs tokens and needs the owner's yes. Each seat is started once, with
+the seat's name as its description and the question as its whole task. `… collect FOLDER --out DIR` reads the
+transcripts of the session that started them and writes `DIR/seats.json` and `DIR/README.md`, with no id, no path
+of the machine and no exact model name in them; `… check DIR` judges a stored result against the settings of the
+day and writes nothing.
+
+A seat passes when exactly one agent names it, its role file, model family and effort are the planned ones, the
+runtime's own list holds every withheld name, no withheld tool is loadable, returned by the tool search or named
+in its answer, and it called nothing but the tool search, once at most. The search also asks for two harmless
+control tools, NotebookEdit and WebSearch, because an empty result alone shows nothing: a seat that searched and
+could load a control does not pass unless one it could load came back. A seat that made no search, or could load
+neither, is judged without them, and the table says so. Exit code 1 means a seat is missing or does not pass.
+What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
+result is of the day it was taken.
+
 ## Tickets
 
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,
