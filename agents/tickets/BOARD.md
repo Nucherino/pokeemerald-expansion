@@ -2,13 +2,19 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (13)
+## Review (2)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 | code-reviewer |
+| [TLS-125](open/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 | code-reviewer |
+
+## Implementing (11)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-114](open/TLS-114-check-machines-their-brief-the-plan-of-a.md) | tools | engineering | Check machines: their brief, the plan of a check's parts, and how the parts come back | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 |  |
 | [TLS-121](open/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 |  |
-| [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-009](open/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md) | docs | documentation | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | normal | 1 | normal |  | doc-keeper-1 |  |
 | [DOC-010](open/DOC-010-why-the-work-is-arranged-this-way-ten-ru.md) | docs | documentation | Why the work is arranged this way: ten rules and the reason for each | normal | 1 | normal |  | doc-keeper-2 |  |
@@ -17,7 +23,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-013](open/DOC-013-how-to-work-with-the-push-gate-its-statu.md) | docs | documentation | How to work with the push gate: its status, running it, a refusal, a changed check script | normal | 1 | normal |  | doc-keeper-5 |  |
 | [DOC-015](open/DOC-015-how-to-check-evidence-and-limits-a-round.md) | docs | documentation | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | normal | 1 | normal |  | doc-keeper-6 |  |
 | [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  | coder-24 |  |
-| [TLS-125](open/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 |  |
 | [TLS-144](open/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  | coder-21 |  |
 
 ## Approved (23)

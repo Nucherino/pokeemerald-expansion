@@ -3,7 +3,7 @@ id: TLS-125
 team: tools
 owner_team: engineering
 title: The evidence check also watches what dev already holds
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, findings ev-1 (conf
 depends_on: TLS-107
 paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
 assignee: coder-19
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/evidence_check.py; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -56,3 +56,9 @@ changed or missing, unless the list of allowed changes names it.
 - 2026-12-30, the orchestrator: assignee set to 'coder-19' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
 - 2026-12-30, code-reviewer: review of 2a24c20f: ACCEPT, with two should-fix points. (1) To another coder: when refs/remotes/origin/dev exists but names an object this clone does not have, or one that is no commit, the script says there is no origin/dev and ends with 0, so the comparison with dev is off without a word; it must end as 'not run'. (2) The orchestrator's: a run of a check for a commit whose record dev already holds writes over that record, and this check then fails; the documents say so at the merge, and a ticket is filed for the gate. On made-up repositories the new script refused everything the old one did, and also a renamed file only dev holds, a blank line lost in a later ticket and a rewritten check record. ALLOWED gained only the five named documents.
+- 2026-12-30, orchestrator: coder-19 (2a24c20f): tests/evidence_check.py also compares with refs/remotes/origin/dev as last fetched; a new first line names the commits used; ALLOWED gained the five documents of the audit of Dec 30; 9 new Evidence tests. coder-20 (48aefc9d): an origin/dev that is there but cannot be read as a commit (missing object, blob, tree, broken or dangling ref) ends the check as 'not run', exit 3; 3 new tests (7 cases fail without the fix).
+- 2026-12-30, code-reviewer: Review at 48aefc9d: ACCEPT. An unreadable origin/dev ends as 'not run' (exit 3), tried on a made-up repository (missing object, tag of a blob, dangling, spoilt and cut-short ref); no ref and a real commit behave as before; tools_check 97 OK, evidence 0 changed, docs 0 faults; the old script fails all 31 Evidence tests. Notes: a dev commit whose tree is missing ends with a traceback and exit 1 (not a pass); a ref path that is a link to nowhere or a folder counts as no ref, as git sees it; tried on git 2.43 only. The push needs --approve check-scripts.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as e860f212 with the two sentences of docs/WORKFLOWS.md (what the check compares with; a check is not run again for a commit whose record dev holds, TLS-147). After the merge, in the main checkout: tools_check 97 OK, evidence_check 0 changed or missing against both commits, docs_check 0 faults.

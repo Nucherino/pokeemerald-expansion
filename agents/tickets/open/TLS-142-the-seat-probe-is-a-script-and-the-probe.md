@@ -3,7 +3,7 @@ id: TLS-142
 team: tools
 owner_team: engineering
 title: The seat probe is a script, and the probe the owner approved is run with it
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-delta.md, row T22 ("the first act of the next ses
 depends_on: -
 paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py, agents/results/audit-dec30/probe/
 assignee: coder-9
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -88,3 +88,9 @@ owner approved has run once with it and its result is stored.
 - 2026-12-30, orchestrator: approved to implementing.
 - 2026-12-30, code-reviewer: the script: built by coder-9 (5954ed0c, 26 tests). First review: fix (what the tool search really returned was not read). Fixed by a second coder (afe8080d, 29 tests); second review: accept, with the note that a search answered by an error or by plain text passed as 'returned nothing'. The orchestrator then tried the script once on one agent of this session (the probe's question with two control tools added; the script passed the seat and read the real record's form). Third change by coder-14 (cc9cba77, 32 tests): the query also asks for the controls NotebookEdit and WebSearch, and a seat that searched and could load one passes only if one came back. Third review: accept; six mutations each made a test fail; an error result, a plain-text result and an empty result each fail the seat; whole folder 275 of 276 with the one known load failure. Merged as 48cdc60b with the text for docs/WORKFLOWS.md and agents/README.md; after the merge test_seat_probe.py 32 OK, docs_check and check_config 0 faults. Still to do under this ticket: the one probe the owner approved, and its stored result
 - 2026-12-30, qa-release: QA of the merged script 48cdc60b, read at 69fd24e5 in a checkout of its own: READY as a script, no must-fix. 32 tests OK; made-up transcripts were judged as stated (a withheld tool loadable, returned, answered or called fails; a missing, empty or plain search result fails; two searches, a wrong family, effort or role file fail; 'check' catches a changed copy of the settings and writes nothing). Should-fix before the one approved probe: a seat that ran no search, or whose query left out the withheld names, still passes, and 'check' says nothing about it. Notes: capitalised words in the answer's lists are stored as tool names; an agent that names no seat is counted, not judged; facts edited by hand in seats.json cannot be detected. The probe itself was not part of QA.
+- 2026-12-30, orchestrator: coder-23 (8bf94d82): QA's should-fix done: a seat that made no search, or whose query lacks a withheld name or a control, fails with 'the search was not made as asked' in collect and check; 33 tests (three tests that asserted the old rule were changed or replaced; the old tests fail on the new script with exactly that fault).
+- 2026-12-30, code-reviewer: Review of 8bf94d82: ACCEPT. A seat with no search, only the controls, another query or any one name left out fails in collect and in check; the printed query still passes; 33 tests OK and three mutations are caught. Notes: two searches fail with the older words 'not once at most'; no test fails when the select: prefix alone is dropped; a seat that could load neither control still passes on an empty result (the earlier decision, kept).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 9361bb45 with the corrected paragraph of docs/WORKFLOWS.md ('The seat probe'). After the merge: test_seat_probe.py 33 OK, check_config and docs_check 0 faults, and 'collect' over the one real transcript taken on Dec 30 (one seat, the code reviewer's): that seat passes with no fault, searched as asked, both controls returned, no withheld tool returned ('1 of 25 planned seats pass', the other 24 were not started).
