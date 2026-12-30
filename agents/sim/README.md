@@ -166,6 +166,11 @@ sprites. 320 fights at 8 steps and at 1 were the same in every column but `frame
 
 ## The scripts
 
+`sim.py` runs when it is imported (its last line is a bare `main()`), so it is started as a command and never imported.
+What another script needs from it, it copies with a comment that says so, as `agents/orchestrator/run_job.py` does with
+the settings' names. `python3 tests/tools_check.py` faults a tracked Python file outside `app/` that imports it or loads
+it by its path (the check's own text says what it cannot see).
+
 | Script | What |
 |---|---|
 | `sim.py` | run fights: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE` (add `--mode controlled` for level and advice steps) |

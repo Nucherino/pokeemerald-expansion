@@ -4,8 +4,8 @@
 The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), the names fleet.sh takes,
 that a start of the emulator that fails leaves none running, that the players' scripts and screens.py stop when not told
 what to read, how the story check reads `--bosses`, worktree.sh's look at the build, what docs_check.py says of a
-document's commands, and what evidence_check.py says of changed evidence. What would need the ROM or an emulator is
-stood in for."""
+document's commands, what evidence_check.py says of changed evidence, and that no tracked Python file imports the
+simulator's file, which runs when it is imported. What would need the ROM or an emulator is stood in for."""
 import argparse
 import ast
 import contextlib
@@ -27,6 +27,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import textwrap
 import threading
 import time
 import types
@@ -2813,6 +2814,263 @@ class AnimSheet(Folder):
                 self.assertEqual((code, said), (2, ""))
                 self.assertIn(why, complained.splitlines()[-1])
         self.assertEqual((self.asked, sorted(path.name for path in self.root.iterdir())), ([], ["a-file"]))
+
+
+# The simulator's file ends with a bare `main()`, so whoever imports it starts the simulator. The check reads the
+# tracked Python files and runs none of them. Text in a string is only text, unless the file hands it to Python to run:
+# to exec, eval or compile, or as the word after "-c" in a list of words. Such text is read as code like the file,
+# without the indent all its lines share; an f-string or a text added up with `+` is also read in one piece, with `_` for
+# each value that goes in. A text that is no Python that way is read once more with `_` in each blank of `%` or .format.
+#
+# What it cannot see: a module's name or a path put together at run time, or one that comes through an attribute, a
+# loop, a comprehension, a function's argument or return, or another module's constant; a loader called by another name,
+# and __import__'s `fromlist`; code a shell script gives to Python, or that reaches it on its standard input or in a
+# command written as one string; code that is Python only with its blanks filled (a blank that stands for a whole
+# statement, a part of a word, an indent, or a piece of the code that a name holds); a file that git does not track, or
+# one under app/.
+# It takes any other file of the name sim.py, loaded by its path, for the simulator's.
+SIMULATOR_PATH = re.compile(r"(^|/)sim\.py$")
+# the calls that load a module: the place and the keyword of the argument that says which
+LOADS_BY_PATH = {"spec_from_file_location": (1, "location"), "SourceFileLoader": (1, "path"), "run_path": (0, "path_name")}
+LOADS_BY_NAME = {"import_module": (0, "name"), "__import__": (0, "name"), "run_module": (0, "mod_name"),
+                 "find_spec": (0, "name")}
+SCOPES = (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda, ast.ClassDef)
+# a blank of `%` or .format, and the signs those two write twice for one of its own
+BLANK = re.compile(r"\{\{|\}\}|%%|\{[^{}\n]*\}|%(\([^()\n]*\))?[-#0+]*[\d.*]*[sradif]")
+
+
+def simulator_module(name: str) -> bool:
+    return any(name == module or name.startswith(module + ".") for module in ("sim", "agents.sim.sim"))
+
+
+def names_of(scope: ast.AST) -> dict[str, list[ast.AST]]:
+    """What each name of one scope is given in it (a function or class inside it has a scope of its own)."""
+    names, nodes = {}, list(ast.iter_child_nodes(scope))
+    for node in nodes:  # the list grows as it is read
+        if not isinstance(node, SCOPES):
+            nodes += ast.iter_child_nodes(node)
+        if isinstance(node, ast.arg):  # a function's own argument hides the name outside; what it holds is not known
+            names.setdefault(node.arg, [])
+        targets = (node.targets if isinstance(node, ast.Assign) else
+                   [node.target] if isinstance(node, (ast.AnnAssign, ast.AugAssign, ast.NamedExpr)) else
+                   [node.optional_vars] if isinstance(node, ast.withitem) else [])
+        value = node.context_expr if isinstance(node, ast.withitem) else getattr(node, "value", None)
+        for target in targets:
+            if isinstance(target, ast.Name) and value is not None:
+                names.setdefault(target.id, []).append(value)
+    return names
+
+
+def in_one_piece(expression: ast.AST) -> str:
+    """An f-string or a text added up with `+` as one text, with `_` for each part that is not written out in it."""
+    if isinstance(expression, ast.JoinedStr):
+        return "".join(map(in_one_piece, expression.values))
+    if isinstance(expression, ast.BinOp) and isinstance(expression.op, ast.Add):
+        return in_one_piece(expression.left) + in_one_piece(expression.right)
+    if isinstance(expression, ast.Constant) and isinstance(expression.value, str):
+        return expression.value
+    return "_"
+
+
+def strings_of(expression: ast.AST, scopes: list, seen: set):
+    """The strings an expression holds, itself or through the names it reads. Not through a comprehension: what picks
+    parts out of a thing is not that thing (test_run_job.py compiles one function of the simulator's file that way)."""
+    if isinstance(expression, (ast.ListComp, ast.SetComp, ast.DictComp, ast.GeneratorExp)):
+        return
+    if isinstance(expression, ast.JoinedStr) or isinstance(getattr(expression, "op", None), ast.Add):
+        yield in_one_piece(expression)  # and below, its parts and what the names in it hold
+    if isinstance(expression, ast.Constant) and isinstance(expression.value, str):
+        yield expression.value
+    elif isinstance(expression, ast.Call) and getattr(expression.func, "id", "") == "compile" and expression.args:
+        yield from strings_of(expression.args[0], scopes, seen)  # its file name is only a label, also inside exec
+    elif isinstance(expression, ast.Name):
+        for depth in range(len(scopes), 0, -1):
+            if expression.id in scopes[depth - 1]:
+                for value in scopes[depth - 1][expression.id]:
+                    if value not in seen:
+                        seen.add(value)
+                        yield from strings_of(value, scopes[:depth], seen)
+                break
+    else:
+        for child in ast.iter_child_nodes(expression):
+            yield from strings_of(child, scopes, seen)
+
+
+def text_imports(text: str, path: str) -> bool:
+    """Whether a string that is run as code imports the simulator; no, if it is no Python, blanks filled or not."""
+    text = textwrap.dedent(text)
+    for code in (text, BLANK.sub(lambda blank: {"{{": "{", "}}": "}", "%%": "%"}.get(blank[0], "_"), text)):
+        try:
+            tree = ast.parse(code)
+        except (SyntaxError, ValueError):
+            continue
+        return any(import_lines(tree, path, [names_of(tree)]))
+    return False
+
+
+def import_lines(node: ast.AST, path: str, scopes: list):
+    """The line of each import of the simulator's file in `node`, a part of the file at `path`."""
+    if isinstance(node, SCOPES):
+        scopes = [*scopes, names_of(node)]
+    if isinstance(node, ast.Import):
+        if any(simulator_module(alias.name) for alias in node.names):
+            yield node.lineno
+    elif isinstance(node, ast.ImportFrom):
+        parts = node.module.split(".") if node.module else []
+        if node.level:  # a relative import starts at the file's own folder, or one above
+            folder = path.split("/")[:-1]
+            parts = folder[:max(0, len(folder) - node.level + 1)] + parts
+        module = ".".join(parts)
+        if any(map(simulator_module, [module, *(f"{module}.{alias.name}" for alias in node.names)])):
+            yield node.lineno
+    elif isinstance(node, (ast.List, ast.Tuple)):
+        for word, after in zip(node.elts, node.elts[1:]):
+            if isinstance(word, ast.Constant) and word.value == "-c":
+                if any(text_imports(text, path) for text in strings_of(after, scopes, set())):
+                    yield after.lineno
+    elif isinstance(node, ast.Call):
+        called = getattr(node.func, "id", getattr(node.func, "attr", ""))
+
+        def given(place: int, keyword: str) -> list[str]:
+            argument = node.args[place] if len(node.args) > place else next(
+                (word.value for word in node.keywords if word.arg == keyword), None)
+            return [] if argument is None else list(strings_of(argument, scopes, set()))
+
+        if called in LOADS_BY_PATH:
+            if any(map(SIMULATOR_PATH.search, given(*LOADS_BY_PATH[called]))):
+                yield node.lineno
+        elif called in LOADS_BY_NAME:
+            if any(simulator_module(name.lstrip(".")) for name in given(*LOADS_BY_NAME[called])):
+                yield node.lineno
+        elif isinstance(node.func, ast.Name) and called in ("exec", "eval", "compile"):  # not re.compile
+            # the file's text, read and run, or code that imports it
+            if any(SIMULATOR_PATH.search(text) or text_imports(text, path) for text in given(0, "source")):
+                yield node.lineno
+    for child in ast.iter_child_nodes(node):
+        yield from import_lines(child, path, scopes)
+
+
+def simulator_imports(root: Path) -> list[str]:
+    """A line for each import of the simulator's file in a tracked Python file of `root` outside app/: a file whose
+    name ends in .py, or whose first line starts it with python or `uv run`."""
+    listed = subprocess.run(["git", "ls-files", "-z"], cwd=root, check=True, capture_output=True).stdout
+    faults = []
+    for path in sorted(os.fsdecode(listed).split("\0")):
+        file = root / path
+        if not path or path.startswith("app/") or not file.is_file():
+            continue
+        if not path.endswith(".py"):
+            with file.open("rb") as held:
+                if not re.match(rb"#!.*(python|uv run)", held.readline(200)):
+                    continue
+        try:
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore")  # what Python says of a file's escapes is not this check's
+                tree = ast.parse(file.read_bytes())
+        except (SyntaxError, ValueError) as error:
+            faults.append(f"{path}:{getattr(error, 'lineno', None) or 1}: cannot be read as Python, so its imports "
+                          f"are not checked: {getattr(error, 'msg', error)}")
+            continue
+        faults += [f"{path}:{line}: imports agents/sim/sim.py, which runs when imported: start it as a command, or "
+                   f"copy what is needed with a comment" for line in sorted(set(import_lines(tree, path, [names_of(tree)])))]
+    return faults
+
+
+class SimulatorImports(Folder):
+    """No tracked Python file imports the simulator's file. The made-up scripts here are only read, never run."""
+
+    def faults(self, files: dict[str, str]) -> list[str]:
+        """The places the check faults in a made-up repository that tracks these files, as `file:line`."""
+        for path, text in files.items():
+            write(self.root / path, text)
+        git(self.root, "init", "-q")
+        git(self.root, "add", "-A")
+        return [":".join(fault.split(":")[:2]) for fault in simulator_imports(self.root)]
+
+    def each_is_faulted(self, *scripts: str, folder: str = "tools") -> None:
+        """Every script has its one import on its last line."""
+        files = {f"{folder}/s{number:02}.py": script + "\n" for number, script in enumerate(scripts)}
+        self.assertEqual(self.faults(files), [f"{path}:{text.count(chr(10))}" for path, text in files.items()])
+
+    def test_the_repository(self) -> None:
+        faults = simulator_imports(REPO)
+        self.assertEqual(faults, [], "\n".join(faults))
+
+    def test_import(self) -> None:
+        self.each_is_faulted("import sim", "import os, sim", "import sim as s", "import agents.sim.sim",
+                             "def f():\n    import sim", "class C:\n    if 1:\n        import sim",
+                             "try:\n    with x:\n        import sim")
+
+    def test_from_sim_import(self) -> None:
+        self.each_is_faulted("from sim import settings_of", "from sim import *", "from agents.sim import bands, sim",
+                             "from agents.sim.sim import finish as f", "def f():\n    from sim import main")
+
+    def test_a_relative_import_in_the_simulators_folder(self) -> None:
+        self.assertEqual(self.faults({"agents/sim/a.py": "from . import sim\n", "agents/sim/b.py": "from .sim import main\n",
+                                      "agents/sim/calibration/c.py": "from .. import sim\n",
+                                      "agents/sim/calibration/d.py": "from . import sim\n", "tools/e.py": "from . import sim\n"}),
+                         ["agents/sim/a.py:1", "agents/sim/b.py:1", "agents/sim/calibration/c.py:1"])
+
+    def test_loaded_by_its_path(self) -> None:
+        self.each_is_faulted(
+            'importlib.util.spec_from_file_location("x", "agents/sim/sim.py")',
+            'path = REPO / "agents" / "sim" / "sim.py"\nname = "x"\nspec_from_file_location(name, path)',
+            'def f():\n    path = os.path.join(HERE, "sim.py")\n    spec_from_file_location("x", location=str(path))',
+            'SourceFileLoader("x", f"{HERE}/sim.py").load_module()',
+            'SIM = "agents/sim/sim.py"\ndef f():\n    runpy.run_path(SIM)',
+            'importlib.import_module("sim")', 'import_module(".sim", "agents.sim")', '__import__("sim")',
+            'NAME = "agents.sim.sim"\nimportlib.import_module(NAME)', 'runpy.run_module("sim")',
+            'importlib.util.find_spec("sim")',
+            'exec(open("agents/sim/sim.py").read())',
+            'code = Path("agents/sim/sim.py").read_text()\nexec(compile(code, "x", "exec"))',
+            'with open("agents/sim/sim.py") as held:\n    exec(held.read(), {})',
+            'tree = ast.parse(Path("agents/sim/sim.py").read_text())\ncompile(tree, "x", "exec")')
+
+    def test_code_in_a_string_that_is_run(self) -> None:
+        self.each_is_faulted('exec("import sim")', 'eval("__import__(\'sim\')")', 'CODE = "from sim import main"\nexec(CODE)',
+                             'subprocess.run([sys.executable, "-c", "import sys; import sim"])',
+                             'CODE = "import sim"\nsubprocess.run(("python3", "-c", CODE))')
+
+    def test_code_in_a_string_with_blanks_or_an_indent(self) -> None:
+        self.each_is_faulted(
+            'subprocess.run([sys.executable, "-c", f"import sys; sys.path.insert(0, {D!r}); import sim"])',
+            'CODE = f"x = {y}; import sim"\nsubprocess.run(["python3", "-c", CODE])',
+            'exec(f"x = {y}; import sim")',
+            'exec("sys.path.insert(0, " + repr(D) + "); import sim")',
+            'subprocess.run(["python3", "-c", "sys.path.insert(0, %r); import sim" % D])',
+            'exec("sys.path.insert(0, %(at)r); import sim" % {"at": D})',
+            'CODE = "d = {{}}; sys.path.insert(0, {at!r}); import sim"\nexec(CODE.format(at=D))',
+            'subprocess.run(["python3", "-c", textwrap.dedent("""\\n    import sim\\n""")])',
+            'exec(textwrap.dedent(f"""\\n    x = {y}\\n    import sim\\n"""))')
+
+    def test_what_is_no_import(self) -> None:
+        self.assertEqual(self.faults({
+            "tools/command.py": 'subprocess.run(["uv", "run", "agents/sim/sim.py", "-j", "4"])\n'
+                                'subprocess.run([sys.executable, "-m", "sim"])\nos.system("uv run agents/sim/sim.py")\n'
+                                'subprocess.run(["sh", "-c", "uv run agents/sim/sim.py"])\n',
+            "tools/text.py": '"""Never `import sim`."""\nSIM = "agents/sim/sim.py"  # import sim\n'
+                             'write("x.py", "import sim\\n")\nre.compile("sim.py")\nPATTERN = "from sim import x"\n',
+            "tools/bytes.py": 'SIM = "agents/sim/sim.py"\nsha = hashlib.sha1((REPO / SIM).read_bytes())\n'
+                              'tree = ast.parse((REPO / SIM).read_text())\n'
+                              'made = [node for node in tree.body if node.name == "settings_of"]\n'
+                              'exec(compile(ast.Module(made, []), "sim.py", "exec"), {})\n',
+            "tools/other.py": "import simulate, sim_tools\nimport agents.sim.check_sets\nfrom agents.sim import bands\n"
+                              "from simulate import sim\nsim = 1\nimportlib.import_module('sim_tools')\n"
+                              "runpy.run_path('tools/my_sim.py')\nspec_from_file_location('sim', 'tools/other.py')\n",
+            "tools/scope.py": 'def f():\n    path = "agents/sim/sim.py"\n\ndef g(path):\n    runpy.run_path(path)\n',
+        }), [])
+
+    def test_which_files_are_read(self) -> None:
+        write(self.root / "untracked.py", "import sim\n")
+        files = {"tools/run": "#!/usr/bin/env python3\nimport sim\n", "tools/uv": "#!/usr/bin/env -S uv run --script\nimport sim\n",
+                 "tools/run.sh": "#!/bin/sh\nimport sim\n", "tools/notes.md": "import sim\n", "app/x.py": "import sim\n",
+                 ".gitignore": "untracked.py\n"}
+        self.assertEqual(self.faults(files), ["tools/run:2", "tools/uv:2"])
+
+    def test_a_file_that_cannot_be_read_as_python(self) -> None:
+        (self.root / "bytes.py").write_bytes(b"x = '\xff'\n")
+        self.assertEqual([fault.split(":")[0] for fault in self.faults({"broken.py": "import os\nimport (\n"})],
+                         ["broken.py", "bytes.py"])
 
 
 if __name__ == "__main__":
