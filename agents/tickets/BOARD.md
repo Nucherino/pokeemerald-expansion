@@ -2,13 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (4)
+## Review (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-171](open/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [TLS-135](open/TLS-135-the-settings-check-sees-a-model-wherever.md) | tools | engineering | The settings check sees a model wherever one can be set | normal | 1 | normal |  | coder-61 | code-reviewer |
-| [DOC-022](open/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-48 | code-reviewer |
 | [TLS-167](open/TLS-167-the-workflow-s-test-reads-a-line-as-gith.md) | tools | engineering | The workflow's test reads a line as GitHub would, whatever spaces it starts with | low | 1 | small |  | coder-57 | code-reviewer |
 
 ## Implementing (8)
@@ -24,7 +23,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-165](open/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  | coder-79 |  |
 | [TLS-182](open/TLS-182-after-a-withdrawal-the-queue-takes-new-j.md) | tools | engineering | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | low | 1 | small |  | coder-69 |  |
 
-## Approved (23)
+## Approved (25)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -39,6 +38,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-154](open/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
 | [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  |  |  |
+| [TLS-186](open/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  |  |  |
+| [DOC-027](open/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-173](open/TLS-173-the-lock-script-s-message-for-a-damaged.md) | tools | engineering | The lock script's message for a damaged file says what can be checked | low | 2 | small |  |  |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  |  |  |
@@ -77,5 +78,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 300, in [CLOSED.md](CLOSED.md)
+- Complete: 301, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

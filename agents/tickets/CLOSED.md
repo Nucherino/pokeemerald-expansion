@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (300)
+## Complete (301)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -62,6 +62,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-150](archive/TLS-150-a-planned-simulation-can-be-queued-the-p.md) | tools | balance | A planned simulation can be queued: the planner's lines become jobs the queue accepts | normal | 1 | normal |  | coder-47 | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-020](archive/DOC-020-animation-proposals-get-the-cheap-checks.md) | docs | art | Animation proposals get the cheap checks before the owner's pick | low | 1 | small |  | doc-keeper-30 | code-reviewer |
+| [DOC-022](archive/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-48 | code-reviewer |
 | [TLS-170](archive/TLS-170-the-seat-probe-s-check-refuses-four-made.md) | tools | engineering | The seat probe's check refuses four made-up answers that pass today | low | 1 | small |  | coder-52 | code-reviewer |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |

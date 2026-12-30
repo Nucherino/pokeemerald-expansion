@@ -3,7 +3,7 @@ id: DOC-022
 team: docs
 owner_team: engineering
 title: The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -41,6 +41,7 @@ a number of machines that a file of the repository contradicts.
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. Reviewed (accept at d82eee05, a reviewer that wrote none of it) and checked by QA (ready for 625ec4aa, played again in made-up repositories after its first not-ready). On the audit's branch as 625ec4aa; not yet on `dev`. Follow-up: TLS-186.
 
 
 ## Log
@@ -79,3 +80,6 @@ a number of machines that a file of the repository contradicts.
 - 2026-12-30, orchestrator: The verdict line above holds the last reviewer's own words a second time, in the tool's fixed form. Merged onto the audit's branch as `625ec4aa`: both briefs are byte for byte the reviewed commit's (`cmp`), `docs_check` finds 0 missing paths and 0 stale commands, and `reference.py --check` says 0 differ. QA plays the brief again on the merged state before the ticket closes.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 625ec4aae9b91622b9ed5bfc168015834450b1ee: QA at c05b689b: ready. M1 is fixed: a branch holding the queue's commit goes on and the comparison returns 0; a differing source returns 1. Follow-up wanted: SOURCES leaves out docs/, .claude/ and tickets, which some script-check jobs read. No pool machine has run.
+- 2026-12-30, orchestrator: The verdict line above is QA's own (the agent that said not ready for the brief's first form; it played the merged brief again in made-up repositories at `c05b689b`, whose two briefs are byte for byte those of `625ec4aa`, and gave its verdict for `625ec4aa`). Its one should-fix lies mostly in the job runner, outside this ticket's paths, and is filed as TLS-186: for a job of the kind `script-check` the list `SOURCES` does not hold everything the command reads (`docs/`, `.claude/`, the tickets), so step 2's words 'can run or read' say more than the list does for that kind; TLS-186 puts the script and that sentence right together, and no `script-check` job goes to a pool slot before it. The orchestrator read the kind's commands in `agents/config/resources.yaml` and the list: the finding holds. No pool machine has run.
+- 2026-12-30, orchestrator: review to complete. Reviewed (accept at d82eee05, a reviewer that wrote none of it) and checked by QA (ready for 625ec4aa, played again in made-up repositories after its first not-ready). On the audit's branch as 625ec4aa; not yet on `dev`. Follow-up: TLS-186.
