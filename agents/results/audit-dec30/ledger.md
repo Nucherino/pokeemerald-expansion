@@ -166,7 +166,7 @@ million weighted tokens):
 
 | When (UTC) | Verified changes | Verified findings | Weighted tokens | Verified decisions for each million |
 |---|---|---|---|---|
-| 04:27 | 4 (TLS-102's test correction, TLS-107, TLS-118, DOC-007); 5 more are reviewed and wait for QA | 54 (45 confirmed by the verifiers, 9 they found themselves and the auditors' files show) | 19.82M | 2.9 (58 / 19.82); changes alone: 0.2 |
+| 04:27 | 4 (TLS-102's test correction, TLS-107, TLS-118, DOC-007); 5 more are reviewed and wait for QA | 45 (confirmed in full by a verifier that did not find them). Not counted: 15 confirmed only in part, and 9 faults the verifiers found themselves, which nobody else has confirmed yet | 19.82M | 2.5 (49 / 19.82); changes alone: 0.2 |
 
 ## 9. Blocked, and what unblocks it
 
