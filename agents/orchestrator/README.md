@@ -49,6 +49,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `draw.py` | the seeded draw of temper and way of travel for a fleet's games |
 | `agent_cost.py` | what a session and its agents cost, from the records the session leaves on the machine |
 | `seat_probe.py` | plans and judges one probe of every seat |
+| `reference.py` | writes the pages of `docs/ops/reference/` from the files that hold the facts; `--check` writes nothing and names a page that differs or is missing |
 | `authorized_jobs.json` | the play jobs the owner approved (`scheduler.py authorize` writes it) |
 | `WORKER.md` | the brief of a pool machine that runs one job |
 | `CHECKER.md` | the brief of a check machine that is kept for several parts of a check |

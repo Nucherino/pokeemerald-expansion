@@ -41,7 +41,8 @@ that asked for each; without `--list` it runs them, in the order quick, build, p
 plays the ROM; a tier with a failure stops the run), each under its kind's locks ("Jobs and locks"), and writes one
 record per check into `agents/results/checks/<commit>/`. The tree must be committed first; the records are
 committed after, and pushed with the change: a commit that adds only records still counts as the commit before it.
-The run's last line counts the checks that passed, names those that failed and counts those that were not run.
+At its end a line counts the checks that passed, names those that failed and counts those that were not run; a check
+left out with `--without NAME` is not in that count, and a line after it names that check.
 A changed path that no rule names gets every check. A check has passed only with exit code 0, the line a passing
 run prints, and none of the lines a fault prints; a check that did not run has no record, and no record is never a
 pass. `--skip NAME --by WHO --why "..."` leaves one check out for one commit, and counts only with the name of a
@@ -288,11 +289,11 @@ the checkout that pushes, so a changed script can stop asking for the guards too
 | `app/dev_scripts/monotype_boss_text.py` | also `uv run tests/play/check_harness.py` and `uv run tests/play/check_double_ko.py` (the story check imports it, and they import the story check) |
 | anything in `agents/players/`, `agents/saved_runs/` or `agents/results/rounds/`, `agents/results/playthrough_runs.csv`, `app/Makefile`, anything in `.github/` | also `python3 agents/orchestrator/check_config.py` and `python3 -m unittest discover -s agents/orchestrator/tests` (they read them) |
 | anything in `docs/ops/reference/`, `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py`, `agents/teams/worktree.sh`, `agents/results/audit-dec30/risks.md`, `app/src/monotype/trials.c`, `app/data/maps/Route101/scripts.inc` | also `python3 -m unittest discover -s agents/orchestrator/tests` (its tests read them) |
-| a file in `.claude/` (the role files, the settings), a file in `agents/config/`, a model or effort in `agents/players/batch.sh`, `playthrough.py` or `interview.py`, the role table in `agents/teams/README.md`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those; role files, launchers and the teams guide's two tables say what `agents/config/models.yaml` says; no script or document names the retired proposed table; and neither of the two project settings files, nor the head of a command or skill file under `.claude/`, nor a tracked script outside the three launchers, sets a model or an effort; the project's settings let no command run without a question, git tracks no second settings file under a `.claude/` folder, and no role file's header names a permission mode) and `python3 -m unittest discover -s agents/orchestrator/tests` |
+| a file in `.claude/` (the role files, the settings), a file in `agents/config/`, a model or effort in `agents/players/batch.sh`, `playthrough.py` or `interview.py`, the role table in `agents/teams/README.md`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those; role files, launchers and the teams guide's two tables say what `agents/config/models.yaml` says; no script or document names the retired proposed table; and neither of the two project settings files, nor the head of a command or skill file under `.claude/`, nor a script it reads (the next row says where) outside the three launchers, sets a model or an effort; the project's settings let no command run without a question, git tracks no second settings file under a `.claude/` folder, and no role file's header names a permission mode) and `python3 -m unittest discover -s agents/orchestrator/tests` |
 | anything but a document in `app/dev_scripts/`, `agents/mcp/`, `agents/sim/`, `agents/teams/`, `docs/`, `showcase/` or `tests/unit/`; a script under `agents/results/`; the root `Makefile`; `app/*.mk`; `tests/docs_check.py`, `evidence_check.py`, `tools_check.py`; the scripts of `tests/play/` that the routing file names; a file in a `.claude/` folder further down the tree | also `python3 agents/orchestrator/check_config.py` (it reads them: a script for a model or an effort, but none in `tests/`, in the orchestrator's tests or in `app/` outside `app/dev_scripts/`; these folders for a retired name; every `.claude/` folder) |
 | a script (`.py`, `.sh`) under `agents/mcp/`, `agents/sim/`, `agents/results/` or `agents/teams/`, a `.py` in `tests/unit/`, the scripts of `tests/play/` that the routing file names, `app/dev_scripts/monotype_boss_text.py` or `monotype_rich_palettes.py`, `agents/sim/calibration/matchups_measured.csv` or `targets.json`, `app/*.mk`, `.gitignore` | also `python3 -m unittest discover -s agents/orchestrator/tests` (its tests read them) |
 | a document the settings check searches for a retired name: a `.md` in the root or directly in `app/`, or anywhere in `app/dev_scripts/`, `agents/`, `docs/`, `showcase/` or `tests/`, but not in `agents/runs/`, `saved_runs/`, `results/` or `tickets/` | also `python3 agents/orchestrator/check_config.py` |
-| a ticket's file (in `agents/tickets/open/` or `agents/tickets/archive/`), `agents/tickets/BOARD.md` or `agents/tickets/CLOSED.md` | `python3 agents/tickets/ticket.py check`, one of the checks every change gets, and nothing more for them (it holds the board and the closed list to what `board` would write). Any other file in `agents/tickets/` also asks for `check_config.py` and the orchestrator's tests |
+| a `.md` directly in `agents/tickets/open/` or `agents/tickets/archive/` (a ticket's file or not), `agents/tickets/BOARD.md` or `agents/tickets/CLOSED.md` | `python3 agents/tickets/ticket.py check`, one of the checks every change gets, and nothing more for them (it faults a file in those two folders that is no ticket, and holds the board and the closed list to what `board` would write). Any other file in `agents/tickets/` also asks for `check_config.py` and the orchestrator's tests |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | the tuning scripts from before the 27 bands ("Balance") and `agents/sim/owner_yes.py` | `python3 -m unittest discover -s agents/sim/tests` |
 | anything in `agents/`, `app/src/monotype/sim.c` or `app/include/monotype_sim.h`; and before `dev` goes to `master` | `python3 tests/evidence_check.py` (stored games and results, the calibration method, the simulator's hashed files and closed tickets are as at the audit's commit and as `origin/dev`, as this machine last fetched it, holds them, but for new rows in `rounds.md` and in the two tables of games and for the documents of the audit of Dec 30; the audit of Dec 29 is as it was written; the first line names the commits used, and a branch behind the fetched `origin/dev` takes it in first; a change that is meant goes into its `ALLOWED` table, with its date and reason; "not run", exit code 3, is not a pass: the audit's commit is not in the clone, something stands where `origin/dev` should be that cannot be read as a commit, or a tree needed to list that commit's watched files, or a file the check has to compare, cannot be read) |
@@ -642,8 +643,8 @@ plans. The file starts nothing.
     own checkout's settings, the machine from `dev`; a replace ref (`git replace`) of its own checkout can make a
     commit count, which the machine refuses, as `run_job.py` ignores replace refs; and `sim_jobs.py`'s count of
     the jobs the queue would hold leaves this hold out. A job given its slot by a hand in the queue file gets no
-    order and no recorded start, but a machine whose commit has a `run_job.py` from before this rule would still
-    run it;
+    order and no recorded start, but a machine whose commit has a `run_job.py` older than the machine's own check
+    of the commit (TLS-137) would still run it;
   - the same work is not queued twice (the same key, or the same kind, command, commit, ROM and earlier files it
     builds on, by their sha1s as stored or unpacked, so the same rows packed and plain are one work; a packed file
     that the repository cannot show at the job's commit counts as stored only) unless the job says it is a repeat
@@ -727,12 +728,16 @@ plans. The file starts nothing.
     cannot be read, or a run in it has another ROM than the job's or differs from the first file's first run in
     what `sim.py` compares; when the `--out` or its settings file is a link or is reached through one; or when one
     of those two is there and does not begin with those rows or runs, or the settings file holds a later run with
-    other settings. What an earlier try left that passes this is kept. `sim.py` does not fight what it finds in
-    the `--out`. In the controlled mode, the planner's, it stops a job whose own settings differ from the copied
+    other settings. What an earlier try left that passes this is kept. `sim.py` does not fight again a fight that
+    has a result in the `--out` (`won`, `lost`, `drew` or `impossible`); any other, such as a `timeout`, is fought
+    again. In the controlled mode, the planner's, `sim.py` stops a job whose own settings differ from the copied
     settings file's before it fights (`agents/sim/README.md`, "Settings and repeating"): the job has then started
     and ends as `failed`. In the played mode it compares no settings, and of the job's own only the ROM is
     checked: a job with another skill, seed or levels file than the rows were fought under does run, and its
-    result holds those rows.
+    result holds those rows. A row that two named files both hold is written twice. The scripts of
+    `agents/sim/calibration/` count such a fight once (`agents/sim/README.md`); `bands.py`, `fit.py`, `floor.py`,
+    `gym_level.py` and `rival_shift.py`, in `agents/sim/`, count both rows of a played fight that they take, and no
+    controlled row.
   - "Of another commit" means that the folders and files of `run_job.py`'s list `SOURCES` differ from the job's
     commit or hold something changed or new (not a file git ignores), or that a stored result which the command
     names is not the commit's. For a kind that says `reads: everything` (`script-check`) every tracked file must
@@ -740,12 +745,14 @@ plans. The file starts nothing.
     nothing. Not counted: the queue's file, the list of authorized jobs, and committed files under
     `agents/results/rounds/ROUND/jobs/` or `agents/runs/jobs/` that the job's commit does not have, whatever they
     hold (the records of earlier jobs are such files).
-  - What is left open with `reads: everything`: a file hidden by the checkout's own exclude list
-    (`.git/info/exclude`) is not seen, as the comparison of `SOURCES` never saw it. A slot's branch that holds an
-    earlier job's committed output outside those two folders (a check's record, a saved run, a result table),
-    which the job's commit lacks, is refused, so such a job needs a slot whose branch holds none. On a slot the
-    rule holds only once `reads: everything` is on `dev`, and for a job whose commit has a `run_job.py` that
-    reads it.
+  - What is left open with `reads: everything`: not seen are a new file that git ignores (through a `.gitignore`,
+    the checkout's `.git/info/exclude` or the account's own excludes file, `core.excludesFile`), a new empty folder,
+    and a changed file mode where `core.fileMode` is false (an edit marked assume-unchanged or skip-worktree does
+    refuse the job). A slot's branch is refused when a file that the job's commit has, a result
+    table for one, is changed or deleted there (the queue and the list of authorized jobs apart), or when it holds
+    outside those two folders an earlier job's committed output that the commit lacks (a check's record, a saved
+    run, a result table); such a job needs a slot whose branch has neither. On a slot the rule holds only once
+    `reads: everything` is on `dev`, and for a job whose commit has a `run_job.py` that reads it.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
   writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
   this checkout's commit and ROM, checked as the play line will check it. It refuses unless the recorded
@@ -858,10 +865,11 @@ draw. Every game is of the `average` level. `playthrough.py --draw FILE` (also `
 the draw as a word of the line) gives each game the temper and way of travel of its line, and refuses, before any
 player starts, a game the draw does not name (another type, starter or level). That refusal, and the one of a file
 that is missing, empty or no draw, is one line that names the file (an empty `--draw` has none to name), with an
-exit code that is not 0. `batch.sh` has the launcher read the draw first (`--check-draw`, which starts nothing) and
-prints `started` only for a draw it reads. A `DRAW` in the environment is not read. The play line of an
-authorized job (`fleet.sh play`) names no draw: how such a job names one is the owner's decision and is not built.
-No game has been played from a draw yet (Dec 30).
+exit code that is not 0. Two broken files get less, though nothing starts: the line for a number of more than 4300
+digits names no file, and a file nested very deep ends in a traceback. `batch.sh` has the launcher read the draw
+first (`--check-draw`, which starts nothing) and prints `started` only for a draw it reads. A `DRAW` in the
+environment is not read. The play line of an authorized job (`fleet.sh play`) names no draw: how such a job names
+one is the owner's decision and is not built. No game has been played from a draw yet (Dec 30).
 
 ## The seat probe
 
@@ -913,7 +921,8 @@ the model's place, the seat fails and what only follows from the error is not li
 
 Exit code 1 means a seat is missing or does not pass, or that an agent that names no planned seat gave the
 question's answer. For such an agent the object counts bare, in a code fence or among words, so one that only
-quotes it is taken for one that answered; an object inside a larger one is not seen.
+quotes it is taken for one that answered. It is also seen as the value of a larger object's only field, and not seen two
+objects deep or inside a larger object of two fields or more.
 
 What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
 result is of the day it was taken.
@@ -933,14 +942,15 @@ and set the constant the line names to the new fingerprint, in the same commit. 
 where a source has a form it does not read (a table of the ticket tool changed after its assignment or used in a
 way that could change it, an option whose name is not a plain text, a range of tickets it cannot read, a heading
 of `risks.md` that begins with a number and is not one of its fifteen paths in order, a line that reads as a
-path's Since line and is not its one row `| Since (when) | what |`). A hand edit of a page, and a change of a
-source without its page, is found by the push gate: the routing table asks for the orchestrator's tests there.
+path's Since line and is not its one row `| Since (when) | what |`). A hand edit of a page, and a change without its
+page of a source named above, is found by the push gate: the routing table asks for the orchestrator's tests there.
 
 The push gate's table may name a file that is not there, as a guard does so that nobody adds it unseen. The page
 writes such a name outside a code span, with "(no such file today)", so that the documents check does not ask for
 it. Which files are there is what git's index lists, not what lies in the folder: after `git add` or `git rm` of a
-file that the table names, run the script again. With a split or sparse index the script writes no page and says
-so in one line.
+file that the table names, run the script again. The gate does not ask for those tests for every such file (an
+added app/makefile, say), so there a page left behind can pass it. With a split or sparse index the script writes
+no page and says so in one line.
 
 ## Tickets
 
