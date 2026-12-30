@@ -3,7 +3,7 @@ id: TLS-192
 team: tools
 owner_team: engineering
 title: The evidence check's opening text says which lost tree is "not run"
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the second look at the documents of TLS-183, Dec 30, at `2d6a31bc`: in
 depends_on: -
 paths: tests/evidence_check.py
 assignee: coder-97
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -55,3 +55,9 @@ The opening text of the script says what the code does, in the words `tests/READ
 - 2026-12-30, orchestrator: proposed to approved. a correction of the opening text of the evidence check, found by the reviewer of TLS-183's documents; no line of code and no message changes; approved under CLAUDE.md (tool fixes and documents are built without asking) and reported to the owner in the questions page, point 26
 - 2026-12-30, the orchestrator: assignee set to 'coder-97' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, coder-97: 2026-12-30, coder-97: opening text of tests/evidence_check.py only (commit 8225d535): a tree needed to list DEV's commit's watched files gives "not run"; two limits named (other lost trees: traceback, 1; unreadable refs: the shallow-clone line, 3). Same syntax tree without the opening text; tools_check 120 OK, evidence_check 0 changed, reference 0 differ, docs_check 0, orchestrator tests 532 OK.
+- 2026-12-30, code-reviewer: verdict accept for commit 8225d53590f8dbf2df066afbd7094b316b154822: Review of TLS-192 at 8225d535: accept. Opening text only (same syntax tree without the docstring); lost tree inside and outside the listing and a cut packed-refs behave as the text says; tools_check 120 OK, evidence check 0 changed or missing, reference and docs checks clean. Two notes, nothing to fix.
+- 2026-12-30, orchestrator: The two lines above are the builder's (coder-97, `8225d535`) and its reviewer's own (accept: each changed sentence tried in a made-up origin and clone; the code is the same by its syntax tree). Merged on the audit's branch as `50573675`, the file the same as at the reviewed tip; tools_check 120 OK, reference --check 0 differ, docs_check 0 missing, evidence check 0 changed before the commit. Decided on the two notes: the builder kept to the narrower words of tests/README.md (a lost tree held only by dev or only by the audit's commit is read by no listing and ends with 0), which is right; the two documents' sentences stay true and are not changed, so this ticket has no documents of its own.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged as 50573675; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: testing to review.
