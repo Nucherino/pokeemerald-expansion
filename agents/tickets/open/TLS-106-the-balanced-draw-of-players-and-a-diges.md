@@ -50,3 +50,4 @@ The audit's steps 5.2 and 5.3 (the part without a model): a game's temper follow
 - 2026-12-29, the orchestrator: Built: draw.py (seeded, balanced; forty seeds tested against every count; today's rule fails its check with 24 faults), digest.py (round 4: 959 answers, the manifest's number, none unread; 139 of 194 answers about how a fight looked are second-hand), the twelve scaled questions as a proposal no script reads. The launcher does not read a draw yet. Nothing for novice or expert players.
 - 2026-12-29, the orchestrator: testing to review.
 - 2026-12-29, orchestrator: Review: accept with fixes, now made: the seed printed for an empty seed; a seed that is not UTF-8 is a refusal; tests for the last check before a draw is given out and for a type with four games; the guide no longer says travel follows from type and starter today (it does only with TRAVEL=mixed), and says the 139 is a floor.
+- 2026-12-30, orchestrator: Second look: accept.

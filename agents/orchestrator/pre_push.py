@@ -10,9 +10,11 @@ no rule names gets every check; a change whose start is not known gets every che
 
 A commit is not judged by its own table alone. The gate takes the table the branch holds now (BASE's) as well as
 the pushed one: a check either asks for is needed, a check the branch's table asks for must have run as that table
-defines it (the same command, judged by its lines), and the second parties are the branch's. So a push cannot
-empty the table, redefine a check or name its own second party for itself; changing what a check runs takes a
-second party's word for that commit (--skip). A branch that holds no table yet gets every check.
+defines it (the same command, judged by its lines), and the second parties are the branch's. A push that changes
+the table itself (anything but its comments) is asked for every check of both tables. So a push cannot empty the
+table, redefine a check or name its own second party for itself, neither at once nor for the push after it;
+changing what a check runs takes a second party's word for that commit (--skip). A branch that holds no table yet
+gets every check.
 
 A check has passed only when its command ended with exit code 0 AND its output has the line a pass prints AND none
 of the lines a fault prints. Its record is agents/results/checks/COMMIT/NAME.json: the commit it ran on, the
@@ -30,11 +32,16 @@ fast-forward. A check left out counts only with the name of a second party and a
 typed that name.
 
 `master` takes a push only while the routing file allows it AND the pushed commit is already in the remote's `dev`
-as this checkout last saw it: what opens `master` has been through `dev`'s gate first, in an earlier push.
+as this checkout last saw it: what opens `master` has been through `dev`'s gate first, in an earlier push, with
+every check (it changes the table). `master`'s own table judges as well, over everything since `master`: a batch
+of several pushes to `dev` needs its checks run once more for the whole of it (`--base origin/master`), and those
+records pushed to `dev`, before it goes to `master`. A build that was left out leaves no ROM to tie a play check
+to: the play checks then need a second party's word too.
 
 What this is, and is not: a hook on this machine that keeps an unchecked change from being pushed by mistake. It
 is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook installed
-(`git config core.hooksPath .githooks`), or a record written by hand all get past it. Rules that hold on GitHub
+(`git config core.hooksPath .githooks`), a record written by hand in the right form, or a commit that changes this
+script itself (the hook runs the script of the checkout that pushes) all get past it. Rules that hold on GitHub
 are the owner's setting there.
 """
 import argparse
@@ -320,11 +327,20 @@ def both(paths: list[str] | None, table: dict, older: dict | None) -> tuple[dict
         for name in table["checks"]:
             checks.setdefault(name, []).append("the branch holds no table of its own yet: every check")
     else:
-        for name, reasons in needed(paths, older)[0].items():
-            checks.setdefault(name, []).append("the table the branch holds now asks for it" + (f" ({reasons[0]})" if reasons else ""))
+        for name, reasons in asked(paths, table, older).items():
+            checks.setdefault(name, []).append(reasons[0])
     known = list(table["checks"])
     place = lambda name: ((table["tiers"].index(table["checks"][name]["tier"]), name != "build", known.index(name)) if name in known else (len(table["tiers"]), True, 0))  # noqa: E731
     return {name: checks[name] for name in sorted(checks, key=place)}, unknown
+
+
+def asked(paths: list[str] | None, table: dict, older: dict) -> dict[str, list[str]]:
+    """The checks the branch's own table asks for. A push that changes the table (anything but its comments) is
+    asked for every check of both tables: else one push could change a rule or a check that this push's paths do
+    not need, and the next push would be judged by the weaker table."""
+    if table != older:
+        return {name: ["the push changes the table of checks: every check, each as the branch's table has it"] for name in [*older["checks"], *table["checks"]]}
+    return {name: ["the table the branch holds now asks for it" + (f" ({reasons[0]})" if reasons else "")] for name, reasons in needed(paths, older)[0].items()}
 
 
 def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = None) -> list[str]:
@@ -351,7 +367,7 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
         return problems + [f"not a fast-forward: {ref} has commits this push would drop"]
     older = table_at(base, root)
     checks, _ = both(changed(base, tip, root), table, older)
-    asked_before = set(needed(changed(base, tip, root), older)[0]) if older else set()
+    asked_before = set(asked(changed(base, tip, root), table, older)) if older else set()
     second_parties = (older or table).get("second_parties", [])  # a push does not name its own second party
     commit = covered(tip, root)
     records = {}

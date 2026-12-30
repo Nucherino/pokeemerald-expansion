@@ -334,13 +334,11 @@ class Queue:
         """The orders for this moment, most urgent first. With `record`, a job given a slot becomes `assigned`."""
         moment(now)
         orders, pool = [], self.settings["pool"]
-        whole, unread, together = [], [], self.not_alone()
+        whole, unread, together = [], self.unread(), self.not_alone()
         for place, job in enumerate(self.data["jobs"]):
             why = self.fault(job) or together.get(place, "")
             if why:
                 orders.append(f"INVALID: {self.name(job)}: {why}. It is not planned: put the queue's entry right.")
-                if not isinstance(job, dict) or job.get("state") not in ("waiting", "done", "stopped"):
-                    unread.append(self.name(job))  # by its own word it may be running, on a slot or here, and what it holds cannot be counted
             else:
                 whole.append(job)
         for job in whole:
@@ -403,6 +401,13 @@ class Queue:
                 job.setdefault("history", []).append(f"{now} assigned to slot {slot}")
         return orders
 
+    def unread(self) -> list[str]:
+        """The entries that are not whole and, by their own word, may be running, on a slot or here: what they hold
+        cannot be counted, so nothing starts beside them, neither by the plan nor by a start typed by hand."""
+        together = self.not_alone()
+        return [self.name(job) for place, job in enumerate(self.data["jobs"])
+                if (self.fault(job) or together.get(place)) and (not isinstance(job, dict) or job.get("state") not in ("waiting", "done", "stopped"))]
+
     # -- what happened ---------------------------------------------------------------------------------------------
     def event(self, what: str, job_id: str, at: str, reason: str = "", session_ended: bool = False, slot: int | None = None) -> str:
         """Records one thing that happened to a job. Returns what became of the job."""
@@ -417,6 +422,8 @@ class Queue:
                 raise No(f"{job_id} is {job['state']}: only a job that has a slot, or one that runs here, is started")
             if self.held(job, at):
                 raise No(f"{job_id} may not start: {self.held(job, at)}")
+            if self.unread():
+                raise No(f"{job_id} may not start: the queue's entry {self.unread()[0]} cannot be read and may be running: nothing starts until it is put right")
             if slot is not None and job.get("slot") not in (None, slot):
                 raise No(f"{job_id} was given slot {job['slot']}, not slot {slot}")
             if not pool and any(other is not job and isinstance(other, dict) and other.get("where") == "here" and other.get("state") == "running" for other in self.data["jobs"]):

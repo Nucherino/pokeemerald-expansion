@@ -85,9 +85,9 @@ def this_checkout(job: dict) -> None:
     if changed.returncode or changed.stdout.strip():
         first = changed.stdout.splitlines()[0][3:] if changed.stdout.strip() else "git status failed"
         raise No(f"the sources here have changes that are not committed ({first})")
-    own = f"agents/results/rounds/{job.get('round')}/jobs/{job['id']}/"
-    for word in job.get("command") or []:  # what the command reads from the stored results (levels, shapes, options) is the commit's too
-        if word.startswith("agents/results/") and not word.startswith(own) and (
+    command = job.get("command") or []
+    for place, word in enumerate(command):  # what the command reads from the stored results (levels, shapes, options) is the commit's too
+        if word.startswith("agents/results/") and (not place or command[place - 1] not in scheduler.WRITES) and (
                 job_auth.git("ls-files", "--error-unmatch", "--", word).returncode or job_auth.git("diff", "--quiet", commit, "--", word).returncode):
             raise No(f"its command reads {word}, which is not here as the job's commit {commit[:10]} has it")
     rom = REPO / "app/pokeemerald.gba"

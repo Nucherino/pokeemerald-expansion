@@ -133,7 +133,7 @@ class MadeUp(unittest.TestCase):
     def test_a_job_is_done_only_with_exit_code_0(self) -> None:
         for job in ("sim-fire", "sim-water", "sim-grass"):
             self.record(job, 1, "done")
-        for code in (1, "0", None, True, "unknown"):
+        for code in (1, "0", None, True, False, 0.0, "unknown"):
             with self.subTest(code=code):
                 self.record("sim-ice", 1, "done", exit_code=code)
                 m = aggregate.collect("r9", self.root)

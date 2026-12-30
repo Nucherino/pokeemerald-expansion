@@ -360,7 +360,7 @@ class Gate(unittest.TestCase):
             self.assertIn(f"{name}: no record for {change[:10]}", refused.stderr)
         listed = self.tool("--list")
         self.assertIn("3 of 3 checks", listed.stdout)
-        self.assertIn("the table the branch holds now asks for it (the game: src/game.c)", listed.stdout)
+        self.assertIn("the push changes the table of checks: every check, each as the branch's table has it", listed.stdout)
         self.assertEqual(self.push().returncode, 1)
         self.checked()  # with the three checks run as the branch's table defines them, the easier table may go in
         self.assertEqual(self.push().returncode, 0, "the checks ran and passed")
@@ -381,7 +381,8 @@ class Gate(unittest.TestCase):
         for name, table, said in (("taken out", without, "play: no record for"),
                                   ("redefined", MADE_UP.replace("command: [python3, tests/say.py, units]", "command: [python3, tests/say.py, lint]").replace('pass: "^units ok$"', 'pass: "^lint: 0 faults$"'),
                                    "units: this push takes it out of the table or changes what it runs, and the branch's table asks for it"),
-                                  ("judged otherwise", MADE_UP.replace('equal: "([0-9]+)/([0-9]+) passed"\n', ""), "play: this push takes it out of the table or changes what it runs")):
+                                  ("judged otherwise", MADE_UP.replace('equal: "([0-9]+)/([0-9]+) passed"\n', ""), "play: this push takes it out of the table or changes what it runs"),
+                                  ("judged without its fault line", MADE_UP.replace('    fail: "FAULT"\n', ""), "lint: this push takes it out of the table or changes what it runs")):
             with self.subTest(name=name):
                 self.git("reset", "-q", "--hard", self.first)
                 self.write("agents/config/test-routing.yaml", table)
@@ -398,6 +399,35 @@ class Gate(unittest.TestCase):
                 self.assertEqual(left_out.returncode, 0, left_out.stderr)
                 self.commit("QA's word")
                 self.assertEqual(self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev").returncode, 0)
+
+    def test_a_table_is_not_weakened_in_one_push_for_the_next(self) -> None:
+        """What got past the third version: a push of the table alone, whose own paths need neither `play` nor the
+        rule it changes, redefined the check or dropped the rule; the push after it was judged by the weaker table."""
+        for name, table, refused_for in (("a check redefined", MADE_UP.replace("command: [python3, tests/say.py, play]", "command: [python3, tests/say.py, units]").replace(
+                                              'pass: "[0-9]+/[0-9]+ passed"\n    equal: "([0-9]+)/([0-9]+) passed"\n', 'pass: "^units ok$"\n'), "play: this push takes it out of the table or changes what it runs"),
+                                         ("a rule dropped", MADE_UP.replace("checks: [units, play]", "checks: []"), ""),
+                                         ("a second party added", MADE_UP.replace("second_parties: [owner, qa-release]", "second_parties: [owner, qa-release, orchestrator]"), ""),
+                                         ("master opened", MADE_UP.replace("pushes_allowed: false", "pushes_allowed: true"), "")):
+            with self.subTest(name=name):
+                self.git("reset", "-q", "--hard", self.first)
+                self.write("agents/config/test-routing.yaml", table)
+                self.commit(f"the table alone: {name}")
+                listed = self.tool("--list").stdout
+                self.assertIn("3 of 3 checks", listed)
+                self.assertEqual(listed.count("the push changes the table of checks: every check, each as the branch's table has it"), 3)
+                self.assertEqual(self.tool("--only", "lint").returncode, 0)
+                self.assertEqual(self.tool("--only", "units").returncode, 0)
+                self.commit("the records of the two checks the table's own path needs")
+                gate = lambda: self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev")  # noqa: E731  (judged, not pushed: dev stays where it is)
+                self.assertEqual(gate().stderr.count("no record for"), 1)  # play: asked for although no rule names it for the table's path
+                self.tool()
+                self.commit("the records")
+                judged = gate()
+                self.assertEqual((judged.returncode != 0, refused_for in judged.stderr), (bool(refused_for), True), judged.stderr)
+        self.git("reset", "-q", "--hard", self.first)
+        self.write("agents/config/test-routing.yaml", MADE_UP + "# a comment changes no check\n")
+        self.commit("the table's comments alone")
+        self.assertIn("2 of 3 checks", self.tool("--list").stdout)  # lint for every change, units for a file under agents/; not play
 
     def test_a_push_does_not_name_its_own_second_party(self) -> None:
         self.write("agents/config/test-routing.yaml", MADE_UP.replace("second_parties: [owner, qa-release]", "second_parties: [owner, qa-release, orchestrator]"))
@@ -446,7 +476,7 @@ class Gate(unittest.TestCase):
         self.write("agents/config/test-routing.yaml", WITH_ROM)
         self.commit("a table with a build and a check that plays the ROM")
         self.checked()
-        self.assertEqual(self.push().returncode, 0)
+        self.assertEqual(self.push("HEAD:dev", "--no-verify").returncode, 0)  # the set-up: this table is the branch's from here on
         self.git("fetch", "-q", "origin")
         self.write("src/game.c", "int main(void) { return 1; }\n")
         self.write("src/play.code", "1")

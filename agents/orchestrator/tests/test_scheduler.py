@@ -338,6 +338,8 @@ class ByHand(unittest.TestCase):
                 self.assertEqual(short(orders), [f"INVALID {name}", "WAITS second", "WAITS here-2"])
                 self.assertIn(f"the queue's entry {name} cannot be read and may be running: nothing starts until it is put right", orders[-1])
                 self.assertEqual((queue.job("second")["state"], queue.job("here-2")["state"]), ("waiting", "waiting"))
+                with self.assertRaisesRegex(scheduler.No, f"here-2 may not start: the queue's entry {name} cannot be read and may be running"):
+                    queue.event("started", "here-2", NOW)  # a start typed by hand (run_job.py --here) is held by the same rule
 
     def test_one_id_twice_and_one_slot_twice(self) -> None:
         queue = queue_of(approved(), job("first", "story-check"), job("second", "story-check"), job("third", "story-check"))
@@ -801,7 +803,10 @@ class RunJob(unittest.TestCase):
         sim = lambda name, levels: self.job(name, kind="sim-share", round="r9", commit=commit, owner_yes=dict(PAST_YES), command=[  # noqa: E731
             "uv", "run", "agents/sim/sim.py", "-j", "4", *results(name, "r9"), "--levels", levels])
         self.write("agents/results/new.csv", "boss,type,level\nROXANNE_1,FIRE,99\n")  # a file git does not hold
-        self.queue(sim("sim-a", "agents/results/levels.csv"), sim("sim-b", "agents/results/new.csv"), sim("sim-c", "agents/results/none.csv"))
+        self.write("agents/results/rounds/r9/jobs/sim-d/in.csv", "boss,type,level\nROXANNE_1,FIRE,99\n")  # not in git either, in the job's own folder
+        self.queue(sim("sim-a", "agents/results/levels.csv"), sim("sim-b", "agents/results/new.csv"), sim("sim-c", "agents/results/none.csv"),
+                   sim("sim-d", "agents/results/rounds/r9/jobs/sim-d/in.csv"))
+        self.refused("its command reads agents/results/rounds/r9/jobs/sim-d/in.csv, which is not here as the job's commit", "sim-d", "--here")
         self.refused(f"its command reads agents/results/new.csv, which is not here as the job's commit {commit[:10]} has it", "sim-b", "--here")
         self.refused("its command reads agents/results/none.csv, which is not here as the job's commit", "sim-c", "--here")
         self.write("agents/results/levels.csv", "boss,type,level\nROXANNE_1,FIRE,99\n")  # changed and not committed

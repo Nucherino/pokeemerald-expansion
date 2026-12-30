@@ -48,17 +48,24 @@ the name.
 Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`):
 - the push must be a fast-forward, and every needed check must have a passing record in the pushed commit;
 - a change is judged by two tables, the one it brings and the one the branch already has: a commit cannot empty
-  the rules for itself. A check it takes out of the table or changes (its command, its kind, its pass or fail
-  lines) needs a second party's `--skip` for that commit. A branch that has no table yet gets every check;
+  the rules for itself. A push that changes the table (anything but its comments) needs every check of both
+  tables, so that it cannot weaken a rule for the push after it either; a check it takes out or changes (its
+  command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. A branch that has
+  no table yet gets every check;
 - a record must be of the table's command with exit code 0, hold the passing line, and say the tree was clean; a
   check that plays the ROM counts only when it names the ROM the build's record names;
 - a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
 - `master` takes no push while `master.pushes_allowed` in the routing file is false (it is: the owner, Dec 29),
-  and then only commits the remote's `dev` already holds, in a push of their own.
+  and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
+  everything since `master`: a batch of several pushes to `dev` needs its checks run once more for the whole of
+  it (`python3 agents/orchestrator/pre_push.py --base origin/master`) and those records pushed to `dev` first;
+- a build that was left out (`--skip`) leaves no ROM to tie a play check to: the play checks need a second
+  party's word then as well.
 
 Install it once per checkout: `git config core.hooksPath .githooks`. This is a hook on the machine that pushes. It
-is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook, or records written by hand
-to say all the right things get past it.
+is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook, records written by hand
+to say all the right things, or a commit that changes the script itself (the hook runs the script of the checkout
+that pushes) get past it.
 
 | Changed | Run |
 |---|---|
