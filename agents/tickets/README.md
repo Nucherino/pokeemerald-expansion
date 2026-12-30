@@ -11,6 +11,7 @@ python3 agents/tickets/ticket.py set UI-009 paths "app/src/monotype/ui/"
 python3 agents/tickets/ticket.py yes BAL-041 2026-12-30 "Yes, lower Nosepass by two levels."
 python3 agents/tickets/ticket.py move UI-009 approved
 python3 agents/tickets/ticket.py log UI-009 "built: the clock moved two tiles left, the unit tests pass" --by coder-1
+python3 agents/tickets/ticket.py section UI-009 "Accepted when" "A picture shows the clock clear of the money."
 python3 agents/tickets/ticket.py check
 python3 agents/tickets/ticket.py board
 ```
@@ -20,10 +21,25 @@ It refuses to write in a linked worktree (a coder's, a reviewer's) and holds a l
 cannot give out one number. `check` changes nothing and runs anywhere. The tool cannot see a second clone of the
 repository; there the rule is what holds. A ticket is a file, and whoever can write files can write into one
 without the tool: the rules below are what the tool does when it is asked, and `check` reads every ticket again
-and says what is not as the tool would have left it (a header that cannot be read, a builder who is the
-reviewer, two tickets being built on one path, a yes dated after today, a missing section (What, Proposed change
-and Log for a ticket from the old form; all six for a new one), a file in `open/` that is no ticket). A team lead proposes tickets in a proposals file (below), a coder gives its log line in its
-report, and the orchestrator files both.
+and says what is not as the tool would have left it:
+
+- a header that cannot be read, a missing section (What, Proposed change and Log for a ticket from the old form; all
+  six for a new one), a file in `open/` that is no ticket;
+- a reviewer who is the builder, or whom the Log names as an earlier builder;
+- two tickets being built on one path, or two files with one id;
+- a ticket from `implementing` on whose dependency is not complete (one set aside as `blocked` or `deferred` is not
+  being built; a `complete` one stays right when a dependency that was complete is reopened), and dependencies in a
+  circle;
+- nothing under What from `proposed` on, or under Accepted when from `approved` on (tickets from the old form excepted);
+- a yes dated after today.
+
+A team lead proposes tickets in a proposals file (below), a coder gives its log line in its report, and the
+orchestrator files both.
+
+`section ID NAME TEXT` writes What, Expected outcome, Proposed change or Accepted when of a ticket that is not yet
+`approved`, in place of what the section said; on a ticket that was closed once it adds under it, since such a text
+only gains lines. A line of the text does not start a heading (`#`). `--by` is one line of letters, digits, spaces,
+dots, dashes and underscores (so `new --by` takes no comma; `propose` names the finder from the file's title). `log`, `set`, `move`, `yes` and `section` refuse an id that two files share, and name both.
 
 ## A ticket
 
@@ -49,7 +65,8 @@ form may say so (below), and `unknown` never satisfies a move.
 Below the fields: **What** (what a player sees, or what is wrong), **Expected outcome** (what should be true
 instead), **Proposed change** (the smallest one), **Accepted when** (what must be true, and which checks must
 pass), **Decided** (what became of it and why: the tool writes it when a ticket is closed), **Log** (one line a
-step: who did what, which checks ran; the tool adds a line for every move and every field it sets).
+step: who did what, which checks ran; the tool adds a line for every move, every field it sets and every section it
+writes).
 
 ## States
 
@@ -63,10 +80,12 @@ step: who did what, which checks ran; the tool adds a line for every move and ev
 | `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder |
 | `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`) |
 | `complete` | merged into `dev`, documents updated | | |
-| `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review`; why |
-| `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` | why |
+| `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review` (held from one of these too); why |
+| `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` if that state could be | why |
 
-Any other move is refused, and a call that answers `refused:` has changed no ticket. A call that does its work
+Any other move is refused, and a call that answers `refused:` has changed no ticket. A call that fails after it wrote
+a ticket answers `not finished:` instead, says which file is written and what may not be, and ends with 1: put the
+cause right and run `ticket.py board`. A call that does its work
 while other tickets have faults says `done`, lists those faults and ends with 0; `board` alone ends with 1 then,
 after writing the board as the tickets are. A closed ticket is reopened with `move ID discovered --why ...`: its
 text only ever gains lines (`tests/evidence_check.py`), and its yes, builder, reviewer and tests, which belonged

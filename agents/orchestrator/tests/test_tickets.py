@@ -288,8 +288,11 @@ class States(Made):
         (self.here / "migration.tsv").unlink()
         (self.here / "BOARD.md").unlink()
         (self.here / "BOARD.md").mkdir()
-        done = run("log", "TLS-001", "a line")
-        self.assertEqual((done.returncode, done.stderr.strip()[:29]), (1, "refused: [Errno 21] Is a dire"))
+        done = run("log", "TLS-001", "a line")  # the ticket is written before the board is: no refusal
+        self.assertEqual((done.returncode, done.stderr.strip()[:44]), (1, "not finished: TLS-001-a-fault.md is written."))
+        self.assertIn("[Errno 21] Is a directory", done.stderr)
+        self.assertNotIn("Traceback", done.stderr)
+        self.assertIn("a line", path.read_text())
 
     def test_one_writer_at_a_time_and_not_without_end(self) -> None:
         """The lock itself: while another writer holds it, a command waits its limit and is refused, and nothing is written."""
@@ -684,6 +687,231 @@ class Check(Made):
         self.assertEqual(git(linked, "status", "--porcelain").stdout, "")
         self.assertEqual(run(linked, "check").stdout.splitlines()[-1], "1 tickets, 0 faults")
         self.assertEqual(run(main, "new", "tools", "Two").returncode, 0)
+
+
+class Audit(Made):
+    """What the audit of Dec 30 found: one test for each thing the tool now says or refuses."""
+
+    def command(self, *words: str) -> tuple[int, str]:
+        """The command line on the made-up tickets: its exit code and what it says on stderr."""
+        self.t.main_checkout = lambda: True
+        said = io.StringIO()
+        with contextlib.redirect_stderr(said), contextlib.redirect_stdout(io.StringIO()):
+            code = self.t.main(list(words))
+        return code, said.getvalue().strip()
+
+    def forge(self, ticket_id: str, **change: str) -> Path:
+        """Written past the tool."""
+        path, t = self.t.find(ticket_id)
+        self.t.write(path, {**t, **change}, self.t.body_of(path))
+        return path
+
+    def test_check_finds_an_earlier_builder_as_reviewer(self) -> None:
+        one = self.new()
+        self.t.set_field(one, "assignee", "coder-1")
+        self.t.set_field(one, "assignee", "coder-2")
+        path = self.forge(one, reviewer="Coder-1")
+        self.assertEqual(self.t.faults(), [f"{path.name}: Coder-1 built it at some time (its Log says so) and is its reviewer"])
+        self.forge(one, reviewer="code-reviewer")
+        self.assertEqual(self.t.faults(), [])
+
+    def test_check_finds_a_dependency_that_is_not_complete(self) -> None:
+        one, two, three = self.new("One"), self.new("Two"), self.new("Three")
+        self.to(two, "implementing")
+        before = self.snapshot()
+        with self.refused(f"it is implementing and depends on {one}, which is not complete"):
+            self.t.set_field(two, "depends_on", one)
+        self.assertEqual(self.snapshot(), before)
+        for state in ("implementing", "testing", "review", "complete"):
+            path = self.forge(two, status=state, depends_on=one, reviewer="code-reviewer")
+            if state == "complete":
+                self.t.file_all()
+                path = self.t.find(two)[0]
+            with self.subTest(state=state):
+                self.assertEqual(self.t.faults(), [f"{path.name}: it is {state} and depends on {one}, which is not complete"])
+        self.forge(two, status="discovered", depends_on="-", reviewer="-")
+        self.t.file_all()
+        for state in ("approved", "blocked"):  # not being built: it may wait
+            self.forge(two, status=state, resume="implementing" if state == "blocked" else "-", depends_on=one)
+            with self.subTest(state=state):
+                self.assertEqual(self.t.faults(), [])
+        self.forge(two, status="discovered", resume="-", depends_on="-")
+        self.to(one, "complete")
+        self.t.set_field(three, "depends_on", one)
+        self.to(three, "complete")
+        self.t.move(one, "discovered", why="the fault is back")  # what was built on it while it was complete stays so
+        self.assertEqual(self.t.faults(), [])
+        self.to(one, "complete")
+        self.t.set_field(two, "depends_on", one)
+        self.to(two, "implementing")
+        with self.refused(f"it is implementing and depends on {one}, which is not complete"):
+            self.t.move(one, "discovered", why="the fault is back again")  # not under a ticket that is being built
+
+    def test_check_finds_a_circle_of_dependencies(self) -> None:
+        one, two, three = self.new("One"), self.new("Two"), self.new("Three")
+        self.t.set_field(two, "depends_on", one)
+        self.t.set_field(three, "depends_on", two)
+        for value in (three, one):
+            before = self.snapshot()
+            with self.subTest(value=value), self.refused(f"its dependency on {value} is part of a circle of dependencies"):
+                self.t.set_field(one, "depends_on", value)
+            self.assertEqual(self.snapshot(), before)
+        path = self.forge(one, depends_on=three)
+        found = self.t.faults()
+        self.assertEqual(len(found), 3, found)
+        self.assertIn(f"{path.name}: its dependency on {three} is part of a circle of dependencies", found)
+        self.t.set_field(one, "depends_on", "-")  # the way out is never refused
+        self.assertEqual(self.t.faults(), [])
+
+    def test_check_finds_an_empty_what_or_accepted_when(self) -> None:
+        one = self.new()
+        path, t = self.t.find(one)
+        self.t.write(path, t, self.t.body_of(path).replace("What is wrong.", ""))
+        what = f"{path.name}: it has nothing under 'What', which a ticket that is `proposed` or further needs"
+        accepted = f"{path.name}: it has nothing under 'Accepted when', which a ticket that is `approved` or further needs"
+        for state, found in (("discovered", []), ("analyzed", []), ("proposed", [what]), ("approved", [what, accepted])):
+            self.forge(one, status=state)
+            with self.subTest(state=state):
+                self.assertEqual(self.t.faults(), found)
+        (self.here / "migration.tsv").write_text(f"id\told status\tnew state\n{one}\topen\tapproved\n")
+        self.assertEqual(self.t.faults(), [])
+
+    def test_no_command_writes_to_an_id_that_two_files_share(self) -> None:
+        one, other = self.new("One"), self.new("Other")
+        path = self.t.find(one)[0]
+        twin = path.with_name(f"{one}-twin.md")
+        shutil.copy(path, twin)
+        before = self.snapshot()
+        for words in (("log", one, "a line"), ("set", one, "size", "hard"), ("move", one, "analyzed"), ("yes", one, "2026-12-29", "Yes."),
+                      ("section", one, "What", "Something else.")):
+            with self.subTest(command=words[0]):
+                self.assertEqual(self.command(*words), (1, f"refused: {one} is in 2 files, open/{path.name} and open/{twin.name}: "
+                                                           f"nothing is written to an id that two files share"))
+                self.assertEqual(self.snapshot(), before)
+        twin.unlink()
+        (self.here / "archive").mkdir(exist_ok=True)
+        closed = self.here / "archive" / path.name  # the same file's name in both folders: neither is moved over the other
+        closed.write_text(path.read_text().replace("status: discovered", "status: complete"))
+        kept = closed.read_text()
+        path.write_text(path.read_text().replace("status: discovered", "status: rejected"))
+        self.assertEqual(self.command("log", other, "a line")[0], 0)
+        self.assertEqual((closed.read_text(), path.is_file()), (kept, True))
+
+    def test_by_is_one_line_of_a_name(self) -> None:
+        one = self.new()
+        before = self.snapshot()
+        forged = "coder-1\n## Decided\nfake"
+        for words in (("log", one, "a line"), ("set", one, "size", "hard"), ("move", one, "analyzed"), ("yes", one, "2026-12-29", "Yes."),
+                      ("section", one, "What", "Something."), ("new", "tools", "Another")):
+            for by in (forged, "coder-1\n", "", "o'neil", "a: b"):
+                with self.subTest(command=words[0], by=by):
+                    self.assertEqual(self.command(*words, "--by", by), (1, "refused: --by is one line: a name of letters, digits, spaces, dots and dashes"))
+                    self.assertEqual(self.snapshot(), before)
+        for by in ("the orchestrator", "coder-1", "qa-release"):
+            self.assertEqual(self.command("log", one, "a line", "--by", by), (0, ""))
+
+    def test_a_held_ticket_is_rejected_only_where_its_resume_state_could_be(self) -> None:
+        for held in ("blocked", "deferred"):
+            one = self.new(f"Held {held}")
+            self.to(one, "testing")
+            self.t.move(one, held, why="something else first")
+            before = self.snapshot()
+            with self.subTest(held=held), self.refused(f"{one} is {held}: from there it moves to testing, not to rejected"):
+                self.t.move(one, "rejected", why="no")
+            self.assertEqual(self.snapshot(), before)
+            self.t.move(one, "testing")
+            self.t.move(one, "review")
+            self.t.move(one, held, why="something else first")
+            self.t.move(one, "rejected", why="no")  # from review it could be
+
+    def test_the_standing_faults_are_computed_once_a_write(self) -> None:
+        one = self.new("One")
+        for title in ("Two", "Three", "Four"):
+            self.forge(self.new(title), seen="lots")
+        real, calls = self.t.faults, []
+        self.t.faults = lambda rows=None: calls.append(1) or real(rows)
+        self.t.set_field(one, "size", "hard")
+        self.assertEqual(len(calls), 2)  # as they are, and as they would be
+
+    def test_a_failure_after_the_ticket_was_written_says_what_was_and_was_not(self) -> None:
+        one = self.new()
+        (self.here / "BOARD.md").mkdir()
+        code, said = self.command("log", one, "a line that stays")
+        self.assertIn("a line that stays", self.body(one))
+        self.assertEqual(code, 1)
+        self.assertTrue(said.startswith(f"not finished: {one}-a-fault.md is written. Not done: BOARD.md and CLOSED.md"), said)
+        self.assertNotIn("refused", said)
+        self.t.file_all = lambda: (_ for _ in ()).throw(OSError("the folder is read-only"))  # the move itself, then
+        code, said = self.command("move", one, "rejected", "--why", "no")
+        self.assertEqual((code, self.get(one)["status"]), (1, "rejected"))
+        self.assertTrue(said.startswith(f"not finished: {one}-a-fault.md is written. Not done:"), said)
+        self.assertIn("the folder is read-only", said)
+        code, said = self.command("set", "TLS-009", "size", "hard")  # nothing written: it is a refusal as before
+        self.assertEqual((code, said), (1, "refused: there is no ticket TLS-009"))
+
+    def test_section_writes_a_ticket_that_is_not_yet_approved(self) -> None:
+        one = self.t.read(self.t.new("tools", "Made with new"))["id"]
+        for name, text in (("What", "What is wrong.\nOn two lines."), ("Expected outcome", "What should be."), ("Proposed change", "The smallest one."),
+                           ("Accepted when", "- the check passes")):
+            self.assertEqual(self.command("section", one, name, text), (0, ""))
+            self.assertEqual(self.t.section(self.body(one), name), text)
+            self.assertIn(f"section '{name}' written.", self.t.section(self.body(one), "Log"))
+        self.assertEqual(self.command("section", one, "What", "Said again.\r\n", "--by", "coder-1"), (0, ""))
+        self.assertEqual(self.t.section(self.body(one), "What"), "Said again.")
+        self.assertIn("- 2026-12-29, coder-1: section 'What' written.", self.body(one))
+        before = self.snapshot()
+        for name, text, why in (("Log", "a line", "is not a section this writes"), ("Decided", "a line", "is not a section this writes"),
+                                ("What", " \n ", "a section says something"), ("What", "a\n## Decided\nfake", "starts a heading"),
+                                ("What", "a\r## Log", "starts a heading"), ("What", "# Title", "starts a heading"), ("What", "a\u2028## Log", "starts a heading")):
+            with self.subTest(name=name, text=text), self.refused(why):
+                self.t.set_section(one, name, text)
+            self.assertEqual(self.snapshot(), before)
+        self.t.set_section(one, "Proposed change", "Issue #1 is the one.")  # a `#` that is no heading
+        self.to(one, "approved")
+        before = self.snapshot()
+        with self.refused(f"{one} is approved: its sections are written only before it is approved"):
+            self.t.set_section(one, "Accepted when", "- anything")
+        self.t.move(one, "blocked", why="later")
+        with self.refused("only before it is approved"):
+            self.t.set_section(one, "What", "Anything.")
+        self.assertEqual(self.t.section(self.body(one), "Accepted when"), "- the check passes")
+        self.t.move(one, "rejected", why="no")
+        with self.refused("only before it is approved"):
+            self.t.set_section(one, "What", "Anything.")
+        self.t.move(one, "discovered", why="yes after all")
+        self.t.set_section(one, "What", "A second look.")  # it was closed once: its text only gains lines
+        self.assertEqual(self.t.section(self.body(one), "What"), "Said again.\nA second look.")
+        self.assertEqual(self.t.faults(), [])
+
+    def test_a_ticket_that_was_closed_once_loses_no_line_not_even_a_blank_one(self) -> None:
+        """Compared as tests/evidence_check.py compares the closed tickets of its commit: every old line, in order."""
+        spec = importlib.util.spec_from_file_location("evidence_checked", REPO / "tests/evidence_check.py")
+        evidence = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(evidence)
+        one = self.t.read(self.t.new("tools", "Nothing said"))["id"]  # every section empty: two blank lines under each
+        self.t.move(one, "rejected", why="a duplicate")
+        self.t.move(one, "discovered", why="it is not one")
+
+        def only_gains(what: str, write) -> None:
+            before = self.body(one).splitlines()
+            write()
+            with self.subTest(what=what):
+                self.assertTrue(evidence.only_added(before, self.body(one).splitlines()), self.body(one))
+
+        for name in self.t.PROPOSAL_SECTIONS:
+            only_gains(f"{name}, empty", lambda: self.t.set_section(one, name, "Something."))
+            self.assertEqual(self.t.section(self.body(one), name), "Something.")
+        path, t = self.t.find(one)  # more blank lines than the tool writes, under a text and at the file's end
+        self.t.write(path, t, self.t.body_of(path).replace("Something.\n", "Something.\n\n\n") + "\n\n")
+        for name in self.t.PROPOSAL_SECTIONS:
+            only_gains(f"{name}, filled", lambda: self.t.set_section(one, name, "More."))
+            self.assertEqual(self.t.section(self.body(one), name).split(), ["Something.", "More."])
+        only_gains("log", lambda: self.t.log(one, "looked at again"))
+        path, t = self.t.find(one)  # as a ticket closed in the old form: the migration's table says so, "Decided" is empty
+        (self.here / "migration.tsv").write_text(f"id\told status\tnew state\n{one}\tdropped\trejected\n")
+        self.t.write(path, t, re.sub(r"(?m)^\d{4}-\d{2}-\d{2}: rejected\..*\n", "\n", self.t.body_of(path)))
+        self.assertEqual(self.t.section(self.body(one), "Decided"), "")
+        only_gains("Decided, empty", lambda: self.t.move(one, "rejected", why="a duplicate after all"))
 
 
 class RealDay(Made):

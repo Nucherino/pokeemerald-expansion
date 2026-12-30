@@ -6,6 +6,8 @@
     python3 agents/tickets/ticket.py yes ID DATE "WORDS"   (the owner's yes: its day and its words)
     python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT]
     python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
+    python3 agents/tickets/ticket.py section ID NAME "TEXT" [--by WHO]   (What, Expected outcome, Proposed change or
+                                                            Accepted when of a ticket that is not yet approved)
     python3 agents/tickets/ticket.py check                 (every ticket against the rules; changes nothing)
     python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 
@@ -50,7 +52,7 @@ MOVES = {  # state: the states it may move to. A held ticket goes back to its `r
     "review": ["complete", "implementing", "rejected", *HELD],
     "complete": ["discovered"],
     "rejected": ["discovered"],
-    "blocked": ["rejected"],
+    "blocked": ["rejected"],  # only where its `resume` state could be rejected
     "deferred": ["rejected"],
 }
 NEEDS_WHY = ["rejected", "complete", "discovered", *HELD]  # a move there says why
@@ -74,6 +76,7 @@ WHO = r"[A-Za-z0-9][A-Za-z0-9 ._-]*"  # a builder's or a reviewer's name: nothin
 ALWAYS = ["What", "Proposed change", "Log"]  # the sections every ticket has, also one migrated from the old form
 PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
 LOCK_SECONDS = 30
+WRITTEN: list[Path] = []  # the ticket files this call has written: what fails after that is not a refusal
 
 
 class No(Exception):
@@ -125,6 +128,7 @@ def write(path: Path, fields: dict, body: str) -> None:
         if not value.strip() or "\n" in value or "\r" in value:
             raise No(f"{fields['id']}: {name} must be one line with something in it")
     path.write_text("---\n" + "".join(f"{k}: {fields[k]}\n" for k in FIELDS) + "---\n" + body)
+    WRITTEN.append(path)
 
 
 def tickets() -> list[tuple[Path, dict]]:
@@ -142,12 +146,17 @@ def migrated() -> dict[str, tuple[str, str]]:
 
 
 def find(ticket_id: str) -> tuple[Path, dict]:
-    for path, t in tickets():
-        if t.get("id") == ticket_id or (not whole(t) and path.name.startswith(ticket_id + "-")):
-            if not whole(t):
-                raise No(f"{path.name}: its header cannot be read as a ticket's. Put it right by hand first (`check` says what is wrong)")
-            return path, t
-    raise No(f"there is no ticket {ticket_id}")
+    """The one ticket to write into: refused when two files have the id."""
+    found = [(path, t) for path, t in tickets() if t.get("id") == ticket_id or (not whole(t) and path.name.startswith(ticket_id + "-"))]
+    if not found:
+        raise No(f"there is no ticket {ticket_id}")
+    if len(found) > 1:
+        files = " and ".join(path.relative_to(HERE).as_posix() for path, _ in found)
+        raise No(f"{ticket_id} is in {len(found)} files, {files}: nothing is written to an id that two files share")
+    path, t = found[0]
+    if not whole(t):
+        raise No(f"{path.name}: its header cannot be read as a ticket's. Put it right by hand first (`check` says what is wrong)")
+    return path, t
 
 
 def section(body: str, name: str) -> str:
@@ -157,15 +166,19 @@ def section(body: str, name: str) -> str:
 
 
 def add_to(body: str, name: str, text: str) -> str:
-    """The body with `text` added at the end of its section `name`; a missing section is put before the Log."""
+    """The body with `text` added at the end of its section `name`; a missing section is put before the Log. Lines
+    are only put in, none taken out, blank ones included: a ticket that was closed only gains lines."""
     if not re.search(rf"^## {re.escape(name)}\n", body, re.M):
         log = re.search(r"^## Log\n", body, re.M)
         at = log.start() if log else len(body)
         body = body[:at] + ("" if body[:at].endswith("\n\n") or not body[:at] else "\n") + f"## {name}\n\n" + body[at:]
     found = re.search(rf"^## {re.escape(name)}\n(.*?)(?=^## |\Z)", body, re.S | re.M)
     kept = found.group(1).rstrip("\n")
-    after = body[found.end():]
-    return body[:found.start(1)] + (kept + "\n" if kept else "") + text + "\n" + ("\n" if after else "") + after
+    if kept:  # under its last line of text, above the blank lines that follow it
+        at = found.start(1) + len(kept)
+        return body[:at] + "\n" + text + (body[at:] or "\n")
+    rest = body[found.start(1):]  # nothing said yet: right under the heading
+    return body[:found.start(1)] + text + "\n" + ("\n" if rest and not rest.startswith("\n") else "") + rest
 
 
 def names(value: str) -> list[str]:
@@ -199,6 +212,25 @@ def earlier_builders(body: str) -> list[str]:
     return re.findall(r"assignee set to '([^']*)'", section(body, "Log"))
 
 
+def closed_once(ticket_id: str, body: str, states: list[str]) -> bool:
+    """Was the ticket ever closed as one of `states`? Its "Decided" section says so, or the migration's table."""
+    old = migrated().get(ticket_id)
+    return bool(old and old[1] in states) or bool(re.search(rf"^\d{{4}}-\d{{2}}-\d{{2}}: ({'|'.join(states)})\.", section(body, "Decided"), re.M))
+
+
+def in_a_circle(depends: dict[str, list[str]], start: str, goal: str) -> bool:
+    """Does `start` depend on `goal`, directly or by way of others, or is it `goal` itself?"""
+    todo, seen = [start], set()
+    while todo:
+        one = todo.pop()
+        if one == goal:
+            return True
+        if one not in seen:
+            seen.add(one)
+            todo += depends.get(one, [])
+    return False
+
+
 def reach(spec: str) -> tuple[str, bool]:
     """What a path of a ticket covers: (its start, whether anything that begins so is covered)."""
     wild = re.search(r"[*?\[]", spec)
@@ -225,6 +257,12 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
     old, out = migrated(), []
     open_folder, archive = folders()
     ids = [t.get("id", "") for _, t in rows]
+    by_id = {t["id"]: (p, t) for p, t in rows if whole(t)}
+    depends = {ticket_id: names(t["depends_on"]) for ticket_id, (_, t) in by_id.items()}
+
+    def on_disk(path: Path) -> Path | None:  # a row of a ticket that would move says where it would be, not where it is
+        return next((f for f in (path, *(folder / path.name for folder in (HERE, *folders()))) if f.is_file()), None)
+
     for folder in (open_folder, archive):
         for stray in sorted(folder.iterdir()) if folder.is_dir() else []:
             if not re.fullmatch(FILE, stray.name):
@@ -249,17 +287,23 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
             no(f"{name}: a ticket that is {t['status']} belongs in {'archive' if t['status'] in CLOSED else 'open'}/")
         if (t["status"] in HELD) != (t["resume"] in ORDER):
             no(f"{name}: resume names a state exactly while a ticket is blocked or deferred")
+        there = on_disk(path)
+        body = body_of(there) if there else ""
         if person(t["assignee"]) == person(t["reviewer"]) and t["assignee"] not in (NONE, UNKNOWN):
             no(f"{name}: {t['assignee']} is both its builder and its reviewer")
+        elif t["reviewer"] not in (NONE, UNKNOWN) and person(t["reviewer"]) in {person(who) for who in earlier_builders(body)}:
+            no(f"{name}: {t['reviewer']} built it at some time (its Log says so) and is its reviewer")
         for field in ("seen", "tokens"):
             if not re.fullmatch(NUMBER, t[field]) and not (was_old and t[field] == UNKNOWN):
                 no(f"{name}: {field} is not a number")
-        if path.is_file():
-            missing = [heading for heading in (ALWAYS if was_old else SECTIONS) if not re.search(rf"^## {re.escape(heading)}\n", body_of(path), re.M)]
-            if missing:
-                no(f"{name}: it has no section {', '.join(missing)}")
+        missing = [heading for heading in (ALWAYS if was_old else SECTIONS) if not re.search(rf"^## {re.escape(heading)}\n", body, re.M)]
+        if there and missing:
+            no(f"{name}: it has no section {', '.join(missing)}")
         state = t["resume"] if t["status"] in HELD and t["resume"] in ORDER else t["status"]
         past = ORDER.index(state) if state in ORDER else -1
+        for heading, since in (("What", "proposed"), ("Accepted when", "approved")):  # what the moves there ask for
+            if there and not was_old and past >= ORDER.index(since) and heading not in missing and not section(body, heading):
+                no(f"{name}: it has nothing under '{heading}', which a ticket that is `{since}` or further needs")
         yes = re.fullmatch(YES, t["owner_yes"])
         if t["owner_yes"] not in (NONE, UNKNOWN) and not (yes and day(yes.group(1))):
             no(f"{name}: owner_yes is not a day and the owner's words")
@@ -278,6 +322,14 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
         for other in names(t["depends_on"]):
             if other not in ids:
                 no(f"{name}: it depends on {other}, which is not a ticket")
+                continue
+            if in_a_circle(depends, other, t["id"]):
+                no(f"{name}: its dependency on {other} is part of a circle of dependencies")
+            # A ticket that is set aside is not being built. What was complete stays so when a dependency is reopened.
+            if t["status"] in ORDER[ORDER.index("implementing"):] and other in by_id and by_id[other][1]["status"] != "complete":
+                there_too = on_disk(by_id[other][0])
+                if not (t["status"] == "complete" and there_too and closed_once(other, body_of(there_too), ["complete"])):
+                    no(f"{name}: it is {t['status']} and depends on {other}, which is not complete")
     building = [(p, t) for p, t in rows if whole(t) and t["status"] in ("implementing", "testing")]
     for index, (path, t) in enumerate(building):
         for _, other in building[index + 1:]:
@@ -292,7 +344,7 @@ def file_all() -> None:
     open_folder, archive = folders()
     for path, t in tickets():
         home = archive if t.get("status") in CLOSED else open_folder
-        if whole(t) and t["status"] in STATES and path.parent != home:
+        if whole(t) and t["status"] in STATES and path.parent != home and not (home / path.name).exists():  # never over another file
             home.mkdir(exist_ok=True)
             path.rename(home / path.name)
 
@@ -326,8 +378,9 @@ def new(team: str, title: str, seen: int = 1, owner: bool = False, size: str = "
 def refuse_new_faults(ticket_id: str, changed: dict, home: Path) -> None:
     """Refuses a change that would leave the tickets with a fault they do not have now. Nothing is written before."""
     before = tickets()
-    after = [(home, changed) if t["id"] == ticket_id else (p, t) for p, t in before]
-    new = [fault for fault in faults(after) if fault not in faults(before)]
+    after = [(home, changed) if t.get("id") == ticket_id else (p, t) for p, t in before]
+    known = set(faults(before))
+    new = [fault for fault in faults(after) if fault not in known]
     if new:
         raise No(new[0])
 
@@ -379,11 +432,36 @@ def log(ticket_id: str, text: str, by: str = "the orchestrator") -> None:
     write(path, t, add_to(body_of(path), "Log", log_line(by, text)))
 
 
+def set_section(ticket_id: str, name: str, text: str, by: str = "the orchestrator") -> None:
+    """One of the sections a proposal has, written before the ticket is approved. A ticket that was closed once only
+    gains lines (tests/evidence_check.py), so there the text is added under what the section says."""
+    if name not in PROPOSAL_SECTIONS:
+        raise No(f"'{name}' is not a section this writes: {', '.join(PROPOSAL_SECTIONS)}")
+    path, t = find(ticket_id)
+    if (t["resume"] if t["status"] in HELD else t["status"]) not in ORDER[:ORDER.index("approved")]:
+        raise No(f"{ticket_id} is {t['status']}: its sections are written only before it is approved")
+    lines = "\n".join(line.rstrip() for line in text.splitlines()).strip("\n")  # every kind of line end becomes one kind
+    if not lines:
+        raise No("a section says something")
+    if re.search(r"^ {0,3}#{1,6}(\s|$)", lines, re.M):
+        raise No("no line of a section's text starts a heading (`#`)")
+    body = body_of(path)
+    once = closed_once(ticket_id, body, CLOSED)
+    added = once and bool(section(body, name))
+    found = re.search(rf"^## {re.escape(name)}\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    if found and not once:
+        body = body[:found.start(1)] + body[found.end():]
+    body = add_to(body, name, lines)
+    write(path, t, add_to(body, "Log", log_line(by, f"section '{name}' {'added to' if added else 'written'}.")))
+
+
 def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = "") -> None:
     """One legal move, with what the state it moves to needs. Refused with the reason otherwise."""
     path, t = find(ticket_id)
     was, why = t["status"], " ".join(why.split())
     legal = MOVES[was] + ([t["resume"]] if was in HELD else [])
+    if was in HELD and "rejected" not in MOVES.get(t["resume"], ["rejected"]):
+        legal.remove("rejected")
     if state not in legal:
         raise No(f"{ticket_id} is {was}: from there it moves to {' or '.join(legal)}, not to {state}")
     if state in NEEDS_WHY and not why:
@@ -493,7 +571,7 @@ def propose(path: Path) -> list[Path]:
             made.append(new(fields["team"], proposal["title"], int(fields.get("seen", 1)), fields.get("needs_owner") == "yes",
                             fields.get("size", "small"), proposal["by"], fields["evidence"],
                             priority=fields.get("priority", "normal"), state="proposed", more=more, sections=sections,
-                            log=log_line("the orchestrator", f"filed as proposed from {path.name}.") + "\n"))
+                            log=log_line("the orchestrator", f"filed as proposed from {' '.join(path.name.split())}.") + "\n"))
         wrong = [fault for fault in faults() if fault not in before]
         if wrong:  # a proposal that depends on a ticket that is not there, and the like
             raise No(wrong[0])
@@ -582,12 +660,17 @@ def main(arguments: list[str] | None = None) -> int:
     g = commands.add_parser("log")
     g.add_argument("id")
     g.add_argument("text")
-    for command in (s, y, m, g):
+    c = commands.add_parser("section")
+    c.add_argument("id")
+    c.add_argument("name")
+    c.add_argument("text")
+    for command in (s, y, m, g, c):
         command.add_argument("--by", default="the orchestrator")
     commands.add_parser("check")
     commands.add_parser("board")
     a = parser.parse_args(arguments)
     lock = None
+    WRITTEN.clear()
     try:
         if a.command == "check":
             wrong = faults()
@@ -595,6 +678,8 @@ def main(arguments: list[str] | None = None) -> int:
             return 1 if wrong else 0
         if not main_checkout():
             raise No("this is a linked worktree: tickets are written in the main checkout only, by the orchestrator")
+        if not re.fullmatch(WHO, getattr(a, "by", "the orchestrator")):
+            raise No("--by is one line: a name of letters, digits, spaces, dots and dashes")
         lock, deadline = os.open(HERE, os.O_RDONLY), time.monotonic() + LOCK_SECONDS
         while True:  # one writer at a time: two would give out one number
             try:
@@ -617,6 +702,8 @@ def main(arguments: list[str] | None = None) -> int:
             move(a.id, a.state, a.by, a.why)
         elif a.command == "log":
             log(a.id, a.text, a.by)
+        elif a.command == "section":
+            set_section(a.id, a.name, a.text, a.by)
         wrong = board()
         if wrong and a.command == "board":
             print("\n".join(wrong), file=sys.stderr)
@@ -624,7 +711,12 @@ def main(arguments: list[str] | None = None) -> int:
         if wrong:  # the change did not add them (it would have been refused): they were there before
             print(f"done. The tickets have {len(wrong)} faults that were there before:\n" + "\n".join(wrong), file=sys.stderr)
     except (No, OSError, UnicodeError) as why:
-        print(f"refused: {why}", file=sys.stderr)
+        kept = dict.fromkeys(p.name for p in WRITTEN if any((folder / p.name).is_file() for folder in (HERE, *folders())))  # not those taken back
+        if kept:
+            print(f"not finished: {', '.join(kept)} is written. Not done: BOARD.md and CLOSED.md (and the move of a closed or reopened "
+                  f"ticket between open/ and archive/) may not be as the tickets are, because: {why}. Put that right, then run `ticket.py board`", file=sys.stderr)
+        else:
+            print(f"refused: {why}", file=sys.stderr)
         return 1
     finally:
         if lock is not None:
