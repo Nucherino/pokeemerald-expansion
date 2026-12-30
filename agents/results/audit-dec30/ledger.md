@@ -173,10 +173,10 @@ reviewed and checked each, as it happens.
 | DOC-016 | The engineer's reference: where each fact is held, and the pages no document held yet | doc-keeper-24 | code-reviewer: accept | ready | complete |
 | DOC-017 | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | doc-keeper-26 | code-reviewer: accept | ready | complete |
 | DOC-018 | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents |  |  |  | approved |
-| DOC-019 | The balance brief sends a simulation through the queue, as the teams' guide says |  |  |  | approved |
-| DOC-020 | Animation proposals get the cheap checks before the owner's pick |  |  |  | approved |
-| DOC-021 | A page is listed when a file it names changed after it |  |  |  | proposed |
-| DOC-022 | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has |  |  |  | proposed |
+| DOC-019 | The balance brief sends a simulation through the queue, as the teams' guide says | doc-keeper-29 |  |  | implementing |
+| DOC-020 | Animation proposals get the cheap checks before the owner's pick | doc-keeper-30 |  |  | implementing |
+| DOC-021 | A page is listed when a file it names changed after it |  |  |  | approved |
+| DOC-022 | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has |  |  |  | approved |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -192,38 +192,38 @@ reviewed and checked each, as it happens.
 | TLS-119 | The workflow on GitHub runs the checks of the routing table | coder-24 | code-reviewer: accept | ready | complete |
 | TLS-120 | The routing table asks for every check that reads a changed file | coder-34 | code-reviewer: accept | ready | complete |
 | TLS-121 | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | coder-16 | code-reviewer: accept | ready | complete |
-| TLS-122 | The queue can withdraw a job |  |  |  | approved |
+| TLS-122 | The queue can withdraw a job | coder-46 |  |  | implementing |
 | TLS-123 | The board shows what is open | coder-7 | code-reviewer: accept | ready | complete |
 | TLS-124 | The ticket tool's check finds what its moves refuse | coder-11 | code-reviewer: accept | ready | complete |
 | TLS-125 | The evidence check also watches what dev already holds | coder-19 | code-reviewer: accept | ready | complete |
 | TLS-126 | The agents' cost by model, and labels that name several tickets | coder-12 | code-reviewer: accept | ready | complete |
 | TLS-127 | The locks do not take a stranger for a job's program, and end every program of a job |  |  |  | approved |
-| TLS-128 | The locks: waiting and counting |  |  |  | proposed |
-| TLS-129 | A players job that does not start is not recorded as done |  |  |  | proposed |
+| TLS-128 | The locks: waiting and counting |  |  |  | approved |
+| TLS-129 | A players job that does not start is not recorded as done |  |  |  | approved |
 | TLS-130 | A players job runs no more emulators than its kind counts, and starts only itself |  |  |  | proposed |
 | TLS-131 | A paid job is not started a second time by itself, and its yes has an end |  |  |  | proposed |
 | TLS-132 | One game has a bound, and a second launcher does not pay for the same games |  |  |  | proposed |
 | TLS-133 | A replaced machine does not overwrite saved games, and a backup that fails is seen |  |  |  | proposed |
-| TLS-134 | A round's collection does not call junk comparable |  |  |  | proposed |
-| TLS-135 | The settings check sees a model wherever one can be set |  |  |  | proposed |
+| TLS-134 | A round's collection does not call junk comparable |  |  |  | approved |
+| TLS-135 | The settings check sees a model wherever one can be set |  |  |  | approved |
 | TLS-136 | The simulator's worker gives up after failures in a row |  |  |  | proposed |
-| TLS-137 | A job for players or the simulator names a commit that dev holds |  |  |  | proposed |
-| TLS-138 | A ticket or queue change asks for seconds of checks, not a minute |  |  |  | proposed |
+| TLS-137 | A job for players or the simulator names a commit that dev holds |  |  |  | approved |
+| TLS-138 | A ticket or queue change asks for seconds of checks, not a minute |  |  |  | approved |
 | TLS-139 | The ticket tests judge the real tickets by the day the tests were written | coder-4 | code-reviewer: accept | ready | complete |
-| TLS-140 | The guards catch every form in which a check's command names a script |  |  |  | approved |
+| TLS-140 | The guards catch every form in which a check's command names a script | coder-45 |  |  | implementing |
 | TLS-141 | A change to what approves a paid job needs a second party's word |  |  |  | approved |
 | TLS-142 | The seat probe is a script, and the probe the owner approved is run with it | coder-9 | code-reviewer: accept | ready | complete |
-| TLS-143 | A result file that is not the machine's is a fault of the round |  |  |  | proposed |
+| TLS-143 | A result file that is not the machine's is a fault of the round |  |  |  | approved |
 | TLS-144 | The engineer's reference tables are written from the files that hold the facts | coder-21 | code-reviewer: accept | ready | complete |
 | TLS-145 | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | coder-40 | code-reviewer (Log; not merged): accept |  | implementing |
-| TLS-146 | The players' launcher refuses an empty draw and names the file it could not read |  |  |  | proposed |
+| TLS-146 | The players' launcher refuses an empty draw and names the file it could not read |  |  |  | approved |
 | TLS-147 | The gate does not write over a check's record that the branch already holds | coder-31 | code-reviewer: accept | ready | complete |
 | TLS-148 | The queue's words name both ways a slot comes free, and a record names its slot |  |  |  | approved |
 | TLS-149 | The job runner says what happened when starts collide or a record cannot be written |  |  |  | approved |
-| TLS-150 | A planned simulation can be queued: the planner's lines become jobs the queue accepts |  |  |  | approved |
-| TLS-151 | A top-up as a queue job fights only what is new |  |  |  | proposed |
+| TLS-150 | A planned simulation can be queued: the planner's lines become jobs the queue accepts | coder-47 |  |  | implementing |
+| TLS-151 | A top-up as a queue job fights only what is new |  |  |  | approved |
 | TLS-152 | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side |  |  |  | approved |
-| TLS-153 | The check of the sets says that the build is missing |  |  |  | proposed |
+| TLS-153 | The check of the sets says that the build is missing |  |  |  | approved |
 | TLS-154 | A round's token rows are collected from every machine |  |  |  | approved |
 | TLS-155 | The digest lists the first-hand answers |  |  |  | approved |
 | TLS-156 | A game can start from a saved game at a Badge |  |  |  | proposed |
@@ -240,17 +240,18 @@ reviewed and checked each, as it happens.
 | TLS-167 | The workflow's test reads a line as GitHub would, whatever spaces it starts with |  |  |  | approved |
 | TLS-168 | The cost count takes each message once, also when an agent was asked again | coder-39 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-169 | The check machines' script reads a later record of the same name | coder-41 | code-reviewer (Log; not merged): accept |  | implementing |
-| TLS-170 | The seat probe's check refuses four made-up answers that pass today |  |  |  | proposed |
-| TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards |  |  |  | proposed |
+| TLS-170 | The seat probe's check refuses four made-up answers that pass today |  |  |  | approved |
+| TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards |  |  |  | approved |
 | TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator |  |  |  | proposed |
 | TLS-173 | The lock script's message for a damaged file says what can be checked |  |  |  | approved |
-| TLS-174 | A change to a file the settings check scans asks for the settings check |  |  |  | proposed |
-| TLS-175 | The settings check reads a committed local settings file too |  |  |  | proposed |
-| TLS-176 | The gate's line about the hook holds in three more cases |  |  |  | proposed |
-| TLS-177 | The check machines' script sorts the gate's reasons without reading their wording |  |  |  | proposed |
-| TLS-178 | The seat probe counts a message once, and the cost script's opening text says what a row is |  |  |  | proposed |
-| TLS-179 | The ticket tool refuses a yes that would leave a ticket stuck |  |  |  | proposed |
+| TLS-174 | A change to a file the settings check scans asks for the settings check |  |  |  | approved |
+| TLS-175 | The settings check reads a committed local settings file too |  |  |  | approved |
+| TLS-176 | The gate's line about the hook holds in three more cases |  |  |  | approved |
+| TLS-177 | The check machines' script sorts the gate's reasons without reading their wording |  |  |  | approved |
+| TLS-178 | The seat probe counts a message once, and the cost script's opening text says what a row is |  |  |  | approved |
+| TLS-179 | The ticket tool refuses a yes that would leave a ticket stuck |  |  |  | approved |
 | TLS-180 | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back |  |  |  | proposed |
+| TLS-181 | The seats that only read are given a list of tools, and it is shown that each still does its work |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -637,3 +638,27 @@ Times are UTC, Dec 30.
   audit's final phase, reads the whole of them again. One reviewer held that three of the eleven must-fix points
   of the first look were corrected numbers and should not count as findings: the decisions row of 08:44 follows
   that (95 findings, 0.98).
+- 09:01:37: the first landing's candidate is `1d7ffb0a` (what is merged, read and QA'd; not the second wave). All
+  19 checks of the push gate started at it, in a worktree of its own. The story check is among them, so no ROM is
+  rebuilt on this machine until it ends (rule 2).
+- 09:06 to 09:10, while the checks run: three coders start, each on one ticket in its own worktree (TLS-140,
+  TLS-122, TLS-150; their paths do not overlap); the three fixes of the second wave are put on an integration
+  branch as three commits, where one writer brings the documents up to date and a reviewer reads them; two
+  writers start the two approved corrections of briefs (DOC-019, DOC-020). That is three coders and three writers
+  of documents at once: the rule's three is for coders (`CLAUDE.md`), and the load of the machine's four cores
+  stood near 8 at 09:15, so nothing more is started before the checks have ended. TLS-127 (the locks, hard) waits
+  for the same reason: its work stops programs, and a long run is going.
+- 09:10:40: the count stands at 139.61M (138.00M and the probe session's 1.61M).
+- By 09:15: the proposed tickets the owner's answer O27 names, read one by one against the frozen surfaces. The
+  set put before the owner was "about 17": the 19 that needed no yes when the question was asked, less TLS-163
+  (the game's own tests) and TLS-133 (it depends on a ticket that needs a yes, and changes the scripts that write
+  saved games). Those two stay proposed, each with the reason in its Log. The 17 are approved through the ticket
+  tool: DOC-021, DOC-022, TLS-128, TLS-129, TLS-134, TLS-135, TLS-137, TLS-138, TLS-143, TLS-146, TLS-151,
+  TLS-153, TLS-170, TLS-171, TLS-174 to TLS-176. Three more were filed after the answer (TLS-177 to TLS-179) and
+  are of the kind it names: approved under `CLAUDE.md` (tool fixes are built without asking), and to be named to
+  the owner as outside the set they saw. Before the approvals: the paths of DOC-022, TLS-137 and TLS-171 put
+  right (one named a file that never existed, two left out files their change must touch); the empty "Proposed
+  change" of TLS-134 and TLS-138 written from their own outcome and acceptance lines; and TLS-135 split: it
+  keeps the wider settings check, and its second half, a list of tools for the seats that only read with a second
+  run of the seat probe, is TLS-181, which needs the owner's yes because the probe is a paid run
+  (`agents/tickets/proposals/audit-dec30-p.md`).
