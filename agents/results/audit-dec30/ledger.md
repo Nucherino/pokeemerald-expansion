@@ -304,6 +304,7 @@ the week (about 405M of this count by the first reading alone; about 660M since 
 | 10:12 | 53.56M (49.17M and 4.39M for the one-hour cache counted at 2) | 101.34M (237 agents, each message once: QA 27.14M, reviewers 24.25M, coders and fixers 22.40M, writers of documents 22.06M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders, two writers and one QA agent still running) | 0 (none started). The seat probe's one cloud session: 1.61M | 156.50M [V] | 5.64M in the 18 minutes since the row above, 0.32M a minute. The next mark (300M) is 143.50M away |
 | 10:26 | 55.63M (51.13M and 4.50M for the one-hour cache counted at 2) | 107.22M (248 agents, each message once: QA 28.95M, reviewers 25.32M, writers of documents 23.95M, coders and fixers 23.51M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders, one writer and one QA agent still running) | 0 (none started). The seat probe's one cloud session: 1.61M | 164.46M [V] | 7.96M in the 14 minutes since the row above, 0.56M a minute: three coders, two writers, two QA agents and their reviewers worked at once. The next mark (300M) is 135.54M away |
 | 10:38 | 57.32M (52.66M and 4.67M for the one-hour cache counted at 2) | 110.11M (254 agents, each message once: QA 29.60M, reviewers 25.66M, coders and fixers 25.22M, writers of documents 24.14M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders and two fixers still running) | 0 (none started). The seat probe's one cloud session: 1.61M | 169.05M [V] | 4.59M in the 12 minutes since the row above, 0.38M a minute. The next mark (300M) is 130.95M away |
+| 11:11 | 62.22M (57.17M and 5.05M for the one-hour cache counted at 2) | 116.77M (276 agents, each message once: QA 30.35M, coders and fixers 27.68M, reviewers 27.68M, writers of documents 25.58M, senior coders 3.14M, leads 2.14M, helpers 0.20M; two coders, two writers and two reviewers still running) | 0 (none started). The seat probe's one cloud session: 1.61M | 180.60M [V] | 11.55M in the 33 minutes since the row above, 0.35M a minute. The next mark (300M) is 119.40M away |
 
 The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.62M at that second (each message once, the one-hour cache at
@@ -817,3 +818,64 @@ Times are UTC, Dec 30.
   once the present fix is confirmed.
 - 10:47: TLS-182 (the queue after a withdrawal) goes to a builder (coder-69). Three coders are at work, which is
   the most CLAUDE.md allows: coder-60 (TLS-137's fix), coder-68 (TLS-165's fix), coder-69.
+- 10:53: three fix rounds report, each in its ticket's Log in the fixer's own words. TLS-135 (coder-62,
+  `b953f32a`): the check's passing line is as the gate's table reads it again, and `-m` and `--fallback-model`
+  are found. TLS-165 (coder-68, `6cd4320f`): a line for `origin/dev` in `packed-refs` that is damaged beside the
+  name is "not run". TLS-137 (coder-60, `9060a845`): not done. Its notes were written before `test_locks.py`
+  joined the ticket's paths, so the fixer rightly left the one line the review asked for.
+- 10:55: TLS-171 (a verdict names its commit) is accepted by its reviewer at `cd1f2ac9`. Three of its notes go to
+  TLS-179 and a fourth load-dependent test to TLS-127.
+- 10:58: the integration branch `t/w3c` also holds TLS-135 (`a1636887`) and TLS-171 (`af1bc5d1`, with the two
+  reference pages its change makes `reference.py` write). Each file is byte for byte the commit its reviewer
+  accepted; the 140 tests of the four test files that the batch touches pass there, and `reference.py --check`
+  says 0 differ.
+- 11:01: QA of DOC-022 (the pool machine's brief, merged as `7f179568`) at `f069d0f8`: NOT READY, and the fault
+  is the orchestrator's own design. The brief made the machine judge a listing of its own (`git diff --name-only
+  COMMIT HEAD` may name nothing outside three results folders). A session cut from `dev` at or after the queue's
+  commit always lists the queue's file, so the brief stopped every such machine, though `run_job.py` would run
+  the job: its comparison leaves the queue's file out. QA showed it in made-up repositories; the orchestrator
+  read it again in the code. The merge is taken out (`7d0a52a3`: both briefs byte for byte as before the merge
+  and as at the first landing's candidate), the ticket is back with a writer, and the corrected design is in its
+  Log: the brief judges no listing, the job runner's own comparison decides. A slip in the record: the message of
+  `0adbba36` names three reviews whose lines are in the next commit, `49928f14`; the history is not rewritten.
+- 11:01: TLS-135 is accepted on its second review. TLS-141's review says fix for one thing: the generated page
+  `push-gate-checks.md`, which `reference.py` writes at the merge. The orchestrator's workflow started a fix
+  round on that verdict by itself.
+- between 10:56 and 11:02: a QA agent read every guarded file of the second landing's range
+  (`1d7ffb0a..f069d0f8`: the gate's table and script, three check scripts, nine test files) and gave its sentence
+  for each of the three guards, with no point to fix. The sentences are kept beside the work; the same agent is
+  asked again for the commit that is pushed. What the range holds: the ten closed tickets of waves 2, 3a and 3b.
+  Not in it: DOC-022 (taken out), TLS-137 (the entry of 10:38 to 10:42) and the batch on `t/w3c`. Until the
+  candidate is cut, nothing but tickets and records goes onto the audit's branch.
+- 11:02: TLS-137's second review: fix, for one line of the lock test (the list of a kind's settings lacks
+  `commit`). A coder (coder-78) is asked for exactly that; the file is in the ticket's paths now.
+- between 11:03 and 11:05: two fix rounds start (TLS-137's line; DOC-022's brief, by doc-keeper-45), and the
+  documents of the batch on `t/w3c` go to a writer (doc-keeper-46).
+- 11:05: TLS-165's third round (coder-77, `48085289`) is accepted: a run without `origin/dev` that finds nothing
+  still ends with 0, no line of it holds the words the gate reads a pass from, and the gate's own `judge` says
+  failed. One note, on the orchestrator's own wording: the advice `git fetch origin dev` creates no `origin/dev`
+  in a clone made with one branch only. The orchestrator tried it in made-up repositories (git 2.43): `git fetch
+  origin dev:refs/remotes/origin/dev` does, there and in an ordinary clone. A last small round is asked
+  (coder-79) for the command in both lines of advice.
+- 11:09: three follow-up tickets from the reviews (`agents/tickets/proposals/audit-dec30-u.md`). TLS-183 (edges
+  of the evidence check that two reviewers left open) is approved by the orchestrator: it adds no rule. TLS-184
+  (a tracked Python file named like a module of the standard library becomes a fault of the settings check: such
+  a file beside the gate's scripts takes the module's place for them) and TLS-185 (the guard `approvals` also
+  names the three scripts that start players) each change what every later push is asked. They stay proposed for
+  the owner (the questions page, point 26). The orchestrator found no tracked Python file of such a name outside
+  `app/` today.
+- 11:11: DOC-022's fix (`a4970caa`) is reviewed: the three findings are fixed, and one new sentence says more
+  than the code does (a newer document inside a compared folder does stop the job). The false words ("in
+  documents") were again the orchestrator's own, in the notes it gave the writer. Another writer (doc-keeper-48)
+  is asked for that one sentence. TLS-141's fix round (coder-66) changed nothing, rightly.
+- 11:13: the documents of TLS-167, TLS-135 and TLS-171 are written on `t/w3c` (`4cc1c935`, `a00f8a70`,
+  `75ad98dc`; doc-keeper-46) and accepted by a reviewer that wrote none of them, with notes and nothing to fix.
+  One note is a follow-up: the reviewer's role file still names a verdict "accept with fixes", a word the ticket
+  tool's fixed form does not have.
+- What this hour's four rounds for the orchestrator's own words show (for the levers, phase 5): a sentence about
+  the code that the orchestrator hands to a builder as decided is built as written, also when the brief says to
+  check it against the code. Three of the four (the listing rule, the fetch command, "in documents") would have
+  been caught by the orchestrator trying its own sentence once before handing it on, at the cost of one command
+  each; each round cost a builder and a reviewer instead. The fourth (a fix round for a page that is generated at
+  the merge) is a gap in the workflow's script: a verdict "fix" whose only points lie outside the ticket's paths
+  should come back to the orchestrator, not start a coder.
