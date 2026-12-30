@@ -1,0 +1,42 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "b1fa8967ffc8d337a70ef88f5ade02b17dabcff1",
+ "state": "failed",
+ "why": "exit code 1",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 1,
+ "started": "2026-12-30T00:31:02Z",
+ "ended": "2026-12-30T00:32:06Z",
+ "seconds": 63.8,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [],
+ "last_lines": [
+  ".................................................................................................F................................................................................................................",
+  "======================================================================",
+  "FAIL: test_what_the_job_did_not_start_is_neither_waited_for_nor_stopped (test_locks.Run.test_what_the_job_did_not_start_is_neither_waited_for_nor_stopped)",
+  "What got past the second version: a `tail` on the players' file, or a players line started by hand, held the job to its limit and was then killed.",
+  "----------------------------------------------------------------------",
+  "Traceback (most recent call last):",
+  "  File \"/home/user/pokeemerald-expansion/agents/orchestrator/tests/test_locks.py\", line 489, in test_what_the_job_did_not_start_is_neither_waited_for_nor_stopped",
+  "    self.assertEqual((locks.job_of(by_hand[2].pid), locks.job_of(by_hand[0].pid), locks.job_of(2 ** 22 + 7)), (\"another\", None, None))",
+  "    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "AssertionError: Tuples differ: ('another', 'check-orchestrator-tests-b1fa8967ff', None) != ('another', None, None)",
+  "First differing element 1:",
+  "'check-orchestrator-tests-b1fa8967ff'",
+  "None",
+  "- ('another', 'check-orchestrator-tests-b1fa8967ff', None)",
+  "+ ('another', None, None)",
+  "----------------------------------------------------------------------",
+  "Ran 210 tests in 63.570s",
+  "FAILED (failures=1)"
+ ]
+}

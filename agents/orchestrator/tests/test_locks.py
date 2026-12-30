@@ -473,11 +473,12 @@ class Run(Machine):
         self.settings("retired_profiles:", MADE_UP_KIND.replace("MINUTES", "0.03") + "retired_profiles:")
         self.settings("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
         self.launcher(0)  # writes the stand-in players' program
+        plain = {name: value for name, value in os.environ.items() if name != "MONOTYPE_JOB"}  # these tests are themselves run as a job by the push gate
         by_hand = [subprocess.Popen(words, cwd=self.one, start_new_session=True, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL) for words, env in (
-            (["tail", "-f", "agents/players/playthrough.py"], None),                                              # names the file, runs nothing of it
-            ([sys.executable, "agents/players/playthrough.py", "60"], None),                                       # the program itself, started by a person
-            ([sys.executable, "agents/players/playthrough.py", "60"], {**os.environ, "MONOTYPE_JOB": "another"}),  # another job's
-            (["tail", "-f", "agents/players/playthrough.py"], {**os.environ, "MONOTYPE_JOB": "r6-fire"}))]         # this job's mark, and no interpreter of it
+            (["tail", "-f", "agents/players/playthrough.py"], plain),                                          # names the file, runs nothing of it
+            ([sys.executable, "agents/players/playthrough.py", "60"], plain),                                   # the program itself, started by a person
+            ([sys.executable, "agents/players/playthrough.py", "60"], {**plain, "MONOTYPE_JOB": "another"}),  # another job's
+            (["tail", "-f", "agents/players/playthrough.py"], {**plain, "MONOTYPE_JOB": "r6-fire"}))]         # this job's mark, and no interpreter of it
         self.started += by_hand
         wait_until(self, lambda: len(locks.detached(self.one, ["agents/players/playthrough.py"], "another")) == 1)
         began = time.monotonic()

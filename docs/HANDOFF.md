@@ -27,7 +27,10 @@ started.**
   the story check for all 18 types among them. The reviewers accept every ticket; QA (a `qa-release` seat, in
   a checkout of its own) found the last fixes unread by a reviewer and three sentences that said too much, all
   put right. The 19 checks run on the final commit; their records go to `agents/results/checks/<commit>/`.
-  Until then there is no check record, and no record is not a pass.
+  The first run (Dec 30, 00:31 UTC, commit `b1fa8967ff`) stopped at the orchestrator's own tests, 1 of 210
+  failed: a lock test that could not stand being run as a job of the gate. The test is fixed, the failed
+  record is kept, and the run was started again. Until it has passed, `dev` stays where it is: no record is
+  not a pass. The report on all of this: `agents/results/implementation-status.md`.
 - **Next safe task:** `python3 agents/orchestrator/pre_push.py --list`, then the same without `--list` (nothing
   else may build or use the emulator meanwhile), commit the records, `git push origin HEAD:dev`. Never `master`.
 
