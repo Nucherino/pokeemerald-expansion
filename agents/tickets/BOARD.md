@@ -2,26 +2,26 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (6)
+## Implementing (8)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-112](open/TLS-112-a-check-may-be-made-of-parts-run-on-seve.md) | tools | engineering | A check may be made of parts run on several machines: the story check first | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 |  |
+| [TLS-113](open/TLS-113-a-pool-job-s-own-record-frees-its-slot-s.md) | tools | engineering | A pool job's own record frees its slot, so one session can serve a slot's next job | high | 1 | normal | **yes** 2026-12-30 | coder-15 |  |
+| [TLS-121](open/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 |  |
 | [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-110](open/TLS-110-the-launcher-reads-a-draw-and-writes-eac.md) | tools | engineering | The launcher reads a draw and writes each game's facts | normal | 1 | normal |  | coder-10 |  |
 | [TLS-124](open/TLS-124-the-ticket-tool-s-check-finds-what-its-m.md) | tools | engineering | The ticket tool's check finds what its moves refuse | normal | 1 | normal |  | coder-11 |  |
 | [TLS-126](open/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  | coder-12 |  |
 
-## Approved (12)
+## Approved (10)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-113](open/TLS-113-a-pool-job-s-own-record-frees-its-slot-s.md) | tools | engineering | A pool job's own record frees its slot, so one session can serve a slot's next job | high | 1 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-114](open/TLS-114-check-machines-their-brief-the-plan-of-a.md) | tools | engineering | Check machines: their brief, the plan of a check's parts, and how the parts come back | high | 1 | hard | **yes** 2026-12-30 |  |  |
 | [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-120](open/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  |  |  |
-| [TLS-121](open/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  |  |  |
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
 | [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  |  |  |
 | [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 |  |  |

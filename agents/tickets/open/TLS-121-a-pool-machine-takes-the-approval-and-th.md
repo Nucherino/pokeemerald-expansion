@@ -3,7 +3,7 @@ id: TLS-121
 team: tools
 owner_team: engineering
 title: A pool machine takes the approval and the kinds from dev, and a refused second run writes no record
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings queue-1 (confirmed, medium), queue-2 (partly, low), queue-7 (confirmed)
 depends_on: TLS-108
 paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
-assignee: -
+assignee: coder-16
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -53,3 +53,5 @@ leaves no trace that reads as an end.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
 - 2026-12-30, qa-release: seen again by QA of TLS-108 (Dec 30): with dev set to approved: false and the job's checkout to true, a harmless pool job ran through run_job.py --slot: the approval is read from the machine's checkout (the job's commit), not from dev, so withdrawing the approval on dev does not stop a queued job (removing the job from dev's queue does)
+- 2026-12-30, the orchestrator: assignee set to 'coder-16' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

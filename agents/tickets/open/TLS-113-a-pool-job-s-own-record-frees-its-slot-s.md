@@ -3,7 +3,7 @@ id: TLS-113
 team: tools
 owner_team: engineering
 title: A pool job's own record frees its slot, so one session can serve a slot's next job
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 4, O15; agents/orchestrator/scheduler.py, event()
 depends_on: TLS-108
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/WORKER.md
-assignee: -
+assignee: coder-15
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
@@ -52,3 +52,5 @@ ended. A job nobody has a record of still needs `--session-ended`.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-108' (it was '-').
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: keep for the audit. The same 5 machines serve every gate run of this audit (each fetches the new commit and rebuilds), on 5 fixed branch names that are reused, and I archive them all when the audit ends. Less setup, fewer branches for you to delete."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-15' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
