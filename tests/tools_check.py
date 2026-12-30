@@ -2165,5 +2165,171 @@ class Evidence(Folder):
             self.do_as_told(clone, said)
             self.compared(clone, dev)
 
+class AnimSheet(Folder):
+    """anim_sheet.py's --before, with a stand-in for the emulator and one for Pillow (no game, and neither is needed): a
+    picture is a file of JSON that says what was pasted where and what was written where."""
+
+    MOVES = {"FLAMETHROWER": ("Flamethrower", "Move_FLAMETHROWER", 15)}
+
+    def setUp(self) -> None:
+        super().setUp()
+        spec = importlib.util.spec_from_file_location("anim_sheet_checked", REPO / "tests/play/anim_sheet.py")
+        self.script = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.script)
+        self.out, self.kept = self.root / "out", self.root / "before"
+        self.asked = []  # everything the stand-in for the emulator was asked
+
+    def pillow(self) -> types.SimpleNamespace:
+        class Picture:
+            def __init__(self, content: str = None, pasted: dict = None):
+                self.content, self.pasted, self.said = content, pasted or {}, []
+
+            def __enter__(self): return self
+            def __exit__(self, *error): pass
+            def convert(self, mode): return self
+            def resize(self, size, how): return self
+            def paste(self, picture, at): self.pasted["%d %d" % at] = picture.content
+            def text(self, at, words, **how): self.said.append([*at, words])
+
+            def crop(self, box):  # only a whole picture can be cut out, where one was pasted
+                assert (box[2] - box[0], box[3] - box[1]) == (240, 160), box
+                return Picture(self.pasted["%d %d" % box[:2]])
+
+            def save(self, path, **how):
+                write(Path(path), json.dumps({"content": self.content, "pasted": self.pasted, "said": self.said}))
+
+        def opened(path):
+            held = json.loads(Path(path).read_text())
+            return Picture(held["content"], held["pasted"])
+
+        return types.SimpleNamespace(Image=types.SimpleNamespace(new=lambda *how: Picture(), open=opened, NEAREST=0),
+                                     ImageDraw=types.SimpleNamespace(Draw=lambda picture: picture),
+                                     ImageFont=types.SimpleNamespace(load_default=lambda size: None))
+
+    def run_it(self, *words: str, frames: int = 11, game: str = "old") -> tuple[int, str, str]:
+        """One run for Flamethrower, on a game whose move takes `frames` frames and whose pictures read "`game` N".
+        Returns the exit code, stdout and stderr."""
+        test = self
+
+        class Battle:
+            def __init__(battle, player, foe, side):
+                test.asked.append("launch")
+                battle.script_frame, battle.emu = 6, mock.MagicMock()
+                battle.shot_every = test.script.GIF_STEP
+
+            def record(battle, move, name, pp):
+                test.asked.append(move)
+                shots = []
+                for frame in range(frames):
+                    shots.append(None if frame % battle.shot_every else test.root / f"frames/{frame:04d}.png")
+                    if shots[-1]:
+                        write(shots[-1], json.dumps({"content": f"{game} {frame}", "pasted": {}}))
+                return shots, ""
+
+        story_check = types.SimpleNamespace(SPECIES_IDS={"DRAGONITE": 1, "AMPHAROS": 2, "SNORLAX": 3})
+        said, complained = io.StringIO(), io.StringIO()
+        with mock.patch.object(self.script, "Battle", Battle), mock.patch.object(self.script, "REPO", self.root), \
+                mock.patch.object(self.script, "move_table", return_value=self.MOVES), \
+                mock.patch.dict(sys.modules, {"PIL": self.pillow(), "story_check": story_check}), \
+                mock.patch.object(sys, "argv", ["anim_sheet.py", "Flamethrower", "--out", str(self.out), *words]), \
+                mock.patch.object(sys, "path", list(sys.path)), \
+                contextlib.redirect_stdout(said), contextlib.redirect_stderr(complained), \
+                self.assertRaises(SystemExit) as end:
+            self.script.main()
+        return end.exception.code, said.getvalue(), complained.getvalue()
+
+    def done(self, *words: str, **game) -> str:
+        code, said, complained = self.run_it(*words, **game)
+        self.assertEqual((code, complained), (0, ""), said)
+        return said
+
+    def files(self, folder: Path) -> dict[str, bytes]:
+        return {path.name: path.read_bytes() for path in folder.iterdir()} if folder.exists() else {}
+
+    def pictures(self, sheet: Path) -> list[tuple[str, str]]:
+        """Each number on a sheet and the picture under it (None: an empty place). The titles are left out."""
+        held = json.loads(sheet.read_text())
+        return [(words, held["pasted"].get(f"{x} {y + 14}")) for x, y, words in held["said"] if y >= 26]
+
+    def test_without_the_option_nothing_is_new(self) -> None:
+        line = (f"Flamethrower: 11 frames, 0.2 s, animation from frame 6, {self.out / 'flamethrower.png'} "
+                f"{self.out / 'flamethrower.gif'}")
+        self.assertEqual(self.done(), line + "\n")
+        plain = self.files(self.out)
+        self.assertEqual(sorted(plain), ["flamethrower.gif", "flamethrower.png"])
+        self.assertEqual(sorted(path.name for path in self.root.iterdir()), ["frames", "out"])
+        # and the option changes neither file, only adds to the line
+        said = self.done("--before", str(self.kept))
+        self.assertEqual(said, f"{line}, before kept: {self.kept / 'flamethrower-before.png'}\n")
+        self.assertEqual(self.files(self.out), plain)
+
+    def test_two_runs_leave_a_before_an_after_and_a_sheet_of_both(self) -> None:
+        self.done("--before", str(self.kept))
+        before = self.files(self.kept)
+        self.assertEqual(sorted(before), [f"flamethrower-before.{kind}" for kind in ("gif", "json", "png")])
+        self.assertEqual(before["flamethrower-before.png"], self.files(self.out)["flamethrower.png"])
+        self.assertNotIn("flamethrower-compare.png", self.files(self.out))
+
+        said = self.done("--before", str(self.kept), frames=19, game="new")  # the move got longer
+        compare = self.out / "flamethrower-compare.png"
+        self.assertIn(f", compare: {compare} (before: {self.kept / 'flamethrower-before.png'})", said)
+        self.assertEqual(self.files(self.kept), before)
+        self.assertEqual(sorted(self.files(self.out)),
+                         ["flamethrower-compare.png", "flamethrower.gif", "flamethrower.png"])
+        self.assertEqual(self.pictures(self.out / "flamethrower.png")[-1], ("18", "new 18"))
+        self.assertEqual(self.pictures(compare), [
+            ("before 0", "old 0"), ("after 0", "new 0"), ("before 4", "old 4"), ("after 4", "new 4"),
+            ("before 8", "old 8"), ("after 8", "new 8"), ("before: ended at 10", None), ("after 12", "new 12"),
+            ("before: ended at 10", None), ("after 16", "new 16"), ("before 10 (last)", "old 10"),
+            ("after 18 (last)", "new 18")])
+        titles = [words for x, y, words in json.loads(compare.read_text())["said"][:2]]
+        self.assertRegex(titles[0], "^before: Flamethrower .* 11 frames")
+        self.assertRegex(titles[1], "^after: Flamethrower .* 19 frames")
+        self.assertEqual(self.asked, ["launch", "FLAMETHROWER"] * 2)
+
+    def test_a_before_is_replaced_only_on_request(self) -> None:
+        self.done("--before", str(self.kept))
+        before = self.files(self.kept)
+        for game in ("new", "newer"):
+            self.done("--before", str(self.kept), game=game)
+        self.assertEqual(self.files(self.kept), before)
+        self.assertEqual(self.pictures(self.out / "flamethrower-compare.png")[:2],
+                         [("before 0", "old 0"), ("after 0", "newer 0")])
+        # the other side has a "before" of its own
+        self.assertIn("before kept", self.done("--before", str(self.kept), "--side", "foe", game="foe"))
+        self.assertEqual({name: held for name, held in self.files(self.kept).items() if "-foe" not in name}, before)
+
+        said = self.done("--before", str(self.kept), "--replace-before", game="newest")
+        self.assertIn("before kept", said)
+        self.assertNotIn("flamethrower-compare.png", self.files(self.out))  # it showed the one that is gone
+        self.done("--before", str(self.kept), game="last")
+        self.assertEqual(self.pictures(self.out / "flamethrower-compare.png")[:2],
+                         [("before 0", "newest 0"), ("after 0", "last 0")])
+
+    def test_what_cannot_be_compared_is_refused_before_the_emulator(self) -> None:
+        self.done("--before", str(self.kept))
+        before, written = self.files(self.kept), self.files(self.out)
+        write(self.root / "a-file", "")
+        evidence = self.root / "agents/results/anim"
+        self.asked.clear()
+        for why, words in (("was made with --step 4", ("--before", str(self.kept), "--step", "2")),
+                           ("was made with --user DRAGONITE", ("--before", str(self.kept), "--user", "SNORLAX")),
+                           ("stored evidence", ("--before", str(evidence), "--replace-before")),
+                           ("is not a folder", ("--before", str(self.root / "a-file"))),
+                           ("needs --before", ("--replace-before",))):
+            with self.subTest(why):
+                code, said, complained = self.run_it(*words, game="new")
+                self.assertEqual((code, said), (2, ""))
+                self.assertIn(why, complained)
+        self.assertEqual((self.files(self.kept), self.files(self.out)), (before, written))
+        self.assertFalse(evidence.exists())
+        (self.kept / "flamethrower-before.json").unlink()  # half a "before": not compared with, and not overwritten
+        code, said, complained = self.run_it("--before", str(self.kept), game="new")
+        self.assertEqual(code, 2, said)
+        self.assertIn("are not both whole", complained)
+        self.assertEqual(self.files(self.kept)["flamethrower-before.png"], before["flamethrower-before.png"])
+        self.assertEqual(self.asked, [])
+
+
 if __name__ == "__main__":
     unittest.main()

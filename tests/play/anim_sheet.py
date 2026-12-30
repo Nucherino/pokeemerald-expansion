@@ -5,6 +5,7 @@
 """A move's animation on one sheet, so that a reviewer can see a move without watching a video.
 
   uv run tests/play/anim_sheet.py Flamethrower Surf "Close Combat" [--user DRAGONITE] [--target AMPHAROS] [--side foe] [--out DIR]
+  uv run tests/play/anim_sheet.py Flamethrower --before DIR     # before a change and again after it
   python3 tests/play/anim_sheet.py --list-shared        # no emulator, no build
 
 Each move is played once in a wild battle of the built ROM with battle animations on, at normal speed. Frame 0
@@ -14,6 +15,14 @@ is the frame the move's name is announced; the last is the one where the target'
   MOVE.gif  every second frame at the game's speed, then a short hold on the last one
 and one printed line: frames, seconds, the frame the move's animation script starts (the move's name is written
 until then), the two paths. --side foe: the user is the wild Pokémon (front sprite) and aims as the game would.
+
+--before DIR keeps what a change is compared with. A run that finds no "before" of a move in DIR keeps its sheet
+and GIF there (MOVE-before.png, .gif, and .json: what they were made with) and says so in the move's line. A run
+that finds one leaves it as it is, writes its own MOVE.png and MOVE.gif as ever and, next to them,
+MOVE-compare.png: the pictures of the same frame number one above the other, "before" over "after", time from left
+to right; a picture past the end of the shorter one stays empty, and the last column holds each one's last frame.
+Its path is in the move's line. --step, --user and --target must be what the "before" was made with (--side foe has
+a "before" of its own). --replace-before keeps this run as the "before" instead. DIR: not in agents/results/.
 
 The battle: the game's first one. From saves/route101-bag.sav a starter is chosen, and while the screen fades
 both Pokémon are overwritten in memory with the user and the target (both Lv50, so no trainer and no items).
@@ -25,6 +34,7 @@ that is not the user only knows Splash.
 a script that is nothing but a `goto` to it.
 """
 import argparse
+import json
 import re
 import shutil
 import struct
@@ -35,6 +45,7 @@ REPO = Path(__file__).resolve().parents[2]
 APP = REPO / "app"
 FRAMES_PER_SECOND = 59.7275
 SHEET_STEP, GIF_STEP, COLUMNS = 4, 2, 6
+WIDTH, HEIGHT, LABEL, TOP, GAP = 240, 160, 14, 26, 4  # a sheet's pictures, their numbers, the title's line
 END_HOLD_MS = 600  # the GIF's last picture, so that the loop's start is seen
 NO_ANNOUNCEMENT, TOO_LONG = 900, 2400  # frames: give up
 RNG_SEED = 0x12345678
@@ -289,23 +300,103 @@ class Battle:
         return self.decode(self.emu.read(self.symbols["gDisplayedStringBattle"], 96))
 
 
+def sheet_frames(count: int, step: int) -> list[int]:
+    """The numbers of the frames on a sheet: every step-th and the last, with the bar at rest."""
+    frames = [*range(0, count, step)]
+    if frames[-1] != count - 1:
+        frames.append(count - 1)
+    return frames
+
+
+def cell(i: int) -> tuple[int, int]:
+    """Where a sheet has its i-th number; the picture is LABEL lower."""
+    return GAP + i % COLUMNS * (WIDTH + GAP), TOP + i // COLUMNS * (HEIGHT + LABEL + GAP)
+
+
 def write_sheet(path: Path, title: str, shots: list[Path | None], step: int) -> None:
     from PIL import Image, ImageDraw, ImageFont
 
-    frames = [*range(0, len(shots), step)]
-    if frames[-1] != len(shots) - 1:
-        frames.append(len(shots) - 1)  # the last one, with the bar at rest
-    width, height, label, top, gap = 240, 160, 14, 26, 4
+    frames = sheet_frames(len(shots), step)
     columns = min(COLUMNS, len(frames))
-    sheet = Image.new("RGB", (max(columns * (width + gap) + gap, 720), top + -(-len(frames) // COLUMNS) * (height + label + gap)), (32, 32, 40))
+    sheet = Image.new("RGB", (max(columns * (WIDTH + GAP) + GAP, 720), TOP + -(-len(frames) // COLUMNS) * (HEIGHT + LABEL + GAP)), (32, 32, 40))
     draw = ImageDraw.Draw(sheet)
-    draw.text((gap, 4), title, fill="white", font=ImageFont.load_default(16))
+    draw.text((GAP, 4), title, fill="white", font=ImageFont.load_default(16))
     for i, frame in enumerate(frames):
-        x, y = gap + i % COLUMNS * (width + gap), top + i // COLUMNS * (height + label + gap)
+        x, y = cell(i)
         draw.text((x, y), str(frame), fill=(255, 220, 90), font=ImageFont.load_default(12))
         with Image.open(shots[frame]) as picture:
-            sheet.paste(picture.convert("RGB"), (x, y + label))
+            sheet.paste(picture.convert("RGB"), (x, y + LABEL))
     sheet.save(path)
+
+
+def write_compare(path: Path, then: dict, then_sheet: Path, title: str, shots: list[Path | None], step: int) -> None:
+    """The "before" and this run on one sheet: the same frame numbers one above the other. The pictures from before
+    are cut out of its sheet; `then` is what its .json holds."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    counts = (then["frames"], len(shots))
+    places = {frame: i for i, frame in enumerate(sheet_frames(counts[0], step))}  # on the sheet from before
+    pairs = [(frame, frame) for frame in range(0, max(counts), step)]
+    pairs.append((counts[0] - 1, counts[1] - 1))  # each one's last
+    top, row = TOP + 20, HEIGHT + LABEL + GAP  # a title line for each
+    block = 2 * row + 12  # room between one pair of rows and the next
+    size = (max(min(COLUMNS, len(pairs)) * (WIDTH + GAP) + GAP, 960), top + -(-len(pairs) // COLUMNS) * block)
+    sheet = Image.new("RGB", size, (32, 32, 40))
+    draw = ImageDraw.Draw(sheet)
+    colours = ((130, 200, 255), (255, 220, 90))
+    for half, (word, text) in enumerate((("before", then["title"]), ("after", title))):
+        draw.text((GAP, 4 + 20 * half), f"{word}: {text}", fill=colours[half], font=ImageFont.load_default(16))
+    with Image.open(then_sheet) as picture:
+        old = picture.convert("RGB")
+    for i, pair in enumerate(pairs):
+        x = GAP + i % COLUMNS * (WIDTH + GAP)
+        for half, (word, frame) in enumerate(zip(("before", "after"), pair)):
+            y = top + i // COLUMNS * block + half * row
+            over = frame >= counts[half]
+            note = f"{word}: ended at {counts[half] - 1}" if over else f"{word} {frame}" + (" (last)" if i == len(pairs) - 1 else "")
+            draw.text((x, y), note, fill=colours[half], font=ImageFont.load_default(12))
+            if over:
+                continue
+            if half:
+                with Image.open(shots[frame]) as picture:
+                    sheet.paste(picture.convert("RGB"), (x, y + LABEL))
+            else:
+                left, upper = cell(places[frame])
+                sheet.paste(old.crop((left, upper + LABEL, left + WIDTH, upper + LABEL + HEIGHT)), (x, y + LABEL))
+    sheet.save(path)
+
+
+def unfit_before(kept: Path, made_with: dict) -> str:
+    """Why this run cannot be compared with the "before" at `kept` (a path without its suffix); "" if it can, or if
+    there is none."""
+    sheet, notes = kept.with_suffix(".png"), kept.with_suffix(".json")
+    if not sheet.exists() and not notes.exists():
+        return ""
+    try:
+        then = json.loads(notes.read_text())
+        whole = sheet.is_file() and then["frames"] > 0 and isinstance(then["title"], str)
+    except (OSError, ValueError, KeyError, TypeError):
+        whole = False
+    if not whole:
+        return f"{sheet} and its .json are not both whole"
+    other = [f"--{key} {then.get(key)}" for key, value in made_with.items() if then.get(key) != value]
+    return f"{sheet} was made with {' '.join(other)}" if other else ""
+
+
+def keep_or_compare(kept: Path, stem: Path, shots: list[Path | None], title: str, made_with: dict, replace: bool) -> str:
+    """With --before, after a move's sheet and GIF are written at `stem`: keep them as the "before" at `kept`, or draw
+    both on one sheet. Returns what the move's line says about it."""
+    sheet, gif, notes = (kept.with_suffix(suffix) for suffix in (".png", ".gif", ".json"))
+    compare = stem.with_name(f"{stem.name}-compare.png")
+    if replace or not (sheet.exists() or notes.exists()):
+        notes.unlink(missing_ok=True)  # written last: a "before" cut short is not taken for a whole one
+        shutil.copyfile(stem.with_suffix(".png"), sheet)
+        shutil.copyfile(stem.with_suffix(".gif"), gif)
+        notes.write_text(json.dumps({**made_with, "frames": len(shots), "title": title}))
+        compare.unlink(missing_ok=True)  # it showed a "before" that is gone
+        return f", before kept: {sheet}"
+    write_compare(compare, json.loads(notes.read_text()), sheet, title, shots, made_with["step"])
+    return f", compare: {compare} (before: {sheet})"
 
 
 def write_gif(path: Path, shots: list[Path | None]) -> None:
@@ -330,6 +421,8 @@ def main() -> None:
     parser.add_argument("--side", choices=("player", "foe"), default="player", help="whose the user is")
     parser.add_argument("--step", type=int, default=SHEET_STEP, help="the sheet shows every Nth frame (default %(default)s)")
     parser.add_argument("--out", type=Path, default=REPO / "tests/play/results/anim")
+    parser.add_argument("--before", type=Path, metavar="DIR", help="keep the sheets from before a change there, or compare with them")
+    parser.add_argument("--replace-before", action="store_true", help="keep this run as the \"before\", in place of the one there")
     parser.add_argument("--list-shared", action="store_true", help="moves that share an animation script")
     arguments = parser.parse_args()
     if arguments.list_shared:
@@ -338,6 +431,8 @@ def main() -> None:
         parser.error("name at least one move, or --list-shared")
     if arguments.step < 1:
         parser.error("--step is at least 1")
+    if arguments.replace_before and not arguments.before:
+        parser.error("--replace-before needs --before DIR")
 
     moves = move_table()
     known = {plain(key): constant for constant, (name, _, _) in moves.items() for key in (name, constant)}
@@ -352,6 +447,21 @@ def main() -> None:
         if species not in SPECIES_IDS:
             parser.error(f"no such species: {species}")
 
+    constants = [known[plain(m)] for m in arguments.moves]
+    suffix = "-foe" if arguments.side == "foe" else ""
+    made_with = {"step": arguments.step, "user": user, "target": target}
+    before = arguments.before.resolve() if arguments.before else None
+    if before:  # said now, not after the moves have been played
+        if before.is_relative_to((REPO / "agents/results").resolve()):
+            parser.error("--before: agents/results/ holds stored evidence, name another folder")
+        if before.exists() and not before.is_dir():
+            parser.error(f"--before: {before} is not a folder")
+        for constant in constants:
+            why = "" if arguments.replace_before else unfit_before(before / f"{constant.lower()}{suffix}-before", made_with)
+            if why:
+                parser.error(f"{why}: run as then, or --replace-before")
+        before.mkdir(parents=True, exist_ok=True)
+
     out = arguments.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     player, foe = (target, user) if arguments.side == "foe" else (user, target)
@@ -360,22 +470,24 @@ def main() -> None:
         battle.shot_every = 1
     failed = False
     try:
-        for constant in (known[plain(m)] for m in arguments.moves):
+        for constant in constants:
             name, _, pp = moves[constant]
             shots, warning = battle.record(constant, name, pp)
             if not shots:
                 print(f"{name}: {warning}")
                 failed = True
                 continue
-            stem = out / (constant.lower() + ("-foe" if arguments.side == "foe" else ""))
+            stem = out / (constant.lower() + suffix)
             frames, seconds = len(shots), len(shots) / FRAMES_PER_SECOND
             script = "" if battle.script_frame is None else f", animation from frame {battle.script_frame}"
             title = (f"{name}   {user.replace('_', ' ').title()}{' (foe)' if arguments.side == 'foe' else ''} -> "
                      f"{target.replace('_', ' ').title()}   {frames} frames, {seconds:.1f} s{script}" + (f"   ({warning})" if warning else ""))
             write_sheet(stem.with_suffix(".png"), title, shots, arguments.step)
             write_gif(stem.with_suffix(".gif"), shots)
+            compared = "" if not before else keep_or_compare(before / f"{stem.name}-before", stem, shots, title,
+                                                             made_with, arguments.replace_before)
             print(f"{name}: {frames} frames, {seconds:.1f} s{script}, {stem.with_suffix('.png')} {stem.with_suffix('.gif')}"
-                  + (f"  WARNING: {warning}" if warning else ""), flush=True)
+                  + compared + (f"  WARNING: {warning}" if warning else ""), flush=True)
             failed = failed or bool(warning)
     finally:
         battle.emu.close()

@@ -274,7 +274,7 @@ the checkout that pushes, so a changed script can stop asking for the guards too
 | dialogue, scenes, map scripts | also update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
 | a screen | also a picture of it: `uv run tests/play/screens.py OUT --run RUN` (`RUN`: a game in `agents/saved_runs/`, such as `water-average-0-r4e`), and look at it |
 | the Pokémon's colours, or a Pokémon's picture or palette | also `python3 app/dev_scripts/monotype_rich_palettes.py --check` (after `make`), and look at the sprites |
-| a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE`, and look at it (and the GIF, for the timing) |
+| a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE --before DIR` on the ROM built before the change and again on the one built after it, and look at `MOVE-compare.png` (and the two GIFs, for the timing) |
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | anything in `agents/mcp/` but its documents (the server, its script inside the emulator, the players' tools, the setup scripts) | `make -j4` and `python3 tests/tools_check.py`, then `uv run tests/play/smoke.py`, `check_server.py`, `check_play.py`, `check_harness.py`, `check_double_ko.py` and `story_check.py -j 4`; for `play/common.py` and `play/__init__.py` also `python3 agents/sim/check_sets.py` |
@@ -407,6 +407,11 @@ fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not i
 Pokémon, `--side foe` shows the move as the other side uses it, `--step N` puts every Nth frame on the sheet (a shake
 that repeats every 4 frames looks still at 4), and `--list-shared` (no emulator) names the moves that play another
 move's script. The printed line and the sheet's title say from which frame the move's own animation runs.
+`--before DIR` compares a change. A run that finds no "before" of a move in `DIR` keeps its sheet and GIF there
+(`MOVE-before.png`, `.gif` and `.json`). A later run leaves them and also writes `MOVE-compare.png` next to its
+own sheet, "before" over "after". It takes the same `--step`, `--user` and `--target`: with others it stops before
+the emulator starts. `--side foe` has a "before" of its own. `--replace-before` keeps the run as the new "before".
+`DIR` cannot be in `agents/results/`.
 
 ## Balance
 
