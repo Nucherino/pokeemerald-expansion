@@ -3,7 +3,7 @@ id: TLS-196
 team: tools
 owner_team: engineering
 title: The ticket check names an archived ticket it cannot read, and goes on
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by QA of nine merged tool
 evidence: QA of TLS-138, Dec 30, at `0f5d5bf5`, in a made-up tickets folder: one byte 0xff added to an archived ticket; the check before TLS-138 printed `TLS-003-done.md: its fields are not ...` and `3 tickets, 1 faults`; the check now prints nothing on its output and `refused: 'utf-8' codec can't decode byte 0xff in position 1114`, names no file, gives no count, and does not report a wrong `BOARD.md` beside it; a folder named like a ticket does the same; exit code 1 in every case (`unread_builders` calls `body_of` on every archived file, `agents/tickets/ticket.py` line 799)
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md
-assignee: -
+assignee: coder-110
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets; python3 agents/tickets/ticket.py check
 tokens: 0
@@ -50,3 +50,5 @@ the other faults and the count line.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ab.md.
 - 2026-12-30, orchestrator: proposed to approved. a follow-up of the kind the owner's answer O27 names (a tool fix or a document that needs no yes), found by QA of the merged batch on Dec 30 with runs in made-up folders; approved under CLAUDE.md (tool fixes and documents are built without asking) and reported to the owner in the questions page, point 26; its paths name no frozen surface of the audit; built under the three-party rule
+- 2026-12-30, orchestrator: assignee set to 'coder-110' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

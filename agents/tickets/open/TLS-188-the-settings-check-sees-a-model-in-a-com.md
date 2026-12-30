@@ -3,7 +3,7 @@ id: TLS-188
 team: tools
 owner_team: engineering
 title: The settings check sees a model in a command or a skill file, and a second effort in a launcher
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from QA of TLS-167, 
 evidence: QA of TLS-135 at eebcf072 (its Log, Dec 30), in made-up folders: `model:` or `effort:` in the head of `.claude/commands/x.md` or `.claude/skills/x/SKILL.md` gives 0 faults; `"--effort", "max"` added to `agents/players/interview.py` or `agents/players/playthrough.py` gives 0 faults; the repository holds no such file and no such line
 depends_on: TLS-175
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
-assignee: -
+assignee: coder-109
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -53,3 +53,5 @@ or the teams guide says which places it does not see.
 - 2026-12-30, orchestrator: One more for this ticket, from the documents' reviewer of DOC-028 (Dec 30): the script's own opening text (`agents/orchestrator/check_config.py`, about line 18) still says 'the two folders of tests', while its list `NOT_READ` names `tests/` and `agents/orchestrator/tests/` only; a model set under `agents/sim/tests` was a fault in the reviewer's copy. The documents were put right by DOC-028; the script's text is this ticket's.
 - 2026-12-30, orchestrator: From QA of DOC-028 (Dec 30, at `d2571acd`): in `agents/teams/README.md` the sentence 'It does not read ... `tests/`' is true of the search for models and efforts only; the same script's search for the retired model table does read `tests/` (a made-up `tests/a.py` that named it was a fault). When this ticket changes the sentence, say which search reads what.
 - 2026-12-30, orchestrator: From QA of TLS-175 (Dec 30, at `0f5d5bf5`), for this ticket's builder, text only: the opening text of check_config.py names among what the rule does not read (1) a committed link in place of `.claude`, of `app/.claude` or of a folder of role files, which is not followed (0 faults in made-up repositories), (2) a role file that the index lists and the disk lacks, and (3) a role file that is not UTF-8. docs/WORKFLOWS.md says the script's first lines name what else it does not read, so the sentence is true again once they do. The rule for a link is TLS-193, which waits for the owner.
+- 2026-12-30, orchestrator: assignee set to 'coder-109' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

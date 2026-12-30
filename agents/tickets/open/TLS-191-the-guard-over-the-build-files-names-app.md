@@ -3,7 +3,7 @@ id: TLS-191
 team: tools
 owner_team: engineering
 title: The guard over the build files names `app/makefile` too
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the writer and the rev
 evidence: the writer and the reviewer of the documents of TLS-141, Dec 30, at `8601cd6a`: the guard `gate-inputs` in `agents/config/test-routing.yaml` holds `GNUmakefile`, `makefile`, `Makefile`, `app/GNUmakefile` and `app/Makefile`, and not `app/makefile`; the root `Makefile` runs `$(MAKE) -C app`, and GNU make reads `GNUmakefile`, `makefile` and `Makefile` in that order; the opening text of `agents/orchestrator/pre_push.py` still says "the two Makefiles"
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/pre_push.py
-assignee: -
+assignee: coder-108
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_routing.py agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -49,3 +49,5 @@ Every name GNU make reads in the two folders the build uses is guarded: three na
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-z.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix that completes TLS-141, which the owner's answer O22 covers: the list of names the orchestrator gave that ticket was one short. It adds one spelling of a build file to a guard that exists and makes no new kind of rule; it loosens nothing. Approved under CLAUDE.md (tool fixes are built without asking) and reported to the owner in the questions page, point 26, as outside the set that was put before them, with the note that it asks a second party's word of a push that adds that file. Its paths name no frozen surface of the audit (no game source: `app/makefile` is named in a table, and no such file is made). It waits for TLS-138, which holds the table now
 - 2026-12-30, orchestrator: From QA of batch C (qa-release, at 8f013533), added before the build: the opening text of agents/orchestrator/pre_push.py, lines 32 and 33, lists the guards ('Guarded:') without the guard 'approvals' that TLS-141 added, and says 'the two Makefiles'. Both are this ticket's: the text names every guard the table holds (read them from agents/config/test-routing.yaml at the time of the build; do not copy a list from this line) and the build files as the table names them. Nothing but the opening text changes in pre_push.py.
+- 2026-12-30, orchestrator: assignee set to 'coder-108' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
