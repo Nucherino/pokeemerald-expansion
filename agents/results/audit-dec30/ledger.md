@@ -390,9 +390,9 @@ million weighted tokens):
 
 ## 9. Blocked, and what unblocks it
 
-What waits for the owner's decision, each point with three options, is in `owner-questions.md` beside this file
-(written at 10:17 UTC; a point leaves it when it is answered). The rows below are what is blocked for another
-reason, or was.
+What waits for the owner's decision, each point with three options, is in `owner-questions-2.md` beside this
+file: the whole list as it stands. (`owner-questions.md`, written at 10:17 UTC, stays as the second landing put
+it on `dev`: the log, 12:56.) The rows below are what is blocked for another reason, or was.
 
 | What | Why | What unblocks it |
 |---|---|---|

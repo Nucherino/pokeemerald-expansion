@@ -19,8 +19,8 @@ the seat probe (ended) and those five machines. No player and no simulator job h
   art leads' audits) and `audit/groups.json` (documentation, QA and release, the orchestrator itself and the
   caretakers), each with its verifiers' verdicts, and `probe/` (the seat probe's result). Its tickets are TLS-107
   to TLS-190 and DOC-007 to DOC-029 (`agents/tickets/BOARD.md`; the closed ones are in
-  `agents/tickets/CLOSED.md`). What waits for the owner is in `owner-questions.md` there: thirty points, each with
-  three options.
+  `agents/tickets/CLOSED.md`). What waits for the owner is in `owner-questions-2.md` there: thirty points, each
+  with three options (`owner-questions.md` is the same list as the second landing stored it).
 - **What is true now that was not.** GitHub refuses the deletion of `master` and `dev` and every push to them that
   is not a fast-forward (a ruleset the owner made on Dec 30; TLS-118). On the audit's branch: the owner's table of
   seats is in force (TLS-109), and the one probe the owner approved showed each of the 25 seats served as the
@@ -174,7 +174,7 @@ the seat probe (ended) and those five machines. No player and no simulator job h
   that is left is far smaller than what is left to that line [an estimate: the open tickets at about 2 million
   each, two landings and the report].
 - **Waiting for the owner** (none of it stops the work above): a third reading of the week's usage in a few hours
-  (the owner's word); and the thirty points of `agents/results/audit-dec30/owner-questions.md`, each with three
+  (the owner's word); and the thirty points of `agents/results/audit-dec30/owner-questions-2.md`, each with three
   options: the fourteen tickets that need a yes (TLS-130, TLS-131, TLS-132, TLS-136, TLS-156 to TLS-160, TLS-172,
   TLS-180, TLS-181, DOC-024, DOC-025), what the three leads and the four groups ask (`audit/leads.json` and
   `audit/groups.json`, `for_the_owner`), what the owner should know about how the audit was run, the hook's line
