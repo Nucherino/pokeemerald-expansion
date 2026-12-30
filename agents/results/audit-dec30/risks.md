@@ -7,8 +7,10 @@ verifier that neither built nor audited it. Their full results: `audit/engineeri
 How to read a row. **Status** is what the auditor showed and the verifier confirmed at that commit: `open`,
 `partly held` or `held`. **Held today by** and **Gap** describe that commit too, the repository before this
 audit's tickets: where a ticket has closed a gap since, the gap's row still says what was read then, and
-**Since** says what changed. **Since** is what this audit's tickets changed afterwards, on the audit's branch
-(none of it is on `dev` or `master` yet), with the time it was written; a ticket called complete there was built,
+**Since** says what changed. **Since** is what this audit's tickets changed afterwards, on the audit's branch,
+with the time it was written. Since the first landing (Dec 30, 11:29 UTC) `dev` holds what was merged up to
+`1d7ffb0a`, so every ticket a **Since** row written before 09:00 UTC calls complete is on `dev`; what closed
+later comes with the next landings, and none of it is on `master` yet. A ticket called complete there was built,
 reviewed by an agent that did not build it and found ready by QA. **Tickets** gives each ticket's state when
 **Since** was last written. **Likelihood** is the auditor's. **Owner** says whether closing it needs the owner's decision.
 **Disposition** is what this audit does about it: `built` (a ticket of this audit closes or narrows it),

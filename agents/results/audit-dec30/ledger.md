@@ -176,11 +176,13 @@ reviewed and checked each, as it happens.
 | DOC-019 | The balance brief sends a simulation through the queue, as the teams' guide says | doc-keeper-29 | code-reviewer: accept | ready | complete |
 | DOC-020 | Animation proposals get the cheap checks before the owner's pick | doc-keeper-30 | code-reviewer: accept | ready | complete |
 | DOC-021 | A page is listed when a file it names changed after it | coder-53 | code-reviewer: accept | ready | complete |
-| DOC-022 | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | doc-keeper-39 | code-reviewer |  | review |
+| DOC-022 | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | doc-keeper-48 | code-reviewer: accept | ready | complete |
 | DOC-023 | The teams' guide and the lead's role file say that a lead starts no simulator run | doc-keeper-35 | code-reviewer: accept | ready | complete |
 | DOC-024 | Who may start a simulation by hand: the commands document says one thing and the queue another |  |  |  | proposed |
 | DOC-025 | Who builds an animation proposal before the owner picks, and where |  |  |  | proposed |
 | DOC-026 | The list of pages a change touches takes a path written from inside `app/` |  |  |  | approved |
+| DOC-027 | The reviewer's role file names the verdicts the ticket tool takes | doc-keeper-49 |  |  | implementing |
+| DOC-028 | Three sentences about the settings check say what the check does | doc-keeper-49 |  |  | implementing |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -209,13 +211,13 @@ reviewed and checked each, as it happens.
 | TLS-132 | One game has a bound, and a second launcher does not pay for the same games |  |  |  | proposed |
 | TLS-133 | A replaced machine does not overwrite saved games, and a backup that fails is seen |  |  |  | proposed |
 | TLS-134 | A round's collection does not call junk comparable | coder-51 | code-reviewer: accept | ready | complete |
-| TLS-135 | The settings check sees a model wherever one can be set | coder-61 |  |  | implementing |
+| TLS-135 | The settings check sees a model wherever one can be set | coder-61 | code-reviewer: accept | ready | complete |
 | TLS-136 | The simulator's worker gives up after failures in a row |  |  |  | proposed |
-| TLS-137 | A job for players or the simulator names a commit that dev holds | coder-59 |  |  | implementing |
+| TLS-137 | A job for players or the simulator names a commit that dev holds | coder-78 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-138 | A ticket or queue change asks for seconds of checks, not a minute |  |  |  | approved |
 | TLS-139 | The ticket tests judge the real tickets by the day the tests were written | coder-4 | code-reviewer: accept | ready | complete |
 | TLS-140 | The guards catch every form in which a check's command names a script | coder-45 | code-reviewer: accept | ready | complete |
-| TLS-141 | A change to what approves a paid job needs a second party's word | coder-65 |  |  | implementing |
+| TLS-141 | A change to what approves a paid job needs a second party's word | coder-65 | code-reviewer (Log; not merged) |  | implementing |
 | TLS-142 | The seat probe is a script, and the probe the owner approved is run with it | coder-9 | code-reviewer: accept | ready | complete |
 | TLS-143 | A result file that is not the machine's is a fault of the round |  |  |  | approved |
 | TLS-144 | The engineer's reference tables are written from the files that hold the facts | coder-21 | code-reviewer: accept | ready | complete |
@@ -226,10 +228,10 @@ reviewed and checked each, as it happens.
 | TLS-149 | The job runner says what happened when starts collide or a record cannot be written |  |  |  | approved |
 | TLS-150 | A planned simulation can be queued: the planner's lines become jobs the queue accepts | coder-47 | code-reviewer: accept | ready | complete |
 | TLS-151 | A top-up as a queue job fights only what is new |  |  |  | approved |
-| TLS-152 | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side |  |  |  | approved |
+| TLS-152 | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | coder-73 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-153 | The check of the sets says that the build is missing |  |  |  | approved |
 | TLS-154 | A round's token rows are collected from every machine |  |  |  | approved |
-| TLS-155 | The digest lists the first-hand answers |  |  |  | approved |
+| TLS-155 | The digest lists the first-hand answers | coder-75 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-156 | A game can start from a saved game at a Badge |  |  |  | proposed |
 | TLS-157 | A fleet job can end its games at a Badge |  |  |  | proposed |
 | TLS-158 | The interviewer asks a player that reads the game as text nothing about looks |  |  |  | proposed |
@@ -239,24 +241,31 @@ reviewed and checked each, as it happens.
 | TLS-162 | An animation sheet keeps the picture from before the change |  |  |  | approved |
 | TLS-163 | The move animations the hack changed are played by a standing check |  |  |  | proposed |
 | TLS-164 | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | coder-27 | code-reviewer: accept | ready | complete |
-| TLS-165 | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | coder-67 |  |  | implementing |
+| TLS-165 | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | coder-79 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-166 | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way |  |  |  | approved |
-| TLS-167 | The workflow's test reads a line as GitHub would, whatever spaces it starts with | coder-57 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-167 | The workflow's test reads a line as GitHub would, whatever spaces it starts with | coder-57 | code-reviewer: accept | ready | complete |
 | TLS-168 | The cost count takes each message once, also when an agent was asked again | coder-39 | code-reviewer: accept | ready | complete |
 | TLS-169 | The check machines' script reads a later record of the same name | coder-41 | code-reviewer: accept | ready | complete |
 | TLS-170 | The seat probe's check refuses four made-up answers that pass today | coder-52 | code-reviewer: accept | ready | complete |
-| TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | coder-63 |  |  | implementing |
+| TLS-171 | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | coder-63 | code-reviewer: accept | ready | complete |
 | TLS-172 | QA before a ticket closes: asked for by the tool, or left to the orchestrator |  |  |  | proposed |
 | TLS-173 | The lock script's message for a damaged file says what can be checked |  |  |  | approved |
 | TLS-174 | A change to a file the settings check scans asks for the settings check |  |  |  | approved |
 | TLS-175 | The settings check reads a committed local settings file too |  |  |  | approved |
-| TLS-176 | The gate's line about the hook holds in three more cases |  |  |  | approved |
+| TLS-176 | The gate's line about the hook holds in three more cases | coder-71 | code-reviewer (Log; not merged): accept |  | implementing |
 | TLS-177 | The check machines' script sorts the gate's reasons without reading their wording |  |  |  | approved |
 | TLS-178 | The seat probe counts a message once, and the cost script's opening text says what a row is |  |  |  | approved |
 | TLS-179 | The ticket tool refuses a yes that would leave a ticket stuck |  |  |  | approved |
 | TLS-180 | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back |  |  |  | proposed |
 | TLS-181 | The seats that only read are given a list of tools, and it is shown that each still does its work |  |  |  | proposed |
-| TLS-182 | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line |  |  |  | approved |
+| TLS-182 | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | coder-69 | code-reviewer (Log; not merged) |  | implementing |
+| TLS-183 | The evidence check: the edges its reviewers left open |  |  |  | approved |
+| TLS-184 | A file named like a standard module cannot stand beside the gate's scripts unnoticed |  |  |  | proposed |
+| TLS-185 | The guard over what approves a paid job also names the scripts that start players |  |  |  | proposed |
+| TLS-186 | A job's record names the commit whose files its command read |  |  |  | approved |
+| TLS-187 | The workflow's test says where its two readers still differ |  |  |  | approved |
+| TLS-188 | The settings check sees a model in a command or a skill file, and a second effort in a launcher |  |  |  | approved |
+| TLS-189 | The page of the gate's checks names a guarded file that is not there without saying it exists | coder-80 |  |  | implementing |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -305,6 +314,7 @@ the week (about 405M of this count by the first reading alone; about 660M since 
 | 10:26 | 55.63M (51.13M and 4.50M for the one-hour cache counted at 2) | 107.22M (248 agents, each message once: QA 28.95M, reviewers 25.32M, writers of documents 23.95M, coders and fixers 23.51M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders, one writer and one QA agent still running) | 0 (none started). The seat probe's one cloud session: 1.61M | 164.46M [V] | 7.96M in the 14 minutes since the row above, 0.56M a minute: three coders, two writers, two QA agents and their reviewers worked at once. The next mark (300M) is 135.54M away |
 | 10:38 | 57.32M (52.66M and 4.67M for the one-hour cache counted at 2) | 110.11M (254 agents, each message once: QA 29.60M, reviewers 25.66M, coders and fixers 25.22M, writers of documents 24.14M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders and two fixers still running) | 0 (none started). The seat probe's one cloud session: 1.61M | 169.05M [V] | 4.59M in the 12 minutes since the row above, 0.38M a minute. The next mark (300M) is 130.95M away |
 | 11:11 | 62.22M (57.17M and 5.05M for the one-hour cache counted at 2) | 116.77M (276 agents, each message once: QA 30.35M, coders and fixers 27.68M, reviewers 27.68M, writers of documents 25.58M, senior coders 3.14M, leads 2.14M, helpers 0.20M; two coders, two writers and two reviewers still running) | 0 (none started). The seat probe's one cloud session: 1.61M | 180.60M [V] | 11.55M in the 33 minutes since the row above, 0.35M a minute. The next mark (300M) is 119.40M away |
+| 11:46 | 67.03M (61.64M and 5.38M for the one-hour cache counted at 2) | 122.16M (291 agents, each message once: QA 31.69M, coders and fixers 30.04M, reviewers 28.88M, writers of documents 26.06M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders and one writer still running) | Check machine 1 runs since 11:37 (the owner's O19; a caretaker seat, script only); its cost comes with its result. The seat probe's one cloud session: 1.61M | 190.79M [V] without check machine 1 | 10.19M in the 35 minutes since the row above, 0.29M a minute. The next mark (300M) is 109.21M away. The week's restart is read from the check machine's own session record (`rate_limit_info.resetsAt`, a seven-day limit): Dec 31, 19:00 UTC [V], the moment the plan had as [U] |
 
 The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.62M at that second (each message once, the one-hour cache at
@@ -372,6 +382,7 @@ million weighted tokens):
 | 09:54 | 40 (and TLS-145, TLS-168, TLS-169, DOC-019, DOC-020: each built or written by one agent, read by a reviewer that did neither, and found ready by QA on the merged state; TLS-169 is closed with its third acceptance line open, which is TLS-177). Built and accepted by their reviewers but not counted: TLS-140, TLS-122, TLS-150 (not merged, no QA yet) | 108: the 95, and 13 that a reviewer or QA found in built or merged work and that a second agent confirmed, by accepting the fix or by finding the same on its own. In the second wave, 7: the cost document called a transcript's row an agent's (reviewer; the writer's text accepted by a second reviewer); passages of four guides and of one of the student's pages were made false by TLS-145 (reviewer; the same); TLS-169's third acceptance line is not met (reviewer; a second reviewer and QA, each by runs: TLS-177); one sentence of its script's opening text was untrue of a try that wrote no record (reviewer; fixed, confirmed); the paragraph on a failed part named only the unnumbered file (the second reviewer; the writer's text accepted by the documents' reviewer); the sentence that a record taken out "counts again at once" is wrong for a committed record (the documents' reviewer; QA by a run: TLS-177); the ticket tool's own first lines, the commands page and two guides leave out what TLS-145 changed (the documents' reviewer; QA: TLS-179). In the two briefs, 5: for DOC-019 two (the brief gave the planner's lines as if the queue took them as printed; it still named two scripts that start the simulator outside the queue), for DOC-020 three (its first review's two must-fix points, and the three later corrections taken as one), each fixed by another writer and confirmed by another reviewer. And 1: a fourth test that depends on what else runs on the machine, seen by three agents and traced by QA (TLS-127). Not counted: QA's two points on the animation brief (DOC-025: nobody else has confirmed them), the queue reviewer's point on `add` (TLS-182: the same), and the six corrections of these records after the readers' third look (not read again) | 150.86M | 0.98 (148 / 150.86); changes alone: 0.27 |
 | 10:26 | 43 (and TLS-140, TLS-122, TLS-150: each built by one coder, read by a reviewer that did not build it, its documents by a writer and another reviewer, and found ready by a QA agent new to them on the merged state `7909f130`). Merged and in review but not counted: TLS-134, TLS-170, DOC-021, DOC-023 (QA reads them) | 118: the 108, and 10 more that one agent found and a second confirmed. In the queue, 3: `add` still fails after an entry whose command is no list is withdrawn (the first reviewer; the documents' reviewer by a run of its own), and a damaged history and a line break in a reason end badly (the first reviewer; QA by runs): all three are TLS-182. In the simulator jobs' script, 2: the sentence on "the same fights once" is too wide (the second reviewer; the documents' reviewer by a run: TLS-151), and the queue's own text still calls a job's key an experiment hash (the writer; the documents' reviewer: TLS-148). In the documents list, 4: a name at the root hides a file beside the page, an empty base ends with 0, two rules had no test, and a page that names only a top folder was listed for every change (the first reviewer; fixed by another coder with a test for each, confirmed by a second reviewer). In the pool machine's brief, 1: a detached checkout cannot be pushed as the later steps ask (the first reviewer, by a run in a made-up repository; the fixer and the second reviewer). Not counted, because nobody else has confirmed them yet: QA's two points on TLS-140 (one sentence of the student's lesson 2; three more file names for the new guard), the second reviewer's points on the pool machine's brief, the reviewers' points on the seat probe and on a round's collection, and the orchestrator's own corrections of its records | 164.46M | 0.98 (161 / 164.46); changes alone: 0.26 |
 | 10:38 | 47 (and TLS-134, TLS-170, DOC-021, DOC-023: each built or written by one agent, read by a reviewer that did neither, its documents by a writer and another reviewer, and found ready by a QA agent new to them on the merged state `7432f6ae`). Merged and accepted but not counted: DOC-022 (no QA yet). Accepted by its reviewer, not merged: TLS-167 | 123: the 118, and 5 more that one agent found and a second confirmed. In the pool machine's brief, 4: the record of a job without a round never reached the origin (the second reviewer by a run in made-up repositories; the third writer and the third reviewer by runs of their own), a sentence said the job runner refuses a players job where the play line does (the second reviewer from the code; the third writer and reviewer), a commit was asked for with no identity set (the second reviewer; the third writer's run: git refused), and the listing by `--stat` cuts long paths (the third reviewer by a run; the fourth writer and the fourth reviewer by runs). In the seat probe's section, 1: the sentence that every answer counts is too wide (the documents' reviewer; QA). Not counted, because nobody else has confirmed them yet: QA's gap in the list of pages a change touches (the orchestrator read the function and filed DOC-026; that reading is its own), QA's notes on a round's collection and on the seat probe, QA's two points on TLS-140, and the orchestrator's corrections of its own records | 169.05M | 1.01 (170 / 169.05); changes alone: 0.28 |
+| 11:46 | 51 (and TLS-167, TLS-135, TLS-171, DOC-022: each built or written by one agent, read by a reviewer that did neither, its documents by a writer and another reviewer, and found ready by QA on the merged state: one QA agent new to the three tool fixes at `c05b689b`; for DOC-022 the QA agent that had said not ready, by playing the corrected brief again). Built and accepted by their reviewers but not counted: TLS-165, TLS-182, TLS-137 (on an integration branch, their documents are being written), TLS-155, TLS-152 and TLS-176 (accepted; one more round asked for the last two), TLS-141 (accepted; waits for TLS-189) | 129: the 123, and 6 more that one agent found and a second confirmed. In the pool machine's brief, 3: a session's branch cut from `dev` at or after the queue's commit was stopped by the brief's own listing although the job runner accepts it (QA, by playing the brief; two reviewers and the same QA on the rewritten brief); the words "in documents" said more than the comparison does (the reviewer of the rewrite, by a run in a made-up repository; another writer and reviewer); for a job of the kind `script-check` the compared list does not hold everything the command reads, so its record could name a commit whose files were not read (QA, by replaying the comparison; the orchestrator read the kind's commands and the list: TLS-186). In the evidence check, 1: its advice `git fetch origin dev` creates no `origin/dev` in a clone of one branch (the third round's builder and reviewer; the orchestrator and the last round's reviewer, each by runs in made-up clones). In the settings check's documents, 1: "the two folders of tests" names more than the script leaves out (QA by probes; the orchestrator read the script's list: DOC-028). In the workflow's test, 1: its two readers still differ on two shapes (the reviewer; QA by runs with and without PyYAML: TLS-187). Not counted, because nobody else has confirmed them yet: that TLS-141's table makes the documents check fail on the page written anew (the orchestrator's run: TLS-189), QA's two places the settings check does not look (TLS-188), the reviewers' points on TLS-152 and TLS-176 that the rounds now asked are to settle, and QA's reading of the guards for the second landing, which counts when that landing is on `dev` | 190.79M | 0.94 (180 / 190.79); changes alone: 0.27. The measure fell in these 68 minutes: 21.7M were spent, four changes closed and six findings were confirmed, while seven more changes stand accepted by their reviewers and wait for documents, a round or QA |
 
 ## 9. Blocked, and what unblocks it
 
@@ -879,3 +890,73 @@ Times are UTC, Dec 30.
   each; each round cost a builder and a reviewer instead. The fourth (a fix round for a page that is generated at
   the merge) is a gap in the workflow's script: a verdict "fix" whose only points lie outside the ticket's paths
   should come back to the orchestrator, not start a coder.
+- 11:15 to 11:19: DOC-022's last sentence is accepted by its reviewer (`d82eee05`). TLS-152 goes to a builder.
+  The second landing's candidate is cut: the local branch `t/land-2` at `a28f6a81`. It holds the second and third
+  waves; it does not hold DOC-022, TLS-137 or the batch on `t/w3c`. `f069d0f8`, which QA read for the guards, is
+  an ancestor, and no guarded file differs between the two.
+- 11:19 to 11:21: the batch of `t/w3c` goes onto the audit's branch, one commit a ticket with code, documents and
+  the pages a script writes: TLS-167 as `72fd07f1`, TLS-135 as `eebcf072`, TLS-171 as `7a8f0f60`. DOC-022's two
+  briefs go on again as `625ec4aa`, byte for byte the reviewed ones. After each: `reference.py --check` 0 differ,
+  the ticket's tests pass, and each file under the ticket's paths is the same as the reviewed one (`cmp`). From
+  `7a8f0f60` on the ticket tool writes a verdict in a fixed form that names its commit, and a move to `review` or
+  `complete` rests on it; the four tickets are the first to use it (`c05b689b`).
+- 11:22: QA starts on the merged state: one agent new to them for the three tool fixes, in its own checkout at
+  `c05b689b`; for DOC-022 the QA agent that had said not ready is asked to play the brief again.
+- 11:24: three reviews are recorded. TLS-165's last round (`20740309`) is accepted: the advised command works in
+  clones of one branch, with a damaged ref and shallow. TLS-141's second review and TLS-182's first each say
+  "fix" for points that all lie outside the ticket's paths (a page a script writes, documents). For TLS-182 the
+  workflow started a coder on that verdict by itself; the orchestrator stopped that run before it changed
+  anything and changed the workflow's script: a reviewer now marks each finding as inside or outside the
+  ticket's paths, and only one inside starts a coder. TLS-176 and TLS-155 go to builders.
+- 11:28: **the first landing's checks have ended: 19 of 19 passed for `1d7ffb0a`.** The story check took 6,923
+  seconds (115 minutes) beside the other work on this machine; alone it took about 93. The gate still asked for
+  the three guards QA had read (`gate`, `check-scripts`, `test-folders`); QA's three sentences, given for
+  `1d7ffb0a`, are recorded as the second party's words (11:28:58).
+- 11:29: **the first landing is on `dev`**: `d5928b57..ea2b242d`, a fast-forward, through the hook's gate
+  (`ea2b242d` adds only the 22 records to `1d7ffb0a`). `master` is not pushed and stays at `d5928b57`. `dev` is
+  merged back into the audit's branch (`640f3ec5`); the evidence check there: 0 changed or missing against the
+  new `dev`.
+- 11:30: QA of DOC-022: READY for `625ec4aa`. Its first finding is gone (a branch that holds the queue's commit
+  goes on, and the replayed comparison returns 0; a differing source returns 1). One follow-up, TLS-186: for a
+  job of the kind `script-check` the job runner's list does not hold everything the command reads (`docs/`,
+  `.claude/`, the tickets), so on a session's branch that is ahead there the job would check the branch's files
+  and its record would name the job's commit. The orchestrator read the kind's commands and the list: it holds.
+  No such job has been given to a slot, and none is before TLS-186 is complete. DOC-022 is closed. DOC-027 (the
+  reviewer's role file names the verdict words the tool takes) is filed and approved with it.
+- 11:31 to 11:36: the second landing, steps 1 to 3 of `docs/WORKFLOWS.md`. The candidate is built through the
+  gate in the worktree the first landing used (the ROM's sha1 is `015f9ed3b7...`, as before; record committed as
+  `070b6d7f`). In a checkout of `dev`: `gate_parts.py plan story 5` writes five jobs of the kind `gate-part`,
+  each with the owner's yes of Dec 30 (O19) copied; `scheduler.py add` and `plan` give them slots 1 to 5. The
+  queue's commit (`899e12a2`) needs five checks; all pass (the orchestrator's tests in 233 seconds), and it goes
+  to `dev` with its records (`ea2b242d..381c8c0d`, 11:36:18). `dev` is merged into the candidate: the merge
+  commit `50fe7d8f` is the one that is checked. It is merged into the audit's branch (`c353e37e`), which is
+  pushed, so that a machine can fetch it. From here to the landing's push `dev` takes no commit.
+- 11:37: **check machine 1 is started** (O19, O24): one cloud session on the caretaker seat, with the brief
+  `agents/orchestrator/CHECKER.md` as `50fe7d8f` holds it and its words (slot 1, the job
+  `story-1-of-5-a28f6a81-ea2b242d`). The other four are not started. Here, in the candidate's checkout:
+  `pre_push.py --base ea2b242d... --without story`, every other check the landing needs (started 11:37:54). At
+  11:40 the machine's session says its job is running; its week's limit restarts on Dec 31 at 19:00 UTC, read
+  from the session's own record.
+- 11:40: QA of the three tool fixes: each READY (TLS-167 at `72fd07f1`, TLS-135 at `eebcf072`, TLS-171 at
+  `7a8f0f60`), with nothing to fix and an answer for each guarded file: no changed line loosens a check, no
+  existing test line was removed. The three are closed. Its notes are tickets: TLS-187 (the workflow test's two
+  readers still differ on two shapes), DOC-028 (three sentences about the settings check that are not exact),
+  TLS-188 (two places the settings check does not look); all approved, none adds a rule. QA's evidence check
+  ended with 1 in its checkout because `dev` had moved during its run; on the audit's branch after the merge of
+  `dev` it finds nothing.
+- 11:40: TLS-152 is built (`08cbe1ee`) and accepted by its reviewer, with three points it would fix and two
+  questions. Decided: a settings file that names another ROM than the job's record makes the round not shown
+  comparable; two jobs of one setting on one ROM with different configurations stay a gap that changes no exit
+  code. One more round is asked (coder-74).
+- 11:42: **found at the integration: TLS-141 cannot land as it is.** With its table and the page
+  `push-gate-checks.md` written anew, the documents check ends with 1: the page names `app/GNUmakefile`, one of
+  the three guarded names that no file has. Neither reviewer could see it, because the page is written at the
+  merge. The table is right; the script that writes the page has to mark such a name. That is TLS-189 (approved,
+  given to coder-80). The integration branch `t/w3d` holds the other three of the batch (TLS-165 `96f2765b`,
+  TLS-182 `7e884712`, TLS-137 `6ddd8e8d`), each file as reviewed; a writer (doc-keeper-49) writes their
+  documents and DOC-027's and DOC-028's.
+- 11:45: TLS-176 (`f574f3ba`) and TLS-155 (`9a73e44a`) are each accepted by their reviewer; the reviewer of
+  TLS-155 counted round 4's answers with a script of its own (959 answers, 276 marked as second-hand). For
+  TLS-176 one more round is asked (coder-72): `--gate`, which the hook itself runs, prints no line about the
+  hook, and a line that cannot be written changes no exit code. The words "every way out of main" in that ticket
+  were the orchestrator's own and too wide: a fifth round this morning for its own wording.

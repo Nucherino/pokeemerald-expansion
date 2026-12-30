@@ -1,7 +1,8 @@
 # The audit of Dec 30: every test, as it was run
 
 One row a test. Times are UTC on Dec 30, 2026. Labels as in the ledger: [V] run or read in this session, [E]
-estimated, [U] not verified. Nothing here started a player, a simulator job, a cloud machine or a paid run.
+estimated, [U] not verified. Nothing here started a player, a simulator job or a paid run, with two exceptions on
+the owner's yes of Dec 30: the seat probe (section 3, TLS-142) and check machine 1 (section 1a).
 
 - **Where**: M = the session's cloud machine (4 cores, Linux). "busy" = while the baseline story check ran on it
   with four emulators (03:12 to its end); "idle" = nothing else running.
@@ -45,6 +46,62 @@ alone took 5,569 s (93 minutes): 6,948 s, 116 minutes, for all nineteen [V, summ
 check ran beside the tests of up to four coders and reviewers; on an idle machine it may be faster [U: not
 measured idle]. Its four batches of types ended at 03:29, 03:52, 04:13 and 04:33, and the last two types at 04:44
 [V, from the times of its sheets]: about 20 minutes for four types at once.
+
+## 1a. The gate's checks at the landings on `dev`
+
+Ticket: DOC-008 (the orchestrator's own work: the landings). Run by `agents/orchestrator/pre_push.py`, which
+writes each record; the gate reads them again at the push. Reviewer: the gate judges each run by its table, and
+a QA agent read every guarded file of the change before it gave the guards' words (the ledger's log, 08:22 and
+11:28). QA: the final QA of the audit reads these records (not done yet).
+
+**The first landing: all 19 checks at `1d7ffb0a`** (a clean worktree of its own; the ROM's sha1 `015f9ed3…`, as
+stored). "busy" here: builders', reviewers' and QA agents' tests ran on the same machine throughout.
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, busy | 09:01:37, 09:01:37 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, busy | 09:01:37, 09:01:39 | none (a script) | **passed**, exit 0, 2.2 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, busy | 09:01:39, 09:01:40 | none (a script) | **passed**, exit 0, 0.1 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 09:01:40, 09:01:40 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 09:01:40, 09:04:19 | none (a script) | **passed**, exit 0, 159.5 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/orchestrator-tests.json` | none |
+| S-TOOLS | `tools`: `python3 tests/tools_check.py` | M, busy | 09:04:19, 09:04:54 | none (a script) | **passed**, exit 0, 34.1 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/tools.json` | none |
+| S-SIM | `sets`: `python3 agents/sim/check_sets.py` | M, busy | 09:04:54, 09:04:54 | none (a script) | **passed**, exit 0, 0.3 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/sets.json` | none |
+| S-SIM | `sim-tests`: `python3 -m unittest discover -s agents/sim/tests` | M, busy | 09:04:54, 09:04:55 | none (a script) | **passed**, exit 0, 0.5 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/sim-tests.json` | none |
+| S-CAL | `calibration-tests`: `python3 -m unittest discover -s agents/sim/calibration/tests` | M, busy | 09:04:55, 09:04:57 | none (a script) | **passed**, exit 0, 1.9 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/calibration-tests.json` | none |
+| S-CAL | `calibration-check`: `python3 agents/sim/calibration/check.py` | M, busy | 09:04:57, 09:05:44 | none (a script) | **passed**, exit 0, 47.0 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/calibration-check.json` | none |
+| S-GAME | `build`: `make -j4` | M, busy | 09:05:44, 09:05:45 | none (a script) | **passed**, exit 0, 1.4 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/build.json` | none |
+| S-UNIT | `unit-tests`: `make check -j4` | M, busy | 09:05:45, 09:19:22 | none (a script) | **passed**, exit 0, 816.5 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/unit-tests.json` | none |
+| S-GAME | `palettes`: `python3 app/dev_scripts/monotype_rich_palettes.py --check` | M, busy | 09:19:22, 09:19:27 | none (a script) | **passed**, exit 0, 5.1 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/palettes.json` | none |
+| S-PLAY | `smoke`: `uv run tests/play/smoke.py -j 4` | M, busy | 09:19:27, 09:20:28 | none (a script) | **passed**, exit 0, 60.7 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/smoke.json` | none |
+| S-MCP | `server`: `uv run tests/play/check_server.py` | M, busy | 09:20:28, 09:21:16 | none (a script) | **passed**, exit 0, 48.0 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/server.json` | none |
+| S-MCP | `play-tools`: `uv run tests/play/check_play.py` | M, busy | 09:21:16, 09:31:54 | none (a script) | **passed**, exit 0, 638.0 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/play-tools.json` | none |
+| S-PLAY | `harness`: `uv run tests/play/check_harness.py` | M, busy | 09:31:54, 09:32:05 | none (a script) | **passed**, exit 0, 10.2 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/harness.json` | none |
+| S-PLAY | `double-ko`: `uv run tests/play/check_double_ko.py` | M, busy | 09:32:05, 09:32:31 | none (a script) | **passed**, exit 0, 26.6 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/double-ko.json` | none |
+| S-PLAY | `story`: `uv run tests/play/story_check.py -j 4` | M, busy | 09:32:31, 11:27:55 | none (a script) | **passed**, exit 0, 6923.2 s | `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/story.json` | none |
+
+All nineteen passed [V, from the records]; `pre_push.py` ended at 11:28:15 with "19 of 19 checks passed". The
+story check took 6,923 s (115 minutes) beside the agents' tests, against 5,569 s (93 minutes) at the baseline:
+a quarter longer under load. The orchestrator's tests, which had failed in QA's runs beside the emulators
+(section 4), passed here: they ran from 09:01 to 09:04, before the play checks started. The three guards'
+words (`gate`, `check-scripts`, `test-folders`) were recorded for the same commit at 11:28:57 and 11:28:58, by
+`qa-release`. The push: 11:29:26, `d5928b57..ea2b242d`, a fast-forward through the hook.
+
+**The second landing, so far.** The candidate's build through the gate (`a28f6a81`, in the same worktree) and
+the five checks the queue's commit needs (`899e12a2`, in a checkout of `dev`):
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-GAME | `build`: `make -j4` | M, busy | 11:31:08, 11:31:10 | none (a script) | **passed**, exit 0, 1.9 s | `agents/results/checks/a28f6a81d31a917739e5ffc763330857271247e2/build.json` | none |
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, busy | 11:31:58, 11:31:59 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/899e12a2ad32557b402afff93fd2bf496115cdf3/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, busy | 11:31:59, 11:32:01 | none (a script) | **passed**, exit 0, 2.5 s | `agents/results/checks/899e12a2ad32557b402afff93fd2bf496115cdf3/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, busy | 11:32:01, 11:32:01 | none (a script) | **passed**, exit 0, 0.1 s | `agents/results/checks/899e12a2ad32557b402afff93fd2bf496115cdf3/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 11:32:01, 11:32:02 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/899e12a2ad32557b402afff93fd2bf496115cdf3/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 11:32:02, 11:35:55 | none (a script) | **passed**, exit 0, 233.3 s | `agents/results/checks/899e12a2ad32557b402afff93fd2bf496115cdf3/orchestrator-tests.json` | none |
+
+The queue's commit went to `dev` at 11:36:18 (`ea2b242d..381c8c0d`). Check machine 1 (one cloud session on the
+caretaker seat; its job is part 1 of 5 of the story check for the merge commit `50fe7d8f`) was started at
+11:37:43; the other eighteen checks for that commit run on this machine since 11:37:54. Their rows follow
+when they have ended.
 
 ## 2. The audit's inspections (no file changed)
 
@@ -141,8 +198,8 @@ for a fix, the Log shows what followed it.
 
 | Team | Test | Why not | What it needs |
 |---|---|---|---|
-| G-CARE, S-CLOUD | one check machine with one part of the story check | the split check is built, reviewed and found ready by QA (TLS-112, TLS-113 and TLS-114 are complete), but it is not on `dev` yet, which is the owner's condition (O19) | the first landing on `dev` |
-| S-SIM | one simulator job on a machine | not asked of the owner yet (O12: each step on its own yes, in order) | the first two steps passed (the seat probe has; the check machine has not run); then the owner's exact yes |
+| G-CARE, S-CLOUD | check machines 2 to 5 | machine 1 runs its one part since 11:37 (section 1a); the other four start only when its record has passed on the same ROM and it has started nothing but its job (O19, O24) | machine 1's result |
+| S-SIM | one simulator job on a machine | not asked of the owner yet (O12: each step on its own yes, in order) | the first two steps passed (the seat probe has; the check machine runs); then the owner's exact yes |
 | G-PX, S-PLAYERS | a player | closed (O12, O16) | all three steps before it; the owner's word for a round |
 | S-CI | the workflow on GitHub | GitHub's checks are off since Dec 25; turning them on is the owner's | the owner |
 | S-REL, L-REL | `make release` | it builds another ROM while the story check runs (rule 2), and a release is the owner's | an idle machine; no release is planned in this audit |
