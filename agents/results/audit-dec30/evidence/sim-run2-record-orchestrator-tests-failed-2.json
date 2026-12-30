@@ -1,0 +1,36 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "3c1c507b99382507b31443077e4aa508edaad8b0",
+ "state": "failed",
+ "why": "exit code 1",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 1,
+ "started": "2026-12-30T23:08:24Z",
+ "ended": "2026-12-30T23:15:54Z",
+ "seconds": 449.6,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [],
+ "last_lines": [
+  "........................................................................................................................................................................................................................................................................F...................................",
+  "======================================================================",
+  "FAIL: test_the_commands_exit_code_and_the_lock_while_it_runs (test_locks.Run.test_the_commands_exit_code_and_the_lock_while_it_runs)",
+  "----------------------------------------------------------------------",
+  "Traceback (most recent call last):",
+  "  File \"/home/user/wt/land-1/agents/orchestrator/tests/test_locks.py\", line 375, in test_the_commands_exit_code_and_the_lock_while_it_runs",
+  "    self.assertRegex(seen.read_text(), r\"r6-tools \\(script-check\\): .*, in .*/one, since .*: running\\n1 jobs hold locks; \")",
+  "    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "AssertionError: Regex didn't match: 'r6-tools \\\\(script-check\\\\): .*, in .*/one, since .*: running\\\\n1 jobs hold locks; ' not found in 'r6-tools (script-check): nothing, in /tmp/tmp3fotflxp/one, since 2026-12-30T23:10:40Z, process 31797: running\\nan emulator outside the locks: process 31767, /home/u",
+  "----------------------------------------------------------------------",
+  "Ran 702 tests in 449.240s",
+  "FAILED (failures=1)"
+ ]
+}
