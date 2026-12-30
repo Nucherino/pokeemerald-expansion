@@ -1,0 +1,55 @@
+---
+id: TLS-192
+team: tools
+owner_team: engineering
+title: The evidence check's opening text says which lost tree is "not run"
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-183, TLS-175 and TLS-182, and by the second landing
+evidence: the second look at the documents of TLS-183, Dec 30, at `2d6a31bc`: in a made-up repository a lost tree of `docs/` that `origin/dev` shares ends in a traceback with exit code 1, and a lost tree of `agents/results` ends with 3; lines 7 and 30 of `tests/evidence_check.py` say that a tree of dev's commit that cannot be read is "not run"; the first look, at `601a5e19`: a `packed-refs` cut in the middle of a line prints "the audit's commit is not in this clone (a shallow clone?)" with exit code 3 in a clone that is not shallow
+depends_on: -
+paths: tests/evidence_check.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 agents/orchestrator/reference.py --check
+tokens: 0
+---
+
+## What
+The script's opening text promises "not run" (exit code 3) for any tree of dev's commit that cannot be read.
+The code gives 3 only for a tree it needs to list that commit's watched files; a lost tree elsewhere, such as
+`docs/`, ends in a traceback with exit code 1. `tests/README.md` and `docs/WORKFLOWS.md` say it right since
+TLS-183; the script's own text does not. And where git cannot read the refs at all, the line that is printed
+speaks of a shallow clone.
+
+## Expected outcome
+The opening text of the script says what the code does, in the words `tests/README.md` uses.
+
+## Proposed change
+- The two sentences of the opening text that speak of a tree of dev's commit (the paragraph on the two commits
+  and the paragraph on exit codes) name it as a tree needed to list that commit's watched files, and name the
+  limit: a lost tree outside that listing ends in a traceback with 1.
+- The opening text names among its limits that the line for a clone whose refs git cannot read speaks of a
+  shallow clone.
+- No line of code changes and no message changes.
+
+## Accepted when
+- `git diff` of `tests/evidence_check.py` shows lines of the opening text only; the code before and after is
+  the same by a comparison of the syntax trees, with the opening text left out; `python3 tests/tools_check.py`
+  passes unchanged.
+- A reviewer reads each changed sentence against the code, and tries the two cases in a made-up repository (a
+  lost tree inside the listing and one outside it).
+- `python3 agents/orchestrator/reference.py --check` says 0 differ, or the page it names is written again at
+  the merge.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aa.md.
+- 2026-12-30, orchestrator: proposed to approved. a correction of the opening text of the evidence check, found by the reviewer of TLS-183's documents; no line of code and no message changes; approved under CLAUDE.md (tool fixes and documents are built without asking) and reported to the owner in the questions page, point 26

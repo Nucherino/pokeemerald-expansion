@@ -3,7 +3,7 @@ id: TLS-183
 team: tools
 owner_team: engineering
 title: The evidence check: the edges its reviewers left open
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the two reviews of TLS-165 (its Log, Dec 30, commits 53da69d6 and 6cd4
 depends_on: TLS-165
 paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
 assignee: coder-90
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py
 tokens: 0
 ---
@@ -68,3 +68,9 @@ what the check does.
 - 2026-12-30, coder-90: TLS-183 (coder-90, 439cedbf): a blob the check cannot read is "not run" (3); a pipe, socket or device in the ref's or packed-refs' place no longer hangs it; each advice names what to remove and a fetch that works; opening text extended. tools_check 120 OK, evidence_check unchanged on the repository, docs_check and reference OK; orchestrator tests not run; documents to the writer.
 - 2026-12-30, code-reviewer: verdict accept for commit 439cedbf9912fee35ac664063474c3cc89b20f6e: Review of TLS-183 at 439cedbf: accept. Old against new in made-up clones: the lost blob and the pipe now end in 'not run' within seconds and the advice mends each clone tried; tools_check 120 OK; six deliberate breaks each failed their test. Left for the merge: the tests/README.md row (undetected damage, lost blob). Notes: a symref leading to a pipe still hangs; a lost HEAD tree still ends in a traceback.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-90, `439cedbf`) and its reviewer's own (accept: old script against new in made-up clones of one branch; nothing that failed or said 'not run' before ends 0 with the count now; the whole output on the repository is identical; no existing test removed or weakened; six deliberate breaks each failed their test). Seven older tests had their expected advice line changed, because the advice itself changed (the old one could not be followed: `git update-ref -d` fails on such a ref); each still asserts the exact new line. The reviewer's two notes are decided here and not built: a symbolic ref that leads to a pipe still hangs the check, and a lost tree of HEAD still ends in a traceback with 1. Both are damage made by hand, both were so before, and neither lets a push through (a hang is no pass, and 1 is a failure); the documents name them as limits. For the writer at the merge: the row of the script in tests/README.md (the reviewer's should-fix, which the builder left out without saying so), docs/WORKFLOWS.md's row of the evidence check, and the two guides that quote the script's lines (how-to 13 and 15). tests/evidence_check.py is a check script: a second party's sentence for the guard `check-scripts` is asked of QA.
+- 2026-12-30, code-reviewer: verdict fix for commit 601a5e1915864272cba93063ed1efdf1aaa49f80: Review of the documents of TLS-183 at 601a5e1915864272cba93063ed1efdf1aaa49f80: fix. One must-fix: tests/README.md's evidence_check.py row promises 'not run' for a lost tree and limits the traceback to trees origin/dev does not share, but a lost tree shared by HEAD and origin/dev outside the watched places (docs/) ends in a traceback with 1. The other changed sentences that were tried or read held; reference --check, docs_check and ticket.py check clean; tools_check 120 OK.
+- 2026-12-30, code-reviewer: verdict accept for commit 2d6a31bc6d6da1f72b806d9d18f9ff5c034e6803: Second look at the documents of TLS-183 at 2d6a31bc6d6da1f72b806d9d18f9ff5c034e6803: accept. The finding on the lost-tree limit is fixed and true in made-up repositories (tests/README.md, docs/WORKFLOWS.md); docs_check, reference --check and ticket.py check pass; one note: the script's opening text still says any tree of DEV's commit is 'not run' (code, not changed).
+- 2026-12-30, orchestrator: The two lines above are the own words of the reviewer of this ticket's documents (written by doc-keeper-55 at `601a5e19`, one finding fixed by doc-keeper-56 at `2d6a31bc`; neither built or reviewed the code). Merged on the audit's branch as `3fe0cc80`: the code as reviewed at `439cedbf` and the documents as accepted at `2d6a31bc`, each of the six files the same as at the reviewed tip; before the commit: tools_check 120 tests OK, reference --check 0 differ, docs_check 0 missing, check_config 0 faults, evidence check 0 changed. Decided on the notes: the script's opening text on a lost tree and the 'shallow clone?' line for refs git cannot read are TLS-192 (text only, filed); nothing else is open here.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged with its documents as 3fe0cc80; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: testing to review.

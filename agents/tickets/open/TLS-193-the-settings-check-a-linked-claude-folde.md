@@ -1,0 +1,56 @@
+---
+id: TLS-193
+team: tools
+owner_team: engineering
+title: The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-183, TLS-175 and TLS-182, and by the second landing
+evidence: the review of TLS-175, Dec 30, at `76b8c306`, in made-up repositories: a committed link `.claude -> cfg` with a tracked `cfg/settings.local.json` that allows Bash gives 0 faults; a linked subfolder of role files with `permissionMode: auto` gives 0 faults; the key written as `"permission\x4dode"` or folded over two lines gives 0 faults; `git check-ignore -v app/.claude/settings.local.json` ends with 1. The builder of TLS-175: `hooks` in a role file's head and `allowed-tools` in a command's or a skill's file are not read
+depends_on: -
+paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, .gitignore
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+TLS-175 made a tracked second settings file and a permission mode in a role file faults of the settings check.
+Its reviewer and its builder found ways past the rule. Each needs a deliberate commit, and none is used in the
+repository today:
+- a `.claude` folder, or a folder of role files, that is a committed link to another folder;
+- `hooks` in a role file's head, and `allowed-tools` in a command's or a skill's file (the repository has
+  neither folder today);
+- the key written with YAML escapes or folded over two lines;
+- a `.claude/settings.local.json` below another folder, which git does not ignore.
+The script's opening text names these limits truthfully. It needs the owner's yes: each new fault is a new
+rule that every later push is held to, as with TLS-184.
+
+## Expected outcome
+What the repository holds cannot let an agent run something unasked without the settings check saying so, for
+the four ways above.
+
+## Proposed change
+- A link in place of `.claude`, of a folder below it, or of a role file is a fault (the check reads what git
+  tracks, and a link's target is another path).
+- A role file's head is read as YAML where the package is there, and by the script's own reader otherwise, so
+  that a key is found however it is written; `hooks` in a role file's head is a fault; a tracked file under
+  `.claude/commands/` or `.claude/skills/` that names `allowed-tools` is a fault.
+- `.gitignore` ignores `.claude/settings.local.json` in every folder.
+
+## Accepted when
+- A test for each of the four ways, each failing without the change.
+- The repository gives 0 faults on every line, before and after.
+- The existing tests of `test_check_config.py` pass unchanged.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aa.md.

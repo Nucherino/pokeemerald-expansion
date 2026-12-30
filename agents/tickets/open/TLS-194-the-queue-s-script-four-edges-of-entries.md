@@ -1,0 +1,56 @@
+---
+id: TLS-194
+team: tools
+owner_team: engineering
+title: The queue's script: four edges of entries written by hand
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-183, TLS-175 and TLS-182, and by the second landing
+evidence: the build and the review of TLS-182, Dec 30, at `1a3bf628` (the notes are on the Log of TLS-148); the build of TLS-148 at `225fbb5e` left all four, as its report says
+depends_on: -
+paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
+tokens: 0
+---
+
+## What
+Four things the queue's script does with an entry or a reason that a person wrote by hand:
+1. `plan`, and every event but `withdrawn`, end in a traceback on a whole entry whose `history` is not a list
+   (`event started`: AttributeError).
+2. `failed` and `slot-lost` store a reason with line breaks, which `status` then prints; `withdrawn` refuses
+   one since TLS-182.
+3. A reason with terminal escape sequences is one line to the check and is printed raw by `status`.
+4. A whole entry for this machine that was written by hand as `assigned` is withdrawn without
+   `--session-ended`.
+
+## Expected outcome
+The script refuses in one line what it cannot read, and stores and prints only one line of printable text as a
+reason.
+
+## Proposed change
+- An entry whose `history` is not a list is refused by `plan` and by every event in one line that names the
+  job, as other entries that are not whole are.
+- `failed` and `slot-lost` hold a reason to the rule `withdrawn` has; all three refuse a reason with control
+  characters.
+- For the fourth: the builder says whether it is a fault (a job of this machine has no session to end) and
+  builds a refusal only if it is one.
+
+## Accepted when
+- A test for each of the first three, each failing without the change; for the fourth, a test of what was
+  decided, or a sentence in the report on why nothing changes.
+- The replay of `agents/orchestrator/tests/lost-slot.json` prints the same lines as before.
+- The existing tests of `test_scheduler.py` pass unchanged.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aa.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix of four edges of the queue's script that the builder and the reviewer of TLS-182 found: a traceback becomes a refusal in one line and a stored reason is one printable line; it adds no check to the push gate and loosens nothing; approved under CLAUDE.md (tool fixes are built without asking) and reported to the owner in the questions page, point 26

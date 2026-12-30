@@ -3,7 +3,7 @@ id: DOC-029
 team: docs
 owner_team: documentation
 title: The reviewer's role file says which verdict a change outside the ticket's paths gets
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of DOC-027, Dec 30, at `96c06d89`: the new sentence on `fix` in `.c
 depends_on: -
 paths: .claude/agents/code-reviewer.md
 assignee: doc-keeper-53
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py; python3 agents/tickets/ticket.py log --help
 tokens: 0
 ---
@@ -50,3 +50,9 @@ give, without a brief having to say it.
 - 2026-12-30, orchestrator: proposed to approved. a correction of one sentence of a role file's text, found by QA of DOC-027; the file's head (its tools, model and effort) is not changed; approved under CLAUDE.md (documents are built without asking) and reported to the owner in the questions page, point 26, as outside the set that was put before them; its path names no frozen surface of the audit (not .claude/settings.json)
 - 2026-12-30, orchestrator: assignee set to 'doc-keeper-53' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, doc-keeper-53: built: the reviewer's role file (step 6) says a builder's change outside the ticket's paths is fix unless the Log shows the orchestrator allowed it; the DOC-027 note case is unchanged; check_config 0 faults, docs_check 0 faults, head byte-identical; commit 278c0579
+- 2026-12-30, code-reviewer: verdict accept for commit 278c057965c92bf9f33d0daa779f4942573675df: reviewed at 278c0579: accept. One sentence in step 6, head byte-identical, check_config 3 lines 0 faults, docs_check 0 missing paths; the sentence agrees with the tickets' README; no check tests the sentence itself (note).
+- 2026-12-30, orchestrator: The two lines above are the writer's (doc-keeper-53, `278c0579`) and its reviewer's own. Merged on the audit's branch as `52073610`, the file the same as at the reviewed tip; check_config 0 faults on three lines and docs_check 0 missing before the commit. Decided on the reviewer's three notes: (1) an allowance written in the main checkout after the reviewer's branch was cut is not in the reviewer's copy: the orchestrator's brief to a reviewer names every file it allowed outside the paths, as it already carries the ticket's notes; no change to the sentence. (2) A file outside the paths that the ticket's own text asks for stays a finding under step 3, as the ticket asked. (3) No check tests the sentence; a role file's prose is held by reading, and the file's head by check_config.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged as 52073610; QA follows in a checkout of its own
+- 2026-12-30, orchestrator: testing to review.
