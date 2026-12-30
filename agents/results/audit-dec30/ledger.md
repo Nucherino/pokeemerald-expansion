@@ -87,26 +87,38 @@ reviewed and checked each, as it happens.
 |---|---|---|---|---|---|
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator |  |  | implementing |
+| DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 |  |  | implementing |
+| DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 |  |  | implementing |
+| DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 |  |  | implementing |
+| DOC-012 | How to work with tickets: file one, move it, give it a builder, a reviewer and QA | doc-keeper-4 |  |  | implementing |
+| DOC-013 | How to work with the push gate: its status, running it, a refusal, a changed check script | doc-keeper-5 |  |  | implementing |
+| DOC-014 | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed |  |  |  | approved |
+| DOC-015 | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | doc-keeper-6 |  |  | implementing |
+| DOC-016 | The engineer's reference: where each fact is held, and the pages no document held yet |  |  |  | approved |
+| DOC-017 | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails |  |  |  | approved |
+| DOC-018 | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents |  |  |  | approved |
+| DOC-019 | The balance brief sends a simulation through the queue, as the teams' guide says |  |  |  | approved |
+| DOC-020 | Animation proposals get the cheap checks before the owner's pick |  |  |  | approved |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
-| TLS-110 | The launcher reads a draw and writes each game's facts | coder-10 |  |  | implementing |
+| TLS-110 | The launcher reads a draw and writes each game's facts | coder-10 | code-reviewer | ready | complete |
 | TLS-111 | Simulator results are collected from a machine's branch | coder-5 | code-reviewer: accept | ready | complete |
-| TLS-112 | A check may be made of parts run on several machines: the story check first | senior-coder-1 |  |  | implementing |
-| TLS-113 | A pool job's own record frees its slot, so one session can serve a slot's next job |  |  |  | approved |
-| TLS-114 | Check machines: their brief, the plan of a check's parts, and how the parts come back |  |  |  | approved |
+| TLS-112 | A check may be made of parts run on several machines: the story check first | senior-coder-1 | code-reviewer | ready | complete |
+| TLS-113 | A pool job's own record frees its slot, so one session can serve a slot's next job | coder-15 | code-reviewer: accept | ready | complete |
+| TLS-114 | Check machines: their brief, the plan of a check's parts, and how the parts come back | senior-coder-1 |  |  | implementing |
 | TLS-115 | The command that runs without a question is the queue's (decision D6) |  |  |  | approved |
 | TLS-116 | The push hook is installed by a machine's setup, and the gate says when it is missing |  |  |  | approved |
 | TLS-117 | The orchestrator's own turns are counted with the agents' | coder-6 | code-reviewer: accept | ready | complete |
 | TLS-118 | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | owner | orchestrator | ready | complete |
-| TLS-119 | The workflow on GitHub runs the checks of the routing table |  |  |  | approved |
+| TLS-119 | The workflow on GitHub runs the checks of the routing table | coder-24 |  |  | implementing |
 | TLS-120 | The routing table asks for every check that reads a changed file |  |  |  | approved |
-| TLS-121 | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record |  |  |  | approved |
+| TLS-121 | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | coder-16 |  |  | implementing |
 | TLS-122 | The queue can withdraw a job |  |  |  | approved |
 | TLS-123 | The board shows what is open | coder-7 | code-reviewer: accept | ready | complete |
-| TLS-124 | The ticket tool's check finds what its moves refuse | coder-11 |  |  | implementing |
-| TLS-125 | The evidence check also watches what dev already holds |  |  |  | approved |
-| TLS-126 | The agents' cost by model, and labels that name several tickets | coder-12 |  |  | implementing |
+| TLS-124 | The ticket tool's check finds what its moves refuse | coder-11 | code-reviewer | ready | complete |
+| TLS-125 | The evidence check also watches what dev already holds | coder-19 |  |  | implementing |
+| TLS-126 | The agents' cost by model, and labels that name several tickets | coder-12 | code-reviewer | ready | complete |
 | TLS-127 | The locks do not take a stranger for a job's program, and end every program of a job |  |  |  | approved |
 | TLS-128 | The locks: waiting and counting |  |  |  | proposed |
 | TLS-129 | A players job that does not start is not recorded as done |  |  |  | proposed |
@@ -122,8 +134,28 @@ reviewed and checked each, as it happens.
 | TLS-139 | The ticket tests judge the real tickets by the day the tests were written | coder-4 | code-reviewer: accept | ready | complete |
 | TLS-140 | The guards catch every form in which a check's command names a script |  |  |  | approved |
 | TLS-141 | A change to what approves a paid job needs a second party's word |  |  |  | approved |
-| TLS-142 | The seat probe is a script, and the probe the owner approved is run with it | coder-9 |  |  | implementing |
+| TLS-142 | The seat probe is a script, and the probe the owner approved is run with it | coder-9 |  | ready | implementing |
 | TLS-143 | A result file that is not the machine's is a fault of the round |  |  |  | proposed |
+| TLS-144 | The engineer's reference tables are written from the files that hold the facts | coder-21 |  |  | implementing |
+| TLS-145 | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes |  |  |  | approved |
+| TLS-146 | The players' launcher refuses an empty draw and names the file it could not read |  |  |  | proposed |
+| TLS-147 | The gate does not write over a check's record that the branch already holds |  |  |  | approved |
+| TLS-148 | The queue's words name both ways a slot comes free, and a record names its slot |  |  |  | approved |
+| TLS-149 | The job runner says what happened when starts collide or a record cannot be written |  |  |  | approved |
+| TLS-150 | A planned simulation can be queued: the planner's lines become jobs the queue accepts |  |  |  | approved |
+| TLS-151 | A top-up as a queue job fights only what is new |  |  |  | proposed |
+| TLS-152 | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side |  |  |  | approved |
+| TLS-153 | The check of the sets says that the build is missing |  |  |  | proposed |
+| TLS-154 | A round's token rows are collected from every machine |  |  |  | approved |
+| TLS-155 | The digest lists the first-hand answers |  |  |  | approved |
+| TLS-156 | A game can start from a saved game at a Badge |  |  |  | proposed |
+| TLS-157 | A fleet job can end its games at a Badge |  |  |  | proposed |
+| TLS-158 | The interviewer asks a player that reads the game as text nothing about looks |  |  |  | proposed |
+| TLS-159 | A fleet job plays with Haiku unless the owner's yes names another model and why |  |  |  | proposed |
+| TLS-160 | A picture that a ticket cites is kept where a clone can see it |  |  |  | proposed |
+| TLS-161 | A check redraws each generated screen and compares it with the file in the game |  |  |  | approved |
+| TLS-162 | An animation sheet keeps the picture from before the change |  |  |  | approved |
+| TLS-163 | The move animations the hack changed are played by a standing check |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -155,6 +187,8 @@ Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a ma
 |---|---|---|---|---|---|
 | 04:27 | 9.65M (8.76M and 0.90M for the one-hour cache counted at 2) | 10.17M (42 agents: the audit's 12, 14 coders and fixers, 12 reviewers, 3 QA, 1 helper) | 0 (none started) | 19.82M [V] | counted by `agent_cost.py FOLDER --session FILE --marks --by-ticket` (TLS-117) from the session's own records; 3.3% of the 600M planning number [U]; first mark at 150M |
 | 04:49 | 12.51M (11.38M and 1.13M for the one-hour cache counted at 2) | 16.68M (58 agents, seven of them still running) | 0 (none started) | 29.19M [V] | the same command, now with `--marks`: no mark passed, the first (150M) is about 120.8M away; 9.4M in the 22 minutes since the first count |
+| 05:03 | 13.97M (12.99M and 0.98M for the one-hour cache counted at 2) | 20.84M (74 agents) | 0 (none started) | 34.81M [V] | no mark passed; by model family, agents and orchestrator together: sonnet 17.88M, fable 15.14M, opus 0.37M, haiku 0.11M (the lines `agent_cost.py` prints since TLS-126) |
+| 05:32 | 17.84M (16.26M and 1.58M for the one-hour cache counted at 2) | 32.99M (102 agents: 29 coders and fixers 9.73M, 45 reviewers 7.58M, 14 QA 6.50M, 8 writers of documents 6.48M, 3 leads 2.14M, 2 senior coders 0.44M, 1 helper 0.11M; 14 still running, so their numbers are not final) | 0 (none started) | 50.84M [V] | no mark passed; the first (150M) is 99.16M away; 8.5% of the 600M planning number [U]. Nothing was turned into money |
 
 What counts as a decision, for the whole audit (the brief's measure, decisions verified by someone else for each
 million weighted tokens):
@@ -171,6 +205,7 @@ million weighted tokens):
 | 04:27 | 4 (TLS-102's test correction, TLS-107, TLS-118, DOC-007); 5 more are reviewed and wait for QA | 45 (confirmed in full by a verifier that did not find them). Not counted: 15 confirmed only in part, and 9 faults the verifiers found themselves, which nobody else has confirmed yet | 19.82M | 2.5 (49 / 19.82); changes alone: 0.2 |
 | 04:34 | 9 (the four, and TLS-109, TLS-139, TLS-117, TLS-111, TLS-123) | 45, and 1 that QA found and showed by a run of its own (TLS-143) | not counted again; the next count is in the next row | |
 | 04:49 | 10 (and TLS-108) | 46 | 29.19M | 1.9 (56 / 29.19); changes alone: 0.34. The balance lead's 10 findings wait for their verifier |
+| 05:32 | 15 (and TLS-112, TLS-124, TLS-126, TLS-110, TLS-113: each built, reviewed by another agent, found ready by QA in its own checkout) | 63: the 46, and 17 of the three leads' findings that their verifiers confirmed in full and that became a ticket or an entry of `risks.md` (balance 7, player experience 4, art 6). Not counted: 33 claims confirmed only in part, 1 not checkable, 11 points the verifiers found themselves, one finding an older ticket already held (TLS-132), and the 21 follow-up tickets as such (a ticket filed is not a decision verified) | 50.84M | 1.5 (78 / 50.84); changes alone: 0.30. The measure falls while documents and the hard ticket are written: they cost tokens and count only when QA has found them ready |
 
 ## 9. Blocked, and what unblocks it
 
@@ -236,3 +271,30 @@ Times are UTC, Dec 30.
   (no test removes the last part of a set) and one refusal that ends in a traceback; a coder closes both.
 - 04:48: QA found TLS-108 ready after trying to get players, simulator jobs, a sixth slot and a late job past the
   approval: closed. Ten of the audit's tickets are closed. Second count of the session: 29.19M weighted tokens.
+- 04:57: TLS-113 (a job's record frees its slot) and TLS-121 (a pool machine reads the approval from `dev`) given
+  to coders, one after the other.
+- 04:59 to 05:04: five accepted changes merged one after another, each with its document text and its checks run
+  again after the merge: TLS-112 (`03ab674c`), TLS-142's script (`48cdc60b`), TLS-124 (`473968b9`), TLS-126
+  (`092d367e`), TLS-110 (`a3753b93`). Two QA agents started, each in a checkout of its own.
+- 05:01 to 05:13: one real part of the story check, as a free script on this machine in a worktree with the build:
+  `pre_push.py --only story --part 1/9` passed, two types in 709.1 s, on the ROM of the baseline. The gate said,
+  rightly, that part records do not count for this push: the branch's own table names no parts yet. The record and
+  the log are in `baseline/trial/`.
+- 05:03: third count, 34.81M weighted tokens.
+- 05:10 to 05:18: the two sets of documents planned (`plan.md`, section 7) and filed as tickets (DOC-009 to DOC-018,
+  TLS-144); six of them given to writers (the seat for documents that describe architecture), three at once, each
+  in a worktree of its own, each to be checked by a reviewer that wrote none of it.
+- 05:18: QA found TLS-112, TLS-124, TLS-126 and TLS-110 ready: closed. It found the seat probe's script ready with
+  one point to fix before the one probe (a seat that ran no search still passed): to a coder.
+- 05:21 to 05:29: TLS-113 merged (`a79ebc4b`), found ready by QA (1,200 events without a record behave as before; no
+  record that did not fit freed a slot), closed. Fifteen of the audit's tickets are closed.
+- 05:22: the reviewers' points on TLS-121 (retired profiles come from `dev` too) and TLS-125 (a `dev` ref that is
+  no commit must not read as "no dev") given to another coder each; TLS-144 (the script that writes the reference
+  tables) and TLS-119 (GitHub's workflow against the table of checks) given to coders.
+- 05:26: three sentences of `docs/WORKFLOWS.md` that QA found inexact corrected.
+- 05:30: the three leads' audits stored with their verifiers' verdicts (`audit/leads.json`): 85 claims, 51 confirmed,
+  33 confirmed in part (each with its correction), 1 not checkable, 11 points the leads had missed. 21 follow-up
+  tickets filed (TLS-145 to TLS-163, DOC-019, DOC-020): 12 approved as tool fixes or corrections of a brief, 5 need
+  the owner, 4 wait.
+- 05:31: TLS-114 (check machines: the plan of a check's parts, publishing, collecting, the brief) given to the
+  senior coder. Fourth count at 05:32: 50.84M weighted tokens.
