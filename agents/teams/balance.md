@@ -10,9 +10,13 @@ against the boss's strongest).
    The other `calibration_*` folders there measured the game before BAL-034: propose no ticket from them (which is which:
    `agents/sim/README.md`). `uv run agents/sim/calibration/report.py CSV… --out DIR` makes a report from a simulation's
    CSVs (those of past runs are in `agents/results`; `sim.csv` and `summary.csv` are not in git).
-3. A new simulation of the fights in question (no tokens, 130 to 220 battles a minute on four cores):
-   `uv run agents/sim/sim.py -j 4 --mode controlled --bosses NAME --types TYPE --out CSV`. The levels, the advice and
-   the number of fights: `docs/WORKFLOWS.md`, "Balance". Never while a build runs.
+3. A new simulation of the fights in question (no tokens). The lead does not start it. It names the fights in its
+   report, with the `plan.py` call that prints their lines (`python3 agents/sim/calibration/plan.py CSV… --machines 18`,
+   or `--lever` or `--profile` for a what-if run). The orchestrator turns each printed line into a job for the queue:
+   the line is written in the form `agents/config/resources.yaml` gives the kind `sim-share`, its result files go to the
+   job's own folder, and the queue refuses a line given in any other form. A simulator job starts on the owner's dated
+   yes. How a simulation is queued, locked and held: `docs/WORKFLOWS.md`, "Balance" and "Jobs and locks", which also give
+   the levels, the advice and the number of fights. Never while a build runs.
 4. Real first tries (tokens: ask the orchestrator): one Haiku player per type, from the beginning of the game.
 
 **Propose a ticket when** a fight is outside its band for a type in real games, or in the simulator by more than 10
@@ -26,7 +30,11 @@ alone before two are combined. The player's levels are measured, not a lever, an
 what the simulator gives for the proposal. You recommend; the owner decides.
 
 **Tools.** The calibration method, `agents/sim/calibration/` (its part of `agents/sim/README.md` says how to read it):
-`targets.json` holds the bands, `plan.py` says which fights are still needed, `report.py` what is in and out of the
-bands, `levers.py` what a what-if run (`sim.py --lever` or `--profile`) moves. `agents/sim/boss_teams.py` prints the
+`targets.json` holds the bands, `plan.py` says which fights are still needed (its lines go to the queue as step 3 says,
+never started by hand), `report.py` what is in and out of the bands, `levers.py` what a what-if run (its lines from
+`plan.py --lever` or `--profile`, given to the queue the same way) moves. `agents/sim/boss_teams.py` prints the
 teams the game builds. History, from before the 27 bands: `bands.py`, `gym_round.py`, `gym_level.py`, `rival_shift.py`,
-`floor.py`, `tune_loop.sh` and `overnight.sh`; those that change bosses write only with the owner's yes.
+`floor.py`, `agents/sim/tune_loop.sh` and `agents/sim/overnight.sh`. The last two are history too: each starts
+`sim.py` with 11 emulators outside the queue and without its locks, and each rebuilds the ROM; each is guarded only by
+`OWNER_YES=1`. Neither the lead nor an analyst runs them; a simulation starts through the queue (step 3). The scripts
+that change bosses write only with the owner's yes.
