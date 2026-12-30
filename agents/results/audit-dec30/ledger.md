@@ -2252,3 +2252,37 @@ Times are UTC, Dec 30.
   tokens). Started: DOC-034 at 22:02:41 (two writers one after the other on the machines' three briefs and the
   landing's order: no tool of the session's connector), TLS-224 at 22:07:59 (the collector's and the runner's
   small points, with QA's should-fix), the documents of TLS-213 at 22:07:59.
+- 22:09:06. Two follow-ups filed and approved by the orchestrator (they change no rule, O29): TLS-231 (the gate's
+  table asks for the `tools` check on every push that changes a tracked script outside `app/`) and TLS-232 (right
+  after a lost fight the play tools showed no Badges and money far above the cap: seven reports of round 4, no
+  ticket until now; the cause is to be found in the tools' read of the game's memory; if it is in the game or in
+  the frozen harness the ticket stops for the owner; high, before the next player round). 431 tickets, 0 faults.
+- 22:13:59 (the commit's time). TLS-213 merged onto the audit branch as one commit, `ef047c24` (the import check
+  as reviewed at `92176728` and the row of the tests' guide as reviewed at `c523361c`; the three files compared
+  byte for byte with their reviewed commits). Its documents pass: 2 agents, 140,050 tokens, accept, two notes
+  passed on to DOC-037. Tests on the merged state in the orchestrator's test checkout, 22:14:15 to 22:15:55,
+  beside the four real emulators of the landing's story part: `python3 tests/tools_check.py`: Ran 167 tests in
+  100.532s, OK (skipped=4). In review.
+- 22:11:59 to 22:16. The documents of TLS-217 (2 agents, 239,262 tokens): the tickets' guide and guide 06,
+  accepted at `0efd28cd`. The writer and the reviewer both named three pages outside the writer's two files that
+  the change made untrue (guide 09's step 4 and the first tutorial's step 6 show the tool's older lines; the
+  explanation page on trust says one rule of a script holds QA's place) and three guides whose lists of refusals
+  are incomplete. The orchestrator's decision: put right before the merge by a second writer on the same
+  integration branch, read by a reviewer (started 22:18:13); the ticket is merged after that.
+- 22:18:13. TLS-133 started (coder-187; the owner's yes of 20:00 UTC, O63, for the launcher, the backup script
+  and the keeper): a saved game is not written over by a game begun anew, the keeper commits only its own paths,
+  refuses `dev` and `master`, carries no fixed trailer and leaves a file when a push fails, a game that goes on
+  records the ROM it really plays. The machine's brief was taken out of the ticket's paths (DOC-034's writers
+  hold it); its sentences follow with the ticket's documents. No player, no real backup and no real keeper is run
+  by anyone; nothing under `agents/saved_runs` changes.
+- 22:18:32. The count: 376.67M once, 388.29M with the one-hour cache at 2 (orchestrator 131.17M and 11.62M;
+  agents once 245.49M, 578 agents: coders 66.20M, QA 64.47M, reviewers 53.66M, writers 48.53M, senior coders
+  6.08M, analysts 4.21M, leads 2.14M, helpers 0.20M); with the probe (1.61M) and the five old machines (1.10M)
+  about 391.0M; the five machines of the fourth landing are not yet counted. Since 20:53: about 36M in 85
+  minutes, about 26M an hour, with three builders, two writers, three QA agents and the comparison's five
+  analysts at work. The plan's line (O28: end at 90%) is about 670M of this count: from here that is about 15M an
+  hour on average to the final report. THE ORCHESTRATOR'S DECISION: from now at most two builders and one writer
+  at once, no second pass that a later ticket can carry, tickets in the order of what the owner's large rounds
+  need first (TLS-131, TLS-133, TLS-216, TLS-130, TLS-157, TLS-232), a count about every two and a half hours,
+  and new builds stop between 04:00 and 08:00 as the count says. The 450M mark comes at about 00:30 at this rate:
+  it is reported and the work goes on (O28).
