@@ -161,11 +161,11 @@ costs money there are more barriers, apart from the tickets:
 marked `needs_owner` at all is the judgement of whoever files it. That the orchestrator asks the owner and writes
 down the true answer is a rule.
 
-**Limits.** With a wrong `needs_owner: no`, the ticket script asks for no yes. The recorded yes is not tied to
-the ticket's text: the word `section` can still rewrite a ticket that is not yet `approved`, also one that has a
-yes. And `fleet.sh play` is not the only way to start players. It runs `agents/players/batch.sh`, which runs
-`agents/players/playthrough.py`, and these two, run by themselves, ask for no approval: they start players for
-whoever runs them (path 2 of the same list).
+**Limits.** With a wrong `needs_owner: no`, the ticket script asks for no yes. The recorded yes does not freeze the
+whole ticket: the word `section`, which writes the parts of a ticket's text, is refused on a ticket with a yes,
+but the word `set` still changes its title. And `fleet.sh play` is not the only way to start players. It runs
+`agents/players/batch.sh`, which runs `agents/players/playthrough.py`, and these two, run by themselves, ask for
+no approval: they start players for whoever runs them (path 2 of the same list).
 
 A comparison: a builder's finished drawing of a new kitchen says how it can be built, and your signature says that
 you want it and will pay. It stops fitting because a signature is hard to forge, and the recorded words here are

@@ -33,8 +33,9 @@ python3 agents/tickets/ticket.py move <ID> <STATE> --why "<reason>"
 return of a ticket set aside there), and is optional elsewhere.
 
 The way forward, in order, each line run only when its condition is true. `section` replaces what the section
-holds (on a ticket that was closed once, it adds under it). Read the ticket's file first, and run a `section`
-line only for a section that is empty.
+holds (on a ticket that was closed once, it adds under it). It is refused once the owner's yes is recorded, so
+write the sections before the `yes` line. Read the ticket's file first, and run a `section` line only for a section
+that is empty.
 
 ```sh
 python3 agents/tickets/ticket.py move <ID> analyzed
@@ -90,7 +91,7 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 `test_what_a_move_needs`, `test_the_owners_yes`, `test_blocked_and_deferred_go_back_to_where_they_were`,
 `test_a_closed_ticket_is_reopened_and_only_gains_lines`. For the `section` lines:
 `test_section_writes_a_ticket_that_is_not_yet_approved` (it replaces a section's text, is refused from
-`approved` on, and only adds after a closing and reopening).
+`approved` on, and only adds after a closing and reopening) and `test_section_is_refused_under_a_recorded_yes`.
 
 ## If it fails
 

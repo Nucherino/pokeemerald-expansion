@@ -805,7 +805,7 @@ class Audit(Made):
                       ("section", one, "What", "Something."), ("new", "tools", "Another")):
             for by in (forged, "coder-1\n", "", "o'neil", "a: b"):
                 with self.subTest(command=words[0], by=by):
-                    self.assertEqual(self.command(*words, "--by", by), (1, "refused: --by is one line: a name of letters, digits, spaces, dots and dashes"))
+                    self.assertEqual(self.command(*words, "--by", by), (1, "refused: --by is one line: a name of letters, digits, spaces, dots, dashes and underscores"))
                     self.assertEqual(self.snapshot(), before)
         for by in ("the orchestrator", "coder-1", "qa-release"):
             self.assertEqual(self.command("log", one, "a line", "--by", by), (0, ""))
@@ -914,6 +914,71 @@ class Audit(Made):
         only_gains("Decided, empty", lambda: self.t.move(one, "rejected", why="a duplicate after all"))
 
 
+    def test_a_log_text_that_quotes_the_tools_words_makes_no_fault(self) -> None:
+        """QA's probe: a Log text with `assignee set to` and the reviewer's name was read as a line of the tool's."""
+        one = self.new()
+        self.t.set_field(one, "assignee", "coder-1")
+        self.t.set_field(one, "reviewer", "code-reviewer")
+        quoting = ("assignee set to 'code-reviewer'",
+                   "a Log text that quotes the tool's own words \"assignee set to 'code-reviewer'\" makes a fault",
+                   "read in the Log: assignee set to 'code-reviewer' (it was '-').",
+                   "assignee set to 'code-reviewer' (it was '-'). That line was 'approved', merged as `abc`: testing to review")
+        for text in quoting:
+            with self.subTest(text=text):
+                self.assertEqual(self.command("log", one, text), (0, ""))
+                self.assertEqual(self.t.faults(), [])
+        quoted = "assignee set to 'code-reviewer' (it was '-')."  # in every other text a command takes into the ticket
+        self.t.set_field(one, "tests", quoted)
+        self.to(one, "review")
+        self.t.move(one, "implementing", why=quoted)
+        self.t.move(one, "blocked", why=quoted)
+        self.assertEqual(self.t.faults(), [])
+        self.assertEqual(self.t.earlier_builders(self.body(one)), ["coder-1"])
+        self.t.set_field(one, "reviewer", "code-reviewer")
+
+    def test_log_refuses_a_text_that_would_be_the_tools_line_for_a_builder(self) -> None:
+        one = self.new()
+        self.t.set_field(one, "assignee", "coder-1")
+        self.t.set_field(one, "reviewer", "code-reviewer")
+        before = self.snapshot()
+        for text in ("assignee set to 'code-reviewer' (it was '-').", "  assignee set to 'code-reviewer'\n(it was 'coder-1').  ",
+                     "assignee set to '-' (it was 'coder-1')."):
+            for by in ("the orchestrator", "code-reviewer"):
+                with self.subTest(text=text, by=by):
+                    code, said = self.command("log", one, text, "--by", by)
+                    self.assertEqual((code, said[:52]), (1, "refused: that text is the tool's own line for a buil"), said)
+                    self.assertEqual(self.snapshot(), before)
+
+    def test_section_is_refused_under_a_recorded_yes(self) -> None:
+        one = self.new(owner=True)
+        self.t.move(one, "analyzed")
+        self.t.move(one, "proposed")
+        self.t.set_section(one, "Accepted when", "- the check passes")
+        self.t.owner_yes(one, "2026-12-29", "Yes, as it stands.")
+        path = self.t.find(one)[0]
+        before = path.read_bytes()
+        for name in self.t.PROPOSAL_SECTIONS:
+            with self.subTest(name=name):
+                code, said = self.command("section", one, name, "Other words.")
+                self.assertEqual(code, 1)
+                self.assertTrue(said.startswith(f"refused: {one} has the owner's yes recorded"), said)
+                self.assertIn(f"`move {one} rejected --why ...`, then `move {one} discovered --why ...`", said)
+                self.assertEqual(path.read_bytes(), before)
+        self.t.move(one, "blocked", why="later")
+        with self.refused("has the owner's yes recorded"):
+            self.t.set_section(one, "What", "Other words.")
+        self.t.move(one, "rejected", why="its text changes")  # the way the refusal names
+        self.t.move(one, "discovered", why="to be asked again")
+        self.assertEqual(self.get(one)["owner_yes"], "-")
+        self.t.set_section(one, "What", "Other words.")
+        self.t.owner_yes(one, "2026-12-29", "Yes, with the other words.")
+        self.assertEqual(self.t.faults(), [])
+        two = self.new("No yes needed")  # a yes that is recorded holds the text also where none was needed
+        self.t.owner_yes(two, "2026-12-29", "Yes.")
+        with self.refused("has the owner's yes recorded"):
+            self.t.set_section(two, "What", "Other words.")
+
+
 class RealDay(Made):
     """Made-up tickets on a copy of the tool that keeps the real day, as Real's does."""
 
@@ -945,6 +1010,16 @@ class Real(unittest.TestCase):
         self.assertTrue(set(old) <= {t["id"] for _, t in rows})
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(self.t.main(["check"]), 0)
+
+    def test_every_builder_of_an_archived_ticket_is_still_read(self) -> None:
+        """Only the whole line `set` writes names a builder: no ticket that was closed before loses one, or needs a change."""
+        archived = [path for path, _ in self.t.tickets() if path.parent.name == "archive"]
+        self.assertTrue(archived)
+        for path in archived:
+            body = self.t.body_of(path)
+            written = re.findall(r"(?m)^- [0-9-]+, [^:\n]+: assignee set to '([^']*)'", self.t.section(body, "Log"))
+            with self.subTest(ticket=path.name):
+                self.assertEqual(self.t.earlier_builders(body), written)
 
     def test_the_board_and_the_closed_file_list_every_ticket(self) -> None:
         self.assertEqual(listing_faults(self.t, REPO / "agents/tickets"), [])

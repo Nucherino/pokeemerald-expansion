@@ -82,12 +82,12 @@ grep -n -A5 'if state in ("review", "complete"):' agents/tickets/ticket.py
 ```
 
 ```text
-491:    if state in ("review", "complete"):
-492-        if t["reviewer"] in (NONE, UNKNOWN):
-493-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
-494-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
-495-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
-496-    t["status"], t["resume"] = state, (was if state in HELD else NONE)
+500:    if state in ("review", "complete"):
+501-        if t["reviewer"] in (NONE, UNKNOWN):
+502-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
+503-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
+504-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+505-    t["status"], t["resume"] = state, (was if state in HELD else NONE)
 ```
 
 That is all the two moves ask about people. Names are compared, not agents.

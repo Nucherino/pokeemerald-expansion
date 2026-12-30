@@ -87,6 +87,7 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
   `maybe` and an empty value for `needs_owner`; on another ticket it sets `yes`.
 - `test_section_writes_a_ticket_that_is_not_yet_approved`: `section` writes and replaces a section's text and
   adds a Log line, is refused from `approved` on, and after a closing and reopening only adds.
+- `test_section_is_refused_under_a_recorded_yes`: `section` is also refused while a yes of the owner is recorded.
 
 ## If it fails
 
@@ -96,7 +97,7 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
   Report the finding to the orchestrator.
 - `ticket.py new: error: argument team: invalid choice: ...`
   Use one of the listed teams.
-- `refused: --by is one line: a name of letters, digits, spaces, dots and dashes`
+- `refused: --by is one line: a name of letters, digits, spaces, dots, dashes and underscores`
   Take out commas and other marks.
 - ``refused: the proposal '<title>' is already a ticket (<ID>): raise its `seen` instead``
   Take it out of the file. Raise that ticket's count: `set <ID> seen <N>`. Titles in `archive/` match too, and
@@ -138,8 +139,8 @@ On a closed ticket, a rejected one included, `set` takes only `tokens`. Its refu
 first: `move <ID> discovered --why "..."` (it writes; [how to move a ticket](03-move-a-ticket.md)). `team` is
 refused there too with `is not set this way`, which does not mention reopening.
 
-A new `title` does not rename the file. Before approval, `section` writes a section's text again (on a ticket that
-was closed once, it only adds).
+A new `title` does not rename the file. Before approval, and while no yes of the owner is recorded, `section`
+writes a section's text again (on a ticket that was closed once, it only adds).
 
 ## Escalation
 

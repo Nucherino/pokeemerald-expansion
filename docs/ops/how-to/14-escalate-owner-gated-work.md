@@ -195,7 +195,12 @@ the game, something public, or paid jobs.
 ## Rollback
 
 The read steps have nothing to roll back. For a yes recorded in error on an open ticket, `ticket.py` has no word
-that removes it: **no rollback is defined.** Do not edit the ticket by hand; tell the orchestrator and the owner.
+that only removes it. **The orchestrator** takes it back by closing the ticket and reopening it
+(`move ID rejected --why TEXT`, then `move ID discovered --why TEXT`; both write). The reopening sets the yes aside
+into the Log, with the builder, the reviewer and the tests. The ticket starts again at `discovered`, its rejection
+stays under Decided, and from then on `section` only adds to a section's text. A ticket in `testing` goes to
+`implementing` before it can be rejected ([how to move a ticket](03-move-a-ticket.md)). Do not edit the ticket by
+hand; tell the orchestrator and the owner.
 
 ## Escalation
 

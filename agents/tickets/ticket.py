@@ -73,6 +73,9 @@ HEAD = re.compile(r"---\n(.*?\n)---\n", re.S)  # the header: from the first line
 FILE = r"[A-Z]+-[0-9]+-.*\.md"  # a ticket's file
 NUMBER = r"[0-9]{1,15}"
 WHO = r"[A-Za-z0-9][A-Za-z0-9 ._-]*"  # a builder's or a reviewer's name: nothing in it that could end the Log's quoting of it
+# What `set ID assignee NAME` says after its Log line's day and `by`. `check` reads a builder from a line that is this and
+# nothing more, and `log` refuses a text that is: a text that only quotes the words names nobody.
+BUILDER = r"assignee set to '([^'\n]*)' \(it was '[^)\n]*'\)\."
 ALWAYS = ["What", "Proposed change", "Log"]  # the sections every ticket has, also one migrated from the old form
 PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
 LOCK_SECONDS = 30
@@ -209,7 +212,7 @@ def person(name: str) -> str:
 
 def earlier_builders(body: str) -> list[str]:
     """Everyone the ticket's Log names as its builder at some time."""
-    return re.findall(r"assignee set to '([^']*)'", section(body, "Log"))
+    return re.findall(rf"^- \d{{4}}-\d{{2}}-\d{{2}}, [^:\n]+: {BUILDER}$", section(body, "Log"), re.M)
 
 
 def closed_once(ticket_id: str, body: str, states: list[str]) -> bool:
@@ -429,17 +432,23 @@ def log(ticket_id: str, text: str, by: str = "the orchestrator") -> None:
     text = " ".join(text.split())
     if not text:
         raise No("a line in the Log says something")
+    if re.fullmatch(BUILDER, text):
+        raise No("that text is the tool's own line for a builder, which `set ID assignee NAME` writes: say it in other words")
     write(path, t, add_to(body_of(path), "Log", log_line(by, text)))
 
 
 def set_section(ticket_id: str, name: str, text: str, by: str = "the orchestrator") -> None:
-    """One of the sections a proposal has, written before the ticket is approved. A ticket that was closed once only
-    gains lines (tests/evidence_check.py), so there the text is added under what the section says."""
+    """One of the sections a proposal has, written before the ticket is approved and while no yes of the owner is
+    recorded: a yes is for the words the owner saw. A ticket that was closed once only gains lines
+    (tests/evidence_check.py), so there the text is added under what the section says."""
     if name not in PROPOSAL_SECTIONS:
         raise No(f"'{name}' is not a section this writes: {', '.join(PROPOSAL_SECTIONS)}")
     path, t = find(ticket_id)
     if (t["resume"] if t["status"] in HELD else t["status"]) not in ORDER[:ORDER.index("approved")]:
         raise No(f"{ticket_id} is {t['status']}: its sections are written only before it is approved")
+    if t["owner_yes"] not in (NONE, UNKNOWN):
+        raise No(f"{ticket_id} has the owner's yes recorded: its text does not change under it. To take the yes back: "
+                 f"`move {ticket_id} rejected --why ...`, then `move {ticket_id} discovered --why ...`; then write the section and ask the owner again")
     lines = "\n".join(line.rstrip() for line in text.splitlines()).strip("\n")  # every kind of line end becomes one kind
     if not lines:
         raise No("a section says something")
@@ -679,7 +688,7 @@ def main(arguments: list[str] | None = None) -> int:
         if not main_checkout():
             raise No("this is a linked worktree: tickets are written in the main checkout only, by the orchestrator")
         if not re.fullmatch(WHO, getattr(a, "by", "the orchestrator")):
-            raise No("--by is one line: a name of letters, digits, spaces, dots and dashes")
+            raise No("--by is one line: a name of letters, digits, spaces, dots, dashes and underscores")
         lock, deadline = os.open(HERE, os.O_RDONLY), time.monotonic() + LOCK_SECONDS
         while True:  # one writer at a time: two would give out one number
             try:

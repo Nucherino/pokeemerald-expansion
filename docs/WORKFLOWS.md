@@ -701,9 +701,9 @@ it: the routing table does not ask for the orchestrator's tests there (TLS-120).
 ## Tickets
 
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,
-`… move ID STATE`, `… log ID "TEXT"`, `… section ID NAME "TEXT"` (the text of a ticket that is not yet approved),
-`… check`, `… board`. The fields, the states, which moves are legal, what each needs and what `check` finds:
-`agents/tickets/README.md`.
+`… move ID STATE`, `… log ID "TEXT"`, `… section ID NAME "TEXT"` (the text of a ticket that is not yet approved and
+has no yes of the owner recorded), `… check`, `… board`. The fields, the states, which moves are legal, what each
+needs and what `check` finds: `agents/tickets/README.md`.
 
 What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the agents
 whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents' records: the
