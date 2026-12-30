@@ -2166,3 +2166,61 @@ Times are UTC, Dec 30.
 - The orchestrator's recording slips since 20:51 (O78): the ledger's count row first said 20:55 where the clock
   said 20:53, and the handoff's block 21:04 where it said 21:03 (both corrected by a commit of their own); a
   launch text of 21:09 named 21:10 before the clock was read; the merge message of 21:12:11 named above.
+- 21:26:36 to 21:30:25. TLS-212's tests on the merged state: four test files, 227 tests, OK. In review.
+- 21:32:45. Nine follow-ups filed from the evening's reviews, QA and the landing's guard readers (DOC-037,
+  TLS-221 to TLS-228). Six are approved by the orchestrator, each changing no rule: small points of the settings
+  check, of the lock script, of the collector and the runner; tests that leave lock files in the machine's real
+  lock folder (1,192 counted); the files a simulator job builds on looked at when it is added; two sentences of
+  the commands document. Three wait for the owner: TLS-226 (a game's carried total, a held game's row, the
+  launcher's need of /proc), TLS-227 (which files under the stored results count as records when a ticket
+  closes), TLS-228 (the script that writes the reference pages under a guard).
+- 21:33:41 to 21:44:32. Four check machines published their parts of the story check for `c8204d5b`, each passed
+  on the ROM `015f9ed3`: part 3 (21:18:04 to 21:33:35, 931.2 s, published 21:33:41), part 4 (21:19:09 to
+  21:38:23, 1,154.1 s, published 21:38:29), part 5 (21:19:20 to 21:38:45, 1,164.9 s, published 21:38:51), part 1
+  (21:19:36 to 21:44:25, 1,489.3 s, published 21:44:32).
+- 21:34:01. TLS-132 merged as one commit (`7f2d7e56`: code as reviewed at `cc4f3af6`, documents as reviewed at
+  `c3b938c9`; 2 agents wrote and read the documents, 339,823 tokens), with the builder's one line of
+  `test_scheduler.py` outside the ticket's paths: the documents' reviewer confirmed it is the one settings line
+  and leaves the test as strict. Its tests on the merged state: 21:34:20 to 21:35:51 the tools' check, 157 tests,
+  OK (skipped=4); 21:35:51 to 21:36:07 the queue's tests, 84 tests, OK. In review (21:39:53).
+- 21:36:07 to 21:43:27. The whole folder of the orchestrator's tests on the merged state at `7f2d7e56` (O73): 749
+  tests in 440.071 s, OK, beside five real emulators of the landing's checks at its start and one at its end. The
+  tests that used to need a quiet machine passed (TLS-127 is in that state).
+- The two builders' lines of 21:18 ended: TLS-180 accepted at `efb5bdb2` (2 agents, 308,184 tokens) and TLS-215
+  at `d0806baf` (2 agents, 218,952 tokens). Two follow-ups filed and approved by the orchestrator, each changing
+  no rule (TLS-229, TLS-230). Their documents on a new integration branch from 21:41:07 (3 agents, 389,580
+  tokens, 489 s): two writers one after the other and one review: accept for both at `7d0da186`, nothing to fix.
+  Merged at 21:51:10 and 21:51:11, one commit each (`07fd1d0f`, `1c180c82`); the commands document, which both
+  change, took each ticket's own lines; every code file is byte for byte its reviewed commit's. Tests on the
+  merged state from 21:51:36 to 21:56:32: 123 and 114 tests, OK, beside the story part's four emulators. Both in
+  review. From `1c180c82` on, the audit branch's own ticket tool holds a recorded yes still (O43): paths and
+  tests are set before a yes is recorded.
+- 21:44:44. Two builders started side by side (their paths share no file): TLS-131 (a yes names the exact job and
+  its end day; a failed paid job waits for the owner; no players' job on a pool slot before one was measured:
+  O50) and TLS-213 (a check that no tracked script imports the simulator's file: O39). 21:58:59: a third, TLS-217
+  (the QA seat's name cannot be a ticket's builder or reviewer: O41).
+- 21:48:37. QA of the four merged tickets (batch L: TLS-143 with TLS-212, TLS-127, TLS-132) started at
+  `56ca01e6`, three QA agents in checkouts of their own. Beside it a reviewer's look (1 agent, 59,719 tokens) at
+  the two later changes under two tickets' paths (TLS-132's one line in `test_scheduler.py`, under TLS-127's
+  paths; TLS-132's sentence in the teams' guide, under TLS-212's): accept for both at that commit (stored
+  21:49:54).
+- 21:49:17. The landing's 18 other checks ended here at `c8204d5b`: all passed (the unit tests 817.7 s,
+  play-tools 592.5 s, the orchestrator's tests 389.3 s, smoke 76.4 s, calibration-check 50.2 s, server 47.3 s,
+  tools 42.4 s, double-ko 17.1 s, harness 11.4 s, palettes 6.7 s, the eight others under 3 s each).
+- Check machine 2 published nothing. Its session's record: created 21:14:30; it set the hooks path, fetched,
+  checked out the commit, started the build, and at 21:19:03 started its job in the background; at 21:19:05 it
+  called a tool of the session's connector that its brief does not ask for (to stop a session, with a made-up
+  id). Such a call waits in the machine's own session for a person's approval, and the session waited there from
+  then on; its branch stayed at the second landing's record. The orchestrator found it at 21:49, when the other
+  four had published, stopped the session (21:49:38) and ended it (21:50:15): by the commands document a machine
+  that has stopped early is ended and its part is run here. The 150 minutes the document gives a machine that
+  says nothing were not waited out, because a session that waits for a person does not go on by itself: the
+  orchestrator's reading of the document, named here so that it can be judged. Whether the job ran to its end on
+  that machine is not known: nothing of it was published, and the machine is gone. No notification was sent to
+  the owner (O59: only when a step cannot go on without them; this one could). Part 2 (DARK FIRE ICE STEEL)
+  started here at 21:50:22 in the landing's checkout, with the command the document names. The queue's job 2 gets
+  `slot-lost` with step 7's events. For the next landing the briefs tell a machine to call no tool of the
+  session's connector at all (DOC-034, widened for it).
+- The orchestrator's recording slips since 21:12 (O78): the entry for O53's start first said 21:28:53 where the
+  run's folder says 21:29:00 (corrected by a commit of its own); a builder's notes file named 22:00 where the
+  clock said 21:58 (corrected before the launch).
