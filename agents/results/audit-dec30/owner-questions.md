@@ -201,7 +201,7 @@ commit behind its named base (10:12). Each was put right in the record, and none
 - C: nothing more; the ledger lists each slip.
 
 **26. Tickets the orchestrator approved itself.** Your answer O22 was read as the 23 tickets that stood
-approved (the question said 22). Thirteen more were approved outside the set you saw for O27, as tool or
+approved (the question said 22). Fifteen more were approved outside the set you saw for O27, as tool or
 document fixes under `CLAUDE.md` ("you build without asking"); each came out of a review or a QA look and adds
 no rule to a push. By 10:06 UTC: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023. At 10:38: DOC-026 (a gap QA found
 in the list of pages a change touches). At 11:08: TLS-183 (edges of the evidence check that two reviewers left
@@ -209,15 +209,17 @@ open). Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose f
 (the reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow test's two
 readers still differ on two shapes), DOC-028 (three sentences about the settings check that are not exact),
 TLS-188 (two places the settings check does not look) and TLS-189 (a reference page names a guarded file that
-is not there, which would make the documents check fail when TLS-141 lands). Of the thirteen one is built and
-closed (DOC-023), four are being built (TLS-182, TLS-189, DOC-027, DOC-028; TLS-182 is accepted by its
-reviewer) and the others wait their turn. Two more follow-ups were filed and are NOT approved, because each
-changes what every later push is asked: TLS-184 (a tracked Python file named like a standard module becomes a
-fault of the settings check) and TLS-185 (a change to one of the three scripts that start players needs a
-second party's word). They wait for this answer.
-- A (usual practice): you confirm or strike each of the thirteen by name, and say yes or no to TLS-184 and to
+is not there, which would make the documents check fail when TLS-141 lands). At 12:35: TLS-190 (the queue
+gives no slot to a players or simulator job whose commit `dev` does not hold; today only the machine refuses,
+after its session is paid for) and DOC-029 (one sentence of the reviewer's role file). Of the fifteen, four are
+built and closed (DOC-023, TLS-182, DOC-027, DOC-028), one is accepted by its reviewer (TLS-189), three are
+with builders (TLS-178, TLS-183, TLS-187) and the others wait their turn. Two more follow-ups were filed and are
+NOT approved, because each changes what every later push is asked: TLS-184 (a tracked Python file named like a
+standard module becomes a fault of the settings check) and TLS-185 (a change to one of the three scripts that
+start players needs a second party's word). They wait for this answer.
+- A (usual practice): you confirm or strike each of the fifteen by name, and say yes or no to TLS-184 and to
   TLS-185.
-- B (best fit): you confirm the thirteen together; from now on a follow-up found in review is filed as approved
+- B (best fit): you confirm the fifteen together; from now on a follow-up found in review is filed as approved
   only when it changes no rule; TLS-184 and TLS-185 are built on your yes to each.
 - C: all go back to proposed; what is built of them is taken out again.
 

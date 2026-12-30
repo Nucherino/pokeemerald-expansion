@@ -18,7 +18,7 @@ the seat probe (ended) and those five machines. No player and no simulator job h
   (what eight auditors found and four verifiers confirmed), `audit/leads.json` (the balance, player-experience and
   art leads' audits) and `audit/groups.json` (documentation, QA and release, the orchestrator itself and the
   caretakers), each with its verifiers' verdicts, and `probe/` (the seat probe's result). Its tickets are TLS-107
-  to TLS-189 and DOC-007 to DOC-028 (`agents/tickets/BOARD.md`; the closed ones are in
+  to TLS-190 and DOC-007 to DOC-029 (`agents/tickets/BOARD.md`; the closed ones are in
   `agents/tickets/CLOSED.md`). What waits for the owner is in `owner-questions.md` there: thirty points, each with
   three options.
 - **What is true now that was not.** GitHub refuses the deletion of `master` and `dev` and every push to them that
@@ -66,7 +66,7 @@ the seat probe (ended) and those five machines. No player and no simulator job h
   since the first landing, everything of this paragraph up to TLS-120; the second landing's candidate adds
   TLS-168, TLS-145, TLS-169, DOC-019, DOC-020, TLS-140, TLS-122, TLS-150, TLS-134, TLS-170, DOC-021 and DOC-023;
   TLS-167, TLS-135, TLS-171, DOC-022, TLS-165, TLS-182, TLS-137, DOC-027 and DOC-028 wait for the third.
-  Fifty-five of the audit's 105 tickets are closed.
+  Fifty-five of the audit's 107 tickets are closed.
   Each was built by one party, read by a
   reviewer that did not build it and found ready by QA that did neither, with one exception: the branch rules
   (TLS-118) were set by the owner by hand and read back by the orchestrator. One is closed with a line of its
@@ -90,7 +90,7 @@ the seat probe (ended) and those five machines. No player and no simulator job h
   tickets the proposed tool fixes and documents that need no yes of the owner's are built too, under the same rule
   of three parties (O27): 17 of the set the owner saw are approved since, and two of it stay proposed with the
   reason in their Logs (TLS-163 is about the game's own tests, which are frozen in this audit; TLS-133 depends on a
-  ticket that needs a yes). Thirteen more were filed after that answer and approved by the orchestrator as tool
+  ticket that needs a yes). Fifteen more were filed after that answer and approved by the orchestrator as tool
   fixes or corrections of documents, outside the set the owner saw; point 26 of the questions page names them.
   The stop at 40% of the week is lifted since about 08:27 UTC: the whole week may be used
   (O25), with no pause at the marks, a report at each, and the end planned at 90% of the orchestrator's estimate

@@ -183,6 +183,7 @@ reviewed and checked each, as it happens.
 | DOC-026 | The list of pages a change touches takes a path written from inside `app/` |  |  |  | approved |
 | DOC-027 | The reviewer's role file names the verdicts the ticket tool takes | doc-keeper-49 | code-reviewer: accept | ready | complete |
 | DOC-028 | Three sentences about the settings check say what the check does | doc-keeper-49 | code-reviewer: accept | ready | complete |
+| DOC-029 | The reviewer's role file says which verdict a change outside the ticket's paths gets |  |  |  | approved |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -266,6 +267,7 @@ reviewed and checked each, as it happens.
 | TLS-187 | The workflow's test says where its two readers still differ | coder-86 |  |  | implementing |
 | TLS-188 | The settings check sees a model in a command or a skill file, and a second effort in a launcher |  |  |  | approved |
 | TLS-189 | The page of the gate's checks names a guarded file that is not there without saying it exists | coder-80 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-190 | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold |  |  |  | approved |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
