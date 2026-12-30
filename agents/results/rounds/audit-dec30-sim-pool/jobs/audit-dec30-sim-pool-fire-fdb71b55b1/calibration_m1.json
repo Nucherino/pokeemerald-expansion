@@ -1,0 +1,66 @@
+{
+ "runs": [
+  {
+   "config": "9b677ef88bda",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "average",
+    "healed": false,
+    "levers": {
+     "all": {}
+    },
+    "rom": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "b2e64f557ddab96d29f9464f17a69c6d9d6d9c8d",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     0
+    ],
+    "profile": "",
+    "seed": 0,
+    "n": 20,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "ROXANNE_1"
+    ],
+    "types": [
+     "FIRE"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "full",
+     "partial",
+     "none"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "average",
+    "weak": 3,
+    "levers": {
+     "all": {},
+     "per_boss": {}
+    }
+   },
+   "commit": "531e592971b7c228cf7ac5ad95f00db974a7618e",
+   "uncommitted": false,
+   "fights": 60,
+   "seeds": "7cfa15c7b34a",
+   "run": "3789f0e09584"
+  }
+ ]
+}
