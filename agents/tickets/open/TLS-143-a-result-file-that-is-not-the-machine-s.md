@@ -3,7 +3,7 @@ id: TLS-143
 team: tools
 owner_team: engineering
 title: A result file that is not the machine's is a fault of the round
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -78,3 +78,5 @@ the manifest's `faults` every time the round is collected, with or without `--fr
 - 2026-12-30, orchestrator: The four lines above are the agents' own: the writer of this ticket's documents on the integration branch t/docs-j7 (the ticket's code as reviewed at c3786953, then the documents), a reviewer that wrote none of it (fix: one sentence beside the changed text still said that a run of the collector without `--check` changes no stored file, which is untrue for the stored round audit-dec30-sim since this change; one doubled sentence), a second writer that put both right, and the second look: accept at 2ab569c3 (4 agents, 377,725 tokens). What the writer added beyond the builders' proposals: one sentence in the check machine's brief (CHECKER.md, step 6: a line that says the job did not run its command) and one in the pool machine's brief (WORKER.md, step 5); both briefs are read by cloud machines, so QA reads them again. The reviewer's note that the collector's own opening text says 'what --check says' where 'its exit code' would be exact is outside the writer's reach and is kept for a follow-up. Merged as ONE commit (code and documents) once the fourth landing's commit is cut, so that the landing holds only what QA has read.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged as 651f44ef (code as reviewed at c3786953, documents as reviewed at 2ab569c3); its tests run on the merged state
+- 2026-12-30, orchestrator: Tests on the merged state, by the orchestrator in a checkout of its own at 651f44ef (Dec 30, 21:15:37 to 21:18:19 UTC, no emulator playing at the start or the end, load 0.90 at the start): `python3 -m unittest test_aggregate test_run_job test_scheduler test_sim_jobs`: Ran 216 tests in 161.494s, OK. On the audit branch at the merge: `reference.py --check`: 6 reference pages checked, 0 differ; `tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; `check_config.py`: four lines, each 0 faults; `ticket.py check`: 418 tickets, 0 faults; `tests/evidence_check.py`: 0 changed or missing. The four code files are byte for byte those of the reviewed commit c3786953 (cmp).
+- 2026-12-30, orchestrator: testing to review. merged as one commit; the reviewer accepted the code at c3786953 and the documents at 2ab569c3, and the merged files are those; QA next (batch L)
