@@ -5,9 +5,12 @@
 
 On a pool machine `dev` alone decides what may run: the queue, and from agents/config/resources.yaml the sections
 `spending` (the approval), `pool`, `job_kinds` (the kinds with their command patterns) and `retired_profiles` (DEVS),
-all as one fetch holds them; a `dev` with no `retired_profiles` retires nothing, and one where it is anything but a
-list of names runs nothing. `priorities`, the machine's own sections, and the locks a job takes with its time limit,
-are this checkout's. With --here all of it is.
+all read from the one commit one fetch brought; a `dev` with no `retired_profiles` retires nothing, and one where it is
+anything but a list of names runs nothing. `priorities` and the machine's own sections are this checkout's. A kind's
+limits are `dev`'s too: the locks and the time limit are read from this checkout, so a job whose kind has other
+`minutes`, `emulators`, `groups` or `retries` here than on `dev` does not run on a slot. With --here all of the settings
+are this checkout's and nothing is compared. Starts of this script in one repository take turns to fetch, and a fetch
+that fails is tried once more after a short wait.
 
 A kind of job says on which commit a slot may run it (`commit` in `job_kinds`, read from `dev`). `any`: every commit,
 also one on its way to `dev`, as the checks need. `on dev`, and a kind without the setting or with another word: only a
@@ -15,19 +18,26 @@ commit that `dev`, as that same fetch brought it, holds, so that no result of a 
 `dev`. A `dev` that cannot be fetched runs nothing of either sort. --here does not ask this.
 
 Nothing runs (exit 3, one line that says why) unless all of this holds:
-- the queue has the job, and its entry is whole (scheduler.py, `fault`: its kind, where it runs, its state, its
+- the queue has the job, once, and its entry is whole (scheduler.py, `fault`: its kind, where it runs, its state, its
   tries, its commit and ROM, and a command that is one its kind may run, to the last word);
+- its commit is a commit's id, not that of an annotated tag or another object;
+- on a slot, its kind's limits are the same here as on `dev` (above);
 - for a slot, it is assigned to that slot; here, it is a job for here that waits, and no other queued job runs here;
 - for a slot, unless its kind says `commit: any`, `dev` holds its commit;
 - it is not held: it has the owner's dated yes where it needs one, and the spending approval is recorded where it
   costs tokens (scheduler.py, `held`);
 - the folders a game is made of, played with and checked with (SOURCES) are in this checkout exactly those of the
   job's commit, with nothing changed and nothing new in them, and the built ROM has the job's sha1; a file of the
-  stored results that the command names (a simulator job's levels, shapes or options) is the commit's as well;
+  stored results that the command names (a simulator job's levels, shapes or options) is the commit's as well; none
+  of these files is marked assume-unchanged or skip-worktree, which would hide a change of it;
 - for a kind of job that says `reads: everything` in `job_kinds`, every tracked file is the job's commit's and nothing
   in the whole checkout is changed or new (whole_checkout says what is left out); another word there runs nothing;
 - this try of the job has no record here yet;
 - no run of the job is already under way on this machine. Such a second run writes nothing in the job's folder.
+
+Replace refs (`git replace`) are ignored by this script's own git calls. Not held: a checkout whose remote, refs,
+index, ignore rules or git settings were changed on purpose in another way, and a job whose commit has an older copy of
+this script, since the machine runs the copy of the job's commit.
 
 Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). A job whose command
 leaves programs running (the players: `detached` in its kind) lasts until those have ended; it is not recorded as
@@ -44,13 +54,16 @@ is not settled.
 Where the record goes: agents/results/rounds/ROUND/jobs/ID/ when the job names its round, else agents/runs/jobs/ID/
 (not in git). With --here the job's start and end are also written into this checkout's queue. With --slot the
 queue is not written: the orchestrator records what happened (scheduler.py event) from the record a machine pushes.
-When a job ran here and the queue does not take its end, one line says so and names the record (exit 1).
+When a job ran here and the queue does not take its end, one line says so and names the record (exit 1). A record
+that cannot be written is one line too (exit 1): the command ran, and which file could not be written; the queue is
+then not told that the job ended.
 """
 import argparse
 import contextlib
 import fcntl
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -72,6 +85,8 @@ SOURCES = ["Makefile", "app", "tests", "agents/mcp", "agents/players", "agents/s
            f":(exclude){QUEUE}", f":(exclude){job_auth.FILE}"]  # the two lists change while jobs run; they are read, not run
 RECORDS = re.compile(r"agents/(results/rounds/[^/]+/jobs|runs/jobs)/")  # where folder_of() puts a job's record
 STILL_RUNNING_SECONDS = 60
+FETCH_AGAIN_SECONDS = 2  # a fetch that failed (another git may have been writing the ref) is tried once more, after this
+LIMITS = ("minutes", "emulators", "groups", "retries")  # what of a job's kind must be `dev`'s on a slot
 REFUSED = 3
 STATES = {0: "done", locks.LOCK_TIMEOUT: "lock-timeout", locks.TIMED_OUT: "timed-out"}
 
@@ -80,15 +95,46 @@ class No(Exception):
     """Why the job does not run."""
 
 
-def on_dev() -> tuple[dict, dict]:
-    """The queue as `dev` has it on GitHub now, and the sections DEVS of its settings, from the same fetch."""
+class Unwritten(Exception):
+    """The command ran and its record could not be written: the record, its file and why."""
+
+
+def git(*words: str) -> subprocess.CompletedProcess:
+    """job_auth's git, with replace refs ignored: `git replace` shows one object in the place of another."""
+    return job_auth.git("--no-replace-objects", *words)
+
+
+@contextlib.contextmanager
+def one_fetch():
+    """Starts in one repository, its worktrees included, take turns: two fetches at once race for one ref and one of
+    them fails. The lock is on git's own folder, so no file is made; the holder's git calls have their time limit."""
+    handle = os.open(REPO / git("rev-parse", "--git-common-dir").stdout.strip(), os.O_RDONLY)
     try:
-        fetched = job_auth.git("fetch", "--quiet", "--no-tags", "origin", f"+refs/heads/{job_auth.BRANCH}:{job_auth.REF}")
-    except subprocess.TimeoutExpired:
-        raise No(f"`{job_auth.BRANCH}` could not be fetched in time, so nothing says what this machine is to run") from None
-    shown = job_auth.git("show", f"{job_auth.REF}:{QUEUE}") if not fetched.returncode else fetched
-    if fetched.returncode or shown.returncode:
-        raise No(f"`{job_auth.BRANCH}` could not be fetched or has no {QUEUE}, so nothing says what this machine is to run")
+        fcntl.flock(handle, fcntl.LOCK_EX)
+        yield
+    finally:
+        os.close(handle)
+
+
+def on_dev() -> tuple[dict, dict, str]:
+    """The queue as `dev` has it on GitHub now, the sections DEVS of its settings, and the id of the one commit both
+    were read from: the ref is asked once, so that nothing that moves it can mix two states of `dev`."""
+    words = ("fetch", "--quiet", "--no-tags", "origin", f"+refs/heads/{job_auth.BRANCH}:{job_auth.REF}")
+    with one_fetch():
+        try:
+            fetched = git(*words)
+            if fetched.returncode:
+                time.sleep(FETCH_AGAIN_SECONDS)
+                fetched = git(*words)
+        except subprocess.TimeoutExpired:
+            raise No(f"`{job_auth.BRANCH}` could not be fetched in time, so nothing says what this machine is to run") from None
+        if fetched.returncode:
+            raise No(f"`{job_auth.BRANCH}` could not be fetched (tried twice), so nothing says what this machine is to run")
+        dev = git("rev-parse", "--verify", "--quiet", f"{job_auth.REF}^{{commit}}").stdout.strip()
+    shown = git("show", f"{dev}:{QUEUE}") if dev else None
+    if shown is None or shown.returncode:
+        raise No(f"`{job_auth.BRANCH}` could not be fetched or has no {QUEUE}, so nothing says what this machine is to run "
+                 "(the fetch went through: the file is not there)")
     try:
         data = json.loads(shown.stdout)
         assert isinstance(data["jobs"], list) and all(isinstance(job, dict) for job in data["jobs"])
@@ -96,7 +142,7 @@ def on_dev() -> tuple[dict, dict]:
         raise No(f"{QUEUE} on `{job_auth.BRANCH}` cannot be read as a queue") from None
     unread = f"{job_auth.RESOURCES} on `{job_auth.BRANCH}` cannot be read, so nothing says what may run here"
     try:
-        shown = job_auth.git("show", f"{job_auth.REF}:{job_auth.RESOURCES}")
+        shown = git("show", f"{dev}:{job_auth.RESOURCES}")
         if shown.returncode:
             raise No(f"`{job_auth.BRANCH}` has no {job_auth.RESOURCES}, so nothing says what may run here")
         settings = conf.loads(shown.stdout, job_auth.RESOURCES)
@@ -108,44 +154,74 @@ def on_dev() -> tuple[dict, dict]:
     retired = settings.get("retired_profiles", [])
     if not isinstance(retired, list) or not all(isinstance(name, str) for name in retired):
         raise No(f"{job_auth.RESOURCES} on `{job_auth.BRANCH}`: retired_profiles is not a list of names")
-    return data, {**{name: settings.get(name) for name in DEVS}, "retired_profiles": retired}
+    return data, {**{name: settings.get(name) for name in DEVS}, "retired_profiles": retired}, dev
 
 
-def whole_checkout(commit: str, reads) -> None:
+def same_limits(name: str, here, devs: dict) -> None:
+    """No, unless the job's kind as this checkout has it, which the locks and the time limit are read from, has `dev`'s
+    limits. Nothing is taken over from `dev`: the run is refused."""
+    if not isinstance(here, dict):
+        raise No(f"this checkout's {job_auth.RESOURCES} has no kind {name}, so its locks cannot be taken")
+    for limit in LIMITS:
+        mine, theirs = (sorted(value, key=str) if isinstance(value, list) else value for value in (here.get(limit), devs.get(limit)))
+        if mine != theirs:  # the order of the groups says nothing, so both are sorted
+            raise No(f"its kind {name} has `{limit}` {mine!r} in this checkout's {job_auth.RESOURCES} and {theirs!r} on "
+                     f"`{job_auth.BRANCH}`, and on a slot a kind's limits are `{job_auth.BRANCH}`'s")
+
+
+def not_hidden(*paths: str) -> None:
+    """No, when git is told not to look at one of these files: status and diff would then not show its change."""
+    listed = git("ls-files", "-v", "--", *paths)
+    first = next((line[2:] for line in listed.stdout.splitlines() if line[0] == "S" or line[0].islower()), None)
+    if listed.returncode or first:
+        raise No(f"git is told not to look at a file here ({first or 'git ls-files failed'}: assume-unchanged or "
+                 "skip-worktree), so a change of it would not be seen")
+
+
+def whole_checkout(commit: str, reads, alive: str) -> None:
     """For a kind of job with the setting `reads`: No, unless every tracked file of the last commit here is as the job's
     commit has it and nothing is changed or new. Left out: the queue, the list of authorized jobs, and in the record
-    folders the committed files that the job's commit does not have (the records of earlier jobs on this branch)."""
+    folders the committed files that the job's commit does not have (the records of earlier jobs on this branch).
+    `alive`: the job's own still-running.json, which the line names for what it is."""
     if reads != "everything":
         raise No(f"its kind's setting `reads` is {reads!r}, and only `everything` is defined")
     paths = [".", f":(exclude){QUEUE}", f":(exclude){job_auth.FILE}"]
-    differ = job_auth.git("diff", "--name-status", "--no-renames", commit, "HEAD", "--", *paths)
+    differ = git("diff", "--name-status", "--no-renames", commit, "HEAD", "--", *paths)
     first = next((path for how, path in (line.split("\t", 1) for line in differ.stdout.splitlines())
                   if how != "A" or not RECORDS.match(path)), None)
     if differ.returncode or first:
         raise No(f"the sources here are not those of the job's commit {commit[:10]} ({first or 'git diff failed'})")
-    changed = job_auth.git("status", "--porcelain", "--untracked-files=all", "--", *paths)
+    changed = git("status", "--porcelain", "--untracked-files=all", "--", *paths)
+    if any(line[3:] == alive for line in changed.stdout.splitlines()):  # a second start of a job that names a round sees it
+        raise No(f"a run of it is under way on this machine, or was cut off: {alive} is there")
     if changed.returncode or changed.stdout.strip():
         first = changed.stdout.splitlines()[0][3:] if changed.stdout.strip() else "git status failed"
         raise No(f"the sources here have changes that are not committed ({first})")
+    not_hidden(*paths)
 
 
 def this_checkout(job: dict, kind: dict) -> None:
     commit = job["commit"]
-    if job_auth.git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
+    if git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
         raise No(f"this checkout does not have the job's commit {commit[:10]}")
+    if other := scheduler.not_a_commit(commit):  # git peels a tag, so everything below would pass on the commit it names
+        raise No(other)
     if "reads" in kind:  # more than the comparison of SOURCES below, which every kind still passes
-        whole_checkout(commit, kind["reads"])
-    if job_auth.git("diff", "--quiet", commit, "HEAD", "--", *SOURCES).returncode:
+        whole_checkout(commit, kind["reads"], f"{folder_of(job).relative_to(REPO)}/still-running.json")
+    if git("diff", "--quiet", commit, "HEAD", "--", *SOURCES).returncode:
         raise No(f"the sources here are not those of the job's commit {commit[:10]}")
-    changed = job_auth.git("status", "--porcelain", "--untracked-files=normal", "--", *SOURCES)
+    changed = git("status", "--porcelain", "--untracked-files=normal", "--", *SOURCES)
     if changed.returncode or changed.stdout.strip():
         first = changed.stdout.splitlines()[0][3:] if changed.stdout.strip() else "git status failed"
         raise No(f"the sources here have changes that are not committed ({first})")
+    not_hidden(*SOURCES)
     command = job.get("command") or []
     for place, word in enumerate(command):  # what the command reads from the stored results (levels, shapes, options) is the commit's too
         if word.startswith("agents/results/") and (not place or command[place - 1] not in scheduler.WRITES) and (
-                job_auth.git("ls-files", "--error-unmatch", "--", word).returncode or job_auth.git("diff", "--quiet", commit, "--", word).returncode):
+                git("ls-files", "--error-unmatch", "--", word).returncode or git("diff", "--quiet", commit, "--", word).returncode):
             raise No(f"its command reads {word}, which is not here as the job's commit {commit[:10]} has it")
+        if word.startswith("agents/results/"):
+            not_hidden(word)
     rom = REPO / "app/pokeemerald.gba"
     if not rom.is_file():
         raise No("there is no built ROM here")
@@ -153,12 +229,12 @@ def this_checkout(job: dict, kind: dict) -> None:
         raise No("the ROM built here is not the job's ROM")
 
 
-def on_reviewed_commit(job: dict, kind: dict) -> None:
-    """No, unless the job's kind says `commit: any` or `dev`, as on_dev() has just fetched it, holds the job's commit."""
-    if kind.get("commit") == "any" or not job_auth.git("merge-base", "--is-ancestor", job["commit"], job_auth.REF).returncode:
+def on_reviewed_commit(job: dict, kind: dict, dev: str) -> None:
+    """No, unless the job's kind says `commit: any` or `dev`, the commit on_dev() has just read, holds the job's commit."""
+    if kind.get("commit") == "any" or not git("merge-base", "--is-ancestor", job["commit"], dev).returncode:
         return
     only = f"and a {job['kind']} job runs only on one that it holds"
-    if job_auth.git("rev-parse", "--is-shallow-repository").stdout.strip() == "true":  # git's no may be for want of history
+    if git("rev-parse", "--is-shallow-repository").stdout.strip() == "true":  # git's no may be for want of history
         raise No(f"this checkout is shallow and does not show that `{job_auth.BRANCH}` holds its commit {job['commit'][:10]}, "
                  f"{only}: run `git fetch --unshallow origin`, then this again")
     raise No(f"`{job_auth.BRANCH}` does not hold its commit {job['commit'][:10]}, {only}")
@@ -170,6 +246,8 @@ def checked(queue: scheduler.Queue, job_id: str, slot: int | None, now: str) -> 
         job = queue.job(job_id)
     except scheduler.No as why:
         raise No(str(why)) from None
+    if sum(isinstance(other, dict) and other.get("id") == job_id for other in queue.data["jobs"]) > 1:
+        raise No("the queue has more than one entry with its id, and which one is meant cannot be told")
     if queue.fault(job):
         raise No(f"the queue's entry is not whole: {queue.fault(job)}")
     if slot is not None and (job.get("where") != "pool" or job.get("state") != "assigned" or job.get("slot") != slot):
@@ -227,7 +305,8 @@ def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
 
     def still_running() -> None:
         while True:
-            alive_file.write_text(json.dumps({"job": job["id"], "try": attempt, "started": record["started"], "at": clock()}) + "\n")
+            with contextlib.suppress(OSError):  # a folder that cannot be written is told by the record, at the end
+                alive_file.write_text(json.dumps({"job": job["id"], "try": attempt, "started": record["started"], "at": clock()}) + "\n")
             if ended.wait(STILL_RUNNING_SECONDS):
                 return
 
@@ -238,10 +317,14 @@ def run(job: dict, slot: int | None, clock=scheduler.now_text) -> dict:
     finally:
         ended.set()
         beat.join()
-        alive_file.unlink(missing_ok=True)
+        with contextlib.suppress(OSError):  # it must not take the place of the record's own line
+            alive_file.unlink(missing_ok=True)
     record.update(ended=clock(), exit_code=code, state=STATES.get(code, "failed"))
     record["minutes"] = round(scheduler.minutes(record["ended"], record["started"]), 1)
-    record_file.write_text(json.dumps(record, indent=1) + "\n")
+    try:
+        record_file.write_text(json.dumps(record, indent=1) + "\n")
+    except OSError as why:
+        raise Unwritten(record, record_file.relative_to(REPO), why) from None
     return record
 
 
@@ -267,11 +350,11 @@ def main(arguments: list[str] | None = None) -> int:
                     queue.event("started", job["id"], now)
                     local.write_text(json.dumps(queue.data, indent=1) + "\n")
             else:
-                data, devs = on_dev()
+                data, devs, dev = on_dev()
                 job = checked(scheduler.Queue(data, {**settings, **devs}), args.job, args.slot, now)
-                on_reviewed_commit(job, devs["job_kinds"][job["kind"]])
-                if job["kind"] not in (settings.get("job_kinds") or {}):  # the locks and the time limit are read here
-                    raise No(f"this checkout's {job_auth.RESOURCES} has no kind {job['kind']}, so its locks cannot be taken")
+                on_reviewed_commit(job, devs["job_kinds"][job["kind"]], dev)
+                kinds = settings.get("job_kinds")  # the locks and the time limit are read here
+                same_limits(job["kind"], kinds.get(job["kind"]) if isinstance(kinds, dict) else None, devs["job_kinds"][job["kind"]])
                 if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
                     raise No(f"try {job['tries'] + 1} of it already has a record here")
                 claim.enter_context(only_run(job))
@@ -284,6 +367,11 @@ def main(arguments: list[str] | None = None) -> int:
                     else:
                         queue.event("failed", job["id"], record["ended"], reason=f"{record['state']}, exit code {record['exit_code']}")
                     local.write_text(json.dumps(queue.data, indent=1) + "\n")
+    except Unwritten as lost:
+        ran, path, why = lost.args
+        print(f"job {args.job!r} ran ({ran['state']}, exit code {ran['exit_code']}), but its record {path} could not be written: {why}"
+              + ("; the queue still has it as running" if args.here else ""), file=sys.stderr)
+        return 1
     except (No, scheduler.No, conf.ConfError, OSError, ValueError, KeyError, TypeError) as why:
         if record is None:
             print(f"job {args.job!r} does not run: {why}", file=sys.stderr)

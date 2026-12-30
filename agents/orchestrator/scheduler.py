@@ -19,6 +19,12 @@ orchestrator has pushed it there.
 What the queue keeps to (agents/config/resources.yaml has the numbers). Every rule is checked when a job is added
 AND again each time the queue is planned or a job is started. An entry changed by hand is judged like a new one;
 what the script cannot see is a hand that sets a running job's state to done or withdrawn:
+- `retired_profiles` in the settings is a list of names, or left out; anything else is a fault of the settings, and
+  the queue is not read with them (status, add, plan, event, replay);
+- a job whose history is not a list is held, and nothing that would be written into it is recorded (`started`, `done`,
+  `failed`, `slot-lost`): it is put right by hand. The reason of `failed` and `slot-lost` is one line;
+- a job's commit is a commit's own id: a job for a slot whose id names another object this repository has, such as an
+  annotated tag, is held, whatever its kind says of commits. run_job.py refuses it on any machine;
 - an entry that is not whole (its kind, where it runs, its state, its tries, its commit and ROM, its command), two
   entries with one id, and two entries that hold one slot are reported as INVALID and never planned; and while
   such an entry says it is assigned or running, or its state cannot be read, it may hold a slot or this machine,
@@ -35,7 +41,8 @@ what the script cannot see is a hand that sets a running job's state to done or 
   the limit. An approval without `covers` covers nothing. A job that runs already is not stopped by it;
 - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit: an ancestor of
   refs/remotes/origin/dev, GitHub's `dev` as this checkout last fetched or pushed it (the local branch may hold
-  merges that no machine can see; nothing is fetched here). Without that ref, without the commit, or in a shallow
+  merges that no machine can see; this script runs no fetch, though in a partial clone git itself fetches a commit
+  it lacks when asked about it). Without that ref, without the commit, or in a shallow
   clone that does not show it, the job is held too, and the line says which. `add` takes such a job, held, and it
   is planned once `dev` holds the commit. run_job.py asks again on the machine. A job for this machine is not
   asked, as `run_job.py --here` does not ask. `replay` has no repository to ask: it plans every job as if `dev`
@@ -140,9 +147,24 @@ def plain(text) -> str:
     return re.sub(r"\s+", "", str(text)).casefold()
 
 
+def not_a_commit(commit: str) -> str:
+    """'' unless this repository has an object of this id that is no commit: git peels an annotated tag's id to the
+    commit it names, and a job's commit is a commit's own id."""
+    try:
+        what = job_auth.git("--no-replace-objects", "cat-file", "-t", commit).stdout.strip()
+    except (OSError, subprocess.TimeoutExpired):
+        return ""  # what git cannot be asked, not_on_dev says
+    return "" if what in ("", "commit") else f"its commit {commit[:10]} is the id of a {what}, not of a commit: a job names the commit itself"
+
+
+def history_fault(job: dict) -> str:
+    """'' unless the entry has a history that nothing can be added to."""
+    return "" if isinstance(job.get("history", []), list) else "its history is not a list, so what happens to it cannot be written into it"
+
+
 def not_on_dev(commit: str) -> str:
     """'' when this repository shows that `dev`, as DEV has it, holds the commit; else what stands in the way.
-    Nothing is fetched."""
+    No fetch is run here; in a partial clone git itself fetches a commit it lacks when asked about it."""
     short = commit[:10]
     try:
         if not job_auth.git("merge-base", "--is-ancestor", commit, DEV).returncode:
@@ -203,6 +225,9 @@ def settings_fault(settings) -> str:
                 re.compile(entry["rest"])
             except (re.error, RecursionError, OverflowError):
                 return f"{where}: the kind {name} has a rest that is not a pattern: {entry['rest'][:60]}"
+    retired = settings.get("retired_profiles", [])  # left out: nothing is retired. A text or a mapping would retire nothing too
+    if not isinstance(retired, list) or not all(isinstance(name, str) for name in retired):
+        return f"{where}: retired_profiles is not a list of names"
     spending = settings.get("spending")
     if isinstance(spending, dict) and spending.get("covers") is not None and job_auth.covers_fault(spending["covers"], kinds):
         return f"{where}: {job_auth.covers_fault(spending['covers'], kinds)}"  # without covers it is no fault: it covers nothing
@@ -381,6 +406,8 @@ class Queue:
             most = self.settings["spending"]["covers"]["machines"]
             if len(others) >= most:
                 return f"the spending approval covers {most} machines at once, and {len(others)} pool slots are in use (spending.covers.machines)"
+            if self.ask_dev and (other := not_a_commit(job["commit"])):
+                return other
             lacks = not_on_dev(job["commit"]) if self.ask_dev and kind.get("commit") != "any" else ""  # as run_job.py asks on the machine
             if lacks:
                 return f"a {job['kind']} job runs on a slot only on a commit that `{job_auth.BRANCH}` holds, and {lacks}"
@@ -469,7 +496,7 @@ class Queue:
         here_next = ""
         waiting = sorted((job for job in whole if job["state"] == "waiting"), key=lambda job: (self.rank(job), self.data["jobs"].index(job)))
         for job in waiting:
-            why = self.held(job, now, taken)
+            why = self.held(job, now, taken) or history_fault(job)
             if why:
                 orders.append(f"HELD: {job['id']} ({job['kind']}): {why}.")
                 continue
@@ -527,6 +554,8 @@ class Queue:
         why = self.fault(job)
         if why:
             raise No(f"{job_id}: the queue's entry is not whole ({why}); nothing is recorded on it")
+        if what != "heartbeat" and history_fault(job):
+            raise No(f"{job_id}: {history_fault(job)}: put the queue's file right by hand")
         pool = job["where"] == "pool"
         if what == "started":
             if job["state"] not in ("assigned", "waiting") or (job["state"] == "waiting" and pool):
@@ -547,6 +576,8 @@ class Queue:
             job["heartbeat"] = at
             return "still running"
         elif what in ("done", "failed", "slot-lost"):
+            if what != "done" and reason and reason.splitlines() != [reason]:
+                raise No(f"{job_id}: the reason holds a line break: give it as one line")
             if what == "done" and job["state"] != "running":
                 raise No(f"{job_id} is {job['state']}, not running")
             if job["state"] not in ("running", "assigned"):

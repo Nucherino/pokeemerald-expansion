@@ -965,6 +965,50 @@ class Withdrawn(unittest.TestCase):
                 self.gone(day(**fields), "old", "withdrawn by the orchestrator (replaced)")
 
 
+class ShapesAndLines(unittest.TestCase):
+    """What is refused because of its shape: retired_profiles, a history that nothing can be added to, and a reason of
+    two lines."""
+
+    def test_retired_profiles_that_are_not_a_list_of_names_are_a_fault_of_the_settings(self) -> None:
+        for shape in ("combined_1", "", {"name": "combined_1"}, None, 5, ["combined_1", 7], [["combined_1"]]):
+            settings = approved()
+            settings["retired_profiles"] = shape
+            with self.subTest(shape=shape):
+                self.assertEqual(scheduler.settings_fault(settings), "agents/config/resources.yaml: retired_profiles is not a list of names")
+                with self.assertRaisesRegex(scheduler.No, "retired_profiles is not a list of names"):
+                    scheduler.Queue({"jobs": []}, settings)
+        settings = approved()
+        del settings["retired_profiles"]
+        self.assertEqual(scheduler.settings_fault(settings), "")
+
+    def test_a_history_that_is_not_a_list_holds_the_job_and_takes_no_event(self) -> None:
+        for history in ("queued", None, 5, {"at": NOW}):
+            with self.subTest(history=history):
+                queue = queue_of(approved(), job("a", "sim-share"), job("here", "unit-tests", "here"))
+                for name in ("a", "here"):
+                    queue.job(name)["history"] = history
+                before = copy.deepcopy(queue.data)
+                said = "its history is not a list, so what happens to it cannot be written into it"
+                self.assertEqual(sorted(queue.plan(NOW, record=True)), [f"HELD: a (sim-share): {said}.", f"HELD: here (unit-tests): {said}."])
+                for what, name in (("started", "here"), ("done", "a"), ("failed", "a"), ("slot-lost", "a")):
+                    with self.assertRaisesRegex(scheduler.No, f"^{name}: {said}: put the queue's file right by hand$"):
+                        queue.event(what, name, NOW, session_ended=True)
+                self.assertEqual(queue.data, before)
+
+    def test_the_reason_of_a_failed_or_a_lost_job_is_one_line(self) -> None:
+        queue = queue_of(approved(), job("a", "sim-share"))
+        queue.plan(NOW, record=True)
+        queue.event("started", "a", NOW)
+        before = copy.deepcopy(queue.data)
+        for what in ("failed", "slot-lost"):
+            for reason in ("timed-out\na: done", "timed-out\r", "timed\u2028out"):
+                with self.subTest(what=what, reason=reason):
+                    with self.assertRaisesRegex(scheduler.No, "^a: the reason holds a line break: give it as one line$"):
+                        queue.event(what, "a", NOW, reason=reason, session_ended=True)
+                    self.assertEqual(queue.data, before)
+        self.assertIn("back in the queue", queue.event("failed", "a", NOW, reason="timed-out", session_ended=True))
+
+
 class GatePart(unittest.TestCase):
     def test_its_start_names_the_check_machines_brief_and_every_other_kind_the_workers(self) -> None:
         queue = queue_of(approved(), job("part", "gate-part", pin_slot=1), job("story", "story-check", pin_slot=2))
@@ -1095,6 +1139,15 @@ class OnlyWhatDevHolds(unittest.TestCase):
         self.assertEqual(self.given(orders), ["HELD old", "START tip"])
         self.assertIn(self.held("old", "sim-share", f"this checkout is shallow and does not show that origin/dev holds its commit {self.on[:10]} "
                                                     "(`git fetch --unshallow origin` brings the history)"), orders)
+
+
+    def test_a_tag_s_id_is_not_a_commit(self) -> None:
+        self.git("tag", "-a", "-m", "a made-up tag", "v1", self.on)
+        tag = self.git("rev-parse", "v1")
+        self.add(job("sim", "sim-share", commit=tag), job("part", "gate-part", commit=tag))  # on `dev` or not, whatever the kind says
+        why = f"its commit {tag[:10]} is the id of a tag, not of a commit: a job names the commit itself"
+        self.assertEqual(sorted(self.plan()), [f"HELD: part (gate-part): {why}.", f"HELD: sim (sim-share): {why}."])
+        self.assertEqual([j["state"] for j in json.loads(self.queue.read_text())["jobs"]], ["waiting", "waiting"])
 
 
 class CommandLine(unittest.TestCase):

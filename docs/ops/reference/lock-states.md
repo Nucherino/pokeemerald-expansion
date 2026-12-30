@@ -88,7 +88,7 @@ What `plan` prints and that moves no state:
 
 | Order | Means |
 |---|---|
-| `HELD` | the job lacks a yes or an approval that covers it, a limit is reached, or it is for a slot, without `commit: any`, and `dev` does not show its commit |
+| `HELD` | the job lacks a yes or an approval that covers it, a limit is reached, its history is not a list, or it is for a slot and its commit is a tag's or another object's id, or (without `commit: any`) `dev` does not show it |
 | `WAITS` | no slot, or another job runs here, or an entry of the queue cannot be read |
 | `RUN HERE` | the command to run it on this machine |
 | `LOOK` | a slot's job has not started, or sends no "still running" file, for over 30 minutes |
@@ -104,7 +104,7 @@ are in `agents/orchestrator/tests/test_scheduler.py`.
 | Exit code | Means | Shown by |
 |---|---|---|
 | 0 | ran; record state `done` | `test_a_made_up_job_runs_here_to_its_record` |
-| 1 | ran, and not `done`; or the queue did not take its end | `test_a_failure_goes_back_once_and_then_stops` |
+| 1 | ran, and not `done`; or the queue did not take its end; or its record could not be written | `test_a_failure_goes_back_once_and_then_stops`; `test_on_a_slot_the_line_says_that_the_command_ran` (in `test_run_job.py`) |
 | 3 | does not run; one line says why | `test_two_runs_of_one_job_at_once_and_a_second_job_beside_it` |
 
 | Written | Where | When |

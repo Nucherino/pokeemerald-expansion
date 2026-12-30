@@ -80,7 +80,8 @@ same here and in `agents/orchestrator/CHECKER.md`:
    (FOLDER: the checkout the candidate was built in; the yes is the owner's, copied). It refuses a ROM that is
    not the one the build's newest record names. Then `python3 agents/orchestrator/scheduler.py add PLAN.json` and
    `python3 agents/orchestrator/scheduler.py plan`; the queue's commit goes to `dev` with its own checks. The
-   kind and the approval that covers it must be on `dev` too, because a machine reads them there.
+   kind and the approval that covers it must be on `dev` too, because a machine reads them there, and a candidate
+   that changes that kind's limits is refused on a slot ("Jobs and locks").
 3. In the candidate's checkout `dev` is merged into the candidate and that branch is pushed. The merge commit is
    the one that is checked: nothing but records may be committed on it until the push. From here to the push of
    step 6 `dev` takes no other commit, no queue's event either: the push would be no fast-forward any more, and
@@ -616,16 +617,19 @@ plans. The file starts nothing.
     commit when asked about it). Without that ref, without the commit, where a shallow clone does not show that
     `dev` holds it, or where git cannot be asked, the job is held too, and the line says which. `add` takes such a
     job, held. A job for this machine is not asked, and `replay` asks about no commit. The queue asks first, and
-    `run_job.py --slot` asks again on the machine. What is left open: the queue reads a kind's `commit` from its
-    own checkout's settings, the machine from `dev`; an annotated tag's id written as the commit passes, here and
-    on a machine that has the tag; a replace ref (`git replace`) of its own checkout can make a commit count,
-    which a machine without that ref refuses; and `sim_jobs.py`'s count of the jobs the queue would hold leaves
-    this hold out. A job given its slot by a hand in the queue file gets no order and no recorded start, but a
-    machine whose commit has a `run_job.py` from before this rule would still run it;
+    `run_job.py --slot` asks again on the machine. A job for a slot is also held, whatever its kind says of
+    commits, when this repository has its commit's id as an annotated tag or another object, not as a commit;
+    `run_job.py` refuses such an id on any machine. What is left open: the queue reads a kind's `commit` from its
+    own checkout's settings, the machine from `dev`; a replace ref (`git replace`) of its own checkout can make a
+    commit count, which the machine refuses, as `run_job.py` ignores replace refs; and `sim_jobs.py`'s count of
+    the jobs the queue would hold leaves this hold out. A job given its slot by a hand in the queue file gets no
+    order and no recorded start, but a machine whose commit has a `run_job.py` from before this rule would still
+    run it;
   - the same work is not queued twice (the same key, or the same kind, command, commit and ROM) unless the job
-    says it is a repeat on purpose; a retired profile is refused. The key is the planner's name for the work, and
-    the queue does not compute it (`sim_jobs.py` makes a simulator job's from the planner's line, without `-j` and
-    the result files, with the commit and the ROM);
+    says it is a repeat on purpose; a retired profile is refused, and a `retired_profiles` that is not a list of
+    names is a fault of the settings, with which the queue is not read. The key is the planner's name for the
+    work, and the queue does not compute it (`sim_jobs.py` makes a simulator job's from the planner's line,
+    without `-j` and the result files, with the commit and the ROM);
   - a command must start, word for word, as one of its kind's, and every word after that must fit that command's
     pattern: what the pattern does not name is refused, and no more emulators (`-j`) than its kind is counted
     with. A simulator job names its two result files, in its own folder of its round
@@ -650,7 +654,9 @@ plans. The file starts nothing.
     says that the orchestrator has seen that it no longer runs; the machine's locks still count its programs until
     they end. The entry stays in the file as `withdrawn`, with its reason, id and tries. It is never planned again,
     takes no later event, and `status` lists it apart. Its id stays taken, and the same work is queued again only
-    by a job that says `repeat_on_purpose`;
+    by a job that says `repeat_on_purpose`. A history that is not a list also stops `started`, `done`, `failed`
+    and `slot-lost`, and `plan` prints HELD for such an entry that waits. The reason of `failed` and `slot-lost`
+    is one line too;
   - an entry that is not whole, an id two entries have and a slot two entries hold are reported as INVALID
     and never planned, and while such an entry says it is assigned or running (or its state cannot be read)
     nothing else is given a slot and nothing starts on this machine; a pool job that had its slot before is
@@ -668,16 +674,24 @@ plans. The file starts nothing.
   simulator, say `on dev`, and a kind without the setting, or with another word, is read as `on dev`. The queue
   asks by the same rule before a job gets a slot (above). Then `run_job.py` takes the locks, runs the tool
   unchanged and writes the job's record. With `--slot` the sections `spending`, `pool`, `job_kinds` and
-  `retired_profiles` of `agents/config/resources.yaml` come from `dev` as well, from the same fetch (a `dev`
-  without `retired_profiles` retires nothing, and one where it is anything but a list of names runs nothing);
-  `priorities`, the machine's own sections, and the locks with the job's time limit are the checkout's.
-  With `--here` all of it is this checkout's, and `dev` is not asked about the commit. A second run of a job that
+  `retired_profiles` of `agents/config/resources.yaml` come from `dev` as well, read like the queue from the one
+  commit that one fetch brought (a `dev` without `retired_profiles` retires nothing, and one where it is
+  anything but a list of names runs nothing); `priorities` and the machine's own sections are the checkout's.
+  The locks and the time limit are read from the checkout, so a job whose kind has other `minutes`, `emulators`,
+  `groups` or `retries` there than on `dev` is refused, with the setting and both values. With `--here` all of it
+  is this checkout's, nothing is compared, and `dev` is not asked about the commit. A second run of a job that
   already runs on the machine is refused and writes nothing. A pool machine's brief is
   `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is
   `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". No pool machine has
   run a job yet, and no players job has been run this way: a full game lasts longer than the two hours a cloud
   session's background command may last, and how a machine keeps `run_job.py` alive that long is not settled. That
   is the validation round's first step.
+  - Starts with `--slot` in one repository, worktrees included, take turns to fetch, and a fetch that ends with
+    an error is tried once more. `run_job.py` also refuses an id that two entries of the queue have, and a file
+    that it compares and that is marked assume-unchanged or skip-worktree. A record that cannot be written ends
+    with a line that says the command ran (exit 1); with `--here` the queue then still has the job as running.
+    Not held: a checkout whose remote, refs, index, ignore rules or git settings were changed on purpose in
+    another way, and a job whose commit has an older `run_job.py`.
   - "Of another commit" means that the folders and files of `run_job.py`'s list `SOURCES` differ from the job's
     commit or hold something changed or new (not a file git ignores), or that a stored result which the command
     names is not the commit's. For a kind that says `reads: everything` (`script-check`) every tracked file must
@@ -686,11 +700,11 @@ plans. The file starts nothing.
     `agents/results/rounds/ROUND/jobs/` or `agents/runs/jobs/` that the job's commit does not have, whatever they
     hold (the records of earlier jobs are such files).
   - What is left open with `reads: everything`: a file hidden by the checkout's own exclude list
-    (`.git/info/exclude`) or an edit marked assume-unchanged is not seen, as the comparison of `SOURCES` never saw
-    it. A slot's branch that holds an earlier job's committed output outside those two folders (a check's record,
-    a saved run, a result table), which the job's commit lacks, is refused, so such a job needs a slot whose
-    branch holds none. On a slot the rule holds only once `reads: everything` is on `dev`, and for a job whose
-    commit has a `run_job.py` that reads it.
+    (`.git/info/exclude`) is not seen, as the comparison of `SOURCES` never saw it. A slot's branch that holds an
+    earlier job's committed output outside those two folders (a check's record, a saved run, a result table),
+    which the job's commit lacks, is refused, so such a job needs a slot whose branch holds none. On a slot the
+    rule holds only once `reads: everything` is on `dev`, and for a job whose commit has a `run_job.py` that
+    reads it.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
   writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
   this checkout's commit and ROM, checked as the play line will check it. It refuses unless the recorded

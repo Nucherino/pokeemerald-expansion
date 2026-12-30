@@ -61,7 +61,8 @@ does when its command is cut off there is not written here yet. Until it is, no 
    compared as well.
 3. **Run the line** exactly as given, alone, in a background command with the longest timeout allowed. It reads the
    queue as `dev` has it on GitHub, checks the job (assigned to this slot, approved where it needs approval, a
-   command its kind may run, a commit that `dev` holds unless its kind says `commit: any`, this commit, this ROM),
+   command its kind may run, a commit that `dev` holds unless its kind says `commit: any`, this commit, this ROM,
+   and its kind's minutes, emulators, groups and retries as `dev` has them),
    takes the machine's locks and runs the job's tool. When it answers `does not run`, report that line and stop: do
    not start the tool any other way. When the reason is that the sources here are not those of the job's commit,
    the report also has what `git diff --name-only COMMIT HEAD` prints, each path whole, one a line. The
@@ -75,7 +76,9 @@ does when its command is cut off there is not written here yet. Until it is, no 
    emulators; it does not see everything, so the rule is yours to keep. Keep your own turns short and few.
 5. **When the line ends,** it prints the job's state (done, failed, lock-timeout, timed-out) and its record's path.
    If your command was cut off before the line ended, the job is not done: report that, and do not start it again.
-   Commit the record, then push it. Add the job's own folder with `-f`, the one the line's record path is in:
+   When the line says that the job ran and its record could not be written, there is no record to commit: report
+   that line as step 6 says, and do not run the job again. Otherwise commit the record, then push it. Add the
+   job's own folder with `-f`, the one the line's record path is in:
    `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a round (git ignores that
    folder, so `-f` is what adds it); `-f` also stages the removal of `still-running.json` there. Add what the tool
    wrote under `agents/results` and `agents/saved_runs` without `-f`, on those two whole folders, because `-f`
@@ -88,8 +91,9 @@ does when its command is cut off there is not written here yet. Until it is, no 
    refuses a try that already has a record.
 6. **Report once** to the session that created you (`send_message`, session_id `@parent`): the job, its state, its
    exit code, its minutes, the branch (NAME), and the branch's last commit. Send an earlier message only if
-   something is broken that you cannot put right: the build fails, or the line answers `does not run`. Do not end
-   your session yourself: the orchestrator ends it or keeps it for the slot's next job.
+   something is broken that you cannot put right: the build fails, the line answers `does not run`, or it says
+   that the record could not be written. Do not end your session yourself: the orchestrator ends it or keeps it
+   for the slot's next job.
 
 A job whose command is `agents/players/fleet.sh play JOB=ID` starts players; for what such a machine does while
 games run, `agents/players/fleet_machine.md` holds. On a pool machine the play line refuses such a job unless the

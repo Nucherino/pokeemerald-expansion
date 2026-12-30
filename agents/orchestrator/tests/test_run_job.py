@@ -1,5 +1,6 @@
 """agents/orchestrator/run_job.py on a pool machine: what `dev` alone decides, what a kind that reads everything is
-compared in, a second run of a job that runs, and a last event the queue does not take. A made-up `dev` on a made-up
+compared in, a second run of a job that runs, starts at once, a record that cannot be written, a last event the queue
+does not take, a kind's limits, and a checkout whose git shows something else than it holds. A made-up `dev` on a made-up
 origin, two made-up checkouts (the orchestrator's `desk`, which pushes `dev`, and the machine's `work`, which stays
 on the job's commit), and stand-in tools. Nothing is fetched from GitHub and nothing paid is started.
 
@@ -475,6 +476,19 @@ class SecondRun(Made):
         self.assertEqual(sorted(self.files("tools")), ["record-try1.json"])
         self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["state"], "done")
 
+    def test_beside_a_running_one_that_names_a_round(self) -> None:
+        """Its still-running.json is not ignored by git, and the kind reads the whole checkout."""
+        self.game(settings())
+        self.assign(self.job(command=SLOW, round="r1"))
+        first = self.start(self.line("tools", "--slot", "3"))
+        self.until(self.work / "agents/runs/slow.txt")
+        second = self.run_job("tools", "--slot", "3")
+        self.assertEqual((second.returncode, second.stdout, second.stderr),
+                         (3, "", "job 'tools' does not run: a run of it is under way on this machine, or was cut off: "
+                                 "agents/results/rounds/r1/jobs/tools/still-running.json is there\n"))
+        self.write(self.work, "agents/runs/release", "")
+        self.assertEqual(first.wait(timeout=60), 0)
+
     def test_beside_one_that_still_waits_for_its_locks(self) -> None:
         self.game(settings(APPROVED.replace("[script-check]", "[made-up]"), MADE_UP))
         self.assign(self.job(kind="made-up", command=["python3", "tests/made_up.py"]))
@@ -502,6 +516,215 @@ class SecondRun(Made):
         self.until(self.work / "agents/runs/slow.txt")
         self.write(self.work, "agents/runs/release", "")
         self.assertEqual(second.wait(timeout=60), 0)
+
+
+def with_kind(key: str, value: str, kind: str = "script-check") -> str:
+    """The settings with one line of one kind written anew."""
+    text, found = re.subn(rf"(?ms)(^  {kind}:\n.*?^    {key}:)[^\n]*$", rf"\g<1> {value}", settings(), count=1)
+    assert found == 1
+    return text
+
+
+class LimitsAreDevs(Made):
+    """A pool machine: the job's kind has `dev`'s minutes, emulators, groups and retries, or the job does not run."""
+
+    def refused(self, why: str) -> None:
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout, done.stderr), (3, "", f"job 'tools' does not run: {why}\n"))
+        self.assertFalse((self.work / "agents/runs/ran.txt").exists())
+        self.assertFalse((self.work / "agents/runs/jobs").exists())
+        self.assertFalse((self.root / "locks").exists())
+
+    def differs(self, limit: str, here: str, on_dev: str) -> str:
+        return (f"its kind script-check has `{limit}` {here} in this checkout's {RESOURCES} and {on_dev} on `dev`, "
+                "and on a slot a kind's limits are `dev`'s")
+
+    def test_a_checkout_that_raised_its_kinds_minutes_is_refused_on_a_slot_and_runs_here(self) -> None:
+        self.game(with_kind("minutes", "200"))
+        self.write(self.desk, RESOURCES, settings())
+        self.assign(self.job())
+        self.refused(self.differs("minutes", "200", "20"))
+        self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(where="here", state="waiting", slot=None)]}))
+        done = self.run_job("tools", "--here")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["state"], "done")
+
+    def test_each_limit_that_differs_is_named_with_both_values(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        for limit, value, here, on_dev in (("minutes", "10", "20", "10"), ("emulators", "4", "0", "4"), ("groups", "[sim]", "[]", "['sim']"),
+                                           ("retries", "2", "1", "2")):
+            with self.subTest(limit):
+                self.write(self.desk, RESOURCES, with_kind(limit, value))
+                self.push(f"dev has other {limit}")
+                self.refused(self.differs(limit, here, on_dev))
+
+    def test_another_kinds_limits_do_not_matter(self) -> None:
+        self.game(settings())
+        self.write(self.desk, RESOURCES, with_kind("minutes", "1", "smoke"))
+        self.assign(self.job())
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+
+
+class OneStateOfDev(Made):
+    """A pool machine: the queue and the settings are those of one commit of `dev`, and a queue with an id twice runs
+    neither entry."""
+
+    def stand_in(self, script: str) -> None:
+        """A `git` that does this and then the real one, for the runs of this test."""
+        real = shutil.which("git")
+        (self.root / "bin").mkdir()
+        (self.root / "bin/git").write_text(f"#!/bin/sh\nreal={real}\nbox={self.root}\n{script}\nexec \"$real\" \"$@\"\n")
+        (self.root / "bin/git").chmod(0o755)
+        self.env["PATH"] = f"{self.root / 'bin'}{os.pathsep}{os.environ['PATH']}"
+
+    def test_a_ref_moved_between_the_two_reads_does_not_mix_two_states_of_dev(self) -> None:
+        self.game(settings(NOT_APPROVED))
+        self.assign(self.job())  # the job, with no approval
+        self.git(self.desk, "checkout", "-q", "-b", "later")
+        self.write(self.desk, RESOURCES, settings(APPROVED))
+        self.write(self.desk, QUEUE, json.dumps({"jobs": []}))
+        self.git(self.desk, "commit", "-q", "-am", "an approval, and no job")
+        self.git(self.desk, "push", "-q", "origin", "later")
+        self.git(self.work, "fetch", "-q", "origin", "later")
+        later = self.git(self.desk, "rev-parse", "HEAD")
+        self.stand_in(f'case "$*" in *" show "*queue.json) "$real" "$@"; code=$?; "$real" -C "$box/work" update-ref refs/job-auth/dev {later}; exit $code;; esac')
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout), (3, ""), done.stderr)
+        self.assertIn("no spending approval is recorded", done.stderr)
+        self.assertEqual(self.git(self.work, "rev-parse", "refs/job-auth/dev"), later)  # it did move
+        self.assertFalse((self.work / "agents/runs/ran.txt").exists())
+
+    def test_a_fetch_that_fails_is_tried_once_more(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        self.stand_in('case " $* " in *" fetch "*) echo x >> "$box/fetches"; if [ "$(wc -l < "$box/fetches")" = 1 ]; then echo "error: cannot lock ref" >&2; exit 1; fi;; esac')
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual((self.root / "fetches").read_text(), "x\nx\n")
+
+    def test_a_fetch_that_fails_twice_is_not_tried_a_third_time(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        self.stand_in('case " $* " in *" fetch "*) echo x >> "$box/fetches"; exit 1;; esac')
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout, done.stderr),
+                         (3, "", "job 'tools' does not run: `dev` could not be fetched (tried twice), so nothing says what this machine is to run\n"))
+        self.assertEqual((self.root / "fetches").read_text(), "x\nx\n")
+        self.assertFalse((self.work / "agents/runs/jobs").exists())
+
+    def test_four_starts_at_once_give_one_run_and_three_that_say_the_job_is_taken(self) -> None:
+        self.game(settings())
+        self.assign(self.job(command=SLOW))
+        # a fetch that holds the ref for a second and fails one that comes beside it, as git's lock on a ref does
+        self.stand_in('case " $* " in *" fetch "*) if mkdir "$box/fetching" 2>/dev/null; then sleep 1; "$real" "$@"; code=$?; rmdir "$box/fetching"; exit $code; fi;\n'
+                      'echo x >> "$box/beside"; echo "error: cannot lock ref" >&2; exit 1;; esac')
+        starts = [subprocess.Popen(self.line("tools", "--slot", "3"), stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=self.env) for _ in range(4)]
+        self.addCleanup(lambda: [(start.kill(), start.communicate()) for start in starts if start.returncode is None])
+        deadline = time.monotonic() + 60
+        while sum(start.poll() is not None for start in starts) < 3:  # the one that runs waits to be let go
+            self.assertLess(time.monotonic(), deadline, "three starts did not end")
+            time.sleep(0.05)
+        self.write(self.work, "agents/runs/release", "")
+        ends = sorted((start.returncode if start.wait(timeout=60) is not None else None, *start.communicate()) for start in starts)
+        self.assertEqual([code for code, _, _ in ends], [0, 3, 3, 3], ends)
+        self.assertEqual([err for code, _, err in ends if code], ["job 'tools' does not run: it already runs on this machine\n"] * 3)
+        self.assertEqual(sorted(self.files("tools")), ["record-try1.json"])
+        self.assertFalse((self.root / "beside").exists())  # they took turns to fetch
+
+    def test_an_id_that_the_queue_has_twice_runs_neither_entry(self) -> None:
+        self.game(settings())
+        self.assign(self.job(), self.job(slot=4, key="the other"))
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout, done.stderr),
+                         (3, "", "job 'tools' does not run: the queue has more than one entry with its id, and which one is meant cannot be told\n"))
+        self.assertFalse((self.work / "agents/runs/jobs").exists())
+
+
+class WhatGitShows(Made):
+    """A checkout whose git shows something else than it holds: a replace ref, a file git is told not to look at, and a
+    tag's id in the place of a commit's."""
+
+    def refused(self, why: str, *words: str) -> None:
+        done = self.run_job(*words or ("tools", "--slot", "3"))
+        self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+        self.assertIn(f"job 'tools' does not run: {why}", done.stderr)
+        self.assertFalse((self.work / "agents/runs/ran.txt").exists())
+        self.assertFalse((self.work / "agents/runs/jobs").exists())
+
+    def test_a_replace_ref_does_not_give_dev_an_approval(self) -> None:
+        self.game(settings(APPROVED))
+        self.write(self.desk, RESOURCES, settings(NOT_APPROVED))
+        self.assign(self.job())
+        self.git(self.work, "fetch", "-q", "origin")
+        self.git(self.work, "replace", self.git(self.work, "rev-parse", f"origin/dev:{RESOURCES}"), self.git(self.work, "rev-parse", f"HEAD:{RESOURCES}"))
+        self.refused("no spending approval is recorded")
+
+    def test_a_replace_ref_does_not_make_other_sources_the_job_s_commit(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        self.write(self.work, "app/main.c", "int main(void) { return 1; }\n")
+        self.git(self.work, "commit", "-q", "-am", "another game")
+        self.git(self.work, "replace", self.commit, self.git(self.work, "rev-parse", "HEAD"))
+        self.refused(f"the sources here are not those of the job's commit {self.commit[:10]}")
+
+    def test_a_file_that_git_is_told_not_to_look_at_stops_the_job(self) -> None:
+        self.game(settings())
+        self.assign(self.job())
+        for mark in ("assume-unchanged", "skip-worktree"):
+            with self.subTest(mark):
+                self.git(self.work, "update-index", f"--{mark}", "app/main.c")
+                self.write(self.work, "app/main.c", "int main(void) { return 1; }\n")
+                self.refused("git is told not to look at a file here (app/main.c: assume-unchanged or skip-worktree)")
+                self.git(self.work, "update-index", f"--no-{mark}", "app/main.c")
+                self.git(self.work, "checkout", "-q", "--", "app/main.c")
+
+    def test_an_annotated_tag_s_id_is_not_a_job_s_commit(self) -> None:
+        self.game(settings())
+        self.git(self.desk, "tag", "-a", "-m", "a made-up tag", "v1", self.commit)
+        self.git(self.desk, "push", "-q", "origin", "v1")
+        self.git(self.work, "fetch", "-q", "origin", "tag", "v1")
+        tag = self.git(self.work, "rev-parse", "v1")
+        self.assertNotEqual(tag, self.commit)
+        why = f"its commit {tag[:10]} is the id of a tag, not of a commit: a job names the commit itself"
+        self.assign(self.job(commit=tag))
+        self.refused(why)
+        self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(commit=tag, where="here", state="waiting", slot=None)]}))
+        self.refused(why, "tools", "--here")
+
+
+class RecordNotWritten(Made):
+    """The command ran and its record cannot be written. The tool puts something in the record's way itself."""
+    A_FOLDER = "import os\nos.makedirs('agents/runs/jobs/tools/record-try1.json')\n"  # in the record's own place
+    A_FILE = ("import os, shutil, time\nwhile not os.path.exists('agents/runs/jobs/tools/still-running.json'):\n    time.sleep(0.02)\n"
+              "shutil.rmtree('agents/runs/jobs/tools')\nopen('agents/runs/jobs/tools', 'w').close()\n")  # in the folder's place
+
+    def tool(self, script: str) -> None:
+        self.game(settings())
+        self.write(self.desk, "tests/tools_check.py", script)
+        self.commit = self.push("a tool that is in its record's way")
+        self.git(self.work, "pull", "-q")
+
+    def ran(self, done: subprocess.CompletedProcess, then: str = "") -> None:
+        self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (1, "", 1), done.stderr)
+        self.assertRegex(done.stderr, r"^job 'tools' ran \(done, exit code 0\), but its record agents/runs/jobs/tools/record-try1\.json "
+                                      r"could not be written: \[Errno \d+\] [^\n]*" + re.escape(then) + r"\n$")
+        self.assertNotIn("does not run", done.stderr)
+
+    def test_on_a_slot_the_line_says_that_the_command_ran(self) -> None:
+        for shape, script in (("a folder in the record's place", self.A_FOLDER), ("a file in the folder's place", self.A_FILE)):
+            with self.subTest(shape):
+                self.setUp()
+                self.tool(script)
+                self.assign(self.job())
+                self.ran(self.run_job("tools", "--slot", "3"))
+
+    def test_here_the_queue_still_has_the_job_as_running(self) -> None:
+        self.tool(self.A_FOLDER)
+        self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(where="here", state="waiting", slot=None)]}))
+        self.ran(self.run_job("tools", "--here"), "; the queue still has it as running")
+        self.assertEqual(json.loads((self.work / QUEUE).read_text())["jobs"][0]["state"], "running")
 
 
 class LastEvent(Made):
