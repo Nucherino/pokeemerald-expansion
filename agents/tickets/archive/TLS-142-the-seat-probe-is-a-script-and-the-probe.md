@@ -3,7 +3,7 @@ id: TLS-142
 team: tools
 owner_team: engineering
 title: The seat probe is a script, and the probe the owner approved is run with it
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -78,6 +78,7 @@ owner approved has run once with it and its result is stored.
   interviewer and a second probe are not part of the yes.
 
 ## Decided
+2026-12-30: complete. the script was built by one coder, fixed by others, accepted by a reviewer that built none of it and found ready for the probe by QA in its own checkout; the one approved probe has run and its stored result passes the script's check on a second machine (25 of 25, 0 faults)
 
 
 ## Log
@@ -95,3 +96,5 @@ owner approved has run once with it and its result is stored.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 9361bb45 with the corrected paragraph of docs/WORKFLOWS.md ('The seat probe'). After the merge: test_seat_probe.py 33 OK, check_config and docs_check 0 faults, and 'collect' over the one real transcript taken on Dec 30 (one seat, the code reviewer's): that seat passes with no fault, searched as asked, both controls returned, no withheld tool returned ('1 of 25 planned seats pass', the other 24 were not started).
 - 2026-12-30, qa-release: QA of the merged commit 9361bb45, read at d1646b1a in a checkout of its own: READY, and READY FOR THE PROBE. test_seat_probe.py 33 OK; the whole orchestrator folder 320 OK; collect on the one real transcript: 1 of 25 planned seats pass, 24 never started, the code reviewer's seat without a fault; a made-up run of all 25 seats passes 25 of 25. Refused with the true reason: the search removed, only the controls, another query, each of the ten names left out, no select:, a second search, a result removed or emptied, a withheld name in the result, the answer wrapped in words, another or no seat in the description, wrong agent type, model or effort, other tools called, a cut transcript. Should-fix, for a follow-up (TLS-164): a search that answered with an error passes when the seat could load neither control; a runtime error adds reasons that are not true. Two precautions for the one run: the probe's session notes which withheld names it can load itself, and runs collect and reads every fault before it ends.
+- 2026-12-30, orchestrator: The probe the owner approved ran once (Dec 30, 06:42 to 06:50 UTC): one cloud session of its own started each of the 25 planned seats once with the one question, ran collect and check, and committed three files on its own branch (1c4aa983, its parent is the probed commit 6973efd9; nothing else is in that commit). Taken in unchanged as 2caa66fe. On the orchestrator's machine, 'seat_probe.py check' on the fetched files: 25 of 25 planned seats pass, 0 faults, exit 0; a scan of the three files finds no session id, agent id, path or exact model name. Every seat was served the family and effort of the table, the runtime withheld all six names from every seat, and none could load one. The driver's own count of the session: 1,391,563 weighted tokens, plus 83,890 for the one-hour cache, not final (the session was still running). Beside the result, from the driver's own search: a cloud session started without a role file is offered the tools that start sessions and scheduled tasks; only its brief keeps it from them (goes to the risk register and the caretaker's audit).
+- 2026-12-30, orchestrator: review to complete. the script was built by one coder, fixed by others, accepted by a reviewer that built none of it and found ready for the probe by QA in its own checkout; the one approved probe has run and its stored result passes the script's check on a second machine (25 of 25, 0 faults)
