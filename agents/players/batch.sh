@@ -1,7 +1,7 @@
 #!/bin/sh
 # Every type, full games, Haiku at high effort (docs/HANDOFF.md). Starts or resumes; the runs live on without this shell.
 # MODEL, EFFORT, TAG, LEVELS: another player (haiku, high, high, average). HOLD_FIVE, HOLD_WEEK, STOP_AT: playthrough.py.
-# J=4: games at once (4 cores).  TYPES="DARK STEEL": only these. STARTERS: which starters (0: one game a type, then it ends; the user, Dec 23). Stop it: kill the process id in agents/results/batch.pid (kill -- -PID: its games too).
+# J=4: games at once (4 cores).  TYPES="DARK STEEL": only these. STARTERS: which starters (0: one game a type, then it ends; the user, Dec 23). Stop it: kill the process id in agents/results/batch-TAG.pid, one file a tag (no TAG: batch-high.pid; kill -- -PID: its games too).
 # agents/players/batch.sh DRAW=FILE (from the repository's root): temper and way of travel as this draw names them
 # (agents/orchestrator/draw.py). The one word this line takes. A DRAW in the environment is not read: fleet.sh play runs
 # this line without words, so what a machine has lying around neither draws an authorized job's games nor refuses them.
@@ -23,5 +23,5 @@ case "$draw" in -*) echo "not a file in DRAW: $draw"; exit 2 ;; esac
 pgrep -f "playthrough.py .*[-]-tag ${TAG:-high}\$" > /dev/null && { echo "already running with tag ${TAG:-high}"; exit 1; }
 setsid nohup uv run agents/players/playthrough.py ${TYPES:-ALL} --levels ${LEVELS:-average} --starters ${STARTERS:-0} -j "${J:-4}" ${draw:+--draw "$draw"} \
     --model ${MODEL:-haiku} --effort ${EFFORT:-high} --tag ${TAG:-high} >> agents/results/batch.log 2>&1 < /dev/null &
-echo $! > agents/results/batch.pid
+echo $! > "agents/results/batch-${TAG:-high}.pid"
 echo "started, log in agents/results/batch.log"

@@ -31,7 +31,6 @@ flowchart TD
     HELD -->|"no"| NR(["does not run"])
     HELD -->|"yes"| CMD["the job's command<br/>under its locks"]
     CMD -->|"a players job"| PLAY
-    P129{{"PROPOSED TLS-129<br/>(approved, not built): a players job<br/>that does not start is not<br/>recorded as done"}} -.->|"would add"| CMD
     P130{{"PROPOSED TLS-130<br/>(proposed): a players job runs<br/>no more emulators than its<br/>kind counts"}} -.->|"would add"| CMD
 
     ORC -->|"by rule, only it"| START["start a cloud<br/>session or<br/>a schedule"]
@@ -39,7 +38,7 @@ flowchart TD
     ROLE["agent from<br/>a role file"] -.-x|"not offered"| START
 
     classDef prop fill:#fff8e1,stroke-dasharray:6 4
-    class P132,P131,P129,P130 prop
+    class P132,P131,P130 prop
 ```
 
 ## How to read it
@@ -71,8 +70,8 @@ dated yes. The owner's list of what stays closed still names player and simulato
 `agents/orchestrator/CHECKER.md`) or the orchestrator. Never type the play line to try it: an authorized job
 starts paid players.
 
-**The dashed boxes.** Each one waits, and none is built in this checkout: TLS-129 is `approved`, and TLS-130,
-TLS-131 and TLS-132 are `proposed` (the board of Dec 30). There is no other dashed box.
+**The dashed boxes.** Each one waits, and none is built in this checkout: TLS-130, TLS-131 and TLS-132 are
+`proposed` (the board of Dec 30). There is no other dashed box.
 
 **Starting sessions.** What a session is offered was measured, not promised. Every agent also has a shell, and a
 shell can run the `claude` program and the launchers. There a rule holds, not a lock.
@@ -125,7 +124,6 @@ the third prints nothing and the first prints `approved: true`.
 | queued, not held | does not run | exit code 3 with one line | `run_job.py`, `REFUSED` |
 | queued, not held | the job's command | runs through the locks | `run_job.py`, `run` |
 | the job's command | fleet.sh play | a players job's command is the play line | `agents/config/resources.yaml`, `job_kinds`, `targeted-play`, `fleet-share` |
-| PROPOSED TLS-129 | the job's command | would add: a players job that does not start is not recorded as done (approved, not built) | `agents/tickets/open/TLS-129-a-players-job-that-does-not-start-is-not.md` |
 | PROPOSED TLS-130 | the job's command | would add: a players job runs no more emulators than its kind counts (proposed) | `agents/tickets/open/TLS-130-a-players-job-runs-no-more-emulators-tha.md` |
 | orchestrator records it | start a session or schedule | the orchestrator alone starts them | the teams' guide, "Rules that keep the cost down" |
 | plain session | start a session or schedule | offered the tools | the teams' guide, "What an agent can really do"; `agents/results/audit-dec30/probe/driver.md` |

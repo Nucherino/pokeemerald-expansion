@@ -7,7 +7,7 @@ results/*.log
 agent_home/
 results/album/
 results/album_done.txt
-results/batch.pid
+results/batch-*.pid
 results/batch-table.txt
 results/playthrough_battles.csv
 results/album54/

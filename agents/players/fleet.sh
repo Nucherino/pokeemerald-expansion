@@ -3,6 +3,7 @@
 #   agents/players/fleet.sh check TYPES="FIRE WATER"   story check and the short boss sim of its types -> agents/results/fleet/ (about 25 minutes)
 #                                                      ends with a failure when either of the two did
 #   agents/players/fleet.sh play JOB=ID                the games of one authorized job, until STOP_AT; backups are pushed every 15 minutes without the session
+#                                                      ends with batch.sh's failure, and with 4 when its launcher is not running after the wait
 # play starts paid players. The project's settings (`.claude/settings.json`) let no command run without a question, but
 # a session whose own mode does not ask can still run this line, so its own check of an authorized job stays the gate.
 # It takes one word, JOB=ID, and none of its settings from the environment: they are the job's, as the branch dev has
@@ -48,12 +49,16 @@ check)
 play)
     export STOP_AT="${STOP_AT:-0}"  # every other setting is the job's: job_auth.py lets none of them fall to a default
     mkdir -p agents/results
-    sh agents/players/batch.sh
+    sh agents/players/batch.sh || exit $?  # no batch: nothing is started beside it
     sleep 5
     if [ "${INTERVIEW:-0}" = 1 ] && ! pgrep -f "players/interview.py" > /dev/null; then  # asks the players questions (costs tokens)
         setsid nohup uv run agents/players/interview.py > agents/results/interview.log 2>&1 < /dev/null &
     fi
     pgrep -f "players/keep.sh" > /dev/null || ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &  # one keeper for every line
-    sleep 60; tail -n 8 agents/results/batch.log ;;
+    sleep 60; tail -n 8 agents/results/batch.log
+    # No launcher by now: the job failed (run_job.py records an end with 0 as done, which is final). ps: a dead one may be left as Z.
+    case "$(ps -o stat= -p "$(cat "agents/results/batch-${TAG:-high}.pid")")" in
+    ''|Z*) echo "no games: the launcher of tag ${TAG:-high} is not running after the wait (agents/results/batch.log)"; exit 4 ;;
+    esac ;;
 *) echo "check or play"; exit 1 ;;
 esac

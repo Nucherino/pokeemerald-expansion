@@ -108,37 +108,52 @@ class Fleet(Folder):
     SETTINGS = {"TYPES": "FIRE WATER", "TAG": "r6", "MODEL": "haiku", "EFFORT": "high", "LEVELS": "average",
                 "STARTERS": "0 1 2", "J": "3", "HOLD_FIVE": "0.85", "HOLD_WEEK": "0.80", "TRAVEL": "mixed", "INTERVIEW": "1"}
 
+    BASICS = ("sh", "dirname", "tr", "mkdir", "env", "cat", "tail", "wc", "ps", "grep", "mv", "git", "python3")
+
     def setUp(self) -> None:
         """A copy of `fleet.sh` with a stand-in for all it starts, each of which adds a line to `started`. `uv` ends as
         told, keeps the environment of a check in `given` and writes the simulator's rows; `batch.sh` keeps the
-        environment of a play line in `given`."""
+        environment of a play line in `given` and names `fleet.sh` itself as its launcher, which is running. Under the
+        real `batch.sh`, `setsid` is the launcher: it notes its process id in `launchers` and runs as long as this folder
+        is there (`LAUNCHER=dies`: it ends at once). The PATH is `bin` alone: the stand-ins and the system's BASICS."""
         super().setUp()
         self.script = copy("agents/players/fleet.sh", self.root)
         copy("agents/orchestrator/job_auth.py", self.root)
         copy("agents/orchestrator/conf.py", self.root)
         self.started = started = self.root / "started"
         write(self.root / "agents/players/batch.sh",
-              f'echo batch >> "{started}"\nenv > given\necho "the games" >> agents/results/batch.log\n')
+              f'[ -z "$BATCH_ENDS" ] || exit $BATCH_ENDS\necho batch >> "{started}"\nenv > given\n'
+              'echo "the games" >> agents/results/batch.log\necho $PPID > "agents/results/batch-${TAG:-high}.pid"\n')
         stand_ins = {
             "uv": f'echo uv >> "{started}"\necho "output of $2"\nenv > given\n'
                   'case "$2" in *story_check.py) exit $STORY_ENDS ;; esac\n'
                   'while [ $# -gt 0 ]; do [ "$1" = --out ] && echo row > "$2"; shift; done\n'
                   "exit $SIM_ENDS\n",
-            "setsid": f'echo "$*" >> "{started}"\n',
-            "pgrep": "exit 1\n",  # nothing runs yet
+            "claude": f'echo "claude $*" >> "{started}"\n',  # nothing here calls it: a line of it fails a test
+            "setsid": f'echo "$*" >> "{started}"\ncase "$*" in *playthrough.py*) ;; *) exit 0 ;; esac\n'
+                      'echo "$$ $*" >> launchers\n[ "$LAUNCHER" != dies ] || exit 0\nn=0\n'
+                      f'while [ -d "{self.root}" ] && [ $n -lt 1000 ]; do /bin/sleep 0.02; n=$((n + 1)); done\n',
+            "pgrep": 'case "$*" in *playthrough.py*) [ "$RUNNING" != 1 ] || exit 0 ;; esac\nexit 1\n',  # else nothing runs yet
             # no wait, but the last one lets the stand-ins for what runs beside the script write their lines
             "sleep": '[ "$1" = 60 ] || exit 0\nn=0\n'
                      f'until grep -q keep.sh "{started}" && {{ [ "$INTERVIEW" != 1 ] || grep -q interview.py "{started}"; }}\n'
+                     'do [ $n -lt 500 ] || exit 0; /bin/sleep 0.01; n=$((n + 1)); done\n'
+                     # a launcher that is to die has ended before the script looks for it
+                     'while [ "$LAUNCHER" = dies ] && ps -o stat= -p "$(cat agents/results/batch-r6.pid)" | grep -q "^[^Z]"\n'
                      'do [ $n -lt 500 ] || exit 0; /bin/sleep 0.01; n=$((n + 1)); done\n',
         }
         for name, text in stand_ins.items():
             write(self.root / "bin" / name, "#!/bin/sh\n" + text)
             (self.root / "bin" / name).chmod(0o755)
+        for name in self.BASICS:
+            (self.root / "bin" / name).symlink_to(shutil.which(name))
 
-    def fleet(self, *words: str, story: int = 0, sim: int = 0, **environment: str) -> subprocess.CompletedProcess:
+    def fleet(self, *words: str, story: int = 0, sim: int = 0, script: Path | None = None,
+              **environment: str) -> subprocess.CompletedProcess:
         env = {name: value for name, value in os.environ.items() if name not in self.NAMES}
-        env.update(GIT_ENV, **environment, PATH=f"{self.root / 'bin'}:{os.environ['PATH']}", STORY_ENDS=str(story), SIM_ENDS=str(sim))
-        return subprocess.run(["sh", self.script, *words], capture_output=True, text=True, env=env, timeout=60)
+        env.update(GIT_ENV, PATH=str(self.root / "bin"), STORY_ENDS=str(story), SIM_ENDS=str(sim))
+        env.update(environment)
+        return subprocess.run(["sh", script or self.script, *words], capture_output=True, text=True, env=env, timeout=60)
 
     SPENDING = ('spending:\n  approved: true\n  approved_on: "2026-12-01"\n  owner_words: "yes, up to the first mark"\n'
                 '  allowance_checked: "read from the account page"\n  marks: [5000000]\n'
@@ -150,7 +165,7 @@ class Fleet(Folder):
         the job's own fields; `spending` is what `dev` has as agents/config/resources.yaml (None: no such file)."""
         if spending is not None:
             write(self.root / "agents/config/resources.yaml", spending)
-        write(self.root / ".gitignore", "*.gba\n/given\n/started\n/bin/\n/origin.git/\n/agents/results/\n")
+        write(self.root / ".gitignore", "*.gba\n/given\n/started\n/launchers\n/bin/\n/origin.git/\n/agents/results/\n")
         write(self.root / "app/main.c", "int x;\n")
         write(self.root / "app/pokeemerald.gba", "the ROM")
         git(self.root, "init", "-q", "-b", "claude/r6-fire")
@@ -221,6 +236,59 @@ class Fleet(Folder):
         self.assertEqual({name: given.get(name) for name in self.NAMES}, {**self.SETTINGS, "STOP_AT": "0", "BOSSES": None})
         self.assertEqual(sorted(self.started.read_text().splitlines()),
                          ["batch", "nohup sh agents/players/keep.sh", "nohup uv run agents/players/interview.py"])
+
+    def test_play_ends_with_the_batchs_failure(self) -> None:
+        self.authorize()
+        done = self.fleet("play", "JOB=r6-fire", BATCH_ENDS="7")
+        self.assertEqual(done.returncode, 7, done.stdout + done.stderr)
+        self.assertFalse(self.started.exists())  # no interviewer and no keeper beside a batch that failed
+
+    def test_play_with_a_batch_that_refuses(self) -> None:
+        """With the real `batch.sh`: a launcher with the job's tag runs already, so the job fails and nothing is started."""
+        copy("agents/players/batch.sh", self.root)
+        self.authorize()
+        done = self.fleet("play", "JOB=r6-fire", RUNNING="1")
+        self.assertEqual((done.returncode, done.stdout), (1, "already running with tag r6\n"), done.stderr)
+        self.assertFalse(self.started.exists())
+
+    def test_play_with_a_launcher_that_dies_at_once(self) -> None:
+        """With the real `batch.sh`: after the wait a launcher that has ended, or is left as a zombie, fails the job."""
+        copy("agents/players/batch.sh", self.root)
+        self.authorize()
+        gone = "no games: the launcher of tag r6 is not running after the wait"
+        for case, launcher, code in (("runs", "", 0), ("has ended", "dies", 4), ("is a zombie", "", 4)):
+            with self.subTest(launcher=case):
+                if case == "is a zombie":
+                    (self.root / "bin/ps").unlink()
+                    write(self.root / "bin/ps", "#!/bin/sh\necho Z\n")
+                    (self.root / "bin/ps").chmod(0o755)
+                done = self.fleet("play", "JOB=r6-fire", LAUNCHER=launcher)
+                self.assertEqual(done.returncode, code, done.stdout + done.stderr)
+                self.assertEqual(gone in done.stdout, bool(code), done.stdout)
+
+    def test_each_tag_has_a_launcher_file_of_its_own(self) -> None:
+        """`batch.sh` run by hand: `batch-TAG.pid`, `batch-high.pid` without a TAG, and each stops its own launcher only."""
+        batch = copy("agents/players/batch.sh", self.root)
+        results, noted = self.root / "agents/results", self.root / "launchers"
+        results.mkdir(parents=True)
+        for tag in ({"TAG": "r6a"}, {"TAG": "r6b"}, {}):
+            done = self.fleet(script=batch, **tag)
+            self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        for _ in range(500):  # the launchers' stand-ins run beside the script
+            if noted.exists() and len(noted.read_text().splitlines()) == 3:
+                break
+            time.sleep(0.01)
+        launchers = {line.split()[-1]: int(line.split()[0]) for line in noted.read_text().splitlines()}  # tag: process id
+        self.assertEqual({path.name: int(path.read_text()) for path in results.glob("*.pid")},
+                         {f"batch-{tag}.pid": launchers[tag] for tag in ("r6a", "r6b", "high")})
+        running = lambda pid: subprocess.run(["ps", "-o", "stat=", "-p", str(pid)], capture_output=True,  # noqa: E731
+                                             text=True).stdout.strip()[:1] not in ("", "Z")
+        os.kill(int((results / "batch-r6a.pid").read_text()), signal.SIGTERM)
+        for _ in range(500):
+            if not running(launchers["r6a"]):
+                break
+            time.sleep(0.01)
+        self.assertEqual([running(launchers[tag]) for tag in ("r6a", "r6b", "high")], [False, True, True])
 
     def test_play_takes_no_draw_from_the_environment(self) -> None:
         """With the real `batch.sh`: a DRAW that a machine has lying around neither draws the job's games nor refuses them."""

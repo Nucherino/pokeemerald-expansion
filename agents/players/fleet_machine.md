@@ -14,19 +14,25 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    `.claude/`, your user's own settings and your session's permission mode (what a fleet's cloud machine is asked:
    [UNVERIFIED]). When the answer is no, or none comes, report that and stop. The line starts players only for a
    job the orchestrator has authorized on `dev`, of this commit and this ROM; when it answers `no players`, report
-   that line and stop: do not start the games any other way. It starts the games and a keeper that commits and
-   pushes a backup to this session's branch every 15 minutes. In a second command,
+   that line and stop: do not start the games any other way. A line that ends with a failure started no games, or
+   its launcher is already gone: report its last lines and stop. One case differs: with
+   `already running with tag TAG` (it ends with 1), a launcher of that tag runs. Start nothing more, report the
+   lines and go on looking after its games (step 3). A line that works starts the games and a keeper that commits
+   and pushes a backup to this session's branch every 15 minutes. In a second command,
    `tail agents/results/batch.log` should show the sessions starting.
 3. **Keep the machine awake until the games end.** Wait in a background command on the games
    (`while pgrep -f "playthrough.py .*--tag" > /dev/null; do sleep 60; done`, with the longest timeout allowed). When
    it ends or times out, look at `tail -n 5 agents/results/batch.log` and whether the keeper runs (`pgrep -f keep.sh`),
    then wait again. Keeper gone while games run:
    `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher dead
-   with games unfinished: the starting line again (it resumes the games; when it answers `no players`, because the
-   sources changed or the job's last day is over, report that line and wait for the orchestrator). A log line saying a game waits for the
+   with games unfinished: do not run the starting line again. A player's session that the launcher left may still
+   run, and a second one on the same game is paid too. No command of the repository lists these sessions, so report
+   it to the orchestrator, with the last lines of `batch.log`, and wait. A log line saying a game waits for the
    plan's window is normal: leave it. Where the orchestrator's line says `INTERVIEW=1`, one interviewer a machine
    runs beside the keeper (`interview.py`; its log is `interview.log` beside `batch.log`): it asks the players questions and ends
-   with the games. Never run `make` or anything else that rebuilds the ROM once games run. Keep
+   with the games. An interviewer that is gone while games run: report it to the orchestrator and start nothing (it
+   costs tokens). While its launcher lives, the starting line brings no interviewer and no keeper back: it ends
+   with `batch.sh`'s refusal. Never run `make` or anything else that rebuilds the ROM once games run. Keep
    your own turns short and few: do not read the players' talk or pictures.
 4. **When every game has ended** (`done`, `stuck` or `parked` in the table of
    `uv run agents/players/playthrough.py --report`): run that report and `uv run agents/players/backup.py save`,
@@ -56,7 +62,7 @@ several start lines, each with its own `TAG` (and its own `TRAVEL`, model or sta
 - Step 2: run the lines one after the other. A line is refused only while a launcher with the same `TAG` runs; one
   keeper serves them all. `tail -n 30 agents/results/batch.log` should show one session starting for every game.
 - A game's name is the type in lower case, `average`, the starter and its line's tag: `fire-average-1-r4e`.
-- Step 3: a launcher that died with games unfinished is started again with its own line (it resumes its games).
+- Step 3: a launcher that died with games unfinished is not started again: report it, with its line's `TAG`.
 - Step 4 waits for every game of every line and names them all to `backup.py save` and `album.py`; the commit's
   message is "Playtest: the games of TYPE". Saved games of earlier rounds in the checkout are left alone.
 - Such a round is collected from the branches: no message at the end. A message goes to the session that created you

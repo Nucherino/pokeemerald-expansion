@@ -256,7 +256,7 @@ otherwise.
 | Verification | none possible without players |
 | Tickets | TLS-129, TLS-130, TLS-131 (proposed) |
 | Disposition | blocked until the owner opens players (O12: after the probe, a pool machine and a simulator job) |
-| Since (Dec 30, 07:35 UTC) | unchanged: players stay closed; TLS-129, TLS-130 and TLS-131 are proposed. The probe adds: a plain cloud session is offered the tools that start sessions and schedules (path 12) |
+| Since (Dec 30, 14:05 UTC) | TLS-129 is built and merged on the audit's branch (on `dev` with the third landing): `fleet.sh play` ends with the batch's failure when the batch refuses, and with 4 when the launcher is not running after the wait, so a job that started nothing is recorded as failed, where it was recorded as done. Open: what the queue does with a failed players job (both kinds say `retries: 1`; TLS-198, the owner's); four games against three counted emulators (TLS-130) and a yes without an end (TLS-131), both proposed. Players stay closed. The probe adds: a plain cloud session is offered the tools that start sessions and schedules (path 12) |
 
 ### 15. A build beside a live emulator
 

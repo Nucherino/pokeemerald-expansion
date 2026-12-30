@@ -540,6 +540,17 @@ Players cost tokens: **never start one without the owner's word.**
   so a session that may change files without a question can change the script or the check; and `batch.sh` and
   `playthrough.py` still start players for whoever runs them by hand. Those are held by the session's permission
   mode and by who may start sessions, not by this check.
+- How the play line ends: when `batch.sh` fails (as when a launcher with the job's tag runs already), the line
+  ends with its failure and starts nothing beside it. It ends with 4 when the launcher is not running 65 seconds
+  after the start, also when every one of its games had ended before. A launcher that dies after that does not
+  make the line fail. Each tag's launcher has its process id in a file of its own in `agents/results/`,
+  `batch-TAG.pid` (no tag: `batch-high.pid`).
+- A queued players job that is recorded as failed goes back in the queue once (`retries: 1` of `targeted-play` and
+  `fleet-share`). That try passes the same checks of the owner's yes and the spending approval; no new yes is
+  asked. Nothing in the repository stops the player sessions that a launcher which died left running:
+  `playthrough.py` ties none of them to the launcher's life, and a job stops only its command's own process
+  session and those of the `detached` programs that still run. Not checked: whether the `claude` program then
+  ends by itself.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 
