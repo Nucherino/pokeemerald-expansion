@@ -1,0 +1,24 @@
+{
+ "guard": "test-folders",
+ "commit": "1d7ffb0a7139c1b410de439a0654858890f77908",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "qa-release read every removed or changed test line, the same at 1d7ffb0a as at 6d72b281, and searched added lines for skips; each loosening found follows a ticket (TLS-108, 109, 120, 124, 139, 147).",
+ "paths": [
+  "agents/orchestrator/tests/lost-slot.json",
+  "agents/orchestrator/tests/test_agent_cost.py",
+  "agents/orchestrator/tests/test_aggregate.py",
+  "agents/orchestrator/tests/test_check_config.py",
+  "agents/orchestrator/tests/test_ci.py",
+  "agents/orchestrator/tests/test_gate_parts.py",
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_pre_push.py",
+  "agents/orchestrator/tests/test_reference.py",
+  "agents/orchestrator/tests/test_routing.py",
+  "agents/orchestrator/tests/test_run_job.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_seat_probe.py",
+  "agents/orchestrator/tests/test_tickets.py"
+ ],
+ "recorded": "2026-12-30T11:28:58Z"
+}
