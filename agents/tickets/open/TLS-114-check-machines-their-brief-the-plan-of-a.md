@@ -3,7 +3,7 @@ id: TLS-114
 team: tools
 owner_team: engineering
 title: Check machines: their brief, the plan of a check's parts, and how the parts come back
-status: review
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 4, O2, O12 and O15; agents/orchestrator/WORKER.md
 depends_on: TLS-108, TLS-112, TLS-113
-paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_locks.py
+paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_locks.py, agents/orchestrator/scheduler.py, docs/WORKFLOWS.md
 assignee: senior-coder-1
 reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
@@ -89,3 +89,7 @@ with made-up repositories, so that a gate run on five machines is a list of comm
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of d3df5d6a: the parts order works end to end on made-up repositories and the tests pass but for one known timing failure; not ready until the documents say how to record a failed candidate's jobs before planning again.
+- 2026-12-30, orchestrator: The line above is QA's own (a fresh QA agent in a checkout of its own, at d3df5d6a; verdict NOT READY, a text fix). Its must-fix: the queue's events are recorded only after the push, and a failed candidate is never pushed, so after a fixed candidate every new job waits for a slot that still counts as in use; the documents must say how the failed candidate's jobs are recorded before the next plan. Its should-fix: a job that left no part record cannot be published, so step 3 of the checker's brief stops every later job on that machine. Gaps it met when following the order by hand with three made-up machines: the queue's START line names the pool machine's brief for a part too; where step 7's events are run; that dev must take no other commit between the plan and the push; that the machine must be sent its words, and COMMIT means two things; no fetch command in step 6; with --parts a skipped record still ends with 0; gate_parts.py's first lines say a failed record of another command is not copied, and it is; publish needs a git identity. Back to implementing for one fix round by the senior coder, then a reviewer, then QA's second look.
+- 2026-12-30, orchestrator: review to implementing. QA found the documents not ready: a failed candidate's jobs cannot be recorded as written
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_locks.py, agents/orchestrator/scheduler.py, docs/WORKFLOWS.md' (it was 'agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_locks.py').

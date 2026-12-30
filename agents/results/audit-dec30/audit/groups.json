@@ -1,0 +1,994 @@
+{
+ "how": "Four auditors (the seat of the code reviewer, started by the orchestrator) each audited one group of seats read-only on Dec 30, 06:52 to 06:59 UTC, at commit f20c8ec5: the documentation seats, QA and release, the orchestrator, the caretaker and its cloud machines. No independent auditor had read these four before. Two verifiers (the QA seat) that audited none of it then tried to refute each finding and each number. No build, emulator, simulator, player, session or machine was started, and nothing was changed. A verdict is confirmed, partly (with the correction), refuted or not checkable. Labels of numbers: V read or run that day, E estimated, U not verifiable from the repository.",
+ "audits": {
+  "G-DOC": {
+   "group": "G-DOC",
+   "summary": "All documentation writing traced to the architectural seat (ledger and plan); no sign the routine Haiku seat ran (the ledger's only Haiku cost equals the one helper). Six page tickets and DOC-007 closed with QA ready; DOC-014, 016, 017 and 018 are unfinished. Review and QA worked, but rework (fix agents 6.85M) cost more than writing (6.47M). QA returned pages six times in seven first and later looks of DOC-009 to DOC-015; four returns involved text made stale by a tool merge, partly against the plan's own order. docs_check reads paths, links, options and make targets; it cannot see shown outputs or false sentences. The 29 new pages have no start page, no entry in docs/README.md and no links between the two sets; DOC-018 is meant to fix this, but the docs brief and role file do not mention the sets either. Performance and cost: about 3.9M weighted tokens for each closed page ticket.",
+   "baseline": [
+    {
+     "metric": "documents check",
+     "value": "69 documents, 0 missing paths, 0 stale commands; reference.py: 6 pages, 0 differ",
+     "label": "V",
+     "evidence": "ran tests/docs_check.py and reference.py --check"
+    },
+    {
+     "metric": "agents on DOC-009 to DOC-015 and DOC-007 (writer, fix, review, confirm)",
+     "value": "17.78M: write 6.47M (7), fix 6.85M (15), review 1.71M (7), confirm 2.75M (15)",
+     "label": "V",
+     "evidence": "digest rows summed by label"
+    },
+    {
+     "metric": "QA of the documents",
+     "value": "6.12M in 4 QA rows; later looks have no separate row",
+     "label": "V",
+     "evidence": "digest rows 'QA of the'; whether later looks are inside them is U"
+    },
+    {
+     "metric": "cost per closed page ticket (009-013, 015)",
+     "value": "about 3.9M (23.4M / 6); about 1.0M per page (23 pages)",
+     "label": "E",
+     "evidence": "17.31M ticket rows plus 6.12M QA"
+    },
+    {
+     "metric": "QA looks per ticket / reviewer FIX returns",
+     "value": "007 1/0; 009 2/1; 010 2/1; 011 3/2; 012 1/2; 013 2/3; 015 2/1",
+     "label": "V",
+     "evidence": "ticket Logs"
+    },
+    {
+     "metric": "elapsed, first writer to DOC-011 closed",
+     "value": "05:18 to about 06:31",
+     "label": "V",
+     "evidence": "digest start; ledger log"
+    }
+   ],
+   "findings": [
+    {
+     "id": "G-DOC-1",
+     "lens": "reliability / performance",
+     "problem": "Pages were written and merged while their subjects were still changing, and QA then returned them.",
+     "evidence": "plan.md s.7 says pages about things no open ticket changes come first. DOC-015 guides (base 05:14) and DOC-009 lessons (05:24) predate the merges of TLS-125 and TLS-113, both already inside merge ac594dd1; the Logs note this at merge and leave it to DOC-018. QA returns: 009, 013, 015 (TLS-113/125) and 011's second look (TLS-119). Writer errors also caused returns: 010, 011 first look, parts of 013 and 015. All pre-merge reviewer returns were writer errors.",
+     "proposed_change": "A script lists the pages that name a file changed since the page's base commit; run it before merge and before QA, and give the list to the writer.",
+     "expected_benefit": "Catches prose and output staleness before a QA look (QA rows are 0.6M to 2.9M).",
+     "expected_cost": "One small coder ticket.",
+     "risk": "False alarms on often changed files.",
+     "dependencies": "none",
+     "rollback": "delete the script",
+     "verification": "on base 6343fbdf to ac594dd1 it must list lesson 2 and guides 13 and 15",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-DOC-2",
+     "lens": "architecture",
+     "problem": "The new sets are not in the map of where facts live, and the role and brief do not know them.",
+     "evidence": "docs/README.md has no mention of learn or ops; grep found no links between the two sets and no start pages among the 29 pages. docs.md and doc-keeper.md name neither the sets nor reference.py, so a later doc round would read docs/README.md and miss them. DOC-018's paths cover docs/README.md but not the brief or role file.",
+     "proposed_change": "DOC-018 adds the rows to docs/README.md; a follow-up adds one line to agents/teams/docs.md on the sets, the generated reference pages and re-running shown commands.",
+     "expected_benefit": "Later merges update the pages.",
+     "expected_cost": "a few lines",
+     "risk": "low",
+     "dependencies": "DOC-018",
+     "rollback": "git revert",
+     "verification": "grep for docs/ops and docs/learn in both files",
+     "confidence": "high",
+     "needs_owner": false
+    },
+    {
+     "id": "G-DOC-3",
+     "lens": "reliability / security",
+     "problem": "Nothing re-checks shown output or statements; only a QA agent does.",
+     "evidence": "tests/docs_check.py checks paths, links, --options and make targets only. QA found old evidence-check output (guides 13, 15) and an old line number (picture page 3); lesson 4 shows '39 documents' while the check prints 69 today (a stored record may explain it). About 213 fenced blocks in learn and how-to. An output comparer would not catch the prose errors (slot rule, workflow coverage) and counts move, so it is not proposed.",
+     "proposed_change": "Pages quote no line numbers or moving counts unless labelled as an example; put this in the doc-keeper role file.",
+     "expected_benefit": "Fewer pages going stale.",
+     "expected_cost": "one line",
+     "risk": "low",
+     "rollback": "git revert",
+     "verification": "reviewer checks new pages",
+     "confidence": "low",
+     "needs_owner": false
+    },
+    {
+     "id": "G-DOC-4",
+     "lens": "cost / optimization",
+     "problem": "Rework cost more than writing, with many separate fix and confirm agents, then further wording points passed on to DOC-018.",
+     "evidence": "Fix 6.85M against write 6.47M; 15 confirm rows 2.75M. DOC-012 had three fix rounds before merge; DOC-018's Log holds four batches of leftover points. Some rows share label and start time (fix:DOC-011, fix:DOC-013); whether they are duplicated work is U.",
+     "proposed_change": "Reviewer returns all findings in one look and applies pure wording edits for one confirm; should-fix points alone do not reopen a ticket (DOC-010 was reopened with no must-fix).",
+     "expected_benefit": "Fewer rounds; DOC-010's second cycle would have been avoided.",
+     "expected_cost": "none",
+     "risk": "More wording faults stay until a batch pass.",
+     "rollback": "return to current practice",
+     "verification": "fix-to-write token ratio on DOC-016 and DOC-017",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-DOC-5",
+     "lens": "security and authorization",
+     "problem": "The group's limits are practice only.",
+     "evidence": "A grep of pre_push.py finds no rule on CLAUDE.md, docs/expansion or doc-keeper paths. The role header is haiku/medium, so the architectural seat depends on the orchestrator overriding it; the effort actually used is U. Logs show the orchestrator applying reviewers' notes at merge (f334e39d, 886ce777, f32e4a8e), read afterwards by QA only.",
+     "proposed_change": "No change warranted now: no out-of-scope edit was found, and DOC-007 records the owner's yes for exactly the four sentences.",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-DOC-6",
+     "lens": "architecture",
+     "problem": "The engineer's guides take standing rules on what stays closed from a dated audit ledger, which docs/README.md does not list as a fact's home.",
+     "evidence": "DOC-015 Log: guide 14 copies the ledger's list and says it is stricter than CLAUDE.md and wins; 10 new pages name audit-dec30.",
+     "proposed_change": "Move the standing rules to one lasting document, if the owner wants them to stand.",
+     "expected_benefit": "One home for the approval rules.",
+     "expected_cost": "one document edit; CLAUDE.md diff shown to the owner",
+     "risk": "Wording drift in the move.",
+     "rollback": "git revert",
+     "verification": "guide 14 links the lasting document",
+     "confidence": "medium",
+     "needs_owner": true
+    }
+   ],
+   "for_the_owner": [
+    "Should the list of things that stay closed without your dated yes (now only in the Dec 30 audit ledger) become a standing rule in a lasting document?"
+   ],
+   "no_change_warranted": [
+    "Routine seat: unused in this audit, which needed no routine pass; no evidence to remove or change it.",
+    "Review and QA independence: the Logs show different agents for writing, review and QA, and QA caught an unsafe routine step in guide 10 or 16.",
+    "An output-comparing checker: the evidence shows it would catch only part of the stale cases."
+   ],
+   "not_checked": [
+    "The pages' statements themselves; I did not re-run the commands they show.",
+    "DOC-014, DOC-016, DOC-017, DOC-018 content (unfinished).",
+    "The model and effort each doc-keeper was actually served (the digest has no model column).",
+    "Whether QA's later looks are counted inside the four QA rows.",
+    "Diagram rendering."
+   ]
+  },
+  "G-CARE": {
+   "group": "G-CARE (caretaker and its cloud machines)",
+   "summary": "No machine has run a job, so reliability and cost of the seat are untested. CHECKER.md reads well on paper: the commands, options and 'must print' strings I checked (locks status, 'build: passed', 'ID: done', 'published on ... as') match the scripts. The approval limits (kind, sixth slot, end time) are held by the scheduler and three named tests pass. The gaps: nothing but the brief stops a caretaker pushing dev or using session tools; a check machine sends no sign of life, so the queue's LOOK warnings would not mean anything; WORKER.md gives no checkout commands; O19's 'one, then five' is practice only. CHECKER.md and the gate-part kind are not on origin/dev yet, so no machine can start before the landing. Dead-machine cases (lost slot, lock-timeout, failed part, no second try) are named in docs/WORKFLOWS.md with the orchestrator's action. Reliability in this audit: TLS-114 needed several review looks (a second try could never count; test pins), all caught by review before any machine. Cost: about 7.1M weighted tokens of agents built the machinery; the seat itself has produced 0 results.",
+   "baseline": [
+    {
+     "metric": "caretaker jobs run",
+     "value": "0; queue has 0 jobs",
+     "label": "V",
+     "evidence": "scheduler.py status: '0 jobs: ...'"
+    },
+    {
+     "metric": "approval limit tests",
+     "value": "3 run, OK",
+     "label": "V",
+     "evidence": "test_scheduler: test_a_covered_kind_runs_on_a_pool_slot_until_the_last_moment, test_a_sixth_machine, test_a_kind_it_does_not_name"
+    },
+    {
+     "metric": "build cost TLS-113 / TLS-121 (complete)",
+     "value": "0.80M / 1.84M weighted, mean 1.32M per closed ticket",
+     "label": "V",
+     "evidence": "sums of builder, review, fix and QA rows in agents.txt"
+    },
+    {
+     "metric": "build cost TLS-114 (in review)",
+     "value": "4.44M weighted, 7 agents",
+     "label": "V",
+     "evidence": "agents.txt rows labelled TLS-114"
+    },
+    {
+     "metric": "one check machine, one job",
+     "value": "about 0.1-0.3M weighted, roughly 10-20 turns",
+     "label": "E",
+     "evidence": "owner-approved estimate O2/O19 and the 9 steps of CHECKER.md on Haiku medium; not measured"
+    },
+    {
+     "metric": "story part on one of 5 machines",
+     "value": "about 20-25 min plus build, inside the 2 h background limit; full check 93 min",
+     "label": "E",
+     "evidence": "ledger: 5,566 s for 18 types, 709.1 s for 2; N=5 gives 3-4 types"
+    },
+    {
+     "metric": "real turns, tokens, build time on a cloud machine",
+     "value": "unknown",
+     "label": "U",
+     "evidence": "no machine started"
+    },
+    {
+     "metric": "brief and kind on origin/dev",
+     "value": "absent (d5928b57)",
+     "label": "V",
+     "evidence": "git ls-tree origin/dev lists no CHECKER.md; 0 'gate-part' in its resources.yaml"
+    }
+   ],
+   "findings": [
+    {
+     "id": "G-CARE-1",
+     "lens": "security",
+     "problem": "A caretaker can push dev by ordinary fast-forward, where the queue and the spending approval are read from. Only the brief's words stop it.",
+     "evidence": "V: branch-ruleset.json has only deletion and non_fast_forward, no bypass actors; no script sets core.hooksPath for a new machine (cloud_setup.sh, setup.sh; TLS-116 is 'approved', unbuilt); CHECKER.md and WORKER.md set none; .claude/settings.json only allows. risks.md path 3 records the open push.",
+     "proposed_change": "Build TLS-116 before machine 1, or add one brief step 'git config core.hooksPath .githooks'. After each job the orchestrator compares origin/dev with its own last push.",
+     "expected_benefit": "A mistaken push of dev is refused locally or noticed.",
+     "expected_cost": "One line; E under 0.2M if done as a ticket.",
+     "risk": "The hook is bypassable (--no-verify); it stops mistakes, not intent.",
+     "dependencies": "TLS-116",
+     "rollback": "Revert the line.",
+     "verification": "git config --get core.hooksPath on machine 1 prints .githooks.",
+     "confidence": "high",
+     "needs_owner": false
+    },
+    {
+     "id": "G-CARE-2",
+     "lens": "reliability",
+     "problem": "A check machine sends no 'started' or 'still running' signal, and the events are recorded only after the push. A healthy job over 30 minutes since assignment makes plan print LOOK '... has not started ... slot-lost'. WORKER.md pushes a heartbeat every 15 minutes; CHECKER.md forbids commits.",
+     "evidence": "V: scheduler.py:393-395 (assigned > 2 x 15 min); gate_parts.py:374-376 prints 'event started' from collect --round; WORKFLOWS order step 7 is after the push; CHECKER.md has no heartbeat.",
+     "proposed_change": "Write in WORKFLOWS and the orchestrator README that for gate-part this LOOK is expected, and how liveness is checked (session state) and after how long (kind's 150 min).",
+     "expected_benefit": "A live machine is not ended and its part lost (no second try).",
+     "expected_cost": "A few lines of text.",
+     "risk": "A dead machine is noticed late unless the session is looked at.",
+     "dependencies": "TLS-114 landing",
+     "rollback": "Revert text.",
+     "verification": "Machine 1's run: note what plan prints at 30 min.",
+     "confidence": "high",
+     "needs_owner": false
+    },
+    {
+     "id": "G-CARE-3",
+     "lens": "architecture",
+     "problem": "WORKER.md leaves a machine to guess how to get the job's commit, and the briefs disagree: fleet_machine.md allows 'a later' commit of master, while authorized jobs need the job's commit; it says about 19 machines against 18 slots and an approval of 5.",
+     "evidence": "V: WORKER.md step 1 has only make and setup, no fetch or checkout, and the start line carries no commit; CHECKER.md steps 2-3 have them; fleet_machine.md step 1; job_auth.py this_checkout; resources.yaml. run_job refuses a wrong commit, so the failure is safe but wastes a session.",
+     "proposed_change": "Copy CHECKER's fetch and checkout steps into WORKER.md with COMMIT in the start message; correct the two sentences in fleet_machine.md.",
+     "expected_benefit": "No session spent on 'does not run'.",
+     "expected_cost": "Text only.",
+     "risk": "Low.",
+     "dependencies": "None; players stay closed.",
+     "rollback": "Revert.",
+     "verification": "Follow on paper from a clone of master; docs_check.py.",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-CARE-4",
+     "lens": "authorization",
+     "problem": "Kind, sixth slot and end time are script-held, but O19's 'one, then five' is not: a plan of 5 jobs would START five at once. The end holds only planning and starting; a running job and an open session are not stopped. The machine count holds within one queue file.",
+     "evidence": "V: scheduler.py:323-338 and the header lines 32-34; resources.yaml comment on machines; no test or script reads 'one first'.",
+     "proposed_change": "For the test run queue only one part's job; record in the ledger that machine 1's record and ROM matched before adding more; archive sessions before Dec 31 19:00 UTC.",
+     "expected_benefit": "The owner's condition is visibly kept.",
+     "expected_cost": "None in code.",
+     "risk": "Practice only.",
+     "dependencies": "Landing on dev.",
+     "rollback": "Not needed.",
+     "verification": "queue.json history and ledger entry.",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-CARE-5",
+     "lens": "security",
+     "problem": "The caretaker has no role file, so no tool is withheld, and the seat probe does not cover it. Whether it is offered session, agent or schedule tools is unmeasured.",
+     "evidence": "V: models.yaml lists only started_by; seat_probe.py plan lists 25 role-file seats, no caretaker. U: the actual tool list of such a session.",
+     "proposed_change": "Make machine 1's first message also ask which of the probe's tools it is offered (one tool search, no call of them), and store the answer.",
+     "expected_benefit": "Path 12 covers the seat that runs unattended.",
+     "expected_cost": "E one turn.",
+     "risk": "Self-report only.",
+     "dependencies": "Machine 1.",
+     "rollback": "None.",
+     "verification": "Stored answer.",
+     "confidence": "medium",
+     "needs_owner": false
+    }
+   ],
+   "no_change_warranted": [
+    "Performance: no caretaker work to measure. The digest shows two fix and two confirm agents for TLS-114 starting in the same second (05:51:52, 05:57:29), the longer pair 2.2M; whether that was duplicate work is U from the digest.",
+    "Cost of the seat: nothing to optimize before machine 1 is measured.",
+    "Dead machine: lost slot, lock-timeout and failed part are named with the action (docs/WORKFLOWS.md, order of events and after); gate-part has retries 0 and the reason is written."
+   ],
+   "for_the_owner": [
+    "Should GitHub require your approval before a change to the job queue or the spending approval can reach dev, given that today any session with write access can push it?"
+   ],
+   "not_checked": [
+    "No machine, emulator, make or run_job.py was run.",
+    "run_job.py's this_checkout and the test_gate_parts order-of-events test were not read line by line or run.",
+    "The tickets' Logs were searched for keywords, not read whole.",
+    "Which tools and push rights a real cloud caretaker gets.",
+    "risks.md paths 7 and 14 were read and not re-verified beyond the scripts above."
+   ]
+  },
+  "G-QA": {
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "summary": "QA did useful work. All 26 closed audit tickets that I scanned (TLS-102 to TLS-164, DOC-007 to DOC-015) have a qa-release line, and none has QA as builder or reviewer. QA said NOT READY six times on five tickets (DOC-009, DOC-011 twice, DOC-013, DOC-015, TLS-119), and the Logs show each fixed and passed by a later look. No later commit under a closed ticket's paths belongs to that ticket, except one comment-only edit to agent_cost.py (TLS-126).\n\nThe weak point is that QA is practice only. ticket.py closes a ticket with a reviewer and no QA, the push gate asks for none, and the teams guide's build steps name no QA step. QA lines are typed into Logs by the orchestrator, so their wording and \"own checkout\" cannot be verified.\n\nRelease and showcase: no gate check builds the release ROM or reads showcase/. The CI workflow has a release build and smoke step, which has never run. Nothing of the release was run.",
+   "baseline": [
+    {
+     "metric": "closed audit tickets with a QA line",
+     "value": "26 of 26",
+     "label": "V",
+     "evidence": "script over agents/tickets/*/ at f20c8ec5 (TLS-142 has QA lines but is still in review)"
+    },
+    {
+     "metric": "NOT READY verdicts in closed tickets' Logs",
+     "value": "6, on 5 tickets; all later READY",
+     "label": "V",
+     "evidence": "qa-release lines of DOC-009, DOC-011, DOC-013, DOC-015, TLS-119"
+    },
+    {
+     "metric": "qa-release agents used as QA (not as audit verifiers)",
+     "value": "15 agents, 14.27M weighted",
+     "label": "V",
+     "evidence": "agents.txt rows with role qa-release, label not 'verify:'"
+    },
+    {
+     "metric": "qa-release agents used as audit verifiers",
+     "value": "7 agents, 2.77M weighted",
+     "label": "V",
+     "evidence": "agents.txt 'verify:' rows"
+    },
+    {
+     "metric": "QA tokens per closed ticket",
+     "value": "about 0.51M",
+     "label": "E",
+     "evidence": "(14.27M less 0.96M for the TLS-114 look, not closed) / 26"
+    },
+    {
+     "metric": "cost of one single-batch look",
+     "value": "0.32M to 0.96M",
+     "label": "V",
+     "evidence": "agents.txt, e.g. TLS-113 341,787; batch 1 351,062; TLS-114 964,506"
+    },
+    {
+     "metric": "agents with repeat looks",
+     "value": "1.2M to 2.9M in total each",
+     "label": "V",
+     "evidence": "agents.txt: gate and evidence guides 1,453,242; TLS-144/119 1,442,958; student rules and pictures 2,928,088"
+    },
+    {
+     "metric": "cost of a second look alone",
+     "value": "not separable",
+     "label": "U",
+     "evidence": "the digest has one total per agent; the ledger's 06:42 row says about 1M"
+    }
+   ],
+   "findings": [
+    {
+     "id": "G-QA-1",
+     "lens": "security/reliability",
+     "problem": "Nothing refuses a ticket closed, or a push, without QA. The rule 'closed only after QA' is this audit's practice; the standing build steps do not name it.",
+     "evidence": "ticket.py move(), lines 491-495, asks only for a reviewer who did not build. pre_push.py uses qa-release only as one of second_parties for --skip and --approve. agents/teams/README.md steps 5-7 go from coder to code-reviewer to gate to cost, with no QA step. V.",
+     "proposed_change": "If QA is to be required: one line in the teams guide, and ticket.py refuses review->complete without a Log line '--by qa-release' holding a verdict and the commit read.",
+     "expected_benefit": "A missed QA look is refused instead of depending on the orchestrator's memory.",
+     "expected_cost": "A few lines and a test (E); each required look costs about 0.5M weighted (E).",
+     "risk": "Forces QA on trivial tickets; the line can still be typed by anyone.",
+     "dependencies": "Owner's answer on whether QA is required.",
+     "rollback": "Revert the commit.",
+     "verification": "A test in test_tickets.py: closing without the line is refused, with it passes.",
+     "confidence": "high",
+     "needs_owner": true
+    },
+    {
+     "id": "G-QA-2",
+     "lens": "security/architecture",
+     "problem": "A QA verdict is transcribed by the orchestrator and tied to no commit in a fixed form, so a script cannot tell whether a later commit made it stale.",
+     "evidence": "The role file forbids QA to run ticket.py. TLS-119, DOC-011 and TLS-164 carry a short QA line plus 'The line above is QA's own...' from the orchestrator. The ledger's 06:30 entry records an orchestrator line giving a reviewer an accept it had not given, stopped by the session's safety check. The DOC-007 and TLS-118 QA lines name no 'read at' commit. V.",
+     "proposed_change": "Fix the form 'QA: VERDICT at COMMIT: ...' in the role file; ticket.py check lists closed tickets whose paths got a commit of that ticket after it.",
+     "expected_benefit": "Stale verdicts become visible.",
+     "expected_cost": "Small script change (E).",
+     "risk": "False alarms from other tickets' commits unless filtered by ticket id.",
+     "dependencies": "G-QA-1",
+     "rollback": "Revert.",
+     "verification": "Test with a made-up commit after the named one.",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-QA-3",
+     "lens": "architecture (release)",
+     "problem": "The release brief says 'All checks clean on master' without saying whether a check left out by a second party counts, and master can advance with checks left out. The brief also omits the patch apply test and tag steps that WORKFLOWS.md 'Release' has.",
+     "evidence": "agents/teams/release.md step 1; docs/WORKFLOWS.md on --skip and 'Release' steps 4-5; DOC-011's Log: 10 records passed and 9 left out by the owner for the commit on master. V.",
+     "proposed_change": "Brief: every check of the table has a passing record for the release commit, none left out; replace its step list with a pointer to WORKFLOWS.md 'Release'.",
+     "expected_benefit": "A release cannot rest on skipped checks by reading; one home for the steps.",
+     "expected_cost": "A document edit.",
+     "risk": "Stricter than the owner wants.",
+     "dependencies": "Owner's answer on skipped checks.",
+     "rollback": "Revert.",
+     "verification": "docs_check.py and a QA read.",
+     "confidence": "medium",
+     "needs_owner": true
+    },
+    {
+     "id": "G-QA-4",
+     "lens": "reliability (release, note)",
+     "problem": "A release today would run things this audit did not: make release, the smoke test on the release ROM (by copying files over the normal ones and back), make_bps.py, the flips apply test, and showcase_data.py with a look at the page. None is in the gate's 19 checks.",
+     "evidence": "test-routing.yaml has no release check and gives showcase/** no check; ci.yml lines 133-139 build and smoke the release ROM, but the ledger says that workflow never ran. No app/ source commit since the last showcase commit (da21cd26). V.",
+     "proposed_change": "No change before the next release; that release is the test.",
+     "confidence": "high",
+     "needs_owner": false
+    },
+    {
+     "id": "G-QA-5",
+     "lens": "performance/cost/optimization",
+     "problem": "Repeat looks by a long-lived QA agent were expensive; the orchestrator already changed practice at 06:42.",
+     "evidence": "agents.txt rows of 1.2M to 2.9M; ledger 06:42. The split per look is U.",
+     "proposed_change": "No further change warranted: the data cannot show what a fresh agent would save.",
+     "confidence": "low",
+     "needs_owner": false
+    },
+    {
+     "id": "G-QA-6",
+     "lens": "reliability (note)",
+     "problem": "After TLS-126 closed, the orchestrator edited agent_cost.py (three docstring lines); TLS-126's Log records it, but no reviewer or QA line after it covers it.",
+     "evidence": "git show d203ebf7: comment only, no code changed. V.",
+     "proposed_change": "None; G-QA-2 would surface such cases.",
+     "confidence": "high",
+     "needs_owner": false
+    }
+   ],
+   "no_change_warranted": [
+    "Independence: no closed ticket in range names qa-release as builder or reviewer, and second looks went back to the same QA agent, which is still a third party.",
+    "Yield: every NOT READY was followed by a fix and a later READY in the ticket's Log."
+   ],
+   "for_the_owner": [
+    "Should a ticket be impossible to close without a QA look, at roughly half a million weighted tokens a ticket in this audit?",
+    "May a release be made from a commit for which a check was left out rather than passed?"
+   ],
+   "not_checked": [
+    "Nothing of the release or showcase was run, and whether the showcase's live page matches showcase/ was not looked at.",
+    "Whether each QA agent really worked in its own checkout (only its own Log line says so).",
+    "QA's runs and counts were not repeated, and I did not re-test that the NOT READY faults are fixed beyond the Logs.",
+    "TLS-114's QA was still running or unlogged at f20c8ec5."
+   ]
+  },
+  "G-ORC": {
+   "group": "G-ORC",
+   "summary": "The orchestrator kept to the approvals I could check: origin/dev is d5928b57, settings.json and app/ are unchanged since the start, and gate-part is inside O2, O16 and O19 today. Of ten record statements, nine hold; \"each closed ticket built, reviewed and checked by three agents\" fails for TLS-118. Main weaknesses: reviewer and QA lines are text the orchestrator writes and no script ties them to a commit (the 06:30 fault was stopped by the harness's check, not the project's); one code-file commit (d203ebf7, comment only) is named by no reviewer or QA line; the audit's own records have had no review yet. Cost: 27.48M of 89.17M weighted tokens at 06:42 was the orchestrator. No frozen surface breach found. Five changes are proposed (G-ORC-1, 2, 4, 6, 7).",
+   "baseline": [
+    {
+     "metric": "Orchestrator share at 06:42",
+     "value": "27.48M of 89.17M (31%)",
+     "label": "V",
+     "evidence": "ledger section 8 as recorded; not recounted"
+    },
+    {
+     "metric": "All cost per verified change / per verified decision",
+     "value": "3.4M / 0.9M",
+     "label": "E",
+     "evidence": "89.17M over 26 changes and 99 decisions, ledger section 8"
+    },
+    {
+     "metric": "Orchestrator cost per verified change",
+     "value": "1.06M",
+     "label": "E",
+     "evidence": "27.48M / 26"
+    },
+    {
+     "metric": "Agents in the digest",
+     "value": "162, 63.63M; fix plus confirm runs 67, 19.32M (30%)",
+     "label": "V",
+     "evidence": "agents.txt, summed by label"
+    },
+    {
+     "metric": "Commits on the audit branch",
+     "value": "99; 55 records, 44 other (by subject prefix)",
+     "label": "E",
+     "evidence": "git log origin/master..HEAD, classified by subject"
+    },
+    {
+     "metric": "Ticket tool / docs check",
+     "value": "349 tickets 0 faults; 69 documents 0 missing",
+     "label": "V",
+     "evidence": "ticket.py check; tests/docs_check.py"
+    },
+    {
+     "metric": "Ten record statements checked",
+     "value": "9 hold, 1 fails in part",
+     "label": "V",
+     "evidence": "see G-ORC-3"
+    }
+   ],
+   "findings": [
+    {
+     "id": "G-ORC-1",
+     "lens": "security, reliability",
+     "problem": "Reviewer and QA verdicts are lines the orchestrator types with a free --by name. No script ties a verdict to the reviewed commit, so merge-before-review and a wrong 'accept' are stopped only by practice.",
+     "evidence": "Ledger log 06:30: 7c1c40d5 was merged before the reviewer saw the last commit and an 'accept' line was attempted; the harness's safety check refused it. ticket.py: --by is free text, default 'the orchestrator'. The TLS-126 line signed code-reviewer also holds 'decided by the orchestrator'.",
+     "proposed_change": "A verdict line names the reviewed commit; ticket.py refuses review to complete unless reviewer and QA lines name a commit whose ticket-path files equal HEAD's.",
+     "expected_benefit": "The 06:30 kind of fault is refused by a script.",
+     "expected_cost": "One coder, review and QA; a few words per verdict.",
+     "risk": "False refusals after a later ticket edits the same file. It does not prove who wrote the line.",
+     "dependencies": "The single ticket tool; open TLS-145.",
+     "rollback": "Revert the commit.",
+     "verification": "A test with an accept on an older commit fails to close.",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-ORC-2",
+     "lens": "reliability, architecture",
+     "problem": "The orchestrator's own changes are not all read by someone else, and git cannot show which they are: no merge commits, one author for all.",
+     "evidence": "git log --merges is empty. d203ebf7 (05:26, agent_cost.py comment lines and docs/WORKFLOWS.md, no ticket in its subject) is logged by the orchestrator in TLS-126; I found no reviewer or QA line naming it. DOC-008 (ledger, registry, risks, handoff) is 'implementing' with no reviewer or QA. 3d140c68 and the reviewer-worded docs 11f5002f and 92ff52d7 are logged; 3d140c68 is named by the reviewer's fifth look. 11ea589e also carries nine audit files (ledger 04:39).",
+     "proposed_change": "Commits the orchestrator writes itself in code or docs carry an 'Own-change:' trailer; DOC-008's review and QA list them and read them before landing.",
+     "expected_benefit": "A complete list by one git command; nothing unread reaches dev.",
+     "expected_cost": "One review plus one QA run, already needed for DOC-008 (E).",
+     "risk": "The trailer is practice only.",
+     "dependencies": "DOC-008.",
+     "rollback": "Drop the trailer rule.",
+     "verification": "git log --grep=Own-change against DOC-008's QA line.",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-ORC-3",
+     "lens": "reliability",
+     "problem": "One handoff statement is false in part: 'Twenty-five of the audit's tickets are closed, each built, reviewed and checked by three different agents'.",
+     "evidence": "TLS-118: assignee owner, reviewer orchestrator, so the builder was not an agent and the orchestrator was the reviewer, unlike O6. DOC-007: built by the orchestrator. The count of 25 holds. Also held: nine baseline records; app diff is Makefile 12 lines; settings sha fd792a1a; reference --check 0 differ; twelve ops guides; ledger 06:42 role sums 61.70M; phase 2's four tickets closed; gate-part retries 0; origin/dev d5928b57.",
+     "proposed_change": "Correct the sentence (name TLS-118 and DOC-007 as exceptions) in the next handoff rewrite.",
+     "expected_benefit": "The owner does not read a stronger control than existed.",
+     "expected_cost": "One line.",
+     "risk": "None.",
+     "verification": "Read it against the reviewer fields.",
+     "confidence": "high",
+     "needs_owner": false
+    },
+    {
+     "id": "G-ORC-4",
+     "lens": "security",
+     "problem": "The gate-part approval is inside the owner's words today but can widen without an approval change.",
+     "evidence": "O2 'script-only cloud sessions ... each playing 4 types'; O16 'script-only check jobs, 5 machines at most'; O19 '4 of the 18 types as a queue job'. The job pattern in resources.yaml allows --only any [a-z-]+ name; pre_push.py refuses checks without parts; only story has parts. The reviewer noted that a check later given parts would be covered.",
+     "proposed_change": "Name 'story' in the job pattern, or have a test pin that only story has parts.",
+     "expected_benefit": "A wider use needs a deliberate change.",
+     "expected_cost": "A few lines and a test.",
+     "risk": "A future split check needs one more edit.",
+     "dependencies": "TLS-114.",
+     "rollback": "Revert.",
+     "verification": "A queued gate-part for another name is refused.",
+     "confidence": "high",
+     "needs_owner": false
+    },
+    {
+     "id": "G-ORC-5",
+     "lens": "architecture",
+     "problem": "No conflict of rules found that needs a change. CLAUDE.md and ledger section 4 give the orchestrator its duties; the script-enforced parts are the gate, ticket states and the spending approval.",
+     "evidence": "git diff origin/master..HEAD: no change to .claude/settings.json, app (beyond the baseline's Makefile), agents/sim or saved data. The .claude/agents changes belong to TLS-109. The probe's 25 starts against O18's 'about 22' are within 'every seat once'.",
+     "proposed_change": "No change warranted.",
+     "confidence": "medium",
+     "needs_owner": false
+    },
+    {
+     "id": "G-ORC-6",
+     "lens": "performance, cost",
+     "problem": "Rework and long-history re-asks cost much: fix and confirm runs are 30% of agent tokens.",
+     "evidence": "agents.txt: 34 fix 13.14M, 33 confirm 6.18M. Ledger 06:42: a re-asked agent with a long history costs about 1M. TLS-109 was confirmed twice. 16 label pairs share a start time (smaller rows 5.21M); whether the digest counts them twice is U (no transcripts).",
+     "proposed_change": "Write into the teams' guide: a fresh agent with a short brief for a second look when the history is long; check the digest's repeated rows against agent_cost.py.",
+     "expected_benefit": "Some of the re-ask cost saved; size not known.",
+     "expected_cost": "A paragraph and one count.",
+     "risk": "A fresh reader misses context. No review or QA is removed.",
+     "rollback": "Remove the paragraph.",
+     "verification": "Mean confirm-run tokens in the next round.",
+     "confidence": "low",
+     "needs_owner": false
+    },
+    {
+     "id": "G-ORC-7",
+     "lens": "cost, optimization",
+     "problem": "The orchestrator's share grows with many hand-written record updates in a long context.",
+     "evidence": "27.48M of 89.17M; 55 of 99 commits are records by subject; two were time corrections (3f96c3b2, 6b408b24); 25.06M before the one-hour cache weighting. That records drive the tokens is E: turns are not broken down.",
+     "proposed_change": "One script writes the ledger's ticket table and budget row from the ticket files and agent_cost.py; records are committed once per batch.",
+     "expected_benefit": "Fewer orchestrator turns and hand errors; saving not measured.",
+     "expected_cost": "One coder ticket with review and QA.",
+     "risk": "Low; a lost machine loses up to one batch of records.",
+     "dependencies": "reference.py's pattern.",
+     "rollback": "Edit by hand again.",
+     "verification": "Orchestrator tokens per closed ticket, next round against 1.06M.",
+     "confidence": "low",
+     "needs_owner": false
+    }
+   ],
+   "for_the_owner": [
+    "On the branch ruleset ticket (TLS-118), you made the change and the orchestrator was its recorded reviewer, with QA reading it separately: do you accept that as an exception to your rule that a different agent reviews?",
+    "Should the approval for check machines stay limited to the story check, even if another check is later split into parts?"
+   ],
+   "not_checked": [
+    "GitHub itself (ls-remote and the API not allowed): origin/dev is the local ref; the ruleset is U.",
+    "Cloud sessions started, including the seat probe's: not visible from the repository (U).",
+    "Token figures were not recounted with agent_cost.py (needs the session records).",
+    "No test suite was run; test results in Logs are taken as written.",
+    "Not every ticket Log was read for unrecorded document edits at merge; only the lines of TLS-107, 113, 114, 118, 119, 126 and DOC-007 were sampled.",
+    "Commits after f20c8ec5."
+   ],
+   "no_change_warranted": [
+    "Architecture lens: no rule conflict found (G-ORC-5).",
+    "Keeping to approvals and frozen surfaces: no breach found in the repository."
+   ]
+  }
+ },
+ "verifies": [
+  {
+   "verdicts": [
+    {
+     "group": "G-DOC",
+     "finding_id": "G-DOC-1",
+     "verdict": "partly",
+     "evidence": "QA lines and git order show tool merges made guides 13/15, lesson 2 and picture 3 stale. DOC-013's two false statements were writer errors; only its shown output was stale.",
+     "correction": "DOC-009's base is dc058b06 (05:14); 6343fbdf is its own page commit, so test from dc058b06. plan.md's order also lists evidence and the student's set among the first pages. Six looks of 12 sent pages back."
+    },
+    {
+     "group": "G-DOC",
+     "finding_id": "G-DOC-2",
+     "verdict": "confirmed",
+     "evidence": "No mention in docs/README.md, agents/teams/docs.md or doc-keeper.md. No cross-set links and no start pages. DOC-018's paths omit the brief and role file."
+    },
+    {
+     "group": "G-DOC",
+     "finding_id": "G-DOC-3",
+     "verdict": "partly",
+     "evidence": "docs_check.py scope is as said; 102 + 111 = 213 fenced blocks.",
+     "correction": "Lesson 4's '39 documents' is not stale: it shows the stored record of 239fcb8, which holds that line."
+    },
+    {
+     "group": "G-DOC",
+     "finding_id": "G-DOC-4",
+     "verdict": "partly",
+     "evidence": "DOC-012's three fix rounds, DOC-010 reopened with no must-fix and DOC-018's four note batches hold. Shared label and start are follow-ups to one agent: Logs name 17 writers for 21 rows.",
+     "correction": "The later row of each pair very likely includes the earlier (same start; transcripts not read). Then fix is about 5.5M, below write 6.47M, and confirm 2.23M: 'rework cost more than writing' does not stand."
+    },
+    {
+     "group": "G-DOC",
+     "finding_id": "G-DOC-5",
+     "verdict": "partly",
+     "evidence": "pre_push.py has no such rule; role header is haiku/medium. But f32e4a8e (DOC-011, paths docs/learn/diagrams/) also changed docs/WORKFLOWS.md.",
+     "correction": "There was an edit outside a ticket's paths: the orchestrator's clause, recorded in the Log."
+    },
+    {
+     "group": "G-DOC",
+     "finding_id": "G-DOC-6",
+     "verdict": "confirmed",
+     "evidence": "10 pages in the two sets name audit-dec30; guide 14 says the ledger's list wins; docs/README.md's table has no row for that ledger."
+    },
+    {
+     "group": "G-QA",
+     "finding_id": "G-QA-1",
+     "verdict": "partly",
+     "evidence": "ticket.py move() asks only for a non-builder reviewer; the gate asks for no QA. But agents/teams/README.md step 6 says qa-release checks a merged batch in its own checkout.",
+     "correction": "The build steps do name a QA step. What is missing is that closing a ticket or pushing requires it."
+    },
+    {
+     "group": "G-QA",
+     "finding_id": "G-QA-2",
+     "verdict": "confirmed",
+     "evidence": "TLS-119, DOC-011, TLS-164 have short QA lines plus orchestrator notes; ledger 06:30 has the false 'accept'; TLS-118's line names no commit.",
+     "correction": "DOC-007's line names the diff's commit 1763becc, though no 'read at'."
+    },
+    {
+     "group": "G-QA",
+     "finding_id": "G-QA-3",
+     "verdict": "partly",
+     "evidence": "release.md step 1 says 'All checks clean on master' and lacks the flips and tag steps; --skip counts for master.",
+     "correction": "The brief already points to WORKFLOWS.md 'Release'. Ledger O1 already records the owner requiring no skips for this audit's push to master; releases in general remain open."
+    },
+    {
+     "group": "G-QA",
+     "finding_id": "G-QA-4",
+     "verdict": "partly",
+     "evidence": "No release check; showcase/** has none; ci.yml builds and smokes the release ROM.",
+     "correction": "The workflow has run (ledger: 79 runs to Dec 25) and the old ci.yml had the release steps; only the TLS-119 form never ran. app/Makefile did change after da21cd26 (037c2b8b, build guard that make release passes through)."
+    },
+    {
+     "group": "G-QA",
+     "finding_id": "G-QA-5",
+     "verdict": "confirmed",
+     "evidence": "Digest rows 1.16M to 2.93M for repeat looks; ledger 06:42 changes practice (stated for all long-lived agents, not QA only)."
+    },
+    {
+     "group": "G-QA",
+     "finding_id": "G-QA-6",
+     "verdict": "confirmed",
+     "evidence": "d203ebf7 adds three docstring lines to agent_cost.py after TLS-126 closed; no other such commit found on the code paths."
+    }
+   ],
+   "baseline_checks": [
+    {
+     "group": "G-DOC",
+     "metric": "documents check",
+     "verdict": "confirmed",
+     "evidence": "69 documents, 0, 0; reference.py 6 pages, 0 differ."
+    },
+    {
+     "group": "G-DOC",
+     "metric": "agents on DOC-009..015 and DOC-007, 17.78M",
+     "verdict": "corrected",
+     "evidence": "Row sums match, but follow-up rows look cumulative: about 15.9M (write 6.47, fix 5.50, review 1.71, confirm 2.23). Includes unfinished DOC-014's writer."
+    },
+    {
+     "group": "G-DOC",
+     "metric": "QA of the documents 6.12M",
+     "verdict": "confirmed",
+     "evidence": "4 rows sum 6,123,174; their end times cover the second looks."
+    },
+    {
+     "group": "G-DOC",
+     "metric": "about 3.9M per closed page ticket",
+     "verdict": "corrected",
+     "evidence": "Without the double rows about 3.6M, 0.94M a page."
+    },
+    {
+     "group": "G-DOC",
+     "metric": "QA looks / reviewer FIX",
+     "verdict": "confirmed",
+     "evidence": "Matches the seven ticket Logs."
+    },
+    {
+     "group": "G-DOC",
+     "metric": "elapsed 05:18 to about 06:31",
+     "verdict": "confirmed",
+     "evidence": "Digest start; ledger 06:31 (commit 06:33)."
+    },
+    {
+     "group": "G-QA",
+     "metric": "26 of 26 closed tickets with a QA line",
+     "verdict": "corrected",
+     "evidence": "26 of 30 in the stated range: TLS-103..106 have no qa-release line (closed at the audit's start on orchestrator-written 'checked by QA')."
+    },
+    {
+     "group": "G-QA",
+     "metric": "NOT READY 6 on 5 tickets",
+     "verdict": "corrected",
+     "evidence": "7 on 6: TLS-125's QA line says NOT READY for one sentence; READY later at 9474d250."
+    },
+    {
+     "group": "G-QA",
+     "metric": "QA agents 15, 14.27M",
+     "verdict": "confirmed",
+     "evidence": "14,267,623."
+    },
+    {
+     "group": "G-QA",
+     "metric": "verifier agents 7, 2.77M",
+     "verdict": "confirmed",
+     "evidence": "2,772,265."
+    },
+    {
+     "group": "G-QA",
+     "metric": "about 0.51M per closed ticket",
+     "verdict": "confirmed",
+     "evidence": "(14.27 - 0.96) / 26; an estimate."
+    },
+    {
+     "group": "G-QA",
+     "metric": "single look 0.32M to 0.96M",
+     "verdict": "confirmed",
+     "evidence": "Digest rows."
+    },
+    {
+     "group": "G-QA",
+     "metric": "repeat-look agents 1.2M to 2.9M",
+     "verdict": "confirmed",
+     "evidence": "1.16M to 2.93M."
+    },
+    {
+     "group": "G-QA",
+     "metric": "second look not separable",
+     "verdict": "confirmed",
+     "evidence": "One row per QA agent."
+    }
+   ],
+   "missed": [
+    {
+     "group": "G-DOC",
+     "what": "The digest very likely counts follow-up turns twice, which skews this audit's cost numbers (ledger counts too, if agent_cost.py read the same files).",
+     "evidence": "14 role/label/start pairs, earlier rows total 3.47M; ticket Logs name one builder for both turns (e.g. doc-keeper-12, -13)."
+    },
+    {
+     "group": "G-DOC",
+     "what": "DOC-018 was handed fixes outside its own paths, so they will be dropped or break the path rule.",
+     "evidence": "Its Log asks for edits to agents/tickets/README.md (row 'review') and the commands document; its paths hold neither."
+    },
+    {
+     "group": "G-QA",
+     "what": "The QA role forbids running ticket.py while the 'tickets' check runs on every change; QA either skips it or breaks the rule.",
+     "evidence": "qa-release.md step 1; pre_push.py --list; DOC-010 and DOC-011 QA say not run, TLS-124's QA reports running 'check'."
+    },
+    {
+     "group": "G-QA",
+     "what": "TLS-114 was merged before its reviewer had read the last commit, against the review-before-merge step.",
+     "evidence": "Commit a11877c3's subject; ledger 06:30 entry."
+    }
+   ]
+  },
+  {
+   "verdicts": [
+    {
+     "group": "G-ORC",
+     "finding_id": "G-ORC-1",
+     "verdict": "confirmed",
+     "evidence": "ticket.py 491-495 asks only for a reviewer's name; --by is free text. Ledger 06:30 and TLS-114 Log show the merge before review. Nuance: the gate's --approve word for guarded files is tied to a commit, though its name is typed too."
+    },
+    {
+     "group": "G-ORC",
+     "finding_id": "G-ORC-2",
+     "verdict": "confirmed",
+     "evidence": "No merge commits; no reviewer or QA line names d203ebf7; DOC-008 is implementing; TLS-114's Log names 3d140c68, 11f5002f, 92ff52d7."
+    },
+    {
+     "group": "G-ORC",
+     "finding_id": "G-ORC-3",
+     "verdict": "partly",
+     "evidence": "TLS-118: assignee owner, reviewer orchestrator. DOC-007 had orchestrator, code-reviewer, QA: still three different. 25 closed counted.",
+     "correction": "Only TLS-118 breaks the sentence."
+    },
+    {
+     "group": "G-ORC",
+     "finding_id": "G-ORC-4",
+     "verdict": "partly",
+     "evidence": "Approval words and job pattern hold. But test_pre_push.py:180 already asserts only story has parts (ran: OK), and the table and test folder are guarded.",
+     "correction": "The proposed test exists. Widening needs a guarded table and test edit; no change needed."
+    },
+    {
+     "group": "G-ORC",
+     "finding_id": "G-ORC-5",
+     "verdict": "confirmed",
+     "evidence": "origin/master..HEAD: under app, .claude, agents/sim, tests/results only four role files changed. O18 says about 22, the log 25."
+    },
+    {
+     "group": "G-ORC",
+     "finding_id": "G-ORC-6",
+     "verdict": "partly",
+     "evidence": "34 fix 13.14M and 33 confirm 6.18M match. Same label and start: 14 pairs, smaller rows 3.47M. The ledger's 06:42 row already adopts the fresh-agent practice; the teams guide lacks it.",
+     "correction": "14 pairs, 3.47M, not 16 and 5.21M."
+    },
+    {
+     "group": "G-ORC",
+     "finding_id": "G-ORC-7",
+     "verdict": "partly",
+     "evidence": "Shares and two time fixes hold; 65 of 99 commits touch only tickets, results or handoff. Cause unshown.",
+     "correction": "Batching records must still meet CLAUDE.md rules 6 and 8."
+    },
+    {
+     "group": "G-CARE",
+     "finding_id": "G-CARE-1",
+     "verdict": "confirmed",
+     "evidence": "Ruleset has only deletion and non_fast_forward; setup scripts set no hooksPath; TLS-116 approved, unbuilt; risks path 3."
+    },
+    {
+     "group": "G-CARE",
+     "finding_id": "G-CARE-2",
+     "verdict": "confirmed",
+     "evidence": "scheduler.py:393-395; CHECKER.md forbids commits; collect --round prints 'event started' only after the push."
+    },
+    {
+     "group": "G-CARE",
+     "finding_id": "G-CARE-3",
+     "verdict": "partly",
+     "evidence": "WORKER.md step 1 has no fetch or checkout. Both this_checkout functions compare source trees, not HEAD's id, so a later commit with the same sources passes.",
+     "correction": "'A later commit' in fleet_machine.md does not contradict the scripts."
+    },
+    {
+     "group": "G-CARE",
+     "finding_id": "G-CARE-4",
+     "verdict": "confirmed",
+     "evidence": "scheduler.py 333-337 limits to 5 at once; its header: a running job is not stopped; no script holds 'one first'."
+    },
+    {
+     "group": "G-CARE",
+     "finding_id": "G-CARE-5",
+     "verdict": "confirmed",
+     "evidence": "models.yaml gives the caretaker no role file; seat_probe plan lists 25 seats without it. Its real tools: unknown."
+    }
+   ],
+   "baseline_checks": [
+    {
+     "group": "G-ORC",
+     "metric": "Orchestrator share",
+     "verdict": "confirmed",
+     "evidence": "Matches ledger row; tokens not recounted."
+    },
+    {
+     "group": "G-ORC",
+     "metric": "Cost per change / decision",
+     "verdict": "confirmed",
+     "evidence": "89.17/26=3.4; /99=0.9."
+    },
+    {
+     "group": "G-ORC",
+     "metric": "Orchestrator per change",
+     "verdict": "confirmed",
+     "evidence": "27.48/26=1.06."
+    },
+    {
+     "group": "G-ORC",
+     "metric": "Agents in digest",
+     "verdict": "confirmed",
+     "evidence": "Re-summed: 162, 63.63M; 19.32M."
+    },
+    {
+     "group": "G-ORC",
+     "metric": "Commits 55 records / 44 other",
+     "verdict": "corrected",
+     "evidence": "99 holds. By files: 65 records only, 34 other."
+    },
+    {
+     "group": "G-ORC",
+     "metric": "Ticket tool / docs check",
+     "verdict": "confirmed",
+     "evidence": "Ran: 349, 0 faults; 69, 0 missing."
+    },
+    {
+     "group": "G-ORC",
+     "metric": "Ten statements",
+     "verdict": "confirmed",
+     "evidence": "Re-checked; origin/dev is the local ref."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "Jobs run",
+     "verdict": "confirmed",
+     "evidence": "status: 0 jobs."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "Limit tests",
+     "verdict": "confirmed",
+     "evidence": "Ran the 3: OK."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "TLS-113/121 cost",
+     "verdict": "confirmed",
+     "evidence": "0.80M, 1.84M."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "TLS-114 cost",
+     "verdict": "confirmed",
+     "evidence": "7 rows, 4.44M."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "One job 0.1-0.3M",
+     "verdict": "not-checkable",
+     "evidence": "Estimate; no machine."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "Part 20-25 min",
+     "verdict": "not-checkable",
+     "evidence": "Estimate; inputs give 21-24 plus build."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "Real turns and build time",
+     "verdict": "confirmed",
+     "evidence": "Unknown: none started."
+    },
+    {
+     "group": "G-CARE",
+     "metric": "Brief and kind on dev",
+     "verdict": "confirmed",
+     "evidence": "Both absent at d5928b57."
+    }
+   ],
+   "missed": [
+    {
+     "group": "G-ORC",
+     "what": "The ticket tool requires no QA at all: a ticket can be completed with only a reviewer's name.",
+     "evidence": "ticket.py: no QA field (lines 62-64); 491-495."
+    },
+    {
+     "group": "G-ORC",
+     "what": "The orchestrator also edited documents inside record commits, so the unread list is longer than d203ebf7.",
+     "evidence": "a17f0343 and e58dd02e change docs/WORKFLOWS.md (e58dd02e also the teams guide); no Log names either."
+    },
+    {
+     "group": "G-ORC",
+     "what": "None of the 25 closed tickets is on dev or through the push gate; 'verified changes' are counted before it.",
+     "evidence": "origin/dev = origin/master = d5928b57; HEAD is 99 commits ahead; handoff: landing waits for TLS-114."
+    },
+    {
+     "group": "G-CARE",
+     "what": "Nothing lets CHECKER.md's commands run unasked. TLS-115 would allow only run_job.py, and the planned landing does not wait for it. Whether a cloud session stops at a prompt is unknown.",
+     "evidence": "settings.json allows only fleet.sh play; TLS-115 is implementing; steps 4 and 7 use other scripts."
+    },
+    {
+     "group": "G-CARE",
+     "what": "Machine 1 cannot be tested on the landed commit itself: it needs a later candidate whose change asks for the story check, on a base that already names parts.",
+     "evidence": "gate_parts.py plan, lines 177-181, refuses otherwise."
+    },
+    {
+     "group": "G-CARE",
+     "what": "The 7.1M machinery cost leaves out prerequisites TLS-108 (2.18M) and TLS-112 (0.85M); with them about 10.1M.",
+     "evidence": "Digest rows; TLS-114 depends_on."
+    }
+   ]
+  }
+ ]
+}
