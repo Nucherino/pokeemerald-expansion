@@ -12,8 +12,8 @@ size: hard
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 4, O2; agents/results/checks/6eb092b0315dae1be9f48e2ed2bbeff0f248638b/ (18 checks in about 27 minutes of running time; the story check takes about 100 more)
-depends_on: TLS-107, TLS-108
-paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml, agents/config/resources.yaml
+depends_on: TLS-107
+paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml
 assignee: -
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list; python3 agents/orchestrator/check_config.py
@@ -66,3 +66,6 @@ part records that fit together. Nothing weaker than today passes.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-107, TLS-108' (it was '-').
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml' (it was 'agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml, agents/config/resources.yaml').
+- 2026-12-30, orchestrator: depends_on set to 'TLS-107' (it was 'TLS-107, TLS-108').
+- 2026-12-30, orchestrator: decided by the orchestrator, Dec 30: the queue's kind gate-part (the last line of 'Proposed change' and the second line of 'Accepted when') is built in TLS-114 with the rest of the check machines, not here. Reason: agents/config/resources.yaml is being changed by TLS-108, and the tool does not let two tickets be built on one path. This ticket is the gate alone: parts in the table, --part, --without, and the gate's judgment of a set of part records

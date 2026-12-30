@@ -3,7 +3,7 @@ id: DOC-007
 team: docs
 owner_team: documentation
 title: Four sentences of CLAUDE.md that are no longer true
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/implementation-status.md, section 7; agents/results/aud
 depends_on: -
 paths: CLAUDE.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -47,3 +47,7 @@ the repository.
 - 2026-12-30, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
 - 2026-12-30, orchestrator: the owner saw the four sentences as old and new text and answered 'Commit as shown (Recommended)' (Dec 30, about 03:47 UTC; ledger, section 4, O17). The four are changed in CLAUDE.md; python3 tests/docs_check.py passes
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, code-reviewer: review of commit 1763becc: ACCEPT. Exactly four sentences of CLAUDE.md changed (the agents/ row, rule 1, players, coders) and each is true of the repository at bd2722c6: the hook .githooks/pre-push calls pre_push.py --gate for dev and master; docs/WORKFLOWS.md and docs/HANDOFF.md say GitHub's checks are off; agents/teams/README.md item 5 says every game starts at the beginning; ticket.py refuses a second ticket being built on a shared path. tests/docs_check.py passes. Notes outside the ticket: docs/WORKFLOWS.md 'The checks on GitHub' and agents/teams/README.md step 6 still say master is closed; the push gate holds only in a checkout with the hook installed (TLS-116); the orchestrator also writes routine script work (teams guide line 101)

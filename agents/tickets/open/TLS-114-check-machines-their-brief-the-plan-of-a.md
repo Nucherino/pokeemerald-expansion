@@ -12,8 +12,8 @@ size: hard
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 4, O2, O12 and O15; agents/orchestrator/WORKER.md
-depends_on: TLS-112, TLS-113
-paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md
+depends_on: TLS-108, TLS-112, TLS-113
+paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml
 assignee: -
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
@@ -67,3 +67,6 @@ with made-up repositories, so that a gate run on five machines is a list of comm
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-112, TLS-113' (it was '-').
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml' (it was 'agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md').
+- 2026-12-30, orchestrator: depends_on set to 'TLS-108, TLS-112, TLS-113' (it was 'TLS-112, TLS-113').
+- 2026-12-30, orchestrator: decided by the orchestrator, Dec 30: this ticket also adds the queue's kind gate-part to agents/config/resources.yaml (no emulators and no groups of its own, because the check it runs takes its own kind's locks and the locks are not taken twice; 150 minutes; the one command python3 agents/orchestrator/pre_push.py --base SHA --only NAME --part K/N, each word held by the pattern) and adds the kind to what the spending approval covers; a test shows the queue accepts that command and refuses one with another word

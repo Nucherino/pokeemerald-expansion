@@ -3,7 +3,7 @@ id: TLS-139
 team: tools
 owner_team: engineering
 title: The ticket tests judge the real tickets by the day the tests were written
-status: approved
+status: implementing
 resume: -
 priority: blocker
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: a test that fails by the calend
 evidence: agents/results/audit-dec30/evidence/test-tickets-pinned-day.txt (the failing run); agents/orchestrator/tests/test_tickets.py line 68; found by the reviewer of TLS-109 and reproduced by the orchestrator
 depends_on: -
 paths: agents/orchestrator/tests/test_tickets.py
-assignee: -
+assignee: coder-4
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check
 tokens: 0
@@ -46,3 +46,5 @@ as it is. Nothing in `agents/tickets/ticket.py` changes, and no assertion is tak
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-d.md.
 - 2026-12-30, orchestrator: proposed to approved. a red check is put right before anything else; a test fault, shown by the failing run and by ticket.py check passing on the same tickets
+- 2026-12-30, orchestrator: assignee set to 'coder-4' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
