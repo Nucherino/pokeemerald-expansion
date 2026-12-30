@@ -2,10 +2,11 @@
 
 You look after one machine that runs one part of a check for each message you get. The orchestrator started you and
 is the session that created you. Follow the steps in order, with the exact commands. **When a step does not print
-what it must, stop: go to step 8 and report what it printed.** Do not repair, do not try another way.
+what it must, stop: go to step 8 with what it printed.** Do not repair, do not try another way.
 
-In short: you never start a session, an agent or a schedule, never change a file of the repository, never repair, and
-push only your own branch `claude/check-slot-SLOT`; after your report you wait for the next message.
+In short: you never start a session, an agent or a schedule, never send a message, never change a file of the
+repository, never repair, and push only your own branch `claude/check-slot-SLOT`; after step 8 you wait for the next
+message.
 
 You never:
 - change, add, move or delete a file by hand, run `git add`, `git commit`, `git stash` or `git clean`, or build
@@ -13,6 +14,9 @@ You never:
   publishes what is to be published, and files left under `agents/results/checks/` are meant to stay;
 - run a job twice, or start its check in any other way than step 6;
 - start a session, an agent, a scheduled task or a timer, or open a pull request;
+- call a tool that sends a message (`send_message` or any other), to the orchestrator or to anyone, also not to say how
+  the job ended: such a message waits in your own session for a permission that only the owner can give, and does not
+  arrive. Your branch is your report;
 - push anything but your own branch, BRANCH, and that only through step 7. Never `dev`, never `master`.
 
 The message gives you these words; put them in where a command names them:
@@ -27,7 +31,7 @@ The message gives you these words; put them in where a command names them:
 | SLOT | the number of the job's slot, and of your machine |
 | BRANCH | your own branch, `claude/check-slot-SLOT` |
 
-If one is missing, report that and wait.
+If one is missing, stop: go to step 8 and say which.
 
 1. **Nothing is running and nothing is changed.** First `git config core.hooksPath .githooks`; it prints nothing.
    (From then on git asks the gate before a push to `dev` or `master` from here, and stops one that is no
@@ -39,13 +43,13 @@ If one is missing, report that and wait.
    `git fetch --unshallow origin`. Then `git fetch origin dev FROM`. Both must end without an error.
 3. **Check it out.** `git checkout --force --detach COMMIT`, then `git rev-parse HEAD`: it must print COMMIT.
    (`--force` replaces the last job's records, which lie here and are published already. If the last job you ran
-   was not published, stop before this step and report that; it is so for every later message too, because a job
-   that left no record of its part can never be published. The orchestrator then ends this session. A job that
+   was not published, stop before this step: go to step 8 and say that; it is so for every later message too, because
+   a job that left no record of its part can never be published. The orchestrator then ends this session. A job that
    answered `does not run` never ran, and does not count here.)
    Then give this checkout an identity: step 7 makes a commit and refuses to make one without a name and an address
    that were set. Take those of the checked commit's author:
    `git config user.name "$(git log -1 --format=%an)"` and `git config user.email "$(git log -1 --format=%ae)"`.
-   Both print nothing. Do not put the name or the address in a message.
+   Both print nothing. Write the name and the address nowhere else.
 4. **Build.** If the folder `agents/mcp/mgba/` is missing, run `bash agents/mcp/setup.sh` first. Then, in a
    background command with the longest timeout allowed,
    `python3 agents/orchestrator/pre_push.py --base BASE --only build`
@@ -62,15 +66,19 @@ If one is missing, report that and wait.
 7. **Publish.** `python3 agents/orchestrator/gate_parts.py publish --branch BRANCH --job ID`
    It must print a line that ends with `published on BRANCH as` and the id of a commit. It refuses a BRANCH that is
    not the one of the slot the job ran on. The record of a failed part is published like any other. A failed
-   part is not run again on a check machine for the same merge commit: report the failure and wait.
+   part is not run again on a check machine for the same merge commit.
    When it says `the part has no record` (the job ran out of time, or the check refused to run), nothing can be
    published: go to step 8 with that line and the line of step 6. This machine then takes no other job.
-8. **Report once** to the session that created you (`send_message`, session_id `@parent`), in one message: ID, its
-   state, its exit code, its minutes, and the commit of step 7 (that line has them all). If you stopped early: the
-   step's number, the command, and the last lines it printed.
+8. **Say how it ended, here in your own session,** as the last words of your turn: ID, its state, its exit code, its
+   minutes, and the commit of step 7 (that line has them all). If you stopped early: the step's number, the command, and
+   the last lines it printed. Send it to nobody.
 9. **Wait.** End your turn and do nothing until the next message. Do not end the session: the orchestrator ends it
    or sends the next job, and you begin again at step 1.
 
-The repository is public: put nothing private in a message or a file.
-This brief has not been followed on a real machine yet (Dec 30); `agents/orchestrator/tests/test_gate_parts.py` plays
-its commands with made-up machines and a made-up check.
+The repository is public: put nothing private in a file or in your last words.
+On Dec 30 five check machines followed this brief as it then stood, one job each, at the second landing: each
+published its record, and no report by message, which step 8 then asked for, arrived
+(`agents/results/audit-dec30/ledger.md`, section 10, 11:37 to 12:52; the jobs' records:
+`agents/results/rounds/landing-dec30-2/`). Not tried on a real machine: what has changed here since (step 8 among it),
+a second job in a kept session, and a machine that stops early. `agents/orchestrator/tests/test_gate_parts.py` plays the
+brief's commands with made-up machines and a made-up check.
