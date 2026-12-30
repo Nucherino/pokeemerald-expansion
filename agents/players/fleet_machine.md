@@ -15,7 +15,8 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    [UNVERIFIED]). When the answer is no, or none comes, report that and stop. The line starts players only for a
    job the orchestrator has authorized on `dev`, of this commit and this ROM; when it answers `no players`, report
    that line and stop: do not start the games any other way. A line that ends with a failure started no games, or
-   its launcher is already gone: report its last lines and stop. One case differs: with
+   its launcher is already gone: report its last lines and stop. Do not run it again: the queue gives a failed
+   players job no second try, and the orchestrator looks before anything is started again. One case differs: with
    `already running with tag TAG` (it ends with 1), a launcher of that tag runs. Start nothing more, report the
    lines and go on looking after its games (step 3). A line that works starts the games and a keeper that commits
    and pushes a backup to this session's branch every 15 minutes. In a second command,

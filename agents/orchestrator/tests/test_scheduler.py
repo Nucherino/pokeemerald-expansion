@@ -634,6 +634,21 @@ class WhatHappened(unittest.TestCase):
         self.assertEqual(short(queue.plan(NOW, record=True)), ["TICKET idle"])
         self.assertEqual(queue.plan(NOW, record=True), [])
 
+    def test_a_failed_players_job_is_not_tried_again(self) -> None:
+        """The owner, Dec 30: "no automatic second try for paid jobs; a failed start comes back to me" (TLS-198). The
+        retries are the real settings'; a simulator job and a check job go back in the queue as before."""
+        queue = queue_of(approved(), job("one-game", "targeted-play"), job("fleet", "fleet-share"), job("sim", "sim-share"), job("story", "story-check"))
+        queue.plan(NOW, record=True)
+        said = {}
+        for name in ("one-game", "fleet", "sim", "story"):
+            queue.event("started", name, NOW)
+            said[name] = queue.event("failed", name, NOW, reason="exit code 1", session_ended=True)
+        stopped, again = "failed (exit code 1), try 1: stopped, a ticket is asked for", "failed (exit code 1), try 1: back in the queue"
+        self.assertEqual(said, {"one-game": stopped, "fleet": stopped, "sim": again, "story": again})
+        orders = queue.plan(NOW, record=True)
+        self.assertEqual(short(orders), ["TICKET one-game", "TICKET fleet", "START 1 story", "START 3 sim"])
+        self.assertEqual(orders[0], "TICKET: one-game failed 1 times (exit code 1) and is stopped: open a ticket for it.")
+
     def test_a_job_that_got_a_slot_and_never_started_is_reported(self) -> None:
         queue = queue_of(approved(), job("a", "story-check"))
         queue.plan(NOW, record=True)

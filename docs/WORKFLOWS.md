@@ -567,12 +567,14 @@ Players cost tokens: **never start one without the owner's word.**
   after the start, also when every one of its games had ended before. A launcher that dies after that does not
   make the line fail. Each tag's launcher has its process id in a file of its own in `agents/results/`,
   `batch-TAG.pid` (no tag: `batch-high.pid`).
-- A queued players job that is recorded as failed goes back in the queue once (`retries: 1` of `targeted-play` and
-  `fleet-share`). That try passes the same checks of the owner's yes and the spending approval; no new yes is
-  asked. Nothing in the repository stops the player sessions that a launcher which died left running:
-  `playthrough.py` ties none of them to the launcher's life, and a job stops only its command's own process
-  session and those of the `detached` programs that still run. Not checked: whether the `claude` program then
-  ends by itself.
+- The queue gives a failed players job no second try (`retries: 0` of `targeted-play` and `fleet-share`; the
+  owner's choice of Dec 30, 2026): `event failed` stops it, and so does `event slot-lost`, also before the job has
+  started. The next `plan` prints `TICKET: ID failed 1 times (REASON) and is stopped: open a ticket for it.` The
+  orchestrator looks before anything is started again. This holds the queue only: the play line does not read the
+  queue, so typed again it can still start an authorized job. Nothing in the repository stops the player sessions
+  that a launcher which died left running: `playthrough.py` ties none of them to the launcher's life, and a job
+  stops only its command's own process session and those of the `detached` programs that still run. Not checked:
+  whether the `claude` program then ends by itself.
 - One Haiku player takes about 6% of the PC's CPU: 13 at once is the cap. Two emulators and one test at a time is
   what 4 cores carry.
 

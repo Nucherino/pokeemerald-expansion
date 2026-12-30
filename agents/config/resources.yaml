@@ -140,7 +140,7 @@ job_kinds:
     cores: 4
     groups: [players]
     minutes: 120
-    retries: 1
+    retries: 0
     needs_model: true
     commit: on dev
     detached: [agents/players/batch.sh, agents/players/playthrough.py, agents/players/interview.py, agents/players/keep.sh]
@@ -165,7 +165,7 @@ job_kinds:
     cores: 4
     groups: [players]
     minutes: 300
-    retries: 1
+    retries: 0
     needs_model: true
     commit: on dev
     detached: [agents/players/batch.sh, agents/players/playthrough.py, agents/players/interview.py, agents/players/keep.sh]
