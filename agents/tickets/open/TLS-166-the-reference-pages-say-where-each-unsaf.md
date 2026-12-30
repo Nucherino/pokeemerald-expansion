@@ -3,7 +3,7 @@ id: TLS-166
 team: tools
 owner_team: engineering
 title: The reference pages say where each unsafe path stands today, and the script sees a table changed by another way
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-144, QA's line of Dec 30 (four points for a follow-up t
 depends_on: TLS-144
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/, agents/README.md
 assignee: coder-104
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_reference.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -71,3 +71,8 @@ that says what it found.
 - 2026-12-30, orchestrator: The two lines above are the fixer's (coder-107, `ca8b27c3`, who built none of the first commit) and the reviewer's second look (accept: each of the four points has a test that fails without its fix; the reviewer's own inputs and three more are refused; the real register still gives fifteen rows with Status and Since word for word). Decided on what stays open, each named in the script's own text: another object's `extend` or `add_argument` trusted by its name, a slice of a list of lists, a `Since` wording that neither begins with the word nor has a bracket or a colon after it, and a sixteenth heading in words or Roman numerals. They stay: the script reads two files that a reviewer reads too, and a new form ends in a refusal or in a page a reviewer sees. The documents' sentence and the page's note are the writer's at the merge.
 - 2026-12-30, code-reviewer: verdict accept for commit ace6bd58b2842d76fc334e5d9dc37b7df258be17: Review of the documents of TLS-166 at ace6bd58: accept. The changed sentences of docs/WORKFLOWS.md and the reference README match reference.py and the routing table (tried in made-up folders); reference.py --check, docs_check.py and ticket.py check clean; test_reference 41 OK.
 - 2026-12-30, orchestrator: The line above is the documents reviewer's own (an agent that wrote none of them and built none of the code): accept, notes only. The documents were written by doc-keeper-64 on the integration branch `t/w3j` (`966a13e4`: docs/WORKFLOWS.md 'Reference pages' and the note on row 1 of the reference pages' README; the writer took the fixer's sentence and made it exact in two places, and removed a sentence that TLS-120's closure had made untrue). Merged on the audit's branch as `e0f314fd`: the code as reviewed at `ca8b27c3`, the documents as reviewed at `ace6bd58`, and the two generated pages written by the script. One difference from what the reviewers saw: the page of unsafe paths was written again from the register, whose line for path 14 the orchestrator had corrected in `404b770e` on QA's note; a reviewer is asked for a second look at exactly that before this ticket moves on. The reviewer's note that the orchestrator's README has no row for `reference.py` goes to DOC-031's writer.
+- 2026-12-30, code-reviewer: verdict accept for commit 8160b73891d61623f2408cd791d91f3667737b23: Second look at the merge of TLS-166 at 8160b738: accept; under the ticket's paths only path 14's Since sentence differs from ace6bd58, word for word the register's; code and README equal ca8b27c3; --check 0 differ, 41 tests OK.
+- 2026-12-30, orchestrator: The line above is a reviewer's own (an agent that built none of it and wrote none of its documents), asked for exactly this: whether `8160b738` holds under this ticket's paths what was reviewed. It compared the four paths with `ace6bd58` (one file, one row, the Since cell only, and that cell is the register's row word for word; the Status cell is the same) and the code with `ca8b27c3` (no difference), and ran the page check and the 41 tests. It did not judge whether the register's corrected sentence is true of `fleet.sh`: that sentence is QA's wording from its run of the script with stand-ins (TLS-129's Log). The move to review names `8160b738` because the folder of generated pages, which is in this ticket's paths, also changed with TLS-191's merge.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
