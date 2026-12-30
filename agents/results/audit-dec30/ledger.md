@@ -480,6 +480,54 @@ it on `dev`: the log, 12:56.) The rows below are what is blocked for another rea
 | (none now) The settings change (TLS-115) was blocked from 07:09 to 07:22 UTC | the session's own safety check had refused a coder's edit of `.claude/settings.json`, and the coder had shown that the rule agreed in O4 may let a second form of the command through: a decision of the owner's | done: the owner chose that both rules go and none is added (O21); built and merged (`071a1835`), and QA found it ready at 08:05 |
 | (none now) Branch protection (O3) was blocked from 03:20 to 03:49 UTC | the session's GitHub access may not write branch rules | done: the owner set the ruleset by hand (O20); read back at 03:52 UTC (P3) |
 
+## 9a. The one simulator job (the owner's yes of Dec 30, 16:25 UTC: O32)
+
+The request the owner answered is `phase7.md`, section 4, beside this file; the answer is O32 in section 4 above:
+ONE job (60 fights, a Fire team against Roxanne, 20 at each of three levels of advice) in two runs, first on the
+orchestrator's machine and, only if that passes and the kind of job is covered by a reviewed change on `dev`, once
+on one cloud machine. The orchestrator's own notes of the run (each command's output, with its time) are in the
+session's scratch folder and not in the repository; what is in the repository is named below. [V] marks what a file
+or a command's output shows.
+
+**Run 1, on the orchestrator's machine: passed (Dec 30, 18:45:15 to 18:45:42 UTC).** Against the request's own
+lines:
+
+| The request's line | What the files and the commands say |
+|---|---|
+| Before: no lock held, no story check, build or player, a clean checkout, the job's ROM | at 18:38:00 and again at 18:45:06 UTC in the built checkout of the third landing: 0 jobs hold locks, 0 emulators live, no such program, `git status` empty, the ROM `015f9ed3…` [V] |
+| Operation 1: the planner's first line becomes one job with the owner's dated yes | `sim_jobs.py … --where here`: "1 lines, 60 fights: 1 jobs in the round audit-dec30-sim (0 lines cut)"; the job `audit-dec30-sim-fire-92c1543dcd`, kind `sim-share`, commit `89575ef3`, with the owner's words and their day in its entry [V] |
+| Operation 2: the queue's commit goes to `dev` with its own checks | `820d0148` (18:38:29); the five checks the gate named passed (18:38:35 to 18:44:06; the orchestrator's tests in 323.8 s); their records `f61dacb6`; `--gate` printed nothing; `dev` `89575ef3..f61dacb6`, pushed 18:44:46 [V] |
+| Operation 3: `run_job.py ID --here`, once | one start; the record `rounds/audit-dec30-sim/jobs/audit-dec30-sim-fire-92c1543dcd/record-try1.json`: state `done`, exit code 0, try 1, the job's commit and ROM, 18:45:15 to 18:45:42; the run's last lines: "60/60 battles (0 from earlier runs) in 25s" [V] |
+| Success: the result file holds 60 fights | 60 rows without the header: 20 each at `full`, `partial` and `none`; every row ROXANNE_1, FIRE, `controlled`, delta 0, one configuration (`9b677ef88bda`) [V] |
+| Success: the settings file beside it names the same ROM | `calibration_m1.json`: `015f9ed3…` [V] |
+| Success: the round's collection ends with 0, and again with 0 under `--check` | FIRST IT DID NOT: both calls refused with exit code 2, "round.json is missing or does not describe the round". That file is the orchestrator's to write (`aggregate.py`'s opening text), and the orchestrator's steps for this run had no line for it: a slip of the orchestrator's, not a fault of the job. Written at 18:47 UTC from the queue's entry as it was committed BEFORE the run, and saying so in its `about`. Then: "round audit-dec30-sim: complete: yes; comparable: yes … jobs: 1 planned, 0 missing, 0 failed", exit code 0, and the same with `--check`, exit code 0 [V]. What that comparison is worth is limited by it: the round's own commit and ROM were written by the hand that ran the job, after the fact; what stays independent is the record against the queue's entry of 18:38 and the settings file against the record |
+| Success: the evidence check is clean | "0 changed or missing" at 18:46 and 18:47 in the job's checkout, and at 18:56 after the merge back, against the audit's commit and against `origin/dev` [V] |
+| Success: no lock is held | "0 jobs hold locks; 0 of 4 emulators in use"; no emulator lives [V] |
+| Failure: a record that says failed, timed-out or lock-timeout; fewer or more than 60 fights; another ROM; a frozen file changed; a lock left held | none of them is the case [V] |
+
+What the fights said, for the record only (the job decides nothing about the game, and nothing was changed because
+of it): the Fire team won 19 of 20 with full advice, 16 of 20 with partial advice and 8 of 20 with none [V:
+`summary_calibration_m1.csv`].
+
+The record, the result files, the round's description, the manifest and the queue's state are the commit `58e1cec3`
+(18:50:01). The five checks the gate named for it passed (18:50:25 to 18:56:02; the orchestrator's tests in 330.4
+s), their records are `27f8bf6a`, `--gate` printed nothing, and `dev` went `f61dacb6..27f8bf6a` at 18:56:27;
+`master` is untouched. Merged back into the audit's branch as `ec07588b` (18:56:40). Tokens: none of its own
+(scripts); the orchestrator's turns are in the session's count. An agent of the QA seat that ran nothing of it
+reads the run's files against the request's lines (started 19:00 UTC); its word is added to the log and to the
+tests' record.
+
+**Run 2, on one cloud machine: not yet, and only when all of this is true.** (1) `sim-share` is in what the
+spending approval covers, by a reviewed change on `dev`: TLS-205, accepted by its reviewer at `0ea32f6f`, waits for
+its documents, the merge and QA, and goes to `dev` with the fourth landing; (2) the pool machine's brief no longer
+asks for a message (DOC-033, merged, with QA) and is on `dev` with the same landing; (3) it is before Dec 31, 19:00
+UTC. Then: a new job for the pool at `dev`'s tip from the same line with the same dated yes, in a round of its own
+whose description is written BEFORE the run; the planner hands it one slot; ONE caretaker session follows
+`agents/orchestrator/WORKER.md`; its record is read from its branch. It fails if anything beyond the job is started
+or if it costs more than 0.6 million weighted tokens. After ANY failure the job is withdrawn at once (`scheduler.py
+event withdrawn`) and no `plan` is run: the kind's `retries: 1` would otherwise let the queue hand it out a second
+time under the same yes, which O32 does not cover.
+
 ## 10. Log
 
 Times are UTC, Dec 30.
@@ -1715,3 +1763,79 @@ Times are UTC, Dec 30.
   review after its tests passed on the merged state (135 tests). At 18:28 the whole folder of the orchestrator's
   tests was started on the merged state of seven tickets (`c1fb305e`), in a checkout of its own, before QA reads
   them.
+- 18:37 UTC. The three tests that depend on the machine (section 4 of the tests' record), each run alone on the
+  free machine (no emulator, load 3.6) on the merged state `c1fb305e`: all three OK (0.2 s, 0.4 s, 3.3 s). The
+  whole folder on the same state, 18:28:10 to 18:36:54, beside the landing's last emulators: "Ran 670 tests in
+  523.387s", "FAILED (failures=1)": `test_locks.Run.test_the_commands_exit_code_and_the_lock_while_it_runs`,
+  which ran while two emulators of the story check still played.
+- 18:38 to 18:51. Four lines ended; each agent's own line is in its ticket, and the orchestrator's decisions
+  beside them. TLS-172 (QA's `ready` before a ticket of the game, a check or the gate closes; O33): accepted at
+  `9b6f8111` after a second coder, one should-fix (no test held that QA's NEWEST verdict must be `ready`), a
+  third coder and a second look (4 agents, 412,614 tokens). TLS-205 (`sim-share` in the spending approval; O32):
+  accepted at `0ea32f6f` (the second coder and its reviewer, 220,128; with the first builder 363,511); not merged
+  before the job's run here had passed. TLS-199 (the guard over the build's make files; O30): accepted at
+  `225800e0` (2 agents, 189,360); the opening text of `pre_push.py` holds the old list and goes to TLS-207, whose
+  paths hold the file. TLS-195 (the evidence check and what it may not read): accepted at `8a4fef78` (2 agents,
+  223,343); three of its tests are skipped where the tests run as root, as here and on a check machine, and were
+  run by builder and reviewer with those rights dropped.
+- 18:40. DOC-033 (the pool machine's brief sends no message): five points written, one untrue sentence beside
+  them found by the reviewer and put right, accepted at `121c1aba` (4 agents, 309,679 tokens); merged as ONE
+  commit `fa231e72` (18:40:07), both files the same as the reviewed ones; on the merged state `test_run_job
+  test_scheduler`: "Ran 142 tests in 55.489s", OK (18:40:33 to 18:41:29); in review. Two follow-ups from its
+  review are a documents ticket to file: agents/players/fleet_machine.md still asks a machine with a players job
+  for a message, and the brief's step 4 does not say what to do when the push of `still-running.json` is refused.
+- 18:38 to 18:57. THE ONE APPROVED SIMULATOR JOB, RUN 1 ON THIS MACHINE: PASSED. All of it is in section 9a; in
+  order: the state before, written down (18:38:00); the planner's line made into one job with the owner's dated
+  words; `scheduler.py add` (18:38:21), `status`, `plan --dry-run` ("RUN HERE"); the queue's commit `820d0148`
+  with its five checks (18:38:35 to 18:44:06), their records `f61dacb6`, the gate silent, `dev`
+  `89575ef3..f61dacb6` (18:44:46); the state again (18:45:06: no lock, no emulator, load 0.9); ONE start of the
+  job runner (18:45:15 to 18:45:42: 60 of 60 fights, exit code 0); the request's success lines read from the
+  files (18:46:00). The collection refused at first for want of the round's description, which the orchestrator
+  had not written (its steps had no line for it): written at 18:47 from the queue's entry of before the run, then
+  0 and 0. Records `58e1cec3`, five checks (18:50:25 to 18:56:02), `27f8bf6a`, `dev` `f61dacb6..27f8bf6a`
+  (18:56:27), merged back `ec07588b` (18:56:40). `master` untouched.
+- 18:38:53 to 18:39:20. AN ACCIDENT ON THE ORCHESTRATOR'S MACHINE, reported first by the agent that caused it
+  (TLS-195's builder, in the first lines of its report): a probe script of its own failed on a relative path, and
+  its later lines ran in the wrong folders, among them `chmod -R u+rwX`, as root, in the parents of its scratch
+  folder up to the machine's root. Measured by the orchestrator at 18:49:31 from the entries' change times: the
+  command went through nearly all of the main checkout (86,905 of 87,083 entries) and of its `.git` (6,902 of
+  7,063), 838,004 of 1,485,169 entries of the worktrees' folder, /root, /tmp, most of /usr and /var, 600 of 1,341
+  entries of /etc, and nothing under /opt. What such a command can change is the owner's own read, write and (for
+  folders and for files already executable) execute bits; every file here belongs to root, which those bits do
+  not bind. FOUND: `git status` empty in every one of the 23 worktrees but the landing's (its two expected
+  lines), and git watches the mode here, so no tracked file changed in content or mode; the evidence check 0
+  changed or missing (18:46, 18:47, 18:56); the built ROM its sha1. 6,330 object files of the shared `.git` had
+  become writable and were given back git's own mode 0444 (18:49). `/etc/sudoers` is 0640 since 18:39:18 and was
+  left so: nothing here uses it and the machine is thrown away at the end. LEFT BEHIND: four copies of the
+  builder's script (`new.py`: the bytes of tests/evidence_check.py at `8a4fef78`). The one in the orchestrator's
+  scratch folder is removed; three outside the project (`/new.py`, `/tmp/new.py`, `/tmp/claude-0/s/new.py`) are
+  not: the session's safety check refused the builder, and then the orchestrator, and was not worked around. The
+  owner is told.
+- The same accident, what it touched in time and what follows. Running during those 27 seconds: the gate's check
+  of the orchestrator's tests for the queue's commit (18:38:42 to 18:44:06, passed; the gate ran the same folder
+  again on the next commit, 18:50:31 to 18:56:02, passed), TLS-199's reviewer (QA runs that ticket's checks again
+  after its merge) and the builder itself. The simulator job started at 18:45:15, after it; its runner compares
+  the checkout's sources and the ROM with the job's before it starts. FOLLOWS: since 18:58 every launch text and
+  every prepared notes file (21 files) holds one rule for a command that works through a folder and everything
+  below it: an absolute path under the agent's own scratch folder, `test -d` first, never a relative path, a
+  variable that could be empty or a `cd` that may have failed. A ticket carries the rule into the teams' guide,
+  and the question behind it (every agent on this machine works as root, beside every other worktree and the
+  shared `.git`, and nothing but its brief keeps a command of its own inside its folder) goes to the owner with
+  three options.
+- 18:57 to 19:01. Started on the merged state `ec07588b`: QA of the eight merged tickets by three agents of the
+  QA seat (TLS-203 and TLS-198; TLS-204, TLS-184 and TLS-185; DOC-031, DOC-030 and DOC-033), each in a checkout
+  of its own; one reviewer for TLS-203 and DOC-031, whose files later merges had changed after their own reviews;
+  TLS-193's line (coder-162; the settings check and a linked `.claude` folder); the documents of TLS-205, TLS-206
+  and TLS-199 by one writer (doc-keeper-119) on an integration branch that holds the three accepted changes as
+  one commit each (the files the same as the reviewed ones); and one agent of the QA seat that reads the
+  simulator job's files against the request's lines.
+- 19:01. The merge reviewer's word, for the commit `ec07588b` (1 agent, 106,060 tokens): TLS-203 accept (the one
+  change since its review is a test TLS-198 added; its 152 tests pass there) and DOC-031 accept (all thirteen
+  sentences stand; three were reworded around by later tickets and are true of the code at the tip; six tried
+  again in made-up folders). Its own lines are in the two tickets. It reported a mistake of its own: a try script
+  of its imported agents/sim/sim.py, which then RAN: the file ends with a bare `main()` and has no guard for
+  being imported. In the reviewer's checkout, which holds no build, it stopped at the missing ROM before any
+  fight or file. Read by the orchestrator: started without arguments the simulator fights every boss and type and
+  writes `agents/results/sim.csv` and `summary.csv`, stored results. The file is one of the fingerprinted
+  simulator files, so a guard of two lines is a change of a frozen file: a point for the owner. Until then the
+  briefs say: never import that file.

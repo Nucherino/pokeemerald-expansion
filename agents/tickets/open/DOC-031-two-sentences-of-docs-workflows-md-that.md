@@ -69,3 +69,5 @@ Both sentences say what the scripts do.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, code-reviewer: verdict accept for commit ec07588b2312fe181e1c6c413d3648307c3638d1: Merge review of DOC-031 at ec07588b: accept. All 13 sentences stand: 1-5, 8, 10-13 unchanged; 6, 7, 9 reworded or extended around by TLS-184 and TLS-204, still true. Tried 1, 2, 6, 9, 10, 13 in made-up folders; docs, reference and config checks clean.
+- 2026-12-30, orchestrator: The line above is a reviewer's own (the code-reviewer seat; an agent that built and wrote none of this batch; 106,060 tokens for both tickets): the merge review at the batch's tip, asked for because merges of later tickets changed files under this ticket's paths after its own reviewer's verdict. It read every changed line of those files between the reviewed commit and the tip and ran the ticket's own claims again there. QA reads the same commit.

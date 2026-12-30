@@ -73,3 +73,5 @@ packed or plain. The simulator's files are not changed.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, code-reviewer: verdict accept for commit ec07588b2312fe181e1c6c413d3648307c3638d1: Merge review of TLS-203 at ec07588b: accept. Only change since a6da8f32 is TLS-198's added test in test_scheduler.py; run_job.py, scheduler.py and test_run_job.py are unchanged; 152 tests of the three files OK; docs, reference, config and evidence checks clean.
+- 2026-12-30, orchestrator: The line above is a reviewer's own (the code-reviewer seat; an agent that built and wrote none of this batch; 106,060 tokens for both tickets): the merge review at the batch's tip, asked for because merges of later tickets changed files under this ticket's paths after its own reviewer's verdict. It read every changed line of those files between the reviewed commit and the tip and ran the ticket's own claims again there. QA reads the same commit.
