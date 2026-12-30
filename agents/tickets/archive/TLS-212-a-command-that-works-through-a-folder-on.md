@@ -3,7 +3,7 @@ id: TLS-212
 team: tools
 owner_team: engineering
 title: A command that works through a folder: one rule in the teams' guide and in every role file
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -49,6 +49,7 @@ It changes what every seat is told and adds a rule to the settings check: the ow
 - No other line of a role file changes: not its model, its effort, its tools or its turns.
 
 ## Decided
+2026-12-30: complete. QA: ready at 56ca01e6 (no must-fix); a reviewer's look at the later change under its paths: accept at the same commit; merged on the audit branch as 7f9f76cb; not yet on dev
 
 
 ## Log
@@ -71,3 +72,6 @@ It changes what every seat is told and adds a rule to the settings check: the ow
 - 2026-12-30, orchestrator: testing to review. merged as one commit; the reviewer accepted the code at 119afde3 and the documents at d756d139, and the merged files are those; its tests passed on the merged state; QA next (batch L)
 - 2026-12-30, code-reviewer: verdict accept for commit 56ca01e6899e65cb363dfbec17bca26cb85e9703: Look at the later change under this ticket's paths at 56ca01e6: accept; only the guide's sentence on a hand start's model differs (TLS-132), true of playthrough.py and batch.sh. Role files, check_config.py and its test are unchanged, the folder paragraph is byte for byte d756d139's, and check_config.py gives 0 faults on all five lines.
 - 2026-12-30, orchestrator: The line above is a reviewer's own (the same agent and run as the look for TLS-127). Why it was asked: the merge of TLS-132 (7f2d7e56) changed one passage of agents/teams/README.md, a file under this ticket's paths, after the reviewer's accept at d756d139; the passage was read at the commit QA reads (56ca01e6). The reviewer's measure: the paragraph on commands that work through a folder has 790 bytes and the same sha256 at both commits.
+- 2026-12-30, qa-release: verdict ready for commit 56ca01e6899e65cb363dfbec17bca26cb85e9703: QA of TLS-212 at 7f9f76cb: ready; role files gain only the paragraph, identical in all nine and the guide; older faults are still named; 8 of 8 new tests fail on the old script; known hiding limits hold (TLS-221).
+- 2026-12-30, orchestrator: The line above is QA's own (the same agent and checkout as for TLS-143): ready, no must-fix. Its note: the guide's heading 'What every seat is told' and the sentence 'Every agent has a shell' say more than is so (the player, the interviewer, the caretaker and the orchestrator have no role file; the paragraph's last sentence says what holds for them), and the cloud machines' briefs do not carry the paragraph (they run a fixed list of commands): a wording note for DOC-035, which holds the guide next. Closed on QA's word on the audit branch; not yet on dev.
+- 2026-12-30, orchestrator: review to complete. QA: ready at 56ca01e6 (no must-fix); a reviewer's look at the later change under its paths: accept at the same commit; merged on the audit branch as 7f9f76cb; not yet on dev

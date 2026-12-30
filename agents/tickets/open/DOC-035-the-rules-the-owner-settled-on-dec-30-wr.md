@@ -51,3 +51,4 @@ points to the release rule.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aq.md.
 - 2026-12-30, orchestrator: proposed to approved. documents only: it writes down, where each lives, eight rules the owner settled on Dec 30 (the ledger's rows O68 to O79); it changes no rule
+- 2026-12-30, orchestrator: For this ticket's writer, from QA of TLS-212 (Dec 30): agents/teams/README.md (near lines 97-100 at 56ca01e6): the heading 'What every seat is told ...' and the older sentence 'Every agent has a shell' say more than is so: the player, the interviewer, the caretaker and the orchestrator have no role file and are not told the paragraph, and the same guide says players start with no tools but the game's; the paragraph's last sentence says what holds for a seat without a role file. Make the heading and the sentence say that. The paragraph itself is held byte for byte by the settings check: do not change it.

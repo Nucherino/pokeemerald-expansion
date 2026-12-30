@@ -45,3 +45,4 @@ holds a lock.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ar.md.
 - 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report)
+- 2026-12-30, orchestrator: From QA of TLS-127 (Dec 30): QA's own run of the queue's tests probably added empty queue-*.lock files to the machine's real lock folder, as this ticket says every such run does.

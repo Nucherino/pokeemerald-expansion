@@ -3,7 +3,7 @@ id: TLS-127
 team: tools
 owner_team: engineering
 title: The locks do not take a stranger for a job's program, and end every program of a job
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -49,6 +49,7 @@ however fast its launcher returns.
 - Every test of `agents/orchestrator/tests` passes three times in a row.
 
 ## Decided
+2026-12-30: complete. QA: ready at 56ca01e6 (no must-fix; one should-fix passed on to TLS-222); a reviewer's look at the later change under its paths: accept at the same commit; merged on the audit branch as 85d511d0; not yet on dev
 
 
 ## Log
@@ -82,3 +83,6 @@ however fast its launcher returns.
 - 2026-12-30, orchestrator: testing to review. merged as one commit; the reviewer accepted the code at 4b06b6ca and the documents at d756d139, and the merged files are those; its tests passed on the merged state, once beside five playing emulators; QA next (batch L)
 - 2026-12-30, code-reviewer: verdict accept for commit 56ca01e6899e65cb363dfbec17bca26cb85e9703: Look at the later change under this ticket's paths at 56ca01e6: accept; only TLS-132's one line in test_scheduler.py differs (Authorize's SETTINGS also name STOP_AT=0 and GAME_KTOKENS=9000, both now REQUIRED). It touches none of TLS-127's hunks, no assertion changed; the class passes 3/3, and without the line 1 fails.
 - 2026-12-30, orchestrator: The line above is a reviewer's own (an agent that built and wrote nothing of either ticket; 59,719 tokens for this ticket and TLS-212 together). Why it was asked: the merge of TLS-132 (7f2d7e56) changed one line of agents/orchestrator/tests/test_scheduler.py, a file under this ticket's paths, after the reviewer's accept at d756d139; a verdict counts for the files as they were read, so the one later line was read at the commit QA reads (56ca01e6). locks.py and test_locks.py are unchanged since the accept.
+- 2026-12-30, qa-release: verdict ready for commit 56ca01e6899e65cb363dfbec17bca26cb85e9703: QA of TLS-127 at 85d511d0: ready; 49 lock tests OK 3 times (0 and 4 emulators), 155 queue tests OK; old against new: only a stranger is newly freed, late program missed 0 of 40 (old 32 of 40). Note: a reused number whose new leader left still holds, against the docs' sentence.
+- 2026-12-30, orchestrator: The line above is QA's own (an agent that built and reviewed nothing of the batch, in a checkout of its own at 56ca01e6, with stand-in programs and made-up lock folders only): ready, no must-fix. Its should-fix: the sentence that a process number given out again does not count as the holder is untrue in one narrow case (the reused number heads a session whose first program has ended, as after a daemon's double fork: the stranger then holds the lock; it is not stopped, and it is no looser than before); with its notes on four document passages that simplify, on a ResourceWarning the lock tests print, and on the lock files the queue's tests leave behind, it goes to TLS-222 (the lock script's last points) and TLS-223. Its corrections of the record: 16 of the 17 added tests fail on the script before (the seventeenth is a test of what must stay the same), and the QA brief's sentence that a diff over the whole range was empty was the orchestrator's mistake (the range also holds TLS-212's role files and TLS-132's models table; this ticket's commit touches neither). Closed on QA's word on the audit branch; not yet on dev.
+- 2026-12-30, orchestrator: review to complete. QA: ready at 56ca01e6 (no must-fix; one should-fix passed on to TLS-222); a reviewer's look at the later change under its paths: accept at the same commit; merged on the audit branch as 85d511d0; not yet on dev

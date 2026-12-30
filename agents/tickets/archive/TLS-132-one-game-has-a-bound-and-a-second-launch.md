@@ -3,7 +3,7 @@ id: TLS-132
 team: tools
 owner_team: engineering
 title: One game has a bound, and a second launcher does not pay for the same games
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -41,6 +41,7 @@ are started and bounded is the owner's.
 - Tests with stand-ins for each; the launcher's default in `agents/config/models.yaml` changes with it.
 
 ## Decided
+2026-12-30: complete. QA: ready at 56ca01e6 (no must-fix, no should-fix; two notes passed on); merged on the audit branch as 7f2d7e56; not yet on dev
 
 
 ## Log
@@ -66,3 +67,6 @@ are started and bounded is the owner's.
 - 2026-12-30, orchestrator: implementing to testing. merged as 7f2d7e56 (code as reviewed at cc4f3af6, the one line of test_scheduler.py, documents as reviewed at c3b938c9); its tests run on the merged state
 - 2026-12-30, orchestrator: Tests on the merged state, by the orchestrator in a checkout of its own at 7f2d7e56 (Dec 30, beside five emulators of the fourth landing's unit tests, load 6.19): 21:34:20 to 21:35:51 UTC `python3 tests/tools_check.py`: Ran 157 tests in 91.200s, OK (skipped=4); 21:35:51 to 21:36:07 UTC `python3 -m unittest test_scheduler` in agents/orchestrator/tests: Ran 84 tests in 15.765s, OK. On the audit branch at the merge: `reference.py --check`: 6 reference pages checked, 0 differ; `tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; `check_config.py`: five lines, each ending 0 faults; `ticket.py check`: 427 tickets, 0 faults; `tests/evidence_check.py`: 0 changed or missing. The six code files are byte for byte those of the reviewed commit cc4f3af6 (cmp), and every file of the merge is as the integration branch holds it at c3b938c9. No player, no session and no job was started: the tests use stand-ins.
 - 2026-12-30, orchestrator: testing to review. merged as one commit; the reviewer accepted the code at cc4f3af6 and the documents at c3b938c9, and the merged files are those; its tests passed on the merged state; QA next (batch L)
+- 2026-12-30, qa-release: verdict ready for commit 56ca01e6899e65cb363dfbec17bca26cb85e9703: QA of TLS-132 at 7f2d7e56: ready; stand-ins only: play line old vs new, typed starts, bound, prune, five launchers, 157 and 84 tests OK; nothing old refused starts but the new setting and option; notes: 'higher bound' means above the used total, unpushed sessions are not counted.
+- 2026-12-30, orchestrator: The line above is QA's own (an agent that built and reviewed nothing of the batch, in a checkout of its own at 56ca01e6; stand-ins only: no player, no `claude`, no emulator, no `make`): ready, no must-fix and no should-fix. Its two notes: 'a higher bound' should read 'a bound above what the game has used' (playthrough.py's opening text and one refusal, and the commands document): to TLS-133, which holds the launcher next, and DOC-037; and one more way the carried total can fall short (on a lost and replaced machine, the sessions since the last push are in no total): to TLS-226, which waits for the owner. What no agent has tried: a real game under a bound or beside a second launcher (no player runs in this audit: O61). Closed on QA's word on the audit branch; not yet on dev.
+- 2026-12-30, orchestrator: review to complete. QA: ready at 56ca01e6 (no must-fix, no should-fix; two notes passed on); merged on the audit branch as 7f2d7e56; not yet on dev

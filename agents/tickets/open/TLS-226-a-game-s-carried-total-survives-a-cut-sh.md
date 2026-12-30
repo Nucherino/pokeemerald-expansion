@@ -47,3 +47,4 @@ scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ar.md.
 - 2026-12-30, orchestrator: One more point for this ticket, from the documents' writer and reviewer of TLS-132 (Dec 30), read from the code and not tried: a tool server or an emulator that outlives its session does not count as a living player session, so the next launcher starts a new paid session, which is then refused the run folder while it is in use: a session paid for nothing.
+- 2026-12-30, orchestrator: From QA of TLS-132 (Dec 30, at 56ca01e6): one more way a game's carried total falls short, beside the two this ticket names: on a lost and replaced machine the sessions since the last push are not in the restored total, so a game can end over its bound by more than its last session. It belongs to the owner's choice this ticket asks for.

@@ -3,7 +3,7 @@ id: TLS-143
 team: tools
 owner_team: engineering
 title: A result file that is not the machine's is a fault of the round
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -51,6 +51,7 @@ the manifest's `faults` every time the round is collected, with or without `--fr
 - The tests of the two scripts pass, and `tests/evidence_check.py` finds no stored file changed.
 
 ## Decided
+2026-12-30: complete. QA: ready at 56ca01e6 (no must-fix; one should-fix and one note passed on to TLS-224); merged on the audit branch as 651f44ef; not yet on dev
 
 
 ## Log
@@ -80,3 +81,6 @@ the manifest's `faults` every time the round is collected, with or without `--fr
 - 2026-12-30, orchestrator: implementing to testing. merged as 651f44ef (code as reviewed at c3786953, documents as reviewed at 2ab569c3); its tests run on the merged state
 - 2026-12-30, orchestrator: Tests on the merged state, by the orchestrator in a checkout of its own at 651f44ef (Dec 30, 21:15:37 to 21:18:19 UTC, no emulator playing at the start or the end, load 0.90 at the start): `python3 -m unittest test_aggregate test_run_job test_scheduler test_sim_jobs`: Ran 216 tests in 161.494s, OK. On the audit branch at the merge: `reference.py --check`: 6 reference pages checked, 0 differ; `tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; `check_config.py`: four lines, each 0 faults; `ticket.py check`: 418 tickets, 0 faults; `tests/evidence_check.py`: 0 changed or missing. The four code files are byte for byte those of the reviewed commit c3786953 (cmp).
 - 2026-12-30, orchestrator: testing to review. merged as one commit; the reviewer accepted the code at c3786953 and the documents at 2ab569c3, and the merged files are those; QA next (batch L)
+- 2026-12-30, qa-release: verdict ready for commit 56ca01e6899e65cb363dfbec17bca26cb85e9703: QA of TLS-143 at 651f44ef: ready; no state of 1728 swept is judged less strictly, r4 and audit-dec30-sim as claimed; one should-fix: a token file that is not a JSON object now ends in a traceback instead of a gap.
+- 2026-12-30, orchestrator: The line above is QA's own (an agent that built and reviewed nothing of the batch, in a checkout of its own at 56ca01e6; 3 QA agents for the four tickets of batch L, 779,150 tokens): ready, no must-fix. Its should-fix (a token file that is valid JSON but no object now ends the collector in a traceback, where the script before named a gap; it errs toward failing, never toward passing, and the script writes no such file) and its first note (where the settings file is not the one the record names, `comparable` reads yes where it read unknown, in rounds that are faulted and not complete all the same) go to TLS-224, which holds the same script next. Its correction of the record: 20 of the 22 new tests fail on the scripts before, not all (two of the runner's tests hold behaviour that did not change). Its note on a student's page that uses 'round' before it explains it: for the last pass over the two sets (DOC-018). Closed on QA's word on the audit branch; not yet on dev.
+- 2026-12-30, orchestrator: review to complete. QA: ready at 56ca01e6 (no must-fix; one should-fix and one note passed on to TLS-224); merged on the audit branch as 651f44ef; not yet on dev
