@@ -1,0 +1,27 @@
+{
+ "check": "palettes",
+ "commit": "50fe7d8f0540974e3a3c171c56cd4847089125f5",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "app/dev_scripts/monotype_rich_palettes.py",
+  "--check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T11:57:29Z",
+ "ended": "2026-12-30T11:57:35Z",
+ "seconds": 6.3,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "2883 built palettes compared"
+ ],
+ "last_lines": [
+  "2880 palettes richer, 0 the rule leaves as they are, 3 not Pokemon (Egg, '?')",
+  "put back to today's colour by the guard rails: 636 colours in 385 palettes",
+  "2883 built palettes compared",
+  "guard rails: 0 failures"
+ ]
+}

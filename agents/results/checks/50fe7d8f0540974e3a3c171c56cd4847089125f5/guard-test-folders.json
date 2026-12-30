@@ -1,0 +1,19 @@
+{
+ "guard": "test-folders",
+ "commit": "50fe7d8f0540974e3a3c171c56cd4847089125f5",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "ea2b242d..50fe7d8f, nine files: tests added; three gate tests delete origin/dev for an unknown start, as an unknown --base is now refused (TLS-140); one expected message (TLS-145) and one helper (TLS-170) changed; no test, check, guard, rule or refusal removed or skipped.",
+ "paths": [
+  "agents/orchestrator/tests/test_agent_cost.py",
+  "agents/orchestrator/tests/test_aggregate.py",
+  "agents/orchestrator/tests/test_digest.py",
+  "agents/orchestrator/tests/test_gate_parts.py",
+  "agents/orchestrator/tests/test_pre_push.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_seat_probe.py",
+  "agents/orchestrator/tests/test_sim_jobs.py",
+  "agents/orchestrator/tests/test_tickets.py"
+ ],
+ "recorded": "2026-12-30T12:16:56Z"
+}
