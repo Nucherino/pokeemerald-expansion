@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 7 (confirmed)
 depends_on: TLS-121
-paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/config/resources.yaml
+paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py
 assignee: coder-59
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
@@ -46,3 +46,7 @@ refuses a job whose commit is not in `dev`'s history when its kind says `on dev`
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
 - 2026-12-30, orchestrator: assignee set to 'coder-59' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, coder-59: coder-59: a pool slot now runs a job only on a commit dev holds unless its kind says `commit: any` (a34e579a); test_run_job 22 OK; the folder fails 14 subtests until test_locks.py line 526 lists "commit" (outside the paths), plus 3 known load failures; land the settings before using check machines for this change.
+- 2026-12-30, code-reviewer: Review of a34e579a: fix. The rule and its tests hold under mutation and odd inputs; before landing, add "commit" to the key list in test_locks.py (14 failures), mind the landing order for gate-part jobs, and update diagram 3, WORKFLOWS.md and WORKER.md.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py' (it was 'agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/config/resources.yaml').
+- 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (the review at `a34e579a`, verdict fix). The builder gave its ticket as built but not done, and the reviewer agrees: a test outside the ticket's paths (`test_locks.py`, the class Settings) pins the keys of each kind of job and fails 14 times with the new setting. That file is added to the paths for that one list (and, if the fixer wants it, one line that holds the setting's two values); another coder (coder-60) makes the change and the reviewer looks again. The reviewer's other points: the documents are the writer's at the merge (the picture of who may start what, `docs/WORKFLOWS.md`, the pool machine's brief, whose step 1 already unshallows a shallow checkout since DOC-022); the comment block of `agents/config/resources.yaml` does not explain the setting; and the order of landings, which is the orchestrator's: the 14 setting lines and the test's list must be on `dev` one landing before the rule in `run_job.py`, because a slot reads the kinds from `dev`.
