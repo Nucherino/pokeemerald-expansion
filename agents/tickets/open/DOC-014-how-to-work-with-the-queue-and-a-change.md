@@ -3,7 +3,7 @@ id: DOC-014
 team: docs
 owner_team: documentation
 title: How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: two sets of documents for two r
 evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "Jobs and locks"
 depends_on: TLS-113, TLS-121
 paths: docs/ops/how-to/07-run-the-queue-dry-run.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/how-to/09-pass-review-and-qa.md, docs/ops/how-to/11-triage-a-failed-lock.md
-assignee: -
+assignee: doc-keeper-22
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -52,3 +52,5 @@ action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollbac
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-113, TLS-121' (it was '-').
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-22' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
