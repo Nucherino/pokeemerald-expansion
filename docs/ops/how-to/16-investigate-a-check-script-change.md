@@ -1,0 +1,183 @@
+# Look into a change to a check's own script
+
+A changed check can pass what it should refuse, and its own pass then says nothing. So the gate guards the files
+a check runs from: a push that changes one needs a second party's word for exactly those files.
+
+**A test or a check is never changed only so that it passes.**
+
+## Preconditions
+
+- The change is committed, and `origin/dev` is current.
+- You know whether you built it. Whoever built a change never gives the word for it.
+
+## Command or action
+
+### 1. Which guarded files changed (reads)
+
+```sh
+python3 agents/orchestrator/pre_push.py --list
+```
+
+After the checks, one block per guard (Dec 30, cut with `...`):
+
+```text
+...
+guard gate: a second party's word (--approve gate): the gate, its hook and this table: ...
+    agents/config/test-routing.yaml
+    agents/orchestrator/pre_push.py
+guard check-scripts: a second party's word (--approve check-scripts): the scripts the checks run: ...
+    agents/orchestrator/check_config.py
+    agents/tickets/ticket.py
+    tests/tools_check.py
+...
+```
+
+`--list` shows at most 8 paths of a guard, then `and N more`. This prints every one, with the script's own
+functions. For `master`, give `origin/master` in place of `origin/dev`.
+
+```sh
+python3 - origin/dev <<'EOF'
+import sys
+sys.path.insert(0, "agents/orchestrator")
+import pre_push
+base = pre_push.git("rev-parse", sys.argv[1]).stdout.strip()
+commit = pre_push.covered(pre_push.head())
+guards = pre_push.guarded(base, commit, pre_push.routing(), pre_push.table_at(base))
+for name, (paths, _) in guards.items():
+    print(name, *paths, sep="\n    ")
+EOF
+```
+
+```text
+gate
+    agents/config/test-routing.yaml
+    agents/orchestrator/pre_push.py
+...
+test-folders
+    agents/orchestrator/tests/lost-slot.json
+...
+    agents/orchestrator/tests/test_tickets.py
+```
+
+The guards and their paths are `guards` in [`test-routing.yaml`](../../../agents/config/test-routing.yaml).
+What a guard does not cover: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change".
+
+### 2. Read the change (reads)
+
+For every path step 1 names:
+
+```sh
+git diff --stat origin/dev HEAD -- tests/tools_check.py
+```
+
+```text
+ tests/tools_check.py | 275 ++++++++...-
+ 1 file changed, 274 insertions(+), 1 deletion(-)
+```
+
+Leave out `--stat` to read it. Ask of each part: does the check now refuse less? Look for a test taken out, a
+looser pattern, a new entry in a list of allowed changes (`ALLOWED` in `tests/evidence_check.py`).
+
+### 3. A failing check: broken test or real fault?
+
+Do this before anything is changed.
+
+1. **Keep what is left of the original failure.** The script does not keep the whole output. The record holds
+   `why`, `judged_on` and `last_lines` (at most 20), and a later run or `--skip` writes over it. Copy the
+   record file out of the repository first, for the ticket's evidence.
+2. **Inspect the behaviour separately.** Look at the file or behaviour the check names, without the check.
+3. If the behaviour is wrong, it is a real fault: fix the change, not the check.
+4. If the check is wrong, its correction has a ticket, an independent review and QA
+   ([`agents/teams/README.md`](../../../agents/teams/README.md), "A round"). Only the orchestrator writes
+   tickets: give it your finding.
+
+Only the `docs`, `evidence` and `tickets` checks are run again for a look: they only read, and run directly
+they write no record. They print what the check says of the files as they are now:
+
+```sh
+python3 tests/docs_check.py
+python3 tests/evidence_check.py
+python3 agents/tickets/ticket.py check
+```
+
+```text
+42 documents checked, 0 missing paths, 0 stale commands
+4135 stored files and 251 closed tickets against 68370714b7, 1 later records: 0 changed or missing
+324 tickets, 0 faults
+```
+
+Do not run another check for a look. A check that plays the ROM starts emulators and takes locks.
+
+### 4. Who gives the word
+
+The second parties are those of the branch's table, not of the pushed one:
+
+```sh
+git show origin/dev:agents/config/test-routing.yaml | grep '^second_parties'
+```
+
+```text
+second_parties: [owner, code-reviewer, qa-release]
+```
+
+### 5. The word (writes; a second party only)
+
+First: you are one of those names, you did not build the change, you have read the difference of every path
+step 1 prints, and the change is committed. Run it once for each guard `--list` names:
+
+```sh
+python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..." [--base REF]
+```
+
+It writes `agents/results/checks/<commit>/guard-NAME.json`: `guard`, `commit`, `state` (`approved`), `by`,
+`why`, `paths` and `recorded`. Commit it with the records. The script cannot know who typed `WHO`.
+
+The word is for one commit and the files it names. After another commit (other than one that adds only
+records) it is given again. A batch for `master` needs it once more, with `--base origin/master`.
+
+## Expected result
+
+From a throwaway repository:
+
+```text
+guard check-scripts: approved for ce3249f9d2 by qa-release, for
+    tests/evidence_check.py
+The record is agents/results/checks/<commit>/guard-check-scripts.json
+```
+
+The [gate's answer](12-triage-a-failed-push-gate.md) then has no `guard` line. The checks still need records.
+
+## Evidence to inspect
+
+- Tests in [`test_pre_push.py`](../../../agents/orchestrator/tests/test_pre_push.py):
+  `test_a_changed_guarded_script_needs_a_second_partys_word`,
+  `test_a_word_by_anyone_else_for_other_paths_or_for_another_commit_does_not_count`,
+  `test_a_push_cannot_drop_a_guard_for_itself`,
+  `test_the_push_that_brings_the_guards_is_asked_by_them`,
+  `test_an_unknown_start_asks_every_guard_and_no_name_hides`.
+- The closed ticket
+  [TLS-107](../../../agents/tickets/archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md): why the
+  guards exist.
+
+## If it fails
+
+- `refused: a word on guarded files is given with ...`: the name is not a second party's, or the reason is empty.
+- `refused: ... touches no path of a guard named NAME ...`: the line says which guards the change asks for.
+- `its word is for other paths than the push changes ...`: another guarded file changed after the word. The
+  second party reads again and gives it again.
+- Two faults are open (ticket TLS-140). An empty `NAME` is not refused: the script runs the checks instead. A
+  `--base` that Git does not know writes a word for every guarded file.
+
+## Blast radius
+
+`--approve` writes one file. With it, the gate lets those files of that commit through.
+
+## Rollback
+
+No rollback is defined for a word: the script has no option to withdraw one. A later `--approve` for the same
+guard and commit writes over the file. If a word looks wrong, tell the orchestrator before the push.
+
+## Escalation
+
+- The owner, `code-reviewer` or `qa-release` for the word.
+- The orchestrator for the ticket, and for a check you think was weakened.

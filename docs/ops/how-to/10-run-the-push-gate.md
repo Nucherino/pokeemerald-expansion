@@ -1,0 +1,198 @@
+# Run the push gate
+
+Run the checks a change needs and keep a record of each. A run writes files, can build the ROM and plays it.
+The rules in full: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change".
+
+**Who runs it:** whoever brings a change to `dev`. The repository gives that to the orchestrator
+([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes").
+
+## Preconditions
+
+- The change is committed, and `origin/dev` is current.
+- **Never rebuild the ROM while a simulation, a story check or a player runs.** `build` is such a rebuild.
+  Look first:
+
+```sh
+python3 agents/orchestrator/locks.py busy
+```
+
+It prints nothing (exit code 0) when nothing plays this checkout's ROM, else one line (exit code 1).
+
+- The compiler and the emulator are set up ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine").
+- `dev` does not already hold the record of a check you are about to run
+  ([status](01-check-branch-and-gate-status.md), step 6). Such a record is a stored result, and a second run
+  for the same commit writes over it. Where the checkout has ticket TLS-125, `python3 tests/evidence_check.py`
+  also compares with `origin/dev` as last fetched and reports that file as changed: an `evidence` check run
+  after the write fails, and the push is refused. The gate does not stop the write (ticket TLS-147). So run
+  only what is missing, with `--only NAME`.
+
+## Command or action
+
+### 1. List the checks (reads)
+
+Start with [`--list`](01-check-branch-and-gate-status.md). This shows the least any change is asked:
+
+```sh
+python3 agents/orchestrator/pre_push.py --list --base HEAD
+```
+
+```text
+docs (quick): python3 tests/docs_check.py
+    run for every change
+...
+3 of 19 checks for the change from HEAD to HEAD. The hook is installed in this checkout (...).
+```
+
+### 2. Know what it costs (reads)
+
+The command prints each check's tier, whether it needs the built ROM, and the seconds in one stored set of
+records (its folder is named for a commit id from before Dec 30's rename):
+
+```sh
+python3 - <<'EOF'
+import json, sys
+sys.path.insert(0, "agents/orchestrator")
+import pre_push
+folder = "agents/results/checks/6eb092b0315dae1be9f48e2ed2bbeff0f248638b"
+for name, check in pre_push.routing()["checks"].items():
+    try:
+        seconds = json.load(open(f"{folder}/{name}.json")).get("seconds")
+    except FileNotFoundError:
+        seconds = "no record"
+    print(check["tier"], name, "needs-ROM" if check.get("needs_rom") else "-", seconds)
+EOF
+```
+
+```text
+quick docs - 0.2
+quick evidence - 2.4
+quick tickets - 0.1
+quick config - 0.3
+quick orchestrator-tests - 57.8
+quick tools - 23.5
+quick sets - 0.3
+quick sim-tests - 0.6
+quick calibration-tests - 1.9
+quick calibration-check - 51.1
+build build - 1.7
+build unit-tests - 558.2
+build palettes needs-ROM 5.8
+play smoke needs-ROM 62.9
+play server needs-ROM 48.8
+play play-tools needs-ROM 730.7
+play harness needs-ROM 11.4
+play double-ko needs-ROM 21.3
+play story needs-ROM no record
+```
+
+- Minutes, not seconds: `unit-tests` (about 9) and `play-tools` (about 12). `story` is longer still.
+- `build` took 1.7 s there. A build that has more to compile takes longer.
+- No stored set holds a whole `story` run. One part of nine (two types) took 709.1 s on one machine on Dec 30:
+  `agents/results/audit-dec30/baseline/trial/`.
+
+### 3. Run (writes records)
+
+Every check the change needs, in the order quick, build, play:
+
+```sh
+python3 agents/orchestrator/pre_push.py
+```
+
+One check, `NAME` as `--list` prints it:
+
+```sh
+python3 agents/orchestrator/pre_push.py --only NAME
+```
+
+A check that needs the ROM runs with `--only` only after `--only build` for the same commit. `--base REF` sets
+where the change starts (default `origin/dev`; for a batch to `master`, `origin/master`).
+
+### 4. Commit the records, then push
+
+Commit the folder `agents/results/checks/<commit>/` in a commit that adds only records. It still counts as the
+commit before it. Push by fast-forward; the hook judges the push.
+
+### 5. A check in parts
+
+A check with `parts` (today `story`) can be shared over machines:
+
+```sh
+python3 agents/orchestrator/pre_push.py --without story
+python3 agents/orchestrator/pre_push.py --only story --part K/N
+```
+
+- `--without story` runs every other needed check. Then run each `K` from 1 to `N`.
+- One `N` for all parts of a commit, and the same `--base` in every run.
+- A part runs only where this commit's build record names the ROM that is there.
+- Copy the part files of all machines into one plain commit. A merge is a commit of its own.
+- A set counts only when the branch's own table already names the same parts. Look:
+
+```sh
+git show origin/dev:agents/config/test-routing.yaml | grep -c '^    parts:'
+```
+
+```text
+0
+```
+
+`0` (Dec 30) means a set does not count for a push to `dev`: it needs the whole `story` check once.
+
+Part runs on several machines are **not yet routine**: one part has been run, on one machine (the trial above).
+
+## Expected result
+
+One line per check, then a count. From a throwaway repository with made-up checks, where one failed:
+
+```text
+lint: passed in 0.0 s
+evidence: passed in 0.0 s
+units: passed in 0.0 s
+play: failed in 0.0 s: exit code 1
+3 of 4 checks passed for ce3249f9d2; failed: play. The records are in ...: commit them before the push.
+```
+
+Exit code: 0 all passed, 1 a check failed, 2 the script refused to run.
+
+## Evidence to inspect
+
+- `agents/results/checks/<commit>/NAME.json`, or `NAME.part-K-of-N.json` for a part.
+- [`test_pre_push.py`](../../../agents/orchestrator/tests/test_pre_push.py):
+  `test_a_checked_change_goes_to_dev_and_an_unchecked_one_does_not`,
+  `test_a_failed_check_stops_the_run_and_the_push`,
+  `test_what_plays_the_rom_counts_only_with_the_rom_that_was_built`,
+  `test_a_full_set_of_parts_goes_to_dev`,
+  `test_a_part_that_cannot_be_is_refused_before_anything_runs`,
+  `test_the_push_that_names_the_parts_needs_the_whole_check`.
+
+## If it fails
+
+| Line | Next |
+|---|---|
+| `refused: commit first: ...` | commit, then run |
+| `refused: NAME is not a check this change needs (...)` | use a name from `--list`, with the same `--base` |
+| `refused: NAME plays the ROM: run the build for this commit first ...` | `--only build`, then the check |
+| `NAME: not run (a check of the tier ... failed); no record` | settle the failure in the earlier tier |
+| `lock-timeout` or `timed-out` | [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks" |
+| in `build.json`: `no build now: ...`, from `locks.py` | wait for what it names; do not stop another's job |
+
+The script does not keep a check's whole output. For a `failed` check, copy its record file out of the
+repository before you run it again: the new run writes over it. Then see
+[a refused push](12-triage-a-failed-push-gate.md), or
+[a changed check script](16-investigate-a-check-script-change.md) when you think the check is wrong.
+
+## Blast radius
+
+- Records in this checkout. `build` writes this checkout's ROM.
+- Checks that play the ROM start emulators, take the machine's locks and load its cores.
+- Nothing is pushed.
+
+## Rollback
+
+No rollback is defined. A record is one file for one commit. The script removes none; a later run of the same
+check for the same commit writes over it.
+
+## Escalation
+
+Tell the orchestrator when a check cannot run on this machine. Leaving a check out is a second party's decision
+(`second_parties` in [`test-routing.yaml`](../../../agents/config/test-routing.yaml): the owner,
+`code-reviewer`, `qa-release`), never the builder's.
