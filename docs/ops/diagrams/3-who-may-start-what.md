@@ -4,10 +4,10 @@
 %%{init: {"flowchart": {"wrappingWidth": 330}}}%%
 flowchart TD
     OWN["owner: a dated yes<br/>(guide 14)"] --> ORC["orchestrator<br/>records it (writes)"]
-    ORC --> SP["spending approval<br/>recorded: covers script-only<br/>kinds, 5 machines, until<br/>2026-12-31 19:00 UTC"]
+    ORC --> SP["spending approval<br/>recorded: covers script-only<br/>kinds and sim-share,<br/>5 machines, until<br/>2026-12-31 19:00 UTC"]
     G141["guard approvals (TLS-141):<br/>a push that changes it needs<br/>a second party's word"] -->|"guards"| SP
     ORC --> LIST["authorized jobs file:<br/>EMPTY (Dec 30)"]
-    ORC --> Q["the queue:<br/>no file yet<br/>(guide 07)"]
+    ORC --> Q["the queue:<br/>queue.json<br/>(guide 07)"]
 
     SES["a session of<br/>the project"]
     SET["settings.json:<br/>allows no command (TLS-115)"]
@@ -46,24 +46,23 @@ flowchart TD
 Shapes and lines carry the difference. A solid box or diamond is what this checkout holds. A hexagon with a dashed
 border is a proposal: each one names one ticket that is not built in this checkout (the board of
 Dec 30, [`agents/tickets/BOARD.md`](../../../agents/tickets/BOARD.md)), and its id is in the label and in the table.
-A slanted box is a way that no job check guards. A dotted line with a cross means the thing is not there. "CLOSED",
-"EMPTY" and "no file yet" are states of Dec 30. The script names are in `agents/players/` and `agents/orchestrator/`.
+A slanted box is a way that no job check guards. A dotted line with a cross means the thing is not there. "CLOSED"
+and "EMPTY" are states of Dec 30. The script names are in `agents/players/` and `agents/orchestrator/`.
 
 **Asking is not running.** The settings allow no command: the two `fleet.sh play` rules are gone and none is added
 (TLS-115). The play line still starts nothing without an authorized job, and its own check, `job_auth.py`, is the
 gate. A session whose own mode does not ask can still run a command, the play line included.
 [UNVERIFIED]: how the product applies the settings and a session's mode; the repository cannot show it.
 
-**Today.** This checkout holds the approval and the settings as the picture draws them. The audit's branch had not
-landed on `dev` on Dec 30: `dev` at `d5928b57` still held no spending approval, an empty list of authorized jobs and
-the two play rules. The commands under "Look" read `origin/dev` as last fetched, so they show that state until the
-branch lands. Here the approval covers script-only kinds of job, five machines at most, until Dec 31 19:00 UTC: no
-players and no simulator. At `d5928b57`, `job_auth.py` and `scheduler.py` held no `covers` at all
-(`git show d5928b57:agents/orchestrator/job_auth.py | grep -c covers` printed 0); the checks here read the kind and
-the `until` date. In the scripts, a simulator job (not idle work) on the orchestrator's machine needs only its own
-dated yes. The owner's list of what stays closed still names player and simulator jobs
-([escalate owner-gated work](../how-to/14-escalate-owner-gated-work.md)). To see the queue without writing:
-[run the queue's dry run](../how-to/07-run-the-queue-dry-run.md).
+**Today.** This checkout holds the approval and the settings as the picture draws them. The approval covers
+script-only kinds of job and the simulator job kind `sim-share`, five machines at most, until Dec 31 19:00 UTC: no
+players and no idle simulator work. The commands under "Look" read `origin/dev` as last fetched. On Dec 30, before
+the audit's branch landed, `dev` at `d5928b57` held the two play rules and no spending approval, and `job_auth.py`
+and `scheduler.py` held no `covers` at all (`git show d5928b57:agents/orchestrator/job_auth.py | grep -c covers`
+printed 0); the checks here read the kind and the `until` date. In the scripts, a simulator job (not idle work) on
+the orchestrator's machine needs only its own dated yes. The owner's list of what stays closed still names player
+and simulator jobs ([escalate owner-gated work](../how-to/14-escalate-owner-gated-work.md)). To see the queue
+without writing: [run the queue's dry run](../how-to/07-run-the-queue-dry-run.md).
 
 **Who writes.** A yes, a list entry and the approval are the orchestrator's, and only on the owner's word.
 `run_job.py` runs a job and writes its record: a machine under its brief (`agents/orchestrator/WORKER.md`,
@@ -85,14 +84,12 @@ git show origin/dev:.claude/settings.json | grep "fleet.sh play"
 ```
 
 ```text
-  approved: false                 # no spending approval is recorded: no job that costs tokens may be planned ...
+  approved: true
  "jobs": []
-      "Bash(agents/players/fleet.sh play *)",
-      "Bash(agents/players/fleet.sh play:*)"
 ```
 
-(The comment is cut at `...`.) On Dec 30 the third command printed the two play rules. Once the branch is on `dev`,
-the third prints nothing and the first prints `approved: true`.
+(Dec 30 at 19:01 UTC, `dev` at `27f8bf6a`.) The third command prints nothing: `dev` holds the settings without the
+two `fleet.sh play` rules. At `d5928b57` the first printed `approved: false` and the third printed both rules.
 
 ## Where each line comes from
 

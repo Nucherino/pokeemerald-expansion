@@ -68,7 +68,7 @@ grep -E "^(status|needs_owner|owner_yes):" agents/tickets/*/TLS-131-*.md
 
 ```
 grep -E "^  (approved|approved_on):" agents/config/resources.yaml
-grep -A3 "^  covers:" agents/config/resources.yaml
+grep -e "^    kinds:" -e "^    machines:" -e "^    until:" agents/config/resources.yaml
 ```
 
 4. Write the question and give it to the orchestrator, which asks the owner:
@@ -118,14 +118,14 @@ Step 3, on Dec 30:
 ```
   approved: true
   approved_on: "2026-12-30"
-  covers:
-    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check]   # ...
+    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part, sim-share]   # ...
     machines: 5                   # pool slots at once
     until: "2026-12-31T19:00:00Z"
 ```
 
-(A comment is cut at `...`.) This covers no players and no simulator, and it ends at `until`. It is your
-checkout's copy; the players' check reads the one on `dev`.
+(A comment is cut at `...`.) This covers no players and no idle simulator work. Of the simulator it covers the
+kind `sim-share` alone, each job with its own dated yes. It ends at `until`. It is your checkout's copy; the
+players' check reads the one on `dev`.
 
 Step 4 prints that decision's row. Steps 5 and 6 each end with a line that counts the tickets (tried on a copy of
 the tickets folder). A blocked ticket shows `status: blocked` and `resume:` its old state. A recorded yes shows as

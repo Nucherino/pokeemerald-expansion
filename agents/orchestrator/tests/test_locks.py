@@ -535,10 +535,12 @@ class Settings(unittest.TestCase):
     def test_what_the_owner_set_and_what_must_agree(self) -> None:
         s = conf.load(REPO / "agents/config/resources.yaml")
         self.assertEqual((s["pool"]["slots"], s["pool"]["idle_simulator_slots"], s["pool"]["idle_simulator_allowed"]), (18, 2, False))
-        covers = s["spending"]["covers"]  # the owner's approval of Dec 30: script-only checks, and nothing else
+        # the owner's approval of Dec 30: script-only checks; and, by the owner's words of Dec 30, 16:25 UTC ("it needs
+        # the simulator job type added to your spending approval ... until Dec 31 19:00 UTC"), the kind sim-share
+        covers = s["spending"]["covers"]
         self.assertEqual((s["spending"]["approved"], s["spending"]["marks"]), (True, [150000000, 300000000, 450000000]))
-        self.assertEqual(sorted(covers["kinds"]), ["build", "gate-part", "play-checks", "script-check", "smoke", "story-check", "unit-tests"])
-        self.assertEqual(set(covers["kinds"]) & {"targeted-play", "fleet-share", "fleet-check", "sim-share", "idle-sim"}, set())  # no players, no simulator
+        self.assertEqual(sorted(covers["kinds"]), ["build", "gate-part", "play-checks", "script-check", "sim-share", "smoke", "story-check", "unit-tests"])
+        self.assertEqual(set(covers["kinds"]) & {"targeted-play", "fleet-share", "fleet-check", "idle-sim"}, set())  # no players kind and no idle-sim
         self.assertEqual((covers["machines"], covers["until"]), (5, "2026-12-31T19:00:00Z"))
         # the owner, Dec 30: "no automatic second try for paid jobs; a failed start comes back to me" (TLS-198): the two players kinds
         self.assertEqual((s["job_kinds"]["targeted-play"]["retries"], s["job_kinds"]["fleet-share"]["retries"]), (0, 0))

@@ -138,9 +138,10 @@ class Unapproved(unittest.TestCase):
 
 class AsRecorded(unittest.TestCase):
     """The owner's approval as agents/config/resources.yaml has it: script-only checks, five machines, until Dec 31
-    19:00 UTC. A new approval changes these."""
+    19:00 UTC, and since the owner's words of Dec 30, 16:25 UTC ("it needs the simulator job type added to your
+    spending approval") the kind sim-share, each job with its own dated yes. A new approval changes these."""
     AT, LAST, AFTER = "2026-12-30T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
-    COVERED = ("script-check", "build", "unit-tests", "smoke", "play-checks", "story-check", "gate-part")
+    COVERED = ("script-check", "build", "unit-tests", "smoke", "play-checks", "story-check", "gate-part", "sim-share")  # sim-share: Dec 30, 16:25 UTC
 
     def job(self, name: str, kind: str, where: str = "pool") -> dict:
         return job(name, kind, where, owner_yes={"date": "2026-12-30", "words": "yes, run it"})
@@ -149,7 +150,7 @@ class AsRecorded(unittest.TestCase):
         for kind in self.COVERED:
             with self.subTest(kind=kind):
                 queue = queue_of(REAL, self.job("one", kind))
-                slot = 3 if kind == "build" else 1  # a build shares the simulator's run folders, so it takes no test slot
+                slot = 3 if kind in ("build", "sim-share") else 1  # neither takes a test slot: simulation never does, and a build shares its run folders
                 for now in (self.AT, self.LAST):
                     self.assertEqual(short(queue.plan(now)), [f"START {slot} one"])
                 (held,) = queue.plan(self.AFTER)
@@ -179,7 +180,7 @@ class AsRecorded(unittest.TestCase):
             queue.event("started", "story-f", self.AT)
 
     def test_a_kind_it_does_not_name(self) -> None:
-        for kind in ("sim-share", "idle-sim", "fleet-share", "targeted-play", "fleet-check", "picture-sheets", "research"):
+        for kind in ("idle-sim", "fleet-share", "targeted-play", "fleet-check", "picture-sheets", "research"):  # not sim-share: Dec 30, 16:25 UTC
             settings = copy.deepcopy(REAL)
             settings["pool"]["idle_simulator_allowed"] = True  # so that only the approval holds the idle work
             with self.subTest(kind=kind):
@@ -193,6 +194,11 @@ class AsRecorded(unittest.TestCase):
     def test_every_job_still_needs_its_own_dated_yes(self) -> None:
         queue = queue_of(REAL, job("one", "story-check", yes=False))
         self.assertEqual(queue.plan(self.AT), ["HELD: one (story-check): it costs tokens (a cloud slot or model sessions) and has no dated yes of the owner."])
+        # the owner's words of Dec 30, 16:25 UTC cover the kind sim-share; each job of it still needs its own dated yes
+        queue = queue_of(REAL, job("sim", "sim-share", yes=False))
+        for record in (False, True):
+            self.assertEqual(queue.plan(self.AT, record=record), ["HELD: sim (sim-share): no simulator work without the owner's approval: the job has no dated yes of the owner."])
+        self.assertEqual(queue.busy_slots(), {})
 
     def test_an_approval_without_covers_holds_everything(self) -> None:
         settings = copy.deepcopy(REAL)
@@ -1268,7 +1274,7 @@ class CommandLine(unittest.TestCase):
         before = self.queue.read_bytes()
         dry = self.tool("plan", "--dry-run", "--now", NOW)
         self.assertIn("HELD: fleet (fleet-share): the spending approval does not cover fleet-share jobs: it covers script-check, build, unit-tests, smoke, play-checks, "
-                      "story-check, gate-part (spending.covers.kinds).", dry.stdout.splitlines())
+                      "story-check, gate-part, sim-share (spending.covers.kinds).", dry.stdout.splitlines())  # sim-share: the owner, Dec 30, 16:25 UTC
         self.assertEqual(len(dry.stdout.splitlines()), 4)
         self.assertEqual(dry.stdout.splitlines()[-1], "dry run: nothing was recorded, and nothing was started")
         self.assertIn("RUN HERE: tests (unit-tests): `python3 agents/orchestrator/run_job.py tests --here`.", dry.stdout)

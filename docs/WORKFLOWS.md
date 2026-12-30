@@ -649,11 +649,12 @@ plans. The file starts nothing.
     yes, and one that does not run here or has model sessions also unless the recorded spending approval covers
     it. The approval covers only what `spending.covers` names: kinds of job, a number of pool slots at once and a
     last moment (the approval of Dec 30: `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`,
-    `story-check` and `gate-part` (one part of a check, through `pre_push.py`), five slots, until Dec 31 19:00
-    UTC). A job of another kind, one slot more, or a job planned or started after that moment is held, with the
-    limit named. An approval without `covers` covers nothing, and a job that already runs is not stopped. The
-    slots are counted within one queue file: what a second queue file holds is not seen. A yes in the queue is the
-    orchestrator's record of the owner's words; the script cannot know who said them;
+    `story-check`, `gate-part` (one part of a check, through `pre_push.py`) and, by the owner's words of 16:25
+    UTC that day, one kind of simulator job, `sim-share` (the planner's lines, each job with its own yes), five
+    slots, until Dec 31 19:00 UTC). A job of another kind, one slot more, or a job planned or started after that
+    moment is held, with the limit named. An approval without `covers` covers nothing, and a job that already
+    runs is not stopped. The slots are counted within one queue file: what a second queue file holds is not seen.
+    A yes in the queue is the orchestrator's record of the owner's words; the script cannot know who said them;
   - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit. For the queue,
     `dev` is `refs/remotes/origin/dev` of the checkout that runs it: GitHub's `dev` as that checkout last fetched
     or pushed it, not the local branch. The queue runs no fetch (in a partial clone git itself fetches a missing

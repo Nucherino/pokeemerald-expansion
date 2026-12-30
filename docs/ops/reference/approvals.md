@@ -55,30 +55,29 @@ python3 agents/orchestrator/check_config.py | grep "settings.json"
 git show origin/dev:.claude/settings.json | sha1sum
 ```
 
-On Dec 30, with `dev` at d5928b57 (lines 3, 4, 6) and the audit's branch checked out (lines 1, 2, 5), they printed
-what follows (comments cut at `...`), all but the line that starts `checked`: that one is line 5's as the script
-prints it since TLS-175.
+On Dec 30 at 19:01 UTC, with `dev` at 27f8bf6a (lines 3, 4, 6) and a checkout that holds TLS-205 (lines 1, 2, 5),
+they printed what follows (comments cut at `...`).
 
 ```
   approved: true
   approved_on: "2026-12-30"
-    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part]   # ...
+    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part, sim-share]   # ...
     machines: 5                   # pool slots at once
     until: "2026-12-31T19:00:00Z"
-  approved: false                 # no spending approval is recorded: ...
-  marks: []                       # weighted tokens at which the orchestrator stops and asks; ...
+  approved: true
+  marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
  "jobs": []
 checked the role files for a permission mode, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
-fd792a1a3613a64c48c6dc647adef19f0662d2d9  -
+b5cd898327a430f1eee888e0da1654409b0027de  -
 ```
 
 | Fact | What it means |
 |---|---|
-| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks, no players, no simulator; ends at `until` |
-| Spending approval, `dev` (line 3) | `approved: true`: `dev` records it; `approved: false`: it does not (Dec 30: `false`) |
+| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks and the simulator job kind `sim-share` (each job with its own dated yes), no players, no idle simulator work; ends at `until` |
+| Spending approval, `dev` (line 3) | `approved: true`: `dev` records it; `approved: false`: it does not |
 | Players' jobs, `dev` (line 4) | `"jobs": []`: none is authorized; the list is read from `dev` each time the play line asks |
 | The play line (line 5) | the settings allow no command: the check's line says `0 faults`. The play line's own check of an authorized job (`job_auth.py`) is the gate |
-| The settings on `dev` (line 6) | `fd79...`: `dev` holds the file with the two `fleet.sh play` rules (Dec 30). `b5cd...`: the file without them (TLS-115, the value of `sha1sum .claude/settings.json` in a checkout of the audit's branch). The line shows `b5cd...` once that branch is on `dev` |
+| The settings on `dev` (line 6) | `b5cd...`: the file without the two `fleet.sh play` rules (TLS-115, the value of `sha1sum .claude/settings.json` in that checkout). `fd79...`: the file with them, as `dev` held it at d5928b57 |
 
 What the settings file does not cover: a session's own mode, a user's own settings, local settings that git does
 not track and the product's behaviour ([UNVERIFIED]); the rule `unasked` reads none of them. A session whose

@@ -18,6 +18,7 @@ import tempfile
 import unittest
 from collections import Counter
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
@@ -29,7 +30,7 @@ import sim_jobs  # noqa: E402
 REAL = conf.load(REPO / "agents/config/resources.yaml")
 NOW = "2027-01-05T10:00:00Z"
 YES = {"date": "2026-12-01", "words": "yes, run it"}
-# an approval that covers the simulator's jobs, which the real one does not: here only the owner's yes can hold a job
+# an approval that covers every kind of job at NOW, after the real one's last moment: here only the owner's yes can hold a job
 COVERED = {**REAL, "spending": {"approved": True, "approved_on": "2027-01-05", "owner_words": "yes, up to the first mark", "allowance_checked": "read from the account's page",
                                 "marks": [1000000], "covers": {"kinds": list(REAL["job_kinds"]), "machines": 18, "until": "2027-02-01T00:00:00Z"}}}
 LEVERS = sorted(REPO.glob("agents/results/lever_lines/first/*.sh"))
@@ -157,7 +158,17 @@ class Stored(Folder):
         code, said = self.run_script(LEVERS[0], more=("--yes-date", YES["date"], "--yes-words", YES["words"]))
         self.assertEqual(code, 0, said[-2000:])
         self.assertEqual([job["owner_yes"] for job in self.jobs()], [YES] * len(self.jobs()))
-        self.assertIn("approval", said)  # the real spending approval covers no simulator job on a cloud machine
+        # the real approval covers sim-share on a cloud machine until its last moment (the owner, Dec 30, 16:25 UTC: "it needs
+        # the simulator job type added to your spending approval, as a reviewed change, until Dec 31 19:00 UTC"): with a
+        # dated yes the queue holds none of these jobs up to then, and all of them after it. The script is handed the time.
+        for name, now, late in (("last", "2026-12-31T19:00:00Z", False), ("after", "2026-12-31T19:00:01Z", True)):
+            out = self.root / f"{name}.json"
+            with mock.patch.object(scheduler, "now_text", return_value=now):
+                code, said = self.run_script(LEVERS[0], more=("--yes-date", YES["date"], "--yes-words", YES["words"]), out=out)
+            self.assertEqual(code, 0, said[-2000:])
+            why = f"the spending approval covers jobs until 2026-12-31T19:00:00Z, and it is {now} (spending.covers.until)"
+            self.assertEqual([line for line in said.splitlines() if line.startswith("the queue would hold")],
+                             [f"the queue would hold {len(self.jobs(out)):,} of them now: {why}"] if late else [])
         for more in (("--yes-date", YES["date"]), ("--yes-words", YES["words"]), ("--yes-date", "2999-01-01", "--yes-words", "yes"),
                      ("--yes-date", YES["date"], "--yes-words", "  ")):
             code, said = self.run_script(LEVERS[0], more=more, out=self.root / "refused.json")

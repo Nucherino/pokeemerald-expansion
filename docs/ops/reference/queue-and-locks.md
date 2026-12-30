@@ -85,7 +85,7 @@ One checkout holds a group for one job at a time.
 | --- | --- |
 | Approved | yes |
 | Since | 2026-12-30 |
-| Kinds of job it covers | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check`, `gate-part` |
+| Kinds of job it covers | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check`, `gate-part`, `sim-share` |
 | Pool slots at once | 5 |
 | Until | 2026-12-31T19:00:00Z |
 | Marks, in weighted tokens | 150,000,000; 300,000,000; 450,000,000 |
