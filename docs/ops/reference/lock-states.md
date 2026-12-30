@@ -77,9 +77,12 @@ job and records what happens to it; these words write the queue. Tests are in
 | `assigned`, `running` | `event failed` or `event slot-lost` | `stopped` | no retry is left; pool: `failed` with `--session-ended` or `--record`, `slot-lost` (pool only) with `--session-ended` | `test_a_kind_without_a_retry_stops_at_its_first_failure` |
 | `waiting`, `stopped` | `event withdrawn --reason` | `withdrawn` | a reason; one entry has the id | `test_a_job_that_waits_on_a_slot_or_here`, `test_a_job_that_failed_or_is_stopped` |
 | `assigned` | `event withdrawn --reason` | `withdrawn` | a reason; one entry has the id; pool: with `--session-ended` | `test_an_assigned_pool_job_frees_its_slot_only_when_its_session_was_ended` |
-| not whole, and not `running`, `done` or `withdrawn` | `event withdrawn --reason` | `withdrawn` | a reason; one entry has the id; `--session-ended` where it may hold a slot | `test_an_entry_that_is_not_whole_blocks_nothing_once_withdrawn` |
+| not whole, and not `running`, `done` or `withdrawn` | `event withdrawn --reason` | `withdrawn` | a reason; one entry has the id; `--session-ended` unless it is `waiting` or `stopped` | `test_an_entry_that_is_not_whole_blocks_nothing_once_withdrawn`, `test_an_entry_that_is_not_whole_and_may_run_here_needs_the_word` |
 
-No event moves a `done` or a `withdrawn` job. A `stopped` job can only be withdrawn.
+No event moves a `done` or a `withdrawn` job. A `stopped` job can only be withdrawn. `event withdrawn` is refused
+in one line, and nothing is written, for a reason with a line break, for `--slot`, and for an entry whose history
+is not a list (`test_a_reason_is_one_line_and_no_slot_is_named`,
+`test_a_history_that_is_not_a_list_is_refused_in_one_line`).
 
 What `plan` prints and that moves no state:
 

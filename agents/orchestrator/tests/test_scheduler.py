@@ -2,6 +2,7 @@
 
     python3 -m unittest discover -s agents/orchestrator/tests
 """
+import contextlib
 import copy
 import hashlib
 import json
@@ -827,6 +828,92 @@ class Withdrawn(unittest.TestCase):
             again.add(jobs, NOW)
             again.event("withdrawn", "tests", self.LATER, reason="replaced")
             self.assertEqual(json.loads(queue.read_text())["jobs"], again.data["jobs"])
+
+
+    @contextlib.contextmanager
+    def filed(self, queue: scheduler.Queue):
+        """The made-up queue in a file of its own, and the command line on it."""
+        with tempfile.TemporaryDirectory() as folder, mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(Path(folder) / "locks")}):
+            path = Path(folder) / "queue.json"
+            path.write_text(json.dumps(queue.data))
+            yield path, lambda *words: subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(path), *words], capture_output=True, text=True)
+
+    def refused_in_one_line(self, path: Path, done: subprocess.CompletedProcess, why: str, before: bytes) -> None:
+        self.assertEqual((done.returncode, done.stdout), (1, ""), done.stderr)
+        self.assertEqual(len(done.stderr.splitlines()), 1, done.stderr)
+        self.assertRegex(done.stderr, f"^refused: {why}")
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_a_command_that_is_not_a_list_is_the_same_work_as_nothing(self) -> None:
+        old = job("old", "story-check")
+        same = lambda name, **more: job(name, "story-check", command=list(old["command"]), **more)  # noqa: E731
+        for command in (5, " ".join(old["command"]), dict.fromkeys(old["command"], 1), None):
+            with self.subTest(command=command):
+                queue = queue_of(approved(), old)
+                queue.job("old")["command"] = command
+                queue.add([same("before")], self.LATER)  # before it is withdrawn
+                self.gone(queue, "old", "withdrawn by the orchestrator (replaced)")
+                queue.data["jobs"] = [queue.job("old")]
+                queue.add([same("after")], self.LATER)
+                self.assertEqual([entry["id"] for entry in queue.data["jobs"]], ["old", "after"])
+                with self.assertRaisesRegex(scheduler.No, "twice: its command is not a list of plain words"):
+                    queue.add([job("twice", "story-check", command=command)], self.LATER)  # a new job given so is still refused
+                with self.assertRaisesRegex(scheduler.No, "the job after already has its kind, command, commit and ROM"):
+                    queue.add([same("third")], self.LATER)  # and a command that is a list still counts
+
+    def test_a_history_that_is_not_a_list_is_refused_in_one_line(self) -> None:
+        for history in ("queued", None, 5, {"at": NOW}):
+            with self.subTest(history=history):
+                queue = queue_of(approved(), job("a", "story-check"))
+                queue.job("a")["history"] = history
+                self.refused(queue, "a", "a: its history is not a list")
+                with self.filed(queue) as (path, tool):
+                    before = path.read_bytes()
+                    done = tool("event", "withdrawn", "--job", "a", "--reason", "replaced", "--at", self.LATER)
+                    self.refused_in_one_line(path, done, "a: its history is not a list, .* put the queue's file right by hand", before)
+        queue = queue_of(approved(), job("a", "story-check"))
+        del queue.job("a")["history"]  # none at all is begun
+        self.gone(queue, "a", "withdrawn by the orchestrator (replaced)")
+
+    def test_a_reason_is_one_line_and_no_slot_is_named(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"))
+        for end in ("\n", "\r", "\r\n", "\x0b", "\x0c", "\x1c", "\x1d", "\x1e", "\x85", "\u2028", "\u2029"):
+            for reason in (f"replaced{end}a: running", f"replaced{end}", f"{end}replaced"):
+                with self.subTest(reason=reason):
+                    self.refused(queue, "a", "a: the reason holds a line break: give it as one line$", reason=reason)
+        for slot in (0, 1):
+            with self.subTest(slot=slot):
+                self.refused(queue, "a", "a: --slot does not go with withdrawn", slot=slot)
+        with self.filed(queue) as (path, tool):
+            before = path.read_bytes()
+            for more, why in ((["--reason", "replaced\nby b"], "a: the reason holds a line break"), (["--reason", "replaced", "--slot", "1"], "a: --slot does not go with withdrawn"),
+                              (["--reason", "   "], "a: say why with --reason")):
+                with self.subTest(more=more):
+                    self.refused_in_one_line(path, tool("event", "withdrawn", "--job", "a", "--at", self.LATER, *more), why, before)
+
+    def test_an_entry_that_is_not_whole_and_may_run_here_needs_the_word(self) -> None:
+        def day(**fields) -> scheduler.Queue:
+            queue = queue_of(approved(), job("old", "unit-tests", "here", yes=False), job("next", "unit-tests", "here", yes=False))
+            queue.event("started", "old", NOW)
+            queue.job("old").update(fields)
+            if fields.get("state", "") == "missing":
+                del queue.job("old")["state"]
+            return queue
+
+        word = ("see that it no longer runs on this machine \\(its entry is not whole, so it may be running here; "
+                "the machine's locks still count its programs until they end\\), then say --session-ended$")
+        for fields in ({"state": "Running"}, {"state": 5}, {"state": None}, {"state": "missing"}, {"state": "ready"}, {"state": "assigned", "commit": "HEAD"},
+                       {"state": "Running", "where": "Here"}, {"state": "Running", "where": None}):
+            with self.subTest(fields=fields):
+                queue = day(**fields)
+                self.assertEqual(short(queue.plan(NOW)), ["INVALID old", "WAITS next"])
+                self.refused(queue, "old", "old: .*" + word)
+                queue.event("withdrawn", "old", self.LATER, reason="replaced", session_ended=True)
+                self.assertEqual(short(queue.plan(self.LATER)), ["RUN HERE next"])
+        for fields in ({"state": "waiting", "commit": "HEAD"}, {"state": "stopped", "commit": "HEAD"},  # these do not run
+                       {"state": "waiting"}, {"state": "stopped"}, {"state": "assigned"}):                # whole: as before
+            with self.subTest(without=fields):
+                self.gone(day(**fields), "old", "withdrawn by the orchestrator (replaced)")
 
 
 class GatePart(unittest.TestCase):

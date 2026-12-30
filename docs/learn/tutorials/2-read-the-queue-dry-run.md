@@ -239,11 +239,12 @@ python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slo
 Something must be true first. For `add`, the queue takes every job in the file: if it refuses one, it adds none.
 For `event`, the thing has happened and the job is in a state that fits it (only a running job can be `done`).
 For a job of the pool, `done`, `failed` or `slot-lost` frees its slot. So its session is ended first and the
-command says `--session-ended`; or, for `done` and `failed` only, the command gets the job's own record of this
-try with `--record FILE`, and the session is kept. `withdrawn` is for a job that is not wanted any more. It
-needs `--reason TEXT`, and `--session-ended` where the job may still have a session. For `authorize`, which writes
-down a job that may start players, there must be the owner's dated yes with its words, a spending approval that
-covers the kinds of job that start players, and a built ROM (the game's file, made from its sources).
+command says `--session-ended`; or, for `done` and `failed` only, the command gets the job's own record of this try
+with `--record FILE`, and the session is kept. `withdrawn` is for a job that is not wanted any more. It needs
+`--reason TEXT`, of one line. It needs `--session-ended` where the job may still have a session, and also where the
+job may be running on this machine and its entry (what the queue's file holds of it) is damaged. For `authorize`,
+which writes down a job that may start players, there must be the owner's dated yes with its words, a spending
+approval that covers the kinds of job that start players, and a built ROM (the game's file, made from its sources).
 
 The test `test_add_a_dry_run_a_plan_and_what_happened` in the same file shows what `add`, `plan --dry-run` and
 `event` print, in a temporary folder.

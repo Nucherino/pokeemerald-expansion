@@ -56,6 +56,11 @@ what the script cannot see is a hand that sets a running job's state to done or 
   whole; not one that is running or done, and not an id two entries have. An assigned pool job's slot is free only
   with --session-ended. The entry stays in the file, with its id, key and tries, and nothing is recorded on it or
   planned for it again: no other job gets its id, so no record of a try of it can count for another slot.
+- an entry that is not whole and whose state is neither waiting nor stopped may still run, so withdrawing it needs
+  --session-ended on this machine as well: for a job that runs here the word says that the caller has seen that it
+  no longer runs (the machine's locks still count its programs until they end);
+- the reason of a withdrawal is one line, --slot does not go with it, and an entry whose history is not a list is
+  not withdrawn: it is put right by hand.
 """
 import argparse
 import contextlib
@@ -350,7 +355,8 @@ class Queue:
     # -- adding ----------------------------------------------------------------------------------------------------
     def same_work(self, job: dict) -> tuple:
         """What a job does, without where it writes its results: two jobs that differ only in that are the same work."""
-        command = list(job.get("command") or ())
+        command = job.get("command")
+        command = command if isinstance(command, list) else []  # written by hand: no command, so the same work as nothing
         named = {place + 1 for place, word in enumerate(command) if word in WRITES}
         return (job.get("kind"), tuple(word for place, word in enumerate(command) if place not in named), job.get("commit"), job.get("rom_sha1"))
 
@@ -477,6 +483,8 @@ class Queue:
         job = self.job(job_id)
         moment(at)
         if what == "withdrawn":
+            if slot is not None:
+                raise No(f"{job_id}: --slot does not go with withdrawn: the queue's entry says what the job holds")
             return self.withdraw(job, at, reason, session_ended, record)
         if self.withdrawn(job):
             raise No(f"{job_id} is withdrawn: nothing more is recorded on it")
@@ -540,15 +548,27 @@ class Queue:
                      + (f"; its entry is not whole either ({self.fault(job)}), so put it right by hand first" if self.fault(job) else ""))
         if state in ("done", "withdrawn"):
             raise No(f"{job_id} is {state}: there is nothing to withdraw")
+        if not isinstance(job.get("history", []), list):
+            raise No(f"{job_id}: its history is not a list, so the withdrawal cannot be written into it: put the queue's file right by hand")
         if not reason.strip():
             raise No(f"{job_id}: say why with --reason: the queue's history keeps it")
+        if reason.splitlines() != [reason]:
+            raise No(f"{job_id}: the reason holds a line break: give it as one line")
         if record is not None:
             raise No(f"{job_id}: {record_fault(job, 'withdrawn', record)}")
         # a slot's session may be alive unless the job waits or is stopped, or it surely runs here and names no slot
         held_a_slot = state not in ("waiting", "stopped") and (job.get("where") != "here" or slot is not None)
-        if held_a_slot and not session_ended:
-            raise No(f"{job_id}: end " + (f"the session of slot {slot}" if slot is not None else "any session it has")
-                     + " first (a slot is free only when its session has been ended), then say --session-ended")
+        # and a job of this machine may run unless it waits or is stopped; a whole entry's state is taken at its word
+        may_run_here = state not in ("waiting", "stopped") and job.get("where") != "pool" and bool(self.fault(job))
+        if (held_a_slot or may_run_here) and not session_ended:
+            first = []
+            if held_a_slot:
+                first.append("end " + (f"the session of slot {slot}" if slot is not None else "any session it has")
+                             + " first (a slot is free only when its session has been ended)")
+            if may_run_here:
+                first.append("see that it no longer runs on this machine (its entry is not whole, so it may be running here; "
+                             "the machine's locks still count its programs until they end)")
+            raise No(f"{job_id}: " + ", and ".join(first) + ", then say --session-ended")
         job.update(state="withdrawn", slot=None, reason=reason.strip()[:200])
         said = f"withdrawn by the orchestrator ({job['reason']})"
         if held_a_slot and slot is not None:
