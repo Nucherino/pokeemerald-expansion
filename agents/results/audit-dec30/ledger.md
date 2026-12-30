@@ -1661,3 +1661,38 @@ Times are UTC, Dec 30.
   record.)
 - 17:49: the tests' record gained batch I's three rows and the run of 17:42; the ledger's ticket table and the
   registry's states were written again from the tickets (129 audit tickets: 88 complete).
+- 18:00: QA of batch I, second group (TLS-177), in a checkout of its own at `a02565ae`: ready, no must-fix and no
+  should-fix; the whole folder of the orchestrator's tests once (650 tests, the three load-dependent ones failed
+  and no other), the old gate against the new on the real tip and 239 made-up cases (the same lines and exit
+  codes), five mutants caught. TLS-177 was closed on its word (89 of the audit's tickets closed; the batch's two
+  QA agents: 491,091 tokens). Its sentences for the guards `gate` and `test-folders` are kept for the fourth
+  landing. Two notes older than the ticket became TLS-210 and TLS-211 (a check record that is not UTF-8 ends the
+  gate with a traceback; `collect` skips an executable part record without a line; both refuse as they should;
+  low, proposed).
+- 17:56 to 18:01: TLS-198 moved to review after its two test files ran twice on the merged state (116 tests; the
+  three load-dependent ones failed and no other). TLS-185's reviewer accepted at `d6ceb9f8` (2 agents, 212,524
+  tokens): the guard `approvals` names the three scripts that start players; old table against new over every
+  tracked file: the same checks, one guard more for exactly the three. Its notes became points 41 and 42 of the
+  questions' page 3 (18:02): the session link in commit messages (a reviewer set it against CLAUDE.md's rule 9;
+  the players' keeper script writes a fixed one of an old session), and the files the starters load, which the
+  guard does not name.
+- 17:56 to 18:15: DOC-030 (the check machine's brief and the landing's steps), written in two parts by two
+  writers, reviewed (fix: two should-fix), put right by a third writer, looked at again (accept at `50bc03eb`; 5
+  agents, 464,737 tokens); merged at 18:13 as one commit (`b86a0cb4`), in review. A check machine now says how
+  its job ended as the last words of its own session and sends no message; the landing's steps say that the
+  branch is the report and name the files that may differ after a cut. Its writer and reviewer both named the
+  brief beside it: the pool machine's brief still asks for a report by message. That became DOC-033 (18:18),
+  approved by the orchestrator under O29 and named in point 36; it must be on `dev` before the simulator job's
+  run on a cloud machine.
+- 18:15: TLS-205's first builder stopped (1 agent, 143,383 tokens), rightly: the change makes one test outside
+  the ticket's paths fail (`test_sim_jobs.py`, which expected the real approval to cover no simulator job). The
+  orchestrator's slip, the second of this kind: the launch brief said to stop at such a test, the notes file said
+  to change its expectation. The paths gained the file, the notes say which of the two holds, and a second coder
+  continues from the first one's commit (18:17). TLS-205 is merged only after the simulator job's run on this
+  machine has passed.
+- 18:16: the shell that waited for the third landing's check run reached its own limit of two hours and was
+  stopped by the session's program; the run itself (the story check, in its 129th minute then, with fresh
+  emulators) went on. A new waiter was started. The story check takes longer than at the first landing (115
+  minutes): the machine's load stood near 12 on four cores all afternoon.
+- 18:18: TLS-185's documents with one writer on a third integration branch. Running beside it: TLS-172 and
+  TLS-206, each with a second coder for its reviewer's findings, and TLS-205's second coder.
