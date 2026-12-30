@@ -3,7 +3,7 @@ id: TLS-108
 team: tools
 owner_team: engineering
 title: The spending approval says what it covers, and the scripts hold to it
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -56,7 +56,7 @@ job it does not name, a sixth machine, a job after its last moment, and so every
 - The builder's report gives the text for docs/WORKFLOWS.md; the orchestrator puts it in with the merge.
 
 ## Decided
-
+2026-12-30: complete. built by a coder, fixed by another after review, accepted by a code-reviewer that built neither, and found ready by QA at 51282a4e, which tried to get players, simulator jobs, a sixth slot and a late job past the approval and could not; the Log has each one's runs
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
@@ -70,3 +70,5 @@ job it does not name, a sixth machine, a job after its last moment, and so every
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of the merged commit 11ea589e (read at 51282a4e), in a checkout of its own: READY, no must-fix. Tried on scratch copies: pool jobs of the players', simulator and research kinds are held (the approval does not cover them), idle simulator work is held, of seven covered pool jobs five start and two are held at the five machines, a job at 19:00:00Z starts and at 19:00:01Z is held, covers removed or empty covers nothing, a kind that does not exist, machines 0 and an until in another form are refused; authorize and the play line refuse with the recorded approval, also when only one of the two players' kinds is named or only the local checkout covers them. Every reader of the approval looks at covers; none at approved alone. 250 orchestrator tests OK in a later run under less load (1 known load failure in the first), tools_check 74 OK, replay 35 lines as before. Follow-ups: the handoff's sentence said the queue holds everything else, and a simulator job that runs here without model sessions is held by its own dated yes alone (put right by the orchestrator in the closing commit; the comment in resources.yaml says the same too broadly: with TLS-114); run_job.py --slot reads the approval from the job's commit, not from dev (TLS-121). Note: machines is slots at once within one queue file, not a total: the five machines of the owner's approval are counted by hand. The merge commit also holds nine new files of the audit under agents/results/audit-dec30/baseline/, outside the ticket's paths: no existing result changed
+- 2026-12-30, orchestrator: review to complete. built by a coder, fixed by another after review, accepted by a code-reviewer that built neither, and found ready by QA at 51282a4e, which tried to get players, simulator jobs, a sixth slot and a late job past the approval and could not; the Log has each one's runs

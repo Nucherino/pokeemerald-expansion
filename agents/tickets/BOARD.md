@@ -2,12 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-108](open/TLS-108-the-spending-approval-says-what-it-cover.md) | tools | engineering | The spending approval says what it covers, and the scripts hold to it | high | 1 | normal | **yes** 2026-12-30 | coder-2 | code-reviewer |
-
 ## Implementing (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -55,5 +49,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 262, in [CLOSED.md](CLOSED.md)
+- Complete: 263, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

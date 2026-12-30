@@ -52,3 +52,4 @@ leaves no trace that reads as an end.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
+- 2026-12-30, qa-release: seen again by QA of TLS-108 (Dec 30): with dev set to approved: false and the job's checkout to true, a harmless pool job ran through run_job.py --slot: the approval is read from the machine's checkout (the job's commit), not from dev, so withdrawing the approval on dev does not stop a queued job (removing the job from dev's queue does)

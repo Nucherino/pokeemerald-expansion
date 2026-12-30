@@ -88,9 +88,9 @@ reviewed and checked each, as it happens.
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator |  |  | implementing |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
-| TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 |  |  | implementing |
+| TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
-| TLS-110 | The launcher reads a draw and writes each game's facts |  |  |  | approved |
+| TLS-110 | The launcher reads a draw and writes each game's facts | coder-10 |  |  | implementing |
 | TLS-111 | Simulator results are collected from a machine's branch | coder-5 | code-reviewer: accept | ready | complete |
 | TLS-112 | A check may be made of parts run on several machines: the story check first | senior-coder-1 |  |  | implementing |
 | TLS-113 | A pool job's own record frees its slot, so one session can serve a slot's next job |  |  |  | approved |
@@ -104,9 +104,9 @@ reviewed and checked each, as it happens.
 | TLS-121 | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record |  |  |  | approved |
 | TLS-122 | The queue can withdraw a job |  |  |  | approved |
 | TLS-123 | The board shows what is open | coder-7 | code-reviewer: accept | ready | complete |
-| TLS-124 | The ticket tool's check finds what its moves refuse |  |  |  | approved |
+| TLS-124 | The ticket tool's check finds what its moves refuse | coder-11 |  |  | implementing |
 | TLS-125 | The evidence check also watches what dev already holds |  |  |  | approved |
-| TLS-126 | The agents' cost by model, and labels that name several tickets |  |  |  | approved |
+| TLS-126 | The agents' cost by model, and labels that name several tickets | coder-12 |  |  | implementing |
 | TLS-127 | The locks do not take a stranger for a job's program, and end every program of a job |  |  |  | approved |
 | TLS-128 | The locks: waiting and counting |  |  |  | proposed |
 | TLS-129 | A players job that does not start is not recorded as done |  |  |  | proposed |

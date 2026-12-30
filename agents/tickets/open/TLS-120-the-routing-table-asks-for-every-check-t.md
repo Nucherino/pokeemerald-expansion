@@ -58,3 +58,4 @@ A change cannot reach `dev` without a check that reads the changed file, and a d
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
+- 2026-12-30, orchestrator: from the review of TLS-112: the routing table's parts for the story check must be the types the game plays; only the test test_the_story_checks_parts_are_the_types_it_plays compares them with app/src/monotype/trials.c, so a change of that file must ask for orchestrator-tests
