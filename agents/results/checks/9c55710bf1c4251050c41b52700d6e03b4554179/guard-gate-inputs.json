@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "9c55710bf1c4251050c41b52700d6e03b4554179",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l3-1, seat qa-release): daba5eda..6cb9ff45: resources.yaml only gains `commit:` for all 14 kinds, `reads: everything` for script-check and their comments; no line is removed or changed, no lock, limit, retry, command, pool or spending value differs, I found no loosening, and the six Makefile names are unchanged. The orchestrator: no file of this guard differs between 6cb9ff45 and the candidate 9c55710b (git diff --stat over the guard's 1 files, empty).",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2026-12-30T18:35:09Z"
+}

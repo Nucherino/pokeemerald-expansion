@@ -1,0 +1,43 @@
+{
+ "check": "tickets",
+ "commit": "9c55710bf1c4251050c41b52700d6e03b4554179",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/tickets/ticket.py",
+  "check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T15:31:57Z",
+ "ended": "2026-12-30T15:31:57Z",
+ "seconds": 0.4,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "394 tickets, 0 faults"
+ ],
+ "last_lines": [
+  "note: TLS-137 (complete in 11ff150a96): agents/orchestrator/tests/test_locks.py has a later commit, fc95ffabe3, and 3 more after it",
+  "note: TLS-138 (complete in 9c8f1b9296): agents/config/test-routing.yaml has a later commit, d375174daf, and 2 more after it",
+  "note: TLS-141 (complete in 22b927fe1a): agents/config/test-routing.yaml has a later commit, a5275e7565, and 1 more after it",
+  "note: TLS-148 (complete in 9c8f1b9296): agents/orchestrator/scheduler.py has a later commit, 79b150294f, and 2 more after it",
+  "note: TLS-152 (complete in 22b927fe1a): agents/orchestrator/aggregate.py has a later commit, 8ed0092914",
+  "note: TLS-165 (complete in 11ff150a96): tests/README.md has a later commit, 3fe0cc8080, and 3 more after it",
+  "note: TLS-166 (complete in 6cb9ff45d7): docs/ops/reference/lock-states.md has a later commit, 4cb823feca, and 2 more after it",
+  "note: TLS-167 (complete in 2115343613): agents/orchestrator/tests/test_ci.py has a later commit, fcb9d53ea9",
+  "note: TLS-171 (complete in 2115343613): agents/orchestrator/reference.py has a later commit, 25b7b7cfd0, and 4 more after it",
+  "note: TLS-173 (complete in 9c8f1b9296): agents/orchestrator/tests/test_locks.py has a later commit, 2fdafba3df",
+  "note: TLS-175 (complete in 9c8f1b9296): agents/teams/README.md has a later commit, 8ed0092914, and 8 more after it",
+  "note: TLS-176 (complete in 22b927fe1a): agents/orchestrator/pre_push.py has a later commit, d375174daf",
+  "note: TLS-178 (complete in 9c8f1b9296): docs/ops/reference/commands.md has a later commit, e0f314fd60, and 1 more after it",
+  "note: TLS-182 (complete in 11ff150a96): agents/orchestrator/scheduler.py has a later commit, 756fee1d73, and 2 more after it",
+  "note: TLS-183 (complete in 9c8f1b9296): tests/tools_check.py has a later commit, a02ffc67e5, and 1 more after it",
+  "note: TLS-186 (complete in 404b770e31): agents/orchestrator/WORKER.md has a later commit, 4cb823feca",
+  "note: TLS-189 (complete in 22b927fe1a): agents/orchestrator/reference.py has a later commit, e0f314fd60, and 1 more after it",
+  "note: TLS-190 (complete in 404b770e31): agents/orchestrator/scheduler.py has a later commit, 4cb823feca",
+  "note: TLS-196 (complete in 6cb9ff45d7): agents/orchestrator/tests/test_tickets.py has a later commit, 08cf4d21a6",
+  "394 tickets, 0 faults"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "guard": "gate",
+ "commit": "9c55710bf1c4251050c41b52700d6e03b4554179",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l3-1, seat qa-release): daba5eda..6cb9ff45: the gate gains guard `approvals`, more build-file names and two message changes; one loosening: ticket files, BOARD.md and CLOSED.md no longer ask config or orchestrator-tests (TLS-138; `ticket.py check` holds them instead); no check, guard, rule, refusal or test is removed, and conf.py and .githooks are unchanged. The orchestrator: no file of this guard differs between 6cb9ff45 and the candidate 9c55710b (git diff --stat over the guard's 3 files, empty).",
+ "paths": [
+  "agents/config/test-routing.yaml",
+  "agents/orchestrator/locks.py",
+  "agents/orchestrator/pre_push.py"
+ ],
+ "recorded": "2026-12-30T18:35:09Z"
+}
