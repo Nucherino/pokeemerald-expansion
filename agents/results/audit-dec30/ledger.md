@@ -1239,3 +1239,56 @@ Times are UTC, Dec 30.
   TLS-146 and TLS-188 accepted and with a writer; TLS-174 and TLS-179 with builders; DOC-008, the orchestrator's
   records, open to the end), 15 approved and waiting for a free path, 21 proposed (18 wait for the owner, 2 name
   frozen surfaces, 1 is TLS-199's kind and waits with them).
+- 14:42: the third landing's candidate is cut (`6cb9ff45`, 14:42:17: batch F closed, the records as they stood)
+  and its 19 checks start in the landing's worktree on this machine (14:42:42, one run of `pre_push.py --base`
+  against `dev`'s `daba5eda`). Why here and not on the five machines: the queue gives a slot the kinds that `dev`
+  holds, and `dev` does not hold `commit: any` for the gate's parts before this landing (TLS-137). Two QA agents
+  that built and reviewed nothing of the range start reading its guarded files (14:44).
+- 14:43 to 14:47: the documents of TLS-149, TLS-146 and TLS-188 are written and accepted on the integration
+  branch `t/w3k` (a writer, a reviewer, a second writer for two should-fix points, a second look: accept at
+  `1687a255`; ended 14:43:08). The one-run line of TLS-179 ends (14:47:06): code accepted (`d774d37a`), documents
+  accepted (`9b7733e5`), and one point open that a writer may not close, because its sentence is in a script.
+- 14:48: A RED CHECK. The gate's run fails in `orchestrator-tests`: 'Ran 595 tests in 319.533s', 'FAILED
+  (failures=1)'. The one test, `test_what_the_owner_set_and_what_must_agree` of `test_locks.py`, holds the names
+  of every job kind's settings in a list, and the list does not know `reads`, the setting TLS-186 gave the kind
+  `script-check` (merged 14:06:59, closed with batch E). The orchestrator runs the test alone in the main
+  checkout: it fails the same way in 0.004 s, so it is no fault of load. Nine checks passed, the nine of the
+  later tiers were not run, nothing was pushed; the run ended by itself at 14:50 (its last record: 14:50:07). Its
+  own last line counts the nine that were not run as passed ('18 of 19 checks passed'): untrue, passed on to
+  TLS-177, whose paths hold the script.
+- 14:50: why nobody saw it. TLS-186's paths did not hold that test file; its builder, its reviewer and QA each
+  ran the test files of the change; and since batch C the QA briefs said, for the machine's load, that the whole
+  folder was not asked for. So between the second landing's run (12:47, passed) and this one, four batches were
+  merged without one run of the whole folder. The gate did what it is for: it stopped the push. What changes (a
+  lever, and a finding for the synthesis): after each batch's merges the orchestrator itself runs the whole
+  folder once on the merged state, in a checkout of its own, before QA starts (a script, about six minutes, no
+  tokens).
+- 14:50 to 14:58: put right before anything else (rule 1, O14). TLS-200 is filed with the evidence and approved
+  (a test's correction, ticketed, the failed record kept:
+  `agents/results/checks/6cb9ff45…/orchestrator-tests.json`, stored with `3e0fe84e`); one coder builds it in a
+  worktree of its own (coder-122, `5bf9c50e`, four lines of one test: `reads` is left out of the compared names
+  as `detached` is, its value is held to `everything`, and the kinds that have it to `script-check` alone); a
+  reviewer that did not build it accepts (it took out each new assertion in turn on an in-memory copy and the
+  test then let a wrong value and a second kind through; ended 14:54:42). Merged at 14:57:56 (`2fdafba3`).
+- 14:53: the two QA readers have given their word for all five guards over `daba5eda..6cb9ff45` (ended 14:52:54;
+  gate, gate-inputs and approvals by one, check-scripts and test-folders by the other; no must-fix, no
+  should-fix). Loosenings they name, each intended and ticketed: ticket files ask two fewer checks (TLS-138); a
+  players job that does not start gets its one retry (TLS-129); a slot the hold leaves free can go to another job
+  (TLS-190); `add` beside a queue entry whose command is no list (TLS-182); a ref of another kind that bears
+  dev's full name no longer stands in for dev (TLS-165). Their sentences are kept for the landing; the files
+  changed after `6cb9ff45` are read again by QA.
+- 14:52 to 14:59: TLS-179's two open points go to a second coder (coder-121, `fb68beff`: the page of states gives
+  the verdict rule with its exception, written by the script; the refusal of a `yes` past approval no longer
+  advises a `section` the tool refuses) and a reviewer accepts (ended 14:56:48). With the landing's candidate
+  dead, the accepted tickets are merged now rather than after a landing, one commit each, code and documents
+  together, every file as reviewed: TLS-149 (`4cb823fe`, 14:55:44), TLS-146 (`fb43409c`), TLS-188 (`1d3b8922`;
+  the handoff's one sentence set by hand in the reviewed words), TLS-200 (`2fdafba3`), TLS-179 (`08cf4d21`,
+  14:59:17). From that commit on the ticket tool in use is the new one.
+- 15:05: the whole folder of the orchestrator's tests on the merged state (`08cf4d21`, the landing's worktree,
+  14:59:36 to 15:05:29): 'Ran 626 tests in 352.341s', 'OK'. The same command on `t/w3k` without TLS-200 (14:53 to
+  14:59): 617 tests, one failure, the test TLS-200 corrects; so the three tickets bring no other failure. The
+  five tickets are in `review`; QA of batch G starts at 15:07 (two agents, each in a checkout of its own at
+  `e496477d`; one runs the whole folder again; both give guard sentences for the files changed since `6cb9ff45`:
+  `approvals`, `check-scripts`, `test-folders`). TLS-201 is filed from the reviewer's note (the page of the queue
+  shows neither a kind's `commit` nor its `reads`). TLS-174's line is in its fix round and stays for the next
+  landing.
