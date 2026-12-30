@@ -3,7 +3,7 @@ id: DOC-017
 team: docs
 owner_team: documentation
 title: Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; agents/results/audit-de
 depends_on: TLS-113
 paths: docs/ops/diagrams/
 assignee: doc-keeper-26
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -68,3 +68,13 @@ from":
 - 2026-12-30, doc-keeper-27: put right the review's findings in the four pictures (8a12bf05): picture 4 asks the owner before an owner's fix is built, picture 1 says a committed build can be run again, picture 3 says dev's scripts do not check what the approval covers; picture 2 is narrower; pictures 3 and 4 still need zoom on a phone (narrowing them means more than one diagram a page).
 - 2026-12-30, code-reviewer: DOC-017 confirm review of 8a12bf05: fix. The earlier must-fix and should-fix findings hold as fixed (phone width only partly); picture 3 still says the settings rule waits for the owner, who answered at 07:22 UTC (O21: both play rules go, none added).
 - 2026-12-30, orchestrator: The four lines above are the writers' and the reviewer's own (two looks; the second: fix, one must-fix that arose while the page was being written, because the owner answered meanwhile). Not merged. Picture 3 is brought up to date in one more commit when TLS-115 is merged (the settings then hold no rule: in force, not proposed), with wording that stays true once the branch is on dev (the reviewer's note), and the reviewer reads that commit and looks at the picture again. The width of pictures 2 to 4 on an upright phone stays as it is: the ticket asks for one diagram a page, and the reader is an engineer at a desk; it is named in the audit's report.
+- 2026-12-30, doc-keeper-29: DOC-017 65959dbd: picture 3 redrawn, proposals labelled by ticket; pictures 1, 2, 4 fixed per notes; all four rendered and looked at; docs_check 0/0.
+- 2026-12-30, code-reviewer: Review of 65959dbd (DOC-017): fix; picture 3 has dev wording that goes false at landing, a wrong "only one" hexagon sentence and TLS-137 on the wrong box; picture 4 sends an uncovered or expired approval away from the owner.
+- 2026-12-30, doc-keeper-29: DOC-017 c075884f: picture 3 states what this checkout holds, dev's state is dated once, hexagons split per ticket, TLS-137 moved to the queue check; picture 4 sends an expired or uncovered yes to the owner; docs_check 0/0.
+- 2026-12-30, code-reviewer: Review of c075884f (DOC-017): fix; the four findings are answered, but picture 3 now says "the branch" where the scripts and TLS-137 mean `dev`.
+- 2026-12-30, doc-keeper-29: DOC-017 8bd298ab: picture 3 names dev where job_auth.py fixes it (BRANCH, line 55): hexagon, authorized-jobs row and queue row; pictures 1, 2, 4 checked, no change; docs_check 0/0.
+- 2026-12-30, code-reviewer: Review of 8bd298ab (DOC-017): accept; picture 3 names `dev` where the scripts fix it, and earlier findings are answered; phone width of pictures 2 to 4 stays a note.
+- 2026-12-30, orchestrator: The six lines above are the writer's and the reviewer's own (five looks in all; the fifth: accept, for the whole of the four pages at 8bd298ab). Between the second look and the third the orchestrator moved the branch onto the audit's tip c138c026: 8a12bf05 became 015f6df9, and `git diff 8a12bf05 015f6df9` over the four pages prints nothing. Merged at 70b294e3: each of the four files is byte for byte the one of 8bd298ab (`cmp`); docs_check 83 documents, 0 missing paths, 0 stale commands; the four pictures were drawn once more from the merged pages and each drew. The reviewer's remark outside this ticket, that guide 14 still says the settings let the play line run unasked, was looked up: line 18 says so of the time 'until Dec 30', in the past, as TLS-115's builder wrote it; nothing to change. Kept as a note for DOC-018: pictures 2 to 4 need zoom on a phone. Next: QA reads the merged pages and looks at the pictures.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.

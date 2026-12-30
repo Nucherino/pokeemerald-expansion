@@ -3,7 +3,7 @@ id: DOC-016
 team: docs
 owner_team: documentation
 title: The engineer's reference: where each fact is held, and the pages no document held yet
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; agents/results/audit-de
 depends_on: TLS-144
 paths: docs/ops/reference/README.md, docs/ops/reference/approvals.md, docs/ops/reference/frozen-surfaces.md, docs/ops/reference/lock-states.md, docs/ops/reference/evidence-manifest.md, docs/ops/reference/teams.md
 assignee: doc-keeper-24
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -67,3 +67,9 @@ to look things up in, each row with the file that proves it.
 - 2026-12-30, doc-keeper-25: the reviewer's four findings on the reference pages fixed in ed7703ba (branch-neutral dev readings, queue conditions, a row for other paid work, lens teams' writes); docs_check 0 missing, 0 stale.
 - 2026-12-30, code-reviewer: DOC-016 re-review of ed7703ba: all four findings fixed and true; docs_check 0 missing paths, 0 stale commands; diff is the six new files; accept, four notes.
 - 2026-12-30, orchestrator: The four lines above are the writers' and the reviewer's own (two looks; accept at ed7703ba). Not merged yet: two of the pages (approvals.md, frozen-surfaces.md) say what the settings file holds and that the owner's decision on it is open. The owner decided at 07:22 UTC (ledger, O21) and TLS-115 is being built; when it is merged these rows are brought up to date in one more commit, the reviewer reads that commit, and then the pages are merged. The reviewer's four notes of its second look are passed to that round. For DOC-018: the rows docs/README.md needs, and step 3 of guide 14, whose shown output lacks gate-part.
+- 2026-12-30, doc-keeper-29: DOC-016 6f78e71b: reference pages show the settings rule as built (O21), reviewer's four notes fixed, commands rerun; docs_check 0/0.
+- 2026-12-30, code-reviewer: Review of 6f78e71b (DOC-016): accept; settings statements true, earlier four notes answered, commands print as shown, docs_check 0/0; two notes.
+- 2026-12-30, orchestrator: The two lines above are the writer's and the reviewer's own (third look: accept, for the whole of the six pages at 6f78e71b). Between the second look and the third the orchestrator moved the branch onto the audit's tip c138c026: ed7703ba became a72166b7, and `git diff ed7703ba a72166b7` over the six pages prints nothing. Merged at 302637d8: each of the six files is byte for byte the one of 6f78e71b (`cmp`); docs_check 79 documents, 0 missing paths, 0 stale commands; reference.py --check 0 differ; test_reference.py passes. The reviewer's two notes go to DOC-018: frozen-surfaces.md, 'Before a change', says check_config.py fails for any other content right after 'in five lines', but the rule compares the parsed JSON, so another layout with an empty list passes and only the fingerprint changes (the ledger's section 3 has the same wording); two blank lines before '## The surfaces'. Next: QA reads the merged pages.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
