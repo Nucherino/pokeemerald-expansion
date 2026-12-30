@@ -3,7 +3,7 @@ id: DOC-015
 team: docs
 owner_team: documentation
 title: How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "A r
 depends_on: -
 paths: docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md
 assignee: doc-keeper-6
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -59,3 +59,9 @@ fails; Blast radius; Rollback; Escalation).
 - 2026-12-30, orchestrator: Decision: the set's start page is written by DOC-018, after every page of the set is merged, because a link to a page that another ticket writes cannot be checked in this ticket's checkout. This ticket writes the three guides only (its paths say so now). A guide of another ticket is named by its number and title in plain words, without a link or a code span, and listed in the builder's report.
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-6' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: doc-keeper-6 (3e60383a): guides 13, 14 and 15 in docs/ops/how-to/. doc-keeper-12 (b19d713f): guide 13 also shows moved files and files turned into links.
+- 2026-12-30, code-reviewer: Review: FIX asked at 3e60383a (1 must-fix), then ACCEPT at b19d713f: 28 commands run again with no difference, 55 statements read against their source; guide 14 lists all seven things that are not a yes; no way of changing a frozen file is given.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).

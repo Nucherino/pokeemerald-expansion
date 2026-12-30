@@ -3,7 +3,7 @@ id: DOC-010
 team: docs
 owner_team: documentation
 title: Why the work is arranged this way: ten rules and the reason for each
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; the rules are stated in
 depends_on: -
 paths: docs/learn/explanation/
 assignee: doc-keeper-2
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -62,3 +62,9 @@ where it stops fitting. Every technical word is explained at first use.
 - 2026-12-30, orchestrator: Decision: 'can be found from docs/learn/README.md' is met by DOC-018, which writes that page after every page of the set is merged. This ticket's three pages carry the ten headings.
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-2' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: doc-keeper-2 (dfc5f088): three pages in docs/learn/explanation/ with the ten rules. doc-keeper-8 (0e3ffb89): the review's four findings fixed.
+- 2026-12-30, code-reviewer: Review: FIX asked at dfc5f088 (2 must-fix, 2 should-fix: players and the interviewer have no shell; an example about TLS-143 said more than its Log), then ACCEPT at 0e3ffb89: 75 statements read against their source, 22 links opened; two notes ('job' not explained on page 1, 'team' on page 2).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).

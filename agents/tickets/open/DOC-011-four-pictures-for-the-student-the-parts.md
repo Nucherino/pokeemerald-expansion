@@ -3,7 +3,7 @@ id: DOC-011
 team: docs
 owner_team: documentation
 title: Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; docs/team-setup.png sho
 depends_on: -
 paths: docs/learn/diagrams/
 assignee: doc-keeper-3
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -62,3 +62,9 @@ Four new pages, each with one Mermaid diagram (GitHub draws it), a paragraph on 
 - 2026-12-30, orchestrator: Decision: a page that another ticket writes is named in plain words, without a link or a code span (the documents' check fails a link whose target is not in this checkout), and listed in the builder's report; DOC-018 turns those into links.
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-3' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: doc-keeper-3 (7742d4d7): four pages with one picture each in docs/learn/diagrams/. doc-keeper-9 (47645ea3): the reviewer's eight findings fixed.
+- 2026-12-30, code-reviewer: Review: FIX asked at 7742d4d7 (3 must-fix, 5 should-fix: a second party's leave-out was missing from the safety picture, QA was drawn as the tool does not have it, loose emulators, exit code 76), then ACCEPT at 47645ea3: 4 pictures drawn and looked at, 65 arrows checked against their rows; two notes (one sentence on what 'locks.py run' prints is too wide: 'in the ordinary case'; labels are small on a phone).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).

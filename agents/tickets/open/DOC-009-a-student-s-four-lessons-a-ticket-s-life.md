@@ -3,7 +3,7 @@ id: DOC-009
 team: docs
 owner_team: documentation
 title: A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; docs/README.md lists no
 depends_on: -
 paths: docs/learn/tutorials/
 assignee: doc-keeper-1
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -75,3 +75,9 @@ the queue or a result; any that builds, plays the ROM or starts a player, a simu
 - 2026-12-30, orchestrator: Decision: the set's start page is written by DOC-018, after every page of the set is merged, because a link to a page that another ticket writes cannot be checked in this ticket's checkout. This ticket writes the four lessons only (its paths say so now). A page of another ticket is named in plain words, without a link or a code span, and listed in the builder's report.
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-1' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: doc-keeper-1 (ded99259): four lessons in docs/learn/tutorials/; every step run again, tree clean. doc-keeper-7 (3ecb77a3): the reviewer's five findings put right.
+- 2026-12-30, code-reviewer: Review: FIX asked at ded99259 (1 must-fix: a sentence said nobody can change a ticket's goal afterwards, which the tool does not enforce; 4 should-fix), then ACCEPT at 3ecb77a3: 34 commands run again with no difference, 70 statements read against their source, the 35 lines of the replay match; three notes (smoke called 'a quick test' beside the tier of that name; 'authorize' named without what must be true first; 'build' not explained in lessons 2 and 4).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as ac594dd1; in the main checkout the documents' check reads 52 documents with 0 missing paths and 0 stale commands. Not yet done, and DOC-018's: the reviewer's notes, and every shown output run again on the merged state (scripts changed after these pages' base: TLS-113, TLS-121, TLS-125).
