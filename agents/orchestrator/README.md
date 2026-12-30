@@ -8,10 +8,22 @@ what the queue holds and the owner approved, players included. The settings they
 `gate_parts.py collect` copies a failed part's record too, but no record that the gate could not count. It never
 deletes a file and never writes over one that differs.
 
+A later record of the same name (`NAME.part-K-of-N.run-2.json`, `build.run-2.json`) is read as the gate reads it, the
+highest number first: `publish` and `collect` take a part's, `plan` and `collect` read the newest build record, and
+`collect --round` prints the events of each job's last try. The gate gives its reasons as texts only, so `collect`
+sorts them by the wording of `pre_push.py`; `agents/orchestrator/tests/test_gate_parts.py` has a test
+that fails when that wording changes.
+
 A failed part is not run again on a check machine for the same merge commit. The orchestrator does one of two things:
 - it runs that one part on its own machine for the same commit, with no change of the queue: it takes the failed
-  record that `collect` copied, `agents/results/checks/COMMIT/NAME.part-K-of-N.json` (the output names it), out by
-  hand, then runs `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`;
+  record that `collect` copied out by hand, then runs
+  `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`. The file is the part's newest record,
+  the one the output names: `agents/results/checks/COMMIT/NAME.part-K-of-N.json`, or a numbered one
+  (`NAME.part-K-of-N.run-2.json` and so on). Taking it out makes the record before it, when one lies beside it, the
+  newest again: if that one is a pass the gate would count, it counts again at once, and when it is committed the
+  command answers `not run` and runs nothing. So the file is taken out only to run that part again, never to let an
+  older record count. Where the record before it passed, it is not taken out: commit the failed record, then run the
+  command, which writes the next number beside it;
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
   Before that it gives the queue the records of the old jobs, or their slots stay in use (`docs/WORKFLOWS.md`,
   "When the candidate is given up").

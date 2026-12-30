@@ -11,13 +11,17 @@ agents/orchestrator/CHECKER.md. Nothing here runs a check, starts a machine or a
 `plan` writes a file and nothing else: N jobs of the kind `gate-part`, for the pool slots S to S+N-1, each with the
 commit, the ROM, the one command that runs its part, a key and the owner's yes as it is given here (the script cannot
 know who said it). FOLDER is the checkout the commit was built in (default: this one): the ROM there must be the one
-that the build's record for the commit names, there. It refuses what would only fail on the machines: a check the
-change does not need, a set of parts the gate would not count, a commit that lacks sources the base has, a job the
+that the build's newest record for the commit names, there. It refuses what would only fail on the machines: a check
+the change does not need, a set of parts the gate would not count, a commit that lacks sources the base has, a job the
 queue of this checkout would not take. A job that the queue would take and hold is written, and the reason printed.
 
-`publish` puts the records of the job that ended last on this machine on the machine's own branch: the part's record
-and the job's record, in one commit whose parents are the checked commit and the branch's last commit. Only a branch
-named claude/check-slot-N is taken, N being the slot the job ran on: the commit would drop the work that another
+A record that the branch's history holds is never written over: a later one of the same name is NAME.run-2.json, then
+run-3 and so on. All three words read the highest number, by pre_push.py's own rule, of part records and of the
+build's record.
+
+`publish` puts the records of the job that ended last on this machine on the machine's own branch: the part's newest
+record and the job's record, in one commit whose parents are the checked commit and the branch's last commit. Only a
+branch named claude/check-slot-N is taken, N being the slot the job ran on: the commit would drop the work that another
 branch holds. The commit is
 built beside the checkout (an index of its own): HEAD, the index and the files stay as they are. It holds the
 checked commit's files, those two records and, when the branch already has records of other parts of the same
@@ -28,9 +32,9 @@ history and leave its tip. Run again, it says that the records are there already
 `collect` copies the part records of the commit that is checked out here from the fetched branches into this
 checkout, never over a file that differs, and says which parts are here and which are missing. Run the other checks
 here first: a part counts only on the ROM that the build's record here names. Before a record is copied the gate is
-asked about it alone: one that cannot count (another commit, ROM or share, or a passed one of another command) is
-not copied, and a line says why. (Of a failed record the gate does not compare the command, so it is copied.) With
---parts only records of that N are taken; without it all of them must be of one N. The record of a failed part is
+asked about it alone, beside the newest build record here: one that cannot count (another commit, ROM or share, or a
+passed one of another command) is not copied, and a line says why. (Of a failed record the gate does not compare the
+command, so it is copied.) With --parts only records of that N are taken; without it all of them must be of one N. The record of a failed part is
 copied, a true result; nothing here deletes a file or writes over one that differs. A failed part is not run again
 on a check machine for the same merge commit: the orchestrator takes that one file out by hand (the output names it)
 and runs the part on its own machine (pre_push.py --base BASE --only NAME --part K/N), or fixes the candidate: a new
@@ -40,10 +44,13 @@ counts is asked of the gate itself (pre_push.py, `gate`): it judges a commit tha
 the records that lie here now. With --round (after the push, because a commit that holds more than check records
 starts the checks anew; or when the candidate is given up, before it is left) it also copies the jobs' own records
 into the round's folder and prints the queue's events for them, only of the jobs that wrote a part record of this
-commit: a branch may still hold an earlier run's. After the push --base must be the commit the runs had; origin/dev,
+commit: a branch may still hold an earlier run's. The events are those of each job's last try: the queue gives a
+later try only after it has the earlier one's end. After the push --base must be the commit the runs had; origin/dev,
 the default, holds the change by then.
-Exit code 0: the gate counts the set (records that --parts leaves out do not matter). 1: it does not, or another
-record was not copied. 2: refused.
+The gate gives its reasons as texts, so `collect` sorts them by pre_push.py's wording (a test holds the two together).
+Exit code 0: the gate counts the set, and every record that is asked for was copied or is here already. A record that
+--parts leaves out is not copied either, and changes neither code. 1: the gate does not count the set, or a record that
+is asked for was not copied. 2: refused.
 """
 import argparse
 import json
@@ -65,7 +72,8 @@ REPO = Path(__file__).resolve().parents[2]
 KIND = "gate-part"
 COMMAND = re.compile(r"python3 agents/orchestrator/pre_push\.py --base ([0-9a-f]{40}) --only ([a-z][a-z0-9-]*) --part ([1-9][0-9]?)/([1-9][0-9]?)")
 JOBS = "agents/runs/jobs"  # where run_job.py writes the record of a job without a round
-PART_FILE = re.compile(r"[a-z][a-z0-9-]*\.part-[1-9][0-9]*-of-[1-9][0-9]*\.json")
+# a part's record; group 1 is its name without the number that a later record of it has (pre_push.py's own pattern)
+PART_FILE = re.compile(rf"([a-z][a-z0-9-]*\.part-[1-9][0-9]*-of-[1-9][0-9]*)(?:{pre_push.AGAIN})?\.json")
 BRANCH = re.compile(r"claude/check-slot-([1-9][0-9]?)")  # what publishing may write over: a branch that holds records only
 NOBODY = {f"GIT_{role}_{what}": "gate_parts" for role in ("AUTHOR", "COMMITTER") for what in ("NAME", "EMAIL")}  # for commits no branch holds
 JOB_FILE = re.compile(rf"{JOBS}/({scheduler.NAME})/(record-try[0-9]+\.json)")
@@ -105,6 +113,11 @@ def read(text: bytes | str) -> dict:
     except (ValueError, RecursionError):
         return {}
     return record if isinstance(record, dict) else {}
+
+
+def records_here(commit: str, stem: str) -> list[str]:
+    """The files of the records called `stem` in this checkout's folder, committed or not, the newest last."""
+    return pre_push.numbered([file.name for file in (REPO / pre_push.RECORDS / commit).glob("*.json")], stem)
 
 
 def part_of(record: dict) -> tuple[str, str, int, int] | None:
@@ -182,10 +195,10 @@ def plan(args) -> int:
     if not pre_push.same_parts(args.name, table, older):
         raise No(f"part records of {args.name} would not count: {base[:10]} does not name the same parts for it")
 
-    built, path = args.built.resolve(), f"{pre_push.RECORDS}/{commit}/build.json"
-    record = read((built / path).read_bytes()) if (built / path).is_file() else {}
+    built = args.built.resolve()
+    record = pre_push.newest_here(commit, "build", built)
     if record.get("state") != "passed" or record.get("check") != "build" or record.get("commit") != commit or pre_push.vouches(record, table["checks"]["build"]):
-        raise No(f"no passing build record for {commit[:10]} where it was built ({path}): run pre_push.py --only build there")
+        raise No(f"no passing build record for {commit[:10]} where it was built (the newest build record in {pre_push.RECORDS}/{commit}/): run pre_push.py --only build there")
     rom = pre_push.rom_sha1(built)
     if rom != record.get("rom_sha1") or not re.fullmatch(scheduler.SHA, rom):
         raise No(f"the ROM that is built there ({rom[:12]}) is not the one the build's record for {commit[:10]} names ({str(record.get('rom_sha1'))[:12]})")
@@ -245,10 +258,11 @@ def publish(args) -> int:
         raise No(f"the job {job['job']} ran on slot {job.get('slot')}, and {args.branch} is the branch of slot {slot[1]}")
     if not ancestor(str(job.get("commit")), commit):
         raise No(f"the job {job['job']} is of the commit {str(job.get('commit'))[:10]}, which {commit[:10]} does not contain")
-    folder = f"{pre_push.RECORDS}/{commit}"
-    path = f"{folder}/{name}.part-{k}-of-{n}.json"
-    if not (REPO / path).is_file():
-        raise No(f"the part has no record for {commit[:10]} ({path}): the check did not run to its end")
+    folder, stem = f"{pre_push.RECORDS}/{commit}", f"{name}.part-{k}-of-{n}"
+    written = records_here(commit, stem)
+    if not written:
+        raise No(f"the part has no record for {commit[:10]} ({folder}/{stem}.json): the check did not run to its end")
+    path = f"{folder}/{written[-1]}"
     part = read((REPO / path).read_bytes())
     if part.get("commit") != commit or part.get("check") != name or not isinstance(part.get("part"), dict) or (part["part"].get("k"), part["part"].get("n")) != (k, n):
         raise No(f"{path} names another commit, check or part than its own path")
@@ -294,6 +308,7 @@ def copied(path: str, content: bytes) -> str:
 
 def judged(name: str, base: str, probe: str) -> tuple[list[str], list[str]]:
     """What the gate says against the check, and against the rest, if this commit were pushed."""
+    # the gate gives texts only: here and in cannot_count they are sorted by pre_push.py's wording, which a test holds
     needs = pre_push.both(pre_push.changed(base, probe, REPO), pre_push.routing(REPO), pre_push.table_at(base, REPO))[0]
     if name not in needs:
         return [f"the change from {base[:10]} to here does not need {name}, so the gate does not ask for it"], []
@@ -307,10 +322,10 @@ def cannot_count(name: str, base: str, commit: str, file: str, content: bytes) -
     and the build's record from here, and nothing else. That the part failed is no reason: it is a result."""
     record, which = read(content), "{}/{}".format(*re.search(r"part-([0-9]+)-of-([0-9]+)", file).groups())
     folder = f"{pre_push.RECORDS}/{commit}"
-    build = REPO / folder / "build.json"
+    build = records_here(commit, "build")[-1:]
 
     def against(text: bytes) -> list[str]:
-        files = {f"{folder}/{file}": said_in("hash-object", "-w", "--stdin", text=text)} | ({f"{folder}/build.json": blob_of(build)} if build.is_file() else {})
+        files = {f"{folder}/{file}": said_in("hash-object", "-w", "--stdin", text=text)} | {f"{folder}/{one}": blob_of(REPO / folder / one) for one in build}
         problems = judged(name, base, commit_with(files, commit, [commit], "one part's record, for the gate to judge", **NOBODY))[0]
         return [one for one in problems if not one.startswith(f"{name}: part ") or one.startswith(f"{name}: part {which}: ")]  # the other parts are not there
 
@@ -338,7 +353,7 @@ def collect(args) -> int:
     commit, base = pre_push.covered(pre_push.head(REPO), REPO), commit_of(args.base)
     if not pre_push.routing(REPO)["checks"].get(args.name, {}).get("parts"):
         raise No(f"{args.name} is no check with `parts` in {pre_push.ROUTING}")
-    folder, faults, jobs = f"{pre_push.RECORDS}/{commit}", 0, {}
+    folder, faults, jobs, taken = f"{pre_push.RECORDS}/{commit}", 0, {}, set()
     refs = [(ref, listed(commit_of(ref), folder, JOBS)) for ref in args.refs]  # all of them, before anything is written
     of_check = {ref: [path for path in files if PART_FILE.fullmatch(path[len(folder) + 1:]) and path.startswith(f"{folder}/{args.name}.part-")] for ref, files in refs}
     size = lambda path: int(re.search(r"-of-([0-9]+)", path)[1])  # noqa: E731
@@ -361,9 +376,13 @@ def collect(args) -> int:
             what = copied(path, content)
             faults += what == "kept"
             print(f"{ref}: {file} ({read(content).get('state')}): " + ("NOT copied: a different file is here, and it stays" if what == "kept" else what))
-            if read((REPO / path).read_bytes()).get("state") == "failed":
-                print(f"  the part failed. Before its second try is collected, the orchestrator takes this file out by hand: {path}")
+            taken.add(file)
         jobs |= {path: one for path, one in jobs_on(files, commit, args.name).items() if args.parts in (None, (part_of(one[0]) or (0,))[-1])}
+    for file in sorted(taken):  # after every branch: a failed record that a later one stands beside is left where it is
+        if file == records_here(commit, PART_FILE.fullmatch(file)[1])[-1] and read((REPO / folder / file).read_bytes()).get("state") == "failed":
+            print(f"{file}: the part failed. Before its second try is collected, the orchestrator takes this file out by hand: {folder}/{file}")
+    tries = sorted(jobs, key=lambda path: int(re.search(r"/record-try([0-9]+)", path)[1]))
+    last = {JOB_FILE.fullmatch(path)[1]: path for path in tries}
     for path, (record, content) in sorted(jobs.items()):
         job, tried = JOB_FILE.fullmatch(path).groups()
         print(f"job {job}: {record.get('state')}, exit code {record.get('exit_code')}, {record.get('minutes')} minutes")
@@ -373,10 +392,12 @@ def collect(args) -> int:
                 faults += 1
                 print(f"  {kept}: NOT copied: a different file is here, and it stays")
                 continue
+            if path != last[job]:
+                continue  # an earlier try: the queue gave the later one only after it had this one's end
             event = "done" if record.get("state") == "done" else f"failed --reason {shlex.quote(str(record.get('state')))}"
             print(f"  python3 agents/orchestrator/scheduler.py event started --job {job} --at {shlex.quote(str(record.get('started')))}\n"
                   f"  python3 agents/orchestrator/scheduler.py event {event} --job {job} --at {shlex.quote(str(record.get('ended')))} --record {kept}")
-    here = [re.fullmatch(rf"{args.name}\.part-([0-9]+)-of-([0-9]+)\.json", file.name) for file in (REPO / folder).glob("*.json")]
+    here = [re.fullmatch(rf"{args.name}\.part-([0-9]+)-of-([0-9]+)(?:{pre_push.AGAIN})?\.json", file.name) for file in (REPO / folder).glob("*.json")]
     for n in sorted({int(one[2]) for one in here if one}):
         there = {int(one[1]) for one in here if one and int(one[2]) == n}
         gaps = [f"{k}/{n}" for k in range(1, n + 1) if k not in there]

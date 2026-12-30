@@ -487,6 +487,104 @@ class Parts(unittest.TestCase):
         self.tool("pre_push.py", "--base", base, "--without", "long")
         self.assertIn("the gate counts what is here", self.tool("gate_parts.py", "collect", "long", "--from", *self.fetched(), "--base", base))
 
+    # -- later records of the same name (NAME.run-2.json), and the gate's wording -----------------------------------
+    def test_a_machines_second_run_of_a_part_is_published_collected_and_counted(self) -> None:
+        settings = self.dev / "agents/config/resources.yaml"
+        made_up, found = re.subn(r"(?s)(\n  gate-part:\n.*?\n    retries: )0", r"\g<1>1", settings.read_text())  # the real kind has none
+        self.assertEqual(found, 1)
+        settings.write_text(made_up)
+        base = self.commit("a second try, made up", at=self.dev)
+        self.git("push", "-q", "origin", "dev", at=self.dev)
+        self.git("merge", "-q", "--ff-only", "dev")
+        made = self.candidate()
+        jobs = self.queued(made, base)
+        merge = self.merged()
+        checks = f"agents/results/checks/{merge}"
+        first, second = self.machine(1, merge, base), self.machine(2, merge, base)
+        self.tool("run_job.py", jobs[0]["id"], "--slot", "1", at=first, code=1, SAY_LONG_CODE="1")
+        self.published(1, first, jobs[0])
+        self.tool("run_job.py", jobs[1]["id"], "--slot", "2", at=second)
+        self.published(2, second, jobs[1])
+        self.tool("pre_push.py", "--base", base, "--without", "long")
+        self.tool("gate_parts.py", "collect", "long", "--from", *self.fetched(), "--base", base, code=1)
+        records = self.commit("the records, with the failed part's")
+        self.git("push", "-q", "origin", "claude/candidate")
+        self.tool("scheduler.py", "event", "failed", "--job", jobs[0]["id"], "--session-ended", at=self.dev)
+        self.assertIn("START: slot 1 takes " + jobs[0]["id"], self.tool("scheduler.py", "plan", at=self.dev))
+        self.commit("the second try", at=self.dev)
+        self.git("push", "-q", "origin", "dev", at=self.dev)
+
+        first = self.machine(1, records, base)  # the failed record is committed here, so the run writes run-2 beside it
+        self.tool("run_job.py", jobs[0]["id"], "--slot", "1", at=first)
+        self.assertIn("long part 1/2 passed; published on claude/check-slot-1 as ", self.published(1, first, jobs[0]))
+        refs = self.fetched()
+        self.assertEqual([name for name in self.git("ls-tree", "--name-only", refs[0], f"{checks}/").splitlines()],
+                         [f"{checks}/long.part-1-of-2.json", f"{checks}/long.part-1-of-2.run-2.json"])
+        said = self.tool("gate_parts.py", "collect", "long", "--from", *refs, "--base", base, "--round", "again")
+        self.assertIn(f"{refs[0]}: long.part-1-of-2.run-2.json (passed): copied", said)
+        self.assertIn("parts here: 1/2, 2/2; missing: none", said)
+        self.assertIn("the gate counts what is here", said)
+        self.assertNotIn("takes this file out by hand", said)  # the failed record has a later one beside it
+        # the events of the try that is collected, not of the one before it, which the queue has already
+        rounds = self.dev / "agents/results/rounds"
+        rounds.mkdir(parents=True)
+        shutil.move(self.here / "agents/results/rounds/again", rounds)
+        events = [line.split()[2:] for line in said.splitlines() if line.startswith("  python3 agents/orchestrator/scheduler.py event ")]
+        self.assertEqual([words[words.index("--job") + 1] for words in events], [jobs[0]["id"]] * 2 + [jobs[1]["id"]] * 2, said)
+        self.assertIn("record-try2.json", " ".join(events[1]))
+        for words in events:
+            self.tool("scheduler.py", *words, at=self.dev)
+        self.assertIn("2 done", self.tool("scheduler.py", "status", at=self.dev))
+
+    def test_the_newest_build_record_names_the_rom_for_plan_and_collect(self) -> None:
+        def built_twice(commit: str) -> None:
+            """A build that fails, its record committed, then one that passes: build.run-2.json."""
+            self.tool("pre_push.py", "--base", self.start, "--only", "build", code=1, SAY_BUILD_CODE="1")
+            self.commit("the failed build's record")
+            self.tool("pre_push.py", "--base", self.start, "--only", "build")
+            self.assertTrue((self.here / f"agents/results/checks/{commit}/build.run-2.json").is_file())
+
+        self.write("src/game.txt", "two\n")
+        made = self.commit("the change")
+        built_twice(made)
+        self.commit("the second build's record")
+        jobs = self.queued(made, self.start)
+        rom = hashlib.sha1((self.here / "app/pokeemerald.gba").read_bytes()).hexdigest()
+        self.assertEqual([job["rom_sha1"] for job in jobs], [rom, rom])
+        merge = self.merged()
+        for slot, job in enumerate(jobs, 1):
+            at = self.machine(slot, merge, self.start)
+            self.tool("run_job.py", job["id"], "--slot", str(slot), at=at)
+            self.published(slot, at, job)
+        built_twice(merge)
+        said = self.tool("gate_parts.py", "collect", "long", "--from", *self.fetched(), "--base", self.start)
+        self.assertNotIn("NOT copied", said)
+        self.assertIn("the gate counts what is here", said)
+
+    def test_collect_sorts_the_gates_reasons_by_the_wording_pre_push_has(self) -> None:
+        """The gate gives texts only. A change of their wording in pre_push.py fails here: gate_parts.py sorts by
+        "NAME: part K/N: ", "STATE: WHY", "it played a ROM", "CHECK: " and "guard "."""
+        guard = 'guards:\n  - name: stand-in\n    paths: ["tests/**", "src/**"]\n    why: "made up"\n'
+        self.write("agents/config/test-routing.yaml", TABLE + guard)  # so the change asks for a second party's word too
+        base, merge, jobs = self.ready()
+        at = self.machine(1, merge, base)
+        self.tool("run_job.py", jobs[0]["id"], "--slot", "1", at=at, code=1, SAY_LONG_CODE="1")
+        self.published(1, at, jobs[0])
+        (ref,) = self.fetched()
+        self.tool("pre_push.py", "--base", base, "--only", "build")
+        build = self.here / f"agents/results/checks/{merge}/build.json"
+        kept = build.read_text()
+        build.write_text(json.dumps({**json.loads(kept), "rom_sha1": "0" * 40}))
+        said = self.tool("gate_parts.py", "collect", "long", "--from", ref, "--base", base, code=1)
+        self.assertIn(f"{ref}: long.part-1-of-2.json: NOT copied: it cannot count: long: part 1/2: it played a ROM", said)
+        self.assertNotIn("part 2/2: no record", said.split("parts here")[0].split("the gate")[0])  # the other part is no reason
+        build.write_text(kept)
+        said = self.tool("gate_parts.py", "collect", "long", "--from", ref, "--base", base, code=1)
+        self.assertIn(f"{ref}: long.part-1-of-2.json (failed): copied", said)  # that it failed is a result, no reason
+        against = [line for line in said.splitlines() if line.startswith("the gate: ")]
+        self.assertEqual([line.split(": ")[1:3] for line in against], [["long", "part 1/2"], ["long", "part 2/2"]], said)
+        self.assertRegex(said, r"(?m)^the gate still asks for other things \(2\): lint: no record.*; guard stand-in: ")
+
     # -- the order of events, agents/results/audit-dec30/plan.md, section 3 ----------------------------------------
     def test_the_order_of_events_twice_on_the_same_two_machines(self) -> None:
         self.git("config", "core.hooksPath", ".githooks")
