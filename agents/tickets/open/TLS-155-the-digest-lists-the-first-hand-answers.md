@@ -3,7 +3,7 @@ id: TLS-155
 team: tools
 owner_team: player-experience
 title: The digest lists the first-hand answers
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: agents/results/audit-dec30/audit/leads.json, player-experience: PLA-F4 (confirmed), PLA-O1 (partly) and the verifier's missed point on TLS-078
 depends_on: TLS-134
 paths: agents/orchestrator/digest.py, agents/orchestrator/tests/test_digest.py
-assignee: -
+assignee: coder-75
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_digest.py; python3 agents/orchestrator/digest.py r4 --check
 tokens: 0
@@ -44,3 +44,6 @@ count, in a new file for new rounds; round 4's stored files are not changed.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-134' (it was '-').
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
+- 2026-12-30, orchestrator: For the second line of 'Accepted when', which is the orchestrator's to write: the place where TLS-078's fix (the interviewer no longer asks what a player cannot have seen) is measured is the first round that is interviewed after it, by the share of second-hand answers this ticket's new file gives for that round, against round 4's stored answers (the audit's finding PLA-F4 in `agents/results/audit-dec30/audit/leads.json`). No such round has been run; a round starts only on the owner's word.
+- 2026-12-30, orchestrator: assignee set to 'coder-75' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

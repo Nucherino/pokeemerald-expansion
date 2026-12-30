@@ -3,7 +3,7 @@ id: TLS-176
 team: tools
 owner_team: engineering
 title: The gate's line about the hook holds in three more cases
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews and
 evidence: the review and QA of TLS-116 (the ticket's Log, Dec 30): without `git` on the path a run exited 2 before the change and exits 1 now, with a `FileNotFoundError` from the `finally` block; `core.hooksPath` written as an absolute path, as `.githooks/` or as `./.githooks` reads as not installed; a `--list` that is refused prints no line about the hook
 depends_on: -
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
-assignee: -
+assignee: coder-71
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -47,3 +47,5 @@ printed whenever the script ends.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-n.md.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: assignee set to 'coder-71' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
