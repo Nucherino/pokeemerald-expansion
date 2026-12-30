@@ -3,7 +3,7 @@ id: DOC-027
 team: docs
 owner_team: documentation
 title: The reviewer's role file names the verdicts the ticket tool takes
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -41,6 +41,7 @@ a script writes) is named without making the verdict `fix`.
 - `python3 agents/orchestrator/check_config.py` prints three lines that end `0 faults`.
 
 ## Decided
+2026-12-30: complete. the reviewer accepted the text at 94d37a2b after one fix round, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own
 
 
 ## Log
@@ -54,3 +55,6 @@ a script writes) is named without making the verdict `fix`.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 96c06d895f2ec18a923df5ffa3a718bcf04080e3: QA of DOC-027 at 96c06d89: ready; both role files name exactly the words `ticket.py log --help` lists, their heads are unchanged, the settings check prints three lines with 0 faults, and no other document tells anyone to use another verdict word.
+- 2026-12-30, orchestrator: The line above is QA's own; its checkout was at 5398c3e1. Its note (the reviewer's file does not say which verdict a change outside the ticket's paths gets) is filed as a small ticket of its own.
+- 2026-12-30, orchestrator: review to complete. the reviewer accepted the text at 94d37a2b after one fix round, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own

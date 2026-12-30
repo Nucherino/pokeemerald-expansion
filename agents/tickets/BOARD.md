@@ -2,16 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-137](open/TLS-137-a-job-for-players-or-the-simulator-names.md) | tools | engineering | A job for players or the simulator names a commit that dev holds | normal | 1 | small |  | coder-78 | code-reviewer |
-| [DOC-027](open/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
-| [DOC-028](open/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |
-| [TLS-165](open/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  | coder-79 | code-reviewer |
-| [TLS-182](open/TLS-182-after-a-withdrawal-the-queue-takes-new-j.md) | tools | engineering | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | low | 1 | small |  | coder-69 | code-reviewer |
-
 ## Implementing (10)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -79,5 +69,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 304, in [CLOSED.md](CLOSED.md)
+- Complete: 309, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

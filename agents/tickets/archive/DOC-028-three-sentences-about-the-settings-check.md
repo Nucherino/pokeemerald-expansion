@@ -3,7 +3,7 @@ id: DOC-028
 team: docs
 owner_team: documentation
 title: Three sentences about the settings check say what the check does
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -39,6 +39,7 @@ A reader who runs the check sees what the page shows, and knows which folders th
 - `python3 tests/docs_check.py` finds nothing.
 
 ## Decided
+2026-12-30: complete. the reviewer accepted the text at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own
 
 
 ## Log
@@ -52,3 +53,6 @@ A reader who runs the check sees what the page shows, and knows which folders th
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit d2571acdd932e9f1cce217623fef8831e0040a72: QA of DOC-028 at d2571acd: ready; the two pages' second and third lines match the script's output exactly, and made-up model settings are missed only under the folders the guide names (`app/` except `dev_scripts`, `tests/`, the orchestrator's tests, the script itself).
+- 2026-12-30, orchestrator: The line above is QA's own; its checkout was at 5398c3e1. Its note is passed to TLS-188, which changes the same sentence next: 'it does not read tests/' is true of the search for models and efforts only; the same script's search for the retired model table does read tests/.
+- 2026-12-30, orchestrator: review to complete. the reviewer accepted the text at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own

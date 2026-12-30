@@ -3,7 +3,7 @@ id: TLS-165
 team: tools
 owner_team: engineering
 title: The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -40,6 +40,7 @@ today passes.
   repository as before.
 
 ## Decided
+2026-12-30: complete. the reviewer accepted the code at 96f2765b and the documents at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own
 
 
 ## Log
@@ -69,3 +70,6 @@ today passes.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 0a81a9fc39d674db030c96ad270b11791ce57cc7: QA of TLS-165 at 0a81a9fc: ready; in made-up clones the advised fetch works in a one-branch clone once a bad ref file is deleted, seven new tests fail on the old script, tools check 113 OK, evidence check 0 changed or missing; a bad packed-refs line still needs a hand edit (TLS-183).
+- 2026-12-30, orchestrator: The line above is QA's own; its checkout was at 5398c3e1. Its notes on the advice lines are passed to TLS-183: a one-branch clone after `git fetch --refetch origin` still says 'not run'; `git update-ref -d` refuses a broken loose ref, so the file is deleted by hand; and a tag or branch that is only named like origin/dev now ends 0 (the gate still judges such a run failed, GitHub's check reads the exit code alone). QA's sentence for the guard check-scripts names that one loosening; it is kept for the third landing's reader.
+- 2026-12-30, orchestrator: review to complete. the reviewer accepted the code at 96f2765b and the documents at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own

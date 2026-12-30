@@ -3,7 +3,7 @@ id: TLS-137
 team: tools
 owner_team: engineering
 title: A job for players or the simulator names a commit that dev holds
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -37,6 +37,7 @@ refuses a job whose commit is not in `dev`'s history when its kind says `on dev`
 - A test for each kind of setting, with a made-up repository.
 
 ## Decided
+2026-12-30: complete. the reviewer accepted the code at 6ddd8e8d and the documents at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own
 
 
 ## Log
@@ -65,3 +66,6 @@ refuses a job whose commit is not in `dev`'s history when its kind says `on dev`
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 3ea38f80c51fbe9873e6997ee2f4f5bd5b97759f: QA of TLS-137 at 3ea38f80: ready; run at 5398c3e1, the claimed checks hold and test_run_job is 23 OK; the settings must reach dev one landing before the rule, or gate-part machines refuse; a commit cut before the rule brings its own old run_job.py and is not held to it.
+- 2026-12-30, orchestrator: The line above is QA's own; its checkout was at 5398c3e1, which is 3ea38f80 and one commit of tickets. Its two points are kept: the order for the next landing stands in docs/HANDOFF.md under 'Next' (the `commit:` lines reach dev one landing before a slot runs the rule, or that landing's story check runs on this machine), and the limit it found (a commit cut before the rule runs its own older run_job.py on a slot, and the queue gives a START before the machine refuses) is filed as a ticket of its own. QA also gave sentences for the guards gate-inputs and test-folders; they are kept for the third landing's reader.
+- 2026-12-30, orchestrator: review to complete. the reviewer accepted the code at 6ddd8e8d and the documents at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own

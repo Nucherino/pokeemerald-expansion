@@ -3,7 +3,7 @@ id: TLS-182
 team: tools
 owner_team: engineering
 title: After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -57,6 +57,7 @@ the caller says that it does not.
   `docs/ops/reference/lock-states.md`) say the same as the script.
 
 ## Decided
+2026-12-30: complete. the reviewer accepted the code at 7e884712 and the documents at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own
 
 
 ## Log
@@ -74,3 +75,6 @@ the caller says that it does not.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 07ff329a5dd98285532364069137f8c192346903: QA of TLS-182 at 07ff329a: ready; on made-up queues nothing the old script refused in `event` is accepted now, `add` works after every withdrawal tried, the four new tests fail on the old script, and the 68 scheduler tests pass.
+- 2026-12-30, orchestrator: The line above is QA's own; its checkout was at 5398c3e1, it used made-up queues only and did not touch the real queue.json. Its two notes are behaviour from before this change and are passed to TLS-149: a `failed` reason with a line break is stored and printed over two lines, and a history that is not a list ends `event started`, `done` and `failed` in a traceback (nothing is written).
+- 2026-12-30, orchestrator: review to complete. the reviewer accepted the code at 7e884712 and the documents at 94d37a2b, the merged tree equals the reviewed one, and QA found it ready at the merged commit in a checkout of its own
