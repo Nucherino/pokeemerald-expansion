@@ -1,5 +1,6 @@
 """check_config.py on made-up role files and settings and on this repository's own:
 python3 -m unittest discover -s agents/orchestrator/tests"""
+import importlib.util
 import json
 import shutil
 import subprocess
@@ -671,6 +672,210 @@ class ModuleNames(unittest.TestCase):
         self.assertEqual((done.returncode, done.stderr), (1, ""), done.stdout)
         named = sorted(line.split(": ")[0] for line in done.stdout.splitlines()[:-1])
         self.assertEqual(named, sorted(f"agents/orchestrator/{name}.py" for name in sys.stdlib_module_names))
+
+
+class AnotherWay(unittest.TestCase):
+    """The four ways past the rule `unasked` (TLS-193): made-up folders and checkouts."""
+    setUp, write, git, faults, one = Carried.setUp, Carried.write, Carried.git, Carried.faults, Carried.one
+    ROLE, COMMAND = ".claude/agents/made-up.md", ".claude/commands/made-up.md"
+
+    def link(self, name: str, target: str) -> None:
+        (self.root / name).parent.mkdir(parents=True, exist_ok=True)
+        (self.root / name).symlink_to(target)
+
+    def named(self) -> list[str]:
+        """The files of the faults that say a link is there."""
+        return [fault.split(": ")[0] for fault in self.faults() if ": it is a link: " in fault]
+
+    def test_a_tracked_link_in_a_claude_folder(self) -> None:
+        """In place of .claude, of a folder below it or of a role file, further down and in any case; where it leads
+        does not matter."""
+        self.git("init", "-q")
+        self.write("cfg/notes.md", "A note.\n")
+        for name, target in ((".claude/more", "../cfg"), (".claude/agents", "../cfg"), ("app/.claude", "../cfg"),
+                             ("app/.claude/agents", "../../cfg"), ("docs/.Claude", "../cfg"), (self.ROLE, "../../cfg/notes.md"),
+                             (self.ROLE, "nowhere.md"), (".claude/commands/x.md", "x.md")):
+            with self.subTest(name=name, target=target):
+                self.link(name, target)
+                self.git("add", "-A", "-f")
+                self.assertEqual(self.named(), [name])
+                (self.root / name).unlink()
+                self.git("add", "-A", "-f")
+        self.assertEqual(self.faults(), [])
+
+    def test_a_tracked_link_in_place_of_the_root_folder(self) -> None:
+        self.git("init", "-q")
+        (self.root / ".claude").rename(self.root / "cfg")
+        self.write("cfg/settings.local.json", '{"permissions": {"allow": ["Bash"]}}')
+        self.link(".claude", "cfg")
+        self.git("add", "-A", "-f")
+        self.assertEqual(self.named(), [".claude"])
+
+    def test_a_link_the_disk_holds_as_a_plain_file(self) -> None:
+        """As on a disk without links: the mode the index holds is what counts."""
+        self.git("init", "-q")
+        self.link("app/.claude", "../cfg")
+        self.git("add", "-A")
+        (self.root / "app/.claude").unlink()
+        self.write("app/.claude", "../cfg")
+        self.assertEqual(self.named(), ["app/.claude"])
+
+    def test_a_link_in_a_folder_that_is_no_checkout(self) -> None:
+        self.link("app/.claude/agents", "nowhere")
+        self.assertEqual(self.named(), ["app/.claude/agents"])
+
+    def test_a_link_that_is_not_of_a_claude_folder(self) -> None:
+        self.git("init", "-q")
+        self.link("app/claude", "nowhere")
+        self.link("a.claude", "nowhere")
+        self.git("add", "-A")
+        self.assertEqual(self.faults(), [])
+
+    def test_a_role_link_that_leads_nowhere_ends_in_no_traceback(self) -> None:
+        self.link(self.ROLE, "nowhere.md")
+        done = run(self.root)
+        self.assertEqual((done.returncode, done.stderr), (1, ""), done.stdout)
+        self.assertIn(f"{self.ROLE} cannot be read", done.stdout)
+        self.assertIn(f"{self.ROLE}: it is a link", done.stdout)
+
+    def test_hooks_in_a_role_files_head(self) -> None:
+        for said in ("hooks:\n  Stop: []", "hooks: {}", "hooks:", '"hooks": []', "'hooks' : x", "hooks :\n  - x",
+                     "? hooks\n: x", "? >-\n  hooks\n: x", "!!str hooks: x", "x: &k hooks\n? *k\n: y", "a: {hooks}",
+                     "a: &a\n  hooks: x\n<<: *a"):
+            self.one(self.ROLE, f"---\nname: made-up\n{said}\n---\nA job.\n", "names hooks")
+        for file in (".claude/agents/more/made-up.md", "app/.claude/agents/made-up.md"):
+            self.one(file, "---\nhooks: {}\n---\n", "names hooks")
+
+    def test_a_role_file_that_only_speaks_of_hooks(self) -> None:
+        self.one(self.ROLE, "---\nname: made-up\ndescription: writes git hooks and tests them, R&D hooks && hooks\n---\nhooks: none.\n")
+
+    def test_allowed_tools_in_a_command_or_a_skill_file(self) -> None:
+        for file in (self.COMMAND, ".claude/skills/x/SKILL.md", "app/.claude/commands/team/x.md", ".Claude/Skills/x/SKILL.md"):
+            for said in ("allowed-tools: Bash", '"allowed-tools": [Bash]', "Allowed_Tools: Bash", '"allowed\\x2dtools": Bash',
+                         '? "allowed-\\\n  tools"\n: Bash'):
+                self.one(file, f"---\n{said}\n---\nDo it.\n", "may not allow tools")
+        self.one(self.COMMAND, "---\ndescription: x\n---\nThe key allowed-tools is not set here.\n")
+        self.one("docs/commands/x.md", "---\nallowed-tools: Bash\n---\n")
+
+    def test_in_a_checkout_an_allowed_tools_line_of_a_tracked_file(self) -> None:
+        self.git("init", "-q")
+        self.write("app/.claude/commands/x.md", "---\nallowed-tools: Bash\n---\n")
+        self.assertEqual(self.faults(), [])
+        self.git("add", "-f", "app/.claude/commands/x.md")
+        self.assertEqual([fault.split(": ")[0] for fault in self.faults()], ["app/.claude/commands/x.md"])
+
+    def test_a_permission_mode_written_another_way(self) -> None:
+        """With escapes, folded over two lines, or with another line break of YAML's."""
+        for said in ('"permission\\x4dode": auto', '"permission\\u004dode": auto', '"permission\\U0000004Dode": auto',
+                     '? "permission\\\n  Mode"\n: auto', "a: b\u2028permissionMode: auto"):
+            self.one(self.ROLE, f"---\nname: made-up\n{said}\n---\nA job.\n", "permissionMode" if "\u2028" not in said else "permission")
+
+    def test_hooks_written_another_way(self) -> None:
+        for said in ('"ho\\x6fks": {}', '? "hoo\\\n  ks"\n: {}', '"\\u0068ooks": {}'):
+            self.one(self.ROLE, f"---\nname: made-up\n{said}\n---\nA job.\n", "names hooks")
+
+    def test_a_binary_text_in_a_head(self) -> None:
+        """It spells a key in letters no search finds."""
+        self.write(self.ROLE, "---\n? !!binary aG9va3M=\n: {}\n---\n")
+        self.assertTrue(any("!!binary" in fault for fault in self.faults()))
+
+    @unittest.skipUnless(importlib.util.find_spec("yaml"), "PyYAML is not installed")
+    def test_a_head_that_is_not_yaml(self) -> None:
+        for file, content, what in ((self.ROLE, "---\nname: [made-up\n---\n", "its header cannot be read as YAML"),
+                                    (self.COMMAND, "---\nhint: [a] [b]\n---\n", "its head cannot be read as YAML"),
+                                    (self.ROLE, "---\n" + "a: " + "[" * 2000 + "\n---\n", "its header cannot be read as YAML")):
+            self.one(file, content, what)
+
+    def test_without_the_yaml_package(self) -> None:
+        """The script's own reader alone: -S leaves installed packages off the path."""
+        for said, word in (('"permission\\x4dode": auto', "permissionMode"), ('? "hoo\\\n  ks"\n: {}', "names hooks"),
+                           ("x: &k hooks\n? *k\n: y", "names hooks")):
+            with self.subTest(said):
+                self.write(self.ROLE, f"---\nname: made-up\n{said}\n---\n")
+                done = subprocess.run([sys.executable, "-S", SCRIPT, self.root, "--only", "unasked"], capture_output=True, text=True)
+                self.assertEqual((done.returncode, done.stderr), (1, ""), done.stdout)
+                self.assertIn(word, done.stdout)
+                self.assertIn("PyYAML not being installed", done.stdout)
+
+    def test_git_ignores_the_local_settings_in_every_folder(self) -> None:
+        """This repository's own .gitignore, alone: no list of the machine's is read."""
+        shutil.copy(REPO / ".gitignore", self.root / ".gitignore")
+        self.git("init", "-q", "--template=")
+        for folder in ("", "app/", "a/b/c/"):
+            with self.subTest(folder):
+                self.git("-c", "core.excludesFile=" + str(self.root / "none"), "-c", "core.ignoreCase=false",
+                         "check-ignore", "-q", folder + ".claude/settings.local.json")
+
+
+class HeadsAnotherWay(unittest.TestCase):
+    """The rule `seats` on a key written another way (TLS-193): the copy of this repository's files that Seats makes."""
+    FILES, setUp, write = Seats.FILES, Seats.setUp, Elsewhere.write
+
+    def test_a_model_or_an_effort_written_another_way(self) -> None:
+        """In the head of a command or skill file, where the rule `seats` reads them."""
+        for said, key in (('"mod\\x65l": opus', "model"), ('? "mo\\\n  del"\n: opus', "model"), ("? effort\n: max", "effort"),
+                          ("!!str model: opus", "model"), ("&a effort: max", "effort")):
+            with self.subTest(said):
+                self.write(AnotherWay.COMMAND, f"---\n{said}\n---\n")
+                done = run(self.root, "--only", "seats")
+                self.assertIn(f"{AnotherWay.COMMAND}: its head names {key}", done.stdout, done.stderr)
+
+
+class RoleKeys(unittest.TestCase):
+    """The keys of a role file's head that are compared, written so that YAML's reader takes another value than the line
+    the script's own reader finds (TLS-193): the copy of this repository's files that Seats makes."""
+    FILES, setUp, ROLE = Seats.FILES, Seats.setUp, ".claude/agents/coder.md"
+
+    def faults(self, rule: str, added: str = "", quoted: str = "", bare: bool = False) -> str:
+        """What the rule says of the coder's role file with these lines at the end of its head, after a line that is
+        not compared, so that the script's reader joins them to no compared one. With `quoted`, the head's own line of
+        that key moves into a text quoted over several lines. bare: without installed packages."""
+        path = self.root / self.ROLE
+        before = path.read_text()
+        head, body = before.removeprefix("---\n").split("\n---\n", 1)
+        if quoted:
+            lines = head.split("\n")
+            line = lines.pop(next(at for at, line in enumerate(lines) if line.startswith(quoted + ":")))
+            head = "\n".join(['note: "a', line, 'z: b"', *lines])
+        path.write_text(f"---\n{head}\ncolor: red\n{added}\n---\n{body}")
+        done = subprocess.run([sys.executable, *(["-S"] if bare else []), SCRIPT, self.root, "--only", rule],
+                              capture_output=True, text=True)
+        path.write_text(before)
+        self.assertEqual(done.stderr, "")
+        return "".join(line + "\n" for line in done.stdout.splitlines() if line.startswith(self.ROLE))
+
+    def test_a_compared_key_written_another_way(self) -> None:
+        for rule, key, added in (("seats", "model", '"model": opus'), ("seats", "model", '"mod\\x65l": opus'),
+                                 ("seats", "effort", '? "eff\\\n  ort"\n: max'), ("seats", "name", "'name' : x"),
+                                 ("seats", "maxTurns", "!!str maxTurns: 900"), ("seats", "model", "x: &a\n  model: opus\n<<: *a"),
+                                 ("session_tools", "disallowedTools", '"disallowedTools": []'),
+                                 ("session_tools", "tools", '"to\\x6fls": [CronCreate]')):
+            for bare in (False, True):
+                with self.subTest(added=added, bare=bare):
+                    self.assertIn(f"its header writes {key} another way", self.faults(rule, added, bare=bare))
+
+    def test_the_compared_line_inside_a_quoted_text(self) -> None:
+        for bare in (False, True):
+            with self.subTest(bare=bare):
+                said = self.faults("seats", '"model": opus', quoted="model", bare=bare)
+                self.assertIn("its header writes model another way", said)
+
+    @unittest.skipUnless(importlib.util.find_spec("yaml"), "PyYAML is not installed")
+    def test_what_only_yaml_reads(self) -> None:
+        """The line is there for the script's reader and no key for YAML's; or YAML's reader cannot build the head."""
+        for field, key in (("name", "name"), ("model", "model"), ("effort", "effort"), ("maxTurns", "maxTurns")):
+            with self.subTest(key):
+                self.assertIn(f"{key} is None to YAML's reader", self.faults("seats", quoted=field))
+        self.assertIn("disallowedTools lacks mcp__claude-code-remote", self.faults("session_tools", quoted="disallowedTools"))
+        self.assertIn("tools names CronCreate", self.faults("session_tools", "x: &n tools\n*n : [CronCreate]"))
+        for rule in ("seats", "session_tools"):
+            self.assertIn("its header cannot be read as YAML", self.faults(rule, "x: !made-up y"))
+
+    def test_a_role_head_as_it_is(self) -> None:
+        for rule in ("seats", "session_tools"):
+            for bare in (False, True):
+                with self.subTest(rule=rule, bare=bare):
+                    self.assertEqual(self.faults(rule, bare=bare), "")
 
 
 if __name__ == "__main__":

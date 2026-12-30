@@ -44,18 +44,23 @@ below says the same. A role file has one model and one effort: it carries the se
 where a seat's own differs the orchestrator gives the seat's model and effort at each start. `check_config.py`
 fails when a role file, a seat's launcher or a table here says something else, when a seat has no role file and is
 not one of those listed without, when a launcher sets a model or an effort in a second way (in a Python launcher a flag
-named once more, even in a comment, counts; an unquoted flag and its value inside a command written as one string can
-take the place of the one in `playthrough.py`'s usage line and is not seen), or when one of the project's two settings
-files, the head of a command's or a skill's file under `.claude/`, or another tracked script sets a model or an effort.
+named once more, even in a comment, counts; an unquoted flag and its value inside a command written as one string
+can take the place of the one in `playthrough.py`'s usage line and is not seen, nor are some other forms that the
+script's first lines name), or when one of the project's two settings files, the head of a command's or a skill's
+file under `.claude/`, or another tracked script sets a model or an effort.
 In a script it finds the client's variables for them, and the flags (`--model`, `--fallback-model`, `--effort`, `-m`)
 only where the script names the program as `claude`. That search of scripts does not read the game under `app/`
 (`app/dev_scripts/` it does), `tests/`, `agents/orchestrator/tests/` or `check_config.py` itself; the search for the
 retired model table's names does read `tests/`. The search of scripts does not find a flag put together at run time
 or handed to another script that passes it on, or `-m` before a word that is neither a model's name nor a
 variable named for one.
-The search of heads does not find a key written with YAML escapes or with a tag, an anchor or `?` before it, a head
-that does not start on the first line, a file in UTF-16, or what is behind a link to a folder inside `commands/` or
-`skills/` (or behind any such link in a `.claude/` further down than the root's). Nor does the check see a model typed
+It also fails when a role file in `.claude/agents/` writes one of the keys it compares (`name`, `model`, `effort`,
+`maxTurns`, `disallowedTools`, `tools`) other than on a line that starts with it, or when YAML's reader, where the
+PyYAML package is installed, cannot read that head or takes from it a value that does not pass.
+The search of heads does not find a head that does not start on the first line, a file in UTF-16, or what is behind
+a link (a tracked link in or in place of a `.claude/` folder is a fault of its own). It finds a key written with
+YAML escapes, a tag, an anchor or `?`; without the PyYAML package, some rarer forms that only YAML's reader knows
+are not found. Nor does the check see a model typed
 on a command line, put into a job, given at an agent's start or held in a user's own settings, commands or skills.
 `playthrough.py` run by hand keeps a default of its own (Sonnet at low effort); rounds are started through
 `batch.sh`. Claude Code reads the role files when a

@@ -24,7 +24,7 @@ the orchestrator.
 | Players through `fleet.sh play` | owner, each job; spending approval too | `agents/orchestrator/authorized_jobs.json` on `dev` | `agents/orchestrator/job_auth.py`, `authorized` |
 | Players by hand (`batch.sh`, `playthrough.py`) | owner | nowhere | no script ([the unsafe paths](unsafe-paths.md), path 2) |
 | Change a seat's model or effort | owner | `agents/config/models.yaml` | `check_config.py` checks that files agree and that no project settings file, no head of a command or skill file under `.claude/` and no other tracked script it reads sets one, not the yes |
-| Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`, for a tracked second settings file and for a role file that names a permission mode; it does not check the yes |
+| Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`, and for the faults beside it that [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change", lists; it does not check the yes |
 | Give `fleet.sh play` a rule in `.claude/settings.json` | owner | none: O21 added none | `check_config.py`, rule `unasked`: a rule there is a fault |
 | Change a frozen surface | owner | ledger, section 4 (O14: one kind of fix) | no script checks the yes; [Frozen surfaces](frozen-surfaces.md) |
 | Turn GitHub's checks on, change branch protection | owner | ledger, section 4 (O3, O20) | no script |
@@ -55,7 +55,7 @@ python3 agents/orchestrator/check_config.py | grep "settings.json"
 git show origin/dev:.claude/settings.json | sha1sum
 ```
 
-On Dec 30 at 19:01 UTC, with `dev` at 27f8bf6a (lines 3, 4, 6) and a checkout that holds TLS-205 (lines 1, 2, 5),
+On Dec 30 at 20:27 UTC, with `dev` at 27f8bf6a (lines 3, 4, 6) and a checkout that holds TLS-193 (lines 1, 2, 5),
 they printed what follows (comments cut at `...`).
 
 ```
@@ -67,7 +67,7 @@ they printed what follows (comments cut at `...`).
   approved: true
   marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
  "jobs": []
-checked the role files for a permission mode, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+checked the .claude/ folders for a link, the heads of the role, command and skill files (by YAML's reader and its own) for a permission mode, hooks and allowed tools, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 b5cd898327a430f1eee888e0da1654409b0027de  -
 ```
 

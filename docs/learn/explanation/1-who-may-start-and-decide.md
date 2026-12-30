@@ -90,17 +90,24 @@ can differ for you). The second line is about each agent's model and its **effor
 think. The third is about what may run without a question.
 [`.claude/settings.json`](../../../.claude/settings.json), the project's settings file for the Claude product, has
 an empty list of commands that may run so, and holds nothing else. Git **tracks** no second settings file under a
-`.claude/` folder: a tracked file is one that Git keeps in the history. And no role file's header names a
-**permission mode**, the setting for whether a session asks before it acts. The fourth is about the names of files
-written in **Python**, the language of this script. A **module** is a file of ready code that a script can load,
-and Python's **standard library** is the set of modules that come with Python. A script can load a file that lies
-beside it in place of that set's module of the same name. The line says that no tracked Python file outside `app/`,
-the game's folder, is named like a module of that library.
+`.claude/` folder: a tracked file is one that Git keeps in the history. Nor does it track a **link**, an entry that
+only points to another place, in such a folder or in its place. No role file's header names a **permission mode**,
+the setting for whether a session asks before it acts, or **hooks**, commands that the Claude product runs by
+itself at set moments. A **command file** and a **skill file** hold instructions for that product, in a folder
+`commands/` or `skills/` of `.claude/`. No header of one names `allowed-tools`, a list of what may run without a
+question; the repository has no such file today. A header stands between two lines `---` and is written in a form
+called **YAML**. The script reads it with a reader of its own and, where **PyYAML**, an add-on that holds YAML's
+reader, is installed, with that one too. A header of these three kinds of file that YAML's reader cannot read is a
+fault. Without the add-on the line says that the script's own reader read alone. The fourth is about the names of
+files written in **Python**, the language of this script. A **module** is a file of ready code that a script can
+load, and Python's **standard library** is the set of modules that come with Python. A script can load a file that
+lies beside it in place of that set's module of the same name. The line says that no tracked Python file outside
+`app/`, the game's folder, is named like a module of that library.
 
 ```
 checked 9 role files (analyst, ..., team-lead) for the session tools: ...: 0 faults
 checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
-checked the role files for a permission mode, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
+checked the .claude/ folders for a link, the heads of the role, command and skill files (by YAML's reader and its own) for a permission mode, hooks and allowed tools, the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 checked the tracked Python files outside app/ for a name of a module of Python 3.13's standard library: 0 faults
 ```
 
