@@ -273,6 +273,38 @@ def reached(command: list[str]) -> set[str]:
     return seen
 
 
+MAKE_NAMES = ("GNUmakefile", "makefile", "Makefile")  # in the order GNU make looks for them in a folder
+
+
+def build_make_files() -> dict[str, set[str]]:
+    """The make files of app/ that its build includes or runs, by reading app/Makefile and app/make_tools.mk: what the
+    `include` lines name, the file after `$(MAKE) -f` and the make file of each folder after `$(MAKE) -C`. Where that
+    folder is `$@` or `$(tooldir)`, the lists of tools are read too. The files they name are not read in turn."""
+    lines = [line.split("#")[0] for name in ("app/Makefile", "app/make_tools.mk")
+             for line in (REPO / name).read_text(encoding="utf-8").replace("\\\n", " ").splitlines()]
+
+    def words(variable: str) -> list[str]:
+        return [word for line in lines if (value := re.match(rf"{variable}[ \t]*[:+?]?=(.*)", line)) for word in value[1].split()]
+
+    def after(option: str) -> set[str]:
+        found = rf"\$\(MAKE\)[^;|&]*?[ \t]{option}[ \t]+(\$\([^)]*\)|[^ \t;)]+)"
+        return {word for line in lines for word in re.findall(found, line)}
+
+    included = set()
+    for line in lines:
+        if match := re.match(r"[ \t]*([-s]?)include[ \t]+(.*)", line):
+            # an optional include of a variable names the dependency files the build writes itself
+            included |= {f"app/{word}" for word in match[2].split() if not (match[1] and "$" in word)}
+    folders = after("-C")
+    if folders & {"$@", "$(tooldir)"}:
+        lists = {name for line in lines for name in re.findall(r"\$\((\w+):%=\$\(TOOLS_DIR\)/%\)", line)}
+        folders -= {"$@", "$(tooldir)"}
+        folders |= {f"{words('TOOLS_DIR')[0]}/{tool}" for name in lists for tool in words(name)}
+    run = {next((f"app/{folder}/{name}" for name in MAKE_NAMES if f"app/{folder}/{name}" in FILES), f"app/{folder}/Makefile")
+           for folder in folders}
+    return {"include": included, "-f": {f"app/{word}" for word in after("-f")}, "-C": run}
+
+
 class Routing(unittest.TestCase):
     def setUp(self) -> None:  # every tracked file is asked about: each pattern is made once
         patterns = mock.patch.object(pre_push, "pattern", functools.lru_cache(maxsize=None)(pre_push.pattern))
@@ -408,6 +440,25 @@ class Routing(unittest.TestCase):
         for path in ("GNUmakefile", "makefile", "Makefile", "app/GNUmakefile", "app/makefile", "app/Makefile"):
             with self.subTest(path=path):
                 self.assertIn("gate-inputs", guards(path))
+
+    def test_every_make_file_the_build_includes_or_runs_is_a_gate_input(self) -> None:
+        named = build_make_files()
+        for how, files in named.items():  # a reading that finds nothing would pass
+            self.assertTrue(files, f"no make file is found by `{how}`")
+        for path in sorted(set().union(*named.values())):
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)  # a name that was not read right is no tracked file
+                self.assertIn("gate-inputs", guards(path))
+
+    def test_a_new_make_file_of_the_build_is_a_gate_input_and_a_source_beside_it_is_not(self) -> None:  # none of these exists
+        new = ["app/x.mk", *(f"app/{folder}/{name}" for folder in ("tools/x", "tools/x/y", "libagbsyscall") for name in MAKE_NAMES)]
+        for path in new:
+            with self.subTest(path=path):
+                self.assertIn("gate-inputs", guards(path))
+        for path in ("app/tools/gbafix/gbafix.c", "app/libagbsyscall/libagbsyscall.s"):
+            with self.subTest(beside=path):
+                self.assertIn(path, FILES)
+                self.assertNotIn("gate-inputs", guards(path))
 
     def test_each_file_a_checks_script_imports_asks_for_that_check(self) -> None:
         missing = []

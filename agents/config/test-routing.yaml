@@ -147,7 +147,23 @@ guards:
     paths: [agents/orchestrator/pre_push.py, agents/orchestrator/conf.py, agents/orchestrator/locks.py, ".githooks/**", agents/config/test-routing.yaml]
     why: "the gate, its hook and this table: they say what a push is asked"
   - name: gate-inputs
-    paths: [GNUmakefile, makefile, Makefile, app/GNUmakefile, app/makefile, app/Makefile, agents/config/resources.yaml]
+    paths:
+      - GNUmakefile
+      - makefile
+      - Makefile
+      - app/GNUmakefile
+      - app/makefile
+      - app/Makefile
+      - agents/config/resources.yaml
+      # The other make files of the build (TLS-199): what app/Makefile includes, and what it and app/make_tools.mk run
+      # with `make -C`, in libagbsyscall and in each tool's folder, under each name GNU make reads first.
+      - "app/*.mk"
+      - "app/libagbsyscall/**/GNUmakefile"
+      - "app/libagbsyscall/**/makefile"
+      - "app/libagbsyscall/**/Makefile"
+      - "app/tools/**/GNUmakefile"
+      - "app/tools/**/makefile"
+      - "app/tools/**/Makefile"
     why: "what the gate and the build run from: the locks of each kind of job, and the Makefiles behind build and unit-tests"
   - name: approvals
     paths:

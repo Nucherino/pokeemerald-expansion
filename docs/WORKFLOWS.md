@@ -227,17 +227,19 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   no table yet gets every check;
 - these files are guarded (`guards` in the routing file): the gate's own files with the hook and that table;
   `Makefile`, `app/Makefile`, `agents/config/resources.yaml` and four names that no file has and that GNU make
-  would read before `Makefile` (GNUmakefile, makefile, app/GNUmakefile, app/makefile); what decides whether a job
-  that costs money may start, and what starts its paid sessions (guard `approvals`: `job_auth.py`, `scheduler.py`,
-  `run_job.py` and `authorized_jobs.json` in `agents/orchestrator/`, `agents/config/resources.yaml`,
-  `.claude/settings.json`, and `fleet.sh`, `batch.sh`, `playthrough.py` and `interview.py` in `agents/players/`);
-  the script each check's command names, the folders the three `unittest discover` checks read, and `tests/unit/`.
-  The pushed table is not whole when a check's command names a script, module or test folder of this repository
-  without a guard, also with `-m`, as `--option=path` or as a folder without a slash. Not guarded: what a guarded
-  file imports, reads or runs, apart from the files named here (the `.mk` files the Makefiles include, a module put
-  beside a script), and what a command reaches without naming it (`unittest discover` with no folder, code given
-  with `-c`, a file a script picks). A push that changes a guarded file needs a second party's word for exactly
-  those files, and a file that two guards name (as `agents/config/resources.yaml`) a word for each:
+  would read before `Makefile` (GNUmakefile, makefile, app/GNUmakefile, app/makefile); the other make files of the
+  build (`app/*.mk`, and every `GNUmakefile`, `makefile` or `Makefile` in or below `app/libagbsyscall/` and
+  `app/tools/`); what decides whether a job that costs money may start, and what starts its paid sessions (guard
+  `approvals`: `job_auth.py`, `scheduler.py`, `run_job.py` and `authorized_jobs.json` in `agents/orchestrator/`,
+  `agents/config/resources.yaml`, `.claude/settings.json`, and `fleet.sh`, `batch.sh`, `playthrough.py` and
+  `interview.py` in `agents/players/`); the script each check's command names, the folders the three
+  `unittest discover` checks read, and `tests/unit/`. The pushed table is not whole when a check's command names a
+  script, module or test folder of this repository without a guard, also with `-m`, as `--option=path` or as a
+  folder without a slash. Not guarded: what a guarded file imports, reads or runs, apart from the files named here
+  (a script or a data file that a rule of the build runs or reads, as `app/sound/songs/midi/midi.cfg`; a module
+  put beside a script), and what a command reaches without naming it (`unittest discover` with no folder, code
+  given with `-c`, a file a script picks). A push that changes a guarded file needs a second party's word for
+  exactly those files, and a file that two guards name (as `agents/config/resources.yaml`) a word for each:
   `python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..."`, after the change is committed and
   before the records are (`--list` names the guards a change asks for). The word is for one commit and the files
   it names: it is given again after another commit, and once more for the whole batch before `master`
