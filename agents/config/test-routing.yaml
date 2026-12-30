@@ -3,7 +3,7 @@
 # Every rule whose paths match a changed path adds its checks. A changed path that no rule names gets every check:
 # an unknown path never gets fewer tests. The prose of this table is docs/WORKFLOWS.md, "Which checks for which change":
 # that table also has what a person looks at (a picture, a sheet, a report's pictures), which no rule here stands for.
-as_of: "2026-12-29"
+as_of: "2026-12-30"
 master:
   pushes_allowed: true
   why: "the owner, Dec 30: move dev to master (until then: not before GitHub Actions and the branch protections are verified; neither is verified)"
@@ -134,6 +134,37 @@ checks:
     equal: "([0-9]+)/([0-9]+) types clean"
     fail: "FAIL"
     needs_rom: true
+# guards: the files a check or the gate itself runs from. A push that changes one needs a second party's word for
+# exactly those files (pre_push.py --approve NAME), from the branch's guards and from the pushed ones. While the table
+# has this list, every script and test folder a check's command names must be in it. A guard covers the files it
+# names, not what they import or read.
+guards:
+  - name: gate
+    paths: [agents/orchestrator/pre_push.py, agents/orchestrator/conf.py, agents/orchestrator/locks.py, ".githooks/**", agents/config/test-routing.yaml]
+    why: "the gate, its hook and this table: they say what a push is asked"
+  - name: check-scripts
+    paths:
+      - tests/docs_check.py
+      - tests/evidence_check.py
+      - tests/tools_check.py
+      - agents/tickets/ticket.py
+      - agents/orchestrator/check_config.py
+      - agents/sim/check_sets.py
+      - agents/sim/calibration/check.py
+      - app/dev_scripts/monotype_rich_palettes.py
+      - tests/play/smoke.py
+      - tests/play/check_server.py
+      - tests/play/check_play.py
+      - tests/play/check_harness.py
+      - tests/play/check_double_ko.py
+      - tests/play/story_check.py
+    why: "the scripts the checks run: one can be made to pass what it should refuse"
+  - name: test-folders
+    paths: ["agents/orchestrator/tests/**", "agents/sim/tests/**", "agents/sim/calibration/tests/**"]
+    why: "the tests that three checks discover: a test taken out or weakened still leaves a pass"
+  - name: unit-tests
+    paths: ["tests/unit/**"]
+    why: "the tests inside the game, which the check unit-tests runs"
 # Run for every change, whatever it touches: they take seconds and read the whole repository.
 always: [docs, evidence, tickets]
 rules:

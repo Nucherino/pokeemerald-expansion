@@ -3,7 +3,7 @@ id: TLS-107
 team: tools
 owner_team: engineering
 title: A change to a check's own script needs a second party's word
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/implementation-status.md, section 5, item 5, and sectio
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
 assignee: coder-1
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -62,3 +62,8 @@ refused unless the pushed commit holds a second party's word for exactly those c
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: assignee set to 'coder-1' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, coder-1: built in its own worktree (commit 44fcbe57 on the ticket's branch): guards in test-routing.yaml, pre_push.py --approve, and the gate asks a second party's word for changed guarded files. test_pre_push.py: 36 tests pass; check_config 0 faults; docs_check clean; --list runs. The whole folder: 217 tests with 3 failures and 1 error, the same four as on the base commit (a story check ran beside it; the tickets test fails by the calendar, TLS-139)
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, code-reviewer: review of 44fcbe57: ACCEPT. All three files are in the ticket's paths, no frozen file, no earlier refusal removed. 36 gate tests pass; with the old script and the new table 31 fail and 14 error; the change broken in six ways made tests fail each time (gate ignoring guards, the older table's guards ignored, paths not compared, commit not compared, any signer accepted, whole() not checking guards). Should fix: the sentence 'every script and test folder' promises more than the rule catches (a folder named without a slash, --opt=path, -m module). Notes: a guard named with digits only cannot be approved; --approve with an empty name falls through and runs the checks; an unknown --base writes a word for every guarded file (the gate then refuses it); a file name that is not UTF-8 gives a traceback (the push is still refused). These go to a follow-up ticket after TLS-112, which changes the same file
+- 2026-12-30, orchestrator: testing to review.

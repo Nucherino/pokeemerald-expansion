@@ -50,10 +50,16 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a change is judged by two tables, the one it brings and the one the branch already has: a commit cannot empty
   the rules for itself. A push that changes the table (anything but its comments) needs every check of both
   tables, so that it cannot weaken a rule for the push after it either; a check it takes out or changes (its
-  command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. That is the
-  check's entry in the table: the script a check runs is a file like any other, and a push can change it
-  together with what it checks (the list of allowed changes in `tests/evidence_check.py`, for one). A branch that has
+  command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. A branch that has
   no table yet gets every check;
+- the files a check or the gate runs from are guarded (`guards` in the routing file): the gate's own files with
+  the hook and that table, every script a check's command names, the folders the three `unittest discover` checks
+  read, and `tests/unit/`. A push that changes a guarded file needs a second party's word for exactly those files:
+  `python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..."`, after the change is committed and
+  before the records are (`--list` names the guards a change asks for). The word is for one commit and the files
+  it names: it is given again after another commit, and once more for the whole batch before `master`
+  (`--base origin/master`). The guards of the branch's table and of the pushed one both count, so a push cannot
+  drop a guard for itself. A guard covers the files it names, not what those files import or read;
 - a record must be of the table's command with exit code 0, hold the passing line, and say the tree was clean; a
   check that plays the ROM counts only when it names the ROM the build's record names;
 - a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
@@ -67,7 +73,7 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 Install it once per checkout: `git config core.hooksPath .githooks`. This is a hook on the machine that pushes. It
 is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook, records written by hand
 to say all the right things, or a commit that changes the script or what it runs from (the hook runs the scripts
-of the checkout that pushes) get past it.
+of the checkout that pushes, so a changed script can stop asking for the guards too) get past it.
 
 | Changed | Run |
 |---|---|

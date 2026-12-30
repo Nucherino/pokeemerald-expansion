@@ -3,6 +3,7 @@
     python3 agents/orchestrator/pre_push.py --list [--base REF]        the checks this change needs, and which path asked for each
     python3 agents/orchestrator/pre_push.py [--base REF] [--only NAME] runs them (the tree must be committed); one record per check
     python3 agents/orchestrator/pre_push.py --skip NAME --by WHO --why "..."   a second party leaves one check out for this commit
+    python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..." [--base REF]   a second party's word for the guarded files changed
     python3 agents/orchestrator/pre_push.py --gate BASE TIP --ref REF [--remote NAME]   what .githooks/pre-push asks: may TIP go to REF? (exit 1: no)
 
 Which checks: agents/config/test-routing.yaml. Every rule that names a changed path adds its checks; a changed path
@@ -14,8 +15,15 @@ defines it (the same command, judged by its lines), and the second parties are t
 the table itself (anything but its comments) is asked for every check of both tables. So a push cannot empty the
 table, redefine a check or name its own second party for itself, neither at once nor for the push after it;
 changing a check's entry in the table (its command, its kind, its lines) takes a second party's word for that
-commit (--skip). The script a check runs is a file like any other: a push can change it together with what it
-checks, and only a reader of the diff sees that. A branch that holds no table yet gets every check.
+commit (--skip). A branch that holds no table yet gets every check.
+
+The table's `guards` name the files a check or the gate runs from: a push can change the script a check runs together
+with what it checks, and the script's own pass says nothing then. A push that changes a guarded file needs
+agents/results/checks/COMMIT/guard-NAME.json (--approve) in the pushed commit, by one of the branch's second parties,
+with a reason, naming exactly the files of that guard the push changes. The guards of the branch's table and of the
+pushed one both count, so a push cannot drop a guard for itself. A table that has `guards` is whole only while every
+script and test folder that a check's command names is guarded. When the change's start is not known, every guarded
+file the commit holds counts as changed.
 
 A check has passed only when its command ended with exit code 0 AND its output has the line a pass prints AND none
 of the lines a fault prints. Its record is agents/results/checks/COMMIT/NAME.json: the commit it ran on, the
@@ -42,9 +50,9 @@ to: the play checks then need a second party's word too.
 What this is, and is not: a hook on this machine that keeps an unchecked change from being pushed by mistake. It
 is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook installed
 (`git config core.hooksPath .githooks`), a record written by hand in the right form, or a commit that changes this
-script or what it runs from (the hook's file, conf.py; the hook runs the scripts of the checkout that pushes) all
-get past it. Rules that hold on GitHub
-are the owner's setting there.
+script or what it runs from (the hook's file, conf.py; the hook runs the scripts of the checkout that pushes, so a
+changed script can stop asking for the guards too) all get past it. A guard covers the files it names, not what
+those files import or read. Rules that hold on GitHub are the owner's setting there.
 """
 import argparse
 import hashlib
@@ -122,7 +130,32 @@ def whole(table, kinds) -> dict:
     for rule in table.get("rules", []):
         if not isinstance(rule.get("paths"), list) or not rule["paths"] or not isinstance(rule.get("checks"), list) or not str(rule.get("why", "")).strip():
             raise No(f"{ROUTING}: every rule has paths, checks (which may be empty) and a why")
+    if "guards" in table:  # a table from before the guards stays whole: the gate still reads it as a branch's table
+        guarded_in_full(table)
     return table
+
+
+def guarded_in_full(table: dict) -> None:
+    """No unless every guard is whole and every script and test folder a check's command names has one."""
+    guards, names = table["guards"], set()
+    if not isinstance(guards, list):
+        raise No(f"{ROUTING}: `guards` is not a list")
+    for guard in guards:
+        if (not isinstance(guard, dict) or not re.fullmatch(r"[a-z0-9-]+", str(guard.get("name", ""))) or guard["name"] in names
+                or not isinstance(guard.get("paths"), list) or not guard["paths"] or not all(isinstance(glob, str) for glob in guard["paths"])
+                or not str(guard.get("why", "")).strip()):
+            raise No(f"{ROUTING}: every guard has a name of its own (small letters, digits, -), paths and a why")
+        names.add(guard["name"])
+    globs = [pattern(glob) for guard in guards for glob in guard["paths"]]
+    for name, check in table["checks"].items():
+        for word in check["command"]:
+            if word.startswith("-") or not ("/" in word or word.endswith((".py", ".sh"))):
+                continue
+            word = word.removeprefix("./").rstrip("/")
+            # a folder of tests (no dot in its last name) is guarded as a whole: what lies in it and below it
+            files = [word] if "." in word.rsplit("/", 1)[-1] else [f"{word}/file", f"{word}/folder/file"]
+            if not all(any(glob.fullmatch(file) for glob in globs) for file in files):
+                raise No(f"{ROUTING}: no guard names {word}, which the check {name} runs")
 
 
 def pattern(glob: str) -> re.Pattern:
@@ -177,6 +210,20 @@ def changed(base: str | None, tip: str, root: Path = REPO) -> list[str] | None:
     if listed.returncode:
         return None
     return [line for line in listed.stdout.splitlines() if line and not line.startswith(f"{RECORDS}/")]
+
+
+def guarded(base: str | None, tip: str, table: dict, older: dict | None, root: Path = REPO) -> dict[str, tuple[list[str], str]]:
+    """For each guard, of the branch's table or of the pushed one, that covers a changed path: those paths and why it
+    is guarded. A change whose start is not known counts as a change of every file the commit holds."""
+    words = ["ls-tree", "-r", "--name-only", "-z", tip] if changed(base, tip, root) is None else ["diff", "--name-only", "--no-renames", "-z", base, tip]
+    paths = [path for path in git(*words, root=root).stdout.split("\0") if path and not path.startswith(f"{RECORDS}/")]  # -z: no name is quoted
+    found: dict[str, tuple[list[str], str]] = {}
+    for guard in [*(older or {}).get("guards", []), *table.get("guards", [])]:
+        hit = {path for path in paths if any(pattern(glob).fullmatch(path) for glob in guard["paths"])}
+        if hit:
+            had, why = found.get(guard["name"], ([], guard["why"]))
+            found[guard["name"]] = (sorted(hit | set(had)), why)
+    return found
 
 
 def judge(check: dict, exit_code: int, output: str) -> tuple[str, str]:
@@ -405,7 +452,30 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
             if built.get("state") != "passed" or built.get("rom_sha1") != record.get("rom_sha1") or not re.fullmatch(r"[0-9a-f]{40}", str(record.get("rom_sha1"))):
                 problems.append(f"{name}: it played a ROM ({str(record.get('rom_sha1'))[:10]}) that the build's record for this commit does not name "
                                 f"({str(built.get('rom_sha1', 'no passing build'))[:10]})")
+    for name, (paths, _) in guarded(base, tip, table, older, root).items():
+        if fault := unapproved(name, paths, commit, tip, second_parties, root):
+            problems.append(f"guard {name}: {fault}")
     return problems
+
+
+def unapproved(name: str, paths: list[str], commit: str, tip: str, second_parties: list[str], root: Path = REPO) -> str:
+    """'' when the pushed commit holds a second party's word for exactly these guarded paths; else what is missing."""
+    ask = f"(pre_push.py --approve {name} --by WHO --why \"...\", one of {', '.join(second_parties)})"
+    shown = git("show", f"{tip}:{RECORDS}/{commit}/guard-{name}.json", root=root)
+    if shown.returncode:
+        return f"the push changes {', '.join(paths)} and the pushed commit holds no second party's word for {commit[:10]} {ask}"
+    try:
+        record = json.loads(shown.stdout)
+        assert isinstance(record, dict)
+    except (ValueError, AssertionError):
+        return "its record cannot be read"
+    if record.get("commit") != commit or record.get("guard") != name or record.get("state") != "approved":
+        return f"its record is not a word for this guard and for {commit[:10]} {ask}"
+    if record.get("by") not in second_parties or not isinstance(record.get("why"), str) or not record["why"].strip():
+        return f"its record lacks the name of a second party ({', '.join(second_parties)}) or a reason"
+    if record.get("paths") != paths:
+        return f"its word is for other paths than the push changes: it names {record.get('paths')}, the push changes {', '.join(paths)} {ask}"
+    return ""
 
 
 def main(arguments: list[str] | None = None) -> int:
@@ -414,6 +484,7 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--list", action="store_true")
     parser.add_argument("--only")
     parser.add_argument("--skip")
+    parser.add_argument("--approve")
     parser.add_argument("--by")
     parser.add_argument("--why")
     parser.add_argument("--gate", nargs=2, metavar=("BASE", "TIP"))
@@ -438,11 +509,27 @@ def main(arguments: list[str] | None = None) -> int:
                                                           "recorded": stamp()})
             print(f"{args.skip}: left out for {commit[:10]} by {args.by}; the record is {path.relative_to(REPO)}")
             return 0
+        if args.approve:
+            parties = (older or table).get("second_parties", [])
+            if args.by not in parties or not (args.why or "").strip():
+                raise No(f"a word on guarded files is given with the guard's name, --by one of {', '.join(parties)} and --why with the reason")
+            commit = covered(head())
+            asks = guarded(base, commit, table, older)
+            if args.approve not in asks:
+                raise No(f"the change from {args.base if base else 'an unknown start'} to {commit[:10]} touches no path of a guard named {args.approve}"
+                         + (f" (it asks for: {', '.join(asks)})" if asks else " (it touches no guarded path)"))
+            paths = asks[args.approve][0]
+            path = write_record(REPO, commit, f"guard-{args.approve}", {"guard": args.approve, "commit": commit, "state": "approved", "by": args.by,
+                                                                        "why": args.why.strip(), "paths": paths, "recorded": stamp()})
+            print(f"guard {args.approve}: approved for {commit[:10]} by {args.by}, for\n    " + "\n    ".join(paths) + f"\nThe record is {path.relative_to(REPO)}")
+            return 0
         if args.list:
             checks, unknown = both(changed(base, "HEAD"), table, older)
             for name, reasons in checks.items():
                 check = table["checks"].get(name) or older["checks"][name]
                 print(f"{name} ({check['tier']}): {' '.join(check['command'])}\n    " + "\n    ".join(reasons[:4]) + (f"\n    and {len(reasons) - 4} more" if len(reasons) > 4 else ""))
+            for name, (paths, why) in guarded(base, "HEAD", table, older).items():
+                print(f"guard {name}: a second party's word (--approve {name}): {why}\n    " + "\n    ".join(paths[:8]) + (f"\n    and {len(paths) - 8} more" if len(paths) > 8 else ""))
             hook = git("config", "--get", "core.hooksPath").stdout.strip()
             print(f"{len(checks)} of {len(table['checks'])} checks for the change from {args.base if base else 'an unknown start'} to HEAD"
                   + (f"; {len(unknown)} paths no rule knows" if unknown else "")

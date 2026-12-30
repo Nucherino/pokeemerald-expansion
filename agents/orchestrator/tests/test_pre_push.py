@@ -83,6 +83,30 @@ WITH_ROM = MADE_UP.replace("always: [lint]", '''  build:
     pass: "^played the ROM$"
     needs_rom: true
 always: [lint]''').replace("checks: [units, play]", "checks: [units, play, rom-play]")
+# The made-up table with guards, and a check of the kind QA got past on Dec 29: its script lists the changes it allows.
+GUARDS = '''guards:
+  - name: gate
+    paths: [agents/orchestrator/pre_push.py, agents/orchestrator/conf.py, agents/orchestrator/locks.py, ".githooks/**", agents/config/test-routing.yaml]
+    why: "the gate"
+  - name: check-scripts
+    paths: [tests/say.py, tests/evidence_check.py]
+    why: "the scripts the checks run"
+  - name: unit-tests
+    paths: ["tests/unit/**"]
+    why: "the tests inside the game"
+'''
+GUARDED = MADE_UP.replace("  units:\n    tier: build", '''  evidence:
+    tier: quick
+    kind: script-check
+    command: [python3, tests/evidence_check.py]
+    pass: ": 0 changed or missing"
+  units:
+    tier: build''').replace("always: [lint]", "always: [lint, evidence]").replace("rules:\n", GUARDS + "rules:\n")
+EVIDENCE = '''ALLOWED = []
+changed = [name for name in ["results/old.csv"] if open(name).read() != "1\\n" and name not in ALLOWED]
+print(f"checked: {len(changed)} changed or missing")
+'''
+LONGER = EVIDENCE.replace("ALLOWED = []", 'ALLOWED = ["results/old.csv"]')
 
 
 class Routing(unittest.TestCase):
@@ -138,6 +162,22 @@ class Routing(unittest.TestCase):
                 self.assertEqual(queue.command_fault({"kind": check["kind"], "command": check["command"]}), "")
                 self.assertTrue((REPO / next(word for word in check["command"] if "/" in word)).exists() if name not in ("build", "unit-tests") else True)
 
+    def test_the_gate_the_check_scripts_and_the_test_folders_are_guarded(self) -> None:
+        for name, paths in (("gate", ["agents/orchestrator/pre_push.py", "agents/orchestrator/conf.py", "agents/orchestrator/locks.py", ".githooks/pre-push", "agents/config/test-routing.yaml"]),
+                            ("check-scripts", ["tests/evidence_check.py", "tests/docs_check.py", "agents/tickets/ticket.py", "tests/play/story_check.py"]),
+                            ("test-folders", ["agents/orchestrator/tests/test_pre_push.py", "agents/orchestrator/tests/lost-slot.json", "agents/sim/tests/test_tuning_guard.py",
+                                              "agents/sim/calibration/tests/test_calibration.py"]),
+                            ("unit-tests", ["tests/unit/monotype.c", "tests/unit/battle/ability/overgrow.c"])):
+            guard = next(guard for guard in TABLE["guards"] if guard["name"] == name)
+            for path in paths:
+                with self.subTest(guard=name, path=path):
+                    self.assertTrue(any(pre_push.pattern(glob).fullmatch(path) for glob in guard["paths"]))
+        scripts = next(guard for guard in TABLE["guards"] if guard["name"] == "check-scripts")["paths"]
+        for script in scripts:  # each one is needed: the table without it is not whole
+            less = [{**guard, "paths": [glob for glob in guard["paths"] if glob != script]} for guard in TABLE["guards"]]
+            with self.subTest(script=script), self.assertRaisesRegex(pre_push.No, f"no guard names {script}, which the check"):
+                pre_push.guarded_in_full({**TABLE, "guards": less})
+
     def test_patterns(self) -> None:
         for glob, path, hit in (("app/**", "app/src/a.c", True), ("app/**", "apps/a.c", False), ("app/**", "app", False), ("**/*.md", "a/b/c.md", True), ("**/*.md", "c.md", True),
                                 ("*.md", "a/c.md", False), ("app/src/battle*", "app/src/battle_main.c", True), ("app/src/battle*", "app/src/battle/x.c", False),
@@ -157,6 +197,22 @@ class Routing(unittest.TestCase):
                 (root / "agents/config/test-routing.yaml").write_text(MADE_UP.replace(*change))
                 with self.subTest(why=why), self.assertRaisesRegex(pre_push.No, why):
                     pre_push.routing(root)
+            folder_of_tests = GUARDED.replace("command: [python3, tests/say.py, units]", 'command: [python3, "-m", unittest, discover, "-s", tests/cases]')
+            for table, why in ((GUARDED.replace("tests/say.py, tests/evidence_check.py]", "tests/say.py]"), "no guard names tests/evidence_check.py, which the check evidence runs"),
+                               (folder_of_tests, "no guard names tests/cases, which the check units runs"),
+                               (folder_of_tests.replace('["tests/unit/**"]', '["tests/unit/**", "tests/cases/*"]'), "no guard names tests/cases, which the check units runs"),
+                               (GUARDED.replace("  - name: unit-tests", "  - name: gate"), "every guard has a name of its own"),
+                               (GUARDED.replace("  - name: unit-tests", '  - name: "../unit"'), "every guard has a name of its own"),
+                               (GUARDED.replace('["tests/unit/**"]', "[]"), "every guard has a name of its own"),
+                               (GUARDED.replace('    why: "the tests inside the game"\n', ""), "every guard has a name of its own"),
+                               (MADE_UP.replace("rules:\n", "guards: []\nrules:\n"), "no guard names tests/say.py"),
+                               (MADE_UP.replace("rules:\n", "guards: none\nrules:\n"), "`guards` is not a list")):
+                (root / "agents/config/test-routing.yaml").write_text(table)
+                with self.subTest(why=why), self.assertRaisesRegex(pre_push.No, why):
+                    pre_push.routing(root)
+            for table in (MADE_UP, GUARDED, folder_of_tests.replace('["tests/unit/**"]', '["tests/unit/**", "tests/cases/**"]')):  # a table from before the guards stays whole
+                (root / "agents/config/test-routing.yaml").write_text(table)
+                pre_push.routing(root)
 
 
 class Judged(unittest.TestCase):
@@ -627,6 +683,169 @@ class Gate(unittest.TestCase):
         self.write("src/game.c", "int main(void) { return 9; }\n")
         self.commit("unchecked work on a branch of its own")
         self.assertEqual(self.push("HEAD:refs/heads/claude/some-branch").returncode, 0)  # only dev and master are gated
+
+    def guarded_dev(self) -> str:
+        """The made-up dev with the guarded table as its own, and the script that lists the changes it allows."""
+        self.write("agents/config/test-routing.yaml", GUARDED)
+        self.write("tests/evidence_check.py", EVIDENCE)
+        self.write("results/old.csv", "1\n")
+        base = self.commit("a table with guards")
+        self.git("push", "-q", "--no-verify", "origin", "HEAD:dev")
+        self.git("fetch", "-q", "origin")
+        return base
+
+    def judged(self, base: str) -> subprocess.CompletedProcess:
+        return self.tool("--gate", base, "HEAD", "--ref", "refs/heads/dev")
+
+    def word(self, name: str) -> None:
+        said = self.tool("--approve", name, "--by", "qa-release", "--why", "read by QA")
+        self.assertEqual(said.returncode, 0, said.stdout + said.stderr)
+
+    def test_a_changed_guarded_script_needs_a_second_partys_word(self) -> None:
+        """QA's case of Dec 29: the list of allowed changes grows together with the change it was to catch."""
+        base = self.guarded_dev()
+        self.write("results/old.csv", "2\n")
+        self.write("tests/evidence_check.py", LONGER)
+        change = self.commit("an old result rewritten, and the check told to allow it")
+        self.checked()  # every check passes: the script's own pass says nothing about the script
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertEqual([line for line in refused.stderr.splitlines() if line.startswith("no push")],
+                         [f"no push to refs/heads/dev: guard check-scripts: the push changes tests/evidence_check.py and the pushed commit holds no second party's word for {change[:10]} "
+                          '(pre_push.py --approve check-scripts --by WHO --why "...", one of owner, qa-release)'])
+        listed = self.tool("--list").stdout
+        self.assertIn("guard check-scripts: a second party's word (--approve check-scripts): the scripts the checks run\n    tests/evidence_check.py\n", listed)
+        self.assertNotIn("guard gate", listed)
+        for words, said in ((("check-scripts", "--by", "orchestrator", "--why", "mine"), "--by one of owner, qa-release"), (("check-scripts", "--by", "owner"), "--why with the reason"),
+                            (("check-scripts", "--by", "owner", "--why", " "), "--why with the reason"), (("gate", "--by", "owner", "--why", "x"), "touches no path of a guard named gate"),
+                            (("nothing", "--by", "owner", "--why", "x"), "(it asks for: check-scripts)")):
+            answer = self.tool("--approve", *words)
+            with self.subTest(words=words):
+                self.assertEqual(answer.returncode, 2)
+                self.assertIn(said, answer.stderr)
+        self.assertFalse(list((self.work / "agents/results/checks" / change).glob("guard-*")))  # a refused word writes nothing
+        self.word("check-scripts")  # HEAD is the records' commit: the word is for the change
+        record = self.record(change, "guard-check-scripts")
+        self.assertEqual({k: record[k] for k in ("guard", "commit", "state", "by", "why", "paths")},
+                         {"guard": "check-scripts", "commit": change, "state": "approved", "by": "qa-release", "why": "read by QA", "paths": ["tests/evidence_check.py"]})
+        self.assertRegex(record["recorded"], r"^\d{4}-\d\d-\d\dT")
+        self.assertNotEqual(self.push().returncode, 0)  # on disk, and not in the pushed commit
+        records = self.commit("QA's word")
+        pushed = self.push()
+        self.assertEqual(pushed.returncode, 0, pushed.stderr)
+        self.assertEqual(self.on_dev(), records)
+
+    def test_a_word_by_anyone_else_for_other_paths_or_for_another_commit_does_not_count(self) -> None:
+        base = self.guarded_dev()
+        self.write("tests/say.py", SAY + "# changed\n")
+        change = self.commit("a check's script changed")
+        self.checked()
+        good = {"guard": "check-scripts", "commit": change, "state": "approved", "by": "owner", "why": "read", "paths": ["tests/say.py"]}
+        where = f"agents/results/checks/{change}/guard-check-scripts.json"
+        for record, why in (({**good, "by": "orchestrator"}, "lacks the name of a second party (owner, qa-release) or a reason"),
+                            ({k: v for k, v in good.items() if k != "by"}, "lacks the name of a second party"),
+                            ({**good, "why": " "}, "or a reason"), ({**good, "why": None}, "or a reason"),
+                            ({**good, "paths": ["tests/evidence_check.py"]}, "its word is for other paths than the push changes: it names ['tests/evidence_check.py'], the push changes tests/say.py"),
+                            ({**good, "paths": ["tests/evidence_check.py", "tests/say.py"]}, "its word is for other paths"),
+                            ({**good, "paths": []}, "its word is for other paths"),
+                            ({**good, "paths": "tests/say.py"}, "its word is for other paths"),
+                            ({**good, "commit": base}, f"its record is not a word for this guard and for {change[:10]}"),
+                            ({**good, "guard": "gate"}, "its record is not a word for this guard"),
+                            ({**good, "state": "skipped"}, "its record is not a word for this guard"),
+                            ("[1, 2]", "its record cannot be read"), ("not json", "its record cannot be read")):
+            self.write(where, record if isinstance(record, str) else json.dumps(record))
+            self.commit("a word")
+            judged = self.judged(base)
+            with self.subTest(why=why):
+                self.assertEqual(judged.returncode, 1)
+                self.assertIn(f"guard check-scripts: ", judged.stderr)
+                self.assertIn(why, judged.stderr)
+        self.write(where, json.dumps(good))
+        self.commit("the word as it should be")
+        judged = self.judged(base)
+        self.assertEqual((judged.returncode, judged.stderr), (0, ""))
+        self.write("tests/evidence_check.py", LONGER)  # another guarded file changes after the word was given
+        second = self.commit("and then another guarded file")
+        self.checked()
+        self.assertIn(f"guard check-scripts: the push changes tests/evidence_check.py, tests/say.py and the pushed commit holds no second party's word for {second[:10]}", self.judged(base).stderr)
+        for record, why in ((good, f"is not a word for this guard and for {second[:10]}"), ({**good, "commit": second}, "its word is for other paths than the push changes")):
+            self.write(f"agents/results/checks/{second}/guard-check-scripts.json", json.dumps(record))  # the old word, carried over
+            self.commit("the old word")
+            with self.subTest(carried=why):
+                self.assertIn(why, self.judged(base).stderr)
+        self.word("check-scripts")  # written again, it names both
+        self.commit("the new word")
+        self.assertEqual(self.push().returncode, 0)
+
+    def test_a_push_cannot_drop_a_guard_for_itself(self) -> None:
+        base = self.guarded_dev()
+        without_gate = GUARDED.replace(GUARDS, "guards:\n" + GUARDS[GUARDS.index("  - name: check-scripts"):])
+        for name, table, path, text, guard, paths in (
+                ("every guard", GUARDED.replace(GUARDS, ""), "tests/evidence_check.py", LONGER, "check-scripts", "tests/evidence_check.py"),
+                ("the gate's guard", without_gate, "agents/orchestrator/locks.py", (HERE.parent / "locks.py").read_text() + "# changed\n", "gate",
+                 "agents/config/test-routing.yaml, agents/orchestrator/locks.py"),
+                ("one pattern of a guard", GUARDED.replace('".githooks/**", ', ""), ".githooks/pre-push", (REPO / ".githooks/pre-push").read_text() + "# changed\n", "gate",
+                 ".githooks/pre-push, agents/config/test-routing.yaml")):
+            with self.subTest(name=name):
+                self.assertNotEqual(table, GUARDED)
+                self.git("reset", "-q", "--hard", base)
+                self.write("agents/config/test-routing.yaml", table)
+                self.write(path, text)
+                change = self.commit(f"without {name}")
+                self.checked()
+                refused = self.push()
+                self.assertNotEqual(refused.returncode, 0)
+                self.assertIn(f"guard {guard}: the push changes {paths} and the pushed commit holds no second party's word for {change[:10]}", refused.stderr)
+                self.assertIn("guard gate: the push changes", refused.stderr)  # the table itself is guarded
+        self.git("reset", "-q", "--hard", base)  # a table that keeps the list and leaves a check's script out routes nothing
+        self.write("agents/config/test-routing.yaml", GUARDED.replace("tests/say.py, tests/evidence_check.py]", "tests/say.py]"))
+        self.commit("a check's script without a guard")
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn("no push to refs/heads/dev: agents/config/test-routing.yaml: no guard names tests/evidence_check.py, which the check evidence runs", refused.stderr)
+        self.assertEqual(self.on_dev(), base)
+
+    def test_the_push_that_brings_the_guards_is_asked_by_them(self) -> None:
+        """The branch's table has none yet: the pushed table's guards count, and the branch's second parties."""
+        self.write("agents/config/test-routing.yaml", GUARDED.replace("second_parties: [owner, qa-release]", "second_parties: [owner, qa-release, orchestrator]"))
+        self.write("tests/evidence_check.py", EVIDENCE)
+        self.write("results/old.csv", "1\n")
+        change = self.commit("the guards, and the builder as a second party")
+        self.checked()
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        for name in ("gate", "check-scripts"):
+            self.assertIn(f"guard {name}: the push changes", refused.stderr)
+        self.assertEqual(self.tool("--approve", "gate", "--by", "orchestrator", "--why", "mine").returncode, 2)
+        for name in ("gate", "check-scripts"):
+            self.word(name)
+        self.assertEqual(self.record(change, "guard-gate")["paths"], ["agents/config/test-routing.yaml"])
+        self.commit("the words")
+        pushed = self.push()
+        self.assertEqual(pushed.returncode, 0, pushed.stderr)
+
+    def test_a_push_that_touches_no_guarded_path_is_judged_as_before(self) -> None:
+        self.guarded_dev()
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        self.commit("a change to the game")
+        self.assertNotIn("guard", self.tool("--list").stdout)
+        answer = self.tool("--approve", "gate", "--by", "owner", "--why", "x")
+        self.assertEqual(answer.returncode, 2)
+        self.assertIn("(it touches no guarded path)", answer.stderr)
+        self.checked()
+        pushed = self.push()
+        self.assertEqual(pushed.returncode, 0, pushed.stderr)
+
+    def test_an_unknown_start_asks_every_guard_and_no_name_hides(self) -> None:
+        base = self.guarded_dev()
+        self.write("tests/unit/pr\u00fcfung.c", "// a test whose name git would quote\n")
+        self.commit("a new test")
+        self.checked()
+        self.assertIn("guard unit-tests: the push changes tests/unit/pr\u00fcfung.c and", self.judged(base).stderr)
+        judged = self.judged("0" * 40).stderr
+        for said in ("guard gate: the push changes .githooks/pre-push, agents/config/test-routing.yaml, agents/orchestrator/conf.py, agents/orchestrator/locks.py, agents/orchestrator/pre_push.py and",
+                     "guard check-scripts: the push changes tests/evidence_check.py, tests/say.py and", "guard unit-tests: the push changes tests/unit/"):
+            self.assertIn(said, judged)
 
     def test_the_table_that_is_pushed_is_the_table_that_is_used(self) -> None:
         self.write("src/game.c", "int main(void) { return 1; }\n")
