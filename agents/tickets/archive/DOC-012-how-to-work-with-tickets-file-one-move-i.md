@@ -3,7 +3,7 @@ id: DOC-012
 team: docs
 owner_team: documentation
 title: How to work with tickets: file one, move it, give it a builder, a reviewer and QA
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -49,6 +49,7 @@ rollback is defined" and what that means. Basic Git and programming are not expl
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. written, reviewed by an agent that wrote none of it (three fix rounds), and found ready by QA on the merged state (fa64aab4)
 
 
 ## Log
@@ -63,3 +64,5 @@ rollback is defined" and what that means. Basic Git and programming are not expl
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 66f7aa8a; in the main checkout the documents' check reads 61 documents with 0 missing paths and 0 stale commands. DOC-018 runs every shown output once more on the merged state.
+- 2026-12-30, qa-release: QA of the merged guides (66f7aa8a), read at fa64aab4 in a checkout of its own: READY. Every shown command and move of guides 02 to 06 was tried on a throwaway copy and none was refused on its normal path; 45 quoted refusals provoked, all word for word; the moves table of the code matches guide 03; the tool refuses the builder as reviewer and has no QA state, as the guides say; the five worktree refusals match; 47 links resolve; docs check 0 and 0; 42 ticket tests OK. Six should-fix points and four notes go to DOC-018 (first: a move from review back to implementing needs free paths).
+- 2026-12-30, orchestrator: review to complete. written, reviewed by an agent that wrote none of it (three fix rounds), and found ready by QA on the merged state (fa64aab4)

@@ -56,3 +56,4 @@ else is a fault with one true reason.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: assignee set to 'coder-27' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: coder-27 (3929046c): an errored, missing or non-name search result fails the seat, as does a transcript without the list of loadable tools; withheld names are found in more spellings and in every hand-back; a runtime error is reported alone; check refuses a yes-or-no field that is not true or false. 42 tests (9 new; 8 of them fail on the old script). Review: ACCEPT, with two should-fix (the sentences for the commands document at the merge; the docstring promises more spellings than the code matches: six got past it) and three notes. The coder was asked again by message for the wider match and two notes before the merge.

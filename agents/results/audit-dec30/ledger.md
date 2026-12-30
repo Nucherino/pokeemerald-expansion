@@ -108,6 +108,27 @@ verified:"
 The table above holds every approval given so far, with what each does not cover. An operation of the first list
 that no row of the table covers is closed.
 
+### The brief's rules for a change and for who starts agents (the brief of Dec 30, word for word)
+
+"Enforce all of the following:"
+
+- "A builder cannot review their own change."
+- "A reviewer cannot be the same identity as the builder."
+- "QA must be a distinct verification responsibility."
+- "Every change must be linked to a ticket."
+- "Every ticket must follow legal state transitions."
+- "Every accepted change must have evidence."
+- "No ticket may be marked complete merely because its builder reports success."
+
+"Use the repository's existing single-writer ticket tool." "Do not create a second ticket database, parallel
+ticket manager, or competing source of truth."
+
+"Only you may create and assign agents. Agents may not spawn agents, delegate recursively, or create additional
+execution hierarchies." "Do not delegate orchestration authority." ("You" is the orchestrator.)
+
+What holds each of these, a script or only words, is in `risks.md` and in the two sets of documents; the brief's
+words do not say that a script enforces them.
+
 ## 5. This audit's tickets
 
 Filed with `agents/tickets/ticket.py`; the board is `agents/tickets/BOARD.md`. This table says who built,

@@ -3,7 +3,7 @@ id: DOC-011
 team: docs
 owner_team: documentation
 title: Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails
-status: review
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -75,3 +75,5 @@ Four new pages, each with one Mermaid diagram (GitHub draws it), a paragraph on 
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as f334e39d. At the merge the orchestrator applied three notes with the reviewer's words (page 1: it holds only for a push from a clone where the gate's hook is installed; page 2: a team has one agent that leads it; page 4: plan --dry-run, which only reads) and drew all four again (each OK). The second note stays: the text under the picture gives the date. For the commands document: 'the push hook, once per checkout' should read once per clone (its worktrees share the setting).
+- 2026-12-30, qa-release: QA of the merged pictures, read at ead676b1 in a checkout of its own (second look): NOT READY. The earlier must-fix and all ten should-fix points are fixed and true (10 records passed and 9 left out by the owner for the commit on master; the two filing words; the guard's word; what fails together); four pictures draw, arrows and rows match (18, 20, 11, 17). New must-fix: page 3 still says GitHub's workflow holds fewer checks than the gate's table (false since TLS-119 merged: it runs all 19 and the release build, judged by exit code only) and shows line 10 where the command now prints line 13. Four wording should-fix points (page 3 'stops a check's own script from changing unseen'; page 1 --no-verify; page 2 'which is not yet dev'; page 4 slot-lost needs the session ended).
+- 2026-12-30, orchestrator: review to implementing. QA's second look: two statements of page 3 went stale when the workflow ticket merged; one fix round

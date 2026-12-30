@@ -3,7 +3,7 @@ id: DOC-009
 team: docs
 owner_team: documentation
 title: A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -66,6 +66,7 @@ the queue or a result; any that builds, plays the ROM or starts a player, a simu
   document).
 
 ## Decided
+2026-12-30: complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (ead676b1)
 
 
 ## Log
@@ -88,3 +89,5 @@ the queue or a result; any that builds, plays the ROM or starts a player, a simu
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as f334e39d. At the merge the orchestrator applied the reviewer's first note with the reviewer's words (cores: no script holds a job to it). The second note is a tool's message (TLS-148); the third stays as it is. QA reads the merged pages again.
+- 2026-12-30, qa-release: QA of the merged lessons, read at ead676b1 in a checkout of its own (second look): READY. All 36 command lines of the four lessons run and match (the count of tickets and the branch name differ as the pages allow), tree clean; the slot statement is true of scheduler.py in all places and all five should-fix points are fixed and true to the code; docs check 0 and 0. Two optional wording notes go to DOC-018. Not checked: which session's name session_title holds (nothing in the repository sets it), a fresh clone.
+- 2026-12-30, orchestrator: review to complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (ead676b1)

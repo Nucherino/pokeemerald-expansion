@@ -3,7 +3,7 @@ id: DOC-010
 team: docs
 owner_team: documentation
 title: Why the work is arranged this way: ten rules and the reason for each
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -54,6 +54,7 @@ where it stops fitting. Every technical word is explained at first use.
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (ead676b1)
 
 
 ## Log
@@ -75,3 +76,5 @@ where it stops fitting. Every technical word is explained at first use.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as f334e39d. At the merge the orchestrator applied both notes: the sentence names risks.md with its link, and says that the row does not say 'only', so that nobody else merges is practice. For DOC-007's last diff of CLAUDE.md (the owner sees it first): no guide says who may push dev; a sentence could.
+- 2026-12-30, qa-release: QA of the merged pages, read at ead676b1 in a checkout of its own (second look): READY. The earlier points are fixed and the new sentences hold against the files they name: the rule files, the ledger's seven items quoted exactly and given as the owner's brief, no guards on origin/dev, the GitHub sentence matches the stored ruleset.
+- 2026-12-30, orchestrator: review to complete. written, reviewed by an agent that wrote none of it, fixed after QA's first look, and found ready by QA on the merged state (ead676b1)

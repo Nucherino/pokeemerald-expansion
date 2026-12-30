@@ -44,3 +44,4 @@ lines only, and the report shows the difference.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
+- 2026-12-30, orchestrator: also, from QA and review of the lessons (Dec 30): the refusal that event prints for a pool job ('a slot is free only when its session has been ended') and the 'about' text of agents/orchestrator/tests/lost-slot.json still say that only an ended session frees a slot; since TLS-113 a done or failed job's own record frees it too. Make both say so (the replay's expected lines change with it; the student's lesson 2 shows those lines and is run again then).

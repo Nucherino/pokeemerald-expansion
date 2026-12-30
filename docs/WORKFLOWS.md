@@ -8,7 +8,8 @@ Run everything from the repository's root. Machines differ: the cloud container 
 - Cloud sessions: the environment's setup script installs the compiler, Xvfb and mGBA and builds the ROM
   (`agents/mcp/cloud_setup.sh` is a copy of it). No screen is needed: the emulator server starts a hidden display.
 - If the ROM or `agents/mcp/mgba/` is missing: `make -j4`, then `bash agents/mcp/setup.sh`.
-- The push hook, once per checkout: `git config core.hooksPath .githooks` ("Which checks for which change").
+- The push hook, once per clone (its worktrees share the setting): `git config core.hooksPath .githooks` ("Which
+  checks for which change").
 - A new machine has no players' games: `uv run agents/players/backup.py restore`.
 - The base project's install guide: `docs/expansion/INSTALL.md`.
 
@@ -101,10 +102,11 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a build that was left out (`--skip`) leaves no ROM to tie a play check to: the play checks need a second
   party's word then as well.
 
-Install it once per checkout: `git config core.hooksPath .githooks`. This is a hook on the machine that pushes. It
-is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook, records written by hand
-to say all the right things, or a commit that changes the script or what it runs from (the hook runs the scripts
-of the checkout that pushes, so a changed script can stop asking for the guards too) get past it.
+Install it once per clone: `git config core.hooksPath .githooks` (the setting is in the clone's own config, and its
+worktrees share it). This is a hook on the machine that pushes. It is not GitHub's branch protection: `git push
+--no-verify`, a checkout without the hook, records written by hand to say all the right things, or a commit that
+changes the script or what it runs from (the hook runs the scripts of the checkout that pushes, so a changed script
+can stop asking for the guards too) get past it.
 
 | Changed | Run |
 |---|---|

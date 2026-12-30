@@ -45,3 +45,4 @@ today passes.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-j.md.
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: also, from the writer of guides 13 to 15 (Dec 30): with no origin/dev ref at all the evidence check says it compared with the audit's commit only and can end with 0, and the routing table's pass line (': 0 changed or missing') accepts that run, so the gate's record 'evidence: passed' can stand for a run that never compared with dev. Decide and build: either that run is 'not run' (exit 3), or the pass line asks for the words that name origin/dev; with a test.
