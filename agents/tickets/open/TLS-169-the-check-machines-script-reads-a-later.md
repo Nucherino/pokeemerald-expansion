@@ -1,0 +1,55 @@
+---
+id: TLS-169
+team: tools
+owner_team: engineering
+title: The check machines' script reads a later record of the same name
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four group audits, the seat probe, and the reviews of the gate's and the check machines' tickets
+evidence: the Log of TLS-147 (the reviewer's should-fix of Dec 30: `gate_parts.py` reads the base names only); the Log of TLS-114 (the reviewer's notes of its fourth and sixth looks, and QA's gaps of Dec 30)
+depends_on: TLS-114, TLS-147
+paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/README.md, docs/WORKFLOWS.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_gate_parts.py agents/orchestrator/tests/test_pre_push.py; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+Since TLS-147 the gate writes a later record beside a committed one (`NAME.part-K-of-N.run-2.json`,
+`build.run-2.json`) and reads the highest number. `gate_parts.py` still knows the base names only: `publish` does
+not take a `.run-N` part record to the machine's branch, `collect` does not copy one, and `plan` and `collect` read
+only `build.json` for the ROM. Today this fails on the safe side (a record that is not copied cannot count), but a
+part that was run a second time on a machine can never be collected. Three smaller points of the reviews: `collect`
+sorts the gate's reasons by their wording; `collect --round` prints the events of the first try only; and the
+first lines' sentence on exit code 1 does not say that a record `--parts` leaves out is not copied either.
+
+## Expected outcome
+A part record with a number is published and collected like the first, the ROM is read from the newest build
+record, and what `collect` prints does not depend on the wording of another script's message.
+
+## Proposed change
+- `PART_FILE`, `publish`, `collect`, `plan` and `cannot_count` read a record's highest number, with the same
+  rule as `pre_push.py` (one function shared or the same pattern, said in a comment).
+- `collect` tells the gate's reasons apart by something `pre_push.py` gives it (a code or a key), or the two
+  scripts share the texts; `collect --round` prints the events of the try that is collected.
+- The first lines and `docs/WORKFLOWS.md` say what is true after the change.
+
+## Accepted when
+- New tests, each failing without the change: a machine's second run of a part (a committed failed record, then
+  a passing `run-2`) is published, collected and counted by the gate; a commit whose newest build record is
+  `build.run-2.json` is planned and collected with that ROM; a collected record whose reason has another
+  wording is still sorted right.
+- The existing tests of both files pass unchanged.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
+- 2026-12-30, orchestrator: proposed to approved. a fault of a tool shown by a run of Dec 30 (its evidence line); tool fixes are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work; not started under the audit's present scope
