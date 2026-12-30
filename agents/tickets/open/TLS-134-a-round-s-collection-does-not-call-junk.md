@@ -3,7 +3,7 @@ id: TLS-134
 team: tools
 owner_team: engineering
 title: A round's collection does not call junk comparable
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings ev-2, ev-4, ev-6 (confirmed), ev-3 (confirmed, low)
 depends_on: TLS-111
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/digest.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/tests/test_digest.py
-assignee: -
+assignee: coder-51
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -46,3 +46,5 @@ named twice is a fault, and a count that differs fails the check.
 - 2026-12-30, orchestrator: From the leads' audits of Dec 30: this ticket also belongs to the balance group and the player-experience group in the registry (the digest and the collection the leads read); TLS-152 and TLS-155 build on it.
 - 2026-12-30, orchestrator: section 'Proposed change' written.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: assignee set to 'coder-51' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

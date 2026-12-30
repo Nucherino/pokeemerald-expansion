@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the builds and 
 evidence: the build and the first review of DOC-019 (its Log, Dec 30, commit ac37408d): the balance brief now says that the lead does not start a simulation; agents/teams/README.md ("Who does what", the row Team lead, column "Never") and .claude/agents/team-lead.md do not
 depends_on: DOC-019
 paths: agents/teams/README.md, .claude/agents/team-lead.md
-assignee: -
+assignee: doc-keeper-35
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -47,3 +47,4 @@ The three texts a lead works by say the same: a lead starts no simulator run.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-q.md.
 - 2026-12-30, orchestrator: proposed to approved. a correction of two texts that DOC-019's build and review ask for; no decision about the game, the story or paid work; filed after the owner's answer O27 and approved under CLAUDE.md (documents are built without asking); its paths name no frozen surface, and no model, effort or tool of the seat changes
+- 2026-12-30, orchestrator: assignee set to 'doc-keeper-35' (it was '-').

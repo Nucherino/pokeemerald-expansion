@@ -3,7 +3,7 @@ id: DOC-021
 team: docs
 owner_team: engineering
 title: A page is listed when a file it names changed after it
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four
 evidence: agents/results/audit-dec30/audit/groups.json (the documentation group's findings 1, 3 and 4: pages were written while their subjects still changed; nothing looks again at output a page shows; a fix round cost almost a writing round); the Logs of DOC-010 to DOC-014 (each needed sentences corrected after a ticket merged beside it)
 depends_on: -
 paths: tests/docs_check.py, tests/README.md, docs/WORKFLOWS.md, agents/teams/docs.md
-assignee: -
+assignee: coder-53
 reviewer: -
 tests: python3 tests/docs_check.py; python3 -m unittest discover -s tests -p "test_docs*.py"
 tokens: 0
@@ -52,3 +52,5 @@ writer of the change and the docs team read those pages and no others.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: assignee set to 'coder-53' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
