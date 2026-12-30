@@ -8,6 +8,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import conf  # noqa: E402
+import pre_push  # noqa: E402
+
 SCRIPT = Path(__file__).resolve().parents[1] / "check_config.py"
 REPO = Path(__file__).resolve().parents[3]
 ENTRIES = ["mcp__claude-code-remote", "CronCreate", "CronDelete", "CronList", "ScheduleWakeup", "RemoteTrigger"]
@@ -339,6 +343,131 @@ class Seats(unittest.TestCase):
     def test_no_settings_file(self) -> None:
         (self.root / "agents/config/models.yaml").unlink()
         self.assertTrue(self.faults()[0].startswith("agents/config/models.yaml cannot be used"))
+
+
+class Elsewhere(unittest.TestCase):
+    """The rule `seats` on a model or an effort set where no launcher or role file is: made-up settings and scripts."""
+    FILES, setUp, faults = Seats.FILES, Seats.setUp, Seats.faults
+    LOCAL, PROJECT = ".claude/settings.local.json", ".claude/settings.json"
+
+    def write(self, file: str, content: object) -> None:
+        (self.root / file).parent.mkdir(parents=True, exist_ok=True)
+        (self.root / file).write_text(content if isinstance(content, str) else json.dumps(content))
+
+    def one(self, file: str, content: object, *said: str) -> None:
+        """With this file added, there is one fault for each of these, naming the file; then the file is taken away."""
+        with self.subTest(file=file, content=content):
+            self.write(file, content)
+            faults = self.faults()
+            (self.root / file).unlink()
+            self.assertEqual(len(faults), len(said), faults)
+            for fault, words in zip(faults, said):
+                self.assertTrue(fault.startswith(file) and words in fault, faults)
+
+    def test_a_model_or_an_effort_in_the_projects_settings(self) -> None:
+        allow = {"permissions": {"allow": []}}
+        self.one(self.PROJECT, {**allow, "model": "opus"}, 'it sets model to "opus"')
+        self.one(self.PROJECT, {**allow, "effortLevel": "high"}, 'it sets effortLevel to "high"')
+
+    def test_a_model_or_an_effort_in_the_local_settings(self) -> None:
+        self.one(self.LOCAL, {"model": "opus"}, 'it sets model to "opus"')
+        self.one(self.LOCAL, {"effortLevel": "high", "alwaysThinkingEnabled": True}, "effortLevel", "alwaysThinkingEnabled")
+        hook = {"hooks": {"Stop": [{"hooks": [{"type": "command", "command": "claude -p hi --model opus"}]}]}}
+        self.one(self.LOCAL, hook, "holds --model")
+
+    def test_a_model_or_an_effort_under_env(self) -> None:
+        for file in (self.PROJECT, self.LOCAL):
+            for name in ("ANTHROPIC_MODEL", "CLAUDE_CODE_EFFORT_LEVEL", "CLAUDE_CODE_SUBAGENT_MODEL", "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+                         "MAX_THINKING_TOKENS"):
+                self.one(file, {"env": {name: "opus"}}, f'it sets env.{name} to "opus"')
+
+    def test_a_script_that_is_not_listed(self) -> None:
+        for file, content in (
+                ("agents/players/more.sh", "#!/bin/sh\nclaude -p hi --model opus\n"),
+                ("agents/players/fleet2.sh", 'claude "play the game" \\\n    --effort=max\n'),
+                ("agents/mcp/ask.py", 'command = ["claude", "-p", told, "--model", "opus"]\n'),
+                ("app/dev_scripts/ask.py", 'CLIENT = "claude"\nsubprocess.run([CLIENT, "--model", name])\n'),
+                ("agents/results/x/again.sh", '/usr/local/bin/claude --fallback-model opus\n'),
+                (".githooks/post-commit", "#!/bin/sh\nexec claude --model opus\n"),
+                (".github/workflows/ask.yml", "      run: claude -p hi --model opus\n"),
+                ("Makefile", "ask:\n\tclaude -p hi --model opus\n"),
+                ("start.js", 'spawn("claude", ["--model", "opus"]);\n')):
+            self.one(file, content, "a model or an effort for `claude`")
+
+    def test_a_script_that_sets_a_variable(self) -> None:
+        """Every later `claude` would have it, so the script need not name the program."""
+        self.one("agents/mcp/env.sh", "export ANTHROPIC_MODEL=opus\n", "it holds ANTHROPIC_MODEL")
+        self.one("agents/mcp/env.py", 'os.environ["CLAUDE_CODE_EFFORT_LEVEL"] = "max"\n', "it holds CLAUDE_CODE_EFFORT_LEVEL")
+        path = self.root / "agents/players/interview.py"  # a launcher, and a variable its own comparisons do not count
+        path.write_text(path.read_text() + 'os.environ["CLAUDE_CODE_SUBAGENT_MODEL"] = "opus"\n')
+        self.assertEqual([fault.split(": a model")[0] for fault in self.faults()],
+                         ["agents/players/interview.py: it holds CLAUDE_CODE_SUBAGENT_MODEL"])
+
+    def test_what_sets_nothing(self) -> None:
+        for file, content in (
+                (self.LOCAL, {"permissions": {"allow": ["Bash(claude --model opus)"]}, "env": {"DISPLAY": ":0"}}),
+                ("a.sh", "# claude -p hi --model opus\nclaude --version\n"),
+                ("a.py", 'run("tool", "--model", "x")  # in .claude/, on claude.ai, on the branch claude/a\n'),
+                ("notes.md", "claude --model opus\n"),
+                ("app/src/a.py", "claude --model opus\n"),
+                ("tests/a.py", "claude --model opus\n"),
+                ("agents/orchestrator/tests/a.py", "claude --model opus\n")):
+            self.one(file, content)
+
+    def test_settings_that_are_not_json(self) -> None:
+        self.one(self.LOCAL, "{", "cannot be read")
+        self.one(self.LOCAL, '{"model": "opus", "model": "haiku"}', "the key model is written twice")
+        self.write(self.PROJECT, "{")
+        done = run(self.root)
+        self.assertEqual(len([line for line in done.stdout.splitlines() if line.startswith(self.PROJECT)]), 1, done.stdout)
+        self.assertEqual(done.stderr, "")
+
+    def test_in_a_checkout_the_tracked_files_are_read(self) -> None:
+        def git(*words: str) -> None:
+            subprocess.run(["git", "-C", self.root, *words], check=True, capture_output=True)
+
+        git("init", "-q")
+        git("add", "-A")
+        self.write("tracked.sh", "claude --model opus\n")
+        git("add", "tracked.sh")
+        self.write("not-tracked.sh", "claude --model opus\n")
+        self.assertEqual([fault.split(":")[0] for fault in self.faults()], ["tracked.sh"])
+
+    def test_a_checkout_whose_files_cannot_be_listed(self) -> None:
+        self.write(".git", "gitdir: nowhere\n")
+        self.assertEqual([fault.split(",")[0] for fault in self.faults()], ["the tracked files cannot be listed"])
+
+    def test_the_short_flag_of_a_script_that_is_not_listed(self) -> None:
+        for file, content in (
+                ("agents/players/more.sh", "#!/bin/sh\nclaude -p hi -m opus\n"),
+                ("agents/players/more.sh", 'claude -p hi \\\n    -m "$MODEL"\n'),
+                ("agents/mcp/ask.py", 'command = ["claude", "-p", told, "-m", "opus"]\n'),
+                ("agents/mcp/ask.py", 'command = ["claude", "-m",\n           "claude-opus-4"]\n'),
+                ("agents/mcp/ask.py", 'command = ["claude", "-m", args.model]\n')):
+            self.one(file, content, "a model or an effort for `claude`")
+        self.one(self.LOCAL, {"hooks": {"Stop": [{"hooks": [{"type": "command", "command": "claude -p hi -m opus"}]}]}}, "holds -m opus")
+
+    def test_the_short_flag_of_another_program(self) -> None:
+        for file, content in (("agents/mcp/run.sh", "claude -p hi\npython3 -m unittest\ngit commit -m 'a note'\n"),
+                              ("agents/mcp/run.py", 'subprocess.run(["claude", "-p", told])\nsubprocess.run([sys.executable, "-m", "pip"])\n')):
+            self.one(file, content)
+
+    def test_a_fallback_model_in_a_launcher(self) -> None:
+        for name in ("batch.sh", "playthrough.py", "interview.py"):
+            with self.subTest(name):
+                path = self.root / "agents/players" / name
+                before = path.read_text()
+                path.write_text(before + "claude -p x --fallback-model opus\n")
+                faults = self.faults()
+                path.write_text(before)
+                self.assertEqual(len(faults), 1, faults)
+                self.assertTrue(faults[0].startswith(f"agents/players/{name}: its model is set in a way"), faults)
+
+    def test_the_push_gate_reads_a_pass(self) -> None:
+        """The gate's own pattern for this check, on what the check prints for this repository."""
+        check = conf.load(REPO / "agents/config/test-routing.yaml")["checks"]["config"]
+        done = run()
+        self.assertEqual(pre_push.judge(check, done.returncode, done.stdout), ("passed", ""), done.stdout + done.stderr)
 
 
 if __name__ == "__main__":

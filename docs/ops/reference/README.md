@@ -54,7 +54,7 @@ That is what it printed on Dec 30, before TLS-109 reached `dev`. `as_of: "2026-1
 | 1 | `grep -c "^. [0-9]" docs/ops/reference/unsafe-paths.md` | `15` (the rows of the table) |
 | 2 | `python3 agents/tickets/ticket.py check` | `357 tickets, 0 faults` |
 | 3 | `python3 agents/tickets/ticket.py --help` | `usage: ticket.py [-h] {new,propose,set,yes,move,log,section,check,board} ...` |
-| 4 | `python3 agents/orchestrator/check_config.py` | `checked agents/config/models.yaml against ...: 0 faults` |
+| 4 | `python3 agents/orchestrator/check_config.py` | `checked the settings files and ... agents/teams/README.md: 0 faults` |
 | 5 | `grep -e "^in_force:" -e "^as_of:" agents/config/models.yaml` | `in_force: true`, `as_of: "2026-12-30"` |
 | 6 | `python3 tests/evidence_check.py` | `...: 0 changed or missing` |
 | 7 | `python3 agents/orchestrator/reference.py --check` | `6 reference pages checked, 0 differ` |

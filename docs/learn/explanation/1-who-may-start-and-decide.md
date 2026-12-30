@@ -85,11 +85,12 @@ reads files, so you can run it:
 python3 agents/orchestrator/check_config.py
 ```
 
-It prints this (the first line is shortened here; the count of role files can differ for you):
+It prints this (the first line is shortened here; the counts of role files and scripts can differ for you). The
+second line is about each agent's model and its **effort**, how hard the model is set to think:
 
 ```
 checked 9 role files (analyst, ..., team-lead) for the session tools: ...: 0 faults
-checked agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
+checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
 ```
 
 This shows what the files ask for, not what the running agent gets. About the tool that starts another agent

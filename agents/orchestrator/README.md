@@ -40,7 +40,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `run_job.py` | runs one job of the queue on a machine, after checking that it is the queue's and of this commit and ROM |
 | `locks.py` | one job a group of run folders, the machine's emulators counted, limits on waiting and on running |
 | `job_auth.py` | whether a play job may start players here, and what the spending approval covers |
-| `check_config.py` | the role files, the launchers and the teams guide say what `agents/config/models.yaml` says |
+| `check_config.py` | the role files, the launchers and the teams guide say what `agents/config/models.yaml` says, and no project settings file or other tracked script sets a model or an effort |
 | `conf.py` | reads the settings files (a small, strict part of YAML) |
 | `aggregate.py` | one round's games and jobs into its `manifest.json`; what is missing is said, not guessed |
 | `digest.py` | counts a round's stored interview answers |

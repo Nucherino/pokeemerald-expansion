@@ -10,10 +10,18 @@ which seats have none. A role file, a launcher's own default or a table in agent
 something else is a fault, and so is a script or a document that still names the proposed table of Dec 29 or the
 folder of its draft role files.
 
+A model or an effort set elsewhere (also the rule `seats`): a key of .claude/settings.json or settings.local.json, at
+any depth, whose name says model, effort or thinking; and a tracked script that is not one of the three launchers and
+names the client's variables for them, or names the `claude` program and holds --model, --fallback-model, --effort, or
+-m before a model's name or a variable named for one (so that `python -m` is left alone). Read are shell,
+Python and JavaScript files, Makefiles, what is in .github/ as YAML and any file that starts with `#!`; not read are
+the game under app/ (app/dev_scripts/ is), the two folders of tests and this file. Comment lines do not count. A flag
+put together at run time, handed to another script that hands it on, or -m before any other word is not found.
+
 The project's settings (the rule `unasked`, the owner's yes of Dec 30, TLS-115): .claude/settings.json lets nothing run
 without a question. It is JSON whose one key is `permissions`, whose one key is `allow`, an empty list; anything else
-there is a fault. It does not hold what else a session is given: .claude/settings.local.json, a user's own settings and
-a session's permission mode are not read. A session whose mode does not ask can still run a command; the evidence the
+there is a fault. It does not hold what else a session is given: for this rule .claude/settings.local.json, a user's
+own settings and a session's permission mode are not read. A session whose mode does not ask can still run a command; the evidence the
 repository has for that is the cloud session of agents/results/audit-dec30/probe/driver.md, which ran its job's commands
 at a commit whose settings named none of them.
 
@@ -22,7 +30,9 @@ withholds the tools (also those loaded later through a search) is shown only by 
 waits for the owner's yes.
 """
 import json
+import os
 import re
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -71,12 +81,12 @@ def session_tools(root: Path) -> tuple[str, list[str]]:
 # value (every match must be that value), then patterns with how often each must be found, so that a second way of
 # setting it in the same file is a fault. Shell files are read without their comment lines.
 OTHER_WAYS = {  # ways a Python launcher could set them that are not the one way it does: none may be found
-    "model": {r"\bargs\.model\s*=(?!=)": 0, r"set_defaults\(": 0, r"ANTHROPIC_MODEL": 0, r"""["']-m["']""": 0, r"setattr\(\s*args": 0, r"--model=": 0},
+    "model": {r"\bargs\.model\s*=(?!=)": 0, r"set_defaults\(": 0, r"ANTHROPIC_MODEL": 0, r"""["']-m["']""": 0, r"setattr\(\s*args": 0, r"--model=": 0, r"--fallback-model": 0},
     "effort": {r"\bargs\.effort\s*=(?!=)": 0, r"--effort=": 0},
 }
 WRITTEN = {
     "agents/players/batch.sh": {
-        "model": (r"\$\{MODEL:-([\w.-]+)\}", {r"--model\b": 1, r'--model "?\$\{MODEL:-[\w.-]+\}': 1, r"(?<![\w-])-m\b": 0}),
+        "model": (r"\$\{MODEL:-([\w.-]+)\}", {r"--model\b": 1, r'--model "?\$\{MODEL:-[\w.-]+\}': 1, r"(?<![\w-])-m\b": 0, r"--fallback-model": 0}),
         "effort": (r"\$\{EFFORT:-(\w+)\}", {r"--effort\b": 1, r'--effort "?\$\{EFFORT:-\w+\}': 1})},
     "agents/players/playthrough.py": {
         "model": (r'add_argument\("--model", default="([\w.-]+)"', {r'add_argument\(\s*"--model"': 1, r'"--model",\s*["\']': 0, **OTHER_WAYS["model"]}),
@@ -99,6 +109,85 @@ SCANNED = ("agents", "tests", "docs", "app/dev_scripts", ".githooks", ".github",
 ALSO = ("Makefile", "app/Makefile", "app/*.mk", "app/*.md", "*.md", "*.sh", "*.py", "*.json", "*.toml", "*.yaml", "*.yml")  # by pattern
 NOT_SCANNED = ("agents/runs/", "agents/saved_runs/", "agents/results/", "agents/tickets/",
                "agents/orchestrator/check_config.py", "agents/orchestrator/tests/")
+
+
+# Where else a model or an effort could be set: see the head of this file.
+SETTINGS_FILES = (SETTINGS, ".claude/settings.local.json")
+VARIABLES = r"\b(?:ANTHROPIC_(?:\w+_)?MODEL|CLAUDE_CODE_SUBAGENT_MODEL|CLAUDE_CODE_EFFORT_LEVEL|MAX_THINKING_TOKENS)\b"
+COMPARED = ("ANTHROPIC_MODEL", "CLAUDE_CODE_EFFORT_LEVEL")  # in a launcher, its entry in WRITTEN counts these two
+FLAGS = r"(?<![\w-])--(?:fallback-)?(?:model|effort)(?![\w-])"
+PROGRAM = r"(?<![\w.-])claude(?![\w./-])"  # the word, not .claude/, claude.ai or a branch claude/...
+SHORT = (r"""(?<![\w-])-m(?:["']?[\s,\\]*["']?(?:opus|sonnet|haiku|fable|best|claude-[\w.-]+|\$\{?\w*(?i:model))"""
+         r"""|["'],\s*[\w.]*(?i:model))""")  # claude's -m: only before what reads as a model
+SCRIPTS = (".sh", ".bash", ".zsh", ".py", ".js", ".mjs", ".cjs", ".ts", ".mk")
+NOT_READ = ("app/", "tests/", "agents/orchestrator/tests/", "agents/orchestrator/check_config.py")  # but app/dev_scripts/ is read
+
+
+def tracked(root: Path) -> list[str]:
+    """The files git tracks under root. A folder that is no checkout (a made-up one) is walked."""
+    if not (root / ".git").exists():
+        return sorted(path.relative_to(root).as_posix() for path in root.rglob("*") if path.is_file())
+    # a hook's environment can point git at another checkout than the one asked about
+    env = {key: value for key, value in os.environ.items() if key not in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_COMMON_DIR")}
+    done = subprocess.run(["git", "-C", str(root), "ls-files", "-z"], capture_output=True, env=env, check=True)
+    return os.fsdecode(done.stdout).split("\0")[:-1]
+
+
+def settings_faults(root: Path) -> list[str]:
+    faults = []
+    for name in SETTINGS_FILES:
+        if not (root / name).exists():
+            continue
+        try:
+            left = [((), json.loads((root / name).read_text(), object_pairs_hook=once))]
+        except (OSError, ValueError, RecursionError) as error:
+            if name != SETTINGS:  # the rule `unasked` says this about SETTINGS
+                faults.append(f"{name} cannot be read: {error}")
+            continue
+        while left:  # not by recursion: a deep file must not end in a traceback
+            at, value = left.pop(0)
+            if at and re.search(r"(?i)model|effort|thinking", at[-1]):
+                faults.append(f"{name}: it sets {json.dumps('.'.join(at))[1:-1]} to {json.dumps(value)[:80]}")
+            elif isinstance(value, (dict, list)):
+                left += [((*at, str(key)), inner) for key, inner in (value.items() if isinstance(value, dict) else enumerate(value))]
+            elif isinstance(value, str) and at[:1] != ("permissions",):  # a hook's command; a permission rule sets nothing
+                short = f"|{SHORT}" if re.search(PROGRAM, value) else ""
+                if found := re.search(f"{FLAGS}|{VARIABLES}{short}", value):
+                    faults.append(f"{name}: {json.dumps('.'.join(at))[1:-1]} holds {' '.join(found[0].split())}: {json.dumps(value)[:80]}")
+    return faults
+
+
+def set_elsewhere(root: Path) -> tuple[int, list[str]]:
+    """A model or an effort in a settings file, or in a script that is not compared. Also: how many scripts were read."""
+    faults, read = settings_faults(root), 0
+    try:
+        files = tracked(root)
+    except (OSError, subprocess.CalledProcessError) as error:
+        return read, faults + [f"the tracked files cannot be listed, so no script was read: {error}"]
+    for name in files:
+        path = root / name
+        if name.startswith(NOT_READ) and not name.startswith("app/dev_scripts/") or not path.is_file():
+            continue
+        try:
+            with path.open("rb") as file:
+                start = file.read(2)
+                if not (name.endswith(SCRIPTS) or Path(name).name == "Makefile" or start == b"#!"
+                        or name.startswith(".github/") and name.endswith((".yml", ".yaml"))):
+                    continue
+                text = (start + file.read()).decode(errors="replace")
+        except OSError as error:
+            faults.append(f"{name} cannot be read: {error}")
+            continue
+        read += 1
+        comment = ("//", "/*", "* ") if name.endswith((".js", ".mjs", ".cjs", ".ts")) else "#"
+        code = "\n".join(line for line in text.split("\n") if not line.lstrip().startswith(comment))
+        found = set(re.findall(VARIABLES, code)) - set(COMPARED if name in WRITTEN else ())
+        if name not in WRITTEN and re.search(PROGRAM, code):
+            found |= set(re.findall(FLAGS, code)) | ({"-m"} if re.search(SHORT, code) else set())  # a match can span lines
+        if found:
+            faults.append(f"{name}: it holds {', '.join(sorted(found))}: a model or an effort for `claude` that is not "
+                          f"compared with models.yaml")
+    return read, faults
 
 
 def code_of(file: str, text: str) -> str:
@@ -246,7 +335,10 @@ def seats(root: Path) -> tuple[str, list[str]]:
                 continue
             faults += [f"{name}: it names {word}, which is gone: the seats in force are in agents/config/models.yaml"
                        for word in RETIRED if word in text]
-    return checked, faults
+    read, elsewhere = set_elsewhere(root)
+    # the push gate reads the end of this line (agents/config/test-routing.yaml): what is new stands before it
+    checked = f"the settings files and {read} scripts for a model or an effort set elsewhere, and {checked}"
+    return checked, faults + elsewhere
 
 
 def once(pairs: list) -> dict:
