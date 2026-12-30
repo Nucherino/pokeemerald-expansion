@@ -220,7 +220,8 @@ Your count of tickets will differ. `echo $?` prints the **exit code** of the com
 program leaves behind when it ends, where 0 means that all went well.
 
 A ticket is a plain file, so anyone who can write files can change one without the tool. `check` reads every
-ticket again and says what is not as the tool would have left it.
+ticket again and says what is not as the tool would have left it. It reads the **board** too: the lists of the
+tickets that the tool writes into `agents/tickets/BOARD.md` and, for the closed ones, `agents/tickets/CLOSED.md`.
 
 ## The words that write (not part of this lesson)
 
@@ -246,7 +247,8 @@ Both answers are shown by tests in `agents/orchestrator/tests/test_tickets.py`
 - `sed` or `ls` says that there is no such file: you are not in the top folder of the clone.
 - Python stops with an error before it prints anything of the tool's: see which Python you run (3.10 or newer).
 - `check` lists faults and a line like `N tickets, M faults`, and its exit code is 1: a ticket is not as the rules
-  say. Do not edit ticket files to quiet it. Tell the orchestrator the lines it printed.
+  say, or the board is not what the tool would write. Do not edit those files to quiet it. Tell the orchestrator
+  the lines it printed.
 
 ## What you saw
 

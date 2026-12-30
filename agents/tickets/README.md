@@ -23,8 +23,8 @@ It refuses to write in a linked worktree (a coder's, a reviewer's) and holds a l
 cannot give out one number. `check` changes nothing and runs anywhere (it also lists, as notes, "Closed tickets
 whose files changed", below). The tool cannot see a second clone of the
 repository; there the rule is what holds. A ticket is a file, and whoever can write files can write into one
-without the tool: the rules below are what the tool does when it is asked, and `check` reads every ticket again
-and says what is not as the tool would have left it:
+without the tool: the rules below are what the tool does when it is asked, and `check` reads every ticket, the
+board and the closed list again and says what is not as the tool would have left it:
 
 - a header that cannot be read, a missing section (What, Proposed change and Log for a ticket from the old form; all
   six for a new one), a file in `open/` that is no ticket;
@@ -34,7 +34,11 @@ and says what is not as the tool would have left it:
   being built; a `complete` one stays right when a dependency that was complete is reopened), and dependencies in a
   circle;
 - nothing under What from `proposed` on, or under Accepted when from `approved` on (tickets from the old form excepted);
-- a yes dated after today.
+- a yes dated after today;
+- a ticket in `archive/` whose Log has a line that begins as the builder's line of `set ID assignee NAME` and is
+  not that whole line;
+- `BOARD.md` or `CLOSED.md` that is not what `board` would write: one fault each. It names the first line that
+  differs; for a page that is missing or cannot be read, it says that it cannot be read and names no line.
 
 A team lead proposes tickets in a proposals file (below), a coder gives its log line in its report, and the
 orchestrator files both.

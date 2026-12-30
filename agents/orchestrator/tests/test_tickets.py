@@ -1154,6 +1154,7 @@ class ChangedSinceClosed(History):
         self.commit("and again", **{"lib/z.c": "y"})
         note = f"note: {changed} (complete in {closing[:10]}): app/x has a later commit, {first[:10]}, and 2 more after it"
         self.assertEqual(self.t.changed_since_closed(base), [note])
+        self.assertEqual(self.command("board")[0], 0)  # `check` asks for a board that is as the tickets are
         code, said, errors = self.command("check", "--base", base)
         self.assertEqual((code, said.splitlines()[-1], errors), (0, "5 tickets, 0 faults", note))
         self.assertNotIn(untouched, errors)
@@ -1179,10 +1180,62 @@ class ChangedSinceClosed(History):
     def test_check_says_in_one_line_that_it_could_not_read_the_start(self) -> None:
         self.commit("start")
         self.new()
+        self.assertEqual(self.command("board")[0], 0)  # `check` asks for a board that is as the tickets are
         for words, base in ((("check",), "refs/remotes/origin/dev"), (("check", "--base", "nothing"), "nothing")):
             with self.subTest(words=words):
                 self.assertEqual(self.command(*words), (0, "1 tickets, 0 faults",
                                  f"note: closed tickets whose files changed afterwards are not listed: git knows no commit {base!r} here"))
+
+
+class CheckPages(History):
+    """`check` holds BOARD.md and CLOSED.md to what `board` would write: a push of ticket files runs no other test of it."""
+
+    def files(self) -> dict:
+        return {path.relative_to(self.here).as_posix(): (path.stat().st_mtime_ns, path.read_bytes())
+                for path in self.here.rglob("*") if path.is_file()}
+
+    def test_a_board_or_a_closed_list_that_is_not_what_board_writes_fails_check(self) -> None:
+        first, _, done = (self.new(title) for title in ("First", "Second", "Done"))
+        self.to(done, "complete")
+        self.assertEqual(self.command("board")[0], 0)
+        self.assertEqual(self.command("check")[:2], (0, "3 tickets, 0 faults"))  # nothing changed: it passes
+        self.commit("as the tool left it")
+        pages = {name: (self.here / name).read_text() for name in ("BOARD.md", "CLOSED.md")}
+        row = lambda page, ticket_id: next(n for n, line in enumerate(pages[page].split("\n"), 1) if line.startswith(f"| [{ticket_id}]"))  # noqa: E731
+        for wrong, page, text, line in (
+                ("a board that lacks a ticket", "BOARD.md", re.sub(rf"\| \[{first}\].*\n", "", pages["BOARD.md"]), row("BOARD.md", first)),
+                ("a wrong line in the closed list", "CLOSED.md", pages["CLOSED.md"].replace("| Done |", "| Gone |"), row("CLOSED.md", done)),
+                ("a last line that is cut off", "CLOSED.md", pages["CLOSED.md"].rstrip("\n"), len(pages["CLOSED.md"].split("\n"))),
+                ("no board", "BOARD.md", None, None)):
+            with self.subTest(wrong=wrong):
+                if text is None:
+                    (self.here / page).unlink()
+                else:
+                    self.assertNotEqual(text, pages[page])
+                    (self.here / page).write_text(text)
+                self.commit(wrong)
+                before = self.files()
+                code, said, _ = self.command("check")
+                self.assertEqual((code, len(said.splitlines()), said.splitlines()[-1]), (1, 2, "3 tickets, 1 faults"), said)
+                self.assertTrue(said.startswith(f"{page}: " + (f"line {line} is not what" if line else "it cannot be read")), said)
+                self.assertEqual((self.files(), self.git("status", "--short")), (before, ""))  # it only read
+                (self.here / page).write_text(pages[page])
+        self.new("Filed, and the board not written again")
+        code, said, _ = self.command("check")
+        self.assertEqual((code, said.splitlines()[-1]), (1, "4 tickets, 1 faults"), said)
+        self.assertRegex(said, r"^BOARD\.md: line [0-9]+ is not what `ticket\.py board` would write: ")
+
+    def test_a_builders_line_that_would_not_be_read_fails_check_once_the_ticket_is_closed(self) -> None:
+        one = self.new()
+        self.t.log(one, "assignee set to 'coder-9' for the second try")
+        self.assertEqual(self.command("board")[0], 0)
+        self.assertEqual(self.command("check")[:2], (0, "1 tickets, 0 faults"))
+        self.to(one, "complete")
+        self.assertEqual(self.command("board")[0], 0)
+        code, said, _ = self.command("check")
+        name = self.t.find(one)[0].name
+        self.assertEqual((code, said.splitlines()), (1, [f"{name}: a line of its Log begins as the tool's line for a builder and is not that line, "
+                                                         "so no builder is read from it", "1 tickets, 1 faults"]))
 
 
 class RealDay(Made):

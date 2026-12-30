@@ -78,6 +78,9 @@ BESIDE_APPROVALS = ["agents/orchestrator/aggregate.py", "agents/players/fleet_ma
 # The rules as they were at d30a5046 (TLS-120), kept here because a shallow checkout does not hold that commit: no
 # tracked file asks for fewer checks than under these, the documents under agents/mcp/ excepted. A change that means
 # to ask for fewer changes this copy too and says why.
+# Changed by TLS-138: a ticket's file, BOARD.md and CLOSED.md ask for no config and no orchestrator-tests: `ticket.py
+# check`, run for every change, now holds what only the orchestrator's tests compared them with, and check_config.py
+# reads nothing under agents/tickets/.
 FLOOR = r'''
 rules:
   - paths: ["app/**", Makefile]
@@ -125,6 +128,7 @@ rules:
       - agents/players/playthrough.py
       - agents/players/interview.py
       - ".githooks/**"
+    except: [agents/tickets/BOARD.md, agents/tickets/CLOSED.md, "agents/tickets/open/*.md", "agents/tickets/archive/*.md"]
     checks: [config, orchestrator-tests]
     why: "roles, seats, settings, tickets and the orchestrator's scripts"
   - paths: ["agents/sim/**"]
@@ -239,6 +243,26 @@ class Routing(unittest.TestCase):
     def test_a_document_under_agents_mcp_asks_for_no_emulator_and_no_build(self) -> None:
         checks = needs("agents/mcp/README.md")
         self.assertEqual(sorted(name for name in checks if TABLE["checks"][name]["tier"] != "quick" or TABLE["checks"][name].get("needs_rom")), [])
+
+    def test_a_ticket_the_board_and_the_closed_list_ask_for_the_always_run_checks_only(self) -> None:
+        always = set(TABLE["always"])
+        opened = next(name for name in FILES if name.startswith("agents/tickets/open/"))
+        closed = next(name for name in FILES if name.startswith("agents/tickets/archive/"))
+        pages = ["agents/tickets/BOARD.md", "agents/tickets/CLOSED.md"]
+        for path in (opened, closed, *pages):
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertEqual(needs(path), always)
+        self.assertEqual(set(pre_push.needed([opened, closed, *pages], TABLE)[0]), always)
+        self.assertNotIn("orchestrator-tests", always)
+        # the tool, its document and its table; the queue's file, which test_scheduler.py reads as it is
+        for path in ("agents/tickets/ticket.py", "agents/tickets/README.md", "agents/tickets/migration.tsv", "agents/orchestrator/queue.json"):
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertLessEqual(set(SETTINGS), needs(path))
+        for script in ("agents/tickets/ticket.py", "agents/orchestrator/scheduler.py"):
+            with self.subTest(beside=script):
+                self.assertLessEqual(set(SETTINGS), set(pre_push.needed([opened, script], TABLE)[0]))
 
     def test_what_approves_a_paid_job_is_guarded_and_the_files_beside_it_are_not(self) -> None:
         for path in [*APPROVALS, *BESIDE_APPROVALS]:

@@ -9,7 +9,7 @@
                                      [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)
     python3 agents/tickets/ticket.py section ID NAME "TEXT" [--by WHO]   (What, Expected outcome, Proposed change or
                                                             Accepted when of a ticket that is not yet approved)
-    python3 agents/tickets/ticket.py check [--base COMMIT]   (every ticket against the rules; changes nothing)
+    python3 agents/tickets/ticket.py check [--base COMMIT]   (tickets against the rules, board and closed list; changes nothing)
     python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 
 README.md in this folder says what the fields and states mean, which moves are legal and what each one needs.
@@ -436,14 +436,23 @@ def faults(rows: list[tuple[Path, dict]] | None = None) -> list[str]:
     return out
 
 
-def file_all() -> None:
-    """Moves each ticket to where its state says it lives: archive/ once complete or rejected, open/ otherwise."""
+def home_of(path: Path, t: dict) -> Path:
+    """Where the ticket's file belongs: in archive/ once complete or rejected, in open/ otherwise. A file that cannot be
+    read as a ticket stays where it is."""
     open_folder, archive = folders()
+    home = archive if t.get("status") in CLOSED else open_folder
+    if whole(t) and t["status"] in STATES and path.parent != home and not (home / path.name).exists():  # never over another file
+        return home / path.name
+    return path
+
+
+def file_all() -> None:
+    """Moves each ticket to where `home_of` says it belongs."""
     for path, t in tickets():
-        home = archive if t.get("status") in CLOSED else open_folder
-        if whole(t) and t["status"] in STATES and path.parent != home and not (home / path.name).exists():  # never over another file
-            home.mkdir(exist_ok=True)
-            path.rename(home / path.name)
+        home = home_of(path, t)
+        if home != path:
+            home.parent.mkdir(exist_ok=True)
+            path.rename(home)
 
 
 def log_line(who: str, text: str) -> str:
@@ -715,14 +724,12 @@ def propose(path: Path) -> list[Path]:
     return made
 
 
-def board() -> list[str]:
-    """Writes BOARD.md and CLOSED.md from the tickets as they are and returns what is wrong with them. The board has the
-    open tickets' tables and a count for each closed state; the closed tickets' tables are in CLOSED.md, so that the
-    board, which every session is told to look at, does not grow with them. A ticket whose header cannot be read is
-    named above the board's tables and is in no table."""
-    file_all()
-    wrong = faults()
-    rows = [(p, t) for p, t in tickets() if whole(t) and t["status"] in STATES]
+def pages() -> dict[str, str]:
+    """BOARD.md and CLOSED.md as the tickets make them, by name; nothing is written. The board has the open tickets'
+    tables and a count for each closed state; the closed tickets' tables are in CLOSED.md, so that the board, which
+    every session is told to look at, does not grow with them. A ticket whose header cannot be read is named above the
+    board's tables and is in no table."""
+    rows = [(home_of(p, t), t) for p, t in tickets() if whole(t) and t["status"] in STATES]
     damaged = [p.name for p, t in tickets() if not (whole(t) and t["status"] in STATES)]
     rank = {name: index for index, name in enumerate([*PRIORITIES, UNKNOWN])}
     cell = lambda text: text.replace("|", "\\|")  # noqa: E731
@@ -750,10 +757,50 @@ def board() -> list[str]:
             page.append(f"| [{t['id']}]({path.relative_to(HERE).as_posix()}) | {t['team']} | {t['owner_team']} | {cell(t['title'])} | "
                         f"{'' if t['priority'] == UNKNOWN else t['priority']} | {t['seen']} | {t['size']} | {owner} | {who('assignee')} | {who('reviewer')} |")
         page.append("")
-    (HERE / "BOARD.md").write_text("\n".join([*out, "## Closed", "", *counts, ""]))
-    (HERE / "CLOSED.md").write_text("\n".join(closed))
-    print(f"{len(rows)} tickets: " + ", ".join(f"{sum(t['status'] == s for _, t in rows)} {s}" for s in BOARD))
+    return {"BOARD.md": "\n".join([*out, "## Closed", "", *counts, ""]), "CLOSED.md": "\n".join(closed)}
+
+
+def board() -> list[str]:
+    """Writes BOARD.md and CLOSED.md from the tickets as they are and returns what is wrong with the tickets."""
+    file_all()
+    wrong = faults()
+    for name, text in pages().items():
+        (HERE / name).write_text(text)
+    states = [t["status"] for _, t in tickets() if whole(t) and t["status"] in STATES]
+    print(f"{len(states)} tickets: " + ", ".join(f"{states.count(s)} {s}" for s in BOARD))
     return wrong
+
+
+def stale_pages() -> list[str]:
+    """One fault for BOARD.md and one for CLOSED.md when it is not what `board` would write, naming the first line that
+    differs. Both are only read."""
+    out = []
+    for name, wanted in pages().items():
+        try:
+            found = (HERE / name).read_text()
+        except (OSError, UnicodeError):
+            out.append(f"{name}: it cannot be read, so it is not what `ticket.py board` would write")
+            continue
+        if found != wanted:
+            has, writes = found.split("\n"), wanted.split("\n")
+            at = next((n for n, (a, b) in enumerate(zip(has, writes)) if a != b), min(len(has), len(writes)))
+            said = [repr(lines[at][:200]) if at < len(lines) else "no line" for lines in (has, writes)]
+            out.append(f"{name}: line {at + 1} is not what `ticket.py board` would write: the file has {said[0]}, `board` writes {said[1]}")
+    return out
+
+
+def unread_builders() -> list[str]:
+    """One fault for each ticket in archive/ whose Log has a line that begins as the builder's line of `set` and is not
+    that line: `earlier_builders` reads no name from it, so that builder could review the ticket once it is reopened."""
+    out = []
+    for path, _ in tickets():
+        if path.parent != folders()[1]:
+            continue
+        body = body_of(path)
+        begun = re.findall(r"(?m)^- [0-9-]+, [^:\n]+: assignee set to '([^']*)'", section(body, "Log"))
+        if begun != earlier_builders(body):
+            out.append(f"{path.name}: a line of its Log begins as the tool's line for a builder and is not that line, so no builder is read from it")
+    return out
 
 
 def main_checkout() -> bool:
@@ -810,7 +857,7 @@ def main(arguments: list[str] | None = None) -> int:
     WRITTEN.clear()
     try:
         if a.command == "check":
-            wrong = faults()
+            wrong = faults() + unread_builders() + stale_pages()
             print("\n".join(wrong + [f"{len(tickets())} tickets, {len(wrong)} faults"]), flush=True)
             # On stderr, after the usual lines: the last line of the output that is read stays the count.
             print("".join(f"{note}\n" for note in changed_since_closed(a.base)), end="", file=sys.stderr)

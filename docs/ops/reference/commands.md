@@ -160,7 +160,7 @@ python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the tic
                                  [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)
 python3 agents/tickets/ticket.py section ID NAME "TEXT" [--by WHO]   (What, Expected outcome, Proposed change or
                                                         Accepted when of a ticket that is not yet approved)
-python3 agents/tickets/ticket.py check [--base COMMIT]   (every ticket against the rules; changes nothing)
+python3 agents/tickets/ticket.py check [--base COMMIT]   (tickets against the rules, board and closed list; changes nothing)
 python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 ```
 

@@ -240,6 +240,8 @@ rules:
       - app/src/monotype/trials.c
     checks: [tools]
     why: "tests/tools_check.py loads, copies or reads them by path"
+  # A ticket's file, the board and the closed list are left out: what was compared with them only in the orchestrator's
+  # tests, `ticket.py check` compares itself, for every change. The queue's file stays in: a test reads the real one.
   - paths:
       - ".claude/**"
       - "agents/config/**"
@@ -247,6 +249,7 @@ rules:
       - "agents/tickets/**"
       - agents/teams/README.md
       - ".githooks/**"
+    except: [agents/tickets/BOARD.md, agents/tickets/CLOSED.md, "agents/tickets/open/*.md", "agents/tickets/archive/*.md"]
     checks: [config, orchestrator-tests]
     why: "roles, seats, settings, tickets and the orchestrator's scripts"
   - paths: ["agents/players/**", app/Makefile, "agents/saved_runs/**", "agents/results/rounds/**", agents/results/playthrough_runs.csv]
