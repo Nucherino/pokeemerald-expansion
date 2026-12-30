@@ -9,6 +9,7 @@ on the job's commit), and stand-in tools. Nothing is fetched from GitHub and not
 """
 import argparse
 import ast
+import fcntl
 import gzip
 import hashlib
 import json
@@ -596,7 +597,7 @@ class LimitsAreDevs(Made):
 # fought again, and the new rows are appended to it
 SIM_KIND = ('  made-sim:\n    priority: blocking-test\n    emulators: 0\n    cores: 1\n    groups: [sim]\n    minutes: 20\n    retries: 1\n'
             '    needs_model: false\n    commands:\n      - start: [python3, tests/made_sim.py]\n'
-            '        rest: " -n [0-9]+ --out agents/results/rounds/[a-z0-9/_.-]+[.]csv"\n')
+            '        rest: " -n [0-9]+ --out agents/results/rounds/[a-z0-9/_.-]+[.]csv( [A-Za-z0-9_.=-]+)*"\n')
 MADE_SIM = """import csv, os, sys
 out, teams = sys.argv[sys.argv.index('--out') + 1], int(sys.argv[sys.argv.index('-n') + 1])
 new = not os.path.exists(out)
@@ -669,8 +670,8 @@ class TopUp(Made):
         self.commit = self.push("stored results")
         self.git(self.work, "pull", "-q")
 
-    def sim(self, name: str, teams: int, **more) -> dict:
-        command = ["python3", "tests/made_sim.py", "-n", str(teams), "--out", f"{JOBS}/{name}/sim.csv"]
+    def sim(self, name: str, teams: int, mode: str = "--mode controlled", **more) -> dict:
+        command = ["python3", "tests/made_sim.py", "-n", str(teams), "--out", f"{JOBS}/{name}/sim.csv", *mode.split()]
         return self.job(name, kind="made-sim", command=command, round="r1", **more)
 
     def done(self, name: str, *words: str) -> None:
@@ -876,6 +877,45 @@ class TopUp(Made):
                     self.assign({**job, "tries": attempt})
                 self.done("second")
                 self.assertEqual((left.read_bytes(), out.read_bytes()), (kept, rows(0, 1, 2)))
+
+    def test_a_top_up_that_does_not_ask_for_the_controlled_mode_is_refused_with_nothing_written(self) -> None:
+        self.game()
+        self.stored({EARLIER: rows(0, 1)})
+        named = [[EARLIER, sha(rows(0, 1))]]
+        why = "it has `builds_on` and its command does not ask for `--mode controlled`"
+        for words in ("", "--mode played", "--mode controlled --mode played", "--mode=controlled", "--mo controlled",
+                      "--mode controlled --mo played", "--mode controlled --m=played", "--mode controlled --mode", "--mode Controlled",
+                      "--types controlled", "--mode controlled --config made.json", "--mode controlled --conf=made.json"):
+            with self.subTest(words=words):
+                shutil.rmtree(self.work / JOBS / "second", ignore_errors=True)  # what a case that was let through left
+                (self.work / "agents/runs/fought.txt").unlink(missing_ok=True)
+                self.assign(self.sim("second", 3, words, builds_on=named))
+                self.refused(why)  # exit 3, one line, no job folder (so no --out file and no settings file), nothing fought
+                with open(self.root / "locks/job-second.lock") as handle:  # this raises while a run holds the job
+                    fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        for words in ("", "--mode played"):
+            with self.subTest("here", words=words):
+                shutil.rmtree(self.work / JOBS / "second", ignore_errors=True)
+                queue = json.dumps({"jobs": [self.sim("second", 3, words, where="here", state="waiting", slot=None, builds_on=named)]})
+                self.write(self.work, QUEUE, queue)
+                self.refused(why, "second", "--here")
+                self.assertEqual((self.work / QUEUE).read_text(), queue)  # the queue records no start
+
+    def test_the_last_mode_decides_for_a_top_up_and_a_job_without_builds_on_runs_in_either(self) -> None:
+        self.game()
+        self.stored({EARLIER: rows(0, 1)})
+        named = [[EARLIER, sha(rows(0, 1))]]
+        for name, words in (("plain", ""), ("played", "--mode played")):
+            with self.subTest(name):
+                self.assign(self.sim(name, 1, words))
+                self.done(name)
+        self.assign(self.sim("second", 3, "--mode controlled --mode played", builds_on=named))
+        done = self.run_job("second", "--slot", "3")
+        self.assertEqual((done.returncode, (self.work / JOBS / "second").exists()), (3, False), done.stderr)
+        self.assertIn("does not ask for `--mode controlled`", done.stderr)
+        self.assign(self.sim("second", 3, "--mode played --mode controlled", builds_on=named))
+        self.done("second")
+        self.assertEqual((self.work / JOBS / "second/sim.csv").read_bytes(), rows(0, 1, 2))
 
     def test_the_settings_compared_are_the_ones_the_simulator_hashes(self) -> None:
         tree = ast.parse((REPO / "agents/sim/sim.py").read_text())  # read, never imported: the module starts its main()

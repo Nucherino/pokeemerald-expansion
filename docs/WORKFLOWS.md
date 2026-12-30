@@ -759,14 +759,16 @@ plans. The file starts nothing.
     of those two is there and does not begin with those rows or runs, or the settings file holds a later run with
     other settings. What an earlier try left that passes this is kept. `sim.py` does not fight again a fight that
     has a result in the `--out` (`won`, `lost`, `drew` or `impossible`); any other, such as a `timeout`, is fought
-    again. In the controlled mode, the planner's, `sim.py` stops a job whose own settings differ from the copied
-    settings file's before it fights (`agents/sim/README.md`, "Settings and repeating"): the job has then started
-    and ends as `failed`. In the played mode it compares no settings, and of the job's own only the ROM is
-    checked: a job with another skill, seed or levels file than the rows were fought under does run, and its
-    result holds those rows. A row that two named files both hold is written twice. The scripts of
-    `agents/sim/calibration/` count such a fight once (`agents/sim/README.md`); `bands.py`, `fit.py`, `floor.py`,
-    `gym_level.py` and `rival_shift.py`, in `agents/sim/`, count both rows of a played fight that they take, and no
-    controlled row.
+    again. A top-up runs in the controlled mode only, the planner's: `run_job.py` also refuses it, before it writes
+    anything, unless the last `--mode` of its command is `--mode controlled`, in these two words, and the command
+    names no `--config`, whose saved runs bring their own mode. A command that names no mode is in the played mode
+    and is refused. As the last word for the mode, or anywhere for `--config`, another spelling that `sim.py` may
+    take (an abbreviation, `--mode=...`) refuses the job too. In the controlled mode `sim.py` stops a job whose own
+    settings differ from the copied settings file's before it fights (`agents/sim/README.md`, "Settings and
+    repeating"): the job has then started and ends as `failed`. Of the job's own settings `run_job.py` checks only
+    the ROM. A row that two named files both hold is written twice. The scripts of `agents/sim/calibration/` count
+    such a fight once (`agents/sim/README.md`); `bands.py`, `fit.py`, `floor.py`, `gym_level.py` and
+    `rival_shift.py`, in `agents/sim/`, count both rows of a played fight that they take, and no controlled row.
   - "Of another commit" means that the folders and files of `run_job.py`'s list `SOURCES` differ from the job's
     commit or hold something changed or new (not a file git ignores), or that a stored result which the command
     names is not the commit's. For a kind that says `reads: everything` (`script-check`) every tracked file must

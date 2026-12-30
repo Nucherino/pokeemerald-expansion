@@ -39,6 +39,7 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
   held by the job's commit in the same way, readable, of the job's ROM and agreeing with the other named ones in what
   sim.py compares (SETTINGS); and what an earlier try left under the job's --out and its settings file begins with
   these;
+- a top-up's command asks for sim.py's controlled mode (below);
 - no run of the job is already under way on this machine. Such a second run writes nothing in the job's folder.
 
 Replace refs (`git replace`) are ignored by this script's own git calls. Not held: a checkout whose remote, refs,
@@ -54,11 +55,13 @@ and these runs, so a retry has each row once and keeps what that try fought. The
 file with such a record holds rows of earlier runs. A row that two named files both hold is written twice: to tell
 that two rows are one fight takes the simulator's key, and its readers count such a fight once.
 
-In controlled mode sim.py compares the job's own settings with the copied file's and stops the job where they differ,
-before it fights: the job has then started and ends as failed. In played mode sim.py compares nothing. Of the job's
-own settings only the ROM is held here, so a played-mode job that asks for another skill, seed, levels file or other
-settings than the rows were fought under does run; a later try of it is refused, for the run sim.py has added to the
-settings file.
+A top-up runs in the controlled mode only: the last `--mode` of its command is `--mode controlled`, in these two words,
+and it names no `--config`, whose saved runs bring their own mode. As the last word for the mode, or anywhere for
+`--config`, another spelling that sim.py may take (an abbreviation, `--mode=...`) is not read and refuses the job. Only
+in that mode does sim.py compare the job's own settings with the copied file's: it stops the job where they differ,
+before it fights, and the job has then started and ends as failed. In the played mode, which a command that names none
+gets, it compares nothing and would put rows fought under other settings beside the earlier ones. Of the job's own
+settings only the ROM is held here.
 
 Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). A job whose command
 leaves programs running (the players: `detached` in its kind) lasts until those have ended; it is not recorded as
@@ -398,6 +401,11 @@ def put_earlier(job: dict, earlier: tuple[bytes, bytes] | None) -> None:
         for run in left[len(named):]:  # sim.py adds the runs of each try
             if differ := other_settings(run, named[0]):
                 raise No(f"{this} has a run with another {differ} than the rows it builds on: it is left as it is")
+    # read as strictly as argparse could: --m and --c begin no other option of sim.py than --mode and --config
+    mode = max((place for place, word in enumerate(command) if word.startswith("--m")), default=len(command))
+    if command[mode:mode + 2] != ["--mode", "controlled"] or any(word.startswith("--c") for word in command):
+        raise No("it has `builds_on` and its command does not ask for `--mode controlled` (as its last `--mode`, with no `--config`): "
+                 "a top-up runs in the controlled mode only, for in no other does sim.py stop rows of other settings from being mixed")
     out.parent.mkdir(parents=True, exist_ok=True)
     for path, data in ((beside, settings), (out, rows)):
         if not path.exists():
