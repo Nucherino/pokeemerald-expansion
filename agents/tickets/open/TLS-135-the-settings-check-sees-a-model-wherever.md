@@ -3,7 +3,7 @@ id: TLS-135
 team: tools
 owner_team: engineering
 title: The settings check sees a model wherever one can be set
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 10 and findings cost-3 (partly), cost-2 (partly)
 depends_on: TLS-115
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
-assignee: -
+assignee: coder-61
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -50,3 +50,5 @@ The second half of this ticket as it was filed, a `tools` line for the seats tha
 - 2026-12-30, orchestrator: paths set to 'agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py' (it was 'agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, .claude/agents/').
 - 2026-12-30, orchestrator: Split on Dec 30 before its approval: this ticket keeps the wider settings check; the seats' `tools` lines and the second run of the seat probe are TLS-181, which needs the owner's yes (a paid run). The paths no longer name `.claude/agents/`.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: assignee set to 'coder-61' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
