@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
 evidence: the Log of TLS-121, the reviewer's notes (Dec 30)
 depends_on: TLS-121
-paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
+paths: agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py
 assignee: -
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_run_job.py
@@ -48,3 +48,5 @@ ticket (from `dev`, as the other three sections, unless a reason is found) and b
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-121' (it was '-').
 - 2026-12-30, orchestrator: proposed to approved. a tool fix or a brief's correction that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
+- 2026-12-30, orchestrator: From the second review of TLS-121 (Dec 30): also in this ticket's scope: scheduler.py's settings_fault() does not check the shape of retired_profiles, so --here, add and plan take a text or a mapping from the checkout and retire nothing (the pool path refuses it since TLS-121). The proposed line: a retired_profiles that is not a list of names is a fault of the settings. scheduler.py then joins this ticket's paths.
+- 2026-12-30, the orchestrator: paths set to 'agents/orchestrator/run_job.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_scheduler.py' (it was 'agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py').

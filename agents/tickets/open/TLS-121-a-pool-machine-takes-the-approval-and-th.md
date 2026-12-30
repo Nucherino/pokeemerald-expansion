@@ -3,7 +3,7 @@ id: TLS-121
 team: tools
 owner_team: engineering
 title: A pool machine takes the approval and the kinds from dev, and a refused second run writes no record
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, findings queue-1 (c
 depends_on: TLS-108
 paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
 assignee: coder-16
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -58,3 +58,9 @@ leaves no trace that reads as an end.
 - 2026-12-30, code-reviewer: review of 6d0ed99d: ACCEPT, with one should-fix that goes to another coder: the script's first lines say 'dev alone decides what may run', but 'retired_profiles' (which can refuse a job: the owner's rule of Dec 29) is still read from the checkout, so a profile retired only on dev did not stop a pool job (the reviewer's probe: exit code 0, the tool ran, a record was written). Decision: 'retired_profiles' comes from dev too, with a test that fails without it; 'priorities' stays the checkout's (it orders, it does not allow) and the first lines say so. All 11 new tests fail on the run_job.py of 2e7cc913; the diff touches only run_job.py and the new test file.
 - 2026-12-30, orchestrator: coder-16 (6d0ed99d): with --slot, spending, pool and job_kinds come from dev's resources.yaml, from the fetch that reads the queue; a second run of a running job is refused before it writes anything; 11 new tests with a made-up dev. coder-18 (c28a0a0c): retired_profiles comes from dev as well (a dev without the key retires nothing); 3 new tests, all failing on 6d0ed99d.
 - 2026-12-30, code-reviewer: Review of c28a0a0c: FIX asked once more. retired_profiles now comes from dev and the tests show it (264 orchestrator tests pass), but a retired_profiles on dev that is not a list of names runs the job with nothing retired and no message: a text, an empty text, a mapping, a list that holds a mapping, a number or a list each returned 0 and wrote a record; null, false and a number refused only with a TypeError text. Note: the test helper until() returns when still-running.json exists, which can be before its text is written (one failure of test_beside_one_that_still_waits_for_its_locks under load).
+- 2026-12-30, orchestrator: coder-25 (e0c645a0): a retired_profiles on dev that is not a list of names runs nothing (exit 3, one line, nothing written); the test helper waits for a file's text; one new test over 12 wrong shapes. Probed too: spending, pool and job_kinds absent, empty, a text, a list, a number, true or false all refuse with exit 3 and one line.
+- 2026-12-30, code-reviewer: Review of e0c645a0: ACCEPT. Every wrong shape of retired_profiles tried on a made-up dev exits 3 with one line and leaves no record and no lock (a good name followed by a bad entry and a list of 20,000 names with a number at the end included); an absent key, an empty list and a name with spaces run as before; wrong shapes of spending, pool and job_kinds run nothing. All 15 tests fail on the old run_job.py and pass 10 times of 10; the whole folder 265 OK. Notes for a follow-up: --here, add and plan still take a wrong-shaped retired_profiles from the checkout (scheduler.py, settings_fault); a record that cannot be written after the command ran still reads 'does not run' (TLS-149).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 5aca4fca with its sentences in docs/WORKFLOWS.md ('Jobs and locks') and docs/HANDOFF.md. After the merge, in the main checkout: test_run_job.py 15 OK, test_scheduler.py 53 OK, the replay's 35 lines, check_config and docs_check 0 faults.
