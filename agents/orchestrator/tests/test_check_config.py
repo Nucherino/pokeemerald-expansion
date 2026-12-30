@@ -548,6 +548,46 @@ class Elsewhere(unittest.TestCase):
                 self.assertEqual(len(faults), 1, faults)
                 self.assertTrue(faults[0].startswith(f"agents/players/{name}: its model is set in a way"), faults)
 
+    def test_a_model_or_an_effort_in_the_head_of_a_command_or_a_skill_file(self) -> None:
+        for file, content, key in (
+                (".claude/commands/x.md", "---\nmodel: opus\n---\nDo it.\n", "model"),
+                (".claude/commands/team/x.md", "---\ndescription: x\neffort: max\n---\n", "effort"),
+                (".claude/skills/x/SKILL.md", '---\nname: x\n"Model": opus\n---\n', "model"),
+                (".claude/skills/x/SKILL.md", "\ufeff---\r\n{name: x, 'EFFORT' : max}\r\n---\r\n", "effort"),
+                (".claude/skills/x/SKILL.md", "---\nmodel: opus\nno second line of dashes\n", "model"),
+                ("app/.claude/skills/x/SKILL.md", "---\nmodel: opus\n---\n", "model")):
+            self.one(file, content, f"its head names {key}")
+
+    def test_a_command_or_a_skill_file_that_sets_neither(self) -> None:
+        for file, content in (
+                (".claude/commands/x.md", "Say which model: and which effort: you have.\n"),
+                (".claude/commands/x.md", "---\ndescription: the model and the effort\n# model: opus\n---\nmodel: opus\n"),
+                (".claude/skills/x/SKILL.md", "---\nname: x\nmodels: two\n---\n\neffort: max\n"),
+                ("docs/x.md", "---\nmodel: opus\n---\n")):
+            self.one(file, content)
+
+    def test_a_second_flag_in_a_launcher(self) -> None:
+        unknown = "is set in a way this check does not know"
+        for name, what, old, new in (
+                ("interview.py", "effort", "", 'command += ["--effort", "max"]\n'),
+                ("interview.py", "effort", "", "# or with --effort max\n"),
+                ("playthrough.py", "effort", "", 'command += ["--effort", "max"]\n'),
+                ("playthrough.py", "effort", "", 'subprocess.run("claude -p hi --effort max", shell=True)\n'),
+                ("playthrough.py", "model", "", 'command += ["--model", other]\n'),
+                ("playthrough.py", "effort", "--effort medium ", 'command += ["--effort", "max"]\n'),  # gone from the usage
+                ("playthrough.py", "model", "--model sonnet ", 'command += ["--model", other]\n'),  # line: the total is as before
+                ("batch.sh", "effort", "", "claude -p hi --effort max\n")):
+            with self.subTest(name=name, old=old, new=new):
+                path = self.root / "agents/players" / name
+                before = path.read_text()
+                if old:
+                    self.assertEqual(before.count(old), 1, old)
+                path.write_text(before.replace(old, "") + new)
+                faults = self.faults()
+                path.write_text(before)
+                self.assertTrue(faults and all(f.startswith(f"agents/players/{name}: its {what} {unknown}") for f in faults), faults)
+        self.assertEqual(self.faults(), [])
+
     def test_the_push_gate_reads_a_pass(self) -> None:
         """The gate's own pattern for this check, on what the check prints for this repository."""
         check = conf.load(REPO / "agents/config/test-routing.yaml")["checks"]["config"]

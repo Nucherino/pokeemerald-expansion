@@ -14,9 +14,19 @@ A model or an effort set elsewhere (also the rule `seats`): a key of .claude/set
 any depth, whose name says model, effort or thinking; and a tracked script that is not one of the three launchers and
 names the client's variables for them, or names the `claude` program and holds --model, --fallback-model, --effort, or
 -m before a model's name or a variable named for one (so that `python -m` is left alone). Read are shell,
-Python and JavaScript files, Makefiles, what is in .github/ as YAML and any file that starts with `#!`; not read are
-the game under app/ (app/dev_scripts/ is), the two folders of tests and this file. Comment lines do not count. A flag
-put together at run time, handed to another script that hands it on, or -m before any other word is not found.
+Python and JavaScript files, Makefiles, what is in .github/ as YAML and any file that starts with `#!`; not read by
+this search of scripts are the game under app/ (app/dev_scripts/ is), tests/, agents/orchestrator/tests/ and this file.
+Comment lines do not count. A flag put together at run time, handed to another script that hands it on, or -m before
+any other word is not found. The search for the retired table's names goes its own way (SCANNED): it reads tests/.
+
+Also set elsewhere: a key `model` or `effort`, in any case, quoted or not, in the head of any file under the commands/
+or skills/ folder of a .claude/ folder (read from disk for the root's, and where git tracks it for one further down; the
+head runs from a first line `---` to the next, or to the end). Not found there: a key written another way (with YAML
+escapes, or with a tag, an anchor or `?` before it), a head that does not start on the first line, a file in UTF-16, and
+what is behind a link to a folder inside commands/ or skills/, or behind any such link further down than the root's.
+And in a launcher, a model or an effort flag beyond those WRITTEN counts is a fault; in a Python launcher a comment or a
+text that names the flag counts too, so an unquoted flag and its value inside a command written as one string can take
+the place of the one in playthrough.py's usage line and is not seen.
 
 The project's settings (the rule `unasked`, the owner's yes of Dec 30, TLS-115): .claude/settings.json lets nothing run
 without a question. It is JSON whose one key is `permissions`, whose one key is `allow`, an empty list; anything else
@@ -28,6 +38,12 @@ own settings and a session's permission mode are not read. Nor is another header
 command's or a skill's file, or a key written with YAML escapes. A session whose mode does not ask can still run a
 command; the evidence the repository has for that is the cloud session of agents/results/audit-dec30/probe/driver.md,
 which ran its job's commands at a commit whose settings named none of them.
+
+Nor does `unasked` follow a committed link. A second settings file behind one in place of .claude, of app/.claude or of
+a folder further in is not seen; nor is a role file's permission mode behind one in place of app/.claude, of
+app/.claude/agents or of a folder inside a folder of role files (the root's .claude and .claude/agents are read from
+disk, through a link too). A role file that the index lists and the disk lacks is not read. One that is not UTF-8 is read
+as if it were: in UTF-16 its mode is not seen.
 
 The header line is a setting, not yet a proof. This reads what a file asks for. Whether the runtime really
 withholds the tools (also those loaded later through a search) is shown only by starting each role once, which
@@ -87,6 +103,9 @@ def session_tools(root: Path) -> tuple[str, list[str]]:
 # How each launcher writes its own model and effort. Per launcher and setting: the pattern whose one group is the
 # value (every match must be that value), then patterns with how often each must be found, so that a second way of
 # setting it in the same file is a fault. Shell files are read without their comment lines.
+# A Python launcher's flags are counted wherever they stand, comments and texts too: playthrough.py's usage line is one of
+# each, and its quoted flags are counted again, so that the line cannot go and make room for a quoted flag. An unquoted
+# `--model x` or `--effort x` inside a command written as one string can take the line's place and is not seen.
 OTHER_WAYS = {  # ways a Python launcher could set them that are not the one way it does: none may be found
     "model": {r"\bargs\.model\s*=(?!=)": 0, r"set_defaults\(": 0, r"ANTHROPIC_MODEL": 0, r"""["']-m["']""": 0, r"setattr\(\s*args": 0, r"--model=": 0, r"--fallback-model": 0},
     "effort": {r"\bargs\.effort\s*=(?!=)": 0, r"--effort=": 0},
@@ -96,13 +115,15 @@ WRITTEN = {
         "model": (r"\$\{MODEL:-([\w.-]+)\}", {r"--model\b": 1, r'--model "?\$\{MODEL:-[\w.-]+\}': 1, r"(?<![\w-])-m\b": 0, r"--fallback-model": 0}),
         "effort": (r"\$\{EFFORT:-(\w+)\}", {r"--effort\b": 1, r'--effort "?\$\{EFFORT:-\w+\}': 1})},
     "agents/players/playthrough.py": {
-        "model": (r'add_argument\("--model", default="([\w.-]+)"', {r'add_argument\(\s*"--model"': 1, r'"--model",\s*["\']': 0, **OTHER_WAYS["model"]}),
+        "model": (r'add_argument\("--model", default="([\w.-]+)"', {r'add_argument\(\s*"--model"': 1, r'"--model",\s*["\']': 0,
+                                                               r"--model(?![\w-])": 3, r"""["']--model["']""": 2, **OTHER_WAYS["model"]}),
         "effort": (r'add_argument\("--effort", default="(\w+)"', {r'add_argument\(\s*"--effort"': 1, r'CLAUDE_CODE_EFFORT_LEVEL"\s*:\s*["\']': 0,
                                                                  r"CLAUDE_CODE_EFFORT_LEVEL": 1,  # named once: where the session's environment gets args.effort
+                                                                 r"--effort(?![\w-])": 2, r"""["']--effort["']""": 1,
                                                                  **OTHER_WAYS["effort"]})},
     "agents/players/interview.py": {
         "model": (r'"--model", "([\w.-]+)"', {r"--model": 1, **OTHER_WAYS["model"]}),
-        "effort": (r'"CLAUDE_CODE_EFFORT_LEVEL": "(\w+)"', {r"CLAUDE_CODE_EFFORT_LEVEL": 1, **OTHER_WAYS["effort"]})},
+        "effort": (r'"CLAUDE_CODE_EFFORT_LEVEL": "(\w+)"', {r"CLAUDE_CODE_EFFORT_LEVEL": 1, r"--effort(?![\w-])": 0, **OTHER_WAYS["effort"]})},
 }
 # A shell line that sets one of the two itself: MODEL=x (also after export, in quotes), ${MODEL:=x}, read MODEL, or
 # the client's own variables for them.
@@ -128,6 +149,8 @@ SHORT = (r"""(?<![\w-])-m(?:["']?[\s,\\]*["']?(?:opus|sonnet|haiku|fable|best|cl
          r"""|["'],\s*[\w.]*(?i:model))""")  # claude's -m: only before what reads as a model
 SCRIPTS = (".sh", ".bash", ".zsh", ".py", ".js", ".mjs", ".cjs", ".ts", ".mk")
 NOT_READ = ("app/", "tests/", "agents/orchestrator/tests/", "agents/orchestrator/check_config.py")  # but app/dev_scripts/ is read
+HEADS = r"(?i)(?:^|/)\.claude/(?:commands|skills)/"  # command and skill files, also of a .claude/ folder further down
+HEAD_KEY = r"""(?im)(?:^|[{,])[ \t]*["']?(model|effort)["']?[ \t]*:"""  # at the start of a line or inside braces
 
 
 def tracked(root: Path) -> list[str]:
@@ -164,13 +187,37 @@ def settings_faults(root: Path) -> list[str]:
     return faults
 
 
+def head_faults(root: Path, files: list[str]) -> list[str]:
+    """A model or an effort in the head of a command's or a skill's file: from a first line `---` to the next one, or to
+    the end where there is no next one."""
+    faults = []
+    here = {path.relative_to(root).as_posix() for folder in ("commands", "skills") for path in (root / ".claude" / folder).rglob("*")}
+    for name in sorted(here | {name for name in files if re.search(HEADS, name)}):
+        if not (root / name).is_file():
+            continue
+        try:
+            lines = (root / name).read_text(encoding="utf-8-sig", errors="replace").split("\n")
+        except OSError as error:
+            faults.append(f"{name} cannot be read: {error}")
+            continue
+        if lines[0].rstrip() != "---":
+            continue
+        end = next((at for at, line in enumerate(lines[1:], 1) if line.rstrip() == "---"), len(lines))
+        if keys := {key.lower() for key in re.findall(HEAD_KEY, "\n".join(lines[1:end]))}:
+            faults.append(f"{name}: its head names {' and '.join(sorted(keys))}: a model or an effort that is not compared "
+                          f"with models.yaml")
+    return faults
+
+
 def set_elsewhere(root: Path) -> tuple[int, list[str]]:
-    """A model or an effort in a settings file, or in a script that is not compared. Also: how many scripts were read."""
+    """A model or an effort in a settings file, in the head of a command or skill file, or in a script that is not
+    compared. Also: how many scripts were read."""
     faults, read = settings_faults(root), 0
     try:
         files = tracked(root)
     except (OSError, subprocess.CalledProcessError) as error:
-        return read, faults + [f"the tracked files cannot be listed, so no script was read: {error}"]
+        return read, faults + head_faults(root, []) + [f"the tracked files cannot be listed, so no script was read: {error}"]
+    faults += head_faults(root, files)
     for name in files:
         path = root / name
         if name.startswith(NOT_READ) and not name.startswith("app/dev_scripts/") or not path.is_file():

@@ -55,36 +55,37 @@ simulator job has been started.**
   Closed since, on the audit's branch only: a round's collection and digest say what they could not read (TLS-134);
   the seat probe's check refuses made-up answers (TLS-170); `tests/docs_check.py --since BASE` lists the documents a
   change touches (DOC-021); the workflow's test reads a space and a comment as YAML does (TLS-167); the settings
-  check sees a model or an effort wherever one can be set (TLS-135); a reviewer's or QA's verdict is a line of a
-  fixed form that names its commit, and the moves to `review` and `complete` rest on it (TLS-171); the pool
-  machine's brief says how the job's commit gets into the checkout (DOC-022; no pool machine has run a job of it);
-  the evidence check says "not run" for a `dev` it cannot read, and its advice works in a clone of one branch
-  (TLS-165); withdrawing a job from the queue refuses what would hide a running job or break the queue's history
-  (TLS-182); a pool slot runs a job only on a commit that `dev` holds, unless the job's kind says `commit: any`
-  (TLS-137); the reviewer's and QA's role files name the verdict words the ticket tool takes (DOC-027); and three
-  sentences about the settings check are exact (DOC-028). Closed after that, on the audit's branch only: a collected
-  simulator job keeps its settings file, and the manifest sets the jobs side by side (TLS-152); the digest lists the
-  first-hand answers (TLS-155); the gate's line about the hook holds in three more cases (TLS-176); a change to what
-  approves a paid job needs a second party's word (TLS-141), the page of the gate's checks says when a guarded file
-  is not there (TLS-189), and the guard over the build files also names the lower-case spelling of the Makefile
-  under `app/` (TLS-191); the evidence check's last edges and its opening text (TLS-183, TLS-192); the settings
-  check reads a committed local settings file and a role file's permission mode (TLS-175); a change of a ticket's
-  file, the board or the closed list asks for three checks where it asked for five (TLS-138: the one place where the
-  audit made the gate ask for less; point 32 of the questions page); the queue's words name both ways a slot comes
-  free (TLS-148); the lock script's message for a damaged file says what can be checked (TLS-173); the workflow test
-  says where its two readers differ (TLS-187); the seat probe counts a message once (TLS-178); one sentence of the
-  reviewer's role file (DOC-029); a round's token rows are collected from every machine (TLS-154); a players job
-  that does not start is recorded as failed (TLS-129, tried with stand-ins only); the queue gives no slot to a job
-  whose kind is held to `dev` and whose commit `dev` does not hold (TLS-190); a job's record names the commit whose
-  files its command read (TLS-186); the page of unsafe paths says where each path stands today (TLS-166); and the
-  ticket check names an archived ticket it cannot read, and goes on (TLS-196). **Where each of these is:** `dev`
-  holds, since the first landing, everything of this paragraph up to TLS-120; since the second, TLS-168, TLS-145,
-  TLS-169, DOC-019, DOC-020, TLS-140, TLS-122, TLS-150, TLS-134, TLS-170, DOC-021 and DOC-023; the third landing's
-  candidate adds the thirty that were closed after the second's cut (in this paragraph: from TLS-167 to the end).
-  Seventy-six of the audit's 118 tickets are closed. Each was built by one party, read by a reviewer that did not
-  build it and found ready by QA that did neither, with one exception: the branch rules (TLS-118) were set by the
-  owner by hand and read back by the orchestrator. One is closed with a line of its "Accepted when" open, which is a
-  ticket of its own (TLS-169; TLS-177).
+  check sees a model or an effort set in the settings files or in a tracked script that is no launcher (TLS-135;
+  command and skill heads came with TLS-188; what it does not see is named in its opening text and the teams guide);
+  a reviewer's or QA's verdict is a line of a fixed form that names its commit, and the moves to `review` and
+  `complete` rest on it (TLS-171); the pool machine's brief says how the job's commit gets into the checkout
+  (DOC-022; no pool machine has run a job of it); the evidence check says "not run" for a `dev` it cannot read, and
+  its advice works in a clone of one branch (TLS-165); withdrawing a job from the queue refuses what would hide a
+  running job or break the queue's history (TLS-182); a pool slot runs a job only on a commit that `dev` holds,
+  unless the job's kind says `commit: any` (TLS-137); the reviewer's and QA's role files name the verdict words the
+  ticket tool takes (DOC-027); and three sentences about the settings check are exact (DOC-028). Closed after that,
+  on the audit's branch only: a collected simulator job keeps its settings file, and the manifest sets the jobs side
+  by side (TLS-152); the digest lists the first-hand answers (TLS-155); the gate's line about the hook holds in
+  three more cases (TLS-176); a change to what approves a paid job needs a second party's word (TLS-141), the page
+  of the gate's checks says when a guarded file is not there (TLS-189), and the guard over the build files also
+  names the lower-case spelling of the Makefile under `app/` (TLS-191); the evidence check's last edges and its
+  opening text (TLS-183, TLS-192); the settings check reads a committed local settings file and a role file's
+  permission mode (TLS-175); a change of a ticket's file, the board or the closed list asks for three checks where
+  it asked for five (TLS-138: the one place where the audit made the gate ask for less; point 32 of the questions
+  page); the queue's words name both ways a slot comes free (TLS-148); the lock script's message for a damaged file
+  says what can be checked (TLS-173); the workflow test says where its two readers differ (TLS-187); the seat probe
+  counts a message once (TLS-178); one sentence of the reviewer's role file (DOC-029); a round's token rows are
+  collected from every machine (TLS-154); a players job that does not start is recorded as failed (TLS-129, tried
+  with stand-ins only); the queue gives no slot to a job whose kind is held to `dev` and whose commit `dev` does not
+  hold (TLS-190); a job's record names the commit whose files its command read (TLS-186); the page of unsafe paths
+  says where each path stands today (TLS-166); and the ticket check names an archived ticket it cannot read, and
+  goes on (TLS-196). **Where each of these is:** `dev` holds, since the first landing, everything of this paragraph
+  up to TLS-120; since the second, TLS-168, TLS-145, TLS-169, DOC-019, DOC-020, TLS-140, TLS-122, TLS-150, TLS-134,
+  TLS-170, DOC-021 and DOC-023; the third landing's candidate adds the thirty that were closed after the second's
+  cut (in this paragraph: from TLS-167 to the end). Seventy-six of the audit's 118 tickets are closed. Each was
+  built by one party, read by a reviewer that did not build it and found ready by QA that did neither, with one
+  exception: the branch rules (TLS-118) were set by the owner by hand and read back by the orchestrator. One is
+  closed with a line of its "Accepted when" open, which is a ticket of its own (TLS-169; TLS-177).
 - **The two sets of documents.** `docs/learn/` for a student is whole and passed QA: four lessons, three pages of
   rules and four pictures. `docs/ops/` for an engineer has its sixteen guides, twelve reference pages (six written
   by a script, six by hand: DOC-016) and four pictures (DOC-017), and each passed QA. Last: the start pages, the

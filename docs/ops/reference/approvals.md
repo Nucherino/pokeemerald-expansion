@@ -23,7 +23,7 @@ the orchestrator.
 | Idle simulator work | owner, a list of such work | `resources.yaml`, `pool.idle_simulator_allowed` | `scheduler.py`, `held` |
 | Players through `fleet.sh play` | owner, each job; spending approval too | `agents/orchestrator/authorized_jobs.json` on `dev` | `agents/orchestrator/job_auth.py`, `authorized` |
 | Players by hand (`batch.sh`, `playthrough.py`) | owner | nowhere | no script ([the unsafe paths](unsafe-paths.md), path 2) |
-| Change a seat's model or effort | owner | `agents/config/models.yaml` | `check_config.py` checks that files agree and that no project settings file or other tracked script sets one, not the yes |
+| Change a seat's model or effort | owner | `agents/config/models.yaml` | `check_config.py` checks that files agree and that no project settings file, no head of a command or skill file under `.claude/` and no other tracked script sets one, not the yes |
 | Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`, for a tracked second settings file and for a role file that names a permission mode; it does not check the yes |
 | Give `fleet.sh play` a rule in `.claude/settings.json` | owner | none: O21 added none | `check_config.py`, rule `unasked`: a rule there is a fault |
 | Change a frozen surface | owner | ledger, section 4 (O14: one kind of fix) | no script checks the yes; [Frozen surfaces](frozen-surfaces.md) |
