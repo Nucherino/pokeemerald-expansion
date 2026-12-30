@@ -3,7 +3,7 @@ id: TLS-234
 team: tools
 owner_team: engineering
 title: The simulator's planner names the last day of the owner's yes, and the stored replay follows
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what TLS-131 needs beside it to
 evidence: the build and the review of TLS-131 (Dec 30, commit `558a5d99` of its branch, accepted inside its four files): with it, `scheduler.py add` holds a simulator job whose `owner_yes` names no last day (`until`) and no digest. `agents/orchestrator/sim_jobs.py` writes a yes from `--yes-date` and `--yes-words` only, so every plan it makes with a yes is refused, and five tests of `agents/orchestrator/tests/test_sim_jobs.py` fail on the merged state; the stored replay `agents/orchestrator/tests/lost-slot.json` holds three simulator jobs whose yes names no last day, so the documented replay refuses them (the tests add the day in memory)
 depends_on: -
 paths: agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_sim_jobs.py, agents/orchestrator/tests/lost-slot.json
-assignee: -
+assignee: coder-189
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_sim_jobs test_scheduler test_run_job; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
@@ -53,3 +53,5 @@ this carries the rule of TLS-131 into the tool that writes the yes.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-av.md.
 - 2026-12-30, orchestrator: proposed to approved. approved by the orchestrator under the owner's rule of Dec 30, 16:25 UTC (a follow-up that changes no rule): it carries the owner's decision of Dec 30, 19:47 UTC (a yes names its end day and the exact job; TLS-131) into the one tool that writes such a yes, and into a stored replay; listed for the owner in the report
+- 2026-12-30, orchestrator: assignee set to 'coder-189' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
