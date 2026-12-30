@@ -44,7 +44,8 @@ own agents is running: no cloud machine, no player, no simulator job.**
   until then no pool job runs.
 - **A rule that is easy to break.** A check's record that `dev` holds is a stored result (TLS-125), and nothing
   stops a second run of that check for the same commit from writing the file again: the gate reads records and
-  does not run the evidence check, so the push goes through unless the evidence check happens to run in between.
+  does not run the evidence check, so the push goes through. Only a later run that records the evidence check
+  as failed stops it; a run by hand just reports it.
   Run only what is missing (`pre_push.py --only NAME`) and see that `git status --short agents/results/checks`
   shows new files only. A second party's word for `master` cannot be given that way when `dev` holds, for the
   same commit, a word for another list of paths: that needs TLS-147 first, or one landing whose list is the same
