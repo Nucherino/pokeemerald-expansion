@@ -27,7 +27,9 @@ git config --get core.hooksPath
 .githooks
 ```
 
-Anything else, or nothing: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine".
+Another spelling of this checkout's own `.githooks` folder counts too
+([check branch and gate status](01-check-branch-and-gate-status.md), step 7). Anything else, or nothing:
+[`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine".
 
 ## Command or action
 

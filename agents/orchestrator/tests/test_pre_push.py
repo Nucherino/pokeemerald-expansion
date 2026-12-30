@@ -4,6 +4,7 @@ made-up checks and a made-up origin. No real check is run and nothing is pushed 
     python3 -m unittest discover -s agents/orchestrator/tests
 """
 import hashlib
+import itertools
 import json
 import os
 import re
@@ -487,6 +488,121 @@ class Gate(unittest.TestCase):
                                  text=True, env=self.env, timeout=120)
         self.assertEqual((refused.returncode, refused.stdout.splitlines()[-1]), (2, pre_push.NO_HOOK), refused.stdout)
         self.assertIn("refused: commit first", refused.stdout)
+
+    def heard(self, *words: str, cwd: str = ".", **env: str) -> tuple[int, str]:
+        """The tool run from a folder of the made-up checkout: its exit code and both streams as one."""
+        done = subprocess.run([sys.executable, str(self.work / "agents/orchestrator/pre_push.py"), *words], cwd=self.work / cwd, stdout=subprocess.PIPE,
+                              stderr=subprocess.STDOUT, text=True, env={**self.env, **env}, timeout=120)
+        return done.returncode, done.stdout
+
+    def test_without_git_no_way_out_changes_its_exit_code(self) -> None:
+        (self.root / "no-git").mkdir()
+        word = ["--by", "owner", "--why", "made up"]
+        for words, code, said in (([], 2, "refused: "), (["--only", "units"], 2, "refused: "), (["--list"], 2, "refused: "), (["--skip", "units", *word], 2, "refused: "),
+                                  (["--approve", "gate", *word], 2, "refused: "), (["--gate", self.first, self.first], 1, "no push to refs/heads/dev: ")):
+            with self.subTest(words=words):
+                exit_code, output = self.heard(*words, PATH=str(self.root / "no-git"))  # as before the line about the hook
+                person = "--gate" not in words  # --gate is what the hook asks: it says nothing about the hook
+                self.assertEqual((exit_code, output.splitlines()[-1] == pre_push.NO_HOOK, output.count("NOT installed")), (code, person, int(person)), output)
+                self.assertIn(said, output)
+                self.assertNotIn("Traceback", output)
+
+    def test_every_spelling_of_this_checkouts_hooks_folder_reads_as_installed(self) -> None:
+        hooks = self.work / ".githooks"
+        os.symlink(hooks, self.root / "link")
+        for value in (".githooks", ".githooks/", "./.githooks", str(hooks), f"{hooks}/", str(self.root / "link"), "~/work/.githooks"):
+            self.git("config", "core.hooksPath", value)
+            for cwd in (".", "src"):  # git reads a relative setting from the checkout's root, wherever the run starts
+                with self.subTest(value=value, cwd=cwd):
+                    code, output = self.heard("--list", cwd=cwd, HOME=str(self.root))
+                    self.assertEqual(code, 0, output)
+                    self.assertIn(f"The hook is installed in this checkout ({pre_push.INSTALL}).", output.splitlines()[-1])
+                    self.assertNotIn("NOT installed", output)
+
+    def test_any_other_hooks_folder_reads_as_not_installed(self) -> None:
+        shutil.copytree(self.work / ".githooks", self.root / "elsewhere/.githooks")  # a copy of the hook
+        subprocess.run(["git", "clone", "-q", str(self.origin), str(self.root / "other")], check=True, capture_output=True, env=self.env)
+        self.assertTrue((self.root / "other/.githooks/pre-push").is_file())
+        for value in (str(self.root / "elsewhere/.githooks"), str(self.root / "other/.githooks"), "../other/.githooks", str(self.root / "nowhere/.githooks"),
+                      ".githooks-nowhere", "nowhere/../.githooks", "", "not-utf-8-\udcff"):
+            self.git("config", "core.hooksPath", value)
+            with self.subTest(value=value):
+                code, output = self.heard("--list")
+                self.assertEqual(code, 0, output)
+                self.assertIn(f"The hook is NOT installed in this checkout ({pre_push.INSTALL}).", output.splitlines()[-1])
+                self.assertEqual(output.count("NOT installed"), 1, output)  # --list's own line says it, and no second one
+
+    def test_every_way_out_ends_with_the_line_about_a_missing_hook(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        self.commit("a change to the game")
+        self.checked()
+        word = ["--by", "owner", "--why", "made up"]
+        ways = ((["--list", "--base", "nonsense"], 2), (["--base", "nonsense"], 2), (["--skip", ""], 2), (["--part", "1/2"], 2),
+                (["--skip", "units", "--by", "nobody", "--why", "made up"], 2), (["--approve", "gate", *word], 2), (["--skip", "units", *word], 0))
+        self.git("config", "--unset", "core.hooksPath")
+        for words, code in ways:
+            with self.subTest(words=words):
+                exit_code, output = self.heard(*words)
+                self.assertEqual((exit_code, output.splitlines()[-1]), (code, pre_push.NO_HOOK), output)
+                self.assertEqual(output.count("NOT installed"), 1, output)
+        self.write("agents/config/test-routing.yaml", MADE_UP.replace("checks: [units, play]", "checks: [nowhere]"))  # a table that is not whole
+        exit_code, output = self.heard("--list")
+        self.assertEqual((exit_code, output.splitlines()[-1]), (2, pre_push.NO_HOOK), output)
+        self.assertIn("refused: agents/config/test-routing.yaml routes to checks it does not define: nowhere", output)
+        self.git("config", "core.hooksPath", ".githooks")
+        self.assertNotIn("NOT installed", self.heard("--list")[1])
+
+    def test_the_gate_the_hook_asks_says_nothing_about_the_hook(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        records = self.checked()
+        subprocess.run(["git", "clone", "-q", str(self.origin), str(self.root / "other")], check=True, capture_output=True, env=self.env)
+        (self.root / "no-git").mkdir()
+        ways = ((["--gate", self.first, records], 0, ""), (["--gate", self.first, change], 1, "no push to refs/heads/dev: "),
+                (["--gate", records, self.first], 1, "no push to refs/heads/dev: "), (["--gate", self.first, records, "--part", "1/2"], 2, "refused: "),
+                (["--gate", self.first], 2, "usage: "))
+        said: dict[int, set] = {}
+        for value in (None, ".githooks", str(self.root / "other/.githooks")):
+            self.git("config", *(["--unset", "core.hooksPath"] if value is None else ["core.hooksPath", value]))
+            for at, (words, code, starts) in enumerate(ways):
+                with self.subTest(value=value, words=words):
+                    done = self.tool(*words)
+                    self.assertEqual((done.returncode, done.stdout, done.stderr[:len(starts)], bool(done.stderr)), (code, "", starts, bool(starts)), done.stderr)
+                    self.assertNotIn("NOT installed", done.stderr)
+                    said.setdefault(at, set()).add(done.stderr)
+        self.assertEqual({len(errors) for errors in said.values()}, {1})  # the setting changes no byte of what --gate says
+        done = self.tool("--gate", self.first, self.first, PATH=str(self.root / "no-git"))
+        self.assertEqual((done.returncode, done.stdout, done.stderr.count("\n")), (1, "", 1), done.stderr)
+
+    def test_a_line_about_the_hook_that_cannot_be_written_changes_no_exit_code(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        self.commit("a change to the game")
+        records = self.checked()
+        script = [sys.executable, str(self.work / "agents/orchestrator/pre_push.py")]
+
+        def ended(stdout: str, unbuffered: str, *words: str) -> tuple[int, str]:
+            read, write = os.pipe()
+            os.close(read)  # nothing reads this pipe: a write to it fails
+            full = os.open("/dev/full", os.O_WRONLY)  # a write to it fails as on a full disk
+            command = ["sh", "-c", 'exec "$@" >&-', "sh", *script, *words] if stdout == "closed" else [*script, *words]
+            done = subprocess.run(command, stdout={"full": full, "pipe": write, "closed": None}[stdout], stderr=subprocess.PIPE, text=True,
+                                  env={**self.env, "PYTHONUNBUFFERED": unbuffered}, timeout=120)
+            os.close(write)
+            os.close(full)
+            return done.returncode, done.stderr
+
+        ways = ((["--base", "nonsense"], 2), (["--list", "--base", "nonsense"], 2), ([], None), (["--skip", "units", "--by", "owner", "--why", "made up"], None),
+                (["--gate", self.first, records], 0))
+        for stdout, unbuffered, (words, code) in itertools.product(("full", "pipe", "closed"), ("", "1"), ways):  # "": buffered, as the hook runs it
+            with self.subTest(stdout=stdout, unbuffered=unbuffered, words=words):
+                self.git("config", "core.hooksPath", ".githooks")
+                without = ended(stdout, unbuffered, *words)[0]  # the hook installed: no line
+                self.git("config", "--unset", "core.hooksPath")
+                exit_code, errors = ended(stdout, unbuffered, *words)
+                self.assertEqual(exit_code, without, errors)
+                self.assertNotIn("Traceback", errors)
+                if code is not None:  # these ways out write nothing else to standard output
+                    self.assertEqual((exit_code, "Exception ignored" in errors), (code, False), errors)
 
     def test_a_failed_check_stops_the_run_and_the_push(self) -> None:
         self.write("src/units.says", "units ok\nFAULT: but one thing\n")  # units still prints its pass line; lint prints its own

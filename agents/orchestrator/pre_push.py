@@ -138,7 +138,13 @@ def file_names(*words: str, root: Path = REPO) -> list[str]:
 
 
 def hooked() -> bool:
-    return git("config", "--get", "core.hooksPath").stdout.strip() == ".githooks"
+    """Whether core.hooksPath names this checkout's .githooks, in any spelling (a relative one is read from the
+    checkout's root, as git reads it). False when git cannot be run or the setting cannot be read."""
+    try:
+        said = git("config", "--type=path", "--get", "core.hooksPath")
+        return said.returncode == 0 and os.path.samefile(REPO / said.stdout.removesuffix("\n"), REPO / ".githooks")
+    except (OSError, ValueError):
+        return False
 
 
 def routing(root: Path = REPO) -> dict:
@@ -780,7 +786,7 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--ref", default="refs/heads/dev")
     parser.add_argument("--remote", help="the remote's name, as the hook gets it (a push to master is read against its dev)")
     args = parser.parse_args(arguments)
-    a_run = not (args.gate or args.list or args.skip is not None or args.approve is not None)
+    said = False  # --list's own last line says whether the hook is installed
     try:
         if args.skip == "" or args.approve == "":
             raise No("--skip and --approve take the name of a check or of a guard, and this one is empty: nothing is run or written")
@@ -835,14 +841,19 @@ def main(arguments: list[str] | None = None) -> int:
             print(f"{len(checks)} of {len(table['checks'])} checks for the change from {args.base if base else 'an unknown start'} to HEAD"
                   + (f"; {len(unknown)} paths no rule knows" if unknown else "")
                   + f". The hook is {'installed' if hooked() else 'NOT installed'} in this checkout ({INSTALL}).")
+            said = True
             return 0
         return run(base, args.only, part=args.part, without=args.without)
     except (No, conf.ConfError, OSError) as why:
         print(f"refused: {why}", file=sys.stderr)
         return 2
-    finally:  # a run's last line, whatever it came to; the exit code stays the run's
-        if a_run and not hooked():
-            print(NO_HOOK, flush=True)
+    finally:  # the last line of every way out a person runs, a refusal included; --gate is the hook asking, so a hook is checking that push
+        if not (args.gate or said or hooked()) and sys.stdout:
+            try:  # a line that cannot be written changes no exit code: left in Python's buffer, it would end the process with 120
+                sys.stdout.flush()  # what the way out said goes first; if that fails it stays in the buffer, and Python still reports it
+                os.write(sys.stdout.fileno(), f"{NO_HOOK}\n".encode())
+            except OSError:
+                pass
 
 
 if __name__ == "__main__":

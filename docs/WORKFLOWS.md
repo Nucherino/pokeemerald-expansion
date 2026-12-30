@@ -255,11 +255,12 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   party's word then as well.
 
 Install it once per clone: `git config core.hooksPath .githooks` (the setting is in the clone's own config, and its
-worktrees share it). A run of the checks in a checkout without it says so in its last line, and so does `--list`;
-the exit code does not change. This is a hook on the machine that pushes. It is not GitHub's branch protection: `git push
---no-verify`, a checkout without the hook, records written by hand to say all the right things, or a commit that
-changes the script or what it runs from (the hook runs the scripts of the checkout that pushes, so a changed script
-can stop asking for the guards too) get past it.
+worktrees share it). In a checkout without it, a run of the checks, `--skip`, `--approve` and `--list` say so in
+their last line, also when they end in a refusal. `--help` and a mistyped option say nothing about it, and neither
+does `--gate`, what the hook itself asks. The exit code does not change. This is a hook on the machine that pushes.
+It is not GitHub's branch protection: `git push --no-verify`, a checkout without the hook, records written by hand
+to say all the right things, or a commit that changes the script or what it runs from (the hook runs the scripts of
+the checkout that pushes, so a changed script can stop asking for the guards too) get past it.
 
 | Changed | Run |
 |---|---|

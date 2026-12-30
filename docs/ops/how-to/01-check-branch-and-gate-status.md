@@ -119,8 +119,10 @@ git config --get core.hooksPath
 .githooks
 ```
 
-Anything else, or nothing, means it is not. `--list` says the same in its last line, and so does a run of the
-checks when it is not.
+`.githooks`, or another spelling of this checkout's own `.githooks` folder (with a `/` after it, or its full
+path), means it is installed. Anything else, or nothing, means the script reads it as not installed, also the
+full path of another checkout's `.githooks` (git still runs a hook from there). `--list` says which in its last
+line, and a run of the checks says so there when it is not.
 
 ## Expected result
 
