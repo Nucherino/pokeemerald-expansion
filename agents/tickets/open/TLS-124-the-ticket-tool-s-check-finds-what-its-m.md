@@ -3,7 +3,7 @@ id: TLS-124
 team: tools
 owner_team: engineering
 title: The ticket tool's check finds what its moves refuse
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, findings tix-1, tix
 depends_on: TLS-123
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md
 assignee: coder-11
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/tickets/ticket.py check
 tokens: 0
 ---
@@ -60,3 +60,7 @@ write a line of its own.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
 - 2026-12-30, orchestrator: assignee set to 'coder-11' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, code-reviewer: built by coder-11 (8af9bc66): the new faults of check, the refusal of an id two files share, --by as one line of a name, a held ticket's rejection, the standing faults computed once a write, 'not finished:' after a write that failed later, and the command section; 10 new tests, each failing on the old tool; one earlier assertion changed (it now expects 'not finished:' and checks more). First review: fix: section on a reopened closed ticket took blank lines out, so the evidence check would have failed (68 of 251 closed tickets, tried on a copy). Fixed by another coder (1a2ea901): add_to only inserts; new test with the evidence check's own comparison; 251 closed tickets tried on a copy, none loses a line. Second review: accept; 282 closed tickets tried, none loses a line; 42 ticket tests and 261 orchestrator tests OK. Decided by the orchestrator: an empty Accepted when is a fault from approved on (a proposal may leave it out); a dependency of a ticket that is being built cannot be reopened. Merged as 473968b9 with the two commands added to docs/WORKFLOWS.md and one sentence of agents/tickets/README.md made exact (a name may hold an underscore). After the merge: test_tickets.py 42 OK, check 313 tickets 0 faults, docs_check and evidence_check 0 faults. For a later ticket: move to implementing ends in a traceback when another ticket's header cannot be read
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
