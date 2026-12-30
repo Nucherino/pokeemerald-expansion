@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings L-1 (partly, medium), L-4 (partly), L-5 (confirmed)
 depends_on: TLS-110
 paths: agents/players/playthrough.py, agents/players/batch.sh, agents/players/fleet.sh, agents/orchestrator/job_auth.py, agents/config/models.yaml, tests/tools_check.py
-assignee: senior-coder-4
+assignee: senior-coder-5
 reviewer: -
 tests: python3 tests/tools_check.py
 tokens: 0
@@ -52,3 +52,7 @@ are started and bounded is the owner's.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, orchestrator: assignee set to 'senior-coder-4' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, senior-coder-4: senior-coder-4: a job must name STOP_AT (0 written out: to the end) and GAME_KTOKENS (1 to 20000 thousand weighted tokens for one game); a game at its bound gets no further session and is `spent`, saves and notes kept; one launcher a game (flock on NAME.sessions/lock); a start by hand names --model and --starters. tools_check 151 tests OK (3 skipped), check_config 0 faults, test_run_job/test_routing/test_gate_parts OK; test_scheduler has 1 error until its Authorize.SETTINGS names the two settings (outside the paths). No player, emulator, make or tests/play was run.
+- 2026-12-30, code-reviewer: verdict accept for commit 27df93eb466df5745e5569f5b530909137106a82: Review of TLS-132 (27df93eb): accept. All four points are proven by tests that fail without them; merge together with STOP_AT and GAME_KTOKENS in test_scheduler.py's Authorize settings (one test is red without them); notes on a misleading 'run again' line, sessions that outlive a killed launcher, and bare batch.sh.
+- 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (2 agents, 311,597 tokens). The orchestrator's decisions on the reviewer's notes: a second builder builds six points on the first builder's commits before anything is merged. (1) `batch.sh` typed by hand names the model and the starters too: the owner's words are about every command typed by hand, and a bare `batch.sh` still started games with defaults. (2) The untrue 'run the command again' line. (3) No second paid session of a game while a session that a killed launcher started still plays. (4) What a game has used is kept in the game's own state, so the bound holds across a prune and a restore on another machine. (5) Two sentences that say more than the code. (6) A session-file line that is JSON but no object is passed over. The line for test_scheduler.py (outside the paths; another builder holds the file) is put in by the orchestrator at the merge. Left open for the owner: whether a start by hand must also name a bound.
+- 2026-12-30, orchestrator: assignee set to 'senior-coder-5' (it was 'senior-coder-4').
