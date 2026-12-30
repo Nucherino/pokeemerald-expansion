@@ -3,7 +3,7 @@ id: TLS-204
 team: tools
 owner_team: engineering
 title: The gate's table asks for the settings check for a `.claude` folder written in any case
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the first review of TLS-174 (at `459ddd8c`, a note: `check_config.py`,
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-138
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -64,3 +64,9 @@ test's list of what the settings check reads is the check's own, so that a later
 - 2026-12-30, coder-138: coder-138: built at f635a60a; the table asks for config for a .claude folder in any case (spellings written out, as patterns have no classes) and for a file under agents/results/ without an ending; the test's list holds the command and skill heads; 134 tests OK, reference 0 differ, old against new: none asks for less; open: a #! file there with an unknown ending or a dot name; docs/WORKFLOWS.md row to be updated.
 - 2026-12-30, code-reviewer: verdict accept for commit f635a60a72c7ee09eac68c4c94d345ed30bda910: Review of TLS-204 at f635a60a: accept. The three new tests fail on the base table and under one-line breaks; 134 tests OK; old against new over 33,605 tracked and 871 made-up paths asks for less nowhere; only the three ticket paths changed. For the merge: docs/WORKFLOWS.md "Which checks for which change" lags the table; the push needs the guards gate and test-folders.
 - 2026-12-30, orchestrator: The two lines above are the builder's own and the reviewer's own (2 agents, 204,575 tokens; the builder took six minutes). Accepted with notes only; the reviewer broke the change three ways and each new test failed, and compared old table against new itself (33,605 tracked and 871 made-up paths: none asks for less). The orchestrator's decisions on the notes. (1) A `#!` file under agents/results/ whose name has a dot and an unknown ending is still not asked for: no pattern can see a file's first bytes; left as a known limit, since no such file is tracked and the evidence check holds what is stored there. (2) The test's list still names the settings check's three patterns by hand: left, with this line as the note; a fourth pattern in check_config.py would need the list's line too. (3) The generated page's first new row lists 189 patterns and is hard to read: left; the page is the script's output and matches the table, and three wider patterns would ask for other dot folders too. (4) The row of docs/WORKFLOWS.md lags the table: the batch's one writer writes it with the builder's old and new cells (not among this ticket's paths as a builder's file). Not merged yet: it goes onto the audit's branch as one commit with its documents, after the documents ticket that changes the same section (DOC-031). The push that carries it needs a second party's word for the guards `gate` and `test-folders`.
+- 2026-12-30, code-reviewer: verdict accept for commit 195496efb636c9ef7f5d41c262cf3d6034cbccf2: Review of the documents of TLS-204 at 195496ef: accept. The WORKFLOWS row matches pre_push.needed on tried paths; reference.py --check, docs_check and ticket.py check pass; note: agents/results/.x gets no settings check (code, not documents).
+- 2026-12-30, code-reviewer: verdict accept for commit 030277831b4372e19ffbb5b73a6725982fbb785d: Second look at the documents of TLS-204 at 030277831b4372e19ffbb5b73a6725982fbb785d: accept; the two WORKFLOWS.md rows match pre_push.needed on made-up paths, no generated page was edited by hand, docs_check, reference --check and ticket check pass.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own (its first look and its second, after another writer's one correction, which was in the handoff and not in this ticket's documents). The writer (doc-keeper-110) gave no line of its own; from its report: the row of docs/WORKFLOWS.md, 'Which checks for which change', that starts 'anything but a document' now says that a `.claude` folder counts in any case and that a file under agents/results/ whose name holds no dot asks for the settings check; it wrote 'holds no dot' where the builder proposed 'has no ending', because the table's exception also passes a name such as `.x` (asked of `pre_push.needed`). The documents' pass for this ticket and TLS-184: 4 agents, 315,624 tokens. One note of the reviewer is about the table itself: a script named like agents/results/.x asks for no settings check, although the check would read it; kept for TLS-185's builder, who changes the same table next. Merged onto the audit's branch as ONE commit, code and documents (3651860c): each of the three files under the ticket's paths is the same as in the commit the code's reviewer accepted (f635a60a) and as the documents' reviewers read (compared). On the merged state: test_routing, test_check_config, test_pre_push and test_reference, 'Ran 195 tests in 182.742s', OK; reference 0 differ; the settings check's four lines 0 faults; documents check clean. The push that carries it needs a second party's word for the guards `gate` and `test-folders`.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: testing to review.

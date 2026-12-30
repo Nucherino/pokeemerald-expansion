@@ -3,7 +3,7 @@ id: TLS-184
 team: tools
 owner_team: engineering
 title: A file named like a standard module cannot stand beside the gate's scripts unnoticed
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review of TLS-141 (its Log, Dec 30, commit c8f0b1eb): with a made-
 depends_on: TLS-174, TLS-175
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
 assignee: coder-154
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -61,3 +61,9 @@ wherever a script is run from, so it cannot reach `dev` unnoticed.
 - 2026-12-30, coder-154: Dec 30, coder-154: built (aa0d50db). check_config.py has the rule `module_names` (tracked .py or package outside app/ named like a standard module) and cannot be fooled by such a file beside it; 8 new tests, 61 OK; 0 faults on the repository; whole folder 658 tests with 3 known load failures. Open: app/dev_scripts is not covered, and pre_push.py still imports from its own folder.
 - 2026-12-30, code-reviewer: verdict accept for commit aa0d50db6d87f9ca520e1016ea09fba0a1a2fcc4: Review of TLS-184 at aa0d50db: accept; the 8 new tests fail on the base script, old and new scripts agree on the older tests (252 paired runs), only the three known load-dependent failures in the folder; notes: the gate's own imports, app/dev_scripts and .pyc/.so are not covered, and two documents need the new rule.
 - 2026-12-30, orchestrator: The two lines above are the builder's own and the reviewer's own (2 agents, 216,252 tokens). Accepted with notes only; the reviewer broke the change four ways in a made-up copy (the base script: all 8 new tests fail; without the first removal from the import path, without the lowercasing, without the link branch, without the exception for app/: the matching tests fail) and ran old against new over the 53 older tests (252 paired runs: no difference but the new line). Both ran the whole folder: 658 tests, the three load-dependent ones of TLS-127's list failed and no other. The orchestrator's decisions on the notes: the gate's and the queue's own scripts still put their folder first on the import path, and app/dev_scripts is not looked at by the new rule: both are TLS-207, filed from these two reports and approved as a tool fix that changes no rule (the owner's O29). A sourceless .pyc or .so beside a script is not looked at: left, and the script's opening text says so. The documents (two rows of docs/WORKFLOWS.md, the two READMEs' rows, the lesson's and the reference pages' sample output) are written by the batch's one writer with the builder's old and new sentences. Not merged yet: it goes onto the audit's branch as one commit with its documents. The push that carries it needs a second party's word for the guards `check-scripts` and `test-folders`.
+- 2026-12-30, code-reviewer: verdict accept for commit 195496efb636c9ef7f5d41c262cf3d6034cbccf2: Review of the documents of TLS-184 at 195496ef: accept. The changed sentences match module_names and set_elsewhere on made-up trees; the sample output matches the script; DOC-031's three leftovers are applied; note for the merge: docs/HANDOFF.md still describes TLS-184 wrongly.
+- 2026-12-30, code-reviewer: verdict accept for commit 030277831b4372e19ffbb5b73a6725982fbb785d: Second look at the documents of TLS-184 at 030277831b4372e19ffbb5b73a6725982fbb785d: accept; the handoff now names the ticket rightly, the rule's sentences match module_names() and its printed line, docs_check, reference --check and ticket check pass.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own (its first look, and its second after another writer put right the one finding: the handoff, the orchestrator's own file, described this ticket with TLS-193's words; corrected in a commit of its own, `6486c779`). The writer (doc-keeper-110) gave no line of its own; from its report: both rows of docs/WORKFLOWS.md, the two READMEs' rows, the student's page (the check's four lines as the script prints them, and Python, module and standard library explained before use) and docs/ops/reference/teams.md say what the settings check looks for now; DOC-031's three leftovers are done ('no other tracked script it reads', 'the orchestrator's tests', the check does not read itself), and docs/ops/reference/approvals.md had the same too-wide wording and is corrected. Merged onto the audit's branch as ONE commit, code and documents (c52e2ec9): the two files under the ticket's paths are the same as in the commit the code's reviewer accepted (aa0d50db) (compared). On the merged state: the four test files, 195 tests OK; the settings check prints four lines, each 0 faults. The push that carries it needs a second party's word for the guards `check-scripts` and `test-folders`.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: testing to review.
