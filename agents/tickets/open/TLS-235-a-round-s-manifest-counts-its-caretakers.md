@@ -3,7 +3,7 @@ id: TLS-235
 team: tools
 owner_team: engineering
 title: A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the simulator job's run on one cloud machine (Dec 30, round `audit-dec
 depends_on: -
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py
 assignee: coder-195
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_aggregate; python3 agents/orchestrator/aggregate.py audit-dec30-sim --check; python3 agents/orchestrator/aggregate.py r4 --check
 tokens: 0
 ---
@@ -63,3 +63,7 @@ a bill. The two stored rounds have no such file and must read as before.
 - 2026-12-30, doc-keeper-153: Untrue before: the documents said no file records the caretakers' tokens. Changed: - docs/WORKFLOWS.md, "A round's evidence": new passage on `caretakers.json`; the sentences on gaps and on a round with no `tokens` are corrected. One sentence each in "Jobs and locks" and in the check machines' order says the row is added before a session is ended or archived. - evidence-manifest.md: rows `gaps` and `tokens`, with `caretaker_rows`. - agents/teams/README.md: step 8. Behaviour was tried on made-up rounds under scratch (now removed). I did not run test_aggregate, and no real round has the file. For the orchestrator: 1. A check's round (`landing-dec30-*`) has no `round.json`, so aggregate.py refuses it and a check machine's row is read by nothing. The document says so. Decide whether those rounds get a `round.json`. 2. Nothing says which round takes the row of a session kept across several rounds. 3. `machine` is not checked for an id; the document only forbids it. The commit message is the given line alone, with no attribution trailers, as the task asked and as earlier "documents" commits mostly are. `ticket.py check` now also notes that TLS-212's teams README has a later commit (this one); 0 faults.
 - 2026-12-30, code-reviewer: verdict accept for commit 8528cc58d66507e59148c863921630993da09065: Review of the documents of TLS-235 at 8528cc58: accept; the changed sentences match aggregate.py in made-up rounds, the proposals and reviewer's notes are applied, reference 0 differ, docs_check 0 missing and 0 stale, ticket check 0 faults, test_aggregate and test_reference 109 tests OK; notes only.
 - 2026-12-30, orchestrator: The two lines above are the agents' own (the documents' writer and their reviewer; integration branch t/docs-j17, where the code stands as reviewed at cb7e4042: the two files are the same blobs; no finding to put right, so no second writer). Decided on the notes: (1) a landing's check round holds only its jobs and no round.json, so the collector refuses it and a check machine's row would be read by nothing: at the next landing the orchestrator gives that landing's round a round.json and a caretakers' file, which is the first real use of this change; the order's wording about where the file is written is looked at then (logged on DOC-037). (2) Which round takes the row of a session kept across several rounds is not said anywhere: check machines are fresh at each landing since Dec 30 (the owner's choice), so one session serves one round; the handoff says so. (3) The sentence on a round without the file does not hold for a round with no `tokens` at all (round 4); the paragraph above it says such a round has none: left. (4) The reviewer found an older fault outside this change: a round with no games that holds an interviewer's row ends in a traceback (`last_end`); a follow-up ticket is filed for it. (5) The writer's commit is pushed nowhere: the merge is one new commit with the orchestrator's message.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged on the audit's branch as efb0ae20 (one commit: the code as reviewed at cb7e4042 and its documents as accepted at 8528cc58 of the integration branch); its tests run on the merged state now
+- 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at efb0ae20, Dec 30, 23:55 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_aggregate`: Ran 67 tests in 6.517s, OK; `aggregate.py audit-dec30-sim --check` exit code 0 (6 lines) and `aggregate.py r4 --check` exit code 1 (9 lines); the `--check` output of all five stored rounds (these two, audit-dec30-sim-pool with 0, landing-dec30-2 and landing-dec30-4 with 2) is byte for byte what it was before the change (cmp against the outputs taken at bac54e23); the tools' check's one test that loads the collector passes. The merged files are the same blobs as the reviewed ones. `reference.py --check` 0 differ; docs, settings, ticket and evidence checks clean. The whole orchestrator test folder and the whole tools' check run on the next batch's merged state, before QA.
+- 2026-12-30, orchestrator: testing to review.
