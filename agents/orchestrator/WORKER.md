@@ -16,62 +16,28 @@ the owner starts. Not settled until then: a players job lasts as long as its gam
 before they end), a full game lasts longer than the two hours a background command may last, and what a session
 does when its command is cut off there is not written here yet. Until it is, no players job is given to a slot.
 
-1. **Get the job's commit into the checkout.** The checkout stays on the branch this session has; its records and
-   its commits go to that branch. `git branch --show-current` prints its name, NAME below; if it prints nothing,
-   or prints `dev` or `master` (work reaches those only through the orchestrator's push and its gate), stop, report
-   that, and wait. The commit is the `commit` of the job's entry in the queue, the file `queue.json`
-   in the folder `agents/orchestrator/`, as the branch `dev` has it now. Run `git fetch --quiet origin dev`, then
-   `git show FETCH_HEAD:agents/orchestrator/queue.json` and copy the `commit` (a full id) of the entry whose `id`
-   is ID. Then `git rev-parse --is-shallow-repository`; only if it prints `true`, run
-   `git fetch --unshallow origin`. Then `git fetch --quiet origin COMMIT`, which must end without an error. Set the
-   identity that a merge commit needs, that of the job's commit's author:
-   `git config user.name "$(git log -1 --format=%an COMMIT)"` and
-   `git config user.email "$(git log -1 --format=%ae COMMIT)"` (both print nothing; neither goes into a message).
-   Then `git merge --no-edit COMMIT`. It is a fast-forward where NAME holds nothing of its own yet, and a merge
-   commit otherwise, which keeps the earlier jobs' records in the branch. A commit that NAME already has says
-   `Already up to date.` and changes nothing. `Already up to date.` does not mean ready: when NAME holds a newer
-   commit than the job's, the listing below names the files that differ, and a source file among them stops this
-   session, which then cannot run that job (the orchestrator gives it to another session). Then
-   `git diff --name-only COMMIT HEAD` must print no path outside `agents/results/`, `agents/runs/` and
-   `agents/saved_runs/`: those hold the records and results of the earlier jobs. It prints each path whole, one a
-   line. After a fast-forward it prints nothing. A merge refuses, and changes nothing, when a file here that it
-   would change has changes that are not committed: go on only when the last job's record and what it wrote are
-   committed and pushed (step 5). If `git show` fails, no entry has the id ID, its entry has no `commit`, the fetch
-   fails, the merge does not end cleanly (then `git merge --abort`, which says there is no merge when git refused
-   before it began), or the listing names a file outside those folders: the commit is not here, or the queue does
-   not say what to run, or the checkout is not as it must be. Do not run the line and do not look for the commit
-   another way. Report the command that failed, or the listing, and its last lines, as step 6 says, and wait.
-2. **Check the machine.** Finish the build with `make -j4` (the machine's setup may have cut it short) and run
+1. **Check the machine.** Finish the build with `make -j4` (the machine's setup may have cut it short) and run
    `bash agents/mcp/setup.sh` if `agents/mcp/mgba/` is missing. Change nothing else: `run_job.py` refuses a checkout
-   that lacks the job's commit, whose sources are not exactly that commit's, or whose ROM is not the job's ROM.
-3. **Run the line** exactly as given, alone, in a background command with the longest timeout allowed. It reads the
+   whose sources are not exactly the job's commit, or whose ROM is not the job's ROM.
+2. **Run the line** exactly as given, alone, in a background command with the longest timeout allowed. It reads the
    queue as `dev` has it on GitHub, checks the job (assigned to this slot, approved where it needs approval, a
    command its kind may run, this commit, this ROM), takes the machine's locks and runs the job's tool. When it
    answers `does not run`, report that line and stop: do not start the tool any other way.
-4. **While it runs,** every 15 minutes: `git add -f` the job's `still-running.json` (it is beside the record:
-   `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a round), then
-   `git commit -m "ID: still running"` and `git push origin NAME`. That file is how the orchestrator knows the slot
-   is alive; two missed and it looks. Never run `make` or anything else that rebuilds the ROM while the job runs. The
-   build refuses when it sees an emulator on this checkout's ROM, one of the tools that play it, or a job that holds
-   emulators; it does not see everything, so the rule is yours to keep. Keep your own turns short and few.
-5. **When the line ends,** it prints the job's state (done, failed, lock-timeout, timed-out) and its record's path.
+3. **While it runs,** every 15 minutes: commit and push the job's `still-running.json` to this session's branch
+   (it is beside the record: `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a
+   round, added with `git add -f`). That file is how the orchestrator knows the slot is alive; two missed and it
+   looks. Never run `make` or anything else that rebuilds the ROM while the job runs. The build refuses when it
+   sees an emulator on this checkout's ROM, one of the tools that play it, or a job that holds emulators; it does
+   not see everything, so the rule is yours to keep. Keep your own turns short and few.
+4. **When the line ends,** it prints the job's state (done, failed, lock-timeout, timed-out) and its record's path.
    If your command was cut off before the line ended, the job is not done: report that, and do not start it again.
-   Commit the record, then push it. Add the job's own folder with `-f`, the one the line's record path is in:
-   `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a round (git ignores that
-   folder, so `-f` is what adds it); `-f` also stages the removal of `still-running.json` there. Add what the tool
-   wrote under `agents/results` and `agents/saved_runs` without `-f`, on those two whole folders, because `-f`
-   there would also add the ignored files lying in them, such as logs. Then the commit and the push:
-   `git add -f FOLDER`, then `git add -A agents/results agents/saved_runs`, then `git commit -m "ID: the record"`,
-   then `git push origin NAME`. Do not run the job again: a second try is the orchestrator's decision, and
-   `run_job.py` refuses a try that already has a record.
-6. **Report once** to the session that created you (`send_message`, session_id `@parent`): the job, its state, its
-   exit code, its minutes, the branch (NAME), and the branch's last commit. Send an earlier message only if
-   something is broken that you cannot put right: the build fails, or the line answers `does not run`. Do not end
-   your session yourself: the orchestrator ends it or keeps it for the slot's next job.
+   Commit the record and what the tool wrote under `agents/results` and `agents/saved_runs` (author: the author of
+   `origin/master`'s last commit) and push it to this session's branch. Do not run the job again: a second try is
+   the orchestrator's decision, and `run_job.py` refuses a try that already has a record.
+5. **Report once** to the session that created you (`send_message`, session_id `@parent`): the job, its state, its
+   exit code, its minutes, and the branch's last commit. Send an earlier message only if something is broken that
+   you cannot put right: the build fails, or the line answers `does not run`. Do not end your session yourself:
+   the orchestrator ends it or keeps it for the slot's next job.
 
 A job whose command is `agents/players/fleet.sh play JOB=ID` starts players; for what such a machine does while
-games run, `agents/players/fleet_machine.md` holds. On a pool machine the play line refuses such a job unless the
-checkout is on the branch the owner named for it (`job_auth.py` prints `no players for job`), and the job then ends
-as failed.
-
-The repository is public: nothing private in commits.
+games run, `agents/players/fleet_machine.md` holds. The repository is public: nothing private in commits.

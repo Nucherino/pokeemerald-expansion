@@ -47,9 +47,8 @@ commits.
 
 ## A machine with several start lines
 
-How many cloud machines run at one time is in `agents/config/resources.yaml`: `pool` (`slots`) and `spending` (the
-owner's approval and what it covers). A large round puts several games on a machine: the orchestrator gives a type and
-several start lines, each with its own `TAG` (and its own `TRAVEL`, model or starters). Then:
+About 19 cloud machines run at one time, so a large round puts several games on a machine: the orchestrator gives a
+type and several start lines, each with its own `TAG` (and its own `TRAVEL`, model or starters). Then:
 
 - Step 1's smoke test is `uv run tests/play/smoke.py TYPE`.
 - Step 2: run the lines one after the other. A line is refused only while a launcher with the same `TAG` runs; one
