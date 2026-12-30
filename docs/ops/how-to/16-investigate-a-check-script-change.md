@@ -25,6 +25,8 @@ After the checks, one block per guard (Dec 30, cut with `...`):
 guard gate: a second party's word (--approve gate): the gate, its hook and this table: ...
     agents/config/test-routing.yaml
     agents/orchestrator/pre_push.py
+guard gate-inputs: a second party's word (--approve gate-inputs): what the gate and the build run from: ...
+    agents/config/resources.yaml
 guard check-scripts: a second party's word (--approve check-scripts): the scripts the checks run: ...
     agents/orchestrator/check_config.py
     agents/tickets/ticket.py
@@ -53,6 +55,8 @@ EOF
 gate
     agents/config/test-routing.yaml
     agents/orchestrator/pre_push.py
+gate-inputs
+    agents/config/resources.yaml
 check-scripts
     agents/orchestrator/check_config.py
     agents/tickets/ticket.py
@@ -200,8 +204,9 @@ still need records.
   push's base.
 - `... holds no second party's word for <commit> ...` although a word was given: it is for an earlier commit,
   as when a later commit changed a guarded file, or it is not committed.
-- Two faults are open (ticket TLS-140). An empty `NAME` is not refused: the script runs the checks instead. A
-  `--base` that Git does not know writes a word for every guarded file.
+- `refused: --skip and --approve take the name ...`: `NAME` is empty. `refused: --base ... git knows no commit
+  of this name ...`: fetch, or correct the name. Nothing is written in either case.
+- `refused: a file's name is not UTF-8 ...`: a changed file has such a name. It needs another one.
 
 ## Blast radius
 

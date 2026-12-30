@@ -208,6 +208,97 @@ class Routing(unittest.TestCase):
             with self.subTest(script=script), self.assertRaisesRegex(pre_push.No, f"no guard names {script}, which the check"):
                 pre_push.guarded_in_full({**TABLE, "guards": less})
 
+    def guarded_table(self, root: Path, command: str, *extra: str) -> str:
+        """Writes the made-up guarded table with `command` as the check units, and `extra` paths guarded; returns it."""
+        table = GUARDED.replace("command: [python3, tests/say.py, units]", f"command: [{command}]")
+        if extra:
+            table = table.replace('["tests/unit/**"]', json.dumps(["tests/unit/**", *extra]))
+        (root / "agents/config").mkdir(parents=True, exist_ok=True)
+        shutil.copy(REPO / "agents/config/resources.yaml", root / "agents/config/resources.yaml")
+        (root / "agents/config/test-routing.yaml").write_text(table)
+        return table
+
+    def files(self, root: Path, *paths: str) -> None:
+        for path in paths:
+            (root / path).parent.mkdir(parents=True, exist_ok=True)
+            (root / path).write_text("")
+
+    def unguarded_then_guarded(self, root: Path, command: str, path: str, *guards: str) -> None:
+        self.guarded_table(root, command)
+        with self.assertRaisesRegex(pre_push.No, f"no guard names {re.escape(path)}, which the check units runs"):
+            pre_push.routing(root)
+        self.guarded_table(root, command, *guards)
+        pre_push.routing(root)
+
+    def test_a_script_named_as_a_module_has_a_guard(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            self.files(root, "tools/run.py", "pkg/__main__.py")
+            for command, path in (('python3, "-m", tools.run', "tools/run.py"), ('python3, "-mtools.run"', "tools/run.py"), ('python3, "-Im", tools.run', "tools/run.py"),
+                                  ('python3, "-BImtools.run"', "tools/run.py"), ('uv, run, "--module", tools.run', "tools/run.py"), ('uv, run, "--module=tools.run"', "tools/run.py"),
+                                  ('python3, "-m", pkg', "pkg/__main__.py")):
+                with self.subTest(command=command):
+                    self.unguarded_then_guarded(root, command, path, path)
+            self.guarded_table(root, 'python3, "-m", unittest, discover, "-s", tests/unit')  # a module that is not of this repository needs none
+            pre_push.routing(root)
+            self.files(root, "unittest.py")  # and one that is, under the same name, is what python would run
+            with self.assertRaisesRegex(pre_push.No, "no guard names unittest.py"):
+                pre_push.routing(root)
+
+    def test_a_path_written_into_an_option_has_a_guard(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            self.files(root, "other/script.py", "cases/test_a.py")
+            for command, path, guard in (('python3, tests/say.py, "--with=other/script.py"', "other/script.py", "other/script.py"),
+                                         ('python3, tests/say.py, "--with=./other/../other/script.py"', "other/script.py", "other/script.py"),
+                                         ('python3, tests/say.py, "--in=cases"', "cases", "cases/**"),
+                                         ('python3, "-m", unittest, discover, "--start-directory=cases"', "cases", "cases/**"),
+                                         ('python3, "-m", unittest, discover, "-scases"', "cases", "cases/**"),
+                                         ('python3, "-m", unittest, discover, "-s=cases"', "cases", "cases/**"),
+                                         ('python3, "-m", unittest, discover, "-vscases"', "cases", "cases/**"),
+                                         ('make, check, "DIR=cases"', "cases", "cases/**"),
+                                         ('python3, tests/say.py, "-m", cases', "cases", "cases/**")):
+                with self.subTest(command=command):
+                    self.unguarded_then_guarded(root, command, path, guard)
+            self.guarded_table(root, 'python3, tests/say.py, "--name=nothing/here.py", "-j4", "--check"')  # a value that names no file asks nothing
+            pre_push.routing(root)
+
+    def test_a_test_folder_without_a_slash_and_a_dotted_name_have_a_guard(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            self.files(root, "cases/test_a.py", "cases/deeper/test_b.py", "cases.v2/test_c.py", "test_top.py")
+            for command, path, guards in (('python3, "-m", unittest, discover, "-s", cases', "cases", ["cases/**"]),
+                                          ('python3, "-m", unittest, discover, cases', "cases", ["cases/**"]),
+                                          ('python3, "-m", unittest, discover, "-s", cases.deeper', "cases/deeper", ["cases/deeper/**"]),
+                                          ('python3, "-m", unittest, cases.test_a', "cases/test_a.py", ["cases/test_a.py"]),
+                                          ('python3, "-m", unittest, cases.test_a.Cases.test_one', "cases/test_a.py", ["cases/test_a.py"]),
+                                          ('python3, "-m", unittest, test_top', "test_top.py", ["test_top.py"]),
+                                          ('python3, "-m", unittest, discover, "-s", cases.v2', "cases.v2", ["cases.v2", "cases.v2/**"])):
+                with self.subTest(command=command):
+                    self.unguarded_then_guarded(root, command, path, *guards)
+            table = self.guarded_table(root, 'python3, "-m", unittest, discover, "-s", cases')
+            kinds = conf.load(root / "agents/config/resources.yaml")["job_kinds"]
+            pre_push.whole(conf.loads(table, "table"), kinds)  # a commit's table is read as before: the branch's own must not stop counting
+
+    def test_a_guards_name_starts_with_a_letter(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            kinds = conf.load(REPO / "agents/config/resources.yaml")["job_kinds"]
+            for name in ("2024", '"2024"', '"-unit"', '"2-unit"'):
+                table = self.guarded_table(root, "python3, tests/say.py, units").replace("  - name: unit-tests", f"  - name: {name}")
+                (root / "agents/config/test-routing.yaml").write_text(table)
+                with self.subTest(name=name), self.assertRaisesRegex(pre_push.No, "every guard has a name of its own"):
+                    pre_push.routing(root)
+                pre_push.whole(conf.loads(table, "table"), kinds)  # a commit's table is read as before
+
+    def test_the_gates_own_inputs_are_guarded_and_the_script_says_what_is_not(self) -> None:
+        guard = next((guard for guard in TABLE["guards"] if guard["name"] == "gate-inputs"), None)
+        self.assertIsNotNone(guard)
+        for path in ("Makefile", "app/Makefile", "agents/config/resources.yaml"):
+            with self.subTest(path=path):
+                self.assertTrue(any(pre_push.pattern(glob).fullmatch(path) for glob in guard["paths"]))
+        self.assertIn("Not guarded: ", pre_push.__doc__)
+
     def test_patterns(self) -> None:
         for glob, path, hit in (("app/**", "app/src/a.c", True), ("app/**", "apps/a.c", False), ("app/**", "app", False), ("**/*.md", "a/b/c.md", True), ("**/*.md", "c.md", True),
                                 ("*.md", "a/c.md", False), ("app/src/battle*", "app/src/battle_main.c", True), ("app/src/battle*", "app/src/battle/x.c", False),
@@ -583,13 +674,16 @@ class Gate(unittest.TestCase):
         for name in ("units", "play"):
             self.assertIn(f"{name}: no record for", gate.stderr)
         self.assertEqual(self.tool("--gate", "1" * 40, "HEAD", "--ref", "refs/heads/dev").returncode, 1)  # a start this checkout does not know
-        self.assertIn("the branch holds no table of its own yet: every check", self.tool("--list", "--base", "no-such-branch").stdout)
+        self.git("update-ref", "-d", "refs/remotes/origin/dev")  # and no --base: the start is not known
+        self.assertIn("the branch holds no table of its own yet: every check", self.tool("--list").stdout)
 
     def test_master_takes_only_what_dev_already_holds(self) -> None:
         self.write("agents/config/test-routing.yaml", MADE_UP.replace("pushes_allowed: false", "pushes_allowed: true"))
         self.write("src/game.c", "int main(void) { return 1; }\n")
         self.commit("a change that opens master for itself")
-        tip = self.checked("the records", "--base", "no-such-branch")  # every check, as master has no table
+        self.git("update-ref", "-d", "refs/remotes/origin/dev")  # the start is not known: every check, as master has no table
+        tip = self.checked("the records")
+        self.git("fetch", "-q", "origin")
         refused = self.push("HEAD:master")
         self.assertNotEqual(refused.returncode, 0)
         self.assertIn("master takes only what the remote's dev already holds (as this checkout last saw it): push to dev first, in a push of its own", refused.stderr)
@@ -1107,6 +1201,69 @@ class Gate(unittest.TestCase):
                      "guard check-scripts: the push changes tests/evidence_check.py, tests/say.py and", "guard unit-tests: the push changes tests/unit/"):
             self.assertIn(said, judged)
 
+    def refused(self, *words: str) -> str:
+        """The one line with which the tool refuses these words, having run and written nothing."""
+        had = self.stored()
+        answer = self.tool(*words)
+        self.assertEqual(answer.returncode, 2, answer.stdout + answer.stderr)
+        self.assertEqual(self.stored(), had)
+        self.assertEqual(answer.stdout, "")
+        self.assertEqual(len(answer.stderr.splitlines()), 1, answer.stderr)
+        self.assertTrue(answer.stderr.startswith("refused: "), answer.stderr)
+        return answer.stderr
+
+    def changed_guarded_script(self) -> str:
+        base = self.guarded_dev()
+        self.write("tests/evidence_check.py", LONGER)
+        self.commit("a guarded script changed")
+        return base
+
+    def test_an_empty_name_for_approve_or_skip_is_refused(self) -> None:
+        self.changed_guarded_script()
+        for words in (("--approve", ""), ("--skip", ""), ("--approve", "", "--by", "owner", "--why", "x"), ("--skip", "", "--by", "owner", "--why", "x"), ("--approve=",)):
+            with self.subTest(words=words):
+                self.assertIn("this one is empty", self.refused(*words))
+
+    def test_a_base_git_does_not_know_is_refused(self) -> None:
+        base = self.changed_guarded_script()
+        word = ("--approve", "check-scripts", "--by", "owner", "--why", "x")
+        for ref in ("no-such-ref", "", "1" * 40):
+            for words in (word, ("--skip", "units", "--by", "owner", "--why", "x"), ("--list",), ()):
+                with self.subTest(ref=ref, words=words):
+                    self.assertIn(f"--base {ref!r}: git knows no commit of this name", self.refused(*words, "--base", ref))
+        self.assertEqual(self.tool(*word, "--base", base).returncode, 0)
+        self.git("update-ref", "-d", "refs/remotes/origin/dev")  # the default may be missing: the start is not known then
+        listed = self.tool("--list")
+        self.assertEqual(listed.returncode, 0, listed.stderr)
+        self.assertIn("for the change from an unknown start to HEAD", listed.stdout)
+
+    def test_a_guard_named_by_digits_is_refused_in_one_line(self) -> None:
+        self.guarded_dev()
+        self.write("agents/config/test-routing.yaml", GUARDED.replace("  - name: unit-tests", "  - name: 2024"))
+        self.write("tests/unit/one.c", "// one\n")
+        self.commit("a guard whose name is digits")
+        self.assertIn("every guard has a name of its own", self.refused("--approve", "2024", "--by", "owner", "--why", "x"))
+
+    def test_a_name_that_is_not_utf_8_is_refused_in_one_line(self) -> None:
+        base = self.guarded_dev()
+        os.makedirs(self.work / "tests/unit", exist_ok=True)
+        with open(os.path.join(os.fsencode(self.work), b"tests/unit/pr\xfcfung.c"), "wb") as file:
+            file.write(b"// a name in Latin-1\n")
+        change = self.commit("a test whose name is not UTF-8")
+        said = "a file's name is not UTF-8, so nothing can be held against it: 'tests/unit/pr\\xfcfung.c'"
+        for quote in ("true", "false"):
+            self.git("config", "core.quotePath", quote)
+            for words in (("--list",), ("--approve", "unit-tests", "--by", "owner", "--why", "x"), ()):
+                with self.subTest(quote=quote, words=words):
+                    self.assertIn(said, self.refused(*words))
+            with self.subTest(quote=quote, words="gate"):
+                for start in (base, "0" * 40):
+                    self.assertIn(said, self.refused("--gate", start, change, "--ref", "refs/heads/dev"))
+        refused = self.push()
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn(said, refused.stderr)
+        self.assertNotIn("Traceback", refused.stderr)
+
     def test_the_table_that_is_pushed_is_the_table_that_is_used(self) -> None:
         self.write("src/game.c", "int main(void) { return 1; }\n")
         change = self.commit("a change to the game")
@@ -1145,7 +1302,8 @@ class Gate(unittest.TestCase):
         self.checked()
         self.dev_holds_the_records()
         before, tip = self.stored(), self.git("rev-parse", "HEAD").stdout
-        for words in (("--base", self.first), ("--base", "no-such-branch"), ("--base", self.first, "--only", "play")):  # as the run before master
+        self.git("update-ref", "-d", "refs/remotes/origin/dev")  # so the run without --base is one from an unknown start
+        for words in (("--base", self.first), (), ("--base", self.first, "--only", "play")):  # as the run before master
             again = self.tool(*words)
             with self.subTest(words=words):
                 self.assertEqual(again.returncode, 0, again.stdout + again.stderr)
@@ -1153,6 +1311,7 @@ class Gate(unittest.TestCase):
                     self.assertIn(f"{name}: not run: the branch holds its passing record for {change[:10]}, of {self.record(change, name)['ended']}; no record is written", again.stdout)
                 self.assertNotIn(" passed in ", again.stdout)
                 self.assertEqual((self.stored(), self.git("status", "--porcelain").stdout, self.git("rev-parse", "HEAD").stdout), (before, "", tip))
+        self.git("fetch", "-q", "origin")
         self.unchanged_evidence()
 
     def test_a_record_that_is_only_in_the_folder_is_written_again(self) -> None:

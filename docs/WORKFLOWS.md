@@ -45,7 +45,9 @@ A changed path that no rule names gets every check. A check has passed only with
 run prints, and none of the lines a fault prints; a check that did not run has no record, and no record is never a
 pass. `--skip NAME --by WHO --why "..."` leaves one check out for one commit, and counts only with the name of a
 second party (the owner, the reviewer, QA), never the one who built the change; the script cannot know who typed
-the name.
+the name. An empty `NAME` (for `--skip` or `--approve`) and a `--base` that git does not know are refused with one
+line before anything is run or written. A changed file whose name is not UTF-8 refuses the list, a run,
+`--approve` and the gate the same way.
 
 A check whose entry in the routing file names `parts` (the story check: its 18 types) can be shared out over
 machines. `python3 agents/orchestrator/pre_push.py --without story` runs every other needed check;
@@ -198,10 +200,13 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. A branch that has
   no table yet gets every check;
 - these files are guarded (`guards` in the routing file): the gate's own files with the hook and that table, the
-  script each check's command names today, the folders the three `unittest discover` checks read, and
-  `tests/unit/`. Not guarded: what a guarded file imports, reads or runs (the Makefiles behind the build and the
-  unit tests, `agents/config/resources.yaml`, a module put beside a script), and a script that a new command
-  names with `-m`, with `--option=path` or as a folder without a slash (TLS-140). A push that changes a guarded file needs a second party's word for exactly those files:
+  two Makefiles and `agents/config/resources.yaml`, the script each check's command names, the folders the three
+  `unittest discover` checks read, and `tests/unit/`. The pushed table is not whole when a check's command names a
+  script, module or test folder of this repository without a guard, also with `-m`, as `--option=path` or as a
+  folder without a slash. Not guarded: what a guarded file imports, reads or runs, apart from the files named here
+  (the `.mk` files the Makefiles include, a module put beside a script), and what a command reaches without naming
+  it (`unittest discover` with no folder, code given with `-c`, a file a script picks). A push that changes a
+  guarded file needs a second party's word for exactly those files:
   `python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..."`, after the change is committed and
   before the records are (`--list` names the guards a change asks for). The word is for one commit and the files
   it names: it is given again after another commit, and once more for the whole batch before `master`

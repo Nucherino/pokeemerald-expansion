@@ -155,10 +155,10 @@ The tests `test_a_changed_guarded_script_needs_a_second_partys_word` and
 **What only words or a person hold.** The script cannot know who typed the name. That the second party read the
 change before giving its word is a matter of that party.
 
-**Limits.** A guard covers the files it names, not what they import or run. Some ways of naming a script in the
-table are not caught (ticket TLS-140), and the files that decide whether a paid job may start are not guarded
-(ticket TLS-141). Both are approved tickets and not built. The gate runs on the machine that pushes, with that
-checkout's own scripts, which is the subject of the last rule on [page 3](3-machines-that-fail.md).
+**Limits.** A guard covers the files it names, not what they import or run. A file that a check's command reaches
+without naming it is not caught. The files that decide whether a paid job may start are not guarded (ticket
+TLS-141, approved and not built). The gate runs on the machine that pushes, with that checkout's own scripts,
+which is the subject of the last rule on [page 3](3-machines-that-fail.md).
 
 A comparison: a student who may rewrite the answer key can pass any exam, so a change to the key needs a second
 teacher's signature. It stops fitting because this signature is a name in a file, which nothing proves.

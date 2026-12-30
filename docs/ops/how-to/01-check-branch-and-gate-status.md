@@ -143,9 +143,10 @@ checks when it is not.
 
 ## If it fails
 
-- `refused: ...` (exit code 2): the routing table is not whole, or a file cannot be read. The line names the
-  fault. Report it; do not edit the table to quiet it.
-- `from an unknown start` in the last line: Git does not know the base, so every check is listed. Fetch.
+- `refused: ...` (exit code 2): the line names the fault. For a table that is not whole or a file that cannot
+  be read, report it; do not edit the table to quiet it.
+- `refused: --base ... git knows no commit of this name ...`: fetch, or correct the name.
+- `from an unknown start` in the last line: this clone has no `origin/dev`, so every check is listed. Fetch.
 - `NOT installed`: see "Set up a machine" in [`docs/WORKFLOWS.md`](../../WORKFLOWS.md). It changes the clone's
   Git configuration, so it is done by whoever sets the clone up.
 - A records folder names a commit your clone does not have: `agents/results/checks/renamed-commits.tsv` gives

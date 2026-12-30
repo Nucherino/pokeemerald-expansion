@@ -76,6 +76,7 @@ A push that changes a guarded file needs a second party's word.
 | Guard | Paths | Why |
 | --- | --- | --- |
 | `gate` | `agents/orchestrator/pre_push.py`, `agents/orchestrator/conf.py`, `agents/orchestrator/locks.py`, `.githooks/**`, `agents/config/test-routing.yaml` | the gate, its hook and this table: they say what a push is asked |
+| `gate-inputs` | `Makefile`, `app/Makefile`, `agents/config/resources.yaml` | what the gate and the build run from: the locks of each kind of job, and the Makefiles behind build and unit-tests |
 | `check-scripts` | `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py`, `agents/tickets/ticket.py`, `agents/orchestrator/check_config.py`, `agents/sim/check_sets.py`, `agents/sim/calibration/check.py`, `app/dev_scripts/monotype_rich_palettes.py`, `tests/play/smoke.py`, `tests/play/check_server.py`, `tests/play/check_play.py`, `tests/play/check_harness.py`, `tests/play/check_double_ko.py`, `tests/play/story_check.py` | the scripts the checks run: one can be made to pass what it should refuse |
 | `test-folders` | `agents/orchestrator/tests/**`, `agents/sim/tests/**`, `agents/sim/calibration/tests/**` | the tests that three checks discover: a test taken out or weakened still leaves a pass |
 | `unit-tests` | `tests/unit/**` | the tests inside the game, which the check unit-tests runs |

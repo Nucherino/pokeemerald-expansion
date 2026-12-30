@@ -60,8 +60,9 @@ left-out check has no pass, and the push goes through without one. A second part
 change, so that nobody excuses their own work. It is the owner, the reviewer (an AI program that checks a change it
 did not build) or QA (quality assurance: another one, which checks merged work once more).
 
-The gate asks one more thing when a push changes a **guarded** file (the gate's own files, and the scripts and test
-folders of the checks): a second party's recorded word for those files, which the picture calls "vouched for".
+The gate asks one more thing when a push changes a **guarded** file (the gate's own files, the scripts and test
+folders of the checks, and the files that say how the game is built and what each job may use): a second party's
+recorded word for those files, which the picture calls "vouched for".
 Without it the push is refused, also when every check passed. When this page was written (Dec 30) the guards were
 on a working branch and not yet on `dev`.
 

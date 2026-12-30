@@ -140,12 +140,15 @@ checks:
     needs_rom: true
 # guards: the files a check or the gate itself runs from. A push that changes one needs a second party's word for
 # exactly those files (pre_push.py --approve NAME), from the branch's guards and from the pushed ones. While the table
-# has this list, every script and test folder a check's command names must be in it. A guard covers the files it
-# names, not what they import or read.
+# has this list, every script, module and test folder a check's command names must be in it, however the command
+# writes it. A guard covers the files it names, not what they import or read.
 guards:
   - name: gate
     paths: [agents/orchestrator/pre_push.py, agents/orchestrator/conf.py, agents/orchestrator/locks.py, ".githooks/**", agents/config/test-routing.yaml]
     why: "the gate, its hook and this table: they say what a push is asked"
+  - name: gate-inputs
+    paths: [Makefile, app/Makefile, agents/config/resources.yaml]
+    why: "what the gate and the build run from: the locks of each kind of job, and the Makefiles behind build and unit-tests"
   - name: check-scripts
     paths:
       - tests/docs_check.py
