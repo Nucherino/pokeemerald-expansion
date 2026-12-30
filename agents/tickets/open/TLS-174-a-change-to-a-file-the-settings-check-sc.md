@@ -3,7 +3,7 @@ id: TLS-174
 team: tools
 owner_team: engineering
 title: A change to a file the settings check scans asks for the settings check
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -58,3 +58,4 @@ orchestrator's tests; the test of the table names how it knows.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-m.md.
 - 2026-12-30, orchestrator: QA of TLS-120 (08:22 UTC, Dec 30) found one more path of this kind: `agents/mcp/cloud_setup.sh` is read by `agents/orchestrator/tests/test_pre_push.py` (class `Setup`, the test of the line that switches the push hook on, TLS-116), but a change of it asks for no `orchestrator-tests`. The Proposed change gains a line for it. The ticket has no yes and is not approved, so its text may change.
 - 2026-12-30, the orchestrator: section 'Proposed change' written.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

@@ -3,7 +3,7 @@ id: TLS-135
 team: tools
 owner_team: engineering
 title: The settings check sees a model wherever one can be set
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 10 and findings cost-3 (partly), cost-2 (partly)
 depends_on: TLS-115
-paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, .claude/agents/
+paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
 assignee: -
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests
@@ -28,18 +28,25 @@ withholds the same six, so "changes nothing" is a sentence for every seat that k
 and message.
 
 ## Expected outcome
-The check fails for a model or effort set anywhere it does not know, and the seats that only read (the
-inspector, the reviewers, QA, the analysts) are given a list of tools, proven by starting each once.
+The check fails for a model or an effort set anywhere it does not know.
 
 ## Proposed change
-The check reads the two settings files and every tracked script for a model or an effort given to the `claude`
-program; the reading seats get a `tools` line after the seat probe of phase 7 has shown what each is offered.
+The check reads the two settings files (also under `env`) and every tracked script for a model or an effort given to the `claude` program. It reads them; it changes neither.
+
+The second half of this ticket as it was filed, a `tools` line for the seats that only read and a second run of the seat probe, is TLS-181: the probe is a paid run and needs the owner's yes.
 
 ## Accepted when
-- The four probes of the audit each give a fault; the probe of the seats is run again after the `tools` lines.
+- The four probes of the audit each give a fault, as tests with made-up files: a model or an effort in `.claude/settings.json`, in `settings.local.json`, under `env`, and in a script the check does not list that passes `--model` to the `claude` program.
+- The repository as it is gives 0 faults; the existing tests pass unchanged; `.claude/settings.json` and the role files are not changed.
 
 ## Decided
 
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: section 'Expected outcome' written.
+- 2026-12-30, orchestrator: section 'Proposed change' written.
+- 2026-12-30, orchestrator: section 'Accepted when' written.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py' (it was 'agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, .claude/agents/').
+- 2026-12-30, orchestrator: Split on Dec 30 before its approval: this ticket keeps the wider settings check; the seats' `tools` lines and the second run of the seat probe are TLS-181, which needs the owner's yes (a paid run). The paths no longer name `.claude/agents/`.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

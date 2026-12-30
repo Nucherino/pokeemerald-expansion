@@ -3,7 +3,7 @@ id: TLS-170
 team: tools
 owner_team: engineering
 title: The seat probe's check refuses four made-up answers that pass today
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -46,3 +46,4 @@ Each of the four ends as a fault with the seat's name, and the stored result of 
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

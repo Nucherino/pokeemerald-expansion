@@ -42,3 +42,4 @@ in the ticket.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
+- 2026-12-30, orchestrator: Stays proposed in the audit of Dec 30: its paths are the game's own tests (`tests/unit/`), which are compiled with the game. The audit's brief freezes the game's source; the owner's answer O27 does not lift that. It goes to the owner with the report.

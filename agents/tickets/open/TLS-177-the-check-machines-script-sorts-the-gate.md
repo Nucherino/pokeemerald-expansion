@@ -3,7 +3,7 @@ id: TLS-177
 team: tools
 owner_team: engineering
 title: The check machines' script sorts the gate's reasons without reading their wording
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -61,3 +61,4 @@ last line never reads as a clean result when a record was left out.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-o.md.
 - 2026-12-30, orchestrator: From the fix and the second look of TLS-169 (155840fb): `collect` prints 'the orchestrator takes this file out by hand' also when an older record of the same part lies beside the failed one. Shown in a made-up repository by the second coder and by the reviewer, each on its own: with a committed pass below it, taking an uncommitted failed run-2 out makes `pre_push.py --only NAME --part K/N` answer 'not run: the branch holds its passing record', so the failure is gone without a new run. The README says so since 155840fb; the printed note and the script's first lines do not. This ticket also makes the note say it (a test quotes the note). Neither established that a real run of machines produces a failed record above a passed one.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix filed after the owner's answer O27 and of the kind it names; approved under CLAUDE.md (tool fixes are built without asking), and reported to the owner as outside the set that was put before them; its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

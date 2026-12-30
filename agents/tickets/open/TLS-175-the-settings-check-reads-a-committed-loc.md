@@ -3,7 +3,7 @@ id: TLS-175
 team: tools
 owner_team: engineering
 title: The settings check reads a committed local settings file too
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -51,3 +51,4 @@ without the settings check failing.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-n.md.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

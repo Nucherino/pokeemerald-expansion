@@ -3,7 +3,7 @@ id: TLS-129
 team: tools
 owner_team: engineering
 title: A players job that does not start is not recorded as done
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: no
@@ -43,3 +43,4 @@ not alive after the wait; `batch.sh` writes `batch-TAG.pid`. The rules of what m
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json). It changes the players' launchers and is tested with stand-in scripts only: no player is started, and what may be started does not change.

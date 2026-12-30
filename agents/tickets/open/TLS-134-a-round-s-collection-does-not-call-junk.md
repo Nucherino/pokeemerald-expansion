@@ -3,7 +3,7 @@ id: TLS-134
 team: tools
 owner_team: engineering
 title: A round's collection does not call junk comparable
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -31,7 +31,9 @@ Only 40 hex digits are a commit or a hash, a round with something missing is of 
 named twice is a fault, and a count that differs fails the check.
 
 ## Proposed change
-
+- `aggregate.py`: a commit or a ROM's hash is 40 hex digits; anything else is named as a fault of the game's row and is never compared. `comparable` is unknown, not yes, while a planned game or job is missing. A run named twice in the table of games is a fault that names both rows; neither replaces the other.
+- `digest.py --check` fails when its count of answers is not the manifest's.
+- No stored manifest, digest or result is rewritten: the stored round r4 must collect to the manifest that is stored.
 
 ## Accepted when
 - A test for each that fails on today's scripts; the stored round r4 still collects to the stored manifest.
@@ -42,3 +44,5 @@ named twice is a fault, and a count that differs fails the check.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: From the leads' audits of Dec 30: this ticket also belongs to the balance group and the player-experience group in the registry (the digest and the collection the leads read); TLS-152 and TLS-155 build on it.
+- 2026-12-30, orchestrator: section 'Proposed change' written.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

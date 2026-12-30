@@ -3,7 +3,7 @@ id: DOC-022
 team: docs
 owner_team: engineering
 title: The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four group audits, the seat probe, and the reviews of the gate's and the check machines' tickets
 evidence: agents/results/audit-dec30/audit/groups.json (the caretaker group's finding 3: `agents/orchestrator/WORKER.md` gives no checkout commands; `agents/teams/fleet_machine.md` says about 19 machines, the queue has 18 slots and the approval of Dec 30 allows 5)
 depends_on: -
-paths: agents/orchestrator/WORKER.md, agents/teams/fleet_machine.md
+paths: agents/orchestrator/WORKER.md, agents/players/fleet_machine.md
 assignee: -
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/scheduler.py status
@@ -45,3 +45,6 @@ a number of machines that a file of the repository contradicts.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-l.md.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/WORKER.md, agents/players/fleet_machine.md' (it was 'agents/orchestrator/WORKER.md, agents/teams/fleet_machine.md').
+- 2026-12-30, orchestrator: The paths named `agents/teams/fleet_machine.md`, a file that never existed: the fleet machine's brief is `agents/players/fleet_machine.md`. Put right before the approval.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

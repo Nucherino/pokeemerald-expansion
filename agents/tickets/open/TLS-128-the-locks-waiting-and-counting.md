@@ -3,7 +3,7 @@ id: TLS-128
 team: tools
 owner_team: engineering
 title: The locks: waiting and counting
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -44,3 +44,4 @@ environment is refused at once and told why.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json). `app/Makefile` calls `locks.py busy`: its words and exit codes stay as they are (the Makefile is frozen).

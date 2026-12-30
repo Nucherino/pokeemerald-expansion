@@ -46,3 +46,4 @@ records the difference.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: Stays proposed in the audit of Dec 30: it depends on TLS-132, which needs the owner's yes, and it changes the scripts that write saved games (a frozen surface of the audit). It goes to the owner with TLS-132.

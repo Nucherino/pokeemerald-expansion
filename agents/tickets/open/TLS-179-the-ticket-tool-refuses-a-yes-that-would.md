@@ -3,7 +3,7 @@ id: TLS-179
 team: tools
 owner_team: engineering
 title: The ticket tool refuses a yes that would leave a ticket stuck
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -45,3 +45,4 @@ The tool never records a yes that it will not be able to act on, and its refusal
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-o.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix filed after the owner's answer O27 and of the kind it names; approved under CLAUDE.md (tool fixes are built without asking), and reported to the owner as outside the set that was put before them; its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

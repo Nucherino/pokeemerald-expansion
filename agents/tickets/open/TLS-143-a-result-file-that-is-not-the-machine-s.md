@@ -3,7 +3,7 @@ id: TLS-143
 team: tools
 owner_team: engineering
 title: A result file that is not the machine's is a fault of the round
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -55,3 +55,4 @@ the manifest's `faults` every time the round is collected, with or without `--fr
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-f.md.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

@@ -3,7 +3,7 @@ id: TLS-178
 team: tools
 owner_team: engineering
 title: The seat probe counts a message once, and the cost script's opening text says what a row is
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -46,3 +46,4 @@ A seat's cost is counted the way the whole count is, and the cost script's openi
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-o.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix filed after the owner's answer O27 and of the kind it names; approved under CLAUDE.md (tool fixes are built without asking), and reported to the owner as outside the set that was put before them; its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

@@ -3,7 +3,7 @@ id: TLS-151
 team: tools
 owner_team: balance
 title: A top-up as a queue job fights only what is new
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -45,3 +45,4 @@ the names as it checks every other word. A job without the field runs as today.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-150, TLS-121' (it was '-').
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).

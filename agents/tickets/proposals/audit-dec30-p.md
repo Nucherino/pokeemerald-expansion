@@ -1,0 +1,46 @@
+# The orchestrator, the audit of Dec 30: the second half of TLS-135, split off because its proof is a paid run
+
+## The seats that only read are given a list of tools, and it is shown that each still does its work
+team: tools
+owner_team: engineering
+priority: normal
+size: small
+seen: 1
+needs_owner: yes
+evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 10 and finding cost-3 (partly); TLS-135 as it was filed (this is its second half); agents/results/audit-dec30/probe/README.md (what each seat was offered on Dec 30)
+paths: .claude/agents/, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
+depends_on: TLS-135
+tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py
+
+### What
+TLS-135 as it was filed held two things: a wider settings check, and this. No role file says which tools its
+seat needs: TLS-135 found that each withholds the same six. A seat that only reads (the inspector, the reviewer,
+QA, the analysts) keeps the tools to edit files, to publish and to send messages, so "it changes nothing" is a
+sentence of its brief and not a property of the seat. A reviewer and QA need a shell to run tests, and a shell
+can change files: a list of tools narrows what such a seat holds; it does not make the seat unable to write.
+
+TLS-135 asked that the seat probe be run again after the change. The probe is a cloud session that starts every
+seat once: a paid run beyond the orchestrator's own session, which the owner approved once (Dec 30) and which is
+used up. So this half needs the owner's yes and was split off.
+
+### Expected outcome
+The owner decides whether the reading seats get a list of tools, and how it is shown that each still does its
+work.
+
+### Proposed change
+Three options; the owner picks one.
+- A, best practice: each reading seat's role file gets a `tools` line that names what the seat needs, and the
+  seat probe is run again in one cloud session. The first run counted 1,607,365 weighted tokens
+  (`agents/results/audit-dec30/evidence/probe-session-usage.json`); a second run is of that order [ESTIMATED].
+- B, best for us: the same `tools` lines, shown by starting each reading seat once from an orchestrator's own
+  session (no cloud session), with `seat_probe.py check` reading the answers. The cloud probe waits for the next
+  change of the product or of a role file.
+- C: the seats stay as they are, and `agents/teams/README.md` says that "changes nothing" is a rule of the brief
+  and not a limit of the seat.
+With A or B the settings check gains a rule: a reading seat's role file has a `tools` line.
+
+### Accepted when
+- The owner's dated yes names the option.
+- A or B: `seat_probe.py check` passes for the answers of the new run; no reading seat's answer holds a tool
+  outside its list; one review and one QA run started after the change can read, search and run a test.
+- C: the guide's sentence is changed and nothing else.

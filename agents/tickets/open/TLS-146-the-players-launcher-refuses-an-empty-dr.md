@@ -3,7 +3,7 @@ id: TLS-146
 team: tools
 owner_team: player-experience
 title: The players' launcher refuses an empty draw and names the file it could not read
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -44,3 +44,4 @@ draw (or asks the launcher to) before it prints "started". No player is started 
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json). It changes the players' launchers and is tested with stand-in scripts only: no player is started.
