@@ -2,17 +2,22 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (9)
+## Review (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-168](open/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 |  |
+| [TLS-168](open/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 | code-reviewer |
+| [TLS-169](open/TLS-169-the-check-machines-script-reads-a-later.md) | tools | engineering | The check machines' script reads a later record of the same name | normal | 2 | normal |  | coder-41 | code-reviewer |
+| [TLS-145](open/TLS-145-a-log-line-cannot-pass-for-the-ticket-to.md) | tools | engineering | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | normal | 1 | small |  | coder-40 | code-reviewer |
+
+## Implementing (6)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
 | [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  | coder-45 |  |
-| [TLS-169](open/TLS-169-the-check-machines-script-reads-a-later.md) | tools | engineering | The check machines' script reads a later record of the same name | normal | 2 | normal |  | coder-41 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-019](open/DOC-019-the-balance-brief-sends-a-simulation-thr.md) | docs | balance | The balance brief sends a simulation through the queue, as the teams' guide says | normal | 1 | small |  | doc-keeper-29 |  |
 | [TLS-122](open/TLS-122-the-queue-can-withdraw-a-job.md) | tools | engineering | The queue can withdraw a job | normal | 1 | small |  | coder-46 |  |
-| [TLS-145](open/TLS-145-a-log-line-cannot-pass-for-the-ticket-to.md) | tools | engineering | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | normal | 1 | small |  | coder-40 |  |
 | [TLS-150](open/TLS-150-a-planned-simulation-can-be-queued-the-p.md) | tools | balance | A planned simulation can be queued: the planner's lines become jobs the queue accepts | normal | 1 | normal |  | coder-47 |  |
 | [DOC-020](open/DOC-020-animation-proposals-get-the-cheap-checks.md) | docs | art | Animation proposals get the cheap checks before the owner's pick | low | 1 | small |  | doc-keeper-30 |  |
 

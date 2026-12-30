@@ -3,7 +3,7 @@ id: TLS-145
 team: tools
 owner_team: engineering
 title: A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-124, QA's line of Dec 30 (two should-fix points and a n
 depends_on: -
 paths: agents/tickets/ticket.py, agents/tickets/README.md, agents/orchestrator/tests/test_tickets.py
 assignee: coder-40
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check
 tokens: 0
 ---
@@ -53,3 +53,9 @@ recorded yes.
 - 2026-12-30, coder-40: built by coder-40 (a325aff9): check reads a builder only from the whole line set writes and log refuses a text that is that line; section is refused under a recorded yes and names the way back (reject, then reopen); the --by refusal and the assignee row name the underscore; no old ticket changes. 4 new tests, one expected message changed; test_tickets 46 OK, all orchestrator tests 428 OK, check 360 tickets 0 faults, docs_check, reference --check and evidence_check 0. Open: set title still works under a yes; no tool word only takes a yes back
 - 2026-12-30, code-reviewer: Review of a325aff9: ACCEPT. The new tests fail without the change, 46 tests OK, check 360 tickets 0 faults; to fix at merge: docs/learn/explanation/1 and how-to guides 02, 03 and 09 are now out of date.
 - 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (the second wave's run). Built in a worktree of its own on the audit's branch at f16ea921; not merged yet: it is merged after the first landing's candidate is fixed. At the merge a writer brings up to date what the builder and the reviewer name, and a reviewer reads it: docs/WORKFLOWS.md ('Tickets'), the engineer's guides 02, 03, 09 and 14, and the student's page 1 (its sentence on `section`). What the two left open is filed: TLS-179 (a yes on a ticket without 'Accepted when' leaves it stuck; one refusal does not name the underscore) and TLS-180 (title, paths and tests still change under a recorded yes, and no word takes a yes back: the owner chooses how strict, so it needs the owner's yes).
+- 2026-12-30, doc-keeper-27: TLS-145: WORKFLOWS "Tickets", engineer's guides 02, 03, 09 (grep output copied again) and 14 (rollback), student page 1.
+- 2026-12-30, code-reviewer: Review of the documents of TLS-145 at 214ec0b2: accept. The changed sentences match ticket.py (tried on made-up tickets); 46 tests OK; notes: ticket.py's first lines and commands.md omit the recorded-yes condition on `section`, and TLS-179's paths miss guides 04 and 05.
+- 2026-12-30, orchestrator: The two lines above are the writer's and the reviewer's own, about this ticket's documents: one writer brought the documents of three merged fixes up to date on an integration branch (one commit a ticket), and a reviewer that wrote none of it read every changed sentence against the code. Merged on the audit's branch as `a41ade7a`: the builder's change as its reviewer accepted it (`a325aff9`) and this ticket's documents, in one commit. `214ec0b2` is the integration branch's last commit, which the reviewer read; outside the ticket files and the audit's own records its tree is the tree of `ccffd199`, the last of the three merges (`git diff --stat` prints nothing). QA has not looked yet. The reviewer's two notes go to TLS-179 (its Log and its paths).
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.

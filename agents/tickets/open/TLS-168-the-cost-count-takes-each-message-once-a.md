@@ -3,7 +3,7 @@ id: TLS-168
 team: tools
 owner_team: engineering
 title: The cost count takes each message once, also when an agent was asked again
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/groups.json (the documentation group'
 depends_on: -
 paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py
 assignee: coder-39
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_agent_cost.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -58,3 +58,9 @@ how many repeated messages were left out.
 - 2026-12-30, coder-39: coder-39: agent_cost.py counts each message once across all transcripts and says how many repeats it left out (76125cd9); test_agent_cost 65 OK, seat_probe 44 OK, docs_check and check_config 0 faults; on a copy of the real records 162 messages in 17 files left out, 126,015,740 to 121,959,836; docs/WORKFLOWS.md sentence still to apply.
 - 2026-12-30, code-reviewer: Review of TLS-168 (76125cd9): accept; 65 tests OK, 5 of 6 new tests fail on the old script; at the merge the WORKFLOWS text must also replace 'one row per agent'; follow-up candidate: seat_probe.py still counts shared messages twice.
 - 2026-12-30, orchestrator: The two lines above are the builder's and the reviewer's own (the second wave's run). Built in a worktree of its own on the audit's branch at f16ea921; not merged yet: it is merged after the first landing's candidate is fixed, with the builder's sentence for docs/WORKFLOWS.md ('What a ticket cost': one row per transcript, a message counted once), which a reviewer reads there. The reviewer's notes are TLS-178 (proposed): seat_probe.py still adds a seat's transcripts one by one; the script's first lines still call a file one agent; a row's model column may name a model whose messages were counted in another row.
+- 2026-12-30, doc-keeper-27: TLS-168: docs/WORKFLOWS.md, "What a ticket cost": one row per transcript, each message counted once, repeats named on the `all` line.
+- 2026-12-30, code-reviewer: Review of the documents of TLS-168 at 214ec0b2: accept. The changed sentences match agent_cost.py (tried on made-up transcripts); 65 tests OK, docs checks clean; the script's 'one agent' opening text is left to TLS-178.
+- 2026-12-30, orchestrator: The two lines above are the writer's and the reviewer's own, about this ticket's documents: one writer brought the documents of three merged fixes up to date on an integration branch (one commit a ticket), and a reviewer that wrote none of it read every changed sentence against the code. Merged on the audit's branch as `dfb0de66`: the builder's change as its reviewer accepted it (`76125cd9`) and this ticket's documents, in one commit. `214ec0b2` is the integration branch's last commit, which the reviewer read; outside the ticket files and the audit's own records its tree is the tree of `ccffd199`, the last of the three merges (`git diff --stat` prints nothing). QA has not looked yet.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.

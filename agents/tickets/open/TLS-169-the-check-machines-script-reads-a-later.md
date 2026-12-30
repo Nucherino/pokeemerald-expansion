@@ -3,7 +3,7 @@ id: TLS-169
 team: tools
 owner_team: engineering
 title: The check machines' script reads a later record of the same name
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-147 (the reviewer's should-fix of Dec 30: `gate_parts.p
 depends_on: TLS-114, TLS-147
 paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/README.md
 assignee: coder-41
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_gate_parts.py agents/orchestrator/tests/test_pre_push.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -65,3 +65,9 @@ record, and what `collect` prints does not depend on the wording of another scri
 - 2026-12-30, coder-44: TLS-169 review fixes (155840fb): the README says which failed part record is taken out (the newest, numbered or not) and that doing so lets an older pass count again; gate_parts.py's first lines no longer tie the events to the collected part record; 68 tests, docs_check, reference --check and check_config pass; open: collect's printed note has no such warning, and the third "Accepted when" line needs pre_push.py (own ticket).
 - 2026-12-30, code-reviewer: Reviewer, second look at 155840fb: accept. Both should-fixes are fixed (text only); 68 tests and the three document and config checks pass. Open for the orchestrator: the docs/WORKFLOWS.md text at the merge, and the 'another wording' bullet of 'Accepted when', which is not met.
 - 2026-12-30, orchestrator: The two lines above are the second coder's and the reviewer's seat's own (a reviewer that built none of it; its look is at 155840fb, the branch's last commit). Both text points are fixed; no behaviour and no test changed in the fix. Still open, and said so: the third case of 'Accepted when' is not met (TLS-177). Not merged yet: after the first landing's candidate is fixed, with the two coders' text for docs/WORKFLOWS.md ('Which checks for which change'), which a reviewer reads there. From the second coder and the reviewer, added to TLS-177: collect's printed note says to take a failed record out by hand and carries no warning that an older committed pass then counts again.
+- 2026-12-30, doc-keeper-27: TLS-169: WORKFLOWS "Which checks for which change": steps 2, 5, 6, 7, the machine 1 paragraph, the failed-record bullet.
+- 2026-12-30, code-reviewer: Review of the documents of TLS-169 at 214ec0b2: accept, 14 tests OK; one should-fix: the 'counts again at once ... not run' sentence about removing a failed record holds only when that record was not committed (also in the orchestrator README). No check machine was run.
+- 2026-12-30, orchestrator: The two lines above are the writer's and the reviewer's own, about this ticket's documents: one writer brought the documents of three merged fixes up to date on an integration branch (one commit a ticket), and a reviewer that wrote none of it read every changed sentence against the code. Merged on the audit's branch as `ccffd199`: the builder's change as its reviewer accepted it (`155840fb`) and this ticket's documents, in one commit. `214ec0b2` is the integration branch's last commit, which the reviewer read; outside the ticket files and the audit's own records its tree is the tree of `ccffd199`, the last of the three merges (`git diff --stat` prints nothing). QA has not looked yet. The reviewer's should-fix is one sentence of the builder's own file as well as of the commands document, and both were accepted; it is not changed after the accept and goes to TLS-177, which already holds the note that `collect` prints about the same step.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
