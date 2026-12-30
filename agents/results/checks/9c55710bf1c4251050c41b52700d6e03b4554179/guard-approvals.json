@@ -1,0 +1,14 @@
+{
+ "guard": "approvals",
+ "commit": "9c55710bf1c4251050c41b52700d6e03b4554179",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l3-1, seat qa-release): daba5eda..6cb9ff45: adds holds; loosenings: a players job that does not start now gets one retry (TLS-129), a slot the dev hold leaves free can go to a job the machines limit held (TLS-190), `add` beside a non-list command passes (TLS-182); no check, rule or refusal is removed, spending is unchanged, as are job_auth.py, authorized_jobs.json and .claude/settings.json. QA of batch G (qa-g1): 6cb9ff45..e496477d: adds refusals (kind limits unlike dev's, doubled id, non-commit id, hidden files, bad retired_profiles, history or reason). Newly runs: a retried fetch, one-commit reads, ignored replace refs, and a plan that a bad history used to crash. No check or hold is removed. The orchestrator: no file of this guard differs between e496477d and the candidate 9c55710b (git diff --stat over the guard's 4 files, empty).",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/orchestrator/run_job.py",
+  "agents/orchestrator/scheduler.py",
+  "agents/players/fleet.sh"
+ ],
+ "recorded": "2026-12-30T18:35:10Z"
+}

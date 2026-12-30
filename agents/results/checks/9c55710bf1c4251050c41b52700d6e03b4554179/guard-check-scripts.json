@@ -1,0 +1,14 @@
+{
+ "guard": "check-scripts",
+ "commit": "9c55710bf1c4251050c41b52700d6e03b4554179",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l3-2, seat qa-release): daba5eda..6cb9ff45: the four scripts add checks and refusals, with one loosening: a tag or branch named refs/remotes/origin/dev no longer stands in for dev, so evidence_check.py can exit 0 where it failed (TLS-165; the gate still counts that run failed); no check, rule or test was removed. QA of batch G (qa-g2): 6cb9ff45..e496477d: all three scripts only add tests, faults and refusals: in made-up folders nothing refused or named before passes now (a pipe ticket, which hung the tool, is now a fault and other words run). The stand-in uv leaves the older draw test's assertions as they were. Loosened: nothing. The orchestrator: no file of this guard differs between e496477d and the candidate 9c55710b (git diff --stat over the guard's 4 files, empty).",
+ "paths": [
+  "agents/orchestrator/check_config.py",
+  "agents/tickets/ticket.py",
+  "tests/evidence_check.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2026-12-30T18:35:09Z"
+}

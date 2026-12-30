@@ -1,0 +1,24 @@
+{
+ "guard": "test-folders",
+ "commit": "9c55710bf1c4251050c41b52700d6e03b4554179",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l3-2, seat qa-release): daba5eda..6cb9ff45: the 14 files add tests and remove, rename or newly skip none (new ones skip only without git); one expectation is loosened: the floor in test_routing.py lets ticket files, BOARD.md and CLOSED.md ask for no config and no orchestrator-tests (TLS-138); other changed expectations are as strict or stricter. QA of batch G (qa-g1): 6cb9ff45..e496477d: test_run_job gains 15 tests and test_scheduler 4; no older test is removed, skipped or edited. In test_locks one test now leaves reads out of the compared names, and pins its value to everything and its kinds to script-check. Nothing else is looser. QA of batch G (qa-g2): 6cb9ff45..e496477d: test_check_config.py only adds; test_tickets.py adds 9 tests and changes five older ones (a longer name message; two write Accepted when before a yes; two write a reviewer's ready or not-ready line past log, same assertions). No test is removed, skipped or weakened. The orchestrator: no file of this guard differs between e496477d and the candidate 9c55710b (git diff --stat over the guard's 9 files, empty).",
+ "paths": [
+  "agents/orchestrator/tests/lost-slot.json",
+  "agents/orchestrator/tests/test_agent_cost.py",
+  "agents/orchestrator/tests/test_aggregate.py",
+  "agents/orchestrator/tests/test_check_config.py",
+  "agents/orchestrator/tests/test_ci.py",
+  "agents/orchestrator/tests/test_digest.py",
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_pre_push.py",
+  "agents/orchestrator/tests/test_reference.py",
+  "agents/orchestrator/tests/test_routing.py",
+  "agents/orchestrator/tests/test_run_job.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_seat_probe.py",
+  "agents/orchestrator/tests/test_tickets.py"
+ ],
+ "recorded": "2026-12-30T18:35:09Z"
+}
