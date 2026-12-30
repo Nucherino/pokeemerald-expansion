@@ -45,20 +45,37 @@ app/.claude/agents or of a folder inside a folder of role files (the root's .cla
 disk, through a link too). A role file that the index lists and the disk lacks is not read. One that is not UTF-8 is read
 as if it were: in UTF-16 its mode is not seen.
 
+The names of Python files (the rule `module_names`, TLS-184): a script run by its path finds what is beside it before
+the standard library's, so a tracked .py file outside app/ that is named like a module of the standard library is a
+fault, and so is the __init__.py of a package of such a name, or a tracked link to such a package. Capitals make no
+difference: the cautious side, a disk may not tell them apart. A folder of such a name without __init__.py is none,
+since a module of the standard library that the platform has still comes first. The names are sys.stdlib_module_names of
+the Python that runs the check (3.10 or later), so another version finds other names (`pipes` is one up to 3.12 only),
+and `test`, the standard library's own tests, is not among them. Not looked at: what is under app/ (the game's and the base project's scripts,
+although other scripts put some of those folders on their path), a .pyw, .pyc or compiled module, and a file git does
+not track. Run by its path, this script keeps its own folder off the path while it imports, so that the file it looks
+for cannot take the place of a module it uses.
+
 The header line is a setting, not yet a proof. This reads what a file asks for. Whether the runtime really
 withholds the tools (also those loaded later through a search) is shown only by starting each role once, which
 waits for the owner's yes.
 """
+import sys  # part of Python itself: no file can take its place
+
+# Python put this script's folder first on the path: a json.py there would be the json below. -P and -I leave it off.
+if __name__ == "__main__" and not getattr(sys.flags, "safe_path", False):
+    del sys.path[0]
+
 import json
 import os
 import re
 import subprocess
-import sys
 from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import conf  # noqa: E402
+import conf  # noqa: E402  (what it imports is loaded above)
+del sys.path[0]
 
 ROOT = Path(__file__).resolve().parents[2]
 SERVER = "mcp__claude-code-remote"  # withholds every tool of that server
@@ -443,7 +460,33 @@ def unasked(root: Path) -> tuple[str, list[str]]:
     return checked, faults
 
 
-RULES = [session_tools, seats, unasked]  # each takes the root and returns what it checked and the faults it found
+def module_names(root: Path) -> tuple[str, list[str]]:
+    """No tracked Python file outside app/ is named like a module of the standard library: see the head of this file."""
+    standard = {name.lower(): name for name in sys.stdlib_module_names}
+    checked = (f"the tracked Python files outside app/ for a name of a module of Python "
+               f"{sys.version_info.major}.{sys.version_info.minor}'s standard library")
+    try:
+        files = tracked(root)
+    except (OSError, subprocess.CalledProcessError) as error:
+        return checked, [f"the tracked files cannot be listed, so no file's name was looked at: {error}"]
+    faults = []
+    for name in files:
+        if name.startswith("app/"):
+            continue
+        path = Path(name)
+        if path.suffix.lower() == ".py":
+            module = path.parent.name if path.stem.lower() == "__init__" else path.stem
+        elif (root / name / "__init__.py").is_file():  # git lists a link to a package's folder by the link's own name
+            module = path.name
+        else:
+            continue
+        if found := standard.get(module.lower()):
+            faults.append(f"{name}: a script run from beside it can take it for {found}, a module of Python's standard "
+                          f"library; it needs another name")
+    return checked, faults
+
+
+RULES = [session_tools, seats, unasked, module_names]  # each takes the root and returns what it checked and the faults it found
 
 if __name__ == "__main__":
     words = sys.argv[1:]

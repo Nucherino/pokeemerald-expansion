@@ -595,5 +595,83 @@ class Elsewhere(unittest.TestCase):
         self.assertEqual(pre_push.judge(check, done.returncode, done.stdout), ("passed", ""), done.stdout + done.stderr)
 
 
+class ModuleNames(unittest.TestCase):
+    """The rule `module_names`: made-up folders, and this repository."""
+    setUp, write, git = Carried.setUp, Carried.write, Carried.git
+
+    def faults(self) -> list[str]:
+        done = run(self.root, "--only", "module_names")
+        lines = done.stdout.splitlines()
+        self.assertEqual((done.returncode, done.stderr), (1 if len(lines) > 1 else 0, ""), done.stdout)
+        self.assertTrue(lines and lines[-1].endswith(f": {len(lines) - 1} faults"), done.stdout)
+        return lines[:-1]
+
+    def one(self, file: str, module: str = "") -> None:
+        """With this file added there is one fault, naming the file and the module; with no module, none."""
+        with self.subTest(file=file):
+            self.write(file, "")
+            faults = self.faults()
+            (self.root / file).unlink()
+            self.assertEqual(len(faults), 1 if module else 0, faults)
+            if module:
+                self.assertTrue(faults[0].startswith(f"{file}: ") and f"take it for {module}, a module" in faults[0], faults)
+
+    def test_the_repository_has_no_such_name(self) -> None:
+        done = run("--only", "module_names")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertIn("standard library: 0 faults", done.stdout)
+
+    def test_a_file_named_like_a_module(self) -> None:
+        for file, module in (("agents/orchestrator/json.py", "json"), ("json.py", "json"), ("tests/unit/subprocess.py", "subprocess"),
+                             ("agents/sim/calibration/_thread.py", "_thread"), ("showcase/site.py", "site"),
+                             ("agents/orchestrator/JSON.py", "json"), ("agents/mcp/cprofile.PY", "cProfile")):
+            self.one(file, module)
+
+    def test_a_package_named_like_a_module(self) -> None:
+        for file, module in (("agents/orchestrator/subprocess/__init__.py", "subprocess"),
+                             ("agents/mcp/play/Re/__init__.py", "re")):
+            self.one(file, module)
+
+    def test_what_takes_no_modules_place(self) -> None:
+        for file in ("agents/orchestrator/jsons.py", "agents/orchestrator/my_json.py", "agents/orchestrator/json.md",
+                     "agents/orchestrator/typing.pyi", "agents/orchestrator/json/more.py", "agents/__init__.py",
+                     "agents/made_up/__init__.py", "app/json.py", "app/dev_scripts/subprocess/__init__.py"):
+            self.one(file)
+
+    def test_in_a_checkout_only_a_tracked_one_counts(self) -> None:
+        self.git("init", "-q")
+        self.write("agents/orchestrator/json.py", "")
+        self.assertEqual(self.faults(), [])
+        self.git("add", "-f", "agents/orchestrator/json.py")
+        self.assertEqual([fault.split(": ")[0] for fault in self.faults()], ["agents/orchestrator/json.py"])
+
+    def test_a_tracked_link_to_a_package(self) -> None:
+        self.git("init", "-q")
+        self.write("app/made_up/__init__.py", "")
+        (self.root / "tests").mkdir()
+        (self.root / "tests/subprocess").symlink_to("../app/made_up")
+        (self.root / "tests/made_up").symlink_to("../app/made_up")
+        self.git("add", "-A")
+        self.assertEqual([fault.split(": ")[0] for fault in self.faults()], ["tests/subprocess"])
+
+    def test_a_checkout_whose_files_cannot_be_listed(self) -> None:
+        self.write(".git", "gitdir: nowhere\n")
+        self.assertEqual([fault.split(",")[0] for fault in self.faults()], ["the tracked files cannot be listed"])
+
+    def test_the_rules_own_script_cannot_be_fooled(self) -> None:
+        """A copy of the script with a file of every standard module's name beside it: none of them is imported."""
+        scripts = self.root / "agents/orchestrator"
+        scripts.mkdir(parents=True)
+        for file in ("check_config.py", "conf.py"):
+            shutil.copy(SCRIPT.parent / file, scripts / file)
+        for name in sys.stdlib_module_names:
+            (scripts / f"{name}.py").write_text(f"raise SystemExit('fooled by {name}.py')\n")
+        done = subprocess.run([sys.executable, "-B", scripts / "check_config.py", self.root, "--only", "module_names"],
+                              capture_output=True, text=True)
+        self.assertEqual((done.returncode, done.stderr), (1, ""), done.stdout)
+        named = sorted(line.split(": ")[0] for line in done.stdout.splitlines()[:-1])
+        self.assertEqual(named, sorted(f"agents/orchestrator/{name}.py" for name in sys.stdlib_module_names))
+
+
 if __name__ == "__main__":
     unittest.main()
