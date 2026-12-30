@@ -187,9 +187,12 @@ def handed_on(tree: ast.Module, tables: dict[str, object], own: list[ast.expr]) 
     it holds, `dict.update(TABLE, ...)` and a call of a function from elsewhere are all found. A function of this text
     that is handed one is followed into it, once for each depth it is handed. `min`, `max` and `sum` may be given a
     table as their one positional argument only, and `join` must be a written string's. `own` are the values of the
-    tables' own assignments, which may name one another. Not seen: a change by `exec`, `eval`, `getattr` or `setattr`
-    with the name in a string, and one by another object's method called `extend` or `add_argument`, which are
-    trusted by their names."""
+    tables' own assignments, which may name one another. Not seen: a change by `exec`, `eval`, `getattr`, `setattr`,
+    `vars()["SIZES"]` or `locals()["SIZES"]` with the name in a string; one by another object's method called `extend`
+    or `add_argument`, which are trusted by their names; a loop over a slice of a list of lists that changes the rows
+    (`for row in SIZES[:]: row.append(...)`); one through a helper that is decorated, assigned again or defined twice,
+    which is followed as its last `def` reads; and one through a built-in name defined again other than by a `def` at
+    the top of this text (`len = fill`, an import), which is trusted by its name."""
     parent = {id(child): node for node in ast.walk(tree) for child in ast.iter_child_nodes(node)}
     functions = {node.name: node for node in tree.body if isinstance(node, ast.FunctionDef)}
     mine = {id(node) for value in own for node in ast.walk(value)}
@@ -399,7 +402,7 @@ def seats_and_models(root: Path) -> str:
 # "Tiers, in the order they run" and "only those of every change".
 NEEDED_SHA256 = "d9f7773931cce437388f4888e6e64512466b118a2f192eea8d45874fec10d9c5"
 # What the page says of gate() and unapproved(): "A push that changes a guarded file needs a second party's word."
-GATE_SHA256 = "e104948774837bbf813ea28ccc88112709ab087f36df0ae32f084e1ea7af4945"
+GATE_SHA256 = "2f4f8a1eb94a72c1a154c2d6c134e578f41d35bf626b2a140442040b5d1b957c"
 UNAPPROVED_SHA256 = "a214febcd377b86a7370bbc9c33e94e1f6e970aa3ad7fa135f70cd6f65408a8f"
 
 

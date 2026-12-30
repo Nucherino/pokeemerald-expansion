@@ -10,9 +10,9 @@ deletes a file and never writes over one that differs.
 
 A later record of the same name (`NAME.part-K-of-N.run-2.json`, `build.run-2.json`) is read as the gate reads it, the
 highest number first: `publish` and `collect` take a part's, `plan` and `collect` read the newest build record, and
-`collect --round` prints the events of each job's last try. The gate gives its reasons as texts only, so `collect`
-sorts them by the wording of `pre_push.py`; `agents/orchestrator/tests/test_gate_parts.py` has a test
-that fails when that wording changes.
+`collect --round` prints the events of each job's last try. Each of the gate's reasons says beside its text what it
+is (the check, the part and a kind: `Problem` in `pre_push.py`), and `collect` sorts them by that, not by the wording.
+Its last line names every record that was asked for and not copied.
 
 A failed part is not run again on a check machine for the same merge commit. The orchestrator does one of two things:
 - it runs that one part on its own machine for the same commit, with no change of the queue: it takes the failed
@@ -20,10 +20,12 @@ A failed part is not run again on a check machine for the same merge commit. The
   `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`. The file is the part's newest record,
   the one the output names: `agents/results/checks/COMMIT/NAME.part-K-of-N.json`, or a numbered one
   (`NAME.part-K-of-N.run-2.json` and so on). Taking it out makes the record before it, when one lies beside it, the
-  newest again: if that one is a pass the gate would count, it counts again at once, and when it is committed the
-  command answers `not run` and runs nothing. So the file is taken out only to run that part again, never to let an
-  older record count. Where the record before it passed, it is not taken out: commit the failed record, then run the
-  command, which writes the next number beside it;
+  newest again: if that one is a pass the gate would count, it counts again and the failure is gone without a new run,
+  and when that pass is committed the command answers `not run` and runs nothing. That is so at once when the failed
+  record was never committed; when it was, only once its removal is committed, because the gate and `pre_push.py`
+  read the commit. So the file is taken out only to run that part again, never to let an older record count. Where
+  the record before it passed, it is not taken out: commit the failed record, then run the command, which writes the
+  next number beside it (the note that `collect` prints says so);
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
   Before that it gives the queue the records of the old jobs, or their slots stay in use (`docs/WORKFLOWS.md`,
   "When the candidate is given up").

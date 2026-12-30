@@ -38,16 +38,20 @@ command, so it is copied.) With --parts only records of that N are taken; withou
 copied, a true result; nothing here deletes a file or writes over one that differs. A failed part is not run again
 on a check machine for the same merge commit: the orchestrator takes that one file out by hand (the output names it)
 and runs the part on its own machine (pre_push.py --base BASE --only NAME --part K/N), or fixes the candidate: a new
-commit, a new plan, new jobs. The queue stops a failed part at once and does not offer it again; to have it run on a
-check machine after all takes a new plan with new jobs, a new merge commit and every check again. Whether the set
-counts is asked of the gate itself (pre_push.py, `gate`): it judges a commit that no branch holds, made of HEAD and
-the records that lie here now. With --round (after the push, because a commit that holds more than check records
+commit, a new plan, new jobs. The file is not taken out where an older passing record of the part lies below it: that
+record would be the newest again, and the failure gone without a new run. There the failed record is committed, and
+then the part is run, which writes the next number beside it. The queue stops a failed part at once and does not offer
+it again; to have it run on a check machine after all takes a new plan with new jobs, a new merge commit and every
+check again. Whether the set counts is asked of the gate itself (pre_push.py, `gate`): it judges a commit that no
+branch holds, made of HEAD and the records that lie here now. With --round (after the push, because a commit that holds more than check records
 starts the checks anew; or when the candidate is given up, before it is left) it also copies the jobs' own records
 into the round's folder and prints the queue's events for them, only of the jobs that wrote a part record of this
 commit: a branch may still hold an earlier run's. The events are those of each job's last try: the queue gives a
 later try only after it has the earlier one's end. After the push --base must be the commit the runs had; origin/dev,
 the default, holds the change by then.
-The gate gives its reasons as texts, so `collect` sorts them by pre_push.py's wording (a test holds the two together).
+Each of the gate's reasons says beside its text what it is (pre_push.py, `Problem`: the check, the part, a kind), and
+`collect` sorts them by that, not by the wording. Its last line names every record that it did not copy though it was
+asked for, and why.
 Exit code 0: the gate counts the set, and every record that is asked for was copied or is here already. A record that
 --parts leaves out is not copied either, and changes neither code. 1: the gate does not count the set, or a record that
 is asked for was not copied. 2: refused.
@@ -308,12 +312,11 @@ def copied(path: str, content: bytes) -> str:
 
 def judged(name: str, base: str, probe: str) -> tuple[list[str], list[str]]:
     """What the gate says against the check, and against the rest, if this commit were pushed."""
-    # the gate gives texts only: here and in cannot_count they are sorted by pre_push.py's wording, which a test holds
     needs = pre_push.both(pre_push.changed(base, probe, REPO), pre_push.routing(REPO), pre_push.table_at(base, REPO))[0]
     if name not in needs:
-        return [f"the change from {base[:10]} to here does not need {name}, so the gate does not ask for it"], []
+        return [pre_push.Problem(f"the change from {base[:10]} to here does not need {name}, so the gate does not ask for it", "not-needed", name)], []
     problems = pre_push.gate(base, probe, "refs/heads/dev", root=REPO)
-    others = [one for one in problems if one.startswith(("guard ", *(f"{check}: " for check in needs if check != name)))]
+    others = [one for one in problems if one.kind == "guard" or one.check not in (None, name)]
     return [one for one in problems if one not in others], others  # what names no check (not a fast-forward) is against every check
 
 
@@ -327,12 +330,12 @@ def cannot_count(name: str, base: str, commit: str, file: str, content: bytes) -
     def against(text: bytes) -> list[str]:
         files = {f"{folder}/{file}": said_in("hash-object", "-w", "--stdin", text=text)} | {f"{folder}/{one}": blob_of(REPO / folder / one) for one in build}
         problems = judged(name, base, commit_with(files, commit, [commit], "one part's record, for the gate to judge", **NOBODY))[0]
-        return [one for one in problems if not one.startswith(f"{name}: part ") or one.startswith(f"{name}: part {which}: ")]  # the other parts are not there
+        return [one for one in problems if one.part in (None, which)]  # the other parts are not there
 
     problems = against(content)
-    if record.get("state") == "failed" and problems == [f"{name}: part {which}: failed: {record.get('why')}"]:
+    if record.get("state") == "failed" and [(one.kind, one.part) for one in problems] == [("failed", which)]:
         # the gate looks at the ROM of a passed record only, so it is asked again as if this one had passed
-        problems = [one for one in against(json.dumps({**record, "state": "passed"}).encode()) if "it played a ROM" in one]
+        problems = [one for one in against(json.dumps({**record, "state": "passed"}).encode()) if one.kind == "another-rom"]
     return "; ".join(problems)
 
 
@@ -353,7 +356,7 @@ def collect(args) -> int:
     commit, base = pre_push.covered(pre_push.head(REPO), REPO), commit_of(args.base)
     if not pre_push.routing(REPO)["checks"].get(args.name, {}).get("parts"):
         raise No(f"{args.name} is no check with `parts` in {pre_push.ROUTING}")
-    folder, faults, jobs, taken = f"{pre_push.RECORDS}/{commit}", 0, {}, set()
+    folder, left_out, jobs, taken = f"{pre_push.RECORDS}/{commit}", [], {}, set()
     refs = [(ref, listed(commit_of(ref), folder, JOBS)) for ref in args.refs]  # all of them, before anything is written
     of_check = {ref: [path for path in files if PART_FILE.fullmatch(path[len(folder) + 1:]) and path.startswith(f"{folder}/{args.name}.part-")] for ref, files in refs}
     size = lambda path: int(re.search(r"-of-([0-9]+)", path)[1])  # noqa: E731
@@ -370,17 +373,19 @@ def collect(args) -> int:
                 print(f"{ref}: {file}: not copied: it is not of the {args.parts} parts that are asked for")
                 continue
             if not (REPO / path).exists() and (why := cannot_count(args.name, base, commit, file, content)):
-                faults += 1
+                left_out.append(f"{ref}: {file} (it cannot count)")
                 print(f"{ref}: {file}: NOT copied: it cannot count: {why}")
                 continue
             what = copied(path, content)
-            faults += what == "kept"
+            left_out += [f"{ref}: {file} (a different file is here)"] if what == "kept" else []
             print(f"{ref}: {file} ({read(content).get('state')}): " + ("NOT copied: a different file is here, and it stays" if what == "kept" else what))
             taken.add(file)
         jobs |= {path: one for path, one in jobs_on(files, commit, args.name).items() if args.parts in (None, (part_of(one[0]) or (0,))[-1])}
     for file in sorted(taken):  # after every branch: a failed record that a later one stands beside is left where it is
         if file == records_here(commit, PART_FILE.fullmatch(file)[1])[-1] and read((REPO / folder / file).read_bytes()).get("state") == "failed":
-            print(f"{file}: the part failed. Before its second try is collected, the orchestrator takes this file out by hand: {folder}/{file}")
+            print(f"{file}: the part failed. Before its second try is collected, the orchestrator takes this file out by hand: {folder}/{file}. "
+                  "Not where an older passing record of the part lies below it: taking this file out would make that record the newest again, and the "
+                  "failure would be gone without a new run. There, commit this failed record and then run the part.")
     tries = sorted(jobs, key=lambda path: int(re.search(r"/record-try([0-9]+)", path)[1]))
     last = {JOB_FILE.fullmatch(path)[1]: path for path in tries}
     for path, (record, content) in sorted(jobs.items()):
@@ -389,7 +394,7 @@ def collect(args) -> int:
         if args.round is not None:
             kept = f"agents/results/rounds/{args.round}/jobs/{job}/{tried}"
             if copied(kept, content) == "kept":
-                faults += 1
+                left_out.append(f"{kept} (a different file is here)")
                 print(f"  {kept}: NOT copied: a different file is here, and it stays")
                 continue
             if path != last[job]:
@@ -411,8 +416,9 @@ def collect(args) -> int:
         used = {part_of(record)[0] for record, _ in jobs.values() if part_of(record)}
         print(f"{base[:10]} holds {commit[:10]} already, so nothing is left to judge: give the same --base as in the runs"
               + (f" (--base {used.pop()})" if len(used) == 1 else ""))
-    print(f"{args.name}: " + ("the gate would NOT count what is here" if against else f"the gate counts what is here for {commit[:10]}, once {folder}/ is committed"))
-    return 1 if against or faults else 0
+    print(f"{args.name}: " + (f"NOT copied: {', '.join(left_out)}; " if left_out else "")
+          + ("the gate would NOT count what is here" if against else f"the gate counts what is here for {commit[:10]}, once {folder}/ is committed"))
+    return 1 if against or left_out else 0
 
 
 def main(arguments: list[str] | None = None) -> int:

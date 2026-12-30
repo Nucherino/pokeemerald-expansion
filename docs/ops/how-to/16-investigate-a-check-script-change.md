@@ -205,8 +205,8 @@ still need records.
   push's base.
 - `... holds no second party's word for <commit> ...` although a word was given: it is for an earlier commit,
   as when a later commit changed a guarded file, or it is not committed.
-- `refused: --skip and --approve take the name ...`: `NAME` is empty. `refused: --base ... git knows no commit
-  of this name ...`: fetch, or correct the name. Nothing is written in either case.
+- `refused: --only, --skip and --approve take the name ...`: `NAME` is empty. `refused: --base ... git knows no
+  commit of this name ...`: fetch, or correct the name. Nothing is written in either case.
 - `refused: a file's name is not UTF-8 ...`: a changed file has such a name. It needs another one.
 
 ## Blast radius

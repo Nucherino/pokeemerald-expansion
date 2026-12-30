@@ -41,11 +41,12 @@ that asked for each; without `--list` it runs them, in the order quick, build, p
 plays the ROM; a tier with a failure stops the run), each under its kind's locks ("Jobs and locks"), and writes one
 record per check into `agents/results/checks/<commit>/`. The tree must be committed first; the records are
 committed after, and pushed with the change: a commit that adds only records still counts as the commit before it.
+The run's last line counts the checks that passed, names those that failed and counts those that were not run.
 A changed path that no rule names gets every check. A check has passed only with exit code 0, the line a passing
 run prints, and none of the lines a fault prints; a check that did not run has no record, and no record is never a
 pass. `--skip NAME --by WHO --why "..."` leaves one check out for one commit, and counts only with the name of a
 second party (the owner, the reviewer, QA), never the one who built the change; the script cannot know who typed
-the name. An empty `NAME` (for `--skip` or `--approve`) and a `--base` that git does not know are refused with one
+the name. An empty `NAME` (for `--only`, `--skip` or `--approve`) and a `--base` that git does not know are refused with one
 line before anything is run or written. A changed file whose name is not UTF-8 refuses the list, a run,
 `--approve` and the gate the same way.
 
@@ -107,7 +108,7 @@ same here and in `agents/orchestrator/CHECKER.md`:
    hold records of more than one N for the commit, say which with `--parts N`: those of another N are left out,
    with a line each. Exit code 0: the gate counts the set, and every record asked for was copied or is here
    already (one that `--parts` leaves out is not copied either, and changes neither code); 1: otherwise; 2:
-   refused. After each `collect`: `git fetch origin dev` and `git rev-parse origin/dev`, which must print the
+   refused. Its last line names every record that was asked for and not copied, and why. After each `collect`: `git fetch origin dev` and `git rev-parse origin/dev`, which must print the
    commit the orchestrator pushed last. If it prints anything else, stop the machines and tell the owner: a
    machine can write to the repository, and only its brief and the hook, which can be passed by, keep it from
    `dev`. Then commit the records and push to `dev`.
@@ -151,13 +152,15 @@ same merge commit. The orchestrator does one of two things:
   record that `collect` copied out by hand, then runs
   `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`. (A later `collect` leaves the new
   record alone, says of the branch's failed one `NOT copied: a different file is here`, and so ends with 1; its
-  last line says whether the gate counts the set.) The file is the part's newest record, the one the output names:
+  last line names that one and says whether the gate counts the set.) The file is the part's newest record, the one the output names:
   `agents/results/checks/COMMIT/NAME.part-K-of-N.json`, or a numbered one (`NAME.part-K-of-N.run-2.json` and so
   on). Taking it out makes the record before it, when one lies beside it, the newest again: if that one is a pass
-  the gate would count, it counts again at once, and when it is committed the command answers `not run` and runs
-  nothing. So the file is taken out only to run that part again, never to let an older record count. Where the
-  record before it passed, it is not taken out: commit the failed record, then run the command, which writes the
-  next number beside it;
+  the gate would count, it counts again and the failure is gone without a new run, and when that pass is committed
+  the command answers `not run` and runs nothing. That is so at once when the failed record was never committed;
+  when it was, only once its removal is committed, because the gate and `pre_push.py` read the commit. So the file
+  is taken out only to run that part again, never to let an older record count. Where the record before it passed,
+  it is not taken out: commit the failed record, then run the command, which writes the next number beside it (the
+  note that `collect` prints says so);
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
 
 When the candidate is given up (a part or a check here failed for a real fault), nothing is pushed, and the queue

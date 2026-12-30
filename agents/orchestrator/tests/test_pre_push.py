@@ -300,6 +300,12 @@ class Routing(unittest.TestCase):
                 self.assertTrue(any(pre_push.pattern(glob).fullmatch(path) for glob in guard["paths"]))
         self.assertIn("Not guarded: ", pre_push.__doc__)
 
+    def test_every_guard_of_the_table_is_named_in_the_opening_text(self) -> None:
+        said = pre_push.__doc__.split("Guarded, by the table's guards: ")[1].split("Of the pushed table")[0]
+        for guard in TABLE["guards"]:
+            with self.subTest(guard=guard["name"]):
+                self.assertIn(f"`{guard['name']}`", said)
+
     def test_patterns(self) -> None:
         for glob, path, hit in (("app/**", "app/src/a.c", True), ("app/**", "apps/a.c", False), ("app/**", "app", False), ("**/*.md", "a/b/c.md", True), ("**/*.md", "c.md", True),
                                 ("*.md", "a/c.md", False), ("app/src/battle*", "app/src/battle_main.c", True), ("app/src/battle*", "app/src/battle/x.c", False),
@@ -1562,6 +1568,82 @@ class Gate(unittest.TestCase):
         self.assertEqual(sorted(Path(path).name for path in written), ["lint.json"])  # the run of every check stops at the build
         self.assertEqual({path: self.stored()[path] for path in before}, before)
         self.unchanged_evidence()
+
+
+    def test_an_empty_name_for_only_is_refused_before_anything_runs(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        self.commit("a change to the game")
+        for words in (("--only", ""), ("--only=",), ("--only", "", "--part", "1/2"), ("--only", "", "--without", "lint")):
+            with self.subTest(words=words):
+                self.assertIn("this one is empty", self.refused(*words))
+
+    def test_the_runs_last_line_counts_what_was_not_run_apart_from_what_passed(self) -> None:
+        self.write("src/units.code", "1")
+        change = self.commit("a change that units fails")
+        ran = self.tool()
+        self.assertEqual((ran.returncode, ran.stdout.splitlines()[-1]),
+                         (1, f"1 of 3 checks passed for {change[:10]}; failed: units; 1 not run. The records are in agents/results/checks/{change}/: commit them before the push."))
+
+    def reasons(self, base: str, tip: str = "HEAD", ref: str = "refs/heads/dev") -> list[tuple]:
+        """The gate's reasons as (kind, check, part), asked of the made-up checkout's own script."""
+        code = ("import json, sys; sys.path.insert(0, 'agents/orchestrator'); import pre_push; "
+                "print(json.dumps([[one.kind, one.check, one.part] for one in pre_push.gate(*sys.argv[1:])]))")
+        done = subprocess.run([sys.executable, "-c", code, base, tip, ref], cwd=self.work, capture_output=True, text=True, env=self.env, timeout=120)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        return [tuple(one) for one in json.loads(done.stdout)]
+
+    def test_the_gate_says_beside_each_reason_what_it_is(self) -> None:
+        self.parted_dev(PARTED.replace("rules:\n", GUARDS + "rules:\n"))
+        self.write("tests/say.py", SAY + "# changed\n")
+        change = self.commit("and a check's script")
+        guard = ("guard", None, None)
+        self.assertEqual(self.reasons(self.base), [*(("not-run", name, None) for name in ("lint", "build", "units", "long")), guard])
+        self.assertEqual(self.tool("--without", "long").returncode, 0)
+        self.parts(2)
+        self.commit("the records")
+        self.assertEqual(self.reasons(self.base), [guard])
+        self.assertEqual(self.reasons(self.base, "0" * 40), [("delete", None, None)])
+        self.assertEqual(self.reasons("HEAD", "HEAD~1"), [("history", None, None)])
+        self.assertEqual(self.reasons(self.base, ref="refs/heads/master"), [("master", None, None), ("master", None, None), guard])
+
+        folder = self.work / "agents/results/checks" / change
+        had = {file.stem: file.read_text() for file in folder.iterdir()}
+        lint, build, one = (json.loads(had[name]) for name in ("lint", "build", "long.part-1-of-2"))
+        cases = [({"lint": "not json"}, [("unreadable", "lint", None)]), ({"long.part-1-of-2": "[1]"}, [("unreadable", "long", "1/2")]),
+                 ({"long.part-1-of-2": None}, [("not-run", "long", "1/2")]), ({"long": "not json"}, [("unreadable", "long", None)]),
+                 ({"long.part-1-of-2": {**one, "part": None}}, [("another-share", "long", "1/2")]),
+                 ({"long.part-1-of-2": {**one, "rom_sha1": "a" * 40}}, [("another-rom", "long", "1/2")]),
+                 ({"build": {**build, "rom_sha1": "b" * 40}}, [("another-rom", "long", "1/2"), ("another-rom", "long", "2/2")]),
+                 ({"long.part-1-of-3": one}, [("part-sizes", "long", None)]), ({"long.part-3-of-2": one}, [("part-names", "long", None)])]
+        for kind, more in (("another-commit", {"commit": self.base}), ("skip", {"state": "skipped", "by": "nobody"}), ("failed", {"state": "failed"}),
+                           ("not-passed", {"state": "odd"}), ("not-vouched", {"tree_clean": False})):
+            cases += [({"lint": {**lint, **more}}, [(kind, "lint", None)]), ({"long.part-1-of-2": {**one, **more}}, [(kind, "long", "1/2")])]
+        for files, expected in cases:
+            for name, record in files.items():
+                if record is None:
+                    (folder / f"{name}.json").unlink()
+                else:
+                    (folder / f"{name}.json").write_text(record if isinstance(record, str) else json.dumps(record))
+            self.commit("a record that does not count")
+            with self.subTest(expected=expected, files=files):
+                self.assertEqual(self.reasons(self.base), [*expected, guard])
+            for name in files:
+                if name in had:
+                    (folder / f"{name}.json").write_text(had[name])
+                else:
+                    (folder / f"{name}.json").unlink()
+        self.commit("the records as they were")
+
+        table = (self.work / "agents/config/test-routing.yaml").read_text()
+        self.write("agents/config/test-routing.yaml", table + "# not committed\n")
+        self.assertEqual(self.reasons(self.base), [("table", None, None)])
+        self.write("agents/config/test-routing.yaml",
+                   table.replace("command: [python3, tests/say.py, units]", "command: [python3, tests/say.py, lint]").replace('pass: "^units ok$"', 'pass: "^lint: 0 faults$"'))
+        self.commit("units is redefined")
+        self.assertEqual(self.tool("--without", "long").returncode, 0)
+        self.parts(2)
+        self.commit("its records")
+        self.assertEqual(self.reasons(self.base), [("redefined", "units", None), guard, guard])
 
 
 class Setup(unittest.TestCase):

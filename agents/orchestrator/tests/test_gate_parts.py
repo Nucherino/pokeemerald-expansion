@@ -487,7 +487,7 @@ class Parts(unittest.TestCase):
         self.tool("pre_push.py", "--base", base, "--without", "long")
         self.assertIn("the gate counts what is here", self.tool("gate_parts.py", "collect", "long", "--from", *self.fetched(), "--base", base))
 
-    # -- later records of the same name (NAME.run-2.json), and the gate's wording -----------------------------------
+    # -- later records of the same name (NAME.run-2.json), and the gate's kinds ------------------------------------
     def test_a_machines_second_run_of_a_part_is_published_collected_and_counted(self) -> None:
         settings = self.dev / "agents/config/resources.yaml"
         made_up, found = re.subn(r"(?s)(\n  gate-part:\n.*?\n    retries: )0", r"\g<1>1", settings.read_text())  # the real kind has none
@@ -561,9 +561,9 @@ class Parts(unittest.TestCase):
         self.assertNotIn("NOT copied", said)
         self.assertIn("the gate counts what is here", said)
 
-    def test_collect_sorts_the_gates_reasons_by_the_wording_pre_push_has(self) -> None:
-        """The gate gives texts only. A change of their wording in pre_push.py fails here: gate_parts.py sorts by
-        "NAME: part K/N: ", "STATE: WHY", "it played a ROM", "CHECK: " and "guard "."""
+    def test_collect_sorts_the_gates_reasons_by_their_kinds_whatever_they_say(self) -> None:
+        """The sentences the sorting could lean on are worded anew in the checkout that collects: only what the gate
+        says beside each of them is left to sort by."""
         guard = 'guards:\n  - name: stand-in\n    paths: ["tests/**", "src/**"]\n    why: "made up"\n'
         self.write("agents/config/test-routing.yaml", TABLE + guard)  # so the change asks for a second party's word too
         base, merge, jobs = self.ready()
@@ -572,18 +572,71 @@ class Parts(unittest.TestCase):
         self.published(1, at, jobs[0])
         (ref,) = self.fetched()
         self.tool("pre_push.py", "--base", base, "--only", "build")
+        script = self.here / "agents/orchestrator/pre_push.py"
+        text = script.read_text()
+        for sentence, anew in (('f"{label}: it played a ROM (', 'f"{label}: the ROM it ran ('), ('f"guard {name}: {fault}"', 'f"the guard {name} says: {fault}"'),
+                               ('f"part {k}/{n}: "', 'f"share {k} of {n}: "'), ('Problem(f"{name}: {one}"', 'Problem(f"check {name}, {one}"'),
+                               ('none = f"no record for', 'none = f"nothing recorded for'),
+                               ('f"{name}: part {which}" if which', 'f"check {name}, share {which}" if which'),
+                               ("f\"{record.get('state')}: {record.get('why')}\"", "f\"it ended {record.get('state')}, because {record.get('why')}\"")):
+            self.assertEqual(text.count(sentence), 1, sentence)
+            text = text.replace(sentence, anew)
+        script.write_text(text)
+        said = self.tool("gate_parts.py", "collect", "long", "--from", ref, "--base", merge, code=1)  # a change that does not need the check
+        self.assertIn(f"{ref}: long.part-1-of-2.json: NOT copied: it cannot count: the change from {merge[:10]} to here does not need long", said)
         build = self.here / f"agents/results/checks/{merge}/build.json"
         kept = build.read_text()
         build.write_text(json.dumps({**json.loads(kept), "rom_sha1": "0" * 40}))
         said = self.tool("gate_parts.py", "collect", "long", "--from", ref, "--base", base, code=1)
-        self.assertIn(f"{ref}: long.part-1-of-2.json: NOT copied: it cannot count: long: part 1/2: it played a ROM", said)
-        self.assertNotIn("part 2/2: no record", said.split("parts here")[0].split("the gate")[0])  # the other part is no reason
+        (refused,) = [line for line in said.splitlines() if "NOT copied: it cannot count: " in line]
+        self.assertIn(f"{ref}: long.part-1-of-2.json: NOT copied: it cannot count: check long, share 1/2: the ROM it ran (", refused)
+        self.assertNotIn("share 2", refused)  # the other part is no reason
         build.write_text(kept)
         said = self.tool("gate_parts.py", "collect", "long", "--from", ref, "--base", base, code=1)
         self.assertIn(f"{ref}: long.part-1-of-2.json (failed): copied", said)  # that it failed is a result, no reason
         against = [line for line in said.splitlines() if line.startswith("the gate: ")]
-        self.assertEqual([line.split(": ")[1:3] for line in against], [["long", "part 1/2"], ["long", "part 2/2"]], said)
-        self.assertRegex(said, r"(?m)^the gate still asks for other things \(2\): lint: no record.*; guard stand-in: ")
+        self.assertEqual([line.split(":")[1] for line in against], [" check long, share 1 of 2", " check long, share 2 of 2"], said)
+        self.assertRegex(said, r"(?m)^the gate still asks for other things \(2\): check lint, nothing recorded.*; the guard stand-in says: ")
+
+    def test_the_last_line_names_what_was_not_copied_and_the_note_says_what_taking_a_file_out_does(self) -> None:
+        base, merge, jobs = self.ready()
+        for slot, job in enumerate(jobs, 1):
+            at = self.machine(slot, merge, base)
+            self.tool("run_job.py", job["id"], "--slot", str(slot), at=at)
+            self.published(slot, at, job)
+        refs = self.fetched()
+        self.tool("pre_push.py", "--base", base, "--without", "long")
+        checks = f"agents/results/checks/{merge}"
+        passed = json.loads(self.git("show", f"{refs[0]}:{checks}/long.part-1-of-2.json"))
+        counts = f"the gate counts what is here for {merge[:10]}, once {checks}/ is committed"
+
+        def offered(branch: str, file: str, **changed) -> str:
+            """A branch with another record of part 1."""
+            self.git("checkout", "-q", "--detach", merge, at=self.dev)
+            self.write(f"{checks}/{file}", json.dumps({**passed, **changed}), at=self.dev)
+            self.commit(branch, at=self.dev)
+            self.git("branch", "-f", branch, "HEAD", at=self.dev)
+            return branch
+
+        def collected(*more: str, code: int = 1) -> list[str]:
+            return self.tool("gate_parts.py", "collect", "long", "--base", base, "--from", *refs, *more, code=code).splitlines()
+
+        self.assertEqual(collected(code=0)[-1], f"long: {counts}")
+        second = "long.part-1-of-2.run-2.json"  # the newest record of the part cannot count, the older one passed
+        self.assertEqual(collected(offered("stale", second, rom_sha1="0" * 40))[-1], f"long: NOT copied: stale: {second} (it cannot count); {counts}")
+        other = offered("other", "long.part-1-of-2.json", seconds=999)
+        self.assertEqual(collected(other)[-1], f"long: NOT copied: other: long.part-1-of-2.json (a different file is here); {counts}")
+        job = f"agents/results/rounds/made-up/jobs/{jobs[0]['id']}/record-try1.json"
+        self.write(job, "{}")
+        self.assertEqual(collected("--round", "made-up")[-1], f"long: NOT copied: {job} (a different file is here); {counts}")
+
+        said = collected(offered("later", second, state="failed", why="exit code 1", exit_code=1))  # a failure above a pass
+        self.assertIn(f"{second}: the part failed. Before its second try is collected, the orchestrator takes this file out by hand: {checks}/{second}. "
+                      "Not where an older passing record of the part lies below it: taking this file out would make that record the newest again, and the "
+                      "failure would be gone without a new run. There, commit this failed record and then run the part.", said)
+        self.assertEqual(said[-1], "long: the gate would NOT count what is here")
+        (self.here / checks / second).unlink()  # what the note warns of: no run, and the failure is gone
+        self.assertEqual(collected(code=0)[-1], f"long: {counts}")
 
     # -- the order of events, agents/results/audit-dec30/plan.md, section 3 ----------------------------------------
     def test_the_order_of_events_twice_on_the_same_two_machines(self) -> None:

@@ -11,8 +11,8 @@
 Which checks: agents/config/test-routing.yaml. Every rule that names a changed path adds its checks; a changed path
 no rule names gets every check; a change whose start is not known gets every check. Refused, with one line that says
 why, before anything is run or written: a `--base` that git does not know (the default, origin/dev, may be missing:
-the start is not known then) and an empty name for `--skip` or `--approve`. A changed file whose name is not UTF-8
-refuses the list, a run, `--approve` and the gate the same way.
+the start is not known then) and an empty name for `--only`, `--skip` or `--approve`. A changed file whose name is
+not UTF-8 refuses the list, a run, `--approve` and the gate the same way.
 
 A commit is not judged by its own table alone. The gate takes the table the branch holds now (BASE's) as well as
 the pushed one: a check either asks for is needed, a check the branch's table asks for must have run as that table
@@ -121,6 +121,23 @@ REDEFINED = ("this push takes it out of the table or changes what it runs, and t
 
 class No(Exception):
     """Why the checks cannot be listed, run or judged."""
+
+
+class Problem(str):
+    """One reason of the gate: its sentence, and beside it what it is, so that no caller has to read the words.
+    `check`: the check it is about, or None. `part`: "K/N" when it is about that one part, or None. `kind`:
+    delete (the push deletes the branch), table (the routing table cannot be used), master (no such push to master),
+    history (not a fast-forward), not-run (no record that counts), unreadable (the record does not read),
+    another-commit (of another commit or check), another-share (of another part or other words), part-names (a part
+    record's name fits no part), part-sizes (parts of more than one N), skip (left out as it may not be), failed,
+    not-passed (another state than passed and failed), redefined (the push takes the check out or changes what it
+    runs), not-vouched (says passed and does not hold), another-rom (played a ROM the build's record does not name),
+    guard (guarded files without a second party's word)."""
+
+    def __new__(cls, text: str, kind: str, check: str | None = None, part: str | None = None) -> "Problem":
+        problem = super().__new__(cls, text)
+        problem.kind, problem.check, problem.part = kind, check, part
+        return problem
 
 
 def git(*words: str, root: Path = REPO) -> subprocess.CompletedProcess:
@@ -556,7 +573,7 @@ def run(base: str | None, only: str | None, root: Path = REPO, part: str | None 
                              "--only build builds the commit here and leaves that record")
                 raise No(f"{only} plays the ROM: run the build for this commit first (--only build); its record must name the ROM that is here now")
         checks = {only: checks[only]}
-    failed, stopped_at = [], None
+    failed, stopped_at, not_run = [], None, 0
     for name in checks:
         tier, label = table["checks"][name]["tier"], f"{name} part {part}" if share_of else name
         before = passed_before(name, table, older, commit, root, share_of)
@@ -569,6 +586,7 @@ def run(base: str | None, only: str | None, root: Path = REPO, part: str | None 
             continue
         if failed and tier != stopped_at:
             print(f"{name}: not run (a check of the tier {stopped_at} failed); no record")
+            not_run += 1
             continue
         record = run_check(name, table["checks"][name], commit, root, share_of, keep=not rebuild)
         if rebuild and record["state"] == "passed" and record["rom_sha1"] != stored:
@@ -579,8 +597,8 @@ def run(base: str | None, only: str | None, root: Path = REPO, part: str | None 
         if record["state"] != "passed":
             failed.append(name)
             stopped_at = tier
-    print(f"{len(checks) - len(failed)} of {len(checks)} {f'part ({part} of {only})' if share_of else 'checks'} passed for {commit[:10]}" + (f"; failed: {', '.join(failed)}" if failed else "")
-          + f". The records are in {RECORDS}/{commit}/: commit them before the push.")
+    print(f"{len(checks) - len(failed) - not_run} of {len(checks)} {f'part ({part} of {only})' if share_of else 'checks'} passed for {commit[:10]}" + (f"; failed: {', '.join(failed)}" if failed else "")
+          + (f"; {not_run} not run" if not_run else "") + f". The records are in {RECORDS}/{commit}/: commit them before the push.")
     parted = without or (only if share_of else None)
     if parted and not same_parts(parted, table, older):
         print(f"{parted}: the branch's own table does not name the same parts yet, so part records do not count for this push: it needs the whole check once (--only {parted}).")
@@ -629,27 +647,27 @@ def asked(paths: list[str] | None, table: dict, older: dict) -> dict[str, list[s
 
 
 def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = None) -> list[str]:
-    """Why tip may not go to ref; an empty list when it may."""
+    """Why tip may not go to ref; an empty list when it may. Each reason is a Problem: a text, with what it is."""
     if tip == ZEROS:
-        return [f"{ref} is not deleted from here"]
+        return [Problem(f"{ref} is not deleted from here", "delete")]
     try:
         show = git("show", f"{tip}:{ROUTING}", root=root)
         if show.returncode:
-            return [f"the pushed commit has no {ROUTING}, so nothing says which checks it needs"]
+            return [Problem(f"the pushed commit has no {ROUTING}, so nothing says which checks it needs", "table")]
         table = routing(root)  # the working tree's table must be whole too; the pushed one is compared below
         if show.stdout != (root / ROUTING).read_text():
-            return [f"{ROUTING} here is not the one in the pushed commit: check out the commit that is pushed"]
+            return [Problem(f"{ROUTING} here is not the one in the pushed commit: check out the commit that is pushed", "table")]
     except (No, conf.ConfError, OSError) as why:
-        return [str(why)]
+        return [Problem(str(why), "table")]
     problems = []
     if ref.endswith("/master"):
         if table.get("master", {}).get("pushes_allowed") is not True:
-            problems.append(f"no push to master: {table.get('master', {}).get('why', 'it is not allowed in ' + ROUTING)}")
+            problems.append(Problem(f"no push to master: {table.get('master', {}).get('why', 'it is not allowed in ' + ROUTING)}", "master"))
         seen = f"refs/remotes/{remote}/dev" if remote and re.fullmatch(r"[A-Za-z0-9._-]+", remote) else None
         if not seen or git("merge-base", "--is-ancestor", tip, seen, root=root).returncode:
-            problems.append("master takes only what the remote's dev already holds (as this checkout last saw it): push to dev first, in a push of its own")
+            problems.append(Problem("master takes only what the remote's dev already holds (as this checkout last saw it): push to dev first, in a push of its own", "master"))
     if base != ZEROS and git("merge-base", "--is-ancestor", base, tip, root=root).returncode:
-        return problems + [f"not a fast-forward: {ref} has commits this push would drop"]
+        return problems + [Problem(f"not a fast-forward: {ref} has commits this push would drop", "history")]
     older = table_at(base, root)
     checks, _ = both(changed(base, tip, root), table, older)
     asked_before = set(asked(changed(base, tip, root), table, older)) if older else set()
@@ -663,34 +681,35 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
         if record is None:
             if fault == NO_RECORD:  # a whole record, whatever it says, is judged alone; without one the parts are
                 parts[name], faults = part_records(name, table, older, tip, commit, root)
-                problems += [f"{name}: {one}" for one in faults]
+                problems += [Problem(f"{name}: {one}", one.kind, name, one.part) for one in faults]
                 if parts[name] and redefined:
-                    problems.append(f"{name}: {REDEFINED}")
+                    problems.append(Problem(f"{name}: {REDEFINED}", "redefined", name))
             else:
-                problems.append(f"{name}: {fault}")
+                problems.append(Problem(f"{name}: {fault}", "unreadable", name))
             continue
         records[name] = record
         if record.get("commit") != commit or record.get("check") != name:
-            problems.append(f"{name}: its record is for another commit or another check")
+            problems.append(Problem(f"{name}: its record is for another commit or another check", "another-commit", name))
         elif record.get("state") == "skipped":
             if record.get("by") not in second_parties or not str(record.get("why", "")).strip():
-                problems.append(f"{name}: left out without the name of a second party ({', '.join(second_parties)}) and a reason")
+                problems.append(Problem(f"{name}: left out without the name of a second party ({', '.join(second_parties)}) and a reason", "skip", name))
         elif record.get("state") != "passed":
-            problems.append(f"{name}: {record.get('state')}: {record.get('why')}")
+            problems.append(Problem(f"{name}: {record.get('state')}: {record.get('why')}", "failed" if record.get("state") == "failed" else "not-passed", name))
         elif redefined:
-            problems.append(f"{name}: {REDEFINED}")
+            problems.append(Problem(f"{name}: {REDEFINED}", "redefined", name))
         elif fault := vouches(record, defined[0]):
-            problems.append(f"{name}: {fault}")
+            problems.append(Problem(f"{name}: {fault}", "not-vouched", name))
     built = records.get("build", {})
-    for name, label, record in [*((name, name, record) for name, record in records.items()),
-                                *((name, f"{name}: part {which}", record) for name, those in parts.items() for which, record in those.items())]:
+    for name, which, record in [*((name, None, record) for name, record in records.items()),
+                                *((name, which, record) for name, those in parts.items() for which, record in those.items())]:
         if name != "build" and record.get("state") == "passed" and (table["checks"].get(name) or {}).get("needs_rom"):
             if built.get("state") != "passed" or built.get("rom_sha1") != record.get("rom_sha1") or not re.fullmatch(r"[0-9a-f]{40}", str(record.get("rom_sha1"))):
-                problems.append(f"{label}: it played a ROM ({str(record.get('rom_sha1'))[:10]}) that the build's record for this commit does not name "
-                                f"({str(built.get('rom_sha1', 'no passing build'))[:10]})")
+                label = f"{name}: part {which}" if which else name
+                problems.append(Problem(f"{label}: it played a ROM ({str(record.get('rom_sha1'))[:10]}) that the build's record for this commit does not name "
+                                        f"({str(built.get('rom_sha1', 'no passing build'))[:10]})", "another-rom", name, which))
     for name, (paths, _) in guarded(base, tip, table, older, root).items():
         if fault := unapproved(name, paths, commit, tip, second_parties, root):
-            problems.append(f"guard {name}: {fault}")
+            problems.append(Problem(f"guard {name}: {fault}", "guard"))
     return problems
 
 
@@ -709,42 +728,43 @@ def record_at(tip: str, commit: str, file: str, root: Path = REPO) -> tuple[dict
     return (record, "") if isinstance(record, dict) else (None, "its record cannot be read")
 
 
-def part_records(name: str, table: dict, older: dict | None, tip: str, commit: str, root: Path = REPO) -> tuple[dict[str, dict], list[str]]:
+def part_records(name: str, table: dict, older: dict | None, tip: str, commit: str, root: Path = REPO) -> tuple[dict[str, dict], list[Problem]]:
     """The part records of a check without a whole record, by "K/N", and why they are not a full set that passes."""
     stems = (re.sub(rf"{AGAIN}$", "", file.removesuffix(".json")) for file in held(tip, commit, root) if file.endswith(".json"))
     files = list(dict.fromkeys(stem for stem in stems if stem.startswith(f"{name}.part-")))
     none = f"no record for {commit[:10]} in the pushed commit (a check without a record has not passed)"
     if not files:
-        return {}, [none]
+        return {}, [Problem(none, "not-run", name)]
     words = table["checks"].get(name, {}).get("parts")
     if not words:
-        return {}, [f"{none}; its part records do not count: the table names no parts for it"]
+        return {}, [Problem(f"{none}; its part records do not count: the table names no parts for it", "not-run", name)]
     if not same_parts(name, table, older):
-        return {}, [f"{none}; its part records do not count: the branch's own table does not name the same parts for it, so this push needs the whole check"]
+        return {}, [Problem(f"{none}; its part records do not count: the branch's own table does not name the same parts for it, so this push needs the whole check", "not-run", name)]
     found = {file: re.fullmatch(r"part-([1-9][0-9]*)-of-([1-9][0-9]*)", file.removeprefix(f"{name}.")) for file in files}
     if odd := [file for file, said in found.items() if not said or not int(said[1]) <= int(said[2]) <= len(words)]:
-        return {}, [f"{', '.join(odd)}: no part of its {len(words)} words has this name"]
+        return {}, [Problem(f"{', '.join(odd)}: no part of its {len(words)} words has this name", "part-names", name)]
     sizes = sorted({int(said[2]) for said in found.values()})
     if len(sizes) > 1:
-        return {}, [f"its part records are of more than one N ({', '.join(map(str, sizes))}) and make no set: keep those of one N"]
+        return {}, [Problem(f"its part records are of more than one N ({', '.join(map(str, sizes))}) and make no set: keep those of one N", "part-sizes", name)]
     n, records, faults = sizes[0], {}, []
     for k in range(1, n + 1):
         record, fault = record_at(tip, commit, f"{name}.part-{k}-of-{n}", root)
         mine = share(words, k, n)
+        kind = "not-run" if fault == NO_RECORD else "unreadable"
         if record is not None:
             records[f"{k}/{n}"] = record
             if record.get("commit") != commit or record.get("check") != name:
-                fault = "its record is for another commit or another check"
+                kind, fault = "another-commit", "its record is for another commit or another check"
             elif record.get("part") != {"k": k, "n": n, "words": mine}:
-                fault = f"its record is of another part or of other words than its share ({' '.join(mine)})"
+                kind, fault = "another-share", f"its record is of another part or of other words than its share ({' '.join(mine)})"
             elif record.get("state") == "skipped":
-                fault = f"a part is not left out by itself: a second party leaves out the whole check (--skip {name})"
+                kind, fault = "skip", f"a part is not left out by itself: a second party leaves out the whole check (--skip {name})"
             elif record.get("state") != "passed":
-                fault = f"{record.get('state')}: {record.get('why')}"
+                kind, fault = "failed" if record.get("state") == "failed" else "not-passed", f"{record.get('state')}: {record.get('why')}"
             else:
-                fault = vouches(record, table["checks"][name], mine)
+                kind, fault = "not-vouched", vouches(record, table["checks"][name], mine)
         if fault:
-            faults.append(f"part {k}/{n}: " + (none if fault == NO_RECORD else fault))
+            faults.append(Problem(f"part {k}/{n}: " + (none if fault == NO_RECORD else fault), kind, name, f"{k}/{n}"))
     return records, faults
 
 
@@ -791,8 +811,8 @@ def main(arguments: list[str] | None = None) -> int:
     args = parser.parse_args(arguments)
     said = False  # --list's own last line says whether the hook is installed
     try:
-        if args.skip == "" or args.approve == "":
-            raise No("--skip and --approve take the name of a check or of a guard, and this one is empty: nothing is run or written")
+        if "" in (args.only, args.skip, args.approve):
+            raise No("--only, --skip and --approve take the name of a check or of a guard, and this one is empty: nothing is run or written")
         if (args.part is not None or args.without is not None) and (args.gate or args.list or args.skip or args.approve):
             raise No("--part and --without are for a run of the checks")
         if args.part is not None and not args.only:
