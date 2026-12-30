@@ -94,16 +94,17 @@ same here and in `agents/orchestrator/CHECKER.md`:
 6. Here, in the candidate's checkout: `git fetch origin
    "+refs/heads/claude/check-slot-*:refs/remotes/origin/claude/check-slot-*"`, then `python3
    agents/orchestrator/gate_parts.py collect story --from origin/claude/check-slot-1 origin/claude/check-slot-2
-   ... --base BASE` (one name for each branch the fetch brought: a name that is not there is refused, exit code
-   2, and nothing is collected). It asks the gate about each part record alone and copies in those that can
-   count, names the missing parts and says whether the gate would count the set. A record of another commit, ROM
-   or share, or a passed one of another command, is not copied, and a line says which and why. When the branches
-   hold records of more than one N for the commit, say which with `--parts N`: those of another N are left out,
-   with a line each. Exit code 0: the gate counts the set, and no record was turned down but those `--parts`
-   leaves out; 1: otherwise; 2: refused. After each `collect`: `git fetch origin dev` and `git rev-parse
-   origin/dev`, which must print the commit the orchestrator pushed last. If it prints anything else, stop the
-   machines and tell the owner: a machine can write to the repository, and only its brief and the hook, which can
-   be passed by, keep it from `dev`. Then commit the records and push to `dev`.
+   ... --base BASE` (one name for every `origin/claude/check-slot-*` branch this checkout has after the fetch,
+   also one that an earlier fetch brought; `git branch -r --list "origin/claude/check-slot-*"` lists them; a name
+   that is not there is refused, exit code 2, and nothing is collected). It asks the gate about each part record
+   alone and copies in those that can count, names the missing parts and says whether the gate would count the
+   set. A record of another commit, ROM or share, or a passed one of another command, is not copied, and a line
+   says which and why. When the branches hold records of more than one N for the commit, say which with `--parts
+   N`: those of another N are left out, with a line each. Exit code 0: the gate counts the set, and no record was
+   turned down but those `--parts` leaves out; 1: otherwise; 2: refused. After each `collect`: `git fetch origin
+   dev` and `git rev-parse origin/dev`, which must print the commit the orchestrator pushed last. If it prints
+   anything else, stop the machines and tell the owner: a machine can write to the repository, and only its brief
+   and the hook, which can be passed by, keep it from `dev`. Then commit the records and push to `dev`.
 7. After the push, in the same checkout, which now holds what `dev` holds: the same `collect`, with the same
    `--base BASE` and with `--round ROUND`, stores the jobs' records in the round's folder and prints the queue's
    `event` commands, only for the jobs of this commit. (Without `--base` it starts from `origin/dev`, which holds
@@ -121,12 +122,20 @@ the part passed on the ROM that the build's record here names. It ends with 1, b
 missing. Only then the other START lines are followed, for the same merge commit. If machine 1 did not pass, no
 other machine is started.
 
+If machine 1 did not pass and the candidate is not given up, the orchestrator runs part 1 here instead, as said
+below for a failed part, and parts 2 to N here too, each with the same `pre_push.py --only story --part K/N`
+command; then the push goes through as in step 6. The queue still has the jobs of the machines that were never
+sent a message as `assigned`: they would keep their slots at the next plan, with a `LOOK` line each. So with step
+7's events each of them gets `python3 agents/orchestrator/scheduler.py event slot-lost --job ID --session-ended`.
+The queue takes that for an assigned job that never started; `--session-ended` is true, because it has no
+session. The job is then stopped and its slot is free.
+
 While the machines work, `scheduler.py plan` prints `LOOK: ... has not started ...` for each part from 30 minutes
 after it got its slot. For a part this is expected, since nothing is recorded before the push: do not follow that
 line. Whether a machine is alive the orchestrator reads from the session's state. A part counts as lost when its
 session is gone, or when it has not reported after the build's time and the kind's `minutes` (150), counted from
-the message. Then end the session, and record its event with the others, in step 7 or when the candidate is given
-up.
+the message. Then end the session, run the part here if the candidate is not given up, and record `slot-lost` for
+its job with the others, in step 7 or when the candidate is given up.
 
 When a part fails, its record is copied like any other: it is a true result, and the gate says no. `collect` never
 deletes a file and never writes over one that differs. A failed part is not run again on a check machine for the
@@ -143,12 +152,13 @@ still holds its slots: a new plan would print `WAITS: ... slot 1 is in use`. So,
 on the candidate's branch and before the new plan:
 1. Wait until every machine that got a job has reported or counts as lost. Do step 6's fetch, then in the
    candidate's checkout, still at the merge commit, the same `collect` with `--base BASE --round ROUND` (ROUND: a
-   new name for each candidate). Name only the branches the fetch brought: a machine that left no record of its
-   part may have none, and a name that is not there is refused (exit code 2) before any `event` command is
-   printed. With exit code 0 or 1 the commands of the jobs it found are printed. If the fetch brought no branch,
-   or `collect` ended with 0 or 1 and printed no `event` command, no folder was written: go straight to the
-   `slot-lost` events of step 3. After a refusal (exit code 2) put the command right and run it again first:
-   a published job must not be recorded as lost.
+   new name for each candidate). Name every `origin/claude/check-slot-*` branch this checkout has after the
+   fetch, as in step 6, and no other: a machine that left no record of its part may have none, and a name that is
+   not there is refused (exit code 2) before any `event` command is printed. With exit code 0 or 1 the commands
+   of the jobs it found are printed. If the checkout has no such branch, or `collect` ended with 0 or 1 and
+   printed no `event` command, no folder was written: go straight to the `slot-lost` events of step 3. After a
+   refusal (exit code 2) put the command right and run it again first: a published job must not be recorded as
+   lost.
 2. Move the folder it wrote into the `dev` checkout: `mv agents/results/rounds/ROUND DEV/agents/results/rounds/`
    (DEV: that checkout). Left behind, it would keep the next checks from running.
 3. In the `dev` checkout run the printed `event` commands. A job that they do not name has no published record: end
