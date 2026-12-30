@@ -260,8 +260,8 @@ The sections above were written before the checks had ended, as the owner asked.
   check was stopped after 12 of 18 types, before it prints a result: **it has no result**, and no record says
   it passed. For the final commit the ten script checks ran again and passed; the build and the play checks
   are left out there with records that name the owner's word and the commit they did pass on.
-- The owner: the owner's name as author on all commits. All 49 commits of this work since `master`'s old tip
-  have it now; each has a new id and the same files. The ids in sections 3 and 4, in the tickets' Logs and in
+- The owner: the owner's name as author on all commits. Every commit of this work since `master`'s old tip
+  has it now; each has a new id and the same files. The ids in sections 3 and 4, in the tickets' Logs and in
   the older records are the old ones; `agents/results/checks/renamed-commits.tsv` maps them. `dev` was
   overwritten once for this, on the owner's answer to that question.
 - The owner: move `dev` to `master`. Done as a plain move forward. GitHub's checks and the branches'

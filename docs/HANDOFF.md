@@ -10,7 +10,7 @@ owner's word of Dec 30. Nothing paid was started. The owner means to delete ever
   end the story check, take the checks as passed, commit the records, move `dev` forward, close the tickets,
   update the handoff and the report, and put the owner's name on all commits as author. Asked which commits:
   all of them, `dev` overwritten once for it. Then: move `dev` to `master`, so that the other branches can go.
-- **What that did.** The 49 commits of this work since `master`'s old tip (`68370714`) carry the owner as
+- **What that did.** Every commit of this work since `master`'s old tip (`68370714`) carries the owner as
   author, with the name and address the owner's own commits here already had; who committed, and the lines at
   the end of each message that name Claude and the session, are as they were. Every one of those commits has a
   new id; its files are the same. The ids that tickets' Logs, the status report and the older check records
