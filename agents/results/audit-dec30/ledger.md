@@ -1464,3 +1464,52 @@ Times are UTC, Dec 30.
   TLS-184, TLS-185 and TLS-199 (which need no yes of their own; the owner's answer O30 is their reason) moved
   from proposed to approved. 399 tickets, 0 faults. Nothing was started on the answer O32 yet: its first step is
   the third landing on `dev`, and no story check, build or player may run on this machine when the job runs.
+- 16:32 to 16:38: the builders' notes for the seven tickets the owner's answers opened were written (TLS-184,
+  TLS-193, TLS-185, TLS-199, TLS-172, TLS-198, TLS-205). TLS-184 was given its builder's name at 16:38:32; the
+  tool refused its move to implementing ("TLS-184 depends on TLS-174, which is not complete"), so nothing was
+  built until 16:47. The commit of 16:38:32 says "to its builder": it set the name only.
+- 16:41:25 and 16:42:03: TLS-202 (the animation sheet's "before": four inputs) and DOC-032 (the teams' guide says
+  who counts toward the three) merged as one commit each (`32f4175a`, `c4023b09`) and moved to review. TLS-202:
+  builder, reviewer (accept, notes only), the paragraph by a doc-keeper, a second reviewer (accept); on the
+  merged state tools_check "Ran 140 tests in 83.934s" "OK". DOC-032: one finding (where the words "the owner's
+  decision" stand) put right by a second writer, second look accept; its Log names the five pages that give the
+  limit of three, and one of them (how-to 04, "three builders") is passed to DOC-018.
+- 16:42 (the workflow's end; 2 agents, 468,479 tokens, 39.9 minutes): QA of batch H, two agents that built and
+  reviewed none of it, each in a checkout of its own at `12f784b2`: TLS-174, TLS-201, TLS-151 and TLS-162 all
+  ready, no must-fix. One should-fix (a script without a file ending that begins with #! under agents/results/ is
+  read by the settings check and asks for no settings check at the gate; no such file exists; passed to TLS-204).
+  QA corrected three statements of TLS-174's earlier lines (four of the five new tests fail on the old table, not
+  all five; 43 failures there, not 36; 72 stored command scripts under agents/results/ gain two checks) and said
+  the widening of TLS-151 at `add` more exactly (none against some too). QA's guard sentences for the range
+  `9c55710b..12f784b2` are kept for the next landing: gate (1 file), test-folders (6 files), approvals (2 files,
+  loosened in the one named widening), check-scripts (1 file); every guarded file that differs in that range is
+  among them (git diff --stat over the guards' paths: 10 files).
+- 16:44 to 16:47: batch H closed. TLS-201, TLS-162 and TLS-151 closed on QA's lines. The tool refused TLS-174
+  ("the newest verdict of qa-release is ready for commit 12f784b242, not for 19e255329d: the files under the
+  ticket's paths are not the same in both"): docs/WORKFLOWS.md, under its paths, had been changed after its merge
+  by the documents of TLS-162 and TLS-151. A reviewer that built none of it read the ticket's four files at
+  `12f784b2` (1 agent, 65,846 tokens): accept, the document differs by exactly those two commits. TLS-174 closed
+  at 16:47 with the move naming `12f784b2`. 85 of the audit's tickets are complete.
+- 16:51:36: TLS-177 (the gate says what each reason is; the check machines' script sorts by that; a run's last
+  line counts what was not run apart) merged as one commit, `2fe0ab96`: builder, reviewer (accept; old and new
+  gate gave the same texts in the same order in 26 record cases and 542 calls on made-up repositories), one
+  sentence of guide 16 by a doc-keeper, a second reviewer (accept). On the merged state: the four test modules
+  "Ran 146 tests in 256.541s" "OK", reference 0 differ, docs_check clean. Its docs/WORKFLOWS.md also holds
+  TLS-202's paragraph, so the ticket is in testing and a reviewer reads its files at the merged commit before it
+  moves to review.
+- 16:47 to 16:53: a rule the orchestrator keeps from here on, from the guide's new sentence (DOC-032: writers
+  work beside the coders "while no file of a writer's is a coder's or another writer's"): the documents of code
+  tickets are written by ONE writer at a time. Until now each ticket's line ended with a documents pass of its
+  own, and two lines could have their writers in the same document (docs/WORKFLOWS.md) at once, each in its own
+  worktree; git merged the passages, and nothing was lost, but the sentence forbids it. From now on a code
+  ticket's line ends at its reviewer's accept (`documents: false`), the accepted code of a batch is put on one
+  branch, one writer writes the batch's documents there (one commit a ticket), one reviewer reads them, and each
+  ticket then goes onto the audit's branch as one commit. The document tickets (DOC-031, DOC-030, DOC-018) take
+  their turn in the same line. TLS-203's line, started before, still ends with its own pass; no other writer
+  works meanwhile.
+- 16:52: TLS-184 (coder-154) and TLS-172 (coder-156) to their builders in worktrees at `e1088d45`, as code lines;
+  with TLS-203's fixer that is three coders. A second finding about the tool's rule for closing, kept for the
+  synthesis: a ticket that names a shared document among its paths cannot close when another ticket of the same
+  batch changes that document after it, until a reviewer reads the ticket's files at QA's commit (TLS-174 today;
+  DOC-026 and TLS-177 will need the same). One reviewer at each batch's last commit, before QA, gives those lines
+  from now on.
