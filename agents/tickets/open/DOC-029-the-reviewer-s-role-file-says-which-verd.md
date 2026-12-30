@@ -3,7 +3,7 @@ id: DOC-029
 team: docs
 owner_team: documentation
 title: The reviewer's role file says which verdict a change outside the ticket's paths gets
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by QA of TLS-137 and of D
 evidence: QA of DOC-027, Dec 30, at `96c06d89`: the new sentence on `fix` in `.claude/agents/code-reviewer.md` covers what is to be put right inside the ticket's paths and what lies outside them as a note for the merge; step 3 of the same file calls a change the builder made outside the ticket's paths "a finding" and names no verdict for it
 depends_on: -
 paths: .claude/agents/code-reviewer.md
-assignee: -
+assignee: doc-keeper-53
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py; python3 agents/tickets/ticket.py log --help
 tokens: 0
@@ -48,3 +48,5 @@ give, without a brief having to say it.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-y.md.
 - 2026-12-30, orchestrator: proposed to approved. a correction of one sentence of a role file's text, found by QA of DOC-027; the file's head (its tools, model and effort) is not changed; approved under CLAUDE.md (documents are built without asking) and reported to the owner in the questions page, point 26, as outside the set that was put before them; its path names no frozen surface of the audit (not .claude/settings.json)
+- 2026-12-30, orchestrator: assignee set to 'doc-keeper-53' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

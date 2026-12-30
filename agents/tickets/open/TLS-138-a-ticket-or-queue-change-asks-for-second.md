@@ -3,7 +3,7 @@ id: TLS-138
 team: tools
 owner_team: engineering
 title: A ticket or queue change asks for seconds of checks, not a minute
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, finding gate-5 (partly: the board is compared with the tickets only in the orchestrator's tests)
 depends_on: TLS-124, TLS-120
-paths: agents/config/test-routing.yaml, agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py
-assignee: -
+paths: agents/config/test-routing.yaml, agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/orchestrator/tests/test_routing.py
+assignee: coder-94
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -43,3 +43,7 @@ file asks for the always-run checks only.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: section 'Proposed change' written.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json). It makes the routing table ask for less on a ticket file: the push that brings it needs a second party's word for `gate`.
+- 2026-12-30, orchestrator: paths set to 'agents/config/test-routing.yaml, agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/orchestrator/tests/test_routing.py' (it was 'agents/config/test-routing.yaml, agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py').
+- 2026-12-30, orchestrator: Made exact before the build. (1) `agents/orchestrator/tests/test_routing.py` is added to the paths: the test of the second half of 'Accepted when' (what a ticket file asks) belongs beside the table's other tests. pre_push.py is not in the paths and is not changed: the table alone says what a path asks. (2) 'Ticket files, the board, the closed list or the queue's file' are named by exact patterns in the builder's report, each with the checks it asks before and after; `agents/tickets/ticket.py`, `agents/tickets/README.md` and every script ask what they ask today. (3) Before the queue's file asks for less, the builder names every test of the orchestrator's folder that reads the real `agents/orchestrator/queue.json`, the real tickets or the real board, and says what protects the same thing afterwards; where nothing would, that file's rule stays as it is and the report says so. (4) `ticket.py check` compares the board and the closed list with what `board` would write, by the same code and not a second one, and still only reads.
+- 2026-12-30, orchestrator: assignee set to 'coder-94' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
