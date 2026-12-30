@@ -431,6 +431,15 @@ folder of one workflow run, or the session's folder of agents with the runs belo
 per agent, with the model the runtime recorded. `--json` gives the rows to a script. It prints no ids and no folders
 of the machine; count a run after it has ended.
 
+What the whole session cost: `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` adds the
+orchestrator's own turns as one row `orchestrator`. `FILE` is the session's own transcript (the `.jsonl` file
+beside the session's folder), given once; `FOLDER` may be left out. `--marks` prints the total against
+`spending.marks` of `agents/config/resources.yaml`: the marks passed and how far the next one is. The rows count
+writes to the one-hour cache at 1.25; the total held against the marks counts them at 2, as the plan does, and the
+line says so, so it can be larger than the rows' sum. With `--by-ticket` the orchestrator's row stays apart, as no
+ticket's. A session that is still running is counted with a note (its file was written in the last two minutes),
+and a last line that is only half written refuses the count: run it again.
+
 ## Showcase
 
 The page's source is in `showcase/`. Part 1 stays spoiler-free; teams, places and levels go in Part 2. It shows no win

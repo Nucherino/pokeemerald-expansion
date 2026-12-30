@@ -2,20 +2,20 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (2)
+## Review (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-139](open/TLS-139-the-ticket-tests-judge-the-real-tickets.md) | tools | engineering | The ticket tests judge the real tickets by the day the tests were written | blocker | 2 | small |  | coder-4 | code-reviewer |
 | [TLS-109](open/TLS-109-the-seats-the-owner-proposed-on-dec-29-a.md) | tools | engineering | The seats the owner proposed on Dec 29 are in force (decision D4) | high | 1 | normal | **yes** 2026-12-30 | coder-3 | code-reviewer |
+| [TLS-117](open/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
 
-## Implementing (6)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-108](open/TLS-108-the-spending-approval-says-what-it-cover.md) | tools | engineering | The spending approval says what it covers, and the scripts hold to it | high | 1 | normal | **yes** 2026-12-30 | coder-2 |  |
 | [TLS-112](open/TLS-112-a-check-may-be-made-of-parts-run-on-seve.md) | tools | engineering | A check may be made of parts run on several machines: the story check first | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 |  |
-| [TLS-117](open/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-111](open/TLS-111-simulator-results-are-collected-from-a-m.md) | tools | engineering | Simulator results are collected from a machine's branch | normal | 1 | small |  | coder-5 |  |
 | [TLS-123](open/TLS-123-the-board-shows-what-is-open.md) | tools | engineering | The board shows what is open | normal | 1 | small |  | coder-7 |  |

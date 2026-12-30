@@ -1,8 +1,8 @@
 """python3 -m unittest discover -s agents/orchestrator/tests
 
 agent_cost.py on made-up folders of transcripts: the sums and the weights, a message the stream wrote three
-times counted once, the adding-up by ticket, the faults, and that nothing naming a session, an agent or the
-machine is printed, whatever goes wrong."""
+times counted once, the adding-up by ticket, the faults, the session's own transcript and the spending marks,
+and that nothing naming a session, an agent or the machine is printed, whatever goes wrong."""
 import contextlib
 import io
 import json
@@ -332,6 +332,169 @@ class Notes(Case):
         self.assertEqual((code, json.loads(out)[0]["weighted"]), (0, 1250))
         self.assertIn("400 tokens were written to the one-hour cache", err)
         self.assertIn("low by 300", err)
+
+
+class Session(Case):
+    """The session's own transcript, beside the folder of its agents."""
+
+    def setUp(self):
+        super().setUp()
+        self.agents = self.folder / SESSION / "subagents"
+        self.own = self.folder / f"{SESSION}.jsonl"
+        # one message written three times, its output growing, and a second message
+        self.own.write_text("\n".join([
+            line("-", "2026-01-01T08:00:00Z", {"role": "user", "content": "start"}, "user"),
+            *[line("-", "2026-01-01T08:00:05Z", used("msg_a", "model-o", 10, 1000, 20000, out)) for out in (1, 40, 300)],
+            line("-", "2026-01-01T08:01:00Z", used("msg_b", "model-o", 5, 0, 30000, 100)),
+            "",
+        ]), encoding="utf-8")
+        os.utime(self.own, (OLD, OLD))
+        self.write("a0feedbeef0000001", line("x", "2026-01-01T10:00:00Z", used("msg_1", "model-b", 0, 0, 0, 100)) + "\n",
+                   {"description": "build:TLS-001", "agentType": "coder"}, folder=self.agents)
+
+    def test_its_messages_count_once_in_one_row_and_the_total_adds_up(self):
+        rows = self.rows("--session", self.own, self.agents)
+        self.assertEqual([row["label"] for row in rows], ["orchestrator", "build:TLS-001"])  # in the order they started
+        own = rows[0]
+        self.assertEqual((own["role"], own["model"], own["messages"], own["input_tokens"], own["cache_creation_input_tokens"],
+                          own["cache_read_input_tokens"], own["output_tokens"], own["weighted"]),
+                         ("orchestrator", "model-o", 2, 15, 1000, 50000, 400, 8265))
+        code, out, err = self.run_it(self.agents, "--session", self.own)
+        self.assertEqual((code, err), (0, ""))
+        self.assertEqual(out.strip().splitlines()[-1].split()[-1], f"{8265 + 500:,}")
+
+    def test_it_can_be_counted_alone(self):
+        self.assertEqual([(row["label"], row["weighted"]) for row in self.rows("--session", self.own)], [("orchestrator", 8265)])
+
+    def test_by_ticket_it_stays_apart_and_is_no_agent(self):
+        rows = {row["label"]: row for row in self.rows(self.agents, "--session", self.own, "--by-ticket")}
+        self.assertEqual({label: (row["agents"], row["weighted"]) for label, row in rows.items()},
+                         {"TLS-001": (1, 500), "orchestrator": (0, 8265)})
+
+    def test_an_agent_labelled_orchestrator_is_still_an_agent(self):
+        self.write("a0feedbeef0000002", line("x", "2026-01-01T11:00:00Z", used("msg_2", "model-b", 0, 0, 0, 1)),
+                   {"description": "orchestrator"}, folder=self.agents)
+        rows = {row["label"]: row for row in self.rows(self.agents, "--by-ticket")}
+        self.assertEqual((sorted(rows), rows["(no ticket)"]["agents"]), (["(no ticket)", "TLS-001"], 1))
+
+    def test_a_last_line_cut_short_refuses_the_count_as_for_an_agent(self):
+        with self.own.open("a", encoding="utf-8") as handle:
+            handle.write('{"type": "assis')
+        for words in (["--session", self.own], [self.agents, "--session", self.own]):
+            code, out, err = self.run_it(*words)
+            self.assertEqual((code, out), (1, ""), err)
+            self.assertIn("cut short: is its run still going?: nothing was counted", err)
+            self.no_secret(err)
+
+    def test_a_session_file_that_is_not_there(self):
+        code, out, err = self.run_it(self.agents, "--session", self.folder / "gone" / f"{SESSION}.jsonl")
+        self.assertEqual((code, out), (1, ""), err)
+        self.assertIn("a transcript cannot be read: nothing was counted", err)
+        self.no_secret(err)
+
+    def test_a_file_that_is_also_an_agents_transcript_refuses_the_count(self):
+        agent = self.agents / "agent-a0feedbeef0000001.jsonl"
+        linked = self.folder / "linked.jsonl"
+        linked.symlink_to(agent)
+        for file in (agent, linked):
+            code, out, err = self.run_it("--session", file, self.agents)
+            self.assertEqual((code, out), (1, ""), err)
+            self.assertIn("also an agent's transcript in a FOLDER: it would be counted twice: nothing was counted", err)
+            self.no_secret(err)
+        self.assertEqual([row["weighted"] for row in self.rows("--session", agent)], [500])  # by itself it is reached once
+
+    def test_a_second_session_is_refused_not_dropped(self):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err), self.assertRaises(SystemExit) as end:
+            agent_cost.main(["--session", str(self.own), "--session", str(self.own)])
+        self.assertEqual(end.exception.code, 2)
+        self.assertIn("give --session once: it takes one file", err.getvalue())
+        self.no_secret(err.getvalue())
+
+    def test_nothing_that_names_the_session_or_the_machine_is_printed(self):
+        for words in ([], ["--by-ticket"], ["--json"], ["--marks"]):
+            code, out, err = self.run_it(self.agents, "--session", self.own, *words)
+            self.assertEqual(code, 0, err)
+            self.no_secret(out + err)
+
+    def test_neither_a_folder_nor_a_session_is_refused(self):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err), self.assertRaises(SystemExit) as end:
+            agent_cost.main(["--marks"])
+        self.assertEqual(end.exception.code, 2)
+        self.assertIn("give a FOLDER, or --session FILE, or both", err.getvalue())
+
+
+class Marks(Case):
+    """--marks, with made-up marks in a made-up settings file."""
+
+    def setUp(self):
+        super().setUp()
+        self.own = self.write("own", line("-", "2026-01-01T08:00:00Z", used("msg_a", "model-o", 0, 0, 0, 200)))  # 1,000
+        real = agent_cost.MARKS_FILE
+        self.addCleanup(setattr, agent_cost, "MARKS_FILE", real)
+        agent_cost.MARKS_FILE = self.folder / "resources.yaml"
+
+    def marks(self, text):
+        agent_cost.MARKS_FILE.write_text(f"spending:\n  marks: {text}\n", encoding="utf-8")
+
+    def last(self, *words):
+        code, out, err = self.run_it("--session", self.own, "--marks", *words)
+        self.assertEqual((code, err), (0, ""))
+        return out.strip().splitlines()[-1]
+
+    def test_the_passed_marks_and_the_next_one_are_named(self):
+        for marks, says in [
+            ("[1500, 3000]", "passed: none; the next, 1,500, is 500 away"),
+            ("[3000, 500, 1000, 1500]", "passed: 500, 1,000; the next, 1,500, is 500 away"),  # a mark reached is passed
+            ("[500, 900]", "passed: 500, 900; there is no further mark"),
+        ]:
+            self.marks(marks)
+            self.assertEqual(self.last(), f"marks: the total is 1,000; {says}", marks)
+
+    def test_the_total_is_that_of_all_rows(self):
+        self.write("a0feedbeef0000001", line("x", "2026-01-01T10:00:00Z", used("msg_1", "model-b", 0, 0, 0, 100)),
+                   folder=self.folder / "agents")
+        self.marks("[1200, 2000]")
+        for words in ([], ["--by-ticket"]):
+            self.assertEqual(self.last(self.folder / "agents", *words),
+                             "marks: the total is 1,500; passed: 1,200; the next, 2,000, is 500 away")
+
+    def test_the_marks_are_held_against_the_plans_count_of_the_one_hour_cache(self):
+        self.write("a0feedbeef0000001", line("x", "2026-01-01T10:00:00Z", used("msg_1", "model-b", 0, 400, 0, 0,
+                   cache_creation={"ephemeral_1h_input_tokens": 400})), folder=self.folder / "agents")  # 500, and 300 more at 2
+        self.marks("[1600, 2000]")
+        says = ("marks: the total is 1,800 with the one-hour cache at 2, as the plan counts it (the rows add up to 1,500); "
+                "passed: 1,600; the next, 2,000, is 200 away")
+        for words in ([], ["--by-ticket"], ["--json"]):
+            code, out, err = self.run_it("--session", self.own, self.folder / "agents", "--marks", *words)
+            self.assertEqual(code, 0, err)
+            self.assertIn(says, (err if words == ["--json"] else out).splitlines())
+
+    def test_with_json_the_line_goes_beside_the_rows_not_into_them(self):
+        self.marks("[1500]")
+        code, out, err = self.run_it("--session", self.own, "--marks", "--json")
+        self.assertEqual((code, json.loads(out)[0]["weighted"]), (0, 1000))
+        self.assertEqual(err, "marks: the total is 1,000; passed: none; the next, 1,500, is 500 away\n")
+
+    def test_no_marks_are_said_plainly(self):
+        self.marks("[]")
+        self.assertEqual(self.last(), "marks: none are set (spending.marks in agents/config/resources.yaml is empty); the total is 1,000")
+
+    def test_marks_that_cannot_be_read_refuse_the_count(self):
+        for text in (None, "spending:\n  approved: false\n", "spending:\n  marks: 500\n", "spending:\n  marks: [many]\n",
+                     "spending:\n  marks: [-5]\n", "spending: [\n"):
+            if text is not None:
+                agent_cost.MARKS_FILE.write_text(text, encoding="utf-8")
+            code, out, err = self.run_it("--session", self.own, "--marks")
+            self.assertEqual((code, out), (1, ""), text)
+            self.assertIn("spending.marks in agents/config/resources.yaml cannot be read", err)
+            self.assertIn("nothing was counted", err)
+            self.no_secret(err)
+
+    def test_the_repositorys_own_settings_can_be_read(self):
+        agent_cost.MARKS_FILE = pathlib.Path(agent_cost.__file__).resolve().parent.parent / "config" / "resources.yaml"
+        self.assertIsInstance(agent_cost.read_marks(), list)
 
 
 if __name__ == "__main__":
