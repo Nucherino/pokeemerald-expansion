@@ -3,7 +3,7 @@ id: TLS-114
 team: tools
 owner_team: engineering
 title: Check machines: their brief, the plan of a check's parts, and how the parts come back
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 4, O2, O12 and O15; agents/orchestrator/WORKER.md
 depends_on: TLS-108, TLS-112, TLS-113
 paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md, agents/config/resources.yaml
-assignee: -
+assignee: senior-coder-1
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -71,3 +71,6 @@ with made-up repositories, so that a gate run on five machines is a list of comm
 - 2026-12-30, orchestrator: depends_on set to 'TLS-108, TLS-112, TLS-113' (it was 'TLS-112, TLS-113').
 - 2026-12-30, orchestrator: decided by the orchestrator, Dec 30: this ticket also adds the queue's kind gate-part to agents/config/resources.yaml (no emulators and no groups of its own, because the check it runs takes its own kind's locks and the locks are not taken twice; 150 minutes; the one command python3 agents/orchestrator/pre_push.py --base SHA --only NAME --part K/N, each word held by the pattern) and adds the kind to what the spending approval covers; a test shows the queue accepts that command and refuses one with another word
 - 2026-12-30, orchestrator: for the builder: (1) the comment above spending in agents/config/resources.yaml says the scripts hold 'a job of any other kind'; QA of TLS-108 showed a simulator job that runs here without model sessions is held by its own dated yes alone, not by the approval: make the comment say 'a job that costs tokens' (comment only). (2) From the review of TLS-112: part records from several machines must reach the branch as plain commits one after another (copy the files into one commit); a merge commit of record branches counts as a commit of its own and the gate then finds no record. (3) From the balance lead's audit: check_sets.py and every play check need a built checkout, so a check machine builds first and its ROM's sha1 must be the one the build's record names
+- 2026-12-30, the orchestrator: assignee set to 'senior-coder-1' (it was '-').
+- 2026-12-30, orchestrator: for the builder, Dec 30, after the tickets it builds on were merged: (4) the order of events is written down in agents/results/audit-dec30/plan.md, section 3: build and test exactly that order. (5) TLS-121 (in review) makes a pool machine take 'spending', 'pool', 'job_kinds' and 'retired_profiles' from dev's resources.yaml, so the kind gate-part and the approval that covers it must be on dev before a machine can run such a job: the brief and the order of events say so. (6) Five fixed branches, one a slot, are reused for every gate run of the audit (the owner, O15): 'publish' must work on a branch that already holds an earlier run's record commits. (7) One part was run for real on this machine: 'pre_push.py --only story --part 1/9' gave a passing part record for two types in 709.1 s on the baseline's ROM (agents/results/audit-dec30/baseline/trial/).
+- 2026-12-30, orchestrator: approved to implementing.
