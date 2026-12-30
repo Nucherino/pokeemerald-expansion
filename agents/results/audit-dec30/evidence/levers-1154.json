@@ -1,0 +1,373 @@
+{
+ "agents": 309,
+ "agents_weighted": 123736297,
+ "asked_again": {
+  "mean_new_weighted": 0,
+  "new_weighted": 0,
+  "transcripts": 17
+ },
+ "before_first_write_share": {
+  "build": 0.862,
+  "fix": 0.9
+ },
+ "builds": {
+  "agents": 63,
+  "no_journal": 1,
+  "reported_done": 57,
+  "reported_not_done": 5
+ },
+ "by_role": {
+  "?": {
+   "agents": 1,
+   "mean_weighted": 306898,
+   "median_minutes": 8.3,
+   "weighted": 306898
+  },
+  "claude-code-guide": {
+   "agents": 2,
+   "mean_weighted": 101866,
+   "median_minutes": 14.45,
+   "weighted": 203733
+  },
+  "code-reviewer": {
+   "agents": 142,
+   "mean_weighted": 205467,
+   "median_minutes": 2.7,
+   "weighted": 29176271
+  },
+  "coder": {
+   "agents": 75,
+   "mean_weighted": 403931,
+   "median_minutes": 7.2,
+   "weighted": 30294802
+  },
+  "doc-keeper": {
+   "agents": 46,
+   "mean_weighted": 577661,
+   "median_minutes": 3.6,
+   "weighted": 26572396
+  },
+  "qa-release": {
+   "agents": 36,
+   "mean_weighted": 886101,
+   "median_minutes": 11.75,
+   "weighted": 31899634
+  },
+  "senior-coder": {
+   "agents": 4,
+   "mean_weighted": 784415,
+   "median_minutes": 10.8,
+   "weighted": 3137661
+  },
+  "team-lead": {
+   "agents": 3,
+   "mean_weighted": 714967,
+   "median_minutes": 7.1,
+   "weighted": 2144902
+  }
+ },
+ "by_stage": {
+  "audit": {
+   "agents": 15,
+   "mean_weighted": 317621,
+   "median_minutes": 1.8,
+   "weighted": 4764322
+  },
+  "build": {
+   "agents": 49,
+   "mean_weighted": 471800,
+   "median_minutes": 8.5,
+   "weighted": 23118187
+  },
+  "confirm": {
+   "agents": 60,
+   "mean_weighted": 159943,
+   "median_minutes": 2.75,
+   "weighted": 9596604
+  },
+  "fix": {
+   "agents": 60,
+   "mean_weighted": 340779,
+   "median_minutes": 4.05,
+   "weighted": 20446742
+  },
+  "other": {
+   "agents": 7,
+   "mean_weighted": 462231,
+   "median_minutes": 8.3,
+   "weighted": 3235618
+  },
+  "qa": {
+   "agents": 36,
+   "mean_weighted": 886101,
+   "median_minutes": 11.75,
+   "weighted": 31899634
+  },
+  "review": {
+   "agents": 68,
+   "mean_weighted": 245833,
+   "median_minutes": 4.35,
+   "weighted": 16716638
+  },
+  "write": {
+   "agents": 14,
+   "mean_weighted": 997039,
+   "median_minutes": 6.15,
+   "weighted": 13958552
+  }
+ },
+ "cached_tokens_read": {
+  "agents": 420086816,
+  "orchestrator": 400977751
+ },
+ "check_records": {
+  "build": {
+   "median_seconds": 1.7,
+   "results": {
+    "passed": 3,
+    "skipped": 1
+   }
+  },
+  "calibration-check": {
+   "median_seconds": 47.7,
+   "results": {
+    "passed": 3
+   }
+  },
+  "calibration-tests": {
+   "median_seconds": 1.9,
+   "results": {
+    "passed": 3
+   }
+  },
+  "config": {
+   "median_seconds": 0.3,
+   "results": {
+    "passed": 6
+   }
+  },
+  "docs": {
+   "median_seconds": 0.2,
+   "results": {
+    "passed": 6
+   }
+  },
+  "double-ko": {
+   "median_seconds": 24.0,
+   "results": {
+    "passed": 2,
+    "skipped": 1
+   }
+  },
+  "evidence": {
+   "median_seconds": 2.6,
+   "results": {
+    "passed": 6
+   }
+  },
+  "guard-check-scripts": {
+   "median_seconds": null,
+   "results": {
+    "approved": 1
+   }
+  },
+  "guard-gate": {
+   "median_seconds": null,
+   "results": {
+    "approved": 1
+   }
+  },
+  "guard-test-folders": {
+   "median_seconds": null,
+   "results": {
+    "approved": 1
+   }
+  },
+  "harness": {
+   "median_seconds": 10.8,
+   "results": {
+    "passed": 2,
+    "skipped": 1
+   }
+  },
+  "orchestrator-tests": {
+   "median_seconds": 64.0,
+   "results": {
+    "failed": 1,
+    "passed": 5
+   }
+  },
+  "palettes": {
+   "median_seconds": 5.4,
+   "results": {
+    "passed": 2,
+    "skipped": 1
+   }
+  },
+  "play-tools": {
+   "median_seconds": 684.4,
+   "results": {
+    "passed": 2,
+    "skipped": 1
+   }
+  },
+  "server": {
+   "median_seconds": 48.4,
+   "results": {
+    "passed": 2,
+    "skipped": 1
+   }
+  },
+  "sets": {
+   "median_seconds": 0.3,
+   "results": {
+    "failed": 1,
+    "passed": 3
+   }
+  },
+  "sim-tests": {
+   "median_seconds": 0.6,
+   "results": {
+    "passed": 3
+   }
+  },
+  "smoke": {
+   "median_seconds": 61.8,
+   "results": {
+    "passed": 2,
+    "skipped": 1
+   }
+  },
+  "story": {
+   "median_seconds": 6923.2,
+   "results": {
+    "passed": 1,
+    "skipped": 1
+   }
+  },
+  "tickets": {
+   "median_seconds": 0.1,
+   "results": {
+    "passed": 6
+   }
+  },
+  "tools": {
+   "median_seconds": 23.6,
+   "results": {
+    "passed": 4
+   }
+  },
+  "unit-tests": {
+   "median_seconds": 687.4,
+   "results": {
+    "passed": 2,
+    "skipped": 1
+   }
+  }
+ },
+ "confirm_verdicts": {
+  "accept": 40,
+  "fix": 20
+ },
+ "context_tokens": {
+  "audit": {
+   "agents": 15,
+   "median_at_first_edit": null,
+   "median_largest": 98528,
+   "with_an_edit_tool": 0
+  },
+  "build": {
+   "agents": 49,
+   "median_at_first_edit": 91993,
+   "median_largest": 123899,
+   "with_an_edit_tool": 15
+  },
+  "confirm": {
+   "agents": 60,
+   "median_at_first_edit": null,
+   "median_largest": 73164,
+   "with_an_edit_tool": 0
+  },
+  "fix": {
+   "agents": 60,
+   "median_at_first_edit": 65573,
+   "median_largest": 92046,
+   "with_an_edit_tool": 14
+  },
+  "qa": {
+   "agents": 36,
+   "median_at_first_edit": 106444,
+   "median_largest": 167990,
+   "with_an_edit_tool": 2
+  },
+  "review": {
+   "agents": 68,
+   "median_at_first_edit": null,
+   "median_largest": 85317,
+   "with_an_edit_tool": 0
+  },
+  "verify": {
+   "agents": 0,
+   "median_at_first_edit": null,
+   "median_largest": null,
+   "with_an_edit_tool": 0
+  },
+  "write": {
+   "agents": 14,
+   "median_at_first_edit": 193464,
+   "median_largest": 212931,
+   "with_an_edit_tool": 6
+  }
+ },
+ "not_cached_tokens": {
+  "agents": 45422190,
+  "orchestrator": 10134796
+ },
+ "note": "Written by the audit's own script over the session's records (every agent's transcript, the workflows' journals, the tickets' Logs, the check records) at the time in `until`. The list of single agents is left out: the repository holds no session ids.",
+ "parallel": {
+  "agent_minutes": 2861,
+  "mean_agents_at_once": 5.4,
+  "peak_agents_at_once": 20,
+  "wall_minutes_first_to_last_agent": 530
+ },
+ "per_ticket_weighted": {
+  "max": [
+   6811991,
+   "TLS-114"
+  ],
+  "mean": 2292035,
+  "median": 2260443
+ },
+ "qa_lines": {
+  "lines": 70,
+  "lines_that_say_not_ready": 13,
+  "tickets": 52,
+  "tickets_with_a_not_ready": 11
+ },
+ "review_verdicts": {
+  "accept": 36,
+  "fix": 27
+ },
+ "tickets_with_a_fix_stage": 37,
+ "tickets_with_agents": 62,
+ "tickets_with_two_fix_stages": 15,
+ "tokens_by_kind": {
+  "agents": {
+   "cache_creation_input_tokens": 38759327,
+   "cache_read_input_tokens": 420086816,
+   "input_tokens": 8972,
+   "output_tokens": 6653891
+  },
+  "orchestrator": {
+   "cache_creation_input_tokens": 7366853,
+   "cache_read_input_tokens": 400977751,
+   "input_tokens": 3181,
+   "output_tokens": 2764762
+  }
+ },
+ "until": "2026-12-30T11:54:46Z",
+ "weighted": {
+  "agents": 123736267,
+  "orchestrator": 63133332
+ }
+}
