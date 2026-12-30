@@ -3,7 +3,7 @@ id: DOC-007
 team: docs
 owner_team: documentation
 title: Four sentences of CLAUDE.md that are no longer true
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 7; agents/results/audit-dec30/ledger.md, section 4, O11
 depends_on: -
 paths: CLAUDE.md
-assignee: -
+assignee: orchestrator
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -44,3 +44,6 @@ the repository.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best practice: now and at the end. Correct the four sentences today and update once more when the audit ends. Each diff is shown to you before it is committed."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: the owner saw the four sentences as old and new text and answered 'Commit as shown (Recommended)' (Dec 30, about 03:47 UTC; ledger, section 4, O17). The four are changed in CLAUDE.md; python3 tests/docs_check.py passes

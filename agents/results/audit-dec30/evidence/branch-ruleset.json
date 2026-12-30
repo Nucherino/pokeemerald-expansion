@@ -1,0 +1,29 @@
+{
+ "name": "ProtectionRules",
+ "target": "branch",
+ "enforcement": "active",
+ "conditions": {
+  "ref_name": {
+   "exclude": [],
+   "include": [
+    "~DEFAULT_BRANCH",
+    "refs/heads/dev",
+    "refs/heads/master"
+   ]
+  }
+ },
+ "rules": [
+  {
+   "type": "deletion"
+  },
+  {
+   "type": "non_fast_forward"
+  }
+ ],
+ "bypass_actors": [],
+ "current_user_can_bypass": "never",
+ "created_at": "2026-12-30T03:49:29.779Z",
+ "updated_at": "2026-12-30T03:50:32.353Z",
+ "read_with": "gh api repos/OWNER/REPO/rulesets/ID, and gh api repos/OWNER/REPO/rules/branches/master and .../dev: each lists deletion and non_fast_forward from this ruleset",
+ "read_at": "2026-12-30T03:52Z"
+}

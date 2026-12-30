@@ -15,7 +15,7 @@ Look at `agents/tickets/BOARD.md`. Keep `docs/HANDOFF.md` current and commit it 
 |---|---|---|
 | `app/` | the game: everything compiled into the ROM and the patch | `app/README.md` |
 | `tests/` | `unit/` runs inside the game (`make check`); `play/` plays the built ROM | `tests/README.md` |
-| `agents/` | the AI teams: emulator tools, players, simulator, briefs, tickets | `agents/README.md`, `agents/teams/README.md` |
+| `agents/` | the AI teams: emulator tools, players, simulator, briefs, tickets, the orchestrator's scripts (`agents/orchestrator/`) | `agents/README.md`, `agents/teams/README.md` |
 | `docs/` | design, story, architecture, every command, the base project's docs | `docs/README.md` |
 | `showcase/` | the page that presents the hack | `docs/WORKFLOWS.md`, "Showcase" |
 
@@ -34,8 +34,9 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
 
 1. Two lasting branches: `dev`, where the work lands, and `master`, what visitors see. Work on a short branch; merge
    it into `dev` when the checks for the change pass on your machine (`docs/WORKFLOWS.md`, "Which checks for which
-   change"). `dev` goes to `master` when a batch is ready: that push runs every automatic check on GitHub ("The
-   checks on GitHub"), and a red run is put right before anything else. No pull request unless the owner asks.
+   change"). `dev` goes to `master` when a batch is ready. Both pushes are checked on the machine that pushes (the
+   push gate, `agents/orchestrator/pre_push.py`); GitHub's own checks run only while the owner has them turned on
+   ("The checks on GitHub"). A red check is put right before anything else. No pull request unless the owner asks.
 2. Never rebuild the ROM while a simulation, a story check or a player runs.
 3. Generated files are changed in their script (`app/dev_scripts/`), never by hand: dialogue headers, redrawn
    screens, exchange lists, Gym TMs.
@@ -56,9 +57,11 @@ The teams, roles, models and a round's steps are in `agents/teams/README.md`. In
 
 - A round starts only on the owner's word, one team at a time.
 - Scripts before agents: the simulator, tests, story check and picture sheets cost nothing.
-- Leads read digests, never raw logs; pictures go to an inspector; players start from saved games.
+- Leads read digests, never raw logs; pictures go to an inspector; players start at the beginning of the game
+  (starting from a saved game is planned, not built).
 - Code is written by `coder` (Sonnet, high effort); `senior-coder` (Opus, medium effort) only for tickets marked
-  hard or a second try. Each coder gets one ticket and its own git worktree; at most three at once.
+  hard or a second try. Each coder gets one ticket and its own git worktree; at most three at once, and side by
+  side only when their tickets' paths do not overlap.
 - You review every change before it reaches `dev`, and you record each round's cost in
   `agents/results/rounds.md`.
 

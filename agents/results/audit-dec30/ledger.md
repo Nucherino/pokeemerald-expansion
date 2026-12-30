@@ -69,6 +69,10 @@ A game fix is allowed only as section 4, O14 says: a red check whose fault is in
 | O14 | A red baseline check with its fault in the game | "Best practice: fix before all else. A red check stops the line: I fix it at once as a ticketed bug fix with a test that fails without it, reviewed and QA'd, before any other merge. CLAUDE.md lets me fix bugs without asking; this would lift the freeze for that one fix." | any other change under `app/` |
 | O15 | How long check machines live | "Best for us: keep for the audit. The same 5 machines serve every gate run of this audit (each fetches the new commit and rebuilds), on 5 fixed branch names that are reused, and I archive them all when the audit ends. Less setup, fewer branches for you to delete." | |
 | O16 | How the spending approval is recorded | "Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed." | players, simulator, anything after Dec 31 19:00 UTC |
+| O17 | The four corrected sentences of `CLAUDE.md`, shown as old and new text (about 03:45 UTC) | "Commit as shown (Recommended)": "Heavily recommended. The four sentences exactly as in the preview. A reviewer and QA read the change before it lands on dev." | any other change to `CLAUDE.md` |
+| O18 | Phase 7, step 1: may one fresh cloud session start each seat once, ask it only which tools it is offered, save the answers on its own branch and end, once TLS-109 is reviewed and on the session's branch (estimated 1 to 3 million weighted tokens, about 15 minutes; players and the interviewer not started) | "Yes: every seat (Recommended)": "Heavily recommended, and what you chose earlier. Every seat of the table once, with its own model and effort (about 22 starts). Shows the tools and the model each seat really gets." | a second probe; a seat started with more than the one question; players, the interviewer |
+| O19 | Phase 7, step 2: may check machine 1 start when the split story check is built, reviewed, QA'd and on `dev`: one cloud session (Haiku, medium effort, scripts only) that builds the ROM and plays 4 of the 18 types as a queue job carrying the dated yes (about 30 to 40 minutes, estimated 0.1 to 0.3 million weighted tokens) | "Best for us: one, then five": "Machine 1 runs one part as the test. If its record passes and its ROM matches mine, I start the other four without asking again: 5 at most, script-only, until Dec 31 19:00 UTC, all archived when the audit ends. Estimated 0.5 to 1.5 million per gate run." | a sixth machine; a machine after Dec 31 19:00 UTC; a job that starts players or the simulator; the other four before machine 1's record passed with the same ROM |
+| O20 | Branch protection, which GitHub refused through this session: when will the owner set the ruleset by hand (target `master` and `dev`, "Restrict deletions" and "Block force pushes", no bypass) | "Best practice: now": "You set it now. I read the ruleset back through the API, record it as verified and close the ticket (TLS-118)." | closing TLS-118 before the ruleset has been read back |
 
 How O2, O10 and O12 fit together: the seat probe has its yes (O10). The first check machine is "one real pool
 machine with a test job", so it waits for the exact request of O12; after it has passed, the five check machines
@@ -92,7 +96,7 @@ Waits for an independent reviewer and for QA; neither is the builder (the orches
 |---|---|---|---|---|---|---|---|
 | P1 | The commit on `master` passes the nine checks that were skipped on Dec 30 | `pre_push.py --only NAME` for each, in a worktree at `d5928b57` | nine `passed` records | 7 passed so far (build, palettes, unit-tests, smoke, server, harness, double-ko); play-tools and story running | `agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4/` | NOT RUN (in progress) | not needed |
 | P2 | Frozen surfaces unchanged | section 3 | same fingerprints | same | section 3 | PASS | |
-| P3 | `master` and `dev` refuse a force-push and a deletion | `gh api` reads the rules | a rule on both | none: the session's GitHub access refuses to write rules (HTTP 403 from the proxy, twice) | section 9 | BLOCKED | O3; the owner sets it by hand |
+| P3 | `master` and `dev` refuse a force-push and a deletion | `gh api` reads the ruleset and the rules of each branch | a rule on both | the ruleset `ProtectionRules` (made by the owner by hand, 03:49 UTC): active; `master`, `dev` and the default branch; `deletion` and `non_fast_forward`; no bypass. Each branch lists both rules | `agents/results/audit-dec30/evidence/branch-ruleset.json` | PASS (the session's own two tries were refused, HTTP 403; QA reads it again before TLS-118 closes) | O3, O20 |
 
 ## 8. Budget
 
@@ -106,7 +110,7 @@ Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a ma
 
 | What | Why | What unblocks it |
 |---|---|---|
-| Branch protection (O3) | the session's GitHub access may not write branch rules | the owner: GitHub, Settings, Rules, Rulesets, New branch ruleset; target `master` and `dev`; tick "Restrict deletions" and "Block force pushes"; no bypass |
+| (none now) Branch protection (O3) was blocked from 03:20 to 03:49 UTC | the session's GitHub access may not write branch rules | done: the owner set the ruleset by hand (O20); read back at 03:52 UTC (P3) |
 
 ## 10. Log
 
@@ -120,3 +124,8 @@ Times are UTC, Dec 30.
 - 03:25: fifteen tickets filed (TLS-107 to TLS-119, DOC-007, DOC-008); the owner's yes recorded on each that needs one.
 - 03:28: three coders started, one ticket and one worktree each (TLS-107, TLS-108, TLS-109), each followed by a
   reviewer that did not build it; an independent reviewer and then QA started on the lock test's correction.
+- 03:31 to 03:36: eight auditors read the tooling at `d5928b57` and four verifiers tried to refute them: 61 verdicts
+  (45 confirmed, 15 partly, 1 refuted) and 9 faults the auditors had missed. Their results become `risks.md`,
+  `registry.md` and new proposed tickets.
+- 03:45: the owner answered four more questions (O17 to O20). `CLAUDE.md`'s four sentences changed (DOC-007).
+- 03:49: the owner set the branch ruleset by hand; 03:52: read back and stored (P3 passes; TLS-118 in review).
