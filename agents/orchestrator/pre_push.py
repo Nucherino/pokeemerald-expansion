@@ -95,6 +95,8 @@ DEFINES = ("command", "kind", "tier", "pass", "fail", "equal", "needs_rom")  # w
 RECORDS = "agents/results/checks"
 ZEROS = "0" * 40
 KEPT_LINES = 20
+INSTALL = "git config core.hooksPath .githooks"  # the line of agents/mcp/cloud_setup.sh too
+NO_HOOK = f"The hook is NOT installed in this checkout, so a push to dev or master from here is not checked. Install it: {INSTALL}"
 AGAIN = r"\.run-([2-9]|[1-9][0-9]+)"  # in a record's name, after one that the branch's history holds
 NO_RECORD = "no record"
 REDEFINED = ("this push takes it out of the table or changes what it runs, and the branch's table asks for it: "
@@ -107,6 +109,10 @@ class No(Exception):
 
 def git(*words: str, root: Path = REPO) -> subprocess.CompletedProcess:
     return subprocess.run(["git", "-C", str(root), *words], capture_output=True, text=True)
+
+
+def hooked() -> bool:
+    return git("config", "--get", "core.hooksPath").stdout.strip() == ".githooks"
 
 
 def routing(root: Path = REPO) -> dict:
@@ -694,6 +700,7 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--ref", default="refs/heads/dev")
     parser.add_argument("--remote", help="the remote's name, as the hook gets it (a push to master is read against its dev)")
     args = parser.parse_args(arguments)
+    a_run = not (args.gate or args.list or args.skip or args.approve)
     try:
         if (args.part is not None or args.without is not None) and (args.gate or args.list or args.skip or args.approve):
             raise No("--part and --without are for a run of the checks")
@@ -739,15 +746,17 @@ def main(arguments: list[str] | None = None) -> int:
                 print(f"{name} ({check['tier']}): {' '.join(check['command'])}\n    " + "\n    ".join(reasons[:4]) + (f"\n    and {len(reasons) - 4} more" if len(reasons) > 4 else ""))
             for name, (paths, why) in guarded(base, "HEAD", table, older).items():
                 print(f"guard {name}: a second party's word (--approve {name}): {why}\n    " + "\n    ".join(paths[:8]) + (f"\n    and {len(paths) - 8} more" if len(paths) > 8 else ""))
-            hook = git("config", "--get", "core.hooksPath").stdout.strip()
             print(f"{len(checks)} of {len(table['checks'])} checks for the change from {args.base if base else 'an unknown start'} to HEAD"
                   + (f"; {len(unknown)} paths no rule knows" if unknown else "")
-                  + f". The hook is {'installed' if hook == '.githooks' else 'NOT installed'} in this checkout (git config core.hooksPath .githooks).")
+                  + f". The hook is {'installed' if hooked() else 'NOT installed'} in this checkout ({INSTALL}).")
             return 0
         return run(base, args.only, part=args.part, without=args.without)
     except (No, conf.ConfError, OSError) as why:
         print(f"refused: {why}", file=sys.stderr)
         return 2
+    finally:  # a run's last line, whatever it came to; the exit code stays the run's
+        if a_run and not hooked():
+            print(NO_HOOK, flush=True)
 
 
 if __name__ == "__main__":

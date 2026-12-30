@@ -13,6 +13,8 @@ DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
 wait
 if [ -d pokeemerald-expansion ]; then
   cd pokeemerald-expansion
+  # The push hook: without it a push to dev or master is not checked (agents/orchestrator/pre_push.py)
+  git config core.hooksPath .githooks || true
   # mGBA and the gba server's Python packages, while the ROM builds
   (bash agents/mcp/setup.sh; uv run --quiet agents/mcp/mcp_server.py < /dev/null) &
   # Setup is cached only under 5 minutes; an unfinished build resumes with make

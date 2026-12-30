@@ -9,7 +9,8 @@ Run everything from the repository's root. Machines differ: the cloud container 
   (`agents/mcp/cloud_setup.sh` is a copy of it). No screen is needed: the emulator server starts a hidden display.
 - If the ROM or `agents/mcp/mgba/` is missing: `make -j4`, then `bash agents/mcp/setup.sh`.
 - The push hook, once per clone (its worktrees share the setting): `git config core.hooksPath .githooks` ("Which
-  checks for which change").
+  checks for which change"). `agents/mcp/cloud_setup.sh` runs it since TLS-116; the cloud environment's stored
+  script gets the line only when the owner approves that change there, and until then the two differ by it.
 - A new machine has no players' games: `uv run agents/players/backup.py restore`.
 - The base project's install guide: `docs/expansion/INSTALL.md`.
 
@@ -240,7 +241,8 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   party's word then as well.
 
 Install it once per clone: `git config core.hooksPath .githooks` (the setting is in the clone's own config, and its
-worktrees share it). This is a hook on the machine that pushes. It is not GitHub's branch protection: `git push
+worktrees share it). A run of the checks in a checkout without it says so in its last line, and so does `--list`;
+the exit code does not change. This is a hook on the machine that pushes. It is not GitHub's branch protection: `git push
 --no-verify`, a checkout without the hook, records written by hand to say all the right things, or a commit that
 changes the script or what it runs from (the hook runs the scripts of the checkout that pushes, so a changed script
 can stop asking for the guards too) get past it.

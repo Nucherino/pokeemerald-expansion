@@ -119,7 +119,8 @@ git config --get core.hooksPath
 .githooks
 ```
 
-Anything else, or nothing, means it is not. `--list` says the same in its last line.
+Anything else, or nothing, means it is not. `--list` says the same in its last line, and so does a run of the
+checks when it is not.
 
 ## Expected result
 

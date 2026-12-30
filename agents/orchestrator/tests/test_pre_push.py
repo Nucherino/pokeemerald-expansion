@@ -373,6 +373,30 @@ class Gate(unittest.TestCase):
         self.assertEqual(pushed.returncode, 0, pushed.stderr)
         self.assertEqual(self.on_dev(), records)
 
+    def test_a_checkout_without_the_hook_says_so_in_its_last_line(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        self.commit("a change to the game")
+        installed = self.tool()
+        self.assertEqual(installed.returncode, 0, installed.stdout + installed.stderr)
+        self.assertNotIn("NOT installed", installed.stdout + installed.stderr)
+        self.assertNotIn("NOT installed", self.tool("--list").stdout)
+        self.git("config", "--unset", "core.hooksPath")
+        passed = self.tool()
+        self.assertEqual((passed.returncode, passed.stdout.splitlines()[-1]), (0, pre_push.NO_HOOK), passed.stdout + passed.stderr)
+        self.assertIn(pre_push.INSTALL, pre_push.NO_HOOK)
+        listed = self.tool("--list")
+        self.assertEqual(listed.returncode, 0)
+        self.assertIn(f"The hook is NOT installed in this checkout ({pre_push.INSTALL}).", listed.stdout.splitlines()[-1])
+        self.write("src/units.says", "FAULT\n")
+        self.commit("a change that fails a check")
+        failed = self.tool()
+        self.assertEqual((failed.returncode, failed.stdout.splitlines()[-1]), (1, pre_push.NO_HOOK), failed.stdout + failed.stderr)
+        self.write("src/game.c", "not committed\n")
+        refused = subprocess.run([sys.executable, str(self.work / "agents/orchestrator/pre_push.py")], stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                 text=True, env=self.env, timeout=120)
+        self.assertEqual((refused.returncode, refused.stdout.splitlines()[-1]), (2, pre_push.NO_HOOK), refused.stdout)
+        self.assertIn("refused: commit first", refused.stdout)
+
     def test_a_failed_check_stops_the_run_and_the_push(self) -> None:
         self.write("src/units.says", "units ok\nFAULT: but one thing\n")  # units still prints its pass line; lint prints its own
         self.write("src/lint.says", "lint: 0 faults\nFAULT: a line no passing run prints\n")
@@ -1263,6 +1287,16 @@ class Gate(unittest.TestCase):
         self.assertEqual(sorted(Path(path).name for path in written), ["lint.json"])  # the run of every check stops at the build
         self.assertEqual({path: self.stored()[path] for path in before}, before)
         self.unchanged_evidence()
+
+
+class Setup(unittest.TestCase):
+    def test_a_new_machines_setup_installs_the_hook_before_the_build(self) -> None:
+        script = REPO / "agents/mcp/cloud_setup.sh"
+        self.assertEqual(subprocess.run(["sh", "-n", str(script)]).returncode, 0)
+        lines = [line.strip() for line in script.read_text().splitlines()]
+        install = lines.index(f"{pre_push.INSTALL} || true")  # `|| true`: a folder that is no checkout does not stop the setup
+        self.assertLess(lines.index("cd pokeemerald-expansion"), install)
+        self.assertLess(install, next(at for at, line in enumerate(lines) if line.startswith("timeout") and "make" in line))
 
 
 class Hook(unittest.TestCase):
