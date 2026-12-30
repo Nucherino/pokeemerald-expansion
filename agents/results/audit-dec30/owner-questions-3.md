@@ -83,6 +83,19 @@ line would count as the review and as QA. It has not happened: the orchestrator 
 - B (best fit): one small refusal: a ticket's builder or reviewer may not be the seat `qa-release`.
 - C: no change; it stays the orchestrator's duty.
 
+**40. A second try on a cloud machine for jobs that are not players (found while building TLS-198).** Your answer to
+point 31 took the automatic second try from the two kinds of players job. Nine other kinds of job still say one
+second try: the build, the unit tests, the smoke check, the play checks, the story check, the fleet's own check, the
+script checks, the picture sheets and the simulator's job. On this machine a second try costs nothing. On a cloud
+machine each try is one more caretaker session, about 0.2 million tokens as measured for the five check machines.
+The parts of a check that ran on those machines already say no second try.
+- A (usual practice): no automatic second try for any job on a cloud machine: a failed job comes back to the
+  orchestrator, who looks and orders it again.
+- B (best fit): the second try stays for the script-only checks your spending approval covers (a machine that drops
+  out should not stop a landing, and each try is small and inside the approval's five machines and end day); none
+  for the simulator's kind, whose every job needs your dated yes.
+- C: no change.
+
 ## 2. Rules for paid player jobs
 
 None of these starts a player. Each changes what a paid job may ask for, so each waits for you. All would be built
