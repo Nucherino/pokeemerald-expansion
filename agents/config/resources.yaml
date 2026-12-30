@@ -66,6 +66,7 @@ groups:
 # commit: `any` lets a pool machine run the kind on a commit that `dev` does not hold yet (the checks on the way to
 # `dev`); `on dev` runs it only on a commit that `dev` holds (what makes results for a round). A kind without the
 # setting is read as `on dev`.
+# reads: `everything` compares every tracked file with the job's commit, not only run_job.py's SOURCES; no other word runs.
 job_kinds:
   unit-tests:
     priority: blocking-test
@@ -216,6 +217,7 @@ job_kinds:
     retries: 1
     needs_model: false
     commit: any
+    reads: everything
     commands:
       - start: [python3, tests/tools_check.py]
         rest: ""

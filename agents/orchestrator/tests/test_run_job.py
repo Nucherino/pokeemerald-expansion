@@ -1,7 +1,7 @@
-"""agents/orchestrator/run_job.py on a pool machine: what `dev` alone decides, a second run of a job that runs,
-and a last event the queue does not take. A made-up `dev` on a made-up origin, two made-up checkouts (the
-orchestrator's `desk`, which pushes `dev`, and the machine's `work`, which stays on the job's commit), and
-stand-in tools. Nothing is fetched from GitHub and nothing paid is started.
+"""agents/orchestrator/run_job.py on a pool machine: what `dev` alone decides, what a kind that reads everything is
+compared in, a second run of a job that runs, and a last event the queue does not take. A made-up `dev` on a made-up
+origin, two made-up checkouts (the orchestrator's `desk`, which pushes `dev`, and the machine's `work`, which stays
+on the job's commit), and stand-in tools. Nothing is fetched from GitHub and nothing paid is started.
 
     python3 -m unittest agents/orchestrator/tests/test_run_job.py
 """
@@ -338,6 +338,119 @@ class ReviewedCommit(Made):
         said = {name: kind.get("commit") for name, kind in kinds.items()}
         checks = {"unit-tests", "story-check", "play-checks", "smoke", "build", "script-check", "gate-part"}
         self.assertEqual(said, {name: "any" if name in checks else "on dev" for name in kinds})
+
+
+# one file in each place that a script-check reads and SOURCES leaves out
+READ_PLACES = {"a document": "docs/x.md", "a document at the root": "CLAUDE.md", "the settings for Claude": ".claude/settings.json",
+               "a ticket": "agents/tickets/open/X.md", "a stored result": "agents/results/x.md", "a saved run": "agents/saved_runs/run/notes.md",
+               "a generated page": "docs/ops/reference/x.md", "a workflow": ".github/workflows/x.yml"}
+ROUND_RECORD = "agents/results/rounds/r1/jobs/earlier/record-try1.json"
+RUN_RECORD = "agents/runs/jobs/earlier/record-try1.json"
+
+
+class ReadsEverything(Made):
+    """A pool machine: a kind that says `reads: everything` runs only where the whole checkout is the job's commit's."""
+
+    def made(self, resources: str, *held: str) -> None:
+        """The job's commit, which also holds the files `held`."""
+        self.game(resources)
+        if held:
+            for path in held:
+                self.write(self.desk, path, "of the job's commit\n")
+            self.git(self.desk, "add", "-f", *held)  # agents/runs/ is ignored
+            self.commit = self.push("files the job's commit holds")
+            self.git(self.work, "pull", "-q")
+
+    def ahead(self, *changed: str, gone: str = "") -> None:
+        """The machine's branch, one commit ahead of the job's commit: these files written, that one deleted."""
+        self.git(self.work, "checkout", "-q", "-f", "-B", "slot", self.commit)
+        self.git(self.work, "clean", "-q", "-f", "-d")
+        for path in changed:
+            self.write(self.work, path, "of the machine's branch\n")
+            self.git(self.work, "add", "-f", path)
+        if gone:
+            self.git(self.work, "rm", "-q", gone)
+        self.git(self.work, "commit", "-q", "-m", "ahead of the job's commit")
+
+    def refused(self, why: str, name: str = "tools") -> None:
+        done = self.run_job(name, "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+        self.assertIn(f"job '{name}' does not run: {why}", done.stderr)
+        self.assertFalse((self.work / "agents/runs/ran.txt").exists())
+        self.assertFalse((self.work / f"agents/runs/jobs/{name}").exists())
+
+    def differs(self, path: str) -> str:
+        return f"the sources here are not those of the job's commit {self.commit[:10]} ({path})"
+
+    def test_a_branch_ahead_only_where_a_script_check_reads_is_refused(self) -> None:
+        self.made(settings())
+        self.assign(self.job())
+        for place, path in READ_PLACES.items():
+            with self.subTest(place):
+                self.ahead(path, "zzz.txt")  # the line names the first of the two
+                self.refused(self.differs(path))
+
+    def test_a_job_that_runs_here_is_compared_the_same_way(self) -> None:
+        self.made(settings())
+        self.ahead("docs/x.md")
+        self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(where="here", state="waiting", slot=None)]}))
+        done = self.run_job("tools", "--here")
+        self.assertEqual((done.returncode, done.stdout), (3, ""), done.stderr)
+        self.assertIn(self.differs("docs/x.md"), done.stderr)
+
+    def test_in_the_record_folders_only_a_file_that_the_job_s_commit_lacks_passes(self) -> None:
+        held = ["agents/results/rounds/r0/jobs/old/record-try1.json", "agents/runs/jobs/old/record-try1.json"]
+        self.made(settings(), *held)
+        self.assign(self.job())
+        for path in held:
+            with self.subTest(f"changed: {path}"):
+                self.ahead(path)
+                self.refused(self.differs(path))
+            with self.subTest(f"deleted: {path}"):
+                self.ahead(gone=path)
+                self.refused(self.differs(path))
+        for path in ("agents/results/rounds/r1/x.csv", "agents/results/rounds/jobs/x.json", "agents/runs/x.txt"):
+            with self.subTest(f"added beside them: {path}"):
+                self.ahead(path)
+                self.refused(self.differs(path))
+        # added records of two rounds and without one, and the two lists that change while jobs run
+        self.ahead(ROUND_RECORD, "agents/results/rounds/r2/jobs/other/record-try1.json", RUN_RECORD, QUEUE, "agents/orchestrator/authorized_jobs.json")
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(json.loads(self.files("tools")["record-try1.json"])["commit"], self.commit)
+
+    def test_anything_not_committed_is_refused_wherever_it_is(self) -> None:
+        self.made(settings(), "docs/held.md")
+        self.assign(self.job())
+        for path, staged in (("docs/held.md", False), ("notes.txt", False), ("docs/new/page.md", False), (ROUND_RECORD, False), (ROUND_RECORD, True)):
+            with self.subTest(path=path, staged=staged):
+                self.git(self.work, "reset", "-q", "--hard")
+                self.git(self.work, "clean", "-q", "-f", "-d")
+                self.write(self.work, path, "not committed\n")
+                if staged:
+                    self.git(self.work, "add", path)
+                self.refused(f"the sources here have changes that are not committed ({path})")
+
+    def test_the_same_branch_runs_a_job_of_a_kind_without_the_setting(self) -> None:
+        self.made(settings(APPROVED.replace("[script-check]", "[script-check, made-up]"), MADE_UP))
+        self.assign(self.job(), self.job("game", kind="made-up", command=["python3", "tests/made_up.py"]))
+        self.ahead("docs/x.md")
+        self.write(self.work, "notes.txt", "new and not committed")
+        done = self.run_job("game", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        (self.work / "notes.txt").unlink()
+        self.refused(self.differs("docs/x.md"))
+
+    def test_a_word_other_than_everything_runs_nothing(self) -> None:
+        self.made(settings())
+        self.assign(self.job())  # the checkout is the job's commit: only the word on `dev` stands in the way
+        for word, said in ((" something-else", "'something-else'"), (" [everything]", "['everything']"), ("", "None"), (" false", "False")):
+            with self.subTest(word):
+                text, found = re.subn(r"(?m)^    reads: everything$", f"    reads:{word}", settings())
+                self.assertEqual(found, 1)
+                self.write(self.desk, RESOURCES, text)
+                self.push(f"reads is {said}")
+                self.refused(f"its kind's setting `reads` is {said}, and only `everything` is defined")
 
 
 class SecondRun(Made):

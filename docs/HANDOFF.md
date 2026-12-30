@@ -154,8 +154,9 @@ started.**
   TLS-137's new setting of each kind (`commit:`) must be on `dev` one landing before the rule in `run_job.py`
   that reads it, or that landing's story check runs on this machine: the third landing brings both at once,
   so its story check runs here, and the landings after it can use the machines. No job of the kind
-  `script-check` goes to
-  a pool slot before TLS-186 is complete (its record could name a commit whose files were not read). And
+  `script-check` goes to a pool slot before TLS-186's setting `reads: everything` is on `dev` (a slot reads
+  the kinds from `dev`; without it the job's record could name a commit whose files were not read), and then
+  only to a slot whose branch holds no earlier job's committed output outside the two record folders. And
   TLS-141 lands only after TLS-189.
 - **What it has cost.** 218.9 million weighted tokens at 13:16 UTC, each message counted once (the ledger,
   section 8: the orchestrator 79.2 million, 330 agents 137.1 million, the probe's session 1.6 million, the five

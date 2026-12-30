@@ -24,6 +24,8 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
 - the folders a game is made of, played with and checked with (SOURCES) are in this checkout exactly those of the
   job's commit, with nothing changed and nothing new in them, and the built ROM has the job's sha1; a file of the
   stored results that the command names (a simulator job's levels, shapes or options) is the commit's as well;
+- for a kind of job that says `reads: everything` in `job_kinds`, every tracked file is the job's commit's and nothing
+  in the whole checkout is changed or new (whole_checkout says what is left out); another word there runs nothing;
 - this try of the job has no record here yet;
 - no run of the job is already under way on this machine. Such a second run writes nothing in the job's folder.
 
@@ -49,6 +51,7 @@ import contextlib
 import fcntl
 import hashlib
 import json
+import re
 import subprocess
 import sys
 import threading
@@ -67,6 +70,7 @@ DEVS = ("spending", "pool", "job_kinds", "retired_profiles")  # the sections of 
 SOURCES = ["Makefile", "app", "tests", "agents/mcp", "agents/players", "agents/sim", "agents/config", "agents/orchestrator",
            "agents/tickets/ticket.py",  # every folder and file a job's command can run or read as a setting
            f":(exclude){QUEUE}", f":(exclude){job_auth.FILE}"]  # the two lists change while jobs run; they are read, not run
+RECORDS = re.compile(r"agents/(results/rounds/[^/]+/jobs|runs/jobs)/")  # where folder_of() puts a job's record
 STILL_RUNNING_SECONDS = 60
 REFUSED = 3
 STATES = {0: "done", locks.LOCK_TIMEOUT: "lock-timeout", locks.TIMED_OUT: "timed-out"}
@@ -107,10 +111,30 @@ def on_dev() -> tuple[dict, dict]:
     return data, {**{name: settings.get(name) for name in DEVS}, "retired_profiles": retired}
 
 
-def this_checkout(job: dict) -> None:
+def whole_checkout(commit: str, reads) -> None:
+    """For a kind of job with the setting `reads`: No, unless every tracked file of the last commit here is as the job's
+    commit has it and nothing is changed or new. Left out: the queue, the list of authorized jobs, and in the record
+    folders the committed files that the job's commit does not have (the records of earlier jobs on this branch)."""
+    if reads != "everything":
+        raise No(f"its kind's setting `reads` is {reads!r}, and only `everything` is defined")
+    paths = [".", f":(exclude){QUEUE}", f":(exclude){job_auth.FILE}"]
+    differ = job_auth.git("diff", "--name-status", "--no-renames", commit, "HEAD", "--", *paths)
+    first = next((path for how, path in (line.split("\t", 1) for line in differ.stdout.splitlines())
+                  if how != "A" or not RECORDS.match(path)), None)
+    if differ.returncode or first:
+        raise No(f"the sources here are not those of the job's commit {commit[:10]} ({first or 'git diff failed'})")
+    changed = job_auth.git("status", "--porcelain", "--untracked-files=all", "--", *paths)
+    if changed.returncode or changed.stdout.strip():
+        first = changed.stdout.splitlines()[0][3:] if changed.stdout.strip() else "git status failed"
+        raise No(f"the sources here have changes that are not committed ({first})")
+
+
+def this_checkout(job: dict, kind: dict) -> None:
     commit = job["commit"]
     if job_auth.git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
         raise No(f"this checkout does not have the job's commit {commit[:10]}")
+    if "reads" in kind:  # more than the comparison of SOURCES below, which every kind still passes
+        whole_checkout(commit, kind["reads"])
     if job_auth.git("diff", "--quiet", commit, "HEAD", "--", *SOURCES).returncode:
         raise No(f"the sources here are not those of the job's commit {commit[:10]}")
     changed = job_auth.git("status", "--porcelain", "--untracked-files=normal", "--", *SOURCES)
@@ -156,7 +180,7 @@ def checked(queue: scheduler.Queue, job_id: str, slot: int | None, now: str) -> 
         raise No(queue.held(job, now))
     if not job["command"]:
         raise No("it is a session's own work and has no command to run")
-    this_checkout(job)
+    this_checkout(job, queue.kind(job))
     return job
 
 

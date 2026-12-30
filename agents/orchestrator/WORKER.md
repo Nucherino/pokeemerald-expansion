@@ -41,14 +41,24 @@ does when its command is cut off there is not written here yet. Until it is, no 
    `bash agents/mcp/setup.sh` if `agents/mcp/mgba/` is missing. Change nothing else. `run_job.py` makes the rest
    of the check (step 3), and it refuses what does not fit the job. Its function `this_checkout` in
    `agents/orchestrator/run_job.py` compares, between the job's commit and this checkout's last commit (HEAD),
-   the folders and files that the job's command can run or read, as its list `SOURCES` names them. It leaves out
-   the queue's file and the list of authorized jobs, which change while jobs run. It also refuses a checkout
-   that lacks the job's commit, one where something in those folders is changed and not committed or new, and
-   one whose ROM is not the job's ROM. So a branch that is ahead of the job's commit only in what this
-   comparison leaves out, such as a record under agents/results/, a ticket's file under agents/tickets/open/ or
-   a document under docs/, passes this comparison; the line still makes its other checks. A change in a folder it
-   compares does not pass, a document in one included, this brief among them: the line answers `does not run`
-   with its reason. A stored result that the command names is compared as well.
+   the folders and files that the list `SOURCES` names, what a job that plays the game runs or reads. For a kind
+   of job whose settings on `dev` say `reads: everything` (`script-check`) it compares every tracked file instead.
+   Both leave out the queue's file and the list of authorized jobs, which change while jobs run. It also refuses
+   a checkout that lacks the job's commit, one where something that it compares is changed and not committed or
+   new, and one whose ROM is not the job's ROM.
+   - A kind without that setting: a branch that is ahead of the job's commit only in what `SOURCES` leaves out,
+     such as a record under agents/results/, a ticket's file under agents/tickets/open/ or a document under docs/,
+     passes this comparison; the line still makes its other checks. A change in a folder it compares does not
+     pass, a document in one included, this brief among them.
+   - A kind with `reads: everything`: a branch that is ahead of the job's commit in any tracked file does not
+     pass, and the line names the first one; nor does anything in the whole checkout that is changed and not
+     committed, or new and not ignored by git. The one exception: a committed file under
+     `agents/results/rounds/ROUND/jobs/` or `agents/runs/jobs/` that the job's commit does not have, such as the
+     record of an earlier job on NAME, passes; one there that the job's commit has, changed or deleted, does not.
+     So NAME does not pass for such a job while it holds what an earlier job's tool committed elsewhere.
+
+   In each case the line answers `does not run` with its reason. A stored result that the command names is
+   compared as well.
 3. **Run the line** exactly as given, alone, in a background command with the longest timeout allowed. It reads the
    queue as `dev` has it on GitHub, checks the job (assigned to this slot, approved where it needs approval, a
    command its kind may run, a commit that `dev` holds unless its kind says `commit: any`, this commit, this ROM),

@@ -561,7 +561,8 @@ What one machine may run at once, what the eighteen cloud slots are for, and how
 simulator work (not allowed yet: no list of such work is approved, and the spending approval does not cover it),
 four emulators a machine,
 and for each kind of job its emulators, its groups of run folders, its minutes, its retries, the commands it may
-run and the commit a slot may run it on. The scripts keep to all of those but `cores`, which is a note for whoever
+run, the commit a slot may run it on and, with `reads: everything`, that the checkout must be the job's commit in
+every tracked file. The scripts keep to all of those but `cores`, which is a note for whoever
 plans. The file starts nothing.
 
 | Command | What it does |
@@ -676,6 +677,19 @@ plans. The file starts nothing.
   run a job yet, and no players job has been run this way: a full game lasts longer than the two hours a cloud
   session's background command may last, and how a machine keeps `run_job.py` alive that long is not settled. That
   is the validation round's first step.
+  - "Of another commit" means that the folders and files of `run_job.py`'s list `SOURCES` differ from the job's
+    commit or hold something changed or new (not a file git ignores), or that a stored result which the command
+    names is not the commit's. For a kind that says `reads: everything` (`script-check`) every tracked file must
+    be the commit's, and nothing in the whole checkout may be changed or new; any other word for `reads` runs
+    nothing. Not counted: the queue's file, the list of authorized jobs, and committed files under
+    `agents/results/rounds/ROUND/jobs/` or `agents/runs/jobs/` that the job's commit does not have, whatever they
+    hold (the records of earlier jobs are such files).
+  - What is left open with `reads: everything`: a file hidden by the checkout's own exclude list
+    (`.git/info/exclude`) or an edit marked assume-unchanged is not seen, as the comparison of `SOURCES` never saw
+    it. A slot's branch that holds an earlier job's committed output outside those two folders (a check's record,
+    a saved run, a result table), which the job's commit lacks, is refused, so such a job needs a slot whose
+    branch holds none. On a slot the rule holds only once `reads: everything` is on `dev`, and for a job whose
+    commit has a `run_job.py` that reads it.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
   writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
   this checkout's commit and ROM, checked as the play line will check it. It refuses unless the recorded
