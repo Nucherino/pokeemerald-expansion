@@ -3,7 +3,7 @@ id: TLS-217
 team: tools
 owner_team: engineering
 title: A ticket's builder or reviewer may not be the QA seat
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 19:
 evidence: the ledger of the audit, section 4, row O41 (the owner, Dec 30 19:31 UTC); `agents/tickets/ticket.py`: `QA = "qa-release"` is the one name whose `ready` closes a ticket (TLS-172), `set ID assignee NAME` and `set ID reviewer NAME` take that name like any other, and the tool refuses a reviewer who is the builder but not a builder or reviewer who is the QA seat; TLS-172's Log (QA's note that the tool does not check that QA is a third agent)
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md, agents/orchestrator/reference.py, docs/ops/reference/ticket-states.md, docs/ops/how-to/06-assign-qa.md
-assignee: -
+assignee: coder-183
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -50,3 +50,5 @@ It adds a refusal to the ticket tool: the owner's yes.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aq.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: small refusal. One small refusal: a ticket's builder or reviewer may not be the QA seat. [The option the owner chose, as it was put to them on Dec 30; answered at 19:31 UTC.]"
 - 2026-12-30, orchestrator: proposed to approved. the owner's words of Dec 30 are recorded on it
+- 2026-12-30, the orchestrator: assignee set to 'coder-183' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing. a third builder beside TLS-131 and TLS-213: its paths share no file with theirs; TLS-180, which changed the same script, is merged and in review
