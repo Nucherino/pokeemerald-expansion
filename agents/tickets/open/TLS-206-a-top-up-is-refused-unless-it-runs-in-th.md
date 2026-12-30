@@ -3,7 +3,7 @@ id: TLS-206
 team: tools
 owner_team: engineering
 title: A top-up is refused unless it runs in the simulator's controlled mode
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -84,3 +84,5 @@ may not have left.
 - 2026-12-30, orchestrator: The three lines above are the agents' own, about this ticket's DOCUMENTS (the code was accepted at 04b18526, above): the writer of the batch's documents (its sentence on this ticket; its commit f6d0dbfc on the integration branch), the reviewer (accept) and its second look after another ticket's fix (accept at 57b0066f). MERGED onto the audit's branch as ONE commit, edb1a389 (19:15 UTC, the code and its documents). Each of the three files is the same as on the reviewed branch at 57b0066f; the quick checks on the merged state are clean.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: The tests on the merged state, run by the orchestrator in a checkout of its own at `6323d3d5` (the three merges of 19:15 UTC together; no emulator played, load 1.8): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_sim_jobs test_run_job test_routing test_pre_push test_reference`, 19:15:45 to 19:20:43 UTC: "Ran 323 tests in 297.939s", "OK". Before it, in the main checkout: `reference.py --check` 0 differ, the documents' check clean, the settings check four lines of 0 faults, the ticket check 0 faults, the evidence check 0 changed or missing.
+- 2026-12-30, orchestrator: testing to review.

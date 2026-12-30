@@ -3,7 +3,7 @@ id: TLS-127
 team: tools
 owner_team: engineering
 title: The locks do not take a stranger for a job's program, and end every program of a job
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings lk-1 and lk-6 (confirmed by a probe each); the review of the lock test of Dec 30 (a launcher that puts its program in the background and returns at once)
 depends_on: -
 paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+assignee: senior-coder-2
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -64,3 +64,5 @@ however fast its launcher returns.
 - 2026-12-30, orchestrator: From the builders and reviewers of TLS-171 and TLS-137 (Dec 30): a fourth test fails under this machine's load and is not caused by their changes (`locks.py` untouched): `test_locks.py`, `Taking.test_what_a_killed_run_left_behind_is_stopped_after_its_limit_by_the_next_job`, with `LockTimeout not raised`. One reviewer saw it fail once when run alone (0.074 s) and pass on the next run alone (0.432 s); a fixer saw it pass six times alone. It belongs to this ticket.
 - 2026-12-30, orchestrator: From the second look at TLS-173 (Dec 30, at `0be16297`), for this ticket's builder, the next on `agents/orchestrator/locks.py`: if the holders file is damaged before `bind` reads it, `run` ends in a traceback after its `finally` block stops the command, because the `try` around `bind` catches subprocess.TimeoutExpired, Stopped and OSError only, not LocksDamaged (read from the code, not reproduced). Say whether this ticket's change covers it: one line that says what happened and the command's own exit code, with a test; or name it as left.
 - 2026-12-30, orchestrator: From the build and the review of TLS-149 (Dec 30, at `7ad20e9a`; read from the code, not tried), for this ticket's builder: in `agents/orchestrator/locks.py`, `run()`, an OSError while the locks are freed (a full disk) escapes after the command ran, and `run_job.py` then prints 'does not run' for a job that did run. Only `LocksDamaged` is caught around the release. The line a caller gets must say that the command ran. A test that fails without it.
+- 2026-12-30, orchestrator: assignee set to 'senior-coder-2' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

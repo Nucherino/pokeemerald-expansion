@@ -3,7 +3,7 @@ id: TLS-199
 team: tools
 owner_team: engineering
 title: The guard over the build files names the make files the build includes and runs in other folders
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -71,3 +71,5 @@ does. No check is asked for fewer files and no guard is narrowed.
 - 2026-12-30, orchestrator: The three lines above are the agents' own, about this ticket's DOCUMENTS (the code was accepted at 225800e0, above): the writer of the batch's documents (its sentence on this ticket; its commit 443a26d1 on the integration branch), the reviewer (accept) and its second look after another ticket's fix (accept at 57b0066f). The opening text of pre_push.py still lists the guard's files as they were: TLS-207's builder puts it right (its Log). MERGED onto the audit's branch as ONE commit, 6323d3d5 (19:15 UTC, the code, the generated page and its documents). Each of the four files is the same as on the reviewed branch at 57b0066f; `reference.py --check`: 0 differ; the quick checks on the merged state are clean.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: The tests on the merged state, run by the orchestrator in a checkout of its own at `6323d3d5` (the three merges of 19:15 UTC together; no emulator played, load 1.8): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_sim_jobs test_run_job test_routing test_pre_push test_reference`, 19:15:45 to 19:20:43 UTC: "Ran 323 tests in 297.939s", "OK". Before it, in the main checkout: `reference.py --check` 0 differ, the documents' check clean, the settings check four lines of 0 faults, the ticket check 0 faults, the evidence check 0 changed or missing.
+- 2026-12-30, orchestrator: testing to review.

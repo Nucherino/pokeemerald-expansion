@@ -3,7 +3,7 @@ id: TLS-143
 team: tools
 owner_team: engineering
 title: A result file that is not the machine's is a fault of the round
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: what QA of the second batch found
 evidence: TLS-111's Log (the reviewer's note and QA's finding of Dec 30: with a differing local result file as the only problem, the round read "complete: yes", `faults: []`, and `--check` ended with 0)
 depends_on: TLS-113, TLS-121
-paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/run_job.py, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py
+assignee: coder-136
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -61,3 +61,7 @@ the manifest's `faults` every time the round is collected, with or without `--fr
 - 2026-12-30, orchestrator: Three points for this ticket's builder, from QA of TLS-149 (batch G, Dec 30), all in `run_job.py`; at assignment the paths gain `agents/orchestrator/tests/test_run_job.py`. (1) SHOULD-FIX: when `locks.run` returns without having started the command (the locks were not had in time; by reading also its exit 2 cases) and the record cannot be written, the line says "job 'X' ran (lock-timeout, exit code 74), but its record ... could not be written" and exits 1. The command did not run: the line must say so. QA's case: another process holds the group, `wait_minutes` 0.01, the record's path is a link to nothing. (2) A tree's id, a file's id or a tag of a tree is refused as 'this checkout does not have the job's commit', not with the line TLS-149 added for an id that is no commit. (3) With a record that cannot be written, the same line run again runs the command again (old and new scripts alike; a dangling link at `record-try1.json`, run twice, ran the command twice). Judge whether the runner can find that out BEFORE the command starts (for example by writing the record's file first), so that a job whose record cannot be kept does not run at all; if that changes more than this ticket should, say so and leave it as a finding.
 - 2026-12-30, orchestrator: For its builder, from the writing of DOC-031 (Dec 30, tried in made-up repositories): the text of `whole_checkout` in run_job.py names what a `reads: everything` comparison leaves out (the queue, the list of authorized jobs, record files) but not what it does not see: a new file that git ignores (a `.gitignore`, `.git/info/exclude`, `core.excludesFile`), a new empty folder, and a changed mode where `core.fileMode` is false. docs/WORKFLOWS.md says it since DOC-031; the script's own text should not say less. And see TLS-206's Log for the sentence 'its readers count such a fight once'.
 - 2026-12-30, orchestrator: From QA of TLS-203 (Dec 30, 19:13 UTC), for this ticket's builder, whose paths hold run_job.py: (1) the opening text says of a played-mode top-up that 'a later try of it is refused'; that holds only while the earlier try's settings file is still there (in a fresh checkout the later try ran); TLS-206 refuses such a top-up altogether, so read the sentence again once TLS-206 is merged; (2) in `put_earlier`, where the second of two writes fails, the settings file is already written and the job is refused; a later try accepts that file, so it does no harm, but 'before anything is written' is not exact for that case.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py' (it was 'agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/run_job.py, agents/orchestrator/tests/test_scheduler.py').
+- 2026-12-30, orchestrator: At assignment (Dec 30, 19:26 UTC) the paths are: aggregate.py, test_aggregate.py, run_job.py and test_run_job.py. test_scheduler.py is taken out: the tests of run_job.py live in test_run_job.py since TLS-203, and TLS-127's builder changes test_scheduler.py at the same time. The builder's notes gain a point 8 (the three text points of the last lines above, in run_job.py) and the round stored today (`audit-dec30-sim`), whose `--check` must print what it prints today, as r4's.
+- 2026-12-30, orchestrator: assignee set to 'coder-136' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

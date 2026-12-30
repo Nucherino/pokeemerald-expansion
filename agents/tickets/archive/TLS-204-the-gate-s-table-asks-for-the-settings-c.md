@@ -3,7 +3,7 @@ id: TLS-204
 team: tools
 owner_team: engineering
 title: The gate's table asks for the settings check for a `.claude` folder written in any case
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -52,6 +52,7 @@ test's list of what the settings check reads is the check's own, so that a later
 - `python3 agents/orchestrator/reference.py --check`: 0 differ.
 
 ## Decided
+2026-12-30: complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit
 
 
 ## Log
@@ -73,3 +74,6 @@ test's list of what the settings check reads is the check's own, so that a later
 - 2026-12-30, qa-release: verdict ready for commit ec07588b2312fe181e1c6c413d3648307c3638d1: QA of TLS-204 at 3651860c: ready; no path asks for fewer checks or guards (33,663 tracked, 519 made-up); the only checks added are the settings check; its 3 new tests fail on the old table; no must-fix.
 - 2026-12-30, orchestrator: The line above is QA's own (the QA seat; an agent that built and reviewed none of this batch, in a checkout of its own at `ec07588b`): ready, no must-fix, no should-fix; it tried 33,663 tracked and 519 made-up paths and found none that asks for fewer checks or guards. Closed on QA's word.
 - 2026-12-30, orchestrator: The orchestrator's line above ends "Closed on QA's word", and that is not so yet: the ticket tool refused the closing (19:13 UTC), rightly. The merge of TLS-185 changed all three files under this ticket's paths after its reviewer's verdict, and the orchestrator had asked the merge reviewer of this batch for TLS-203 and DOC-031 only: a slip of the orchestrator's, found by the tool. A reviewer that built none of the batch reads this ticket at `ec07588b` now; it closes on that word and QA's.
+- 2026-12-30, code-reviewer: verdict accept for commit ec07588b2312fe181e1c6c413d3648307c3638d1: Merge review of TLS-204 at ec07588b: accept. Only TLS-185 changed its files (guard approvals); the .claude and no-dot rules hold, 135 tests OK, reference 0 differ, none of 33,659 tracked files asks for less than at 3651860c.
+- 2026-12-30, orchestrator: The line above is a reviewer's own (the code-reviewer seat; an agent that built none of this batch; 77,747 tokens for this ticket and DOC-030): the merge review at the batch's tip, which the ticket tool asked for (the line of 19:14 above). Two notes, neither new with the later merge: a script named `agents/results/.x` asks for no settings check (the known gap of TLS-185's Log), and one of the made-up paths of the ticket's test asked for the settings check before the change too. With QA's `ready` at the same commit: closed.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit

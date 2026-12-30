@@ -3,7 +3,7 @@ id: TLS-205
 team: tools
 owner_team: engineering
 title: The spending approval covers the one kind of simulator job the owner approved
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -87,3 +87,5 @@ else of the approval changes, and every simulator job still needs the owner's da
 - 2026-12-30, orchestrator: The four lines above are the agents' own, about this ticket's DOCUMENTS (the code was accepted at 0ea32f6f, above): the writer of the batch's documents (its sentence on this ticket, from its report; its commit 9b949b00 on the integration branch), the reviewer (accept, with two should-fix sentences of the diagram page), a second writer that put both right (57b0066f) and the reviewer's second look (accept). The four agents of the pass used 428,619 tokens for the three tickets together. The writer also corrected the command of guide 14, which is not among this ticket's paths; the reviewer read it with the rest. Left for the last documents pass (DOC-018's Log): the diagram's sentence on what the approval covers does not repeat that each simulator job needs its own dated yes. MERGED onto the audit's branch as ONE commit, 16d7b2d7 (19:15 UTC, the code and its documents), only now that the one approved simulator job's run on this machine has passed (18:45 UTC) and an agent of the QA seat that ran nothing of it found the run ready (the ledger, section 9a). Each of the nine files is the same as on the reviewed branch at 57b0066f; on the merged state the reference pages, the documents' check, the settings check (four lines, 0 faults), the ticket check and the evidence check are clean.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: The tests on the merged state, run by the orchestrator in a checkout of its own at `6323d3d5` (the three merges of 19:15 UTC together; no emulator played, load 1.8): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_sim_jobs test_run_job test_routing test_pre_push test_reference`, 19:15:45 to 19:20:43 UTC: "Ran 323 tests in 297.939s", "OK". Before it, in the main checkout: `reference.py --check` 0 differ, the documents' check clean, the settings check four lines of 0 faults, the ticket check 0 faults, the evidence check 0 changed or missing.
+- 2026-12-30, orchestrator: testing to review.

@@ -3,7 +3,7 @@ id: DOC-030
 team: docs
 owner_team: documentation
 title: The check machine's brief and the landing's steps, after the first run on real machines
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -58,6 +58,7 @@ four things again.
   `python3 -m unittest agents/orchestrator/tests/test_gate_parts.py` passes unchanged.
 
 ## Decided
+2026-12-30: complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit
 
 
 ## Log
@@ -76,3 +77,6 @@ four things again.
 - 2026-12-30, the orchestrator: testing to review.
 - 2026-12-30, qa-release: verdict ready for commit ec07588b2312fe181e1c6c413d3648307c3638d1: QA of DOC-030 at b86a0cb4: ready; every path of CHECKER.md ends in step 8 and 9, no message; landing sentences and both git commands hold; test_gate_parts 15 OK. Follow-up: calibration/MACHINE.md and HANDOFF still ask for messages.
 - 2026-12-30, orchestrator: The line above is QA's own (the QA seat, as in DOC-031's Log of the same minute): ready, no must-fix. Two should-fix points, both older texts outside this ticket's paths: `agents/sim/calibration/MACHINE.md`, step 4, still asks a machine for a message (the file lies in the calibration folder, which is frozen in this audit: it goes to the owner's page and into no ticket's paths), and one sentence of docs/HANDOFF.md's standing recipe said check machines report by message (the orchestrator's own file: put right in its next commit). One note: CHECKER.md says a test plays the brief's commands, and the test plays four of them (to DOC-034, whose paths gain that file). NOT closed yet: the merges of TLS-185 and DOC-033 changed docs/WORKFLOWS.md after this ticket's reviewer's verdict, so a reviewer that wrote none of the batch reads it at `ec07588b` first (the orchestrator had not asked the batch's merge reviewer for this ticket: its slip, found when the tool refused TLS-204).
+- 2026-12-30, code-reviewer: verdict accept for commit ec07588b2312fe181e1c6c413d3648307c3638d1: Merge review of DOC-030 at ec07588b: accept. TLS-185 and DOC-033 changed other sentences only; CHECKER.md unchanged since b86a0cb4; tried sentences match the scripts and agree with DOC-033's new text; 15 gate-parts tests OK, checks clean.
+- 2026-12-30, orchestrator: The line above is a reviewer's own (the code-reviewer seat, as in TLS-204's Log of the same minute): the merge review at the batch's tip; the later merges changed other sentences of docs/WORKFLOWS.md only, and it tried this ticket's sentences in a made-up repository. With QA's `ready` at the same commit: closed.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit
