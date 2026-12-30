@@ -121,9 +121,9 @@ To **push** is to send your commits to the **server**, here GitHub, which holds 
 [`.githooks/pre-push`](../../../.githooks/pre-push) runs just before a push, and if it fails, Git does not send.
 
 **Without it.** If you take the hook for the server's protection, you believe that nothing unchecked can arrive.
-In fact the hook exists only where someone has switched it on. On record: a new cloud machine comes up without
-it, and on December 30 the machine of an audit started like that (ticket TLS-116). A **cloud machine** is a
-rented computer that the project works on.
+In fact the hook exists only where someone has switched it on. On record: on December 30 the cloud machine of
+an audit came up without it (ticket TLS-116). A **cloud machine** is a rented computer that the project works
+on.
 
 **What enforces it.** Two different things, in two places.
 
@@ -167,9 +167,11 @@ first. Turning on GitHub's checks and requiring them is the owner's decision.
 **Limits.** An unchecked change can get past the hook: in a checkout without it, with Git's option
 `--no-verify` (which skips hooks), with a record written by hand, or with a change to the scripts the hook runs.
 None of these is a way to get a change through: the project's rule is that both pushes are checked
-([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes", rule 1), and the server would not notice a breach. The
-ticket TLS-116, to set the hook up on every new machine and to make a missing hook visible, is approved and not
-built.
+([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes", rule 1), and the server would not notice a breach. Since
+ticket TLS-116 a missing hook is at least visible: a run of the checks in a checkout without the hook says so in
+its last line, and the repository's script that prepares a new machine switches the hook on. The copy of that
+script kept with the cloud environment is separate and changes only when the owner approves it
+([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine").
 
 A comparison: an alarm clock you set yourself wakes you only if you set it; the building's doors are locked
 whether you remember or not. It stops fitting because the server's lock guards only the past: the ruleset, as

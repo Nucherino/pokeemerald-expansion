@@ -81,7 +81,7 @@ otherwise.
 | Verification | the hook file and the gate's first lines; `test_a_record_by_hand` |
 | Tickets | TLS-116, TLS-119 (built; the workflow is not run) |
 | Disposition | built, in part: it keeps a mistake out, not an intent, until GitHub requires a check |
-| Since (Dec 30, 07:35 UTC) | TLS-119 is complete: the workflow holds every check of the table, and its test fails for a plain edit of the workflow. The workflow has not run on GitHub. TLS-116 (the hook in the cloud setup, and what the gate says at its end) is being built |
+| Since (Dec 30, 08:03 UTC) | TLS-119 is complete: the workflow holds every check of the table, and its test fails for a plain edit of the workflow. The workflow has not run on GitHub. TLS-116 is merged and QA found it ready: `agents/mcp/cloud_setup.sh` switches the hook on before the build, and a run of the checks in a checkout without the hook says so in its last line. The setup script kept with the cloud environment does not have the line yet: that change needs the owner's approval there |
 
 ### 5. A check's own script can change in the same push as what it checks
 
