@@ -574,6 +574,73 @@ class Launcher(Folder):
         refused("cannot be read as a draw", str(self.root / "draw.json"))
         refused("cannot be read as a draw", str(self.root / "no-such.json"))
 
+    def unread_draws(self) -> dict[str, str]:
+        """{what is wrong: the file}: draws that exist as files and that the launcher refuses."""
+        files = {name: self.root / f"{name}.json" for name in ("empty", "binary", "no-list", "no-games")}
+        for name, content in (("empty", b""), ("binary", bytes(range(256))), ("no-list", b"[1]"), ("no-games", b'{"games": []}')):
+            files[name].write_bytes(content)
+        return {name: str(file) for name, file in files.items()}
+
+    def test_a_refused_draw_is_one_line_that_names_it(self) -> None:
+        """An empty --draw (an unset variable in a line) is no more "no draw"; nothing starts and nothing is written."""
+        cases = [("an empty word", "", '--draw "" names no file'), ("a folder", str(self.root / "bin"), str(self.root / "bin")),
+                 ("missing", str(self.root / "no-such.json"), str(self.root / "no-such.json")),
+                 *((name, file, file) for name, file in self.unread_draws().items())]
+        for case, file, named in cases:
+            with self.subTest(case=case):
+                done = self.launch("FIRE", "--tag", "r9a", "--draw", file)
+                self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (2, "", 1), done.stderr)
+                self.assertIn(named, done.stderr)
+                self.assertLess(len(done.stderr), 400, done.stderr)  # not the file's content
+                for left in ("players", "agents/runs", "agents/saved_runs"):
+                    self.assertFalse((self.root / left).exists(), left)
+
+    def test_a_draw_that_is_only_checked_starts_nothing(self) -> None:
+        for words in (("--draw", self.draw()[0]), ()):
+            with self.subTest(words=words):
+                done = self.launch("ALL", "--check-draw", *words)
+                self.assertEqual((done.returncode, done.stdout, done.stderr), (0, "", ""))
+                for left in ("players", "agents/runs", "agents/saved_runs", "agents/results"):
+                    self.assertFalse((self.root / left).exists(), left)
+
+    def batch(self, *words: str) -> subprocess.CompletedProcess:
+        """The real batch.sh over the real launcher, which the stand-in for `uv` runs to check a draw and for nothing
+        else. The games' launcher is the stand-in for `setsid`: its words go to `launched` and nothing is run."""
+        copy("agents/players/batch.sh", self.root)
+        for name, script in (("uv", f'case "$*" in "run "*" --check-draw") shift; exec "{sys.executable}" "$@" ;; esac\nexit 9\n'),
+                             ("setsid", f'echo "$*" >> "{self.root}/launched"\n'), ("pgrep", "exit 1\n")):
+            write(self.root / "bin" / name, "#!/bin/sh\n" + script)
+            (self.root / "bin" / name).chmod(0o755)
+        (self.root / "agents/results").mkdir(parents=True, exist_ok=True)
+        env = {"PATH": f"{self.root / 'bin'}:/usr/bin:/bin", "HOME": str(self.root / "home"), "TYPES": "FIRE"}
+        for name in ("uv", "setsid", "pgrep", "claude"):
+            self.assertEqual(shutil.which(name, path=env["PATH"]), str(self.root / "bin" / name))
+        return subprocess.run(["sh", self.root / "agents/players/batch.sh", *words], cwd=self.root, env=env,
+                              capture_output=True, text=True, timeout=60)
+
+    def test_batch_says_started_only_for_a_draw_the_launcher_reads(self) -> None:
+        cases = [("an empty word", "", "DRAW="), ("a folder", str(self.root / "bin"), str(self.root / "bin")),
+                 ("missing", "no-such.json", "no-such.json"), *((name, file, file) for name, file in self.unread_draws().items())]
+        for case, file, named in cases:
+            with self.subTest(case=case):
+                done = self.batch(f"DRAW={file}")
+                said = (done.stdout + done.stderr).splitlines()
+                self.assertEqual((done.returncode, len(said)), (2, 1), said)
+                self.assertIn(named, said[0])
+                self.assertNotIn("started", said[0])
+                self.assertFalse((self.root / "launched").exists())
+                self.assertEqual(list((self.root / "agents/results").iterdir()), [])  # no log, no process id
+        file = self.draw()[0]
+        done = self.batch(f"DRAW={file}")
+        self.assertEqual((done.returncode, done.stdout, done.stderr), (0, "started, log in agents/results/batch.log\n", ""))
+        for _ in range(200):  # the launcher's stand-in runs beside the script
+            if (self.root / "launched").exists() and (self.root / "launched").read_text().endswith("\n"):
+                break
+            time.sleep(0.01)
+        self.assertEqual((self.root / "launched").read_text(), "nohup uv run agents/players/playthrough.py FIRE --levels average "
+                         f"--starters 0 -j 4 --draw {file} --model haiku --effort high --tag high\n")
+        self.assertFalse((self.root / "players").exists())
+
     def test_a_started_game_holds_its_facts_and_a_resumed_one_keeps_its_start(self) -> None:
         folder, saved = self.root / "agents/runs/fire-average-0-r9a", self.root / "agents/saved_runs/fire-average-0-r9a"
         given = {"SLOT": "3", "SESSION_TITLE": "r9 fire: the 2nd try (a.m.)\nand a second line"}
@@ -665,7 +732,8 @@ class BatchDraw(Folder):
         script = copy("agents/players/batch.sh", self.root)
         write(self.root / "bin/setsid", f'#!/bin/sh\nprintf "%s\\n" "$@" > "{self.root}/words"\nmv "{self.root}/words" "{self.root}/started"\n')
         write(self.root / "bin/pgrep", "#!/bin/sh\nexit 1\n")
-        for name in ("setsid", "pgrep"):
+        write(self.root / "bin/uv", "#!/bin/sh\nexit 0\n")  # the launcher's check of the draw: Launcher has the real one
+        for name in ("setsid", "pgrep", "uv"):
             (self.root / "bin" / name).chmod(0o755)
         (self.root / "agents/results").mkdir(parents=True)
         write(self.root / "a draw *.json", "{}")

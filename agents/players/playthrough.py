@@ -191,8 +191,9 @@ def read_draw(path: str, games: list[tuple[str, str, int]]) -> dict[tuple[str, s
             if game in named or line["temper"] not in TEMPERS or line["travel"] not in ("explorer", "flyer"):
                 raise ValueError(f"{path}: the line of {game} is there twice, or its temper or way of travel is not one")
             named[game] = (line["temper"], line["travel"])
-    except (OSError, KeyError, TypeError) as error:
-        raise ValueError(f"{path} cannot be read as a draw: {error!r}") from None
+    except (OSError, KeyError, TypeError, UnicodeError, json.JSONDecodeError) as error:
+        why = str(error) if isinstance(error, UnicodeError) else repr(error)  # its repr holds the whole file
+        raise ValueError(f"{path} cannot be read as a draw: {why}") from None
     missing = [f"{kind}-{level}-{starter}" for kind, level, starter in games if (kind, level, starter) not in named]
     if missing:
         raise ValueError(f"{path} does not name {len(missing)} of the games: {', '.join(missing[:6])}")
@@ -563,16 +564,21 @@ def main() -> None:
     parser.add_argument("--plain", action="store_true", help="the old way: no pictures, the story's hints in every `state`, no reviews")
     parser.add_argument("--report", action="store_true", help="only print the table and write the CSVs")
     parser.add_argument("--draw", help="a draw as agents/orchestrator/draw.py writes it: each game's temper and way of travel")
+    parser.add_argument("--check-draw", action="store_true", help="read the draw and end, without starting a player (batch.sh)")
     args = parser.parse_args()
     kinds = MENU_TYPES if [t.upper() for t in args.types] == ["ALL"] else [t.upper() for t in args.types]
     if not args.report:
         if not kinds:
             parser.error("name a type")
-        if args.draw:  # before any player starts
+        if args.draw is not None:  # before any player starts; a refusal is one line
+            if not args.draw:  # an unset variable in a line: not the same as no draw
+                parser.exit(2, 'playthrough.py: --draw "" names no file\n')
             try:
                 DRAWN.update(read_draw(args.draw, [(kind, level, starter) for level in args.levels for starter in args.starters for kind in kinds]))
             except ValueError as why:
-                parser.error(f"--draw: {why}")
+                parser.exit(2, f"playthrough.py: --draw: {why}\n")
+        if args.check_draw:
+            return
         checkout_commit()  # asked once, before the games run
         # One pool over every type, so -j runs are always going (50 runs: 17 types x 3 starters, -j 16).
         jobs = [(f"{kind.lower()}-{level}-{starter}" + (f"-{args.tag}" if args.tag else ""), kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns, args.effort, args.plain)

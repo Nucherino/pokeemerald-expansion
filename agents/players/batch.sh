@@ -21,6 +21,8 @@ case "$draw" in -*) echo "not a file in DRAW: $draw"; exit 2 ;; esac
 [ -n "$draw" ] || [ -z "${DRAW-}" ] || echo "the DRAW of the environment is not read; a draw is a word of this line: agents/players/batch.sh DRAW=FILE"
 # One launcher a tag: a machine may run several lines with different tags (fleet_machine.md, "A machine with several start lines").
 pgrep -f "playthrough.py .*[-]-tag ${TAG:-high}\$" > /dev/null && { echo "already running with tag ${TAG:-high}"; exit 1; }
+# The launcher reads the draw first, and starts nothing by it: a draw it refuses is said here, not only in the log.
+[ -z "$draw" ] || uv run agents/players/playthrough.py ${TYPES:-ALL} --levels ${LEVELS:-average} --starters ${STARTERS:-0} --draw "$draw" --check-draw || exit $?
 setsid nohup uv run agents/players/playthrough.py ${TYPES:-ALL} --levels ${LEVELS:-average} --starters ${STARTERS:-0} -j "${J:-4}" ${draw:+--draw "$draw"} \
     --model ${MODEL:-haiku} --effort ${EFFORT:-high} --tag ${TAG:-high} >> agents/results/batch.log 2>&1 < /dev/null &
 echo $! > "agents/results/batch-${TAG:-high}.pid"

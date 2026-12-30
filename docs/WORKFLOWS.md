@@ -815,9 +815,12 @@ starter with each temper three times, each type with three different tempers, tr
 inside every temper. The same seed gives the same draw anywhere; `… --check FILE` says what is not balanced in a
 draw. Every game is of the `average` level. `playthrough.py --draw FILE` (also `agents/players/batch.sh DRAW=FILE`,
 the draw as a word of the line) gives each game the temper and way of travel of its line, and refuses, before any
-player starts, a game the draw does not name (another type, starter or level). A `DRAW` in the environment is not
-read. The play line of an authorized job (`fleet.sh play`) names no draw: how such a job names one is the owner's
-decision and is not built. No game has been played from a draw yet (Dec 30).
+player starts, a game the draw does not name (another type, starter or level). That refusal, and the one of a file
+that is missing, empty or no draw, is one line that names the file (an empty `--draw` has none to name), with an
+exit code that is not 0. `batch.sh` has the launcher read the draw first (`--check-draw`, which starts nothing) and
+prints `started` only for a draw it reads. A `DRAW` in the environment is not read. The play line of an
+authorized job (`fleet.sh play`) names no draw: how such a job names one is the owner's decision and is not built.
+No game has been played from a draw yet (Dec 30).
 
 ## The seat probe
 

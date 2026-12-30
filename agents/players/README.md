@@ -25,6 +25,7 @@ How a player is briefed (what it sees, its temper, how it reports) is in `playth
 it does not name (another type, starter or level) is refused before any player starts. Without one they follow from type
 and starter, and `TRAVEL`. A game resumed without its draw is played by that rule again, and its temper is then `unknown`.
 `batch.sh` takes a draw as a word of its line (`agents/players/batch.sh DRAW=FILE`) and never from the environment.
+It has the launcher read the draw before it starts anything, so a refused draw is said where the line was typed.
 
 **A game's facts** are in its `status.json`, for games started from now on: `commit` (the checkout's at its start;
 `unknown` with uncommitted changes in the game or the tools), `rom_sha1` (of the game's own copy), `model`, `effort`,
