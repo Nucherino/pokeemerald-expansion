@@ -88,10 +88,16 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   everything since `master`: a batch of several pushes to `dev` needs, for its last commit, a record of every
   check the whole batch asks for (`python3 agents/orchestrator/pre_push.py --list --base origin/master` names
   them) and those records pushed to `dev` first;
-- a check's record that `dev` already holds is a stored result: the evidence check reports it as changed when a
-  second run writes the file again, and the push is refused. So a check is not run again for a commit whose
-  record `dev` holds: run only what is missing, each with `--base ... --only NAME` (the gate does not leave such
-  a record alone by itself yet: TLS-147);
+- a check's record that `dev` already holds is a stored result, and nothing keeps a second run from writing the
+  file again. The gate reads records and does not run the evidence check, so after `--only NAME` for such a
+  commit the push goes through, and once `dev` holds the new file the evidence check has nothing to report. Only
+  a run of the evidence check between the write and the push reports it: a run of every check does that, its
+  evidence check fails and the push is refused. So a check is not run again for a commit whose record `dev`
+  holds: run only what is missing, each with `--base ... --only NAME`, and before records are committed
+  `git status --short agents/results/checks` shows new files only, none changed. Two cases cannot be done that
+  way yet: a second party's word for `master` when `dev` holds, for the same commit, a word for another list of
+  paths (the word is one file a commit and must name exactly the paths the push changes), and a ROM check on a
+  machine whose build of that commit is not the ROM the stored `build.json` names. All of it is TLS-147's;
 - a build that was left out (`--skip`) leaves no ROM to tie a play check to: the play checks need a second
   party's word then as well.
 

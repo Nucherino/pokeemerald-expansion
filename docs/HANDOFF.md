@@ -42,9 +42,13 @@ own agents is running: no cloud machine, no player, no simulator job.**
   queue file, and each job still needs its own dated yes. On `dev` it is still false until the first landing, and
   a pool machine reads the approval, the pool's settings, the kinds and the retired profiles from `dev` (TLS-121):
   until then no pool job runs.
-- **A rule that is easy to break.** A check's record that `dev` holds is a stored result (TLS-125): a second run
-  of that check for the same commit writes the file again and the evidence check then refuses the push. Run only
-  what is missing (`pre_push.py --only NAME`); TLS-147 will make the gate hold to it by itself.
+- **A rule that is easy to break.** A check's record that `dev` holds is a stored result (TLS-125), and nothing
+  stops a second run of that check for the same commit from writing the file again: the gate reads records and
+  does not run the evidence check, so the push goes through unless the evidence check happens to run in between.
+  Run only what is missing (`pre_push.py --only NAME`) and see that `git status --short agents/results/checks`
+  shows new files only. A second party's word for `master` cannot be given that way when `dev` holds, for the
+  same commit, a word for another list of paths: that needs TLS-147 first, or one landing whose list is the same
+  for both branches (`docs/WORKFLOWS.md`, "Which checks for which change").
 - **Being built now.** A pool machine reads the approval, the kinds and the retired profiles from `dev`
   (TLS-121, a second fix); the plan, publishing and collecting of a check's parts and the check machine's brief
   (TLS-114, the senior coder); GitHub's workflow against the table of checks (TLS-119); the script that writes
