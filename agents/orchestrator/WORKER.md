@@ -65,6 +65,8 @@ settled, no players job is given to a slot.
      `agents/results/rounds/ROUND/jobs/` or `agents/runs/jobs/` that the job's commit does not have, such as the
      record of an earlier job on NAME, passes; one there that the job's commit has, changed or deleted, does not.
      So NAME does not pass for such a job while it holds what an earlier job's tool committed elsewhere.
+     Before this comparison the line takes away this try's own `record-tryN.json.part`, which a run that was cut
+     off may leave, if it is a plain file that git shows as new.
 
    In each case the line answers `does not run` with its reason. A stored result that the command names is
    compared as well.

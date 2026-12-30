@@ -808,12 +808,12 @@ plans. The file starts nothing.
   - Starts with `--slot` in one repository, worktrees included, take turns to fetch, and a fetch that ends with
     an error is tried once more. `run_job.py` also refuses an id that two entries of the queue have, and a file
     that it compares and that is marked assume-unchanged or skip-worktree. A job whose record cannot be kept does
-    not start (exit 3): the record's place is a link, or no file can be made and written in its folder. A record
-    that still cannot be written at the end gives one line that says whether the command ran (it did not where the
-    locks were not had in time, or it could not be started) and which file could not be written (exit 1); with
-    `--here` the queue then still has the job as running. Not held: a checkout whose remote, refs, index, ignore
-    rules or git settings were changed on purpose in another way, and a job whose commit has an older
-    `run_job.py`.
+    not start (exit 3): the record's place is a link, git tracks a file under the name `record-tryN.json.part`, or
+    no file of that name can be made and written beside the record's place. A record that still cannot be written
+    at the end gives one line that says whether the command ran (it did not where the locks were not had in time,
+    or it could not be started) and which file could not be written (exit 1); with `--here` the queue then still
+    has the job as running. Not held: a checkout whose remote, refs, index, ignore rules or git settings were
+    changed on purpose in another way, and a job whose commit has an older `run_job.py`.
   - The record of a try that ended as done also holds `results`: path, size and sha1 of each file the command
     names after `--out` and `--summary`, and of the settings file that `sim.py` writes beside its `--out`. Only a
     plain file of the job's own folder is read; one that is not there or cannot be read is not listed. A command
@@ -846,7 +846,11 @@ plans. The file starts nothing.
     be the commit's, and nothing in the whole checkout may be changed or new; any other word for `reads` runs
     nothing. Not counted: the queue's file, the list of authorized jobs, and committed files under
     `agents/results/rounds/ROUND/jobs/` or `agents/runs/jobs/` that the job's commit does not have, whatever they
-    hold (the records of earlier jobs are such files).
+    hold (the records of earlier jobs are such files). Before it compares the whole checkout, `run_job.py` takes
+    away this try's own `record-tryN.json.part`, which a run that was cut off may leave: only that file, and only
+    when it is a plain file that git shows as new. One that an earlier try or another job left in a round's folder
+    still refuses, a cut-off try's own too once the queue has counted that try. git ignores `agents/runs/`, so
+    one there is not seen.
   - What is left open with `reads: everything`: not seen are a new file that git ignores (through a `.gitignore`,
     the checkout's `.git/info/exclude` or the account's own excludes file, `core.excludesFile`), a new empty folder,
     and a changed file mode where `core.fileMode` is false (an edit marked assume-unchanged or skip-worktree does
@@ -892,14 +896,17 @@ command names after `--out` and `--summary` (a simulator job's two CSV files), a
 A result file is taken only when it is a plain file of the job's own folder, the job's newest record says `done`
 with exit code 0, and the branch holds that record; a file that is here already is never overwritten: one with
 other bytes is reported and kept, and whoever collects decides what to do with it. Such a file is also a fault
-in the manifest that this run writes, where the branch has a record under the name of the newest one here (one
-with the same content counts only when it says `done`); a later run without `--from-branch` finds only what the
-record shows. The manifest lists for every job its `results` (path, size, sha1) and `missing_results`; a job with
-a result file that is missing, empty, cannot be read, is not a file of the job's own folder or is not the file
-its record names is listed as failed. Where the newest record holds `results`, a file here with other bytes than
-it names, or that it does not name, is also a fault of the round, with and without `--from-branch`. Where that
-record has none, a gap names the files as not shown to be the machine's; it changes neither `complete`,
-`comparable` nor what `--check` says.
+in the manifest that this run writes, where the branch has a record under the name of the newest one here: the
+files that either of the two records names are looked at (a branch's record with the same content counts only
+when it says `done`). A later run without `--from-branch` finds only what the record here shows. A branch that
+is named twice is read once while both names are at one commit. The manifest lists for every job its `results`
+(path, size, sha1) and `missing_results`; a job with a result file that is missing, empty, cannot be read, is
+not a file of the job's own folder or is not the file its record names is listed as failed. Where the newest
+record holds `results`, a file here with other bytes than it names, or that it does not name, or a file it names
+that is not here, is also a fault of the round, with and without `--from-branch`. A link where a result file
+belongs, or on the way to it, is a fault with `results` and without. Where the newest record has no `results`, a
+gap names the files as not shown to be the machine's; it changes neither `complete`, `comparable` nor the exit
+code of `--check`.
 
 **A round's tokens.** `--from-branch` also keeps each branch's token rows in the round's folder, in
 `tokens/NAME.json`: the rows of its `agents/results/playthrough_runs.csv` for the round's tags, and every row of
@@ -929,9 +936,9 @@ is that of the model its `status.json` records; an interviewer's row names no mo
   number of tokens, is in no total.
 
 Gaps name each machine without players' or without interviewers' rows, say what is left out, and say that no file
-records the caretakers' tokens. None of these gaps changes `complete`, `comparable` or what `--check` says. A
-round whose `round.json` lists no `machines`, that has no token file and whose games record no fact of their own
-(round 4) has no `tokens`.
+records the caretakers' tokens. None of these gaps changes `complete`, `comparable` or the exit code of
+`--check`. A round whose `round.json` lists no `machines`, that has no token file and whose games record no fact
+of their own (round 4) has no `tokens`.
 
 Limits: `interview.py` writes the machine's local time and a game records UTC, so on a machine that is not set to
 UTC both time bounds are off by the difference. A table cut just after a newline reads as whole: a game lost that
@@ -943,9 +950,11 @@ settings file, or holds the word `unknown` there when the file is not there, can
 three of every run. A setting is what the command line asked for (mode, seed, skill, healed, levers and the like),
 not what it was fought with (ROM, save, shapes, emulator, scripts). A settings file that names another ROM than
 the job's newest record is a gap that names the job and both ROMs, and the round is then not shown comparable.
+A settings file that is a link, or that the newest record's `results` shows to be swapped or gone, is a fault and
+is not read, and the round is then not shown comparable either.
 Among the jobs whose newest try is done, those of one setting that differ in configuration or ROM are a gap, and
-so are those whose `sim` is `unknown`; these two gaps change neither `comparable` nor what `--check` says. Jobs
-of different settings differ on purpose.
+so are those whose `sim` is `unknown`; these two gaps change neither `comparable` nor the exit code of `--check`.
+Jobs of different settings differ on purpose.
 
 Round 4 (`r4`) is described there after the fact: 126 of 126 games with their files, 959 interview answers, 2,186
 pictures; no game recorded its commit, ROM, model, effort, temper, machine, start or end, so each is `unknown` and

@@ -460,6 +460,96 @@ class ReadsEverything(Made):
                 self.push(f"reads is {said}")
                 self.refused(f"its kind's setting `reads` is {said}, and only `everything` is defined")
 
+    LEFT = "agents/results/rounds/r1/jobs/tools/record-try1.json.part"  # this try's probe, of a job that names the round r1
+
+    def test_the_jobs_own_leftover_of_a_run_that_was_cut_off_is_taken_away_and_the_job_runs(self) -> None:
+        self.made(settings())
+        self.assign(self.job(round="r1"))
+        self.write(self.work, self.LEFT, "{}\n")
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertEqual(sorted(path.name for path in (self.work / self.LEFT).parent.iterdir()), ["record-try1.json"])
+
+    def test_a_job_that_runs_here_has_its_own_leftover_taken_away_too(self) -> None:
+        self.made(settings())
+        self.write(self.work, QUEUE, json.dumps({"jobs": [self.job(where="here", state="waiting", slot=None, round="r1")]}))
+        self.write(self.work, self.LEFT, "")
+        done = self.run_job("tools", "--here")
+        self.assertEqual((done.returncode, done.stderr), (0, ""))
+        self.assertFalse((self.work / self.LEFT).exists())
+
+    def test_a_part_file_that_is_not_this_trys_probe_stays_and_the_job_is_refused(self) -> None:
+        self.made(settings())
+        self.assign(self.job(round="r1"))
+        for path in ("agents/results/rounds/r1/jobs/other/record-try1.json.part", "agents/results/rounds/r2/jobs/tools/record-try1.json.part",
+                     "agents/results/rounds/r1/jobs/tools/record-try2.json.part", "agents/results/rounds/r1/jobs/tools/sim.csv.part", "docs/record-try1.json.part"):
+            with self.subTest(path):
+                self.git(self.work, "clean", "-q", "-f", "-d")
+                self.write(self.work, path, "not this try's")
+                self.refused(f"the sources here have changes that are not committed ({path})")
+                self.assertEqual((self.work / path).read_text(), "not this try's")
+
+    def test_a_link_or_a_folder_under_the_probes_name_is_not_taken_away(self) -> None:
+        self.made(settings())
+        self.assign(self.job(round="r1"))
+        away, left = self.root / "away.txt", self.work / self.LEFT
+        away.write_text("outside the checkout")
+        left.parent.mkdir(parents=True)
+        for shape, make, there in (("a link that points outside", lambda: left.symlink_to(away), left.is_symlink),
+                                   ("a link to nothing", lambda: left.symlink_to(self.root / "nowhere"), left.is_symlink),
+                                   ("a folder with a file", lambda: self.write(self.work, f"{self.LEFT}/kept", "kept"), lambda: (left / "kept").is_file())):
+            with self.subTest(shape):
+                make()
+                done = self.run_job("tools", "--slot", "3")
+                self.assertEqual((done.returncode, done.stdout), (3, ""), done.stderr)
+                self.assertIn("the sources here have changes that are not committed", done.stderr)
+                self.assertTrue(there())
+                self.assertEqual(away.read_text(), "outside the checkout")
+                shutil.rmtree(left) if left.is_dir() and not left.is_symlink() else left.unlink()
+
+    def test_a_link_in_the_job_folders_place_is_not_reached_through(self) -> None:
+        self.made(settings())
+        self.assign(self.job(round="r1"))
+        folder, away = (self.work / self.LEFT).parent, self.root / "away"
+        self.write(self.root, "away/record-try1.json.part", "outside the checkout")
+        folder.parent.mkdir(parents=True)
+        folder.symlink_to(away)
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout), (3, ""), done.stderr)
+        self.assertEqual((away / "record-try1.json.part").read_text(), "outside the checkout")
+
+    def test_a_tracked_file_under_the_probes_name_stays_and_the_job_is_refused(self) -> None:
+        self.made(settings())
+        self.assign(self.job(round="r1"))
+        kept = f"its record {self.LEFT.removesuffix('.part')} cannot be kept: git tracks a file at {self.LEFT}"
+        with self.subTest("committed on the machine's branch"):  # a new file in a record folder passes the whole-checkout test
+            self.ahead(self.LEFT)
+            done = self.run_job("tools", "--slot", "3")
+            self.assertEqual((done.returncode, done.stdout), (3, ""), done.stderr)
+            self.assertIn(kept, done.stderr)
+            self.assertEqual((self.work / self.LEFT).read_text(), "of the machine's branch\n")
+        for shape, staged in (("changed and not committed", False), ("only staged", True)):
+            with self.subTest(shape):
+                if staged:
+                    self.git(self.work, "reset", "-q", "--hard", self.commit)
+                    self.write(self.work, self.LEFT, "staged")
+                    self.git(self.work, "add", self.LEFT)
+                else:
+                    self.write(self.work, self.LEFT, "changed")
+                done = self.run_job("tools", "--slot", "3")
+                self.assertEqual((done.returncode, done.stdout), (3, ""), done.stderr)
+                self.assertIn(f"the sources here have changes that are not committed ({self.LEFT})", done.stderr)
+                self.assertEqual((self.work / self.LEFT).read_text(), "staged" if staged else "changed")
+        self.assertFalse((self.work / "agents/runs/ran.txt").exists())
+
+    def test_the_job_s_commit_s_own_file_under_that_name_is_not_taken_away_either(self) -> None:
+        self.made(settings(), self.LEFT)
+        self.assign(self.job(round="r1"))
+        done = self.run_job("tools", "--slot", "3")
+        self.assertEqual((done.returncode, done.stdout), (3, ""), done.stderr)
+        self.assertIn(f"git tracks a file at {self.LEFT}", done.stderr)
+        self.assertEqual((self.work / self.LEFT).read_text(), "of the job's commit\n")
+
 
 class SecondRun(Made):
     """A job that already runs on this machine: a second run of it writes nothing and takes nothing away."""

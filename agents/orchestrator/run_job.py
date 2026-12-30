@@ -31,9 +31,12 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
   stored results that the command names (a simulator job's levels, shapes or options) is the commit's as well; none
   of these files is marked assume-unchanged or skip-worktree, which would hide a change of it;
 - for a kind of job that says `reads: everything` in `job_kinds`, every tracked file is the job's commit's and nothing
-  in the whole checkout is changed or new (whole_checkout says what is left out); another word there runs nothing;
-- this try of the job has no record here yet, and one can be kept: the record's place is no link, and a file can be made
-  and written in its folder. A job whose record cannot be kept would run again for the same line;
+  in the whole checkout is changed or new (whole_checkout says what is left out); another word there runs nothing. Before
+  that, this try's own record-tryN.json.part, which a run that was cut off may leave (next line), is taken away: that one
+  file, and only when it is a plain file, no link and reached through none, that git shows as new;
+- this try of the job has no record here yet, and one can be kept: the record's place is no link, git tracks no file under
+  the name record-tryN.json.part, and a file of that name can be made and written beside the record's place. A job whose
+  record cannot be kept would run again for the same line;
 - each file that its `builds_on` names (a top-up's earlier results) is here, is no link and is reached through none, has
   the sha1 the job names (of the file as stored, packed or not), is the commit's, is unpacked where it is packed (.gz)
   and has the first one's header line; beside it lies the simulator's settings file (the same name, ending .json),
@@ -251,6 +254,7 @@ def this_checkout(job: dict, kind: dict) -> None:
     if git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
         raise No(f"this checkout does not have the job's commit {commit[:10]}")
     if "reads" in kind:  # more than the comparison of SOURCES below, which every kind still passes
+        remove_left_probe(job)
         whole_checkout(commit, kind["reads"], f"{folder_of(job).relative_to(REPO)}/still-running.json")
     if git("diff", "--quiet", commit, "HEAD", "--", *SOURCES).returncode:
         raise No(f"the sources here are not those of the job's commit {commit[:10]}")
@@ -431,6 +435,24 @@ def put_earlier(job: dict, earlier: tuple[bytes, bytes] | None) -> None:
             os.replace(part, path)
 
 
+def probe_of(job: dict) -> Path:
+    """The file record_can_be_kept() makes, and takes away again, beside the place of this try's record."""
+    return folder_of(job) / f"record-try{job['tries'] + 1}.json.part"
+
+
+def remove_left_probe(job: dict) -> None:
+    """Takes away what a run of this try that was cut off in record_can_be_kept() left, so that whole_checkout() does
+    not refuse the job for it: that one file, and only a plain one, no link and reached through none, that git shows as
+    new and as nothing else."""
+    probe = probe_of(job)
+    name = probe.relative_to(REPO).as_posix()
+    if linked(probe) or not probe.is_file():
+        return
+    if git("status", "--porcelain", "--untracked-files=all", "--", name).stdout.splitlines() == [f"?? {name}"]:
+        with contextlib.suppress(OSError):  # what stays, whole_checkout() names
+            probe.unlink()
+
+
 def record_can_be_kept(job: dict) -> None:
     """No, unless the record of this try can be written where it goes: without it the same line would run the command
     again. A file is made and written beside the record's place and taken away, so that nothing is left behind."""
@@ -438,7 +460,11 @@ def record_can_be_kept(job: dict) -> None:
     this = f"its record {record.relative_to(REPO)}"
     if record.is_symlink():
         raise No(f"{this} is a link, so it cannot be kept")
-    probe = record.with_name(f"{record.name}.part")
+    probe = probe_of(job)
+    name = probe.relative_to(REPO).as_posix()
+    tracked = git("ls-files", "--", name)
+    if tracked.returncode or tracked.stdout:  # it would be taken away below
+        raise No(f"{this} cannot be kept: git tracks a file at {name}, or does not say")
     try:
         record.parent.mkdir(parents=True, exist_ok=True)
         probe.unlink(missing_ok=True)  # what a run that was cut off left

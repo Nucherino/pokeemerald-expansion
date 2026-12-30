@@ -113,5 +113,5 @@ are in `agents/orchestrator/tests/test_scheduler.py`.
 | for a job with `builds_on`, the settings file of the first file it names | beside the `--out` file, ending `.json` | with the rows; one there that begins with these runs and holds no run with other settings is kept |
 | the job's record, `record-tryN.json`: state `done`, `failed`, `lock-timeout` or `timed-out` | `agents/results/rounds/ROUND/jobs/ID/` if the job names a round, else `agents/runs/jobs/ID/` | the try ends |
 | `still-running.json` | beside the record | every minute, removed at the end |
-| `record-tryN.json.part`, to see that the record can be kept | beside the record | written and removed before the command starts |
+| `record-tryN.json.part`, to see that the record can be kept | beside the record | written and removed before the command starts; one that a cut-off run of this try left is removed first; where git tracks a file of that name the job does not run |
 | the job's state, tries, slot, reason and history | `queue.json` in `agents/orchestrator/` | by `scheduler.py`; by `run_job.py` only with `--here` |

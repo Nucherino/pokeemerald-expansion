@@ -38,11 +38,16 @@ one that is not there, is empty, cannot be read, is not a file of the job's own 
 written), or is not the file its record names. A job with a missing result file is listed as failed.
 run_job.py writes into the record of a try that ended as done the size and sha1 of the files the command left
 (`results`). Where the newest record has this field, a file here with other bytes than it names, or that it does not
-name, is also a fault of the round. Where it has none (every record from before the field), nothing shows that a file
-here is the one the machine wrote: a gap names the files, and it changes neither `complete`, `comparable` nor what
---check says. With --from-branch, a file here that differs from the branch's is also a fault in the manifest that this
-run writes, where the branch has a record under the name of the newest one here (one with the same content counts only
-when it says done); a later run without --from-branch finds only what the record shows.
+name, is also a fault of the round, and so is a file it names that is not here. A link where a result file belongs,
+or on the way to it, is a fault with the field and without it. Where a record has none (every record from before the
+field), nothing else shows that a file here is the one the machine wrote: a gap names the files, and it changes neither
+`complete`, `comparable` nor --check's exit code. A simulator job whose settings file is one of these faults has that
+file not read, and the round is then not shown comparable. With --from-branch, a file here that differs from the
+branch's is also a fault in the manifest that this run writes, where the branch has a record under the name of the
+newest one here: the files that either of the two records names are looked at, so that a record here that was changed
+by hand hides none (a branch's record with the same content counts only when it says done); a later run without
+--from-branch finds only what the record here shows.
+A branch that is named twice, however it is written, is read once while both names are at one commit.
 From the branches, the records of all of them are taken
 first, and a job's result files only when the newest of its records here says `done` with exit code 0, and only from a branch
 that has that record as it is here. So what a try that did not end as done left behind is not taken, and does not
@@ -54,7 +59,7 @@ like), not what it was fought with (ROM, save, shapes, emulator, scripts); or th
 there, cannot be read or does not say. A settings file that names another ROM than the job's newest record is a gap
 that names the job and both ROMs, and the round is then not shown comparable. Among the jobs whose newest try is done,
 those of one setting that differ in configuration or ROM are a gap, and so are those whose setting is unknown; these
-two gaps change neither `comparable` nor what --check says. Jobs of different settings differ on purpose.
+two gaps change neither `comparable` nor --check's exit code. Jobs of different settings differ on purpose.
 
 A game's own facts (commit, ROM, model, effort, temper, slot, session, start, end) are read from its status.json
 when it holds them under those names. playthrough.py writes them for games started from now on; for a game started
@@ -76,7 +81,7 @@ often as the one of them that holds a call most often holds it; a run for which 
 A machine is its branch, however it is written (X, origin/X, remotes/origin/X, refs/...): a REF that names no branch (a
 commit's id, X^{commit}, a tag) gives records and result files and no token rows. A REF whose token file would have a
 longer name than the file system allows is refused before anything is copied. A machine without rows
-and whatever is left out are gaps; none of them changes `complete`, `comparable` or what --check says. A round with
+and whatever is left out are gaps; none of them changes `complete`, `comparable` or --check's exit code. A round with
 no `machines`, no rows from a branch and no game that records a fact of its own has no `tokens`: it was stored
 before they were collected.
 """
@@ -104,6 +109,8 @@ SIM = "agents/sim/sim.py"  # its command also writes a settings file beside its 
 ASKED = ("mode", "seed", "skill", "healed", "teams", "replay", "after_loss", "levels", "levers")  # of a settings file: the setting; the rest is what it was fought with
 UNKNOWN = "unknown"
 NOT_ITS = "not the file its record names"
+GONE = "not here as a file, and its record names it"
+LINKED = "a link or is reached through one"
 HASHES = ("commit", "rom_sha1")  # the facts that say which game was played
 SHA = r"[0-9a-f]{40}"
 TOKENS = {"players": "agents/results/playthrough_runs.csv", "interviewers": "agents/results/interview_cost.csv"}  # as a machine's branch holds them
@@ -192,11 +199,19 @@ def records_of(folder: Path) -> list[Path]:
     return sorted(folder.glob("record-try*.json"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
 
 
+def command_in(text: str | bytes) -> list:
+    """The command of a job's record, from the record's text; [] where it cannot be read."""
+    try:
+        command = json.loads(text)["command"]
+        return command if isinstance(command, list) else []
+    except (ValueError, KeyError, TypeError, RecursionError):
+        return []
+
+
 def command_of(record: Path) -> list:
     try:
-        command = json.loads(record.read_text())["command"]
-        return command if isinstance(command, list) else []
-    except (OSError, ValueError, KeyError, TypeError, RecursionError):
+        return command_in(record.read_text())
+    except (OSError, ValueError):
         return []
 
 
@@ -216,17 +231,16 @@ def settings_files(command: list, own: str) -> list[str]:
             if runs_sim(command) and option == "--out" and isinstance(word, str) and plain_name(word, own)]
 
 
-def named_results(record: Path, own: str) -> list[str]:
+def named_results(command: list, own: str) -> list[str]:
     """The paths a record's command names after --out and --summary, as they are written there, and the settings file
     that goes with them."""
-    command = command_of(record)
     named = [word for option, word in zip(command, command[1:]) if option in WRITES and isinstance(word, str)]
     return list(dict.fromkeys(named + settings_files(command, own)))
 
 
 def own_file(word: str, root: Path, own: str) -> bool:
     """The path is a file's plain name in the job's own folder `own`, and no symlink lies on the way to it."""
-    return plain_name(word, own) and (root / word).resolve() == root.resolve() / word
+    return plain_name(word, own) and not (root / word).is_symlink() and (root / word).resolve() == root.resolve() / word  # resolve() keeps a loop as it is
 
 
 def bytes_of(path: Path) -> bytes | None:
@@ -247,30 +261,35 @@ def recorded_results(record: Path) -> list | None:
     return said if isinstance(said, list) else []
 
 
-def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str], list[str], bool]:
-    """(the result files of a job's newest record that are there, with size and sha1; those that are not; the files here
-    that are not the ones that record names, which the second list holds too; whether that record has `results`)."""
-    there, missing, other, records = [], [], [], records_of(folder)
+def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str], dict[str, str], bool]:
+    """(the result files of a job's newest record that are there, with size and sha1; those that are not; what is wrong
+    with each that was swapped or deleted, by its path, which the second list holds too; whether that record has
+    `results`)."""
+    there, missing, wrong, records = [], [], {}, records_of(folder)
     said = recorded_results(records[-1]) if records else None
     own = folder.relative_to(root).as_posix()
-    for word in named_results(records[-1], own) if records else []:
+    for word in named_results(command_of(records[-1]), own) if records else []:
+        named = [one for one in said or [] if isinstance(one, dict) and one.get("path") == word]
         if not own_file(word, root, own):
+            if plain_name(word, own):  # a link lies on the way: something was put in the file's place
+                wrong[word] = LINKED
             missing.append(f"{word} (not a file of the job's own folder)")
         elif not (root / word).is_file():
+            if named:
+                wrong[word] = GONE
             missing.append(word)
         elif (data := bytes_of(root / word)) is None:
             missing.append(f"{word} (cannot be read)")
         else:
             found = {"path": word, "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()}
-            named = [one for one in said or [] if isinstance(one, dict) and one.get("path") == word]
             if said is not None and (not named or any(one != found for one in named)):  # also a file emptied since
-                other.append(word)
+                wrong[word] = NOT_ITS
                 missing.append(f"{word} ({NOT_ITS})")
             elif not data:
                 missing.append(f"{word} (empty)")
             else:
                 there.append(found)
-    return there, missing, other, said is not None
+    return there, missing, wrong, said is not None
 
 
 def runs_in(settings_file: Path) -> list[dict] | str:
@@ -315,17 +334,18 @@ def tries_of(folder: Path) -> list[dict]:
     return tries
 
 
-def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], list[str], list[str], dict[str, set[str]], list[str], list[str]]:
+def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], list[str], list[str], dict[str, set[str]], list[str], list[str], list[str]]:
     """(the planned jobs with their tries and result files, the ids with no record, the ids whose newest try did not
     end as done or whose result files are not all there, the ROMs each simulator job's settings file names, the faults
-    of files that are not the ones their record names, the gaps for files whose record names none)."""
-    jobs, missing, failed, roms, faults, gaps = [], [], [], {}, [], []
+    of files that were swapped or deleted, the gaps for files whose record names none, the ids of the simulator jobs
+    whose settings file is one of those faults)."""
+    jobs, missing, failed, roms, faults, gaps, untrusted = [], [], [], {}, [], [], []
     planned = description.get("jobs", [])
     extra = sorted(p.name for p in (folder / "jobs").iterdir() if p.is_dir() and p.name not in planned) if (folder / "jobs").is_dir() else []
     for job_id in [*planned, *extra]:
         tries = tries_of(folder / "jobs" / job_id)
-        there, without, other, says = results_of(folder / "jobs" / job_id, root)
-        faults += [f"job {job_id}: {word} is {NOT_ITS}" for word in other]
+        there, without, wrong, says = results_of(folder / "jobs" / job_id, root)
+        faults += [f"job {job_id}: {word} is {why}" for word, why in wrong.items()]
         if there and not says:
             gaps.append(f"job {job_id}: its record names no `results`, so these files are not shown to be the machine's: "
                         + ", ".join(Path(result["path"]).name for result in there))
@@ -346,8 +366,10 @@ def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], li
             read = [result["path"] for result in there if result["path"] in beside]  # only a file that passed as a result file is read
             entry["sim"] = runs_in(root / read[-1]) if read else UNKNOWN
             roms[job_id] = roms_in(root / read[-1]) if read else set()
+            if any(word in wrong for word in beside):
+                untrusted.append(job_id)
         jobs.append(entry)
-    return jobs, missing, failed, roms, faults, gaps
+    return jobs, missing, failed, roms, faults, gaps, untrusted
 
 
 def shown(setting: str) -> str:
@@ -454,6 +476,7 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict]) ->
     for path in files:
         try:
             data = json.loads(path.read_text())
+            assert isinstance(data, dict)  # valid JSON need not be an object: `[]` has no `get`
             unreadable = data.get("unreadable", [])
             assert isinstance(data["branch"], str) and isinstance(unreadable, list)  # a file that is not whole is in no total
             held[data["branch"]] = {kind: [dict(row) for row in data[kind]] for kind in TOKENS}
@@ -594,7 +617,7 @@ def collect(round_id: str, root: Path = REPO, *, differs: list[str] = ()) -> dic
     except (OSError, ValueError, AssertionError, RecursionError):
         raise No(f"{ROUNDS}/{round_id}/round.json is missing or does not describe the round {round_id}") from None
     games, missing_games, faults = games_of(description, root)
-    jobs, missing_jobs, failed_jobs, job_roms, job_faults, unshown = jobs_of(description, folder, root)
+    jobs, missing_jobs, failed_jobs, job_roms, job_faults, unshown, untrusted = jobs_of(description, folder, root)
     failed_games = [g["name"] for g in games if g["files"]["missing"] or g["state"] != "done"]  # playing, parked, new, stuck: none of them is a finished game
     faults += [*job_faults, *differs]
     faults += [f"{g['name']}: its status.json says type {g['type_in_status']}, and its folder's name says {g['type']}" for g in games if "type_in_status" in g]
@@ -636,6 +659,8 @@ def collect(round_id: str, root: Path = REPO, *, differs: list[str] = ()) -> dic
         comparable = UNKNOWN
     elif comparable == "yes" and another_rom:
         comparable, why_unknown = UNKNOWN, f"{len(another_rom)} simulator jobs have a settings file that names another ROM than their record"
+    elif comparable == "yes" and untrusted:  # it is not read, so what it names is not known
+        comparable, why_unknown = UNKNOWN, f"{len(untrusted)} simulator jobs have a settings file that was swapped or deleted (see the faults), and it is not read"
     if comparable == "no":
         gaps.append(f"not comparable: {len(commits)} commits and {len(roms)} ROMs among the round's games and jobs"
                     + ("" if own["commit"] in (UNKNOWN, *commits) else f"; none is the commit the round records ({own['commit'][:10]})")
@@ -690,7 +715,7 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO, *, differs: 
     """Copies out of one branch the result files of the newest record here of each job (named_results), when that record
     says done and the branch has it as it is here. Returns what it did, line by line; a file that is here with other
     bytes is kept, and its line is also added to `differs`, also where the branch's record of that try has other
-    content than the one here."""
+    content than the one here: then the files that only the branch's record names are looked at too."""
     base = f"{ROUNDS}/{round_id}/jobs"
 
     lines = []
@@ -701,7 +726,8 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO, *, differs: 
         own, newest, done = f"{base}/{folder.name}", records[-1], says_done(tries_of(folder)[-1])
         theirs = on_branch(root, ref, f"{own}/{newest.name}")  # the branch's record of that try
         same_run = theirs == newest.read_bytes()
-        for word in named_results(newest, own):
+        named = named_results(command_of(newest), own) + ([] if theirs is None else named_results(command_in(theirs), own))
+        for word in dict.fromkeys(named):
             if not own_file(word, root, own):
                 if same_run:
                     lines.append(f"{ref}: {own}/{newest.name} names {word}, which is not a file of the job's own folder: not taken")
@@ -767,6 +793,16 @@ def tokens_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
     return lines + [f"{ref}: took {len(rows['players'])} players' and {len(rows['interviewers'])} interviewers' token rows into {kept}"]
 
 
+def each_branch_once(root: Path, refs: list[str]) -> list[str]:
+    """The REFs in their order, without one that names the same branch at the same commit as an earlier one."""
+    found = {}
+    for ref in refs:
+        commit = subprocess.run(["git", "-C", str(root), "rev-parse", "--verify", "--quiet", "--end-of-options", f"{ref}^{{commit}}"],
+                                capture_output=True, text=True).stdout.strip()
+        found.setdefault((branch_of(root, ref), commit) if commit else ref, ref)  # what git cannot read is told apart by its words
+    return list(found.values())
+
+
 def from_branches(round_id: str, refs: list[str], root: Path = REPO, *, differs: list[str] | None = None) -> list[str]:
     """The records of every branch first, then the result files: these are judged by the newest record of all. Then each
     branch's token rows. No, before anything is copied, for a branch whose token file the file system cannot name.
@@ -775,6 +811,7 @@ def from_branches(round_id: str, refs: list[str], root: Path = REPO, *, differs:
     for ref in refs:
         if (length := len(token_file(branch_of(root, ref)))) > longest:
             raise No(f"{ref}: the file for its token rows would have a name of {length} characters, and this file system allows {longest}: nothing is copied")
+    refs = each_branch_once(root, refs)
     lines = [line for ref in refs for line in from_branch(round_id, ref, root)]
     lines += [line for ref in refs for line in results_from_branch(round_id, ref, root, differs=differs)]
     return lines + [line for ref in refs for line in tokens_from_branch(round_id, ref, root)]

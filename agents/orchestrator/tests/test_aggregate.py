@@ -215,8 +215,8 @@ class MadeUp(unittest.TestCase):
         away.write_bytes(b"not the job's")
         self.branch("linked-there", lambda: self.sim("sim-fire", 7, files={"sim.csv": b"rows", "summary.csv": b"table"}))
         self.sim("sim-fire", 7)
-        for target in (away, away.with_name("not-there.csv")):
-            link = self.root / self.own("sim-fire", "sim.csv")
+        link = self.root / self.own("sim-fire", "sim.csv")
+        for target in (away, away.with_name("not-there.csv"), link):  # the last: a link to itself
             link.unlink(missing_ok=True)
             link.symlink_to(target)
             self.assertIn("is not a file of the job's own folder", " ".join(aggregate.results_from_branch("r9", "linked-there", self.root)))
@@ -459,13 +459,143 @@ class MadeUp(unittest.TestCase):
                 m = aggregate.collect("r9", self.root)
                 self.assertEqual(m["faults"], [self.not_its(name) for name in ("sim.csv", "summary.csv", "sim.json")])
         self.left("sim-fire")
-        (self.root / self.own("sim-fire", "summary.csv")).unlink()  # a file that is not here is missing, and no fault
+        (self.root / self.own("sim-fire", "summary.csv")).unlink()  # a file the record names and that is not here is a fault too
         m = aggregate.collect("r9", self.root)
-        self.assertEqual((m["complete"], m["faults"], m["jobs"][0]["missing_results"]), ("no", [], [self.own("sim-fire", "summary.csv")]))
+        self.assertEqual((m["complete"], m["faults"], m["jobs"][0]["missing_results"]), ("no", [self.gone("summary.csv")], [self.own("sim-fire", "summary.csv")]))
         (self.root / self.own("sim-fire", "summary.csv")).write_bytes(b"")
         self.left("sim-fire")  # the job itself left it empty
         m = aggregate.collect("r9", self.root)
         self.assertEqual((m["faults"], m["jobs"][0]["missing_results"]), ([], [self.own("sim-fire", "summary.csv") + " (empty)"]))
+
+    def gone(self, name: str) -> str:
+        return f"job sim-fire: {self.own('sim-fire', name)} is not here as a file, and its record names it"
+
+    def linked(self, name: str) -> str:
+        return f"job sim-fire: {self.own('sim-fire', name)} is a link or is reached through one"
+
+    def test_a_result_file_that_was_swapped_or_deleted_is_named_in_the_faults_once(self) -> None:
+        outside = tempfile.TemporaryDirectory()
+        self.addCleanup(outside.cleanup)
+        away = Path(outside.name).resolve() / "away.csv"
+        away.write_bytes(b"other bytes")
+        self.describe(games={}, jobs=["sim-fire"])
+        self.fought("sim-fire", settings_file())
+        path = self.root / self.own("sim-fire", "sim.csv")
+
+        def said(faults: list[str]) -> None:
+            m = aggregate.collect("r9", self.root)
+            self.assertEqual((m["complete"], m["failed"]["jobs"], m["faults"]), ("no", ["sim-fire"], faults))
+            self.assertEqual([line for line in aggregate.summary(m) if line.startswith("FAULT")], [f"FAULT: {fault}" for fault in faults])
+            self.assertEqual(self.check(), 1)
+
+        for results in (False, True):  # a link is a fault with the record's field and without it
+            if results:
+                self.left("sim-fire")
+            for target in (away, path.with_name("summary.csv"), away.with_name("not-there.csv"), path):  # the last: itself
+                with self.subTest(results=results, target=target.name):
+                    path.unlink()
+                    path.symlink_to(target)
+                    said([self.linked("sim.csv")])
+            path.unlink()
+            with self.subTest(results=results, shape="deleted"):
+                said([self.gone("sim.csv")] if results else [])  # without the field nothing says that the file was ever there
+            with self.subTest(results=results, shape="a folder in its place"):
+                path.mkdir()
+                said([self.gone("sim.csv")] if results else [])
+                path.rmdir()
+            path.write_bytes(b"rows")
+
+    def test_a_settings_file_that_was_swapped_or_deleted_leaves_the_round_not_shown_comparable(self) -> None:
+        other, why = "3" * 40, "not shown comparable: 1 simulator jobs have a settings file that was swapped or deleted (see the faults), and it is not read"
+        self.describe(games={}, jobs=["sim-fire"])
+        self.fought("sim-fire", settings_file())
+        self.left("sim-fire")
+        saved = self.root / self.own("sim-fire", "sim.json")
+        self.assertEqual((aggregate.collect("r9", self.root)["comparable"], self.check()), ("yes", 0))
+        away = self.root / "away.json"
+        away.write_bytes(settings_file())
+        for shape, make in (("another ROM", lambda: saved.write_bytes(settings_file(rom=other))), ("the same ROM", lambda: saved.write_bytes(settings_file("b" * 12))),
+                            ("emptied", lambda: saved.write_bytes(b"")), ("a link", lambda: saved.symlink_to(away)), ("deleted", lambda: None)):
+            with self.subTest(shape):
+                saved.unlink(missing_ok=True)
+                make()
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["complete"], m["comparable"], m["jobs"][0]["sim"], self.check()), ("no", "unknown", "unknown", 1))
+                self.assertIn(why, m["gaps"])
+        saved.write_bytes(settings_file())
+        (self.root / self.own("sim-fire", "sim.csv")).write_bytes(b"other bytes")  # a table that was swapped says nothing about the ROM
+        self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "yes")
+        self.describe(games={}, jobs=["sim-fire"], recorded={"commit": COMMIT, "rom_sha1": other})
+        saved.unlink()
+        self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "no")  # the stronger word stays
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_a_branch_named_twice_is_read_once(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"])
+        self.repository()
+        self.branch("slot-3", lambda: self.fought("sim-fire", settings_file()))
+        self.git("update-ref", "refs/remotes/origin/slot-3", "slot-3")
+        self.run_main("--from-branch", "slot-3")
+        (self.root / self.own("sim-fire", "sim.csv")).write_bytes(b"other bytes")
+        differs = f"{self.own('sim-fire', 'sim.csv')} is here already with other content: kept as it is, not overwritten"
+        manifest = self.round / "manifest.json"
+        for again in ("slot-3", "refs/heads/slot-3", "origin/slot-3"):
+            with self.subTest(again):
+                code, printed = self.run_main("--from-branch", "slot-3", "--from-branch", again)
+                self.assertEqual((code, json.loads(manifest.read_text())["faults"]), (0, [f"slot-3: {differs}"]))
+                self.assertEqual(printed.count("nothing new"), 1)
+        self.assertEqual(aggregate.from_branches("r9", ["slot-9", "slot-9"], self.root), aggregate.from_branches("r9", ["slot-9"], self.root))
+        shutil.rmtree(self.round / "jobs")  # untracked here, and in the way of the checkout
+        self.git("checkout", "-q", "slot-3")  # the machine's local branch moves on: its two names are two states, and both are read
+        (self.root / "notes.txt").write_text("more\n")
+        self.git("add", "notes.txt")
+        self.git("commit", "-q", "-m", "moved on")
+        self.git("checkout", "-q", "main")
+        self.run_main("--from-branch", "slot-3")
+        (self.root / self.own("sim-fire", "sim.csv")).write_bytes(b"other bytes")
+        self.run_main("--from-branch", "slot-3", "--from-branch", "origin/slot-3")
+        self.assertEqual(json.loads(manifest.read_text())["faults"], [f"slot-3: {differs}", f"origin/slot-3: {differs}"])
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_a_record_changed_by_hand_does_not_hide_a_file_that_the_branchs_record_names(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"])
+        self.repository()
+        self.branch("slot-3", lambda: self.fought("sim-fire", settings_file()))
+        self.run_main("--from-branch", "slot-3")
+        record, manifest = self.root / self.own("sim-fire", "record-try1.json"), self.round / "manifest.json"
+        whole = json.loads(record.read_text())
+        (self.root / self.own("sim-fire", "summary.csv")).write_bytes(b"other bytes")
+        differs = f"slot-3: {self.own('sim-fire', 'summary.csv')} is here already with other content: kept as it is, not overwritten"
+        for shape, command in (("no --summary", whole["command"][:-2]), ("no command", []), ("another spelling", [*whole["command"][:-1], "./" + whole["command"][-1]])):
+            with self.subTest(shape):
+                record.write_text(json.dumps({**whole, "command": command}))
+                code, printed = self.run_main("--from-branch", "slot-3")
+                m = json.loads(manifest.read_text())
+                self.assertEqual((code, m["complete"], m["faults"]), (0, "no", [differs]))
+                self.assertIn(f"FAULT: {differs}\n", printed)
+        record.write_text(json.dumps({**whole, "command": []}))
+        (self.root / self.own("sim-fire", "summary.csv")).unlink()  # not here at all: nothing differs, and it is not taken for this record
+        code, printed = self.run_main("--from-branch", "slot-3")
+        self.assertIn("summary.csv not taken: the branch does not have the job's newest record here", printed)
+        self.assertFalse((self.root / self.own("sim-fire", "summary.csv")).exists())
+
+    def test_the_opening_text_says_the_exit_code_where_it_means_it(self) -> None:
+        text = " ".join(aggregate.__doc__.split())
+        self.assertNotIn("what --check says", text)
+        self.assertEqual(text.count("--check's exit code"), 3)
+
+    def test_a_token_file_that_holds_no_object_is_a_gap_and_no_traceback(self) -> None:
+        self.four_games()
+        for name in self.FOUR:  # a round that is complete and shown comparable, so that --check ends with 0
+            self.game(name, again=True, commit=COMMIT, rom_sha1=ROM, started="2027-01-05T09:00:00Z")
+        self.rows_of("slot-3", [(self.FOUR[0], "100")])
+        path = self.round / "tokens/slot-4.json"
+        for text in ("[]", "[1]", "5", "null", '"a string"', "true"):
+            with self.subTest(text=text):
+                path.write_text(text)
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["complete"], m["tokens"]["total_without_caretakers"], self.check()), ("yes", 100000, 0))
+                self.assertIn("tokens/slot-4.json cannot be read: its rows are in no total", m["gaps"])
 
     def test_a_record_without_results_is_a_gap_and_no_fault(self) -> None:
         self.describe(games={}, jobs=["sim-fire"])
