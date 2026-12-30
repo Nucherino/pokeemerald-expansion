@@ -30,10 +30,17 @@ is meant to be.
 Exit code 0: nothing changed. 1: each changed or missing path is printed. 3: not run, BASE is not in this clone (a
 shallow clone), or something stands where DEV should be that cannot be read as a commit, or a tree needed to list the
 watched files of DEV's commit, or a file the check has to compare, cannot be read. Not run is not a pass.
+For a file on disk that cannot be read, or one in a folder that may not be entered, the line names the first such path
+the check comes to. That run compares nothing, so it lists no change elsewhere.
 Limits: a lost tree of the last commit, or of the watched places of BASE, that listing DEV's watched files does not read
 (also one that DEV shares, such as that of docs/) ends in a traceback with exit code 1, a failure and not "not run".
-Where git cannot look for BASE because it cannot read the refs, as with a packed-refs cut in the middle of a line, the
-line printed speaks of a shallow clone, also in a clone that is not one (exit code 3).
+Where git cannot look for BASE because it cannot read the refs, as with a packed-refs cut in the middle of a line or
+one that may not be read, the line printed speaks of a shallow clone, also in a clone that is not one (exit code 3); the
+`git fetch --unshallow` it advises fails in such a complete clone.
+A named pipe where git itself opens a file of the clone's .git hangs the check, but for DEV's own file and packed-refs,
+which are looked at first: so one in place of .git/HEAD, of your branch's ref, of .git/config, .git/shallow or
+.git/objects/info/alternates, or of a loose object that is read (a commit, a tree, or the blob of a file or closed
+ticket compared line by line), and a symbolic ref that leads to one.
 The last line counts what is changed or missing. A clone without origin/dev that has no fault ends with 0 too, but its
 last line has no such count: it says that nothing differs from the audit's commit and that it was not compared with
 origin/dev. The push gate reads a pass from the count, so it does not count that run.
@@ -87,6 +94,10 @@ LINK = "120000"  # the mode git gives a link
 
 class Lost(Exception):
     """A file the check has to compare, whose bytes git cannot give: (its path, its blob's id)."""
+
+
+class Unreadable(Exception):
+    """A file on disk that the check has to compare and cannot read: (its path, why)."""
 
 
 def blob(name: str, path: str) -> bytes:
@@ -211,18 +222,30 @@ def way(path: str) -> list[str]:
 
 
 def on_disk(paths: list[str]) -> dict[str, tuple[str, str]]:
-    """As `at`, of these paths in the working tree. A link on the way to one is listed under its own name."""
+    """As `at`, of these paths in the working tree. A link on the way to one is listed under its own name. Raises
+    Unreadable where one cannot be looked at or read."""
     # core.filemode false: a disk that keeps no modes, so none is compared there
     modes = git("config", "--type=bool", "--default=true", "core.filemode").strip() == b"true"
     state, there = {}, []
     for path in paths:
-        link = next((part for part in way(path) if (ROOT / part).is_symlink()), None)
-        if link:
-            state[link] = (LINK, "")
-        elif (ROOT / path).is_file():
-            there.append(path)
+        try:
+            link = next((part for part in way(path) if (ROOT / part).is_symlink()), None)
+            if link:
+                state[link] = (LINK, "")
+            elif (ROOT / path).is_file():
+                there.append(path)
+        except OSError as error:  # such as a folder on the way that may not be entered
+            raise Unreadable(path, error.strerror) from None
     # --no-filters: the bytes on disk, which are what the simulator hashes
-    ids = git("hash-object", "--no-filters", "--stdin-paths", input="\n".join(there).encode()).decode().split()
+    try:
+        ids = git("hash-object", "--no-filters", "--stdin-paths", input="\n".join(there).encode()).decode().split()
+    except subprocess.CalledProcessError:
+        for path in there:  # which one could git not read?
+            try:
+                (ROOT / path).read_bytes()
+            except OSError as error:
+                raise Unreadable(path, error.strerror) from None
+        raise  # none: the fault is not a file's
     for path, blob in zip(there, ids):
         mode = "100755" if (ROOT / path).stat().st_mode & 0o100 else "100644"
         state[path] = (mode if modes else "", blob)
@@ -313,7 +336,13 @@ def main() -> int:
     paths = list(PINNED)
     for files, tickets in held.values():
         paths += [*files, *tickets, *(place for path in tickets for place in reopened(path))]
-    disk = on_disk(list(dict.fromkeys(paths)))
+    try:
+        disk = on_disk(list(dict.fromkeys(paths)))
+    except Unreadable as unreadable:
+        path, reason = unreadable.args
+        print(f"not run: {path} on disk cannot be read ({reason}), and the check has to compare it. Nothing was compared. "
+              "Run the check again when the file, and each folder above it, can be read.")
+        return 3
     head = at("HEAD")
     found = {}
     try:

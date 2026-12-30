@@ -147,19 +147,26 @@ git rev-list --count HEAD..origin/dev
 
 If it is not 0, take `origin/dev` into your own branch and run the check again. What it still reports is a fault.
 
-Exit code 3 has four messages. `WHY` stands for the script's reason, `ID` for the first ten characters of an
-object's id, `PATH` for a file of the repository and `XX/REST` for its object's file:
+Exit code 3 has five messages. `WHY` stands for the script's reason, `REASON` for the system's, `ID` for the
+first ten characters of an object's id, `PATH` for a file of the repository and `XX/REST` for its object's file:
 
 ```
 not run: the audit's commit 68370714b7 is not in this clone (a shallow clone?). `git fetch --unshallow` brings it.
 not run: refs/remotes/origin/dev is there but cannot be read as a commit (WHY). Remove WHAT by hand, in the clone's .git (a worktree uses the main checkout's), then `FETCH`.
 not run: refs/remotes/origin/dev names ID, and a tree of that commit is not in this clone or is damaged. Clone again, or try `git fetch --refetch origin dev:refs/remotes/origin/dev` (it brings a missing object, not a damaged one).
+not run: PATH on disk cannot be read (REASON), and the check has to compare it. Nothing was compared. Run the check again when the file, and each folder above it, can be read.
 not run: git cannot read PATH (blob ID), which the check has to compare: the object is not in this clone or is damaged. Remove the file objects/XX/REST in the clone's .git if it is there, then `git fetch --refetch origin dev:refs/remotes/origin/dev`, or clone again. A fetch does not bring what only this clone had.
 ```
 
 `WHAT` is what the script says to remove. `FETCH` is `git fetch origin dev:refs/remotes/origin/dev`, with
-`--refetch` where the object the ref names is lost. Where removing does not mend the fault (such as a
-`packed-refs` that may not be read), the line says `Put that right` in place of `Remove WHAT`.
+`--refetch` where the object the ref names is lost.
+
+Where `refs/remotes` in the clone's `.git` may not be entered, the line says `Put that right` in place of
+`Remove WHAT`. Where `refs/remotes/origin` may not be entered, it says `Remove ...`, but the file it names cannot
+be removed, and the message stays. In both cases, give back the right to enter the folder, then run the check
+again. A `packed-refs` that may not be read prints neither: it prints the first message, of a shallow clone, and
+the `git fetch --unshallow` that message advises fails in a complete clone. Give back the right to read the file,
+then run the check again.
 
 Removing what a line names, and fetching, change the clone's `.git`, which all its worktrees share. Where others
 work in the clone, tell the orchestrator first.

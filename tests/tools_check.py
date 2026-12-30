@@ -2209,6 +2209,72 @@ class Evidence(Folder):
             self.do_as_told(clone, said)
             self.compared(clone, dev)
 
+    # A file on disk that may not be read. The first three need a run that a file's permissions stop.
+
+    def unreadable_line(self, path: str) -> str:
+        return (f"not run: {path} on disk cannot be read (Permission denied), and the check has to compare it. Nothing was "
+                "compared. Run the check again when the file, and each folder above it, can be read.")
+
+    def not_read(self, taken: str, named: str) -> None:
+        """With no right to `taken`, a file or folder of the made-up repository, the check is not run and names `named`."""
+        path = self.repo / taken
+        mode = path.stat().st_mode
+        path.chmod(0)
+        self.addCleanup(path.chmod, mode)
+        try:
+            os.listdir(path) if path.is_dir() else path.read_bytes()
+        except PermissionError:
+            code, said = self.check()
+            self.assertEqual((code, said.splitlines()), (3, [self.unreadable_line(named)]))
+        else:
+            self.skipTest("this run may read every file, whatever its permissions (as root does)")
+
+    def test_a_stored_file_that_may_not_be_read(self) -> None:
+        self.not_read("agents/saved_runs/run/game.sav", "agents/saved_runs/run/game.sav")
+
+    def test_a_closed_ticket_that_may_not_be_read(self) -> None:
+        self.not_read(self.TICKET, self.TICKET)
+
+    def test_a_saved_run_s_folder_that_may_not_be_read(self) -> None:
+        self.not_read("agents/saved_runs/run", "agents/saved_runs/run/game.sav")
+
+    def test_a_refused_read_is_not_run_also_where_every_file_can_be_read(self) -> None:
+        """The disk's refusal stood in for, since the three tests above are skipped as root."""
+        spec = importlib.util.spec_from_file_location("evidence_refused", self.script)
+        checked = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checked)
+        name = "agents/results/sim.csv"
+        refused, real_git = checked.ROOT / name, checked.git
+
+        def no_hash(*args: str, **more) -> bytes:  # as git ends when it may not open a file
+            if args[0] == "hash-object":
+                raise subprocess.CalledProcessError(128, args)
+            return real_git(*args, **more)
+
+        def refusing(method: str):
+            real = getattr(Path, method)
+
+            def call(path: Path):
+                if path == refused:
+                    raise PermissionError(errno.EACCES, "Permission denied")
+                return real(path)
+            return mock.patch.object(Path, method, call)
+
+        # the file cannot be opened; then the look itself is refused, as below a folder that may not be entered
+        for held, patches in (("the file", (mock.patch.object(checked, "git", no_hash), refusing("read_bytes"))),
+                              ("the look", (refusing("is_symlink"),))):
+            with self.subTest(held=held), contextlib.redirect_stdout(io.StringIO()) as out:
+                for patch in patches:
+                    patch.start()
+                try:
+                    code = checked.main()
+                finally:
+                    mock.patch.stopall()
+                self.assertEqual((code, out.getvalue().splitlines()), (3, [self.unreadable_line(name)]))
+        # git fails and no file is refused: that is not a file's fault, and it stays a failure
+        with mock.patch.object(checked, "git", no_hash), self.assertRaises(subprocess.CalledProcessError):
+            checked.main()
+
 class AnimSheet(Folder):
     """anim_sheet.py's --before, with a stand-in for the emulator and one for Pillow (no game, and neither is needed): a
     picture is a file of JSON that says what was pasted where and what was written where."""
