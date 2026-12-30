@@ -2,14 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (3)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-191](open/TLS-191-the-guard-over-the-build-files-names-app.md) | tools | engineering | The guard over the build files names `app/makefile` too | normal | 2 | small |  | coder-108 | code-reviewer |
-| [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  | coder-104 | code-reviewer |
-| [TLS-196](open/TLS-196-the-ticket-check-names-an-archived-ticke.md) | tools | engineering | The ticket check names an archived ticket it cannot read, and goes on | normal | 1 | small |  | coder-110 | code-reviewer |
-
 ## Implementing (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -41,7 +33,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-031](open/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  |  |  |
 | [TLS-162](open/TLS-162-an-animation-sheet-keeps-the-picture-fro.md) | tools | art | An animation sheet keeps the picture from before the change | low | 1 | small |  |  |  |
 
-## Proposed (20)
+## Proposed (21)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -62,11 +54,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-172](open/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** |  |  |
 | [TLS-181](open/TLS-181-the-seats-that-only-read-are-given-a-lis.md) | tools | engineering | The seats that only read are given a list of tools, and it is shown that each still does its work | normal | 1 | small | **yes** |  |  |
 | [TLS-184](open/TLS-184-a-file-named-like-a-standard-module-cann.md) | tools | engineering | A file named like a standard module cannot stand beside the gate's scripts unnoticed | normal | 1 | small |  |  |  |
+| [TLS-199](open/TLS-199-the-guard-over-the-build-files-names-the.md) | tools | engineering | The guard over the build files names the make files the build includes and runs in other folders | normal | 1 | small |  |  |  |
 | [TLS-185](open/TLS-185-the-guard-over-what-approves-a-paid-job.md) | tools | engineering | The guard over what approves a paid job also names the scripts that start players | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** |  |  |
 | [TLS-158](open/TLS-158-the-interviewer-asks-a-player-that-reads.md) | tools | player-experience | The interviewer asks a player that reads the game as text nothing about looks | low | 1 | small | **yes** |  |  |
 
 ## Closed
 
-- Complete: 327, in [CLOSED.md](CLOSED.md)
+- Complete: 330, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

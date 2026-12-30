@@ -3,7 +3,7 @@ id: TLS-166
 team: tools
 owner_team: engineering
 title: The reference pages say where each unsafe path stands today, and the script sees a table changed by another way
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -54,6 +54,7 @@ that says what it found.
 - The 24 existing tests pass unchanged.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`fd73b723`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
 
 
 ## Log
@@ -76,3 +77,6 @@ that says what it found.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit fd73b723f1847a063ce8b5d9a7be32a3f183b6b3: QA of TLS-166 at e0f314fd: ready; 41 tests OK, pages 0 differ, 15/15 Status, Disposition and Since word for word, refusals write no page. Should-fix: a loop over a slice of a list of lists passes and the script's text does not name it. Notes: vars()/locals() and redefined helpers unseen.
+- 2026-12-30, orchestrator: The line above is QA's own (an agent that built and reviewed none of it, in a checkout of its own at `fd73b723`): ready, no must-fix. Its should-fix corrects a line of the orchestrator above: 'each named in the script's own text' is not true of one limit. A loop over a SLICE of a list of lists that changes the rows is not refused, and the script's text does not say so (it says a loop over the lists a table holds is found); `ticket.py` has no table that is a list of lists today. The sentence, and with it `vars()` and `locals()` as twins of the refused `globals()`, comes into the script's text with TLS-177, whose paths hold the script. QA's notes: a sentence of docs/WORKFLOWS.md and one of agents/README.md say a little more than the script does (to DOC-031); forms of the register that were unseen before this ticket too (a second Status row wins; a path's heading in bold joins the path above; a heading written another way) stay: the register is one file that the orchestrator writes and a reviewer reads, and today each path has its Since row, so a lost heading is refused.
+- 2026-12-30, orchestrator: review to complete. QA found it ready on the merged state (`fd73b723`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change

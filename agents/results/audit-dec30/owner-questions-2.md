@@ -238,26 +238,27 @@ Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose files it
 reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow test's two readers
 still differ on two shapes), DOC-028 (three sentences about the settings check that are not exact), TLS-188 (two
 places the settings check does not look) and TLS-189 (a reference page names a guarded file that is not there). At
-12:33: TLS-190 (the queue gives no slot to a players or simulator job whose commit `dev` does not hold; today only
-the machine refuses, after its session is paid for) and DOC-029 (one sentence of the reviewer's role file). At
+12:33: TLS-190 (the queue gives no slot to a players or simulator job whose commit `dev` does not hold; before it
+only the machine refused, after its session was paid for) and DOC-029 (one sentence of the reviewer's role file). At
 12:45: TLS-191 (the guard over the build files misses one spelling, `app/makefile`). By 13:09: TLS-192 (the
 evidence check's opening text says more than its code does), TLS-194 (four edges of the queue's script with
 entries written by hand) and DOC-030 (the check machine's brief and the landing's steps, after the first run on
 real machines). At 13:48, from QA of nine merged tickets: TLS-195 (the evidence check ends in a traceback for a
 stored file it may not read; two guides name the wrong line), TLS-196 (the ticket check does not name an archived
 ticket it cannot read), TLS-197 (the interviewers' cost rows record local time) and DOC-031 (two inexact
-sentences). Where they stand at 14:05: ten are built and closed (DOC-023, TLS-182, DOC-027, DOC-028, TLS-189,
-TLS-183, DOC-029, TLS-178, TLS-187, TLS-192); two are accepted by their reviewers and are being merged (TLS-186,
-TLS-190); three are with builders (TLS-188, TLS-191, TLS-196); the other eight wait their turn. Four more
-follow-ups were filed and are NOT approved, because each changes a rule: TLS-184 (a tracked Python file named like
-a standard module becomes a fault of the settings check), TLS-185 (a change to one of the three scripts that start
-players needs a second party's word), TLS-193 (three more ways past the settings check become faults: a linked
-`.claude` folder, hooks in a role file's head, a key written another way) and TLS-198 (point 31). The first three
-wait for this answer.
+sentences). Where they stand at 14:36: fourteen are built and closed (DOC-023, TLS-182, DOC-027, DOC-028, TLS-189,
+TLS-183, DOC-029, TLS-178, TLS-187, TLS-192, TLS-186, TLS-190, TLS-191, TLS-196); one is accepted by its reviewers
+and its documents are being written (TLS-188); one is with a builder (TLS-179); the other seven wait their turn.
+Five more follow-ups were filed and are NOT approved, because each changes a rule: TLS-184 (a tracked Python file
+named like a standard module becomes a fault of the settings check), TLS-185 (a change to one of the three scripts
+that start players needs a second party's word), TLS-193 (three more ways past the settings check become faults: a
+linked `.claude` folder, hooks in a role file's head, a key written another way), TLS-198 (point 31) and TLS-199
+(a change to a make file that the build includes or runs in another folder needs a second party's word, as
+`app/Makefile` does; filed at 14:36 from QA of TLS-191). All but TLS-198 wait for this answer.
 - A (usual practice): you confirm or strike each of the twenty-three by name, and say yes or no to TLS-184,
-  TLS-185 and TLS-193.
+  TLS-185, TLS-193 and TLS-199.
 - B (best fit): you confirm the twenty-three together; from now on a follow-up found in review is filed as
-  approved only when it changes no rule; TLS-184, TLS-185 and TLS-193 are built on your yes to each.
+  approved only when it changes no rule; TLS-184, TLS-185, TLS-193 and TLS-199 are built on your yes to each.
 - C: all go back to proposed; what is built of them is taken out again.
 
 **27. How many build at once.** `CLAUDE.md` says at most three coders at once. At times three coders worked

@@ -3,7 +3,7 @@ id: TLS-191
 team: tools
 owner_team: engineering
 title: The guard over the build files names `app/makefile` too
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -43,6 +43,7 @@ Every name GNU make reads in the two folders the build uses is guarded: three na
 - `docs/WORKFLOWS.md`, "Which checks for which change", names the same six (the writer's, at the merge).
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`fd73b723`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
 
 
 ## Log
@@ -59,3 +60,6 @@ Every name GNU make reads in the two folders the build uses is guarded: three na
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit fd73b723f1847a063ce8b5d9a7be32a3f183b6b3: QA of TLS-191 at d375174d: ready; only app/makefile added; over 33585 paths old against new, none asks fewer checks or guards, one asks more; pre_push.py's tree equal without its opening text; 80 tests OK; the renamed test fails on the old table.
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `fd73b723`): ready, no must-fix, no should-fix; over 33,585 paths, old table against new, none asks for fewer checks or guards and one asks for more. Its note: 'the two folders the build uses' is loose. The build also runs make in app/libagbsyscall and in the folders under app/tools/, whose Makefiles are under no guard, before and after this change (a made-up push of app/tools/gbafix/Makefile asks 7 checks and no second party's word). The documents say that what a guarded file runs is not guarded, so no sentence is untrue; a follow-up ticket is filed for those Makefiles.
+- 2026-12-30, orchestrator: review to complete. QA found it ready on the merged state (`fd73b723`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change

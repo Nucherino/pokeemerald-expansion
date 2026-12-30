@@ -3,7 +3,7 @@ id: TLS-196
 team: tools
 owner_team: engineering
 title: The ticket check names an archived ticket it cannot read, and goes on
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -45,6 +45,7 @@ the other faults and the count line.
 - The existing tests pass unchanged; `python3 agents/tickets/ticket.py check` on the repository: 0 faults.
 
 ## Decided
+2026-12-30: complete. QA found it ready on the merged state (`fd73b723`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
 
 
 ## Log
@@ -60,3 +61,6 @@ the other faults and the count line.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit fd73b723f1847a063ce8b5d9a7be32a3f183b6b3: QA of TLS-196 at 8160b738: ready; 63 made-up cases old against new: none went from exit 1 to 0, unreadable files are named and the count printed; healthy folder the same; 59 tests OK, both new ones fail on the old script; check 391 tickets 0 faults.
+- 2026-12-30, orchestrator: The line above is QA's own (in a checkout of its own at `fd73b723`): ready, no must-fix, no should-fix; in 63 made-up cases, old script against new, none went from exit 1 to 0. A correction of this ticket's 'What' and of the merge's message, from QA's note: for a folder named like a ticket the old line did name the file, inside the system's error text; 'no file name' was true of the ticket that is not UTF-8 only.
+- 2026-12-30, orchestrator: review to complete. QA found it ready on the merged state (`fd73b723`, a checkout of its own, an agent that built and reviewed none of it): no must-fix; the checks gave what was claimed and the new tests fail without the change
