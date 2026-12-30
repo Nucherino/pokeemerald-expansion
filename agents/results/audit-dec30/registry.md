@@ -79,7 +79,7 @@ Times are the passing records of the commit on `master` (`agents/results/checks/
 | S-SHOW | the showcase | `showcase/` | the page that presents the hack | S-REL | not checked by the gate [V: no rule names it beyond documents] | none | none | its wording; every update |
 | S-CI | the checks on GitHub | `.github/workflows/ci.yml` | the same checks on GitHub's machines | GitHub Actions | last run Dec 25 [V, `gh api`]; off since | none | TLS-119 | turning them on |
 | S-REL | the release build | `make release`, `agents/teams/release.md` | the patch people download | S-GAME | not run in this audit | the ROM | none | a release |
-| S-WORKTREE | a coder's own folder | `agents/teams/worktree.sh` | makes a worktree and a branch for one ticket from this folder's finished build, and refuses when that build is not of the commit: uncommitted changes under `app/`, a source newer than the ROM, a source a later commit took away, a ROM older than the folder's own log | S-GAME's build, git | read, not run in this audit: it needs a built main folder, and the audit's worktrees were made with `git worktree add` because no ticket here builds the game [V: its first lines] | none | none in this audit | none |
+| S-WORKTREE | a coder's own folder | `agents/teams/worktree.sh` | makes a worktree and a branch for one ticket from this folder's finished build, and refuses when that build is not of the commit: uncommitted changes under `app/`, a source newer than the ROM, a source a later commit took away, a ROM older than the folder's own log | S-GAME's build, git | the class `Worktree` of `tests/tools_check.py` runs it on a small made-up repository (inside the check `tools`, 23.2 s); the script itself was read in full. The audit's own worktrees were made with `git worktree add`, because the script needs a built main folder and no ticket here builds the game [V] | none | none in this audit | none |
 | S-CLOUD | the cloud environment | the session's environment; `agents/mcp/cloud_setup.sh` | what a cloud machine has when it starts: tools, network, the hook | the Claude Code product | read with the product's own tool [V]; the hook is not installed by it yet | none | TLS-116 | its settings (the owner approves each change in a prompt) |
 
 ## 5. Where each row stands
@@ -104,7 +104,7 @@ VERIFIED (the orchestrator recorded the final evidence). BLOCKED names what is m
 | G-CARE, S-CLOUD | PENDING | | TLS-113, TLS-114, TLS-116, then the first check machine (O19) |
 | S-CI | BLOCKED for running; AUDITED as a file | GitHub's checks are off since Dec 25; turning them on is the owner's (ledger, O3: no check of GitHub's is asked for) | TLS-119 corrects the file; a run needs the owner |
 | S-TOOLS | BASELINED | 74 tests, 23.2 s | TLS-108, TLS-110, TLS-125 |
-| S-WORKTREE | AUDITED | read in full (53 lines); no test of its own exists [V: no file under `tests/` or `agents/orchestrator/tests/` names it] | a proposal in the report: a test with a made-up repository |
+| S-WORKTREE | BASELINED | read in full (53 lines); tested by the class `Worktree` in `tests/tools_check.py`, which passed in every run of the check `tools` today (74 tests) | nothing to change was found |
 
 ## 6. What this session measured of its own seats [V]
 
