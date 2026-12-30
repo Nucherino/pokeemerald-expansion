@@ -3,7 +3,7 @@ id: TLS-201
 team: tools
 owner_team: engineering
 title: The page of the queue shows each kind's `commit` and `reads`
-status: proposed
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the reviewer of TLS-20
 evidence: the review of TLS-200 (`5bf9c50e`), a note: in `agents/orchestrator/reference.py`, `queue_and_locks`, the table "Kinds of job" has the columns Kind, Priority, Emulators, Cores, Groups, Time limit, Retries, Needs a model, Left running and May run, and none for a kind's `commit` (TLS-137) or `reads` (TLS-186); `agents/config/resources.yaml` gives every one of the fourteen kinds a `commit` (`any` for seven, `on dev` for seven) and the kind `script-check` `reads: everything`
 depends_on: -
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/queue-and-locks.md
-assignee: -
+assignee: coder-128
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_reference; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -51,3 +51,7 @@ comments use. A kind without `reads` shows an empty cell. The page is written by
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ae.md.
+- 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes): a generated page gains two columns that the settings file already holds; its paths name no frozen surface of the audit and no rule changes
+- 2026-12-30, orchestrator: For the builder (coder-128, a worktree of its own): in `reference.py` only the function that writes the page of the queue changes; the page is written by the script, and it must be the only one of the six that differs; `agents/config/resources.yaml` is not changed; one or two tests are added and none changed.
+- 2026-12-30, the orchestrator: assignee set to 'coder-128' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.
