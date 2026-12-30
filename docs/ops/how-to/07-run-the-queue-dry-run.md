@@ -120,7 +120,8 @@ A line that starts `refused:` comes with exit code 1.
 | `refused: '<word>' is not a time like 2026-12-30T10:00:00Z` | write the time in that form |
 | `refused: [Errno 2] No such file or directory: ...` | check the path you gave `replay` |
 | `refused: queue.json cannot be read as a queue` | tell the orchestrator; do not edit the file |
-| `refused: agents/config/resources.yaml...` | tell the orchestrator: the line names the setting |
+| `refused: agents/config/resources.yaml: the kind NAME does not have its priority ...` (a setting has the wrong shape) | tell the orchestrator: the line names the kind |
+| `refused: resources.yaml, line N: ...` (the file cannot be read as settings) | tell the orchestrator: the line gives the file's line number and what is wrong there |
 
 ## Blast radius
 

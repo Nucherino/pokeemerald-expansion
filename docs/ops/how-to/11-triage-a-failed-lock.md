@@ -96,7 +96,9 @@ The holder's state says what the repository does by itself:
   - a check of the gate: only whoever brings the change to `dev` (the orchestrator), with `--only NAME`. It
     writes a record, and can build and start emulators. The preconditions of
     [run the push gate](10-run-the-push-gate.md) hold; before a build, step 3's `busy` is clear. First copy the
-    failed record. Never for a record that `dev` holds.
+    failed record. A committed record is never written over: a new run writes `NAME.run-2.json` beside it, and a
+    check whose committed record is a pass is not run again. An uncommitted record in the folder is written again,
+    so copy it first.
   - a part of a check: the orchestrator's; [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which
     change".
   - a job of the queue: the orchestrator records what happened; the queue offers it again only as often as its
@@ -119,12 +121,16 @@ on Dec 30):
 - A program that made a process group of its own can live on after a stop, while the lock is freed.
 - A program that a launcher puts in the background can be missed: the job ends and frees the locks early.
 
-A tool that someone starts by hand takes no lock either. TLS-127 does not change that (the first lines of
-[`locks.py`](../../../agents/orchestrator/locks.py)).
+A program that someone starts by hand takes no lock: only `run` takes one (the first lines of
+[`locks.py`](../../../agents/orchestrator/locks.py)). TLS-127 (`agents/tickets/open/TLS-127-*.md`, "What" and
+"Proposed change") changes which programs count as a job's and how far a stop reaches; it adds no lock for a
+program that someone starts by hand.
 
 ## Evidence to inspect
 
-- The line in `failures.jsonl`. For a check: `why` and `exit_code` in `agents/results/checks/<commit>/NAME.json`.
+- The line in `failures.jsonl`. For a check: `why` and `exit_code` in `agents/results/checks/<commit>/NAME.json`,
+  or in the newest `NAME.run-N.json` after a rerun. A part's record is `NAME.part-K-of-N.json`, and
+  `NAME.part-K-of-N.run-N.json` after a rerun.
 - Tests in [`test_locks.py`](../../../agents/orchestrator/tests/test_locks.py):
   - refusals: `test_two_jobs_of_one_group_the_second_waits_and_fails_at_its_limit`,
     `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state`,

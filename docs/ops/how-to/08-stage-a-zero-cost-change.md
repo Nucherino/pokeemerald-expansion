@@ -97,7 +97,27 @@ evidence (quick): python3 tests/evidence_check.py
 This list is the answer; make no list of your own. A `guard` line asks for a second party's word, which the
 builder never gives ([a changed check script](16-investigate-a-check-script-change.md)).
 
-### 5. Run the three checks that every change gets
+### 5. Build, and run the ticket's own checks
+
+Before it reports, the builder runs two things from its own checkout. Look at the lock of step 2 first.
+
+- `make -j4`, when `--list` (step 4) names `build` for the change. The role file asks for the build of a change
+  ([the builder's role](../../../.claude/agents/coder.md), step 3).
+
+```sh
+make -j4
+```
+
+- The command in the ticket's `tests:` line, and the checks that [WORKFLOWS](../../WORKFLOWS.md), "Which checks for
+  which change", names for what the change touched. The three of step 6 are among them.
+
+What stays with the orchestrator: the gate's whole run and its records
+([run the push gate](10-run-the-push-gate.md)). A player and a paid job are never a builder's to start: they cost
+tokens beyond the session, so the owner says yes first ([`CLAUDE.md`](../../../CLAUDE.md), "Who decides"). This
+guide, which is for a change that costs nothing, does not run the story check. A check or a `tests:` line that the
+builder cannot run is reported as not run.
+
+### 6. Run the three checks that every change gets
 
 They only read:
 
@@ -119,7 +139,7 @@ The other checks that `--list` names, and the records of all of them, are a run 
 [run the push gate](10-run-the-push-gate.md). It writes, and whoever brings the change to `dev` runs it: the
 orchestrator.
 
-### 6. Hand over
+### 7. Hand over
 
 Push your branch, so that it is not lost ([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes"). What you push
 is public. Give the orchestrator:

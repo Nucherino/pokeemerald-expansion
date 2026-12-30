@@ -34,23 +34,24 @@ tests: python3 -m unittest discover -s agents/orchestrator/tests
 ### 2. Follow the order
 
 1. The builder reports its last commit and a line for the Log.
-2. The orchestrator starts the reviewer ([assign a reviewer](05-assign-a-reviewer.md)). It reads the change
-   against the ticket, tries to make it fail and reports. It changes nothing
-   ([its role](../../../.claude/agents/code-reviewer.md)).
-3. Faults are fixed in a new commit, and the reviewer reads again: its verdict must be about the last commit.
-   The ticket tool allows the reviewer to read in `review`, as [move a ticket](03-move-a-ticket.md) and guide 05
-   put it, or earlier, while the ticket is still `implementing`, as the audit of Dec 30 did. Either way, no
-   ticket is merged, moved on or closed on a verdict about an older commit.
-4. The ticket moves on to `testing` and `review` ([move a ticket](03-move-a-ticket.md)).
+2. While the ticket is in `testing`, the orchestrator names the reviewer and starts it
+   ([assign a reviewer](05-assign-a-reviewer.md)). The reviewer reads the change against the ticket, tries to make
+   it fail and reports. It changes nothing ([its role](../../../.claude/agents/code-reviewer.md)).
+3. Faults are fixed in a new commit, and the reviewer reads again: its verdict must be about the last commit. The
+   audit of Dec 30 went further, as its own practice recorded in its ledger: "a ticket does not leave
+   `implementing` before the reviewer has seen the last commit" (the ledger, section 10, entry 06:30). Either way,
+   no ticket is merged, moved on or closed on a verdict about an older commit.
+4. After its report is in the Log, the ticket moves to `review` ([move a ticket](03-move-a-ticket.md)). The tool
+   refuses that move when no reviewer is named or the reviewer built the change; naming alone does not move it.
 5. QA checks the merged change in a checkout of its own and runs the checks again
    ([assign QA](06-assign-qa.md); [its role](../../../.claude/agents/qa-release.md)).
 6. `dev` moves by fast-forward after review, QA and the gate (the ledger's choice O1;
    [run the push gate](10-run-the-push-gate.md)). The orchestrator closes the ticket
    ([assign QA](06-assign-qa.md)).
 
-A line recorded for a reviewer or for QA holds that agent's own words, word for word. What the orchestrator adds
-goes in a line of its own. This rule and the last sentence of point 3 were set in the audit of Dec 30 (the
-ledger, section 10).
+A line recorded for a reviewer or for QA holds that agent's own Log line, word for word; what the orchestrator adds
+goes in a line of its own. The ledger's entry 06:30 (section 10) gives this rule, with the clause on `implementing`
+in point 3, as its "Rule since".
 
 ### 3. See that the reviewer saw the last commit
 
