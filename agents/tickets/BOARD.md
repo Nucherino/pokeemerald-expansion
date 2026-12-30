@@ -2,10 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (6)
+## Implementing (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-200](open/TLS-200-the-lock-test-s-list-of-a-job-kind-s-set.md) | tools | engineering | The lock test's list of a job kind's settings knows `reads` | high | 1 | small |  | coder-122 |  |
 | [TLS-174](open/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  | coder-118 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-188](open/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  | coder-109 |  |
