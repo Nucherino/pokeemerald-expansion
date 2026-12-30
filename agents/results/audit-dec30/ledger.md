@@ -168,7 +168,7 @@ million weighted tokens):
 | When (UTC) | Verified changes | Verified findings | Weighted tokens | Verified decisions for each million |
 |---|---|---|---|---|
 | 04:27 | 4 (TLS-102's test correction, TLS-107, TLS-118, DOC-007); 5 more are reviewed and wait for QA | 45 (confirmed in full by a verifier that did not find them). Not counted: 15 confirmed only in part, and 9 faults the verifiers found themselves, which nobody else has confirmed yet | 19.82M | 2.5 (49 / 19.82); changes alone: 0.2 |
-| 04:41 | 9 (the four, and TLS-109, TLS-139, TLS-117, TLS-111, TLS-123) | 45, and 1 that QA found and showed by a run of its own (TLS-143) | not counted again; the next count is in the next row | |
+| 04:34 | 9 (the four, and TLS-109, TLS-139, TLS-117, TLS-111, TLS-123) | 45, and 1 that QA found and showed by a run of its own (TLS-143) | not counted again; the next count is in the next row | |
 
 ## 9. Blocked, and what unblocks it
 
@@ -208,10 +208,10 @@ Times are UTC, Dec 30.
 - 04:27: QA started on the second batch (TLS-109, TLS-139, TLS-117, TLS-111, TLS-123). Being built: TLS-112 (the
   story check in parts, by the senior coder, after TLS-108's fix) and TLS-142. First count of the whole session:
   19.82M weighted tokens (section 8).
-- 04:32: the registry written (`registry.md`): 8 groups of seats, 9 lens teams, 23 subsystems, each with its state.
+- 04:31: the registry written (`registry.md`): 8 groups of seats, 9 lens teams, 23 subsystems, each with its state.
   The three leads' audits started, one after another (balance, player experience, art), each from stored evidence
   only and each followed by a QA verifier that tries to refute it.
-- 04:41: QA found the second batch ready (TLS-109, TLS-139, TLS-117, TLS-111, TLS-123): all five closed. It found
+- 04:34: QA found the second batch ready (TLS-109, TLS-139, TLS-117, TLS-111, TLS-123): all five closed. It found
   one follow-up (TLS-143: a result file here that is not the machine's leaves a round complete), one number wrong
   in a commit message (the board is 7,827 bytes at that commit, not 7,814) and one stale sentence in the handoff,
   put right in the same commit. Its run of the whole folder of orchestrator tests had 2 failures, both known to
