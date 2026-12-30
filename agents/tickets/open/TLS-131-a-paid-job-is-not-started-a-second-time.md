@@ -3,7 +3,7 @@ id: TLS-131
 team: tools
 owner_team: engineering
 title: A paid job is not started a second time by itself, and its yes has an end
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -57,3 +57,5 @@ goes to a pool machine only after one has been measured.
 - 2026-12-30, orchestrator: The four lines above are the agents' own (the documents' writer, their reviewer, the second writer that put the three findings right, and the reviewer's second look; integration branch t/docs-j16, where this ticket's code stands as reviewed at 558a5d99: the four files are the same blobs). Decided on the notes: (1) the scripts' own texts still say 'a failed paid job waits for the owner' (scheduler.py's opening text and its settings error, the comment in resources.yaml), as broad as the sentence the writer narrowed: a script-only check on a pool slot is retried as its kind says; no behaviour is wrong; the words go to TLS-216, which changes these files next (logged there), and QA is told. (2) The generated page of the unsafe paths still shows path 8 as open: its source is the audit's risk register, which the orchestrator brings up to date at the end (DOC-008). (3) docs/HANDOFF.md is the orchestrator's and is corrected right after the merge. (4) The writers' commits carry the harness's own trailer lines and are pushed nowhere: the merge is one new commit with the orchestrator's message. (5) The first writer's slip (two edit scripts in the scratch folder's root, removed by it) is listed in the audit's ledger.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged on the audit's branch as bd39248d (one commit: the code as reviewed at 558a5d99, the regenerated page of the queue and the locks, and its documents as accepted at 63da7115 of the integration branch); TLS-234, which it needs beside it, is the next commit (47e1458f); the whole orchestrator test folder runs on that merged state now
+- 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at 47e1458f, which holds this ticket as bd39248d and TLS-234 right after it): `python3 -m unittest discover -s agents/orchestrator/tests`: Ran 788 tests in 503.463s, OK (Dec 30, 23:43:33 to 23:51:57 UTC, beside another agent's emulators: none at the start, four at 23:44:00, one at the end). The merged files are the same blobs as the reviewed ones (558a5d99 for the four code files; the integration tip 63da7115 for the documents and the generated page). `reference.py --check` 0 differ; docs, settings, ticket and evidence checks clean; the stored queue reads as before (12 jobs: 11 done, 1 stopped; the dry run has nothing to do). With bd39248d alone the folder is not clean (six tests outside the paths, as the builder said): not run again at that commit.
+- 2026-12-30, orchestrator: testing to review.

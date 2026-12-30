@@ -3,7 +3,7 @@ id: TLS-234
 team: tools
 owner_team: engineering
 title: The simulator's planner names the last day of the owner's yes, and the stored replay follows
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -65,3 +65,5 @@ this carries the rule of TLS-131 into the tool that writes the yes.
 - 2026-12-30, orchestrator: The three lines above are the agents' own (the documents' writer, their reviewer and the reviewer's second look after the other ticket's sentences were put right; integration branch t/docs-j16, where this ticket's code stands as reviewed at 7e2d0127: the three files are the same blobs). Decided on the notes: (1) steps 1 and 2 of the tutorial and of guide 07 show an empty queue, while the stored queue holds 12 jobs and the dry run prints a LOOK line: not from this change; it goes to the last pass over the two document sets (logged on DOC-018). (2) The writer read the planner's refusals in the code and its help text; the reviewer tried them (six tries with the yes options) and they held. (3) The writers' commits are pushed nowhere: the merge is one new commit with the orchestrator's message.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: implementing to testing. merged on the audit's branch as 47e1458f (one commit: the code as reviewed at 7e2d0127, the regenerated commands page, and its documents as accepted at 63da7115 of the integration branch), right after TLS-131 (bd39248d); its tests run on the merged state now
+- 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at 47e1458f): the ticket's three test files are part of the whole folder's run there (`python3 -m unittest discover -s agents/orchestrator/tests`: Ran 788 tests in 503.463s, OK, Dec 30, 23:43:33 to 23:51:57 UTC); `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json`: exit code 0, 35 lines, 'TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.', last line 'end: 3 jobs: 0 waiting, 1 assigned, 0 running, 1 done, 1 stopped' (23:52 UTC). The merged files are the same blobs as the reviewed ones (7e2d0127 for the three code files; the integration tip 63da7115 for the documents and the generated page). `reference.py --check` 0 differ; docs, settings, ticket and evidence checks clean.
+- 2026-12-30, orchestrator: testing to review.
