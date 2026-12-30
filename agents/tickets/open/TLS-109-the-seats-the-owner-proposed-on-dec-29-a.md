@@ -3,7 +3,7 @@ id: TLS-109
 team: tools
 owner_team: engineering
 title: The seats the owner proposed on Dec 29 are in force (decision D4)
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -68,3 +68,4 @@ they do not; nothing reads or mentions the proposed file any more.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, code-reviewer: review of 825be471: FIX. Must fix: agents/README.md line 13 still names the retired proposed table and folder, so check_config.py prints 2 faults. Should fix: docs/HANDOFF.md still lists D4 as waiting. Notes: a launcher is compared only when a seat without a role file names it; only the first section 'The seats' of the guide is read; a seat can be moved to no_role_file and then no role file's header holds it. A second coder could change nothing: every finding is in a file outside the ticket's paths
 - 2026-12-30, orchestrator: the orchestrator put the reviewer's two fixes in with the merge commit, as the documents' text (agents/README.md row config/, docs/HANDOFF.md D4, the header of agents/config/questions.proposed.yaml, the role-file row of docs/WORKFLOWS.md). On the merged tree: check_config.py 0 faults, test_check_config 20 tests OK, tools_check OK, docs_check clean. A reviewer that wrote none of it reads the merged commit before this ticket closes
+- 2026-12-30, orchestrator: testing to review.

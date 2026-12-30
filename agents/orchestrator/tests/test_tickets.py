@@ -3,6 +3,7 @@
     python3 -m unittest discover -s agents/orchestrator/tests
 """
 import contextlib
+import datetime
 import importlib.util
 import io
 import os
@@ -59,13 +60,15 @@ Something else.
 """
 
 
-def load(folder: Path):
-    """The tool as a module of its own, looking at `folder` instead of the real tickets."""
+def load(folder: Path, fixed_day: str | None = "2026-12-29"):
+    """The tool as a module of its own, looking at `folder` instead of the real tickets. Its today is `fixed_day`, the
+    one the made-up tickets are written around; None leaves it the real day."""
     spec = importlib.util.spec_from_file_location("ticket_checked", TOOL)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     module.HERE = folder
-    module.today = lambda: "2026-12-29"
+    if fixed_day:
+        module.today = lambda: fixed_day
     return module
 
 
@@ -620,11 +623,27 @@ class Check(Made):
         self.assertEqual(run(main, "new", "tools", "Two").returncode, 0)
 
 
+class RealDay(Made):
+    """Made-up tickets on a copy of the tool that keeps the real day, as Real's does."""
+
+    def test_a_yes_dated_tomorrow_is_refused_and_one_dated_today_accepted(self) -> None:
+        self.t = load(self.here, fixed_day=None)
+        one = self.new(owner=True)
+        now = datetime.datetime.now(datetime.timezone.utc).date()  # not the tool's today(): that is what is tried here
+        today, tomorrow = now.isoformat(), (now + datetime.timedelta(days=1)).isoformat()
+        with self.refused("not a day up to today"):
+            self.t.owner_yes(one, tomorrow, "Yes.")
+        self.assertEqual(self.get(one)["owner_yes"], "-")
+        self.t.owner_yes(one, today, "Yes.")
+        self.assertEqual(self.get(one)["owner_yes"], f"{today}: Yes.")
+        self.assertEqual(self.t.faults(), [])
+
+
 class Real(unittest.TestCase):
     """The repository's own tickets."""
 
     def setUp(self) -> None:
-        self.t = load(REPO / "agents/tickets")
+        self.t = load(REPO / "agents/tickets", fixed_day=None)
 
     def test_check(self) -> None:
         self.assertEqual(self.t.faults(), [])

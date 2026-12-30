@@ -3,7 +3,7 @@ id: TLS-139
 team: tools
 owner_team: engineering
 title: The ticket tests judge the real tickets by the day the tests were written
-status: implementing
+status: review
 resume: -
 priority: blocker
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/evidence/test-tickets-pinned-day.txt (the f
 depends_on: -
 paths: agents/orchestrator/tests/test_tickets.py
 assignee: coder-4
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check
 tokens: 0
 ---
@@ -48,3 +48,8 @@ as it is. Nothing in `agents/tickets/ticket.py` changes, and no assertion is tak
 - 2026-12-30, orchestrator: proposed to approved. a red check is put right before anything else; a test fault, shown by the failing run and by ticket.py check passing on the same tickets
 - 2026-12-30, orchestrator: assignee set to 'coder-4' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, coder-4: built in its own worktree (commit 138dd328 on the ticket's branch): the loader takes the fixed day as an option that only the made-up tickets use; Real loads the tool with the real day; a new test (RealDay) shows a yes dated tomorrow is refused and one dated today accepted. Before: 29 tests, 1 failure (Real.test_check, 9 entries 'owner_yes is dated 2026-12-30, after today'). After: 30 tests OK. With Real given the fixed day again the same failure returns. ticket.py is untouched; no assertion is removed or loosened
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, code-reviewer: review of 138dd328: ACCEPT. The old test was wrong and the edit hides no fault of the tool: ticket.py takes today from the real UTC date and flags a yes only when its day is later; the old loader pinned 2026-12-29 also for the repository's own tickets. No assertion removed or loosened (the only removed lines are the old loader's head, its docstring, the unconditional pin and Real's load call). The base fails and the head passes 30 tests; Real still catches a yes dated tomorrow in a real ticket; undoing the fix brings the original failure back. Note: the new test could fail if UTC midnight passes between its two readings of the day
+- 2026-12-30, orchestrator: testing to review.
