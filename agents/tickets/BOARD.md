@@ -2,15 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
+## Review (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-139](open/TLS-139-the-ticket-tests-judge-the-real-tickets.md) | tools | engineering | The ticket tests judge the real tickets by the day the tests were written | blocker | 2 | small |  | coder-4 | code-reviewer |
-| [TLS-107](open/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) | tools | engineering | A change to a check's own script needs a second party's word | high | 2 | normal |  | coder-1 | code-reviewer |
 | [TLS-109](open/TLS-109-the-seats-the-owner-proposed-on-dec-29-a.md) | tools | engineering | The seats the owner proposed on Dec 29 are in force (decision D4) | high | 1 | normal | **yes** 2026-12-30 | coder-3 | code-reviewer |
-| [TLS-118](open/TLS-118-master-and-dev-refuse-a-force-push-and-a.md) | tools | engineering | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | high | 1 | small | **yes** 2026-12-30 | owner | orchestrator |
-| [DOC-007](open/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 
 ## Implementing (5)
 
@@ -22,7 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-111](open/TLS-111-simulator-results-are-collected-from-a-m.md) | tools | engineering | Simulator results are collected from a machine's branch | normal | 1 | small |  | coder-5 |  |
 | [TLS-123](open/TLS-123-the-board-shows-what-is-open.md) | tools | engineering | The board shows what is open | normal | 1 | small |  | coder-7 |  |
 
-## Approved (14)
+## Approved (17)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -33,6 +30,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-120](open/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  |  |  |
 | [TLS-121](open/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  |  |  |
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
+| [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  |  |  |
+| [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-110](open/TLS-110-the-launcher-reads-a-draw-and-writes-eac.md) | tools | engineering | The launcher reads a draw and writes each game's facts | normal | 1 | normal |  |  |  |
 | [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  |  |  |
@@ -40,6 +39,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-124](open/TLS-124-the-ticket-tool-s-check-finds-what-its-m.md) | tools | engineering | The ticket tool's check finds what its moves refuse | normal | 1 | normal |  |  |  |
 | [TLS-125](open/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  |  |  |
 | [TLS-126](open/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  |  |  |
+| [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  |  |  |
 
 ## Proposed (11)
 
@@ -57,15 +57,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** |  |  |
 | [TLS-138](open/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  |  |  |
 
-## Complete (254)
+## Complete (257)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-107](archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) | tools | engineering | A change to a check's own script needs a second party's word | high | 2 | normal |  | coder-1 | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-098](archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | engineering | A refused run folder has a time limit and a failure state; no job retries without end | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-099](archive/TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | engineering | fleet.sh play starts players only for a validated, authorized job | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-100](archive/TLS-100-one-settings-file-for-today-s-seats-the.md) | tools | engineering | One settings file for today's seats, the proposed seats kept apart | high | 1 | normal |  | orchestrator | code-reviewer |
+| [TLS-118](archive/TLS-118-master-and-dev-refuse-a-force-push-and-a.md) | tools | engineering | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | high | 1 | small | **yes** 2026-12-30 | owner | orchestrator |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
+| [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |

@@ -1,0 +1,50 @@
+---
+id: TLS-141
+team: tools
+owner_team: engineering
+title: A change to what approves a paid job needs a second party's word
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what the reviewer and QA of TLS-107 found, and the seat probe
+evidence: agents/results/audit-dec30/risks.md, items 1, 3 and 5 (who may approve, and where the approval is read); agents/results/audit-dec30/audit/engineering.json, findings queue-1 and appr-2 (confirmed)
+depends_on: TLS-120, TLS-140
+paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+The files that decide whether a job that costs money may start are files like any other to the push gate: the
+script that reads the owner's dated yes (`agents/orchestrator/job_auth.py`), the queue and the job runner
+(`scheduler.py`, `run_job.py`), the settings with the spending approval (`agents/config/resources.yaml`), the list
+of authorized play jobs (`agents/orchestrator/authorized_jobs.json`), the line that lets a command run unasked
+(`.claude/settings.json`) and the play line itself (`agents/players/fleet.sh`). A push that changes one of them
+needs the usual checks and nobody's second look.
+
+## Expected outcome
+A push to `dev` or `master` that changes one of these files is refused until a second party's word for exactly
+those files is recorded for the pushed commit, as for a check's own script.
+
+## Proposed change
+One more entry in `guards` of `agents/config/test-routing.yaml`, named `approvals`, with those seven paths and the
+reason in one line. No script changes.
+
+## Accepted when
+- A test with the repository's own table: a change to each of the seven paths asks for the guard `approvals`, and
+  a change to a file beside them does not.
+- `pre_push.py --list` names the guard for a commit that changes `agents/config/resources.yaml`.
+- Every test of `agents/orchestrator/tests` passes; `check_config.py` reports no fault.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-e.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool fix found by the reviewer and QA of TLS-107, or the script for the probe the owner approved on Dec 30; no decision about the game

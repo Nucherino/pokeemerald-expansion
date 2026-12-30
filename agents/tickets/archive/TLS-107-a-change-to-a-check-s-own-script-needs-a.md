@@ -3,7 +3,7 @@ id: TLS-107
 team: tools
 owner_team: engineering
 title: A change to a check's own script needs a second party's word
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -55,7 +55,7 @@ refused unless the pushed commit holds a second party's word for exactly those c
   puts it in with the merge.
 
 ## Decided
-
+2026-12-30: complete. built by a coder (44fcbe57), accepted by a code-reviewer that did not build it, found ready by QA in its own checkout (the rule proven end to end in a scratch clone); merged as bd2722c6 on the session's branch. What review and QA found beyond the ticket is TLS-140 and TLS-141. It reaches dev with the batch's own checks and the second party's words for the guards it changes
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
@@ -67,3 +67,5 @@ refused unless the pushed commit holds a second party's word for exactly those c
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, code-reviewer: review of 44fcbe57: ACCEPT. All three files are in the ticket's paths, no frozen file, no earlier refusal removed. 36 gate tests pass; with the old script and the new table 31 fail and 14 error; the change broken in six ways made tests fail each time (gate ignoring guards, the older table's guards ignored, paths not compared, commit not compared, any signer accepted, whole() not checking guards). Should fix: the sentence 'every script and test folder' promises more than the rule catches (a folder named without a slash, --opt=path, -m module). Notes: a guard named with digits only cannot be approved; --approve with an empty name falls through and runs the checks; an unknown --base writes a word for every guarded file (the gate then refuses it); a file name that is not UTF-8 gives a traceback (the push is still refused). These go to a follow-up ticket after TLS-112, which changes the same file
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of the merged commit bd2722c6, in a checkout of its own: READY. The rule holds end to end in a scratch clone, asked directly and through the hook: a changed guarded file is refused with the guard's name; a word by the builder, the orchestrator, an empty or mis-cased name or without a reason is refused; a second party's word lets it through; after another change the old word is refused, also when copied to the new commit, and a word naming fewer paths is refused; a push that deletes the guards is still asked for them. 36 gate tests pass; eight breakages each failed tests. check_config, docs_check, evidence_check pass. Not met on that day by any commit: every test of the folder (the calendar test, fixed since by TLS-139, and two tests that depend on the machine's load, TLS-127). Should fix: the sentence in docs/WORKFLOWS.md promised more than the code (corrected in the next commit); the same sentence at the head of pre_push.py and the forms the rule does not catch are ticket TLS-140
+- 2026-12-30, orchestrator: review to complete. built by a coder (44fcbe57), accepted by a code-reviewer that did not build it, found ready by QA in its own checkout (the rule proven end to end in a scratch clone); merged as bd2722c6 on the session's branch. What review and QA found beyond the ticket is TLS-140 and TLS-141. It reaches dev with the batch's own checks and the second party's words for the guards it changes

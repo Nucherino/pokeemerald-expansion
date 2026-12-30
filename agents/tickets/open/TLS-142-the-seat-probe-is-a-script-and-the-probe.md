@@ -1,0 +1,86 @@
+---
+id: TLS-142
+team: tools
+owner_team: engineering
+title: The seat probe is a script, and the probe the owner approved is run with it
+status: approved
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: 2026-12-30: Yes: every seat (Recommended). Every seat of the table once, with its own model and effort (about 22 starts). Shows the tools and the model each seat really gets. (The question: may one fresh cloud session start each seat once, ask it only which tools it is offered, save the answers on its own branch and end, once TLS-109 is reviewed and on the session's branch; players and the interviewer not started.)
+size: normal
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: what the reviewer and QA of TLS-107 found, and the seat probe
+evidence: agents/results/audit-delta.md, row T22 ("the first act of the next session is one probe with the real tools"); agents/orchestrator/check_config.py, its first lines ("a setting, not yet a proof"); agents/results/audit-dec30/ledger.md, decisions O10 and O18
+depends_on: -
+paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py, agents/results/audit-dec30/probe/
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+`check_config.py` reads what a role file asks for. Whether a seat really runs with its model and effort, and
+whether the runtime really withholds the tools that start cloud sessions and scheduled tasks (also through a tool
+search), is shown only by starting the seat. The one probe so far (Dec 29) was made on a scratch project and read
+by hand. The owner approved one probe of every seat that has a role file (Dec 30): one fresh cloud session starts
+each seat once, asks it only which tools it is offered, and stores the result. No script turns such a session
+into a result that can be checked again.
+
+A session keeps, beside each agent's transcript (`agent-ID.jsonl`), a file `agent-ID.meta.json` with `agentType`
+and `description`. The transcript's lines of type `assistant` carry `message.model` (the model that answered),
+`effort`, `toolLimits.disallowedTools` (what the runtime withholds) and the tools the agent called; a line of type
+`attachment` whose `attachment.type` is `deferred_tools_delta` lists in `addedNames` the tools that can be loaded
+later. So the result can be read from the files, and the agent's own answer is only one part of it.
+
+## Expected outcome
+One script plans the probe from `agents/config/models.yaml`, turns the session's transcripts into a result with no
+id, path or exact model name in it, and checks a stored result against the settings of the day. The probe the
+owner approved has run once with it and its result is stored.
+
+## Proposed change
+`agents/orchestrator/seat_probe.py`, three words:
+- `plan [--json]`: one line for each seat that has a role file: seat, role file, model, effort, and whether model
+  and effort have to be given at the start (they differ from the role file's own). It also prints the question,
+  which the script holds as one constant: the seat answers with one JSON object and nothing else, `callable`
+  (every tool it can call now), `loadable` (every tool it is told can be loaded later), `search_found` (it makes
+  exactly one call, to the tool search, with `select:` and one name for each withheld tool and three of the
+  withheld server's tools, and lists the names a definition came back for); it calls no other tool and reads no
+  file. The withheld names come from `check_config.py`, not from a second list.
+- `collect FOLDER --out DIR`: FOLDER holds a session's agent transcripts at any depth. An agent belongs to the
+  seat its `description` names. For each planned seat one entry: the role file it was started from, the model's
+  family as served (`sonnet`, `opus`, `haiku`, `fable`; never the exact name), the effort, what the runtime
+  withheld, how many tools were loadable and which of them are withheld tools, the tools it called, and its
+  answer's three lists as far as they may be stored. Stored by name: built-in tools, the tools of the
+  repository's own server (`.mcp.json`) and of the withheld server. Every other server's tools are counted, not
+  named. A seat passes when exactly one agent names it, role file, family and effort are the planned ones, the
+  runtime's list holds every withheld name, no withheld tool is loadable or in any list of the answer, and the
+  agent called nothing but the tool search, once at most. Writes `DIR/seats.json` (stable order) and
+  `DIR/README.md` (the table and the totals, with each seat's weighted tokens as `agent_cost.py` weighs them).
+  Exit code 1 when a planned seat is missing or does not pass; the result is written all the same.
+- `check DIR`: the stored result against today's `models.yaml`: every planned seat has an entry that passes and
+  no entry names a seat that is not planned. It only reads.
+
+## Accepted when
+- Tests with made-up transcripts that the tests write themselves (no real transcript is in the repository): a
+  clean seat passes, and each of these fails with its reason: another family, another effort, a withheld tool
+  loadable, a withheld tool in the answer, the runtime's list one name short, another tool called, two agents
+  for one seat, a seat missing, an answer that is not the JSON object, a transcript cut short.
+- A test reads every file a made-up probe wrote and finds no agent id, session id, path, exact model name or
+  name of another server's tool.
+- `plan` on today's settings lists 25 seats, 6 of them with model and effort to give at the start.
+- `check` passes on a made-up result and fails after a seat's model is changed in a copy of the settings.
+- Every test of `agents/orchestrator/tests` passes; `check_config.py` and `tests/docs_check.py` pass.
+- The probe itself, by the orchestrator on the owner's yes: one fresh cloud session starts each of the 25 seats
+  once with the question, runs `collect`, and commits the result on a branch of its own; the result is brought to
+  `agents/results/audit-dec30/probe/`; `check` passes on it, or what fails is reported as found. Players, the
+  interviewer and a second probe are not part of the yes.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-e.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Yes: every seat (Recommended). Every seat of the table once, with its own model and effort (about 22 starts). Shows the tools and the model each seat really gets. (The question: may one fresh cloud session start each seat once, ask it only which tools it is offered, save the answers on its own branch and end, once TLS-109 is reviewed and on the session's branch; players and the interviewer not started.)"
+- 2026-12-30, orchestrator: proposed to approved. a tool fix found by the reviewer and QA of TLS-107, or the script for the probe the owner approved on Dec 30; no decision about the game

@@ -4,7 +4,27 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 03:00 UTC): phases 2 to 5 of the owner's directive are in `dev` and on `master`, on the
+**Start here (Dec 30, 04:30 UTC): the owner's audit of Dec 30 is running on the branch
+`claude/nifty-ramanujan-kb2tzk`. Nothing of it is on `dev` or `master` yet, and nothing paid is running.**
+- **Where its state is.** `agents/results/audit-dec30/`: `ledger.md` (the repository at the start, the owner's
+  twenty decisions word for word, the postconditions, the log), `plan.md` (the order of the work and the two
+  landings), `risks.md` (the fifteen unsafe paths, each with its ticket), `audit/engineering.json` (what eight
+  auditors found and four verifiers confirmed). Its tickets are TLS-107 to TLS-142, DOC-007 and DOC-008
+  (`agents/tickets/BOARD.md`).
+- **What is true now that was not.** GitHub refuses the deletion of `master` and `dev` and every push to them that
+  is not a fast-forward (a ruleset the owner made on Dec 30; TLS-118). On the audit's branch: the owner's table of
+  seats is in force (TLS-109, decision D4), a change to a check's own script needs a second party's word
+  (TLS-107), the ticket tests judge the real tickets by the real day (TLS-139), and `CLAUDE.md` has four corrected
+  sentences (DOC-007).
+- **What the owner approved for the audit** (the ledger's section 4 has the words). The work lands on `dev`, then
+  `master`, only when all 19 checks have real passing records. Up to five cloud machines that run scripts only may
+  play parts of the story check until Dec 31, 19:00 UTC, the first one as a test. One fresh session may start
+  every seat once and ask which tools it is offered (TLS-142). Not approved: a simulator job (its exact request
+  comes later) and players.
+- **Next.** The story check in parts (TLS-112, TLS-113, TLS-114), the first landing on `dev` with one whole run of
+  the 19 checks on this machine, the check machines, then the registry of teams and the two sets of documents.
+
+**Before that (Dec 30, 03:00 UTC): phases 2 to 5 of the owner's directive are in `dev` and on `master`, on the
 owner's word of Dec 30. Nothing paid was started. The owner means to delete every branch but `master`.**
 - **What the owner said last (Dec 30, in this order).** Give the report without waiting for the checks. Then:
   end the story check, take the checks as passed, commit the records, move `dev` forward, close the tickets,

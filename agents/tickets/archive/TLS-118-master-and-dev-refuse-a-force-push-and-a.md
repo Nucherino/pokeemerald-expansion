@@ -3,7 +3,7 @@ id: TLS-118
 team: tools
 owner_team: engineering
 title: master and dev refuse a force-push and a deletion on GitHub (decision D3, first part)
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -35,7 +35,7 @@ A ruleset on GitHub for `master` and `dev` with "Restrict deletions" and "Block 
 The read-only call shows the ruleset, and the ledger records what it shows.
 
 ## Decided
-
+2026-12-30: complete. the owner made the ruleset on GitHub (Dec 30, 03:49 UTC); the orchestrator read it back and stored the answer; QA read it again from GitHub and found it equal to the stored file. Deletion and force-push of master and dev are refused for everyone; no check of GitHub's is asked for (the owner's choice O3)
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
@@ -52,3 +52,5 @@ The read-only call shows the ruleset, and the ledger records what it shows.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'orchestrator' (it was 'orchestrator').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA: READY. The ruleset read again from GitHub, read only: one ruleset, active, on the default branch, dev and master; rules deletion and non_fast_forward; no bypass actors; both branches list both rules. The stored file against the live answer: 9 keys compared, none differs. No write was tried. Should fix (done in the next commit): docs/HANDOFF.md and the opening of 'The checks on GitHub' in docs/WORKFLOWS.md still said the branches are unprotected and master closed. Note: the handoff says the owner means to delete every branch but master; dev cannot be deleted while the rule stands
+- 2026-12-30, orchestrator: review to complete. the owner made the ruleset on GitHub (Dec 30, 03:49 UTC); the orchestrator read it back and stored the answer; QA read it again from GitHub and found it equal to the stored file. Deletion and force-push of master and dev are refused for everyone; no check of GitHub's is asked for (the owner's choice O3)

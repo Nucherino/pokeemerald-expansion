@@ -52,9 +52,11 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   tables, so that it cannot weaken a rule for the push after it either; a check it takes out or changes (its
   command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. A branch that has
   no table yet gets every check;
-- the files a check or the gate runs from are guarded (`guards` in the routing file): the gate's own files with
-  the hook and that table, every script a check's command names, the folders the three `unittest discover` checks
-  read, and `tests/unit/`. A push that changes a guarded file needs a second party's word for exactly those files:
+- these files are guarded (`guards` in the routing file): the gate's own files with the hook and that table, the
+  script each check's command names today, the folders the three `unittest discover` checks read, and
+  `tests/unit/`. Not guarded: what a guarded file imports, reads or runs (the Makefiles behind the build and the
+  unit tests, `agents/config/resources.yaml`, a module put beside a script), and a script that a new command
+  names with `-m`, with `--option=path` or as a folder without a slash (TLS-140). A push that changes a guarded file needs a second party's word for exactly those files:
   `python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..."`, after the change is committed and
   before the records are (`--list` names the guards a change asks for). The word is for one commit and the files
   it names: it is given again after another commit, and once more for the whole batch before `master`
@@ -64,7 +66,7 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   check that plays the ROM counts only when it names the ROM the build's record names;
 - a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
 - `master` takes no push while `master.pushes_allowed` in the routing file is false (it is true since Dec 30, on
-  the owner's word; GitHub's checks and the branches' protection were not verified first), and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
+  the owner's word; the branches' protection was verified later that day, GitHub's checks were not), and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
   everything since `master`: a batch of several pushes to `dev` needs its checks run once more for the whole of
   it (`python3 agents/orchestrator/pre_push.py --base origin/master`) and those records pushed to `dev` first;
 - a build that was left out (`--skip`) leaves no ROM to tie a play check to: the play checks need a second
@@ -106,10 +108,13 @@ in git).
 
 ## The checks on GitHub
 
-While Actions is switched off for the repository (`docs/HANDOFF.md`), these checks are run by hand instead. **`dev`
-does not go to `master` until GitHub's checks have been seen to run and the protection of the two branches is
-verified** (the owner, Dec 29): until then the hook refuses every push to `master` ("Which checks for which
-change"), and what follows describes how it is meant to work afterwards.
+While Actions is switched off for the repository (`docs/HANDOFF.md`), these checks are run by hand instead, and the
+push gate on the machine that pushes is what holds ("Which checks for which change"). Until Dec 30 the owner's rule
+was that `dev` does not go to `master` before GitHub's checks have been seen to run and the protection of the two
+branches is verified; the owner's word of Dec 30 replaced it. Since Dec 30 a ruleset on GitHub refuses the deletion
+of `master` and `dev` and every push to them that is not a fast-forward, for everyone (read back from GitHub:
+`agents/results/audit-dec30/evidence/branch-ruleset.json`). It asks for no check of GitHub's: GitHub's own checks
+have not run since Dec 25, and what follows describes how they are meant to work when they are on.
 
 Work lands on `dev`, checked on the machine that made it (the table above). When a batch is ready, `dev` is merged
 into `master` (`git push origin dev:master`, a fast-forward), and that push starts `.github/workflows/ci.yml` on
