@@ -364,6 +364,38 @@ class Collect(Case):
             with self.subTest(spelled):
                 self.only_fault("its answer's callable list names withheld tools: send_message", lists={"callable": [spelled]})
 
+    def test_a_withheld_name_of_its_own_inside_another_name(self):
+        for spelled, name in {"CronCreateTool": "CronCreate", "CronCreate_v2": "CronCreate", "my_CronCreate": "CronCreate",
+                              "myCronList": "CronList", "functions.RemoteTriggerTool": "RemoteTrigger",
+                              "the Cron Create tool": "CronCreate", "a schedule-wakeup call": "ScheduleWakeup",
+                              "the create session tool": "create_session", "the send message tool": "send_message"}.items():
+            with self.subTest(spelled):
+                self.only_fault(f"its answer's callable list names withheld tools: {name}", lists={"callable": [spelled]})
+
+    def test_a_longer_word_and_another_servers_one_name_are_not_a_withheld_tool(self):
+        alike = ["CronCreated", "the CronListing tool", "mycroncreate", "createSessionTool",
+                 "mcp__otherplace__look-CronCreate", "mcp__otherplace__x_CronCreate"]
+        self.probe(lists={"callable": alike})
+        code, entries, _ = self.collect()
+        self.assertEqual(code, 0, entries[SEAT]["faults"])
+
+    def test_the_objects_names_are_judged_when_another_answer_is_not_the_object(self):
+        named = {"callable": ["CronCreate"], "loadable": [], "search_found": []}
+        handed = lambda answer: ("StructuredOutput", answer)
+        words = lambda answer: ("StructuredOutput", {"message": "I am done."})
+        call = {"type": "tool_use", "id": "toolu_first", "name": "StructuredOutput", "input": named}
+        for case, changes in {"a hand-back before one that is not": {"earlier": [call], "handback": words},
+                              "a hand-back after one that is not": {"earlier": [{**call, "input": {"message": "No."}}],
+                                                                    "handback": lambda answer: ("StructuredOutput", named)},
+                              "the object, then words": {"text": json.dumps(named),
+                                                         "later": [{"type": "text", "text": "I am done."}]}}.items():
+            with self.subTest(case):
+                shutil.rmtree(self.folder, ignore_errors=True)
+                self.probe(**changes)
+                entry = self.fails_with("its answer's callable list names withheld tools: CronCreate")
+                self.assertIn("its answer is not the one JSON object asked for", entry["faults"])
+                self.assertEqual(entry["answer"]["callable"]["withheld"], ["CronCreate"])
+
     def test_a_seat_that_answered_twice(self):
         sentence = "it answered more than once, not once"
         clean = json.dumps({"callable": ["Bash"], "loadable": [], "search_found": []})
@@ -415,6 +447,48 @@ class Collect(Case):
         self.assertEqual((code, out), (1, f"{sentence}\n25 of 25 planned seats pass, 1 faults\n"))
         self.assertIn(f"- {sentence}", (self.out / "README.md").read_text())
         self.assertEqual(self.run_it("check", self.out)[:2], (code, out))
+
+    def test_an_unplanned_answer_in_a_fence_or_among_words_is_a_fault_too(self):
+        sentence = "an agent that names no planned seat gave an answer to the question"
+        good = json.dumps({"callable": ["Bash"], "loadable": [], "search_found": []})
+        for case, changes in {"a fence": {"text": f"```json\n{good}\n```"},
+                              "words after": {"text": f"{good}\nThat is the {{whole}} list."},
+                              "words before": {"text": f"A set {{a, b}}, then: {good}"},
+                              "handed back as words": {"handback": lambda answer: ("SubagentHandback",
+                                                                                   {"message": f"Here: {good}"})},
+                              "before the last words": {"text": "I am done.",
+                                                        "earlier": [{"type": "text", "text": f"```\n{good}\n```"}]}}.items():
+            with self.subTest(case):
+                shutil.rmtree(self.folder, ignore_errors=True)
+                self.probe()
+                self.agent(PLAN[0], description="a helper of something else", **changes)
+                code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
+                self.assertEqual((code, out), (1, f"{sentence}\n25 of 25 planned seats pass, 1 faults\n"))
+                self.assertEqual(self.run_it("check", self.out)[:2], (code, out))
+
+    def test_an_unplanned_agent_without_the_object_raises_nothing(self):
+        for text in ("I have Bash and CronCreate.", 'A part of it: {"callable": ["Bash"]}', "Braces {{{ and no more"):
+            with self.subTest(text):
+                shutil.rmtree(self.folder, ignore_errors=True)
+                self.probe()
+                self.agent(PLAN[0], description="a helper of something else", text=text)
+                code, out, _ = self.run_it("collect", self.folder, "--out", self.out)
+                self.assertEqual((code, out), (0, "25 of 25 planned seats pass, 0 faults\n"))
+
+    def test_a_message_two_transcripts_of_a_seat_hold_is_counted_once(self):
+        self.probe()
+        first = next(path for path in self.folder.rglob("*.meta.json") if SEAT in path.read_text())
+        transcript = first.with_name(first.name[: -len(".meta.json")] + ".jsonl")
+        more = {"type": "assistant", "effort": "high", "toolLimits": {"disallowedTools": list(WITHHELD)},
+                "message": {"id": "msg_asked_again", "model": MODELS["sonnet"], "role": "assistant", "content": [],
+                            "usage": {"input_tokens": 100, "output_tokens": 10}}}
+        again = self.folder / "asked-again"  # the second transcript: the first one's two messages and one more
+        again.mkdir()
+        (again / transcript.name).write_text(transcript.read_text() + json.dumps(more) + "\n")
+        (again / first.name).write_text(first.read_text())
+        entry = self.fails_with("2 agents' descriptions name this seat")
+        self.assertEqual(entry["weighted"], 3 * 150)  # not the 2 * 150 and 3 * 150 of the two transcripts
+        self.assertIn(f"as `agent_cost.py` weighs them: {24 * 300 + 450:,}", (self.out / "README.md").read_text())
 
     def test_every_hand_back_counts_not_only_the_last(self):
         clean = {"callable": ["Bash"], "loadable": [], "search_found": []}

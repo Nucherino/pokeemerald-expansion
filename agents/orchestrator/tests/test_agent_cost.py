@@ -418,6 +418,12 @@ class ShortForms(Case):
                       "TLS-097, 098 through 100"]:
             self.assertEqual(self.booked(label), "(not shared out)", label)
 
+    def test_each_sign_the_opening_text_names_is_not_read_and_any_other_is_not_looked_at(self):
+        for sign in [" -> ", "→", " | ", ";", " ~ ", "~", " — ", "—", " - ", " – ", " to ", " through ", " thru "]:
+            self.assertEqual(self.booked(f"TLS-097{sign}099"), "(not shared out)", sign)
+        for label in ["TLS-097 or 098", "TLS-097 (098)", "TLS-097 -099", "TLS-097- 099", "TLS-097 => 099"]:
+            self.assertEqual(self.booked(label), "TLS-097", label)
+
     def test_a_number_that_is_no_tickets_leaves_the_label_with_its_one(self):
         for label in ["TLS-001 (2)", "TLS-001, 2 fixes", "TLS-001-2", "TLS-001 100 cases", "TLS-001, 50% done",
                       "TLS-001 and 2nd try", "TLS-001, 2026-12-30", "TLS-001 - the draw", "waiting on TLS-001...",
@@ -671,6 +677,14 @@ class Repeated(Case):
         for folders in ((first, second), (second, first)):
             self.assertEqual({row["label"]: row["messages"] for row in self.rows(*folders)},
                              {"first by path": 1, "second by path": 1}, folders)
+
+    def test_the_first_copy_keeps_its_numbers_also_when_a_later_one_is_larger_and_the_model_stays_named(self):
+        for number, model, output in ((1, "model-b", 10), (2, "model-s", 100)):
+            self.write(f"a0feedbeef000000{number}", line("x", "2026-01-01T10:00:00Z", used("msg_1", model, 0, 0, 0, output)),
+                       {"description": f"copy {number}"})
+        rows = {row["label"]: row for row in self.rows(self.folder)}
+        self.assertEqual([(row["messages"], row["weighted"]) for _, row in sorted(rows.items())], [(1, 50), (0, 0)])
+        self.assertEqual((rows["copy 2"]["model"], rows["copy 2"]["models"]), ("model-s", {}))
 
     def test_a_transcript_left_with_nothing_keeps_its_row_and_is_not_called_empty(self):
         self.asked_again()

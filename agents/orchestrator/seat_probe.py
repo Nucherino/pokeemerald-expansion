@@ -17,24 +17,41 @@ how many tools were loadable (with the withheld ones among them and the counts o
 called, what the tool search returned, whether its query was the one asked, which of the two control tools were
 loadable and returned, and the answer's three lists. Built-in tools and the tools of the repository's own
 server (.mcp.json) and of the withheld server are stored by name; other servers' tools are only counted. No id, no
-path of the machine and no exact model name is stored. A seat passes when exactly one agent names it, role file,
-family and effort are the planned ones, the runtime's list holds every withheld name, no withheld tool is loadable,
-returned by the tool search or in a list of the answer, the seat answered once, and the agent called the tool search
-once, as asked, and no other tool (the runtime's own call that hands the answer back is allowed beside it). The
-search's result has to be in the transcript, without the error flag, and be a list of tool names (`tool_reference`
-parts) and nothing else; a result of any other form shows nothing, an empty one included. The transcript has to hold the list of the tools that
-can be loaded later. Names are compared by their letters and digits alone, without regard to case and without a
-leading `functions`, so a withheld tool is found whatever spaces, dots, hyphens or underscores its name is spelled
-with, and in every answer the seat handed back, not only the last. An entry that is one tool name of another server
-is not looked into; one that holds anything beside such a name is. One name is let through, spelled exactly so:
-`SendMessage`, a tool every seat has, which would otherwise read as the withheld server's `send_message`. An error
+path of the machine and no exact model name is stored; but a list entry that is one capitalised word is stored as a
+built-in tool's name whatever it is, so read DIR/seats.json before it is committed. A seat's weighted tokens are
+counted as agent_cost.py counts them: a message that two of its transcripts hold counts once. A seat passes when
+exactly one agent names it, role file, family and effort are the planned ones, the runtime's list holds every withheld
+name, no withheld tool is loadable, returned by the tool search or in a list of the answer, the seat answered once
+(below: what that covers), and the agent called the tool search once, as asked, and no other tool (the runtime's own
+call that hands the answer back is allowed beside it). The search's result has to be in the transcript, without the
+error flag, and be a list of tool names (`tool_reference` parts) and nothing else; a result of any other form shows
+nothing, an empty one included. The transcript has to hold the list of the tools that can be loaded later. An error
 the runtime wrote in the model's place fails the seat, and what only follows from it is not listed beside it.
 
-A message of words with no call ends the agent's turn, so it is an answer: a seat with such a message before its
-answer answered twice (before a hand-back, only one that is not the object asked for). Of an answer that is not
-accepted the entry holds the tool names it said, under `refused` in DIR/seats.json: every list entry of a JSON object
-in it, and of plain words only what is known to name a tool, under the same rules of what is stored by name.
-An agent that names no planned seat and gives the question's answer is a fault of the probe.
+A name that is a whole entry is compared by its letters and digits alone, without regard to case and without a leading
+`functions`, so a withheld tool is found whatever spaces, dots, hyphens or underscores its name is spelled with. The
+withheld server's name is found wherever it stands. Another withheld name is found inside a longer entry too, its
+words joined or set apart by those four (`the Cron Create tool`), where it is a name of its own. For the runtime's
+tools that is where no letter or digit stands before it, or a capital starts it after a small letter or a digit, and
+no small letter goes on after it: `CronCreateTool`, `CronCreate_v2` and `my_CronCreate` are found, `CronListing` is
+not. For the server's three tools no letter, digit or `_` may stand right before or after it, so `my_send_message`
+passes. An entry that is one tool name of another server (`mcp__otherplace__x_CronCreate`) is not looked into; one
+that holds anything beside such a name is. One name is let through, spelled exactly so: `SendMessage`, a tool every
+seat has, which would otherwise read as the withheld server's `send_message`.
+
+A message of words with no call ends the agent's turn, so it is an answer. Answered once means: without a hand-back,
+no such message before the seat's last message; with a hand-back, no such message before the first hand-back that is
+not the object asked for. A further hand-back, the object written as words before a hand-back and words after the
+first hand-back are not counted as a second answer. Every hand-back (without one, the last message's words) has to be
+the object. The names of every object the seat gave are judged, as a hand-back or as a message's whole text, also
+where another answer of the seat is not one. Of an answer that is not accepted the entry holds the tool names it said,
+under `refused` in DIR/seats.json: every list entry of a JSON object in it, and of plain words only what is known to
+name a tool, under the same rules of what is stored by name. Words beside a call and words after the first hand-back
+are no answer: unless they are the object, a withheld name in them is neither judged nor stored.
+
+An agent that names no planned seat is a fault of the probe when one of its answers holds the object asked for: a
+hand-back that is it or whose one field holds it, or a message of words with no call, the object bare, in a code fence
+or among other words. An agent that only quotes such an object is taken for one that answered.
 
 As asked means `select:` and every name of the question's query, the withheld names and both control tools,
 separated by commas. Their order and spaces around the commas do not matter, and further names do no harm. Names
@@ -48,7 +65,8 @@ not work. When a seat could load a control, it passes only if at least one it co
 
 Exit code 1 when a seat is missing or does not pass; the result is written all the same.
 
-check reads DIR/seats.json and judges it again against the settings of the day. It writes nothing. Exit code 1
+check reads DIR/seats.json and judges it again against the settings of the day. It reads no transcript, so what
+collect did not store it cannot judge. It writes nothing. Exit code 1
 names what no longer holds, or says which fields the file lacks, or that a yes-or-no field of it is neither true nor
 false.
 """
@@ -125,6 +143,15 @@ def letters(name: str) -> str:
     return re.sub(r"[\W_]", "", name.lower())
 
 
+def holds_name(withheld: str, entry: str) -> bool:
+    """Whether a longer entry holds a withheld name of its own, the name's words joined or apart."""
+    words = r"[\s._-]*".join(re.findall(r"[A-Z]?[a-z]+", withheld))
+    if "_" in withheld:  # a tool of the server: `_` belongs to the word, so `my_send_message` is another name
+        return bool(re.search(rf"(?<![a-z0-9_])(?:{words})(?![a-z0-9_])", entry, re.IGNORECASE))
+    # a tool of the runtime: a small letter carries its name on (CronListing), `_` and a capital do not (CronCreateTool)
+    return bool(re.search(rf"(?:(?<![A-Za-z0-9])|(?<=[a-z0-9])(?=[A-Z]))(?i:{words})(?![a-z])", entry))
+
+
 def withheld_names(name: str) -> set:
     """The withheld tools a name stands for, however it is spelled, as this script spells them."""
     flat = re.sub(r"^(?:functions)+", "", letters(name))
@@ -140,9 +167,7 @@ def withheld_names(name: str) -> set:
     # another server's tool may be called like a withheld one; an entry that holds more than that one name is read
     if name in NOT_WITHHELD or re.fullmatch(r"mcp__[\w-]+", own, re.IGNORECASE):
         return set()
-    return {withheld for withheld in (*WITHHELD, *ASKED_OF_SERVER)
-            if flat == letters(withheld)
-            or re.search(rf"(?<![a-z0-9_]){re.escape(withheld).replace('_', '_?')}(?![a-z0-9_])", own, re.IGNORECASE)}
+    return {withheld for withheld in (*WITHHELD, *ASKED_OF_SERVER) if flat == letters(withheld) or holds_name(withheld, own)}
 
 
 def sort_names(names, servers: set) -> dict:
@@ -185,6 +210,27 @@ def answer_of(value):
     if not all(isinstance(value[key], list) and all(isinstance(name, str) for name in value[key]) for key in LISTS):
         return None
     return value
+
+
+def gives_the_object(value) -> bool:
+    """Whether an answer holds the object asked for, bare, in a code fence or among other words."""
+    if answer_of(value) is not None:
+        return True
+    if isinstance(value, dict) and len(value) == 1:  # a hand-back of one field, such as {"message": words}
+        value = next(iter(value.values()))
+    if not isinstance(value, str):
+        return False
+    decoder, at = json.JSONDecoder(), value.find("{")
+    while at >= 0:
+        try:
+            found, end = decoder.raw_decode(value, at)
+        except (ValueError, RecursionError):
+            end = at + 1
+        else:
+            if answer_of(found) is not None:
+                return True
+        at = value.find("{", end)
+    return False
 
 
 def names_said(value, known: set) -> set:
@@ -289,10 +335,12 @@ def read_seat(transcript: Path) -> dict:
     said = "".join(texts.get(last, [])).strip()
     gave = bool(handed) or bool(said and not busy)
     answers = [answer_of(one) for one in handed or [said]]  # every hand-back counts
-    answer = None
-    if gave and None not in answers:  # a text that is such an object, earlier or beside a hand-back, names tools too
-        answers += filter(None, (answer_of("".join(parts).strip()) for parts in texts.values()))
-        answer = {key: [name for one in answers for name in one[key]] for key in LISTS}
+    exact = gave and None not in answers
+    # a text that is such an object, earlier or beside a hand-back, names tools too; and an object's names are judged
+    # also where another of the seat's answers is not one
+    objects = [one for one in [*answers, *(answer_of("".join(parts).strip()) for parts in texts.values())] if one]
+    answer = {key: [name for one in objects for name in one[key]] for key in LISTS} if objects else None
+    ended = ["".join(parts) for key, parts in texts.items() if key not in called]  # the words that ended a turn
     # words with no call end a turn: the answers given before the one that stands
     replies = ["".join(texts[key]).strip() for key in (before if handed else texts) if key not in called and (handed or key != last)]
     replies = [one for one in replies if one]
@@ -312,6 +360,8 @@ def read_seat(transcript: Path) -> dict:
         "unlisted": unlisted,
         "broke": broke,
         "answer": answer,
+        "exact": exact,
+        "holds": any(gives_the_object(one) for one in [*handed, *ended]),
         "gave": gave,
         "again": again,
         "refused": set().union(*(names_said(one, known) for one in refused)) if refused else None,
@@ -329,7 +379,9 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
              "searched_every_name": None, "search_returned": None, "controls": None, "answer": None, "weighted": None,
              "runtime_error": False, "search_error": False, "search_unlisted": False}
     try:
-        entry["weighted"] = sum(agent_cost.read_messages(path)["weighted"] for path, _, _ in agents) if agents else None
+        counted = [agent_cost.read_messages(path) for path, _, _ in agents]  # in the order of their paths
+        agent_cost.leave_out_repeated(counted)  # a message two of a seat's transcripts hold counts once
+        entry["weighted"] = sum(one["weighted"] for one in counted) if agents else None
     except agent_cost.Fault as fault:
         entry["unread"].append(str(fault))
     if len(agents) != 1:
@@ -357,7 +409,7 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
         entry["unread"].append(NO_RESULT)
     if seen["answer"] is not None:
         entry["answer"] = {key: sort_names(seen["answer"][key], servers) for key in LISTS}
-    else:
+    if not seen["exact"]:
         entry["unread"].append(NOT_THE_OBJECT if seen["gave"] else NO_ANSWER)
     if seen["again"]:
         entry["unread"].append(ANSWERED_AGAIN)
@@ -428,12 +480,12 @@ def controls_returned(entry: dict) -> str:
 
 
 def answers_the_question(transcript: Path) -> bool:
-    """Whether an agent that names no seat answered as a seat of the probe would; an unreadable one did not."""
+    """Whether an agent that names no seat gave the question's answer; an unreadable one did not."""
     try:
         agent_cost.read_messages(transcript)
     except agent_cost.Fault:
         return False
-    return read_seat(transcript)["answer"] is not None
+    return read_seat(transcript)["holds"]
 
 
 def page(entries: list, plan: list, strangers: int, unplanned: int) -> str:

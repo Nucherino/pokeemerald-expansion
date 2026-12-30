@@ -735,8 +735,11 @@ file, says which need their model and effort given at the start, and prints the 
 script starts nothing: starting the seats costs tokens and needs the owner's yes. Each seat is started once, with
 the seat's name as its description and the question as its whole task. `… collect FOLDER --out DIR` reads the
 transcripts of the session that started them and writes `DIR/seats.json` and `DIR/README.md`, with no id, no path
-of the machine and no exact model name in them; `… check DIR` judges a stored result against the settings of the
-day and writes nothing; it refuses a file that lacks a field, naming it, or in which a yes-or-no field holds
+of the machine and no exact model name in them. An entry of an answer's list that is one capitalised word is stored
+as a built-in tool's name whatever it says, so read `seats.json` before you commit it. A seat's weighted tokens
+count a message that two of its transcripts hold once, as `agent_cost.py` does. `… check DIR` judges a stored
+result against the settings of the day and writes nothing. It reads no transcript, so it cannot judge what
+`collect` did not store. It refuses a file that lacks a field, naming it, or in which a yes-or-no field holds
 anything but true or false (whether the search was made may also be empty: no search was made).
 
 A seat passes when exactly one agent names it, its role file, model family and effort are the planned ones, the
@@ -749,16 +752,19 @@ so does an empty or plain-text result. The transcript has to hold the list of th
 Names are compared by their letters and digits alone, without regard to case and without a leading `functions`, so
 a withheld name that is a whole entry is found whatever spaces, dots, hyphens or underscores it is spelled with. An
 entry that is one tool name of another server is not looked into. Inside a longer entry, the withheld server's name
-is found however it is spelled, but another withheld name only as a word of its own, spelled as the script spells
-it (the underscore of `send_message` may be left out): `CronCreateTool` and `the Cron Create tool` pass.
-`SendMessage`, a tool every seat has, is let through by that exact spelling only, although it reads like the
-withheld server's `send_message`: `functions.SendMessage`, or a space after it, fails the seat.
+is found wherever it stands, and another withheld name where it is a name of its own, its words joined or set
+apart: `CronCreateTool`, `my_CronCreate` and `the Cron Create tool` are found, `CronListing` is not, and nor is
+`my_send_message` (for the withheld server's tools `_` belongs to the word). `SendMessage`, a tool every seat has,
+is let through by that exact spelling only, although it reads like the withheld server's `send_message`:
+`functions.SendMessage`, or a space after it, fails the seat.
 
-Every answer the seat handed back counts, not only the last. The answer has to be the one JSON object the question
-asks for, with no words and no code fence around it. A message of words with no call ends the seat's turn, so it is
-an answer too, and one before the answer that stands fails the seat (before a hand-back, only one that is not the
-object). Two hand-backs are not counted as a second answer (each has to be the object, and the names of both are
-judged), and nor are words after a hand-back. Of an answer that is not accepted, `DIR/seats.json` holds under
+Every hand-back has to be the one JSON object the question asks for, with no words and no code fence around it;
+without a hand-back the last message's words have to be. The names of every object the seat gave are judged, also
+where another of its answers is not the object. A message of words with no call ends the seat's turn, so it is an
+answer too, and one before the answer that stands fails the seat (before a hand-back, only one that is not the
+object). Not counted as a second answer: a further hand-back, the object written as words before a hand-back, and
+words after the first hand-back. Words beside a call, or after the first hand-back, are neither judged nor stored
+unless they are the object with nothing around it. Of an answer that is not accepted, `DIR/seats.json` holds under
 `refused` the tool names it said, stored by the same rules as the other names: every list entry of a JSON object in
 it, and of plain words only what is known to name a tool.
 
@@ -771,8 +777,8 @@ table says so; its search still has to answer with names and without an error. W
 the model's place, the seat fails and what only follows from the error is not listed beside it.
 
 Exit code 1 means a seat is missing or does not pass, or that an agent that names no planned seat gave the
-question's answer. Such an agent's answer is seen only when it is the object as a seat has to give it: with words
-or a fence around it, it raises nothing.
+question's answer. For such an agent the object counts bare, in a code fence or among words, so one that only
+quotes it is taken for one that answered; an object inside a larger one is not seen.
 
 What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
 result is of the day it was taken.
@@ -818,19 +824,21 @@ folder of one workflow run, or the session's folder of agents with the runs belo
 per transcript, with the model the runtime recorded. An agent that is asked again gets another transcript, which
 repeats the earlier messages: it has a row for each transcript, and the column `agents` of `--by-ticket` counts each.
 A message is counted once in the whole count, by its id: the row of the file read first keeps it (the `--session`
-file, then the transcripts in the order of their full paths), so another row of the agent may stand at 0 messages.
-The line `all` ends with how many repeated messages in how many files were left out, when there are any; with
-`--json` a note says it. `--json` gives the rows to a script. It prints no ids and no folders of the machine; count
-a run after it has ended. Under the sum stands a line for each model's family (sonnet, opus, haiku, fable, other)
-with its tokens, and a row with more than one family has its parts below it; with `--json` each row carries them
-under `models`. Nothing is turned into money. A label that names several tickets, in full or
-in short (`TLS-097..106`, `TLS-097, 098`), is not shared out: it gets a row `(several: ...)`. A further number
-counts as a ticket only in three digits (a shorter one is read as a count). A label goes to the row
-`(not shared out)`, no ticket's, where two dots lead to a number that is no ticket's or a range runs backwards
-(`TLS-097..9`), or where an arrow, a bar, a semicolon or a word such as `to` leads to three digits
-(`TLS-097 to 099`). Any other word before a further number is not read (`TLS-097 or 098`, `TLS-097 (098)`): such
-an agent is booked to the first ticket alone, so name one ticket in a label, or several in a form above.
-An agent whose record ends in a call without a result is noted as perhaps still running.
+file, then the transcripts in the order of their full paths), with its own numbers also where a later copy's are
+larger, so another row of the agent may stand at 0 messages. A row's model column may name a model whose messages
+were all counted in another row. The line `all` ends with how many repeated messages in how many files were left
+out, when there are any; with `--json` a note says it. `--json` gives the rows to a script. It prints no ids and no
+folders of the machine; count a run after it has ended. Under the sum stands a line for each model's family
+(sonnet, opus, haiku, fable, other) with its tokens, and a row with more than one family has its parts below it;
+with `--json` each row carries them under `models`. Nothing is turned into money. A label that names several
+tickets, in full or in short (`TLS-097..106`, `TLS-097, 098`), is not shared out: it gets a row `(several: ...)`. A
+further number counts as a ticket only in three digits (a shorter one is read as a count). A label goes to the row
+`(not shared out)`, no ticket's, where two dots (or `…`) lead to a number that cannot end a range or a range does
+not run forwards (`TLS-097..9`), or where an arrow, a bar, a semicolon, `~`, a long dash, a dash with a space on
+each side, `to`, `through` or `thru` leads to three digits (`TLS-097 to 099`). Any other word or sign before a
+further number is not read (`TLS-097 or 098`, `TLS-097 (098)`): such an agent is booked to the first ticket alone,
+so name one ticket in a label, or several in a form above. An agent whose record ends in a call without a result is
+noted as perhaps still running.
 
 What the whole session cost: `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` adds the
 orchestrator's own turns as one row `orchestrator`. `FILE` is the session's own transcript (the `.jsonl` file

@@ -4,24 +4,26 @@
     python3 agents/orchestrator/agent_cost.py [FOLDER ...] [--session FILE] [--by-ticket] [--json] [--marks]
 
 FOLDER is the transcript folder of one workflow run, or the session's folder of agents with the workflow
-runs under it: every `agent-ID.jsonl` in it or below it is one agent, and `agent-ID.meta.json` beside it
-holds the label it was started with. A transcript reached twice (a folder given twice, or a folder and one
-above it) is counted once. One row per transcript, in the order they started: its label, its role, the model
-the runtime recorded for its messages, the number of messages, the four kinds of tokens, and the weighted
-sum the allowance counts (input 1, cache write 1.25, cache read 0.1, output 5, as
-agents/players/playthrough.py weights a game).
+runs under it: every `agent-ID.jsonl` in it or below it is one transcript, and `agent-ID.meta.json` beside it
+holds the label its agent was started with. A transcript is not an agent: an agent that is asked again gets one more.
+A transcript reached twice (a folder given twice, or a folder and one above it) is counted once. One row per
+transcript, in the order they started: its label, its role, the model the runtime recorded for its messages,
+the number of messages, the four kinds of tokens, and the weighted sum the allowance counts (input 1,
+cache write 1.25, cache read 0.1, output 5, as agents/players/playthrough.py weights a game).
 
 Under the sum stands a line for each model's family (sonnet, opus, haiku, fable, other) with its tokens: the
 weighted sum does not tell one model's tokens from another's, and nothing here is turned into money. A row whose
 messages are of more than one family has its parts below it in the same way. With --json every row carries its
-parts under "models".
+parts under "models". The model column names every model recorded for a row's messages, also one whose messages
+were all counted in another row; the parts hold only what the row counts.
 
 A message is counted once in the whole count, by its id, whatever number of files hold it: an agent that is asked
 again gets a second transcript that repeats the messages of the first. The file read first keeps it: the --session
-file, then the agents' transcripts in the order of their full paths, however the folders are given. So one of such an
-agent's two rows holds only what the other does not, and may stand at 0 messages. The line `all` ends with how many
-repeated messages in how many files were left out, when there are any; with --json a note says it. A message
-without an id is always counted.
+file, then the agents' transcripts in the order of their full paths, however the folders are given. It keeps it with
+its own numbers (those it wrote last for that id), also where a later file's are larger: the copies are not compared.
+So one of such an agent's two rows holds only what the other does not, and may stand at 0 messages. The line `all`
+ends with how many repeated messages in how many files were left out, when there are any; with --json a note says
+it. A message without an id is always counted.
 
 --session FILE is the session's own transcript: the orchestrator's turns, which no agent's transcript
 holds. Its messages are counted as an agent's are, in one row `orchestrator`. FILE and the session's folder of
@@ -33,14 +35,20 @@ the next one and how far it is. Where tokens were written to the one-hour cache,
 counts them at 2, as the plan does, and the line says so: the rows keep 1.25. With --json that line goes to the
 error stream, and the rows stay plain JSON.
 
---by-ticket adds up the agents whose label names one ticket's id (`build:TLS-088`, `review:TLS-088`). A
-label that names several is not shared out: it gets a row of its own, `(several: ...)`, also where it names
-them in a short form: a range (`TLS-097..106`, `TLS-097-099`) or a list (`TLS-097, 098`, `TLS-097/098`, `+`,
-`&`, `and`), its further numbers in three digits. Where a label goes on to a number in a way that is not read (a range
-that runs backwards, `TLS-097..9`, `TLS-097 to 099`), it goes to the row `(not shared out)`, no ticket's.
-Not read means: two dots before a number that is no ticket's, or an arrow, a bar, a semicolon or a word such as
-`to` before three digits (JOINED). Any other word before a further number (`TLS-097 or 098`, `TLS-097 (098)`) is
-not looked at: such an agent is booked to the first ticket alone.
+--by-ticket adds up the rows whose label names one ticket's id (`build:TLS-088`, `review:TLS-088`). Its column
+`agents` counts transcripts, not agents (one that was asked again counts once for each); the session's own row
+counts as none. A label that names no ticket goes to the row `(no ticket)`. A label that names several is not
+shared out: it gets a row of its own, `(several: ...)`, also where it names them in a short form: a range
+(`TLS-097..106`, `TLS-097-099`) or a list (`TLS-097, 098`, `TLS-097/098`, `+`, `&`, `and`), its further numbers in
+three digits. Where a label goes on to a number in a way that is not read, it goes to the row `(not shared out)`,
+no ticket's, whatever else it names.
+Not read means: a range that runs backwards or ends where it starts (`TLS-097-097`); two dots, or `…`, before a
+number or an id that cannot end a range, which takes three digits, the same letters before them or none
+(`TLS-097..9`, `TLS-097..BUG-004`); and, before three digits, an arrow (`->`, `→`), a bar, a semicolon, `~` or a
+long dash (`—`), with spaces or without, a hyphen or an en dash with a space on each side (`TLS-097 - 099`), or
+`to`, `through` or `thru` between spaces (`TLS-097 to 099`) (JOINED). Any other word or sign before a further
+number (`TLS-097 or 098`, `TLS-097 (098)`, `TLS-097 -099`) is not looked at, and nor is the number:
+`TLS-097 or 098` is booked to TLS-097 alone.
 
 Count a run after it has ended. A transcript whose last line is cut short refuses the whole count; one
 written in the last two minutes is counted, with a note that its numbers may not be final, and so is one
@@ -52,8 +60,8 @@ by whoever started the agent. What looks like a folder of the machine, an id or 
 it; the rest is its writer's words and is printed as it is, so no name belongs in a label.
 
 A fault (no folder, no transcript, a folder, a transcript or a label file that cannot be read) ends the
-script with 1, says which kind it was and counts nothing. Numbers that are missing are never filled in: an agent whose
-transcript holds no message with usage stands there with 0 messages, and a note says how many such there are.
+script with 1, says which kind it was and counts nothing. Numbers that are missing are never filled in: a transcript
+that holds no message with usage stands there with 0 messages, and a note says how many such there are.
 """
 import argparse
 import json
