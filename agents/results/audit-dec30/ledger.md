@@ -138,13 +138,13 @@ reviewed and checked each, as it happens.
 |---|---|---|---|---|---|
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator |  |  | implementing |
-| DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | implementing |
-| DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 | code-reviewer: accept |  | implementing |
-| DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | implementing |
-| DOC-012 | How to work with tickets: file one, move it, give it a builder, a reviewer and QA | doc-keeper-4 | code-reviewer: accept |  | review |
-| DOC-013 | How to work with the push gate: its status, running it, a refusal, a changed check script | doc-keeper-5 | code-reviewer: accept |  | review |
+| DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | complete |
+| DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 | code-reviewer: accept | ready | complete |
+| DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | complete |
+| DOC-012 | How to work with tickets: file one, move it, give it a builder, a reviewer and QA | doc-keeper-4 | code-reviewer: accept | ready | complete |
+| DOC-013 | How to work with the push gate: its status, running it, a refusal, a changed check script | doc-keeper-5 | code-reviewer: accept | ready | complete |
 | DOC-014 | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed |  |  |  | approved |
-| DOC-015 | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | doc-keeper-6 | code-reviewer: accept |  | review |
+| DOC-015 | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | doc-keeper-6 | code-reviewer: accept | ready | complete |
 | DOC-016 | The engineer's reference: where each fact is held, and the pages no document held yet |  |  |  | approved |
 | DOC-017 | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails |  |  |  | approved |
 | DOC-018 | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents |  |  |  | approved |
@@ -157,12 +157,12 @@ reviewed and checked each, as it happens.
 | TLS-111 | Simulator results are collected from a machine's branch | coder-5 | code-reviewer: accept | ready | complete |
 | TLS-112 | A check may be made of parts run on several machines: the story check first | senior-coder-1 | code-reviewer | ready | complete |
 | TLS-113 | A pool job's own record frees its slot, so one session can serve a slot's next job | coder-15 | code-reviewer: accept | ready | complete |
-| TLS-114 | Check machines: their brief, the plan of a check's parts, and how the parts come back | senior-coder-1 |  |  | implementing |
-| TLS-115 | The command that runs without a question is the queue's (decision D6) |  |  |  | approved |
+| TLS-114 | Check machines: their brief, the plan of a check's parts, and how the parts come back | senior-coder-1 | code-reviewer |  | review |
+| TLS-115 | The command that runs without a question is the queue's (decision D6) | coder-29 |  |  | implementing |
 | TLS-116 | The push hook is installed by a machine's setup, and the gate says when it is missing |  |  |  | approved |
 | TLS-117 | The orchestrator's own turns are counted with the agents' | coder-6 | code-reviewer: accept | ready | complete |
 | TLS-118 | master and dev refuse a force-push and a deletion on GitHub (decision D3, first part) | owner | orchestrator | ready | complete |
-| TLS-119 | The workflow on GitHub runs the checks of the routing table | coder-24 | code-reviewer: accept |  | review |
+| TLS-119 | The workflow on GitHub runs the checks of the routing table | coder-24 | code-reviewer: accept | ready | complete |
 | TLS-120 | The routing table asks for every check that reads a changed file |  |  |  | approved |
 | TLS-121 | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | coder-16 | code-reviewer: accept | ready | complete |
 | TLS-122 | The queue can withdraw a job |  |  |  | approved |
@@ -187,10 +187,10 @@ reviewed and checked each, as it happens.
 | TLS-141 | A change to what approves a paid job needs a second party's word |  |  |  | approved |
 | TLS-142 | The seat probe is a script, and the probe the owner approved is run with it | coder-9 | code-reviewer: accept | ready | review |
 | TLS-143 | A result file that is not the machine's is a fault of the round |  |  |  | proposed |
-| TLS-144 | The engineer's reference tables are written from the files that hold the facts | coder-21 | code-reviewer: accept |  | review |
+| TLS-144 | The engineer's reference tables are written from the files that hold the facts | coder-21 | code-reviewer: accept | ready | complete |
 | TLS-145 | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes |  |  |  | approved |
 | TLS-146 | The players' launcher refuses an empty draw and names the file it could not read |  |  |  | proposed |
-| TLS-147 | The gate does not write over a check's record that the branch already holds |  |  |  | approved |
+| TLS-147 | The gate does not write over a check's record that the branch already holds | coder-31 |  |  | implementing |
 | TLS-148 | The queue's words name both ways a slot comes free, and a record names its slot |  |  |  | approved |
 | TLS-149 | The job runner says what happened when starts collide or a record cannot be written |  |  |  | approved |
 | TLS-150 | A planned simulation can be queued: the planner's lines become jobs the queue accepts |  |  |  | approved |
@@ -207,7 +207,7 @@ reviewed and checked each, as it happens.
 | TLS-161 | A check redraws each generated screen and compares it with the file in the game |  |  |  | approved |
 | TLS-162 | An animation sheet keeps the picture from before the change |  |  |  | approved |
 | TLS-163 | The move animations the hack changed are played by a standing check |  |  |  | proposed |
-| TLS-164 | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | coder-27 |  |  | implementing |
+| TLS-164 | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | coder-27 | code-reviewer: accept | ready | complete |
 | TLS-165 | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev |  |  |  | approved |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
@@ -243,6 +243,7 @@ Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a ma
 | 05:03 | 13.97M (12.99M and 0.98M for the one-hour cache counted at 2) | 20.84M (74 agents) | 0 (none started) | 34.81M [V] | no mark passed; by model family, agents and orchestrator together: sonnet 17.88M, fable 15.14M, opus 0.37M, haiku 0.11M (the lines `agent_cost.py` prints since TLS-126) |
 | 05:32 | 17.84M (16.26M and 1.58M for the one-hour cache counted at 2) | 32.99M (102 agents: 29 coders and fixers 9.73M, 45 reviewers 7.58M, 14 QA 6.50M, 8 writers of documents 6.48M, 3 leads 2.14M, 2 senior coders 0.44M, 1 helper 0.11M; 14 still running, so their numbers are not final) | 0 (none started) | 50.84M [V] | no mark passed; the first (150M) is 99.16M away; 8.5% of the 600M planning number [U]. Nothing was turned into money |
 | 06:06 | 22.95M (20.92M and 2.03M for the one-hour cache counted at 2) | 48.98M (146 agents: 34 coders and fixers 11.94M, 21 QA 11.22M, 65 reviewers 11.07M, 18 writers of documents 11.00M, 3 leads 2.14M, 4 senior coders 1.48M, 1 helper 0.11M; some still running, so their numbers are not final) | 0 (none started) | 71.93M [V] | no mark passed; the first (150M) is 78.07M away; 12.0% of the 600M planning number [U]. 21.1M in the 34 minutes since the last count, most of it the two sets of documents (writers, reviewers, QA) and their fix rounds. By model family: sonnet 45.24M, fable 23.07M, opus 1.48M, haiku 0.11M. An agent that is asked again by a message costs a fifth to a half of a fresh one (0.07M to 0.10M against 0.2M to 0.5M): used since 05:55 for every small fix round and second look |
+| 06:42 | 27.48M (25.06M and 2.42M for the one-hour cache counted at 2) | 61.70M (159 agents: 21 QA 16.08M, 37 coders and fixers 14.13M, 71 reviewers 13.82M, 21 writers of documents 12.98M, 4 senior coders 2.35M, 3 leads 2.14M, 2 helpers 0.20M; some still running, so their numbers are not final) | 0 (none started; the seat probe's session was created at 06:42 and is not in this count: its own cost comes with its result) | 89.17M [V] | no mark passed; the first (150M) is 60.83M away; 14.9% of the 600M planning number [U]. By model family, rows as counted: sonnet 57.00M, fable 27.21M, opus 2.35M, haiku 0.20M. 17.2M in the 36 minutes since the last count: an agent that is asked again with a long history behind it costs about 1M each time, so from here a fresh agent with a short brief is used where the history is not needed |
 
 What counts as a decision, for the whole audit (the brief's measure, decisions verified by someone else for each
 million weighted tokens):
@@ -261,6 +262,7 @@ million weighted tokens):
 | 04:49 | 10 (and TLS-108) | 46 | 29.19M | 1.9 (56 / 29.19); changes alone: 0.34. The balance lead's 10 findings wait for their verifier |
 | 05:32 | 15 (and TLS-112, TLS-124, TLS-126, TLS-110, TLS-113: each built, reviewed by another agent, found ready by QA in its own checkout) | 63: the 46, and 17 of the three leads' findings that their verifiers confirmed in full and that became a ticket or an entry of `risks.md` (balance 7, player experience 4, art 6). Not counted: 33 claims confirmed only in part, 1 not checkable, 11 points the verifiers found themselves, one finding an older ticket already held (TLS-132), and the 21 follow-up tickets as such (a ticket filed is not a decision verified) | 50.84M | 1.5 (78 / 50.84); changes alone: 0.30. The measure falls while documents and the hard ticket are written: they cost tokens and count only when QA has found them ready |
 | 06:06 | 17 (and TLS-125, TLS-121) | 64: the 63, and 1 that a writer of documents and QA found independently of each other, QA by a run with the real gate in a made-up repository (a second run of one check for a commit whose record `dev` holds is pushed without a refusal: TLS-147). Not counted yet: what QA found in the merged lessons, pictures and the seat probe's script, until the fix is confirmed by someone else | 71.93M | 1.1 (81 / 71.93); changes alone: 0.24. The measure fell because eleven tickets of documents and tools are merged and reviewed but not closed: their QA found faults (see the log), and a ticket counts only when QA says ready |
+| 06:42 | 26 (and TLS-144, TLS-164, TLS-119, DOC-009, DOC-010, DOC-011, DOC-012, DOC-013, DOC-015: each built, read by a reviewer that did not build it, and found ready by QA on the merged state) | 73: the 64, and 9 that QA found on the merged state with a run or a quote and that a second agent confirmed when it accepted the fix (the probe's script passed a seat whose search had answered with an error, and a withheld name in another spelling: TLS-164; the workflow's test passed plain edits of the workflow: TLS-119; in the engineer's guides: the evidence check's output and scope as they were before TLS-125, a false cause for a refused push, a routine step that could write over a stored record, the missing list of what stays closed without the owner; in the student's pages: a slot that only an ended session frees, and the workflow called shorter than the table). Counted with care: the other must-fix points of the same QA looks are not counted one by one, and what a reviewer found before a merge is part of that change, not a finding | 89.17M | 1.1 (99 / 89.17); changes alone: 0.29 |
 
 ## 9. Blocked, and what unblocks it
 
@@ -376,3 +378,33 @@ Times are UTC, Dec 30.
   existing tests pin the list of kinds the approval covers. Decided: the two test files join the ticket for
   exactly four edits (its Log has the reasons); the senior coder who fixed it was asked again by message.
   Fifth count at 06:06: 71.93M weighted tokens.
+- 06:09 to 06:19: QA's second looks at the merged documents. Ready and closed: the student's lessons and rules
+  pages (DOC-009, DOC-010), the ticket guides (DOC-012), then the push-gate, evidence and owner guides after one
+  fix round (DOC-013, DOC-015; all eight must-fix points fixed). The script that writes the reference pages is
+  closed (TLS-144: 24 tests, 11 deliberate breaks each seen, 503 facts compared). Not ready: the workflow's test
+  (TLS-119) let plain edits of the workflow through; it went back to a coder.
+- 06:17: the seat probe's hardening merged (TLS-164, `6be0ba49`). 06:23: every path of `risks.md` has a line that
+  says what the audit's tickets changed since it was read.
+- 06:22 to 06:36: the settings rule (TLS-115, the owner's O4) and the gate's stored records (TLS-147) given to two
+  coders in worktrees of their own.
+- 06:30: a fault of the orchestrator's own, and what stopped it. The reviewer's third look at the check machines'
+  tooling (TLS-114) had said "fix"; the builder answered with one more commit, and the orchestrator merged it and
+  wrote a ticket line that gave the reviewer an "accept" for a commit it had not seen. The session's own safety
+  check refused that call before anything was written. The reviewer was then asked: its fourth look found three
+  more corrections of the merged text (what `collect`'s exit code says, which records it leaves out, and that the
+  queue still offered a failed part once more). Rule since: a line recorded for a reviewer or for QA holds that
+  agent's own Log line, word for word; what the orchestrator adds goes in a line of its own; a ticket does not
+  leave `implementing` before the reviewer has seen the last commit.
+- 06:31: the student's pictures closed after QA's third look (DOC-011); the probe's hardening closed (TLS-164: QA
+  says ready for the probe).
+- 06:38: the workflow matched to the check table closed after QA's second look (TLS-119): the four zero-cost
+  tickets of the brief's phase 2 are complete (TLS-110, TLS-111, TLS-119, TLS-107). The workflow has not run on
+  GitHub: turning the checks on is the owner's.
+- 06:40: the queue no longer offers a failed part again: the kind `gate-part` has no second try (`3d140c68`), in
+  place of a stop command that nobody had run. 06:44: the reviewer's fifth look: accept. QA of the merged tooling
+  started in a checkout of its own.
+- 06:42: the seat probe started, on the owner's yes O18: one cloud session, made from the audit's branch, with its
+  own branch `claude/seat-probe-dec30`; it starts each of the 25 seats once with the script's one question, runs
+  `collect` and `check`, commits three files and reports. Nothing else was started. Sixth count at 06:42: 89.17M
+  weighted tokens.
+- 06:45: `docs/HANDOFF.md` rewritten (the landing rule: `master` right after `dev` with the same tip).
