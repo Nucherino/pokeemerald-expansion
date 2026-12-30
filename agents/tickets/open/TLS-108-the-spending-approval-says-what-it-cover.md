@@ -1,0 +1,64 @@
+---
+id: TLS-108
+team: tools
+owner_team: engineering
+title: The spending approval says what it covers, and the scripts hold to it
+status: approved
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: 2026-12-30: Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed.
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what is built first
+evidence: agents/results/audit-dec30/ledger.md, section 4, O2 and O16; agents/config/resources.yaml, spending
+depends_on: -
+paths: agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+`spending.approved` in `agents/config/resources.yaml` is one switch. Once it is true (with its day, the owner's
+words, how the allowance was checked and the marks) it counts for every job that costs tokens: a check on a cloud
+machine, a simulator share, a fleet of players. On Dec 30 the owner approved only script-only check jobs, on five
+machines at most, until Dec 31 19:00 UTC, with marks at 150M, 300M and 450M weighted tokens.
+
+## Expected outcome
+The recorded approval names what it covers, and every script that reads it refuses what lies outside: a kind of
+job it does not name, a sixth machine, a job after its last moment, and so every players job and simulator job.
+
+## Proposed change
+- `spending` gains `covers`: `kinds` (job kinds of `job_kinds`), `machines` (pool slots at once, a number) and
+  `until` (a time like 2026-12-31T19:00:00Z). An approval without `covers` covers nothing.
+- `job_auth.spending_fault` takes the kind and the moment asked about and says what is outside the approval; the
+  queue (`held`, the plan) and `job_auth.spending_on_dev` use it. The plan gives no more than `machines` slots to
+  jobs under the approval at once. A players job (`fleet.sh play`) is asked about as the kinds that start players
+  (`targeted-play`, `fleet-share`): not covered, so refused, as today.
+- The settings' own check (`scheduler.settings_fault`) refuses a `covers` that is not whole (an unknown kind, no
+  number, no time).
+- Then record the owner's approval, exactly: `approved: true`; `approved_on: "2026-12-30"`; `owner_words`: the two
+  choices O2 and O16 of the ledger, word for word; `allowance_checked`: "not read by the session: the owner reads
+  /usage at each mark; the session reports only that the weekly window is allowed and resets Dec 31 19:00 UTC";
+  `marks: [150000000, 300000000, 450000000]`; `covers`: kinds `script-check`, `build`, `unit-tests`, `smoke`,
+  `play-checks`, `story-check`; `machines: 5`; `until: "2026-12-31T19:00:00Z"`. `idle_simulator_allowed` stays false.
+- The authorization of players itself (`job_auth.py`'s rules for a play job, `authorized_jobs.json`) does not change.
+
+## Accepted when
+- New tests: a covered kind on a pool slot before `until` is not held for spending; the same job after `until`,
+  a sixth such job, a `sim-share`, an `idle-sim`, a `fleet-share` and a `targeted-play` job are held, each with a
+  reason that names the limit; an approval without `covers` holds everything; a `covers` with an unknown kind is a
+  settings fault; `job_auth.py play` still refuses every play job with the approval as recorded.
+- Every job still needs its own dated yes: nothing starts by this ticket.
+- Every test of `agents/orchestrator/tests` and `tests/tools_check.py` passes.
+- The builder's report gives the text for docs/WORKFLOWS.md; the orchestrator puts it in with the merge.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed."
+- 2026-12-30, orchestrator: proposed to approved.

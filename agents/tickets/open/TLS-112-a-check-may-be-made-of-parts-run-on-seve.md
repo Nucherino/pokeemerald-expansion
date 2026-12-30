@@ -1,0 +1,68 @@
+---
+id: TLS-112
+team: tools
+owner_team: engineering
+title: A check may be made of parts run on several machines: the story check first
+status: approved
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: 2026-12-30: Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings.
+size: hard
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what is built first
+evidence: agents/results/audit-dec30/ledger.md, section 4, O2; agents/results/checks/6eb092b0315dae1be9f48e2ed2bbeff0f248638b/ (18 checks in about 27 minutes of running time; the story check takes about 100 more)
+depends_on: TLS-107, TLS-108
+paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/config/test-routing.yaml, agents/config/resources.yaml
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+The story check plays 18 types, four at a time, in about 100 minutes on one machine; every other check together
+takes under half an hour. The gate knows a check only as one command with one record, so the story check cannot
+be shared out over machines.
+
+## Expected outcome
+A check whose table entry names `parts` can be run as N parts, each on its own machine, each writing a record of
+its own; the gate counts the check as passed when it holds either the whole record, as today, or a full set of
+part records that fit together. Nothing weaker than today passes.
+
+## Proposed change
+- `agents/config/test-routing.yaml`: a check may name `parts`, a list of words its command can be run with. The
+  story check names the 18 types. `parts` belongs to what a check is (DEFINES), so a push that adds or changes it
+  is judged by the branch's table: the first push that adds `parts` needs the whole story check once more.
+- `pre_push.py --only NAME --part K/N`: runs the command with the K-th of N shares of the words (a fixed rule,
+  the same on every machine, shares as even as can be) and writes `agents/results/checks/COMMIT/NAME.part-K-of-N.json`:
+  a record as today plus the part (K, N, its words). The rule for checks that play the ROM holds as for `--only`.
+- `pre_push.py --without NAME`: every needed check but that one, and a last line that says its parts are still to
+  come.
+- The gate: for a needed check with `parts`, the whole record or else, for the commit the records are for, N part
+  records of one N, K from 1 to N each once, every one judged like a record (its command is the table's command
+  plus exactly its share, exit code 0, its lines pass, a clean tree) and all naming the ROM of the build's record.
+  A set with a part missing, twice, of another N, with words that are not its share, of another commit or another
+  ROM is refused, and the refusal says which.
+- `agents/config/resources.yaml`: a kind `gate-part` (no emulators and no groups of its own, because the check
+  takes its own kind's locks; 150 minutes; one command: `python3 agents/orchestrator/pre_push.py --base SHA --only
+  NAME --part K/N`, each word held by the pattern), added to what the spending approval covers.
+
+## Accepted when
+- New tests in `agents/orchestrator/tests/test_pre_push.py` with a made-up repository and a stand-in check: the
+  shares of 18 words for N = 1 to 6 are disjoint, complete and even; a full set passes the gate; each of the
+  refusals above is a test; a push that adds `parts` is asked for the whole check by the branch's table; a part
+  record is refused for a check without `parts`; `--without` leaves that check out and says so.
+- The queue accepts a `gate-part` job with the command above and refuses one with another word.
+- Every test of `agents/orchestrator/tests` passes. No emulator is started by the tests.
+- The builder's report gives the text for docs/WORKFLOWS.md; the orchestrator puts it in with the merge.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
+- 2026-12-30, the orchestrator: evidence set to 'agents/results/audit-dec30/ledger.md, section 4, O2; agents/results/checks/6eb092b0315dae1be9f48e2ed2bbeff0f248638b/ (18 checks in about 27 minutes of running time; the story check takes about 100 more)' (it was 'agents/results/audit-dec30/ledger.md, section 4, O2; agents/results/checks/6eb092b031c1e7b8a6e9c1bb6f5d5d0f0e2a5c6e/ (18 checks in about 27 minutes, the story check about 100 more)').
+- 2026-12-30, the orchestrator: depends_on set to 'TLS-107, TLS-108' (it was '-').
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings."
+- 2026-12-30, orchestrator: proposed to approved.

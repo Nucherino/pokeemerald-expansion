@@ -1,0 +1,69 @@
+---
+id: TLS-114
+team: tools
+owner_team: engineering
+title: Check machines: their brief, the plan of a check's parts, and how the parts come back
+status: approved
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: 2026-12-30: Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings.
+size: hard
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what is built first
+evidence: agents/results/audit-dec30/ledger.md, section 4, O2, O12 and O15; agents/orchestrator/WORKER.md
+depends_on: TLS-112, TLS-113
+paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/CHECKER.md, agents/orchestrator/README.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+With parts (the ticket before) and kept sessions, three things are still done by hand and nowhere written down:
+making the queue's jobs for the parts of one commit, publishing a machine's records on its branch without moving
+its checkout, and bringing the parts back to the commit that is checked. The order of events matters: the queue
+must be on `dev` before a machine runs, and the commit that is checked must not change after its checks began.
+
+## Expected outcome
+One script for the three steps, one brief for a check machine, and the order of events written down and tested
+with made-up repositories, so that a gate run on five machines is a list of commands.
+
+## Proposed change
+- `agents/orchestrator/gate_parts.py plan NAME N --commit SHA --base SHA --yes-date DAY --yes-words "..."
+  [--first-slot S]`: writes a plan for `scheduler.py add`: N `gate-part` jobs for pool slots S to S+N-1 (pinned),
+  each with the commit, the ROM built here (it must be the ROM of the build's record for that commit), its command,
+  a key and the owner's yes.
+- `gate_parts.py publish --branch NAME` (on a check machine): puts the records of the job that just ended (the part
+  record under `agents/results/checks/`, the job's record) into one commit whose parents are the checked commit and
+  the branch's last commit, and pushes it to that branch. The machine's checkout stays on the checked commit, with
+  nothing changed in it.
+- `gate_parts.py collect NAME --from REF ...` (the orchestrator's machine): copies the part records out of those
+  fetched branches into this checkout, never over a different file; says which parts are there, which are missing,
+  and whether the gate would count the set (the gate's own judging, not a second one).
+- `agents/orchestrator/CHECKER.md`: the brief of a check machine that is kept for several jobs: fetch the named
+  commit, check it out, finish the build (never while a job runs), check the ROM's sha1 against the job's, run the
+  one line `python3 agents/orchestrator/run_job.py ID --slot N` in the background, publish, report once to the
+  session that started it (job, state, exit code, minutes, the branch's commit), then wait for the next message.
+  It changes no file, starts no session, agent or schedule, and never runs a job twice.
+- The order of events for the orchestrator, as text for docs/WORKFLOWS.md in the builder's report: the candidate
+  commit; the plan and the queue's commit on `dev`; `dev` merged into the candidate; the machines and this machine
+  run their checks on that merge commit; collect; the records' commit; the push; the queue's events after it.
+
+## Accepted when
+- New tests in `agents/orchestrator/tests/test_gate_parts.py` with made-up repositories: `plan` writes jobs the
+  queue accepts and refuses a ROM that is not the build's; `publish` makes the commit with both parents and only
+  the records added, and leaves the checkout unchanged; `collect` brings a full set that the gate counts, reports a
+  missing part, and keeps a different file; the whole order of events is played once from the plan to a gate that
+  says yes, with a stand-in check.
+- Every test of `agents/orchestrator/tests` passes. No session, machine or emulator is started by the tests.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
+- 2026-12-30, the orchestrator: depends_on set to 'TLS-112, TLS-113' (it was '-').
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings."
+- 2026-12-30, orchestrator: proposed to approved.

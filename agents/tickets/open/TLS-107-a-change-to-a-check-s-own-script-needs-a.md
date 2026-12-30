@@ -1,0 +1,62 @@
+---
+id: TLS-107
+team: tools
+owner_team: engineering
+title: A change to a check's own script needs a second party's word
+status: approved
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: what is built first
+evidence: agents/results/implementation-status.md, section 5, item 5, and section 9, item 5
+depends_on: -
+paths: agents/config/test-routing.yaml, agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+The push gate guards a check's entry in the table (its command, its kind, its lines) but not the script the check
+runs. A push can change `tests/evidence_check.py` (its ALLOWED list, for example) together with the files that
+script watches, and the gate asks only for that script's own passing run. QA showed this on Dec 29.
+
+## Expected outcome
+A push that changes a guarded file (a script a check runs, the tests a check discovers, the gate's own files) is
+refused unless the pushed commit holds a second party's word for exactly those changed files.
+
+## Proposed change
+- `agents/config/test-routing.yaml`: a list `guards`, each with a `name`, `paths` (patterns as in the rules) and a
+  `why`. Guarded from the start: the gate itself (`agents/orchestrator/pre_push.py`, `conf.py`, `locks.py`,
+  `.githooks/**`); every script a check's command names; the folders the three `unittest discover` checks read; and
+  `tests/unit/**`. A table in which a check's script or test folder has no guard is not whole (`whole()` says which).
+- `pre_push.py --approve NAME --by WHO --why "..."` writes `agents/results/checks/COMMIT/guard-NAME.json` (the
+  guard, the commit, `approved`, by whom, why, the guarded paths this change touches, when). WHO is one of the
+  branch's second parties; it refuses when the change touches no path of that guard.
+- The gate: for every guard of the branch's table and of the pushed table with a changed path, the pushed commit
+  must hold that record for the commit the records are for, by one of the branch's second parties, with a reason,
+  and naming exactly the guarded paths the push changes. So a push cannot drop a guard for itself, and a word given
+  before another guarded file changed does not count.
+- `--list` names the guards a change asks for.
+- Nothing else of the gate changes: which checks are needed, how a record is judged, the fast-forward rule.
+
+## Accepted when
+- New tests in `agents/orchestrator/tests/test_pre_push.py`, in a made-up repository with the real script and hook:
+  a changed guarded script without a word is refused; with a second party's word it goes; a word by anyone else, for
+  other paths, or for another commit is refused; a push that takes the guard out of the table is still asked; a
+  table whose check script has no guard is refused as not whole; a push that touches no guarded path is judged as
+  before. QA's case of Dec 29 (`tests/evidence_check.py` with a longer ALLOWED list) is one of the tests.
+- Every test of `agents/orchestrator/tests` passes; `pre_push.py --list` runs.
+- The builder's report gives the text for docs/WORKFLOWS.md ("Which checks for which change"); the orchestrator
+  puts it in with the merge.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
+- 2026-12-30, orchestrator: proposed to approved.

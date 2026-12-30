@@ -1,0 +1,63 @@
+---
+id: TLS-109
+team: tools
+owner_team: engineering
+title: The seats the owner proposed on Dec 29 are in force (decision D4)
+status: approved
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: 2026-12-30: Best practice: decide D4 now. Put the table you proposed on Dec 29 in force (Fable leads at high effort, analysts, artists and so on). I move it into models.yaml and the role files in one reviewed ticket, so every agent runs from a checked seat.
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: what is built first
+evidence: agents/config/models.proposed.yaml; agents/results/audit-dec30/ledger.md, section 4, O8
+depends_on: -
+paths: agents/config/models.yaml, agents/config/models.proposed.yaml, agents/config/proposed-roles/, .claude/agents/, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md, agents/players/interview.py
+assignee: -
+reviewer: -
+tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+The owner's table of seats (four teams with leads, analysts and artists; specialists; the orchestrator and the
+caretaker) has waited in `agents/config/models.proposed.yaml` since Dec 29. On Dec 30 the owner decided D4: that
+table is in force. `agents/config/models.yaml`, the role files and `agents/teams/README.md` still say the old seats.
+
+## Expected outcome
+One table in force. Every seat of the owner's table is in `agents/config/models.yaml` with its model and effort;
+the role files, the launchers' own defaults and the README's table agree with it; `check_config.py` fails when
+they do not; nothing reads or mentions the proposed file any more.
+
+## Proposed change
+- `agents/config/models.yaml`: the seats of `models.proposed.yaml` (teams, specialists, the orchestrator, the
+  caretaker, the player), each with model and effort, and which role file serves which seats. A role file has one
+  model and one effort: where its seats differ, the file carries the setting most of its seats have and the table
+  says that the orchestrator gives the seat's own model and effort at each start.
+- `.claude/agents/`: `team-lead.md` becomes Fable at high effort; `analyst.md` and `artist.md` move in from
+  `agents/config/proposed-roles/` (with the line that withholds the tools that start cloud sessions and scheduled
+  tasks, as every role file has); the other files keep or take the table's values. `doc-keeper.md` serves two
+  seats (routine: Haiku, medium; architectural: Sonnet, high).
+- The interviewer: Haiku at medium effort, in `agents/players/interview.py` (the table's value; today Sonnet, low).
+  The player stays Haiku at high effort; `playthrough.py` is not changed.
+- `agents/orchestrator/check_config.py` and its tests: the new shape of the table, a role file that serves several
+  seats, and no script or document may name `models.proposed.yaml`, which is deleted with
+  `agents/config/proposed-roles/`.
+- `agents/teams/README.md`: the table "Who does what" and the sentences about D4 say what is in force.
+
+## Accepted when
+- `python3 agents/orchestrator/check_config.py` ends with 0 faults, and its tests show a fault for: a role file with
+  another model or effort than its seats allow, a seat without a role file, the README's table against the settings,
+  and a file that still names the proposed table.
+- Every test of `agents/orchestrator/tests`, `tests/tools_check.py` and `tests/docs_check.py` passes.
+- No model session is started by any test.
+- The builder's report lists every seat with its model, effort and role file, as the settings now have them.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best practice: decide D4 now. Put the table you proposed on Dec 29 in force (Fable leads at high effort, analysts, artists and so on). I move it into models.yaml and the role files in one reviewed ticket, so every agent runs from a checked seat."
+- 2026-12-30, orchestrator: proposed to approved.

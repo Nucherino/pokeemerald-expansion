@@ -1,0 +1,49 @@
+---
+id: TLS-117
+team: tools
+owner_team: engineering
+title: The orchestrator's own turns are counted with the agents'
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: what is built first
+evidence: agents/results/rounds.md, the two rows of Dec 29 ("Not in these numbers: the orchestrator's own turns"); agents/tickets/README.md, tokens
+depends_on: -
+paths: agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+`agents/orchestrator/agent_cost.py` counts every agent's transcript but not the session's own: the orchestrator's
+turns are missing from every round's cost, and were the larger part on Dec 29 (about 12.5M of 42.8M). The owner
+compares the session's count with the usage page at 150M, 300M and 450M, so the count has to be whole.
+
+## Expected outcome
+One command gives the weighted tokens of the whole session: the orchestrator's own turns, every agent, each
+workflow run; with the marks of `agents/config/resources.yaml` beside the total.
+
+## Proposed change
+- `agent_cost.py --session FILE`: FILE is the session's own transcript. Its messages are counted once each (a
+  message written in several lines counts once, with its last numbers), as one row `orchestrator`. With `--marks`
+  the total is printed against `spending.marks`: which marks are passed and how far the next one is.
+- Nothing that names the session, the machine or a person is printed, as today.
+
+## Accepted when
+- New tests with made-up transcripts: a message repeated over several lines is counted once; the row and the total
+  add up; a cut-short last line refuses the count as for an agent; `--marks` names the passed marks and the next.
+- Every test of `agents/orchestrator/tests` passes.
+- The builder's report gives the text for docs/WORKFLOWS.md; the orchestrator puts it in with the merge.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
+- 2026-12-30, orchestrator: proposed to approved.

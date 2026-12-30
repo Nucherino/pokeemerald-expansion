@@ -1,0 +1,116 @@
+# The audit of Dec 30, 2026: the state ledger
+
+The one record of this audit's state: what was found, what the owner approved, which tickets exist, what was
+checked and what it cost. `docs/HANDOFF.md` points here while the audit runs. Every line is marked
+**[V]** verified here by a command or a file, **[E]** estimated, not executed, or **[U]** unverified.
+Nothing private is kept here: no names, addresses, session ids, keys or raw logs.
+
+Order of authority, highest first: the owner's dated approvals (section 4); `CLAUDE.md`; the gates, the ticket
+tool's rules and the allowed commands; the repository as it is; the audit's brief; earlier sessions' summaries.
+
+## 1. The repository when the audit began (Dec 30, 02:30 UTC)
+
+| Fact | Value | How it was checked |
+|---|---|---|
+| Branches on GitHub | `dev` and `master` only, both at `d5928b57` | [V] `git ls-remote origin` |
+| Working tree | clean; the clone holds the last 50 commits | [V] `git status`, `git log` |
+| Authors | the last 50 commits: the owner as author, the session as committer | [V] `git log --format` |
+| Tickets | 274 (254 complete, 20 rejected, none open), 0 faults | [V] `python3 agents/tickets/ticket.py check` |
+| Stored evidence | 4135 stored files and 251 closed tickets unchanged against `68370714b7` | [V] `python3 tests/evidence_check.py` |
+| Push hook | NOT installed on the new machine; installed by hand at 02:40 UTC | [V] `git config core.hooksPath` |
+| GitHub's own checks | 79 runs, the last on Dec 25 (two failures last); none for the pushes of Dec 30 | [V] `gh api` (read only) |
+| Branch protection | none on `master`, none on `dev`; no rulesets | [V] `gh api` (read only) |
+| Locks | 0 jobs, 0 of 4 emulators | [V] `python3 agents/orchestrator/locks.py status` |
+
+## 2. The brief's snapshot against the repository
+
+| The brief says | The repository shows | Status |
+|---|---|---|
+| Phases 2 to 5 sit on an earlier branch | they are in `dev` and `master` since Dec 30 (the owner's word, `docs/HANDOFF.md`) | [V] differs; the repository counts |
+| The third gate run was still going | it ended with 18 of 19 passed on `6eb092b031`; the story check was stopped after 12 of 18 types, no result | [V] `agents/results/checks/` |
+| The final commit has every check | `239fcb8f` has 10 passed records and 9 `skipped` records by the owner (build, unit-tests, palettes, smoke, server, play-tools, harness, double-ko, story) | [V] the records |
+| An eight-line edit of a lock test waits for review | commit `2c0fabee`, 5 lines added and 4 removed in `agents/orchestrator/tests/test_locks.py`; a reviewer's verdict is one line in TLS-102's Log; QA never saw it | [V] `git show`; review and QA: section 6 |
+| 274 tickets kept | 274, 0 faults | [V] |
+| 15 unsafe execution paths | `agents/results/implementation-status.md`, section 5 | [V] the register is `risks.md` beside this file |
+| Four zero-cost items are open | no ticket existed for them; filed today (section 5) | [V] |
+| 600M tokens of allowance, 80% left | the session only reports "allowed, weekly window resets Dec 31 19:00 UTC" | [U] the figure is a planning number |
+
+## 3. Frozen surfaces and their fingerprints
+
+| Surface | Fingerprint at the start | Now |
+|---|---|---|
+| The ROM, `app/pokeemerald.gba` | sha1 `015f9ed3b7783a2c8a3d083925d49304634591b3` | [V] same after every build check so far |
+| Game source, `app/` | against `68370714`: only `app/Makefile`, 12 lines (the build guard) | [V] `git diff --stat 68370714 HEAD -- app` |
+| `app/Makefile` | sha1 `52565ff794848407cf9f7d5c802675a56cf61302` | [V] |
+| `agents/sim/sim.py` | sha1 `13716b7eae574c12d2c19beb6125a156f7390c7c` | [V] |
+| `agents/sim/real_teams.py` | sha1 `0cd94ba3b72aea4323a9153fe44907dafe3faecc` | [V] |
+| Calibration data, saved games, stored results | `tests/evidence_check.py`: 0 changed or missing | [V] |
+| `.claude/settings.json` | sha1 `fd792a1a3613a64c48c6dc647adef19f0662d2d9` | [V] one owner-approved change is planned (section 4, O4) |
+
+A game fix is allowed only as section 4, O14 says: a red check whose fault is in the game.
+
+## 4. The owner's decisions of Dec 30, 2026 (the words are the option the owner chose)
+
+| No. | Question | The owner's choice, word for word | What it does not cover |
+|---|---|---|---|
+| O1 | Where may reviewed, QA-checked work go | "Best for us: dev, then master. Fast-forward dev after review + QA + the local gate. dev goes to master once, at the end, only when all 19 checks have real passing records (no skips). This is CLAUDE.md rule 1." | a push to `master` with a skipped check |
+| O2 | Machines for the gate's long checks | "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings." | players, the simulator, GitHub Actions (not chosen) |
+| O3 | Branch protection | "Best for us: no-force, no-delete. Protect both branches against force-push and deletion today. Works without Actions and does not block our fast-forward pushes. The required check is added to master later, once a GitHub run has been seen green." | required checks, turning Actions on |
+| O4 | The command that runs without a question | "Best for us: one queue command. Replace it with the single command 'python3 agents/orchestrator/run_job.py ...', which starts only a job that the queue on dev holds, approved, on its own commit and ROM. Check VMs need it to run unattended." | any other change of `.claude/settings.json` |
+| O5 | Budget marks | "I will report at 25%, 50%, and 75%. Manually running /usage each time while you track tokens used. Does this work?" | the 600M figure stays [U] until a reading |
+| O6 | Who builds | "Heavily recommended: coders. One coder per ticket in its own worktree, three at once at most, the senior coder for tickets marked hard. A code-reviewer that did not build it reads each; QA checks each merged batch; I write the tickets and read every diff. Builder, reviewer and QA are always three different agents." | |
+| O7 | How wide the audit is | "Best for us: leads + deep engineering. The table's full review for balance, player experience and art (one lead each, script summaries), plus about 8 narrow auditors only where the risk is (gate, locks, queue, job approval, launchers, tickets, evidence, cost) with refuting verifiers for those. About 14 agents, estimated 10-20M." | players, simulator runs |
+| O8 | Models and efforts (decision D4) | "Best practice: decide D4 now. Put the table you proposed on Dec 29 in force (Fable leads at high effort, analysts, artists and so on). I move it into models.yaml and the role files in one reviewed ticket, so every agent runs from a checked seat." | |
+| O9 | At a budget mark | "Best for us: no new agents. I post my count, let running agents finish and keep the zero-token work going (scripts, checks, merges, documents I write myself), but start no new agent or cloud machine until your reading arrives." | |
+| O10 | The seat probe | "Best practice: run the probe. Every seat started once with one question, in a fresh session that has read the role files, the answers stored as evidence. Closes the item for every seat, the new D4 seats included." | any other paid step |
+| O11 | `CLAUDE.md` | "Best practice: now and at the end. Correct the four sentences today and update once more when the audit ends. Each diff is shown to you before it is committed." | other changes of that file |
+| O12 | Paid runs | "Best practice: validate in order. Phase 7 step by step, each on its own yes: the seat probe, one real pool machine with a test job, one simulator job; players only after all three passed. Probably no player round this week." The question said: "nothing starts without a further, exact request from me." | the first pool machine, a simulator job and players each still need their own yes |
+| O13 | The push hook on new machines | "Best for us: setup installs it. One line in the cloud environment's setup script (and its copy in the repository) so every new machine has the hook; you approve the environment change in a prompt. The gate also says loudly when the hook is missing." | |
+| O14 | A red baseline check with its fault in the game | "Best practice: fix before all else. A red check stops the line: I fix it at once as a ticketed bug fix with a test that fails without it, reviewed and QA'd, before any other merge. CLAUDE.md lets me fix bugs without asking; this would lift the freeze for that one fix." | any other change under `app/` |
+| O15 | How long check machines live | "Best for us: keep for the audit. The same 5 machines serve every gate run of this audit (each fetches the new commit and rebuilds), on 5 fixed branch names that are reused, and I archive them all when the audit ends. Less setup, fewer branches for you to delete." | |
+| O16 | How the spending approval is recorded | "Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed." | players, simulator, anything after Dec 31 19:00 UTC |
+
+How O2, O10 and O12 fit together: the seat probe has its yes (O10). The first check machine is "one real pool
+machine with a test job", so it waits for the exact request of O12; after it has passed, the five check machines
+run under O2 and O16. A simulator job and players stay closed.
+
+## 5. This audit's tickets
+
+Filed with `agents/tickets/ticket.py`; the board is `agents/tickets/BOARD.md`. This table says who built,
+reviewed and checked each, as it happens.
+
+| Ticket | What | Builder | Reviewer | QA | State |
+|---|---|---|---|---|---|
+
+## 6. The lock test's correction (commit `2c0fabee`)
+
+Waits for an independent reviewer and for QA; neither is the builder (the orchestrator of Dec 29).
+
+## 7. Postconditions
+
+| Id | Requirement | How it is checked | Expected | Actual | Evidence | Status | Owner approval |
+|---|---|---|---|---|---|---|---|
+| P1 | The commit on `master` passes the nine checks that were skipped on Dec 30 | `pre_push.py --only NAME` for each, in a worktree at `d5928b57` | nine `passed` records | 7 passed so far (build, palettes, unit-tests, smoke, server, harness, double-ko); play-tools and story running | `agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4/` | NOT RUN (in progress) | not needed |
+| P2 | Frozen surfaces unchanged | section 3 | same fingerprints | same | section 3 | PASS | |
+| P3 | `master` and `dev` refuse a force-push and a deletion | `gh api` reads the rules | a rule on both | none: the session's GitHub access refuses to write rules (HTTP 403 from the proxy, twice) | section 9 | BLOCKED | O3; the owner sets it by hand |
+
+## 8. Budget
+
+Weights: input 1, cache write 1.25, cache read 0.1, output 5 (`agents/orchestrator/agent_cost.py`).
+Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a mark: O9.
+
+| When (UTC) | Orchestrator | Agents | Check machines | Total | Note |
+|---|---|---|---|---|---|
+
+## 9. Blocked, and what unblocks it
+
+| What | Why | What unblocks it |
+|---|---|---|
+| Branch protection (O3) | the session's GitHub access may not write branch rules | the owner: GitHub, Settings, Rules, Rulesets, New branch ruleset; target `master` and `dev`; tick "Restrict deletions" and "Block force pushes"; no bypass |
+
+## 10. Log
+
+- 02:30 UTC: the audit began; the facts of section 1.
+- 02:51 UTC: the nine skipped checks started in a worktree at `d5928b57` (P1).
+- 03:05 to 03:25 UTC: the owner answered sixteen questions (section 4).
+- 03:35 UTC: branch protection tried through the API, refused twice (section 9).
