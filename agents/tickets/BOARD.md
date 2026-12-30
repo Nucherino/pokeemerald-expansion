@@ -2,13 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (2)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-33 | code-reviewer |
-| [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 | coder-35 | code-reviewer |
-
 ## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -45,7 +38,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-165](open/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  |  |  |
 | [TLS-167](open/TLS-167-the-workflow-s-test-reads-a-line-as-gith.md) | tools | engineering | The workflow's test reads a line as GitHub would, whatever spaces it starts with | low | 1 | small |  |  |  |
 
-## Proposed (27)
+## Proposed (29)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -58,6 +51,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-021](open/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  |  |  |
 | [TLS-143](open/TLS-143-a-result-file-that-is-not-the-machine-s.md) | tools | engineering | A result file that is not the machine's is a fault of the round | normal | 2 | small |  |  |  |
 | [TLS-174](open/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  |  |  |
+| [TLS-175](open/TLS-175-the-settings-check-reads-a-committed-loc.md) | tools | engineering | The settings check reads a committed local settings file too | normal | 2 | small |  |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-130](open/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** |  |  |
 | [TLS-134](open/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  |  |  |
@@ -70,6 +64,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-163](open/TLS-163-the-move-animations-the-hack-changed-are.md) | tools | art | The move animations the hack changed are played by a standing check | normal | 1 | normal |  |  |  |
 | [TLS-172](open/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
+| [TLS-176](open/TLS-176-the-gate-s-line-about-the-hook-holds-in.md) | tools | engineering | The gate's line about the hook holds in three more cases | low | 2 | small |  |  |  |
 | [DOC-022](open/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** |  |  |
 | [TLS-138](open/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  |  |  |
@@ -79,5 +74,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 283, in [CLOSED.md](CLOSED.md)
+- Complete: 285, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

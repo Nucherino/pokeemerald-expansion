@@ -3,7 +3,7 @@ id: TLS-115
 team: tools
 owner_team: engineering
 title: The command that runs without a question is the queue's (decision D6)
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -47,6 +47,7 @@ when a session types it; a players job reaches it only as the command of a queue
 - `git diff` of `agents/orchestrator/job_auth.py` and `agents/players/fleet.sh` shows comments and first lines only.
 
 ## Decided
+2026-12-30: complete. merged at 071a1835 on the owner's dated yes (O21): both play rules are gone and none was added; the reviewer accepted cbb1dc18 and QA found the merge ready; follow-up TLS-175
 
 
 ## Log
@@ -76,3 +77,6 @@ when a session types it; a players job reaches it only as the command of a queue
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of 071a1835: ready; the settings lose exactly the two rules (sha1 b5cd8983), the play line's code is unchanged, the rule `unasked` fails as claimed (three rules, 0 faults; 29 tests; tools_check OK); should-fix: HANDOFF line 64 still says TLS-115 is being built; test_scheduler and test_locks not run.
+- 2026-12-30, orchestrator: The line above is QA's own (it read the merge 071a1835 in a checkout of its own at c138c026). Its should-fix was already answered when it reported: the handoff's state section was written again at 76cf41bb and no longer says so. QA did not run test_scheduler.py and test_locks.py (its limits bar the stand-in play line and `make -n`): the reviewer ran the whole folder at cbb1dc18 (415 tests, OK). QA's notes, kept: the check prints three lines, one a rule, so 'both lines' in the Log above is wrong; this ticket's 'Expected outcome' and 'Accepted when' still describe the form the owner replaced on Dec 30 (the header's owner_yes, the ledger's O21), and the change was judged against the owner's later words and the notes to the builder, as the Log says; a committed .claude/settings.local.json or a role file's own permission mode would pass the rule: TLS-175. The documents name only a session's mode as the rule's limit: TLS-175 names all three.
+- 2026-12-30, orchestrator: review to complete. merged at 071a1835 on the owner's dated yes (O21): both play rules are gone and none was added; the reviewer accepted cbb1dc18 and QA found the merge ready; follow-up TLS-175

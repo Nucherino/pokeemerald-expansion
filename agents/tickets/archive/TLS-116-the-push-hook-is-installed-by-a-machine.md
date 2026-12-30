@@ -3,7 +3,7 @@ id: TLS-116
 team: tools
 owner_team: engineering
 title: The push hook is installed by a machine's setup, and the gate says when it is missing
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -41,6 +41,7 @@ can miss.
 - Every test of `agents/orchestrator/tests` passes.
 
 ## Decided
+2026-12-30: complete. merged at f824cb6d; the reviewer accepted 94ff0ffc and QA found the merge ready; the line for the setup script kept with the cloud environment waits for the owner's approval there (ledger, section 9); follow-up TLS-176
 
 
 ## Log
@@ -56,3 +57,6 @@ can miss.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA of f824cb6d: ready; the setup line and the gate's last line behave as claimed, the pinned functions are unchanged, 54 tests OK and a broken `hooked` fails them; should-fix: docs/learn/explanation/3-machines-that-fail.md still says TLS-116 is not built; not checked: a real new machine and the stored environment (still without the line).
+- 2026-12-30, orchestrator: The line above is QA's own (it read the merge f824cb6d in a checkout of its own at c138c026). Its should-fix is answered at c6d08474: the student's page says what this ticket built, and the risk register's row for path 4 too. Notes of the reviewer and QA that are not built here: TLS-176 (without git on the path a run now ends with 1 where it ended with 2; other spellings of the hooks path read as not installed; a refused --list prints no line). Open after this ticket, and not closed by it: the expected outcome 'every new machine has the hook from its setup' holds for a machine set up with the repository's script; a cloud machine runs the script kept with its environment, which does not have the line. The orchestrator proposes that line to the owner in the environment's own approval prompt (the ledger's section 9 holds it as open), and until then docs/WORKFLOWS.md, 'Set up a machine', says that the two differ by it.
+- 2026-12-30, orchestrator: review to complete. merged at f824cb6d; the reviewer accepted 94ff0ffc and QA found the merge ready; the line for the setup script kept with the cloud environment waits for the owner's approval there (ledger, section 9); follow-up TLS-176
