@@ -154,6 +154,7 @@ Marks: 150M, 300M, 450M weighted tokens [the 600M planning number is U]. At a ma
 | When (UTC) | Orchestrator | Agents | Check machines | Total | Note |
 |---|---|---|---|---|---|
 | 04:27 | 9.65M (8.76M and 0.90M for the one-hour cache counted at 2) | 10.17M (42 agents: the audit's 12, 14 coders and fixers, 12 reviewers, 3 QA, 1 helper) | 0 (none started) | 19.82M [V] | counted by `agent_cost.py FOLDER --session FILE --marks --by-ticket` (TLS-117) from the session's own records; 3.3% of the 600M planning number [U]; first mark at 150M |
+| 04:49 | 12.51M (11.38M and 1.13M for the one-hour cache counted at 2) | 16.68M (58 agents, seven of them still running) | 0 (none started) | 29.19M [V] | the same command, now with `--marks`: no mark passed, the first (150M) is about 120.8M away; 9.4M in the 22 minutes since the first count |
 
 What counts as a decision, for the whole audit (the brief's measure, decisions verified by someone else for each
 million weighted tokens):
@@ -169,6 +170,7 @@ million weighted tokens):
 |---|---|---|---|---|
 | 04:27 | 4 (TLS-102's test correction, TLS-107, TLS-118, DOC-007); 5 more are reviewed and wait for QA | 45 (confirmed in full by a verifier that did not find them). Not counted: 15 confirmed only in part, and 9 faults the verifiers found themselves, which nobody else has confirmed yet | 19.82M | 2.5 (49 / 19.82); changes alone: 0.2 |
 | 04:34 | 9 (the four, and TLS-109, TLS-139, TLS-117, TLS-111, TLS-123) | 45, and 1 that QA found and showed by a run of its own (TLS-143) | not counted again; the next count is in the next row | |
+| 04:49 | 10 (and TLS-108) | 46 | 29.19M | 1.9 (56 / 29.19); changes alone: 0.34. The balance lead's 10 findings wait for their verifier |
 
 ## 9. Blocked, and what unblocks it
 
@@ -217,11 +219,11 @@ Times are UTC, Dec 30.
   put right in the same commit. Its run of the whole folder of orchestrator tests had 2 failures, both known to
   depend on the load of the story check that runs beside it (TLS-127): the folder is run again on an idle machine
   before the landing.
-- 04:36: TLS-108 merged after its second review (accept). By mistake the same commit also carries nine files of
+- 04:39: TLS-108 merged after its second review (accept). By mistake the same commit also carries nine files of
   this audit (the test records `baseline/tests.md` and eight copied check records): they were staged with it.
   QA of TLS-108 started in a checkout of its own.
-- 04:38: three more tickets given to coders (TLS-110, TLS-124, TLS-126), three coders at once at most.
-- 04:40: the seat probe's script accepted at its second review (TLS-142). Before the one probe the owner approved,
+- 04:40: three more tickets given to coders (TLS-110, TLS-124, TLS-126), three coders at once at most.
+- 04:42: the seat probe's script accepted at its second review (TLS-142). Before the one probe the owner approved,
   the orchestrator tried the script on one agent of this session (one start, the probe's question with two
   harmless control tools added to the search): the script read the real record and passed the seat, the search
   returned the two controls and none of the withheld tools. The controls are being built into the script, so that
@@ -232,3 +234,5 @@ Times are UTC, Dec 30.
   Dec 30 have real passing records for the commit on `master` (P1 passes). The baseline's worktree was removed.
 - 04:45: TLS-112 (a check in parts) came back from the senior coder with its review: accept, one test gap to close
   (no test removes the last part of a set) and one refusal that ends in a traceback; a coder closes both.
+- 04:48: QA found TLS-108 ready after trying to get players, simulator jobs, a sixth slot and a late job past the
+  approval: closed. Ten of the audit's tickets are closed. Second count of the session: 29.19M weighted tokens.
