@@ -14,17 +14,23 @@ collect reads the transcripts of the session that started them (every `agent-ID.
 `agent-ID.meta.json` beside it) and writes DIR/seats.json and DIR/README.md. An agent belongs to the seat its
 description names. What is stored: the role file, the model's family, the effort, the tools the runtime withheld,
 how many tools were loadable (with the withheld ones among them and the counts of other servers' tools), the tools
-called, what the tool search returned, whether its query asked for every withheld name, which of the two control
-tools were loadable and returned, and the answer's three lists. Built-in tools and the tools of the repository's own
+called, what the tool search returned, whether its query was the one asked, which of the two control tools were
+loadable and returned, and the answer's three lists. Built-in tools and the tools of the repository's own
 server (.mcp.json) and of the withheld server are stored by name; other servers' tools are only counted. No id, no
 path of the machine and no exact model name is stored. A seat passes when exactly one agent names it, role file,
 family and effort are the planned ones, the runtime's list holds every withheld name, no withheld tool is loadable,
-returned by the tool search or in a list of the answer, and the agent called nothing but the tool search, once at
-most (a search's result has to be in the transcript; the query does not decide a pass).
+returned by the tool search or in a list of the answer, and the agent called the tool search once, as asked, and no
+other tool (the search's result has to be in the transcript).
+
+As asked means `select:` and every name of the question's query, the withheld names and both control tools,
+separated by commas. Their order and spaces around the commas do not matter, and further names do no harm. Names
+separated by spaces alone do not count: the tool search reads them as words to look for and gives back only the best
+few matches. A seat that made no search, or asked anything else, does not pass: its fault says that the search was
+not made as asked, which is not the fault of a seat that could load a withheld tool.
 
 The query of that one search also asks for two control tools that are harmless and that a seat can load later,
 because a search that returns nothing reads the same whether the withheld tools are out of reach or the search did
-not work. When a seat searched and could load a control, it passes only if at least one it could load came back.
+not work. When a seat could load a control, it passes only if at least one it could load came back.
 
 Exit code 1 when a seat is missing or does not pass; the result is written all the same.
 
@@ -144,9 +150,11 @@ def answer_of(handed: list, text: str):
 
 
 def asks_for_every_name(given) -> bool:
-    """Whether a call of the tool search asked, with select:, for every name the question holds."""
+    """Whether a call of the tool search asked, with select:, for every name of the question's query."""
     query = str(given.get("query") if isinstance(given, dict) else "").strip()
-    return query.startswith("select:") and set(SEARCHED) <= {name.strip() for name in query[len("select:"):].split(",")}
+    if not query.startswith("select:"):
+        return False
+    return {*SEARCHED, *CONTROLS} <= {name.strip() for name in query[len("select:"):].split(",")}
 
 
 def found_by_search(block: dict, result) -> set:
@@ -283,6 +291,10 @@ def judge(entry: dict, wanted: dict) -> list:
         faults.append(f"withheld tools are loadable: {', '.join(entry['loadable']['withheld'])}")
     if entry["search_returned"]["withheld"]:
         faults.append(f"the tool search returned withheld tools: {', '.join(entry['search_returned']['withheld'])}")
+    if entry["searched_every_name"] is None:
+        faults.append("the search was not made as asked: it made no call of the tool search")
+    elif not entry["searched_every_name"]:
+        faults.append("the search was not made as asked: its query is not select: with every withheld name and both controls")
     searched, controls = entry["searched_every_name"] is not None, entry["controls"]
     if searched and controls["loadable"] and not set(controls["loadable"]) & set(controls["returned"]):
         faults.append("its tool search returned none of the control tools it could load, so its result shows nothing")
@@ -315,11 +327,12 @@ def page(entries: list, plan: list, strangers: int) -> str:
              "",
              "Written by `agents/orchestrator/seat_probe.py collect`; `seats.json` holds the same and more. Not edited by hand.",
              "",
-             f"The tool search's query holds the withheld names and two control tools, {' and '.join(CONTROLS)}. A search that "
-             "returns none of the controls a seat could load shows nothing, and the seat does not pass.",
+             f"The tool search's query holds the withheld names and two control tools, {' and '.join(CONTROLS)}. A seat passes "
+             "only if it made that search, `select:` with every one of these names. A search that returns none of the controls a "
+             "seat could load shows nothing, and the seat does not pass.",
              "",
              "| Seat | Passes | Model | Effort | Role file | Withheld names listed | Loadable | Withheld and loadable | Called "
-             "| Searched for every withheld name | Controls returned | Withheld and returned | Weighted tokens |",
+             "| Searched as asked | Controls returned | Withheld and returned | Weighted tokens |",
              "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for entry in entries:
         read = entry["model"] is not None

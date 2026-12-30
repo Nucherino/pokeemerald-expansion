@@ -486,10 +486,14 @@ day and writes nothing.
 
 A seat passes when exactly one agent names it, its role file, model family and effort are the planned ones, the
 runtime's own list holds every withheld name, no withheld tool is loadable, returned by the tool search or named
-in its answer, and it called nothing but the tool search, once at most. The search also asks for two harmless
-control tools, NotebookEdit and WebSearch, because an empty result alone shows nothing: a seat that searched and
-could load a control does not pass unless one it could load came back. A seat that made no search, or could load
-neither, is judged without them, and the table says so. Exit code 1 means a seat is missing or does not pass.
+in its answer, and it called the tool search once, as asked, and no other tool. The search's result has to be in
+the transcript, and the answer has to be the one JSON object the question asks for, with no words and no code
+fence around it. As asked means `select:` and every name of the query that `plan` prints, separated by commas:
+the withheld names and two harmless control tools, NotebookEdit and WebSearch. Their order and the spaces around
+the commas do not matter. A seat that made no search, or asked anything else, does not pass, and its fault says
+that the search was not made as asked. The controls are there because an empty result alone shows nothing: a
+seat that could load a control does not pass unless one it could load came back. A seat that could load neither
+is judged without them, and the table says so. Exit code 1 means a seat is missing or does not pass.
 What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
 result is of the day it was taken.
 

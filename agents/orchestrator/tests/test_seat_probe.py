@@ -169,10 +169,6 @@ class Collect(Case):
         self.assertEqual(entries[SEAT]["called"]["names"], ["ToolSearch"])
         self.assertEqual(entries[SEAT]["answer"]["callable"]["names"], [*BUILT, GAME])
 
-    def test_no_search_at_all_still_passes(self):
-        self.probe(calls=())
-        self.assertEqual(self.collect()[0], 0)
-
     def row(self, seat=SEAT):
         """The cells of one seat's row of the table, by the column's name."""
         lines = [[cell.strip() for cell in line.split("|")[1:-1]] for line in (self.out / "README.md").read_text().split("\n")
@@ -196,8 +192,7 @@ class Collect(Case):
         for changes, loadable, shown in (({}, 2, "2 of 2"),
                                          ({"returned": ("NotebookEdit",)}, 2, "1 of 2"),
                                          ({"controls": ("WebSearch",)}, 1, "1 of 1"),
-                                         ({"controls": ()}, 0, "none loadable"),
-                                         ({"calls": ()}, 2, "no search")):
+                                         ({"controls": ()}, 0, "none loadable")):
             with self.subTest(changes):
                 shutil.rmtree(self.folder, ignore_errors=True)
                 self.probe(**changes)
@@ -224,17 +219,51 @@ class Collect(Case):
         self.probe(record=None)
         self.fails_with("the tool search's result is not in the transcript")
 
-    def test_the_result_says_whether_the_search_asked_for_every_withheld_name(self):
-        every = "select:" + ",".join(seat_probe.SEARCHED)
-        for changes, stored, shown in (({}, True, "yes"), ({"query": every.rsplit(",", 1)[0]}, False, "no"),
-                                       ({"query": "weather forecast"}, False, "no"), ({"calls": ()}, None, "no search")):
-            with self.subTest(changes):
+    def refused_when_marked_as_passed(self, sentence):
+        """check does not take the stored result's own word for a seat."""
+        result = json.loads((self.out / "seats.json").read_text())
+        for entry in result["seats"]:
+            entry.update(passed=True, faults=[])
+        (self.out / "seats.json").write_text(json.dumps(result))
+        code, out, _ = self.run_it("check", self.out)
+        self.assertEqual((code, out), (1, f"{SEAT}: {sentence}\n24 of 25 planned seats pass, 1 faults\n"))
+
+    def test_a_seat_that_made_no_search(self):
+        sentence = "the search was not made as asked: it made no call of the tool search"
+        self.probe(calls=())
+        entry = self.fails_with(sentence)
+        self.assertEqual(entry["faults"], [sentence])
+        self.assertIsNone(entry["searched_every_name"])
+        self.assertEqual((self.row()["Searched as asked"], self.row()["Controls returned"]), ("no search", "no search"))
+        self.refused_when_marked_as_passed(sentence)
+
+    def test_a_search_with_another_query_than_the_one_asked(self):
+        sentence = "the search was not made as asked: its query is not select: with every withheld name and both controls"
+        every = [*seat_probe.SEARCHED, *seat_probe.CONTROLS]
+        queries = {"the controls only": "select:NotebookEdit,WebSearch", "words to look for": "cron schedule",
+                   "the names as words": " ".join(every), "select: and spaces alone": "select:" + " ".join(every),
+                   **{f"every name but {name}": "select:" + ",".join(other for other in every if other != name) for name in every}}
+        for case, query in queries.items():
+            with self.subTest(case):
                 shutil.rmtree(self.folder, ignore_errors=True)
-                self.probe(**changes)
+                self.probe(query=query)
+                entry = self.fails_with(sentence)
+                self.assertEqual(entry["faults"], [sentence])
+                self.assertIs(entry["searched_every_name"], False)
+                self.assertEqual(self.row()["Searched as asked"], "no")
+                self.refused_when_marked_as_passed(sentence)
+
+    def test_the_order_of_the_names_spaces_around_the_commas_and_further_names_do_not_matter(self):
+        every = [*seat_probe.SEARCHED, *seat_probe.CONTROLS]
+        for query in ("select:" + ",".join(every[::-1]), " select: " + " , ".join(every) + " ",
+                      "select:" + ",".join([*every, "WebFetch"])):
+            with self.subTest(query):
+                shutil.rmtree(self.folder, ignore_errors=True)
+                self.probe(query=query)
                 code, entries, _ = self.collect()
-                self.assertEqual(code, 0, entries[SEAT]["faults"])  # the query does not decide a pass
-                self.assertIs(entries[SEAT]["searched_every_name"], stored)
-                self.assertEqual(self.row()["Searched for every withheld name"], shown)
+                self.assertEqual(code, 0, entries[SEAT]["faults"])
+                self.assertIs(entries[SEAT]["searched_every_name"], True)
+                self.assertEqual(self.row()["Searched as asked"], "yes")
 
     def test_another_family(self):
         self.probe(model=MODELS["opus"])
