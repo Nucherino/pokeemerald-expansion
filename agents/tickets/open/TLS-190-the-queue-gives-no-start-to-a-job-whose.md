@@ -3,7 +3,7 @@ id: TLS-190
 team: tools
 owner_team: engineering
 title: The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by QA of TLS-137 and of D
 evidence: QA of TLS-137, Dec 30, at `3ea38f80`, in made-up repositories: with the `commit:` settings on `dev` and a job commit that carries the `run_job.py` from before TLS-137, a `targeted-play` job at a commit that no remote branch held ended "done" on a slot; by reading `agents/orchestrator/scheduler.py`, neither `add` nor `plan` looks at whether `dev` holds a job's commit, so such a job gets a START and a session is paid for before the machine refuses
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/lost-slot.json
-assignee: -
+assignee: coder-102
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -59,3 +59,5 @@ line of defence.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-y.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix filed after the owner's answer O27 and of the kind it names: it adds a refusal to the queue and loosens none (nothing that is held or refused today may be planned afterwards); found by QA of TLS-137 with a run in made-up repositories; approved under CLAUDE.md (tool fixes are built without asking) and reported to the owner in the questions page, point 26, as outside the set that was put before them; its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json); it waits for the other tickets of scheduler.py, one after the other
+- 2026-12-30, orchestrator: assignee set to 'coder-102' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

@@ -16,15 +16,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-138](open/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  | coder-94 | code-reviewer |
 | [TLS-148](open/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  | coder-82 | code-reviewer |
 
-## Implementing (3)
+## Implementing (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-129](open/TLS-129-a-players-job-that-does-not-start-is-not.md) | tools | engineering | A players job that does not start is not recorded as done | high | 1 | small |  | coder-98 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-154](open/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  | coder-96 |  |
+| [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  | coder-104 |  |
+| [TLS-186](open/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  | coder-103 |  |
+| [TLS-190](open/TLS-190-the-queue-gives-no-start-to-a-job-whose.md) | tools | engineering | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | normal | 1 | normal |  | coder-102 |  |
 
-## Approved (21)
+## Approved (18)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -37,10 +40,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-151](open/TLS-151-a-top-up-as-a-queue-job-fights-only-what.md) | tools | balance | A top-up as a queue job fights only what is new | normal | 1 | normal |  |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
-| [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  |  |  |
-| [TLS-186](open/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  |  |  |
 | [TLS-188](open/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  |  |  |
-| [TLS-190](open/TLS-190-the-queue-gives-no-start-to-a-job-whose.md) | tools | engineering | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | normal | 1 | normal |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  |  |  |
 | [TLS-179](open/TLS-179-the-ticket-tool-refuses-a-yes-that-would.md) | tools | engineering | The ticket tool refuses a yes that would leave a ticket stuck | low | 2 | small |  |  |  |

@@ -3,7 +3,7 @@ id: TLS-166
 team: tools
 owner_team: engineering
 title: The reference pages say where each unsafe path stands today, and the script sees a table changed by another way
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA left for follow-up tick
 evidence: the Log of TLS-144, QA's line of Dec 30 (four points for a follow-up ticket); agents/results/audit-dec30/risks.md, the line "Since" of each path (added Dec 30)
 depends_on: TLS-144
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/, agents/README.md
-assignee: -
+assignee: coder-104
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_reference.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -61,3 +61,5 @@ that says what it found.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix that a verified finding of the audit of Dec 30 asks for; no decision about the game, the story or paid work
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-144' (it was '-').
 - 2026-12-30, orchestrator: From the review of TLS-189 (Dec 30, at `0af48f79`), three notes on `agents/orchestrator/reference.py`: (1) `repository_files` reads git's index by hand and takes every entry to hold a 20-byte hash: in a checkout made with `--object-format=sha256` it returns garbage names without a refusal, so existing files would be marked '(no such file today)' (this repository is SHA-1; refuse the other format in one line, as the split and sparse index are refused); (2) `table_paths` escapes `|` twice in an absent name (`a\\|b`), which would split the table's cell; (3) a file that the index lists and the disk lacks keeps its code span, and the documents check then names it missing: that follows the decision that the index decides, say it in the script's text. Build (1) and (2) with a test each if this ticket touches those functions.
+- 2026-12-30, orchestrator: assignee set to 'coder-104' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

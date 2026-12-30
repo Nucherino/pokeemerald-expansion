@@ -3,7 +3,7 @@ id: TLS-186
 team: tools
 owner_team: engineering
 title: A job's record names the commit whose files its command read
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: follow-ups from QA of DOC-022 and from the documents' pass of TLS-171
 evidence: QA of DOC-022 at 625ec4aa (its Log, Dec 30): in made-up repositories, with `SOURCES` taken from the script, a branch ahead of the job's commit only in `docs/x.md`, `.claude/settings.json`, `.claude/agents/coder.md`, `CLAUDE.md` or `agents/tickets/open/X.md` passes the comparison (it returns 0); the orchestrator read `agents/config/resources.yaml` (the commands of the kind `script-check`) and `run_job.py` (the record's `commit` is the job's)
 depends_on: TLS-137
-paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/WORKER.md
-assignee: -
+paths: agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/WORKER.md, agents/config/resources.yaml
+assignee: coder-103
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_run_job.py; python3 tests/docs_check.py
 tokens: 0
@@ -65,3 +65,8 @@ Nothing that is refused today runs afterwards.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-v.md.
 - 2026-12-30, orchestrator: proposed to approved. A tool fix that adds no rule: the job runner's own rule (a job runs only where the sources are those of its commit) does not hold for one kind of job, and its record can then name a commit whose files were not read. Found by QA of DOC-022; the orchestrator read the kind's commands and the list. O27 (the owner, Dec 30): tool fixes that need no yes are built under the three-party rule. Until this ticket is complete no `script-check` job is given to a pool slot.
+- 2026-12-30, orchestrator: Decided, as the ticket asks, when it is given to its builder: the first way, in its strict form. The kind `script-check` gets one setting in `agents/config/resources.yaml`, `reads: everything` (the comment above the kinds says what it means; a kind without it is compared as today). For such a kind `this_checkout` compares every tracked file between the job's commit and the checkout's last commit, not only the list `SOURCES`, and holds the whole checkout to have nothing changed and not committed and nothing new. Left out, as today: the queue's file and the list of authorized jobs. Also left out: the two folders the job runner writes its own records to (`agents/results/rounds/ROUND/jobs/` and `agents/runs/jobs/`), and there only files that the job's commit does not have (a record added by an earlier job on the same branch): a file there that the job's commit has and the checkout changed or deleted is refused like any other. The refusal is one line that names the first file that differs. Why not the second way (a checkout of the job's commit made for the run): half of the kind's commands read files the build writes (the check of the sets, the palettes, one test of the tools' check), which a fresh checkout does not have, and the ROM the runner has already held to the job's commit is the session's. Nothing that is refused today runs afterwards; a job that plays the game is compared exactly as today.
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/WORKER.md, agents/config/resources.yaml' (it was 'agents/orchestrator/run_job.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/WORKER.md').
+- 2026-12-30, orchestrator: Paths: `agents/config/resources.yaml` added for the one setting the decision names (`reads: everything` under the kind `script-check`, and one comment line above the kinds). That file is under the push gate's guard `approvals`: QA is asked for a second party's sentence on it. No other line of the file is the builder's to change.
+- 2026-12-30, orchestrator: assignee set to 'coder-103' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
