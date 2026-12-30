@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews of 
 evidence: the review of TLS-141 (its Log, Dec 30, commit c8f0b1eb): with a made-up `agents/orchestrator/json.py` in a clone, `guarded()` asked for no guard and `pre_push.py` itself ended with "module 'json' has no attribute 'loads'"; the orchestrator listed the tracked Python files on the audit's branch and found none named like a module of the standard library outside `app/`
 depends_on: TLS-174, TLS-175
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
-assignee: -
+assignee: coder-154
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_check_config.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -56,3 +56,4 @@ wherever a script is run from, so it cannot reach `dev` unnoticed.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-u.md.
 - 2026-12-30, orchestrator: Not approved by the orchestrator: this ticket adds a rule to the settings check (a file's name alone becomes a fault), so it changes what every later push is asked. The questions page, point 26, asks the owner whether a follow-up found in a review may be filed as approved only when it changes no rule; until that answer this ticket stays proposed. Nothing is built for it.
 - 2026-12-30, the orchestrator: proposed to approved. The owner's answer of Dec 30, 16:25 UTC (O30, "2) B": "B (best fit): build all four now, with reviewer and QA as always.", of TLS-184, TLS-185, TLS-193 and TLS-199).
+- 2026-12-30, the orchestrator: assignee set to 'coder-154' (it was '-').
