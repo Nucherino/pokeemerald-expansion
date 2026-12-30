@@ -59,12 +59,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  |  |  |
 | [TLS-229](open/TLS-229-unyes-refuses-a-ticket-with-a-damaged-st.md) | tools | engineering | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes | low | 1 | small |  |  |  |
 
-## Proposed (8)
+## Proposed (9)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
 | [TLS-226](open/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** |  |  |
+| [TLS-233](open/TLS-233-under-an-authorized-job-a-game-whose-own.md) | tools | engineering | Under an authorized job, a game whose own ROM is not the job's is refused | normal | 1 | small | **yes** |  |  |
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
 | [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small |  |  |  |

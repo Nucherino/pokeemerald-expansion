@@ -1,0 +1,38 @@
+# The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (Dec 30, 22:33 UTC)
+
+## Under an authorized job, a game whose own ROM is not the job's is refused
+team: tools
+owner_team: engineering
+priority: normal
+size: small
+seen: 1
+needs_owner: yes
+evidence: the build of TLS-133 (Dec 30, commit `8cd58aec` of its branch): its builder records a game's second ROM (`rom_sha1_begun`, `rom_sha1_playing`, `rom_sha1` `unknown`, a line in the report) and stops there: the launcher `agents/players/playthrough.py` is not told which ROM the job named, and telling it needs a line in the play block of `agents/players/fleet.sh`, which is outside TLS-133's files and outside the owner's yes of Dec 30, 20:00 UTC (the launcher, the backup script, the keeper script, the players' machine brief)
+paths: agents/players/fleet.sh, agents/players/playthrough.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md
+depends_on: TLS-133
+tests: python3 tests/tools_check.py
+
+### What
+A job for players names one ROM, and `job_auth.py` checks the built ROM against it before anything starts. A
+game that goes on after a restore or a move may be on another ROM: its own copy, `agents/runs/NAME/game.gba`.
+Since TLS-133 the launcher records that (both sha1s in the game's `status.json`, a line in the report), and it
+plays on. The job's record then names a ROM that one of its games did not play.
+
+### Expected outcome
+Under an authorized job, a game whose own ROM is known and is not the job's gets no session: the launcher says
+which game, which two sha1s, and how to move the game to the job's ROM (`move_run.sh`) or leave it out. A start
+by hand, with no job, records and plays on as now.
+
+### Proposed change
+The play block of `agents/players/fleet.sh` hands the launcher the sha1 of the ROM that `job_auth.py` has just
+checked (one exported word, taken out of the environment with the others at the block's start), and
+`playthrough.py` refuses a game whose recorded ROM differs from it. Nothing else in the play block changes:
+which job may start, on whose yes and with which settings stays as it is. Tests with stand-ins in the classes
+Fleet and Launcher: the refusal, its line, no session started; a game on the job's ROM plays; a start by hand is
+not refused. The play block is part of the rule that starts players, so this needs the owner's yes.
+
+### Accepted when
+- Tests with stand-ins for the refusal, for a game on the job's ROM and for a start by hand; no player, no
+  session and no real saved game in any test.
+- The second party's word for the guard that holds `agents/players/fleet.sh` at the next landing names this
+  change as a tightening.
