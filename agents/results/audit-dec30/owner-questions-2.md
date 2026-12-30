@@ -140,6 +140,18 @@ again every five seconds with no count; only the queue's 120-minute limit ends i
 - B: build it now, after the audit: the stored results then name an older simulator.
 - C: leave it; the queue's limit ends the worker.
 
+**31. A players job that fails at its start (TLS-198).** Since TLS-129 a players job whose games did not start is
+recorded as failed, where it was recorded as done. Both kinds of players job say `retries: 1`, so the queue then
+orders the job once more on the same yes. In one narrow case (the launcher died after a session had begun) the
+second try can start a second session on a game whose first session still runs, which is paid twice. It was read
+in the scripts, not reproduced; no players job can start today. The machine's brief now tells a worker not to
+start a dead launcher again but to report. A is heavily recommended.
+- A: no second try for a paid job: both kinds say `retries: 0`, and a failed start comes back to the orchestrator,
+  who looks and orders it again.
+- B: one second try stays, and the start line refuses while a session of the job's games still runs (new code in
+  the players' scripts).
+- C: nothing changes; the brief's warning is the only guard.
+
 ## 3. Points the teams' leads raised
 
 **16. Seats that have never worked.** Four balance analysts and four of six art seats have never been started,
@@ -217,31 +229,34 @@ record, and none changed what was merged.
 - B (best fit): TLS-171 alone.
 - C: nothing more; the ledger lists each slip.
 
-**26. Tickets the orchestrator approved itself.** Your answer O22 was read as the 23 tickets that stood
-approved (the question said 22). Nineteen more were approved outside the set you saw for O27, as tool or
-document fixes under `CLAUDE.md` ("you build without asking"); each came out of a review, a QA look or a
-landing and adds no rule to a push. By 10:06 UTC: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023. At 10:38: DOC-026
-(a gap QA found in the list of pages a change touches). At 11:08: TLS-183 (edges of the evidence check that two
-reviewers left open). Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose files its command
-read), DOC-027 (the reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow
-test's two readers still differ on two shapes), DOC-028 (three sentences about the settings check that are not
-exact), TLS-188 (two places the settings check does not look) and TLS-189 (a reference page names a guarded
-file that is not there). At 12:33: TLS-190 (the queue gives no slot to a players or simulator job whose commit
-`dev` does not hold; today only the machine refuses, after its session is paid for) and DOC-029 (one sentence
-of the reviewer's role file). At 12:45: TLS-191 (the guard over the build files misses one spelling,
-`app/makefile`). By 13:09: TLS-192 (the evidence check's opening text says more than its code does), TLS-194
-(four edges of the queue's script with entries written by hand) and DOC-030 (the check machine's brief and the
-landing's steps, after the first run on real machines). Where they stand at 13:15: five are built and closed
-(DOC-023, TLS-182, DOC-027, DOC-028, TLS-189); four are accepted by their reviewers and wait for QA (TLS-183,
-DOC-029, TLS-178, TLS-187); one is with a builder (TLS-192); the other nine wait their turn. Three more
-follow-ups were filed and are NOT approved, because each changes what every later push is asked: TLS-184 (a
-tracked Python file named like a standard module becomes a fault of the settings check), TLS-185 (a change to
-one of the three scripts that start players needs a second party's word) and TLS-193 (three more ways past the
-settings check become faults: a linked `.claude` folder, hooks in a role file's head, a key written another
-way). They wait for this answer.
-- A (usual practice): you confirm or strike each of the nineteen by name, and say yes or no to TLS-184, TLS-185
-  and TLS-193.
-- B (best fit): you confirm the nineteen together; from now on a follow-up found in review is filed as
+**26. Tickets the orchestrator approved itself.** Your answer O22 was read as the 23 tickets that stood approved
+(the question said 22). Twenty-three more were approved outside the set you saw for O27, as tool or document fixes
+under `CLAUDE.md` ("you build without asking"); each came out of a review, a QA look or a landing and adds no rule
+to a push. By 10:06 UTC: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023. At 10:38: DOC-026 (a gap QA found in the
+list of pages a change touches). At 11:08: TLS-183 (edges of the evidence check that two reviewers left open).
+Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose files its command read), DOC-027 (the
+reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow test's two readers
+still differ on two shapes), DOC-028 (three sentences about the settings check that are not exact), TLS-188 (two
+places the settings check does not look) and TLS-189 (a reference page names a guarded file that is not there). At
+12:33: TLS-190 (the queue gives no slot to a players or simulator job whose commit `dev` does not hold; today only
+the machine refuses, after its session is paid for) and DOC-029 (one sentence of the reviewer's role file). At
+12:45: TLS-191 (the guard over the build files misses one spelling, `app/makefile`). By 13:09: TLS-192 (the
+evidence check's opening text says more than its code does), TLS-194 (four edges of the queue's script with
+entries written by hand) and DOC-030 (the check machine's brief and the landing's steps, after the first run on
+real machines). At 13:48, from QA of nine merged tickets: TLS-195 (the evidence check ends in a traceback for a
+stored file it may not read; two guides name the wrong line), TLS-196 (the ticket check does not name an archived
+ticket it cannot read), TLS-197 (the interviewers' cost rows record local time) and DOC-031 (two inexact
+sentences). Where they stand at 14:05: ten are built and closed (DOC-023, TLS-182, DOC-027, DOC-028, TLS-189,
+TLS-183, DOC-029, TLS-178, TLS-187, TLS-192); two are accepted by their reviewers and are being merged (TLS-186,
+TLS-190); three are with builders (TLS-188, TLS-191, TLS-196); the other eight wait their turn. Four more
+follow-ups were filed and are NOT approved, because each changes a rule: TLS-184 (a tracked Python file named like
+a standard module becomes a fault of the settings check), TLS-185 (a change to one of the three scripts that start
+players needs a second party's word), TLS-193 (three more ways past the settings check become faults: a linked
+`.claude` folder, hooks in a role file's head, a key written another way) and TLS-198 (point 31). The first three
+wait for this answer.
+- A (usual practice): you confirm or strike each of the twenty-three by name, and say yes or no to TLS-184,
+  TLS-185 and TLS-193.
+- B (best fit): you confirm the twenty-three together; from now on a follow-up found in review is filed as
   approved only when it changes no rule; TLS-184, TLS-185 and TLS-193 are built on your yes to each.
 - C: all go back to proposed; what is built of them is taken out again.
 
@@ -268,6 +283,18 @@ and it has never run in this form.
 **30. One acceptance line that is not met.** TLS-169 was closed with its third line open (a record taken out
 does not "count again at once" when it is committed). The open part is TLS-177, approved. Nothing to decide
 unless you want TLS-169 reopened instead.
+
+**32. Ticket files ask for fewer checks at a push (TLS-138).** This ticket was in the set you approved (O22) and
+did what it said: a push that changes only a ticket's file, the board or the closed list is asked for three checks
+(documents, evidence, tickets) where it was asked for five (the settings check and the orchestrator's tests as
+well). For that, one expectation of the test that holds the floor ("no file asks for fewer checks than before")
+was lowered for those files, on purpose. A reviewer and QA each read it: no other file asks for less, and the
+ticket check now holds what the orchestrator's tests held for those files. It is the one place where this audit
+made the gate ask for less, so it is put before you. A is heavily recommended.
+- A: it stays, as recorded; the reader of the landing gets QA's sentence that names the loosening.
+- B: the lighter set stays for the board and the closed list only; a ticket's own file asks for all five again.
+- C: the table goes back: every change under the tickets' folder asks for all five (about two minutes more for
+  each push of records).
 
 ## 5. Comes at the end, in the product's own prompt
 
