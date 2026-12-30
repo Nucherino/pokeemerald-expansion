@@ -9,26 +9,27 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-147](open/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
 | [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  | doc-keeper-22 | code-reviewer |
 
-## Implementing (3)
+## Implementing (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-33 |  |
+| [TLS-120](open/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  | coder-34 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-016](open/DOC-016-the-engineer-s-reference-where-each-fact.md) | docs | documentation | The engineer's reference: where each fact is held, and the pages no document held yet | normal | 1 | normal |  | doc-keeper-24 |  |
 | [DOC-017](open/DOC-017-four-pictures-for-the-engineer-the-push.md) | docs | documentation | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | normal | 1 | normal |  | doc-keeper-26 |  |
+| [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 | coder-35 |  |
 
-## Approved (24)
+## Approved (22)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-168](open/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  |  |  |
-| [TLS-120](open/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  |  |  |
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
 | [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  |  |  |
 | [TLS-169](open/TLS-169-the-check-machines-script-reads-a-later.md) | tools | engineering | The check machines' script reads a later record of the same name | normal | 2 | normal |  |  |  |
 | [DOC-018](open/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  |  |  |
 | [DOC-019](open/DOC-019-the-balance-brief-sends-a-simulation-thr.md) | docs | balance | The balance brief sends a simulation through the queue, as the teams' guide says | normal | 1 | small |  |  |  |
-| [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-122](open/TLS-122-the-queue-can-withdraw-a-job.md) | tools | engineering | The queue can withdraw a job | normal | 1 | small |  |  |  |
 | [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  |  |  |
 | [TLS-145](open/TLS-145-a-log-line-cannot-pass-for-the-ticket-to.md) | tools | engineering | A Log line cannot pass for the ticket tool's own, and a ticket's text holds still after the owner's yes | normal | 1 | small |  |  |  |
@@ -76,12 +77,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  |  |  |
 | [TLS-158](open/TLS-158-the-interviewer-asks-a-player-that-reads.md) | tools | player-experience | The interviewer asks a player that reads the game as text nothing about looks | low | 1 | small | **yes** |  |  |
 | [TLS-170](open/TLS-170-the-seat-probe-s-check-refuses-four-made.md) | tools | engineering | The seat probe's check refuses four made-up answers that pass today | low | 1 | small |  |  |  |
-
-## Blocked (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-29 |  |
 
 ## Closed
 

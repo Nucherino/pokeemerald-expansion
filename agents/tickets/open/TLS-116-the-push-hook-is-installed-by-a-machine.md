@@ -3,7 +3,7 @@ id: TLS-116
 team: tools
 owner_team: engineering
 title: The push hook is installed by a machine's setup, and the gate says when it is missing
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 1 (the hook was not installed on the new machine) and section 4, O13
 depends_on: TLS-112
 paths: agents/mcp/cloud_setup.sh, agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
-assignee: -
+assignee: coder-35
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; sh -n agents/mcp/cloud_setup.sh
 tokens: 0
@@ -48,3 +48,5 @@ can miss.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-112' (it was '-').
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: setup installs it. One line in the cloud environment's setup script (and its copy in the repository) so every new machine has the hook; you approve the environment change in a prompt. The gate also says loudly when the hook is missing."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-35' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

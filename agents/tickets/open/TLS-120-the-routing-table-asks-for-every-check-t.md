@@ -3,7 +3,7 @@ id: TLS-120
 team: tools
 owner_team: engineering
 title: The routing table asks for every check that reads a changed file
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings gate-1, gate-2, gate-4 and the verifier's "missed" 1 and 3 (all confirmed)
 depends_on: TLS-112
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py
-assignee: -
+assignee: coder-34
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/pre_push.py --list
 tokens: 0
@@ -60,3 +60,5 @@ A change cannot reach `dev` without a check that reads the changed file, and a d
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
 - 2026-12-30, orchestrator: from the review of TLS-112: the routing table's parts for the story check must be the types the game plays; only the test test_the_story_checks_parts_are_the_types_it_plays compares them with app/src/monotype/trials.c, so a change of that file must ask for orchestrator-tests
 - 2026-12-30, orchestrator: From the reviews of TLS-144 and TLS-119 (Dec 30), for this ticket's builder: (1) the rule for .github/** has no checks, so a change to ci.yml alone runs neither config nor orchestrator-tests, although agents/orchestrator/tests/test_ci.py holds the workflow against the table: the rule asks for both. (2) The reference pages (docs/ops/reference/**) and the sources that reference.py reads but that do not ask for orchestrator-tests today (tests/docs_check.py, tests/evidence_check.py, tests/tools_check.py, agents/teams/worktree.sh, agents/results/audit-dec30/risks.md) ask for orchestrator-tests, where test_reference.py finds a page that is not what its source gives; a hand edit of a page is then found by the push that makes it.
+- 2026-12-30, the orchestrator: assignee set to 'coder-34' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

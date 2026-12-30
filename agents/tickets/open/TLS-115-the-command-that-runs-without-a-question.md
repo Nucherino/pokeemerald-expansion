@@ -3,8 +3,8 @@ id: TLS-115
 team: tools
 owner_team: engineering
 title: The command that runs without a question is the queue's (decision D6)
-status: blocked
-resume: implementing
+status: implementing
+resume: -
 priority: high
 needs_owner: yes
 owner_yes: 2026-12-30: A: Nothing: both fleet.sh play rules go, none is added. (The owner's answer '1)A', which reached the session at 07:22 UTC, to the question: Want me to have a coder remove the two fleet.sh play rules from .claude/settings.json and add no other rule?) This replaces the yes of the same day for one queue command.
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 5, items 1 and 2; agents/results/audit-dec30/ledger.md, section 4, O4
 depends_on: TLS-108, TLS-109, TLS-121
-paths: .claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
-assignee: coder-29
+paths: .claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md, tests/tools_check.py
+assignee: coder-33
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -67,3 +67,6 @@ when a session types it; a players job reaches it only as the command of a queue
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "A: Nothing: both fleet.sh play rules go, none is added. (The owner's answer '1)A' of about 07:27 UTC to the question: Want me to have a coder remove the two fleet.sh play rules from .claude/settings.json and add no other rule?) This replaces the yes of the same day for one queue command."
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "A: Nothing: both fleet.sh play rules go, none is added. (The owner's answer '1)A', which reached the session at 07:22 UTC, to the question: Want me to have a coder remove the two fleet.sh play rules from .claude/settings.json and add no other rule?) This replaces the yes of the same day for one queue command."
 - 2026-12-30, orchestrator: Of the two lines above the first gives a wrong time (07:27): the owner's answer reached the session at 07:22 UTC, as the second line and the ledger (section 4, O21) say.
+- 2026-12-30, orchestrator: paths set to '.claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md, tests/tools_check.py' (it was '.claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md').
+- 2026-12-30, the orchestrator: assignee set to 'coder-33' (it was 'coder-29').
+- 2026-12-30, orchestrator: blocked to implementing. the owner answered (O21, Dec 30, 07:22 UTC): nothing runs without a question; a new coder builds that form from the present tip, the earlier try stays at b077cd97
