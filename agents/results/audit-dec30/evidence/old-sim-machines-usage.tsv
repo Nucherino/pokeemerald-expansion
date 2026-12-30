@@ -1,0 +1,30 @@
+# The usage the cloud sessions of Dec 28 to 29 report about themselves: the simulator machines of rows 18 to 20
+# of agents/results/rounds.md (one machine a type, all three rows' work in the same sessions) and the check
+# machines of Dec 28, 22:37 UTC. Read by the audit's orchestrator on Dec 30 between 22:58 and 23:01 UTC with the
+# session tool's `get_session`, field `external_metadata.usage`; the tool says of `cost_usd`: "An estimate, not a
+# bill. What the person pays depends on their plan." No session id is kept here (CLAUDE.md, rule 9).
+# weighted = input + 1.25 x cache_write + 0.1 x cache_read + 5 x output (the weights of agents/orchestrator/agent_cost.py).
+# weighted_1h = weighted + 0.75 x cache_write (every cache write counted at 2, as if all were one-hour writes: an upper bound).
+# NOT LISTED: the simulator machines for GRASS and ROCK are no longer in the account's list of sessions (16 of 18
+#   are; the two gaps in the creation times are where the type order puts them): their usage is [UNVERIFIED].
+# NO USAGE BLOCK: check machines B, C and D of Dec 28, 22:37 UTC are listed but report no usage: [UNVERIFIED].
+kind	machine	model_family	created_utc	last_update_utc	input_tokens	output_tokens	cache_read_tokens	cache_write_tokens	cost_usd_own_estimate	weighted	weighted_1h
+sim	FAIRY	sonnet	2026-12-28T22:25:35Z	2026-12-29T13:27:39Z	776	26260	11643835	471705	3.32440244	1886091	2239870
+sim	DARK	sonnet	2026-12-28T22:25:33Z	2026-12-29T13:29:26Z	757	25560	11356543	386280	2.94551472	1747061	2036771
+sim	DRAGON	sonnet	2026-12-28T22:25:31Z	2026-12-29T13:26:51Z	807	26122	13397957	424328	3.3098086	2001623	2319869
+sim	ICE	sonnet	2026-12-28T22:25:29Z	2026-12-29T13:28:00Z	774	23549	11389693	358779	2.81967626	1705962	1975046
+sim	PSYCHIC	sonnet	2026-12-28T22:25:27Z	2026-12-29T13:27:27Z	769	22856	11264158	377904	2.87636632	1713845	1997273
+sim	ELECTRIC	sonnet	2026-12-28T22:25:25Z	2026-12-29T13:28:37Z	786	25845	11913384	478581	3.37540962	1919576	2278511
+sim	WATER	sonnet	2026-12-28T22:25:21Z	2026-12-29T13:28:45Z	792	25018	12139236	462624	3.32587252	1918086	2265054
+sim	FIRE	sonnet	2026-12-28T22:25:20Z	2026-12-29T13:29:26Z	775	23895	11282892	440934	3.14111304	1799707	2130407
+sim	STEEL	sonnet	2026-12-28T22:24:56Z	2026-12-29T13:28:20Z	818	29871	14414375	408101	3.38356996	2101737	2407812
+sim	GHOST	sonnet	2026-12-28T22:24:54Z	2026-12-29T13:29:05Z	778	25115	11671455	386890	2.97700318	1777111	2067278
+sim	BUG	sonnet	2026-12-28T22:24:52Z	2026-12-29T13:27:39Z	768	23883	10748242	361089	2.76791154	1646368	1917185
+sim	GROUND	sonnet	2026-12-28T22:24:48Z	2026-12-29T13:28:10Z	808	28777	13561688	498523	3.64951064	2124016	2497908
+sim	POISON	sonnet	2026-12-28T22:24:46Z	2026-12-29T13:28:17Z	769	21040	10772692	278323	2.41202992	1531142	1739884
+sim	FLYING	sonnet	2026-12-28T22:24:44Z	2026-12-29T13:26:07Z	783	27694	11936468	385777	3.02391618	1815121	2104454
+sim	FIGHTING	sonnet	2026-12-28T22:24:42Z	2026-12-29T13:26:29Z	793	26662	12326157	383827	3.04528026	1846502	2134373
+sim	NORMAL	sonnet	2026-12-28T22:24:40Z	2026-12-29T13:27:35Z	788	26891	12173962	407579	3.12803372	1862113	2167797
+check	A (story check, six types)	sonnet	2026-12-28T22:37:51Z	2026-12-28T23:05:03Z	16	1646	559710	21083	0.1574138	90571	106383
+total-sim	16 machines				12541	409038	191992737	6511244	49.50541892	29396060	34279493
+total-check	1 machines				16	1646	559710	21083	0.15741380	90571	106383
