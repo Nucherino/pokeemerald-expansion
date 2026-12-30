@@ -1,0 +1,86 @@
+# The queue and the locks
+
+This page is written by `agents/orchestrator/reference.py` from `agents/config/resources.yaml` and is not edited by hand: change the source, then run `python3 agents/orchestrator/reference.py`.
+
+The live state: `python3 agents/orchestrator/scheduler.py status` and `python3 agents/orchestrator/locks.py status`.
+
+As of 2026-12-30.
+
+## Kinds of job
+
+| Kind | Priority | Emulators | Cores | Groups | Time limit, minutes | Retries | Needs a model | Left running | May run |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `unit-tests` | `blocking-test` | 4 | 4 | - | 30 | 1 | no | - | `make check` |
+| `story-check` | `blocking-test` | 4 | 4 | `story` | 150 | 1 | no | - | `uv run tests/play/story_check.py`; `uv run tests/play/check_harness.py`; `uv run tests/play/check_double_ko.py` |
+| `play-checks` | `blocking-test` | 2 | 2 | `play-checks` | 20 | 1 | no | - | `uv run tests/play/check_play.py`; `uv run tests/play/check_server.py` |
+| `smoke` | `ticket-test` | 4 | 4 | `smoke` | 10 | 1 | no | - | `uv run tests/play/smoke.py` |
+| `fleet-check` | `blocking-test` | 4 | 4 | `story`, `sim` | 60 | 1 | no | - | `agents/players/fleet.sh check` |
+| `targeted-play` | `targeted-play` | 3 | 4 | `players` | 120 | 1 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `agents/players/fleet.sh play` |
+| `sim-share` | `balance-experiment` | 4 | 4 | `sim` | 120 | 1 | no | - | `uv run agents/sim/sim.py` |
+| `fleet-share` | `full-fleet` | 3 | 4 | `players` | 300 | 1 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `agents/players/fleet.sh play` |
+| `picture-sheets` | `picture-inspection` | 1 | 1 | `pictures` | 30 | 1 | no | - | `uv run tests/play/screens.py`; `uv run tests/play/anim_sheet.py` |
+| `research` | `research` | 0 | 1 | - | 60 | 0 | yes | - | - |
+| `build` | `blocking-test` | 0 | 4 | `story`, `sim`, `smoke`, `play-checks`, `players`, `pictures` | 30 | 1 | no | - | `make -j4` |
+| `script-check` | `blocking-test` | 0 | 1 | - | 20 | 1 | no | - | `python3 tests/tools_check.py`; `python3 tests/docs_check.py`; `python3 tests/evidence_check.py`; `python3 agents/orchestrator/check_config.py`; `python3 agents/tickets/ticket.py check`; `python3 agents/sim/check_sets.py`; `python3 agents/sim/calibration/check.py`; `python3 app/dev_scripts/monotype_rich_palettes.py --check`; `python3 -m unittest discover -s agents/orchestrator/tests`; `python3 -m unittest discover -s agents/sim/calibration/tests`; `python3 -m unittest discover -s agents/sim/tests` |
+| `idle-sim` | `idle-simulator` | 4 | 4 | `sim` | 120 | 0 | no | - | `uv run agents/sim/sim.py` |
+
+## Groups
+
+One checkout holds a group for one job at a time.
+
+| Group | What it holds |
+| --- | --- |
+| `story` | the story check, check_harness.py, check_double_ko.py, the lag survey: the run folders story-TYPE |
+| `sim` | the simulator: the run folders sim-N |
+| `smoke` | the smoke test: the run folders smoke-TYPE-N |
+| `play-checks` | check_play.py and check_server.py: the run folders check-play, check-a, check-b |
+| `players` | games played by players: the run folders TYPE-TEMPER-STARTER-TAG |
+| `pictures` | the screen, animation and boss-team sheets: the run folders screens, anim-SIDE, boss-teams |
+
+## Order of priorities
+
+| Place | Priority |
+| --- | --- |
+| 1 | `blocking-test` |
+| 2 | `ticket-test` |
+| 3 | `targeted-play` |
+| 4 | `balance-experiment` |
+| 5 | `full-fleet` |
+| 6 | `picture-inspection` |
+| 7 | `research` |
+| 8 | `idle-simulator` |
+
+## This machine
+
+| Setting of `machine` | Value |
+| --- | --- |
+| `cores` | 4 |
+| `emulators` | 4 |
+
+## Waiting for a lock
+
+| Setting of `locks` | Value |
+| --- | --- |
+| `wait_minutes` | 10 |
+| `poll_seconds` | 5 |
+
+## The pool
+
+| Setting of `pool` | Value |
+| --- | --- |
+| `slots` | 18 |
+| `orchestrator_counts` | unknown |
+| `test_slots` | 2 |
+| `idle_simulator_slots` | 2 |
+| `idle_simulator_allowed` | no |
+
+## Spending
+
+| Spending approval | Value |
+| --- | --- |
+| Approved | yes |
+| Since | 2026-12-30 |
+| Kinds of job it covers | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check` |
+| Pool slots at once | 5 |
+| Until | 2026-12-31T19:00:00Z |
+| Marks, in weighted tokens | 150,000,000; 300,000,000; 450,000,000 |

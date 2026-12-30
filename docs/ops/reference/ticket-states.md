@@ -1,0 +1,77 @@
+# A ticket's states and fields
+
+This page is written by `agents/orchestrator/reference.py` from `agents/tickets/ticket.py` and is not edited by hand: change the source, then run `python3 agents/orchestrator/reference.py`.
+
+The live state: `python3 agents/tickets/ticket.py check`.
+
+## States
+
+A held state also moves back to the state in its `resume` field, and to `rejected` only where that state may be rejected.
+
+| State | Kind | May move to | A move to it needs `--why` |
+| --- | --- | --- | --- |
+| `discovered` | step 1 | `analyzed`, `rejected`, `blocked`, `deferred` | yes |
+| `analyzed` | step 2 | `proposed`, `rejected`, `blocked`, `deferred` | no |
+| `proposed` | step 3 | `approved`, `rejected`, `blocked`, `deferred` | no |
+| `approved` | step 4 | `implementing`, `rejected`, `blocked`, `deferred` | no |
+| `implementing` | step 5 | `testing`, `approved`, `rejected`, `blocked`, `deferred` | no |
+| `testing` | step 6 | `review`, `implementing`, `blocked`, `deferred` | no |
+| `review` | step 7 | `complete`, `implementing`, `rejected`, `blocked`, `deferred` | no |
+| `complete` | step 8, closed | `discovered` | yes |
+| `rejected` | closed | `discovered` | yes |
+| `blocked` | held | `rejected` | yes |
+| `deferred` | held | `rejected` | yes |
+
+## Fields
+
+| Field | Changed with `ticket.py set` |
+| --- | --- |
+| `id` | no |
+| `team` | no |
+| `owner_team` | yes |
+| `title` | yes |
+| `status` | no |
+| `resume` | no |
+| `priority` | yes |
+| `needs_owner` | yes |
+| `owner_yes` | no |
+| `size` | yes |
+| `seen` | yes |
+| `found_by` | yes |
+| `evidence` | yes |
+| `depends_on` | yes |
+| `paths` | yes |
+| `assignee` | yes |
+| `reviewer` | yes |
+| `tests` | yes |
+| `tokens` | yes |
+
+## Sizes and priorities
+
+| Field | Values |
+| --- | --- |
+| `size` | `small`, `normal`, `hard` |
+| `priority` | `blocker`, `high`, `normal`, `low` |
+
+## Teams
+
+| Team that finds it | Id prefix |
+| --- | --- |
+| `balance` | `BAL` |
+| `bugs` | `BUG` |
+| `ui` | `UI` |
+| `text` | `TXT` |
+| `animation` | `ANI` |
+| `sprites` | `SPR` |
+| `docs` | `DOC` |
+| `tools` | `TLS` |
+| `release` | `REL` |
+
+| Owner teams |
+| --- |
+| `balance` |
+| `player-experience` |
+| `art` |
+| `engineering` |
+| `documentation` |
+| `qa` |

@@ -508,6 +508,23 @@ is judged without them, and the table says so. Exit code 1 means a seat is missi
 What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
 result is of the day it was taken.
 
+## Reference pages
+
+The six pages in `docs/ops/reference/` are written by `python3 agents/orchestrator/reference.py` from the files
+that hold the facts, and are not edited by hand. After a change of `agents/tickets/ticket.py`,
+`agents/config/models.yaml`, a role file's header in `.claude/agents/`, `agents/config/test-routing.yaml`,
+`agents/config/resources.yaml`, the usage lines or options of a script in `agents/orchestrator/`, of
+`tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` or `agents/teams/worktree.sh`, or of
+`agents/results/audit-dec30/risks.md`, and after merging a branch that changed one: run it and commit the pages
+with the change. `python3 agents/orchestrator/reference.py --check` writes nothing and names each page that
+differs or is missing; the orchestrator's tests run it too (`test_reference.py`). When the script says that a
+function has changed, read that function, put right the sentence about it in the script if it is no longer true,
+and set the constant the line names to the new fingerprint, in the same commit. It ends without writing a page
+where a source has a form it does not read (a table of the ticket tool changed after its assignment, an option
+whose name is not a plain text, a range of tickets it cannot read). A hand edit of a page, and a change to
+`risks.md`, to the three `tests/*_check.py` scripts or to `worktree.sh`, is not yet found by the push that makes
+it: the routing table does not ask for the orchestrator's tests there (TLS-120).
+
 ## Tickets
 
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,

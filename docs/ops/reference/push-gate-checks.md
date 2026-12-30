@@ -1,0 +1,76 @@
+# The push gate's checks
+
+This page is written by `agents/orchestrator/reference.py` from `agents/config/test-routing.yaml` and is not edited by hand: change the source, then run `python3 agents/orchestrator/reference.py`.
+
+The live state: `python3 agents/orchestrator/pre_push.py --list`.
+
+| Setting | Value |
+| --- | --- |
+| As of | 2026-12-30 |
+| Tiers, in the order they run | `quick`, `build`, `play` |
+| Run for every change | `docs`, `evidence`, `tickets` |
+| Second parties | `owner`, `code-reviewer`, `qa-release` |
+| `master` takes pushes | yes |
+
+## Checks
+
+| Check | Tier | Kind of job | Command | Needs the ROM | Parts |
+| --- | --- | --- | --- | --- | --- |
+| `docs` | quick | `script-check` | `python3 tests/docs_check.py` | no | - |
+| `evidence` | quick | `script-check` | `python3 tests/evidence_check.py` | no | - |
+| `tickets` | quick | `script-check` | `python3 agents/tickets/ticket.py check` | no | - |
+| `config` | quick | `script-check` | `python3 agents/orchestrator/check_config.py` | no | - |
+| `orchestrator-tests` | quick | `script-check` | `python3 -m unittest discover -s agents/orchestrator/tests` | no | - |
+| `tools` | quick | `script-check` | `python3 tests/tools_check.py` | no | - |
+| `sets` | quick | `script-check` | `python3 agents/sim/check_sets.py` | no | - |
+| `sim-tests` | quick | `script-check` | `python3 -m unittest discover -s agents/sim/tests` | no | - |
+| `calibration-tests` | quick | `script-check` | `python3 -m unittest discover -s agents/sim/calibration/tests` | no | - |
+| `calibration-check` | quick | `script-check` | `python3 agents/sim/calibration/check.py` | no | - |
+| `build` | build | `build` | `make -j4` | no | - |
+| `unit-tests` | build | `unit-tests` | `make check -j4` | no | - |
+| `palettes` | build | `script-check` | `python3 app/dev_scripts/monotype_rich_palettes.py --check` | yes | - |
+| `smoke` | play | `smoke` | `uv run tests/play/smoke.py -j 4` | yes | - |
+| `server` | play | `play-checks` | `uv run tests/play/check_server.py` | yes | - |
+| `play-tools` | play | `play-checks` | `uv run tests/play/check_play.py` | yes | - |
+| `harness` | play | `story-check` | `uv run tests/play/check_harness.py` | yes | - |
+| `double-ko` | play | `story-check` | `uv run tests/play/check_double_ko.py` | yes | - |
+| `story` | play | `story-check` | `uv run tests/play/story_check.py -j 4` | yes | BUG, DARK, DRAGON, ELECTRIC, FAIRY, FIGHTING, FIRE, FLYING, GHOST, GRASS, GROUND, ICE, NORMAL, POISON, PSYCHIC, ROCK, STEEL, WATER |
+
+## Which paths ask for which check
+
+A changed path that no rule names gets every check.
+
+| Paths | Except | Checks | Why |
+| --- | --- | --- | --- |
+| `app/**`, `Makefile` | `app/**/*.md` | `unit-tests`, `smoke` | what the game is built from |
+| `app/data/**`, `app/src/monotype/**`, `app/include/monotype*`, `app/dev_scripts/**` | - | `story` | dialogue, scenes and map scripts, and the scripts that write them |
+| `app/src/battle*`, `app/src/monotype/**`, `app/data/battle_*`, `app/include/battle*` | - | `double-ko` | the battle's turns, its menus and the knock-out animations |
+| `app/src/data/**`, `app/src/monotype/data/**`, `app/include/constants/**`, `app/include/config/**` | - | `sets` | teams, moves, stats and levels |
+| `app/graphics/**`, `app/dev_scripts/monotype_rich_palettes.py`, `app/src/data/graphics/**`, `app/src/data/pokemon_graphics/**` | - | `palettes` | the Pokémon's colours, pictures and palettes |
+| `agents/mcp/**` | - | `play-tools`, `server`, `tools`, `smoke` | the emulator server and the players' tools |
+| `agents/mcp/harness.lua` | - | `harness` | the script inside the emulator |
+| `agents/players/**`, `agents/teams/**`, `agents/sim/check_sets.py`, `tests/tools_check.py`, `tests/docs_check.py`, `tests/evidence_check.py`, `tests/play/screens.py`, `tests/play/lag_survey.py`, `tests/play/anim_sheet.py`, `tests/play/story_check.py` | - | `tools` | tools that have their tests in tests/tools_check.py |
+| `.claude/**`, `agents/config/**`, `agents/orchestrator/**`, `agents/tickets/**`, `agents/teams/README.md`, `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `.githooks/**` | - | `config`, `orchestrator-tests` | roles, seats, settings, tickets and the orchestrator's scripts |
+| `agents/sim/**` | - | `sim-tests`, `sets`, `tools`, `calibration-tests`, `calibration-check` | the simulator and the scripts that read its results |
+| `agents/results/calibration*/**`, `agents/results/sim_*` | - | `calibration-check` | the committed calibration reports and the fights they are made from |
+| `tests/unit/**` | - | `unit-tests` | the tests inside the game |
+| `tests/play/smoke.py` | - | `smoke` | the check itself |
+| `tests/play/story_check.py` | - | `story` | the check itself |
+| `tests/play/check_play.py` | - | `play-tools` | the check itself |
+| `tests/play/check_server.py` | - | `server` | the check itself |
+| `tests/play/check_harness.py` | - | `harness` | the check itself |
+| `tests/play/check_double_ko.py` | - | `double-ko` | the check itself |
+| `docs/**`, `**/*.md`, `*.md`, `agents/results/**`, `agents/saved_runs/**`, `.gitignore`, `.gitattributes` | - | only those of every change | documents and stored results: the checks run for every change read them |
+| `.github/**` | - | only those of every change | the workflow runs on GitHub's machines; no check here can run it, so a change to it is proven only by a run there |
+| `showcase/**` | - | only those of every change | the showcase's page has no check of its own; it is looked at before it is updated |
+
+## Guards
+
+A push that changes a guarded file needs a second party's word.
+
+| Guard | Paths | Why |
+| --- | --- | --- |
+| `gate` | `agents/orchestrator/pre_push.py`, `agents/orchestrator/conf.py`, `agents/orchestrator/locks.py`, `.githooks/**`, `agents/config/test-routing.yaml` | the gate, its hook and this table: they say what a push is asked |
+| `check-scripts` | `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py`, `agents/tickets/ticket.py`, `agents/orchestrator/check_config.py`, `agents/sim/check_sets.py`, `agents/sim/calibration/check.py`, `app/dev_scripts/monotype_rich_palettes.py`, `tests/play/smoke.py`, `tests/play/check_server.py`, `tests/play/check_play.py`, `tests/play/check_harness.py`, `tests/play/check_double_ko.py`, `tests/play/story_check.py` | the scripts the checks run: one can be made to pass what it should refuse |
+| `test-folders` | `agents/orchestrator/tests/**`, `agents/sim/tests/**`, `agents/sim/calibration/tests/**` | the tests that three checks discover: a test taken out or weakened still leaves a pass |
+| `unit-tests` | `tests/unit/**` | the tests inside the game, which the check unit-tests runs |
