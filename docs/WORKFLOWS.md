@@ -96,7 +96,9 @@ same merge commit. The orchestrator does one of two things:
   hand, then runs `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`;
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
 
-A retry through the queue on a check machine means a new merge commit and every check again.
+The queue stops a failed part at its first `failed` event ("stopped, a ticket is asked for") and does not offer it
+again: the next `scheduler.py plan` prints one `TICKET:` line for it, and no `START`. To have it run on a check
+machine after all takes a new plan with new jobs, a new merge commit and every check again.
 
 This order is tested with made-up repositories only, and without the second try; no real machine has run it yet
 (Dec 30).

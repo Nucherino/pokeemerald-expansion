@@ -679,6 +679,18 @@ class TheRecordFreesTheSlot(unittest.TestCase):
             self.assertIsNone(json.loads(queue.read_text())["jobs"][0]["slot"])
 
 
+class GatePart(unittest.TestCase):
+    def test_a_failed_part_is_stopped_and_gets_no_slot_again(self) -> None:
+        """A second try could not count: the merge commit that is checked does not hold the event that would allow it."""
+        queue = queue_of(approved(), job("part", "gate-part"))
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["START 1 part"])
+        queue.event("started", "part", NOW)
+        self.assertEqual(queue.event("failed", "part", "2027-01-05T10:20:00Z", reason="failed", session_ended=True), "failed (failed), try 1: stopped, a ticket is asked for")
+        self.assertEqual(short(queue.plan("2027-01-05T10:21:00Z", record=True)), ["TICKET part"])
+        self.assertEqual((queue.job("part")["state"], queue.job("part")["slot"]), ("stopped", None))
+        self.assertEqual(queue.plan("2027-01-05T10:22:00Z", record=True), [])
+
+
 class CommandLine(unittest.TestCase):
     def setUp(self) -> None:
         folder = tempfile.TemporaryDirectory()

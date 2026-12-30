@@ -33,8 +33,9 @@ why. With --parts only records of that N are taken; without it all of them must 
 part is copied, a true result; nothing here deletes a file or writes over one that differs. A failed part is not run
 again on a check machine for the same merge commit: the orchestrator takes that one file out by hand (the output
 names it) and runs the part on its own machine (pre_push.py --base BASE --only NAME --part K/N), or fixes the
-candidate: a new commit, a new plan, new jobs. A retry through the queue on a check machine means a new merge commit
-and every check again. Whether the set counts
+candidate: a new commit, a new plan, new jobs. The queue stops a failed part at once and does not offer it again; to
+have it run on a check machine after all takes a new plan with new jobs, a new merge commit and every check again.
+Whether the set counts
 is asked of the gate itself (pre_push.py, `gate`): it judges a commit that no branch holds, made of HEAD and the
 records that lie here now. With --round (after the push: a commit that holds more than check records starts the
 checks anew) it also copies the jobs' own records into the round's folder and prints the queue's events for them,

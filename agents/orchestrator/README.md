@@ -14,7 +14,8 @@ A failed part is not run again on a check machine for the same merge commit. The
   hand, then runs `python3 agents/orchestrator/pre_push.py --base BASE --only NAME --part K/N`;
 - when the failure is a real fault of the candidate, it fixes the candidate: a new commit, a new plan, new jobs.
 
-A retry through the queue on a check machine means a new merge commit and every check again.
+The queue stops a failed part at once and does not offer it again (its kind has `retries: 0`). To have it run on a
+check machine after all takes a new plan with new jobs, a new merge commit and every check again.
 
 | File | What it is for |
 |---|---|

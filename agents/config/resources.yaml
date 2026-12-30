@@ -230,7 +230,10 @@ job_kinds:
     cores: 4
     groups: []
     minutes: 150
-    retries: 1
+    # No second try: the queue gives one only after the `failed` event is on dev, and the merge commit that is checked
+    # does not hold that event, so the try could never count for it. The orchestrator runs the part on its own machine
+    # or fixes the candidate (agents/orchestrator/README.md).
+    retries: 0
     needs_model: false
     commands:
       - start: [python3, agents/orchestrator/pre_push.py, "--base"]

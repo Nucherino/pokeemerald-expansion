@@ -22,7 +22,7 @@ As of 2026-12-30.
 | `research` | `research` | 0 | 1 | - | 60 | 0 | yes | - | - |
 | `build` | `blocking-test` | 0 | 4 | `story`, `sim`, `smoke`, `play-checks`, `players`, `pictures` | 30 | 1 | no | - | `make -j4` |
 | `script-check` | `blocking-test` | 0 | 1 | - | 20 | 1 | no | - | `python3 tests/tools_check.py`; `python3 tests/docs_check.py`; `python3 tests/evidence_check.py`; `python3 agents/orchestrator/check_config.py`; `python3 agents/tickets/ticket.py check`; `python3 agents/sim/check_sets.py`; `python3 agents/sim/calibration/check.py`; `python3 app/dev_scripts/monotype_rich_palettes.py --check`; `python3 -m unittest discover -s agents/orchestrator/tests`; `python3 -m unittest discover -s agents/sim/calibration/tests`; `python3 -m unittest discover -s agents/sim/tests` |
-| `gate-part` | `blocking-test` | 0 | 4 | - | 150 | 1 | no | - | `python3 agents/orchestrator/pre_push.py --base` |
+| `gate-part` | `blocking-test` | 0 | 4 | - | 150 | 0 | no | - | `python3 agents/orchestrator/pre_push.py --base` |
 | `idle-sim` | `idle-simulator` | 4 | 4 | `sim` | 120 | 0 | no | - | `uv run agents/sim/sim.py` |
 
 ## Groups
