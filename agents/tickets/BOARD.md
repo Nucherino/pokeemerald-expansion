@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (8)
+## Implementing (10)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -10,12 +10,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-137](open/TLS-137-a-job-for-players-or-the-simulator-names.md) | tools | engineering | A job for players or the simulator names a commit that dev holds | normal | 1 | small |  | coder-78 |  |
 | [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  | coder-65 |  |
 | [TLS-152](open/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 |  |
+| [DOC-027](open/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 |  |
+| [DOC-028](open/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 |  |
 | [TLS-176](open/TLS-176-the-gate-s-line-about-the-hook-holds-in.md) | tools | engineering | The gate's line about the hook holds in three more cases | low | 2 | small |  | coder-71 |  |
 | [TLS-155](open/TLS-155-the-digest-lists-the-first-hand-answers.md) | tools | player-experience | The digest lists the first-hand answers | low | 1 | small |  | coder-75 |  |
 | [TLS-165](open/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  | coder-79 |  |
 | [TLS-182](open/TLS-182-after-a-withdrawal-the-queue-takes-new-j.md) | tools | engineering | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | low | 1 | small |  | coder-69 |  |
 
-## Approved (29)
+## Approved (27)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -33,8 +35,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-166](open/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  |  |  |
 | [TLS-186](open/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  |  |  |
 | [TLS-188](open/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  |  |  |
-| [DOC-027](open/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  |  |  |
-| [DOC-028](open/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-173](open/TLS-173-the-lock-script-s-message-for-a-damaged.md) | tools | engineering | The lock script's message for a damaged file says what can be checked | low | 2 | small |  |  |  |
 | [TLS-177](open/TLS-177-the-check-machines-script-sorts-the-gate.md) | tools | engineering | The check machines' script sorts the gate's reasons without reading their wording | low | 2 | normal |  |  |  |
