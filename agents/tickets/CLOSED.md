@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (351)
+## Complete (357)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -28,6 +28,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |
 | [TLS-189](archive/TLS-189-the-page-of-the-gate-s-checks-names-a-gu.md) | tools | engineering | The page of the gate's checks names a guarded file that is not there without saying it exists | high | 1 | small |  | coder-80 | code-reviewer |
 | [TLS-200](archive/TLS-200-the-lock-test-s-list-of-a-job-kind-s-set.md) | tools | engineering | The lock test's list of a job kind's settings knows `reads` | high | 1 | small |  | coder-122 | code-reviewer |
+| [TLS-205](archive/TLS-205-the-spending-approval-covers-the-one-kin.md) | tools | engineering | The spending approval covers the one kind of simulator job the owner approved | high | 1 | small | **yes** 2026-12-30 | coder-161 | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [TLS-117](archive/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
@@ -37,6 +38,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-174](archive/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  | coder-118 | code-reviewer |
 | [TLS-175](archive/TLS-175-the-settings-check-reads-a-committed-loc.md) | tools | engineering | The settings check reads a committed local settings file too | normal | 2 | small |  | coder-84 | code-reviewer |
 | [TLS-191](archive/TLS-191-the-guard-over-the-build-files-names-app.md) | tools | engineering | The guard over the build files names `app/makefile` too | normal | 2 | small |  | coder-108 | code-reviewer |
+| [TLS-193](archive/TLS-193-the-settings-check-a-linked-claude-folde.md) | tools | engineering | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way | normal | 2 | normal | **yes** 2026-12-30 | coder-162 | code-reviewer |
+| [TLS-195](archive/TLS-195-the-evidence-check-a-stored-file-on-disk.md) | tools | engineering | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | normal | 2 | small |  | coder-146 | code-reviewer |
 | [TLS-203](archive/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 | code-reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
@@ -78,11 +81,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-152](archive/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 | code-reviewer |
 | [TLS-154](archive/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  | coder-96 | code-reviewer |
 | [TLS-166](archive/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  | coder-104 | code-reviewer |
+| [TLS-172](archive/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** 2026-12-30 | coder-156 | code-reviewer |
 | [TLS-184](archive/TLS-184-a-file-named-like-a-standard-module-cann.md) | tools | engineering | A file named like a standard module cannot stand beside the gate's scripts unnoticed | normal | 1 | small |  | coder-154 | code-reviewer |
 | [TLS-186](archive/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  | coder-103 | code-reviewer |
 | [TLS-188](archive/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  | coder-109 | code-reviewer |
 | [TLS-190](archive/TLS-190-the-queue-gives-no-start-to-a-job-whose.md) | tools | engineering | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | normal | 1 | normal |  | coder-102 | code-reviewer |
 | [TLS-196](archive/TLS-196-the-ticket-check-names-an-archived-ticke.md) | tools | engineering | The ticket check names an archived ticket it cannot read, and goes on | normal | 1 | small |  | coder-110 | code-reviewer |
+| [TLS-199](archive/TLS-199-the-guard-over-the-build-files-names-the.md) | tools | engineering | The guard over the build files names the make files the build includes and runs in other folders | normal | 1 | small |  | coder-166 | code-reviewer |
+| [TLS-206](archive/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  | coder-169 | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
 | [DOC-028](archive/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |

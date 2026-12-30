@@ -3,7 +3,7 @@ id: TLS-172
 team: tools
 owner_team: engineering
 title: QA before a ticket closes: asked for by the tool, or left to the orchestrator
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -40,6 +40,7 @@ Built only after the owner's choice, as the chosen form.
   the change.
 
 ## Decided
+2026-12-30: complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev
 
 
 ## Log
@@ -67,3 +68,6 @@ Built only after the owner's choice, as the chosen form.
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, code-reviewer: verdict accept for commit 9c9934738aff38d82091b58861f2b032e63ea4c6: Merge review of TLS-172 at 9c993473: accept. TLS-193 touched only another paragraph of the teams guide; TLS-172's sentence (item 6) is unchanged and matches move(); test_tickets 75 OK, ticket check 411/0, docs, reference and settings checks clean.
 - 2026-12-30, orchestrator: The line above is the merge reviewer's own (1 agent, 73,775 tokens, for this ticket and TLS-205): a reviewer that built none of it read, at the batch's tip, the one file under this ticket's paths that a later merge changed again (agents/teams/README.md: another paragraph, by the documents of TLS-193).
+- 2026-12-30, qa-release: verdict ready for commit 38e9565384a641d023aa56335a3c2c71c2de5402: QA of TLS-172 at 9b186656: ready; old against new, 12,517 made-up moves: none refused before is allowed now; all 7 new tests fail on the old tool; test_tickets+reference 117 OK, ticket, reference, docs, evidence checks pass; two untrue record sentences (notes), no must-fix.
+- 2026-12-30, orchestrator: The line above is QA's own: one of three QA agents that built and reviewed none of the batch, each in a checkout of its own at 38e95653 (the commit its line names is this ticket's merge, which that tip holds). No must-fix and no should-fix. Three notes. (1) QA showed that a sentence of the orchestrator's on this ticket is untrue: decision (3) of the line of Dec 30 that begins 'The four lines above' says that a path word too long for a file name ends `documents_only()` with a traceback; the tool prints the one-line refusal (File name too long) and the ticket does not close. The sentence was the orchestrator's reading of the builder's report and was not tried; this line corrects it. (2) The follow-up TLS-214 says in its Log that `reference.py` is under the guard `check-scripts`: it is under none (its test is under `test-folders`); corrected by a line on that ticket. (3) Known limits it names again and does not count: setting a ticket's paths to documents while it is in review avoids the rule (the questions' page, point 34); a `ready` counts when the reviewer is the QA seat itself (TLS-217, approved on the owner's answer O41). Closed on QA's word on the audit's branch; not yet on dev.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev

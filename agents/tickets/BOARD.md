@@ -2,17 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (6)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-205](open/TLS-205-the-spending-approval-covers-the-one-kin.md) | tools | engineering | The spending approval covers the one kind of simulator job the owner approved | high | 1 | small | **yes** 2026-12-30 | coder-161 | code-reviewer |
-| [TLS-193](open/TLS-193-the-settings-check-a-linked-claude-folde.md) | tools | engineering | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way | normal | 2 | normal | **yes** 2026-12-30 | coder-162 | code-reviewer |
-| [TLS-195](open/TLS-195-the-evidence-check-a-stored-file-on-disk.md) | tools | engineering | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | normal | 2 | small |  | coder-146 | code-reviewer |
-| [TLS-172](open/TLS-172-qa-before-a-ticket-closes-asked-for-by-t.md) | tools | engineering | QA before a ticket closes: asked for by the tool, or left to the orchestrator | normal | 1 | small | **yes** 2026-12-30 | coder-156 | code-reviewer |
-| [TLS-199](open/TLS-199-the-guard-over-the-build-files-names-the.md) | tools | engineering | The guard over the build files names the make files the build includes and runs in other folders | normal | 1 | small |  | coder-166 | code-reviewer |
-| [TLS-206](open/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  | coder-169 | code-reviewer |
-
 ## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -71,5 +60,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 351, in [CLOSED.md](CLOSED.md)
+- Complete: 357, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

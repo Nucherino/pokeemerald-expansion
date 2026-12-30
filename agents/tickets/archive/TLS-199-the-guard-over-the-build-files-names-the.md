@@ -3,7 +3,7 @@ id: TLS-199
 team: tools
 owner_team: engineering
 title: The guard over the build files names the make files the build includes and runs in other folders
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -52,6 +52,7 @@ does. No check is asked for fewer files and no guard is narrowed.
   check is clean.
 
 ## Decided
+2026-12-30: complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev
 
 
 ## Log
@@ -73,3 +74,6 @@ does. No check is asked for fewer files and no guard is narrowed.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: The tests on the merged state, run by the orchestrator in a checkout of its own at `6323d3d5` (the three merges of 19:15 UTC together; no emulator played, load 1.8): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_sim_jobs test_run_job test_routing test_pre_push test_reference`, 19:15:45 to 19:20:43 UTC: "Ran 323 tests in 297.939s", "OK". Before it, in the main checkout: `reference.py --check` 0 differ, the documents' check clean, the settings check four lines of 0 faults, the ticket check 0 faults, the evidence check 0 changed or missing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 38e9565384a641d023aa56335a3c2c71c2de5402: QA of TLS-199 at 6323d3d5: ready; no path asks for less (33,673 tracked, 85 made-up); 25 make files gain gate-inputs; new tests fail 35 times on the old table; each new pattern's removal fails a test.
+- 2026-12-30, orchestrator: The line above is QA's own: one of three QA agents that built and reviewed none of the batch, each in a checkout of its own at 38e95653 (the commit its line names is this ticket's merge, which that tip holds). No must-fix and no should-fix. No finding on this ticket. Its sentence for the guard `gate` (25 tracked make files gain the guard `gate-inputs`; nothing is loosened) is kept for the landing. Not checked by it: no build ran; the comparison of the old table with the new used today's settings file for both. Closed on QA's word on the audit's branch; not yet on dev.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev

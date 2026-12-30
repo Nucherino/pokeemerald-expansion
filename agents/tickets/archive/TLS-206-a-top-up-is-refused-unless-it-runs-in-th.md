@@ -3,7 +3,7 @@ id: TLS-206
 team: tools
 owner_team: engineering
 title: A top-up is refused unless it runs in the simulator's controlled mode
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -64,6 +64,7 @@ may not have left.
   empty; `python3 tests/evidence_check.py` ends with 0 changed or missing.
 
 ## Decided
+2026-12-30: complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev
 
 
 ## Log
@@ -86,3 +87,6 @@ may not have left.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: The tests on the merged state, run by the orchestrator in a checkout of its own at `6323d3d5` (the three merges of 19:15 UTC together; no emulator played, load 1.8): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_sim_jobs test_run_job test_routing test_pre_push test_reference`, 19:15:45 to 19:20:43 UTC: "Ran 323 tests in 297.939s", "OK". Before it, in the main checkout: `reference.py --check` 0 differ, the documents' check clean, the settings check four lines of 0 faults, the ticket check 0 faults, the evidence check 0 changed or missing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 38e9565384a641d023aa56335a3c2c71c2de5402: QA of TLS-206 at edb1a389: ready; old/new runner in made-up repos: one refusal added (syntax tree), none earlier changed; sim_jobs.py writes only lines that pass it (read); new tests fail on the old runner (15) and on 3 broken forms; docs match.
+- 2026-12-30, orchestrator: The line above is QA's own: one of three QA agents that built and reviewed none of the batch, each in a checkout of its own at 38e95653 (the commit its line names is this ticket's merge, which that tip holds). No must-fix and no should-fix. Its one note: the sentence in docs/WORKFLOWS.md that of a job's own settings the runner checks only the ROM reads loosely beside the new refusal (a job that adds fights must ask for the controlled mode); it goes into a documents follow-up. Its reading of two mode words on one line (the last one decides, as the ticket says) is kept. Closed on QA's word on the audit's branch; not yet on dev.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev

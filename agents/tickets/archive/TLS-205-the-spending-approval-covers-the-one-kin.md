@@ -3,7 +3,7 @@ id: TLS-205
 team: tools
 owner_team: engineering
 title: The spending approval covers the one kind of simulator job the owner approved
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -62,6 +62,7 @@ else of the approval changes, and every simulator job still needs the owner's da
 - `python3 agents/orchestrator/reference.py --check`: 0 differ.
 
 ## Decided
+2026-12-30: complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev
 
 
 ## Log
@@ -91,3 +92,6 @@ else of the approval changes, and every simulator job still needs the owner's da
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, code-reviewer: verdict accept for commit 9c9934738aff38d82091b58861f2b032e63ea4c6: Merge review of TLS-205 at 9c993473: accept. TLS-193 re-ran approvals.md's dated block (19:01 to 20:27 UTC); the sim-share coverage and its rows stand and match; the six commands print as quoted; test_sim_jobs 10 OK, settings check 0 faults x4, docs and reference clean.
 - 2026-12-30, orchestrator: The line above is the merge reviewer's own (1 agent, 73,775 tokens, for this ticket and TLS-172): a reviewer that built none of it read, at the batch's tip, the one file under this ticket's paths that a later merge changed again (docs/ops/reference/approvals.md: three lines, by the documents of TLS-193). Its one note: the dated sentence and the quoted line of the settings check that this ticket wrote were replaced by TLS-193's re-run of the same block at 20:27 UTC; nothing to fix.
+- 2026-12-30, qa-release: verdict ready for commit 38e9565384a641d023aa56335a3c2c71c2de5402: QA of TLS-205 at 16d7b2d7: ready; old/new made-up queues: sim-share gets a slot only with a dated yes until Dec 31 19:00 UTC, players, idle-sim, a 6th job held; only covers.kinds and owner_words differ; tests and documents hold (186 tests here OK).
+- 2026-12-30, orchestrator: The line above is QA's own: one of three QA agents that built and reviewed none of the batch, each in a checkout of its own at 38e95653 (the commit its line names is this ticket's merge, which that tip holds). No must-fix and no should-fix. Its note on this ticket: the handoff's entry of 19:09 UTC still listed this ticket as accepted and not merged; the handoff is the orchestrator's and is brought up to date before the fourth landing. Its sentences for the guards `gate-inputs`, `approvals` and `test-folders` name the loosening this ticket is (the spending approval covers the kind `sim-share` until Dec 31 19:00 UTC, by the owner's answer O32) and are kept for the landing's second-party word. Not checked by it: no pool machine ran; whether the owner said the recorded words cannot be read from the repository (they are in the session's own record, ledger row O32). Closed on QA's word on the audit's branch; not yet on dev.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev

@@ -3,7 +3,7 @@ id: TLS-193
 team: tools
 owner_team: engineering
 title: The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -50,6 +50,7 @@ the four ways above.
 - The existing tests of `test_check_config.py` pass unchanged.
 
 ## Decided
+2026-12-30: complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev
 
 
 ## Log
@@ -76,3 +77,6 @@ the four ways above.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: Tests on the merged state, in a checkout of its own at d67b2c95 (20:33:27 to 20:34:02 UTC): `python3 -m unittest test_check_config test_routing`: 'Ran 104 tests in 35.606s', OK; `python3 agents/orchestrator/check_config.py`: 0 faults on each of its four lines; before them in the main checkout: reference.py --check 0 differ, the documents' check 83 documents 0/0, the ticket check 411 tickets 0 faults, the evidence check 0 changed or missing.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 38e9565384a641d023aa56335a3c2c71c2de5402: QA of TLS-193 at d67b2c95: ready; older faults still named with and without PyYAML; new ones hold on own inputs; RoleKeys fails 23 times on the old script; 0 faults on the repository; notes only.
+- 2026-12-30, orchestrator: The line above is QA's own: one of three QA agents that built and reviewed none of the batch, each in a checkout of its own at 38e95653 (the commit its line names is this ticket's merge, which that tip holds). No must-fix and no should-fix. Three notes: (1) the commands document's row says that YAML's reader can read each head, and a command's or skill's head without a closing `---` is not given to that reader: into a documents follow-up; (2) a binary tag written with a percent escape (`!!%62inary`) is not matched by the check: a contrived spelling, filed as a low follow-up; (3) a push that adds only a link named like a settings folder is not asked the settings check: TLS-220, filed at 20:46 UTC after QA's commit, waits for the owner (the questions' page, point 46). Its sentences for the guards `check-scripts` and `test-folders` are kept for the landing. Closed on QA's word on the audit's branch; not yet on dev.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev

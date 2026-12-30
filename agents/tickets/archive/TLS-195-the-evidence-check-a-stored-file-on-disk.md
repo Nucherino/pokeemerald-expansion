@@ -3,7 +3,7 @@ id: TLS-195
 team: tools
 owner_team: engineering
 title: The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -52,6 +52,7 @@ check with one line that names the file, not with a traceback.
 - `python3 tests/tools_check.py` passes; `python3 tests/evidence_check.py` says 0 changed or missing.
 
 ## Decided
+2026-12-30: complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev
 
 
 ## Log
@@ -71,3 +72,6 @@ check with one line that names the file, not with a traceback.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: Tests on the merged state, in a checkout of its own at 03882150 (20:25:11 to 20:25:56 UTC): `python3 tests/tools_check.py`: 'Ran 144 tests in 44.888s', OK (skipped=4); `python3 tests/evidence_check.py`: 0 changed or missing; before them in the main checkout: reference.py --check 0 differ, the documents' check 83 documents 0/0, the ticket check 0 faults.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit 38e9565384a641d023aa56335a3c2c71c2de5402: QA of TLS-195 at 03882150: ready; unreadable stored file, ticket or folder: one line, exit 3 (was traceback, 1); other states print the same lines; no new exit 0; new tests fail on the old script; tools_check 144 OK (4 skipped), Evidence 49 OK with rights dropped; no must-fix.
+- 2026-12-30, orchestrator: The line above is QA's own: one of three QA agents that built and reviewed none of the batch, each in a checkout of its own at 38e95653 (the commit its line names is this ticket's merge, which that tip holds). No must-fix and no should-fix. One note, about records and not about the change: the message of the merge commit 03882150 and the claim given to QA say more than the change in two places. A folder of refs that the check may not read already ended the old script with the same one line and exit code 3, so that is no change; and a named pipe among the stored files does not make the check wait (it is reported as missing, exit code 1): the pipes that make it wait are those in `.git`, as the tests' guide says. The commit's message stays as it is (history is not rewritten) and this line corrects it; the slip is the orchestrator's and is counted in the ledger. QA's housekeeping: its own tries left 18 git processes waiting on made-up pipes for a few minutes; it stopped them by process id. Closed on QA's word on the audit's branch; not yet on dev.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at 38e95653, no must-fix; reviewer's accept counts for the same files; closed on the audit's branch, not yet on dev
