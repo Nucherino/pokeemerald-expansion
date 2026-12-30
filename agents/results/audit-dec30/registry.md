@@ -99,7 +99,7 @@ that is built and accepted by its reviewer but not merged, at REVIEWED. Until 08
 QA_ACCEPTED for the tickets that were closed while others were approved and not built: a reviewer of this file
 found that, and the rows below keep to the rule.
 
-| team_id | State (Dec 30, 12:40 UTC; written from the tickets by a script) | Evidence | What moves it on |
+| team_id | State (Dec 30, 12:33 UTC; written from the tickets by a script) | Evidence | What moves it on |
 |---|---|---|---|
 | S-COST | BASELINED: 3 closed (TLS-117, TLS-126, TLS-168); 1 with a builder or in a fix round (TLS-178) | TLS-117 and TLS-126 closed. The count takes a message twice when its agent was asked again: 137 messages, 3.47M of 73.61M at 07:20 (`audit/groups.json`, confirmed by a count of the orchestrator's own). TLS-168 (merged as `dfb0de66`, closed after QA at 09:43): each message is counted once and the total's line says how many repeats were left out; on the session's own folder it leaves out 162 repeated messages in 17 files | TLS-178 approved and not built (it waits for TLS-170, which is with its builder: the same script's neighbour); the second landing brings TLS-168 to `dev` |
 | S-EVIDENCE, S-TOOLS | BASELINED: 4 closed (TLS-108, TLS-110, TLS-125, TLS-165); 1 with a builder or in a fix round (TLS-183); 2 approved and not built (TLS-161, TLS-162) | TLS-108, TLS-110 and TLS-125 closed | TLS-161, TLS-162, TLS-165 approved; the final evidence |

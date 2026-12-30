@@ -209,7 +209,7 @@ open). Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose f
 (the reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow test's two
 readers still differ on two shapes), DOC-028 (three sentences about the settings check that are not exact),
 TLS-188 (two places the settings check does not look) and TLS-189 (a reference page names a guarded file that
-is not there, which would make the documents check fail when TLS-141 lands). At 12:35: TLS-190 (the queue
+is not there, which would make the documents check fail when TLS-141 lands). At 12:33: TLS-190 (the queue
 gives no slot to a players or simulator job whose commit `dev` does not hold; today only the machine refuses,
 after its session is paid for) and DOC-029 (one sentence of the reviewer's role file). Of the fifteen, four are
 built and closed (DOC-023, TLS-182, DOC-027, DOC-028), one is accepted by its reviewer (TLS-189), three are
