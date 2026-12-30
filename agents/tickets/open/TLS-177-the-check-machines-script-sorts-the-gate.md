@@ -1,0 +1,62 @@
+---
+id: TLS-177
+team: tools
+owner_team: engineering
+title: The check machines' script sorts the gate's reasons without reading their wording
+status: proposed
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the builds and reviews of three tool fixes (TLS-145, TLS-168, TLS-169)
+evidence: the build and the review of TLS-169 (its Log, Dec 30, commit 06c646f0): the third line of its "Accepted when" (a collected record whose reason has another wording is still sorted right) is not met, because `gate` of `pre_push.py` gives its reasons as texts only and `gate_parts.py` (`judged`, `cannot_count`) sorts them by their wording; the builder's test `test_collect_sorts_the_gates_reasons_by_the_wording_pre_push_has` holds the two files together and fails when one of five wordings changes. From the same review's notes: when a part's newest record cannot count, `collect` leaves it out, copies the older passing one, and ends with "the gate counts what is here" beside exit code 1; a record under the plain name that a fresh machine publishes after a `run-2` of the same part ranks below that older `run-2`
+depends_on: TLS-169
+paths: agents/orchestrator/pre_push.py, agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/reference.py, agents/orchestrator/README.md, docs/WORKFLOWS.md, docs/ops/reference/push-gate-checks.md, docs/ops/reference/commands.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_pre_push.py agents/orchestrator/tests/test_gate_parts.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+`gate_parts.py collect` asks the push gate about each record and sorts the gate's answers: which are against
+the part it was asked about, which are a result (the part failed) and which mean that the record can never
+count (another commit, another ROM, another share). The gate answers in sentences, so the sorting reads the
+sentences. TLS-169 was to end that and could not: the gate's script was outside its paths, and it is a guarded
+file. A test now fails when the sentences change, so the two cannot drift apart unseen; the sorting itself still
+depends on wording.
+
+Two smaller points of the same function, from the same review: its last line can read as a clean result while a
+record was left out, and the order of a plain-named record published after a numbered one.
+
+## Expected outcome
+`collect` sorts the gate's answers by what the gate says they are, not by how the sentence is written, and its
+last line never reads as a clean result when a record was left out.
+
+## Proposed change
+- `gate` of `pre_push.py` gives each problem with what it is, beside its text: the check, the part (or none) and
+  a short kind (failed, another ROM, another commit, a guard, not run, and so on). Every caller that reads the
+  texts today keeps working without a change (the builder of TLS-169 proposed a text that carries the three as
+  attributes).
+- `gate_parts.py` (`judged`, `cannot_count`) sorts by those, and the wording test becomes a test of the kinds.
+- `collect`'s last line names a record that was left out because it cannot count.
+- The fingerprint of `gate` in `agents/orchestrator/reference.py` and the generated pages are written again by
+  the script.
+- This changes the gate's script: the push that carries it needs the guard `gate` approved by a second party
+  (`pre_push.py --approve gate`), after a reader has gone through the diff for anything that loosens the gate.
+
+## Accepted when
+- New tests, each failing without the change: a made-up problem whose sentence is reworded is still sorted
+  right by `collect`; a newest record that cannot count beside an older passing one gives a last line that names
+  it, and exit code 1.
+- Nothing the gate refuses today is let through: the existing tests of `test_pre_push.py` pass unchanged, and a
+  reviewer reads the diff of `gate` line by line against that.
+- `python3 agents/orchestrator/reference.py --check`: 0 differ.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-o.md.

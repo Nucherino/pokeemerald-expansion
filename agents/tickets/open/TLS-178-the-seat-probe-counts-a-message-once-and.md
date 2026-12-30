@@ -1,0 +1,48 @@
+---
+id: TLS-178
+team: tools
+owner_team: engineering
+title: The seat probe counts a message once, and the cost script's opening text says what a row is
+status: proposed
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the builds and reviews of three tool fixes (TLS-145, TLS-168, TLS-169)
+evidence: the review of TLS-168 (its Log, Dec 30, commit 76125cd9): `agents/orchestrator/seat_probe.py` adds `agent_cost.read_messages(path)["weighted"]` for each transcript of a seat (`entry_of`), so a seat whose agent was asked again would have the messages both transcripts hold counted twice; the first lines of `agent_cost.py` still say that every `agent-ID.jsonl` "is one agent", while an agent that is asked again has two; a row that lost its repeated messages still lists their models. A reader of the audit's records (DOC-008's Log, Dec 30): the same first lines, in the passage "Not read means", do not name three of the forms that the code leaves unread (a dash with spaces, `~`, a long dash). In the stored probe result of Dec 30 each seat was started once, so no stored number is wrong
+depends_on: TLS-168
+paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py, agents/orchestrator/agent_cost.py, agents/orchestrator/tests/test_agent_cost.py, docs/ops/reference/commands.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_seat_probe.py agents/orchestrator/tests/test_agent_cost.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+TLS-168 made `agent_cost.py` count each message once across all transcripts. The seat probe adds a seat's cost
+on its own, one transcript after the other, and still counts a shared message twice. It only shows when a seat
+has two transcripts, which the probe treats as a fault of that seat anyway, so the number is wrong only in a
+result that already says "not passed". Three sentences of the cost script's opening text are behind its code.
+
+## Expected outcome
+A seat's cost is counted the way the whole count is, and the cost script's opening text says what its rows are.
+
+## Proposed change
+- `seat_probe.py` counts a seat's transcripts with the function that leaves repeated messages out.
+- `agent_cost.py`'s opening text: a file is one transcript, not one agent; the `agents` column of `--by-ticket`
+  counts transcripts; the passage "Not read means" names every form the code leaves unread; a row's model column
+  may name a model whose messages were all counted in another row.
+- The generated page of commands is written again by its script if the opening text feeds it.
+
+## Accepted when
+- A new test, failing without the change: a seat with two transcripts that share messages has them counted once.
+- The opening text is true of the code, read by a reviewer line by line.
+- The existing tests of both files pass unchanged.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-o.md.

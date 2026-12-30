@@ -1,0 +1,47 @@
+---
+id: TLS-179
+team: tools
+owner_team: engineering
+title: The ticket tool refuses a yes that would leave a ticket stuck
+status: proposed
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, the audit of Dec 30: follow-ups from the builds and reviews of three tool fixes (TLS-145, TLS-168, TLS-169)
+evidence: the review of TLS-145 (its Log, Dec 30, commit a325aff9): since that change `section` is refused under a recorded yes, so a yes recorded on a proposed ticket that has no "Accepted when" can no longer be approved (the move to approved asks for that section) and can no longer be given the section: it must be rejected, reopened and asked again. No open ticket is in that state. The builder of TLS-145 (same Log): the refusal of a builder's or a reviewer's name in `set_field` lists letters, digits, spaces, dots and dashes, and not the underscore that the name may hold since TLS-145; `set_field` is one of the functions whose fingerprint `agents/orchestrator/reference.py` holds
+depends_on: TLS-145
+paths: agents/tickets/ticket.py, agents/tickets/README.md, agents/orchestrator/tests/test_tickets.py, agents/orchestrator/reference.py, docs/ops/reference/ticket-states.md, docs/ops/reference/commands.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+Two small faults that TLS-145 left, both found by its builder or its reviewer. A yes can be recorded on a ticket
+that then cannot move: the owner's words are on it, and the only way on is to reject it and ask again. And one
+refusal of the tool lists the characters of a name without the underscore it accepts.
+
+## Expected outcome
+The tool never records a yes that it will not be able to act on, and its refusals say what it accepts.
+
+## Proposed change
+- `yes` is refused on a ticket that has no "Accepted when", with the words that say how to add it first.
+- The refusal of a name in `set_field` names the underscore.
+- The fingerprint of `set_field` in `agents/orchestrator/reference.py` and the generated pages are written again
+  by the script.
+
+## Accepted when
+- New tests, each failing without the change: `yes` on a proposed ticket without "Accepted when" is refused and
+  the ticket's file is byte for byte as before; the refusal of a name names the underscore.
+- `python3 agents/tickets/ticket.py check`: 0 faults on the repository's tickets.
+- `python3 agents/orchestrator/reference.py --check`: 0 differ.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-o.md.
