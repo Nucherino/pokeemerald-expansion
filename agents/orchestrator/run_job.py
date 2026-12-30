@@ -35,7 +35,10 @@ Nothing runs (exit 3, one line that says why) unless all of this holds:
 - this try of the job has no record here yet;
 - each file that its `builds_on` names (a top-up's earlier results) is here, is no link and is reached through none, has
   the sha1 the job names (of the file as stored, packed or not), is the commit's, is unpacked where it is packed (.gz)
-  and has the first one's header line; and its --out file, if an earlier try left one, begins with their rows;
+  and has the first one's header line; beside it lies the simulator's settings file (the same name, ending .json),
+  held by the job's commit in the same way, readable, of the job's ROM and agreeing with the other named ones in what
+  sim.py compares (SETTINGS); and what an earlier try left under the job's --out and its settings file begins with
+  these;
 - no run of the job is already under way on this machine. Such a second run writes nothing in the job's folder.
 
 Replace refs (`git replace`) are ignored by this script's own git calls. Not held: a checkout whose remote, refs,
@@ -44,9 +47,18 @@ this script, since the machine runs the copy of the job's commit.
 
 A top-up (`builds_on`) finds its earlier rows where its command writes: before the start they are written under the
 name of its --out, in the job's own folder, the header once and then the rows of each file in the order named, so that
-sim.py does not fight again what they hold. The named files are only read. A file that an earlier try left under that
-name and that begins with these rows is kept, so a retry has each row once and keeps what that try fought. The record
-has the job's `builds_on`: a file with such a record holds rows of earlier runs.
+sim.py does not fight again what they hold, and beside them the first file's settings file, under the name sim.py
+gives the job's own. A packed result's settings file has the name the plain one's had (sim.py writes no packed file).
+The named files are only read. What an earlier try left under these two names is kept when it begins with these rows
+and these runs, so a retry has each row once and keeps what that try fought. The record has the job's `builds_on`: a
+file with such a record holds rows of earlier runs. A row that two named files both hold is written twice: to tell
+that two rows are one fight takes the simulator's key, and its readers count such a fight once.
+
+In controlled mode sim.py compares the job's own settings with the copied file's and stops the job where they differ,
+before it fights: the job has then started and ends as failed. In played mode sim.py compares nothing. Of the job's
+own settings only the ROM is held here, so a played-mode job that asks for another skill, seed, levels file or other
+settings than the rows were fought under does run; a later try of it is refused, for the run sim.py has added to the
+settings file.
 
 Then the command runs through locks.py (the kind's locks, its limit on waiting and on running). A job whose command
 leaves programs running (the players: `detached` in its kind) lasts until those have ended; it is not recorded as
@@ -99,6 +111,11 @@ STILL_RUNNING_SECONDS = 60
 FETCH_AGAIN_SECONDS = 2  # a fetch that failed (another git may have been writing the ref) is tried once more, after this
 LIMITS = ("minutes", "emulators", "groups", "retries", "detached")  # what of a job's kind must be `dev`'s on a slot
 REFUSED = 3
+# What sim.py hashes into a run's `config`, and `config` is all it compares before it goes on with a result
+# (agents/sim/sim.py: settings_of() makes them, save_run() stops a controlled run under another one). Not imported: it
+# loads the emulators' helpers. test_run_job.py reads its text and fails when its settings are others than these.
+SETTINGS = ("mode", "seed", "skill", "healed", "teams", "replay", "after_loss", "levels", "levers", "rom", "save", "shapes",
+            "emulator", "scripts")
 STATES = {0: "done", locks.LOCK_TIMEOUT: "lock-timeout", locks.TIMED_OUT: "timed-out"}
 
 
@@ -282,25 +299,51 @@ def linked(path: Path) -> bool:
     return any(part.is_symlink() for part in (path, *path.parents) if part != REPO and part.is_relative_to(REPO))
 
 
-def earlier_rows(job: dict) -> bytes | None:
-    """The header line and the rows of the files a top-up builds on, in the order named; None for a job without
-    `builds_on`; No when one of them is not as it must be. The files are only read, and nothing is written."""
+def held_file(job: dict, name: str, this: str, sha1: str = "") -> bytes:
+    """The bytes of a file a top-up builds on: No, unless it is a plain file here, no link and reached through none, has
+    `sha1` where one is given, and is as the job's commit has it. `this` begins the line that says so."""
+    path = REPO / name
+    if linked(path):
+        raise No(f"{this} is a link or is reached through one")
+    if not path.is_file():
+        raise No(f"{this} is not here as a file")
+    data = path.read_bytes()
+    found = hashlib.sha1(data).hexdigest()
+    if sha1 and found != sha1:
+        raise No(f"it builds on {name}, whose sha1 (of the file as stored, packed or not) is {found[:10]} here and not the {sha1[:10]} the job names")
+    if git("ls-files", "--error-unmatch", "--", name).returncode or git("diff", "--quiet", job["commit"], "--", name).returncode:
+        raise No(f"{this} is not here as the job's commit {job['commit'][:10]} has it")
+    not_hidden(name)
+    return data
+
+
+def runs_of(data: bytes, this: str) -> list[dict]:
+    """The runs of a settings file as sim.py writes it; No for one that cannot be read as that."""
+    try:
+        runs = json.loads(data)["runs"]
+        assert isinstance(runs, list) and runs
+        assert all(isinstance(run["settings"], dict) and isinstance(run["config"], str) and isinstance(run["run"], str) for run in runs)
+    except (ValueError, KeyError, TypeError, AssertionError, RecursionError):
+        raise No(f"{this} cannot be read as the simulator's settings file") from None
+    return runs
+
+
+def other_settings(run: dict, first: dict) -> str:
+    """What sim.py compares and `run` has other than `first`, by name; '' when they agree."""
+    differ = [f"`{key}`" for key in SETTINGS if run["settings"].get(key) != first["settings"].get(key)]
+    return ", ".join(differ) or ("`config`" if run["config"] != first["config"] else "")
+
+
+def earlier_rows(job: dict) -> tuple[bytes, bytes] | None:
+    """What a top-up builds on: the header line and the rows of its files in the order named, and the first one's settings
+    file; None for a job without `builds_on`; No when one of them is not as it must be. The files are only read, and
+    nothing is written."""
     if "builds_on" not in job:
         return None
-    text, header = b"", None
+    text, header, settings, first_run, first_named = b"", None, b"", None, ""
     for name, sha1 in job["builds_on"]:
-        path, this = REPO / name, f"it builds on {name}, which"
-        if linked(path):
-            raise No(f"{this} is a link or is reached through one")
-        if not path.is_file():
-            raise No(f"{this} is not here as a file")
-        data = path.read_bytes()
-        found = hashlib.sha1(data).hexdigest()
-        if found != sha1:
-            raise No(f"it builds on {name}, whose sha1 (of the file as stored, packed or not) is {found[:10]} here and not the {sha1[:10]} the job names")
-        if git("ls-files", "--error-unmatch", "--", name).returncode or git("diff", "--quiet", job["commit"], "--", name).returncode:
-            raise No(f"{this} is not here as the job's commit {job['commit'][:10]} has it")
-        not_hidden(name)
+        this = f"it builds on {name}, which"
+        data = held_file(job, name, this, sha1)
         if name.endswith(".gz"):
             try:
                 data = gzip.decompress(data)
@@ -314,29 +357,55 @@ def earlier_rows(job: dict) -> bytes | None:
         elif first.rstrip(b"\r") != header:
             raise No(f"it builds on {name}, whose columns are not those of the first file it names: one file cannot hold both")
         text += rows if not rows or rows.endswith(b"\n") else rows + b"\r\n"  # the next row must not join the last one
-    return text
+
+        beside = re.sub(r"[.]csv([.]gz)?$", ".json", name)
+        its = f"it builds on {name}, whose settings file {beside}"
+        stored = held_file(job, beside, its)
+        for run in runs_of(stored, its):
+            if (rom := run["settings"].get("rom")) != job["rom_sha1"]:
+                raise No(f"{its} has the `rom` {str(rom)[:10]!r} and the job's ROM is {job['rom_sha1'][:10]}: rows of another game are not topped up")
+            if first_run is None:
+                settings, first_run, first_named = stored, run, beside
+            elif differ := other_settings(run, first_run):
+                raise No(f"{its} has a run with another {differ} than the first run of {first_named}: one file holds one setting")
+    return text, settings
 
 
-def put_earlier(job: dict, rows: bytes | None) -> None:
-    """Writes earlier_rows() under the name of the command's --out, in the job's own folder, before the start. A file
-    there that begins with them is an earlier try's and is kept; any other, or a link, is No and is left as it is."""
-    if rows is None:
+def put_earlier(job: dict, earlier: tuple[bytes, bytes] | None) -> None:
+    """Writes earlier_rows() before the start: the rows under the name of the command's --out, in the job's own folder,
+    and the settings file beside them, where sim.py looks for it. What an earlier try left there and begins with them is
+    kept; anything else, or a link, is No, and then neither is written and what is there is left as it is."""
+    if earlier is None:
         return
+    rows, settings = earlier
     command = job["command"]
     out = REPO / command[max(place for place, word in enumerate(command[:-1]) if word == "--out") + 1]  # sim.py takes the last one
+    beside = Path(os.path.splitext(out)[0] + ".json")  # sim.py's own name for it
     name = out.relative_to(REPO)
     if linked(out):
         raise No(f"its --out {name} is a link or is reached through one, so the rows it builds on are not written there")
-    if out.exists():
-        if out.is_file() and out.read_bytes().startswith(rows):
-            return
+    if out.exists() and not (out.is_file() and out.read_bytes().startswith(rows)):
         raise No(f"its --out {name} is there already and does not begin with the rows it builds on: it is left as it is")
+    if linked(beside):
+        raise No(f"the settings file {beside.relative_to(REPO)} of its --out is a link or is reached through one")
+    if beside.exists():
+        this = f"the settings file {beside.relative_to(REPO)} of its --out is there already and"
+        if not beside.is_file():
+            raise No(f"{this} is not a file: it is left as it is")
+        left, named = runs_of(beside.read_bytes(), this), runs_of(settings, this)
+        if left[:len(named)] != named:
+            raise No(f"{this} does not begin with the runs of the one it builds on: it is left as it is")
+        for run in left[len(named):]:  # sim.py adds the runs of each try
+            if differ := other_settings(run, named[0]):
+                raise No(f"{this} has a run with another {differ} than the rows it builds on: it is left as it is")
     out.parent.mkdir(parents=True, exist_ok=True)
-    part = out.with_name(f"{out.name}.part")  # moved into place whole: a copy that was cut off leaves no half a file
-    part.unlink(missing_ok=True)
-    with open(part, "xb") as file:
-        file.write(rows)
-    os.replace(part, out)
+    for path, data in ((beside, settings), (out, rows)):
+        if not path.exists():
+            part = path.with_name(f"{path.name}.part")  # moved into place whole: a copy that was cut off leaves no half a file
+            part.unlink(missing_ok=True)
+            with open(part, "xb") as file:
+                file.write(data)
+            os.replace(part, path)
 
 
 @contextlib.contextmanager
@@ -422,9 +491,9 @@ def main(arguments: list[str] | None = None) -> int:
                     if (folder_of(job) / f"record-try{job['tries'] + 1}.json").exists():
                         raise No(f"try {job['tries'] + 1} of it already has a record here")
                     claim.enter_context(only_run(job))
-                    rows = earlier_rows(job)  # read before the queue says it runs, written only once it may
+                    earlier = earlier_rows(job)  # read before the queue says it runs, written only once it may
                     queue.event("started", job["id"], now)
-                    put_earlier(job, rows)
+                    put_earlier(job, earlier)
                     local.write_text(json.dumps(queue.data, indent=1) + "\n")
             else:
                 data, devs, dev = on_dev()

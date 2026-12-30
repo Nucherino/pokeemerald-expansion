@@ -472,8 +472,9 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
   its name (capitals and `.gz` do not count), and a name no line writes into refuses the run. So the name decides,
   not the cells a file holds: a line skips nothing that only a file of another name holds. The rows are put where
   the job writes before it starts, and `sim.py` fights what they lack ("Jobs and locks"). The job's commit must
-  hold the files, which the script does not check. It cuts and times whole lines. A top-up that names no file
-  fights its earlier fights again. `--rate`, the fights a second of one machine, has no default: no stored run says
+  hold the files and, beside each, its settings file (`.json`): `run_job.py` refuses the job otherwise, and this
+  script does not check it. It cuts and times whole lines. A top-up that names no file fights its earlier fights
+  again. `--rate`, the fights a second of one machine, has no default: no stored run says
   how long it took (`plan.py` reckons with 2.5). The script takes the ROM's sha1 from this checkout's build (or
   `--built FOLDER`) and does not check that the ROM was built from `--commit`. The owner's dated yes is given with
   `--yes-date` and `--yes-words`, or left out, and then the queue holds the jobs ("Jobs and locks": what else
@@ -643,9 +644,11 @@ plans. The file starts nothing.
     the jobs the queue would hold leaves this hold out. A job given its slot by a hand in the queue file gets no
     order and no recorded start, but a machine whose commit has a `run_job.py` from before this rule would still
     run it;
-  - the same work is not queued twice (the same key, or the same kind, command, commit, ROM and sha1s of the
-    earlier files it builds on) unless the job says it is a repeat on purpose; a retired profile is refused, and a
-    `retired_profiles` that is not a list of names is a fault of the settings, with which the queue is not read.
+  - the same work is not queued twice (the same key, or the same kind, command, commit, ROM and earlier files it
+    builds on, by their sha1s as stored or unpacked, so the same rows packed and plain are one work; a packed file
+    that the repository cannot show at the job's commit counts as stored only) unless the job says it is a repeat
+    on purpose; a retired profile is refused, and a `retired_profiles` that is not a list of names is a fault of
+    the settings, with which the queue is not read.
     The key is the planner's name for the work, and the queue does not compute it (`sim_jobs.py` makes a
     simulator job's from the planner's line, without `-j` and the result files, with the commit, the ROM and the
     sha1 of each earlier file);
@@ -715,15 +718,21 @@ plans. The file starts nothing.
     Not held: a checkout whose remote, refs, index, ignore rules or git settings were changed on purpose in
     another way, and a job whose commit has an older `run_job.py`.
   - For a job with `builds_on`, `run_job.py` writes the rows of the named files under the `--out` name before the
-    start, unpacked, the header once and the files in the order named; the job's record names them. It refuses the
-    job, before it writes anything, when a file is missing, is or is reached through a link, has another sha1, is
-    not as the job's commit has it (or is marked assume-unchanged or skip-worktree), cannot be unpacked, has no
-    header line or has other columns than the first; or when the `--out` is a link, or is there and does not begin
-    with those rows. A `--out` that does begin with them, as after an earlier try, is kept. `sim.py` does not fight
-    what it finds there. In the controlled mode, the planner's, only rows of its own `config` count
-    (`agents/sim/README.md`, "Settings and repeating"): others are fought again without a warning. In the played
-    mode it does not compare `config`, so a row of another ROM counts as fought. The `.json` beside an earlier file
-    is not copied, so the job's own does not describe those rows.
+    start, unpacked, the header once and the files in the order named, and beside them the first file's settings
+    file; the job's record names the files. Each named file needs beside it the settings file the simulator
+    writes: the same name, ending `.json` (a packed result's is named as the plain one's). It refuses the job,
+    before it writes anything, when a result file or its settings file is missing, is or is reached through a link,
+    or is not as the job's commit has it (or is marked assume-unchanged or skip-worktree); when a result file has
+    another sha1, cannot be unpacked, has no header line or has other columns than the first; when a settings file
+    cannot be read, or a run in it has another ROM than the job's or differs from the first file's first run in
+    what `sim.py` compares; when the `--out` or its settings file is a link or is reached through one; or when one
+    of those two is there and does not begin with those rows or runs, or the settings file holds a later run with
+    other settings. What an earlier try left that passes this is kept. `sim.py` does not fight what it finds in
+    the `--out`. In the controlled mode, the planner's, it stops a job whose own settings differ from the copied
+    settings file's before it fights (`agents/sim/README.md`, "Settings and repeating"): the job has then started
+    and ends as `failed`. In the played mode it compares no settings, and of the job's own only the ROM is
+    checked: a job with another skill, seed or levels file than the rows were fought under does run, and its
+    result holds those rows.
   - "Of another commit" means that the folders and files of `run_job.py`'s list `SOURCES` differ from the job's
     commit or hold something changed or new (not a file git ignores), or that a stored result which the command
     names is not the commit's. For a kind that says `reads: everything` (`script-check`) every tracked file must

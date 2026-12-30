@@ -61,7 +61,9 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - a top-up names the earlier result files it builds on: `builds_on`, a list of pairs, each a file and its sha1 (of the
   file as it is stored, packed or not). Only a simulator job has it, and only .csv and .csv.gz files under its own
   round's folder, outside the job's own, each named once. run_job.py checks the files themselves and puts their rows
-  under the job's --out before the start. Two jobs that build on other contents are not the same work;
+  under the job's --out before the start. Two jobs that build on other contents are not the same work, and the same
+  rows stored packed (.gz) and plain are the same contents: a packed file is read as the job's commit has it, and
+  counts by its stored sha1 alone where this repository cannot show it;
 - a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
   hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
   and after that it is stopped and the plan asks for a ticket;
@@ -85,12 +87,16 @@ import contextlib
 import copy
 import datetime
 import fcntl
+import functools
+import gzip
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
 import time
+import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -159,6 +165,22 @@ def not_a_commit(commit: str) -> str:
     except (OSError, subprocess.TimeoutExpired):
         return ""  # what git cannot be asked, not_on_dev says
     return "" if what in ("", "commit") else f"its commit {commit[:10]} is the id of a {what}, not of a commit: a job names the commit itself"
+
+
+@functools.lru_cache(maxsize=None)  # a packed result is large, and a plan compares each top-up with every other
+def rows_sha1(repo: Path, commit: str, path: str, stored: str) -> str:
+    """The sha1 of an earlier file's rows, unpacked: of a plain file the stored one. A packed file is read as the job's
+    commit has it; `stored` stays where this repository cannot show the file the job names, or it cannot be unpacked."""
+    if not path.endswith(".gz"):
+        return stored
+    try:
+        shown = subprocess.run(["git", "-C", str(repo), "--no-replace-objects", "cat-file", "blob", f"{commit}:{path}"], capture_output=True,
+                               timeout=120, env={name: value for name, value in os.environ.items() if not name.startswith("GIT_")})
+        if shown.returncode or hashlib.sha1(shown.stdout).hexdigest() != stored:
+            return stored
+        return hashlib.sha1(gzip.decompress(shown.stdout)).hexdigest()
+    except (OSError, EOFError, ValueError, zlib.error, subprocess.TimeoutExpired):
+        return stored
 
 
 def history_fault(job: dict) -> str:
@@ -442,14 +464,16 @@ class Queue:
         return ""
 
     # -- adding ----------------------------------------------------------------------------------------------------
-    def same_work(self, job: dict) -> tuple:
+    def same_work(self, job: dict, unpacked: bool = False) -> tuple:
         """What a job does, without where it writes its results: two jobs that differ only in that are the same work.
-        A top-up does what the files it builds on lack, so their contents (not their names) are part of it."""
+        A top-up does what the files it builds on lack, so their contents (not their names) are part of it: by the sha1
+        of each file as stored, or `unpacked`, by the sha1 of its rows."""
         command = job.get("command")
         command = command if isinstance(command, list) else []  # written by hand: no command, so the same work as nothing
         named = {place + 1 for place, word in enumerate(command) if word in WRITES}
         files = job.get("builds_on")
-        earlier = {str(pair[1]) for pair in files if isinstance(pair, list) and len(pair) == 2} if isinstance(files, list) else set()
+        earlier = {rows_sha1(REPO, str(job.get("commit")), str(pair[0]), str(pair[1])) if unpacked else str(pair[1])
+                   for pair in files if isinstance(pair, list) and len(pair) == 2} if isinstance(files, list) else set()
         return (job.get("kind"), tuple(word for place, word in enumerate(command) if place not in named), job.get("commit"), job.get("rom_sha1"),
                 tuple(sorted(earlier)))
 
@@ -466,7 +490,8 @@ class Queue:
             same = [other for other in others if plain(other.get("key")) == plain(job["key"])]
             if same:
                 return f"the job {same[0].get('id')} already has its key ({job['key']}): the same work is not queued twice unless the job says repeat_on_purpose"
-            same = [other for other in others if self.same_work(other) == self.same_work(job) and job["command"]]
+            same = [other for other in others if job["command"]  # either way: the same stored files, or the same rows in them
+                    and any(self.same_work(other, how) == self.same_work(job, how) for how in (False, True))]
             if same:
                 return f"the job {same[0].get('id')} already has its kind, command, commit and ROM: the same work is not queued twice unless the job says repeat_on_purpose"
         return ""

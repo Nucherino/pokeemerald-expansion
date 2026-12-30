@@ -7,6 +7,8 @@ on the job's commit), and stand-in tools. Nothing is fetched from GitHub and not
 
     python3 -m unittest agents/orchestrator/tests/test_run_job.py
 """
+import argparse
+import ast
 import gzip
 import hashlib
 import json
@@ -20,11 +22,13 @@ import tempfile
 import time
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import conf  # noqa: E402
+import run_job  # noqa: E402
 RESOURCES, QUEUE = "agents/config/resources.yaml", "agents/orchestrator/queue.json"
 PAST_YES = {"date": "2026-12-01", "words": "yes, run it"}  # run_job.py reads the machine's own clock
 NOT_APPROVED = "spending:\n  approved: false\n  marks: []\n"
@@ -622,6 +626,22 @@ def sha(data: bytes) -> str:
     return hashlib.sha1(data).hexdigest()
 
 
+def run_of(n: int = 3, **other) -> dict:
+    """One run of a settings file as sim.py writes it, with the made-up ROM: `other` is a setting that is another."""
+    made = {"mode": "controlled", "seed": 0, "skill": "average", "healed": False, "levers": {"all": {}}, "rom": sha(b"a made-up ROM"),
+            "save": "s", "shapes": "h", "emulator": "e", "scripts": ["a", "b"], **other}
+    config = sha(json.dumps(made, sort_keys=True).encode())[:12]
+    return {"config": config, "settings": made, "options": {"n": n}, "run": f"{config}-{n}"}
+
+
+def settings_file(*runs: dict) -> bytes:
+    return json.dumps({"runs": list(runs) or [run_of()]}, indent=1).encode()
+
+
+def beside(result: str) -> str:
+    return re.sub(r"[.]csv([.]gz)?$", ".json", result)
+
+
 class TopUp(Made):
     """A top-up names earlier result files of its round with their sha1; their rows are in its folder before it starts."""
 
@@ -636,7 +656,10 @@ class TopUp(Made):
         self.git(self.work, "pull", "-q")
 
     def stored(self, files: dict[str, bytes], links: dict[str, str] | None = None) -> None:
-        """These files in a commit that `dev` holds and the machine has checked out: the job's commit from here on."""
+        """These files in a commit that `dev` holds and the machine has checked out: the job's commit from here on.
+        Beside each result lies its settings file, as the simulator leaves it, unless `files` names it: None, not at all."""
+        files = {**{beside(path): settings_file() for path in files if path.endswith((".csv", ".csv.gz"))}, **files}
+        files = {path: data for path, data in files.items() if data is not None}
         for path, data in files.items():
             (self.desk / path).parent.mkdir(parents=True, exist_ok=True)
             (self.desk / path).write_bytes(data)
@@ -761,6 +784,109 @@ class TopUp(Made):
                 self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
                 self.assertIn(why, done.stderr)
                 self.assertEqual((out.read_bytes(), (self.work / EARLIER).read_bytes(), self.fought()), (before, rows(0, 1), []))
+
+    def test_earlier_rows_of_another_rom_refuse_the_job_with_nothing_written(self) -> None:
+        other, more = run_of(rom="0" * 40), f"{JOBS}/more/sim.csv"
+        self.game()
+        for name, first, second in (("the first file", [other], [run_of()]), ("the second", [run_of()], [other]),
+                                    ("a later run", [run_of(), run_of(4, rom="0" * 40)], [run_of()]),
+                                    ("played mode", [run_of(mode="played", rom="0" * 40)], [run_of(mode="played")])):
+            with self.subTest(name):
+                self.stored({EARLIER: rows(0), more: rows(1), beside(EARLIER): settings_file(*first), beside(more): settings_file(*second)})
+                self.assign(self.sim("second", 3, builds_on=[[EARLIER, sha(rows(0))], [more, sha(rows(1))]]))
+                self.refused(f"has the `rom` '0000000000' and the job's ROM is {sha(b'a made-up ROM')[:10]}")
+
+    def test_earlier_files_of_other_settings_refuse_the_job_and_the_line_names_the_setting(self) -> None:
+        more = f"{JOBS}/more/sim.csv"
+        self.game()
+        named = [[EARLIER, sha(rows(0))], [more, sha(rows(1))]]
+        for why, first, second in (("`skill`", [run_of()], [run_of(skill="weak")]),
+                                   ("`levers`", [run_of()], [run_of(levers={"all": {"catch": 1}})]),
+                                   ("`healed`", [run_of(mode="played")], [run_of(mode="played", healed=True)]),
+                                   ("`seed`, `scripts`", [run_of()], [run_of(seed=1, scripts=["c"])]),
+                                   ("`config`", [run_of()], [{**run_of(), "config": "another"}]),
+                                   ("`emulator`", [run_of(), run_of(4, emulator="f")], [run_of()])):
+            with self.subTest(why):
+                self.stored({EARLIER: rows(0), more: rows(1), beside(EARLIER): settings_file(*first), beside(more): settings_file(*second)})
+                self.assign(self.sim("second", 3, builds_on=named))
+                self.refused(f"has a run with another {why} than the first run of {beside(EARLIER)}")
+
+    def test_earlier_files_that_agree_run_with_the_first_ones_settings_beside_the_rows(self) -> None:
+        packed, more = gzip.compress(rows(0, 1), mtime=0), f"{JOBS}/more/sim.csv"
+        first, second = settings_file(run_of()), settings_file(run_of(7), run_of(9))  # other options: sim.py compares none
+        self.game()
+        self.stored({f"{EARLIER}.gz": packed, more: rows(2), beside(EARLIER): first, beside(more): second})
+        self.assign(self.sim("second", 4, builds_on=[[f"{EARLIER}.gz", sha(packed)], [more, sha(rows(2))]]))
+        self.done("second")
+        self.assertEqual((self.work / JOBS / "second/sim.json").read_bytes(), first)
+        self.assertEqual((self.work / JOBS / "second/sim.csv").read_bytes(), rows(0, 1, 2, 3))
+        self.assertEqual(sorted(path.name for path in (self.work / JOBS / "second").iterdir()), ["record-try1.json", "sim.csv", "sim.json"])
+
+    def test_a_settings_file_that_is_not_as_it_must_be_refuses_the_job_before_anything_is_written(self) -> None:
+        self.game()
+        named, path = [[EARLIER, sha(rows(0))]], self.work / beside(EARLIER)
+        unread = "cannot be read as the simulator's settings file"
+        for why, data, make in (
+                ("is not here as a file", None, None),
+                ("is a link or is reached through one", None, lambda: os.symlink("elsewhere.json", path)),
+                ("is not here as the job's commit", None, lambda: path.write_bytes(settings_file())),
+                ("is not here as the job's commit", settings_file(), lambda: path.write_bytes(settings_file(run_of(8)))),
+                (unread, b"not json", None), (unread, b"\xff\xfe\x00", None), (unread, b"[]", None), (unread, b'{"runs": []}', None),
+                (unread, b'{"runs": [7]}', None), (unread, b'{"runs": [{"config": "c", "run": "r"}]}', None), (unread, b"[" * 100_000, None)):
+            with self.subTest(why, data=data and data[:40]):
+                self.stored({EARLIER: rows(0), beside(EARLIER): data, f"{JOBS}/turn": repr((why, data and data[:40], make is None)).encode()})
+                if data is None:
+                    path.unlink(missing_ok=True)
+                if make:
+                    make()
+                self.assign(self.sim("second", 3, builds_on=named))
+                self.refused(f"whose settings file {beside(EARLIER)} {why}")
+                if make:
+                    path.unlink()
+                    if data is not None:
+                        self.git(self.work, "checkout", "-q", "--", beside(EARLIER))
+
+    def test_an_earlier_trys_settings_file_is_kept_when_it_begins_with_the_copied_runs(self) -> None:
+        first = settings_file(run_of())
+        self.game()
+        self.stored({EARLIER: rows(0, 1), beside(EARLIER): first})
+        job = self.sim("second", 3, builds_on=[[EARLIER, sha(rows(0, 1))]])
+        left, out = self.work / JOBS / "second/sim.json", self.work / JOBS / "second/sim.csv"
+        left.parent.mkdir(parents=True)
+        self.assign(job)
+        for why, make in (("does not begin with the runs of the one it builds on", lambda: left.write_bytes(settings_file(run_of(skill="weak")))),
+                          ("has a run with another `skill` than the rows it builds on", lambda: left.write_bytes(settings_file(run_of(), run_of(4, skill="weak")))),
+                          ("cannot be read as the simulator's settings file", lambda: left.write_bytes(first[:40])),
+                          ("is not a file", lambda: left.mkdir()),
+                          ("is a link or is reached through one", lambda: os.symlink("../first/sim.json", left))):
+            with self.subTest(why):
+                make()
+                before = None if left.is_dir() else left.read_bytes()
+                done = self.run_job("second", "--slot", "3")
+                self.assertEqual((done.returncode, done.stdout, len(done.stderr.splitlines())), (3, "", 1), done.stderr)
+                self.assertIn(why, done.stderr)
+                self.assertEqual((None if left.is_dir() else left.read_bytes(), [path.name for path in left.parent.iterdir()], self.fought()),
+                                 (before, ["sim.json"], []))
+                left.rmdir() if left.is_dir() else left.unlink()
+        for attempt, kept in enumerate((first, settings_file(run_of(), run_of(4)))):  # as copied, and with the run sim.py added
+            with self.subTest(attempt=attempt):
+                out.unlink(missing_ok=True)
+                left.write_bytes(kept)
+                if attempt:
+                    self.assign({**job, "tries": attempt})
+                self.done("second")
+                self.assertEqual((left.read_bytes(), out.read_bytes()), (kept, rows(0, 1, 2)))
+
+    def test_the_settings_compared_are_the_ones_the_simulator_hashes(self) -> None:
+        tree = ast.parse((REPO / "agents/sim/sim.py").read_text())  # read, never imported: the module starts its main()
+        made = [node for node in tree.body if isinstance(node, ast.FunctionDef) and node.name == "settings_of"]
+        scope = {"os": os, "argparse": argparse, "gba": mock.MagicMock(), "sha1": str, "SAVE": "", "HERE": "", "levers_of": lambda *_: {}}
+        exec(compile(ast.Module(made, []), "sim.py", "exec"), scope)  # that one function, with stand-ins for what it reads
+        names = set()
+        for mode in ("played", "controlled"):
+            names |= set(scope["settings_of"](argparse.Namespace(mode=mode, seed=0, skill="", healed=False, teams="real", replay=False,
+                                                                 after_loss=False, levels="", shapes="", levers={})))
+        self.assertEqual(sorted(run_job.SETTINGS), sorted(names))
 
 
 class OneStateOfDev(Made):

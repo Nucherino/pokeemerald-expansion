@@ -4,6 +4,7 @@
 """
 import contextlib
 import copy
+import gzip
 import hashlib
 import json
 import os
@@ -424,6 +425,36 @@ class TopUps(unittest.TestCase):
                                       ("twice", [[self.FILE, self.ONE], [f"{self.FILE}.gz", self.ONE]], "second")):
             with self.subTest(name), self.assertRaisesRegex(scheduler.No, f"the job {same} already has its kind, command, commit and ROM"):
                 queue.add([self.top_up(name, builds_on)], NOW)
+
+    def test_the_same_rows_packed_and_plain_are_the_same_work(self) -> None:
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(scheduler, "REPO", Path(folder)):
+            env = {**{name: value for name, value in os.environ.items() if not name.startswith("GIT_")},
+                   "GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"}
+            git = lambda *words: subprocess.run(["git", "-C", folder, "-c", "user.name=t", "-c", "user.email=t@example.invalid", *words],  # noqa: E731
+                                                capture_output=True, text=True, check=True, env=env).stdout.strip()
+            rows, other = b"pair,outcome\r\n0,won\r\n", b"pair,outcome\r\n1,won\r\n"
+            packed, another = f"{self.FILE}.gz", "agents/results/rounds/r6/jobs/other/sim.csv.gz"
+            files = {self.FILE: rows, packed: gzip.compress(rows, mtime=0), another: gzip.compress(other, mtime=0)}
+            git("init", "-q")
+            for name, data in files.items():
+                (Path(folder) / name).parent.mkdir(parents=True, exist_ok=True)
+                (Path(folder) / name).write_bytes(data)
+            git("add", "-A")
+            git("commit", "-q", "-m", "stored results")
+            commit = git("rev-parse", "HEAD")
+            named = {name: [[name, hashlib.sha1(data).hexdigest()]] for name, data in files.items()}
+            for first, again in ((self.FILE, packed), (packed, self.FILE)):
+                with self.subTest(first=first):
+                    queue = queue_of(approved(), self.top_up("top", named[first], commit=commit))
+                    with self.assertRaisesRegex(scheduler.No, "the job top already has its kind, command, commit and ROM"):
+                        queue.add([self.top_up("again", named[again], commit=commit)], NOW)
+                    queue.add([self.top_up("different", named[another], commit=commit)], NOW)  # packed too, and other rows
+                    queue.add([self.top_up("on-purpose", named[again], commit=commit, repeat_on_purpose=True)], NOW)
+                    self.assertEqual(queue.job("on-purpose")["builds_on"], named[again])  # the stored file's sha1, as named
+            # a packed file that cannot be read as the job names it counts by its stored sha1
+            queue = queue_of(approved(), self.top_up("top", named[self.FILE], commit=commit))
+            queue.add([self.top_up("named-otherwise", [[packed, "c" * 40]], commit=commit)], NOW)
+            queue.add([self.top_up("not-there", [["agents/results/rounds/r6/gone.csv.gz", "d" * 40]], commit=commit)], NOW)
 
 
 class ByHand(unittest.TestCase):
