@@ -21,19 +21,31 @@ counts as done only when its status says `done` and its four files are there and
 newest record says `done` with exit code 0. Anything else (still playing, parked, stuck, cut short, a record that
 cannot be read) is listed as failed with its state; none is left out, and none is counted as done. A round is
 complete when it plans something and nothing is missing, failed or at fault. It is comparable only when its games
-and jobs are shown to share one commit and one ROM, and those are the round's own where it records them: where that
-was never recorded, or a planned game or job is missing, the manifest says "unknown", and --check does not pass.
+and jobs are shown to share one commit and one ROM, and those are the round's own where it records them. Where every
+game and job names both and they differ, or are not the round's, the manifest says "no". Where one of them was not
+recorded or is no hash, or a planned game or job is missing from a round that otherwise agrees, it says "unknown".
+--check passes neither.
 A commit or a ROM's hash is 40 hex digits (small letters, as git writes them): anything else but "unknown", in a
 game, a job's newest record or round.json, is a fault and is never compared. A run that the table of games names
 more than once is a fault that names the lines, and none of its rows is taken.
 
-A job's result files are those its command names after `--out` and `--summary` (a simulator job's two CSV files).
+A job's result files are those its command names after `--out` and `--summary` (a simulator job's two CSV files),
+and for a command that runs sim.py also the settings file sim.py writes beside its `--out` (the same name, ending in
+.json). The rules below hold for it as for the others.
 The manifest lists them for every job from its newest record: `results` with size and sha1, `missing_results` for
-one that is not there, is empty, or is not a file of the job's own folder (no other path is read or written). A job
-with a missing result file is listed as failed. From the branches, the records of all of them are taken first, and
-a job's result files only when the newest of its records here says `done` with exit code 0, and only from a branch
+one that is not there, is empty, cannot be read, or is not a file of the job's own folder (no other path is read or
+written). A job with a missing result file is listed as failed. From the branches, the records of all of them are taken
+first, and a job's result files only when the newest of its records here says `done` with exit code 0, and only from a branch
 that has that record as it is here. So what a try that did not end as done left behind is not taken, and does not
 stand in for a later try's files, also when the tries are collected by separate commands.
+
+A simulator job's entry holds `sim`: for each run in its settings file the configuration's hash (`config`), the ROM's
+sha1 (`rom_sha1`) and the setting, which is what the command line asked for (mode, seed, skill, healed, levers and the
+like), not what it was fought with (ROM, save, shapes, emulator, scripts); or the word unknown where the file is not
+there, cannot be read or does not say. A settings file that names another ROM than the job's newest record is a gap
+that names the job and both ROMs, and the round is then not shown comparable. Among the jobs whose newest try is done,
+those of one setting that differ in configuration or ROM are a gap, and so are those whose setting is unknown; these
+two gaps change neither `comparable` nor what --check says. Jobs of different settings differ on purpose.
 
 A game's own facts (commit, ROM, model, effort, temper, slot, session, start, end) are read from its status.json
 when it holds them under those names. playthrough.py writes them for games started from now on; for a game started
@@ -43,6 +55,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -56,6 +69,8 @@ ALSO = ("interview.md", "bugs.md", "hints.md", "stops.log")
 PER_GAME = ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_title", "started", "ended")  # the facts playthrough.py writes into a game's status.json
 FROM_REPORT = ("play_hours", "sessions", "calls", "ktokens", "dollars", "bugs", "hints", "trainer_losses")
 WRITES = ("--out", "--summary")  # the options of a job's command that name a file it writes, as in scheduler.py
+SIM = "agents/sim/sim.py"  # its command also writes a settings file beside its --out, which the command does not name
+ASKED = ("mode", "seed", "skill", "healed", "teams", "replay", "after_loss", "levels", "levers")  # of a settings file: the setting; the rest is what it was fought with
 UNKNOWN = "unknown"
 HASHES = ("commit", "rom_sha1")  # the facts that say which game was played
 SHA = r"[0-9a-f]{40}"
@@ -141,34 +156,75 @@ def records_of(folder: Path) -> list[Path]:
     return sorted(folder.glob("record-try*.json"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
 
 
-def named_results(record: Path) -> list[str]:
-    """The paths a record's command names after --out and --summary, as they are written there."""
+def command_of(record: Path) -> list:
     try:
         command = json.loads(record.read_text())["command"]
-        return list(dict.fromkeys(word for option, word in zip(command, command[1:]) if option in WRITES and isinstance(word, str)))
+        return command if isinstance(command, list) else []
     except (OSError, ValueError, KeyError, TypeError):
         return []
 
 
+def plain_name(word: str, own: str) -> bool:
+    """The path reads as a file's plain name in the folder `own`."""
+    return word.startswith(f"{own}/") and re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.-]*", word[len(own) + 1:]) is not None
+
+
+def settings_files(command: list, own: str) -> list[str]:
+    """The settings file sim.py writes beside its --out; none for another command, or an --out that is not in `own`."""
+    return [os.path.splitext(word)[0] + ".json" for option, word in zip(command, command[1:])
+            if SIM in command and option == "--out" and isinstance(word, str) and plain_name(word, own)]
+
+
+def named_results(record: Path, own: str) -> list[str]:
+    """The paths a record's command names after --out and --summary, as they are written there, and the settings file
+    that goes with them."""
+    command = command_of(record)
+    named = [word for option, word in zip(command, command[1:]) if option in WRITES and isinstance(word, str)]
+    return list(dict.fromkeys(named + settings_files(command, own)))
+
+
 def own_file(word: str, root: Path, own: str) -> bool:
     """The path is a file's plain name in the job's own folder `own`, and no symlink lies on the way to it."""
-    return (word.startswith(f"{own}/") and re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.-]*", word[len(own) + 1:]) is not None
-            and (root / word).resolve() == root.resolve() / word)
+    return plain_name(word, own) and (root / word).resolve() == root.resolve() / word
+
+
+def bytes_of(path: Path) -> bytes | None:
+    """The file's bytes; None when it cannot be read."""
+    try:
+        return path.read_bytes()
+    except OSError:
+        return None
 
 
 def results_of(folder: Path, root: Path) -> tuple[list[dict], list[str]]:
     """(the result files of a job's newest record that are there, with size and sha1; those that are not)."""
     there, missing, records = [], [], records_of(folder)
-    for word in named_results(records[-1]) if records else []:
-        if not own_file(word, root, folder.relative_to(root).as_posix()):
+    own = folder.relative_to(root).as_posix()
+    for word in named_results(records[-1], own) if records else []:
+        if not own_file(word, root, own):
             missing.append(f"{word} (not a file of the job's own folder)")
         elif not (root / word).is_file():
             missing.append(word)
-        elif not (data := (root / word).read_bytes()):
+        elif (data := bytes_of(root / word)) is None:
+            missing.append(f"{word} (cannot be read)")
+        elif not data:
             missing.append(f"{word} (empty)")
         else:
             there.append({"path": word, "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()})
     return there, missing
+
+
+def runs_in(settings_file: Path) -> list[dict] | str:
+    """Each run of a sim.py settings file: its configuration's hash, its ROM's sha1 and its setting; the word unknown
+    when the file does not say all three of every run."""
+    try:
+        runs = [{"config": run["config"], "rom_sha1": run["settings"]["rom"], "setting": {key: run["settings"][key] for key in ASKED if key in run["settings"]}}
+                for run in json.loads(settings_file.read_text())["runs"]]
+        assert runs and all(re.fullmatch(r"[0-9a-f]{12}", run["config"]) and is_hash(run["rom_sha1"]) and "mode" in run["setting"] for run in runs)
+        json.dumps([[[[runs]]]], indent=1)  # as deep as the manifest holds it: what is too deep to write there is unknown too
+    except (OSError, ValueError, KeyError, TypeError, AssertionError, RecursionError):
+        return UNKNOWN
+    return runs
 
 
 def says_done(record: dict) -> bool:
@@ -208,8 +264,52 @@ def jobs_of(description: dict, folder: Path, root: Path) -> tuple[list[dict], li
             state = tries[-1]["state"]
             if not says_done(tries[-1]) or without:
                 failed.append(job_id)
-        jobs.append({"id": job_id, "state": state, "tries": tries, "results": there, "missing_results": without})
+        entry = {"id": job_id, "state": state, "tries": tries, "results": there, "missing_results": without}
+        records = records_of(folder / "jobs" / job_id)
+        command = command_of(records[-1]) if records else []
+        if SIM in command:
+            beside = settings_files(command, (folder / "jobs" / job_id).relative_to(root).as_posix())
+            read = [result["path"] for result in there if result["path"] in beside]  # only a file that passed as a result file is read
+            entry["sim"] = runs_in(root / read[-1]) if read else UNKNOWN
+        jobs.append(entry)
     return jobs, missing, failed
+
+
+def shown(setting: str) -> str:
+    """A setting for a GAP line: a long one is cut, and ends in a hash of the whole, so that two never read alike."""
+    return setting if len(setting) <= 200 else f"{setting[:200]}... (cut; sha1 of the whole {hashlib.sha1(setting.encode()).hexdigest()[:12]})"
+
+
+def other_roms(jobs: list[dict]) -> list[str]:
+    """One line for each simulator job whose settings file names another ROM than its newest record."""
+    lines = []
+    for job in jobs:
+        if job.get("sim", UNKNOWN) == UNKNOWN or not is_hash(record := job["tries"][-1]["rom_sha1"]):  # one of the two names no ROM
+            continue
+        if others := sorted({run["rom_sha1"] for run in job["sim"]} - {record}):
+            lines.append(f"simulator job {job['id']}: its record says ROM {record[:10]} and its settings file says ROM {', '.join(rom[:10] for rom in others)}")
+    return lines
+
+
+def setting_gaps(jobs: list[dict]) -> list[str]:
+    """The simulator jobs of one setting that differ in configuration or ROM, and those whose setting cannot be told.
+    Only a job whose newest try is done is looked at: any other is listed as failed."""
+    settings, unknown = {}, []  # setting -> (config, ROM) -> the jobs, each once
+    for job in jobs:
+        if "sim" not in job or not says_done(job["tries"][-1]):
+            continue
+        if job["sim"] == UNKNOWN:
+            unknown.append(job["id"])
+            continue
+        for run in job["sim"]:
+            settings.setdefault(json.dumps(run["setting"], sort_keys=True), {}).setdefault((run["config"], run["rom_sha1"]), {})[job["id"]] = None
+    gaps = ["simulator jobs of one setting differ in configuration or ROM: "
+            + "; ".join(f"config {config} on ROM {rom[:10]}: {len(ids)} ({', '.join(list(ids)[:5])})" for (config, rom), ids in found.items())
+            + f"; the setting is {shown(setting)}" for setting, found in settings.items() if len(found) > 1]
+    if unknown:
+        gaps.append(f"{len(unknown)} simulator jobs have no settings file that says their setting, configuration and ROM, and are compared with no other: "
+                    + ", ".join(unknown[:5]))
+    return gaps
 
 
 def collect(round_id: str, root: Path = REPO) -> dict:
@@ -240,6 +340,8 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     no_report = [g["name"] for g in games if g["report"] == UNKNOWN and "report_lines" not in g]
     if no_report:
         gaps.append(f"{len(no_report)} games have no row in agents/results/playthrough_runs.csv: {', '.join(no_report[:5])}")
+    another_rom = other_roms(jobs)
+    gaps += another_rom + setting_gaps(jobs)
     commits, roms = ({row[fact] if is_hash(row[fact]) else UNKNOWN for _, row in compared} for fact in HASHES)
     own = {fact: recorded[fact] if is_hash(recorded[fact]) else UNKNOWN for fact in HASHES}  # the round's, as far as it can be compared
     if not commits:
@@ -249,10 +351,14 @@ def collect(round_id: str, root: Path = REPO) -> dict:
     else:
         comparable = "yes" if len(commits) == 1 and len(roms) == 1 and own["commit"] in (UNKNOWN, *commits) and own["rom_sha1"] in (UNKNOWN, *roms) else "no"
     why_unknown = "whether every game and job ran on one commit and one ROM is not recorded"
+    if junk:
+        why_unknown = "whether every game and job ran on one commit and one ROM cannot be told: not every commit and ROM hash is 40 hex digits (see the faults)"
     if comparable == "yes" and (missing_games or missing_jobs):  # what is not here has not been compared
         comparable, why_unknown = UNKNOWN, f"{len(missing_games)} planned games and {len(missing_jobs)} planned jobs are missing"
     elif comparable == "yes" and junk:
         comparable = UNKNOWN
+    elif comparable == "yes" and another_rom:
+        comparable, why_unknown = UNKNOWN, f"{len(another_rom)} simulator jobs have a settings file that names another ROM than their record"
     if comparable == "no":
         gaps.append(f"not comparable: {len(commits)} commits and {len(roms)} ROMs among the round's games and jobs"
                     + ("" if own["commit"] in (UNKNOWN, *commits) else f"; none is the commit the round records ({own['commit'][:10]})")
@@ -296,9 +402,9 @@ def from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
 
 
 def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]:
-    """Copies out of one branch the result files that the newest record here of each job names, when that record says
-    done and the branch has it as it is here. Returns what it did, line by line; a file that is here with other bytes
-    is kept."""
+    """Copies out of one branch the result files of the newest record here of each job (named_results), when that record
+    says done and the branch has it as it is here. Returns what it did, line by line; a file that is here with other
+    bytes is kept."""
     base = f"{ROUNDS}/{round_id}/jobs"
 
     def on_branch(path: str) -> bytes | None:
@@ -315,13 +421,13 @@ def results_from_branch(round_id: str, ref: str, root: Path = REPO) -> list[str]
             continue
         own, newest, done = f"{base}/{folder.name}", records[-1], says_done(tries_of(folder)[-1])
         same_run = on_branch(f"{own}/{newest.name}") == newest.read_bytes()
-        for word in named_results(newest):
+        for word in named_results(newest, own):
             if not own_file(word, root, own):
                 if same_run:
                     lines.append(f"{ref}: {own}/{newest.name} names {word}, which is not a file of the job's own folder: not taken")
                 continue
             data, target = on_branch(word), root / word
-            if data is None or target.is_file() and target.read_bytes() == data:
+            if data is None or target.is_file() and bytes_of(target) == data:
                 continue
             if not same_run:
                 lines.append(f"{ref}: {word} not taken: the branch does not have the job's newest record here ({newest.name})")

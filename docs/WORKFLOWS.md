@@ -668,12 +668,22 @@ that plans something, is complete, and is shown to share one commit and one ROM 
 `round.json` records them); for any other it ends with exit code 1 and says which of the three is missing.
 `… ROUND --from-branch REF` (once for each machine's branch, all in one command) first copies the round's job
 records out of those branches, never over a record that is here already, and then the result files a record's
-command names after `--out` and `--summary` (a simulator job's two CSV files). A result file is taken only when it
-is a plain file of the job's own folder, the job's newest record says `done` with exit code 0, and the branch holds
-that record; a file that is here already is never overwritten: one with other bytes is reported and kept, and
-whoever collects decides what to do with it. The manifest lists for every job its `results` (path, size, sha1) and
-`missing_results`; a job with a result file that is missing or empty is listed as failed. The settings file
-`sim.py` writes beside its CSV is not named by the command and is not collected.
+command names after `--out` and `--summary` (a simulator job's two CSV files), and for a command that runs
+`sim.py` the settings file it writes beside its `--out` (the same name, ending in `.json`), under the same rules.
+A result file is taken only when it is a plain file of the job's own folder, the job's newest record says `done`
+with exit code 0, and the branch holds that record; a file that is here already is never overwritten: one with
+other bytes is reported and kept, and whoever collects decides what to do with it. The manifest lists for every
+job its `results` (path, size, sha1) and `missing_results`; a job with a result file that is missing, empty,
+cannot be read or is not a file of the job's own folder is listed as failed.
+
+For a simulator job the manifest also lists under `sim` each run's configuration hash, ROM and setting from the
+settings file, or holds the word `unknown` there when the file is not there, cannot be read or does not say all
+three of every run. A setting is what the command line asked for (mode, seed, skill, healed, levers and the like),
+not what it was fought with (ROM, save, shapes, emulator, scripts). A settings file that names another ROM than
+the job's newest record is a gap that names the job and both ROMs, and the round is then not shown comparable.
+Among the jobs whose newest try is done, those of one setting that differ in configuration or ROM are a gap, and
+so are those whose `sim` is `unknown`; these two gaps change neither `comparable` nor what `--check` says. Jobs
+of different settings differ on purpose.
 
 Round 4 (`r4`) is described there after the fact: 126 of 126 games with their files, 959 interview answers, 2,186
 pictures; no game recorded its commit, ROM, model, effort, temper, machine, start or end, so each is `unknown` and

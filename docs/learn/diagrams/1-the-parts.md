@@ -95,7 +95,7 @@ script follows.
 | run_job.py | simulator | a job may run it | `agents/config/resources.yaml`, the kind `sim-share` |
 | run_job.py | tests and check scripts | a job may run them | `agents/config/resources.yaml`, the kinds `smoke`, `story-check` |
 | run_job.py | round's evidence | writes the job's record, if the job names a round | `agents/orchestrator/run_job.py`, "Where the record goes" |
-| simulator | round's evidence | a queued job writes its two result files there | `agents/orchestrator/scheduler.py`, the text at its top |
+| simulator | round's evidence | a queued job writes its result files there | `agents/orchestrator/scheduler.py`, the text at its top |
 | players' saved games | round's evidence | the games are listed in `manifest.json` | `agents/orchestrator/aggregate.py`, the text at its top |
 | ticket tool | tickets | it writes the ticket files, and the board | `agents/tickets/README.md`, the first paragraph |
 | tickets | round's evidence | a ticket's `evidence` field may name such a file | `agents/tickets/README.md`, "A proposals file" |

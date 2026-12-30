@@ -61,12 +61,12 @@ The orchestrator writes it. "Read by" names functions of `aggregate.py`.
 | `round`, `about`, `recorded` | from `round.json` | `collect` |
 | `written_by` | the script's name | `collect` |
 | `complete` | `yes` or `no`: nothing missing or failed, no fault, and the round plans something | `collect` |
-| `comparable` | `yes`, `no` or `unknown`: one commit and one ROM for every game and job, the recorded ones where recorded; never `yes` while a planned game or job is missing | `collect` |
+| `comparable` | `yes`, `no` or `unknown`: one commit and one ROM for every game and job, the recorded ones where recorded; never `yes` while a planned game or job is missing, or a simulator job's settings file names another ROM than its record | `collect` |
 | `counts` | `games_planned`, `games_found`, `games_missing`, `games_failed`, `jobs_planned`, `jobs_missing`, `jobs_failed`, `answers`, `pictures`, `states` | `collect` |
 | `missing` | `games` and `jobs`: planned and not there | `collect` |
 | `failed` | `games` and `jobs`: there and not done | `collect` |
-| `faults` | what contradicts the plan or a game's folder; a commit or ROM's hash that is neither 40 hex digits nor `unknown`; a run of the round that the table of games names more than once | `collect`, `games_of` |
-| `gaps` | the facts no file records, and why not comparable | `collect` |
+| `faults` | what contradicts the plan or a game's folder; a commit or ROM's hash that is neither 40 hex digits (the letters small) nor `unknown`; a run of the round that the table of games names more than once | `collect`, `games_of` |
+| `gaps` | the facts no file records; why not comparable; each settings file that names another ROM than its job's record; simulator jobs of one setting that differ in configuration or ROM, or whose `sim` is `unknown` | `collect`, `other_roms`, `setting_gaps` |
 | `games` | one entry a game (below) | `game` |
 | `jobs` | one entry a job (below) | `jobs_of` |
 
@@ -94,7 +94,8 @@ A game is done when its status says `done` and `files.missing` is empty.
 | `state` | the newest try's state, or `missing`, or `not planned` | `jobs_of` |
 | `tries` | each try: `try`, `state`, `exit_code`, `commit`, `rom_sha1`, `kind`, `slot`, `started`, `ended`, `minutes` | `tries_of` |
 | `results` | each result file there: `path`, `bytes`, `sha1` | `results_of` |
-| `missing_results` | named by the command, and not there, empty or outside the job's folder | `results_of` |
+| `missing_results` | named by the command (or the settings file beside its `--out`), and not there, empty, unreadable or not a file of the job's own folder | `results_of` |
+| `sim` | there only when the newest record's command runs `sim.py`: for each run of its settings file `config`, `rom_sha1` and `setting` (of `mode`, `seed`, `skill`, `healed`, `teams`, `replay`, `after_loss`, `levels`, `levers` those the file holds); or `unknown` | `runs_in` |
 
 A job is done when its newest record says `done` with exit code 0 and no result file is missing. The records are
 `jobs/ID/record-tryN.json` in the round's folder ([Lock and job states](lock-states.md), "`run_job.py`: what it

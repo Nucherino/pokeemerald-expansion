@@ -2,7 +2,9 @@
 
     python3 -m unittest discover -s agents/orchestrator/tests
 """
+import contextlib
 import hashlib
+import io
 import json
 import os
 import shutil
@@ -11,6 +13,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
@@ -18,6 +21,16 @@ sys.path.insert(0, str(HERE.parent))
 import aggregate  # noqa: E402
 
 COMMIT, ROM = "1" * 40, "2" * 40
+CONFIG = "a" * 12
+NO_HASH = "not shown comparable: whether every game and job ran on one commit and one ROM cannot be told: not every commit and ROM hash is 40 hex digits (see the faults)"
+
+
+def settings_file(config: str = CONFIG, rom: str = ROM, **asked) -> bytes:
+    """A settings file in the shape sim.py's save_run writes beside its --out."""
+    settings = {"mode": "controlled", "seed": 0, "skill": "average", "healed": False, "levers": {"all": {}}, **asked, "rom": rom, "save": "s" * 40,
+                "shapes": "h" * 40, "emulator": "e" * 40, "scripts": ["f" * 40]}
+    return json.dumps({"runs": [{"config": config, "settings": settings, "options": {}, "commit": COMMIT, "uncommitted": False, "fights": 1, "seeds": "0" * 12,
+                                 "run": "1" * 12}]}).encode()
 
 
 class RoundFour(unittest.TestCase):
@@ -120,19 +133,19 @@ class MadeUp(unittest.TestCase):
     def test_a_jobs_result_files_come_with_its_record_and_are_never_overwritten(self) -> None:
         self.describe(games={}, jobs=["sim-fire", "sim-water", "sim-ice"])
         self.repository()
-        csv, table = b"boss,type\r\nROXANNE,FIRE\n\xff", b"boss,weak\n"
-        self.branch("slot-3", lambda: self.sim("sim-fire", files={"sim.csv": csv, "summary.csv": table}))
-        self.branch("slot-4", lambda: self.sim("sim-water", files={"sim.csv": csv}))  # its summary never arrived
+        csv, table, saved = b"boss,type\r\nROXANNE,FIRE\n\xff", b"boss,weak\n", settings_file()
+        self.branch("slot-3", lambda: self.sim("sim-fire", files={"sim.csv": csv, "summary.csv": table, "sim.json": saved}))
+        self.branch("slot-4", lambda: self.sim("sim-water", files={"sim.csv": csv, "sim.json": saved}))  # its summary never arrived
         self.branch("slot-5", lambda: self.record("sim-ice", 1, "done", command=["python3", "tests/play/smoke.py"]))
         refs = ["slot-3", "slot-4", "slot-5"]
         lines = aggregate.from_branches("r9", refs, self.root)
-        self.assertEqual(lines[3:], [f"slot-3: took {self.own('sim-fire', 'sim.csv')}", f"slot-3: took {self.own('sim-fire', 'summary.csv')}",
-                                     f"slot-4: took {self.own('sim-water', 'sim.csv')}"])
+        self.assertEqual(lines[3:], [f"slot-3: took {self.own('sim-fire', name)}" for name in ("sim.csv", "summary.csv", "sim.json")]
+                         + [f"slot-4: took {self.own('sim-water', name)}" for name in ("sim.csv", "sim.json")])
         self.assertEqual(((self.root / self.own("sim-fire", "sim.csv")).read_bytes(), (self.root / self.own("sim-fire", "summary.csv")).read_bytes()), (csv, table))
         m = aggregate.collect("r9", self.root)
         fire, water, ice = m["jobs"]
         self.assertEqual(fire["results"], [{"path": self.own("sim-fire", name), "bytes": len(data), "sha1": hashlib.sha1(data).hexdigest()}
-                                           for name, data in (("sim.csv", csv), ("summary.csv", table))])
+                                           for name, data in (("sim.csv", csv), ("summary.csv", table), ("sim.json", saved))])
         self.assertEqual((fire["missing_results"], water["missing_results"], ice["results"], ice["missing_results"]), ([], [self.own("sim-water", "summary.csv")], [], []))
         self.assertEqual((m["complete"], m["failed"]["jobs"], m["counts"]["jobs_failed"]), ("no", ["sim-water"], 1))
         self.assertIn(f"FAILED job: sim-water: done with exit code 0 at try 1, without its result files: {self.own('sim-water', 'summary.csv')}", aggregate.summary(m))
@@ -150,11 +163,11 @@ class MadeUp(unittest.TestCase):
     def test_an_older_trys_files_do_not_stand_in_for_the_newest(self) -> None:
         self.describe(games={}, jobs=["sim-fire"])
         self.repository()
-        self.branch("slot-3", lambda: self.sim("sim-fire", 1, "timed-out", files={"sim.csv": b"half", "summary.csv": b"half"}))
-        self.branch("slot-4", lambda: self.sim("sim-fire", 2, files={"sim.csv": b"whole"}))
+        self.branch("slot-3", lambda: self.sim("sim-fire", 1, "timed-out", files={"sim.csv": b"half", "summary.csv": b"half", "sim.json": b"half"}))
+        self.branch("slot-4", lambda: self.sim("sim-fire", 2, files={"sim.csv": b"whole", "sim.json": settings_file()}))
         lines = aggregate.from_branches("r9", ["slot-3", "slot-4"], self.root)  # the older try's branch is named first
         self.assertEqual(lines[2:], [f"slot-3: {self.own('sim-fire', name)} not taken: the branch does not have the job's newest record here (record-try2.json)"
-                                     for name in ("sim.csv", "summary.csv")] + [f"slot-4: took {self.own('sim-fire', 'sim.csv')}"])
+                                     for name in ("sim.csv", "summary.csv", "sim.json")] + [f"slot-4: took {self.own('sim-fire', name)}" for name in ("sim.csv", "sim.json")])
         self.assertEqual((self.root / self.own("sim-fire", "sim.csv")).read_bytes(), b"whole")
         self.assertEqual(aggregate.collect("r9", self.root)["jobs"][0]["missing_results"], [self.own("sim-fire", "summary.csv")])
 
@@ -162,19 +175,20 @@ class MadeUp(unittest.TestCase):
     def test_a_try_that_did_not_end_as_done_leaves_no_files_in_a_later_collections_way(self) -> None:
         self.describe(games={}, jobs=["sim-fire"])
         self.repository()
-        names = ("sim.csv", "summary.csv")
+        names = ("sim.csv", "summary.csv", "sim.json")
+        whole = {"sim.csv": b"whole", "summary.csv": b"whole", "sim.json": settings_file()}
         self.branch("slot-3", lambda: self.sim("sim-fire", 1, "timed-out", files=dict.fromkeys(names, b"half")))
         first = aggregate.from_branches("r9", ["slot-3"], self.root)
         self.assertEqual(first[1:], [f"slot-3: {self.own('sim-fire', name)} not taken: the job's newest record here (record-try1.json) does not say done with exit code 0"
                                      for name in names])
         self.git("add", "-A")
         self.git("commit", "-q", "-m", "what was collected")
-        self.branch("slot-4", lambda: self.sim("sim-fire", 2, files=dict.fromkeys(names, b"whole")))
+        self.branch("slot-4", lambda: self.sim("sim-fire", 2, files=whole))
         second = aggregate.from_branches("r9", ["slot-4"], self.root)
         self.assertEqual(second[1:], [f"slot-4: took {self.own('sim-fire', name)}" for name in names])
-        self.assertEqual([(self.root / self.own("sim-fire", name)).read_bytes() for name in names], [b"whole", b"whole"])
+        self.assertEqual({name: (self.root / self.own("sim-fire", name)).read_bytes() for name in names}, whole)
         m = aggregate.collect("r9", self.root)
-        self.assertEqual((m["complete"], [r["sha1"] for r in m["jobs"][0]["results"]]), ("yes", [hashlib.sha1(b"whole").hexdigest()] * 2))
+        self.assertEqual((m["complete"], [r["sha1"] for r in m["jobs"][0]["results"]]), ("yes", [hashlib.sha1(whole[name]).hexdigest() for name in names]))
 
     @unittest.skipUnless(shutil.which("git"), "needs git")
     def test_a_result_path_that_leaves_the_jobs_own_folder_is_not_read_or_written(self) -> None:
@@ -219,6 +233,179 @@ class MadeUp(unittest.TestCase):
         self.branch("a-link", a_link)
         self.assertEqual(aggregate.from_branches("r9", ["a-link"], self.root), [f"a-link: took {self.own('sim-fire', 'record-try8.json')}"])
         self.assertFalse((self.root / self.own("sim-fire", "sim.csv")).is_symlink() or (self.root / self.own("sim-fire", "sim.csv")).exists())
+
+    def fought(self, job: str, data: bytes | None, attempt: int = 1, state: str = "done", **record) -> None:
+        """A simulator job's record and both its CSV files, and the settings file when `data` is given."""
+        self.sim(job, attempt, state, files={"sim.csv": b"rows", "summary.csv": b"table", **({} if data is None else {"sim.json": data})})
+        if record:
+            path = self.root / self.own(job, f"record-try{attempt}.json")
+            path.write_text(json.dumps({**json.loads(path.read_text()), **record}))
+
+    def setting_gaps(self) -> list[str]:
+        return [gap for gap in aggregate.collect("r9", self.root)["gaps"] if "setting" in gap]
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_the_settings_file_arrives_and_two_roms_of_one_setting_are_a_gap(self) -> None:
+        other, later = "3" * 40, {"all": {"tms": "later"}}
+        self.repository()
+        self.branch("slot-3", lambda: self.fought("sim-fire", settings_file()))
+        self.branch("slot-4", lambda: self.fought("sim-water", settings_file("b" * 12, other), rom_sha1=other))
+        self.branch("slot-5", lambda: self.fought("sim-grass", settings_file("c" * 12, levers=later)))  # another setting: it differs on purpose
+        self.branch("slot-6", lambda: self.fought("sim-ice", settings_file("c" * 12, levers=later)))
+        lines = aggregate.from_branches("r9", [f"slot-{n}" for n in (3, 4, 5, 6)], self.root)
+        for job in ("sim-fire", "sim-water", "sim-grass", "sim-ice"):
+            self.assertTrue(any(line.endswith(f"took {self.own(job, 'sim.json')}") for line in lines), job)
+        m = aggregate.collect("r9", self.root)
+        asked = {"mode": "controlled", "seed": 0, "skill": "average", "healed": False, "levers": {"all": {}}}
+        self.assertEqual(m["jobs"][1]["sim"], [{"config": "b" * 12, "rom_sha1": other, "setting": asked}])
+        self.assertEqual([(j["sim"][0]["config"], j["sim"][0]["rom_sha1"]) for j in m["jobs"]], [(CONFIG, ROM), ("b" * 12, other), ("c" * 12, ROM), ("c" * 12, ROM)])
+        said = [line for line in aggregate.summary(m) if "setting" in line]
+        self.assertEqual(said, [f"GAP: simulator jobs of one setting differ in configuration or ROM: config {CONFIG} on ROM {ROM[:10]}: 1 (sim-fire); "
+                                f"config {'b' * 12} on ROM {other[:10]}: 1 (sim-water); the setting is {json.dumps(asked, sort_keys=True)}"])
+
+    def test_one_setting_is_what_was_asked_and_not_what_it_was_fought_with(self) -> None:
+        self.describe(games={}, jobs=["sim-fire", "sim-water"])
+        self.fought("sim-fire", settings_file())
+        for asked in ({"seed": 1}, {"skill": "weak"}, {"healed": True}, {"mode": "played"}, {"levers": {"all": {}, "ROXANNE": {"tms": "later"}}}):
+            with self.subTest(asked=asked):
+                self.fought("sim-water", settings_file("b" * 12, **asked))
+                self.assertEqual(self.setting_gaps(), [])
+        self.fought("sim-water", settings_file("b" * 12))  # the same ROM, another configuration: an emulator or a save that is not the same
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["complete"], m["comparable"], len(self.setting_gaps())), ("yes", "yes", 1))
+        self.fought("sim-water", settings_file())
+        self.assertEqual(self.setting_gaps(), [])
+        self.fought("sim-water", settings_file("b" * 12), 2, "failed")  # it is listed as failed, and its tables are not counted
+        self.assertEqual(self.setting_gaps(), [])
+
+    def test_a_settings_file_that_does_not_say_is_said_to_be_unknown(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"])
+        whole = json.loads(settings_file())
+        run = whole["runs"][0]
+        junk = [b"{", b"\xff", b"[]", b'{"runs": []}', b'{"runs": {"a": 1}}', b'{"runs": [{}]}']
+        junk += [json.dumps({"runs": [run, bad]}).encode() for bad in (
+            {**run, "config": "x"}, {**run, "config": 7}, {**run, "settings": []}, {**run, "settings": {**run["settings"], "rom": "x"}},
+            {**run, "settings": {"rom": ROM}})]
+        gap = ("1 simulator jobs have no settings file that says their setting, configuration and ROM, and are compared with no other: sim-fire")
+        for data in junk:
+            with self.subTest(data=data):
+                self.fought("sim-fire", data)
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["jobs"][0]["sim"], self.setting_gaps()), ("unknown", [gap]))
+        (self.root / self.own("sim-fire", "sim.json")).unlink()
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["jobs"][0]["sim"], m["jobs"][0]["missing_results"], m["failed"]["jobs"]), ("unknown", [self.own("sim-fire", "sim.json")], ["sim-fire"]))
+        self.assertEqual(self.setting_gaps(), [gap])
+        self.record("sim-fire", 2, "done", command=["python3", "tests/play/smoke.py", "--out", self.own("sim-fire", "sim.csv")])
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["complete"], "sim" in m["jobs"][0], self.setting_gaps()), ("yes", False, []))  # no other command writes one
+
+    def check(self) -> int:
+        """What `aggregate.py r9 --check` ends with in the made-up folder."""
+        with mock.patch.object(aggregate.collect, "__defaults__", (self.root,)), contextlib.redirect_stdout(io.StringIO()):
+            return aggregate.main(["r9", "--check"])
+
+    def test_a_settings_file_that_names_another_rom_than_the_record_is_not_shown_comparable(self) -> None:
+        other, third = "3" * 40, "4" * 40
+        self.describe(games={}, jobs=["sim-fire"])
+        self.fought("sim-fire", settings_file())
+        self.assertEqual((aggregate.collect("r9", self.root)["comparable"], self.check()), ("yes", 0))
+        line = f"simulator job sim-fire: its record says ROM {ROM[:10]} and its settings file says ROM {other[:10]}"
+        why = "not shown comparable: 1 simulator jobs have a settings file that names another ROM than their record"
+        self.fought("sim-fire", settings_file(rom=other))
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["complete"], m["comparable"], self.check()), ("yes", "unknown", 1))
+        self.assertIn(f"GAP: {line}", aggregate.summary(m))
+        self.assertIn(why, m["gaps"])
+        runs = [json.loads(settings_file(config, rom))["runs"][0] for config, rom in (("a" * 12, third), ("b" * 12, ROM), ("c" * 12, other))]
+        self.fought("sim-fire", json.dumps({"runs": runs}).encode())  # every run of the file is looked at
+        self.assertIn(f"{line}, {third[:10]}", aggregate.collect("r9", self.root)["gaps"])
+        self.describe(games={}, jobs=["sim-fire"], recorded={"commit": COMMIT, "rom_sha1": other})
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["comparable"], "no")  # the record's ROM is not the round's: that stays the stronger word
+        self.assertIn(f"{line}, {third[:10]}", m["gaps"])
+        self.describe(games={}, jobs=["sim-fire"])
+        nameless = json.loads(settings_file())
+        del nameless["runs"][0]["settings"]["rom"]
+        self.fought("sim-fire", json.dumps(nameless).encode())  # it names no ROM: unknown, as a file that does not say, and nothing more
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["jobs"][0]["sim"], m["comparable"], self.check()), ("unknown", "yes", 0))
+
+    def test_two_long_settings_do_not_read_alike_in_their_gap_lines(self) -> None:
+        self.describe(games={}, jobs=["sim-fire", "sim-water", "sim-grass", "sim-ice"])
+        levers = {"all": {}, "per_boss": {f"BOSS_{n}": {"tms": "later", "levels": n} for n in range(12)}}  # as long as a stored levers file
+        for job, config, seed in (("sim-fire", "a", 0), ("sim-water", "b", 0), ("sim-grass", "c", 1), ("sim-ice", "d", 1)):
+            self.fought(job, settings_file(config * 12, levers=levers, seed=seed))  # the keys are sorted: levers come before seed
+        said = [gap.split("; the setting is ")[1] for gap in self.setting_gaps()]
+        self.assertEqual((len(said), len(set(said))), (2, 2), said)
+        self.assertEqual({text[:200] for text in said}, {said[0][:200]})  # what is kept for the reader is the same: the end tells them apart
+        self.assertTrue(all(len(text) < 260 for text in said), said)
+
+    def test_a_played_runs_own_keys_are_part_of_its_setting(self) -> None:
+        other, played = "3" * 40, {"mode": "played", "teams": "real", "replay": False, "after_loss": False, "levels": ""}
+        self.describe(games={}, jobs=["sim-fire", "sim-water"])
+        self.fought("sim-fire", settings_file(**played))
+        for key, value in (("teams", "sampled"), ("replay", True), ("after_loss", True), ("levels", "9" * 40)):
+            with self.subTest(key=key):
+                self.fought("sim-water", settings_file("b" * 12, **{**played, key: value}))
+                self.assertEqual(self.setting_gaps(), [])
+        self.fought("sim-water", settings_file("b" * 12, **played))  # they agree in all of them: one setting
+        self.assertEqual(len(self.setting_gaps()), 1)
+        self.fought("sim-water", settings_file(rom=other, **played), rom_sha1=other)
+        self.assertEqual(len(self.setting_gaps()), 1)
+
+    def test_a_settings_file_that_cannot_be_read_never_ends_in_a_traceback(self) -> None:
+        self.describe(games={}, jobs=["sim-fire"])
+        deep = lambda depth: settings_file(levers="DEEP").replace(b'"DEEP"', b"[" * depth + b"]" * depth)  # noqa: E731
+        huge = settings_file().replace(b'"seed": 0', b'"seed": ' + b"9" * 5000)
+        for name, data, unknown in (("brackets", b"[" * 200000, True), ("a setting far too deep", deep(200000), True), ("a number too large", huge, True),
+                                    ("a top that is no object", b"7", True), ("deep, and may be read", deep(990), False),
+                                    ("deeper, and may be read", deep(1400), False)):
+            with self.subTest(name):
+                self.fought("sim-fire", data)
+                m = aggregate.collect("r9", self.root)
+                json.dumps(m, indent=1)  # what main() writes
+                if unknown:
+                    self.assertEqual(m["jobs"][0]["sim"], "unknown")
+        saved, read = self.root / self.own("sim-fire", "sim.json"), Path.read_bytes
+
+        def refused(path: Path) -> bytes:
+            if path == saved:
+                raise PermissionError("no")
+            return read(path)
+
+        with mock.patch.object(Path, "read_bytes", refused):
+            m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["jobs"][0]["sim"], m["jobs"][0]["missing_results"], m["failed"]["jobs"]),
+                         ("unknown", [self.own("sim-fire", "sim.json") + " (cannot be read)"], ["sim-fire"]))
+
+    @unittest.skipUnless(shutil.which("git"), "needs git")
+    def test_a_settings_file_that_is_missing_or_a_link_is_held_to_the_rules_of_a_result_file(self) -> None:
+        outside = tempfile.TemporaryDirectory()
+        self.addCleanup(outside.cleanup)
+        away = Path(outside.name).resolve() / "away.json"
+        away.write_bytes(settings_file())
+        self.describe(games={}, jobs=["sim-fire"])
+        self.repository()
+        saved = self.root / self.own("sim-fire", "sim.json")
+
+        def a_link() -> None:
+            self.fought("sim-fire", None)
+            saved.symlink_to(away)
+
+        self.branch("a-link", a_link)
+        self.assertEqual(aggregate.from_branches("r9", ["a-link"], self.root)[1:], [f"a-link: took {self.own('sim-fire', name)}" for name in ("sim.csv", "summary.csv")])
+        self.assertFalse(saved.is_symlink() or saved.exists())  # not taken from the branch, as no link is
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["failed"]["jobs"], m["jobs"][0]["missing_results"]), (["sim-fire"], [self.own("sim-fire", "sim.json")]))
+        saved.symlink_to(away)  # a link that waits here
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["jobs"][0]["missing_results"], m["jobs"][0]["sim"]), ([self.own("sim-fire", "sim.json") + " (not a file of the job's own folder)"], "unknown"))
+        refused = " ".join(aggregate.results_from_branch("r9", "a-link", self.root))
+        self.assertIn(f"names {self.own('sim-fire', 'sim.json')}, which is not a file of the job's own folder: not taken", refused)
+        saved.unlink()
+        saved.write_bytes(b"")
+        self.assertEqual(aggregate.collect("r9", self.root)["jobs"][0]["missing_results"], [self.own("sim-fire", "sim.json") + " (empty)"])
 
     def test_a_missing_job_is_missing_and_a_failed_job_is_failed(self) -> None:
         self.record("sim-fire", 1, "done")
@@ -282,10 +469,12 @@ class MadeUp(unittest.TestCase):
                     self.game(name, again=True, commit=junk, rom_sha1=ROM)
                 m = aggregate.collect("r9", self.root)
                 self.assertEqual((m["comparable"], len(m["faults"])), ("unknown", 2))
+                self.assertEqual(m["gaps"][-1], NO_HASH)
         for name in names:
             self.game(name, again=True, commit="unknown", rom_sha1=ROM)  # what playthrough.py writes for a fact it cannot know
         m = aggregate.collect("r9", self.root)
         self.assertEqual((m["comparable"], m["faults"]), ("unknown", []))
+        self.assertEqual(m["gaps"][-1], "not shown comparable: whether every game and job ran on one commit and one ROM is not recorded")
         for name in names:
             self.game(name, again=True, commit=COMMIT, rom_sha1=ROM)
         self.assertEqual(aggregate.collect("r9", self.root)["comparable"], "yes")
@@ -297,6 +486,7 @@ class MadeUp(unittest.TestCase):
         self.describe(games={"r9a": names}, jobs=["sim-fire"], recorded={"commit": "x", "rom_sha1": ROM})
         m = aggregate.collect("r9", self.root)
         self.assertEqual((m["comparable"], m["faults"]), ("unknown", ["round.json: its commit is 'x', not 40 hex digits: not compared"]))
+        self.assertEqual(m["gaps"][-1], NO_HASH)  # the games and the job record theirs: it is round.json's that is no hash
 
     def test_a_round_with_something_missing_is_not_shown_comparable(self) -> None:
         names = ["fire-average-0-r9a", "water-average-0-r9a"]
