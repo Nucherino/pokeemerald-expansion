@@ -3,7 +3,7 @@ id: TLS-212
 team: tools
 owner_team: engineering
 title: A command that works through a folder: one rule in the teams' guide and in every role file
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the ledger of the audit, section 10, 18:38:53 to 18:39:20 UTC (Dec 30)
 depends_on: -
 paths: agents/teams/README.md, .claude/agents/coder.md, .claude/agents/senior-coder.md, .claude/agents/code-reviewer.md, .claude/agents/qa-release.md, .claude/agents/doc-keeper.md, .claude/agents/team-lead.md, .claude/agents/analyst.md, .claude/agents/artist.md, .claude/agents/inspector.md, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
 assignee: coder-173
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; cd agents/orchestrator/tests && python3 -m unittest test_check_config; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -65,3 +65,7 @@ It changes what every seat is told and adds a rule to the settings check: the ow
 - 2026-12-30, code-reviewer: verdict accept for commit ba82645b07209c65705d34e1d5cdb4d2e42f0138: Review of the documents of TLS-212 at ba82645b: accept; the changed sentences match check_config.py, the five printed lines match a run, and test_check_config passes (90 tests).
 - 2026-12-30, code-reviewer: verdict accept for commit d756d1397d6208ab1a894c88098c184f7c9f33dc: Second look at the documents of TLS-212 at d756d139: accept; no finding was open against it, the five printed lines in the documents match check_config.py, and the document checks pass.
 - 2026-12-30, orchestrator: The three lines above are the documents' writer's (doc-keeper-129) and the reviewer's two (accept at ba82645b, and at d756d139 after the other ticket's fix). Decisions on the notes: (1) the sentence over the quoted block in docs/ops/reference/approvals.md now names the writer's own run (Dec 30, 21:15 UTC, in a checkout that holds this ticket): kept; (2) the handoff's line that this ticket waits for the owner is the orchestrator's to put right; (3) the writer says that one temporary file of its own went into the scratchpad's root instead of its own folder and was removed: outside the repository, nothing else touched.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged as 7f9f76cb (code as reviewed at 119afde3, documents as reviewed at d756d139); its tests run on the merged state
+- 2026-12-30, orchestrator: Tests on the merged state, by the orchestrator in a checkout of its own at 7f9f76cb (Dec 30, 21:26:36 to 21:30:25 UTC, beside five emulators of the fourth landing's unit tests): `python3 -m unittest test_check_config test_routing test_reference test_pre_push`: Ran 227 tests in 227.871s, OK. On the audit branch at the merge: `check_config.py`: five lines, each ending 0 faults (the fifth: 9 role files and agents/teams/README.md hold the paragraph); `reference.py --check`: 6 reference pages checked, 0 differ; `tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; `ticket.py check`: 418 tickets, 0 faults; `tests/evidence_check.py`: 0 changed or missing. The twelve code files are byte for byte those of the reviewed commit 119afde3 (cmp); `.claude/settings.json` is unchanged.
+- 2026-12-30, orchestrator: testing to review. merged as one commit; the reviewer accepted the code at 119afde3 and the documents at d756d139, and the merged files are those; its tests passed on the merged state; QA next (batch L)
