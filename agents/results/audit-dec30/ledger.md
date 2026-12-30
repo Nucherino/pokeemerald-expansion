@@ -324,6 +324,7 @@ the week (about 405M of this count by the first reading alone; about 660M since 
 | 11:46 | 67.03M (61.64M and 5.38M for the one-hour cache counted at 2) | 122.16M (291 agents, each message once: QA 31.69M, coders and fixers 30.04M, reviewers 28.88M, writers of documents 26.06M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders and one writer still running) | Check machine 1 runs since 11:37 (the owner's O19; a caretaker seat, script only); its cost comes with its result. The seat probe's one cloud session: 1.61M | 190.79M [V] without check machine 1 | 10.19M in the 35 minutes since the row above, 0.29M a minute. The next mark (300M) is 109.21M away. The week's restart is read from the check machine's own session record (`rate_limit_info.resetsAt`, a seven-day limit): Dec 31, 19:00 UTC [V], the moment the plan had as [U] |
 | 12:26 | 71.82M (66.02M and 5.80M for the one-hour cache counted at 2) | 128.61M (306 agents, each message once: QA 33.23M, coders and fixers 32.60M, reviewers 30.35M, writers of documents 26.95M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders and one writer still running) | Check machine 1 has ended its part: 0.18M by these weights (0.20M with the one-hour cache at 2), from its session's own record as read at 12:12 (cache reads 1,206,819, cache writes 32,253, input 1,106, output 3,615); its last turn, a few calls, is not in that record yet [E for the last turn]. Machines 2 to 5 run since 12:16; not counted yet. The seat probe's one cloud session: 1.61M, as before | 202.24M [V but for the machine's last turn]: 200.43M of this session, 1.61M of the probe, 0.20M of check machine 1 | `cost_dedupe.py` at 12:26:30. By family: sonnet 117.48M, fable 68.17M, haiku 5.86M, opus 3.14M (without the cloud sessions, which are haiku). The 300M mark is about 98M away. About 11.5M in the 40 minutes since the last row |
 | 13:16 | 79.15M (72.70M and 6.45M for the one-hour cache counted at 2) | 137.06M (330 agents, each message once: coders and fixers 35.86M, QA 34.46M, reviewers 32.29M, writers of documents 28.96M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders and one writer still running) | All five check machines have ended their parts: about 1.10M together with the one-hour cache at 2 (machine 1: 0.20M; 3: 0.19M; 4: 0.27M; 5: 0.21M, each from its session's own record; machine 2: about 0.23M [E], summed from its transcript's messages, because its session's record holds no usage line). The seat probe's one cloud session: 1.61M, as before | 218.93M [V but for machine 2]: 216.22M of this session, 1.61M of the probe, 1.10M of the five machines | `cost_dedupe.py` at 13:16:13. By family: sonnet 125.83M, fable 74.85M, haiku 5.95M, opus 3.14M (without the cloud sessions, which are haiku). The 300M mark is about 81M away. About 16.7M in the 50 minutes since the last row: 20M an hour, which is more than the 15M an hour that reaches the plan's line of 660M at the week's restart, so the rate is watched from here |
+| 13:43 | 82.19M (75.50M and 6.69M for the one-hour cache counted at 2) | 143.90M (345 agents, each message once: coders and fixers 37.94M, QA 36.86M, reviewers 33.67M, writers of documents 29.95M, senior coders 3.14M, leads 2.14M, helpers 0.20M; three coders, two QA agents and one writer still running) | As at 13:16: the five check machines about 1.10M together, the seat probe's one cloud session 1.61M; none has run since | 228.80M [V but for machine 2]: 226.09M of this session, 1.61M of the probe, 1.10M of the five machines | `cost_dedupe.py` at 13:43:29. By family: sonnet 132.66M, fable 77.64M, haiku 5.95M, opus 3.14M (without the cloud sessions, which are haiku). The 300M mark is about 71M away. About 9.9M in the 27 minutes since the last row: 22M an hour |
 
 The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.62M at that second (each message once, the one-hour cache at
@@ -1078,3 +1079,72 @@ Times are UTC, Dec 30.
   TLS-138) stand as one commit each on the integration branch `t/w3g`, every file as reviewed, with the two
   generated pages written again; their builders' and reviewers' own lines are on the tickets with what the
   orchestrator decided on each note. A writer (doc-keeper-57) writes their documents.
+- 13:24: TLS-192 is merged (`50573675`, the opening text of the evidence check; the code is the same by its
+  syntax tree) and in `review`. The documents' reviewer accepts the six tickets' documents on `t/w3g` with two
+  passages to put right (a dated output block on the approvals page that held a line not printed at that
+  observation; a sentence of the tickets' README that was not so for a board that cannot be read).
+- 13:25: four of the six are merged, one commit each with their documents (TLS-148 `756fee1d`, TLS-187
+  `fcb9d53e`, TLS-178 `f5b26da9`, TLS-173 `fc95ffab`), every file as reviewed. A second writer (doc-keeper-58)
+  puts the two passages right and a reviewer that wrote none of it accepts them (`d192ace1`).
+- 13:27: TLS-175 (`1de9bb32`) and TLS-138 (`a5275e75`) are merged with their documents and the two
+  corrections. After this every file outside the tickets and the orchestrator's own records is the same on the
+  audit's branch as at the reviewed tip. The ticket tool refuses the move to `review` of TLS-178 and of TLS-175
+  at their own merges, rightly: each holds a page in its paths that TLS-138's documents also change, so both
+  move with TLS-138's commit. One commit's message says "all six in review" one commit early; the next says so.
+- 13:26: wave 4's results are read. TLS-154 (`9dbe55eb`): its reviewer says `fix` (a token table cut in the
+  middle of a row was counted as a smaller number with no gap); a second coder fixes it (`c3d0b9d2`) and the
+  second look accepts. TLS-129 (`5c6182cc`): accept; no changed line of `fleet.sh` or `batch.sh` takes part in
+  deciding what may start. Its reviewer's note is kept for the owner: a players job that is now recorded as
+  failed gets the one more try the queue gives the two players kinds, and where a dead launcher left sessions
+  running that try could start a second session on a game. The orchestrator reads the diff of the two scripts
+  itself before the merge.
+- 13:28 to 13:35: nine tickets are in `review` (TLS-183, DOC-029, TLS-192, TLS-148, TLS-175, TLS-187, TLS-178, TLS-173,
+  TLS-138). Two QA agents that built and reviewed none of it start, each in a checkout of its own, with five
+  and four tickets; both are asked for the guards' sentences (`check-scripts`, `gate`, `approvals`,
+  `test-folders`) that the third landing's reader will be given.
+- 13:36: TLS-190, TLS-186 and TLS-166 go to builders (coder-102, coder-103, coder-104). TLS-186 asked the
+  orchestrator to choose between two ways: chosen, the strict first one (a kind's setting `reads: everything`
+  for `script-check`; the whole tree is compared but for the two lists and records added in the job runner's
+  own two folders), because half of the kind's commands read files the build writes, which a fresh checkout of
+  the job's commit would not have. The setting is in `agents/config/resources.yaml`, a file under the guard
+  `approvals`: added to the ticket's paths with that note.
+- 13:42: TLS-154 and TLS-129 stand on the integration branch `t/w3h` (`92307423`), every file as reviewed, with
+  the one line of `agents/.gitignore` that TLS-129's reviewer asked for (allowed in the ticket's Log): tools_check
+  124 tests OK, 170 tests of four files of the orchestrator's folder OK, `aggregate.py r4 --check` prints what it
+  printed before, byte for byte. A writer (doc-keeper-59) writes their documents; the brief for a machine with
+  players gets no line that starts an interviewer by hand.
+- 13:44: the two QA agents of the nine merged tickets reported (started 13:32, each in a checkout of its own at
+  `0f5d5bf5`, neither had built or reviewed any of them): all nine `ready`, no must-fix; every claimed result was
+  reproduced, each new test fails on the old code, and nothing that was refused before passes. Their six
+  sentences for the guards (`approvals`, `gate` twice, `check-scripts`, `test-folders` twice) are kept for the
+  reader of the third landing; two of them name a loosening that was the ticket's purpose (TLS-138: a ticket's
+  file, the board and the closed list ask for the always-run checks only; one expectation of the floor test
+  lowered with it), which goes before the owner as a finding.
+- 13:48: TLS-183, TLS-192, TLS-175, TLS-138, DOC-029, TLS-148, TLS-187, TLS-178 and TLS-173 are `complete`
+  (`9c8f1b92`): QA's own line and mine in each Log. QA's findings went on as five tickets from
+  `agents/tickets/proposals/audit-dec30-ab.md`: TLS-195 (the evidence check: a stored file that may not be read;
+  two guides' line), TLS-196 (the ticket check names an archived ticket it cannot read), TLS-197 (the
+  interviewers' cost rows record UTC), DOC-031 (two inexact sentences), all four approved under O27; and TLS-198
+  (whether the queue tries a failed players job once more), which waits for the owner. The rest are Log lines for
+  the builders of TLS-174, TLS-188, TLS-193 and TLS-194. The QA checkouts and the nine tickets' worktrees are
+  removed (26G used, 44G free).
+- 13:47: wave 5 reported (started 13:38; three coders, three reviewers): TLS-190 (`24b162a4`: the queue holds a
+  pool job unless GitHub's `dev`, as last fetched, holds its commit) and TLS-186 (`672f73aa`: a `script-check`
+  job runs only where every tracked file is the job's commit's) accepted with notes; TLS-166 (`3c1cc41d`: the
+  page of unsafe paths shows each path's `Since` line) accepted with two should-fix gaps.
+- 13:51: the builders' and reviewers' own lines and my decisions are in the three Logs (`30b7026a`). TLS-190: a
+  shallow clone plans what its history shows under `dev` and holds the rest, accepted knowingly against the
+  brief's wording. TLS-186: four limits named for the documents. TLS-166: a second coder closes both gaps and two
+  of the notes before the merge, although the verdict was accept, because the script's own text promises the
+  refusal. TLS-191, TLS-188 and TLS-196 are assigned (coder-108, coder-109, coder-110).
+- 13:51: the documents of TLS-154 and TLS-129 are written (doc-keeper-59, `f8a1c02c` and `f2b81bdc` on `t/w3h`)
+  and accepted by a reviewer that wrote none of them, with one should-fix sentence. Decided: a second writer
+  (doc-keeper-60) corrects it and three more points before the merge (the file name's characters; a token file is
+  removed only before it is committed; the machine's brief warns before a start line is run again), and the
+  reviewer looks again; two texts inside `aggregate.py` go to TLS-143's builder.
+- 13:53: wave 6 started: the fix round of TLS-166 (coder-107) and the builds of TLS-191, TLS-188 and TLS-196,
+  three coders at once at most, each with a reviewer that did not build it.
+- 13:57: TLS-190 and TLS-186 stand together on the integration branch `t/w3i` (`8d14f9f1`), every file as
+  reviewed: `test_run_job` and `test_scheduler` together 105 tests OK, the generated pages 0 differ. A writer
+  (doc-keeper-61) writes their documents. Noted for a ticket: the generated page of the queue's kinds shows
+  neither a kind's `commit` nor its `reads`.

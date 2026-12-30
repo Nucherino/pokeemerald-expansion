@@ -55,3 +55,4 @@ One of these, on the owner's word:
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ab.md.
 - 2026-12-30, orchestrator: Stays `proposed`: it needs the owner's word (a rule on whether a paid job may be started a second time without a person looking). Put to the owner in the questions page with three options. No players job can start today.
+- 2026-12-30, orchestrator: From the documents' review of TLS-129 (Dec 30, at `f2b81bdc`): the machine's brief (`agents/players/fleet_machine.md`, step 3) told a worker to run the start line again after a launcher dies, which can start a second session on a game whose session still runs; the same doubt as the queue's second try. The brief gets a warning in TLS-129's documents (look first, report instead of starting again while one runs); the queue's rule is this ticket and waits for the owner.
