@@ -13,10 +13,10 @@ seen: 2
 found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four group audits, the seat probe, and the reviews of the gate's and the check machines' tickets
 evidence: agents/results/audit-dec30/audit/groups.json (the documentation group's findings 1, 3 and 4: pages were written while their subjects still changed; nothing looks again at output a page shows; a fix round cost almost a writing round); the Logs of DOC-010 to DOC-014 (each needed sentences corrected after a ticket merged beside it)
 depends_on: -
-paths: tests/docs_check.py, tests/README.md, docs/WORKFLOWS.md, agents/teams/docs.md
+paths: tests/docs_check.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, agents/teams/docs.md
 assignee: coder-53
 reviewer: -
-tests: python3 tests/docs_check.py; python3 -m unittest discover -s tests -p "test_docs*.py"
+tests: python3 tests/docs_check.py; python3 tests/tools_check.py
 tokens: 0
 ---
 
@@ -54,3 +54,6 @@ writer of the change and the docs team read those pages and no others.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
 - 2026-12-30, orchestrator: assignee set to 'coder-53' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: paths set to 'tests/docs_check.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, agents/teams/docs.md' (it was 'tests/docs_check.py, tests/README.md, docs/WORKFLOWS.md, agents/teams/docs.md').
+- 2026-12-30, orchestrator: tests set to 'python3 tests/docs_check.py; python3 tests/tools_check.py' (it was 'python3 tests/docs_check.py; python3 -m unittest discover -s tests -p "test_docs*.py"').
+- 2026-12-30, orchestrator: Put right before the build: the tests of `tests/docs_check.py` live in `tests/tools_check.py` (the class that makes a made-up repository), which the push gate's check `tools` runs; there is no `tests/test_docs*.py`, and a new file of that name would be run by no check. So `tests/tools_check.py` is added to the paths and the ticket's tests are the two commands the gate runs. Both scripts are check scripts of the gate: the change only adds (an option, and tests), and the plain run prints what it prints today.
