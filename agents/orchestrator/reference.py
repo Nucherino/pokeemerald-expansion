@@ -489,9 +489,10 @@ IN_THE_WAY_SHA256 = "bfe4a59ba8864ef2e43ff830b47daa1d8e7a54883e9404e948e564e859d
 def queue_and_locks(root: Path) -> str:
     resources = conf.load(root / RESOURCES)
     unchanged(root, LOCKS, ("Locks.in_the_way", "IN_THE_WAY_SHA256"))
-    kinds = table(["Kind", "Priority", "Emulators", "Cores", "Groups", "Time limit, minutes", "Retries", "Needs a model", "Left running", "May run"],
+    kinds = table(["Kind", "Priority", "Emulators", "Cores", "Groups", "Time limit, minutes", "Retries", "Needs a model", "Left running", "Commit", "Reads", "May run"],
                   [[code(name), code(kind["priority"]), cell(kind["emulators"]), cell(kind["cores"]), codes(kind["groups"]),
                     cell(kind["minutes"]), cell(kind["retries"]), cell(kind["needs_model"]), codes(kind.get("detached")),
+                    code(kind["commit"]) if "commit" in kind else "-", code(kind["reads"]) if "reads" in kind else "-",
                     codes([shlex.join(command["start"]) for command in kind["commands"]], between="; ")]
                    for name, kind in resources["job_kinds"].items()])
     spending = resources["spending"]  # named entry by entry: the owner's words are never copied
@@ -507,6 +508,10 @@ def queue_and_locks(root: Path) -> str:
         "The queue and the locks", [RESOURCES],
         f"As of {cell(resources['as_of'])}.",
         "## Kinds of job", kinds,
+        "Commit: `any` lets a pool machine run the kind on a commit that `dev` does not hold yet, and `on dev` runs it only on "
+        "a commit that `dev` holds (a kind without the setting is read as `on dev`).",
+        "Reads: `everything` compares every tracked file with the job's commit, not only the SOURCES of "
+        "`agents/orchestrator/run_job.py` (`whole_checkout` there says what is left out), and no other word runs.",
         "## Groups", "One checkout holds a group for one job at a time.",
         table(["Group", "What it holds"], [[code(name), cell(held)] for name, held in resources["groups"].items()]),
         "## Order of priorities", table(["Place", "Priority"], [[str(at), code(name)] for at, name in enumerate(resources["priorities"], 1)]),

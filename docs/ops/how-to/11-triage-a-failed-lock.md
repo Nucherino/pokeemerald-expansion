@@ -72,7 +72,7 @@ grep '^| `story-check` ' docs/ops/reference/queue-and-locks.md
 ```
 
 ```text
-| `story-check` | `blocking-test` | 4 | 4 | `story` | 150 | 1 | no | - | `uv run tests/play/story_check.py`; ...
+| `story-check` | `blocking-test` | 4 | 4 | `story` | 150 | 1 | no | - | `any` | - | `uv run tests/play/story_check.py`; ...
 ```
 
 The columns and the wait for a lock are in [the queue and the locks](../reference/queue-and-locks.md).

@@ -265,6 +265,16 @@ class Reference(unittest.TestCase):
     def test_a_changed_kind(self) -> None:
         self.assert_changes("queue-and-locks.md", "agents/config/resources.yaml", "minutes: 20", "minutes: 25", "| 25 |")
 
+    def test_the_commit_and_reads_of_each_kind(self) -> None:
+        kind = ("  {}:\n    priority: blocking-test\n    emulators: 0\n    cores: 1\n    groups: []\n    minutes: 20\n"
+                "    retries: 1\n    needs_model: false\n{}    commands: []\n")
+        with (self.root / "agents/config/resources.yaml").open("a") as made_up:  # job_kinds is its last entry
+            made_up.write(kind.format("whole", "    commit: any\n    reads: everything\n") + kind.format("held", "    commit: on dev\n"))
+        rows = [line[2:-2].split(" | ") for line in self.written()["queue-and-locks.md"].split("\n") if line.startswith("| ")]
+        at = [rows[0].index("Commit"), rows[0].index("Reads")]
+        shown = {row[0]: [row[place] for place in at] for row in rows if row[0] in ("`script-check`", "`whole`", "`held`")}
+        self.assertEqual(shown, {"`script-check`": ["-", "-"], "`whole`": ["`any`", "`everything`"], "`held`": ["`on dev`", "-"]})
+
     def test_a_changed_ticket_state(self) -> None:
         self.assert_changes("ticket-states.md", "agents/tickets/ticket.py", 'HELD = ["blocked"]', 'HELD = ["blocked", "complete"]',
                             "step 2, held, closed")
