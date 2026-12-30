@@ -12,15 +12,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-111](open/TLS-111-simulator-results-are-collected-from-a-m.md) | tools | engineering | Simulator results are collected from a machine's branch | normal | 1 | small |  | coder-5 | code-reviewer |
 | [TLS-123](open/TLS-123-the-board-shows-what-is-open.md) | tools | engineering | The board shows what is open | normal | 1 | small |  | coder-7 | code-reviewer |
 
-## Implementing (3)
+## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-108](open/TLS-108-the-spending-approval-says-what-it-cover.md) | tools | engineering | The spending approval says what it covers, and the scripts hold to it | high | 1 | normal | **yes** 2026-12-30 | coder-2 |  |
 | [TLS-112](open/TLS-112-a-check-may-be-made-of-parts-run-on-seve.md) | tools | engineering | A check may be made of parts run on several machines: the story check first | high | 1 | hard | **yes** 2026-12-30 | senior-coder-1 |  |
+| [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
-## Approved (16)
+## Approved (15)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -31,7 +32,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-121](open/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  |  |  |
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
 | [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  |  |  |
-| [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-110](open/TLS-110-the-launcher-reads-a-draw-and-writes-eac.md) | tools | engineering | The launcher reads a draw and writes each game's facts | normal | 1 | normal |  |  |  |
 | [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  |  |  |

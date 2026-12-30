@@ -3,7 +3,7 @@ id: TLS-142
 team: tools
 owner_team: engineering
 title: The seat probe is a script, and the probe the owner approved is run with it
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what the reviewer and QA of TLS
 evidence: agents/results/audit-delta.md, row T22 ("the first act of the next session is one probe with the real tools"); agents/orchestrator/check_config.py, its first lines ("a setting, not yet a proof"); agents/results/audit-dec30/ledger.md, decisions O10 and O18
 depends_on: -
 paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py, agents/results/audit-dec30/probe/
-assignee: -
+assignee: coder-9
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
@@ -84,3 +84,5 @@ owner approved has run once with it and its result is stored.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-e.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Yes: every seat (Recommended). Every seat of the table once, with its own model and effort (about 22 starts). Shows the tools and the model each seat really gets. (The question: may one fresh cloud session start each seat once, ask it only which tools it is offered, save the answers on its own branch and end, once TLS-109 is reviewed and on the session's branch; players and the interviewer not started.)"
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the reviewer and QA of TLS-107, or the script for the probe the owner approved on Dec 30; no decision about the game
+- 2026-12-30, orchestrator: assignee set to 'coder-9' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
