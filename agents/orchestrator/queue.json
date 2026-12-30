@@ -185,6 +185,52 @@
    "started": "2026-12-30T12:18:41Z",
    "heartbeat": "2026-12-30T12:18:41Z",
    "ended": "2026-12-30T12:39:37Z"
+  },
+  {
+   "id": "audit-dec30-sim-fire-92c1543dcd",
+   "kind": "sim-share",
+   "where": "here",
+   "commit": "89575ef3f0d4e81a911694daa9b9421c143535ed",
+   "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "command": [
+    "uv",
+    "run",
+    "agents/sim/sim.py",
+    "-j",
+    "4",
+    "--out",
+    "agents/results/rounds/audit-dec30-sim/jobs/audit-dec30-sim-fire-92c1543dcd/calibration_m1.csv",
+    "--summary",
+    "agents/results/rounds/audit-dec30-sim/jobs/audit-dec30-sim-fire-92c1543dcd/summary_calibration_m1.csv",
+    "--mode",
+    "controlled",
+    "--bosses",
+    "ROXANNE_1",
+    "--types",
+    "FIRE",
+    "--advice",
+    "full",
+    "partial",
+    "none",
+    "--delta",
+    "0",
+    "-n",
+    "20"
+   ],
+   "key": "sim-share --mode controlled --bosses ROXANNE_1 --types FIRE --advice full partial none --delta 0 -n 20 at 89575ef3f0d4e81a911694daa9b9421c143535ed rom 015f9ed3b7783a2c8a3d083925d49304634591b3",
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "4) B [the option chosen, as it was put to the owner on Dec 30 at 16:21 UTC: \"B (best fit): this machine, then once on one cloud machine, about 0.2\u20130.5 million tokens; it needs the simulator job type added to your spending approval, as a reviewed change, until Dec 31 19:00 UTC.\"]"
+   },
+   "round": "audit-dec30-sim",
+   "note": "60 fights, about 1 minutes at 2.5 a second",
+   "state": "waiting",
+   "tries": 0,
+   "slot": null,
+   "added": "2026-12-30T18:38:21Z",
+   "history": [
+    "2026-12-30T18:38:21Z queued"
+   ]
   }
  ]
 }
