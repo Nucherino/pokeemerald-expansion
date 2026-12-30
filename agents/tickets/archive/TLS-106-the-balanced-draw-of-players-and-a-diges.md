@@ -3,7 +3,7 @@ id: TLS-106
 team: tools
 owner_team: engineering
 title: The balanced draw of players, and a digest of interview answers proven on round 4
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -17,7 +17,7 @@ paths: agents/orchestrator/draw.py, agents/orchestrator/digest.py, agents/orches
 assignee: orchestrator
 reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 8 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py
-tokens: 0
+tokens: 555038
 ---
 
 ## What
@@ -33,6 +33,9 @@ The audit's steps 5.2 and 5.3 (the part without a model): a game's temper follow
 
 ## Paths
 `agents/orchestrator/draw.py`, `agents/orchestrator/digest.py`, `agents/orchestrator/tests/`, `agents/results/rounds/`, `docs/WORKFLOWS.md`
+
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
 
 ## Log
 - 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Build the centralized ticket system, resource configuration, locks, scheduler dry-run, collection system, testing routing, pre-push gate and evidence aggregation."
@@ -52,3 +55,4 @@ The audit's steps 5.2 and 5.3 (the part without a model): a game's temper follow
 - 2026-12-29, orchestrator: Review: accept with fixes, now made: the seed printed for an empty seed; a seed that is not UTF-8 is a refusal; tests for the last check before a draw is given out and for a type with four games; the guide no longer says travel follows from type and starter today (it does only with TRAVEL=mixed), and says the 139 is a floor.
 - 2026-12-30, orchestrator: Second look: accept.
 - 2026-12-30, the orchestrator: tests set to 'python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 8 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py' (it was 'python3 -m unittest discover -s agents/orchestrator/tests (test_draw.py: 7 tests, test_digest.py: 5 tests); python3 agents/orchestrator/digest.py r4 --check; python3 tests/docs_check.py; python3 tests/evidence_check.py').
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

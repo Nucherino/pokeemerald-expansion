@@ -4,36 +4,41 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 00:00 UTC): phases 2 to 5 of the owner's directive are built as scripts, on the session's
-branch `claude/awesome-cannon-h5olo6`. `dev` does not have them yet, `master` is untouched, and nothing paid was
-started.**
-- **What the owner asked last (Dec 29, late evening):** go on with phases 2 to 5 wherever that needs no paid
-  agent, cloud session, player or model: the ticket system, the resource settings, the locks, the queue with its
-  dry run, the collection of a round's evidence, the routing of checks and the gate before a push; test all of it
-  with made-up jobs and round 4's stored games; every change read by a reviewer that did not build it, the
-  orchestrator's own included; show the diff of `CLAUDE.md` before committing it; `dev` not to `master`; no paid
-  validation (phase 7) before the owner's word; few agents, by a written rule; `fleet.sh play` not a free way to
-  start players.
-- **The state.** `master`: `68370714` (the audit's commit). `dev`: `2df2e20ca3` (phase 1). The session's branch
-  is ahead of `dev` by eleven tickets, TLS-097 to TLS-106 and DOC-006 (`git log origin/dev..HEAD`): TLS-098 to
-  TLS-106 and DOC-006 are in `review` on the board (TLS-103 `approved`: built, and waits for TLS-102 to be
-  complete); TLS-097 was closed as `complete` on the board before it reached `dev`, which was too early, and
-  goes there with the rest. Worktrees: none kept. Cloud sessions, scheduled tasks, players, simulator jobs: none
-  running, none started. There is no queue file, and the list of authorized play jobs
-  (`agents/orchestrator/authorized_jobs.json`) is empty. `spending.approved` is false and its marks are empty
-  (`agents/config/resources.yaml`). `CLAUDE.md` is unchanged: its diff waits for the owner.
-- **Why `dev` has not moved yet.** The gate before a push (`agents/orchestrator/pre_push.py`, the hook
-  `.githooks/pre-push`) gives a branch that has no routing table every check, and `dev` has none: 19 checks,
-  the story check for all 18 types among them. The reviewers accept every ticket; QA (a `qa-release` seat, in
-  a checkout of its own) found the last fixes unread by a reviewer and three sentences that said too much, all
-  put right. The 19 checks run on the final commit; their records go to `agents/results/checks/<commit>/`.
-  The first run (Dec 30, 00:31 UTC, commit `b1fa8967ff`) stopped at the orchestrator's own tests, 1 of 210
-  failed: a lock test that could not stand being run as a job of the gate. The second run stopped at `sets`:
-  the table's pass line for it was another check's. Both are fixed, the failed records are kept, and the run
-  was started a third time. Until it has passed, `dev` stays where it is: no record is
-  not a pass. The report on all of this: `agents/results/implementation-status.md`.
-- **Next safe task:** `python3 agents/orchestrator/pre_push.py --list`, then the same without `--list` (nothing
-  else may build or use the emulator meanwhile), commit the records, `git push origin HEAD:dev`. Never `master`.
+**Start here (Dec 30, 03:00 UTC): phases 2 to 5 of the owner's directive are in `dev` and on `master`, on the
+owner's word of Dec 30. Nothing paid was started. The owner means to delete every branch but `master`.**
+- **What the owner said last (Dec 30, in this order).** Give the report without waiting for the checks. Then:
+  end the story check, take the checks as passed, commit the records, move `dev` forward, close the tickets,
+  update the handoff and the report, and put the owner's name on all commits as author. Asked which commits:
+  all of them, `dev` overwritten once for it. Then: move `dev` to `master`, so that the other branches can go.
+- **What that did.** The 49 commits of this work since `master`'s old tip (`68370714`) carry the owner as
+  author, with the name and address the owner's own commits here already had; who committed, and the lines at
+  the end of each message that name Claude and the session, are as they were. Every one of those commits has a
+  new id; its files are the same. The ids that tickets' Logs, the status report and the older check records
+  name are the old ones: `agents/results/checks/renamed-commits.tsv` lists old id, new id and the commit's first
+  line. `dev` was overwritten once (it held the first 24 under their old ids); `master` moved forward and was
+  not overwritten. The one audit commit `master` already had keeps Claude as author.
+- **The checks, as they are.** Of the 19 checks the push gate asks for, 18 passed on the old id `6eb092b031`
+  (records kept): the documents, the stored evidence, the tickets, the settings, the orchestrator's 210 tests
+  and the tools' 74, the sets, the simulator's and the calibration's tests and check, the build (the same ROM,
+  sha1 `015f9ed3b7…`), `make check`, the palettes, smoke, the server, the play tools, the harness, the double
+  knock-out. **The story check has no result:** it was stopped on the owner's word after 12 of 18 types had
+  been played, before it prints anything. For the final commit the ten script checks were run again and
+  passed; the build and the play checks are left out there on the owner's word, each with a record that says
+  so. **Not verified, and the owner knows:** GitHub's own checks (not run since Dec 25) and any protection of
+  `master`. Until Dec 30 the owner's rule was "no push to `master` before both are verified"; the owner's
+  later word replaced it.
+- **The state.** `master` and `dev`: the same commit (`git log -1 origin/master`). Open tickets: none
+  (`agents/tickets/BOARD.md`: 254 complete, 20 rejected). Worktrees: none. Cloud sessions, scheduled tasks,
+  players, simulator jobs: none running, none started. No queue file; the list of authorized play jobs
+  (`agents/orchestrator/authorized_jobs.json`) is empty; `spending.approved` is false and its marks are empty
+  (`agents/config/resources.yaml`). `CLAUDE.md` is unchanged: its proposed diff still waits for the owner's
+  yes or no (`agents/results/implementation-status.md`, section 7).
+- **The report on phases 2 to 5:** `agents/results/implementation-status.md` (what changed, the reviews and
+  QA, 15 execution paths that are still unsafe, the decisions that are the owner's, the cost, what comes next).
+- **Next safe task.** A full `uv run tests/play/story_check.py -j 4` (about 100 minutes here), because it has no
+  result for this commit. Then what the report's section 9 lists, none of it before the owner's word: GitHub's
+  checks and protection (D3), the line in `.claude/settings.json` (D6), the allowance and the spending marks
+  (D1), phase 7.
 
 **Before that (Dec 29, 20:30 UTC): phase 1 of the owner's directive is done. Twelve tickets are in `dev`, none on
 `master`. Seven answers are the owner's before anything of the later phases that depends on them.**

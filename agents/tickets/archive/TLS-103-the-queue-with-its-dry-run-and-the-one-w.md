@@ -3,7 +3,7 @@ id: TLS-103
 team: tools
 owner_team: engineering
 title: The queue with its dry run, and the one way a machine runs a job
-status: approved
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -17,7 +17,7 @@ paths: `agents/orchestrator/scheduler.py`, `agents/orchestrator/run_job.py`, `ag
 assignee: orchestrator
 reviewer: code-reviewer
 tests: agents/orchestrator/tests/test_scheduler.py (40 tests: made-up jobs, clock and checkout); scheduler.py replay agents/orchestrator/tests/lost-slot.json; tests/docs_check.py
-tokens: 0
+tokens: 739711
 ---
 
 ## What
@@ -33,6 +33,9 @@ The audit's steps 3.3 and 3.5 (the part that needs no machine): there is no queu
 
 ## Paths
 `agents/orchestrator/scheduler.py`, `agents/orchestrator/run_job.py`, `agents/orchestrator/WORKER.md`, `agents/orchestrator/tests/`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`, `agents/README.md`
+
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
 
 ## Log
 - 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Build the centralized ticket system, resource configuration, locks, scheduler dry-run, collection system, testing routing, pre-push gate and evidence aggregation."
@@ -51,3 +54,7 @@ The audit's steps 3.3 and 3.5 (the part that needs no machine): there is no queu
 - 2026-12-30, the orchestrator: tests set to 'agents/orchestrator/tests/test_scheduler.py (40 tests: made-up jobs, clock and checkout); scheduler.py replay agents/orchestrator/tests/lost-slot.json; tests/docs_check.py' (it was 'agents/orchestrator/tests/test_scheduler.py (25 tests: made-up jobs, clock and checkout); scheduler.py replay agents/orchestrator/tests/lost-slot.json; tests/docs_check.py').
 - 2026-12-30, orchestrator: QA (a qa-release seat, its own checkout, Dec 30): the fixes after the third look had been read by no reviewer. Read then by the same reviewer: accept; the rule on an unreadable entry holds for a start on this machine. Its note taken up: a pool job that had its slot before is still recorded as started (the rule held it too, so its machine's heartbeat was refused).
 - 2026-12-30, orchestrator: The reviewer's confirm of the last change (commit 223e065c3b): holds, accept. A damaged entry still holds a start on this machine; an assigned pool job's started, heartbeat and done go through beside it; the plan gives out no slot meanwhile.
+- 2026-12-30, orchestrator: approved to implementing. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
+- 2026-12-30, orchestrator: implementing to testing. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
+- 2026-12-30, orchestrator: testing to review. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

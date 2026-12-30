@@ -3,7 +3,7 @@ id: TLS-100
 team: tools
 owner_team: engineering
 title: One settings file for today's seats, the proposed seats kept apart
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -17,7 +17,7 @@ paths: `agents/config/`, `agents/orchestrator/check_config.py`, `agents/orchestr
 assignee: orchestrator
 reviewer: code-reviewer
 tests: agents/orchestrator/tests (test_conf, test_check_config); agents/orchestrator/check_config.py
-tokens: 0
+tokens: 960821
 ---
 
 ## What
@@ -34,6 +34,9 @@ Models and efforts are written in role files, launchers and documents (the audit
 ## Paths
 `agents/config/`, `agents/orchestrator/check_config.py`, `agents/orchestrator/tests/`, `agents/teams/drafts/`, `agents/teams/README.md`, `docs/WORKFLOWS.md`, `docs/README.md`
 
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
+
 ## Log
 - Dec 29, orchestrator (built it): `agents/config/models.yaml` lists today's eleven seats, read from the role files, the launchers and the day's agent records; nothing's model or effort changed. `agents/config/models.proposed.yaml` holds the owner's table and says it is not in force. `agents/orchestrator/conf.py` reads the settings files with nothing to install (a strict part of YAML; where PyYAML is installed a test reads every settings file with both and they must agree). `check_config.py` has a second rule, `seats`: role files, the three launchers' own defaults and the guide's role table against the settings file, and no script may name the proposal. Differs from the ticket: the drafts are in `agents/config/proposed-roles/`, not `agents/teams/drafts/`, and only two of the four are drafts. `code-reviewer` and `qa-release` are real role files in `.claude/agents/`: both seats existed today as plain agents with the same model and effort (Sonnet at medium, Sonnet at high), and a plain agent is offered the session tools, which a role file withholds. A session reads role files at its start, so they serve from the next session on. Tests: 12 for the reader, 6 for the rule with 13 hand-made changes that each must be reported. Waits for the reviewer of the batch.
 - Dec 29, orchestrator (built it): `agents/orchestrator/conf.py` reads a strict part of YAML with nothing installed; `agents/config/models.yaml` holds today's seats and `models.proposed.yaml` the owner's table, not in force; `check_config.py` has a second rule, `seats`; two role files for the reviewer and QA seats with the model and effort those seats already had. No seat's model or effort changed.
@@ -48,3 +51,4 @@ Models and efforts are written in role files, launchers and documents (the audit
 - 2026-12-29, the orchestrator: Second review, fixes: check_config knows more ways a launcher could set a model or an effort itself (${MODEL:=x}, a quoted MODEL=x, read MODEL, declare, ANTHROPIC_MODEL, CLAUDE_CODE_EFFORT_LEVEL=, -m, args.model =, set_defaults, --model=), a guide row for a seat that is not one, and the proposal's name in the Makefiles, .github, root scripts and agents/config. conf.py refuses the characters YAML readers disagree on (no-break space, line marks, carriage return, other controls).
 - 2026-12-29, orchestrator: Second review: accept, with two gaps, now closed: an effort put into the environment in another way in playthrough.py, and a second line about a seat in the guide that is worded another way, are faults.
 - 2026-12-30, orchestrator: Third look: accept; the two gaps give one fault each.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

@@ -3,7 +3,7 @@ id: TLS-102
 team: tools
 owner_team: engineering
 title: The pool's settings, the locks, and no rebuild beside a live emulator
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -17,7 +17,7 @@ paths: `agents/config/resources.yaml`, `agents/orchestrator/locks.py`, `agents/o
 assignee: orchestrator
 reviewer: code-reviewer
 tests: agents/orchestrator/tests/test_locks.py (31 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py
-tokens: 0
+tokens: 739711
 ---
 
 ## What
@@ -34,6 +34,9 @@ The audit's step 3.2: nothing says how many emulators a machine may run, which j
 
 ## Paths
 `agents/config/resources.yaml`, `agents/orchestrator/locks.py`, `agents/orchestrator/tests/`, `app/Makefile`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, `docs/ARCHITECTURE.md`
+
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
 
 ## Log
 - 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Build the centralized ticket system, resource configuration, locks, scheduler dry-run, collection system, testing routing, pre-push gate and evidence aggregation."
@@ -55,3 +58,4 @@ The audit's step 3.2: nothing says how many emulators a machine may run, which j
 - 2026-12-30, the orchestrator: tests set to 'agents/orchestrator/tests/test_locks.py (31 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py' (it was 'agents/orchestrator/tests/test_locks.py (18 tests, stand-ins for emulators); a real make -j4 with the ROM's sha1 compared; tests/docs_check.py').
 - 2026-12-30, orchestrator: The push gate's first real run (Dec 30, commit b1fa8967ff) failed here: test_what_the_job_did_not_start_is_neither_waited_for_nor_stopped started its by-hand processes with the environment of the gate's own job, mark included. The test now starts them without the mark; the 210 tests pass with MONOTYPE_JOB set. The lock's code is unchanged. Read by no reviewer yet.
 - 2026-12-30, orchestrator: The third reviewer on the lock test's fix (commit d8f436bde8): holds, accept. The test still proves its rule; no other test names the mark.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

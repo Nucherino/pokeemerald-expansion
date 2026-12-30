@@ -3,7 +3,7 @@ id: TLS-099
 team: tools
 owner_team: engineering
 title: fleet.sh play starts players only for a validated, authorized job
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -17,7 +17,7 @@ paths: `agents/players/fleet.sh`, `agents/players/batch.sh` (quoting only), `age
 assignee: orchestrator
 reviewer: code-reviewer
 tests: tests/tools_check.py (Fleet, Batch); the real play line run, starting nothing
-tokens: 0
+tokens: 960821
 ---
 
 ## What
@@ -35,6 +35,9 @@ tokens: 0
 ## Paths
 `agents/players/fleet.sh`, `agents/players/batch.sh` (quoting only), `agents/orchestrator/job_auth.py`, `agents/orchestrator/tests/`, `tests/tools_check.py`, `agents/players/README.md`, `agents/teams/README.md`, `docs/WORKFLOWS.md`
 
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
+
 ## Log
 - Dec 29, orchestrator (built it): `fleet.sh play` takes one word, `JOB=ID`, and nothing from the environment. `agents/orchestrator/job_auth.py` fetches `dev` from GitHub and reads the job from `agents/orchestrator/authorized_jobs.json` there (this checkout's copy is not read): kind and state, the owner's dated yes with its words, a last day, the job's commit against the folders a game is made of, the ROM's sha1, every setting by name and form, the settings that decide cost all present, and the number of games. Anything else: one line `no players ...`, exit 2 or 3, nothing started. The list is empty. `batch.sh` refuses a setting that is not plain words (a value could add an option to the launcher). Tests in `tests/tools_check.py` with stand-ins for everything that would start: 7 forms of the line without a job, 18 jobs that may not start, 7 checkouts that are not the job's, one authorized job that reaches the launcher with exactly its settings, 7 values in `batch.sh`. 41 assertions fail on the old scripts. Tried on this repository: the old line and a job's name both start nothing. `.claude/settings.json` is not changed. Left open, said in the documents: `batch.sh` and `playthrough.py` run by hand; a session that points `origin` elsewhere. Waits for the reviewer of the batch.
 - Dec 29, reviewer: accept with fixes. Must fix: a job could be started on any number of machines until its last day; the check's own folder was not compared and Python loaded a module planted beside it (tried: an untracked `datetime.py` or an edited `job_auth.py` started players through the approved line), so the sentence that a changed file authorizes nothing was untrue; the handoff still gave the old play lines. Should fix: a type or starter named twice; a yes with no words or an impossible date; `EVERY` and git's settings taken from the environment; a word of `scheduler.py` named that does not exist yet; a dead launcher cannot be resumed after the sources change. Held: no job, extra words, odd job names, a broken list, failing git or Python.
@@ -50,3 +53,4 @@ tokens: 0
 - 2026-12-29, the orchestrator: Second review, fix: a job starts only if dev's own agents/config/resources.yaml records the owner's spending approval (approved, a day up to today, the owner's words, the allowance check, marks); this checkout's copy does not count. tools_check has the ten ways it can be missing.
 - 2026-12-29, orchestrator: Second review (code-reviewer, a second pass on the fixes): accept. The play line reads the spending approval; taking that line out fails 11 tests.
 - 2026-12-30, orchestrator: Third look: accept.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

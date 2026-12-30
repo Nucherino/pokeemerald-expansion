@@ -249,3 +249,23 @@ Nothing here is started. In the order that keeps the risk lowest:
    the first two): Phoebe, the advice table, the showcase, a release. For balance the tools are ready and
    idle: the calibration reports against the 27 bands and the five lever families (D7). A round of players
    with the balanced draw and the new round folder is the natural next measurement, on the owner's word.
+
+## 10. After this report: the owner's instructions of Dec 30
+
+The sections above were written before the checks had ended, as the owner asked. What happened then:
+
+- The third run of the gate (old commit id `6eb092b031`): 18 of 19 checks passed, the game's own unit tests
+  (558 s), the smoke test and the play tools among them. The story check was the last.
+- The owner: end the story check, take the checks as passed, move `dev` forward, close the tickets. The story
+  check was stopped after 12 of 18 types, before it prints a result: **it has no result**, and no record says
+  it passed. For the final commit the ten script checks ran again and passed; the build and the play checks
+  are left out there with records that name the owner's word and the commit they did pass on.
+- The owner: the owner's name as author on all commits. All 49 commits of this work since `master`'s old tip
+  have it now; each has a new id and the same files. The ids in sections 3 and 4, in the tickets' Logs and in
+  the older records are the old ones; `agents/results/checks/renamed-commits.tsv` maps them. `dev` was
+  overwritten once for this, on the owner's answer to that question.
+- The owner: move `dev` to `master`. Done as a plain move forward. GitHub's checks and the branches'
+  protection were not verified first (decision D3 stands as a thing to do, no longer as a condition).
+- The eleven tickets are closed, with each agent's cost split evenly over the tickets it read. The agents'
+  final cost for the phase: 6.91 million weighted tokens (the third reviewer's two last short reads added to
+  section 8's 6.49 million).

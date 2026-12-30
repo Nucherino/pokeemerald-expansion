@@ -57,8 +57,8 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a record must be of the table's command with exit code 0, hold the passing line, and say the tree was clean; a
   check that plays the ROM counts only when it names the ROM the build's record names;
 - a merge commit is a commit of its own: merge by fast-forward, or run the checks again for the merge commit;
-- `master` takes no push while `master.pushes_allowed` in the routing file is false (it is: the owner, Dec 29),
-  and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
+- `master` takes no push while `master.pushes_allowed` in the routing file is false (it is true since Dec 30, on
+  the owner's word; GitHub's checks and the branches' protection were not verified first), and then only commits the remote's `dev` already holds, in a push of their own. `master`'s own table judges
   everything since `master`: a batch of several pushes to `dev` needs its checks run once more for the whole of
   it (`python3 agents/orchestrator/pre_push.py --base origin/master`) and those records pushed to `dev` first;
 - a build that was left out (`--skip`) leaves no ROM to tie a play check to: the play checks need a second

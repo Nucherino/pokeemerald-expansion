@@ -3,7 +3,7 @@ id: TLS-098
 team: tools
 owner_team: engineering
 title: A refused run folder has a time limit and a failure state; no job retries without end
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -17,7 +17,7 @@ paths: `agents/mcp/mcp_server.py`, `tests/tools_check.py`, `tests/play/check_ser
 assignee: orchestrator
 reviewer: code-reviewer
 tests: tests/tools_check.py (RefusedStart); tests/play/check_server.py with a real emulator
-tokens: 0
+tokens: 275789
 ---
 
 ## What
@@ -35,6 +35,9 @@ The refusal itself gets the limit, in `agents/mcp/mcp_server.py`, which is not h
 ## Paths
 `agents/mcp/mcp_server.py`, `tests/tools_check.py`, `tests/play/check_server.py`, `docs/WORKFLOWS.md`, `agents/README.md`
 
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
+
 ## Log
 - Dec 29, orchestrator (built it): the limit is in `agents/mcp/mcp_server.py`, which is not part of the experiment hash: a start waits 10 s and is refused; the third refusal in a row, or one 60 s after the first, raises `RunFolderGivenUp`, writes one line to `agents/runs/refused.jsonl` and refuses every later start of that name at once while the folder is in use. It is not a `ToolError` on purpose: the simulator's worker starts again on every `ToolError` and `OSError`, so only another kind of error ends it; the simulator then ends with its fights reported missing and a failure. The start tool turns it into a `ToolError` so that a player's server goes on. A start that succeeds clears the count. Five tests in `tests/tools_check.py`, one of them the simulator's own loop: all fail on the old server. `tests/play/check_server.py` passes. Checked in place of the ticket's line on recomputing a stored hash (a stored round's hash holds the emulator binary of its machine, which cannot be had here): `sim.py`, `real_teams.py` and everything under `app/` are unchanged since the audit's commit, and the evidence check passes. Not tried: a real second simulator on this machine. Waits for the reviewer of the batch.
 - Dec 29, reviewer: accept with fixes. Must fix: the sentence that the simulator then ends with its fights missing is false in general (tried with the simulator's own worker and a stand-in fight: one refused worker ended, the other three fought everything); the ticket's lines on an exit code, on since when the holder held the folder and on a count kept in a file were not met, and a job that is started again got three new tries. Should fix: an old refusal never aged, so a second one much later gave up at once. Note: a second simulator run that is wholly refused now reaches its end and writes its summary.
@@ -49,3 +52,4 @@ The refusal itself gets the limit, in `agents/mcp/mcp_server.py`, which is not h
 - 2026-12-29, the orchestrator: depends_on set to '-' (it was 'unknown').
 - 2026-12-29, orchestrator: Second review of the batch: the test of eight refusals at once caught a missing guard only 3 times in 5. It now holds each job up between its read and its write of the count, and fails every time without the guard (5 of 5, tried with the guard taken away in memory).
 - 2026-12-30, orchestrator: Fourth look (the reviewer of the queue's batch, Dec 30, on the ticket as it stands): accept. With the lock on the count taken out the eight-refusals test failed 10 of 10 runs, with it 0 of 10. Kept on purpose and said: a refusal older than 600 seconds is forgotten, so a job that asks less often than that is never given up.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

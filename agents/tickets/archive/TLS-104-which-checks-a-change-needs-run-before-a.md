@@ -3,7 +3,7 @@ id: TLS-104
 team: tools
 owner_team: engineering
 title: Which checks a change needs, run before a push, with a record per check
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -17,7 +17,7 @@ paths: `agents/config/test-routing.yaml`, `agents/orchestrator/pre_push.py`, `ag
 assignee: orchestrator
 reviewer: code-reviewer
 tests: agents/orchestrator/tests/test_pre_push.py (29 tests: the real routing table on fifteen made-up changes, the judging of output, and a made-up repository with the real script, the real hook and a made-up origin); pre_push.py --list on this phase's change; tests/docs_check.py
-tokens: 0
+tokens: 555038
 ---
 
 ## What
@@ -32,6 +32,9 @@ The audit's step 4.1: the table of checks by path is prose; nothing runs the che
 
 ## Paths
 `agents/config/test-routing.yaml`, `agents/orchestrator/pre_push.py`, `agents/orchestrator/tests/`, `.githooks/`, `agents/results/checks/`, `tests/evidence_check.py` (the new folder may grow), `docs/WORKFLOWS.md`, `tests/README.md`
+
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
 
 ## Log
 - 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Build the centralized ticket system, resource configuration, locks, scheduler dry-run, collection system, testing routing, pre-push gate and evidence aggregation."
@@ -55,3 +58,4 @@ The audit's step 4.1: the table of checks by path is prose; nothing runs the che
 - 2026-12-30, orchestrator: The reviewer's confirm of the last change (commit 223e065c3b): holds, accept. A check a push adds runs and passes without a second party; a redefined check is still refused at both steps.
 - 2026-12-30, orchestrator: The push gate's second real run (Dec 30, commit d8f436bde8) stopped at the check sets: the table's pass line for it was another check's, and check_sets.py prints nothing when all is well. The entry now passes an empty output and fails on any line; a test judges the real table's entry. The other checks' pass lines were compared with what their scripts print.
 - 2026-12-30, orchestrator: The third reviewer on the sets entry (commit f721b62ebf): holds, accept. Its note taken up as it proposed: the palettes entry now needs a count above zero and fails on a FAIL line. Kept as it is and said by the reviewer: a script that prints nothing when all is well cannot be told from one that checked nothing.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

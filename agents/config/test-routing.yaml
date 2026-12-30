@@ -5,8 +5,8 @@
 # that table also has what a person looks at (a picture, a sheet, a report's pictures), which no rule here stands for.
 as_of: "2026-12-29"
 master:
-  pushes_allowed: false
-  why: "the owner, Dec 29: no push to master before GitHub Actions and the branch protections are verified"
+  pushes_allowed: true
+  why: "the owner, Dec 30: move dev to master (until then: not before GitHub Actions and the branch protections are verified; neither is verified)"
 # Who may decide that one check is left out for one commit (pre_push.py --skip): never the one who built the change.
 second_parties: [owner, code-reviewer, qa-release]
 # The order checks run in. A tier with a failure stops the run: the tiers after it are not run and have no record.

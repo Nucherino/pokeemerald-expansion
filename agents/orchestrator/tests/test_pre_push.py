@@ -643,7 +643,7 @@ class Hook(unittest.TestCase):
         self.assertTrue(os.access(hook, os.X_OK))
         self.assertIn("refs/heads/dev|refs/heads/master)", hook.read_text())
         self.assertIn("It is not GitHub's branch protection", hook.read_text())
-        self.assertIs(TABLE["master"]["pushes_allowed"], False)  # the owner, Dec 29: not before Actions and the branch rules are verified
+        self.assertIs(TABLE["master"]["pushes_allowed"], True)  # the owner, Dec 30: move dev to master (Dec 29 it was: not before Actions and the branch rules are verified)
 
 
 if __name__ == "__main__":

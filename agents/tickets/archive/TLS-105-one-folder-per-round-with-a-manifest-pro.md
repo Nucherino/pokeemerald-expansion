@@ -3,7 +3,7 @@ id: TLS-105
 team: tools
 owner_team: engineering
 title: One folder per round with a manifest, proven on round 4
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -17,7 +17,7 @@ paths: `agents/orchestrator/aggregate.py`, `agents/orchestrator/tests/`, `agents
 assignee: orchestrator
 reviewer: code-reviewer
 tests: agents/orchestrator/tests/test_aggregate.py (14 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py
-tokens: 0
+tokens: 555038
 ---
 
 ## What
@@ -33,6 +33,9 @@ The audit's steps 3.6 and 5.4: a round's results are spread over two folders and
 
 ## Paths
 `agents/orchestrator/aggregate.py`, `agents/orchestrator/tests/`, `agents/results/rounds/`, `tests/evidence_check.py` (the new folder may grow), `docs/WORKFLOWS.md`, `docs/README.md`
+
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
 
 ## Log
 - 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Build the centralized ticket system, resource configuration, locks, scheduler dry-run, collection system, testing routing, pre-push gate and evidence aggregation."
@@ -52,3 +55,4 @@ The audit's steps 3.6 and 5.4: a round's results are spread over two folders and
 - 2026-12-30, orchestrator: Second look: accept. Test gap closed: an exit code of false or 0.0 is not 0.
 - 2026-12-30, the orchestrator: tests set to 'agents/orchestrator/tests/test_aggregate.py (14 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py' (it was 'agents/orchestrator/tests/test_aggregate.py (10 tests: round 4's stored games read where they lie, and a made-up round with three machines' branches, a job left out and a failed one); aggregate.py r4 --check; tests/evidence_check.py').
 - 2026-12-30, orchestrator: QA: ready. The reviewer on the one-line test change: accept.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

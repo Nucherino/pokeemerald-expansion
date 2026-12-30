@@ -3,7 +3,7 @@ id: DOC-006
 team: docs
 owner_team: documentation
 title: The five lever families and the rule on who starts agents, the same in every document
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -17,7 +17,7 @@ paths: agents/sim/README.md, agents/teams/README.md, agents/teams/balance.md, do
 assignee: orchestrator
 reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 tests/evidence_check.py; sha1 of agents/sim/sim.py and agents/sim/real_teams.py unchanged
-tokens: 0
+tokens: 555038
 ---
 
 ## What
@@ -32,6 +32,9 @@ The documents outside the simulator's hashed files name the five families the sa
 
 ## Paths
 `docs/`, `agents/teams/`, `agents/README.md`, `agents/sim/README.md`
+
+## Decided
+2026-12-30: complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.
 
 ## Log
 - 2026-12-29, the orchestrator: the owner's yes of 2026-12-29 recorded: "Keep the D7 five-family balance terminology consistent in external documentation without casually modifying hashed simulator components."
@@ -50,3 +53,4 @@ The documents outside the simulator's hashed files name the five families the sa
 - 2026-12-29, the orchestrator: testing to review.
 - 2026-12-29, orchestrator: Review: accept. One sentence corrected after it: the first line of calibration/pacing.py says lever 5 and does not count four.
 - 2026-12-30, orchestrator: Second look: accept.
+- 2026-12-30, orchestrator: review to complete. Accepted by its reviewer at the last look and checked by QA; every finding is in the Log. Of the 19 checks, 18 passed on these files (records under commit 6eb092b031); the story check was stopped after 12 of 18 types on the owner's word of Dec 30 and has no result. Goes to dev and master on the owner's word of Dec 30.

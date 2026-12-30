@@ -17,7 +17,7 @@ paths: `agents/teams/worktree.sh`, `tests/tools_check.py`, `docs/WORKFLOWS.md`, 
 assignee: orchestrator
 reviewer: code-reviewer
 tests: tests/tools_check.py (Worktree); a real worktree made and removed
-tokens: 0
+tokens: 275789
 ---
 
 ## What
