@@ -3,7 +3,7 @@ id: TLS-176
 team: tools
 owner_team: engineering
 title: The gate's line about the hook holds in three more cases
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review and QA of TLS-116 (the ticket's Log, Dec 30): without `git`
 depends_on: -
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py
 assignee: coder-71
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -55,3 +55,9 @@ printed whenever the script ends.
 - 2026-12-30, coder-72: coder-72: TLS-176 (405d267c, d384d39b): `--gate` prints no hook line and matches the script at 4508e125 (45 comparisons per buffering mode, 0 differ); a line that cannot be written changes no exit code; 2 new tests, 2 `--gate` expectations changed; test_pre_push + test_routing 76 OK, reference 0 differ, check_config and docs_check clean; orchestrator folder 502 of 503, the one failure is TLS-127's lock test with another worktree's emulator running.
 - 2026-12-30, code-reviewer: verdict accept for commit d384d39b17200463e3d32e5cc8148d9bf88a028c: Re-review of TLS-176 at d384d39b: accept. --gate matches 4508e125 in 192 comparisons, an unwritable hook line changes no exit code, both fixes are shown by tests, 503 orchestrator tests pass; one how-to sentence (01-check-branch-and-gate-status.md:122) is for the writer at the merge.
 - 2026-12-30, orchestrator: The two lines above are the fix round's coder's own (coder-72) and the second look's own (a reviewer that built neither round). The round built what the orchestrator decided: `--gate`, which the hook runs, prints no line about the hook and matches the script at 4508e125 in every case the reviewer compared (192), and a line that cannot be written changes no exit code on the other ways out. Two expectations of the first builder's tests changed with that decision (the rows about the line after `--gate`); no other assertion changed. For the writer at the merge: docs/WORKFLOWS.md ('Install it once per clone': `--gate` says nothing about the hook) and docs/ops/how-to/01-check-branch-and-gate-status.md step 7 (other spellings of this checkout's `.githooks` folder read as installed). The reviewer's note on a caller that runs main() in the same process with standard output as a string is left: no such caller exists.
+- 2026-12-30, code-reviewer: verdict accept for commit e8a10ce9198dc1bb400a045b6c34c385a39aae56: Review of the documents of TLS-176 at e8a10ce9198dc1bb400a045b6c34c385a39aae56: accept with one should-fix; how-to 08 line 30 still says anything but `.githooks` needs setting up.
+- 2026-12-30, code-reviewer: verdict accept for commit 8601cd6a05fdc5f62b8edf8beace657d83719de5: Second look at the documents of TLS-176 at 8601cd6a: accept; how-to 08 now agrees with hooked() and how-to 01; the three checks passed.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own (the first with one point to put right, which doc-keeper-52 did in `8601cd6a`: how-to 08 now counts another spelling of this checkout's own `.githooks` folder as installed, as how-to 01 does). The code (`d384d39b`, accepted at its second look) and its documents (doc-keeper-51, `a77067b1`, and the fix) are merged onto the audit's branch as one commit, `f2ec9db2`. The whole batch's tree at `16933118` equals the reviewed one at `8601cd6a` outside the records. The writer's wording differs from the builder's in one place, checked by the reviewer against the script: not every way out prints the line (`--help` and a mistyped option print none). pre_push.py is a guarded file (`gate`): a second party's sentence for it is asked of QA and goes to the landing's reader. QA is next.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

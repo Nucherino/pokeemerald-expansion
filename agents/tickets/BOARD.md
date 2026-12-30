@@ -2,22 +2,27 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (12)
+## Review (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-189](open/TLS-189-the-page-of-the-gate-s-checks-names-a-gu.md) | tools | engineering | The page of the gate's checks names a guarded file that is not there without saying it exists | high | 1 | small |  | coder-80 |  |
+| [TLS-189](open/TLS-189-the-page-of-the-gate-s-checks-names-a-gu.md) | tools | engineering | The page of the gate's checks names a guarded file that is not there without saying it exists | high | 1 | small |  | coder-80 | code-reviewer |
+| [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  | coder-65 | code-reviewer |
+| [TLS-152](open/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 | code-reviewer |
+| [TLS-176](open/TLS-176-the-gate-s-line-about-the-hook-holds-in.md) | tools | engineering | The gate's line about the hook holds in three more cases | low | 2 | small |  | coder-71 | code-reviewer |
+| [TLS-155](open/TLS-155-the-digest-lists-the-first-hand-answers.md) | tools | player-experience | The digest lists the first-hand answers | low | 1 | small |  | coder-75 | code-reviewer |
+
+## Implementing (7)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
 | [TLS-175](open/TLS-175-the-settings-check-reads-a-committed-loc.md) | tools | engineering | The settings check reads a committed local settings file too | normal | 2 | small |  | coder-84 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  | coder-65 |  |
-| [TLS-152](open/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 |  |
 | [TLS-173](open/TLS-173-the-lock-script-s-message-for-a-damaged.md) | tools | engineering | The lock script's message for a damaged file says what can be checked | low | 2 | small |  | coder-92 |  |
-| [TLS-176](open/TLS-176-the-gate-s-line-about-the-hook-holds-in.md) | tools | engineering | The gate's line about the hook holds in three more cases | low | 2 | small |  | coder-71 |  |
 | [TLS-178](open/TLS-178-the-seat-probe-counts-a-message-once-and.md) | tools | engineering | The seat probe counts a message once, and the cost script's opening text says what a row is | low | 2 | small |  | coder-88 |  |
 | [TLS-183](open/TLS-183-the-evidence-check-the-edges-its-reviewe.md) | tools | engineering | The evidence check: the edges its reviewers left open | low | 2 | small |  | coder-90 |  |
 | [TLS-187](open/TLS-187-the-workflow-s-test-says-where-its-two-r.md) | tools | engineering | The workflow's test says where its two readers still differ | low | 2 | small |  | coder-86 |  |
 | [TLS-148](open/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  | coder-82 |  |
-| [TLS-155](open/TLS-155-the-digest-lists-the-first-hand-answers.md) | tools | player-experience | The digest lists the first-hand answers | low | 1 | small |  | coder-75 |  |
 
 ## Approved (22)
 

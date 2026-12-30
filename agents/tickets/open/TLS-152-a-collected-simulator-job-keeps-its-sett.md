@@ -3,7 +3,7 @@ id: TLS-152
 team: tools
 owner_team: balance
 title: A collected simulator job keeps its settings file, and the manifest sets the jobs side by side
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/leads.json, balance: BAL-F4 and BAL-O
 depends_on: TLS-134
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py
 assignee: coder-73
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_aggregate.py; python3 agents/orchestrator/aggregate.py r4 --check
 tokens: 0
 ---
@@ -55,3 +55,9 @@ jobs of different settings, which differ on purpose).
 - 2026-12-30, coder-74: coder-74, commit 72d99a8c: a settings file naming another ROM than the record is a GAP and the round is not shown comparable; long settings in GAP lines end in a hash; a too deep or unreadable settings file reads as unknown; played-run keys tested. test_aggregate 29 OK, r4 --check unchanged, reference and docs checks clean; whole folder 479 with 8 failures (4 full disk, passed alone; 4 known load ones).
 - 2026-12-30, code-reviewer: verdict accept for commit 72d99a8c3376b1d40cd4a17e9626ab6c3a699b81: Review of TLS-152 at 72d99a8c: accept. The four should-fix findings are fixed and shown by tests; aggregate test 29 OK; r4 --check is identical on the three scripts (exit 1); the orchestrator's folder ran 479 tests with 1 known load failure. Notes: evidence-manifest.md's `comparable` row should mention the settings-file ROM (writer, at the merge).
 - 2026-12-30, orchestrator: The two lines above are the fixer's and the second look's own (accept at `72d99a8c`). The fixer's four failures of the whole folder that it names 'full disk' were the machine's: its disk allowance was used up for some minutes around 11:56 UTC by agents' scratch copies (the ledger's log); it ran that test file again alone and it passed. For the documents at the merge: docs/WORKFLOWS.md, 'A round's evidence', and the page of the evidence manifest (the rows `comparable`, `gaps`, `missing_results` and a new row `sim`), as the fixer's text proposes. Notes kept for TLS-154, which changes the same script next: a job record (not a settings file) nested too deep would probably still end in a traceback (`command_of`, `tries_of`); one line in `runs_in` that no test needs.
+- 2026-12-30, code-reviewer: verdict accept for commit e8a10ce9198dc1bb400a045b6c34c385a39aae56: Review of the documents of TLS-152 at e8a10ce9198dc1bb400a045b6c34c385a39aae56: accept; the settings file, `sim` and the three gaps read as aggregate.py does them.
+- 2026-12-30, code-reviewer: verdict accept for commit 8601cd6a05fdc5f62b8edf8beace657d83719de5: Second look at the documents of TLS-152 at 8601cd6a: accept; the diff was reread, docs_check, reference --check and ticket check passed.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own (it tried the three gaps in made-up job folders: another ROM gives the gap and makes `comparable` unknown; one setting with two configurations gives a gap and stays comparable; a missing or bad settings file reads unknown). The code (`72d99a8c`, accepted by its reviewer after one fix round) and its documents (doc-keeper-51, `ce6d156c`: docs/WORKFLOWS.md, the manifest's reference page, the learners' first diagram) are merged onto the audit's branch as one commit, `0a90e881`. The whole batch's tree at `16933118` equals the reviewed one at `8601cd6a` outside the records. `agents/orchestrator/WORKER.md` lists no result files, so it was not changed. QA is next.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

@@ -3,7 +3,7 @@ id: TLS-189
 team: tools
 owner_team: engineering
 title: The page of the gate's checks names a guarded file that is not there without saying it exists
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the orchestrator, Dec 30, on the integration branch with TLS-141's tab
 depends_on: -
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py
 assignee: coder-80
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_reference.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -60,3 +60,9 @@ passes on the page as the script writes it, with TLS-141's table as with today's
 - 2026-12-30, coder-80: coder-80: reference.py marks a guard's or rule's named file that git's index does not list, "(no such file today)"; three new tests in test_reference.py (27 OK, fail on the old script), --check 0 differ, docs_check 0 missing also with TLS-141's table; orchestrator folder 500 tests had 9 failures and 1 error (7 full disk, 3 TLS-127), all 10 pass alone.
 - 2026-12-30, code-reviewer: verdict accept for commit 0af48f790d537e6cd15e215f5b90074599ace1c9: Review of 0af48f79: accept. All "Accepted when" lines met; today's page unchanged, TLS-141's table passes docs_check with three names marked, the new tests fail on the old script. Notes only (SHA-256 index misread; WORKFLOWS should say the page follows git's index). Orchestrator tests: 500 run, only the two known load failures (TLS-127).
 - 2026-12-30, orchestrator: The two lines above are the builder's own (coder-80) and the reviewer's own (it did not build it). 'In the repository' is what git's index lists, read as bytes without starting a program, so two checkouts of one commit write the same page and an untracked file changes nothing; the reviewer showed it with two clones. The builder's 9 failures and 1 error in the whole folder of tests came from the disk that was full at about 11:50 UTC (7) and the known load tests (3); all ten passed alone, and the reviewer's own run of 500 tests had only the two known load failures. For the writer at the merge: docs/WORKFLOWS.md, 'Reference pages' (the page follows git's index; run the script again after `git add` or `git rm` of a guarded name; a split or sparse index is refused). The reviewer's three notes on reference.py (a SHA-256 checkout's index is misread without a refusal; an absent name with `|` is escaped twice; a tracked file deleted from disk keeps its code span) are passed to TLS-166, which changes the script next.
+- 2026-12-30, code-reviewer: verdict accept for commit e8a10ce9198dc1bb400a045b6c34c385a39aae56: Review of the documents of TLS-189 at e8a10ce9198dc1bb400a045b6c34c385a39aae56: accept; the paragraph under "Reference pages" matches reference.py.
+- 2026-12-30, code-reviewer: verdict accept for commit 8601cd6a05fdc5f62b8edf8beace657d83719de5: Second look at the documents of TLS-189 at 8601cd6a: accept; the diff was reread, docs_check, reference --check and ticket check passed.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own (it tried an untracked and an absent name, and a split index, in a made-up repository). The code (`0af48f79`, accepted by its reviewer) and its documents (doc-keeper-51, `b5112699`: docs/WORKFLOWS.md, 'Reference pages') are merged onto the audit's branch as one commit, `25b7b7cf`. The whole batch's tree at `16933118` equals the reviewed one at `8601cd6a` outside the records, and with TLS-141's table the documents check passes (0 missing paths), which is what this ticket was for. QA is next.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

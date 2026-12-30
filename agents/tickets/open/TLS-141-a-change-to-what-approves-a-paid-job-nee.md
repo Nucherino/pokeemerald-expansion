@@ -3,7 +3,7 @@ id: TLS-141
 team: tools
 owner_team: engineering
 title: A change to what approves a paid job needs a second party's word
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/risks.md, items 1, 3 and 5 (who may approve
 depends_on: TLS-120, TLS-140
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py
 assignee: coder-65
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -61,3 +61,9 @@ reason in one line. No script changes.
 - 2026-12-30, orchestrator: The line above is the second reviewer's own (at `c8f0b1eb`, verdict fix). Both reviewers find the guard and its tests right and name nothing to change inside the ticket's paths: the must-fix is the page `push-gate-checks.md`, which `reference.py` writes at the merge (the orchestrator's step), and the should-fix points are sentences for the writer of the documents (lesson 2, the learn diagram 3, the ops diagram `3-who-may-start-what.md`). The orchestrator puts the code on an integration branch, writes the page there and gives the documents to a writer; a reviewer then reads code, page and documents together, and that verdict is the one the merge rests on.
 - 2026-12-30, orchestrator: Found at the integration (the orchestrator, Dec 30, about 11:45 UTC): with this ticket's table and the page `push-gate-checks.md` written anew by `reference.py`, `python3 tests/docs_check.py` ends with 1: the page names `app/GNUmakefile`, one of the three new names of the guard `gate-inputs`, in a code span, and no such file exists (which is the point of guarding the name). Neither reviewer could see it: the page was not written in the builder's worktree. The table is right as built; the script that writes the page has to mark a guarded name that is not there. That is TLS-189, and this ticket lands after it. Its code is taken off the integration branch of its batch until then.
 - 2026-12-30, orchestrator: Correction of the time in the line above: the integration commit was made at 11:41:42 UTC and the documents check was run right after it, so 'about 11:42 UTC', not 'about 11:45' (the orchestrator wrote the time without looking at the clock).
+- 2026-12-30, code-reviewer: verdict fix for commit e8a10ce9198dc1bb400a045b6c34c385a39aae56: Review of the documents of TLS-141 at e8a10ce9198dc1bb400a045b6c34c385a39aae56: fix; lesson 2 (lines 137-138) still defines a guarded file as only what a check or the gate runs from.
+- 2026-12-30, code-reviewer: verdict accept for commit 8601cd6a05fdc5f62b8edf8beace657d83719de5: Second look at the documents of TLS-141 at 8601cd6a: accept; the definition of a guarded file now covers guard approvals; the three checks passed.
+- 2026-12-30, orchestrator: The two lines above are the documents' reviewer's own: 'fix' for one sentence of lesson 2 that still defined a guarded file as only what a check or the gate runs from, then 'accept' after doc-keeper-52 put it right (`01b5c6ef`). The code is as built at `c8f0b1eb`; its two reviewers found the guard and the three names right and asked only for the generated page and the documents, which this merge brings: the page of the gate's checks written again by reference.py (0 pages differ), and docs/WORKFLOWS.md, lesson 2, the learners' third diagram and fourth tutorial, the engineers' third diagram and how-to 16 (doc-keeper-51, `e8a10ce9`). All of it is one commit on the audit's branch, `16933118`, whose tree equals the reviewed one at `8601cd6a` outside the records. Three notes are not closed by this merge and go on: (1) `app/makefile`, which GNU make would read before `app/Makefile`, is in no guard, and pre_push.py's opening text still says 'the two Makefiles': a ticket of its own, since the three names this ticket added were the orchestrator's list and it was one short; (2) lesson 2's limit names batch.sh and playthrough.py only as run by hand, though the play line of fleet.sh runs batch.sh too; (3) lesson 2 and the learners' third diagram still say the guards are not on `dev`, which the first landing made untrue. (2) and (3) are written into DOC-018, the documents' last pass. test-routing.yaml is a guarded file (`gate`): a second party's sentence for it is asked of QA. QA is next.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
