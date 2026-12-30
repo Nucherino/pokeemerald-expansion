@@ -979,6 +979,212 @@ class Audit(Made):
             self.t.set_section(two, "What", "Other words.")
 
 
+class History(Made):
+    """Made-up tickets in a git repository of their own, where a commit and a ticket's history can be asked about."""
+
+    def setUp(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.repo = Path(folder.name).resolve()
+        self.here = self.repo / "agents/tickets"
+        self.here.mkdir(parents=True)
+        self.git("init", "-q")
+        self.t = load(self.here)
+        self.t.main_checkout = lambda: True
+
+    def git(self, *words: str) -> str:
+        return subprocess.run(["git", "-C", str(self.repo), "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false", *words],
+                              capture_output=True, text=True, check=True).stdout.strip()
+
+    def commit(self, message: str = "work", **files: str) -> str:
+        """Writes the files (`__` in a name is `/`), commits everything and gives the commit's id."""
+        for name, text in files.items():
+            path = self.repo / name.replace("__", "/")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text)
+        self.git("add", "-A")
+        self.git("commit", "-q", "--allow-empty", "-m", message)
+        return self.git("rev-parse", "HEAD")
+
+    def command(self, *words: str) -> tuple[int, str, str]:
+        said, errors = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stdout(said), contextlib.redirect_stderr(errors):
+            code = self.t.main(list(words))
+        return code, said.getvalue().strip(), errors.getvalue().strip()
+
+    def verdict(self, ticket_id: str, verdict: str, commit: str, by: str = "code-reviewer") -> None:
+        self.assertEqual(self.command("log", ticket_id, "read it", "--by", by, "--verdict", verdict, "--commit", commit)[::2], (0, ""))
+
+    def refuses(self, why: str, *words: str) -> None:
+        """One line on stderr, and no ticket changed."""
+        before = self.snapshot()
+        code, _, errors = self.command(*words)
+        self.assertEqual((code, len(errors.splitlines())), (1, 1), errors)
+        self.assertRegex(errors, "^refused: .*" + why)
+        self.assertEqual(self.snapshot(), before)
+
+    def reviewed(self, paths: str = "app/", title: str = "A fault") -> str:
+        """A ticket that is `testing`, with a reviewer, on these paths."""
+        one = self.new(title)
+        self.t.set_field(one, "paths", paths)
+        self.to(one, "testing")
+        return one
+
+
+class Verdicts(History):
+    def test_a_verdict_for_one_commit_does_not_move_with_another(self) -> None:
+        first = self.commit(app__x="one")
+        second = self.commit(app__x="two")
+        one = self.reviewed()
+        self.verdict(one, "accept", first[:8])
+        self.assertIn(f"- 2026-12-29, code-reviewer: verdict accept for commit {first}: read it", self.body(one))
+        self.refuses(f"verdict of code-reviewer is accept for commit {first[:10]}, not for {second[:10]}", "move", one, "review", "--commit", second)
+        self.refuses("Log holds a verdict: a move to review names the commit it is about", "move", one, "review")
+        self.assertEqual(self.command("move", one, "review", "--commit", first)[0], 0)
+        self.refuses(f"is accept for commit {first[:10]}, not for {second[:10]}", "move", one, "complete", "--why", "done", "--commit", second)
+        self.refuses("a move to complete names the commit", "move", one, "complete", "--why", "done")
+        self.verdict(one, "accept", second)
+        self.assertEqual(self.command("move", one, "complete", "--why", "done", "--commit", second)[0], 0)
+        self.assertEqual(self.t.faults(), [])
+
+    def test_a_verdict_that_says_no_refuses_the_move(self) -> None:
+        commit = self.commit(app__x="one")
+        one = self.reviewed()
+        self.verdict(one, "accept", commit)
+        self.assertEqual(self.command("move", one, "review", "--commit", commit)[0], 0)
+        complete = ("move", one, "complete", "--why", "done", "--commit", commit)
+        for verdict in ("fix", "reject", "not-ready"):
+            self.verdict(one, verdict, commit)
+            with self.subTest(verdict=verdict):
+                self.refuses(f"newest verdict of code-reviewer is {verdict} for commit {commit[:10]}, and only accept or ready", *complete)
+        self.verdict(one, "accept", commit)
+        self.verdict(one, "not-ready", commit, by="qa-release")  # QA's counts beside the reviewer's
+        self.refuses(f"newest verdict of qa-release is not-ready for commit {commit[:10]}", *complete)
+        self.verdict(one, "ready", commit, by="qa-release")
+        self.assertEqual(self.command(*complete)[0], 0)
+
+    def test_whose_verdict_a_move_rests_on(self) -> None:
+        old = self.commit(app__x="one")
+        new = self.commit(app__x="two")
+        one = self.reviewed()
+        self.verdict(one, "accept", new, by="orchestrator")  # another's word is not the reviewer's
+        self.refuses("its Log holds no verdict of its reviewer code-reviewer", "move", one, "review", "--commit", new)
+        self.verdict(one, "ready", new, by="The Code-Reviewer")  # the same one, however it is written
+        self.verdict(one, "not-ready", old, by="qa-release")  # QA is not asked for a move to review
+        self.assertEqual(self.command("move", one, "review", "--commit", new)[0], 0)
+        complete = ("move", one, "complete", "--why", "done", "--commit", new)
+        self.refuses(f"verdict of qa-release is not-ready for commit {old[:10]}", *complete)
+        self.verdict(one, "ready", old, by="qa-release")
+        self.refuses(f"verdict of qa-release is ready for commit {old[:10]}, not for {new[:10]}", *complete)
+        self.verdict(one, "ready", new, by="qa-release")
+        self.assertEqual(self.command(*complete)[0], 0)
+
+    def test_a_verdict_counts_for_a_commit_with_the_same_files_under_the_paths(self) -> None:
+        base = self.commit(app__x="one", app__sub__y="one", other="one", **{"docs/a.md": "one"})
+        same = self.commit(other="two")  # nothing under app/ or docs/ differs
+        deep = self.commit(app__sub__y="two")
+        added = self.commit(app__sub__y="one", app__z="new")
+        document = self.commit(**{"docs/a.md": "two"})
+        cases = (("app/", same, True), ("app", same, True), ("app/x", deep, True), ("app/x, app/sub/", deep, False), ("app/*", deep, False),
+                 ("app/**/y", deep, False), ("app/", added, False), ("app/x", added, True), ("docs/**/*.md", added, True),
+                 ("docs/**/*.md", document, False), ("docs/*.md", document, False), ("app/x, no/such/file", same, True),
+                 ("no/such/file", same, False), ("other", same, False))
+        for paths, later, counts in cases:
+            with self.subTest(paths=paths, later=later[:8]):
+                self.assertEqual(self.t.same_files(paths, base, later), counts)
+        for paths in ("-", "unknown", "./app/x"):  # nothing that can be compared: only the same commit counts
+            with self.subTest(paths=paths):
+                self.assertFalse(self.t.same_files(paths, base, same))
+        one = self.reviewed("app/", "Merged")
+        self.verdict(one, "accept", base)
+        self.assertEqual(self.command("move", one, "review", "--commit", same)[0], 0)
+        self.refuses(f"is accept for commit {base[:10]}, not for {added[:10]}", "move", one, "complete", "--why", "done", "--commit", added)
+        self.assertEqual(self.command("move", one, "complete", "--why", "done", "--commit", same)[0], 0)
+
+    def test_a_commit_git_does_not_know(self) -> None:
+        commit = self.commit(app__x="one")
+        one = self.reviewed()
+        for name in ("0" * 40, "1234567", "HEAD", self.git("branch", "--show-current"), "-x", commit + "^", "abc", "two\nlines"):
+            with self.subTest(name=name):
+                self.refuses("is not the id of a commit this repository has", "log", one, "read it", "--verdict", "accept", f"--commit={name}")
+                self.refuses("is not the id of a commit this repository has", "move", one, "review", f"--commit={name}")
+        self.refuses("--verdict and --commit go together", "log", one, "read it", "--verdict", "accept")
+        self.refuses("--verdict and --commit go together", "log", one, "read it", "--commit", commit)
+        self.refuses("--commit goes with a move to review or to complete", "move", one, "implementing", "--commit", commit)
+        path = self.t.find(one)[0]  # written past the tool: the commit is not there
+        self.t.write(path, self.get(one), self.t.add_to(self.body(one), "Log", f"- 2026-12-29, code-reviewer: verdict accept for commit {'0' * 40}: x"))
+        self.refuses(f"is accept for commit {'0' * 10}, which git does not know here", "move", one, "review", "--commit", commit)
+
+    def test_a_free_text_is_no_verdict(self) -> None:
+        commit = self.commit(app__x="one")
+        one = self.reviewed()
+        line = f"verdict accept for commit {commit}: read it"
+        for text in (line, f"  verdict fix for commit {commit}:\n more  "):
+            with self.subTest(text=text):
+                self.refuses("that text is the tool's own line for a verdict", "log", one, text, "--by", "code-reviewer")
+        for text in (f"the reviewer said: {line}", f"- 2026-12-29, code-reviewer: {line}", f"verdict accept for commit {commit[:10]}: short"):
+            self.assertEqual(self.command("log", one, text, "--by", "code-reviewer")[0], 0)
+        self.t.set_field(one, "tests", line)  # nor what another command takes into the ticket
+        self.t.move(one, "implementing", why=line)
+        self.t.move(one, "testing")
+        self.assertEqual(self.t.verdicts(self.body(one)), [])
+        self.t.move(one, "review")  # with no verdict in its Log a ticket moves as it did
+        self.t.move(one, "complete", why="done")
+
+
+class ChangedSinceClosed(History):
+    def closed(self, title: str, paths: str) -> str:
+        one = self.new(title)
+        self.t.set_field(one, "paths", paths)
+        self.to(one, "complete")
+        return one
+
+    def test_check_lists_a_closed_ticket_with_a_later_commit_on_its_paths(self) -> None:
+        self.commit("start", app__x="one", app__y="one", old__a="one")
+        before = self.closed("Closed before the base", "old/")
+        base = self.commit("closed before")
+        changed, untouched = self.closed("Changed", "app/x, lib/*.c"), self.closed("Untouched", "app/y")
+        self.t.move(self.new("No paths"), "rejected", why="a duplicate")  # closed, with nothing to watch
+        still = self.new("Still open")
+        self.t.set_field(still, "paths", "app/x")
+        closing = self.commit("the work and the closing", app__x="two")  # in the closing commit itself: not later
+        self.assertEqual(self.t.changed_since_closed(base), [])
+        first = self.commit("afterwards", app__x="three", old__a="two")
+        self.commit("on a pattern", **{"lib/z.c": "x"})
+        self.commit("and again", **{"lib/z.c": "y"})
+        note = f"note: {changed} (complete in {closing[:10]}): app/x has a later commit, {first[:10]}, and 2 more after it"
+        self.assertEqual(self.t.changed_since_closed(base), [note])
+        code, said, errors = self.command("check", "--base", base)
+        self.assertEqual((code, said.splitlines()[-1], errors), (0, "5 tickets, 0 faults", note))
+        self.assertNotIn(untouched, errors)
+        self.git("update-ref", "refs/remotes/origin/dev", base)  # the start when none is named
+        self.assertEqual(self.command("check"), (0, "5 tickets, 0 faults", note))
+        self.git("update-ref", "refs/remotes/origin/dev", "HEAD")
+        self.assertEqual(self.command("check"), (0, "5 tickets, 0 faults", ""))
+        self.assertNotIn(before, note)
+
+    def test_a_closing_that_came_by_a_merge_is_found(self) -> None:
+        base = self.commit("start", app__x="one")
+        main = self.git("branch", "--show-current")
+        one = self.closed("On a branch", "app/")
+        self.git("checkout", "-q", "-b", "t/side")
+        closing = self.commit("the closing, on a branch")
+        self.git("checkout", "-q", main)
+        self.commit("elsewhere", other="x")
+        self.git("merge", "-q", "--no-ff", "-m", "merged", "t/side")
+        self.assertEqual(self.t.changed_since_closed(base), [])  # a merge alone changes no file
+        later = self.commit("afterwards", app__x="two")
+        self.assertEqual(self.t.changed_since_closed(base), [f"note: {one} (complete in {closing[:10]}): app/x has a later commit, {later[:10]}"])
+
+    def test_check_says_in_one_line_that_it_could_not_read_the_start(self) -> None:
+        self.commit("start")
+        self.new()
+        for words, base in ((("check",), "refs/remotes/origin/dev"), (("check", "--base", "nothing"), "nothing")):
+            with self.subTest(words=words):
+                self.assertEqual(self.command(*words), (0, "1 tickets, 0 faults",
+                                 f"note: closed tickets whose files changed afterwards are not listed: git knows no commit {base!r} here"))
+
+
 class RealDay(Made):
     """Made-up tickets on a copy of the tool that keeps the real day, as Real's does."""
 

@@ -178,7 +178,7 @@ does not let a builder skip testing and review.
 An arrow is not enough. Some moves also have conditions:
 
 ```
-sed -n '/^    if state == "testing"/,/^    t\["status"\]/p' agents/tickets/ticket.py | cut -c1-110
+sed -n '/^    if state == "testing"/,/^        named, given/p' agents/tickets/ticket.py | cut -c1-110
 ```
 
 ```
@@ -189,13 +189,17 @@ sed -n '/^    if state == "testing"/,/^    t\["status"\]/p' agents/tickets/ticke
             raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
         if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
             raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
-    t["status"], t["resume"] = state, (was if state in HELD else NONE)
+        named, given = named_commit(commit) if commit else "", verdicts(body)
 ```
 
 `raise No(...)` stops the tool with that reason, and the ticket stays as it was. So testing needs named tests,
 and review needs a reviewer who never built this ticket. The tool only compares names. What makes the two really
-different is that the orchestrator starts two different agents. The other conditions are in the README's
-section "States".
+different is that the orchestrator starts two different agents.
+
+The last line shown is where the tool starts to read **verdict lines**: lines of the Log, in a form the tool
+writes, that say what a reviewer or QA found about one commit. TLS-107 has none. On a ticket that has one, a move
+to `review` or `complete` also names a commit, and the tool refuses it unless the newest verdicts accept that
+commit's files. The other conditions are in the README's section "States".
 
 ## Step 7: let the tool check every ticket
 
@@ -208,6 +212,9 @@ echo $?
 324 tickets, 0 faults
 0
 ```
+
+Lines that start with `note:` may follow the count. They are about finished tickets whose files changed later.
+They are not faults, and the exit code stays 0.
 
 Your count of tickets will differ. `echo $?` prints the **exit code** of the command before it: a number that a
 program leaves behind when it ends, where 0 means that all went well.
@@ -222,8 +229,10 @@ ticket again and says what is not as the tool would have left it.
 first working folder of its clone). A move has this form:
 
 ```
-python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT]
+python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT] [--commit SHA]
 ```
+
+`--commit` names the commit a move to `review` or `complete` is about (step 6).
 
 While it writes, the tool holds a **lock** (a mark that says "in use", so that a second writer waits), and two
 calls cannot give one number to two tickets. In a worktree it answers `refused: this is a linked worktree: ...`,
@@ -236,7 +245,7 @@ Both answers are shown by tests in `agents/orchestrator/tests/test_tickets.py`
 
 - `sed` or `ls` says that there is no such file: you are not in the top folder of the clone.
 - Python stops with an error before it prints anything of the tool's: see which Python you run (3.10 or newer).
-- `check` lists faults, ends with a line like `N tickets, M faults` and exit code 1: a ticket is not as the rules
+- `check` lists faults and a line like `N tickets, M faults`, and its exit code is 1: a ticket is not as the rules
   say. Do not edit ticket files to quiet it. Tell the orchestrator the lines it printed.
 
 ## What you saw

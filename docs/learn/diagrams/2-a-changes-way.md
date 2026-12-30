@@ -136,7 +136,8 @@ python3 agents/tickets/ticket.py check
 ```
 
 The number grows with time. `check` reads every ticket again and says what is not as the tool would have left
-it.
+it. Lines that start with `note:` may follow: they are about finished tickets whose files changed later, and they
+are not faults.
 
 Who wrote each Log line of one closed ticket, TLS-107 (`-o` prints only the matched start of a line):
 

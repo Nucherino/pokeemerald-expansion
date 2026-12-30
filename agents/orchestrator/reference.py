@@ -200,8 +200,8 @@ def ticket_tables(text: str) -> dict:
     return out
 
 
-# What the page says of move(): the column "A move to it needs `--why`" and the sentence under "## States".
-MOVE_SHA256 = "22d632c6d2e9343aa3b72787be411b708395196a11443053533c91bab7960716"
+# What the page says of move(): the column "A move to it needs `--why`" and the sentences under "## States".
+MOVE_SHA256 = "5f63f4463ee3504d4afa21c0b993859b41570bfbccc99f5d7d59825a74dce796"
 # What the page says of set_field(): the column "Changed with `ticket.py set`".
 SET_FIELD_SHA256 = "e3b4403e18242ffca8869ad72ddf02b6507f5d1dbe1746cd474fd0ca8dc0bbc5"
 
@@ -221,6 +221,9 @@ def ticket_states(root: Path) -> str:
     return page(
         "A ticket's states and fields", [TICKETS],
         "## States", "A held state also moves back to the state in its `resume` field, and to `rejected` only where that state may be rejected.",
+        "Once a ticket's Log holds a verdict line, a move to `review` or `complete` names a commit (`--commit`) and is "
+        "refused unless the newest verdict of the reviewer, and for `complete` also that of `qa-release` where there is "
+        "one, is `accept` or `ready` for that commit, or for one with the same files under the ticket's paths.",
         states,
         "## Fields", table(["Field", "Changed with `ticket.py set`"], [[code(f), cell(f in t["SETTABLE"])] for f in t["FIELDS"]]),
         "## Sizes and priorities", table(["Field", "Values"], [[code("size"), codes(t["SIZES"])], [code("priority"), codes(t["PRIORITIES"])]]),

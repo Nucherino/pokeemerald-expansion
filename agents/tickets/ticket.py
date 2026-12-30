@@ -4,11 +4,12 @@
     python3 agents/tickets/ticket.py propose FILE          (files every proposal of one team's proposals file)
     python3 agents/tickets/ticket.py set ID FIELD VALUE    (any field but id, team, status, resume, owner_yes)
     python3 agents/tickets/ticket.py yes ID DATE "WORDS"   (the owner's yes: its day and its words)
-    python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT]
+    python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT] [--commit SHA]   (--commit: review, complete)
     python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
+                                     [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)
     python3 agents/tickets/ticket.py section ID NAME "TEXT" [--by WHO]   (What, Expected outcome, Proposed change or
                                                             Accepted when of a ticket that is not yet approved)
-    python3 agents/tickets/ticket.py check                 (every ticket against the rules; changes nothing)
+    python3 agents/tickets/ticket.py check [--base COMMIT]   (every ticket against the rules; changes nothing)
     python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 
 README.md in this folder says what the fields and states mean, which moves are legal and what each one needs.
@@ -76,6 +77,13 @@ WHO = r"[A-Za-z0-9][A-Za-z0-9 ._-]*"  # a builder's or a reviewer's name: nothin
 # What `set ID assignee NAME` says after its Log line's day and `by`. `check` reads a builder from a line that is this and
 # nothing more, and `log` refuses a text that is: a text that only quotes the words names nobody.
 BUILDER = r"assignee set to '([^'\n]*)' \(it was '[^)\n]*'\)\."
+# A reviewer's or QA's verdict is the Log line `log ID TEXT --verdict ... --commit SHA` writes: after its day and `by`,
+# this and the text. It is read only as a whole line, and `log` refuses a free text that is one.
+VERDICTS = ["accept", "fix", "reject", "ready", "not-ready"]
+PASSING = ["accept", "ready"]  # the verdicts that let a move through
+VERDICT = rf"verdict ({'|'.join(VERDICTS)}) for commit ([0-9a-f]{{40}}): [^\n]*"
+QA = "qa-release"  # whose verdict also counts for a move to complete, where the Log has one
+DEV = "refs/remotes/origin/dev"  # dev as last fetched, as tests/evidence_check.py names it: `check` lists what closed since
 ALWAYS = ["What", "Proposed change", "Log"]  # the sections every ticket has, also one migrated from the old form
 PATH = r"[A-Za-z0-9_.][A-Za-z0-9_.*?\[\]/-]*"  # a file, a folder or a pattern, written from the repository's root
 LOCK_SECONDS = 30
@@ -213,6 +221,92 @@ def person(name: str) -> str:
 def earlier_builders(body: str) -> list[str]:
     """Everyone the ticket's Log names as its builder at some time."""
     return re.findall(rf"^- \d{{4}}-\d{{2}}-\d{{2}}, [^:\n]+: {BUILDER}$", section(body, "Log"), re.M)
+
+
+def git(*words: str) -> subprocess.CompletedProcess:
+    """git, asked from the tickets' folder. Only words that read are given to it."""
+    return subprocess.run(["git", "-C", str(HERE), *words], capture_output=True, text=True, errors="replace")
+
+
+def commit_of(name: str) -> str:
+    """The full id of the commit git knows by this name; '' where it knows none."""
+    found = git("rev-parse", "--verify", "--quiet", "--end-of-options", f"{name}^{{commit}}")
+    return found.stdout.strip() if found.returncode == 0 else ""
+
+
+def named_commit(text: str) -> str:
+    """The full id of a commit that is named by its id. A branch's name or HEAD is refused: it would mean whatever is
+    there at that moment."""
+    full = commit_of(text) if re.fullmatch(r"[0-9a-fA-F]{4,40}", text) else ""
+    if not full.startswith(text.lower()) or not full:
+        raise No(f"{text!r} is not the id of a commit this repository has")
+    return full
+
+
+def pathspecs(value: str) -> list[str]:
+    """A ticket's paths as git reads them from the repository's root: a file, a folder with all that is in it, or a
+    pattern, in which `*` also goes through folders. A pattern is asked both ways, so that `a/**/b` is also `a/b`."""
+    return [spec for word in names(value) if plain_path(word)
+            for spec in ([word, f":(glob){word}"] if re.search(r"[*?\[]", word) else [word])]
+
+
+def same_files(paths: str, one: str, other: str) -> bool:
+    """Is every file under a ticket's paths the same, byte for byte and in its mode, in both commits? Not where the
+    paths cannot be read, or name no file of either commit: nothing would have been compared."""
+    if paths_fault(paths):
+        return False
+    root = git("rev-parse", "--show-toplevel").stdout.strip()
+    empty = git("hash-object", "-t", "tree", os.devnull).stdout.strip()
+
+    def differ(a: str, b: str) -> str | None:
+        asked = git("-C", root, "diff-tree", "-r", "--name-only", a, b, "--", *pathspecs(paths))
+        return asked.stdout if asked.returncode == 0 else None
+
+    return differ(one, other) == "" and bool(differ(empty, one) or differ(empty, other))
+
+
+def verdicts(body: str) -> list[tuple[str, str, str]]:
+    """(who, verdict, commit) of each verdict line of the Log, the oldest first."""
+    return re.findall(rf"^- \d{{4}}-\d{{2}}-\d{{2}}, ([^:\n]+): {VERDICT}$", section(body, "Log"), re.M)
+
+
+def changed_since_closed(base: str) -> list[str]:
+    """A note for each ticket that was closed (its file came into archive/) in a commit after `base` and one of whose
+    paths has a commit later than that one. No fault, and nothing is written: git's history is read."""
+    unread = "note: closed tickets whose files changed afterwards are not listed: "
+    try:
+        since = commit_of(base)
+        if not since:
+            return [unread + f"git knows no commit {base!r} here"]
+        root, _, prefix = git("rev-parse", "--show-toplevel", "--show-prefix").stdout.partition("\n")
+
+        def history(after: str, specs: list[str], *more: str) -> list[tuple[str, list[str]]]:
+            """(commit, the files it changed under `specs`) of the commits after `after`, the newest first."""
+            asked = git("-C", root, "-c", "core.quotepath=false", "log", f"{after}..HEAD", "--no-renames",
+                        "--diff-merges=combined", "--format=%x00%H", "--name-only", *more, "--", *specs)
+            if asked.returncode:
+                raise OSError("git cannot read the history")
+            blocks = [block.split("\n") for block in asked.stdout.split("\0")[1:]]
+            return [(lines[0], files) for lines in blocks if (files := [line for line in lines[1:] if line])]
+
+        closed = {}  # file's name: the newest commit that brought it into archive/
+        for commit, files in history(since, [prefix.strip() + "archive"], "--diff-filter=A"):
+            for file in files:
+                closed.setdefault(file.rsplit("/", 1)[-1], commit)
+        out = []
+        for path, t in tickets():
+            if not (whole(t) and t["status"] in CLOSED and path.parent == folders()[1] and path.name in closed):
+                continue
+            specs = pathspecs(t["paths"])
+            later = history(closed[path.name], specs)[::-1] if specs else []
+            if later:
+                first, files = later[0]
+                more = len(later) - 1
+                out.append(f"note: {t['id']} ({t['status']} in {closed[path.name][:10]}): {files[0]} has a later commit, {first[:10]}"
+                           + (f", and {more} more after it" if more else ""))
+        return out
+    except OSError as why:
+        return [unread + str(why)]
 
 
 def closed_once(ticket_id: str, body: str, states: list[str]) -> bool:
@@ -427,13 +521,21 @@ def owner_yes(ticket_id: str, date: str, words: str, by: str = "the orchestrator
     write(path, t, add_to(body_of(path), "Log", log_line(by, f"the owner's yes of {date} recorded: \"{words.strip()}\"")))
 
 
-def log(ticket_id: str, text: str, by: str = "the orchestrator") -> None:
+def log(ticket_id: str, text: str, by: str = "the orchestrator", verdict: str | None = None, commit: str | None = None) -> None:
     path, t = find(ticket_id)
     text = " ".join(text.split())
     if not text:
         raise No("a line in the Log says something")
     if re.fullmatch(BUILDER, text):
         raise No("that text is the tool's own line for a builder, which `set ID assignee NAME` writes: say it in other words")
+    if re.fullmatch(VERDICT, text):
+        raise No("that text is the tool's own line for a verdict, which `log ID TEXT --verdict V --commit SHA` writes: say it in other words")
+    if (verdict is None) != (commit is None):
+        raise No("--verdict and --commit go together: a verdict is for one commit")
+    if verdict is not None:
+        if verdict not in VERDICTS:
+            raise No(f"a verdict is one of {', '.join(VERDICTS)}")
+        text = f"verdict {verdict} for commit {named_commit(commit)}: {text}"
     write(path, t, add_to(body_of(path), "Log", log_line(by, text)))
 
 
@@ -464,7 +566,7 @@ def set_section(ticket_id: str, name: str, text: str, by: str = "the orchestrato
     write(path, t, add_to(body, "Log", log_line(by, f"section '{name}' {'added to' if added else 'written'}.")))
 
 
-def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = "") -> None:
+def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = "", commit: str = "") -> None:
     """One legal move, with what the state it moves to needs. Refused with the reason otherwise."""
     path, t = find(ticket_id)
     was, why = t["status"], " ".join(why.split())
@@ -476,6 +578,8 @@ def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = ""
     if state in NEEDS_WHY and not why:
         raise No(f"a move to {state} says why (--why)")
     body, rows = body_of(path), tickets()
+    if commit and state not in ("review", "complete"):
+        raise No("--commit goes with a move to review or to complete")
     if state == "proposed" and not section(body, "What"):
         raise No(f"{ticket_id} has nothing under 'What'")
     if state == "approved":
@@ -502,6 +606,26 @@ def move(ticket_id: str, state: str, by: str = "the orchestrator", why: str = ""
             raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
         if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
             raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+        named, given = named_commit(commit) if commit else "", verdicts(body)
+        if given:  # from the first verdict line on, the move says which commit it is about and rests on the verdicts
+            if not named:
+                raise No(f"{ticket_id}'s Log holds a verdict: a move to {state} names the commit it is about (--commit SHA)")
+            asked = [t["reviewer"]]
+            if state == "complete" and any(person(who) == person(QA) for who, _, _ in given):
+                asked.append(QA)
+            for name in asked:
+                theirs = [(verdict, at) for who, verdict, at in given if person(who) == person(name)]
+                if not theirs:
+                    raise No(f"{ticket_id}: its Log holds no verdict of its reviewer {name}, and a move to {state} "
+                             f"with commit {named[:10]} needs an accept or a ready")
+                verdict, at = theirs[-1]
+                said = f"{ticket_id}: the newest verdict of {name} is {verdict} for commit {at[:10]}"
+                if verdict not in PASSING:
+                    raise No(f"{said}, and only {' or '.join(PASSING)} lets it move to {state}")
+                if at != named and not commit_of(at):
+                    raise No(f"{said}, which git does not know here: it does not count for commit {named[:10]}")
+                if at != named and not same_files(t["paths"], at, named):
+                    raise No(f"{said}, not for {named[:10]}: the files under the ticket's paths are not the same in both")
     t["status"], t["resume"] = state, (was if state in HELD else NONE)
     if was in CLOSED:  # opened again: the yes, the builder, the reviewer and the tests were those of the work that was closed
         aside = "; ".join(f"{name} was '{t[name]}'" for name in ("owner_yes", "assignee", "reviewer", "tests") if t[name] != NONE)
@@ -666,16 +790,20 @@ def main(arguments: list[str] | None = None) -> int:
     m.add_argument("id")
     m.add_argument("state", choices=STATES)
     m.add_argument("--why", default="")
+    m.add_argument("--commit", default="")
     g = commands.add_parser("log")
     g.add_argument("id")
     g.add_argument("text")
+    g.add_argument("--verdict", choices=VERDICTS)
+    g.add_argument("--commit")
     c = commands.add_parser("section")
     c.add_argument("id")
     c.add_argument("name")
     c.add_argument("text")
     for command in (s, y, m, g, c):
         command.add_argument("--by", default="the orchestrator")
-    commands.add_parser("check")
+    k = commands.add_parser("check")
+    k.add_argument("--base", default=DEV)
     commands.add_parser("board")
     a = parser.parse_args(arguments)
     lock = None
@@ -683,7 +811,9 @@ def main(arguments: list[str] | None = None) -> int:
     try:
         if a.command == "check":
             wrong = faults()
-            print("\n".join(wrong + [f"{len(tickets())} tickets, {len(wrong)} faults"]))
+            print("\n".join(wrong + [f"{len(tickets())} tickets, {len(wrong)} faults"]), flush=True)
+            # On stderr, after the usual lines: the last line of the output that is read stays the count.
+            print("".join(f"{note}\n" for note in changed_since_closed(a.base)), end="", file=sys.stderr)
             return 1 if wrong else 0
         if not main_checkout():
             raise No("this is a linked worktree: tickets are written in the main checkout only, by the orchestrator")
@@ -708,9 +838,9 @@ def main(arguments: list[str] | None = None) -> int:
         elif a.command == "yes":
             owner_yes(a.id, a.date, a.words, a.by)
         elif a.command == "move":
-            move(a.id, a.state, a.by, a.why)
+            move(a.id, a.state, a.by, a.why, a.commit)
         elif a.command == "log":
-            log(a.id, a.text, a.by)
+            log(a.id, a.text, a.by, a.verdict, a.commit)
         elif a.command == "section":
             set_section(a.id, a.name, a.text, a.by)
         wrong = board()

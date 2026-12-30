@@ -155,15 +155,16 @@ python3 agents/tickets/ticket.py new TEAM "Title" [--seen N] [--owner] [--size h
 python3 agents/tickets/ticket.py propose FILE          (files every proposal of one team's proposals file)
 python3 agents/tickets/ticket.py set ID FIELD VALUE    (any field but id, team, status, resume, owner_yes)
 python3 agents/tickets/ticket.py yes ID DATE "WORDS"   (the owner's yes: its day and its words)
-python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT]
+python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT] [--commit SHA]   (--commit: review, complete)
 python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
+                                 [--verdict accept|fix|reject|ready|not-ready --commit SHA]   (a reviewer's or QA's word)
 python3 agents/tickets/ticket.py section ID NAME "TEXT" [--by WHO]   (What, Expected outcome, Proposed change or
                                                         Accepted when of a ticket that is not yet approved)
-python3 agents/tickets/ticket.py check                 (every ticket against the rules; changes nothing)
+python3 agents/tickets/ticket.py check [--base COMMIT]   (every ticket against the rules; changes nothing)
 python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 ```
 
-Options: `--seen`, `--owner`, `--size`, `--priority`, `--by`, `--evidence`, `--why`.
+Options: `--seen`, `--owner`, `--size`, `--priority`, `--by`, `--evidence`, `--why`, `--commit`, `--verdict`, `--base`.
 
 ## `tests/docs_check.py`
 

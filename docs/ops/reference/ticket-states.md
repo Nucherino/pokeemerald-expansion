@@ -8,6 +8,8 @@ The live state: `python3 agents/tickets/ticket.py check`.
 
 A held state also moves back to the state in its `resume` field, and to `rejected` only where that state may be rejected.
 
+Once a ticket's Log holds a verdict line, a move to `review` or `complete` names a commit (`--commit`) and is refused unless the newest verdict of the reviewer, and for `complete` also that of `qa-release` where there is one, is `accept` or `ready` for that commit, or for one with the same files under the ticket's paths.
+
 | State | Kind | May move to | A move to it needs `--why` |
 | --- | --- | --- | --- |
 | `discovered` | step 1 | `analyzed`, `rejected`, `blocked`, `deferred` | yes |

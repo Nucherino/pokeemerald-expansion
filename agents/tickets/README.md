@@ -11,6 +11,8 @@ python3 agents/tickets/ticket.py set UI-009 paths "app/src/monotype/ui/"
 python3 agents/tickets/ticket.py yes BAL-041 2026-12-30 "Yes, lower Nosepass by two levels."
 python3 agents/tickets/ticket.py move UI-009 approved
 python3 agents/tickets/ticket.py log UI-009 "built: the clock moved two tiles left, the unit tests pass" --by coder-1
+python3 agents/tickets/ticket.py log UI-009 "the picture is right" --by code-reviewer --verdict accept --commit 1a2b3c4d5e
+python3 agents/tickets/ticket.py move UI-009 complete --why "merged" --commit 1a2b3c4d5e
 python3 agents/tickets/ticket.py section UI-009 "Accepted when" "A picture shows the clock clear of the money."
 python3 agents/tickets/ticket.py check
 python3 agents/tickets/ticket.py board
@@ -18,7 +20,8 @@ python3 agents/tickets/ticket.py board
 
 Only the orchestrator runs the words that write, and only in the main checkout: the tool gives out the numbers.
 It refuses to write in a linked worktree (a coder's, a reviewer's) and holds a lock while it writes, so two calls
-cannot give out one number. `check` changes nothing and runs anywhere. The tool cannot see a second clone of the
+cannot give out one number. `check` changes nothing and runs anywhere (it also lists, as notes, "Closed tickets
+whose files changed", below). The tool cannot see a second clone of the
 repository; there the rule is what holds. A ticket is a file, and whoever can write files can write into one
 without the tool: the rules below are what the tool does when it is asked, and `check` reads every ticket again
 and says what is not as the tool would have left it:
@@ -85,8 +88,8 @@ writes).
 | `proposed` | a change is proposed | `approved` | something under Accepted when; the owner's dated yes if `needs_owner` |
 | `approved` | may be built | `implementing` | a builder and paths; what it depends on is complete; no ticket being built shares a path |
 | `implementing` | one builder is on it | `testing`, or back to `approved` | its tests named |
-| `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder |
-| `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`) |
+| `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder; once the Log holds a verdict, the reviewer's for `--commit` |
+| `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`); once the Log holds a verdict, the reviewer's and QA's for `--commit` |
 | `complete` | merged into `dev`, documents updated | | |
 | `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review` (held from one of these too); why |
 | `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` if that state could be | why |
@@ -100,6 +103,42 @@ text only ever gains lines (`tests/evidence_check.py`), and its yes, builder, re
 to the closed work, are set aside into the Log. The tool moves the files between `open/` and `archive/`: do not
 move them by hand. `dev` reaches `master` in batches;
 `docs/HANDOFF.md` says which tickets are not there yet.
+
+## A verdict and its commit
+
+A reviewer's or QA's verdict is written with the commit it was given for:
+
+```
+python3 agents/tickets/ticket.py log ID "TEXT" --by WHO --verdict accept|fix|reject|ready|not-ready --commit SHA
+```
+
+`--verdict` and `--commit` go together. SHA is the id (from 4 characters on) of a commit this repository has; a
+branch's name or `HEAD` is refused. The line in the Log has this one form, with the commit's full id:
+
+```
+- DAY, WHO: verdict VERDICT for commit FULL-ID: TEXT
+```
+
+Only a whole line in this form is a verdict: any other line is a free line, whatever it says, and `log` refuses a
+free text that would be one.
+
+Once a ticket's Log holds a verdict line, `move ID review` and `move ID complete` need `--commit SHA`, the commit the
+move is about. A move to `review` looks at the newest verdict of the ticket's `reviewer`; a move to `complete` at that
+one and at the newest verdict of `qa-release`, where there is one. Each must be there (the reviewer's), be `accept`
+or `ready`, and count for the move's commit: it names that commit, or every file under the ticket's `paths` is the
+same, byte for byte and in its mode, in both commits. So a verdict on a builder's commit holds for its merge as long
+as no file under the paths differs, the generated ones too. Paths are read as git reads them: a folder with all that
+is in it, and in a pattern `*` also goes through folders. Where `paths` is `-` or cannot be read, or names no file of
+either commit, only the same commit counts. A ticket whose Log holds no verdict line moves without `--commit`, as
+before; a ticket's older free lines stay as they are.
+
+## Closed tickets whose files changed
+
+After its usual lines, `check` prints a note (on stderr) for each ticket in `archive/` that was closed in a commit
+after `origin/dev` as last fetched (`--base COMMIT` names another start) and one of whose `paths` has a later commit
+than that closing: the ticket's id, one such path, the first later commit and how many follow it. These are not
+faults: the last line on standard output and the exit code do not change. It says that what was verified may not
+be what is there now, not that something is wrong. Where git knows no such start, one note says so.
 
 ## A proposals file
 

@@ -28,6 +28,9 @@ usage: ticket.py new [-h] [--seen SEEN] [--owner] [--size {small,normal,hard}]
 ...                                       (shortened: the teams and every option)
 ```
 
+After the count, `check` may print lines that start with `note:` on the error stream: closed tickets whose files
+changed later. They are no faults.
+
 Then file it. **This writes.** Orchestrator only.
 
 ```sh

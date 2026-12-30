@@ -51,6 +51,9 @@ It prints (the number of tickets grows with time):
 324 tickets, 0 faults
 ```
 
+Lines that start with `note:` may follow. They are about finished tickets whose files changed later, and they are
+not faults.
+
 This check is also asked for at every push to `dev` or `master` from a machine that has the project's push
 script installed ([page 3](3-machines-that-fail.md)).
 
@@ -80,7 +83,10 @@ There the builder was the orchestrator itself: its own work gets the same review
 - it refuses one name as both builder and reviewer, also spelled with other capitals or marks;
 - it refuses as reviewer anyone the ticket's Log names as an earlier builder;
 - it does not change the builder of a ticket that is in `testing` or `review`;
-- it refuses `review` and `complete` without a reviewer, and `check` reports the same faults.
+- it refuses `review` and `complete` without a reviewer, and `check` reports the same faults;
+- once the Log holds a **verdict line** (what a reviewer or QA said about one commit, in a form the script writes
+  and reads), it refuses those two moves unless the move names a commit and the reviewer's newest such line accepts
+  that commit, or one in which the ticket's files are the same.
 
 The test `test_the_builder_is_not_the_reviewer` in `agents/orchestrator/tests/test_tickets.py` shows it.
 
@@ -111,11 +117,12 @@ round's folder differs from the one of the machine that ran the work, the script
 fault. QA then showed what follows: with that as the only problem, the round is still marked complete (ticket
 TLS-143, not built). A **round** is one piece of work by one team.
 
-**What enforces it.** Almost nothing in a script. A ticket has no field for QA. QA's verdict is a line in the
-ticket's Log, written by the orchestrator, as in
+**What enforces it.** Little in a script. A ticket has no field for QA. QA's verdict is a line in the ticket's
+Log, written by the orchestrator, as in
 [ticket TLS-107](../../../agents/tickets/archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md).
-`agents/tickets/ticket.py` moves a ticket to `complete` without looking for such a line. Where a script does
-give QA a say is the list `second_parties` in
+`agents/tickets/ticket.py` does not ask for such a line. Where QA's is a verdict line, the script does read it: it
+moves the ticket to `complete` only if QA's newest one accepts the files of the commit the move names. A script
+also gives QA a say in the list `second_parties` in
 [`test-routing.yaml`](../../../agents/config/test-routing.yaml): QA is one who may speak for a change in the rule
 below.
 

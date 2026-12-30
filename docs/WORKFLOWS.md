@@ -766,9 +766,14 @@ it: the routing table does not ask for the orchestrator's tests there (TLS-120).
 ## Tickets
 
 `python3 agents/tickets/ticket.py new TEAM "Title"`, `… propose FILE`, `… set ID FIELD VALUE`, `… yes ID DATE "WORDS"`,
-`… move ID STATE`, `… log ID "TEXT"`, `… section ID NAME "TEXT"` (the text of a ticket that is not yet approved and
-has no yes of the owner recorded), `… check`, `… board`. The fields, the states, which moves are legal, what each
-needs and what `check` finds: `agents/tickets/README.md`.
+`… move ID STATE [--commit SHA]`, `… log ID "TEXT" [--verdict accept|fix|reject|ready|not-ready --commit SHA]`,
+`… section ID NAME "TEXT"` (the text of a ticket that is not yet approved and has no yes of the owner recorded),
+`… check [--base COMMIT]`, `… board`. The fields, the states, which moves are legal, what each needs and what
+`check` finds: `agents/tickets/README.md`.
+
+A reviewer's or QA's verdict is logged with the commit it is about. Once a ticket's Log holds such a line, a move
+to `review` or `complete` names its commit (`--commit`) and rests on those verdicts. `check` also notes, not as a
+fault, each ticket closed since `origin/dev` (as last fetched) whose files have a later commit.
 
 What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the agents
 whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents' records: the

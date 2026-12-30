@@ -43,6 +43,8 @@ tests: python3 -m unittest discover -s agents/orchestrator/tests
    no ticket is merged, moved on or closed on a verdict about an older commit.
 4. After its report is in the Log, the ticket moves to `review` ([move a ticket](03-move-a-ticket.md)). The tool
    refuses that move when no reviewer is named or the reviewer built the change; naming alone does not move it.
+   Once the Log holds a verdict line ([guide 05](05-assign-a-reviewer.md)), it also refuses it unless the
+   reviewer's newest verdict accepts the commit the move names.
 5. QA checks the merged change in a checkout of its own and runs the checks again
    ([assign QA](06-assign-qa.md); [its role](../../../.claude/agents/qa-release.md)).
 6. `dev` moves by fast-forward after review, QA and the gate (the ledger's choice O1;
@@ -82,24 +84,28 @@ grep -n -A5 'if state in ("review", "complete"):' agents/tickets/ticket.py
 ```
 
 ```text
-500:    if state in ("review", "complete"):
-501-        if t["reviewer"] in (NONE, UNKNOWN):
-502-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
-503-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
-504-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
-505-    t["status"], t["resume"] = state, (was if state in HELD else NONE)
+604:    if state in ("review", "complete"):
+605-        if t["reviewer"] in (NONE, UNKNOWN):
+606-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
+607-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
+608-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+609-        named, given = named_commit(commit) if commit else "", verdicts(body)
 ```
 
-That is all the two moves ask about people. Names are compared, not agents.
+That is what the two moves ask about who built and who reviews. Names are compared, not agents. The lines after
+these read the **verdict lines**, the Log lines that `log --verdict` writes. Once the Log holds one, the move needs
+`--commit`, and the reviewer's newest verdict (for `complete` also QA's, where there is one) must be `accept` or
+`ready` for the files of that commit.
 
 | Rule | What holds it |
 |---|---|
 | the reviewer is not a builder, by name | `ticket.py`: `set`, the moves to `review` and `complete`, `check` |
 | a reviewer is named before `review` | `ticket.py move` |
+| the newest verdicts accept the files of the commit the move names | `ticket.py move`, once the Log holds a verdict line |
 | a review took place | no tool |
-| the reviewer saw the last commit | no tool |
+| the reviewer saw the last commit | no tool: the move looks at the commit it is given |
 | the Log line is the reviewer's or QA's own | no tool: `--by` is text |
-| QA happened, and by a third agent | no tool: nothing in the ticket tool or the push gate asks for QA |
+| QA happened, and by a third agent | no tool: neither the ticket tool nor the push gate requires QA |
 | the change is merged before `complete` | no tool |
 | each needed check has a passing record | the push gate |
 | a changed guarded file, or a check left out, has a second party's word | the push gate |
@@ -114,12 +120,13 @@ python3 agents/tickets/ticket.py check
 python3 agents/orchestrator/pre_push.py --list
 ```
 
-The first ends with `... tickets, 0 faults`. In the second, each `guard` line asks for a second party's word
-([a changed check script](16-investigate-a-check-script-change.md)).
+The first prints `... tickets, 0 faults`. Lines that start with `note:` may follow on the error stream (closed
+tickets whose files changed later); they are no faults. In the second, each `guard` line asks for a second
+party's word ([a changed check script](16-investigate-a-check-script-change.md)).
 
 ## Expected result
 
-- The reviewer's verdict (`accept`, `accept with fixes` or `reject`) is recorded for the last commit.
+- The reviewer's verdict (`accept`, `fix` or `reject`) is recorded for the last commit.
 - QA's verdict on the merged commit is recorded, with what it did not check.
 - The ticket is `complete`.
 
@@ -139,6 +146,7 @@ An `accept` approves no merge, and a QA "ready" is a recommendation. Neither is 
 |---|---|
 | the reviewer asks for a fix | the builder fixes in a new commit; the reviewer reads that commit too |
 | QA finds a fault | [assign QA](06-assign-qa.md), "If it fails" |
+| `refused:` about a verdict or a commit | [move a ticket](03-move-a-ticket.md), "If it fails" |
 | `refused:` on a reviewer or a move | [assign a reviewer](05-assign-a-reviewer.md), "If it fails" |
 | the gate refuses the push | [why a push is refused](12-triage-a-failed-push-gate.md) |
 | no review of the last commit | ask the orchestrator for one; write no line for the reviewer |

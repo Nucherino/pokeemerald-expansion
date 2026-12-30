@@ -19,7 +19,7 @@ $ grep -E '^(status|resume):' agents/tickets/archive/TLS-107-*.md
 status: complete
 resume: -
 $ python3 agents/tickets/ticket.py move --help
-usage: ticket.py move [-h] [--why WHY] [--by BY]
+usage: ticket.py move [-h] [--why WHY] [--commit COMMIT] [--by BY]
 ...                                       (shortened: the states and the options)
 ```
 
@@ -31,6 +31,9 @@ python3 agents/tickets/ticket.py move <ID> <STATE> --why "<reason>"
 
 `--why` is needed for a move to `complete`, `rejected`, `blocked`, `deferred` or `discovered` (a reopening, or the
 return of a ticket set aside there), and is optional elsewhere.
+
+`--commit <SHA>` goes only with a move to `review` or `complete`. Once the ticket's Log holds a verdict line
+([guide 05](05-assign-a-reviewer.md)), both moves need it.
 
 The way forward, in order, each line run only when its condition is true. `section` replaces what the section
 holds (on a ticket that was closed once, it adds under it). It is refused once the owner's yes is recorded, so
@@ -49,8 +52,9 @@ python3 agents/tickets/ticket.py move <ID> implementing
 python3 agents/tickets/ticket.py set <ID> tests "<the checks the change needs>"
 python3 agents/tickets/ticket.py move <ID> testing
 # set reviewer: guide 05
-python3 agents/tickets/ticket.py move <ID> review
-python3 agents/tickets/ticket.py move <ID> complete --why "<what was built, reviewed, checked, merged>"
+python3 agents/tickets/ticket.py move <ID> review --commit <SHA>
+python3 agents/tickets/ticket.py move <ID> complete --why "<what was built, reviewed, checked, merged>" \
+    --commit <SHA>
 ```
 
 Guides: [assign a builder](04-assign-a-builder.md), [assign a reviewer](05-assign-a-reviewer.md),
@@ -117,6 +121,14 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
   [Guide 05](05-assign-a-reviewer.md).
 - `refused: <WHO> built <ID> and cannot be its reviewer`
   [Guide 05](05-assign-a-reviewer.md).
+- `refused: <ID>'s Log holds a verdict: a move to <state> names the commit it is about (--commit SHA)`
+- `refused: <ID>: its Log holds no verdict of its reviewer <WHO>, ...`
+- `refused: <ID>: the newest verdict of <WHO> is <verdict> for commit <commit>, ...`
+  Each line goes on to say what is missing or why the verdict does not count. [Guide 05](05-assign-a-reviewer.md),
+  and for `qa-release` [guide 06](06-assign-qa.md). Do not log a verdict that no reviewer or QA gave.
+- `refused: '<SHA>' is not the id of a commit this repository has`
+  Give the commit's id, not a branch's name or `HEAD`.
+- `refused: --commit goes with a move to review or to complete`
 - `refused: there is no ticket <ID>`
 - ``refused: <file>: its header cannot be read as a ticket's. Put it right by hand first (`check` says what is
   wrong)``

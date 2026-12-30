@@ -12,7 +12,8 @@
 
 ## Command or action
 
-Look first (these only read; run from the repository's root). A recorded verdict looks like this:
+Look first (these only read; run from the repository's root). A verdict recorded as a free line, without
+`--verdict`, looks like this:
 
 ```text
 $ grep ', qa-release: ' agents/tickets/archive/TLS-107-*.md
@@ -28,28 +29,38 @@ or tickets and what was claimed about them. What the seat is told:
 [qa-release.md](../../../.claude/agents/qa-release.md). It changes nothing; a check that needs an emulator runs
 only if the orchestrator says so.
 
-Record the verdict. **This writes.** Orchestrator only.
+Record the verdict. **This writes.** Orchestrator only. `<SHA>` is the id of the merged commit that QA read.
 
 ```sh
-python3 agents/tickets/ticket.py log <ID> "QA of the merged commit <commit>: <verdict>, <findings>" --by qa-release
+python3 agents/tickets/ticket.py log <ID> "<QA's own line>" --by qa-release \
+    --verdict <ready|not-ready> --commit <SHA>
 ```
 
 Close the ticket when the findings allow it, the change is in `dev` and the documents are updated (what
 `complete` means: [the tickets guide](../../../agents/tickets/README.md), "States"). **This writes.**
 
 ```sh
-python3 agents/tickets/ticket.py move <ID> complete --why "<built, reviewed, QA's verdict, the merge commit>"
+python3 agents/tickets/ticket.py move <ID> complete --why "<built, reviewed, QA's verdict, the merge commit>" \
+    --commit <SHA>
 ```
 
+The reviewer's verdict has to count for this commit too. Where the merge changed a file under the ticket's
+`paths`, the reviewer reads the merged commit, and that verdict is logged first
+([guide 05](05-assign-a-reviewer.md)).
+
 **The tool does not check that QA happened, or that anything was merged.** The move asks for `review` as the
-state it starts from, a reviewer who is not a builder, and `--why`. `--by qa-release` is text: whoever runs the
+state it starts from, a reviewer who is not a builder, and `--why`. Once the Log holds a verdict line, it also asks
+for `--commit` and for the reviewer's `accept` or `ready` for that commit. Where one of the verdict lines is
+`qa-release`'s, its newest must be `accept` or `ready` for that commit too: a `not-ready`, or a verdict for other
+files, refuses the move. So a ticket with no QA verdict line closes without QA, a QA verdict under another name is
+not asked, and a ticket with no verdict line at all moves as before. `--by qa-release` is text: whoever runs the
 command can write it. Read the Log before you close.
 
 ## Expected result
 
-`log` adds `- <DATE>, qa-release: <text>`. `move` makes the ticket `complete`, adds
-`<DATE>: complete. <why>` under Decided and moves the file to `archive/`. Each ends with a line that counts the
-tickets. A ticket that waited for this one can now be built.
+`log` adds `- <DATE>, qa-release: verdict <verdict> for commit <full id>: <text>`. `move` makes the ticket
+`complete`, adds `<DATE>: complete. <why>` under Decided and moves the file to `archive/`. Each ends with a line
+that counts the tickets. A ticket that waited for this one can now be built.
 
 ## Evidence to inspect
 
@@ -64,6 +75,8 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 - `test_a_closed_ticket_is_reopened_and_only_gains_lines`: a `qa-release` line on a closed ticket; reopening.
 - `test_a_ticket_goes_through_every_state`: a ticket becomes `complete` with no QA line and no merge.
 - `test_what_a_move_needs`: a move asks for what its state needs.
+- `test_a_verdict_that_says_no_refuses_the_move` and `test_whose_verdict_a_move_rests_on`: which verdicts a move
+  to `complete` reads.
 - `test_check_finds_a_dependency_that_is_not_complete`: which states of a dependent ticket the rule reads, and
   a reopening refused under an `implementing` one.
 
@@ -76,6 +89,7 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 - `refused: <ID> is <state>: from there it moves to <states>, not to complete`
 - `` refused: <ID> has no reviewer (`set <ID> reviewer NAME`) ``
 - `refused: <WHO> built <ID> and cannot be its reviewer`
+- A refusal about a verdict or a commit: [guide 03](03-move-a-ticket.md), "If it fails".
 - `not finished: ...`: the ticket is written; the board, and the move to `archive/`, may not be done
   ([guide 03](03-move-a-ticket.md), "If it fails").
 
@@ -93,7 +107,8 @@ python3 agents/tickets/ticket.py move <ID> discovered --why "<what is wrong>"
 ```
 
 It does not go back to `review`: it starts again at `discovered`, and its yes, builder, reviewer and tests are set
-aside into the Log. The tool refuses this while a ticket that depends on this one is `implementing`, `testing`
+aside into the Log. Its verdict lines stay in the Log, and the next moves to `review` and `complete` read them.
+The tool refuses this while a ticket that depends on this one is `implementing`, `testing`
 or `review` (``refused: <file>: it is <state> and depends on <ID>, which is not complete``). A dependent ticket
 that is `approved`, `complete`, `blocked` or `deferred` does not stop it. A later fault of QA's can also be
 logged on the closed ticket. No rollback is defined for a Log line or a Decided line.
