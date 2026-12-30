@@ -25,7 +25,8 @@ is the list of jobs that `agents/orchestrator/scheduler.py` keeps.
   and TLS-199 are built on your yes (O30); what was approved under the new rule since is point 36.
 - Point 27, how many build at once: B. Three coders, and writers of documents beside them while their files do not
   overlap; the teams' guide says so (DOC-032).
-- Point 31, a players job that fails at its start: A. No second try for a paid players job; being built as TLS-198.
+- Point 31, a players job that fails at its start: A. No second try for a paid players job; built as TLS-198 (merged
+  on the audit's branch; QA reads it with the next batch). What it leaves open is point 40.
 
 ## 1. Decisions that let work go on inside this audit
 
@@ -167,6 +168,17 @@ again every five seconds with no count; only the queue's 120-minute limit ends i
 - B: build it now, after the audit: the stored results then name an older simulator.
 - C: leave it; the queue's limit ends the worker.
 
+**42. The guard over what starts players names the starters, not what they load (found while building TLS-185).**
+Since TLS-185 a push that changes one of the three scripts that start a paid player needs a second party's word.
+Those scripts load or start three more files that the guard does not name: `agents/players/backup.py` (loaded by
+both starters), `agents/players/keep.sh` (started by the play line; it commits and pushes) and the players' tool
+server under `agents/mcp/` (it runs inside every player's session). A change of one of them could start or spend
+something without that word. It changes a rule of the push gate, so it waits for you.
+- A (usual practice): the guard names every file under `agents/players/` and `agents/mcp/`: more pushes need a
+  second party's word.
+- B (best fit): the guard gains the three named files, with a test that holds the list, as TLS-185 did.
+- C: no change.
+
 ## 3. Points the teams' leads raised
 
 **16. Seats that have never worked.** Four balance analysts and four of six art seats have never been started,
@@ -263,8 +275,8 @@ and it has never run in this form.
 - C: turn them on for `master` alone.
 
 **30. One acceptance line that is not met.** TLS-169 was closed with its third line open (a record taken out does
-not "count again at once" when it is committed). The open part is TLS-177: built and merged, and QA reads it as this
-page is written. Nothing to decide unless you want TLS-169 reopened instead.
+not "count again at once" when it is committed). The open part became TLS-177: built, merged and closed on QA's word
+on Dec 30 at 18:00 UTC (no must-fix). Nothing to decide unless you want TLS-169 reopened instead.
 
 **32. Ticket files ask for fewer checks at a push (TLS-138).** This ticket was in the set you approved (O22) and
 did what it said: a push that changes only a ticket's file, the board or the closed list is asked for three checks
@@ -333,6 +345,18 @@ the whole folder since 16:00 UTC. TLS-127 (approved, marked hard) makes them ind
 - B (best fit): as now: each record names the three, they are run alone once the machine is quiet, and TLS-127 is
   built in this audit.
 - C: the whole folder is run only while no story check plays; QA waits for it.
+
+**41. Session links in commit messages.** The program that runs the orchestrator's sessions asks for a link to the
+session at the end of each commit message, and the orchestrator's commits carry one. Fifty of the last 400 commits
+on `master` carry one from an earlier session, so this is older than the audit. The link opens only for your account
+and names no person. `CLAUDE.md`, rule 9, says no ids in the public repository; a reviewer raised it on Dec 30. One
+thing beside it is a fault whatever you choose: the players' keeper script (`agents/players/keep.sh`) writes a fixed
+link of an old session, and a model's name, into every commit it makes.
+- A (usual practice): no session link in any new commit message; the keeper's fixed lines go (a small ticket).
+  Commits already on `dev` and `master` stay as they are: history is not rewritten.
+- B (best fit): the link stays in the orchestrator's commits, as before; rule 9 gets one sentence that says so; the
+  keeper's fixed lines go, because they name a session that is not the one that commits.
+- C: no change.
 
 ## 5. Comes at the end, in the product's own prompt
 
