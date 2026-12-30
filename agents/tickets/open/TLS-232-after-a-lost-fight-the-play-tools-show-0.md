@@ -3,7 +3,7 @@ id: TLS-232
 team: tools
 owner_team: engineering
 title: After a lost fight the play tools show 0 Badges and money far above the cap: find out why
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the review of T
 evidence: seven reports of round 4's players, found by the QA agent of the audit's comparison of the two players' lines (Dec 30; the reports are in round 4's stored files, `bugs.md` of the games `steel-average-2-r4f`, `ground-average-2-r4f`, `grass-average-0-r4f`, `ghost-average-2-r4e`, `electric-average-2-r4e`, `grass-average-1-r4e`, `normal-average-1-r4e`): right after a lost fight the state the tools show reads Badges 0 (or 2, or 5 of 8), money such as 1,176,941,710 (the game's cap is 999,999), the place as the lobby of Verdanturf's Battle Tent and the story line back at the game's start; in four reports it read right again a moment later ("looks like a transient memory read during the whiteout screen"); in three the player took it for lost progress; all seven games went on to 8 Badges; no ticket and no line of `agents/teams/known_not_faults.md` names it; `agents/mcp/play/game.py` reads the save blocks through `gSaveBlock1Ptr` and `gSaveBlock2Ptr`
 depends_on: -
 paths: agents/mcp/play/, tests/play/
-assignee: -
+assignee: coder-191
 reviewer: -
 tests: uv run tests/play/smoke.py; python3 tests/tools_check.py
 tokens: 0
@@ -51,3 +51,5 @@ or the game, stop and bring it to the owner.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-at.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fault found in stored evidence (the orchestrator builds tool fixes without asking; O29): the cause is found first; nothing of the game, of a saved game or of a stored result changes, and if the fix needs the game or the harness the ticket stops for the owner. Not built in this audit unless a builder is free: it needs the emulator, which the landing's checks use; first ticket of the tools team before the next player round
+- 2026-12-30, orchestrator: assignee set to 'coder-191' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
