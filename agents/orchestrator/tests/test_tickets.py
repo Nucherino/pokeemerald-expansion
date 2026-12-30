@@ -7,6 +7,7 @@ import datetime
 import importlib.util
 import io
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -70,6 +71,35 @@ def load(folder: Path, fixed_day: str | None = "2026-12-29"):
     if fixed_day:
         module.today = lambda: fixed_day
     return module
+
+
+def listing_faults(tool, folder: Path) -> list[str]:
+    """What BOARD.md and CLOSED.md of `folder` do not say as its tickets are: an open ticket is one row of the board and
+    a closed one one row of CLOSED.md, no other row is in either, and every count is the number of its tickets."""
+    pages = {name: (folder / name).read_text() for name in ("BOARD.md", "CLOSED.md")}
+    rows = tool.tickets()
+    out = []
+    for path, t in rows:
+        home = "CLOSED.md" if t["status"] in tool.CLOSED else "BOARD.md"
+        link = f"| [{t['id']}]({path.relative_to(folder).as_posix()}) |"
+        found = {name: sum(line.startswith(link) for line in text.splitlines()) for name, text in pages.items()}
+        if found != {name: int(name == home) for name in pages}:
+            out.append(f"{t['id']}: its row belongs once in {home}, and the rows found are {found}")
+    listed = sum(len(re.findall(r"^\| \[", text, re.M)) for text in pages.values())
+    if listed != len(rows):
+        out.append(f"{listed} rows for {len(rows)} tickets")
+    for state in tool.BOARD:
+        number, name = sum(t["status"] == state for _, t in rows), state.capitalize()
+        home = "CLOSED.md" if state in tool.CLOSED else "BOARD.md"
+        for page, text in pages.items():
+            said = re.findall(rf"^## {name} \((\d+)\)$", text, re.M)
+            if said != ([str(number)] if number and page == home else []):
+                out.append(f"{page}: the heading of {state} counts {said}, and there are {number}")
+        if state in tool.CLOSED:
+            said = re.findall(rf"^- {name}: (\d+), in \[CLOSED\.md\]\(CLOSED\.md\)$", pages["BOARD.md"], re.M)
+            if said != [str(number)]:
+                out.append(f"BOARD.md: the line of {state} counts {said}, and there are {number}")
+    return out
 
 
 class Made(unittest.TestCase):
@@ -558,6 +588,39 @@ class Check(Made):
             self.assertEqual(self.t.board(), [])
         self.assertIn("| Either \\| or | normal |", (self.here / "BOARD.md").read_text())
 
+    def test_the_board_has_the_open_tickets_and_the_other_file_the_closed_ones(self) -> None:
+        still, done, dropped, later = (self.new(title) for title in ("Still open", "Done", "Dropped", "Done later"))
+        self.to(done, "complete")
+        self.t.move(dropped, "rejected", why="a duplicate")
+
+        def written() -> tuple[str, str]:
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(self.t.board(), [])
+            return (self.here / "BOARD.md").read_text(), (self.here / "CLOSED.md").read_text()
+
+        board, closed = written()
+        self.assertEqual(listing_faults(self.t, self.here), [])
+        self.assertIn("## Closed\n\n- Complete: 1, in [CLOSED.md](CLOSED.md)\n- Rejected: 1, in [CLOSED.md](CLOSED.md)\n", board)
+        for wrong, page, change, said in (
+                ("an open ticket in neither file", "BOARD.md", lambda text: re.sub(rf"\| \[{still}\].*\n", "", text), f"{still}: its row belongs once in BOARD.md"),
+                ("a closed ticket in neither file", "CLOSED.md", lambda text: re.sub(rf"\| \[{done}\].*\n", "", text), f"{done}: its row belongs once in CLOSED.md"),
+                ("a closed ticket in both", "BOARD.md", lambda text: text + re.search(rf"\| \[{done}\].*\n", closed).group(), f"{done}: its row belongs once in CLOSED.md"),
+                ("a wrong count on the board", "BOARD.md", lambda text: text.replace("- Complete: 1,", "- Complete: 2,"), "BOARD.md: the line of complete counts ['2'], and there are 1"),
+                ("a count that is gone", "BOARD.md", lambda text: re.sub(r"- Rejected: .*\n", "", text), "BOARD.md: the line of rejected counts [], and there are 1"),
+                ("a wrong heading", "CLOSED.md", lambda text: text.replace("## Rejected (1)", "## Rejected (3)"), "CLOSED.md: the heading of rejected counts ['3'], and there are 1")):
+            written()
+            text = (self.here / page).read_text()
+            self.assertNotEqual(change(text), text)
+            (self.here / page).write_text(change(text))
+            with self.subTest(wrong=wrong):
+                found = listing_faults(self.t, self.here)
+                self.assertTrue(any(fault.startswith(said) for fault in found), found)
+        self.to(later, "complete")  # one more closed ticket adds a row to CLOSED.md and nothing to the board but the count
+        board_now, closed_now = written()
+        self.assertLess(len(board_now), len(board))
+        self.assertGreater(len(closed_now), len(closed))
+        self.assertEqual(listing_faults(self.t, self.here), [])
+
     def test_eight_tickets_made_at_once_get_eight_numbers(self) -> None:
         """One writer at a time: without the lock two of them would read the same highest number."""
         tool = self.here / "ticket.py"
@@ -655,10 +718,8 @@ class Real(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(self.t.main(["check"]), 0)
 
-    def test_the_board_lists_every_ticket(self) -> None:
-        board = (REPO / "agents/tickets/BOARD.md").read_text()
-        for path, t in self.t.tickets():
-            self.assertIn(f"| [{t['id']}]({path.relative_to(REPO / 'agents/tickets').as_posix()}) |", board)
+    def test_the_board_and_the_closed_file_list_every_ticket(self) -> None:
+        self.assertEqual(listing_faults(self.t, REPO / "agents/tickets"), [])
 
 
 if __name__ == "__main__":

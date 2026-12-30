@@ -3,7 +3,7 @@ id: TLS-123
 team: tools
 owner_team: engineering
 title: The board shows what is open
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, finding tix-2 (conf
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md
 assignee: coder-7
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/tickets/ticket.py check
 tokens: 0
 ---
@@ -49,3 +49,7 @@ board, every closed one in the second file, and the counts fit.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
 - 2026-12-30, orchestrator: assignee set to 'coder-7' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, code-reviewer: built in its own worktree (25803a47): board writes the open tickets' tables and one count line for each closed state to BOARD.md, and the closed tickets' tables to CLOSED.md; the test that the board lists every ticket became: every open ticket on the board, every closed one in the second file, each once, and the counts fit. Review: ACCEPT. On scratch copies the board is 7,816 bytes (309 tickets) and 7,774 (312), every ticket once across the two files; the new tests fail on the old tool and on three deliberate breaks (a wrong count, a closed row dropped, closed tables put on the board). Notes: the board is about 200 bytes under the ticket's 8,000 and grows with open tickets only; a damaged header stops the Real listing test with KeyError instead of naming the ticket (check names it). After the merge the orchestrator ran board in the main checkout: BOARD.md 7,814 bytes (it was 55,075 at the commit on master), CLOSED.md 55,720; test_tickets 31 OK, docs_check and evidence_check pass
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.

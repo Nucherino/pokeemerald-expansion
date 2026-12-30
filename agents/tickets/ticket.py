@@ -7,7 +7,7 @@
     python3 agents/tickets/ticket.py move ID STATE [--by WHO] [--why TEXT]
     python3 agents/tickets/ticket.py log ID "TEXT" [--by WHO]   (one line in the ticket's Log: a builder's or a reviewer's report)
     python3 agents/tickets/ticket.py check                 (every ticket against the rules; changes nothing)
-    python3 agents/tickets/ticket.py board                 (check, then BOARD.md again)
+    python3 agents/tickets/ticket.py board                 (check, then BOARD.md and CLOSED.md again)
 
 README.md in this folder says what the fields and states mean, which moves are legal and what each one needs.
 
@@ -505,8 +505,10 @@ def propose(path: Path) -> list[Path]:
 
 
 def board() -> list[str]:
-    """Writes BOARD.md from the tickets as they are and returns what is wrong with them. A ticket whose header cannot
-    be read is named above the tables and is in none of them."""
+    """Writes BOARD.md and CLOSED.md from the tickets as they are and returns what is wrong with them. The board has the
+    open tickets' tables and a count for each closed state; the closed tickets' tables are in CLOSED.md, so that the
+    board, which every session is told to look at, does not grow with them. A ticket whose header cannot be read is
+    named above the board's tables and is in no table."""
     file_all()
     wrong = faults()
     rows = [(p, t) for p, t in tickets() if whole(t) and t["status"] in STATES]
@@ -518,20 +520,27 @@ def board() -> list[str]:
            "owner's yes; a day beside it says the yes is recorded.", ""]
     if damaged:
         out += [f"**Not on the board, because their headers cannot be read: {', '.join(damaged)}.** `python3 agents/tickets/ticket.py check` says what is wrong.", ""]
+    closed = ["# Closed tickets", "", "Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on "
+              "[`BOARD.md`](BOARD.md).", ""]
+    counts = []
     for state in BOARD:
         mine = [(p, t) for p, t in rows if t["status"] == state]
+        if state in CLOSED:
+            counts.append(f"- {state.capitalize()}: {len(mine)}, in [CLOSED.md](CLOSED.md)")
         if not mine:
             continue
-        out += [f"## {state.capitalize()} ({len(mine)})", "", "| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |",
-                "|---|---|---|---|---|---|---|---|---|---|"]
+        page = closed if state in CLOSED else out
+        page += [f"## {state.capitalize()} ({len(mine)})", "", "| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |",
+                 "|---|---|---|---|---|---|---|---|---|---|"]
         for path, t in sorted(mine, key=order):
             yes = re.fullmatch(YES, t["owner_yes"])
             owner = ("**yes**" + (f" {yes.group(1)}" if yes else "")) if t["needs_owner"] == "yes" else ""
             who = lambda name: "" if t[name] in (NONE, UNKNOWN) else cell(t[name])  # noqa: E731
-            out.append(f"| [{t['id']}]({path.relative_to(HERE).as_posix()}) | {t['team']} | {t['owner_team']} | {cell(t['title'])} | "
-                       f"{'' if t['priority'] == UNKNOWN else t['priority']} | {t['seen']} | {t['size']} | {owner} | {who('assignee')} | {who('reviewer')} |")
-        out.append("")
-    (HERE / "BOARD.md").write_text("\n".join(out))
+            page.append(f"| [{t['id']}]({path.relative_to(HERE).as_posix()}) | {t['team']} | {t['owner_team']} | {cell(t['title'])} | "
+                        f"{'' if t['priority'] == UNKNOWN else t['priority']} | {t['seen']} | {t['size']} | {owner} | {who('assignee')} | {who('reviewer')} |")
+        page.append("")
+    (HERE / "BOARD.md").write_text("\n".join([*out, "## Closed", "", *counts, ""]))
+    (HERE / "CLOSED.md").write_text("\n".join(closed))
     print(f"{len(rows)} tickets: " + ", ".join(f"{sum(t['status'] == s for _, t in rows)} {s}" for s in BOARD))
     return wrong
 

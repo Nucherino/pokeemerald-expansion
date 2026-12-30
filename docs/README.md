@@ -9,7 +9,8 @@ they build, and keeps these documents true.
 
 1. [`ARCHITECTURE.md`](ARCHITECTURE.md): the parts of the repository, the layers of checking, and how a change travels from a finding to `master`.
 2. [`../agents/teams/README.md`](../agents/teams/README.md): the teams, the roles and their models, the steps of a round, and the rules that keep the cost down.
-3. [`../agents/tickets/BOARD.md`](../agents/tickets/BOARD.md): what the teams found, and where each ticket stands.
+3. [`../agents/tickets/BOARD.md`](../agents/tickets/BOARD.md): the open tickets and where each stands, with a count of
+   the closed ones; their rows are in [`../agents/tickets/CLOSED.md`](../agents/tickets/CLOSED.md).
 4. [`../agents/results/rounds.md`](../agents/results/rounds.md): what each round cost and what it brought.
 5. [`../CLAUDE.md`](../CLAUDE.md): the rules the orchestrator works by. [`../.claude/agents/`](../.claude/agents): the briefs of the other roles.
 

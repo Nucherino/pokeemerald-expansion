@@ -1,7 +1,8 @@
 # Tickets
 
 What the teams found, one small file each. Tickets still to do are in `open/`; those complete or rejected are in
-`archive/`. [`BOARD.md`](BOARD.md) lists them all by state.
+`archive/`. [`BOARD.md`](BOARD.md) lists the open ones by state and gives a count for each closed state; the
+closed ones' rows are in [`CLOSED.md`](CLOSED.md). `ticket.py` writes both files: do not edit them.
 
 ```
 python3 agents/tickets/ticket.py new ui "The clock overlaps the money" --seen 3 --priority high
