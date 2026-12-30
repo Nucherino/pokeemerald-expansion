@@ -3,7 +3,7 @@ id: TLS-110
 team: tools
 owner_team: engineering
 title: The launcher reads a draw and writes each game's facts
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -13,9 +13,9 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 9, item 5; agents/orchestrator/draw.py and agents/orchestrator/aggregate.py, their first lines
 depends_on: -
-paths: agents/players/playthrough.py, agents/players/batch.sh, agents/players/README.md, agents/orchestrator/draw.py, agents/orchestrator/tests/test_draw.py, tests/tools_check.py
+paths: agents/players/playthrough.py, agents/players/batch.sh, agents/players/README.md, agents/orchestrator/draw.py, agents/orchestrator/tests/test_draw.py, tests/tools_check.py, agents/orchestrator/aggregate.py
 assignee: coder-10
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -58,3 +58,8 @@ A launcher started with a draw gives each game the temper and travel the draw na
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, orchestrator: assignee set to 'coder-10' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, the orchestrator: paths set to 'agents/players/playthrough.py, agents/players/batch.sh, agents/players/README.md, agents/orchestrator/draw.py, agents/orchestrator/tests/test_draw.py, tests/tools_check.py, agents/orchestrator/aggregate.py' (it was 'agents/players/playthrough.py, agents/players/batch.sh, agents/players/README.md, agents/orchestrator/draw.py, agents/orchestrator/tests/test_draw.py, tests/tools_check.py').
+- 2026-12-30, code-reviewer: built by coder-10 (6c3da725): playthrough.py --draw, batch.sh passing a draw on, the nine facts of a game, tests with a stand-in for the players' program (no player or emulator started). First review: fix: a DRAW left in a machine's environment would have changed an authorized job (fleet.sh play runs batch.sh); some forms of a session's id passed the filter for slot and session title; three documents still said no launcher did this. Fixed by another coder (377cd381): batch.sh takes the draw only as a word of its line, so the environment's DRAW is not read and fleet.sh needs no change; more id forms become unknown; a new test runs the fleet's play line with the real batch.sh and stand-ins. Second review: accept; without a draw, temper and travel are as at the base for all 54 games; fleet.sh, job_auth.py, scheduler.py and the settings are untouched; tools_check.py only gained lines. Merged as a3753b93. At the merge the orchestrator put right the sentences the reviewers named: docs/WORKFLOWS.md (Players, A round's evidence), agents/README.md (draw.py), and two comment lines of agents/orchestrator/aggregate.py (its first lines and the comment on PER_GAME; no code line), which is why that file is added to the paths. After the merge: tools_check 85 OK, test_draw and test_aggregate 26 OK, docs_check, evidence_check and check_config 0 faults. Known limits, in the players' README: an id broken by spaces or a person's name typed into SLOT or SESSION_TITLE is not detected; commit is the checkout's when the launcher started. tests/tools_check.py is a guarded script: its change needs a second party's word at the landing. How an authorized job names a draw is the owner's decision and has no ticket yet
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
