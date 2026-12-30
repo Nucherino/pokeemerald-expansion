@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, findings lk-1 and lk-6 (confirmed by a probe each); the review of the lock test of Dec 30 (a launcher that puts its program in the background and returns at once)
 depends_on: -
-paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py
+paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py
 assignee: -
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
@@ -54,3 +54,5 @@ however fast its launcher returns.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
+- 2026-12-30, orchestrator: from the review and the QA of the lock test's correction (Dec 30): three tests, not two, depend on the machine having no live emulator or on the launcher's race: the status test in test_locks.py, and in test_scheduler.py test_a_players_job_is_not_over_while_its_players_run and the one whose run_job.py call times out after 120 s. The builder's paths are widened to agents/orchestrator/tests/test_scheduler.py for these tests only
+- 2026-12-30, orchestrator: paths set to 'agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py' (it was 'agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py').

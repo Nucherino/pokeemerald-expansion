@@ -88,7 +88,16 @@ reviewed and checked each, as it happens.
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
-Waits for an independent reviewer and for QA; neither is the builder (the orchestrator of Dec 29).
+Both are done, and neither is the builder (the orchestrator's session of Dec 29). The ticket (TLS-102, closed
+on Dec 29) was not reopened: no fault was found in the edit. Their verdicts are in its Log.
+
+| Who | Verdict | What it ran | What it found beside the edit |
+|---|---|---|---|
+| A `code-reviewer` (independent review) | accept: "the old test was wrong" | the one test at the parent commit and at `2c0fabee`, each run plainly, with a job's mark in the environment, and through `locks.py run`: at the parent it passes plainly and fails the two other ways with the assertion of the gate's failed record; at `2c0fabee` it passes all three. `locks.py` broken in four ways: the edited test fails each time | a launcher that returns at once can be missed by `run` (9 of 20 tries); two tests read the machine's real emulators |
+| `qa-release` (QA) | accept | the same runs on its own, a fifth with the test's own job id as the mark, and the four broken variants again (eight failures, as they should be) | a third test that depends on the machine; the whole folder is not green while a story check runs beside it |
+
+What they found beside the edit is ticket TLS-127 (the locks do not take a stranger for a job's program; no
+test reads the machine's real emulators). [VERIFIED] by their runs; the orchestrator read both reports.
 
 ## 7. Postconditions
 
