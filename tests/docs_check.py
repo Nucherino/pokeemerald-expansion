@@ -15,13 +15,16 @@ lists what is wrong.
 
 `--since BASE` does none of these checks. It lists for a reader each line of a document that names a file the commits
 from BASE to HEAD changed, removed or renamed, or a folder that holds one, so that those pages are read again. A name
-is taken from a code span, a fenced block or a relative link: a path from the root or from the document's folder (both,
-when both are there), or a file name that only one file has. A folder counts in code only when written with a `/`, and
-a top folder (TOP) named alone does not count: something under it changes with almost every commit. The lines of one
-page stand together, and the pages that name a changed file come before those that only name a folder. It writes
-nothing and ends with 0 whatever it lists, and with 2 when BASE is empty or git cannot compare with it.
+is taken from a code span, a fenced block or a relative link: a path from the root or from the document's folder, in
+code also a path of two parts or more from inside `app/`, as the game's documents write it (`src/x.c`; each one that is
+there), or a file name that only one file has. A folder counts in code only when written with a `/`, and a top folder
+(TOP) named alone does not count: something under it changes with almost every commit. The lines of one page stand
+together, and the pages that name a changed file come before those that only name a folder. It writes nothing and ends
+with 0 whatever it lists, also when the reader of the list stops early (`| head`), and with 2 when BASE is empty or git
+cannot compare with it.
 """
 import argparse
+import os
 import posixpath
 import re
 import subprocess
@@ -153,7 +156,7 @@ def named(doc: Path, changed: set[str], folders: set[str], only: dict[str, str])
     out, folder = set(), doc.parent.relative_to(ROOT).as_posix()
 
     def look(number: int, written: str, names: list[str], a_folder: bool) -> None:
-        there = False  # the root and the document's folder may both have the name: each is looked at
+        there = False  # the root, the document's folder and app/ may each have the name: each is looked at
         for name in map(posixpath.normpath, names):
             if name in changed:
                 out.add((number, name))
@@ -174,7 +177,11 @@ def named(doc: Path, changed: set[str], folders: set[str], only: dict[str, str])
             for word in re.finditer(r"\S+", text):
                 token = re.sub(r"(:\d+(-\d+)?)+$", "", word[0].strip("\"'()[],;:").rstrip("."))
                 if token not in ("", ".", "..", "./", "../"):
-                    look(at(start + word.start()), token, [token, posixpath.join(folder, token)], "/" in token)
+                    names = [token, posixpath.join(folder, token)]
+                    inside = posixpath.normpath(posixpath.join("app", token))  # `src/x.c` is app/src/x.c
+                    if "/" in token.rstrip("/") and inside.startswith("app/"):  # not `data/`, `../README.md`
+                        names.append(inside)
+                    look(at(start + word.start()), token, names, "/" in token)
         for link in [] if fenced else re.finditer(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", line):
             if "://" not in link[1]:
                 target = link[1].lstrip("/") if link[1].startswith("/") else posixpath.join(folder, link[1])
@@ -201,10 +208,13 @@ def since(base: str) -> int:
             if "." in short and len(names) == 1 and names[0] in changed}
     pages = [(doc, found) for doc in documents() if (found := named(doc, changed, folders, only))]
     pages.sort(key=lambda page: all(path.endswith("/") for _, path in page[1]))  # those that name a file first
-    for doc, found in pages:
-        for number, path in found:
-            print(f"{doc.relative_to(ROOT)}:{number}: {path}")
-    print(f"{len(pages)} documents to read: they name what changed since {base}")
+    try:
+        for doc, found in pages:
+            for number, path in found:
+                print(f"{doc.relative_to(ROOT)}:{number}: {path}")
+        print(f"{len(pages)} documents to read: they name what changed since {base}", flush=True)
+    except BrokenPipeError:  # the reader stopped early: the rest goes nowhere, or the flush at exit fails too
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
     return 0
 
 

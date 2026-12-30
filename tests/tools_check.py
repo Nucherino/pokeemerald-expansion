@@ -1429,6 +1429,50 @@ class DocumentsSince(Folder):
         self.assertEqual(self.listed(base).splitlines()[:-1],
                          ["c.md:1: agents/sim/", "c.md:2: agents/sim/x.py", "b.md:1: agents/sim/"])
 
+    def test_a_path_written_from_inside_app(self) -> None:
+        base = self.base({"docs/one.md": "`src/x.c` and `src/sub/`.\n```\nsrc/gone.c:12\n```\n",
+                          "docs/two.md": "`src/still.c`, `src/x.h` and [a link](src/x.c).\n",
+                          "app/src/x.c": "one\n", "app/src/still.c": "one\n", "app/src/gone.c": "one\n",
+                          "app/src/sub/y.c": "one\n"})
+        write(self.root / "app/src/x.c", "two\n")
+        write(self.root / "app/src/sub/y.c", "two\n")
+        (self.root / "app/src/gone.c").unlink()
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1], ["docs/one.md:1: app/src/sub/", "docs/one.md:1: app/src/x.c",
+                                                               "docs/one.md:3: app/src/gone.c"])
+
+    def test_a_name_at_the_root_and_inside_app(self) -> None:
+        base = self.base({"one.md": "`tools/run.py`\n`tools/still.py`\n", "app/tools/run.py": "one\n",
+                          "app/tools/still.py": "one\n"})
+        write(self.root / "app/tools/run.py", "two\n")  # changed inside app/, not at the root
+        write(self.root / "tools/still.py", "two\n")  # and the other way round
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1], ["one.md:1: app/tools/run.py", "one.md:2: tools/still.py"])
+
+    def test_what_is_not_read_from_inside_app(self) -> None:
+        base = self.base({"docs/one.md": "`data/`, `Makefile` and `../README.md`.\n", "docs/two.md": "`data/maps/`\n",
+                          "README.md": "one\n", "app/README.md": "one\n", "Makefile": "one\n", "app/Makefile": "one\n",
+                          "app/data/maps/m.inc": "one\n"})
+        for changed in ("app/README.md", "app/Makefile", "app/data/maps/m.inc"):
+            write(self.root / changed, "two\n")
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1], ["docs/two.md:1: app/data/maps/"])
+
+    def test_a_reader_that_stops_early(self) -> None:
+        base = self.base({"one.md": "`tools/run.py`\n"})
+        write(self.root / "tools/run.py", "two\n")
+        commit_all(self.root)
+        for lines in (1, 2000):  # the pipe breaks at the last flush, and in the middle of the list
+            write(self.root / "one.md", "`tools/run.py`\n" * lines)
+            read, broken = os.pipe()
+            os.close(read)  # nobody reads: the first write fails
+            try:
+                done = subprocess.run([sys.executable, "tests/docs_check.py", "--since", base], cwd=self.root,
+                                      env=GIT_ENV, stdout=broken, stderr=subprocess.PIPE, text=True)
+            finally:
+                os.close(broken)
+            self.assertEqual((done.returncode, done.stderr), (0, ""), f"{lines} lines")
+
     def test_an_empty_base(self) -> None:
         self.base({"one.md": "`tools/run.py`\n"})
         done = self.since("")

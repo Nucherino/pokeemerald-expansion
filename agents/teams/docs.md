@@ -10,7 +10,9 @@ in a document works; no document says what is no longer true.
 4. After a batch, run `python3 tests/docs_check.py --since LAST` and read each line it lists against the change: a page
    can be untrue although nobody edited it. The pages that name a changed file come first, then those that only name a
    folder with a change under it. The list holds the names of files and folders only, not a subject that a page
-   describes in words alone, and not a page that names no more than a top folder (`agents/`, `tests/`).
+   describes in words alone, and not a page that names no more than a top folder (`agents/`, `tests/`). It does not see
+   a file named only by a word in running text (no code span, block or link) or a name put together from parts, nor, on
+   a page outside `app/`, a folder of the game named alone without `app/` (`src/`, `data/`).
 
 **Before a merge that changes a script**, run `python3 tests/docs_check.py --since origin/dev` on the branch and read
 the pages it lists.
