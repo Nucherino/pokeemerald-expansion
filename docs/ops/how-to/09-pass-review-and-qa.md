@@ -1,0 +1,161 @@
+# Pass review and QA
+
+Take a built change through a reviewer that did not build it and through QA, and know what a script holds and
+what only a rule holds. Every command here only reads.
+
+**Who does what:** builder, reviewer and QA are always three different agents (the owner's choice O6,
+[the ledger](../../../agents/results/audit-dec30/ledger.md), section 4). The orchestrator starts the reviewer and
+QA, records what they say and moves the ticket. A builder moves nothing and reviews nothing of its own.
+
+## Preconditions
+
+- The change is committed, inside the ticket's `paths`
+  ([stage a change](08-stage-a-zero-cost-change.md)).
+- The ticket names its builder and the checks it needs.
+- The reviewer built none of it. QA neither built nor reviewed it.
+
+## Command or action
+
+Outputs are from Dec 30. `...` marks what was cut. Your ticket is in `agents/tickets/open/`.
+
+### 1. See who the ticket names
+
+```sh
+grep -E '^(status|assignee|reviewer|tests):' agents/tickets/archive/TLS-121-*.md
+```
+
+```text
+status: complete
+assignee: coder-16
+reviewer: code-reviewer
+tests: python3 -m unittest discover -s agents/orchestrator/tests
+```
+
+### 2. Follow the order
+
+1. The builder reports its last commit and a line for the Log.
+2. The orchestrator starts the reviewer ([assign a reviewer](05-assign-a-reviewer.md)). It reads the change
+   against the ticket, tries to make it fail and reports. It changes nothing
+   ([its role](../../../.claude/agents/code-reviewer.md)).
+3. Faults are fixed in a new commit, and the reviewer reads again: its verdict must be about the last commit.
+   The ticket tool allows the reviewer to read in `review`, as [move a ticket](03-move-a-ticket.md) and guide 05
+   put it, or earlier, while the ticket is still `implementing`, as the audit of Dec 30 did. Either way, no
+   ticket is merged, moved on or closed on a verdict about an older commit.
+4. The ticket moves on to `testing` and `review` ([move a ticket](03-move-a-ticket.md)).
+5. QA checks the merged change in a checkout of its own and runs the checks again
+   ([assign QA](06-assign-qa.md); [its role](../../../.claude/agents/qa-release.md)).
+6. `dev` moves by fast-forward after review, QA and the gate (the ledger's choice O1;
+   [run the push gate](10-run-the-push-gate.md)). The orchestrator closes the ticket
+   ([assign QA](06-assign-qa.md)).
+
+A line recorded for a reviewer or for QA holds that agent's own words, word for word. What the orchestrator adds
+goes in a line of its own. This rule and the last sentence of point 3 were set in the audit of Dec 30 (the
+ledger, section 10).
+
+### 3. See that the reviewer saw the last commit
+
+```sh
+git log --oneline origin/dev..HEAD
+grep -E '^- [0-9-]+, (code-reviewer|qa-release): |implementing to testing' agents/tickets/archive/TLS-121-*.md \
+    | cut -c1-90
+```
+
+The first lists your branch's commits, the newest on top. The second, on a closed ticket:
+
+```text
+- 2026-12-30, qa-release: seen again by QA of TLS-108 (Dec 30): with dev set to approved:
+- 2026-12-30, code-reviewer: review of 6d0ed99d: ACCEPT, with one should-fix that goes to
+- 2026-12-30, code-reviewer: Review of c28a0a0c: FIX asked once more. retired_profiles now
+- 2026-12-30, code-reviewer: Review of e0c645a0: ACCEPT. Every wrong shape of retired_prof
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, qa-release: QA of the merged commit 5aca4fca, read at 74660c51 in a checkout
+```
+
+The last review names `e0c645a0`, and the ticket left `implementing` after it. The newest commit of your change
+must be the one that the last review names.
+
+### 4. See what the tool asks
+
+```sh
+grep -n -A5 'if state in ("review", "complete"):' agents/tickets/ticket.py
+```
+
+```text
+491:    if state in ("review", "complete"):
+492-        if t["reviewer"] in (NONE, UNKNOWN):
+493-            raise No(f"{ticket_id} has no reviewer (`set {ticket_id} reviewer NAME`)")
+494-        if person(t["reviewer"]) in {person(name) for name in [t["assignee"], *earlier_builders(body)]}:
+495-            raise No(f"{t['reviewer']} built {ticket_id} and cannot be its reviewer")
+496-    t["status"], t["resume"] = state, (was if state in HELD else NONE)
+```
+
+That is all the two moves ask about people. Names are compared, not agents.
+
+| Rule | What holds it |
+|---|---|
+| the reviewer is not a builder, by name | `ticket.py`: `set`, the moves to `review` and `complete`, `check` |
+| a reviewer is named before `review` | `ticket.py move` |
+| a review took place | no tool |
+| the reviewer saw the last commit | no tool |
+| the Log line is the reviewer's or QA's own | no tool: `--by` is text |
+| QA happened, and by a third agent | no tool: nothing in the ticket tool or the push gate asks for QA |
+| the change is merged before `complete` | no tool |
+| each needed check has a passing record | the push gate |
+| a changed guarded file, or a check left out, has a second party's word | the push gate |
+
+Apart from that word, the gate asks for no review and no QA. It does run `ticket.py check`, one of the checks
+for every change.
+
+### 5. Check the tickets and the guards
+
+```sh
+python3 agents/tickets/ticket.py check
+python3 agents/orchestrator/pre_push.py --list
+```
+
+The first ends with `... tickets, 0 faults`. In the second, each `guard` line asks for a second party's word
+([a changed check script](16-investigate-a-check-script-change.md)).
+
+## Expected result
+
+- The reviewer's verdict (`accept`, `accept with fixes` or `reject`) is recorded for the last commit.
+- QA's verdict on the merged commit is recorded, with what it did not check.
+- The ticket is `complete`.
+
+An `accept` approves no merge, and a QA "ready" is a recommendation. Neither is the owner's yes.
+
+## Evidence to inspect
+
+- The ticket's Log and its `reviewer` field.
+- The check records in `agents/results/checks/` ([status](01-check-branch-and-gate-status.md)).
+- [`test_tickets.py`](../../../agents/orchestrator/tests/test_tickets.py): `test_the_builder_is_not_the_reviewer`,
+  `test_what_a_move_needs`, and `test_a_ticket_goes_through_every_state` (a ticket becomes `complete` with no QA
+  line and no merge).
+
+## If it fails
+
+| What happens | Next |
+|---|---|
+| the reviewer asks for a fix | the builder fixes in a new commit; the reviewer reads that commit too |
+| QA finds a fault | [assign QA](06-assign-qa.md), "If it fails" |
+| `refused:` on a reviewer or a move | [assign a reviewer](05-assign-a-reviewer.md), "If it fails" |
+| the gate refuses the push | [why a push is refused](12-triage-a-failed-push-gate.md) |
+| no review of the last commit | ask the orchestrator for one; write no line for the reviewer |
+
+## Blast radius
+
+The steps here read only. A review and QA change no file of the repository. Recording and moving change one
+ticket and the board files.
+
+## Rollback
+
+For a verdict in the Log, the repository defines no rollback: the line stays. A closed ticket can be reopened
+([assign QA](06-assign-qa.md), "Rollback"). For a change that `dev` already holds, the repository defines no
+rollback: stop and ask the orchestrator.
+
+## Escalation
+
+- The orchestrator: a finding you disagree with, a check that QA cannot run, a red check (it is put right before
+  anything else).
+- The owner, through the orchestrator: a finding that is a question of balance, story or taste
+  ([escalate](14-escalate-owner-gated-work.md)).

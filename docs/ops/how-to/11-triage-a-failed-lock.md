@@ -1,0 +1,171 @@
+# Triage a failed lock
+
+A job did not get its locks (`lock-timeout`, exit code 74), ran past its limit (`timed-out`, 76), or a build was
+refused (`no build now`). Find what held it and what is safe to do. Every step here only reads. How the locks
+work: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks".
+
+**Who runs it:** anyone with a checkout. Another's job is not yours to stop, and the locks are not yours to edit.
+
+## Preconditions
+
+- You have the printed line, or the record that holds it. Keep it.
+- You are at the root of the checkout where it failed. The locks are one folder for the whole machine, all
+  checkouts together: `~/.cache/monotype-locks`, or the folder that `MONOTYPE_LOCKS` names.
+- Do not run the job again yet. A job that asks for locks can stop what a killed job left behind.
+
+## Command or action
+
+### 1. Name the failure
+
+| You see | From | Exit code |
+|---|---|---|
+| `lock-timeout: the job ID waited N s for its locks ... and gives up: ...` | `locks.py run` | 74 |
+| `timed-out: the job ID ran longer than the N minutes a KIND may take; it is stopped` | `locks.py run` | 76 |
+| `NAME: failed in N s: lock-timeout: ...` (or `timed-out: ...`) | the push gate | 1; 74 or 76 in the record |
+| `... *** no build now: ...` | `make`, which asks `locks.py busy` | 2 |
+
+`run` passes its command's own exit code on. So a 74 or 76 without one of these lines is the command's own.
+A job id `check-NAME-...` is the push gate's check `NAME`.
+
+### 2. What holds what now
+
+```sh
+python3 agents/orchestrator/locks.py status
+```
+
+On Dec 30, with nothing held (`...` is the home folder, cut):
+
+```text
+0 jobs hold locks; 0 of 4 emulators in use; the locks are in .../.cache/monotype-locks
+```
+
+Before that last line comes one line for each holder, and one for each emulator that no lock accounts for. A
+holder's line names the job, its kind, what it holds, its checkout, since when, its process and its state.
+
+### 3. Does anything play this checkout's ROM
+
+```sh
+python3 agents/orchestrator/locks.py busy
+```
+
+It prints nothing (exit code 0), or one `no build now: ...` line that names the process (exit code 1). A
+warning on the error output with exit code 0 is not a clear answer
+([run the push gate](10-run-the-push-gate.md), "Preconditions").
+
+### 4. What the failure log says
+
+```sh
+tail -n 5 "${MONOTYPE_LOCKS:-$HOME/.cache/monotype-locks}/failures.jsonl"
+```
+
+One line a failure: `job`, `kind`, `state`, `seconds`, `held_by`, `at`. On Dec 30 this machine had no file yet
+(path cut):
+
+```text
+tail: cannot open '.../failures.jsonl' for reading: No such file or directory
+```
+
+### 5. The kind's limit
+
+```sh
+grep '^| `story-check` ' docs/ops/reference/queue-and-locks.md
+```
+
+```text
+| `story-check` | `blocking-test` | 4 | 4 | `story` | 150 | 1 | no | - | `uv run tests/play/story_check.py`; ...
+```
+
+The columns and the wait for a lock are in [the queue and the locks](../reference/queue-and-locks.md).
+
+## Expected result
+
+The holder's state says what the repository does by itself:
+
+| `status` says | What happens | What you do |
+|---|---|---|
+| `running` | the job goes on and frees its locks when it ends | wait for it |
+| `gone (the next job takes over)` | the next job that asks takes over and says `took over from the job ...` | nothing to the locks |
+| ``its `run` is gone and its command still runs`` (or `what its command left behind still runs`) | the lock stays held until the job's limit; then the next job that asks stops what is left, says `stopped what was left of the job ...` and takes over | wait for the limit, or tell the orchestrator |
+| `an emulator outside the locks: ...` | it is counted; a job waits while there is no room | find whose it is; do not stop another's |
+
+**Recovery that the repository defines:**
+
+- Your own `locks.py run`: Ctrl-C, SIGTERM or SIGHUP stops its command and frees its locks.
+- A job that failed is not tried again by itself. Run it again only when `status` shows that what held it is
+  gone:
+  - a check of the gate: only whoever brings the change to `dev` (the orchestrator), with `--only NAME`. It
+    writes a record, and can build and start emulators. The preconditions of
+    [run the push gate](10-run-the-push-gate.md) hold; before a build, step 3's `busy` is clear. First copy the
+    failed record. Never for a record that `dev` holds.
+  - a part of a check: the orchestrator's; [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which
+    change".
+  - a job of the queue: the orchestrator records what happened; the queue offers it again only as often as its
+    kind's retries say.
+
+**What it does not define:**
+
+- No command frees a lock by hand. `locks.py` has `status`, `busy` and `run`.
+- Deleting a lock's file by hand is not a documented way. With the holders file gone, `status` reads
+  `0 jobs hold locks; ...` though the jobs may still run, and two jobs can then use the same run folders.
+- One case is named by the script itself. For a holders file that cannot be read, its message says to "delete it
+  only when nothing that `locks.py status` could not show you is running". `status` shows no holder then, only
+  that message. Leave it to the orchestrator.
+
+**What the locks do not hold today** (ticket TLS-127, `agents/tickets/open/TLS-127-*.md`, approved and not built
+on Dec 30):
+
+- After a restart, or when a process number is given out again, an unrelated program can count as the job's,
+  and be stopped when the job's time is over.
+- A program that made a process group of its own can live on after a stop, while the lock is freed.
+- A program that a launcher puts in the background can be missed: the job ends and frees the locks early.
+
+A tool that someone starts by hand takes no lock either. TLS-127 does not change that (the first lines of
+[`locks.py`](../../../agents/orchestrator/locks.py)).
+
+## Evidence to inspect
+
+- The line in `failures.jsonl`. For a check: `why` and `exit_code` in `agents/results/checks/<commit>/NAME.json`.
+- Tests in [`test_locks.py`](../../../agents/orchestrator/tests/test_locks.py):
+  - refusals: `test_two_jobs_of_one_group_the_second_waits_and_fails_at_its_limit`,
+    `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state`,
+    `test_a_command_that_runs_too_long_is_stopped_with_what_it_started`,
+    `test_a_holders_file_that_cannot_be_read_stops_every_job_and_is_not_overwritten`,
+    `test_the_guard_is_not_waited_for_without_end`;
+  - recovery: `test_a_lock_whose_holder_died_is_taken_over_and_said_so`,
+    `test_a_job_whose_run_was_killed_holds_on_while_its_command_runs`,
+    `test_what_a_killed_run_left_behind_is_stopped_after_its_limit_by_the_next_job`,
+    `test_a_run_that_is_asked_to_stop_stops_its_command_and_frees_its_locks`;
+  - other lines: `test_a_job_runs_once_and_an_unknown_kind_is_an_error`,
+    `test_an_emulator_started_outside_the_locks_is_counted`, `test_an_emulator_on_this_checkouts_rom`,
+    `test_a_build_beside_an_emulator_is_refused_with_one_line` (needs `make` and the compiler).
+- The gate's record of a job that got no locks:
+  [`test_pre_push.py`](../../../agents/orchestrator/tests/test_pre_push.py), `test_a_check_that_never_ran`.
+- Some tests of the locks depend on what else runs on the machine (TLS-127).
+
+## If it fails
+
+| Line or finding | Next |
+|---|---|
+| `the job ID already holds locks on this machine: a job runs once` (exit 74, no line in the log) | it runs already; look at `status`; start no second one |
+| `no locks: ... holders.json cannot be read ...` (exit 2) | stop; give the line to the orchestrator |
+| `no locks: the guard of the locks (...) was not free for 30 s: ...` | a process holds it; no command frees it; tell the orchestrator |
+| `'<kind>' is not a kind of job in agents/config/resources.yaml: ...` (exit 2) | take a kind from the reference page |
+| `stopped: the job ID was asked to stop (...)` | someone's signal stopped it; find out whose before a new run |
+| `timed-out` again | tell the orchestrator; do not raise the limit |
+| a holder names a process that has nothing to do with the job | TLS-127: start no job; tell the orchestrator |
+
+## Blast radius
+
+`status` and `busy` take and free nothing; they can create the lock folder, which is outside the checkout. A
+`run` that asks for locks is another matter: it can stop what is left of a killed job whose limit is past, and by
+TLS-127 possibly a program that is not the job's.
+
+## Rollback
+
+The repository defines no rollback for this: a stopped job is not resumed, and no command restores a lock. Stop
+and ask the orchestrator.
+
+## Escalation
+
+- The orchestrator: a damaged holders file or guard, another's job that holds a lock, a timeout that repeats.
+- The owner, through the orchestrator: a run that costs tokens ([guide 14](14-escalate-owner-gated-work.md)).
