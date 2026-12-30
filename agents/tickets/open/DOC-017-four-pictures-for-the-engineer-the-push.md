@@ -3,7 +3,7 @@ id: DOC-017
 team: docs
 owner_team: documentation
 title: Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -12,9 +12,9 @@ size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
 evidence: agents/results/audit-dec30/plan.md, section 7; agents/results/audit-dec30/risks.md
-depends_on: TLS-113, TLS-115
+depends_on: TLS-113
 paths: docs/ops/diagrams/
-assignee: -
+assignee: doc-keeper-26
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -59,3 +59,7 @@ from":
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-113, TLS-115' (it was '-').
+- 2026-12-30, orchestrator: depends_on set to 'TLS-113' (it was 'TLS-113, TLS-115').
+- 2026-12-30, orchestrator: depends_on no longer names TLS-115: that ticket is blocked on the owner's answer, and picture 3 does not need it built. It draws what is in force today (the settings let the play line run without a question) and labels the replacement as proposed and waiting for the owner, which is what the owner's brief asks of that picture (current implementation against proposed remediation).
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-26' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

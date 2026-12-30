@@ -3,7 +3,7 @@ id: DOC-016
 team: docs
 owner_team: documentation
 title: The engineer's reference: where each fact is held, and the pages no document held yet
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: two sets of documents for two r
 evidence: agents/results/audit-dec30/plan.md, section 7; agents/results/audit-dec30/risks.md and registry.md hold facts that no document for readers points to
 depends_on: TLS-144
 paths: docs/ops/reference/README.md, docs/ops/reference/approvals.md, docs/ops/reference/frozen-surfaces.md, docs/ops/reference/lock-states.md, docs/ops/reference/evidence-manifest.md, docs/ops/reference/teams.md
-assignee: -
+assignee: doc-keeper-24
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -60,3 +60,5 @@ to look things up in, each row with the file that proves it.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
 - 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-144' (it was '-').
+- 2026-12-30, the orchestrator: assignee set to 'doc-keeper-24' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
