@@ -1,0 +1,47 @@
+---
+id: TLS-211
+team: tools
+owner_team: engineering
+title: A part's record committed as executable is skipped by collect without a line
+status: proposed
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: from QA of TLS-177 (two notes older than that ticket)
+evidence: QA of TLS-177 at `a02565ae` (its report of Dec 30; the note is in that ticket's Log): a made-up branch with `long.part-1-of-3.json` of file mode 100755 beside parts 2 and 3: `gate_parts.py collect`, old script and new, ends with 1 and "the gate would NOT count what is here", and no line names the skipped file
+depends_on: -
+paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_gate_parts
+tokens: 0
+---
+
+## What
+`gate_parts.py collect` copies the records of a check's parts from the check machines' branches. A record
+committed with the executable bit is skipped, and no line says so. The tool's own `publish` never writes
+such a file, so only a branch made by hand can hold one. Collect still ends with 1 and says the gate would
+not count what is here; the reader is not told which file was left out.
+
+## Expected outcome
+Every file collect leaves out is named in a line with the reason, this one too.
+
+## Proposed change
+Where collect lists a branch's records, a record with another file mode than the one `publish` writes is
+named in the lines collect already prints for what it did not copy. What collect copies and its exit codes
+do not change.
+
+## Accepted when
+- A new test in `test_gate_parts.py`, failing without the change: a made-up branch with one part's record
+  of mode 100755: collect ends with 1 as before, and one of its lines names the file and says why it was
+  not copied.
+- Every other test of the file passes unchanged.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-an.md.

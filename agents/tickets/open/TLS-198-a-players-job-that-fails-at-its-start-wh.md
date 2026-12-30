@@ -3,7 +3,7 @@ id: TLS-198
 team: tools
 owner_team: engineering
 title: A players job that fails at its start: whether the queue tries once more, and what the second try may meet
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -70,3 +70,5 @@ One of these, on the owner's word:
 - 2026-12-30, orchestrator: The line above is the documents' reviewer's own (the documents' pass: 2 agents, 169,544 tokens; no finding to put right, so no second writer). The writer (doc-keeper-112) gave no line of its own; from its report: the bullet of docs/WORKFLOWS.md under 'Players' and step 2 of agents/players/fleet_machine.md say that the queue gives a failed players job no second try; tried first in a made-up queue with the real settings, both kinds (failed, timed out, slot lost while running or only assigned: each `stopped`, and the next recording `plan` prints the TICKET line); it changed four wordings of the builder's proposals and says why each. The sentence of the risk register on path 14 and the page written from it are the orchestrator's (read by the documents' reviewer: true of the settings and of the queue's script; its words 'on `dev` with the fourth landing' state a plan, which the orchestrator keeps true or corrects at that landing). Merged onto the audit's branch as ONE commit, code and documents (db5aa329): each of the eight files is the same as at the commit the documents' reviewer read (adfecac0), and the three code files and the queue's page are the same as at the commit the code's reviewer accepted (a8b30780) (compared). On the merged state: reference 0 differ, documents check clean, the settings check's four lines 0 faults. The handoff's plan still lists this ticket as to be built: the orchestrator's file, brought up to date with the third landing's record.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: On the merged state (db5aa329), the ticket's two test files, twice (17:52 to 17:55 and 17:56 to 17:59 UTC, the landing's story check beside them): 'Ran 116 tests', 'FAILED (failures=2, errors=1)': the three load-dependent tests of TLS-127's list (the simulator job's test at its limit of 120 seconds, the lock's command test, the players job's 20-second test) and no other; the ticket's new test alone: 'Ran 1 test', OK. The three are owed alone once the landing's emulators are gone.
+- 2026-12-30, the orchestrator: testing to review.

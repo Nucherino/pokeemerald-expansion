@@ -3,7 +3,7 @@ id: TLS-205
 team: tools
 owner_team: engineering
 title: The spending approval covers the one kind of simulator job the owner approved
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 16:25 UTC
 evidence: the owner's answer of Dec 30, 16:25 UTC ("4) B") to the request of `agents/results/audit-dec30/phase7.md`, section 4, as put at 16:21 UTC (the ledger of the audit, section 4, O32); `agents/config/resources.yaml`, `spending.covers.kinds` (seven script-only kinds, no `sim-share`); `agents/orchestrator/tests/test_locks.py`, `test_what_the_owner_set_and_what_must_agree`, and `agents/orchestrator/tests/test_scheduler.py`, the class `AsRecorded`, which hold the settings file to the approval as the owner gave it ("A new approval changes these")
 depends_on: -
-paths: agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, docs/WORKFLOWS.md, docs/ops/reference/approvals.md, docs/ops/reference/queue-and-locks.md, docs/ops/diagrams/3-who-may-start-what.md
-assignee: -
+paths: agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/approvals.md, docs/ops/reference/queue-and-locks.md, docs/ops/diagrams/3-who-may-start-what.md
+assignee: coder-160
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_sim_jobs test_check_config test_reference; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -69,3 +69,7 @@ else of the approval changes, and every simulator job still needs the owner's da
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "B (best fit): this machine, then once on one cloud machine, about 0.2–0.5 million tokens; it needs the simulator job type added to your spending approval, as a reviewed change, until Dec 31 19:00 UTC. (The owner's "4) B" of Dec 30, 16:25 UTC, to the orchestrator's question of 16:21 UTC, "The first simulator job (step 3 of the paid runs you ordered: 60 fights, Fire against Roxanne; it changes nothing in the game)"; the audit's ledger, section 4, O32.)"
 - 2026-12-30, the orchestrator: proposed to approved. The owner's yes of Dec 30 (O32): the simulator job's kind joins what the spending approval covers, as a reviewed change, until Dec 31 19:00 UTC.
 - 2026-12-30, orchestrator: The order the owner's yes covers (the ledger, section 4, after O34): the third landing on dev; the job queued with the owner's words and run once on the orchestrator's machine; only if that run passes, this change is merged and lands; then the same job once on one cloud machine. This ticket is built and reviewed beside the first run and merged after it.
+- 2026-12-30, orchestrator: At the assignment: docs/WORKFLOWS.md leaves this ticket's paths. The commands document is written by the batch's one writer of documents after the code is accepted (the rule of one writer at a time, Dec 30), and another documents ticket holds it now; this ticket's builder changes no document but the generated page. The merge commit still carries this ticket's sentences of that document, written and reviewed on the integration branch.
+- 2026-12-30, the orchestrator: paths set to 'agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/approvals.md, docs/ops/reference/queue-and-locks.md, docs/ops/diagrams/3-who-may-start-what.md' (it was 'agents/config/resources.yaml, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_scheduler.py, docs/WORKFLOWS.md, docs/ops/reference/approvals.md, docs/ops/reference/queue-and-locks.md, docs/ops/diagrams/3-who-may-start-what.md').
+- 2026-12-30, the orchestrator: assignee set to 'coder-160' (it was '-').
+- 2026-12-30, the orchestrator: approved to implementing.

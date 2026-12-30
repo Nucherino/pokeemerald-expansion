@@ -3,7 +3,7 @@ id: TLS-177
 team: tools
 owner_team: engineering
 title: The check machines' script sorts the gate's reasons without reading their wording
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -56,6 +56,7 @@ last line never reads as a clean result when a record was left out.
 - `python3 agents/orchestrator/reference.py --check`: 0 differ.
 
 ## Decided
+2026-12-30: complete. QA ready at a02565ae with no must-fix and no should-fix; the reviewer's accept of the merge (2fe0ab96) counts for that commit: no file under the paths differs
 
 
 ## Log
@@ -81,3 +82,6 @@ last line never reads as a clean result when a record was left out.
 - 2026-12-30, code-reviewer: verdict accept for commit 2fe0ab962a3ff5f67b1be58443604b94c8208253: Review of the merge of TLS-177 at 2fe0ab96: accept. 9 of the 10 changed or listed files match 32c8fbd6; docs/WORKFLOWS.md differs only by TLS-202's animation paragraph (32f4175a), which touches nothing TLS-177 wrote; the commit's patch equals the ticket's two commits. No tests run.
 - 2026-12-30, orchestrator: The line above is a reviewer's own (an agent that built and reviewed none of this ticket before, read-only; 1 agent, 49,257 tokens): it compared each file at 32c8fbd6 with the merged commit, found docs/WORKFLOWS.md the only one that differs, and that difference to be TLS-202's paragraph and nothing else (the diff from the ticket's base to the commit before the merge equals the diff from the reviewed commit to the merge, hunk for hunk); the merge's own patch equals the ticket's two commits; `git show --stat` names the same eight files. It ran no tests: the orchestrator ran the ticket's four test modules on the merged state (146 tests, OK), and the whole folder is run once for the batch before QA.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit a02565ae2143ae41ee7d6ad5e89bee63a1dde49d: QA of TLS-177 at 2fe0ab96: ready; old and new gate gave the same lines and exit codes (real tip, 79 chosen and 160 random made-up cases), collect names what it did not copy, 146 tests OK, folder of 650 fails only the 3 known load tests. Notes only.
+- 2026-12-30, orchestrator: The line above is QA's own (the second group of batch I's QA, in a checkout of its own at a02565ae, which holds this ticket's merge 2fe0ab96 with no file under its paths changed since; both QA agents of the batch together: 491,091 tokens). No must-fix and no should-fix. What QA ran is in its report: the four test files, 146 tests OK; the whole orchestrator test folder once, 650 tests, failing only in the three load-dependent tests of TLS-127's list (each also failed alone while the landing's four emulators played); the old gate and the new one on the real tip and on 239 made-up cases: the same sentences, order and exit codes; five mutants, each caught. Three notes, kept: (1) of this change: a build whose committed record passes but whose ROM is not here is counted under 'not run' when an earlier tier fails (nothing gets through by it; the count is of this run's checks); (2) older: `collect` skips a part's record committed with the executable bit without a line (the tool's own `publish` never writes one); (3) older: a committed record that is not UTF-8 ends the gate with a traceback and not with a reason (the push is still refused). (2) and (3) are filed as tickets of their own, proposed, low. QA's sentences for the guards `gate` and `test-folders` are kept for the fourth landing's second-party words.
+- 2026-12-30, the orchestrator: review to complete. QA ready at a02565ae with no must-fix and no should-fix; the reviewer's accept of the merge (2fe0ab96) counts for that commit: no file under the paths differs
