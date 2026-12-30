@@ -3,7 +3,7 @@ id: TLS-131
 team: tools
 owner_team: engineering
 title: A paid job is not started a second time by itself, and its yes has an end
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, unsafe items 8 and 14 and finding queue-4 (all confirmed)
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+assignee: coder-179
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -45,3 +45,5 @@ goes to a pool machine only after one has been measured.
 - 2026-12-30, orchestrator: section 'Proposed change' written.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: all three. A yes names its end day and the exact job; a failed paid job waits for you; no players job on a cloud machine before one such run was measured. [The option the owner chose, as it was put to them on Dec 30; answered at 19:47 UTC.] With it the owner's answer of 19:31 UTC on a second try on a cloud machine: Best for us: checks keep it. The second try stays for the script-only checks your spending approval covers (a dropped machine should not stop a landing). None for the simulator's kind, whose every job needs your dated yes."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: assignee set to 'coder-179' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing. built by coder-179 in a worktree of its own, read by a reviewer that did not build it; a fixer (coder-180) only if the review asks
