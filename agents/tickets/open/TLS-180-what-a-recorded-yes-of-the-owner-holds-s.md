@@ -3,7 +3,7 @@ id: TLS-180
 team: tools
 owner_team: engineering
 title: What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the build and the review of TLS-145 (its Log, Dec 30, commit a325aff9)
 depends_on: TLS-145
 paths: agents/tickets/ticket.py, agents/tickets/README.md, agents/orchestrator/tests/test_tickets.py, agents/orchestrator/reference.py, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/reference/ticket-states.md, docs/ops/reference/commands.md
 assignee: coder-177
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -67,3 +67,5 @@ One of three, as the owner chooses:
 - 2026-12-30, doc-keeper-134: The documents (commit 7d0da186 on the integration branch): TLS-180 documents are committed on t/docs-j10 (7d0da186), not pushed. Untrue before: a yes was taken back only by reject and reopen; `set` could still change the title; paths and tests could be set after the yes; an approved ticket had no step back; the word lists lacked `unyes`. Changed: tickets README (command block, yes paragraph, two word lists, field row); WORKFLOWS "Tickets"; guides 03 (order, refusal, Rollback), 04 (paths rule, refusal, Escalation), 14 (step 6, refusals, Rollback); ops reference README row 3 (hand-written page); learn explanation 1 (Limits) and tutorial 1 (word list). I tried the words and refusals in a made-up folder. Not written: a held ticket whose paths another ticket is now building cannot be moved back, so its yes cannot be taken back until that ticket leaves. For you: learn/diagrams/2-a-changes-way.md draws only `move` steps, not approved to proposed by `unyes`. I left it, as it says nothing about a yes being taken back. Not checked: I did not run the unit tests. Where the text differs from the builder's proposal: README: 'Every other field set takes stays free' is now 'The yes holds no other field', because `set` refuses some fields for other reasons. Guide 14 Rollback: added that a discovered or analyzed ticket moves on to proposed first, since `unyes` refuses it otherwise. Guide 14 refusals: also names `section` and an emptied path list. Guide 03: its Rollback said an approved ticket has no step back, now false; added the `set` refusal. Guide 04: Escalation said the orchestrator widens the paths, false under a yes; added the refusal. Not proposed: learn explanation 1 said `set` still changes the title; tutorial 1 and the ops reference README listed the words without `unyes`.
 - 2026-12-30, code-reviewer: verdict accept for commit 7d0da1868db5691cc512db037017024a48d4221b: Review of the documents of TLS-180 at 7d0da186: accept; set and unyes tried in a made-up tickets folder behave as the pages say, test_tickets 81 OK, docs_check and ticket.py check clean; no must-fix, notes only (the moves diagram does not show unyes).
 - 2026-12-30, orchestrator: The two lines above are the documents' writer's (doc-keeper-134) and the reviewer's (accept at 7d0da186, nothing to fix). Decisions on the notes: (1) the student's diagram of a change's way shows only `move` steps and not the step from approved to proposed that `unyes` takes: nothing on it is false; it goes with the page of the ticket states in TLS-229; (2) neither guide 14 nor the tickets' guide says that a ticket held from implementing cannot go back while another ticket builds its paths: TLS-229 makes the refusal say it, and its writer adds the sentence. Merged as ONE commit (code and documents).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged as 1c180c82 (code as reviewed at efb5bdb2, documents as reviewed at 7d0da186); its tests run on the merged state

@@ -3,7 +3,7 @@ id: TLS-215
 team: tools
 owner_team: engineering
 title: The guard over the build's files: the data file and the scripts that the build turns into rules or runs
-status: implementing
+status: testing
 resume: -
 priority: low
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: TLS-199's Log (Dec 30): the builder's and the reviewer's notes and the
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-175
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -56,3 +56,5 @@ scripts (not the music list); or nothing changes and the limit stays written in 
 - 2026-12-30, doc-keeper-133: The documents (commit 61027574 on the integration branch): TLS-215 documents are committed on t/docs-j10 (61027574), not pushed. Untrue: the guard list left out the scripts the build runs, and said a build script such as these, or a module beside one, was unguarded. /home/user/wt/docs-j10/docs/WORKFLOWS.md ("Which checks for which change"): the bullet now names the scripts and the limit (music list, sources of compiled tools, app/tools/mgba programs). /home/user/wt/docs-j10/docs/learn/diagrams/3-layers-of-safety.md: its list of guarded files now includes the scripts the make files run. Still untrue, not mine (TLS-207): the opening text of agents/orchestrator/pre_push.py omits the other make files and the build's scripts, and calls .mk files and modules beside a script unguarded. Checked through the guard functions on real and made-up paths. Not checked: nothing was built, so what the build runs comes from the make files and test_routing's build_scripts. Where the text differs from the builder's proposal: "a module put beside a script outside those four tool folders" is too wide: the test folders and tests/unit/ are guarded whole. Written as "a new module beside a script in a folder that no guard takes whole, as app/dev_scripts/". "ordinary game work asks no second party's word" is written as "a change of it asks no second party's word", which is about midi.cfg only. The scripts clause also says that a module put beside a script in the four tool folders is guarded. "those make files" is now "these make files". Added one passage the builder did not name: the list of guarded files on the learn set's safety page.
 - 2026-12-30, code-reviewer: verdict accept for commit 7d0da1868db5691cc512db037017024a48d4221b: Review of the documents of TLS-215 at 7d0da186: accept; the changed sentences match the guard table (tried on real and made-up paths), test_routing, test_pre_push and test_reference 141 OK, reference.py --check 0 differ; no must-fix.
 - 2026-12-30, orchestrator: The two lines above are the documents' writer's (doc-keeper-133) and the reviewer's (accept at 7d0da186, nothing to fix; the pass for this ticket and TLS-180 together: 3 agents, 389,580 tokens). Decisions on the notes: (1) the student's page of the layers of safety sums the guard up as 'the files that say how the game is built and the scripts these run' without the exception of the list of music; the page says elsewhere that a guard does not cover what a guarded file reads, and the commands document states the limit in full: kept, a wording note for the last pass over the two sets (DOC-018); (2) the opening text of pre_push.py: TLS-207, noted there. Merged as ONE commit (code and documents).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged as 07fd1d0f (code as reviewed at d0806baf, documents as reviewed at 7d0da186); its tests run on the merged state
