@@ -44,3 +44,4 @@ it; read `head_of()` and where the YAML reader is called). No other sentence cha
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ar.md.
 - 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report)
+- 2026-12-30, orchestrator: One more sentence for this ticket, from the review of TLS-132's documents (Dec 30): docs/WORKFLOWS.md, 'Players', first bullet: 'starts the type's games' follows an example with `--starters 0`, which starts only that starter's three games, not all nine.

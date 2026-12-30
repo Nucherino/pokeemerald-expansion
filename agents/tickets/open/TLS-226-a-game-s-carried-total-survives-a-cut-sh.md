@@ -46,3 +46,4 @@ scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ar.md.
+- 2026-12-30, orchestrator: One more point for this ticket, from the documents' writer and reviewer of TLS-132 (Dec 30), read from the code and not tried: a tool server or an emulator that outlives its session does not count as a living player session, so the next launcher starts a new paid session, which is then refused the run folder while it is in use: a session paid for nothing.
