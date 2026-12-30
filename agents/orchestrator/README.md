@@ -43,7 +43,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `check_config.py` | the role files, the launchers and the teams guide say what `agents/config/models.yaml` says, and no project settings file or other tracked script sets a model or an effort |
 | `conf.py` | reads the settings files (a small, strict part of YAML) |
 | `aggregate.py` | one round's games and jobs into its `manifest.json`; what is missing is said, not guessed |
-| `digest.py` | counts a round's stored interview answers |
+| `digest.py` | counts a round's stored interview answers and, for every round but `r4`, lists by theme those not marked second-hand |
 | `draw.py` | the seeded draw of temper and way of travel for a fleet's games |
 | `agent_cost.py` | what a session and its agents cost, from the records the session leaves on the machine |
 | `seat_probe.py` | plans and judges one probe of every seat |

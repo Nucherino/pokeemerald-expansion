@@ -66,6 +66,44 @@ class Made(unittest.TestCase):
         self.assertIn("agents/results/rounds/t1/manifest.json counts 9 answers and the stored ones are 5", said.getvalue())
         self.assertEqual(stored.read_bytes(), before)
 
+    def run_main(self, *arguments: str) -> tuple[int, str]:
+        with mock.patch.object(digest, "REPO", self.root), mock.patch.object(digest.collect, "__defaults__", (self.root,)), contextlib.redirect_stdout(io.StringIO()) as said:
+            code = digest.main(list(arguments))
+        return code, said.getvalue()
+
+    def test_the_first_hand_file_of_a_new_round(self) -> None:
+        path = self.root / "agents/results/rounds/t1/first_hand.json"
+        self.assertEqual(self.run_main("t1", "--check")[0], 1)
+        self.assertFalse(path.exists())  # --check writes nothing
+        self.assertEqual(self.run_main("t1")[0], 0)
+        made = json.loads(path.read_text())
+        fire, water = "fire-average-0-t/interview.md, line ", "water-average-1-t/interview.md, line "
+        self.assertEqual((made["round"], made["answers"], made["second_hand"], made["second_hand_share"]), ("t1", 5, 1, 0.2))
+        self.assertEqual(made["first_hand_by_theme"], {  # line 2 of the fire game, the second-hand one, is in no list
+            "boss fight": {"count": 2, "answers": [fire + "1", fire + "6"]},
+            "look and feel": {"count": 0, "answers": []},
+            "choice of Pokemon": {"count": 0, "answers": []},
+            "training": {"count": 1, "answers": [fire + "6"]},
+            "pace and reward": {"count": 1, "answers": [water + "1"]},
+            "none of them": {"count": 1, "answers": [fire + "3"]}})
+        self.assertEqual(self.run_main("t1", "--check")[0], 0)
+        path.unlink()
+        code, said = self.run_main("t1", "--check")
+        self.assertEqual(code, 1)
+        self.assertIn("agents/results/rounds/t1/first_hand.json is not what the stored answers give: run digest.py t1 again", said)
+        self.assertNotIn("interviews.json is not", said)
+
+    def test_a_round_stored_before_the_first_hand_file_gets_none(self) -> None:
+        folder = self.root / "agents/results/rounds/r4"
+        (self.root / "agents/results/rounds/t1").rename(folder)
+        stored = folder / "interviews.json"
+        stored.write_text(json.dumps(digest.collect("r4", self.root), indent=1, ensure_ascii=False) + "\n")
+        before = stored.read_bytes()
+        self.assertEqual(self.run_main("r4", "--check")[0], 0)
+        self.assertEqual(self.run_main("r4")[0], 0)
+        self.assertEqual(stored.read_bytes(), before)
+        self.assertEqual(sorted(file.name for file in folder.iterdir()), ["interviews.json", "manifest.json"])
+
     def test_no_manifest(self) -> None:
         with self.assertRaisesRegex(digest.No, "manifest.json cannot be read: run `python3 agents/orchestrator/aggregate.py t2` first"):
             digest.collect("t2", self.root)
@@ -86,6 +124,23 @@ class Round4(unittest.TestCase):
         self.assertEqual(json.loads((REPO / "agents/results/rounds/r4/interviews.json").read_text()), made)
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(digest.main(["r4", "--check"]), 0)
+
+    def test_the_second_hand_answers(self) -> None:
+        folder = REPO / "agents/results/rounds/r4"
+        stored, each = (folder / "interviews.json").read_bytes(), []
+        made = digest.collect("r4", each=each)
+        listed = digest.first_hand("r4", each)
+        self.assertEqual((listed["answers"], listed["second_hand"], listed["second_hand_share"]), (959, 276, 0.288))
+        counts = {theme: entry["count"] for theme, entry in listed["first_hand_by_theme"].items()}
+        self.assertEqual(counts["look and feel"], 194 - 139)
+        for theme, marked in made["second_hand_by_theme"].items():
+            self.assertEqual(counts[theme], made["by_theme"][theme] - marked, theme)
+        self.assertEqual(len({where for entry in listed["first_hand_by_theme"].values() for where in entry["answers"]}), 959 - 276)
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(digest.main(["r4", "--check"]), 0)
+        self.assertEqual(stored, (json.dumps(made, indent=1, ensure_ascii=False) + "\n").encode())
+        self.assertEqual(stored, (folder / "interviews.json").read_bytes())
+        self.assertFalse((folder / "first_hand.json").exists())
 
     def questions(self) -> list[str]:
         return [digest.LINE.fullmatch(line)[4] for folder in sorted((REPO / "agents/saved_runs").glob("*-r4?"))

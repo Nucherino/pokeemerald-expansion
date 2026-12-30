@@ -696,13 +696,16 @@ not be known is `unknown`. No game has been started since, so no stored game hol
 **The interview answers.** `python3 agents/orchestrator/digest.py ROUND` counts the answers stored with the round's
 games and writes `interviews.json` beside the manifest: how many by Badge, by type and by theme, and how many of
 each theme at each Badge. A theme is given by the words of the question, not by understanding it; a question can
-carry several themes or none, and both numbers are printed. A lead reads the counts to find the answers, then reads
-those. `… ROUND --check` writes nothing and ends with exit code 1 when the stored `interviews.json` is not what the
-stored answers give, or when their number is not the manifest's. Round 4: 959 answers, the manifest's number, none
-left unread; at least 139 of the 194 answers about how a fight looked say the player did not see it (a session
-remembers only itself; the count is of answers with one of a few such phrases, so it is a floor). Twelve questions
-with a scale are written down as a proposal in `agents/config/questions.proposed.yaml`; no script reads it and no
-player has been asked.
+carry several themes or none, and both numbers are printed. For every round but `r4`, which was stored before the
+file existed, it also writes `first_hand.json`: for each theme, and for the answers with none, those not marked as
+second-hand, each as run and line, with their count; and the round's share of second-hand answers
+(`second_hand_share`). The marking is by a few phrases and is a floor, so a listed answer can still be
+second-hand. A lead reads the counts to find the answers, then reads those, a theme's first-hand ones from that
+list. `… ROUND --check` writes nothing and ends with exit code 1 when a file the round should have is missing or is
+not what the stored answers give, or when their number is not the manifest's. Round 4: 959 answers, the manifest's
+number, none left unread; at least 139 of the 194 answers about how a fight looked say the player did not see it (a
+session remembers only itself). Twelve questions with a scale are written down as a proposal in
+`agents/config/questions.proposed.yaml`; no script reads it and no player has been asked.
 
 **Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets only
 two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and then

@@ -12,7 +12,11 @@ answer counts as second-hand when it says, in a few known phrases, that the play
 that count is a floor. A line of interview.md that is not a question and an answer is counted as not read, never
 dropped. The answers' number is compared with the manifest's.
 
---check writes nothing and ends with 1 when the stored interviews.json is not what the stored answers give, or when
+It also writes first_hand.json beside it: for each theme, the answers those phrases do not mark as second-hand, each
+as run and line, with their count, and the round's share of second-hand answers. The marking is a floor, so a listed
+answer can still be second-hand. A round stored before that file existed (BEFORE_FIRST_HAND) gets none.
+
+--check writes nothing and ends with 1 when a file the round should have is not what the stored answers give, or when
 their number is not the manifest's.
 It starts nothing and costs nothing.
 """
@@ -40,13 +44,15 @@ THEMES = {
 }
 SECOND_HAND = r"did(n't| not) (watch|see|play|fight)|have(n't| not) (fought|played|seen)|no (direct )?(record|memory)|only (record|have|know)|earlier session|previous (player|session)"
 NO_THEME = "none of them"
+BEFORE_FIRST_HAND = ("r4",)  # rounds stored before first_hand.json: no file is added to them, and --check asks for none
 
 
 class No(Exception):
     pass
 
 
-def collect(round_id: str, root: Path = REPO) -> dict:
+def collect(round_id: str, root: Path = REPO, *, each: list | None = None) -> dict:
+    """The round's counts. `each`, when given, takes (run and line, themes, second-hand) of every answer, for first_hand()."""
     folder = root / ROUNDS / round_id
     try:
         manifest = json.loads((folder / "manifest.json").read_text())
@@ -71,6 +77,9 @@ def collect(round_id: str, root: Path = REPO) -> dict:
             mine += 1
             badge, question, answer = found[3], found[4], found[5]
             themes = [theme for theme, words in THEMES.items() if re.search(words, question, re.I)]
+            second = re.search(SECOND_HAND, answer, re.I) is not None
+            if each is not None:
+                each.append((f"{name}/interview.md, line {number}", themes or [NO_THEME], second))
             several += len(themes) > 1
             by_badge[badge] = by_badge.get(badge, 0) + 1
             by_type[kind] = by_type.get(kind, 0) + 1
@@ -78,7 +87,7 @@ def collect(round_id: str, root: Path = REPO) -> dict:
                 by_theme[theme] += 1
                 theme_by_badge.setdefault(theme, {})
                 theme_by_badge[theme][badge] = theme_by_badge[theme].get(badge, 0) + 1
-                if theme in THEMES and re.search(SECOND_HAND, answer, re.I):
+                if theme in THEMES and second:
                     second_hand[theme] += 1
         answers += mine
         if not mine:
@@ -90,6 +99,16 @@ def collect(round_id: str, root: Path = REPO) -> dict:
             "games_without_an_answer": without, "lines_not_read": not_read, "questions_with_several_themes": several,
             "by_badge": in_order(by_badge), "by_type": in_order(by_type), "by_theme": by_theme,
             "theme_by_badge": {theme: in_order(theme_by_badge.get(theme, {})) for theme in by_theme}, "second_hand_by_theme": second_hand}
+
+
+def first_hand(round_id: str, each: list) -> dict:
+    marked = sum(second for _, _, second in each)
+    listed = {theme: [where for where, themes, second in each if theme in themes and not second] for theme in [*THEMES, NO_THEME]}
+    return {"round": round_id, "written_by": "agents/orchestrator/digest.py",
+            "how": "the answers not marked second-hand, as run (a folder of agents/saved_runs) and line; a question with several themes is listed "
+                   "under each. The marking is a floor: a listed answer can still be second-hand.",
+            "answers": len(each), "second_hand": marked, "second_hand_share": round(marked / len(each), 3) if each else "unknown",
+            "first_hand_by_theme": {theme: {"count": len(where), "answers": where} for theme, where in listed.items()}}
 
 
 def summary(made: dict) -> list[str]:
@@ -110,19 +129,22 @@ def main(arguments: list[str] | None = None) -> int:
     try:
         if not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,31}", a.round):
             raise No(f"'{a.round}' is not a round's name")
-        made = collect(a.round)
-        path = REPO / ROUNDS / a.round / "interviews.json"
-        text = json.dumps(made, indent=1, ensure_ascii=False) + "\n"
+        each = []
+        made = collect(a.round, each=each)
+        files = {"interviews.json": made}
+        if a.round not in BEFORE_FIRST_HAND:
+            files["first_hand.json"] = first_hand(a.round, each)
+        files = {REPO / ROUNDS / a.round / name: json.dumps(value, indent=1, ensure_ascii=False) + "\n" for name, value in files.items()}
         print("\n".join(summary(made)))
         if a.check:
-            faults = []
-            if not path.is_file() or path.read_text() != text:
-                faults.append(f"{ROUNDS}/{a.round}/interviews.json is not what the stored answers give: run digest.py {a.round} again")
+            faults = [f"{ROUNDS}/{a.round}/{path.name} is not what the stored answers give: run digest.py {a.round} again"
+                      for path, text in files.items() if not path.is_file() or path.read_text() != text]
             if made["answers"] != made["answers_in_manifest"]:
                 faults.append(f"{ROUNDS}/{a.round}/manifest.json counts {made['answers_in_manifest']} answers and the stored ones are {made['answers']}")
             print("".join(f"{fault}\n" for fault in faults), end="")
             return 1 if faults else 0
-        path.write_text(text)
+        for path, text in files.items():
+            path.write_text(text)
     except No as why:
         print(f"refused: {why}", file=sys.stderr)
         return 2
