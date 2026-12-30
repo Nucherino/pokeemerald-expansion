@@ -3,7 +3,7 @@ id: TLS-111
 team: tools
 owner_team: engineering
 title: Simulator results are collected from a machine's branch
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -46,7 +46,7 @@ there with their size and sha1, or missing.
 - The builder's report gives the text for docs/WORKFLOWS.md; the orchestrator puts it in with the merge.
 
 ## Decided
-
+2026-12-30: complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
@@ -57,3 +57,5 @@ there with their size and sha1, or missing.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA at b8290246, in a checkout of its own: READY, with one follow-up. 18 tests pass; aggregate.py r4 --check prints the same nine lines before and after the change (exit 1 both times); in a made-up round a path with dots, an absolute one, another job's folder, a link, a hidden file and a subfolder were not taken, nothing outside changed, and those jobs were failed; a differing local file was kept. Follow-up (TLS-143): with a differing local result file as the only problem the round reads complete, faults is empty and --check ends with 0, and the manifest lists the local file's sha1
+- 2026-12-30, orchestrator: review to complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files

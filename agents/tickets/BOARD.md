@@ -2,16 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-139](open/TLS-139-the-ticket-tests-judge-the-real-tickets.md) | tools | engineering | The ticket tests judge the real tickets by the day the tests were written | blocker | 2 | small |  | coder-4 | code-reviewer |
-| [TLS-109](open/TLS-109-the-seats-the-owner-proposed-on-dec-29-a.md) | tools | engineering | The seats the owner proposed on Dec 29 are in force (decision D4) | high | 1 | normal | **yes** 2026-12-30 | coder-3 | code-reviewer |
-| [TLS-117](open/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
-| [TLS-111](open/TLS-111-simulator-results-are-collected-from-a-m.md) | tools | engineering | Simulator results are collected from a machine's branch | normal | 1 | small |  | coder-5 | code-reviewer |
-| [TLS-123](open/TLS-123-the-board-shows-what-is-open.md) | tools | engineering | The board shows what is open | normal | 1 | small |  | coder-7 | code-reviewer |
-
 ## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -41,7 +31,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-126](open/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  |  |  |
 | [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  |  |  |
 
-## Proposed (11)
+## Proposed (12)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -49,6 +39,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-131](open/TLS-131-a-paid-job-is-not-started-a-second-time.md) | tools | engineering | A paid job is not started a second time by itself, and its yes has an end | high | 1 | normal | **yes** |  |  |
 | [TLS-132](open/TLS-132-one-game-has-a-bound-and-a-second-launch.md) | tools | engineering | One game has a bound, and a second launcher does not pay for the same games | high | 1 | normal | **yes** |  |  |
 | [TLS-133](open/TLS-133-a-replaced-machine-does-not-overwrite-sa.md) | tools | engineering | A replaced machine does not overwrite saved games, and a backup that fails is seen | high | 1 | normal |  |  |  |
+| [TLS-143](open/TLS-143-a-result-file-that-is-not-the-machine-s.md) | tools | engineering | A result file that is not the machine's is a fault of the round | normal | 2 | small |  |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-130](open/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** |  |  |
 | [TLS-134](open/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  |  |  |
@@ -59,5 +50,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 257, in [CLOSED.md](CLOSED.md)
+- Complete: 262, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

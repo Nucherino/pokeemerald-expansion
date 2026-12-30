@@ -1,0 +1,43 @@
+# The orchestrator, the audit of Dec 30: what QA of the second batch found
+
+## A result file that is not the machine's is a fault of the round
+team: tools
+owner_team: engineering
+priority: normal
+size: small
+seen: 2
+needs_owner: no
+evidence: TLS-111's Log (the reviewer's note and QA's finding of Dec 30: with a differing local result file as the only problem, the round read "complete: yes", `faults: []`, and `--check` ended with 0)
+depends_on: TLS-113, TLS-121
+paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py, agents/orchestrator/run_job.py, agents/orchestrator/tests/test_scheduler.py
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/evidence_check.py; python3 tests/docs_check.py
+
+### What
+Since TLS-111, `aggregate.py ROUND --from-branch REF` brings a job's result files from a machine's branch and never
+overwrites a file that is here. When the file here has other bytes than the machine's, it prints one line and goes
+on: the manifest then lists the local file's size and sha1 as the job's result, the job is not failed, `faults` is
+empty and `--check` passes. A table that the machine did not write can so stand in a complete round, and a later
+run without `--from-branch` has nothing left that shows it. TLS-111's own "Proposed change" called this "a fault
+that is reported".
+
+### Expected outcome
+A round is complete only when each result file here is the one the job wrote, and a file that is not is named in
+the manifest's `faults` every time the round is collected, with or without `--from-branch`.
+
+### Proposed change
+- `run_job.py` writes into the record of a try that ended as done the size and the sha1 of each file its command
+  names after `--out` and `--summary` (a new field `results`; a record without it stays valid).
+- `aggregate.py` compares each result file here with its record: a file whose bytes are not the record's is listed
+  under the job's `missing_results` as "not the file its record names", the job is failed, and the round's `faults`
+  name it. For a record without the field (every record so far), the manifest says for the file "not shown to be
+  the machine's", which is a gap and no fault.
+- With `--from-branch`, a file here that differs from the branch's is also a fault of that run, as it is printed
+  today.
+- No stored record and no stored result is rewritten: the new field is only in records written from now on.
+
+### Accepted when
+- A made-up round whose only problem is a result file here with other bytes than its record names: `complete` is
+  false, `faults` names the file, the job is failed, and `--check` ends with 1, with and without `--from-branch`.
+- A record without `results`: the manifest names the gap, and the round's other judgments are as before.
+- `python3 agents/orchestrator/aggregate.py r4 --check` prints what it prints today.
+- The tests of the two scripts pass, and `tests/evidence_check.py` finds no stored file changed.

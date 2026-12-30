@@ -3,7 +3,7 @@ id: TLS-117
 team: tools
 owner_team: engineering
 title: The orchestrator's own turns are counted with the agents'
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -42,7 +42,7 @@ workflow run; with the marks of `agents/config/resources.yaml` beside the total.
 - The builder's report gives the text for docs/WORKFLOWS.md; the orchestrator puts it in with the merge.
 
 ## Decided
-
+2026-12-30: complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
@@ -53,3 +53,5 @@ workflow run; with the marks of `agents/config/resources.yaml` beside the total.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA at b8290246, in a checkout of its own: READY. 48 tests pass; made-up transcripts of QA's own matched the sums worked out by hand (a message on three lines counted once; the total held against the marks with the one-hour cache at 2); an empty list of marks is said and ends with 0, a filled one names the marks passed and the next; a second --session, a session file that is also an agent's, a missing file and a cut last line are refused; no path is printed. The paragraph in docs/WORKFLOWS.md is true; it does not say that with --json the marks line goes to the error stream. Not checked: a real session's transcript (the orchestrator counted this session with it at 04:27 UTC)
+- 2026-12-30, orchestrator: review to complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files

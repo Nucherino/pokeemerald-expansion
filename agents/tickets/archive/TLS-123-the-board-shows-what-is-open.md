@@ -3,7 +3,7 @@ id: TLS-123
 team: tools
 owner_team: engineering
 title: The board shows what is open
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -42,7 +42,7 @@ board, every closed one in the second file, and the counts fit.
   orchestrator runs `ticket.py board` after the merge.
 
 ## Decided
-
+2026-12-30: complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
@@ -53,3 +53,5 @@ board, every closed one in the second file, and the counts fit.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA at b8290246, in a checkout of its own: READY. Counted by a script of its own: 312 tickets, 35 on the board only, 277 in CLOSED.md only, none in both or neither; the counts 257 and 20 fit; board on a scratch copy gives both files byte for byte; a dropped closed row and a wrong count each fail the tests; 31 tests pass. Correction: the board at that commit is 7,827 bytes, not the 7,814 the commit message and the line above give (measured before the reviewer's name was set); 55,075 before is right. 173 bytes are left under the ticket's 8,000, about one more open row
+- 2026-12-30, orchestrator: review to complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files

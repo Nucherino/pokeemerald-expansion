@@ -4,18 +4,22 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 04:30 UTC): the owner's audit of Dec 30 is running on the branch
+**Start here (Dec 30, 04:45 UTC): the owner's audit of Dec 30 is running on the branch
 `claude/nifty-ramanujan-kb2tzk`. Nothing of it is on `dev` or `master` yet, and nothing paid is running.**
 - **Where its state is.** `agents/results/audit-dec30/`: `ledger.md` (the repository at the start, the owner's
   twenty decisions word for word, the postconditions, the log), `plan.md` (the order of the work and the two
-  landings), `risks.md` (the fifteen unsafe paths, each with its ticket), `audit/engineering.json` (what eight
-  auditors found and four verifiers confirmed). Its tickets are TLS-107 to TLS-142, DOC-007 and DOC-008
-  (`agents/tickets/BOARD.md`).
+  landings), `risks.md` (the fifteen unsafe paths, each with its ticket), `registry.md` (every team, seat and
+  subsystem, and where its audit stands), `audit/engineering.json` (what eight auditors found and four verifiers
+  confirmed). Its tickets are TLS-107 to TLS-143, DOC-007 and DOC-008 (`agents/tickets/BOARD.md`; the closed ones
+  are in `agents/tickets/CLOSED.md`).
 - **What is true now that was not.** GitHub refuses the deletion of `master` and `dev` and every push to them that
   is not a fast-forward (a ruleset the owner made on Dec 30; TLS-118). On the audit's branch: the owner's table of
   seats is in force (TLS-109, decision D4), a change to a check's own script needs a second party's word
-  (TLS-107), the ticket tests judge the real tickets by the real day (TLS-139), and `CLAUDE.md` has four corrected
-  sentences (DOC-007).
+  (TLS-107), the ticket tests judge the real tickets by the real day (TLS-139), `CLAUDE.md` has four corrected sentences
+  (DOC-007), the cost counter counts the orchestrator's own turns and holds the total against the marks
+  (TLS-117), a round's collection brings a simulator job's result files from a machine's branch (TLS-111), and the
+  board lists only what is open (TLS-123). Nine of the audit's tickets are closed, each built, reviewed and
+  checked by three different agents.
 - **What the owner approved for the audit** (the ledger's section 4 has the words). The work lands on `dev`, then
   `master`, only when all 19 checks have real passing records. Up to five cloud machines that run scripts only may
   play parts of the story check until Dec 31, 19:00 UTC, the first one as a test. One fresh session may start
@@ -126,24 +130,21 @@ owner's word of Dec 30. Nothing paid was started. The owner means to delete ever
   on the lower number.
 - **Waiting for the owner** (`agents/results/audit-delta.md`, section 8). D1: rounds and cost (four teams side by
   side; players only on the owner's word; simulator time on idle machines from an approved list, **and its
-  limit**; a nightly run on GitHub). D3: GitHub's checks have not run since Dec 25 and neither `master` nor `dev`
-  is protected; both are settings only the owner can see and change. D4 is closed (Dec 30): the owner's table of
+  limit**; a nightly run on GitHub). D3: GitHub's checks have not run since Dec 25, and
+  turning them on is a setting only the owner can change; `master` and `dev` refuse a force-push and a deletion
+  since Dec 30 (the owner's ruleset, TLS-118). D4 is closed (Dec 30): the owner's table of
   seats is in force in `agents/config/models.yaml` (TLS-109). D5: nothing paid without a yes: starting each seat once, a real
   machine, the four teams' round, players. D6: what a pool machine may run unasked (and today's unasked command,
   `fleet.sh play`, is allowed in every session of the project and passes values on unchecked). D8: does the owner
   have a copy of round 5's games? D9: where a fixed copy of the emulator may be kept. Closed by the directive: D2
   (the owner authorizes art and balance; teams recommend) and D7 (the five lever families of Dec 29; levels are a
   dimension of measurement).
-- **`CLAUDE.md` has two sentences that are no longer so and two that lack something.** It is the owner's file and
-  was not changed: rule 1
-  ("that push runs every automatic check on GitHub": they are off, D3); "players start from saved games" (every
-  game starts at the beginning); "each coder gets one ticket and its own git worktree; at most three at once"
-  (lacks: only when their paths do not overlap); its table of `agents/` lacks `orchestrator/`.
-- **The first act of the next session:** start one `inspector` and ask which tools it is offered. The role files'
-  line was measured to work on a scratch project, but this session had read the role files before the change, so
-  its agents still had the session tools. If the inspector is offered a tool that starts sessions or scheduled
-  tasks, the line does not hold: say so in `agents/teams/README.md` ("What an agent can really do") and tell the
-  owner.
+- **`CLAUDE.md`'s four sentences are corrected** (Dec 30, DOC-007: the owner saw the diff first). A second look at
+  the file comes at the end of the audit, again shown to the owner before it is committed.
+- **Which tools an agent is offered** was measured on Dec 30 for the three role files the audit's session started
+  (`coder`, `code-reviewer`, `qa-release`, 32 agents): the runtime withholds the six session tools from each, and
+  none can be loaded later (`agents/results/audit-dec30/registry.md`, section 6). The other seats are shown by
+  the probe the owner approved (TLS-142).
 - **The next safe work** (no decision, no machine, no player; the audit's steps): 2.1 a file of the seats' models
   (`models.yaml`, in a new folder for the teams' settings beside `agents/orchestrator/`) with today's seats and its check; 3.1 the tickets' new fields and states, with the migration by script; 3.2
   `resources.yaml`, `locks.py`, the guard in `app/Makefile`; 3.3 the scheduler's dry run; 3.6 and 5.4

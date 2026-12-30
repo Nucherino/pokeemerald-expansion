@@ -3,7 +3,7 @@ id: TLS-109
 team: tools
 owner_team: engineering
 title: The seats the owner proposed on Dec 29 are in force (decision D4)
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -55,7 +55,7 @@ they do not; nothing reads or mentions the proposed file any more.
 - The builder's report lists every seat with its model, effort and role file, as the settings now have them.
 
 ## Decided
-
+2026-12-30: complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-a.md.
@@ -70,3 +70,5 @@ they do not; nothing reads or mentions the proposed file any more.
 - 2026-12-30, orchestrator: the orchestrator put the reviewer's two fixes in with the merge commit, as the documents' text (agents/README.md row config/, docs/HANDOFF.md D4, the header of agents/config/questions.proposed.yaml, the role-file row of docs/WORKFLOWS.md). On the merged tree: check_config.py 0 faults, test_check_config 20 tests OK, tools_check OK, docs_check clean. A reviewer that wrote none of it reads the merged commit before this ticket closes
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, code-reviewer: second review, of the merged commit 7659aa17: ACCEPT. Both earlier findings are fixed (agents/README.md no longer names the retired table or folder; docs/HANDOFF.md says D4 is closed). The four document edits are true at that commit. models.yaml has the same 29 seats, values and order as the retired proposed table (compared by script); all 9 role files' headers match. check_config.py: 0 faults, and 1 fault each on four deliberate breaks (a role file's model, the retired table named in a document, a role-file key given twice, the interviewer's effort set back). 20 check_config tests, docs_check and tools_check pass. No frozen file touched; no earlier refusal left untested; nothing new starts a session. Notes: docs/team-setup.png still shows round 4's models (captioned as round 4); the check for the retired names skips results, tickets and saved runs, where dated records keep them
+- 2026-12-30, qa-release: QA of the merged commits (7659aa17, read at b8290246), in a checkout of its own: READY. check_config prints 0 faults and failed on eight breaks of QA's own (a seat's effort in the guide, the launcher's default model, the draft folder brought back, a 30th seat, a role file's maxTurns, a guide row removed, a seat key given twice, the row of who does what); 20 tests pass; by script the 29 seats equal the owner's table in values and order. Not checked here: what the runtime really gives each seat (TLS-142)
+- 2026-12-30, orchestrator: review to complete. built by a coder, read by a code-reviewer that did not build it (accept), and found ready by QA that did neither, at b8290246; the Log has each one's runs. The whole folder of orchestrator tests had 2 failures in QA's run, both of tests that depend on the machine's load while a story check runs (TLS-127), none in this ticket's files
