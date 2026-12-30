@@ -3,7 +3,7 @@ id: TLS-174
 team: tools
 owner_team: engineering
 title: A change to a file the settings check scans asks for the settings check
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the two reviews of TLS-120 (the ticket's Log, Dec 30): `check_config.p
 depends_on: TLS-120
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_pre_push.py, docs/WORKFLOWS.md
 assignee: coder-118
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_routing.py agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -74,3 +74,7 @@ orchestrator's tests; the test of the table names how it knows.
 - 2026-12-30, orchestrator: The line of doc-keeper-66 above is put together by the orchestrator from the writer's report (the writer gave no line of its own; every clause is the report's); the line after it is the documents' reviewer's own. Two older faults the writer and the reviewer named go to the documents' tickets: tutorial 4's quoted rule lacks `story` (DOC-018's last pass), and the `.claude/` row of docs/WORKFLOWS.md (DOC-031, which holds that file). The merge: docs/WORKFLOWS.md has moved on the audit's branch since this ticket's base (the rows of TLS-149, TLS-146 and TLS-188), so the merged file is not the reviewed one; a reviewer reads the merged commit before the ticket moves on.
 - 2026-12-30, code-reviewer: verdict accept for commit b2189db92dd7059eba3b7c072517e49781fca2c3: Review of the merge of TLS-174 at b2189db9: accept; five files equal f66e3f98, WORKFLOWS gains just the three rows, 127 tests OK, no path asks for less. Follow-ups: the table misses .Claude in capitals; of 82 documents that gain config only 58 go from 3 to 4 (22 go 4 to 5, 2 go 8 to 9).
 - 2026-12-30, orchestrator: The line above is the reviewer's own: a reviewer that built none of this read the orchestrator's merge (`b2189db9` on the local branch `t/merge-h`: the ticket's three commits on the audit's branch as it stood at 15:19, with docs/WORKFLOWS.md merged by hand) and ran the tests on the merged state. Over 33,596 tracked files 1,341 ask for more and none for fewer checks or guards; only `rules` differs (26 before, 30 after, every old one kept). A CORRECTION of the count in the orchestrator's line above and of the last 'Accepted when' line's answer: 82 documents gain the settings check, and of those 58 go from 3 checks to 4, 22 from 4 to 5 and 2 from 8 to 9 (documents that already asked for more for another reason). Its should-fix is in the accepted code, not in the merge: the settings check reads a `.claude` folder written in any case (on the owner's PC `.Claude/` and `.claude/` are one folder), and the table's rule names it in small letters only, so `app/.Claude/commands/x.md` asks for three checks and not for the settings check. The first reviewer had asked for it too. It goes to a ticket of its own (TLS-204, filed with this line), with the reviewer's third note (the test's own list of what the settings check reads leaves out the heads of command and skill files, which came with TLS-188).
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: The orchestrator's checks on the merged state of this batch's four tickets (the whole folder of the orchestrator's tests once, under the third landing's load: 645 tests, three failed, all three among the tests TLS-127 names, each passed alone): written out in the Log of TLS-151.
+- 2026-12-30, the orchestrator: testing to review.

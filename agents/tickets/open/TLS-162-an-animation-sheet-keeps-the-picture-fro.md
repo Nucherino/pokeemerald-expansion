@@ -3,7 +3,7 @@ id: TLS-162
 team: tools
 owner_team: art
 title: An animation sheet keeps the picture from before the change
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/leads.json, art: the verifier's misse
 depends_on: -
 paths: tests/play/anim_sheet.py, tests/tools_check.py
 assignee: coder-126
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -49,3 +49,7 @@ for the emulator.
 - 2026-12-30, doc-keeper-74: Documents of TLS-162 (0707e92a): docs/WORKFLOWS.md (the row 'a move's animation' uses `--before DIR` and `MOVE-compare.png`; the paragraph 'A move's animation:' says what the option keeps, compares and refuses), agents/teams/animation.md ('Before the pick', steps 1 and 4: `--before DIR` in place of two `--out` folders), tests/README.md (the rows of `anim_sheet.py` and `tools_check.py`). Not checked: no real sheet was drawn (no emulator, no game); read from the code and the 4 tests. One slip: `python3 tests/play/anim_sheet.py --help` was run once (it printed the help; no emulator started). No role file is untrue.
 - 2026-12-30, code-reviewer: verdict accept for commit 0707e92abbda1c8280c7db579429803f10e9c215: Review of the documents of TLS-162 at 0707e92a: accept; the changed sentences in docs/WORKFLOWS.md, agents/teams/animation.md and tests/README.md match anim_sheet.py (tried with stand-ins, no emulator); reference.py --check, docs_check.py and ticket.py check report no fault, AnimSheet 4 tests OK; two notes, nothing to fix.
 - 2026-12-30, orchestrator: The first two lines above are the builder's and the reviewer's own; the line of doc-keeper-74 is put together by the orchestrator from the writer's report (the writer gave no line of its own; every clause is the report's); the last is the documents' reviewer's own. Nobody has drawn a comparison from a real game: the tests use stand-ins for the emulator and the picture library, and the builder looked at sheets drawn from made-up pictures. The reviewer's four notes are edge inputs (a 'before' picture cut short ends in a traceback after the move has played; a last column drawn twice; the same move named twice compares the run with itself; `--before ""` keeps into the current folder): they go to a follow-up ticket of their own, since no open ticket holds this script. The documents' reviewer's note: the queue's kind `picture-sheets` does not pass `--before` (its pattern in `agents/config/resources.yaml`), so a queued job cannot keep or compare a 'before'; no sentence says it can. Decided: left as it is. The ticket asked for the option where the animation team's lead or the orchestrator runs the script by hand; a queued job would need a folder that outlives the machine's run, and the settings file is guarded twice. It is named for the audit's synthesis (a tool's option that the queue's kind does not know). Merged after the third landing's cut.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: The orchestrator's checks on the merged state of this batch's four tickets (the whole folder of the orchestrator's tests once, under the third landing's load: 645 tests, three failed, all three among the tests TLS-127 names, each passed alone): written out in the Log of TLS-151.
+- 2026-12-30, the orchestrator: testing to review.

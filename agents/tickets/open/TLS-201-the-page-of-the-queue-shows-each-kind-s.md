@@ -3,7 +3,7 @@ id: TLS-201
 team: tools
 owner_team: engineering
 title: The page of the queue shows each kind's `commit` and `reads`
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review of TLS-200 (`5bf9c50e`), a note: in `agents/orchestrator/re
 depends_on: -
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/queue-and-locks.md
 assignee: coder-128
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_reference; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -58,3 +58,7 @@ comments use. A kind without `reads` shows an empty cell. The page is written by
 - 2026-12-30, coder-128: TLS-201: the page of the queue has the columns Commit and Reads with a sentence for each (2e1ffab4); test_reference 42 OK, the new test fails on the old script; reference.py --check 0 differ; all 14 kinds match resources.yaml; docs_check and check_config clean; the sample row in how-to 11 needs the two new cells.
 - 2026-12-30, code-reviewer: verdict accept for commit 2e1ffab469f4d49010da5e90e4800e2bd0e727db: Review of TLS-201 (2e1ffab4): accept. The page matches resources.yaml for all 14 kinds, the new test fails without the change, and scope is the three files. To do at the merge: update the sample row in docs/ops/how-to/11-triage-a-failed-lock.md, "5. The kind's limit".
 - 2026-12-30, orchestrator: The two lines above are their agents' own. The reviewer's one finding lies outside the ticket's paths: the sample row in guide 11 (`docs/ops/how-to/11-triage-a-failed-lock.md`, "5. The kind's limit") shows the page's row for `story-check` without the two new cells. The builder and the reviewer each gave the same new row; the orchestrator puts it in with the merge (rule 6), and QA reads it against the page. The reviewer's two notes change nothing: the sentence on `on dev` repeats the settings file's comment, and a backtick in a `reads` word cannot come past the job runner. Merged after the third landing's cut, so that the landing holds only what QA has read.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, the orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: The orchestrator's checks on the merged state of this batch's four tickets (the whole folder of the orchestrator's tests once, under the third landing's load: 645 tests, three failed, all three among the tests TLS-127 names, each passed alone): written out in the Log of TLS-151.
+- 2026-12-30, the orchestrator: testing to review.
