@@ -1,8 +1,11 @@
-# Every automatic check, when `dev` is merged into `master` (a push to master), or started by hand on any branch:
-# docs/WORKFLOWS.md, "The checks on GitHub". The ROM is built once; the jobs that play it take it from the
-# repository's Actions cache, which only this repository's workflows can read (it is not a download, and GitHub
-# drops it after a week). What needs a person's eyes (pictures of screens and animations) and the balance
-# simulations are not here. At most twenty jobs run at once, the most GitHub gives a free account.
+# The checks of agents/config/test-routing.yaml, each with that table's command (agents/orchestrator/tests/test_ci.py
+# fails when the two part ways), and the release build. They run when `dev` is merged into `master` (a push to
+# master), or started by hand on any branch: docs/WORKFLOWS.md, "The checks on GitHub". The checks that need no build
+# have a job of their own, so a failure there does not stop the jobs that play the ROM. The ROM is built once; the
+# jobs that play it take it from the repository's Actions cache, which only this repository's workflows can read (it
+# is not a download, and GitHub drops it after a week). What needs a person's eyes (pictures of screens and
+# animations) and the balance simulations are not here. At most twenty jobs run at once, the most GitHub gives a free
+# account.
 name: CI
 
 on:
@@ -24,23 +27,54 @@ env:
   BUILT: built-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
 
 jobs:
+  scripts:
+    name: Checks that need no build
+    runs-on: ubuntu-latest
+    steps:
+      # The whole history: the evidence check compares with an old commit.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check that the documents name only files that exist and commands that can run
+        run: python3 tests/docs_check.py
+      - name: Check that the stored evidence and the simulator's files are unchanged
+        run: python3 tests/evidence_check.py
+      - name: Check the tickets
+        run: python3 agents/tickets/ticket.py check
+      - name: Check the roles, seats and settings of the teams
+        run: python3 agents/orchestrator/check_config.py
+      - name: The tests of the simulator
+        run: python3 -m unittest discover -s agents/sim/tests
+      - name: The tests of the calibration
+        run: python3 -m unittest discover -s agents/sim/calibration/tests
+      - name: Check the calibration reports
+        run: python3 agents/sim/calibration/check.py
+      # One of the orchestrator's tests asks the Makefile with the compiler, and is skipped without it. Those tests
+      # come last: a failure there leaves no check above unrun.
+      - name: Install the compiler
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
+      - name: The tests of the orchestrator's scripts
+        run: python3 -m unittest discover -s agents/orchestrator/tests
+
   build:
     name: Build the ROM, once
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check that the documents name only files that exist and commands that can run
-        run: python3 tests/docs_check.py
       - name: Install the compiler
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
       - name: Build the ROM
-        run: make -j$(nproc) -O
+        run: make -j4 -O
       - name: Check the Pokémon's richer colours
         run: python3 app/dev_scripts/monotype_rich_palettes.py --check
       - name: Check that the Leaders', the Elite Four's and the Champion's moves are ones their Pokémon can learn
         run: |
+          set -o pipefail
           python3 agents/sim/check_sets.py | tee sets.txt
           test ! -s sets.txt
+      # After the build: one of these tests reads a table the build writes, and is skipped without it.
+      - name: The tests of the tools
+        run: python3 tests/tools_check.py
       # The ROM, its symbols, and the headers and tables the build wrote, which the checks read.
       - name: Pack what the jobs that play the ROM need
         run: |
@@ -61,7 +95,7 @@ jobs:
       - name: Install the compiler
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
       - name: Build the test ROM and run the unit tests
-        run: make -j$(nproc) check
+        run: make check -j4
 
   play:
     name: Smoke test, the players' tools and the release build
@@ -82,7 +116,7 @@ jobs:
       - name: Install the emulator
         run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Smoke test (every type and starter through the first battle)
-        run: uv run tests/play/smoke.py
+        run: uv run tests/play/smoke.py -j 4
       - name: The script inside the emulator
         if: ${{ !cancelled() }}
         run: uv run tests/play/check_harness.py
@@ -103,7 +137,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           for end in gba elf map; do cp app/pokeemerald-release.$end app/pokeemerald.$end; done
-          uv run tests/play/smoke.py
+          uv run tests/play/smoke.py -j 4
 
   story:
     name: Story check (${{ matrix.type }})
@@ -130,7 +164,7 @@ jobs:
       - name: Install the emulator
         run: bash agents/mcp/setup.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Play every scene as ${{ matrix.type }}
-        run: uv run tests/play/story_check.py ${{ matrix.type }} -j 1
+        run: uv run tests/play/story_check.py -j 4 ${{ matrix.type }}
       - name: Keep the sheet of text boxes when the type failed
         if: failure()
         uses: actions/upload-artifact@v4
@@ -142,11 +176,11 @@ jobs:
 
   all:
     name: All checks
-    needs: [build, unit, play, story]
+    needs: [scripts, build, unit, play, story]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Did every check pass?
         run: |
-          echo "build ${{ needs.build.result }}, unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}"
-          test "${{ needs.build.result }}${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}" = successsuccesssuccesssuccess
+          echo "scripts ${{ needs.scripts.result }}, build ${{ needs.build.result }}, unit ${{ needs.unit.result }}, play ${{ needs.play.result }}, story ${{ needs.story.result }}"
+          test "${{ needs.scripts.result }}${{ needs.build.result }}${{ needs.unit.result }}${{ needs.play.result }}${{ needs.story.result }}" = successsuccesssuccesssuccesssuccess
