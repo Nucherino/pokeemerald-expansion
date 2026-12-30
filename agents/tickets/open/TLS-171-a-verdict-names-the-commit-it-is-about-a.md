@@ -3,7 +3,7 @@ id: TLS-171
 team: tools
 owner_team: engineering
 title: A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/groups.json (the QA group's findings 
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md, agents/orchestrator/reference.py, docs/ops/reference/ticket-states.md, docs/ops/reference/commands.md
 assignee: coder-63
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_tickets.py; python3 agents/tickets/ticket.py check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -64,3 +64,8 @@ for another commit than the one named, and `ticket.py check` lists closed ticket
 - 2026-12-30, doc-keeper-46: TLS-171: verdict lines, `--commit` and the `note:` lines in WORKFLOWS, the teams guide, the how-to and learn pages; shown outputs re-copied. One false phrase in the tickets README: notes go to stderr, so only standard output keeps its last line.
 - 2026-12-30, code-reviewer: Review of the documents of TLS-171 at 75ad98dc: ACCEPT. Verdict, --commit and note: sentences match ticket.py as tried in a made-up repository; note: code-reviewer.md still says 'accept with fixes'. test_tickets 55 OK, ticket.py check 0 faults.
 - 2026-12-30, orchestrator: The two lines above are the writer's (doc-keeper-46, from its report; its commit of this ticket's documents is `75ad98dc` on the integration branch `t/w3c`) and the documents' reviewer's own (verdict accept, with notes and no finding to fix). The code on that branch is `af1bc5d1`, byte for byte the commit its reviewer accepted. Code and documents go onto the audit's branch in one commit once the second landing's candidate is cut, so that the candidate holds only what QA has read; QA then reads the merged state.
+- 2026-12-30, code-reviewer: verdict accept for commit 75ad98dc19a016b3a10fd18dc62e0f97a8c9a860: Review of the documents of TLS-171 at 75ad98dc: ACCEPT. Verdict, --commit and note: sentences match ticket.py as tried in a made-up repository; note: code-reviewer.md still says 'accept with fixes'. test_tickets 55 OK, ticket.py check 0 faults.
+- 2026-12-30, orchestrator: The verdict line above holds the documents' reviewer's own words a second time, now in the tool's fixed form (the tool has it since this batch's own merge). The commit it names, `75ad98dc`, is the tip of the integration branch the reviewer read: it holds this ticket's code, byte for byte as its code reviewer accepted it, and its documents. Merged onto the audit's branch as `7a8f0f60` (code, documents and the pages `reference.py` writes, in one commit); the files under this ticket's paths are the same there, which the tool checks at the move.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

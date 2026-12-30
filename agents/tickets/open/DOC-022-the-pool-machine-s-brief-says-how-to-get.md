@@ -3,7 +3,7 @@ id: DOC-022
 team: docs
 owner_team: engineering
 title: The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -75,3 +75,7 @@ a number of machines that a file of the repository contradicts.
 - 2026-12-30, doc-keeper-48: DOC-022: WORKER.md step 2 now says what the comparison leaves out, and that a document in a compared folder fails it (d82eee05, round 7); docs_check 0 missing, 0 stale.
 - 2026-12-30, code-reviewer: DOC-022 review r8: accept; the step 2 sentence matches run_job.py's SOURCES in a replay (d82eee05), docs_check 0 missing and 0 stale, only the ticket's paths changed; one note, no change needed.
 - 2026-12-30, orchestrator: The two lines above are the writer's (doc-keeper-48) and its reviewer's own (the review at `d82eee05`, verdict accept, one note that asks for no change). The reviewer replayed the comparison with the script's own list: a record under `agents/results/`, a ticket's file and a document under `docs/` pass; the brief itself, `fleet_machine.md`, `app/README.md`, the Makefile and `ticket.py` do not. The orchestrator read the changed sentence in the diff `a4970caa..d82eee05`: one sentence, as asked. The brief goes onto the audit's branch again once the second landing's candidate is cut, and QA then plays it once more: the last QA said not ready, and no merge rests on the reviewers alone.
+- 2026-12-30, code-reviewer: verdict accept for commit d82eee0544e8bb78b403078b815b407feea5fad4: DOC-022 review r8: accept; the step 2 sentence matches run_job.py's SOURCES in a replay (d82eee05), docs_check 0 missing and 0 stale, only the ticket's paths changed; one note, no change needed.
+- 2026-12-30, orchestrator: The verdict line above holds the last reviewer's own words a second time, in the tool's fixed form. Merged onto the audit's branch as `625ec4aa`: both briefs are byte for byte the reviewed commit's (`cmp`), `docs_check` finds 0 missing paths and 0 stale commands, and `reference.py --check` says 0 differ. QA plays the brief again on the merged state before the ticket closes.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

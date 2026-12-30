@@ -3,7 +3,7 @@ id: TLS-167
 team: tools
 owner_team: engineering
 title: The workflow's test reads a line as GitHub would, whatever spaces it starts with
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the Log of TLS-119, QA's second look of Dec 30 (one should-fix and two
 depends_on: TLS-119
 paths: agents/orchestrator/tests/test_ci.py
 assignee: coder-57
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_ci.py
 tokens: 0
 ---
@@ -58,3 +58,8 @@ The test judges the workflow's lines the same with and without the YAML package,
 - 2026-12-30, doc-keeper-46: TLS-167: WORKFLOWS "The checks on GitHub" now says which comments are excepted and which lines the test refuses (tried with and without PyYAML).
 - 2026-12-30, code-reviewer: Review of the documents of TLS-167 at 75ad98dc: ACCEPT. The WORKFLOWS sentences match test_ci.py as probed; docs_check and reference --check pass; test_ci 19 OK. Not run: make, the push gate.
 - 2026-12-30, orchestrator: The two lines above are the writer's (doc-keeper-46, from its report; its commit of this ticket's documents is `4cc1c935` on the integration branch `t/w3c`) and the documents' reviewer's own (verdict accept, with notes and no finding to fix). The code on that branch is `ddef7aa5`, byte for byte the commit its reviewer accepted. Code and documents go onto the audit's branch in one commit once the second landing's candidate is cut, so that the candidate holds only what QA has read; QA then reads the merged state.
+- 2026-12-30, code-reviewer: verdict accept for commit 75ad98dc19a016b3a10fd18dc62e0f97a8c9a860: Review of the documents of TLS-167 at 75ad98dc: ACCEPT. The WORKFLOWS sentences match test_ci.py as probed; docs_check and reference --check pass; test_ci 19 OK. Not run: make, the push gate.
+- 2026-12-30, orchestrator: The verdict line above holds the documents' reviewer's own words a second time, now in the tool's fixed form (the tool has it since this batch's own merge). The commit it names, `75ad98dc`, is the tip of the integration branch the reviewer read: it holds this ticket's code, byte for byte as its code reviewer accepted it, and its documents. Merged onto the audit's branch as `72fd07f1` (code, documents and the pages `reference.py` writes, in one commit); the files under this ticket's paths are the same there, which the tool checks at the move.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

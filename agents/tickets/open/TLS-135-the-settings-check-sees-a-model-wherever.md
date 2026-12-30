@@ -3,7 +3,7 @@ id: TLS-135
 team: tools
 owner_team: engineering
 title: The settings check sees a model wherever one can be set
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 10 and 
 depends_on: TLS-115
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py
 assignee: coder-61
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -61,3 +61,8 @@ The second half of this ticket as it was filed, a `tools` line for the seats tha
 - 2026-12-30, doc-keeper-46: TLS-135: the eight passages that described or quoted the settings check; the teams guide now says what it does not see.
 - 2026-12-30, code-reviewer: Review of the documents of TLS-135 at 75ad98dc: ACCEPT. Changed passages and quoted output match check_config.py; notes: the short summaries are wider than the check (limits are in the teams guide), and two pages omit the third output line (older). test_check_config 42 OK.
 - 2026-12-30, orchestrator: The two lines above are the writer's (doc-keeper-46, from its report; its commit of this ticket's documents is `a00f8a70` on the integration branch `t/w3c`) and the documents' reviewer's own (verdict accept, with notes and no finding to fix). The code on that branch is `a1636887`, byte for byte the commit its reviewer accepted. Code and documents go onto the audit's branch in one commit once the second landing's candidate is cut, so that the candidate holds only what QA has read; QA then reads the merged state.
+- 2026-12-30, code-reviewer: verdict accept for commit 75ad98dc19a016b3a10fd18dc62e0f97a8c9a860: Review of the documents of TLS-135 at 75ad98dc: ACCEPT. Changed passages and quoted output match check_config.py; notes: the short summaries are wider than the check (limits are in the teams guide), and two pages omit the third output line (older). test_check_config 42 OK.
+- 2026-12-30, orchestrator: The verdict line above holds the documents' reviewer's own words a second time, now in the tool's fixed form (the tool has it since this batch's own merge). The commit it names, `75ad98dc`, is the tip of the integration branch the reviewer read: it holds this ticket's code, byte for byte as its code reviewer accepted it, and its documents. Merged onto the audit's branch as `eebcf072` (code, documents and the pages `reference.py` writes, in one commit); the files under this ticket's paths are the same there, which the tool checks at the move.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
