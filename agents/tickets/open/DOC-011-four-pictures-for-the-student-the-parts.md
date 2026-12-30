@@ -3,7 +3,7 @@ id: DOC-011
 team: docs
 owner_team: documentation
 title: Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -78,3 +78,7 @@ Four new pages, each with one Mermaid diagram (GitHub draws it), a paragraph on 
 - 2026-12-30, qa-release: QA of the merged pictures, read at ead676b1 in a checkout of its own (second look): NOT READY. The earlier must-fix and all ten should-fix points are fixed and true (10 records passed and 9 left out by the owner for the commit on master; the two filing words; the guard's word; what fails together); four pictures draw, arrows and rows match (18, 20, 11, 17). New must-fix: page 3 still says GitHub's workflow holds fewer checks than the gate's table (false since TLS-119 merged: it runs all 19 and the release build, judged by exit code only) and shows line 10 where the command now prints line 13. Four wording should-fix points (page 3 'stops a check's own script from changing unseen'; page 1 --no-verify; page 2 'which is not yet dev'; page 4 slot-lost needs the session ended).
 - 2026-12-30, orchestrator: review to implementing. QA's second look: two statements of page 3 went stale when the workflow ticket merged; one fix round
 - 2026-12-30, orchestrator: doc-keeper-17 (656edf49): QA's seven points of the second look put right on the four pictures: page 3 says the workflow runs every check of the gate's table and the release build, judged by exit code only, and has never run in this form; the shown line is 13; a second party's name is asked for before a check's own script can change; page 1 names --no-verify; page 2 says what QA read in the audit of Dec 30; page 4: the session is ended before slot-lost is recorded; all four drawn and looked at, no arrow relabelled.
+- 2026-12-30, code-reviewer: review of 656edf49: FIX, one sentence; QA's seven points are fixed and true (the workflow holds all 19 checks of the table and the release build; line 13; the hook's first lines; the event refuses slot-lost without the ended session; both ways a job without locks ends). To fix: page 3 points to the register's rows 4 to 6, which describe master as read on Dec 30, so rows 5 and 6 still call the workflow and the guards missing or partial. Two notes: 'It runs' reads as running, and the sets check is judged by printing nothing as well; an unknown kind also ends without locks.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as f32e4a8e. At the merge the orchestrator applied the reviewer's sentence on the register with the reviewer's words and its first note (the workflow 'is written to run' every check and to judge each by its exit code, the sets check also by printing nothing; the same clause in the commands document), and drew all four again (each OK). QA reads the merged pictures a third time.
