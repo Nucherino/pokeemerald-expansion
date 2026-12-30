@@ -3,7 +3,7 @@ id: DOC-021
 team: docs
 owner_team: engineering
 title: A page is listed when a file it names changed after it
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/groups.json (the documentation group'
 depends_on: -
 paths: tests/docs_check.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, agents/teams/docs.md
 assignee: coder-53
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -64,3 +64,9 @@ writer of the change and the docs team read those pages and no others.
 - 2026-12-30, code-reviewer: Re-review of 0fe6ca40: accept; the four findings are fixed and tested, the plain run is unchanged, 106 tools tests pass; at the merge add the WORKFLOWS.md sentence and name three listed pages here (docs/ops/how-to/07, 08, 09).
 - 2026-12-30, orchestrator: The two lines above are the fixer's and the second reviewer's own. The second acceptance line asks for three pages the audit's fix rounds corrected to be named here: with the base `origin/dev` the option lists `docs/ops/how-to/07-run-the-queue-dry-run.md` (12 lines), `docs/ops/how-to/08-stage-a-zero-cost-change.md` (35 lines) and `docs/ops/how-to/09-pass-review-and-qa.md` (23 lines), by the fixer's run and the second reviewer's (QA runs it again at the merged commit). This replaces the three names the orchestrator wrote into this Log before the build, which no run had shown. Two notes of the second look stay open and go to DOC-018's Log, the documents' last pass: a file name without a dot that only one file has is not taken, although the script's text says so; a code word with a path part longer than 255 characters ends the option with a traceback. The sentence for docs/WORKFLOWS.md is written on the integration branch by a writer and read by another reviewer.
 - 2026-12-30, orchestrator: A correction of the line above, which is wrong in one sentence: the three pages this Log named after the first review (`docs/learn/diagrams/3-layers-of-safety.md`, `docs/ops/how-to/16-investigate-a-check-script-change.md`, `docs/ops/how-to/10-run-the-push-gate.md`) were NOT written before the build and were shown by a run: they came from the builder's run, and the first reviewer found all three in the list. Nothing is replaced. The orchestrator ran the option itself at `0fe6ca40` with the base `origin/dev` (it only reads; 76 documents, exit code 0): all six pages are in the list, with 19, 31, 18, 12, 35 and 23 lines.
+- 2026-12-30, doc-keeper-40: DOC-021: paragraph after the checks table; commands.md regenerated. The tests/README.md and docs.md sentences hold.
+- 2026-12-30, code-reviewer: Review of the documents of DOC-021 at d3d94019: accept. The --since sentences held in a made-up repository and on this branch, commands.md is as generated, and tools_check (106) and test_reference (24) pass; three listed pages are still to be named in this Log.
+- 2026-12-30, orchestrator: The two lines above are the documents' writer's own words for this ticket, from its report, and the documents' reviewer's own line. Merged on the audit's branch as `bf392aae`: the two check scripts and the two documents as the second reviewer accepted them (`0fe6ca40`; each file compared, the same), the paragraph in docs/WORKFLOWS.md as the documents' reviewer accepted it (`d3d94019`), and the generated page of commands, in one commit; the merged tree is the integration branch's tree outside the ticket files and the records. Both scripts are check scripts of the push gate: the next landing needs a second party's word for them.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
