@@ -59,8 +59,17 @@ edit, publish and message; "changes nothing" is a sentence of their brief, not a
   no cloud session.
 - C: the seats stay; the teams' guide says that "changes nothing" is a rule of the brief.
 
-**6. The first simulator job through the queue.** This is step 3 of the paid runs you ordered (O12). It is not
-asked here: the request comes on its own, with numbers, after the first check machine has run.
+**6. The first simulator job through the queue.** Step 3 of the paid runs you ordered (O12). Steps 1 and 2
+are done: the seat probe, and one real machine with a test job (then five: the second landing's story check
+ran in five parts on five machines, about 1.1 million tokens together). The request, with its operations,
+numbers, safety checks and how it is taken back, is `phase7.md`, section 4, beside this page. The job: 60
+fights, a Fire team against Roxanne, the smallest job the planner gives. It decides nothing about the game.
+- A (usual practice): on this machine only. No tokens of its own, a few minutes. I report and ask again before
+  anything runs on a cloud machine.
+- B (best fit): on this machine, then once on one cloud machine, on this one yes: about 0.2 to 0.5 million
+  tokens, after the simulator's kind of job is added to what your spending approval covers, as a reviewed
+  change, until Dec 31 19:00 UTC.
+- C: not this week. The simulator stays closed; the request stays ready.
 
 ## 2. Rules for paid player jobs
 
@@ -199,33 +208,41 @@ closing line says "not yet on `dev`".
 a commit message or a builder's worktree, so far: a reviewer's line recorded for a commit the reviewer had not
 seen (06:30); a commit message that named a move the tool had refused (09:31); three lines under a writer's
 name in the orchestrator's wording (10:06); a line that misdescribed an earlier line (10:09); a worktree one
-commit behind its named base (10:12). Each was put right in the record, and none changed what was merged.
+commit behind its named base (10:12); the first page of these questions changed on the audit's branch after the
+second landing's candidate was cut, which the evidence check named as a changed stored file once `dev` held
+the page (12:56; that page was put back as `dev` holds it and the list goes on here). Each was put right in the
+record, and none changed what was merged.
 - A (usual practice): verdict lines only in a fixed form with their commit (TLS-171, approved), and agents' own
   lines written by a script from their stored reports, never typed.
 - B (best fit): TLS-171 alone.
 - C: nothing more; the ledger lists each slip.
 
 **26. Tickets the orchestrator approved itself.** Your answer O22 was read as the 23 tickets that stood
-approved (the question said 22). Fifteen more were approved outside the set you saw for O27, as tool or
-document fixes under `CLAUDE.md` ("you build without asking"); each came out of a review or a QA look and adds
-no rule to a push. By 10:06 UTC: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023. At 10:38: DOC-026 (a gap QA found
-in the list of pages a change touches). At 11:08: TLS-183 (edges of the evidence check that two reviewers left
-open). Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose files its command read), DOC-027
-(the reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow test's two
-readers still differ on two shapes), DOC-028 (three sentences about the settings check that are not exact),
-TLS-188 (two places the settings check does not look) and TLS-189 (a reference page names a guarded file that
-is not there, which would make the documents check fail when TLS-141 lands). At 12:33: TLS-190 (the queue
-gives no slot to a players or simulator job whose commit `dev` does not hold; today only the machine refuses,
-after its session is paid for) and DOC-029 (one sentence of the reviewer's role file). Of the fifteen, four are
-built and closed (DOC-023, TLS-182, DOC-027, DOC-028), one is accepted by its reviewer (TLS-189), three are
-with builders (TLS-178, TLS-183, TLS-187) and the others wait their turn. Two more follow-ups were filed and are
-NOT approved, because each changes what every later push is asked: TLS-184 (a tracked Python file named like a
-standard module becomes a fault of the settings check) and TLS-185 (a change to one of the three scripts that
-start players needs a second party's word). They wait for this answer.
-- A (usual practice): you confirm or strike each of the fifteen by name, and say yes or no to TLS-184 and to
-  TLS-185.
-- B (best fit): you confirm the fifteen together; from now on a follow-up found in review is filed as approved
-  only when it changes no rule; TLS-184 and TLS-185 are built on your yes to each.
+approved (the question said 22). Nineteen more were approved outside the set you saw for O27, as tool or
+document fixes under `CLAUDE.md` ("you build without asking"); each came out of a review, a QA look or a
+landing and adds no rule to a push. By 10:06 UTC: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023. At 10:38: DOC-026
+(a gap QA found in the list of pages a change touches). At 11:08: TLS-183 (edges of the evidence check that two
+reviewers left open). Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose files its command
+read), DOC-027 (the reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow
+test's two readers still differ on two shapes), DOC-028 (three sentences about the settings check that are not
+exact), TLS-188 (two places the settings check does not look) and TLS-189 (a reference page names a guarded
+file that is not there). At 12:33: TLS-190 (the queue gives no slot to a players or simulator job whose commit
+`dev` does not hold; today only the machine refuses, after its session is paid for) and DOC-029 (one sentence
+of the reviewer's role file). At 12:45: TLS-191 (the guard over the build files misses one spelling,
+`app/makefile`). By 13:09: TLS-192 (the evidence check's opening text says more than its code does), TLS-194
+(four edges of the queue's script with entries written by hand) and DOC-030 (the check machine's brief and the
+landing's steps, after the first run on real machines). Where they stand at 13:15: five are built and closed
+(DOC-023, TLS-182, DOC-027, DOC-028, TLS-189); four are accepted by their reviewers and wait for QA (TLS-183,
+DOC-029, TLS-178, TLS-187); one is with a builder (TLS-192); the other nine wait their turn. Three more
+follow-ups were filed and are NOT approved, because each changes what every later push is asked: TLS-184 (a
+tracked Python file named like a standard module becomes a fault of the settings check), TLS-185 (a change to
+one of the three scripts that start players needs a second party's word) and TLS-193 (three more ways past the
+settings check become faults: a linked `.claude` folder, hooks in a role file's head, a key written another
+way). They wait for this answer.
+- A (usual practice): you confirm or strike each of the nineteen by name, and say yes or no to TLS-184, TLS-185
+  and TLS-193.
+- B (best fit): you confirm the nineteen together; from now on a follow-up found in review is filed as
+  approved only when it changes no rule; TLS-184, TLS-185 and TLS-193 are built on your yes to each.
 - C: all go back to proposed; what is built of them is taken out again.
 
 **27. How many build at once.** `CLAUDE.md` says at most three coders at once. At times three coders worked
@@ -238,8 +255,8 @@ beside one to three writers of documents, each in its own worktree on files no o
 **28. The story check after every game or play-tool change.** Since TLS-120 every change of the game's code or
 of `agents/mcp/` asks for the story check, which takes about 93 minutes on one machine.
 - A (usual practice): keep it; a change that can break a play-through is played through.
-- B (best fit): keep it, and run it in parts on the check machines (five parts, once the first has shown it
-  works).
+- B (best fit): keep it, and run it in parts on the check machines. The second landing did: five parts on five
+  machines, 18 to 26 minutes each instead of 93 to 115 on one, for about 1.1 million tokens together.
 - C: ask for it only at a landing on `master`.
 
 **29. GitHub's own checks.** They are off since Dec 25. The workflow file matches the gate's table (TLS-119),

@@ -86,7 +86,7 @@ a quarter longer under load. The orchestrator's tests, which had failed in QA's 
 words (`gate`, `check-scripts`, `test-folders`) were recorded for the same commit at 11:28:57 and 11:28:58, by
 `qa-release`. The push: 11:29:26, `d5928b57..ea2b242d`, a fast-forward through the hook.
 
-**The second landing, so far.** The candidate's build through the gate (`a28f6a81`, in the same worktree) and
+**The second landing.** First the candidate's build through the gate (`a28f6a81`, in the same worktree) and
 the five checks the queue's commit needs (`899e12a2`, in a checkout of `dev`):
 
 | Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
@@ -98,10 +98,73 @@ the five checks the queue's commit needs (`899e12a2`, in a checkout of `dev`):
 | S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 11:32:01, 11:32:02 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/899e12a2ad32557b402afff93fd2bf496115cdf3/config.json` | none |
 | S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 11:32:02, 11:35:55 | none (a script) | **passed**, exit 0, 233.3 s | `agents/results/checks/899e12a2ad32557b402afff93fd2bf496115cdf3/orchestrator-tests.json` | none |
 
-The queue's commit went to `dev` at 11:36:18 (`ea2b242d..381c8c0d`). Check machine 1 (one cloud session on the
-caretaker seat; its job is part 1 of 5 of the story check for the merge commit `50fe7d8f`) was started at
-11:37:43; the other eighteen checks for that commit run on this machine since 11:37:54. Their rows follow
-when they have ended.
+The queue's commit went to `dev` at 11:36:18 (`ea2b242d..381c8c0d`), so that the five jobs of the story
+check's parts stood in the queue `dev` holds before a machine took one.
+
+**All 19 checks at the merge commit `50fe7d8f`** (the candidate `a28f6a81` merged with `dev`): eighteen on this
+machine, and the story check in five parts, one part on each of five check machines (cloud sessions on the
+caretaker seat, each alone on its machine; machine 1 first, as the test the owner asked for (O19, O24), and
+machines 2 to 5 after its record and its ROM had been read):
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, busy | 11:37:52, 11:37:52 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, busy | 11:37:53, 11:37:55 | none (a script) | **passed**, exit 0, 2.9 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, busy | 11:37:56, 11:37:56 | none (a script) | **passed**, exit 0, 0.2 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 11:37:56, 11:37:59 | none (a script) | **passed**, exit 0, 2.6 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 11:37:59, 11:42:16 | none (a script) | **passed**, exit 0, 257.5 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/orchestrator-tests.json` | none |
+| S-TOOLS | `tools`: `python3 tests/tools_check.py` | M, busy | 11:42:16, 11:42:56 | none (a script) | **passed**, exit 0, 40.0 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/tools.json` | none |
+| S-SIM | `sets`: `python3 agents/sim/check_sets.py` | M, busy | 11:42:56, 11:42:57 | none (a script) | **passed**, exit 0, 0.3 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/sets.json` | none |
+| S-SIM | `sim-tests`: `python3 -m unittest discover -s agents/sim/tests` | M, busy | 11:42:57, 11:42:57 | none (a script) | **passed**, exit 0, 0.5 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/sim-tests.json` | none |
+| S-CAL | `calibration-tests`: `python3 -m unittest discover -s agents/sim/calibration/tests` | M, busy | 11:42:57, 11:42:59 | none (a script) | **passed**, exit 0, 1.7 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/calibration-tests.json` | none |
+| S-CAL | `calibration-check`: `python3 agents/sim/calibration/check.py` | M, busy | 11:42:59, 11:43:54 | none (a script) | **passed**, exit 0, 54.7 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/calibration-check.json` | none |
+| S-GAME | `build`: `make -j4` | M, busy | 11:43:54, 11:43:56 | none (a script) | **passed**, exit 0, 1.7 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/build.json` | none |
+| S-UNIT | `unit-tests`: `make check -j4` | M, busy | 11:43:56, 11:57:29 | none (a script) | **passed**, exit 0, 812.9 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/unit-tests.json` | none |
+| S-GAME | `palettes`: `python3 app/dev_scripts/monotype_rich_palettes.py --check` | M, busy | 11:57:29, 11:57:35 | none (a script) | **passed**, exit 0, 6.3 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/palettes.json` | none |
+| S-PLAY | `smoke`: `uv run tests/play/smoke.py -j 4` | M, busy | 11:57:36, 11:59:00 | none (a script) | **passed**, exit 0, 84.2 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/smoke.json` | none |
+| S-MCP | `server`: `uv run tests/play/check_server.py` | M, busy | 11:59:00, 11:59:49 | none (a script) | **passed**, exit 0, 48.7 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/server.json` | none |
+| S-MCP | `play-tools`: `uv run tests/play/check_play.py` | M, busy | 11:59:49, 12:12:18 | none (a script) | **passed**, exit 0, 749.4 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/play-tools.json` | none |
+| S-PLAY | `harness`: `uv run tests/play/check_harness.py` | M, busy | 12:12:18, 12:12:28 | none (a script) | **passed**, exit 0, 9.3 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/harness.json` | none |
+| S-PLAY | `double-ko`: `uv run tests/play/check_double_ko.py` | M, busy | 12:12:28, 12:12:48 | none (a script) | **passed**, exit 0, 19.9 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/double-ko.json` | none |
+| S-PLAY | `story`, part 1 of 5: `uv run tests/play/story_check.py -j 4 BUG FIGHTING GROUND ROCK` | check machine 1 (cloud, seat caretaker), alone | 11:39:59, 12:02:52 | 1,206,819 cache read, 32,253 cache write, 1,106 in, 3,615 out: 0.20M weighted [V, its session record] | **passed**, exit 0, 1373.1 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/story.part-1-of-5.json` | none |
+| S-PLAY | `story`, part 2 of 5: `uv run tests/play/story_check.py -j 4 DARK FIRE ICE STEEL` | check machine 2 (cloud, seat caretaker), alone | 12:18:56, 12:44:44 | 1,395,509 cache read, 34,336 cache write (summed from its transcript's 16 messages; its session record holds no usage line): about 0.23M weighted [E] | **passed**, exit 0, 1548.5 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/story.part-2-of-5.json` | none |
+| S-PLAY | `story`, part 3 of 5: `uv run tests/play/story_check.py -j 4 DRAGON FLYING NORMAL WATER` | check machine 3 (cloud, seat caretaker), alone | 12:18:29, 12:36:37 | 1,122,031 cache read, 31,950 cache write, 1,101 in, 3,244 out: 0.19M weighted [V, its session record] | **passed**, exit 0, 1087.7 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/story.part-3-of-5.json` | none |
+| S-PLAY | `story`, part 4 of 5: `uv run tests/play/story_check.py -j 4 ELECTRIC GHOST POISON` | check machine 4 (cloud, seat caretaker), alone | 12:18:49, 12:36:27 | 1,628,810 cache read, 37,534 cache write, 1,114 in, 5,248 out: 0.27M weighted [V, its session record] | **passed**, exit 0, 1057.6 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/story.part-4-of-5.json` | none |
+| S-PLAY | `story`, part 5 of 5: `uv run tests/play/story_check.py -j 4 FAIRY GRASS PSYCHIC` | check machine 5 (cloud, seat caretaker), alone | 12:18:41, 12:39:36 | 1,297,734 cache read, 32,247 cache write, 1,108 in, 3,385 out: 0.21M weighted [V, its session record] | **passed**, exit 0, 1255.0 s | `agents/results/checks/50fe7d8f0540974e3a3c171c56cd4847089125f5/story.part-5-of-5.json` | none |
+
+All eighteen local checks and all five parts passed [V, from the records]. The five machines' ROMs had the
+sha1 this machine's build has (`015f9ed3…`), read from each part's record. The three guards' words (`gate`,
+`check-scripts`, `test-folders`) were recorded for the same commit by `qa-release`, which read every guarded
+file of the change in a checkout of its own. The push: 12:46:48, `381c8c0d..12b673f6`, a fast-forward through
+the hook, whose gate read the records again and printed nothing.
+
+**The five checks of the commit that stores the five jobs' records and the queue's ten events** (`a91f1b78`;
+`agents/orchestrator/queue.json` changed only through `scheduler.py event`):
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, busy | 12:47:31, 12:47:31 | none (a script) | **passed**, exit 0, 0.3 s | `agents/results/checks/a91f1b78c19504d02f0828dcd3d0c5ac94b07c57/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, busy | 12:47:31, 12:47:34 | none (a script) | **passed**, exit 0, 2.9 s | `agents/results/checks/a91f1b78c19504d02f0828dcd3d0c5ac94b07c57/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, busy | 12:47:34, 12:47:35 | none (a script) | **passed**, exit 0, 0.1 s | `agents/results/checks/a91f1b78c19504d02f0828dcd3d0c5ac94b07c57/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 12:47:35, 12:47:37 | none (a script) | **passed**, exit 0, 2.3 s | `agents/results/checks/a91f1b78c19504d02f0828dcd3d0c5ac94b07c57/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 12:47:37, 12:52:03 | none (a script) | **passed**, exit 0, 265.5 s | `agents/results/checks/a91f1b78c19504d02f0828dcd3d0c5ac94b07c57/orchestrator-tests.json` | none |
+
+"5 of 5 checks passed for a91f1b78c1"; the push: 12:52:37, `12b673f6..daba5eda`. `dev` is `daba5eda`.
+
+**What the split bought, and what it cost.** [V] from the records and the sessions' own timestamps:
+
+| | First landing (this machine, whole) | Second landing (five machines, one part each) |
+|---|---|---|
+| The story check's machine time | 6,923 s (115 min), under load; 5,569 s (93 min) at the baseline | 6,322 s in all: 1,373 + 1,549 + 1,088 + 1,058 + 1,255 s |
+| From the first command to the last record | 115 min | part 1 alone: 23 min; parts 2 to 5 side by side: 28 min from the machines' creation to the last published record |
+| Tokens | none (a script) | about 1.10M weighted for the five sessions (four from their session records, one from its transcript [E]) |
+| The other 18 checks on this machine | inside the same run, before the story check | 35 min (11:37:52 to 12:12:48), beside the machines |
+
+Had the five machines been started together, the whole gate would have taken about 35 minutes [E] instead of
+the first landing's 147 (09:01:37 to 11:28:15): the eighteen local checks are then the longest part. They were not started together because the owner's rule
+was one machine first (O19). What the first run showed that the documents do not say yet is DOC-030's: each
+machine's report by message waited in its own session for a permission, so the orchestrator read the five
+branches instead (`claude/check-slot-1` to `claude/check-slot-5`); the branch is the report.
 
 ## 2. The audit's inspections (no file changed)
 
