@@ -1292,3 +1292,22 @@ Times are UTC, Dec 30.
   `approvals`, `check-scripts`, `test-folders`). TLS-201 is filed from the reviewer's note (the page of the queue
   shows neither a kind's `commit` nor its `reads`). TLS-174's line is in its fix round and stays for the next
   landing.
+- 15:07 to 15:17: while QA of batch G runs, the next builders start, each in a worktree of its own at the merged
+  state (three coders at most): TLS-151 (coder-124: a top-up as a queue job fights only what is new, with three
+  points other reviews left for it; no simulator is run, every try is a made-up round), TLS-162 (coder-126: an
+  animation sheet keeps the picture from before a change; no emulator is started) and TLS-201 (coder-128: the
+  page of the queue shows a kind's `commit` and `reads`; approved under O27). The test log gains the thirty
+  tickets closed since wave 3b and the third landing's first run (`baseline/tests.md`, sections 1a and 3). Five
+  worktrees of closed tickets are removed.
+- 15:19: A FAULT OF THE ORCHESTRATOR'S OWN SCRIPT, found when TLS-174's line was read. Its builder (coder-118)
+  had stopped and built nothing, as its brief said it should when a document alone would be asked for more
+  checks, and its reviewer wrote that the decision was the orchestrator's and that no fixer should be sent before
+  it. The script that runs a ticket from builder to documents sent a second coder all the same: it reads a
+  reviewer's 'fix' as points to put right. The second coder (coder-119) built the ticket and kept the open point
+  in a commit of its own (`98bbef80`), a second look accepted it, and a writer is at its documents. Nothing is
+  merged. Decided after the fact, on what both measured: the commit stays (one document that the settings check
+  searches asks for 4 checks where it asked for 3: the settings check itself, about two seconds; 82 of 1032
+  tracked .md files; that is the ticket's own expected outcome, and a push is asked for more, never less). The
+  script is corrected: a builder's 'not done' comes back to the orchestrator before any review or second coder.
+  For the synthesis: a rule that only the orchestrator decides held in the agents' words (both said so) and
+  failed in the orchestrator's own tooling.
