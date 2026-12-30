@@ -3,11 +3,11 @@ id: TLS-136
 team: tools
 owner_team: engineering
 title: The simulator's worker gives up after failures in a row
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Heavily recommended: with next change. Build it together with the next change of the simulator that moves the fingerprint anyway (the import fix can go in at the same time). Not in this audit. [The option the owner chose, as it was put to them on Dec 30; answered at 19:52 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
@@ -41,3 +41,6 @@ next change that moves the hash anyway.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: From the balance lead's audit of Dec 30 (BAL-F10, confirmed by its verifier): the ticket names a test that does not exist (tests/play/check_sim.py), and no test fights a known battle through sim.py (agents/sim/tests holds test_tuning_guard.py only). The builder writes the test it needs; the ticket's 'tests' line is corrected when it is approved.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: with next change. Build it together with the next change of the simulator that moves the fingerprint anyway (the import fix can go in at the same time). Not in this audit. [The option the owner chose, as it was put to them on Dec 30; answered at 19:52 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: Not built in this audit, by the owner's word: with the next change of the simulator that moves its fingerprint anyway; the guard against importing the file goes in at the same time. Until then the check of TLS-213 holds the rule.

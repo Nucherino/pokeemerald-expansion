@@ -3,11 +3,11 @@ id: TLS-180
 team: tools
 owner_team: engineering
 title: What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Best for us: files only shrink. Title and checks are held still; the list of files may lose an entry but never gain one; a new command takes a yes back, with the reason. [The option the owner chose, as it was put to them on Dec 30; answered at 19:34 UTC.]
 size: small
 seen: 2
 found_by: The orchestrator, the audit of Dec 30: follow-ups from the builds and reviews of three tool fixes (TLS-145, TLS-168, TLS-169)
@@ -56,3 +56,5 @@ One of three, as the owner chooses:
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-o.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: files only shrink. Title and checks are held still; the list of files may lose an entry but never gain one; a new command takes a yes back, with the reason. [The option the owner chose, as it was put to them on Dec 30; answered at 19:34 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

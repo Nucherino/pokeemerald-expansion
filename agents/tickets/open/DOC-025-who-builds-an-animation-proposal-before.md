@@ -3,11 +3,11 @@ id: DOC-025
 team: docs
 owner_team: art
 title: Who builds an animation proposal before the owner picks, and where
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Best practice: trial builds. Each proposal gets a trial build in a worktree of its own, by an agent the orchestrator starts; never merged; the picked one becomes a ticket with your yes. [The option the owner chose, as it was put to them on Dec 30; answered at 19:34 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: a follow-up from QA of DOC-020 (the animation brief)
@@ -65,3 +65,5 @@ Three options; the owner picks one.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-r.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best practice: trial builds. Each proposal gets a trial build in a worktree of its own, by an agent the orchestrator starts; never merged; the picked one becomes a ticket with your yes. [The option the owner chose, as it was put to them on Dec 30; answered at 19:34 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

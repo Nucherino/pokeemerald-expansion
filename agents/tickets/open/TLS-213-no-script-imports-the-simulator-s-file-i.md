@@ -3,7 +3,7 @@ id: TLS-213
 team: tools
 owner_team: engineering
 title: No script imports the simulator's file: importing it starts the simulator
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: no
@@ -53,3 +53,5 @@ changes.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ap.md.
 - 2026-12-30, orchestrator: Filed from the merge reviewer's own mistake of Dec 30, 19:01 UTC (the ledger's log). NOT approved by the orchestrator: it adds a rule to a check, so it is not a follow-up the owner's answer O29 lets the orchestrator approve alone. It goes to the owner with two other ways (the audit's questions, page 3): the guard in the simulator's own last line, which changes a frozen file and makes every later run another configuration; or nothing but the sentence in the agents' briefs, which they hold since 19:05 UTC.
+- 2026-12-30, orchestrator: The owner's word of Dec 30 on this ticket, which did not wait for it by its head: Best for us: a check. The file stays as it is. One more check faults any tracked script that imports it, and the simulator's guide says why (ticket TLS-213, built now with reviewer and QA). [The option the owner chose, as it was put to them on Dec 30; answered at 19:31 UTC.]
+- 2026-12-30, orchestrator: proposed to approved.

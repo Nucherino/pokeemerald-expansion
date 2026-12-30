@@ -3,11 +3,11 @@ id: TLS-157
 team: tools
 owner_team: player-experience
 title: A fleet job can end its games at a Badge
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Heavily recommended: per job. An authorized job may name the Badge its games end at; your yes names it. [The option the owner chose, as it was put to them on Dec 30; answered at 19:50 UTC.]
 size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
@@ -41,3 +41,5 @@ authorized job is made of, which is the owner's to allow.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: per job. An authorized job may name the Badge its games end at; your yes names it. [The option the owner chose, as it was put to them on Dec 30; answered at 19:50 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

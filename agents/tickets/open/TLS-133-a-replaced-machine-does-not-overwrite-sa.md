@@ -3,7 +3,7 @@ id: TLS-133
 team: tools
 owner_team: engineering
 title: A replaced machine does not overwrite saved games, and a backup that fails is seen
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: no
@@ -47,3 +47,5 @@ records the difference.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: Stays proposed in the audit of Dec 30: it depends on TLS-132, which needs the owner's yes, and it changes the scripts that write saved games (a frozen surface of the audit). It goes to the owner with TLS-132.
+- 2026-12-30, orchestrator: The owner's word of Dec 30 on this ticket, which did not wait for it by its head: Best for us: build it now. With your yes for those scripts (the launcher, the backup script, the keeper script, the players' machine brief). Tests use stand-in files; no real saved game is read or written. Built after the cost-bound ticket, with reviewer and QA. [The option the owner chose, as it was put to them on Dec 30; answered at 20:00 UTC.]
+- 2026-12-30, orchestrator: proposed to approved.

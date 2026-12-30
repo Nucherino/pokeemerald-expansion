@@ -3,11 +3,11 @@ id: TLS-130
 team: tools
 owner_team: engineering
 title: A players job runs no more emulators than its kind counts, and starts only itself
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Best for us: count four. The players' kinds count four emulators, so a job may still ask for four games and nothing else starts beside it. A queue entry starts only the job of its own name. [The option the owner chose, as it was put to them on Dec 30; answered at 19:47 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
@@ -43,3 +43,5 @@ it waits for the owner's yes.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: count four. The players' kinds count four emulators, so a job may still ask for four games and nothing else starts beside it. A queue entry starts only the job of its own name. [The option the owner chose, as it was put to them on Dec 30; answered at 19:47 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

@@ -3,11 +3,11 @@ id: TLS-131
 team: tools
 owner_team: engineering
 title: A paid job is not started a second time by itself, and its yes has an end
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Heavily recommended: all three. A yes names its end day and the exact job; a failed paid job waits for you; no players job on a cloud machine before one such run was measured. [The option the owner chose, as it was put to them on Dec 30; answered at 19:47 UTC.] With it the owner's answer of 19:31 UTC on a second try on a cloud machine: Best for us: checks keep it. The second try stays for the script-only checks your spending approval covers (a dropped machine should not stop a landing). None for the simulator's kind, whose every job needs your dated yes.
 size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
@@ -32,9 +32,7 @@ A yes covers the job it was given for, until a day; a paid job that failed waits
 goes to a pool machine only after one has been measured.
 
 ## Proposed change
-`owner_yes` carries an end day and a digest of the job's kind, command, commit and ROM, both checked by `held()`;
-the players kinds get no retry; `held()` refuses a players kind on a pool slot while the settings say that no
-such run has been measured. Each is a rule about paid work: the owner decides.
+`owner_yes` carries an end day and a digest of the job's kind, command, commit and ROM, both checked by `held()`; the players kinds get no retry (they have none since TLS-198), and the simulator's kind `sim-share` gets none either (the owner, Dec 30: no second try for the simulator's kind, whose every job needs a dated yes; the script-only checks keep theirs); `held()` refuses a players kind on a pool slot while the settings say that no such run has been measured. Each is a rule about paid work: the owner decided them on Dec 30.
 
 ## Accepted when
 - A test for each rule; the probe of the audit is one of them.
@@ -44,3 +42,6 @@ such run has been measured. Each is a rule about paid work: the owner decides.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
+- 2026-12-30, orchestrator: section 'Proposed change' written.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: all three. A yes names its end day and the exact job; a failed paid job waits for you; no players job on a cloud machine before one such run was measured. [The option the owner chose, as it was put to them on Dec 30; answered at 19:47 UTC.] With it the owner's answer of 19:31 UTC on a second try on a cloud machine: Best for us: checks keep it. The second try stays for the script-only checks your spending approval covers (a dropped machine should not stop a landing). None for the simulator's kind, whose every job needs your dated yes."
+- 2026-12-30, orchestrator: proposed to approved.

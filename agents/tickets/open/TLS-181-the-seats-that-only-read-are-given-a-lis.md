@@ -3,11 +3,11 @@ id: TLS-181
 team: tools
 owner_team: engineering
 title: The seats that only read are given a list of tools, and it is shown that each still does its work
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Best for us: lists, local test. Each reading seat gets a list of tools; shown to work by starting each such seat once from my own session. No cloud session. [The option the owner chose, as it was put to them on Dec 30; answered at 19:34 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: the second half of TLS-135, split off because its proof is a paid run
@@ -58,3 +58,5 @@ With A or B the settings check gains a rule: a reading seat's role file has a `t
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-p.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: lists, local test. Each reading seat gets a list of tools; shown to work by starting each such seat once from my own session. No cloud session. [The option the owner chose, as it was put to them on Dec 30; answered at 19:34 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

@@ -41,3 +41,4 @@ Whether a stronger player is worth its price for some question is the owner's.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
+- 2026-12-30, orchestrator: The owner's answer of Dec 30 on which model plays (asked at 19:47 UTC; the owner first asked back, at 19:50 UTC: 'You say the same number of reports but is the quality of the reports/recommendations higher for one models?'; the answer was that report quality by model was never measured; then, at 19:52 UTC): Heavily recommended: measure first. I compare the two models' reports from round 4's stored evidence (how many became tickets, how many only one model found, per game and per dollar) and bring this point back to you with the numbers. No players run; nothing is built for it before. So this ticket stays proposed, and nothing of it is built, until the owner has seen those numbers.

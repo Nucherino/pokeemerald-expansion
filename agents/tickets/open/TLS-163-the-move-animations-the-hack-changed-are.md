@@ -3,7 +3,7 @@ id: TLS-163
 team: tools
 owner_team: art
 title: The move animations the hack changed are played by a standing check
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -43,3 +43,6 @@ in the ticket.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, orchestrator: Stays proposed in the audit of Dec 30: its paths are the game's own tests (`tests/unit/`), which are compiled with the game. The audit's brief freezes the game's source; the owner's answer O27 does not lift that. It goes to the owner with the report.
+- 2026-12-30, orchestrator: The owner's word of Dec 30 on this ticket, which did not wait for it by its head: Heavily recommended: after audit. As ordinary game work in a later session. The audit's freeze on the game holds to the end, so its last proof (no game file changed) stays simple. [The option the owner chose, as it was put to them on Dec 30; answered at 20:00 UTC.]
+- 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: Not built in this audit, by the owner's word: the game's own test folder is compiled with the game, and the audit's freeze on the game holds to its end. It stays approved for a later session as ordinary game work.

@@ -3,11 +3,11 @@ id: TLS-215
 team: tools
 owner_team: engineering
 title: The guard over the build's files: the data file and the scripts that the build turns into rules or runs
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Best for us: scripts only. The guard also names the scripts the build runs, not the music list; the limit is written where the guard is described (ticket TLS-215, built now). [The option the owner chose, as it was put to them on Dec 30; answered at 19:31 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: from an accident on the orchestrator's machine and from five reviews
@@ -45,3 +45,5 @@ scripts (not the music list); or nothing changes and the limit stays written in 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ap.md.
 - 2026-12-30, orchestrator: Filed from TLS-199's builder and reviewer (Dec 30). The owner's choice of three (the ticket's Proposed change): the list of music is changed by ordinary game work, so a guard on it asks a second party's word for every new song.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: scripts only. The guard also names the scripts the build runs, not the music list; the limit is written where the guard is described (ticket TLS-215, built now). [The option the owner chose, as it was put to them on Dec 30; answered at 19:31 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

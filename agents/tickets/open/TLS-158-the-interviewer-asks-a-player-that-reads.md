@@ -3,11 +3,11 @@ id: TLS-158
 team: tools
 owner_team: player-experience
 title: The interviewer asks a player that reads the game as text nothing about looks
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Heavily recommended: only shown. Questions about looks are asked only of what a player was shown a picture of; you see the new list of questions before it is used. [The option the owner chose, as it was put to them on Dec 30; answered at 19:50 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
@@ -41,3 +41,5 @@ sheets and an inspector. The owner sees the changed list of questions first.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: only shown. Questions about looks are asked only of what a player was shown a picture of; you see the new list of questions before it is used. [The option the owner chose, as it was put to them on Dec 30; answered at 19:50 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

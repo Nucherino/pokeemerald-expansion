@@ -3,11 +3,11 @@ id: TLS-156
 team: tools
 owner_team: player-experience
 title: A game can start from a saved game at a Badge
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Best for us: saving first. Build only the saving, so the next round leaves saved games behind; decide on starting from them after that round. [The option the owner chose, as it was put to them on Dec 30; answered at 19:50 UTC.]
 size: hard
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
@@ -45,3 +45,6 @@ player does.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-132, TLS-133' (it was '-').
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: saving first. Build only the saving, so the next round leaves saved games behind; decide on starting from them after that round. [The option the owner chose, as it was put to them on Dec 30; answered at 19:50 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, orchestrator: Not built in this audit: saved games are frozen for it, and the owner's word names the saving alone ('decide on starting from them after that round'). It stays approved for the session after the audit, which builds the saving and nothing of the starting from saved games.

@@ -3,11 +3,11 @@ id: TLS-160
 team: tools
 owner_team: art
 title: A picture that a ticket cites is kept where a clone can see it
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Heavily recommended: cited sheet. The one picture sheet a ticket cites is kept in the repository with the round. The public repository grows a little with each. [The option the owner chose, as it was put to them on Dec 30; answered at 19:52 UTC.]
 size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the three leads found
@@ -44,3 +44,5 @@ repository grows with every kept picture: how much is kept is the owner's.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: cited sheet. The one picture sheet a ticket cites is kept in the repository with the round. The public repository grows a little with each. [The option the owner chose, as it was put to them on Dec 30; answered at 19:52 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.

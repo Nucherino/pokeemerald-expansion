@@ -3,11 +3,11 @@ id: TLS-212
 team: tools
 owner_team: engineering
 title: A command that works through a folder: one rule in the teams' guide and in every role file
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Best for us: rule in role files. The rule goes into every role file and the teams' guide, and the settings check faults a role file without it (ticket TLS-212, built now with reviewer and QA). [The option the owner chose, as it was put to them on Dec 30; answered at 19:29 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: from an accident on the orchestrator's machine and from five reviews
@@ -54,3 +54,5 @@ It changes what every seat is told and adds a rule to the settings check: the ow
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ap.md.
 - 2026-12-30, orchestrator: Filed after the accident of Dec 30, 18:38:53 to 18:39:20 UTC (the ledger's log; TLS-195's Log). The owner's yes is needed (it changes what every seat is told and adds a rule to the settings check). Until then the rule stands in every launch text and in the 21 prepared notes files (since 18:58 UTC), which only the orchestrator's own launches carry. It goes to the owner with two other ways (the audit's questions, page 3): builders on machines of their own, which costs tokens beyond this session; or the launch texts alone, as now.
+- 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: rule in role files. The rule goes into every role file and the teams' guide, and the settings check faults a role file without it (ticket TLS-212, built now with reviewer and QA). [The option the owner chose, as it was put to them on Dec 30; answered at 19:29 UTC.]"
+- 2026-12-30, orchestrator: proposed to approved.
