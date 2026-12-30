@@ -220,6 +220,24 @@ class Fleet(Folder):
         self.assertEqual(sorted(self.started.read_text().splitlines()),
                          ["batch", "nohup sh agents/players/keep.sh", "nohup uv run agents/players/interview.py"])
 
+    def test_play_takes_no_draw_from_the_environment(self) -> None:
+        """With the real `batch.sh`: a DRAW that a machine has lying around neither draws the job's games nor refuses them."""
+        copy("agents/players/batch.sh", self.root)  # before authorize(): it is part of the job's commit
+        self.authorize()
+        write(self.root / "agents/results/a.json", "{}")
+        launcher = "nohup uv run agents/players/playthrough.py "
+        for draw in ("agents/results/a.json", "no-such.json"):
+            with self.subTest(draw=draw):
+                self.started.unlink(missing_ok=True)
+                done = self.fleet("play", "JOB=r6-fire", DRAW=draw)
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                for _ in range(200):  # the launcher's stand-in runs beside the script
+                    lines = [line for line in self.started.read_text().splitlines() if line.startswith(launcher)]
+                    if lines:
+                        break
+                    time.sleep(0.01)
+                self.assertEqual(lines, [launcher + "FIRE WATER --levels average --starters 0 1 2 -j 3 --model haiku --effort high --tag r6"])
+
     def test_play_a_job_that_may_not_start(self) -> None:
         tomorrow = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)).strftime("%Y-%m-%d")
         for changes, why in (
@@ -359,6 +377,254 @@ class Batch(Folder):
         self.assertEqual((self.root / "started").read_text().strip(),
                          "nohup uv run agents/players/playthrough.py FIRE WATER --levels average --starters 0 1 2 -j 3 "
                          "--model claude-haiku-5-5 --effort high --tag r6")
+
+# In place of `claude`: a player whose session does to the run's folder what the game's tools would (a new game empties
+# it and copies the ROM; status.json is read, gone on with and written whole). It notes in `players` what it was given.
+PLAYER = """#!{python}
+import json, os, shutil, sys
+from pathlib import Path
+word = lambda option: sys.argv[sys.argv.index(option) + 1]
+server = json.loads(word("--mcp-config"))["mcpServers"]["gba"]
+env, root = server["env"], Path(server["args"][-1]).parents[2]
+run = root / "agents/runs" / env["PLAY_RUN"]
+with open(root / "players", "a") as log:
+    log.write(json.dumps({{"run": run.name, "system": word("--system-prompt"), "travel": env["PLAY_TRAVEL"]}}) + "\\n")
+if not (run / "game.gba").exists():
+    shutil.rmtree(run, ignore_errors=True)
+    run.mkdir(parents=True)
+    shutil.copy(root / "app/pokeemerald.gba", run / "game.gba")
+    (run / "game.sav").write_text("a save")
+    (run / "journal.md").write_text("a note\\n")
+    (run / "battles.csv").write_text("kind,start,end,opponent,outcome,party,foe\\n")
+status = run / "status.json"
+said = json.loads(status.read_text()) if status.exists() else {{"state": "playing", "badges": 0, "trainers": 0,
+                                                               "playtime": 0, "progress_at": 0, "losses": {{}}}}
+said.update(playtime=said["playtime"] + 100, type=run.name.split("-")[0].upper(), state=os.environ.get("PLAYER_ENDS", "playing"))
+status.write_text(json.dumps(said))
+"""
+# The launcher, with its 30-second looks at a running session made short.
+SOON = """import runpy, sys, time
+wait = time.sleep
+time.sleep = lambda seconds: wait(0.02)
+sys.argv = sys.argv[1:]
+sys.path.insert(0, sys.argv[0].rpartition("/")[0])
+runpy.run_path(sys.argv[0], run_name="__main__")
+"""
+FACTS = ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_title", "started", "ended")
+
+
+class Launcher(Folder):
+    """playthrough.py itself, in a made-up checkout, with a stand-in for `claude`: no player is ever started."""
+    MOMENT = r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ"
+
+    def setUp(self) -> None:
+        super().setUp()
+        for script in ("agents/players/playthrough.py", "agents/players/backup.py", "app/data/maps/Route101/scripts.inc"):
+            copy(script, self.root)
+        write(self.root / "app/pokeemerald.gba", "the ROM")
+        write(self.root / ".gitignore", "*.gba\n__pycache__\n")
+        write(self.root / "bin/claude", PLAYER.format(python=sys.executable))
+        (self.root / "bin/claude").chmod(0o755)
+        git(self.root, "init", "-q")
+        self.commit = commit_all(self.root)
+        source = (REPO / "agents/players/playthrough.py").read_text()
+        self.tempers = next(ast.literal_eval(node.value) for node in ast.parse(source).body
+                            if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "TEMPERS")
+        self.types = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "app/data/maps/Route101/scripts.inc").read_text())
+
+    def launch(self, *words: str, **environment: str) -> subprocess.CompletedProcess:
+        # nothing of this machine's environment, and a PATH on which the only `claude` is the stand-in
+        env = {"PATH": f"{self.root / 'bin'}:/usr/bin:/bin", "HOME": str(self.root / "home"),
+               "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1", **environment}
+        self.assertEqual(shutil.which("claude", path=env["PATH"]), str(self.root / "bin/claude"))
+        (self.root / "players").unlink(missing_ok=True)
+        return subprocess.run([sys.executable, "-c", SOON, str(self.root / "agents/players/playthrough.py"), "--levels", "average",
+                               "-j", "1", *words], cwd=self.root, env=env, capture_output=True, text=True, timeout=120)
+
+    def one_game(self, *words: str, sessions: int = 1, **environment: str) -> dict:
+        """The status.json of fire-average-0-r9a after a launch."""
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", str(sessions), *words, **environment)
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        return json.loads((self.root / "agents/runs/fire-average-0-r9a/status.json").read_text())
+
+    def started(self) -> dict[str, tuple[str, str]]:
+        """{run: (temper, way of travel)} of the players the last launch started."""
+        players = self.root / "players"
+        rows = [json.loads(line) for line in players.read_text().splitlines()] if players.exists() else []
+        return {row["run"]: (next(name for name, text in self.tempers.items() if text in row["system"]), row["travel"]) for row in rows}
+
+    def draw(self, change=lambda games: None) -> tuple[str, list[dict]]:
+        out = self.root / "draw.json"
+        subprocess.run([sys.executable, REPO / "agents/orchestrator/draw.py", "r9", "--out", str(out)], check=True, capture_output=True)
+        made = json.loads(out.read_text())
+        change(made["games"])
+        out.write_text(json.dumps(made))
+        return str(out), made["games"]
+
+    def todays(self, tag: str, mixed: bool) -> dict[str, tuple[str, str]]:
+        """The rule as it was before there was a draw, written out: temper and travel from type and starter."""
+        return {f"{kind.lower()}-average-{starter}-{tag}": (list(self.tempers)[(3 * index + starter) % 6],
+                                                            ("explorer", "flyer")[(index + starter) % 2] if mixed else "flyer")
+                for index, kind in enumerate(self.types) for starter in (0, 1, 2)}
+
+    def test_without_a_draw_the_games_are_those_of_before(self) -> None:
+        for tag, environment in (("r9a", {}), ("r9b", {"TRAVEL": "mixed"})):
+            with self.subTest(environment=environment):
+                done = self.launch("ALL", "--tag", tag, "--sessions", "1", **environment)
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                self.assertEqual(self.started(), self.todays(tag, bool(environment)))
+
+    def test_with_a_draw_the_games_have_its_temper_and_travel(self) -> None:
+        file, games = self.draw()
+        done = self.launch("ALL", "--tag", "r9a", "--sessions", "1", "--draw", file, TRAVEL="explorer")  # the draw's word counts
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        drawn = {f"{game['type'].lower()}-average-{game['starter']}-r9a": (game["temper"], game["travel"]) for game in games}
+        self.assertEqual(self.started(), drawn)
+        self.assertNotEqual(drawn, self.todays("r9a", True))
+        said = json.loads((self.root / "agents/runs/fire-average-0-r9a/status.json").read_text())
+        self.assertEqual(said["temper"], drawn["fire-average-0-r9a"][0])
+
+    def test_a_game_the_draw_does_not_name_is_refused(self) -> None:
+        def without(games: list) -> None:
+            games[:] = [game for game in games if (game["type"], game["starter"]) != ("FIRE", 1)]
+
+        def refused(why: str, file: str, *words: str) -> None:
+            done = self.launch("FIRE", "--tag", "r9a", "--draw", file, *words)
+            self.assertEqual(done.returncode, 2, done.stdout + done.stderr)
+            self.assertIn(why, done.stderr)
+            self.assertFalse((self.root / "players").exists())  # not the named games either: nothing starts
+            self.assertFalse((self.root / "agents/runs").exists())
+
+        refused("does not name 1 of the games: FIRE-average-1", self.draw(without)[0])
+        file = self.draw()[0]
+        refused("does not name 3 of the games: FIRE-expert-0", file, "--levels", "expert")  # the draw names average games
+        refused("is there twice, or its temper or way of travel is not one", self.draw(lambda games: games[0].update(temper="patient"))[0])
+        refused("is there twice", self.draw(lambda games: games.append(dict(games[0])))[0])
+        write(self.root / "draw.json", "[1]")
+        refused("cannot be read as a draw", str(self.root / "draw.json"))
+        refused("cannot be read as a draw", str(self.root / "no-such.json"))
+
+    def test_a_started_game_holds_its_facts_and_a_resumed_one_keeps_its_start(self) -> None:
+        folder, saved = self.root / "agents/runs/fire-average-0-r9a", self.root / "agents/saved_runs/fire-average-0-r9a"
+        given = {"SLOT": "3", "SESSION_TITLE": "r9 fire: the 2nd try (a.m.)\nand a second line"}
+        first = self.one_game("--model", "haiku", "--effort", "high", **given)
+        facts = {"commit": self.commit, "rom_sha1": hashlib.sha1(b"the ROM").hexdigest(), "model": "haiku", "effort": "high",
+                 "temper": self.todays("r9a", False)["fire-average-0-r9a"][0], "slot": "3", "session_title": "r9 fire the 2nd try a.m."}
+        self.assertEqual({name: first[name] for name in facts}, facts)
+        self.assertRegex(first["started"], self.MOMENT)
+        self.assertNotIn("ended", first)
+        self.assertEqual(json.loads((saved / "status.json").read_text()), first)
+        time.sleep(1.1)  # the moments are whole seconds
+        # as a launcher killed during the first session leaves it: the facts only beside the sessions' logs
+        write(folder / "status.json", json.dumps({key: value for key, value in first.items() if key not in FACTS}))
+        second = self.one_game("--model", "haiku", "--effort", "high", sessions=2, SLOT="4")  # another slot: the start's stays
+        self.assertEqual(len(self.started()), 1)
+        self.assertEqual({name: second[name] for name in (*facts, "started")}, {**facts, "started": first["started"]})
+        # as a game put back on a new machine from saved_runs/: the facts only in status.json
+        (self.root / "agents/runs/fire-average-0-r9a.sessions/facts").unlink()
+        last = self.one_game("--model", "haiku", "--effort", "high", sessions=3, PLAYER_ENDS="done")
+        self.assertEqual({name: last[name] for name in (*facts, "started", "state")}, {**facts, "started": first["started"], "state": "done"})
+        self.assertRegex(last["ended"], self.MOMENT)
+        self.assertGreater(last["ended"], last["started"])
+        self.assertEqual(json.loads((saved / "status.json").read_text()), last)
+        again = self.one_game("--model", "haiku", "--effort", "high", sessions=9)  # over: nothing is played or changed
+        self.assertEqual((self.started(), again), ({}, last))
+
+    def test_what_changed_or_was_never_known_is_unknown(self) -> None:
+        write(self.root / "app/changed.c", "not committed\n")
+        file, games = self.draw()
+        first = self.one_game("--draw", file)
+        self.assertEqual([first[name] for name in ("commit", "slot", "session_title", "model", "effort")],
+                         ["unknown", "unknown", "unknown", "sonnet", "low"])
+        later = self.one_game("--model", "haiku", sessions=2)  # another model, and no draw: the rule's temper
+        self.assertEqual(later["model"], "unknown")
+        ruled = self.todays("r9a", False)["fire-average-0-r9a"][0]
+        drawn = next(game["temper"] for game in games if (game["type"], game["starter"]) == ("FIRE", 0))
+        self.assertEqual(later["temper"], drawn if drawn == ruled else "unknown")
+        self.assertEqual((later["effort"], later["started"]), ("low", first["started"]))
+        write(self.root / "agents/runs/fire-average-0-r9a/game.gba", "another ROM")  # as move_run.sh does
+        self.assertEqual(self.one_game("--model", "haiku", sessions=3)["rom_sha1"], "unknown")
+
+    def test_a_game_started_before_the_facts_gets_none(self) -> None:
+        folder = self.root / "agents/runs/fire-average-0-r9a"
+        write(folder / "game.gba", "an older ROM")
+        write(folder / "status.json", json.dumps({"state": "playing", "badges": 2, "trainers": 9, "playtime": 50, "progress_at": 0, "losses": {}}))
+        said = self.one_game(PLAYER_ENDS="done", SLOT="1")
+        self.assertEqual((said["state"], sorted(set(said) & set(FACTS))), ("done", []))
+
+    def test_a_game_the_launcher_ends_as_stuck_has_an_end(self) -> None:
+        said = self.one_game(sessions=20)  # no new trainer, level, Badge or place in six sessions
+        self.assertEqual(said["state"], "stuck")
+        self.assertRegex(said["ended"], self.MOMENT)
+        self.assertEqual(json.loads((self.root / "agents/saved_runs/fire-average-0-r9a/status.json").read_text()), said)
+
+    def test_no_path_address_or_id_comes_in_by_the_environment(self) -> None:
+        with mock.patch.object(sys, "path", [str(self.root / "agents/players"), *sys.path]), mock.patch.dict(sys.modules):
+            sys.modules.pop("backup", None)
+            one_line = runpy.run_path(str(self.root / "agents/players/playthrough.py"), run_name="launcher")["one_line"]
+        for value, kept in (("", "unknown"), ("\n", "unknown"), ("/home/someone/work", "unknown"), ("C:\\Users\\x", "unknown"),
+                            ("someone@host", "unknown"), ("session_01AbcdEfgh", "unknown"), ("cse_01AbcdEfgh", "unknown"),
+                            ("run 0f8fad5b-d9cb-469f-a165-70867728950e", "unknown"), ("Zoé's  run\t#2", "Zos run2"),
+                            ("fleet r9_a, slot-3.", "fleet r9_a slot-3."), ("x" * 200, "x" * 80),
+                            ("SESSION_01ABCDEFGH", "unknown"), ("session-01AbcdEfgh", "unknown"), ("CSE-01AbcdEfgh", "unknown"),
+                            ("se$ssion_01AbcdEfgh", "unknown"), ("x " * 37 + "session_01AbcdEfgh", "unknown"),
+                            ("0F8FAD5B-D9CB-469F-A165-70867728950E", "unknown"), ("0f8fad5bd9cb469fa16570867728950e", "unknown"),
+                            ("01AbcdEfghIjklMnopQrstUv", "unknown"), ("agent_01AbcdEfghIjklMnopQrstUv", "unknown"),
+                            ("r9 session 2, 2026-12-30 run 01", "r9 session 2 2026-12-30 run 01")):
+            with self.subTest(value=value):
+                self.assertEqual(one_line(value), kept)
+
+    def test_aggregate_reads_the_facts(self) -> None:
+        spec = importlib.util.spec_from_file_location("aggregate_checked", REPO / "agents/orchestrator/aggregate.py")
+        aggregate = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(aggregate)
+        self.assertEqual(aggregate.PER_GAME, FACTS)
+        write(self.root / "agents/results/rounds/r9/round.json",
+              json.dumps({"round": "r9", "games": {"r9a": ["fire-average-0-r9a"]}, "jobs": []}))
+        for environment, unknown in (({"SLOT": "2", "SESSION_TITLE": "r9 fire"}, []), ({}, ["slot", "session_title"])):
+            with self.subTest(environment=environment):
+                shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                self.one_game(PLAYER_ENDS="done", **environment)
+                made = aggregate.collect("r9", self.root)
+                self.assertEqual((made["complete"], made["comparable"]), ("yes", "yes"))
+                self.assertEqual([fact for fact in FACTS if made["games"][0][fact] == "unknown"], unknown)
+
+
+class BatchDraw(Folder):
+    def test_a_draw_is_a_word_of_the_line_and_passed_on_whole(self) -> None:
+        script = copy("agents/players/batch.sh", self.root)
+        write(self.root / "bin/setsid", f'#!/bin/sh\nprintf "%s\\n" "$@" > "{self.root}/words"\nmv "{self.root}/words" "{self.root}/started"\n')
+        write(self.root / "bin/pgrep", "#!/bin/sh\nexit 1\n")
+        for name in ("setsid", "pgrep"):
+            (self.root / "bin" / name).chmod(0o755)
+        (self.root / "agents/results").mkdir(parents=True)
+        write(self.root / "a draw *.json", "{}")
+        env = {name: value for name, value in os.environ.items() if name not in (*Fleet.NAMES, "DRAW")}
+        env["PATH"] = f"{self.root / 'bin'}:{os.environ['PATH']}"
+        run = lambda *words, **environment: subprocess.run(  # noqa: E731
+            ["sh", script, *words], capture_output=True, text=True, timeout=30, env={**env, **environment})
+        for word, why in (("DRAW=--report", "not a file in DRAW"), ("DRAW=no-such.json", "no such draw"),
+                          ("DRAW=", "takes one word, DRAW=FILE"), ("TYPES=FIRE", "takes one word, DRAW=FILE")):
+            with self.subTest(word=word):
+                done = run(word)
+                self.assertEqual(done.returncode, 2, done.stdout + done.stderr)
+                self.assertIn(why, done.stdout)
+                self.assertFalse((self.root / "started").exists())
+        start = "nohup uv run agents/players/playthrough.py ALL --levels average --starters 0 -j 4".split()
+        rest = "--model haiku --effort high --tag high".split()
+        for given, environment, words in (((), {}, []), (("DRAW=a draw *.json",), {}, ["--draw", "a draw *.json"]),
+                                          ((), {"DRAW": "a draw *.json"}, []), ((), {"DRAW": "no-such.json"}, [])):
+            with self.subTest(given=given, environment=environment):
+                (self.root / "started").unlink(missing_ok=True)
+                done = run(*given, **environment)
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                self.assertEqual("DRAW of the environment is not read" in done.stdout, bool(environment), done.stdout)
+                for _ in range(200):  # the launcher's stand-in runs beside the script
+                    if (self.root / "started").exists():
+                        break
+                    time.sleep(0.01)
+                self.assertEqual((self.root / "started").read_text().splitlines(), [*start, *words, *rest])
+
 
 class LagSurvey(unittest.TestCase):
     def survey(self, name: str) -> int:

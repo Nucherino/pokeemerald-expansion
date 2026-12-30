@@ -23,11 +23,18 @@ AFTER A CRASH, run the same command again. Everything a run needs is in agents/r
   uv run agents/players/playthrough.py FIRE -j 3                                      the nine runs, three at a time
   uv run agents/players/playthrough.py FIRE --model sonnet --effort medium --tag sonnet   another model: runs named fire-average-0-sonnet
   uv run agents/players/playthrough.py --report FIRE                                  the table only
+  uv run agents/players/playthrough.py ALL --levels average --draw FILE               temper and travel from a draw
+                                                  (agents/orchestrator/draw.py); a game the draw does not name is refused
+A game's status.json also holds its facts, under the names agents/orchestrator/aggregate.py reads: commit, rom_sha1,
+model, effort, temper, slot (SLOT), session_title (SESSION_TITLE), started and, once it is done or stuck, ended.
 Results: agents/results/playthrough_runs.csv and playthrough_battles.csv (the second is not in git).
 """
 
 import argparse
 import csv
+import datetime
+import functools
+import hashlib
 import json
 import os
 import re
@@ -50,6 +57,10 @@ LEVELS = ("novice", "average", "expert")
 MENU_TYPES = re.findall(r"dynmultipush Route101_Text_Type\w+, TYPE_(\w+)", (REPO / "app/data/maps/Route101/scripts.inc").read_text())  # the type menu's order
 STOP_AT = float(os.environ.get("STOP_AT", 0))  # seconds since 1970: no session starts after this, the runs keep their saves
 STALL_SECONDS = 20 * 60  # a session whose game clock has not moved for this long is stopped and started again
+UNKNOWN = "unknown"  # a fact of a game that cannot be known
+# What looks like a session's id: session_… or cse_…, a UUID with or without its dashes, or the long bare form 01….
+SESSION_ID = r"(?i)(session|cse)[_-]\w{6}|[0-9a-f]{8}-[0-9a-f]{4}-|[0-9a-f]{32}|01[0-9a-z]{20}"
+DRAWN: dict[tuple[str, str, int], tuple[str, str]] = {}  # --draw: (type, level, starter) -> (temper, way of travel)
 # What a player's `claude` gets over this machine's environment. Its tool calls are waited for: a cloud container cuts
 # them off after 60 seconds, and one that passes on CLAUDE_AUTO_BACKGROUND_TASKS moved a trip to the background at 120,
 # with every later call stuck behind it (631 replies in 52 runs, TLS-038).
@@ -154,16 +165,115 @@ def status(name: str) -> dict:
         return {"state": "new", "playtime": 0, "badges": 0, "trainers": 0, "battles": 0, "losses": {}}
 
 
-def temper(kind: str, starter: int) -> str:
+def temper(kind: str, starter: int, level: str = "average") -> str:
+    if DRAWN:
+        return DRAWN[kind, level, starter][0]
     return list(TEMPERS)[(3 * MENU_TYPES.index(kind) + starter) % len(TEMPERS)]
 
 
-def travel(kind: str, starter: int) -> str:
+def travel(kind: str, starter: int, level: str = "average") -> str:
     """How this game's `go` travels: TRAVEL=flyer (the default: a far trip flies first), explorer (it walks, and meets
     the trainers on the way; it flies only where the walk would meet none) or mixed: half the games each way, by type and
-    starter, so a fleet gives both numbers."""
+    starter, so a fleet gives both numbers. With --draw it is the draw's, whatever TRAVEL says."""
+    if DRAWN:
+        return DRAWN[kind, level, starter][1]
     wanted = os.environ.get("TRAVEL", "flyer")
     return ("explorer", "flyer")[(MENU_TYPES.index(kind) + starter) % 2] if wanted == "mixed" else wanted
+
+
+def read_draw(path: str, games: list[tuple[str, str, int]]) -> dict[tuple[str, str, int], tuple[str, str]]:
+    """The temper and way of travel that a draw (agents/orchestrator/draw.py) names for these games (type, level,
+    starter). ValueError: the file is no draw, or it does not name one of them."""
+    named = {}
+    try:
+        for line in json.loads(Path(path).read_text())["games"]:
+            game = (line["type"], line["level"], line["starter"])
+            if game in named or line["temper"] not in TEMPERS or line["travel"] not in ("explorer", "flyer"):
+                raise ValueError(f"{path}: the line of {game} is there twice, or its temper or way of travel is not one")
+            named[game] = (line["temper"], line["travel"])
+    except (OSError, KeyError, TypeError) as error:
+        raise ValueError(f"{path} cannot be read as a draw: {error!r}") from None
+    missing = [f"{kind}-{level}-{starter}" for kind, level, starter in games if (kind, level, starter) not in named]
+    if missing:
+        raise ValueError(f"{path} does not name {len(missing)} of the games: {', '.join(missing[:6])}")
+    return {game: named[game] for game in games}
+
+
+def utc() -> str:
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def one_line(value: str) -> str:
+    """The environment's word for the slot or the session's title, as a stored and public file may hold it: one line of
+    letters, digits, spaces and . _ - . A value with a slash or an @ (a path, an address), or with what looks like a
+    session's id, is not passed on."""
+    line = (value.splitlines() or [""])[0]
+    if re.search(r"[/\\@]", line):
+        return UNKNOWN
+    kept = " ".join(re.sub(r"[^A-Za-z0-9 ._-]", "", line).split())
+    # looked for in what would be stored: a character taken out can join an id, and the cut to 80 could halve one
+    return UNKNOWN if re.search(SESSION_ID, kept) else kept[:80] or UNKNOWN
+
+
+@functools.cache
+def checkout_commit() -> str:
+    """The commit this checkout was on when the launcher first asked (a fleet's keeper commits while games run).
+    Unknown when the folders a game is made of and played with hold anything that is not committed."""
+    git = lambda *words: subprocess.run(["git", "-C", str(REPO), *words], capture_output=True, text=True)  # noqa: E731
+    try:
+        head = git("rev-parse", "HEAD")
+        changed = git("status", "--porcelain", "--untracked-files=normal", "--", "app", "agents/mcp", "agents/players", "agents/sim")
+    except OSError:
+        return UNKNOWN
+    return UNKNOWN if head.returncode or changed.returncode or changed.stdout.strip() else head.stdout.strip()
+
+
+def facts_file(name: str) -> Path:
+    """Beside the sessions' logs: the player's first `start` empties the run's own folder. (Not *.json: those are logs.)"""
+    return RUNS / f"{name}.sessions" / "facts"
+
+
+def same_fact(facts: dict, key: str, value: str) -> None:
+    if facts.setdefault(key, value) != value:
+        facts[key] = UNKNOWN  # the game has had two
+
+
+def facts_before(name: str, model: str, effort: str, temper_name: str) -> dict | None:
+    """The game's facts as a session begins. None: the game started before facts were written, and none is made up."""
+    if not (RUNS / name / "game.gba").exists():  # a new game
+        facts = {"commit": checkout_commit(), "started": utc(), "slot": one_line(os.environ.get("SLOT", "")),
+                 "session_title": one_line(os.environ.get("SESSION_TITLE", ""))}
+    else:
+        try:
+            facts = json.loads(facts_file(name).read_text())
+        except (OSError, ValueError):  # a game put back from saved_runs/ has them in its status.json only
+            said = status(name)
+            if "started" not in said:
+                return None
+            facts = {key: said[key] for key in ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_title", "started") if key in said}
+    facts.pop("ended", None)  # it is being played
+    for key, value in (("model", model), ("effort", effort), ("temper", temper_name)):
+        same_fact(facts, key, value)
+    return facts
+
+
+def write_facts(name: str, facts: dict) -> None:
+    """Into the file beside the sessions' logs and into the run's status.json. Only between sessions: during one the
+    game's tools hold status.json, and they keep what they found in it."""
+    rom = RUNS / name / "game.gba"
+    if rom.exists():  # the game's own copy of the ROM
+        same_fact(facts, "rom_sha1", hashlib.sha1(rom.read_bytes()).hexdigest())
+    facts_file(name).parent.mkdir(parents=True, exist_ok=True)
+    facts_file(name).write_text(json.dumps(facts))
+    path = RUNS / name / "status.json"
+    try:
+        said = json.loads(path.read_text())
+    except (OSError, ValueError):  # not there before the player's first `start`, or cut short: after a session
+        return
+    said.pop("ended", None)
+    temporary = path.with_name("status.json.launcher")
+    temporary.write_text(json.dumps({**said, **facts}))
+    temporary.replace(path)
 
 
 def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int, effort: str = "low", plain: bool = False) -> None:
@@ -171,12 +281,12 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
     HOME.mkdir(parents=True, exist_ok=True)
     folder = RUNS / name
     fresh = not (folder / "game.gba").exists()
-    system = RULES.format(persona=PERSONAS[level], temper=TEMPERS[temper(kind, starter)], **(PLAIN if plain else HUMAN))
+    system = RULES.format(persona=PERSONAS[level], temper=TEMPERS[temper(kind, starter, level)], **(PLAIN if plain else HUMAN))
     journal = (folder / "journal.md").read_text().splitlines() if (folder / "journal.md").exists() else []
     prompt = (BEGIN if fresh else RESUME).format(name=name, type=kind, notes="\n".join(line[:300] for line in journal[-12:]) or "(none yet)")
     server = {"mcpServers": {"gba": {"command": "uv", "args": ["run", "--quiet", str(REPO / "agents" / "mcp" / "mcp_server.py")],
                                       "env": {"DISPLAY": os.environ.get("DISPLAY", ":0"), "PLAY_UNTIL_BADGES": str(until), "PLAY_RUN": name,
-                                              "PLAY_TYPE_INDEX": str(MENU_TYPES.index(kind)), "PLAY_STARTER": str(starter), "PLAY_TRAVEL": travel(kind, starter),
+                                              "PLAY_TYPE_INDEX": str(MENU_TYPES.index(kind)), "PLAY_STARTER": str(starter), "PLAY_TRAVEL": travel(kind, starter, level),
                                               **({} if plain else {"PLAY_PICTURES": "1", "PLAY_HINTS": "ask"}),
                                               "PLAY_STUCK_MINUTES": "120"}}}}
     allowed = PLAY + ([] if plain else ["hint"])
@@ -225,7 +335,14 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
         before = status(name)["playtime"]
         number += 1
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
+        facts = facts_before(name, model, effort, temper(kind, starter, level))
+        if facts:
+            write_facts(name, facts)
         session(name, kind, level, starter, model, until, number, budget, turns, effort, plain)
+        if facts:
+            if status(name)["state"] in ("done", "stuck"):
+                facts["ended"] = utc()
+            write_facts(name, facts)
         if (RUNS / name / "status.json").exists():
             backup.save(name)  # saved_runs/ is in git: commit it now and then, a cloud machine can go at any time
         if status(name).get("type", kind) not in (kind, "?", "NONE"):  # the agent picked another type at the start (NONE: not yet): begin again
@@ -244,6 +361,9 @@ def play(name: str, kind: str, level: str, starter: int, model: str, until: int,
         progress = now.get("progress_at")
         if idle >= 6 and now["state"] == "playing":
             (RUNS / name / "status.json").write_text(json.dumps({**now, "state": "stuck", "why": "six sessions without a new trainer, level, Badge or place"}))
+            if facts:
+                write_facts(name, {**facts, "ended": utc()})
+                backup.save(name)
     now = status(name)
     print(f"{time.strftime('%H:%M')} {name}: {now['state']}" + (f" ({now.get('why')})" if now.get("why") else "") +
           ("" if now["state"] in ("done", "stuck", "parked") else ", stopped by the launcher: run the command again to go on"), flush=True)
@@ -442,11 +562,18 @@ def main() -> None:
     parser.add_argument("--tag", default="", help="added to the runs' names, so the same type and starter can be played twice (letters and digits)")
     parser.add_argument("--plain", action="store_true", help="the old way: no pictures, the story's hints in every `state`, no reviews")
     parser.add_argument("--report", action="store_true", help="only print the table and write the CSVs")
+    parser.add_argument("--draw", help="a draw as agents/orchestrator/draw.py writes it: each game's temper and way of travel")
     args = parser.parse_args()
     kinds = MENU_TYPES if [t.upper() for t in args.types] == ["ALL"] else [t.upper() for t in args.types]
     if not args.report:
         if not kinds:
             parser.error("name a type")
+        if args.draw:  # before any player starts
+            try:
+                DRAWN.update(read_draw(args.draw, [(kind, level, starter) for level in args.levels for starter in args.starters for kind in kinds]))
+            except ValueError as why:
+                parser.error(f"--draw: {why}")
+        checkout_commit()  # asked once, before the games run
         # One pool over every type, so -j runs are always going (50 runs: 17 types x 3 starters, -j 16).
         jobs = [(f"{kind.lower()}-{level}-{starter}" + (f"-{args.tag}" if args.tag else ""), kind, level, starter, args.model, args.until, args.sessions, args.budget, args.turns, args.effort, args.plain)
                 for level in args.levels for starter in args.starters for kind in kinds]

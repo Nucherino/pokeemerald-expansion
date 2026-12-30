@@ -2,9 +2,9 @@
 """Who plays what in a fleet of 54 games: python3 agents/orchestrator/draw.py ROUND [--seed TEXT] [--out FILE]
                                          python3 agents/orchestrator/draw.py --check FILE
 
-A fleet is every type with every starter: 18 x 3 games. Today a game's temper follows from its type and its starter
-(playthrough.py), so a starter only ever meets two tempers; every game travels as a flyer unless the round is started
-with TRAVEL=mixed, and then travel follows from type and starter too, so a temper meets only one way of travel.
+A fleet is every type with every starter: 18 x 3 games. Without a draw a game's temper follows from its type and its
+starter (playthrough.py), so a starter only ever meets two tempers; every game travels as a flyer unless the round is
+started with TRAVEL=mixed, and then travel follows from type and starter too, so a temper meets only one way of travel.
 This draws them instead, balanced, from a seed:
 
 - each of the six tempers nine times;
@@ -19,8 +19,9 @@ makes a type's tempers differ from the round before; over many rounds no type ke
 It prints the draw, or writes it to FILE. --check reads a draw back and says what is not balanced in it (exit code 1).
 Every game is of the `average` skill level: other levels are the owner's decision and nothing here draws them.
 
-The launcher does not read a draw yet: playthrough.py still takes temper and travel from type and starter. This script
-starts nothing and costs nothing.
+The launcher reads a draw with `playthrough.py --draw FILE` (`batch.sh DRAW=FILE`): each game then has the temper and
+way of travel of its line, and a game the draw does not name is refused. An authorized job (`fleet.sh play`) names no
+draw. This script starts nothing and costs nothing.
 """
 import argparse
 import hashlib

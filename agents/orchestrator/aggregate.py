@@ -33,7 +33,8 @@ that has that record as it is here. So what a try that did not end as done left 
 stand in for a later try's files, also when the tries are collected by separate commands.
 
 A game's own facts (commit, ROM, model, effort, temper, slot, session, start, end) are read from its status.json
-when it holds them under those names. No launcher writes them yet, so for every game so far they are unknown.
+when it holds them under those names. playthrough.py writes them for games started from now on; for a game started
+before they are unknown.
 """
 import argparse
 import csv
@@ -49,7 +50,7 @@ ROUNDS = "agents/results/rounds"
 TYPES = ("NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK FAIRY").split()
 NEEDED = ("status.json", "game.sav", "journal.md", "battles.csv")  # without these a game's folder is not a game
 ALSO = ("interview.md", "bugs.md", "hints.md", "stops.log")
-PER_GAME = ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_title", "started", "ended")  # what a launcher must write, and none did until now
+PER_GAME = ("commit", "rom_sha1", "model", "effort", "temper", "slot", "session_title", "started", "ended")  # the facts playthrough.py writes into a game's status.json
 FROM_REPORT = ("play_hours", "sessions", "calls", "ktokens", "dollars", "bugs", "hints", "trainer_losses")
 WRITES = ("--out", "--summary")  # the options of a job's command that name a file it writes, as in scheduler.py
 UNKNOWN = "unknown"

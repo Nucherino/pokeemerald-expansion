@@ -5,8 +5,8 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 
 | Script | What |
 |---|---|
-| `playthrough.py` | the launcher: starts a type's games, resumes them after a crash, collects reports (`--report`) |
-| `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet |
+| `playthrough.py` | the launcher: starts a type's games, resumes them after a crash, collects reports (`--report`); `--draw FILE` takes each game's temper and way of travel from a draw |
+| `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet (`batch.sh DRAW=FILE` is `--draw`) |
 | `interview.py` | a third party that asks the running players about bosses, party and fun, about a fight only if the running session played it (checked by `tests/play/check_play.py`, check_interview; `INTERVIEW=1` with `fleet.sh play`; `--once`: one round); answers in the run's `interview.md`, cost in `../results/interview_cost.csv` |
 | `fleet_machine.md` | the brief of the cloud session that looks after one machine of a fleet |
 | `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `prune` drops the pictures and talk of runs whose round has been read |
@@ -20,4 +20,17 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 | `watch_usage.sh` | not in use: it only watches a tmux session named `agents`, which no script here starts, so it ends at once. The launcher makes games wait by itself (`HOLD_FIVE`, `HOLD_WEEK` in `playthrough.py`) |
 
 How a player is briefed (what it sees, its temper, how it reports) is in `playthrough.py`, `RULES` and `TEMPERS`.
+
+**A draw** (`python3 agents/orchestrator/draw.py ROUND --out FILE`) names every game's temper and way of travel; a game
+it does not name (another type, starter or level) is refused before any player starts. Without one they follow from type
+and starter, and `TRAVEL`. A game resumed without its draw is played by that rule again, and its temper is then `unknown`.
+`batch.sh` takes a draw as a word of its line (`agents/players/batch.sh DRAW=FILE`) and never from the environment.
+
+**A game's facts** are in its `status.json`, for games started from now on: `commit` (the checkout's at its start;
+`unknown` with uncommitted changes in the game or the tools), `rom_sha1` (of the game's own copy), `model`, `effort`,
+`temper`, `slot` and `session_title` (`SLOT`, `SESSION_TITLE`: one line of letters, digits, spaces and `. _ -`; a value
+with a slash or an `@`, or with what looks like a session's id, is `unknown`), `started` and, once it is done or stuck,
+`ended` (UTC). A resumed game keeps its `started`; a model, effort, temper or ROM that changed since becomes `unknown`.
+They reach `status.json` when the first session ends.
+
 Commands: `docs/WORKFLOWS.md`, "Players".

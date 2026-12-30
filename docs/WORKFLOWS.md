@@ -433,8 +433,9 @@ Round 4 (`r4`) is described there after the fact: 126 of 126 games with their fi
 pictures; no game recorded its commit, ROM, model, effort, temper, machine, start or end, so each is `unknown` and
 the round is not shown comparable. Round 5's games are in no branch and have no folder. The manifest reads those
 facts from a game's `status.json` when it holds them under those names (`commit`, `rom_sha1`, `model`, `effort`,
-`temper`, `slot`, `session_title`, `started`, `ended`); no launcher writes them yet, so until one does a new
-round's manifest has the same gaps.
+`temper`, `slot`, `session_title`, `started`, `ended`). `playthrough.py` writes them for every game started
+from now on (`agents/players/README.md`, "A game's facts"); a game started before has none, and a fact that could
+not be known is `unknown`. No game has been started since, so no stored game holds them yet (Dec 30).
 
 **The interview answers.** `python3 agents/orchestrator/digest.py ROUND` counts the answers stored with the round's
 games and writes `interviews.json` beside the manifest: how many by Badge, by type and by theme, and how many of
@@ -445,14 +446,17 @@ fight looked say the player did not see it (a session remembers only itself; the
 a few such phrases, so it is a floor). Twelve questions with a scale are written
 down as a proposal in `agents/config/questions.proposed.yaml`; no script reads it and no player has been asked.
 
-**Who plays what in a fleet.** Today a game's temper follows from its type and starter, so a starter meets only
+**Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets only
 two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and then
 travel follows from type and starter too, so a temper meets only one way of travel. `python3 agents/orchestrator/draw.py
 ROUND` draws them instead for the 54 games of a fleet, from a seed (the round's name): each temper nine times, each
 starter with each temper three times, each type with three different tempers, travel 27 and 27 with four and five
 inside every temper. The same seed gives the same draw anywhere; `… --check FILE` says what is not balanced in a
-draw. Every game is of the `average` level. **The launcher does not read a draw yet**: until `playthrough.py` does,
-a draw is a plan on paper.
+draw. Every game is of the `average` level. `playthrough.py --draw FILE` (also `agents/players/batch.sh DRAW=FILE`,
+the draw as a word of the line) gives each game the temper and way of travel of its line, and refuses, before any
+player starts, a game the draw does not name (another type, starter or level). A `DRAW` in the environment is not
+read. The play line of an authorized job (`fleet.sh play`) names no draw: how such a job names one is the owner's
+decision and is not built. No game has been played from a draw yet (Dec 30).
 
 ## The seat probe
 
