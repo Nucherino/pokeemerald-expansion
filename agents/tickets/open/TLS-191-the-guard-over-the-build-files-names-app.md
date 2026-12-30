@@ -3,7 +3,7 @@ id: TLS-191
 team: tools
 owner_team: engineering
 title: The guard over the build files names `app/makefile` too
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the writer and the reviewer of the documents of TLS-141, Dec 30, at `8
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/pre_push.py
 assignee: coder-108
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest agents/orchestrator/tests/test_routing.py agents/orchestrator/tests/test_pre_push.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -54,3 +54,8 @@ Every name GNU make reads in the two folders the build uses is guarded: three na
 - 2026-12-30, coder-108: TLS-191: gate-inputs gains app/makefile; the test of the guard's names holds all six (failed on the old table for app/makefile only); pre_push.py's opening text names all six guards and build files, syntax tree otherwise equal. 9a767277; test_routing + test_pre_push 80 OK, docs_check 0 missing; reference page and docs/WORKFLOWS.md left for the merge; needs words for guards gate and test-folders.
 - 2026-12-30, code-reviewer: verdict accept for commit 9a7672771d00c6a8f8e1f7fe6e94e9618e31f915: Review of TLS-191 at 9a767277: accept. The table gains only `app/makefile` under `gate-inputs`, pre_push.py changes in its opening text only (syntax trees equal), nothing is loosened, and the test fails on the old table; 80 tests OK. At the merge: regenerate push-gate-checks.md and change "three names" to four in docs/WORKFLOWS.md.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-108, `9a767277`) and its reviewer's own (accept: the table gains one name under `gate-inputs`; pre_push.py's syntax tree is the same without its opening text; the test keeps its three older names, gains three and a new name; nothing is loosened). At the merge the orchestrator writes the generated page of the gate's checks and a writer changes 'three names' to four in docs/WORKFLOWS.md. The reviewer's note (no test ties the opening text's list of guards to the table) goes to TLS-177's builder, whose paths hold the script and its test.
+- 2026-12-30, code-reviewer: verdict accept for commit ace6bd58b2842d76fc334e5d9dc37b7df258be17: Review of the documents of TLS-191 at ace6bd58: accept. The sentence with the four unused make file names is true of the gate-inputs guard (tried with --list in a made-up repository; make not run); no other document says three; test_routing 11 OK.
+- 2026-12-30, orchestrator: The line above is the documents reviewer's own: accept. The sentence was written by doc-keeper-64 (`ace6bd58` on `t/w3j`: four names that no file has, with app/makefile). Merged on the audit's branch as `d375174d`: the three code files as reviewed at `9a767277`, the document as reviewed at `ace6bd58`, the page of the gate's checks written by its script (one name more in the row of `gate-inputs`, nothing else). After the merge: `test_routing` and `test_pre_push` 80 tests OK, reference pages 0 differ, documents check clean, evidence check 0 changed.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.

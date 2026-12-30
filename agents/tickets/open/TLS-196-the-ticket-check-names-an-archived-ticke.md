@@ -3,7 +3,7 @@ id: TLS-196
 team: tools
 owner_team: engineering
 title: The ticket check names an archived ticket it cannot read, and goes on
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-138, Dec 30, at `0f5d5bf5`, in a made-up tickets folder: one
 depends_on: -
 paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, agents/tickets/README.md
 assignee: coder-110
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets; python3 agents/tickets/ticket.py check
 tokens: 0
 ---
@@ -55,3 +55,8 @@ the other faults and the count line.
 - 2026-12-30, coder-110: built: `check` names an unreadable archived ticket (not UTF-8, or a folder) and goes on to the other faults and the count; 2 new tests fail on the old script, test_tickets 59 OK, check 391 tickets 0 faults, reference and docs checks clean; open: a migrated unreadable ticket also gets the "its file is gone" line, and a non-UTF-8 migration.tsv still ends the run.
 - 2026-12-30, code-reviewer: verdict accept for commit 263c3cabd4442579cba4cbffe7de1f81b68a08d1: Review of TLS-196 at 263c3cab: accept. Both new tests fail on the 30b7026a script and pass with the change; in made-up folders the check refuses everything it refused before and names more (the word for check-scripts); 59 tests OK, 391 tickets 0 faults. Notes only: a FIFO named like a ticket hangs the check as before; an unreadable ticket that others depend on adds a 'not a ticket' line.
 - 2026-12-30, orchestrator: The two lines above are the builder's (coder-110, `263c3cab`) and its reviewer's own (accept: the skip happens only for a file that the first read has already made a fault; narrowing the exception either way fails one of the two new tests; three unreadable archived files at once are all named). Decided on the notes: a migrated ticket that cannot be read keeps its second line ('its file is gone'), and an unreadable ticket that another depends on keeps the line 'is not a ticket': both are true faults of the folder and removing a fault line is not this ticket's; a `migration.tsv` that is not UTF-8 and a pipe named like a ticket still end or hang the check as before: both go to TLS-179's builder, whose paths hold the script.
+- 2026-12-30, code-reviewer: verdict accept for commit ace6bd58b2842d76fc334e5d9dc37b7df258be17: Review of the documents of TLS-196 at ace6bd58: accept. No document commit is needed: agents/tickets/README.md matches what check does with a non-UTF-8 ticket and a folder named like one (tried in a made-up folder), and no searched document says otherwise; test_tickets 59 OK.
+- 2026-12-30, orchestrator: The line above is the documents reviewer's own: accept; the writer (doc-keeper-64) and the reviewer each searched the documents and found no sentence outside the tool's README that became untrue, so there is no documents commit. Merged on the audit's branch as `8160b738`: the three files as reviewed at `263c3cab`. After the merge: `test_tickets` 59 tests OK, `ticket.py check` 391 tickets and 0 faults, reference pages 0 differ, documents check clean.
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, orchestrator: testing to review.
