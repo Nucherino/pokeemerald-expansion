@@ -147,7 +147,7 @@ guards:
     paths: [agents/orchestrator/pre_push.py, agents/orchestrator/conf.py, agents/orchestrator/locks.py, ".githooks/**", agents/config/test-routing.yaml]
     why: "the gate, its hook and this table: they say what a push is asked"
   - name: gate-inputs
-    paths: [GNUmakefile, makefile, Makefile, app/GNUmakefile, app/Makefile, agents/config/resources.yaml]
+    paths: [GNUmakefile, makefile, Makefile, app/GNUmakefile, app/makefile, app/Makefile, agents/config/resources.yaml]
     why: "what the gate and the build run from: the locks of each kind of job, and the Makefiles behind build and unit-tests"
   - name: approvals
     paths:

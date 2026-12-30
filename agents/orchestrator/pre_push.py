@@ -29,9 +29,12 @@ with a reason, naming exactly the files of that guard the push changes. The guar
 pushed one both count, so a push cannot drop a guard for itself. When the change's start is not known, every guarded
 file the commit holds counts as changed.
 
-Guarded: the gate's files, hook and table; the files the gate and the build run from (the two Makefiles,
-resources.yaml); and, of the pushed table, every script, module and test folder of this repository that a check's
-command names, or the table is not whole: as a path, a folder with or without the slash, `-m module`,
+Guarded, by the table's guards: `gate`, the gate's files, hook and table; `gate-inputs`, what the gate and the
+build run from (GNUmakefile, makefile, Makefile, app/GNUmakefile, app/makefile, app/Makefile and
+agents/config/resources.yaml); `approvals`, what decides whether a job that costs money may start; `check-scripts`,
+the scripts the checks run; `test-folders`, the tests that three checks discover; `unit-tests`, the tests inside the game
+(tests/unit/). Of the pushed table, every script, module and test folder of this repository that a check's command
+names has to be in a guard, or the table is not whole: as a path, a folder with or without the slash, `-m module`,
 `--option=path` or `NAME=path`, a value written onto a one-letter option, a dotted name given to unittest. A guard's
 name is small letters, digits and hyphens, a letter first. Not guarded: what a guarded file imports, reads or runs,
 apart from the files named above (the .mk files the Makefiles include, a module put beside a script), and what a

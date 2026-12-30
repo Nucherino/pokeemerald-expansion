@@ -273,8 +273,8 @@ class Routing(unittest.TestCase):
     def test_the_spending_approval_needs_the_word_of_both_guards_that_name_it(self) -> None:
         self.assertEqual(guards("agents/config/resources.yaml"), {"approvals", "gate-inputs"})
 
-    def test_a_makefile_that_gnu_make_reads_first_is_a_gate_input(self) -> None:  # none of the three exists today
-        for path in ("GNUmakefile", "makefile", "app/GNUmakefile"):
+    def test_every_name_gnu_make_reads_in_the_two_folders_is_a_gate_input(self) -> None:  # of the six, only the two named Makefile exist today
+        for path in ("GNUmakefile", "makefile", "Makefile", "app/GNUmakefile", "app/makefile", "app/Makefile"):
             with self.subTest(path=path):
                 self.assertIn("gate-inputs", guards(path))
 

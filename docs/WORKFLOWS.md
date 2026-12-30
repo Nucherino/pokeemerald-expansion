@@ -200,11 +200,12 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   command, its kind, its pass or fail lines) needs a second party's `--skip` for that commit. A branch that has
   no table yet gets every check;
 - these files are guarded (`guards` in the routing file): the gate's own files with the hook and that table;
-  `Makefile`, `app/Makefile`, `agents/config/resources.yaml` and three names that no file has and that GNU make
-  would read before `Makefile` (GNUmakefile, makefile, app/GNUmakefile); what decides whether a job that costs
-  money may start (guard `approvals`: `job_auth.py`, `scheduler.py`, `run_job.py` and `authorized_jobs.json` in
-  `agents/orchestrator/`, `agents/config/resources.yaml`, `.claude/settings.json` and `agents/players/fleet.sh`);
-  the script each check's command names, the folders the three `unittest discover` checks read, and `tests/unit/`.
+  `Makefile`, `app/Makefile`, `agents/config/resources.yaml` and four names that no file has and that GNU make
+  would read before `Makefile` (GNUmakefile, makefile, app/GNUmakefile, app/makefile); what decides whether a job
+  that costs money may start (guard `approvals`: `job_auth.py`, `scheduler.py`, `run_job.py` and
+  `authorized_jobs.json` in `agents/orchestrator/`, `agents/config/resources.yaml`, `.claude/settings.json` and
+  `agents/players/fleet.sh`); the script each check's command names, the folders the three `unittest discover`
+  checks read, and `tests/unit/`.
   The pushed table is not whole when a check's command names a script, module or test folder of this repository
   without a guard, also with `-m`, as `--option=path` or as a folder without a slash. Not guarded: what a guarded
   file imports, reads or runs, apart from the files named here (the `.mk` files the Makefiles include, a module put
