@@ -230,34 +230,37 @@ record, and none changed what was merged.
 - C: nothing more; the ledger lists each slip.
 
 **26. Tickets the orchestrator approved itself.** Your answer O22 was read as the 23 tickets that stood approved
-(the question said 22). Twenty-three more were approved outside the set you saw for O27, as tool or document fixes
+(the question said 22). Twenty-five more were approved outside the set you saw for O27, as tool or document fixes
 under `CLAUDE.md` ("you build without asking"); each came out of a review, a QA look or a landing and adds no rule
-to a push. By 10:06 UTC: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023. At 10:38: DOC-026 (a gap QA found in the
-list of pages a change touches). At 11:08: TLS-183 (edges of the evidence check that two reviewers left open).
-Between 11:30 and 11:43: TLS-186 (a job's record names the commit whose files its command read), DOC-027 (the
-reviewer's role file names the verdict words the ticket tool takes), TLS-187 (the workflow test's two readers
-still differ on two shapes), DOC-028 (three sentences about the settings check that are not exact), TLS-188 (two
-places the settings check does not look) and TLS-189 (a reference page names a guarded file that is not there). At
-12:33: TLS-190 (the queue gives no slot to a players or simulator job whose commit `dev` does not hold; before it
-only the machine refused, after its session was paid for) and DOC-029 (one sentence of the reviewer's role file). At
-12:45: TLS-191 (the guard over the build files misses one spelling, `app/makefile`). By 13:09: TLS-192 (the
-evidence check's opening text says more than its code does), TLS-194 (four edges of the queue's script with
-entries written by hand) and DOC-030 (the check machine's brief and the landing's steps, after the first run on
-real machines). At 13:48, from QA of nine merged tickets: TLS-195 (the evidence check ends in a traceback for a
-stored file it may not read; two guides name the wrong line), TLS-196 (the ticket check does not name an archived
-ticket it cannot read), TLS-197 (the interviewers' cost rows record local time) and DOC-031 (two inexact
-sentences). Where they stand at 14:36: fourteen are built and closed (DOC-023, TLS-182, DOC-027, DOC-028, TLS-189,
-TLS-183, DOC-029, TLS-178, TLS-187, TLS-192, TLS-186, TLS-190, TLS-191, TLS-196); one is accepted by its reviewers
-and its documents are being written (TLS-188); one is with a builder (TLS-179); the other seven wait their turn.
-Five more follow-ups were filed and are NOT approved, because each changes a rule: TLS-184 (a tracked Python file
-named like a standard module becomes a fault of the settings check), TLS-185 (a change to one of the three scripts
-that start players needs a second party's word), TLS-193 (three more ways past the settings check become faults: a
-linked `.claude` folder, hooks in a role file's head, a key written another way), TLS-198 (point 31) and TLS-199
-(a change to a make file that the build includes or runs in another folder needs a second party's word, as
-`app/Makefile` does; filed at 14:36 from QA of TLS-191). All but TLS-198 wait for this answer.
-- A (usual practice): you confirm or strike each of the twenty-three by name, and say yes or no to TLS-184,
+to a push. By 10:06 UTC: TLS-177, TLS-178, TLS-179, TLS-182, DOC-023. At 10:38: DOC-026 (a gap QA found in the list
+of pages a change touches). At 11:08: TLS-183 (edges of the evidence check that two reviewers left open). Between
+11:30 and 11:43: TLS-186 (a job's record names the commit whose files its command read), DOC-027 (the reviewer's
+role file names the verdict words the ticket tool takes), TLS-187 (the workflow test's two readers still differ on
+two shapes), DOC-028 (three sentences about the settings check that are not exact), TLS-188 (two places the
+settings check does not look) and TLS-189 (a reference page names a guarded file that is not there). At 12:33:
+TLS-190 (the queue gives no slot to a players or simulator job whose commit `dev` does not hold; before it only the
+machine refused, after its session was paid for) and DOC-029 (one sentence of the reviewer's role file). At 12:45:
+TLS-191 (the guard over the build files misses one spelling, `app/makefile`). By 13:09: TLS-192 (the evidence
+check's opening text says more than its code does), TLS-194 (four edges of the queue's script with entries written
+by hand) and DOC-030 (the check machine's brief and the landing's steps, after the first run on real machines). At
+13:48, from QA of nine merged tickets: TLS-195 (the evidence check ends in a traceback for a stored file it may not
+read; two guides name the wrong line), TLS-196 (the ticket check does not name an archived ticket it cannot read),
+TLS-197 (the interviewers' cost rows record local time) and DOC-031 (two inexact sentences). At 14:50, from the
+push gate's own run for the third landing: TLS-200 (one test of the locks did not know a setting that TLS-186 had
+added; the gate stopped the landing on it, point 33). At 15:05, from that ticket's review: TLS-201 (the page of the
+queue shows neither of two settings of a kind of job). Where they stand at 15:29: seventeen are built and closed
+(DOC-023, TLS-182, DOC-027, DOC-028, TLS-189, TLS-183, DOC-029, TLS-178, TLS-187, TLS-192, TLS-186, TLS-190,
+TLS-191, TLS-196, TLS-188, TLS-179, TLS-200); TLS-201 is built and accepted by its reviewer; the other seven wait
+their turn (TLS-177, DOC-026, TLS-194, DOC-030, TLS-195, TLS-197, DOC-031). Five more follow-ups were filed and are
+NOT approved, because each changes a rule: TLS-184 (a tracked Python file named like a standard module becomes a
+fault of the settings check), TLS-185 (a change to one of the three scripts that start players needs a second
+party's word), TLS-193 (three more ways past the settings check become faults: a linked `.claude` folder, hooks in
+a role file's head, a key written another way), TLS-198 (point 31) and TLS-199 (a change to a make file that the
+build includes or runs in another folder needs a second party's word, as `app/Makefile` does; filed at 14:36 from
+QA of TLS-191). All but TLS-198 wait for this answer.
+- A (usual practice): you confirm or strike each of the twenty-five by name, and say yes or no to TLS-184,
   TLS-185, TLS-193 and TLS-199.
-- B (best fit): you confirm the twenty-three together; from now on a follow-up found in review is filed as
+- B (best fit): you confirm the twenty-five together; from now on a follow-up found in review is filed as
   approved only when it changes no rule; TLS-184, TLS-185, TLS-193 and TLS-199 are built on your yes to each.
 - C: all go back to proposed; what is built of them is taken out again.
 
@@ -296,6 +299,19 @@ made the gate ask for less, so it is put before you. A is heavily recommended.
 - B: the lighter set stays for the board and the closed list only; a ticket's own file asks for all five again.
 - C: the table goes back: every change under the tickets' folder asks for all five (about two minutes more for
   each push of records).
+
+**33. A check failed at a landing, and why nobody saw it sooner.** The third landing's first candidate failed one
+of the gate's 19 checks (14:48 UTC): one test of the orchestrator's own folder held a list that an earlier ticket
+(TLS-186) had made out of date. Nothing was pushed. The test was corrected first, as a ticket of its own with a
+builder, a reviewer and QA (TLS-200), and the landing was cut again. The cause is in how the audit ran: each
+agent ran the test files of its own change, and QA was told not to run the whole folder beside the machine's
+other work, so four batches were merged between two landings without one run of it. Since 15:05 UTC the
+orchestrator runs the whole folder once after each batch's merges, before QA (a script, about six minutes, no
+tokens).
+- A (usual practice): the whole folder, and every quick check of the gate, after EVERY merge and before the next
+  one: about six minutes a ticket, longer while other work uses the machine.
+- B (best fit): as now: once after each batch's merges, before QA; the gate at the landing stays the last line.
+- C: as before: the gate alone, at each landing; a failure then costs a landing's cut, about half an hour.
 
 ## 5. Comes at the end, in the product's own prompt
 

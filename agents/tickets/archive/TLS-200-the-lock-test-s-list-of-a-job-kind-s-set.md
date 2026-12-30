@@ -3,7 +3,7 @@ id: TLS-200
 team: tools
 owner_team: engineering
 title: The lock test's list of a job kind's settings knows `reads`
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -49,6 +49,7 @@ else of the test, and no other file, changes.
   a test that fails only under load is named and shown to pass alone.
 
 ## Decided
+2026-12-30: complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)
 
 
 ## Log
@@ -63,3 +64,6 @@ else of the test, and no other file, changes.
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: The whole folder of the orchestrator's tests on the merged state, run by the orchestrator in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0. That is this ticket's third point of 'Accepted when'; no test failed, so none had to be shown to pass alone. For comparison, the same command on the integration branch of TLS-149, TLS-146 and TLS-188 WITHOUT this correction (`1687a255`, 14:53 to 14:59 UTC): 'Ran 617 tests in 360.410s', 'FAILED (failures=1)', the one failure this test. From now on the orchestrator runs the whole folder once on the merged state after each batch's merges, before QA: a builder, a reviewer and QA each run a change's own test files, and a test in a file outside a ticket's paths is otherwise seen first by the gate.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit e496477dc445aba5fa49cad9ea069f320ff6315a: QA of TLS-200 at 2fdafba3: ready; the old test fails on the reads list difference, the new one passes and still fails on an extra setting, another word, a second or missing reads kind; no other expectation changed; whole folder 626 OK.
+- 2026-12-30, orchestrator: The line above is QA's own (batch G, a checkout of its own at `e496477d`). It ran the old test and the new one on copies of today's settings and of altered ones, and the whole folder once: 626 tests pass. This ticket put right the one red check of the audit's landings (`orchestrator-tests` at the third landing's first candidate, `6cb9ff45`); the failed record is kept beside the others.
+- 2026-12-30, the orchestrator: review to complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)

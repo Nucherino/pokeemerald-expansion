@@ -2,16 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-200](open/TLS-200-the-lock-test-s-list-of-a-job-kind-s-set.md) | tools | engineering | The lock test's list of a job kind's settings knows `reads` | high | 1 | small |  | coder-122 | code-reviewer |
-| [TLS-188](open/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  | coder-109 | code-reviewer |
-| [TLS-179](open/TLS-179-the-ticket-tool-refuses-a-yes-that-would.md) | tools | engineering | The ticket tool refuses a yes that would leave a ticket stuck | low | 2 | small |  | coder-120 | code-reviewer |
-| [TLS-146](open/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 | code-reviewer |
-| [TLS-149](open/TLS-149-the-job-runner-says-what-happened-when-s.md) | tools | engineering | The job runner says what happened when starts collide or a record cannot be written | low | 1 | small |  | coder-114 | code-reviewer |
-
 ## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -68,5 +58,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 330, in [CLOSED.md](CLOSED.md)
+- Complete: 335, in [CLOSED.md](CLOSED.md)
 - Rejected: 20, in [CLOSED.md](CLOSED.md)

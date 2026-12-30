@@ -3,7 +3,7 @@ id: TLS-188
 team: tools
 owner_team: engineering
 title: The settings check sees a model in a command or a skill file, and a second effort in a launcher
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -45,6 +45,7 @@ or the teams guide says which places it does not see.
   unchanged.
 
 ## Decided
+2026-12-30: complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)
 
 
 ## Log
@@ -68,3 +69,6 @@ or the teams guide says which places it does not see.
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: Merged as `1d3b8922` on the audit's branch: the builder's commit, the second coder's and the documents as one commit; the three files under the paths and the four documents are the same as in the reviewed `1687a255`. The handoff's sentence, which the second writer changed on the integration branch, is set by the orchestrator into the paragraph as it stands now, in the reviewed words (the paragraph had been re-wrapped since, so the writer's lines did not apply). There: test_check_config 'Ran 53 tests', 'OK'; the settings check three lines '0 faults'. The whole folder of the orchestrator's tests on the merged state, run by the orchestrator, after all five merges of this batch, in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit e496477dc445aba5fa49cad9ea069f320ff6315a: QA of TLS-188 at 1d3b8922: ready; 53 tests OK, 13 failures on the old script, three lines with 0 faults; in made-up folders no fault of the old script is lost; note: an unquoted -m or a split flag in a Python launcher passes unseen and is not named.
+- 2026-12-30, orchestrator: The line above is QA's own (the second QA agent of batch G, a checkout of its own at `e496477d`). No must-fix and no should-fix. Its note: two ways of writing a flag in a Python launcher still pass unseen (`-m opus` without quotes inside a command's text, a flag written as two joined strings), and the check's opening text and the teams guide read as if their list of what is not seen were whole. Both ways are on TLS-193's list (it waits for the owner's yes, as it makes new faults); the handoff's sentence now says the list is not whole; the opening text and the guide are corrected with TLS-193, or by the documents' last pass if that ticket is not built. The orchestrator's brief said the old script counted the flags 'only in batch.sh'; it already counted `--model` in interview.py: the brief was inexact, the change is as the ticket says.
+- 2026-12-30, the orchestrator: review to complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)

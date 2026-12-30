@@ -3,7 +3,7 @@ id: TLS-146
 team: tools
 owner_team: player-experience
 title: The players' launcher refuses an empty draw and names the file it could not read
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -40,6 +40,7 @@ draw (or asks the launcher to) before it prints "started". No player is started 
   unchanged.
 
 ## Decided
+2026-12-30: complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)
 
 
 ## Log
@@ -57,3 +58,6 @@ draw (or asks the launcher to) before it prints "started". No player is started 
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: Merged as `fb43409c` on the audit's branch: the builder's commit and the writer's documents as one commit; the three files under the paths and the players' guide are the same as in the reviewed `1687a255`, and docs/WORKFLOWS.md holds the writer's lines for this ticket and no others. There: `tests/tools_check.py` 'Ran 127 tests', 'OK'; `fleet.sh` and `job_auth.py` unchanged. No player was started. The whole folder of the orchestrator's tests on the merged state, run by the orchestrator, after all five merges of this batch, in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit e496477dc445aba5fa49cad9ea069f320ff6315a: QA of TLS-146 at fb43409c: ready; tools_check 127 OK (13 in its two classes), 14 failures on the old scripts; stand-ins only: no bad draw started anything, no input found where the old started nothing and the new starts something; fleet.sh and job_auth.py unchanged.
+- 2026-12-30, orchestrator: The line above is QA's own (the second QA agent of batch G, a checkout of its own at `e496477d`; stand-ins only, no player and no `claude` was started). No must-fix and no should-fix. Its notes, all on made-up draws that start nothing: a draw nested very deep ends in a traceback and exit 1, and a number of more than 4300 digits ends in one line without the file's name, so 'one line that names the file' (docs/WORKFLOWS.md, 'Who plays what in a fleet') is not true for those two: the sentence goes to DOC-031, which holds that page. And `--report --check-draw` prints the report without reading the draw; no script calls it so; left as it is.
+- 2026-12-30, the orchestrator: review to complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)

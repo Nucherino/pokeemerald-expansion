@@ -3,7 +3,7 @@ id: TLS-179
 team: tools
 owner_team: engineering
 title: The ticket tool refuses a yes that would leave a ticket stuck
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -41,6 +41,7 @@ The tool never records a yes that it will not be able to act on, and its refusal
 - `python3 agents/orchestrator/reference.py --check`: 0 differ.
 
 ## Decided
+2026-12-30: complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)
 
 
 ## Log
@@ -65,3 +66,6 @@ The tool never records a yes that it will not be able to act on, and its refusal
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: The whole folder of the orchestrator's tests on the merged state, run by the orchestrator in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0. This ticket's merge is that commit.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit e496477dc445aba5fa49cad9ea069f320ff6315a: QA of TLS-179 at 08cf4d21: ready; 109 tests OK, 21 failures and 1 error on the old tool; nothing the old tool refused passes now; real folder the same, old and new (394, 0 faults); should-fix: guide 09 quotes ticket.py at lines 652-657, the command prints 660-665.
+- 2026-12-30, orchestrator: The line above is QA's own (the second QA agent of batch G, a checkout of its own at `e496477d`). No must-fix. Its should-fix: guide 09 quotes the tool's lines with the numbers 652 to 657, and the command prints 660 to 665 since the fix round (the quoted text is right; the numbers were out of date before this batch too): it goes to the documents' last pass (DOC-018), which runs every shown output again. Its notes, both older than this change and both on a damaged `migration.tsv`: `board` moves a ticket file that lies in the wrong folder before it answers 'refused:', and for a table in another encoding `check` names the fault and then more faults from the half-read table; in each case the exit code is 1 and nothing from the table is written. Left as they are, named here so that they are not lost. The five older tests that changed are each as strict as before (QA's sentence for the guard over the test folders says how).
+- 2026-12-30, the orchestrator: review to complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)

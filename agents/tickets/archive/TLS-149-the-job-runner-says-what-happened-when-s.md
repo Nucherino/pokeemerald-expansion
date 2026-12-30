@@ -3,7 +3,7 @@ id: TLS-149
 team: tools
 owner_team: engineering
 title: The job runner says what happened when starts collide or a record cannot be written
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -42,6 +42,7 @@ ticket (from `dev`, as the other three sections, unless a reason is found) and b
 - The decision about the limits is in the ticket's Log, with the test that shows it.
 
 ## Decided
+2026-12-30: complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)
 
 
 ## Log
@@ -66,3 +67,6 @@ ticket (from `dev`, as the other three sections, unless a reason is found) and b
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: Merged as `4cb823fe` on the audit's branch: the builder's two commits and the documents (the writer's and the second writer's) as one commit; the four files under the paths and the three documents of its own are the same as in the reviewed `1687a255`, and docs/WORKFLOWS.md holds the writer's lines for this ticket and no others. There: test_run_job and test_scheduler 'Ran 124 tests', 'OK'; the page check 0 differ; the documents' check clean; the real queue's status unchanged (5 jobs, all done). The whole folder of the orchestrator's tests on the merged state, run by the orchestrator, after all five merges of this batch, in a checkout of its own (the landing's worktree at `08cf4d21`, Dec 30, 14:59:36 to 15:05:29 UTC, `python3 -m unittest discover -s agents/orchestrator/tests`): 'Ran 626 tests in 352.341s', 'OK', exit 0.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit e496477dc445aba5fa49cad9ea069f320ff6315a: QA of TLS-149 at 4cb823fe: ready; no must-fix. 124 and 626 tests pass, claims hold in made-up repos. Should-fix: a lock-timeout with an unwritable record says the job ran. Notes: unknown id of a commit-any kind is planned; 19 old-script failures, not 18.
+- 2026-12-30, orchestrator: The line above is QA's own (one of two QA agents of batch G, in a checkout of its own at `e496477d`; it built and reviewed none of this). No must-fix. Its should-fix: when the locks are not had, so that the command never starts, and the record cannot be written either, the runner's line says the job 'ran'; it did not. It takes two faults at once, and nothing runs twice or without its approval. It goes to TLS-143, the next ticket that holds `run_job.py`, with two notes on the same script: a tree's or a file's id gets the line for a commit that is not here, where this ticket's Log asked for a line of its own; and with a record that cannot be written, the same line run again runs the command again, with the old script and the new alike (only the briefs forbid it). The note on the plan (an id git does not know, for a kind with `commit: any`, gets a slot and is refused on the machine) belongs to TLS-194. What newly runs since this ticket (a fetch tried again, a read of one commit, a replace ref that is ignored, a plan that a damaged history used to crash) is in QA's sentence for the guard `approvals`, which the landing's record carries. The orchestrator's brief said 18 failures of the new tests on the old scripts; QA measured 19, twice: the substance holds.
+- 2026-12-30, the orchestrator: review to complete. QA of batch G: ready, no must-fix (the reviewer's accept and QA's word both count for the merged commit)
