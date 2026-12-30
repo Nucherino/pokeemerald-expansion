@@ -1,0 +1,57 @@
+---
+id: DOC-015
+team: docs
+owner_team: documentation
+title: How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
+evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "A round's evidence"; CLAUDE.md, "Who decides"
+depends_on: -
+paths: docs/ops/README.md, docs/ops/how-to/13-verify-a-rounds-evidence.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/how-to/15-verify-a-frozen-surface.md
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+Three things an engineer must get right on the first day have no recipe: checking that a round's stored evidence
+is whole, bringing work to the owner that only the owner may decide, and showing that a surface nobody may change
+was not changed.
+
+## Expected outcome
+The start page of the engineer's set and three guides that keep a newcomer from taking an empty list, a ready
+ticket or a successful dry run for a yes.
+
+## Proposed change
+- `docs/ops/README.md`: who the set is for, the sixteen guides and the reference in one list, and first of all
+  what is never run without the owner's dated yes.
+- `docs/ops/how-to/13-verify-a-rounds-evidence.md` (`aggregate.py ROUND --check`, `tests/evidence_check.py`),
+  `14-escalate-owner-gated-work.md` (what needs the owner by `CLAUDE.md`, `needs_owner` and `ticket.py yes`, the
+  spending approval, how to ask: plain words, what it changes, one decision a question),
+  `15-verify-a-frozen-surface.md` (the game's source, the ROM, the simulator's files, calibration data, saved
+  games, stored results, `.claude/settings.json`: the command that shows each is unchanged).
+Each guide has the eight headings (Preconditions; Command or action; Expected result; Evidence to inspect; If it
+fails; Blast radius; Rollback; Escalation).
+
+## Accepted when
+- Every command exists and was run by the builder (all of them only read); each output quoted is what it printed.
+- Guide 14 says that none of these is a yes: an earlier recommendation, an empty or permissive setting, a ticket
+  marked ready, a successful dry run, an agent's suggestion, an earlier conversation, an allowance that is there.
+- Guide 15 names no way of changing a frozen file, and says that a change through a generator, a fixture or a
+  build step counts as a change of the file.
+- The eight headings are in every guide; no rollback command is made up.
+- `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
+- 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work

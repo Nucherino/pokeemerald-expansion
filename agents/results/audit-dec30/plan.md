@@ -98,3 +98,39 @@ quotes are extractions, to be read again on the page before they are relied on):
 
 So the rule for `run_job.py` is the `--slot` form, with a deny rule for any line that names `--here`; the script
 itself refuses the two together.
+
+## 7. The two sets of documents (phase 8 of the owner's brief)
+
+Two sets, kept apart, each in a folder of its own, each for one reader:
+
+- `docs/learn/`, for a computer science student in the first years: lessons done step by step with commands that
+  only read (a ticket's life, the queue's dry run, round 4's evidence, a push-gate record), three pages that give
+  the reason for ten rules, and four diagrams (the parts, a change's way, the layers of safety, locks and what
+  fails).
+- `docs/ops/`, for an engineer in the first two years: sixteen guides for the day's tasks, each with the same
+  eight headings (preconditions, command or action, expected result, evidence, failure, blast radius, rollback,
+  escalation), a reference, and four diagrams (the push gate, locks in time, who may start what, what to do when
+  something fails).
+
+How they stay true, given that a fact lives in one document (`docs/README.md`):
+
+- A lesson or a guide shows the one command its step uses and points to the document that holds the fact.
+- The reference tables whose facts have a machine-readable home (ticket states, seats and models, the gate's
+  checks, the queue's kinds and locks, the scripts' options, the fifteen unsafe paths with their tickets' states)
+  are written by a script from those files, and a test fails when a page is not what the script writes.
+- `tests/docs_check.py` already reads every document outside the stored results: the new pages' paths, links,
+  options and `make` targets are checked on every push.
+- Every diagram is drawn with mermaid-cli before it is accepted; each has a table that gives the file behind every
+  arrow, and an inspector looks at the eight pictures.
+
+Who does what: one `doc-keeper` a ticket, started with the model and effort of the seat
+`documentation-architectural`, in a worktree of its own, three at once at most; the generator is a coder's ticket;
+a `code-reviewer` that wrote none of it runs every command and reads the place behind every arrow; one fix by
+another writer; `qa-release` checks the merged sets against the ten gates of the brief (every command, option,
+path, state move and arrow exists; every diagram is drawn; every link holds; the two readers stay apart; nothing
+unsafe is a routine step; what the repository cannot show is marked `[UNVERIFIED]`).
+
+Order: the pages about things that no open ticket still changes first (tickets, the push gate, evidence,
+approvals, the explanations, the student's set); the guides about the queue and the engineer's diagrams after the
+queue's tickets (TLS-113, TLS-121, TLS-115) are merged; one last pass of a `doc-keeper` over both sets after the
+last merge.

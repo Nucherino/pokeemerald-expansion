@@ -1,0 +1,61 @@
+---
+id: DOC-017
+team: docs
+owner_team: documentation
+title: Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
+evidence: agents/results/audit-dec30/plan.md, section 7; agents/results/audit-dec30/risks.md
+depends_on: TLS-113, TLS-115
+paths: docs/ops/diagrams/
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+The gate's flow, the order in which locks are taken and given up, the line between what runs unasked and what
+needs the owner, and the way from a failure to the right person are each described in words in several places.
+
+## Expected outcome
+Four diagrams an engineer can act on, each true line by line, each saying what is built today and what is only
+proposed.
+
+## Proposed change
+Four new pages, each with one Mermaid diagram, a paragraph on how to read it and a table "where each line comes
+from":
+1. `docs/ops/diagrams/1-push-gate.md`, a flowchart: the changed files, the choice of checks by the routing
+   table, the nineteen checks by tier, a check's run under its locks, the stored record, pass and fail, and every
+   condition that stops a push.
+2. `docs/ops/diagrams/2-locks-in-time.md`, a sequence: `agents/teams/worktree.sh` and the source file a commit
+   took away, the build asking `locks.py busy`, a job taking its locks, another waiting, the time limits, the
+   failure states and what the next job does about what was left behind.
+3. `docs/ops/diagrams/3-who-may-start-what.md`: `fleet.sh play`, the empty list of authorized jobs, what
+   `.claude/settings.json` lets run without a question, the queue's one command, the owner's approval, and the
+   line between asking and running. What is in force today and what is proposed are labelled as such.
+4. `docs/ops/diagrams/4-when-something-fails.md`, a decision tree: a broken test, a real fault in the change, a
+   lock that failed, an approval that is missing, a check script changed without a second party's word, a push
+   the gate refused: for each, what to look at and whom it goes to.
+
+## Accepted when
+- Each diagram is drawn without an error by mermaid-cli, and the builder and the reviewer each looked at the
+  picture.
+- Every arrow has a row in its table, and the reviewer read the place each row names.
+- Diagram 3 shows nothing as in force that is only proposed, and nothing as proposed that is built.
+- No path of diagram 4 ends in "change the test" or "skip the check" without the second party the gate asks for.
+- `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
+- 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
+- 2026-12-30, the orchestrator: depends_on set to 'TLS-113, TLS-115' (it was '-').

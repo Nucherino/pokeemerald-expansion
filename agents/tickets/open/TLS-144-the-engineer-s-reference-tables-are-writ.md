@@ -1,0 +1,74 @@
+---
+id: TLS-144
+team: tools
+owner_team: engineering
+title: The engineer's reference tables are written from the files that hold the facts
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
+evidence: docs/README.md ("A fact lives in one document"); CLAUDE.md, rule 3 (generated files are changed in their script); agents/results/audit-dec30/plan.md, section 7
+depends_on: -
+paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/ticket-states.md, docs/ops/reference/seats-and-models.md, docs/ops/reference/push-gate-checks.md, docs/ops/reference/queue-and-locks.md, docs/ops/reference/commands.md, docs/ops/reference/unsafe-paths.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest agents/orchestrator/tests/test_reference.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+A reference page that repeats a settings file by hand is wrong the day after the file changes, and the documents'
+rule is that a fact lives in one place. The states of a ticket, the seats and their models, the push gate's
+checks, the queue's kinds and locks and the scripts' options each have one machine-readable home already.
+
+## Expected outcome
+Six reference pages that cannot go stale unnoticed: a script writes them from the files that hold the facts, and
+a test fails when a page is not what the script would write today.
+
+## Proposed change
+- `agents/orchestrator/reference.py`: without options it writes the six pages; `--check` writes nothing and ends
+  with 1 when a page differs from what it would write, naming the page. It only reads files: it runs and imports
+  none of the scripts it describes (it reads their text), starts nothing and uses no network.
+  - `ticket-states.md` from `agents/tickets/ticket.py` (the states in order, the moves each allows, the moves
+    that need a reason, the fields, the sizes and priorities).
+  - `seats-and-models.md` from `agents/config/models.yaml` (each seat with its model family and effort, the role
+    file it starts from and that file's own header, the seats without a role file and who starts each, whether
+    the table is in force and since when).
+  - `push-gate-checks.md` from `agents/config/test-routing.yaml` (each check with tier, kind, command, whether it
+    needs the ROM and its parts; the checks run for every change; each rule's paths and checks; each guard's
+    paths; the second parties; whether `master` takes pushes).
+  - `queue-and-locks.md` from `agents/config/resources.yaml` (each job kind with what it takes and its limits,
+    the groups, the machine's emulators, the waiting time, the pool, and the spending approval: approved or not,
+    since when, what it covers, until when, the marks; the owner's words are not copied).
+  - `commands.md`: for each script of `agents/orchestrator/` (not `conf.py`), `agents/tickets/ticket.py`,
+    `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` and `agents/teams/worktree.sh`: the
+    usage lines at the top of the file as they stand, and every `--option` its text defines, read without running
+    the script.
+  - `unsafe-paths.md` from `agents/results/audit-dec30/risks.md` and the tickets: for each of the fifteen paths
+    its number and title, its status and disposition as the audit recorded them, and each ticket it names with
+    that ticket's state today.
+  Every page begins by saying which script wrote it from which files, and that it is not edited by hand.
+- `agents/orchestrator/tests/test_reference.py`: tests with made-up settings in a temporary folder, and one test
+  that the six pages in the repository are what the script writes today.
+
+## Accepted when
+- New tests: a changed seat, check, kind, ticket state or option changes the page; `--check` fails on a page
+  edited by hand and on a page that is missing, and names it; the script opens no file for writing with
+  `--check`; a script whose text cannot be read is listed as such instead of ending the run.
+- `python3 agents/orchestrator/reference.py --check` passes on the repository, and `python3 tests/docs_check.py`
+  finds no missing path and no stale command in the six pages.
+- A change of one of the source files asks for the check that runs the new test: the report shows
+  `pre_push.py --list` naming `orchestrator-tests` for a change of each source file, and says which page, if any,
+  can be edited by hand without a check noticing (a follow-up for the routing table, not built here).
+- Every test of `agents/orchestrator/tests` passes.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
+- 2026-12-30, orchestrator: proposed to approved. a tool for the documents: it writes reference pages from the files that hold the facts; no decision about the game or about paid work

@@ -1,0 +1,61 @@
+---
+id: DOC-016
+team: docs
+owner_team: documentation
+title: The engineer's reference: where each fact is held, and the pages no document held yet
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
+evidence: agents/results/audit-dec30/plan.md, section 7; agents/results/audit-dec30/risks.md and registry.md hold facts that no document for readers points to
+depends_on: -
+paths: docs/ops/reference/README.md, docs/ops/reference/approvals.md, docs/ops/reference/frozen-surfaces.md, docs/ops/reference/lock-states.md, docs/ops/reference/evidence-manifest.md, docs/ops/reference/teams.md
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+An engineer who needs a fact (which states a ticket has, what a lock's exit code means, who must say yes to
+what) has to know which of a dozen files holds it. Some facts are in no document at all, only in a script's first
+lines or in the audit's results.
+
+## Expected outcome
+One page that answers "where is it" for fifteen subjects, and five short pages for what had no page: each a table
+to look things up in, each row with the file that proves it.
+
+## Proposed change
+- `docs/ops/reference/README.md`: for each of these subjects, the one place that holds it and the command that
+  prints its state today: the fifteen unsafe paths and their status; ticket states and moves; the ticket tool;
+  seats and models (the table in force, and that no proposal is open: the table proposed on Dec 29 came into
+  force on Dec 30); frozen files and their fingerprints; the scripts and their options; the push gate's checks;
+  who approves what; the queue; lock states; the evidence manifest; the teams and what each depends on. Pages
+  that a script writes are named as such (a ticket filed with this one).
+- `approvals.md`: one table: the action, who must say yes, where the yes is recorded, which script checks it.
+- `frozen-surfaces.md`: each frozen surface, its paths, its fingerprint as the audit of Dec 30 recorded it, and
+  the command that shows it unchanged.
+- `lock-states.md`: the states of a job under `locks.py` and of a pool job in the queue, with exit codes, what
+  ends each state, and what is written where.
+- `evidence-manifest.md`: the keys of a round's `round.json` and `manifest.json`, read from
+  `agents/orchestrator/aggregate.py` and round 4's files.
+- `teams.md`: the groups, seats, lens teams and subsystems in short, and what each depends on, pointing to
+  `agents/teams/README.md` and the audit's registry.
+
+## Accepted when
+- Every row names the file (and the place in it) that shows it, and the reviewer read each.
+- No page tells at length what another document holds: it points there.
+- Nothing is given as a fact that could not be read from the repository; what GitHub or the product does and the
+  repository cannot show is marked `[UNVERIFIED]`.
+- `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
+- 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work

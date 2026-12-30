@@ -21,7 +21,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-125](open/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 |  |
 
-## Approved (9)
+## Approved (19)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -30,10 +30,20 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-120](open/TLS-120-the-routing-table-asks-for-every-check-t.md) | tools | engineering | The routing table asks for every check that reads a changed file | high | 1 | normal |  |  |  |
 | [TLS-127](open/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  |  |  |
 | [TLS-140](open/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  |  |  |
+| [DOC-009](open/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md) | docs | documentation | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | normal | 1 | normal |  |  |  |
+| [DOC-010](open/DOC-010-why-the-work-is-arranged-this-way-ten-ru.md) | docs | documentation | Why the work is arranged this way: ten rules and the reason for each | normal | 1 | normal |  |  |  |
+| [DOC-011](open/DOC-011-four-pictures-for-the-student-the-parts.md) | docs | documentation | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | normal | 1 | normal |  |  |  |
+| [DOC-012](open/DOC-012-how-to-work-with-tickets-file-one-move-i.md) | docs | documentation | How to work with tickets: file one, move it, give it a builder, a reviewer and QA | normal | 1 | normal |  |  |  |
+| [DOC-013](open/DOC-013-how-to-work-with-the-push-gate-its-statu.md) | docs | documentation | How to work with the push gate: its status, running it, a refusal, a changed check script | normal | 1 | normal |  |  |  |
+| [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  |  |  |
+| [DOC-015](open/DOC-015-how-to-check-evidence-and-limits-a-round.md) | docs | documentation | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | normal | 1 | normal |  |  |  |
+| [DOC-016](open/DOC-016-the-engineer-s-reference-where-each-fact.md) | docs | documentation | The engineer's reference: where each fact is held, and the pages no document held yet | normal | 1 | normal |  |  |  |
+| [DOC-017](open/DOC-017-four-pictures-for-the-engineer-the-push.md) | docs | documentation | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | normal | 1 | normal |  |  |  |
 | [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  |  |  |
 | [TLS-122](open/TLS-122-the-queue-can-withdraw-a-job.md) | tools | engineering | The queue can withdraw a job | normal | 1 | small |  |  |  |
 | [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  |  |  |
+| [TLS-144](open/TLS-144-the-engineer-s-reference-tables-are-writ.md) | tools | engineering | The engineer's reference tables are written from the files that hold the facts | normal | 1 | normal |  |  |  |
 
 ## Proposed (12)
 

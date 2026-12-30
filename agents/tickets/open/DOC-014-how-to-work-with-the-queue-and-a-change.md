@@ -1,0 +1,54 @@
+---
+id: DOC-014
+team: docs
+owner_team: documentation
+title: How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
+evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "Jobs and locks"
+depends_on: TLS-113, TLS-121
+paths: docs/ops/how-to/07-run-the-queue-dry-run.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/how-to/09-pass-review-and-qa.md, docs/ops/how-to/11-triage-a-failed-lock.md
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+How a change that needs no tokens beyond the session and no decision of the owner goes from a ticket to `dev`,
+and what to do when a job could not have its locks, is told in pieces across `CLAUDE.md`, the teams' guide and
+`docs/WORKFLOWS.md`.
+
+## Expected outcome
+Four guides: see what the queue would do without starting anything; prepare a change that costs nothing on a
+short branch; take it through a reviewer that did not build it and QA; find out why a lock failed and what is
+safe to do about it.
+
+## Proposed change
+Four new guides in `docs/ops/how-to/`: `07-run-the-queue-dry-run.md`, `08-stage-a-zero-cost-change.md`,
+`09-pass-review-and-qa.md`, `11-triage-a-failed-lock.md`, each with the eight headings (Preconditions; Command or
+action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollback; Escalation). Guide 07 uses only
+`scheduler.py status`, `plan --dry-run` and `replay`. Guide 11 starts from `locks.py status` and the exit codes
+74 and 76, and says plainly which recovery the repository defines and which it does not.
+
+## Accepted when
+- Every command and option exists in the scripts named, and each output quoted was printed by a run that only
+  reads, or is shown by a test the guide names.
+- No guide starts a job, a player, a simulator or a session as a step, and none deletes a lock or a record by
+  hand unless the repository's own documents say that this is the way.
+- The eight headings are in every guide; no rollback command is made up.
+- `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
+- 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
+- 2026-12-30, the orchestrator: depends_on set to 'TLS-113, TLS-121' (it was '-').

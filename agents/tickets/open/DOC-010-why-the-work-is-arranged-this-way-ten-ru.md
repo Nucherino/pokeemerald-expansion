@@ -1,0 +1,61 @@
+---
+id: DOC-010
+team: docs
+owner_team: documentation
+title: Why the work is arranged this way: ten rules and the reason for each
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
+evidence: agents/results/audit-dec30/plan.md, section 7; the rules are stated in CLAUDE.md, agents/teams/README.md and agents/tickets/README.md without their reasons
+depends_on: -
+paths: docs/learn/explanation/
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+The rules of this project are written down as rules. Why each exists, what goes wrong without it and how far it
+is really enforced is in no document a newcomer could read.
+
+## Expected outcome
+A student understands ten rules well enough to say what each protects against, which script enforces it, and
+where it is held only by a brief or by a person.
+
+## Proposed change
+Three new pages for the student:
+- `docs/learn/explanation/1-who-may-start-and-decide.md`: why there is one orchestrator; why agents cannot start
+  agents; why the owner's yes is a different thing from a change being ready to build.
+- `docs/learn/explanation/2-how-a-change-earns-trust.md`: why a ticket moves only along allowed steps; why a
+  builder cannot review their own change; why QA is a third party; why a check cannot approve a change to its own
+  script.
+- `docs/learn/explanation/3-machines-that-fail.md`: why a lock needs a time limit; why a running emulator stops a
+  build; why a hook on your own machine is not the same as protection on the server.
+
+For each of the ten: the rule as the repository states it, with the file that states or enforces it; what goes
+wrong without it, with a failure the repository has on record where there is one (a ticket or a finding of an
+audit); how it is enforced today, and where it is only a rule in a brief; its limits. A comparison from everyday
+life is allowed, at most one a rule, after the technical account, marked as a comparison, with one sentence on
+where it stops fitting. Every technical word is explained at first use.
+
+## Accepted when
+- Each of the ten rules has a heading of its own and can be found from `docs/learn/README.md`.
+- Every statement about what a script enforces names the script and was checked by reading it or by a command
+  that only reads.
+- No control is claimed that is not there: where a rule is held only by a brief or a person, the page says so.
+- What GitHub itself does is taken from `docs/WORKFLOWS.md`, "The checks on GitHub"; what cannot be read from the
+  repository is marked `[UNVERIFIED]`.
+- `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
+- 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work

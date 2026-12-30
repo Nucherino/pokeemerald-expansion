@@ -1,0 +1,55 @@
+---
+id: DOC-013
+team: docs
+owner_team: documentation
+title: How to work with the push gate: its status, running it, a refusal, a changed check script
+status: approved
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 30: two sets of documents for two readers
+evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "Which checks for which change", is the gate's reference and has no recipe for a refusal
+depends_on: -
+paths: docs/ops/how-to/01-check-branch-and-gate-status.md, docs/ops/how-to/10-run-the-push-gate.md, docs/ops/how-to/12-triage-a-failed-push-gate.md, docs/ops/how-to/16-investigate-a-check-script-change.md
+assignee: -
+reviewer: -
+tests: python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+The push gate is described in one long section of `docs/WORKFLOWS.md`. What to do when it refuses, and how to
+look into a change to a check's own script, is spread over that section, the routing table and the gate's source.
+
+## Expected outcome
+Four guides for an engineer new to the repository: read the state of a branch and its records, run the checks a
+change needs, find out why the gate refused, and look into a changed check script without ever making a check
+pass by changing it.
+
+## Proposed change
+Four new guides in `docs/ops/how-to/`: `01-check-branch-and-gate-status.md`, `10-run-the-push-gate.md`,
+`12-triage-a-failed-push-gate.md`, `16-investigate-a-check-script-change.md`, each with the eight headings
+(Preconditions; Command or action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollback;
+Escalation). Guide 10 says which checks cost minutes and which play the ROM, that the ROM is never rebuilt while
+a simulation, a story check or a player runs, and how a check may be run in parts. Guide 12 goes through the
+gate's refusal lines one by one. Guide 16 says what the guards are, who a second party is, and that a test or a
+check is never changed only to turn it green.
+
+## Accepted when
+- Every command, option and refusal line quoted exists in `agents/orchestrator/pre_push.py` or
+  `agents/config/test-routing.yaml`; a command that writes a record or an approval was tried only in a scratch
+  repository, and the guide's evidence names the test in `agents/orchestrator/tests/test_pre_push.py` that shows it.
+- No guide presents `--skip`, `--approve`, `git push --no-verify` or a hand-written record as a way to get past
+  the gate; each says who may give a second party's word.
+- The eight headings are in every guide; no rollback command is made up.
+- `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-30, the orchestrator: filed as proposed from audit-dec30-g.md.
+- 2026-12-30, orchestrator: proposed to approved. a document the owner's brief of Dec 30 asks for (phase 8); documents are built without asking (CLAUDE.md, Who decides); no decision about the game or about paid work
