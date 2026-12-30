@@ -500,6 +500,29 @@ class Run(Machine):
                     self.locks().read()
                 self.assertEqual(self.run_job("--job", "x", "--kind", "sim-share", "--", "true").returncode, 2)
 
+    def test_the_message_for_a_damaged_holders_file_names_a_command_that_lists_who_is_there(self) -> None:
+        """`status` shows no holder then, so the message itself says how to look. What it names is run here as it stands."""
+        job = self.start_job("--job", "long", "--kind", "script-check", "--", sys.executable, "-c",
+                             "import os, time\nopen('command.pid', 'w').write(str(os.getpid()))\ntime.sleep(60)")
+        command = self.pid_in(self.one / "command.pid")
+        self.addCleanup(lambda: gone(command) or os.kill(command, signal.SIGKILL))
+        # the command can run before `run` has recorded it (bind); damaged before that, the file makes `run` stop the command
+        wait_until(self, lambda: any(h["job"] == "long" and h["until"] is not None for h in self.locks().read()), 5)
+        (self.locks().where / "holders.json").write_text("[half")
+
+        def listed(message: str) -> set[int]:
+            (line,) = [part for part in message.split("`")[1::2] if part.startswith("grep ")]
+            found = subprocess.run(["sh", "-c", line], capture_output=True, text=True, timeout=60).stdout
+            return {int(entry.split("/")[2]) for entry in found.splitlines()}
+
+        said = subprocess.run([sys.executable, str(self.tool()), "status"], capture_output=True, text=True, timeout=60)
+        self.assertEqual(said.returncode, 2)
+        self.assertIn("delete it only when nothing that `locks.py status` could not show you is running, and never while", said.stderr)
+        self.assertLessEqual({job.pid, command}, listed(said.stderr))
+        job.kill()  # a `run` that was killed: what its command left running is still listed
+        job.wait()
+        self.assertIn(command, listed(said.stderr))
+
     def test_no_command_and_an_unknown_kind(self) -> None:
         self.assertEqual(self.run_job("--job", "x", "--kind", "mining", "--", "true").returncode, 2)
         self.assertEqual(self.run_job("--job", "x", "--kind", "smoke").returncode, 2)

@@ -109,9 +109,19 @@ The holder's state says what the repository does by itself:
 - No command frees a lock by hand. `locks.py` has `status`, `busy` and `run`.
 - Deleting a lock's file by hand is not a documented way. With the holders file gone, `status` reads
   `0 jobs hold locks; ...` though the jobs may still run, and two jobs can then use the same run folders.
-- One case is named by the script itself. For a holders file that cannot be read, its message says to "delete it
-  only when nothing that `locks.py status` could not show you is running". `status` shows no holder then, only
-  that message. Leave it to the orchestrator.
+- One case is named by the script itself. For a holders file that cannot be read, `status` shows no holder, only
+  one line (wrapped here, the folder cut):
+
+  ```text
+  no locks: .../holders.json cannot be read as the list of what holds the locks. Nothing is taken or freed
+  until it is put right; delete it only when nothing that `locks.py status` could not show you is running,
+  and never while
+  `grep -Elas 'MONOTYPE_JO[B]=|locks\.py.ru[n]|run_job\.py|pre_push\.py' /proc/[0-9]*/environ /proc/[0-9]*/cmdline`
+  lists a process (the processes of jobs). That command only reads. An empty list alone is not enough: a
+  program started by hand or by another user may not be in it
+  ```
+
+  Leave the deleting to the orchestrator.
 
 **What the locks do not hold today** (ticket TLS-127, `agents/tickets/open/TLS-127-*.md`, approved and not built
 on Dec 30):
@@ -136,6 +146,7 @@ program that someone starts by hand.
     `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state`,
     `test_a_command_that_runs_too_long_is_stopped_with_what_it_started`,
     `test_a_holders_file_that_cannot_be_read_stops_every_job_and_is_not_overwritten`,
+    `test_the_message_for_a_damaged_holders_file_names_a_command_that_lists_who_is_there`,
     `test_the_guard_is_not_waited_for_without_end`;
   - recovery: `test_a_lock_whose_holder_died_is_taken_over_and_said_so`,
     `test_a_job_whose_run_was_killed_holds_on_while_its_command_runs`,
@@ -153,7 +164,7 @@ program that someone starts by hand.
 | Line or finding | Next |
 |---|---|
 | `the job ID already holds locks on this machine: a job runs once` (exit 74, no line in the log) | it runs already; look at `status`; start no second one |
-| `no locks: ... holders.json cannot be read ...` (exit 2) | stop; give the line to the orchestrator |
+| `no locks: ... holders.json cannot be read ...` (exit 2) | stop; run the `grep` command that the line prints (it only reads); give the line and the list to the orchestrator; delete nothing |
 | `no locks: the guard of the locks (...) was not free for 30 s: ...` | a process holds it; no command frees it; tell the orchestrator |
 | `'<kind>' is not a kind of job in agents/config/resources.yaml: ...` (exit 2) | take a kind from the reference page |
 | `stopped: the job ID was asked to stop (...)` | someone's signal stopped it; find out whose before a new run |

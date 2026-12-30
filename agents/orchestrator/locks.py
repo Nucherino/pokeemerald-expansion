@@ -60,6 +60,9 @@ PROC = Path("/proc")
 RUNS_A_SCRIPT = re.compile(r"python[0-9.]*|uv|sh|bash|dash")
 MARK = "MONOTYPE_JOB"  # in the environment of a job's command, and so of all it starts: the job's id
 TOOLS = ("agents/sim", "tests/play", "agents/players")  # a script from here, run in a checkout, plays that checkout's ROM
+# for a reader whose holders file is damaged: the processes of jobs, by their mark (a job's command and all it starts) or
+# as what runs one. The [x] keeps the grep from listing itself. grep and /proc are on every machine this runs on.
+JOB_PROCESSES = r"grep -Elas 'MONOTYPE_JO[B]=|locks\.py.ru[n]|run_job\.py|pre_push\.py' /proc/[0-9]*/environ /proc/[0-9]*/cmdline"
 
 
 class LocksDamaged(Exception):
@@ -217,7 +220,9 @@ class Locks:
             holders = None
         if not isinstance(holders, list) or not all(whole(h) for h in holders):
             raise LocksDamaged(f"{path} cannot be read as the list of what holds the locks. Nothing is taken or freed until it is put right; "
-                               f"delete it only when nothing that `locks.py status` could not show you is running")
+                               f"delete it only when nothing that `locks.py status` could not show you is running, and never while "
+                               f"`{JOB_PROCESSES}` lists a process (the processes of jobs). That command only reads. An empty list alone is "
+                               f"not enough: a program started by hand or by another user may not be in it")
         return holders
 
     def write(self, holders: list[dict]) -> None:
