@@ -4,6 +4,15 @@ The orchestrator starts one cloud session per machine and gives it this file wit
 and the line that starts its games. The session looks after the machine; it does not play, does not change the game
 or the tools, and does not open a pull request. Players cost tokens: a fleet starts only on the owner's word.
 
+It never calls a tool that sends a message (`send_message` or any other), to the orchestrator or to anyone: such a
+message waits in the machine's own session for a permission that only the owner can give, and does not arrive. It
+calls no tool of the session's connector at all (the tools whose names begin `mcp__claude-code-remote__`: to send a
+message, to stop, end, start, list or read a session, to make a schedule, to change an environment), with any
+argument, also not to try one: each such call waits in the machine's own session for a person's approval, and the
+machine does nothing from then on. The branch it pushes is its report. Where this brief says to report something, say
+it here in your own session, sent to nobody, and then do what that sentence says next. Where that is to stop or to
+wait, make the report the last words of your turn and end the turn. Do not end your session yourself.
+
 1. **Check the machine.** `git log --oneline -1` is the commit the orchestrator named, or a later one of `master`.
    Finish the build with `make -j4` (the machine's setup may have cut it short) and run `bash agents/mcp/setup.sh` if
    `agents/mcp/mgba/` is missing. Then `uv run tests/play/smoke.py TYPES` must pass for every starter.
@@ -28,13 +37,13 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher dead
    with games unfinished: do not run the starting line again. A player's session that the launcher left may still
    run, and a second one on the same game is paid too. No command of the repository lists these sessions, so report
-   it to the orchestrator, with the last lines of `batch.log`, and wait. A log line saying a game waits for the
+   it, with the last lines of `batch.log`, and wait. A log line saying a game waits for the
    plan's window is normal: leave it. Where the orchestrator's line says `INTERVIEW=1`, one interviewer a machine
    runs beside the keeper (`interview.py`; its log is `interview.log` beside `batch.log`): it asks the players questions and ends
-   with the games. An interviewer that is gone while games run: report it to the orchestrator and start nothing (it
-   costs tokens). While its launcher lives, the starting line brings no interviewer and no keeper back: it ends
-   with `batch.sh`'s refusal. Never run `make` or anything else that rebuilds the ROM once games run. Keep
-   your own turns short and few: do not read the players' talk or pictures.
+   with the games. An interviewer that is gone while games run: report it, start nothing (it costs tokens) and go on
+   looking after the games. While its launcher lives, the starting line brings no interviewer and no keeper back: it
+   ends with `batch.sh`'s refusal. Never run `make` or anything else that rebuilds the ROM once games run. Keep your
+   own turns short and few: do not read the players' talk or pictures.
 4. **When every game has ended** (`done`, `stuck` or `parked` in the table of
    `uv run agents/players/playthrough.py --report`): run that report and `uv run agents/players/backup.py save`,
    make the album sheets of the players' Pokémon and bosses
@@ -42,16 +51,15 @@ or the tools, and does not open a pull request. Players cost tokens: a fleet sta
    makes every kind) and add them with `git add -f agents/results/album`, commit everything under
    `agents/saved_runs` and `agents/results` (author: the author of `origin/master`'s last commit) and push it to
    this session's branch. Where the checkout holds saved games of an earlier round, name your own games to
-   `backup.py save` and `album.py`. Then, unless the orchestrator said the round is collected from the branches, send
-   ONE message to the session that created you
-   (`send_message` with session_id `@parent`) with, for each game: type, starter, final state, Badges, hours of play,
-   sessions, thousand tokens and dollars as the report shows them, and the branch's last commit. Do not start any
-   game again.
+   `backup.py save` and `album.py`. Then say how the games ended, here in your own session, sent to nobody, as the last
+   words of your turn: for each game, type, starter, final state, Badges, hours of play, sessions, thousand tokens and
+   dollars as the report shows them, and the branch's last commit. Then end your turn and wait. Do not start any game
+   again.
 
-Send an earlier message only if something is broken that you cannot put right: the build fails, the smoke test fails,
-or no game starts. A message from the orchestrator may ask you to take tool fixes from `master` (a checkout of named
-files, no rebuild, no stop of the games): do that and nothing more. The repository is public: nothing private in
-commits.
+Before the games end, report whatever is broken that you cannot put right. When the build fails, the smoke test fails
+or no game starts, report the command and its last lines and stop: start no game. A message from the orchestrator may
+ask you to take tool fixes from `master` (a checkout of named files, no rebuild, no stop of the games): do that and
+nothing more. The repository is public: nothing private in commits.
 
 ## A machine with several start lines
 
@@ -63,8 +71,7 @@ several start lines, each with its own `TAG` (and its own `TRAVEL`, model or sta
 - Step 2: run the lines one after the other. A line is refused only while a launcher with the same `TAG` runs; one
   keeper serves them all. `tail -n 30 agents/results/batch.log` should show one session starting for every game.
 - A game's name is the type in lower case, `average`, the starter and its line's tag: `fire-average-1-r4e`.
-- Step 3: a launcher that died with games unfinished is not started again: report it, with its line's `TAG`.
+- Step 3: a launcher that died with games unfinished is not started again: report it, with its line's `TAG`, and go
+  on looking after the other lines' games.
 - Step 4 waits for every game of every line and names them all to `backup.py save` and `album.py`; the commit's
   message is "Playtest: the games of TYPE". Saved games of earlier rounds in the checkout are left alone.
-- Such a round is collected from the branches: no message at the end. A message goes to the session that created you
-  (`send_message`, session_id `@parent`) only when something is broken that you cannot put right.

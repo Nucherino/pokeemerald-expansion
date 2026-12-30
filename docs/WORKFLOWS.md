@@ -160,7 +160,15 @@ line. Where a branch holds no record, the session's state and what it last said 
 or has stopped early (it says at which step). A part counts as lost when its session is gone, or when its branch
 holds no record after the build's time and the kind's `minutes` (150), counted from the message. Then end the
 session, run the part here if the candidate is not given up, and record `slot-lost` for its job with the others, in
-step 7 or when the candidate is given up.
+step 7 or when the candidate is given up. A session that waits for a person's approval of a tool call while its branch
+holds no record of its part has stopped early and does not go on by itself, so look at the state of each machine's
+session a few minutes after its message and again when the first part is published: the sessions' list shows a machine
+that waits for a person. End such a session without waiting out the kind's minutes, run its part here with the
+`pre_push.py --base BASE --only NAME --part K/N` command if the candidate is not given up, and record `slot-lost` for
+its job as above. A session that waits so while its branch holds that record is only ended, and the record is
+collected as usual. On Dec 30 one of five machines called a tool of the session's connector that its brief does not
+ask for and waited there, and the orchestrator ended its session half an hour later and started its part on its own
+machine (`agents/results/audit-dec30/ledger.md`, section 10, the entry "Check machine 2 published nothing").
 
 When a part fails, its record is copied like any other: it is a true result, and the gate says no. `collect` never
 deletes a file and never writes over one that differs. A failed part is not run again on a check machine for the

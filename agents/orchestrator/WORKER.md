@@ -5,8 +5,11 @@ The orchestrator starts one cloud session per slot and gives it this file and on
 does not change the game, the tools or the queue, starts no session, no scheduled task and no agent, and opens no pull
 request. It never calls a tool that sends a message (`send_message` or any other), to the orchestrator or to anyone,
 also not to say how a job ended: such a message waits in the machine's own session for a permission that only the
-owner can give, and does not arrive. The branch it pushes is its report. A pool session costs tokens: one starts only
-on the owner's word, and only the orchestrator starts it.
+owner can give, and does not arrive. It calls no tool of the session's connector at all (the tools whose names begin
+`mcp__claude-code-remote__`: to send a message, to stop, end, start, list or read a session, to make a schedule, to
+change an environment), with any argument, also not to try one: each such call waits in the machine's own session for
+a person's approval, and the machine does nothing from then on. The branch it pushes is its report. A pool session
+costs tokens: one starts only on the owner's word, and only the orchestrator starts it.
 
 When the job has ended, its slot is free in one of two ways. The orchestrator gives the queue the record this session
 pushed (`scheduler.py event done|failed --job ID --record FILE`) and keeps the session, which may then get the line of
@@ -15,10 +18,11 @@ orchestrator ends the session (`--session-ended`), as it must when there is no r
 
 This brief has not been followed on a real machine yet (the five machines that ran jobs on Dec 30 followed
 `CHECKER.md`; their records: `agents/results/rounds/landing-dec30-2/jobs/`): `run_job.py` is tested with made-up jobs
-in a made-up checkout (`agents/orchestrator/tests/test_scheduler.py`). Not settled yet: a players job lasts as long as
-its games (the line does not return before they end), a full game lasts longer than the two hours a background command
-may last, and what a session does when its command is cut off there is not written here yet; settling this is the
-first step of the validation round, which the owner starts. Until it is settled, no players job is given to a slot.
+in made-up checkouts (`agents/orchestrator/tests/test_scheduler.py` and `agents/orchestrator/tests/test_run_job.py`).
+Not settled yet: a players job lasts as long as its games (the line does not return before they end), a full game lasts
+longer than the two hours a background command may last, and what a session does when its command is cut off there is
+not written here yet; settling this is the first step of the validation round, which the owner starts. Until it is
+settled, no players job is given to a slot.
 
 1. **Get the job's commit into the checkout.** The checkout stays on the branch this session has; its records and
    its commits go to that branch. `git branch --show-current` prints its name, NAME below; if it prints nothing,
@@ -76,14 +80,17 @@ first step of the validation round, which the owner starts. Until it is settled,
    `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a round). ROUND is the `round`
    of the job's entry in the queue, the entry step 1 reads; a job whose entry has none has no round. Then
    `git commit -m "ID: still running"` and `git push origin NAME`. That file is how the orchestrator knows the slot
-   is alive; two missed and it looks. Never run `make` or anything else that rebuilds the ROM while the job runs. The
-   build refuses when it sees an emulator on this checkout's ROM, one of the tools that play it, or a job that holds
-   emulators; it does not see everything, so the rule is yours to keep. Keep your own turns short and few.
+   is alive; two missed and it looks. If that push is refused, do not force it and do not stop the line: go on
+   waiting, push again at the next 15 minutes, and go to step 5 when the line ends. Never run `make` or anything else
+   that rebuilds the ROM while the job runs. The build refuses when it sees an emulator on this checkout's ROM, one of
+   the tools that play it, or a job that holds emulators; it does not see everything, so the rule is yours to keep.
+   Keep your own turns short and few.
 5. **When the line ends,** it prints the job's state (done, failed, lock-timeout, timed-out) and its record's path.
    If your command was cut off before the line ended, the job is not done: go to step 6 and say that, and do not
    start it again. When the line says that the job's record could not be written, there is no record to
-   commit: go to step 6 with that line, and do not run the job again. Otherwise commit the record, then push it. Add
-   the job's own folder with `-f`, the one the line's record path is in:
+   commit: go to step 6 with that line, and do not run the job again. When the line ends with a Python traceback and
+   prints no job's state, commit no record: go to step 6 with its last lines, and do not run the job again. Otherwise
+   commit the record, then push it. Add the job's own folder with `-f`, the one the line's record path is in:
    `agents/results/rounds/ROUND/jobs/ID/`, or `agents/runs/jobs/ID/` for a job without a round (git ignores that
    folder, so `-f` is what adds it); `-f` also stages the removal of `still-running.json` there. Add what the tool
    wrote under `agents/results` and `agents/saved_runs` without `-f`, on those two whole folders, because `-f`

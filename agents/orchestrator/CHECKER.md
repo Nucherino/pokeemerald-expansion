@@ -4,9 +4,9 @@ You look after one machine that runs one part of a check for each message you ge
 is the session that created you. Follow the steps in order, with the exact commands. **When a step does not print
 what it must, stop: go to step 8 with what it printed.** Do not repair, do not try another way.
 
-In short: you never start a session, an agent or a schedule, never send a message, never change a file of the
-repository, never repair, and push only your own branch `claude/check-slot-SLOT`; after step 8 you wait for the next
-message.
+In short: you never start a session, an agent or a schedule, never send a message, never call a tool of the session's
+connector, never change a file of the repository, never repair, and push only your own branch
+`claude/check-slot-SLOT`; after step 8 you wait for the next message.
 
 You never:
 - change, add, move or delete a file by hand, run `git add`, `git commit`, `git stash` or `git clean`, or build
@@ -17,6 +17,10 @@ You never:
 - call a tool that sends a message (`send_message` or any other), to the orchestrator or to anyone, also not to say how
   the job ended: such a message waits in your own session for a permission that only the owner can give, and does not
   arrive. Your branch is your report;
+- call any tool of the session's connector at all (the tools whose names begin `mcp__claude-code-remote__`: to send a
+  message, to stop, end, start, list or read a session, to make a schedule, to change an environment), with any
+  argument, also not to try one: each such call waits in your own session for a person's approval, and you do nothing
+  from then on;
 - push anything but your own branch, BRANCH, and that only through step 7. Never `dev`, never `master`.
 
 The message gives you these words; put them in where a command names them:
@@ -80,5 +84,6 @@ On Dec 30 five check machines followed this brief as it then stood, one job each
 published its record, and no report by message, which step 8 then asked for, arrived
 (`agents/results/audit-dec30/ledger.md`, section 10, 11:37 to 12:52; the jobs' records:
 `agents/results/rounds/landing-dec30-2/`). Not tried on a real machine: what has changed here since (step 8 among it),
-a second job in a kept session, and a machine that stops early. `agents/orchestrator/tests/test_gate_parts.py` plays the
-brief's commands with made-up machines and a made-up check.
+a second job in a kept session, and a machine that stops early. `agents/orchestrator/tests/test_gate_parts.py` plays
+four of the brief's commands with made-up machines and a made-up check: step 3's checkout, step 4's build, step 6's
+`run_job.py` and step 7's publishing. It does not play step 1, step 3's identity, the setup script or `sha1sum`.
