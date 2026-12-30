@@ -4,7 +4,8 @@ Against two commits, with git only: the audit's commit (BASE), and origin/dev as
 when the clone has it. What dev already holds is as fixed as what the audit's commit holds. The first line of the
 output says which were used; without origin/dev it is the audit's commit alone, and what was stored after it is not
 watched. DEV is that very ref, never a tag or a branch of the same name. A clone where something stands where that ref
-would be and cannot be read as a commit with its trees is not checked (exit code 3).
+would be and cannot be read as a commit, or where a tree needed to list that commit's watched files cannot be read, is
+not checked (exit code 3).
 What is not told apart: a line of packed-refs damaged into another name git allows, or damaged inside the name, is taken
 for another ref's, and the clone for one without origin/dev. In a clone of one branch a later plain `git fetch` does not
 refresh origin/dev: the command that brought it is run again.
@@ -27,8 +28,12 @@ ALLOWED names what may differ from either commit: add a line there, with the dat
 is meant to be.
 
 Exit code 0: nothing changed. 1: each changed or missing path is printed. 3: not run, BASE is not in this clone (a
-shallow clone), or something stands where DEV should be that cannot be read as a commit, or a tree of DEV's commit, or
-a file the check has to compare, cannot be read. Not run is not a pass.
+shallow clone), or something stands where DEV should be that cannot be read as a commit, or a tree needed to list the
+watched files of DEV's commit, or a file the check has to compare, cannot be read. Not run is not a pass.
+Limits: a lost tree of the last commit, or of the watched places of BASE, that listing DEV's watched files does not read
+(also one that DEV shares, such as that of docs/) ends in a traceback with exit code 1, a failure and not "not run".
+Where git cannot look for BASE because it cannot read the refs, as with a packed-refs cut in the middle of a line, the
+line printed speaks of a shallow clone, also in a clone that is not one (exit code 3).
 The last line counts what is changed or missing. A clone without origin/dev that has no fault ends with 0 too, but its
 last line has no such count: it says that nothing differs from the audit's commit and that it was not compared with
 origin/dev. The push gate reads a pass from the count, so it does not count that run.
