@@ -3,7 +3,7 @@ id: TLS-133
 team: tools
 owner_team: engineering
 title: A replaced machine does not overwrite saved games, and a backup that fails is seen
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, findings L-3 (partly), L-6 and appr-4 (confirmed) and the verifier's two "missed" of approval and launchers
 depends_on: TLS-132
-paths: agents/players/playthrough.py, agents/players/backup.py, agents/players/keep.sh, agents/players/fleet_machine.md, tests/tools_check.py
-assignee: -
+paths: agents/players/playthrough.py, agents/players/backup.py, agents/players/keep.sh, tests/tools_check.py
+assignee: coder-187
 reviewer: -
 tests: python3 tests/tools_check.py
 tokens: 0
@@ -52,3 +52,7 @@ records the difference.
 - 2026-12-30, orchestrator: For this ticket's builder, from the review of TLS-132 (Dec 30): `agents/players/backup.py`, `slim()`: a line of a session log that is JSON but no object ends the backup with a traceback (after `except ValueError: continue` the row is used as an object). The launcher's own reader passes over such a line since TLS-132; the backup must too, with a test. A bug of this ticket's own script, so it is built with it; nothing else is added to the ticket.
 - 2026-12-30, orchestrator: For this ticket's builder, from the review of TLS-132's documents (Dec 30): agents/players/fleet_machine.md, lines 29-30, says that a second session on the same game is paid too: since TLS-132 a second launcher in the same checkout skips a game that a launcher or a living player session still plays; line 38 ends a round on done, stuck or parked and omits `spent`, which every job can now meet because it names a bound. Both sentences are put right with this ticket.
 - 2026-12-30, orchestrator: For this ticket's builder, from QA of TLS-132 (Dec 30, at 56ca01e6): agents/players/playthrough.py, its opening text (lines 14-15) and one refusal (near line 472), says a spent game goes on when the job 'names a higher bound'; a bound higher than the old one but not above what the game has used does nothing (the game is marked spent again). The words should be 'a bound above what the game has used'. One wording change in a file this ticket holds; the commands document's sentence goes with DOC-037.
+- 2026-12-30, orchestrator: paths set to 'agents/players/playthrough.py, agents/players/backup.py, agents/players/keep.sh, tests/tools_check.py' (it was 'agents/players/playthrough.py, agents/players/backup.py, agents/players/keep.sh, agents/players/fleet_machine.md, tests/tools_check.py').
+- 2026-12-30, orchestrator: At assignment (Dec 30): agents/players/fleet_machine.md is taken out of this ticket's paths, because DOC-034's writers hold that file now; its sentences (what the caretaker looks for when the keeper's push failed; lines 29-30 and 38, as the lines above say) are proposed by the builder and written by the documents' writer at the merge, after DOC-034. The builder's order, in the orchestrator's notes: (a) a saved game is not written over, (b) the keeper, (c) the ROM of a game that goes on: recorded always, refused under an authorized job only where the game's ROM is known and is not the job's, (d) the backup's reader of session logs, (e) the wording 'a bound above what the game has used'. No player, no real backup and no real keeper is run by anyone for this ticket; nothing under agents/saved_runs changes (the evidence check holds it).
+- 2026-12-30, orchestrator: assignee set to 'coder-187' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.

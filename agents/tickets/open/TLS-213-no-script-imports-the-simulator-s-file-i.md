@@ -3,7 +3,7 @@ id: TLS-213
 team: tools
 owner_team: engineering
 title: No script imports the simulator's file: importing it starts the simulator
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: `agents/sim/sim.py` ends with a bare `main()` (its last line) and has 
 depends_on: -
 paths: tests/tools_check.py, agents/sim/README.md
 assignee: coder-181
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -65,3 +65,7 @@ changes.
 - 2026-12-30, doc-keeper-139: Documents written in c523361c (one clause at the end of the row for `tools_check.py` in tests/README.md): the row names the new check on imports of the simulator's file, in the builder's proposed words but for 'since that file runs when it is imported'; no row added to "Which checks for which change" (the gate does not run the `tools` check for every script: TLS-231); docs check, reference check and tools_check (OK, skipped=4) clean. Seen and not changed: the row's 'a few seconds' is older than this ticket and looks wrong (79 s here on a shared machine).
 - 2026-12-30, code-reviewer: verdict accept for commit c523361cefc580a5d9db38633b214e3f4733b362: Review of the documents of TLS-213 at c523361cefc580a5d9db38633b214e3f4733b362: accept. The one changed clause in tests/README.md matches SimulatorImports; tools_check 167 OK (skipped=4), docs, reference and ticket checks clean; only tests/README.md changed. Notes: the row's "a few seconds" is older and wrong (about 95 s here), and the commands document's list is incomplete (DOC-037).
 - 2026-12-30, orchestrator: The two lines above are the documents' writer's (doc-keeper-139) and the documents' reviewer's (accept at c523361c; 2 agents, 140,050 tokens). The reviewer's two notes are passed on: the row's 'a few seconds' for tools_check.py (older than this ticket; about a minute and a half on this busy machine) is to be timed on a quiet machine and corrected with DOC-037; the commands document's list of what the tools' check reads is on DOC-037 already. The ticket is merged onto the audit branch as ONE commit (the code as reviewed at 92176728 and this row).
+- 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (ef047c24: the code as reviewed at 92176728 and the tests' guide's row as reviewed at c523361c; each of the three files compared byte for byte with its reviewed commit)
+- 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at ef047c24, Dec 30, 22:14:15 to 22:15:55 UTC, beside the four real emulators of a landing's story part and three builders): `python3 tests/tools_check.py`: 'Ran 167 tests in 100.532s', 'OK (skipped=4)', exit 0. On the same commit: `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; `reference.py --check`: 0 differ; `check_config.py`: five lines, each 0 faults; the evidence check: 0 changed or missing; `ticket.py check`: 0 faults. Machine-dependent: the four skipped tests (they need an emulator's own files or a tool this machine lacks; QA names them). QA has not read it yet.
+- 2026-12-30, orchestrator: testing to review.
