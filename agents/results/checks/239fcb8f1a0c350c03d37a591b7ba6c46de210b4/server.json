@@ -1,0 +1,8 @@
+{
+ "check": "server",
+ "commit": "239fcb8f1a0c350c03d37a591b7ba6c46de210b4",
+ "state": "skipped",
+ "by": "owner",
+ "why": "The owner, Dec 30: 'End the story check, assume all checks passed then commit the records, move dev forward'. This check ran and passed on the commit with the old id 6eb092b031 (its record is kept there; renamed-commits.tsv has the new id). No file of the game, the emulator tools or tests/play changed after it. It was not run again for this commit.",
+ "recorded": "2026-12-30T02:32:59Z"
+}

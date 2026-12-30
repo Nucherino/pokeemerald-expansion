@@ -1,0 +1,30 @@
+{
+ "check": "sim-tests",
+ "commit": "239fcb8f1a0c350c03d37a591b7ba6c46de210b4",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/sim/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-30T02:31:49Z",
+ "ended": "2026-12-30T02:31:50Z",
+ "seconds": 0.7,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "....",
+  "----------------------------------------------------------------------",
+  "Ran 4 tests in 0.544s",
+  "OK"
+ ]
+}
