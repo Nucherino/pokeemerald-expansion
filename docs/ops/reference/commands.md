@@ -2,7 +2,7 @@
 
 This page is written by `agents/orchestrator/reference.py` from `agents/orchestrator/`, `agents/tickets/ticket.py`, `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` and `agents/teams/worktree.sh` and is not edited by hand: change the source, then run `python3 agents/orchestrator/reference.py`.
 
-This page lists what the scripts accept and is not a list of things to run: a command may write, start a job or cost tokens, and the how-to guides of this set of documents say which may be run when and by whom.
+This page lists what the scripts accept and is not a list of things to run: a command may write, start a job or cost tokens.
 
 ## `agents/orchestrator/agent_cost.py`
 

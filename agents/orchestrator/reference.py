@@ -9,16 +9,19 @@ Run it after changing one of the sources, and commit the pages with the change. 
 nothing and uses no network. The same files give the same bytes on every machine and on every day.
 
 A source whose tables cannot be read ends the run with exit code 1 and one line, and no page is written. So does a
-source that could leave a page wrong without changing it: a table of ticket.py changed after its assignment, an
-option whose name is not a plain string, a ticket cell of the register that is not ids and ranges, and a function
-this script says something about whose text is not the one the sentence was written for (the *_SHA256 constants
-below: read the function, put the sentence right, set the constant to the fingerprint the line gives). A script
-whose text cannot be read is only listed as such in commands.md, unless a sentence stands on it. A new fact in a
-source is on its page only if the page has a place for it: the functions below say which.
+source that could leave a page wrong without changing it: a table of ticket.py changed after its assignment or used
+in a way that could change it (handed_on), an option whose name is not a plain string, a heading of the register that
+begins with a number (NUMBERED) and is not one of its paths in order, a line of an entry that reads as its Since line
+(SINCE) and is not that one row, a ticket cell that cannot be read, and a function this script says something about
+whose text is not the one the sentence was written for (the *_SHA256 constants below: read the function, put the sentence
+right, set the constant to the fingerprint the line gives). A script whose text cannot be read is only listed as
+such in commands.md, unless a sentence stands on it. A new fact in a source is on its page only if the page has a
+place for it: the functions below say which.
 
 A path of the gate's table that names one file which is not in the repository is marked on its page. "In the
 repository" is what git's index lists (committed or added), so every checkout of a commit writes the same page,
-whatever else lies in it; a folder that is no checkout is read as it lies.
+whatever else lies in it; a folder that is no checkout is read as it lies. The index decides: a file it lists and
+the disk lacks keeps its code span, and tests/docs_check.py then names it as missing.
 """
 import argparse
 import ast
@@ -150,9 +153,9 @@ def base(node: ast.expr) -> str | None:
 
 
 def changes(tree: ast.Module, tables: set[str], assignments: set[int]) -> list[tuple[int, str]]:
-    """(line, table) of everything in the text, functions included, that changes one of the tables: another assignment,
-    an assignment or `del` into it, or a method that changes a list or a mapping. A change through a second name for
-    the table is not seen."""
+    """(line, table) of everything in the text, functions included, that changes one of the tables by its name: another
+    assignment, an assignment or `del` into it, or a method that changes a list or a mapping. handed_on() looks for
+    the ways that do not name it."""
     out = []
     for node in ast.walk(tree):
         name = None
@@ -162,6 +165,115 @@ def changes(tree: ast.Module, tables: set[str], assignments: set[int]) -> list[t
             name = base(node.func.value)
         if name in tables:
             out.append((node.lineno, name))
+    return sorted(out)
+
+
+# Built-ins that only read a table they are given, or copy what it holds into something of their own
+COPIERS = {"sorted", "list", "tuple", "set", "frozenset", "enumerate", "zip", "reversed", "any", "all"}
+PICKERS = {"max", "min", "sum"}  # these can give an argument back as it is: a read only of their one positional argument
+LOOKERS = {"len", "bool", "str", "repr", "print"}
+
+
+def depth(value: object) -> int:
+    """How many lists and mappings lie inside one another: 0 for a plain value, 2 for a mapping of lists."""
+    held = value.values() if isinstance(value, dict) else value if isinstance(value, list) else None
+    return 0 if held is None else 1 + max(map(depth, held), default=0)
+
+
+def handed_on(tree: ast.Module, tables: dict[str, object], own: list[ast.expr]) -> list[tuple[int, str, str]]:
+    """(line, table, what happens) of everything that could change a table without naming it in the change: an import
+    that brings its name (or every name), an attribute of that name (a module's), `globals`, and any use of the table,
+    or of a list inside it, that is not one of the ways to read it known here. So a second name, a loop over the lists
+    it holds, `dict.update(TABLE, ...)` and a call of a function from elsewhere are all found. A function of this text
+    that is handed one is followed into it, once for each depth it is handed. `min`, `max` and `sum` may be given a
+    table as their one positional argument only, and `join` must be a written string's. `own` are the values of the
+    tables' own assignments, which may name one another. Not seen: a change by `exec`, `eval`, `getattr` or `setattr`
+    with the name in a string, and one by another object's method called `extend` or `add_argument`, which are
+    trusted by their names."""
+    parent = {id(child): node for node in ast.walk(tree) for child in ast.iter_child_nodes(node)}
+    functions = {node.name: node for node in tree.body if isinstance(node, ast.FunctionDef)}
+    mine = {id(node) for value in own for node in ast.walk(value)}
+    out, followed = [], set()
+    unseen = "is handed on where it could be changed unseen"
+
+    def use(node: ast.expr, deep: int, keys: bool, table: str) -> None:
+        """`node` gives a list or mapping of `table`, `deep` of them inside one another; `keys`: a loop over it gives
+        a mapping's keys and not what it holds."""
+        up = parent[id(node)]
+        plain = deep == 1 or keys  # what a loop over it gives cannot be changed
+        if isinstance(up, ast.Subscript) and node is up.value:
+            if deep > 1:
+                use(up, deep - 1, False, table)
+            return
+        if isinstance(up, ast.Attribute):
+            call = parent[id(up)]
+            if isinstance(call, ast.Call) and call.func is up:
+                if up.attr == "get" and deep > 1:
+                    return use(call, deep - 1, False, table)
+                if up.attr in ("get", "keys", "index", "count") or up.attr in ("values", "items", "copy") and deep == 1:
+                    return
+        elif isinstance(up, (ast.Compare, ast.UnaryOp, ast.FormattedValue, ast.Expr)):
+            return
+        elif isinstance(up, (ast.If, ast.While, ast.Assert, ast.IfExp)) and node is up.test:
+            return
+        elif isinstance(up, ast.BoolOp) or isinstance(up, ast.IfExp):
+            return use(up, deep, keys, table)  # it gives the table itself on
+        elif isinstance(up, (ast.For, ast.AsyncFor, ast.comprehension)):
+            if node is not up.iter or plain:
+                return
+        elif isinstance(up, ast.Starred) and plain or isinstance(up, ast.BinOp) and deep == 1:
+            return
+        elif isinstance(up, ast.AugAssign) and node is up.value and deep == 1:
+            return
+        elif isinstance(up, ast.Dict) and deep == 1 and any(key is None and held is node for key, held in zip(up.keys, up.values)):
+            return
+        elif isinstance(up, (ast.Call, ast.keyword)):
+            call = up if isinstance(up, ast.Call) else parent[id(up)]
+            func = call.func if isinstance(call, ast.Call) else None
+            if isinstance(func, ast.Attribute):
+                written = isinstance(func.value, ast.JoinedStr) or (
+                    isinstance(func.value, ast.Constant) and isinstance(func.value.value, str))
+                if func.attr == "join" and written or func.attr == "extend" and deep == 1:
+                    return
+                if func.attr == "add_argument" and isinstance(up, ast.keyword) and up.arg == "choices":
+                    return
+            elif isinstance(func, ast.Name) and func.id in functions:
+                return follow(functions[func.id], call, up, node, deep, keys, table)
+            elif isinstance(func, ast.Name) and isinstance(up, ast.Call) and (
+                    func.id in LOOKERS or func.id in COPIERS and plain or func.id == "dict" and deep == 1
+                    or func.id in PICKERS and plain and up.args == [node]):
+                return
+        out.append((node.lineno, table, unseen))
+
+    def follow(function: ast.FunctionDef, call: ast.Call, up: ast.AST, node: ast.expr, deep: int, keys: bool, table: str) -> None:
+        positional = [one.arg for one in (*function.args.posonlyargs, *function.args.args)]
+        name = None
+        if isinstance(up, ast.keyword):
+            name = up.arg if up.arg in [*positional, *(one.arg for one in function.args.kwonlyargs)] else None
+        elif not any(isinstance(one, ast.Starred) for one in call.args) and call.args.index(node) < len(positional):
+            name = positional[call.args.index(node)]
+        if name is None:
+            out.append((node.lineno, table, unseen))
+        elif (function.name, name, table, deep, keys) not in followed:  # an inner list passes where the mapping may not
+            followed.add((function.name, name, table, deep, keys))
+            out.extend((line, table, unseen) for line, _ in changes(function, {name}, set()))
+            for one in ast.walk(function):
+                if isinstance(one, ast.Name) and one.id == name and isinstance(one.ctx, ast.Load):
+                    use(one, deep, keys, table)
+
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Name) and node.id in tables and isinstance(node.ctx, ast.Load) and id(node) not in mine:
+            if deep := depth(tables[node.id]):
+                use(node, deep, isinstance(tables[node.id], dict), node.id)
+        elif isinstance(node, ast.Attribute) and node.attr in tables:
+            out.append((node.lineno, node.attr, "is reached as an attribute, so another name of this module could change it"))
+        elif isinstance(node, ast.Name) and node.id == "globals":
+            out.append((node.lineno, "*", "can be changed through `globals`"))
+        elif isinstance(node, (ast.Import, ast.ImportFrom)):
+            for alias in node.names:
+                brought = (alias.asname or alias.name).split(".")[0]
+                if brought == "*" or brought in tables:
+                    out.append((node.lineno, brought, "comes in by an import"))
     return sorted(out)
 
 
@@ -198,9 +310,15 @@ def ticket_tables(text: str) -> dict:
         if name not in assigned:
             raise No(f"the table {name} is not there")
         out[name] = value(assigned[name], (name,))
-    if found := changes(tree, used | set(TABLES), assignments):
+    watched = used | set(TABLES)
+    if found := changes(tree, watched, assignments):
         line, name = found[0]
         raise No(f"the table {name} is changed after its assignment, at line {line}: the page would not show the change")
+    held = {name: value(assigned[name], (name,)) for name in watched}
+    if found := handed_on(tree, held, [assigned[name] for name in watched]):
+        line, name, how = found[0]
+        what = "a table of every name" if name == "*" else f"the table {name}"
+        raise No(f"{what} {how}, at line {line}: the page might not show what it holds")
     return out
 
 
@@ -479,31 +597,75 @@ def commands(root: Path) -> str:
     return page(
         "The scripts' commands", [SCRIPTS + "/", *OTHER_SCRIPTS],
         "This page lists what the scripts accept and is not a list of things to run: a command may write, start a job "
-        "or cost tokens, and the how-to guides of this set of documents say which may be run when and by whom.",
+        "or cost tokens.",
         *blocks)
 
 
 # The unsafe paths, from the audit's register
 
 ROWS = ["Status", "Disposition", "Tickets"]
+PATHS = 15  # the register is the list of the fifteen unsafe paths
+MARKS = r"[^A-Za-z\d\n]*"  # spaces and punctuation within a line
+# A heading whose text begins with a number, alone or after "Path" or "No.", whatever marks stand between; a date
+# written yyyy-mm-dd is not taken for one
+NUMBERED = re.compile(rf"^[ \t>]*(?:[-*+][ \t]+)?#{{1,6}}{MARKS}(?:(?:unsafe{MARKS})?paths?{MARKS})?"
+                      rf"(?:(?:no|nr|number)(?![A-Za-z]){MARKS})?(?!\d{{4}}-\d\d-\d\d)\d.*", re.M | re.I)
+# A line that reads as meant for an entry's Since line: it begins with the word, after any marks of a bullet, a number,
+# a quote, a heading or a row; the first cell of a row holds it; or it stands before `(` or `:` near the line's start
+SINCE = re.compile(r"^(?:"
+                   r"(?:[^A-Za-z\d\n]|\d{1,3}[.)]|\[x\])*since(?![A-Za-z])"
+                   r"|[ \t>]*(?:[-*+][ \t]+)?\|?[^|\n]*(?<![A-Za-z])since(?![A-Za-z])[^|\n]*\|"
+                   r"|[^|\n]{0,60}?(?<![A-Za-z])since[*_`~ \t]*[(:]"
+                   r").*", re.M | re.I)
+SINCE_ROW = re.compile(r"\| *Since \(([^()]+)\) *\| *(.*?\S) *\|[ \t]*")
 
 
 def register(text: str) -> list[tuple[int, str, dict[str, str]]]:
-    """(number, title, its rows) of each path under "The register"."""
+    """(number, title, its rows) of each path under "The register". "Since" among the rows is `(when) what`, and is
+    there only for a path that has the line. No for a numbered heading anywhere in the file that is not read as a path,
+    and for a line of an entry that reads as its Since line and is not that one row."""
     found = re.search(r"^## The register\n(.*?)(?=^## |\Z)", text, re.M | re.S)
-    entries = re.split(r"^### ", found[1], flags=re.M)[1:] if found else []
-    if not entries:
+    starts = [found.start(1) + one.start() for one in re.finditer(r"^### ", found[1], re.M)] if found else []
+    if not starts:
         raise No("it has no entry under a heading `## The register`")
+
+    def line(at: int) -> str:
+        return f"line {text.count(chr(10), 0, at) + 1}"
+
+    for heading in NUMBERED.finditer(text):
+        if heading.start() not in starts:
+            raise No(f"{line(heading.start())}: the heading `{heading[0].strip()}` is not read as a path: a path is "
+                     "`### N. Title` under `## The register`")
+    if len(starts) > PATHS:
+        raise No(f"{line(starts[PATHS])}: a path more than the {PATHS} of the register's list")
     out = []
-    for place, entry in enumerate(entries, 1):
-        title = re.fullmatch(rf"{place}\. (.+)", entry.split("\n", 1)[0].strip())
+    for place, (start, entry) in enumerate(zip(starts, re.split(r"^### ", found[1], flags=re.M)[1:]), 1):
+        heading = entry.split("\n", 1)[0].strip()
+        title = re.fullmatch(rf"{place}\. (.+)", heading)
         if not title:
-            raise No(f"path {place}: its heading is not `### {place}. Title`")
+            raise No(f"path {place}: its heading is not `### {place}. Title`, {line(start)} reads `### {heading}`")
         rows = dict(re.findall(rf"^\| *({'|'.join(ROWS)}) *\| *(.*?) *\|[ \t]*$", entry, re.M))
         if lacks := [name for name in ROWS if not rows.get(name)]:
             raise No(f"path {place}: the row {', '.join(lacks)} is missing")
+        since = list(SINCE.finditer(entry))
+        if since:
+            said = SINCE_ROW.fullmatch(since[0][0])
+            if len(since) > 1 or not said:
+                wrong = next((one for one in since if not SINCE_ROW.fullmatch(one[0])), since[-1])
+                raise No(f"path {place}: {line(start + len('### ') + wrong.start())}: its Since line is not one row "
+                         f"`| Since (when) | what |`: {wrong[0][:60]}")
+            rows["Since"] = f"({said[1]}) {said[2]}"
         out.append((place, title[1], rows))
     return out
+
+
+def read_at(text: str) -> str:
+    """The commit of `master` that the register's head says Status was read at; '' when it names none in these words."""
+    head = " ".join(text.split("\n## The register\n")[0].split())
+    found = sorted(set(re.findall(r"commit on `master` \(`([0-9a-f]{7,40})`\)", head)))
+    if len(found) > 1:
+        raise No(f"its head names more than one commit of `master`: {', '.join(found)}")
+    return "".join(found)
 
 
 ID = r"\b[A-Z]{2,}-\d+\b"
@@ -543,20 +705,25 @@ def unsafe_paths(root: Path) -> str:
     def said_in(value: str) -> str:
         return cell(value.replace("\\|", "|"))  # a `|` the register's own table already marks is not marked twice
 
-    rows = []
-    for number, title, said in register(read(root, RISKS)):
+    rows, text = [], read(root, RISKS)
+    for number, title, said in register(text):
         ids = ticket_ids(said["Tickets"])
         if ids is None:
             raise No(f"path {number}: its Tickets row cannot be read as ticket ids and ranges: {said['Tickets']}")
         rows.append([str(number), said_in(title), said_in(said["Status"]), said_in(said["Disposition"]),
-                     ", ".join(ids) or f"none (the register says: {said_in(said['Tickets'])})"])
+                     ", ".join(ids) or f"none (the register says: {said_in(said['Tickets'])})",
+                     said_in(said["Since"]) if "Since" in said else "none (the register has no `Since` line)"])
+    commit = read_at(text)
     unchanged(root, TICKETS, ("tickets", "TICKETS_SHA256"))
     return page(
         "The unsafe paths", [RISKS],
-        "Status and Disposition are what the audit recorded, not today's: a ticket's state is read on "
+        f"Status was read at commit `{commit}` of `master`." if commit else
+        "The register's head does not name, in the words this page reads, the commit Status was read at.",
+        "Status and Disposition are what the audit recorded, not today's. Since is the register's own line on what "
+        "changed afterwards, as of the time it names. A ticket's state today is read on "
         "[the board](../../../agents/tickets/BOARD.md) and in [the closed tickets](../../../agents/tickets/CLOSED.md), "
         f"and `python3 {TICKETS} check` reads every ticket.",
-        table(["Number", "Path", "Status", "Disposition", "Tickets"], rows))
+        table(["Number", "Path", "Status", "Disposition", "Tickets", "Since"], rows))
 
 
 PAGES = {  # name: (what writes it, the source a fault is named after)

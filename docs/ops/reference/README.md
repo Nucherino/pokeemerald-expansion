@@ -69,8 +69,8 @@ That is what it printed on Dec 30, before TLS-109 reached `dev`. `as_of: "2026-1
 
 - Long lines are cut at `...`. Counts, ticket states and the check list differ with your checkout and the day.
 - Row 1 counts the rows of the fifteen-path table. The state of each path is in
-  [The unsafe paths](unsafe-paths.md), its Status and Disposition columns: what the audit recorded on Dec 30, not
-  today's.
+  [The unsafe paths](unsafe-paths.md): its Status and Disposition columns are what the audit recorded on Dec 30,
+  not today's, and its Since column holds the register's line on what changed afterwards, as of the time it names.
 - Rows 3 and 8 show the first line of the help. Row 8 asks one script; put another script's name in its place.
 - Row 12 can make the locks' folder and its guard file, outside the checkout; it takes no lock.
 - Row 15: no script prints a team's dependencies.

@@ -450,6 +450,209 @@ class Reference(unittest.TestCase):
         (self.root / ".git/index").write_bytes(b"cut short")
         self.assert_no_page("push-gate-checks.md", "git's index of this checkout cannot be read")
 
+    def test_what_changed_since(self) -> None:
+        register = "agents/results/audit-dec30/risks.md"
+        self.change(register, "| proposed |\n", "| proposed |\n| Since (Dec 30, 07:35 UTC) | `x \\| y` is **held** now; so is a | b |\n")
+        self.change(register, "# Made up\n", "# Made up\n\nRead at\nthe commit on `master`\n(`0123abc`) by one.\n")
+        text = self.written()["unsafe-paths.md"]
+        self.assertIn("Status was read at commit `0123abc` of `master`.\n", text)
+        self.assertIn("| Number | Path | Status | Disposition | Tickets | Since |", text)
+        self.assertIn("| TLS-001, TLS-002 | (Dec 30, 07:35 UTC) `x \\| y` is **held** now; so is a \\| b |\n", text)
+        self.assertIn("| none (the register says: phase 7) | none (the register has no `Since` line) |\n", text)
+
+    def test_a_register_that_names_no_commit_or_two(self) -> None:
+        self.assertIn("does not name, in the words this page reads, the commit", self.written()["unsafe-paths.md"])
+        (self.root / FOLDER / "unsafe-paths.md").unlink()
+        self.change("agents/results/audit-dec30/risks.md", "# Made up\n",
+                    "# Made up\n\nthe commit on `master` (`0123abc`), then the commit on `master` (`4567def`)\n")
+        done = run(self.root)
+        self.assertEqual(done.returncode, 1, done.stdout + done.stderr)
+        self.assertIn("more than one commit of `master`: 0123abc, 4567def", done.stdout)
+
+    def test_a_since_line_that_cannot_be_read(self) -> None:
+        register = self.root / "agents/results/audit-dec30/risks.md"
+        source = register.read_text()
+        good = "| Since (Dec 30) | held |"
+        for added in ("| Since | held |", "| Since Dec 30 | held |", "| Since (Dec 30) | |", "| Since (Dec 30) | held",
+                      "Since (Dec 30) | held |", "| **Since** (Dec 30) | held |", f"{good}\n{good}"):
+            with self.subTest(added):
+                register.write_text(source.replace("| proposed |\n", f"| proposed |\n{added}\n"))
+                number = source.split("\n").index("| Disposition | proposed |") + 1 + len(added.split("\n"))
+                self.assert_no_page("unsafe-paths.md", f"path 1: line {number}: its Since line is not one row")
+
+    def test_a_path_heading_that_cannot_be_read(self) -> None:
+        register = self.root / "agents/results/audit-dec30/risks.md"
+        source = register.read_text()
+        entry = "### {}. One more\n\n| | |\n|---|---|\n| Status | open |\n| Tickets | TLS-003 |\n| Disposition | proposed |\n\n"
+
+        def line_of(text: str, start: str) -> str:
+            return f"line {next(at for at, line in enumerate(text.split(chr(10)), 1) if line.startswith(start))}:"
+
+        under = "## The register\n\n"
+        later = "## Summary\n"
+        for name, old, new, heading in (
+                ("no space", later, "###16. Glued\n\n" + later, "###16."),
+                ("no space, second", "### 2. ", "###2. ", "###2."),
+                ("a sixteenth under a later heading", later, later + "\n" + entry.format(16), "### 16."),
+                ("indented", later, "  ### 3. Indented\n\n" + later, "  ### 3."),
+                ("another level", later, "#### 3. Deeper\n\n" + later, "#### 3."),
+                ("before the register", under, "### 3. Early\n\n" + under, "### 3.")):
+            with self.subTest(name):
+                text = source.replace(old, new, 1)
+                register.write_text(text)
+                self.assert_no_page("unsafe-paths.md", line_of(text, heading), "is not read as a path")
+        with self.subTest("out of order"):
+            text = source.replace("### 2. ", "### 3. ", 1)
+            register.write_text(text)
+            self.assert_no_page("path 2: its heading is not `### 2. Title`", f"{line_of(text, '### 3.')[:-1]} reads `### 3. The second path`")
+        fifteen = source.replace(later, "".join(entry.format(number) for number in range(3, 16)) + later)
+        with self.subTest("a sixteenth in the register"):
+            text = fifteen.replace(later, entry.format(16) + later)
+            register.write_text(text)
+            self.assert_no_page("unsafe-paths.md", line_of(text, "### 16."), "a path more than the 15")
+        register.write_text(fifteen.replace(later, later + "\n## 2026-12-30 and after\n"))
+        self.assertIn("| 15 | One more |", self.written()["unsafe-paths.md"])
+
+    def test_a_table_that_could_be_changed_without_its_name(self) -> None:
+        handed = "is handed on where it could be changed unseen"
+        ways = [  # what is added at the end of ticket.py, the table named, which of the added lines is named
+            ('for row in MOVES.values():\n    row.append("approved")', "MOVES", 1),
+            ('for state, row in MOVES.items():\n    row.clear()', "MOVES", 1),
+            ('for table in (HELD, SIZES):\n    table.append("big")', "HELD", 1),
+            ('[row.clear() for row in [MOVES["approved"]]]', "MOVES", 1),
+            ('more = SIZES\nmore.append("big")', "SIZES", 1),
+            ('row = MOVES["approved"]\nrow.remove("complete")', "MOVES", 1),
+            ('row = MOVES.get("approved") or []\nrow.append("x")', "MOVES", 1),
+            ('def grow(more=HELD):\n    more.append("x")', "HELD", 1),
+            ('def grow(more):\n    more.append("x")\ngrow(SIZES)', "SIZES", 2),
+            ('def grow(more):\n    more += ["x"]\ngrow(more=SIZES)', "SIZES", 2),
+            ('def grow(more):\n    again = more\ngrow(SIZES)', "SIZES", 2),
+            ('dict.update(MOVES, {"approved": []})', "MOVES", 1),
+            ('dict.update(TEAMS, bugs="X")', "TEAMS", 1),
+            ('list.append(HELD, "x")', "HELD", 1),
+            ("copy = dict(MOVES)", "MOVES", 1),
+            ("import more\nmore.fix(STATES)", "STATES", 2),
+            ("from more import fix\nfix(FIELDS)", "FIELDS", 2),
+            ('print(sorted([], key=SIZES))', "SIZES", 1),
+        ]
+        brought = "comes in by an import"
+        imports = [("from more import SIZES", f"the table SIZES {brought}", 1),
+                   ("import more as HELD", f"the table HELD {brought}", 1),
+                   ("def late():\n    from more import other as ORDER", f"the table ORDER {brought}", 2),
+                   ("from more import *", f"a table of every name {brought}", 1),
+                   ('import more\nmore.SIZES.append("big")',
+                    "the table SIZES is reached as an attribute, so another name of this module could change it", 2),
+                   ('globals()["SIZES"].append("big")', "a table of every name can be changed through `globals`", 1)]
+        handed = "is handed on where it could be changed unseen"
+        named = {added: (f"the table {table} {handed}", at) for added, table, at in ways}
+        named.update({added: (said, at) for added, said, at in imports})
+        for added, line in self.each("agents/tickets/ticket.py", list(named)):
+            said, at = named[added]
+            done = run(self.root)
+            self.assertEqual((done.returncode, done.stderr), (1, ""), done.stdout)
+            self.assertEqual(done.stdout.count("\n"), 1, done.stdout)
+            self.assertIn(f"agents/tickets/ticket.py: {said}, at line {line + at - 1}:", done.stdout)
+            self.assertFalse((self.root / FOLDER).exists())
+
+    def test_a_table_that_is_only_read(self) -> None:
+        read = """def look(states, extra=0):
+    return "x" in states or "|".join(states) + str(len(states))
+
+
+def show(parser, was):
+    look(STATES), look(states=CLOSED)
+    parser.add_argument("state", choices=STATES)
+    legal = MOVES[was] + (["x"] if was in HELD else [])
+    legal += SIZES
+    legal.extend(MOVES.get(was, []))
+    if "x" not in MOVES.get(was, ["x"]) or not MOVES:
+        print(f"{', '.join(TEAMS)} {TEAMS}", [*PRIORITIES, "x"], {**TEAMS}, sorted(MOVES), list(MOVES[was]))
+    for name in FIELDS:
+        print(ORDER[ORDER.index(name):], ORDER[0], TEAMS.items(), TEAMS[name], {state: 1 for state in MOVES})"""
+        for _ in self.each("agents/tickets/ticket.py", [read]):
+            self.written()
+
+    def assert_table_refused(self, ways: list[tuple[str, str, int]]) -> None:
+        """Each (text added to ticket.py, table, which of its lines is named) ends the run with that line."""
+        named = {added: (table, at) for added, table, at in ways}
+        for added, line in self.each("agents/tickets/ticket.py", list(named)):
+            table, at = named[added]
+            done = run(self.root)
+            self.assertEqual((done.returncode, done.stderr), (1, ""), done.stdout)
+            self.assertEqual(done.stdout.count("\n"), 1, done.stdout)
+            self.assertIn(f"the table {table} is handed on where it could be changed unseen, at line {line + at - 1}:", done.stdout)
+            self.assertFalse((self.root / FOLDER).exists())
+
+    def test_a_built_in_that_can_give_the_table_back(self) -> None:
+        self.assert_table_refused([(added, "SIZES", 1) for added in (
+            'min(SIZES, ["z"]).append("n")', 'max([], SIZES).append("n")', 'sum([], SIZES).append("n")',
+            'more = max(SIZES, [], key=len)', 'min([], default=SIZES).append("n")')])
+
+    def test_the_one_argument_of_a_built_in_is_only_read(self) -> None:
+        for _ in self.each("agents/tickets/ticket.py", ['print(min(SIZES), max(MOVES), sum(SIZES), min(FIELDS, default="x"))\n'
+                                                        'print(f"{len(SIZES)}".join(STATES))']):
+            self.written()
+
+    def test_a_helper_handed_an_inner_list_and_then_the_whole_mapping(self) -> None:
+        helper = 'def grow(more):\n    dict(more)["approved"].append("n")\n'
+        inner = 'def unused():\n    grow(MOVES["approved"])\n'
+        whole = "def used():\n    if True:\n        if True:\n            grow(MOVES)\n"  # deeper, so it is looked at second
+        self.assert_table_refused([(helper + inner + whole, "MOVES", 2), (helper + whole + inner, "MOVES", 2)])
+
+    def test_a_join_that_is_not_a_strings(self) -> None:
+        other = 'class J:\n    def join(self, more):\n        more.append("n")\n'
+        self.assert_table_refused([(other + "J().join(SIZES)", "SIZES", 4), (other + "j = J()\nj.join(SIZES)", "SIZES", 5)])
+
+    def test_a_line_meant_as_since(self) -> None:
+        register = self.root / "agents/results/audit-dec30/risks.md"
+        source = register.read_text()
+        at = source.split("\n").index("| Disposition | proposed |") + 2  # the line added after it
+        for added in ("- Since (Dec 30): now held", "+ Since: now held", "1. Since (Dec 30) now held", "> Since then held",
+                      "- [x] Since (Dec 30) held", "#### Since (Dec 30)", "- **Since** (Dec 30): held", "__Since__ (Dec 30): held",
+                      "| Changed since (Dec 30) | now held |", "Changed since (Dec 30) | now held |",
+                      "| What changed since | now held |", "- Changed since (Dec 30): now held", "Changed since: now held"):
+            for after in ("", "| Since (Dec 30) | held |\n"):  # the line is named beside a good row too
+                with self.subTest(added + after):
+                    register.write_text(source.replace("| proposed |\n", f"| proposed |\n{added}\n{after}"))
+                    self.assert_no_page("unsafe-paths.md", f"path 1: line {at}: its Since line is not one row")
+        register.write_text(source.replace("| proposed |\n", "| proposed |\n| Gap | open since Dec 29 (since: then) |\n"
+                                                             "| Sincere | yes |\n"))
+        self.assertIn("| none (the register has no `Since` line) |", self.written()["unsafe-paths.md"])
+
+    def test_a_sixteenth_heading_in_another_spelling(self) -> None:
+        register = self.root / "agents/results/audit-dec30/risks.md"
+        source = register.read_text()
+        entry = "### {}. One more\n\n| | |\n|---|---|\n| Status | open |\n| Tickets | TLS-003 |\n| Disposition | proposed |\n\n"
+        later = "## Summary\n"
+        fifteen = source.replace(later, "".join(entry.format(number) for number in range(3, 16)) + later)
+        for heading in ("### 16: X", "### Path 16. X", "### path 16", "### Path #16: X", "### **16.** X", "### No. 16 X",
+                        "## Unsafe path 16", "### 16-X", "### (16) X", "### 2027. X", "- ### 16. X"):
+            for where, added, why in (("after the register", later + f"\n{heading}\n", "is not read as a path"),
+                                      ("in the register", f"{heading}\n\n" + later, "")):
+                with self.subTest(f"{heading} {where}"):
+                    text = fifteen.replace(later, added)
+                    register.write_text(text)
+                    line = text.split("\n").index(heading) + 1
+                    self.assert_no_page("unsafe-paths.md", f"line {line}:", why)
+        register.write_text(fifteen.replace(later, later + "\n## (2026-12-30) after\n\n## What path 3 says\n\n## Paths left\n"))
+        self.assertIn("| 15 | One more |", self.written()["unsafe-paths.md"])
+
+    def test_no_claim_about_the_how_to_guides(self) -> None:
+        self.assertNotIn("how-to", self.written()["commands.md"])
+
+    def test_the_repositorys_unsafe_paths_hold_the_registers_words(self) -> None:
+        register = (REPO / "agents/results/audit-dec30/risks.md").read_text().split("\n## The register\n")[1].split("\n## ")[0]
+        page = (REPO / FOLDER / "unsafe-paths.md").read_text().split("\n")
+        rows = [line for line in page if line.startswith("| ") and line.split(" | ")[0][2:].isdigit()]
+        entries = register.split("\n### ")[1:]
+        self.assertEqual(len(rows), len(entries))
+        for row, entry in zip(rows, entries):
+            said = dict(line.strip("| ").split(" | ", 1) for line in entry.split("\n") if line.startswith("| ") and " | " in line[2:])
+            cells = row[2:-2].split(" | ")
+            since = [(name.removeprefix("Since "), value) for name, value in said.items() if name.startswith("Since (")]
+            self.assertEqual(cells[2], said["Status"], row[:6])
+            self.assertEqual(cells[5], " ".join(since[0]) if since else "none (the register has no `Since` line)", row[:6])
+
     def test_a_change_beside_a_pinned_function(self) -> None:
         self.change("agents/orchestrator/locks.py", "class Locks:\n", "class Locks:\n    OTHER = 1\n")
         self.written()

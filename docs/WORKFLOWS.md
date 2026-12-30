@@ -871,10 +871,11 @@ with the change. `python3 agents/orchestrator/reference.py --check` writes nothi
 differs or is missing; the orchestrator's tests run it too (`test_reference.py`). When the script says that a
 function has changed, read that function, put right the sentence about it in the script if it is no longer true,
 and set the constant the line names to the new fingerprint, in the same commit. It ends without writing a page
-where a source has a form it does not read (a table of the ticket tool changed after its assignment, an option
-whose name is not a plain text, a range of tickets it cannot read). A hand edit of a page, and a change to
-`risks.md`, to the three `tests/*_check.py` scripts or to `worktree.sh`, is not yet found by the push that makes
-it: the routing table does not ask for the orchestrator's tests there (TLS-120).
+where a source has a form it does not read (a table of the ticket tool changed after its assignment or used in a
+way that could change it, an option whose name is not a plain text, a range of tickets it cannot read, a heading
+of `risks.md` that begins with a number and is not one of its fifteen paths in order, a line that reads as a
+path's Since line and is not its one row `| Since (when) | what |`). A hand edit of a page, and a change of a
+source without its page, is found by the push gate: the routing table asks for the orchestrator's tests there.
 
 The push gate's table may name a file that is not there, as a guard does so that nobody adds it unseen. The page
 writes such a name outside a code span, with "(no such file today)", so that the documents check does not ask for
