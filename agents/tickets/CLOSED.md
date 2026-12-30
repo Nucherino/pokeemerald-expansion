@@ -2,13 +2,14 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (343)
+## Complete (349)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-139](archive/TLS-139-the-ticket-tests-judge-the-real-tickets.md) | tools | engineering | The ticket tests judge the real tickets by the day the tests were written | blocker | 2 | small |  | coder-4 | code-reviewer |
 | [TLS-107](archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) | tools | engineering | A change to a check's own script needs a second party's word | high | 2 | normal |  | coder-1 | code-reviewer |
 | [TLS-168](archive/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 | code-reviewer |
+| [TLS-198](archive/TLS-198-a-players-job-that-fails-at-its-start-wh.md) | tools | engineering | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | high | 2 | normal | **yes** 2026-12-30 | coder-158 | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-098](archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | engineering | A refused run folder has a time limit and a failure state; no job retries without end | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-099](archive/TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | engineering | fleet.sh play starts players only for a validated, authorized job | high | 1 | normal |  | orchestrator | code-reviewer |
@@ -36,6 +37,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-174](archive/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  | coder-118 | code-reviewer |
 | [TLS-175](archive/TLS-175-the-settings-check-reads-a-committed-loc.md) | tools | engineering | The settings check reads a committed local settings file too | normal | 2 | small |  | coder-84 | code-reviewer |
 | [TLS-191](archive/TLS-191-the-guard-over-the-build-files-names-app.md) | tools | engineering | The guard over the build files names `app/makefile` too | normal | 2 | small |  | coder-108 | code-reviewer |
+| [TLS-203](archive/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 | code-reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-009](archive/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md) | docs | documentation | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | normal | 1 | normal |  | doc-keeper-1 | code-reviewer |
@@ -48,6 +50,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-016](archive/DOC-016-the-engineer-s-reference-where-each-fact.md) | docs | documentation | The engineer's reference: where each fact is held, and the pages no document held yet | normal | 1 | normal |  | doc-keeper-24 | code-reviewer |
 | [DOC-017](archive/DOC-017-four-pictures-for-the-engineer-the-push.md) | docs | documentation | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | normal | 1 | normal |  | doc-keeper-26 | code-reviewer |
 | [DOC-019](archive/DOC-019-the-balance-brief-sends-a-simulation-thr.md) | docs | balance | The balance brief sends a simulation through the queue, as the teams' guide says | normal | 1 | small |  | doc-keeper-29 | code-reviewer |
+| [DOC-033](archive/DOC-033-the-pool-machine-s-brief-sends-no-messag.md) | docs | engineering | The pool machine's brief sends no message: its branch is the report | normal | 1 | small |  | doc-keeper-117 | code-reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |
@@ -74,6 +77,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-152](archive/TLS-152-a-collected-simulator-job-keeps-its-sett.md) | tools | balance | A collected simulator job keeps its settings file, and the manifest sets the jobs side by side | normal | 1 | small |  | coder-73 | code-reviewer |
 | [TLS-154](archive/TLS-154-a-round-s-token-rows-are-collected-from.md) | tools | player-experience | A round's token rows are collected from every machine | normal | 1 | normal |  | coder-96 | code-reviewer |
 | [TLS-166](archive/TLS-166-the-reference-pages-say-where-each-unsaf.md) | tools | engineering | The reference pages say where each unsafe path stands today, and the script sees a table changed by another way | normal | 1 | normal |  | coder-104 | code-reviewer |
+| [TLS-184](archive/TLS-184-a-file-named-like-a-standard-module-cann.md) | tools | engineering | A file named like a standard module cannot stand beside the gate's scripts unnoticed | normal | 1 | small |  | coder-154 | code-reviewer |
 | [TLS-186](archive/TLS-186-a-job-s-record-names-the-commit-whose-fi.md) | tools | engineering | A job's record names the commit whose files its command read | normal | 1 | normal |  | coder-103 | code-reviewer |
 | [TLS-188](archive/TLS-188-the-settings-check-sees-a-model-in-a-com.md) | tools | engineering | The settings check sees a model in a command or a skill file, and a second effort in a launcher | normal | 1 | small |  | coder-109 | code-reviewer |
 | [TLS-190](archive/TLS-190-the-queue-gives-no-start-to-a-job-whose.md) | tools | engineering | The queue gives no START to a job whose kind is held to `dev` and whose commit `dev` does not hold | normal | 1 | normal |  | coder-102 | code-reviewer |
@@ -87,12 +91,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-178](archive/TLS-178-the-seat-probe-counts-a-message-once-and.md) | tools | engineering | The seat probe counts a message once, and the cost script's opening text says what a row is | low | 2 | small |  | coder-88 | code-reviewer |
 | [TLS-179](archive/TLS-179-the-ticket-tool-refuses-a-yes-that-would.md) | tools | engineering | The ticket tool refuses a yes that would leave a ticket stuck | low | 2 | small |  | coder-120 | code-reviewer |
 | [TLS-183](archive/TLS-183-the-evidence-check-the-edges-its-reviewe.md) | tools | engineering | The evidence check: the edges its reviewers left open | low | 2 | small |  | coder-90 | code-reviewer |
+| [TLS-185](archive/TLS-185-the-guard-over-what-approves-a-paid-job.md) | tools | engineering | The guard over what approves a paid job also names the scripts that start players | low | 2 | small |  | coder-164 | code-reviewer |
 | [TLS-187](archive/TLS-187-the-workflow-s-test-says-where-its-two-r.md) | tools | engineering | The workflow's test says where its two readers still differ | low | 2 | small |  | coder-86 | code-reviewer |
 | [TLS-192](archive/TLS-192-the-evidence-check-s-opening-text-says-w.md) | tools | engineering | The evidence check's opening text says which lost tree is "not run" | low | 2 | small |  | coder-97 | code-reviewer |
 | [DOC-020](archive/DOC-020-animation-proposals-get-the-cheap-checks.md) | docs | art | Animation proposals get the cheap checks before the owner's pick | low | 1 | small |  | doc-keeper-30 | code-reviewer |
 | [DOC-022](archive/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-48 | code-reviewer |
 | [DOC-026](archive/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  | coder-132 | code-reviewer |
 | [DOC-029](archive/DOC-029-the-reviewer-s-role-file-says-which-verd.md) | docs | documentation | The reviewer's role file says which verdict a change outside the ticket's paths gets | low | 1 | small |  | doc-keeper-53 | code-reviewer |
+| [DOC-031](archive/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  | doc-keeper-82 | code-reviewer |
 | [DOC-032](archive/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 | code-reviewer |
 | [TLS-138](archive/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  | coder-94 | code-reviewer |
 | [TLS-146](archive/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 | code-reviewer |

@@ -3,7 +3,7 @@ id: DOC-031
 team: docs
 owner_team: engineering
 title: Two sentences of `docs/WORKFLOWS.md` that QA found inexact
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -43,6 +43,7 @@ Both sentences say what the scripts do.
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-30: complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit
 
 
 ## Log
@@ -71,3 +72,6 @@ Both sentences say what the scripts do.
 - 2026-12-30, the orchestrator: testing to review.
 - 2026-12-30, code-reviewer: verdict accept for commit ec07588b2312fe181e1c6c413d3648307c3638d1: Merge review of DOC-031 at ec07588b: accept. All 13 sentences stand: 1-5, 8, 10-13 unchanged; 6, 7, 9 reworded or extended around by TLS-184 and TLS-204, still true. Tried 1, 2, 6, 9, 10, 13 in made-up folders; docs, reference and config checks clean.
 - 2026-12-30, orchestrator: The line above is a reviewer's own (the code-reviewer seat; an agent that built and wrote none of this batch; 106,060 tokens for both tickets): the merge review at the batch's tip, asked for because merges of later tickets changed files under this ticket's paths after its own reviewer's verdict. It read every changed line of those files between the reviewed commit and the tip and ran the ticket's own claims again there. QA reads the same commit.
+- 2026-12-30, qa-release: verdict ready for commit ec07588b2312fe181e1c6c413d3648307c3638d1: QA of DOC-031 at 5e9743f4: ready; 13 of 13 sentences hold at ec07588b (12 by made-up folders or runs, 12th by reading sim.py); documents only; docs, reference, config and evidence checks clean.
+- 2026-12-30, orchestrator: The line above is QA's own (the QA seat; an agent that wrote and reviewed none of this batch, in a checkout of its own at `ec07588b`): ready; it tried twelve of the thirteen sentences in made-up folders and read the thirteenth against the simulator's code. The reviewer's word for this commit is the merge review above. Closed on these.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit

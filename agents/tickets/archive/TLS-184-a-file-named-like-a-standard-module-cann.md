@@ -3,7 +3,7 @@ id: TLS-184
 team: tools
 owner_team: engineering
 title: A file named like a standard module cannot stand beside the gate's scripts unnoticed
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -50,6 +50,7 @@ wherever a script is run from, so it cannot reach `dev` unnoticed.
 - On the repository the check ends with 0 faults, and no existing test changes.
 
 ## Decided
+2026-12-30: complete. QA: ready at ec07588b, no must-fix
 
 
 ## Log
@@ -67,3 +68,6 @@ wherever a script is run from, so it cannot reach `dev` unnoticed.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit ec07588b2312fe181e1c6c413d3648307c3638d1: QA of TLS-184 at c52e2ec9: ready; old and new settings check differ only by the fourth line (252 paired runs and own cases); all 8 new tests fail on the old script; no must-fix, notes only.
+- 2026-12-30, orchestrator: The line above is QA's own (the QA seat; an agent that built and reviewed none of this batch, in a checkout of its own at `ec07588b`; the three QA agents of the batch used 743,452 tokens together): ready, no must-fix, no should-fix. Three notes: one changed sentence of a student's page uses the word Python seven lines before the page explains it (to DOC-018's Log); a folder `agents/orchestrator/conf/` with an `__init__.py` would be loaded in place of conf.py by the settings check and by the gate, with no fault and no second party's word asked, as before this change (to TLS-207's Log: the same family as its own subject); and the table reads a file's ending without regard to case where the gate does not, with no practical effect (recorded here only). Closed on QA's word.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at ec07588b, no must-fix

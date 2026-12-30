@@ -3,7 +3,7 @@ id: DOC-033
 team: docs
 owner_team: engineering
 title: The pool machine's brief sends no message: its branch is the report
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -47,6 +47,7 @@ that a pool job has ended say the branch, not a message. No script and no test c
   clean.
 
 ## Decided
+2026-12-30: complete. QA: ready at ec07588b, no must-fix
 
 
 ## Log
@@ -64,3 +65,6 @@ that a pool job has ended say the branch, not a message. No script and no test c
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: On the merged state (fa231e72 with the ticket records on top), by the orchestrator: `cd agents/orchestrator/tests && python3 -m unittest test_run_job test_scheduler`: "Ran 142 tests in 55.489s", OK (18:40:33 to 18:41:29 UTC, no emulator playing). To review; QA reads it with the batch's other documents.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit ec07588b2312fe181e1c6c413d3648307c3638d1: QA of DOC-033 at fa231e72: ready; every path of WORKER.md ends in step 6 but the known step 4 push refusal; its git and run_job steps ran in a made-up repo; test_run_job 58 OK, test_scheduler 84 OK; no message asked.
+- 2026-12-30, orchestrator: The line above is QA's own (the QA seat, as in DOC-031's Log of the same minute): ready, no must-fix: every path of the brief ends in its step 6 but the known one (a refused push in step 4), which is DOC-034, filed at 19:05 UTC with the players' machine brief. Two notes for the cloud run of the approved simulator job: the job's commit must hold this brief as the session's branch does, so the job is queued only after the landing that carries this ticket to `dev` (as planned); and the brief names one of the two test files of run_job.py (to DOC-034). Closed on QA's word.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at ec07588b, no must-fix

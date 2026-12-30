@@ -3,7 +3,7 @@ id: TLS-203
 team: tools
 owner_team: engineering
 title: A top-up's earlier rows come with their settings, and the same rows are one work
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -56,6 +56,7 @@ packed or plain. The simulator's files are not changed.
 - `git diff` over `agents/sim/`, `agents/config/` and `agents/orchestrator/job_auth.py` is empty.
 
 ## Decided
+2026-12-30: complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit
 
 
 ## Log
@@ -75,3 +76,6 @@ packed or plain. The simulator's files are not changed.
 - 2026-12-30, the orchestrator: testing to review.
 - 2026-12-30, code-reviewer: verdict accept for commit ec07588b2312fe181e1c6c413d3648307c3638d1: Merge review of TLS-203 at ec07588b: accept. Only change since a6da8f32 is TLS-198's added test in test_scheduler.py; run_job.py, scheduler.py and test_run_job.py are unchanged; 152 tests of the three files OK; docs, reference, config and evidence checks clean.
 - 2026-12-30, orchestrator: The line above is a reviewer's own (the code-reviewer seat; an agent that built and wrote none of this batch; 106,060 tokens for both tickets): the merge review at the batch's tip, asked for because merges of later tickets changed files under this ticket's paths after its own reviewer's verdict. It read every changed line of those files between the reviewed commit and the tip and ran the ticket's own claims again there. QA reads the same commit.
+- 2026-12-30, qa-release: verdict ready for commit ec07588b2312fe181e1c6c413d3648307c3638d1: QA of TLS-203 at 4edf9a11: ready; old against new in made-up repositories (30 cases): nothing refused before runs now, jobs without builds_on behave as before, packed and plain rows are one work; the 7 new tests fail on the old scripts (27 failures, 4 errors); notes only.
+- 2026-12-30, orchestrator: The line above is QA's own (the QA seat; an agent that built and reviewed none of this batch, in a checkout of its own at `ec07588b`; the three QA agents of the batch used 743,452 tokens together): ready, no must-fix, no should-fix. Its three notes: the opening text of run_job.py says a later try of a played-mode top-up is refused, which holds only while the earlier try's settings file is there (TLS-206, accepted and being merged, refuses such a top-up altogether); where the second of two writes fails, the first file stays and the job is refused, which a later try accepts; and old against new in 30 cases only adds refusals. The first two go to the builder of TLS-143, whose paths hold run_job.py. The reviewer's word for this commit is the merge review above. Closed on these.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at ec07588b, no must-fix; the merge reviewer accepted at the same commit

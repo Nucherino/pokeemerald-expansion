@@ -3,7 +3,7 @@ id: TLS-185
 team: tools
 owner_team: engineering
 title: The guard over what approves a paid job also names the scripts that start players
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -44,6 +44,7 @@ changes what approves the job.
 - `python3 agents/orchestrator/pre_push.py --list --base origin/dev` reads the table as whole.
 
 ## Decided
+2026-12-30: complete. QA: ready at ec07588b, no must-fix
 
 
 ## Log
@@ -64,3 +65,6 @@ changes what approves the job.
 - 2026-12-30, the orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: On the merged state (5693749b), run by the orchestrator in the main checkout, 18:20:22 to 18:23:16 UTC, while another checkout's four emulators played: `python3 -m unittest test_routing test_pre_push test_reference`: 'Ran 135 tests in 173.680s', OK.
 - 2026-12-30, the orchestrator: testing to review.
+- 2026-12-30, qa-release: verdict ready for commit ec07588b2312fe181e1c6c413d3648307c3638d1: QA of TLS-185 at 5693749b: ready; the guard approvals gains exactly batch.sh, playthrough.py and interview.py, no check or other guard changes; its test fails 3 times on the old table and on a dropped or widened line.
+- 2026-12-30, orchestrator: The line above is QA's own (the QA seat, as in TLS-184's Log of the same minute): ready, no must-fix, no should-fix: the guard gains exactly the three scripts, and its test fails on the old table and on a dropped or widened line. What the guard does not name (the three files those scripts load or start) is point 42 of the owner's page. Closed on QA's word.
+- 2026-12-30, the orchestrator: review to complete. QA: ready at ec07588b, no must-fix
