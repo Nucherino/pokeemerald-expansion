@@ -1652,9 +1652,12 @@ Times are UTC, Dec 30.
   path 14 and the page written from it; merged at 17:51 as one commit (`db5aa329`), in testing: the two test
   files run on the merged state while the landing's story check still holds the emulators.
 - 17:48: TLS-185 to its builder (the guard `approvals` also names the three scripts that start players; the
-  generated page joined its paths). Three code lines run: TLS-172 (second coder done at 17:51, its reviewer
-  reads), TLS-206 (its reviewer asked for a fix; the second coder works), TLS-185. A gap the documents' reviewer
-  of TLS-204 found in the gate's table (a script named like `agents/results/.x` asks for no settings check) is
-  kept in TLS-185's Log as outside that ticket, and in this record for the cross-team findings.
+  generated page joined its paths). Three code lines run: TLS-172 (its second coder ended by 17:50, its reviewer
+  reads), TLS-206 (accepted with one should-fix, which a second coder puts right), TLS-185. A gap the documents'
+  reviewer of TLS-204 found in the gate's table (a script named like `agents/results/.x` asks for no settings
+  check) is kept in TLS-185's Log as outside that ticket, and in this record for the cross-team findings.
+  (Corrected at 17:54: this entry first said 'done at 17:51' and 'its reviewer asked for a fix'; the line's own
+  record says 17:50 and a verdict of accept. The first words were read off a list of running steps, not off the
+  record.)
 - 17:49: the tests' record gained batch I's three rows and the run of 17:42; the ledger's ticket table and the
   registry's states were written again from the tickets (129 audit tickets: 88 complete).
