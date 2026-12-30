@@ -12,7 +12,7 @@ size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/implementation-status.md, section 5, items 1 and 2; agents/results/audit-dec30/ledger.md, section 4, O4
-depends_on: TLS-108, TLS-109
+depends_on: TLS-108, TLS-109, TLS-121
 paths: .claude/settings.json, agents/players/fleet.sh, agents/players/README.md, agents/players/fleet_machine.md, agents/orchestrator/job_auth.py, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
 assignee: -
 reviewer: -
@@ -54,3 +54,5 @@ when a session types it; a players job reaches it only as the command of a queue
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-108, TLS-109' (it was '-').
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: one queue command. Replace it with the single command 'python3 agents/orchestrator/run_job.py ...', which starts only a job that the queue on dev holds, approved, on its own commit and ROM. Check VMs need it to run unattended."
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-30, the orchestrator: depends_on set to 'TLS-108, TLS-109, TLS-121' (it was 'TLS-108, TLS-109').
+- 2026-12-30, the orchestrator: sequenced by the orchestrator: built after TLS-121, because the one command the settings will allow (run_job.py ID --slot N) must first read the approval, the pool's settings and the kinds from dev (QA of TLS-108 showed that today it reads them from the job's own checkout)

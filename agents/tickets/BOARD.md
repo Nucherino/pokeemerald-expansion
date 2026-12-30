@@ -11,7 +11,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-124](open/TLS-124-the-ticket-tool-s-check-finds-what-its-m.md) | tools | engineering | The ticket tool's check finds what its moves refuse | normal | 1 | normal |  | coder-11 | code-reviewer |
 | [TLS-126](open/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  | coder-12 | code-reviewer |
 
-## Implementing (4)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,8 +19,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-121](open/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 |  |
 | [TLS-142](open/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
+| [TLS-125](open/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 |  |
 
-## Approved (10)
+## Approved (9)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -32,7 +33,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-116](open/TLS-116-the-push-hook-is-installed-by-a-machine.md) | tools | engineering | The push hook is installed by a machine's setup, and the gate says when it is missing | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-119](open/TLS-119-the-workflow-on-github-runs-the-checks-o.md) | tools | engineering | The workflow on GitHub runs the checks of the routing table | normal | 1 | normal |  |  |  |
 | [TLS-122](open/TLS-122-the-queue-can-withdraw-a-job.md) | tools | engineering | The queue can withdraw a job | normal | 1 | small |  |  |  |
-| [TLS-125](open/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  |  |  |
 | [TLS-141](open/TLS-141-a-change-to-what-approves-a-paid-job-nee.md) | tools | engineering | A change to what approves a paid job needs a second party's word | normal | 1 | small |  |  |  |
 
 ## Proposed (12)

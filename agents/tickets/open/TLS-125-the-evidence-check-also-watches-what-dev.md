@@ -3,7 +3,7 @@ id: TLS-125
 team: tools
 owner_team: engineering
 title: The evidence check also watches what dev already holds
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings ev-1 (confirmed), ev-5 (partly)
 depends_on: TLS-107
 paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
-assignee: -
+assignee: coder-19
 reviewer: -
 tests: python3 tests/evidence_check.py; python3 tests/tools_check.py
 tokens: 0
@@ -53,3 +53,5 @@ changed or missing, unless the list of allowed changes names it.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. a tool fix found by the audit of Dec 30 and confirmed by a verifier that did not find it; no decision about the game or about paid work
+- 2026-12-30, the orchestrator: assignee set to 'coder-19' (it was '-').
+- 2026-12-30, orchestrator: approved to implementing.
