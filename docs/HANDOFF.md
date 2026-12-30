@@ -185,14 +185,15 @@ ends). No player and no simulator job has been started. One simulator job is app
   the next batch:** a top-up's earlier rows come with the settings they were fought under (TLS-203; its open point, a
   top-up in the simulator's played mode, is TLS-206, approved and not built). **With their builders (worktrees
   `/home/user/wt/TLS-184`, `TLS-172`, `TLS-204`, `DOC-031`; three coders is the limit, a writer of documents works
-  beside them):** two ways of writing a flag that the settings check missed (TLS-184); the ticket tool's refusal to
-  close without QA (TLS-172); the gate's table asks for the settings check in three more cases (TLS-204); thirteen
-  inexact sentences of three documents (DOC-031; its first writer ended without a report and without a change at
-  17:12, and a new one was started). **How the documents of code tickets are written since 16:50:** by one writer at a
-  time (the teams' guide: no file of a writer's is another writer's). A code ticket's line ends at its reviewer's
-  accept. The accepted code of a batch is put on one branch, one writer writes the batch's documents there, one
-  reviewer reads them, and each ticket then goes onto the audit's branch as one commit. Until then each ticket had a
-  writer of its own, and twice two of them wrote in `docs/WORKFLOWS.md` at once (git merged the passages; nothing was
+  beside them):** the settings check's fault for a file named like a standard module (TLS-184); the ticket tool's
+  refusal to close without QA (TLS-172); the gate's table asks for the settings check in three more cases
+  (TLS-204); thirteen inexact sentences of three documents (DOC-031; its first writer ended without a report and
+  without a change at 17:12, and a new one was started). **How the documents of code tickets are written since
+  16:50:** by one writer at a time (the teams' guide: no file of a writer's is another writer's). A code ticket's
+  line ends at its reviewer's accept. The accepted code of a batch is put on one branch, one writer writes the
+  batch's documents there, one reviewer reads them, and each ticket then goes onto the audit's branch as one
+  commit. Until then each ticket had a writer of its own, and twice two of them wrote in `docs/WORKFLOWS.md` at
+  once (git merged the passages; nothing was
   lost). And one reviewer reads, at the batch's last commit, every ticket whose files a later merge changed again: the
   ticket tool counts a verdict only for the files it was given for. The notes for the tickets not yet built are in the
   orchestrator's scratch folder (`wave11/`, `wave12/`; not in the repository), and so is the runbook for the simulator
