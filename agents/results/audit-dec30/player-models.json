@@ -1,0 +1,686 @@
+{
+ "about": "The two lines of round 4's players compared from stored evidence (the owner's question of Dec 30, O53). Written by the orchestrator from the results of five agents; the numbers are the QA agent's own recomputation.",
+ "lines": {
+  "S": "tag r4s: 18 games, one a type, Sonnet at low effort",
+  "H": "tags r4e and r4f: 108 games, six a type, Haiku at high effort"
+ },
+ "agents": {
+  "count": 5,
+  "tokens": 1048129,
+  "seconds": 872,
+  "returned": [
+   "blind rater 1",
+   "blind rater 2",
+   "reader of the round's tickets",
+   "QA (recomputes, holds the key)"
+  ],
+  "no_result": [
+   "blind matcher of the 103 reports labelled bug"
+  ]
+ },
+ "numbers": [
+  {
+   "measure": "Games (S = tag r4s, Sonnet low effort; H = r4e + r4f, Haiku high effort)",
+   "line_s": "18",
+   "line_h": "108",
+   "note": "S has 1 game a type; H has 6 (3 starters x 2 travel ways)"
+  },
+  {
+   "measure": "Reports",
+   "line_s": "318",
+   "line_h": "1868",
+   "note": "matches the csv 'bugs' column in all 126 games"
+  },
+  {
+   "measure": "Reports by label: review / ui / issue / bug / idea",
+   "line_s": "167 / 99 / 18 / 32 / 2",
+   "line_h": "977 / 520 / 299 / 71 / 1"
+  },
+  {
+   "measure": "Dollars (players only)",
+   "line_s": "$61.11",
+   "line_h": "$56.14",
+   "note": "excludes interviewers and caretakers"
+  },
+  {
+   "measure": "Thousand weighted tokens",
+   "line_s": "42,329",
+   "line_h": "562,266"
+  },
+  {
+   "measure": "Reports a game",
+   "line_s": "17.67",
+   "line_h": "17.30",
+   "note": "reviews a game 9.3 / 9.1, ui 5.5 / 4.8: the players' instructions ask for both after each Badge"
+  },
+  {
+   "measure": "Reports a dollar",
+   "line_s": "5.20",
+   "line_h": "33.3"
+  },
+  {
+   "measure": "Dollars a game / a report",
+   "line_s": "$3.40 / $0.192",
+   "line_h": "$0.52 / $0.030"
+  },
+  {
+   "measure": "'bug'-labelled reports a game / a dollar",
+   "line_s": "1.78 / 0.52",
+   "line_h": "0.66 / 1.27"
+  },
+  {
+   "measure": "Lost trainer fights a game",
+   "line_s": "3.3",
+   "line_h": "10.3",
+   "note": "the two lines did not have the same play to report on"
+  },
+  {
+   "measure": "Blind sample",
+   "line_s": "81 reports",
+   "line_h": "80 reports",
+   "note": "161 in all; each line's own label mix; 95% Wilson intervals below"
+  },
+  {
+   "measure": "About the game, rater 1",
+   "line_s": "69/81 = 85% [76, 91]",
+   "line_h": "62/80 = 78% [67, 85]",
+   "note": "not separated"
+  },
+  {
+   "measure": "About the game, rater 2",
+   "line_s": "63/81 = 78% [68, 86]",
+   "line_h": "53/80 = 66% [55, 76]",
+   "note": "not separated"
+  },
+  {
+   "measure": "About the game, mean",
+   "line_s": "66/81 = 81% [72, 88]",
+   "line_h": "57.5/80 = 72% [61, 81]",
+   "note": "difference -3 to +22 points: not separated"
+  },
+  {
+   "measure": "Actionable, rater 1 / rater 2",
+   "line_s": "57/81 = 70% [60, 79] / 63/81 = 78% [68, 86]",
+   "line_h": "55/80 = 69% [58, 78] / 51/80 = 64% [53, 73]",
+   "note": "not separated for either"
+  },
+  {
+   "measure": "Actionable, mean",
+   "line_s": "60/81 = 74% [64, 82]",
+   "line_h": "53/80 = 66% [55, 76]",
+   "note": "difference -6 to +22 points: not separated"
+  },
+  {
+   "measure": "Actionable and about the game, mean",
+   "line_s": "58/81 = 72% [61, 80]",
+   "line_h": "47.5/80 = 59% [48, 70]",
+   "note": "mean not separated (-2 to +26); separated for rater 2 alone (+3 to +31), not for rater 1"
+  },
+  {
+   "measure": "Mean 'specific', rater 1 / rater 2 / mean",
+   "line_s": "1.51 / 1.51 / 1.51 [1.40, 1.62]",
+   "line_h": "1.51 / 1.41 / 1.46 [1.36, 1.57]",
+   "note": "not separated; raters used only 1 and 2"
+  },
+  {
+   "measure": "Mean 'insight', rater 1 / rater 2 / mean",
+   "line_s": "1.19 / 1.01 / 1.10 [0.97, 1.23]",
+   "line_h": "1.14 / 0.95 / 1.04 [0.90, 1.19]",
+   "note": "not separated"
+  },
+  {
+   "measure": "Share with insight 2, mean",
+   "line_s": "20.5/81 = 25% [17, 36]",
+   "line_h": "21.5/80 = 27% [18, 38]",
+   "note": "not separated"
+  },
+  {
+   "measure": "Faults rated major or blocker, mean (severity other than none)",
+   "line_s": "11.5/66 = 17% [10, 28]",
+   "line_h": "16/64.5 = 25% [16, 37]",
+   "note": "difference -21 to +7: not separated"
+  },
+  {
+   "measure": "Label right, mean",
+   "line_s": "81/81 = 100% [96, 100]",
+   "line_h": "73/80 = 91% [83, 96]",
+   "note": "SEPARATED, for both raters and in a bootstrap over games"
+  },
+  {
+   "measure": "About the test tool, mean",
+   "line_s": "2/81 = 2.5% [1, 9]",
+   "line_h": "6/80 = 7.5% [4, 15]",
+   "note": "not separated"
+  },
+  {
+   "measure": "Rater agreement, all 161: about / actionable",
+   "line_s": "88.8%, kappa 0.71 / 92.5%, kappa 0.82",
+   "line_h": "same figure (both lines together)",
+   "note": "within S: 75/81 and 75/81; within H: 68/80 and 74/80"
+  },
+  {
+   "measure": "Rater agreement, all 161: specific / insight",
+   "line_s": "95.0% exact, r 0.91 / 82.0% exact, r 0.83",
+   "line_h": "same figure (both lines together)",
+   "note": "never more than 1 apart"
+  },
+  {
+   "measure": "Expected actionable reports, total",
+   "line_s": "236 [202, 262]",
+   "line_h": "1238 [1034, 1413]",
+   "note": "sample share x line's reports"
+  },
+  {
+   "measure": "Expected actionable reports a game",
+   "line_s": "13.1 [11.2, 14.6]",
+   "line_h": "11.5 [9.6, 13.1]"
+  },
+  {
+   "measure": "Expected actionable reports a dollar",
+   "line_s": "3.85 [3.31, 4.29]",
+   "line_h": "22.0 [18.4, 25.2]"
+  },
+  {
+   "measure": "Dollars per actionable report",
+   "line_s": "$0.26 [0.23, 0.30]",
+   "line_h": "$0.045 [0.040, 0.054]"
+  },
+  {
+   "measure": "Expected insight-2 reports a game / a dollar",
+   "line_s": "4.5 [3.0, 6.3] / 1.32 [0.89, 1.86]",
+   "line_h": "4.7 [3.2, 6.5] / 8.9 [6.1, 12.5]"
+  },
+  {
+   "measure": "Dollars per insight-2 report",
+   "line_s": "$0.76 [0.54, 1.12]",
+   "line_h": "$0.11 [0.08, 0.16]"
+  },
+  {
+   "measure": "'bug' reports backed by a completed ticket, game or tool (QA's own match)",
+   "line_s": "14/32 = 44% [28, 61]",
+   "line_h": "6/71 = 8% [4, 17]",
+   "note": "single checker; the planned matcher returned nothing"
+  },
+  {
+   "measure": "of these: game fault / test-tool fault",
+   "line_s": "4 / 10",
+   "line_h": "3 / 3"
+  },
+  {
+   "measure": "'bug' reports: ticket rejected, behaviour kept / checked as not a fault / unsettled",
+   "line_s": "2 / 6 / 10",
+   "line_h": "0 / 36 / 29",
+   "note": "if every unsettled one were real: at most 75% S, 49% H"
+  },
+  {
+   "measure": "Distinct ticket-backed faults from 'bug' reports / only this line",
+   "line_s": "7 / 6",
+   "line_h": "2 / 1",
+   "note": "one shared (TLS-075); game faults alone: S 3, H 1"
+  },
+  {
+   "measure": "Ticket-backed 'bug' reports a game / a dollar",
+   "line_s": "0.78 / 0.23",
+   "line_h": "0.056 / 0.11"
+  },
+  {
+   "measure": "Distinct ticket-backed faults a game / a dollar",
+   "line_s": "0.39 / 0.115",
+   "line_h": "0.019 / 0.036",
+   "note": "distinct counts saturate with more games; do not scale them"
+  },
+  {
+   "measure": "Round-4 tickets (24) with a supporting report, any label",
+   "line_s": "12",
+   "line_h": "13",
+   "note": "only this line: 6 and 7; both 6; neither 5"
+  },
+  {
+   "measure": "Tickets supported a game / a dollar",
+   "line_s": "0.67 / 0.20",
+   "line_h": "0.12 / 0.23",
+   "note": "at 18 games H would be expected to reach about 8 of the 24"
+  },
+  {
+   "measure": "Game tickets only (13) with a supporting report",
+   "line_s": "8",
+   "line_h": "9",
+   "note": "only this line: 4 and 5"
+  },
+  {
+   "measure": "Interview answers (not rated by anyone)",
+   "line_s": "84",
+   "line_h": "875",
+   "note": "959 in all"
+  }
+ ],
+ "raters_agreement": "The raters agree well: about 88.8% (kappa 0.71), actionable 92.5% (0.82), specific 95.0% (kappa 0.90, r 0.91), insight 82.0% (0.70, r 0.83), severity 81.4% (0.72), label right 98.8% (0.85). Both point the same way on every line difference. Rater 2 is harsher on H: its \"actionable and about the game\" gap separates the lines and rater 1's does not. Two agents of the same kind agreeing shows consistency, not truth.",
+ "qa_findings": [
+  "RECOMMENDATION: not-ready as the four-analyst result, because one analysis is missing. The rest holds and can go to the owner if the bug-report figures are labelled as QA's own single check.",
+  "MUST-FIX: the bug matcher returned null. Its folder (the scratch folder of analyst-bugs) holds only glyphs.png, with no rows. Step 3 had no input. I matched the 103 reports myself; nobody has checked that match.",
+  "SHOULD-FIX: 'as many reports' is largely set by the instructions. agents/players/playthrough.py asks for a review and a named screen after every Badge. Reviews plus ui are 84% of S and 80% of H, so reports a game (17.7 / 17.3) is no measure of the model.",
+  "SHOULD-FIX: the 'bug' label alone misleads. It shows 44% against 8% ticket-backed, but H filed real faults under other labels (the ticket analyst has 9 H games on the TLS-075 glyphs). By tickets over all labels it is 12 against 13 of 24.",
+  "SHOULD-FIX (for the orchestrator, outside the comparison): seven H 'bug' reports say that after a whiteout Badges read 0 or money exceeds the cap (B021, B036, B037, B041, B055, B058, B084). Money such as 1,176,941,710 looks like a bad read by the tool. My search of tickets and known_not_faults.md for this found no entry. Unsettled, not confirmed.",
+  "NOTE: ticket analyst. Its tables reproduce from its own script (S only 6, H only 7, both 6, neither 5; 32 and 138 ticket-and-game hits). Its 'which line the tickets cite: S 5, H 9, both 3, neither 7' does not match a count of run names in the ticket files: S 5, H 11, both 3, neither 5. It may have used a stricter, unstated meaning of 'cite'.",
+  "NOTE: ticket analyst was not blind and built its hit sets by keyword search. Its per-game advantage for S is partly saturation, which it does say: 18 H games would reach about 8 of 24 against S's 12.",
+  "NOTE: raters. Both rating sets are complete (161, R001-R161 once each) and their totals match their summaries. No sign of unblinding: no run tag or model name in the blinded text, and the working scripts open only the blind file. Rater 2 kept only a compact table; its stated hand change (R003) is real (6 false labels). I did not compare the pasted rows one by one with the files.",
+  "NOTE: the raters' one clear difference (label right) is made of H reports only: R003, R093, R123, R134, R138, R140, R156, R158 (by one or both raters). They are mostly tool output taken for a game screen, or a player's own mistake.",
+  "NOTE: the mapping of line to model is not only in rounds.md. The Dec 27 row gives the counts 108 and 18; docs/HANDOFF.md ('A round of play testers') and TLS-080 name r4s as Sonnet. No status.json of round 4 records a model, and round.json says unknown.",
+  "NOTE: the orchestrator's counts.json and all_reports.jsonl are right. The sample is 81 S and 80 H, not 80 a line (rounding by label)."
+ ],
+ "limits": [
+  "Model is not the only difference: S ran at low effort and H at high, so no gap or lack of one can be credited to the model alone.",
+  "S played one game a type and H six, over 18 games against 108, so H repeats the same subjects far more often.",
+  "Starters and the ways of play differ: S had one starter a type and alternated explorer and flyer, H had all three starters both ways, and S lost 3.3 trainer fights a game against 10.3.",
+  "The stored game files do not record the model of any game; the mapping rests on the round's record and the handoff.",
+  "A blind text rating cannot show whether a claim is true, only whether it is detailed and could be acted on.",
+  "With 81 and 80 reports, differences under roughly 15 points cannot be seen, and reports from one game are not independent (a bootstrap over games changed no conclusion).",
+  "The raters are agents of the same project (its analyst seat is Sonnet by default), so a liking for Sonnet's own style cannot be ruled out.",
+  "Tickets were filed by leads who read these very reports, so 'ticket-backed' also reflects what the leads noticed among 2,186 of them.",
+  "The bug match is one checker's, mostly blind: I had seen the key's first dozen entries and some run names in ticket text before fixing the verdicts.",
+  "Dollars are the client's figures for sessions that ended by themselves, without interviewers or caretakers; they fit list prices, but I checked them against no bill.",
+  "The 959 interview answers, where recommendations were also given, were rated by nobody."
+ ],
+ "qa_checks": [
+  {
+   "what": "Games, reports, labels, dollars, weighted tokens per line: my own parser over 126 bugs.md files and playthrough_runs.csv",
+   "result": "Held: every figure equals counts.json; 0 mismatches between report counts and the csv; 2,186 rows of all_reports.jsonl equal my parse"
+  },
+  {
+   "what": "Stored dollars against list prices",
+   "result": "$0.100 (H) and $1.44 (S) per million weighted tokens; consistent with current Haiku and Sonnet tier prices. Model versions are not stored, no bill checked"
+  },
+  {
+   "what": "Sample against key and stored files",
+   "result": "Held: 161 unique reports, text and label identical, line field consistent; 81 S (17 games), 80 H (57 games)"
+  },
+  {
+   "what": "Rating files",
+   "result": "Rater 1 ratings.json and rater 2 compact table (with R003 change): 161 each, totals equal both summaries"
+  },
+  {
+   "what": "Shares, intervals, bootstrap, agreement",
+   "result": "Computed by my own script; only 'label right' separates for both raters and the mean"
+  },
+  {
+   "what": "Bug matcher's rows",
+   "result": "NOT DONE: there are none. No spot-check of the matcher was possible"
+  },
+  {
+   "what": "My own match of 103 'bug' reports (verdicts fixed before the join)",
+   "result": "13 of the 103 are test-tool faults with tickets, 7 game faults, 2 kept behaviour, 42 checked as not a fault, 39 unsettled; key rows all match"
+  },
+  {
+   "what": "Spot-check B030 (S) against BUG-014",
+   "result": "Holds: the ticket names this run and report"
+  },
+  {
+   "what": "Spot-check B065 (S) against BUG-015",
+   "result": "Holds: totem on the storm cave's mouth at (9,6)"
+  },
+  {
+   "what": "Spot-check B004 (S) against TLS-081",
+   "result": "Holds: Shedinja and Ninjask share a party number"
+  },
+  {
+   "what": "Spot-check B017 (S) against TLS-079",
+   "result": "Holds: 'NOT caught' after a catch that worked"
+  },
+  {
+   "what": "Spot-check B092 (S) against TLS-080",
+   "result": "Holds: the ticket lists the Stunky of the Dark run"
+  },
+  {
+   "what": "Spot-check B008 (H) against TXT-027",
+   "result": "Holds: the ticket names electric-average-0-r4f"
+  },
+  {
+   "what": "Spot-check B012 (S) against TLS-075",
+   "result": "Holds: the ticket names the dark run's PokeNav glyphs"
+  },
+  {
+   "what": "Spot-check B018 (H) Glalie Body Slam",
+   "result": "Not a fault holds: SPECIES_GLALIE_MEGA has Refrigerate; also in known_not_faults.md"
+  },
+  {
+   "what": "Spot-check B098 (H) Magnezone immune to Bulldoze",
+   "result": "Rests on known_not_faults.md (Magnet Rise). One S 'issue' report says it happens from turn 1; I did not prove the move was used"
+  },
+  {
+   "what": "Spot-check B083 (H) 'WHITNEY' speaker name",
+   "result": "Not a fault holds: docs/STORY.md names Whitney as a mentor"
+  },
+  {
+   "what": "Ticket side: tally rerun",
+   "result": "Its counts reproduce exactly"
+  },
+  {
+   "what": "Ticket side: 8 tickets searched in all reports (UI-028, UI-030, BUG-014, TLS-081, TLS-079, TXT-027, TXT-029, TXT-030)",
+   "result": "All 8 hold as to which lines reported them; excluded keyword hits were other subjects"
+  },
+  {
+   "what": "Interview answer count",
+   "result": "84 (S) + 875 (H) = 959 by my count of entry lines"
+  },
+  {
+   "what": "Repository untouched",
+   "result": "git status clean; scratch 1.2 MB. HEAD moved from 76e6f879 to 7fbcba71 during the work by someone else's ticket commit, with none of the evidence I read changed apart from ticket files"
+  }
+ ],
+ "qa_not_done": "No spot-check of the bug matcher (it gave no rows). The 39 unsettled bug reports are not settled. Interview answers were not rated. The ticket analyst's reading of interviews for BAL-019 and its BAL-020 'Elite Four easy' counts were not checked. No report picture was looked at. The pasted rating rows were not compared one by one with the raters' files. No repository check, build, emulator, player, simulator or ticket command was run (there is no change to check).",
+ "raters": {
+  "rater_1": {
+   "summary": "I rated all 161 reports: 131 game, 17 opinion, 8 tool, 4 player mistake, 1 unclear; 112 actionable; insight 2 for 49, 1 for 89, 0 for 23. The good ones name a screen or fight, say what happened with a number or comparison (damage, turns, levels, which move fails against whom) and say what to change. The poor ones are score-first recaps that mix praise with several mild \"dragged a bit\" remarks, so no single ticket falls out. Screen and UI reports are usually precise and ready to file but rarely bear on design or balance, while reports of unwinnable or trivial bosses carry the most weight. A few weak ones mistake tool output or ordinary Emerald or design behaviour for a game fault, which a file or code check would catch.",
+   "not_done": "Every id was rated (a script confirmed R001 to R161, each once). No claim was checked against code or the game; the notes that doubt a claim (R016, R093, R108, R116, R140, R156 and the like) rest on the text, STORY.md, DESIGN.md or general Emerald knowledge. Borderline calls on \"actionable\" and on severity in mixed reviews are judgement and may differ from another rater's. I opened neither the key nor the open folder, and did not learn which line any report came from. My working files are in the scratch folder of analyst-rater-1/."
+  },
+  "rater_2": {
+   "summary": "I rated all 161: 116 about the game, 32 overall opinion, 8 about the test tools, 3 player mistakes and 2 unclear; specific was 2 for 74 and 1 for 87, 114 are actionable, and insight was 2 for 35, 1 for 88 and 0 for 38. The strongest reports name the fight or screen and give numbers or exact wording, then say what should change (for example R016, R028, R053, R091, R133). The weak ones are mostly score-led reviews that mix praise with a passing 'it dragged' and ask for no change, so their evidence rarely ends in a conclusion. Screen reports are nearly always specific and fileable but seldom bear on a design or balance decision. Several read as faults of the game while likely being the test tools or the player's misreading (R003, R134, R138, R140, R156, R158), and I judged these from the text and general Pokémon knowledge only.",
+   "not_done": "No claim was checked against code, the ROM or data, so 'actionable' and 'severity' take each report at its word; I read only a few lines of docs/DESIGN.md (party healing after Elite Four rooms, retypes) and did not read STORY.md. I did not open the key or open folders and learned nothing about which line any report is from. The count and id check (161, R001 to R161 once each) ran on my compact table in the scratch folder of analyst-rater-2/r.txt, from which these ratings were typed; after that check I changed one value while typing, R003 label_right to false, so 6 are false and not the table's 5."
+  }
+ },
+ "tickets_of_the_round": {
+  "summary": "Result: from the tickets' side, neither line's reports were clearly worth more for the money. Per game, line S (18 games, $61.11) was worth much more than line H (108 games, $56.14).\n\nThe 24 listed tickets:\n- Reported by S only: 6 (BUG-013, BUG-014, BUG-015, TLS-079, TLS-081, UI-028).\n- Reported by H only: 7 (BAL-021, TLS-068, TLS-076, TXT-027, TXT-029, TXT-030, UI-029).\n- By both: 6 (BAL-018, BAL-019, BAL-020, TLS-075, TLS-080, TXT-028).\n- By neither: 5 (DOC-003, TLS-077, TLS-078, TLS-083, TLS-084).\n\nIn all, S reported 12 and H 13.\n\n| | Line S | Line H |\n|---|---|---|\n| Tickets reported, per game | 12/18 = 0.67 | 13/108 = 0.12 |\n| Tickets reported, per dollar | 0.20 | 0.23 |\n| Only this line, per game | 6/18 = 0.33 | 7/108 = 0.065 |\n| Only this line, per dollar | 0.10 | 0.125 |\n| Ticket-and-game hits, per game | 32 (1.8) | 138 (1.3) |\n\nH's per-game figure is low partly because many games repeat the same subjects. At equal size, 18 H games would be expected to reach about 8 of the 24, against S's 12. This is computed from the counts, both for any 18 H games and for one per type.\n\nWith the 4 tickets I added (UI-030, TLS-085, ANI-031, SPR-012): S only 7, H only 7, both 6, neither 8. Each line reaches 13 of 28.\n\nGame tickets only (13, without tools and documents): S only 4, H only 5, both 4. Tool tickets (10): S only 2, H only 2, both 2, neither 4.\n\nWhat each line alone gave:\n- S: exact things seen on a screen or in a reply. One screen fault (level digit), two game faults (credits form, totem on the cave mouth), one balance complaint (crits, which the owner rejected), two tool faults (Shedinja numbering, false 'NOT caught'). The added UI-030 is also S only. Four of these six rest on a single game.\n- H: things that needed many games or a particular type. Three text tickets, one balance ticket (Route 119 heal), one screen glitch (one game), two tool faults (slow gym walking, catch not throwing).\n\nWhere the rate per game differs most:\n- S higher: Elite Four too easy 13/18 against 40/108; level digit 4/18 against 0/108; Hyper Training list 5/18 against 0/108; wild Pokemon fought by the tool 5/18 against 2/108.\n- H higher: Route 110 rival 18/24 against 1/4 (the four named types); slow gym walking 26/108 against 0/18; rival with no warning 16/108 against 1/18; catch not throwing 9/108 against 0/18.\n\nWhich line the tickets cite (the 24): S 5, H 9, both 3, neither 7. The four balance tickets rest on win tables or interviews rather than on one line's reports.\n\nLimits:\n- The lines differ in more than one way (model, and one game per type against six), so this does not isolate the model.\n- It only measures support for tickets that were filed. It says nothing about good report content that never became a ticket.\n- I was the only rater and was not blind to the line. Hits came from keyword searches that I then read, so reports worded differently may be missed.\n- Small counts are weak: a zero in 18 games can easily be chance.\n\nThe hit sets per ticket, which reproduce the counts, are in the scratch folder of analyst-tickets/tally.py. The repository was not changed, and nothing was played or simulated.",
+  "not_done": "- DOC-003: it comes from a document audit, so there is no player subject to search for.\n- TLS-083 and TLS-084: internal record and timing faults that a report could hardly describe. I searched and found none.\n- TLS-078: its subject is in interview answers, which are outside the reports file.\n- TLS-077 and TLS-085: found in session replies and stops.log. I found no report, and did not recount those logs by line.\n- ANI-031 and SPR-012: found in album pictures. No report mentions them.\n- BAL-018 to BAL-021: the balance decisions rest on win rates from all games. I counted only reports that put the matter in words, and did not split the win tables by line.\n- Interviews: only a rough, partial read for BAL-019; not counted for BAL-021 or TXT-028.\n- Not done at all: reading all 2,186 reports one by one, a second rater, checking any report against pictures or the game.",
+  "tickets": [
+   {
+    "id": "BAL-018",
+    "kind": "balance",
+    "status": "complete",
+    "what": "The rival on Route 110 is too hard for Normal, Fighting, Ghost and Grass.",
+    "games_s": 1,
+    "games_h": 18,
+    "examples_s": "grass-average-0-r4s#5",
+    "examples_h": "normal-average-0-r4f#3; fighting-average-0-r4f#8",
+    "first_named": "neither",
+    "note": "Counted only the four types: S has 4 such games, H 24. The ticket rests on the win table. Other types also mention this fight (S dragon-2#4)."
+   },
+   {
+    "id": "BAL-019",
+    "kind": "balance",
+    "status": "complete",
+    "what": "The Leaders' rematches are flat and too easy.",
+    "games_s": 1,
+    "games_h": 1,
+    "examples_s": "fire-average-1-r4s#21",
+    "examples_h": "ice-average-2-r4f#15",
+    "first_named": "neither",
+    "note": "Its real evidence is interview answers, which are not in the reports file. My quick, rough read of them: about 8 of 10 S games that discussed rematches called them easy or won all first try (of 18 S games); H about 15 games of about 50 called them easy, many others called them hard."
+   },
+   {
+    "id": "BAL-020",
+    "kind": "balance",
+    "status": "complete",
+    "what": "Glacia is easier than the rest of the Elite Four.",
+    "games_s": 13,
+    "games_h": 40,
+    "examples_s": "normal-average-0-r4s#17; ice-average-2-r4s#15",
+    "examples_h": "water-average-1-r4f#14; rock-average-1-r4f#16",
+    "first_named": "neither",
+    "note": "Loose count: reports calling the Elite Four, Glacia included, easy. None singles Glacia out as the easy one, except one H report that names Glacia with Sidney (electric-2/f#23). The ticket rests on the win table."
+   },
+   {
+    "id": "BAL-021",
+    "kind": "balance",
+    "status": "complete",
+    "what": "The rival's ambush on Route 119 catches a worn team with no heal.",
+    "games_s": 0,
+    "games_h": 5,
+    "examples_h": "ice-average-1-r4e#10; fire-average-2-r4f#9",
+    "first_named": "neither",
+    "note": "Other H and S games call the fight hard without mentioning the missing heal; not counted."
+   },
+   {
+    "id": "BUG-013",
+    "kind": "balance",
+    "status": "rejected",
+    "what": "At full friendship your Pokemon crit far too often.",
+    "games_s": 2,
+    "games_h": 0,
+    "examples_s": "fairy-average-2-r4s#11; normal-average-0-r4s#12",
+    "first_named": "S"
+   },
+   {
+    "id": "BUG-014",
+    "kind": "fault",
+    "status": "complete",
+    "what": "The credits show the base form, not your regional form.",
+    "games_s": 1,
+    "games_h": 0,
+    "examples_s": "fighting-average-0-r4s#17",
+    "first_named": "S"
+   },
+   {
+    "id": "BUG-015",
+    "kind": "fault",
+    "status": "complete",
+    "what": "The day's totem stands in the storm cave's mouth on Route 118.",
+    "games_s": 1,
+    "games_h": 0,
+    "examples_s": "grass-average-0-r4s#15",
+    "first_named": "S"
+   },
+   {
+    "id": "DOC-003",
+    "kind": "fault",
+    "status": "complete",
+    "what": "Nine places where documents or comments disagree with the code.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "neither",
+    "note": "Not from round 4's play: it comes from an audit and only names an r4e save as a script default."
+   },
+   {
+    "id": "TLS-068",
+    "kind": "fault",
+    "status": "complete",
+    "what": "The players' travel tool keeps saying 'still on the way' with no sign of progress.",
+    "games_s": 0,
+    "games_h": 26,
+    "examples_h": "bug-average-1-r4e#11; dragon-average-2-r4e#6",
+    "first_named": "neither",
+    "note": "Tool ticket. Counted reports of many calls, loops or being stuck. 5 S games call a gym maze long without mentioning the tool. The log names two H saves used to measure the fix."
+   },
+   {
+    "id": "TLS-075",
+    "kind": "fault",
+    "status": "complete",
+    "what": "The tools misread game text (stat line as Japanese glyphs, POKeBLOCK, ORANGE MAIL as '199').",
+    "games_s": 1,
+    "games_h": 11,
+    "examples_s": "dark-average-0-r4s#10",
+    "examples_h": "bug-average-0-r4e#2; psychic-average-1-r4f#3",
+    "first_named": "both",
+    "note": "Tool ticket. The stat-line glyphs were reported by 9 H games and no S game."
+   },
+   {
+    "id": "TLS-076",
+    "kind": "fault",
+    "status": "complete",
+    "what": "The catch tool stops without throwing a Ball.",
+    "games_s": 0,
+    "games_h": 9,
+    "examples_h": "dragon-average-0-r4f#13; normal-average-2-r4e#11",
+    "first_named": "H",
+    "note": "Tool ticket."
+   },
+   {
+    "id": "TLS-077",
+    "kind": "fault",
+    "status": "complete",
+    "what": "Beside Maxie in the Magma Hideout, heal says Maxie blocks the way.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "H",
+    "note": "Tool ticket, found in session replies. Two H reports of heal flying away from Maxie at Mt. Chimney are a different case."
+   },
+   {
+    "id": "TLS-078",
+    "kind": "fault",
+    "status": "complete",
+    "what": "The interviewer asks about fights the session never saw.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "H",
+    "note": "Tool ticket. The subject is in interview answers, not in the reports file."
+   },
+   {
+    "id": "TLS-079",
+    "kind": "fault",
+    "status": "complete",
+    "what": "Catch says 'NOT caught' after a catch that worked.",
+    "games_s": 1,
+    "games_h": 0,
+    "examples_s": "fairy-average-2-r4s#14",
+    "first_named": "both",
+    "note": "Tool ticket. Its H example is from a session log, not a report."
+   },
+   {
+    "id": "TLS-080",
+    "kind": "fault",
+    "status": "complete",
+    "what": "The travel tool fights a wild Pokemon of your type that you lack.",
+    "games_s": 5,
+    "games_h": 2,
+    "examples_s": "ghost-average-1-r4s#12; dark-average-0-r4s#4",
+    "examples_h": "electric-average-2-r4f#20; psychic-average-2-r4f#1",
+    "first_named": "both",
+    "note": "Tool ticket."
+   },
+   {
+    "id": "TLS-081",
+    "kind": "fault",
+    "status": "complete",
+    "what": "Shedinja and Ninjask share a party number.",
+    "games_s": 1,
+    "games_h": 0,
+    "examples_s": "bug-average-2-r4s#6; bug-average-2-r4s#9",
+    "first_named": "S",
+    "note": "Tool ticket."
+   },
+   {
+    "id": "TLS-083",
+    "kind": "fault",
+    "status": "complete",
+    "what": "Two back-to-back battles are recorded as one.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "H",
+    "note": "Internal record fault; a player could not see it."
+   },
+   {
+    "id": "TLS-084",
+    "kind": "fault",
+    "status": "complete",
+    "what": "A key press is lost while a screen is still fading in.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "H",
+    "note": "Tool ticket, found by a coder."
+   },
+   {
+    "id": "TXT-027",
+    "kind": "text",
+    "status": "complete",
+    "what": "Maxie's 'An error.' battle line reads like an error message.",
+    "games_s": 0,
+    "games_h": 3,
+    "examples_h": "electric-average-0-r4f#18; steel-average-1-r4e#15",
+    "first_named": "H"
+   },
+   {
+    "id": "TXT-028",
+    "kind": "idea",
+    "status": "complete",
+    "what": "The mentor should speak after a loss to the rival, who comes with no warning.",
+    "games_s": 1,
+    "games_h": 16,
+    "examples_s": "grass-average-0-r4s#5",
+    "examples_h": "normal-average-0-r4f#10; steel-average-2-r4f#3",
+    "first_named": "neither",
+    "note": "Counted reports asking for a warning or hint about the rival; none asks for the mentor by name. The ticket rests on interview answers."
+   },
+   {
+    "id": "TXT-029",
+    "kind": "text",
+    "status": "complete",
+    "what": "The quest log counts the legends two ways (of 3 and of 6).",
+    "games_s": 0,
+    "games_h": 3,
+    "examples_h": "fighting-average-0-r4f#18; poison-average-2-r4f#16",
+    "first_named": "H"
+   },
+   {
+    "id": "TXT-030",
+    "kind": "text",
+    "status": "complete",
+    "what": "The Weather Institute's gift Castform is useless to most types and nothing says what to do with it.",
+    "games_s": 0,
+    "games_h": 3,
+    "examples_h": "bug-average-1-r4f#11; ground-average-1-r4f#10",
+    "first_named": "H"
+   },
+   {
+    "id": "UI-028",
+    "kind": "screen",
+    "status": "complete",
+    "what": "On the party screen the 1 of a level runs into 'Lv'.",
+    "games_s": 4,
+    "games_h": 0,
+    "examples_s": "fire-average-1-r4s#4; grass-average-0-r4s#2",
+    "first_named": "S",
+    "note": "A few H reports call the level labels cramped, without the misread digit; not counted."
+   },
+   {
+    "id": "UI-029",
+    "kind": "screen",
+    "status": "complete",
+    "what": "Stray words drawn across the summary page header.",
+    "games_s": 0,
+    "games_h": 1,
+    "examples_h": "ghost-average-1-r4f#12",
+    "first_named": "H"
+   },
+   {
+    "id": "UI-030",
+    "kind": "screen",
+    "status": "complete",
+    "what": "ADDED: the Hyper Training list does not show which stats are already at their best.",
+    "games_s": 5,
+    "games_h": 0,
+    "examples_s": "bug-average-2-r4s#21; poison-average-1-r4s#15",
+    "first_named": "S",
+    "note": "Not in the list of 24; filed from r4s players' reports."
+   },
+   {
+    "id": "TLS-085",
+    "kind": "fault",
+    "status": "complete",
+    "what": "ADDED: the travel tool says 'No way' from Jagged Pass to the Magma Hideout.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "neither",
+    "note": "Not in the list of 24; came from round 4's session replies, not reports."
+   },
+   {
+    "id": "ANI-031",
+    "kind": "screen",
+    "status": "complete",
+    "what": "ADDED: the Dark, Rock and Bug auras are only a few specks.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "neither",
+    "note": "Not in the list of 24; came from round 4's album pictures."
+   },
+   {
+    "id": "SPR-012",
+    "kind": "screen",
+    "status": "complete",
+    "what": "ADDED: Alolan Dugtrio's back picture is two smooth lumps.",
+    "games_s": 0,
+    "games_h": 0,
+    "first_named": "neither",
+    "note": "Not in the list of 24; came from round 4's album pictures."
+   }
+  ]
+ }
+}

@@ -2224,3 +2224,31 @@ Times are UTC, Dec 30.
 - The orchestrator's recording slips since 21:12 (O78): the entry for O53's start first said 21:28:53 where the
   run's folder says 21:29:00 (corrected by a commit of its own); a builder's notes file named 22:00 where the
   clock said 21:58 (corrected before the launch).
+- 21:29:00 to about 21:43. O53, the comparison of round 4's two lines of players from stored evidence, ended (5
+  agents, 1,048,129 tokens, 872 s). The two blind raters, the reader of the round's 24 tickets and the QA agent
+  returned; the blind matcher of the 103 reports labelled bug ended without a result, and the QA agent matched
+  them itself (one checker, checked by nobody). QA's recommendation: not ready as the planned four-part result;
+  the rest holds if the bug figures are labelled as one checker's. The orchestrator's decision: the matcher is
+  not run again (QA itself shows that the label alone misleads, and the row decides nothing); the figures are
+  labelled as they are. Written to `player-models.md` with its numbers in `player-models.json` (new files beside
+  this ledger), a line on TLS-159, and the decision for the owner with three options in the final report. In
+  short: a report is about as good from either line; one from line H costs about a sixth; each line alone found
+  six or seven of the round's 24 tickets; the measure cannot show that the model made the difference. Found on
+  the way: seven reports of a wrong state right after a lost fight (TLS-232, filed and approved by the
+  orchestrator: a tool fault to find; first ticket of the tools team before the next player round). Also filed:
+  TLS-231 (the `tools` check on every push that changes a script), from the reviews of TLS-213.
+- 22:05. Batch L closed on QA's word at `56ca01e6` (3 QA agents in checkouts of their own, 779,150 tokens):
+  TLS-143, TLS-212, TLS-127 and TLS-132, all ready, no must-fix; not yet on dev. QA's should-fix points go on to
+  the tickets that hold the same scripts next: a token file that is no object ends the collector in a traceback
+  (TLS-224, in work); one narrow case of a reused process number that the lock script's text describes wrongly
+  (TLS-222). QA's corrections of the orchestrator's record: 20 of 22 and 16 of 17 new tests fail on the scripts
+  before, not all (the others hold what must stay the same); and a sentence of two QA briefs said a diff over the
+  whole range was empty where the range also holds the other tickets of the batch (a slip of the orchestrator's
+  brief; O78). Eight guard sentences are stored for the next landing.
+- 22:01:46 and 22:09:50 (the ends of the two lines' runs). TLS-213 accepted at `92176728` after one fix round (4
+  agents, 349,391 tokens): the first review found that the check's text said more than the check did for code in
+  an f-string, a template or an indented text; the fixer made the check read them, and the second look accepted.
+  Its one document row is being written. TLS-217 accepted at `ce2c704b` at the first review (2 agents, 241,807
+  tokens). Started: DOC-034 at 22:02:41 (two writers one after the other on the machines' three briefs and the
+  landing's order: no tool of the session's connector), TLS-224 at 22:07:59 (the collector's and the runner's
+  small points, with QA's should-fix), the documents of TLS-213 at 22:07:59.
