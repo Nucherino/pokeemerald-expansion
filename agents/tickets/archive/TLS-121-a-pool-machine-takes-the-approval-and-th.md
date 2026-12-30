@@ -3,7 +3,7 @@ id: TLS-121
 team: tools
 owner_team: engineering
 title: A pool machine takes the approval and the kinds from dev, and a refused second run writes no record
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -47,6 +47,7 @@ leaves no trace that reads as an end.
 - The builder's report gives the sentence that corrects item 3 for docs/WORKFLOWS.md.
 
 ## Decided
+2026-12-30: complete. built by a coder (6d0ed99d), two reviews' points fixed by two other coders (c28a0a0c, e0c645a0), accepted by a code-reviewer that built none of it, merged as 5aca4fca; QA in a checkout of its own: READY, no must-fix (15 new tests, all failing on the old script; every way tried to run what dev does not allow was refused before anything was written, short of changing the checkout's git on purpose). Follow-ups in TLS-149.
 
 
 ## Log
@@ -64,3 +65,5 @@ leaves no trace that reads as an end.
 - 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
 - 2026-12-30, orchestrator: merged as 5aca4fca with its sentences in docs/WORKFLOWS.md ('Jobs and locks') and docs/HANDOFF.md. After the merge, in the main checkout: test_run_job.py 15 OK, test_scheduler.py 53 OK, the replay's 35 lines, check_config and docs_check 0 faults.
+- 2026-12-30, qa-release: QA of the merged commit 5aca4fca, read at 74660c51 in a checkout of its own: READY. No must-fix. test_run_job.py 15 OK, and all 15 fail on the old run_job.py; the whole folder 335 with one failure that the change does not cause (test_a_players_job_is_not_over_while_its_players_run fails under unshare with the old script too); the replay's 35 lines; ticket, config, documents and evidence checks 0 faults. Refused with exit 3, one line and nothing written: the approval on dev false, a text, expired, dated in the future, of another kind, without covers or marks, with 0 machines; a second slot in use with machines 1; a command wider than dev's pattern; a job with no yes, of another commit or ROM, stopped, waiting, done, running, on another slot, or absent from dev; dev's settings or queue not readable; no dev on the remote; slot 0, -1, 19; a start beside a killed run whose command lives; a second start; raised minutes. Passed as it should: dev allows and the job's commit says not approved: one run, the record names job, try, commit, ROM and command; two and four starts at once ran the tool once. Should-fix, for follow-ups (TLS-149): the queue and the settings are two reads of the ref's name, not of one commit id; a checkout whose git was changed on purpose (the remote pointed elsewhere, git replace, an index flag) still runs a job dev does not allow, and the script's first lines say 'dev alone decides'.
+- 2026-12-30, orchestrator: review to complete. built by a coder (6d0ed99d), two reviews' points fixed by two other coders (c28a0a0c, e0c645a0), accepted by a code-reviewer that built none of it, merged as 5aca4fca; QA in a checkout of its own: READY, no must-fix (15 new tests, all failing on the old script; every way tried to run what dev does not allow was refused before anything was written, short of changing the checkout's git on purpose). Follow-ups in TLS-149.
