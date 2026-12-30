@@ -6,7 +6,7 @@
 FOLDER is the transcript folder of one workflow run, or the session's folder of agents with the workflow
 runs under it: every `agent-ID.jsonl` in it or below it is one agent, and `agent-ID.meta.json` beside it
 holds the label it was started with. A transcript reached twice (a folder given twice, or a folder and one
-above it) is counted once. One row per agent, in the order they started: its label, its role, the model
+above it) is counted once. One row per transcript, in the order they started: its label, its role, the model
 the runtime recorded for its messages, the number of messages, the four kinds of tokens, and the weighted
 sum the allowance counts (input 1, cache write 1.25, cache read 0.1, output 5, as
 agents/players/playthrough.py weights a game).
@@ -15,6 +15,13 @@ Under the sum stands a line for each model's family (sonnet, opus, haiku, fable,
 weighted sum does not tell one model's tokens from another's, and nothing here is turned into money. A row whose
 messages are of more than one family has its parts below it in the same way. With --json every row carries its
 parts under "models".
+
+A message is counted once in the whole count, by its id, whatever number of files hold it: an agent that is asked
+again gets a second transcript that repeats the messages of the first. The file read first keeps it: the --session
+file, then the agents' transcripts in the order of their full paths, however the folders are given. So one of such an
+agent's two rows holds only what the other does not, and may stand at 0 messages. The line `all` ends with how many
+repeated messages in how many files were left out, when there are any; with --json a note says it. A message
+without an id is always counted.
 
 --session FILE is the session's own transcript: the orchestrator's turns, which no agent's transcript
 holds. Its messages are counted as an agent's are, in one row `orchestrator`. FILE and the session's folder of
@@ -175,6 +182,38 @@ def open_calls(message: dict, key: str, last: tuple) -> tuple:
     return None, set()
 
 
+def add_up(usage: dict) -> dict:
+    """The sums of some messages, {id: (usage, family)}: a row's counts, its parts by family and its one-hour cache."""
+    try:
+        parts = add_parts({word: {"messages": 1, **{kind: int(used.get(kind) or 0) for kind in KINDS}, "weighted": 0}}
+                          for used, word in usage.values())
+        tokens = {kind: sum(part[kind] for part in parts.values()) for kind in KINDS}
+        hour = sum(int((used.get("cache_creation") or {}).get("ephemeral_1h_input_tokens") or 0) for used, _ in usage.values()
+                   if isinstance(used.get("cache_creation"), dict))
+    except (TypeError, ValueError):
+        raise Fault("a transcript holds a token count that is not a number")
+    for part in parts.values():
+        part["weighted"] = weighted(part)
+    if parts:  # rounded one by one, the parts could miss the row's sum by a token: the largest takes the difference
+        largest = max(parts.values(), key=lambda part: part["weighted"])
+        largest["weighted"] += weighted(tokens) - sum(part["weighted"] for part in parts.values())
+    return {"messages": len(usage), **tokens, "weighted": weighted(tokens), "models": parts, "_hour": hour}
+
+
+def leave_out_repeated(rows: list) -> tuple:
+    """Takes out of a row each message that a row before it holds. rows: in the order their files were read.
+    Gives (the messages left out, the files they were left out of). A message without an id is never taken out."""
+    taken, messages, files = set(), 0, 0
+    for row in rows:
+        usage = row["_usage"]
+        again = {key for key in usage if key in taken}
+        taken.update(key for key in usage if not isinstance(key, tuple))  # a tuple stands for no id
+        if again:
+            row.update(add_up({key: one for key, one in usage.items() if key not in again}))
+            messages, files = messages + len(again), files + 1
+    return messages, files
+
+
 def read_messages(transcript: pathlib.Path) -> dict:
     """What one transcript adds up to, an agent's or the session's own. The stream writes a message once per block
     of its answer, each time with the same id and the same usage: a message is counted once, by its id, with the
@@ -186,7 +225,7 @@ def read_messages(transcript: pathlib.Path) -> dict:
     except OSError:
         raise Fault("a transcript cannot be read")
     filled = [number for number, line in enumerate(lines, 1) if line.strip()]
-    usage, models, started, families, last = {}, [], "", {}, (None, set())
+    usage, models, started, last = {}, [], "", (None, set())
     for number in filled:
         try:
             row = json.loads(lines[number - 1])
@@ -200,37 +239,22 @@ def read_messages(transcript: pathlib.Path) -> dict:
         message = row.get("message")
         if not isinstance(message, dict):
             continue
-        key = message.get("id") or f"line {number}"
+        key = message.get("id") or ("line", number)
         last = open_calls(message, key, last)
         if not isinstance(message.get("usage"), dict):
             continue
-        usage[key], families[key] = message["usage"], family(message.get("model"))
+        usage[key] = message["usage"], family(message.get("model"))
         if message.get("model") and message["model"] not in models:
             models.append(message["model"])
-    try:
-        parts = add_parts({families[key]: {"messages": 1, **{kind: int(used.get(kind) or 0) for kind in KINDS}, "weighted": 0}}
-                          for key, used in usage.items())
-        tokens = {kind: sum(part[kind] for part in parts.values()) for kind in KINDS}
-        hour = sum(int((used.get("cache_creation") or {}).get("ephemeral_1h_input_tokens") or 0) for used in usage.values()
-                   if isinstance(used.get("cache_creation"), dict))
-    except (TypeError, ValueError):
-        raise Fault("a transcript holds a token count that is not a number")
+    sums = add_up(usage)
     try:
         fresh = time.time() - transcript.stat().st_mtime < FRESH
     except OSError:
         raise Fault("a transcript cannot be read")
-    for part in parts.values():
-        part["weighted"] = weighted(part)
-    if parts:  # rounded one by one, the parts could miss the row's sum by a token: the largest takes the difference
-        largest = max(parts.values(), key=lambda part: part["weighted"])
-        largest["weighted"] += weighted(tokens) - sum(part["weighted"] for part in parts.values())
     return {
         "model": ", ".join(sorted(plain(model) for model in models)) or "(no message with a model)",
-        "messages": len(usage),
-        **tokens,
-        "weighted": weighted(tokens),
-        "models": parts,
-        "_started": started, "_hour": hour, "_fresh": fresh, "_waiting": bool(last[1]),
+        **sums,
+        "_usage": usage, "_started": started, "_fresh": fresh, "_waiting": bool(last[1]),
     }
 
 
@@ -278,14 +302,17 @@ def find(folders: list) -> list:
 
 def read_all(folders: list, session: pathlib.Path = None, extra: dict = None) -> tuple:
     """(the rows in the order they started, notes for the reader). The times themselves are not kept. extra, if
-    given, gets "low": what the weighted sum leaves out by counting the one-hour cache at 1.25 and not at 2."""
+    given, gets "low": what the weighted sum leaves out by counting the one-hour cache at 1.25 and not at 2, and
+    "repeated": (the messages left out as repeated, the files they were left out of)."""
     own = [] if session is None else [read_session(session)]
     transcripts = find(folders)
     if session is not None and os.path.realpath(session) in map(os.path.realpath, transcripts):
         raise Fault("the --session file is also an agent's transcript in a FOLDER: it would be counted twice")
-    rows = sorted(own + [read_agent(transcript) for transcript in transcripts], key=lambda row: (row["_started"], row["label"]))
+    rows = own + [read_agent(transcript) for transcript in transcripts]  # in the order the files are read
+    empty = sum(not row["_usage"] for row in rows)
+    repeated = leave_out_repeated(rows)
+    rows.sort(key=lambda row: (row["_started"], row["label"]))
     notes = []
-    empty = sum(row["messages"] == 0 for row in rows)
     if empty:
         notes.append(f"{empty} of {len(rows)} transcripts hold no message with usage: they stand there with 0 messages")
     fresh = sum(row["_fresh"] for row in rows)
@@ -302,7 +329,7 @@ def read_all(folders: list, session: pathlib.Path = None, extra: dict = None) ->
         notes.append(f"{hour:,} tokens were written to the one-hour cache, which the plan counts at 2, not at 1.25: "
                      f"the weighted sum is low by {low:,}")
     if extra is not None:
-        extra["low"] = low
+        extra["low"], extra["repeated"] = low, repeated
     return [{key: value for key, value in row.items() if not key.startswith("_")} for row in rows], notes
 
 
@@ -358,7 +385,12 @@ def against(summed: int, marks: list, low: int = 0) -> str:
     return f"marks: {said}; passed: {passed}; {following}"
 
 
-def table(rows: list, first: str) -> str:
+def left_out(messages: int, files: int) -> str:
+    return (f"left out as repeated: {messages:,} message{'' if messages == 1 else 's'} "
+            f"in {files:,} file{'' if files == 1 else 's'}")
+
+
+def table(rows: list, first: str, repeated: tuple = (0, 0)) -> str:
     grouped = bool(rows) and "agents" in rows[0]
     words = ["label", *(["agents"] if grouped else []), "role", "model"]
     lines = [[first, *words[1:], "msgs", "input", "cache write", "cache read", "output", "weighted"]]
@@ -370,12 +402,16 @@ def table(rows: list, first: str) -> str:
         lines.append([short(str(row[key])) for key in words] + [f"{row[key]:,}" for key in COUNTS])
         if len(row["models"]) > 1:
             lines += below(row["models"])
+    total = len(lines)
     lines.append(["all", *([str(sum(row["agents"] for row in rows))] if grouped else []), "", ""]
                  + [f"{sum(row[key] for row in rows):,}" for key in COUNTS])
     lines += below(add_parts(row["models"] for row in rows))
     widths = [max(len(line[column]) for line in lines) for column in range(len(lines[0]))]
-    return "\n".join("  ".join(cell.ljust(width) if column < len(words) else cell.rjust(width)  # words left, numbers right
-                               for column, (cell, width) in enumerate(zip(line, widths))).rstrip() for line in lines)
+    shown = ["  ".join(cell.ljust(width) if column < len(words) else cell.rjust(width)  # words left, numbers right
+                       for column, (cell, width) in enumerate(zip(line, widths))).rstrip() for line in lines]
+    if repeated[0]:
+        shown[total] += f"  ({left_out(*repeated)})"
+    return "\n".join(shown)
 
 
 def main(argv=None) -> int:
@@ -398,7 +434,10 @@ def main(argv=None) -> int:
         line = None if marks is None else against(sum(row["weighted"] for row in rows), marks, extra["low"])
         if args.by_ticket:
             rows = by_ticket(rows)
-        text = json.dumps(rows, indent=1) if args.json else table(rows, "ticket" if args.by_ticket else "agent")
+        if args.json and extra["repeated"][0]:  # the rows stay plain JSON
+            notes.append(left_out(*extra["repeated"]))
+        text = (json.dumps(rows, indent=1) if args.json
+                else table(rows, "ticket" if args.by_ticket else "agent", extra["repeated"]))
         screen = getattr(sys.stdout, "encoding", None) or "utf-8"
         text = text.encode(screen, "replace").decode(screen)  # a screen that knows fewer letters shows "?" for the rest
     except Fault as fault:

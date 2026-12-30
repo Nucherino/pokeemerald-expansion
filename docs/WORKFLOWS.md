@@ -708,10 +708,15 @@ it: the routing table does not ask for the orchestrator's tests there (TLS-120).
 What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the agents
 whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents' records: the
 folder of one workflow run, or the session's folder of agents with the runs below it. Without `--by-ticket`: one row
-per agent, with the model the runtime recorded. `--json` gives the rows to a script. It prints no ids and no folders
-of the machine; count a run after it has ended. Under the sum stands a line for each model's family (sonnet, opus,
-haiku, fable, other) with its tokens, and a row with more than one family has its parts below it; with `--json`
-each row carries them under `models`. Nothing is turned into money. A label that names several tickets, in full or
+per transcript, with the model the runtime recorded. An agent that is asked again gets another transcript, which
+repeats the earlier messages: it has a row for each transcript, and the column `agents` of `--by-ticket` counts each.
+A message is counted once in the whole count, by its id: the row of the file read first keeps it (the `--session`
+file, then the transcripts in the order of their full paths), so another row of the agent may stand at 0 messages.
+The line `all` ends with how many repeated messages in how many files were left out, when there are any; with
+`--json` a note says it. `--json` gives the rows to a script. It prints no ids and no folders of the machine; count
+a run after it has ended. Under the sum stands a line for each model's family (sonnet, opus, haiku, fable, other)
+with its tokens, and a row with more than one family has its parts below it; with `--json` each row carries them
+under `models`. Nothing is turned into money. A label that names several tickets, in full or
 in short (`TLS-097..106`, `TLS-097, 098`), is not shared out: it gets a row `(several: ...)`. A further number
 counts as a ticket only in three digits (a shorter one is read as a count). A label goes to the row
 `(not shared out)`, no ticket's, where two dots lead to a number that is no ticket's or a range runs backwards

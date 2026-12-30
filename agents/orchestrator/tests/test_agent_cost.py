@@ -3,7 +3,8 @@
 agent_cost.py on made-up folders of transcripts: the sums and the weights, a message the stream wrote three
 times counted once, the adding-up by ticket, the faults, the session's own transcript and the spending marks,
 and that nothing naming a session, an agent or the machine is printed, whatever goes wrong. Also the tokens by
-model, the short forms of a label that names several tickets, and the note for a call still without a result."""
+model, the short forms of a label that names several tickets, the note for a call still without a result, and a
+message that two files hold."""
 import contextlib
 import io
 import json
@@ -630,6 +631,78 @@ class Marks(Case):
     def test_the_repositorys_own_settings_can_be_read(self):
         agent_cost.MARKS_FILE = pathlib.Path(agent_cost.__file__).resolve().parent.parent / "config" / "resources.yaml"
         self.assertIsInstance(agent_cost.read_marks(), list)
+
+
+class Repeated(Case):
+    """A message that two files hold, as an agent that was asked again leaves it, counts once for the whole count."""
+
+    def said(self, *identities, **more):
+        """A transcript of one message per identity, each weighing 500."""
+        return "\n".join(line("x", f"2026-01-01T10:00:{number:02}Z", used(identity, "model-b", 0, 0, 0, 100, **more))
+                         for number, identity in enumerate(identities)) + "\n"
+
+    def asked_again(self):
+        """One agent's two transcripts, which share three messages: the first under a run, the longer one above it."""
+        meta = {"description": "build:TLS-001", "agentType": "coder"}
+        self.write("a0feedbeef0000001", self.said("msg_1", "msg_2", "msg_3"), meta, folder=self.folder / "workflows" / "run-1")
+        self.write("a0feedbeef0000001", self.said("msg_1", "msg_2", "msg_3", "msg_4"), meta)
+
+    def test_shared_messages_count_once_with_and_without_by_ticket_and_marks(self):
+        self.asked_again()
+        real = agent_cost.MARKS_FILE
+        self.addCleanup(setattr, agent_cost, "MARKS_FILE", real)
+        agent_cost.MARKS_FILE = self.folder / "resources.yaml"
+        agent_cost.MARKS_FILE.write_text("spending:\n  marks: [3000]\n", encoding="utf-8")
+        for words in ([], ["--by-ticket"], ["--marks"], ["--by-ticket", "--marks"]):
+            code, out, err = self.run_it(self.folder, *words)
+            self.assertEqual((code, err), (0, ""), words)
+            total = next(text for text in out.splitlines() if text.startswith("all "))
+            self.assertTrue(total.endswith("  2,000  (left out as repeated: 3 messages in 1 file)"), total)
+            if "--marks" in words:
+                self.assertEqual(out.splitlines()[-1], "marks: the total is 2,000; passed: none; the next, 3,000, is 1,000 away")
+        code, out, err = self.run_it(self.folder, "--by-ticket", "--json")
+        self.assertEqual([(row["label"], row["messages"], row["weighted"]) for row in json.loads(out)], [("TLS-001", 4, 2000)])
+        self.assertEqual((code, err), (0, "note: left out as repeated: 3 messages in 1 file\n"))
+
+    def test_the_file_first_in_the_order_of_the_paths_keeps_the_message_however_the_folders_are_given(self):
+        first, second = self.folder / "a", self.folder / "b"
+        self.write("a0feedbeef0000001", self.said("msg_1"), {"description": "first by path"}, folder=first)
+        self.write("a0feedbeef0000002", self.said("msg_1", "msg_2"), {"description": "second by path"}, folder=second)
+        for folders in ((first, second), (second, first)):
+            self.assertEqual({row["label"]: row["messages"] for row in self.rows(*folders)},
+                             {"first by path": 1, "second by path": 1}, folders)
+
+    def test_a_transcript_left_with_nothing_keeps_its_row_and_is_not_called_empty(self):
+        self.asked_again()
+        code, out, err = self.run_it(self.folder, "--json")
+        self.assertEqual(sorted((row["messages"], row["weighted"], row["model"]) for row in json.loads(out)),
+                         [(0, 0, "model-b"), (4, 2000, "model-b")])
+        self.assertNotIn("no message with usage", err)
+
+    def test_the_session_file_is_read_before_the_agents(self):
+        own = self.folder / "own.jsonl"
+        own.write_text(self.said("msg_1"), encoding="utf-8")
+        os.utime(own, (OLD, OLD))
+        self.write("a0feedbeef0000001", self.said("msg_1", "msg_2"), {"description": "forked"}, folder=self.folder / "agents")
+        rows = {row["label"]: row["weighted"] for row in self.rows(self.folder / "agents", "--session", own)}
+        self.assertEqual(rows, {"orchestrator": 500, "forked": 500})
+
+    def test_every_further_copy_is_left_out_and_its_one_hour_cache_with_it(self):
+        for number in (1, 2, 3):
+            self.write(f"a0feedbeef000000{number}", line("x", "2026-01-01T10:00:00Z", used("msg_1", "model-b", 0, 400, 0, 0,
+                       cache_creation={"ephemeral_1h_input_tokens": 400})))
+        code, out, err = self.run_it(self.folder, "--json")
+        self.assertEqual(sum(row["weighted"] for row in json.loads(out)), 500)
+        self.assertIn("400 tokens were written to the one-hour cache", err)
+        self.assertIn("left out as repeated: 2 messages in 2 files", err)
+
+    def test_messages_without_an_id_and_different_messages_are_all_counted(self):
+        self.write("a0feedbeef0000001", self.said(None, "msg_1"), {"description": "one"})
+        self.write("a0feedbeef0000002", self.said(None, "msg_2"), {"description": "two"})
+        code, out, err = self.run_it(self.folder)
+        self.assertEqual((code, err), (0, ""))
+        self.assertEqual({row["label"]: row["messages"] for row in self.rows(self.folder)}, {"one": 2, "two": 2})
+        self.assertNotIn("repeated", out)
 
 
 if __name__ == "__main__":
