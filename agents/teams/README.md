@@ -46,10 +46,11 @@ fails when a role file, a seat's launcher or a table here says something else, w
 not one of those listed without, when a launcher sets a model in a second way, or when one of the project's two
 settings files or another tracked script sets a model or an effort. In a script it finds the client's variables for
 them, and the flags (`--model`, `--fallback-model`, `--effort`, `-m`) only where the script names the program as
-`claude`. It does not read the game under `app/` (`app/dev_scripts/` it does) or the two folders of tests. It does
-not find a flag put together at run time or handed to another script that passes it on, or `-m` before a word that
-is neither a model's name nor a variable named for one. Nor does it see a model typed on a command line, put into a
-job, given at an agent's start or held in a user's own settings. `playthrough.py` run by hand keeps a default of
+`claude`. It does not read the game under `app/` (`app/dev_scripts/` it does), `tests/`,
+`agents/orchestrator/tests/` or `check_config.py` itself. It does not find a flag put together at run time or
+handed to another script that passes it on, or `-m` before a word that is neither a model's name nor a variable
+named for one. Nor does it see a model typed on a command line, put into a job, given at an agent's start or held
+in a user's own settings. `playthrough.py` run by hand keeps a default of
 its own (Sonnet at low effort); rounds are started through `batch.sh`. Claude Code reads the role files when a
 session starts; in a session that began before a role file existed, start a general-purpose agent with the file's
 text as its brief and the seat's model and effort (a session that began before a file changed gives them at the
