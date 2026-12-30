@@ -3,7 +3,7 @@ id: DOC-013
 team: docs
 owner_team: documentation
 title: How to work with the push gate: its status, running it, a refusal, a changed check script
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "Whi
 depends_on: -
 paths: docs/ops/how-to/01-check-branch-and-gate-status.md, docs/ops/how-to/10-run-the-push-gate.md, docs/ops/how-to/12-triage-a-failed-push-gate.md, docs/ops/how-to/16-investigate-a-check-script-change.md
 assignee: doc-keeper-5
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -56,3 +56,9 @@ check is never changed only to turn it green.
 - 2026-12-30, orchestrator: Decision: a page that another ticket writes is named in plain words, without a link or a code span (the documents' check fails a link whose target is not in this checkout), and listed in the builder's report; DOC-018 turns those into links.
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-5' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: doc-keeper-5 (0ed2a22c): guides 01, 10, 12 and 16 in docs/ops/how-to/. doc-keeper-11 (6a916b8c): the review's four findings. doc-keeper-13 (b0fe63f2): a failed check's record is copied out before a second run; 'no build now' comes from locks.py; a record dev holds is not run over.
+- 2026-12-30, code-reviewer: Review: FIX asked at 0ed2a22c (four findings) and at 6a916b8c (one should-fix, one note); ACCEPT at b0fe63f2: the three points are fixed and true; every test name the guides quote exists in test_pre_push.py; no rollback is made up; one note (guide 10 does not say what to do when dev holds build.json, a ROM check is missing and this machine has no matching ROM: TLS-147). The newer evidence check was read, not run; no writing command was run.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 66f7aa8a; in the main checkout the documents' check reads 61 documents with 0 missing paths and 0 stale commands. DOC-018 runs every shown output once more on the merged state.

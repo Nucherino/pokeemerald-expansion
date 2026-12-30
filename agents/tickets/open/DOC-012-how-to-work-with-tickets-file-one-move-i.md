@@ -3,7 +3,7 @@ id: DOC-012
 team: docs
 owner_team: documentation
 title: How to work with tickets: file one, move it, give it a builder, a reviewer and QA
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; agents/tickets/README.m
 depends_on: -
 paths: docs/ops/how-to/02-create-a-ticket.md, docs/ops/how-to/03-move-a-ticket.md, docs/ops/how-to/04-assign-a-builder.md, docs/ops/how-to/05-assign-a-reviewer.md, docs/ops/how-to/06-assign-qa.md
 assignee: doc-keeper-4
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -57,3 +57,9 @@ rollback is defined" and what that means. Basic Git and programming are not expl
 - 2026-12-30, orchestrator: Decision: a page that another ticket writes is named in plain words, without a link or a code span (the documents' check fails a link whose target is not in this checkout), and listed in the builder's report; DOC-018 turns those into links.
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-4' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: doc-keeper-4 (f31ba489): guides 02 to 06 in docs/ops/how-to/. doc-keeper-10 (c6a60b93): the review's five points. doc-keeper-14 (09ba97b3, 04a93497): what set and move really do, the tests for section and for the owner's yes named, three smaller points.
+- 2026-12-30, code-reviewer: Review: ACCEPT with two should-fix points at f31ba489 (16 commands run again, 140 statements read against ticket.py); FIX asked at c6a60b93 (two points) and at 09ba97b3 (one point, three notes); ACCEPT at 04a93497: every changed sentence agrees with ticket.py and with the test it names; the eight headings are in order on all five pages; no rollback is made up; the unit tests were read, not run.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, orchestrator: merged as 66f7aa8a; in the main checkout the documents' check reads 61 documents with 0 missing paths and 0 stale commands. DOC-018 runs every shown output once more on the merged state.
