@@ -54,7 +54,9 @@ checks:
     tier: quick
     kind: script-check
     command: [python3, agents/sim/check_sets.py]
-    pass: "guard rails: 0 failures"
+    # It prints nothing when every set is fair and one line for each fault: an empty output passes, any line fails.
+    pass: "^$"
+    fail: "."
   sim-tests:
     tier: quick
     kind: script-check

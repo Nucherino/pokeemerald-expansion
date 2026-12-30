@@ -169,6 +169,11 @@ class Judged(unittest.TestCase):
         self.assertIn("does not have the line a passing run prints", self.judge("docs", 0, "")[1])
         self.assertEqual(self.judge("docs", 1, "39 documents checked, 0 missing paths, 0 stale commands\n"), ("failed", "exit code 1"))
         self.assertEqual(self.judge("evidence", 3, "not run")[0], "failed")
+        self.assertEqual(self.judge("sets", 0, ""), ("passed", ""))  # what the gate's first real run found: this script prints nothing when all is well
+        self.assertIn("a line no passing run prints: ROXANNE: Nosepass cannot learn Surf", self.judge("sets", 0, "ROXANNE: Nosepass cannot learn Surf\n")[1])
+        self.assertEqual(self.judge("sets", 1, "")[0], "failed")
+        self.assertEqual(pre_push.vouches({"command": TABLE["checks"]["sets"]["command"], "kind": "script-check", "exit_code": 0, "tree_clean": True,
+                                           "judged_on": pre_push.judged_on(TABLE["checks"]["sets"], ""), "last_lines": []}, TABLE["checks"]["sets"]), "")
         self.assertEqual(self.judge("config", 0, "checked 7 role files: 2 faults\nchecked agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults\n"),
                          ("failed", "exit code 0, and its output has a line no passing run prints: checked 7 role files: 2 faults"))
         self.assertEqual(self.judge("tools", 0, "Ran 70 tests in 3s\n\nOK (skipped=2)\n")[0], "passed")

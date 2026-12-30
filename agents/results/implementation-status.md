@@ -81,8 +81,16 @@ commit, `dev` stays where it is: no record is not a pass.
 tickets and the settings passed. The orchestrator's own tests failed, 1 of 210: a lock test started its "by
 hand" processes with the mark of the job the gate ran the tests as, so they were not by hand any more. The
 test was wrong, not the lock; it is fixed and passes when run as the gate runs it. The failed record is kept
-under `agents/results/checks/`. The run was started again on the commit that holds this report. Its results
-are in the records and in `docs/HANDOFF.md`; this report was written before it ended, as the owner asked.
+under `agents/results/checks/`.
+
+**Its second run** (00:36 UTC, commit `d8f436bde8`) passed those five and the tools' tests and stopped at
+`sets`: the table's pass line for it belonged to another check, and `agents/sim/check_sets.py` prints nothing
+when every set is fair. The table was wrong, not the game's sets. It is corrected, with a test on the real
+table, and each remaining check's pass line was compared with what its script prints (the build was run by
+hand: same ROM). Both runs show the gate doing what it is for: exit code 0 was not taken for a pass.
+
+The run was started a third time. Its results are in the records and in `docs/HANDOFF.md`; this report was
+written before it ended, as the owner asked.
 
 ## 4. Independent review and QA
 
@@ -102,7 +110,8 @@ more small thing, fixed and confirmed), and this report and the handoff said TLS
 other findings are taken up as well: a slot number, sentences that said too much about what a second party
 guards, and an unsafe path that was missing (item 5 below).
 
-One change has been read by no reviewer yet: the fix of the lock test in section 3 (a test only, eight lines).
+Two small changes came after QA, from the gate's first runs (section 3): the fix of the lock test and the
+corrected table entry for `sets`. The third reviewer reads both; its verdict is in TLS-102's and TLS-104's Logs.
 
 ## 5. Execution paths that are still unsafe
 
