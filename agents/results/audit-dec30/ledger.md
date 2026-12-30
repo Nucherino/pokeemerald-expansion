@@ -2292,3 +2292,85 @@ Times are UTC, Dec 30.
   said 22:07 (corrected before its launch); a sentence of two QA briefs said a diff over the batch's whole range
   was empty where the range also held the batch's other tickets (QA named it); the records said each new test of
   TLS-143 and TLS-127 fails on the script before, where QA counted 20 of 22 and 16 of 17.
+- 22:18:27 to 22:21:55. The second part of TLS-217's documents (2 agents, 208,476 tokens): accepted at `de4be475`
+  of the integration branch; two notes passed on (ticket commit `7f21ee94`, 22:22:31). 22:22:32 (the commit's
+  time): TLS-217 merged as one commit, `20dc63f3`: the ticket tool refuses the QA seat's name as a ticket's
+  builder or reviewer, and refuses to close a ticket that seat built or reviewed (the owner's choice O41).
+  22:22:44 to 22:23:08: `test_tickets` and `test_reference` on the merged state in the orchestrator's test
+  checkout: 126 tests, OK. In review (`ae9939a1`).
+- THE FOURTH LANDING'S END. 21:50:22 to 22:22:24: part 2 of the story check for `c8204d5b` ran on the
+  orchestrator's machine (1922.0 s) in place of check machine 2, which had stopped on a permission prompt:
+  passed. All five parts passed (part 1 21:19:36 to 21:44:25, part 3 21:18:04 to 21:33:35, part 4 21:19:09 to
+  21:38:23, part 5 21:19:20 to 21:38:45, on check machines 1, 3, 4 and 5). Five guard words were recorded under
+  `--by qa-release` from QA's stored sentences; the 19 checks' records and the words are `e9c480bd` (22:23:34);
+  `--gate` printed nothing; `dev` went to `e9c480bd` at 22:23:47. `master` is untouched.
+- 22:24:24 to 22:32:38. The landing's last step: the queue got each job's start and end from its record (parts 1,
+  3, 4 and 5 done); job 2 was recorded `slot-lost` with its session ended, which leaves it stopped (its part ran
+  here under the gate instead); the four records and the queue's events are `db52d3f5` (22:24:24); the five
+  checks the gate named for it passed (22:24:29 to 22:32:02), their records `71b41f16` (22:32:16), `--gate`
+  silent, pushed to `dev`; merged back into the audit's branch as `9383b92e` (22:32:38), where the documents,
+  evidence, ticket, settings and reference checks are clean.
+- 22:25:05 to 22:26:26. The four check machines that had finished were ended (archived), after one question to
+  check machine 3 that only reads (what `git config --show-origin core.hooksPath` prints): `.githooks`, from the
+  checkout's own config. INCONCLUSIVE for the environment's setup script, because the checker's brief sets that
+  value itself in its first step. The machines' own usage blocks (the sessions' estimates, not a bill): machine
+  1: input 583, output 4,500, cache read 1,790,220, cache write 36,883, $0.0287; machine 3: 586, 5,168,
+  1,911,306, 39,184, $0.0313; machine 4: 578, 3,853, 1,578,982, 33,851, $0.0258; machine 5: 577, 4,824,
+  1,499,129, 34,689, $0.0255; machine 2 reports none (it stopped before its first turn ended). The four together:
+  952,771 weighted once, 1,061,227 with the one-hour cache at 2, $0.1113 by their own estimates.
+- 21:44:44 to 22:32:59. TLS-131 (coder-179; 2 agents, 380,830 tokens): built and accepted by its reviewer at
+  `558a5d99` inside its four paths (a yes names its end day and the exact job; a failed paid job waits for the
+  owner: a kind that needs a yes gets no second try; no players job on a cloud machine before one such run was
+  measured: the owner's choice O50). NOT MERGED ALONE: with it the whole folder of the orchestrator's tests has 6
+  failures outside its paths (5 in the simulator planner's tests, 1 in the reference pages'): the planner cannot
+  yet name the yes's last day, and a stored replay file holds a job the new rules refuse. THE ORCHESTRATOR'S
+  DECISION: a companion ticket, TLS-234 (the planner's `--yes-until` and that replay file; filed 22:38, approved
+  by the orchestrator as a follow-up that changes no rule, O29, and listed for the owner in the report), is built
+  on top of TLS-131's reviewed code on an integration branch (`81754d90`, the four files compared with the
+  reviewed commit), and the two merge together. THE LANDING ORDER THIS NEEDS: a check machine's job runner reads
+  the kinds' settings from `dev`, and the new script refuses `dev`'s present `sim-share retries: 1`; so at the
+  next landing the push that puts the landing's jobs into `dev`'s queue must also carry TLS-131's settings lines,
+  with a second party's word for that file, before any check machine starts, or that landing's checks all run
+  here. No script enforces this order: it is in the handoff.
+- 22:07:59 to 22:36:27. TLS-224 (coder-185, then coder-186 for one finding; 4 agents, 492,398 tokens): accepted
+  at `6c492515`, the finding put right, accepted again at `d5ab93e9`. 22:40:51 to 22:46:15: its documents
+  (doc-keeper-143; 2 agents, 270,236 tokens): accepted at `a062a830` of the integration branch; one command of
+  the writer's was refused by the machine's own check before it ran (it ended with a word of `pre_push.py` other
+  than `--list`), and the writer says so itself. 22:48:17: merged as one commit, `e582b43d` (the four code files
+  as at `d5ab93e9`, compared blob by blob; five documents). 22:48:50 to 22:51:31: its four test files on the
+  merged state: 229 tests, OK; the two stored rounds read as before it (`--check` exit codes 0 and 1). In review
+  (`e5ced51d`).
+- 22:02:41 to 22:32:01. DOC-034 (the three briefs a cloud machine follows agree on how it reports and on what it
+  never calls; 5 agents, 415,133 tokens): two writers one after another, the reviewer's `fix` at `222fc405`, one
+  fix, `accept` at `13f949e5`. 22:36:26: merged as one commit, `28055ff5` (`CHECKER.md`, `WORKER.md`, the
+  players' machine brief and the commands document, each as at the accepted commit). 22:36:31 to 22:37:28:
+  `python3 tests/tools_check.py` on the merged state: 167 tests, OK (4 skipped). In review (`03a505c7`).
+- 22:18:27 to 22:42:55. TLS-133 (coder-187; the build 251,350 tokens): built at `8cd58aec` except one half of one
+  point: under an authorized job, a game whose own ROM is not the job's is recorded, not refused; the refusal
+  needs a line in the players' start script, outside the ticket's paths and outside the owner's yes for it. THE
+  ORCHESTRATOR'S DECISION (22:33): the ticket's own text says 'refuses or records the difference'; the recording
+  is built; the refusal is a ticket of its own for the owner (TLS-233, filed 22:32, needs the owner). The
+  orchestrator's own workflow script stopped at a build that says NOT DONE; one condition was added to that
+  script (a build the orchestrator has decided is reviewed as built goes on to its reviewer), and the run was
+  resumed at 22:33:39: accept at `8cd58aec` with one wording finding, put right by a second coder (coder-188,
+  `c89203e8`), accept at the second look (264,899 tokens for the three). The reviewer read the four older tests
+  the builder changed side by side: no assertion is weaker. Two edges the reviews name go to TLS-156, one untrue
+  sentence of `job_auth.py`'s opening text to TLS-216 (`43de59ff`, 22:43:50). 22:54:18: its documents started
+  (doc-keeper-145, the one writer; the players' machine brief, the players' guide, the commands document's
+  section on players).
+- 22:39:28 and 22:45:32. Two builders started: TLS-234 (coder-189; the simulator planner names the yes's last
+  day, on top of TLS-131's reviewed code) and TLS-232 (coder-191: why the play tools showed seven of round 4's
+  players a wrong state right after a lost fight; the play tools and the play checks only; it stops for the owner
+  if the cause is the game or the frozen `harness.lua`; it plays in an emulator of its own on the built ROM,
+  never `make`). Two builders and one writer at once, as decided at 22:18.
+- The orchestrator's recording slips, 22:18 to 22:55 (O78): (1) a launch text for TLS-224's documents said 'what
+  is true on Dec 30, 22:41 UTC' from a clock reading of 22:40:10; the run started 22:40:51 (nothing read it as a
+  record). (2) The description of the simulator job's cloud round (`audit-dec30-sim-pool/round.json`, written
+  22:34 before the planner ran) says the machine is slot 1 with the branch `claude/pool-slot-1`; the planner gave
+  slot 3 (a simulator job never takes the first two slots, which are kept for tests), and the job, its record and
+  its branch all say slot 3. The file is a stored file on `dev` and stays as it is; the record of the run in
+  section 9a names the difference. From now a round's description is written after `plan` has named the slot. (3)
+  The heads of TLS-233 and TLS-234 named filing times one and two minutes after their own commits (22:33 for
+  22:32:38, 22:40 for 22:38:09): corrected to the commits' times (`7efae75e`). (4) The ledger had no entry from
+  22:18:32 to this one: the entries above were written at 22:56 from the commits', the runs' and the
+  sessions' own times.
