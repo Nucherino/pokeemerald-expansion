@@ -104,10 +104,10 @@ One check, `NAME` as `--list` prints it:
 python3 agents/orchestrator/pre_push.py --only NAME
 ```
 
-A check that needs the ROM runs with `--only` only after `--only build` for the same commit (when the branch
-holds `build.json` for it, that run makes the ROM here and writes no record). `--base REF` sets where the change
-starts (default
-`origin/dev`; for a batch to `master`, `origin/master`).
+A check that needs the ROM runs with `--only` only after `--only build` for the same commit. When the branch
+holds a passing build record for it, that run makes the ROM here and writes no record; over a failed one that
+the branch holds it writes `build.run-2.json`. `--base REF` sets where the change starts (default `origin/dev`;
+for a batch to `master`, `origin/master`).
 
 ### 4. Commit the records, then push
 
@@ -132,8 +132,8 @@ python3 agents/orchestrator/pre_push.py --without story
 python3 agents/orchestrator/pre_push.py --only story --part K/N
 ```
 
-- `--without story` runs every other needed check. Then run each `K` from 1 to `N`. The condition of step 3
-  holds for both.
+- `--without story` runs every other needed check. Then run each `K` from 1 to `N`. As in step 3, a check or a
+  part whose committed record is a pass is not run again.
 - One `N` for all parts of a commit, and the same `--base` in every run.
 - A part runs only where this commit's build record names the ROM that is there.
 - Copy the part files of all machines into one plain commit. A merge is a commit of its own.
@@ -183,7 +183,8 @@ Exit code: 0 all passed, 1 a check failed, 2 the script refused to run.
 | `refused: commit first: ...` | commit, then run |
 | `refused: NAME is not a check this change needs (...)` | use a name from `--list`, with the same `--base` |
 | `refused: NAME plays the ROM: run the build for this commit first ...` | `--only build`, then the check |
-| `refused: the build here gives another ROM ...`, or `... the build record the branch holds ... names ... and the ROM here is ...` | this machine's build differs from the recorded one: report it |
+| `refused: NAME plays the ROM: the build record the branch holds ... names ... and the ROM here is ...` | the ROM here is not the recorded one (it may be left from another commit): `--only build`, which builds this commit here and leaves that record, then the check |
+| `refused: the build here gives another ROM ...` | this machine's build of the commit differs from the recorded one: nothing that plays the ROM runs here for this commit; report it |
 | `NAME: not run (a check of the tier ... failed); no record` | settle the failure in the earlier tier |
 | `lock-timeout` or `timed-out` | [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks" |
 | in `build.json`: `no build now: ...`, from `locks.py` | wait for what it names; do not stop another's job |
@@ -201,8 +202,9 @@ repository before you run it again: the new run writes over it unless `HEAD` hol
 
 ## Rollback
 
-No rollback is defined. The script removes no record. A later run of the same check for the same commit writes
-beside a record that `HEAD` holds (`NAME.run-2.json`), and over the newest one when it is only in the folder.
+No rollback is defined. The script removes no record. A check whose record `HEAD` holds as a pass is not run
+again. Any other later run of the same check for the same commit writes beside a record that `HEAD` holds
+(`NAME.run-2.json`), and over the newest one when it is only in the folder.
 
 ## Escalation
 

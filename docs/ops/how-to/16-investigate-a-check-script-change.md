@@ -133,8 +133,8 @@ second_parties: [owner, code-reviewer, qa-release]
 ### 5. The word (writes; a second party only)
 
 First: you are one of those names, you did not build the change, you have read the difference of every path
-step 1 prints, and the change is committed. Run it once for each guard `--list` names, but not for a word `dev`
-already holds (the look below):
+step 1 prints, and the change is committed. Run it once for each guard `--list` names, unless a word that
+counts is already there (the look below):
 
 ```sh
 python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..." [--base REF]
@@ -154,9 +154,16 @@ records) it is given again. A batch for `master` is asked again, counted from `m
 git ls-tree --name-only origin/dev agents/results/checks/<commit>/
 ```
 
-No output means it holds nothing for this commit. If it lists `guard-NAME.json` with the paths this push changes,
-the word already counts. With other paths, `--approve` writes `guard-NAME.run-2.json` beside it: the stored word
-stays, and the gate takes whichever names exactly the paths the push changes.
+No output means it holds nothing for this commit. The list shows file names only; a word's paths are in the
+file:
+
+```sh
+git show origin/dev:agents/results/checks/<commit>/guard-NAME.json
+```
+
+If its `paths` are the paths this push changes, the word already counts. With other paths, `--approve` writes
+`guard-NAME.run-2.json` beside it: the stored word stays, and the gate takes whichever names exactly the paths
+the push changes.
 
 ## Expected result
 

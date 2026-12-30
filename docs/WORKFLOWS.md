@@ -202,7 +202,8 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a check with `parts` counts with its whole record or, when the commit has none, with a full set of part
   records: one N, each K from 1 to N, each run with exactly its share of the words, passed like any record and on
   the ROM the build's record names. A whole record that is there is judged alone (the newest one), also when it
-  failed: run the whole check again, or take its files out, before a set can count. With an `equal` line, the
+  failed: run the whole check again before a set can count. A whole record that was never committed may be taken
+  out of the folder instead; a committed one stays (it is a stored result). With an `equal` line, the
   number counted must be the number of words it was run with. A part is never left out by itself (`--skip` is
   for the whole check);
 - a set counts only when the branch's own table already names the same parts in the same order. The push that
@@ -216,8 +217,9 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   them) and those records pushed to `dev` first;
 - a record that the branch's history holds (committed at `HEAD`) is a stored result and is never written over. A
   new record of the same name goes beside it, `NAME.run-2.json`, then `run-3` and so on (part records and a second
-  party's words too), and the gate reads the highest number. The highest-numbered file is written again when it is
-  only in the folder, not committed, so no file left there stays newer than a later run. A check whose newest
+  party's words too). For a check or a part the gate reads the highest number; of a second party's words it takes
+  any that names exactly the paths the push changes. The highest-numbered file is written again when it is only
+  in the folder, not committed, so no file left there stays newer than a later run. A check whose newest
   committed record is a pass the gate would count (or, with no whole record, a full set of part records) is not
   run: one line says so with the record's time. After a skip or a failure it runs, and the new record is the one
   that counts (if it fails, a skip has to be given again);
@@ -227,9 +229,9 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   the word for `dev` is a file beside the first (`--approve NAME ... --base origin/master`); the gate takes any
   of them that names exactly the paths the push changes;
 - a committed passing build is run again only to make the ROM on this machine (there is none or another one, and
-  a check that plays it is still to run, or with `--only build`): no record is written. A build that gives
-  another ROM than `build.json` names is refused with both hashes, and nothing that plays the ROM runs here for
-  that commit;
+  a check that plays it is still to run, or with `--only build`): no record is written (over a committed failed
+  build the run writes `build.run-2.json` like any check). A build that gives another ROM than the committed
+  record names is refused with both hashes, and nothing that plays the ROM runs here for that commit;
 - what this does not hold: a record is a file anyone with the checkout can write. A well-formed file written by
   hand beside a committed record is read as the newest, and the evidence check does not report a file that is
   only added (TLS-125 reports a changed or missing one);
