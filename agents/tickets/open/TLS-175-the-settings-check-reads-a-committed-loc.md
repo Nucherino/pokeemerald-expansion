@@ -52,3 +52,4 @@ without the settings check failing.
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-n.md.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json).
+- 2026-12-30, orchestrator: From the reviews of TLS-135 (Dec 30, at `b953f32a`), for this ticket's builder, the next on `agents/orchestrator/check_config.py`: `claude -m=opus` and `-m "$M"` in a script are not found, and in a script that names `claude` a line `git commit -m "best effort"` is a false fault (the message starts with a word the rule reads as an effort). No tracked file trips either today.
