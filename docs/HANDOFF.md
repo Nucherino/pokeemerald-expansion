@@ -4,7 +4,58 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 19:09 UTC): the owner's audit of Dec 30 is running on the branch
+**Start here (Dec 30, 21:04 UTC): the owner's audit of Dec 30 is in its last day on the branch `claude/nifty-
+ramanujan-kb2tzk`. `dev` is `27f8bf6a` (three landings and two small pushes); a fourth landing is being cut now,
+with the story check in five parts on five fresh check machines. `master` is untouched and takes `dev` once, at the
+end. The audit ends before the plan's week begins again (Dec 31, 19:00 UTC), with the final report, this handoff and
+a master prompt for the session after it. The block below this one (19:09 UTC) is still true where this one does not
+say otherwise.**
+- **What the owner decided on Dec 30 between 19:29 and 20:21 UTC.** Nearly every open point: fifty-four answers,
+  each with its time and words in `agents/results/audit-dec30/ledger.md`, section 4 (O35 to O86), and each in one
+  line on `owner-questions-3.md` beside it. Still open there: point 34 (which tickets close on the reviewer's word),
+  46 (TLS-220), 47 (must a start by hand name a token bound), 48 (the standing yes for simulations on the
+  orchestrator's machine has no end day yet), and 10 (which model plays), which comes back with numbers from round
+  4's stored evidence.
+- **What the owner wants after the audit (O86).** Large player tests and battle simulations with every team, with
+  what other ROM hacks and forums say and the simulator's own numbers for difficulty. So the order of what is still
+  built: first what large rounds need, a bound for one game's cost (TLS-132, in its second round), the save guard
+  (TLS-133), a yes that names its job and its end day (TLS-131), the spending approval's new form (TLS-216: checks
+  in parts with no end day, a paid round by its own entry, more than five machines for a large round), then TLS-130
+  and TLS-157.
+- **The schedule (O60).** Tonight: the fourth landing, then the one simulator job once on one cloud machine, in a
+  round folder of its own (`audit-dec30-sim-pool`, O35). Until about 08:00 UTC on Dec 31: builds, three at once.
+  About 12:00: the last landing on `dev`. About 15:00: `master`, once, with all 19 checks recorded at that commit.
+  About 17:00: the final report. A ticket not built by then stays approved and is listed there.
+- **Tickets.** 103 of the audit's 144 are closed, each built by one party, read by a reviewer that did not build it
+  and found ready by QA that did neither (TLS-118 is the owner's own exception, O81). Closed at 21:02 UTC on QA's
+  word, on the audit's branch only: the spending approval covers the simulator's kind of job until Dec 31 19:00 UTC
+  (TLS-205); the job runner refuses a top-up that is not in the controlled mode (TLS-206); the guard over the
+  build's files names the game's make files (TLS-199); the ticket tool refuses to close a ticket of code without
+  QA's `ready` (TLS-172); the evidence check says "not run" for a stored file it cannot read (TLS-195); the settings
+  check faults more ways of writing a setting elsewhere (TLS-193). **In hand:** TLS-143 (a result file that is not
+  the machine's: code and documents accepted; merged after the landing's cut), TLS-127 (the locks do not take a
+  stranger for a job: code accepted at `4b06b6ca`; documents next), TLS-212 (the folder-command rule in every role
+  file: code accepted at `119afde3`; documents next), TLS-132 (second builder), DOC-008 (the orchestrator's own
+  records). **Approved, not built yet:** TLS-128, TLS-130, TLS-131, TLS-133, TLS-153, TLS-157, TLS-158, TLS-160,
+  TLS-161, TLS-180, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-213, TLS-214, TLS-215, TLS-216, TLS-217,
+  TLS-218, TLS-219, DOC-018, DOC-024, DOC-025, DOC-034, DOC-035, and DOC-036 (`CLAUDE.md`, at the end). **Approved,
+  and by the owner's words not built in this audit:** TLS-156 (saving at each Badge), TLS-136 (the simulator's
+  worker), TLS-163 (the animation check); they come first after it (O84). **Proposed:** TLS-159 (O53: measure
+  first), TLS-208, TLS-210, TLS-211, TLS-220.
+- **Paid, beyond the session's own agents.** The seat probe (ended); five check machines for the second landing
+  (archived at 20:28 UTC; each landing starts five fresh ones on the same five branch names, O47); the one simulator
+  job, which has run once, on this machine. No cloud simulator run yet, no player, no scheduled task. This session's
+  count stood at about 355 million weighted tokens at 20:53 UTC; the owner read 45% of the week at 20:14 UTC; the
+  plan's line (90% of the week, O28) is at about 670 million of this count by the orchestrator's estimate (the
+  ledger, section 8).
+- **Rules that changed today, for whoever goes on.** The owner is reached by a phone notification only when a step
+  cannot go on without them, and once when the final report is ready (O59). A long run is split across check
+  machines where it can be, without asking again; a simulator job or a player round still starts only on the owner's
+  own yes for that job (O82, O83, O85). No player runs in this audit (O61). Every launch text for an agent carries
+  the rule for commands that work through a folder, and the warning never to import `agents/sim/sim.py`, until
+  TLS-212 and TLS-213 are on `dev`.
+
+**Before that (Dec 30, 19:09 UTC): the owner's audit of Dec 30 is running on the branch
 `claude/nifty-ramanujan-kb2tzk`. Three landings are on `dev` (11:29, 12:46 and 18:35 UTC), and two small pushes
 after them for the one simulator job the owner approved; `dev` is `27f8bf6a`. `master` is untouched and takes `dev`
 once, at the end. **That simulator job ran once on this machine and passed** (18:45 UTC: 60 of 60 fights, exit code
