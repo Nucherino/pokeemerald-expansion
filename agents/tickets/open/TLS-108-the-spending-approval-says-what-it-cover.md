@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what is built first
 evidence: agents/results/audit-dec30/ledger.md, section 4, O2 and O16; agents/config/resources.yaml, spending
 depends_on: -
-paths: agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py
+paths: agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, agents/orchestrator/tests/lost-slot.json, agents/orchestrator/tests/test_locks.py
 assignee: coder-2
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
@@ -64,3 +64,5 @@ job it does not name, a sixth machine, a job after its last moment, and so every
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-30, the orchestrator: assignee set to 'coder-2' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, orchestrator: paths set to 'agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, agents/orchestrator/tests/lost-slot.json, agents/orchestrator/tests/test_locks.py' (it was 'agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py').
+- 2026-12-30, code-reviewer: built in its own worktree (commit e98a21c9): spending.covers (kinds, machines, until) recorded and enforced by the queue and by job_auth.py. Review of e98a21c9: FIX. The code holds (five breakages each turned a test red; odd inputs all hold the job); must fix, both in test files outside the ticket's first paths: the replay file lost-slot.json has a made-up approval without covers, so its jobs are all held now, and test_locks.py line 515 still asserts that nothing is approved. Should fix: three sentences of docs/WORKFLOWS.md and docs/HANDOFF.md. Note: the five-machine limit is counted within one queue file. The paths are widened by the two test files, and a coder that did not build the ticket makes the two edits
