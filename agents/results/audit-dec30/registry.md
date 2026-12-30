@@ -93,7 +93,7 @@ A row's state is that of its slowest approved ticket. Tickets that stay proposed
 later round) do not hold a row back; they are named. "Closed" means built by one agent, reviewed by another, found
 ready by QA and complete in the ticket tool.
 
-| team_id | State (Dec 30, 05:50 UTC) | Evidence | What moves it on |
+| team_id | State (Dec 30, 05:40 UTC) | Evidence | What moves it on |
 |---|---|---|---|
 | S-COST | QA_ACCEPTED | TLS-117 and TLS-126 closed; nothing else is approved for it | the final evidence at the end of the audit |
 | S-EVIDENCE, S-TOOLS | REVIEWED | TLS-125 merged after a review and a fix by another coder (`e860f212`); TLS-108 and TLS-110 closed | QA of TLS-125 (running); TLS-147 (approved) |

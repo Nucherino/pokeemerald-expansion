@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 05:55 UTC): the owner's audit of Dec 30 is running on the branch
+**Start here (Dec 30, 05:40 UTC): the owner's audit of Dec 30 is running on the branch
 `claude/nifty-ramanujan-kb2tzk`. Nothing of it is on `dev` or `master` yet, and nothing paid beyond the session's
 own agents is running: no cloud machine, no player, no simulator job.**
 - **Where its state is.** `agents/results/audit-dec30/`: `ledger.md` (the repository at the start, the owner's
@@ -47,7 +47,8 @@ own agents is running: no cloud machine, no player, no simulator job.**
   (TLS-121, a second fix); the plan, publishing and collecting of a check's parts and the check machine's brief
   (TLS-114, the senior coder); GitHub's workflow against the table of checks (TLS-119); the script that writes
   the engineer's reference tables (TLS-144); six of the ten documentation tickets (DOC-009 to DOC-013, DOC-015).
-  The two sets of documents go to `docs/learn/` (a student's) and `docs/ops/` (an engineer's).
+  The two sets of documents will be two new folders under `docs/`: `learn` for a student and `ops` for an engineer
+  (`agents/results/audit-dec30/plan.md`, section 7).
 - **Next.** QA of what is merged; the one seat probe; then the first landing on `dev` with one whole run of the
   19 checks on this machine and a second party's word for each guarded file; check machine 1, then four more;
   the rest of the tickets and the documents; the second landing; `dev` to `master`.
