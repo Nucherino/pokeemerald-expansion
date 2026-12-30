@@ -2,7 +2,13 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (5)
+## Review (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  | doc-keeper-22 | code-reviewer |
+
+## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -10,7 +16,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-115](open/TLS-115-the-command-that-runs-without-a-question.md) | tools | engineering | The command that runs without a question is the queue's (decision D6) | high | 1 | small | **yes** 2026-12-30 | coder-29 |  |
 | [TLS-147](open/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [DOC-014](open/DOC-014-how-to-work-with-the-queue-and-a-change.md) | docs | documentation | How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed | normal | 1 | normal |  | doc-keeper-22 |  |
 
 ## Approved (23)
 

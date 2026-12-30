@@ -3,7 +3,7 @@ id: DOC-014
 team: docs
 owner_team: documentation
 title: How to work with the queue and a change: the dry run, a change that costs nothing, review and QA, a lock that failed
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/plan.md, section 7; docs/WORKFLOWS.md, "Job
 depends_on: TLS-113, TLS-121
 paths: docs/ops/how-to/07-run-the-queue-dry-run.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/how-to/09-pass-review-and-qa.md, docs/ops/how-to/11-triage-a-failed-lock.md
 assignee: doc-keeper-22
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -54,3 +54,11 @@ action; Expected result; Evidence to inspect; If it fails; Blast radius; Rollbac
 - 2026-12-30, the orchestrator: depends_on set to 'TLS-113, TLS-121' (it was '-').
 - 2026-12-30, the orchestrator: assignee set to 'doc-keeper-22' (it was '-').
 - 2026-12-30, orchestrator: approved to implementing.
+- 2026-12-30, doc-keeper-22: guides 07, 08, 09 and 11 written (0c47baee); docs_check 0 missing paths, 0 stale commands; read-only steps run, lock tests and make not run; for the orchestrator: index rows, and guide 05's 'ticket is in testing' against the ledger's review rule.
+- 2026-12-30, code-reviewer: review of 0c47baee: ACCEPT WITH FIXES, no must-fix, four should-fix (guide 09 against guide 05 on when the reviewer starts; guide 11's hand-started-tool limit attributed to TLS-127, its rerun bullet lacks who may run it, a quoted status line that status does not print). Read-only commands matched; docs_check 0 missing paths, 0 stale commands; only the four files changed.
+- 2026-12-30, doc-keeper-23: the review's four should-fix findings fixed in guides 09 and 11 (771c5fa5); docs_check 0 missing paths, 0 stale commands; guides 03 and 05 still need the reviewer-before-testing order (outside this ticket's paths).
+- 2026-12-30, code-reviewer: review of 771c5fa5: ACCEPT. The four should-fix findings are fixed and true; docs_check 0 missing, 0 stale; only the four new guides changed; two notes (one citation in guide 11; guides 03 and 05 lack the ledger's reviewer rule, outside the paths).
+- 2026-12-30, orchestrator: The four lines above are the writers' and the reviewer's own. Merged as edfbcec2 with two wordings of the orchestrator's, which QA is asked to read: guide 09, step 2, point 3, now says that the verdict must be about the last commit and that the tool allows the reviewer to read in review or earlier (so guides 03 and 05 stay as they are: they follow the ticket tool's table); guide 11 cites the first lines of locks.py for tools started by hand, as the reviewer's note asked. After the merge: docs_check 73 documents, 0 missing paths, 0 stale commands. QA comes with the last pass over the engineer's set (DOC-018), which follows these four guides by hand; the ticket waits in review for it. For DOC-018: rows for the four guides in docs/README.md and a start page of the set; a link from guide 10's lock-timeout row to guide 11.
+- 2026-12-30, orchestrator: implementing to testing.
+- 2026-12-30, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-30, orchestrator: testing to review.
