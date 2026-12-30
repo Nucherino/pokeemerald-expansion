@@ -1609,3 +1609,21 @@ Times are UTC, Dec 30.
   of this session, 1.61M of the probe, 1.10M of the five machines; the row is in section 8). By the owner's O28
   it is reported and the work goes on. In section 8 also a row of verified changes: 86, which is 0.29 for each
   million; the findings are counted again at the end.
+- 17:34 to 17:35: DOC-031 is written, reviewed and merged (`5e9743f4`, one commit from the seventeen of its
+  branch, `7108d002..be04662f`; the three files are byte for byte the reviewed ones): three writers one after
+  another (6, 3 and 4 sentences), a reviewer that tried each sentence again in made-up folders (twelve held; the
+  thirteenth said of five readers in agents/sim/ that they count both rows of a doubled fight, which holds for
+  played rows only), a fourth writer for that sentence, and the second look: accept at `be04662f` (6 agents,
+  650,715 tokens). The agents' six lines and the orchestrator's are in the Log; the ticket is in `review` and
+  goes to QA with the batch. What they found beside the ticket went on: two leftovers to the batch's writer of
+  documents; a note to TLS-199's builder (four changes of make files and of `.gitattributes` do not ask for the
+  orchestrator's tests, so the page of the gate's checks can go out of date unseen); notes to TLS-206 and TLS-143
+  (two sentences of run_job.py's own text); and TLS-208, filed as proposed and low (proposal file
+  `audit-dec30-al.md`): two broken draw files are refused without the file's name, and both start nothing.
+- 17:36: the documents of TLS-204 and TLS-184 are with ONE writer (doc-keeper-110) on an integration branch that
+  holds the two accepted code changes as one commit each (`e3e84d19`, `0d556dca`; each file the same as in the
+  commit its reviewer accepted, compared; reference 0 differ, the settings check's four lines 0 faults, documents
+  check clean). The builders' and reviewers' words on the documents, and DOC-031's two leftovers, are in one
+  proposals file of the scratch folder. The writer is told of its seat's 60 turns. TLS-198's builder has reported
+  and its reviewer reads; TLS-172's second coder and TLS-206's builder work; QA of batch I has one of its two
+  groups done.
