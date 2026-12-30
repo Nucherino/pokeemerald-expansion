@@ -10,7 +10,11 @@ Words for all four rules:
 - An **agent** is an AI model that works with tools, such as reading files and running commands. A **session**
   is one running conversation with such a model. The **orchestrator** is the main session, which starts the
   other agents. The **owner** is the person the game belongs to.
-- A **ticket** is a small file about one fault or wish. Its **state** says how far it has come.
+- A **ticket** is a small file about one fault or wish. Its **state** says how far it has come. Its **Log** is
+  the part of the file with dated lines that record what happened to it.
+- A **team** is a few agents that look at one side of the game, such as its bugs. A **job** is one piece of
+  work that the project's scripts plan or start, such as a build or a run of players.
+- An **audit** is a planned search through the project for faults and for what could go wrong.
 - A **script** is a program kept as a text file. A **check** is a script or test that says pass or fail.
 - A **repository** is the project's folder with its history.
 - A **commit** is one saved step of the project's history. To **push** is to send commits to the **server**,
@@ -134,9 +138,10 @@ record: QA showed on December 29 that a push could lengthen the list of allowed 
 ([ticket TLS-107](../../../agents/tickets/archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md), "What").
 
 **What enforces it.** The list `guards` in the table of checks,
-[`test-routing.yaml`](../../../agents/config/test-routing.yaml), and the gate. For a push that changes a guarded
-file, the gate asks for a **record**: a small file in the pushed commit that names the second party, the reason,
-the commit and exactly the changed guarded files.
+[`test-routing.yaml`](../../../agents/config/test-routing.yaml), and the gate. On December 30, 2026 the guards
+are on the working branch of the audit and not yet on `dev`: neither the table nor the gate that `dev` holds
+knows them. For a push that changes a guarded file, the gate asks for a **record**: a small file in the pushed
+commit that names the second party, the reason, the commit and exactly the changed guarded files.
 
 - A record is written by the gate's option `--approve`. It is for the second party to give, after reading the
   committed change. Neither the builder nor the orchestrator is on the list. The exact form is in the section

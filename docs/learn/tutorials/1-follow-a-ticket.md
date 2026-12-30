@@ -7,17 +7,20 @@ You read one finished ticket, TLS-107, and the tool that keeps tickets honest. A
 
 ## What you need
 
-- A **clone** of the **repository** (your own copy of the project's folder and its history, made with Git).
-- Python 3.10 or newer. The outputs here were printed by Python 3.13 on Linux; the ticket tool uses a part of
-  Python (`fcntl`) that Windows does not have.
-- A terminal in the top folder of the clone. Start every command there.
+- A **clone** of the **repository**: your own copy of the project's folder and its history, made with Git,
+  the program that keeps the history of a project's files.
+- Linux with Python 3.10 or newer (the outputs here come from 3.13). The ticket tool uses a part of Python
+  (`fcntl`) that Windows does not have.
+- A terminal in the top folder of the clone, with `git`, `ls`, `sed`, `head`, `cut` and `echo`. Start every
+  command there.
 
 You need no build of the game (a build makes the game's file from its sources) and no emulator (a program that
 runs that file on a computer). Every command below only reads.
 
 Who appears in the story: the **owner** (the person who decides what the game should be), the **orchestrator**
-(the one AI session that runs the project), a **coder** (an agent that builds one ticket), a **reviewer** (an
-agent that judges what another one built) and **QA** (quality assurance: a last test by one who built nothing).
+(the one AI **session**, that is one running agent, that runs the project), a **coder** (an agent that builds
+one ticket), a **reviewer** (an agent that judges what another one built) and **QA** (quality assurance: a last
+test by one who built nothing).
 
 ## Step 1: find the ticket
 
@@ -75,9 +78,16 @@ The header is a list of named fields, so a program can read it as easily as you 
 - `needs_owner: no` says that no decision of the owner was needed. With `yes`, the ticket is not built before the
   owner's own dated words are written into `owner_yes`.
 
+In the title, a **second party** is someone other than the one who made the change. `tokens` is the field for
+what the ticket's agents cost, counted in **tokens**, the units in which the use of an AI model is paid.
+
 All fields are explained in the [tickets' README](../../../agents/tickets/README.md), section "A ticket".
 
 ## Step 3: read what "done" means
+
+The `|` below is a **pipe**: it hands what the command on its left prints to the command on its right.
+`sed -n '/A/,/B/p'` prints from the first line that matches `A` to the next line that matches `B`; a `^` in a
+pattern means the start of a line.
 
 ```
 sed -n '/^## Accepted when/,/^## Decided/p' agents/tickets/archive/TLS-107-*.md | head -n 4 | cut -c1-100
@@ -97,7 +107,8 @@ came out.
 
 ## Step 4: read the Log
 
-The **Log** is the ticket's diary: one line a step, added at the end and not rewritten.
+The **Log** is the ticket's diary: one line a step, added at the end and not rewritten. In the command, `$`
+stands for the last line.
 
 ```
 sed -n '/^## Log/,$p' agents/tickets/archive/TLS-107-*.md | cut -c1-110

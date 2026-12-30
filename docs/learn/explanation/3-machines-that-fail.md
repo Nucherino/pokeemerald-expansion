@@ -10,6 +10,7 @@ Words for all three rules:
 - A **process** is one running program on a machine.
 - A **repository** is the project's folder with its history, kept by the program **Git**.
 - A **ticket** is a small file about one fault or wish; its number, such as TLS-116, names it.
+- An **audit** is a planned search through the project for faults and for what could go wrong.
 - A **script** is a program kept as a text file. A **check** is a script or test that says pass or fail.
 - The **ROM** is the one file that is the built game. To **build** is to make it from the source files; here the
   program `make` does it, following files called Makefiles.
@@ -31,7 +32,8 @@ after it waits, and no one is told. A holder that was killed cannot free anythin
 record. Two findings are of the same family: a job that was refused a folder could ask again for ever
 ([ticket TLS-098](../../../agents/tickets/archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md)), and the
 simulator, which fights the game's boss battles without a player, still retries some other failures with no count
-([`risks.md`](../../../agents/results/audit-dec30/risks.md), path 13).
+([`risks.md`](../../../agents/results/audit-dec30/risks.md), path 13; that file numbers the audit's **unsafe
+paths**, ways in which something unsafe could happen).
 
 **What enforces it.** `agents/orchestrator/locks.py run` puts two limits on a job, both set in
 [`resources.yaml`](../../../agents/config/resources.yaml):
@@ -64,10 +66,10 @@ On an idle machine it prints (the end of the line, the folder's place, is left o
 **What only words or a person hold.** That long work is started through `locks.py run`. A tool started by hand
 takes no lock and has no limit from it; its emulators are still counted.
 
-**Limits.** A program that detaches itself from the job's processes, and that the settings do not name, is not
-seen. A job whose `run` was killed is cleared only when another job asks. The script can take an unrelated program
-for a job's (ticket TLS-127), and it measures a wait by the machine's clock, which can be set back (ticket
-TLS-128).
+**Limits.** A program that **detaches**, that is, cuts itself loose from the job's processes to run on by
+itself, and that the settings do not name, is not seen. A job whose `run` was killed is cleared only when another
+job asks. The script can take an unrelated program for a job's (ticket TLS-127), and it measures a wait by the
+machine's clock, which can be set back (ticket TLS-128).
 
 A comparison: a study room booked "from 2 to 3" is free at 3 even if the last group forgot to hand back the key.
 It stops fitting because a booking ends by itself, and here a process has to notice the time and stop the holder.
@@ -127,8 +129,8 @@ rented computer that the project works on.
 
 On your machine, the hook asks `agents/orchestrator/pre_push.py` whether a push to `dev` or `master` may go: each
 check the change needs must have, in the pushed commit, a **record**: a small file that says that the check
-passed, or that a second party left it out. The hook lets other branches through unasked. You
-can see whether a checkout has it switched on:
+passed, or that a **second party** (someone other than the builder, from a fixed list) left it out. The hook
+lets other branches through unasked. You can see whether a checkout has it switched on:
 
 ```
 git config --get core.hooksPath
@@ -145,7 +147,8 @@ If it prints nothing, this checkout pushes without the check. Switching it on is
 
 On the server, a **ruleset** (GitHub's list of what a branch refuses) was read back on December 30 and stored in
 [`branch-ruleset.json`](../../../agents/results/audit-dec30/evidence/branch-ruleset.json). It refuses two things
-for `dev`, `master` and the default branch, for everyone:
+for `dev`, `master` and the **default branch** (the one GitHub treats as the repository's main one), for
+everyone:
 
 - deleting the branch;
 - a push that is not a **fast-forward**. A fast-forward only adds commits after the ones already there; anything
@@ -169,5 +172,6 @@ ticket TLS-116, to set the hook up on every new machine and to make a missing ho
 built.
 
 A comparison: an alarm clock you set yourself wakes you only if you set it; the building's doors are locked
-whether you remember or not. It stops fitting because this server's lock guards only the past: it lets anyone
-with write access add new, unchecked commits.
+whether you remember or not. It stops fitting because the server's lock guards only the past: the ruleset, as
+[`branch-ruleset.json`](../../../agents/results/audit-dec30/evidence/branch-ruleset.json) holds it from December
+30, asks for no check, so it does not refuse a push that only adds unchecked commits.

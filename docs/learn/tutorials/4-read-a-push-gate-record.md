@@ -7,12 +7,14 @@ for proof that the change was checked. You read what it asks for and one such pr
 
 ## What you need
 
-- A clone of the repository (your own copy of the project's folder).
-- Git, and Python 3.10 or newer on Linux (the outputs here come from 3.13).
-- A terminal in the top folder of the clone.
+- A clone of the repository (your own copy of the project's folder) that has `origin/dev`, the branch `dev` as
+  the clone last saw it on the shared copy. `git rev-parse --verify origin/dev` prints a commit's id if it does,
+  and `fatal: Needed a single revision` if it does not.
+- Linux with Python 3.10 or newer (the outputs here come from 3.13).
+- A terminal in the top folder of the clone, with `git`, `grep`, `sed`, `ls`, `cat`, `sort` and `uniq`.
 
-You need no build of the game and no emulator (a program that runs the game's file on a computer). Every command
-below only reads.
+You need no build of the game (a build makes the game's file from its sources) and no emulator (a program that
+runs the game's file on a computer). Every command below only reads.
 
 Words for this lesson: a **check** is a script that passes or fails; a **record** is a small file that says how
 one check went on one commit; the **push gate** is the script that reads the records and lets a push through or
@@ -40,10 +42,11 @@ done
 exit $status
 ```
 
-Git tells the hook which commit is going to which branch. For `dev` and `master` the hook asks `pre_push.py`,
-and an **exit code** (the number a program leaves behind when it ends) other than 0 stops the push. The script
-also refuses a push that is not a **fast-forward**: one that only adds commits on top of what the branch has, so
-that nothing of it is lost.
+Git tells the hook which commit is going to which branch: `while read` takes one line for each branch that is
+pushed. `case` chooses by the branch's name on the shared copy, where the `|` between the two names means "or";
+`|| status=1` notes a failure. For `dev` and `master` the hook asks `pre_push.py`, and an **exit code** (the
+number a program leaves behind when it ends) other than 0 stops the push. The script also refuses a push that is
+not a **fast-forward**: one that only adds commits on top of what the branch has, so that nothing of it is lost.
 
 The hook runs on the machine that pushes, so it guards against mistakes, not against someone who sets out to get
 round it.
@@ -67,7 +70,7 @@ rules:
 
 `always` is asked for every change. A rule says: if a changed file fits `paths` (`**` stands for any folders),
 run `checks`. `except` takes files out of the rule again: by this rule, a document under `app/` does not ask
-for `unit-tests` (tests that run inside the game) or `smoke` (a quick test that plays the start of the game). So
+for `unit-tests` (tests that run inside the game) or `smoke` (a short test that plays the start of the game). So
 a change of a document does not wait hours for tests that play the game, and a change of the game cannot leave
 them out. A changed file that no rule names gets every check: what is unknown gets more testing, never less.
 
@@ -75,7 +78,8 @@ them out. A changed file that no rule names gets every check: what is unknown ge
 
 `pre_push.py --list` says what a change would be asked, and runs nothing. A change goes from a **base** (the
 commit you compare with) to `HEAD` (the commit you stand on). Take `HEAD` as the base too, which is a change of
-nothing:
+nothing. Never leave out `--list`: without it the script runs the checks, which can build the game, and writes
+their records.
 
 ```
 python3 agents/orchestrator/pre_push.py --list --base HEAD
@@ -106,8 +110,7 @@ runs no hook from this folder until it is told to, once for each clone.
 
 ## Step 4: a real change
 
-Without `--base`, the change starts at `origin/dev`: the branch `dev` as your clone last saw it on the shared
-copy. What you get depends on the branch you stand on:
+Without `--base`, the change starts at `origin/dev`. What you get depends on the branch you stand on:
 
 ```
 git branch --show-current
@@ -142,7 +145,8 @@ who built the change.
 
 ## Step 5: a passed record
 
-Records are kept in one folder for each commit. Here is the folder of an earlier commit:
+Records are **JSON** files (a plain text format of names and values), kept in one folder for each commit. Here
+is the folder of an earlier commit:
 
 ```
 ls agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4/
@@ -187,8 +191,11 @@ cat agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4/docs.json
 }
 ```
 
-The record names the check, the commit and the command, so it cannot stand for another. `passed` takes three
-things: exit code 0, the line that a passing run prints (`judged_on`), and no line that reports a fault.
+The record names the check, the commit and the command, so it cannot stand for another. `passed` takes at least
+three things: exit code 0, the line that a passing run prints (`judged_on`), and no line that reports a fault.
+For `smoke` and `story`, two numbers in the result line must also be equal (`equal` in the table). And for
+`story`, a full set of records of its parts (shares that several machines can run) counts in place of the one
+record (`parts`).
 `tree_clean: true` means that no change lay uncommitted beside the commit, so what ran is what the id names.
 `rom_sha1` is a fingerprint of the ROM that was there.
 
@@ -226,7 +233,8 @@ grep -h '"state"' agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4
       9  "state": "skipped",
 ```
 
-(`grep -h` prints the matching lines without file names, and `sort | uniq -c` counts equal lines.)
+(`grep -h` prints the matching lines without file names. Each `|` is a **pipe**, which hands what one command
+prints to the next, and `sort | uniq -c` counts equal lines.)
 
 ## What the gate would refuse
 

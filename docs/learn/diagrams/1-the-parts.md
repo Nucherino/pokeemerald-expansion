@@ -2,10 +2,10 @@
 
 This page answers one question: what are the big pieces of this project, and which piece uses which?
 
-The project is a changed version of a Game Boy Advance game. AI **agents** (programs driven by a language
-model, which read, run commands and write files) help to build and test it. All of it lies in one
-**repository**: a folder whose files and whole history are kept by **git**, the program that records every
-change to them.
+The project is a changed version of a Game Boy Advance game. AI **agents** help to build and test it. An agent is a
+program that reads, runs commands and writes files, driven by a **language model** (a program that has learned from
+large amounts of text to write text). All of the project lies in one **repository**: a folder whose files and whole
+history are kept by **git**, the program that records every change to them.
 
 ## The picture
 
@@ -19,7 +19,7 @@ flowchart TD
         GATE -->|"keeps,<br/>reads"| REC["check records"]
         M ~~~ QUEUE["queue"]
         QUEUE -->|"job"| JOB["run_job.py"]
-        TK["ticket tool"] -->|"writes"| TF["tickets<br/>and board"]
+        TK["ticket tool"] -->|"writes"| TF["tickets"]
         REC ~~~ TK
         GAMES["players'<br/>saved games"] -->|"counted"| EV["round's<br/>evidence"]
         TF -.->|"may cite"| EV
@@ -43,29 +43,35 @@ The frame is the repository. Only the ROM lies outside it, because git does not 
 
 A **branch** is a line of history. A change is made on a short branch and is **merged** into `dev` (its commits are
 brought over) when it has passed its checks; `dev` moves into `master` in batches. The split lets work go on while
-visitors see a state that has been through every step. A **fast-forward** is a move of a branch that only adds new
-commits on top of it (a **commit** is one saved step of the history), so nothing that was there is rewritten.
+visitors, who see `master`, get only what the push gate (below) let through: each needed check passed, or someone
+who did not build the change left it out, with a reason. So it does not mean that every check passed, and it holds
+only for a push from a clone where the gate's hook is installed ([the layers of safety](3-layers-of-safety.md)). A
+**fast-forward** is a move of a branch that only adds new commits on top of it (a **commit** is one saved step of
+the history), so nothing that was there is rewritten.
 
-The **ROM** is the single file that the game is. `make` builds it from `app/`. An **emulator** is a program that
-behaves like the Game Boy Advance and runs a ROM. Three things use the ROM: the play scripts in `tests/play/`,
-the **simulator** in `agents/sim/` (it lets the game itself fight thousands of boss battles, with no AI, so it
-costs no model time) and the players (agents that play like a person).
+The **ROM** is the single file that the game is. `make`, a program that runs the build steps a project has written
+down, builds it from `app/`. An **emulator** is a program that behaves like the Game Boy Advance and runs a ROM.
+Three things use the ROM: the play scripts in `tests/play/`, the **simulator** in `agents/sim/` (it lets the game
+itself fight thousands of boss battles, with no AI, so it costs no model time) and the players (agents that play
+like a person).
 
 The **push gate** stands before `dev` and `master`. A **push** sends commits to another copy of the repository,
-here the one on GitHub. A **hook** is a script that git runs by itself at a certain moment. This one runs before
-a push and asks `pre_push.py`. It refuses the push unless each needed check has a **record** (a small file about
-one check and how it ended) that says one of two things: the check passed, or a **second party** left it out for
-this commit, with a reason. A second party is the owner, the reviewer or QA, never the one who built the change.
-Its limits are on the page [the layers of safety](3-layers-of-safety.md).
+here the one on GitHub. A **hook** is a script that git runs by itself at a certain moment. This one runs before a
+push and asks `pre_push.py`. It refuses the push unless each needed check has a **record** (a small file about one
+check and how it ended) that says one of two things: the check passed, or a **second party** left it out for this
+commit, with a reason. A second party is never the one who built the change. It is the owner (the person who
+decides for the project), the reviewer (an agent that checks a change it did not build) or QA (quality assurance:
+an agent that checks merged work once more). Its limits are on the page [the layers of
+safety](3-layers-of-safety.md).
 
 A **job** is one command that waits to be run, and the **queue** (`scheduler.py`) is the list of them. The queue
 only decides and records: it starts nothing. One job is run by `run_job.py`, with **locks**: notes that say
 "this is taken", which other jobs respect ([locks and failures](4-locks-and-failures.md)).
 
-A **round** is one piece of work by one team of agents. Its **evidence** is what it left: games, job records and
-a **manifest**, a list of all of them that also says what is missing. A **ticket** is one finding or wish in a
-small file, and the ticket tool (`ticket.py`) is the script that moves it from state to state
-([a change's way](2-a-changes-way.md)).
+A **round** is one piece of work by one team of agents. Its **evidence** is what it left: games, job records and a
+**manifest**, a list of all of them that also says what is missing. A **ticket** is one finding or wish in a small
+file, and the ticket tool (`ticket.py`) is the script that moves it from state to state ([a change's
+way](2-a-changes-way.md)). The tool also writes the **board**, one page that lists the open tickets by state.
 
 The dotted line is weak on purpose: it is a text field that a person or an agent fills in, not something a
 script follows.
@@ -91,11 +97,11 @@ script follows.
 | run_job.py | round's evidence | writes the job's record, if the job names a round | `agents/orchestrator/run_job.py`, "Where the record goes" |
 | simulator | round's evidence | a queued job writes its two result files there | `agents/orchestrator/scheduler.py`, the text at its top |
 | players' saved games | round's evidence | the games are listed in `manifest.json` | `agents/orchestrator/aggregate.py`, the text at its top |
-| ticket tool | tickets and board | it writes the ticket files and the board | `agents/tickets/README.md`, the first paragraph |
-| tickets and board | round's evidence | a ticket's `evidence` field may name such a file | `agents/tickets/README.md`, "A proposals file" |
+| ticket tool | tickets | it writes the ticket files, and the board | `agents/tickets/README.md`, the first paragraph |
+| tickets | round's evidence | a ticket's `evidence` field may name such a file | `agents/tickets/README.md`, "A proposals file" |
 
-On disk, "players' saved games" is `agents/saved_runs/`, a round's evidence is `agents/results/rounds/ROUND/`,
-the check records are in `agents/results/checks/<commit>/`, and "tickets and board" is `agents/tickets/`.
+On disk, "players' saved games" is `agents/saved_runs/`, a round's evidence is `agents/results/rounds/ROUND/`, the
+check records are in `agents/results/checks/<commit>/`, and "tickets" is `agents/tickets/`, the board too.
 
 ## Look for yourself
 

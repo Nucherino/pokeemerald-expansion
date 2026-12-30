@@ -13,6 +13,8 @@ Words for all three rules:
 - The **owner** is the person who decides what the game should be.
 - The **orchestrator** is the one main session, which starts the other agents and reviews their work.
 - A **ticket** is a small file about one fault or wish, with its state.
+- A **job** is one piece of work that the project's scripts plan or start, such as a build or a run of players.
+- An **audit** is a planned search through the project for faults and for what could go wrong.
 - A **team** is a few agents that look at one side of the game, such as its bugs. A **round** is one piece of
   work by one team.
 - A **script** is a program kept as a text file, run by typing a command.
@@ -31,7 +33,7 @@ two builders the same file, or give the owner two different pictures of the proj
 of two writers and one piece of shared data. No such accident is on record. The audit of December 30 found the
 way it could still happen: two clones of the repository each give out numbers, and neither sees the other
 ([`risks.md`](../../../agents/results/audit-dec30/risks.md), path 11). A **clone** is a second full copy of the
-repository.
+repository. That file numbers fifteen **unsafe paths**: ways in which something unsafe could happen.
 
 **What enforces it.** `agents/tickets/ticket.py` is the script that writes tickets.
 
@@ -39,13 +41,18 @@ repository.
   `test_a_linked_worktree_reads_and_does_not_write` in `agents/orchestrator/tests/test_tickets.py` shows this.
 - While it writes it holds a **lock**: a mark that lets only one program at a time do something. A second writer
   waits, and after a time limit is refused.
-- It refuses to move a ticket to "being built" while another ticket that is being built or tested names a
-  path in common.
+- It refuses to move a ticket to "being built" while another ticket that is being built or tested names some
+  of the same files to change.
 
 **What only words or a person hold.** No script knows who the orchestrator is. The script looks at the folder it
 runs in, not at who runs it. That only the orchestrator merges, pushes the branch `dev` and writes the list of
-paid jobs is a written rule. A **branch** is a named line of history, a **merge** joins two of them, and to
-**push** is to send commits to the server. A **commit** is one saved step of the history.
+paid jobs is held by words. Merging stands in the orchestrator's row of
+[`agents/teams/README.md`](../../../agents/teams/README.md), "Who does what"; the row does not say "only", so
+that nobody else merges is practice. For the list, [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Players", says:
+"By rule only the orchestrator writes it". For pushing `dev`, no guide spells it out: it is practice, which
+[`risks.md`](../../../agents/results/audit-dec30/risks.md) calls a rule (path 3). A
+**branch** is a named line of history, a **merge** joins two of them, and to **push** is to send commits to the
+server. A **commit** is one saved step of the history.
 
 **Limits.** A session that works in the main checkout and is not the orchestrator is not stopped. A second clone
 is not seen. A ticket is a file, and whoever can write files can write into it without the script.
@@ -89,10 +96,11 @@ This shows what the files ask for, not what the running agent gets. About the to
 inside a session: the header line does not name it. The teams guide records, as measured on December 29, that no
 agent the orchestrator starts has that tool ("Who does what", "What an agent can really do"). What the Claude
 product itself withholds from a started agent is [UNVERIFIED]: it cannot be read from this repository.
-[`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "The seat probe", says how the tools of a started agent are to be asked
-for and judged. A **seat** is one job with its own model setting. No result of the probe of all seats is stored
-yet. For agents of three of the role files, a record shows the session and scheduling tools withheld
-([`registry.md`](../../../agents/results/audit-dec30/registry.md), section 6).
+A **seat** is one job with its own model setting. A **probe** is a small trial that asks a running thing what it
+has. [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "The seat probe", says how this one goes: an agent of each seat
+is started once and asked about its tools, and a script judges the record of the run. No result of the probe of
+all seats is stored yet. For agents of three of the role files, a record shows the session and scheduling tools
+withheld ([`registry.md`](../../../agents/results/audit-dec30/registry.md), section 6).
 
 **What only words or a person hold.** Every role file says "You start no sessions and schedule nothing". An agent
 started without a role file is offered the tools for sessions and scheduled tasks; the teams guide says so. Its
@@ -115,7 +123,11 @@ done. The yes says that the person who owns the game, and pays for the work, wan
 described and still be unwanted: a fight made easier, or a round of paid players. If readiness counted as
 permission, an agent that writes a good ticket would have given itself permission. So an `approved` ticket, a
 **dry run** (a trial that only shows what would happen) that passes, or a setting that allows something is not
-the owner's yes. Not every ticket needs one: the same section says what is built without asking.
+the owner's yes. The owner has put this in writing: on December 30 the owner listed seven things from which no
+approval may be inferred, among them "A ticket marked ready.", "A successful dry run." and "An empty or
+permissive configuration." ([`ledger.md`](../../../agents/results/audit-dec30/ledger.md), section 4, "What stays
+closed without the owner's approval"). Not every ticket needs a yes: the section of `CLAUDE.md` named above says
+what is built without asking.
 
 The audit of December 30 drew up a list of unsafe paths. It records no change to the game built without the yes.
 Two findings show how the line could be crossed. Old tuning scripts rewrote boss teams and levels as soon as

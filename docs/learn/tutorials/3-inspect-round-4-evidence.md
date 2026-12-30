@@ -7,9 +7,10 @@ project records that, including what it does not know. About fifteen minutes.
 
 ## What you need
 
-- A clone of the repository (your own copy of the project's folder).
-- Python 3.10 or newer (the outputs here come from 3.13 on Linux).
-- A terminal in the top folder of the clone.
+- A clone of the repository (your own copy of the project's folder, made with Git, the program that keeps the
+  history of a project's files).
+- Linux with Python 3.10 or newer (the outputs here come from 3.13).
+- A terminal in the top folder of the clone, with `git`, `ls`, `cat`, `grep`, `cut`, `sed` and `echo`.
 
 You need no build of the game (a build makes the game's file from its sources) and no emulator (a program that
 runs that file on a computer). Every command below only reads.
@@ -59,9 +60,10 @@ Long lines are cut with `...`, and the line about AI models is left out, also wi
 }
 ```
 
-`games` groups the plan by tag (a short label that ends each game's name). The game has 18 types of Pokémon and
-three starters, so "every type with every starter" is 54 games, twice, and "one game a type" is 18 more: 126.
-`jobs` is empty: the round planned no scripted work beside the games.
+`games` groups the plan by tag (a short label that ends each game's name). The game has 18 types of Pokémon and,
+for each, three **starters** (the Pokémon a player begins with), so "every type with every starter" is 54 games,
+twice, and "one game a type" is 18 more: 126. `jobs` is empty: the round planned no scripted work beside the
+games.
 
 `recorded` holds facts about the round as a whole:
 
@@ -82,8 +84,10 @@ grep '^| Dec 27 |' agents/results/rounds.md | cut -d'|' -f2,3
  Dec 27 | all (126 games, tags `r4e`, `r4f`, `r4s`), then the owner's picks from it 
 ```
 
-`rounds.md` has one table row for each round, with its cost. `cut` keeps only the date and the team's column
-here. The **owner** in it is the person who decides what the game should be.
+`rounds.md` has one table row for each round, with its cost. `grep` prints the lines of a file that match a
+pattern; `^` means the start of a line. The `|` outside the quotes is a **pipe**: it hands what `grep` prints to
+`cut`, which keeps only the date and the team's column here. The **owner** in it is the person who decides what
+the game should be.
 
 ## Step 4: check the evidence
 
@@ -111,7 +115,11 @@ With `--check` the script collects the evidence and writes nothing. Line by line
 - `comparable: unknown`: comparable would mean that all games are shown to be of one commit and one ROM. Two
   versions of the game can differ in a boss's level, and then an average over both means little.
 - The `games` and `jobs` lines count what was planned and what is there.
-- Each `GAP` is a fact that no file records.
+- Each `GAP` line says what is not known. The first five name facts that no file records. The last is what
+  follows from them: the games are not shown to be of one version.
+- Among the facts of the first: `model` is the AI model that played, `effort` how hard it was set to think,
+  `temper` the kind of person it was told to be, `slot` the number of its rented machine, and `session_title` the
+  name of its **session** (one running agent, from start to end).
 - `1` is the **exit code**: the number a program leaves behind when it ends, where 0 means passed. This check
   passes only for a round that is complete and shown comparable. Round 4 is not, and the answer says so.
 

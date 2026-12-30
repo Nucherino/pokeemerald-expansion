@@ -7,10 +7,11 @@ fifteen minutes.
 
 ## What you need
 
-- A clone of the repository (your own copy of the project's folder).
-- Python 3.10 or newer on Linux (the outputs here come from 3.13). The script uses a part of Python (`fcntl`)
+- A clone of the repository (your own copy of the project's folder, made with Git, the program that keeps the
+  history of a project's files).
+- Linux with Python 3.10 or newer (the outputs here come from 3.13). The script uses a part of Python (`fcntl`)
   that Windows does not have.
-- A terminal in the top folder of the clone.
+- A terminal in the top folder of the clone, with `git`, `sed` and `grep`.
 
 You need no build of the game and no emulator (a program that runs the game's file on a computer). Every command
 below only reads.
@@ -88,9 +89,11 @@ game.
 - `emulators` and `groups` are what the job must **lock**. A lock is a mark that says "in use", so that a second
   job waits. One machine runs at most four emulators, and two jobs of the group `story` would write into the
   same working folders and spoil each other.
+- `cores` counts the processor's computing units the job takes. It is a note for planning; no script holds a
+  job to it.
 - `minutes` is the time limit, and `retries` how often a failed job goes back into the queue.
 - `commands` are all that such a job may run: the first words exactly, the rest matching a pattern (a regular
-  expression). Otherwise a job could smuggle in any command.
+  expression, a notation that describes which texts fit). Otherwise a job could smuggle in any command.
 
 ## Step 4: play a made-up day
 
@@ -122,11 +125,12 @@ is cut.
 2027-01-05T09:35:00Z story: still running
 ```
 
-- Each line begins with the time in UTC (the `Z`).
+- Each line begins with the time in UTC (the common clock that time zones are counted from; the `Z` says so).
 - `added`: three jobs enter the queue. The two `sim` jobs are for the **simulator**, which fights thousands of
   boss battles inside the game, without AI.
 - `START` is an order: give this job this slot. A **commit** (a saved version of the project, named by an id)
-  says which version of the game it works on; the ids here are invented.
+  says which version of the game it works on; the ids here are invented. The cut end of the line names the
+  session's **brief** (the written instructions it starts with).
 - `story` was added last and is ordered first, because a test that blocks other work comes before an experiment.
   The simulator jobs get slots 3 and 4, not 2: the first two slots are kept free of simulation for tests.
 - `started` and `still running` are reports that came back. A machine sends a "still running" note (a
@@ -144,7 +148,8 @@ is cut.
 - At 09:40 one note is missing, which is not enough: `nothing to do`.
 - `LOOK`: two notes are missing. The script only asks for someone to look.
 - `REFUSED`: the job was reported lost while its session may still be alive. A note that does not arrive looks
-  the same as a dead machine. If the slot were given away now, two machines could do one job.
+  the same as a dead machine. If the slot were given away now, two machines could do one job. (The cut part
+  says "a failed push": to **push** is to send saved work to the shared copy, which is how the notes arrive.)
 - After the session was ended, the loss is recorded. This kind allows one retry, so the job waits again.
 
 ### The same work is not queued twice
@@ -171,9 +176,11 @@ second try.
 2027-01-05T10:42:00Z nothing to do
 ```
 
-Even a job that is `done` gives its slot back only when its session has been ended. A job that fails past its
-retries stops. `TICKET` asks the orchestrator to write the fault down as a **ticket** (a small file that holds
-one finding), and it asks once: the next plan has nothing to add.
+The refusal at 10:09 shows that `done` alone does not free a slot. The orchestrator says that the session has
+been ended, as the made-up day does at 10:10, or it gives the job's own **record** (a small file that says how
+the job ended) and keeps the session. A job that fails past its retries stops. `TICKET` asks the orchestrator
+to write the fault down as a **ticket** (a small file that holds one finding), and it asks once: the next plan
+has nothing to add.
 
 ### A job takes too long
 
@@ -201,8 +208,8 @@ The lines that begin with `end:` are what `status` would print for this made-up 
 
 ## Step 5: held, or waiting
 
-Two more words of a plan do not occur on that day. `HELD` means that a job may not start, however much room there
-is, and the line says why. A test of the script shows one:
+Two more words of a plan do not occur on that day. `HELD` means that a rule does not let the job start, and the
+line says which. A test of the script shows one:
 
 ```
 grep -o 'HELD: one (story-check)[^"]*' agents/orchestrator/tests/test_scheduler.py
@@ -213,14 +220,15 @@ HELD: one (story-check): it costs tokens (a cloud slot or model sessions) and ha
 ```
 
 (This is from `test_every_job_still_needs_its_own_dated_yes`.) The **owner** is the person who decides about the
-game and the money. A job that costs tokens needs the owner's dated yes and a recorded spending approval that
-covers its kind. The other word, `WAITS`, means that a job is allowed but cannot start yet, for example because
-no slot is free.
+game and the money. A job that costs tokens needs the owner's dated yes and a **spending approval**: the owner's
+permission, recorded in the settings file, for named kinds of job, up to a number of machines at once and until a
+set moment. A job beyond that number is `HELD` too. The other word, `WAITS`, means that a job is allowed but
+cannot start yet, for example because no slot is free.
 
 ## The words that write (not part of this lesson)
 
 `add`, `plan` without `--dry-run`, `event` and `authorize` change files. Only the orchestrator runs them. Their
-forms are, for example:
+forms are, for example (in them `a|b` means one of the words):
 
 ```
 python3 agents/orchestrator/scheduler.py add PLAN.json
@@ -229,11 +237,14 @@ python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slo
 
 Something must be true first. For `add`, the queue takes every job in the file: if it refuses one, it adds none.
 For `event`, the thing has happened and the job is in a state that fits it (only a running job can be `done`).
-A job of the pool that is `done`, `failed` or `slot-lost` also needs its session ended before, and the command
-says so with `--session-ended`: its slot is given away next.
+For a job of the pool, `done`, `failed` or `slot-lost` frees its slot. So its session is ended first and the
+command says `--session-ended`; or, for `done` and `failed` only, the command gets the job's own record of this
+try with `--record FILE`, and the session is kept. For `authorize`, which writes down a job that may start
+players, there must be the owner's dated yes with its words, a spending approval that covers the kinds of job that
+start players, and a built ROM (the game's file, made from its sources).
 
-The test `test_add_a_dry_run_a_plan_and_what_happened` in the same file shows what they print, in a temporary
-folder.
+The test `test_add_a_dry_run_a_plan_and_what_happened` in the same file shows what `add`, `plan --dry-run` and
+`event` print, in a temporary folder.
 
 ## If something looks different
 
@@ -248,7 +259,7 @@ folder.
 
 The queue is a file, and the script is a judge of it: it orders, refuses, holds and asks, and starts nothing.
 Locks and slots keep jobs from getting in each other's way, and a lost or slow job is noticed by the clock. You
-succeeded if you can say why a slot is not given away before its session has been ended.
+succeeded if you can say why a lost job's slot is not given away before its session has been ended.
 
 ## Check that nothing changed
 

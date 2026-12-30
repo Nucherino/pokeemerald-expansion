@@ -12,7 +12,8 @@ states with a fixed list of allowed moves between them is a **state machine**. H
 
 ```mermaid
 flowchart TD
-    subgraph OPEN["open states,<br/>can be set aside"]
+    FILE["a ticket<br/>is filed"]
+    subgraph OPEN["open states,<br/>can be<br/>set aside"]
         subgraph EARLY["before testing"]
             DI(["discovered"]) --> AN(["analyzed"])
             AN --> PR(["proposed"])
@@ -22,16 +23,19 @@ flowchart TD
         end
         IM --> TE(["testing<br/>checks run"])
         TE -->|"a check<br/>fails"| IM
-        TE --> RE(["review<br/>reviewer,<br/>then QA"])
+        TE --> RE(["review<br/>reviewer, then<br/>QA by practice"])
         RE -->|"a fault<br/>is found"| IM
     end
+
+    FILE -->|"new"| DI
+    FILE -->|"propose"| PR
 
     EARLY -->|"rejected"| RJ(["rejected"])
     RE -->|"rejected"| RJ
     RJ -->|"reopened"| DI
     OPEN <-->|"set aside,<br/>resumes"| HE(["blocked or<br/>deferred"])
     HE -->|"rejected, not<br/>from testing"| RJ
-    RE -->|"closed"| CO(["complete"])
+    RE -->|"closed, with<br/>a reason"| CO(["complete"])
     CO -->|"reopened"| DI
 
     RE -.->|"the change"| GATE[["push gate"]]
@@ -41,10 +45,12 @@ flowchart TD
 
 ## How to read it
 
-Rounded boxes are states of the ticket. Solid arrows are moves the ticket tool allows. An arrow that starts at a
-frame stands for "from any of the states in it". The two-headed arrow `set aside, resumes` is two moves: out of any
-open state, and back to one state only, the one the ticket was set aside from. The dotted arrows are **not** moves
-of the ticket: they show where the changed files go.
+The square box at the top is where a ticket starts. The tool has two words that file one: `new` files one ticket,
+and `propose` files every proposal of a proposals file. Rounded boxes are states of the ticket. Solid arrows from
+the square box are those two words, and the other solid arrows are moves the ticket tool allows. An arrow that
+starts at a frame stands for "from any of the states in it". The two-headed arrow `set aside, resumes` is two
+moves: out of any open state, and back to one state only, the one the ticket was set aside from. The dotted arrows
+are **not** moves of the ticket: they show where the changed files go.
 
 Three kinds of actor do the work, each an **agent**: a program driven by a language model, which reads, runs
 commands and writes files. The **builder** writes the change, on a short branch in a **worktree** of its own (a
@@ -53,13 +59,15 @@ disturb each other). The **reviewer** is an agent that did not build it. It trie
 a builder tends to test only what it had in mind. **QA** (quality assurance) is a third agent that built and
 reviewed none of it and runs the checks again in a **checkout** (a copy of the files on disk) of its own.
 
-QA has no state in the tool, and the tool asks for no QA line. The diagram draws it in `review`. A ticket there
-waits for the reviewer and for the **orchestrator** (the main AI session, which runs the project), and QA checks
-work that is already **merged** (brought into the branch it is headed for), so it comes after the review. The
-orchestrator decides on the findings, merges and closes the ticket. The Logs (the dated lines at each ticket's
-end) show QA unevenly: in a line of its own, only inside a line of the orchestrator (often the closing one), or
-nowhere, as in most closed tickets. In TLS-107, shown below, the reviewer's line stands just before the move to
-`review` and QA's line just after it.
+QA has no state in the tool. Neither the tool nor the push gate asks for it: that QA comes before a change reaches
+`dev` is practice (the audit's plan, [`plan.md`](../../../agents/results/audit-dec30/plan.md), "Landing"). QA reads
+work that is already **merged** (brought in) into the branch where a **batch** (several changes that move on
+together) is gathered, which is not yet `dev`. The diagram draws QA in `review`, where a ticket waits for the
+reviewer and for the **orchestrator** (the main AI **session**, one running conversation with an agent, which runs
+the project). The orchestrator decides on the findings, merges, and closes the ticket. The Logs (the dated lines at
+each ticket's end) show QA unevenly: in a line of its own, only inside a line of the orchestrator (often the
+closing one), or nowhere, as in most closed tickets. In TLS-107, shown below, the reviewer's line stands just
+before the move to `review` and QA's line just after it.
 
 The **push gate** is a script that git runs before a **push**, which sends **commits** (saved steps of the
 history) to another copy of the repository (see [the layers of safety](3-layers-of-safety.md)). The documents
@@ -79,8 +87,10 @@ move otherwise, and says why. Two examples show the reason behind such rules:
 
 The whole list is in [the tickets' guide](../../../agents/tickets/README.md), "States".
 
-A move to `rejected`, `blocked` or `deferred`, and a reopening, also needs a reason, so that the next reader
-knows why. A new ticket starts as `discovered`; one filed from a team's proposals starts as `proposed`.
+Closing a ticket (`complete`), a move to `rejected`, `blocked` or `deferred`, and a reopening also need a reason
+(`--why`), so that the next reader knows why. A ticket filed with `new` starts as `discovered`. One filed with
+`propose` starts as `proposed`: its proposals file is what a **team** (agents that look at one side of the game,
+with one agent that leads them) hands in.
 
 Only the orchestrator runs the tool's writing commands, and only in the main checkout, because the tool gives
 out the ticket numbers. A builder or reviewer reports its line, and the orchestrator writes it in.
@@ -91,6 +101,8 @@ out the ticket numbers. A builder or reviewer reports its line, and the orchestr
 
 | From | To | What the arrow means | Where it is shown |
 |---|---|---|---|
+| a ticket is filed | discovered | the word `new` files it there | `ticket.py`, `new`, the default of `state` |
+| a ticket is filed | proposed | the word `propose` files it there | `ticket.py`, `propose`, `state="proposed"` |
 | discovered | analyzed | it is real, new and understood | `ticket.py`, `MOVES`; the guide's "States" |
 | analyzed | proposed | a change is proposed; needs What | `MOVES`; `move()`, the `proposed` line |
 | proposed | approved | may be built; needs "Accepted when", and the owner's yes if `needs_owner` | `MOVES`; `move()`, the `approved` branch |
