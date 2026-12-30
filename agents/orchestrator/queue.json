@@ -224,13 +224,18 @@
    },
    "round": "audit-dec30-sim",
    "note": "60 fights, about 1 minutes at 2.5 a second",
-   "state": "waiting",
+   "state": "done",
    "tries": 0,
    "slot": null,
    "added": "2026-12-30T18:38:21Z",
    "history": [
-    "2026-12-30T18:38:21Z queued"
-   ]
+    "2026-12-30T18:38:21Z queued",
+    "2026-12-30T18:45:15Z started",
+    "2026-12-30T18:45:42Z done"
+   ],
+   "started": "2026-12-30T18:45:15Z",
+   "heartbeat": "2026-12-30T18:45:15Z",
+   "ended": "2026-12-30T18:45:42Z"
   }
  ]
 }
