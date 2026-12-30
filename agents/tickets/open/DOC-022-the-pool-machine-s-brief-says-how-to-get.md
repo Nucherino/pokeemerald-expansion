@@ -3,7 +3,7 @@ id: DOC-022
 team: docs
 owner_team: engineering
 title: The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has
-status: review
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: follow-up tickets from the four
 evidence: agents/results/audit-dec30/audit/groups.json (the caretaker group's finding 3: `agents/orchestrator/WORKER.md` gives no checkout commands; `agents/teams/fleet_machine.md` says about 19 machines, the queue has 18 slots and the approval of Dec 30 allows 5)
 depends_on: -
 paths: agents/orchestrator/WORKER.md, agents/players/fleet_machine.md
-assignee: doc-keeper-39
+assignee: doc-keeper-45
 reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/scheduler.py status
 tokens: 0
@@ -64,3 +64,7 @@ a number of machines that a file of the repository contradicts.
 - 2026-12-30, orchestrator: implementing to testing.
 - 2026-12-30, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-30, qa-release: QA at f069d0f8: not ready. Bytes and 3 doc checks hold. Must-fix: WORKER.md step 1 stops a branch that holds the queue entry's commit (queue.json is listed), though run_job.py leaves that file out. Fails safe; no pool machine has run.
+- 2026-12-30, orchestrator: The line above is QA's own. The orchestrator read `run_job.py` and finds it right: the script compares only the folders a job runs or reads (its list SOURCES) and leaves out the queue's file and the list of authorized jobs, while the brief's own listing, which the orchestrator's design of Dec 30 asked for, stops at any differing file outside three results folders. An entry that names a commit can only be committed after that commit, so every session cut from `dev` at or after the queue's commit would stop. The fault is in that design, not in the writers' work. Decided: the brief does not judge a listing of its own; after the merge the job runner's own comparison decides (step 3: one line, exit code 3), and the brief says what that comparison leaves out. The merge `7f179568` is taken out again on the audit's branch (the two briefs are byte for byte what they were before it), so the next landing does not carry a brief that failed QA. QA's two notes go with the fix: `ROUND` in step 4 is not said to be the entry's `round`; and the brief's sentence about another session ignores a kind with no second try.
+- 2026-12-30, orchestrator: review to implementing. QA at f069d0f8: not ready, one point that must be fixed in the pool machine's brief (step 1's own listing stops a machine the job runner accepts)
+- 2026-12-30, orchestrator: assignee set to 'doc-keeper-45' (it was 'doc-keeper-39').
