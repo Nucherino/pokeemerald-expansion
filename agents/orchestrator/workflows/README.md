@@ -1,16 +1,79 @@
-# Workflow scripts
+# The orchestrator's workflows
 
-Scripts for the orchestrator's Workflow tool. Each starts agents for one kind of step, gives every agent its
-seat's role file, and hands their reports back in a fixed form. Only the orchestrator runs them; an agent never
-starts one, and none of them starts a player, a simulation, a build or a session.
+Two kinds of script, both run by the orchestrator only, and none of them starts a player, a simulation, a build or
+a session:
 
 | Script | What it runs |
 |---|---|
-| `proposal-round.js` | one step of a proposal round ([the teams' guide](../../teams/README.md), "A proposal round") |
+| `proposal-round.js` | for the Workflow tool: one step of a proposal round ([the teams' guide](../../teams/README.md), "A proposal round"). It starts agents, gives every agent its seat's role file, and hands their reports back in a fixed form |
+| `after_accept.py` | from a shell: the steps of a ticket after its reviewer's accept, and after QA ("After a reviewer's accept") |
+| `merge_ticket.py` | a builder's worktree as one commit on the main checkout's branch; `after_accept.py` uses it, and it runs alone |
+| `diff_check.py` | which files under a ticket's paths differ from the commit of its reviewer's newest verdict; `after_accept.py` uses it, and it runs alone |
+| `sets_check.py` | the two sets of documents (`docs/learn/`, `docs/ops/`): every page is reached from its start page, no link is dead or leads into the other set, no line names the other set |
 
-The scripts the audit of Dec 30 and 31, 2026 ran its builders, writers, reviewers and QA with are kept as that
-audit's record in `agents/results/audit-dec30/tools/`, with a guide of their own; they were written for that
-audit's scratch folder and are not tools of this folder.
+The four Workflow scripts the audit of Dec 30 and 31, 2026 ran its builders, writers, reviewers and QA with are
+not tools of this folder. They stay with the rest of that audit's scripts, as its record, in
+`agents/results/audit-dec30/tools/`.
+
+## After a reviewer's accept
+
+Write two files outside the repository: the commit's message (its first line holds the ticket's id; the lines that
+end a commit message are in the file too) and the reviewer's own words. Then, from the main checkout, on a branch,
+with its changes committed:
+
+    python3 agents/orchestrator/workflows/after_accept.py merge ID --worktree PATH --message FILE --accept FILE --check "CMD"
+
+The script takes the worktree as it is at that moment. That the builder changed nothing after the accept is the
+orchestrator's to see to (where a verdict was logged for a commit, `diff_check.py TIP ID` names what differs from
+it).
+
+In this order, and it stops at the first refusal:
+
+1. The ticket is `implementing` or `testing`, and the worktree's change (committed there or not, new files too)
+   touches only files under the ticket's `paths`. `--also PATH` takes in one more. An `--accept` file that is a JSON
+   report must say `accept`, if it gives a verdict at all.
+2. The change is put on the branch. Refused, with nothing written: a detached HEAD, a conflict, a merge that would
+   write a file the change does not hold (the branch moved one), a file git does not track (ignored or not) where the
+   change would write. A file that somebody else changed since the worktree was made is named and nothing is done:
+   look at it, then run again with `--looked-at "WORDS"` (the words go into the ticket's Log).
+3. Every `--check` (one command each, given as often as needed) and `python3 tests/docs_check.py` run on the
+   merged files. A check that fails (its last lines are shown), or one that leaves a tracked file rewritten (the
+   files are named), ends the run and the change is taken out again. A file outside the change that a check rewrote
+   is left and named. Where the change cannot be taken out, the run says that it is still staged.
+4. One commit with your message. The builder's own commits do not go in.
+5. The ticket: `testing`, the reviewer's words as `accept` for the commit under the ticket's reviewer
+   (`code-reviewer`, who is set, when it names none), a line of yours, `review`. These are tried first on a copy of
+   `agents/tickets` outside git. A refusal there, or at the first real call, shows the ticket tool's words and takes
+   the commit back, unless HEAD has moved on from it, which it then says.
+
+Commit the ticket files. After QA's `ready` on the merged commit, with QA's words in a file (a JSON report must say
+`ready`), and the commit named by its id:
+
+    python3 agents/orchestrator/workflows/after_accept.py close ID --commit SHA --ready FILE [--line "WORDS"]
+
+A ticket of documents, which needs no QA, is moved to `complete` with the ticket tool itself. Neither command
+pushes or removes a worktree (`merge` prints the line that would).
+
+Alone: `merge_ticket.py WORKTREE --message FILE [--check "CMD"]... [--looked-at "WORDS"]` (no ticket, no paths),
+`diff_check.py TIP ID [ID ...]` (exit code 1 when a file differs or there is no reviewer's verdict) and
+`sets_check.py [ROOT]`.
+
+### When a run did not finish
+
+**`HALF DONE`**: the copy took every ticket call, and then the real folder refused a call after the first, or the
+run was stopped during a real call. A commit that was made stays. The message names it, the calls made and the calls
+left, as commands: put right what the ticket tool says, then type the calls left, in their order, in the main
+checkout. Or undo by hand: `git restore agents/tickets` (when nothing else there was uncommitted) and, after a
+`merge` only and while HEAD is still its commit, `git reset --keep HEAD~1`.
+
+**A run that was killed** (`kill -9`, a lost machine) takes nothing back.
+
+- Killed during the checks: the change is left staged, and the next run says that the checkout has changes.
+  `git status` shows them. To undo, `git read-tree -m -u $(git write-tree) HEAD`; where that names a file as not up
+  to date (a check rewrote it), `git restore` that file first. Then run again. This unstages all that is staged.
+- Killed after the commit: the next run says that the branch holds the change already (or that the ticket is in
+  `review`: then only the ticket files are left to commit), and `git log -1` shows the commit. Take it back with `git reset --keep HEAD~1` (after `git restore agents/tickets`, if ticket calls were
+  made) and run again.
 
 ## `proposal-round.js`
 

@@ -1404,6 +1404,12 @@ of the owner not the title or the tests, and `paths` only loses entries), `… y
 `… check [--base COMMIT]`, `… board`. The fields, the states, which moves are legal, what each needs and what
 `check` finds: `agents/tickets/README.md`.
 
+The steps after a reviewer's accept, and after QA, as one command each, run in the main checkout
+(`agents/orchestrator/workflows/README.md`, "After a reviewer's accept"):
+
+    python3 agents/orchestrator/workflows/after_accept.py merge ID --worktree PATH --message FILE --accept FILE [--check "CMD"]... [--also PATH]... [--looked-at "WORDS"]
+    python3 agents/orchestrator/workflows/after_accept.py close ID --commit SHA --ready FILE [--line "WORDS"]
+
 A reviewer's or QA's verdict is logged with the commit it is about. Once a ticket's Log holds such a line, a move
 to `review` or `complete` names its commit (`--commit`) and rests on those verdicts. A move to `complete` is
 refused without QA's `ready` unless every path of the ticket is a document or a record (`agents/tickets/README.md`,
