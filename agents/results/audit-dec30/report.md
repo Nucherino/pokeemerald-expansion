@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 11:38 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 11:43 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
