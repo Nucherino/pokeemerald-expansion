@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (13)
+## Review (14)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-035](open/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 | code-reviewer |
 | [TLS-157](open/TLS-157-a-fleet-job-can-end-its-games-at-a-badge.md) | tools | player-experience | A fleet job can end its games at a Badge | normal | 1 | normal | **yes** 2026-12-30 | coder-197 | code-reviewer |
 | [TLS-209](open/TLS-209-the-documents-check-s-reader-stops-test.md) | tools | engineering | The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED | normal | 1 | small |  | coder-207 | code-reviewer |
+| [TLS-214](open/TLS-214-the-page-of-the-ticket-states-also-follo.md) | tools | engineering | The page of the ticket states also follows the rule that says what a document is | normal | 1 | small |  | coder-209 | code-reviewer |
 | [TLS-218](open/TLS-218-the-guard-over-what-may-start-paid-work.md) | tools | engineering | The guard over what may start paid work also names what the players' starters load, and the queue's file | normal | 1 | small | **yes** 2026-12-30 | coder-211 | code-reviewer |
 | [TLS-222](open/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 | code-reviewer |
 | [TLS-219](open/TLS-219-the-old-brief-of-the-simulator-s-first-c.md) | tools | engineering | The old brief of the simulator's first cloud pass no longer asks a machine for a message | low | 1 | small | **yes** 2026-12-30 | coder-213 | code-reviewer |
@@ -26,10 +27,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-018](open/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  | doc-keeper-169 |  |
-| [TLS-214](open/TLS-214-the-page-of-the-ticket-states-also-follo.md) | tools | engineering | The page of the ticket states also follows the rule that says what a document is | normal | 1 | small |  | coder-209 |  |
 | [TLS-230](open/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 |  |
+| [DOC-037](open/DOC-037-two-sentences-of-the-commands-document-s.md) | docs | documentation | Two sentences of the commands document say more than the scripts do | low | 1 | small |  | doc-keeper-207 |  |
 
-## Approved (30)
+## Approved (29)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -53,7 +54,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-223](open/TLS-223-tests-that-make-a-queue-leave-no-lock-fi.md) | tools | engineering | Tests that make a queue leave no lock file in the machine's real lock folder | low | 2 | small |  |  |  |
-| [DOC-037](open/DOC-037-two-sentences-of-the-commands-document-s.md) | docs | documentation | Two sentences of the commands document say more than the scripts do | low | 1 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-158](open/TLS-158-the-interviewer-asks-a-player-that-reads.md) | tools | player-experience | The interviewer asks a player that reads the game as text nothing about looks | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |

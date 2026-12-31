@@ -3,7 +3,7 @@ id: TLS-214
 team: tools
 owner_team: engineering
 title: The page of the ticket states also follows the rule that says what a document is
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: TLS-172's Log (Dec 30): the reviewer's note and the orchestrator's dec
 depends_on: -
 paths: agents/orchestrator/reference.py, agents/orchestrator/tests/test_reference.py, docs/ops/reference/ticket-states.md, docs/WORKFLOWS.md
 assignee: coder-209
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_reference test_tickets; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -58,3 +58,7 @@ if its sentence is found untrue when read against the function. No rule of the t
 - 2026-12-31, doc-keeper-205: TLS-214: commands document sentence written (360ab50d): what to do when reference.py names a name documents_only() reads; three cases tried in a made-up tree, --check clean; docs_check, reference --check, check_config, test_reference (48 OK) pass.
 - 2026-12-31, code-reviewer: verdict accept for commit 360ab50d8f19da3c2728b260d58422801fde804c: Review of TLS-214 at 360ab50d: accept. The new sentence in "Reference pages" matches reference.py: six made-up cases (changed, newly read, dropped, renamed) each ended with --check clean after following the lines; checks pass; no findings.
 - 2026-12-31, orchestrator: The two lines above are the agents' own (two agents, 148,631 tokens by the workflow's own count; no fix round). The writer changed the builder's words in three places where the script does otherwise (the names are top-level names of the ticket tool; the page's sentences stand in the script, not on the generated page; for a name no longer read there is nothing of it to read), and the reviewer made six cases happen in a made-up tree and followed the printed lines to a clean `--check` each time. The builder's other proposal, one sentence for agents/tickets/README.md on patterns, goes to DOC-037, which holds that guide; the question whether the ticket tool should refuse a pattern that can reach a nested `.claude/` folder changes a rule: a proposed ticket for the owner's list. Next: merged as one commit, code and sentence.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit 51d34df8 (code as reviewed at 9a749bc3, the sentence as accepted at 360ab50d); its tests run on the merged state
+- 2026-12-31, orchestrator: Merged as ONE commit 51d34df8d216ed959bcb077bf97585e3562feb60 (Dec 31, 02:43 UTC): four files; the script, its tests and the generated page are the blobs the code's reviewer accepted at 9a749bc3, the commands document the blob accepted at 360ab50d. Tests on the merged state, run by the orchestrator in the main checkout (02:43:40 to 02:44:21 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_reference test_tickets`: Ran 132 tests in 40.961s, OK; `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; the settings check: five lines, 0 faults each; `ticket.py check`: 449 tickets, 0 faults; the evidence check: 0 changed or missing.
+- 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the files are the blobs the reviewers accepted; QA follows in the next batch
