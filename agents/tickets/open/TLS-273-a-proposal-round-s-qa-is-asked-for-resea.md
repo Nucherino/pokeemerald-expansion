@@ -3,7 +3,7 @@ id: TLS-273
 team: tools
 owner_team: engineering
 title: A proposal round's QA is asked for research of its own, and its form takes it
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of DOC-039 (Dec 31; its line in that ticket's Log), a should-fix. `
 depends_on: -
 paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/teams/README.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: node --check agents/orchestrator/workflows/proposal-round.js; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -48,3 +48,8 @@ teams' guide say the same. It shares its script with TLS-271: build the two one 
 - 2026-12-31, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29): the script is made to follow the rule the owner's draft and the next session's prompt already state
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session, before the week's allowance starts again; lands on dev only
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit cec5c962c2339f4bf2bc57aafb41d653d1174f6b: QA's brief and form hold together; a stand-in run shows the other four steps unchanged, dry and real, and the guides match the script. Notes only, for the merge.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Read by the orchestrator too, before the reviewer: only the step qa changes. At the merge the orchestrator wrapped one line of the guide and changed what had become untrue in docs/NEXT_SESSION.md and agents/teams/research.md; the handoff's lists follow at the wave's end. Not tried: a run by the Workflow tool.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
