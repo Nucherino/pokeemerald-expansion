@@ -307,7 +307,7 @@ reviewed and checked each, as it happens.
 | DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-051 | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-052 | A brief for the player-experience team: what its seats read after a play test and what they hand in |  |  |  | proposed |
-| DOC-053 | The next session's prompt says what a fresh copy needs, and its opening questions carry their options | orchestrator | code-reviewer: accept | ready | review |
+| DOC-053 | The next session's prompt says what a fresh copy needs, and its opening questions carry their options | orchestrator | code-reviewer: accept | ready | complete |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -505,10 +505,10 @@ test reads the machine's real emulators). [VERIFIED] by their runs; the orchestr
 | P3 | `master` and `dev` refuse a force-push and a deletion | `gh api` reads the ruleset and the rules of each branch | a rule on both | the ruleset `ProtectionRules` (made by the owner by hand, 03:49 UTC): active; `master`, `dev` and the default branch; `deletion` and `non_fast_forward`; no bypass. Each branch lists both rules | `agents/results/audit-dec30/evidence/branch-ruleset.json` (the ruleset, as read at 03:52 UTC); `evidence/branch-rules-by-branch.json` (each branch's own list of rules, read again at 08:30 UTC: `deletion` and `non_fast_forward` on `dev` and on `master`) | PASS (the session's own two tries to write rules were refused, HTTP 403; QA read the ruleset again from GitHub before TLS-118 closed and found it equal to the stored file: the ticket's Log) | O3, O20 |
 | P4 | Each of the fifteen unsafe paths is accounted for | `risks.md`, read by script (the paths 1 to 15, each with its status as read, its tickets, its disposition and where it stands since); `python3 agents/orchestrator/reference.py --check` | 15 of 15; the generated page equal to the register | 15 of 15; "6 reference pages checked, 0 differ" | `risks.md`; `docs/ops/reference/unsafe-paths.md` | PASS | where a path's remedy needed it: on its ticket (O38 to O58) |
 | P5 | The four first tickets that cost nothing | the ticket tool | each complete, with a builder, another reviewer and QA | TLS-107, TLS-110, TLS-111, TLS-119: complete | their files under `agents/tickets/archive/` | PASS | not needed |
-| P6 | Every change the audit closed has a ticket, a reviewer that did not build it, and QA's `ready` | a script over the audit's closed tickets; the tool itself refuses the moves otherwise (`python3 agents/tickets/ticket.py check`) | no closed ticket without them | 148 closed on Dec 31 at 09:30 UTC: none whose builder is its reviewer; none without QA's line `ready`; one without a reviewer's line `accept`: TLS-118, the branch ruleset, which the owner made by hand and QA read back (accepted by the owner as an exception, O81). Two of QA's lines are not like the others: DOC-050, a document of one sentence, was closed on its reviewer's word, as such a ticket may be, and QA's line came after it, on the same day and before `dev` held it; TLS-164's line names no commit. 0 faults in the tool's check | section 5; the tickets' Logs | PASS, with that one recorded exception | O81 |
+| P6 | Every change the audit closed has a ticket, a reviewer that did not build it, and QA's `ready` | a script over the audit's closed tickets; the tool itself refuses the moves otherwise (`python3 agents/tickets/ticket.py check`) | no closed ticket without them | 150 closed on Dec 31 at 11:31 UTC: none whose builder is its reviewer; none without QA's line `ready`; one without a reviewer's line `accept`: TLS-118, the branch ruleset, which the owner made by hand and QA read back (accepted by the owner as an exception, O81). Two of QA's lines are not like the others: DOC-050, a document of one sentence, was closed on its reviewer's word, as such a ticket may be, and QA's line came after it, on the same day and before `dev` held it; TLS-164's line names no commit. 0 faults in the tool's check | section 5; the tickets' Logs | PASS, with that one recorded exception | O81 |
 | P7 | Nothing that costs beyond this session ran without the owner's dated yes | `python3 agents/orchestrator/job_auth.py list`; `python3 agents/orchestrator/scheduler.py plan --dry-run`; `python3 agents/orchestrator/locks.py status` | no players' job; every cloud session and the one simulator job under a recorded yes | "0 jobs in agents/orchestrator/authorized_jobs.json on `dev`"; the queue: "nothing to do"; "0 jobs hold locks; 0 of 4 emulators in use". What ran beyond this session's own agents: the seat probe (one cloud session: O10, O18), the check machines for script-only checks (O2, O19, O47, O66) and the one simulator job, its second run on one pool machine (O32, O35). No player, no scheduled task, nothing on GitHub's machines | sections 8 and 9a; `agents/results/rounds.md`; `probe/` | PASS | the rows named |
 | P8 | The lock test's correction (`2c0fabee`) has a review and a QA of its own | section 6 | both, neither by its builder | both accepted | section 6; the Log of TLS-102 | PASS | not needed |
-| P9 | The two sets of documents exist, stay apart, and their commands, paths and pictures hold | `python3 tests/docs_check.py`; `python3 agents/results/audit-dec30/tools/sets_check.py`; `python3 agents/orchestrator/reference.py --check`; every Mermaid block drawn | 0 missing paths, 0 stale commands; no link from one set into the other; every block draws | "91 documents checked, 0 missing paths, 0 stale commands"; no link between the sets; the ten blocks of the ten pages drew (nine on Dec 31 at 06:33 UTC; the tenth, the order of work in `synthesis.md`, at 07:59), all ten again at 09:23 after the last corrections, and QA drew them at its readings | `docs/learn/` (12 pages), `docs/ops/` (33 pages); the tickets DOC-009 to DOC-018, DOC-037, DOC-046, DOC-048 | PASS | not needed |
+| P9 | The two sets of documents exist, stay apart, and their commands, paths and pictures hold | `python3 tests/docs_check.py`; `python3 agents/results/audit-dec30/tools/sets_check.py`; `python3 agents/orchestrator/reference.py --check`; every Mermaid block drawn | 0 missing paths, 0 stale commands; no link from one set into the other; every block draws | "91 documents checked, 0 missing paths, 0 stale commands"; no link between the sets; the ten blocks of the ten pages drew, the last time on Dec 31 at 11:32 UTC, after the last change of any of them; QA drew nine of them at its readings, and a reviewer the tenth, the order of work in `synthesis.md` | `docs/learn/` (12 pages), `docs/ops/` (33 pages); the tickets DOC-009 to DOC-018, DOC-037, DOC-046, DOC-048 | PASS | not needed |
 | P10 | Every line of the registry ends VERIFIED, or BLOCKED with its reasons | `registry.md`, section 5 | every line | 21 lines: 5 VERIFIED, 16 BLOCKED (15 hold approved tickets that were not built before the audit's end: O60; 1 cannot run because GitHub's own checks are off: O70) | `registry.md` | PASS | O60, O70 |
 | P11 | The stored evidence is as `dev` holds it | `python3 tests/evidence_check.py` | 0 changed or missing | 0 changed or missing at the landed commit `a5f4a654` (Dec 31, 09:13:05 UTC, in the gate's run) | the check's record | PASS | not needed |
 | P12 | All 19 checks of the push gate pass at the commit that reaches `dev` and `master` | `python3 agents/orchestrator/pre_push.py --base origin/dev` in the landing's worktree | 19 records that say passed | 19 of 19 passed at `a5f4a654` (Dec 31, 09:13:02 to 11:23:30 UTC; the story check 5,845 seconds, whole on this machine). The first full run, at `5fb599fb`, had 17 passed, one failed (`play-tools`: a fault of the check itself, put right as TLS-246) and one stopped by hand | `agents/results/checks/a5f4a65498fb3f0c70a723d48c17e64f3286bbad/` (19 records); the first run's 19 under `agents/results/checks/`, folder `5fb599fbdb9039e66765752fcff64ef2c0d19e53`; `baseline/tests.md`, section 1a | PASS | O1, O68 |
@@ -852,18 +852,19 @@ could not read; the arithmetic on the four counts is right and under the request
 weighted (179,180 with the cache writes at 2) and $0.018 by its own estimate (an estimate, not a bill), under the
 bound of 0.6 million. Nothing beyond the job was started.
 
-**On `dev` since the fifth landing** (Dec 31, 11:24:26 UTC). Why it took that long: the record, the result files, the manifest and the queue's two events are commit `3c1c507b`
-(22:50:36) on the landing checkout's branch, merged into the audit's branch as `851cd7a2`. Of its five checks four
-passed; `orchestrator-tests` failed twice (22:52:14 to 23:00:56, and alone 23:08:24 to 23:15:54: 702 tests and one
-failure each time, the same test of `test_locks.py`), both times because another agent's emulator ran on the
-machine at that minute. It is the first of the three machine-dependent tests this audit found early (the tests'
-record, section 4): at `dev`'s state the test's copy of the lock script reads the machine's real programs. TLS-127
-corrected that on the audit's branch (closed at `56ca01e6` on QA's word), and `dev` gets it with the fifth landing.
-Both failed records are kept (`evidence/sim-run2-record-orchestrator-tests-failed.json` and
-`evidence/sim-run2-record-orchestrator-tests-failed-2.json`). Nothing was changed to make the push go and the check
-was not gone around. It went to `dev` with the fifth landing, whose 19 checks
-passed at a commit that holds it. The machine's own branch on GitHub (`claude/pool-slot-3`) held the same four files
-until then; what became of it is in the log.
+**On `dev` since the fifth landing** (Dec 31, 11:24:26 UTC). Why it took that long: the record, the result
+files, the manifest and the queue's two events are commit `3c1c507b` (22:50:36) on the landing checkout's
+branch, merged into the audit's branch as `851cd7a2`. Of its five checks four passed; `orchestrator-tests`
+failed twice (22:52:14 to 23:00:56, and alone 23:08:24 to 23:15:54: 702 tests and one failure each time, the
+same test of `test_locks.py`), both times because another agent's emulator ran on the machine at that minute. It
+is the first of the three machine-dependent tests this audit found early (the tests' record, section 4): as
+`dev` stood then, the test's copy of the lock script read the machine's real programs. TLS-127 corrected that on
+the audit's branch (closed at `56ca01e6` on QA's word), and `dev` got it with the fifth landing. Both failed
+records are kept (`evidence/sim-run2-record-orchestrator-tests-failed.json` and
+`evidence/sim-run2-record-orchestrator-tests-failed-2.json`). Nothing was changed to make the push go and the
+check was not gone around. It went to `dev` with the fifth landing, whose 19 checks passed at a commit that
+holds it. The machine's own branch on GitHub (`claude/pool-slot-3`) holds the same four files; section 9 says
+why it is still there.
 
 **What O32 does not cover (unchanged):** another boss, type or number of fights, another run, another machine,
 players, a balance round, and any change of the game from the result. Each needs the owner's own dated yes.
@@ -918,7 +919,7 @@ phase is not a pass, and the audit is not called a clean success:
 | 11 | "Verify no unauthorized paid execution occurred." | holds | P7 |
 | 12 | "Verify no unauthorized owner-gated mutation occurred." | does NOT hold | two closed follow-ups (TLS-222, TLS-230) changed what a check or the lock script does without the yes that the owner's rule asks for, and ten more were approved so and not built (points 70 and 71; the note below). Beside them, lines of `CLAUDE.md` that the owner had asked for were committed after they had been shown and before an answer to their exact words (point 68) |
 | 13 | "Verify all evidence paths." | holds | every path that `report.md`, `synthesis.md`, `levers-end.md` and this ledger's sections 7, 9 and 11 name. By script: 131 named, and each exists but `tests/play/check_sim.py`, which point 75 names because it does not exist |
-| 14 | "Verify all documentation diagrams." | holds | P9: every block of the ten pages that hold one was drawn, by the orchestrator's script and by QA |
+| 14 | "Verify all documentation diagrams." | holds | P9: every block of the ten pages that hold one was drawn by the orchestrator's script; nine of the ten by QA too, the tenth by a reviewer |
 | 15 | "Verify the state ledger is internally consistent." | M-C15-STATE | by script: the owner's answers O1 to O96 without a gap or a repeat, section 5 equal to the tickets; and this page read by a reviewer and by QA. M-C15-TEXT |
 
 The follow-ups that the orchestrator approved itself. The owner's rule of Dec 30 (O29) lets the orchestrator
@@ -3823,3 +3824,13 @@ Times are UTC, Dec 30.
   must-fix points and then one (a word that turned its meaning in the message, an empty field that would have
   approved ten tickets, half an option, a line that claimed too much), all put right. The page is not in the
   repository; its link goes to the owner in the chat.
+- Dec 31, 11:33. DOC-053, the next session's prompt, is closed: 150 of the audit's 222 tickets. (1) What the
+  page's commands print in a fresh copy, run after the landing's checks had ended (11:23:50 to 11:28:20 UTC, at
+  `8a174b64`): the clean build took 181 seconds and gives the landing's ROM (the same sha1); the emulator's
+  set-up 1 second; the print of the Leaders' teams 29 seconds; the planner wrote one job of 756 fights to a file
+  outside the repository and said that nothing is queued and that the queue would hold it without the owner's
+  yes. The whole history costs about 670 MB and 55 seconds, and the page says so. Two commands of the page were
+  not run there, each with its reason in the ticket's Log. (2) The ticket tool refused the first try to close it:
+  one sentence of the page had changed after QA's look, so QA's word was for an older commit. The reviewer and QA
+  then read the page as it stands, at `3faf8d2b`: accept and ready, no must-fix point. (3) All ten pictures of
+  the documents and of these pages were drawn once more at 11:32: each draws.

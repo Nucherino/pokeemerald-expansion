@@ -3,7 +3,7 @@ id: DOC-053
 team: docs
 owner_team: documentation
 title: The next session's prompt says what a fresh copy needs, and its opening questions carry their options
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -52,6 +52,7 @@ decision a question.
 - The documents check, the configuration check and the reference pages show no fault.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted the page as it stands and QA said ready; its condition, that each command of the page was run or named with its reason, is met
 
 
 ## Log
@@ -75,3 +76,9 @@ decision a question.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: implementing to testing. written and read; the page's commands have been run
 - 2026-12-31, orchestrator: testing to review. the reviewer accepted the page at this commit
+- 2026-12-31, qa-release: verdict ready for commit 739305193eb42bd5f75ecadcfacb93fff7139528: QA, last look: point 1 holds with the reasons given; the changed page text agrees with the prints; four light checks clean. The ticket may close, once the reviewer's word names the page as it stands, which changed after d50963c5.
+- 2026-12-31, code-reviewer: verdict accept for commit 3faf8d2b092291488278c8e198db2e08795359eb: Reviewer at 3faf8d2b: accept, no must-fix. The changed sentences are true and plain, answer the notes on question 10 and history item 12, add no rule and take nothing from the owner's draft. From my side the page may close at this commit.
+- 2026-12-31, orchestrator: The two lines above are QA's and the reviewer's own. QA read the page at 73930519; the one sentence that changed after it is QA's own wording, and the reviewer read the page as it stands, at 3faf8d2b. For QA's notes: 'aggregate.py r4' and 'digest.py r4' were run again in the throwaway clone at 11:30 UTC: exit 0 each, the first with 'wrote agents/results/rounds/r4/manifest.json', the second with '959 answers from 126 games'; 'agent_cost.py' with a session's file ran in the audit's own session, since a fresh clone holds none to count. The reviewer's note that the plain fetch brings a little less than the whole history's 670 MB (about 630) is left as it is: the warning holds.
+- 2026-12-31, qa-release: verdict ready for commit 3faf8d2b092291488278c8e198db2e08795359eb: QA at 3faf8d2b: ready. The one changed sentence is right and names the intended fetch line; documents and ticket checks clean; the new aggregate and digest prints match. The ticket may close.
+- 2026-12-31, orchestrator: The line above is QA's own, asked for because the ticket tool closes a ticket only at a commit whose files QA has read: one sentence of the page had changed after its look at 73930519.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted the page as it stands and QA said ready; its condition, that each command of the page was run or named with its reason, is met

@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 11:30 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 11:32 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -26,7 +26,7 @@ command just run, [E] estimated, [U] not verified. Every path without a folder i
 | | When the audit began (Dec 30, 02:30 UTC) [V, `ledger.md`, section 1] | At its end |
 |---|---|---|
 | Branches | `dev` and `master`, both at `d5928b57` | `dev` at `4d251857` (11:24 UTC) and `master` at `4d251857` (11:25 UTC) [V, `git ls-remote origin` after the push]. The checked commit is `a5f4a654`; what follows it on both branches is its check records and the second parties' words. The second push adds this page and the last records to both |
-| Tickets | 274 (254 complete, 20 rejected), 0 faults | 496 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 222: 149 closed, 2 rejected, 32 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-053 in review) |
+| Tickets | 274 (254 complete, 20 rejected), 0 faults | 496 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 222: 150 closed, 2 rejected, 32 approved and not built, 37 proposed, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them) |
 | Stored evidence | 4135 stored files and 251 closed tickets unchanged against `68370714b7` | 4135 stored files and 251 closed tickets against 68370714b7, 4465 stored files and 422 closed tickets against origin/dev 4d25185749, 1 later records: 0 changed or missing [V] |
 | Push hook | not installed on a new cloud machine | installed by the cloud environment's setup script on every new machine (TLS-116; the owner approved that change in the product's own prompt, O58a) |
 | GitHub's own checks | 79 runs, the last on Dec 25 | off, by the owner's decision (O70). Nothing ran on GitHub in this audit |
@@ -110,7 +110,7 @@ register as refreshed at the audit's end]:
 | How often a first build was not right | a first review said `fix` 61 times of 195 (31%); a second look 24 of 121; 91 of 150 tickets had a round of fixes | `levers-end.md`, sections 3 and 6 |
 | How often QA sent a reviewed change back | "not ready" on 11 of the 148 tickets that had a line of QA's at 09:17 UTC on Dec 31 | the same |
 | Review and QA at work | 195 first reviews, 121 second looks, 98 QA agents; reviewers and QA are 54% of the agents' tokens | `levers-end.md`, sections 6 and 7 |
-| Cost of a verified decision | one verified change for every 3.8M weighted tokens (150 changes); with the verified findings, at most 1.6M a decision (at least 208 findings) | `levers-end.md`, section 1 |
+| Cost of a verified decision | one verified change for every 3.8M weighted tokens (151 changes); with the verified findings, at most 1.6M a decision (at least 210 findings) | `levers-end.md`, section 1 |
 
 Not measured, and why [U]: the account's allowance and what is left of it (a session cannot read them); money
 (no bill was read); the teams Story and Maps (no round of theirs has run); the seats that got no task in this
@@ -123,7 +123,7 @@ builder, the reviewer, QA and the state, and `baseline/tests.md`, section 3, giv
 whom, when, what they cost and what they showed. The ticket's own file holds the problem, the files, the evidence,
 each agent's own lines and the commits.
 
-- **Closed: 149** [V]; 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272
+- **Closed: 150** [V]; 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272
   (the same change as the first half of TLS-250). Each was built by one agent, read by a reviewer that did not
   build it and found ready by a QA agent that did neither, each verdict for a named commit (but one: QA's line on
   TLS-164 names none). One exception, accepted by the owner (O81): TLS-118, the branch rules, which the owner
@@ -193,7 +193,7 @@ The brief's ten gates for the documents:
 | 1, 2, 3. Every command, option and path exists | `python3 tests/docs_check.py` (91 documents checked, 0 missing paths, 0 stale commands); `python3 agents/orchestrator/reference.py --check` (6 reference pages checked, 0 differ); QA ran every command of the lessons |
 | 4. Every described move of a ticket's state | the page `docs/ops/reference/ticket-states.md` is written from the ticket tool itself; QA tried the moves on made-up tickets |
 | 5. Every arrow of a picture | read against the scripts by a reviewer and by QA (DOC-018, DOC-037) |
-| 6. Every picture draws | the audit's own script drew every Mermaid block of the ten pages that hold one (ten blocks) on Dec 31, the last time at 09:23 UTC, and each drew; QA drew them too (DOC-018, DOC-037, DOC-048) |
+| 6. Every picture draws | the audit's own script drew every Mermaid block of the ten pages that hold one (ten blocks), the last time on Dec 31 at 11:32 UTC, after the last change of any of them, and each drew. QA drew the first nine at its readings (DOC-018, DOC-037, DOC-048); a reviewer of these pages drew the tenth, the order of work in `synthesis.md` |
 | 7. Every link | the sets check: 0 links to missing files in either set |
 | 8. The two audiences stay apart | the sets check: 0 links and 0 lines from one set into the other |
 | 9. Nothing unsafe as a routine exercise | every lesson and guide uses a dry run or a command that only reads; the guides mark each line that writes; QA: "nothing paid or written" |
@@ -216,7 +216,7 @@ The brief's ten gates for the documents:
 | Outside this count | the seat probe and the cloud machines: about 3.9M by their own figures [E] |
 | What is left | not known [U]. From the owner's last reading (67% at 556.70M of this count with the one-hour cache at 2) and the steps between the readings, the count of Dec 31, 09:17 UTC stands at about 70% to 72% of the week [E] |
 | By phase | `levers-end.md`, section 7: by what the agents did [V], and by the brief's phases [E] |
-| Verified decisions for each million weighted tokens | changes alone 0.26; with the findings at least 0.62 [V] |
+| Verified decisions for each million weighted tokens | changes alone 0.26; with the findings at least 0.63 [V] |
 | The marks | 150M, 300M and 450M were each reported to the owner when passed. The owner lifted the first stop (O25), set the end at 90% of the estimate (O28), and on Dec 31 let the run go to the end of the week's allowance (O96) |
 | Money | none stated: no bill was read. The dollar figures in `agents/results/rounds.md` are earlier rounds' own records |
 
@@ -359,7 +359,7 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks ten opening questions of
 
 ## 11. The handoff
 
-- **Completed.** 149 tickets closed; the register of the fifteen paths; the registry of every team and
+- **Completed.** 150 tickets closed; the register of the fifteen paths; the registry of every team and
   subsystem; the two sets of documents; the request for a first small play test; five landings on `dev`, the
   fifth in two pushes (the second carries this page), and with the fifth the first landing on `master` since the
   audit began.
