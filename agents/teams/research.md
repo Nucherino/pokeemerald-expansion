@@ -35,11 +35,25 @@ page that matters and cannot be read is named in the report; the owner can read 
 **Art from outside** (sprites, tiles, pieces of screens, frames of animation). That a piece can be seen on the
 web is no permission. Each piece a proposal names gets one row in the round's `rights.csv`: `team`, `piece`,
 `maker`, `source_url`, `license` (its words, or "none stated"), `may_change`, `may_pass_on`, `credit_asked`,
-`limits` (no sale, no other projects, ask first), `checked` (yes: read at the source on the day named; no).
-`may_change` and `may_pass_on` say yes only where the source's own words allow it. A piece whose row says
+`limits` (no sale, no other projects, ask first), `checked` (yes: read at the source; no), `checked_on` (the day it
+was read there; needed where `checked` is yes). The forms of a researcher and a reviewer have no day: the
+orchestrator fills it in when it stores the row, with the day the source was read.
+`may_change` and `may_pass_on` are yes or no, and yes only where the source's own words allow it. A piece whose row says
 `checked: no` is a reference only, and so is a piece whose rights do not allow the use; the proposal says so. No
 file of a piece enters the repository before its row says yes to all three (`checked`, `may_change`,
 `may_pass_on`), its credit and limits can be kept to, and a ticket for it has the owner's yes.
+
+**The check of the two lists.** The orchestrator first saves each lead's proposals as
+`agents/work/ROUND/proposals-NAME.md` (small letters, directly in the round's folder), then runs
+`python3 agents/orchestrator/research_check.py agents/work/ROUND`, then files them; an OK line with
+"proposals files: 0" has checked no proposal. The check only reads, and ends with 1 and one line a
+fault. It asks of the lists the columns above, in any order and no other; a day written as 2026-12-31 and not after
+today in `read_on` and `checked_on`; a plain http(s) address in `url` and `source_url`; `direct` or `search` in
+`how_read`; `yes` or `no` in `first_hand`, `checked`, `may_change` and `may_pass_on`; and something in every other
+cell but `dated`, `used_for`, `players_say`, `limits` and `credit_asked`. An unknown maker is written `unknown`, and
+an address cell holds one address. Each http(s) address cited in a proposals file needs a row in one of the two
+lists. A proposal names a piece for use with a line of its own in the text of a section, `uses: PIECE`, in plain
+text, one piece a line, written as in its row: it needs a row, and every row of that piece says yes to all three.
 
 **Names.** A maker is credited by the name they publish under, with the link: a hack's author, an artist, a
 project. That is owed, and it is not what rule 9 of [`CLAUDE.md`](../../CLAUDE.md) keeps out. Private people stay

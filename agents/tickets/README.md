@@ -206,7 +206,10 @@ wrong. Where git knows no such start, one note says so.
 ## A proposals file
 
 A team lead ends its report with its proposals in this form; the orchestrator saves them under
-`agents/tickets/proposals/` and runs `ticket.py propose FILE`. Every proposal becomes a ticket in state `proposed`,
+`agents/tickets/proposals/` and runs `ticket.py propose FILE`. The proposals of a proposal round are saved first as
+`agents/work/ROUND/proposals-NAME.md`, where `agents/orchestrator/research_check.py` reads them before they are
+filed; one that would use art from outside holds a plain line `uses: PIECE` for each piece in the text of a section
+(`agents/teams/research.md`). Every proposal becomes a ticket in state `proposed`,
 numbered by the tool, or none does: a fault in any proposal refuses the file before anything is written, and if
 writing fails part-way, the tickets already written are taken back. A proposal never names a
 number, a state, a builder or a reviewer. A fault that already has a ticket is not proposed again: the lead names

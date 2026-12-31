@@ -103,21 +103,23 @@ No verdict of these is an approval: `accept` and `ready` say a proposal is fit t
    into parts that an agent ends well before its limit. Start `agents/work/ROUND/` with `sources.csv` and
    `rights.csv`, each with its line of columns.
 2. **After `audit` and `research`**: write each `paper` to `agents/work/ROUND/`, add the new rows to
-   `sources.csv` and `rights.csv` (one row a source: drop a url the list already has), and commit. Read the
-   summaries, not the papers. The pages under `could_not_read` are listed for the owner.
+   `sources.csv` and `rights.csv` (one row a source: drop a url the list already has; in `rights.csv` fill
+   `checked_on`, the day a right was read at its source), run
+   `python3 agents/orchestrator/research_check.py agents/work/ROUND`, and commit. Read the summaries, not the papers. The pages under `could_not_read` are listed for the owner.
 3. **Before `proposals`**: put what the story needs into the campaign brief
    (`agents/work/ROUND/campaign-brief.md`) first, then start the leads whose teams answer it; a lead's `needs` go
    into the brief for the next run. A lead whose teams do not all start together is run once for each part, with
    other `teams`: `player-experience` first with `story`, later with `text`; `art` first with `maps`, later with
    the look.
-4. **After `proposals`**, before `review`: write each result's `proposals_file` to a file of its own in
-   `agents/work/ROUND/` and commit. `review` and `qa` are given these files. A ticket under `seen_again` is not
+4. **After `proposals`**, before `review`: write each result's `proposals_file` to
+   `agents/work/ROUND/proposals-NAME.md`, run `research_check.py` on the folder again (it reads files of that name
+   only), and commit. `review` and `qa` are given these files. A ticket under `seen_again` is not
    proposed again: the orchestrator raises its `seen` ([the tickets' guide](../../tickets/README.md), "A
    proposals file"). What stands under `for_the_owner` the orchestrator brings to the owner.
 5. **After `review`**, before `qa`: a review has no paper, so the orchestrator writes each result out itself (the
    summary, the verdicts with their reasons, the findings, `own_research`, `rights`, `not_checked`) to a file in
    `agents/work/ROUND/`; `qa` is given these files. The rows of `own_research` go into `sources.csv` too and those
-   of `rights` into `rights.csv`: QA checks claims and art against these lists. Commit. A `revise` goes back to its
+   of `rights` into `rights.csv`, each with its day: QA checks claims and art against these lists. Commit. A `revise` goes back to its
    lead as a new `proposals` run whose `question` holds the findings and whose `papers` include the stored file. A
    proposal of story, maps or balance that changes the campaign needs two reviews before `qa`, one of them by the
    research lead of another owner team.

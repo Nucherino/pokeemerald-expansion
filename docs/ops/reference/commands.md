@@ -112,6 +112,14 @@ python3 agents/orchestrator/reference.py [ROOT] --check   writes nothing; exit 1
 
 Options: `--check`.
 
+## `agents/orchestrator/research_check.py`
+
+```text
+Checks a proposal round's two lists and what its proposals cite: python3 agents/orchestrator/research_check.py FOLDER
+```
+
+Options: none.
+
 ## `agents/orchestrator/run_job.py`
 
 ```text

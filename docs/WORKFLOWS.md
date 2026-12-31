@@ -1238,6 +1238,11 @@ never added to. Without `--out` it writes nothing. An answer goes to a team by i
 no team. A report that names its team goes to that team alone; any other by its kind and by fixed words in it, so
 every count is a floor. What a play round gives each team: `agents/teams/README.md`, "The cycle".
 
+**A proposal round's lists.** `python3 agents/orchestrator/research_check.py agents/work/ROUND` names, before the
+proposals are filed, each incomplete row of `sources.csv` and `rights.csv`, each cited address without a row, and
+each piece of art named for use whose row does not say yes to checked, may be changed and may be passed on
+(`agents/teams/research.md`).
+
 **Every map.** `python3 agents/orchestrator/map_table.py [--round ROUND] [--out FILE]` writes one CSV row a map: its
 size, tilesets, music, connections, doors, people, items and wild lists, and with `--round` in how many of the
 round's games a tool call ended there (a floor: a map only walked through is not recorded). `--draw MAP --out
