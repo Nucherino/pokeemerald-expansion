@@ -3,7 +3,7 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
-## Start here (Dec 31, 2026, 17:07 UTC)
+## Start here (Dec 31, 2026, 17:10 UTC)
 
 **What comes next is the game.** The owner's audit of Dec 30 and 31 is closed, the tools it asked for are built, and
 the first round of reading for the longer campaign is done and checked. The prompt for the next session is
@@ -60,7 +60,7 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   UTC (rows O130 to O136 of the ledger), one more at 17:05 (O137); what follows from each stands in the prompt's table.
   Wanted from them: a `/usage` reading of the new week, and three pages of `agents/work/ideas-1/pages-for-the-owner.md`
   that turn automated readers away (rows 4, 6 and 7).
-- **Tickets.** 532 tickets at 17:07 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 437 closed, 22 turned
+- **Tickets.** 532 tickets at 17:10 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 437 closed, 22 turned
   down, 33 approved and waiting, 36 proposed, 3 in review (DOC-058, DOC-061, TLS-264), 1 being built (TLS-294).
   `agents/tickets/BOARD.md` lists every open one with its title.
   - *Tool tickets wait* (the owner, O100): one is built only when it blocks work on the game. Those with the owner's yes
@@ -105,7 +105,7 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   results was changed by it; one sentence of one calibration page (`agents/sim/calibration/MACHINE.md`) was corrected on
   the owner's yes (O65).
 - **Cost.** By the session's own count, weighted as the allowance counts (`agent_cost.py`, each message once), it had
-  used 749 million tokens on Dec 31 at 17:07 UTC, 776 million with the one-hour cache counted at 2: sonnet 453, fable
+  used 750 million tokens on Dec 31 at 17:10 UTC, 778 million with the one-hour cache counted at 2: sonnet 453, fable
   199, opus 86, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
   count stood at 623 million. A new week begins at 19:00 UTC on Dec 31; its reading has not been taken. The fable
   family's own allowance ended that morning at 199 million. Every reading and count: the ledger, sections 8 and 12.
@@ -157,9 +157,9 @@ The lasting rules are in `CLAUDE.md` and `agents/teams/README.md`.
   `agents/work/` ask the quick checks only (TLS-294), and a change of a trainer, a species or a map asks for the tests
   that read them (TLS-289, a twentieth check, `game-tables`). They land after this page was written, because a change of
   that table asks every check. **Look at the two tickets first:** closed and on `dev` means that the gate does it, and
-  the rest of this line is history. If they are not on `dev`, their Log says where the finished work lies; land them
-  with the first bug fix, and until then run those tests by hand after such a change (`docs/WORKFLOWS.md`, "Which checks
-  for which change") and keep lists and pictures of a round off `dev`.
+  the rest of this line is history. If they are not on `dev`, their Log says where the work stands and on which pushed
+  branch; finish and land them with the first bug fix, and until then run those tests by hand after such a change
+  (`docs/WORKFLOWS.md`, "Which checks for which change") and keep lists and pictures of a round off `dev`.
 - An agent that reaches its seat's limit of turns reports nothing: the brief names the turn by which it reports.
 - pokecommunity.com and reddit.com refuse an automated reader; web search and smogon.com work. A password never goes
   into the repository, the conversation or notes.

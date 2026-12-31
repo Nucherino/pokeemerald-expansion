@@ -151,9 +151,9 @@ all 18 types. Preserve the 27-cell difficulty matrix (matchup strong, neutral, w
 none; the party at the ace's level, 1-2 below, 3-4 below; the measure is the first-try win rate): its bands and its
 `one_band` rule are in `agents/sim/calibration/targets.json`. Do not silently redefine bands, do not use hidden
 difficulty manipulation, do not raise experience, and do not bring in a level cap without approval. The matrix does not
-cover a party far above the boss: the League against a level-100 team is a study of its own (what levels alone do to
-today's five is measured: `next-steps.md`, "Measured already"), over the types and matchups, with coverage, AI, items,
-synergy, battle length and first-try win rates.
+cover a party far above the boss: the League against a level-100 team is a study of its own (what levels alone do
+against today's five is measured up to 8 above their aces, one fight at a time: `next-steps.md`, "Measured already"),
+over the types and matchups, with coverage, AI, items, synergy, battle length and first-try win rates.
 
 ### What is already known
 
@@ -396,13 +396,14 @@ of the push gate's checks, the long story check among them); it counts inside th
 wait. A legendary that leaves the fight by itself (Golisopod in Marine Cave does so at half its HP) is gone for good, as
 if it had been beaten; the change is seven short scripts. With it land BUG-020 (comments in the code) and the two text
 corrections the owner said yes to on Dec 31 (O134): TXT-034 (for 17 types the game still speaks of a green Pokémon in
-the sky) and TXT-035 (three lines a player can catch the game out on). One set of checks for all. TXT-035 names one file
-that does not exist, by a guess of its writer: its script writes the lines to `app/src/monotype/data/boss_text.h`. Tell
-the coder so, merge it with `--also app/src/monotype/data/boss_text.h`, and say so in its Log; nothing is asked again
-for it. That landing's story check runs in five parts on five check machines (`docs/WORKFLOWS.md`, "Which checks for
-which change"): a machine that runs only checks has the owner's lasting yes (rows O2 and O83) and is none of the cloud
-jobs that the authorization above leaves out. No build and no check of it runs beside a simulation. Tell the owner when
-it is on `dev`. Saved games in which it has happened need nothing: the next version starts as a new game (O132).
+the sky) and TXT-035 (three lines a player can catch the game out on). One set of checks for all. TXT-035's paths name a
+file that does not exist (`story_lines.h`), by a guess of its writer: its script writes the lines to
+`app/src/monotype/data/boss_text.h`. Tell the coder so, merge it with `--also app/src/monotype/data/boss_text.h`, and
+say so in its Log; nothing is asked again for it. That landing's story check runs in five parts on five check machines
+(`docs/WORKFLOWS.md`, "Which checks for which change"): a machine that runs only checks has the owner's lasting yes
+(rows O2 and O83) and is none of the cloud jobs that the authorization above leaves out. No build and no check of it
+runs beside a simulation. Tell the owner when it is on `dev`. Saved games in which it has happened need nothing: the
+next version starts as a new game (O132).
 
 Other small faults lie ready in the tickets. BUG-019 (the players' tool names a Pokémon wrongly) goes with the next
 change of its files.

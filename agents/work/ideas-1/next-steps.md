@@ -42,8 +42,9 @@ to 70: stats and damage grow alike.
 | in average hands (like a route trainer: the best move, no switching) | 85% of 540 | 94% of 1,080 | 98% of 1,080 |
 | in strong hands (like a boss: switches, and knows the foe's moves) | 84% of 360 | not run | 98% of 360 |
 
-**All five in a row** were not fought. Multiplied out, type by type (each fight at the first try, with the team healed in between), average hands
-get through in about 43 of 100 at the aces' level, 75 four above and 89 eight above; weak hands in 5 and 58; strong hands in 44 and 91.
+**All five in a row** were not fought. An estimate, multiplied out type by type (each fight at the first try, each with a team of its own, healed
+before it), says that average hands get through in about 43 of 100 at the aces' level, 75 four above and 89 eight above; weak hands in 5 and 58;
+strong hands in 44 and 91.
 
 **What it says.** In a single fight eight levels decide more than play: a player that takes any move that is not useless wins 90 of 100 there,
 more than any hands win at the aces' own level, and better play adds 7 to 8 points. At the aces' level the step from weak to average hands is
