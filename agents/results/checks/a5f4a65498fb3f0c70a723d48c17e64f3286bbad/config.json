@@ -1,0 +1,27 @@
+{
+ "check": "config",
+ "commit": "a5f4a65498fb3f0c70a723d48c17e64f3286bbad",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/orchestrator/check_config.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T09:13:06Z",
+ "ended": "2026-12-31T09:13:08Z",
+ "seconds": 2.0,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "checked the settings files and 208 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults"
+ ],
+ "last_lines": [
+  "checked 9 role files (analyst, artist, code-reviewer, coder, doc-keeper, inspector, qa-release, senior-coder, team-lead) for the session tools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger: 0 faults",
+  "checked the settings files and 208 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults",
+  "checked the .claude/ folders for a link, the heads of the role files for a permission mode and hooks and those of the command and skill files for allowed tools (by YAML's reader and its own), the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and n",
+  "checked the tracked Python files outside app/ and beside the build's scripts in 6 folders of app/ (app, app/dev_scripts, app/tools/learnset_helpers, app/tools/mining_minigame, app/tools/misc, app/tools/wild_encounters) for a name of a module of Python 3.13's standard library: 0 faults",
+  "checked 9 role files and agents/teams/README.md for the paragraph on commands that work through a folder: 0 faults"
+ ]
+}
