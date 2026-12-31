@@ -1,0 +1,13 @@
+{
+ "guard": "test-folders",
+ "commit": "4a5460de1ae7741460df8b0c1b0a187b4a6b5724",
+ "state": "approved",
+ "by": "code-reviewer",
+ "why": "The reviewer of TLS-286 (seat code-reviewer, not its builder): Where no paid round passed before, exactly the entry trial-dec31 passes now; no entry or any other round is newly refused. The day used as 'now' moved to Dec 31 without losing a case. The orchestrator: by script (git diff), these files at the checked commit 4a5460de hold the change the reviewer read at b7568a2f; the reviewer built none of it.",
+ "paths": [
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_sim_jobs.py"
+ ],
+ "recorded": "2026-12-31T14:18:12Z"
+}
