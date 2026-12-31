@@ -2571,6 +2571,15 @@ class BaseLines(Folder):
                                                    "MatchCall_Text_Call": "Emerald's"})
         self.assertIn("-- 3 texts: 2 Emerald's, 1 the hack's\n", done.stdout)
         self.assertIn("LINE_TOWN", done.stdout)
+        self.assertIn("named by its scripts, written elsewhere\nEmerald's  app/data/scripts/shared.inc:1  Text_Shared\n",
+                      done.stdout)  # --words finds it too: its mark alone does not show that the map's part is there
+        self.assertNotIn("has no map", done.stdout)
+
+    def test_a_map_the_base_does_not_have(self) -> None:
+        write(self.root / "app/data/maps/NewCave/scripts.inc", 'NewCave_Text_Sign:\n\t.string "A cave.$"\n')
+        done = self.run_on("NewCave", "--base", "base")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertIn("the base project has no map NewCave: it is a new map of the hack\n", done.stdout)
 
     def test_no_base_marks_nothing(self) -> None:
         done = self.run_on("Town")

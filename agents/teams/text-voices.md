@@ -41,9 +41,10 @@ Birch also has Emerald's breezy voice: "Anyways, congratulations!" (EverGrandeCi
 
 All nine lines the three admins say before a fight open with a laugh. None says why they serve their team.
 
-Emerald's cackle stands beside the new sober lines:
+Emerald's cackle still stands beside the new sober lines, for example:
 
 - Archie at Mt. Pyre: "Fufufu… Now we can bring our ultimate objective to fruition!" (MtPyre_Summit).
+- Archie in the Seafloor Cavern, before and after his new speech: "Fufufu…" (SeafloorCavern_Room9).
 - Maxie at the Space Center: "It will be savage!" (MossdeepCity_SpaceCenter_2F).
 - Maxie after he loses at Mt. Chimney: "Fufufu…" (MtChimney).
 
@@ -52,7 +53,7 @@ Emerald's cackle stands beside the new sober lines:
 | Who | Talks like this | Two lines | File |
 |---|---|---|---|
 | Wallace, as Champion | flowery | "There is no purer elegance than that." / "Then this is a duet. Let us see who leads." | boss |
-| Wallace, in the Cave of Origin | plain telling of the story | "There is one that answers to you." / "But even I have no clue" | CaveOfOrigin_B1F |
+| Wallace, in the Cave of Origin | plain telling of the story | "There is one that answers to you." / "But even I have no clue as to..." | CaveOfOrigin_B1F |
 | Steven | calm. Almost all of it is Emerald's: the first line is the one with a new voice | "I can see the care in it." / "I'm interested in rare stones," (Emerald's) | GraniteCave_StevensRoom |
 | Juan | theatre and painting | "You chose the one brush that can smear my watercolors." / "return whenever you wish. I shall not go easy." | boss, SootopolisCity_Gym_1F |
 | Roxanne | a student and teacher | "I studied that matchup. On paper, I lose." / "Then today's lesson is how you plan to win at all." | boss |
@@ -181,8 +182,7 @@ release the hack is frozen on; the orchestrator fetches it.
 
 ## Open, for the owner
 
-The owner chose campaign direction B on Dec 31, 2026 (a second arc after Juan, with the dismissed admins as villains).
-How it is done is still with the owner. This page decides none of these:
+The owner chose campaign direction B on Dec 31, 2026. Its story is still open. This page decides none of these:
 
 - **What the admins want.** No line of theirs says it today.
 - **Which Archie stays:** the sober one of the speeches, or the "scamp" of the fights.

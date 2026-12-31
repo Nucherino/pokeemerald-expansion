@@ -93,6 +93,8 @@ def main() -> None:
     for name in args.maps:
         own, code = read(game / "data/maps" / name / "scripts.inc")
         section(f"{name}: the texts of its scripts", list(own), ours, base)
+        if args.base and not (args.base / "data/maps" / name / "scripts.inc").is_file():
+            print(f"-- the base project has no map {name}: it is a new map of the hack")
         named = [label for label in dict.fromkeys(re.findall(r"\b[A-Za-z_]\w*", code)) if label in ours and label not in own]
         if named:
             section(f"{name}: named by its scripts, written elsewhere", named, ours, base)
