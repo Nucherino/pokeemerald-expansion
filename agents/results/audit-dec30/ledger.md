@@ -2901,3 +2901,21 @@ Times are UTC, Dec 30.
   last report (how the two paths are added), with three options. The same holds for any other ticket under a
   recorded yes whose paths lack its documents: checked now for the ones still to build in this audit: TLS-218's
   paths hold its generated page and its two documents; TLS-216's hold its two.
+- Dec 31, 01:41. TLS-222's documents ended (six agents, 644,060 tokens; 01:23:20 to 01:39:24): three writers one
+  after another wrote the builders' 24 points into six documents (several narrowed to what the code does); a
+  reviewer that wrote none of it said fix at 7f03bf7c (five places the ticket's code had made untrue and no point
+  named: both bullets of the lock guide's 'What the locks do not hold', the student explanation's limits, the
+  student picture's words on programs that cut loose and on what is stopped past the limit, two rows that
+  promised an end at the limit); a fourth writer put them right; a second reviewer: accept at 25efc9ec, four
+  wording notes (to DOC-018's Log). MERGED as ONE commit c59a6d5f (01:41:15): code and documents; all eight files
+  are the blobs accepted at 25efc9ec, and the two code files are the blobs accepted at 2f25b94e. On the merged
+  state [VERIFIED by execution]: reference pages 0 differ, documents 0 missing, settings five lines 0 faults,
+  tickets 449 with 0 faults, evidence 0 changed. Its three test modules run once more on the merged state when
+  the play check of TLS-244 has ended (a real emulator beside them makes three lock tests fail).
+- Dec 31, 01:42. TLS-216's documents started (01:41:59): the integration branch t/docs-j22 is the audit's tip
+  c59a6d5f plus TLS-216's reviewed code and pages as one commit 89a12bbe (all ten files are the blobs accepted at
+  56032ed0; reference pages 0 differ there); two writers one after another (points 1 to 3: the commands
+  document's 'Jobs and locks'; points 4 to 9: its players' part, what stays closed, and the guide for owner-gated
+  work), then a reviewer, one fix round and a second look. One writer at a time changes the commands document:
+  TLS-222's is merged. Running beside it: TLS-247's review (the two outside tests), and the whole play check for
+  TLS-244 on its merged commit.
