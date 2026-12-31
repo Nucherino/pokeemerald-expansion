@@ -15,4 +15,4 @@ owner's picks) belongs to the next session.
 | [`pages-for-the-owner.md`](pages-for-the-owner.md) | twelve pages the researchers could not open, for the owner's own browser |
 | `sources.csv`, `rights.csv` | every source read, and every piece of art from outside with its rights ([research.md](../../teams/research.md)) |
 | [`ledger.md`](ledger.md) | the round's own ledger: where it stands, agents, seats, costs, decisions, what is open |
-| `open.csv` | every point a paper did not reach or could not know, in its writer's words, by team |
+| [`open.md`](open.md) | every point a paper did not reach or could not know, in its writer's words, by team |

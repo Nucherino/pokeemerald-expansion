@@ -80,9 +80,9 @@ The pictures and tables the readers used were made by scripts and cost nothing.
 
 ## What is open
 
-[`open.csv`](open.csv) holds every point the 29 writers named themselves, in their own words: 202 things a paper did not reach and
+[`open.md`](open.md) holds every point the 29 writers named themselves, in their own words: 202 things a paper did not reach and
 123 that nobody knows, most of these with the way to find out. A lead reads the rows of its teams before it writes
-(`grep '^maps,' agents/work/ideas-1/open.csv`).
+(`grep '^| maps ' agents/work/ideas-1/open.md`).
 
 | Team | Not reached | Not known |
 |---|---|---|
