@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (6)
+## Review (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -12,15 +12,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-035](open/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 | code-reviewer |
 | [TLS-157](open/TLS-157-a-fleet-job-can-end-its-games-at-a-badge.md) | tools | player-experience | A fleet job can end its games at a Badge | normal | 1 | normal | **yes** 2026-12-30 | coder-197 | code-reviewer |
 | [TLS-222](open/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 | code-reviewer |
+| [TLS-244](open/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 | code-reviewer |
 
-## Implementing (4)
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-216](open/TLS-216-the-spending-approval-says-what-the-owne.md) | tools | engineering | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry | high | 1 | hard | **yes** 2026-12-30 | senior-coder-7 |  |
 | [TLS-247](open/TLS-247-two-tests-that-quote-the-spending-approv.md) | tools | engineering | Two tests that quote the spending approval follow its new form | high | 1 | small |  | coder-203 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [TLS-244](open/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 |  |
 
 ## Approved (37)
 

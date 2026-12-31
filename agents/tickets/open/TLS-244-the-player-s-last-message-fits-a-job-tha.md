@@ -3,7 +3,7 @@ id: TLS-244
 team: tools
 owner_team: player-experience
 title: The player's last message fits a job that ended at a Badge
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review of TLS-157 (Dec 31, its Log): a game whose job ends at a Ba
 depends_on: -
 paths: agents/mcp/play/books.py, tests/play/check_play.py
 assignee: coder-201
-reviewer: -
+reviewer: code-reviewer
 tests: uv run tests/play/check_play.py
 tokens: 0
 ---
@@ -48,3 +48,7 @@ for both cases in the play tools' check (`tests/play/check_play.py`, which needs
 - 2026-12-31, coder-201: coder-201: the last message of a game ended at its job's Badge (flag off, not in the Hall of Fame room) asks for a review of the part played, "Badges: N of 8"; Hall of Fame and stuck messages are the same bytes. New part check_run_over 20/20, whole check_play.py exit 0, tools, evidence, docs, config and ticket checks pass (95ba4681). Unsure: the Badges are given as a count, not by name; no player has played such a job.
 - 2026-12-31, code-reviewer: verdict accept for commit 95ba4681c24f5093ba59d91a3dae6e435f3b26bf: Review of 95ba4681: accept. Both acceptance lines met; check_run_over 20/20 and fails on the old and broken wording; whole check_play.py exit 0; only the two ticket files changed. Notes: the Badge-count clause has no failing case; optional sentence for docs/WORKFLOWS.md; the check-scripts guard needs approval at push.
 - 2026-12-31, orchestrator: The two lines above are the agents' own (builder and reviewer: two agents, 190,790 tokens by the workflow's own count). Accept at 95ba4681, with notes only, so no second coder ran. The reviewer broke the wording in memory five ways and the new part failed each time; it passed 20 of 20 runs as built. Left as it is, by my decision: the message gives the Badges as a count ("Badges: 3 of 8"), not by name; the two edge cases the reviewer names need a saved state loaded after a run is over, which no player's job does. No document is made untrue; the one sentence the builder offers for the commands document ("An end at a Badge": what such a game is asked at its end) goes to the documents' last pass (DOC-018's Log). No player has played a job that ends at a Badge.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. built at 95ba4681, accepted by its reviewer with notes only, merged as one commit 594c4bf6; its test runs on the merged state
+- 2026-12-31, orchestrator: Tests on the merged state (594c4bf6; run by the orchestrator, Dec 31). The ticket's own test, `uv run tests/play/check_play.py`, whole, in a worktree of its own at the merged commit with the finished build (four emulators; started at 01:36:38 when no other run held one): exit 0, every part ok, the last line "ok: a run ended at its job's Badge is asked about the part it played, one that reached the Hall of Fame about the whole game" (ended 01:46:44; the part `check_bag`, known to fail now and then, TLS-246, passed). In the main checkout at the same commit: `python3 tests/tools_check.py`: Ran 183 tests in 61.502s, OK (skipped=3); the new part alone: ok, exit 0; tickets, documents, evidence and settings checks: 0 faults. Both files are the blobs the reviewer accepted at 95ba4681.
+- 2026-12-31, orchestrator: testing to review. merged and its test passed on the merged state; waits for QA
