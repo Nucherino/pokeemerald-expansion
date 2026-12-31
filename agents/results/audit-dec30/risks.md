@@ -16,6 +16,18 @@ ticket of this audit closes or narrows it), `approved` (decided, and by the owne
 audit), `accepted` (a known limit that no script can close), `blocked`. Every statement here is [VERIFIED] by
 the lines or the command named in the audit's results unless it says otherwise.
 
+**Postconditions.** The brief asks every path for a postcondition or a recorded blocked state. In each path's
+table below, the row "Verification" names the reading or the probe that showed the path as it was, the row
+"Disposition" is its state at the audit's end, and the tickets in the row "Tickets" carry the tests that fail
+without their fix; those tests are part of the push gate's checks (`python3 tests/tools_check.py`, the
+orchestrator's tests), which passed at every landing, and each closed ticket's own run of them is in
+`baseline/tests.md`, section 3. By end state: built, so closed by its tickets' tests: paths 5, 8 and 10 (a
+follow-up of 8 and one of 10 are approved and not built); built in part, with the limit that stays and who decides
+it named in the row: paths 1, 2, 3, 4, 6, 7, 9 and 11; shown once on the owner's yes, its fix approved and not
+built: path 12; waiting by the owner's own words: path 13 (O58); BLOCKED until the owner opens players: path 14
+(O61); accepted for this audit and held by rule 2 of `CLAUDE.md`: path 15. The register as a whole is
+postcondition P4 of `ledger.md`, section 7.
+
 ## The register
 
 ### 1. The settings let `fleet.sh play` run without a question, in every session (until Dec 30)
@@ -82,7 +94,7 @@ the lines or the command named in the audit's results unless it says otherwise.
 | Remediation | every machine's setup installs the hook and the gate says when it is missing; GitHub's workflow runs the table's checks and is required on `master` once it has been seen green |
 | Owner | yes for turning GitHub's checks on (not asked for in this audit: the owner chose check machines, O2) |
 | Verification | the hook file and the gate's first lines; `test_a_record_by_hand` |
-| Tickets | TLS-116, TLS-119 (complete); TLS-242 (approved, not built) |
+| Tickets | TLS-116, TLS-119 (complete); TLS-242 (approved, not built: held until the owner has answered point 70 of `owner-questions-4.md`) |
 | Disposition | built, in part: it keeps a mistake out, not an intent; nothing on GitHub's side checks a push (the owner's choice, O70) |
 | Since (Dec 31, 06:34 UTC) | TLS-116 and TLS-119: as written on Dec 30 (complete). The setup script kept with the cloud environment installs the hook since Dec 30, about 19:53 UTC (the owner approved that change on the product's own card), so a new cloud session of this project has it. The workflow has still not run on GitHub: the owner decided to leave GitHub's checks off (O70), and the local gate and the check machines hold the rule. TLS-242 (approved, not built) gives the gate's script a word that asks for every check. Still open: `git push --no-verify`, a checkout without the hook, and a record written by hand |
 
@@ -150,7 +162,7 @@ the lines or the command named in the audit's results unless it says otherwise.
 | Remediation | the yes carries an end and a digest; no retry for paid kinds |
 | Owner | yes: a rule about paid work |
 | Verification | the probe |
-| Tickets | TLS-108, TLS-131, TLS-198, TLS-216, TLS-218 (complete); TLS-239 (approved, not built) |
+| Tickets | TLS-108, TLS-131, TLS-198, TLS-216, TLS-218 (complete); TLS-239 (approved, not built: held until the owner has answered point 70 of `owner-questions-4.md`) |
 | Disposition | built |
 | Since (Dec 31, 06:34 UTC) | TLS-108: as written on Dec 30 (complete). TLS-131 is complete: a yes on a job that needs the owner's own yes names its end (`until`) and carries a digest of the job it was given for (its kind, where, command, commit, ROM, round and what it builds on); a job that no longer matches its digest is held, and a paid job that failed is not started again by itself. TLS-198 is complete: a failed players' job gets no second try. TLS-216 is complete: a paid round is covered only by its own entry of the approval, with its own last moment. Still open: a hand that writes a new digest is not stopped (the guard `approvals` asks a second party's word for the queue's scripts and, with TLS-218 (complete), for the queue's file); a yes copied to another entry of the same work is not held yet (TLS-239, approved, not built) |
 
@@ -184,7 +196,7 @@ the lines or the command named in the audit's results unless it says otherwise.
 | Remediation | the check reads the settings files and every tracked script |
 | Owner | no |
 | Verification | four probes on a scratch copy |
-| Tickets | TLS-109, TLS-135, TLS-188, TLS-193, TLS-230 (complete); TLS-221 (approved, not built); TLS-252 (proposed) |
+| Tickets | TLS-109, TLS-135, TLS-188, TLS-193, TLS-230 (complete); TLS-221 (approved, not built: held until the owner has answered point 70 of `owner-questions-4.md`); TLS-252 (proposed) |
 | Disposition | built |
 | Since (Dec 31, 06:34 UTC) | TLS-109: as written on Dec 30 (complete). TLS-135 is complete: the check sees a model wherever one can be set (the project's settings files and every tracked script). TLS-188 and TLS-193 are complete: a model in a command or a skill file, a second effort in a launcher, a linked `.claude` folder, hooks in a role file's head and a key written another way are seen. TLS-230 is complete: the check faults a file with a standard module's name beside a script the build runs. Still open, small: a binary tag written with a percent escape and ways to hide the folder rule's paragraph (TLS-221, approved, not built); the gate does not yet ask for the settings check at every push that adds such a file (TLS-252, proposed) |
 

@@ -3,18 +3,18 @@ id: TLS-246
 team: tools
 owner_team: engineering
 title: One part of the play tools' check fails now and then: the catch after the learned move
-status: approved
+status: testing
 resume: -
 priority: normal
 needs_owner: no
 owner_yes: -
 size: small
-seen: 1
+seen: 2
 found_by: The orchestrator, the audit of Dec 31: two follow-ups from the reviews of TLS-232 (the play tools after a lost fight)
 evidence: the second look at TLS-232 (Dec 31, its Log): one of two whole runs of `uv run tests/play/check_play.py` failed in `check_bag`, at the `catch` after the learned move: "AssertionError: catch {}: wanted ': caught. Balls: 0 thrown, left 3 POKE_BALL.'", got "No battle is on and no wild FIRE Pokémon is in view"; the part alone then passed 12 of 12 runs with TLS-232's change and 12 of 12 without it; the first review of TLS-232 found a part of the same file that failed 3 of 20 runs because one move does not always end a fight
 depends_on: -
 paths: tests/play/check_play.py
-assignee: -
+assignee: coder
 reviewer: -
 tests: uv run tests/play/check_play.py
 tokens: 0
@@ -47,3 +47,14 @@ landing (the guard `check-scripts`).
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-az.md.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of this audit's reviews that changes no rule: approved by the orchestrator under the owner's word of Dec 30, 16:25 UTC (O29); built when time and budget allow, else it stays approved for a later session
+- 2026-12-31, orchestrator: It showed again on Dec 31, 08:26 UTC, in the push gate's run at the last landing's candidate 5fb599fb (play-tools, exit code 1, the same line and the same message; the record is kept with that commit's records). The cause, found by the orchestrator with an instrumented copy of the part outside the repository: the catch's experience takes the Cyndaquil to Lv20 or only to Lv19, by the level it had in the saved game that the check's first part makes. Saved at Lv5 (149 experience): the Rare Candy makes it Lv6 with 179, the catch of a foe made Lv100 with Beldum's yield brings it to Lv20, Quilava learns Flame Wheel at 20, so the evolution stops at its own question with the battle still on, and `catch` says caught. Saved at Lv6 (190): the candy makes it Lv7 with 236, the catch brings it to Lv19 only; Cyndaquil's own Flame Wheel (Lv19) is asked and answered, the evolution asks nothing, `answer` returns with the player standing on the map, and `catch` rightly says that no battle is on. On the failed run's save the part failed 11 of 11 times, on a save of 04:40 UTC it passed 2 of 2. With one line that writes a species of a slightly higher yield (Bulbasaur, 64 in place of 60) into the foe before the Master Ball, both saves reached Lv20 and passed, 2 of 2 each. The tool is right; the test left its start to chance.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. a red check of the push gate is put right before anything else (CLAUDE.md, rule 1; the owner's O14)
+- 2026-12-31, orchestrator: implementing to approved. back for one correction of its own text: the tool writes a section only before the building starts; the builder works on
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was 'coder').
+- 2026-12-31, orchestrator: approved to implementing. a red check of the push gate is put right before anything else (CLAUDE.md, rule 1; the owner's O14)
+- 2026-12-31, orchestrator: What counts as accepted, changed by the orchestrator while the ticket was being built (the tool writes a ticket's sections only before it is approved, so it stands here). The section above asks for 40 whole runs of 40, to catch a cause that was not known. It is known now, and it is the level in the saved game, not chance inside the part: 40 whole runs would only count how often the check's first part saves at one level or the other. In their place: the changed part passes 10 of 10 on a saved game of each kind (the Cyndaquil at Lv5, and at Lv6); the part as it was fails on the Lv6 save each time; the changed part fails when `catch` is made to fail, and says what is wrong when a later change of the game moves the experience or the move's level; two whole runs pass, beside the push gate's own. QA says whether this proof is at least as strong.
+- 2026-12-31, coder: `check_bag` now writes Bulbasaur (yield 64, was Beldum's 60) into the foe before the Master Ball, so Quilava reaches Lv20 and its evolution asks about Flame Wheel; a new assert before the last `catch` names the Pokémon, its level and what to look at; 8 lines added, one file, not committed. It fails before the change on b-0825.sav (QUILAVA:19) and passes 3 of 3 on each of the two saves after it. It still fails with `fate` in wild.py made to answer "on"; that edit is taken back and `git diff --stat` names only check_play.py. I kept the orchestrator's approach: it is one write, and any yield from 61 to 71 works for all four levels. Left as it is: the comment "The Rare Candy made it Lv6" is true only for a Lv5 save (it is Lv7 from a Lv6 save); the three moves hold up to a Lv8 save.
+- 2026-12-31, coder: The levels by the game's own formula, from the same report: Wild foe: yield*100/5, times table[210]/table[110+L], plus 1; added to the medium slow minimum of L (the level after the candy). No other multiplier applies (Cyndaquil evolves at 14). Lv20 is 5460..6457 experience. Bulbasaur 64: from Lv6 5824, Lv7 5761, Lv8 5723, Lv9 5715: Lv20 from all four. Beldum 60: from Lv6 5471 (Lv20), Lv7 5416, Lv8 5385, Lv9 5384 (Lv19). Yields 61..71 give Lv20 from each of 6..9.
+- 2026-12-31, orchestrator: The two lines above are the builder's own words. The orchestrator corrected one older comment of the part (the Rare Candy leads to Lv6 or Lv7, not always to Lv6), read the change and committed it as 54bc5231. A reviewer and a QA agent, both new to it, read and run it now; one whole run of the check by the orchestrator goes beside them.
+- 2026-12-31, orchestrator: implementing to testing. built and committed as 54bc5231; its reviewer and QA are at work

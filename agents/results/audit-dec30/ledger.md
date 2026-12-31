@@ -443,7 +443,7 @@ reviewed and checked each, as it happens.
 | TLS-243 | An authorized players' job carries a digest of its settings |  |  |  | proposed |
 | TLS-244 | The player's last message fits a job that ended at a Badge | coder-201 | code-reviewer: accept | ready | complete |
 | TLS-245 | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed |  |  |  | approved |
-| TLS-246 | One part of the play tools' check fails now and then: the catch after the learned move |  |  |  | approved |
+| TLS-246 | One part of the play tools' check fails now and then: the catch after the learned move | coder |  |  | testing |
 | TLS-247 | Two tests that quote the spending approval follow its new form | coder-203 | code-reviewer: accept | ready | complete |
 | TLS-248 | The lock script: four small points its two reviewers left as notes |  |  |  | approved |
 | TLS-249 | A kind that starts the simulator another way cannot stand beside a spending approval with no end day |  |  |  | approved |
@@ -494,14 +494,14 @@ test reads the machine's real emulators). [VERIFIED] by their runs; the orchestr
 | Id | Requirement | How it is checked | Expected | Actual | Evidence | Status | Owner approval |
 |---|---|---|---|---|---|---|---|
 | P1 | The commit on `master` passes the nine checks that were skipped on Dec 30 | `pre_push.py --only NAME` for each, in a worktree at `d5928b57` | nine `passed` records | nine passed: build, palettes, unit-tests (6,271 tests), smoke (55/55), server, harness, double-ko, play-tools, and the story check ("18/18 types clean in 5566s", ended 04:44:54 UTC), all on the ROM `015f9ed3…` | `agents/results/audit-dec30/baseline/checks/` (nine new files; the records stored at that commit, which say "skipped" on the owner's word, are left as they are); `baseline/tests.md`, section 1 | PASS | not needed |
-| P2 | Frozen surfaces unchanged, but for what the owner approved | section 3, read again on Dec 31 at 06:39 UTC | the same fingerprints; the two approved changes and no other | the ROM, `app/Makefile`, `agents/sim/sim.py` and `agents/sim/real_teams.py` have the fingerprints of the start; `git diff --stat 68370714 HEAD -- app`: 1 file, 12 lines (the build guard from before the audit); `.claude/settings.json` changed once (O21); one sentence of `agents/sim/calibration/MACHINE.md` (O65); the evidence check: 0 changed or missing | section 3 | PASS | O21 and O65, each for its one file |
+| P2 | Frozen surfaces unchanged, but for what the owner approved | section 3, read again on Dec 31 at 06:39 UTC | the same fingerprints; the three approved changes and no other | the ROM, `app/Makefile`, `agents/sim/sim.py` and `agents/sim/real_teams.py` have the fingerprints of the start; `git diff --stat 68370714 HEAD -- app`: 1 file, 12 lines (the build guard from before the audit); `.claude/settings.json` changed once (O21); one sentence of `agents/sim/calibration/MACHINE.md` (O65); one row added to `agents/results/rounds.md` (O80); the evidence check: 0 changed or missing | section 3 | PASS | O21, O65 and O80, each for its one file |
 | P3 | `master` and `dev` refuse a force-push and a deletion | `gh api` reads the ruleset and the rules of each branch | a rule on both | the ruleset `ProtectionRules` (made by the owner by hand, 03:49 UTC): active; `master`, `dev` and the default branch; `deletion` and `non_fast_forward`; no bypass. Each branch lists both rules | `agents/results/audit-dec30/evidence/branch-ruleset.json` (the ruleset, as read at 03:52 UTC); `evidence/branch-rules-by-branch.json` (each branch's own list of rules, read again at 08:30 UTC: `deletion` and `non_fast_forward` on `dev` and on `master`) | PASS (the session's own two tries to write rules were refused, HTTP 403; QA read the ruleset again from GitHub before TLS-118 closed and found it equal to the stored file: the ticket's Log) | O3, O20 |
 | P4 | Each of the fifteen unsafe paths is accounted for | `risks.md`, read by script (the paths 1 to 15, each with its status as read, its tickets, its disposition and where it stands since); `python3 agents/orchestrator/reference.py --check` | 15 of 15; the generated page equal to the register | 15 of 15; "6 reference pages checked, 0 differ" | `risks.md`; `docs/ops/reference/unsafe-paths.md` | PASS | where a path's remedy needed it: on its ticket (O38 to O58) |
 | P5 | The four first tickets that cost nothing | the ticket tool | each complete, with a builder, another reviewer and QA | TLS-107, TLS-110, TLS-111, TLS-119: complete | their files under `agents/tickets/archive/` | PASS | not needed |
 | P6 | Every change the audit closed has a ticket, a reviewer that did not build it, and QA's `ready` | a script over the audit's closed tickets; the tool itself refuses the moves otherwise (`python3 agents/tickets/ticket.py check`) | no closed ticket without them | 146 closed on Dec 31 at 07:02 UTC: none whose builder is its reviewer; none without QA's line `ready`; one without a reviewer's line `accept`: TLS-118, the branch ruleset, which the owner made by hand and QA read back (accepted by the owner as an exception, O81). 0 faults in the tool's check | section 5; the tickets' Logs | PASS, with that one recorded exception | O81 |
 | P7 | Nothing that costs beyond this session ran without the owner's dated yes | `python3 agents/orchestrator/job_auth.py list`; `python3 agents/orchestrator/scheduler.py plan --dry-run`; `python3 agents/orchestrator/locks.py status` | no players' job; every cloud session and the one simulator job under a recorded yes | "0 jobs in agents/orchestrator/authorized_jobs.json on `dev`"; the queue: "nothing to do"; "0 jobs hold locks; 0 of 4 emulators in use". What ran beyond this session's own agents: the seat probe (one cloud session: O10, O18), the check machines for script-only checks (O2, O19, O47, O66) and the one simulator job, its second run on one pool machine (O32, O35). No player, no scheduled task, nothing on GitHub's machines | sections 8 and 9a; `agents/results/rounds.md`; `probe/` | PASS | the rows named |
 | P8 | The lock test's correction (`2c0fabee`) has a review and a QA of its own | section 6 | both, neither by its builder | both accepted | section 6; the Log of TLS-102 | PASS | not needed |
-| P9 | The two sets of documents exist, stay apart, and their commands, paths and pictures hold | `python3 tests/docs_check.py`; `python3 agents/results/audit-dec30/tools/sets_check.py`; `python3 agents/orchestrator/reference.py --check`; every Mermaid block drawn | 0 missing paths, 0 stale commands; no link from one set into the other; every block draws | "91 documents checked, 0 missing paths, 0 stale commands"; no link between the sets; the nine blocks of the nine pages drew (Dec 31, 06:33 UTC), and QA drew them too | `docs/learn/` (12 pages), `docs/ops/` (33 pages); the tickets DOC-009 to DOC-018, DOC-037, DOC-046, DOC-048 | PASS | not needed |
+| P9 | The two sets of documents exist, stay apart, and their commands, paths and pictures hold | `python3 tests/docs_check.py`; `python3 agents/results/audit-dec30/tools/sets_check.py`; `python3 agents/orchestrator/reference.py --check`; every Mermaid block drawn | 0 missing paths, 0 stale commands; no link from one set into the other; every block draws | "91 documents checked, 0 missing paths, 0 stale commands"; no link between the sets; the ten blocks of the ten pages drew (nine on Dec 31 at 06:33 UTC; the tenth, the order of work in `synthesis.md`, at 07:59 and again after its correction), and QA drew all ten at its reading of the end pages | `docs/learn/` (12 pages), `docs/ops/` (33 pages); the tickets DOC-009 to DOC-018, DOC-037, DOC-046, DOC-048 | PASS | not needed |
 | P10 | Every line of the registry ends VERIFIED, or BLOCKED with its reasons | `registry.md`, section 5 | every line | 21 lines: 5 VERIFIED, 16 BLOCKED (15 hold approved tickets that were not built before the audit's end: O60; 1 cannot run because GitHub's own checks are off: O70) | `registry.md` | PASS | O60, O70 |
 | P11 | The stored evidence is as `dev` holds it | `python3 tests/evidence_check.py` | 0 changed or missing | 0 changed or missing (Dec 31, 06:45 UTC, in the gate's run) | the check's record | PASS | not needed |
 | P12 | All 19 checks of the push gate pass at the commit that reaches `dev` and `master` | `python3 agents/orchestrator/pre_push.py --base origin/dev` in the landing's worktree | 19 records that say passed | P12-ACTUAL | P12-EVIDENCE | P12-STATUS | O1, O68 |
@@ -550,6 +550,9 @@ the week (about 405M of this count by the first reading alone; about 660M since 
 | Dec 31, 04:23 | 187.70M (171.99M and 15.71M) | 320.16M | as above | 507.86M [V]; about 511.8M with the machines [E] | the same script |
 | Dec 31, 05:59 | 201.64M (184.78M and 16.86M) | 341.19M (793 agents) | as above | 542.82M [V]; about 546.7M with the machines [E] | the same script, run for 05:59:20 |
 | Dec 31, 06:37 | 206.28M (188.98M and 17.30M) | 347.28M (798 agents: QA 99.62M, coders and fixers 80.68M, reviewers 80.30M, writers of documents 72.50M, senior coders 7.20M, analysts 4.42M, leads 2.18M, four helpers 0.38M) | as above | 553.56M [V]; about 557.5M with the machines [E] | the same script, run for 06:37:21, the time of the levers' end numbers (`levers-end.md`). By family: sonnet 329.45M, fable 191.21M, haiku 8.41M, opus 7.20M (each message once, without the cache's second count). No count is a reading of the account: the week's share below is an estimate |
+| Dec 31, 06:51:27 | 207.96M (190.49M and 17.47M) | 348.74M (QA 100.49M, reviewers 80.89M, coders and fixers 80.68M, writers of documents 72.50M, senior coders 7.20M, analysts 4.42M, leads 2.18M, four helpers 0.38M) | as above | 556.70M [V]; about 560.6M with the machines [E] | the second of the owner's fifth reading, counted afterwards. By family, each message once: sonnet 330.91M, fable 192.72M, haiku 8.41M, opus 7.20M |
+| Dec 31, 07:58 | 213.14M (195.18M and 17.96M) | 367.87M (QA 110.04M, reviewers 85.27M, coders and fixers 80.68M, writers of documents 77.70M, the others as above) | as above | 581.00M [V]; about 584.9M with the machines [E] | before the landing's run at its second candidate. By family: sonnet 347.02M, fable 197.40M, haiku 11.43M, opus 7.20M |
+| Dec 31, 08:21:01 | 214.82M (196.67M and 18.15M) | 371.67M (QA 112.76M, reviewers 86.35M, coders and fixers 80.68M, writers of documents 77.70M, the others as above) | as above | 586.49M [V]; about 590.4M with the machines [E] | the second at which the week's allowance of the orchestrator's model family ended (below). By family: sonnet 350.83M, fable 198.89M, haiku 11.43M, opus 7.20M |
 
 The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.62M at that second (each message once, the one-hour cache at
@@ -625,6 +628,21 @@ before the last landing, the orchestrator starts no further agent that is not ne
 and the report, and says so in the handoff. None of this is a measure of the product's own count [U], and the
 room it shows is not a yes for anything that needs the owner's word.
 
+The fifth reading, and the end of one family's allowance [E]. At 06:51:27 UTC on Dec 31 the owner read 67% of the
+week, and 97% of the allowance of the model family the orchestrator ran on (O96). This session's count stood at
+556.70M at that second (the log's entry of that minute had put it at about 557M). From the fourth reading: 22
+percent in 216.76M of this session's own count and 10 hours 36 minutes, 9.9M a percent (between 9.4M and 10.3M, the
+readings being whole percents), inside the range of the readings before. At 08:21:00 UTC the product ended the
+orchestrator's turn: the week's limit of that family was reached, and it starts again at 19:00 UTC [V: the
+session's own record]. So the hour of the week's restart, which this section marks as not verified further up, is
+verified. That family's count was 192.72M at the reading and 198.89M at its end, each message once; with the
+one-hour cache at 2, 210.19M and 217.04M. Its last two to three percent were 6.85M, so one percent of that family's
+own allowance was about 2.3M to 3.4M of this count: a quarter to a third of what one percent of the whole week was.
+What it means for a plan: with the orchestrator on that family, that family's allowance ends first (here with the
+whole week at about 70%), and it is the orchestrator's own turns that use it: they were 99 percent of the
+family's count. At 08:32:49 UTC the owner set the session to the opus family and wrote "Continue"; the
+orchestrator's turns since are counted there. The agents stay on their own seats.
+
 What asking an agent again cost, measured for the 14 agents that were asked again by a message (each message
 once): their first runs took 3.47M together, all their later turns 5.66M in 105 messages. One agent took a third
 of that (the senior coder of the check machines' tooling: 0.18M for its first run, 1.96M for its later rounds).
@@ -690,7 +708,7 @@ efficiency"):
 ## 9. Blocked, and what unblocks it
 
 What waits for the owner's decision at the audit's end, each point with three options, is in
-`owner-questions-4.md` beside this file (sections 2 and 3). The three earlier pages (`owner-questions.md`,
+`owner-questions-4.md` beside this file (sections 2 to 4). The three earlier pages (`owner-questions.md`,
 `owner-questions-2.md`, `owner-questions-3.md`) stay as the landings put them on `dev`. The rows below are what
 is blocked for another reason, or was.
 
@@ -885,8 +903,9 @@ owner's answer (section 9). Every closed change except TLS-118 (the row of Gate 
 and evidence, and no check or gate was passed by, which is what Gate 5 asks; that two closed changes and ten
 approvals went past the owner's rule for follow-ups is a fault of the orchestrator's approvals. It is counted
 against the last phase's check that nothing the owner decides was changed without a yes, and it is the owner's to
-judge (point 71). On the same day the two second readers of the last landing's guarded files left three notes that are filed as
-proposed tickets with `needs_owner: yes` (TLS-274, TLS-275, TLS-276: point 73 of `owner-questions-4.md`).
+judge (point 71). On the same day three notes of the two second readers of the last landing's guarded files, and one fault of
+the push gate's script that the landing's first tries showed, were filed as proposed tickets with
+`needs_owner: yes` (TLS-274, TLS-275, TLS-276 and TLS-277: point 73 of `owner-questions-4.md`).
 
 ## 10. Log
 
@@ -3624,3 +3643,37 @@ Times are UTC, Dec 30.
   (`git status` in the landing's checkout). If a check of the second run fails for this, it is run again alone.
   The fault is filed as TLS-277 (proposed; a repair that changes no check, rule or refusal of the gate; not
   approved by the orchestrator).
+- Dec 31, 08:47. The landing's run found a red check, and the session changed its model. (1) At 08:21:00 UTC the
+  week's allowance of the orchestrator's model family ended; at 08:32:49 the owner set the session to the opus
+  family, as O96 had said, and wrote "Continue" (section 8). The checks went on in between: they need no model.
+  (2) The run of the 19 checks at the candidate 5fb599fb, 08:03:57 to 08:35:13 UTC: 17 passed and `play-tools`
+  failed at 08:26:01, in its part `check_bag`: after the learned move the tool `catch` said that no battle is on,
+  where the part waits for "caught". The orchestrator then stopped the story check, the last one, after 519
+  seconds, because the candidate had to move anyway: its record says failed with exit code 143, and that is the
+  stop, not a fault of the story check. The run's records are kept as they are with that commit. (3) It is the
+  fault that TLS-246 names since that morning (found by a reviewer, approved, not built); the ticket held no
+  cause. The cause, measured with an instrumented copy of the part outside the repository, 17 runs of the part:
+  the catch's experience takes the Cyndaquil to Lv20 or only to Lv19, by the level it had in the saved game that
+  the check's first part makes. Saved at Lv5, the evolution stops at its own question (Quilava learns Flame Wheel
+  at Lv20) with the battle still on, and `catch` says "caught"; saved at Lv6, there is no question, the player
+  stands on the map, and `catch` says so. As the part was, it failed 11 of 11 times on the failed run's saved
+  game and passed 2 of 2 on an earlier one; with one line that gives the foe a slightly higher yield, it passed 2
+  of 2 on each. The tool is right; the test left its start to chance. By O14 and the first rule of `CLAUDE.md`
+  this is put right before anything else, with a builder, a reviewer, QA and the second party's word for the
+  guard over check scripts; then all 19 checks run again at the new candidate. The proof that the ticket asks for
+  was changed, with the reason in its Log: 40 whole runs would only have counted how often the first part saves
+  at one level or the other. (4) The six sentences of 08:06 were read at 5fb599fb by a reviewer that had not
+  written them: accept, with two notes. One corrects the entry of 08:06 and that commit's message: of the eleven
+  findings two became tickets, and TLS-275 came from the same reader's list of what is looser. The other: TLS-250
+  as written would have left the corrected calibration file free to change for good; its text now holds that file
+  to its corrected bytes, and the owner's point 66 says so. (5) A correction of the entry of 08:06: TLS-277
+  changes the push gate's own script, and by "Who decides" in `CLAUDE.md` such a ticket waits for the owner. It
+  now says so and stands in point 73. (6) The end pages as first built (commit 001c449f) did not pass their
+  second readers: the reviewer said "fix" with nine must-fix sentences, QA "not ready" with six. Among them: the
+  count of recommendations (thirteen, not twelve) and of the owner's readings (five), a risk stated the wrong way
+  round, three recommendations that said too little about the owner's yes, QA's own "not ready" counts (15 lines
+  on 11 tickets), three durations of the story check, and a handoff that did not keep apart what is done, what is
+  verified and what waits for the owner. Each is answered in the pages' templates; the pages are built again
+  after the landing's first push and read again before the second. (7) By the workflow tool's own counts: the
+  reader of the six sentences 1 agent and 86,268 tokens; the two readers of the end pages 2 agents and 520,455
+  tokens.

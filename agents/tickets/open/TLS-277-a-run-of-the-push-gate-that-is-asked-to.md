@@ -6,7 +6,7 @@ title: A run of the push gate that is asked to stop ends, and starts no further 
 status: proposed
 resume: -
 priority: normal
-needs_owner: no
+needs_owner: yes
 owner_yes: -
 size: small
 seen: 2
@@ -25,7 +25,7 @@ The gate's script runs each check through the lock script. When the run's proces
 script stops the check's command and returns 128 plus the signal's number. The gate's script records that check
 as failed and starts the next check. So one signal ends one check, not the run: whoever stops a run and starts
 another one right away has two runs in one checkout, and the first one records what it runs under the commit it
-was started at, whatever the checkout holds by then.
+was started at, whatever the checkout holds by then. (Seen again on Dec 31 at 08:35 UTC, when the last check of a run was stopped: the run then ended by itself, with that check recorded as failed.)
 
 ## Expected outcome
 A run that is asked to stop ends: it starts no further check, says which checks were not run, and ends with a
@@ -46,3 +46,6 @@ push needs a second party's word.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bp.md.
+- 2026-12-31, orchestrator: section 'What' written.
+- 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2026-12-31, orchestrator: Marked for the owner's yes on Dec 31: the ticket changes the push gate's own script, and CLAUDE.md, 'Who decides', says a follow-up that changes the push gate waits for the owner; the orchestrator had filed it as a repair without that yes. It is put to the owner with the three others of the same kind (owner-questions-4.md, point 73).
