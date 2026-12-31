@@ -1368,6 +1368,52 @@ class MadeUp(unittest.TestCase):
         self.describe(games={}, jobs=[], machines=[])
         self.assertEqual(self.about_caretakers(), ("unknown", ["the caretakers' tokens are unknown: caretakers.json holds no row"]))
 
+    def test_a_round_without_games_leaves_an_interviewers_row_out_and_says_so(self) -> None:
+        left_out = ("1 interviewers' rows are left out: no game of the round is stored and their machines have no players' row of it, "
+                    "so nothing shows that they are this round's")
+        call = ("2027-01-05 09:20", "2", "1000", "0.01")
+        self.describe(games={}, jobs=[], machines=[])
+        self.rows_of("slot-3", interviewers=[call])
+        self.caretakers(caretaker("slot-3"))
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["tokens"]["interviewers"], m["tokens"]["total_without_caretakers"], m["tokens"]["caretakers"]), ("unknown", "unknown", {"haiku": 8500}))
+        self.assertEqual([gap for gap in m["gaps"] if "interviewers' rows" in gap], [left_out])  # not also "every one is counted"
+        self.assertEqual(self.check(), 1)  # it plans nothing, as without the row
+        self.pool_round()  # two jobs that are done: the row changes no verdict and no exit code
+        self.caretakers(caretaker("slot-3"), caretaker(4))
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual((m["complete"], m["comparable"], m["tokens"]["total_with_caretakers"], self.check()), ("yes", "yes", 17000, 0))
+        self.assertIn(left_out, m["gaps"])
+        with mock.patch.object(aggregate.collect, "__defaults__", (self.root,)), mock.patch.object(aggregate, "REPO", self.root), \
+                contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(aggregate.main(["r9"]), 0)
+        self.assertEqual(json.loads((self.round / "manifest.json").read_text())["tokens"]["interviewers"], "unknown")
+        # Games planned and none stored: a machine with a players' row of the round keeps its call, the other's is left out.
+        self.describe(games={"r9a": self.FOUR}, jobs=[], machines=[])
+        self.rows_of("slot-3", players=[(self.FOUR[0], "100")], interviewers=[call])
+        self.rows_of("slot-4", interviewers=[("2027-01-05 09:30", "2", "500", "0.01")])
+        m = aggregate.collect("r9", self.root)
+        self.assertEqual(m["tokens"]["interviewers"], {"unknown": 1000})
+        self.assertIn(left_out, m["gaps"])
+        self.assertNotIn("every one is counted", " ".join(m["gaps"]))
+
+    def test_a_caretakers_row_takes_only_a_name_a_machine_has(self) -> None:
+        self.pool_round()
+        self.describe(games={}, jobs=["sim-fire", "sim-water"], machines=["slot-3", "spare-box"])
+        rows = (caretaker(3), caretaker(4), caretaker("origin/spare-box"))  # a whole row for every machine
+        refused = "caretakers.json, row 4 names no machine: it is in no total"
+        for word in ("session_EXAMPLEONLY", "EXAMPLEONLY", "session_EXAMPLEONLY-slot-3", "session_EXAMPLEONLY/slot 3", "claude/EXAMPLEONLY-slot-3",
+                     "claude/pool-slot-3-EXAMPLEONLY", "claude/pool EXAMPLEONLY", "Slot-3", "here", "build box", "/tmp/build-box"):
+            with self.subTest(word=word):
+                self.caretakers(*rows, caretaker(word))
+                m = aggregate.collect("r9", self.root)
+                self.assertEqual((m["tokens"]["caretakers"], self.about_caretakers()[1]), ("unknown", [refused]))
+                self.assertNotIn(word, json.dumps([m["tokens"], m["gaps"]]))  # copied nowhere
+        for word in (3, "slot 3", "claude/pool-slot-3", "refs/remotes/origin/claude/check-slot-3"):
+            with self.subTest(word=word):
+                self.caretakers(*rows, caretaker(word, "sonnet"))
+                self.assertEqual(self.about_caretakers()[0], {"haiku": 25500, "sonnet": 8500})
+
 
 def caretaker(machine, family="haiku", **counts) -> dict:
     """A row of the caretakers' file, of 8500 weighted tokens unless a count is given."""

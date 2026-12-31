@@ -72,8 +72,10 @@ branch's rows of the round in agents/results/rounds/ROUND/tokens/, and the manif
 machine and model family. A game's family is that of the model its status.json records; an interviewer's row names
 none. An interviewer's row names no round either: one from before the round's first recorded start is left out, and
 one from more than CALL_MINUTES after the last recorded end of its machine's games (of all the round's games, for a
-machine with no players' row). Where one of those games records no end, the row is counted and a gap says so. A row
-of either table that is not whole (cut short: no newline after it, or not the header's number of fields) is in no
+machine with no players' row). Where one of those games records no end, the row is counted and a gap says so. Where
+no game of the round is stored, a row whose machines have no players' row of the round is left out, and a gap says so:
+nothing shows that it is this round's.
+A row of either table that is not whole (cut short: no newline after it, or not the header's number of fields) is in no
 total and is named. A game no machine has a row for is counted from this
 checkout's table, under the machine `unknown`. One row on several machines is counted under them together, once, or as
 often as the one of them that holds a call most often holds it; a run for which the machines' rows give different
@@ -90,9 +92,11 @@ which the orchestrator writes by hand when it ends each machine's session; --fro
 rows, one a session: `machine`, `family` (haiku, sonnet, opus or fable), the session's usage in whole tokens
 (`input_tokens`, `cache_creation_input_tokens`, `cache_read_input_tokens`, `output_tokens`), `dollars` and `day` (the
 session's own estimate, not a bill, which is in no total, and the day it was read). A row is to hold no session's id,
-title or name, and is weighed as agent_cost.py weighs. `machine` is the machine's branch or its pool slot (3 or
-"slot-3"). A slot's number stands for the one branch of the round that ends in -slot-3; a slot that only a job's record
-names may be written as such a branch too.
+title or name, and is weighed as agent_cost.py weighs. `machine` is a branch that round.json names or that sent a token
+row of the round, a pool slot (3 or "slot-3"), or one of the pool's branches for a slot (claude/pool-slot-3,
+claude/check-slot-3); a row with any other word is in no total, and the word is not copied into the manifest. A slot's
+number stands for the one branch of the round that ends in -slot-3; a slot that only a job's record names may be
+written as one of the pool's branches too.
 `caretakers` is the rows' sum, and `total_with_caretakers` the total with it, only where the file is a list of whole
 rows, every machine of the round that the stored files name (round.json's, one that sent token rows, the slot of each
 try of a job) has a row, and no machine is left that cannot be named (a job with no record or a try with no slot, games
@@ -493,20 +497,22 @@ def slot_in(name: str) -> int | None:
 
 
 def caretaker_machine(said, branches: list[str]) -> str | None:
-    """The machine a caretaker's row names, under the name the round knows it by; None where it names none."""
+    """The machine a caretaker's row names, under the name the round knows it by; None where it names none. Only a
+    branch of the round, a slot's number and the pool's branch of a slot are taken: the word goes into a public file."""
     said = str(said) if type(said) is int and 0 < said < 1000 else said
-    if isinstance(said, str) and machine_name(said) in branches:  # whatever a branch's name holds
-        return machine_name(said)
-    if not isinstance(said, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._/ -]{0,99}", said):
+    if not isinstance(said, str):
         return None
     name = machine_name(said)
-    slot = slot_in(name)
-    if slot is None:
+    if name in branches:  # whatever a branch's name holds
         return name
+    found = re.fullmatch(r"(claude/(?:pool|check)-slot-|(?:slot[ -]?)?)([1-9][0-9]{0,2})", name)
+    if not found:
+        return None
+    slot = int(found.group(2))
     of_slot = [branch for branch in branches if slot_in(branch) == slot]
     if not of_slot:
         return f"slot-{slot}"  # as the slot of a job's record is named
-    return of_slot[0] if len(of_slot) == 1 and re.fullmatch(r"(?:slot[ -]?)?[0-9]+", name) else name  # another branch is another machine
+    return of_slot[0] if len(of_slot) == 1 and not found.group(1).startswith("claude/") else name  # another branch is another machine
 
 
 def caretaker_rows(path: Path, branches: list[str]) -> tuple[list[tuple[str, str, int]] | None, list[str], set[str | None]]:
@@ -626,14 +632,20 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict], jo
     first = min(filter(None, (minute_of(game["started"]) for game in games)), default="")
     ends = {game["name"]: minute_of(game["ended"], CALL_MINUTES) for game in games}
 
-    def last_end(machine: str) -> str:
-        """After this no call of the machine is about the round; "" where a game it could be about records no end."""
+    def last_end(machine: str) -> str | None:
+        """After this no call of the machine is about the round; "" where a game it could be about records no end, None
+        where there is no game it could be about."""
         its = [ends.get(run, "") for run, of in runs.items() if machine in of] or list(ends.values())
+        if not its:
+            return None
         return max(its) if all(its) else ""
 
-    earlier, later, unbounded = 0, 0, 0
+    earlier, later, unbounded, gameless = 0, 0, 0, 0
     for (time, _, tokens, _), of in sorted(calls.items()):
         until = [last_end(machine) for machine in of]
+        if all(end is None for end in until):
+            gameless += 1
+            continue
         if time < first:
             earlier += 1
             continue
@@ -666,7 +678,10 @@ def tokens_of(description: dict, folder: Path, root: Path, games: list[dict], jo
         gaps.append(f"{unread_rows} token rows hold no whole number of tokens and are in no total: {', '.join(unread[:5])}")
     if any(kind == "interviewers" for kind, *_ in counted):
         gaps.append("the interviewers' rows name no model: their model family is unknown")
-    if calls and not first:
+    if gameless:
+        gaps.append(f"{gameless} interviewers' rows are left out: no game of the round is stored and their machines have no players' row of it, "
+                    "so nothing shows that they are this round's")
+    if calls and not first and not gameless:
         gaps.append("no game records its start: an interviewer's row of another round cannot be told from this one's, and every one is counted")
     if earlier:
         gaps.append(f"{earlier} interviewers' rows are from before the round's first recorded start ({first}) and are left out")

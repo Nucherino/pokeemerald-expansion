@@ -1055,6 +1055,8 @@ is that of the model its `status.json` records; an interviewer's row names no mo
 - An interviewer's row names no round. One from before the round's first recorded start is left out, and so is
   one from more than 10 minutes after the last recorded end of its machine's games (of all the round's games, for
   a machine with no players' row). Where one of those games records no end, the row is counted and a gap says so.
+  Where no game of the round is stored, an interviewer's row whose machines have no players' row of the round is
+  left out, and a gap says so.
 - A row that is not whole (no newline after it, or not the header's number of fields), or that holds no whole
   number of tokens, is in no total.
 
@@ -1072,10 +1074,15 @@ twice is counted twice.
 ends or archives that session, it reads the session's usage and adds a row to the round's `caretakers.json`. It
 does so by hand: no script writes the file, and `--from-branch` takes none. The file is a list, one row a session:
 
-- `machine`: the branch as `round.json` names it, or the pool slot (3 or `slot-3`). A slot stands for the one
-  branch of the round that ends in `-slot-3`. Where `round.json` itself says `slot-3`, write that: a full branch
-  would count as a second machine. Nothing but the branch or the slot goes here, because the word is copied into
-  the manifest. No key holds a session's id, title or name.
+- `machine`: a branch that `round.json` names or that sent a token row of the round, a pool slot (a number from
+  1 to 999, also written `slot-3`, `slot 3` or `slot3`), or the pool's branch for a slot (`claude/pool-slot-3`,
+  `claude/check-slot-3`); `refs/`, `heads/` or `remotes/`, and `origin/`, in front, as in a ref's name, are
+  taken off. A row with any other word is in no total, so both sums below are `unknown`; a gap names the row by
+  its number, and the word is not copied into the manifest. A slot stands for the one branch of the round that
+  ends in `-slot-3`. Where `round.json` itself says `slot-3`, write that: a full branch would count as a second
+  machine. Nothing but the branch or the slot goes here (the manifest names the machine), and no key holds a
+  session's id, title or name. An id in `family`, `dollars`, `day` or a further key does not get the row refused,
+  and the file is stored and public.
 - `family`: `haiku`, `sonnet`, `opus` or `fable`.
 - `input_tokens`, `cache_creation_input_tokens`, `cache_read_input_tokens`, `output_tokens`: whole tokens, not
   thousands.
@@ -1094,11 +1101,11 @@ The rows are weighed as the manifest's `unit` says. `caretakers` is their sum by
 
 Otherwise both are `unknown`, and a gap says why. `total_with_caretakers` is also `unknown` where the round plans
 games and no player's or interviewer's token is counted. Where only some of their rows are missing, it can still
-be a number, and the gaps name what it lacks. A row for a machine that the files do not name is counted, with a
-gap. A row that repeats another's machine, family and counts is counted once, with a gap. Another word for
-`family` counts under `unknown`, with a gap. None of these gaps changes `complete`, `comparable` or the exit code
-of `--check`. A round without the file has `caretakers` `unknown`, a gap that says no file records them, and no
-`total_with_caretakers`.
+be a number, and the gaps name what it lacks. A row for a slot or a pool branch that the round's files do not
+name is counted, with a gap. A row that repeats another's machine, family and counts is counted once, with a gap.
+Another word for `family` counts under `unknown`, with a gap. None of these gaps changes `complete`,
+`comparable` or the exit code of `--check`. A round without the file has `caretakers` `unknown`, a gap that says
+no file records them, and no `total_with_caretakers`.
 
 For a simulator job the manifest also lists under `sim` each run's configuration hash, ROM and setting from the
 settings file, or holds the word `unknown` there when the file is not there, cannot be read or does not say all
