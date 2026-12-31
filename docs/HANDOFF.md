@@ -8,6 +8,16 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- 20:32 UTC. **The ninth landing is under way** (BUG-020, BUG-021, TXT-034, TXT-035, all four accepted by their reviewer and merged as
+  one commit each). Candidate `c084032f`, merge commit `224c9689` (the one that is checked), base `d829a5e8`; the queue's five story
+  parts are on `dev` (`259427c4`) with QA's word; five check machines were started at 20:31 UTC with the brief and their words (jobs
+  `story-K-of-5-c084032f-d829a5e8`, branches `claude/check-slot-K`), and every other check runs here in the worktree
+  `/home/user/wt/LANDING-9`. Still to do, in the order of `docs/WORKFLOWS.md`, "Which checks for which change", steps 6 and 7: QA of the
+  merged batch and its word for the guard `check-scripts`, collect, push to `dev`, the round's records (`landing-dec31-9`), the
+  machines' rows and their sessions ended, the four tickets closed. From here to that push `dev` takes no other commit.
+  **Track 1:** the three writers' final texts are stored; six reviewers read them (the script's step `review`). Then one must-fix
+  pass, one `qa-release` over all three, the owner's page. **Track 2:** QA found 19 of 28 ready; they are filed as proposed tickets
+  with three follow-ups; the owner's list is `agents/work/ideas-1/for-the-owner-improvements.md` and has not been sent yet.
 - 20:05 UTC. **Track 1 (the three directions):** the writers' first texts (`proposals-campaign-a.md`, `-b.md`, `-c.md`) and all five
   answers (`answer-maps.md`, `answer-balance.md`, `answer-engineering.md`, `answer-text.md`, `answer-look.md`, pictures in `campaign/`) are
   in `agents/work/ideas-1/`. The three writers are finishing with the answers (final texts arrive as `final-campaign-*.md` in the session's
