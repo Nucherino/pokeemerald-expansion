@@ -3,7 +3,7 @@ id: DOC-039
 team: docs
 owner_team: documentation
 title: The prompt for the next session, on the owner's own draft
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, Dec 31: what the owner's next round needs from the t
 evidence: the owner's words of Dec 30, 20:21 UTC (the ledger, section 4, O86: help with the handoff and the master prompt for a fresh session) and the owner's message of Dec 31, 03:06 UTC, with their own draft of that prompt and the words "I want your master prompt to be based off of this master prompt I have created"
 depends_on: -
 paths: docs/NEXT_SESSION.md, docs/README.md
-assignee: -
+assignee: orchestrator
 reviewer: -
 tests: python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,6 @@ start the next session with one sentence that points to it.
 - 2026-12-31, orchestrator: proposed to approved.
 - 2026-12-31, orchestrator: depends_on set to '-' (it was 'TLS-257').
 - 2026-12-31, orchestrator: depends_on TLS-257 is taken off. What it stood for is met another way: TLS-257 is merged on the audit branch (6b0b41b9) and in review, and this ticket's files are written on top of that commit, so the order is kept by the commits. The tool lets a ticket be built only when its dependency is complete, which needs QA's word; one QA pass reads the three tickets together at one commit, and none of them closes before that word.
+- 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. the owner asked on Dec 31 (03:06 UTC, row O87) for the next session's prompt built on their own draft; written by the orchestrator
+- 2026-12-31, orchestrator: Written by the orchestrator: docs/NEXT_SESSION.md (712 lines) and its row in docs/README.md. It keeps the owner's draft in its order and its rules (the draft itself is not in the repository) and puts the repository's real paths, commands and seats in the place of the draft's; its last section lists where it differs from the draft and why (twelve points). Added after the owner's answers of Dec 31, 04:18 UTC (rows O92 to O95): where this phase stands in the cycle, the two tool tickets the owner approved for the next session (TLS-263, TLS-264), the team digest in the audits, opening question 7 (may simulator jobs on the own machine also run for the audits of an idea round, or only what is stored?), the standing yes for simulations with the planner's four options, the rules for play tests inside the cycle, and what follows this phase. `python3 tests/docs_check.py`: 91 documents checked, 0 missing paths, 0 stale commands. A search of the file for an exact model name, a session id, a machine path or a person's name finds none. A code-reviewer reads it against the owner's draft, the ledger's rows and the repository before it goes to review.
