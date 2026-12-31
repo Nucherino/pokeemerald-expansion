@@ -25,6 +25,7 @@ import runpy
 import shutil
 import signal
 import stat
+import struct
 import subprocess
 import sys
 import tempfile
@@ -1287,6 +1288,285 @@ class Launcher(Folder):
                 made = aggregate.collect("r9", self.root)
                 self.assertEqual((made["complete"], made["comparable"]), ("yes", "yes"))
                 self.assertEqual([fact for fact in FACTS if made["games"][0][fact] == "unknown"], unknown)
+
+
+# In place of `claude`, for a game's saves at its Badges: it does the steps of its session in moves.json, one after the
+# other. {"badges": 1, ...} is what the tools write into status.json, {"save": FILE} the emulator writing game.sav,
+# {"seen": FILE} waits for the launcher's look to keep a save of that name (and goes on without it after some seconds),
+# {"run": COMMAND} is a person's command meanwhile.
+BADGE_PLAYER = """#!{python}
+import json, shutil, subprocess, sys, time
+from pathlib import Path
+server = json.loads(sys.argv[sys.argv.index("--mcp-config") + 1])["mcpServers"]["gba"]
+root = Path(server["args"][-1]).parents[2]
+run, moves = root / "agents/runs" / server["env"]["PLAY_RUN"], json.loads((root / "moves.json").read_text())
+if not (run / "game.gba").exists():
+    shutil.rmtree(run, ignore_errors=True)
+    run.mkdir(parents=True)
+    for end in ("gba", "map"):
+        shutil.copy(root / "app" / ("pokeemerald." + end), run / ("game." + end))
+said = {{"state": "playing", "type": "FIRE", "badges": 0, "trainers": 0, "playtime": 0, "progress_at": 0, "losses": {{}}}}
+if (run / "status.json").exists():
+    said = json.loads((run / "status.json").read_text())
+for move in moves.pop(0):
+    if "save" in move:
+        shutil.copy(root / "saves" / move["save"], run / "game.new")  # in one step: a file half written has a test of its own
+        (run / "game.new").replace(run / "game.sav")
+    elif "seen" in move:
+        for _ in range(250):
+            if list((run / "badges").glob(move["seen"])):
+                break
+            time.sleep(0.02)
+    elif "run" in move:
+        subprocess.run(move["run"], check=True, stdout=subprocess.DEVNULL)
+    else:
+        said.update(move, playtime=said["playtime"] + 100)
+        (run / "status.new").write_text(json.dumps(said))
+        (run / "status.new").replace(run / "status.json")
+(root / "moves.json").write_text(json.dumps(moves))
+"""
+
+
+def game_save(number: int, badges: int, played: int, before: int = 0, clock: bytes = b"") -> bytes:
+    """A game.sav as the game writes it: save `number` in its slot, the one before it (with `before` Badges) in the other
+    one, and mGBA's clock behind them. The places are those BadgeSaves.setUp puts into its made-up ROM."""
+    slots = {}
+    for count, held, seconds in ((number, badges, played), (number - 1, before, played - 1)):
+        blocks = {sector: bytearray(0xFF4) for sector in range(14)}
+        struct.pack_into("<HBB", blocks[0], 14, seconds // 3600, seconds // 60 % 60, seconds % 60)
+        for flag in range(0x867, 0x867 + held):
+            blocks[2][0x1320 - 0xF80 + flag // 8] |= 1 << flag % 8
+        slots[count % 2] = b"".join(bytes(block) + struct.pack("<HHII", sector, 0, 0x08012025, count) for sector, block in blocks.items())
+    return (slots[0] + slots[1]).ljust(0x20000, b"\xff") + clock.ljust(16, b"\0")
+
+
+class BadgeSaves(Folder):
+    """The saves the launcher keeps of a game, one from after each Badge: Launcher's made-up checkout with a player of its own."""
+    NAME = "fire-average-0-r9a"
+    typed, launch = Launcher.typed, Launcher.launch
+
+    def setUp(self) -> None:
+        super().setUp()
+        for script in ("agents/players/playthrough.py", "agents/players/backup.py", "app/data/maps/Route101/scripts.inc"):
+            copy(script, self.root)
+        table = [0] * 36
+        table[1], table[2], table[17] = 0x1320, 0x867, 14
+        (self.root / "app/pokeemerald.gba").write_bytes(b"the ROM." + struct.pack("<36H", *table))
+        write(self.root / "app/pokeemerald.map", "                0x08000008                gMonotypeHarnessInfo\n")
+        write(self.root / "app/pokeemerald.elf", "")
+        for name, text in (("claude", BADGE_PLAYER.format(python=sys.executable)), ("nm", "#!/bin/sh\n")):
+            write(self.root / "bin" / name, text)
+            (self.root / "bin" / name).chmod(0o755)
+        self.run_folder, self.stored = self.root / "agents/runs" / self.NAME, self.root / "agents/saved_runs" / self.NAME
+        self.rom = hashlib.sha1((self.root / "app/pokeemerald.gba").read_bytes()).hexdigest()
+        (self.root / "saves").mkdir()
+
+    def file(self, badges: int, played: int) -> str:
+        return f"badge-{badges}_played-{played}_rom-{self.rom}.sav"
+
+    def save(self, name: str, *words, **more) -> str:
+        """The sha1 of the save now in saves/NAME: a comparison of the files themselves would print them."""
+        data = game_save(*words, **more)
+        (self.root / "saves" / name).write_bytes(data)
+        return hashlib.sha1(data).hexdigest()
+
+    def play(self, *sessions: list[dict], number: int = 0) -> str:
+        """What the launcher said; number: the sessions in all, where the game had some before."""
+        write(self.root / "moves.json", json.dumps(sessions))
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", str(number or len(sessions)))
+        self.assertEqual((done.returncode, done.stderr, json.loads((self.root / "moves.json").read_text())), (0, "", []), done.stdout)
+        return done.stdout
+
+    def backup(self, *words: str) -> subprocess.CompletedProcess:
+        return subprocess.run([sys.executable, self.root / "agents/players/backup.py", *words], cwd=self.root, capture_output=True, text=True,
+                              timeout=60, env={**os.environ, "PATH": f"{self.root / 'bin'}:/usr/bin:/bin"})
+
+    def kept(self, game: Path = None) -> dict[str, str]:
+        return {path.name: hashlib.sha1(path.read_bytes()).hexdigest() for path in ((game or self.run_folder) / "badges").glob("*") if path.name != "list.json"}
+
+    def listed(self, game: Path = None) -> list[tuple]:
+        path = (game or self.run_folder) / "badges/list.json"
+        return [tuple(row.values()) for row in json.loads(path.read_text())] if path.exists() else []
+
+    def three(self) -> dict[str, str]:
+        """A game that wins three Badges in one session, and the saves that should be kept of it."""
+        moves = [{"save": "0"}, {"badges": 0}]
+        self.save("0", 1, 0, 50)
+        want = {}
+        for badge in (1, 2, 3):
+            want[self.file(badge, 1000 * badge)] = self.save(str(badge), 2 * badge, badge, 1000 * badge, badge - 1)
+            self.save(f"{badge}b", 2 * badge + 1, badge, 1000 * badge + 500, badge)  # the game is saved again before the next Badge
+            moves += [{"badges": badge}, {"save": str(badge)}, {"seen": f"badge-{badge}_*"}, {"save": f"{badge}b"}]
+        self.play(moves)
+        return want
+
+    def test_each_badge_leaves_a_save_and_none_is_written_over(self) -> None:
+        want = self.three()
+        self.assertEqual(self.kept(), want)
+        rows = [(badge, self.file(badge, 1000 * badge), badge, 1000 * badge, self.rom) for badge in (1, 2, 3)]
+        self.assertEqual(self.listed(), rows)
+        self.assertEqual((self.kept(self.stored), self.listed(self.stored)), (want, rows))  # by the launcher's own backup
+        times = {path: path.stat().st_mtime_ns for path in self.root.glob(f"agents/*/{self.NAME}/badges/*")}
+        self.assertEqual(len(times), 8)
+        self.save("later", 9, 3, 9000, 3)
+        self.play([{"save": "later"}, {"badges": 3}], number=2)  # a second session, and a second launcher
+        self.assertEqual({path: path.stat().st_mtime_ns for path in times}, times)
+        self.assertEqual((self.kept(), self.kept(self.stored)), (want, want))
+
+    def test_backup_stores_brings_back_and_leaves_them(self) -> None:
+        want = self.three()
+        rows = self.listed()
+        for file in want:  # one that is stored already is not written again
+            write(self.stored / "badges" / file, f"stored {file}")
+        self.assertEqual(self.backup("save", self.NAME).stdout, f"{self.NAME} saved\n")
+        self.assertEqual({file: (self.stored / "badges" / file).read_text() for file in self.kept(self.stored)}, {file: f"stored {file}" for file in want})
+        shutil.rmtree(self.stored / "badges")
+        self.backup("save", self.NAME)
+        self.backup("prune", self.NAME)
+        self.assertEqual((self.kept(self.stored), self.listed(self.stored)), (want, rows))
+        shutil.rmtree(self.root / "agents/runs")
+        self.assertEqual(self.backup("restore", self.NAME).stdout, f"{self.NAME} restored\n")
+        self.assertEqual((self.kept(), self.listed()), (want, rows))
+        want[self.file(4, 9000)] = self.save("4", 8, 4, 9000, 3)
+        self.play([{"badges": 4}, {"save": "4"}], number=1)  # the restored game goes on
+        self.assertEqual((self.kept(), self.kept(self.stored)), (want, want))
+
+    def test_a_save_from_before_the_badge_is_not_taken_for_it(self) -> None:
+        """mGBA writes the file without the game being saved (its clock, a snapshot loaded), and a game that goes back to its
+        last save (restored) has a Badge in status.json that it must win again."""
+        self.save("before", 4, 0, 900)
+        self.save("clock", 4, 0, 900, clock=b"a later time")
+        self.save("without", 5, 0, 950)
+        self.play([{"save": "before"}, {"badges": 1}, {"save": "clock"}])
+        self.assertEqual((self.kept(), self.listed()), ({}, [(1, None, None, None, None)]))  # also a game its job ends there
+        self.assertEqual(self.listed(self.stored), self.listed())
+        shutil.rmtree(self.root / "agents/runs")
+        self.backup("restore", self.NAME)
+        self.play([{"save": "without"}, {"badges": 1}], number=2)
+        self.assertEqual((self.kept(), self.listed()), ({}, [(1, None, None, None, None)]))
+        want = {self.file(1, 1100): self.save("after", 6, 1, 1100)}
+        self.play([{"save": "after"}, {"badges": 1}], number=3)
+        self.assertEqual(self.kept(), want)
+
+    def test_two_badges_before_one_save_leave_one(self) -> None:
+        want = {self.file(2, 2000): self.save("both", 5, 2, 2000)}
+        self.play([{"badges": 1}, {"badges": 2}, {"save": "both"}, {"badges": 3}])
+        self.assertEqual(self.kept(), want)
+        both = (self.file(2, 2000), 2, 2000, self.rom)
+        self.assertEqual(self.listed(), [(1, *both), (2, *both), (3, None, None, None, None)])
+
+    def test_a_save_being_written_is_not_copied(self) -> None:
+        """The emulator can stand still in the middle of one, between two calls of the player."""
+        whole, new = self.save("new", 6, 2, 2000, 1), (self.root / "saves/new").read_bytes()
+        size = 0x1000
+        for name, data in {"half": new[:7 * size] + game_save(4, 0, 900)[7 * size:14 * size] + new[14 * size:],
+                           "erased": new[:7 * size] + b"\xff" * size + new[8 * size:], "short": new[:20 * size], "empty": b""}.items():
+            with self.subTest(name=name):
+                shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                shutil.rmtree(self.root / "agents/saved_runs", ignore_errors=True)
+                (self.root / "saves" / name).write_bytes(data)
+                self.play([{"save": name}, {"badges": 2}])
+                self.assertEqual(self.kept(), {})
+                self.play([{"save": "new"}], number=2)
+                self.assertEqual(self.kept(), {self.file(2, 2000): whole})
+
+    def test_a_game_begun_again_keeps_none_of_the_other(self) -> None:
+        self.save("1", 5, 1, 1000)
+        want = {self.file(1, 1200): self.save("2", 6, 1, 1200)}
+        said = self.play([{"badges": 1, "type": "WATER"}, {"save": "1"}, {"seen": "badge-1_*"}], [{"badges": 1}, {"save": "2"}])
+        self.assertIn("picked WATER, not FIRE; starting over", said)
+        self.assertEqual((self.kept(), self.kept(self.stored)), (want, want))
+
+    def test_a_copy_that_fails_ends_nothing(self) -> None:
+        self.save("1", 5, 1, 1000)
+        in_the_way = {"run": ["touch", str(self.run_folder / "badges")]}  # a file where the folder should be
+        said = self.play([in_the_way, {"save": "1"}, {"badges": 1}], [{"badges": 1}])
+        self.assertEqual(said.count("no save kept for its newest Badge so far: "), 1, said)
+        self.assertIn(f"{self.NAME}: session 2 starts", said)
+        self.assertTrue((self.stored / "game.sav").exists())
+        (self.run_folder / "badges").unlink()
+        shutil.rmtree(self.stored / "badges")
+        write(self.stored / "badges", "")  # and one in the stored game
+        self.assertIn(f"{self.NAME}: not every save of badges/ was copied: ", self.play([{"badges": 1}], number=3))
+        self.assertEqual(list(self.kept()), [self.file(1, 1000)])
+
+    def test_a_saved_game_without_a_state_is_not_written_over(self) -> None:
+        self.save("1", 5, 1, 1000)
+        self.play([{"badges": 1}, {"save": "1"}])
+        for state in (None, "{}"):
+            with self.subTest(state=state):
+                (self.stored / "status.json").unlink(missing_ok=True)
+                if state:
+                    write(self.stored / "status.json", state)
+                before = {path: path.read_bytes() for path in self.stored.rglob("*") if path.is_file()}
+                done = self.backup("save", self.NAME)
+                self.assertEqual((done.returncode, done.stdout), (1, f"{self.NAME} NOT saved, the saved game stays as it is: the saved game has "
+                                                                  "no state in a status.json: nothing shows that this is the same game\n"), done.stderr)
+                self.assertEqual({path: path.read_bytes() for path in self.stored.rglob("*") if path.is_file()}, before)
+
+    def test_a_save_by_hand_in_the_first_session_does_not_stop_the_later_ones(self) -> None:
+        self.save("1", 5, 0, 1000)
+        by_hand = {"run": [sys.executable, str(self.root / "agents/players/backup.py"), "save", self.NAME]}
+        for notes in ("", "- [0:05] a first note\n"):
+            with self.subTest(notes=notes):
+                shutil.rmtree(self.root / "agents/runs", ignore_errors=True)
+                shutil.rmtree(self.root / "agents/saved_runs", ignore_errors=True)
+                write(self.root / "notes", notes)
+                self.assertNotIn("NOT backed up", self.play([{"badges": 0}, {"save": "1"}, {"run": ["cp", str(self.root / "notes"),
+                                                            str(self.run_folder / "journal.md")]}, by_hand, {"badges": 0}]))
+                self.assertIn("started", json.loads((self.stored / "status.json").read_text()))
+        said = json.loads((self.stored / "status.json").read_text())
+        del said["started"]
+        for name, other in {"other notes": lambda: write(self.run_folder / "journal.md", "- [0:05] another game's note\n"),
+                            "no notes to compare, and a Badge": lambda: ((self.stored / "journal.md").unlink(), said.update(badges=1))}.items():
+            with self.subTest(name=name):
+                other()
+                write(self.stored / "status.json", json.dumps(said))
+                write(self.run_folder / "status.json", json.dumps({**said, "started": "2026-12-31T00:00:00Z"}))
+                done = self.backup("save", self.NAME)
+                self.assertEqual(done.returncode, 1, done.stdout + done.stderr)
+                self.assertIn("did not begin at the same time", done.stdout)
+
+    def test_a_report_in_the_copy_saved_by_hand_shows_which_game_it_is(self) -> None:
+        said = {"state": "playing", "type": "FIRE", "badges": 0, "trainers": 0, "playtime": 100}
+        for book in ("bugs.md", "hints.md"):
+            for own, code in (("", 1), ("- another game's\n", 1), ("- the first\n- the second\n", 0)):
+                with self.subTest(book=book, own=own):
+                    for folder, text, state in ((self.stored, "- the first\n", said), (self.run_folder, own, {**said, "started": "2026-12-31T00:00:00Z"})):
+                        shutil.rmtree(folder, ignore_errors=True)
+                        write(folder / "game.sav", "a save")
+                        write(folder / "status.json", json.dumps(state))
+                        write(folder / book, text)
+                    done = self.backup("save", self.NAME)
+                    self.assertEqual(done.returncode, code, done.stdout + done.stderr)
+                    self.assertEqual((self.stored / book).read_text(), "- the first\n" if code else own)
+
+    def test_a_copy_cut_off_by_a_kill_is_not_beside_the_kept_saves(self) -> None:
+        """Two processes that die in the middle of their copy: each leaves a file of its own, where git does not look."""
+        copy("agents/.gitignore", self.root)
+        git(self.root, "init", "-q")
+        (self.run_folder / "badges").mkdir(parents=True)
+        self.stored.mkdir(parents=True)
+        script = ("import os, pathlib, sys; sys.path.insert(0, sys.argv[1]); import backup; "
+                  "pathlib.Path.replace = lambda *_: os._exit(9); backup.put(backup.SAVED / sys.argv[2] / 'badges' / sys.argv[3], b'a save')")
+        for _ in range(2):
+            died = subprocess.run([sys.executable, "-B", "-c", script, str(self.root / "agents/players"), self.NAME, self.file(1, 1000)], timeout=60)
+            self.assertEqual(died.returncode, 9)
+        self.assertEqual(list((self.stored / "badges").iterdir()), [])
+        self.assertEqual(len(list((self.root / "agents/runs").glob(".being-written-*"))), 2)
+        self.assertNotIn("being-written", git(self.root, "status", "--porcelain", "--untracked-files=all"))
+
+    def test_the_rounds_collector_reads_such_a_game(self) -> None:
+        self.three()
+        for file in ("journal.md", "battles.csv"):
+            write(self.stored / file, "a line\n")
+        spec = importlib.util.spec_from_file_location("aggregate_checked", REPO / "agents/orchestrator/aggregate.py")
+        aggregate = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(aggregate)
+        with_them = aggregate.game(self.stored, self.NAME, {})
+        self.assertEqual((with_them["badges"], with_them["files"]["missing"]), (3, []))
+        shutil.rmtree(self.stored / "badges")
+        self.assertEqual(aggregate.game(self.stored, self.NAME, {}), with_them)
 
 
 class Keeper(Folder):

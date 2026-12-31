@@ -60,4 +60,14 @@ For a changed ROM, `rom_sha1_begun` and `rom_sha1_playing` hold the two sha1s, a
 the game while they differ. Where the ROM a game began with was never written down, as in a game from before these
 facts, `rom_sha1_begun` is `unknown` and the report does not name the game.
 
+**A save from after each Badge** is kept in the run's `badges/`, and `backup.py` stores it with the game. The launcher
+looks every 30 seconds and when a session ends; when the game's save holds a Badge that no kept one holds, it copies
+the save. It reads the Badges and the play time in the save itself, by the game's own ROM, and leaves a save that is
+being written for the next look. The file's name says how many Badges are in it, its play time in seconds and the
+sha1 of the ROM the game played when it was kept. A kept save is never written over. `badges/list.json` names for
+each Badge the first save that holds it: two Badges won between two saves in the game have the same one, and a Badge
+after which the game was not saved has `null` (as can be the last one of a game its job ends at a Badge). A copy that
+fails is one line in the launcher's output, and the session goes on. **The saves are only kept: no script starts a
+game from one.** Whether one ever may is the owner's decision after the next play round.
+
 Commands: `docs/WORKFLOWS.md`, "Players".

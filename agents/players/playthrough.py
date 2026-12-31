@@ -21,6 +21,8 @@ AFTER A CRASH, run the same command again. Everything a run needs is in agents/r
   bugs.md        its reports and reviews; states/bug-N.ss and .sav are the moment and the last save of report N
   hints.md       where it was lost and asked for help
   album/         a picture of everything it saw for the first time: `album.py` makes sheets of them to look through
+  badges/        a save in the game from after each Badge, and list.json, which says which Badge has one (keep_badge()). They are
+                 only kept: no script starts a game from one
   ../NAME.sessions/session-N.json   each session's tool calls and what it cost
   ../NAME.sessions/lock             held by the launcher that plays the game; another one skips the game meanwhile
   ../NAME.sessions/player           the process of its last player session: while it lives no other session starts (player_lives())
@@ -54,6 +56,7 @@ import json
 import os
 import re
 import shutil
+import struct
 import subprocess
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -329,6 +332,80 @@ def player_lives(name: str) -> bool:
         return False
 
 
+SECTOR, SLOT_SECTORS, SIGNATURE = 0x1000, 14, 0x08012025  # app/include/save.h
+SECTOR_DATA = 0xF80  # the bytes of a save block in one sector; SaveBlock2 is sector 0, SaveBlock1 begins at sector 1
+
+
+def newest_save(data: bytes) -> dict[int, bytes] | None:
+    """The sectors, by their id, of the last save in a game.sav; None while the file is not whole.
+
+    The game writes its 14 sectors one after the other, each with the save's number at its end, in turn into one of two
+    slots. So a slot with all 14 under one number is whole, and one with a mixture is being written, however long the
+    emulator pauses in the middle. The file's time does not tell that, nor that a save is new: mGBA also writes the
+    file when it loads a snapshot, and its clock behind the last sector when it ends."""
+    slots = {}
+    for slot in (0, 1):
+        sectors = [data[at * SECTOR:(at + 1) * SECTOR] for at in range(slot * SLOT_SECTORS, (slot + 1) * SLOT_SECTORS)]
+        if any(len(sector) < SECTOR for sector in sectors):
+            return None
+        ends = [struct.unpack("<H2xII", sector[-12:]) for sector in sectors]  # id, (checksum), signature, number
+        if all(signature != SIGNATURE for _, signature, _ in ends):  # never written
+            continue
+        if {(signature, number) for _, signature, number in ends} != {(SIGNATURE, ends[0][2])} or {end[0] for end in ends} != set(range(SLOT_SECTORS)):
+            return None
+        slots[ends[0][2]] = {end[0]: sector for end, sector in zip(ends, sectors)}
+    return slots[max(slots)] if slots else None
+
+
+@functools.lru_cache(64)
+def save_layout(folder: Path, _written: float) -> tuple[int, int, int]:
+    """(the flags' place in SaveBlock1, the first Badge's flag, the play time's place in SaveBlock2) in this game's own ROM,
+    from the table the players' tools read too (agents/mcp/play/game.py). _written: a run can be put on another ROM."""
+    at = re.search(r"^ +0x0*([0-9a-f]+) +gMonotypeHarnessInfo$", (folder / "game.map").read_text(), re.M)
+    if not at:
+        raise ValueError("its game.map does not name gMonotypeHarnessInfo")
+    with open(folder / "game.gba", "rb") as rom:
+        rom.seek(int(at[1], 16) - 0x08000000)
+        table = struct.unpack("<36H", rom.read(72))
+    return table[1], table[2], table[17]
+
+
+def badges_saved(folder: Path, data: bytes) -> tuple[int, int] | None:
+    """(Badges, play time in seconds) that a game.sav itself holds; None while it is not whole."""
+    sectors = newest_save(data)
+    if sectors is None:
+        return None
+    flags_at, first, time_at = save_layout(folder, (folder / "game.gba").stat().st_mtime)
+    flag = lambda number: sectors[1 + (at := flags_at + number // 8) // SECTOR_DATA][at % SECTOR_DATA] >> number % 8 & 1  # noqa: E731
+    hours, minutes, seconds = struct.unpack_from("<HBB", sectors[0], time_at)
+    return sum(flag(first + badge) for badge in range(8)), hours * 3600 + minutes * 60 + seconds
+
+
+TOLD: set[tuple[str, str]] = set()  # what keep_badge() could not do, said once and not at every look
+
+
+def keep_badge(name: str) -> None:
+    """The game's save into badges/, once it holds a Badge that none kept there holds. The save itself says so, not
+    status.json: that one keeps a Badge won after the last save when the game goes back to it (backup.py restore), and
+    the next save would then be from before the Badge. Saved only: nothing starts a game from these files (the owner, Dec 30)."""
+    folder = RUNS / name
+    try:
+        won, kept = status(name).get("badges", 0), max((save[0] for save in backup.badge_saves(folder)), default=0)
+        if won > kept:
+            data = (folder / "game.sav").read_bytes()
+            held, played = badges_saved(folder, data) or (0, 0)
+            if held > kept:
+                rom = hashlib.sha1((folder / "game.gba").read_bytes()).hexdigest()
+                backup.put(folder / "badges" / f"badge-{held}_played-{played}_rom-{rom}.sav", data)
+        if won:
+            backup.list_badges(folder)
+    except Exception as error:  # whatever it is, the session it looks at is worth more than the copy; the next look tries again
+        why = getattr(error, "strerror", None) or str(error) or type(error).__name__
+        if (name, why) not in TOLD:
+            TOLD.add((name, why))
+            print(f"{time.strftime('%H:%M')} {name}: no save kept for its newest Badge so far: {why}", flush=True)
+
+
 def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int, effort: str = "low", plain: bool = False) -> None:
     """One headless Claude Code session. It ends when the agent stops, or here when the game clock stalls."""
     HOME.mkdir(parents=True, exist_ok=True)
@@ -368,6 +445,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
         while process.poll() is None:
             time.sleep(30)
             now = status(name)
+            keep_badge(name)
             if now["playtime"] != clock:
                 clock, moved = now["playtime"], time.monotonic()
             if now["state"] in OVER and time.monotonic() - moved > 300 or time.monotonic() - moved > STALL_SECONDS:
@@ -379,6 +457,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
                     process.wait(60)
                 except subprocess.TimeoutExpired:
                     process.kill()
+    keep_badge(name)  # a save made since the last look
 
 
 def unrestored(name: str) -> bool:

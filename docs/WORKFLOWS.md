@@ -619,9 +619,15 @@ Players cost tokens: **never start one without the owner's word.**
   written over it from a run that has no save file or a shorter one, began at another time, or has fewer badges,
   trainers or used tokens, nor when one of the two has a `status.json` that cannot be read. `save` prints
   `NOT saved` and why, saves the other runs and ends with 1. The launcher's own save prints `NOT backed up` in its
-  output (`agents/results/batch.log` under `batch.sh`). A saved game without a `status.json` is compared by its
-  save file's size only. Do not run `save` during a game's first session: the start time is not yet in its
-  `status.json`, and later saves of that game can be refused until a person mends the saved copy.
+  output (`agents/results/batch.log` under `batch.sh`). A saved game without a `status.json` is not written over at
+  all: nothing shows that a run is the same game. A copy saved by hand during a game's first session has no start time
+  yet: a later save passes when the run's notes, reports and battles go on from the saved ones, or when the copy has
+  none and no Badge or beaten trainer either.
+- A game also keeps a save from after each Badge, in `badges/` of its folder (`agents/players/README.md`, "A save from
+  after each Badge"). `backup.py save` stores them and writes over none, `restore` brings them back, `prune` leaves
+  them. They add little to git: at eight a game, about 1 MB for 18 games and 7.5 MB for 126, and less than
+  half of that once git has packed a game's saves together. No script starts a game from one: that is the owner's
+  decision after the next play round.
 - A start that names a saved game whose folder in `agents/runs/` lacks `game.gba` or `game.sav` starts nothing,
   none of its other games either: one line, `nothing is started: ...`, with the `backup.py restore` command, and
   exit code 3. A new game under a used name takes a new `--tag`.
@@ -765,8 +771,9 @@ plans. The file starts nothing.
 - Two jobs of one group of run folders never run at once in one checkout (the story check, the harness check and
   the double-KO check share `story-TYPE`; the simulator has `sim-N`). Emulators are counted for the whole machine,
   worktrees included: each job with the number its kind says, not with what its command really starts. An emulator
-  outside a job's sessions that carries the job's mark is taken as one of that number while there is room in it; the
-  rest are counted too. `build` and `unit-tests` share the group `unit-tests`, so one waits for the other.
+  outside a job's sessions that carries the job's mark is taken as one of that number if it started no earlier than
+  the job's `run`, and while there is room in it; the rest are counted too. `build` and `unit-tests` share the group
+  `unit-tests`, so one waits for the other.
 - A job that cannot have its locks waits ten minutes (`locks.wait_minutes`, or `--wait`), then fails with the
   state `lock-timeout` and exit code 74; one line in `failures.jsonl` beside the locks says what held them. The wait is
   measured on a clock that only runs forward. A job asked for from inside a job that alone is in its way fails so at

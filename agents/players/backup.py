@@ -13,8 +13,11 @@ session. What is left out: the ROM (build it), the album's pictures (look at the
 a restored run goes on from its last save in the game, at most a few battles back. The repository is public: the
 sessions' logs are cut down to what was said, called and answered and what it cost; no ids, paths or account lines.
 A saved game is not written over by another game of its name, or by less of the same one (over_saved()): `save` names
-such a run, writes nothing of it and ends with 1."""
+such a run, writes nothing of it and ends with 1.
+A game's saves from after each Badge (badges/, kept by playthrough.py, keep_badge()) are stored beside its last one; `save`
+writes over none of them, `restore` brings them back and `prune` leaves them. No script starts a game from one."""
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -24,6 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent.parent  # agents/
 RUNS, SAVED = HERE / "runs", HERE / "saved_runs"
 FILES = ("game.sav", "game.sav.note", "status.json", "journal.md", "bugs.md", "interview.md", "hints.md", "battles.csv", "stops.log")
+BADGE_SAVE = re.compile(r"badge-([1-8])_played-(\d+)_rom-([0-9a-f]{40})\.sav")  # the Badges in it, its play time in seconds, the ROM's sha1
 SCRATCH = re.compile(r"(smoke|story|check|cloud-demo)\b|.*\.sessions$|.*-lab$")  # the test scripts' runs are made anew each time
 
 
@@ -75,6 +79,54 @@ def saved_game(name: str) -> bool:
     return (SAVED / name / "game.sav").exists() and (said(SAVED / name) or {}).get("type") != "NONE"
 
 
+def put(path: Path, data: bytes) -> None:
+    """A file of a game's badges/ that is there whole or not at all, also when the disk is full. It is written in runs/, which
+    git ignores: what a killed process leaves is never beside the kept saves and never committed. Each process and game
+    has a name of its own there: a launcher saves many games at once, and a person can save one meanwhile."""
+    path.parent.mkdir(exist_ok=True)
+    temporary = RUNS / f".being-written-{path.parent.parent.name}-{os.getpid()}"
+    try:
+        temporary.write_bytes(data)
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def badge_saves(folder: Path) -> list[tuple[int, int, str, str]]:
+    """(Badges in it, play time, the ROM's sha1, file name) of the saves in a game's badges/, the earliest first."""
+    found = [BADGE_SAVE.fullmatch(path.name) for path in (folder / "badges").glob("badge-*")]
+    return sorted((int(name[1]), int(name[2]), name[3], name[0]) for name in found if name)
+
+
+def list_badges(folder: Path) -> None:
+    """badges/list.json: for each Badge of the game the first save that holds it, or null. Made anew from the files' names
+    and status.json, so that it never says more than what is there."""
+    saves, badges = badge_saves(folder), (said(folder) or {}).get("badges")
+    most = max([badges if isinstance(badges, int) else 0, *(save[0] for save in saves)])
+    if not most:
+        return
+    rows = []
+    for badge in range(1, most + 1):
+        held, played, rom, file = next((save for save in saves if save[0] >= badge), (None,) * 4)
+        rows.append({"badge": badge, "save": file, "badges_in_save": held, "played_seconds": played, "rom_sha1": rom})
+    text = ("[\n" + ",\n".join(json.dumps(row) for row in rows) + "\n]\n").encode()
+    path = folder / "badges" / "list.json"
+    if not path.exists() or path.read_bytes() != text:
+        put(path, text)
+
+
+def goes_on(run: Path, kept: Path, old: dict) -> bool:
+    """Whether the run is the saved game played on, where the saved state has no `started`: it was saved by hand during the
+    game's first session, before the launcher wrote that down. A game's notes, reports and battles are only ever added
+    to, so the run's begin with the saved ones. With none saved yet, only a game without a Badge or a beaten trainer passes:
+    nothing in it could be lost."""
+    lines = lambda folder, file, after: (folder / file).read_text(errors="replace").splitlines()[after:] if (folder / file).exists() else []  # noqa: E731
+    books = [(lines(kept, *book), lines(run, *book)) for book in (("journal.md", 0), ("bugs.md", 0), ("hints.md", 0), ("battles.csv", 1))]  # 1: its heading
+    if any(new[:len(first)] != first for first, new in books):
+        return False
+    return any(first for first, _ in books) or not (old.get("badges") or old.get("trainers"))
+
+
 def over_saved(name: str) -> str:
     """Why nothing of runs/NAME is written over the saved game of its name ("": it may be). The same game, no less far:
     `started` is written once, and a game's badges, trainers and used tokens never go down."""
@@ -88,7 +140,9 @@ def over_saved(name: str) -> str:
     old, new = said(kept), said(run)
     if old is None or new is None:
         return f"{'the saved' if old is None else 'its own'} status.json cannot be read"
-    if old and old.get("started") != new.get("started"):
+    if not old:
+        return "the saved game has no state in a status.json: nothing shows that this is the same game"
+    if old.get("started") != new.get("started") and ("started" in old or not goes_on(run, kept, old)):
         return "it is not the saved game: the two did not begin at the same time"
     for key in ("badges", "trainers", "used_tokens"):
         if isinstance(old.get(key), int) and not (isinstance(new.get(key), int) and new[key] >= old[key]):
@@ -117,6 +171,13 @@ def save(name: str) -> str:
     for log in (RUNS / f"{name}.sessions").glob("session-*.json"):
         (to / "sessions").mkdir(exist_ok=True)
         (to / "sessions" / log.name).write_text(slim(log))
+    try:
+        for *_, file in badge_saves(run):
+            if not (to / "badges" / file).exists():
+                put(to / "badges" / file, (run / "badges" / file).read_bytes())
+        list_badges(to)
+    except OSError as error:  # the launcher goes on, and the next save tries again
+        print(f"{name}: not every save of badges/ was copied: {error.strerror}", flush=True)
     return ""
 
 
