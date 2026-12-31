@@ -632,8 +632,8 @@ MtPyre_Summit_Text_HoennTrioTale:
 	.string "fires and vicious storms.\p"
 	.string "It was then that the POKéMON of\n"
 	.string "the sky descended from a storm.\p"
-	.string "The POKéMON, shining a vivid green,\n"
+	.string "The POKéMON of the sky\n"
 	.string "becalmed the two enraged POKéMON.\p"
-	.string "Then, its duty done, the green POKéMON\n"
+	.string "Then, its duty done, the POKéMON\n"
 	.string "flew off into the wild blue yonder…$"
 

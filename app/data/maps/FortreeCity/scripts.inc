@@ -94,7 +94,7 @@ FortreeCity_Movement_KecleonFlee:
 FortreeCity_Text_SawGiganticPokemonInSky:
 	.string "No one believes me, but I saw this\n"
 	.string "gigantic POKéMON in the sky.\p"
-	.string "It seemed to squirm as it flew toward\n"
+	.string "It flew toward\n"
 	.string "ROUTE 131.\p"
 	.string "By the way… Sniff…\n"
 	.string "Um… You, uh…smell singed.\p"
