@@ -3,7 +3,7 @@ id: TLS-247
 team: tools
 owner_team: engineering
 title: Two tests that quote the spending approval follow its new form
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: one follow-up from the build of
 evidence: the build of TLS-216 (Dec 31, its Log; commit 08709b6a on its branch): with the repository's approval in the form the owner decided on Dec 30 (seven script-only kinds, five slots, `no end day`, no paid round), two tests in files outside that ticket's paths fail because they quote the approval as it stood before: `agents/orchestrator/tests/test_locks.py`, `Settings.test_what_the_owner_set_and_what_must_agree` (it expects `sim-share` among the kinds and `2026-12-31T19:00:00Z` as the end) and `agents/orchestrator/tests/test_sim_jobs.py`, `Stored.test_the_yes_is_the_callers_and_is_written_as_given` (it expects the real approval to cover `sim-share` on a cloud machine until its last moment); both failures as printed at that commit are stored in `agents/results/audit-dec30/evidence/tls-247-red-at-08709b6a.txt`; the owner's recorded yes holds TLS-216's list of files still, so the two files cannot join it
 depends_on: -
 paths: agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_sim_jobs.py
-assignee: -
+assignee: coder-203
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_locks test_sim_jobs
 tokens: 0
@@ -52,3 +52,5 @@ setting changes.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-ba.md.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up that changes no rule: the tests' side of TLS-216, whose change the owner decided on Dec 30 (the ledger, O82, O83, O85); approved under the owner's O29
+- 2026-12-31, the orchestrator: assignee set to 'coder-203' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. TLS-216 is built and accepted by its reviewer at 56032ed0; this ticket is built on the audit's tip with TLS-222's and TLS-216's reviewed code on top (integration commit c0679e09), where the two tests are red
