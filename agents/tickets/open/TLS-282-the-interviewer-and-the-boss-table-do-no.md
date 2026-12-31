@@ -3,7 +3,7 @@ id: TLS-282
 team: tools
 owner_team: player-experience
 title: The interviewer and the boss table do not take a team's answer for a player's review
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -47,3 +47,8 @@ is read differently.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. a coder starts in a worktree of its own
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 9be4b7dd2fbbf1f25481e85a25db67a7d9bf2295: interview.py no longer loads bosses.py; the two copies agree with each other and with notes.py's words, stored games read as before, and the new tests fail without the change. One comment claims slightly too much.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look (13:09 UTC) asked for two copies in place of an import, because interview.py is guarded and bosses.py is not. The comment has the reviewer's own words since the merge. It lands together with TLS-263.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
