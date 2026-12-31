@@ -29,7 +29,9 @@ players only when all of this holds:
   that decide what a game costs are all there (REQUIRED), among them until when sessions start (STOP_AT, a moment,
   0 written out for games that run to their end) and how many thousand weighted tokens one game may use
   (GAME_KTOKENS: no further session starts once they are used, so a game can end over it by its last session), and
-  types x tempers x starters is the number of games the job was authorized for.
+  types x tempers x starters is the number of games the job was authorized for;
+- it asks for no more games at once (J) than a kind of job that starts players (PLAY_KINDS) counts emulators, by
+  `dev`'s settings: the queue would start another job beside the games above the count.
 
 A job may also name END_BADGE, 1 to 8: the number of Badges at which its games end. A job that names none plays to the
 Hall of Fame. STOP_AT is a moment, not a Badge. This file checks the form of END_BADGE only: it does not read it in the
@@ -258,18 +260,20 @@ def play_fault(settings, when: datetime.datetime, round_id=None) -> str:
     return ""
 
 
-def spending_on_dev(when: datetime.datetime, round_id=None) -> None:
-    """No, unless `dev` (as fetched just before, by jobs_on_dev) records a spending approval that covers players now,
-    those of the job's round when it names one."""
+def spending_on_dev(when: datetime.datetime, round_id=None) -> dict:
+    """The settings as `dev` has them. No, unless `dev` (as fetched just before, by jobs_on_dev) records a spending
+    approval that covers players now, those of the job's round when it names one."""
     shown = git("show", f"{REF}:{RESOURCES}")
     if shown.returncode:
         raise No(f"`{BRANCH}` has no {RESOURCES}, so no spending approval is recorded")
     try:
-        why = play_fault(conf.loads(shown.stdout, RESOURCES), when, round_id)
+        resources = conf.loads(shown.stdout, RESOURCES)
+        why = play_fault(resources, when, round_id)
     except (ValueError, TypeError, RecursionError, AttributeError, KeyError):
         raise No(f"{RESOURCES} on `{BRANCH}` cannot be read, so no spending approval is recorded") from None
     if why:
         raise No(f"on `{BRANCH}`, {why}")
+    return resources
 
 
 def jobs_on_dev() -> list[dict]:
@@ -319,8 +323,9 @@ def until_fault(yes: dict, required: bool) -> str:
     return ""
 
 
-def settings_of(job: dict, today: str) -> dict:
-    """The job's settings, or No with the first thing that is not as it must be."""
+def settings_of(job: dict, today: str, resources=None) -> dict:
+    """The job's settings, or No with the first thing that is not as it must be. `resources`: the settings of
+    RESOURCES, whose emulator counts hold J; where they name no count, RULES alone does."""
     text = lambda key: job.get(key) if isinstance(job.get(key), str) else ""  # noqa: E731
     if job.get("kind") != "play":
         raise No("it is not a play job")
@@ -359,6 +364,12 @@ def settings_of(job: dict, today: str) -> dict:
         raise No(f"it leaves open what decides the cost of its games: {' '.join(missing)}")
     if type(job.get("games")) is not int or job["games"] != games(settings):
         raise No(f"it was authorized for {job.get('games')!r} games, and its settings start {games(settings)}")
+    kinds = resources.get("job_kinds") if isinstance(resources, dict) else None
+    for name in PLAY_KINDS:  # the play line may be either kind, so each count holds
+        kind = kinds.get(name) if isinstance(kinds, dict) else None
+        counted = kind.get("emulators") if isinstance(kind, dict) else None
+        if type(counted) is int and int(settings["J"]) > counted:
+            raise No(f"its J asks for {settings['J']} games at once, and a {name} job counts {counted} emulators (job_kinds in {RESOURCES})")
     return settings
 
 
@@ -387,10 +398,10 @@ def authorized(job_id: str, when: datetime.datetime) -> dict:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", job_id):
         raise No("a job's name is letters, digits, '.', '_' and '-'")
     found = [job for job in jobs_on_dev() if job.get("id") == job_id]
-    spending_on_dev(when, found[0].get("round") if len(found) == 1 else None)
+    resources = spending_on_dev(when, found[0].get("round") if len(found) == 1 else None)
     if len(found) != 1:
         raise No(f"`{BRANCH}` has {len(found)} jobs of that name in {FILE}")
-    settings = settings_of(found[0], when.strftime("%Y-%m-%d"))
+    settings = settings_of(found[0], when.strftime("%Y-%m-%d"), resources)
     this_checkout(found[0])
     return settings
 
@@ -417,8 +428,7 @@ if __name__ == "__main__":
             print(f"no job that names no round could start: {why}")
         for job in listed:
             try:
-                spending_on_dev(now, job.get("round"))
-                settings_of(job, today)
+                settings_of(job, today, spending_on_dev(now, job.get("round")))
                 this_checkout(job)
                 state = "could start here"
             except No as why:

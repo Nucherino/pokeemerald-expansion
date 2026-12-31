@@ -156,7 +156,7 @@ job_kinds:
         rest: "( TYPES=[A-Z]+)?"
   targeted-play:
     priority: targeted-play
-    emulators: 3
+    emulators: 4
     cores: 4
     groups: [players]
     minutes: 120
@@ -181,7 +181,7 @@ job_kinds:
         rest: " -j [1-4] --out agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv --summary agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/[a-z0-9_-]+[.]csv( (--mode (played|controlled)|--(delta|offsets)( -?[0-9]+)+|--lever( [a-z_]+=[A-Za-z0-9_.-]+)+|--profile [a-z0-9_]+|(--seed|-n|--rerun|--fights|--weak) [0-9]+|--bosses( [A-Z0-9_]+)+|--types( [A-Z]+)+|--advice( [a-z0-9_]+)+|--teams (real|sampled)|--skill [a-z]+|--after-loss|--healed|--replay|--(levels|shapes) agents/(results|sim)/[A-Za-z0-9_/-]+[.]csv|--config agents/results/[A-Za-z0-9_/-]+[.]json))*"
   fleet-share:
     priority: full-fleet
-    emulators: 3                  # three games at once on one machine
+    emulators: 4                  # up to four games at once on one machine (J)
     cores: 4
     groups: [players]
     minutes: 300

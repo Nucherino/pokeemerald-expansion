@@ -565,10 +565,29 @@ class Refused(unittest.TestCase):
                               ("story-check", [*story, "-j", "3", "--bosses", "FLANNERY_1", "FIRE", "WATER"]),
                               ("sim-share", [*sim, "-j", "4", *results("ok-20-sim-share"), "-n", "20", "--offsets", "0", "-1", "--types", "FIRE", "--levels", "agents/results/levels.csv",
                                              "--config", "agents/results/sim_bal034.json"]),
-                              ("script-check", [*tests, "agents/sim/tests"]), ("fleet-share", ["agents/players/fleet.sh", "play", "JOB=r6-fire"])):
+                              ("script-check", [*tests, "agents/sim/tests"]), ("fleet-share", ["agents/players/fleet.sh", "play", "JOB=ok-3-fleet-share"])):
             with self.subTest(allowed=command):
                 self.assertEqual(self.queue.refusal(job(f"ok-{len(command)}-{kind}", kind, command=command)), "")
         self.refused("its command does not start as a fleet-share may: agents/players/fleet.sh play", job("x", "fleet-share", command=["agents/players/batch.sh"]))
+
+    def test_a_players_entry_starts_only_the_job_of_its_own_name(self) -> None:
+        line = ["agents/players/fleet.sh", "play"]
+        for kind in job_auth.PLAY_KINDS:
+            with self.subTest(kind=kind):
+                self.refused("JOB=other: a queue entry starts only the job of its own name", job("p2", kind, command=[*line, "JOB=other"]))
+                self.assertEqual(self.queue.refusal(job("p2", kind, command=[*line, "JOB=p2"])), "")
+
+    def test_a_yes_copied_to_another_players_entry_is_held(self) -> None:
+        """Two entries can no longer share a play line, so the digest of a yes, which names the line, tells them apart."""
+        first = as_added(job("p1", "targeted-play", "here"))
+        shared = {**first, "id": "p2", "key": "p2"}  # p1's line, yes and digest under another id: once handed out
+        (order,) = scheduler.Queue({"jobs": [shared]}, approved()).plan(NOW)
+        self.assertIn("JOB=p1: a queue entry starts only the job of its own name", order)
+        second = job("p2", "targeted-play", "here", repeat_on_purpose=True, owner_yes=dict(first["owner_yes"]))
+        self.refused("its owner_yes holds a digest that is not this job's", second)
+        written = {**as_added(job("p2", "targeted-play", "here")), "owner_yes": first["owner_yes"]}
+        (order,) = scheduler.Queue({"jobs": [written]}, approved()).plan(NOW)
+        self.assertIn("the owner's yes was given for another job than this entry now is", order)
 
     def test_a_simulator_job_writes_into_its_own_folder_and_nowhere_else(self) -> None:
         """What got past the second version: --summary agents/sim/real_teams.py, and a result written over another job's or another round's."""
@@ -1767,6 +1786,26 @@ class Authorize(unittest.TestCase):
         self.assertEqual(job_auth.settings_of(written, "2027-01-06")["TYPES"], "FIRE WATER")  # the check fleet.sh asks reads it as a job that may start
         with self.assertRaisesRegex(scheduler.No, "already has a job r6-fire-water"):
             self.authorize(approved())
+
+    def test_no_more_games_at_once_than_the_players_kinds_count(self) -> None:
+        most = [number for number in range(1, 10) if re.fullmatch(job_auth.RULES["J"], str(number))][-1]
+        self.assertEqual([REAL["job_kinds"][kind]["emulators"] for kind in job_auth.PLAY_KINDS], [most] * 2)  # one number
+        four = [pair if pair != "J=3" else "J=4" for pair in self.SETTINGS]
+        for kind in job_auth.PLAY_KINDS:
+            with self.subTest(kind=kind):
+                fewer = approved()
+                fewer["job_kinds"][kind]["emulators"] = 3
+                with self.assertRaisesRegex(scheduler.No, f"its J asks for 4 games at once, and a {kind} job counts 3 emulators"):
+                    self.authorize(fewer, four)
+        self.assertEqual(self.file.read_text(), '{"jobs": []}\n')
+        self.assertEqual(self.authorize(approved(), four)["settings"]["J"], "4")
+        # the play line itself, with `dev`'s settings, its list and this checkout stood in for
+        (written,) = json.loads(self.file.read_text())["jobs"]
+        shown = subprocess.CompletedProcess([], 0, stdout="made up")
+        with mock.patch.object(job_auth, "jobs_on_dev", return_value=[written]), mock.patch.object(job_auth, "this_checkout"), \
+                mock.patch.object(job_auth, "git", return_value=shown), mock.patch.object(job_auth.conf, "loads", return_value=fewer):
+            with self.assertRaisesRegex(job_auth.No, "its J asks for 4 games at once"):
+                job_auth.authorized("r6-fire-water", job_auth.moment_of(NOW))
 
     def test_what_the_play_line_would_refuse_is_not_written(self) -> None:
         for why, changed, pairs in (("a yes is good for 7", {"expires": "2027-02-01"}, None), ("its MODEL is not a value", {}, self.SETTINGS[:2] + ["MODEL=--x"] + self.SETTINGS[3:]),

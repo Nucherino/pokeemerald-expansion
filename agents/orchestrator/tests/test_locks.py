@@ -7,6 +7,7 @@ import errno
 import io
 import json
 import os
+import re
 import shutil
 import signal
 import subprocess
@@ -329,7 +330,15 @@ class Waiting(Machine):
         """A stand-in emulator in a session of its own, as a player's is."""
         return self.process(str(self.one / "agents/runs/x/game.gba"), name="mgba-qt", session=True, mark=mark).pid
 
+    def players_count_three(self) -> None:
+        """A players' job counted with three, whatever the real settings say, so that a fourth emulator has room beside it."""
+        file = self.one / "agents/config/resources.yaml"
+        text, found = re.subn(r"(    priority: targeted-play\n    emulators: )[0-9]+\n", r"\g<1>3\n", file.read_text())
+        self.assertEqual(found, 1)
+        file.write_text(text)
+
     def test_an_emulator_that_carries_the_mark_of_a_holder_is_counted_once(self) -> None:
+        self.players_count_three()
         self.take("play-x", "targeted-play", self.one)  # counted with three emulators
         own = [self.emulator("play-x") for _ in range(3)]
         self.take("sheets", "picture-sheets", self.two)  # the fourth fits
@@ -347,6 +356,7 @@ class Waiting(Machine):
         self.assertEqual(len(own), 3)
 
     def test_a_job_accounts_for_no_more_emulators_than_its_number(self) -> None:
+        self.players_count_three()
         inside = self.emulator()  # it stands for one in the session of the job's command
         self.take("play-x", "targeted-play", self.one, session=inside)  # counted with three emulators
         for _ in range(2):
@@ -361,6 +371,7 @@ class Waiting(Machine):
         self.assertIn("1 jobs hold locks; 4 of 4 emulators in use", said[-1])
 
     def test_an_emulator_older_than_the_holder_is_not_one_of_its_number(self) -> None:
+        self.players_count_three()
         self.emulator("play-x")  # left by an earlier try of the same id
         time.sleep(0.05)  # /proc counts starts in ticks: the holder starts in a later one
         self.take("play-x", "targeted-play", self.one)

@@ -923,7 +923,10 @@ plans. The file starts nothing.
     with. A simulator job names its two result files, in its own folder of its round
     (`agents/results/rounds/ROUND/jobs/ID/`) and nowhere else ("Balance" has the script that writes such jobs);
     what it reads (levels, shapes, an earlier run's options) is a CSV or JSON file under `agents/results` or
-    `agents/sim`;
+    `agents/sim`. A players job's `JOB=` is its entry's own id (a second entry for the same games needs an
+    authorized job of that name), and the players' kinds count four emulators, the most `J` can ask for, so
+    no job with an emulator starts beside one, and a players' job starts only when no emulator is in use
+    (`job_auth.py` refuses a `J` above either kind's count);
   - a simulator job may name earlier result files to build on, `builds_on`: a list of pairs, each a file and its
     sha1 (of the file as stored, packed or not). They are `.csv` or `.csv.gz` files under its own round's folder,
     not in the job's own, each named once, and such a job has a round and a `--out`;

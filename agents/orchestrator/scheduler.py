@@ -74,7 +74,8 @@ what the script cannot see is a hand that sets a running job's state to done or 
   command's pattern as a whole: a goal, an option or a path the pattern does not name is refused. What the pattern
   does name is allowed, so a pattern is as safe as it is narrow. A simulator job writes its two result files into
   its own folder of its round (agents/results/rounds/ROUND/jobs/ID/) and nowhere else, and reads levels, shapes
-  and an earlier run's options only from CSV and JSON files under agents/results and agents/sim;
+  and an earlier run's options only from CSV and JSON files under agents/results and agents/sim. A players job's
+  `JOB=` is its entry's own id;
 - a top-up names the earlier result files it builds on: `builds_on`, a list of pairs, each a file and its sha1 (of the
   file as it is stored, packed or not). Only a simulator job has it, and only .csv and .csv.gz files under its own
   round's folder, outside the job's own, each named once. run_job.py checks the files themselves and puts their rows
@@ -396,6 +397,9 @@ class Queue:
         rest = "".join(f" {word}" for word in command[len(starts[0]["start"]):])
         if not re.fullmatch(starts[0]["rest"], rest):
             return f"after `{' '.join(starts[0]['start'])}` its command may only go on as /{starts[0]['rest'][:80]}/, and it goes on:{rest[:80] or ' with nothing'}"
+        # the play line's JOB= names an authorized job with its own games and yes: another entry's is not this one's to start
+        if other := next((word for word in command if word.startswith("JOB=") and word != f"JOB={job.get('id')}"), ""):
+            return f"{other}: a queue entry starts only the job of its own name (JOB={job.get('id')})"
         own = f"{ROUNDS}/{job.get('round')}/jobs/{job.get('id')}/"
         for option, word in zip(command, command[1:]):
             if option in WRITES and not (isinstance(job.get("round"), str) and word.startswith(own) and "/" not in word[len(own):]):
@@ -860,7 +864,7 @@ def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pai
         raise No("a job has an id of small letters, digits, dots and dashes")
     try:
         job["games"] = job_auth.games(values)
-        job_auth.settings_of(job, today)
+        job_auth.settings_of(job, today, settings)
     except job_auth.No as why:
         raise No(str(why)) from None
     except KeyError as missing:

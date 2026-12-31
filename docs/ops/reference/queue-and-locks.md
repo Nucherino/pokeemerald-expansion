@@ -15,9 +15,9 @@ As of 2026-12-30.
 | `play-checks` | `blocking-test` | 2 | 2 | `play-checks` | 20 | 1 | no | - | `any` | - | `uv run tests/play/check_play.py`; `uv run tests/play/check_server.py` |
 | `smoke` | `ticket-test` | 4 | 4 | `smoke` | 10 | 1 | no | - | `any` | - | `uv run tests/play/smoke.py` |
 | `fleet-check` | `blocking-test` | 4 | 4 | `story`, `sim` | 60 | 1 | no | - | `on dev` | - | `agents/players/fleet.sh check` |
-| `targeted-play` | `targeted-play` | 3 | 4 | `players` | 120 | 0 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `on dev` | - | `agents/players/fleet.sh play` |
+| `targeted-play` | `targeted-play` | 4 | 4 | `players` | 120 | 0 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `on dev` | - | `agents/players/fleet.sh play` |
 | `sim-share` | `balance-experiment` | 4 | 4 | `sim` | 120 | 0 | no | - | `on dev` | - | `uv run agents/sim/sim.py` |
-| `fleet-share` | `full-fleet` | 3 | 4 | `players` | 300 | 0 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `on dev` | - | `agents/players/fleet.sh play` |
+| `fleet-share` | `full-fleet` | 4 | 4 | `players` | 300 | 0 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `on dev` | - | `agents/players/fleet.sh play` |
 | `picture-sheets` | `picture-inspection` | 1 | 1 | `pictures` | 30 | 1 | no | - | `on dev` | - | `uv run tests/play/screens.py`; `uv run tests/play/anim_sheet.py` |
 | `research` | `research` | 0 | 1 | - | 60 | 0 | yes | - | `on dev` | - | - |
 | `build` | `blocking-test` | 0 | 4 | `story`, `sim`, `smoke`, `play-checks`, `players`, `pictures`, `unit-tests` | 30 | 1 | no | - | `any` | - | `make -j4` |
