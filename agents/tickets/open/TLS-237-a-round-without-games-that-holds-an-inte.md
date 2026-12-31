@@ -3,7 +3,7 @@ id: TLS-237
 team: tools
 owner_team: engineering
 title: A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the review of TLS-235 (Dec 30, its Log): `agents/orchestrator/aggregat
 depends_on: -
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py, docs/WORKFLOWS.md
 assignee: coder-205
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_aggregate
 tokens: 0
 ---
@@ -58,3 +58,7 @@ guide gives) and names the row otherwise. Tests in `test_aggregate.py` for both,
 - 2026-12-31, doc-keeper-197: Fix pass of TLS-237: the commands document now names every prefix taken off a caretaker's `machine` (`refs/`, `heads/` or `remotes/`, and `origin/`), as the script has them (a0ffc3f1); checks passed.
 - 2026-12-31, code-reviewer: verdict accept for commit a0ffc3f1044710afaafd0d9a7d43a22cd6fef329: Second look at TLS-237 at a0ffc3f1: accept. The prefixes sentence now matches the script (all 12 combinations taken, others refused); no other sentence broke; docs checks clean, test_aggregate 69 OK, only docs/WORKFLOWS.md changed.
 - 2026-12-31, orchestrator: The four lines above are the agents' own: a writer wrote the three sentences of the commands document on the branch with the code (it narrowed the builder's proposals to the code: which rows are left out, which words a row's `machine` takes, what a refused row does to the sums), a reviewer that wrote none of it said `fix` (the script takes off more prefixes than the sentence named), another writer put that right, and a second look accepted at a0ffc3f1, the commit that holds the code as reviewed at 12c5a63a and the document (four agents, 312,044 tokens by the workflow's own count). One note of the writer's for a later ticket: where two branches of a round end in the same slot number, a row that names the bare number is counted under a machine of that number, with the gap for a machine the round's files do not name. Merged as ONE commit, code and document together.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit e69ab944 (code and document); its tests run on the merged state
+- 2026-12-31, orchestrator: Merged as ONE commit e69ab944eac9ee9276861e35a78257a1a3bda990 (Dec 31, 02:06 UTC): the script, its tests and the commands document are the blobs the second look accepted at a0ffc3f1. Tests on the merged state, run by the orchestrator in the main checkout (02:06:58 to 02:07:01 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_aggregate`: Ran 69 tests in 3.061s, OK; `aggregate.py ROUND --check` on the five stored rounds: exit codes 0, 0, 2, 2, 1 (audit-dec30-sim, audit-dec30-sim-pool, landing-dec30-2, landing-dec30-4, r4), as before the change. Reference pages 0 differ, documents 0 missing, settings five lines 0 faults, tickets 0 faults, evidence 0 changed or missing.
+- 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the three files are the blobs accepted at a0ffc3f1; QA follows in the next batch
