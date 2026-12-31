@@ -3,7 +3,7 @@ id: TLS-261
 team: tools
 owner_team: player-experience
 title: The interviewer asks each team's topic in turn, and about looks only what the player was shown
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -114,3 +114,5 @@ emulator. No reply's text and no picture changes.
 - 2026-12-31, orchestrator: The two lines above are the agents' own: the fixer of the orchestrator's five points (coder-224, who built none of the branch) and a code-reviewer's look at the whole branch. What the ticket's text says about a tie (the earlier row) is replaced by the decision recorded above: a tie starts at the run's own start row. The reviewer asked a made-up run sixteen times for each of the eight start rows, with and without a fight and pictures: every topic that can be asked came up once before any repeated. Left for a follow-up, as both say: an answer that leaves a run out, gives it an empty question or holds no JSON counts no miss, so that run is asked the same topic at the next round. Owed by the orchestrator on the merged state: the whole `tests/play/check_play.py` and `check_server.py`; the rest of the play checks run with all 19 at the landing's candidate. The second party's word for the guard over paid work is QA's at the landing.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: implementing to testing. Merged as one commit (f7e22ac88c4e0494d9f88d2700fec418915a5db6: the three commits of branch t/TLS-261, its four files as at the tip 21394f39) after the reviewer's accept of the whole branch.
+- 2026-12-31, orchestrator: The merged state f7e22ac8 (the three branch commits as one), run by the orchestrator in the main checkout on Dec 31, 04:38:55 to 04:51:07 UTC, with no other emulator on the machine (locks.py status before: 0 jobs, 0 of 4 emulators): `python3 tests/tools_check.py`: Ran 202 tests, OK (skipped=3), exit 0; `python3 -m unittest test_team_digest test_digest` in agents/orchestrator/tests: Ran 23 tests, OK, none skipped (the pairing test of the team digest's table with the interviewer's table runs now that both are merged); `uv run tests/play/check_play.py`, whole, real emulators: 31 ok lines, exit 0 (its last part: a run ended at its job's Badge is asked about the part it played); `uv run tests/play/check_server.py`: all checks passed, exit 0; `check_config.py`: five lines, each 0 faults (208 scripts); `tests/evidence_check.py`: 0 changed or missing; `git status --short` afterwards: no tracked file changed. Not run here: a real interviewer (it runs only inside a paid play test), so whether the small model keeps to the openers is first seen in the next play test's log of skipped questions.
+- 2026-12-31, orchestrator: testing to review. merged as f7e22ac8 and checked on the merged state; QA reads it with the batch
