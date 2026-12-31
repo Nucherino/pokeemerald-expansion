@@ -15,10 +15,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** 2026-12-31 | coder |  |
 
-## Approved (28)
+## Approved (29)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [BUG-021](open/BUG-021-a-legendary-is-lost-for-good-when-the-wi.md) | bugs | engineering | A legendary is lost for good when the wild Pokémon leaves the fight by itself | high | 3 | small |  |  |  |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [TLS-160](open/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 |  |  |
@@ -48,11 +49,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (41)
+## Proposed (40)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [BUG-021](open/BUG-021-a-legendary-is-lost-for-good-when-the-wi.md) | bugs | engineering | A legendary is lost for good when the wild Pokémon leaves the fight by itself | high | 3 | small |  |  |  |
 | [TXT-034](open/TXT-034-for-17-types-the-game-still-speaks-of-a.md) | text | player-experience | For 17 types the game still speaks of a green Pokémon in the sky | high | 3 | small |  |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** |  |  |
 | [TLS-289](open/TLS-289-a-change-to-the-trainers-the-species-or.md) | tools | engineering | A change to the trainers, the species or the maps runs the tests that read them | high | 1 | small | **yes** |  |  |

@@ -3,7 +3,7 @@ id: BUG-021
 team: bugs
 owner_team: engineering
 title: A legendary is lost for good when the wild Pokémon leaves the fight by itself
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: no
@@ -45,3 +45,4 @@ version starts as a new game (the first opening question of the next session), n
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-j.md.
+- 2026-12-31, orchestrator: proposed to approved. a fault of the game, which CLAUDE.md lets the orchestrator put right without asking; the next session builds it first
