@@ -3,7 +3,7 @@ id: DOC-037
 team: docs
 owner_team: documentation
 title: Two sentences of the commands document say more than the scripts do
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of batch K (three QA agents at `38e95653`, Dec 30), its notes on TL
 depends_on: -
 paths: docs/WORKFLOWS.md, tests/README.md, agents/tickets/README.md, agents/teams/README.md, agents/teams/docs.md, agents/orchestrator/WORKER.md, agents/orchestrator/CHECKER.md, agents/players/fleet_machine.md, docs/ops/how-to/14-escalate-owner-gated-work.md
 assignee: doc-keeper-207
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -80,3 +80,7 @@ it; read `head_of()` and where the YAML reader is called). No other sentence cha
 - 2026-12-31, doc-keeper-221: Fix pass of DOC-037: CHECKER.md's last paragraph no longer says the second landing's reports never arrived: they had not when the branches were read, and five arrived seven hours late on the owner's approval (c05dcf0c). Checks pass.
 - 2026-12-31, code-reviewer: verdict accept for commit c05dcf0c29bd497e9fd53337673517d6aa93c7a0: Second look at DOC-037 at c05dcf0c: accept. CHECKER.md's sentence on the late reports matches ledger section 10 (19:26) and the other pages; checks pass. Note: CHECKER.md line 18 (116) and WORKER.md line 8 (138) exceed 115 characters.
 - 2026-12-31, orchestrator: The four lines above are the agents' own: the last pass on the branch that holds both lanes (writer doc-keeper-220, a reviewer that wrote none of it, fixer doc-keeper-221, the reviewer's second look). That reviewer's verdict stands for the whole ticket at c05dcf0c: it compared the lanes' files with the tips their second looks accepted (the same), read the two lanes against each other and found one contradiction, in agents/orchestrator/CHECKER.md's last paragraph, which the fixer put right. A fault of my notes for this pass: they named 68370714b7 as the commit the audit began at; that is the evidence check's base of Dec 29, and the audit began at d5928b57 (ledger, section 1). The writer and both looks used d5928b57. Two prose lines are over the 115 characters my notes set (CHECKER.md line 18, WORKER.md line 8): layout only, left as accepted. Merged next as one commit.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit, 3085bc8c: the eight files are the same as at c05dcf0c, the commit the combined look accepted
+- 2026-12-31, orchestrator: Tests on the merged state (3085bc8c, the orchestrator's machine, Dec 31, 03:12 UTC, beside other agents' work): python3 tests/docs_check.py: 85 documents checked, 0 missing paths, 0 stale commands; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; agents/orchestrator/check_config.py: five lines, each 0 faults; the ticket tool's check: 456 tickets, 0 faults; the two sets (the audit's sets_check.py): 12 and 33 pages, each 0 not reached, 0 links to missing files, 0 links into the other set, 0 lines that name the other set; tests/evidence_check.py: 0 changed or missing. git diff --stat c05dcf0c 3085bc8c over the ticket's nine paths: empty.
+- 2026-12-31, orchestrator: testing to review. the checks pass on the merged state; QA reads it in the next batch
