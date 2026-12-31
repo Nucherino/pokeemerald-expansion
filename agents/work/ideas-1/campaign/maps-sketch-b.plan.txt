@@ -1,0 +1,13 @@
+# mark: number | road, opt or end | map folders (first of each place) | label | what does not fit
+title: B: one Hoenn, two arcs
+sub: Arc 1 kept; 7 chapters in arc 2. S1 to S3 in any order.
+mark: 4b | road | MirageTower_1F | Mirage Tower (after Badge 4) | 2F needs the Mach Bike
+mark: 0 | road | SootopolisCity, LilycoveCity | The calm: Sootopolis flooded, Lilycove takes them in
+mark: S1 | road | FallarborTown, DesertUnderpass, DesertRuins | Magma seal: Fallarbor, Desert Underpass, Desert Ruins | Underpass shut to Badge 8; no way from it to the ruins
+mark: S2 | road | DewfordTown, AbandonedShip_Deck, IslandCave | Aqua seal: Dewford, Abandoned Ship, Island Cave | ruin doors need Dig (Badge 8) or a new script
+mark: S3 | road | FortreeCity, ScorchedSlab, AncientTomb | Wally's seal: Fortree, Scorched Slab, Ancient Tomb | ruin doors need Dig (Badge 8) or a new script
+mark: 4 | road | AquaHideout_UnusedRubyMap1 | Machine rooms: 3 unused Aqua Hideout rooms | no door in; 30 warp pads lead nowhere yet
+mark: 5 | road | TerraCave_End, ShoalCave_LowTideIceRoom, MarineCave_End | Storm caves: Terra Cave, Shoal ice room, Marine Cave | ice room does not lead to Marine Cave; low tide only
+mark: 6 | road | MtPyre_6F, CaveOfOrigin_UnusedRubySapphireMap1 | Deep seal: Mt. Pyre, unused Cave of Origin rooms | no door into the rooms
+mark: B8 | road | SootopolisCity_Gym_1F | Juan reopens his Gym (Badge 8)
+mark: L | end | EverGrandeCity | League, aces 92 to 96

@@ -1,0 +1,197 @@
+// Direction B, chapter 0: SootopolisCity, lower ring flooded (a rough crop of x 4 to 56, y 24 to 55).
+// Changed: 337 squares of lawn and trees to the city set's water 633. Shore edges are not redrawn. No door is on any of them.
+tilesets: General Sootopolis
+size: 53 32
+border: copy SootopolisCity
+legend:
+a = 729 0,3
+b = 730 1,0
+c = 596 1,0
+d = 601 1,0
+e = 526 1,0
+f = 602 1,0
+g = 578 1,0
+h = 723 1,0
+i = 737 1,0
+j = 738 1,0
+k = 580 0,3
+l = 581 0,3
+m = 717 1,0
+n = 116 1,0
+o = 121 1,0
+p = 125 1,0
+q = 195 0,1
+r = 177 0,1
+s = 196 0,1
+t = 115 1,0
+u = 726 1,0
+v = 724 1,0
+w = 728 1,0
+x = 606 1,0
+y = 533 1,0
+z = 534 1,0
+A = 535 1,0
+B = 113 0,3
+C = 192 0,1
+D = 633 0,1
+E = 186 0,1
+F = 123 1,0
+G = 137 1,0
+H = 755 1,0
+I = 541 1,0
+J = 542 1,0
+K = 543 1,0
+L = 517 1,0
+M = 518 1,0
+N = 519 1,0
+O = 736 1,0
+P = 619 1,3
+Q = 620 1,3
+R = 621 1,3
+S = 117 1,0
+T = 194 0,1
+U = 525 1,0
+V = 527 1,0
+W = 48 1,0
+X = 49 1,0
+Y = 50 1,0
+Z = 51 1,0
+0 = 184 0,1
+1 = 605 1,0
+2 = 577 1,0
+3 = 56 1,0
+4 = 57 1,0
+5 = 58 1,0
+6 = 59 1,0
+7 = 642 0,1
+8 = 643 0,1
+9 = 644 0,1
+À = 635 1,0
+Á = 636 1,0
+Â = 637 1,0
+Ã = 638 1,0
+Ä = 639 1,0
+Å = 65 1,0
+Æ = 66 1,0
+Ç = 631 1,0
+È = 203 0,1
+É = 650 1,0
+Ê = 651 1,0
+Ë = 652 1,0
+Ì = 204 0,1
+Í = 80 1,0
+Î = 81 1,0
+Ï = 82 1,0
+Ð = 83 1,0
+Ñ = 440 1,0
+Ò = 441 1,0
+Ó = 442 1,0
+Ô = 435 1,0
+Õ = 443 1,0
+Ö = 444 1,0
+× = 88 1,0
+Ø = 89 1,0
+Ù = 90 1,0
+Ú = 91 1,0
+Û = 765 1,0
+Ü = 448 1,0
+Ý = 449 1,0
+Þ = 450 1,0
+ß = 453 1,0
+à = 451 1,0
+á = 452 1,0
+â = 97 1,0
+ã = 98 1,0
+ä = 630 1,0
+å = 587 1,0
+æ = 588 1,0
+ç = 589 1,0
+è = 211 0,3
+é = 456 0,3
+ê = 457 0,3
+ë = 458 1,0
+ì = 461 1,0
+í = 459 1,0
+î = 460 0,3
+ï = 212 0,3
+ð = 1 0,3
+ñ = 304 0,3
+ò = 517 0,3
+ó = 518 0,3
+ô = 519 0,3
+õ = 569 1,0
+ö = 305 1,0
+÷ = 576 1,0
+ø = 582 1,0
+ù = 513 0,3
+ú = 514 0,3
+û = 515 0,3
+ü = 734 1,0
+ý = 735 1,0
+þ = 763 1,0
+ÿ = 590 1,0
+Ā = 521 1,0
+ā = 522 1,0
+Ă = 523 1,0
+ă = 529 1,0
+Ą = 530 1,0
+ą = 531 1,0
+Ć = 537 1,0
+ć = 538 1,0
+Ĉ = 539 1,0
+ĉ = 598 1,0
+Ċ = 729 1,0
+ċ = 749 1,0
+Č = 732 1,0
+č = 722 1,0
+Ď = 748 1,0
+ď = 747 1,0
+Đ = 731 1,0
+đ = 721 1,0
+Ē = 608 1,0
+ē = 617 1,0
+Ĕ = 720 1,0
+ĕ = 645 0,1
+Ė = 646 0,1
+ė = 647 0,1
+Ę = 653 0,1
+ę = 654 0,1
+Ě = 655 0,1
+ě = 114 1,0
+Ĝ = 160 1,1
+ĝ = 113 1,0
+Ğ = 154 1,0
+ğ = 152 1,0
+rows:
+aabcdefgaahijhijhklmnopqrrrrrrrrstuivwxaaaayzAwaaaawa
+aabxyzAaaabhijaabBBnpqrCDDDDDDDDEFoGHwxaaaaIJKwaLMNOv
+aabxIJKaaabbPQQRbBBSqCDDDDDDDDDDTrstHwxaaaaaaaOvUeVaw
+aabxaaaaaabbWXYZbBBS0DDDDDDDDDDDDDEtHw122gaaaaawyzAaO
+ghj12222ghjb3456bBBS0DDD788889DDDDEtHOÀÁÂÃvaaaawIJKaa
+ijhiiiiiijhjÄÅÆÇbBBS0DDÈÉÊÊÊÊËÌDDDEtHcÍÎÏÐwaaaaOikvaa
+hijaaahiiijaaaaabBBS0DDEÑÒÓÔÕÖ0DDDEtHx×ØÙÚwaaaaaaawaa
+baaaaabaaaaaaaahÛBBS0DDEÜÝÞßàá0DDDEtHxÄâãäOiklvaaaOii
+bhiåæçjaaaaahklÛBBBS0DÈèéêëìíîïÌDDEtHxaaaaaaaaOiivaaa
+jbcdefgaaaahÛBBBBBBS0DEððððððñð0DDEtHxaaaaaaaaòóôOõiv
+abxyzAaaaahÛDDDDDDDD0DEððððððöð0DDEDH1gaa÷2øaaUeVùúûw
+hjxIJKaaaabDDüýklDDDCDEðððððððð0DDEDþiiklivÿaayzAĀāĂw
+baxaaaaaaabDDDDDDDDDDDEðððððððð0DDEDDDDklDHÿaaIJKăĄąw
+ja1gaaaahiÛDDDDDDDDDDDTrrrrrrrrCDDTDDDDDDDHÿaaaaaĆćĈw
+hiiiiiiiÛDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDHĉ÷222222gO
+ÛDDDüýüýDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDþiiiiiiivĊĊ
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDHĊĊ
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDüýDþvĊ
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDHĊ
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDþv
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDH
+ċDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDH
+ČċDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDH
+čČĎĎĎċDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDďĎĐ
+ČđđčĊČĎċDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDĒēDDDDHĊĔ
+ĊĊĊČđčĊbDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDďĎĐĔw
+ĊĊĊĊĊbĊČĎċDDDDDDDDDDDDDDDDDDDDDDDDDDDDēēēēēēDďĎĎĐĊĊww
+đčĊĊĊČđđčČċDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDHĊĊĊĔđĐw
+ĊbĊĊĊĊĊĊbĊbDDDDDDDDDDDĕĖĖĖėDDDDDDDēēēēDDDDďĎĎĐĊĊĊwĊĊw
+ĊČđčĊĊĊĊČčbDDDDDDDDDĕĖĘęęęĚĖėDDDDDDDDDDDDďĐĔđđđđđĐĔđĐ
+ĊĊĊbĊĊĊĊĊbbě0DDDDDDĕĘęęęęęęęĚėDDDĜĝĝĝĝĝďĎĐĊwĊĊĊĊĔđĐĊĊ
+ĊĊĊČđčĊĊĊbbēēēēĞDDĕĘęęęęęęęęęĚėğēēĝĝďĎĎĐĊĊĊwĔđđđĐĊĊĊĊ

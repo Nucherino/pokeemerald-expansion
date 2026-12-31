@@ -1,0 +1,119 @@
+// Direction C, chapter 6: SlateportCity, the market under water (a rough crop of x 0 to 19, y 29 to 57).
+// Changed: 95 squares of market paving to shared water 368. Stalls and crates keep their dry tiles: no half-sunk stall exists.
+tilesets: General Slateport
+size: 20 29
+border: copy SlateportCity
+legend:
+a = 402 0,1
+b = 322 1,0
+c = 1 0,3
+d = 528 0,3
+e = 529 0,3
+f = 530 0,3
+g = 571 0,3
+h = 624 0,3
+i = 534 0,3
+j = 626 0,3
+k = 4 0,3
+l = 632 0,3
+m = 542 0,3
+n = 634 0,3
+o = 329 1,0
+p = 611 1,0
+q = 646 0,3
+r = 645 0,3
+s = 647 0,3
+t = 612 1,0
+u = 314 1,0
+v = 827 0,0
+w = 521 0,3
+x = 814 1,0
+y = 562 0,3
+z = 368 0,1
+A = 563 0,3
+B = 830 1,0
+C = 822 1,0
+D = 524 1,0
+E = 815 1,0
+F = 540 1,0
+G = 831 1,0
+H = 823 1,0
+I = 555 1,0
+J = 539 1,0
+K = 531 1,0
+L = 523 1,0
+M = 870 1,0
+N = 836 1,0
+O = 631 0,3
+P = 517 0,3
+Q = 525 0,3
+R = 526 0,3
+S = 527 0,3
+T = 551 0,3
+U = 549 0,3
+V = 519 0,3
+W = 530 0,0
+X = 565 0,3
+Y = 760 0,3
+Z = 761 0,3
+0 = 762 0,3
+1 = 559 0,3
+2 = 557 0,3
+3 = 567 0,3
+4 = 573 1,0
+5 = 620 1,0
+6 = 619 1,0
+7 = 654 1,0
+8 = 575 1,0
+9 = 547 1,0
+À = 653 1,0
+Á = 307 1,0
+Â = 3 1,0
+Ã = 537 0,3
+Ä = 570 0,3
+Å = 532 1,0
+Æ = 536 0,3
+Ç = 537 0,0
+È = 538 0,0
+É = 637 0,1
+Ê = 699 1,0
+Ë = 638 1,0
+Ì = 697 1,0
+Í = 698 1,0
+Î = 299 0,1
+Ï = 338 1,0
+Ð = 339 1,0
+Ñ = 325 0,1
+Ò = 292 0,3
+Ó = 629 0,3
+Ô = 69 1,0
+rows:
+abcccccccdefcccccdeg
+abcccccchiiijccccdef
+abkckckclmmmnckccdef
+aboooooopqrstoukcdef
+abvwxwwwwyzAwBbccdef
+abdzCBDzzzzzEfbkcdef
+abdBDFDzzzzGHfbccdef
+abdIDJKLzzMKJfbkcdef
+abdFJILzzzzzJfbccdef
+abdzNNzzzzIKIfbkcdef
+abdzDNzzzIGzLfbccdeO
+abdzzzzzzzzgzfbkcdeO
+abPQRSTINzUQSVbccdeW
+abXYZ01Bzz2Y03bkcdeW
+ab4JJr5Jzz6778bccdeW
+abdDzzzzzzzzIGbkcdeW
+abPQRST9zzUQSVbccdeO
+abXYZ01G9z2Y03bkcdeO
+ab4Àrr5NDz6rr8bccdeO
+abGzzzzzzzzzzBbkcdef
+abPQRSTzzzUQSVbccdef
+abXYZ01zIz2Y03Ákcdef
+ab4ÀÀr5z9z6rF5ÂwwyeO
+abdJzzzzzzzzzzzeeeeO
+abdIJzzzzzzzzzgÃÃÄeO
+abdzzzG9LIÅNNzfccdef
+aÁÆÃÃÃ9GExÇÇÇÇÈccdef
+ÉÊËÌÌÌÌÍHCcccccccdef
+zzÎÏÐÑÒÓÌÌÌÌÌÌÌÍÔdef

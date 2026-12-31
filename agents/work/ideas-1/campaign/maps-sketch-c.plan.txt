@@ -1,0 +1,15 @@
+# mark: number | road, opt or end | map folders (first of each place) | label | what does not fit
+title: C: The Long Weather
+sub: Clash at mid-game; 12 chapters; Juan is Badge 8, last.
+mark: 1 | road | SlateportCity, RustboroCity_DevonCorp_1F, FallarborTown | The harm first: Slateport, Devon, Fallarbor (lines only)
+mark: 2 | road | MirageTower_1F | The Dry Post: Route 111, Mirage Tower | 2F needs the Mach Bike
+mark: 3 | road | AbandonedShip_Deck | The Wreck: Abandoned Ship
+mark: 4 | road | MtPyre_6F, MagmaHideout_4F, AquaHideout_UnusedRubyMap1 | Two wakings: Mt. Pyre, Magma Hideout, unused Aqua rooms | no door into the Aqua rooms
+mark: 5 | road | MossdeepCity_SpaceCenter_2F, SeafloorCavern_Room9, SootopolisCity, SkyPillar_Top | The clash: Mossdeep, Seafloor, Sootopolis, Sky Pillar
+mark: 6 | road | SlateportCity, FallarborTown, LavaridgeTown, PacifidlogTown | Marked Hoenn: Slateport, Fallarbor, Lavaridge, Pacifidlog | no drill or sunk stall exists
+mark: 7 | road | MeteorFalls_1F_1R, GraniteCave_B2F, NewMauville_Inside, ScorchedSlab, SafariZone_South, Route119_WeatherInstitute_2F, ShoalCave_LowTideInnerRoom | The Watch: a Leader at each of 7 posts, 4 needed
+mark: 8 | road | Underwater_Route128, MarineCave_End | The Trench: sea floor, Seafloor, Marine Cave | only the player has an underwater sprite
+mark: 9 | road | MagmaHideout_4F, DesertUnderpass, TerraCave_End | The Furnace: Magma Hideout, Underpass, Terra Cave | Underpass and Terra Cave shut to Badge 8
+mark: 10 | road | NavelRock_Top, LilycoveCity_Harbor | The outer sea (lower right): S.S. Tidal, Navel Rock | ferry and island shut until after the credits
+mark: 11 | road | MtPyre_Summit, CaveOfOrigin_UnusedRubySapphireMap1, SootopolisCity_Gym_1F | The lock: Mt. Pyre, unused Cave rooms, Juan (Badge 8) | no door into the rooms
+mark: 12 | end | EverGrandeCity | Victory Road and the League, aces 94 to 98

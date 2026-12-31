@@ -1,0 +1,10 @@
+# mark: number | road, opt or end | map folders (first of each place) | label | what does not fit
+title: A: same Hoenn, full weight
+sub: 4 chapters, the gate retold, 1 optional road. 0 new maps.
+mark: 1 | road | FallarborTown | Ash on Fallarbor (after Mt. Chimney) | no step sends the player back: ash may go unseen
+mark: 2 | road | MirageTower_1F | Tower in the sand: Route 111, Mirage Tower (Badge 4) | 2F needs the Mach Bike
+mark: 3 | road | AbandonedShip_Deck | Salvage: Route 108, Abandoned Ship (Badge 5)
+mark: 4 | road | SootopolisCity, LilycoveCity, PacifidlogTown, PetalburgCity | The storm's bill: Sootopolis, Lilycove, Pacifidlog, Petalburg
+mark: 5 | road | VictoryRoad_1F, MarineCave_End, TerraCave_End | League comes down: the spots, Gyms, Victory Road | Matt and Maxie stand at 2 of 6 spots; only 3 are needed
+mark: 6 | opt | MtPyre_6F, ShoalCave_LowTideIceRoom, DesertUnderpass, MeteorFalls_StevensCave | Long way round: Mt. Pyre, Shoal Cave, Underpass, Steven's cave | Steven's cave opens after the credits; Shoal waits on the clock
+mark: L | end | EverGrandeCity | League, aces 86 to 90
