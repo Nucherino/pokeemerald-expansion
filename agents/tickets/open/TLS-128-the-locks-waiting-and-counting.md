@@ -3,7 +3,7 @@ id: TLS-128
 team: tools
 owner_team: engineering
 title: The locks: waiting and counting
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what eight auditors found and f
 evidence: agents/results/audit-dec30/audit/engineering.json, findings lk-2, lk-3, lk-4, lk-5 (all confirmed)
 depends_on: TLS-127
 paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml
-assignee: -
+assignee: coder
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
@@ -46,3 +46,6 @@ environment is refused at once and told why.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-c.md.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json). `app/Makefile` calls `locks.py busy`: its words and exit codes stay as they are (the Makefile is frozen).
 - 2026-12-31, orchestrator: From the tracing of the audits' findings (Dec 31, finding lk-4, carried in part): this ticket names the waits only. A job's time limit has the same fault: the holder writes an 'until' from the wall clock (agents/orchestrator/locks.py, line 344 at 522d1aa4), so a clock set back or forward moves the limit. The builder of this ticket meets the same lines; whether that is built with it is the next orchestrator's to say when the ticket is started.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: The job's own time limit (the `until` written from the wall clock, the line above) is not built with this ticket: it is held to its four faults. The builder says in the report how many lines it would take, so that the next orchestrator can judge a ticket of its own.
+- 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session; lands on dev only

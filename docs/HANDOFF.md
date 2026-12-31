@@ -21,7 +21,7 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
 - **After the audit's end (since Dec 31, 12:02 UTC).** The same session goes on until about 18:00 UTC with approved
   tool tickets, on the branch `claude/nifty-ramanujan-kb2tzk`; they go to `dev` only, never to `master`. Under way:
   TLS-281 (the saving half of TLS-156: the launcher keeps a game's save at each new Badge; the owner's yes of Dec
-  30), TLS-273 and TLS-259. TLS-156, the starting from a saved game, stands as proposed again and waits for the
+  30), TLS-273, TLS-259 and TLS-128. TLS-156, the starting from a saved game, stands as proposed again and waits for the
   owner's own word. The lists of tickets below are as the audit left them at 12:01 UTC. If this line still stands
   when you read it, that work did not land: the branch holds what was merged, and `python3
   agents/tickets/ticket.py board` says where each ticket stood.
