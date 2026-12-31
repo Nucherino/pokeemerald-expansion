@@ -2,28 +2,24 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (3)
+## Review (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-062](open/DOC-062-each-topic-of-design-and-story-has-one-h.md) | docs | documentation | Each topic of design and story has one home before the campaign is rewritten | normal | 1 | normal |  | doc-keeper-2 | code-reviewer-2 |
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
+| [TXT-042](open/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | code-reviewer-4 |
 | [DOC-064](open/DOC-064-the-design-page-says-a-few-types-meet-a.md) | docs | documentation | The design page says "a few types" meet a League member above the next; it is 15 of 18 | low | 1 | small |  | doc-keeper | code-reviewer |
 
-## Testing (1)
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TXT-042](open/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | code-reviewer-4 |
-
-## Implementing (2)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
+| [BAL-037](open/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 |  |
 | [TXT-039](open/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
 | [TXT-043](open/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 | coder-4 |  |
 
-## Approved (35)
+## Approved (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -32,7 +28,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-036](open/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [ANI-037](open/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
-| [BAL-037](open/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [TLS-160](open/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |

@@ -3,7 +3,7 @@ id: TXT-042
 team: text
 owner_team: player-experience
 title: In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS"
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -50,3 +50,5 @@ A test in tests/unit/monotype.c or a step of the line check fails on "a " before
 - 2026-12-31, coder-1: built on t/TXT-042 as 047ac2a3: four hand-written scripts.inc and one test. No article stands before a trade's species any more: Rustboro 'your {wanted} if' and '{wanted} to me'; Fortree 'get me {wanted}', 'isn't {wanted}'; Pacifidlog 'for your {wanted}', 'is {wanted}?', 'like {given}'; Lounge 6 'is {given}', 'trade me your {wanted} for my {given}?', 'but {wanted}'. The new test fails on the old text (17 lines found) and passes on the new. make -j4 passed; the Monotype test file 152 of 152; docs_check and tools_check clean. Not run: the whole make check, smoke, the story check. Two pictures looked at (Rustboro as Grass, Lounge 6 as Ice). Outside the ticket, read and not seen: lines after a trade still name Emerald's species (VOLBEAT, PLUSLE, BAGON, SKITTY).
 - 2026-12-31, orchestrator: implementing to testing.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-4' (it was '-').
+- 2026-12-31, code-reviewer-4: verdict accept for commit 047ac2a32c04e268a280cdc9bfb7e8daa3d6ec97: accept, no must-fix. All 11 lines with a placeholder in the four files are covered and fit the box for every type (the 208-pixel test). 'your {wanted}' reads true (Emerald's own Fortree line does it). The global labels are needed for the test to link and each is defined once. Own run: the test fails on the old scripts (17 found) and passes on the new; the worktree left clean. The Monotype file holds 152 tests; the name filter gives 158 (dev's 157 and this one). Should-fix: the picture named in Accepted when is not in the diff. Notes: the test reads a hand list, so a new trade line could slip past, and it does not catch a wrong 'an'. Outside the ticket, confirmed: lines after a trade name Emerald's species in FortreeCity_House1 (lines 67, 69), PacifidlogTown_House3 (61), BattleFrontier_Lounge6 (57).
+- 2026-12-31, orchestrator: testing to review. the reviewer accepted 047ac2a3; it waits for QA with its batch
