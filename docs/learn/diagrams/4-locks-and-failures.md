@@ -212,7 +212,7 @@ runner of the queue go through it.
 No document says who may type it by hand, and `run` neither looks at what the command is nor asks for anyone's yes.
 So what must be true first is what the command itself asks. `KIND` is one of `job_kinds` in
 `agents/config/resources.yaml`. A command that starts players or a **round** (one piece of work by a team of AI
-programs) waits for the word of the **owner**, the person who decides for the project
+programs, or by several teams side by side when it only reads and proposes) waits for the word of the **owner**, the person who decides for the project
 ([`CLAUDE.md`](../../../CLAUDE.md), "Who decides"). A command that rebuilds the ROM waits until no simulation,
 story check or player runs (the same file, "Rules for changes", rule 2).
 

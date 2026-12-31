@@ -46,7 +46,7 @@ Each top folder has a README of its own: [`app`](../app/README.md), [`tests`](..
 | Owner | the person. Decides what the game should be and starts every round |
 | Orchestrator | the main AI session. Starts and reviews the other agents, merges, keeps documents and board current |
 | Team | agents that look at one side of the game (balance, bugs, screens, text, ...) under one lead |
-| Round | one piece of work by one team (except a proposal round, which only reads and proposes and covers several, with one lead for each owner team), started by the owner, with its cost recorded |
+| Round | one piece of work by one team (except a proposal round, which only reads and proposes and covers several, with a lead for each owner team that has one), started by the owner, with its cost recorded |
 | Ticket | one finding or wish, as a small file with evidence, a proposed change and a state |
 | Player | an AI agent that plays the game like a person, through an emulator, and reports what it meets |
 | Run | one player's game: its save, notes, reports and battles |

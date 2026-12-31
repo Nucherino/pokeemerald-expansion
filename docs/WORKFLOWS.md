@@ -689,7 +689,9 @@ Players cost tokens: **never start one without the owner's word.**
   A round with several start lines is read as one: `bosses.py r4e,r4f,r4s` writes `bosses_r4.md`, and `python3
   agents/players/moves.py 'r4?'` writes `moves_r4.md` (the moves used, from the sessions in `agents/runs`).
 - `agents/players/fleet.sh check TYPES="FIRE WATER"` runs one machine's story check and short boss simulation, and
-  ends with a failure when either of them did.
+  ends with a failure when either of them did. Typed by hand it starts that simulation outside the queue, and no
+  script refuses the line; `CLAUDE.md`, rule 2, makes every simulation a job of the queue (as a job this is the
+  kind `fleet-check`: "Jobs and locks").
 - Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `MODEL`, `STARTERS`, `LEVELS`, `TYPES`,
   `STOP_AT`, `GAME_KTOKENS`, `END_BADGE`; `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far
   trips; an explorer's flies only where the way it would walk passes no trainer left to beat, and else walks past
@@ -1061,8 +1063,8 @@ without the owner's approval (the brief of Dec 30, word for word)".
   The audit of Dec 30 and 31 froze these for its own time. Of these it changed one file, an old brief in the
   calibration folder (`agents/sim/calibration/MACHINE.md`, on the owner's yes for that one file), and it added to
   `agents/results/rounds.md`, a stored table that may only grow; that freeze ended with its last landing. What
-  holds at all times: for the game, `CLAUDE.md`, "Who decides" (balance, story, wild lists, new art and a
-  redesigned screen need the owner's yes; a bug fix does not); for stored files, `tests/evidence_check.py`.
+  holds at all times: for the game, `CLAUDE.md`, "Who decides" (balance, story, wild lists, new maps, new art and
+  a redesigned screen need the owner's yes; a bug fix does not); for stored files, `tests/evidence_check.py`.
 - Turning GitHub's checks on, or changing the branch protection.
 - Authorizing a new round of players.
 - Deciding a point of the game's design that is the owner's (`CLAUDE.md`, "Who decides").

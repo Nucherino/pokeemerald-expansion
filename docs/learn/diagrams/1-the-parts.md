@@ -74,7 +74,8 @@ only decides and records: it starts nothing. One job is run by `run_job.py`, wit
 such as a build or a run of the simulator, which says what it may run. A job of the kind `gate-part` runs one part
 of a long check of the push gate, so that several machines can share the check.
 
-A **round** is one piece of work by one team of agents. Its **evidence** is what it left: games, job records and,
+A **round** is one piece of work by one team of agents (a proposal round, which only reads and proposes, is the
+work of several teams side by side). Its **evidence** is what it left: games, job records and,
 where one was collected, a **manifest**, a list of all of them that also says what is missing. A **ticket** is one
 finding or wish in a small file, and the ticket tool (`ticket.py`) is the script that moves it from state to state
 ([a change's way](2-a-changes-way.md)). The tool also writes the **board**, one page that lists the open tickets by

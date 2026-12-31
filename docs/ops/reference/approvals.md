@@ -12,7 +12,7 @@ without asking" below. If in doubt, ask the orchestrator.
 | Action | Who must say yes | Where the yes is recorded | What checks it: file, place |
 |---|---|---|---|
 | Bug fix, visual or text fault, tool fix, document | nobody, unless the closed list names it | - | [`CLAUDE.md`](../../../CLAUDE.md), "Who decides" (a rule, no script) |
-| Balance, story, wild lists, new art | owner | ticket, `owner_yes` | `agents/tickets/ticket.py`, `move`: no `approved` when `needs_owner: yes` has no yes |
+| Balance, story, wild lists, new maps, new art | owner | ticket, `owner_yes` | `agents/tickets/ticket.py`, `move`: no `approved` when `needs_owner: yes` has no yes |
 | A redesigned screen (three options as pictures) | owner | ticket, `owner_yes` | the same |
 | Anything public: release, showcase wording, repository settings | owner | ticket, `owner_yes` | the same, only if the ticket says `needs_owner: yes` |
 | A round of a team | owner | no field of its own | no script; [`agents/teams/README.md`](../../../agents/teams/README.md), "A round" |
@@ -28,7 +28,7 @@ without asking" below. If in doubt, ask the orchestrator.
 | Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`, and for the faults beside it that [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change", lists; it does not check the yes. A push that changes the file needs a second party's word: `pre_push.py`, `unapproved`, guard `approvals` |
 | Give `fleet.sh play` a rule in `.claude/settings.json` | owner | none: O21 added none | `check_config.py`, rule `unasked`: a rule there is a fault |
 | Change the game or the ROM ([frozen surfaces](frozen-surfaces.md)) | as [`CLAUDE.md`](../../../CLAUDE.md), "Who decides", says for the change; the [standing list](../../WORKFLOWS.md), "What stays closed without the owner's yes", sends there | ticket, `owner_yes`, where it needs a yes | `ticket.py`, `move`, as above; `app/Makefile` is a guarded file (guard `gate-inputs`) |
-| Change a stored file or one of the simulator's hashed files | the same two places | the same | `tests/evidence_check.py` (`FOLDERS`, `FILES`) reports a change that `ALLOWED` does not allow; a push that changes the script needs a second party's word (guard `check-scripts`) |
+| Change a stored file or one of the simulator's hashed files | the same two places. For a stored file that is the owner: beyond what `ALLOWED` already lets through, it changes only with a new line there, which changes a check, and a follow-up ticket that changes a check waits for the owner ([`CLAUDE.md`](../../../CLAUDE.md), "Who decides"); the audit asked the owner for the one such file it changed (O65) | the same; for a stored file, a ticket with `owner_yes` | `tests/evidence_check.py` (`FOLDERS`, `FILES`) reports a change that `ALLOWED` does not allow; a push that changes the script needs a second party's word (guard `check-scripts`) |
 | Turn GitHub's checks on, change branch protection | owner | ledger, section 4 (O3, O20) | no script |
 | Change `CLAUDE.md`, in the audit of Dec 30 | owner sees each diff | ledger, section 4 (O11, O17) | no script |
 | A pull request | owner asks for it | nowhere | no script |

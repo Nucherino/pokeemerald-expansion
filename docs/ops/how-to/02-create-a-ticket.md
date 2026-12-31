@@ -151,7 +151,7 @@ writes a section's text again (on a ticket that was closed once, it only adds).
 
 ## Escalation
 
-- A ticket about balance, story, wild lists, new art, a redesign, anything public or anything that costs tokens
+- A ticket about balance, story, wild lists, new maps, new art, a redesign, anything public or anything that costs tokens
   beyond the session needs the owner: file it with `--owner` (or `needs_owner: yes` in a proposal) and ask. It
   cannot become `approved` without the yes ([how to move a ticket](03-move-a-ticket.md)).
 - The orchestrator checks a proposed ticket: real, a duplicate, already known not to be a fault

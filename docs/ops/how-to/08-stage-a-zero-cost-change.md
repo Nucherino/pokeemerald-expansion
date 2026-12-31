@@ -11,7 +11,7 @@ a ticket and a worktree. Only the orchestrator starts agents, and no agent start
 
 - The change is one that is built without asking: a bug fix, a visual or text fault, a tool fix or a document
   ([`CLAUDE.md`](../../../CLAUDE.md), "Who decides").
-- It is none of the owner's: balance, story, wild lists, new art, a redesigned screen, anything public,
+- It is none of the owner's: balance, story, wild lists, new maps, new art, a redesigned screen, anything public,
   anything that costs tokens beyond the session. For these, and for the stricter list of what stays closed, stop
   and follow [escalate owner-gated work](14-escalate-owner-gated-work.md).
 - It touches no frozen surface ([verify a frozen surface](15-verify-a-frozen-surface.md)).

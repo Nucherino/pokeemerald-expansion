@@ -66,7 +66,9 @@ product applies the settings and a session's mode; the repository cannot show it
 `play-checks`, `story-check`, `gate-part`), five pool slots at once and `no end day`. `spending.rounds` holds the
 paid rounds, each with its own kinds, machines and last moment, and none is recorded. So no players are covered, and
 `sim-share`, the simulator's job kind, is not covered either. Every simulator job and every players' job also needs
-a dated yes in its own queue entry. `job_auth.py` (`spending_on_dev`) and `run_job.py --slot` (`on_dev`) read the
+a dated yes in its own entry: a simulator job's in its queue entry, a players' job's in the authorized jobs file
+(`agents/orchestrator/authorized_jobs.json`), which the play line reads. `job_auth.py` (`spending_on_dev`) and
+`run_job.py --slot` (`on_dev`) read the
 approval from `dev`, as fetched just before, not from the checkout; `run_job.py --here` reads this checkout's. The
 commands under "Look" read `origin/dev` as last fetched. On Dec 30, before the audit's branch landed, `dev` at
 `d5928b57` held the two play rules and no spending approval, and `job_auth.py` and `scheduler.py` held no `covers`

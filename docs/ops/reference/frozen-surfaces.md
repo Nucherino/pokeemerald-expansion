@@ -102,7 +102,8 @@ sha1sum: app/pokeemerald.gba: No such file or directory
 - Whether it needs the owner's yes: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks", the list "What
   stays closed without the owner's yes", and [`CLAUDE.md`](../../../CLAUDE.md), "Who decides". What a script holds:
   `tests/evidence_check.py` the stored files and the simulator's hashed files; for the settings file,
-  `check_config.py` and a second party's word at the push. Each action: [Who must say yes](approvals.md).
+  `check_config.py` and a second party's word at the push; for `app/Makefile`, a second party's word at the push
+  (guard `gate-inputs`). Each action: [Who must say yes](approvals.md).
 - `.claude/settings.json` changed once, on the owner's yes O21: both `fleet.sh play` rules were removed and none
   added (TLS-115). No other change is approved. The file is `{"permissions": {"allow": []}}` in five lines.
   `check_config.py` compares the parsed JSON: another key, an entry in the list or a key written twice is a fault,

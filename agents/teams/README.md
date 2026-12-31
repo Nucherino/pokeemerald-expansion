@@ -31,7 +31,7 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 
 | Role | Runs as | Does | Never |
 |---|---|---|---|
-| Owner | the person | decides what the game should be; starts rounds; says yes to balance, story, wild lists, new art, redesigns | |
+| Owner | the person | decides what the game should be; starts rounds; says yes to balance, story, wild lists, new maps, new art, redesigns | |
 | Orchestrator | the main Claude session | starts every agent (leads, inspectors, coders), reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
 | Team lead | `team-lead`: Fable, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them); in a proposal round it leads all the teams of one of the owner's teams | changes the game, starts players, a simulator run or other agents, runs `ticket.py` |
 | Analyst | `analyst`: Sonnet, high effort; some seats differ ("The seats") | analyses stored evidence for one team, returns findings and proposals; as a team's researcher in a proposal round it also reads the web ([research.md](research.md)) | changes anything, starts a simulator run or a player |

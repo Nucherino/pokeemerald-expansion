@@ -50,7 +50,7 @@ or costs: read its preconditions first.
 | 12 | [Find out why the gate refused a push](how-to/12-triage-a-failed-push-gate.md) | read each `no push to` line and find the way up |
 | 13 | [Verify a round's evidence](how-to/13-verify-a-rounds-evidence.md) | check that a round's stored evidence is whole |
 | 14 | [Escalate owner-gated work](how-to/14-escalate-owner-gated-work.md) | bring the owner a decision, and record the answer |
-| 15 | [Verify a frozen surface](how-to/15-verify-a-frozen-surface.md) | show that what nobody may change was not changed |
+| 15 | [Verify a frozen surface](how-to/15-verify-a-frozen-surface.md) | show that what the evidence check holds was not changed, and compare the files the audit froze with its fingerprints |
 | 16 | [Look into a change to a check's own script](how-to/16-investigate-a-check-script-change.md) | a guarded file changed: who must give the word, and for what |
 
 ## Reference pages
