@@ -30,22 +30,22 @@ PacifidlogTown_House3_EventScript_Girl::
 	msgbox PacifidlogTown_House3_Text_IsThatAPokedex, MSGBOX_NPC
 	end
 
-PacifidlogTown_House3_Text_WillingToTradeIt:
+PacifidlogTown_House3_Text_WillingToTradeIt::
 	.string "Check out this {STR_VAR_2}!\p"
 	.string "It's the {STR_VAR_2} that I caught\n"
 	.string "yesterday to celebrate my birthday!\p"
 	.string "Oh, I can see that you want it!\n"
 	.string "After all, it's priceless!\p"
 	.string "I'll tell you what. I might be willing\n"
-	.string "to trade it for a {STR_VAR_1}.$"
+	.string "to trade it for your {STR_VAR_1}.$"
 
-PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou:
-	.string "Oh, so this is a {STR_VAR_1}?\p"
-	.string "It's sort of like a {STR_VAR_2},\n"
+PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou::
+	.string "Oh, so this is {STR_VAR_1}?\p"
+	.string "It's sort of like {STR_VAR_2},\n"
 	.string "and yet it's subtly different.\p"
 	.string "Thank you!$"
 
-PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon:
+PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon::
 	.string "No, no, no! I won't accept any\n"
 	.string "less than a real {STR_VAR_1}!$"
 

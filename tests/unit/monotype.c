@@ -21,6 +21,7 @@
 #include "monotype_party_grid.h"
 #include "monotype_marks.h"
 #include "constants/map_types.h"
+#include "constants/trade.h"
 #include "battle_gimmick.h"
 #include "field_effect.h"
 #include "battle_setup.h"
@@ -4143,6 +4144,77 @@ TEST("Monotype: the four in-game trades ask for and give Pokémon of the player'
         }
     }
     VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// Whether "a" stands right before this species' name in the expanded text and the name begins with a vowel.
+static bool32 HasAWithVowelName(const u8 *text, const u8 *name)
+{
+    u32 length = StringLength(name);
+    u8 first = name[0] >= CHAR_a && name[0] <= CHAR_z ? name[0] - CHAR_a + CHAR_A : name[0];
+
+    if (first != CHAR_A && first != CHAR_E && first != CHAR_I && first != CHAR_O && first != CHAR_U)
+        return FALSE;
+    for (u32 i = 0; text[i] != EOS; i++)
+    {
+        u8 before = i == 0 ? CHAR_SPACE : text[i - 1];
+        u8 after = text[i + 1];
+
+        if ((text[i] == CHAR_a || text[i] == CHAR_A)
+         && (before == CHAR_SPACE || before == CHAR_NEWLINE || before == CHAR_PROMPT_SCROLL || before == CHAR_PROMPT_CLEAR)
+         && (after == CHAR_SPACE || after == CHAR_NEWLINE || after == CHAR_PROMPT_SCROLL || after == CHAR_PROMPT_CLEAR)
+         && StringCompareN(&text[i + 2], name, length) == 0)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+TEST("Monotype: no in-game trade line says \"a\" before a vowel, and each fits the message box, for every type")
+{
+    extern const u8 RustboroCity_House1_Text_IllTradeIfYouWant[], RustboroCity_House1_Text_DoesntLookLikeMonToMe[];
+    extern const u8 FortreeCity_House1_Text_YouWillTradeWontYou[], FortreeCity_House1_Text_MonYouTakeCare[], FortreeCity_House1_Text_ThisIsntAMon[];
+    extern const u8 PacifidlogTown_House3_Text_WillingToTradeIt[], PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou[], PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon[];
+    extern const u8 BattleFrontier_Lounge6_Text_WouldYouLikeToTrade[], BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt[], BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon[];
+    u16 GetInGameTradeSpeciesInfo(void);
+    const struct { u32 trade; const u8 *text; } lines[] =
+    {
+        {INGAME_TRADE_SEEDOT, RustboroCity_House1_Text_IllTradeIfYouWant},
+        {INGAME_TRADE_SEEDOT, RustboroCity_House1_Text_DoesntLookLikeMonToMe},
+        {INGAME_TRADE_PLUSLE, FortreeCity_House1_Text_YouWillTradeWontYou},
+        {INGAME_TRADE_PLUSLE, FortreeCity_House1_Text_MonYouTakeCare},
+        {INGAME_TRADE_PLUSLE, FortreeCity_House1_Text_ThisIsntAMon},
+        {INGAME_TRADE_HORSEA, PacifidlogTown_House3_Text_WillingToTradeIt},
+        {INGAME_TRADE_HORSEA, PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou},
+        {INGAME_TRADE_HORSEA, PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon},
+        {INGAME_TRADE_MEOWTH, BattleFrontier_Lounge6_Text_WouldYouLikeToTrade},
+        {INGAME_TRADE_MEOWTH, BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt},
+        {INGAME_TRADE_MEOWTH, BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon},
+    };
+    u32 wrong = 0;
+
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        for (u32 i = 0; i < ARRAY_COUNT(lines); i++)
+        {
+            gSpecialVar_0x8005 = lines[i].trade;
+            GetInGameTradeSpeciesInfo(); // the two names, as the game fills them in
+            StringExpandPlaceholders(gStringVar4, lines[i].text);
+            if (HasAWithVowelName(gStringVar4, gStringVar1) || HasAWithVowelName(gStringVar4, gStringVar2))
+            {
+                Test_MgbaPrintf("line %d says \"a\" before \"%S\" or \"%S\"", i, gStringVar1, gStringVar2);
+                wrong++;
+            }
+            if (!TextFits(lines[i].text))
+            {
+                Test_MgbaPrintf("line %d is too wide with \"%S\" and \"%S\"", i, gStringVar1, gStringVar2);
+                wrong++;
+            }
+        }
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+    EXPECT_EQ(wrong, 0);
 }
 
 TEST("Monotype: the mentor's TMs for a lost Gym fight are all different attacks, and a party that can't learn one gets another")
