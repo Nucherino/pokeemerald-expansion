@@ -7,7 +7,7 @@ status: proposed
 resume: -
 priority: normal
 needs_owner: no
-owner_yes: -
+owner_yes: 2026-12-31: The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064
 size: small
 seen: 1
 found_by: The orchestrator, round ideas-1: follow-ups found by the reviewers of Dec 31
@@ -37,3 +37,4 @@ A test in tests/unit/monotype.c or a step of the line check fails on "a " before
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-follow-ups.md.
+- 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
