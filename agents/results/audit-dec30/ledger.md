@@ -2681,3 +2681,54 @@ Times are UTC, Dec 30.
   into the scratch folder's root and removed them. (5) The orchestrator wrote one time from memory into a notes
   file and corrected it before use. (6) A claim of the QA briefs said the tools' check skips three tests; in a
   checkout without a build it skips four (QA named the fourth).
+- Dec 31, 00:25. THE COUNT (the session's own records, each message once): 416.4M weighted tokens, 429.4M with
+  the one-hour cache at 2; with the probe, the old and new check machines and the pool machine about 433M: about
+  58% of the week by the orchestrator's estimate from the owner's four readings. [ESTIMATED: the owner's readings
+  are whole percents] By role: coders 73.3M, QA 71.2M, reviewers 59.7M, document writers 52.9M, senior coders
+  6.1M, analysts 4.2M, leads 2.1M; the orchestrator's own turns 146.6M (35%). 624 agents so far. The pace since
+  the count of Dec 30, 22:18: about 19M an hour, with five QA agents and three ticket lines at once; the plan's
+  90% line (about 670M of this count) allows about 15M an hour to the end. Decided: two builders and one writer
+  at once at most, as before; the next QA batch is one batch for everything merged by then; builds stop at about
+  05:00, so that the last QA, the last documents and the one landing fit before the reset; what is not built
+  stays approved (O60). The mark at 450M comes at about 01:15: reported to the owner in one line and in the
+  handoff, no pause (O28).
+- Dec 31, 00:28. TLS-157 merged with its documents as one commit (6a6bea67 at 00:27:01) and in review (00:28:30).
+  The documents' run from 00:20:34 to 00:26:02 (two agents, 284,709 tokens): doc-keeper-155 wrote one commit (the
+  commands document's 'Players', the players' guide, the players' machine brief), its reviewer accepted at
+  2edcd9b7 after trying the sentences with stand-ins; no second writer. The seven merged files are the same blobs
+  as reviewed. On the merged state: the tools' check 183 tests, OK (skipped=3), 00:27:12 to 00:28:19; pages,
+  documents, settings, tickets and evidence checks clean.
+- Dec 31, 00:31. TLS-216 (the spending approval's new form: checks in parts with no end day, a paid round by its
+  own entry; size hard) started at 00:31:45 from 67b7af96 with senior-coder-7 (the senior coders' seat;
+  senior-coder-8 only if the review asks). Its brief: nothing that is refused or held today may start by the new
+  form alone, except a script-only check on a pool slot after the old end day; an approval in today's form reads
+  exactly as today; the repository's file names no round (the one simulator job has run); the play line names its
+  round; the builder says what the scripts before the change make of the new file (a faulty approval that holds
+  every paid job: the safe side). Its documents are written afterwards by one writer.
+- Dec 31, 00:33. Eight follow-up tickets filed from QA of batch M and the reviews of TLS-235, TLS-157 and DOC-035
+  (cec7cb69): TLS-237 (a round without games and an interviewer's row; a caretaker's row named by an id-like
+  word), TLS-238 (the simulator's planner plans a failed or ended share again on the owner's new yes), TLS-239
+  (the digest of a yes names the entry's id), TLS-241 (two forms of importing the simulator's file that the check
+  cannot see), TLS-242 (a word of the gate's script that asks for every check), TLS-244 (the player's last
+  message fits a job that ended at a Badge): approved by the orchestrator under O29, none changes a rule. TLS-240
+  (after a mistaken fresh start a restored saved game is never backed up again) and TLS-243 (an authorized
+  players' job carries a digest of its settings) need the owner's yes and stay proposed.
+- Dec 31, 00:39. TLS-232 BUILT, PUT RIGHT AND ACCEPTED: THE WRONG STATE AFTER A LOST FIGHT WAS THE PLAY TOOLS',
+  NOT THE GAME'S. The run from Dec 30, 22:45:32 to 00:37:35 (four agents, 531,182 tokens). coder-191 (463ac5ff)
+  found and reproduced the cause: every map load and battle start moves the game's save blocks and the key of
+  money and bag in memory; a tool command that ended on that frame (after a lost fight: one frame of the
+  white-out) read no Badges, money in the hundreds of millions, another map, the story at its start; the tools
+  now wait until the move is over (600 frames at most), then say plainly that the saved game cannot be read now.
+  The reviewer confirmed cause and fix and asked for one thing: the new part of the play tools' check failed 3 of
+  its 20 runs (one move does not always lose the fight). coder-192 (6c7ecb82) made the part fight on until the
+  loss: 60 of 60 runs; the second look: accept, 42 of 42, and the part fails with the wait taken out. No file of
+  the game, no saved game, no stored result, not the frozen harness changed. Six of the seven reports fit the
+  cause as reproduced; the seventh is inferred. Its documents (the play tools' guide) are being written on an
+  integration branch since 00:40:17 (doc-keeper-157). Two follow-ups filed and approved (9a7005cf): TLS-245
+  (tests for the wait's two untested paths, and an error whose advice can be followed), TLS-246 (another part of
+  the play tools' check, the catch after the learned move, failed once in a whole run and not in 24 runs alone:
+  the cause is to be found, because that check is one of the push gate's).
+- Dec 31, 00:40. For the synthesis, from TLS-232: a fault that seven players reported in round 4 was filed by no
+  lead (the measure of the players' models found it on Dec 30); the tools' author could not have seen it without
+  a frame-by-frame probe; and a check written to hold the fix was itself dependent on chance, found only because
+  the reviewer ran it 20 times. A review that runs a new play check many times is worth its minutes.
