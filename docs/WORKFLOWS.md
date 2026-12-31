@@ -487,21 +487,38 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
 
 ## Balance
 
-- One fight: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE`. No arguments: every type and boss.
-  About 60 battles a minute on four cores; run long batches in the background, inside a detached tmux session,
-  under 90% CPU.
+**Who may start a simulation, and how** (the owner's rule of Dec 30, 2026). Every simulation is a job of the queue:
+planned (`sim_jobs.py` for the planner's lines, below; any other line goes into a plan file written by hand), added
+(`scheduler.py add`) and run by `run_job.py`, which takes the kind's locks and writes the job's record ("Jobs and
+locks"). So the `sim.py` lines below are what a job's command is made of, not lines to type for fights (a job names
+its `--out` and `--summary` right after `-j`, in its own folder): a typed line takes no lock of its kind, writes no
+record and asks for no yes of the owner.
+
+Each job needs the owner's dated yes with its last day. By the rule, a job on the orchestrator's own machine may
+run under a standing yes of the owner that has an end day, which the orchestrator then writes into each such job; a
+job on a cloud machine needs its own yes. No standing yes is recorded (Dec 31, 2026), so every simulator job waits
+for a yes of its own. The scripts hold a job without a dated yes, or with one that runs more than seven days after
+its date; a job for a cloud machine also waits for an entry in `spending.rounds` (none is recorded). That no line
+is typed by hand, and that a standing yes goes only into jobs for this machine, no script holds: both are the
+orchestrator's duty by rule.
+
+- One fight: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE`. Without `--bosses`, every boss but
+  the rematches; without `--types`, every type: both left out is far more than one job holds. About 60 battles a
+  minute on four cores; a job has 120 minutes and at most `-j 4`.
 - Win rates at a level against the ace, by advice: `uv run agents/sim/sim.py -j 4 --mode controlled --types FIRE -n 250
   --delta 0 -1 -2 -3 -4 --advice full partial none --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_ctl_FIRE.csv`
-  (every boss but the rematches; `--bosses` for some). It goes on where it stopped with the same line, and a higher
-  `-n` adds fights. The JSON beside the CSV holds the settings: `--config FILE.json --out OTHER.csv` fights the
-  same run again. What the steps and columns mean: `agents/sim/README.md`, "The controlled mode".
+  (every boss but the rematches; `--bosses` for some). A new job goes on from an earlier job's rows when it names
+  their files (`--builds-on`, below), and a higher `-n` then adds fights. The JSON beside the CSV holds the
+  settings: `--config FILE.json --out OTHER.csv` fights the same run again. What the steps and columns mean:
+  `agents/sim/README.md`, "The controlled mode".
 - What if the boss or the catches were another: the same line with `--profile NAME`
   (`agents/sim/calibration/profiles/`: `ls` lists them) or `--lever boss_size=-1 tms=1`, and an `--out` of its own.
   Fight the base, `--profile baseline`, on the same build and emulator first: a lever is never read against fights
   of another ROM. The switches and the five lever families they belong to (levels are measured, not a lever):
   `agents/sim/README.md`, "The switches".
-- Rows go to `agents/results/sim.csv`, the weak, average and strong table to `agents/results/summary.csv`. Delete
-  `sim.csv` after a rebuild that changes teams, moves or stats.
+- A job's rows go to the file after its `--out`, the weak, average and strong table to the one after `--summary`,
+  both in the job's own folder (`agents/results/rounds/ROUND/jobs/ID/`). Without the two options `sim.py` writes
+  `agents/results/sim.csv` and `summary.csv`, which no job does.
 - The mentor's advice (the Gyms' first fights; who is on the team: `agents/sim/README.md`): `--advice on`
   (default), `off`, `played` (as real players took it: the reading to set beside real win rates), `both` or `all`;
   `--after-loss` adds the Gym TM. The `advice` column says which; `-` is a boss it doesn't touch.
@@ -516,12 +533,16 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
   `--offsets` around them, and names the bosses and types the file lacks, which keep the built-in level
   (`sLeagueLevels` in `sim.c`, else the ace's). Without `--levels` the levels are the medians of the games in
   `--shapes`.
-- One type on each machine of a fleet (the cloud setup script, then `make -j4`):
-  `uv run agents/sim/sim.py -j 4 --types FIRE --levels LEVELS.csv --advice both --out agents/results/sim_FIRE.csv --summary agents/results/summary_FIRE.csv`
-  A run that stopped goes on with the same line. Nothing needs joining: `bands.py` takes all the CSVs
-  (`python3 agents/sim/bands.py agents/results/sim_*.csv`); for one file,
-  `awk 'FNR>1||NR==1' agents/results/sim_*.csv`. Every boss but the rematches is about 10,400 battles a type with
-  `both`; the bands alone read from `-n 60 --rerun 0 --weak 0`, about 2,400.
+- One type on each machine of a fleet: each type's share is one or more `sim-share` jobs for a pool machine, run
+  there by `run_job.py ID --slot N` as `agents/orchestrator/WORKER.md` says ("Jobs and locks"). A type's line:
+  `uv run agents/sim/sim.py -j 4 --out agents/results/rounds/ROUND/jobs/ID/sim_fire.csv --summary agents/results/rounds/ROUND/jobs/ID/summary_sim_fire.csv --types FIRE --levels agents/results/rounds/ROUND/LEVELS.csv --advice both`
+  As it stands it does not fit one job: every boss but the rematches is about 10,400 battles a type with `both`,
+  about three hours at the speed above. So a full share is cut into two or more jobs by `--bosses` (a team is drawn
+  from its type, boss and number alone, so the parts fight the same fights); the bands alone read from
+  `-n 60 --rerun 0 --weak 0`, about 2,400, which fits one. A job that failed is not tried again, and only a job of
+  the controlled mode can go on from another's rows (`--builds-on`). Nothing needs joining: `bands.py` takes all
+  the CSVs (`python3 agents/sim/bands.py agents/results/rounds/ROUND/jobs/*/sim_*.csv`); for one file,
+  `awk 'FNR>1||NR==1' agents/results/rounds/ROUND/jobs/*/sim_*.csv`.
 - Against the owner's bands (what each script says: `agents/sim/README.md`, "`calibration/`"):
   `uv run agents/sim/calibration/report.py agents/results/sim_ctl_*.csv.gz --out agents/results/calibration_ctl`
   (the measured run; `sim_r5t_*.csv` and `calibration_r5t` for the owner's tables), then
@@ -549,9 +570,10 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
   how long it took (`plan.py` reckons with 2.5). The script takes the ROM's sha1 from this checkout's build (or
   `--built FOLDER`) and does not check that the ROM was built from `--commit`. The owner's dated yes is given with
   `--yes-date`, `--yes-words` and `--yes-until` (the last day it is good for, UTC): all three or none. With none
-  the queue holds the jobs. The script fills in no day of its own. It writes no plan file for one or two of the
-  three, for a yes the queue would not take or for one whose last day is over ("Jobs and locks": a yes, and what
-  else holds a job).
+  the queue holds the jobs. A standing yes is written into each job with the same three, and the script cannot tell
+  it from a yes for one job. A job is for a pool machine unless the line says `--where here`. The script fills in
+  no day of its own. It writes no plan file for one or two of the three, for a yes the queue would not take or for
+  one whose last day is over ("Jobs and locks": a yes, and what else holds a job).
 - `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py
   FIRE` shows the teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't
   learn (the Leaders, the Elite Four and the Champion, or the trainers you name) and ends with 1 when it lists one.
@@ -560,10 +582,12 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
   (`agents/sim/README.md`, "The scripts").
 - A tuning round: `python3 agents/sim/gym_round.py ROUND.py --owner-yes` applies teams and swap pairs;
   `python3 agents/sim/gym_level.py CSV… --owner-yes` moves each Gym's team a level or two toward its target;
-  `python3 agents/sim/rival_shift.py CSV… --owner-yes` rewrites the rival's, Wally's and the League's level shifts
-  (once per simulation: a second run adds the same change again).
-- Unattended: `OWNER_YES=1 sh agents/sim/tune_loop.sh 3 t` (simulate, shift, rebuild, three rounds);
-  `OWNER_YES=1 sh agents/sim/overnight.sh` (every boss at level, about 31,000 battles, then four rounds).
+  `python3 agents/sim/rival_shift.py CSV… --owner-yes` rewrites the League's level shifts (not the rival's or
+  Wally's since Dec 16; once per simulation: a second run adds the same change again).
+- History, not a way to start a simulation: `agents/sim/tune_loop.sh` and `agents/sim/overnight.sh`, from before
+  the 27 bands, simulate, move levels and rebuild the ROM unattended. They start the simulator outside the queue,
+  with eleven emulators at once (`-j 11`), and take no lock, so under the rule at the head of this section they are
+  not used. They are still in the repository, and without `OWNER_YES=1` they start nothing.
 
 ## Players
 
@@ -829,9 +853,9 @@ plans. The file starts nothing.
     scripts: a pool machine with such a checkout then runs no job until it has the new ones (`run_job.py --slot`
     takes the approval from `dev`). A yes in the queue is the orchestrator's record of the owner's words; the
     script cannot know who said them;
-  - some kinds need the owner's own yes for each job: a simulator's (`sim-share`, `idle-sim`), one that starts
-    players and one with model sessions. Every other kind is a script-only check, where one yes of the owner may
-    serve many jobs (`fleet-check` is one, though it also runs a short simulation). `add` writes into a job's
+  - some kinds need the owner's yes written into each job and tied to it: a simulator's (`sim-share`, `idle-sim`),
+    one that starts players and one with model sessions. Every other kind is a script-only check, whose yes need
+    not name the job (`fleet-check` is one, though it also runs a short simulation). `add` writes into a job's
     `owner_yes` a `digest` of the job the yes was given for: its kind, where, command, commit, ROM, round,
     `builds_on` and the yes's `until`. A job that no longer matches its digest is held, and so is a job of those
     first kinds whose yes has none: it is withdrawn and, with the owner's new yes, added again as a new entry (a
@@ -840,7 +864,9 @@ plans. The file starts nothing.
     digest. A hand that writes a new digest, or takes a script-only check's away, is not stopped;
   - a yes names its last day, `until`. A job of those kinds must have it, a script-only check may. It is a day
     from the yes's own date to seven days after it, and `add` refuses any other. From the first moment after that
-    day (UTC) the job is held; one that already runs is not stopped;
+    day (UTC) the job is held; one that already runs is not stopped. So a standing yes of the owner ("Balance") is
+    renewed at least that often; it is written into each job like any other, and the queue cannot tell it from a
+    yes for that one job;
   - a kind that needs its own yes has `retries: 0`, and the script refuses settings that give it one: such a
     failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot too;
   - a job that starts players gets no pool slot while `pool.players_run_measured` in `resources.yaml` is not
@@ -1020,7 +1046,8 @@ without the owner's approval (the brief of Dec 30, word for word)".
 
 - Running `agents/players/fleet.sh play`.
 - Starting a cloud job, a player job or a simulator job.
-- A paid trial run of players or of the simulator (the brief's "Phase 7 paid validation"): a trial is a paid run
+- A paid trial run (the brief's "Phase 7 paid validation"): the seat probe, one real pool machine with a test job,
+  one simulator job, and players only after those three passed, each on a yes of its own. A trial is a paid run
   like any other.
 - Changing `.claude/settings.json`.
 - Changing what decides which jobs `fleet.sh play` may start players for: today the line's own check and the list

@@ -38,7 +38,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `pre_push.py` | the checks a change needs, their runs and records, and the gate the push hook asks |
 | `gate_parts.py` | one check on several machines: plans the queue's jobs, publishes a machine's records, collects them |
 | `scheduler.py` | the queue: which waiting job may go to which slot, what is held and why; it decides and records |
-| `sim_jobs.py` | the planner's `sim.py` lines as a plan of `sim-share` jobs for `scheduler.py add`; it starts nothing |
+| `sim_jobs.py` | the planner's `sim.py` lines as a plan of `sim-share` jobs for `scheduler.py add`; it starts nothing. By the owner's rule every simulation is a job of the queue: `docs/WORKFLOWS.md`, "Balance" |
 | `run_job.py` | runs one job of the queue on a machine, after checking that it is the queue's and of this commit and ROM |
 | `locks.py` | one job a group of run folders, the machine's emulators counted, limits on waiting and on running |
 | `job_auth.py` | whether a play job may start players here, and what the spending approval covers |

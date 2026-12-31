@@ -3,7 +3,8 @@
 Boss fights played inside the ROM by the game itself: no AI agent, no tokens, about 60 battles a minute on four cores
 (over 100 in the controlled mode).
 `app/src/monotype/sim.c` builds the player's team for a type and level and runs the battle; `sim.py` asks for fights
-and writes one CSV row per battle.
+and writes one CSV row per battle. By the owner's rule fights are started as jobs of the queue, not by a line typed
+by hand: who may start them, and how, is in `docs/WORKFLOWS.md`, "Balance".
 
 **The player's team** is shaped like the teams real players brought (BAL-024). `real_teams.py TAG` measures a round's
 saved games; each simulated team takes the shape of one of those games at the same boss, drawn at random over all
@@ -173,7 +174,7 @@ it by its path (the check's own text says what it cannot see).
 
 | Script | What |
 |---|---|
-| `sim.py` | run fights: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE` (add `--mode controlled` for level and advice steps) |
+| `sim.py` | run fights, as a job of the queue: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE` (add `--mode controlled` for level and advice steps) |
 | `real_teams.py TAG` | the teams a round's players really brought to each boss, and how they played: what the simulator's are shaped like |
 | `fit.py TAG CSV…` | the simulator against the real first tries, boss by boss and by type |
 | `levels_from_games.py TAG…` | the levels the players of a round arrived with, for `sim.py --levels` |
@@ -182,7 +183,7 @@ it by its path (the check's own text says what it cannot see).
 | `check_sets.py` | list boss moves their Pokémon cannot learn, and fail on a move or item in `trainers.party` the simulator has no name for (ends with 1 on either) |
 | `gym_round.py ROUND.py` | before the 27 bands: apply a round of new teams and swap pairs to the Gyms |
 | `gym_level.py CSV…` | before the 27 bands: move each Gym's team a level or two toward its target |
-| `rival_shift.py CSV…` | before the 27 bands: rewrite the rival's, Wally's and the League's level shifts (once per simulation) |
+| `rival_shift.py CSV…` | before the 27 bands: rewrite the League's level shifts, not the rival's or Wally's (once per simulation) |
 | `floor.py CSV…` | before the 27 bands: raise the cells that are below the floor |
 | `tune_loop.sh`, `overnight.sh` | before the 27 bands: simulate, shift and rebuild, unattended |
 
@@ -190,7 +191,8 @@ The last five rows are the tuning scripts from before the 27 bands: the method i
 change bosses, so they write only with a switch, **after the owner's yes**: `--owner-yes` for the four Python scripts,
 `OWNER_YES=1` for the two shell scripts. Without it a Python script says what it would write, writes nothing and ends
 with exit code 2, and a shell script starts nothing. The test of this, without a ROM or an emulator:
-`python3 -m unittest discover -s agents/sim/tests -p test_tuning_guard.py`.
+`python3 -m unittest discover -s agents/sim/tests -p test_tuning_guard.py`. `tune_loop.sh` and `overnight.sh` also
+start the simulator outside the queue: they are history, not a way to start a simulation.
 
 Never while the ROM is being rebuilt. The targets are in `docs/DESIGN.md`, "Win targets"; the commands in
 `docs/WORKFLOWS.md`, "Balance".
