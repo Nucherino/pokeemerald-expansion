@@ -262,7 +262,7 @@ reviewed and checked each, as it happens.
 |---|---|---|---|---|---|
 | BUG-019 | `catch` names the Pokémon it caught when it is asked during the evolution after a catch |  |  |  | proposed |
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
-| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 10 readings by the reviewer's seat (its Log) | not ready | implementing |
+| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 11 readings by the reviewer's seat (its Log) | ready | implementing |
 | DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | complete |
 | DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 | code-reviewer: accept | ready | complete |
 | DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | complete |
@@ -307,7 +307,7 @@ reviewed and checked each, as it happens.
 | DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-051 | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-052 | A brief for the player-experience team: what its seats read after a play test and what they hand in |  |  |  | proposed |
-| DOC-053 | The next session's prompt says what a fresh copy needs, and its opening questions carry their options | orchestrator |  |  | implementing |
+| DOC-053 | The next session's prompt says what a fresh copy needs, and its opening questions carry their options | orchestrator | code-reviewer (Log; not merged) | ready | implementing |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -3757,3 +3757,30 @@ Times are UTC, Dec 30.
   owner's yes that the players' launcher needs, TLS-245 before the play tools change, and the second reader for
   follow-ups. (5) The four verdicts of the two looks are in DOC-008's Log, which stays open. A last look between
   the landing's two pushes checks these answers, and the pages are stored only after it.
+- Dec 31, 10:37. The 156 findings of the audit's own audits were traced to their ends, and the handoff was tried
+  by an agent that knew nothing else. (1) Three agents of the QA seat (09:39:04 to 09:46:53 UTC; 1,180,114,
+  1,264,043 and 2,529,641 weighted tokens) gave each finding one end: 105 a ticket, 22 the owner's answer or an
+  open point, 9 another record, 6 nothing to do, 3 the risk register, and 11 none; 16 of those with an end were
+  carried only in part. What became of these 27 stands in `evidence/findings-trace.json`: ten in the guides
+  (DOC-051), five in tickets or points (TLS-279, TLS-280, DOC-052, points 75 to 77), three in the risk register,
+  one in a note on a ticket, two were answered before, two are declined with their reason, and four need nothing
+  more. (2) `tools/own_changes.py`, run from the commit on `master` to the landing's candidate, names 174
+  changes, each with a ticket, 172 of them read by a second party in a verdict's form; the document edits of the
+  other two (TLS-116, TLS-164) were read under DOC-051. (3) DOC-051 took three looks of one reviewer, two of a
+  second one and three of two QA agents (09:57:32 to 10:34:03 UTC; the numbers are in `baseline/tests.md`) and
+  closed at `68154899`. What they found untrue: three sentences in the guides; one in the simulator's guide, that
+  nothing stored says which commit made round 5's tables (a stored page names it); Phoebe's win rates in the
+  handoff, which an older record had shortened; a rule on tool faults beside a play round that the owner's later
+  answer (O92) had taken back; a command that the handoff said only prints and that also rewrites the game's
+  advice table; and the time at which QA's not-ready lines had been counted. (4) The report named a ticket,
+  DOC-053, before it was filed: the orchestrator's twelfth slip since 05:53 (O78). (5) An analyst with a fresh
+  shallow clone went through the first hour of `docs/NEXT_SESSION.md` (10:09:19 to 10:14:03 UTC; 763,011 weighted
+  tokens): it can be started, with 21 places where a session would stop or guess, four of them must-fix: the
+  evidence check cannot run in a cut-short clone; the round's script does not hand the owner's direction to its
+  agents; nothing said what may start before the owner's answers; the opening questions had no options. Its
+  answers are DOC-053, at work now. (6) The handoff's blocks of Dec 27 to 30 were moved word for word to
+  `agents/results/handoff-dec27-30.md`; what of them still holds stands in the handoff, below its first block.
+  (7) The teams' guide said that role files are read when a session starts. The product's documentation (read
+  that morning) says they are picked up while a session runs, and this session's own process, older than two role
+  files, had started agents of both types by name; so TLS-181 can be built and tried in the session that needs
+  it.

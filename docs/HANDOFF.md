@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 10:35 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 10:43 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -107,14 +107,16 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
     1. TLS-181, alone (`.claude/agents/`, the teams' guide, `check_config.py`). It is closed before the first
        audit or research agent of a round is started. The lists of the seats that research must hold the web
        tools (its Log).
-    2. Side by side, with no file in common: TLS-156 (size hard, so a `senior-coder`), TLS-163 and TLS-245.
-    3. TLS-263, once TLS-156 (`playthrough.py`) and TLS-245 (`check_play.py`) are closed (`synthesis.md`, R10).
-    4. TLS-269, once TLS-156 is closed (`tests/tools_check.py`).
+    2. Side by side, with no file in common: the saving half of TLS-156 (size hard, so a `senior-coder`; its Log
+       says what is accepted now, and that the half becomes a ticket of its own), TLS-163 and TLS-245.
+    3. TLS-263, once that half (`playthrough.py`) and TLS-245 (`check_play.py`) are closed (`synthesis.md`, R10).
+       The part of it in `team_digest.py`, a file its paths do not name, is built as its Log says.
+    4. TLS-269, once the saving half of TLS-156 is closed (`tests/tools_check.py`).
     5. The round's script, one after another: TLS-271 on the owner's yes (the prompt's opening question 10),
        before the first research step; TLS-273, before the first QA step; TLS-264, once TLS-269 is closed too
        (`interview.py`), before the first play test.
-    6. After TLS-181: DOC-038 (`artist.md`), before the first animation round; DOC-052 (the teams' guide), once
-       the orchestrator has approved it.
+    6. After TLS-181: DOC-038 (`artist.md`), before the first animation round; DOC-052 (the teams' guide, so not
+       beside TLS-273), once the orchestrator has approved it.
     7. TLS-136 with the simulator's next change, and after the owner's answer to point 75 of `report.md`: its
        test line names a file that does not exist.
     8. The others at any time, except those that wait for an answer (above).
@@ -264,7 +266,7 @@ still holds on Dec 31:
     team: a proposal with a measurement.
   - The mentor's advice table (`app/src/monotype/data/gym_advice.h`) was not made again for the boss teams of Dec
     29. A rerun of its script changes 35 of the 144 rows, which is a balance change: the owner's yes and a new
-        measurement.
+    measurement.
   - Furthest from their bands after the change, besides her: Tate and Liza, Winona and Glacia (above); Wally in
     Mauville (neutral types 92 at his level, above, and 46 three or four under it, below); the rival at Ever Grande
     and Drake (neutral types 76 at their level, 2 under the floor; against Drake strong types are above at every

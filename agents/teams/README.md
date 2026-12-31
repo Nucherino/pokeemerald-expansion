@@ -86,11 +86,11 @@ sessions and scheduled tasks, which every role file withholds
 **What an agent can really do.** Three things, each measured on Dec 29.
 - No agent the orchestrator starts has the tool that starts another agent of the session, so the orchestrator starts
   every lead, inspector, coder and reviewer itself.
-- The tools that start cloud sessions and scheduled tasks: an agent started from a role file is not offered them,
-  in a session that began after the role files got their line. Measured on a scratch project, and on Dec 30 with
-  the real tools: one cloud session started each of the 25 seats that have a role file once. For each, the
-  runtime's own list of withheld tools held all six names (five tools and the server that starts cloud sessions),
-  and none of them was loadable, came back from the seat's tool search or was named by the seat as one it has
+- The tools that start cloud sessions and scheduled tasks: an agent started from a role file is not offered them.
+  Measured on a scratch project, and on Dec 30 with the real tools: one cloud session, begun after the role files had
+  got the line that withholds them, started each of the 25 seats that have a role file once. For each, the runtime's
+  own list of withheld tools held all six names (five tools and the server that starts cloud sessions), and none of
+  them was loadable, came back from the seat's tool search or was named by the seat as one it has
   ([the probe's result](../results/audit-dec30/probe/README.md)).
   Not measured: what a seat is offered in another kind of session, or after the runtime changes. An agent started
   without a role file, such as a reviewer in a workflow or the general-purpose agent above, is offered them.

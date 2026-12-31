@@ -59,3 +59,5 @@ decision a question.
 - 2026-12-31, orchestrator: proposed to approved. documents only: it brings a page in line with what the repository and the product already hold, gives the owner's questions their options, and changes no rule, no check and no tool
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. DOC-051, which held two of its files, is closed
+- 2026-12-31, code-reviewer: verdict fix for commit c2aebf379cf12ccff7bc798565b84e0f5892ae02: Reviewer at c2aebf37: fix. One must-fix: opening question 2 no longer says that the owner already put the held tickets first (O84), and its option C goes against that and O94. Script facts, seats, simulation standing yes and limits held.
+- 2026-12-31, qa-release: verdict ready for commit c2aebf379cf12ccff7bc798565b84e0f5892ae02: QA of c2aebf37: ready, no must-fix; five light checks clean. Accepted-when 1 and 2 have no result in the Log yet, so do not close. Should-fix: scripts are 1.1 million characters, not 900,000; ticket cost and inspector figure mislabelled; 09:58 unsourced; questions 2 and 4 cut across the owner's words.
