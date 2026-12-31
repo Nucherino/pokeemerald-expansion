@@ -1,0 +1,24 @@
+{
+ "check": "tickets",
+ "commit": "535094902449c5565ffe0a1fc4840a652b09427f",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/tickets/ticket.py",
+  "check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T12:01:38Z",
+ "ended": "2026-12-31T12:01:39Z",
+ "seconds": 0.4,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "496 tickets, 0 faults"
+ ],
+ "last_lines": [
+  "496 tickets, 0 faults"
+ ]
+}
