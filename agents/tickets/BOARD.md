@@ -9,18 +9,18 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [DOC-064](open/DOC-064-the-design-page-says-a-few-types-meet-a.md) | docs | documentation | The design page says "a few types" meet a League member above the next; it is 15 of 18 | low | 1 | small |  | doc-keeper | code-reviewer |
 
-## Testing (1)
+## Testing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TXT-039](open/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
+| [TXT-042](open/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | code-reviewer-4 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-062](open/DOC-062-each-topic-of-design-and-story-has-one-h.md) | docs | documentation | Each topic of design and story has one home before the campaign is rewritten | normal | 1 | normal |  | doc-keeper-2 | code-reviewer-2 |
-| [TXT-042](open/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 |  |
 
 ## Approved (36)
 

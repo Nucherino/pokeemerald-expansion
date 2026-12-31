@@ -3,7 +3,7 @@ id: TXT-042
 team: text
 owner_team: player-experience
 title: In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS"
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/review-player-experience.md, the finding on the
 depends_on: -
 paths: app/data/maps/RustboroCity_House1/scripts.inc, app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc, app/dev_scripts/, tests/unit/monotype.c
 assignee: coder-1
-reviewer: -
+reviewer: code-reviewer-4
 tests: make -j4; make check -j4 with a test that fails without the change; python3 tests/docs_check.py; a picture of one trade line looked at
 tokens: 0
 ---
@@ -47,3 +47,6 @@ A test in tests/unit/monotype.c or a step of the line check fails on "a " before
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-1: built on t/TXT-042 as 047ac2a3: four hand-written scripts.inc and one test. No article stands before a trade's species any more: Rustboro 'your {wanted} if' and '{wanted} to me'; Fortree 'get me {wanted}', 'isn't {wanted}'; Pacifidlog 'for your {wanted}', 'is {wanted}?', 'like {given}'; Lounge 6 'is {given}', 'trade me your {wanted} for my {given}?', 'but {wanted}'. The new test fails on the old text (17 lines found) and passes on the new. make -j4 passed; the Monotype test file 152 of 152; docs_check and tools_check clean. Not run: the whole make check, smoke, the story check. Two pictures looked at (Rustboro as Grass, Lounge 6 as Ice). Outside the ticket, read and not seen: lines after a trade still name Emerald's species (VOLBEAT, PLUSLE, BAGON, SKITTY).
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-4' (it was '-').
