@@ -17,7 +17,10 @@ in a document works; no document says what is no longer true.
 **Before a merge that changes a script**, run `python3 tests/docs_check.py --since origin/dev` on the branch and read
 the pages it lists.
 
-**The documents and what each owns**: `docs/README.md`. A fact lives in one document; the others point to it.
+**The documents and what each owns**: `docs/README.md`. A fact lives in one document; the others point to it. Two sets
+of pages are each for one kind of reader and are not mixed: `docs/learn/` for a student, `docs/ops/` for an engineer.
+Six pages of `docs/ops/reference/` are written by `python3 agents/orchestrator/reference.py` from the files they
+describe (`docs/WORKFLOWS.md` says which): the source is changed and the script run, never the page.
 
 **Rules.** `CLAUDE.md` holds rules, not how-tos, and stays under 80 lines. Every top folder has a README of what it is
 and how it connects to the rest. The repository is public: no names, addresses, ids or raw session logs anywhere.

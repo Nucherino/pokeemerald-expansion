@@ -933,7 +933,9 @@ decides was changed without a yes, and it is the owner's to judge (point 71). On
 two second readers of the last landing's guarded files, and one fault of the push gate's script that the
 landing's first tries showed, were filed as proposed tickets with `needs_owner: yes` (TLS-274, TLS-275, TLS-276
 and TLS-277: point 73 of `owner-questions-4.md`). One more, found by the QA of TLS-246 after that page was
-stored, changes two check scripts and waits too (TLS-278: point 74, in section 10 of `report.md`).
+stored, changes two check scripts and waits too (TLS-278: point 74, in section 10 of `report.md`). The tracing of
+the audits' 156 findings on the last day (section 10, Dec 31, 09:39) added three points there: the yes on TLS-136
+asked again (75), TLS-279 (76) and TLS-280 (77).
 
 ## 10. Log
 

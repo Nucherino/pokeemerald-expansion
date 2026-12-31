@@ -5,7 +5,12 @@
 against the boss's strongest).
 
 **Read, cheapest first**
-1. `agents/results/gym_attempts.md` and `gym_attempts.csv`: each real game's team and level at every boss, win or loss.
+1. `agents/results/gym_attempts.md` and `gym_attempts.csv`: each real game's team and level at every boss, win or loss,
+   for the rounds up to round 4. Round 5's are in `bosses_r5b.md`, `teams_r5b.md` and `levels_r5b.csv` beside them.
+   **All these games were played before BAL-034 changed the bosses (Dec 29)**: they show how players fought and at what
+   levels, not how hard the game is now. No stored game was played on the game as it is, so the next play test's games
+   are the first. Old tickets cite two reports, `balance_r2x54.md` and `balance_r3x54.md`, that DOC-002 took out on
+   Dec 27; they are in the history on GitHub (commits `1554ddc5` and `3292e009`).
 2. The measured fights against the bands. The report on the game as it is now is `agents/results/calibration_bal034/`.
    The other `calibration_*` folders there measured the game before BAL-034: propose no ticket from them (which is which:
    `agents/sim/README.md`). `uv run agents/sim/calibration/report.py CSV… --out DIR` makes a report from a simulation's

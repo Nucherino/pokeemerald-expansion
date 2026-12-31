@@ -1,0 +1,63 @@
+---
+id: DOC-051
+team: docs
+owner_team: documentation
+title: The guides say what the stored evidence cannot show, and what the tracing of the findings left over
+status: implementing
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: what the tracing of the audits' findings left over
+evidence: three QA agents traced each of the 156 findings of the audit's three stored audits at `522d1aa4` (Dec 31, 09:39 to 09:46 UTC): 11 had no end anywhere and 16 were carried only in part. The points of this ticket: BAL-F5, BAL-F9 and balance-missed-1 (balance), ART-F4, ART-F6, ART-F8, ART-F9 and ART-O4 (art), player-experience-missed-3, G-DOC-2 and G-ORC-6 (the orchestrator and the documents). Checked again by the orchestrator: `agents/results/gym_attempts.csv` holds the games `all54`, `r2x54`, `r3x54`, `r4e`, `r4f` and `r4s` and none of `r5b`; 38 stored tables of fights (60,526 rows) have no `config` column and no settings file; `balance_r2x54.md`, `balance_r3x54.md` and `monotype_ui_options.py` were taken out on Dec 27 with DOC-002 (`16d4482c`, `0c49bec5` on GitHub), so a finding that calls them unrecorded is wrong
+depends_on: -
+paths: agents/sim/README.md, agents/teams/README.md, agents/teams/balance.md, agents/teams/ui.md, agents/teams/docs.md, docs/NEXT_SESSION.md
+assignee: orchestrator
+reviewer: -
+tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+The next session begins with the teams reading stored evidence, and the guides do not say what that evidence
+cannot show. The balance team's first source is a table of real games that were all played before the bosses were
+changed on Dec 29. Thirty-eight older tables of fights hold no word of what made them. Old tickets cite two
+reports and a script that a clean-up took out. Beside that, four small facts that the audit measured or found
+stand only in its own records: what it costs to ask an agent again, how an agent's tokens can be told apart, that
+no round is on record in which a lead named sheets for an inspector, and that round 4's interviewers ran on
+another model than the seat has now.
+
+## Expected outcome
+Who reads a guide of a team learns there what the evidence covers and what it does not. No rule is new: each
+sentence is a fact with its source, and what a rule would have to say is left to the owner's points.
+
+## Proposed change
+- `agents/sim/README.md`: the 38 tables without a settings file, and that no later fight can be matched with them.
+- `agents/teams/balance.md`, step 1: which rounds the real games are from, that all were played before BAL-034,
+  and where the two reports are that old tickets cite.
+- `agents/teams/ui.md`: the script of decided options went on Dec 27.
+- `agents/teams/README.md`: an agent is known in the cost table only by the words it was started with; what asking
+  an agent again cost; no round on record shows the way pictures are to be looked at; round 4's interviewers.
+- `agents/teams/docs.md`: the two sets of pages and the six that a script writes.
+- `docs/NEXT_SESSION.md`: one clause beside the table of real games.
+- `agents/results/audit-dec30/risks.md` and the page written from it: what rules alone hold, for paths 9 and 11 and
+  for the art teams' generators.
+
+## Accepted when
+- Each added sentence is found true against the file, the commit or the table it names.
+- The three checks named under `tests` pass.
+- A reviewer that did not write them has read the sentences, and also the four commits of this audit whose
+  document edits no record shows as read (`6be0ba49`, `c6d08474`, `a17f0343`, `e58dd02e`).
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-br.md.
+- 2026-12-31, orchestrator: proposed to approved. Documents only, facts with their sources, no new rule (O29).
+- 2026-12-31, the orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-31, orchestrator: paths set to 'agents/sim/README.md, agents/teams/README.md, agents/teams/balance.md, agents/teams/ui.md, agents/teams/docs.md, docs/NEXT_SESSION.md' (it was 'agents/sim/README.md, agents/teams/README.md, agents/teams/balance.md, agents/teams/ui.md, agents/teams/docs.md, docs/NEXT_SESSION.md, agents/results/audit-dec30/risks.md, docs/ops/reference/unsafe-paths.md').
+- 2026-12-31, orchestrator: The risk register's sentences (paths 9 and 11 and the art teams' generators) and the page written from it are built under DOC-008, which holds that file and is still at work: the tool refuses two tickets at work on one file. The last point of 'Proposed change' is that ticket's.
+- 2026-12-31, orchestrator: approved to implementing.

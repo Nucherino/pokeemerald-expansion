@@ -75,7 +75,9 @@ Inspect prior evidence, where it is present:
 - `agents/results/audit-dec30/`: the audit's records. The handoff's "Start here" says which to read first. Among
   them: `ledger.md` (its section 4 holds every decision of the owner, word for word), `plan.md`, `registry.md`,
   `risks.md`, `phase7.md`, and the folders `audit/`, `baseline/` and `probe/`
-- `agents/results/rounds.md`, `agents/results/agent_reports.md`, `agents/results/gym_attempts.md`
+- `agents/results/rounds.md`, `agents/results/agent_reports.md`, `agents/results/gym_attempts.md`. No stored game was
+  played on the game as it is now (`agents/teams/balance.md`, item 1): they are evidence of how players play, not of
+  today's difficulty
 - The calibration reports under `agents/sim/calibration/`, the players' findings, the picture sheets, the
   animation reports and the proposals under `agents/tickets/proposals/`. No picture sheet and no animation report
   is stored in the repository: each is made by its script, and the players' album sheets only on the machine that

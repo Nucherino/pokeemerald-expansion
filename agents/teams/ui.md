@@ -17,7 +17,8 @@ same command without `--team` lists those), and the pictures go to an inspector 
 a wish many players share (give the count in `seen`).
 
 **Small faults need no yes** (a clipped letter, a stray tile, an overlap). **A new element or a new layout does**: bring
-the owner three options as pictures, as for the TM shop.
+the owner three options as pictures, as for the TM shop. The script that drew them for old tickets
+(`monotype_ui_options.py`) went on Dec 27 with DOC-002, so a new option needs a drawing of its own.
 
 **How screens are changed.** The redrawn art comes from scripts in `app/dev_scripts/monotype_*_gfx.py` that read the
 original art from git: a coder changes the script and runs it (on a ticket), never the picture. A change is done when a new picture of the

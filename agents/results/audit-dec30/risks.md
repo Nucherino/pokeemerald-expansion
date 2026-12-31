@@ -342,9 +342,9 @@ No path is closed in full. For each, what a script holds now and what words alon
 | 6 | no force-push and no deletion on `master` and `dev` | GitHub's checks are off (the owner's choice) |
 | 7 | a paid job runs only on a commit `dev` holds | no signed commit, no trusted author |
 | 8 | a yes has an end and a digest of its job; no second start by itself | a hand that rewrites a digest; a yes copied to a second entry of the same work (TLS-239, held for the owner's answer) |
-| 9 | a stranger is not taken for a job's program; a job's programs are ended with it | a tool or a build started by hand |
+| 9 | a stranger is not taken for a job's program; a job's programs are ended with it | a tool or a build started by hand; a `done` typed into the queue without the job's record |
 | 10 | a model is seen wherever one can be set | two small spellings and a way to hide the folder rule (TLS-221); a file put beside a script the build runs (TLS-252): both wait for the owner's answer |
-| 11 | verdicts name their commit; QA is asked before a ticket closes; a yes holds a ticket still | who typed a verdict |
+| 11 | verdicts name their commit; QA is asked before a ticket closes; a yes holds a ticket still | who typed a verdict; a state written into a ticket's file by hand, without a move in its Log |
 | 12 | the 25 seats were probed once; the probe's check refuses made-up answers | a plain cloud session has no role file |
 | 13 | no script may import the simulator's file | the worker's endless asking (approved for the next change) |
 | 14 | a failed start is recorded as failed; no second try; a bound for a game; a round's own approval | no players' job has ever run through the queue |
@@ -352,3 +352,9 @@ No path is closed in full. For each, what a script holds now and what words alon
 
 "Built" is true where the tickets named in a path's **Tickets** row read `complete`; a ticket that reads otherwise
 there is named with its state.
+
+Beside the fifteen, two things of the teams' own rounds are held by the rules alone, and no script refuses them:
+starting a lead, an inspector or an artist, and running a generator of `app/dev_scripts/` that writes the game's
+pictures or an apply script that writes game data (the art lead's finding ART-F9, confirmed in part). The audit built nothing for it: a
+round starts only on the owner's word, and what a generator writes is seen in `git status` and read by a reviewer
+before it reaches `dev`.
