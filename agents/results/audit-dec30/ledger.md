@@ -49,7 +49,7 @@ tool's rules and the allowed commands; the repository as it is; the audit's brie
 
 A game fix is allowed only as section 4, O14 says: a red check whose fault is in the game.
 
-## 4. The owner's decisions of Dec 30, 2026 (the words are the option the owner chose)
+## 4. The owner's decisions of Dec 30 and 31, 2026 (the words are the option the owner chose)
 
 | No. | Question | The owner's choice, word for word | What it does not cover |
 |---|---|---|---|
@@ -141,6 +141,8 @@ A game fix is allowed only as section 4, O14 says: a red check whose fault is in
 | O84 | The first work after the audit (asked by question card, three options in the owner's form; answered at 20:12 UTC) | "Best for us: the held tickets. First the tickets you held for after the audit (saving at each Badge, the animation check, the simulator worker with the import fix), then the request for a player round." | - |
 | O85 | Unasked, the owner's message of 20:15:51 UTC, after O83 | "Also you are not locked to 5 machines for very large simulations or player runs you should use as many VMs/sessions are allowed" | checks in parts stay at five machines (the words name simulations and player runs). It starts nothing: a simulator job or a player round still starts only on the owner's own yes for that job (O83). "As many as are allowed" is read as: no more than the pool's slots in `agents/config/resources.yaml` (18, the owner's number of Dec 29) and no more than the account runs at once |
 | O86 | Unasked, the owner's message of 20:21:22 UTC: what comes after the audit, and two things asked of it | "How much longer until the audit is finished and the infrastructure is completed? Once this is done I will start running large player tests and battle simulations utilizing every team to improve the ROM hack while aggregating information from popular ROM hacks and forums as well as deterministic feedback from the battle simulations for difficulty level. I will need your help for handoff and the [the model's name] master prompt for a fresh session to accomplish that goal as well, I would consider that your main point of improving the infrastructure, to make the game the most popular and enjoyable ROM hack possible." (the model's name is left out here: none is written into this repository) | answered at once: the final report before the reset, about 17:00 UTC on Dec 31. It asks for a handoff and a master prompt for a fresh session, and it sets the order of what is still built: what large player rounds and simulator runs need comes first. It starts no player, no simulation and no research: each starts in the next session, on the owner's own yes for that job |
+| O87 | Unasked, the owner's message of Dec 31, 03:06:37 UTC, sent with a file: the owner's own draft of the prompt for the session after the audit (387 lines; kept out of this repository, the next session's prompt is built on it) | "I want your master prompt to be based off of this master prompt I have created. Note that I also added a map and story team, possibly switch around the teams from what you have set up. We can possibly combine a few teams like UI, sprites, maps, and animation under "Art" with 1 fable team lead and do the same to other teams if you believe it to be more efficient and better for communication. Adjust your orchestration tools now that you understand the follow up prompt to improve the game. Also update your master prompt now hat you've seen this one I've made, update the Claude.md and other files to work with this intention, but at the same time update this prompt and some of the execution with your ideals since you've created the orchestration tools. I've attached the fable prompt for you to look at, improve, and integrate into the fable prompt you intend to give me when the orchestration tools are finished." | it asks for tools and files, now: Story and Maps as teams and a proposal round by owner team (TLS-257), a script for that round's steps (TLS-258), the next session's prompt on the owner's draft (DOC-039), and `CLAUDE.md` (O88). How the teams are grouped was left to the orchestrator ("if you believe it to be more efficient"). It starts no round, no research, no player and no simulation, and it changes nothing in the game. What the draft itself allows (research, audits, proposals, the two new teams) it allows the next session; what it forbids there (story, maps, art, balance or wild lists changed, a paid player or simulator job, a release) stays closed here too. No seat is added and no model or effort changes |
+| O88 | `CLAUDE.md`: three changes the owner's next round needs (asked in plain text on Dec 31, 03:16 UTC, three options in the owner's form: all three; only a and b; hold all three. a: rounds that only read, research and propose may run all groups side by side, while building, players and simulations stay one at a time; b: new maps join the list that needs the owner's yes; c: credits for public work, such as a hack's author, an asset's creator or a link, may be recorded, while private names and ids stay banned; answered at 03:18 UTC) | "Option 1: All three (heavily recommended) — your prompt needs each of them." | no other line of `CLAUDE.md`; the exact lines are shown to the owner before they are committed, with the last landing (O11). It starts no round |
 
 The answers of 16:25 UTC (O29 to O34). The owner sent the third reading of the week's usage at 16:16:48 UTC; the
 orchestrator answered at 16:21 with the state and six questions in the owner's three-option form, and the owner
@@ -3102,3 +3104,66 @@ Times are UTC, Dec 30.
   the plan's line of 90% of the week (about 670M), with about 50M to spare [ESTIMATED]. If a later count shows
   the week past 85% before the last landing, no agent is started that the landing, `master` and the report do not
   need.
+- Dec 31, 03:06. The owner sent their own draft of the prompt for the session after the audit and asked for it to
+  be the base of the orchestrator's (O87, word for word in section 4): two new teams (Story, Maps), teams grouped
+  under one lead each where that is better, the tools and `CLAUDE.md` adjusted now. The draft is the owner's
+  design of the NEXT session (research, audits and proposals by every team, no change of the game before the
+  owner picks); it authorizes nothing in this one beyond what the message itself asks. Read against the
+  repository [VERIFIED by reading]: every path the draft names exists; the grouping it suggests is already in
+  force as seats (`agents/config/models.yaml`, the owner's table of Dec 30: one lead's seat for each of art,
+  player-experience, balance and engineering), while the ticket tool and the teams' guide still knew nine teams
+  and one team at a time; the draft's paragraph on the allowance repeats the brief's unverified figure.
+- Dec 31, 03:16. Answered the owner with the plan and one question in their three-option form (O88): Story
+  (`STY`) and Maps (`MAP`) as teams of the ticket tool with briefs; a proposal round run by owner team under its
+  one lead, with a researcher for each team from seats that exist; a research guide with a source list and a
+  rights list; the owner's draft as the base of the next session's prompt. The owner chose all three changes of
+  `CLAUDE.md` at 03:18. Web reading measured before the plan was written [VERIFIED by execution]: a search from
+  this session returned forum threads with their content; an analyst's and an artist's seat, each started once
+  (about 32,000 tokens each by their own count), loaded the web tools through the tool search, searched, read a
+  page of smogon.com directly and were refused by pokecommunity.com (HTTP 403).
+- Dec 31, 03:21. The owner asked whether pages could be fetched with an account to log in with, and offered to
+  make one whose name and password the orchestrator would keep in a file or in memory. Measured from this machine
+  [VERIFIED by execution, 03:23]: pokecommunity.com answers a plain request with 403 and a bot-check page, for
+  its robots file and for a thread alike; reddit.com answers 403; the robots file of old.reddit.com disallows
+  every automated reader. So the refusal comes before any login and an account would not lift it. Answered at
+  about 03:27: no account, and no password in the chat, in a file of this public repository or in notes; three
+  ways in the owner's form: search first and direct reads where a site allows them, each source marked by how it
+  was read (heavily recommended; it needs no setup and the research guide holds it); the owner's own browser on
+  their own computer, where they sign in themselves [UNVERIFIED whether a cloud round's agents can use it]; an
+  official key where a site offers one, saved by the owner through the secure form [UNVERIFIED what the site's
+  terms allow]. The orchestrator goes on with the first; the other two stay open for the owner.
+- Dec 31, 03:28. Three tickets filed for the owner's request (proposals file `audit-dec30-be.md`): TLS-257 (Story
+  and Maps as teams of the ticket tool, their briefs, a research guide, a proposal round by owner team in the
+  teams' guide, a folder for a running round's working papers; the owner's words of O87 as its yes), TLS-258 (a
+  workflow script for the steps of a proposal round, tried with made-up reports only; no yes needed) and DOC-039
+  (the next session's prompt on the owner's draft; the owner's words of O87 as its yes). What the orchestrator
+  decided alone, recorded on TLS-257: the grouping follows the owner teams the ticket tool and the seats already
+  have (art: ui, sprites, animation, maps; player-experience: story, text; balance; engineering: bugs, tools;
+  docs and release without a lead); no seat is added; a running round's papers go to `agents/work/ROUND/` because
+  a file under `agents/results/` may not change once it is on `dev`. coder-217 builds TLS-257 in a worktree of
+  its own from 0cfafaa4, read by a reviewer that built none of it (started 03:30).
+- Dec 31, 03:33. QA N recorded [VERIFIED by reading its whole result, stored beside this ledger's working files]:
+  five QA agents and two reviewers' looks at f59783a3, 1,435,122 tokens by the workflow's own count (02:53 to
+  03:17). All fourteen tickets ready: TLS-216, TLS-247, TLS-218, TLS-222, TLS-235, TLS-237, TLS-157, TLS-232,
+  TLS-244, DOC-035, DOC-025, TLS-209, TLS-214, TLS-219; the nine that later merges had touched (TLS-235, TLS-157,
+  TLS-232, TLS-209, TLS-222, DOC-035, TLS-216, TLS-237, TLS-218) accepted by a reviewer's look at QA's commit. No
+  must-fix; one should-fix (DOC-035: the standing list's words for the brief's Phase 7 name two of its four
+  steps; put right with DOC-024, which holds that section). Each ticket's Log has the look's and QA's own lines
+  and the orchestrator's line on every note; all fourteen closed on QA's word on the audit's branch (O71), not
+  yet on `dev`. QA on the landing of TLS-216: scripts and settings in one push with no check machine for that
+  landing is safe and sufficient; until the push, the approval on `dev` holds every check after Dec 31 19:00 UTC.
+  Notes passed on: TLS-249 (a made-up kind that starts players as a module or runs the client program is accepted
+  beside `no end day`; a yes dated after today is reported with the wrong words), TLS-248 (three small points of
+  the lock script), TLS-250 (the corrected calibration brief is no longer held to its bytes). Filed from it:
+  TLS-259 (at the title screen `state` reads a game that is not loaded as no Badges and no money; approved, not
+  built) and TLS-260 (a pattern that can reach a steering folder counts as a record; proposed, the owner's to
+  decide). Three claims of the orchestrator's briefs to QA were wrong as written and are corrected in the Logs
+  (no frozen path differs in the range: one does, on the owner's yes, TLS-219; what TLS-232's wait does; what '20
+  of 20' counted in TLS-244): three more for the list of slips (O78). One QA agent's own slip: its scratch folder
+  grew to 329 MB against a limit of 50 MB, and it deleted the files at once. The guard sentences are stored for
+  the landing; QA's seven checkouts and one older one were removed (43G free).
+- Dec 31, 03:36. DOC-024 started (the owner's O44: every simulation is a job of the queue; a standing yes with an
+  end day for the orchestrator's own machine, of which none is recorded; a cloud job keeps its own yes): two
+  writers one after another on one branch from f530adbd, a reviewer that wrote none of it, a fixer (O75, O76). It
+  changes three documents and no script. A document writer works beside a coder here because no file of the one
+  is the other's.
