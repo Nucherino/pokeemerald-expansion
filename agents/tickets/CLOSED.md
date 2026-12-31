@@ -2,12 +2,14 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (441)
+## Complete (445)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-139](archive/TLS-139-the-ticket-tests-judge-the-real-tickets.md) | tools | engineering | The ticket tests judge the real tickets by the day the tests were written | blocker | 2 | small |  | coder-4 | code-reviewer |
 | [TLS-232](archive/TLS-232-after-a-lost-fight-the-play-tools-show-0.md) | tools | engineering | After a lost fight the play tools show 0 Badges and money far above the cap: find out why | high | 7 | normal |  | coder-191 | code-reviewer |
+| [BUG-021](archive/BUG-021-a-legendary-is-lost-for-good-when-the-wi.md) | bugs | engineering | A legendary is lost for good when the wild Pokémon leaves the fight by itself | high | 3 | small |  | coder-1 | code-reviewer |
+| [TXT-034](archive/TXT-034-for-17-types-the-game-still-speaks-of-a.md) | text | player-experience | For 17 types the game still speaks of a green Pokémon in the sky | high | 3 | small | **yes** 2026-12-31 | coder-2 | code-reviewer |
 | [TLS-107](archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) | tools | engineering | A change to a check's own script needs a second party's word | high | 2 | normal |  | coder-1 | code-reviewer |
 | [TLS-168](archive/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 | code-reviewer |
 | [TLS-198](archive/TLS-198-a-players-job-that-fails-at-its-start-wh.md) | tools | engineering | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | high | 2 | normal | **yes** 2026-12-30 | coder-158 | code-reviewer |
@@ -81,6 +83,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-203](archive/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 | code-reviewer |
 | [TLS-235](archive/TLS-235-a-round-s-manifest-counts-its-caretakers.md) | tools | engineering | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session | normal | 2 | normal |  | coder-195 | code-reviewer |
 | [TLS-246](archive/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 2 | small |  | coder | code-reviewer |
+| [TXT-035](archive/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small | **yes** 2026-12-31 | coder-3 | code-reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-008](archive/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator | code-reviewer |
@@ -175,6 +178,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-187](archive/TLS-187-the-workflow-s-test-says-where-its-two-r.md) | tools | engineering | The workflow's test says where its two readers still differ | low | 2 | small |  | coder-86 | code-reviewer |
 | [TLS-192](archive/TLS-192-the-evidence-check-s-opening-text-says-w.md) | tools | engineering | The evidence check's opening text says which lost tree is "not run" | low | 2 | small |  | coder-97 | code-reviewer |
 | [TLS-204](archive/TLS-204-the-gate-s-table-asks-for-the-settings-c.md) | tools | engineering | The gate's table asks for the settings check for a `.claude` folder written in any case | low | 2 | small |  | coder-138 | code-reviewer |
+| [BUG-020](archive/BUG-020-comments-in-the-code-name-levels-and-pai.md) | bugs | engineering | Comments in the code name levels and pairs the game no longer has | low | 1 | small |  | coder-4 | code-reviewer |
 | [DOC-020](archive/DOC-020-animation-proposals-get-the-cheap-checks.md) | docs | art | Animation proposals get the cheap checks before the owner's pick | low | 1 | small |  | doc-keeper-30 | code-reviewer |
 | [DOC-022](archive/DOC-022-the-pool-machine-s-brief-says-how-to-get.md) | docs | engineering | The pool machine's brief says how to get the commit, and the fleet's brief has the numbers the queue has | low | 1 | small |  | doc-keeper-48 | code-reviewer |
 | [DOC-026](archive/DOC-026-the-list-of-pages-a-change-touches-takes.md) | docs | documentation | The list of pages a change touches takes a path written from inside `app/` | low | 1 | small |  | coder-132 | code-reviewer |

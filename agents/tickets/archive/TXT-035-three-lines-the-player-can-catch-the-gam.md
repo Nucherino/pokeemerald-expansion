@@ -3,7 +3,7 @@ id: TXT-035
 team: text
 owner_team: player-experience
 title: Three lines the player can catch the game out on
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -40,6 +40,7 @@ path of the generated file above is a guess of the orchestrator and is put right
 - Both lines with an article read right for ICE and ELECTRIC (a test or a picture of each).
 
 ## Decided
+2026-12-31: complete. QA's ready recorded for commit d3e8d8bc7d.
 
 
 ## Log
@@ -57,3 +58,6 @@ path of the generated file above is a guess of the orchestrator and is put right
 - 2026-12-31, orchestrator: merged as one commit, d3e8d8bc7d (3 files); checks passed before it: python3 tests/docs_check.py.
 - 2026-12-31, the orchestrator: testing to review.
 - 2026-12-31, orchestrator: Taken in with the change beside the ticket's paths: app/src/monotype/data/boss_text.h, the header the generator writes (the ticket named story_lines.h, which the change does not touch).
+- 2026-12-31, qa-release: verdict ready for commit d3e8d8bc7d92583368785a01fdf1d5cdafd095d8: Verdict: `ready` for the batch and for TXT-035, TXT-034, BUG-020, BUG-021. No must-fix. No change outside the tickets and records. Checks, against the claims: - Fresh build: 92c70bdd..., same. - Monotype tests: 157/157. `smoke.py`: 55/55. `tools_check.py`: 252 OK, 3 skipped. - Story `--scenes sl BUG ELECTRIC`: 2/2 clean. With the new compares disabled in a ROM copy: both fail at all 7 spots. - BUG-020: a rebuild with the old comments gives the same sha1. - LANDING-9: 13/13 records passed. Should-fix (evidence, not code): - TXT-035: no stored test or picture of the two article lines. For ICE and ELECTRIC the generated strings read right. - TXT-034: the box pictures are the builder's word; no unit test covers these map lines. Changed lines measure 190 px at most (limit 208). Outside the tickets: `SootopolisCity/scripts.inc:1681` still says "that flying POKéMON". The reviewer noted the Cave of Origin grunt's "One will wake here" can follow the catch (not verified). Not checked: full `make check`, full story check, harness, double-ko, caught/ran/lost in play, `MON_FLED`.
+- 2026-12-31, orchestrator: QA's ready recorded for commit d3e8d8bc7d.
+- 2026-12-31, the orchestrator: review to complete. QA's ready recorded for commit d3e8d8bc7d.

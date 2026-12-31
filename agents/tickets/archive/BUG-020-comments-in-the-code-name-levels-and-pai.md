@@ -3,7 +3,7 @@ id: BUG-020
 team: bugs
 owner_team: engineering
 title: Comments in the code name levels and pairs the game no longer has
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -34,6 +34,7 @@ The comments only; no number changes. The tables of levels that a longer campaig
 - The built ROM is byte for byte the same as before.
 
 ## Decided
+2026-12-31: complete. QA's ready recorded for commit 8c557dad57.
 
 
 ## Log
@@ -53,3 +54,6 @@ The comments only; no number changes. The tables of levels that a longer campaig
 - 2026-12-31, code-reviewer: verdict accept for commit 8c557dad5732dd15e7a84ed8718542ec674c0986: accept (commit 981bcd01, the ticket's whole change). Both should-fix findings are answered. Only comment lines changed (4/4, 2/2, 1/1); the ROM, rebuilt after the last edit, has SHA-1 015f9ed3b7783a2c8a3d083925d49304634591b3, and the tree is clean. data/bosses.h:111-112: keep it; it gives the reason for the warning, docs/DESIGN.md:236 says the same, and rival_shift.py does write those five League rows; the halving itself could not be checked (the history starts Dec 28 with the comment already there). Note, monotype.c:310: "not the aces" overstates it, since 25, 33, 34, 42 and 50 equal the aces; "not always the aces" would be exact; it does not block. monotype.c:324-327 and legendary_spots.h:32 are true and agree with the code. For the merge: docs/DESIGN.md:236 says "a few types" meet a League member above the next, but by the sum of base aces and shifts it is 15 of 18. Not checked: no rebuild of my own, no make check, no emulator or story check.
 - 2026-12-31, orchestrator: merged as one commit, 8c557dad57 (4 files); checks passed before it: python3 tests/docs_check.py.
 - 2026-12-31, the orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit 8c557dad5732dd15e7a84ed8718542ec674c0986: Verdict: `ready` for the batch and for TXT-035, TXT-034, BUG-020, BUG-021. No must-fix. No change outside the tickets and records. Checks, against the claims: - Fresh build: 92c70bdd..., same. - Monotype tests: 157/157. `smoke.py`: 55/55. `tools_check.py`: 252 OK, 3 skipped. - Story `--scenes sl BUG ELECTRIC`: 2/2 clean. With the new compares disabled in a ROM copy: both fail at all 7 spots. - BUG-020: a rebuild with the old comments gives the same sha1. - LANDING-9: 13/13 records passed. Should-fix (evidence, not code): - TXT-035: no stored test or picture of the two article lines. For ICE and ELECTRIC the generated strings read right. - TXT-034: the box pictures are the builder's word; no unit test covers these map lines. Changed lines measure 190 px at most (limit 208). Outside the tickets: `SootopolisCity/scripts.inc:1681` still says "that flying POKéMON". The reviewer noted the Cave of Origin grunt's "One will wake here" can follow the catch (not verified). Not checked: full `make check`, full story check, harness, double-ko, caught/ran/lost in play, `MON_FLED`.
+- 2026-12-31, orchestrator: QA's ready recorded for commit 8c557dad57.
+- 2026-12-31, the orchestrator: review to complete. QA's ready recorded for commit 8c557dad57.

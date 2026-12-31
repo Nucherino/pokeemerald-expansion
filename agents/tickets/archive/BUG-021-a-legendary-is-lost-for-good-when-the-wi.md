@@ -3,7 +3,7 @@ id: BUG-021
 team: bugs
 owner_team: engineering
 title: A legendary is lost for good when the wild Pokémon leaves the fight by itself
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -41,6 +41,7 @@ version starts as a new game (the first opening question of the next session), n
 - Won, caught, ran and lost end as they do today.
 
 ## Decided
+2026-12-31: complete. QA's ready recorded for commit 0215e97852.
 
 
 ## Log
@@ -56,3 +57,6 @@ version starts as a new game (the first opening question of the next session), n
 - 2026-12-31, code-reviewer: verdict accept for commit 0215e97852a6fba6cf4b0e097c99be7f7dd2e160: Accept for commit 3ebd7e9a; nothing must or should be fixed. Looked up in constants/battle.h, battle_script_commands.c and battle_util.c: the foe's Teleport, Roar, Whirlwind, Dragon Tail, Circle Throw, Emergency Exit or Wimp Out give outcome 10 and the foe fleeing gives 6, and both now go to the "ran" label; the player's versions (5) and running (4) already went there; a double KO (3) and a loss (2) white out with the flag unset; won (1) and caught (7) still set the flag. "Ran" sets no flag or storm variable, so re-entry shows the Pokemon again and the spot count is right. The level-50 write stays in the battle copy. Ran story_check.py --scenes sl: new ROM DRAGON clean (91 s), BUG and NORMAL 2 of 2 clean (89 s); the pre-change ROM with the new check fails for ELECTRIC with "flag is set" at all 7 spots. Notes, outside this ticket: NavelRock_Top/scripts.inc:66 and BirthIsland_Exterior/scripts.inc:90 check only the player's Teleport; no step exercises MON_FLED; at Terra and Marine Cave the step proves the battle starts again, not that the sprite is seen. Not checked: full story check, make check, smoke, tools_check, a one-script revert.
 - 2026-12-31, orchestrator: merged as one commit, 0215e97852 (8 files); checks passed before it: python3 tests/docs_check.py.
 - 2026-12-31, the orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit 0215e97852a6fba6cf4b0e097c99be7f7dd2e160: Verdict: `ready` for the batch and for TXT-035, TXT-034, BUG-020, BUG-021. No must-fix. No change outside the tickets and records. Checks, against the claims: - Fresh build: 92c70bdd..., same. - Monotype tests: 157/157. `smoke.py`: 55/55. `tools_check.py`: 252 OK, 3 skipped. - Story `--scenes sl BUG ELECTRIC`: 2/2 clean. With the new compares disabled in a ROM copy: both fail at all 7 spots. - BUG-020: a rebuild with the old comments gives the same sha1. - LANDING-9: 13/13 records passed. Should-fix (evidence, not code): - TXT-035: no stored test or picture of the two article lines. For ICE and ELECTRIC the generated strings read right. - TXT-034: the box pictures are the builder's word; no unit test covers these map lines. Changed lines measure 190 px at most (limit 208). Outside the tickets: `SootopolisCity/scripts.inc:1681` still says "that flying POKéMON". The reviewer noted the Cave of Origin grunt's "One will wake here" can follow the catch (not verified). Not checked: full `make check`, full story check, harness, double-ko, caught/ran/lost in play, `MON_FLED`.
+- 2026-12-31, orchestrator: QA's ready recorded for commit 0215e97852.
+- 2026-12-31, the orchestrator: review to complete. QA's ready recorded for commit 0215e97852.

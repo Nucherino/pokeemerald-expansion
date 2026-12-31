@@ -37,3 +37,4 @@ The owner has said yes to the new words; each changed line fits its box (a pictu
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-follow-ups.md.
+- 2026-12-31, the orchestrator: QA of the ninth landing (Dec 31) saw one more line of the same kind: app/data/maps/SootopolisCity/scripts.inc line 1681 still says 'that flying POKéMON'. Its reviewer also noted, not verified, that the Cave of Origin grunt's 'One will wake here' can follow the catch.

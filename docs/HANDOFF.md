@@ -8,6 +8,11 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- 21:50 UTC. **The ninth landing is done.** `dev` holds BUG-020, BUG-021, TXT-034 and TXT-035 (`c68e2470`) and the jobs' records
+  with the queue's events (`d09b3cd7`). Story check: five parts on five check machines, all passed; 13 other checks passed here; QA
+  ready, no must-fix. The four tickets are closed, the machines' sessions are ended (their rows:
+  `agents/results/rounds/landing-dec31-9/caretakers.json`), the worktrees are removed. The session branch holds `dev` and, beyond it,
+  the round's papers and the closed tickets, which reach `dev` with the phase's last landing.
 - 21:13 UTC. **The owner has been asked to choose.** Track 1: the three directions went through two reviews each (all six said
   revise), one must-fix pass and one QA (A ready, B not ready narrowly, C not ready; no further pass). The owner's page is
   `agents/work/ideas-1/for-the-owner-directions.md` (also a private web page, with three phone sketches); the full table is
