@@ -3,7 +3,7 @@
 # Every rule whose paths match a changed path adds its checks. A changed path that no rule names gets every check:
 # an unknown path never gets fewer tests. The prose of this table is docs/WORKFLOWS.md, "Which checks for which change":
 # that table also has what a person looks at (a picture, a sheet, a report's pictures), which no rule here stands for.
-as_of: "2026-12-30"
+as_of: "2026-12-31"
 master:
   pushes_allowed: true
   why: "the owner, Dec 30: move dev to master (until then: not before GitHub Actions and the branch protections are verified; neither is verified)"
@@ -338,6 +338,11 @@ rules:
   - paths: ["docs/**", "**/*.md", "*.md", "agents/results/**", "agents/saved_runs/**", ".gitignore", ".gitattributes"]
     checks: []
     why: "documents and stored results: the checks run for every change read them"
+  # A running round's papers, lists and pictures too (TLS-294, the owner's yes of Dec 31): nothing there reaches the
+  # game, and the settings check reads them. A script there also asks for the orchestrator's tests, by the last rule.
+  - paths: ["agents/work/**"]
+    checks: [config]
+    why: "a running round's working papers"
   - paths: [".github/**"]
     checks: [config, orchestrator-tests]
     why: "the orchestrator's tests hold the workflow against this table; it runs on GitHub's machines, so only a run there proves the rest"
@@ -612,6 +617,8 @@ rules:
       - "agents/results/**/*.sh"
       - "agents/teams/**/*.py"
       - "agents/teams/**/*.sh"
+      - "agents/work/**/*.py"
+      - "agents/work/**/*.sh"
       - "tests/unit/**/*.py"
       - tests/play/anim_sheet.py
       - tests/play/check_double_ko.py

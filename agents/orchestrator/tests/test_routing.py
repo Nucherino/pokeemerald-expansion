@@ -92,6 +92,9 @@ LOADED = ["agents/players/backup.py", "agents/players/keep.sh", "agents/mcp/mcp_
 # Changed by TLS-138: a ticket's file, BOARD.md and CLOSED.md ask for no config and no orchestrator-tests: `ticket.py
 # check`, run for every change, now holds what only the orchestrator's tests compared them with, and check_config.py
 # reads nothing under agents/tickets/.
+# Changed by TLS-294: a file under agents/work/ (a round's working papers) may ask for no more than `config` beside the
+# checks of every change. A list or a picture there was a path no rule knew, so it asked every check; nothing there
+# reaches the game.
 FLOOR = r'''
 rules:
   - paths: ["app/**", Makefile]
@@ -178,6 +181,9 @@ rules:
   - paths: ["showcase/**"]
     checks: []
     why: "the showcase's page has no check of its own; it is looked at before it is updated"
+  - paths: ["agents/work/**"]
+    checks: [config]
+    why: "a running round's working papers"
 '''
 
 
@@ -445,6 +451,20 @@ class Routing(unittest.TestCase):
         for path in ("new_folder/.claude/settings.json", "agents/new/.claude/settings.json", "agents/new/tool.py", "tests/play/new.py", "new.mk",
                      ".Claude/settings.json", ".CLAUDE/commands/run", "new_folder/.Claude/settings.json", "agents/new/.cLaUdE/settings.local.json"):
             with self.subTest(path=path):
+                self.assertEqual(needs(path), set(TABLE["checks"]))
+
+    def test_a_rounds_working_papers_ask_for_the_quick_checks_only(self) -> None:
+        quick = {*TABLE["always"], "config"}
+        papers = [f"agents/work/ideas-1/{name}" for name in ("evidence/list.csv", "picture.png", "notes.txt", "page.md")]
+        for path in [*papers, "agents/work/list.csv"]:
+            with self.subTest(path=path):
+                self.assertEqual(needs(path), quick)
+        self.assertEqual(set(pre_push.needed(papers, TABLE)[0]), quick)
+        for path in ("agents/work/ideas-1/tool.py", "agents/work/ideas-1/evidence/run.sh", "agents/work/tool.py"):
+            with self.subTest(script=path):
+                self.assertEqual(needs(path), quick | {"orchestrator-tests"})
+        for path in ("agents/list.csv", "agents/workshop/list.csv"):
+            with self.subTest(beside=path):
                 self.assertEqual(needs(path), set(TABLE["checks"]))
 
     def test_what_the_orchestrators_tests_read_asks_for_them(self) -> None:
