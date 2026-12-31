@@ -3,7 +3,7 @@ id: TLS-256
 team: tools
 owner_team: engineering
 title: The audit's workflow scripts become tools of the repository
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -62,3 +62,4 @@ writes an approval. The stored copies stay as records.
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
 - 2026-12-31, orchestrator: For the builder, Dec 31. Built now: the helpers in Python and after_accept.py, with their tests and guides, which is what 'Accepted when' asks for. The four scripts for the Workflow tool are split off as TLS-301, which waits for the owner: their texts describe the audit's machine, the tool needs the owner's word each time, and no line of 'Accepted when' is about them. The gate's table is changed only if it does not ask orchestrator-tests for the folder already.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. the owner's yes of Dec 31, 12:26 UTC: built today because it fits

@@ -3,7 +3,7 @@ id: DOC-058
 team: docs
 owner_team: engineering
 title: The next session's prompt and the handoff say what is done and begin with the game
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/ledger.md
 depends_on: -
 paths: docs/NEXT_SESSION.md, docs/HANDOFF.md, docs/README.md, agents/orchestrator/workflows/README.md, agents/work/ideas-1/campaign-brief.md, agents/work/ideas-1/next-steps.md
 assignee: the orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -48,3 +48,6 @@ real, and that a round's question for players must make sense at any point of th
 - 2026-12-31, orchestrator: assignee set to 'the orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. the prompt's draft is written; the handoff follows
 - 2026-12-31, orchestrator: paths set to 'docs/NEXT_SESSION.md, docs/HANDOFF.md, docs/README.md, agents/orchestrator/workflows/README.md, agents/work/ideas-1/campaign-brief.md, agents/work/ideas-1/next-steps.md' (it was 'docs/NEXT_SESSION.md, docs/HANDOFF.md, docs/README.md, agents/orchestrator/workflows/README.md').
+- 2026-12-31, orchestrator: implementing to testing. the points of its reader's second look are in; the last numbers and a third look come
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. its reader looks a third time when the last numbers are in

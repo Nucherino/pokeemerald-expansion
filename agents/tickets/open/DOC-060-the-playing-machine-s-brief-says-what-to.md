@@ -47,3 +47,5 @@ its line in the last report.
 - 2026-12-31, orchestrator: implementing to testing. written; docs_check finds nothing
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; a reader who did not propose the words looks at it
+- 2026-12-31, code-reviewer: verdict fix for commit 2e90fd976f4223b5fd24157e8c017c39f7b13661: The new words hold against play() and not_the_jobs_rom(), and steps 3 and 4 agree. Two gaps remain: a start line whose games are all refused reads as a failed start, and the page never says how to find the refused lines.
+- 2026-12-31, orchestrator: The line above: the reader's own words. Both gaps and its note are put right in the next commit: step 2 has the case, step 3 has the command, step 4 leaves the move to the orchestrator.

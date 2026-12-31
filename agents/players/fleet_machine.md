@@ -33,22 +33,25 @@ your session yourself.
    failure started no games, or its launcher is already gone: report its last lines and stop. Do not run it again:
    the queue gives a failed players job no second try, and the orchestrator looks before anything is started again.
    One case differs: with `already running with tag TAG` (it ends with 1), a launcher of that tag runs. Start
-   nothing more, report the lines and go on looking after its games (step 3). A line that works starts the games
+   nothing more, report the lines and go on looking after its games (step 3). And one more: where
+   `NOT PLAYED under this job` stands in `batch.log` for every game of the line that is not over, the launcher
+   ended because it may play none of them. Do not run the line again and move no game; run your other lines, go on
+   looking after the games that run, and name the refused ones as step 4 says. A line that works starts the games
    and a keeper that commits the backup and the reports, and nothing else, and pushes this session's branch every
    15 minutes. In a second command, `tail agents/results/batch.log` should show the sessions starting.
 3. **Keep the machine awake until the games end.** Wait in a background command on the games
    (`while pgrep -f "playthrough.py .*--tag" > /dev/null; do sleep 60; done`, with the longest timeout allowed).
    When it ends or times out, look at `tail -n 5 agents/results/batch.log`, whether the keeper runs
    (`pgrep -f keep.sh`), whether `agents/results/` holds `backup-failed.log` and what
-   `grep 'NOT backed up' agents/results/batch.log` finds, then wait again. `backup-failed.log` means a backup did
-   not reach GitHub: report its line and go on; the keeper's next round that works removes it. A `NOT backed up`
-   line means the launcher did not write a game over its saved copy: report the line and go on. Keeper gone while
-   games run: look at `tail -n 5 agents/results/keep.log`. With `NO BACKUP` there, the checkout is on `dev`, on
-   `master` or on no branch, and a new keeper refuses too: report the line, start none and go on looking after the
-   games. Else start one:
-   `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher dead
-   with games unfinished (a game that `batch.log` calls `NOT PLAYED under this job` does not count: step 4): do not
-   run the starting line again. A player's session that the launcher left may still run. A launcher in this
+   `grep 'NOT backed up' agents/results/batch.log` and `grep 'NOT PLAYED under this job' agents/results/batch.log`
+   find, then wait again. `backup-failed.log` means a backup did not reach GitHub: report its line and go on; the
+   keeper's next round that works removes it. A `NOT backed up` line means the launcher did not write a game over
+   its saved copy: report the line and go on. Keeper gone while games run: look at
+   `tail -n 5 agents/results/keep.log`. With `NO BACKUP` there, the checkout is on `dev`, on `master` or on no
+   branch, and a new keeper refuses too: report the line, start none and go on looking after the games. Else start
+   one: `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher
+   dead with games unfinished (a game that `batch.log` calls `NOT PLAYED under this job` does not count: step 4):
+   do not run the starting line again. A player's session that the launcher left may still run. A launcher in this
    checkout skips its game, but one in another checkout or on another machine does not see it, and a second session
    on a game is paid too. No command of the repository lists these sessions, so report it, with the last lines of
    `batch.log`, and wait. A log line saying a game waits for the plan's window is normal: leave it. Where the
@@ -61,8 +64,9 @@ your session yourself.
 4. **When every game has ended** (`done`, `stuck`, `spent` or `parked` in the table of
    `uv run agents/players/playthrough.py --report`; a game for which `agents/results/batch.log` says
    `NOT PLAYED under this job` counts as ended too, though the table leaves it as it was, usually `playing`: do not
-   move it, although the line says how, do not start it, and name it with that line in your last report): run that
-   report and `uv run agents/players/backup.py save`, make the album sheets of the players' Pokémon and bosses
+   move it and do not start it, whatever the line proposes, for that is the orchestrator's to decide, and name it
+   with that line in your last report): run that report and `uv run agents/players/backup.py save`, make the album
+   sheets of the players' Pokémon and bosses
    (`uv run agents/players/album.py --kinds front,back,evolve,dex,boss,levelup`; the machine the orchestrator names
    makes every kind) and add them with `git add -f agents/results/album`, commit everything under
    `agents/saved_runs` and `agents/results` (author: the author of `origin/master`'s last commit) and push it to
