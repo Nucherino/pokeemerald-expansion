@@ -1,0 +1,11 @@
+{
+ "guard": "check-scripts",
+ "commit": "224c968943b623ac3cf7a03a159c103821ac716a",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which wrote none of it) at 224c9689: the change to tests/play/story_check.py does not make a failing run pass. Each legendary is now fought twice: first it leaves by itself (outcome checked, flag unset, fight starts again), then every earlier condition is checked on the winning fight; Sky Pillar also gains a flag check. The new battle-memory writes apply only during the leaving fight. One change of route: the first Cave of Origin fight starts after a warp to the walked-to tile; the walk's position check remains.",
+ "paths": [
+  "tests/play/story_check.py"
+ ],
+ "recorded": "2026-12-31T21:14:55Z"
+}
