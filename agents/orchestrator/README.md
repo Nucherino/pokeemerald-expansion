@@ -47,6 +47,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `aggregate.py` | one round's games and jobs into its `manifest.json`; what is missing is said, not guessed |
 | `digest.py` | counts a round's stored interview answers and, for every round but `r4`, lists by theme those not marked second-hand |
 | `team_digest.py` | what a round's players left, sorted by team, and what no game met; `--team TEAM` one team's entries, `--out FOLDER` writes `teams.json` |
+| `map_table.py` | every map in one table (`--round ROUND` adds in how many games a player's call ended there), and `--draw MAP --out FILE.png` one map as a picture; it only reads |
 | `draw.py` | the seeded draw of temper and way of travel for a fleet's games |
 | `agent_cost.py` | what a session and its agents cost, from the records the session leaves on the machine |
 | `seat_probe.py` | plans and judges one probe of every seat |

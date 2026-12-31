@@ -80,6 +80,15 @@ python3 agents/orchestrator/locks.py run --job ID --kind KIND [--wait MINUTES] -
 
 Options: `--checkout`, `--job`, `--kind`, `--wait`.
 
+## `agents/orchestrator/map_table.py`
+
+```text
+Every map in one table, and a map as a picture: python3 agents/orchestrator/map_table.py [--round ROUND] [--out FILE]
+and: python3 agents/orchestrator/map_table.py --draw MAP --out FILE.png [--with-events] [--scale N]
+```
+
+Options: `--round`, `--out`, `--draw`, `--with-events`, `--scale`.
+
 ## `agents/orchestrator/pre_push.py`
 
 ```text

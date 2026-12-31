@@ -7,7 +7,14 @@ towns, caves, Gyms, interiors, and the places of the villains, the trials and th
 1. The game's own files, read as data: `app/data/maps/map_groups.json` (every map, by group: 519 maps on Dec 31,
    2026), each map's `map.json` beside it (its connections, warps, people, trainers and signs, its weather and
    music), `app/data/layouts/layouts.json` (its size and tilesets) and `app/src/data/wild_encounters.json` (what
-   lives where). No script puts them in one table yet, and none draws a map as a picture: neither is built.
+   lives where). One script puts them side by side and draws any of them, at no cost in tokens:
+   - `python3 agents/orchestrator/map_table.py --round r4 --out FILE.csv`: one row a map (size, tilesets, music,
+     weather, connections, warps, people, trainers, items, signs, wild lists and levels) and in how many games
+     of the round a tool call of the player ended there. That number is a floor: a map only walked through is not
+     recorded, so a low one, or 0, does not say that nobody went there. Without `--round` the column is empty,
+     without `--out` the table is printed;
+   - `python3 agents/orchestrator/map_table.py --draw MossdeepCity --out FILE.png --with-events`: the map as a
+     picture, its warps, signs, people and item balls marked; `--scale 4` makes it a quarter as wide.
 2. [`docs/STORY.md`](../../docs/STORY.md): what the story uses each place for, in play order.
 3. Places as players saw them: `uv run agents/players/album.py --new` puts what the runs saw on sheets. It reads
    the pictures of the runs in `agents/runs/`, which only the machine that played them holds (`agents/saved_runs/`

@@ -3,7 +3,7 @@ id: TLS-263
 team: tools
 owner_team: player-experience
 title: A Badge's review looks at the game through one team's eyes in turn, and a report can name its team
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: `agents/mcp/play/books.py`, the note after a Badge (a review and one s
 depends_on: -
 paths: agents/mcp/play/books.py, agents/mcp/play/notes.py, tests/play/check_play.py, agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: uv run tests/play/check_play.py; cd agents/orchestrator/tests && python3 -m unittest test_team_digest
 tokens: 0
 ---
@@ -57,3 +57,8 @@ of the round: the owner sees the note's new sentences first.
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:24 UTC
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built today on the owner's yes, in a worktree of its own
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit dd56e06742e6e5f0e2a5b691496a369c74a439dc: The three questions are the owner's words, one asked per Badge in turn; reports with and without a team work; the digest honours the team. Own runs: digest tests and check_badge_note pass. At the merge: interview.py will read a team answer as the last review.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The reviewer's two should-fixes lie outside the ticket's paths (agents/players/interview.py:176, the last review; agents/players/bosses.py:52, a score in a team's answer); they are built as a ticket of their own that lands together with this one. The words for five documents were put in by the orchestrator at the merge.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

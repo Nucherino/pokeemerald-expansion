@@ -1235,8 +1235,13 @@ team's entries, each as game, file and line; its stops are counted by place. `--
 `FOLDER/teams.json`, and a folder under `agents/saved_runs` or `agents/results` is refused: stored evidence is
 never added to. Without `--out` it writes nothing. An answer goes to a team by its question's opener
 (`agents/players/README.md`, "The interviewer's topics"); round 4's were asked before the openers and stand under
-no team. A report goes by its kind and by fixed words in it, so every count is a floor. What a play round gives
-each team: `agents/teams/README.md`, "The cycle".
+no team. A report that names its team goes to that team alone; any other by its kind and by fixed words in it, so
+every count is a floor. What a play round gives each team: `agents/teams/README.md`, "The cycle".
+
+**Every map.** `python3 agents/orchestrator/map_table.py [--round ROUND] [--out FILE]` writes one CSV row a map: its
+size, tilesets, music, connections, doors, people, items and wild lists, and with `--round` in how many of the
+round's games a tool call ended there (a floor: a map only walked through is not recorded). `--draw MAP --out
+FILE.png [--with-events] [--scale N]` draws one map. It only reads, and refuses an `--out` under `app/`.
 
 **Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets
 only two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and
