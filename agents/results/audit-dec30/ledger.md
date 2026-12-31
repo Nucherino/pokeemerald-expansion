@@ -2919,3 +2919,54 @@ Times are UTC, Dec 30.
   work), then a reviewer, one fix round and a second look. One writer at a time changes the commands document:
   TLS-222's is merged. Running beside it: TLS-247's review (the two outside tests), and the whole play check for
   TLS-244 on its merged commit.
+- Dec 31, 01:47. TLS-244 in review at 594c4bf6. Its own test on the merged commit, run by the orchestrator in the
+  ticket's worktree with the finished build (0 of 4 emulators in use at the start): `uv run
+  tests/play/check_play.py`, whole, 01:36:38 to 01:46:44 UTC: 31 parts ok, exit 0, the worktree clean afterwards
+  (the part `check_bag`, which fails now and then (TLS-246), passed). [VERIFIED]
+- Dec 31, 01:50. TLS-222's tests on the merged state c59a6d5f (the main checkout, no emulator running, 01:46:46
+  to 01:49:21 UTC): test_locks, test_scheduler and test_run_job: 231 tests, OK. TLS-216's documents were written
+  by two writers one after another (the commands document's 'Jobs and locks', its players' part and what stays
+  closed; the guide for owner-gated work) and accepted by a reviewer at 78276058 without a fix round (three
+  agents, 371,003 tokens by the workflow's own count; 01:41:59 to 01:49:09). TLS-247 (the two older tests outside
+  TLS-216's paths that quote the approval's earlier form) was built by coder-203 and accepted at 71cff317 with
+  notes only (two agents, 205,804 tokens; 01:23:20 to 01:49:25): each new assertion was shown to fail for the
+  simulator's kind covered again, an end moment, a recorded round, six slots and scripts that ignore the round.
+  Merged one commit each, TLS-216 as c442566b (code, pages and documents: twelve files, the blobs accepted at
+  78276058) and TLS-247 right after it as a31330d9 (01:50:22 and 01:50:23). [VERIFIED]
+- Dec 31, 01:59. TLS-216 and TLS-247 in review at a31330d9. Tests on the state after both merges, run by the
+  orchestrator in the main checkout (0 of 4 emulators in use; 01:50:42 to 01:57:13 UTC): test_scheduler,
+  test_reference, test_run_job, test_sim_jobs: 238 tests, OK; test_locks, test_sim_jobs: 72 tests, OK; the tools'
+  check: 184 tests, OK (3 skipped as root); the settings check five lines 0 faults; reference pages 0 differ;
+  documents 0 missing; the queue's dry run 'nothing to do'. At TLS-216's own commit alone the two tests of
+  TLS-247 are red: the two commits land together. With this the spending approval in the audit's branch has the
+  owner's form of Dec 30 (O83, O85): script-only checks on five slots with no end day; a paid round only by its
+  own entry, none recorded. [VERIFIED]
+- Dec 31, 01:59. TLS-237 (the collector of a round's evidence: a traceback, and a caretaker's row that names a
+  machine by an id-like word) built by coder-205 and accepted by a reviewer at 12c5a63a, notes only (two agents,
+  228,543 tokens; 01:48:55 to 01:56:07). The builder found, and the reviewer confirmed, that the traceback came
+  from an interviewer's row among the round's token rows, not from caretakers.json, and that the script's text
+  names no exit code for it: no exit code changes; the five stored rounds print and exit the same under --check.
+  Three sentences of the commands document become untrue, so the ticket's paths gained docs/WORKFLOWS.md (no
+  recorded yes holds them: O29) once TLS-216 had left `implementing`; a writer (doc-keeper-196) writes them on a
+  branch with the code (t/docs-j23, started 02:01:48). [VERIFIED]
+- Dec 31, 02:02. DOC-018, the last pass over the two sets of documents, started (01:58:34). Its paths were set
+  file by file (the guides 14 and 16 are TLS-216's and TLS-218's; three hand-written reference pages added).
+  Fifteen writers in three lanes side by side, each lane in a worktree of its own from a31330d9 with writers one
+  after another, no file in two lanes: the student's set; the engineer's guides 01 to 13 and 15; the engineer's
+  pictures, hand-written reference pages, the two new start pages and the index. Every page gets one pass (each
+  shown command that only reads is run again and its output compared; a command that writes is checked against
+  its script, never run), links to its neighbours, and the points of the ticket's Log that name it (89 numbered
+  points; the orchestrator compared each with the Log before the start). Then two reviewers a lane against the
+  brief's ten gates, fixers, a second look; the orchestrator combines the lanes and a reviewer looks at the
+  combination before the merge. The points about documents outside the two sets go to DOC-037. A decision of the
+  orchestrator's on the order of work, within O31 (writers beside the coders) and O75/O76 (one writer at a time
+  in a worktree; big tickets split). [VERIFIED for what was started; the results follow]
+- Dec 31, 02:02. Two more builders started beside the writers (two at once, the orchestrator's own limit since
+  the count of 01:36): TLS-209 (coder-207: one test of the tools' check made able to fail on a machine that sets
+  PYTHONUNBUFFERED) and TLS-214 (coder-209: one fingerprint more in the script that writes the reference pages);
+  both are among the six follow-ups the owner confirmed on Dec 30 (O74). Decided by the orchestrator and recorded
+  here: TLS-207 (the third of those six still open; it changes five scripts of the gate itself), TLS-238 (the
+  planner plans a failed share again), TLS-246 (a part of the play check that fails now and then: its acceptance
+  asks for 40 whole runs of about ten minutes with four emulators) and TLS-130 (waits for the owner) are NOT
+  built in this audit; they stay approved (O60) and the handoff names them first. Eleven worktrees of merged
+  tickets were removed (39 GB free). [VERIFIED]
