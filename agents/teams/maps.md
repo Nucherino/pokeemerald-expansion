@@ -21,8 +21,8 @@ towns, caves, Gyms, interiors, and the places of the villains, the trials and th
 
 **From a play round** ([the teams' guide](README.md), "The cycle"):
 `python3 agents/orchestrator/team_digest.py ROUND --team maps`. It names the maps no game entered and the places
-entered; then the answers on the places and on what a player saw, the reports that hold a maps word, the lines of
-`hints.md`, and the stops of `stops.log` counted by place. Play can only name a map no game entered, and how a
+entered; then the answers on the places and on what a player saw, the reports that name the maps team or, naming
+no team, hold a maps word, the lines of `hints.md`, and the stops of `stops.log` counted by place. Play can only name a map no game entered, and how a
 place looks is for an inspector (item 3 above).
 
 **Propose a ticket for** a place that looks like its neighbour, a route with nothing to find, a dead end without a

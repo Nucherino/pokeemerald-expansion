@@ -2,12 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (2)
+## Review (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  | coder | code-reviewer |
-| [TLS-259](open/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder | code-reviewer |
 
 ## Implementing (4)
 
@@ -92,5 +91,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 407, in [CLOSED.md](CLOSED.md)
+- Complete: 408, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

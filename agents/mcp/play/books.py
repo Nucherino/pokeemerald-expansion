@@ -19,6 +19,12 @@ gba = None  # mcp_server, set by play_tools.register()
 UI_SCREENS = ("the START menu", "the party screen and the menu on one Pokémon", "a Pokémon's summary, every page", "the bag, two pockets",
               "the battle screen with FIGHT open (in your next battle)", "a Pokédex entry, every page", "the quest log (START, QUESTS)",
               "the DexNav", "the PC's boxes (in a Pokémon Center)", "a shop's list (in a Mart)", "the PokéNav's map", "the trainer card and the Options (look, change nothing)")
+# One question a Badge for the team that reads the answer, in the owner's words (TLS-263): it changes with the Badge and the run,
+# as the screen does, so a game is asked all three within three Badges.
+TEAM_QUESTIONS = (
+    ("story", "Tell the story so far in two sentences: what has happened, and why you are going where you are going."),
+    ("text", "Quote the line of text that was hardest to understand, and say what you took it to mean. If every line was clear, say so."),
+    ("maps", "Name the one place you remember best or got lost in, and say why."))
 # The stuck rule: losses to one trainer, play time without progress (the launcher sets a shorter one: with the
 # tools playing the routine, half an hour without a new trainer, level or place is a finding, not a slow patch).
 STUCK_LOSSES, STUCK_SECONDS = 5, 60 * int(os.environ.get("PLAY_STUCK_MINUTES", "120"))
@@ -223,14 +229,17 @@ class KeepsBooks:
         if badges > s["badges"]:
             self.jot(f"(auto) Badge {badges} won. Party: {self.brief(self.party())}.")
             if ASK_HINTS and badges <= UNTIL_BADGES:
+                turn = zlib.crc32(self.e.folder.name.encode()) + badges
+                team, question = TEAM_QUESTIONS[turn % len(TEAM_QUESTIONS)]
                 self.warning = (f"\nNOTE: Badge {badges} is yours. Now your opinion of the stretch since the last one, before you go on: bug(kind=\"review\"), "
                                 "starting with your score out of 10 written like 8/10, from 1 (I'd stop playing) to 10 (I couldn't put it down). 7 is not "
                                 "allowed: decide between 6 and 8. Then what was fun, what dragged, what confused you, and whether your team felt "
                                 "powerful (the Pokémon you could choose from, how they look, their moves) against bosses that are strong too.\n"
-                                f"Then one screen: open {UI_SCREENS[(zlib.crc32(self.e.folder.name.encode()) + badges) % len(UI_SCREENS)]} with `keys` (look=True) and file "
+                                f"Then one screen: open {UI_SCREENS[turn % len(UI_SCREENS)]} with `keys` (look=True) and file "
                                 "bug(kind=\"ui\") while it is up: name the screen, what is hard to read, find or understand, and the one change that would "
                                 "make it clearer or more modern. The game's style is white cards, dark text and your type's colour. "
-                                "If it is good as it is, say so. Then close it and play on.")
+                                "If it is good as it is, say so. Then close it.\n"
+                                f"Then one question, answered with bug(kind=\"review\", team=\"{team}\"), no score needed: {question} Then play on.")
         if folder not in s["maps"] and not folder.startswith("map "):
             s["maps"].append(folder)
         s.update(badges=max(badges, s["badges"]), trainers=max(trainers, s["trainers"]), playtime=playtime)
@@ -239,7 +248,7 @@ class KeepsBooks:
         s["travel"] = os.environ.get("PLAY_TRAVEL", "flyer")  # explorer or flyer (travel.far_town): the boss numbers are read by it
         if s["state"] == "playing":
             worst = max(s["losses"].items(), key=lambda kv: kv[1], default=("", 0))
-            # (the Hall of Fame room too: the game clear flag is set there, but the credits end at the title, where the save reads 0)
+            # (the Hall of Fame room too: the game clear flag is set there, but the credits end in a reset, after which the save reads 0 until the game has loaded it)
             if self.flag(self.clear_flag) or badges >= UNTIL_BADGES or folder == "EverGrandeCity_HallOfFame":
                 s["state"] = "done"
             elif playtime - s["progress_at"] >= STUCK_SECONDS:

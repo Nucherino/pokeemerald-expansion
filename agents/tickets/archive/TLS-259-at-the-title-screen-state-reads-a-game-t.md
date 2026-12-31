@@ -3,7 +3,7 @@ id: TLS-259
 team: tools
 owner_team: engineering
 title: At the title screen `state` reads a game that is not loaded as no Badges and no money
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -43,6 +43,7 @@ game. Every other reading is as before.
 - The reading in a game in play is byte for byte as before (the other parts of the check hold it).
 
 ## Decided
+2026-12-31: complete. accepted by a reviewer and ready on QA's word, both at c8c1bd48
 
 
 ## Log
@@ -57,3 +58,6 @@ game. Every other reading is as before.
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
 - 2026-12-31, qa-release: verdict ready for commit c8c1bd4889469523584862574809bfa40130ec83: QA at c8c1bd48: both points are fixed. The reply now names `keys` with look=True, and the next reading lists the bag whole. check_title passes; the whole check and smoke ran one change earlier.
 - 2026-12-31, orchestrator: The line above: QA's own words. At 81b5951c QA had run the whole players' check and the smoke test (both passed) and found one should-fix (the reply named a tool that players do not have) and a note on the bag; the orchestrator put both right in c8c1bd48 and QA read and ran that commit.
+- 2026-12-31, code-reviewer: verdict accept for commit c8c1bd4889469523584862574809bfa40130ec83: I accept the change at c8c1bd48: the reply now names a tool players have, and clearing bag_shown makes the next reading list the bag whole. Read only, not run.
+- 2026-12-31, orchestrator: A second reviewer (the one of TLS-263) read the two lines that changed after QA's first words. The commit ba68ed54 says that this ticket is closed; it was not: the ticket tool refused the step until this verdict was there. Notes for later: no part of the check holds the reply's words about the keys, nor that the bag is listed whole after it.
+- 2026-12-31, orchestrator: review to complete. accepted by a reviewer and ready on QA's word, both at c8c1bd48

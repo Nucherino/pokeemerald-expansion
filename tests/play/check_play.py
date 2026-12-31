@@ -28,7 +28,8 @@ given and taken and a Mega Evolution, on saves/league.sav (check_mega), and wher
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
 and the League's rival (check_routes), Fortree's and Mossdeep's Leaders in one call each (check_rooms), and names, `buy` away from a counter, a walking trainer and what the replies
 say (check_tools), what a player is asked when its run is over, at a job's Badge and at the Hall of Fame
-(check_run_over), and that `state` gives no Badges or money where no game is loaded (check_title). The interviewer's question
+(check_run_over), the question a Badge's note asks for a team and a report that names one (check_badge_note), and that
+`state` gives no Badges or money where no game is loaded (check_title). The interviewer's question
 (ask.txt) reaches a reply once and its answer is filed. About fifteen minutes; `--only check_switch,check_faint` runs
 those parts alone (check_bag, check_boxes and check_lost need the save an earlier "main" left in agents/runs).
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
@@ -2417,6 +2418,54 @@ def check_title() -> None:
     print("ok: at the title screen and after a reset `state` says that no game is loaded, and reads it again once continued")
 
 
+def check_badge_note() -> None:
+    """The note after a Badge asks one of the owner's three questions in turn (TLS-263), and `bug` takes the team's word; on
+    the cable car's save, with the Badges written into memory."""
+    from play import books
+    run = "check-badge-note"
+    tools, _, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    questions = {"story": "Tell the story so far in two sentences: what has happened, and why you are going where you are going.",
+                 "text": "Quote the line of text that was hardest to understand, and say what you took it to mean. If every line was clear, say so.",
+                 "maps": "Name the one place you remember best or got lost in, and say why."}
+    kept, asked = (books.UNTIL_BADGES, books.ASK_HINTS), []
+    try:
+        books.UNTIL_BADGES, books.ASK_HINTS = 9, True  # a player's job; typed here, no note would be given
+        for badges in (1, 2, 3):
+            for i in range(8):
+                at, bit = g.save1() + g.flags_at + (g.badge_flag + i) // 8, (g.badge_flag + i) % 8
+                g.e.write(at, bytes([g.u8(at) & ~(1 << bit) | (i < badges) << bit]))
+            g.status.update(state="playing", badges=badges - 1, progress_at=g.playtime())
+            note = g.poll()
+            named = [team for team, question in questions.items() if f'bug(kind="review", team="{team}"), no score needed: {question}' in note]
+            assert f"NOTE: Badge {badges} is yours." in note and 'bug(kind="ui")' in note and len(named) == 1, note
+            assert sum(question in note for question in questions.values()) == 1, note
+            asked += named
+    finally:
+        books.UNTIL_BADGES, books.ASK_HINTS = kept
+    assert sorted(asked) == sorted(questions), asked
+
+    def report(expect: str, **arguments) -> None:
+        reply = tools["bug"](name=run, **arguments)
+        assert expect in reply, f"{arguments}: wanted {expect!r}, got: {reply}"
+
+    bugs = g.e.folder / "bugs.md"
+    bugs.unlink(missing_ok=True)
+    report("score out of 10", text="Check: no score.", kind="review")
+    report("team is one of ", text="Check: an unknown team.", kind="review", team="tools")
+    report("7 is not allowed", text="7/10. Check: a score in a team's answer.", kind="review", team="story")
+    assert not bugs.exists(), bugs.read_text()
+    report("Reported", text="8/10. Check: the Badge's review.", kind="review")
+    for team in asked:
+        report("Reported", text=f"Check: the answer for {team}.", kind="review", team=team)
+    report("Reported", text="9/10. Check: the last review.", kind="review")  # the team's answers do not count against it
+    report("Already reported twice", text="9/10. Check: a third review.", kind="review")
+    lines = bugs.read_text().splitlines()
+    assert len(lines) == 5 and lines[0].endswith("] (review) 8/10. Check: the Badge's review."), lines
+    assert all(line.endswith(f"] (review) [{team}] Check: the answer for {team}.") for team, line in zip(asked, lines[1:4])), lines
+    tools["stop"](name=run)
+    print("ok: three Badges ask the three questions, and a report is filed with and without a team")
+
+
 def on_save(check) -> None:
     """A check that plays on from the save made at Oldale's Center by main(): on a copy, as `start` empties its folder."""
     with tempfile.TemporaryDirectory() as folder:
@@ -2431,7 +2480,8 @@ PARTS = {  # in the order they run
     "check_long_text": check_long_text, "check_centers": check_centers, "check_arrows": check_arrows, "check_rematch": check_rematch,
     "check_faults": check_faults, "check_muddy_slope": check_muddy_slope, "check_pictures": check_pictures,
     "check_switch": check_switch, "check_routes": check_routes, "check_rooms": check_rooms, "check_tools": check_tools,
-    "check_replies": check_replies, "check_mega": check_mega, "check_run_over": check_run_over, "check_title": check_title}
+    "check_replies": check_replies, "check_mega": check_mega, "check_run_over": check_run_over, "check_title": check_title,
+    "check_badge_note": check_badge_note}
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

@@ -281,9 +281,10 @@ balance, story, text, maps, sprites and animation by fixed words in them, so eve
 does not keep its album's pictures: the sheets (`uv run agents/players/album.py`) are made on the machine that
 played, while it lives.
 
-Two tickets are approved for the next session and not built: TLS-263 (a Badge's review looks through one team's
-eyes in turn, and a report can name its team) and TLS-264 (a play round asks the questions its idea round left
-open).
+At each Badge the note also asks one of three questions in turn, the owner's words of Dec 31 (`TEAM_QUESTIONS` in
+`agents/mcp/play/books.py`): one for Story, one for Text, one for Maps. The answer is a report that names its team,
+and the digest puts it under that team alone; so a round holds reports made for these three teams, and not only those
+that a word sent there. TLS-264 (a play round asks the questions its idea round left open) is approved.
 
 ## Rules that keep the cost down
 

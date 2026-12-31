@@ -13,8 +13,10 @@ added to.
 The sorting, by fixed rules:
 - an interview answer goes by its question's opener: "About X:" is the topic X, and TOPIC_TEAMS says who reads it. An
   answer whose question has no opener, or a topic the table does not hold, is counted as such and stands under no team;
-- a report goes by its kind (ui to ui, bug to bugs) and, whatever its kind, by the fixed words of WORDS in its text to
-  balance, story, text, maps, sprites and animation; it can stand under several teams or under none;
+- a report that names its team (its text begins "[story] ", or another word of NAMED_TEAMS) stands under that team only;
+  how many did is said;
+- any other report goes by its kind (ui to ui, bug to bugs) and, whatever its kind, by the fixed words of WORDS in its
+  text to balance, story, text, maps, sprites and animation; it can stand under several teams or under none;
 - a line of hints.md goes to story and to maps; a line of stops.log is counted by place for maps and tools;
 - a line that cannot be read is counted as not read and named, never dropped.
 
@@ -44,6 +46,8 @@ TEAMS = ("balance", "story", "text", "maps", "sprites", "ui", "animation", "bugs
 TOPIC_TEAMS = {"the fight": ("balance",), "your team": ("balance",), "training": ("balance",), "the story": ("story",), "the words": ("text",),
                "the places": ("maps",), "the pace": ("balance", "story"), "what you saw": ("sprites", "ui", "maps")}
 KIND_TEAMS = {"ui": "ui", "bug": "bugs"}
+# The words a report can name its team by (agents/mcp/play/notes.py, REPORT_TEAMS, is the same list).
+NAMED_TEAMS = {team for teams in TOPIC_TEAMS.values() for team in teams} | set(KIND_TEAMS.values())
 # The words that send a report to a team: whole words, or stems marked *; a space stands for a space or a hyphen.
 # Words about fights and training that are too hard, too easy or a chore.
 BALANCE_WORDS = ("too hard", "too easy", "too strong", "too weak", "unfair*", "spike", "spikes", "grind*", "over level*", "overlevel*", "under level*",
@@ -77,6 +81,7 @@ CANNOT_SHOW = {"animation": "no player sees motion or hears sound, so nothing in
 
 REPORT = re.compile(r"- \[(\d+):(\d\d), (\d+) badges?, ([^\]]+)\] \(([\w-]+)\) (.+)")
 HINT = re.compile(r"- \[(\d+):(\d\d), (\d+) badges?, ([^\]]+)\] (.+)")
+NAMED = re.compile(r"\[(\w+)\] ")
 STOP = re.compile(r"(\w+) (\d+) (map \d+\.\d+|\S+)(?: (.*))?")
 OPENER = re.compile(r"\s*About ([^:]+):")
 FILES = {"interview.md": "answers", "bugs.md": "reports", "hints.md": "hints", "stops.log": "stops"}
@@ -112,8 +117,13 @@ def sort_line(file: str, line: str) -> dict | None:
         head, _, picture = found[4].rpartition(", ")
         place, picture = (head, picture) if head and picture.endswith(".png") else (found[4], None)
         kind, text = found[5], found[6]
-        teams = {team for team, words in PATTERNS.items() if words.search(text)} | ({KIND_TEAMS[kind]} if kind in KIND_TEAMS else set())
-        return {"badge": int(found[3]), "place": re.sub(r" \(-?\d+, -?\d+\)$", "", place), "kind": kind, "picture": picture,
+        named = NAMED.match(text)
+        named = named[1] if named and named[1] in NAMED_TEAMS else None
+        if named:
+            teams = {named}
+        else:
+            teams = {team for team, words in PATTERNS.items() if words.search(text)} | ({KIND_TEAMS[kind]} if kind in KIND_TEAMS else set())
+        return {"badge": int(found[3]), "place": re.sub(r" \(-?\d+, -?\d+\)$", "", place), "kind": kind, "picture": picture, "named": named,
                 "teams": [team for team in TEAMS if team in teams], "text": text}
     if file == "hints.md":
         if not (found := HINT.fullmatch(line)):
@@ -193,7 +203,8 @@ def pictures(made: dict) -> dict:
 
 def rules() -> list[str]:
     return ["a floor, by fixed rules: nothing here understands a report. An answer goes by its question's opener \"About X:\";",
-            "a report by its kind (ui to ui, bug to bugs) and, any kind, by these words (* a stem):",
+            "a report that names its team stands under that team only;",
+            "any other report by its kind (ui to ui, bug to bugs) and, any kind, by these words (* a stem):",
             *[f"  {team}: {', '.join(words)}" for team, words in WORDS.items()],
             "a hint goes to story and maps; a stop is counted by place for maps and tools."]
 
@@ -211,7 +222,8 @@ def summary(made: dict) -> list[str]:
         mine = of_team(made, team)
         out.append(f"  {team}: {len(mine['answers'])} answers, {len(mine['reports'])} reports, {len(mine['hints'])} hints, {len(mine['stops'])} stops")
     unknown = [answer for answer in answers if answer["topic"] and answer["topic"] not in TOPIC_TEAMS]
-    out += [f"reports under several teams: {sum(len(r['teams']) > 1 for r in reports)}; under no team: {sum(not r['teams'] for r in reports)}",
+    out += [f"reports that named their team: {sum(bool(r['named']) for r in reports)}",
+            f"reports under several teams: {sum(len(r['teams']) > 1 for r in reports)}; under no team: {sum(not r['teams'] for r in reports)}",
             f"answers without an opener (no team): {sum(not a['topic'] for a in answers)}; with a topic the table does not hold: {len(unknown)}",
             *[f"  topic not in the table: {a['game']}/{a['file']}:{a['line']} (About {a['topic']})" for a in unknown],
             "what no game met:"]
@@ -247,7 +259,7 @@ def first_words(text: str) -> str:
 def team_lines(made: dict, team: str) -> list[str]:
     mine = of_team(made, team)
     out = [f"{made['round']}, team {team}: {len(mine['answers'])} answers, {len(mine['reports'])} reports, {len(mine['hints'])} hints, {len(mine['stops'])} stops",
-           "a floor, by fixed rules (the opener of a question, the kind and the words of a report): nothing here understands an entry."]
+           "a floor, by fixed rules (a question's opener; a report's named team, else its kind and words): nothing here understands an entry."]
     if team in CANNOT_SHOW:
         out.append(f"a play round cannot show this: {CANNOT_SHOW[team]}.")
     out += not_read_lines(made)

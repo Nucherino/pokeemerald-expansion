@@ -101,6 +101,13 @@ class Made(unittest.TestCase):
         self.assertIn("answers without an opener (no team): 1; with a topic the table does not hold: 1\n", said)
         self.assertIn("  topic not in the table: fire-average-0-t/interview.md:4 (About the weather)\n", said)
 
+    def test_the_digest_says_how_many_reports_named_their_team(self) -> None:
+        self.assertIn("reports that named their team: 0\n", self.run_main("t1")[1])
+        self.write("agents/saved_runs/water-average-1-t/bugs.md", "- [1:00, 1 badges, Route104 (1, 1), bug-1.png] (review) [maps] The maze of the story.\n")
+        self.assertIn("reports that named their team: 1\n", self.run_main("t1")[1])
+        self.assertIn("water-average-1-t/bugs.md:1  (review, Badges 1, Route104) [maps] The maze of the story.\n", self.run_main("t1", "--team", "maps")[1])
+        self.assertNotIn("water-average-1-t/bugs.md", self.run_main("t1", "--team", "story")[1])
+
     def test_what_no_game_met(self) -> None:
         self.assertEqual(team_digest.collect("t1", self.root)["never_entered"], {"gMapGroup_Out": ["Route105"], "gMapGroup_In": ["OldaleTown_House1"]})
         said = self.run_main("t1")[1]
@@ -174,6 +181,24 @@ class Rules(unittest.TestCase):
             self.assertNotIn("maps", team_digest.sort_line("bugs.md", f"- [1:00, 1 badges, title screen] (ui) {text}")["teams"], text)
         for text in ("The Gym puzzle room is long.", "Victory Road's boulder puzzles dragged."):
             self.assertIn("maps", team_digest.sort_line("bugs.md", f"- [1:00, 1 badges, title screen] (ui) {text}")["teams"], text)
+
+    def test_a_report_that_names_its_team_stands_under_that_team_only(self) -> None:
+        line = "- [1:00, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] ({}) {}"
+        for kind, team in (("review", "story"), ("review", "text"), ("review", "maps"), ("bug", "balance"), ("ui", "sprites")):
+            made = team_digest.sort_line("bugs.md", line.format(kind, f"[{team}] The story's text box was too hard in the maze."))
+            self.assertEqual((made["teams"], made["named"]), ([team], team), kind)
+        for text in ("The story was too hard.", "[bag] The story was too hard.", "[tools] The story was too hard.", "A [text] box about the story was too hard."):
+            made = team_digest.sort_line("bugs.md", line.format("review", text))
+            self.assertIsNone(made["named"], text)
+            self.assertIn("balance", made["teams"], text)
+            self.assertIn("story", made["teams"], text)
+
+    def test_the_report_tool_takes_the_teams_this_script_knows(self) -> None:
+        tree = ast.parse((REPO / "agents/mcp/play/notes.py").read_text(encoding="utf-8"))
+        allowed = [ast.literal_eval(node.value) for node in tree.body if isinstance(node, ast.Assign)
+                   and any(getattr(target, "id", None) == "REPORT_TEAMS" for target in node.targets)]
+        self.assertEqual(sorted(allowed[0]), sorted(team_digest.NAMED_TEAMS))
+        self.assertLessEqual(team_digest.NAMED_TEAMS, set(team_digest.TEAMS))
 
     def test_every_screen_of_the_badge_note_has_a_word(self) -> None:
         self.assertEqual(sorted(team_digest.SCREEN_WORDS), sorted(team_digest.screens()))

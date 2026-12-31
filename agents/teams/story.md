@@ -21,8 +21,8 @@ decides; this team says what is there, what is weak and what could be added.
 
 **From a play round** ([the teams' guide](README.md), "The cycle"):
 `python3 agents/orchestrator/team_digest.py ROUND --team story`. Its lines: the answers on the story and on the
-pace, every line of `hints.md`, and the reports that hold a story word (reviews among them), each as game, file and
-line with its first words. Play cannot show what no game reached: for the mentor's scenes, the trials, the Gym
+pace, every line of `hints.md`, and the reports that name the story team or, naming no team, hold a story word
+(reviews among them), each as game, file and line with its first words. Play cannot show what no game reached: for the mentor's scenes, the trials, the Gym
 Leaders, the villain bosses (not the tag battle against Maxie and Tabitha at the Space Center) and the League, the
 story check's steps do (item 2 above).
 

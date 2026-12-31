@@ -686,6 +686,8 @@ Players cost tokens: **never start one without the owner's word.**
   against the ace, what a loss cost in wild battles, levels and minutes; every loss with both teams; the players'
   scores), `bosses_TAG.csv` (every try) and `teams_TAG.md` (per type, the species the players' teams were made of).
   After each Badge and at the end a player files a review that starts with a score out of 10; the tool refuses a 7.
+  At each Badge the note asks one question more, for the Story, Text or Maps team in turn; its answer is a review that
+  names the team and needs no score.
   A round with several start lines is read as one: `bosses.py r4e,r4f,r4s` writes `bosses_r4.md`, and `python3
   agents/players/moves.py 'r4?'` writes `moves_r4.md` (the moves used, from the sessions in `agents/runs`).
 - `agents/players/fleet.sh check TYPES="FIRE WATER"` runs one machine's story check and short boss simulation, and
