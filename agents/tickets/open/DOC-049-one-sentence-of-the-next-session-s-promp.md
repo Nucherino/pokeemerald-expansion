@@ -3,7 +3,7 @@ id: DOC-049
 team: docs
 owner_team: documentation
 title: One sentence of the next session's prompt and the order in the architecture picture
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -47,3 +47,4 @@ reviewer before the orchestrator, QA after) and the owner's label gains the miss
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of documents that changes no rule (the owner's O29): the third look's last wording points
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. written by the orchestrator itself at the audit's end; the reviewer and QA of the audit's records read it with them
+- 2026-12-31, orchestrator: implementing to testing. written by the orchestrator in 3a288d45; the documents' checks pass and the picture draws

@@ -2,12 +2,17 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (2)
+## Testing (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [DOC-049](open/DOC-049-one-sentence-of-the-next-session-s-promp.md) | docs | documentation | One sentence of the next session's prompt and the order in the architecture picture | normal | 1 | small |  | orchestrator |  |
+
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [DOC-049](open/DOC-049-one-sentence-of-the-next-session-s-promp.md) | docs | documentation | One sentence of the next session's prompt and the order in the architecture picture | normal | 1 | small |  | orchestrator |  |
 
 ## Approved (33)
 
