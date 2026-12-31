@@ -1,0 +1,12 @@
+{
+ "guard": "check-scripts",
+ "commit": "cd03affc0c558ca41f037fe89f5f7a91f175cd43",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-291 at 262395a2: No older assertion is removed or skipped. setUp sets EVERY=0, which is no pause, as before. check_play now stands in player_lives, repairing a part that fails at the base. Stricter: 8 new tests of looks and pauses, a no-fight brief, an infinite value and an ended-session step. TLS-233 at 2e90fd97: 96 lines added, none removed or changed: five new test methods. No older check is weaker or skipped, and each new test fails without the change. TLS-269 at 50fc5c7c: Against its parent: nine new tests; the stand-in player also records waiting question files (the one changed line); Interviewer tests stand in for player_lives. Newly refused: the faults those tests catch. No test removed, skipped or weakened; nothing looser. TLS-243 at 18d386e6: Newly refused: an authorized entry without a digest or changed since authorize, and a players' job whose queue entry and authorized entry name different rounds (the queue against this checkout's list, the play line against dev's queue). Nothing newly passes and nothing is looser; the digest is no signature, and the tests only gain cases (the made-up lists now carry the digest). TLS-286 at 18d386e6: Against what dev has now, the trial-dec31 job and its round entry are newly refused once this lands, and nothing newly passes. Against the state before the trial, resources.yaml, authorized_jobs.json, test_locks.py and test_sim_jobs.py are byte for byte the same, and tools_check.py and test_scheduler.py differ only by later tickets' added tests: nothing is looser. TLS-264 at b1a9b6ee: 136 lines added, none removed. Older tests now read a temporary questions.csv, never a real one. What may newly fail: the added tests. Without node the form test is skipped, so it passes unchecked there. The orchestrator: by script (git log), every change to these files from 4afa5c08 to the checked commit cd03affc belongs to one of the tickets named here.",
+ "paths": [
+  "tests/play/check_play.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2026-12-31T17:27:33Z"
+}
