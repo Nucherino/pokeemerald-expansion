@@ -159,7 +159,7 @@ two `fleet.sh play` rules. At `d5928b57` the first printed `approved: false` and
 | queued, not held | does not run | exit code 3 with one line | `run_job.py`, `REFUSED` |
 | queued, not held | the job's command | runs through the locks | `run_job.py`, `run` |
 | the job's command | fleet.sh play | a players job's command is the play line | `agents/config/resources.yaml`, `job_kinds`, `targeted-play`, `fleet-share` |
-| TLS-130 (not built) | the job's command | would add: the two players' kinds count four emulators (today three), as many as a job may ask games at once, and a queue entry starts only the job of its own name | `agents/tickets/open/TLS-130-a-players-job-runs-no-more-emulators-tha.md` |
+| TLS-130 (not built) | the job's command | would add: the two players' kinds count four emulators (today three), as many as a job may ask games at once, and a queue entry starts only the job of its own name | `agents/tickets/archive/TLS-130-a-players-job-runs-no-more-emulators-tha.md` |
 | orchestrator records it | start a session or schedule | the orchestrator alone starts them | the teams' guide, "Rules that keep the cost down" |
 | plain session | start a session or schedule | offered the tools | the teams' guide, "What an agent can really do"; `agents/results/audit-dec30/probe/driver.md` |
 | agent from a role file | start a session or schedule | not offered the tools | `agents/results/audit-dec30/probe/README.md`, `seats.json` (`withheld`); the teams' guide |

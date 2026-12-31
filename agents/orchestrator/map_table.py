@@ -4,9 +4,11 @@ and: python3 agents/orchestrator/map_table.py --draw MAP --out FILE.png [--with-
 
 The table is CSV, one row a map of app/data/maps/map_groups.json, printed unless --out names a file:
 - warps are the map's doors, stairs and holes; warps_to and connections name the maps they lead to;
-- item_balls are event objects drawn as one; people are all the other event objects (people, and Pokemon and dolls
-  that stand there) but the obstacles of OBSTACLES; trainers are those of them that challenge by sight, so one the
-  player has to talk to (a Gym Leader) counts among the people only; objects a story flag hides are counted too;
+- item_balls are event objects drawn as one; things are the event objects that are no living being (THINGS: statues,
+  dolls, ships, boxes and so on); people are all the other event objects (people, and Pokemon that stand there) but
+  the obstacles of OBSTACLES; trainers are the objects that challenge by sight, so one the player has to talk to
+  (a Gym Leader) counts among the people only; objects a story flag hides are counted too, but the slots a player's
+  decorations fill (FLAG_DECORATION) are neither people nor things;
 - wild is each kind a list of app/src/data/wild_encounters.json names for the map, with its lowest and highest level
   (the lists as written there, before anything the hack changes in play; where a map has several, all of them together);
 - games is, with --round ROUND, in how many games of the round's manifest a tool call of the player ended on the map; else it
@@ -15,7 +17,7 @@ The table is CSV, one row a map of app/data/maps/map_groups.json, printed unless
 
 --draw draws the map MAP (its name in map_groups.json) from its layout and tilesets, 16 pixels a square, without the
 border, the animations of water and flowers, and people. --with-events puts a square of the colour of MARKS on each
-warp, object, sign and item ball. --scale N keeps every Nth pixel.
+warp, person, sign and item ball; things, obstacles and decoration slots get none. --scale N keeps every Nth pixel.
 
 It reads only, and writes nothing but --out, which may not lie under app/. It starts nothing and costs nothing.
 """
@@ -35,10 +37,14 @@ from team_digest import MAP_GROUPS, RUNS
 
 REPO = Path(__file__).resolve().parents[2]
 COLUMNS = ("group", "map", "name", "width", "height", "primary_tileset", "secondary_tileset", "music", "weather", "connections", "warps",
-           "warps_to", "people", "trainers", "item_balls", "hidden_items", "signs", "wild", "games")
+           "warps_to", "people", "things", "trainers", "item_balls", "hidden_items", "signs", "wild", "games")
 KINDS = {"land_mons": "land", "water_mons": "water", "rock_smash_mons": "rock smash", "fishing_mons": "fishing"}
 ITEM_BALL = "OBJ_EVENT_GFX_ITEM_BALL"
 OBSTACLES = {f"OBJ_EVENT_GFX_{name}" for name in ("BERRY_TREE", "CUTTABLE_TREE", "BREAKABLE_ROCK", "PUSHABLE_BOULDER")}
+# The endings of the graphics constants that draw no living being: neither a person nor a Pokemon.
+THINGS = ("TRICK_HOUSE_STATUE", "SS_TIDAL", "SUBMARINE_SHADOW", "MR_BRINEYS_BOAT", "TRUCK", "MOVING_BOX", "CABLE_CAR", "FOSSIL",
+          "BIRCHS_BAG", "DEOXYS_TRIANGLE", "_DOLL", "_CUSHION", "POKE_BALL", "TOWN_MAP", "POKEDEX", "RUBY", "SAPPHIRE", "OLD_AMBER",
+          "SIGN", "TRAINER_TIPS", "CLIPBOARD", "METEORITE", "SEAGALLOP", "SS_ANNE", "FOSSIL_FRLG", "APRICORN_TREE", "LIGHT_SPRITE")
 # The sources that declare a tileset's arrays; most are in the first, the oldest tilesets in src/graphics.c.
 GRAPHICS = ("app/src/data/tilesets/graphics.h", "app/src/graphics.c", "app/src/data/tilesets/metatiles.h")
 # --with-events, drawn in this order, so a later one covers an earlier one on the same square.
@@ -58,6 +64,20 @@ def read_maps(root: Path) -> tuple:
     maps = [(group, name, load(root, f"app/data/maps/{name}/map.json")) for group in groups["group_order"] for name in groups[group]]
     layouts = {layout["id"]: layout for layout in load(root, "app/data/layouts/layouts.json")["layouts"] if "id" in layout}
     return maps, layouts
+
+
+def is_slot(o: dict) -> bool:
+    """A place for one of the player's decorations: nobody stands there until the game fills it."""
+    return str(o.get("flag")).startswith("FLAG_DECORATION")
+
+
+def is_thing(o: dict) -> bool:
+    return not is_slot(o) and str(o.get("graphics_id")).endswith(THINGS)
+
+
+def is_person(o: dict) -> bool:
+    """A person or a Pokemon that stands there."""
+    return not is_slot(o) and not is_thing(o) and o.get("graphics_id") not in OBSTACLES | {ITEM_BALL}
 
 
 def events(data: dict, maps: list) -> dict:
@@ -120,7 +140,8 @@ def rows(root: Path, round_id: str | None = None) -> list[dict]:
             "connections": "; ".join(f"{c['direction']}: {names.get(c['map'], c['map'])}" for c in data.get("connections") or []),
             "warps": len(warps),
             "warps_to": "; ".join(dict.fromkeys(names.get(w["dest_map"], w["dest_map"]) for w in warps)),
-            "people": sum(o.get("graphics_id") not in OBSTACLES | {ITEM_BALL} for o in objects),
+            "people": sum(map(is_person, objects)),
+            "things": sum(map(is_thing, objects)),
             "trainers": sum(o.get("trainer_type", "TRAINER_TYPE_NONE") not in ("TRAINER_TYPE_NONE", "0") for o in objects),
             "item_balls": balls,
             "hidden_items": sum(b.get("type") == "hidden_item" for b in signs),
@@ -240,7 +261,7 @@ def draw(root: Path, name: str, with_events: bool = False) -> tuple:
         objects = there.get("object_events") or []
         marked = {"warps": there.get("warp_events") or [],
                   "signs": [b for b in there.get("bg_events") or [] if b.get("type") == "sign"],
-                  "people": [o for o in objects if o.get("graphics_id") not in OBSTACLES | {ITEM_BALL}],
+                  "people": [o for o in objects if is_person(o)],
                   "item balls": [o for o in objects if o.get("graphics_id") == ITEM_BALL]}
         for kind, colour in MARKS.items():
             for event in marked[kind]:

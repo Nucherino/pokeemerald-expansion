@@ -1,8 +1,10 @@
-"""map_table.py on a made-up game of two maps, and its count of maps against the real map_groups.json."""
+"""map_table.py on a made-up game of two maps, and on the real maps: a row for each, and things apart from people
+(map_check.py names them so too)."""
 import contextlib
 import csv
 import io
 import json
+import re
 import struct
 import sys
 import tempfile
@@ -11,6 +13,7 @@ import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import map_check  # noqa: E402
 import map_table  # noqa: E402
 
 RED, BLUE, GREEN, BLACK = (255, 0, 0), (0, 0, 255), (0, 255, 0), (0, 0, 0)
@@ -50,7 +53,10 @@ def game(root: Path) -> None:
             "weather": "WEATHER_SUNNY", "connections": [{"direction": "up", "map": "MAP_HOUSE"}],
             "warp_events": [{"x": 1, "y": 0, "dest_map": "MAP_HOUSE"}, {"x": 9, "y": 9, "dest_map": "MAP_HOUSE"}],
             "object_events": [person, {**person, "trainer_type": "TRAINER_TYPE_NORMAL"},
-                              {**person, "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL"}, {**person, "graphics_id": "OBJ_EVENT_GFX_CUTTABLE_TREE"}],
+                              {**person, "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL"}, {**person, "graphics_id": "OBJ_EVENT_GFX_CUTTABLE_TREE"},
+                              # two things, on the square of a warp: in the picture it keeps the warp's colour
+                              {**person, "graphics_id": "OBJ_EVENT_GFX_TRICK_HOUSE_STATUE", "x": 1},
+                              {**person, "graphics_id": "OBJ_EVENT_GFX_PIKACHU_DOLL", "x": 1}],
             "bg_events": [{"type": "sign", "x": 0, "y": 0}, {"type": "hidden_item", "x": 0, "y": 0}, {"type": "secret_base"}]}
     write(root, "app/data/maps/Town/map.json", town)
     write(root, "app/data/maps/House/map.json", {"id": "MAP_HOUSE", "layout": "LAYOUT_TOWN", "connections": 0,
@@ -109,7 +115,7 @@ class Made(unittest.TestCase):
         self.assertEqual(town, {
             "group": "Towns", "map": "Town", "name": "A TOWN", "width": "2", "height": "1", "primary_tileset": "Ground",
             "secondary_tileset": "Roof", "music": "MUS_TOWN", "weather": "SUNNY", "connections": "up: House", "warps": "2",
-            "warps_to": "House", "people": "2", "trainers": "1", "item_balls": "1", "hidden_items": "1", "signs": "1",
+            "warps_to": "House", "people": "2", "things": "2", "trainers": "1", "item_balls": "1", "hidden_items": "1", "signs": "1",
             "wild": "land 2-5; fishing 10-20", "games": ""})
         self.assertEqual((house["connections"], house["warps_to"], house["wild"]), ("", "MAP_DYNAMIC", ""))
         self.assertEqual((shared["warps"], shared["width"]), ("1", ""), "a map that shares another's events has them")
@@ -178,6 +184,28 @@ class Real(unittest.TestCase):
         groups = json.loads((map_table.REPO / map_table.MAP_GROUPS).read_text(encoding="utf-8"))
         names = [name for group in groups["group_order"] for name in groups[group]]
         self.assertEqual([row["map"] for row in map_table.rows(map_table.REPO)], names)
+
+    def test_statues_are_no_people(self):
+        gym = next(row for row in map_table.rows(map_table.REPO) if row["map"] == "MossdeepCity_Gym")
+        self.assertEqual((gym["people"], gym["things"]), (15, 21))
+
+    def test_a_slot_for_a_decoration_is_nobody(self):
+        rows = {row["map"]: row for row in map_table.rows(map_table.REPO)}
+        for name, counted in (("SecretBase_RedCave1", (1, 0)), ("LittlerootTown_BrendansHouse_2F", (2, 1))):
+            self.assertEqual((rows[name]["people"], rows[name]["things"]), counted, name)
+
+    def test_each_of_the_things_is_a_graphics_constant(self):
+        header = (map_table.REPO / "app/include/constants/event_objects.h").read_text(encoding="utf-8")
+        constants = re.findall(r"\bOBJ_EVENT_GFX_\w+", header)
+        self.assertEqual([end for end in map_table.THINGS if not any(c.endswith(end) for c in constants)], [])
+
+    def test_the_map_check_calls_a_thing_a_thing(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = map_check.main(["InsideOfTruck", "--known"])
+        self.assertEqual(code, 0, out.getvalue())
+        self.assertIn("InsideOfTruck: thing at (0, 0): stands on a wall [known:", out.getvalue())
+        self.assertNotIn("person", out.getvalue())
 
 
 if __name__ == "__main__":

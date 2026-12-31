@@ -49,7 +49,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `team_digest.py` | what a round's players left, sorted by team, and what no game met; `--team TEAM` one team's entries, `--out FOLDER` writes `teams.json` |
 | `map_table.py` | every map in one table (`--round ROUND` adds in how many games a player's call ended there), and `--draw MAP --out FILE.png` one map as a picture; it only reads |
 | `map_sketch.py` | a map that does not exist yet: `--tiles PRIMARY SECONDARY --out FILE.png` shows the two tilesets' metatiles with their numbers, `--plan PLAN` draws a plan written as text (`--out`) and writes `map.bin` and `border.bin` outside `app/` (`--layout DIR`); it only reads the game |
-| `map_check.py` | a map's doors, edges, people, items and paths, checked from the files: `[MAP ...]` for some maps (with what needs a field move, what is not judged and how its ways in are grouped), `--known` adds the base game's listed oddities; it only reads and is no check of the push gate |
+| `map_check.py` | a map's doors, edges, people, things, items and paths, checked from the files: `[MAP ...]` for some maps (with what needs a field move, what is not judged and how its ways in are grouped), `--known` adds the base game's listed oddities; it only reads and is no check of the push gate |
 | `level_curve.py` | the level a team of six and a roster reach at each boss, worked out from the game's files; `--plan FILE` adds stretches, `--need LEVEL` says how many more trainers before the League; a model, it only reads |
 | `research_check.py` | a proposal round's source and rights lists, and what its proposals cite and use; it only reads |
 | `draw.py` | the seeded draw of temper and way of travel for a fleet's games |

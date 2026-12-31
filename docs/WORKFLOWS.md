@@ -350,6 +350,7 @@ the checkout that pushes, so a changed script can stop asking for the guards too
 | a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE --before DIR` on the ROM built before the change and again on the one built after it, and look at `MOVE-compare.png` (and the two GIFs, for the timing) |
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
+| the trainers (`app/src/data/trainers.party`), a species' data, or a map's files (`app/data/maps/`, `app/data/layouts/`) | also, by hand, for the push gate does not ask for them (TLS-289): `python3 -m unittest discover -s agents/orchestrator/tests -p "test_level_curve.py"` and the same with `-p "test_map_*.py"` (half a minute; they read these files). A figure that is meant to change is changed in the same work, with the reviewer's word |
 | anything in `agents/mcp/` but its documents (the server, its script inside the emulator, the players' tools, the setup scripts) | `make -j4` and `python3 tests/tools_check.py`, then `uv run tests/play/smoke.py`, `check_server.py`, `check_play.py`, `check_harness.py`, `check_double_ko.py` and `story_check.py -j 4`; for `play/common.py` and `play/__init__.py` also `python3 agents/sim/check_sets.py` |
 | anything in `agents/players/` or `agents/teams/` (the check tests `fleet.sh`, `bosses.py`, `moves.py`, `grind.py` and `worktree.sh`, and that no tracked Python file outside `app/` imports `agents/sim/sim.py` or loads it by its path), `agents/sim/check_sets.py`, `screens.py`, `lag_survey.py`, `anim_sheet.py`, the story check (its `--bosses`), `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` itself, and what the check loads or reads by path: `agents/config/resources.yaml`, `agents/orchestrator/authorized_jobs.json`, `aggregate.py`, `conf.py`, `draw.py`, `job_auth.py`, `app/data/maps/Route101/scripts.inc`, `app/include/constants/pokemon.h`, `species.h`, `app/src/monotype/trials.c` | `python3 tests/tools_check.py` |
 | `tests/play/story_check.py` | the story check, `uv run tests/play/check_double_ko.py` and `uv run tests/play/check_harness.py` (both import it), and `python3 tests/tools_check.py` |
@@ -1262,7 +1263,7 @@ each piece of art named for use whose row does not say yes to checked, may be ch
 (`agents/teams/research.md`).
 
 **Every map.** `python3 agents/orchestrator/map_table.py [--round ROUND] [--out FILE]` writes one CSV row a map: its
-size, tilesets, music, connections, doors, people, items and wild lists, and with `--round` in how many of the
+size, tilesets, music, connections, doors, people, things (statues, dolls, ships, boxes and so on), items and wild lists, and with `--round` in how many of the
 round's games a tool call ended there (a floor: a map only walked through is not recorded). `--draw MAP --out
 FILE.png [--with-events] [--scale N]` draws one map. It only reads, and refuses an `--out` under `app/`.
 
@@ -1273,7 +1274,7 @@ writes the two files a layout is made of. The plan's form and a worked example a
 people or signs.
 
 **A changed map.** `python3 agents/orchestrator/map_check.py MAP` says, before anything is built, which doors lead
-nowhere, which edges do not fit the neighbour, which people or items stand on walls and which places nobody can walk
+nowhere, which edges do not fit the neighbour, which people, things or items stand on walls and which places nobody can walk
 to; with the map's name it also says what needs a field move, what it could not judge and into how many parts its ways
 in fall. Name the maps you changed: a run over all 519 only counts what it could not judge.
 

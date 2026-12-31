@@ -9,7 +9,7 @@ towns, caves, Gyms, interiors, and the places of the villains, the trials and th
    music), `app/data/layouts/layouts.json` (its size and tilesets) and `app/src/data/wild_encounters.json` (what
    lives where). One script puts them side by side and draws any of them, at no cost in tokens:
    - `python3 agents/orchestrator/map_table.py --round r4 --out FILE.csv`: one row a map (size, tilesets, music,
-     weather, connections, warps, people, trainers, items, signs, wild lists and levels) and in how many games
+     weather, connections, warps, people, things, trainers, items, signs, wild lists and levels) and in how many games
      of the round a tool call of the player ended there. That number is a floor: a map only walked through is not
      recorded, so a low one, or 0, does not say that nobody went there. Without `--round` the column is empty,
      without `--out` the table is printed;
@@ -19,7 +19,7 @@ towns, caves, Gyms, interiors, and the places of the villains, the trials and th
      with the game's own tiles from a plan written as text; `--tiles General Petalburg --out FILE.png` shows two
      tilesets with their numbers, and `--help` holds the plan's form and an example. A sketch for the owner is made
      with it, so that what they see can be built;
-   - `python3 agents/orchestrator/map_check.py MAP`: a map's doors, edges, people, items and paths, checked from the
+   - `python3 agents/orchestrator/map_check.py MAP`: a map's doors, edges, people, things, items and paths, checked from the
      files. Its 64 known oddities of the base game (`--known`) are no tickets.
 2. [`docs/STORY.md`](../../docs/STORY.md): what the story uses each place for, in play order.
 3. Places as players saw them: `uv run agents/players/album.py --new` puts what the runs saw on sheets. It reads

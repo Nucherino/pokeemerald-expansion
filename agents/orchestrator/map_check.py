@@ -5,7 +5,7 @@ Without MAP (its name in app/data/maps/map_groups.json) every map is looked at. 
 (x, y in squares from the upper left) and what is wrong:
 - a door that leads to a map or a door that does not exist, or stands on a square that is no door;
 - a connection the neighbour does not return, or whose offset leaves the two maps no square side by side;
-- a person, item, sign or trigger outside the map; a person or item ball on a wall;
+- a person, thing, item, sign or trigger outside the map; a person, thing or item ball on a wall;
 - a door or an edge that no way on foot joins to another door or edge of the map, and an item that none leads to.
 A run over all maps only counts what it could not judge: give the maps you changed by name.
 Ends with 0 where it has no fault to say, 1 where it has one, 2 where it could not look.
@@ -19,10 +19,10 @@ Not judged, so never a fault (a named map says them, as "not judged" and "look")
   square on a map whose own script changes squares (puzzles, doors a script opens);
 - doors of a map with three or more doors and no edge where no two join (cabins, link rooms);
 - a door on a square that is no door where no door leads to it (a script sets the player down there);
-- a person on a wall beside free floor (chairs, counters, doorways); a map of one square; a map with no door or edge.
+- a person or thing on a wall beside free floor (chairs, counters, doorways); a map of one square; a map with no door or edge.
 A road or cave cut in two is not a fault while each part still joins two ways in; a named map says the groups its
 ways in fall into whenever there is more than one.
-It does not see walls that block one side only (they are walked through), a person or item a script moves, or two maps'
+It does not see walls that block one side only (they are walked through), a person, thing or item a script moves, or two maps'
 edges that are both wall all along.
 
 The base game's own oddities stand in KNOWN below with a reason each and are not said; --known says them too.
@@ -36,7 +36,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True  # a run leaves nothing new behind
 
 from digest import No  # noqa: E402
-from map_table import ITEM_BALL, MAP_GROUPS, OBSTACLES, REPO, Tilesets, events, read_maps, words  # noqa: E402
+from map_table import ITEM_BALL, MAP_GROUPS, OBSTACLES, REPO, Tilesets, events, is_thing, read_maps, words  # noqa: E402
 
 BEHAVIORS = "app/include/constants/metatile_behaviors.h"
 BEHAVIOR_CODE = "app/src/metatile_behavior.c"
@@ -91,7 +91,7 @@ KNOWN = {
         "Route124 edge right; Route125 edge left;"
         "SafariZone_Northwest edge right down; SafariZone_Northeast edge left down",
     (WALL, "placed on furniture or scenery for a scene, as the base game draws it"):
-        "SlateportCity_SternsShipyard_2F person 10,7; RecordCorner person 10,5; InsideOfTruck person 0,0 0,3;"
+        "SlateportCity_SternsShipyard_2F person 10,7; RecordCorner person 10,5; InsideOfTruck thing 0,0 0,3;"
         "MossdeepCity_StevensHouse item ball 4,3",
     (WALL, "a legendary Pokemon or its stone, standing where the player cannot"):
         "MagmaHideout_4F person 16,17; TerraCave_End person 17,22; SouthernIsland_Interior person 13,2;"
@@ -275,6 +275,8 @@ def check(world: World, name: str) -> tuple:
             kind = "item ball"
         elif graphic in OBSTACLES:
             kind = "obstacle"
+        elif is_thing(event):
+            kind = "thing"
         elif event.get("type") == "hidden_item":
             kind = "hidden item"
         at, place = (event["x"], event["y"]), f"{event['x']},{event['y']}"
@@ -282,8 +284,8 @@ def check(world: World, name: str) -> tuple:
             fault(kind, place, f"stands outside the map of {width} by {height}", OFF)
         elif graphic and graphic not in OBSTACLES and cells[at][0] and cells[at][2] not in world.surfable:
             # chairs, counters and doorways are walls too, and people stand on them: only one walled in all round is a fault
-            if kind == "person" and any(n in cells and not cells[n][0] for n in around(at)):
-                notes.append(f"{name}: look: person at ({at[0]}, {at[1]}) stands on a wall beside free floor (a chair, a counter, a door?)")
+            if kind in ("person", "thing") and any(n in cells and not cells[n][0] for n in around(at)):
+                notes.append(f"{name}: look: {kind} at ({at[0]}, {at[1]}) stands on a wall beside free floor (a chair, a counter, a door?)")
             else:
                 fault(kind, place, "stands on a wall", WALL)
 
