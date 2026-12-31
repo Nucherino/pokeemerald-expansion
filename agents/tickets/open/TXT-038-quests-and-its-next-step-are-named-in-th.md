@@ -1,0 +1,60 @@
+---
+id: TXT-038
+team: text
+owner_team: player-experience
+title: QUESTS and its Next Step are named in the first hour
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: small
+seen: 1
+found_by: The player-experience lead (text), round ideas-1
+evidence: agents/results/ideas-1/audit/text-2-game-words.md, finding 1 (app/data/scripts/monotype_trials.inc, line 282; app/data/maps/EverGrandeCity/scripts.inc, line 76; app/data/scripts/monotype_quests.inc, line 20), with the correction in agents/results/ideas-1/checks.md; the review, which accepts it, agents/results/ideas-1/review-player-experience.md (until the round ends agents/results/ideas-1/review-player-experience.md); agents/results/ideas-1/research/text-writing.md, findings 10 and 11; agents/results/ideas-1/research/ui-2-look-and-comfort.md, part 5 (one voice, not yet checked by a second agent); agents/results/ideas-1/qa-art-and-player-experience.md
+depends_on: -
+paths: app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h, app/include/constants/monotype_lines.h, app/data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md
+assignee: -
+reviewer: -
+tests: python3 app/dev_scripts/monotype_boss_text.py; make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+What is missing. The quest log holds the next step of the story for every one of its steps, the mentor, the field moves, the trials and the legends. The menu shows QUESTS from the first Pokémon, and no scene of the first hours names it. The word is spoken in the mentor's call after the third Badge (Your QUESTS list has the details.), by the League's official after the eighth, and in the notice of a side quest the player happens to accept. The checker confirms the three places and corrects the audit's word never: not early, but not never.
+
+How sure of the effect. Not at all. Round 4's AI players got the Next Step line from their tools, so no round has shown whether a player finds the log alone. That is a guess until a person plays or a play round hides that line from the players' tools.
+
+What other hacks do, and what players say. In Syvin, a small fan game without a log, four players were stuck or asking within about a week (one of them about an item and not about the way, by the reviewer's reading) and one asked for a quest system: https://eeveeexpo.com/syvin/ . Solar Eclipse lets the player phone the rival for the next step: https://eeveeexpo.com/threads/9048/page-2 . One designer refuses logs because they turn a story into a checklist. A precedent the researcher missed and the review found: Pokémon Unbound hands the player its Mission Log in an early scene of the story, from the player's mother ( https://unboundwiki.com/walkthrough/part-1/ , a fan wiki). This evening's paper on three Emerald hacks found a log in none of them and a checklist on paper in one; it reads this game's log as ahead of all three (one researcher, makers' documents, not yet checked).
+
+Monotype and the 18 types. One sentence serves every type. The log matters more for a one-type run, since its steps for trials and legends differ by type, and more under A, B and C alike, since each adds steps that are not a Badge, and round 4's largest group of hints was asked at such steps.
+
+## Expected outcome
+A first-time player knows before the first Gym that the menu holds a page that says where to go next, and a returning player after a week away knows where to look.
+
+## Proposed change
+Three whole options for the owner.
+
+Option 1, my pick: Professor Birch says it in the lab, in one box, where he already names the mentor. One sentence for all 18 types, written in the boss-text generator like his line on the mentor. Why: it is the place where the game already introduces its own additions, it is what Unbound does with its log, and it costs one line.
+
+Option 2, the usual practice of games with a log: a notice without a speaker the first time the menu is opened or the first step is set (in the style of Added to QUESTS). No person's voice is touched; easy to press through. It would change app/data/scripts/monotype_quests.inc and not the files named above.
+
+Option 3: the mentor says it in Oldale, each in their own voice. Warmest, and 18 lines to write and keep, in the scene that is already the longest of the mentor's (6 boxes, about 20 lines).
+
+What option 1 touches, completed after the review: the generator and the header it writes, a new line id, the lab's script that shows the line, the story check and the story document. Stays as it is: Birch's line on the mentor and every other box of the lab.
+
+Cost of option 1: a small coder ticket. Risk: one more box in the opening. First: nothing; it holds whatever direction is chosen.
+
+**QA's word on filing (seat qa-release, Dec 31, 2026): ready to be decided on.** The review accepted it. The three places that say QUESTS, the Birch lab line and the generator paths hold. The Unbound Mission Log claim is true on the page I fetched, though its sources row records something else.
+
+## Accepted when
+- A unit test fails when no line of Professor Birch in the lab holds the word QUESTS for any of the 18 types; the existing test of every type line's fit covers its width. It fails today.
+- The story check's lab scene reads the new box for at least two types and both rivals, and a picture of it was looked at.
+- The width test passes with the longest player name.
+- If the owner allows a play round whose tools hide the Next Step line, its players are counted: how many opened QUESTS before the first Badge.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from ideas-1-player-experience.md.

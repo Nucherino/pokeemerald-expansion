@@ -9,7 +9,7 @@ priority: normal
 needs_owner: yes
 owner_yes: -
 size: small
-seen: 3
+seen: 4
 found_by: The orchestrator, Dec 31, 2026: what the last tool reviews and the filming of every move's animation left behind
 evidence: agents/work/ideas-1/audit/animation-3-every-other-move.md; app/graphics/battle_anims/sprites/horseshoe_fist.png (the grey block of Hammer Arm and Ice Hammer; also used by High Horsepower, Clangorous Soul and one Z-move) and app/graphics/battle_anims/sprites/feint_punch.png (Feint: a black outline filled with white); app/src/battle_anim_new.c, `gIceHammerPunchStompTemplate`; agents/results/moves_r4.md: Hammer Arm used 81 times in 14 of 126 games
 depends_on: -
@@ -42,3 +42,4 @@ shorten the time the target lies flat. No damage, no accuracy, no timing of the 
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-k.md.
+- 2026-12-31, orchestrator: Seen again in round ideas-1 (agents/results/ideas-1/audit/animation-3-every-other-move.md, 'Met most among the weak ones').

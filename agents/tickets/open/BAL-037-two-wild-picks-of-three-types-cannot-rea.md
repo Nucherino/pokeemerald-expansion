@@ -1,0 +1,43 @@
+---
+id: BAL-037
+team: balance
+owner_team: balance
+title: Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: small
+seen: 1
+found_by: The balance lead, round ideas-1
+evidence: app/src/monotype/data/wild_lists.h, lines 94 (Ghost), 138 (Grass) and 160 (Psychic); app/src/data/pokemon/species_info/gen_1_families.h, lines 10867 and 10869, and gen_9_families.h, line 7585 (the evolutions by item); app/src/shop_criteria.c, `GetEvoItemShopBadges` (none of the three); app/src/monotype/data/gym_advice.h, line 152; agents/results/ideas-1/audit/balance-1-rosters-and-growth.md, line 51 and findings row 11; agents/results/ideas-1/review-balance.md; agents/results/ideas-1/review-balance-another-team.md; agents/results/ideas-1/qa-balance-and-engineering.md
+depends_on: -
+paths: app/src/shop_criteria.c, app/data/scripts/tm_shop.inc, tests/unit/monotype.c
+assignee: -
+reviewer: -
+tests: -
+tokens: 0
+---
+
+## What
+Galarian Slowpoke evolves with a Galarica Cuff or Wreath, the counterfeit Poltchageist with an Unremarkable Teacup. In the game's code and data the three items stand only in the item table, the icon table and those evolution lines: no shop list, no map, no script, no held item of a wild Pokemon and no pickup table names them (my search and both reviews'; nobody tried it in the game). The two lines are wild picks of three types, Ghost, Grass and Psychic, and stand in the exchange lists too. The mentor advises Galarian Slowpoke to Psychic with the Dig TM, so a player who follows him raises a Pokemon that stays in its first form. Ghost, Grass and Psychic are three of the four types that lost most first tries in the last play round.
+
+The first review's scan of 42 evolution items found two more with no shop, map or script: the Prism Scale (Feebas) and the Oval Stone (Happiny). The files show other ways for both: Feebas also evolves at high beauty, and the Oval Stone is a held item of the wild Chansey line and stands in the mining game's tables. Whether a player can use any of these ways in this game was not checked.
+
+## Expected outcome
+Every Pokemon a type can catch or be given can reach its last form with what the game gives. Three types gain a last form; no other type changes. It holds under A, B and C.
+
+## Proposed change
+The clerk who sells evolution items by Badge sells the three items from the Badge at which the lines are caught. For the Prism Scale and the Oval Stone one look in the game first: if no other way works, the clerk sells them too. Cost: three to five rows of a list and a test. Risk: none seen; the last forms come no earlier than other evolutions by item. It is also the first cheap step for Grass, whose Sinistcha cannot be had today.
+
+**QA's word on filing (seat qa-release, Dec 31, 2026): ready to be decided on.** Fault confirmed: the three items appear only in evolution lines and item tables; the clerk has none of them. Review should-fix points are put right. Should-fix before the yes: 'no other type changes' and 'Risk: none seen' are wrong. app/src/monotype/teams.c (Evolve, about lines 146 to 170) treats an item no shop sells as owned, so Wally, the rival and the simulator's player teams evolve these from Lv10 today; a Badge number for the three changes those teams, including a Psychic rival for a Poison player. Say so, as it is a boss change. Also, a test inside the game cannot search maps and scripts: name the shop list plus a written list of exceptions.
+
+## Accepted when
+A unit test finds, for every wild, starter, exchange and legendary pick whose evolution needs an item, that item in a shop list, on a map or in a script, or another way of the same evolution that the test names with its reason; it also fails on an evolution that needs another species or another type in the party; `python3 agents/sim/check_sets.py` stays clean.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from ideas-1-balance.md.

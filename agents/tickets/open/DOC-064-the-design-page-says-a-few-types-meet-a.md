@@ -1,0 +1,39 @@
+---
+id: DOC-064
+team: docs
+owner_team: documentation
+title: The design page says "a few types" meet a League member above the next; it is 15 of 18
+status: proposed
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, round ideas-1: follow-ups found by the reviewers of Dec 31
+evidence: docs/DESIGN.md, line 236; agents/tickets/open/BUG-020-the-league-s-rising-order-does-not-hold-f.md, the reviewer's notes in its Log; app/src/monotype/data/bosses.h, the League's shifts
+depends_on: -
+paths: docs/DESIGN.md, agents/sim/gym_round.py, app/src/monotype/monotype.c
+assignee: -
+reviewer: -
+tests: -
+tokens: 0
+---
+
+## What
+Three sentences are out of date, found by BUG-020's reviewer. docs/DESIGN.md says a few types meet one or two League members that stand above the next one; counted from the shifts it is 15 of the 18 types. The head of agents/sim/gym_round.py says a boss has up to three pairs. A comment at app/src/monotype/monotype.c near line 310 says "not the aces" where "not always the aces" is exact.
+
+## Expected outcome
+The three sentences say what the tables hold.
+
+## Proposed change
+
+
+## Accepted when
+Each sentence is checked against the table it describes; the ROM is the same before and after (a comment and two documents).
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from ideas-1-follow-ups.md.

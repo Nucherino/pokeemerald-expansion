@@ -1,0 +1,12 @@
+topic,team,proposal,question
+looks,ui,The quest log names the chapter of the campaign,"When you last wanted to know what to do next, where did you look first, and what did it tell you?"
+looks,sprites,"Each type's mentor is one person you can pick out, and so are the three admins (no ticket: QA found the proposal not ready)","Think of the people you have met more than once. Which of them could you pick out by how they look, and which not?"
+looks,ui,"The TM screens count the box, and the box can be opened away from a Center (no ticket: QA found the proposal not ready)","When you last decided which Pokémon should learn a move or join your party, which screens did you open, and what did each one tell you?"
+words,text,"The rules a player plans by are told inside the game, in one place that can be read again","How does this game decide the levels of wild Pokémon and how much experience your team gets, as far as you can tell?"
+words,text,"Before the League and before each villain boss, the game tells the highest level the player will meet (no ticket: QA found the proposal not ready)","Before your next big fight, how do you find out how strong the other side is?"
+words,text,"The first trial's call says what the three trials are for, and a later demand before a door is told when its first piece opens","Which tasks has the game given you so far that are not a Gym, and what has it told you about why they matter?"
+words,text,"Outside the written scenes each mentor opens in their own voice: one own first line for the Gym advice, the talk after a loss and the trial call","Who is your mentor, and what do you remember of how they speak to you?"
+fight,balance,The League a team at level 100 meets: the owner picks one of three (no ticket: QA found the proposal not ready),"After the last fight you lost, what did you do before you tried it again?"
+team,balance,The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one,What did you do with the mentor's advice before the last Gym you fought?
+team,balance,Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist,"Which of your Pokemon have not evolved, and what do you think each of them still needs?"
+team,balance,"One type may be the weak side at most bosses: the report counts it for all 18 types, and the owner says how many is too many (no ticket: QA found the proposal not ready)","What has your team lacked so far, and where did you notice it?"

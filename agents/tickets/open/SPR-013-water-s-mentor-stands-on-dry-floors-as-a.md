@@ -9,7 +9,7 @@ priority: normal
 needs_owner: yes
 owner_yes: -
 size: normal
-seen: 2
+seen: 3
 found_by: The orchestrator, Dec 31, after the audit's end: the trial, four documents, and the faults of the game that the idea round confirmed
 evidence: agents/work/ideas-1/audit/sprites-2-people-and-items.md; confirmed in the picture file by the round's third checker, not yet seen in the running game; app/src/monotype/mentor.c:77 (`OBJ_EVENT_GFX_SWIMMER_F`: head, shoulders and splashes in every frame)
 depends_on: -
@@ -41,3 +41,4 @@ from makers who allow it).
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-d.md.
+- 2026-12-31, orchestrator: Seen again in round ideas-1 (the art lead's report, agents/results/ideas-1/report-art.md): the land swimmer is not built into this game.

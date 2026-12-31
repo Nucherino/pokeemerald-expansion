@@ -9,7 +9,7 @@ priority: low
 needs_owner: no
 owner_yes: -
 size: normal
-seen: 1
+seen: 2
 found_by: The orchestrator, Dec 31, 2026: what the last tool reviews and the filming of every move's animation left behind
 evidence: agents/work/ideas-1/answers/walk-model.md (the model as text, run on Dec 31: about 20 seconds) and forced-fights.md beside it; agents/work/ideas-1/answers/checks.md (what its first version got wrong)
 depends_on: -
@@ -43,3 +43,4 @@ found (both are fought).
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-k.md.
+- 2026-12-31, orchestrator: Seen again in round ideas-1 (agents/results/ideas-1/report-engineering.md): 26 of the 53 rows of sStorySteps have no entry in NEXT_STEP of the story check, and for no gate does a check walk through after the flag is set. The proposal that would have built the walk was found not ready by QA (one outside claim its pages do not carry) and is in the owner's short list.

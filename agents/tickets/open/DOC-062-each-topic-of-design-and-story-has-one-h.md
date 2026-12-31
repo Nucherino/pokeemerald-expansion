@@ -1,0 +1,42 @@
+---
+id: DOC-062
+team: docs
+owner_team: documentation
+title: Each topic of design and story has one home before the campaign is rewritten
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The engineering lead (bugs, docs), round ideas-1
+evidence: agents/results/ideas-1/audit/docs-for-the-design-phase.md, 'Said in two places' and finding 10; agents/results/ideas-1/campaign-brief.md, 'What must be rewritten at the least'; docs/STORY.md, line 104; agents/results/ideas-1/review-engineering.md; agents/results/ideas-1/qa-balance-and-engineering.md
+depends_on: -
+paths: docs/DESIGN.md, docs/STORY.md, docs/README.md
+assignee: -
+reviewer: -
+tests: -
+tokens: 0
+---
+
+## What
+About twelve topics are told in both docs/DESIGN.md and docs/STORY.md: the lost Gym fight, the advice before a Gym, no money lost, the one that beat you, the rival's heal, the exchange aides and the gift, the trials, the Totem Den, the quest log, the mentor's scenes, the early wild kinds, and the levels after Badge 8 and in the League. The auditor read both pages once and its checker confirmed the double telling. The one point where the audit found them apart (the guardian's lowest level in the trials) reads the same on both pages today: docs/STORY.md, line 104, names 25, 36 and 46. The project's rule is that a fact lives in one document. Every direction rewrites scenes: at the least 13 under A, 19 under B and 72 under C (campaign-brief.md), with new chapters on top. Those are counts of scenes, not of these twelve topics; that the topics are among what gets rewritten is my judgement, and nobody counted it. Each such change would be written twice, by writers who work side by side. Seven untrue lines of these pages were put right on Dec 31 (DOC-056); that double telling makes more of them is my reading, not a count.
+
+## Expected outcome
+A writer of a chapter changes a rule or a number in one place, and the other page points there.
+
+## Proposed change
+docs/README.md says which page owns what: DESIGN.md the rules and the numbers, STORY.md the order of the scenes and who says what. In each of the twelve topics the page that does not own it keeps one sentence and a link. Best done after the owner has picked the direction and before the first chapter's documents. Cost: one doc-keeper and a reviewer. Risk: a reader of STORY.md alone no longer sees a number; the link is the answer. The other way, to leave both and compare them after each change, costs a reviewer's time with every chapter. Not side by side with: the proposal on the base (docs/README.md).
+
+**QA's word on filing (seat qa-release, Dec 31, 2026): ready to be decided on.** The review accepted it. The twelve topics match the audit, STORY.md line 104 reads 25, 36 and 46, the scene counts 13, 19 and 72 match the brief, docs_check.py is clean (174 documents). Documents only, needs_owner no, testable. It shares docs/README.md with the base proposal; best after the direction is picked.
+
+## Accepted when
+- For each of the twelve topics a search finds its numbers and its rule on one of the two pages only. Today the search finds them on both, so the test fails without the change.
+- `python3 tests/docs_check.py`: no missing path, no stale command.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from ideas-1-engineering.md.
