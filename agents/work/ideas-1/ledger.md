@@ -9,7 +9,7 @@ direction are in [`direction.md`](direction.md); what its checkers found is in [
 |---|---|
 | Evidence by script | done: [`evidence/`](evidence/README.md) |
 | Audits (17) and research (12) | done, stored, checked: the tables below |
-| **The campaign brief** (the direction the leads write for) | **next**: it is written first, from the story, maps, balance and engine papers |
+| **The campaign brief** (the direction the leads write for) | **next**: it is written first, from the story, maps, balance and engine papers; the assignments stand in [`next-steps.md`](next-steps.md) |
 | Proposals, one lead for each of the owner's teams | next session |
 | Review, QA, and the owner's picks | next session |
 

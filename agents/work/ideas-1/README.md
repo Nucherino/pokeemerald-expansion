@@ -16,3 +16,4 @@ owner's picks) belongs to the next session.
 | `sources.csv`, `rights.csv` | every source read, and every piece of art from outside with its rights ([research.md](../../teams/research.md)) |
 | [`ledger.md`](ledger.md) | the round's own ledger: where it stands, agents, seats, costs, decisions, what is open |
 | [`open.md`](open.md) | every point a paper did not reach or could not know, in its writer's words, by team |
+| [`next-steps.md`](next-steps.md) | the second half of the round, ready to start: each writer's, answerer's and reviewer's assignment, and the script's three calls |

@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 31: the last follow-ups that reviewers passed on (the interviewer between two sessions, the team digest, a proposal round's guide, one sentence on the standing yes)
 evidence: the code-reviewer of TLS-158 at the merged commit f7e22ac8 on Dec 31 (two should-fix points and one note, in that ticket's Log) and the reviewers of TLS-261 (an answer that leaves a run out, gives an empty question or holds no JSON counts no miss, in that ticket's Log); `agents/players/interview.py`, `shown_since`, `topic`, `facts` and `ask`; `tests/tools_check.py`, class `Interviewer`, `test_nothing_asks_about_what_a_player_cannot_see_or_hear`
 depends_on: -
-paths: agents/players/interview.py, tests/tools_check.py, agents/mcp/play_tools.py, agents/players/README.md
+paths: agents/players/interview.py, agents/players/playthrough.py, tests/tools_check.py, agents/players/README.md
 assignee: -
 reviewer: -
 tests: python3 tests/tools_check.py; uv run tests/play/check_play.py
@@ -64,3 +64,5 @@ questions stay as the owner saw them.
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bi.md.
 - 2026-12-31, orchestrator: proposed to approved. a tool fix that changes no rule and no question: it makes the script keep the owner's rule of Dec 30 (looks only of what a player was shown) between two sessions as well, and gives that rule tests on the brief as built; the orchestrator approves such follow-ups itself (the owner's answer of Dec 30, 16:25 UTC). To be built in the next session before the first play test
 - 2026-12-31, orchestrator: Passed on from QA of TLS-261 and TLS-158 at 7f5a8d94 (Dec 31), to be looked at when this ticket is built: no real game in the two play checks sets PLAY_RUN or PLAY_PICTURES, so the writing of the list of shown pictures is covered by stand-in tests only; a non-number in ask.last.json or in the list's playtime (only a hand-damaged file has one) makes facts() raise, and that run is then skipped every round; the start rows over round 4's 126 game names cover all eight topics, but unevenly; the comment in facts() names one limit where there are three (the two others are this ticket's).
+- 2026-12-31, orchestrator: paths set to 'agents/players/interview.py, agents/players/playthrough.py, tests/tools_check.py, agents/players/README.md' (it was 'agents/players/interview.py, tests/tools_check.py, agents/mcp/play_tools.py, agents/players/README.md').
+- 2026-12-31, orchestrator: Paths: agents/mcp/play_tools.py is out (the guide says why the list is written before the reply; a change there would ask for the story check), agents/players/playthrough.py is in (a question left waiting is dropped where a session begins; no owner's yes is recorded on this ticket, so its paths may grow).

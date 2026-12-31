@@ -22,6 +22,11 @@ The Workflow tool may be used only when the owner has asked for it in words of t
 it stood on Dec 31, 2026); its advice that day was fewer than ten agents in one run. A larger step is cut into
 several runs.
 
+**What has run for real**, by Dec 31, 2026: `audit` and `research`, 29 agents in six runs, every paper stored
+([the round `ideas-1`](../../work/ideas-1/README.md)). `proposals`, `review` and `qa` have run with stand-ins only, on the
+arguments the next runs are to be given ([`next-steps.md`](../../work/ideas-1/next-steps.md)). `qa` asks for the parts of a
+ticket: a paper that is no list of proposals, a campaign's direction say, gets its QA from an agent started by hand.
+
 ### The arguments
 
 | Key | Meaning |

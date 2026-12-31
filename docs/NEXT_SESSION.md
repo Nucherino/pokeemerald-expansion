@@ -95,7 +95,7 @@ An older commit that a page names needs the whole history (`git fetch --unshallo
 `app/pokeemerald.gba` and `agents/mcp/mgba/`; where one is missing, `make -j4` from the root, then
 `bash agents/mcp/setup.sh`, once, by you, never beside an emulator.
 
-**3. Read, in this order** (about 120,000 characters):
+**3. Read, in this order** (about 110,000 characters):
 
 1. `CLAUDE.md`, then `docs/HANDOFF.md`
 2. of `docs/DESIGN.md` the parts "Where the game is going", "Core rules" and "Dropped"; then `docs/STORY.md`
@@ -407,8 +407,11 @@ something the tools read is in `docs/WORKFLOWS.md`, "Jobs and locks" and "Player
 `spending.rounds` in `agents/config/resources.yaml`, a players' job is written with
 `python3 agents/orchestrator/scheduler.py authorize`, and both reach `dev` before anything starts.
 
-**The play test tools were tried for real on Dec 31**: three short games on one cloud machine. (What they showed
-is entered here when they have ended.)
+**The play test tools were tried for real on Dec 31**: three games to the 2nd Badge on one cloud machine, Haiku at high
+effort, 12 to 16 minutes and 0.50 to 0.67 million weighted tokens each (`agents/results/trial-dec31/README.md`). Starting,
+ending, saving and collecting work. @@INTERVIEW@@ A game that ends at an end Badge
+leaves no save of that Badge and sometimes no closing review (TLS-292). Before a round's games start, write its
+`agents/results/rounds/ROUND/round.json`: `aggregate.py` and the digests refuse to work without it.
 
 **The standing yes for simulations** (the option the owner picked on Dec 31, 2026; ledger row O95): "A standing
 yes for simulator jobs on the session's own machine, through the queue, until Jan 7, 2027 (renewed by you after
