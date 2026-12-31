@@ -15,7 +15,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** 2026-12-31 | coder |  |
 
-## Approved (29)
+## Approved (30)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -36,6 +36,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-223](open/TLS-223-tests-that-make-a-queue-leave-no-lock-fi.md) | tools | engineering | Tests that make a queue leave no lock file in the machine's real lock folder | low | 2 | small |  |  |  |
+| [BUG-020](open/BUG-020-comments-in-the-code-name-levels-and-pai.md) | bugs | engineering | Comments in the code name levels and pairs the game no longer has | low | 1 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |
@@ -49,7 +50,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (40)
+## Proposed (39)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -73,7 +74,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-019](open/BUG-019-catch-names-the-pok-mon-it-caught-when-i.md) | bugs | player-experience | `catch` names the Pokémon it caught when it is asked during the evolution after a catch | low | 2 | small |  |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [TLS-280](open/TLS-280-two-role-files-forbid-the-one-ticket-com.md) | tools | engineering | Two role files forbid the one ticket command that their checks need | low | 2 | small | **yes** |  |  |
-| [BUG-020](open/BUG-020-comments-in-the-code-name-levels-and-pai.md) | bugs | engineering | Comments in the code name levels and pairs the game no longer has | low | 1 | small |  |  |  |
 | [DOC-042](open/DOC-042-the-row-of-checks-for-a-balance-change-n.md) | docs | documentation | The row of checks for a balance change no longer says to delete a results file | low | 1 | small |  |  |  |
 | [DOC-045](open/DOC-045-the-commands-document-says-that-a-yes-fo.md) | docs | documentation | The commands document says that a yes for one job also serves once the standing yes is over | low | 1 | small |  |  |  |
 | [DOC-047](open/DOC-047-the-picture-of-the-teams-and-rounds-four.md) | docs | documentation | The picture of the teams and rounds: four labels | low | 1 | small |  |  |  |

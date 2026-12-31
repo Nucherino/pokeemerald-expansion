@@ -46,3 +46,4 @@ version starts as a new game (the first opening question of the next session), n
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-j.md.
 - 2026-12-31, orchestrator: proposed to approved. a fault of the game, which CLAUDE.md lets the orchestrator put right without asking; the next session builds it first
+- 2026-12-31, orchestrator: For its builder, from the test of the next session's start (Dec 31): (1) the words can stay: 'The … flew away!' (app/data/event_scripts.s, said today after the player ran) fits a Pokémon that left by itself too, so that file is not in the paths. (2) The story check's own fight() sets the foe to 1 HP, where it faints and Emergency Exit does not fire: for this ticket's step set the foe just above half of its most HP and let one hit land. (3) BUG-020 (comments) lands with it: one set of checks for both.

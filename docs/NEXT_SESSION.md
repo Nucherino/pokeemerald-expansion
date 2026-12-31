@@ -92,7 +92,8 @@ An older commit that a page names needs the whole history (`git fetch --unshallo
 **2. Check the state with scripts**, and say what differs from the handoff: `git status`;
 `python3 agents/tickets/ticket.py check`; `python3 agents/orchestrator/check_config.py`; `python3 tests/docs_check.py`;
 `python3 tests/evidence_check.py`; `python3 agents/orchestrator/scheduler.py plan --dry-run`;
-`python3 agents/orchestrator/locks.py status`. The machine's setup builds the game and the emulator: look for
+`python3 agents/orchestrator/locks.py status`. Normal is: each ends without a fault, and the ticket check prints some
+notes on closed tickets, which need nothing. The machine's setup builds the game and the emulator: look for
 `app/pokeemerald.gba` and `agents/mcp/mgba/`; where one is missing, `make -j4` from the root, then
 `bash agents/mcp/setup.sh`, once, by you, never beside an emulator.
 
@@ -336,11 +337,12 @@ then in detail for the chosen one alone, so that nobody works out what the owner
 5. **Review and QA**: two reviews for each direction (`engineering.code-reviewer` on the evidence,
    `balance.research-lead` as the view of another owner team), then one `qa-release` over all three. A must-fix goes
    back to the paper's writer once.
-6. **The owner chooses** from one page for a phone: a table of ten rows at most that compares the three (premise, new
-   chapters and places, villains, mentor and legendaries, bosses and Gyms, levels and the way to 100, hours, look and
-   screens, effort and risk, what a player loses), the three sketches, the three scenes, and your own recommendation
-   with its reason. The full table, with every item of mandate 1, stays in the round's folder. Each direction must be a
-   coherent game, not a collage. The owner may mix them.
+6. **The owner chooses** from one page for a phone, a private one (an artifact, which only the owner can open, with the
+   pictures in it; its text also stands as a Markdown page in the round's folder): a table of ten rows at most that
+   compares the three (premise, new chapters and places, villains, mentor and legendaries, bosses and Gyms, levels and
+   the way to 100, hours, look and screens, effort and risk, what a player loses), the three sketches, the three scenes,
+   and your own recommendation with its reason. The full table, with every item of mandate 1, stays in the round's
+   folder. Each direction must be a coherent game, not a collage. The owner may mix them.
 7. **In detail, for the chosen direction only.** First extend the brief to the whole campaign: premise, chapters,
    Badges, the order of bosses, events, places, type rules, levels, guardians and Totem, legendaries, villains, the
    League as the end, tone, look, open decisions. Then the leads write proposals small enough to be built and judged one
@@ -373,16 +375,20 @@ purpose; its risks.
    round"), beside this one.
 
 **The first thing to build is BUG-021**: a bug fix, which `CLAUDE.md` lets you build without asking. Say so in your
-first message with its rough cost (a tool change measured 3.8 million weighted tokens with everything around it; this
-one asks all 19 checks); it counts inside the 10 percent. Stop if the owner says to wait. A legendary that leaves the
-fight by itself (Golisopod in Marine Cave does so at half its HP) is gone for good, as if it had been beaten; the change
-is seven short scripts. Its build and its checks never run beside a simulation. Tell the owner when it is on `dev`, and
-ask then whether saved games in which it has happened should get their Pokémon back (nobody needs it if the next version
-starts new).
+first message with its rough cost (5 to 6 million weighted tokens, about half a percent of the week, an estimate: a tool
+change measured 3.8 million with everything around it, and this one asks all 19 checks); it counts inside the 10
+percent. Stop if the owner says to wait. A legendary that leaves the fight by itself (Golisopod in Marine Cave does so
+at half its HP) is gone for good, as if it had been beaten; the change is seven short scripts. Land BUG-020 (comments in
+the code) with it, and TXT-034 and TXT-035 if the owner has said yes to opening question 3 by then: one set of checks
+for all. That landing's story check runs in five parts on five check machines (`docs/WORKFLOWS.md`, "Which checks for
+which change"): a machine that runs only checks has the owner's lasting yes (rows O2 and O83) and is none of the cloud
+jobs that the authorization above leaves out. No build and no check of it runs beside a simulation. Tell the owner when
+it is on `dev`, and ask then whether saved games in which it has happened should get their Pokémon back (nobody needs it
+if the next version starts new).
 
 Other small faults lie ready in the tickets. Two a player meets: TXT-034 (for 17 types the game still speaks of a green
-Pokémon in the sky) and TXT-035 (three lines a player can catch the game out on). Two no player meets: BUG-019 (the
-players' tool names a Pokémon wrongly) and BUG-020 (comments in the code); they go with the next change of their files.
+Pokémon in the sky) and TXT-035 (three lines a player can catch the game out on). BUG-019 (the players' tool names a
+Pokémon wrongly) goes with the next change of its files.
 SPR-013 (Water's mentor stands on dry floors as a swimmer) needs the owner's pick from pictures.
 
 **How a step is run.** `next-steps.md` in the round's folder holds it ready to copy: the round's `question` and `rules`,
@@ -420,16 +426,17 @@ players drop a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows 4, 6 and 7)
    B.
 3. "May small mistakes in the text be put right now, before you choose the story? For 17 types, people still talk about
    a green Pokémon in the sky, and three other lines say something wrong. *A (heavily recommended):* yes. *B:* only the
-   green lines. *C:* no, together with the new story." Without an answer: they wait.
+   green lines. *C:* no, together with the new story." It is asked, although a text fault needs no yes, because the
+   lines stand in scenes that the new story may replace. Without an answer: they wait.
 4. "May the tests of trainers, species and maps run by themselves before a push? The longer campaign changes just those
    files, and today nobody is told when such a change breaks one of these tests. *A (heavily recommended):* yes, as a
-   small check of half a minute (TLS-289, its second way). *B:* yes, with the whole test folder, 8 to 16 minutes more
-   for each such push. *C:* no, the session runs them by hand." Without an answer: run them by hand before every push
+   small check of half a minute. *B:* yes, with the whole test folder, 8 to 16 minutes more for each such push. *C:* no,
+   the session runs them by hand." (TLS-289; A is its second way.) Without an answer: run them by hand before every push
    that changes one of those files.
 5. "May a round's lists and pictures be saved with the quick checks only? Today one list or picture in the folder of
    working papers asks for every check, an hour and more, and nothing in that folder reaches the game. *A (heavily
-   recommended):* yes (TLS-294). *B:* leave it; they stay on the session's branch until a round ends. *C:* store lists
-   as pages of text." Without an answer: work by B.
+   recommended):* yes. *B:* leave it; they stay on the session's branch until a round ends. *C:* store lists
+   as pages of text." (TLS-294.) Without an answer: work by B.
 
 ### Player and simulator authorization
 
@@ -563,8 +570,9 @@ its row goes into `agents/results/rounds.md`, and `docs/HANDOFF.md` is brought u
 
 ### Final instruction
 
-Start with the half hour above. Then read the brief, start the three directions and, beside them, the improvements
-that fit any campaign. Have everything reviewed and tested, and bring the owner a choice.
+Start with the half hour above. Then read the brief and start, in this order and without waiting between them: the three
+directions (track 1), the four leads of track 2, the coder for BUG-021 once the game is built. Have everything reviewed
+and tested, and bring the owner a choice.
 
 Do not launch unauthorized paid player or simulator jobs. Do not change the game without the owner's pick, apart from
 bug fixes. Do not approve tickets on the owner's behalf.
