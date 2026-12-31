@@ -163,18 +163,21 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
         return struct.unpack("<I", self.e.read(address, 4))[0]
 
     def wait_for_save(self) -> None:
-        """Let the game run while it may be moving the saved game in memory. Every new map and every battle puts the two save
-        blocks and the PC at another address (MoveSaveBlocks_ResetHeap, src/load_save.c): the pointers first, then the data,
-        then the key that money and the bag are encrypted with. A command that ends in between leaves the game there, and it
-        read as 0 Badges, money in the millions, another map and the story's first line (TLS-232: seven players, after a lost
-        fight). The game has no VBlank callback all that time, but for the key at a battle's start, in CB2_InitBattle."""
+        """Let the game run while it may be moving the saved game in memory. While it loads a map or starts a battle, it puts
+        the two save blocks and the PC at another address (MoveSaveBlocks_ResetHeap, src/load_save.c; walking over a map's
+        edge into the next does not): the pointers first, then the data, then the key that money and the bag are encrypted
+        with. A command that ends in between leaves the game there, and it read as 0 Badges, money in the millions, another
+        map and the story's first line (TLS-232: seven players, after a lost fight). The game has no VBlank callback all that
+        time, but for the key at a battle's start, in CB2_InitBattle."""
         for _ in range(SAVE_WAIT_FRAMES // 4):
             screen, vblank = struct.unpack("<I4xI", self.e.read(self.at["gMain"] + 4, 12))  # callback2, vblankCallback
             if vblank and screen & ~1 != self.at["CB2_InitBattle"]:
                 return
             self.e.command("wait 4")
         raise gba.ToolError(f"The saved game can't be read now: the game has been loading for {SAVE_WAIT_FRAMES // 60} s "
-                            f"(screen {self.screen()}). Nothing is lost by this. Use `screenshot` to look, or `advance` and ask again.")
+                            f"(screen {self.screen()}). Nothing is lost by this, but what you asked for may not have been done. Only waiting helps, "
+                            "and the game runs on during each try, so ask again in a moment. If it goes on saying this, no other tool helps: end "
+                            "your play there and say in your last words what you were doing. What was saved in the game is kept.")
 
     # Where the saved game is now. Ask for it at every read: the game moves it.
     def save1(self) -> int:

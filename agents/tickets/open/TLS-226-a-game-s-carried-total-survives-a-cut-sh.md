@@ -3,7 +3,7 @@ id: TLS-226
 team: tools
 owner_team: player-experience
 title: A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -53,3 +53,8 @@ scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built now: TLS-281 is merged; the owner's yes of Dec 31
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit ce91904f19a8b4fdc46d04fe389b761fc367ee64: Both must-fixes hold under my probes: the stale-total case starts nothing, and following the new line starts the game. Held-folder line, emulator scan and whole-file table write are sound. 220 tests pass. The remaining lower-own-total case cannot come from one machine's launcher; say it in docs/WORKFLOWS.md at the merge.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix, with two must-fixes (a stale total beside a saved one started a session past the bound; the line about an unreadable state file named a place that did not work). The one departure from its words: a run's own total still wins over a higher saved one, because an older test sets just that and stays as it is; the page says so.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

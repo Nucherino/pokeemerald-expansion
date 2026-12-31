@@ -14,7 +14,8 @@ without the emblem that opens its door, and `heal` from beside Maxie in it (chec
 that no button is lost on a screen that fades or changes (check_settled), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), that no tool fights a wild Pokémon of your type you lack (check_wanted), a lost or
 drawn battle as the tools tell and count it (check_lost), what `state` reads while the game moves its saved data after a
-lost battle, on saves/victory-road.sav (check_whiteout), choice
+lost battle, on saves/victory-road.sav (check_whiteout), that a read waits at a battle's start (check_battle_start) and is
+refused in words that can be followed where the game never has the saved data whole (check_unreadable), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
 that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
 (check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), the ways out of
@@ -804,6 +805,55 @@ def check_whiteout() -> None:
                 and "BIRCH" not in reply), f"frame {frame} of the white-out, memory {raw()}:\n{reply}"
     tools["stop"](name=run)
     print(f"ok: a lost fight: `state` reads 8 Badges and ¥{money} on the {len(wrong)} frame(s) of the white-out where memory does not")
+
+
+def check_battle_start() -> None:
+    """At a battle's start the game has its VBlank callback while it moves the saved data and changes the key of money and bag,
+    in CB2_InitBattle (TLS-245): a read of the saved game on such a frame first lets the game go on. The frame is made by
+    setting the game's screen to CB2_InitBattle in memory, from the field, and the game then runs it."""
+    run = "check-battle-start"
+    tools, _, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    money = g.money()
+    g.e.write(g.at["gMain"] + 4, struct.pack("<I", g.at["CB2_InitBattle"] | 1))  # gMain.callback2
+    assert g.screen() == "CB2_InitBattle" and g.u32(g.at["gMain"] + 12), "the field has no VBlank callback"  # (vblankCallback)
+    read = g.money()
+    assert g.screen() != "CB2_InitBattle" and read == money, f"¥{read} of ¥{money}, read on {g.screen()}"
+    tools["stop"](name=run)  # (a battle against no one: nothing more to do with this game)
+    print("ok: at a battle's start a read of the saved game waits for the game, also where it has its VBlank callback")
+
+
+def check_unreadable() -> None:
+    """A game that never has the saved data in one piece (TLS-245; here its VBlank callback is taken from it in memory) is
+    said after the bound, in words that name no command, as each one raises them; once it runs again, all reads as before."""
+    from play.game import SAVE_WAIT_FRAMES
+    run = "check-unreadable"
+    tools, _, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    before = tools["state"](name=run).split(", play time")[0]  # (the clock runs on)
+    assert "Badges 5" in before, before
+    vblank = g.at["gMain"] + 12  # gMain.vblankCallback
+    kept = g.e.read(vblank, 4)
+
+    def refused(read) -> str:
+        try:
+            got = read()
+        except play_tools.gba.ToolError as error:
+            return str(error)
+        raise AssertionError(f"no error, but: {got}")
+
+    g.e.write(vblank, bytes(4))
+    frame = int(g.e.command("frame"))
+    said = refused(g.money)
+    waited = int(g.e.command("frame")) - frame
+    assert said.startswith("The saved game can't be read now:") and SAVE_WAIT_FRAMES <= waited < 2 * SAVE_WAIT_FRAMES, (waited, said)
+    for tool, arguments in (("state", {}), ("look", {}), ("keys", {"look": True}), ("advance", {}), ("note", {"text": "Check."})):
+        assert refused(lambda: tools[tool](name=run, **arguments)).startswith("The saved game can't be read now:"), tool
+    named = [word for word in (*tools, "press", "wait", "screenshot") if f"`{word}`" in said]
+    assert not named, f"the error names {named}: {said}"
+    g.e.write(vblank, kept)
+    reply = tools["state"](name=run)
+    assert reply.split(", play time")[0] == before, reply
+    tools["stop"](name=run)
+    print(f"ok: a saved game that can't be read is said after {waited} frames, naming no command, and is read again once the game runs")
 
 
 def check_blocked() -> None:
@@ -2476,7 +2526,8 @@ PARTS = {  # in the order they run
     "main": lambda: asyncio.run(main()), "check_bag": lambda: on_save(check_bag), "check_cable_car": check_cable_car,
     "check_hideout": check_hideout, "check_settled": check_settled, "check_boxes": lambda: on_save(check_boxes),
     "check_faint": check_faint, "check_weaken": check_weaken, "check_next_battle": check_next_battle, "check_wanted": check_wanted,
-    "check_lost": lambda: on_save(check_lost), "check_whiteout": check_whiteout, "check_blocked": check_blocked, "check_told": check_told,
+    "check_lost": lambda: on_save(check_lost), "check_whiteout": check_whiteout, "check_battle_start": check_battle_start,
+    "check_unreadable": check_unreadable, "check_blocked": check_blocked, "check_told": check_told,
     "check_long_text": check_long_text, "check_centers": check_centers, "check_arrows": check_arrows, "check_rematch": check_rematch,
     "check_faults": check_faults, "check_muddy_slope": check_muddy_slope, "check_pictures": check_pictures,
     "check_switch": check_switch, "check_routes": check_routes, "check_rooms": check_rooms, "check_tools": check_tools,
