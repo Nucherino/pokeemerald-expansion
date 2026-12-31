@@ -3,11 +3,11 @@ id: TLS-263
 team: tools
 owner_team: player-experience
 title: A Badge's review looks at the game through one team's eyes in turn, and a report can name its team
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Best for us: yes, next session. Yes to both. Built first thing in the next session, before the first play test. You see the new sentences before they are used. The audit's end stays where it is. [The option the owner chose, as it was put to them on Dec 31 for this ticket and one other; answered at 04:18 UTC.]
 size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: play tests that feed the Story and Art teams, after the owner's request of Dec 31 (what round 4's stored games hold, counted)
@@ -45,3 +45,5 @@ of the round: the owner sees the note's new sentences first.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bg.md.
+- 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: yes, next session. Yes to both. Built first thing in the next session, before the first play test. You see the new sentences before they are used. The audit's end stays where it is. [The option the owner chose, as it was put to them on Dec 31 for this ticket and one other; answered at 04:18 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. The owner's yes of Dec 31. Not built in this audit, by the owner's own choice: first thing in the next session, before the first play test.

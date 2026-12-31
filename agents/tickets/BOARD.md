@@ -21,7 +21,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-262](open/TLS-262-a-round-s-reports-answers-and-lost-place.md) | tools | engineering | A round's reports, answers and lost places sorted by team, and what no game met | high | 1 | normal |  | coder-220 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
-## Approved (31)
+## Approved (33)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -43,6 +43,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-246](open/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 1 | small |  |  |  |
 | [TLS-259](open/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  |  |  |
+| [TLS-263](open/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** 2026-12-31 |  |  |
+| [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
@@ -57,7 +59,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 
-## Proposed (22)
+## Proposed (20)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -69,8 +71,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-240](open/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** |  |  |
 | [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** |  |  |
 | [TLS-250](open/TLS-250-the-evidence-check-after-the-audit-the-a.md) | tools | engineering | The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file | normal | 1 | small |  |  |  |
-| [TLS-263](open/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** |  |  |
-| [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
