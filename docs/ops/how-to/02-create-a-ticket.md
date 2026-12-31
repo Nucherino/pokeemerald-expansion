@@ -3,6 +3,10 @@
 **Who:** the orchestrator, in the main checkout. A builder, a reviewer or a team lead puts the finding in its
 report; the orchestrator files it.
 
+Every change is linked to a ticket. No tool checks this. The source of the rule is
+[the audit's ledger](../../../agents/results/audit-dec30/ledger.md), section 4, "The brief's rules for a change
+and for who starts agents".
+
 ## Preconditions
 
 - You are in the main checkout, not a linked worktree.
@@ -17,9 +21,9 @@ Look first (these only read; run from the repository's root):
 
 ```text
 $ grep -ril "push gate" agents/tickets/open agents/tickets/archive
-agents/tickets/open/TLS-144-the-engineer-s-reference-tables-are-writ.md
-agents/tickets/open/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md
-agents/tickets/open/DOC-017-four-pictures-for-the-engineer-the-push.md
+agents/tickets/archive/TLS-144-the-engineer-s-reference-tables-are-writ.md
+agents/tickets/archive/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md
+agents/tickets/archive/DOC-017-four-pictures-for-the-engineer-the-push.md
 ...                                       (shortened; your files and their order differ)
 $ python3 agents/tickets/ticket.py check
 324 tickets, 0 faults                     (your count differs)
@@ -152,5 +156,5 @@ writes a section's text again (on a ticket that was closed once, it only adds).
   cannot become `approved` without the yes ([how to move a ticket](03-move-a-ticket.md)).
 - The orchestrator checks a proposed ticket: real, a duplicate, already known not to be a fault
   ([the teams guide](../../../agents/teams/README.md), "A round").
-- A proposal may name `team`, `priority` and `size` ([the tickets guide](../../../agents/tickets/README.md), "A
-  proposals file"). No document says who decides `priority` and `size`.
+- A proposal names its `team` and may name `priority` and `size` ([the tickets guide](../../../agents/tickets/README.md),
+  "A proposals file"). No document says who decides `priority` and `size`.

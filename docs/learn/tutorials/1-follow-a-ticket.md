@@ -1,5 +1,7 @@
 # Lesson 1: follow one ticket from start to end
 
+Back to [the start page](../README.md) of these pages.
+
 Work on this project is done by several programs that do not share a memory: AI **agents** (programs, driven by
 an AI model, that read files and run commands). What one of them learned is lost when it ends, unless it is in a
 file. A **ticket** is such a file: one finding or wish, what should change, and everything that happened to it.
@@ -78,8 +80,13 @@ The header is a list of named fields, so a program can read it as easily as you 
 - `needs_owner: no` says that no decision of the owner was needed. With `yes`, the ticket is not built before the
   owner's own dated words are written into `owner_yes`.
 
-In the title, a **second party** is someone other than the one who made the change. `tokens` is the field for
-what the ticket's agents cost, counted in **tokens**, the units in which the use of an AI model is paid.
+In the title, a **second party** is someone other than the one who made the change. Such a word may come from the
+owner, a reviewer or QA (all three are introduced above), never from the one who made the change. The script that
+records it, `agents/orchestrator/pre_push.py`, accepts only the names `owner`, `code-reviewer` and `qa-release`,
+but it cannot know who types a name: "never the maker" is a rule that people keep, not one the script can check.
+
+`tokens` is the field for what the ticket's agents cost, counted in **tokens**, the units in which the use of an
+AI model is paid.
 
 All fields are explained in the [tickets' README](../../../agents/tickets/README.md), section "A ticket".
 
@@ -226,11 +233,11 @@ echo $?
 0
 ```
 
-Lines that start with `note:` may stand before the count. They are about finished tickets whose files changed
-later. They are not faults, and the exit code stays 0.
-
 Your count of tickets will differ. `echo $?` prints the **exit code** of the command before it: a number that a
 program leaves behind when it ends, where 0 means that all went well.
+
+Lines that start with `note:` may stand before the count. They are about finished tickets whose files changed
+later. They are not faults, and the exit code stays 0.
 
 A ticket is a plain file, so anyone who can write files can change one without the tool. `check` reads every
 ticket again and says what is not as the tool would have left it. It reads the **board** too: the lists of the

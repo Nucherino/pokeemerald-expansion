@@ -67,7 +67,9 @@ change".
 Other moves, from the states the "States" section allows:
 
 - Back: `move <ID> implementing` (from `testing` or `review`, to have faults fixed), `move <ID> approved` (from
-  `implementing`).
+  `implementing`). A move to `implementing` checks its needs again. From `review` it is refused while another ticket
+  in `implementing` or `testing` shares a path (`... share a path: ...`, under "If it fails"): a ticket in `review`
+  does not keep others off its paths.
 - Set aside: `move <ID> blocked --why "..."` or `deferred`. Return with `move <ID> <STATE>`, where `<STATE>` is
   the ticket's `resume` field. The needs of that state are checked again.
 - Close as not wanted: `move <ID> rejected --why "..."`. A ticket in `testing` goes to `implementing` first. A
@@ -125,10 +127,16 @@ For QA's `ready` at `complete`: the class `ClosingAsksForQa`.
   ([guide 14](14-escalate-owner-gated-work.md), "Rollback").
 - ``refused: <ID> has no builder or no paths (`set <ID> assignee NAME`, `set <ID> paths ...`)``
   [Guide 04](04-assign-a-builder.md).
+- ``refused: <ID>: its paths are files, folders or patterns of the repository, written from its root, with commas
+  between them: '<word>' is not one (`set <ID> paths ...`)``
+  For an empty list the line says `, and it names none` in place of `: '<word>' is not one`.
+  [Guide 04](04-assign-a-builder.md).
 - `refused: <ID> depends on <ID>, which is not complete`
   Complete that ticket first.
 - `refused: <ID> and <ID>, which is <state>, share a path: <path> and <path>`
   Build one after the other.
+- `refused: <ID> and <ID> are both being built and share a path: <path> and <path>`
+  The same cause, also met by a held ticket on its way back to `testing`. Build one after the other.
 - ``refused: <ID> does not say which tests it needs (`set <ID> tests ...`)``
 - ``refused: <ID> has no reviewer (`set <ID> reviewer NAME`)``
   [Guide 05](05-assign-a-reviewer.md).
@@ -168,10 +176,17 @@ the builder, the reviewer and the tests aside into the Log: they are given again
 
 Only these moves go back: `implementing` to `approved`; `testing` or `review` to `implementing`; `blocked` or
 `deferred` to the state in `resume`; `complete` or `rejected` to `discovered` (not to the state before).
-One step back is no move: `unyes` takes an `approved` ticket with a recorded yes back to `proposed`
-([guide 14](14-escalate-owner-gated-work.md), "Rollback"). From `analyzed`, `proposed`, or `approved` without a
-yes, there is no step back: no rollback is defined; such a ticket goes on, is set aside or is rejected. No
-rollback is defined for a Log line or a Decided line: no word of the tool removes one.
+
+A recorded yes is taken back with `python3 agents/tickets/ticket.py unyes <ID> --why "<reason>"` (**this writes**;
+orchestrator only; [guide 14](14-escalate-owner-gated-work.md), "Rollback"). On a `proposed` or `approved` ticket it
+clears the yes, leaves the ticket `proposed` and keeps the yes word for word, with the reason, in one Log line. It
+refuses a ticket with no recorded yes, a closed ticket, one in any other state (the line says which move comes
+first) and an empty `--why`.
+
+From `analyzed`, `proposed`, or `approved` without a yes, there is no step back: no rollback is defined; such a
+ticket goes on, is set aside or is rejected. No rollback is defined for a Log line or a Decided line: no word of the
+tool removes one. Nor is one defined for a section's text that `section` replaced: the old text is only in Git, if
+it was committed.
 
 ## Escalation
 

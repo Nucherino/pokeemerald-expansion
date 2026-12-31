@@ -1,5 +1,7 @@
 # Lesson 3: inspect the evidence of round 4
 
+Back to [the start page](../README.md) of these pages.
+
 In a **round**, a team of AI agents (programs that an AI model drives) looks at one side of the game. Round 4
 was a large play test: 126 games. A number taken from such games is worth only as much as what you know about
 them: which games should exist, which do, and on which version of the game they were played. You read how this
@@ -62,8 +64,8 @@ Long lines are cut with `...`, and the line about AI models is left out, also wi
 
 `games` groups the plan by tag (a short label that ends each game's name). The game has 18 types of Pokémon and,
 for each, three **starters** (the Pokémon a player begins with), so "every type with every starter" is 54 games,
-twice, and "one game a type" is 18 more: 126. `jobs` is empty: the round planned no scripted work beside the
-games.
+twice, and "one game a type" is 18 more: 126. A **job** is a piece of scripted work that a round plans beside its
+games; `jobs` is empty: this round planned none.
 
 `recorded` holds facts about the round as a whole:
 
@@ -84,10 +86,10 @@ grep '^| Dec 27 |' agents/results/rounds.md | cut -d'|' -f2,3
  Dec 27 | all (126 games, tags `r4e`, `r4f`, `r4s`), then the owner's picks from it 
 ```
 
-`rounds.md` has one table row for each round, with its cost. `grep` prints the lines of a file that match a
-pattern; `^` means the start of a line. The `|` outside the quotes is a **pipe**: it hands what `grep` prints to
-`cut`, which keeps only the date and the team's column here. The **owner** in it is the person who decides what
-the game should be.
+`rounds.md` has a table with a row for each round, and for some work that was no round, with its cost. `grep`
+prints the lines of a file that match a pattern; `^` means the start of a line. The `|` outside the quotes is a
+**pipe**: it hands what `grep` prints to `cut`, which keeps only the date and the team's column here. The
+**owner** in it is the person who decides what the game should be.
 
 ## Step 4: check the evidence
 
@@ -111,7 +113,8 @@ GAP: not shown comparable: whether every game and job ran on one commit and one 
 
 With `--check` the script collects the evidence and writes nothing. Line by line:
 
-- `complete: yes`: every planned game is there, is finished and has the files a game must have.
+- `complete: yes`: every planned game and job is there and finished, each game has the files it must have, and
+  the script found nothing that cannot be right (a fault).
 - `comparable: unknown`: comparable would mean that all games are shown to be of one commit and one ROM. Two
   versions of the game can differ in a boss's level, and then an average over both means little.
 - The `games` and `jobs` lines count what was planned and what is there.

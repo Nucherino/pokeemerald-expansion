@@ -38,13 +38,14 @@ Read from the top. The upper half is a run of `agents/orchestrator/pre_push.py`.
 records and can build the ROM: whoever brings the change to `dev` runs it, the orchestrator. A committed pass
 that the gate would count is not run again. A committed build pass is the exception: the build runs again when
 the ROM here is missing or another one, and either a check that plays it is still to run or `--only build` is
-given. So a second run can rebuild the ROM: look first
-([guide 10](../how-to/10-run-the-push-gate.md), "Preconditions"). The lower half is what the hook asks at a push;
-there the change is counted from the commit the remote branch holds. Diamonds are questions, and any "no" refuses
-the push. A deletion, a table fault or a push that is not a fast-forward ends the
-questions at once. The other problems are printed together, one `no push to` line each. Records count for the
-pushed commit, or for an earlier one when only records were added since. The hook is this machine's: it is not
-GitHub's branch protection.
+given; that rebuild writes no record. So a second run can rebuild the ROM: look first
+([guide 10](../how-to/10-run-the-push-gate.md), "Preconditions"). Where a check's entry names `parts` and an
+`equal` line, a pass also needs that line's count to be the number of words the run played: a part's share, or all
+of `parts` for a whole run. The lower half is what the hook asks at a push; there the change is counted from the
+commit the remote branch holds. Diamonds are questions, and any "no" refuses the push. A deletion, a table fault or
+a push that is not a fast-forward ends the questions at once. The other problems are printed together, one `no push
+to` line each. Records count for the pushed commit, or for an earlier one when only records were added since. The
+hook is this machine's: it is not GitHub's branch protection.
 
 To act: [run the push gate](../how-to/10-run-the-push-gate.md),
 [find out why a push was refused](../how-to/12-triage-a-failed-push-gate.md),

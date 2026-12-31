@@ -1,5 +1,7 @@
 # The parts, and how they hang together
 
+Back to [the start page](../README.md) of these pages.
+
 This page answers one question: what are the big pieces of this project, and which piece uses which?
 
 The project is a changed version of a Game Boy Advance game. AI **agents** help to build and test it. An agent is a
@@ -41,13 +43,15 @@ flowchart TD
 
 The frame is the repository. Only the ROM lies outside it, because git does not keep it.
 
-A **branch** is a line of history. A change is made on a short branch and is **merged** into `dev` (its commits are
-brought over) when it has passed its checks; `dev` moves into `master` in batches. The split lets work go on while
-visitors, who see `master`, get only what the push gate (below) let through: each needed check passed, or someone
-who did not build the change left it out, with a reason. So it does not mean that every check passed, and it holds
-only where the hook ran: not from a clone without it, and not with `--no-verify` ([the layers of
-safety](3-layers-of-safety.md)). A **fast-forward** is a move of a branch that only adds new commits on top of it
-(a **commit** is one saved step of the history), so nothing that was there is rewritten.
+A **branch** is a line of history. A change is made on a short branch and is **merged** into `dev` (its
+**commits**, the saved steps of its history, are brought over) when it has passed its **checks** (scripts and tests
+that say pass or fail); `dev` moves into `master` in batches. The split lets work go on while visitors, who see
+`master`, get only what the push gate (below) let through: each needed check passed, or someone who did not build
+the change left it out, with a reason. So it does not mean that every check passed, and it holds only where the
+gate's **hook** ran (a script that git runs by itself at a certain moment): not from a copy of the repository that
+has not switched it on, and not with `--no-verify` ([the layers of safety](3-layers-of-safety.md)). A
+**fast-forward** is a move of a branch that only adds new commits on top of it, so nothing that was there is
+rewritten.
 
 The **ROM** is the single file that the game is. `make`, a program that runs the build steps a project has written
 down, builds it from `app/`. An **emulator** is a program that behaves like the Game Boy Advance and runs a ROM.
@@ -56,22 +60,25 @@ itself fight thousands of boss battles, with no AI, so it costs no model time) a
 like a person).
 
 The **push gate** stands before `dev` and `master`. A **push** sends commits to another copy of the repository,
-here the one on GitHub. A **hook** is a script that git runs by itself at a certain moment. This one runs before a
-push and asks `pre_push.py`. It refuses the push unless each needed check has a **record** (a small file about one
-check and how it ended) that says one of two things: the check passed, or a **second party** left it out for this
-commit, with a reason. A second party is never the one who built the change. It is the owner (the person who
-decides for the project), the reviewer (an agent that checks a change it did not build) or QA (quality assurance:
-an agent that checks merged work once more). Its limits are on the page [the layers of
+here the one on GitHub. The hook runs just before a push and asks `pre_push.py`, which refuses the push unless each
+needed check has a **record** (a small file about one check and how it ended) that says one of two things: the
+check passed, or a **second party** left it out for this commit, with a reason. A second party is the owner (the
+person who decides for the project), the reviewer (an agent that checks a change it did not build) or QA (quality
+assurance: an agent that checks merged work once more), and never the one who built the change. That last part is
+a rule that people keep: the script cannot know who types a name. Its limits are on the page [the layers of
 safety](3-layers-of-safety.md).
 
 A **job** is one command that waits to be run, and the **queue** (`scheduler.py`) is the list of them. The queue
 only decides and records: it starts nothing. One job is run by `run_job.py`, with **locks**: notes that say
-"this is taken", which other jobs respect ([locks and failures](4-locks-and-failures.md)).
+"this is taken", which other jobs respect ([locks and failures](4-locks-and-failures.md)). Each job has a **kind**,
+such as a build or a run of the simulator, which says what it may run. A job of the kind `gate-part` runs one part
+of a long check of the push gate, so that several machines can share the check.
 
-A **round** is one piece of work by one team of agents. Its **evidence** is what it left: games, job records and a
-**manifest**, a list of all of them that also says what is missing. A **ticket** is one finding or wish in a small
-file, and the ticket tool (`ticket.py`) is the script that moves it from state to state ([a change's
-way](2-a-changes-way.md)). The tool also writes the **board**, one page that lists the open tickets by state.
+A **round** is one piece of work by one team of agents. Its **evidence** is what it left: games, job records and,
+where one was collected, a **manifest**, a list of all of them that also says what is missing. A **ticket** is one
+finding or wish in a small file, and the ticket tool (`ticket.py`) is the script that moves it from state to state
+([a change's way](2-a-changes-way.md)). The tool also writes the **board**, one page that lists the open tickets by
+state.
 
 The dotted line is weak on purpose: it is a text field that a person or an agent fills in, not something a
 script follows.
@@ -97,7 +104,7 @@ script follows.
 | run_job.py | round's evidence | writes the job's record, if the job names a round | `agents/orchestrator/run_job.py`, "Where the record goes" |
 | simulator | round's evidence | a queued job writes its result files there | `agents/orchestrator/scheduler.py`, the text at its top |
 | players' saved games | round's evidence | the games are listed in `manifest.json` | `agents/orchestrator/aggregate.py`, the text at its top |
-| ticket tool | tickets | it writes the ticket files, and the board | `agents/tickets/README.md`, the first paragraph |
+| ticket tool | tickets | it writes the ticket files, and the board | `agents/tickets/README.md`, its first paragraph and the commands under it |
 | tickets | round's evidence | a ticket's `evidence` field may name such a file | `agents/tickets/README.md`, "A proposals file" |
 
 On disk, "players' saved games" is `agents/saved_runs/`, a round's evidence is `agents/results/rounds/ROUND/`, the
@@ -114,15 +121,19 @@ git ls-files agents/results/rounds
 ```
 
 ```
+agents/results/rounds/audit-dec30-sim-pool/jobs/audit-dec30-sim-pool-fire-fdb71b55b1/calibration_m1.csv
+...
 agents/results/rounds/r4/interviews.json
 agents/results/rounds/r4/manifest.json
 agents/results/rounds/r4/round.json
 ```
 
-One round so far has a folder, so no job record is stored here yet. A later **checkout** (one copy of the
-repository's files on disk) lists more.
+The list is cut with `...`, and a later **checkout** (one copy of the repository's files on disk) lists more. Each
+folder under `rounds/` has the name of one round; a `record-try1.json` under `jobs/` is the record of one job.
+Some folders hold only the records of work that no team did, such as the parts of a long check that several
+machines shared.
 
-What that round's evidence shows, without writing it anew:
+What the evidence of round 4, `r4`, shows, without writing it anew:
 
 ```
 python3 agents/orchestrator/aggregate.py r4 --check
@@ -147,10 +158,15 @@ python3 agents/orchestrator/scheduler.py status
 ```
 
 ```
-0 jobs: 0 waiting, 0 assigned, 0 running, 0 done, 0 stopped
+story-1-of-5-a28f6a81-ea2b242d: done, gate-part, pool, try 0
+...
+12 jobs: 0 waiting, 0 assigned, 0 running, 11 done, 1 stopped
 ```
 
-The numbers differ once jobs are in the queue.
+It prints one line a job, cut here with `...`, and then the count. In the line shown, `pool` means that the job ran
+on a rented cloud machine (a computer elsewhere that the project pays for), not on this one, and `try` counts the
+attempts at it that failed: `try 0` means none. These are the stored queue's lines on December 31, 2026; yours will
+hold other jobs.
 
 ## Where to read the whole
 

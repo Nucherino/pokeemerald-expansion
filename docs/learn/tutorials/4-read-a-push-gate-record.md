@@ -1,5 +1,7 @@
 # Lesson 4: read what the push gate asks, and one of its records
 
+Back to [the start page](../README.md) of these pages.
+
 Git keeps a project's history as **commits** (saved versions of the files, each with an id), on **branches**
 (named lines of commits). To **push** is to send your commits to the shared copy of the project. Here two
 branches matter: `dev`, where work lands, and `master`, what visitors see. Before a push to either, a script asks
@@ -64,15 +66,16 @@ always: [docs, evidence, tickets]
 rules:
   - paths: ["app/**", Makefile]
     except: ["app/**/*.md"]
-    checks: [unit-tests, smoke]
+    checks: [unit-tests, smoke, story]
     why: "what the game is built from"
 ```
 
 `always` is asked for every change. A rule says: if a changed file fits `paths` (`**` stands for any folders),
 run `checks`. `except` takes files out of the rule again: by this rule, a document under `app/` does not ask
-for `unit-tests` (tests that run inside the game) or `smoke` (a short test that plays the start of the game). So
-a change of a document does not wait hours for tests that play the game, and a change of the game cannot leave
-them out. A changed file that no rule names gets every check: what is unknown gets more testing, never less.
+for `unit-tests` (tests that run inside the game), `smoke` (a short test that plays the start of the game) or
+`story` (a long one that plays the story's scenes; step 6 shows its record). So a change of a document does not
+wait hours for tests that play the game, and a change of the game always asks for them. A changed file that no
+rule names gets every check: what is unknown gets more testing, never less.
 
 ## Step 3: the smallest question
 
@@ -135,13 +138,15 @@ guard gate: a second party's word (--approve gate): the gate, its hook and this 
 19 of 19 checks for the change from origin/dev to HEAD. The hook is installed in this checkout (git config ...
 ```
 
-Yours will differ. On a branch equal to `dev` it asks for few checks. Here the change alters the table of checks
+Yours will differ. On a branch equal to `origin/dev` it asks for few checks. Here the change alters the table of checks
 itself, so every check is asked.
 
-A **guard** is a list of files that need a second look: those the checks or the gate run from, and those that
-decide whether a job that costs money may start. A script that judges a change could be edited by that same
-change to approve it. So a change of a guarded file also needs the word of a **second party**: the owner (the
-person who decides about the game), a reviewer or QA (quality assurance), never the one who built the change.
+A **guard** is a list of files that need a second look: those the checks or the gate run from, and those behind
+a **job** (a piece of work handed to a machine) that costs money, which are what decides whether it may start,
+what starts it, and some of the files that those starters load or start. A script that judges
+a change could be edited by that same change to approve it. So a change of a guarded file also needs the word of
+a **second party**: the owner (the person who decides about the game), a reviewer or QA (quality assurance),
+never the one who built the change.
 
 ## Step 5: a passed record
 
@@ -192,12 +197,14 @@ cat agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4/docs.json
 ```
 
 The record names the check, the commit and the command, so it cannot stand for another. `passed` takes at least
-three things: exit code 0, the line that a passing run prints (`judged_on`), and no line that reports a fault.
+three things: exit code 0, the line that a passing run prints (`judged_on`), and no line that reports a fault. The
+check `sets` (of the enemy teams' moves) is the exception: it passes by printing nothing, so it has no such line.
 For `smoke` and `story`, two numbers in the result line must also be equal (`equal` in the table). And for
 `story`, a full set of records of its parts (shares that several machines can run) counts in place of the one
 record (`parts`).
-`tree_clean: true` means that no change lay uncommitted beside the commit, so what ran is what the id names.
-`rom_sha1` is a fingerprint of the ROM that was there.
+`tree_clean: true` means that no change lay uncommitted beside the commit (records aside), so what ran is what
+the id names. `rom_sha1` is a fingerprint of the ROM that was there: a short text that a different file would not
+give.
 
 ## Step 6: a skipped record
 
@@ -216,11 +223,12 @@ cat agents/results/checks/239fcb8f1a0c350c03d37a591b7ba6c46de210b4/story.json
 }
 ```
 
-(The middle of the line `why`, the owner's words and how far the check had come, is left out with `...`; read
-it whole in your terminal.) The **story check** is the script that plays every scene of the game. A skipped
-record has no command, no exit code and no output: the check gave no result. It says who decided to leave it out
-and why. That is a decision of a second party about this one commit, written where everyone can see it. The gate
-accepts it only with such a name and a reason. It is not a pass.
+(The middle of the line `why`, the owner's words and how far the check had come, is left out with `...`; read it
+whole in your terminal.) The **story check** is the script that plays, for every type of the game, the scenes of
+the player's mentors and the three trials the game sets. A skipped record has no command, no exit code and no
+output: the check gave no result. It says who decided to leave it out and why. That is a decision of a second
+party about this one commit, written where everyone can see it. The gate accepts it only with such a name and a
+reason. It is not a pass.
 
 Count the states of the whole folder:
 
@@ -247,9 +255,10 @@ no push to refs/heads/dev: NAME: no record for ID in the pushed commit (a check 
 
 `NAME` is the check and `ID` the commit's first ten characters. This is shown by the test
 `test_a_checked_change_goes_to_dev_and_an_unchecked_one_does_not` in
-`agents/orchestrator/tests/test_pre_push.py`, which pushes in a made-up repository. A record is for one commit:
-after one more change, the old records no longer count. A record that says `passed` is judged again from what it
-holds.
+`agents/orchestrator/tests/test_pre_push.py`, which pushes in a made-up **repository** (a project's files with
+their history). A record is for one commit: after one more change, the old records no longer count. (A commit
+that only adds the records is not such a change: they are committed after the checks ran.) A record that says
+`passed` is judged again from what it holds.
 
 ## The forms that write (not part of this lesson)
 
@@ -268,14 +277,16 @@ python3 agents/orchestrator/pre_push.py --skip NAME --by WHO --why "..."
 python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..."
 ```
 
-The first leaves one check out for one commit, the second gives the word for a guard's changed files. A record is
-written by the script, not by hand.
+The first leaves one check out for one commit, the second gives the word for a guard's changed files. After
+`--by` the script accepts only `owner`, `code-reviewer` or `qa-release`, but it cannot know who types a name:
+"never the builder" is a rule that people keep. A record is written by the script, not by hand.
 
 ## If something looks different
 
 - `--list` asks for many more or fewer checks than shown: it answers for your branch and your `origin/dev`.
-- A line `refused: ...`: the script could not read something, and the line says what. Check that you are in the
-  top folder.
+- A line `refused: ...`: the script would not go on, for example because it could not read its table; the line
+  says why.
+- A line of Python with `can't open file`: you are not in the top folder of the clone.
 - `ls` finds no such folder: your clone does not have it. Pick any other folder under `agents/results/checks/`.
 
 ## What you saw

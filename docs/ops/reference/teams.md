@@ -37,7 +37,7 @@ groups.json
 leads.json
 ```
 
-(Cut at `...`.)
+(Cut at `...`. The number of scripts grows with the repository, so yours differs.)
 
 ## Groups of seats
 

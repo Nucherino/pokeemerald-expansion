@@ -103,10 +103,10 @@ builder never gives ([a changed check script](16-investigate-a-check-script-chan
 
 ### 5. Build, and run the ticket's own checks
 
-Before it reports, the builder runs two things from its own checkout. Look at the lock of step 2 first.
+Before it reports, the builder runs what follows from its own checkout. Look at the lock of step 2 first.
 
-- `make -j4`, when `--list` (step 4) names `build` for the change. The role file asks for the build of a change
-  ([the builder's role](../../../.claude/agents/coder.md), step 3).
+- `make -j4`. A coder's role file asks for it with every ticket
+  ([the builder's role](../../../.claude/agents/coder.md), step 3), also where `--list` (step 4) names no `build`.
 
 ```sh
 make -j4

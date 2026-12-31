@@ -43,6 +43,7 @@ sequenceDiagram
     Note over A,B: case 4: run of A<br/>is killed, its<br/>command lives on
     Note over L: held until the<br/>limit of A. status:<br/>its run is gone<br/>and its command<br/>still runs
     B->>L: the next job<br/>asks, after<br/>that limit
+    B->>L: one line in<br/>failures.jsonl:<br/>A timed-out
     L-->>B: stopped what<br/>was left of<br/>the job A
     L-->>B: took over from<br/>the job A
     Note over A,B: case 5: run of A<br/>and all it<br/>started are gone
@@ -56,19 +57,22 @@ sequenceDiagram
 Time runs downward. A yellow note with "if" or "case" names one way things can go, and the arrows right under it
 belong to that way only. A job is one command run by `locks.py run` under a name. `status` and `busy` are words of
 the same script. A job waits while another job in the same checkout holds a group of run folders it needs, or
-while the machine's emulators would be too many. The numbers are the settings' on Dec 30: `locks.wait_minutes`,
-`locks.poll_seconds` and each kind's `minutes` in `agents/config/resources.yaml`. Messages are shortened with
-"...", and A, B and FILE stand for names.
+while it would take the machine past its emulator count (`machine.emulators`, 4, over every checkout; emulators started
+outside the locks count too). The build lock is the kind `build`: it holds every group of run folders of its
+checkout. `make` typed by hand takes no lock and only asks `busy`. The numbers are the settings' on Dec 30:
+`locks.wait_minutes`, `locks.poll_seconds` and each kind's `minutes` in `agents/config/resources.yaml`. Messages
+are shortened with "...", and A, B and FILE stand for names.
 
 `worktree.sh` and `run` write. The orchestrator makes worktrees
 ([assign a builder](../how-to/04-assign-a-builder.md), which also lists the script's other refusals). `busy` and
-`status` only read. When something here failed, go to
+`status` change no lock; each can create the locks folder where there is none. When something here failed, go to
 [triage a failed lock](../how-to/11-triage-a-failed-lock.md): no command frees a lock by hand. Case 4 shows a
 stop that reaches all that is left. When the next job may not or cannot stop it, the lock stays held. That, a
 players job, and what the locks do not see, are in [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks".
 
 Case 3 shows the locks freed after the stop. They stay held when a program of the command's session survives it.
-For a players job, one of its listed programs, or what outlived the first program of a session, holds them too.
+For a players job, one of its listed programs holds them too, and so does a session whose first program has ended,
+while a live program in it has the job's mark (`MONOTYPE_JOB` in its environment) and points to this lock folder.
 
 ## Where each line comes from
 
@@ -97,6 +101,7 @@ holders of the locks, and its word `busy`.
 | run of job A | the note under it | a note, not an arrow: prints that it is stopped, exit code 76 | `locks.py`, `TIMED_OUT`; tests `test_a_command_that_runs_too_long_is_stopped_with_what_it_started` |
 | run of job A | locks.py | frees its locks | `locks.py`, `run`, `release` |
 | run of job B | locks.py | asks after a killed run's limit | `locks.py`, `living`; tests `test_a_run_that_is_killed_leaves_its_lock_held_while_its_command_runs` |
+| run of job B | locks.py | records job A as `timed-out`, after the stop was tried | `locks.py`, `living`, `note` |
 | locks.py | run of job B | what was left is stopped | tests `test_what_a_killed_run_left_behind_is_stopped_after_its_limit_by_the_next_job` |
 | locks.py | run of job B | the lock is taken over, after the stop | the same test |
 | run of job B | locks.py | asks when nothing of A is left | `locks.py`, `living`, `alive` |

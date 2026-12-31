@@ -1,4 +1,4 @@
-# 13. Verify a round's evidence
+# Verify a round's evidence
 
 Check that the stored evidence of a round is whole, with two scripts that write nothing. The example is round 4
 (`r4`). What a round's files are and what a manifest counts: [`WORKFLOWS.md`](../../WORKFLOWS.md), "A round's
@@ -100,12 +100,13 @@ grep -E '"(complete|comparable)"' agents/results/rounds/r4/manifest.json
 
 - [`rounds.md`](../../../agents/results/rounds.md): the round's row, with what it cost and found.
 
-**What command 2 does not see.** It watches what the audit's commit and `origin/dev`, as last fetched, hold. A
-file that neither holds is not watched, but for those the script's `PINNED` list names (records written since the
-audit's commit, kept as they are). Round 4's files are held by `origin/dev`:
+**What command 2 does not see.** In the places it watches (the script's first lines), it compares with what the
+audit's commit and `origin/dev`, as last fetched, hold. A file that neither holds is not watched, but for those the
+script's `PINNED` list names (records written since the audit's commit, kept as they are). What lies outside those
+places, such as an open ticket, is not watched either. Round 4's files are held by `origin/dev`:
 
 ```
-git ls-tree -r --name-only origin/dev -- agents/results/rounds
+git ls-tree -r --name-only origin/dev -- agents/results/rounds/r4
 ```
 
 ```
@@ -130,7 +131,7 @@ git diff --no-renames --name-status origin/dev...HEAD -- agents/results agents/s
 |---|---|
 | `MISSING`, `FAILED` or `FAULT` lines, exit 1 | Report the lines as printed. Do not edit `round.json`, a job's record or a result file. `not the file its record names`: a result file here is not the one the job's record names. `is not here as a file, and its record names it`: a result file that the job's record names is not here. `is a link or is reached through one`: a link lies where a result file belongs, or on the way to it |
 | `refused:`, exit 2 | Read the reason; check the round's name |
-| `changed`, `missing` or another fault, then exit 1 | First see below whether your branch is behind `origin/dev`. If it is not, a stored file differs: guide 15, verify a frozen surface |
+| `changed`, `missing` or another fault, then exit 1 | First see below whether your branch is behind `origin/dev`. If it is not, a stored file differs: [guide 15, verify a frozen surface](15-verify-a-frozen-surface.md) |
 | `no origin/dev in this clone: compared with the audit's commit 68370714b7 only` | What was stored after the audit's commit is not watched. With no fault the check still ends with 0, but its last line says that it was not compared with `origin/dev`, and the push gate does not count the run. Run `git fetch origin dev:refs/remotes/origin/dev`, then the check again. Where the last line goes on `after you remove by hand ...`, a packed ref below the name `origin/dev` is in the way of that fetch: remove what the line names first |
 | `not run: ...`, exit 3 | **Not run is not a pass.** See below |
 

@@ -17,7 +17,7 @@ here only reads. What the queue keeps to: [`docs/WORKFLOWS.md`](../../WORKFLOWS.
 
 ## Command or action
 
-Outputs are from Dec 30. `...` marks what was cut. Your counts, ids and times differ.
+Outputs are from Dec 31. `...` marks what was cut. Your queue holds other jobs: counts, ids and times differ.
 
 ### 1. What the queue holds
 
@@ -26,10 +26,14 @@ python3 agents/orchestrator/scheduler.py status
 ```
 
 ```text
-0 jobs: 0 waiting, 0 assigned, 0 running, 0 done, 0 stopped
+story-1-of-5-a28f6a81-ea2b242d: done, gate-part, pool, try 0
+...
+story-2-of-5-c21b6ed7-27f8bf6a: stopped, gate-part, pool, try 1, the slot was lost
+...
+12 jobs: 0 waiting, 0 assigned, 0 running, 11 done, 1 stopped
 ```
 
-With jobs, one line for each comes first: id, state, kind, where it runs, try, and a reason if there is one.
+One line for each job comes first: id, state, kind, where it runs, try, and a reason if there is one.
 
 ### 2. What would be ordered now
 
@@ -46,7 +50,7 @@ dry run: nothing was recorded, and nothing was started
 
 ### 3. A made-up day, to see the lines
 
-An empty queue prints no orders. `replay` plays the made-up day of
+A queue prints an order only when one of its entries needs one. `replay` plays the made-up day of
 [`lost-slot.json`](../../../agents/orchestrator/tests/lost-slot.json) with a made-up clock. Its pool and its
 spending approval exist only inside the replay.
 
@@ -62,7 +66,7 @@ python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-s
 2027-01-05T09:56:00Z REFUSED: sim-fire: end the session of slot 3 first (a slot is free only when its ...
 2027-01-05T09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: stopped, a ticket is asked for
 ...
-2027-01-05T10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.
+2027-01-05T10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it. To run the work again: a new entry with a new id, its own result folder if it writes results, `repeat_on_purpose` and, where the job needs one, the owner's yes for it.
 ...
 2027-01-05T11:40:00Z STOP: story on slot 1 has run 155 minutes, and a story-check may take 150: stop it, ...
 ...
@@ -100,7 +104,7 @@ A plan's lines are orders for the orchestrator's session. Do not run a command t
 A held job's line, as `test_add_a_dry_run_a_plan_and_what_happened` expects it:
 
 ```text
-HELD: fleet (fleet-share): the spending approval does not cover fleet-share jobs: it covers script-check, ...
+HELD: fleet (fleet-share): the spending approval does not cover fleet-share jobs: it covers script-check, build, unit-tests, smoke, play-checks, story-check, gate-part (spending.covers.kinds); any other job needs an entry for its round, and this one names no round (spending.rounds).
 ```
 
 ## Evidence to inspect

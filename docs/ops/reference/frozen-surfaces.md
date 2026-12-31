@@ -6,7 +6,6 @@ ledger](../../../agents/results/audit-dec30/ledger.md), section 3; its "Now" col
 to run the check and what to do with a difference: [guide 15, verify a frozen
 surface](../how-to/15-verify-a-frozen-surface.md).
 
-
 ## The surfaces
 
 "No." is the command below that shows the row.
@@ -98,6 +97,7 @@ sha1sum: app/pokeemerald.gba: No such file or directory
 
 - The yes, and what the ledger's approvals cover: [Who must say yes](approvals.md).
 - `.claude/settings.json` changed once, on the owner's yes O21: both `fleet.sh play` rules were removed and none
-  added (TLS-115). No other change is approved. The file is `{"permissions": {"allow": []}}` in five lines;
-  `check_config.py` fails for any other content.
+  added (TLS-115). No other change is approved. The file is `{"permissions": {"allow": []}}` in five lines.
+  `check_config.py` compares the parsed JSON: another key, an entry in the list or a key written twice is a fault,
+  while another layout of the same content passes, and only the fingerprint (command 3) changes.
 - A change made by a generator, a script or a build step is a change of the file.

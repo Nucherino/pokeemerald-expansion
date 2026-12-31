@@ -40,12 +40,15 @@ flowchart TD
 
 Start at the top with the line you see. Follow one path to its end. The end says who takes it. A job that is held or
 refused goes to the owner when a yes is missing, expired or does not cover the job; any other cause goes to the
-orchestrator. "Second party"
-means one of the branch's `second_parties` in `agents/config/test-routing.yaml`, never the one who built the
-change. A red check is put right before anything else ([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes").
-Ask whose the fix is before anyone builds it: one that is the owner's (balance, story and the rest of guide 14)
-waits for the yes. Keep the printed lines and the record before you run anything again. A run of a check writes
-records: it is the orchestrator's, and never a build while a simulation, a story check or a player runs.
+orchestrator. A line that says how many machines the approval covers at once (`spending.covers.machines`, or a paid
+round's own `machines` in its entry of `spending.rounds`) is not a missing yes: no slot is free for that job, and it
+is the orchestrator's. What a yes opens, and who may start what: [picture 3](3-who-may-start-what.md) and [who must
+say yes](../reference/approvals.md). "Second party" means one of the branch's `second_parties` in
+`agents/config/test-routing.yaml`, never the one who built the change. A red check is put right before anything else
+([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes"). Ask whose the fix is before anyone builds it: one that is
+the owner's (balance, story and the rest of guide 14) waits for the yes. Keep the printed lines and the record
+before you run anything again. A run of a check writes records: it is the orchestrator's, and never a build while a
+simulation, a story check or a player runs.
 
 The guides: [11, a failed lock](../how-to/11-triage-a-failed-lock.md),
 [12, a refused push](../how-to/12-triage-a-failed-push-gate.md),
@@ -66,8 +69,8 @@ The guides: [11, a failed lock](../how-to/11-triage-a-failed-lock.md),
 | what do you see | read each line | a refused push | `pre_push.py`, `main` (`no push to`) |
 | what do you see | save the record | a failed check or test | guide 16, step 3 |
 | what do you see | see what holds what | a lock, a limit or a refused build | guide 11, step 1 |
-| what do you see | start nothing | a yes of the owner is missing, expired, or does not cover the job | `scheduler.py`, `held` ("no dated yes of the owner"; `spending_ok`: kinds and `until`); `job_auth.py`, `settings_of` (the job's `expires`), `authorized` ("no spending approval is recorded") |
-| what do you see | give it to the orchestrator | refused or HELD for another reason: branch, commit, sources, tree, ROM, machines | `job_auth.py`, `this_checkout`; `scheduler.py`, `held` (`spending.covers.machines`); `run_job.py`, `REFUSED` |
+| what do you see | start nothing | a yes of the owner is missing, expired, or does not cover the job | `scheduler.py`, `held` ("no dated yes of the owner"; `spending_ok`: what the approval covers, until when), `yes_fault`; `job_auth.py`, `spending_fault` ("no spending approval is recorded"), `settings_of` (the job's `expires`) |
+| what do you see | give it to the orchestrator | refused or HELD for another reason: branch, commit, sources, tree, ROM, machines | `job_auth.py`, `this_checkout`; `run_job.py`, `this_checkout`, `REFUSED`; `scheduler.py`, `held` (the machines of `spending.covers`, or of the round's entry of `spending.rounds`) |
 | what do you see | a guarded file | a `guard` line | `pre_push.py`, `gate`, `unapproved` |
 | read each line | save the record | `failed` | guide 12, "A record is there and is not a pass" |
 | read each line | a guarded file | a second party's word is missing | guide 12, "A guarded file" |

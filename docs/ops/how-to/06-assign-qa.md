@@ -89,7 +89,9 @@ Tests in [test_tickets.py](../../../agents/orchestrator/tests/test_tickets.py):
 
 ## If it fails
 
-- QA finds a fault in this change: do not close. `move <ID> implementing`, fix, review and check again.
+- QA finds a fault in this change: do not close. `move <ID> implementing`, fix, review and check again. From
+  `review` that move is refused while another ticket that is being built shares a path (`... share a path: ...`;
+  [guide 03](03-move-a-ticket.md), "Command or action").
 - QA finds something beyond the ticket: a new ticket ([guide 02](02-create-a-ticket.md)).
 - A check that failed or did not run is not a pass. Do not change the check to make it pass.
 - `refused: a move to complete says why (--why)`

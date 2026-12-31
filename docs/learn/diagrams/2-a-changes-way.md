@@ -1,10 +1,12 @@
 # A change's way
 
+Back to [the start page](../README.md) of these pages.
+
 This page answers: what does one change go through, from "somebody saw a fault" to `dev`, and what happens
 when a step says no?
 
 A **ticket** is a small file that holds one finding or wish. It always has exactly one **state**. A fixed set of
-states with a fixed list of allowed moves between them is a **state machine**. Here the script
+states with a fixed list of allowed moves between them is a **state machine**. Here a **script** (a small program)
 `agents/tickets/ticket.py` keeps it and refuses any other move. `dev` is the branch where finished work lands. A
 **branch** is a line of history kept by **git**, the program that records every change to the files.
 
@@ -57,7 +59,8 @@ commands and writes files. The **builder** writes the change, on a short branch 
 second folder with the same **repository**, git's store of the files and their history, so that two builders do not
 disturb each other). The **reviewer** is an agent that did not build it. It tries to make the change fail, because
 a builder tends to test only what it had in mind. **QA** (quality assurance) is a third agent that built and
-reviewed none of it and runs the checks again in a **checkout** (a copy of the files on disk) of its own.
+reviewed none of it and runs the **checks** (scripts and tests that say pass or fail) again in a **checkout** (a
+copy of the files on disk) of its own.
 
 QA has no state in the tool, and the push gate does not ask for it. The tool asks for it at one move: it closes a
 ticket only with QA's `ready` (its word for yes), unless every file of the ticket is a document (a text to read) or
@@ -74,8 +77,8 @@ reviewer's line stands just before the move to `review` and QA's line just after
 
 The **push gate** is a script that git runs before a **push**, which sends **commits** (saved steps of the
 history) to another copy of the repository (see [the layers of safety](3-layers-of-safety.md)). The documents
-say that `complete` means merged into `dev`. The tool does not look at any branch, so it cannot hold anyone to
-that: `docs/HANDOFF.md` says which closed work has not arrived yet.
+say that `complete` means merged into `dev`. No move of the tool checks that the work has arrived there, so it
+cannot hold anyone to that: `docs/HANDOFF.md` says which closed work has not arrived yet.
 
 ## Why a move can be refused
 
@@ -113,11 +116,11 @@ out the ticket numbers. A builder or reviewer reports its line, and the orchestr
 | implementing | approved | the ticket goes back before testing | `MOVES` |
 | implementing | testing | built, its checks run; needs its tests named | `MOVES`; `move()`, the `testing` line |
 | testing | implementing | a check fails | `MOVES`; the guide's "States" |
-| testing | review | it waits; needs a reviewer who never built it | `MOVES`; `move()`, the `review` and `complete` lines |
+| testing | review | it waits; needs a reviewer who never built it, and, once the Log holds a **verdict** (a reviewer's or QA's recorded yes or no for one commit), that commit named (`--commit`) with the reviewer's `accept` for it | `MOVES`; `move()`, the `review` and `complete` lines |
 | review | implementing | the review finds a fault | `MOVES` |
 | open states (frame) | blocked or deferred | set aside for now | `MOVES`, every state from `discovered` to `review` lists `HELD` |
 | blocked or deferred | open states (frame) | back to the state in `resume` | `move()`, `legal`; the guide's "States" |
-| review | complete | closed; the reviewer rule again, a reason (`--why`), and QA's `ready` unless every file is a document or a record | `MOVES`; `NEEDS_WHY`; `move()`; `documents_only()`; `.claude/agents/qa-release.md`; `agents/results/audit-dec30/plan.md`, section 1 |
+| review | complete | closed; the reviewer rule again, a reason (`--why`), and QA's `ready` unless every file is a document or a record. Where `ready` is asked, the move is refused if the QA seat (the name `qa-release`, with or without a number) is the ticket's reviewer or a builder of it. A recorded verdict counts as in the row `testing` to `review`, and QA's as well if there is one | `MOVES`; `NEEDS_WHY`; `move()`; `documents_only()`; `seated_qa()`; `.claude/agents/qa-release.md`; `agents/results/audit-dec30/plan.md`, section 1 |
 | before testing (frame) | rejected | not a fault, a duplicate, or a no | `MOVES`, `discovered` to `implementing` |
 | review | rejected | the same, after review | `MOVES` |
 | blocked or deferred | rejected | only if `resume` could be rejected | `MOVES` and `move()` |

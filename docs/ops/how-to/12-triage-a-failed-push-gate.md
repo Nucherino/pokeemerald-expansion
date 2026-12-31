@@ -2,7 +2,8 @@
 
 The hook judges a push to `dev` or `master` and prints one line per problem, starting `no push to <ref>:`.
 A refused push sends nothing. Do not go round the gate: no `git push --no-verify`, no record written or edited
-by hand.
+by hand. The questions the gate asks, in order, as a picture:
+[which checks does a push need](../diagrams/1-push-gate.md).
 
 ## Preconditions
 
@@ -57,7 +58,7 @@ hook does: given a name such as `HEAD`, the script may look for records under th
 | `its record is of another command ...` | `command`, `kind` | run the check again |
 | `its record says passed ...` | the lines it holds | run the check again |
 | `it ran on a tree with changes ...` | `git status` | remove the cause, run again |
-| `it played a ROM ... does not name ...` | `rom_sha1` here and in `build.json` | `--only build`, then run again |
+| `it played a ROM ... does not name ...` | `rom_sha1` here and in `build.json` | `--only build` ([guide 10](10-run-the-push-gate.md), step 3), then run again |
 | `this push takes it out of the table or changes what it runs ...` | the table's diff | report it |
 
 - **`failed`**: copy the record first. If the change is at fault, fix it in a new commit and run for that commit.

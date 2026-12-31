@@ -1,12 +1,15 @@
 # Locks, and what happens when something fails
 
+Back to [the start page](../README.md) of these pages.
+
 This page answers: how do several jobs share one machine without spoiling each other, and what happens when one
 waits too long, runs too long or dies?
 
 A **job** here is one command with a name, such as a test run. An **emulator** is a program that behaves like
-the game console and runs the **ROM**, the built game file. A machine can carry only a few at once, and two jobs
-must not use the same working folders. So a job first takes a **lock**: a note that says "this is mine until I
-am done", which other jobs respect. `agents/orchestrator/locks.py` keeps the locks of one machine.
+the game console and runs the **ROM**, the game's file, which a **build** makes from the source code. A machine
+can carry only a few emulators at once, and two jobs must not use the same working folders. So a job first takes
+a **lock**: a note that says "this is mine until I am done", which other jobs respect.
+`agents/orchestrator/locks.py` keeps the locks of one machine.
 
 ## The picture
 
@@ -74,15 +77,17 @@ An emulator that no lock accounts for, started by hand, counts toward the machin
 it needs emulators and the total would then pass four. Beside one such emulator a job that needs two still runs,
 and one that needs none, such as a build, does not wait for it. `make` may still refuse, see below.
 
-Below it is the build. A **build** (`make`) writes a new ROM. A game that is running would then change under its
+Below it is the build. A build (`make`) writes a new ROM. A game that is running would then change under its
 own feet, so `make` first asks `locks.py busy`, which looks for an emulator that plays this checkout's ROM, a tool
-that plays it, or a job that holds emulators for it. `make check` and `make generated` do not write the ROM and are
-let through. It is a question asked once, not a lock: a build started by hand takes none. The arrows `found by`
-point from what `busy` looks for to the one that asks.
+that plays it, or a job that holds emulators for it. `make check` and `make generated` do not write the ROM, and
+each is let through only when it is the only **goal** (a thing `make` is asked to make) asked for. It is a
+question asked once, not a lock: a build started by hand takes none. The arrows `found by` point from what `busy`
+looks for to the one that asks.
 
 At the bottom is a different guard. A **worktree** is a second folder with a checkout of the same **repository**
 (**git** is the program that records every change to the files, and the repository is its store of them), on its
-own **branch** (a line of that history), so that two builders do not disturb each other. `agents/teams/worktree.sh`
+own **branch** (a line of that history), so that two **builders** (the AI agents that write a change) do not
+disturb each other. `agents/teams/worktree.sh`
 makes one and copies the finished build into it. A build made before a **commit** (one saved step of the history)
 deleted or moved a source file still contains that file's code, though no file looks newer than the ROM. So the
 script reads git's own log of the commits since the build, and refuses.
@@ -96,21 +101,26 @@ A fault reaches as far as what is shared. The picture follows one job; this is w
   counts is the command and what it started, as long as that has not cut itself loose, that is, set itself up to
   run apart from them, in a group of its own that the computer calls a **session**. In a job that starts players,
   more counts. A program that runs them and has the job's name counts, loose or not. So does any program with that
-  name, loose too, once the first program of its session has ended, whoever started that session; it is not stopped
-  for that alone. A job that never got its locks held none: it ends as `lock-timeout`, or with `no locks:` (below).
+  name that points to the same locks (it names the same folder for them, or none where that folder is the usual
+  one), loose too, once the first program of its session has ended, whoever started that session; it is not stopped
+  for that alone. A job that never got its locks held none. It usually ends as `lock-timeout`, or with `no locks:`
+  (below). A kind of job that the settings do not know ends with a line that says so and exit code 2, and a job
+  can also be stopped by hand while it still waits.
 - **One checkout** shares a ROM and run folders. A second job of the same group waits, and may end as
   `lock-timeout`. While something plays this ROM, `make` refuses to build it. That is no state of a job: `make`
-  stops with a line that starts `no build now`. Another checkout has its own ROM and run folders.
+  stops with a line that says `no build now:` and why. Another checkout has its own ROM and run folders.
 - **One machine** shares its emulators and one file of locks among all its checkouts. A job that needs emulators
   waits when too few are left. If that file cannot be read, every `run` ends with a line that starts `no locks:`
   and exit code 2.
-- **A lost cloud machine** takes its locks with it, but not its entry in the **queue** (`scheduler.py`, the list of
-  jobs that wait or run). The queue gives a job for a cloud machine a **slot**, a numbered place for one machine.
-  The entry stays `assigned` or `running` until the **orchestrator** (the main AI, which runs the project) ends
-  that session and records the event `slot-lost` (`--session-ended`). Then the queue has the job as `waiting`
-  again, or as `stopped` once its retries are used up, and the slot is free. Nothing notices by itself:
-  `scheduler.py plan --dry-run`, which only reads, says to look when it is run. When this page was written (Dec
-  30), no cloud machine had run a job of the queue yet.
+- **A lost cloud machine** (a rented computer that the project works on) takes its locks with it, but not its entry
+  in the **queue** (`scheduler.py`, the list of jobs that wait or run). The queue gives a job for a cloud machine a
+  **slot**, a numbered place for one machine. The entry stays `assigned` or `running` until the **orchestrator** (the
+  main AI, which runs the project) ends the AI's run on that machine and records the event `slot-lost` with
+  `--session-ended`. The word `session` there means that run, a **cloud session**, not the group of programs called
+  a session above. Then the queue has the job as `waiting` again, or as `stopped` once its retries are used up, and
+  the slot is free. Nothing notices by itself: `scheduler.py plan --dry-run`, which only reads, says to look when it
+  is run. The stored queue, `agents/orchestrator/queue.json`, holds jobs that cloud machines have run: their entries
+  say `"where": "pool"`, the queue's word for those machines.
 
 ## An everyday comparison
 
@@ -182,13 +192,13 @@ echo $?
 `busy` prints nothing and ends with 0 when a build may go on. `echo $?` shows the last command's exit code.
 
 ```
-grep -n -A2 '^locks:' agents/config/resources.yaml
+grep -A2 '^locks:' agents/config/resources.yaml
 ```
 
 ```
-30:locks:
-31-  wait_minutes: 10                # how long a job waits for a lock before it fails with the state lock-timeout
-32-  poll_seconds: 5
+locks:
+  wait_minutes: 10                # how long a job waits for a lock before it fails with the state lock-timeout
+  poll_seconds: 5
 ```
 
 ## The two commands this page does not ask you to run
@@ -213,7 +223,8 @@ show this, in `agents/orchestrator/tests/test_locks.py` (class `Run`):
 `test_the_commands_exit_code_and_the_lock_while_it_runs` and
 `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state`.
 
-`sh agents/teams/worktree.sh UI-002` makes a folder and a branch for one builder. The orchestrator runs it, in
+`sh agents/teams/worktree.sh UI-002` makes a folder and a branch for one builder (`UI-002` stands for a ticket's
+id, the short name of one finding or wish). The orchestrator runs it, in
 a checkout whose build is of the current commit. When that build still holds a deleted file, it makes nothing,
 ends with exit code 1 and says:
 

@@ -28,7 +28,11 @@ A fact lives in one document; the others point to it.
 | [`HANDOFF.md`](HANDOFF.md) | the work in progress, for the next session | every working session |
 | [`../agents/results/architecture-audit.md`](../agents/results/architecture-audit.md) | the audit of Dec 29 for the owner's new way of working (four teams, a pool of machines, tests by change, evidence per round): what exists, what is missing, where documents and code disagree, the plan of work | never (a dated record; the plan's progress is in `HANDOFF.md`) |
 | [`../agents/results/audit-delta.md`](../agents/results/audit-delta.md) | what changed since that audit (Dec 29, evening): which of its findings are put right and by which ticket, what the owner's directive changes in its plan, what can be built without a decision, the decisions still open | never (a dated record; the plan's progress is in HANDOFF.md) |
-| [`../agents/results/rounds/`](../agents/results/rounds/) | one folder per round: `round.json` (what was planned and what is recorded) and `manifest.json` (every game and job, with what is missing, failed or unknown), written by `agents/orchestrator/aggregate.py`. Round 4 is there, described after the fact |
+| [`../agents/results/rounds/`](../agents/results/rounds/) | one folder per round. A planned round's folder holds `round.json` (what was planned and what is recorded) and, once collected, `manifest.json` (every game and job, with what is missing, failed or unknown; written by `agents/orchestrator/aggregate.py`); the `landing-*` folders hold only job records. Round 4 is there, described after the fact | a round is planned, run or collected |
+| [`learn/`](learn/README.md) | the learning set, for a first-year computer science student: lessons, explanation pages and pictures about how work is checked here. It is kept apart from the operations set: neither links into the other | what it explains changes |
+| [`ops/`](ops/README.md) | the operations set, for an engineer who knows Git and a shell and is new to this repository: its start page lists the how-to guides, reference pages and pictures. It is kept apart from the learning set: neither links into the other | a command, a rule or a script it describes changes |
+| [`ops/reference/`](ops/reference/README.md) | the operations set's look-up pages: where each fact is; `agents/orchestrator/reference.py` writes some of them, which are not edited by hand | what a page is read from changes |
+| [`ops/diagrams/`](ops/diagrams/) | the operations set's four pictures: the push gate, locks in time, who may start what, when something fails | a script or a table that a picture draws changes |
 | [`expansion/`](expansion/README.md) | the base project's install guide, credits and style guide | never (the base is frozen at 1.18.1) |
 
 Each top folder has a README of its own: [`app`](../app/README.md), [`tests`](../tests/README.md),
@@ -49,6 +53,6 @@ Each top folder has a README of its own: [`app`](../app/README.md), [`tests`](..
 | Simulator | boss battles fought inside the ROM by the game itself: thousands of fights, no AI, no tokens |
 | Win target | how often a first try at a boss should succeed, for a type with a good, even or bad matchup |
 | Stretch | the part of the game between two Badges; wild Pokémon and levels are set per stretch |
-| Smoke test | every type and starter through the first battle: the quick check after any change |
+| Smoke test | every type and starter through the first battle: the check that the game still starts, run when the game or the play tools change |
 | Story check | a script that plays every scene of the hack for all 18 types and prints its text boxes |
 | Inspector | an agent that looks at pictures for a team lead and returns a short list of faults |

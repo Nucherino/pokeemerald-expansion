@@ -1,9 +1,11 @@
 # Machines that fail
 
+Back to [the start page](../README.md) of these pages.
+
 Programs hang, get killed and run at the same time as one another, and machines come up half set up. This page
 gives three rules that expect it. The pages before it are [who may start and decide](1-who-may-start-and-decide.md)
 and [how a change earns trust](2-how-a-change-earns-trust.md). What is built and what is missing is as of
-December 30, 2026; a ticket's own file says where it stands now.
+December 31, 2026; a ticket's own file says where it stands now.
 
 Words for all three rules:
 
@@ -48,10 +50,16 @@ If every process of a holder is gone, the next job takes the lock over and says 
 killed and its command goes on, the lock stays held until the job's limit; then the next job that asks stops what
 is left, if it can show that it is the job's. The proof is the job's **mark**: `run` gives its command the job's
 name, and the programs started from there are given it too. What `run` may not stop, because nothing shows that it
-is the job's, or cannot stop, is named. The lock stays held while the command, or something it started that has
-not cut itself loose (set itself up to run on by itself), is alive. A job that starts **players** (AI programs
-that play the game) is also held by a program that runs them and has the mark, and by what such a program started,
-did not cut loose and left behind with the mark; that last is not stopped for that alone. The tests
+is the job's, or cannot stop, is named.
+
+The machine keeps running programs in groups called **sessions**, and `run` starts its command in a session of its
+own. A program **detaches**, that is, cuts itself loose to run on by itself, by starting another session. The lock
+stays held while a program of the command's session is alive. A job that starts **players** (AI programs that play
+the game) leaves programs running after its command has ended. Such a job is also held by a program that runs the
+players and has the mark, and by every session whose first program has ended while a program still alive in it has
+the mark and **points to the same locks**: it names the same folder for the locks, or names none where that folder
+is the usual one. A session held in this way is not stopped for that alone, so it can hold the lock past the job's
+limit. The tests
 `test_two_jobs_of_one_group_the_second_waits_and_fails_at_its_limit`,
 `test_a_command_that_runs_too_long_is_stopped_with_what_it_started`,
 `test_a_lock_whose_holder_died_is_taken_over_and_said_so`,
@@ -75,13 +83,12 @@ On an idle machine it prints (the end of the line, the folder's place, is left o
 **What only words or a person hold.** That long work is started through `locks.py run`. A tool started by hand
 takes no lock and has no limit from it; its emulators are still counted.
 
-**Limits.** A program that **detaches**, that is, cuts itself loose from the job's processes to run on by
-itself, and that the settings do not name, is not seen. One exception, for a job that leaves programs running after
-its command has ended: a program with the job's name is seen once the first program of its own loose group has
-ended. It keeps the lock held and is not stopped for that alone. A job whose `run` was killed is cleared only when
-another job asks. For a job that leaves programs running, a **shell** (a program that runs commands) from somewhere
-else that carries the same job's name and points to the same locks is taken for this job's. And the script measures
-a wait by the machine's clock, which can be set back (ticket TLS-128).
+**Limits.** A program that detaches and that the settings do not name is not seen. The one exception is the case
+above, for a job of players: the session of such a program is seen once the session's first program has ended, if a
+program still alive in it has the mark and points to the same locks. A job whose `run` was killed is cleared only
+when another job asks. For a job of players, a **shell** (a program that runs commands) from somewhere else that
+carries the same job's name and points to the same locks is taken for this job's. And the script measures a wait
+by the machine's clock, which can be set back (ticket TLS-128).
 
 A comparison: a study room booked "from 2 to 3" is free at 3 even if the last group forgot to hand back the key.
 It stops fitting because a booking ends by itself, and here a process has to notice the time and stop the holder.
@@ -183,9 +190,11 @@ None of these is a way to get a change through: the project's rule is that both 
 ticket TLS-116 a missing hook is at least visible: a run of the checks in a checkout without the hook says so in
 its last line. The same ticket added the line that switches the hook on to the repository's copy of the script
 that prepares a new cloud machine (`agents/mcp/cloud_setup.sh`). A new cloud machine does not run that copy: it
-runs the script stored in the settings of the service that rents the machines out. That stored script does not
-have the line yet, so a new cloud machine still comes up without the hook; the stored script changes only when
-the owner approves the change there ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine").
+runs the script stored in the settings of the service that rents the machines out. The repository records that the
+owner approved the same line for the stored script on December 30, at about 19:53 UTC, and that a new cloud machine
+at 22:45 UTC that day found the hook already switched on by that script
+([the audit's ledger](../../../agents/results/audit-dec30/ledger.md), row O58a and section 9a). What the stored
+script holds today is [UNVERIFIED]: the service keeps it, not the repository.
 
 A comparison: an alarm clock you set yourself wakes you only if you set it; the building's doors are locked
 whether you remember or not. It stops fitting because the server's lock guards only the past: the ruleset, as

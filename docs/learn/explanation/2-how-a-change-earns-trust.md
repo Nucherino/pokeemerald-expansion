@@ -1,8 +1,10 @@
 # How a change earns trust
 
+Back to [the start page](../README.md) of these pages.
+
 A change is not trusted because its author says it works. This page gives four rules that put distance between
 making a change and accepting it. The pages beside it are [who may start and decide](1-who-may-start-and-decide.md)
-and [machines that fail](3-machines-that-fail.md). What is built and what is missing is as of December 30, 2026; a
+and [machines that fail](3-machines-that-fail.md). What is built and what is missing is as of December 31, 2026; a
 ticket's own file says where it stands now.
 
 Words for all four rules:
@@ -12,8 +14,9 @@ Words for all four rules:
   other agents. The **owner** is the person the game belongs to.
 - A **ticket** is a small file about one fault or wish. Its **state** says how far it has come. Its **Log** is
   the part of the file with dated lines that record what happened to it.
-- A **team** is a few agents that look at one side of the game, such as its bugs. A **job** is one piece of
-  work that the project's scripts plan or start, such as a build or a run of players.
+- A **team** is a few agents that look at one side of the game, such as its bugs. A **round** is one piece of
+  work by one team. A **job** is one piece of work that the project's scripts plan or start, such as a **build**
+  (making the game's file from its source code) or a run of **players** (AI programs that play the game).
 - An **audit** is a planned search through the project for faults and for what could go wrong.
 - A **script** is a program kept as a text file. A **check** is a script or test that says pass or fail.
 - A **repository** is the project's folder with its history.
@@ -118,8 +121,7 @@ round's folder differed from the one of the machine that ran the work, the scrip
 no fault. QA then showed what follows: with that as the only problem, the round was still marked complete. That
 became ticket TLS-143. Since its change, a job's **record**, the small file that says how the job ran, also names
 what each result file held, and a file that holds something else is a fault. A record made before the change
-names none of this, and the script says that such files are not shown to be the ones the job wrote. A **round** is
-one piece of work by one team.
+names none of this, and the script says that such files are not shown to be the ones the job wrote.
 
 **What enforces it.** Two rules of a script. A ticket has no field for QA. QA's verdict is a line in the ticket's
 Log, written by the orchestrator. Since December 30, 2026, `agents/tickets/ticket.py` moves a ticket to `complete`
@@ -154,8 +156,9 @@ like QA's, such as `qa-release-v2`, passes. QA too can miss a fault.
 **The rule.** "A push that changes a guarded file needs a second party's word for exactly those files"
 ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change"). A **guarded file** is one that a
 check, or the gate, runs from, or one that decides whether a job that costs money may start, or starts its paid
-sessions. The **gate** is the script `agents/orchestrator/pre_push.py`, which decides whether a push may go. A
-**second party** is someone other than the builder, from a fixed list.
+sessions, or one of the three files named under "Limits" below that such starters load or start. The **gate** is
+the script `agents/orchestrator/pre_push.py`, which decides whether a push may go. A **second party** is someone
+other than the builder, from a fixed list.
 
 **Without it.** A check is a program in the same repository as the work it judges. One push can change both: the
 work, and the check that would have refused it. The changed check then passes, and its pass says nothing. On
@@ -164,10 +167,9 @@ record: QA showed on December 29 that a push could lengthen the list of allowed 
 ([ticket TLS-107](../../../agents/tickets/archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md), "What").
 
 **What enforces it.** The list `guards` in the table of checks,
-[`test-routing.yaml`](../../../agents/config/test-routing.yaml), and the gate. On December 30, 2026 the guards
-are on the working branch of the audit and not yet on `dev`: neither the table nor the gate that `dev` holds
-knows them. For a push that changes a guarded file, the gate asks for a **record**: a small file in the pushed
-commit that names the second party, the reason, the commit and exactly the changed guarded files.
+[`test-routing.yaml`](../../../agents/config/test-routing.yaml), and the gate. For a push that changes a guarded
+file, the gate asks for a **record**: a small file in the pushed commit that names the second party, the reason,
+the commit and exactly the changed guarded files.
 
 - A record is written by the gate's option `--approve`. It is for the second party to give, after reading the
   committed change. Neither the builder nor the orchestrator is on the list. The exact form is in the section
@@ -181,15 +183,26 @@ The tests `test_a_changed_guarded_script_needs_a_second_partys_word` and
 **What only words or a person hold.** The script cannot know who typed the name. That the second party read the
 change before giving its word is a matter of that party.
 
-**Limits.** A guard covers the files it names, not what they import or run. A file that a check's command reaches
-without naming it is not caught. Since ticket TLS-141 the guard `approvals` names seven files that decide
-whether a job that costs money may start. Since ticket TLS-185 it also names the three scripts behind a job's paid
-sessions, all in `agents/players/`: `batch.sh`, which runs `playthrough.py`, the script that starts the players
-(AI programs that play the game), and `interview.py`, which starts an AI session that asks them questions. The
-guard does not stop a run. It asks for a second party's word when a push changes one of these files, and these
-three scripts still start for whoever runs them by hand. What holds such a run is what a session may run without
-asking a person, and who may start a session at all, not this guard. The gate runs on the machine that pushes,
-with that checkout's own scripts, which is the subject of the last rule on [page 3](3-machines-that-fail.md).
+**Limits.** A guard covers the files it names, not what they import (load as part of their own program) or run. A
+file that a check's command reaches without naming it is not caught. The guard `approvals` names scripts, settings
+and lists that decide whether a job that costs money may start, such as the script that plans the queue of jobs (a
+**queue** is a list of jobs that wait their turn) and the list of the runs of players that have been allowed
+(tickets TLS-141, TLS-185 and TLS-218). It names the queue's own file, `agents/orchestrator/queue.json`, where each
+job stands with the owner's dated yes for it. It also names the scripts behind a job's paid sessions, all in
+`agents/players/`: `fleet.sh`, which runs `batch.sh`, which runs `playthrough.py`, the script that starts the
+players; and `interview.py`, which `fleet.sh` can also start, and which starts an AI session that asks the players
+questions. And it names three files that these scripts load or start: `agents/players/backup.py`, which copies the
+players' saved games and reports into a folder that is kept in the repository; `agents/players/keep.sh`, which
+keeps saving that work to the server while players run; and `agents/mcp/mcp_server.py`, the program that gives the
+players their tools (their **tool server**). It does not name everything these scripts load: `interview.py` also
+loads `agents/mcp/play/common.py`, names and tables that the players' tools share, which no guard names. Nor does
+it name what the tool server itself imports or starts. So a change in those places asks for no word from this
+guard. And every push to `dev` or `master` that changes the queue's file asks for the word, also a push that only
+records that jobs ran. The guard does not stop a run: it asks for a second party's word when a push changes one of
+its files, and `batch.sh`, `playthrough.py` and `interview.py` still start for whoever runs them by hand. What
+holds such a run is what a session may run without asking a person, and who may start a session at all, not this
+guard. The gate runs on the machine that pushes, with that checkout's own scripts, which is the subject of the last
+rule on [page 3](3-machines-that-fail.md).
 
 A comparison: a student who may rewrite the answer key can pass any exam, so a change to the key needs a second
 teacher's signature. It stops fitting because this signature is a name in a file, which nothing proves.

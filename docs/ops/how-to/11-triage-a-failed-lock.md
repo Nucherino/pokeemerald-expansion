@@ -79,13 +79,14 @@ The columns and the wait for a lock are in [the queue and the locks](../referenc
 
 ## Expected result
 
-The holder's state says what the repository does by itself:
+The holder's state says what the repository does by itself ([the picture of the locks](../diagrams/2-locks-in-time.md)
+shows it in time, [lock and job states](../reference/lock-states.md) each state and exit code):
 
 | `status` says | What happens | What you do |
 |---|---|---|
 | `running` | the job goes on and frees its locks when it ends | wait for it |
 | `gone (the next job takes over)` | the next job that asks takes over and says `took over from the job ...` | nothing to the locks |
-| ``its `run` is gone and its command still runs`` (or `what its command left behind still runs`) | the lock stays held until the job's limit; then the next job that asks stops what is left, says `stopped what was left of the job ...` and takes over; what it may not stop, or could not, it names with `could not stop all that was left of the job ...`, and the lock stays held while it is counted; what outlived the first program of a session in a players job is never stopped for that alone. Past the limit, where only that is left, the next job stops none of it, a shell there neither: it says `could not stop all that was left of the job ...`, and the lock stays held until those programs end. Where `run` could neither write the command's session nor stop the command, there is no limit: no job stops anything, and the lock stays held until those programs end | wait for the limit, or tell the orchestrator. No script ends what outlived such a session: the orchestrator finds whose it is |
+| ``its `run` is gone and its command still runs`` (or `what its command left behind still runs`) | the lock stays held until the job's limit; then the next job that asks stops what is left, says `stopped what was left of the job ...` and takes over; what it may not stop, or could not, it names with `could not stop all that was left of the job ...`, and the lock stays held while it is counted; what outlived the first program of a session in a players job is never stopped for that alone. Past the limit, where only that is left, the next job stops none of it, a shell there neither: it says `could not stop all that was left of the job ...`, and the lock stays held until those programs end. Where `run` could neither write the command's session at the start nor stop the command, there is no limit: no job stops anything, and the lock stays held until those programs end | wait for the limit, or tell the orchestrator; where there is no limit, only tell the orchestrator. No script ends what outlived such a session: the orchestrator finds whose it is |
 | `an emulator outside the locks: ...` | it is counted; a job waits while there is no room | find whose it is; do not stop another's |
 
 **Recovery that the repository defines:**
@@ -137,8 +138,8 @@ A program that someone starts by hand takes no lock: only `run` takes one (the f
 ## Evidence to inspect
 
 - The line in `failures.jsonl`. For a check: `why` and `exit_code` in `agents/results/checks/<commit>/NAME.json`,
-  or in the newest `NAME.run-N.json` after a rerun. A part's record is `NAME.part-K-of-N.json`, and
-  `NAME.part-K-of-N.run-N.json` after a rerun.
+  or in the newest `NAME.run-M.json` after a rerun. A part's record is `NAME.part-K-of-N.json`, and
+  `NAME.part-K-of-N.run-M.json` after a rerun.
 - Tests in [`test_locks.py`](../../../agents/orchestrator/tests/test_locks.py):
   - refusals: `test_two_jobs_of_one_group_the_second_waits_and_fails_at_its_limit`,
     `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state`,
@@ -174,7 +175,7 @@ A program that someone starts by hand takes no lock: only `run` takes one (the f
 | `timed-out` again | tell the orchestrator; do not raise the limit |
 | a holder names a process that has nothing to do with the job | start no job; tell the orchestrator. A session without the job's mark is not stopped, and the lock stays held while it lives |
 | `could not stop all that was left of the job ...` | the lock stays held unless a `took over from the job ...` line follows (`status` says). For a players job the line ends `; what outlived the first program of its session is not stopped for that alone, and holds the locks until it ends`; where only that was left, nothing was tried. Find whose the named process is; tell the orchestrator |
-| `the job ID is over, and of its programs N still alive (process ...)` | `status` shows whether the lock is still held (it is for what outlived the first program of a session in a players job, until that ends); tell the orchestrator |
+| `the job ID is over, and of its programs N still alive (process ...)` | `status` shows whether the lock is still held (it is while a program of the command's session lives; in a players job also for a listed program, or what outlived the first program of a session); tell the orchestrator |
 | `the locks of the job ID could not be freed: ... Its command ...` | the end of the line says what became of the command; tell the orchestrator, who has the disk freed or the holders file put right; the next job takes the locks over once `run` and what it started have ended |
 | `no locks: the command of the job ID was started, then the locks could not be written: ...` | the end of the line says whether the command ran to its end, was stopped (`has ended` where programs are left), or could not be stopped (then it still runs), and names what is still alive; tell the orchestrator; no new run before the cause is put right |
 

@@ -77,6 +77,7 @@ ls agents/results/checks/
 ```
 
 ```text
+...
 239fcb8f1a0c350c03d37a591b7ba6c46de210b4
 ...
 renamed-commits.tsv

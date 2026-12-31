@@ -1,4 +1,4 @@
-# 15. Verify a frozen surface
+# Verify a frozen surface
 
 Show that what nobody may change was not changed. Two different things protect these files:
 
@@ -176,8 +176,8 @@ of that fetch: remove what the line names first.
 
 The repository defines no command that puts a changed frozen file back.
 
-A change that someone wants in a frozen surface goes as a ticket with the owner's yes (guide 14, escalate
-owner-gated work), not as an edit.
+A change that someone wants in a frozen surface goes as a ticket with the owner's yes
+([guide 14, escalate owner-gated work](14-escalate-owner-gated-work.md)), not as an edit.
 
 ## Blast radius
 

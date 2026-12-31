@@ -7,7 +7,10 @@
 - The change is built and the ticket is in `testing` ([how to move a ticket](03-move-a-ticket.md)).
 - The reviewer built none of it. That holds for the orchestrator's own work too
   ([the teams guide](../../../agents/teams/README.md), "A round").
-- You know everyone who built it: the `assignee` and every earlier one in the Log.
+- You know everyone who built it. Read the Log: the tool knows only some of them. It reads the `assignee` field and
+  the Log lines that `set <ID> assignee NAME` wrote (`assignee set to '...' (it was '...').`, a whole line). It
+  reads no builder out of any other line, so an agent that put faults right or wrote a part without being set as
+  `assignee` is yours to find there.
 
 ## Command or action
 
@@ -21,10 +24,16 @@ reviewer: code-reviewer
 $ grep 'assignee set to' agents/tickets/archive/TLS-107-*.md
 - 2026-12-30, the orchestrator: assignee set to 'coder-1' (it was '-').
 $ python3 agents/tickets/ticket.py check
-324 tickets, 0 faults                     (your count differs)
+note: TLS-127 (complete in 9aab4b5c83): agents/orchestrator/tests/test_scheduler.py has a later commit, ...
+...                                       (shortened; `note:` lines are no faults)
+449 tickets, 0 faults                     (your notes and count differ)
 ```
 
-Then name the reviewer. **This writes.** Orchestrator only.
+The review is recorded while the ticket is still in `testing`: `review` is the state it reaches once the review is
+in. The move to `review` asks first for a reviewer in the field who is not a builder; then, once the Log holds a
+verdict line, for `--commit` and for the reviewer's accepting verdict on that commit ("Expected result").
+
+So, first name the reviewer. **This writes.** Orchestrator only.
 
 ```sh
 python3 agents/tickets/ticket.py set <ID> reviewer code-reviewer
@@ -41,8 +50,10 @@ python3 agents/tickets/ticket.py log <ID> "<the reviewer's own line>" --by code-
 python3 agents/tickets/ticket.py move <ID> review --commit <SHA>
 ```
 
-For faults to be fixed: log the verdict, then `move <ID> implementing`. The tool has no word for "accept with
-fixes": of these verdicts only `accept` lets a move through.
+For faults to be fixed: log the verdict, then `move <ID> implementing`. From `review` that move is refused while
+another ticket that is being built shares a path (`... share a path: ...`; [guide 03](03-move-a-ticket.md),
+"Command or action"). The tool has no word for "accept with fixes": of these verdicts only `accept` lets a move
+through.
 
 ## Expected result
 
@@ -94,8 +105,12 @@ Lines of `check` (the ticket was written without the tool):
 - `<file>: <WHO> is both its builder and its reviewer`
 - `<file>: <WHO> built it at some time (its Log says so) and is its reviewer`
 - `<file>: it is review without a reviewer`
+- `<file>: <WHO> is the QA seat and <WHAT>: that seat is never a ticket's builder or reviewer`, where `<WHAT>` is
+  `its builder`, `a builder of it at some time (its Log says so)` or `its reviewer` (open tickets only). For a
+  builder, another name does not clear the Log: [guide 06](06-assign-qa.md), "If it fails".
 
-For these, on an open ticket, set a reviewer that did not build it, and have the change reviewed again. On a
+For the first three, and for a QA seat that is `its reviewer`, on an open ticket, set a reviewer that did not build
+it, and have the change reviewed again. On a
 `complete` or `rejected` ticket (a file in `archive/`), `set` is refused (`reopen it first`). The orchestrator
 reopens it (`move <ID> discovered --why "..."`, which writes; [guide 06](06-assign-qa.md), "Rollback"). That
 sets the builder and the reviewer aside, and the ticket goes through the states again.

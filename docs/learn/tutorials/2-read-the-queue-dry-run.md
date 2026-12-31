@@ -1,5 +1,7 @@
 # Lesson 2: read what the job queue would do
 
+Back to [the start page](../README.md) of these pages.
+
 One computer can run only so much at once, and some work costs money. So work here is written down as **jobs**
 (one piece of work each, with the command that does it) in a **queue** (a list of jobs that wait their turn). A
 script reads the queue and says which job should go where. You watch it decide, and nothing is started. About
@@ -13,8 +15,8 @@ fifteen minutes.
   that Windows does not have.
 - A terminal in the top folder of the clone, with `git`, `sed` and `grep`.
 
-You need no build of the game and no emulator (a program that runs the game's file on a computer). Every command
-below only reads.
+You need no build of the game (a build makes the game's file from its sources) and no emulator (a program that
+runs that file on a computer). Every command below only reads.
 
 Work can run "here", on the machine of the **orchestrator** (the one AI session that runs the project), or in the
 **pool**: up to 18 rented cloud computers. A **slot** is the place of one of them. Each is looked after by a
@@ -28,14 +30,23 @@ python3 agents/orchestrator/scheduler.py status
 ```
 
 ```
-0 jobs: 0 waiting, 0 assigned, 0 running, 0 done, 0 stopped
+story-1-of-5-a28f6a81-ea2b242d: done, gate-part, pool, try 0
+...
+audit-dec30-sim-fire-92c1543dcd: done, sim-share, here, try 0
+...
+story-2-of-5-c21b6ed7-27f8bf6a: stopped, gate-part, pool, try 1, the slot was lost
+...
+12 jobs: 0 waiting, 0 assigned, 0 running, 11 done, 1 stopped
 ```
 
-This is a true result, not an error. The queue is a file, `queue.json`, beside the script; when there is no such
-file, the queue is empty. The five counts are states of a job: **waiting** for a place, **assigned** a slot
-and not yet started, **running**, **done**, or **stopped** (it failed and will not be tried again). A sixth
-state, **withdrawn** (the orchestrator took the job out for good), is counted only when a job has it. If jobs
-have been queued since this was written, you see one line for each job above the counts.
+The queue is a file, `queue.json`, beside the script; if there were no such file, the queue would be empty. Your
+queue holds other jobs, so your lines differ; `...` stands for lines left out here. A job's line gives its name,
+its state, its **kind** (what sort of work it is, step 3), where it runs (`pool`, `slot 3` while it holds that
+slot, or `here`), how many of its tries have failed and, after a failure, why.
+
+The five counts are states of a job: **waiting** for a place, **assigned** a slot and not yet started,
+**running**, **done**, or **stopped** (it failed and will not be tried again). A sixth state, **withdrawn** (the
+orchestrator took the job out for good), is counted only when a job has it.
 
 ## Step 2: what would be ordered now
 
@@ -50,8 +61,8 @@ nothing to do
 dry run: nothing was recorded, and nothing was started
 ```
 
-With an empty queue there is nothing to order. Without `--dry-run`, `plan` writes into the queue which job got
-which slot. That is for the orchestrator alone.
+No job of the queue above is waiting (each is done or stopped), so there is nothing to order. Without
+`--dry-run`, `plan` writes into the queue which job got which slot. That is for the orchestrator alone.
 
 Keep one thing in mind for the rest of this lesson: the script never starts anything. It prints **orders**, and
 the orchestrator carries them out. A dry run that says "start this" is not permission to start it.
@@ -84,8 +95,8 @@ sed -n '/^  story-check:/,/^  play-checks:/p' agents/config/resources.yaml
   play-checks:
 ```
 
-(The last line is only where the next kind begins.) The **story check** is a script that plays every scene of the
-game.
+(The last line is only where the next kind begins.) The **story check** is a script that plays the mentor
+scenes and the trials of every type (a type is what a player of this game picks, such as Fire) in an emulator.
 
 - `priority` sets the order in which waiting jobs get a place.
 - `emulators` and `groups` are what the job must **lock**. A lock is a mark that says "in use", so that a second
@@ -163,19 +174,20 @@ is cut.
 
 ```
 2027-01-05T09:59:00Z REFUSED: sim-fire-again: the job sim-fire already has its key (hash-aaaa:FIRE): ...
-2027-01-05T10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.
+2027-01-05T10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it. To run the work again: a new entry with a new id, its own result folder if it writes results, `repeat_on_purpose` and, where the job needs one, the owner's yes for it.
 2027-01-05T10:02:00Z REFUSED: sim-fire is stopped: only a job that has a slot, or one that runs here, is started
 2027-01-05T10:05:00Z story: still running
 ```
 
 A job's **key** is a short name for what it measures. A second job with the same key would pay for the same
 answer again, so it is refused, unless it says that it is a repeat on purpose. `TICKET` asks the orchestrator
-to write the fault down as a ticket, and it asks once. A stopped job is not started again.
+to write the fault down as a ticket, and it asks once. A stopped job is not started again: the line says what a
+new **entry** (one job's lines in the queue's file) for the same work needs.
 
 ### A job that is done, and one that is stopped
 
 ```
-2027-01-05T10:09:00Z REFUSED: sim-water: end the session of slot 4 first ...
+2027-01-05T10:09:00Z REFUSED: sim-water: end the session of slot 4 first, then say --session-ended (...), or give the job's own record, ... with --record FILE: ...
 2027-01-05T10:10:00Z sim-water: done
 2027-01-05T10:35:00Z story: still running
 2027-01-05T10:40:00Z REFUSED: sim-fire is stopped: only a job with a slot, or one that runs, fails or ...
@@ -183,9 +195,9 @@ to write the fault down as a ticket, and it asks once. A stopped job is not star
 2027-01-05T10:42:00Z nothing to do
 ```
 
-The refusal at 10:09 shows that `done` alone does not free a slot. The orchestrator says that the session has
-been ended, as the made-up day does at 10:10, or it gives the job's own **record** (a small file that says how
-the job ended) and keeps the session. At 10:40 the made-up day reports the lost job once more. A stopped job
+The refusal at 10:09 shows that `done` alone does not free a slot, and it names two ways out. The orchestrator
+says that the session has been ended (`--session-ended`), as the made-up day does at 10:10, or it gives the job's
+own **record** (a small file that says how the job ended) with `--record` and keeps the session. At 10:40 the made-up day reports the lost job once more. A stopped job
 cannot fail a second time, so the report is refused, and the next plans have nothing to add.
 
 ### A job takes too long
@@ -214,8 +226,8 @@ The lines that begin with `end:` are what `status` would print for this made-up 
 
 ## Step 5: held, or waiting
 
-Two more words of a plan do not occur on that day. `HELD` means that a rule does not let the job start, and the
-line says which. A test of the script shows one:
+Two words that a plan can print did not occur on that day: `HELD` and `WAITS`. `HELD` means that a rule does not
+let the job start, and the line says which. A test of the script shows one:
 
 ```
 grep -o 'HELD: one (story-check)[^"]*' agents/orchestrator/tests/test_scheduler.py
@@ -227,9 +239,15 @@ HELD: one (story-check): it costs tokens (a cloud slot or model sessions) and ha
 
 (This is from `test_every_job_still_needs_its_own_dated_yes`.) The **owner** is the person who decides about the
 game and the money. A job that costs tokens needs the owner's dated yes and a **spending approval**: the owner's
-permission, recorded in the settings file, for named kinds of job, up to a number of machines at once and until a
-set moment. A job beyond that number is `HELD` too. The other word, `WAITS`, means that a job is allowed but
-cannot start yet, for example because no slot is free.
+permission, recorded in the settings file (`agents/config/resources.yaml`, under `spending`). It has two parts.
+The first, `covers`, names only script-only checks (jobs that run a test or a build, with no AI model playing and
+no simulation). It lets them hold five slots at once, and where an end day would stand it says `no end day`. The
+second, `rounds`, is for paid **rounds**: a round is a batch of work of the simulator or of **players** (AI
+agents that play the game to test it) that the owner said yes to. Each round needs an entry of its own, written
+from that dated yes, with its own number of machines and its own last moment. None is recorded, so no simulator job on a slot and no players are covered. A job that
+falls under neither part, comes after its part's last moment or would take one slot too many is `HELD`.
+
+The other word, `WAITS`, means that a job is allowed but cannot start yet, for example because no slot is free.
 
 ## The words that write (not part of this lesson)
 
@@ -247,9 +265,14 @@ For a job of the pool, `done`, `failed` or `slot-lost` frees its slot. So its se
 command says `--session-ended`; or, for `done` and `failed` only, the command gets the job's own record of this try
 with `--record FILE`, and the session is kept. `withdrawn` is for a job that is not wanted any more. It needs
 `--reason TEXT`, of one line. It needs `--session-ended` where the job may still have a session, and also where the
-job may be running on this machine and its entry (what the queue's file holds of it) is damaged. For `authorize`,
-which writes down a job that may start players, there must be the owner's dated yes with its words, a spending
-approval that covers the kinds of job that start players, and a built ROM (the game's file, made from its sources).
+job may be running on this machine and its entry is damaged.
+
+`authorize` writes down a play job: one that may start players. A student never types it. The orchestrator uses
+it only on the owner's dated yes: the command asks for the day and the words of that yes and for the last day on
+which the job may still start, but it cannot know who said the words. It also needs a
+spending approval that covers players (step 5) and a built ROM (the game's file). It may take
+`--round ROUND`, which names the paid round (step 5) that the job belongs to; a job that names none is covered by
+`covers` alone, which names no job that starts players, so as the settings stand it is refused.
 
 The test `test_add_a_dry_run_a_plan_and_what_happened` in the same file shows what `add`, `plan --dry-run` and
 `event` print, in a temporary folder.
@@ -259,8 +282,8 @@ The test `test_add_a_dry_run_a_plan_and_what_happened` in the same file shows wh
 - A line `refused: ...` and exit code 1 (the number a program leaves behind when it ends; 0 means all is well):
   the script could not do what was asked, and the line says why. Check that you typed the command as shown and
   that you are in the top folder.
-- `status` or the dry run shows jobs: the queue is not empty any more. Read the lines with what you learned
-  here. Do not edit the queue file.
+- `status` shows other jobs, or the dry run prints orders: the queue holds other work than on the day this was
+  written. Read the lines with what you learned here. Do not edit the queue file.
 - The replay differs: the script, the settings or the made-up day has changed since this was written.
 
 ## What you saw

@@ -1,5 +1,7 @@
 # The layers of safety
 
+Back to [the start page](../README.md) of these pages.
+
 This page answers: what stops a broken change from reaching `dev` and `master`, and where is that protection
 thin?
 
@@ -60,12 +62,18 @@ left-out check has no pass, and the push goes through without one. A second part
 change, so that nobody excuses their own work. It is the owner, the reviewer (an AI program that checks a change it
 did not build) or QA (quality assurance: another one, which checks merged work once more).
 
-The gate asks one more thing when a push changes a **guarded** file (the gate's own files, the scripts and test
-folders of the checks, the files that say what each job may use, the files that say how the game is built and the
-scripts these run, the files that decide whether a job that costs money may start, and the scripts that start the
-AI programs such a job pays for): a second party's recorded word for those files, which the picture calls "vouched
-for". Without it the push is refused, also when every check passed. When this page was written (Dec 30) the guards
-were on a working branch and not yet on `dev`.
+The gate asks one more thing when a push changes a **guarded** file: a second party's recorded word for those
+files, which the picture calls "vouched for". Without it the push is refused, also when every check passed.
+Guarded are the gate's own files, the scripts and test folders of the checks, the files that say what each job may
+use, the files that say how the game is built and the scripts these run, the files that decide whether a job that
+costs money may start, and the scripts that start the AI programs such a job pays for, with some of the files that
+those scripts load or start, such as the program that gives the players their tools. A **job** is one piece of
+work that the project's scripts plan or start. A **build** is one: it makes the game's file from its source code.
+There is an exception: the data a build reads is not guarded. The list of music, for example, changes with every
+new song, and a guard on it would ask a second party's word for ordinary work on the game. Neither is the source
+code of the tools that the build compiles and then runs.
+The guarded files are listed under `guards` in the gate's table,
+[`test-routing.yaml`](../../../agents/config/test-routing.yaml), which also says which checks a change needs.
 
 The gate also refuses a push that is not a **fast-forward** (one that only adds commits on top). It judges pushes
 to `dev` and `master` only. The hook lives on the machine that pushes, and each **clone** (a copy of the repository
@@ -75,9 +83,11 @@ means to get past it. A **checkout** is one copy of the repository's files on di
 
 **Layer 2** is GitHub's own checks: the same kind of tests on a clean machine that nobody has set up by hand. The
 workflow file (the list of steps GitHub would run) exists. It is written to run every check of the gate's table
-and the release build, and to judge each by its exit code (the `sets` check also by printing nothing). The
-repository records that these checks have not run since Dec 25, so the workflow has never run in this form, and
-that turning them on is the owner's. Whether that is still so today: [UNVERIFIED], only GitHub shows it.
+and the release build, and to judge each by its **exit code**, the number a program leaves when it ends (0 means
+success). The check named `sets`, which looks for moves that an important enemy's Pokémon cannot learn, must also
+print nothing. The repository records that these checks have not run since Dec 25, so the workflow has never run
+in this form, and that turning them on is the owner's. Whether that is still so today: [UNVERIFIED], only GitHub
+shows it.
 
 **Layer 3** is a **ruleset**, a setting on GitHub that binds everyone who pushes. When it was read back on
 Dec 30 it refused to delete `dev` and `master` and refused a push that rewrites their history, with no one
@@ -87,8 +97,9 @@ ruleset is the same today, or other settings exist: [UNVERIFIED], only GitHub sh
 ## Where one failure is enough
 
 With layer 2 off and layer 3 asking for no check, layer 1 is the only automatic layer that looks at what a change
-does. A reviewer and QA look too, but no layer asks for them: the push gate asks for neither. So each of these is
-enough on its own:
+does. A reviewer and QA look too, but no layer asks for a review of every change; for the guarded files the push
+gate asks for a second party's word, which may be that of a reviewer, QA or the owner. So each of these is enough
+on its own:
 
 1. **No hook.** A clone where it was never installed, or `git push --no-verify`, which skips hooks. This is not a
    way to use: it removes the only check of the change.
@@ -99,10 +110,9 @@ enough on its own:
 A fourth gap is narrowed, not closed: the gate asks for a second party's name before a check's own script can
 change. The script cannot know who typed the name, and a guard does not cover what a guarded file imports or reads.
 
-The whole list, with what would close each gap, is the audit's risk register (its list of unsafe paths, with what
-holds each one today), [`risks.md`](../../../agents/results/audit-dec30/risks.md), "The register", rows 4, 5 and 6.
-The register describes `master` as read on Dec 30 (commit `d5928b57`): the workflow and the guards this page
-describes came later, so rows 5 and 6 still call them missing or partial.
+The whole list, with what would close each gap, is the audit's risk register (its list of unsafe paths),
+[`risks.md`](../../../agents/results/audit-dec30/risks.md), "The register", rows 4, 5 and 6. The register is the
+place for each row's state: its "Since" line says what has changed since the row was first read.
 
 ## Where each line comes from
 
@@ -111,7 +121,7 @@ describes came later, so rows 5 and 6 still call them missing or partial.
 | git push | layer 1 | git runs the hook first | `.githooks/pre-push`; `docs/WORKFLOWS.md`, "Set up a machine" |
 | git push | layer 3 | without the hook, only GitHub's rules look | `agents/results/audit-dec30/risks.md`, row 4 |
 | record written by hand | layer 1 | it can be taken for a run | `agents/orchestrator/pre_push.py`, the text at its top |
-| changed script | layer 1 | the gate runs from the pushing checkout | `agents/orchestrator/pre_push.py`, the text at its top |
+| changed script | layer 1 | the gate runs from the pushing checkout | `.githooks/pre-push`, the line that runs `pre_push.py` |
 | layer 1 | layer 3 | each check passed or left out, guarded files vouched for: on to GitHub | `agents/orchestrator/pre_push.py`, `gate`, `unapproved` |
 | layer 1 | push refused | a needed check has neither pass nor leave-out, or a guarded file has no second party's word | `agents/orchestrator/pre_push.py`, `gate`, `unapproved` |
 | layer 3 | dev and master | a fast-forward is accepted | `agents/results/audit-dec30/evidence/branch-ruleset.json` |
@@ -136,8 +146,8 @@ git config --get core.hooksPath
 .githooks
 ```
 
-In a clone without it the command prints nothing and ends with exit code 1 (the number a program leaves when it
-ends; 0 means success). Installing it is a step of [`WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine".
+In a clone without it the command prints nothing and ends with exit code 1. Installing it is a step of
+[`WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine".
 
 On which branch do GitHub's checks start by themselves?
 

@@ -2,6 +2,7 @@
 
 Run the checks a change needs and keep a record of each. A run writes files, can build the ROM and plays it.
 The rules in full: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change".
+The whole path as a picture: [which checks does a push need](../diagrams/1-push-gate.md).
 
 **Who runs it:** whoever brings a change to `dev`. The repository gives that to the orchestrator
 ([`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes").
@@ -86,8 +87,10 @@ play story needs-ROM no record
 
 - Minutes, not seconds: `unit-tests` (about 9) and `play-tools` (about 12). `story` is longer still.
 - `build` took 1.7 s there. A build that has more to compile takes longer.
-- No stored set holds a whole `story` run. One part of nine (two types) took 709.1 s on one machine on Dec 30:
-  `agents/results/audit-dec30/baseline/trial/`.
+- That set holds no `story` record. Two others hold a whole run, 6923.2 s and 8715.7 s:
+  `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/story.json` and
+  `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/story.json`. One part of nine (two types) took
+  709.1 s on one machine on Dec 30: `agents/results/audit-dec30/baseline/trial/`.
 
 ### 3. Run (writes records)
 
@@ -104,10 +107,17 @@ One check, `NAME` as `--list` prints it:
 python3 agents/orchestrator/pre_push.py --only NAME
 ```
 
-A check that needs the ROM runs with `--only` only after `--only build` for the same commit. When the branch
-holds a passing build record for it, that run makes the ROM here and writes no record; over a failed one that
-the branch holds it writes `build.run-2.json`. `--base REF` sets where the change starts (default `origin/dev`;
-for a batch to `master`, `origin/master`).
+A check that needs the ROM runs with `--only` where a passing build record for the commit names the ROM that is
+here. Else it is refused, and `--only build` comes first:
+
+- `dev` holds no `build.json` for the commit: that run builds and records the build. Where your branch already
+  holds a passing record, it only makes the ROM and writes none.
+- `dev` holds it ([status](01-check-branch-and-gate-status.md), step 6): do not build over it. The script looks
+  at `HEAD`, not at `dev`, so build only where your branch holds the record too: the run then makes the ROM here
+  and writes no record (over a failed one it writes `build.run-2.json`). A build that gives another ROM than the
+  record names is refused: report it.
+
+`--base REF` sets where the change starts (default `origin/dev`; for a batch to `master`, `origin/master`).
 
 ### 4. Commit the records, then push
 
@@ -117,15 +127,21 @@ First look at what the run wrote:
 git status --short agents/results/checks
 ```
 
-It must show new files only (lines starting `??`). A changed file (`M`) is a record written over: do not commit
-it, report it to the orchestrator.
+It must show new files only (lines starting `??`). A changed file (`M`) is a committed record written over, which
+the gate itself never does. If `origin/dev` holds a changed file, do not commit it: report it to the orchestrator.
+A changed record that has not reached `dev` may be committed again once you know what wrote it, and that it was
+not edited by hand; otherwise give it to the orchestrator.
 
 Then commit the folder `agents/results/checks/<commit>/` in a commit that adds only records. It still counts as
 the commit before it. Push by fast-forward; the hook judges the push.
 
 ### 5. A check in parts
 
-A check with `parts` (today `story`) can be shared over machines:
+A check with `parts` (today `story`) can be shared over machines. Starting a cloud machine for a part needs the
+owner's dated approval ([guide 14](14-escalate-owner-gated-work.md)); the one recorded on Dec 30 (`spending` in
+[`resources.yaml`](../../../agents/config/resources.yaml)) covers script-only check jobs, on five slots at once.
+It does not replace a job's own yes: every queue entry that runs off this machine also needs the owner's dated yes
+in the entry itself (one yes can serve many script-only check jobs).
 
 ```sh
 python3 agents/orchestrator/pre_push.py --without story
@@ -144,12 +160,14 @@ git show origin/dev:agents/config/test-routing.yaml | grep -c '^    parts:'
 ```
 
 ```text
-0
+1
 ```
 
-`0` (Dec 30) means a set does not count for a push to `dev`: it needs the whole `story` check once.
+`1`: `dev`'s table names the parts of one check, so a set of the same parts counts for a push to `dev`. With `0`
+it would not: the push would need the whole `story` check once.
 
-Part runs on several machines are **not yet routine**: one part has been run, on one machine (the trial above).
+On Dec 30 the story check ran in five parts on five check machines. How, and what has not been tried on a real
+machine: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change".
 
 ## Expected result
 
@@ -182,16 +200,21 @@ Exit code: 0 all passed, 1 a check failed, 2 the script refused to run.
 |---|---|
 | `refused: commit first: ...` | commit, then run |
 | `refused: NAME is not a check this change needs (...)` | use a name from `--list`, with the same `--base` |
-| `refused: NAME plays the ROM: run the build for this commit first ...` | `--only build`, then the check |
+| `refused: NAME plays the ROM: run the build for this commit first ...` | Read step 3 first. Where it lets you build, run `--only build`, then the check. Where only `dev` holds `build.json`, no way is defined and the orchestrator decides (under this table). |
 | `refused: NAME plays the ROM: the build record the branch holds ... names ... and the ROM here is ...` | the ROM here is not the recorded one (it may be left from another commit): `--only build`, which builds this commit here and leaves that record, then the check |
 | `refused: the build here gives another ROM ...` | this machine's build of the commit differs from the recorded one: nothing that plays the ROM runs here for this commit; report it |
 | `NAME: not run (a check of the tier ... failed); no record` | settle the failure in the earlier tier |
 | `lock-timeout` or `timed-out` | [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks" |
 | in `build.json`: `no build now: ...`, from `locks.py` | wait for what it names; do not stop another's job |
 
+No way is defined yet for this case: `dev` holds `build.json` for the commit, a check that needs the ROM has no
+record, the script refuses to run it here, and either your branch does not hold that `build.json` or a build of
+the commit here gives another ROM than it names. Give it to the orchestrator.
+
 The script does not keep a check's whole output. For a `failed` check, copy its record file out of the
-repository before you run it again: the new run writes over it unless `HEAD` holds it. Then see
-[a refused push](12-triage-a-failed-push-gate.md), or
+repository before you run it again: the new run writes over it unless `HEAD` holds it. Do not run it again when
+`dev` holds the record and your branch does not: the script keeps what `HEAD` holds and does not look at `dev`.
+Then see [a refused push](12-triage-a-failed-push-gate.md), or
 [a changed check script](16-investigate-a-check-script-change.md) when you think the check is wrong.
 
 ## Blast radius

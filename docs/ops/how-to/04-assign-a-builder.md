@@ -5,11 +5,16 @@
 ## Preconditions
 
 - The ticket is `approved` ([how to move a ticket](03-move-a-ticket.md)) and what it depends on is `complete`.
-- One ticket to a builder, each in its own worktree. At most three builders at once, side by side only when their
-  paths do not overlap ([CLAUDE.md](../../../CLAUDE.md), "Rules for the teams"). The tool refuses a shared path;
-  it does not count builders.
-- Which seat writes code (`coder` or `senior-coder`) is in the same section; the seats for other work are in
-  [the teams guide](../../../agents/teams/README.md), "The seats". The tool does not compare the seat with the
+- One ticket to a coder, each in its own worktree. [The teams guide](../../../agents/teams/README.md), "A round",
+  step 5: "Several coders work at once only when the paths their tickets name do not overlap, three at most on one
+  machine (the build needs its four cores)." A coder that puts a review's findings right takes one of the three
+  places, and so does an artist's trial build. Writers of documents (the doc-keeper seat) are not among the three:
+  they work beside the coders "while no file of a writer's is a coder's or another writer's". The tool refuses a
+  shared path; it does not count builders.
+- The tool does not refuse one builder's name on two tickets that are being built: it compares their paths, not
+  their builders. One ticket to a builder is for the orchestrator to keep.
+- Which seat writes code (`coder` or `senior-coder`) is in [CLAUDE.md](../../../CLAUDE.md), "Rules for the teams";
+  the seats for other work are in the teams guide, "The seats". The tool does not compare the seat with the
   ticket's `size`.
 - For the worktree: the main checkout has a finished build of its current commit
   ([worktree.sh](../../../agents/teams/worktree.sh), its header).
@@ -26,10 +31,10 @@ depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/pre_push.py, ...        (shortened)
 assignee: coder-1
 $ grep -l -E '^status: (implementing|testing)$' agents/tickets/open/*.md | xargs -r grep -H '^paths:'
-agents/tickets/open/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md:paths: docs/learn/tutorials/
+agents/tickets/open/TLS-237-a-round-without-games-that-holds-an-inte.md:paths: agents/orchestrator/aggregate.py, ...
 ...                                       (shortened: one line for each ticket being built; yours differ)
 $ git branch --list 't/*'
-+ t/DOC-009
+  t/DOC-009
 ...                                       (shortened; yours differ)
 ```
 
@@ -55,6 +60,10 @@ emulator folder when there is one, and can add a line to `.git/info/exclude`.
 
 Last, the orchestrator starts one agent of the seat with this ticket and this folder. What the seat is told:
 [coder.md](../../../.claude/agents/coder.md), [senior-coder.md](../../../.claude/agents/senior-coder.md).
+
+That only the orchestrator starts agents is a rule ([the teams guide](../../../agents/teams/README.md), "Rules that
+keep the cost down"), not a lock. A seat's `disallowedTools` takes away the tools for cloud sessions and schedules,
+not the shell, and no file of this repository stops an agent that has a shell from starting the `claude` program.
 
 ## Expected result
 
@@ -100,6 +109,9 @@ The tool (`refused:`, nothing changed):
   The new paths reach into another builder's. Choose paths that do not, or wait.
 - `refused: <file>: <WHO> is both its builder and its reviewer`
 
+The script does not check that `<ID>` is a ticket that is `implementing`, or a ticket at all: with a mistyped id
+it makes the folder and the branch under that name. Read the id before you run it.
+
 The script (`no worktree:`, nothing made). Each line goes on to say what to do:
 
 - `no worktree: this folder has no build: ...`
@@ -122,15 +134,16 @@ Before any rebuild, no simulation, story check or player may be running
 
 The ticket, the board files, and outside the checkout the folder `../wt/<ID>` and the branch `t/<ID>`. While the
 ticket is `implementing` or `testing`, no other ticket with a common path can be. The assignee's name stays in the
-Log, and the tool never takes that name as this ticket's reviewer.
+Log, and the tool never takes that name as this ticket's reviewer ([guide 05](05-assign-a-reviewer.md)).
 
 ## Rollback
 
 - Another builder: `set <ID> assignee <name>` again (not in `testing` or `review`).
 - Stop the work: `move <ID> approved` (from `implementing`). The paths are free again; the field keeps the name.
 - No rollback is defined for the Log line: the first name stays barred from reviewing this ticket.
-- No rollback is defined for a worktree whose branch is not merged. The script's header names the removal for a
-  merged branch only.
+- No rollback is defined for a worktree whose branch is not merged, nor for a folder and branch made under a
+  mistyped id. The script's header gives a removal "When the branch is merged" only: the procedure is missing, so
+  report it to the orchestrator.
 
 ## Escalation
 
