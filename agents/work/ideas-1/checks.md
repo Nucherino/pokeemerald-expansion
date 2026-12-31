@@ -5,6 +5,14 @@ files and the sources they name. They looked 244 claims up: 187 hold, 37 hold in
 **No paper failed. Read a paper together with its part here: where the two differ, this page is right.** The papers
 themselves stay as their writers wrote them.
 
+## Where this page is wrong (found in the evening of Dec 31)
+
+- **The base's tag 1.18.1 exists.** This page says twice that it does not (under "What every lead should know first"
+  and in the part on `research/bugs-engine.md`); the research paper was right. Looked up by the engineering review, by
+  the engineering lead and by the orchestrator (`git ls-remote` of the base's repository lists `expansion/1.18.0` and
+  `expansion/1.18.1`). Our copy's version file reads 1.18.1 with "tagged release FALSE": it is a state shortly before
+  the release. `proposals-engineering.md` holds the proposal that follows from it.
+
 ## What every lead should know first
 
 - The built ROM has 27,415,956 bytes before it is padded; `audit/bugs-engine-room.md` (lines 20 and 179) and its
