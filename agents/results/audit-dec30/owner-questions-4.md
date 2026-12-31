@@ -396,16 +396,18 @@ this point asks only whether any of it is kept private.
 
 **73. Three small tickets from the second readers of the last landing (TLS-274, TLS-275, TLS-276).** Two QA
 agents read every guarded file of the landing for the second party's word that the gate asks; both gave it, and
-nothing had to be put right first. They left three notes. Each would add a refusal or make a test stricter, so
+nothing had to be put right first. Three of their notes would each add a refusal or make a test stricter, so
 each is filed as a proposed ticket that waits for you:
 - TLS-274: a run of the lock script whose lock record could not be written can end with the command's own 0,
-  and so be counted as passed or as done (since TLS-127; it needs a fault of the disk or of the lock folder's
-  file). Proposed: such a run ends with 2.
+  and so be counted as passed or as done (since TLS-127; only for kinds of job that leave no program running, so
+  not for players' jobs; it needs a fault of the disk or of the lock folder's file, or another program that holds
+  the folder's guard too long). Proposed: such a run ends with 2.
 - TLS-275: on a system without process handles (a kernel before 5.3) the lock script stops nothing when a
   kind's time limit is reached (since TLS-127; read from the code, not tried; this audit's machines have such
   handles). Proposed: either a refusal at the start of a job there, or one sentence where the script is described.
 - TLS-276: one test of the team digest skips, where it should fail, if the interviewer's table of topics is
   missing.
+A fourth such note, on the evidence check, went to TLS-250, which this page holds already.
 
 A is heavily recommended.
 - A: all three are built in the next session, each with a builder, a reviewer and QA and the second party's
