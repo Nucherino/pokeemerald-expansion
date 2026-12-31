@@ -1,0 +1,47 @@
+---
+id: TLS-267
+team: tools
+owner_team: art
+title: One table of every map, and a map drawn as a picture
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: the picture of the rounds after the owner's answers of Dec 31, and follow-ups that reviewers and builders passed on
+evidence: `agents/teams/maps.md` ("No script puts them in one table yet, and none draws a map as a picture: neither is built"); `agents/saved_runs/*/status.json` holds the places each game entered (125 for one full game of round 4)
+depends_on: -
+paths: agents/orchestrator/map_table.py, agents/orchestrator/tests/test_map_table.py, agents/teams/maps.md
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_map_table
+tokens: 0
+---
+
+## What
+The Maps team has no inventory to audit: a map's size, its connections, doors, people, signs and wild lists
+live in a folder a map under `app/data/maps/`, and nothing puts them side by side. And nobody can look at a
+map without a player having walked it: pictures of places exist only on the machine that played.
+
+## Expected outcome
+The Maps team starts an audit from one table of every map and from a picture of any map it asks for, made by
+scripts that cost no tokens and change nothing under `app/`.
+
+## Proposed change
+A script that reads `app/data/maps/` and writes one table (a row a map: its group, size, connections, doors,
+people, signs, whether a wild list names it, and how many games of a named round entered it). A second step,
+its own ticket if it proves large: a map drawn as a picture from its layout and tilesets, or, where that is
+out of reach, taken in the emulator from a saved game by a script.
+
+## Accepted when
+- The table's count of maps is the count of `app/data/maps/map_groups.json`; five rows checked by hand
+  against the maps' own files agree.
+- Nothing under `app/` is written; `git status --short` shows nothing new after a run.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bh.md.

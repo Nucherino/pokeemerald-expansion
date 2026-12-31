@@ -1,0 +1,44 @@
+---
+id: TLS-268
+team: tools
+owner_team: engineering
+title: A check of a round's source list and rights list
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: the picture of the rounds after the owner's answers of Dec 31, and follow-ups that reviewers and builders passed on
+evidence: `agents/teams/research.md` (the columns of `sources.csv` and `rights.csv`; "No file of a piece enters the repository before its row says yes to all three"): the rule is held by nobody but the reader
+depends_on: -
+paths: agents/orchestrator/research_check.py, agents/orchestrator/tests/test_research_check.py, agents/teams/research.md
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_research_check
+tokens: 0
+---
+
+## What
+A proposal round keeps a list of its sources and a list of rights for art from outside. Their columns and
+their rule (no piece enters before its row says yes three times) are written in the research guide, and no
+script checks either: a proposal can cite a source that has no row, and a row can lack its day or its link.
+
+## Expected outcome
+Before proposals are filed, one command says whether every source a proposal cites has a complete row and
+whether any piece named for use lacks a yes.
+
+## Proposed change
+A script that reads a round's working folder: the two lists against the guide's columns and allowed words,
+and every proposals file's citations against the source list. It only reads and ends with 1 on a fault.
+
+## Accepted when
+- On a made-up round: a missing column, a row without its day, a cited source without a row and a piece
+  named for use whose row does not say yes three times are each named; a clean round ends with 0.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bh.md.
