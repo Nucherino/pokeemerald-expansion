@@ -84,7 +84,7 @@ owner's `/usage` reading before it starts and after its three games end.
    the simulator's next change; ledger O84), and TLS-263 and TLS-264 (ledger O94). If no change of the simulator
    comes before the play test, TLS-136 is not built, and the next session asks the owner whether the test starts
    without it. `docs/NEXT_SESSION.md` has
-   TLS-269 built with them; the orchestrator approved it. Before either is used, the owner sees the new sentences
+   TLS-269 built with TLS-263 and TLS-264; the orchestrator approved it. Before either is used, the owner sees the new sentences
    of the Badge note (TLS-263) and, with this request, the first list of this round's questions (TLS-264; ledger
    O94). No such list exists yet. The yes for the sentences is recorded in TLS-263, the yes for the list with the
    round's job (section 6).
@@ -165,7 +165,7 @@ the job is not typed again and no replacement machine is started. So:
    the bound [E].
    - Before the start, the owner reads `/usage`.
    - After the launcher has ended, the orchestrator reads on the branch each game's `status.json` (its state;
-     `started` and `ended`, which give the first wall-clock figure; `used_tokens`, in single tokens, against the
+     `started` and, once a game has ended, `ended`, which give the first wall-clock figure; `used_tokens`, in single tokens, against the
      bound), `interview.md` and session logs
      (`agents/saved_runs/NAME/`; from the logs the players' non-cached tokens: input, cache writes and output), and
      `playthrough_runs.csv` and `interview_cost.csv` (`agents/results/`). It reads the machine session's usage (the
@@ -244,8 +244,8 @@ it files the ticket of section 3 and records the yes in it.
    reference page (section 3).
 2. In the orchestrator's checkout, the ROM of the commit the job will name: `make -j4`. The first list of this
    round's questions (TLS-264) must be in that commit: where its file lives is defined when TLS-264 is built [U].
-   Without the file the interviewer asks as before and nothing reports that the approved list was not used, so the
-   orchestrator checks that the file is there before step 3.
+   Without the file the interviewer asks as before (TLS-264 says so), and the ticket names nothing that would report
+   that the approved list was not used [U], so the orchestrator checks that the file is there before step 3.
 3. For machine 1 only:
    `python3 agents/orchestrator/scheduler.py authorize play18-m1 --branch claude/p18-m1 --date [the yes's day] --words "[the words of the yes]" --expires [its last day] --round play18 TYPES="NORMAL FIGHTING FLYING" TAG=p18 MODEL=sonnet EFFORT=low LEVELS=average STARTERS=0 J=3 TRAVEL=mixed INTERVIEW=1 GAME_KTOKENS=3500 HOLD_FIVE=0.85 HOLD_WEEK=0.80 STOP_AT=[the moment] END_BADGE=8`
    It writes the job, with the checkout's commit and ROM, into `agents/orchestrator/authorized_jobs.json`. With it
