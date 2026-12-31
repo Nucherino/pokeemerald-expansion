@@ -25,9 +25,9 @@ CaveOfOrigin_1F_EventScript_Grunt2::
 	end
 
 CaveOfOrigin_1F_Text_Grunt1Intro:
-	.string "This cave woke the big ones once.\n"
-	.string "It'll do it again, and this time\l"
-	.string "we'll be ready!$"
+	.string "This cave is where the big ones\n"
+	.string "belong. One will wake here, and\l"
+	.string "this time we'll be ready!$"
 
 CaveOfOrigin_1F_Text_Grunt1Defeat:
 	.string "Not ready.$"
