@@ -1,0 +1,46 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "5fb599fbdb9039e66765752fcff64ef2c0d19e53",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T08:04:03Z",
+ "ended": "2026-12-31T08:11:48Z",
+ "seconds": 465.2,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "note: TLS-214 (complete in 09534b953b): docs/WORKFLOWS.md has a later commit, b33b8b4310, and 4 more after it",
+  "note: TLS-215 (complete in 8e951e3fc1): agents/config/test-routing.yaml has a later commit, 65f5dea428",
+  "note: TLS-216 (complete in 09534b953b): docs/WORKFLOWS.md has a later commit, b33b8b4310, and 5 more after it",
+  "note: TLS-217 (complete in 8e951e3fc1): agents/orchestrator/reference.py has a later commit, c442566b02, and 5 more after it",
+  "note: TLS-218 (complete in 09534b953b): docs/WORKFLOWS.md has a later commit, b33b8b4310, and 3 more after it",
+  "note: TLS-219 (complete in 09534b953b): tests/tools_check.py has a later commit, f7e22ac88c",
+  "note: TLS-222 (complete in 09534b953b): docs/WORKFLOWS.md has a later commit, b33b8b4310, and 3 more after it",
+  "note: TLS-224 (complete in 8e951e3fc1): agents/orchestrator/aggregate.py has a later commit, e69ab944ea",
+  "note: TLS-230 (complete in 2ee1dfbe09): docs/WORKFLOWS.md has a later commit, 507b5b84b5, and 1 more after it",
+  "note: TLS-232 (complete in 09534b953b): tests/play/check_play.py has a later commit, f7e22ac88c",
+  "note: TLS-234 (complete in 8e951e3fc1): agents/orchestrator/tests/test_sim_jobs.py has a later commit, a31330d9a7",
+  "note: TLS-236 (rejected in 8c3c6078c9): agents/orchestrator/tests/test_locks.py has a later commit, c59a6d5f56, and 1 more after it",
+  "note: TLS-237 (complete in 09534b953b): docs/WORKFLOWS.md has a later commit, b33b8b4310, and 3 more after it",
+  "note: TLS-244 (complete in 09534b953b): tests/play/check_play.py has a later commit, f7e22ac88c",
+  "note: TLS-257 (complete in 2ee1dfbe09): agents/teams/README.md has a later commit, 507b5b84b5, and 1 more after it",
+  "note: TLS-258 (complete in 2ee1dfbe09): agents/orchestrator/workflows/README.md has a later commit, 507b5b84b5",
+  "........................................",
+  "----------------------------------------------------------------------",
+  "Ran 849 tests in 464.776s",
+  "OK"
+ ]
+}

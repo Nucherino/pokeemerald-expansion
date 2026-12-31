@@ -245,15 +245,16 @@ point 10.
 differ from what `dev` holds (`ledger.md`, `plan.md`, `registry.md`, `risks.md`, `baseline/tests.md`), under the
 comment "These lines go when that audit ends". Taking them out changes a check script, so it waits for the
 owner, and the push needs a second party's word. Until then a later session could change those five pages and
-the check would say nothing. The same ticket makes one more thing stricter: a file that may differ must still be
-there as a plain file. (The ticket was first filed as one the orchestrator could approve, and the five lines a
-second time as TLS-272; a reviewer found both, TLS-272 is rejected, and TLS-250 waits for the owner.) A is
-heavily recommended.
-- A: yes: the five lines go with the next session's first landing, built by a coder with a reviewer and QA;
-  from then on the audit's pages are held like every other stored file.
-- B: the lines stay until the first round after the audit has ended, so that a late correction of the audit's
-  pages needs no new line; then they go.
-- C: the lines stay, and the comment is changed to say so.
+the check would say nothing. The same ticket makes two more things stricter: a file that may differ must still be
+there as a plain file; and the one calibration file that was corrected on your yes (O65,
+`agents/sim/calibration/MACHINE.md`) is held to its corrected text, where today any later edit of it passes. (The
+ticket was first filed as one the orchestrator could approve, and the five lines a second time as TLS-272; a
+reviewer found both, TLS-272 is rejected, and TLS-250 waits for the owner.) A is heavily recommended.
+- A: yes: the whole ticket goes with the next session's first landing, built by a coder with a reviewer and QA;
+  from then on the audit's pages and the corrected calibration file are held like every other stored file.
+- B: the five lines stay until the first round after the audit has ended, so that a late correction of the audit's
+  pages needs no new line; then they go. The two stricter things are built as with A.
+- C: the five lines stay, and the comment is changed to say so; the two stricter things are not built.
 
 **67. One half sentence for `CLAUDE.md`.** The line added on Dec 31 says where the list of what stays closed
 without the owner's yes is (`docs/WORKFLOWS.md`, "Jobs and locks"). The reviewer of that change found that the
@@ -394,10 +395,11 @@ this point asks only whether any of it is kept private.
 - C: the story's direction leaves the prompt and the handoff, and the owner keeps it in a note that is not in the
   repository; the prompt says only that such a note exists.
 
-**73. Three small tickets from the second readers of the last landing (TLS-274, TLS-275, TLS-276).** Two QA
+**73. Four small tickets from the last landing (TLS-274, TLS-275, TLS-276, TLS-277).** Two QA
 agents read every guarded file of the landing for the second party's word that the gate asks; both gave it, and
-nothing had to be put right first. Three of their notes would each add a refusal or make a test stricter, so
-each is filed as a proposed ticket that waits for you:
+nothing had to be put right first. Three of their notes would each add a refusal or make a test stricter, and a
+fourth ticket, from the landing's own first tries, changes the push gate's script. Each is filed as a proposed
+ticket that waits for you:
 - TLS-274: a run of the lock script whose lock record could not be written can end with the command's own 0,
   and so be counted as passed or as done (since TLS-127; only for kinds of job that leave no program running, so
   not for players' jobs; it needs a fault of the disk or of the lock folder's file, or another program that holds
@@ -407,10 +409,15 @@ each is filed as a proposed ticket that waits for you:
   handles). Proposed: either a refusal at the start of a job there, or one sentence where the script is described.
 - TLS-276: one test of the team digest skips, where it should fail, if the interviewer's table of topics is
   missing.
-A fourth such note, on the evidence check, went to TLS-250, which this page holds already.
+- TLS-277: a run of the push gate that is asked to stop stops only the check that is running, and goes on with
+  the next one of the same stage (the quick checks, the build, or the checks that play the game); only the later
+  stages are left out. Whoever then starts another run has two in one checkout: this happened for about half a
+  minute on Dec 31; the first run's records were not used. Proposed: a run that is asked to stop ends, and says
+  what it did not run.
+One more note, on the evidence check, went to TLS-250 (point 66).
 
 A is heavily recommended.
-- A: all three are built in the next session, each with a builder, a reviewer and QA and the second party's
+- A: all four are built in the next session, each with a builder, a reviewer and QA and the second party's
   word at the push; TLS-275 as a refusal.
-- B: TLS-274 and TLS-276 are built so; TLS-275 becomes the one sentence and no refusal.
-- C: none is built; the three limits are written where the lock script and the tests are described.
+- B: TLS-274, TLS-276 and TLS-277 are built so; TLS-275 becomes the one sentence and no refusal.
+- C: none is built; the four limits are written where the lock script, the gate and the tests are described.

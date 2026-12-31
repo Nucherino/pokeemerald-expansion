@@ -1,0 +1,43 @@
+{
+ "check": "play-tools",
+ "commit": "5fb599fbdb9039e66765752fcff64ef2c0d19e53",
+ "state": "failed",
+ "why": "exit code 1",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_play.py"
+ ],
+ "kind": "play-checks",
+ "exit_code": 1,
+ "started": "2026-12-31T08:24:55Z",
+ "ended": "2026-12-31T08:26:01Z",
+ "seconds": 65.8,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "ok: stats, POK\u00e9BLOCK, Lv and every item and move are read as the screen shows them"
+ ],
+ "last_lines": [
+  "ok: planner, look, walk_to, steps, go, heal, save, buy, interact, advance, battle, train, sweep, bug, keys, state, todo, type_chart, note, resume, battles.csv",
+  "Traceback (most recent call last):",
+  "  File \"/home/user/wt/land-1/tests/play/check_play.py\", line 2402, in <module>",
+  "    PARTS[name]()",
+  "    ~~~~~~~~~~~^^",
+  "  File \"/home/user/wt/land-1/tests/play/check_play.py\", line 2385, in <lambda>",
+  "    \"main\": lambda: asyncio.run(main()), \"check_bag\": lambda: on_save(check_bag), \"check_cable_car\": check_cable_car,",
+  "                                                              ~~~~~~~^^^^^^^^^^^",
+  "  File \"/home/user/wt/land-1/tests/play/check_play.py\", line 2381, in on_save",
+  "    check(Path(shutil.copy(REPO / \"agents/runs\" / RUN / \"game.sav\", folder)))",
+  "    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "  File \"/home/user/wt/land-1/tests/play/check_play.py\", line 359, in check_bag",
+  "    call(\"catch\", \": caught. Balls: 0 thrown, left 3 POKE_BALL.\")",
+  "    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "  File \"/home/user/wt/land-1/tests/play/check_play.py\", line 216, in call",
+  "    assert expect in text, f\"{tool} {arguments}: wanted {expect!r}, got:\\n{text}\"",
+  "           ^^^^^^^^^^^^^^",
+  "AssertionError: catch {}: wanted ': caught. Balls: 0 thrown, left 3 POKE_BALL.', got:",
+  "No battle is on and no wild FIRE Pok\u00e9mon is in view, so none was walked into and no Ball thrown. In view: no wild Pok\u00e9mon. `catch(pokemon=\"NAME\")` takes one of another type all the same; `go(to=\"wild\")` walks into the grass until one comes out.",
+  "You can move. Route101 (2, 5)."
+ ]
+}
