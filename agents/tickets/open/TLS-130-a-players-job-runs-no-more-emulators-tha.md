@@ -13,9 +13,9 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, findings appr-1 (partly) and queue-6 (confirmed) and the verifier's "missed" 2 of locks and queue
 depends_on: -
-paths: agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md
-assignee: -
-reviewer: -
+paths: agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md
+assignee: coder
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -51,3 +51,6 @@ it waits for the owner's yes.
 - 2026-12-31, orchestrator: paths set to 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md' (it was 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py').
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes. The same change, with the two pages added. This answer replaces your yes of Dec 30. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC
+- 2026-12-31, orchestrator: paths set to 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md' (it was 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md').
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').

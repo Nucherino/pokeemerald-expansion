@@ -10,14 +10,17 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-263](open/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-267](open/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 
-## Implementing (2)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-281](open/TLS-281-the-launcher-keeps-a-game-s-save-at-each.md) | tools | player-experience | The launcher keeps a game's save at each new Badge | high | 1 | hard | **yes** 2026-12-30 | senior-coder |  |
+| [TLS-282](open/TLS-282-the-interviewer-and-the-boss-table-do-no.md) | tools | player-experience | The interviewer and the boss table do not take a team's answer for a player's review | high | 1 | small |  | coder | code-reviewer |
 | [TLS-268](open/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** 2026-12-31 | coder |  |
+| [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
+| [TLS-245](open/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  | coder | code-reviewer |
 
-## Approved (39)
+## Approved (37)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -26,7 +29,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [DOC-043](open/DOC-043-the-guide-of-a-proposal-round-says-what.md) | docs | documentation | The guide of a proposal round says what the orchestrator does when a step did not finish | normal | 1 | small | **yes** 2026-12-31 |  |  |
-| [TLS-130](open/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** 2026-12-31 |  |  |
+| [TLS-130](open/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-160](open/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
 | [TLS-163](open/TLS-163-the-move-animations-the-hack-changed-are.md) | tools | art | The move animations the hack changed are played by a standing check | normal | 1 | normal |  |  |  |
@@ -48,12 +51,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-223](open/TLS-223-tests-that-make-a-queue-leave-no-lock-fi.md) | tools | engineering | Tests that make a queue leave no lock file in the machine's real lock folder | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small | **yes** 2026-12-31 |  |  |
-| [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  |  |  |
 | [TLS-229](open/TLS-229-unyes-refuses-a-ticket-with-a-damaged-st.md) | tools | engineering | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes | low | 1 | small |  |  |  |
 | [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  |  |  |
-| [TLS-245](open/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  |  |  |
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 | [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small | **yes** 2026-12-31 |  |  |

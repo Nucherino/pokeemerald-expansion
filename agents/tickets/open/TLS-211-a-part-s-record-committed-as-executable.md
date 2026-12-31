@@ -3,7 +3,7 @@ id: TLS-211
 team: tools
 owner_team: engineering
 title: A part's record committed as executable is skipped by collect without a line
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The orchestrator, the audit of Dec 30: from QA of TLS-177 (two notes o
 evidence: QA of TLS-177 at `a02565ae` (its report of Dec 30; the note is in that ticket's Log): a made-up branch with `long.part-1-of-3.json` of file mode 100755 beside parts 2 and 3: `gate_parts.py collect`, old script and new, ends with 1 and "the gate would NOT count what is here", and no line names the skipped file
 depends_on: -
 paths: agents/orchestrator/gate_parts.py, agents/orchestrator/tests/test_gate_parts.py
-assignee: -
-reviewer: -
+assignee: coder
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_gate_parts
 tokens: 0
 ---
@@ -49,3 +49,6 @@ do not change.
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). For this ticket the readers did not agree (a repair of a script that the push gate uses); the stricter reading is taken. It is approved only on the owner's recorded yes.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. a coder starts in a worktree of its own

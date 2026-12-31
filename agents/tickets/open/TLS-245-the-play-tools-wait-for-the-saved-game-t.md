@@ -3,7 +3,7 @@ id: TLS-245
 team: tools
 owner_team: engineering
 title: The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,8 +14,8 @@ found_by: The orchestrator, the audit of Dec 31: two follow-ups from the reviews
 evidence: the two reviews of TLS-232 (Dec 30 and 31, its Log): `agents/mcp/play/game.py`, `wait_for_save`: with the condition for `CB2_InitBattle` taken out, the play tools' check still passed (no test holds that clause); the error after 600 frames was reached only by a probe that set the game's VBlank callback to nothing; in that state the error advises `advance`, which raises the same error, and `press` and `save` raise it too, so the caller cannot tell whether the key or the save happened
 depends_on: -
 paths: agents/mcp/play/game.py, tests/play/check_play.py
-assignee: -
-reviewer: -
+assignee: coder
+reviewer: code-reviewer
 tests: uv run tests/play/check_play.py
 tokens: 0
 ---
@@ -44,3 +44,6 @@ error's text advises something that works in that state, or says that nothing bu
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-az.md.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of this audit's reviews that changes no rule: approved by the orchestrator under the owner's word of Dec 30, 16:25 UTC (O29); built when time and budget allow, else it stays approved for a later session
 - 2026-12-31, orchestrator: For this ticket's builder (from the documents of TLS-232, Dec 31): the docstring of `wait_for_save` in agents/mcp/play/game.py says the game moves its saved data at 'every new map'; it moves it while it LOADS a map (walking over a map's edge into the next does not: LoadMapFromCameraTransition never calls MoveSaveBlocks_ResetHeap). Put the docstring right while changing the error's text.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. a coder starts in a worktree of its own
