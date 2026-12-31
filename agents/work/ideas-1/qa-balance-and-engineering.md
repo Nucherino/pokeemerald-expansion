@@ -1,6 +1,6 @@
 # QA of the balance lead's and the engineering lead's corrected proposals
 
-*Round `ideas-1`, seat qa-release, Dec 31, 2026, about 20:25 to 20:40 UTC, one agent in the script's step `qa`. It read the files corrected once after their review. Its word says a proposal is fit to be decided on; it is not the owner's yes. A proposal it found not ready gets no second try and no ticket: the owner sees it in the short list with the reason and may ask for it.*
+*Round `ideas-1`, seat qa-release, Dec 31, 2026, 20:05 to 20:18 UTC, one agent in the script's step `qa`. It read the files corrected once after their review. Its word says a proposal is fit to be decided on; it is not the owner's yes. A proposal it found not ready gets no second try and no ticket: the owner sees it in the short list with the reason and may ask for it.*
 
 ## Summary
 

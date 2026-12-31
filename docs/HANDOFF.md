@@ -8,7 +8,7 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
-- 20:20 UTC. **Track 1 (the three directions):** the writers' first texts (`proposals-campaign-a.md`, `-b.md`, `-c.md`) and all five
+- 20:05 UTC. **Track 1 (the three directions):** the writers' first texts (`proposals-campaign-a.md`, `-b.md`, `-c.md`) and all five
   answers (`answer-maps.md`, `answer-balance.md`, `answer-engineering.md`, `answer-text.md`, `answer-look.md`, pictures in `campaign/`) are
   in `agents/work/ideas-1/`. The three writers are finishing with the answers (final texts arrive as `final-campaign-*.md` in the session's
   scratch folder and are stored over the first texts). Then: two reviews each (the call is at the end of `next-steps.md`), one must-fix
