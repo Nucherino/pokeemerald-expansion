@@ -304,9 +304,10 @@ then in detail for the chosen one alone, so that nobody works out what the owner
 
 **Track 1: the campaign.**
 
-1. **The brief.** You write `campaign-brief.md` in `agents/work/ideas-1/`, two pages at most, from `campaign-facts.md`:
-   the owner's direction and answers, mandate 1 word for word, the limits every direction keeps (part 9 of the facts), the
-   places and the open threads there are, what is not known, and the form of a direction paper (below).
+1. **The brief** stands ready: `campaign-brief.md` in `agents/work/ideas-1/`, two pages, written on Dec 31 from
+   `campaign-facts.md`: the owner's direction and answers, mandate 1 word for word, the limits every direction keeps, the places
+   and the open threads there are, what is not known, and the form of a direction paper (below). Read it, write the owner's
+   answers to the opening questions into it, change what you see differently. From then on it is yours to keep.
 2. **Three directions, side by side.** Three agents on the seat `player-experience.lead`, one for each of A, B and C
    of mandate 1, started with the Agent tool.
 3. **The other teams answer** all three papers: `art.environment-artist` finds a place for every chapter and draws one
@@ -420,9 +421,10 @@ nothing else. Plan it with `python3 agents/orchestrator/sim_jobs.py` and `--wher
 --yes-until 2027-01-07`, and `--yes-words` with the owner's words of row O95; the whole line is in `docs/WORKFLOWS.md`,
 "Balance". In this phase it serves only a number
 nobody has (O124). Studies to propose: today's bosses and each direction's, the levels of the League, the
-27 cells, a level-100 team against the League, the mentor's advice, all 18 types. One of them needs no build: a
-level-100 team against today's League. A League at 90 or
-95 needs changed teams and a build, so the owner's yes for the change first. Never rebuild the ROM while a
+27 cells, a level-100 team against the League, the mentor's advice, all 18 types. One of them needs no build and stands
+ready down to its command: today's League against teams 4 and 8 levels above its aces, the nearest stand-in for a
+level-100 team against aces at 95 and 90 (`next-steps.md`, "The number to get first"). Start it in your first half
+hour. A League at 90 or 95 needs changed teams and a build, so the owner's yes for the change first. Never rebuild the ROM while a
 simulation, a story check or a player runs, and never import `agents/sim/sim.py`: importing it starts the simulator.
 
 ### After the owner's picks (from track 2, or a chapter of the chosen direction): the cycle
@@ -521,7 +523,7 @@ its row goes into `agents/results/rounds.md`, and `docs/HANDOFF.md` is brought u
 
 ### Final instruction
 
-Start with the half hour above. Then write the brief, start the three directions and, beside them, the improvements
+Start with the half hour above. Then read the brief, start the three directions and, beside them, the improvements
 that fit any campaign. Have everything reviewed and tested, and bring the owner a choice.
 
 Do not launch unauthorized paid player or simulator jobs. Do not change the game without the owner's pick. Do not
