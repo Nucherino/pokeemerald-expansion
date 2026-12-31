@@ -49,3 +49,4 @@ the script now does.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.
+- 2026-12-31, orchestrator: One more place for the writer of this ticket's documents (Dec 31, a reviewer of DOC-037): docs/ops/how-to/10-run-the-push-gate.md, step 4, 'It must show new files only (lines starting `??`)' lets a new record file through where `origin/dev` already holds another file of that name; the commands document says since DOC-037 that such a file is not committed but reported.
