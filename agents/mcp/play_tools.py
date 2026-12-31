@@ -17,6 +17,7 @@ It also keeps the books for each run, in agents/runs/NAME/:
   journal.md    the agent's notes, so a new session can pick up after a crash
   bugs.md       what the agent reported, with a picture, a snapshot and the save of the moment (states/bug-N.*)
   album/        a picture of everything seen for the first time, listed in album.csv (album.py makes sheets of them)
+  shown.csv     the pictures a reply showed the player (interview.py asks about looks only what is in it)
 
 HOW IT READS THE GAME
   Addresses come from the build (game.map and game.syms, copied into the run's folder), and the
@@ -50,12 +51,14 @@ WHERE WHAT IS (all in play/; each module's header says more, and what it needs f
 This file registers the tools on mcp_server (register) and names what other programs use of the parts.
 """
 
+import csv
 import functools
 import inspect
 import io
 import os
 import threading
 import time
+from pathlib import Path
 
 from play import (battles, books, game as game_module, looking, menus, notes, pokemon, screen, services, startup, story,
                   talking, team, travel, walking, wild)
@@ -74,6 +77,22 @@ PICTURES = os.environ.get("PLAY_PICTURES") == "1"  # the player is shown the pic
 if os.environ.get("PLAY_TRACE"):  # a hung tool: `kill -USR1` the server writes every thread's stack to this file
     import faulthandler, signal
     faulthandler.register(signal.SIGUSR1, file=open(os.environ["PLAY_TRACE"], "w"), all_threads=True)
+
+
+def shown(folder: Path, playtime: int, badges: int, new: list) -> None:
+    """Add to the run's shown.csv one row for each picture a reply shows the player (`new`: (label, path) pairs), so that
+    agents/players/interview.py asks about looks only what was seen. A file that can't be written stops no game."""
+    try:
+        path = folder / "shown.csv"
+        header = not path.exists() or not path.stat().st_size  # empty: cut short by a crash
+        with open(path, "a", newline="") as file:
+            writer = csv.writer(file)
+            if header:
+                writer.writerow(["playtime", "badges", "label", "picture"])
+            for label, picture in new:
+                writer.writerow([playtime, badges, " ".join(label.split()), picture.name])
+    except OSError:
+        pass
 
 
 def register(server) -> None:
@@ -98,6 +117,7 @@ def register(server) -> None:
                 sheet.paste(picture.convert("RGB").resize((480, 320), gba.PILImage.NEAREST), (488 * i, 0))
         png = io.BytesIO()
         sheet.save(png, "PNG")
+        shown(g.e.folder, g.status["playtime"], g.status["badges"], new)
         return [result + "\n(New things seen during this call, not what is up now: " + " | ".join(label for label, _ in new) + ")", gba.Image(data=png.getvalue(), format="png")]
 
     # One tool at a time: a call the client gave up on goes on here, and the next one then drove the same game (Dec 23: the

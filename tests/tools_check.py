@@ -34,6 +34,7 @@ import time
 import types
 import unittest
 import warnings
+import zlib
 from pathlib import Path
 from unittest import mock
 
@@ -3482,6 +3483,249 @@ class SimulatorImports(Folder):
         (self.root / "bytes.py").write_bytes(b"x = '\xff'\n")
         self.assertEqual([fault.split(":")[0] for fault in self.faults({"broken.py": "import os\nimport (\n"})],
                          ["broken.py", "bytes.py"])
+
+
+class Interviewer(Folder):
+    """interview.py on made-up run folders, with a stand-in for the one call it makes (no player and no model), and what
+    play_tools.py writes of the pictures a player is shown (no emulator)."""
+
+    FIGHT = "start,kind,opponent,outcome,party_after\n3700,trainer,BRAWLY_1,won,VENIPEDE:20\n"
+
+    def load(self, path: str) -> types.ModuleType:
+        """A copy of the script of its own, and of what it imports: nothing done to it needs to be put back."""
+        spec = importlib.util.spec_from_file_location(f"{Path(path).stem}_checked", REPO / path)
+        module = importlib.util.module_from_spec(spec)
+        folders = [str(REPO / "agents/players"), str(REPO / "agents/mcp")]
+        with mock.patch.object(sys, "path", folders + sys.path), mock.patch.dict(sys.modules):
+            spec.loader.exec_module(module)
+        return module
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.script = self.load("agents/players/interview.py")
+        self.script.RUNS = self.root
+        self.script.backup.SAVED = self.root / "saved"
+        self.script.status = lambda name: {"state": "playing", "type": "BUG", "travel": "flyer", "badges": 2, "playtime": 7300}
+        self.script.ask = lambda told, asked: self.fail("no answer was made up for this call")
+        self.play = self.load("agents/mcp/play_tools.py")
+
+    def run_folder(self, name: str = "one", *asked: str, fight: bool = False, last: int = None) -> Path:
+        """A run whose player has answered `asked`, in this order; with `fight`, its session has played a boss fight."""
+        folder, sessions = self.root / name, self.root / f"{name}.sessions"
+        folder.mkdir(exist_ok=True)
+        write(sessions / "session-1.json",
+              '{"message": {"content": [{"type": "tool_result", "content": "play time 1:00"}]}}\n')
+        write(folder / "interview.md", "".join(f"- [1:00, 2 badges] Q: {question} | A: fine\n" for question in asked))
+        write(folder / "battles.csv", self.FIGHT if fight else "start,kind,opponent,outcome,party_after\n")
+        if last is not None:
+            write(folder / "ask.last.json", json.dumps({"playtime": last, "badges": 1, "bosses": 0}))
+        return folder
+
+    def picture(self, folder: Path, playtime: int, label: str) -> None:
+        self.play.shown(folder, playtime, 2, [(label, folder / "album/0001.png")])
+
+    def chosen(self, *asked: str, fight: bool = False, pictures: tuple = (), last: int = None) -> str:
+        folder = self.run_folder("one", *asked, fight=fight, last=last)
+        (folder / "shown.csv").unlink(missing_ok=True)
+        for playtime in pictures:
+            self.picture(folder, playtime, "Route102, the first time here")
+        told, mark = self.script.facts("one")
+        key = mark["topic"]
+        self.assertEqual(re.findall(r"(?m)^topic (\w+): ", told), [key], told)
+        self.assertIn(f'begin the question with "{self.script.OPENERS[key]}"', told)
+        return key
+
+    def openers(self, *keys: str) -> list:
+        return [f"{self.script.OPENERS[key]} how was it?" for key in keys]
+
+    def start(self, name: str) -> int:
+        return zlib.crc32(name.encode()) % len(self.script.TOPICS)
+
+    def starting_at(self, row: int) -> str:
+        """A made-up run name whose start row is `row`."""
+        return next(name for name in (f"game-{i}" for i in range(1000)) if self.start(name) == row)
+
+    def test_the_topic_asked_least_often_and_a_tie_from_the_runs_start_row(self) -> None:
+        self.assertEqual(self.start("one"), 1)  # "team": where the run of this test starts
+        self.assertEqual(self.chosen(), "team")
+        self.assertEqual(self.chosen(fight=True), "team")
+        self.assertEqual(self.chosen(*self.openers("team")), "training")
+        every = ("team", "training", "story", "words", "places", "pace")
+        self.assertEqual(self.chosen(*self.openers(*every)), "team")
+        self.assertEqual(self.chosen(*self.openers(*every, "team", "training", "words", "places", "pace")), "story")
+        # all of interview.md is counted, not only what the interviewer is shown; capital letters are not regarded
+        self.assertEqual(self.chosen("ABOUT YOUR TEAM: full?", *self.openers(*every[1:]), *self.openers(*every[1:])), "team")
+        self.assertEqual(self.chosen(*self.openers("team", *every), *["How was About your team: today?"] * 9), "training")
+
+    def test_each_run_is_given_the_row_of_its_own_start(self) -> None:
+        for row, (key, *_) in enumerate(self.script.TOPICS):
+            name = self.starting_at(row)
+            self.picture(self.run_folder(name, fight=True), 6000, "Route102, the first time here")
+            with self.subTest(key):
+                self.assertEqual(self.script.facts(name)[1]["topic"], key)
+
+    def test_a_run_is_asked_all_eight_topics_in_turn_from_its_start_row(self) -> None:
+        name, asked, keys = self.starting_at(5), [], []
+        for _ in self.script.TOPICS:
+            folder = self.run_folder(name, *asked, fight=True)
+            self.picture(folder, 6000, "Route102, the first time here")
+            keys.append(self.script.facts(name)[1]["topic"])
+            asked += self.openers(keys[-1])
+        self.assertEqual(keys, ["places", "pace", "looks", "fight", "team", "training", "story", "words"])
+
+    def test_a_start_row_that_cannot_be_asked_is_passed_over(self) -> None:
+        name = self.starting_at(0)  # "fight"
+        self.run_folder(name)
+        self.assertEqual(self.script.facts(name)[1]["topic"], "team")
+
+    def test_a_fight_only_with_a_boss_fight_and_looks_only_with_a_picture(self) -> None:
+        rest = self.openers("team", "training", "story", "words", "places", "pace")  # fight and looks: never asked
+        self.assertEqual(self.chosen(*rest), "team")
+        self.assertEqual(self.chosen(*rest, fight=True), "fight")
+        self.assertEqual(self.chosen(*rest, pictures=(6000,)), "looks")
+        self.assertEqual(self.chosen(*rest, pictures=(6000,), last=5000), "looks")
+        self.assertEqual(self.chosen(*rest, pictures=(4000, 5000), last=5000), "team")  # none since the last question
+        self.run_folder("one", *rest, fight=True)
+        write(self.root / "one.sessions/session-2.json",  # a newer session: the fight was another's
+              '{"message": {"content": [{"type": "tool_result", "content": "play time 2:00"}]}}\n')
+        self.assertEqual(self.script.facts("one")[1]["topic"], "team")
+
+    def test_a_player_shown_nothing_is_never_asked_about_looks(self) -> None:
+        asked, keys = [], []
+        for _ in range(20):
+            keys.append(self.chosen(*asked, fight=True))
+            asked += self.openers(keys[-1])
+        self.assertEqual(sorted(set(keys)), sorted(key for key in self.script.OPENERS if key != "looks"))
+
+    def test_the_facts_list_the_newest_pictures_since_the_last_question(self) -> None:
+        folder = self.run_folder(last=5000)
+        self.picture(folder, 4999, "older")
+        self.picture(folder, 5000, "of the last question's time")
+        self.assertNotIn("shown since", self.script.facts("one")[0])
+        for number in range(12):
+            self.picture(folder, 5001 + number, f"place {number}")
+        self.picture(folder, 6000, "place 5")  # seen twice: named once
+        told = self.script.facts("one")[0]
+        self.assertIn("\nshown since the last question: "
+                      + " | ".join(f"place {number}" for number in (5, 11, 10, 9, 8, 7, 6, 4, 3, 2)) + "\n", told)
+        (folder / "ask.last.json").unlink()  # nothing was asked yet: every picture of the running session
+        self.picture(folder, 3600, "the first")
+        self.assertIn("the first", self.script.facts("one")[0])
+
+    def test_no_picture_of_an_earlier_session_is_listed(self) -> None:
+        folder = self.run_folder()
+        self.picture(folder, 6000, "of the session before")
+        later = self.root / "one.sessions/session-2.json"
+        write(later, '{"message": {"content": [{"type": "tool_result", "content": "play time 2:00"}]}}\n')
+        self.picture(folder, 7199, "before it began")
+        self.assertNotIn("shown since", self.script.facts("one")[0])
+        self.picture(folder, 7200, "as it began")
+        self.assertIn("\nshown since the last question: as it began\n", self.script.facts("one")[0])
+        write(later, "")  # it has said no play time yet: which pictures are its own, nothing tells
+        self.assertNotIn("shown since", self.script.facts("one")[0])
+
+    def test_the_openers_differ_and_the_teams_are_the_ticket_tools(self) -> None:
+        tickets = self.load("agents/tickets/ticket.py")
+        self.assertEqual([row[0] for row in self.script.TOPICS],
+                         ["fight", "team", "training", "story", "words", "places", "pace", "looks"])
+        self.assertEqual(len({row[1].lower() for row in self.script.TOPICS}), len(self.script.TOPICS))
+        for key, opener, teams, _ in self.script.TOPICS:
+            with self.subTest(key):
+                self.assertRegex(opener, r"^About [^:]+:$")
+                self.assertTrue(teams)
+                self.assertLessEqual(set(teams), set(tickets.TEAMS))
+
+    def test_nothing_asks_about_what_a_player_cannot_see_or_hear(self) -> None:
+        for text in (self.script.BRIEF, *(row[3] for row in self.script.TOPICS)):
+            for sentence in re.split(r"(?<=[.?!])\s+", " ".join(text.split())):
+                if re.search(r"(?i)animat|sound|music|aura|vs screen|mega evol", sentence):
+                    self.assertTrue(sentence.startswith("Never "), sentence)
+
+    def test_a_question_without_its_opener_is_skipped_and_said(self) -> None:
+        wrong, right = self.run_folder("wrong"), self.run_folder("right")
+        answer = {"wrong": "Was About training: a good one?", "right": "  about THE words:   was a line unclear?"}
+        self.script.ask = lambda told, asked: json.dumps(answer)
+        said = io.StringIO()
+        with contextlib.redirect_stdout(said):
+            self.script.interview()
+        self.assertEqual((right / "ask.txt").read_text(), "about THE words: was a line unclear?\n")
+        self.assertEqual(json.loads((right / "ask.last.json").read_text())["topic"], "words")
+        self.assertEqual([path for path in ("ask.txt", "ask.last.json", "ask.tmp") if (wrong / path).exists()], [])
+        self.assertIn(' wrong: skipped, the question does not begin with "About training:": Was About training: a good one?\n',
+                      said.getvalue())
+
+    def answered(self, question: str) -> str:
+        """One round in which the stand-in puts `question` to the run "one"; returns what the script printed."""
+        self.script.ask = lambda told, asked: json.dumps({"one": question})
+        said = io.StringIO()
+        with contextlib.redirect_stdout(said):
+            self.script.interview()
+        return said.getvalue()
+
+    def test_a_missed_opener_moves_the_run_on_to_its_next_topic(self) -> None:
+        folder = self.run_folder()
+        files = sorted(path.name for path in folder.iterdir())
+        keys = []
+        for _ in range(7):  # no fight and no picture: six topics, then the first missed one again
+            keys.append(self.script.facts("one")[1]["topic"])
+            self.assertIn(" one: skipped, ", self.answered("How was it?"))
+        self.assertEqual(keys, ["team", "training", "story", "words", "places", "pace", "team"])
+        self.assertEqual(sorted(path.name for path in folder.iterdir()), files)  # no ask.txt, nothing of a miss is stored
+
+    def test_a_question_that_is_only_its_opener_is_skipped_and_counted(self) -> None:
+        folder = self.run_folder()
+        for question, key, opener in (("About your team:", "team", "About your team:"),
+                                      ("About training: ...?", "training", "About training:")):
+            self.assertEqual(self.script.facts("one")[1]["topic"], key)
+            self.assertIn(f' one: skipped, the question asks nothing after "{opener}": {question}\n', self.answered(question))
+            self.assertFalse((folder / "ask.txt").exists())
+        self.assertEqual(self.script.facts("one")[1]["topic"], "story")
+        self.answered("About the story: 1?")  # one letter or digit is something
+        self.assertEqual((folder / "ask.txt").read_text(), "About the story: 1?\n")
+
+    def test_the_pictures_shown_are_written_down(self) -> None:
+        folder = self.run_folder()
+        self.play.shown(folder, 100, 1, [("Route102,\n the first time here", folder / "album/0001.png"),
+                                         ("PIDGEY against a wild BUG", folder / "album/0002.png")])
+        self.play.shown(folder, 200, 2, [("a, b", folder / "album/0003.png")])
+        with open(folder / "shown.csv", newline="") as file:
+            self.assertEqual(list(csv.reader(file)), [["playtime", "badges", "label", "picture"],
+                                                      ["100", "1", "Route102, the first time here", "0001.png"],
+                                                      ["100", "1", "PIDGEY against a wild BUG", "0002.png"],
+                                                      ["200", "2", "a, b", "0003.png"]])
+        self.play.shown(self.root / "no such run", 100, 1, [("a", folder / "album/0001.png")])  # no error reaches a reply
+
+    def test_an_empty_list_of_pictures_is_given_its_header(self) -> None:
+        folder = self.run_folder()
+        write(folder / "shown.csv", "")  # cut short by a crash
+        self.picture(folder, 100, "Petalburg")
+        self.assertEqual(self.script.shown_since(folder, 0), ["Petalburg"])
+
+    def test_only_a_reply_that_carries_pictures_writes_them_down(self) -> None:
+        folder = self.run_folder()
+        tools, play = {}, self.play
+
+        def tool(**_):
+            return lambda function: tools.setdefault(function.__name__, function)
+
+        def no_game(name):
+            raise LookupError
+
+        def state(name: str) -> str:
+            return "a reply"
+
+        play.looking.state, play.game = state, no_game
+        server = types.SimpleNamespace(mcp=types.SimpleNamespace(tool=tool), ToolError=LookupError,
+                                       PILImage=mock.MagicMock(), Image=mock.MagicMock())
+        with mock.patch.dict(os.environ, PLAY_RUN="one"):
+            play.register(server)
+            for pictures in (False, True):
+                play.PICTURES = pictures
+                play.games["one"] = types.SimpleNamespace(e=types.SimpleNamespace(folder=folder), status={"playtime": 7, "badges": 3},
+                                                          fresh=[("Petalburg", folder / "album/0001.png")])
+                tools["state"]()
+                self.assertEqual((folder / "shown.csv").exists(), pictures)
+        self.assertEqual((folder / "shown.csv").read_text().splitlines()[1:], ["7,3,Petalburg,0001.png"])
 
 
 if __name__ == "__main__":

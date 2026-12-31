@@ -174,7 +174,7 @@ def check_numbers() -> None:
 
 def check_interview() -> None:
     """The interviewer (agents/players/interview.py) is told of the fights the running session played and no others, and
-    asks a general question when there are none (TLS-078): the facts it writes, with no player and no model."""
+    is not to ask about a fight when there is none (TLS-078): the facts it writes, with no player and no model."""
     import interview
     kept = interview.RUNS, interview.status
     with tempfile.TemporaryDirectory() as made:
@@ -195,11 +195,12 @@ def check_interview() -> None:
 
         session(2, "0:00")
         told = session(10, "1:00")  # the newest by its number
-        assert "BRAWLY_1" in told and "ROXANNE_1" not in told and "general question" not in told, told
+        assert "BRAWLY_1" in told and "ROXANNE_1" not in told and "no boss fight to ask about" not in told, told
         told = session(11, "2:00")
-        assert "boss fight:" not in told and "ask a general question" in told, told
+        assert "boss fight:" not in told and "no boss fight to ask about" in told, told
+        assert "\ntopic " in told and "\ntopic fight:" not in told, told
     interview.RUNS, interview.status = kept
-    print("ok: the interviewer asks only about the running session's fights, else a general question")
+    print("ok: the interviewer asks only about the running session's fights, else about another topic")
 
 
 def continued(run: str, save: Path) -> tuple:
