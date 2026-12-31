@@ -1,0 +1,608 @@
+#!/usr/bin/env python3
+"""Variety study: counts the families of each type a run can catch or is given, and lists candidates.
+
+Standard library only. Reads the repository's files; imports nothing from it; writes only beside itself.
+Species data come from the C preprocessor (arm-none-eabi-cpp, output to memory), as
+app/dev_scripts/monotype_exchange.py reads them. The "catch" count follows showcase/showcase_data.py.
+
+    python3 count_families.py            writes count.txt and candidates.txt
+"""
+import collections
+import glob
+import json
+import os
+import re
+import subprocess
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = "/home/user/pokeemerald-expansion"
+APP = REPO + "/app"
+TYPES = ["NORMAL", "FIGHTING", "FLYING", "POISON", "GROUND", "ROCK", "BUG", "GHOST", "STEEL", "FIRE", "WATER",
+         "GRASS", "ELECTRIC", "PSYCHIC", "ICE", "DRAGON", "DARK", "FAIRY"]
+REGIONS = ("ALOLA", "GALAR", "HISUI", "PALDEA")
+SKIP = re.compile(r"_(MEGA|GMAX|TOTEM|ETERNAMAX|STARTER|EGG|PRIMAL|ASH|BATTLE_BOND|ZEN|BUSTED|NOICE|HANGRY|BLADE|SUNNY|RAINY"
+                  r"|SNOWY|SUNSHINE|ROAMING|SPIKY_EARED|ANTIQUE|ARTISAN|HERO|SCHOOL|GULPING|GORGING|BLOODMOON|ETERNAL)\b|_MEGA_|^PIKACHU_"
+                  r"|^(SPEWPA|VIVILLON)_")
+SPECIAL = ("isRestrictedLegendary", "isSubLegendary", "isMythical", "isUltraBeast", "isParadox")
+POSTGAME_MAPS = {"MAP_SAFARI_ZONE_NORTHEAST", "MAP_SAFARI_ZONE_SOUTHEAST"}
+
+
+def read(path):
+    with open(path) as handle:
+        return handle.read()
+
+
+def cpp(source):
+    return subprocess.run(["arm-none-eabi-cpp", "-iquote", "include", "-Wno-trigraphs", "-DMODERN=1", "-DTESTING=0",
+                           "-DEMERALD", "-std=gnu17", "-P", source], cwd=APP, check=True, capture_output=True, text=True).stdout
+
+
+def ternaries(text):
+    """Evaluates "A >= B ? x : y" with numbers on both sides, as the preprocessor leaves them."""
+    pattern = re.compile(r"\(?\b(\d+) (>=|<=|==|>|<|!=) (\d+)\)? \? (\w+) : (\w+)")
+    ops = {">=": lambda a, b: a >= b, "<=": lambda a, b: a <= b, "==": lambda a, b: a == b,
+           ">": lambda a, b: a > b, "<": lambda a, b: a < b, "!=": lambda a, b: a != b}
+    for _ in range(3):
+        text = pattern.sub(lambda m: m.group(4) if ops[m.group(2)](int(m.group(1)), int(m.group(3))) else m.group(5), text)
+    return text
+
+
+# ---------------------------------------------------------------- species
+def read_species():
+    text = cpp("src/pokemon.c")
+    learn = {}
+    for name, body in re.findall(r"LevelUpMove (\w+)\[\] = \{(.*?)\};", text, re.S):
+        learn[name] = [(m, int(l)) for l, m in re.findall(r"\.move = [^,]*?(MOVE_\w+), \.level = (\d+)", body)
+                       ] if False else [(m, int(l)) for m, l in re.findall(r"\{ ?\.move = (MOVE_\w+), \.level = (\d+)", body)]
+    others = {}
+    for name, body in re.findall(r"(?:u16|enum Move) (\w+(?:Teachable|EggMove)Learnset)\[\] = \{(.*?)\};", text, re.S):
+        others[name] = re.findall(r"MOVE_\w+", body)
+    parts = re.split(r"\n    \[SPECIES_(\w+)\] =\s*\{", text)
+    dex = {}
+    for name, body in zip(parts[1::2], parts[2::2]):
+        body = ternaries(body)
+        types = re.search(r"\.types = \{(.*?)\},", body)
+        if not types or name in dex:
+            continue
+        bst = 0
+        for stat in ("HP", "Attack", "Defense", "Speed", "SpAttack", "SpDefense"):
+            value = re.search(r"\.base%s = ([^,}\n]+)" % stat, body)
+            bst += int(re.findall(r"\d+", value.group(1))[-1]) if value else 0
+        sets = {key: (re.search(r"\.%s = (\w+)" % key, body) or [None, None])[1]
+                for key in ("levelUpLearnset", "teachableLearnset", "eggMoveLearnset")}
+        kinds = []
+        for kind in re.findall(r"TYPE_(\w+)", types.group(1)):
+            if kind not in kinds:
+                kinds.append(kind)
+        dex[name] = {
+            "types": kinds, "bst": bst,
+            "nat": re.search(r"\.natDexNum = (\w+)", body).group(1),
+            "special": any(re.search(r"\.%s = (1|TRUE)" % flag, body) for flag in SPECIAL),
+            "evo": [(m, p.strip(), t) for m, p, t in re.findall(r"\{ ?(EVO_\w+), ([^,]+), SPECIES_(\w+)", body) if m != "EVO_NONE"],
+            "locked": {t for t, c in re.findall(r"SPECIES_(\w+), [^{}]*\{ \{IF_REGION, (REGION_\w+)\}", body) if c != "REGION_HOENN"},
+            "level": learn.get(sets["levelUpLearnset"], []),
+            "teach": others.get(sets["teachableLearnset"], []),
+            "egg": others.get(sets["eggMoveLearnset"], [])}
+    return dex
+
+
+def read_moves():
+    text = ternaries(cpp("src/move.c"))
+    parts = re.split(r"\n    \[(MOVE_\w+)\] =\s*\{", text)
+    moves = {}
+    for name, body in zip(parts[1::2], parts[2::2]):
+        kind = re.search(r"\.type = TYPE_(\w+)", body)
+        power = re.search(r"\.power = (\d+)", body)
+        status = "DAMAGE_CATEGORY_STATUS" in body.split("\n    },")[0]
+        if kind:
+            moves.setdefault(name, (kind.group(1), int(power.group(1)) if power else 0, status))
+    return moves
+
+
+DEX = read_species()
+MOVES = read_moves()
+ALIAS = dict(re.findall(r"SPECIES_(\w+)\s*=\s*SPECIES_(\w+)", read(APP + "/include/constants/species.h")))
+
+
+def real(name):
+    while name not in DEX:
+        name = ALIAS[name]
+    return name
+
+
+BEFORE = {}
+for _name, _mon in DEX.items():
+    for _method, _param, _target in _mon["evo"]:
+        BEFORE.setdefault(real(_target), _name)
+
+
+def family(name):
+    """showcase_data.py's rule: the line's first species; a regional form a common one evolves into starts its own."""
+    seen = set()
+    while name in BEFORE and name not in seen and not (any(f in name for f in REGIONS) and not any(f in BEFORE[name] for f in REGIONS)):
+        seen.add(name)
+        name = BEFORE[name]
+    return name
+
+
+def key(name):
+    """A family, with cosmetic forms (seasons, colours, sizes) counted once."""
+    root = family(real(name))
+    region = next((r for r in REGIONS if r in root), "")
+    if root == "BASCULIN_WHITE_STRIPED":
+        region = "WHITE"
+    return (DEX[root]["nat"], region, tuple(sorted(DEX[root]["types"])))
+
+
+def evolves_into(a, b, seen=None):
+    if a == b:
+        return True
+    seen = seen or set()
+    seen.add(a)
+    return any(evolves_into(real(t), b, seen) for _, _, t in DEX[a]["evo"] if real(t) not in seen)
+
+
+def shares(a, b):
+    return evolves_into(a, b) or evolves_into(b, a)
+
+
+MEMBERS = collections.defaultdict(list)  # family key -> species
+for _name in DEX:
+    if not SKIP.search(_name):
+        MEMBERS[key(_name)].append(_name)
+
+
+# ---------------------------------------------------------------- the hack's tables
+def rows(source, name):
+    body = re.search(r"%s\[.*?=\n\{\n(.*?)\n\};" % name, source, re.S).group(1)
+    parts = re.split(r"\n    \[TYPE_(\w+)\]\s*=", "\n" + body)
+    return {parts[i]: parts[i + 1] for i in range(1, len(parts), 2)}
+
+
+def species_in(text):
+    return [real(n) for n in re.findall(r"SPECIES_(\w+)", text) if n != "NONE"]
+
+
+DATA = APP + "/src/monotype/data/"
+source = "".join(read(DATA + f) for f in ("starters.h", "wild_lists.h", "legendary_spots.h"))
+starters = {t: species_in(v) for t, v in rows(source, "gMonotypeStarters").items()}
+early = {t: species_in(v) for t, v in rows(source, "gMonotypeEarlyWildMons").items()}
+segments = {t: [species_in(line) for line in re.findall(r"\n        \{(.*)\},", v)] for t, v in rows(source, "gMonotypeSegmentMons").items()}
+water_only = {real(n) for n in re.findall(r"WATER\(SPECIES_(\w+)\)", source)}
+rares = {t: species_in(v) for t, v in rows(source, "gMonotypeRareMons").items()}
+spots = {t: species_in(v) for t, v in rows(source, "sSpotLegendaries").items()}
+egg = {t: real(s) for t, s in re.findall(r"\[TYPE_(\w+)\]\s*=\s*SPECIES_(\w+)", re.search(r"gMonotypeEggMons\[.*?\n\};", source, re.S).group(0))}
+legend = {t: real(s) for t, s in re.findall(r"\[TYPE_(\w+)\]\s*=\s*SPECIES_(\w+)", re.search(r"gMonotypeLegendaries\[.*?\n\};", source, re.S).group(0))}
+trials_src = read(APP + "/src/monotype/trials.c")
+guardians = {t: [real(a), real(b), real(c)] for t, a, b, c in re.findall(
+    r"\[TYPE_(\w+)\]\s*= TRIALS\(\w+, (\w+), \w+, \w+, (\w+), \w+, \w+, (\w+)\)", trials_src)}
+places = [(m, int(s), int(l), int(w)) for m, s, l, w in re.findall(r"\{(MAP_\w+), (\d+), (\d+), (\d+)\}", read(DATA + "places.h"))]
+STRETCH_PLACES = [(int(a), int(b)) for a, b in re.findall(r"\{(\d+), (\d+)\}", re.search(r"sStretchPlaces\[.*?= \{(.*?)\};", read(DATA + "places.h")).group(1))]
+exchange = collections.defaultdict(list)
+current = None
+for line in read(DATA + "exchange.h").splitlines():
+    found = re.match(r"    // (\w+)$", line)
+    if found:
+        current = found.group(1)
+        continue
+    found = re.match(r"    \{SPECIES_(\w+), (\d)", line)
+    if found and current:
+        exchange[current].append(real(found.group(1)))
+
+# Hoenn's own wild tables, and its gifts and set battles
+hoenn = {json.load(open(p))["id"] for p in glob.glob(APP + "/data/maps/*/map.json") if json.load(open(p)).get("region") == "REGION_HOENN"}
+wild_maps = collections.defaultdict(set)  # species -> maps
+for area in json.load(open(APP + "/src/data/wild_encounters.json"))["wild_encounter_groups"][0]["encounters"]:
+    if area["map"] not in hoenn or area["map"].startswith(("MAP_ALTERING", "MAP_ARTISAN")):
+        continue
+    for field in ("land_mons", "rock_smash_mons", "water_mons", "fishing_mons"):
+        for mon in area.get(field, {}).get("mons", []):
+            wild_maps[real(mon["species"][8:])].add(area["map"])
+# givemon, giveegg and setwildbattle in Hoenn's scripts that a run reaches before the credits (checked by hand)
+HOENN_GIFTS = [real(n) for n in ("WYNAUT", "CASTFORM_NORMAL", "LILEEP", "ANORITH", "VOLTORB", "ELECTRODE", "KECLEON")]
+
+
+def has(species, kind):
+    return kind in DEX[species]["types"]
+
+
+SOURCES = ["starters", "early", "stretch", "rares", "hoenn", "gifts", "egg", "guardians", "legendaries"]
+by_type = {}
+for t in TYPES:
+    lists = {"starters": starters[t], "early": early[t], "stretch": [s for row in segments[t] for s in row], "rares": rares.get(t, []),
+             "hoenn": [s for s in wild_maps if has(s, t)], "gifts": [s for s in HOENN_GIFTS if has(s, t)], "egg": [egg[t]],
+             "guardians": guardians[t], "legendaries": [legend[t]] + spots[t]}
+    seen, per = set(), {}
+    for name in SOURCES:
+        new = []
+        for s in lists[name]:
+            if key(s) not in seen:
+                seen.add(key(s))
+                new.append(s)
+        per[name] = new
+    catch = {key(s) for n in ("starters", "early", "stretch", "rares", "hoenn") for s in lists[n]}
+    by_type[t] = {"per": per, "catch": catch, "all": seen,
+                  "postgame": [s for s in per["hoenn"] if not any(key(x) == key(s) and not wild_maps[x] <= POSTGAME_MAPS for x in wild_maps if has(x, t))]}
+
+CAUGHT_ANY = set().union(*(v["all"] for v in by_type.values()))
+CAUGHT_SPECIES_ANY = set()
+for t in TYPES:
+    for n in SOURCES:
+        CAUGHT_SPECIES_ANY |= set(by_type[t]["per"][n])
+given_of = {t: starters[t] + [egg[t]] + guardians[t] + [legend[t]] + spots[t] for t in TYPES}
+
+
+# ---------------------------------------------------------------- places, as GetPlacePicks
+def segment_picks(table, t, segment, water):
+    if segment == 0:
+        return [] if water else early[t]
+    return [s for s in table[t][segment - 1] if (s in water_only) == water] if segment - 1 < len(table[t]) else []
+
+
+def place_picks(table, t, stretch, at, water, npl):
+    everything = segment_picks(table, t, stretch, water)
+    count = len(everything)
+    share = 0
+    if count:
+        share = (count + npl - 1) // npl
+        share = min(share, count) if count <= 2 else max(share, 2)
+        share = max(share, min(count, 1))
+    start = at * share
+    if share and count % share == 0:
+        start += at * share // count
+    now = [everything[(start + i) % count] for i in range(share)]
+    before_count = sum(len(segment_picks(table, t, seg, water)) for seg in range(stretch))
+    alone = not water and len(everything) == 1
+    back = min(before_count, 1 if water else 3)
+    if alone and back == before_count and back > 1:
+        back -= 1
+    return len(now), back
+
+
+def fullest(table, t, stretch, n_places=None):
+    """Most species of the type the hack puts on one map of this stretch, land (picks + earlier + rares) or water."""
+    best = 0
+    listed = [(l, w) for _, s, l, w in places if s == stretch]
+    if n_places:
+        listed = [(i, i) for i in range(n_places[0])]
+    for land, water in listed:
+        npl = n_places or (STRETCH_PLACES[stretch] if stretch < len(STRETCH_PLACES) else (3, 1))
+        now, back = place_picks(table, t, stretch, land, False, max(npl[0], 1))
+        rare = min(2 + len(rares.get(t, [])), 3) if stretch >= 5 else 0
+        best = max(best, now + back + rare)
+    return best
+
+
+# ---------------------------------------------------------------- reports
+def stage_of(k, t):
+    """The first species of the family that has the type."""
+    found = [s for s in MEMBERS[k] if has(s, t)]
+    for s in found:
+        if not (s in BEFORE and BEFORE[s] in found):
+            return s
+    return found[0] if found else None
+
+
+def finals(species, seen=None):
+    seen = seen or {species}
+    nexts = [real(t) for _, _, t in DEX[species]["evo"] if real(t) not in seen]
+    if not nexts:
+        return [species]
+    out = []
+    for n in nexts:
+        seen.add(n)
+        out += finals(n, seen)
+    return out
+
+
+def evo_text(species):
+    out = []
+    for method, param, target in DEX[species]["evo"]:
+        out.append(f"{param if method == 'EVO_LEVEL' and param != '0' else method[4:].lower()}>{real(target)}")
+    return ",".join(out)
+
+
+def pretty(s):
+    return s.replace("_", " ").title()
+
+
+def describe(k, t):
+    s = stage_of(k, t)
+    line = [s]
+    for x in line:
+        line += [real(tg) for _, _, tg in DEX[x]["evo"] if real(tg) not in line]
+    ends = sorted({DEX[f]["bst"] for f in finals(s)})
+    flags = []
+    if any(e < 450 for e in ends):
+        flags.append("FINAL<450")
+    if s in exchange.get(t, []) or any(x in exchange.get(t, []) for x in line):
+        flags.append("exchange")
+    if any(shares(s, g) for g in given_of[t]):
+        flags.append("GIVEN-FAMILY")
+    chain = " ; ".join(f"{pretty(x)}[{DEX[x]['bst']}]" + (f"({evo_text(x)})" if DEX[x]["evo"] else "") for x in line)
+    return f"{s:28} {'/'.join(DEX[s]['types']):18} finals {ends} {' '.join(flags)} | {chain}"
+
+
+# ---------------------------------------------------------------- the proposed additions (the analyst's picks)
+# (type, species, why, slot). slot: "wild" = in Hoenn's own tables already, no list slot; 0 = early list;
+# 1-7 = that stretch of gMonotypeSegmentMons (the stretch it has for another type); 8-13 = a new stretch.
+PICKS = [
+    ("ICE", "WAILMER", "polar-sea whale", "wild"), ("ICE", "ABSOL", "omen from snowy peaks", "wild"),
+    ("ICE", "FINNEON", "cold deep-water fish (weak link)", 8),
+    ("DRAGON", "EKANS", "serpent", "wild"), ("DRAGON", "SILICOBRA", "sand serpent", "wild"),
+    ("DRAGON", "DONDOZO", "sea-serpent bulk, Tatsugiri's partner", 6),
+    ("STEEL", "SLIGGOO_HISUI", "already Steel, no retype", 6), ("STEEL", "CLAUNCHER", "a launcher claw", 4),
+    ("STEEL", "FALINKS", "armoured ranks", 2), ("STEEL", "PHANPY", "plated hide", "wild"),
+    ("STEEL", "VOLTORB", "a metal shell", "wild"),
+    ("FIRE", "KOFFING", "burning gas", "wild"), ("FIRE", "DUSKULL", "will-o'-wisp", "wild"),
+    ("GHOST", "GOTHITA", "gothic watcher", "wild"), ("GHOST", "DROWZEE", "night visitor", "wild"),
+    ("GHOST", "MUNNA", "dream mist", 2), ("GHOST", "KECLEON", "unseen lurker", "wild"),
+    ("ELECTRIC", "KLINK", "gears as a dynamo", "wild"), ("ELECTRIC", "WOOLOO", "static fleece, as Mareep", 0),
+    ("ELECTRIC", "ELGYEM", "signals from elsewhere", "wild"), ("POISON", "TANGELA", "spore vines", "wild"), ("POISON", "SHELMET", "Accelgor's toxins", "wild"),
+    ("POISON", "GOOMY", "slime", "wild"),
+    ("FAIRY", "CHERUBI", "blossom", 9), ("FAIRY", "GOSSIFLEUR", "cotton flower", 12),
+    ("FAIRY", "ALOMOMOLA", "healer of the sea", 11), ("FAIRY", "PETILIL", "flower maiden", 2),
+    ("FAIRY", "HAPPINY", "kindness, pink", 7), ("FAIRY", "SKITTY", "pink charm", "wild"),
+    ("FAIRY", "MINCCINO", "dainty charm", "wild"), ("FAIRY", "BOUNSWEET", "queen of fruit", 1),
+    ("FIGHTING", "TAUROS_PALDEA_AQUA", "Paldean form, no retype", 11), ("FIGHTING", "FLAMIGO", "already Fighting, no retype", 14), ("FIGHTING", "SNEASEL_HISUI", "already Fighting, no retype", 14),
+    ("FIGHTING", "ZANGOOSE", "claw duellist", "wild"),
+    ("FIGHTING", "CUBCHOO", "Beartic's strength", 0),
+    ("FIGHTING", "PANPOUR", "brawling monkey", 9), ("FIGHTING", "PANSAGE", "brawling monkey", 12),
+    ("GROUND", "CUFANT", "digging elephant", "wild"), ("GROUND", "ORTHWORM", "earthworm", "wild"),
+    ("GROUND", "ROGGENROLA", "clod of earth and ore", "wild"), ("GROUND", "KLAWF", "cliff dweller", "wild"),
+    ("GROUND", "BOUFFALANT", "charging bull", 6),
+    ("ROCK", "TORKOAL", "coal shell", "wild"), ("ROCK", "CORSOLA_GALAR", "dead coral", "wild"),
+    ("ROCK", "BERGMITE", "boulder of ice and stone", 2),
+    ("BUG", "FOMANTIS", "a mantis", "wild"), ("BUG", "CARNIVINE", "insect-eating plant", 4),
+    ("DARK", "BASCULIN_RED_STRIPED", "piranha", 8), ("DARK", "ARROKUDA", "ambush hunter", 2),
+    ("DARK", "GLAMEOW", "alley cat", 2), ("DARK", "PATRAT", "night lookout", 9), ("DARK", "YUNGOOS", "vicious hunter", 10),
+    ("PSYCHIC", "KOMALA", "lives in a dream", 5),
+]
+# A second move where the line's own lists hold fewer than two damaging moves of the type: plausible, NOT in the lists.
+NEW_MOVES = {("DRAGON", "EKANS"): ["Dragon Tail"], ("STEEL", "CLAUNCHER"): ["Metal Claw"], ("STEEL", "VOLTORB"): ["Flash Cannon"],
+             ("FIRE", "DUSKULL"): ["Flame Wheel"], ("GHOST", "GOTHITA"): ["Hex"], ("GHOST", "MUNNA"): ["Hex"],
+             ("ELECTRIC", "WOOLOO"): ["Spark"], ("FAIRY", "GOSSIFLEUR"): ["Fairy Wind", "Dazzling Gleam"],
+             ("FAIRY", "PETILIL"): ["Dazzling Gleam"], ("PSYCHIC", "KOMALA"): ["Psychic"]}
+
+
+def line_of(species):
+    """The species and what it can evolve into in Hoenn."""
+    line = [species]
+    for x in line:
+        line += [real(tg) for _, _, tg in DEX[x]["evo"] if tg not in DEX[x]["locked"] and real(tg) not in line]
+    return line
+
+
+def two_moves(species, t):
+    """Two damaging moves of the type from the line's own lists: by level first (L), then TM/tutor (T), egg (E)."""
+    line = line_of(species)
+    found = []
+    for tag, field in (("L", "level"), ("T", "teach"), ("E", "egg")):
+        moves = []
+        for x in reversed(line):
+            for m in DEX[x][field]:
+                m = m[0] if isinstance(m, tuple) else m
+                kind = MOVES.get(m)
+                if kind and kind[0] == t and not kind[2] and m not in [f[0] for f in found] and m not in moves \
+                        and m not in ("MOVE_TERA_BLAST", "MOVE_HIDDEN_POWER") and not m.startswith("MOVE_MAX_"):
+                    moves.append(m)
+        moves.sort(key=lambda m: abs(MOVES[m][1] - 80))
+        found += [(m, tag) for m in moves]
+        if len(found) >= 2:
+            break
+    return [f"{pretty(m[5:])} ({tag})" for m, tag in found[:2]]
+
+
+def proposals():
+    boss_name = re.compile(r"ROXANNE|BRAWLY|WATTSON|FLANNERY|NORMAN|WINONA|TATE|JUAN|SIDNEY|PHOEBE|GLACIA|DRAKE|WALLACE|MAXIE|ARCHIE|WALLY|MATT|SHELLY|TABITHA")
+    blocks = re.split(r"\n=== (TRAINER_\w+) ===", "\n" + read(APP + "/src/data/trainers.party"))
+    table = {t: [list(row) for row in segments[t]] + [[] for _ in range(6)] for t in TYPES}
+    for t in TYPES:  # today's row 8 (Victory Road) moves behind the six new stretches
+        table[t] = segments[t][:7] + [[] for _ in range(6)] + [segments[t][7]]
+    early_new = {t: list(early[t]) for t in TYPES}
+    out, used, problems = ["", "C. The proposed additions, checked"], {}, []
+    for t, name, why, slot in PICKS:
+        s = real(name)
+        k = key(s)
+        line = line_of(s)
+        if k in by_type[t]["all"]:
+            problems.append(f"{t} {s}: already caught or given")
+        if any(shares(x, g) for x in line for g in given_of[t]):
+            problems.append(f"{t} {s}: a given family")
+        retype = not has(s, t)
+        if retype and any(len(DEX[x]["types"]) != 1 for x in line):
+            problems.append(f"{t} {s}: line has two types: {[(x, DEX[x]['types']) for x in line]}")
+        if k in used:
+            problems.append(f"{t} {s}: family used twice")
+        used[k] = t
+        moves = (two_moves(s, t) + [f"{m} (new)" for m in NEW_MOVES.get((t, name), [])])[:2]
+        if len(moves) < 2:
+            problems.append(f"{t} {s}: moves {moves}")
+        ends = sorted({DEX[f]["bst"] for f in finals(s)})
+        maps = sorted({m[4:] for x in line for m in wild_maps.get(x, [])})
+        if slot == "wild" and not maps:
+            problems.append(f"{t} {s}: no Hoenn table")
+        if slot == 0:
+            early_new[t].append(s)
+        elif slot != "wild":
+            table[t][slot - 1].append(s)
+        bosses = sorted({blocks[i][8:] for i in range(1, len(blocks), 2) if boss_name.search(blocks[i])
+                         and any(re.search(r"^%s(-\w+)?( \(| @|$)" % re.escape(pretty(x)), blocks[i + 1], re.M) for x in line)})
+        mega = any(m.startswith(x + "_MEGA") for x in line for m in DEX)
+        tier = "no-retype" if not retype else "retype-uncaught" if k not in CAUGHT_ANY else "retype-caught-elsewhere"
+        if slot == "wild":
+            known = {m: st for m, st, _, _ in places}
+            first = sorted({known[m] for x in line for m in wild_maps.get(x, []) if m in known})
+            why += f" | first met on today's stretch {first[0]}" if first else " | only on maps without a stretch row (Rusturf Tunnel)"
+        out.append(f"  {t:8} {s:22} {tier:23} slot={slot!s:4} finals={ends} moves: {', '.join(moves)} | {why}"
+                   + (f" | in Hoenn's tables: {', '.join(maps[:3])}{' ...' if len(maps) > 3 else ''}" if maps else " | no Hoenn table")
+                   + (" | MEGA must keep it" if mega else "") + (f" | BOSS teams: {len(bosses)} ({', '.join(bosses[:3])})" if bosses else ""))
+    out.append("")
+    out.append("After the additions: catch now>after, catch-or-given now>after, slots added, stretch picks over 13 stretches")
+    for t in TYPES:
+        add = [p for p in PICKS if p[0] == t]
+        new_kinds = [len(table[t][i]) for i in range(7, 13)]
+        picks = sum(len(r) for r in table[t][:13])
+        out.append(f"  {t:9} catch {len(by_type[t]['catch'])}>{len(by_type[t]['catch']) + len(add)}  given {len(by_type[t]['all'])}>{len(by_type[t]['all']) + len(add)}  "
+                   f"retypes {sum(1 for p in add if not has(real(p[1]), t))}  slots {sum(1 for p in add if p[3] != 'wild')}  in S1-S13 {picks} ({picks / 13:.1f} each)  S8-S13 {new_kinds}")
+    worst, over = 0, []
+    saved_early = dict(early)
+    early.update(early_new)
+    for t in TYPES:
+        if len(early[t]) > 4:
+            problems.append(f"{t} early list over 4")
+        for stretch in range(1, 15):
+            count = len(table[t][stretch - 1])
+            if count > 6:
+                problems.append(f"{t} S{stretch}: {count} kinds")
+            if stretch <= 7:
+                f = fullest(table, t, stretch)
+            else:  # new stretches: as many places as keep two new kinds on each
+                land = [x for x in table[t][stretch - 1] if x not in water_only]
+                f = fullest_new(table, t, stretch, max(1, (len(land) + 1) // 2) if stretch < 14 else STRETCH_PLACES[8][0])
+            worst = max(worst, f)
+            if f > 8:
+                over.append(f"{t} S{stretch}={f}")
+    early.clear()
+    early.update(saved_early)
+    out.append(f"Most type species on one map after the additions: {worst} (today 8). Over 8: {over}")
+    out.append(f"Problems: {problems}")
+    tiers = collections.Counter("no-retype" if has(real(n), t) else "retype-uncaught" if key(real(n)) not in CAUGHT_ANY
+                                else "retype-caught-elsewhere" for t, n, _, _ in PICKS)
+    out.append(f"Additions by kind: {dict(tiers)}; total {len(PICKS)}")
+    return out
+
+
+def fullest_new(table, t, stretch, npl):
+    """A new stretch with npl places: share of its own land picks, three earlier picks, the rares."""
+    count = len([x for x in table[t][stretch - 1] if x not in water_only])
+    share = min(count, max((count + npl - 1) // npl, 2)) if count else 0
+    return share + 3 + min(2 + len(rares.get(t, [])), 3)
+
+
+def main():
+    out = []
+    out.append("COUNT 1. Families by type and source (each family at its first source)")
+    out.append("type      start early strch rares hoenn | CATCH | gifts egg guard legend | TOTAL | exch  postgame-only")
+    for t in TYPES:
+        p = by_type[t]["per"]
+        out.append(f"{t:9} " + " ".join(f"{len(p[n]):5}" for n in SOURCES[:5]) + f" | {len(by_type[t]['catch']):5} | "
+                   + " ".join(f"{len(p[n]):5}" for n in SOURCES[5:]) + f" | {len(by_type[t]['all']):5} | {len({key(s) for s in exchange[t]}):4} "
+                   + f" {len(by_type[t]['postgame'])}: {', '.join(by_type[t]['postgame'])}")
+    catches = [len(by_type[t]["catch"]) for t in TYPES]
+    out.append(f"mean catch {sum(catches) / 18:.2f}, least {min(catches)}, most {max(catches)}")
+    for limit in (40, 45):
+        for field in ("catch", "all"):
+            under = [f"{t} {len(by_type[t][field])}" for t in TYPES if len(by_type[t][field]) < limit]
+            out.append(f"under {limit} ({'catch' if field == 'catch' else 'catch or given'}): {len(under)}: {', '.join(under)}")
+    out.append("")
+    out.append("COUNT 2. Each stretch: kinds in the list / most type species on one map (picks + earlier + rares)")
+    out.append("type      " + " ".join(f"S{i:<5}" for i in range(9)))
+    worst = collections.Counter()
+    for t in TYPES:
+        cells = []
+        for s in range(9):
+            n = len(early[t]) if s == 0 else len(segments[t][s - 1])
+            f = fullest(segments, t, s)
+            worst[s] = max(worst[s], f)
+            cells.append(f"{n}/{f:<4}")
+        out.append(f"{t:9} " + " ".join(cells))
+    out.append("most on any map by stretch: " + " ".join(f"S{i}={worst[i]}" for i in range(9)))
+    out.append("map places per stretch (land, water): " + " ".join(f"S{i}={STRETCH_PLACES[i]}" for i in range(9)))
+    out.append("")
+    out.append("COUNT 3. Families by type, by source")
+    for t in TYPES:
+        out.append(f"-- {t}")
+        for n in SOURCES:
+            if by_type[t]["per"][n]:
+                out.append(f"   {n}: {', '.join(by_type[t]['per'][n])}")
+    open(HERE + "/count.txt", "w").write("\n".join(out) + "\n")
+
+    out = []
+    out.append("CANDIDATES. [BST]; (how it evolves>into what). 'exchange' = already on that type's exchange list.")
+    out.append("")
+    out.append("A. Regional-form lines no type can catch or is given")
+    regional = {}
+    for k in MEMBERS:
+        forms = [s for s in MEMBERS[k] if any(s.endswith("_" + r) or ("_" + r + "_") in s for r in REGIONS)]
+        if not forms:
+            continue
+        for s in forms:
+            if not SKIP.search(s):
+                regional.setdefault((k, s), None)
+    uncaught_forms, caught_forms = [], []
+    done = set()
+    for (k, s) in regional:
+        if k in done:
+            continue
+        done.add(k)
+        forms = [x for x in MEMBERS[k] if any(("_" + r) in x for r in REGIONS)]
+        first = forms[0]
+        kinds = sorted({ty for x in forms for ty in DEX[x]["types"]})
+        catchers = [t for t in TYPES if k in by_type[t]["all"]]
+        entry = (first, forms, kinds, catchers, any(DEX[x]["special"] for x in forms))
+        (caught_forms if catchers else uncaught_forms).append(entry)
+    out.append(f"  regional lines in the build: {len(done)}; uncaught by every type: {len(uncaught_forms)}; caught by at least one: {len(caught_forms)}")
+    for first, forms, kinds, _, special in uncaught_forms:
+        out.append(f"  UNCAUGHT {first:26} {'/'.join(kinds):24} {'LEGENDARY/special' if special else ''} finals {[DEX[f]['bst'] for f in finals(first)]} exch={[t for t in TYPES if first in exchange[t]]}")
+    out.append("  Caught by some type, but not by every type it has (the type that misses it):")
+    for first, forms, kinds, catchers, special in caught_forms:
+        missing = [t for t in kinds if t not in catchers]
+        out.append(f"  caught   {first:26} {'/'.join(kinds):24} by {','.join(catchers)}; missing for {','.join(missing) or '-'}{' special' if special else ''}")
+    out.append("")
+    out.append("B. Families with the type that a run of that type cannot catch or get today (no retype)")
+    left_out = collections.defaultdict(set)
+    summary = []
+    for t in TYPES:
+        nobody, others, given = [], [], []
+        for k, members in MEMBERS.items():
+            if not any(has(s, t) for s in members) or k in by_type[t]["all"]:
+                continue
+            s = stage_of(k, t)
+            if any(DEX[x]["special"] for x in members):
+                left_out[t].add(s)
+            elif any(shares(s, g) for g in given_of[t]):
+                given.append(k)
+            elif k in CAUGHT_ANY:
+                others.append(k)
+            else:
+                nobody.append(k)
+        summary.append(f"{t:9} catch {len(by_type[t]['catch']):3}  nobody-catches {len(nobody):3}  only-other-types {len(others):3}  given-family(skip) {len(given):2}  special(left out) {len(left_out[t]):3}")
+        out.append(f"-- {t}: nobody catches ({len(nobody)})")
+        out += ["   N " + describe(k, t) for k in sorted(nobody, key=lambda k: stage_of(k, t))]
+        out.append(f"   another type catches ({len(others)})")
+        out += ["   O " + describe(k, t) for k in sorted(others, key=lambda k: stage_of(k, t))]
+    everyone = [k for k, m in MEMBERS.items() if k not in CAUGHT_ANY and not any(DEX[x]["special"] for x in m)]
+    out.insert(1, f"Families nobody catches or is given (no legendary/mythical/UB/Paradox): {len(everyone)}")
+    out.append("")
+    out.append("B summary")
+    out += summary
+    specials = sorted(set().union(*left_out.values()))
+    out.append(f"Left out as legendary, mythical, Ultra Beast or Paradox ({len(specials)} species or forms): {', '.join(specials)}")
+    out += proposals()
+    given_any = {key(x) for t in TYPES for x in starters[t] + [egg[t]] + guardians[t] + [legend[t]] + spots[t]}
+    pool = []
+    for k, members in MEMBERS.items():
+        if any(DEX[x]["special"] for x in members) or k in given_any:
+            continue
+        kinds = {tuple(DEX[x]["types"]) for x in members}
+        root = sorted(members, key=lambda x: (x in BEFORE, DEX[x]["bst"]))[0]
+        if len(kinds) == 1 and len(next(iter(kinds))) == 1 and min(DEX[f]["bst"] for f in finals(root)) >= 450:
+            pool.append((next(iter(kinds))[0], root))
+    out.append("")
+    out.append(f"D. Lines with one type, final BST 450 or more, given to no type (they could take a second type): {len(pool)}")
+    for t in TYPES:
+        names = sorted(n for kind, n in pool if kind == t)
+        if names:
+            out.append(f"  {t:9} {len(names):2}: {', '.join(names)}")
+    strict = {t: sum(1 for p in PICKS if p[0] == t and (has(real(p[1]), t) or key(real(p[1])) not in CAUGHT_ANY)) for t in TYPES}
+    out.append("E. Only the additions with no retype or of a species nobody catches: type catch>after (with given>after)")
+    out.append("  " + "; ".join(f"{t} {len(by_type[t]['catch'])}>{len(by_type[t]['catch']) + strict[t]} ({len(by_type[t]['all'])}>{len(by_type[t]['all']) + strict[t]})" for t in TYPES))
+    out.append("F. Short of 45 today, to 45 and to 40: catch " + str(sum(max(0, 45 - len(by_type[t]["catch"])) for t in TYPES))
+               + " and " + str(sum(max(0, 40 - len(by_type[t]["catch"])) for t in TYPES)) + "; catch or given "
+               + str(sum(max(0, 45 - len(by_type[t]["all"])) for t in TYPES)) + " and " + str(sum(max(0, 40 - len(by_type[t]["all"])) for t in TYPES)))
+    open(HERE + "/candidates.txt", "w").write("\n".join(out) + "\n")
+
+
+if __name__ == "__main__":
+    main()
