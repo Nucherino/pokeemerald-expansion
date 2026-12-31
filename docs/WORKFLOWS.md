@@ -455,6 +455,10 @@ after a balance change, and the documents that a story change touches.
 - The mentor's advice before a Gym: `python3 app/dev_scripts/monotype_gym_advice.py`, after a change to the wild tables,
   the shops' TMs, moves, learnsets or a Leader's team (`--markdown` prints the table with prices). Then run
   `monotype_mentor_text.py`: it stops if Oldale's box about Roxanne names something else than the table.
+- Before a scene is rewritten: `python3 agents/teams/base_lines.py MAP [MAP …] --base DIR` lists every text of its maps as
+  Emerald's or the hack's, and `--words WORD …` the match calls and shared scripts that hold one of the words. `DIR` is
+  the base project at the release the hack is frozen on; it stays out of the repository. It only reads (`--help`).
+  The voices and the box: [the voices page](../agents/teams/text-voices.md).
 
 ## The look
 

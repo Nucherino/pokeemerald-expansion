@@ -2,6 +2,11 @@
 
 **Goal.** Every line fits its box, reads well, and says what is true at that point of the story, for all 18 types.
 
+**Before you write a line or a scene** read [the voices page](text-voices.md): how each person talks today, what a box
+holds, what a line costs in versions. A change to a voice changes that page in the same commit. Before a scene is
+rewritten, [`base_lines.py`](base_lines.py) lists Emerald's own lines still around it (`docs/WORKFLOWS.md`, "Dialogue and
+scenes").
+
 **Read, cheapest first**
 1. `tests/play/results/story/`: the story check writes one sheet of text boxes per type there (not in git: run it first). Name the sheets and what to look for (overflow, a word alone on a line, a wrong name or type): the orchestrator starts an `inspector` and hands you its list.
 2. `docs/STORY.md`: what each scene should say, in play order.
