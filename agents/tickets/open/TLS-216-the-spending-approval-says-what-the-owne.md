@@ -3,7 +3,7 @@ id: TLS-216
 team: tools
 owner_team: engineering
 title: The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 19:
 evidence: the ledger of the audit, section 4, rows O66, O82, O83 and O85 (the owner's words of Dec 30, 20:00 to 20:15 UTC); `agents/config/resources.yaml`, `spending.covers`: one list of kinds, one number of machines (5) and one last moment (2026-12-31T19:00:00Z) for everything; `agents/orchestrator/job_auth.py`, `covers_fault()` and `spending_fault()`: a covered kind is covered until that one moment, and a moment is required; `agents/orchestrator/scheduler.py`, `held()`: a job for a pool slot is held when as many slots are in use as `spending.covers.machines`, whatever the job's kind
 depends_on: TLS-131
 paths: agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/config/resources.yaml, agents/orchestrator/reference.py, docs/ops/reference/approvals.md, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_reference.py, tests/tools_check.py, docs/WORKFLOWS.md, docs/ops/how-to/14-escalate-owner-gated-work.md
-assignee: -
+assignee: senior-coder-7
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_reference test_run_job test_sim_jobs; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -82,3 +82,5 @@ It changes how the owner's spending approval is written and read: the owner's ye
 - 2026-12-31, orchestrator: For this ticket's builder and writer, from DOC-035's review (Dec 31): the generated page docs/ops/reference/approvals.md (its opening lines, written by reference.py) and docs/ops/how-to/14-escalate-owner-gated-work.md still send the reader to the audit's ledger, section 4, for the list of what stays closed without the owner's yes; the standing list is now in docs/WORKFLOWS.md, 'Jobs and locks' (DOC-035). Point there while changing these files; the ledger stays the place of the owner's words.
 - 2026-12-31, orchestrator: For this ticket's builder (from the build and review of TLS-157, Dec 31): a setting of an authorized play job changed in agents/orchestrator/authorized_jobs.json after the owner's yes is noticed by no script at run time: job_auth.py's SOURCES does not list that file, `scheduler.py authorize` writes no digest into the entry, and the queue's digest of a `JOB=ID` line holds the id, not the settings. What notices it today is the push gate's guard `approvals` on the way to `dev`. Do NOT build a digest for the list in this ticket (a ticket of its own is proposed for it, for the owner's yes); where this ticket's texts describe what the play line checks, they say no more than the scripts do.
 - 2026-12-31, orchestrator: For this ticket's builder, from QA of TLS-131 and TLS-234 (Dec 31, at 3674d175): (1) scheduler.py, `yes_fault` (the sentence that ends 'withdraw it and add the job again with the owner's yes for it') and the TICKET line of `plan()`: the sentence cannot be followed as written: after a failed simulator job or an ended yes, `add` refuses the same id ('the queue already has a job'), and a new id is refused for the same key or the same work unless the plan names a new folder and `repeat_on_purpose`; docs/WORKFLOWS.md says the latter. Make the two lines say what works today (a new entry with a new id, its own result folder, `repeat_on_purpose` and the owner's new yes); the planner's part is a ticket of its own. (2) agents/orchestrator/tests/test_scheduler.py, the helper `lost_slot()` and `CommandLine.test_the_real_queue_and_the_replay_write_nothing`: since TLS-131 the test replays a temporary copy of tests/lost-slot.json to which a helper adds `until`; since TLS-234 the stored file holds `until` itself, but the helper stayed, so no test sees the stored replay break (QA took every `until` out of a scratch copy: both replay tests still passed while `scheduler.py replay` on that file refused). Let the test run the stored file as it is stored again.
+- 2026-12-31, the orchestrator: assignee set to 'senior-coder-7' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. its dependency TLS-131 is complete; TLS-157 and DOC-035 are in review; built by a senior coder (size hard) in a worktree of its own
