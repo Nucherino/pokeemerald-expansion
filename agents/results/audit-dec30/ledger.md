@@ -3211,7 +3211,7 @@ Times are UTC, Dec 30.
 - Dec 31, 04:21. The picture of the rounds drawn anew from the owner's answers (the cycle of six steps, an idea
   round and a play test from the inside, what each team reads from a play test) and shown to the owner in the
   chat; it enters the repository with a ticket of its own once the two scripts it shows are merged. The exact new
-  lines of `CLAUDE.md` (O88, O69, and a pointer to the order of rounds) shown to the owner in the chat at 04:23, before they are committed (O11).
+  lines of `CLAUDE.md` (O88, O69, and a pointer to the order of rounds) written at 04:23 and shown to the owner in the chat at 04:34, before they are committed (O11).
 - Dec 31, 04:23. Count [VERIFIED by the cost script]: 492.15M once, 507.86M with the one-hour cache at 2; with
   the probe and the machines (about 3.9M) about 511.8M [ESTIMATED], about 69% of the week by the owner's four
   readings. Since the count of 02:47: about 32M in 96 minutes. By role so far: coder 80.15M, qa-release 80.14M,

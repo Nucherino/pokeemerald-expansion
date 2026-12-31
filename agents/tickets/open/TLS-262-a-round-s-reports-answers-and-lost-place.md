@@ -3,7 +3,7 @@ id: TLS-262
 team: tools
 owner_team: engineering
 title: A round's reports, answers and lost places sorted by team, and what no game met
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -101,3 +101,6 @@ is skipped and says why.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: implementing to testing. Merged as one commit (28d525da343e528806ff6f9babcb8539197edf43: the three commits of branch t/TLS-262, both files as at its tip 0c6734be) after the reviewer's accept at the second look; the generated page of commands follows in 8a2b12067a16aea2aa51259a83e0a50d822d2111.
 - 2026-12-31, orchestrator: On the merged state (8a2b1206), run by the orchestrator in the main checkout: `cd agents/orchestrator/tests && python3 -m unittest test_team_digest test_digest`: Ran 23 tests, OK (skipped=1: the pairing with the interviewer's table, which waits for TLS-261's merge; the orchestrator runs it again then and records it here). `python3 agents/orchestrator/check_config.py`: five lines, each ending in 0 faults; the second counts 208 scripts. `python3 tests/evidence_check.py`: 0 changed or missing. `python3 tests/docs_check.py`: 91 documents checked, 0 missing paths, 0 stale commands. `python3 agents/orchestrator/reference.py --check` said 1 page differs right after the merge: the generated page of commands lacked the new script. Written anew by `reference.py` and committed (8a2b1206; the page's path is added to this ticket); the check then: 6 reference pages checked, 0 differ. The builder's worktree had not run that check: the page is generated from the scripts' own first lines. `python3 agents/orchestrator/team_digest.py r4` (it only reads): 126 games; 959 interview answers, 2186 reports, 206 hints, 1799 stops; lines and files not read: 0; `git status --short` showed nothing new after it. Not run here: the whole test folder of the orchestrator (once for the batch, before QA), the build, anything that plays the game.
+- 2026-12-31, code-reviewer: verdict accept for commit 8a2b12067a16aea2aa51259a83e0a50d822d2111: Looked at 8a2b1206: it only adds team_digest.py's section to the generated commands page, the section matches the script's usage line and two options, the script and its test are unchanged since 0c6734be, and `reference.py --check` reports 0 differing pages; verdict accept.
+- 2026-12-31, orchestrator: The line above is the reviewer's own: a code-reviewer the orchestrator started for the one commit that came after the accept (the generated page), because the ticket tool counts a verdict only for the commit it names once a ticket's paths were set after it. It ran six read-only commands in the main checkout and changed nothing; 43,415 tokens by the tool's count.
+- 2026-12-31, orchestrator: testing to review.
