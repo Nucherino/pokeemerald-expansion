@@ -625,13 +625,14 @@ efficiency"):
 
 ## 9. Blocked, and what unblocks it
 
-What waits for the owner's decision, each point with three options, is in `owner-questions-2.md` beside this
-file: the whole list as it stands. (`owner-questions.md`, written at 10:17 UTC, stays as the second landing put
-it on `dev`: the log, 12:56.) The rows below are what is blocked for another reason, or was.
+What waits for the owner's decision at the audit's end, each point with three options, is in
+`owner-questions-4.md` beside this file (sections 2 and 3). The three earlier pages (`owner-questions.md`,
+`owner-questions-2.md`, `owner-questions-3.md`) stay as the landings put them on `dev`. The rows below are what
+is blocked for another reason, or was.
 
 | What | Why | What unblocks it |
 |---|---|---|
-| The hook line in the setup script kept with the cloud environment (the last step of TLS-116; the ticket is complete for the repository) | a change of the stored environment is the owner's, asked in the product's own approval prompt; the orchestrator keeps that request for the end of the session, with the other decisions, so that the work does not wait on it | the owner's approval there; until then `docs/WORKFLOWS.md`, "Set up a machine", says that the stored script and the repository's copy differ by this line, and a new cloud machine comes up without the hook (a run of the checks there says so in its last line) |
+| (none now) The hook line in the setup script kept with the cloud environment (the last step of TLS-116) was blocked until Dec 30, about 19:53 UTC | a change of the stored environment is the owner's, asked in the product's own approval prompt | done: the owner approved the change there (O58a); a new cloud machine comes up with the hook (`docs/WORKFLOWS.md`, "Set up a machine") |
 | (none now) The settings change (TLS-115) was blocked from 07:09 to 07:22 UTC | the session's own safety check had refused a coder's edit of `.claude/settings.json`, and the coder had shown that the rule agreed in O4 may let a second form of the command through: a decision of the owner's | done: the owner chose that both rules go and none is added (O21); built and merged (`071a1835`), and QA found it ready at 08:05 |
 | (none now) Branch protection (O3) was blocked from 03:20 to 03:49 UTC | the session's GitHub access may not write branch rules | done: the owner set the ruleset by hand (O20); read back at 03:52 UTC (P3) |
 
@@ -3300,3 +3301,47 @@ Times are UTC, Dec 30.
   DOC-024 and DOC-040; DOC-018's two sets, one agent each; DOC-037; DOC-039 and DOC-041), and beside them two
   code-reviewers that look at what later merges did to the files of six earlier tickets. The approved change of
   `CLAUDE.md` (DOC-036) is committed only after QA's word on the tickets its lines lean on (O48).
+- Dec 31, 05:21. The cost count [VERIFIED by the cost script; NOT telemetry]: agents once 332.82M (788 agents),
+  orchestrator 179.88M (+16.48M for the one-hour cache at 2): 512.70M once, 529.17M with the cache at 2, about
+  533.1M with the probe and the machines (about 3.9M by their own figures) [ESTIMATED]. By role: QA 88.15M, coder
+  80.68M, reviewer 77.92M, doc-keeper 71.90M, senior coder 7.20M, analyst 4.42M, lead 2.18M. By family: sonnet
+  314.98M, fable 182.10M, haiku 8.41M, opus 7.20M.
+- Dec 31, 05:23 to 05:36. Records while QA ran: the tests of the fourteen tickets closed at 03:34 (`ab6a2e99`);
+  two new pages, `owner-questions-4.md` (what is open with the owner at the end) and `player-round-request.md`
+  (the request for a first small play test; it asks for nothing by itself) (`eef37441`, `0cde24c0`): new files,
+  because the evidence check holds still the pages that `dev` has (`owner-questions-3.md`, `phase7.md`,
+  `levers.md`); the four check records of `3c1c507b` that passed, which were in the landing checkout only
+  (`43dbd87a`).
+- Dec 31, 05:37. QA O ended (21.6 minutes; nine agents, 2.00M tokens and 735 tool calls by the workflow's own
+  count). Eleven of twelve tickets READY: TLS-257, TLS-258, TLS-261, TLS-158, TLS-262, TLS-230, DOC-024, DOC-040,
+  DOC-018 (both sets, one QA agent each; the learner's set without a finding), DOC-037, DOC-041; the two
+  reviewers' looks at what later merges did: accept for all six tickets. DOC-039 (the next session's prompt) NOT
+  READY: two must-fix points (a pointer to a play-test request in a page that holds none; the draft's bar on
+  bypassing the ticket tool's team mapping was missing) and seven should-fix. On the ready tickets: nine
+  should-fix points (TLS-258 two, TLS-262 two, DOC-040 one, the engineer's set three, DOC-037 one) and notes.
+  Eight guard sentences, none loosened (kept for the landing).
+- Dec 31, 05:44. DOC-039 corrected by the orchestrator (`1f760ae2`): all nine points and three of the notes. A
+  reviewer that wrote none of it, and QA, read it with the audit's last documents.
+- Dec 31, 05:48. Recorded in the tickets (`2ee1dfbe`): each agent's own line, and the orchestrator's line on
+  every finding. Ten tickets closed on QA's word. The tool refused to close DOC-041: a later commit (DOC-039's)
+  added one line to `docs/README.md`, which is under DOC-041's paths, and no reviewer had looked at it at QA's
+  commit. Follow-ups: DOC-046 (the sentences QA found untrue or unclear in the guides: built now), TLS-271 (a
+  proposal round's review form and the web rule: approved, before the first real round), DOC-047 (four labels of
+  the picture: proposed). TLS-270 approved with QA's six points; notes passed on to TLS-269 and TLS-268.
+- Dec 31, 05:49. `CLAUDE.md` committed as the owner approved it on Dec 30 and on Dec 31 (`fc10efef`, DOC-036):
+  every ticket a line leans on is closed, so no line is left out (O48). A reviewer compares the commit with the
+  two diffs as they were shown.
+- Dec 31, 05:52. DOC-046: one writer (doc-keeper-230, the seat for architectural documents) corrected the fifteen
+  places (`ce27135c` in its worktree; 145,278 tokens by the tool's count), named four more places of the same
+  kind, and was sent back for them. The handoff rewritten (`08ad4d39`): one block in place of the three written
+  while the audit ran, its lists of tickets written by a script from the tickets.
+- Dec 31, 05:53. Three slips of the orchestrator, for the list (O78). (1) DOC-041 was left out of the reviewers'
+  looks although a later commit had changed a file under its paths: caught by the ticket tool. (2) Three claims
+  in the briefs for QA O were not exact: that the diff over the protected paths was empty (three role files and
+  one guide of the simulator had changed, by tickets of the same batch), 3 skipped tests (a checkout without a
+  build skips 4), and the summary of the role files: all caught by QA. (3) The figure of 7.4M of this count for
+  one percent of the week (this log, at the third mark) was the whole count divided by the reading, which takes
+  the owner's use before this session for the session's; QA found it in the prompt. By the steps between the
+  owner's readings one percent is 7.3M to 11.3M (section 8). The marks given by it (60% at 450M, 65% at 02:47,
+  72% at 05:21) were at or past the cautious end: by the range the count of 05:21 stands at 62% to 71% of the
+  week [ESTIMATED]. The plan's line (90%: about 670M at the cautious end) is unchanged.

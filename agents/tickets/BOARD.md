@@ -9,21 +9,26 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-039](open/DOC-039-the-prompt-for-the-next-session-on-the-o.md) | docs | documentation | The prompt for the next session, on the owner's own draft | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [DOC-041](open/DOC-041-the-picture-of-the-rounds-shows-the-cycl.md) | docs | documentation | The picture of the rounds shows the cycle, an idea round and what each team reads from a play test | normal | 1 | small |  | orchestrator | code-reviewer |
 
-## Implementing (1)
+## Testing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [DOC-036](open/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 | orchestrator |  |
+
+## Implementing (2)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [DOC-046](open/DOC-046-the-sentences-qa-s-last-pass-found-untru.md) | docs | documentation | The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages | high | 1 | normal |  | doc-keeper-230 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
-## Approved (34)
+## Approved (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [DOC-046](open/DOC-046-the-sentences-qa-s-last-pass-found-untru.md) | docs | documentation | The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages | high | 1 | normal |  |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** 2026-12-30 |  |  |
 | [TLS-269](open/TLS-269-the-interviewer-offers-a-topic-only-from.md) | tools | player-experience | The interviewer offers a topic only from what a running session showed, and its tests read the brief as built | high | 1 | small |  |  |  |
 | [TLS-271](open/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  |  |  |
-| [DOC-036](open/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  |  |  |
 | [TLS-130](open/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** 2026-12-30 |  |  |

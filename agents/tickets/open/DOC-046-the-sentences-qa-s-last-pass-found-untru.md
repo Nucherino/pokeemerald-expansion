@@ -3,7 +3,7 @@ id: DOC-046
 team: docs
 owner_team: documentation
 title: The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: what QA's last pass left (sente
 evidence: QA of the audit's last batch at 7f5a8d94 on Dec 31 (seven QA agents and two reviewers; their findings are in the Logs of TLS-257, TLS-258, DOC-018, DOC-024, DOC-037 and DOC-040, and in full in the orchestrator's brief for this ticket)
 depends_on: -
 paths: docs/ops/reference/frozen-surfaces.md, docs/ops/how-to/15-verify-a-frozen-surface.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/reference/approvals.md, docs/ops/diagrams/3-who-may-start-what.md, docs/ops/reference/lock-states.md, docs/ops/how-to/04-assign-a-builder.md, docs/WORKFLOWS.md, docs/README.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/learn/explanation/2-how-a-change-earns-trust.md, agents/work/README.md, agents/teams/README.md, agents/orchestrator/WORKER.md, agents/orchestrator/workflows/README.md
-assignee: -
+assignee: doc-keeper-230
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -55,3 +55,5 @@ these documents changes; no script changes.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bj.md.
 - 2026-12-31, orchestrator: proposed to approved. Documents only, no rule changes (the owner, O27): approved by the orchestrator; built now by one writer, read by a reviewer and QA with the audit's last documents.
+- 2026-12-31, orchestrator: assignee set to 'doc-keeper-230' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.

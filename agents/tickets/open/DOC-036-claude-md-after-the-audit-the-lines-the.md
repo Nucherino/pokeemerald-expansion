@@ -3,7 +3,7 @@ id: DOC-036
 team: docs
 owner_team: engineering
 title: CLAUDE.md after the audit: the lines the owner approved on Dec 30
-status: approved
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 19:
 evidence: the ledger of the audit, section 4, rows O11 (CLAUDE.md is changed at the start and at the end, each change shown first), O36, O48 (the owner, Dec 30 19:43 UTC: approved as shown; a line whose ticket is not closed by the end is left out and named in the handoff) and O69 (one more line, a pointer to the standing list of what stays closed)
 depends_on: -
 paths: CLAUDE.md
-assignee: -
+assignee: orchestrator
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -54,3 +54,6 @@ It changes the project's first instructions: the owner's yes, given on the diff.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: approve as shown. I commit it at the end, as shown. A line whose ticket is not closed by then (the simulation rule, the three-agents rule, the folder rule) is left out and named in the handoff. [The option the owner chose on the diff shown to them on Dec 30; answered at 19:43 UTC.] Best for us: commands document. It goes into docs/WORKFLOWS.md beside the spending approval, and CLAUDE.md gets one more line that points to it (added to the change you approved today). [The option the owner chose at 20:01 UTC.]"
 - 2026-12-30, orchestrator: proposed to approved. the owner's words of Dec 30 are recorded on it
 - 2026-12-31, orchestrator: For the change of CLAUDE.md at the audit's end (the owner's O69: one more line that points to the standing list), from DOC-035's writers and reviewer (Dec 31): 'Who decides' says tool fixes and documents are built without asking, while a change of .claude/settings.json or of what authorizes a play job is on the list of what stays closed (docs/WORKFLOWS.md, 'Jobs and locks'). The pointing line says that the list holds whatever else this file says.
+- 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, orchestrator: implementing to testing.
