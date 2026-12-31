@@ -3020,3 +3020,85 @@ Times are UTC, Dec 30.
   commands document's chain after TLS-218 is TLS-214's one sentence, then DOC-037, then DOC-024; no further tool
   ticket is started on that chain in this audit unless the last QA batch is already running (the owner asked for
   the time left: the landing comes first).
+- Dec 31, 02:23. TLS-219 (the owner's O65, "fix it now"; coder-213 built it, a reviewer that built none of it
+  accepted it at 83276463 without a fix round; two agents, 184,084 tokens by the workflow's own count, 02:18:20
+  to 02:22:47): merged as ONE commit 97f9043d. Four files: ONE file of the frozen calibration folder,
+  `agents/sim/calibration/MACHINE.md` (the old brief of the simulator's first cloud pass: its step 4 asks a
+  machine for no message, and one line at its head says the queue's brief replaced it), on the owner's dated yes
+  for that one file; the check script `tests/evidence_check.py` (its list of what may differ gains exactly this
+  file); two tests of the tools' check that hold the list and show that every other file of that folder is still
+  held to its bytes; one row of the tests guide. On the merged state [VERIFIED by execution, the orchestrator,
+  main checkout, 02:23:51 to 02:25:05]: `python3 tests/tools_check.py Evidence`: Ran 51 tests, OK (skipped=3);
+  `python3 tests/tools_check.py`: Ran 186 tests in 61.871s, OK (skipped=3), exit 0; the evidence check: 0 changed
+  or missing; under agents/sim, app, agents/saved_runs, agents/mcp, agents/results and .claude the commit changes
+  that ONE file. In review at 02:25. The reviewer's notes are kept for the next proposals (the kind "differs"
+  also lets such a file be deleted or replaced by a link).
+- Dec 31, 02:28. DOC-018, the two sets of documents (docs/learn/ for a first-year student, docs/ops/ for an
+  engineer new to the repository), was written in three lanes side by side, each in a worktree of its own (27
+  agents, 3,839,208 tokens by the workflow's own count, 01:58:34 to 02:23:49): fifteen writers one after another
+  inside their lanes, six reviewers that wrote none of it (every one said `fix`: 17 findings, one of them
+  must-fix, a stale sentence on who approves the cloud environment's setup script), three writers that put the
+  findings right, three second looks that accepted (lane A at 9a95bb79, B at e916b09e, C at db872599). The three
+  lanes were put on one branch over TLS-218's code (33 files, each the blob its lane's second look accepted
+  [VERIFIED by a script that compares them]); the notes that went to no fixer, and the sentences that TLS-218's
+  merge made untrue on two students' pages and one engineer's picture, became nineteen last corrections (six
+  agents, 679,105 tokens, 02:35:36 to 02:47:07): three writers, one reviewer of the whole combined branch (`fix`:
+  two should-fix, no must-fix), a fourth writer, a second look that accepted at 0690f0d7; that reviewer's
+  verdicts are the ticket's. Merged as ONE commit 86b5edbb at 02:50 (34 files, each as accepted). On the merged
+  state [VERIFIED by execution, the orchestrator, 02:50:42 to 02:51:04]: `python3 tests/docs_check.py`: 85
+  documents checked, 0 missing paths, 0 stale commands; `reference.py --check`: 6 reference pages checked, 0
+  differ; the audit's check of the two sets: docs/learn 12 pages and docs/ops 33 pages, each reached from its
+  set's start page, 0 links to missing files, 0 links into the other set, 0 lines that name the other set; all
+  eight pictures draw. In review at 02:51; QA reads both sets against the brief's ten quality gates in the next
+  batch. My slip, caught by two writers and on no page: the first notes named `agents/orchestrator/worktree.sh`
+  for the script `agents/teams/worktree.sh`.
+- Dec 31, 02:31. TLS-230 built and accepted (coder-215; two agents, 209,512 tokens, 02:18:20 to 02:27:23;
+  accepted at 6e4a4acd without a fix round): the settings check also faults a file with the name of a module of
+  Python's standard library beside a script the build runs, in six folders of `app/` that a test holds against
+  the make files. It is NOT merged: its five document places are in the commands document and in two pages of the
+  sets, which other tickets hold until DOC-018 and DOC-037 are in review (the ticket tool lets no two tickets in
+  work share a path).
+- Dec 31, 02:36. TLS-218 (the owner's O52 and O67; coder-211, accepted at 1f3cbb3d without a fix round; two
+  agents, 223,869 tokens, 02:07:43 to 02:22:30; its documents by two writers, a reviewer that said `fix` with
+  three should-fix, a third writer and a second look that accepted at 88a2cc95: five agents, 469,430 tokens,
+  02:26:25 to 02:34:26): merged as ONE commit 65f5dea4. The push gate's guard over what may start paid work names
+  FOURTEEN files: the three files the players' starters load or start (`backup.py`, `keep.sh`, the players' tool
+  server) and the queue's own file are new, with a test that holds the list. From now on every push to `dev` or
+  `master` that changes `agents/orchestrator/queue.json` needs a second party's word for that guard; a word given
+  for the same commit and the same files counts again. On the merged state [VERIFIED by execution, the
+  orchestrator, 02:36:32 to 02:38:19]: `python3 -m unittest test_routing test_reference`: Ran 70 tests in
+  23.941s, OK; `python3 -m unittest test_pre_push`: Ran 73 tests in 67.970s, OK; the generated page of the gate's
+  checks: 0 differ. In review at 02:38. Because the ticket stands under a recorded yes its paths could not gain
+  the students' pages: those sentences were written under DOC-018 (above).
+- Dec 31, 02:43. TLS-214 (one of the six the owner confirmed with O74; coder-209, accepted at 9a749bc3; its one
+  sentence in the commands document by a writer and a reviewer that accepted at 360ab50d: two agents, 148,631
+  tokens, 02:38:52 to 02:42:48): merged as ONE commit 51d34df8. The script that writes the reference pages keeps
+  a fingerprint of the ticket tool's rule for what a document is and of each of the 13 names that rule reads, so
+  the page's sentence on which tickets close without QA's `ready` cannot go stale unseen. On the merged state
+  [VERIFIED by execution, the orchestrator, 02:43:40 to 02:45:21]: `python3 -m unittest test_reference
+  test_tickets`: Ran 132 tests in 40.961s, OK; `python3 tests/tools_check.py`: Ran 186 tests in 59.377s, OK
+  (skipped=3), exit 0. In review at 02:45.
+- Dec 31, 02:46. DOC-037 started in two lanes (its paths widened from the commands document to nine files, with
+  the reason in its Log): 35 numbered corrections of the commands document and of the guides beside it, each a
+  sentence that a reviewer, QA or a writer of another ticket found untrue, too wide or incomplete. No rule
+  changes. Five writers, a reviewer for each part, writers for the findings, a second look for each lane; then
+  the two lanes go on one branch and one reviewer's look at the whole is the ticket's verdict.
+- Dec 31, 02:53. The batch's one run of the whole orchestrator test folder before QA (O73) [VERIFIED by
+  execution, the orchestrator, a checkout of its own at 51d34df8, 02:43:40 to 02:52:21, beside five writers and
+  no emulator]: `python3 -m unittest discover -s agents/orchestrator/tests`: Ran 827 tests in 520.121s, OK, exit
+  0. QA of batch N started at 02:53:02 at the commit f59783a3 (which differs from 51d34df8 only by ticket files):
+  fourteen merged tickets in five groups, each QA agent in a checkout of its own (one of them with a finished
+  build, for the play checks in real emulators), and beside them two reviewers that look at what later merges did
+  to the files of nine earlier tickets (the ticket tool counts a reviewer's verdict only for the files as the
+  reviewer read them). Not in this batch: DOC-018, DOC-037 and TLS-230, which go to the last batch.
+- Dec 31, 02:47. The count [VERIFIED by the cost script, which adds the stored token counts of every agent's and
+  the orchestrator's messages once]: agents 298.59M weighted tokens (709 agents), the orchestrator 161.62M
+  (14.62M more with the one-hour cache counted at 2); together 460.21M, or 474.83M with the cache at 2; with the
+  probe and the check machines (about 3.9M by their own figures) about 478.7M [ESTIMATED]. That is about 80% of
+  the [UNVERIFIED] 600M figure and about 65% of the week by the owner's own four readings [ESTIMATED]. The pace
+  since the count of 01:36 was about 25M an hour (the 27 agents of DOC-018's lanes). What is left is estimated at
+  about 140M (QA of batch N, DOC-037, TLS-230's documents, the last QA batch, the checks of the synthesis and of
+  the last documents, the orchestrator's own turns), which would end the audit near 620M of this count: inside
+  the plan's line of 90% of the week (about 670M), with about 50M to spare [ESTIMATED]. If a later count shows
+  the week past 85% before the last landing, no agent is started that the landing, `master` and the report do not
+  need.
