@@ -1,5 +1,7 @@
 # Campaign direction A: the same Hoenn, at full weight
 
+<!-- The final text, stored as the writer handed it in on Dec 31, 2026 after the five answers; the first text is this file's earlier state in the repository's history. Its plan is stored as `campaign/final-plan-a.txt`; the writer's sketch and sample lines of the first text (`campaign/writer-sketch-a.png`, `campaign/writer-sample-a.md`) were not redone and are out of date in places. -->
+
 *Round `ideas-1`, seat player-experience.lead, Dec 31, 2026, after the five answers (`answer-maps.md` MAPS, `answer-balance.md` BAL, `answer-engineering.md` ENG, `answer-text.md` TEXT, `answer-look.md` LOOK). FACTS = `campaign-facts.md`. Nothing was built, played or simulated. Plan: `final-plan-a.txt`.*
 
 ## Premise and themes

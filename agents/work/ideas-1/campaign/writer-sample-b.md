@@ -1,4 +1,4 @@
-# Direction B: a few lines of sample dialogue
+# Direction B: a few lines of sample dialogue (brought in line with the final text)
 
 Drafts to show the tone, not final text. Each box is short enough for the game's text window. {T} is the player's type,
 {G} the guardian's name, {L} the type's legendary, as the game's own text scripts write them.
@@ -16,9 +16,9 @@ Drafts to show the tone, not final text. Each box is short enough for the game's
 > These people came off the boat with one bag each.
 > …I thought about it. Dad needs hands. So do they.
 
-**A woman from Sootopolis, housed in the Cove Lily Motel**
+**A woman from Sootopolis, in the Cove Lily Motel (with today's tiles the flood takes paths and gardens, no house)**
 
-> Our street is under the water now.
+> The path to our door is under the water now.
 > The ones in red and blue brought blankets.
 > Nobody else came. So don't ask me who is right.
 
@@ -35,7 +35,7 @@ Drafts to show the tone, not final text. Each box is short enough for the game's
 
 **Birch in the machine rooms (the frame's question, at its midpoint)**
 
-> They read my study. Every page of it.
+> I told my question to anyone who'd listen.
 > One type, pushed as far as it will go.
 > I asked what the type does for a TRAINER.
 > They took the TRAINER out.
@@ -58,11 +58,11 @@ Drafts to show the tone, not final text. Each box is short enough for the game's
 > It came anyway.
 > I don't think it came for us. I think it came for you.
 
-**Juan, opening the Gym**
+**Juan, after the Badge (in the final text he stays where Emerald has him)**
 
 > The water has gone down as far as it will.
-> Some doors here will not open again.
-> This one will. Come in, {T} TRAINER. HOENN owes you a BADGE.
+> The LEAGUE has shut its road. Its four are out mending.
+> Go to LILYCOVE, {T} TRAINER. HOENN is not done with you.
 
 **Birch in the Champion's room, before the credits**
 
