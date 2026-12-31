@@ -3,7 +3,7 @@ id: TLS-285
 team: tools
 owner_team: balance
 title: The level a party reaches can be worked out from the game's own files
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -50,3 +50,4 @@ longer campaign can be compared in one table.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: proposed to approved. approved by the orchestrator: a script that only reads (or a page), no rule, check or gate changes; within the owner's request of Dec 31, 12:12 UTC, for items that let the next session begin with the game
+- 2026-12-31, orchestrator: approved to implementing. built now

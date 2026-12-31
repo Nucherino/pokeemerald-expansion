@@ -14,6 +14,17 @@ git = lambda *a: subprocess.run(("git", "-C", str(ROOT)) + a, capture_output=Tru
 levels = lambda team: [int(m.rpartition(":")[2]) for m in (team or "").split() if m.rpartition(":")[2].isdigit()]
 mean = lambda values: f"{st.mean(values):.1f}" if values else "-"
 median = lambda values: f"{st.median(values):.0f}" if values else "-"
+# The words of agents/mcp/play/notes.py's REPORT_TEAMS, copied so that this script does not load the game's tools for them.
+# interview.py has its own copy of these lines; agents/orchestrator/tests/test_bug_lines.py holds the three alike.
+REPORT_TEAMS = ("balance", "story", "text", "maps", "sprites", "ui", "bugs")
+TEAM_ANSWER = re.compile(rf"\[(?:{'|'.join(REPORT_TEAMS)})\] ")
+
+
+def players_review(line: str) -> str:
+    """The text of a bugs.md line that is the player's own review, or "": another report, or an answer to a team's question,
+    which is filed as a review that begins with the team's word."""
+    said = line.partition("] (review) ")[2]
+    return "" if TEAM_ANSWER.match(said) else said
 
 
 def boss_name(opponent: str) -> str:
@@ -50,7 +61,7 @@ def scores(found: dict) -> list[str]:
     for name, (_, _, _, filed) in sorted(found.items()):
         for line in filed.splitlines():
             m = re.match(r"- \[[^,]+, (\d+) badges, .*?\] \(review\) \D{0,20}?(\d+)\s*/\s*10\b(.*)", line)
-            if m:
+            if m and players_review(line):
                 by_badge[int(m[1])].append(int(m[2]))
                 by_type[name.split("-")[0]].append(int(m[2]))
                 if int(m[2]) <= 5:

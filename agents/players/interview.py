@@ -83,6 +83,20 @@ def lines(path) -> list[str]:
         return []
 
 
+# The words of agents/mcp/play/notes.py's REPORT_TEAMS and bosses.py's lines that read by them, copied rather than imported:
+# this script starts a paid session and is guarded, and an import would add a file its guard does not name.
+# agents/orchestrator/tests/test_bug_lines.py holds the three alike.
+REPORT_TEAMS = ("balance", "story", "text", "maps", "sprites", "ui", "bugs")
+TEAM_ANSWER = re.compile(rf"\[(?:{'|'.join(REPORT_TEAMS)})\] ")
+
+
+def players_review(line: str) -> str:
+    """The text of a bugs.md line that is the player's own review, or "": another report, or an answer to a team's question,
+    which is filed as a review that begins with the team's word."""
+    said = line.partition("] (review) ")[2]
+    return "" if TEAM_ANSWER.match(said) else said
+
+
 def bosses(folder) -> list[dict]:
     """The boss fights so far (battles.csv), oldest first."""
     try:
@@ -173,9 +187,9 @@ def facts(name: str) -> tuple[str, dict] | None:
         told.append("no boss fight to ask about")
     for row in seen[-6:]:
         told.append(f"boss fight: {row.get('opponent')}, {row.get('outcome')}; their team {row.get('foe')}; the player's {row.get('party')}")
-    review = [line for line in lines(folder / "bugs.md") if "] (review) " in line]
+    review = [said for line in lines(folder / "bugs.md") if (said := players_review(line))]
     if review:
-        told.append("the player's last review: " + review[-1].split("] (review) ", 1)[1][:600])
+        told.append("the player's last review: " + review[-1][:600])
     for line in lines(folder / "interview.md")[-8:]:
         told.append("asked before: " + line.split("] ", 1)[-1][:500])
     pictures = [] if began is None else shown_since(folder, max(pictures_since, began - 1))

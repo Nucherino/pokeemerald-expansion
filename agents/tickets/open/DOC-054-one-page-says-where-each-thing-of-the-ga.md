@@ -3,7 +3,7 @@ id: DOC-054
 team: docs
 owner_team: documentation
 title: One page says where each thing of the game is, how it is changed and what limits it
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -47,3 +47,4 @@ already says is linked, not repeated.
 - 2026-12-31, orchestrator: assignee set to 'doc-keeper' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: proposed to approved. approved by the orchestrator: a script that only reads (or a page), no rule, check or gate changes; within the owner's request of Dec 31, 12:12 UTC, for items that let the next session begin with the game
+- 2026-12-31, orchestrator: approved to implementing. built now
