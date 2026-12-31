@@ -1,20 +1,21 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 11:32 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 11:38 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
 `docs/HANDOFF.md`, "Start here".
 
 **The outcome in one paragraph.** The work is done, landed and checked, and it is **not a clean success**: one of
-the brief's fifteen end checks does not hold. 149 tickets were built, each by one party, read by a second that
-did not build it and found ready by a third (one exception, accepted by the owner). The push gate's 19 checks all
-passed at the last landing's commit, and `dev` and `master` hold it. The two sets of documents, the registry of
-every team, the register of the fifteen unsafe paths and the request for a first small play test stand. Nothing
-paid ran without the owner's dated yes. What does not hold: after the owner's rule for follow-up tickets (O29)
-the orchestrator approved twelve that the rule says are asked first, and two of them are built and closed; and
-lines of `CLAUDE.md` that the owner had asked for were committed before the owner's answer to their exact words.
-So Phase 9 reads FAIL, and all three are the owner's to judge (section 10, points 68, 70 and 71).
+the brief's fifteen end checks does not hold. 151 tickets are closed; each but one was built by one party, read
+by a second that did not build it and found ready by a third (the one exception, TLS-118, was accepted by the
+owner). The push gate's 19 checks all passed at the last landing's commit, and `dev` and `master` hold it. The
+two sets of documents, the registry of every team, the register of the fifteen unsafe paths and the request for a
+first small play test stand. Nothing paid ran without the owner's dated yes. What does not hold: after the
+owner's rule for follow-up tickets (O29) the orchestrator approved twelve that the rule says are asked first, and
+two of them are built and closed; and lines of `CLAUDE.md` that the owner had asked for were committed before the
+owner's answer to their exact words. So Phase 9 reads FAIL, and both faults are the owner's to judge (section 10,
+points 68, 70 and 71).
 
 This page follows the eleven sections the audit's brief asked for. Each section gives the result and says where
 the full record is; it does not repeat that record. Labels as in the ledger: [V] read from the repository or a
@@ -26,7 +27,7 @@ command just run, [E] estimated, [U] not verified. Every path without a folder i
 | | When the audit began (Dec 30, 02:30 UTC) [V, `ledger.md`, section 1] | At its end |
 |---|---|---|
 | Branches | `dev` and `master`, both at `d5928b57` | `dev` at `4d251857` (11:24 UTC) and `master` at `4d251857` (11:25 UTC) [V, `git ls-remote origin` after the push]. The checked commit is `a5f4a654`; what follows it on both branches is its check records and the second parties' words. The second push adds this page and the last records to both |
-| Tickets | 274 (254 complete, 20 rejected), 0 faults | 496 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 222: 150 closed, 2 rejected, 32 approved and not built, 37 proposed, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them) |
+| Tickets | 274 (254 complete, 20 rejected), 0 faults | 496 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 222: 151 closed, 2 rejected, 32 approved and not built, 37 proposed |
 | Stored evidence | 4135 stored files and 251 closed tickets unchanged against `68370714b7` | 4135 stored files and 251 closed tickets against 68370714b7, 4465 stored files and 422 closed tickets against origin/dev 4d25185749, 1 later records: 0 changed or missing [V] |
 | Push hook | not installed on a new cloud machine | installed by the cloud environment's setup script on every new machine (TLS-116; the owner approved that change in the product's own prompt, O58a) |
 | GitHub's own checks | 79 runs, the last on Dec 25 | off, by the owner's decision (O70). Nothing ran on GitHub in this audit |
@@ -110,7 +111,7 @@ register as refreshed at the audit's end]:
 | How often a first build was not right | a first review said `fix` 61 times of 195 (31%); a second look 24 of 121; 91 of 150 tickets had a round of fixes | `levers-end.md`, sections 3 and 6 |
 | How often QA sent a reviewed change back | "not ready" on 11 of the 148 tickets that had a line of QA's at 09:17 UTC on Dec 31 | the same |
 | Review and QA at work | 195 first reviews, 121 second looks, 98 QA agents; reviewers and QA are 54% of the agents' tokens | `levers-end.md`, sections 6 and 7 |
-| Cost of a verified decision | one verified change for every 3.8M weighted tokens (151 changes); with the verified findings, at most 1.6M a decision (at least 210 findings) | `levers-end.md`, section 1 |
+| Cost of a verified decision | one verified change for every 3.9M weighted tokens; with the verified findings, at most 1.7M a decision (the 149 changes and at least 203 findings that stood when the tokens were counted, Dec 31, 09:17 UTC) | `levers-end.md`, section 1 |
 
 Not measured, and why [U]: the account's allowance and what is left of it (a session cannot read them); money
 (no bill was read); the teams Story and Maps (no round of theirs has run); the seats that got no task in this
@@ -123,7 +124,7 @@ builder, the reviewer, QA and the state, and `baseline/tests.md`, section 3, giv
 whom, when, what they cost and what they showed. The ticket's own file holds the problem, the files, the evidence,
 each agent's own lines and the commits.
 
-- **Closed: 150** [V]; 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272
+- **Closed: 151** [V]; 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272
   (the same change as the first half of TLS-250). Each was built by one agent, read by a reviewer that did not
   build it and found ready by a QA agent that did neither, each verdict for a named commit (but one: QA's line on
   TLS-164 names none). One exception, accepted by the owner (O81): TLS-118, the branch rules, which the owner
@@ -216,7 +217,7 @@ The brief's ten gates for the documents:
 | Outside this count | the seat probe and the cloud machines: about 3.9M by their own figures [E] |
 | What is left | not known [U]. From the owner's last reading (67% at 556.70M of this count with the one-hour cache at 2) and the steps between the readings, the count of Dec 31, 09:17 UTC stands at about 70% to 72% of the week [E] |
 | By phase | `levers-end.md`, section 7: by what the agents did [V], and by the brief's phases [E] |
-| Verified decisions for each million weighted tokens | changes alone 0.26; with the findings at least 0.63 [V] |
+| Verified decisions for each million weighted tokens | changes alone 0.26; with the findings at least 0.61 [V] |
 | The marks | 150M, 300M and 450M were each reported to the owner when passed. The owner lifted the first stop (O25), set the end at 90% of the estimate (O28), and on Dec 31 let the run go to the end of the week's allowance (O96) |
 | Money | none stated: no bill was read. The dollar figures in `agents/results/rounds.md` are earlier rounds' own records |
 
@@ -250,7 +251,7 @@ the owner had asked for were committed after they had been shown and before an a
 | Phase 8: the two sets of documents | PASS | section 7 | nothing |
 | Phase 9: the last integration | FAIL | the brief's fifteen end checks, one by one: `ledger.md`, section 11. One does not hold: "Verify no unauthorized owner-gated mutation occurred" (two closed follow-ups without the yes that O29 asks for; ten more approved so and not built; lines of `CLAUDE.md` committed before an answer) | the owner's answers to points 68, 70 and 71; the checks that only the second push can end are in the ledger |
 | Gate 1: the repository | PASS | section 1; `ledger.md`, section 3 | nothing |
-| Gate 2: the tickets | PASS | one tool; 496 tickets, 0 faults; the 274 earlier tickets hold what they held (the evidence check; TLS-102 gained the two lines of its review and QA) | nothing; DOC-008, the ticket of these records, closes after its reviewer and QA have read them |
+| Gate 2: the tickets | PASS | one tool; 496 tickets, 0 faults; the 274 earlier tickets hold what they held (the evidence check; TLS-102 gained the two lines of its review and QA) | nothing |
 | Gate 3: the safety audit | PASS | `risks.md` | nothing |
 | Gate 4: every team covered | PASS | `registry.md` | nothing |
 | Gate 5: how the changes were made | PASS | section 5; the postconditions of `ledger.md`, section 7 | one exception accepted by the owner (TLS-118, O81). Two closed changes went past the owner's rule for follow-up tickets; each has its ticket, builder, reviewer, QA and evidence, so they are counted against Phase 9, not here, and are put to the owner (section 10, point 71) |
@@ -290,7 +291,7 @@ becomes one sentence). One row a decision:
 | 62 | a lead for documents | the owner's table of seats | with A, one more seat; with B, none | the orchestrator reads that team's reports itself | "62 B" |
 | 63 | the rule for assets found online (TLS-268) | a proposal round's research; imports of art | a list of rights for every asset, checked by a script | the reviewer reads the list by hand | "63 A" |
 | 64 | (a note: it asks nothing now) the request for the first small play test | `player-round-request.md`: 18 games; one job on one machine first, measured, then the rest on a second yes | the request holds the words of each yes | no player feedback on the next changes | the request's own words, when the next session reaches that step |
-| 65 | (two notes: nothing is asked) three stray empty files outside the repository; the two branches on GitHub that the audit no longer needs | the cloud machine; GitHub | nothing to build | the files go with the machine. Still there. On Dec 31 at 11:25 UTC the orchestrator read both branches against `dev`: each of their seven files is on it, byte for byte. GitHub refused their deletion to this session (HTTP 403), and it was not tried another way. Nothing depends on them: the owner may delete them on GitHub's page of branches | none needed |
+| 65 | (two notes: nothing is asked) three stray empty files outside the repository; the two branches on GitHub that the audit no longer needs | the cloud machine; GitHub | nothing to build | the files go with the machine. The two branches are still there. On Dec 31 at 11:25 UTC the orchestrator read both branches against `dev`: each of their seven files is on it, byte for byte. GitHub refused their deletion to this session (HTTP 403), and it was not tried another way. Nothing depends on them: the owner may delete them on GitHub's page of branches | none needed |
 | 66 | the evidence check stops letting the audit's five pages change; a file that may differ must still be there; the one calibration file corrected on O65 is held to its corrected text (TLS-250) | `tests/evidence_check.py` | with A all three are built; with B the five lines go only after the first round that follows the audit; with C they stay | a later session could change the five pages, or that calibration file again, unseen | "66 A" |
 | 67 | one half sentence for `CLAUDE.md` | `CLAUDE.md` | the list of what stays closed wins over "tool fixes are built without asking" | a reader in a hurry could read the two lines against each other | "67 A" |
 | 68 | the lines of `CLAUDE.md` committed on Dec 31: shown to the owner at 04:33 UTC and committed at 05:49 without an answer in between; one of them, a pointer to the order of rounds, is not one of the three changes of O88 | `CLAUDE.md` | the lines stay as committed | the file holds one line the owner has not answered | "68 A" |
@@ -359,7 +360,7 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks ten opening questions of
 
 ## 11. The handoff
 
-- **Completed.** 150 tickets closed; the register of the fifteen paths; the registry of every team and
+- **Completed.** 151 tickets closed; the register of the fifteen paths; the registry of every team and
   subsystem; the two sets of documents; the request for a first small play test; five landings on `dev`, the
   fifth in two pushes (the second carries this page), and with the fifth the first landing on `master` since the
   audit began.

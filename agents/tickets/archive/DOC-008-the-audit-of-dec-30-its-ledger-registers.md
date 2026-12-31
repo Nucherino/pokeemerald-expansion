@@ -3,7 +3,7 @@ id: DOC-008
 team: docs
 owner_team: documentation
 title: The audit of Dec 30: its ledger, registers and reports
-status: implementing
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/ledger.md
 depends_on: -
 paths: agents/results/audit-dec30/ledger.md, agents/results/audit-dec30/plan.md, agents/results/audit-dec30/risks.md, agents/results/audit-dec30/registry.md, agents/results/audit-dec30/report.md, agents/results/audit-dec30/synthesis.md, agents/results/audit-dec30/levers-end.md, agents/results/audit-dec30/owner-questions-4.md, agents/results/audit-dec30/player-round-request.md, agents/results/audit-dec30/baseline/, agents/results/audit-dec30/audit/, docs/HANDOFF.md, agents/results/rounds.md, agents/results/handoff-dec27-30.md, agents/teams/balance.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 tests/evidence_check.py
 tokens: 0
 ---
@@ -36,6 +36,7 @@ A reviewer that did not write them finds the registers complete (15 of 15 paths,
 verified claim backed by a file or a command; QA runs the commands of a sample again and gets the same.
 
 ## Decided
+2026-12-31: complete. the audit's records are complete: read by reviewers and QA that wrote none of them, the last time accept and ready with no must-fix point
 
 
 ## Log
@@ -78,3 +79,10 @@ verified claim backed by a file or a command; QA runs the commands of a sample a
 - 2026-12-31, qa-release: verdict ready for commit 8a174b647ee86bf96b89bfeea853bd3815585047: QA at 8a174b64: ready. The 10:37 entry now names the first rehearsal's four must-fix points correctly; the 10:54 entry agrees with the reviewer's, QA's and second rehearsal's reports (token counts not checked). Note: report section 10 and owner-questions-4 do not hold quite the same decisions.
 - 2026-12-31, code-reviewer: verdict accept for commit 8a174b647ee86bf96b89bfeea853bd3815585047: Review of DOC-008's end pages at 8a174b64: accept; no must-fix. Should-fix: report omits point 75 among the holds, section 9 gives only part of why end check 12 fails, the 09:23 drawing predates the picture, and 76 B names no yes for its simulator run.
 - 2026-12-31, qa-release: verdict ready for commit 8a174b647ee86bf96b89bfeea853bd3815585047: QA of DOC-008's end pages at 8a174b64: ready; ticket counts and the trace table hold, six light checks pass, no must-fix; fix before dev freezes the pages: the picture's drawing time, check 12's reason (point 68), point 75 in Phase 3, '11 of 148' undated, the written-at time.
+- 2026-12-31, orchestrator: implementing to testing. the records are complete; the last readers have read them
+- 2026-12-31, code-reviewer: verdict accept for commit 518e24a5055053bedced9b02bc54a03e98d6da29: Last review of DOC-008's end pages at 518e24a5: accept; my four should-fix points are answered, the landing sentences agree with the records and refs, check 12's failure and reasons are plain; no must-fix, three notes.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. the reviewer accepted the records at this commit
+- 2026-12-31, qa-release: verdict ready for commit 518e24a5055053bedced9b02bc54a03e98d6da29: Last QA of DOC-008's end pages at 518e24a5: ready; no must-fix. Records, words, ticket counts and five checks hold. Should-fix before the second push: levers-end's check-record counts stop at 09:17, and the report's outcome says 149 tickets beside 150 closed.
+- 2026-12-31, orchestrator: The two lines above are the reviewer's and QA's own. Put right after them, in their words or by their numbers: the section on check records in levers-end.md says that it counts up to Dec 31, 09:17 UTC, before the records of the landing's second run; the report's first paragraph counts every closed ticket and names the one exception; 'both faults' in place of 'all three'; row 65 of the report's section 10 says which things are still there; the measure with the findings is rounded down, since it is a floor. Beside their points the orchestrator made the ledger's opening rule for its marks say what is done (a line without a mark has its section's); a second party reads that change before the push. With this ticket closed a script sets the pages' counts one higher, as both readers were told.
+- 2026-12-31, orchestrator: review to complete. the audit's records are complete: read by reviewers and QA that wrote none of them, the last time accept and ready with no must-fix point

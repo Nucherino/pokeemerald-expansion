@@ -1,9 +1,9 @@
 # What the audit found across the teams, and what it recommends (audit of Dec 30 and 31, phase 6)
 
-Written on Dec 31, 11:32 UTC, after every row of the registry had reached its end state (`registry.md` beside
+Written on Dec 31, 11:38 UTC, after every row of the registry had reached its end state (`registry.md` beside
 this file, section 5). It reads across the teams: what one team's audit could not see. It rests on the audits of
 the four leads and of the engineering team (`audit/leads.json`, `audit/groups.json`, `audit/engineering.json`),
-on what building 150 tickets showed (`baseline/tests.md`), and on the session's own record (`ledger.md`).
+on what building 151 tickets showed (`baseline/tests.md`), and on the session's own record (`ledger.md`).
 
 A line marked [V] was read from a stored file, a ticket or a command's output; [E] is an estimate that was not
 executed; [U] is not known. A team's name in brackets is its row in the registry. **Nothing on this page is a
@@ -14,9 +14,9 @@ owner's yes where the last column of its table says so.
 
 | What | Number | From |
 |---|---|---|
-| Tickets the audit filed | 222: 150 closed, 2 rejected, 32 approved and not built, 37 proposed, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them) [V] | the ticket tool, Dec 31, 11:32 UTC |
-| Closed tickets whose reviewer's verdicts have the fixed form | 104; 34 of them got a `fix` before the `accept` [V] | the tickets' Logs |
-| QA's lines that say not ready | 15 lines on 11 tickets, of QA's 171 lines on 148 tickets, counted by a script over the Logs of the audit's tickets at Dec 31, 09:17 UTC; 3 of them have the Log's fixed form (3 on DOC-039). After that count QA wrote 19 more lines up to 11:32 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these figures. On every closed ticket among them a later line of QA's says ready [V] | the tickets' Logs; `evidence/levers-end.json` |
+| Tickets the audit filed | 222: 151 closed, 2 rejected, 32 approved and not built, 37 proposed [V] | the ticket tool, Dec 31, 11:38 UTC |
+| Closed tickets whose reviewer's verdicts have the fixed form | 105; 35 of them got a `fix` before the `accept` [V] | the tickets' Logs |
+| QA's lines that say not ready | 15 lines on 11 tickets, of QA's 171 lines on 148 tickets, counted by a script over the Logs of the audit's tickets at Dec 31, 09:17 UTC; 3 of them have the Log's fixed form (3 on DOC-039). After that count QA wrote 20 more lines up to 11:38 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these figures. On every closed ticket among them a later line of QA's says ready [V] | the tickets' Logs; `evidence/levers-end.json` |
 | The session's weighted tokens, each message counted once | 574.45M at Dec 31, 09:17 UTC [V by the cost script; not the account's own count] | `ledger.md`, section 8 |
 | Of them the orchestrator's own turns | 200.96M (35%) [V] | the same |
 | QA, coders, reviewers, writers of documents | 113.48M, 81.07M, 87.05M, 77.70M [V] | the same |
@@ -112,8 +112,8 @@ owner's yes where the last column of its table says so.
 - An agent's limits are its brief and its role file. The lists of tools for the seats that only read are
   approved and not built (TLS-181) [V].
 
-**8. Where review was the bottleneck.** Of 104 closed tickets with verdicts in the fixed form,
-34 needed a round of fixes [V]. Verdicts stopped counting after later merges on shared files. One reviewer
+**8. Where review was the bottleneck.** Of 105 closed tickets with verdicts in the fixed form,
+35 needed a round of fixes [V]. Verdicts stopped counting after later merges on shared files. One reviewer
 ran a new play check twenty times and found that it fails now and then [V]: a single run would have passed it.
 The same kind of fault, in another part (TLS-246), stopped the last landing's first full run of the gate. It had
 been filed that morning and not built; its cause was found in fifteen minutes once the failing run's saved game
@@ -170,7 +170,7 @@ cycle") [V].
    one session that starts, reads and records all of it. Shorter sessions that start from the handoff, and
    helpers that live in the repository, save more than any saving inside a team (R1, R7).
 2. **Shared files set the pace, not the number of coders.** Three coders at once helps only while their tickets
-   name different files. 31 of the 70 open tickets name at least one of the same two files (R2, R3).
+   name different files. 31 of the 69 open tickets name at least one of the same two files (R2, R3).
 3. **A verdict's life is as long as its files stay still.** Merging in an order that keeps shared files for the
    end of a batch saves second looks (R2, and the order of work in a batch).
 4. **The machines read `dev`, so the form of the settings is an interface between the orchestrator and every

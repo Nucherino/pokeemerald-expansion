@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 11:32 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 11:38 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -30,13 +30,13 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   first small play test) and the ledger's other sections (the cost in 8, the completion matrix in 11, the log in
   10). How each tool works now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a
   script writes six, four pictures. `docs/learn/README.md` teaches the same system to a newcomer.
-- **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 150 are closed,
+- **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 151 are closed,
   2 rejected (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of
-  TLS-250), 32 approved and not built, 37 proposed, and 1 not closed (DOC-008 implementing). Each closed one was
-  built by one agent, read by a reviewer that did not build it and found ready by QA that did neither; the one
-  exception is TLS-118 (the owner set the branch rules by hand, the orchestrator read them back). `python3
-  agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit stays approved for a later
-  session (O60). What is open, in the order to take it:
+  TLS-250), 32 approved and not built, 37 proposed. Each closed one was built by one agent, read by a reviewer
+  that did not build it and found ready by QA that did neither; the one exception is TLS-118 (the owner set the
+  branch rules by hand, the orchestrator read them back). `python3 agents/tickets/ticket.py check` counts no
+  fault. A ticket not built in the audit stays approved for a later session (O60). What is open, in the order to
+  take it:
   - *First.* By the owner's words: TLS-156 (A game can start from a saved game at a Badge); TLS-163 (The move
     animations the hack changed are played by a standing check); TLS-136 (The simulator's worker gives up after
     failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
