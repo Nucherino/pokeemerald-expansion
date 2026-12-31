@@ -276,10 +276,11 @@ How to read a report (the last ones: `agents/results/calibration_ctl/`, and `cal
   different `config` never are: a cell fought under two is two rows. A file without the column is one configuration
   named by its file tag (`sim_r5t_FIRE.csv`: `r5t`). The 38 such tables of played fights in `agents/results/`
   (`sim_r5b_*.csv`, `sim_r5t_*.csv`, `sim_replay_r5b.csv`, `sim_shaped_r5b.csv`; 60,526 fights) have no settings file
-  beside them either. A stored page names the commit for the `r5b` tables (`agents/results/sim_r5b.md`), and one
-  commit for the `r5t` run (the handoff's old blocks, `agents/results/handoff-dec27-30.md`); no hash of the ROM or the
-  save file is stored for any of them, so no later fight can be matched with them. Not in the hash: the program that
-  steers the emulator (`agents/mcp/mcp_server.py` and `harness.lua`), so a change of it leaves `config` as it was
+  beside them either. A stored page names the commit of the 18 tables `sim_r5b_TYPE.csv`
+  (`agents/results/sim_r5b.md`), and one commit for the `r5t` run, which had two passes (the handoff's old blocks,
+  `agents/results/handoff-dec27-30.md`); for the replay and the shaped table no commit was found. No hash of the ROM
+  or the save file is stored for any of them, so no later fight can be matched with them. Not in the hash: the program
+  that steers the emulator (`agents/mcp/mcp_server.py` and `harness.lua`), so a change of it leaves `config` as it was
   (TLS-279).
 - **The same fight twice.** Rows with the same configuration, boss, type, advice, way, delta and `pair` are one fight:
   the first is kept and the report says how many were dropped.

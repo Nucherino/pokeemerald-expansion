@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 10:22 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 10:31 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -26,9 +26,9 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   `ledger.md` (the owner's answers word for word in section 4, O1 to O96, the cost in section 8). How each tool
   works now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four
   pictures. `docs/learn/README.md` teaches the same system to a newcomer.
-- **Tickets.** The audit filed 221 tickets (TLS-107 to TLS-280, DOC-007 to DOC-052, and BUG-019): 148 are closed,
+- **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 148 are closed,
   2 rejected (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of
-  TLS-250), 32 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-051
+  TLS-250), 33 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-051
   implementing). Each closed one was built by one agent, read by a reviewer that did not build it and found ready
   by QA that did neither; the one exception is TLS-118 (the owner set the branch rules by hand, the orchestrator
   read them back). `python3 agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit
@@ -42,7 +42,7 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
     (below, approved) can be built beside TLS-156 and TLS-163, for the three share no file, and is closed before
     TLS-263, which changes the same play tools and their check (`synthesis.md`, R10). TLS-136 waits for the
     answer to point 75 of `report.md` first: its test line names a file that does not exist.
-  - *Approved and not built, 26 more.* They change tools and documents, not what a player meets. TLS-181 before
+  - *Approved and not built, 27 more.* They change tools and documents, not what a player meets. TLS-181 before
     any reading seat of a round is started (its Log: the research seats' lists must hold the web tools); DOC-038
     before the first animation round; TLS-130 waits for the owner's answer about its paths
     (`owner-questions-4.md`, point 49). Ten of these are not built before the owner's answer to point 70 of
@@ -71,7 +71,8 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
     proposal round's review form takes sources and rights, and its briefs say that a web page's text is
     material); TLS-273 (A proposal round's QA is asked for research of its own, and its form takes it); DOC-038
     (Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`,
-    how long the tools' check takes).
+    how long the tools' check takes); DOC-053 (The next session's prompt says what a fresh copy needs, and its
+    opening questions carry their options).
   - *Proposed, 7 that the orchestrator may approve* (a follow-up that changes no rule: O29). TLS-208 (Two broken
     draw files are refused without the file's name); TLS-266 (The simulator's guide of level shifts says what the
     script rewrites); DOC-042 (The row of checks for a balance change no longer says to delete a results file);
@@ -241,30 +242,38 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
 **Carried over from before the audit.** The blocks of Dec 27 to 30 that stood here are a record now, word for word:
 `agents/results/handoff-dec27-30.md`. Nothing is to be done because it stands there. What of them was still open or
 still holds on Dec 31:
-- **Balance, the owner's to decide, none of it built.** The numbers are in `agents/results/calibration_bal034/`; what
-  the boss changes of Dec 29 did is in `docs/DESIGN.md`, "Win targets".
-  - Phoebe: her levels do not move her. Neutral types win 84 to 90 of 100 even four levels under her ace, weak ones
-    about 50. She needs another team: a proposal with a measurement.
-  - The mentor's advice table (`app/src/monotype/data/gym_advice.h`) was not made again for the boss teams of Dec 29.
-    A rerun of its script changes 35 of the 144 rows, which is a balance change: the owner's yes and a new
+- **Balance, the owner's to decide, none of it built.** What the boss changes of Dec 29 (BAL-034) are stands in
+  `docs/DESIGN.md`, "Bosses and balance"; the measured fights are in `agents/results/calibration_bal034/`, and the
+  win rates before and after in the record's block of Dec 29. The figures below are win rates in percent in that
+  folder's `report.csv`, pooled over the types of a class and over the mentor's advice.
+  - Phoebe: for neutral types her levels hardly count. They win 90 at her ace's level, 89 one or two under it and
+    84 three or four under it, where the band asks for 50 to 65; weak types win 50, 37 and 27. She needs another
+    team: a proposal with a measurement.
+  - The mentor's advice table (`app/src/monotype/data/gym_advice.h`) was not made again for the boss teams of Dec
+    29. A rerun of its script changes 35 of the 144 rows, which is a balance change: the owner's yes and a new
     measurement.
-  - Furthest from their bands after the change: Tate and Liza, Winona and Glacia (above), Wally in Mauville (below
-    when the team is under his level, above when it is at it), the rival at Ever Grande and Drake (2 points under the
-    floor for a neutral type at their level).
-  - The classes strong, neutral and weak stand as saved in `agents/sim/calibration/matchups_measured.csv`: they are not
-    saved again from later fights, or the cells regroup with every run.
-- **The owner's words of those days that no other page holds.** A hold mark of the players' launcher is never moved
-  above the one the owner knows without their word. The weekly mark was taken off for the week that ends on Dec 31;
-  whether the new week has one is theirs to say. The owner makes the next release when they are ready: do not ask
-  about 1.0.1. A fault of the tools that a running play round shows is put right during the round without asking; a
-  fix to the game waits in `dev` until the round's games have ended, because they play the build they started with.
-- **Never checked by anyone.** How the tracks of ANI-030 and the revenge fanfare sound; a link battle with the aura;
-  Maxie, Archie and the League in a real fight for the lines of TXT-026 (unit tests only); the mentor's answers about
-  TMs, aide and PC after a lost fight against the rival, on screen (unit tests only); a player under Lv60 against the
-  Leaders' rematches of BAL-019.
-- **Small things.** `showcase/look.png` shows the look before the auras changed: it is taken again when the owner says
-  the showcase is updated. Round 5's players' notes on screens were never read by a team, and that round's games are
-  not in the repository (whether the owner has a copy was asked on Dec 29 and not answered). Where a fixed copy of the
+  - Furthest from their bands after the change, besides her: Tate and Liza, Winona and Glacia (above); Wally in
+    Mauville (neutral types 92 at his level, above, and 46 three or four under it, below); the rival at Ever Grande
+    and Drake (neutral types 76 at their level, 2 under the floor; against Drake strong types are above at every
+    level step).
+  - The classes strong, neutral and weak stand as saved in `agents/sim/calibration/matchups_measured.csv`: they are
+    not saved again from later fights, or the cells regroup with every run.
+- **Rules of those days that no other page holds.** A hold mark of the players' launcher is never moved above the
+  one the owner knows without their word (learnt on Dec 28, when the orchestrator tried it). The weekly mark was
+  taken off that day, on the owner's word, for the week that ends on Dec 31, and the launcher still has none unless
+  its start names `HOLD_WEEK`; whether the new week has one is the owner's to say. The owner makes the next release
+  when they are ready: do not ask about 1.0.1. (Their word of Dec 28 that a tool's fault is put right while a play
+  round runs no longer holds: since Dec 31 nothing is built beside one, O92. Such a fault is noted, and put right
+  after the round, without asking.)
+- **Never checked by anyone**, as far as the records say. How the tracks of ANI-030 and the revenge fanfare sound;
+  a link battle with the aura; Maxie, Archie and the League in a real fight for the lines of TXT-026 (unit tests
+  only); the mentor's answers about TMs, aide and PC after a lost fight against the rival, on screen (unit tests
+  only); a player under Lv60 against the Leaders' rematches of BAL-019.
+- **Small things.** The mentor's advice table with the TMs' prices was promised to the owner on Dec 28, and no
+  record says that they got it: `python3 app/dev_scripts/monotype_gym_advice.py --markdown` prints it.
+  `showcase/look.png` shows the look before the auras changed: it is taken again when the owner says the showcase
+  is updated. Round 5's players' notes on screens were never read by a team, and that round's games are not in the
+  repository (whether the owner has a copy was asked on Dec 29 and not answered). Where a fixed copy of the
   emulator may be kept was asked the same day and not answered. `BtlController_HandleFaintAnimation` starts each
   knock-out animation twice (the base's code, seen on Dec 28 and left).
 
@@ -329,12 +338,12 @@ same branch with the same line, `uv run agents/players/backup.py restore` first;
 **Version 1.0 is out (Dec 27, on the owner's word):** the release `monotype/1.0.0` on GitHub, made by the owner (a
 cloud session may not: 403), with `Pokemon-Emerald-Monotype-v1.0.bps` (21 MB). The release ROM was built from clean
 at `0c49bec5f0` (SHA-1 `07cba2f0cf642ec824863182f5291b6e7d0490e2`; the commits after it change no source of the
-game). Checked: the whole check set on the same sources (the block of Dec 27 in
-`agents/results/handoff-dec27-30.md`), the smoke test on the release ROM (54 of 54, the Pokédex step skipped as it
-must be), the patch rebuilt the ROM in the script's own check and in Flips, and the file downloaded from the
-release is the checked one, byte for byte. The base was built from `pret/pokeemerald` (`make compare`: OK).
-`README.md`'s "Play it" and the showcase say so. The release's notes lost their headings and links when pasted
-(plain text); the owner may paste them again from the ticket's draft.
+game). Checked: the whole check set on the same sources (the handoff of that day says so; no page here holds its
+counts), the smoke test on the release ROM (54 of 54, the Pokédex step skipped as it must be), the patch rebuilt
+the ROM in the script's own check and in Flips, and the file downloaded from the release is the checked one, byte
+for byte. The base was built from `pret/pokeemerald` (`make compare`: OK). `README.md`'s "Play it" and the showcase
+say so. The release's notes lost their headings and links when pasted (plain text); the owner may paste them again
+from the ticket's draft.
 
 ## Where things are
 

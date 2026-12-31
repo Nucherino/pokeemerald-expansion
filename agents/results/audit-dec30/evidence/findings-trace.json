@@ -1698,7 +1698,7 @@
    "left": "Nothing records tokens per inspector or sheet, and TLS-154 does not touch art tickets' token fields; old zeros stay.",
    "since": {
     "kind": "guide",
-    "what": "Written into the teams' guide, rule 8 (DOC-051). The zeros of old tickets stay: closed tickets are history. The built script gives a label that names several tickets a row of its own; it does not share it out, as the reason above says."
+    "what": "Written into the teams' guide, rule 8 (DOC-051). The zeros of old tickets stay: closed tickets are history. The built script gives a label that names several tickets a row of its own; it does not share such a row out, although the reason above says so."
    }
   },
   {
@@ -2132,7 +2132,7 @@
    "why": "DOC-021 cites finding 4 but only attacks stale pages; no record takes or refuses the one-look review rule. levers-end.md:164 only keeps review and QA.",
    "since": {
     "kind": "declined",
-    "what": "Declined: the audit's own verifier refuted its headline (rework cost less than writing), so no new rule for reviewers was put to the owner. The numbers a later decision needs are in `levers-end.md`, sections 3 and 6."
+    "what": "Declined: the audit's own verifier found that its headline does not stand (rework, very likely, cost less than writing; the transcripts were not read for it), so no new rule for reviewers was put to the owner. The numbers a later decision needs are in `levers-end.md`, sections 3 and 6."
    }
   },
   {
@@ -2468,7 +2468,7 @@
    "why": "No Own-change trailer, list or rule exists. report.md:350 says only that the last document corrections were read by others.",
    "since": {
     "kind": "answered",
-    "what": "Measured on Dec 31 with `tools/own_changes.py` at `a5f4a654`: 174 commits changed code, a check or a document, each belongs to a ticket, and for 172 a reviewer or QA had the change in the checkout it read. The other two (`6be0ba49`, `c6d08474`) had their document edits read by the reviewer of DOC-051; that QA read `6be0ba49` itself stands in TLS-164's Log only in a line of the orchestrator's. The script is named in TLS-256 for whoever makes the audit's scripts tools."
+    "what": "Measured on Dec 31 with `tools/own_changes.py` at `a5f4a654`: 174 commits changed code, a check or a document, each belongs to a ticket, and for 172 a reviewer or QA had the change in the checkout it read. The other two (`6be0ba49`, `c6d08474`) had their document edits read by the reviewer of DOC-051; `6be0ba49` also changed a script and its test: QA's own line in TLS-164's Log says what it tried and names no commit, and the orchestrator's line after it names the commit. The script is named in TLS-256 for whoever makes the audit's scripts tools."
    }
   },
   {

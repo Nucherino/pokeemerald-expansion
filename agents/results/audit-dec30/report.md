@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 10:22 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 10:31 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -18,7 +18,7 @@ command just run, [E] estimated, [U] not verified. Every path without a folder i
 | | When the audit began (Dec 30, 02:30 UTC) [V, `ledger.md`, section 1] | At its end |
 |---|---|---|
 | Branches | `dev` and `master`, both at `d5928b57` | [written at the landing] |
-| Tickets | 274 (254 complete, 20 rejected), 0 faults | 495 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 221: 148 closed, 2 rejected, 32 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-051 in implementing) |
+| Tickets | 274 (254 complete, 20 rejected), 0 faults | 496 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 222: 148 closed, 2 rejected, 33 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-051 in implementing) |
 | Stored evidence | 4135 stored files and 251 closed tickets unchanged against `68370714b7` | 4135 stored files and 251 closed tickets against 68370714b7, 4388 stored files and 377 closed tickets against origin/dev 531e592971, 1 later records: 0 changed or missing [V] |
 | Push hook | not installed on a new cloud machine | installed by the cloud environment's setup script on every new machine (TLS-116; the owner approved that change in the product's own prompt, O58a) |
 | GitHub's own checks | 79 runs, the last on Dec 25 | off, by the owner's decision (O70). Nothing ran on GitHub in this audit |
@@ -136,20 +136,21 @@ each agent's own lines and the commits.
   each landing's records).
 - **What became of each finding.** The three audits stored under `audit/` hold 156 findings. On Dec 31, 09:39 to
   09:46 UTC, three QA agents traced each one to its end, from the records alone: 105 to a ticket, 22 to an answer
-  of the owner, 3 to the risk register, 9 to another record, 6 needed nothing. **Eleven had no end anywhere, and 16
-  were carried only in part.** Since then: ten of these 27 points are in the guides (DOC-051), three in the risk
-  register, five in tickets or points for the owner (TLS-279, TLS-280, DOC-052, points 75 to 77) and one in a note
-  on an approved ticket (TLS-128); two are answered by a script and a reader (below), two are declined with their
-  reason, and four need nothing more, for the reason the table gives. The table, one row a finding, is
+  of the owner, 3 to the risk register, 9 to another record, 6 needed nothing. **Eleven had no end anywhere, and
+  16 were carried only in part.** Since then: ten of these 27 points are in the guides (DOC-051), three in the
+  risk register, five in tickets or points for the owner (TLS-279, TLS-280, DOC-052, points 75 to 77) and one in
+  a note on an approved ticket (TLS-128); two are answered by a script and a reader (below), two are declined
+  with their reason, and four need nothing more, for the reason the table gives. The table, one row a finding, is
   `evidence/findings-trace.json`. One of the eleven asked which of the audit's changes nobody else had read. A
   script now answers that (`tools/own_changes.py`): of 174 commits that changed code, a check or a document, 172
   were in front of a reviewer or QA at that commit or a later one. The document edits of the other two were read
-  after the script named them (DOC-051); that QA had read the code of one of them (TLS-164) stands in that ticket's
-  Log in a line of the orchestrator's, not in QA's own words.
+  after the script named them (DOC-051). One of the two also changed a script and its test (TLS-164): QA's own
+  line in that ticket's Log says what it tried and names no commit, and the orchestrator's line after it names
+  the commit.
 - **Taking a change back.** The repository defines no procedure for a change that `dev` already holds
   (`docs/ops/how-to/09-pass-review-and-qa.md`, "Rollback"); each guide says what can be taken back at its own
   step. No closed ticket of the audit had to be taken back.
-- **Approved and not built: 32; proposed: 37** (30 wait for the
+- **Approved and not built: 33; proposed: 37** (30 wait for the
   owner). `docs/HANDOFF.md`, "Start here", lists them in the order to build them.
 
 ## 6. Across the teams
@@ -236,7 +237,7 @@ changed what a check or the lock script does without the yes that the owner's ru
 | Phase 8: the two sets of documents | PASS | section 7 | nothing |
 | Phase 9: the last integration | NOT RUN | [written at the landing] | |
 | Gate 1: the repository | PASS | section 1; `ledger.md`, section 3 | nothing |
-| Gate 2: the tickets | PASS | one tool; 495 tickets, 0 faults; the 274 earlier tickets hold what they held (the evidence check; TLS-102 gained the two lines of its review and QA) | nothing; DOC-008, the ticket of these records, closes after its reviewer and QA have read them |
+| Gate 2: the tickets | PASS | one tool; 496 tickets, 0 faults; the 274 earlier tickets hold what they held (the evidence check; TLS-102 gained the two lines of its review and QA) | nothing; DOC-008, the ticket of these records, closes after its reviewer and QA have read them |
 | Gate 3: the safety audit | PASS | `risks.md` | nothing |
 | Gate 4: every team covered | PASS | `registry.md` | nothing |
 | Gate 5: how the changes were made | PASS | section 5; the postconditions of `ledger.md`, section 7 | one exception accepted by the owner (TLS-118, O81). Two closed changes went past the owner's rule for follow-up tickets; each has its ticket, builder, reviewer, QA and evidence, so they are counted against Phase 9, not here, and are put to the owner (section 10, point 71) |
@@ -357,7 +358,7 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   last rows and entries, the last rebuild of the registry, of the tickets' table and of the handoff by their
   scripts, and the last count of tokens. These pages themselves are read once more before the second push
   (DOC-008; the verdicts are in its Log). No count of this session was ever compared with the account's own.
-- **Blocked.** 32 approved tickets not built before the audit's end (O60), among them TLS-130 until point 49 is
+- **Blocked.** 33 approved tickets not built before the audit's end (O60), among them TLS-130 until point 49 is
   answered, ten more until point 70 is and TLS-136 until point 75 is; players (O61); GitHub's own checks (off,
   O70).
 - **Not run.** `fleet.sh play`; any player; a release; anything on GitHub; any simulator job but the one the

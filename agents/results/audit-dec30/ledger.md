@@ -262,7 +262,7 @@ reviewed and checked each, as it happens.
 |---|---|---|---|---|---|
 | BUG-019 | `catch` names the Pokémon it caught when it is asked during the evolution after a catch |  |  |  | proposed |
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
-| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 8 readings by the reviewer's seat (its Log) | not ready | implementing |
+| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 9 readings by the reviewer's seat (its Log) | not ready | implementing |
 | DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | complete |
 | DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 | code-reviewer: accept | ready | complete |
 | DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | complete |
@@ -305,8 +305,9 @@ reviewed and checked each, as it happens.
 | DOC-048 | Two sentences and one picture that the last readers found incomplete | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-049 | One sentence of the next session's prompt and the order in the architecture picture | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator | code-reviewer: accept | ready | complete |
-| DOC-051 | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | orchestrator | code-reviewer (Log; not merged) |  | implementing |
+| DOC-051 | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | orchestrator | code-reviewer: accept | not ready | implementing |
 | DOC-052 | A brief for the player-experience team: what its seats read after a play test and what they hand in |  |  |  | proposed |
+| DOC-053 | The next session's prompt says what a fresh copy needs, and its opening questions carry their options |  |  |  | approved |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |

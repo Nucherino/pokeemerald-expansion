@@ -29,8 +29,11 @@ against the boss's strongest).
 **From a play round** ([the teams' guide](README.md), "The cycle"):
 `python3 agents/orchestrator/team_digest.py ROUND --team balance`. Its lines: the answers on the fight, the team,
 training and the pace, and the reports that hold a balance word, each as game, file and line with its first words.
-The battles are in each game's `battles.csv` (under `agents/saved_runs/`), which this command does not read. Play
-cannot show a boss fight no game had: the simulator does (item 3 above).
+The battles are in each game's `battles.csv` (under `agents/saved_runs/`), which this command does not read. Round 4's
+are short (TLS-083 put the cause right for later rounds): a battle over in one turn got no row, so 8,788 of its 37,735
+trainer battles have none, and four boss wins are missing. Its first tries at a boss stand within that; its counts of
+trainers and wild Pokémon fought before a boss, and those of `teams_r4.md`, read low. Play cannot show a boss fight no
+game had: the simulator does (item 3 above).
 
 **Propose a ticket when** a fight is outside its band for a type in real games, or in the simulator by more than 10
 points; a team has a move it cannot learn (`python3 agents/sim/check_sets.py`); a stretch needs grinding (levels
