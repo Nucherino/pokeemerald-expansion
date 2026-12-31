@@ -1,0 +1,46 @@
+---
+id: TXT-035
+team: text
+owner_team: player-experience
+title: Three lines the player can catch the game out on
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 2
+found_by: The orchestrator, Dec 31, after the audit's end: the trial, four documents, and the faults of the game that the idea round confirmed
+evidence: agents/work/ideas-1/audit/text-1-story-words.md, confirmed by the round's first checker (agents/work/ideas-1/checks.md)
+depends_on: -
+paths: app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/story_lines.h, app/data/maps/CaveOfOrigin_1F/scripts.inc
+assignee: -
+reviewer: -
+tests: python3 app/dev_scripts/monotype_boss_text.py; make check -j4 TESTS=Monotype
+tokens: 0
+---
+
+## What
+1. The mentor in the Totem Den says "Once you're CHAMPION, the GYM LEADERS give them [Bottle Caps] for rematches": rematches and their caps
+   begin at the 8th Badge (RustboroCity_Gym/scripts.inc:6, monotype_trials.inc:431).
+2. "A ICE-type TRAINER, are you?" and "Now a ELECTRIC type has to think twice": the article is wrong for Ice and Electric in Fallarbor and in
+   the quest of the off-type move (six cases of type and foe).
+3. A grunt in the Cave of Origin says "This cave woke the big ones once": in this story they woke in the Magma Hideout and the Seafloor Cavern.
+
+## Expected outcome
+The three lines are true and correct for every type.
+
+## Proposed change
+"With all eight BADGES, the GYM LEADERS give them for rematches…"; "Only {T} types, is it?"; "Now {W} types have to think twice."; "This cave is
+where the big ones belong. One will wake here, and this time we'll be ready!" Which file each generated line lands in is looked up first; the
+path of the generated file above is a guess of the orchestrator and is put right by whoever approves this.
+
+## Accepted when
+- The generated files are written by their script, and the width tests pass.
+- Both lines with an article read right for ICE and ELECTRIC (a test or a picture of each).
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-d.md.

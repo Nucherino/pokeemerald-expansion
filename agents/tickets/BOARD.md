@@ -64,12 +64,19 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (23)
+## Proposed (31)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TXT-034](open/TXT-034-for-17-types-the-game-still-speaks-of-a.md) | text | player-experience | For 17 types the game still speaks of a green Pokémon in the sky | high | 3 | small |  |  |  |
+| [DOC-055](open/DOC-055-the-design-document-says-where-the-game.md) | docs | engineering | The design document says where the game is going | high | 1 | small | **yes** |  |  |
+| [DOC-056](open/DOC-056-lines-of-the-design-story-and-workflow-p.md) | docs | engineering | Lines of the design, story and workflow pages that no longer hold are put right | high | 1 | small |  |  |  |
+| [DOC-057](open/DOC-057-the-teams-guides-hold-the-owner-s-answer.md) | docs | engineering | The teams' guides hold the owner's answers of Dec 31 | high | 1 | small | **yes** |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** |  |  |
+| [TLS-286](open/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** |  |  |
+| [SPR-013](open/SPR-013-water-s-mentor-stands-on-dry-floors-as-a.md) | sprites | art | Water's mentor stands on dry floors as a swimmer in the water | normal | 2 | normal | **yes** |  |  |
 | [TLS-277](open/TLS-277-a-run-of-the-push-gate-that-is-asked-to.md) | tools | engineering | A run of the push gate that is asked to stop ends, and starts no further check | normal | 2 | small | **yes** |  |  |
+| [TXT-035](open/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small |  |  |  |
 | [DOC-044](open/DOC-044-what-becomes-of-a-proposal-that-its-revi.md) | docs | engineering | What becomes of a proposal that its review rejected or QA found not ready | normal | 1 | small | **yes** |  |  |
 | [DOC-052](open/DOC-052-a-brief-for-the-player-experience-team-w.md) | docs | documentation | A brief for the player-experience team: what its seats read after a play test and what they hand in | normal | 1 | normal |  |  |  |
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
@@ -79,6 +86,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BUG-019](open/BUG-019-catch-names-the-pok-mon-it-caught-when-i.md) | bugs | player-experience | `catch` names the Pokémon it caught when it is asked during the evolution after a catch | low | 2 | small |  |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [TLS-280](open/TLS-280-two-role-files-forbid-the-one-ticket-com.md) | tools | engineering | Two role files forbid the one ticket command that their checks need | low | 2 | small | **yes** |  |  |
+| [BUG-020](open/BUG-020-comments-in-the-code-name-levels-and-pai.md) | bugs | engineering | Comments in the code name levels and pairs the game no longer has | low | 1 | small |  |  |  |
 | [DOC-042](open/DOC-042-the-row-of-checks-for-a-balance-change-n.md) | docs | documentation | The row of checks for a balance change no longer says to delete a results file | low | 1 | small |  |  |  |
 | [DOC-045](open/DOC-045-the-commands-document-says-that-a-yes-fo.md) | docs | documentation | The commands document says that a yes for one job also serves once the standing yes is over | low | 1 | small |  |  |  |
 | [DOC-047](open/DOC-047-the-picture-of-the-teams-and-rounds-four.md) | docs | documentation | The picture of the teams and rounds: four labels | low | 1 | small |  |  |  |

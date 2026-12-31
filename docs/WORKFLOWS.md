@@ -1257,6 +1257,12 @@ size, tilesets, music, connections, doors, people, items and wild lists, and wit
 round's games a tool call ended there (a floor: a map only walked through is not recorded). `--draw MAP --out
 FILE.png [--with-events] [--scale N]` draws one map. It only reads, and refuses an `--out` under `app/`.
 
+**The level curve.** `python3 agents/orchestrator/level_curve.py [--plan FILE] [--need LEVEL]` prints the level at each
+boss for a team of six and for a roster that takes turns, from today's trainers and the game's own experience formula;
+`--plan` adds the trainers of stretches that do not exist yet, `--need` says how many more trainers it takes before the
+League. `--help` gives the plan file's line and says what is not counted. It is a model fitted to round 4's highest
+levels, not a measurement: the table says so and prints round 4's averages beside it.
+
 **Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets
 only two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and
 then travel follows from type and starter too, so a temper meets only one way of travel. `python3

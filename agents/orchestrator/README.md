@@ -48,6 +48,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `digest.py` | counts a round's stored interview answers and, for every round but `r4`, lists by theme those not marked second-hand |
 | `team_digest.py` | what a round's players left, sorted by team, and what no game met; `--team TEAM` one team's entries, `--out FOLDER` writes `teams.json` |
 | `map_table.py` | every map in one table (`--round ROUND` adds in how many games a player's call ended there), and `--draw MAP --out FILE.png` one map as a picture; it only reads |
+| `level_curve.py` | the level a team of six and a roster reach at each boss, worked out from the game's files; `--plan FILE` adds stretches, `--need LEVEL` says how many more trainers before the League; a model, it only reads |
 | `research_check.py` | a proposal round's source and rights lists, and what its proposals cite and use; it only reads |
 | `draw.py` | the seeded draw of temper and way of travel for a fleet's games |
 | `agent_cost.py` | what a session and its agents cost, from the records the session leaves on the machine |

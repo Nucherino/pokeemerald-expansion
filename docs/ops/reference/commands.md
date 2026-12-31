@@ -69,6 +69,14 @@ python3 agents/orchestrator/job_auth.py list        the jobs `dev` has, and for 
 
 Options: none.
 
+## `agents/orchestrator/level_curve.py`
+
+```text
+The level a party reaches, stretch by stretch, from the game's own files: python3 agents/orchestrator/level_curve.py
+```
+
+Options: `--plan`, `--need`, `--shape`, `--gives`, `--at`, `--levels`, `--share`, `--sent`, `--roster`, `--growth`, `--boost`, `--yield`.
+
 ## `agents/orchestrator/locks.py`
 
 ```text
