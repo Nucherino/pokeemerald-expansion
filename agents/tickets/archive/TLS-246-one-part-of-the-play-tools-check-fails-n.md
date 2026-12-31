@@ -3,7 +3,7 @@ id: TLS-246
 team: tools
 owner_team: engineering
 title: One part of the play tools' check fails now and then: the catch after the learned move
-status: testing
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the second look at TLS-232 (Dec 31, its Log): one of two whole runs of
 depends_on: -
 paths: tests/play/check_play.py
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: uv run tests/play/check_play.py
 tokens: 0
 ---
@@ -42,6 +42,7 @@ landing (the guard `check-scripts`).
 - 40 of 40 whole runs pass; the part fails when `catch` is made to fail.
 
 ## Decided
+2026-12-31: complete. QA's word ready at 54bc5231; the check script is the same file at this merge
 
 
 ## Log
@@ -58,3 +59,11 @@ landing (the guard `check-scripts`).
 - 2026-12-31, coder: The levels by the game's own formula, from the same report: Wild foe: yield*100/5, times table[210]/table[110+L], plus 1; added to the medium slow minimum of L (the level after the candy). No other multiplier applies (Cyndaquil evolves at 14). Lv20 is 5460..6457 experience. Bulbasaur 64: from Lv6 5824, Lv7 5761, Lv8 5723, Lv9 5715: Lv20 from all four. Beldum 60: from Lv6 5471 (Lv20), Lv7 5416, Lv8 5385, Lv9 5384 (Lv19). Yields 61..71 give Lv20 from each of 6..9.
 - 2026-12-31, orchestrator: The two lines above are the builder's own words. The orchestrator corrected one older comment of the part (the Rare Candy leads to Lv6 or Lv7, not always to Lv6), read the change and committed it as 54bc5231. A reviewer and a QA agent, both new to it, read and run it now; one whole run of the check by the orchestrator goes beside them.
 - 2026-12-31, orchestrator: implementing to testing. built and committed as 54bc5231; its reviewer and QA are at work
+- 2026-12-31, code-reviewer: verdict accept for commit 54bc5231abf2c48eb8293477b28c16bd1e940ab2: Review of TLS-246 at 54bc5231: accept; the test was wrong (the saved level decided whether the evolution asks), not the tool; fails before on Lv6, passes on Lv5 and Lv6, fails with catch broken two ways of my own; no must-fix.
+- 2026-12-31, code-reviewer: The reviewer on the cause: Yes, the test was wrong. The part needs Quilava at exactly Lv20, because Flame Wheel is at 20 in Quilava's learnset and the evolution asks only for the level reached. With Beldum's yield (60), a catch after the Rare Candy gives 5471 experience from Lv6 (Lv20) but 5416 from Lv7 (Lv19; Lv20 needs 5460). On a Lv6 save the evolution therefore asked nothing, `answer` finished the battle, and `catch` correctly said that no battle was on. I confirmed it: the old part passes on a-0440.sav and fails on b-0825.sav with that reply. The orchestrator's account holds. With yield 64 the totals are 5824, 5761, 5723 and 5715 from Lv6 to Lv9, all Lv20, computed from Cmd_getexp, ApplyExperienceMultipliers, the game's scaling table and the medium slow table. No other multiplier applies here. Yields 61 to 71 would also work, so the builder's report is right. A separate cosmetic fault of the tool is noted below; it did not cause the red check.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. the reviewer accepts it at this commit
+- 2026-12-31, qa-release: verdict ready for commit 54bc5231abf2c48eb8293477b28c16bd1e940ab2: QA of TLS-246 at 54bc5231: ready; part 10/10 on Lv5 and Lv6 saves, 1/1 on Lv7, Lv8; old part fails 2/2 on Lv6; broken catch and the new message fail it; whole run exit 0 on the 2nd try (1st: uv TLS fetch in my fresh checkout, before the part); docs and ticket checks clean.
+- 2026-12-31, qa-release: QA on the proof that replaced the 40 whole runs: For this fault it is at least as strong as 40 of 40 whole runs, and more direct, since it plays both failing and passing levels on purpose instead of whichever one the first part happens to save; it would miss another rarer chance failure elsewhere in the check, and a saved level not played (I played Lv5 to Lv8, not Lv9 or higher).
+- 2026-12-31, orchestrator: The lines above by the reviewer's and QA's seats are their own words. Beside them: one whole run of the check by the orchestrator passed at 54bc5231 (08:48:59 to 08:59:37 UTC) and one by QA (ended 09:09:39); QA's first try ended in the set-up of its fresh checkout, before the bag part (a download that got no certificate), and is filed as a ticket of its own. QA and the reviewer both note that the commit's message is loose in one place: `catch` is called while the evolution runs, answers its question itself and then says caught. The part does not test `catch`'s look into the party or the PC, before the change or after it.
+- 2026-12-31, orchestrator: review to complete. QA's word ready at 54bc5231; the check script is the same file at this merge

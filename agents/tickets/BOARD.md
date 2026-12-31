@@ -2,12 +2,6 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Testing (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-246](open/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 2 | small |  | coder |  |
-
 ## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
@@ -51,7 +45,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 
-## Proposed (32)
+## Proposed (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -69,6 +63,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-267](open/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** |  |  |
 | [TLS-268](open/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** |  |  |
 | [TLS-274](open/TLS-274-a-run-whose-lock-record-could-not-be-wri.md) | tools | engineering | A run whose lock record could not be written does not end with the command's own 0 | normal | 1 | small | **yes** |  |  |
+| [BUG-019](open/BUG-019-catch-names-the-pok-mon-it-caught-when-i.md) | bugs | player-experience | `catch` names the Pokémon it caught when it is asked during the evolution after a catch | low | 2 | small |  |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [DOC-042](open/DOC-042-the-row-of-checks-for-a-balance-change-n.md) | docs | documentation | The row of checks for a balance change no longer says to delete a results file | low | 1 | small |  |  |  |
 | [DOC-045](open/DOC-045-the-commands-document-says-that-a-yes-fo.md) | docs | documentation | The commands document says that a yes for one job also serves once the standing yes is over | low | 1 | small |  |  |  |
@@ -87,8 +82,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-266](open/TLS-266-the-simulator-s-guide-of-level-shifts-sa.md) | tools | balance | The simulator's guide of level shifts says what the script rewrites | low | 1 | small |  |  |  |
 | [TLS-275](open/TLS-275-the-lock-script-says-what-it-cannot-do-w.md) | tools | engineering | The lock script says what it cannot do where the system has no process handles | low | 1 | small | **yes** |  |  |
 | [TLS-276](open/TLS-276-the-digest-s-pairing-test-fails-and-no-l.md) | tools | engineering | The digest's pairing test fails, and no longer skips, when the interviewer's table of topics is missing | low | 1 | small | **yes** |  |  |
+| [TLS-278](open/TLS-278-the-checks-of-the-players-tools-hand-the.md) | tools | engineering | The checks of the players' tools hand their own network settings to the tool server they start | low | 1 | small | **yes** |  |  |
 
 ## Closed
 
-- Complete: 401, in [CLOSED.md](CLOSED.md)
+- Complete: 402, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

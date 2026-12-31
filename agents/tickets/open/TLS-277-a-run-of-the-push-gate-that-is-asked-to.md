@@ -23,9 +23,11 @@ tokens: 0
 ## What
 The gate's script runs each check through the lock script. When the run's process is asked to stop, the lock
 script stops the check's command and returns 128 plus the signal's number. The gate's script records that check
-as failed and starts the next check. So one signal ends one check, not the run: whoever stops a run and starts
-another one right away has two runs in one checkout, and the first one records what it runs under the commit it
-was started at, whatever the checkout holds by then. (Seen again on Dec 31 at 08:35 UTC, when the last check of a run was stopped: the run then ended by itself, with that check recorded as failed.)
+as failed and goes on with the next check of the same tier (`tiers` in `agents/config/test-routing.yaml`: quick,
+build, play); only the later tiers are left out, as after any failed check. So one signal ends one check, not the
+run: whoever stops a run and starts another one right away has two runs in one checkout, and the first one records
+what it runs under the commit it was started at, whatever the checkout holds by then. (Seen again on Dec 31 at 08:35
+UTC, when the last check of a run was stopped: the run then ended by itself, with that check recorded as failed.)
 
 ## Expected outcome
 A run that is asked to stop ends: it starts no further check, says which checks were not run, and ends with a
@@ -49,3 +51,5 @@ push needs a second party's word.
 - 2026-12-31, orchestrator: section 'What' written.
 - 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2026-12-31, orchestrator: Marked for the owner's yes on Dec 31: the ticket changes the push gate's own script, and CLAUDE.md, 'Who decides', says a follow-up that changes the push gate waits for the owner; the orchestrator had filed it as a repair without that yes. It is put to the owner with the three others of the same kind (owner-questions-4.md, point 73).
+- 2026-12-31, orchestrator: section 'What' written.
+- 2026-12-31, orchestrator: The part 'What' is made exact after the reviewer of the owner's page read it against the script (Dec 31): the run goes on with the next check of the same tier, not with every later one. Point 73 says the same.

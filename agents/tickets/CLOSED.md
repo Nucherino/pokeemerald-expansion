@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (401)
+## Complete (402)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -62,6 +62,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-195](archive/TLS-195-the-evidence-check-a-stored-file-on-disk.md) | tools | engineering | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | normal | 2 | small |  | coder-146 | code-reviewer |
 | [TLS-203](archive/TLS-203-a-top-up-s-earlier-rows-come-with-their.md) | tools | engineering | A top-up's earlier rows come with their settings, and the same rows are one work | normal | 2 | small |  | coder-134 | code-reviewer |
 | [TLS-235](archive/TLS-235-a-round-s-manifest-counts-its-caretakers.md) | tools | engineering | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session | normal | 2 | normal |  | coder-195 | code-reviewer |
+| [TLS-246](archive/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 2 | small |  | coder | code-reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-009](archive/DOC-009-a-student-s-four-lessons-a-ticket-s-life.md) | docs | documentation | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | normal | 1 | normal |  | doc-keeper-1 | code-reviewer |

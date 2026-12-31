@@ -260,6 +260,7 @@ reviewed and checked each, as it happens.
 
 | Ticket | What | Builder | Reviewer | QA | State |
 |---|---|---|---|---|---|
+| BUG-019 | `catch` names the Pokémon it caught when it is asked during the evolution after a catch |  |  |  | proposed |
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | two readers of the reviewer's seat, three looks (its Log) | ready | implementing |
 | DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | complete |
@@ -443,7 +444,7 @@ reviewed and checked each, as it happens.
 | TLS-243 | An authorized players' job carries a digest of its settings |  |  |  | proposed |
 | TLS-244 | The player's last message fits a job that ended at a Badge | coder-201 | code-reviewer: accept | ready | complete |
 | TLS-245 | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed |  |  |  | approved |
-| TLS-246 | One part of the play tools' check fails now and then: the catch after the learned move | coder |  |  | testing |
+| TLS-246 | One part of the play tools' check fails now and then: the catch after the learned move | coder | code-reviewer: accept | ready | complete |
 | TLS-247 | Two tests that quote the spending approval follow its new form | coder-203 | code-reviewer: accept | ready | complete |
 | TLS-248 | The lock script: four small points its two reviewers left as notes |  |  |  | approved |
 | TLS-249 | A kind that starts the simulator another way cannot stand beside a spending approval with no end day |  |  |  | approved |
@@ -475,6 +476,7 @@ reviewed and checked each, as it happens.
 | TLS-275 | The lock script says what it cannot do where the system has no process handles |  |  |  | proposed |
 | TLS-276 | The digest's pairing test fails, and no longer skips, when the interviewer's table of topics is missing |  |  |  | proposed |
 | TLS-277 | A run of the push gate that is asked to stop ends, and starts no further check |  |  |  | proposed |
+| TLS-278 | The checks of the players' tools hand their own network settings to the tool server they start |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -890,6 +892,27 @@ are beside this file.
 | Gate 7: nothing paid without a yes | PASS | P7; no player ran; the simulator ran as the owner's one yes allowed (O32, O35); every figure of section 8 is the session's count or a marked estimate | nothing |
 | Gate 8: the documents | PASS | P9; both sets read by reviewers and QA (the tickets' Logs) | nothing |
 | Gate 9: the final evidence | M-GATE9-STATUS | M-GATE9-EVIDENCE | M-GATE9-BLOCKS |
+
+The brief's fifteen checks before the work is called complete, in its own words. One does not hold, so the last
+phase is not a pass, and the audit is not called a clean success:
+
+| | The brief's words | State | Where it is shown |
+|---|---|---|---|
+| 1 | "Reconcile all tickets." | M-C1-STATE | `python3 agents/tickets/ticket.py check`: 0 faults; section 5 equal to the tickets (by script); each of the audit's tickets is complete, rejected, approved or proposed. M-C1-TEXT |
+| 2 | "Reconcile all team lifecycle states." | holds | `registry.md`, section 5: 21 lines, each VERIFIED or BLOCKED with its reasons (P10) |
+| 3 | "Reconcile all postconditions." | M-C3-STATE | section 7: P1 to P14 each have a final state. M-C3-TEXT |
+| 4 | "Verify frozen-surface integrity." | holds | P2: the fingerprints of the start, and three changes that the owner approved |
+| 5 | "Verify branch state." | M-C5-STATE | P3 and P14. M-C5-TEXT |
+| 6 | "Verify push-gate status." | M-C6-STATE | P12 and P13. M-C6-TEXT |
+| 7 | "Verify the eight-line test correction has independent review." | holds | section 6; P8 |
+| 8 | "Verify all 15 unsafe items are accounted for." | holds | `risks.md`; P4 |
+| 9 | "Verify all four zero-cost backlog items." | holds | P5 |
+| 10 | "Verify all changes have independent review and QA." | holds, with one exception that the owner accepted | P6; the exception is TLS-118 (O81) |
+| 11 | "Verify no unauthorized paid execution occurred." | holds | P7 |
+| 12 | "Verify no unauthorized owner-gated mutation occurred." | does NOT hold | two closed follow-ups (TLS-222, TLS-230) changed what a check or the lock script does without the yes that the owner's rule asks for, and ten more were approved so and not built (points 70 and 71; the note below). Beside them, lines of `CLAUDE.md` that the owner had asked for were committed after they had been shown and before an answer to their exact words (point 68) |
+| 13 | "Verify all evidence paths." | M-C13-STATE | every path that `report.md`, `synthesis.md`, `levers-end.md` and this ledger's sections 7, 9 and 11 name. M-C13-TEXT |
+| 14 | "Verify all documentation diagrams." | holds | P9: every block of the ten pages that hold one was drawn, by the orchestrator's script and by QA |
+| 15 | "Verify the state ledger is internally consistent." | M-C15-STATE | by script: the owner's answers O1 to O96 without a gap or a repeat, section 5 equal to the tickets; and this page read by a reviewer and by QA. M-C15-TEXT |
 
 The follow-ups that the orchestrator approved itself. The owner's rule of Dec 30 (O29) lets the orchestrator
 approve a follow-up only when it changes no rule. On Dec 31 the reviewer of the audit's last pass found proposed
@@ -3677,3 +3700,26 @@ Times are UTC, Dec 30.
   after the landing's first push and read again before the second. (7) By the workflow tool's own counts: the
   reader of the six sentences 1 agent and 86,268 tokens; the two readers of the end pages 2 agents and 520,455
   tokens.
+- Dec 31, 09:15. The red check is put right, and the 19 checks run again. (1) TLS-246 was built by a coder (1
+  agent, 134,178 tokens by the workflow tool's count, 21 tool uses, 339 seconds), read by the orchestrator (one
+  older comment of the part corrected) and committed as 54bc5231: `check_bag` writes a slightly higher experience
+  yield into the foe before its Master Ball, so that the evolution asks its question whatever level the saved
+  game holds, and a new assertion says what is wrong if it does not. No part and no assertion is gone or looser.
+  (2) A reviewer and a QA agent, both new to it (2 agents, 298,280 tokens, 98 tool uses, 1,391 seconds): accept
+  and ready, no must-fix. The reviewer: the test was wrong and not the tool. QA: the part passed 10 of 10 on a
+  saved game at Lv5 and 10 of 10 on the failed run's (Lv6), once each at Lv7 and Lv8; the part as it was failed 2
+  of 2 on the failed run's; it fails when `catch` is broken; QA's word for the guard over check scripts is yes.
+  The whole check passed once in the orchestrator's run (08:48:59 to 08:59:37 UTC) and once in QA's (ended
+  09:09:39). QA's first whole run ended in the set-up of its fresh checkout, before the bag part: the tool server
+  that the check starts got none of the machine's network settings and could not fetch its one package. That is
+  filed as TLS-278 (it changes two check scripts: it waits for the owner). Both agents saw one more small fault,
+  of the tool itself: asked during the evolution after a catch, `catch` calls the Pokémon it caught "NONE Lv0";
+  filed as BUG-019 (proposed, not approved by the orchestrator). A first way in which QA broke the tool was not
+  seen by the part: it does not test `catch`'s look into the party or the PC, before the change or after it. (3)
+  The same reviewer read the owner's points 66 and 73 as reworded at 08:47: accept, with one correction, made in
+  both the point and the ticket: a run of the gate that is asked to stop goes on with the next check of the same
+  stage, not with every later one. Point 66's answers now say which of the ticket's three changes each builds.
+  (4) The candidate is now a5f4a654: the tested candidate, TLS-246's one file, the two points, and the failed
+  run's nineteen records as the gate wrote them. The 19 checks started on it at 09:13:02 UTC. Nothing is pushed
+  to `dev` or `master` before all of them have passed. (5) TLS-277, filed at 08:06 as one that needs no yes, was
+  the orchestrator's tenth slip since 05:53 (it changes the gate's script); it was put right at 08:47.
