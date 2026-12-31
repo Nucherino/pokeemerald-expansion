@@ -77,7 +77,7 @@ section 4; they are not asked again):
 | Today's saved games | need not load: the next version starts as a new game | O132 |
 | Level 100 before the League | the team of six a player uses, through the story; the others of the type stay lower | O133 |
 | Small mistakes in the text | TXT-034 and TXT-035 go with the first bug fix | O134 |
-| The tests of trainers, species and maps; a round's lists and pictures | a small check that runs by itself before a push (TLS-289); the quick checks only (TLS-294). Are they on `dev`? `docs/HANDOFF.md`, "Working habits" | O135 to O137 |
+| The tests of trainers, species and maps; a round's lists and pictures | a small check that runs by itself before a push (`game-tables`, TLS-289); the quick checks only (TLS-294) | O135 to O137 |
 | The section "Where the game is going" of `docs/DESIGN.md`, and the lines of `CLAUDE.md` of Dec 31 | both stay as they are | O130, O131 |
 
 ### Repository authority: the first half hour
@@ -510,10 +510,9 @@ said yes to (TXT-034 and TXT-035, O134).
 11. A command that works through a folder and everything below it gets an absolute path inside the agent's own folder.
 12. A file under `agents/results/` may not change once it is on `dev`: a running round's papers are kept in
     `agents/work/`. Papers go to `dev` through the push gate when a step ends:
-    `python3 agents/orchestrator/pre_push.py --list --base origin/dev` says what is asked. In `agents/work/` only
-    Markdown pages (`.md`) are cheap to push; a list, a picture or a plan file there (`.csv`, `.png`, `.txt`) asks every
-    check, the story check too. Keep those on the session's branch until the round ends, and commit the pages for `dev`
-    on a branch cut from `origin/dev`.
+    `python3 agents/orchestrator/pre_push.py --list --base origin/dev` says what is asked. In `agents/work/` pages,
+    lists, pictures and plan files ask the quick checks only, a few seconds; a script there asks the orchestrator's
+    tests too, about ten minutes.
 13. Commit often and push the session's branch: the machine can go at any time.
 
 ### Budget and efficiency

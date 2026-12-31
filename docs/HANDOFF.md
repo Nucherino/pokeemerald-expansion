@@ -12,9 +12,8 @@ the improvements that fit any campaign. The page that stood here at the audit's 
 `agents/results/handoff-dec31.md`.
 
 - **The branches.** `dev` and `master` hold the same state, landed in the evening of Dec 31: all of the work named here.
-  The two changes of the push gate's table are the one part that lands after it ("Working habits"). The first commands
-  of the prompt ("Repository authority: the first half hour") bring the history that the checks need and take in
-  `origin/dev`.
+  The first commands of the prompt ("Repository authority: the first half hour") bring the history that the checks need
+  and take in `origin/dev`.
 - **What Dec 31 brought** (the audit's hours: `agents/results/audit-dec30/ledger.md`, section 10; the afternoon after
   it: section 12).
   - *The first idea round, `ideas-1`, up to its proposals:* 17 audits of the whole game, 12 research papers on other
@@ -149,13 +148,9 @@ The lasting rules are in `CLAUDE.md` and `agents/teams/README.md`.
   and start nothing before `python3 agents/orchestrator/locks.py status` shows no job.
 - Never import `agents/sim/sim.py`. Never run `agents/orchestrator/aggregate.py` on a stored round without `--check`.
   `agents/results/rounds.md` only grows.
-- Two changes of the push gate's table have the owner's yes of Dec 31 (O135 to O137): a round's lists and pictures under
-  `agents/work/` ask the quick checks only (TLS-294), and a change of a trainer, a species or a map asks for the tests
-  that read them (TLS-289, a twentieth check, `game-tables`). They land after this page was written, because a change of
-  that table asks every check. **Look at the two tickets first:** closed and on `dev` means that the gate does it, and
-  the rest of this line is history. If they are not on `dev`, their Log says where the work stands and on which pushed
-  branch; finish and land them with the first bug fix, and until then run those tests by hand after such a change
-  (`docs/WORKFLOWS.md`, "Which checks for which change") and keep lists and pictures of a round off `dev`.
+- A round's lists and pictures under `agents/work/` ask the quick checks only (TLS-294), and a change of a trainer, a
+  species or a map asks for the tests that read them (`game-tables`, the push gate's twentieth check, TLS-289). A figure
+  in those tests that is meant to change is changed in the same work, with the reviewer's word.
 - An agent that reaches its seat's limit of turns reports nothing: the brief names the turn by which it reports.
 - pokecommunity.com and reddit.com refuse an automated reader; web search and smogon.com work. A password never goes
   into the repository, the conversation or notes.
