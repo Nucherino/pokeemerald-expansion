@@ -1,6 +1,6 @@
 # Direction B, three ways: the brief
 
-*Round `ideas-1`, the orchestrator, Dec 31, 2026, 22:10 UTC. The owner chose direction B that evening and asked for different ways
+*Round `ideas-1`, the orchestrator, Dec 31, 2026, about 22:05 UTC. The owner chose direction B that evening and asked for different ways
 to do it. Three writers each write one whole variant from this page. Nothing of the game changes.*
 
 ## What the owner said
@@ -15,7 +15,7 @@ So two things are asked of every variant:
 
 1. **Places.** The fights after the Gyms need places the player has not walked, with something to explore in them. B as written
    uses rooms the player mostly knows (three ruins, the emptied hideout, the storm caves, Mt. Pyre, the Cave of Origin's deep rooms).
-2. **Threat.** The player holds their type's legendary before arc 2 begins (it joins at level 50 in the storm today) and has just
+2. **Threat.** The player holds their type's legendary before arc 2 begins (it joins at level 50 in the storm today; corrected at about 22:21 UTC by the third variant's writer: it ends the storm and then waits on the Sky Pillar at level 50, a fight the player may leave) and has just
    parted Groudon and Kyogre. What can dismissed admins still threaten, and why can the legendary not simply end it?
 
 ## What stands

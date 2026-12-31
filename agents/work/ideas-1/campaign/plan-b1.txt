@@ -1,0 +1,30 @@
+# Direction B, variant B1 "the closed doors". For: python3 agents/orchestrator/level_curve.py --plan THIS
+# Juan stays after the storm (ace 59); arc 2 stands after Badge 8, as in campaign/final-plan-b.txt.
+# The roads of arc 2 run through places that are closed or unvisited today (the ferry, the Desert Underpass, the
+# wreck's lower floor, the Safari's east, the closed Aqua room, Steven's cave, Navel Rock, Faraway Island).
+# name, after Badge, trainers, Pokemon each, their level, share that is required
+# Limits, as in B's plan: the tool still holds today's fights after Badge 8 (12 spot grunts, Maxie, Archie,
+# Victory Road, Wally, the rival, the daily rematches) at today's levels in its last stretch, so the row
+# "League door" is the level before that stretch and "to SIDNEY" the level after it. B1 replaces nearly all of
+# those fights in its own rows, so "League door" is the reading the paper uses.
+# The share of 0.5 on every road is B's own assumption, kept so that the two plans can be compared; Faraway
+# Island is optional (0). The seven Totem fights are not in the tool.
+Mirage Tower, 4, 6, 3, 33, 0.5
+Ferry, 8, 8, 4, 59, 0.5
+Underpass, 8, 14, 4, 61, 0.5
+Desert captain, 8, 1, 6, 63, 1.0
+Wreck floor, 8, 12, 4, 66, 0.5
+Dewford captain, 8, 1, 6, 68, 1.0
+Safari east, 8, 14, 4, 71, 0.5
+Fortree captain, 8, 1, 6, 73, 1.0
+Machine room, 8, 14, 4, 76, 0.5
+Rival and Matt, 8, 2, 6, 79, 1.0
+Stevens cave, 8, 8, 4, 81, 0.5
+Navel Rock, 8, 16, 4, 81, 0.5
+Tabitha and Shelly, 8, 2, 6, 84, 1.0
+Deep seal road, 8, 10, 4, 86, 0.5
+Tabitha at the seal, 8, 1, 6, 88, 1.0
+Faraway Island, 8, 12, 5, 89, 0.0
+Victory Road raised, 8, 12, 3, 80, 0.5
+Wally and rival raised, 8, 2, 6, 89, 1.0
+League door, 8, 1, 1, 1, 0.0
