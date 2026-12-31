@@ -438,6 +438,37 @@ and their records are not kept:
 | S-CAL | `calibration-tests`: `python3 -m unittest discover -s agents/sim/calibration/tests` | M, quiet | 11:59:02, 11:59:05 | none (a script) | **passed**, exit 0, 2.2 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/calibration-tests.json` | none |
 | S-CAL | `calibration-check`: `python3 agents/sim/calibration/check.py` | M, quiet | 11:59:05, 11:59:58 | none (a script) | **passed**, exit 0, 53.4 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/calibration-check.json` | none |
 
+**The sixth landing (after the audit's end, for the owner's word of Dec 31, 12:12): `c7f6bcce`** (Dec 31; a worktree of its own;
+started 14:19:02, ended 14:59:03 UTC). All 19 checks were asked for and all 19 passed at the first try: eighteen on the session's
+machine in 40 minutes, and beside them the story check in five parts, each on a check machine of its own, in 25. The parts' figures
+for tokens are the sessions' own estimates. "Quiet": agents read documents beside it; no other emulator and no build ran here:
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, quiet | 14:19:02, 14:19:03 | none (a script) | **passed**, exit 0, 0.4 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, quiet | 14:19:03, 14:19:06 | none (a script) | **passed**, exit 0, 3.3 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, quiet | 14:19:06, 14:19:07 | none (a script) | **passed**, exit 0, 0.6 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, quiet | 14:19:07, 14:19:11 | none (a script) | **passed**, exit 0, 3.5 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, quiet | 14:19:11, 14:29:03 | none (a script) | **passed**, exit 0, 592.2 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/orchestrator-tests.json` | none |
+| S-TOOLS | `tools`: `python3 tests/tools_check.py` | M, quiet | 14:29:03, 14:30:33 | none (a script) | **passed**, exit 0, 89.4 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/tools.json` | none |
+| S-SIM | `sets`: `python3 agents/sim/check_sets.py` | M, quiet | 14:30:33, 14:30:33 | none (a script) | **passed**, exit 0, 0.4 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/sets.json` | none |
+| S-SIM | `sim-tests`: `python3 -m unittest discover -s agents/sim/tests` | M, quiet | 14:30:33, 14:30:34 | none (a script) | **passed**, exit 0, 0.7 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/sim-tests.json` | none |
+| S-CAL | `calibration-tests`: `python3 -m unittest discover -s agents/sim/calibration/tests` | M, quiet | 14:30:34, 14:30:36 | none (a script) | **passed**, exit 0, 1.9 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/calibration-tests.json` | none |
+| S-CAL | `calibration-check`: `python3 agents/sim/calibration/check.py` | M, quiet | 14:30:36, 14:31:34 | none (a script) | **passed**, exit 0, 58.4 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/calibration-check.json` | none |
+| S-GAME | `build`: `make -j4` | M, quiet | 14:31:35, 14:31:36 | none (a script) | **passed**, exit 0, 1.7 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/build.json` | none |
+| S-UNIT | `unit-tests`: `make check -j4` | M, quiet | 14:31:36, 14:43:14 | none (a script) | **passed**, exit 0, 697.5 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/unit-tests.json` | none |
+| S-GAME | `palettes`: `python3 app/dev_scripts/monotype_rich_palettes.py --check` | M, quiet | 14:43:14, 14:43:22 | none (a script) | **passed**, exit 0, 7.9 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/palettes.json` | none |
+| S-PLAY | `smoke`: `uv run tests/play/smoke.py -j 4` | M, quiet | 14:43:22, 14:44:30 | none (a script) | **passed**, exit 0, 67.9 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/smoke.json` | none |
+| S-MCP | `server`: `uv run tests/play/check_server.py` | M, quiet | 14:44:30, 14:45:19 | none (a script) | **passed**, exit 0, 48.9 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/server.json` | none |
+| S-MCP | `play-tools`: `uv run tests/play/check_play.py` | M, quiet | 14:45:19, 14:58:30 | none (a script) | **passed**, exit 0, 790.8 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/play-tools.json` | none |
+| S-PLAY | `harness`: `uv run tests/play/check_harness.py` | M, quiet | 14:58:30, 14:58:42 | none (a script) | **passed**, exit 0, 11.5 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/harness.json` | none |
+| S-PLAY | `double-ko`: `uv run tests/play/check_double_ko.py` | M, quiet | 14:58:42, 14:59:03 | none (a script) | **passed**, exit 0, 21.2 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/double-ko.json` | none |
+| S-PLAY | `story`, part 1 of 5: `uv run tests/play/story_check.py -j 4 BUG FIGHTING GROUND ROCK` | check machine 1, alone | 14:23:07, 14:48:23 | its session: 0.286M weighted | **passed**, exit 0, 1516.5 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/story.part-1-of-5.json` | none |
+| S-PLAY | `story`, part 2 of 5: `uv run tests/play/story_check.py -j 4 DARK FIRE ICE STEEL` | check machine 2, alone | 14:22:56, 14:46:08 | its session: 0.279M weighted | **passed**, exit 0, 1392.4 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/story.part-2-of-5.json` | none |
+| S-PLAY | `story`, part 3 of 5: `uv run tests/play/story_check.py -j 4 DRAGON FLYING NORMAL WATER` | check machine 3, alone | 14:22:53, 14:47:02 | its session: 0.281M weighted | **passed**, exit 0, 1448.7 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/story.part-3-of-5.json` | none |
+| S-PLAY | `story`, part 4 of 5: `uv run tests/play/story_check.py -j 4 ELECTRIC GHOST POISON` | check machine 4, alone | 14:23:06, 14:41:13 | its session: 0.263M weighted | **passed**, exit 0, 1087.2 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/story.part-4-of-5.json` | none |
+| S-PLAY | `story`, part 5 of 5: `uv run tests/play/story_check.py -j 4 FAIRY GRASS PSYCHIC` | check machine 5, alone | 14:22:52, 14:40:26 | its session: 0.268M weighted | **passed**, exit 0, 1053.9 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/story.part-5-of-5.json` | none |
+
 ## 2. The audit's inspections (no file changed)
 
 | Team | Ticket | Test | Preconditions | Where | Start, end | Tokens | Result | Evidence | Failure class | Reviewer | QA |

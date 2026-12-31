@@ -13,7 +13,7 @@ seen: 1
 found_by: Two documents of the audit's second close-out (Dec 31, 2026)
 evidence: agents/results/audit-dec30/ledger.md
 depends_on: -
-paths: docs/NEXT_SESSION.md, docs/HANDOFF.md, docs/README.md, agents/orchestrator/workflows/README.md
+paths: docs/NEXT_SESSION.md, docs/HANDOFF.md, docs/README.md, agents/orchestrator/workflows/README.md, agents/work/ideas-1/campaign-brief.md, agents/work/ideas-1/next-steps.md
 assignee: the orchestrator
 reviewer: -
 tests: python3 tests/docs_check.py
@@ -47,3 +47,4 @@ real, and that a round's question for players must make sense at any point of th
 - 2026-12-31, orchestrator: proposed to approved. a ticket of documents that changes no rule; the owner's word of Dec 31, 12:12 UTC asks for these files
 - 2026-12-31, orchestrator: assignee set to 'the orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. the prompt's draft is written; the handoff follows
+- 2026-12-31, orchestrator: paths set to 'docs/NEXT_SESSION.md, docs/HANDOFF.md, docs/README.md, agents/orchestrator/workflows/README.md, agents/work/ideas-1/campaign-brief.md, agents/work/ideas-1/next-steps.md' (it was 'docs/NEXT_SESSION.md, docs/HANDOFF.md, docs/README.md, agents/orchestrator/workflows/README.md').
