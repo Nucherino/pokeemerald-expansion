@@ -489,8 +489,7 @@ class Fleet(Folder):
     def test_play_of_a_paid_round(self) -> None:
         """A job that names a round is covered by `dev`'s entry for that round and by nothing else; one that names none
         is covered only by `covers`, which cannot name the players' kinds beside `no end day`."""
-        # without the paid rounds it may hold: this test puts in its own
-        real = re.sub(r"(?ms)^  rounds:\n.*?(?=^machine:\n)", "", (REPO / "agents/config/resources.yaml").read_text())
+        real = (REPO / "agents/config/resources.yaml").read_text()
         entry = ('  rounds:\n    - round: r6\n      kinds: [targeted-play, fleet-share]\n      machines: 2\n'
                  '      until: "2099-01-01T00:00:00Z"\n      approved_on: "2026-12-01"\n      owner_words: "yes, this round"\n')
         self.assertEqual(real.count("\nmachine:\n"), 1)
@@ -558,15 +557,9 @@ class Fleet(Folder):
                 else:
                     self.assert_no_players(done, 3, why)
 
-    def test_the_real_list_authorizes_the_trial_and_nothing_else(self) -> None:
-        """TLS-286: three games to the 2nd Badge, on Dec 31, 2026 only. When the trial is over the list is empty again."""
-        (job,) = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())["jobs"]
-        self.assertEqual((job["id"], job["round"], job["branch"], job["games"], job["owner_yes"]["date"], job["expires"]),
-                         ("trial-dec31", "trial-dec31", "claude/trial-dec31", 3, "2026-12-31", "2026-12-31"))
-        # no session starts after 17:15 UTC (the yes ends at 19:00); the five-hour mark is the one the owner knows, 0.85
-        self.assertEqual(job["settings"], {"TYPES": "STEEL FAIRY FIGHTING", "TAG": "trial31", "MODEL": "haiku", "EFFORT": "high", "LEVELS": "average",
-                                           "STARTERS": "0", "J": "3", "STOP_AT": "1798737300", "END_BADGE": "2", "GAME_KTOKENS": "2500",
-                                           "HOLD_FIVE": "0.85", "HOLD_WEEK": "0.98", "TRAVEL": "mixed", "INTERVIEW": "1"})
+    def test_the_real_list_authorizes_nothing_yet(self) -> None:
+        jobs = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())
+        self.assertEqual(jobs["jobs"], [])
 
 
 class Batch(Folder):

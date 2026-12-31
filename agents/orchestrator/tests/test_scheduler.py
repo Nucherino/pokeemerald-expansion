@@ -183,10 +183,9 @@ class Unapproved(unittest.TestCase):
 
 class AsRecorded(unittest.TestCase):
     """The owner's approval as agents/config/resources.yaml has it: script-only checks, five machines, no end day (the
-    owner, Dec 30, 20:14 UTC), and one paid round, the trial of Dec 31 (TLS-286; AT is on that day, because an entry with a
-    later yes is a fault). A new approval changes these. FIRST is the approval as it stood on Dec 30
+    owner, Dec 30, 20:14 UTC), and no paid round. A new approval changes these. FIRST is the approval as it stood on Dec 30
     before that, in the form with one last moment for everything and the kind sim-share in the list: it reads as it did."""
-    AT, LAST, AFTER = "2026-12-31T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
+    AT, LAST, AFTER = "2026-12-30T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
     COVERED = CHECKS
     FIRST = {**REAL, "spending": {**REAL["spending"], "covers": {"kinds": [*CHECKS, "sim-share"], "machines": 5, "until": LAST}}}
 
@@ -208,8 +207,7 @@ class AsRecorded(unittest.TestCase):
                 self.assertEqual(queue.event("started", "one", self.LAST), f"started on slot {slot}")
 
     def test_a_check_is_planned_and_started_after_the_old_end_day(self) -> None:
-        self.assertEqual(REAL["spending"]["covers"], {"kinds": list(CHECKS), "machines": 5, "until": "no end day"})
-        self.assertEqual([entry["round"] for entry in REAL["spending"]["rounds"]], ["trial-dec31"])
+        self.assertEqual((REAL["spending"]["covers"], REAL["spending"].get("rounds")), ({"kinds": list(CHECKS), "machines": 5, "until": "no end day"}, None))
         for kind in CHECKS:
             for now in (self.AFTER, "2028-03-01T00:00:00Z"):
                 with self.subTest(kind=kind, now=now):
