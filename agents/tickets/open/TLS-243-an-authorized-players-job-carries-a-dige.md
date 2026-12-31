@@ -3,11 +3,11 @@ id: TLS-243
 team: tools
 owner_team: engineering
 title: An authorized players' job carries a digest of its settings
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Heavily recommended: yes, today. Any change after your yes makes the entry invalid until you say yes again. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]
 size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M and from the reviews of TLS-235, TLS-157 and DOC-035
@@ -48,3 +48,5 @@ lists. It changes what authorizes a players' job: the owner's yes.
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-ay.md.
 - 2026-12-31, orchestrator: Needs the owner's yes (it changes what authorizes a players' job); listed for the owner in the audit's final report and the handoff. Not built before. Until it is built, the control is the push gate's guard `approvals` on agents/orchestrator/authorized_jobs.json: a second party reads every change of an authorized entry on its way to `dev`.
 - 2026-12-31, orchestrator: From TLS-216's reviewer (Dec 31; tried with made-up files at 56032ed0): nothing compares the round an authorized players' entry names with the round of the queue's job. A queue job of round r7 whose command is `JOB=r6-fire` is planned, and the play line lets it start under r6's entry in `spending.rounds`; its slot is counted under r7. It cannot start players without any entry. The approval's earlier form had no rounds, so this is not looser than before. It belongs to this ticket's digest (the entry and the job would name the same round), or to a small ticket of its own if this one is not approved.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes, today. Any change after your yes makes the entry invalid until you say yes again. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC

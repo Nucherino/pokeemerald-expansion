@@ -3,11 +3,11 @@ id: TLS-252
 team: tools
 owner_team: engineering
 title: The gate asks the settings check when a file appears beside a script the build runs
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the reviews of TLS-218, TLS-219 and TLS-230, the writers and reviewers of DOC-018, and the audit's own way of working
@@ -48,3 +48,5 @@ generated page follows; one row of the commands document's table "Which checks f
 - 2026-12-31, orchestrator: Passed on from TLS-230's documents (its reviewer's note at dd6012a7): docs/WORKFLOWS.md, 'Which checks for which change', the row that begins 'anything but a document in `app/dev_scripts/`' gives the reason the settings check is asked as 'the names of the tracked Python files outside `app/`'; since TLS-230 the check also reads the names directly in the six folders of `BUILD_FOLDERS`. This ticket changes that row: say it there.
 - 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC

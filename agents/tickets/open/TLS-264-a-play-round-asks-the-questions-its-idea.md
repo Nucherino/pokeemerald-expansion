@@ -7,7 +7,7 @@ status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: 2026-12-31: Best for us: yes, next session. Yes to both. Built first thing in the next session, before the first play test. You see the new sentences before they are used. The audit's end stays where it is. [The option the owner chose, as it was put to them on Dec 31 for this ticket and one other; answered at 04:18 UTC.]
+owner_yes: 2026-12-31: Heavily recommended: today. Your next session can then use it from its first ideas on. [The option the owner chose, as it was put to them on Dec 31; answered at 12:24 UTC.]
 size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: play tests that feed the Story and Art teams, after the owner's request of Dec 31 (what round 4's stored games hold, counted)
@@ -47,3 +47,6 @@ to ask that one.
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bg.md.
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: yes, next session. Yes to both. Built first thing in the next session, before the first play test. You see the new sentences before they are used. The audit's end stays where it is. [The option the owner chose, as it was put to them on Dec 31 for this ticket and one other; answered at 04:18 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. The owner's yes of Dec 31. Not built in this audit, by the owner's own choice: first thing in the next session, before the first play test.
+- 2026-12-31, orchestrator: the owner's yes taken back, approved to proposed: "2026-12-31: Best for us: yes, next session. Yes to both. Built first thing in the next session, before the first play test. You see the new sentences before they are used. The audit's end stays where it is. [The option the owner chose, as it was put to them on Dec 31 for this ticket and one other; answered at 04:18 UTC.]". Reason: the owner answered again on Dec 31 at 12:24 UTC: it is built today instead of in the next session
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: today. Your next session can then use it from its first ideas on. [The option the owner chose, as it was put to them on Dec 31; answered at 12:24 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:24 UTC

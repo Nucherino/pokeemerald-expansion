@@ -7,7 +7,7 @@ status: approved
 resume: -
 priority: normal
 needs_owner: no
-owner_yes: -
+owner_yes: 2026-12-31: Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: follow-ups from the review of TLS-213 and from the comparison of round 4's players (Dec 30, 22:08 UTC)
@@ -49,3 +49,4 @@ follows from its script. It adds a check for more paths and takes none away.
 - 2026-12-30, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29: the orchestrator approves such a ticket itself; it is built with a builder, a reviewer and QA, and listed for the owner in the final report): the gate's table asks for one check on more paths and takes none away
 - 2026-12-31, orchestrator: Seen again (Dec 31, a writer of DOC-037, with the gate's own function on made-up paths): `tools` is not asked for a new Python file under agents/orchestrator/, agents/tickets/, showcase/ or docs/ (it is asked under agents/sim/), so a new import of agents/sim/sim.py there would pass the gate without the check that names it. The same writer: of the rules for the game's folder only the one of unit-tests, smoke and story leaves out `app/**/*.md`; a new document under app/src/monotype/ still asks for the build and the double-KO check (under data/ also the sets check). The commands document says so since DOC-037; whether the table should leave documents out there too is for this ticket's builder to name in its report, not to change unasked.
 - 2026-12-31, orchestrator: Not built before the owner's answer to point 70 of agents/results/audit-dec30/owner-questions-4.md. The orchestrator approved this follow-up itself; on Dec 31 two reviewers that had approved none of the audit's follow-ups found that it brings a new fault of a check, a change of the push gate or a new refusal, or could not rule it out, and the owner's rule of Dec 30 (the ledger, O29) says such a follow-up is asked first. The ticket tool has no way back from approved to proposed, so this line and the handoff hold it. On the owner's yes: `set needs_owner yes`, then `yes` with the owner's words.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]"

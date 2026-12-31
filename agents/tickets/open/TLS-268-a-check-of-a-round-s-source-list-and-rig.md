@@ -3,11 +3,11 @@ id: TLS-268
 team: tools
 owner_team: engineering
 title: A check of a round's source list and rights list
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: the picture of the rounds after the owner's answers of Dec 31, and follow-ups that reviewers and builders passed on
@@ -45,3 +45,6 @@ and every proposals file's citations against the source list. It only reads and 
 - 2026-12-31, orchestrator: Passed on from QA of TLS-257 at 7f5a8d94 (Dec 31): the research guide says 'checked' means read at the source on the day named, but the rights list has no column for a day and the workflow's form allows only yes or no, so the day a licence was read is not recorded. To be decided with this ticket.
 - 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
+- 2026-12-31, orchestrator: The owner's second answer on this rule (Dec 31, 12:28 UTC, point 63): Heavily recommended: list + script. Each piece gets a row: maker, source, licence, and whether we may change it and pass it on. A script checks the list before anything is proposed for the game. [The option the owner chose, as it was put to them on Dec 31; answered at 12:28 UTC.]

@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (406)
+## Complete (407)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -47,6 +47,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-258](archive/TLS-258-a-workflow-script-for-the-steps-of-a-pro.md) | tools | engineering | A workflow script for the steps of a proposal round | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-261](archive/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 | code-reviewer |
 | [TLS-262](archive/TLS-262-a-round-s-reports-answers-and-lost-place.md) | tools | engineering | A round's reports, answers and lost places sorted by team, and what no game met | high | 1 | normal |  | coder-220 | code-reviewer |
+| [TLS-271](archive/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  | coder | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |

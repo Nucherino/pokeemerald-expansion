@@ -3,7 +3,7 @@ id: TLS-271
 team: tools
 owner_team: engineering
 title: A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -46,6 +46,7 @@ guide of the workflows and the research guide say the same.
   missing paths and 0 stale commands.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -62,3 +63,6 @@ guide of the workflows and the research guide say the same.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The orchestrator read the change too. The briefs of audit and proposals allow no web reading and get the sentence with the round's rules; docs/NEXT_SESSION.md says so.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 225749d7ff9f52a723f4355ca794f556ba9f96cc: Ready at 225749d7: research, review and qa briefs carry the page-text sentence and whole web rule; review form and brief agree on own_research and rights; audit and proposals unchanged, dry prompts unchanged; docs, config, evidence, reference and ticket checks clean.
+- 2026-12-31, orchestrator: The line above: QA's own words. Not run by QA, on the orchestrator's word: the two long test suites; the landing runs both. Not tried yet: a real step by the Workflow tool.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

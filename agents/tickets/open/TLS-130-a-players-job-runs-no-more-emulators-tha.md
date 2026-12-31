@@ -7,13 +7,13 @@ status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: 2026-12-30: Best for us: count four. The players' kinds count four emulators, so a job may still ask for four games and nothing else starts beside it. A queue entry starts only the job of its own name. [The option the owner chose, as it was put to them on Dec 30; answered at 19:47 UTC.]
+owner_yes: 2026-12-31: Heavily recommended: yes. The same change, with the two pages added. This answer replaces your yes of Dec 30. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, findings appr-1 (partly) and queue-6 (confirmed) and the verifier's "missed" 2 of locks and queue
 depends_on: -
-paths: agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py
+paths: agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md
 assignee: -
 reviewer: -
 tests: python3 tests/tools_check.py; python3 -m unittest discover -s agents/orchestrator/tests
@@ -47,3 +47,7 @@ it waits for the owner's yes.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2026-12-31, orchestrator: For this ticket's builder, from QA of TLS-131 (Dec 31, at 3674d175): the digest of an entry's yes (scheduler.py, NAMED and `digest_of`) does not name the entry's id, so a yes copied to a second entry is accepted where both entries name the same kind, place, command, commit, ROM, round and last day: QA showed it for two `targeted-play` entries with the same play line (p1 failed and stopped; p2 with p1's yes and digest was handed out). Once a players' entry's `JOB=` must be its own name (this ticket), two entries can no longer share a play line; show that with a test (a yes copied from one players' entry to another is held). A ticket of its own is filed for the id in the digest (research jobs have no command).
 - 2026-12-31, orchestrator: Not built in the audit of Dec 30 and 31, and why (Dec 31, 01:39 UTC). The change cannot be built whole inside this ticket's five paths: the generated page docs/ops/reference/queue-and-locks.md shows each kind's count of emulators and is written from agents/config/resources.yaml, so `python3 agents/orchestrator/reference.py --check` fails once the players' kinds count four and the page is not written again; docs/WORKFLOWS.md is the commands document that would say the new count and that a queue entry starts only the job of its own name. Neither is in the paths, and under the owner's recorded yes the paths may only lose entries (the owner's rule of Dec 30, O43). The orchestrator did not take the yes back to add them: the session's own safety check refused that step, and it was not done another way. The owner decides how the two paths are added (asked in the audit's last report). The notes prepared for its builder are with the audit's records.
+- 2026-12-31, orchestrator: the owner's yes taken back, approved to proposed: "2026-12-30: Best for us: count four. The players' kinds count four emulators, so a job may still ask for four games and nothing else starts beside it. A queue entry starts only the job of its own name. [The option the owner chose, as it was put to them on Dec 30; answered at 19:47 UTC.]". Reason: the owner was asked on Dec 31 whether the two pages the ticket did not list may be added, and answered at 12:21 UTC: the same change with the two pages added, and this answer replaces the yes of Dec 30
+- 2026-12-31, orchestrator: paths set to 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md' (it was 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py').
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes. The same change, with the two pages added. This answer replaces your yes of Dec 30. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC

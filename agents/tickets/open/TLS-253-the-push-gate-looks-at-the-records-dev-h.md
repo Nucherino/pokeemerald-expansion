@@ -3,11 +3,11 @@ id: TLS-253
 team: tools
 owner_team: engineering
 title: The push gate looks at the records `dev` holds, not only at those of the checkout
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]
 size: normal
 seen: 2
 found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the reviews of TLS-218, TLS-219 and TLS-230, the writers and reviewers of DOC-018, and the audit's own way of working
@@ -52,3 +52,5 @@ the script now does.
 - 2026-12-31, orchestrator: One more place for the writer of this ticket's documents (Dec 31, a reviewer of DOC-037): docs/ops/how-to/10-run-the-push-gate.md, step 4, 'It must show new files only (lines starting `??`)' lets a new record file through where `origin/dev` already holds another file of that name; the commands document says since DOC-037 that such a file is not committed but reported.
 - 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC

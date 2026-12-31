@@ -3,11 +3,11 @@ id: TLS-233
 team: tools
 owner_team: engineering
 title: Under an authorized job, a game whose own ROM is not the job's is refused
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Heavily recommended: refuse it. It does not go on. It starts again on the right version or is left out of the round. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (filed Dec 30, 22:32 UTC)
@@ -51,3 +51,5 @@ not refused. The play block is part of the rule that starts players, so this nee
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-au.md.
 - 2026-12-30, orchestrator: found_by set to 'The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (filed Dec 30, 22:32 UTC)' (it was 'The orchestrator, the audit of Dec 30: a follow-up from the build of TLS-133 (Dec 30, 22:33 UTC)').
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: refuse it. It does not go on. It starts again on the right version or is left out of the round. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC

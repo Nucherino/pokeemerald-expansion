@@ -3,11 +3,11 @@ id: TLS-254
 team: tools
 owner_team: engineering
 title: The documents check with `--since`: a file name without a dot, and a path part too long for the disk
-status: proposed
+status: approved
 resume: -
 priority: low
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the reviews of TLS-218, TLS-219 and TLS-230, the writers and reviewers of DOC-018, and the audit's own way of working
@@ -46,3 +46,5 @@ names that are a tracked file's whole name and appear in backticks); the path te
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.
 - 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). For this ticket the readers did not agree (a repair of a script that the push gate uses); the stricter reading is taken. It is approved only on the owner's recorded yes.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC

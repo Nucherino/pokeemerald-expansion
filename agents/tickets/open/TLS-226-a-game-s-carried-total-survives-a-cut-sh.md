@@ -3,11 +3,11 @@ id: TLS-226
 team: tools
 owner_team: player-experience
 title: A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Heavily recommended: yes, today. Tested with made-up files, no player. The limit then holds in those cases too. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]
 size: normal
 seen: 1
 found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews, QA and the fourth landing's guard readers (Dec 30, 20:40 to 21:20 UTC)
@@ -48,3 +48,5 @@ scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-ar.md.
 - 2026-12-30, orchestrator: One more point for this ticket, from the documents' writer and reviewer of TLS-132 (Dec 30), read from the code and not tried: a tool server or an emulator that outlives its session does not count as a living player session, so the next launcher starts a new paid session, which is then refused the run folder while it is in use: a session paid for nothing.
 - 2026-12-30, orchestrator: From QA of TLS-132 (Dec 30, at 56ca01e6): one more way a game's carried total falls short, beside the two this ticket names: on a lost and replaced machine the sessions since the last push are not in the restored total, so a game can end over its bound by more than its last session. It belongs to the owner's choice this ticket asks for.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes, today. Tested with made-up files, no player. The limit then holds in those cases too. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC

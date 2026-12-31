@@ -3,11 +3,11 @@ id: TLS-240
 team: tools
 owner_team: engineering
 title: After a mistaken fresh start on a replaced machine a restored saved game is never backed up again
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Heavily recommended: yes, today. Tested with made-up files only, no player. [The option the owner chose, as it was put to them on Dec 31; answered at 12:24 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M and from the reviews of TLS-235, TLS-157 and DOC-035
@@ -47,3 +47,5 @@ read or written. It changes scripts that write saved games: the owner's yes.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-ay.md.
 - 2026-12-31, orchestrator: Needs the owner's yes (it changes scripts that write saved games); listed for the owner in the audit's final report and the handoff. Not built before.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes, today. Tested with made-up files only, no player. [The option the owner chose, as it was put to them on Dec 31; answered at 12:24 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:24 UTC
