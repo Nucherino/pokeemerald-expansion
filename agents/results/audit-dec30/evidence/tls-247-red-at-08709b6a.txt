@@ -1,0 +1,53 @@
+FF
+======================================================================
+FAIL: test_what_the_owner_set_and_what_must_agree (test_locks.Settings.test_what_the_owner_set_and_what_must_agree)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "agents/orchestrator/tests/test_locks.py", line 865, in test_what_the_owner_set_and_what_must_agree
+    self.assertEqual(sorted(covers["kinds"]), ["build", "gate-part", "play-checks", "script-check", "sim-share", "smoke", "story-check", "unit-tests"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['bui[36 chars]ript-check', 'smoke', 'story-check', 'unit-tests'] != ['bui[36 chars]ript-check', 'sim-share', 'smoke', 'story-check', 'unit-tests']
+
+First differing element 4:
+'smoke'
+'sim-share'
+
+Second list contains 1 additional elements.
+First extra element 7:
+'unit-tests'
+
+  ['build',
+   'gate-part',
+   'play-checks',
+   'script-check',
++  'sim-share',
+   'smoke',
+   'story-check',
+   'unit-tests']
+
+======================================================================
+FAIL: test_the_yes_is_the_callers_and_is_written_as_given (test_sim_jobs.Stored.test_the_yes_is_the_callers_and_is_written_as_given)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "agents/orchestrator/tests/test_sim_jobs.py", line 182, in test_the_yes_is_the_callers_and_is_written_as_given
+    self.assertEqual([line for line in said.splitlines() if line.startswith("the queue would hold")],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     [f"the queue would hold {len(self.jobs(out)):,} of them now: {why}"] if late else [])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['the queue would hold 90 of them now: the[275 chars]ds)'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'the queue would hold 90 of them now: the spending approval does not cover sim-share jobs: it covers script-check, build, unit-tests, smoke, play-checks, story-check, gate-part (spending.covers.kinds); any other job needs an entry for its round, and no entry covers sim-share jobs of the round made-up (spending.rounds)'
+
++ []
+- ['the queue would hold 90 of them now: the spending approval does not cover '
+-  'sim-share jobs: it covers script-check, build, unit-tests, smoke, '
+-  'play-checks, story-check, gate-part (spending.covers.kinds); any other job '
+-  'needs an entry for its round, and no entry covers sim-share jobs of the '
+-  'round made-up (spending.rounds)']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.300s
+
+FAILED (failures=2)
