@@ -76,8 +76,8 @@ Inspect prior evidence, where it is present:
   them: `ledger.md` (its section 4 holds every decision of the owner, word for word), `plan.md`, `registry.md`,
   `risks.md`, `phase7.md`, and the folders `audit/`, `baseline/` and `probe/`
 - `agents/results/rounds.md`, `agents/results/agent_reports.md`, `agents/results/gym_attempts.md`. No stored game was
-  played on the game as it is now (`agents/teams/balance.md`, item 1): they are evidence of how players play, not of
-  today's difficulty
+  played on the game as it is now (`agents/teams/balance.md`, item 1): the stored games are evidence of how players
+  play, not of today's difficulty
 - The calibration reports under `agents/sim/calibration/`, the players' findings, the picture sheets, the
   animation reports and the proposals under `agents/tickets/proposals/`. No picture sheet and no animation report
   is stored in the repository: each is made by its script, and the players' album sheets only on the machine that
@@ -499,20 +499,24 @@ one commit, write the round's row into `agents/results/rounds.md`, and bring `do
 2. The tool tickets that wait. The owner decided on Dec 30 that the three held for after the audit are the first
    work after it, before a player round is asked for: TLS-156 (a saved game at each Badge: the saving only),
    TLS-163 (a check that plays the changed move animations) and TLS-136 (the simulator's worker, built together
-   with the next change of the simulator that moves its fingerprint). On Dec 31 the owner approved TLS-263 and
+   with the next change of the simulator that moves its fingerprint; its yes is asked again first, because the
+   ticket names a test file that does not exist: point 75, below). On Dec 31 the owner approved TLS-263 and
    TLS-264 for this session, before the first play test; TLS-269 (the interviewer between two sessions) goes with
-   them. The handoff lists the other approved ones. They change tools, not what a player meets. Ten of them are
+   them, and so does DOC-052 (a brief for the player-experience team: proposed, and yours to approve). The handoff
+   lists the other approved ones. They change tools, not what a player meets. Ten of them are
    not built before the owner has answered point 70 of `agents/results/audit-dec30/owner-questions-4.md`, and
    no proposed ticket of that page's points 69 and 73 is approved before its answer: the audit found on its last
    day that its orchestrator had passed the tickets of points 69 and 70 without asking, although each may bring a
-   new rule or had to be judged (the handoff names the ten; points 69 and 73 list their own). Ask only this:
+   new rule or had to be judged (the handoff names the ten; points 69 and 73 list their own). The same holds for
+   points 74 to 77, which came after that page was stored and stand in
+   `agents/results/audit-dec30/report.md`, section 10. Ask only this:
    may the research of this phase run beside them (coders work while researchers read), or do they come before
    it? TLS-181 (lists of tools for the seats that only read) is approved and not built: its Log says that the
    research seats' lists must hold the web tools. Whatever the answer, build TLS-181 before any reading seat of
    a round is started, and DOC-038 (three points in the documents beside the animation brief) before the first
    animation round: the handoff gives the same order. Until the owner has answered, the others come before the
    research too, and the audits of Phase 2 count as research: TLS-156 and TLS-163, then TLS-263, TLS-264 and
-   TLS-269, in the order of the handoff's list; TLS-136 waits for the simulator's next change.
+   TLS-269, in the order of the handoff's list; TLS-136 waits for its answer and the simulator's next change.
 3. The research's scope: which hacks and places beyond the portfolio, and what the owner most wants to learn.
 4. How the campaign packages should be shown (tables, maps as pictures, sample dialogue).
 5. Whether a small study with players or the simulator may be asked for during this phase, or only at its end.

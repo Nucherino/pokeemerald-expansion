@@ -355,6 +355,7 @@ there is named with its state.
 
 Beside the fifteen, two things of the teams' own rounds are held by the rules alone, and no script refuses them:
 starting a lead, an inspector or an artist, and running a generator of `app/dev_scripts/` that writes the game's
-pictures or an apply script that writes game data (the art lead's finding ART-F9, confirmed in part). The audit built nothing for it: a
-round starts only on the owner's word, and what a generator writes is seen in `git status` and read by a reviewer
-before it reaches `dev`.
+pictures (the art lead's finding ART-F9, confirmed). The simulator's scripts that rewrite the bosses' data do refuse
+without the owner's yes (`agents/sim/owner_yes.py`, TLS-088). The audit built nothing for the two: a round starts only
+on the owner's word, and what a generator writes is seen in `git status` and read by a reviewer before it reaches
+`dev`.

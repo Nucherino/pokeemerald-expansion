@@ -305,6 +305,8 @@ reviewed and checked each, as it happens.
 | DOC-048 | Two sentences and one picture that the last readers found incomplete | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-049 | One sentence of the next session's prompt and the order in the architecture picture | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator | code-reviewer: accept | ready | complete |
+| DOC-051 | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | orchestrator |  |  | implementing |
+| DOC-052 | A brief for the player-experience team: what its seats read after a play test and what they hand in |  |  |  | proposed |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -477,6 +479,8 @@ reviewed and checked each, as it happens.
 | TLS-276 | The digest's pairing test fails, and no longer skips, when the interviewer's table of topics is missing |  |  |  | proposed |
 | TLS-277 | A run of the push gate that is asked to stop ends, and starts no further check |  |  |  | proposed |
 | TLS-278 | The checks of the players' tools hand their own network settings to the tool server they start |  |  |  | proposed |
+| TLS-279 | The simulator's fingerprint of a fight leaves out the program that steers the emulator |  |  |  | proposed |
+| TLS-280 | Two role files forbid the one ticket command that their checks need |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
