@@ -360,6 +360,16 @@ class Waiting(Machine):
         self.assertEqual(len([line for line in said if line.startswith("an emulator outside the locks")]), 1, said)
         self.assertIn("1 jobs hold locks; 4 of 4 emulators in use", said[-1])
 
+    def test_an_emulator_older_than_the_holder_is_not_one_of_its_number(self) -> None:
+        self.emulator("play-x")  # left by an earlier try of the same id
+        time.sleep(0.05)  # /proc counts starts in ticks: the holder starts in a later one
+        self.take("play-x", "targeted-play", self.one)
+        with self.assertRaisesRegex(locks.LockTimeout, r"4 of this machine's 4 emulators are in use \(play-x 3; 1 started outside the locks: process "):
+            self.take("sheets", "picture-sheets", self.two)
+        # a holder that `leave` wrote has no start to compare with: what carries its mark stays its own
+        self.edited(started="ended", session=self.process(session=True).pid, session_started=None)
+        self.take("sheets", "picture-sheets", self.two)
+
     def test_an_emulator_of_a_job_that_is_counted_with_none_stays_counted(self) -> None:
         self.take("thinking", "research", self.one)
         self.emulator("thinking")

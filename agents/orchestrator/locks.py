@@ -69,7 +69,8 @@ locks until they end; where that cannot be written either, it says so.
 
 Emulators that no lock accounts for (a script started by hand, a player) are counted too, from /proc, so a job
 waits for them as well (one outside a job's sessions that carries a job's mark, as a player's does, is taken as
-one of that job's, as far as its number has room beside those in its sessions; the rest are counted too); the tools
+one of that job's, if it started no earlier than the job's `run` and as far as its number has room beside those in
+its sessions; the rest are counted too); the tools
 themselves are not changed and take no lock when run by hand. That is the limit of this file: it keeps jobs started
 through `run` apart from each other and from what it can see running; it does not stop a person or an agent from starting a tool beside them. `busy` errs on the side of no
 build: any script of agents/sim, tests/play or agents/players that runs in the checkout counts, also one that plays
@@ -487,17 +488,20 @@ class Locks:
 def unaccounted(holders: list[tuple[dict, set]]) -> list[tuple[int, list[str]]]:
     """(pid, command line) of every emulator that no holder's number accounts for. `holders`: each one that holds now,
     with its sessions. An emulator in one of those sessions is accounted for. One outside them all that carries a
-    holder's mark is too, as long as that holder's number has room beside those that run in its sessions."""
-    found, sessions, room = emulators(), set(), {}
+    holder's mark is too, as long as that holder's number has room beside those that run in its sessions, and only if
+    it started no earlier than the holder's `run`: an older one is left from an earlier try of the same id. A record
+    that `leave` wrote names no start, and there the mark alone says."""
+    found, sessions, room, since = emulators(), set(), {}, {}
     for h, own in holders:
         sessions |= own
+        since[h["job"]] = int(h["started"]) if str(h["started"]).isdigit() else None
         room[h["job"]] = h["emulators"] - sum(session in own for _, session, _ in found)
     out = []
     for pid, session, words in found:
         if session in sessions:
             continue
         job = job_of(pid)
-        if room.get(job, 0) > 0 and of_this_folder(pid):
+        if room.get(job, 0) > 0 and of_this_folder(pid) and (since[job] is None or int(started(pid) or -1) >= since[job]):
             room[job] -= 1
         else:
             out.append((pid, words))
