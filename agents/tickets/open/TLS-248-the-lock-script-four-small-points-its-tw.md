@@ -1,0 +1,51 @@
+---
+id: TLS-248
+team: tools
+owner_team: engineering
+title: The lock script: four small points its two reviewers left as notes
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: two follow-ups from the reviews of TLS-222 (the lock script) and TLS-216 (the spending approval)
+evidence: the two reviews of TLS-222 (Dec 31; its Log, and the reviewers' findings as the orchestrator stored them with the audit's records): in `agents/orchestrator/locks.py`, `run()` calls `leave(job, child.pid if rest else None, ...)`, so a holder kept only for detached or outlived programs has the session that `bind()` recorded written over with nothing, where the script before TLS-222 kept it (read from the diff, the race not reproduced); `of_this_folder()` lets an outer `MONOTYPE_JOB_LOCKS` outrank a job's own `MONOTYPE_LOCKS`, so an older `run` started inside a new job has its starting shells judged to be of the outer folder (shown with one made-up shell: counted before, not counted now); the opening text's sentence that begins "Without such a program, a session whose first" says more than the code if read alone (the command's own session is still counted by its number without a mark); `living()` prints "could not stop all that was left of the job" for a holder held only by what outlived a session, where nothing is tried (the second reviewer's probe printed it for two such states)
+depends_on: -
+paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_run_job
+tokens: 0
+---
+
+## What
+TLS-222 was accepted with four notes that change no verdict of today's jobs. Two are about what the script
+remembers or counts in a narrow case, two about its own words. Left as they are, a later reader of a lock's
+record or of the script's lines can be told something that is not so.
+
+## Expected outcome
+A holder's recorded session is written over only when a session is given. A job's own lock folder decides
+which starting shells are its own, also when it runs inside another job. The opening text says which sessions
+its sentence means. The line for a holder that is only outlived says that nothing was tried, and why.
+
+## Proposed change
+`agents/orchestrator/locks.py`: `leave()` keeps the recorded session when it is given none; `of_this_folder()`
+reads the job's own folder first; one sentence of the opening text; the wording of the one line of `living()`.
+One test for each of the first two points in `test_locks.py`. No signal is sent that is not sent today, and no
+holder that is held today is read as gone.
+
+## Accepted when
+- The two new tests fail on the script before and pass after; the script before against the script after over
+  made-up holders (as TLS-222's builder and reviewers did): no state changes its verdict but the two named.
+- No new signal: a try with a shell and a program left behind by a killed `run` ends as it does today.
+- The documents that quote the changed line (`docs/ops/how-to/11-triage-a-failed-lock.md`,
+  `docs/ops/reference/lock-states.md`) are named for the writer, with the old and the new words.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bc.md.
+- 2026-12-31, orchestrator: proposed to approved. a follow-up of a review that changes no rule (the owner's O29 of Dec 30); low priority, not built in this audit (O60)
