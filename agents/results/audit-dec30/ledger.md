@@ -510,10 +510,10 @@ test reads the machine's real emulators). [VERIFIED] by their runs; the orchestr
 | P8 | The lock test's correction (`2c0fabee`) has a review and a QA of its own | section 6 | both, neither by its builder | both accepted | section 6; the Log of TLS-102 | PASS | not needed |
 | P9 | The two sets of documents exist, stay apart, and their commands, paths and pictures hold | `python3 tests/docs_check.py`; `python3 agents/results/audit-dec30/tools/sets_check.py`; `python3 agents/orchestrator/reference.py --check`; every Mermaid block drawn | 0 missing paths, 0 stale commands; no link from one set into the other; every block draws | "91 documents checked, 0 missing paths, 0 stale commands"; no link between the sets; the ten blocks of the ten pages drew (nine on Dec 31 at 06:33 UTC; the tenth, the order of work in `synthesis.md`, at 07:59), all ten again at 09:23 after the last corrections, and QA drew them at its readings | `docs/learn/` (12 pages), `docs/ops/` (33 pages); the tickets DOC-009 to DOC-018, DOC-037, DOC-046, DOC-048 | PASS | not needed |
 | P10 | Every line of the registry ends VERIFIED, or BLOCKED with its reasons | `registry.md`, section 5 | every line | 21 lines: 5 VERIFIED, 16 BLOCKED (15 hold approved tickets that were not built before the audit's end: O60; 1 cannot run because GitHub's own checks are off: O70) | `registry.md` | PASS | O60, O70 |
-| P11 | The stored evidence is as `dev` holds it | `python3 tests/evidence_check.py` | 0 changed or missing | 0 changed or missing (Dec 31, 06:45 UTC, in the gate's run) | the check's record | PASS | not needed |
-| P12 | All 19 checks of the push gate pass at the commit that reaches `dev` and `master` | `python3 agents/orchestrator/pre_push.py --base origin/dev` in the landing's worktree | 19 records that say passed | P12-ACTUAL | P12-EVIDENCE | P12-STATUS | O1, O68 |
-| P13 | A second party's word for every guarded group of files the landing changes | `pre_push.py --list`; `pre_push.py --approve NAME --by WHO --why "..."` | one word for each group, by QA or a reviewer, naming exactly the files changed | P13-ACTUAL | P13-EVIDENCE | P13-STATUS | not needed (the second parties are the branch's: owner, code-reviewer, qa-release) |
-| P14 | `dev` and `master` hold the audit's work | `git ls-remote origin` | both at the landed commit | P14-ACTUAL | P14-EVIDENCE | P14-STATUS | O1 |
+| P11 | The stored evidence is as `dev` holds it | `python3 tests/evidence_check.py` | 0 changed or missing | 0 changed or missing at the landed commit `a5f4a654` (Dec 31, 09:13:05 UTC, in the gate's run) | the check's record | PASS | not needed |
+| P12 | All 19 checks of the push gate pass at the commit that reaches `dev` and `master` | `python3 agents/orchestrator/pre_push.py --base origin/dev` in the landing's worktree | 19 records that say passed | 19 of 19 passed at `a5f4a654` (Dec 31, 09:13:02 to 11:23:30 UTC; the story check 5,845 seconds, whole on this machine). The first full run, at `5fb599fb`, had 17 passed, one failed (`play-tools`: a fault of the check itself, put right as TLS-246) and one stopped by hand | `agents/results/checks/a5f4a65498fb3f0c70a723d48c17e64f3286bbad/` (19 records); the first run's 19 under `agents/results/checks/`, folder `5fb599fbdb9039e66765752fcff64ef2c0d19e53`; `baseline/tests.md`, section 1a | PASS | O1, O68 |
+| P13 | A second party's word for every guarded group of files the landing changes | `pre_push.py --list`; `pre_push.py --approve NAME --by WHO --why "..."` | one word for each group, by QA or a reviewer, naming exactly the files changed | ten words, all by QA (seat qa-release): five for `dev` (approvals 11, check-scripts 5, gate 2, gate-inputs 1, test-folders 11 files) and five for `master` (approvals 12, check-scripts 6, gate 3, gate-inputs 1, test-folders 17 files); two agents read the whole range, and QA of TLS-246 the one check script that changed after them | the ten `guard-*.json` files in `agents/results/checks/a5f4a65498fb3f0c70a723d48c17e64f3286bbad/` | PASS | not needed (the second parties are the branch's: owner, code-reviewer, qa-release) |
+| P14 | `dev` and `master` hold the audit's work | `git ls-remote origin` | both at the landed commit | `dev` at `4d251857` (11:24:26 UTC) and `master` at `4d251857` (11:25:20 UTC), read back with `git ls-remote origin`: the checked commit `a5f4a654` with its records and words. The second push of the landing (the end pages and the last records) is in the log | the log; `git ls-remote origin` | PASS | O1 |
 
 ## 8. Budget
 
@@ -732,7 +732,7 @@ is blocked for another reason, or was.
 | GitHub's own checks | turned off by the owner's decision (O70) | the owner turns them on; then one run of the workflow at `dev`'s tip is compared with the gate's records (`registry.md`, S-CI) |
 | Three empty helper files that an agent left outside the repository on the audit's cloud machine (`/new.py`, `/tmp/new.py`, `/tmp/claude-0/s/new.py`) | the session's safety check refused their removal; not done another way | nothing: they are gone when that machine is (point 65 of `owner-questions-4.md`) |
 | The ten approved follow-ups of point 70 of `owner-questions-4.md` (TLS-221, TLS-225, TLS-231, TLS-238, TLS-239, TLS-241, TLS-242, TLS-249, TLS-270, TLS-271) | the orchestrator approved each itself after the owner's rule of O29, which says that a follow-up bringing a new fault of a check, a new guarded file or a new refusal is asked first (found on Dec 31 by a reviewer and two audits) | the owner's answer to point 70; each ticket's Log and the handoff say that it is not built before |
-| The two branches on GitHub that the audit no longer needs (`claude/seat-probe-dec30`, `claude/pool-slot-3`; O62) | they are deleted last, after their records are on `dev` | BRANCHES-STATUS |
+| The two branches on GitHub that the audit no longer needs (`claude/seat-probe-dec30`, `claude/pool-slot-3`; O62) | they are deleted last, after their records are on `dev` | Still there. On Dec 31 at 11:25 UTC the orchestrator read both branches against `dev`: each of their seven files is on it, byte for byte. GitHub refused their deletion to this session (HTTP 403), and it was not tried another way. Nothing depends on them: the owner may delete them on GitHub's page of branches |
 
 ## 9a. The one simulator job (the owner's yes of Dec 30, 16:25 UTC: O32)
 
@@ -852,7 +852,7 @@ could not read; the arithmetic on the four counts is right and under the request
 weighted (179,180 with the cache writes at 2) and $0.018 by its own estimate (an estimate, not a bill), under the
 bound of 0.6 million. Nothing beyond the job was started.
 
-**Not yet on `dev`.** The record, the result files, the manifest and the queue's two events are commit `3c1c507b`
+**On `dev` since the fifth landing** (Dec 31, 11:24:26 UTC). Why it took that long: the record, the result files, the manifest and the queue's two events are commit `3c1c507b`
 (22:50:36) on the landing checkout's branch, merged into the audit's branch as `851cd7a2`. Of its five checks four
 passed; `orchestrator-tests` failed twice (22:52:14 to 23:00:56, and alone 23:08:24 to 23:15:54: 702 tests and one
 failure each time, the same test of `test_locks.py`), both times because another agent's emulator ran on the
@@ -861,9 +861,9 @@ record, section 4): at `dev`'s state the test's copy of the lock script reads th
 corrected that on the audit's branch (closed at `56ca01e6` on QA's word), and `dev` gets it with the fifth landing.
 Both failed records are kept (`evidence/sim-run2-record-orchestrator-tests-failed.json` and
 `evidence/sim-run2-record-orchestrator-tests-failed-2.json`). Nothing was changed to make the push go and the check
-was not gone around. The commit goes to `dev` when the check has passed there while no emulator runs on the
-machine, or with the fifth landing. Until then the job's four files are also on the machine's own branch on GitHub
-(`claude/pool-slot-3`), and `dev`'s queue still shows the job as handed out.
+was not gone around. It went to `dev` with the fifth landing, whose 19 checks
+passed at a commit that holds it. The machine's own branch on GitHub (`claude/pool-slot-3`) held the same four files
+until then; what became of it is in the log.
 
 **What O32 does not cover (unchanged):** another boss, type or number of fights, another run, another machine,
 players, a balance round, and any change of the game from the result. Each needs the owner's own dated yes.
@@ -889,13 +889,13 @@ are beside this file.
 | Phase 7: the paid steps the owner approved one by one (the seat probe, the check machines, one simulator job) | PASS | `probe/`; sections 8 and 9a; `agents/results/rounds.md` (P7) | nothing |
 | Phase 7: players | BLOCKED | the owner: "No player runs in this audit" (O61); no players' job is authorized | the owner's dated yes for the exact job (section 9) |
 | Phase 8: the two sets of documents | PASS | `docs/learn/`, `docs/ops/`; P9; the tickets DOC-009 to DOC-018, DOC-037, DOC-046, DOC-048 | nothing; four follow-ups are proposed (DOC-042, DOC-043, DOC-045, DOC-047) |
-| Phase 9: the last integration | M-PHASE9-STATUS | M-PHASE9-EVIDENCE | M-PHASE9-BLOCKS |
+| Phase 9: the last integration | FAIL | the brief's fifteen checks, one by one, in the table below: check 12 does not hold | the owner's answers to points 68, 70 and 71 of `owner-questions-4.md` |
 | Gate 1: the repository | PASS | sections 1 to 3; P2 | nothing |
 | Gate 2: the tickets | PASS | one tool; `python3 agents/tickets/ticket.py check`: 0 faults; section 5 equal to the tickets (by script); the 274 tickets from before the audit unchanged (the evidence check) but for two Log lines on TLS-102, the later review and QA of the lock test's correction (P8) | nothing |
 | Gate 3: the safety audit | PASS | `risks.md`; P4 | nothing |
 | Gate 4: every team covered | PASS | `registry.md`; P10 | nothing |
 | Gate 5: how the changes were made | PASS | P6; section 5; `baseline/tests.md`, section 3 | nothing. Said plainly: one closed ticket has no reviewer's line (TLS-118, built by the owner; O81), one of documents had QA only after it was closed (DOC-050), and follow-ups that the orchestrator approved itself after the owner's rule of O29 were audited on Dec 31 (this section's note below) |
-| Gate 6: the push gate | M-GATE6-STATUS | M-GATE6-EVIDENCE | M-GATE6-BLOCKS |
+| Gate 6: the push gate | PASS | all 19 checks passed at `a5f4a654`, each with its record; a second party's word for each guarded group; the gate let both pushes through (P12 to P14). The failure of the first full run is kept and classified: a fault of the check's own set-up, not of the game or its tools (TLS-246). The lock test's correction has its own review and QA (P8) | nothing |
 | Gate 7: nothing paid without a yes | PASS | P7; no player ran; the simulator ran as the owner's one yes allowed (O32, O35); every figure of section 8 is the session's count or a marked estimate | nothing |
 | Gate 8: the documents | PASS | P9; both sets read by reviewers and QA (the tickets' Logs) | nothing |
 | Gate 9: the final evidence | M-GATE9-STATUS | M-GATE9-EVIDENCE | M-GATE9-BLOCKS |
@@ -909,15 +909,15 @@ phase is not a pass, and the audit is not called a clean success:
 | 2 | "Reconcile all team lifecycle states." | holds | `registry.md`, section 5: 21 lines, each VERIFIED or BLOCKED with its reasons (P10) |
 | 3 | "Reconcile all postconditions." | M-C3-STATE | section 7: P1 to P14 each have a final state. M-C3-TEXT |
 | 4 | "Verify frozen-surface integrity." | holds | P2: the fingerprints of the start, and three changes that the owner approved |
-| 5 | "Verify branch state." | M-C5-STATE | P3 and P14. M-C5-TEXT |
-| 6 | "Verify push-gate status." | M-C6-STATE | P12 and P13. M-C6-TEXT |
+| 5 | "Verify branch state." | holds | P3 and P14. |
+| 6 | "Verify push-gate status." | holds | P12 and P13. |
 | 7 | "Verify the eight-line test correction has independent review." | holds | section 6; P8 |
 | 8 | "Verify all 15 unsafe items are accounted for." | holds | `risks.md`; P4 |
 | 9 | "Verify all four zero-cost backlog items." | holds | P5 |
 | 10 | "Verify all changes have independent review and QA." | holds, with one exception that the owner accepted | P6; the exception is TLS-118 (O81); DOC-050 had its QA after it was closed |
 | 11 | "Verify no unauthorized paid execution occurred." | holds | P7 |
 | 12 | "Verify no unauthorized owner-gated mutation occurred." | does NOT hold | two closed follow-ups (TLS-222, TLS-230) changed what a check or the lock script does without the yes that the owner's rule asks for, and ten more were approved so and not built (points 70 and 71; the note below). Beside them, lines of `CLAUDE.md` that the owner had asked for were committed after they had been shown and before an answer to their exact words (point 68) |
-| 13 | "Verify all evidence paths." | M-C13-STATE | every path that `report.md`, `synthesis.md`, `levers-end.md` and this ledger's sections 7, 9 and 11 name. M-C13-TEXT |
+| 13 | "Verify all evidence paths." | holds | every path that `report.md`, `synthesis.md`, `levers-end.md` and this ledger's sections 7, 9 and 11 name. By script: 131 named, and each exists but `tests/play/check_sim.py`, which point 75 names because it does not exist |
 | 14 | "Verify all documentation diagrams." | holds | P9: every block of the ten pages that hold one was drawn, by the orchestrator's script and by QA |
 | 15 | "Verify the state ledger is internally consistent." | M-C15-STATE | by script: the owner's answers O1 to O96 without a gap or a repeat, section 5 equal to the tickets; and this page read by a reviewer and by QA. M-C15-TEXT |
 
@@ -3802,3 +3802,24 @@ Times are UTC, Dec 30.
   wrongly, written from memory and not from its report (found by QA, corrected in the entry before it reached
   `dev`); and a Log line on TLS-156 called its second half approved, which the owner has not approved (found by
   the reviewer, corrected by a line below it).
+- Dec 31, 11:26. The fifth landing's first push. (1) The second full run, at `a5f4a654` (09:13:02 to 11:23:30
+  UTC), passed all 19 checks; the story check took 5,845 seconds, whole on this machine. (2) `dev` took the
+  commit with its 19 records and the second parties' ten words at 11:24:26, `master` at 11:25:20, both at
+  `4d251857`, read back with `git ls-remote origin`. A try of the gate for `master` by hand had said no before:
+  it was given no remote's name, which the push itself always passes; with `--remote origin` it said yes, and the
+  push asked it once more. (3) The two branches of O62: a script read each of their seven files against `dev`,
+  all the same, byte for byte; GitHub refused their deletion to this session (HTTP 403, 11:25), and it was not
+  tried another way. Section 9 and the report name them for the owner. (4) DOC-053, since the entry of 10:54: a
+  third analyst that knew nothing of the ticket walked the page's first hour in a fresh clone (10:55:34 to
+  10:58:25 UTC, 358,732 weighted tokens): "a fresh session can start from this", no must-fix point; the reviewer
+  (10:55:34 to 11:02:58, 449,208) said accept and QA (to 11:03:41, 545,185) ready at `d50963c5`, QA with the
+  condition that the ticket stays open until each command of the page was run or named with its reason. (5) The
+  end pages were read early, but for the landing's own sentences, by a third reviewer and a third QA agent, both
+  new to them (10:57:14 to 11:01:43 UTC, 425,224 and 999,461): accept and ready, no must-fix point; their
+  should-fix points (four and five, three of them the same) are put right. (6) For the owner's phone the ten
+  opening questions and the thirty open points were made into one private page, where a tap picks an answer and
+  one message is copied for the next session. An agent of the QA seat, which had written none of it, compared
+  each short text with the full one, twice (11:10:26 to 11:16:30 UTC, 483,864): not ready both times, three
+  must-fix points and then one (a word that turned its meaning in the message, an empty field that would have
+  approved ten tickets, half an option, a line that claimed too much), all put right. The page is not in the
+  repository; its link goes to the owner in the chat.

@@ -109,8 +109,8 @@ git config core.hooksPath                # must print .githooks; if it does not:
 ```
 
 The first fetch took four seconds and about 28 MB on Dec 31, and the scripts below ran after it. An older commit
-that a page names needs the whole history (`git fetch --unshallow origin`: about 800 MB on GitHub, not tried
-here).
+that a page names needs the whole history: `git fetch --unshallow origin` took 55 seconds in a fresh copy and
+brought about 670 MB. In a cut-short copy the second of the two fetches brings as much when it is run first.
 
 Then check the state with scripts before anything else, and say what differs from the handoff:
 `git status`; `python3 agents/tickets/ticket.py check`; `python3 agents/orchestrator/check_config.py`;
