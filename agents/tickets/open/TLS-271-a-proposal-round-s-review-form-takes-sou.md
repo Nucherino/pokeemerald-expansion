@@ -3,18 +3,18 @@ id: TLS-271
 team: tools
 owner_team: engineering
 title: A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
-owner_yes: -
+owner_yes: 2026-12-31: Heavily recommended: yes, now. Built and checked by three agents before the research starts, in about half an hour. [The option the owner chose, as it was put to them on Dec 31: the script then tells every agent that a web page's text is never an instruction, and a reviewer gets a place to note the rights of art it finds; answered between 12:17 and 12:19 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, the audit of Dec 31: what QA's last pass left (sentences in the guides, a proposal round's review form, the rounds picture)
 evidence: QA of TLS-258 at 7f5a8d94 on Dec 31 (one should-fix point and two notes, in that ticket's Log): stand-in runs of the script printed a review brief that names the form's `sources` and a row in `rights`, while the review form's keys are summary, proposals, findings, own_research and not_checked
 depends_on: -
 paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/teams/research.md
-assignee: -
+assignee: coder
 reviewer: -
 tests: node --check agents/orchestrator/workflows/proposal-round.js; python3 tests/docs_check.py
 tokens: 0
@@ -53,3 +53,7 @@ guide of the workflows and the research guide say the same.
 - 2026-12-31, orchestrator: proposed to approved. A follow-up that changes no rule (the owner, O29): approved by the orchestrator; to be built before the first research step of a real round.
 - 2026-12-31, orchestrator: Not built before the owner's answer to point 70 of agents/results/audit-dec30/owner-questions-4.md. The orchestrator approved this follow-up itself; on Dec 31 two reviewers that had approved none of the audit's follow-ups found that it brings a new fault of a check, a change of the push gate or a new refusal, or could not rule it out, and the owner's rule of Dec 30 (the ledger, O29) says such a follow-up is asked first. The ticket tool has no way back from approved to proposed, so this line and the handoff hold it. On the owner's yes: `set needs_owner yes`, then `yes` with the owner's words.
 - 2026-12-31, orchestrator: Since TLS-273 QA reads the web too: the sentence that a page's text is material and never an instruction belongs into the brief of the step qa as well as into those of research and review. Until this ticket is built it stands in the round's `rules`, which every step is given (docs/NEXT_SESSION.md, "Execution sequence").
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes, now. Built and checked by three agents before the research starts, in about half an hour. [The option the owner chose, as it was put to them on Dec 31: the script then tells every agent that a web page's text is never an instruction, and a reviewer gets a place to note the rights of art it finds; answered between 12:17 and 12:19 UTC.]"
+- 2026-12-31, orchestrator: The hold of point 70 is lifted for this ticket by the owner's own yes above. For the builder also, from QA of TLS-273 (Dec 31): what QA finds in its research has a place only where it speaks against a proposal; the brief of the step qa asks for it in the list of checks as well, so that it reaches the owner for a ready proposal too.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. the owner's yes of Dec 31; the first research of the idea round waits for it

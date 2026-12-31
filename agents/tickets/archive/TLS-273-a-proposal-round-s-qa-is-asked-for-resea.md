@@ -3,7 +3,7 @@ id: TLS-273
 team: tools
 owner_team: engineering
 title: A proposal round's QA is asked for research of its own, and its form takes it
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -41,6 +41,7 @@ teams' guide say the same. It shares its script with TLS-271: build the two one 
 - Until it is built, `docs/NEXT_SESSION.md` tells the orchestrator to give QA that task itself.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -53,3 +54,6 @@ teams' guide say the same. It shares its script with TLS-271: build the two one 
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Read by the orchestrator too, before the reviewer: only the step qa changes. At the merge the orchestrator wrapped one line of the guide and changed what had become untrue in docs/NEXT_SESSION.md and agents/teams/research.md; the handoff's lists follow at the wave's end. Not tried: a run by the Workflow tool.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit cec5c962c2339f4bf2bc57aafb41d653d1174f6b: QA at cec5c962: only the qa step changes; stand-in runs, dry and real, fill own_research; required checks pass. No sentence outside the handoff still says QA's research is missing. Notes only.
+- 2026-12-31, orchestrator: The line above: QA's own words. Its first note goes to TLS-271, which changes the same script: a place for what QA found (the other approach, the other view) also where a proposal is ready. The ticket's own test node --check cannot fail on this script; QA compiled its body as an async function, which does fail on a broken copy.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

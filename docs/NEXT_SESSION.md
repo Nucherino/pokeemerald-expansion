@@ -482,7 +482,7 @@ the script does not do by itself:
   see beside it. The leads get the texts among their `papers`; an inspector looks at the mockups, and the lead
   gets its list.
 
-Its QA step asks QA for research of its own on each major proposal, as its `review` step asks a reviewer (TLS-273,
+The script's QA step asks QA for research of its own on each major proposal, as its `review` step does (TLS-273,
 built after the audit): you add the rows of both to the round's `sources.csv`.
 
 It was tried with made-up reports only: start with the audit of ONE team, Story, on which everything else hangs,
