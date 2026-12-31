@@ -3,7 +3,7 @@ id: TLS-264
 team: tools
 owner_team: player-experience
 title: A play round asks the questions its idea round left open
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -54,3 +54,9 @@ to ask that one.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built today (the owner, 12:24 UTC)
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit b1a9b6eeff19969344449f59ebf841f0dbfed290: Second look: the unclosed quote, the NUL and the double quotes are now left out with a line, and good rows are still asked. Without the file the call is unchanged. A backslash is only a note.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. First look: fix (an unclosed quote or a NUL in the file stopped the interviewer); put right by the builder. The commit adds the two document sentences and wraps lines; the interviewer's 22 tests passed again in the main checkout.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, orchestrator: For whoever uses it first: the second 'Accepted when' (the owner's yes for the first list) cannot be shown before a round has a list. The orchestrator runs a list through round_questions() before showing it, writes questions without double quotes or backslashes, and only ones that make sense at any point of the game: a question is asked the first time its topic comes up.
