@@ -16,8 +16,9 @@ estimate that was not executed; [U] is not known.
 |---|---|---|
 | Games | 18: each of the 18 types once, to the 8th Badge | 126: seven a type |
 | Machines | 6 cloud sessions, three types each (`J=3`), each on a branch of its own | 18, one a type |
-| Who plays | one model for all 18 games: the owner's choice (section 2) | 108 games by Haiku at high effort, 18 by Sonnet at low |
-| Interviewer | one a machine (`INTERVIEW=1`), eight topics in turn | one a machine |
+| Who plays | one model for all 18 games. The seat `player-experience.player` is Haiku at high effort (`agents/config/models.yaml`); another model only if the owner's yes names it (section 2) | 108 games by Haiku at high effort, 18 by Sonnet at low |
+| Interviewer | one a machine (`INTERVIEW=1`), eight topics in turn; its seat is Haiku at medium effort | one a machine, Sonnet then |
+| Caretaker | one cloud session a machine, the seat `caretaker` (Haiku, medium) | the same |
 | Where the games end | `END_BADGE=8` | all games reached 8 Badges [V] |
 | The bound for one game | `GAME_KTOKENS`, section 2 | none: the bound did not exist |
 | The week's holds | `HOLD_FIVE=0.85 HOLD_WEEK=0.80`, as in round 4 | the same |
@@ -49,7 +50,8 @@ of the round's 24 tickets from its 18 games, 13 from the 108 Haiku games); the m
 alone made the difference. Which model plays is the owner's (`owner-questions-4.md`, point 10).
 
 Beside the players [E, from round 4's row: 18 machines, 126 games]: the interviewers cost about $6 and the
-machines' caretakers about $23 there; with 6 machines, about a third of each. The reading afterwards (each team
+machines' caretakers about $23 there; with 6 machines, about a third of each, and less for the interviewers,
+whose seat is a smaller model now. The reading afterwards (each team
 reads its part with `agents/orchestrator/team_digest.py`, the leads propose tickets) is a round of the teams and
 is asked for with it.
 
@@ -86,6 +88,19 @@ authorized list: all four were tried with stand-in files only (`docs/WORKFLOWS.m
 4. The round is collected from the branches (`docs/WORKFLOWS.md`, "A round's evidence"), each team reads its
    part, and the owner gets the round's row for `agents/results/rounds.md` with what it cost.
 
-## 5. What this page does not ask for
+## 5. The rest of what the owner's brief asks of a request for paid work
+
+| | |
+|---|---|
+| Teams and seats | player experience: `player-experience.player` (18 games), `player-experience.interviewer` (6), `caretaker` (6); the orchestrator starts the machines and reads them |
+| Tokens not served from the cache | not known for players [U]: the launcher's report counts weighted tokens only |
+| Cloud resources | 6 cloud sessions of the environment the check machines use, 6 branches `claude/TAG-...`; about 19 sessions ran at once in round 4 before a start was refused [V, `docs/HANDOFF.md`] |
+| Time | a game of round 4 took 10 to 12 hours of play at the median [V, the table's `play_hours`]; three games run at once on a machine, so about half a day after the staged start [E] |
+| Safety checks | the play line starts nothing unless `dev` holds the job with the owner's dated yes, its last day, branch, commit, ROM and every required setting, and a spending approval that covers it [V]; the bound for one game; the week's two holds; a failed players' job gets no second try from the queue [V]; saved games are pushed every 15 minutes and not written over by a replaced machine [V, tried with stand-ins] |
+| Stopping and cleanup | the orchestrator ends a machine's cloud session with the session tool; its saved games and reports are on its branch up to the last push. Taking the job off the list on `dev` keeps a machine from starting it again. **Not defined in the repository:** a command that stops the player sessions a dead launcher left running (`docs/WORKFLOWS.md`, "Players", says so). Tokens spent cannot be taken back; the game itself is not changed by a play test |
+| It succeeded when | 18 games ended at the 8th Badge or at their bound, each with its reports; the manifest of the round's collection names no fault; every team's part of the digest was read; the cost is in the round's row |
+| It failed when | the first machine's games do not start or start twice; a game runs past its bound by more than one session; a saved game is lost; the interviewer answers for a game that is not running. Then no further machine starts, the fault becomes a ticket, and the owner is told what was spent |
+
+## 6. What this page does not ask for
 
 A full round of 126 games; a simulator job on a cloud machine; any change of the game. Each keeps its own yes.

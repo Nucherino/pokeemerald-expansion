@@ -40,10 +40,12 @@ measured from round 4's stored games, no player ran). A single report is about a
 report that can be acted on costs about 4.5 cents from the Haiku line and about 26 cents from the Sonnet line.
 A Sonnet game found more for each game: 12 of the round's 24 tickets have a report from its 18 games, 13 from
 the 108 Haiku games, and each line found things the other did not (6 and 7 tickets). The two lines also
-differed in effort and in games a type, so the measure cannot say the model alone made the difference.
-- A (usual practice): one default, as the ticket proposes: a fleet plays with Haiku at high effort unless the
-  owner's yes for the round names another model and why. Rounds then compare with each other and with rounds 1
-  to 4.
+differed in effort and in games a type, so the measure cannot say the model alone made the difference. The
+owner's table of seats (Dec 30) gives the player's seat Haiku at high effort, so another model is an exception
+that a yes must name.
+- A (usual practice): one default, as the ticket proposes and the seats table says: a fleet plays with Haiku at
+  high effort unless the owner's yes for the round names another model and why. Rounds then compare with each
+  other and with rounds 1 to 4.
 - B (best fit): no default: every yes for a play test names its model, and the request recommends one each time
   from what the last round showed. For the first small play test of 18 games that is Sonnet at low effort, the
   line that found more for each game in round 4 (its 18 games cost $61.11 then).
