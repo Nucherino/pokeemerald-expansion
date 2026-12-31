@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Direction C, final plan, in level_curve.py's own formula: python3 model_c.py [--md]
+
+It reads agents/orchestrator/level_curve.py (its Game, Member and trainers_of) and the game's files, and does what
+the tool's --plan cannot: fights of today that C raises are raised in place (every level of the team moved by the same
+number), fights C moves are moved, fights C drops are dropped, and Juan comes last. It reads only and starts nothing.
+A model, not a measurement: no wild battles, every member there from the start, species not evolved with the level.
+"""
+import sys
+from pathlib import Path
+
+REPO = Path("/home/user/pokeemerald-expansion")
+sys.path.insert(0, str(REPO / "agents/orchestrator"))
+import level_curve as lc  # noqa: E402  (a reader and a formula; it starts nothing)
+
+NEW_ROAD = None  # set to a number to replace the required share of every new road (not of bosses)
+
+
+def raised(team, top):
+    """The team with every level moved so that its highest is `top`."""
+    move = top - max(level for _, level in team)
+    return [(y, max(min(level + move, 100), 2)) for y, level in team]
+
+
+def run(game, growth, share, new_road=None, boost=1.0, legend=False, extra=0, size=6):
+    table = lc.growth_table(game.root, growth)
+    member = lc.Member(game, table, boost=boost)
+    sent, y = 1 / 6, game.average_yield(45)
+    weight = min(6, size) / size
+    today = lc.trainers_of(game)
+    by = {name: (team, need) for rows in today for name, team, need in rows}
+    out = []
+
+    def fight(team, need=1.0):
+        fought = need + (1 - need) * share
+        for foe_yield, level in team:
+            member.fight(foe_yield, level, sent, fought * weight)
+
+    def road(count, each, level, need):
+        if new_road is not None:
+            need = new_road
+        for _ in range(count):
+            fight([(y, level)] * each, need)
+
+    def stretch(rows, drop=(), lift=None):
+        for name, team, need in sorted(rows, key=lambda t: sum(level for _, level in t[1]) / len(t[1])):
+            if name in drop:
+                continue
+            if lift and name in lift:
+                team = raised(team, lift[name])
+            fight(team, need)
+
+    def rung(name, today_top, top, note=""):
+        out.append((name, today_top, top, member.level, note))
+
+    def boss(name, top, required=True):
+        team = raised(game.team(name), top)
+        rung(name, max(level for _, level in game.team(name)), top)
+        if required:
+            fight(team)
+        else:
+            fight(team, 0.0)
+
+    names = [s["boss"] for s in lc.STRETCHES]
+    # Badges 1 to 4: as today.
+    for index in range(4):
+        stretch(today[index])
+        boss(names[index], max(level for _, level in game.team(names[index])))
+    # 2 The Dry Post, then Norman.
+    rung("2 Route111 and the tower's foot: 10 trainers (new)", None, 32)
+    road(10, 3, 32, 0.5)
+    rung("2 Tabitha, the Dry Post (new)", None, 35)
+    fight([(y, 35)] * 5)
+    stretch(today[4])
+    boss("NORMAN_1", 38)
+    # 3 The Wreck (optional), then Winona.
+    rung("3 the Wreck: 6 trainers (new, optional)", None, 41)
+    road(6, 3, 41, 0.0)
+    rung("3 Matt, the Wreck (new, optional)", None, 44)
+    fight([(y, 44)] * 5, 0.0)
+    stretch(today[5])
+    boss("WINONA_1", 44)
+    # 4 Two wakings, then Tate and Liza. Archie's fight of the Seafloor Cavern is fought on Mt. Pyre.
+    rung("4 Mt. Pyre and the hideouts: 10 trainers (new)", None, 48)
+    road(10, 3, 48, 0.6)
+    rung("4 Archie, Mt. Pyre (today's Seafloor fight, moved)", 50, 50)
+    fight(game.team("ARCHIE"))
+    lift = {"TABITHA_MAGMA_HIDEOUT": 48, "MAXIE_MAGMA_HIDEOUT": 51, "MATT": 52}
+    for name in lift:
+        rung(f"4 {name} (raised in place)", max(level for _, level in game.team(name)), lift[name])
+    stretch(today[6], lift=lift)
+    boss("TATE_AND_LIZA_1", 55)
+    # 5 The clash: today's Space Center and Seafloor grunts; the pair at 58 on the ids of today's pair.
+    sea = [row for row in today[7] if not row[0].startswith(("GRUNT_SPACE", "GRUNT_SEAFLOOR"))
+           and row[0] not in ("MAXIE_MOSSDEEP", "TABITHA_MOSSDEEP", "SHELLY_SEAFLOOR_CAVERN", "ARCHIE")]
+    where = trainer_maps(game)
+    currents = [row for row in sea if where.get(row[0], "").startswith(("Route132", "Route133", "Route134"))]
+    gym = [row for row in sea if where.get(row[0], "").startswith("SootopolisCity")]
+    routes = [row for row in sea if row not in currents and row not in gym]
+    stretch([row for row in today[7] if row[0].startswith(("GRUNT_SPACE", "GRUNT_SEAFLOOR"))])
+    stretch(routes)  # Route126 to Route131 and whatever else of today's stretch, at today's levels
+    rung("5 Tabitha and a Magma grunt, the clash (today's pair, raised)", 52, 58)
+    fight([(y, 58)] * 12)
+    if legend:  # the type's legendary: caught at 50 after the clash, a slow grower, in the six from here on
+        member = lc.Member(game, lc.growth_table(game.root, 'slow'), level=50, boost=boost)
+    # 6 Marked Hoenn.
+    rung("6 storm crews, Marked Hoenn: 12 trainers (new)", None, 60)
+    road(12, 3, 60, 0.5)
+    # 7 The Watch: seven Leaders on their rematch teams, ace 62 to 70 by Posts held; four are needed.
+    leaders = [n for n in ("ROXANNE_5", "BRAWLY_5", "WATTSON_5", "FLANNERY_5", "NORMAN_5", "WINONA_5", "TATE_AND_LIZA_5")]
+    for held, name in enumerate(leaders):
+        if held == 0:
+            rung("7 the Posts: 35 trainers, five a Post (new)", None, 65)
+        road(5, 3, 65, 0.4)  # five trainers a Post, then its Leader
+        top = min(62 + 2 * held, 70)
+        if held in (0, 3, 6):
+            rung(f"7 Watch Leader at the {('first', 0, 0, 'fourth', 0, 0, 'seventh')[held]} Post held (rematch team)", 62, top)
+        fight(raised(game.team(name), top), 1.0 if held < 4 else 0.0)
+    # 8 The Trench, 9 The Furnace.
+    rung("8 Seafloor Cavern: 22 trainers (new)", None, 73)
+    road(22, 3, 73, 0.5)
+    rung("8 Matt, the Trench (new)", None, 76)
+    fight([(y, 76)] * 6)
+    rung("9 Magma Hideout: 22 trainers (new)", None, 77)
+    road(22, 3, 77, 0.5)
+    rung("9 Tabitha, the Furnace (new)", None, 81)
+    fight([(y, 81)] * 6)
+    # 10 The keepers' hall: the currents' 24 trainers raised behind a gate; the last keeper's three at the party's level.
+    rung("10 the currents: Route132 to Route134's 24 trainers (raised behind the gate)", 35, 82)
+    for name, team, need in currents:
+        fight(raised(team, 82), 0.5 if new_road is None else new_road)
+    hall = max(member.level, 85)
+    rung("10 the last keeper's three, the hall (new; the party's level, 85 at least)", None, hall)
+    fight([(y, hall)] * 3)
+    # 11 The lock, then Juan.
+    rung("11 the last crews on Mt. Pyre: 8 trainers (new)", None, 87)
+    road(8, 4, 87, 0.75)
+    rung("11 Sootopolis Gym's 10 trainers (raised)", 50, 87)
+    for name, team, need in gym:
+        fight(raised(team, 87), need)
+    boss("JUAN_1", 90)
+    # 12 Ever Grande: the spots' wardens, Victory Road, Wally, the rival.
+    last = today[8]
+    rung("12 the 12 grunts at the six spots (raised; three spots needed)", 54, 90)
+    for name, team, need in last:
+        if name.startswith("GRUNT_SPOT_"):
+            fight(raised(team, max(level for _, level in team) + 36), need)
+    rung("12 Maxie, Terra Cave, and Archie, Marine Cave (wardens, raised, optional)", 55, 92)
+    fight(raised(game.team("MAXIE_TERRA_CAVE"), 91), 0.0)
+    fight(raised(game.team("ARCHIE_MARINE_CAVE"), 92), 0.0)
+    rung("12 Victory Road's 16 trainers (raised)", 57, 91)
+    for name, team, need in last:
+        if where.get(name, "").startswith("VictoryRoad"):
+            fight(raised(team, max(level for _, level in team) + 34), need)
+    road(extra, 3, 90, 0.0)  # --extra: more optional trainers before the League, three at 90 each
+    rung("12 Wally, Victory Road (raised)", 64, 91)
+    fight(raised(dict((n, t) for n, t, _ in last)["wally 2"], 91))
+    rung("12 the rival, the League's door (raised)", 66, 92)
+    fight(raised(dict((n, t) for n, t, _ in last)["rival 6"], 92))
+    for name, top in (("SIDNEY", 93), ("PHOEBE", 94), ("GLACIA", 96), ("DRAKE", 95), ("WALLACE", 97)):
+        boss(name, top)
+    return out
+
+
+def trainer_maps(game):
+    import re
+    where = {}
+    for scripts in sorted((game.root / "app/data/maps").glob("*/scripts.inc")):
+        text = scripts.read_text(encoding="utf-8")
+        for line in re.findall(r"^\s*(?:trainerbattle(?!_rematch)\w*|multi_2_vs_\d)\s+([^@\n]*)", text, re.M):
+            for name in re.findall(r"\bTRAINER_(\w+)", line):
+                where.setdefault(name, scripts.parent.name)
+    return where
+
+
+def main():
+    game = lc.Game(REPO)
+    runs = [("MF all", "medium-fast", 1.0, None), ("MF 3/4", "medium-fast", 0.75, None), ("MF forced", "medium-fast", 0.0, None),
+            ("MF forced, new roads 1 in 10", "medium-fast", 0.0, 0.1),
+            ("S all", "slow", 1.0, None), ("S 3/4", "slow", 0.75, None), ("S forced", "slow", 0.0, None)]
+    made = [run(game, growth, share, road) for _, growth, share, road in runs]
+    if '--more' in sys.argv:
+        door = lambda rows: next(r[3] for r in rows if r[0] == 'SIDNEY')
+        for label, kw in (('MF 3/4', dict(growth='medium-fast', share=0.75)), ('S all', dict(growth='slow', share=1.0)), ('S 3/4', dict(growth='slow', share=0.75))):
+            for extra in range(0, 400):
+                if door(run(game, extra=extra, **kw)) >= 100:
+                    print(label, 'reaches 100 at the door with', extra, 'more optional trainers of three at 90 (fought at that share)'); break
+            else:
+                print(label, 'not with 400 more')
+        for label, kw in (('S all, friendship x1.2', dict(growth='slow', share=1.0, boost=1.2)), ('S 3/4, friendship x1.2', dict(growth='slow', share=0.75, boost=1.2)), ('MF 3/4, friendship x1.2', dict(growth='medium-fast', share=0.75, boost=1.2)),
+                          ('legendary (slow, from 50 at the clash), six MF all', dict(growth='medium-fast', share=1.0, legend=True)), ('legendary, six MF 3/4', dict(growth='medium-fast', share=0.75, legend=True)), ('legendary, forced', dict(growth='medium-fast', share=0.0, legend=True)),
+                          ('roster of 48, MF all', dict(growth='medium-fast', share=1.0, size=48)), ('fluctuating all', dict(growth='fluctuating', share=1.0)), ('medium-slow all', dict(growth='medium-slow', share=1.0)), ('medium-slow 3/4', dict(growth='medium-slow', share=0.75))):
+            rows = run(game, **kw)
+            print(label, '| at Juan', next(r[3] for r in rows if r[0] == 'JUAN_1'), '| at Sidney', door(rows), '| at Wallace', rows[-1][3])
+        return
+    print("|Rung|Top today|Top in C|" + "|".join(name for name, *_ in runs) + "|")
+    print("|--|--|--|" + "--|" * len(runs))
+    for row in zip(*made):
+        name, old, new = row[0][0], row[0][1], row[0][2]
+        tops = {r[2] for r in row}
+        shown = str(new) if len(tops) == 1 else f"{min(tops)} to {max(tops)}"
+        print(f"|{name}|{old if old is not None else 'none'}|{shown}|" + "|".join(str(r[3]) for r in row) + "|")
+
+
+if __name__ == "__main__":
+    main()

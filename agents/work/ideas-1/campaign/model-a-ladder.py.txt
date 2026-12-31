@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Direction A's final ladder, rung by rung. A scratch model, not the project's tool.
+
+It imports agents/orchestrator/level_curve.py (read-only: the game's files, formula and trainers) and does what that
+tool cannot: give each of today's trainers a new level, and walk the fights after Juan in a stated order. The stand-in
+for re-levelling is the balance seat's and the evidence reviewer's: a trainer's top goes to its stretch's boss less 3,
+the rest of the team keeps its distance. Named fights get the levels of NAMED. Not modelled: levels climbing map by map,
+evolved species (yields stay today's), wild battles, the spots' legendaries, trainers that block the road.
+
+    python3 ladder_a.py            the ladder, the party's level on reaching each rung
+"""
+import sys
+from pathlib import Path
+
+REPO = Path("/home/user/pokeemerald-expansion")
+sys.path.insert(0, str(REPO / "agents/orchestrator"))
+import level_curve as lc  # noqa: E402
+
+TOPS = {"ROXANNE_1": 11, "BRAWLY_1": 16, "WATTSON_1": 27, "FLANNERY_1": 37, "NORMAN_1": 41, "WINONA_1": 54,
+        "TATE_AND_LIZA_1": 64, "JUAN_1": 74, "SIDNEY": 92}
+LEAGUE = {"SIDNEY": 92, "PHOEBE": 93, "GLACIA": 95, "DRAKE": 94, "WALLACE": 96}
+UNDER = 3
+TODAY = "--today" in sys.argv  # no re-levelling, nothing new: must give the tool's own numbers
+# named fights: the top level of the team (a rival's or Wally's lead)
+NAMED = {
+    "rival 3": 20, "wally 1": 21,  # as today: the owner lowered Route 110 by hand
+    "TABITHA_MT_CHIMNEY": 31, "MAXIE_MT_CHIMNEY": 33,
+    "SHELLY_WEATHER_INSTITUTE": 48, "rival 4": 51,
+    "TABITHA_MAGMA_HIDEOUT": 57, "MATT": 59, "MAXIE_MAGMA_HIDEOUT": 60, "rival 5": 60,
+    "TABITHA_MOSSDEEP": 64, "MAXIE_MOSSDEEP": 69, "SHELLY_SEAFLOOR_CAVERN": 66, "ARCHIE": 70,
+    "MAXIE_TERRA_CAVE": 77, "ARCHIE_MARINE_CAVE": 79, "wally 2": 89, "rival 6": 91,
+}
+GRUNT_TOP, LEADER_AGAIN, VICTORY_ROAD = (72, 78), 87, (84, 88)
+# new fights: (name, after Badge, trainers, Pokemon each, top level, required share)
+NEW = [
+    ("Tower in the sand", 4, 10, 3, 37, 0.0), ("Tabitha on the tower", 4, 1, 5, 39, 0.0),
+    ("The salvage", 5, 7, 3, 44, 0.0), ("Matt on the wreck", 5, 1, 5, 46, 0.0),
+]
+# chapter 6: (place, trainers, Pokemon each, top, share that blocks the way if the place is one of the two chosen)
+PLACES = [["Sidney's place: DesertUnderpass", 12, 4, 79, 0.5], ["Phoebe's place: MtPyre_Exterior", 10, 4, 81, 0.5],
+          ["Glacia's place: ShoalCave", 12, 4, 83, 0.5], ["Drake's place: MeteorFalls_B1F", 12, 4, 85, 0.5]]
+
+
+def shift(team, top):
+    d = top - max(level for _, level in team)
+    return [(y, min(max(level + d, 2), 100)) for y, level in team]
+
+
+def walk(game, table, share, boost=1.0, log=None):
+    member = lc.Member(game, table, boost=boost)
+    sent, fy = 1 / 6, game.average_yield(45)
+    seen = []
+
+    def fight(team, need):
+        fought = need + (1 - need) * share
+        for y, level in team:
+            member.fight(y, level, sent, fought)
+
+    def rung(name, top):
+        seen.append((name, top, member.level))
+
+    leader = None
+    for badge, (part, rows) in enumerate(zip(lc.STRETCHES, lc.trainers_of(game))):
+        boss = part["boss"]
+        for y, level in leader or []:
+            member.fight(y, level, sent, 1.0)
+        for name, after, count, each, top, need in NEW:
+            if after == badge and not TODAY:
+                rung(name, top)
+                for _ in range(count):
+                    fight([(fy, top)] + [(fy, top - 1)] * (each - 1), need)
+        if TODAY:
+            for name, team, need in sorted(rows, key=lambda t: sum(l for _, l in t[1]) / len(t[1])):
+                fight(team, need)
+            rung(boss, max(l for _, l in game.team(boss)))
+            leader = game.team(boss)
+            continue
+        if boss != "SIDNEY":
+            made = []
+            for name, team, need in rows:
+                top = max(l for _, l in team)
+                if badge >= 2 and not TODAY:  # the opening, to Brawly, stays as it is
+                    top = NAMED.get(name, max(top, TOPS[boss] - UNDER))
+                made.append((name, shift(team, top), need))
+            for name, team, need in sorted(made, key=lambda t: sum(l for _, l in t[1]) / len(t[1])):
+                if name in NAMED:
+                    rung(name, NAMED[name])
+                fight(team, need)
+            rung(boss, TOPS[boss])
+            leader = shift(game.team(boss), TOPS[boss])
+            continue
+        # after Juan, in this order
+        by = {name: (team, need) for name, team, need in rows}
+        grunts = sorted(n for n in by if n.startswith("GRUNT_SPOT_"))
+        rung("six spots: grunts", "%d to %d" % GRUNT_TOP)
+        for i, n in enumerate(grunts):
+            top = GRUNT_TOP[0] + round(i * (GRUNT_TOP[1] - GRUNT_TOP[0]) / max(len(grunts) - 1, 1))
+            fight(shift(by[n][0], top), by[n][1])
+        for n in ("MAXIE_TERRA_CAVE", "ARCHIE_MARINE_CAVE"):
+            rung(n, NAMED[n])
+            fight(shift(by[n][0], NAMED[n]), by[n][1])
+        for place, count, each, top, need in PLACES:
+            rung(place, top)
+            for _ in range(count):
+                fight([(fy, top), (fy, top - 1), (fy, top - 1), (fy, top - 2)][:each], need)
+        again = [n for n in by if n.endswith("_5")]
+        rung("Leaders again (4 of 8)", LEADER_AGAIN)
+        for n in again:
+            fight(shift(by[n][0], LEADER_AGAIN), by[n][1])
+        road = sorted((n for n in by if n not in grunts and n not in again and n not in NAMED),
+                      key=lambda n: max(l for _, l in by[n][0]))
+        rung("Victory Road", "%d to %d" % VICTORY_ROAD)
+        for i, n in enumerate(road):
+            top = VICTORY_ROAD[0] + round(i * (VICTORY_ROAD[1] - VICTORY_ROAD[0]) / max(len(road) - 1, 1))
+            fight(shift(by[n][0], top), by[n][1])
+        for n in ("wally 2", "rival 6"):
+            rung(n, NAMED[n])
+            fight(shift(by[n][0], NAMED[n]), by[n][1])
+        for b in ("SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"):
+            rung(b, LEAGUE[b])
+            for y, level in shift(game.team(b), LEAGUE[b]):
+                member.fight(y, level, sent, 1.0)
+        if log is not None:
+            log.append(sorted(n for n in by))
+    return seen
+
+
+if __name__ == "__main__":
+    game = lc.Game(REPO)
+    cols = [("medium-fast", s) for s in (0, 0.5, 0.75, 1)] + [("slow", s) for s in (0, 0.5, 0.75, 1)]
+    runs = [walk(game, lc.growth_table(REPO, g), s) for g, s in cols]
+    print(f"{'rung':36}{'top':>9}  " + " ".join(f"{g[:2].upper() if g != 'medium-fast' else 'MF'}{s:<4}" for g, s in cols))
+    for i, (name, top, _) in enumerate(runs[0]):
+        print(f"{name:36}{str(top):>9}  " + " ".join(f"{r[i][2]:<6}" for r in runs))
+    if TODAY:
+        sys.exit(0)
+    at = lambda run, who="SIDNEY": [l for n, _, l in run if n == who][0]
+    for g in ("slow", "fluctuating"):
+        print(g, "all, friendship x1.2 from the start, at Sidney:", at(walk(game, lc.growth_table(REPO, g), 1, boost=1.2)))
+    for g in lc.GROWTH:
+        tab = lc.growth_table(REPO, g)
+        least = next((s / 100 for s in range(0, 101) if at(walk(game, tab, s / 100)) >= 100), None)
+        print(f"{g:12} at Sidney: required only {at(walk(game, tab, 0))}, half {at(walk(game, tab, .5))}, "
+              f"three quarters {at(walk(game, tab, .75))}, all {at(walk(game, tab, 1))}; least share for 100: {least}")
+    rows = lc.trainers_of(game)
+    opt = sum(1 - need for part in rows for _, _, need in part) + sum(c * (1 - n) for _, _, c, _, _, n in NEW) \
+        + sum(c * (1 - n) for _, c, _, _, n in PLACES)
+    must = sum(need for part in rows for _, _, need in part) + sum(c * n for _, _, c, _, _, n in NEW) + sum(c * n for _, c, _, _, n in PLACES)
+    print("optional fights in all: %.0f, story-required: %.0f (Leaders and the League's five not counted)" % (opt, must))
+    tab = lc.growth_table(REPO, "medium-fast")
+    keep = [p[4] for p in PLACES]
+    for label, needs in (("no place required (the gate as today)", (0, 0, 0, 0)), ("the two lowest places", (1, 1, 0, 0)),
+                         ("the two highest places", (0, 0, 1, 1)), ("all four", (1, 1, 1, 1))):
+        for p, n in zip(PLACES, needs):
+            p[4] = n
+        print(f"medium-fast, required only, {label}: at Sidney {at(walk(game, tab, 0))}; three quarters {at(walk(game, tab, .75))}")
+    for p, n in zip(PLACES, keep):
+        p[4] = n

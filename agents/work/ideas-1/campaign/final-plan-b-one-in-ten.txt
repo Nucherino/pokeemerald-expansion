@@ -1,0 +1,25 @@
+# Direction B, second final text. For: python3 agents/orchestrator/level_curve.py --plan THIS
+# Juan stays after the storm (ace 59); arc 2 stands after Badge 8. The four rematch tiers of the earlier plan are
+# gone: the Leaders' rematch stays today's daily fight and is not counted here.
+# name, after Badge, trainers, Pokemon each, their level, share that is required
+# Limits: the tool still holds today's fights after Badge 8 (12 spot grunts, Maxie, Archie, Victory Road, Wally,
+# the rival, the daily rematches) at today's levels in its last stretch, so the row "League door" is the level
+# before that stretch and "to SIDNEY" the level after it. B replaces nearly all of those fights in its own rows,
+# so "League door" is the reading the paper uses; the balance seat's model of the earlier plan lies 2 above it.
+Mirage Tower, 4, 6, 3, 33, 0.1
+Harbour, 8, 4, 4, 58, 0.1
+Desert road, 8, 12, 4, 60, 0.1
+Desert captain, 8, 1, 6, 62, 1.0
+Dewford road, 8, 12, 4, 64, 0.1
+Dewford captain, 8, 1, 6, 66, 1.0
+Fortree road, 8, 12, 4, 68, 0.1
+Fortree captain, 8, 1, 6, 70, 1.0
+Machine rooms, 8, 14, 4, 73, 0.1
+Rival and Matt, 8, 2, 6, 76, 1.0
+Storm caves, 8, 12, 4, 78, 0.1
+Tabitha and Shelly, 8, 2, 6, 80, 1.0
+Deep seal road, 8, 10, 4, 82, 0.1
+Tabitha at the seal, 8, 1, 6, 84, 1.0
+Victory Road raised, 8, 12, 3, 77, 0.1
+Wally and rival raised, 8, 2, 6, 85, 1.0
+League door, 8, 1, 1, 1, 0.0
