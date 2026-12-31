@@ -1,0 +1,14 @@
+# The round `ideas-1` (audits and research, Dec 31, 2026)
+
+The working papers of the first idea round ([the teams' guide](../../teams/README.md), "A proposal round"). It began on Dec 31, 2026 on the
+owner's yes of 12:16 and 12:43 UTC; its first half (audits and research) was done that day, its second half (proposals, reviews, QA, the
+owner's picks) belongs to the next session.
+
+| File or folder | What |
+|---|---|
+| [`direction.md`](direction.md) | the owner's direction and answers; every agent reads it first |
+| `evidence/` | tables made by scripts from the game's files and round 4's stored games, before any agent read |
+| `audit/` | one paper a part of a team: what is there, what is weak, what is not known |
+| `research/` | one paper a team: what other hacks do and what their players say |
+| `sources.csv`, `rights.csv` | every source read, and every piece of art from outside with its rights ([research.md](../../teams/research.md)) |
+| `ledger.md` | the round's own ledger: agents, seats, costs, decisions, what is open |

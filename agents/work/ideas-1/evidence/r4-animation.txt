@@ -1,0 +1,5 @@
+r4, team animation: 0 answers, 1 reports, 0 hints, 0 stops
+a floor, by fixed rules (the opener of a question, the kind and the words of a report): nothing here understands an entry.
+a play round cannot show this: no player sees motion or hears sound, so nothing in a round speaks for or against an animation.
+lines and files not read: 0
+grass-average-2-r4e/bugs.md:20  (issue, Badges 8, EverGrandeCity_HallOfFame) The Hall of Fame and credits take a long time to get through: after ...

@@ -3,7 +3,7 @@ id: TLS-268
 team: tools
 owner_team: engineering
 title: A check of a round's source list and rights list
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: the picture of the rounds after
 evidence: `agents/teams/research.md` (the columns of `sources.csv` and `rights.csv`; "No file of a piece enters the repository before its row says yes to all three"): the rule is held by nobody but the reader
 depends_on: -
 paths: agents/orchestrator/research_check.py, agents/orchestrator/tests/test_research_check.py, agents/teams/research.md
-assignee: -
+assignee: coder
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_research_check
 tokens: 0
@@ -48,3 +48,5 @@ and every proposals file's citations against the source list. It only reads and 
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
 - 2026-12-31, orchestrator: The owner's second answer on this rule (Dec 31, 12:28 UTC, point 63): Heavily recommended: list + script. Each piece gets a row: maker, source, licence, and whether we may change it and pass it on. A script checks the list before anything is proposed for the game. [The option the owner chose, as it was put to them on Dec 31; answered at 12:28 UTC.]
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built today on the owner's yes, in a worktree of its own

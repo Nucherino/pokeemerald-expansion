@@ -3,7 +3,7 @@ id: TLS-263
 team: tools
 owner_team: player-experience
 title: A Badge's review looks at the game through one team's eyes in turn, and a report can name its team
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: play tests that feed the Story 
 evidence: `agents/mcp/play/books.py`, the note after a Badge (a review and one screen; nothing on the story, the words or the places); `agents/mcp/play/notes.py`, `bug` (kinds bug, issue, idea, review, ui, interview; no team); round 4's stored games: 1,144 reviews, 3 ideas
 depends_on: -
 paths: agents/mcp/play/books.py, agents/mcp/play/notes.py, tests/play/check_play.py, agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py
-assignee: -
+assignee: coder
 reviewer: -
 tests: uv run tests/play/check_play.py; cd agents/orchestrator/tests && python3 -m unittest test_team_digest
 tokens: 0
@@ -55,3 +55,5 @@ of the round: the owner sees the note's new sentences first.
 - 2026-12-31, orchestrator: tests set to 'uv run tests/play/check_play.py; cd agents/orchestrator/tests && python3 -m unittest test_team_digest' (it was 'uv run tests/play/check_play.py').
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: all three. Built today with exactly these words. The Story, Text and Maps teams then get reports of their own from every game. [The option the owner chose, as it was put to them on Dec 31, with these three sentences, one asked in turn: Story: "Tell the story so far in two sentences: what has happened, and why you are going where you are going." Words: "Quote the line of text that was hardest to understand, and say what you took it to mean. If every line was clear, say so." Place: "Name the one place you remember best or got lost in, and say why."; answered at 12:24 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:24 UTC
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built today on the owner's yes, in a worktree of its own

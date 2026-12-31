@@ -3,7 +3,7 @@ id: TLS-267
 team: tools
 owner_team: art
 title: One table of every map, and a map drawn as a picture
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: the picture of the rounds after
 evidence: `agents/teams/maps.md` ("No script puts them in one table yet, and none draws a map as a picture: neither is built"); `agents/saved_runs/*/status.json` holds the places each game entered (125 for one full game of round 4)
 depends_on: -
 paths: agents/orchestrator/map_table.py, agents/orchestrator/tests/test_map_table.py, agents/teams/maps.md
-assignee: -
+assignee: coder
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_map_table
 tokens: 0
@@ -49,3 +49,5 @@ out of reach, taken in the emulator from a saved game by a script.
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built today on the owner's yes, in a worktree of its own

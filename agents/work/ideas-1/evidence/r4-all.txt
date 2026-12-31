@@ -1,0 +1,41 @@
+r4: 126 games; 959 interview answers, 2186 reports, 206 hints, 1799 stops
+lines and files not read: 0
+by team (an entry can stand under several):
+  balance: 0 answers, 399 reports, 0 hints, 0 stops
+  story: 0 answers, 294 reports, 206 hints, 0 stops
+  text: 0 answers, 74 reports, 0 hints, 0 stops
+  maps: 0 answers, 169 reports, 206 hints, 1799 stops
+  sprites: 0 answers, 43 reports, 0 hints, 0 stops
+  ui: 0 answers, 619 reports, 0 hints, 0 stops
+  animation: 0 answers, 1 reports, 0 hints, 0 stops
+  bugs: 0 answers, 103 reports, 0 hints, 0 stops
+  tools: 0 answers, 0 reports, 0 hints, 1799 stops
+reports under several teams: 278; under no team: 781
+answers without an opener (no team): 959; with a topic the table does not hold: 0
+what no game met:
+  places: 209 entered; 310 of 519 maps entered by no game (--team maps names them)
+    by group: TownsAndRoutes 1, IndoorLittleroot 2, IndoorOldale 3, IndoorDewford 3, IndoorLavaridge 3, IndoorFallarbor 6, IndoorVerdanturf 7, IndoorPacifidlog 6, IndoorPetalburg 3, IndoorSlateport 7, IndoorMauville 3, IndoorRustboro 9, IndoorFortree 5, IndoorLilycove 17, IndoorMossdeep 6, IndoorSootopolis 10, IndoorEverGrande 4, IndoorRoute104 1, IndoorRoute111 2, IndoorRoute114 1, IndoorRoute116 1, IndoorRoute121 1, Dungeons 42, IndoorDynamic 61, SpecialArea 89, IndoorRoute104Prototype 2, IndoorRoute109 1, IndoorRoute110 10, IndoorRoute113 1, IndoorRoute123 1, IndoorRoute119 1, IndoorRoute124 1
+  topics without any answer: the fight, your team, training, the story, the words, the places, the pace, what you saw
+    answers at 0/1/2/3/4/5/6/7/8 Badges:
+    the fight: 0 (0/0/0/0/0/0/0/0/0)
+    your team: 0 (0/0/0/0/0/0/0/0/0)
+    training: 0 (0/0/0/0/0/0/0/0/0)
+    the story: 0 (0/0/0/0/0/0/0/0/0)
+    the words: 0 (0/0/0/0/0/0/0/0/0)
+    the places: 0 (0/0/0/0/0/0/0/0/0)
+    the pace: 0 (0/0/0/0/0/0/0/0/0)
+    what you saw: 0 (0/0/0/0/0/0/0/0/0)
+  screens, by the ui reports that name each: the START menu 85, the party screen and the menu on one Pokémon 100, a Pokémon's summary, every page 100, the bag, two pockets 112, the battle screen with FIGHT open (in your next battle) 71, a Pokédex entry, every page 80, the quest log (START, QUESTS) 128, the DexNav 23, the PC's boxes (in a Pokémon Center) 42, a shop's list (in a Mart) 42, the PokéNav's map 81, the trainer card and the Options (look, change nothing) 38
+    named by none: none
+  pictures: 2186 reports keep one (0 name one that is not stored); by team: balance 399, story 294, text 74, maps 169, sprites 43, ui 619, animation 1, bugs 103, no team 781
+    agents/results/album/ is not there: no sheet
+how it sorted:
+a floor, by fixed rules: nothing here understands a report. An answer goes by its question's opener "About X:";
+a report by its kind (ui to ui, bug to bugs) and, any kind, by these words (* a stem):
+  balance: too hard, too easy, too strong, too weak, unfair*, spike, spikes, grind*, over level*, overlevel*, under level*, underlevel*, steamroll*, pushover, overpowered, impossible, trivial*
+  story: story*, scene, scenes, cutscene*, cut scene*, plot, villain*, motive*, lore, team aqua, team magma
+  text: typo, typos, dialog*, text box*, textbox*, message box*, wording, worded, spelled, spelling, misspel*, grammar, garbled, glyph*, overflow*, line break*, cut off text, cut off label, cut off word, text is cut off
+  maps: maze*, dead end*, backtrack*, back track*, gym puzzle*, gym's puzzle*, puzzle room*, floor puzzle*, door puzzle*, trap puzzle*, boulder puzzle*, strength puzzle*, detour*, ledge*, warp*, stairs, ladder*, signpost*, where to go, way back, way out, way through, way forward, got lost, felt lost, no path, blocked path, blocked way
+  sprites: sprite*, palette*, clipped, clipping, blob, misplaced, silhouette*, graphics
+  animation: animat*, flicker*
+a hint goes to story and maps; a stop is counted by place for maps and tools.
