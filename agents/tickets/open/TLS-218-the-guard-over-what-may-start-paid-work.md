@@ -3,7 +3,7 @@ id: TLS-218
 team: tools
 owner_team: engineering
 title: The guard over what may start paid work also names what the players' starters load, and the queue's file
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the ledger of the audit, section 4, rows O52 and O67 (the owner, Dec 3
 depends_on: TLS-215
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md, docs/WORKFLOWS.md, docs/ops/how-to/16-investigate-a-check-script-change.md
 assignee: coder-211
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -61,3 +61,7 @@ It changes a rule of the push gate: the owner's yes.
 - 2026-12-31, doc-keeper-200: Fix pass of TLS-218: 3 should-fix put right (step 3 of a given-up candidate asks the word; the word before master is for the batch's own file list; guide 16 says pushes to dev or master); a3e4f107, 1d84e1fa, 88a2cc95; document checks and test_routing pass.
 - 2026-12-31, code-reviewer: verdict accept for commit 88a2cc95579d3cd9381cb6afde0db59cf5b3402a: Second look at TLS-218 at 88a2cc95: accept. The three findings are put right and match the gate in a made-up repository (dev, master, another branch); the fourteen paths match the table; docs, reference, config, ticket checks and test_routing pass; only the two documents differ from 32e45ed7.
 - 2026-12-31, orchestrator: The five lines above are the agents' own (five agents, 469,430 tokens by the workflow's own count): two writers, one after another, wrote the nine points into the commands document and guide 16 on a branch that holds this ticket's reviewed code; a reviewer that wrote none of them said `fix` (three sentences: the push of a given-up candidate did not ask for the word; an older sentence said the word is always given once more before `master`; the guide said every push where the gate judges only `dev` and `master`); a third writer put them right; the second look accepts at 88a2cc95 and tried the three in a made-up repository. The writers changed the builder's words where the gate does less than they said: a word already given for the same commit and the same files counts again, so the batch to `master` does not always need a new one. Left as it is, on the reviewer's note: guide 16, step 5, 'A batch for `master` is asked again, counted from `master`' (the next paragraph of the guide says to look first whether `dev` already holds the commit's word). Next: merged as one commit, code and documents.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit 65f5dea4 (code as reviewed at 1f3cbb3d, documents as accepted at 88a2cc95); its tests run on the merged state
+- 2026-12-31, orchestrator: Merged as ONE commit 65f5dea428b77cbfab51a67db25a209dd0dde46b (Dec 31, 02:36 UTC): five files; the table, its test and the generated page are the blobs the code's reviewer accepted at 1f3cbb3d, the commands document and guide 16 the blobs the second look accepted at 88a2cc95. Tests on the merged state, run by the orchestrator in the main checkout: `cd agents/orchestrator/tests && python3 -m unittest test_routing test_reference`: Ran 70 tests in 23.941s, OK (02:36:32 to 02:36:56 UTC); `python3 -m unittest test_pre_push`: Ran 73 tests in 67.970s, OK (02:37:11 to 02:38:19 UTC); `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; the settings check: five lines, 0 faults each; `ticket.py check`: 449 tickets, 0 faults; the evidence check: 0 changed or missing. The guard is new for the landing: the push of this commit to `dev` changes a guarded table (guards `gate` and `test-folders` ask for a second party's word), and from then on every push to `dev` or `master` that changes the queue's file asks for the word for `approvals`.
+- 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the files are the blobs the reviewers accepted; QA follows in the next batch
