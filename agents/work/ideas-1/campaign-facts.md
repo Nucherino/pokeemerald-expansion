@@ -1,9 +1,10 @@
 # Campaign facts
 
 Facts only: a place or thread listed here is not a recommendation. Papers lie in `agents/work/ideas-1/`: audits **A-plot**, **A-shape** (story 1, 2), **A-town**, **A-sea**,
-**A-dung** (maps 1 to 3), **A-grow**, **A-boss** (balance 1, 2), **A-eng**, **A-tool**; research **R-**. **CHK** = `agents/work/ideas-1/checks.md`, right where a paper
-differs. **ANS-** = `agents/work/ideas-1/answers/`, five papers written the same afternoon on what a campaign depends on (**levels**, **places**, **lines**, **faults**,
-**forced**), with their own [`checks.md`](answers/checks.md). **LC** = `python3 agents/orchestrator/level_curve.py`. **r4** = round 4: 126 games by AI players who fly and skip text, before the boss changes of Dec 29.
+**A-dung** (maps 1 to 3), **A-grow**, **A-boss** (balance 1, 2), **A-eng**, **A-tool**; research **R-**. **CHK** = `agents/work/ideas-1/checks.md`, right where a paper differs.
+**ANS-** = `agents/work/ideas-1/answers/`, five papers written the same afternoon on what a campaign depends on (**levels**, **places**, **lines**, **faults**, **forced**), with
+their own [`checks.md`](answers/checks.md). **LC** = `python3 agents/orchestrator/level_curve.py`. **r4** = round 4: 126 games by AI players who fly and skip text, before the boss
+changes of Dec 29.
 
 ## 1. Today's campaign in numbers
 
@@ -19,17 +20,17 @@ differs. **ANS-** = `agents/work/ideas-1/answers/`, five papers written the same
 | 8 (59) | 14 | Space Center, Seafloor (10), Cave of Origin (3), Sky Pillar (8) | Shelly 44, Archie 50, Maxie 52 | 16 / 88 | 13 | 1.6 | 58 / 54 |
 | League (67) | 3 | 3 of 6 legendary spots, 4 of 8 rematches, Victory Road (3) | Maxie 53, Archie 55, Wally 64, rival 66 | 12 / 40 | 18 | 2.9 with League | 71 / 67 |
 
-- Sources: steps counted in `app/src/monotype/data/quests.h` (53 before the credits, 11 after); trainers LC and LC `--share 0`, without Leaders; "cannot be walked past" ANS-forced, a model of the maps, not
-  played: with the bodies of beaten trainers in the way, in brackets where they are not; with every turning trainer slipped past 4, 2, 9, 5, 3, 9, 21, 8, 16; levels
-  `app/src/data/trainers.party` and `app/src/monotype/data/rivals.h`, before shifts by type; the rest A-shape, A-dung.
+- Sources: steps counted in `app/src/monotype/data/quests.h` (53 before the credits, 11 after); trainers LC and LC `--share 0`, without Leaders; "cannot be walked past" ANS-forced,
+  a model of the maps, not played: with the bodies of beaten trainers in the way, in brackets where they are not; with every turning trainer slipped past 4, 2, 9, 5, 3, 9, 21, 8,
+  16; levels `app/src/data/trainers.party` and `app/src/monotype/data/rivals.h`, before shifts by type; the rest A-shape, A-dung.
 - Sum: 491 trainers, 953 Pokémon (LC); A-shape says about 890 Pokémon. r4 games beat a median of 369 trainers.
 - League tops: 67, 68, 71, 70, Wallace 72. The team is healed after each room.
 - **Thin**: Badge 4 to 5, one step and seven Gym trainers at Lv30. The desert opens there, optional; low review scores there prove no cause (CHK).
 - **Crowded**: Badge 7 to 8, 14 of 53 steps and the whole climax.
 - **Weak foes**: route trainers fall ever further behind; villains lost 94 to 99% of first fights in r4 (A-shape).
-- **What blocks the way** (ANS-forced): about 109 to 116 of some 490 fights, with 249 to 260 Pokémon, and 74 to 77 if every turning or walking trainer is slipped past; of 273 trainers with sight
-  on the outdoor routes 27 to 36. The longest run of fights with no other scene is 22 (19), from Stern's museum to the meteorite; the longest walk with no event about 430 steps.
-  The story-required column leaves out who blocks by sight and Petalburg Gym's three.
+- **What blocks the way** (ANS-forced): about 109 to 116 of some 490 fights, with 249 to 260 Pokémon, and 74 to 77 if every turning or walking trainer is slipped past; of 273
+  trainers with sight on the outdoor routes 27 to 36. The longest run of fights with no other scene is 22 (19), from Stern's museum to the meteorite; the longest walk with no event
+  about 430 steps. The story-required column leaves out who blocks by sight and Petalburg Gym's three.
 - **The last climb** is 13 levels, Juan 59 to Wallace 72. Most of its foes stand under Juan: grunts 48 to 54, legends 50 to 55, Victory Road 54 to 57; rematches
   reach 62. r4 medians from Juan to Sidney: 118 game minutes, 31 trainers, 14.5 wild battles (122 games). The League's demand is a default the
   orchestrator chose (`docs/DESIGN.md`, "Defaults").
@@ -42,7 +43,9 @@ differs. **ANS-** = `agents/work/ideas-1/answers/`, five papers written the same
 LC is a model: no wild battles, everyone in the party from the start. Six reach 71 at Sidney with every trainer beaten, 68 with 75% of the optional
 ones (`--share 0.75`), 56 with none (`--share 0`); a team that fights only what cannot be walked past reaches 57 there and 43 at Juan (ANS-forced).
 
-**Extra trainers between Juan and the League**, three Pokémon each at the member's own level and all of today's trainers beaten, except where a row says otherwise. These are the tool's figures, in trainers. The audits count single foes and come out 10 to 20% higher for a team of six (to 90: 254 to 260 against the tool's 216; to 100: 388 to 400 against 351), so read them as rough:
+**Extra trainers between Juan and the League**, three Pokémon each at the member's own level and all of today's trainers beaten, except where a row says otherwise. These are the
+tool's figures, in trainers. The audits count single foes and come out 10 to 20% higher for a team of six (to 90: 254 to 260 against the tool's 216; to 100: 388 to 400 against
+351), so read them as rough:
 
 | Who | LC plus | N = 90 | 95 | 100 |
 |---|---|---|---|---|
@@ -56,8 +59,8 @@ ones (`--share 0.75`), 56 with none (`--share 0`); a team that fights only what 
 | Thin, Dragon (38), medium-fast / slow | `--need N --roster 38`, `--growth slow` | 910 / 1,179 | 1,049 / 1,354 | 1,196 / 1,537 |
 | Wide, Water (69), medium-fast | `--need N --roster 69` | 1,801 | 2,055 | 2,322 |
 
-- Experience for one Pokémon from 67 to 90 / 95 / 100, thousands (`--levels 67 90` and so on): medium-fast 428 / 557 / 699, medium-slow 462 / 603 / 760, fast
-  343 / 445 / 559, slow 535 / 696 / 874, erratic 242 / 299 / 350, fluctuating 732 / 964 / 1,249. Above 67 lies 70 to 72% of the way for four rates, 58% erratic, 76% fluctuating (CHK).
+- Experience for one Pokémon from 67 to 90 / 95 / 100, thousands (`--levels 67 90` and so on): medium-fast 428 / 557 / 699, medium-slow 462 / 603 / 760, fast 343 / 445 / 559, slow
+  535 / 696 / 874, erratic 242 / 299 / 350, fluctuating 732 / 964 / 1,249. Above 67 lies 70 to 72% of the way for four rates, 58% erratic, 76% fluctuating (CHK).
 - **The growth rate of the six counts more than the type.** Extra trainers to 90 and to 100, all of today's beaten: erratic 26 and 45, fast 47 and 83, medium-fast 72 and 117,
   medium-slow 80 and 129, slow 105 and 162, fluctuating 149 and 235. A random six holds a slow or fluctuating member with a chance of 72% (Bug) to 99% (Dragon). Between
   types a typical six differs by a factor of 1.18 to 90 and 1.15 to 100: Dragon and Fighting need most, Bug and Fairy least (ANS-levels).
@@ -69,13 +72,20 @@ ones (`--share 0.75`), 56 with none (`--share 0`); a team that fights only what 
   team of six. No player is known to raise every family (CHK).
 - **A League at 90**: its tops rise 18 to 23 levels. Either the tables of part 6 move, or 31 levels lie between Juan and Wallace. Shifts by type, swaps and items were
   fitted at 67 to 72 (A-boss).
-- **Not known**: any win rate for a League of 90 or more, or for a team above the League's top level. Today, at that level, 82 to 87% win (simulator, about 1,080
-  fights each). A level-100 team against today's League can be simulated without a build; a raised League needs changed teams and a build (CHK).
+- **What levels above the League are worth** (simulator, Dec 31, 4,140 fights, `agents/results/rounds/league-above/`; today's five teams, all 18 types, a team with the usual
+  coverage): first tries won by the average player: 85% at the aces' own level, 94% four above, 98% eight above. Four above an ace of 70 is what 100 is above 95, eight what 100 is
+  above 90 (levels, stats and damage grow alike). Eight above, 76 of the 90 pairings of a type and a boss were won every time (12 fights each); the stubborn ones: Normal against
+  Phoebe (6 of 12), Fighting against Phoebe (7 of 12), Psychic against Sidney (10 of 12), Psychic against Wallace (10 of 12). Phoebe stays the hardest of the five (94% there).
+- **What decisions are worth there**: the same fights in weak hands (any move that is not useless) 56% at level and 90% eight above; in strong hands (switches, knows the
+  foe's moves) 84% and 98%. Levels count for more than play: weak hands eight above win more often than any hands at the aces' level.
+- **Not known**: any fight against a League with other teams, sets or items than today's, at any level. It needs a build, so the owner's yes for the change first.
 
 ## 3. Where new content can stand
 
-Sizes in squares (`python3 agents/orchestrator/map_table.py`). `python3 agents/orchestrator/map_check.py` on 100 of these maps (Safari's four areas before the credits, Abandoned Ship, Shoal Cave, New Mauville, Mt. Pyre 3F-6F, Mirage Tower, Scorched Slab, Desert Underpass, ruins, storm caves, the listed routes, Underwater 105, 125, 127-129, Trick House, both sets of unused rooms, Southern, Faraway, Birth Island's outside, Navel Rock): 0 faults in doors and ways, 42 places not judged.
-It runs no script. Every row has tiles; only Birth Island lacks music. "Games" = r4 games that went in. New trainers need ids (part 5).
+Sizes in squares (`python3 agents/orchestrator/map_table.py`). `python3 agents/orchestrator/map_check.py` on 100 of these maps (Safari's four areas before the credits, Abandoned
+Ship, Shoal Cave, New Mauville, Mt. Pyre 3F-6F, Mirage Tower, Scorched Slab, Desert Underpass, ruins, storm caves, the listed routes, Underwater 105, 125, 127-129, Trick House,
+both sets of unused rooms, Southern, Faraway, Birth Island's outside, Navel Rock): 0 faults in doors and ways, 42 places not judged. It runs no script. Every row has tiles; only
+Birth Island lacks music. "Games" = r4 games that went in. New trainers need ids (part 5).
 
 | Place | Size | What stands there | Reachable today | Lacks | How sure |
 |---|---|---|---|---|---|
@@ -150,10 +160,10 @@ paragraph of this part holds (A-eng). Whether a longer campaign endangers saves 
 | Ninth Badge | 69 files name Badges |
 
 - Checks per change: unit tests 9 to 14 minutes, smoke 1, story check 97 to 145 on one machine.
-- **Free**: trainer ids 0 of 864, but 6 are used nowhere and 24 rematch teams (the Leaders' second to fourth) are named by no map script, though the base's rematch table lists them and a unit test uses ROXANNE_2 (not tried in play); up to 128 late route rematches and 20 rival ids if the owner gives them up.
-  The 30 are one short chapter with a boss (A-eng: 57 to 70 trainers stand in each stretch between Badges 5 and 8); part 2 asks for 72 to 117 more, or many more.
-  Flags 279, variables 35. ROM 6.1 of 33.5 million bytes (27,415,956 used, CHK). Save: 128 bytes in block 1, 1,620 in block 3. Maps: 18 more in the dungeon
-  group; 10,240 cells and 64 people and things a map.
+- **Free**: trainer ids 0 of 864, but 6 are used nowhere and 24 rematch teams (the Leaders' second to fourth) are named by no map script, though the base's rematch table lists them
+  and a unit test uses ROXANNE_2 (not tried in play); up to 128 late route rematches and 20 rival ids if the owner gives them up. The 30 are one short chapter with a boss (A-eng:
+  57 to 70 trainers stand in each stretch between Badges 5 and 8); part 2 asks for 72 to 117 more, or many more. Flags 279, variables 35. ROM 6.1 of 33.5 million bytes (27,415,956
+  used, CHK). Save: 128 bytes in block 1, 1,620 in block 3. Maps: 18 more in the dungeon group; 10,240 cells and 64 people and things a map.
 - **Breaks old saves**: a higher trainer limit; new numbers for flags, variables, trainers or quests; a map put into the middle of a group. The save test sees only the first (CHK).
   A reused trainer id counts as beaten where the old one was. A person added to a map may show wrongly in a save made there (R-bugs-engine, untested). A save past a new
   chapter's door has none of its flags.
@@ -212,8 +222,7 @@ team of six, not for nearly the whole roster.
 
 | Not known | What settles it |
 |---|---|
-| Win rates at 90, 95, 100 by type, and the band that judges them | simulator after a build, on the owner's dated yes; the band: the owner |
-| A level-100 team against today's League | simulator, no build, on the owner's dated yes |
+| Win rates of a League with changed teams, by type, and the band that judges a level-100 team there | simulator after a build, on the owner's dated yes for the change; the band: the owner |
 | Hours a person needs; whether people like this story | human testers |
 | Levels players reach on today's bosses | a play round, on the owner's yes |
 | Whether the closed islands' old scripts still work | an emulator test |

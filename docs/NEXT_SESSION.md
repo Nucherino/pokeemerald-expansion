@@ -266,8 +266,11 @@ at the team's own level, a team of six needs about 72 to 105 more of them after 
 level 100, by the species' growth rate (an erratic one 26 and 45, a fluctuating one 149 and 235), and nearly twice as
 many where they stand at level 62. Nearly the whole roster would need 900 to 2,300; the owner does not ask for it
 (O133). The game gives 16 Rare Candies before the League. A team that fights only what cannot be walked past is about
-level 57 at Sidney, ten under him. No win rate exists for a League of 90 or more. *Next:* each direction's curve with
-`python3 agents/orchestrator/level_curve.py --plan FILE`; the study of the League against a level-100 team.
+level 57 at Sidney, ten under him. Higher levels alone make no League that a level-100 team must think about: today's
+falls at first try to 85 of 100 average teams at its aces' level, to 94 four levels above and to 98 eight above, which
+is what 100 is above aces of 95 and 90 (4,140 simulated fights of Dec 31, `next-steps.md`). Even in weak hands a team
+eight levels above wins 90 of 100. *Next:* each direction's curve with
+`python3 agents/orchestrator/level_curve.py --plan FILE`; for its League, what makes each fight ask for decisions.
 
 **5. SPRITES (prefix SPR).** *Asked:* a complete inventory, classed keep, technical, palette or position correction,
 replacement candidate, new art or no better one known; technical defects apart from taste. *Found:* 1,390 cells looked
@@ -458,12 +461,10 @@ does not stop for a yes at this step." It covers a job that the queue starts on 
 it with `python3 agents/orchestrator/sim_jobs.py` and `--where here --yes-date 2026-12-31 --yes-until 2027-01-07`, and
 `--yes-words` with the owner's words of row O95; the whole line is in `docs/WORKFLOWS.md`, "Balance". In this phase it
 serves only a number nobody has (O124). Studies to propose: today's bosses and each direction's, the levels of the
-League, the 27 cells, a level-100 team against the League, the mentor's advice, all 18 types. One of them needs no build
-and stands ready down to its command: today's League against teams 4 and 8 levels above its aces, the nearest stand-in
-for a level-100 team against aces at 95 and 90 (`next-steps.md`, "The number to get first"). Start it in your first half
-hour. A League at 90 or 95 needs changed teams and a build, so the owner's yes for the change first. Never rebuild the
-ROM while a simulation, a story check or a player runs, and never import `agents/sim/sim.py`: importing it starts the
-simulator.
+League, the 27 cells, a level-100 team against the League, the mentor's advice, all 18 types. Today's League against
+teams 4 and 8 levels above its aces is measured (`next-steps.md`, "Measured already"). A League with other teams needs a
+build, so the owner's yes for the change first. Never rebuild the ROM while a simulation, a story check or a player
+runs, and never import `agents/sim/sim.py`: importing it starts the simulator.
 
 ### After the owner's picks (from track 2, or a chapter of the chosen direction): the cycle
 

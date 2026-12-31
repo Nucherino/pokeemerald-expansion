@@ -1,0 +1,21 @@
+{
+ "round": "league-above",
+ "about": "What levels above the League are worth. Today's League (Sidney, Phoebe, Glacia, Drake, Wallace; aces 67 to 72 in the table; the game moves them by the player's type, so the rows hold 63 to 74) against all 18 types with the party 4 and 8 levels above its aces, with partial and with no advice, 6 fights a cell: 2,160 fights. It stands in for a question of the longer campaign that no build can answer yet, a team at level 100 against aces at 95 and at 90. The owner's direction (docs/DESIGN.md, \"Where the game is going\") asks for a League that such a team still has to think about. Nothing of the game is changed by it. The owner's words that cover it: the standing yes of Dec 31, 2026 for simulator jobs on the session's own machine, and \"Only where an idea needs a number nobody has yet, such as a League at level 90 or 95.\" (rows O95 and O124 of the audit's ledger). This part was written on Dec 31, 2026, before the first job ran. A second part was added at 15:58 UTC, while that job ran and after a look at its first 553 fights: the same League with partial advice at its own level (540 fights, the base on the same build), and at its own level and 8 above it in weak and in strong hands (720 fights each). Every stored fight until then was of the average player, so nobody knew how much a player's decisions count against the League: \"A level-100 team must still need good decisions\" is the owner's wish.",
+ "games": {},
+ "jobs": [
+  "league-above-2cc1e34b19",
+  "league-above-level",
+  "league-above-weak",
+  "league-above-strong"
+ ],
+ "machines": [],
+ "recorded": {
+  "commit": "4afa5c0812a0bfec477a0bfa8dec119bd755c45d",
+  "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+  "build": "the checkout was built for the sixth landing's checks (`make -j4`, passed); the job runner compares the built ROM with the job's before it starts",
+  "simulator": "agents/sim/sim.py of the job's commit, started once by agents/orchestrator/run_job.py under the locks",
+  "models": "none: a simulator job starts no model (job_kinds.sim-share.needs_model is false in agents/config/resources.yaml)",
+  "dates": "2026-12-31",
+  "machines": "the orchestrator's machine (the record's slot is `here`); no cloud machine"
+ }
+}

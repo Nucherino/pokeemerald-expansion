@@ -3,7 +3,7 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
-## Start here (Dec 31, 2026, 16:32 UTC)
+## Start here (Dec 31, 2026, 16:58 UTC)
 
 **What comes next is the game.** The owner's audit of Dec 30 and 31 is closed, the tools it asked for are built, and
 the first round of reading for the longer campaign is done and checked. The prompt for the next session is
@@ -11,8 +11,9 @@ the first round of reading for the longer campaign is done and checked. The prom
 the improvements that fit any campaign. The page that stood here at the audit's end is a record now:
 `agents/results/handoff-dec31.md`.
 
-- **The branches.** `dev` and `master` hold the same state, the seventh landing of Dec 31: all of the work named here.
-  Nothing waits on a branch. The first commands of the prompt ("Repository authority: the first half hour") bring
+- **The branches.** `dev` and `master` hold the same state, landed in the evening of Dec 31: all of the work named here,
+  but for the two changes of the push gate named under "Working habits". The first commands of the prompt ("Repository
+  authority: the first half hour") bring
   the history that the checks need and take in `origin/dev`.
 - **What Dec 31 brought** (the audit's hours: `agents/results/audit-dec30/ledger.md`, section 10; the afternoon after
   it: section 12).
@@ -25,12 +26,13 @@ the improvements that fit any campaign. The page that stood here at the audit's 
     `campaign-facts.md` is the one to read first. **Nothing is proposed yet**: the next step is the three directions.
   - *The first numbers for the longer campaign's League:* Today's League falls at first try to 85 of 100 average teams
     at its aces' own level, to 94 four levels above them and to 98 eight above, which is how far a team at 100 stands
-    above aces at 95 and at 90. Higher levels alone do not make a League that such a team must think about. 2,700
-    simulated fights; the same in weak and in strong hands is being measured and comes into
-    `agents/work/ideas-1/next-steps.md` with it.
+    above aces at 95 and at 90; eight above, even weak hands win 90 of 100. Higher levels alone do not make a League
+    that such a team must think about: its five teams have to. 4,140 simulated fights; the table and what it does not
+    say are in `agents/work/ideas-1/next-steps.md`, "Measured already".
   - *The owner's direction for the game*, in `docs/DESIGN.md`, "Where the game is going", and in the owner's longer
-    words in `agents/work/ideas-1/direction.md`. The owner's word on that section's text is asked (below).
-  - *The owner's answers O97 to O128* (section 4 of the ledger, word for word). Those that shape the next phase are
+    words in `agents/work/ideas-1/direction.md`. The owner has read the section and lets it stay (O130), and has chosen
+    since: the next version starts as a new game (O132), and level 100 is for the team of six (O133).
+  - *The owner's answers O97 to O136* (section 4 of the ledger, word for word). Those that shape the next phase are
     in the prompt's table.
   - *Tools for the campaign*, each described in `docs/WORKFLOWS.md`, "A round's evidence": every map in one table and
     any map as a picture (`map_table.py`), a new map drawn from a plan written as text (`map_sketch.py`), a changed map
@@ -49,40 +51,28 @@ the improvements that fit any campaign. The page that stood here at the audit's 
     since (TLS-291). Open: a game that ends at its end Badge leaves no save of that Badge and sometimes no closing
     review (TLS-292), and the backup's look-up of the author's name fails with an error (TLS-293). The page with every
     number: `agents/results/trial-dec31/README.md`.
-- **Open with the owner.** Seven questions went to the owner in the conversation on Dec 31 at 16:28 UTC. None of them
-  had an answer at 16:32 UTC. An open one is asked once more. The first five are the prompt's ("The opening questions"),
-  which also says what holds until an answer comes:
-  1. May the next version start as a new game, so that today's saves no longer load? *No answer yet.*
-  2. Which Pokémon should be able to reach level 100 before the League? *No answer yet.*
-  3. May small mistakes in the text be put right now (TXT-034, TXT-035)? *No answer yet.*
-  4. May the tests of trainers, species and maps run by themselves before a push (TLS-289)? *No answer yet.*
-  5. May a round's lists and pictures be saved with the quick checks only (TLS-294)? *No answer yet.*
-  6. The section "Where the game is going" of `docs/DESIGN.md`. The owner had said yes to it on the promise that they
-     see the text first; it went in without that. *A (heavily recommended):* it stays. *B:* they give other words. *C:*
-     it comes out until they have had time to read it. *No answer yet.*
-  7. The new lines of `CLAUDE.md` of Dec 31: new maps need the owner's yes; the owner's teams work side by side in a
-     proposal round, with the pointer to the cycle; the maker of public work is credited; the pointer to the list of
-     what stays closed. The same three choices. *No answer yet.*
-
-  Until an answer both texts stay as they are, and nothing in them is changed. Also theirs: a `/usage` reading of the
-  new week; three pages of `agents/work/ideas-1/pages-for-the-owner.md` that turn automated readers away (rows 4, 6 and
-  7); and whether saved games in which BUG-021 has happened get their Pokémon back.
-- **Tickets.** 530 tickets at 16:32 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 436 closed, 22 turned
-  down, 30 approved and waiting, 39 proposed, 2 in review (DOC-058, TLS-264), 1 being built (TLS-256).
-  `agents/tickets/BOARD.md` lists every open one with its title. TLS-256, one command that takes a reviewed change
-  through its merge, its checks and its records, is being put right after its first review; it lands on Dec 31 only if a
-  second review and QA are done in time, and this line is written again then.
+  - *A ticket after its review:* `python3 agents/orchestrator/workflows/after_accept.py merge ID …` makes a reviewed
+    worktree one commit, runs the checks you name and brings the ticket to `review`; its `close` takes QA's word
+    (TLS-256; how, in `agents/orchestrator/workflows/README.md`). It stops at the first refusal and leaves the checkout
+    and the tickets as they were. It is new: read what it prints.
+- **Open with the owner.** Nothing that holds work up. The seven questions of Dec 31 were answered at 16:42 and 16:44
+  UTC (rows O130 to O136 of the ledger); what follows from each stands in the prompt's table. Wanted from them: a
+  `/usage` reading of the new week, and three pages of `agents/work/ideas-1/pages-for-the-owner.md` that turn automated
+  readers away (rows 4, 6 and 7).
+- **Tickets.** 532 tickets at 16:58 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 437 closed, 22 turned
+  down, 33 approved and waiting, 36 proposed, 3 in review (DOC-058, DOC-061, TLS-264), 1 being built (TLS-294).
+  `agents/tickets/BOARD.md` lists every open one with its title.
   - *Tool tickets wait* (the owner, O100): one is built only when it blocks work on the game. Those with the owner's yes
     keep it. When more than one is built: the ticket tool refuses two at work that share a file, and nearly all of them
     touch `tests/tools_check.py`, so they go one after the other.
   - *Ready without more design, and the first thing to build:* **BUG-021**, approved. A legendary that leaves the fight
     by itself (Golisopod in Marine Cave does so when it falls to half its HP) is gone for good, as if it had been
-    beaten: 3 of 7 recorded fights. A bug fix needs no yes; it changes the ROM, so it asks all 19 checks. BUG-020
-    (comments in the code) lands with it. For the owner only: whether saved games in which it has happened get their
-    Pokémon back.
-  - *Ready, with a yes to wait for:* TXT-034 and TXT-035 (lines of text that are not true: the prompt's third opening
-    question). BUG-019 (the players' tool names a Pokémon wrongly) goes with the next change of its files. SPR-013
-    (Water's mentor on dry floors) needs a pick from pictures.
+    beaten: 3 of 7 recorded fights. A bug fix needs no yes; it changes the ROM, so it asks most of the push gate's
+    checks, the long story check among them. Three more land with it: BUG-020 (comments in the code) and, on the owner's
+    yes of Dec 31 (O134), **TXT-034** and **TXT-035** (lines of the game's text that are not true). Saved games in which
+    BUG-021 has happened need nothing: the next version starts as a new game.
+  - *Beside them:* BUG-019 (the players' tool names a Pokémon wrongly) goes with the next change of its files. SPR-013
+    (Water's mentor on dry floors) needs the owner's pick from pictures.
   - *TLS-264* stays in review until the first play round that has a list of questions: its last point is that the
     owner's yes for that list is recorded with the round's job.
   - *TLS-136* is built with the simulator's next change, whenever that is, after its yes is asked again (point 75 of
@@ -105,16 +95,16 @@ the improvements that fit any campaign. The page that stood here at the audit's 
 - **How the audit ended.** Fourteen of its fifteen end checks held. The fifteenth did not: the orchestrator had approved
   twelve follow-up tickets that the owner's rule says are asked first, and had committed a few lines of `CLAUDE.md`
   before an answer. The owner settled the tickets on Dec 31 (O114, O115). Their yes to the lines (O113) rests on a
-  question that said the lines had been shown to them, which was not so: they got them word for word at 16:28 UTC, and
-  the question is open again (above). The report is
+  question that said the lines had been shown to them, which was not so: they got them at 16:28 UTC and on a
+  question card at 16:40, and they stay (O131). The report is
   `agents/results/audit-dec30/report.md`; what each part built is in the record page named above and in
   `agents/tickets/CLOSED.md`; how each tool is used now is in `docs/ops/README.md` (an engineer) and
   `docs/learn/README.md` (a student). Nothing of the game, the ROM, the simulator's hashed files, saved games or stored
   results was changed by it; one sentence of one calibration page (`agents/sim/calibration/MACHINE.md`) was corrected on
   the owner's yes (O65).
 - **Cost.** By the session's own count, weighted as the allowance counts (`agent_cost.py`, each message once), it had
-  used 739 million tokens on Dec 31 at 16:32 UTC, 766 million with the one-hour cache counted at 2: sonnet 447, fable
-  199, opus 81, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
+  used 745 million tokens on Dec 31 at 16:58 UTC, 772 million with the one-hour cache counted at 2: sonnet 450, fable
+  199, opus 84, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
   count stood at 623 million. A new week begins at 19:00 UTC on Dec 31; its reading has not been taken. The fable
   family's own allowance ended that morning at 199 million. Every reading and count: the ledger, sections 8 and 12.
 - **Machines.** No cloud machine of the session of Dec 30 and 31 is needed any more: the check machines, the trial's
@@ -132,11 +122,15 @@ The lasting rules are in `CLAUDE.md` and `agents/teams/README.md`.
 - A time in a record comes from a clock or a file read just before (`date -u`, a commit, a log), never from memory. A
   state or a verdict is read from the ticket or from the agent's own report. A count is stated only after a script
   counted it.
-- That the owner was told, asked or shown something is written only after the message was found in the conversation's
-  own record, never from a note or a summary: on Dec 31 eight messages that the audit's records called sent were found
-  never to have gone out (the ledger, section 12, "What was never sent").
+- **A longer message to the owner arrives whole only at the end of a turn, on a question card or in a file.** One that
+  is written in the middle of the work, before a tool is used, stands in the conversation's record as one or two
+  sentences that sum it up, unless it is short (up to about 170 characters is safe). On Dec 31 eight messages turned out
+  to have gone that way, the text for the design page and five questions among them. That the owner was told, asked or
+  shown something is written down only after the message was found in the record, never from a note or a summary (the
+  ledger, section 12, "What was never sent in full").
 - An agent's commit in its worktree is never pushed as it is: its diff is applied and committed by the orchestrator
-  (`agents/results/audit-dec30/tools/merge_ticket.py`). A Log line by `code-reviewer` or `qa-release` holds that agent's
+  (`python3 agents/orchestrator/workflows/after_accept.py merge`). A Log line by `code-reviewer` or `qa-release` holds
+  that agent's
   own words; the orchestrator's words go in a line of its own.
 - When a later merge changes a file under an earlier ticket's paths, the earlier verdict no longer counts for that file:
   a reviewer looks at the commit QA ran at before the ticket closes.
@@ -156,11 +150,12 @@ The lasting rules are in `CLAUDE.md` and `agents/teams/README.md`.
   and start nothing before `python3 agents/orchestrator/locks.py status` shows no job.
 - Never import `agents/sim/sim.py`. Never run `agents/orchestrator/aggregate.py` on a stored round without `--check`.
   `agents/results/rounds.md` only grows.
-- A list under `agents/work/` that is not a Markdown page asks every check of the push gate when it goes to `dev`
-  (TLS-294 would end that; it waits for the owner's yes).
-- The push gate does not ask for the tests of the trainers' and maps' tables when a map or a trainer changes (TLS-289
-  waits for the owner's yes): run them by hand after such a change; the line is in `docs/WORKFLOWS.md`, "Which checks
-  for which change".
+- Two changes of the push gate's table have the owner's yes of Dec 31 (O135, O136) and land by themselves after this
+  state, because a change of that table asks every check: a round's lists and pictures under `agents/work/` ask the
+  quick checks only (TLS-294), and a change of a trainer, a species or a map asks for the tests that read them
+  (TLS-289). While this line stands, they are on the branch `claude/nifty-ramanujan-kb2tzk` and not on `dev`: until then
+  run those tests by hand after such a change (`docs/WORKFLOWS.md`, "Which checks for which change") and keep lists and
+  pictures of a round off `dev`.
 - An agent that reaches its seat's limit of turns reports nothing: the brief names the turn by which it reports.
 - pokecommunity.com and reddit.com refuse an automated reader; web search and smogon.com work. A password never goes
   into the repository, the conversation or notes.
@@ -261,9 +256,10 @@ may paste them again from the ticket's draft.
 
 ## Open with the owner
 
-- The prompt's five opening questions, and what stands under "Open with the owner" above.
-- From the audit: `agents/results/audit-dec30/owner-questions-4.md` (sections 2 to 4) and points 74 to 77 in section 10
-  of `report.md` beside it, each with three options. All but a few concern tools and wait with them (O100): take one up
-  when its work comes up, not before.
+- What stands under "Open with the owner" above.
+- From the audit, still open: points 34, 46, 47, 51, 52, 56, 57, 59, 60, 66, 67 and 73 of
+  `agents/results/audit-dec30/owner-questions-4.md`, and points 74 to 77 in section 10 of `report.md` beside it, each
+  with three options. The page's other points are answered (the ledger, O104 to O136). All but a few concern tools and
+  wait with them (O100): take one up when its work comes up, not before.
 - Theirs if they wish: the wording of the bosses', practice-fight and revenge lines; the showcase's data after the level
   changes (`showcase/data.js` is regenerated, the page itself is updated only on their word).

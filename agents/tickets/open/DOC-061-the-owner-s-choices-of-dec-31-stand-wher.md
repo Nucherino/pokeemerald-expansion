@@ -3,7 +3,7 @@ id: DOC-061
 team: docs
 owner_team: engineering
 title: The owner's choices of Dec 31 stand where the next session reads the direction
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -46,3 +46,5 @@ stay as they were written.
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. the owner's answers go into the pages
+- 2026-12-31, orchestrator: implementing to testing. documents check passed: 146 documents, 0 missing
+- 2026-12-31, orchestrator: testing to review. the reader of the prompt reads it with DOC-058

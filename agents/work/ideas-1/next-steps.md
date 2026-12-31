@@ -29,31 +29,30 @@ An agent that you start by hand (the Agent tool) gets both, and these lines, whi
 > no address, no id. Say what the evidence shows and how many cases stand behind it, and mark what you did not verify. Count your
 > turns: by turn N hand in what you have, and name what you did not reach.
 
-## The number to get first: how much levels above the League are worth
+## Measured already: how much levels above the League are worth
 
-It costs no tokens and 15 to 35 minutes of your machine, so start it in the first half hour, once the build is there and before anything
-else uses an emulator. The owner's wish is a League that a level-100 team must still think about, and nobody knows whether aces at 90 or at
-95 do that. A League at those levels needs changed teams and a build. Until then its nearest stand-in is today's League (aces 67 to 72)
-fought by a team 8 and 4 levels above its aces: 100 is to 90 what 78 is to 70, and to 95 what 74 is to 70. The answer is a first
-estimate, not a verdict: the teams are today's.
+The owner's wish is a League that a level-100 team must still think about. Whether aces at 90 or at 95 do that was measured on Dec 31 with the
+nearest stand-in that needs no build: today's League (aces 63 to 74, by type) against all 18 types, 4,140 fights in four jobs of the queue, no
+tokens ([`round.json`](../../results/rounds/league-above/round.json) says why each was run). 100 is to 95 what 74 is to 70, and to 90 what 78 is
+to 70: stats and damage grow alike.
 
-This is a simulator job on your own machine through the queue, for a number nobody has: the owner's standing yes covers it (rows O95 and
-O124 of the audit's ledger) until Jan 7, 2027. The plan was tried on Dec 31 up to the step before the queue: 2,160 fights in one job.
-That the simulator puts a team above the boss as it puts one below was read in its guide and never run: look at the column `median_level` of the
-first rows.
+| First tries won, all types and bosses | At the aces' level | 4 above (as 100 to 95) | 8 above (as 100 to 90) |
+|---|---|---|---|
+| in weak hands (any move that is not useless) | 56% of 360 | not run | 90% of 360 |
+| in average hands (like a route trainer: the best move, no switching) | 85% of 540 | 94% of 1,080 | 98% of 1,080 |
+| in strong hands (like a boss: switches, and knows the foe's moves) | 84% of 360 | not run | 98% of 360 |
 
-```sh
-mkdir -p agents/runs/sim-jobs
-cat > agents/runs/sim-jobs/league-above.txt <<'LINE'
-uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY PHOEBE GLACIA DRAKE WALLACE --types NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK FAIRY --advice partial none --delta 4 8 -n 6 --out agents/results/league_above.csv --summary agents/results/summary_league_above.csv
-LINE
-python3 agents/orchestrator/sim_jobs.py agents/runs/sim-jobs/league-above.txt --round league-above --commit "$(git rev-parse origin/dev)" \
-  --rate 2.5 --where here --yes-date 2026-12-31 --yes-until 2027-01-07 --yes-words "WORDS" --out agents/runs/sim-jobs/league-above.json
-```
+**What it says.** Levels decide more than play. Eight levels above, a player that takes any move that is not useless wins 90 of 100 first tries,
+more than any hands win at the aces' own level, and better play adds 8 points at most. At the aces' level the step from weak to average hands is
+worth 29 points; hands that switch and know the foe's moves win no more there than average ones. So whether a level-100 team must think is not
+settled by aces at 90 or 95: it is a question of the five teams, their sets, items and order. What held a stronger team up eight levels above:
+Normal against Phoebe (6 of 12), Fighting against Phoebe (7 of 12), Psychic against Sidney (10 of 12), Psychic against Wallace (10 of 12); Normal
+and Fighting moves do nothing to a Ghost, which is Phoebe's type.
 
-`WORDS` is the option's text in row O95. Then `docs/WORKFLOWS.md`, "Balance", from `scheduler.py add` on. Beside it stands what today's League
-costs a team at its own level: 82 to 87 percent won (part 2 of the facts). Write the result into `campaign-facts.md`, part 2, and into the brief
-before `balance.encounter-analyst` starts.
+**What it does not say.** The teams, sets and items are today's, the party is the simulator's own at a chosen level, and its hands are rules and
+no person. No number exists for a League with other teams: it needs changed teams and a build, so the owner's pick and yes first; then the same
+four jobs on that build, planned as `docs/WORKFLOWS.md`, "Balance", says (`sim_jobs.py` plans the levels; a line with `--skill` goes into a plan
+file written by hand, and the queue judges it).
 
 ## Track 1: the campaign
 

@@ -124,7 +124,7 @@ The ones that decide the most, and who can settle them:
 | Open | Who or what settles it |
 |---|---|
 | Must a saved game of today's version still load in the next one? It decides whether the limit of 864 trainers can simply be raised, and what may be renumbered | the owner, before the campaign brief: the first question of the next session |
-| Win rates against a League at 90, 95 or higher, for strong, neutral and weak types; and of a level 100 team against today's League | a simulator job on the session's own machine. Today's League against a level 100 team needs no build; a higher League needs changed teams and a build, so the owner's yes first |
+| Win rates against a League at 90, 95 or higher, for strong, neutral and weak types; and of a level 100 team against today's League | the levels alone are measured since the same afternoon ([`next-steps.md`](next-steps.md), "Measured already"): higher levels alone do not make it a test. A League with other teams needs a build, so the owner's yes for the change first |
 | Can the campaign be walked from the first town to the credits after a change? | no script tries. `python3 agents/orchestrator/map_check.py MAP` looks at one map's doors, edges and paths; a check of the story's flags and doors does not exist |
 | Which roster can reach level 100, type by type | answered the same afternoon: [`answers/levels-by-type.md`](answers/levels-by-type.md). The growth rate of the six decides, not the type |
 | Which unused places can be walked as they are | answered the same afternoon: [`answers/places-ready.md`](answers/places-ready.md). The floors can; the ways in are missing. Then a small trial map on the owner's yes |

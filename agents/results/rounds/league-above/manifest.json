@@ -1,0 +1,255 @@
+{
+ "round": "league-above",
+ "about": "What levels above the League are worth. Today's League (Sidney, Phoebe, Glacia, Drake, Wallace; aces 67 to 72 in the table; the game moves them by the player's type, so the rows hold 63 to 74) against all 18 types with the party 4 and 8 levels above its aces, with partial and with no advice, 6 fights a cell: 2,160 fights. It stands in for a question of the longer campaign that no build can answer yet, a team at level 100 against aces at 95 and at 90. The owner's direction (docs/DESIGN.md, \"Where the game is going\") asks for a League that such a team still has to think about. Nothing of the game is changed by it. The owner's words that cover it: the standing yes of Dec 31, 2026 for simulator jobs on the session's own machine, and \"Only where an idea needs a number nobody has yet, such as a League at level 90 or 95.\" (rows O95 and O124 of the audit's ledger). This part was written on Dec 31, 2026, before the first job ran. A second part was added at 15:58 UTC, while that job ran and after a look at its first 553 fights: the same League with partial advice at its own level (540 fights, the base on the same build), and at its own level and 8 above it in weak and in strong hands (720 fights each). Every stored fight until then was of the average player, so nobody knew how much a player's decisions count against the League: \"A level-100 team must still need good decisions\" is the owner's wish.",
+ "written_by": "agents/orchestrator/aggregate.py, from the stored files; nothing here is a guess",
+ "recorded": {
+  "commit": "4afa5c0812a0bfec477a0bfa8dec119bd755c45d",
+  "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+  "build": "the checkout was built for the sixth landing's checks (`make -j4`, passed); the job runner compares the built ROM with the job's before it starts",
+  "simulator": "agents/sim/sim.py of the job's commit, started once by agents/orchestrator/run_job.py under the locks",
+  "models": "none: a simulator job starts no model (job_kinds.sim-share.needs_model is false in agents/config/resources.yaml)",
+  "dates": "2026-12-31",
+  "machines": "the orchestrator's machine (the record's slot is `here`); no cloud machine"
+ },
+ "complete": "yes",
+ "comparable": "yes",
+ "counts": {
+  "games_planned": 0,
+  "games_found": 0,
+  "games_missing": 0,
+  "games_failed": 0,
+  "jobs_planned": 4,
+  "jobs_missing": 0,
+  "jobs_failed": 0,
+  "answers": 0,
+  "pictures": 0,
+  "states": {}
+ },
+ "missing": {
+  "games": [],
+  "jobs": []
+ },
+ "failed": {
+  "games": [],
+  "jobs": []
+ },
+ "faults": [],
+ "gaps": [
+  "the caretakers' tokens are recorded in no file: they are unknown, and in no total"
+ ],
+ "tokens": {
+  "unit": "weighted tokens (input 1, cache writes 1.25, cache reads 0.1, output 5), by model family; a players' row holds thousands",
+  "players": "unknown",
+  "interviewers": "unknown",
+  "caretakers": "unknown",
+  "total_without_caretakers": "unknown",
+  "machines": {}
+ },
+ "games": [],
+ "jobs": [
+  {
+   "id": "league-above-2cc1e34b19",
+   "state": "done",
+   "tries": [
+    {
+     "try": 1,
+     "state": "done",
+     "exit_code": 0,
+     "commit": "4afa5c0812a0bfec477a0bfa8dec119bd755c45d",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "kind": "sim-share",
+     "slot": "here",
+     "started": "2026-12-31T15:45:43Z",
+     "ended": "2026-12-31T16:21:36Z",
+     "minutes": 35.9
+    }
+   ],
+   "results": [
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-2cc1e34b19/league_above.csv",
+     "bytes": 1169256,
+     "sha1": "f07b2091529e24effdcb9a868fcaf9badd17ad47"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-2cc1e34b19/summary_league_above.csv",
+     "bytes": 5895,
+     "sha1": "0a223cd3eb66b4193ceb37b7f8352b3320f27ffe"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-2cc1e34b19/league_above.json",
+     "bytes": 1582,
+     "sha1": "1a473f3bbb867809accec9ab50f9bac02ed6aada"
+    }
+   ],
+   "missing_results": [],
+   "sim": [
+    {
+     "config": "9b677ef88bda",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "setting": {
+      "mode": "controlled",
+      "seed": 0,
+      "skill": "average",
+      "healed": false,
+      "levers": {
+       "all": {}
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "league-above-level",
+   "state": "done",
+   "tries": [
+    {
+     "try": 1,
+     "state": "done",
+     "exit_code": 0,
+     "commit": "4afa5c0812a0bfec477a0bfa8dec119bd755c45d",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "kind": "sim-share",
+     "slot": "here",
+     "started": "2026-12-31T16:21:41Z",
+     "ended": "2026-12-31T16:30:49Z",
+     "minutes": 9.1
+    }
+   ],
+   "results": [
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-level/league_level.csv",
+     "bytes": 293762,
+     "sha1": "42177d4b119ed5f873b3214d55eedc5c308e5cac"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-level/summary_league_level.csv",
+     "bytes": 2530,
+     "sha1": "35395cdf0b6f07374aa6ce0116f546ab8e576d0e"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-level/league_level.json",
+     "bytes": 1560,
+     "sha1": "2a9dbc19fa474571607581f14ea3b0555406710f"
+    }
+   ],
+   "missing_results": [],
+   "sim": [
+    {
+     "config": "9b677ef88bda",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "setting": {
+      "mode": "controlled",
+      "seed": 0,
+      "skill": "average",
+      "healed": false,
+      "levers": {
+       "all": {}
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "league-above-weak",
+   "state": "done",
+   "tries": [
+    {
+     "try": 1,
+     "state": "done",
+     "exit_code": 0,
+     "commit": "4afa5c0812a0bfec477a0bfa8dec119bd755c45d",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "kind": "sim-share",
+     "slot": "here",
+     "started": "2026-12-31T16:30:49Z",
+     "ended": "2026-12-31T16:44:56Z",
+     "minutes": 14.1
+    }
+   ],
+   "results": [
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-weak/league_weak.csv",
+     "bytes": 389577,
+     "sha1": "88d17a55b9dbfd8d01dd55bd7dc84f5ca4c36195"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-weak/summary_league_weak.csv",
+     "bytes": 3020,
+     "sha1": "92c8e275e6a9bda32596ef0a6892f79036e8a174"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-weak/league_weak.json",
+     "bytes": 1562,
+     "sha1": "f3be750b0e13b70fdf2252ea0690a2107a8341d0"
+    }
+   ],
+   "missing_results": [],
+   "sim": [
+    {
+     "config": "6726f6785308",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "setting": {
+      "mode": "controlled",
+      "seed": 0,
+      "skill": "weak",
+      "healed": false,
+      "levers": {
+       "all": {}
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "league-above-strong",
+   "state": "done",
+   "tries": [
+    {
+     "try": 1,
+     "state": "done",
+     "exit_code": 0,
+     "commit": "4afa5c0812a0bfec477a0bfa8dec119bd755c45d",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "kind": "sim-share",
+     "slot": "here",
+     "started": "2026-12-31T16:44:57Z",
+     "ended": "2026-12-31T16:57:42Z",
+     "minutes": 12.8
+    }
+   ],
+   "results": [
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-strong/league_strong.csv",
+     "bytes": 390840,
+     "sha1": "37249779ad34c84c761cf3a40fb5820cf18ab0c7"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-strong/summary_league_strong.csv",
+     "bytes": 3081,
+     "sha1": "5e408360dc8abbf614cd1ac8d92feaa437ffd9d2"
+    },
+    {
+     "path": "agents/results/rounds/league-above/jobs/league-above-strong/league_strong.json",
+     "bytes": 1566,
+     "sha1": "db90e27b8332ea0963eeb3f8525ec0a20f4c8591"
+    }
+   ],
+   "missing_results": [],
+   "sim": [
+    {
+     "config": "3c4b627994cf",
+     "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+     "setting": {
+      "mode": "controlled",
+      "seed": 0,
+      "skill": "strong",
+      "healed": false,
+      "levers": {
+       "all": {}
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
