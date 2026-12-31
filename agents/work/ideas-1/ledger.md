@@ -72,13 +72,32 @@ as a stand-in for this day alone (O98). Tokens are counted as the plan's allowan
 Together 27.7M: 23.3M for the 29 papers and 4.4M for the checkers. The owner had been told 50 to 80M.
 The pictures and tables the readers used were made by scripts and cost nothing.
 
+**The extra pass of the same afternoon.** Twenty percent of the week were still there and the owner had asked for what lets the next
+session begin with the game, so the points of [`open.md`](open.md) that a campaign depends on were read at once, and the moves nobody had looked at:
+
+| Paper | Seat | Model | From, to | Tokens |
+|---|---|---|---|---|
+| [`campaign-facts.md`](campaign-facts.md) | `player-experience.research-lead` | opus, a stand-in for fable | 14:09 to 14:16 | 1.17M |
+| its checker | `engineering.code-reviewer` | sonnet | 14:18 to 14:21 | 0.68M |
+| [`answers/levels-by-type.md`](answers/levels-by-type.md) | `balance.encounter-analyst` | sonnet | 15:09 to 15:14 | 0.76M |
+| [`answers/places-ready.md`](answers/places-ready.md) | `art.environment-artist` | sonnet | 15:09 to 15:16 | 1.38M |
+| [`answers/story-lines.md`](answers/story-lines.md) | `player-experience.research-analyst` | sonnet | 15:09 to 15:16 | 1.28M |
+| [`answers/doubtful-faults.md`](answers/doubtful-faults.md) | `engineering.code-reviewer` | sonnet | 15:09 to 15:17 | 2.53M |
+| [`answers/forced-fights.md`](answers/forced-fights.md), with a recount | `balance.experiment-analyst` | sonnet | 15:09 to 15:41 | 2.57M |
+| the two checkers of [`answers/checks.md`](answers/checks.md) | `engineering.code-reviewer`, `qa-release` | sonnet | 15:18 to 15:44 | 2.47M |
+| [`audit/animation-3-every-other-move.md`](audit/animation-3-every-other-move.md), seven readers | `art.animation-artist` | sonnet | 15:16 to 15:48 | 2.91M |
+| the second look at forty of its moves | `art.visual-qa` | sonnet | 15:49 | 0.08M |
+
+Together 15.8M.
+
 ## What was decided, and by whom
 
 - The order of the runs, the split of a team's audit into parts, and who stands in for whom: the orchestrator, within the owner's answers.
 - Each paper stays as its writer wrote it. What a checker corrected stands in `checks.md`, not in the paper.
-- No second run was made for what a paper did not reach. The list below is what the leads and the next research start from.
-- Fourteen faults of today's game that the papers met are a table of their own at the end of `checks.md`. Three tickets of the text and
-  sprites teams (TXT-034, TXT-035, SPR-013) and one of the bugs team (BUG-020) are filed as proposed; none is built.
+- What the papers did not reach is the list below; the extra pass above answered its points that a campaign depends on, and the leads and the
+  next research start from the rest.
+- Fifteen faults of today's game that the papers met are a table of their own at the end of `checks.md`. Three tickets of the text and
+  sprites teams (TXT-034, TXT-035, SPR-013) and three of the bugs team (BUG-019 to BUG-021) are filed as proposed; none is built.
 - The findings are public, spoilers of a story that is not written yet included (the owner, O128).
 
 ## What is open

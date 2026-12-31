@@ -1,0 +1,46 @@
+---
+id: DOC-060
+team: docs
+owner_team: engineering
+title: The playing machine's brief says what to do with a game that is on another ROM than its job's
+status: implementing
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, Dec 31, 2026: what the last two tool tickets of the day left behind
+evidence: the reviewer of TLS-233 (Dec 31, its fifth finding); agents/players/fleet_machine.md, steps 3 and 4: since TLS-233 the launcher gives a game on another ROM no session and leaves its status as it was (usually `playing`); by step 3 a launcher that ends with games unfinished counts as dead, and the machine would report and wait instead of closing its round
+depends_on: -
+paths: agents/players/fleet_machine.md
+assignee: orchestrator
+reviewer: -
+tests: python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+Under a job, a game on another ROM than the job's gets no session (TLS-233). It stays `playing` in the table that the machine's brief tells
+its session to look at. Step 3 of the brief reads a launcher that has ended with such a game unfinished as a launcher that died, so the
+machine would wait for the orchestrator and never save, make its sheets and push.
+
+## Expected outcome
+The session on a playing machine closes its round, leaves the refused game alone, and names it with the launcher's line in its last report.
+
+## Proposed change
+Two sentences at the start of step 4: such a game counts as ended for steps 3 and 4; it is neither moved nor started; it is named with
+its line in the last report.
+
+## Accepted when
+- The brief says so in step 4, and step 3 does not say the opposite.
+- `python3 tests/docs_check.py` finds nothing.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-l.md.
+- 2026-12-31, orchestrator: proposed to approved. a document that must match what TLS-233 changes; no rule changes
+- 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. written with TLS-233's merge

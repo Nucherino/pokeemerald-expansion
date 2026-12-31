@@ -8,11 +8,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 
-## Implementing (2)
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-058](open/DOC-058-the-next-session-s-prompt-and-the-handof.md) | docs | engineering | The next session's prompt and the handoff say what is done and begin with the game | high | 1 | normal |  | the orchestrator |  |
+| [DOC-060](open/DOC-060-the-playing-machine-s-brief-says-what-to.md) | docs | engineering | The playing machine's brief says what to do with a game that is on another ROM than its job's | normal | 1 | small |  | orchestrator |  |
 | [TLS-233](open/TLS-233-under-an-authorized-job-a-game-whose-own.md) | tools | engineering | Under an authorized job, a game whose own ROM is not the job's is refused | normal | 1 | small | **yes** 2026-12-31 | coder |  |
 
 ## Approved (29)
@@ -49,7 +50,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (39)
+## Proposed (40)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -92,6 +93,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-296](open/TLS-296-talking-to-a-person-who-walks-about-says.md) | tools | engineering | Talking to a person who walks about says what to do when they were not walked to | low | 1 | small |  |  |  |
 | [TLS-297](open/TLS-297-the-launcher-numbers-a-new-session-by-ho.md) | tools | engineering | The launcher numbers a new session by how many logs there are, not by the highest number | low | 1 | small |  |  |  |
 | [TLS-299](open/TLS-299-the-walk-through-the-whole-campaign-as-a.md) | tools | engineering | The walk through the whole campaign as a tool | low | 1 | normal |  |  |  |
+| [TLS-300](open/TLS-300-two-sentences-of-the-interviewer-s-guide.md) | tools | engineering | Two sentences of the interviewer's guide have no test: the pause under `--once`, and a changed fault said again | low | 1 | small |  |  |  |
 
 ## Closed
 
