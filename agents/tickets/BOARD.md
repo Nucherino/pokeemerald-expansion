@@ -17,7 +17,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [BAL-037](open/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 |  |
+| [TXT-038](open/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 |  |
 
 ## Approved (34)
 
@@ -28,6 +28,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-036](open/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [ANI-037](open/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
+| [BAL-037](open/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [TLS-160](open/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
@@ -39,7 +40,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-270](open/TLS-270-the-team-digest-refuses-a-linked-output.md) | tools | engineering | The team digest refuses a linked output file and reads a damaged game file as damaged | normal | 1 | small |  |  |  |
-| [TXT-038](open/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [UI-033](open/UI-033-the-tag-battle-party-screen-gets-the-hac.md) | ui | art | The tag-battle party screen gets the hack's cards | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |

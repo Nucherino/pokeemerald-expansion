@@ -3,7 +3,7 @@ id: TXT-038
 team: text
 owner_team: player-experience
 title: QUESTS and its Next Step are named in the first hour
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The player-experience lead (text), round ideas-1
 evidence: agents/results/ideas-1/audit/text-2-game-words.md, finding 1 (app/data/scripts/monotype_trials.inc, line 282; app/data/maps/EverGrandeCity/scripts.inc, line 76; app/data/scripts/monotype_quests.inc, line 20), with the correction in agents/results/ideas-1/checks.md; the review, which accepts it, agents/results/ideas-1/review-player-experience.md (until the round ends agents/results/ideas-1/review-player-experience.md); agents/results/ideas-1/research/text-writing.md, findings 10 and 11; agents/results/ideas-1/research/ui-2-look-and-comfort.md, part 5 (one voice, not yet checked by a second agent); agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
 paths: app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h, app/include/constants/monotype_lines.h, app/data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md
-assignee: -
+assignee: coder-5
 reviewer: -
 tests: make -j4; make check -j4; the story check's step for the lab; python3 tests/docs_check.py
 tokens: 0
@@ -64,3 +64,5 @@ Cost of option 1: a small coder ticket. Risk: one more box in the opening. First
 - 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4; the story check's step for the lab; python3 tests/docs_check.py' (it was 'python3 app/dev_scripts/monotype_boss_text.py; make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'coder-5' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.

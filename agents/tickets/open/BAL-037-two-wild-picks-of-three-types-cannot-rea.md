@@ -3,7 +3,7 @@ id: BAL-037
 team: balance
 owner_team: balance
 title: Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist
-status: implementing
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
@@ -49,3 +49,5 @@ A unit test finds, for every wild, starter, exchange and legendary pick whose ev
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, the orchestrator: assignee set to 'coder-3' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-3: built on t/BAL-037 as 1aa4834d, and not whole yet: the three items also need the line '.shopCriteriaFunc = ShopCriteria_EvoItemUnlocked' in app/src/data/items.h, which is not among the ticket's paths; without it the clerk sells them from the start, and two tests fail. The patch of three lines waits in the builder's scratch folder. Cuff, Wreath and Teacup at 2 Badges, when both lines turn wild. Prism Scale not added (Feebas evolves by Beauty; Lilycove's Pokéblocks) and Oval Stone not added (wild Chansey holds it, for Normal after Badge 7): from the files only. Teams that change: none in 144 cells of type and fight over 24 seeds. The new test fails before (Poltchageist, Slowpoke; 8 found) and passes with the patch; with the patch in a scratch copy the whole make check passed 5835, failed 0. In the worktree make -j4, docs_check, tools_check and check_sets pass. Outside the ticket: no Sweet can be had, so Milcery never evolves.
+- 2026-12-31, orchestrator: implementing to approved. it waits for the owner's word on one more path (app/src/data/items.h, three lines); its branch stands
