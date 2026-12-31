@@ -8,8 +8,10 @@ where it differs from the owner's draft, and why.
 **To start it** (the owner): open a fresh cloud session on this repository, with the model of the `orchestrator`
 seat in [`../agents/config/models.yaml`](../agents/config/models.yaml) at high effort (the draft asks for high
 effort; the seat's line leaves the effort to the session), and give it one sentence: "Read `docs/NEXT_SESSION.md`
-and carry out the prompt in it." The session works on the branch it is started on, cut from `dev`: once the audit's
-last landing is there, `dev` holds everything the audit built (the handoff's "Start here" names the commit).
+and carry out the prompt in it." Choose `dev` as the branch to start from: the
+repository's default branch is `master`, which holds this page only once it has taken the audit's last landing.
+The session works on the branch it is started on, cut from `dev`: once the audit's last landing is there, `dev`
+holds everything the audit built (the handoff's "Start here" names the commit).
 
 If this page and [`HANDOFF.md`](HANDOFF.md) or the repository disagree, the handoff and the repository are right.
 
@@ -63,19 +65,21 @@ up. Where a yes is missing, the work is blocked: say so, and go on with what is 
 6. `agents/tickets/README.md`
 7. `agents/teams/README.md` ("A proposal round" is how this phase runs) and `agents/teams/research.md`
 8. `agents/config/models.yaml`
-9. `docs/WORKFLOWS.md`: at least "Jobs and locks" (with the standing list "What stays closed without the owner's
-   yes"), "Players", "Balance", "A round's evidence" and "Tickets"
+9. `docs/WORKFLOWS.md`, whole; this prompt leans most on "Jobs and locks" (with the standing list "What stays
+   closed without the owner's yes"), "Players", "Balance", "A round's evidence" and "Tickets"
 10. The brief of every requested team in `agents/teams/`, then `agents/orchestrator/workflows/README.md` and
     `agents/work/README.md`
 
-Inspect prior evidence:
+Inspect prior evidence, where it is present:
 
 - `agents/results/audit-dec30/`: the audit's records. The handoff's "Start here" says which to read first. Among
   them: `ledger.md` (its section 4 holds every decision of the owner, word for word), `plan.md`, `registry.md`,
   `risks.md`, `phase7.md`, and the folders `audit/`, `baseline/` and `probe/`
 - `agents/results/rounds.md`, `agents/results/agent_reports.md`, `agents/results/gym_attempts.md`
 - The calibration reports under `agents/sim/calibration/`, the players' findings, the picture sheets, the
-  animation reports and the proposals under `agents/tickets/proposals/`
+  animation reports and the proposals under `agents/tickets/proposals/`. No picture sheet and no animation report
+  is stored in the repository: each is made by its script, and the players' album sheets only on the machine that
+  played, while it lives
 
 Record the current branch, commit and working tree, the commits of `dev` and `master`, the other branches that
 matter, the open tickets, the seats in force, the saved games and player evidence, and the teams. The audit's own
@@ -98,7 +102,8 @@ Inspect actual implementations before using them: `agents/tickets/ticket.py`,
 `agents/players/playthrough.py`, `agents/players/album.py`, `agents/sim/`, `tests/play/`. Read them; several of
 them start paid work or write stored files when run. A script's head says what it does;
 `docs/ops/reference/commands.md` lists what the orchestrator's scripts accept; `docs/ops/reference/unsafe-paths.md`
-holds the fifteen ways the audit found in which work could start that nobody asked for, and what holds each today.
+is the audit's register of fifteen unsafe paths (ways to start something paid, or to let a fault pass), each with
+the status the audit read; where each stands at the audit's end is in `agents/results/audit-dec30/risks.md`.
 
 Do not trust old command examples without checking current source and docs. Current `CLAUDE.md` and actual
 repository behavior are authoritative.
@@ -424,7 +429,8 @@ round's questions, before either is used. They change the players' tools, not th
 **Phase 2: Domain audits.** Every requested team audits its full scope using code, existing runs, images,
 reports, scripts and docs. No paid players or simulator jobs. Record inventory, strengths, weaknesses, faults,
 prior tickets, evidence, research questions and unknowns. Scripts first: every table, sheet and list a team's
-brief names is made before an agent reads. A large inventory (maps, sprites, move animations, text) is cut into
+brief names is made before an agent reads, where it can be made: the players' album sheets (the sprites, maps and
+ui briefs name them) need the pictures of a play round's runs, which no clone holds. A large inventory (maps, sprites, move animations, text) is cut into
 parts, one agent a part. For what round 4's players left, each team starts from its own part:
 `python3 agents/orchestrator/team_digest.py r4 --team TEAM` (it only reads; TEAM is one of balance, story, text,
 maps, sprites, ui, animation, bugs, tools: docs and release have no part). It sorts reports by their kind and by
@@ -488,7 +494,11 @@ one commit, write the round's row into `agents/results/rounds.md`, and bring `do
    them. The handoff lists the other approved ones. They change tools, not what a player meets. Ask only this:
    may the research of this phase run beside them (coders work while researchers read), or do they come before
    it? TLS-181 (lists of tools for the seats that only read) is approved and not built: its Log says that the
-   research seats' lists must hold the web tools.
+   research seats' lists must hold the web tools. Whatever the answer, build TLS-181 before any reading seat of
+   a round is started, and DOC-038 (three points in the documents beside the animation brief) before the first
+   animation round: the handoff gives the same order. Until the owner has answered, the others come before the
+   research too, and the audits of Phase 2 count as research: TLS-263, TLS-264 and TLS-269, then TLS-156 and
+   TLS-163; TLS-136 waits for the simulator's next change.
 3. The research's scope: which hacks and places beyond the portfolio, and what the owner most wants to learn.
 4. How the campaign packages should be shown (tables, maps as pictures, sample dialogue).
 5. Whether a small study with players or the simulator may be asked for during this phase, or only at its end.
@@ -612,7 +622,8 @@ From the audit, on running agents:
 ### Budget and efficiency
 
 The session cannot read the account's allowance. At the start ask the owner for a `/usage` reading and for the
-share of the week this phase may use, and report at 25, 50 and 75 percent of it. The owner's limit: do not spend
+share of the week this phase may use, and report at 25, 50 and 75 percent of it, asking for a new reading at each
+mark (the owner's way since Dec 30: the owner reads `/usage`, the session counts its tokens). The owner's limit: do not spend
 without improving decision quality. Count what the session spent with `python3 agents/orchestrator/agent_cost.py
 FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`, "Tickets"). The marks that line reads (`spending.marks` in
 `agents/config/resources.yaml`) are the audit's: new ones are the owner's to name. Never state an allowance, a
@@ -710,8 +721,8 @@ The draft's sections, their order and their rules are kept, in the owner's words
 What was changed or added:
 
 1. **No model's name.** The draft named the model in its title, its role and its launch notes. The seats table
-   (`agents/config/models.yaml`) holds family words only, and which model serves a family is the session's own
-   setting; the launch line points to the `orchestrator` seat there and keeps the draft's high effort.
+   (`agents/config/models.yaml`) holds family words only, and this page keeps to them; the launch line points to the
+   `orchestrator` seat there and keeps the draft's high effort.
 2. **The branch.** The draft starts on the audit's branch. That branch ended with the audit; everything is on
    `dev`, and a fresh session gets a branch of its own.
 3. **Tags became headings**, so that the page can be read on GitHub and on a phone.
@@ -742,10 +753,11 @@ What was changed or added:
     notes 4 and 5 are Phase 8 and "Player and simulator authorization". Note 6 (the recommended order: Story and
     Maps define the direction while Animation, Sprites and UI audit and research in parallel; Text aligns with
     the selected story; Balance recalibrates against the selected campaign; Bugs runs its large regression pass
-    after implementation) is kept as the order of what depends on what. Audits and research of all teams run side
-    by side. For proposals the teams' guide ("A proposal round") puts the story's needs first, lets maps, text
-    and balance answer them, and has the look (ui, sprites, animation) follow. Stage B of Balance and of Bugs
-    comes after implementation.
+    after implementation) is kept as the order of what depends on what. After a first team's audit has shown what
+    one costs, audits and research of all teams run side by side. For proposals the teams' guide ("A proposal
+    round") puts the story's needs first, lets maps, text and balance answer them, and has the look (ui, sprites,
+    animation) follow. Balance's Stage B follows the campaign the owner selected; only Bugs' Stage B comes after
+    implementation.
 11. **The cycle.** After the draft, on Dec 31, the owner asked that play tests give the Story and Art teams
     tickets of their own and that rounds from the code and from research run between play tests, and then
     chose: all eight topics for the interviewer in turn; reading and research beside a play test; a small play
