@@ -8,6 +8,13 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- 21:13 UTC. **The owner has been asked to choose.** Track 1: the three directions went through two reviews each (all six said
+  revise), one must-fix pass and one QA (A ready, B not ready narrowly, C not ready; no further pass). The owner's page is
+  `agents/work/ideas-1/for-the-owner-directions.md` (also a private web page, with three phone sketches); the full table is
+  `directions-full-table.md` beside it. The orchestrator recommends B. **Nothing of the detail work starts before the owner's pick.**
+  Track 2: the list `for-the-owner-improvements.md` (22 proposed tickets) went out with it, with the question of how much to
+  build. The landing: all five story parts passed on the machines and the 13 other checks passed here; QA of the batch is
+  running; then collect and push (the block below). Cost at 21:00 UTC: 51.6M weighted of the 105M for this phase.
 - 20:32 UTC. **The ninth landing is under way** (BUG-020, BUG-021, TXT-034, TXT-035, all four accepted by their reviewer and merged as
   one commit each). Candidate `c084032f`, merge commit `224c9689` (the one that is checked), base `d829a5e8`; the queue's five story
   parts are on `dev` (`259427c4`) with QA's word; five check machines were started at 20:31 UTC with the brief and their words (jobs
