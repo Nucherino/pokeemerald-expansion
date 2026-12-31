@@ -47,7 +47,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 
-## Proposed (28)
+## Proposed (31)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -63,6 +63,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-250](open/TLS-250-the-evidence-check-after-the-audit-the-a.md) | tools | engineering | The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file | normal | 1 | small | **yes** |  |  |
 | [TLS-267](open/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** |  |  |
 | [TLS-268](open/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** |  |  |
+| [TLS-274](open/TLS-274-a-run-whose-lock-record-could-not-be-wri.md) | tools | engineering | A run whose lock record could not be written does not end with the command's own 0 | normal | 1 | small | **yes** |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [DOC-042](open/DOC-042-the-row-of-checks-for-a-balance-change-n.md) | docs | documentation | The row of checks for a balance change no longer says to delete a results file | low | 1 | small |  |  |  |
 | [DOC-045](open/DOC-045-the-commands-document-says-that-a-yes-fo.md) | docs | documentation | The commands document says that a yes for one job also serves once the standing yes is over | low | 1 | small |  |  |  |
@@ -79,6 +80,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-260](open/TLS-260-a-ticket-whose-paths-hold-a-pattern-that.md) | tools | engineering | A ticket whose paths hold a pattern that can reach a `.claude/` folder is not a documents-only ticket | low | 1 | small | **yes** |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** |  |  |
 | [TLS-266](open/TLS-266-the-simulator-s-guide-of-level-shifts-sa.md) | tools | balance | The simulator's guide of level shifts says what the script rewrites | low | 1 | small |  |  |  |
+| [TLS-275](open/TLS-275-the-lock-script-says-what-it-cannot-do-w.md) | tools | engineering | The lock script says what it cannot do where the system has no process handles | low | 1 | small | **yes** |  |  |
+| [TLS-276](open/TLS-276-the-digest-s-pairing-test-fails-and-no-l.md) | tools | engineering | The digest's pairing test fails, and no longer skips, when the interviewer's table of topics is missing | low | 1 | small | **yes** |  |  |
 
 ## Closed
 
