@@ -2970,3 +2970,53 @@ Times are UTC, Dec 30.
   asks for 40 whole runs of about ten minutes with four emulators) and TLS-130 (waits for the owner) are NOT
   built in this audit; they stay approved (O60) and the handoff names them first. Eleven worktrees of merged
   tickets were removed (39 GB free). [VERIFIED]
+- Dec 31, 02:07. TLS-237 merged and in review. Its three sentences for the commands document's part on a round's
+  evidence were written by one writer on a branch that holds the code as reviewed, read by a reviewer that wrote
+  none of them (`fix`: the script takes off more prefixes in front of a machine's name than the sentence named),
+  put right by another writer and accepted at the second look (four agents, 312,044 tokens by the workflow's own
+  count; the run began 02:01:48 and its last agent ended 02:06:09). Merged as ONE commit e69ab944 (the script,
+  its tests, the document: the blobs accepted at a0ffc3f1). On the merged state [VERIFIED by execution, the
+  orchestrator, main checkout, 02:06:58 to 02:07:01]: `python3 -m unittest test_aggregate`: Ran 69 tests, OK;
+  `aggregate.py ROUND --check` on the five stored rounds: exit codes 0, 0, 2, 2, 1, as before the change;
+  reference pages 0 differ; documents, settings, tickets and evidence checks clean. Its reviewer's notes that
+  stay as they are: only `machine` is guarded in a caretaker's row; where two branches of a round end in the same
+  slot number a bare number is counted under a machine of that number, with a gap.
+- Dec 31, 02:07. TLS-218 started (the guard `approvals` of the push gate gains the three files the players'
+  starters load and the queue's file: the owner's choices O52 and O67): one builder in a worktree of its own from
+  916e1af4, then a reviewer; its documents (the commands document and guide 16) are written after the review on
+  the same chain, since the ticket tool lets only one ticket that is being built hold the commands document at a
+  time.
+- Dec 31, 02:13. TLS-214 built and accepted (two agents, 229,246 tokens; 02:01:48 to 02:10:58): the script that
+  writes the reference pages holds one fingerprint for `documents_only()` of the ticket tool and one for each of
+  the 13 names it reads, found from the code itself, so a changed, new or dropped name makes `reference.py
+  --check` fail and name it; the page of the ticket states gains one sentence the builder found missing (of a
+  pattern, the folders are read only before its first wildcard, so `docs/*/.claude/a.py` counts as a record). The
+  ticket tool is not changed. NOT merged yet: the commands document's part on the reference pages needs one
+  sentence more, and that document is held by TLS-218 until it is in review. The reviewer's note that the tool
+  could refuse such a pattern changes a rule: a proposed ticket for the owner's list, to be filed with the next
+  proposals.
+- Dec 31, 02:14. TLS-209 merged and in review (two agents, 126,345 tokens; 02:01:48 to 02:13:22; no fix round; no
+  document changes): one test of the tools' check, the one that holds the final flush of `tests/docs_check.py
+  --since`, now runs each case without PYTHONUNBUFFERED in the environment and again with it set; builder and
+  reviewer each showed with a scratch copy of the script that the test fails without the flush whatever the
+  machine's environment says. Merged as ONE commit dfee64b1 (the blob accepted at 54a31741). On the merged state
+  [VERIFIED by execution, the orchestrator, main checkout, 02:13:51 to 02:14:56]: `python3 tests/tools_check.py
+  DocumentsSince`: Ran 13 tests, OK; `python3 tests/tools_check.py`: Ran 184 tests in 63.247s, OK (skipped=3),
+  exit 0.
+- Dec 31, 02:13. The owner asked, in their own words: "ETA until the tools are finished and we are prepared to
+  start improving the game itself". Answered [ESTIMATED]: the tools built and checked by about 05:00 UTC,
+  everything on `dev` and `master` with all 19 checks by about 09:00, the final report, the handoff and the
+  prompt for the next session by about 12:00, and 17:00 at the latest; about ten decisions wait for the owner in
+  the report and none blocks the audit. In the same reply the owner was told that the count passed 450M weighted
+  tokens at about 01:40 UTC (75% of the [UNVERIFIED] 600M figure; about 60% of the week by the owner's own four
+  readings [ESTIMATED]); no pause, as the owner chose on Dec 30 (O28).
+- Dec 31, 02:18. Two more builders started, each in a worktree of its own from 999920bb: TLS-219 (the owner's
+  O65, "fix it now": the old brief of the simulator's first cloud pass tells a machine to send no message, and
+  the evidence check lets that ONE file of the frozen calibration folder differ, with tests that hold the list;
+  the builder is told to stop and report if any other frozen file would have to change) and TLS-230 (the settings
+  check also faults a file with a standard module's name beside a script the build runs; no guard and no file of
+  the game changes). With TLS-218 that is three builders at once, the limit of the owner's rule; their paths do
+  not overlap, and no one of them shares a file with the three lanes of DOC-018's writers. What I decided: the
+  commands document's chain after TLS-218 is TLS-214's one sentence, then DOC-037, then DOC-024; no further tool
+  ticket is started on that chain in this audit unless the last QA batch is already running (the owner asked for
+  the time left: the landing comes first).
