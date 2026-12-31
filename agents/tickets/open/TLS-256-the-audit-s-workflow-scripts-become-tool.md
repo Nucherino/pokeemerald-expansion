@@ -3,7 +3,7 @@ id: TLS-256
 team: tools
 owner_team: engineering
 title: The audit's workflow scripts become tools of the repository
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: `agents/results/audit-dec30/tools/README.md` (Dec 31): the scripts the
 depends_on: -
 paths: agents/orchestrator/workflows/, agents/orchestrator/tests/test_workflows.py, agents/config/test-routing.yaml, agents/orchestrator/README.md, agents/teams/README.md, docs/WORKFLOWS.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_workflows test_routing; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -64,3 +64,8 @@ writes an approval. The stored copies stay as records.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. the owner's yes of Dec 31, 12:26 UTC: built today because it fits
 - 2026-12-31, code-reviewer: Fix before merging: an ignored file in the main checkout is overwritten silently; a failed check can leave the change staged and hide why; a rename on the branch puts the change outside the ticket's paths; close accepts HEAD or a branch name.
+- 2026-12-31, the orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict accept for commit cc3e7dfb95360858301a02a4c778256b06ab06d8: All earlier faults in findings 1 to 7 and 11 are put right; the guide's recovery steps work when followed. Left: small gaps in the guide, nothing that loses work or records something false.
+- 2026-12-31, orchestrator: merged as one commit, cc3e7dfb95 (9 files); checks passed before it: cd agents/orchestrator/tests && python3 -m unittest test_workflows test_routing; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, the orchestrator: testing to review.
