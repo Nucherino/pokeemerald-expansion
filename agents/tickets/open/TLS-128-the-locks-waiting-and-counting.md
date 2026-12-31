@@ -3,7 +3,7 @@ id: TLS-128
 team: tools
 owner_team: engineering
 title: The locks: waiting and counting
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, findings lk-2, lk-3
 depends_on: TLS-127
 paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml, agents/orchestrator/reference.py, docs/ops/reference/queue-and-locks.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -51,3 +51,8 @@ environment is refused at once and told why.
 - 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session; lands on dev only
 - 2026-12-31, orchestrator: paths set to 'agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml, agents/orchestrator/reference.py, docs/ops/reference/queue-and-locks.md' (it was 'agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml').
 - 2026-12-31, orchestrator: Two files added to the ticket's own: the script that writes the reference pages holds a fingerprint of the function that changes, and its page is written from it; without both, its check and its tests fail. No owner's yes is recorded here, so the list may gain them. The orchestrator put the new fingerprint in and ran the script in the builder's worktree, before the review.
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit ff9d7a5a452a880ff37561bdf7b95f874c7320ab: The must-fix is fixed: a holder takes no more marked emulators than its number has room for, and the rest are counted. Both made-up cases now count rightly; test_locks.py and test_reference.py pass.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look (12:43 UTC) had found one must-fix: a job's emulators beyond its declared number were counted nowhere. The orchestrator put the new fingerprint into reference.py and re-wrapped one line of the opening text at the merge; the words for four documents are the builder's.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
