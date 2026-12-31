@@ -10,7 +10,9 @@ owner's picks) belongs to the next session.
 | `evidence/` | tables made by scripts from the game's files and round 4's stored games, before any agent read |
 | `audit/` | one paper a part of a team: what is there, what is weak, what is not known |
 | `research/` | one paper a team: what other hacks do and what their players say |
+| [`campaign-brief.md`](campaign-brief.md) | what the writers of the three campaign directions work from: the owner's direction, the limits, the places and threads, the form of the paper |
 | [`campaign-facts.md`](campaign-facts.md) | the measured facts a campaign brief starts from (space, ids, levels, costs, open threads), checked by a second agent: the first page for the Story and Maps leads |
+| [`answers/`](answers/checks.md) | five papers of the same afternoon on what a campaign depends on: the way to level 100 for each type ([levels](answers/levels-by-type.md)), which closed places can be used as they are ([places](answers/places-ready.md)), every scene and line that tells today's plot ([lines](answers/story-lines.md)), which reported faults are real ([faults](answers/doubtful-faults.md)), and which fights nobody can avoid ([fights](answers/forced-fights.md), with the [walk model](answers/walk-model.md) behind it); what two checkers found in them stands in their own `checks.md` |
 | [`checks.md`](checks.md) | what five checkers found when they looked the papers' claims up: read a paper together with its part here |
 | [`pages-for-the-owner.md`](pages-for-the-owner.md) | twelve pages the researchers could not open, for the owner's own browser |
 | `sources.csv`, `rights.csv` | every source read, and every piece of art from outside with its rights ([research.md](../../teams/research.md)) |

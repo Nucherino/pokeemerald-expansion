@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (432)
+## Complete (433)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -51,6 +51,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-258](archive/TLS-258-a-workflow-script-for-the-steps-of-a-pro.md) | tools | engineering | A workflow script for the steps of a proposal round | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-261](archive/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 | code-reviewer |
 | [TLS-262](archive/TLS-262-a-round-s-reports-answers-and-lost-place.md) | tools | engineering | A round's reports, answers and lost places sorted by team, and what no game met | high | 1 | normal |  | coder-220 | code-reviewer |
+| [TLS-269](archive/TLS-269-the-interviewer-offers-a-topic-only-from.md) | tools | player-experience | The interviewer offers a topic only from what a running session showed, and its tests read the brief as built | high | 1 | small |  | coder | code-reviewer |
 | [TLS-271](archive/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  | coder | code-reviewer |
 | [TLS-281](archive/TLS-281-the-launcher-keeps-a-game-s-save-at-each.md) | tools | player-experience | The launcher keeps a game's save at each new Badge | high | 1 | hard | **yes** 2026-12-30 | senior-coder | code-reviewer |
 | [TLS-282](archive/TLS-282-the-interviewer-and-the-boss-table-do-no.md) | tools | player-experience | The interviewer and the boss table do not take a team's answer for a player's review | high | 1 | small |  | coder | code-reviewer |

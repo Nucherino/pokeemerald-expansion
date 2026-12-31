@@ -2,7 +2,8 @@
 
 Facts only: a place or thread listed here is not a recommendation. Papers lie in `agents/work/ideas-1/`: audits **A-plot**, **A-shape** (story 1, 2), **A-town**, **A-sea**,
 **A-dung** (maps 1 to 3), **A-grow**, **A-boss** (balance 1, 2), **A-eng**, **A-tool**; research **R-**. **CHK** = `agents/work/ideas-1/checks.md`, right where a paper
-differs. **LC** = `python3 agents/orchestrator/level_curve.py`. **r4** = round 4: 126 games by AI players who fly and skip text, before the boss changes of Dec 29.
+differs. **ANS-** = `agents/work/ideas-1/answers/`, five papers written the same afternoon on what a campaign depends on (**levels**, **places**, **lines**, **faults**,
+**forced**), with their own [`checks.md`](answers/checks.md). **LC** = `python3 agents/orchestrator/level_curve.py`. **r4** = round 4: 126 games by AI players who fly and skip text, before the boss changes of Dec 29.
 
 ## 1. Today's campaign in numbers
 
@@ -29,7 +30,9 @@ differs. **LC** = `python3 agents/orchestrator/level_curve.py`. **r4** = round 4
 - **The last climb** is 13 levels, Juan 59 to Wallace 72. Most of its foes stand under Juan: grunts 48 to 54, legends 50 to 55, Victory Road 54 to 57; rematches
   reach 62. r4 medians from Juan to Sidney: 118 game minutes, 31 trainers, 14.5 wild battles (122 games). The League's demand is a default the
   orchestrator chose (`docs/DESIGN.md`, "Defaults").
-- Repeatable before the League: wild 61 at most, Totem Den 46 and each rematch 62 once a day (A-shape).
+- Repeatable before the League: wild 61 at most; Totem Den 46 and each Leader again at 62, once a day; from Badge 5 the 64 route trainers with a rematch team, every
+  100 steps by Vs. Seeker, up to level 46; the League's rooms, which a loss resets (it costs money). To one of six at level 70 all eight Leaders are worth 55,500 experience,
+  a whole League run 44,300, a route trainer 312 in the middle (ANS-levels).
 
 ## 2. What 90, 95 and 100 ask for
 
@@ -52,6 +55,11 @@ ones (`--share 0.75`), 56 with none (`--share 0`).
 
 - Experience for one Pokémon from 67 to 90 / 95 / 100, thousands (`--levels 67 90` and so on): medium-fast 428 / 557 / 699, medium-slow 462 / 603 / 760, fast
   343 / 445 / 559, slow 535 / 696 / 874, erratic 242 / 299 / 350, fluctuating 732 / 964 / 1,249. Above 67 lies 70 to 72% of the way for four rates, 58% erratic, 76% fluctuating (CHK).
+- **The growth rate of the six counts more than the type.** Extra trainers to 90 and to 100, all of today's beaten: erratic 26 and 45, fast 47 and 83, medium-fast 72 and 117,
+  medium-slow 80 and 129, slow 105 and 162, fluctuating 149 and 235. A random six holds a slow or fluctuating member with a chance of 72% (Bug) to 99% (Dragon). Between
+  types a typical six differs by a factor of 1.18 to 90 and 1.15 to 100: Dragon and Fighting need most, Bug and Fairy least (ANS-levels).
+- **What shortens the way today:** 16 Rare Candies before the League (15% of the way from 67 to 90, 11% to 100), friendship (x1.2), a traded Pokémon (x1.5, three at most). No
+  Lucky Egg, Exp. Candy or Exp. Charm can be had. No type has a stretch without a new family; the thin ones have one or two new wild ones (ANS-levels).
 - **Rosters** (A-grow): 38 families (Dragon) to 69 (Water), mean 48, 39 of them wild; exchanges not counted. Slow or fluctuating: Bug 18%, Dragon 53%. The choice of
   six moves the need more than the type: 2.5 to 6.0 million to 100.
 - **Second sum for a roster** (A-grow, each joining at its highest wild level): 33 (Dragon) to 59 million (Water), about 3,700 foes on average, 7 to 13 times a
@@ -81,10 +89,10 @@ It runs no script. Every row has tiles; only Birth Island lacks music. "Games" =
 | Underwater 105, 125, 127, 128, 129 (124 and 126 also have seaweed, wild lists and 15 hidden items) | 40x80 to 80x80, 120x40 | bare rock, 6 hidden items | Dive, Badge 7 | trainers, people | seen |
 | Battle Tents, contest halls, harbours, flats | rooms | little or no story use | with their town | a use | read; most 0 games |
 | Trick House, 11 maps | rooms | 24 trainers | Route 110; the first room from Badge 2, one more with each later Badge, the eighth room (3 trainers) after the credits | no paper looked | counted |
-| Aqua Hideout unused 1-3 | 28x30, 62x24, 34x24 | whole rooms with machines | **no door** | doors, people, scripts, wild | seen |
+| Aqua Hideout unused 1-3 | 28x30, 62x24, 34x24 | whole rooms with machines; room 1 is one floor, rooms 2 and 3 are warp-pad puzzles | **no door** | doors (room 1 needs two), every pad's warp, people, scripts, wild | seen |
 | Cave of Origin unused 1-3 | 23x23, 21x21, 19x21 | rings joined to each other, wild 30-36, ways out | **no way in** | one door, people, scripts | seen |
 | Pictures without a map | Origin lava 19x19, Seafloor lava 27x46 | layout only | no | map files, doors, scripts | seen |
-| Southern Island | 33x30, 27x24 | old event script | ticket: gift, link or record mixing (CHK) | a way there | seen, script untested |
+| Southern Island | 33x30, 27x24 | old event script | Champion flag, a flag of its own and a ticket: gift, link or record mixing (CHK) | a way there | floor walkable, script untested |
 | Faraway, Birth Island | 34x46; 30x30 | jungle; bare triangle | ticket | a way there | as above |
 | Navel Rock, 22 maps | peak 25x28 | tunnels, 15 near-equal rooms | ticket | a way there, variety | as above |
 | Safari NE and SE, Steven's cave, Altering and Artisan Cave, Trainer Hill, S.S. Tidal, Frontier (47) | 40x40, 30x32, 32x24, 46x54, Frontier outside 72x72 | wild lists; 9 trainers on the ship | **after the credits** | a gate before them | read |
@@ -94,6 +102,9 @@ It runs no script. Every row has tiles; only Birth Island lacks music. "Games" =
   and Victory Road it is `FLAG_LEAGUE_GATE_OPEN`: there the player has every field move, no villain presses, the gate already counts deeds, and a save that
   passed it stays open.
 - Unusable: UnusedOutdoorArea (no tileset), 14 "unused caves" of one square. Verdanturf and Pacifidlog have no required step; Fallarbor is only passed (A-town).
+- **A place that changes with the story** (ANS-places): 14 maps have a second layout that a script sets, Sootopolis the one town among them; Lilycove and Sootopolis swap single
+  tiles. With tiles that exist: ash on Fallarbor, flood and blockage in any town, machines in Lavaridge; no broken house exists. A town set takes new tiles well, but for Mauville's
+  (Verdanturf shares it: none) and Slateport's (hardly any). A fight with a legendary of a closed island comes back after the credits: the Hall of Fame clears five of their flags.
 - **No Hoenn place offers** a town that keeps a mark of what happened (none of 16, A-town), a damaged-town tileset with clear rights (few searches, R-places, CHK), Kanto
   maps, or a new look: 43 of 109 dungeon maps share one cave set (A-dung).
 
@@ -115,6 +126,10 @@ From A-plot, lines read in the game's files. Each can be told before the Champio
 | Three guardians | "It's guarding something old."; the rule, after Badge 7 | why they appear; no place of their own | Badges 3, 5, 7, on 20 maps |
 | Totem Den | daily fight, training | no story | from Badge 3 |
 | Other legendaries | six spots | why the League asks for them; no line for Water and Ground, who meet Kyogre and Groudon again | after Badge 8 |
+
+**What a direction must rewrite at the least** (ANS-lines): today's plot stands in 100 scenes with 1,511 text boxes at most, and in 200 boxes outside them. A touches 13 scenes and
+about 98 boxes (a judgement), B 19 and 145, C 72 and 543. That is not the writing load: a line with a type's name exists 18 times, a mentor's scene is 18 texts, and new chapters
+are new text. Threads that lie unused: the cave in Sootopolis "made to keep something from getting out", the link between Sootopolis and Mt. Pyre, Drake's "virtuous heart".
 
 ## 5. What one new thing costs
 

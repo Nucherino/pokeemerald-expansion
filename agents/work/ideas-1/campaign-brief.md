@@ -66,6 +66,10 @@ own level):
 
 Six at level 90 is a campaign; a roster of 48 by fights alone is not: goal B needs another way, and it must be told as what it is.
 
+What moves these numbers is the growth rate of the six, not the type: to 90 from 26 extra trainers (erratic) to 149 (fluctuating), while a typical six of the hardest type
+(Dragon) needs 1.18 times what the easiest (Bug) does. So plan for the slow growers, whom nearly every team holds. What helps today: 16 Rare Candies before the League (15% of
+the way from 67 to 90), friendship (x1.2), the League's rooms again after a loss. What gives little: route trainers fought again, wild Pokémon, the Totem Den.
+
 **Places that can carry a chapter without new tiles** (sizes, ways in and what each lacks: part 3 of the facts).
 
 | When | Places |
@@ -76,12 +80,19 @@ Six at level 90 is a campaign; a roster of 48 by fights alone is not: goal B nee
 | from Badge 6 | Shoal Cave (7 maps); the sea routes 125 and 132 to 134 come later than the others |
 | from Badge 7 | the sea floor under Routes 105, 125, 127 to 129 |
 | from Badge 8 | Desert Underpass, three ruins and two storm caves, and between Juan and Victory Road the calmest gap of all, with every field move in hand |
-| closed today, whole maps | unused rooms of Aqua Hideout and of the Cave of Origin, Southern, Faraway and Birth Island, Navel Rock (22 maps); open only after the credits: Altering and Artisan Cave, two more Safari areas, Trainer Hill, the S.S. Tidal |
+| closed today, whole maps, floors walkable | unused rooms of Aqua Hideout and of the Cave of Origin (no way in: doors must be made), Southern, Faraway and Birth Island, Navel Rock (22 maps; behind the Champion flag, a flag of their own and a ticket); open only after the credits: Altering and Artisan Cave, two more Safari areas, Trainer Hill, the S.S. Tidal |
+
+**A town can keep a mark of what happened**, with tiles that exist: ash on Fallarbor, flood or blockage in any town, machines in Lavaridge, soldiers and fences anywhere. Broken
+houses do not exist: they would be new art. Room for new tiles is good in most towns' sets, but not in Mauville's and Verdanturf's.
 
 **Threads that wait for an answer** (part 4 of the facts): nobody ever sees what the villains' plans cost anyone; why the admins follow; the
 rival's "…I'll think about it."; Wally's parents, who do not believe he got so far; a mentor who never speaks of the villains; Birch's question
 "Was it the type that made a CHAMPION, or the TRAINER?", which has no midpoint; three guardians that appear nowhere of their own; a Totem Den
-without a story; a legendary of the type that is mostly a change of name.
+without a story; a legendary of the type that is mostly a change of name. And three that nobody picks up: a cave in Sootopolis "made to
+keep something from getting out" and an old link between Sootopolis and Mt. Pyre, both told in houses; and Drake, who asks what a trainer needs: "a virtuous heart".
+
+**What must be rewritten at the least** (part 4): A about 13 scenes and 98 text boxes, B 19 and 145, C 72 and 543, of 100 scenes with 1,511 boxes today. New chapters, the lines that
+exist once for each type and the mentor's 18 voices come on top.
 
 **What one more thing costs** (part 5): a scene, a flag and a step in the story check; a named boss, 18 teams' worth of shifts and lines; a map, a
 layout and a door; more than about 30 new trainers, the save question above.

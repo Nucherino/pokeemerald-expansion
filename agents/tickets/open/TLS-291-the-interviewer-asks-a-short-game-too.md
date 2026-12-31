@@ -3,7 +3,7 @@ id: TLS-291
 team: tools
 owner_team: engineering
 title: The interviewer asks a short game too
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -13,8 +13,8 @@ seen: 1
 found_by: The orchestrator, Dec 31, 2026: what the trial of three real games showed, and the push gate's question on working papers
 evidence: agents/results/trial-dec31/README.md (three games of 12 to 16 minutes, no question asked); agents/players/interview.py, main() (one look at the start, then one every EVERY minutes, 20 if not given); agents/players/fleet.sh (the play block takes EVERY out of the environment)
 depends_on: -
-paths: agents/players/interview.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md
-assignee: -
+paths: agents/players/interview.py, tests/tools_check.py, tests/play/check_play.py, agents/players/README.md, docs/WORKFLOWS.md
+assignee: coder
 reviewer: -
 tests: python3 tests/tools_check.py
 tokens: 0
@@ -46,3 +46,8 @@ after that game's last. No topic, opener or word of the brief changes.
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-h.md.
 - 2026-12-31, orchestrator: proposed to approved. a tool fix that changes no rule, no topic and no word of the interviewer; without it a small play test asks no player anything, so it stands in the way of the next one (the owner's O100)
 - 2026-12-31, orchestrator: From QA of TLS-261 and TLS-158 (see TLS-269's Log) and the trial of Dec 31: the first look comes when nobody has anything to tell; keep every topic, opener and the brief as they are.
+- 2026-12-31, orchestrator: Three notes of TLS-269's reviewer, for this ticket's builder, because it changes the same files next: (1) in agents/players/interview.py a value like 1e999 or Infinity in ask.last.json (a file damaged by hand) still makes facts() raise OverflowError, so that run is skipped every round: the except clause gets it too, with a test; (2) in tests/tools_check.py the test of the brief as built has a boss fight of the running session in every run, so the line that no boss fight is there to ask about is never read by it: add a round without a fight; (3) agents/players/README.md: say in half a sentence that between two sessions a run is not asked at all.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. TLS-269, which shares three of its files, is merged and in review
+- 2026-12-31, orchestrator: paths set to 'agents/players/interview.py, tests/tools_check.py, tests/play/check_play.py, agents/players/README.md, docs/WORKFLOWS.md' (it was 'agents/players/interview.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md').
+- 2026-12-31, orchestrator: Paths: tests/play/check_play.py is in (no owner's yes is recorded on this ticket, so its paths may grow). Its part check_interview() makes up a run without a running session; since TLS-269 (50fc5c7c) no fight is told of such a run, so the part fails with 'no boss fight to ask about'. The check gets a stand-in for the running session, keeps every assertion, and gains the new rule itself: with the session ended no fight is told.

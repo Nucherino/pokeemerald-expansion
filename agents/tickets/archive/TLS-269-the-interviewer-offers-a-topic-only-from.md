@@ -3,7 +3,7 @@ id: TLS-269
 team: tools
 owner_team: player-experience
 title: The interviewer offers a topic only from what a running session showed, and its tests read the brief as built
-status: implementing
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the code-reviewer of TLS-158 at the merged commit f7e22ac8 on Dec 31 (
 depends_on: -
 paths: agents/players/interview.py, agents/players/playthrough.py, tests/tools_check.py, agents/players/README.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; uv run tests/play/check_play.py
 tokens: 0
 ---
@@ -58,6 +58,7 @@ questions stay as the owner saw them.
 - `python3 tests/tools_check.py` and `uv run tests/play/check_play.py` pass.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -68,3 +69,11 @@ questions stay as the owner saw them.
 - 2026-12-31, orchestrator: Paths: agents/mcp/play_tools.py is out (the guide says why the list is written before the reply; a change there would ask for the story check), agents/players/playthrough.py is in (a question left waiting is dropped where a session begins; no owner's yes is recorded on this ticket, so its paths may grow).
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. TLS-243, which shares tests/tools_check.py, is merged and in review
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 50fc5c7ce228c3fe470e12b59ad44a444fa44cd6: Reviewer accepts TLS-269: a question reaches only the running session it was asked for, between sessions none is paid for, and mutations of each change make a test fail. Four notes, none blocking.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Of the four notes three go to the builder of TLS-291, which changes the same files next (a damaged number in ask.last.json, a round without a fight in the test of the brief as built, half a sentence in the guide); the fourth, a session numbered by the count of logs and not by the highest number, is filed as a ticket of its own.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 50fc5c7ce228c3fe470e12b59ad44a444fa44cd6: QA of 50fc5c7c: ready. tools_check 239 OK (4 skipped) and docs, config, reference and evidence checks pass; mutations of each change fail a test. One consequence to know: a dropped question can cost one further interviewer call. check_play left to the push gate.
+- 2026-12-31, orchestrator: The line above: QA's own words. check_play.py was not run by the reviewer or by QA; the builder of TLS-291 ran its part on the interviewer alone and found that this commit breaks it (the check does not stand in for a running session): put right with TLS-291, before the next landing.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

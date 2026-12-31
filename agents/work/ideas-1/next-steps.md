@@ -67,8 +67,8 @@ the opening questions into its table, change what you see differently, and start
 > You work for the seat player-experience.lead. Write campaign direction [A, B or C], as the brief defines it, in the brief's form.
 > Two other agents write the other two; make yours the best of its kind and no copy of the middle. Read: direction.md,
 > campaign-brief.md, campaign-facts.md; audit/story-1-plot.md and audit/story-2-shape.md; research/story-1-long-campaigns.md,
-> story-2-tone-and-villains.md and story-3-nearest-relatives.md; of checks.md the first section and the parts on these papers; the
-> table "story" of open.md. Everything lies in agents/work/ideas-1/. Your report is the paper itself: the fifteen lines and the
+> story-2-tone-and-villains.md and story-3-nearest-relatives.md; answers/checks.md, answers/story-lines.md and
+> answers/levels-by-type.md; of checks.md the first section and the parts on these papers; the table "story" of open.md. Everything lies in agents/work/ideas-1/. Your report is the paper itself: the fifteen lines and the
 > proposals file of your role file do not apply here.
 
 Store each paper as `proposals-campaign-a.md`, `-b.md` and `-c.md`: under a name that begins with `proposals`,
@@ -78,10 +78,10 @@ Store each paper as `proposals-campaign-a.md`, `-b.md` and `-c.md`: under a name
 
 | Seat, role file, model, report by | Reads beside the three papers | Hands in |
 |---|---|---|
-| `art.environment-artist`, `artist`, its own, turn 65 | the three `audit/maps-*.md`, `research/maps-places-and-dungeons.md`, part 3 of the facts | a place for every chapter (map, size, way in, what it needs), what does not fit; one sketch a direction with `map_sketch.py`, plan and picture in SCRATCH |
-| `balance.encounter-analyst`, `analyst`, its own, turn 65 | parts 1, 2 and 6 of the facts, both `audit/balance-*.md`, `research/balance-level-and-league.md` | each direction's curve: the plan file for `level_curve.py --plan` and its table; where fights are missing; what the League needs |
-| `engineering.architect`, `analyst`, model fable, turn 60 | parts 5, 6 and 9 of the facts, `audit/bugs-engine-room.md`, `audit/tools-making-a-chapter.md`, `research/bugs-engine.md` | for each direction: ids, flags, maps, saves, work in kind, the order of building, the greatest technical risk, a test plan in a few lines |
-| `player-experience.research-analyst`, `analyst`, its own, turn 60 | both `audit/text-*.md`, `research/text-writing.md`, `docs/DESIGN.md` ("Core rules") | one scene of each direction, 12 to 20 boxes, for the same two types in all three (FIRE and ICE, unless the papers speak for others) |
+| `art.environment-artist`, `artist`, its own, turn 65 | the three `audit/maps-*.md`, `research/maps-places-and-dungeons.md`, `answers/places-ready.md`, part 3 of the facts | a place for every chapter (map, size, way in, what it needs), what does not fit; one sketch a direction with `map_sketch.py`, plan and picture in SCRATCH |
+| `balance.encounter-analyst`, `analyst`, its own, turn 65 | parts 1, 2 and 6 of the facts, both `audit/balance-*.md`, `research/balance-level-and-league.md`, `answers/levels-by-type.md`, `answers/forced-fights.md` | each direction's curve: the plan file for `level_curve.py --plan` and its table; where fights are missing; what the League needs |
+| `engineering.architect`, `analyst`, model fable, turn 60 | parts 5, 6 and 9 of the facts, `audit/bugs-engine-room.md`, `audit/tools-making-a-chapter.md`, `research/bugs-engine.md`, part 4 of `answers/places-ready.md` (flags and variables), `answers/story-lines.md` | for each direction: ids, flags, maps, saves, work in kind, the order of building, the greatest technical risk, a test plan in a few lines |
+| `player-experience.research-analyst`, `analyst`, its own, turn 60 | both `audit/text-*.md`, `research/text-writing.md`, `answers/story-lines.md` (parts 2 and 3: who still speaks of the plot, and what the towns' houses hold), `docs/DESIGN.md` ("Core rules") | one scene of each direction, 12 to 20 boxes, for the same two types in all three (FIRE and ICE, unless the papers speak for others) |
 | `art.art-director`, `artist`, model fable, turn 50 | `audit/sprites-2-people-and-items.md`, `audit/ui-every-screen.md`, both `audit/animation-*.md`, `research/sprites-faces-and-sets.md` | the table's rows "the look" and "the screens": a few lines for each direction, with what the repository already holds |
 
 **4. The writers finish.** Send each its answers and ask for the final text. The same agent knows why it wrote what it wrote, but
