@@ -48,3 +48,4 @@ stay as they were written.
 - 2026-12-31, orchestrator: approved to implementing. the owner's answers go into the pages
 - 2026-12-31, orchestrator: implementing to testing. documents check passed: 146 documents, 0 missing
 - 2026-12-31, orchestrator: testing to review. the reader of the prompt reads it with DOC-058
+- 2026-12-31, code-reviewer: verdict fix for commit cd03affc0c558ca41f037fe89f5f7a91f175cd43: The dated choices match rows O132 and O133, but the facts page still puts the old-saves question to the owner, against the ticket's own acceptance line.

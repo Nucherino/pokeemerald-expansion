@@ -204,6 +204,7 @@ A game fix is allowed only as section 4, O14 says: a red check whose fault is in
 | O134 | Text faults (question card of Dec 31, answered at 16:44 UTC): "May small mistakes in the game's text be put right now, before you choose the new story? For 17 of the 18 types, people still talk about a green Pokémon in the sky, although another one appears there, and three other lines say something wrong." Options: Heavily recommended: yes; Extra: only the green lines; Extra: with the new story | "Heavily recommended: yes" (the option's text: "The next session corrects them with its first bug fix. The new story may replace those scenes later.") | TXT-034 and TXT-035 are approved and go with BUG-021 |
 | O135 | Map tests (question card of Dec 31, answered at 16:44 UTC): "May the tests of trainers, species and maps run by themselves before a push? The longer story changes just those files, and today nobody is told when such a change breaks one of these tests." Options: Heavily recommended: small; Extra: the whole folder; Extra: by hand | "Heavily recommended: small" (the option's text: "A small check of about half a minute. I build it today if it still fits before 19:00 UTC, otherwise the next session does.") | TLS-289, in its second way: a check of its own |
 | O136 | Idea files (question card of Dec 31, answered at 16:44 UTC): "May the lists and pictures of an idea round be saved with the quick checks only? Today one such file asks for every check, more than an hour, although nothing in that folder reaches the game." Options: Heavily recommended: yes; Extra: leave it; Extra: text pages | "Heavily recommended: yes" (the option's text: "Quick checks only for that folder. I build it today if it still fits before 19:00 UTC, otherwise the next session does.") | TLS-294 |
+| O137 | The small check, once more (asked in the chat at 17:05 UTC of Dec 31, answered at 17:05:58): the check of O135 "is built and takes about 7 seconds, but it needs two things your answer didn't cover": one more entry in the list of commands a check may run, and permission to also run when the tests themselves, or the other game files they read (such as map tiles), change. "May I add that entry to `agents/config/resources.yaml` and let the check also run for those files?" Options: A (heavily recommended): yes to both; B: no automatic check; C: run the whole test folder instead | "A" (the option's text: "yes to both. It lands tonight if its checks finish before 19:00 UTC, otherwise with the next session's first bug fix.") | TLS-289, its yes and its paths renewed |
 
 The answers of 16:25 UTC (O29 to O34). The owner sent the third reading of the week's usage at 16:16:48 UTC; the
 orchestrator answered at 16:21 with the state and six questions in the owner's three-option form, and the owner
@@ -3937,7 +3938,7 @@ The audit ended with the entry of 12:01 above. At 12:12:23 UTC the owner gave th
 items or items that would allow the next session to jump into game improvement and design instead of orchestration items
 and tooling. Any items you choose to be completed have to be merged into master by 19:00 UTC, I have to given an updated
 master prompt, and any other files related to audit closeout will have to have been updated as well. Within those
-parameters ask me any questions you need to work". The owner's answers for it are rows O97 to O136 of section 4. This
+parameters ask me any questions you need to work". The owner's answers for it are rows O97 to O137 of section 4. This
 section is the orchestrator's record of that task; the sections above it stay as the audit left them, but for section 4
 (the owner's answers) and what this section names.
 
@@ -3974,9 +3975,7 @@ of them and no more:
 
 Two of them go past what the owner had been promised. The design text was to be shown "before it goes in" (O118); it was
 merged at 13:55 and has been on `master` since 15:00. The lines of `CLAUDE.md` were to be shown before they were
-committed (O11, O88), and the question of O113 said that they had been. At 16:28:24 UTC one message brought the owner
-all that still mattered, and the script finds it whole in the record. It said that the eight had never gone out; at
-16:52 the owner got the cause as well. The owner answered all seven questions on two cards at 16:42 and 16:44 UTC, with
+committed (O11, O88), and the question of O113 said that they had been. At 16:28:24 UTC one message brought the owner all that still mattered, and the script finds it whole in the record. It said that several messages were not in the chat and that nothing had gone out, which was wrong for the reason above. The cause, written at 16:52, was itself cut in that way; it reached the record whole at 16:53:04, in one short line. The owner answered all seven questions on two cards at 16:42 and 16:44 UTC, with
 the design section's nine points and what the four lines say in front of them: both stay (O130 to O136). That the
 records called a message sent without a look at what had arrived counts as a slip of the orchestrator's (O78). The habit
 against it stands in `docs/HANDOFF.md`.
@@ -4007,10 +4006,7 @@ the one fault of today's game that costs a player something (BUG-021).
 
 **The League against a team above its level** (`agents/results/rounds/league-above/`), under the owner's standing yes
 for simulator jobs on this machine (O95), for a number nobody had (O124): four jobs of the queue on this machine, 4,140
-fights, no tokens. Today's League falls at first try to 85 of 100 average teams at its aces' own level, to 94 four
-levels above and to 98 eight above (as 100 stands to 95 and to 90); in weak hands to 56 at level and 90 eight above, in
-strong hands to 84 and 98 [V: the jobs' tables]. So higher levels alone do not give the owner
-the League they asked for; the prompt, the brief and the facts page say so.
+fights, no tokens. In single fights against one of today's five, average hands win the first try in 85 of 100 at the aces' own level, 94 four levels above and 98 eight above (as 100 stands to 95 and to 90); weak hands 56 at level and 90 eight above, strong hands 84 and 98 [V: a QA agent's own count from the four tables, 4,140 rows, no cell short, doubled or missing]. All five in a row were not fought; multiplied out by type that is about 43, 75 and 89 of 100 in average hands [E]. The pages had first said that "the League" falls in 85, 94 and 98 of 100; QA and the prompt's reader both caught it at 17:03, and it was put right in seven pages. The owner had been told at 16:58 that today's League is no test "even 20 levels higher", which nobody had measured; the correction went out at 17:03 and again, with the numbers for all five, at 17:05. So aces at 90 alone do not give the owner the League they asked for; what play adds against aces at 95 is open.
 
 **The next session's start, tried before it is needed.** In a fresh copy from GitHub the prompt's first commands took 23
 seconds and found no fault (16:08:26 to 16:08:49 UTC) [V]. Then a tester (seat qa-release) who had seen none of this

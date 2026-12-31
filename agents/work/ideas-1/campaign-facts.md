@@ -73,11 +73,13 @@ tool's figures, in trainers. The audits count single foes and come out 10 to 20%
 - **A League at 90**: its tops rise 18 to 23 levels. Either the tables of part 6 move, or 31 levels lie between Juan and Wallace. Shifts by type, swaps and items were
   fitted at 67 to 72 (A-boss).
 - **What levels above the League are worth** (simulator, Dec 31, 4,140 fights, `agents/results/rounds/league-above/`; today's five teams, all 18 types, a team with the usual
-  coverage): first tries won by the average player: 85% at the aces' own level, 94% four above, 98% eight above. Four above an ace of 70 is what 100 is above 95, eight what 100 is
-  above 90 (levels, stats and damage grow alike). Eight above, 76 of the 90 pairings of a type and a boss were won every time (12 fights each); the stubborn ones: Normal against
-  Phoebe (6 of 12), Fighting against Phoebe (7 of 12), Psychic against Sidney (10 of 12), Psychic against Wallace (10 of 12). Phoebe stays the hardest of the five (94% there).
-- **What decisions are worth there**: the same fights in weak hands (any move that is not useless) 56% at level and 90% eight above; in strong hands (switches, knows the
-  foe's moves) 84% and 98%. Levels count for more than play: weak hands eight above win more often than any hands at the aces' level.
+  coverage): single fights won at the first try by the average player: 85% at the aces' own level, 94% four above, 98% eight above. All five in a row were not fought; multiplied
+  out by type that is about 43%, 75% and 89%. Four above an ace of 70 is what 100 is above 95, eight what 100 is above 90 (levels, stats and damage grow alike). Eight above, 76 of
+  the 90 pairings of a type and a boss were won every time (12 fights each); the stubborn ones: Normal against Phoebe (6 of 12), Fighting against Phoebe (7 of 12), Psychic against
+  Sidney (10 of 12), Psychic against Wallace (10 of 12). Phoebe stays the hardest of the five (94% there).
+- **What decisions are worth there**: the same fights in weak hands (any move that is not useless) 56% at level and 90% eight above; in strong hands (switches, knows the foe's
+  moves) 84% and 98%. In a single fight eight levels count for more than play: weak hands eight above win more often than any hands at the aces' level. Over all five in a row play
+  still counts (weak 58%, average 89%, multiplied out). Four above was fought in average hands only.
 - **Not known**: any fight against a League with other teams, sets or items than today's, at any level. It needs a build, so the owner's yes for the change first.
 
 ## 3. Where new content can stand
@@ -146,8 +148,8 @@ are new text. Threads that lie unused: the cave in Sootopolis "made to keep some
 
 ## 5. What one new thing costs
 
-**First decision, the owner's: must today's saves still load?** If no, the trainer limit simply goes up and the link features' bytes come free. If yes, the last
-paragraph of this part holds (A-eng). Whether a longer campaign endangers saves depends on its design (CHK).
+**Today's saves need not load** (the owner, Dec 31, O132): the trainer limit goes up, and the link features' bytes come free (A-eng). The last paragraph of this part says what
+keeping them would have asked. Whether a longer campaign endangers saves depends on its design (CHK).
 
 | New thing | Goes through (A-tool, A-eng) |
 |---|---|

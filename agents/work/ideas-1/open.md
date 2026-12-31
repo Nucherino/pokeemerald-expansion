@@ -2,7 +2,7 @@
 
 Every point the writers of `ideas-1` named themselves as not reached or not known, in their own words: 325 points, by team. A new audit or a new search in the proposals starts from here, and from what the checkers did not check (the last section of [checks.md](checks.md)). The rows of one team: `grep '^| maps ' agents/work/ideas-1/open.md`.
 
-The rows stay as their writers wrote them. Answered since, on the same afternoon: which team can reach level 100, which closed places can be used, which reported faults are real, which fights cannot be avoided (all in [answers/](answers/checks.md)), the animations of the other 571 moves ([audit/animation-3-every-other-move.md](audit/animation-3-every-other-move.md)), and today's League against a team above its level ([next-steps.md](next-steps.md), "Measured already").
+The rows stay as their writers wrote them. Answered since, on the same afternoon: whether today's saves must still load (no: the owner, O132), which team can reach level 100, which closed places can be used, which reported faults are real, which fights cannot be avoided (all in [answers/](answers/checks.md)), the animations of the other 571 moves ([audit/animation-3-every-other-move.md](audit/animation-3-every-other-move.md)), and today's League against a team above its level ([next-steps.md](next-steps.md), "Measured already").
 
 ## story
 

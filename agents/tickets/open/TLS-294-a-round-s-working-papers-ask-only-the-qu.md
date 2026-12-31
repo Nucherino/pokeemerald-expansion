@@ -46,3 +46,4 @@ second party gives its word.
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 16:44 UTC
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built first; TLS-289 follows in the same worktree, by the same coder, because both change the same table
+- 2026-12-31, orchestrator: Built by the coder in a worktree (commit db5d421d there, not pushed); the reviewer reads it. The diff was read by the orchestrator.

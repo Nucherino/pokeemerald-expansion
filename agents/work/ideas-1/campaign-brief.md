@@ -62,19 +62,22 @@ own level):
 | A team of six, by growth rate | 72 to 105 more trainers | 94 to 133 | 117 to 162 |
 | A roster of 48 | 1,194 to 1,539 | 1,370 to 1,760 | 1,555 to 1,992 |
 
-Six at level 90 is a campaign; a roster of 48 by fights alone is not: goal B needs another way, and it must be told as what it is.
+Six at level 90 is a campaign; a roster of 48 by fights alone is not, and the owner does not ask for it (O133). Its row is there for scale: plan
+the six, and say in one line where the others stand.
 
 What moves these numbers is the growth rate of the six, not the type: to 90 from 26 extra trainers (erratic) to 149 (fluctuating), while a
 typical six of the hardest type (Dragon) needs 1.18 times what the easiest (Bug) does. So plan for the slow growers, whom nearly every team
 holds. What helps today: 16 Rare Candies before the League (15% of the way from 67 to 90), friendship (x1.2), the League's rooms again after a
 loss. What gives little: route trainers fought again, wild Pokémon, the Totem Den.
 
-**What higher levels alone do to the League** (measured on Dec 31, part 2 of the facts). Today's League falls at first try to 85 of 100 average
-teams at its aces' own level, to 94 four levels above them and to 98 eight above: that is how far a team at 100 stands above aces at 95 and at
-90. Even weak hands (any move that is not useless) win 90 of 100 eight above, against 56 at the aces' level; strong hands, which switch and know
-the foe's moves, win 98 and 84. So "a level-100 team must still need good decisions" is not answered by aces at 90 or 95. Say for your League
-what answers it: which of the five fights asks what of the player (teams, sets, items, order, a turn that punishes the obvious move), at which
-level its aces stand beside the player's team, and what a player may do who loses.
+**What higher levels alone do to the League** (measured on Dec 31, part 2 of the facts). In single fights against one of today's five, simulated
+players with a party the simulator put together win the first try in 85 of 100 at the aces' own level, 94 four levels above them and 98 eight
+above: that is how far a team at 100 stands above aces at 95 and at 90. Those are average hands; weak ones (any move that is not useless) win 56
+at level and 90 eight above, strong ones, which switch and know the foe's moves, 84 and 98. Nobody fought all five in a row; multiplied out,
+average hands get through at the first try in about 43, 75 and 89 of 100, weak ones in 5 at level and 58 eight above. So aces at 90 do not answer
+"a level-100 team must still need good decisions"; at 95 average hands win 94 of 100 fights, and what play adds there was not measured. Say for
+your League what answers it: which of the five fights asks what of the player (teams, sets, items, order, a turn that punishes the obvious move),
+at which level its aces stand beside the player's team, and what a player may do who loses.
 
 **Places that can carry a chapter without new tiles** (sizes, ways in and what each lacks: part 3 of the facts).
 
@@ -103,7 +106,7 @@ virtuous heart".
 today. New chapters, the lines that exist once for each type and the mentor's 18 voices come on top.
 
 **What one more thing costs** (part 5): a scene, a flag and a step in the story check; a named boss, 18 teams' worth of shifts and lines; a map,
-a layout and a door; more than about 30 new trainers, the save question above.
+a layout and a door; more than about 30 new trainers, a higher trainer limit (today's saves need not load, O132).
 
 **What other long hacks show** (part 7, one to a few voices each): the climb after the last Gym is 4 to 34 levels; one long hack puts most of
 its story between Gyms 4 and 6, another puts four stages behind the last Gym, which one writer calls overlong; for level 100 most sell or give

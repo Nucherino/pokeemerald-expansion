@@ -7,13 +7,13 @@ status: approved
 resume: -
 priority: high
 needs_owner: yes
-owner_yes: 2026-12-31: Heavily recommended: small [The option's text: "A small check of about half a minute. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card on Dec 31, answered at 16:44 UTC.]
+owner_yes: 2026-12-31: Heavily recommended: small [The option's text: "A small check of about half a minute. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card, answered at 16:44 UTC.] Then "A", at 17:05:58 UTC, to the question "May I add that entry to agents/config/resources.yaml and let the check also run for those files?" [The option's text: "yes to both. It lands tonight if its checks finish before 19:00 UTC, otherwise with the next session's first bug fix."]
 size: small
 seen: 1
 found_by: The orchestrator, Dec 31, from QA of TLS-285, TLS-283, TLS-240 and TLS-226
 evidence: agents/config/test-routing.yaml; agents/orchestrator/tests/test_level_curve.py, agents/orchestrator/tests/test_map_sketch.py, agents/orchestrator/tests/test_map_check.py and agents/orchestrator/tests/test_map_table.py read the game's own files; QA of TLS-285 (its Log, Dec 31): for app/src/data/trainers.party and a species file the push gate names docs, evidence, tickets, sets, build, unit-tests, smoke and story, and not these tests
 depends_on: -
-paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_ci.py, .github/workflows/ci.yml, docs/WORKFLOWS.md, docs/ops/, docs/learn/tutorials/4-read-a-push-gate-record.md
+paths: agents/config/test-routing.yaml, agents/config/resources.yaml, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_ci.py, .github/workflows/ci.yml, docs/WORKFLOWS.md, docs/ops/, docs/learn/tutorials/4-read-a-push-gate-record.md
 assignee: coder
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_ci test_pre_push test_reference; python3 agents/orchestrator/check_config.py
@@ -31,10 +31,13 @@ The push that changes the trainers, the species or a map is the one that shows w
 is changed in the same work, with the reviewer's word.
 
 ## Proposed change
-The owner's choice of Dec 31: the small check. A check of its own in the routing file that runs only the four test files that read the game's trainers, species and maps (test_level_curve.py, test_map_sketch.py, test_map_check.py, test_map_table.py: 12 seconds on Dec 31), and one rule that asks it for app/src/data/trainers.party, app/src/data/pokemon/**, app/data/maps/** and app/data/layouts/**. It is the table's twentieth check: the workflow file for GitHub gets its step, because a test holds the two together (GitHub's checks stay off), and the pages that count the checks say twenty.
+The owner's choice of Dec 31: the small check. A check of its own in the routing file that runs only the four test files that read the game's trainers, species and maps (test_level_curve.py, test_map_sketch.py, test_map_check.py, test_map_table.py: 7 to 12 seconds on Dec 31), and one rule that asks it for app/src/data/trainers.party, app/src/data/pokemon/**, app/data/maps/** and app/data/layouts/**. It is the table's twentieth check: the workflow file for GitHub gets its step, because a test holds the two together (GitHub's checks stay off), and the pages that count the checks say twenty.
+
+Two things more, on the owner's word of 17:05:58 UTC (row O137 of the audit's ledger): one entry with exactly this command under the kind `script-check` of agents/config/resources.yaml, because a check has to be a command that its kind of job may run; and the check is also asked when the four test files or the scripts they load change, or another file of app/ that they read (tilesets, metatile behaviours, map objects, wild lists, the bosses' and rivals' tables).
 
 ## Accepted when
-- `python3 agents/orchestrator/pre_push.py --list` names the tests for a change to each of the four places, and no more than today for any other.
+- `python3 agents/orchestrator/pre_push.py --list` names the tests for a change to each of the four places, for the tests and scripts themselves and for the other files of app/ they read, and no more than today for any other.
+- A job of the kind `script-check` may run the new check's command, and nothing else that it could not run before.
 - The table in docs/WORKFLOWS.md says so.
 
 ## Decided
@@ -48,3 +51,9 @@ The owner's choice of Dec 31: the small check. A check of its own in the routing
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: small [The option's text: "A small check of about half a minute. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card on Dec 31, answered at 16:44 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 16:44 UTC
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: the owner's yes taken back, approved to proposed: "2026-12-31: Heavily recommended: small [The option's text: "A small check of about half a minute. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card on Dec 31, answered at 16:44 UTC.]". Reason: the paths and the rule grow by what the owner allowed at 17:05:58 UTC (row O137 of the audit's ledger); the yes is taken back only to write them in, and recorded again at once with both answers
+- 2026-12-31, orchestrator: paths set to 'agents/config/test-routing.yaml, agents/config/resources.yaml, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_ci.py, .github/workflows/ci.yml, docs/WORKFLOWS.md, docs/ops/, docs/learn/tutorials/4-read-a-push-gate-record.md' (it was 'agents/config/test-routing.yaml, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_ci.py, .github/workflows/ci.yml, docs/WORKFLOWS.md, docs/ops/, docs/learn/tutorials/4-read-a-push-gate-record.md').
+- 2026-12-31, orchestrator: section 'Proposed change' written.
+- 2026-12-31, orchestrator: section 'Accepted when' written.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: small [The option's text: "A small check of about half a minute. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card, answered at 16:44 UTC.] Then "A", at 17:05:58 UTC, to the question "May I add that entry to agents/config/resources.yaml and let the check also run for those files?" [The option's text: "yes to both. It lands tonight if its checks finish before 19:00 UTC, otherwise with the next session's first bug fix."]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's two answers of Dec 31, 16:44 and 17:05:58 UTC (rows O135 and O137)

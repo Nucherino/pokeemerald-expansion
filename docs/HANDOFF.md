@@ -3,7 +3,7 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
-## Start here (Dec 31, 2026, 16:58 UTC)
+## Start here (Dec 31, 2026, 17:07 UTC)
 
 **What comes next is the game.** The owner's audit of Dec 30 and 31 is closed, the tools it asked for are built, and
 the first round of reading for the longer campaign is done and checked. The prompt for the next session is
@@ -11,9 +11,9 @@ the first round of reading for the longer campaign is done and checked. The prom
 the improvements that fit any campaign. The page that stood here at the audit's end is a record now:
 `agents/results/handoff-dec31.md`.
 
-- **The branches.** `dev` and `master` hold the same state, landed in the evening of Dec 31: all of the work named here,
-  but for the two changes of the push gate named under "Working habits". The first commands of the prompt ("Repository
-  authority: the first half hour") bring
+- **The branches.** `dev` and `master` hold the same state, landed in the evening of Dec 31: all of the work named here.
+  The two changes of the push gate's table are the one part that lands after it ("Working habits"). The first commands
+  of the prompt ("Repository authority: the first half hour") bring
   the history that the checks need and take in `origin/dev`.
 - **What Dec 31 brought** (the audit's hours: `agents/results/audit-dec30/ledger.md`, section 10; the afternoon after
   it: section 12).
@@ -24,15 +24,16 @@ the improvements that fit any campaign. The page that stood here at the audit's 
     (`audit/animation-3-every-other-move.md`), and the brief the three campaign directions start from
     (`campaign-brief.md`). All of it is in `agents/work/ideas-1/`; its `README.md` says which page holds what, and
     `campaign-facts.md` is the one to read first. **Nothing is proposed yet**: the next step is the three directions.
-  - *The first numbers for the longer campaign's League:* Today's League falls at first try to 85 of 100 average teams
-    at its aces' own level, to 94 four levels above them and to 98 eight above, which is how far a team at 100 stands
-    above aces at 95 and at 90; eight above, even weak hands win 90 of 100. Higher levels alone do not make a League
-    that such a team must think about: its five teams have to. 4,140 simulated fights; the table and what it does not
-    say are in `agents/work/ideas-1/next-steps.md`, "Measured already".
+  - *The first numbers for the longer campaign's League:* In single fights against one of today's five, average hands
+    win the first try in 85 of 100 at the aces' own level, 94 four levels above and 98 eight above, which is how far a
+    team at 100 stands above aces at 95 and at 90; weak hands win 56 at level and 90 eight above. All five in a row were
+    not fought; multiplied out, average hands get through in about 43, 75 and 89 of 100. So aces at 90 do not by
+    themselves make a League that such a team must think about: its five teams have to. 4,140 simulated fights; the
+    table and what it does not say are in `agents/work/ideas-1/next-steps.md`, "Measured already".
   - *The owner's direction for the game*, in `docs/DESIGN.md`, "Where the game is going", and in the owner's longer
     words in `agents/work/ideas-1/direction.md`. The owner has read the section and lets it stay (O130), and has chosen
     since: the next version starts as a new game (O132), and level 100 is for the team of six (O133).
-  - *The owner's answers O97 to O136* (section 4 of the ledger, word for word). Those that shape the next phase are
+  - *The owner's answers O97 to O137* (section 4 of the ledger, word for word). Those that shape the next phase are
     in the prompt's table.
   - *Tools for the campaign*, each described in `docs/WORKFLOWS.md`, "A round's evidence": every map in one table and
     any map as a picture (`map_table.py`), a new map drawn from a plan written as text (`map_sketch.py`), a changed map
@@ -54,12 +55,12 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   - *A ticket after its review:* `python3 agents/orchestrator/workflows/after_accept.py merge ID …` makes a reviewed
     worktree one commit, runs the checks you name and brings the ticket to `review`; its `close` takes QA's word
     (TLS-256; how, in `agents/orchestrator/workflows/README.md`). It stops at the first refusal and leaves the checkout
-    and the tickets as they were. It is new: read what it prints.
+    and the tickets as they were. It is new: read what it prints, and what the guide says it does not see yet (TLS-302).
 - **Open with the owner.** Nothing that holds work up. The seven questions of Dec 31 were answered at 16:42 and 16:44
-  UTC (rows O130 to O136 of the ledger); what follows from each stands in the prompt's table. Wanted from them: a
-  `/usage` reading of the new week, and three pages of `agents/work/ideas-1/pages-for-the-owner.md` that turn automated
-  readers away (rows 4, 6 and 7).
-- **Tickets.** 532 tickets at 16:58 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 437 closed, 22 turned
+  UTC (rows O130 to O136 of the ledger), one more at 17:05 (O137); what follows from each stands in the prompt's table.
+  Wanted from them: a `/usage` reading of the new week, and three pages of `agents/work/ideas-1/pages-for-the-owner.md`
+  that turn automated readers away (rows 4, 6 and 7).
+- **Tickets.** 532 tickets at 17:07 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 437 closed, 22 turned
   down, 33 approved and waiting, 36 proposed, 3 in review (DOC-058, DOC-061, TLS-264), 1 being built (TLS-294).
   `agents/tickets/BOARD.md` lists every open one with its title.
   - *Tool tickets wait* (the owner, O100): one is built only when it blocks work on the game. Those with the owner's yes
@@ -86,7 +87,8 @@ the improvements that fit any campaign. The page that stood here at the audit's 
     (O95), in this phase only for a number nobody has (O124). A simulator job on a cloud machine keeps its own yes.
   - A long run (a check, a simulator job, a player round) is split across cloud machines without asking again (O82, O83,
     O85). That starts nothing: what needs a yes still needs it.
-  - GitHub's own checks stay off (O70). A release needs all 19 checks passed (O68). `master` takes `dev` when a batch is
+  - GitHub's own checks stay off (O70). A release needs every check of the gate passed (O68). `master` takes `dev` when
+    a batch is
     ready, and only what the remote's `dev` already holds; not during the next phase (the prompt).
   - The owner is reached by a phone notification only when a step cannot go on without them, and once when a final
     report is ready (O59).
@@ -103,8 +105,8 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   results was changed by it; one sentence of one calibration page (`agents/sim/calibration/MACHINE.md`) was corrected on
   the owner's yes (O65).
 - **Cost.** By the session's own count, weighted as the allowance counts (`agent_cost.py`, each message once), it had
-  used 745 million tokens on Dec 31 at 16:58 UTC, 772 million with the one-hour cache counted at 2: sonnet 450, fable
-  199, opus 84, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
+  used 749 million tokens on Dec 31 at 17:07 UTC, 776 million with the one-hour cache counted at 2: sonnet 453, fable
+  199, opus 86, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
   count stood at 623 million. A new week begins at 19:00 UTC on Dec 31; its reading has not been taken. The fable
   family's own allowance ended that morning at 199 million. Every reading and count: the ledger, sections 8 and 12.
 - **Machines.** No cloud machine of the session of Dec 30 and 31 is needed any more: the check machines, the trial's
@@ -122,12 +124,13 @@ The lasting rules are in `CLAUDE.md` and `agents/teams/README.md`.
 - A time in a record comes from a clock or a file read just before (`date -u`, a commit, a log), never from memory. A
   state or a verdict is read from the ticket or from the agent's own report. A count is stated only after a script
   counted it.
-- **A longer message to the owner arrives whole only at the end of a turn, on a question card or in a file.** One that
-  is written in the middle of the work, before a tool is used, stands in the conversation's record as one or two
-  sentences that sum it up, unless it is short (up to about 170 characters is safe). On Dec 31 eight messages turned out
-  to have gone that way, the text for the design page and five questions among them. That the owner was told, asked or
-  shown something is written down only after the message was found in the record, never from a note or a summary (the
-  ledger, section 12, "What was never sent in full").
+- **A longer message to the owner is sure to arrive whole only at the end of a turn, on a question card or in a file.**
+  One that is
+  written in the middle of the work, before a tool is used, stands in the conversation's record as one or two sentences
+  that sum it up, unless it is short (up to about 170 characters is safe). On Dec 31 eight messages turned out to have
+  gone that way, the text for the design page and five questions among them. That the owner was told, asked or shown
+  something is written down only after the message was found in the record, never from a note or a summary (the ledger,
+  section 12, "What was never sent in full").
 - An agent's commit in its worktree is never pushed as it is: its diff is applied and committed by the orchestrator
   (`python3 agents/orchestrator/workflows/after_accept.py merge`). A Log line by `code-reviewer` or `qa-release` holds
   that agent's
@@ -150,12 +153,13 @@ The lasting rules are in `CLAUDE.md` and `agents/teams/README.md`.
   and start nothing before `python3 agents/orchestrator/locks.py status` shows no job.
 - Never import `agents/sim/sim.py`. Never run `agents/orchestrator/aggregate.py` on a stored round without `--check`.
   `agents/results/rounds.md` only grows.
-- Two changes of the push gate's table have the owner's yes of Dec 31 (O135, O136) and land by themselves after this
-  state, because a change of that table asks every check: a round's lists and pictures under `agents/work/` ask the
-  quick checks only (TLS-294), and a change of a trainer, a species or a map asks for the tests that read them
-  (TLS-289). While this line stands, they are on the branch `claude/nifty-ramanujan-kb2tzk` and not on `dev`: until then
-  run those tests by hand after such a change (`docs/WORKFLOWS.md`, "Which checks for which change") and keep lists and
-  pictures of a round off `dev`.
+- Two changes of the push gate's table have the owner's yes of Dec 31 (O135 to O137): a round's lists and pictures under
+  `agents/work/` ask the quick checks only (TLS-294), and a change of a trainer, a species or a map asks for the tests
+  that read them (TLS-289, a twentieth check, `game-tables`). They land after this page was written, because a change of
+  that table asks every check. **Look at the two tickets first:** closed and on `dev` means that the gate does it, and
+  the rest of this line is history. If they are not on `dev`, their Log says where the finished work lies; land them
+  with the first bug fix, and until then run those tests by hand after such a change (`docs/WORKFLOWS.md`, "Which checks
+  for which change") and keep lists and pictures of a round off `dev`.
 - An agent that reaches its seat's limit of turns reports nothing: the brief names the turn by which it reports.
 - pokecommunity.com and reddit.com refuse an automated reader; web search and smogon.com work. A password never goes
   into the repository, the conversation or notes.
@@ -259,7 +263,7 @@ may paste them again from the ticket's draft.
 - What stands under "Open with the owner" above.
 - From the audit, still open: points 34, 46, 47, 51, 52, 56, 57, 59, 60, 66, 67 and 73 of
   `agents/results/audit-dec30/owner-questions-4.md`, and points 74 to 77 in section 10 of `report.md` beside it, each
-  with three options. The page's other points are answered (the ledger, O104 to O136). All but a few concern tools and
+  with three options. The page's other points are answered (the ledger, O104 to O137). All but a few concern tools and
   wait with them (O100): take one up when its work comes up, not before.
 - Theirs if they wish: the wording of the bosses', practice-fight and revenge lines; the showcase's data after the level
   changes (`showcase/data.js` is regenerated, the page itself is updated only on their word).

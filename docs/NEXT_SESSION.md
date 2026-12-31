@@ -77,7 +77,7 @@ section 4; they are not asked again):
 | Today's saved games | need not load: the next version starts as a new game | O132 |
 | Level 100 before the League | the team of six a player uses, through the story; the others of the type stay lower | O133 |
 | Small mistakes in the text | TXT-034 and TXT-035 go with the first bug fix | O134 |
-| The tests of trainers, species and maps; a round's lists and pictures | a small check that runs by itself before a push (TLS-289); the quick checks only (TLS-294) | O135, O136 |
+| The tests of trainers, species and maps; a round's lists and pictures | a small check that runs by itself before a push (TLS-289); the quick checks only (TLS-294). Are they on `dev`? `docs/HANDOFF.md`, "Working habits" | O135 to O137 |
 | The section "Where the game is going" of `docs/DESIGN.md`, and the lines of `CLAUDE.md` of Dec 31 | both stay as they are | O130, O131 |
 
 ### Repository authority: the first half hour
@@ -125,8 +125,9 @@ stored files when run. Do not trust old command examples without checking curren
 build BUG-021 with the two text corrections (below) and what that costs; and the wish that they open three pages of
 `agents/work/ideas-1/pages-for-the-owner.md`: why players drop a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows
 4, 6 and 7). A longer message arrives whole only as the last words of a turn, on a question card or in a file
-(`docs/HANDOFF.md`, "Working habits"): so write this one when the first agents are at work, and end the turn with it;
-their reports wake you. The seven opening questions were answered on Dec 31, and nothing here waits for a reply.
+(`docs/HANDOFF.md`, "Working habits"): so write this one when the three writers and the leads of track 2 are at work,
+and end the turn with it; their reports wake you. The seven opening questions were answered on Dec 31, and nothing here
+waits for a reply.
 
 Never push to `master` during this phase.
 
@@ -145,13 +146,14 @@ emulator: only you run it, after a build and while no other emulator runs.
 
 ### Monotype and balance invariants
 
-All proposals affecting bosses, rewards, encounters, maps, legendaries, mentors or progression must be evaluated
-across all 18 types. Preserve the 27-cell difficulty matrix (matchup strong, neutral, weak; the mentor's advice full,
-partial, none; the party at the ace's level, 1-2 below, 3-4 below; the measure is the first-try win rate): its bands
-and its `one_band` rule are in `agents/sim/calibration/targets.json`. Do not silently redefine bands, do not use
-hidden difficulty manipulation, do not raise experience, and do not bring in a level cap without approval. The matrix
-does not cover a party far above the boss: the League against a level-100 team is a study of its own, over the types
-and matchups, with coverage, AI, items, synergy, battle length and first-try win rates.
+All proposals affecting bosses, rewards, encounters, maps, legendaries, mentors or progression must be evaluated across
+all 18 types. Preserve the 27-cell difficulty matrix (matchup strong, neutral, weak; the mentor's advice full, partial,
+none; the party at the ace's level, 1-2 below, 3-4 below; the measure is the first-try win rate): its bands and its
+`one_band` rule are in `agents/sim/calibration/targets.json`. Do not silently redefine bands, do not use hidden
+difficulty manipulation, do not raise experience, and do not bring in a level cap without approval. The matrix does not
+cover a party far above the boss: the League against a level-100 team is a study of its own (what levels alone do to
+today's five is measured: `next-steps.md`, "Measured already"), over the types and matchups, with coverage, AI, items,
+synergy, battle length and first-try win rates.
 
 ### What is already known
 
@@ -266,11 +268,13 @@ at the team's own level, a team of six needs about 72 to 105 more of them after 
 level 100, by the species' growth rate (an erratic one 26 and 45, a fluctuating one 149 and 235), and nearly twice as
 many where they stand at level 62. Nearly the whole roster would need 900 to 2,300; the owner does not ask for it
 (O133). The game gives 16 Rare Candies before the League. A team that fights only what cannot be walked past is about
-level 57 at Sidney, ten under him. Higher levels alone make no League that a level-100 team must think about: today's
-falls at first try to 85 of 100 average teams at its aces' level, to 94 four levels above and to 98 eight above, which
-is what 100 is above aces of 95 and 90 (4,140 simulated fights of Dec 31, `next-steps.md`). Even in weak hands a team
-eight levels above wins 90 of 100. *Next:* each direction's curve with
-`python3 agents/orchestrator/level_curve.py --plan FILE`; for its League, what makes each fight ask for decisions.
+level 57 at Sidney, ten under him. Aces at 90 alone make no League that a level-100 team must think about. In single
+fights against today's five, average hands win the first try in 85 of 100 at the aces' own level, 94 four levels above
+(what 100 is above 95) and 98 eight above (what 100 is above 90); weak hands win 56 at level and 90 eight above. What
+good play adds four levels above was not measured, and nobody fought all five in a row: multiplied out, average hands
+get through at the first try in about 43, 75 and 89 of 100 (4,140 simulated fights of Dec 31, `next-steps.md`). *Next:*
+each direction's curve with `python3 agents/orchestrator/level_curve.py --plan FILE`; for its League, what makes each
+fight ask for decisions.
 
 **5. SPRITES (prefix SPR).** *Asked:* a complete inventory, classed keep, technical, palette or position correction,
 replacement candidate, new art or no better one known; technical defects apart from taste. *Found:* 1,390 cells looked
@@ -392,11 +396,13 @@ of the push gate's checks, the long story check among them); it counts inside th
 wait. A legendary that leaves the fight by itself (Golisopod in Marine Cave does so at half its HP) is gone for good, as
 if it had been beaten; the change is seven short scripts. With it land BUG-020 (comments in the code) and the two text
 corrections the owner said yes to on Dec 31 (O134): TXT-034 (for 17 types the game still speaks of a green Pokémon in
-the sky) and TXT-035 (three lines a player can catch the game out on). One set of checks for all. That landing's story
-check runs in five parts on five check machines (`docs/WORKFLOWS.md`, "Which checks for which change"): a machine that
-runs only checks has the owner's lasting yes (rows O2 and O83) and is none of the cloud jobs that the authorization
-above leaves out. No build and no check of it runs beside a simulation. Tell the owner when it is on `dev`. Saved games
-in which it has happened need nothing: the next version starts as a new game (O132).
+the sky) and TXT-035 (three lines a player can catch the game out on). One set of checks for all. TXT-035 names one file
+that does not exist, by a guess of its writer: its script writes the lines to `app/src/monotype/data/boss_text.h`. Tell
+the coder so, merge it with `--also app/src/monotype/data/boss_text.h`, and say so in its Log; nothing is asked again
+for it. That landing's story check runs in five parts on five check machines (`docs/WORKFLOWS.md`, "Which checks for
+which change"): a machine that runs only checks has the owner's lasting yes (rows O2 and O83) and is none of the cloud
+jobs that the authorization above leaves out. No build and no check of it runs beside a simulation. Tell the owner when
+it is on `dev`. Saved games in which it has happened need nothing: the next version starts as a new game (O132).
 
 Other small faults lie ready in the tickets. BUG-019 (the players' tool names a Pokémon wrongly) goes with the next
 change of its files.
@@ -468,7 +474,8 @@ runs, and never import `agents/sim/sim.py`: importing it starts the simulator.
 
 ### After the owner's picks (from track 2, or a chapter of the chosen direction): the cycle
 
-Nothing but a bug fix is built before the owner has named the share of the week for building.
+Before the owner has named the share of the week for building, only a bug fix is built, and what the owner has already
+said yes to (TXT-034 and TXT-035, O134).
 
 1. **Build** what the owner said yes to, one team at a time: a coder for each ticket in a worktree of its own, a
    reviewer that did not build it, then QA (`agents/teams/README.md`, "A round"). The first chapter is finished whole,
@@ -593,7 +600,8 @@ The draft's sections, their order and their rules are kept, in the owner's words
 4. **Improvements beside the campaign.** The draft holds all building back until the end. On Dec 31 the owner asked for
    what lets the next session "jump into game improvement and design instead of orchestration items and tooling". The
    orchestrator reads that as leave to propose early what fits any campaign. Building still needs the owner's pick and
-   the owner's share for it; only a bug fix does not (`CLAUDE.md`), and one stands first in line (BUG-021).
+   the owner's share for it. A bug fix does not (`CLAUDE.md`), and one stands first in line (BUG-021); the two text
+   corrections beside it have the owner's yes.
 5. **Teams under one lead each.** The owner offered to group the nine teams; the seats table of Dec 30 already does,
    by owner team. Every team keeps a researcher of its own. No seat was added.
 6. **No model's name.** The draft names the model in its title and its launch notes; the seats table holds family

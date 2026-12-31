@@ -52,7 +52,7 @@ than repetitive grinding or boosted experience. Evaluate separately:
 - A. A full six-Pokémon team can reach level 100 before the League.
 - B. Essentially the entire obtainable same-type roster can reach level 100 before the League.
 
-(The owner chose A on Dec 31, 2026, after these words were written: the audit's ledger, row O133.)
+(The owner chose A on Dec 31, 2026, after these words were written: the audit's ledger, row O133. So estimate A; B needs one line, not a plan.)
 
 Estimate content length, experience needs and player experience for both. Do not assume they are equivalent. A
 level-100 team must still need good decisions to beat the League. Do not introduce level caps without approval.
