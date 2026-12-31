@@ -8,6 +8,16 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- 20:20 UTC. **Track 1 (the three directions):** the writers' first texts (`proposals-campaign-a.md`, `-b.md`, `-c.md`) and all five
+  answers (`answer-maps.md`, `answer-balance.md`, `answer-engineering.md`, `answer-text.md`, `answer-look.md`, pictures in `campaign/`) are
+  in `agents/work/ideas-1/`. The three writers are finishing with the answers (final texts arrive as `final-campaign-*.md` in the session's
+  scratch folder and are stored over the first texts). Then: two reviews each (the call is at the end of `next-steps.md`), one must-fix
+  round, one `qa-release` over all three, the owner's page. **Track 2 (what fits any campaign):** the four proposals files are corrected once
+  after their review (28 proposals; the one on Gyms 1 to 3 is rejected), and QA runs in two parts. Then: filing with `ticket.py propose`,
+  the owner's list. **The landing:** TXT-034 (521d2bd2), TXT-035 (d3dc2636) and BUG-020 (981bcd01) are accepted by their reviewer, BUG-021
+  (3ebd7e9a) is with its reviewer; all four are commits in worktrees under `/home/user/wt/`, not merged and not pushed. The accept texts
+  for `after_accept.py merge` are in the session's scratch folder, so a new session asks the reviewers' verdicts from the tickets' logs.
+  Cost by the session's own count at 19:53 UTC: 19.3 million weighted tokens.
 - 19:15 UTC. The six start checks passed with no fault. The owner's `/usage` reading of the new week: 0 percent, all models and the fable family.
   The owner handed in a research paper of their own (`agents/work/ideas-1/research/owner-retention-and-two-hoenn-hacks.md`), which answers rows
   4, 6 and 7 of the pages for the owner, and asked for research on ten more hacks by name: three researchers run (the round's ledger). The three

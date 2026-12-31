@@ -8,19 +8,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 
-## Testing (3)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TXT-034](open/TXT-034-for-17-types-the-game-still-speaks-of-a.md) | text | player-experience | For 17 types the game still speaks of a green Pokémon in the sky | high | 3 | small | **yes** 2026-12-31 | coder-2 | code-reviewer |
-| [TXT-035](open/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small | **yes** 2026-12-31 | coder-3 | code-reviewer |
-| [BUG-020](open/BUG-020-comments-in-the-code-name-levels-and-pai.md) | bugs | engineering | Comments in the code name levels and pairs the game no longer has | low | 1 | small |  | coder-4 | code-reviewer |
-
-## Implementing (1)
+## Testing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BUG-021](open/BUG-021-a-legendary-is-lost-for-good-when-the-wi.md) | bugs | engineering | A legendary is lost for good when the wild Pokémon leaves the fight by itself | high | 3 | small |  | coder-1 | code-reviewer |
+| [TXT-034](open/TXT-034-for-17-types-the-game-still-speaks-of-a.md) | text | player-experience | For 17 types the game still speaks of a green Pokémon in the sky | high | 3 | small | **yes** 2026-12-31 | coder-2 | code-reviewer |
+| [TXT-035](open/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small | **yes** 2026-12-31 | coder-3 | code-reviewer |
+| [BUG-020](open/BUG-020-comments-in-the-code-name-levels-and-pai.md) | bugs | engineering | Comments in the code name levels and pairs the game no longer has | low | 1 | small |  | coder-4 | code-reviewer |
 
 ## Approved (28)
 

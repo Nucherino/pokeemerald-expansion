@@ -3,7 +3,7 @@ id: BUG-021
 team: bugs
 owner_team: engineering
 title: A legendary is lost for good when the wild Pokémon leaves the fight by itself
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: no
@@ -51,3 +51,5 @@ version starts as a new game (the first opening question of the next session), n
 - 2026-12-31, the orchestrator: assignee set to 'coder-1' (it was '-').
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-1: Built on t/BUG-021 as 3ebd7e9a (coder-1's word): in the seven spot scripts a legendary that teleports or flees goes to the 'ran' label, so it is there again; the story check fights each legendary twice and fails on the old scripts (0 of 2, flag set at all 7 spots), passes after for BUG and ELECTRIC (2 of 2, 807 s). make ok; Monotype tests 157/157; tools_check 252 OK, 3 skipped; check_double_ko ok; check_harness ok; smoke 55/55. Differs from the ticket: in Desert Ruins, Island Cave, Ancient Tomb and Sky Pillar the Pokemon was not removed, the spot only counted as faced. Not run: full make check, the story check for all types; MON_FLED is exercised by no step; no unit test (map scripts cannot run there).
+- 2026-12-31, the orchestrator: implementing to testing.
