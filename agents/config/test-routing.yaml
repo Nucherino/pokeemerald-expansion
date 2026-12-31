@@ -3,7 +3,7 @@
 # Every rule whose paths match a changed path adds its checks. A changed path that no rule names gets every check:
 # an unknown path never gets fewer tests. The prose of this table is docs/WORKFLOWS.md, "Which checks for which change":
 # that table also has what a person looks at (a picture, a sheet, a report's pictures), which no rule here stands for.
-as_of: "2026-12-30"
+as_of: "2026-12-31"
 master:
   pushes_allowed: true
   why: "the owner, Dec 30: move dev to master (until then: not before GitHub Actions and the branch protections are verified; neither is verified)"
@@ -45,6 +45,13 @@ checks:
     tier: quick
     kind: script-check
     command: [python3, "-m", unittest, discover, "-s", agents/orchestrator/tests]
+    pass: "^OK( [(]skipped=[0-9]+[)])?$"
+    fail: "^FAILED [(]"
+  # The orchestrator's tests that read the game's own trainers, species and maps: a few seconds, without the rest.
+  game-tables:
+    tier: quick
+    kind: script-check
+    command: [python3, "-m", unittest, agents/orchestrator/tests/test_level_curve.py, agents/orchestrator/tests/test_map_check.py, agents/orchestrator/tests/test_map_sketch.py, agents/orchestrator/tests/test_map_table.py]
     pass: "^OK( [(]skipped=[0-9]+[)])?$"
     fail: "^FAILED [(]"
   tools:
@@ -237,6 +244,42 @@ rules:
   - paths: ["app/src/data/**", "app/src/monotype/data/**", "app/include/constants/**", "app/include/config/**"]
     checks: [sets]
     why: "teams, moves, stats and levels"
+  # TLS-289, the owner's choice of Dec 31. After the four places the ticket names: what else of app/ those tests and the
+  # scripts they load read, where a change could turn one red.
+  - paths:
+      - app/src/data/trainers.party
+      - "app/src/data/pokemon/**"
+      - "app/data/maps/**"
+      - "app/data/layouts/**"
+      - "app/data/tilesets/**"
+      - "app/src/data/tilesets/*.h"
+      - app/src/graphics.c
+      - app/src/metatile_behavior.c
+      - app/include/constants/metatile_behaviors.h
+      - app/include/constants/event_objects.h
+      - app/include/constants/species.h
+      - app/include/constants/monotype_quests.h
+      - app/src/battle_script_commands.c
+      - app/src/data/wild_encounters.json
+      - app/src/data/region_map/region_map_sections.json
+      - app/src/monotype/data/bosses.h
+      - app/src/monotype/data/rivals.h
+    checks: [game-tables]
+    why: "tests read the game's trainers, species and maps as they are"
+  # What the command of game-tables runs: its test files and every script they import.
+  - paths:
+      - agents/orchestrator/tests/test_level_curve.py
+      - agents/orchestrator/tests/test_map_check.py
+      - agents/orchestrator/tests/test_map_sketch.py
+      - agents/orchestrator/tests/test_map_table.py
+      - agents/orchestrator/level_curve.py
+      - agents/orchestrator/map_check.py
+      - agents/orchestrator/map_sketch.py
+      - agents/orchestrator/map_table.py
+      - agents/orchestrator/digest.py
+      - agents/orchestrator/team_digest.py
+    checks: [game-tables]
+    why: "the tests of game-tables and what they import"
   - paths: ["app/graphics/**", "app/dev_scripts/monotype_rich_palettes.py", "app/src/data/graphics/**", "app/src/data/pokemon_graphics/**"]
     checks: [palettes]
     why: "the Pokémon's colours, pictures and palettes"
@@ -338,6 +381,11 @@ rules:
   - paths: ["docs/**", "**/*.md", "*.md", "agents/results/**", "agents/saved_runs/**", ".gitignore", ".gitattributes"]
     checks: []
     why: "documents and stored results: the checks run for every change read them"
+  # A running round's papers, lists and pictures too (TLS-294, the owner's yes of Dec 31): nothing there reaches the
+  # game, and the settings check reads them. A script there also asks for the orchestrator's tests, by the last rule.
+  - paths: ["agents/work/**"]
+    checks: [config]
+    why: "a running round's working papers"
   - paths: [".github/**"]
     checks: [config, orchestrator-tests]
     why: "the orchestrator's tests hold the workflow against this table; it runs on GitHub's machines, so only a run there proves the rest"
@@ -612,6 +660,8 @@ rules:
       - "agents/results/**/*.sh"
       - "agents/teams/**/*.py"
       - "agents/teams/**/*.sh"
+      - "agents/work/**/*.py"
+      - "agents/work/**/*.sh"
       - "tests/unit/**/*.py"
       - tests/play/anim_sheet.py
       - tests/play/check_double_ko.py

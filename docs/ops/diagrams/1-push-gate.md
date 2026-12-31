@@ -5,9 +5,9 @@
 flowchart TD
     CH["changed files,<br/>origin/dev to HEAD<br/>(check records left out)"] --> RT["the routing table<br/>picks the checks<br/>(pushed table and<br/>branch's table)"]
     RT --> TIERS
-    subgraph TIERS["the nineteen checks, by tier"]
+    subgraph TIERS["the twenty checks, by tier"]
         direction TB
-        QU["quick: docs, evidence,<br/>tickets, config,<br/>orchestrator-tests,<br/>tools, sets, sim-tests,<br/>calibration-tests,<br/>calibration-check"]
+        QU["quick: docs, evidence,<br/>tickets, config,<br/>orchestrator-tests,<br/>game-tables, tools, sets, sim-tests,<br/>calibration-tests,<br/>calibration-check"]
         BU["build: build,<br/>unit-tests, palettes"]
         PL["play: smoke, server,<br/>play-tools, harness,<br/>double-ko, story"]
         QU --> BU --> PL
@@ -60,10 +60,10 @@ In this table `pre_push.py` is `agents/orchestrator/pre_push.py`, and "routing" 
 | From | To | The arrow means | Shown by |
 |---|---|---|---|
 | changed files | routing table picks | the paths choose the checks | `pre_push.py`, `changed`, `needed` |
-| routing table picks | the nineteen checks | these, plus those of every change | routing `rules`, `always`, `checks`; `pre_push.py`, `both`, `asked` |
+| routing table picks | the twenty checks | these, plus those of every change | routing `rules`, `always`, `checks`; `pre_push.py`, `both`, `asked` |
 | quick | build | the order of the tiers | routing `tiers`; `pre_push.py`, `needed` |
 | build | play | the order of the tiers | routing `tiers`; `pre_push.py`, `needed` |
-| the nineteen checks | run each needed check | each runs under its kind of job | `pre_push.py`, `run` (`rebuild`), `run_check`, `passed_before` |
+| the twenty checks | run each needed check | each runs under its kind of job | `pre_push.py`, `run` (`rebuild`), `run_check`, `passed_before` |
 | run each needed check | exit code, pass line, equal counts | the run is judged | `pre_push.py`, `judge` (its `equal` line) |
 | exit code, pass line, equal counts | record: failed | not a pass; later tiers stay unrun; the record is written too | `pre_push.py`, `judge`, `run_check`, `write_record` |
 | exit code, pass line, equal counts | record: passed | a pass, stored; beside a committed record it is NAME.run-2.json | `pre_push.py`, `write_record` |

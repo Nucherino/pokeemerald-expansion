@@ -98,7 +98,7 @@ evidence (quick): python3 tests/evidence_check.py
 tickets (quick): python3 agents/tickets/ticket.py check
     run for every change
     the table the branch holds now asks for it (run for every change)
-3 of 19 checks for the change from HEAD to HEAD. The hook is installed in this checkout (git config ...
+3 of 20 checks for the change from HEAD to HEAD. The hook is installed in this checkout (git config ...
 ```
 
 (The last line is cut with `...`.) For each check: its name, its **tier** in brackets (`quick`, then `build`,
@@ -135,7 +135,7 @@ guard gate: a second party's word (--approve gate): the gate, its hook and this 
     agents/config/test-routing.yaml
     agents/orchestrator/pre_push.py
 ...
-19 of 19 checks for the change from origin/dev to HEAD. The hook is installed in this checkout (git config ...
+20 of 20 checks for the change from origin/dev to HEAD. The hook is installed in this checkout (git config ...
 ```
 
 Yours will differ. On a branch equal to `origin/dev` it asks for few checks. Here the change alters the table of checks
