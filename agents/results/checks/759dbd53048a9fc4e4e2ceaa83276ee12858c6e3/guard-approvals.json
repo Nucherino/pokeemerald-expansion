@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "759dbd53048a9fc4e4e2ceaa83276ee12858c6e3",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which wrote none of it) at 759dbd53: only five gate-part story jobs are appended, slots 1-5, for c084032f and ROM 92c70bdd from base d829a5e8, with the owner's yes of Dec 30 as the eighth landing carried it. No older entry changed; check_config reports 0 faults; the dry-run plan starts nothing more.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2026-12-31T20:29:38Z"
+}
