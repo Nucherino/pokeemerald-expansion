@@ -9,12 +9,15 @@ The agents play as a person would (Dec 23): they are shown a picture of every ne
 the story's hints come only from `hint` (every use is written down as a place where a player gets lost), each run has
 one of six tempers, and each Badge ends with a review. --plain is the old way: no pictures, hints in every `state`.
 
+It needs Linux (WSL too): it reads /proc and locks files with fcntl.
+
 AFTER A CRASH, run the same command again. Everything a run needs is in agents/runs/NAME/:
   status.json    playing, done, stuck, spent (its sessions used the tokens one game may use) or parked (set by hand: left
                  for later); all but playing are skipped. A spent game keeps its saves and notes: it goes on when its
                  state is set to playing by hand and the next start names a bound above what the game has used, or is typed
                  by hand without one.
-                 Also what its sessions have used so far (used_before()), which goes with the game to another machine
+                 Also what its sessions have used so far (used_before()), which goes with the game to another machine. A
+                 lost machine's sessions since its last push are in no total: no script can know them
   states/auto.*  snapshots about every 30 seconds of play: the game goes back to the last one
   journal.md     the agent's own notes: the next session reads them first
   battles.csv    every battle so far
@@ -26,6 +29,11 @@ AFTER A CRASH, run the same command again. Everything a run needs is in agents/r
   ../NAME.sessions/session-N.json   each session's tool calls and what it cost
   ../NAME.sessions/lock             held by the launcher that plays the game; another one skips the game meanwhile
   ../NAME.sessions/player           the process of its last player session: while it lives no other session starts (player_lives())
+  ../NAME.sessions/used             the same total again, for when status.json is cut short. Where no place holds a total for a
+                 game whose status.json cannot be read, it is not started (total_unknown()). Where one does, a cut-short
+                 status.json is set aside as status.json.cut-short before the session: the player's tools cannot read it
+A game whose run folder another process still has, a tool server or an emulator of an ended session among them, is
+skipped until that process has ended (folder_held()).
 
 A machine that was replaced puts its games back first (`backup.py restore`): a start that names a game saved in
 agents/saved_runs/ with none in agents/runs/ to go on with starts nothing (unrestored()). A new game takes a new --tag.
@@ -301,9 +309,7 @@ def write_facts(name: str, facts: dict | None) -> None:
     except (OSError, ValueError):  # not there before the player's first `start`, or cut short: after a session
         return
     said.pop("ended", None)
-    temporary = path.with_name("status.json.launcher")
-    temporary.write_text(json.dumps({**said, **more}))
-    temporary.replace(path)
+    replace_with(path, {**said, **more})
 
 
 def player_file(name: str) -> Path:
@@ -322,7 +328,7 @@ def which_process(stat: str, boot: str) -> tuple[str, str, str]:
 
 def player_lives(name: str) -> bool:
     """Whether the last player session that a launcher started for this game still runs, its launcher dead or not. Only
-    the session itself counts, not a tool server or an emulator that it left behind."""
+    the session itself counts here; what it left behind has the run folder (folder_held())."""
     try:
         written = which_process(*player_file(name).read_text().splitlines())
         stat = Path("/proc", written[0], "stat").read_text()
@@ -330,6 +336,40 @@ def player_lives(name: str) -> bool:
         return which_process(stat, boot) == written and stat.rpartition(")")[2].split()[0] not in ("Z", "X")  # ended, not yet collected
     except (OSError, ValueError, IndexError, TypeError):  # none was started, it is gone, or it died before it was `claude`
         return False
+
+
+def emulators_on(game: Path) -> list[int]:
+    """The processes whose command line names this game file (Linux's /proc). The same look as in mcp_server.py, which is
+    not imported for it: that would load the tool server."""
+    wanted, found = os.fsencode(game), []
+    for cmdline in Path("/proc").glob("[0-9]*/cmdline"):
+        try:
+            if wanted in cmdline.read_bytes().split(b"\0"):
+                found.append(int(cmdline.parent.name))
+        except OSError:  # it ended while we were looking
+            pass
+    return found
+
+
+def folder_held(name: str) -> str:
+    """Which other process has the game's run folder ("": none). A session would be paid for and then refused the folder
+    (claim_folder() in mcp_server.py, whose lock file names its holder)."""
+    path = RUNS / f".{name}.lock"
+    if path.exists():
+        with open(path, "a+") as lock:  # closed at once, so what it takes is given back
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                lock.seek(0)
+                try:
+                    holder = json.loads(lock.read())
+                    who = f"process {holder['pid']}, since {holder['since']}"
+                except (ValueError, KeyError, TypeError):
+                    who = "it has not written which"
+                return f"another process holds its run folder ({who})"
+    if running := emulators_on(RUNS / name / "game.gba"):
+        return f"an emulator still runs on its run folder (process {', '.join(map(str, running))})"
+    return ""
 
 
 SECTOR, SLOT_SECTORS, SIGNATURE = 0x1000, 14, 0x08012025  # app/include/save.h
@@ -480,7 +520,8 @@ def keep_backup(name: str) -> None:
 def play(name: str, *job) -> bool:
     """One game, by one launcher: the lock is the kernel's, so a launcher that dies frees it, and the file it leaves
     means nothing. A player session can outlive its launcher: the game waits for that one too, or it would be paid for
-    twice. False: the game is played already, or it has to be put back first (unrestored()), and it was left alone."""
+    twice. False: the game was left alone, because it is played already, it has to be put back first (unrestored()) or
+    what it has used is not known (total_unknown())."""
     path = RUNS / f"{name}.sessions" / "lock"  # not in the run's own folder: the player's first `start` empties that one
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "a") as lock:
@@ -492,32 +533,76 @@ def play(name: str, *job) -> bool:
         if player_lives(name):  # under the lock: nobody else starts one meanwhile
             print(f"{time.strftime('%H:%M')} {name}: skipped, a player session whose launcher has ended still plays it", flush=True)
             return False
+        if held := folder_held(name):
+            print(f"{time.strftime('%H:%M')} {name}: skipped, {held}: a start after that process has ended plays it", flush=True)
+            return False
         if unrestored(name):  # main() has looked before the first game; a folder can go while this one waits its turn
             print(f"{time.strftime('%H:%M')} skipped, {put_back([name])}", flush=True)
+            return False
+        if total_unknown(name):
+            unread = f"agents/{'runs' if backup.said(RUNS / name) is None else 'saved_runs'}/{name}/status.json"
+            print(f"{time.strftime('%H:%M')} {name}: not started: {unread} cannot be read and nothing else holds what the game's sessions "
+                  f'used: write {{"used_tokens": N}}, with that number for N, into {used_file(name)}', flush=True)
             return False
         play_on(name, *job)
     return True
 
 
+def used_file(name: str) -> Path:
+    """Beside the sessions' logs: a cut-short status.json, or a run folder thrown away, leaves it."""
+    return RUNS / f"{name}.sessions" / "used"
+
+
+def totals(name: str) -> list[tuple[float, float | None]]:
+    """(used_tokens, used_tokens_here) of each place that holds the game's total: its status.json, used_file() and the
+    saved game's status.json. The saved one is passed over only where the game's own status.json holds a total."""
+    def read(path: Path) -> tuple[float, float | None] | None:
+        try:
+            said = json.loads(path.read_text())
+            kept, logs_then = said.get("used_tokens"), said.get("used_tokens_here")
+        except (OSError, ValueError, AttributeError):
+            return None
+        return (kept, logs_then if isinstance(logs_then, (int, float)) else None) if isinstance(kept, (int, float)) else None
+
+    own, beside, saved = map(read, (RUNS / name / "status.json", used_file(name), backup.SAVED / name / "status.json"))
+    return [total for total in (own, beside, None if own else saved) if total]
+
+
+def total_unknown(name: str) -> bool:
+    """A game whose state file cannot be read, with its total nowhere else: any number would be a guess."""
+    said = backup.said(RUNS / name)
+    cut_short = said is None or not said and backup.said(backup.SAVED / name) is None
+    return cut_short and not totals(name)
+
+
 def used_before(name: str) -> tuple[int, int]:
     """(weighted tokens this game's sessions have used, those of them whose logs are in this machine's folder). The logs
-    can be pruned or left on another machine, so the game's status.json keeps the first number, and the second as it was
-    then: what the logs hold beyond that is of a session nobody added up (its launcher was killed)."""
-    here, said = round(weighted(name)[1]), status(name)
-    kept, logs_then = (value if isinstance(value, (int, float)) else None for value in (said.get("used_tokens"), said.get("used_tokens_here")))
-    return max(here, (kept or 0) + max(0, here - (here if logs_then is None else logs_then))), here
+    can be pruned or left on another machine, so totals() keeps the first number, and the second as it was then: what the
+    logs hold beyond that is of a session nobody added up (its launcher was killed). The largest of these counts."""
+    here = used = round(weighted(name)[1])
+    for kept, logs_then in totals(name):
+        used = max(used, kept + max(0, here - (here if logs_then is None else logs_then)))
+    return used, here
+
+
+def replace_with(path: Path, value: dict) -> None:
+    """Whole or not at all: a write that is cut off leaves the file as it was."""
+    temporary = path.with_name(path.name + ".launcher")
+    temporary.write_text(json.dumps(value))
+    temporary.replace(path)
 
 
 def note_used(name: str, used: int, here: int) -> None:
-    """Into status.json, which backup.py keeps and restores. Only between sessions, as write_facts()."""
+    """Into used_file() and into status.json, which backup.py keeps and restores. Only between sessions, as write_facts()."""
+    total = {"used_tokens": used, "used_tokens_here": here}
+    used_file(name).parent.mkdir(parents=True, exist_ok=True)
+    replace_with(used_file(name), total)
     path = RUNS / name / "status.json"
     try:
         said = json.loads(path.read_text())
     except (OSError, ValueError):  # not there before the player's first `start`, or cut short
         return
-    temporary = path.with_name("status.json.launcher")
-    temporary.write_text(json.dumps({**said, "used_tokens": used, "used_tokens_here": here}))
-    temporary.replace(path)
+    replace_with(path, {**said, **total})
 
 
 def spend_out(name: str, used: int, bound: int) -> None:
@@ -527,9 +612,7 @@ def spend_out(name: str, used: int, bound: int) -> None:
         return
     said.update(state="spent", why=f"its sessions used {used} thousand weighted tokens, and one game may use {bound}")
     ended = {"ended": utc()} if "started" in said else {}  # a game without facts gets none
-    temporary = path.with_name("status.json.launcher")
-    temporary.write_text(json.dumps({**said, **ended}))
-    temporary.replace(path)
+    replace_with(path, {**said, **ended})
     keep_backup(name)
 
 
@@ -544,6 +627,8 @@ def play_on(name: str, kind: str, level: str, starter: int, model: str, until: i
     while status(name)["state"] not in OVER and number < sessions and fruitless < 2 and not (STOP_AT and time.time() > STOP_AT) and not at_bound():
         before = status(name)["playtime"]
         number += 1
+        if backup.said(RUNS / name) is None:  # cut short: the player's tools fail on it, and write a new one where there is none
+            (RUNS / name / "status.json").replace(RUNS / name / "status.json.cut-short")
         print(f"{time.strftime('%H:%M')} {name}: session {number} starts at {before // 3600}:{before % 3600 // 60:02d} of play, {status(name)['badges']} badges", flush=True)
         facts = facts_before(name, model, effort, temper(kind, starter, level))
         write_facts(name, facts)
@@ -574,7 +659,7 @@ def play_on(name: str, kind: str, level: str, starter: int, model: str, until: i
         idle = idle + 1 if now.get("progress_at") == progress else 0
         progress = now.get("progress_at")
         if idle >= 6 and now["state"] == "playing":
-            (RUNS / name / "status.json").write_text(json.dumps({**now, "state": "stuck", "why": "six sessions without a new trainer, level, Badge or place"}))
+            replace_with(RUNS / name / "status.json", {**now, "state": "stuck", "why": "six sessions without a new trainer, level, Badge or place"})
             if facts:
                 write_facts(name, {**facts, "ended": utc()})
                 keep_backup(name)
@@ -722,8 +807,19 @@ def hold(name: str) -> bool:
     return waited
 
 
+def with_the_others(path: Path, runs: list[dict]) -> list[dict]:
+    """runs, and the table's rows of the games this report did not look at (another launcher's, another type, another
+    machine's): a game keeps its row."""
+    if not path.exists():
+        return runs
+    with open(path, newline="", errors="replace") as file:
+        mine = {row["run"] for row in runs}
+        return sorted(runs + [row for row in csv.DictReader(file) if row.get("run") and row["run"] not in mine], key=lambda row: row["run"])
+
+
 def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
-    """The table and the CSVs, without the runs in `others`: another launcher's, whose numbers are its own to report."""
+    """The table and the CSVs. The runs in `others` are another launcher's, whose numbers are its own to report: the table
+    keeps their rows as they stand, and nothing else here holds them."""
     RESULTS.mkdir(exist_ok=True)
     runs, battles, tries, moved = [], [], [], []
     for folder in sorted(RUNS.glob("*-*-[0-2]*")):
@@ -750,12 +846,14 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
                      "sessions": len(list((RUNS / f"{folder.name}.sessions").glob("session-*.json"))), "calls": spent[0], "ktokens": spent[1], "dollars": spent[2],
                      "bugs": lines("bugs.md"), "hints": lines("hints.md")})
         battles += [{"run": folder.name, "type": kind.upper(), "level": level, **r} for r in rows]
-    for name, rows in (("playthrough_runs.csv", runs), ("playthrough_battles.csv", battles)):
+    for name, rows in (("playthrough_runs.csv", with_the_others(RESULTS / "playthrough_runs.csv", runs)), ("playthrough_battles.csv", battles)):
         if rows:
-            with open(RESULTS / name, "w", newline="") as file:
-                writer = csv.DictWriter(file, fieldnames=list(rows[0]))
+            temporary = RESULTS / f".{name}.{os.getpid()}"  # whole or not at all: only the table holds other machines' rows
+            with open(temporary, "w", newline="") as file:
+                writer = csv.DictWriter(file, fieldnames=list(dict.fromkeys(key for row in rows for key in row if key)), extrasaction="ignore")
                 writer.writeheader()
                 writer.writerows(rows)
+            temporary.replace(RESULTS / name)
     gym_report(tries)
     # Every run's reports in one file to read, by kind: (bug), (issue), (idea); (auto) lines and older ones count as bugs.
     filed = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "bugs.md").exists() for line in (RUNS / r["run"] / "bugs.md").read_text().splitlines()]

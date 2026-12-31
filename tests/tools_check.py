@@ -1028,6 +1028,97 @@ class Launcher(Folder):
         for _ in range(2):
             self.assertEqual(self.one_game("--game-ktokens", "900", sessions=2, PLAYER_KTOKENS="7")["used_tokens"], 67000)
 
+    def test_a_cut_short_state_file_does_not_lower_the_total(self) -> None:
+        """The logs are gone (pruned, or the run was restored) and status.json is cut short: the copy beside them counts,
+        else the saved game's, and where neither holds a total the game is not started."""
+        run, sessions = self.root / "agents/runs/fire-average-0-r9a", self.root / "agents/runs/fire-average-0-r9a.sessions"
+        words = ("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100")
+        said = self.one_game(sessions=2, PLAYER_KTOKENS="30")
+        for log in sessions.glob("session-*.json"):
+            log.unlink()
+        for case, gone in (("beside", self.root / "agents/saved_runs"), ("saved", sessions / "used")):
+            with self.subTest(case=case):
+                write(run / "status.json", '{"state": "pla')
+                if case == "saved":
+                    write(self.root / "agents/saved_runs/fire-average-0-r9a/status.json", json.dumps(said))
+                shutil.rmtree(gone) if gone.is_dir() else gone.unlink(missing_ok=True)
+                done = self.launch(*words, "--sessions", "9", PLAYER_KTOKENS="50")
+                self.assertIn("no further session, 110 of its 100 thousand", done.stdout)
+                self.assertEqual(len(self.started()), 1)
+                json.loads((run / "status.json").read_text())  # set aside: the player wrote a whole one
+                self.assertEqual((run / "status.json.cut-short").read_text(), '{"state": "pla')
+                for log in sessions.glob("session-*.json"):
+                    log.unlink()
+        shutil.rmtree(self.root / "agents/saved_runs")
+        (sessions / "used").unlink(missing_ok=True)
+        write(run / "status.json", '{"state": "pla')
+        done = self.launch(*words, "--sessions", "9")
+        self.assertEqual((done.returncode, self.started()), (0, {}), done.stdout + done.stderr)
+        self.assertIn("fire-average-0-r9a: not started: agents/runs/fire-average-0-r9a/status.json cannot be read", done.stdout)
+        self.assertEqual((run / "status.json").read_text(), '{"state": "pla')
+        self.follow_the_line(done)
+
+    def follow_the_line(self, refused: subprocess.CompletedProcess) -> None:
+        """Does what the not-started line says, with 70000 for N: the game starts and counts on from there."""
+        how = re.search(r'write (\{"used_tokens": N\}), with that number for N, into (\S+)', refused.stdout)
+        self.assertIsNotNone(how, refused.stdout)
+        write(Path(how[2]), how[1].replace("N}", "70000}"))
+        said = self.one_game("--game-ktokens", "100", PLAYER_KTOKENS="7")
+        self.assertEqual((said["used_tokens"], said["state"], len(self.started())), (77000, "playing", 1))
+
+    def test_a_saved_state_file_that_is_cut_short_says_the_same_way_on(self) -> None:
+        write(self.root / "agents/saved_runs/fire-average-0-r9a/status.json", '{"state": "pla')
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", "--sessions", "1")
+        self.assertEqual((done.returncode, self.started()), (0, {}), done.stdout + done.stderr)
+        self.assertIn("fire-average-0-r9a: not started: agents/saved_runs/fire-average-0-r9a/status.json cannot be read", done.stdout)
+        self.follow_the_line(done)
+
+    def test_a_game_saved_without_a_save_file_keeps_its_total(self) -> None:
+        """Another machine: `restore` has no game.sav to go on with and the game starts anew, with what it used before."""
+        name = "fire-average-0-r9a"
+        self.one_game(sessions=2, PLAYER_KTOKENS="30")
+        (self.root / "agents/saved_runs" / name / "game.sav").unlink()
+        shutil.rmtree(self.root / "agents/runs")
+        self.assertIn("start it anew", self.backup("restore", name).stdout)
+        said = self.one_game("--game-ktokens", "100", sessions=9, PLAYER_KTOKENS="50")
+        self.assertEqual((said["used_tokens"], said["state"], len(self.started())), (110000, "spent", 1))
+        # one session here, the game then went further elsewhere: the smaller total left here does not hide the saved one
+        shutil.rmtree(self.root / "agents/runs")
+        shutil.rmtree(self.root / "agents/saved_runs")
+        self.one_game(PLAYER_KTOKENS="30")
+        status = self.root / "agents/saved_runs" / name / "status.json"
+        write(status, json.dumps({**json.loads(status.read_text()), "used_tokens": 110000}))
+        (self.root / "agents/saved_runs" / name / "game.sav").unlink()
+        shutil.rmtree(self.root / "agents/runs" / name)  # its sessions' folder, with `used`, stays
+        done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", "--sessions", "9", PLAYER_KTOKENS="50")
+        self.assertEqual(self.started(), {}, done.stdout)
+        self.assertIn("no further session, 110 of its 100 thousand", done.stdout)
+
+    def test_a_tool_server_that_holds_the_run_folder_gets_no_session_paid(self) -> None:
+        lock = self.root / "agents/runs/.fire-average-0-r9a.lock"
+        write(lock, json.dumps({"pid": 4321, "since": "2026-12-31T10:00:00Z"}))
+        with open(lock, "a") as held:
+            fcntl.flock(held, fcntl.LOCK_EX)
+            done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", "1")
+            self.assertEqual((done.returncode, self.started()), (0, {}), done.stdout + done.stderr)
+            self.assertIn("skipped, another process holds its run folder (process 4321, since 2026-12-31T10:00:00Z): a start after "
+                          "that process has ended plays it", done.stdout)
+        self.one_game()  # the file stays, and means nothing once nobody holds it
+        self.assertEqual(len(self.started()), 1)
+
+    def test_an_emulator_left_on_the_run_folder_gets_no_session_paid(self) -> None:
+        game = self.root.resolve() / "agents/runs/fire-average-0-r9a/game.gba"
+        left = subprocess.Popen([sys.executable, "-c", "import time; time.sleep(120)", str(game)])  # only its command line counts
+        try:
+            done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", "1")
+            self.assertEqual((done.returncode, self.started()), (0, {}), done.stdout + done.stderr)
+            self.assertIn(f"skipped, an emulator still runs on its run folder (process {left.pid})", done.stdout)
+        finally:
+            left.kill()
+            left.wait(30)
+        self.one_game()
+        self.assertEqual(len(self.started()), 1)
+
     def test_a_game_never_begun_and_at_its_bound_is_not_told_to_run_again(self) -> None:
         done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--game-ktokens", "100", PLAYER_KTOKENS="100", PLAYER_ENDS="unbegun")
         self.assertEqual((done.returncode, self.logs()), (0, 1), done.stdout + done.stderr)
@@ -1208,6 +1299,21 @@ class Launcher(Folder):
         write(run / "game.gba", "an older ROM")
         said = self.one_game(sessions=2)
         self.assertEqual([said[key] for key in ("rom_sha1", "rom_sha1_begun", "rom_sha1_playing")], ["unknown", "unknown", older])
+
+    def test_the_table_keeps_the_row_of_a_game_it_did_not_play(self) -> None:
+        def rows() -> list[tuple[str, str]]:
+            with open(self.root / "agents/results/playthrough_runs.csv") as table:
+                return [(row["run"], row["sessions"]) for row in csv.DictReader(table)]
+
+        words = ("--tag", "r9a", "--starters", "0", "1", "--sessions")
+        self.launch("FIRE", *words, "1")
+        self.launch("WATER", *words, "1")  # another type's start
+        self.assertEqual([run for run, _ in rows()], ["fire-average-0-r9a", "fire-average-1-r9a", "water-average-0-r9a", "water-average-1-r9a"])
+        with open(self.root / "agents/runs/fire-average-0-r9a.sessions/lock", "a") as held:  # another launcher plays it
+            fcntl.flock(held, fcntl.LOCK_EX)
+            done = self.launch("FIRE", *words, "2")
+        self.assertIn("fire-average-0-r9a: skipped, another launcher plays it", done.stdout)
+        self.assertEqual(rows(), [("fire-average-0-r9a", "1"), ("fire-average-1-r9a", "2"), ("water-average-0-r9a", "1"), ("water-average-1-r9a", "1")])
 
     def test_one_game_has_one_launcher(self) -> None:
         """A second launcher skips the game the first one plays, plays the other one, and reports only that. The first
@@ -2546,7 +2652,7 @@ class Evidence(Folder):
         self.found("lines taken out or altered: agents/results/rounds.md")
 
     def test_tables_written_again_from_one_machines_games(self) -> None:
-        for name in self.REPORTS:  # as playthrough.py --report does: the other rounds' rows are gone
+        for name in self.REPORTS:  # each written from the new round's games alone: the other rounds' rows are gone
             write(self.repo / name, "the new round\n")
         self.found("changed: agents/results/agent_reports.md", "lines taken out or altered: agents/results/gym_attempts.csv",
                    "changed: agents/results/gym_attempts.md", "lines taken out or altered: agents/results/playthrough_runs.csv")

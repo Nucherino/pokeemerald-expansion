@@ -651,13 +651,14 @@ Players cost tokens: **never start one without the owner's word.**
   and ends.
 - One launcher and one player session a game, in one checkout. The launcher holds a lock on
   `agents/runs/NAME.sessions/lock` while it plays the game. Another launcher skips that game with one line and
-  starts no session of it. The report it writes after its other games, `agents/results/playthrough_runs.csv` among
-  it, lacks that game until the holder reports or someone runs `--report`. A launcher that dies frees the lock.
+  starts no session of it. The report it writes after its other games lacks that game until the holder reports or
+  someone runs `--report`; `agents/results/playthrough_runs.csv` keeps the row of every game it did not look at as it
+  stood. A launcher that dies frees the lock.
   Its player session can play on: `NAME.sessions/player` says which process that is, and while it lives the next
   launcher skips the game too. When neither lives, the next launcher plays the game, and no file has to be
-  removed. A tool server or an emulator that outlives its session does not hold the game: the next session starts,
-  and is refused the run folder while it is in use ("One game a run folder"). The launcher needs Linux's `/proc`:
-  without it no player starts.
+  removed. While another process has the run folder, a tool server or an emulator of an ended session among them, the
+  next launcher skips the game and names that process; a start after it has ended plays it. The launcher needs
+  Linux's `/proc`: without it no player starts.
 - A bound for one game: `--game-ktokens N` (`GAME_KTOKENS=N` for `batch.sh`), 1 to 20000 thousand weighted tokens,
   counted as the report's `ktokens` counts them. A job must name one; a start by hand has one only when it is
   named. No further session starts once the game's sessions have used it, so a game can end over it by its last
@@ -666,10 +667,14 @@ Players cost tokens: **never start one without the owner's word.**
   sets `state` in its `status.json` to `playing` and starts it with a bound above what the game has used, or by
   hand without one.
   What a game has used is kept in its `status.json` (`used_tokens`, in single tokens), which `backup.py` saves and
-  restores, so a prune or a restore on another machine does not begin the bound again. That number can be lost: a
-  `status.json` cut short leaves only the logs on the machine to count, and a game saved without `game.sav` is not
-  restored, so on another machine it counts from 0. And on a lost and replaced machine no restored total holds the
-  sessions since the last push, so there a game can end over its bound by more than its last session. A game last
+  restores, so a prune or a restore on another machine does not begin the bound again. A copy lies beside the
+  sessions' logs (`NAME.sessions/used`), and the saved game's total counts too unless the run's own `status.json`
+  holds one, so a `status.json` cut short or a game saved without `game.sav` keeps its total; the largest counts. The
+  one case left: a run's own total that is lower than the saved one, which only another machine's saved game, or an
+  edit by hand, brings about. A `status.json` that cannot be read is renamed to `status.json.cut-short` before the next
+  session (the player's tools cannot read it); where no place holds a total, the game is not started, and the line
+  says what to write where. On a lost and replaced machine no restored total holds the sessions since the last push,
+  so there a game can end over its bound by more than its last session. A game last
   played before Dec 30, 2026 has no such number and counts from the logs the machine holds, which a prune may have
   dropped. The sessions of a player that picked another type and was started over count too. An interviewer's
   tokens do not. Both rules are tried with stand-ins only: no player has played under a bound or beside a second

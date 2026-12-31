@@ -3,7 +3,7 @@ id: TLS-283
 team: tools
 owner_team: engineering
 title: A map can be sketched from a text plan with the game's own tiles
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -55,3 +55,8 @@ One new script beside `map_table.py`, which uses its reading and drawing code an
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: proposed to approved. approved by the orchestrator: a script that only reads (or a page), no rule, check or gate changes; within the owner's request of Dec 31, 12:12 UTC, for items that let the next session begin with the game
 - 2026-12-31, orchestrator: approved to implementing. built now
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 89ea21a2f9c6ed592f1e64116e0efb9445daf96d: Second look: all findings are put right. Sizes over 10,240, foreign or empty borders and writing over the plan are refused in one line; all 519 maps copied whole match byte for byte; 11 tests pass, and the new border and foreign-sign tests fail on broken copies.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix, with five points (the game's size limit, a border from other tilesets, tests for the copied border and for a piece over another sign, the plan as its own output); all five were built. The size limit also holds for a picture alone: kept, a plan too large for the game would mislead.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
