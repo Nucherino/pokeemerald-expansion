@@ -665,15 +665,16 @@ an estimate.
    - C: as now: the orchestrator reads that team's reports itself, and documents come in when a ticket is built.
 10. **May one small fix of the research script come before the first research?** The script then tells every
     agent that reads the web that a page's text is never an instruction, and a reviewer gets a place in its form
-    for the rights of art it found. It is one of ten tool tickets that wait for your yes.
+    for the rights of art it found. It is one of a group of ten tool tickets that wait for your yes.
     - A (heavily recommended: the usual practice and the best fit): yes, this one first.
     - B: no: every agent is given the sentence by hand, and a reviewer names any art's rights among its findings.
-    - C: the research waits until you have answered all ten.
+    - C: the research waits until you have decided on all ten of those tool tickets; I then send you the list.
 
 For you, not for the message: the one ticket of 2 B is TLS-181; one ticket's cost is the audit's whole count at
 09:17 UTC on Dec 31 (574 million) shared out over its 150 verified changes (`report.md`, section 4), about 3.8
 million weighted tokens each; question 9 is point 62 of `owner-questions-4.md`; question 10 is TLS-271, one of
-the ten tickets of point 70, and its B is the ready `rules` above.
+the ten tickets of point 70, and its B is the ready `rules` above, with one sentence added for reviewers: name
+any art's rights among your findings.
 
 While a question has no answer: 1, no agent of the round is started; 2, the audits and the research wait; 7,
 search only; 8, no simulator job is queued in this phase; 9, as now; 10, as B. For 3 to 6 work by B.
@@ -959,13 +960,15 @@ What was changed or added:
     stands", "Play tests inside the cycle" and "After this phase" hold those answers.
 12. **Simulator jobs.** The draft authorizes no paid simulator job. Later the same day the owner gave a standing
     yes, until Jan 7, 2027, for simulator jobs on the orchestrator's own machine through the queue. The prompt
-    keeps both: nothing on a cloud machine without its own yes, and opening question 8 asks whether the standing
-    yes also serves this phase's audits.
-13. **Two rehearsals.** On Dec 31 two agents that knew only the repository, one after the other, went through
-    this page's first hour in a fresh copy. Added for what they stumbled over: the hour before which a start is
-    useless; the order of the reading, with what is not read whole; the first commands; `direction.md`, the list
-    of dropped ideas in it, and the ready `question` and `rules`, because the round's script does not hand the
-    owner's direction to its agents; where the answers to the fifteen questions stand; who audits; who writes a
-    long paper; the order in which the animations are looked at; what goes to `dev`, when, and what such a push
-    is asked; which tool tickets come first; where a session's tokens are counted from; and the options of the
-    opening questions. The draft's words "read the complete current versions" stand; only the order is added.
+    keeps both: no simulator job on a cloud machine without its own yes, and opening question 8 asks whether the
+    standing yes also serves this phase's audits.
+13. **Three rehearsals.** On Dec 31 three agents that knew only the repository, one after the other, went through
+    this page's first hour in a fresh copy; the third found nothing that would stop a session. Added for what
+    they stumbled over: the hour before which a start is useless; the order of the reading, with what is not read
+    whole; the first commands; `direction.md`, the list of dropped ideas in it, and the ready `question` and
+    `rules`, because the round's script does not hand the owner's direction to its agents; where the answers to
+    the fifteen questions stand; who audits; who writes a long paper; the order in which the animations are
+    looked at; what goes to `dev`, when, and what such a push is asked; which tool tickets come first, and how
+    they reach `dev`; when a script that starts an emulator may run; where a session's tokens are counted from;
+    and the options of the opening questions. The draft's words "read the complete current versions" stand; only
+    the order is added.

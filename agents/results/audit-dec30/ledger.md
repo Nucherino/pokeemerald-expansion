@@ -262,7 +262,7 @@ reviewed and checked each, as it happens.
 |---|---|---|---|---|---|
 | BUG-019 | `catch` names the Pokémon it caught when it is asked during the evolution after a catch |  |  |  | proposed |
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
-| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 13 readings by the reviewer's seat (its Log) | ready | implementing |
+| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 14 readings by the reviewer's seat (its Log) | ready | implementing |
 | DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | complete |
 | DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 | code-reviewer: accept | ready | complete |
 | DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | complete |
@@ -881,7 +881,7 @@ are beside this file.
 | Phase 0: reconciling the repository | PASS | sections 1 to 3; `plan.md` | nothing |
 | Phase 1: the fifteen unsafe paths | PASS | `risks.md` (15 of 15; P4) | nothing; what stays open in a path is named there with its ticket |
 | Phase 2: the four first tickets | PASS | TLS-107, TLS-110, TLS-111, TLS-119: complete (P5) | nothing |
-| Phase 3: every team and subsystem | PASS | `registry.md`, section 5: 21 lines, each VERIFIED (5) or BLOCKED with its reasons (16) (P10) | the BLOCKED lines wait for the next session's builds (O60), for the owner's answers to points 49 and 70, or, one of them, for GitHub's checks (O70) |
+| Phase 3: every team and subsystem | PASS | `registry.md`, section 5: 21 lines, each VERIFIED (5) or BLOCKED with its reasons (16) (P10) | the BLOCKED lines wait for the next session's builds (O60), for the owner's answers to points 49, 70 and 75, or, one of them, for GitHub's checks (O70) |
 | Phase 4: controlled tests | PASS | `baseline/tests.md` | nothing; `fleet.sh play`, players and a release were not run, as ruled |
 | Phase 5: the levers and the budget | PASS | `levers.md`, `levers-end.md`; section 8 | the account's allowance cannot be read by the session [U]; the owner's five readings are in section 4 |
 | Phase 6: across the teams | PASS | `synthesis.md`, written after the registry's end states | nothing |
@@ -891,7 +891,7 @@ are beside this file.
 | Phase 8: the two sets of documents | PASS | `docs/learn/`, `docs/ops/`; P9; the tickets DOC-009 to DOC-018, DOC-037, DOC-046, DOC-048 | nothing; four follow-ups are proposed (DOC-042, DOC-043, DOC-045, DOC-047) |
 | Phase 9: the last integration | M-PHASE9-STATUS | M-PHASE9-EVIDENCE | M-PHASE9-BLOCKS |
 | Gate 1: the repository | PASS | sections 1 to 3; P2 | nothing |
-| Gate 2: the tickets | PASS | one tool; `python3 agents/tickets/ticket.py check`: 0 faults; section 5 equal to the tickets (by script); the 274 tickets from before the audit unchanged (the evidence check) | nothing |
+| Gate 2: the tickets | PASS | one tool; `python3 agents/tickets/ticket.py check`: 0 faults; section 5 equal to the tickets (by script); the 274 tickets from before the audit unchanged (the evidence check) but for two Log lines on TLS-102, the later review and QA of the lock test's correction (P8) | nothing |
 | Gate 3: the safety audit | PASS | `risks.md`; P4 | nothing |
 | Gate 4: every team covered | PASS | `registry.md`; P10 | nothing |
 | Gate 5: how the changes were made | PASS | P6; section 5; `baseline/tests.md`, section 3 | nothing. Said plainly: one closed ticket has no reviewer's line (TLS-118, built by the owner; O81), one of documents had QA only after it was closed (DOC-050), and follow-ups that the orchestrator approved itself after the owner's rule of O29 were audited on Dec 31 (this section's note below) |

@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 11:01 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 11:06 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -116,8 +116,9 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
        The part of it in `team_digest.py`, a file its paths do not name, is built as its Log says.
     4. TLS-269, once the saving half of TLS-156 is closed (`tests/tools_check.py`).
     5. The round's script, one after another: TLS-271 on the owner's yes (the prompt's opening question 10),
-       before the first research step; TLS-273, before the first QA step (until then QA gets that task by hand,
-       as the prompt says); TLS-264, once TLS-269 is closed too (`interview.py`), before the first play test.
+       before the first research step; TLS-273, best before the first QA step (while it is not built, QA gets
+       that task by hand, as the prompt says); TLS-264, once TLS-269 is closed too (`interview.py`), before the
+       first play test.
     6. After TLS-181: DOC-038 (`artist.md`), before the first animation round; DOC-052 (the teams' guide, so not
        beside TLS-273), once the orchestrator has approved it.
     7. TLS-136 with the simulator's next change, and after the owner's answer to point 75 of `report.md`: its

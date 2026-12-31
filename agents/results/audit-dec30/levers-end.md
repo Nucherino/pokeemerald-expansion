@@ -1,7 +1,7 @@
 # The audit of Dec 30 and 31: the measure and the five levers, at the audit's end
 
 `levers.md` beside this page holds the same report as of Dec 30, 11:55 UTC. It stays as the landing put it on
-`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 11:01 UTC.
+`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 11:06 UTC.
 
 Labels as in the ledger: [V] read from the session's own records or a command just run, [E] estimated, [U] not
 verified. Where the numbers come from: `evidence/levers-end.json` beside this page (the audit's own script read
@@ -21,7 +21,7 @@ change, a verified finding) are as `levers.md`, section 1, and `ledger.md`, sect
 | Built, reviewed by an agent that did not build it, found ready by QA and closed | 149 [V] | the tickets' Logs; `baseline/tests.md`, section 3 |
 | Verified changes | 150: those 149 and one test correction made before the audit, reviewed and QA'd in it (TLS-102) [V] | `ledger.md`, sections 6 and 8 |
 | Verified findings | at least 208: the 166 counted by hand up to Dec 30, 15:28 UTC, and 42 since. The 42 are counted by a script: one for each `fix` of a reviewer and each `not-ready` of QA, in the Log's fixed form, on one of the 64 closed tickets that are not among the 86 changes of the ledger's count of Dec 30, 17:31 UTC (its section 8); each was put right by a second party and accepted by a later look before the ticket closed. A verdict that held several faults counts once, and a verdict written before the Log had its fixed form is not counted, and neither is a finding made between 15:28 and 17:31 on one of the 86, so this is a floor [V for the floor] | `ledger.md`, section 8; the tickets' Logs |
-| Requiring rework | 91 of the 150 tickets that had agents went through at least one fix stage, 29 through two or more. QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's [V] | `evidence/levers-end.json` |
+| Requiring rework | 91 of the 150 tickets that had agents went through at least one fix stage, 29 through two or more. QA's lines say "not ready" on 11 of the 148 tickets that had a line of QA's at 09:17 UTC on Dec 31 [V] | `evidence/levers-end.json` |
 | Weighted tokens | 574.45M at Dec 31, 09:17 UTC, each message once (593.20M with the one-hour cache counted at 2) [V by the cost script; it is not the account's count]. The seat probe and the cloud machines add about 3.9M by their own figures [E] | `ledger.md`, section 8 |
 | Tokens not read from a cache (input, cache writes, output; unweighted) | 160.53M: agents 126.90M, orchestrator 33.63M [V] | `evidence/levers-end.json` |
 | Tokens read from a cache | 2704.72M: agents 1438.56M, orchestrator 1266.15M [V] | the same |
@@ -94,7 +94,7 @@ file one after another; accepted tickets merged in a batch, one writer after ano
 QA agents that read a batch on the merged state, each ticket with its own verdict for its own commit.
 
 **What the records show.**
-- QA: 98 QA agents for the 148 tickets that have a line of QA's, 0.77M a ticket over
+- QA: 98 QA agents for the 148 tickets that had a line of QA's at 09:17 UTC on Dec 31, 0.77M a ticket over
   the whole audit [V]. Measured on Dec 30, 11:54: 0.31M a ticket in a batch of three or four, 0.82M for a ticket
   read alone. The whole audit's figure lies between the two; it holds every QA agent, also those that read
   pages and landings and no single ticket.
@@ -151,8 +151,8 @@ later merge changed a file of an earlier ticket.
 **What the records show.**
 - Builders reported "not done" themselves 12 times of 227 [V].
 - QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's (15 of 171 lines, counted at Dec
-  31, 09:17 UTC) [V]. 3 of those lines have the Log's fixed form: 3 on DOC-039. After that count QA wrote 15 more
-  lines up to 11:01 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these
+  31, 09:17 UTC) [V]. 3 of those lines have the Log's fixed form: 3 on DOC-039. After that count QA wrote 16 more
+  lines up to 11:06 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these
   figures.
 - Rework: fixers cost 35.72M, 10% of the agents' tokens (17% at 11:54 on Dec 30) [V].
 - Where the tokens went [V]: QA 113.48M, coders 81.07M, reviewers 87.05M, writers of

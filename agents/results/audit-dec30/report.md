@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 11:01 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 11:06 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -52,14 +52,14 @@ command just run, [E] estimated, [U] not verified. Every path without a folder i
 
 `registry.md`: 8 groups of seats with 29 seats, 11 teams that look at one side of the game (9 at the start; Story
 and Maps were made teams on the owner's word of Dec 31, O87) and 24 subsystems. Each row has its responsibility,
-what it depends on, what was measured or why it could not be, its tickets and its state. At the end
-5 of the 21 lines of its section 5 are VERIFIED and 16 are BLOCKED [V,
-counted from the page; a line holds the rows that share their tickets]. A BLOCKED row names its condition, the
-evidence, what is missing, the next action, who is responsible and the tickets. A row is blocked for one or more
-of three reasons: an approved ticket of it was not built before the audit's end (the owner ruled that the audit
-ends before the week's allowance starts again, and that such a ticket stays approved for a later session: O60); a
-ticket of it is held until the owner has answered (TLS-130 for point 49 of section 10, ten approved tickets for
-point 70); or GitHub's own checks are off (O70). No team was invented to fill a gap, and no row was left out.
+what it depends on, what was measured or why it could not be, its tickets and its state. At the end 5 of the 21
+lines of its section 5 are VERIFIED and 16 are BLOCKED [V, counted from the page; a line holds the rows that
+share their tickets]. A BLOCKED row names its condition, the evidence, what is missing, the next action, who is
+responsible and the tickets. A row is blocked for one or more of three reasons: an approved ticket of it was not
+built before the audit's end (the owner ruled that the audit ends before the week's allowance starts again, and
+that such a ticket stays approved for a later session: O60); a ticket of it is held until the owner has answered
+(TLS-130 for point 49 of section 10, ten approved tickets for point 70, TLS-136 for point 75); or GitHub's own
+checks are off (O70). No team was invented to fill a gap, and no row was left out.
 
 ## 3. The fifteen unsafe paths
 
@@ -97,7 +97,7 @@ register as refreshed at the audit's end]:
 | Agents | 834; at most 20 at once, 3.51 on average | `levers-end.md`, section 1 |
 | Time | from Dec 30, 02:30 UTC; 6,337 agent-minutes in 1,808 minutes | the same |
 | How often a first build was not right | a first review said `fix` 61 times of 195 (31%); a second look 24 of 121; 91 of 150 tickets had a round of fixes | `levers-end.md`, sections 3 and 6 |
-| How often QA sent a reviewed change back | "not ready" on 11 of 148 tickets | the same |
+| How often QA sent a reviewed change back | "not ready" on 11 of the 148 tickets that had a line of QA's at 09:17 UTC on Dec 31 | the same |
 | Review and QA at work | 195 first reviews, 121 second looks, 98 QA agents; reviewers and QA are 54% of the agents' tokens | `levers-end.md`, sections 6 and 7 |
 | Cost of a verified decision | one verified change for every 3.8M weighted tokens (150 changes); with the verified findings, at most 1.6M a decision (at least 208 findings) | `levers-end.md`, section 1 |
 
@@ -216,18 +216,20 @@ The week's allowance starts again on Dec 31 at 19:00 UTC [V, a cloud session's o
 The matrix (each phase and each of the brief's nine gates with PASS, FAIL, BLOCKED or NOT RUN, its evidence and
 what still blocks it) is kept in `ledger.md`, section 11, which can still be written after this page is stored.
 This page was written after the first push of the last landing, so it holds the real result of the gate on the
-push. One row is decided after this page, by the readers of these very pages and by the second push: the gate
-on the final evidence. The brief's fifteen checks before the work is called complete stand there too, one by one.
+push. One row is decided after this page, by the readers of these very pages and by the second push: the gate on
+the final evidence. The brief's fifteen checks before the work is called complete stand there too, one by one.
 One of them does not hold: "Verify no unauthorized owner-gated mutation occurred." Two closed follow-up tickets
 changed what a check or the lock script does without the yes that the owner's rule asks for (section 10, point
-71). That is why Phase 9 is no PASS. The rows as this page finds them:
+71), and ten more were approved in the same way and not built (point 70). Beside them, lines of `CLAUDE.md` that
+the owner had asked for were committed after they had been shown and before an answer to their exact words (point
+68). That is why Phase 9 is no PASS. The rows as this page finds them:
 
 | Phase or gate | Status | Evidence | What still blocks |
 |---|---|---|---|
 | Phase 0: reconciling | PASS | `ledger.md`, sections 1 to 3; `plan.md` | nothing |
 | Phase 1: the fifteen unsafe paths | PASS | `risks.md`; section 3 | nothing; what stays open in a path is named there with its ticket |
 | Phase 2: the four first tickets | PASS | TLS-110, TLS-111, TLS-119, TLS-107: complete | nothing |
-| Phase 3: every team and subsystem | PASS | `registry.md`: 21 lines, each VERIFIED or BLOCKED with its reasons | the BLOCKED lines wait for the next session's builds (O60), for the owner's answers to points 49 and 70, or for GitHub's checks (O70) |
+| Phase 3: every team and subsystem | PASS | `registry.md`: 21 lines, each VERIFIED or BLOCKED with its reasons | the BLOCKED lines wait for the next session's builds (O60), for the owner's answers to points 49, 70 and 75, or for GitHub's checks (O70) |
 | Phase 4: controlled tests | PASS | `baseline/tests.md` | nothing; `fleet.sh play`, players and a release were not run, as ruled |
 | Phase 5: the levers and the budget | PASS | `levers.md`, `levers-end.md`; `ledger.md`, section 8 | the account's allowance cannot be read [U] |
 | Phase 6: across the teams | PASS | `synthesis.md`, written after the registry's end states | nothing |
@@ -321,8 +323,8 @@ them. A is heavily recommended: it is the usual practice and the best fit here.
 - A: both files go into the fingerprint, in the same change as TLS-136. From then on new fights stand apart from
   the stored ones, as after any change of the simulator.
 - B: the fingerprint stays. After a change of one of the two files, 60 stored fights are fought again on the
-  orchestrator's machine and compared before new fights are added to old ones (about half a minute of fights, as
-  in the one approved job).
+  orchestrator's machine, each time as a job of the queue on your dated yes, and compared before new fights are
+  added to old ones (about half a minute of fights, as in the one approved job).
 - C: nothing changes. The simulator's guide names the gap, as it does since Dec 31.
 
 **77. The role files of the reviewer and of QA (TLS-280).** Both say: run no `agents/tickets/ticket.py`. One check
