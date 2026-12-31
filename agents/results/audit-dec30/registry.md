@@ -95,6 +95,9 @@ evidence), BASELINED (its numbers measured or marked as not measurable, with the
 changes built, or "none warranted" with the reason), REVIEWED (by someone who did not do the work), QA_ACCEPTED,
 VERIFIED (the orchestrator recorded the final evidence). BLOCKED names what is missing.
 
+This is the state at the audit's end (Dec 31, 12:01 UTC). The tickets of the afternoon after it (TLS-281 to TLS-302,
+DOC-054 to DOC-061 and those of the game) are not in this table: the ledger, section 12, names them.
+
 At the audit's end every line of the table has one of the brief's two end states. VERIFIED: every approved
 ticket of the line is closed ("closed" means built by one agent, reviewed by another, found ready by QA and
 complete in the ticket tool), and the final evidence is recorded. BLOCKED: an approved ticket of the line was not
