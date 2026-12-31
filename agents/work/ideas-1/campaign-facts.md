@@ -27,7 +27,7 @@ differs. **ANS-** = `agents/work/ideas-1/answers/`, five papers written the same
 - **Thin**: Badge 4 to 5, one step and seven Gym trainers at Lv30. The desert opens there, optional; low review scores there prove no cause (CHK).
 - **Crowded**: Badge 7 to 8, 14 of 53 steps and the whole climax.
 - **Weak foes**: route trainers fall ever further behind; villains lost 94 to 99% of first fights in r4 (A-shape).
-- **What blocks the way** (ANS-forced): 116 (105) of about 490 fights with 260 (242) Pokémon, 77 (70) if every turning or walking trainer is slipped past; of 273 trainers with sight
+- **What blocks the way** (ANS-forced): about 109 to 116 of some 490 fights, with 249 to 260 Pokémon, and 74 to 77 if every turning or walking trainer is slipped past; of 273 trainers with sight
   on the outdoor routes 27 to 36. The longest run of fights with no other scene is 22 (19), from Stern's museum to the meteorite; the longest walk with no event about 430 steps.
   The story-required column leaves out who blocks by sight and Petalburg Gym's three.
 - **The last climb** is 13 levels, Juan 59 to Wallace 72. Most of its foes stand under Juan: grunts 48 to 54, legends 50 to 55, Victory Road 54 to 57; rematches

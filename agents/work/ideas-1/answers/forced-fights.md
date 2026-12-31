@@ -3,16 +3,16 @@
 *A second agent checked it: where [`checks.md`](checks.md) in this folder differs, that page is right.*
 
 ## In short
-- On the main path **105 to 116** trainer fights cannot be avoided (242 to 260 Pokemon); if every turning or walking trainer is slipped past, 70 to 77 (176 to 188).
+- On the main path about **109 to 116** fights with trainers cannot be avoided (249 to 260 Pokemon), Leaders not counted; if every turning or walking trainer is slipped past, about 74 to 77. The model's own lower ends, 105 and 70, are too low: four trainers stand face to face with a neighbour (part 1).
 - A team of six that fights only those reaches **43 at Juan and 57 at Sidney** (Sidney's top: 67); with turners slipped past, 41 to 42 and 56. No wild battles are counted.
 - Route trainers: 27 to 36 are forced, plus 4 to 6 one of a group, of 273 with sight on the outdoor Route maps (turners slipped past: 5 to 11, plus 0 to 3). Gina and Mia count as one.
 - `agents/orchestrator/level_curve.py --share 0` (56 at Sidney, from a different set of fights) is not "only what is forced": it leaves out sight-forced trainers and Petalburg Gym's three, and counts some with a way round or not settled.
 - The longest walk without an event is 433 steps on foot; with turners slipped past it is 584 (to the top of the Sky Pillar).
 
-**How to read the two numbers.** A trainer's body is either passed by fighting it (*bodies passable*) or a wall (*bodies solid*). A trainer who sees the player walks up and leaves his square, so the truth lies between. **Where two numbers stand as "a (b)", a is bodies solid and b bodies passable.** Solid leads, because a trainer is at home again whenever its map is loaded anew (`app/src/overworld.c` reloads the object templates), and one that has not seen the player has not left it.
+**How to read the two numbers.** A trainer's body is either passed by fighting it (*bodies passable*) or a wall (*bodies solid*). A trainer who sees the player walks up and leaves his square, so the truth lies between, except where two trainers face each other over the same squares (Isabel and Kaleb, Edward and Alyssa, Rose and Deandre, Aqua grunts 6 and 8): both see the player at once and both are fought (`app/src/trainer_see.c`, lines 462 to 475), so there the higher number is the true one. **Where two numbers stand as "a (b)", a is bodies solid and b bodies passable.** Solid leads, because a trainer is at home again once its map is loaded anew and it is off screen (`app/src/overworld.c` reloads the object templates; one still near the screen stays where it walked to when the player steps over an edge and back), and one that has not seen the player has not left it.
 
 ## 1. Which trainers cannot be passed
-Forced: with that trainer's sight and body taken out, no way is left to the next stop. Script fights are stops, in part 3. `G_` stands for `GRUNT_`; every name is a `TRAINER_` constant. The table is bodies solid. `*` marks a name that is not forced with bodies passable (there it is avoidable or one of a group).
+Forced: with that trainer's sight and body taken out, no way is left to the next stop. Script fights are stops, in part 3. The table holds 85 fights; with the 10 fights the League gate asks for and 21 script fights (rival, Wally, villain grunts and admins, no Leader) they make 116. `G_` stands for `GRUNT_`; every name is a `TRAINER_` constant. The table is bodies solid. `*` marks a name that is not forced with bodies passable (there it is avoidable or one of a group).
 
 | Badges | Map | Forced, stands and faces one way | Forced only if a turner or walker counts in every direction | One of a group (the one the search took) |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ Forced: with that trainer's sight and body taken out, no way is left to the next
 | 8 | `VictoryRoad_B2F` | JULIE | - | - |
 | 4 | `PetalburgCity_Gym` | - | - | one of RANDALL, MARY; one of PARKER, ALEXIA, GEORGE; one of JODY, BERKE (talk trainers behind locked doors) |
 
-**Solid bodies make 6 names forced that were one of a group, and add 11 to the count:** CLARK, DEVAN, KALEB, ALYSSA, BRYANT, DEANDRE, G_WEATHER_INST_5, G_MAGMA_HIDEOUT_13, G_AQUA_HIDEOUT_7, G_AQUA_HIDEOUT_8 and GRACE (all `TRAINER_`). Each can be got round in the model if a forced neighbour has first walked off its square. Whether it walks far enough was not checked.
+**Solid bodies make 6 names forced that were one of a group, and add 11 to the count:** CLARK, DEVAN, KALEB, ALYSSA, BRYANT, DEANDRE, G_WEATHER_INST_5, G_MAGMA_HIDEOUT_13, G_AQUA_HIDEOUT_7, G_AQUA_HIDEOUT_8 and GRACE (all `TRAINER_`). Each can be got round in the model if a forced neighbour has first walked off its square, but KALEB, ALYSSA, DEANDRE and G_AQUA_HIDEOUT_8 (7 Pokemon) cannot: the neighbour watches the same squares and cannot be drawn off alone. For the other seven, whether the neighbour walks far enough was not checked, except BRYANT: no spot was found that draws SHAYLA off and opens the way.
 
 **Maps on the main path with sight trainers and none forced:** `Route103`, `Route106`, `Route109`, `Route119` (none of its 17 outdoors), `Route126`, `Route127`, `RustboroCity_Gym`, `DewfordTown_Gym`, `LavaridgeTown_Gym_1F` and `_B1F`, `SootopolisCity_Gym_B1F` (its 10 stand in the basement; inferred: only a fall on the ice brings the player there), `MtPyre_2F` to `6F` (the way up does not need them), and the Seafloor Cavern rooms (not settled, below).
 

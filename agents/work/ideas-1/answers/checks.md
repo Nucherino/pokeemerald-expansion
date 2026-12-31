@@ -14,8 +14,9 @@ wrong, 4 could not be settled. The writers' papers were corrected afterwards; th
 - **`docs/DESIGN.md` is right about the legendary "at Lv50 before Juan".** The paper on doubtful faults had called the line misleading.
 - **The fault behind BUG-021 is real**: 3 of 7 recorded fights with Golisopod ended without a win or a catch, and the script counts any such end as a legendary that is gone. Raging Bolt's Dragon Tail can
   do the same against a target at Lv54 or lower.
-- **The forced fights were counted too low at first** (105, at the lowest 70), because the model walked through the bodies of trainers. Counted again with the bodies in the way they are 116, at the lowest 77; the
-  truth lies between, as a trainer who has seen the player has left his square. The paper gives both numbers.
+- **The forced fights were counted too low at first** (105, at the lowest 70), because the model walked through the bodies of trainers. Counted again with the bodies in the way they are 116, at the lowest 77. The
+  truth lies between, as a trainer who has seen the player has left his square; four of them stand face to face with a neighbour and are fought in any case, so about 109 to 116. The second checker looked at the
+  recount too: its sums hold, and five sentences were made more exact.
 
 ## Statement by statement: what was wrong or only partly right
 
