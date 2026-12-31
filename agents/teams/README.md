@@ -217,8 +217,9 @@ word like any round, and the owner's teams may work side by side in it (the owne
 **A round's working papers.** While a round runs, its papers (the campaign brief, the source list `sources.csv`,
 the rights list `rights.csv`, audits, research reports, reviews) are kept in `agents/work/ROUND/` and committed as
 they grow ([`../work/README.md`](../work/README.md)). A file under `agents/results/` is stored evidence and may not
-change once it is on `dev` (`tests/evidence_check.py`), so nothing that is still being written goes there. When the
-round ends the orchestrator moves the papers to `agents/results/ROUND/` in one commit.
+change once it is on `dev` (`tests/evidence_check.py`, apart from the few files its list `ALLOWED` names), so nothing
+that is still being written goes there. When the round ends the orchestrator moves the papers to
+`agents/results/ROUND/` in one commit.
 
 ## The cycle
 

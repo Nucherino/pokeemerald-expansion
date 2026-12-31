@@ -57,9 +57,11 @@ verified:"
 - "Making game-design decisions that are explicitly owner-gated."
 ```
 
-This list is stricter than "tool fixes" in "Who decides", and wins where both apply: an item on it needs the
-owner's approval also when the change is a fix. The ledger's table in the same section holds the approvals given
-so far; an operation on the list that no row covers is closed. If in doubt, ask.
+The standing list is stricter than "tool fixes" in "Who decides", and wins where both apply: what it closes needs
+the owner's approval also when the change is a fix. The brief's line on frozen surfaces is the exception: that
+freeze was the audit's. The standing list's line on them says what holds now: for the game, "Who decides", so a bug
+fix needs no yes; for stored files, `tests/evidence_check.py`. The ledger's table in the same section holds the
+approvals given so far; an operation that the standing list closes and no row covers is closed. If in doubt, ask.
 
 2. Look at the ticket (`TLS-131` is an example):
 
@@ -170,7 +172,7 @@ that adds an entry or empties the list (`test_section_is_refused_under_a_recorde
   ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks").
 - A tuning script's `--owner-yes` or `OWNER_YES=1` is a switch that anyone can type.
 
-A dry run is not evidence of a yes. This one prints no word about an approval when the queue is empty:
+A dry run is not evidence of a yes. This one prints no word about an approval when no job in the queue waits:
 
 ```
 python3 agents/orchestrator/scheduler.py plan --dry-run

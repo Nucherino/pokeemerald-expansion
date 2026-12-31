@@ -66,15 +66,15 @@ product applies the settings and a session's mode; the repository cannot show it
 `play-checks`, `story-check`, `gate-part`), five pool slots at once and `no end day`. `spending.rounds` holds the
 paid rounds, each with its own kinds, machines and last moment, and none is recorded. So no players are covered, and
 `sim-share`, the simulator's job kind, is not covered either. Every simulator job and every players' job also needs
-its own dated yes. `job_auth.py` (`spending_on_dev`) and `run_job.py --slot` (`on_dev`) read the approval from
-`dev`, as fetched just before, not from the checkout; `run_job.py --here` reads this checkout's. The commands under
-"Look" read `origin/dev` as last fetched. On Dec 30, before the audit's branch landed, `dev` at `d5928b57` held the
-two play rules and no spending approval, and `job_auth.py` and `scheduler.py` held no `covers` at all (`git show
-d5928b57:agents/orchestrator/job_auth.py | grep -c covers` printed 0). In the scripts, a simulator job (not idle
-work) on the orchestrator's machine needs only its own dated yes. The owner's list of what stays closed
-([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks") still names player and simulator jobs ([escalate
-owner-gated work](../how-to/14-escalate-owner-gated-work.md)). To see the queue without writing: [run the queue's
-dry run](../how-to/07-run-the-queue-dry-run.md).
+a dated yes in its own queue entry. `job_auth.py` (`spending_on_dev`) and `run_job.py --slot` (`on_dev`) read the
+approval from `dev`, as fetched just before, not from the checkout; `run_job.py --here` reads this checkout's. The
+commands under "Look" read `origin/dev` as last fetched. On Dec 30, before the audit's branch landed, `dev` at
+`d5928b57` held the two play rules and no spending approval, and `job_auth.py` and `scheduler.py` held no `covers`
+at all (`git show d5928b57:agents/orchestrator/job_auth.py | grep -c covers` printed 0). In the scripts, a simulator
+job (not idle work) on the orchestrator's machine needs only the dated yes in its own entry. The owner's list of
+what stays closed ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks") still names player and simulator
+jobs ([escalate owner-gated work](../how-to/14-escalate-owner-gated-work.md)). To see the queue without writing:
+[run the queue's dry run](../how-to/07-run-the-queue-dry-run.md).
 
 **Who writes.** A yes, a list entry and the approval are the orchestrator's, and only on the owner's word.
 `run_job.py` runs a job and writes its record: a machine under its brief (`agents/orchestrator/WORKER.md`,

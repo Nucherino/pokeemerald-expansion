@@ -1,7 +1,11 @@
 # Frozen surfaces
 
-What nobody changes without the owner's yes, with each fingerprint as the audit of Dec 30 recorded it at its start.
-The one change since is the settings file's, made once on the owner's yes O21 (TLS-115). The record is [the
+What the audit of Dec 30 and 31 froze for its own length, with each fingerprint as it recorded it at its start.
+What needs the owner's yes today: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks", the list "What
+stays closed without the owner's yes", and [`CLAUDE.md`](../../../CLAUDE.md), "Who decides". Changed since the
+start: the settings file, once, on the owner's yes O21 (TLS-115); one file of the calibration data,
+`agents/sim/calibration/MACHINE.md`, on the owner's yes O65 (TLS-219); and rows added to
+`agents/results/rounds.md`, a stored table that may only grow. The record is [the
 ledger](../../../agents/results/audit-dec30/ledger.md), section 3; its "Now" column says what was seen since. How
 to run the check and what to do with a difference: [guide 15, verify a frozen
 surface](../how-to/15-verify-a-frozen-surface.md).
@@ -95,7 +99,10 @@ sha1sum: app/pokeemerald.gba: No such file or directory
 
 ## Before a change
 
-- The yes, and what the ledger's approvals cover: [Who must say yes](approvals.md).
+- Whether it needs the owner's yes: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks", the list "What
+  stays closed without the owner's yes", and [`CLAUDE.md`](../../../CLAUDE.md), "Who decides". What a script holds:
+  `tests/evidence_check.py` the stored files and the simulator's hashed files; for the settings file,
+  `check_config.py` and a second party's word at the push. Each action: [Who must say yes](approvals.md).
 - `.claude/settings.json` changed once, on the owner's yes O21: both `fleet.sh play` rules were removed and none
   added (TLS-115). No other change is approved. The file is `{"permissions": {"allow": []}}` in five lines.
   `check_config.py` compares the parsed JSON: another key, an entry in the list or a key written twice is a fault,

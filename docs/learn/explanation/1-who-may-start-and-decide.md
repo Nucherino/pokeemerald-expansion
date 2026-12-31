@@ -19,7 +19,7 @@ Words for all three rules:
   file from its source code) or a run of **players** (agents that play the game).
 - An **audit** is a planned search through the project for faults and for what could go wrong.
 - A **team** is a few agents that look at one side of the game, such as its bugs. A **round** is one piece of
-  work by one team.
+  work by one team, except a **proposal round**, which only reads and proposes and covers several teams.
 - A **script** is a program kept as a text file, run by typing a command.
 - A **server** is a machine that others send their work to and fetch it from.
 
@@ -67,9 +67,9 @@ fitting here because the club knows that person's face, and the script knows onl
 
 **The rule.** "only the orchestrator starts agents, cloud sessions and scheduled tasks; no lead, coder, reviewer
 or other agent does" ([`agents/teams/README.md`](../../../agents/teams/README.md), "Rules that keep the cost
-down"). A **lead** heads one team, a **coder** builds a ticket and a **reviewer** reads a change before it is
-accepted. A **cloud session** is a session that runs on a rented machine. A **scheduled task** is work set to
-start by itself at a later time.
+down"). A **lead** heads one team (in a proposal round, all the teams of one owner team, such as art), a **coder**
+builds a ticket and a **reviewer** reads a change before it is accepted. A **cloud session** is a session that runs
+on a rented machine. A **scheduled task** is work set to start by itself at a later time.
 
 **Without it.** Every agent costs **tokens**, the units in which a model's work is counted and paid. If an agent
 can start agents, and those can start more, the number running has no upper bound and no single place counts it.

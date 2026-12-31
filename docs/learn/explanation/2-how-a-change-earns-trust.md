@@ -15,8 +15,9 @@ Words for all four rules:
 - A **ticket** is a small file about one fault or wish. Its **state** says how far it has come. Its **Log** is
   the part of the file with dated lines that record what happened to it.
 - A **team** is a few agents that look at one side of the game, such as its bugs. A **round** is one piece of
-  work by one team. A **job** is one piece of work that the project's scripts plan or start, such as a **build**
-  (making the game's file from its source code) or a run of **players** (AI programs that play the game).
+  work by one team, except a **proposal round**, which only reads and proposes and covers several teams. A **job**
+  is one piece of work that the project's scripts plan or start, such as a **build** (making the game's file from
+  its source code) or a run of **players** (AI programs that play the game).
 - An **audit** is a planned search through the project for faults and for what could go wrong.
 - A **script** is a program kept as a text file. A **check** is a script or test that says pass or fail.
 - A **repository** is the project's folder with its history.

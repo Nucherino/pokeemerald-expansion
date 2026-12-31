@@ -62,8 +62,10 @@ Last, the orchestrator starts one agent of the seat with this ticket and this fo
 [coder.md](../../../.claude/agents/coder.md), [senior-coder.md](../../../.claude/agents/senior-coder.md).
 
 That only the orchestrator starts agents is a rule ([the teams guide](../../../agents/teams/README.md), "Rules that
-keep the cost down"), not a lock. A seat's `disallowedTools` takes away the tools for cloud sessions and schedules,
-not the shell, and no file of this repository stops an agent that has a shell from starting the `claude` program.
+keep the cost down"), not a lock. On Dec 29 and 30, 2026, an agent started from a role file was not offered the
+tools for cloud sessions and schedules that its `disallowedTools` names (the same guide, "What an agent can really
+do"). The line leaves it the shell, and no file of this repository stops an agent that has a shell from starting the
+`claude` program.
 
 ## Expected result
 

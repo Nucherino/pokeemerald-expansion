@@ -25,9 +25,10 @@ without asking" below. If in doubt, ask the orchestrator.
 | Players through `fleet.sh play` | owner, each job; spending approval too | `agents/orchestrator/authorized_jobs.json` on `dev` | `agents/orchestrator/job_auth.py`, `authorized` |
 | Players by hand (`batch.sh`, `playthrough.py`) | owner | nowhere | no script ([the unsafe paths](unsafe-paths.md), path 2) |
 | Change a seat's model or effort | owner | `agents/config/models.yaml` | `check_config.py` checks that files agree and that no project settings file, no head of a command or skill file under `.claude/` and no other tracked script it reads sets one, not the yes |
-| Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`, and for the faults beside it that [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change", lists; it does not check the yes |
+| Change `.claude/settings.json` | owner | ledger, section 4 (O21, which replaces O4) | `agents/orchestrator/check_config.py`, rule `unasked`: it fails for any content but an empty `allow`, and for the faults beside it that [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Which checks for which change", lists; it does not check the yes. A push that changes the file needs a second party's word: `pre_push.py`, `unapproved`, guard `approvals` |
 | Give `fleet.sh play` a rule in `.claude/settings.json` | owner | none: O21 added none | `check_config.py`, rule `unasked`: a rule there is a fault |
-| Change a frozen surface | owner | ledger, section 4 (O14: one kind of fix) | no script checks the yes; [Frozen surfaces](frozen-surfaces.md) |
+| Change the game or the ROM ([frozen surfaces](frozen-surfaces.md)) | as [`CLAUDE.md`](../../../CLAUDE.md), "Who decides", says for the change; the [standing list](../../WORKFLOWS.md), "What stays closed without the owner's yes", sends there | ticket, `owner_yes`, where it needs a yes | `ticket.py`, `move`, as above; `app/Makefile` is a guarded file (guard `gate-inputs`) |
+| Change a stored file or one of the simulator's hashed files | the same two places | the same | `tests/evidence_check.py` (`FOLDERS`, `FILES`) reports a change that `ALLOWED` does not allow; a push that changes the script needs a second party's word (guard `check-scripts`) |
 | Turn GitHub's checks on, change branch protection | owner | ledger, section 4 (O3, O20) | no script |
 | Change `CLAUDE.md`, in the audit of Dec 30 | owner sees each diff | ledger, section 4 (O11, O17) | no script |
 | A pull request | owner asks for it | nowhere | no script |
@@ -45,11 +46,12 @@ without asking" below. If in doubt, ask the orchestrator.
 ## What is in force today
 
 Run these at the repository's root. They only read. Lines 1, 2 and 5 read your checkout; lines 3, 4 and 6 read
-`dev` as last fetched. Line 2 also prints each recorded paid round, `- round: NAME`, with its own last moment.
+`dev` as last fetched. Line 2 also prints each recorded paid round, a `round: NAME` line, with its own last moment
+(a `- ` stands before the entry's first key, whichever that is).
 
 ```
 grep -e "^  approved:" -e "^  approved_on:" agents/config/resources.yaml
-grep -E "^ +(- round|kinds|machines|until):" agents/config/resources.yaml
+grep -E "^ +(- )?(round|kinds|machines|until):" agents/config/resources.yaml
 git show origin/dev:agents/config/resources.yaml | grep -e "^  approved:" -e "^  marks:"
 git show origin/dev:agents/orchestrator/authorized_jobs.json | grep '"jobs"'
 python3 agents/orchestrator/check_config.py | grep "settings.json"
@@ -74,7 +76,7 @@ b5cd898327a430f1eee888e0da1654409b0027de  -
 
 | Fact | What it means |
 |---|---|
-| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks on five slots, `no end day`; no `- round:`, so no paid round is recorded: no simulator job on a slot and no players are covered |
+| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks on five slots, `no end day`; no `round:` line, so no paid round is recorded: no simulator job on a slot and no players are covered |
 | Spending approval, `dev` (line 3) | `approved: true`: `dev` records it; `approved: false`: it does not |
 | Players' jobs, `dev` (line 4) | `"jobs": []`: none is authorized; the list is read from `dev` each time the play line asks |
 | The play line (line 5) | the settings allow no command: the check's line says `0 faults`. The play line's own check of an authorized job (`job_auth.py`) is the gate |

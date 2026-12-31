@@ -119,7 +119,10 @@ tool's count, about 30,000 each before reading anything.
 
 Those runs were of the script as first committed. What was added after its review (the checks of an item and of
 the step's name, the column `team` in the forms and the briefs' words about it, the new words of the log line)
-was tried with stand-ins for the tool's functions, not by the tool.
+was tried with stand-ins for the tool's functions. The merged script was then tried twice by the tool, on the same
+day, with `dry: true`: a `research` step, whose one agent returned its form with the new column (30,592 tokens),
+and a step `toString`, which the script refused before any agent. The other four steps were tried by the tool only
+with the script as first committed.
 
 Not tried: a real step. No agent has read one of the script's real briefs, so what a seat does with them, how
 many turns a part of an audit takes and what a round costs are not known from this script. The first real round

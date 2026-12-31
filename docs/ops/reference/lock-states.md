@@ -93,7 +93,7 @@ What `plan` prints and that moves no state:
 
 | Order | Means |
 |---|---|
-| `HELD` | the job lacks a yes or an approval that covers it, a limit is reached, its history is not a list, or it is for a slot and its commit is a tag's or another object's id, or (without `commit: any`) `dev` does not show it |
+| `HELD` | the job lacks a yes or an approval that covers it, it is idle simulator work while `pool.idle_simulator_allowed` is not true, a limit is reached, its history is not a list, or it is for a slot and it is a players job while `pool.players_run_measured` is not true, its commit is a tag's or another object's id, or (without `commit: any`) `dev` does not show it |
 | `WAITS` | no slot, or another job runs here, or an entry of the queue cannot be read |
 | `RUN HERE` | the command to run it on this machine |
 | `LOOK` | a slot's job has not started, or sends no "still running" file, for over 30 minutes |

@@ -24,9 +24,10 @@ machines of Dec 30 followed `CHECKER.md`, and `run_job.py` ran their jobs there 
 also tested with made-up jobs in made-up checkouts (`agents/orchestrator/tests/test_scheduler.py` and
 `agents/orchestrator/tests/test_run_job.py`).
 Not settled yet: a players job lasts as long as its games (the line does not return before they end), a full game
-lasts longer than the two hours a background command may last, and what a session does when a players job's command
-is cut off is not written here yet; settling this is the first step of the validation round, which the owner
-starts. Until it is settled, no players job is given to a slot.
+lasts longer than the two hours a background command may last, and what a session does about the games that go on
+running when a players job's command is cut off is not written here yet (step 5 says only to report it and not to
+start the job again); settling this is the first step of the validation round, which the owner starts. Until it is
+settled, no players job is given to a slot.
 
 1. **Get the job's commit into the checkout.** The checkout stays on this session's own branch, NAME below (such as
    `claude/pool-slot-3`); its records and its commits go to that branch. The commit is the `commit` of the job's

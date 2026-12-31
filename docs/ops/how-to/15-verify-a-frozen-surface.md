@@ -1,6 +1,7 @@
 # Verify a frozen surface
 
-Show that what nobody may change was not changed. Two different things protect these files:
+Show that what the evidence check holds was not changed, and compare the other files that the audit of Dec 30 froze
+with its fingerprints. Two lists name these files:
 
 - **Watched by a check:** [`tests/evidence_check.py`](../../../tests/evidence_check.py). Its first lines and its
   lists (`FOLDERS`, `FILES`, `ALLOWED`, `PINNED`) say exactly what. The push gate does not run it: it asks every
@@ -176,8 +177,10 @@ of that fetch: remove what the line names first.
 
 The repository defines no command that puts a changed frozen file back.
 
-A change that someone wants in a frozen surface goes as a ticket with the owner's yes
-([guide 14, escalate owner-gated work](14-escalate-owner-gated-work.md)), not as an edit.
+A change that someone wants in a frozen surface goes as a ticket, not as an edit. Whether it needs the owner's yes:
+[`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks", the list "What stays closed without the owner's yes",
+and [`CLAUDE.md`](../../../CLAUDE.md), "Who decides". If it does:
+[guide 14, escalate owner-gated work](14-escalate-owner-gated-work.md).
 
 ## Blast radius
 
