@@ -14,19 +14,24 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-230](open/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
 | [DOC-037](open/DOC-037-two-sentences-of-the-commands-document-s.md) | docs | documentation | Two sentences of the commands document say more than the scripts do | low | 1 | small |  | doc-keeper-207 | code-reviewer |
 
+## Testing (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-261](open/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 | code-reviewer |
+
 ## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-261](open/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 |  |
+| [DOC-040](open/DOC-040-the-cycle-of-idea-rounds-and-play-rounds.md) | docs | documentation | The cycle of idea rounds and play rounds, and what a play round gives each team | high | 1 | normal |  | doc-keeper-227 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
-## Approved (34)
+## Approved (33)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-039](open/DOC-039-the-prompt-for-the-next-session-on-the-o.md) | docs | documentation | The prompt for the next session, on the owner's own draft | high | 1 | normal | **yes** 2026-12-31 |  |  |
-| [DOC-040](open/DOC-040-the-cycle-of-idea-rounds-and-play-rounds.md) | docs | documentation | The cycle of idea rounds and play rounds, and what a play round gives each team | high | 1 | normal |  |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** 2026-12-30 |  |  |
 | [DOC-036](open/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |

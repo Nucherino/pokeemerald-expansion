@@ -3,7 +3,7 @@ id: TLS-261
 team: tools
 owner_team: player-experience
 title: The interviewer asks each team's topic in turn, and about looks only what the player was shown
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: `agents/results/rounds/r4/interviews.json` (959 answers from 126 games
 depends_on: -
 paths: agents/players/interview.py, agents/mcp/play_tools.py, tests/tools_check.py, tests/play/check_play.py
 assignee: coder-219
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -112,3 +112,5 @@ emulator. No reply's text and no picture changes.
 - 2026-12-31, coder-224: 2026-12-31, coder-224: 21394f39 puts the five points right (a tie starts at the run's own row; a missed or opener-only question is skipped and counted while the script runs; an empty shown.csv gets its header; docstring follows). tools_check 202 tests OK (4 skipped), check_interview ok; each of points 1 to 4 has a test that fails with the old behaviour. Open: a run left out of the answer or given an empty string still counts no miss.
 - 2026-12-31, code-reviewer: verdict accept for commit 21394f399885d17e87707f1ee69ba5e87556b34e: Reviewer, second look at 21394f39: accept. The five points are fixed; tests fail when points 1 to 4 are undone and all 16 fail on the base scripts; tools_check 202 OK (skipped=4) and check_interview ok. For the merge: the ticket text still says ties go to the earlier row, the players' README and fleet.sh comment are stale, the second party's guard word and the whole check_play.py and check_server.py are owed.
 - 2026-12-31, orchestrator: The two lines above are the agents' own: the fixer of the orchestrator's five points (coder-224, who built none of the branch) and a code-reviewer's look at the whole branch. What the ticket's text says about a tie (the earlier row) is replaced by the decision recorded above: a tie starts at the run's own start row. The reviewer asked a made-up run sixteen times for each of the eight start rows, with and without a fight and pictures: every topic that can be asked came up once before any repeated. Left for a follow-up, as both say: an answer that leaves a run out, gives it an empty question or holds no JSON counts no miss, so that run is asked the same topic at the next round. Owed by the orchestrator on the merged state: the whole `tests/play/check_play.py` and `check_server.py`; the rest of the play checks run with all 19 at the landing's candidate. The second party's word for the guard over paid work is QA's at the landing.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. Merged as one commit (f7e22ac88c4e0494d9f88d2700fec418915a5db6: the three commits of branch t/TLS-261, its four files as at the tip 21394f39) after the reviewer's accept of the whole branch.
