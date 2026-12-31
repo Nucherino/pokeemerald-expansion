@@ -3,7 +3,7 @@ id: TLS-219
 team: tools
 owner_team: engineering
 title: The old brief of the simulator's first cloud pass no longer asks a machine for a message
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 19:
 evidence: the ledger of the audit, section 4, rows O47 and O65 (the owner, Dec 30 19:35 to 20:00 UTC); `agents/sim/calibration/MACHINE.md`, step 4 ("Then send ONE message to session_id `@parent`") and its first line (the orchestrator starts 18 machines with this brief); each message a cloud machine sends to the orchestrator is held by the product for the owner's tap, one for each machine (on Dec 30 the owner approved the five machines' report messages one by one), so the two briefs in use, `agents/orchestrator/WORKER.md` and `agents/orchestrator/CHECKER.md`, tell a machine to send none since DOC-030 and DOC-033; `tests/evidence_check.py` holds every file of `agents/sim/calibration/` to its bytes, this brief with them
 depends_on: -
 paths: agents/sim/calibration/MACHINE.md, tests/evidence_check.py, tests/tools_check.py, tests/README.md
-assignee: -
+assignee: coder-213
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -53,3 +53,5 @@ It changes a file of the frozen calibration folder and a check script: the owner
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aq.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best practice: fix it now. The sentence is corrected with your yes for that one file, and the evidence check is told to allow it, as a reviewed change. [The option the owner chose, as it was put to them on Dec 30; answered at 20:00 UTC. The one file: agents/sim/calibration/MACHINE.md.]"
 - 2026-12-30, orchestrator: proposed to approved. the owner's words of Dec 30 are recorded on it
+- 2026-12-31, orchestrator: assignee set to 'coder-213' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. one builder (coder-213) in a worktree of its own; no ticket that is being built shares a path with it

@@ -3,7 +3,7 @@ id: TLS-209
 team: tools
 owner_team: engineering
 title: The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of DOC-026 at `a02565ae` (its line in that ticket's Log, Dec 30): w
 depends_on: -
 paths: tests/tools_check.py
 assignee: coder-207
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py DocumentsSince; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -51,3 +51,7 @@ loosened, no test is removed, the script is not touched.
 - 2026-12-31, coder-207: 54a31741, tests/tools_check.py only: the reader-stops test runs each case without PYTHONUNBUFFERED and again with it set; without flush=True (scratch copy) it now fails with the variable set or unset, with the script as is it passes; 184 tests, 4 skipped (3 as root, 1 unbuilt worktree); quick checks 0 faults; orchestrator-tests not run; guard check-scripts needs a second party's word.
 - 2026-12-31, code-reviewer: verdict accept for commit 54a317413ec8f16b0192c4b1e2e17aee6ec51c11: Review of TLS-209 at 54a31741: accept. With the final flush removed in a scratch copy of docs_check.py, the new test fails with PYTHONUNBUFFERED unset, empty and 1 (BASE's test passed with 1); with the script as it is it passes; 184 tests, OK (4 skipped: 3 as root, 1 for the unbuilt worktree); one file changed, no expectation weakened.
 - 2026-12-31, orchestrator: The two lines above are the agents' own (two agents, 126,345 tokens by the workflow's own count; no fix round; no document's sentence changes). One file, one test: each case of the reader-stops test now runs once with PYTHONUNBUFFERED taken out of the environment and once with it set, with the same expectation (exit 0, nothing on stderr); builder and reviewer each showed, with a scratch copy of the documents check that lacks the final flush, that the test now fails whatever the machine's environment says, where the test before passed on a machine that sets the variable. The guard `check-scripts` asks a second party's word at the landing: QA's sentence is asked for with the batch. Merged as one commit.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit dfee64b1 (the one test file is the blob accepted at 54a31741); its tests run on the merged state
+- 2026-12-31, orchestrator: Merged as ONE commit dfee64b15066c4e84465a443766ab84a9d37d077 (Dec 31, 02:13 UTC): tests/tools_check.py is the blob the reviewer accepted at 54a31741. Tests on the merged state, run by the orchestrator in the main checkout, which holds a build (02:13:51 to 02:14:56 UTC): `python3 tests/tools_check.py DocumentsSince`: Ran 13 tests in 1.066s, OK; `python3 tests/tools_check.py`: Ran 184 tests in 63.247s, OK (skipped=3), exit 0. Documents check 0 missing, evidence check 0 changed or missing.
+- 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the file is the blob accepted at 54a31741; QA follows in the next batch
