@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (410)
+## Complete (411)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -168,6 +168,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-182](archive/TLS-182-after-a-withdrawal-the-queue-takes-new-j.md) | tools | engineering | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | low | 1 | small |  | coder-69 | code-reviewer |
 | [TLS-201](archive/TLS-201-the-page-of-the-queue-shows-each-kind-s.md) | tools | engineering | The page of the queue shows each kind's `commit` and `reads` | low | 1 | small |  | coder-128 | code-reviewer |
 | [TLS-202](archive/TLS-202-the-animation-sheet-s-before-four-inputs.md) | tools | engineering | The animation sheet's "before": four inputs that end badly or mislead | low | 1 | small |  | coder-140 | code-reviewer |
+| [TLS-211](archive/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-215](archive/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 | code-reviewer |
 | [TLS-219](archive/TLS-219-the-old-brief-of-the-simulator-s-first-c.md) | tools | engineering | The old brief of the simulator's first cloud pass no longer asks a machine for a message | low | 1 | small | **yes** 2026-12-30 | coder-213 | code-reviewer |
 | [TLS-224](archive/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |

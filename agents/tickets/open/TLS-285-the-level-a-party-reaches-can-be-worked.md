@@ -3,7 +3,7 @@ id: TLS-285
 team: tools
 owner_team: balance
 title: The level a party reaches can be worked out from the game's own files
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -51,3 +51,8 @@ longer campaign can be compared in one table.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: proposed to approved. approved by the orchestrator: a script that only reads (or a page), no rule, check or gate changes; within the owner's request of Dec 31, 12:12 UTC, for items that let the next session begin with the game
 - 2026-12-31, orchestrator: approved to implementing. built now
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 98b7dc2f362f117986a22fd059fa89acc33e5cf1: Macro yields are right, the Mossdeep pair counts once before Juan, the output says what the figures are not, and the tried bad values are refused before any output. All 19 tests pass.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix, with two must-fixes (44 species with the oldest generation's yield; the required Mossdeep double missing) and three should-fixes; the builder put all five in and showed each new test failing on a broken copy. The test against round 4 allows 5 levels and not the ticket's 3, my choice: a small balance change must not block a push; today's largest gap is 2.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

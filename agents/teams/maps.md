@@ -14,7 +14,11 @@ towns, caves, Gyms, interiors, and the places of the villains, the trials and th
      recorded, so a low one, or 0, does not say that nobody went there. Without `--round` the column is empty,
      without `--out` the table is printed;
    - `python3 agents/orchestrator/map_table.py --draw MossdeepCity --out FILE.png --with-events`: the map as a
-     picture, its warps, signs, people and item balls marked; `--scale 4` makes it a quarter as wide.
+     picture, its warps, signs, people and item balls marked; `--scale 4` makes it a quarter as wide;
+   - `python3 agents/orchestrator/map_sketch.py --plan PLAN --out FILE.png`: a map that does not exist yet, drawn
+     with the game's own tiles from a plan written as text; `--tiles General Petalburg --out FILE.png` shows two
+     tilesets with their numbers, and `--help` holds the plan's form and an example. A sketch for the owner is made
+     with it, so that what they see can be built.
 2. [`docs/STORY.md`](../../docs/STORY.md): what the story uses each place for, in play order.
 3. Places as players saw them: `uv run agents/players/album.py --new` puts what the runs saw on sheets. It reads
    the pictures of the runs in `agents/runs/`, which only the machine that played them holds (`agents/saved_runs/`

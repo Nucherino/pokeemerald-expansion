@@ -3,7 +3,7 @@ id: TLS-211
 team: tools
 owner_team: engineering
 title: A part's record committed as executable is skipped by collect without a line
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -41,6 +41,7 @@ do not change.
 - Every other test of the file passes unchanged.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -57,3 +58,6 @@ do not change.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Left as it is: when a part's record has another mode, the same part's job record is still left out without a line (older than this change). The sentence in docs/WORKFLOWS.md was put in at the merge.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit cccb93b162dd7774a6c7f780faa42dc48820ff2e: Ready at cccb93b1: both points hold; the new test fails on the parent script; 16 and 889 tests pass; all-100644 branches give identical output, files and exit codes. gate_parts.py is under no guard; only test-folders needs a word.
+- 2026-12-31, orchestrator: The line above: QA's own words. Two notes stay open, neither a fault of this change: a part record of another mode leaves its job's own record out without a line of its own (older behaviour); a job record of another mode is named whatever job it belongs to.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

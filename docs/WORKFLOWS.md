@@ -1257,6 +1257,12 @@ size, tilesets, music, connections, doors, people, items and wild lists, and wit
 round's games a tool call ended there (a floor: a map only walked through is not recorded). `--draw MAP --out
 FILE.png [--with-events] [--scale N]` draws one map. It only reads, and refuses an `--out` under `app/`.
 
+**A sketched map.** `python3 agents/orchestrator/map_sketch.py --tiles General Petalburg --out FILE.png` shows the
+metatiles of two tilesets with their numbers; `... --plan PLAN --out FILE.png [--layout DIR]` draws a map from a plan
+written as text (tilesets, size, a legend that can copy a piece of a map that exists, the rows) and, with `--layout`,
+writes the two files a layout is made of. The plan's form and a worked example are in `--help`. A plan holds no doors,
+people or signs.
+
 **The level curve.** `python3 agents/orchestrator/level_curve.py [--plan FILE] [--need LEVEL]` prints the level at each
 boss for a team of six and for a roster that takes turns, from today's trainers and the game's own experience formula;
 `--plan` adds the trainers of stretches that do not exist yet, `--need` says how many more trainers it takes before the

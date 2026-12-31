@@ -88,6 +88,16 @@ python3 agents/orchestrator/locks.py run --job ID --kind KIND [--wait MINUTES] -
 
 Options: `--checkout`, `--job`, `--kind`, `--wait`.
 
+## `agents/orchestrator/map_sketch.py`
+
+```text
+Sketches a map that does not exist yet with the game's own tiles:
+    python3 agents/orchestrator/map_sketch.py --tiles PRIMARY SECONDARY --out FILE.png
+    python3 agents/orchestrator/map_sketch.py --plan PLAN [--out FILE.png] [--layout DIR]
+```
+
+Options: `--tiles`, `--plan`, `--out`, `--layout`.
+
 ## `agents/orchestrator/map_table.py`
 
 ```text
