@@ -1,0 +1,22 @@
+# Direction C, new fights only (balance seat). Fights of today that C raises are NOT entered again here (the
+# writer's with-raised file counts them twice): model.py beside this file raises and moves today's copies.
+# Added: the S.S. Tidal trainers, which today's model does not count at all.
+# name, after Badge, trainers, Pokemon each, level, share that is required
+Dry Post, 4, 10, 3, 32, 0.5
+Dry Post Tabitha, 4, 1, 5, 35, 1.0
+Wreck, 5, 6, 3, 41, 0.5
+Wreck Matt, 5, 1, 5, 44, 1.0
+Mt Pyre and Aqua Hideout, 6, 10, 3, 48, 0.6
+Archie at Mt Pyre, 6, 1, 6, 50, 1.0
+Clash Tabitha and second, 7, 2, 6, 58, 1.0
+Marked Hoenn crews, 7, 12, 3, 60, 0.5
+Watch posts, 7, 35, 3, 65, 0.4
+Trench, 7, 22, 3, 73, 0.5
+Trench Matt, 7, 1, 6, 76, 1.0
+Furnace, 7, 22, 3, 73, 0.5
+Furnace Tabitha, 7, 1, 6, 76, 1.0
+SS Tidal, 7, 9, 3, 80, 0.3
+Navel Rock, 7, 16, 3, 81, 0.5
+Navel mentor, 7, 1, 6, 83, 1.0
+Outer islands optional, 7, 30, 3, 83, 0.0
+Deep seal, 7, 8, 4, 86, 0.75

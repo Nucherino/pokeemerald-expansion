@@ -1,0 +1,11 @@
+# Direction A, new fights only (balance seat). Tool form: level_curve.py --plan THIS
+# Added to the writer's plan-a.txt: the two named fights its paper has and its plan lacks (Tabitha 39, Matt 46),
+# team size 6 for Tabitha and Matt is an assumption. Re-levelling of today's trainers is NOT in this file
+# (the tool cannot do it); model.py beside it does that.
+# name, after Badge, trainers, Pokemon each, level, share that is required
+Tower in the sand, 4, 10, 3, 37, 0.5
+Tabitha on the tower, 4, 1, 6, 39, 1.0
+The salvage, 5, 7, 3, 44, 0.5
+Matt on the wreck, 5, 1, 6, 46, 1.0
+Long way round, 8, 46, 4, 89, 0
+Steven, 8, 1, 6, 94, 0
