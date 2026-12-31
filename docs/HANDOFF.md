@@ -8,7 +8,7 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
-- 21:50 UTC. **The ninth landing is done.** `dev` holds BUG-020, BUG-021, TXT-034 and TXT-035 (`c68e2470`) and the jobs' records
+- 21:27 UTC. **The ninth landing is done.** `dev` holds BUG-020, BUG-021, TXT-034 and TXT-035 (`c68e2470`) and the jobs' records
   with the queue's events (`d09b3cd7`). Story check: five parts on five check machines, all passed; 13 other checks passed here; QA
   ready, no must-fix. The four tickets are closed, the machines' sessions are ended (their rows:
   `agents/results/rounds/landing-dec31-9/caretakers.json`), the worktrees are removed. The session branch holds `dev` and, beyond it,
