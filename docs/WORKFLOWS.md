@@ -9,8 +9,8 @@ Run everything from the repository's root. Machines differ: the cloud container 
   (`agents/mcp/cloud_setup.sh` is a copy of it). No screen is needed: the emulator server starts a hidden display.
 - If the ROM or `agents/mcp/mgba/` is missing: `make -j4`, then `bash agents/mcp/setup.sh`.
 - The push hook, once per clone (its worktrees share the setting): `git config core.hooksPath .githooks` ("Which
-  checks for which change"). `agents/mcp/cloud_setup.sh` runs it since TLS-116; the cloud environment's stored
-  script gets the line only when the owner approves that change there, and until then the two differ by it.
+  checks for which change"). `agents/mcp/cloud_setup.sh` runs it since TLS-116, and since the owner's yes of Dec 30
+  the cloud environment's stored script runs it too: a new cloud machine comes up with the hook.
 - A new machine has no players' games: `uv run agents/players/backup.py restore`.
 - The base project's install guide: `docs/expansion/INSTALL.md`.
 
@@ -131,13 +131,18 @@ may differ. For any other, once `dev` holds the candidate's version, the check t
 prints `changed: PATH (in the working tree and in the last commit)`. After the push, the evidence check is red in
 every worktree that is behind `dev`, until it takes `dev` in: the records that `dev` has gained are missing there.
 
-Before it ends or archives a check machine's session, at whatever point of this order, the orchestrator adds the
-session's row to the round's `caretakers.json` ("A round's evidence"). A check's round has no `round.json`, and
-without one `aggregate.py` does not read the row.
+Before it ends or archives a check machine's session, at whatever point of this order, the orchestrator reads the
+session's usage ("A round's evidence"). It writes the session's row into the round's `caretakers.json` only when
+the round's folder is where it stays: after step 7's `collect` has written it, or, for a candidate that is given
+up, after the `mv` in step 2 of the steps for a given-up candidate, below (where no folder was written, into one
+made then). A folder of that name made in the `dev` checkout before the `mv`, with the file in it, makes the `mv`
+fail ("Directory not empty"). A check's round has no `round.json`, and without one `aggregate.py` does not read
+the row: the row is kept for the cost record only.
 
-The first run on real machines is one machine, then the others (the owner's yes of Dec 30: "one, then five"). No
-script holds this; it is the orchestrator's duty. Step 2's `scheduler.py plan` prints a START line for every slot:
-only the one for slot 1 is followed. When machine 1's branch holds its record, do step 6's fetch and `collect` with
+The first run on real machines, on Dec 30, was one machine, then the others: the owner's yes for it, "one, then
+five", was an order for that first run. No script holds such an order; it is the orchestrator's duty. A run that
+follows it goes so. Step 2's `scheduler.py plan` prints a START line for every slot: only the one for slot 1 is
+followed. When machine 1's branch holds its record, do step 6's fetch and `collect` with
 `origin/claude/check-slot-1` alone: it must say `story.part-1-of-N.json (passed): copied`. It says so only when the
 part passed on the ROM that the build's record here names. It ends with 1, because the other parts are missing. Only
 then the other START lines are followed, for the same merge commit. If machine 1 did not pass, no other machine is
@@ -153,10 +158,11 @@ line. So with step 7's events each of them gets `python3 agents/orchestrator/sch
 never started. The job is then stopped and its slot is free.
 
 The orchestrator learns that a part has ended from the machine's branch, not from a message: a machine's message
-does not arrive (sending it waits in the machine's own session for a permission, and the session then shows as
-waiting for a person), and `CHECKER.md` has it send none. `git ls-remote origin "refs/heads/claude/check-slot-*"`
-lists the branches and the commit each is at. A branch is used again, so that it is there says nothing: after step
-6's fetch, `git ls-tree --name-only origin/claude/check-slot-SLOT
+waits in the machine's own session for a permission that only the owner can give (the session then shows as waiting
+for a person) and arrives only when the owner has given it (on Dec 30 five check machines' reports arrived seven
+hours late, approved by the owner by hand), and `CHECKER.md` has it send none. `git ls-remote origin
+"refs/heads/claude/check-slot-*"` lists the branches and the commit each is at. A branch is used again, so that it
+is there says nothing: after step 6's fetch, `git ls-tree --name-only origin/claude/check-slot-SLOT
 agents/results/checks/COMMIT/story.part-K-of-N.json` must print that file, the part's record, and step 6's `collect`
 then says whether it counts.
 
@@ -225,13 +231,18 @@ lost slot or a lock-timeout stops the part too; when it left no record, run it o
 the same `pre_push.py --part` command. To have it run on a check machine after all takes a new plan with new
 jobs, a new merge commit and every check again.
 
-On Dec 30 this order was followed on real machines once, at the second landing: the story check in five parts on
-five check machines, machine 1 first and then the other four, one job each; all five parts passed
-(`agents/results/audit-dec30/ledger.md`, section 10, 11:31 to 12:52; times and costs: `baseline/tests.md` beside it,
-section 1a; the jobs' records: `agents/results/rounds/landing-dec30-2/`). Not tried on a real machine: a second job
-in a kept session, a part that fails or is lost, a machine that stops early, a candidate that is given up, and what
-has changed since in these scripts and in `CHECKER.md`. For the scripts, and for what the orchestrator runs in
-these cases, the only tests are with made-up repositories; the brief's changed sentences have not been tried.
+On Dec 30 the seven steps above were followed on real machines twice, at the second landing and at the fourth, each
+time with the story check in five parts. At the second they ran on five check machines, machine 1 first and then
+the other four, one job each, and all five passed. At the fourth, parts 1, 3, 4 and 5 ran on four new check
+machines and passed; machine 2 waited for a person (above) and published nothing, so part 2 ran on the
+orchestrator's machine and passed there, and its job was recorded `slot-lost`
+(`agents/results/audit-dec30/ledger.md`, section 10, 11:31 to 12:52 and 21:03 to 22:32; times and costs:
+`baseline/tests.md` beside it, section 1a; the jobs' records: `agents/results/rounds/landing-dec30-2/` and
+`agents/results/rounds/landing-dec30-4/`, which has none of part 2). Not tried on a real machine: a second job in a
+kept session, a part that fails, a machine that stops at a step and says so, a part counted as lost because its
+session is gone or after the 150 minutes, a candidate that is given up, and what has changed since in these scripts
+and in `CHECKER.md`. For the scripts, and for what the orchestrator runs in these cases, the only tests are with
+made-up repositories; the brief's changed sentences have not been tried.
 
 Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`):
 - the push must be a fast-forward, and every needed check must have a passing record in the pushed commit;
@@ -301,7 +312,10 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   in the folder, not committed, so no file left there stays newer than a later run. A check whose newest
   committed record is a pass the gate would count (or, with no whole record, a full set of part records) is not
   run: one line says so with the record's time. After a skip or a failure it runs, and the new record is the one
-  that counts (if it fails, a skip has to be given again);
+  that counts (if it fails, a skip has to be given again). The script looks at `HEAD` for this, not at `dev`: where
+  `dev` holds a record for this commit that the branch lacks, do not run that check again but merge `dev` first,
+  since a run there writes a file of the same name with other content. A record file that differs from the one
+  `origin/dev` holds under its name is not committed but reported to the orchestrator;
 - so the run of every check before `master` (`--base origin/master`) runs only what has no passing record the
   gate would count for the last commit: read its `not run` lines, with their times, beside the results of what
   did run, then commit the new files. A second party's word for `master` that names another list of paths than
@@ -327,7 +341,7 @@ the checkout that pushes, so a changed script can stop asking for the guards too
 
 | Changed | Run |
 |---|---|
-| anything in `app/` that the game runs, or the root `Makefile` | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) and `uv run tests/play/story_check.py -j 4` |
+| anything in `app/` but its documents (`.md`; a rule that does not leave documents out still applies, as the double-KO check's to one under `app/src/monotype/`), or the root `Makefile` | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) and `uv run tests/play/story_check.py -j 4` |
 | dialogue, scenes, map scripts | also update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
 | a screen | also a picture of it: `uv run tests/play/screens.py OUT --run RUN` (`RUN`: a game in `agents/saved_runs/`, such as `water-average-0-r4e`), and look at it |
 | the Pokémon's colours, or a Pokémon's picture or palette | also `python3 app/dev_scripts/monotype_rich_palettes.py --check` (after `make`), and look at the sprites |
@@ -335,21 +349,21 @@ the checkout that pushes, so a changed script can stop asking for the guards too
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | anything in `agents/mcp/` but its documents (the server, its script inside the emulator, the players' tools, the setup scripts) | `make -j4` and `python3 tests/tools_check.py`, then `uv run tests/play/smoke.py`, `check_server.py`, `check_play.py`, `check_harness.py`, `check_double_ko.py` and `story_check.py -j 4`; for `play/common.py` and `play/__init__.py` also `python3 agents/sim/check_sets.py` |
-| anything in `agents/players/` or `agents/teams/` (the check tests `fleet.sh`, `bosses.py`, `moves.py`, `grind.py` and `worktree.sh`), `agents/sim/check_sets.py`, `screens.py`, `lag_survey.py`, `anim_sheet.py`, the story check (its `--bosses`), `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` itself, and what the check loads or reads by path: `agents/config/resources.yaml`, `agents/orchestrator/authorized_jobs.json`, `aggregate.py`, `conf.py`, `draw.py`, `job_auth.py`, `app/data/maps/Route101/scripts.inc`, `app/include/constants/pokemon.h`, `species.h`, `app/src/monotype/trials.c` | `python3 tests/tools_check.py` |
+| anything in `agents/players/` or `agents/teams/` (the check tests `fleet.sh`, `bosses.py`, `moves.py`, `grind.py` and `worktree.sh`, and that no tracked Python file outside `app/` imports `agents/sim/sim.py` or loads it by its path), `agents/sim/check_sets.py`, `screens.py`, `lag_survey.py`, `anim_sheet.py`, the story check (its `--bosses`), `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` itself, and what the check loads or reads by path: `agents/config/resources.yaml`, `agents/orchestrator/authorized_jobs.json`, `aggregate.py`, `conf.py`, `draw.py`, `job_auth.py`, `app/data/maps/Route101/scripts.inc`, `app/include/constants/pokemon.h`, `species.h`, `app/src/monotype/trials.c` | `python3 tests/tools_check.py` |
 | `tests/play/story_check.py` | the story check, `uv run tests/play/check_double_ko.py` and `uv run tests/play/check_harness.py` (both import it), and `python3 tests/tools_check.py` |
 | `agents/players/playthrough.py` or `backup.py` | also `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` (they import them) |
 | `agents/players/bosses.py` or `interview.py` | also `uv run tests/play/check_play.py` (it imports them) |
 | `app/dev_scripts/monotype_boss_text.py` | also `uv run tests/play/check_harness.py` and `uv run tests/play/check_double_ko.py` (the story check imports it, and they import the story check) |
 | anything in `agents/players/`, `agents/saved_runs/` or `agents/results/rounds/`, `agents/results/playthrough_runs.csv`, `app/Makefile`, anything in `.github/` | also `python3 agents/orchestrator/check_config.py` and `python3 -m unittest discover -s agents/orchestrator/tests` (they read them) |
 | anything in `docs/ops/reference/`, `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py`, `agents/teams/worktree.sh`, `agents/results/audit-dec30/risks.md`, `app/src/monotype/trials.c`, `app/data/maps/Route101/scripts.inc` | also `python3 -m unittest discover -s agents/orchestrator/tests` (its tests read them) |
-| a file in `.claude/` (the role files, the settings), a file in `agents/config/`, a model or effort in `agents/players/batch.sh`, `playthrough.py` or `interview.py`, the role table in `agents/teams/README.md`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those; role files, launchers and the teams guide's two tables say what `agents/config/models.yaml` says; no script or document names the retired proposed table; and neither of the two project settings files, nor the head of a command or skill file under `.claude/`, nor a script it reads (the next row says where) outside the three launchers, sets a model or an effort; the project's settings let no command run without a question, git tracks no second settings file under a `.claude/` folder and no link in or in place of one, no role file's header names a permission mode or `hooks`, no command's or skill's head names `allowed-tools`, no head of a role, command or skill file holds a `!!binary` text, YAML's reader, where the PyYAML package is installed, can read each of those heads, and no role file in `.claude/agents/` writes a compared key (`name`, `model`, `effort`, `maxTurns`, `disallowedTools`, `tools`) other than on a line that starts with it; and no tracked Python file or package outside `app/` is named like a module of Python's standard library, which a script run from beside it could load in the module's place; and every role file in `.claude/agents/`, below its head, and `agents/teams/README.md` hold, word for word and as a paragraph of its own, the one on commands that work through a folder (`FOLDER_RULE` in the script)) and `python3 -m unittest discover -s agents/orchestrator/tests` |
+| a file in `.claude/` (the role files, the settings), a file in `agents/config/`, a model or effort in `agents/players/batch.sh`, `playthrough.py` or `interview.py`, the role table in `agents/teams/README.md`, or a script in `agents/orchestrator/` | `python3 agents/orchestrator/check_config.py` (every role file withholds the tools that start cloud sessions and scheduled tasks: only the orchestrator starts those; role files, launchers and the teams guide's two tables say what `agents/config/models.yaml` says; no script or document names the retired proposed table; and neither of the two project settings files, nor the head of a command or skill file under `.claude/`, nor a script it reads (the next row says where) outside the three launchers, sets a model or an effort; the project's settings let no command run without a question, git tracks no second settings file under a `.claude/` folder and no link in or in place of one, no role file's header names a permission mode or `hooks`, no command's or skill's head names `allowed-tools`, no head of a role, command or skill file holds a `!!binary` text, YAML's reader, where the PyYAML package is installed, can read each of those heads that a second `---` line closes (one without that line is not given to it), and no role file in `.claude/agents/` writes a compared key (`name`, `model`, `effort`, `maxTurns`, `disallowedTools`, `tools`) other than on a line that starts with it; and no tracked Python file or package outside `app/` is named like a module of Python's standard library, which a script run from beside it could load in the module's place; and every role file in `.claude/agents/`, below its head, and `agents/teams/README.md` hold, word for word and as a paragraph of its own, the one on commands that work through a folder (`FOLDER_RULE` in the script)) and `python3 -m unittest discover -s agents/orchestrator/tests` |
 | anything but a document in `app/dev_scripts/`, `agents/mcp/`, `agents/sim/`, `agents/teams/`, `docs/`, `showcase/` or `tests/unit/`; a script under `agents/results/`; the root `Makefile`; `app/*.mk`; `tests/docs_check.py`, `evidence_check.py`, `tools_check.py`; the scripts of `tests/play/` that the routing file names; a file in a `.claude/` folder further down the tree, the folder's name written in any case (`.Claude/`, `.CLAUDE/`); a document in such a folder at the root written with capitals (any other file there gets every check); a file under `agents/results/` whose name holds no dot | also `python3 agents/orchestrator/check_config.py` (it reads them: a script for a model or an effort, but none in `tests/`, in the orchestrator's tests or in `app/` outside `app/dev_scripts/`, and not `check_config.py` itself; these folders for a retired name; every `.claude/` folder, written in any case; a file without an ending may be a script; the names of the tracked Python files outside `app/`) |
 | a script (`.py`, `.sh`) under `agents/mcp/`, `agents/sim/`, `agents/results/` or `agents/teams/`, a `.py` in `tests/unit/`, the scripts of `tests/play/` that the routing file names, `app/dev_scripts/monotype_boss_text.py` or `monotype_rich_palettes.py`, `agents/sim/calibration/matchups_measured.csv` or `targets.json`, `app/*.mk`, `.gitignore` | also `python3 -m unittest discover -s agents/orchestrator/tests` (its tests read them) |
 | a document the settings check searches for a retired name: a `.md` in the root or directly in `app/`, or anywhere in `app/dev_scripts/`, `agents/`, `docs/`, `showcase/` or `tests/`, but not in `agents/runs/`, `saved_runs/`, `results/` or `tickets/` | also `python3 agents/orchestrator/check_config.py` |
 | a `.md` directly in `agents/tickets/open/` or `agents/tickets/archive/` (a ticket's file or not), `agents/tickets/BOARD.md` or `agents/tickets/CLOSED.md` | `python3 agents/tickets/ticket.py check`, one of the checks every change gets, and nothing more for them (it faults a file in those two folders that is no ticket, and holds the board and the closed list to what `board` would write). Any other file in `agents/tickets/` also asks for `check_config.py` and the orchestrator's tests |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | the tuning scripts from before the 27 bands ("Balance") and `agents/sim/owner_yes.py` | `python3 -m unittest discover -s agents/sim/tests` |
-| anything in `agents/`, `app/src/monotype/sim.c` or `app/include/monotype_sim.h`; and before `dev` goes to `master` | `python3 tests/evidence_check.py` (stored games and results, the calibration method, the simulator's hashed files and closed tickets are as at the audit's commit and as `origin/dev`, as this machine last fetched it, holds them, but for new rows in `rounds.md` and in the two tables of games and for the documents of the audit of Dec 30; the audit of Dec 29 is as it was written; the first line names the commits used, and a branch behind the fetched `origin/dev` takes it in first; a change that is meant goes into its `ALLOWED` table, with its date and reason; "not run", exit code 3, is not a pass: the audit's commit is not in the clone, something stands where `origin/dev` should be that cannot be read as a commit, or a tree needed to list that commit's watched files, or a file the check has to compare, cannot be read) |
+| anything in `agents/`, `app/src/monotype/sim.c` or `app/include/monotype_sim.h`; and before `dev` goes to `master` | `python3 tests/evidence_check.py` (stored games and results, the calibration method, the simulator's hashed files and closed tickets are as at the audit's commit and as `origin/dev`, as this machine last fetched it, holds them, but for new rows in `rounds.md` and in the two tables of games, for the documents of the audit of Dec 30 and for `agents/sim/calibration/MACHINE.md`, the brief of the simulator's first cloud pass; the audit of Dec 29 is as it was written; the first line names the commits used, and a branch behind the fetched `origin/dev` takes it in first; a change that is meant goes into its `ALLOWED` table, with its date and reason; "not run", exit code 3, is not a pass: the audit's commit is not in the clone, something stands where `origin/dev` should be that cannot be read as a commit, or a tree needed to list that commit's watched files, or a file the check has to compare, cannot be read) |
 | documents, anything moved or renamed, or a script's options or a `make` target | `python3 tests/docs_check.py` (every path a document names must exist, and its commands' options and `make` targets), and the commands they name |
 | the committed calibration reports or the fights they are made from (`agents/results/calibration_*`, `agents/results/sim_*`), or anything in `agents/sim/` | `python3 agents/sim/calibration/check.py` (the reports still say what their fights say; about a minute) |
 
@@ -478,43 +492,46 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
   under 90% CPU.
 - Win rates at a level against the ace, by advice: `uv run agents/sim/sim.py -j 4 --mode controlled --types FIRE -n 250
   --delta 0 -1 -2 -3 -4 --advice full partial none --out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_ctl_FIRE.csv`
-  (every boss but the rematches; `--bosses` for some). It goes on where it stopped with the same line, and a higher `-n` adds
-  fights. The JSON beside the CSV holds the settings: `--config FILE.json --out OTHER.csv` fights the same run again. What
-  the steps and columns mean: `agents/sim/README.md`, "The controlled mode".
-- What if the boss or the catches were another: the same line with `--profile NAME` (`agents/sim/calibration/profiles/`: `ls` lists them)
-  or `--lever boss_size=-1 tms=1`, and an `--out` of its own. Fight the base, `--profile baseline`, on the same
-  build and emulator first: a lever is never read against fights of another ROM. The switches and the five lever
-  families they belong to (levels are measured, not a lever): `agents/sim/README.md`, "The switches".
+  (every boss but the rematches; `--bosses` for some). It goes on where it stopped with the same line, and a higher
+  `-n` adds fights. The JSON beside the CSV holds the settings: `--config FILE.json --out OTHER.csv` fights the
+  same run again. What the steps and columns mean: `agents/sim/README.md`, "The controlled mode".
+- What if the boss or the catches were another: the same line with `--profile NAME`
+  (`agents/sim/calibration/profiles/`: `ls` lists them) or `--lever boss_size=-1 tms=1`, and an `--out` of its own.
+  Fight the base, `--profile baseline`, on the same build and emulator first: a lever is never read against fights
+  of another ROM. The switches and the five lever families they belong to (levels are measured, not a lever):
+  `agents/sim/README.md`, "The switches".
 - Rows go to `agents/results/sim.csv`, the weak, average and strong table to `agents/results/summary.csv`. Delete
   `sim.csv` after a rebuild that changes teams, moves or stats.
-- The mentor's advice (the Gyms' first fights; who is on the team: `agents/sim/README.md`): `--advice on` (default),
-  `off`, `played` (as real players took it: the reading to set beside real win rates), `both` or `all`; `--after-loss` adds the Gym TM. The `advice` column says which; `-` is a boss it doesn't touch.
+- The mentor's advice (the Gyms' first fights; who is on the team: `agents/sim/README.md`): `--advice on`
+  (default), `off`, `played` (as real players took it: the reading to set beside real win rates), `both` or `all`;
+  `--after-loss` adds the Gym TM. The `advice` column says which; `-` is a boss it doesn't touch.
 - The simulator's teams are shaped like real ones: `python3 agents/sim/real_teams.py TAG` measures a round's games
-  (`real_teams_TAG.csv` and `.md`; it needs `bosses.py`'s branches with their history), and `sim.py --shapes FILE` uses them
-  (by default the last round's, `SHAPES` in `sim.py`: change it after a round). `sim.py --replay -n 1` refights the real
-  games with their own teams; `python3 agents/sim/fit.py TAG CSV… --before OLD… --replay REPLAY` sets the simulator beside the real first
-  tries (`sim_fit_TAG.md`).
+  (`real_teams_TAG.csv` and `.md`; it needs `bosses.py`'s branches with their history), and `sim.py --shapes FILE`
+  uses them (by default the last round's, `SHAPES` in `sim.py`: change it after a round). `sim.py --replay -n 1`
+  refights the real games with their own teams; `python3 agents/sim/fit.py TAG CSV… --before OLD… --replay REPLAY`
+  sets the simulator beside the real first tries (`sim_fit_TAG.md`).
 - Levels from play: `python3 agents/players/bosses.py TAG`, then `python3 agents/sim/levels_from_games.py TAG`
-  writes `levels_TAG.csv` beside `bosses_TAG.csv` (per boss and type the median team level at the first try; under two
-  games of a type, the boss's median over all types). `sim.py --levels FILE` fights at those levels, `--offsets` around them, and
-  names the bosses and types the file lacks, which keep the built-in level (`sLeagueLevels` in `sim.c`, else the ace's).
-  Without `--levels` the levels are the medians of the games in `--shapes`.
+  writes `levels_TAG.csv` beside `bosses_TAG.csv` (per boss and type the median team level at the first try; under
+  two games of a type, the boss's median over all types). `sim.py --levels FILE` fights at those levels,
+  `--offsets` around them, and names the bosses and types the file lacks, which keep the built-in level
+  (`sLeagueLevels` in `sim.c`, else the ace's). Without `--levels` the levels are the medians of the games in
+  `--shapes`.
 - One type on each machine of a fleet (the cloud setup script, then `make -j4`):
   `uv run agents/sim/sim.py -j 4 --types FIRE --levels LEVELS.csv --advice both --out agents/results/sim_FIRE.csv --summary agents/results/summary_FIRE.csv`
   A run that stopped goes on with the same line. Nothing needs joining: `bands.py` takes all the CSVs
-  (`python3 agents/sim/bands.py agents/results/sim_*.csv`); for one file, `awk 'FNR>1||NR==1' agents/results/sim_*.csv`.
-  Every boss but the rematches is about 10,400 battles a type with `both`; the bands alone read from
-  `-n 60 --rerun 0 --weak 0`, about 2,400.
+  (`python3 agents/sim/bands.py agents/results/sim_*.csv`); for one file,
+  `awk 'FNR>1||NR==1' agents/results/sim_*.csv`. Every boss but the rematches is about 10,400 battles a type with
+  `both`; the bands alone read from `-n 60 --rerun 0 --weak 0`, about 2,400.
 - Against the owner's bands (what each script says: `agents/sim/README.md`, "`calibration/`"):
   `uv run agents/sim/calibration/report.py agents/results/sim_ctl_*.csv.gz --out agents/results/calibration_ctl`
   (the measured run; `sim_r5t_*.csv` and `calibration_r5t` for the owner's tables), then
   `python3 agents/sim/calibration/plan.py CSV… --machines 18` for what still needs fights,
   `python3 agents/sim/calibration/compare.py BEFORE AFTER` after a change, and
   `python3 agents/sim/calibration/real_levels.py` for how often real players meet each cell.
-- What-if runs (the simulator's switches): `python3 agents/sim/calibration/plan.py --lever catch=1 --first N` writes their
-  lines (the first pass's N and seed: the fights then pair up with its own), then
-  `uv run agents/sim/calibration/levers.py BASE… --variant CSV… --out DIR` for what each moves, and
-  `python3 agents/sim/calibration/pacing.py CSV… --out DIR` for where real players stand beside it. A DIR in
+- What-if runs (the simulator's switches): `python3 agents/sim/calibration/plan.py --lever catch=1 --first N`
+  writes their lines (the first pass's N and seed: the fights then pair up with its own), then `uv run
+  agents/sim/calibration/levers.py BASE… --variant CSV… --out DIR` for what each moves, and `python3
+  agents/sim/calibration/pacing.py CSV… --out DIR` for where real players stand beside it. A DIR in
   `agents/results/` whose name begins `calibration_` is checked by `check.py`, while its input files are there.
 - Planned fights go to the queue through `sim_jobs.py`: `python3 agents/sim/calibration/plan.py … | python3
   agents/orchestrator/sim_jobs.py - --round ROUND --commit SHA --rate N`, then `python3
@@ -535,16 +552,16 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
   the queue holds the jobs. The script fills in no day of its own. It writes no plan file for one or two of the
   three, for a yes the queue would not take or for one whose last day is over ("Jobs and locks": a yes, and what
   else holds a job).
-- `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py FIRE` shows the
-  teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't learn (the Leaders,
-  the Elite Four and the Champion, or the trainers you name) and ends with 1 when it lists one.
-- The tuning scripts from before the 27 bands change bosses. The method in use is `agents/sim/calibration/` (above).
-  They write only with a switch, after the owner's yes; without it they write nothing (`agents/sim/README.md`,
-  "The scripts").
+- `python3 agents/sim/bands.py CSV…` reads results against the bands from before; `uv run agents/sim/boss_teams.py
+  FIRE` shows the teams the game really builds; `python3 agents/sim/check_sets.py` lists boss moves a Pokémon can't
+  learn (the Leaders, the Elite Four and the Champion, or the trainers you name) and ends with 1 when it lists one.
+- The tuning scripts from before the 27 bands change bosses. The method in use is `agents/sim/calibration/`
+  (above). They write only with a switch, after the owner's yes; without it they write nothing
+  (`agents/sim/README.md`, "The scripts").
 - A tuning round: `python3 agents/sim/gym_round.py ROUND.py --owner-yes` applies teams and swap pairs;
   `python3 agents/sim/gym_level.py CSV… --owner-yes` moves each Gym's team a level or two toward its target;
-  `python3 agents/sim/rival_shift.py CSV… --owner-yes` rewrites the rival's, Wally's and the League's level shifts (once
-  per simulation: a second run adds the same change again).
+  `python3 agents/sim/rival_shift.py CSV… --owner-yes` rewrites the rival's, Wally's and the League's level shifts
+  (once per simulation: a second run adds the same change again).
 - Unattended: `OWNER_YES=1 sh agents/sim/tune_loop.sh 3 t` (simulate, shift, rebuild, three rounds);
   `OWNER_YES=1 sh agents/sim/overnight.sh` (every boss at level, about 31,000 battles, then four rounds).
 
@@ -552,17 +569,17 @@ With `--before`, a move named twice is played once. `DIR` cannot be empty or in 
 
 Players cost tokens: **never start one without the owner's word.**
 
-- `uv run agents/players/playthrough.py FIRE --model haiku --effort high --starters 0 --tag NAME` starts the
-  type's games and resumes them after a crash. A start typed by hand names the model and the starters, with
-  `--model` and `--starters`, or for `batch.sh` with `MODEL` and `STARTERS` in its environment. A start that lacks
-  one of the two ends with exit code 2 and one line, and starts nothing. `--levels average` plays one kind of
-  player instead of three, and `--until 1 --turns 150 --sessions 2` makes a trial. `--report` is for the table and
-  the collected reports in `agents/results/agent_reports.md`, and needs neither of the two. `--draw FILE` gives
-  each game the temper and way of travel a draw names for it: "Who plays what in a fleet", under "A round's
-  evidence".
+- `uv run agents/players/playthrough.py FIRE --model haiku --effort high --starters 0 --tag NAME` starts the type's
+  three games with that starter, one for each kind of player (`--starters 0 1 2`: all nine), and resumes them after
+  a crash. A start typed by hand names the model and the starters, with `--model` and `--starters`, or for
+  `batch.sh` with `MODEL` and `STARTERS` in its environment. A start that lacks one of the two ends with exit code
+  2 and one line, and starts nothing. `--levels average` plays one kind of player instead of three, and `--until 1
+  --turns 150 --sessions 2` makes a trial. `--report` is for the table and the collected reports in
+  `agents/results/agent_reports.md`, and needs neither of the two. `--draw FILE` gives each game the temper and way
+  of travel a draw names for it: "Who plays what in a fleet", under "A round's evidence".
 - A player is shown a picture of every new place, boss, catch and menu, gets the quest log's line, has one of six
-  tempers, and reviews each stretch after a Badge. `--plain` is the old way. `hint` gives the story hints and writes
-  each use to the run's `hints.md`.
+  tempers, and reviews each stretch after a Badge. `--plain` is the old way. `hint` gives the story hints and
+  writes each use to the run's `hints.md`.
 - Each run keeps its own copy of the ROM (`agents/runs/NAME/game.gba`) and plays that build until
   `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run). The move
   records nothing of this: when the launcher next runs a session of the game, its `status.json` gets the ROM it now
@@ -585,16 +602,17 @@ Players cost tokens: **never start one without the owner's word.**
   did not reach GitHub is said in `backup-failed.log` in `agents/results/` (the time, the branch and what went
   wrong); the next round that works removes the file.
 - One game a run folder. A start on a folder another job holds, or on which an emulator still runs, waits 10
-  seconds and is refused; nothing in the folder is changed. After three refusals in a row, or 60 seconds, the name is
-  given up: every later start of it, by any process, is refused at once while the folder is in use, and one line in
-  `agents/runs/refused.jsonl` says which run, who held it, since when, and when it was given up. The count is kept
-  beside the folder, so a job that is started again does not get three new tries; it ends when another job gets the
-  folder, or ten minutes after the last refusal. Before that point a refusal is an error a script can catch; from it
-  on, a script that starts an emulator itself ends with exit code 75. A simulator worker ends there; the simulator's other workers fight its share, and only when every worker is
-  refused does the run end with its fights reported missing (it then still writes its summary from the rows there
-  are). A player's server answers the player and goes on. A count that cannot be written is given up at the first
-  refusal. The numbers are above `claim_folder()` in `agents/mcp/mcp_server.py`. Not limited: how often someone
-  starts a process that asks once and ends.
+  seconds and is refused; nothing in the folder is changed. After three refusals in a row, or 60 seconds, the name
+  is given up: every later start of it, by any process, is refused at once while the folder is in use, and one line
+  in `agents/runs/refused.jsonl` says which run, who held it, since when, and when it was given up. The count is
+  kept beside the folder, so a job that is started again does not get three new tries; it ends when another job
+  gets the folder, or ten minutes after the last refusal. Before that point a refusal is an error a script can
+  catch; from it on, a script that starts an emulator itself ends with exit code 75. A simulator worker ends there;
+  the simulator's other workers fight its share, and only when every worker is refused does the run end with its
+  fights reported missing (it then still writes its summary from the rows there are). A player's server answers the
+  player and goes on. A count that cannot be written is given up at the first refusal. The numbers are above
+  `claim_folder()` in `agents/mcp/mcp_server.py`. Not limited: how often someone starts a process that asks once
+  and ends.
 - One launcher and one player session a game, in one checkout. The launcher holds a lock on
   `agents/runs/NAME.sessions/lock` while it plays the game. Another launcher skips that game with one line and
   starts no session of it. The report it writes after its other games, `agents/results/playthrough_runs.csv` among
@@ -614,67 +632,69 @@ Players cost tokens: **never start one without the owner's word.**
   What a game has used is kept in its `status.json` (`used_tokens`, in single tokens), which `backup.py` saves and
   restores, so a prune or a restore on another machine does not begin the bound again. That number can be lost: a
   `status.json` cut short leaves only the logs on the machine to count, and a game saved without `game.sav` is not
-  restored, so on another machine it counts from 0. A game last played before Dec 30, 2026 has no such number and
-  counts from the logs the machine holds, which a prune may have dropped. The sessions of a player that picked
-  another type and was started over count too. An interviewer's tokens do not. Both rules are tried with stand-ins
-  only: no player has played under a bound or beside a second launcher (Dec 30).
+  restored, so on another machine it counts from 0. And on a lost and replaced machine no restored total holds the
+  sessions since the last push, so there a game can end over its bound by more than its last session. A game last
+  played before Dec 30, 2026 has no such number and counts from the logs the machine holds, which a prune may have
+  dropped. The sessions of a player that picked another type and was started over count too. An interviewer's
+  tokens do not. Both rules are tried with stand-ins only: no player has played under a bound or beside a second
+  launcher (Dec 30).
 - An end at a Badge: `--until N` ends a game at N Badges (`END_BADGE=N` for `batch.sh`, 1 to 8; any other value,
   an empty one too, ends it with exit code 2 before anything starts). An authorized job may name `END_BADGE`; one
   that names none plays to the Hall of Fame, and `fleet.sh check`, which plays no game, does not take it. A game
   that reaches the Badge is `done`, as after the Hall of Fame: the report and the round's collector count it as
-  done, and its `badges` say how far it got. A `done` game gets no further session, also when a later job with the
-  same `TAG` names a higher Badge or none, so a job that names a Badge gets a `TAG` of its own. The owner's yes for
-  a job names the Badge. No script reads it in the words of the yes, and none notices an `END_BADGE` added, changed
-  or removed in the list after the yes. What stands in the way: the list is read from `dev` only, and the push gate
-  asks a second party's word for a change of the list on its way there (guard `approvals`, "Which checks for which
-  change"). Tried with stand-ins only: no player has run with `END_BADGE` (Dec 31).
+  done, and its `badges` say how far it got. At its end the player of such a game is asked to review the part of
+  the game it played, with its Badge count, not the whole game. A `done` game gets no further session, also when a
+  later job with the same `TAG` names a higher Badge or none, so a job that names a Badge gets a `TAG` of its own.
+  The owner's yes for a job names the Badge. No script reads it in the words of the yes, and none notices an
+  `END_BADGE` added, changed or removed in the list after the yes. What stands in the way: the list is read from
+  `dev` only, and the push gate asks a second party's word for a change of the list on its way there (guard
+  `approvals`, "Which checks for which change"). Tried with stand-ins only: no player has run with `END_BADGE` (Dec
+  31).
 - `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
   run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
   (`--new`: only what no earlier sheet showed).
 - Boss fights while a fleet plays: `python3 agents/players/bosses.py TAG` fetches every machine's branch
-  (`claude/TAG-*`) and writes `bosses_TAG.md` in `agents/results/` (per boss: won first try, fights won, levels against the
-  ace, what a loss cost in wild battles, levels and minutes; every loss with both teams; the players' scores),
-  `bosses_TAG.csv` (every try) and `teams_TAG.md` (per type, the species the players' teams were made of). After each Badge and at the end a player files a review that starts with a score out
-  of 10; the tool refuses a 7.
-  A round with several start lines is read as one: `bosses.py r4e,r4f,r4s` writes `bosses_r4.md`, and
-  `python3 agents/players/moves.py 'r4?'` writes `moves_r4.md` (the moves used, from the sessions in `agents/runs`).
-- `agents/players/fleet.sh check TYPES="FIRE WATER"` runs one machine's story check and short boss simulation, and ends
-  with a failure when either of them did.
+  (`claude/TAG-*`) and writes `bosses_TAG.md` in `agents/results/` (per boss: won first try, fights won, levels
+  against the ace, what a loss cost in wild battles, levels and minutes; every loss with both teams; the players'
+  scores), `bosses_TAG.csv` (every try) and `teams_TAG.md` (per type, the species the players' teams were made of).
+  After each Badge and at the end a player files a review that starts with a score out of 10; the tool refuses a 7.
+  A round with several start lines is read as one: `bosses.py r4e,r4f,r4s` writes `bosses_r4.md`, and `python3
+  agents/players/moves.py 'r4?'` writes `moves_r4.md` (the moves used, from the sessions in `agents/runs`).
+- `agents/players/fleet.sh check TYPES="FIRE WATER"` runs one machine's story check and short boss simulation, and
+  ends with a failure when either of them did.
 - Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `MODEL`, `STARTERS`, `LEVELS`, `TYPES`,
   `STOP_AT`, `GAME_KTOKENS`, `END_BADGE`; `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far
   trips; an explorer's flies only where the way it would walk passes no trainer left to beat, and else walks past
   them and beats them (to a Pokémon Center either of them flies where that is shorter, as `heal` does); `mixed`
   gives half the games each, by type and starter).
   A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play JOB=ID`.
-  `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30, which ended a rule of Dec
-  28 for this line; `python3 agents/orchestrator/check_config.py` holds the file to it, and fails on some
-  things the repository could carry beside it, such as a second settings file that git tracks or `hooks` in a
-  role file's header; "Which checks for which change" lists them). For this it does not read a machine's own
+  `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30, which ended a rule of
+  Dec 28 for this line; `python3 agents/orchestrator/check_config.py` holds the file to it, and fails on some
+  things the repository could carry beside it, such as a second settings file that git tracks or `hooks` in a role
+  file's header; "Which checks for which change" lists them). For this it does not read a machine's own
   `settings.local.json` in `.claude/` (git ignores it), a user's own settings or a session's permission mode, and
   the script's first lines name what else it does not read. A session whose mode does not ask can still run the
   line, so the line's own check stays the gate, and a round still starts only on the owner's word. The line takes
-  that one word and none of its settings from the environment: they
-  are those of the job as the branch `dev` has it on GitHub in `agents/orchestrator/authorized_jobs.json` (this
-  checkout's own copy of the list is not read). A job starts players only with the owner's dated yes and its words,
-  until the end of its last day (UTC, a week after the yes at most), on the one branch it names, on the job's commit
-  and ROM, with every required setting named and none of an unknown name or form. Required are, among others, until
-  when sessions start (`STOP_AT`: a moment in seconds since 1970, or `0` written out for games that run to their
-  end) and what one game may use (`GAME_KTOKENS`). `dev` must also record a spending approval that covers both
-  kinds of job that start players, at that moment: by the entry of `spending.rounds` for the round the job names,
-  or, for a job that names none, by `spending.covers`. Today neither part covers them. The branch ties a job to a
-  name, not to a machine: a second clone on a branch of that name starts it too. Started again where its games
-  are, a job resumes them by their names; a machine that was replaced must put its games back first
-  (`backup.py restore`), or its launcher starts nothing and the line ends with 4. Where the checkout holds no saved
-  game of a name, the job plays that game a second time. After a change of the sources or after its last day a job
-  starts nothing, and the machine reports that instead.
-  `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. The list is empty:
-  nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which is what GitHub's
-  branch rules are for (the owner's setting). `fleet.sh check` takes its settings as `NAME=value` words, the
-  fourteen names its header lists only.
-  What this does not hold, said in `job_auth.py` too: the play line runs whatever `fleet.sh` the checkout has,
-  so a session that may change files without a question can change the script or the check; and `batch.sh` and
-  `playthrough.py` still start players for whoever runs them by hand. Those are held by the session's permission
-  mode and by who may start sessions, not by this check.
+  that one word and none of its settings from the environment: they are those of the job as the branch `dev` has it
+  on GitHub in `agents/orchestrator/authorized_jobs.json` (this checkout's own copy of the list is not read). A job
+  starts players only with the owner's dated yes and its words, until the end of its last day (UTC, a week after
+  the yes at most), on the one branch it names, on the job's commit and ROM, with every required setting named and
+  none of an unknown name or form. Required are, among others, until when sessions start (`STOP_AT`: a moment in
+  seconds since 1970, or `0` written out for games that run to their end) and what one game may use
+  (`GAME_KTOKENS`). `dev` must also record a spending approval that covers both kinds of job that start players, at
+  that moment: by the entry of `spending.rounds` for the round the job names, or, for a job that names none, by
+  `spending.covers`. Today neither part covers them. The branch ties a job to a name, not to a machine: a second
+  clone on a branch of that name starts it too. Started again where its games are, a job resumes them by their
+  names; a machine that was replaced must put its games back first (`backup.py restore`), or its launcher starts
+  nothing and the line ends with 4. Where the checkout holds no saved game of a name, the job plays that game a
+  second time. After a change of the sources or after its last day a job starts nothing, and the machine reports
+  that instead. `python3 agents/orchestrator/job_auth.py list` says which jobs could start here and why not. The
+  list is empty: nothing can start. By rule only the orchestrator writes it; whoever can push to `dev` can, which
+  is what GitHub's branch rules are for (the owner's setting). `fleet.sh check` takes its settings as `NAME=value`
+  words, the fourteen names its header lists only. What this does not hold, said in `job_auth.py` too: the play
+  line runs whatever `fleet.sh` the checkout has, so a session that may change files without a question can change
+  the script or the check; and `batch.sh` and `playthrough.py` still start players for whoever runs them by hand.
+  Those are held by the session's permission mode and by who may start sessions, not by this check.
 - How the play line ends: when `batch.sh` fails (as when a launcher with the job's tag runs already), the line
   ends with its failure and starts nothing beside it. It ends with 4 when the launcher is not running 65 seconds
   after the start, also when every one of its games had ended before. A launcher that dies after that does not
@@ -782,29 +802,33 @@ plans. The file starts nothing.
     and one that does not run here or has model sessions also unless the recorded spending approval covers it. The
     approval has two parts. `spending.covers` names kinds of job, a number of pool slots at once and a last moment,
     or the words `no end day`. Today it names `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`,
-    `story-check` and `gate-part` (one part of a check, through `pre_push.py`), on five slots with no end day, by
-    the owner's words of Dec 30, 20:14 UTC. `no end day` may stand only beside a script-only check that is no
-    simulator's kind (even one without emulators) and no idle work, starts no players, leaves no `detached`
-    programs and has a command: beside any other kind it is a fault of the settings. Those seven pass, and so would
-    `fleet-check` and `picture-sheets`, which `covers` does not name. `spending.rounds` is a list with one entry
-    for each paid round the owner said yes to: `round`, `kinds` that `covers` does not name, `machines` (1 to
-    `pool.slots`), `until` (always a moment), `approved_on` and `owner_words`. None is recorded today. For a job
-    that needs the approval, a kind in `covers` falls under `covers`, whatever the job's round; any other kind
-    falls under the entry that names the job's round and that kind, and without one the job is held. So is a job
-    for a pool slot when its part's slots are all in use, and one planned or started after its part's last moment;
-    the line names the limit. `covers` and each round count the slots of their own jobs: a round's do not count for
-    the checks or for another round, nor theirs for it. A slot whose job falls under no part, or whose entry in the
-    queue is not whole, counts for every part. `pool.slots` holds for everything together. A fault in
-    `spending.rounds` (an entry that is not whole, two entries for one round, a kind that `covers` names too) is a
-    fault of the settings: the queue then refuses everything, free work included. A yes dated after today in an
-    entry is no such fault: it holds every job that costs tokens, those of `covers` too, and free work goes on. An
-    entry does not replace a job's own dated yes, and it lifts neither `pool.players_run_measured` nor
-    `pool.idle_simulator_allowed`. An approval without `covers` covers nothing, and a job that already runs is not
-    stopped. The slots are counted within one queue file: what a second queue file holds is not seen. Scripts from
-    before this form (TLS-216) read `no end day` as a faulty approval and refuse the whole queue. So scripts and
-    settings go to `dev` in one push, and a pool machine whose checkout has the older scripts then runs no job
-    until it has the new ones (`run_job.py --slot` takes the approval from `dev`). A yes in the queue is the
-    orchestrator's record of the owner's words; the script cannot know who said them;
+    `story-check` and `gate-part` (one part of a check, through `pre_push.py`), on five slots with no end day. The
+    kinds are the script-only checks that the approval covered before it lost its end day (the owner's O16, and O66
+    for any check of the push gate in parts); the split of long runs across up to five machines with no end day is
+    in the owner's words of Dec 30, 20:14 UTC (O83). `agents/results/audit-dec30/ledger.md`, section 4, holds each.
+    `no end day` may stand only beside a script-only check that is no simulator's kind (even one without emulators)
+    and no idle work, starts no players, leaves no `detached` programs and has a command: beside any other kind it
+    is a fault of the settings. Those seven pass, and so would `fleet-check` and `picture-sheets`, which `covers`
+    does not name. `spending.rounds` is a list with one entry for each paid round the owner said yes to: `round`,
+    `kinds` that `covers` does not name, `machines` (1 to `pool.slots`), `until` (always a moment), `approved_on`
+    and `owner_words`. None is recorded today. For a job that needs the approval, a kind in `covers` falls under
+    `covers`, whatever the job's round; any other kind falls under the entry that names the job's round and that
+    kind, and without one the job is held. So is a job for a pool slot when its part's slots are all in use, and
+    one planned or started after its part's last moment; the line names the limit. `covers` and each round count
+    the slots of their own jobs: a round's do not count for the checks or for another round, nor theirs for it. A
+    slot whose job falls under no part, or whose entry in the queue is not whole, counts for every part.
+    `pool.slots` holds for everything together. A fault in `spending.rounds` (an entry that is not whole, two
+    entries for one round, a kind that `covers` names too) is a fault of the settings: the queue then refuses
+    everything, free work included. A yes dated after today in an entry is no such fault: it holds every job that
+    costs tokens, those of `covers` too, and free work goes on. An entry does not replace a job's own dated yes,
+    and it lifts neither `pool.players_run_measured` nor `pool.idle_simulator_allowed`. An approval without
+    `covers` covers nothing, and a job that already runs is not stopped. The slots are counted within one queue
+    file: what a second queue file holds is not seen. Scripts from before this form (TLS-216) read `no end day` as
+    a faulty approval and refuse the whole queue. So the rule for the landing that brings the form, which no script
+    asks for, is: scripts and settings go to `dev` in one push. It matters for a checkout that still has the older
+    scripts: a pool machine with such a checkout then runs no job until it has the new ones (`run_job.py --slot`
+    takes the approval from `dev`). A yes in the queue is the orchestrator's record of the owner's words; the
+    script cannot know who said them;
   - some kinds need the owner's own yes for each job: a simulator's (`sim-share`, `idle-sim`), one that starts
     players and one with model sessions. Every other kind is a script-only check, where one yes of the owner may
     serve many jobs (`fleet-check` is one, though it also runs a short simulation). `add` writes into a job's
@@ -862,7 +886,8 @@ plans. The file starts nothing.
     that it is the one the machine pushed is the orchestrator's doing. `slot-lost` needs `--session-ended`, and
     so does any event without a record. No session has been kept for a second job on a real machine yet (Dec 30).
     Before it ends or archives a machine's session, the orchestrator adds the session's row to the round's
-    `caretakers.json` ("A round's evidence"); the queue does not check that;
+    `caretakers.json` ("A round's evidence"; for a check machine it reads the usage then and writes the row only
+    once the round's folder is in place: "Which checks for which change"); the queue does not check that;
   - a job that is not wanted any more is withdrawn: `event withdrawn --job ID --reason TEXT` takes one that waits,
     is assigned or is stopped, or whose entry is not whole. It refuses one that is running, done or already
     withdrawn, an id that two entries have, a reason with a line break, `--slot`, and an entry whose history is not
@@ -904,15 +929,19 @@ plans. The file starts nothing.
   `--here` all of it is this checkout's, nothing is compared, and `dev` is not asked about the commit. A second run
   of a job that already runs on the machine is refused and writes nothing. A pool machine's brief is
   `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is
-  `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". The orchestrator learns
-  that a pool job has ended, or stopped early, from the branch the machine pushed, which holds the job's record, and
-  from the machine's session: its state and what it last said (by `WORKER.md`, the branch's name among it). No message
-  comes: `WORKER.md` has the machine send none. Where no record was pushed (the build failed, the line answered `does
-  not run`, the record could not be written), only the session tells. The only jobs pool machines have run are five of
-  the kind `gate-part` on Dec 30, by `CHECKER.md` (their records: `agents/results/rounds/landing-dec30-2/jobs/`); none
-  has run one by `WORKER.md`, and no players job has been run this way: a full game lasts longer than the two hours a
-  cloud session's background command may last, and how a machine keeps `run_job.py` alive that long is not settled.
-  That is the validation round's first step.
+  `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". The orchestrator
+  learns that a pool job has ended, or stopped early, from the branch the machine pushed, which holds the job's
+  record, and from the machine's session: its state and what it last said (by `WORKER.md`, the branch's name among
+  it). No message comes: `WORKER.md` has the machine send none. Where no record was pushed (the build failed, the
+  line answered `does not run`, the record could not be written), only the session tells how the job ended: the
+  branch of a job that ran 15 minutes or more may hold its `still-running.json` (`WORKER.md`, step 4), which does
+  not say that. The only jobs whose records pool machines have pushed are of Dec 30: nine of the kind `gate-part`,
+  by `CHECKER.md` (`agents/results/rounds/landing-dec30-2/jobs/` and
+  `agents/results/rounds/landing-dec30-4/jobs/`), and one of the kind `sim-share`, on one machine, by `WORKER.md`
+  (`agents/results/rounds/audit-dec30-sim-pool/jobs/`). No players job has run on a pool machine
+  (`pool.players_run_measured` in `agents/config/resources.yaml` is false): a full game lasts longer than the two
+  hours a cloud session's background command may last, and how a machine keeps `run_job.py` alive that long is not
+  settled. That is the validation round's first step.
   - Starts with `--slot` in one repository, worktrees included, take turns to fetch, and a fetch that ends with
     an error is tried once more. `run_job.py` also refuses an id that two entries of the queue have, and a file
     that it compares and that is marked assume-unchanged or skip-worktree. A job whose record cannot be kept does
@@ -945,9 +974,11 @@ plans. The file starts nothing.
     take (an abbreviation, `--mode=...`) refuses the job too. In the controlled mode `sim.py` stops a job whose own
     settings differ from the copied settings file's before it fights (`agents/sim/README.md`, "Settings and
     repeating"): the job has then started and ends as `failed`. Of the job's own settings `run_job.py` checks only
-    the ROM. A row that two named files both hold is written twice. The scripts of `agents/sim/calibration/` count
-    such a fight once (`agents/sim/README.md`); `bands.py`, `fit.py`, `floor.py`, `gym_level.py` and
-    `rival_shift.py`, in `agents/sim/`, count both rows of a played fight that they take, and no controlled row.
+    the ROM, in `earlier_rows()`, and the mode and `--config`, in `put_earlier()`, as said above; the others are
+    `sim.py`'s to compare. A row that two named files both hold is written twice. The scripts of
+    `agents/sim/calibration/` count such a fight once (`agents/sim/README.md`); `bands.py`, `fit.py`, `floor.py`,
+    `gym_level.py` and `rival_shift.py`, in `agents/sim/`, count both rows of a played fight that they take, and no
+    controlled row.
   - "Of another commit" means that the folders and files of `run_job.py`'s list `SOURCES` differ from the job's
     commit or hold something changed or new (not a file git ignores), or that a stored result which the command
     names is not the commit's. For a kind that says `reads: everything` (`script-check`) every tracked file must
@@ -994,9 +1025,12 @@ without the owner's approval (the brief of Dec 30, word for word)".
 - Changing `.claude/settings.json`.
 - Changing what decides which jobs `fleet.sh play` may start players for: today the line's own check and the list
   `agents/orchestrator/authorized_jobs.json` ("Players").
-- Changing the game, the ROM, the simulator's hashed files, the calibration data, saved games or stored results,
-  which the audit of Dec 30 to 31 froze. That freeze was the audit's; what holds at all times is in `CLAUDE.md`,
-  "Who decides", for the game and in `tests/evidence_check.py` for stored files.
+- Changing the game, the ROM, the simulator's hashed files, the calibration data, saved games or stored results.
+  The audit of Dec 30 and 31 froze these for its own time. Of these it changed one file, an old brief in the
+  calibration folder (`agents/sim/calibration/MACHINE.md`, on the owner's yes for that one file), and it added to
+  `agents/results/rounds.md`, a stored table that may only grow; that freeze ended with its last landing. What
+  holds at all times: for the game, `CLAUDE.md`, "Who decides" (balance, story, wild lists, new art and a
+  redesigned screen need the owner's yes; a bug fix does not); for stored files, `tests/evidence_check.py`.
 - Turning GitHub's checks on, or changing the branch protection.
 - Authorizing a new round of players.
 - Deciding a point of the game's design that is the owner's (`CLAUDE.md`, "Who decides").
@@ -1037,10 +1071,11 @@ is named twice is read once while both names are at one commit. The manifest lis
 (path, size, sha1) and `missing_results`; a job with a result file that is missing, empty, cannot be read, is
 not a file of the job's own folder or is not the file its record names is listed as failed. Where the newest
 record holds `results`, a file here with other bytes than it names, or that it does not name, or a file it names
-that is not here, is also a fault of the round, with and without `--from-branch`. A link where a result file
-belongs, or on the way to it, is a fault with `results` and without. Where the newest record has no `results`, a
-gap names the files as not shown to be the machine's; it changes neither `complete`, `comparable` nor the exit
-code of `--check`.
+that is not here, is also a fault of the round, with and without `--from-branch`. A link where a result file that
+the newest record here names belongs, or on the way to it, is a fault with `results` and without; one at a file
+that only a branch's record names (`--from-branch`, the record here changed by hand) is neither a fault nor a line.
+Where the newest record has no `results`, a gap names the files as not shown to be the machine's; it changes
+neither `complete`, `comparable` nor the exit code of `--check`.
 
 **A round's tokens.** `--from-branch` also keeps each branch's token rows in the round's folder, in
 `tokens/NAME.json`: the rows of its `agents/results/playthrough_runs.csv` for the round's tags, and every row of
@@ -1082,18 +1117,21 @@ way still shows in a gap, an interviewer's row lost that way does not. An interv
 twice is counted twice.
 
 **The caretakers' tokens.** A caretaker is the session that looks after one cloud machine. When the orchestrator
-ends or archives that session, it reads the session's usage and adds a row to the round's `caretakers.json`. It
-does so by hand: no script writes the file, and `--from-branch` takes none. The file is a list, one row a session:
+ends or archives that session, it reads the session's usage and adds a row to the round's `caretakers.json`. For a
+check machine the row is written only once the round's folder is in place ("Which checks for which change"). The
+rows are added by hand: no script writes the file, and `--from-branch` takes none. The file is a list, one row a
+session:
 
 - `machine`: a branch that `round.json` names or that sent a token row of the round, a pool slot (a number from
   1 to 999, also written `slot-3`, `slot 3` or `slot3`), or the pool's branch for a slot (`claude/pool-slot-3`,
   `claude/check-slot-3`); `refs/`, `heads/` or `remotes/`, and `origin/`, in front, as in a ref's name, are
   taken off. A row with any other word is in no total, so both sums below are `unknown`; a gap names the row by
-  its number, and the word is not copied into the manifest. A slot stands for the one branch of the round that
-  ends in `-slot-3`. Where `round.json` itself says `slot-3`, write that: a full branch would count as a second
-  machine. Nothing but the branch or the slot goes here (the manifest names the machine), and no key holds a
-  session's id, title or name. An id in `family`, `dollars`, `day` or a further key does not get the row refused,
-  and the file is stored and public.
+  its number, and the word is not copied into the manifest. A slot stands for the one branch of the round that ends
+  in `-slot-3`; where two of its branches end so, it stands for neither: the row is counted under a machine named
+  as the row writes it, with a gap, and each branch still lacks a row (write the full branches). Where `round.json`
+  itself says `slot-3`, write that: a full branch would count as a second machine. Nothing but the branch or the
+  slot goes here (the manifest names the machine), and no key holds a session's id, title or name. An id in
+  `family`, `dollars`, `day` or a further key does not get the row refused, and the file is stored and public.
 - `family`: `haiku`, `sonnet`, `opus` or `fable`.
 - `input_tokens`, `cache_creation_input_tokens`, `cache_read_input_tokens`, `output_tokens`: whole tokens, not
   thousands.
@@ -1151,21 +1189,22 @@ number, none left unread; at least 139 of the 194 answers about how a fight look
 session remembers only itself). Twelve questions with a scale are written down as a proposal in
 `agents/config/questions.proposed.yaml`; no script reads it and no player has been asked.
 
-**Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets only
-two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and then
-travel follows from type and starter too, so a temper meets only one way of travel. `python3 agents/orchestrator/draw.py
-ROUND` draws them instead for the 54 games of a fleet, from a seed (the round's name): each temper nine times, each
-starter with each temper three times, each type with three different tempers, travel 27 and 27 with four and five
-inside every temper. The same seed gives the same draw anywhere; `… --check FILE` says what is not balanced in a
-draw. Every game is of the `average` level. `playthrough.py --draw FILE` (also `agents/players/batch.sh DRAW=FILE`,
-the draw as a word of the line) gives each game the temper and way of travel of its line, and refuses, before any
-player starts, a game the draw does not name (another type, starter or level). That refusal, and the one of a file
-that is missing, empty or no draw, is one line that names the file (an empty `--draw` has none to name), with an
-exit code that is not 0. Two broken files get less, though nothing starts: the line for a number of more than 4300
-digits names no file, and a file nested very deep ends in a traceback. `batch.sh` has the launcher read the draw
-first (`--check-draw`, which starts nothing) and prints `started` only for a draw it reads. A `DRAW` in the
-environment is not read. The play line of an authorized job (`fleet.sh play`) names no draw: how such a job names
-one is the owner's decision and is not built. No game has been played from a draw yet (Dec 30).
+**Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets
+only two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and
+then travel follows from type and starter too, so a temper meets only one way of travel. `python3
+agents/orchestrator/draw.py ROUND` draws them instead for the 54 games of a fleet, from a seed (the round's name):
+each temper nine times, each starter with each temper three times, each type with three different tempers, travel
+27 and 27 with four and five inside every temper. The same seed gives the same draw anywhere; `… --check FILE` says
+what is not balanced in a draw. Every game is of the `average` level. `playthrough.py --draw FILE` (also
+`agents/players/batch.sh DRAW=FILE`, the draw as a word of the line) gives each game the temper and way of travel
+of its line, and refuses, before any player starts, a game the draw does not name (another type, starter or level).
+That refusal, and the one of a file that is missing, empty or no draw, is one line that names the file (an empty
+`--draw` has none to name), with an exit code that is not 0. Two broken files get less, though nothing starts: the
+line for a number of more than 4300 digits names no file, and a file nested very deep ends in a traceback.
+`batch.sh` has the launcher read the draw first (`--check-draw`, which starts nothing) and prints `started` only
+for a draw it reads. A `DRAW` in the environment is not read. The play line of an authorized job (`fleet.sh play`)
+names no draw: how such a job names one is the owner's decision and is not built. No game has been played from a
+draw yet (Dec 30).
 
 ## The seat probe
 
@@ -1217,8 +1256,8 @@ the model's place, the seat fails and what only follows from the error is not li
 
 Exit code 1 means a seat is missing or does not pass, or that an agent that names no planned seat gave the
 question's answer. For such an agent the object counts bare, in a code fence or among words, so one that only
-quotes it is taken for one that answered. It is also seen as the value of a larger object's only field, and not seen two
-objects deep or inside a larger object of two fields or more.
+quotes it is taken for one that answered. It is also seen as the value of a larger object's only field, and not
+seen two objects deep or inside a larger object of two fields or more.
 
 What the probe cannot show: what a seat is offered in another kind of session, or after the runtime changes; the
 result is of the day it was taken.
@@ -1265,30 +1304,32 @@ of the owner not the title or the tests, and `paths` only loses entries), `… y
 A reviewer's or QA's verdict is logged with the commit it is about. Once a ticket's Log holds such a line, a move
 to `review` or `complete` names its commit (`--commit`) and rests on those verdicts. A move to `complete` is
 refused without QA's `ready` unless every path of the ticket is a document or a record (`agents/tickets/README.md`,
-"When QA is asked"). `check` also notes, not as a fault, each ticket closed since `origin/dev` (as last fetched)
-whose files have a later commit.
+"When QA is asked"). The QA seat is never a ticket's builder or reviewer: `set` refuses its name, and a ticket that
+needs QA's `ready` and has that seat in such a place all the same does not close on it (`agents/tickets/ticket.py`,
+`seated_qa`; the tool knows names, not agents). `check` also notes, not as a fault, each ticket closed since
+`origin/dev` (as last fetched) whose files have a later commit.
 
-What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the agents
-whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents' records: the
-folder of one workflow run, or the session's folder of agents with the runs below it. Without `--by-ticket`: one row
-per transcript, with the model the runtime recorded. An agent that is asked again gets another transcript, which
-repeats the earlier messages: it has a row for each transcript, and the column `agents` of `--by-ticket` counts each.
-A message is counted once in the whole count, by its id: the row of the file read first keeps it (the `--session`
-file, then the transcripts in the order of their full paths), with its own numbers also where a later copy's are
-larger, so another row of the agent may stand at 0 messages. A row's model column may name a model whose messages
-were all counted in another row. The line `all` ends with how many repeated messages in how many files were left
-out, when there are any; with `--json` a note says it. `--json` gives the rows to a script. It prints no ids and no
-folders of the machine; count a run after it has ended. Under the sum stands a line for each model's family
-(sonnet, opus, haiku, fable, other) with its tokens, and a row with more than one family has its parts below it;
-with `--json` each row carries them under `models`. Nothing is turned into money. A label that names several
-tickets, in full or in short (`TLS-097..106`, `TLS-097, 098`), is not shared out: it gets a row `(several: ...)`. A
-further number counts as a ticket only in three digits (a shorter one is read as a count). A label goes to the row
-`(not shared out)`, no ticket's, where two dots (or `…`) lead to a number that cannot end a range or a range does
-not run forwards (`TLS-097..9`), or where an arrow, a bar, a semicolon, `~`, a long dash, a dash with a space on
-each side, `to`, `through` or `thru` leads to three digits (`TLS-097 to 099`). Any other word or sign before a
-further number is not read (`TLS-097 or 098`, `TLS-097 (098)`): such an agent is booked to the first ticket alone,
-so name one ticket in a label, or several in a form above. An agent whose record ends in a call without a result is
-noted as perhaps still running.
+What a ticket cost: `python3 agents/orchestrator/agent_cost.py FOLDER --by-ticket` adds up, for each ticket, the
+agents whose label names it (`build:TLS-088`, `review:TLS-088`). `FOLDER` is where the session keeps its agents'
+records: the folder of one workflow run, or the session's folder of agents with the runs below it. Without
+`--by-ticket`: one row per transcript, with the model the runtime recorded. An agent that is asked again gets
+another transcript, which repeats the earlier messages: it has a row for each transcript, and the column `agents`
+of `--by-ticket` counts each. A message is counted once in the whole count, by its id: the row of the file read
+first keeps it (the `--session` file, then the transcripts in the order of their full paths), with its own numbers
+also where a later copy's are larger, so another row of the agent may stand at 0 messages. A row's model column may
+name a model whose messages were all counted in another row. The line `all` ends with how many repeated messages in
+how many files were left out, when there are any; with `--json` a note says it. `--json` gives the rows to a
+script. It prints no ids and no folders of the machine; count a run after it has ended. Under the sum stands a line
+for each model's family (sonnet, opus, haiku, fable, other) with its tokens, and a row with more than one family
+has its parts below it; with `--json` each row carries them under `models`. Nothing is turned into money. A label
+that names several tickets, in full or in short (`TLS-097..106`, `TLS-097, 098`), is not shared out: it gets a row
+`(several: ...)`. A further number counts as a ticket only in three digits (a shorter one is read as a count). A
+label goes to the row `(not shared out)`, no ticket's, where two dots (or `…`) lead to a number that cannot end a
+range or a range does not run forwards (`TLS-097..9`), or where an arrow, a bar, a semicolon, `~`, a long dash, a
+dash with a space on each side, `to`, `through` or `thru` leads to three digits (`TLS-097 to 099`). Any other word
+or sign before a further number is not read (`TLS-097 or 098`, `TLS-097 (098)`): such an agent is booked to the
+first ticket alone, so name one ticket in a label, or several in a form above. An agent whose record ends in a call
+without a result is noted as perhaps still running.
 
 What the whole session cost: `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` adds the
 orchestrator's own turns as one row `orchestrator`. `FILE` is the session's own transcript (the `.jsonl` file
@@ -1301,28 +1342,28 @@ and a last line that is only half written refuses the count: run it again.
 
 ## Showcase
 
-The page's source is in `showcase/`. Part 1 stays spoiler-free; teams, places and levels go in Part 2. It shows no win
-rates.
+The page's source is in `showcase/`. Part 1 stays spoiler-free; teams, places and levels go in Part 2. It shows no
+win rates.
 
 1. `uv run showcase/showcase_data.py > /tmp/data.js`, then copy it over `showcase/data.js` (the script also writes
    `showcase/sprites.png`).
 2. Publish `index.html`, `data.js`, `sprites.png` and `look.png` to the artifact (the orchestrator knows its id).
 3. The one-file copy for phones: `node showcase/showcase_file.js > "Pokemon Emerald Monotype.html"`.
 
-`showcase/look.png` is six 240x160 screenshots on one sheet (732x326, 6-pixel gaps), put together by hand: retake them
-after a change to the look.
+`showcase/look.png` is six 240x160 screenshots on one sheet (732x326, 6-pixel gaps), put together by hand: retake
+them after a change to the look.
 
 ## Release
 
 A release is made only from a commit at which all of the push gate's checks (19 today) passed, none left out (the
 owner, Dec 30, 2026). The rule makes no release: that still takes the owner's word (step 5). To see that a commit
 meets it, check it out and run `python3 agents/orchestrator/pre_push.py --base e3efcd91~1`. The base is the commit
-before the one that added `agents/config/test-routing.yaml`: a base without that table asks for every check, whatever
-changed since. A check whose whole passing record the branch holds is not run again, and one that was left out with
-`--skip` is run. A set of part records does not count with this base: a check that passed in parts (the story check)
-is run again as a whole, and its new whole record is then judged alone, also when it fails ("Which checks for which
-change"). The last line has to count every check as passed (`19 of 19 checks passed for ...`). With `--list` added,
-the command only names the checks and runs none.
+before the one that added `agents/config/test-routing.yaml`: a base without that table asks for every check,
+whatever changed since. A check whose whole passing record the branch holds is not run again, and one that was left
+out with `--skip` is run. A set of part records does not count with this base: a check that passed in parts (the
+story check) is run again as a whole, and its new whole record is then judged alone, also when it fails ("Which
+checks for which change"). The last line has to count every check as passed (`19 of 19 checks passed for ...`).
+With `--list` added, the command only names the checks and runs none.
 
 1. `make release -j4` writes `app/pokeemerald-release.gba`.
 2. Smoke-test it: in `app/`, copy `pokeemerald-release.{gba,elf,map}` over `pokeemerald.{gba,elf,map}` (keep the
@@ -1330,14 +1371,16 @@ the command only names the checks and runs none.
    debug menu), and it skips its Pokédex step there and says so (no harness table).
 3. `python3 app/dev_scripts/make_bps.py emerald-base.gba app/pokeemerald-release.gba "Pokemon Emerald Monotype.bps"`
    (`emerald-base.gba` is a clean Emerald ROM, never in git: a player's own, or `make compare` in a clone of
-   `pret/pokeemerald` with `pret/agbcc` installed, which builds the same bytes). The script copies from the base what
-   the base already holds, wherever it now sits, and proves that the patch rebuilds the ROM; version 1.0's patch is
-   21 MB.
+   `pret/pokeemerald` with `pret/agbcc` installed, which builds the same bytes). The script copies from the base
+   what the base already holds, wherever it now sits, and proves that the patch rebuilds the ROM; version 1.0's
+   patch is 21 MB.
 4. Apply it once with the patcher players use: `flips --apply PATCH emerald-base.gba out.gba` (Flips, built from
    `Alcaro/Flips` with `make TARGET=cli`) and compare `out.gba` with the release ROM.
-5. The release on GitHub, on the owner's word: a tag `monotype/N.N.N` on `master` (the first is `monotype/1.0.0`; a cloud session may not create a release, so the owner does, with the notes and the file handed over), the patch attached as
-   `Pokemon-Emerald-Monotype-vN.N.bps`, and in the notes the base's CRC32 (`1F1C08FB`) and the patched ROM's SHA-1.
-   Then `README.md`'s "Play it", the showcase's two lines about the release, and a line in `docs/HANDOFF.md`.
+5. The release on GitHub, on the owner's word: a tag `monotype/N.N.N` on `master` (the first is `monotype/1.0.0`; a
+   cloud session may not create a release, so the owner does, with the notes and the file handed over), the patch
+   attached as `Pokemon-Emerald-Monotype-vN.N.bps`, and in the notes the base's CRC32 (`1F1C08FB`) and the patched
+   ROM's SHA-1. Then `README.md`'s "Play it", the showcase's two lines about the release, and a line in
+   `docs/HANDOFF.md`.
 
 ## The setup picture
 

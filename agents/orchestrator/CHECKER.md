@@ -15,12 +15,13 @@ You never:
 - run a job twice, or start its check in any other way than step 6;
 - start a session, an agent, a scheduled task or a timer, or open a pull request;
 - call a tool that sends a message (`send_message` or any other), to the orchestrator or to anyone, also not to say how
-  the job ended: such a message waits in your own session for a permission that only the owner can give, and does not
-  arrive. Your branch is your report;
-- call any tool of the session's connector at all (the tools whose names begin `mcp__claude-code-remote__`: to send a
-  message, to stop, end, start, list or read a session, to make a schedule, to change an environment), with any
-  argument, also not to try one: each such call waits in your own session for a person's approval, and you do nothing
-  from then on;
+  the job ended: such a message waits in your own session for a permission that only the owner can give, and arrives
+  only when the owner has given it. Your branch is your report;
+- call any tool of the session's connector at all (the tools whose names begin `mcp__claude-code-remote__`: to send
+  a message, to stop, end, start, list or read a session, to make a schedule, to change an environment), with any
+  argument, also not to try one: on check machines a call that sends a message and one that stops a session were
+  seen to wait in that machine's own session for a person's approval, and a machine that waits so does nothing from
+  then on (the other kinds were not tried);
 - push anything but your own branch, BRANCH, and that only through step 7. Never `dev`, never `master`.
 
 The message gives you these words; put them in where a command names them:
@@ -81,9 +82,14 @@ If one is missing, stop: go to step 8 and say which.
 
 The repository is public: put nothing private in a file or in your last words.
 On Dec 30 five check machines followed this brief as it then stood, one job each, at the second landing: each
-published its record, and no report by message, which step 8 then asked for, arrived
-(`agents/results/audit-dec30/ledger.md`, section 10, 11:37 to 12:52; the jobs' records:
-`agents/results/rounds/landing-dec30-2/`). Not tried on a real machine: what has changed here since (step 8 among it),
-a second job in a kept session, and a machine that stops early. `agents/orchestrator/tests/test_gate_parts.py` plays
-four of the brief's commands with made-up machines and a made-up check: step 3's checkout, step 4's build, step 6's
-`run_job.py` and step 7's publishing. It does not play step 1, step 3's identity, the setup script or `sha1sum`.
+published its record, and no report by message, which step 8 then asked for, had arrived when the branches
+were read (five arrived seven hours late, once the owner had approved them;
+`agents/results/audit-dec30/ledger.md`, section 10, 11:37 to 12:52 and 19:26; the jobs' records:
+`agents/results/rounds/landing-dec30-2/`). It was used again that day at the fourth landing, with the step 8 that
+stands here: four machines published their records (`agents/results/rounds/landing-dec30-4/`); the fifth called a
+tool of the session's connector, waited for a person's approval and published nothing. Not tried on a real machine:
+what has changed here since the fourth landing (the rule on the connector's tools among it), a second job in a kept
+session, and, as far as the records show, a machine that stops at a step and goes to step 8.
+`agents/orchestrator/tests/test_gate_parts.py` plays four of the brief's commands with made-up machines and a
+made-up check: step 3's checkout, step 4's build, step 6's `run_job.py` and step 7's publishing. It does not play
+step 1, step 3's identity, the setup script or `sha1sum`.

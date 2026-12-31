@@ -5,13 +5,15 @@ and the line that starts its games. The session looks after the machine; it does
 or the tools, and does not open a pull request. Players cost tokens: a fleet starts only on the owner's word.
 
 It never calls a tool that sends a message (`send_message` or any other), to the orchestrator or to anyone: such a
-message waits in the machine's own session for a permission that only the owner can give, and does not arrive. It
-calls no tool of the session's connector at all (the tools whose names begin `mcp__claude-code-remote__`: to send a
-message, to stop, end, start, list or read a session, to make a schedule, to change an environment), with any
-argument, also not to try one: each such call waits in the machine's own session for a person's approval, and the
-machine does nothing from then on. The branch it pushes is its report. Where this brief says to report something, say
-it here in your own session, sent to nobody, and then do what that sentence says next. Where that is to stop or to
-wait, make the report the last words of your turn and end the turn. Do not end your session yourself.
+message waits in the machine's own session for a permission that only the owner can give, and arrives only when the
+owner has given it. It calls no tool of the session's connector at all (the tools whose names begin
+`mcp__claude-code-remote__`: to send a message, to stop, end, start, list or read a session, to make a schedule, to
+change an environment), with any argument, also not to try one: on check machines a call that sends a message and
+one that stops a session were seen to wait in the machine's own session for a person's approval, and the machine
+does nothing from then on (the other kinds were not tried). The branch it pushes is its report. Where this brief
+says to report something, say it here in your own session, sent to nobody, and then do what that sentence says
+next. Where that is to stop or to wait, make the report the last words of your turn and end the turn. Do not end
+your session yourself.
 
 1. **Check the machine.** `git log --oneline -1` is the commit the orchestrator named, or a later one of `master`.
    Finish the build with `make -j4` (the machine's setup may have cut it short) and run `bash agents/mcp/setup.sh` if

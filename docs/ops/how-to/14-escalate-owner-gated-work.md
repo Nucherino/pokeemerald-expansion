@@ -1,6 +1,8 @@
-# 14. Escalate owner-gated work
+# Escalate owner-gated work
 
-Bring the owner a decision that only the owner may make, and do not mistake something else for the answer.
+Bring the owner a decision that only the owner may make, and do not mistake something else for the answer. One
+picture shows what may start and where the owner's yes stands in the way:
+[what may start](../diagrams/3-who-may-start-what.md).
 
 ## Preconditions
 
@@ -69,7 +71,7 @@ grep -E "^(status|needs_owner|owner_yes):" agents/tickets/*/TLS-131-*.md
 
 ```
 grep -E "^  (approved|approved_on):" agents/config/resources.yaml
-grep -E "^ +(- round|kinds|machines|until):" agents/config/resources.yaml
+grep -E "^ +(- )?(round|kinds|machines|until):" agents/config/resources.yaml
 ```
 
 4. Write the question and give it to the orchestrator, which asks the owner:
@@ -106,15 +108,15 @@ python3 agents/tickets/ticket.py move ID STATE
 
 ## Expected result
 
-Step 2:
+Step 2, on Dec 31:
 
 ```
-status: proposed
+status: complete
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-30: Heavily recommended: all three. ...
 ```
 
-`owner_yes: -` means no yes. The values change as the ticket moves.
+(The yes is cut at `...`.) A ticket with no yes shows `owner_yes: -`. The values change as the ticket moves.
 
 Step 3, on Dec 31:
 
@@ -128,8 +130,9 @@ Step 3, on Dec 31:
 
 (A comment is cut at `...`.) This covers script-only checks alone, on five slots at once, with no end day. It
 covers no players, no simulator job on a cloud machine and no idle simulator work. A paid round the owner said yes
-to shows as an entry `- round: NAME` with its own kinds, machines and last moment; none is recorded today. What
-the command prints is your checkout's copy; the players' check reads the one on `dev`.
+to shows as an entry with a `round: NAME` line and its own kinds, machines and last moment (a `- ` stands before
+the entry's first key, whichever that is); none is recorded today. What the command prints is your checkout's copy;
+the players' check reads the one on `dev`.
 
 Step 4 prints that decision's row. Steps 5 and 6 each end with a line that counts the tickets (tried on a copy of
 the tickets folder). A blocked ticket shows `status: blocked` and `resume:` its old state. A recorded yes shows as

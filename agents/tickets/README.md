@@ -119,7 +119,7 @@ writes).
 | `approved` | may be built | `implementing` | a builder and paths; what it depends on is complete; no ticket being built shares a path |
 | `implementing` | one builder is on it | `testing`, or back to `approved` | its tests named |
 | `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder; once the Log holds a verdict, the reviewer's for `--commit` |
-| `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`); once the Log holds a verdict, the reviewer's and QA's for `--commit`; QA's `ready`, unless every path is a document or a record ("When QA is asked") |
+| `review` | reviewed; waits for QA, where it is asked, and for the orchestrator to close it | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`); once the Log holds a verdict, the reviewer's and QA's for `--commit`; QA's `ready`, unless every path is a document or a record ("When QA is asked") |
 | `complete` | merged into `dev`, documents updated (in an audit: "When QA is asked") | | |
 | `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review` (held from one of these too); why |
 | `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` if that state could be | why |
@@ -175,10 +175,12 @@ documents and records close on the reviewer's. `move ID complete` is refused unl
 `qa-release` is `ready` and counts for the move's commit (above), except where every one of the ticket's `paths` is a
 document or a record: a file ending `.md` (in small letters), or anything under `docs/`, `agents/results/` or
 `agents/tickets/proposals/`, a script kept there too. Nothing in a `.claude/` folder is either, whatever its ending and
-in whatever letter case (the role, command and skill files there steer the agents and are read by the settings check),
-and nor is a pattern that stops inside that name (`.cl*.md`). Everything else asks for QA: a script, a settings file, a
-test, a file of the game, a folder or pattern that can hold one, and paths that are `-`, `unknown` or cannot be read. QA's
-line is a verdict, so the reviewer's is then asked too. The refusal names the words that record it.
+in whatever letter case (the role, command and skill files there steer the agents and are read by the settings
+check), and nor is a pattern that stops inside that name (`.cl*.md`). Of a pattern the folders are read only from
+the text before its first `*`, `?` or `[`: a `.claude/` named after it is not seen, so `docs/*/.claude/a.py` counts
+as a record. Everything else asks for QA: a script, a settings file, a test, a file of the game, a folder or
+pattern that can hold one, and paths that are `-`, `unknown` or cannot be read. QA's line is a verdict, so the
+reviewer's is then asked too. The refusal names the words that record it.
 
 In an audit a ticket closes on QA's word on the audit's branch (the owner, Dec 30, 2026): the change need not be on
 `dev` first, and the audit's report lists what has landed on `dev`.

@@ -1,50 +1,63 @@
 # One machine of the pool: the brief
 
 The orchestrator starts one cloud session per slot and gives it this file and one line:
-`python3 agents/orchestrator/run_job.py ID --slot N`. The session looks after the machine for one job at a time. It
-does not change the game, the tools or the queue, starts no session, no scheduled task and no agent, and opens no pull
-request. It never calls a tool that sends a message (`send_message` or any other), to the orchestrator or to anyone,
-also not to say how a job ended: such a message waits in the machine's own session for a permission that only the
-owner can give, and does not arrive. It calls no tool of the session's connector at all (the tools whose names begin
-`mcp__claude-code-remote__`: to send a message, to stop, end, start, list or read a session, to make a schedule, to
-change an environment), with any argument, also not to try one: each such call waits in the machine's own session for
-a person's approval, and the machine does nothing from then on. The branch it pushes is its report. A pool session
-costs tokens: one starts only on the owner's word, and only the orchestrator starts it.
+`python3 agents/orchestrator/run_job.py ID --slot N`. The session looks after the machine for one job at a time.
+It does not change the game, the tools or the queue, starts no session, no scheduled task and no agent, and opens
+no pull request. It never calls a tool that sends a message (`send_message` or any other), to the orchestrator or
+to anyone, also not to say how a job ended: such a message waits in the machine's own session for a permission that
+only the owner can give, and arrives only when the owner has given it. It calls no tool of the session's connector at all (the tools whose
+names begin `mcp__claude-code-remote__`: to send a message, to stop, end, start, list or read a session, to make a
+schedule, to change an environment), with any argument, also not to try one: on check machines a call that sends a
+message and one that stops a session were seen to wait in the machine's own session for a person's approval, and
+the machine does nothing from then on (the other kinds were not tried). The branch it pushes is its report. A pool
+session costs tokens: one starts only on the owner's word, and only the orchestrator starts it.
 
 When the job has ended, its slot is free in one of two ways. The orchestrator gives the queue the record this session
 pushed (`scheduler.py event done|failed --job ID --record FILE`) and keeps the session, which may then get the line of
 the slot's next job: it brings its checkout to that job's commit and does the same again from step 1. Or the
 orchestrator ends the session (`--session-ended`), as it must when there is no record.
 
-This brief has not been followed on a real machine yet (the five machines that ran jobs on Dec 30 followed
-`CHECKER.md`; their records: `agents/results/rounds/landing-dec30-2/jobs/`): `run_job.py` is tested with made-up jobs
-in made-up checkouts (`agents/orchestrator/tests/test_scheduler.py` and `agents/orchestrator/tests/test_run_job.py`).
-Not settled yet: a players job lasts as long as its games (the line does not return before they end), a full game lasts
-longer than the two hours a background command may last, and what a session does when its command is cut off there is
-not written here yet; settling this is the first step of the validation round, which the owner starts. Until it is
-settled, no players job is given to a slot.
+This brief has been followed on a real machine once, for a simulator job (Dec 30, before step 1 read as it does
+now; the record: `agents/results/rounds/audit-dec30-sim-pool/jobs/`), and not yet for a players job. The check
+machines of Dec 30 followed `CHECKER.md`, and `run_job.py` ran their jobs there (their records:
+`agents/results/rounds/landing-dec30-2/jobs/` and `agents/results/rounds/landing-dec30-4/jobs/`). `run_job.py` is
+also tested with made-up jobs in made-up checkouts (`agents/orchestrator/tests/test_scheduler.py` and
+`agents/orchestrator/tests/test_run_job.py`).
+Not settled yet: a players job lasts as long as its games (the line does not return before they end), a full game
+lasts longer than the two hours a background command may last, and what a session does when a players job's command
+is cut off is not written here yet; settling this is the first step of the validation round, which the owner
+starts. Until it is settled, no players job is given to a slot.
 
-1. **Get the job's commit into the checkout.** The checkout stays on the branch this session has; its records and
-   its commits go to that branch. `git branch --show-current` prints its name, NAME below; if it prints nothing,
-   or prints `dev` or `master` (work reaches those only through the orchestrator's push and its gate), stop: go to
-   step 6 and say that. The commit is the `commit` of the job's entry in the queue, the file `queue.json`
-   in the folder `agents/orchestrator/`, as the branch `dev` has it now. Run `git fetch --quiet origin dev`, then
-   `git show FETCH_HEAD:agents/orchestrator/queue.json` and copy the `commit` (a full id) of the entry whose `id`
-   is ID. Then `git rev-parse --is-shallow-repository`; only if it prints `true`, run
-   `git fetch --unshallow origin`. Then `git fetch --quiet origin COMMIT`, which must end without an error. Set the
-   identity that a merge commit needs, that of the job's commit's author:
-   `git config user.name "$(git log -1 --format=%an COMMIT)"` and
-   `git config user.email "$(git log -1 --format=%ae COMMIT)"` (both print nothing; neither goes into a message).
-   Then `git merge --no-edit COMMIT`. It is a fast-forward where NAME holds nothing of its own yet, and a merge
-   commit otherwise, which keeps the earlier jobs' records in the branch. A commit that NAME already has says
-   `Already up to date.` and changes nothing. When the merge ends without a conflict, step 1 is done; the branch
-   may then hold commits newer than the job's, and the check of step 3 decides whether the job runs. A merge
-   refuses, and changes nothing, when a file here that it would change has changes that are not committed: go on
-   only when the last job's record and what it wrote are committed and pushed (step 5). If `git show` fails, no
-   entry has the id ID, its entry has no `commit`, the fetch fails, or the merge does not end cleanly (then
-   `git merge --abort`, which says there is no merge when git refused before it began): the commit is not here,
-   or the queue does not say what to run, or the checkout is not as it must be. Do not run the line and do not look
-   for the commit another way. Stop: go to step 6 with the command that failed or showed this, and its last lines.
+1. **Get the job's commit into the checkout.** The checkout stays on this session's own branch, NAME below (such as
+   `claude/pool-slot-3`); its records and its commits go to that branch. The commit is the `commit` of the job's
+   entry in the queue, the file `queue.json` in the folder `agents/orchestrator/`, as the branch `dev` has it now.
+   Run these commands in this order, each alone (chain none to another):
+   - `git branch --show-current` prints NAME. A session created from `dev` with a branch of its own to push starts
+     on `dev`: where this prints `dev`, make that branch once, `git checkout -b NAME` (it prints
+     `Switched to a new branch 'NAME'`), and run the first command again. Where it prints nothing or `master`, or
+     still prints `dev` after that, or the session has no branch of its own, stop: go to step 6 and say that (work
+     reaches `dev` and `master` only through the orchestrator's push and its gate).
+   - `git fetch --quiet origin dev` prints nothing.
+   - `git show FETCH_HEAD:agents/orchestrator/queue.json` prints the queue: copy the `commit` (a full id) of the
+     entry whose `id` is ID. That is COMMIT below.
+   - `git rev-parse --is-shallow-repository` prints `true` or `false`.
+   - `git fetch --unshallow origin`, only if the line before printed `true`: it must end without an error.
+   - `git fetch --quiet origin COMMIT` prints nothing and must end without an error.
+   - `git config user.name "$(git log -1 --format=%an COMMIT)"` prints nothing.
+   - `git config user.email "$(git log -1 --format=%ae COMMIT)"` prints nothing. These two set the identity that a
+     merge commit needs, that of the job's commit's author; neither goes into a message.
+   - `git merge --no-edit COMMIT` ends without a conflict. It is a fast-forward where NAME holds nothing of its own
+     yet, and a merge commit otherwise, which keeps the earlier jobs' records in the branch. A commit that NAME
+     already has says `Already up to date.` and changes nothing.
+
+   When the merge ends without a conflict, step 1 is done; the branch may then hold commits newer than the job's,
+   and the check of step 3 decides whether the job runs. A merge refuses, and changes nothing, when a file here
+   that it would change has changes that are not committed: go on only when the last job's record and what it wrote
+   are committed and pushed (step 5). If `git show` fails, no entry has the id ID, its entry has no `commit`, a
+   fetch fails, or the merge does not end cleanly (then `git merge --abort`, which says there is no merge when git
+   refused before it began): the commit is not here, or the queue does not say what to run, or the checkout is not
+   as it must be. Do not run the line and do not look for the commit another way. Stop: go to step 6 with the
+   command that failed or showed this, and its last lines.
 2. **Check the machine.** Finish the build with `make -j4` (the machine's setup may have cut it short) and run
    `bash agents/mcp/setup.sh` if `agents/mcp/mgba/` is missing. Change nothing else. If the build or that script fails
    and you cannot put it right, stop: go to step 6 with the command and its last lines. `run_job.py` makes the rest of
@@ -107,8 +120,10 @@ settled, no players job is given to a slot.
    its minutes (the line of step 3 prints these three when it ends), the branch (NAME), and the branch's last commit.
    Send it to nobody. If you stopped early, say instead the job, the step's number, the command, the last lines it
    printed, NAME and its last commit. Where no record was pushed (the build fails, the line answers `does not run`, or
-   the record could not be written, among others), these words are all there is of the job. Then end your turn and
-   wait. Do not end your session yourself: the orchestrator ends it or keeps it for the slot's next job.
+   the record could not be written, among others), these words are all that says how the job ended: for a job that
+   ran past the first push of step 4, `still-running.json` may be on the branch, and it does not say that. Then end
+   your turn and wait. Do not end your session yourself: the orchestrator ends it or keeps it for the slot's next
+   job.
 
 A job whose command is `agents/players/fleet.sh play JOB=ID` starts players; for what such a machine does while
 games run, `agents/players/fleet_machine.md` holds. On a pool machine the play line refuses such a job unless the
