@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 30: what eight auditors found and four verifiers confirmed
 evidence: agents/results/audit-dec30/audit/engineering.json, findings lk-2, lk-3, lk-4, lk-5 (all confirmed)
 depends_on: TLS-127
-paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml
+paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml, agents/orchestrator/reference.py, docs/ops/reference/queue-and-locks.md
 assignee: coder
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests
@@ -49,3 +49,5 @@ environment is refused at once and told why.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: The job's own time limit (the `until` written from the wall clock, the line above) is not built with this ticket: it is held to its four faults. The builder says in the report how many lines it would take, so that the next orchestrator can judge a ticket of its own.
 - 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session; lands on dev only
+- 2026-12-31, orchestrator: paths set to 'agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml, agents/orchestrator/reference.py, docs/ops/reference/queue-and-locks.md' (it was 'agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py, agents/config/resources.yaml').
+- 2026-12-31, orchestrator: Two files added to the ticket's own: the script that writes the reference pages holds a fingerprint of the function that changes, and its page is written from it; without both, its check and its tests fail. No owner's yes is recorded here, so the list may gain them. The orchestrator put the new fingerprint in and ran the script in the builder's worktree, before the review.
