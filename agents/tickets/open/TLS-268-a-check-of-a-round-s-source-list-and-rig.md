@@ -3,7 +3,7 @@ id: TLS-268
 team: tools
 owner_team: engineering
 title: A check of a round's source list and rights list
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: `agents/teams/research.md` (the columns of `sources.csv` and `rights.c
 depends_on: -
 paths: agents/orchestrator/research_check.py, agents/orchestrator/tests/test_research_check.py, agents/teams/research.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_research_check
 tokens: 0
 ---
@@ -50,3 +50,8 @@ and every proposals file's citations against the source list. It only reads and 
 - 2026-12-31, orchestrator: The owner's second answer on this rule (Dec 31, 12:28 UTC, point 63): Heavily recommended: list + script. Each piece gets a row: maker, source, licence, and whether we may change it and pass it on. A script checks the list before anything is proposed for the game. [The option the owner chose, as it was put to them on Dec 31; answered at 12:28 UTC.]
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built today on the owner's yes, in a worktree of its own
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 5bffbd48d125be210a40e60f1d94e8589d138b41: The last must-fix and should-fix are answered: joined addresses are all named, archive addresses stay whole, lettered and roman lists are read and a two-cell `uses` table row is refused. 19 tests pass. Only far-fetched forms and the merge's documents remain.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Three looks: the first (12:56 UTC) found that a `uses:` line in bold, a list or a quote was passed in silence, the second (13:00) that an address joined to a listed one by brackets was lost; both are put right and held by tests. The words for four documents were put in by the orchestrator at the merge.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
