@@ -131,6 +131,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_GoSeeRival::
 LittlerootTown_ProfessorBirchsLab_EventScript_AgreeToSeeRival::
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou, MSGBOX_DEFAULT
 	typeline LINE_BIRCH_MENTOR @ Monotype: who the mentor in OLDALE is, before they are met (TXT-031)
+	typeline LINE_BIRCH_QUESTS @ Monotype: where the quest log is, and what it tells (TXT-038)
 	clearflag FLAG_HIDE_ROUTE_101_BOY
 	setvar VAR_BIRCH_LAB_STATE, 3
 	releaseall

@@ -1878,6 +1878,39 @@ static bool32 TextContains(const u8 *text, const u8 *part)
     return FALSE;
 }
 
+// TXT-038: where Prof. Birch names the mentor he also names the menu's QUESTS: no scene of the first hour did.
+TEST("Monotype: Prof. Birch names QUESTS in the lab, for every type")
+{
+    extern const u8 LittlerootTown_ProfessorBirchsLab_EventScript_AgreeToSeeRival[];
+    extern const u8 LittlerootTown_ProfessorBirchsLab_EventScript_DeclineSeeingRival[]; // the script after it
+    void ScrCmd_typeline(struct ScriptContext *ctx);
+    u8 text[400];
+
+    StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW"));
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        bool32 said = FALSE;
+
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        // The lines about the type that the scene calls: the byte after each `typeline` is the line's id.
+        for (const u8 *script = LittlerootTown_ProfessorBirchsLab_EventScript_AgreeToSeeRival;
+             script < LittlerootTown_ProfessorBirchsLab_EventScript_DeclineSeeingRival; script++)
+        {
+            if (!Script_MatchesCallNative(script, ScrCmd_typeline, TRUE) || !BufferMonotypeStoryLine(script[5]))
+                continue;
+            StringCopy(text, gStringVar4);
+            if (TextContains(text, COMPOUND_STRING("QUESTS")))
+            {
+                EXPECT(TextFits(text));
+                said = TRUE;
+            }
+        }
+        EXPECT(said);
+    }
+}
+
 // The log counts what is caught; Birch must say that number too, and the milestone as what the reward is for.
 TEST("Monotype: Prof. Birch and the quest log give the same count of kinds caught")
 {
@@ -2472,6 +2505,7 @@ TEST("Monotype: every line about the player's type fits the message box, for eve
     PARAMETRIZE { first = 0; } // in thirds: all types at once passes the test's time limit
     PARAMETRIZE { first = 7; }
     PARAMETRIZE { first = 14; }
+    StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WWWWWWW")); // the longest a line with {PLAYER} can get
     for (type = first; type < min(first + 7, NUMBER_OF_MON_TYPES); type++)
     {
         VarSet(VAR_MONOTYPE, type);
