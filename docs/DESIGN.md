@@ -44,7 +44,9 @@ the game still waits for the owner's yes.
 ## Core rules
 - Only Pokémon with the player's type stay in the party; others go to the PC, and the game says why. A Pokémon
   that would evolve or change form out of the type is warned about or blocked.
-- Field moves need only their Badge (Fly from Badge 3). Dig and Rock Smash too.
+- Field moves need only their Badge; no Pokémon has to learn an HM: Cut 1, Flash 2, Rock Smash and Fly 3, Strength 4,
+  Surf 5, Dive 7, Waterfall 8 (with eight, Dig too; Secret Power needs only its gift on Route 111). The HMs are handed
+  over where Emerald has them, to teach the move for battle.
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
 - **Wild levels follow the team**: a wild Pokémon is never more than 4 levels under the party's
   strongest, up to a level per Badge (`sNextAces`): 11 before Badge 1, 16 before Badge 2, then 2 under the next Gym's ace
@@ -92,7 +94,8 @@ the game still waits for the owner's yes.
 - **Mentor**: six scenes with gifts, in this order: an early same-type TM, the type's held item, a strong same-type TM
   (75 power or more), then two TMs against the rival's type (Dragon and Fairy get the strong one, Dragon Claw or
   Dazzling Gleam, second and the item third, because they lost the most before Badge 3). Where each scene plays and what
-  is said is in [`STORY.md`](STORY.md#before-badge-1).
+  is said is in `STORY.md`: [scene 1](STORY.md#before-badge-1), [2 and 3](STORY.md#badges-1-to-4),
+  [4 and 5](STORY.md#badges-5-to-7), [6](STORY.md#after-badge-8-the-road-to-the-league).
 - **The advice before a Gym** (owner, Dec 28; it was a free TM, and now the mentor hands over nothing): the Leader's
   type, then two or three Pokémon of the type the player can catch by then, with the place where the grass has them, and
   for each a TM the Mart sells at that Badge count, for the player to buy (1000 to 5000 a TM; Dewford has no Mart, so
@@ -120,12 +123,12 @@ the game still waits for the owner's yes.
   every game has one there before the League (121 of 126 in round 4); in round 5 it was two of five Pokémon in the League and a
   quarter of them at Tate & Liza (`agents/results/real_teams_r5b.md`). It is part of the player feeling powerful, and the
   real games' win rates include it; so do the simulator's, whose teams have it as often.
-- **Three trials** (Badges 3, 5, 7; all three are needed for the Sky Pillar): guardian, relic, Master Ball. Beaten or
-  caught, the guardian joins (to the PC when the party is full, and the game says so). The relics are the type's Plate,
-  then the guardian's Mega Stone with the Mega Ring, then the Poké Flute. A guardian meets the player at the party's
-  average level (25, 36 or 46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed
-  level). Its aura counts only in the battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or
-  2 hits felled them before).
+- **Three trials** (Badges 3, 5, 7): at each, a guardian Pokémon of the player's type waits in a place that fits it,
+  and there is a relic and a Master Ball. Beaten or caught, the guardian joins (to the PC when the party is full, and the
+  game says so). The relics are the type's Plate, then the guardian's Mega Stone with the Mega Ring, then the Poké Flute.
+  A guardian meets the player at the party's average level (25, 36 or 46 at least) with perfect IVs, and joins like that
+  (it joins the party, so no high fixed level). Its aura counts only in the battle: +1 to +2 a stat at the first trial,
+  +2 to +3 at the second and third (1 or 2 hits felled them before).
 - **Trying the Mega** (owner, Dec 26): after the second trial the mentor lends the guardian its stone for one short
   practice fight that costs and gives nothing (`app/src/monotype/practice.c`): the Bag is shut, the foe holds on at 1 HP
   through a first turn without the Mega, the party, money and Pokédex are as before afterwards, and a loss ends it with a
@@ -133,10 +136,16 @@ the game still waits for the owner's yes.
   at a Gym tip or at the Totem Den.
 - **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
   cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
-- **Quest log** (QUESTS in the start menu, or SELECT there): Next Step (a line for each step of the story and after the credits, `docs/STORY.md`), the mentor (always the next meeting, from Oldale to the goodbye
-  in Littleroot: who, where, when and what for; the order is in `GetMentorMeeting`, `mentor.c`), Field Moves (each move's Badge, where its HM is), the trials (from the first one on), rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
-  (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands. Before the League Next Step
-  shows the League's two counts, and inside the League it names the next opponent and counts the Elite Four beaten.
+- **Quest log** (QUESTS in the start menu, or SELECT there): Next Step (a line for each step of the story and after the
+  credits, `docs/STORY.md`), the mentor (always the next meeting, from Oldale to the goodbye in Littleroot: who, where,
+  when and what for; the order is in `GetMentorMeeting`, `mentor.c`), Field Moves, the trials (from the first one on),
+  rewards to collect and side quests. One full page (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE
+  marks, the text of the chosen quest below. Field Moves is there from the start: it names the next Badge's moves first,
+  says that the Badge alone is enough, and where the HMs within reach are. A trial's entry says where on the route or in
+  the town its guardian stands. With all eight Badges, Legends is listed right under Next Step: the places still open,
+  the ruins with their routes, the storm, and, while their doors are shut, how to open the ruins. Until the League's two
+  demands are met, Next Step shows both counts and the Leaders still to beat (and, while spots are missing, says to press
+  Down for Legends). Inside the League it names the next opponent and counts the Elite Four beaten.
 - **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;
   an older save's bag is moved over once when it loads (`UpdateOldBagLayout`, `app/src/item.c`).
 - **TM pocket:** the move's type in a box of its colour, and in place of the bag's picture and the disc the whole party:
@@ -156,8 +165,8 @@ the game still waits for the owner's yes.
 - **Pokédex rewards** every 25 caught, and a Master Ball for all of the
   type's kinds; **in-game trades** stay inside the type.
 - **Totem Den**, a small clearing of its own (map `TotemDen`) behind the gap in the trees at Route 118's west end, from
-  Badge 3, once a day: the totem in a ring of flowers and tall grass, at the den's own level (Lv66 after the League), and
-  the mentor near the entrance, who does Hyper Training for a Bottle Cap (the list says where each stat stands, MAX or
+  Badge 3, once a day: a totem Pokémon of the player's type in a ring of flowers and tall grass, at the den's
+  own level (Lv66 after the League), and the mentor near the entrance, who does Hyper Training for a Bottle Cap (the list says where each stat stands, MAX or
   its IV out of 31; picking a MAX stat goes back to the list). The den lies in shade, as Petalburg Woods does (the
   owner's pick), and the battle is drawn in tall grass.
 - **DexNav** (R on the Pokédex list, on maps with wild
@@ -246,7 +255,7 @@ the game still waits for the owner's yes.
   Lv51 to 52, Archie's 47 to 50, each with a second held item. At the old levels (ace 44) players won 99% of first tries.
   They stay easier than a Leader: about 85 to 90% of first tries.
 - **Levels after Badge 8**: legendary spots 50 to 55 (Cave of Origin 50, Desert Ruins 51, Island Cave 52, Ancient
-  Tomb 53, Terra Cave 54, Marine Cave 55), their grunts 48 to 54, Maxie 53, Archie 55, Leader
+  Tomb 53, Terra Cave 54, Marine Cave 55), their grunts 48 to 54, Maxie's ace 53, Archie's 55, Leader
   rematches (six Pokémon, one per Leader a day) 60 (ace 62; up four on the owner's word, Dec 27: players arrive at Lv60 to 68), Victory Road 54 to 57, Wally 62 with a Mega, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 71, 70,
   Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula, before the rematches went up, a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does

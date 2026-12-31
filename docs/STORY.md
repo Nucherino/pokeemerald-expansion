@@ -50,8 +50,8 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
    early Pokémon. [p] Until then the west exit walks you back; Next Step sends you to Dad's Gym, and after it through Petalburg
    Woods to Rustboro.
    - The exchange aide in the Center says "A TRAINER like you? Take this one!" where
-     [Petalburg's gift](DESIGN.md#systems) waits; Next Step tells of it, after Dad's Gym, with the way to Rustboro
-     (there, with Roxanne's Gym). [x]
+     [Petalburg's gift](DESIGN.md#systems) waits; Next Step tells of it, after Dad's Gym, while it waits, with
+     the way to Rustboro (there, with Roxanne's Gym). [x]
 7. **The first routes.** The grass has [the early wild kinds](DESIGN.md#pokémon-and-moves) of the player's type.
 8. **Rustboro's Gym.** No mentor before it (Oldale's scene had the advice). Before Gyms 2 to 8 the mentor waits in the Gym
    town's Center until that Badge is won, with [the advice before a Gym](DESIGN.md#systems). [x] **A lost Gym or rival
@@ -77,7 +77,8 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
 13. **Badge 3 (Wattson).** Fly works from this Badge (Emerald: Badge 6). The mentor phones as each trial opens, the first now, and
     nobody speaks of trials before this (the quest log's Three Trials entry appears when the trial opens). The
     [Totem Den](DESIGN.md#systems) opens. [t x]
-14. **[The three trials](DESIGN.md#systems).** The second trial's line says to have the guardian hold its stone and to
+14. **The three trials.** Each is a guardian to fight or catch, which then joins and leaves a reward
+    ([the trials](DESIGN.md#systems)). The second trial's line says to have the guardian hold its stone and to
     press START when picking a move. Straight after it the mentor appears for [the practice fight](DESIGN.md#systems)
     and calls out to press START. Where the place is New Mauville, the quest log says that Wattson has its key. The quest
     log names the place of the next trial, and so does Wallace (Cave of Origin, Sky Pillar) while one is missing. A
@@ -118,9 +119,7 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
 ## After Badge 8: the road to the League
 The levels from here on are under [Bosses and balance](DESIGN.md#bosses-and-balance).
 
-26. **Juan** says what the League now asks. The quest log counts both parts and names the Leaders still to beat; a
-    new entry, Legends, listed right under Next Step (which says to press Down for it), names the places still open
-    (the ruins with their routes, the storm, and, while their doors are shut, how to open the ruins).
+26. **Juan** says what the League now asks, and [the quest log](DESIGN.md#systems) takes it up.
 27. **Six legendary spots**, each with a legendary of the player's type (strong regular Pokémon where a type
     runs out): Cave of Origin, Desert Ruins, Island Cave, Ancient Tomb, Terra Cave,
     Marine Cave. The three ruins' doors open from the Sealed Chamber: Dive in the calm water amid Route 134's
@@ -160,10 +159,7 @@ The levels from here on are under [Bosses and balance](DESIGN.md#bosses-and-bala
   aide says the Professor is done. [x]
 - **Emerald's four in-game trades** ask for an early catch of the type and give one found later.
 - **Quest log**: what it holds is under [Systems](DESIGN.md#systems). **DexNav**: R on the Pokédex list.
-- **Field moves** need only their Badge; no Pokémon has to learn an HM: Cut 1, Flash 2, Rock Smash and Fly 3, Strength 4,
-  Surf 5, Dive 7, Waterfall 8 (with eight, Dig too; Secret Power needs only its gift on Route 111). The HMs are handed
-  over where Emerald has them, to teach the move for battle. The quest log's **Field Moves** entry, there from the
-  start, names the next Badge's moves first, says that the Badge alone is enough, and where the HMs within reach are.
+- **Field moves** need no HM learned: [the rule and each move's Badge](DESIGN.md#core-rules).
 - **A lost boss fight** has [its own rule for money](DESIGN.md#bosses-and-balance).
 
 ## What the agents' tools know (`agents/mcp/play/story.py`)
