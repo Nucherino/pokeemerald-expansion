@@ -3,7 +3,7 @@ id: TLS-209
 team: tools
 owner_team: engineering
 title: The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from QA of batch I
 evidence: QA of DOC-026 at `a02565ae` (its line in that ticket's Log, Dec 30): with `PYTHONUNBUFFERED=1`, which the cloud machine sets, `test_a_reader_that_stops_early` of `tests/tools_check.py` still passes with `flush=True` taken out of `tests/docs_check.py`; without the variable it fails, as it should
 depends_on: -
 paths: tests/tools_check.py
-assignee: -
+assignee: coder-207
 reviewer: -
 tests: python3 tests/tools_check.py DocumentsSince; python3 tests/tools_check.py
 tokens: 0
@@ -46,3 +46,5 @@ loosened, no test is removed, the script is not touched.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-am.md.
 - 2026-12-30, orchestrator: Filed from QA of DOC-026 (its should-fix, Dec 30). Approved by the orchestrator under the owner's answer of Dec 30, 16:25 UTC (the ledger, O29): it makes one test stronger and changes no rule, no script and no expectation of another test. The file is under the guards `check-scripts` and `test-folders`: the push that carries it needs a second party's word. Built in the line of the tickets that change the same file (TLS-195, TLS-197, TLS-153, TLS-161), one after another.
 - 2026-12-30, the orchestrator: proposed to approved. a test made stronger, which a QA finding asks for; no rule, script or other expectation changes (O27, O29)
+- 2026-12-31, orchestrator: assignee set to 'coder-207' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. one builder (coder-207) in a worktree of its own; its one path is no other ticket's that is being built (TLS-216, which changed the same file, is in review)
