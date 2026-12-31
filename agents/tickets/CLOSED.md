@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (413)
+## Complete (418)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -16,6 +16,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-046](archive/DOC-046-the-sentences-qa-s-last-pass-found-untru.md) | docs | documentation | The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages | high | 1 | normal |  | doc-keeper-230 | code-reviewer |
 | [DOC-053](archive/DOC-053-the-next-session-s-prompt-says-what-a-fr.md) | docs | documentation | The next session's prompt says what a fresh copy needs, and its opening questions carry their options | high | 1 | normal |  | orchestrator | code-reviewer |
 | [DOC-054](archive/DOC-054-one-page-says-where-each-thing-of-the-ga.md) | docs | documentation | One page says where each thing of the game is, how it is changed and what limits it | high | 1 | normal |  | doc-keeper | code-reviewer |
+| [DOC-055](archive/DOC-055-the-design-document-says-where-the-game.md) | docs | engineering | The design document says where the game is going | high | 1 | small | **yes** 2026-12-31 | orchestrator | code-reviewer |
+| [DOC-056](archive/DOC-056-lines-of-the-design-story-and-workflow-p.md) | docs | engineering | Lines of the design, story and workflow pages that no longer hold are put right | high | 1 | small |  | orchestrator | code-reviewer |
+| [DOC-057](archive/DOC-057-the-teams-guides-hold-the-owner-s-answer.md) | docs | engineering | The teams' guides hold the owner's answers of Dec 31 | high | 1 | small | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-098](archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | engineering | A refused run folder has a time limit and a failure state; no job retries without end | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-099](archive/TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | engineering | fleet.sh play starts players only for a validated, authorized job | high | 1 | normal |  | orchestrator | code-reviewer |
@@ -49,6 +52,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-261](archive/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 | code-reviewer |
 | [TLS-262](archive/TLS-262-a-round-s-reports-answers-and-lost-place.md) | tools | engineering | A round's reports, answers and lost places sorted by team, and what no game met | high | 1 | normal |  | coder-220 | code-reviewer |
 | [TLS-271](archive/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  | coder | code-reviewer |
+| [TLS-281](archive/TLS-281-the-launcher-keeps-a-game-s-save-at-each.md) | tools | player-experience | The launcher keeps a game's save at each new Badge | high | 1 | hard | **yes** 2026-12-30 | senior-coder | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |
@@ -86,6 +90,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-035](archive/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 | code-reviewer |
 | [DOC-036](archive/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-041](archive/DOC-041-the-picture-of-the-rounds-shows-the-cycl.md) | docs | documentation | The picture of the rounds shows the cycle, an idea round and what each team reads from a play test | normal | 1 | small |  | orchestrator | code-reviewer |
+| [DOC-043](archive/DOC-043-the-guide-of-a-proposal-round-says-what.md) | docs | documentation | The guide of a proposal round says what the orchestrator does when a step did not finish | normal | 1 | small | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [DOC-048](archive/DOC-048-two-sentences-and-one-picture-that-the-l.md) | docs | documentation | Two sentences and one picture that the last readers found incomplete | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-049](archive/DOC-049-one-sentence-of-the-next-session-s-promp.md) | docs | documentation | One sentence of the next session's prompt and the order in the architecture picture | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-050](archive/DOC-050-the-next-session-s-prompt-names-the-foll.md) | docs | documentation | The next session's prompt names the follow-up tickets that wait for the owner's answer | normal | 1 | small |  | orchestrator | code-reviewer |

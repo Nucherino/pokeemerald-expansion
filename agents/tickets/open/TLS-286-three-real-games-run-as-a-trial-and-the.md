@@ -3,7 +3,7 @@ id: TLS-286
 team: tools
 owner_team: engineering
 title: Three real games run as a trial, and the settings, the job list and their tests say so while it runs
-status: proposed
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -50,3 +50,5 @@ the approval is gone again when it is over.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: 3 short games [Three types, only to the 2nd Badge. Shows that starting, saving, questions and collecting work before your next session relies on them.] (ledger O99, 12:16 UTC). Heavily recommended: Haiku, high [For the trial of three games, one cloud machine, to the 2nd Badge, each game limited to 2.5 million tokens, valid today only.] (ledger O126, 12:43 UTC)."
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes is recorded (O99 and O126, Dec 31)
+- 2026-12-31, orchestrator: approved to implementing. TLS-130 and TLS-287, which share its paths, are merged and in review

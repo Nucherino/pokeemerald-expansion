@@ -3,7 +3,7 @@ id: TLS-130
 team: tools
 owner_team: engineering
 title: A players job runs no more emulators than its kind counts, and starts only itself
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -55,3 +55,8 @@ it waits for the owner's yes.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built now: TLS-281 is merged; the owner's yes of Dec 31
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit e75c2995b621a62f528c0122700a9e5c599f9e89: Every older refusal of the play line stands; the new J and JOB= refusals only add. The added WORKFLOWS words say what the count of four holds back, both ways. The four new tests fail without the change; scheduler, locks, run_job and sim_jobs tests passed.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Its one note (J is held only where a kind has an integer count) stays: the file's own rule says so. Merged with TLS-287, whose test helper the orchestrator put right in the reviewer's words after its first look.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

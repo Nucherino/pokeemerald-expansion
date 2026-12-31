@@ -3,7 +3,7 @@ id: TLS-281
 team: tools
 owner_team: player-experience
 title: The launcher keeps a game's save at each new Badge
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -55,6 +55,7 @@ here does it.
   `agents/saved_runs/` (packed by git) and stands in the Log.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -70,3 +71,6 @@ here does it.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The growth the ticket asks for, measured by the builder with git pack-objects on the 126 stored saves: one save median 7.3 KB, largest 8.9 KB; at eight a game about 1.05 MB for 18 games (at most 1.3) and 7.4 MB for 126 (at most 9.0); packed together about 0.5 and 3.4 MB. The reviewer packed the 126 stored saves together: 467,512 bytes, about 3.7 KB each. A game that ends at Badge N usually has no save for Badge N: the next save in the game is what is kept. The builder saw one failure of the whole test file that it could not name (its log was gone); it did not come back in its three later runs, nor in the reviewer's.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 2ef09786636f9d052f09dbdc6c9df5412fe6a699: QA at 2ef09786: tools check 214 OK (4 skipped), orchestrator tests 888 OK, all 12 new tests fail on the old code, 126 stored saves parse with matching Badges. Nothing found that stops or spoils a normal session. Four notes.
+- 2026-12-31, orchestrator: The line above: QA's own words. Its notes: a saved copy with a game.sav and no status.json (a save cut between the two copies) is refused for good, as the ticket asks; keep_badge's message can itself fail when the launcher's output cannot be written; a game from before this change gets a badges/list.json with empty rows when it is saved again; the guide's 'less than half once packed' is put right with DOC-056 (126 saves of different games packed together: 50.6% of their single sizes).
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

@@ -10,5 +10,7 @@ owner's picks) belongs to the next session.
 | `evidence/` | tables made by scripts from the game's files and round 4's stored games, before any agent read |
 | `audit/` | one paper a part of a team: what is there, what is weak, what is not known |
 | `research/` | one paper a team: what other hacks do and what their players say |
+| [`checks.md`](checks.md) | what five checkers found when they looked the papers' claims up: read a paper together with its part here |
+| [`pages-for-the-owner.md`](pages-for-the-owner.md) | twelve pages the researchers could not open, for the owner's own browser |
 | `sources.csv`, `rights.csv` | every source read, and every piece of art from outside with its rights ([research.md](../../teams/research.md)) |
 | `ledger.md` | the round's own ledger: agents, seats, costs, decisions, what is open |

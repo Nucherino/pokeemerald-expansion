@@ -38,3 +38,4 @@ The comments only; no number changes. The tables of levels that a longer campaig
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-d.md.
+- 2026-12-31, orchestrator: One more comment of the same kind, found by the reviewer of DOC-056: app/src/monotype/monotype.c:324 says '8 under it for the three Leaders raised later (Winona, Tate and Liza, Juan)'; Juan's wild level is 10 under his ace (57 - 8 = 49 against 59).

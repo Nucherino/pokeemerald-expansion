@@ -3,7 +3,7 @@ id: TLS-240
 team: tools
 owner_team: engineering
 title: After a mistaken fresh start on a replaced machine a restored saved game is never backed up again
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -52,3 +52,8 @@ read or written. It changes scripts that write saved games: the owner's yes.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. TLS-226 is merged and in review; the worktree stands on it
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 595229abff0c08b382fdb364c656c6850a8b2874: Accepted: restore drops the stale facts, totals cannot fall, the backup's refusal condition is unchanged, the new report heading is correct; both new tests fail on the old scripts. Notes only: a saved state without started leaves the restored game without facts; TLS-233 must judge the recorded ROM.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Merged with the sentence its reviewer worded for the players' guide (a saved game whose status.json has no facts yet gets none).
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
