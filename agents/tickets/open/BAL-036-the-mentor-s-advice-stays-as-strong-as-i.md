@@ -56,3 +56,4 @@ The owner has chosen. For 2 or 3: in the what-if's table the types with three or
 - 2026-12-31, the orchestrator: tests set to 'python3 tests/docs_check.py' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, orchestrator: The owner's yes named no choice of the three. Read as the lead's pick, choice 1: the advice stays as it is, nothing is built and nothing is measured. Told to the owner on Dec 31, 2026 with the offer to name another.
