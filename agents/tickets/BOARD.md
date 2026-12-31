@@ -17,12 +17,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-059](open/DOC-059-the-guides-for-engineers-and-students-kn.md) | docs | engineering | The guides for engineers and students know today's tools | normal | 1 | normal |  | doc-keeper |  |
 | [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** 2026-12-31 | infrastructure-programmer | code-reviewer |
 
-## Approved (31)
+## Approved (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** 2026-12-31 |  |  |
 | [TLS-269](open/TLS-269-the-interviewer-offers-a-topic-only-from.md) | tools | player-experience | The interviewer offers a topic only from what a running session showed, and its tests read the brief as built | high | 1 | small |  |  |  |
+| [TLS-291](open/TLS-291-the-interviewer-asks-a-short-game-too.md) | tools | engineering | The interviewer asks a short game too | high | 1 | small |  |  |  |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [TLS-160](open/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 |  |  |
@@ -53,7 +54,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (29)
+## Proposed (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -69,6 +70,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-250](open/TLS-250-the-evidence-check-after-the-audit-the-a.md) | tools | engineering | The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file | normal | 1 | small | **yes** |  |  |
 | [TLS-274](open/TLS-274-a-run-whose-lock-record-could-not-be-wri.md) | tools | engineering | A run whose lock record could not be written does not end with the command's own 0 | normal | 1 | small | **yes** |  |  |
 | [TLS-279](open/TLS-279-the-simulator-s-fingerprint-of-a-fight-l.md) | tools | engineering | The simulator's fingerprint of a fight leaves out the program that steers the emulator | normal | 1 | small | **yes** |  |  |
+| [TLS-292](open/TLS-292-a-game-that-ends-at-its-end-badge-leaves.md) | tools | engineering | A game that ends at its end Badge leaves the save of that Badge and its closing review | normal | 1 | normal |  |  |  |
+| [TLS-294](open/TLS-294-a-round-s-working-papers-ask-only-the-qu.md) | tools | engineering | A round's working papers ask only the quick checks | normal | 1 | small | **yes** |  |  |
 | [BUG-019](open/BUG-019-catch-names-the-pok-mon-it-caught-when-i.md) | bugs | player-experience | `catch` names the Pokémon it caught when it is asked during the evolution after a catch | low | 2 | small |  |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [TLS-280](open/TLS-280-two-role-files-forbid-the-one-ticket-com.md) | tools | engineering | Two role files forbid the one ticket command that their checks need | low | 2 | small | **yes** |  |  |
@@ -86,6 +89,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-276](open/TLS-276-the-digest-s-pairing-test-fails-and-no-l.md) | tools | engineering | The digest's pairing test fails, and no longer skips, when the interviewer's table of topics is missing | low | 1 | small | **yes** |  |  |
 | [TLS-278](open/TLS-278-the-checks-of-the-players-tools-hand-the.md) | tools | engineering | The checks of the players' tools hand their own network settings to the tool server they start | low | 1 | small | **yes** |  |  |
 | [TLS-290](open/TLS-290-two-leftovers-of-a-broken-start-a-mistak.md) | tools | engineering | Two leftovers of a broken start: a mistaken start's session logs after a restore, and a half-written table | low | 1 | small |  |  |  |
+| [TLS-293](open/TLS-293-the-keeper-of-a-play-machine-finds-the-a.md) | tools | engineering | The keeper of a play machine finds the author where the clone holds only its own branch | low | 1 | small |  |  |  |
 
 ## Closed
 

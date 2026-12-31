@@ -1,0 +1,20 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FIGHTING, starter RIOLU:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Start: Riolu (Fighting) L6. Beat rival May on R103 (Togepi). Got Pokedex, DexNav, Exp Share, 5 Poke Balls from Birch. Next: Petalburg Gym (Dad, Norman) via Route 102. Need to catch Fighting-types only.
+- [0:24, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: RIOLU:13. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:26, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to ROXANNE_1: GEODUDE:8 AMAURA:9 NOSEPASS:11. Party: RIOLU:14.
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: RALTS:10. Party: RIOLU:14.
+- [0:31, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 2. Party: RIOLU:14. Theirs: GEODUDE:8 AMAURA:9 NOSEPASS:11.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:33, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: RIOLU:15.
+- [0:34, 1 badges, RustboroCity_Gym] [Rustboro City] Beat ROXANNE with Riolu L14->15 (Metal Claw works, it's super effective vs Rock). STONE BADGE 1. Got TM06 Rock Tomb. Party is only Riolu, so need Fighting catches: Machop seen (Pokedex 'seen', not caught). Next: catch Fighting types (Machop, Mankey, Makuhita etc.) and go to Dewford/Petalburg Gym (Norman, Normal type). Riolu's move list is weak; consider TM for variety.
+- [0:41, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to JOHNSON: SHROOMISH:8 LOTAD:8. Party: RIOLU:16.
+- [0:43, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to a wild Pokémon: MACHOP:12. Party: RIOLU:16.
+- [0:44, 1 badges, Route116] (auto) Caught: MACHOP:12. Party: RIOLU:17 MACHOP:12.
+- [0:45, 1 badges, RustboroCity_PokemonCenter_1F] Caught MACHOP L12 on Route 116 (Great Ball). Party: Riolu L17, Machop L12. Healed in Rustboro PC. Next: catch more Fighting types (Mankey, Machop, etc.), then Petalburg Gym (Norman). Need Poke Balls restock (1 Great Ball left, 5 Poke Balls).
+- [1:02, 1 badges, PetalburgWoods] (auto) Caught: MAKUHITA:14. Party: RIOLU:18 MACHOP:14 MAKUHITA:14.
+- [1:02, 1 badges, PetalburgCity_PokemonCenter_1F] Caught MAKUHITA L14 in Petalburg Woods (Poke Ball). Party: Riolu L18, Machop L14, Makuhita L14. Healed in Petalburg PC. Got Devon Parts back from Grunt in Rusturf Tunnel, beat May (Wigglytuff/Togepi) on Route 116/Rustboro. Next: Norman's gym (Petalburg) or Briney boat to Dewford/Brawly. Riolu gets KO'd fast by wild Makuhita; heal often.
+- [1:03, 1 badges, PetalburgCity_PokemonCenter_1F] Norman's gym opens at 4 badges (Dad says). Next: Mr Briney at Route 104 cottage -> Dewford, Brawly's gym. Party Riolu L18, Machop L14, Makuhita L14.
+- [1:10, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: MACHOP:16 MAKUHITA:14 RIOLU:19. Theirs: MEDITITE:12 MIENFOO:12 MACHOP:12 MAKUHITA:15.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:12, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: MACHOP:16 MAKUHITA:15 RIOLU:19.
+- [1:12, 2 badges, DewfordTown_Gym] Won Knuckle Badge (2 of 8) vs Brawly in Dewford, Machop L16, Makuhita L14, Riolu L19. Run reached its goal per tool: RUN OVER. Note for successors: Norman gym needs 4 badges; Briney sails Route 104 cottage -> Dewford.

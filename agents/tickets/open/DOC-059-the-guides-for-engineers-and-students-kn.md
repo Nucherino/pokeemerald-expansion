@@ -13,7 +13,7 @@ seen: 1
 found_by: Two documents of the audit's second close-out (Dec 31, 2026)
 evidence: agents/tickets/archive/TLS-130-a-players-job-runs-no-more-emulators-tha.md
 depends_on: -
-paths: docs/ops/diagrams/3-who-may-start-what.md, docs/ops/README.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/reference/teams.md, docs/ops/reference/unsafe-paths.md, docs/learn/README.md, docs/learn/explanation/3-machines-that-fail.md, agents/results/audit-dec30/risks.md
+paths: docs/ops/diagrams/3-who-may-start-what.md, docs/ops/README.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/reference/teams.md, docs/ops/reference/unsafe-paths.md, docs/learn/README.md, docs/learn/explanation/3-machines-that-fail.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/learn/diagrams/4-locks-and-failures.md, agents/results/audit-dec30/risks.md
 assignee: doc-keeper
 reviewer: -
 tests: python3 tests/docs_check.py
@@ -46,3 +46,4 @@ pointer to the new tools where a reader looks for them.
 - 2026-12-31, orchestrator: assignee set to 'doc-keeper' (it was '-').
 - 2026-12-31, orchestrator: paths set to 'docs/ops/diagrams/3-who-may-start-what.md, docs/ops/README.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/reference/teams.md, docs/ops/reference/unsafe-paths.md, docs/learn/README.md, docs/learn/explanation/3-machines-that-fail.md, agents/results/audit-dec30/risks.md' (it was 'docs/ops/diagrams/3-who-may-start-what.md, docs/ops/reference/unsafe-paths.md, docs/ops/README.md, docs/learn/README.md').
 - 2026-12-31, orchestrator: approved to implementing. the documents' keeper wrote it in a worktree of its own
+- 2026-12-31, orchestrator: paths set to 'docs/ops/diagrams/3-who-may-start-what.md, docs/ops/README.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/reference/teams.md, docs/ops/reference/unsafe-paths.md, docs/learn/README.md, docs/learn/explanation/3-machines-that-fail.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/learn/diagrams/4-locks-and-failures.md, agents/results/audit-dec30/risks.md' (it was 'docs/ops/diagrams/3-who-may-start-what.md, docs/ops/README.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/reference/teams.md, docs/ops/reference/unsafe-paths.md, docs/learn/README.md, docs/learn/explanation/3-machines-that-fail.md, agents/results/audit-dec30/risks.md').

@@ -1,0 +1,1 @@
+- [0:28, 1 badges, Route104] Where can I catch wild Steel-type Pokémon (Aron, Magnemite, Beldum, Skarmory etc.) early in Hoenn, after Rustboro Gym?

@@ -1,0 +1,19 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type STEEL, starter TINKATINK:5. In Prof. Birch's lab in Littleroot.
+- [0:07, 0 badges, LittlerootTown_ProfessorBirchsLab] Run steel-average-0-trial31. Starter Tinkatink (Fairy/Steel) L6. Beat rival May on Route 103 (Charmander), got Pokedex, DexNav, Exp Share, 5 Poke Balls. Next: Petalburg Gym (Norman, father) via Route 102. Team must be Steel-type: catch Steel Pokemon (Magnemite, Aron, Skarmory etc.).
+- [0:12, 0 badges, PetalburgCity_PokemonCenter_1F] Got Skarmory (Steel/Flying, L5) from Birch's aide in Petalburg PC. Wally caught the scripted wild Pawniard (not ours). Team: Tinkatink L8, Skarmory L5. Heading Route 104 -> Petalburg Woods -> Rustboro (Roxanne, Rock gym). Catch Steel types en route.
+- [0:23, 0 badges, RustboroCity_PokemonCenter_1F] [Resumed] Standing at Rustboro Gym entrance. Team: Tinkatink L12 (Fairy/Steel), Skarmory L8. Healing, then Roxanne (Rock gym). 0 badges.
+- [0:25, 0 badges, RustboroCity_Gym] (auto) Reached ROXANNE_1, try 1. Party: TINKATINK:12 SKARMORY:8. Theirs: GEODUDE:9 AMAURA:10 NOSEPASS:12.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Won against ROXANNE_1.
+- [0:27, 0 badges, RustboroCity_Gym] (auto) Badge 1 won. Party: TINKATINK:13 SKARMORY:9.
+- [0:27, 1 badges, RustboroCity_Gym] BADGE 1 (Stone Badge) from Roxanne, Rustboro. Tinkatink now L13, Skarmory L9. Obtained TM06 Rock Tomb (not steel, probably skip). Next: Devon/Rustboro Route, then Dewford/Mauville gyms; catch more Steel types (Aron, Magnemite, Beldum, Probopass etc.).
+- [0:41, 1 badges, RustboroCity_DevonCorp_3F] Got Devon Parts from Grunt in Rusturf Tunnel (Team Aqua), got Letter + Pokenav from President Stone at Devon Corp 3F. Next: Mr Briney's cottage (Route 104) -> Dewford gym. Still need Steel catches (none caught yet beyond Skarmory). Tinkatink L15, Skarmory L11.
+- [0:46, 1 badges, RustboroCity_PokemonCenter_1F] (auto) Lost to MAY_RUSTBORO_TREECKO: TORKOAL:14 CHARMELEON:16. Party: SKARMORY:12 TINKATINK:16.
+- [0:46, 1 badges, RustboroCity_PokemonCenter_1F] Lost to MAY at Rustboro (Treecko rival, Torkoal L14 + Charmeleon L16 fire team; Skarmory L12 died to Dragon Breath). Whited out, healed. Taught Skarmory Rock Tomb (TM06, replaced Fury Attack). Plan: train Skarmory/Tinkatink to ~L18 on Route 104 / Petalburg Woods, catch Steel types (Aron, Magnemite, Beldum), then Mr Briney -> Dewford Brawly.
+- [0:47, 1 badges, Route104] (auto) Caught: PAWNIARD:12. Party: SKARMORY:13 TINKATINK:16 PAWNIARD:12.
+- [0:58, 1 badges, Route104] (auto) Caught: KLINK:13. Party: SKARMORY:15 TINKATINK:17 PAWNIARD:14 KLINK:13.
+- [1:33, 1 badges, Route104_MrBrineysHouse] Resumed at Mr Briney's cottage (Route 104). Team: Tinkatink L21, Skarmory L19, Pawniard L18, Klink L19. 1 badge. Next: Briney ferry to Dewford, Brawly gym.
+- [1:35, 1 badges, DewfordTown] Sailed Briney to Dewford (arrived). Letter for STEVEN in Dewford. Next: Brawly gym (Dewford). Team L17-21, 1 badge.
+- [1:38, 1 badges, DewfordTown_Gym] (auto) Reached BRAWLY_1, try 1. Party: TINKATINK:22 SKARMORY:20 PAWNIARD:18 KLINK:19. Theirs: SCRAGGY:14 CROAGUNK:14 MACHOP:13 MAKUHITA:16.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Won against BRAWLY_1.
+- [1:40, 1 badges, DewfordTown_Gym] (auto) Badge 2 won. Party: TINKATINK:22 SKARMORY:20 PAWNIARD:18 KLINK:19.
+- [1:41, 2 badges, DewfordTown_Gym] RUN OVER at Dewford Gym after Brawly (Knuckle Badge, 2 of 8). Team: Tinkatink L22 (fainted at the end), Skarmory L20, Pawniard L18, Klink L19. Ended by the tool, not by a loss.
