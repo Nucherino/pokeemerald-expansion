@@ -3975,10 +3975,13 @@ of them and no more:
 
 Two of them go past what the owner had been promised. The design text was to be shown "before it goes in" (O118); it was
 merged at 13:55 and has been on `master` since 15:00. The lines of `CLAUDE.md` were to be shown before they were
-committed (O11, O88), and the question of O113 said that they had been. At 16:28:24 UTC one message brought the owner all that still mattered, and the script finds it whole in the record. It said that several messages were not in the chat and that nothing had gone out, which was wrong for the reason above. The cause, written at 16:52, was itself cut in that way; it reached the record whole at 16:53:04, in one short line. The owner answered all seven questions on two cards at 16:42 and 16:44 UTC, with
-the design section's nine points and what the four lines say in front of them: both stay (O130 to O136). That the
-records called a message sent without a look at what had arrived counts as a slip of the orchestrator's (O78). The habit
-against it stands in `docs/HANDOFF.md`.
+committed (O11, O88), and the question of O113 said that they had been. At 16:28:24 UTC one message brought the owner
+all that still mattered, and the script finds it whole in the record. It said that several messages were not in the chat
+and that nothing had gone out, which was wrong for the reason above. The cause, written at 16:52, was itself cut in that
+way; it reached the record whole at 16:53:04, in one short line. The owner answered all seven questions on two cards at
+16:42 and 16:44 UTC, with the design section's nine points and what the four lines say in front of them: both stay (O130
+to O136). That the records called a message sent without a look at what had arrived counts as a slip of the
+orchestrator's (O78). The habit against it stands in `docs/HANDOFF.md`.
 
 **The owner's sixth reading.** 27% of the week was left, so 73% used, at 12:12:23 UTC. At that second the session's own
 count stood at 622.70M with each message once and 644.33M with the one-hour cache at 2 [V, `cost_dedupe.py`]. Section 8
@@ -4006,20 +4009,39 @@ the one fault of today's game that costs a player something (BUG-021).
 
 **The League against a team above its level** (`agents/results/rounds/league-above/`), under the owner's standing yes
 for simulator jobs on this machine (O95), for a number nobody had (O124): four jobs of the queue on this machine, 4,140
-fights, no tokens. In single fights against one of today's five, average hands win the first try in 85 of 100 at the aces' own level, 94 four levels above and 98 eight above (as 100 stands to 95 and to 90); weak hands 56 at level and 90 eight above, strong hands 84 and 98 [V: a QA agent's own count from the four tables, 4,140 rows, no cell short, doubled or missing]. All five in a row were not fought; multiplied out by type that is about 43, 75 and 89 of 100 in average hands [E]. The pages had first said that "the League" falls in 85, 94 and 98 of 100; QA and the prompt's reader both caught it at 17:03, and it was put right in seven pages. The owner had been told at 16:58 that today's League is no test "even 20 levels higher", which nobody had measured; the correction went out at 17:03 and again, with the numbers for all five, at 17:05. So aces at 90 alone do not give the owner the League they asked for; what play adds against aces at 95 is open.
+fights, no tokens. In single fights against one of today's five, average hands win the first try in 85 of 100 at the
+aces' own level, 94 four levels above and 98 eight above (as 100 stands to 95 and to 90); weak hands 56 at level and 90
+eight above, strong hands 84 and 98 [V: a QA agent's own count from the four tables, 4,140 rows, no cell short, doubled
+or missing]. All five in a row were not fought; multiplied out by type that is about 43, 75 and 89 of 100 in average
+hands [E]. The pages had first said that "the League" falls in 85, 94 and 98 of 100; QA and the prompt's reader both
+caught it at 17:03, and it was put right in seven pages. The owner had been told at 16:58 that today's League is no test
+"even 20 levels higher", which nobody had measured; the correction went out at 17:03 and again, with the numbers for all
+five, at 17:05. So aces at 90 alone do not give the owner the League they asked for; what play adds against aces at 95
+is open.
 
 **The next session's start, tried before it is needed.** In a fresh copy from GitHub the prompt's first commands took 23
 seconds and found no fault (16:08:26 to 16:08:49 UTC) [V]. Then a tester (seat qa-release) who had seen none of this
 acted out the first hour in that copy, without starting an agent or a job, and said "not-ready": the handoff page of the
 audit's end, which the prompt ranks above itself, was out of date; the writers of the campaign directions got two orders
 that clashed; eleven smaller points. All thirteen were put right or answered on the same day, and in a second fresh copy
-(16:33:28 to 16:33:49 UTC) the same tester said "ready". Afterwards the owner's seven answers went into the pages
-(O130 to O136). The tester's own words are in DOC-058's Log.
+(16:33:28 to 16:33:49 UTC) the same tester said "ready". Afterwards the owner's seven answers went into the pages (O130
+to O136). In a third fresh copy, of that state (16:59:34 to 16:59:53 UTC), the commands ran again without a fault; the
+tester said "ready" with no must-fix, while a second reader (twelve points) and the counter of the League's fights
+(nine) sent the pages back for their wording, looked at them again once they were corrected, and said "accept" and
+"ready" at 17:11. Everybody's own words are in DOC-058's and DOC-061's Logs.
 
 **The play trial** (O99, O126; `agents/results/trial-dec31/README.md`): three real games on one cloud machine, each to
 the 2nd Badge, played by Haiku at high effort: 12 to 16 minutes a game, 1.73M weighted tokens for the three, and about
 0.32M for the machine's own session. Starting, playing, ending, saving and collecting work; three faults became tickets
 (TLS-291 to 293), of which the first is put right.
+
+**The push gate's table, two changes.** The owner said yes to both at 16:44 UTC (O135, O136), and at 17:05 to what the
+first one needed beyond that answer (O137). TLS-294: a round's lists, pictures and text files under `agents/work/` ask
+the quick checks only; before, the table had no rule for them and every check was asked, two and a half hours of machine
+time for a list. TLS-289: `game-tables`, a twentieth check of a few seconds, runs the tests that read the trainers, the
+species and the maps when one of those files changes; until then somebody had to remember them. One coder built both, a
+reviewer compared by script what every tracked file asks before and after (only files under `agents/work/` ask for
+less), and filed what is still missing beside it (TLS-303, which waits for the owner).
 
 **Cost of the extension.** Counted at 16:58 UTC [V, the same script]: 745.07M with each message once, 772.43M with the
 one-hour cache at 2; the orchestrator 265.07M, 978 agents 480.00M. By family: sonnet 450.23M, fable 198.89M, opus
