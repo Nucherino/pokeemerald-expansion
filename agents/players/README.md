@@ -40,9 +40,15 @@ The script chooses the topic, the interviewer only the words, except where the r
 that topic that the run has not answered: then that one is asked, word for word after the opener. It takes the topic
 the run has been asked least often: the answered questions in `interview.md`, plus those skipped while the script runs.
 A tie goes to the first from a start row that each run has by its name. `fight` can be asked only of a boss fight the
-running session played since the last question, `looks` only when it was shown pictures since then. A question that does not begin with its
-topic's opener, or asks nothing after it, is not asked. The pictures shown are listed in the run's `shown.csv`
-(`../mcp/play_tools.py` writes it, `interview.py` reads it; a stored game does not keep it).
+running session played since the last question, `looks` only when it was shown pictures since then; between two sessions
+neither. A question that does not begin with its topic's opener, or asks nothing after it, is not asked, and an answer
+that leaves a run out, gives it no text or holds no JSON counts as a skipped question too.
+
+A question is for the session it was asked for: one that has ended when the answer arrives gets none, and the launcher
+removes a question still waiting when the next session begins, so that the run is due again. The pictures shown are
+listed in the run's `shown.csv` (`../mcp/play_tools.py` writes it, `interview.py` reads it; a stored game does not keep
+it). It is written before the reply that carries them, the last the server can do: a reply that is lost leaves at most its
+own pictures of a session that has ended, and a question on looks never passes to another session.
 
 **A draw** (`python3 agents/orchestrator/draw.py ROUND --out FILE`) names every game's temper and way of travel; a game
 it does not name (another type, starter or level) is refused before any player starts. Without one they follow from type

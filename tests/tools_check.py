@@ -693,7 +693,8 @@ server = json.loads(word("--mcp-config"))["mcpServers"]["gba"]
 env, root = server["env"], Path(server["args"][-1]).parents[2]
 run = root / "agents/runs" / env["PLAY_RUN"]
 with open(root / "players", "a") as log:
-    log.write(json.dumps({{"run": run.name, "system": word("--system-prompt"), "travel": env["PLAY_TRAVEL"]}}) + "\\n")
+    log.write(json.dumps({{"run": run.name, "system": word("--system-prompt"), "travel": env["PLAY_TRAVEL"],
+                          "waiting": sorted(path.name for path in run.glob("ask*"))}}) + "\\n")
 if os.environ.get("PLAYER_KTOKENS"):  # a token written counts five
     print(json.dumps({{"type": "result", "usage": {{"output_tokens": 200 * int(os.environ["PLAYER_KTOKENS"])}}}}), flush=True)
 print(os.environ.get("PLAYER_SAYS", ""), flush=True)
@@ -823,6 +824,19 @@ class Launcher(Folder):
         write(self.root / "draw.json", "[1]")
         refused("cannot be read as a draw", str(self.root / "draw.json"))
         refused("cannot be read as a draw", str(self.root / "no-such.json"))
+
+    def test_a_question_left_waiting_is_dropped_before_the_next_session(self) -> None:
+        folder = self.root / "agents/runs/fire-average-0-r9a"
+        cases = ((("ask.txt",), []), (("ask.asked.txt",), []), ((), ["ask.last.json"]))
+        for number, (waiting, left) in enumerate(cases, 1):  # one session more each time: the game goes on
+            with self.subTest(waiting):
+                for name, content in (("game.gba", "the ROM"), ("game.sav", "a save"), ("interview.md", "- an answer\n"),
+                                      ("ask.last.json", "{}"), *((name, "About your team: full?\n") for name in waiting)):
+                    write(folder / name, content)
+                done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", str(number))
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                self.assertEqual(json.loads((self.root / "players").read_text().splitlines()[0])["waiting"], left)
+                self.assertEqual((folder / "interview.md").read_text(), "- an answer\n")
 
     def unread_draws(self) -> dict[str, str]:
         """{what is wrong: the file}: draws that exist as files and that the launcher refuses."""
@@ -3984,6 +3998,8 @@ class Interviewer(Folder):
         self.script.RUNS = self.root
         self.script.backup.SAVED = self.root / "saved"
         self.script.status = lambda name: {"state": "playing", "type": "BUG", "travel": "flyer", "badges": 2, "playtime": 7300}
+        self.lives = True  # the run's player session: no process stands behind a made-up run
+        self.script.player_lives = lambda name: self.lives
         self.real_ask = self.script.ask
         self.script.ask = lambda told, asked: self.fail("no answer was made up for this call")
         self.script.QUESTIONS = self.root / "questions.csv"  # never a round's real one
@@ -4120,6 +4136,103 @@ class Interviewer(Folder):
             for sentence in re.split(r"(?<=[.?!])\s+", " ".join(text.split())):
                 if re.search(r"(?i)animat|sound|music|aura|vs screen|mega evol", sentence):
                     self.assertTrue(sentence.startswith("Never "), sentence)
+
+    REST = ("team", "training", "story", "words", "places", "pace")  # every topic but the fight and the looks
+
+    def test_between_two_sessions_neither_looks_nor_a_fight_is_offered(self) -> None:
+        folder = self.run_folder("one", *self.openers(*self.REST), fight=True)
+        self.picture(folder, 6000, "Route102, the first time here")
+        self.lives = False  # its session has ended, the next has not begun
+        told, mark = self.script.facts("one")
+        self.assertEqual(mark["topic"], "team")
+        self.assertNotIn("boss fight:", told)
+        self.assertNotIn("shown since", told)
+        said = io.StringIO()
+        with contextlib.redirect_stdout(said):
+            self.script.interview()  # no call is made: setUp's stand-in would fail the test
+        self.assertIn(" nothing new to ask about\n", said.getvalue())
+        self.assertEqual([name for name in ("ask.txt", "ask.last.json", "ask.tmp") if (folder / name).exists()], [])
+
+    def test_a_question_whose_session_ends_during_the_call_is_dropped(self) -> None:
+        def ends() -> None:
+            self.lives = False
+
+        def next_one_runs() -> None:
+            write(self.root / "one.sessions/session-2.json", "")
+
+        for meanwhile in (ends, next_one_runs):
+            with self.subTest(meanwhile.__name__):
+                folder, self.lives = self.run_folder(), True
+
+                def reply(told: str, asked: int) -> str:
+                    meanwhile()
+                    return json.dumps({"one": "About your team: full?"})
+
+                self.script.ask, said = reply, io.StringIO()
+                with contextlib.redirect_stdout(said):
+                    self.script.interview()
+                self.assertIn(" one: not asked, ", said.getvalue())
+                self.assertEqual([name for name in ("ask.txt", "ask.last.json") if (folder / name).exists()], [])
+                self.assertEqual(self.script.MISSED, {})
+
+    def unusable(self, reply: str, why: str) -> None:
+        """The run "one" gets `reply`: said in one line, one miss for its topic, and it moves on to the next."""
+        self.script.MISSED.clear()
+        folder = self.run_folder()
+        self.script.ask, said = lambda told, asked: reply, io.StringIO()
+        with contextlib.redirect_stdout(said):
+            self.script.interview()
+        self.assertEqual(len(said.getvalue().splitlines()), 1, said.getvalue())
+        self.assertIn(why, said.getvalue())
+        self.assertEqual(self.script.MISSED, {"one": {"team": 1}})
+        self.assertEqual(self.script.facts("one")[1]["topic"], "training")
+        self.assertFalse((folder / "ask.txt").exists())
+
+    def test_an_answer_that_leaves_a_run_out_counts_a_miss(self) -> None:
+        self.unusable('{"another": "About your team: full?"}', " one: skipped, the answer leaves it out")
+
+    def test_an_empty_question_counts_a_miss(self) -> None:
+        for question in ("", " \n ", 7, None):
+            with self.subTest(question):
+                self.unusable(json.dumps({"one": question}), " one: skipped, its question is empty or no text")
+
+    def test_an_answer_without_json_counts_a_miss(self) -> None:
+        for reply in ("I would rather\nnot.", "{not json}"):
+            with self.subTest(reply):
+                self.unusable(reply, " no JSON in the answer, round skipped: ")
+
+    def test_the_built_brief_forbids_what_a_player_cannot_see_or_hear(self) -> None:
+        self.run_folder()
+        _, _, brief, _ = self.a_round("About your team: full?")
+        sentences = re.split(r"(?<=[.?!])\s+", " ".join(brief.split()))
+        naming = [sentence for sentence in sentences if self.script.UNSEEN.search(sentence)]
+        for word in ("animation", "sound", "music", "aura", "VS screen"):
+            self.assertTrue(any(sentence.startswith("Never ") and word in sentence for sentence in naming), word)
+        self.assertEqual([sentence for sentence in naming if not sentence.startswith("Never ")], [])
+
+    def test_no_line_of_the_built_facts_names_what_a_player_cannot_see_or_hear(self) -> None:
+        asked, keys = [], []
+        for _ in self.script.TOPICS:  # every topic's facts, with a fight, a picture, a review and what was asked before
+            folder = self.run_folder("one", *asked, fight=True)
+            self.picture(folder, 6000, "Route102, the first time here")
+            write(folder / "bugs.md", "- [1:00] (review) 8/10 good\n")
+            for left in ("ask.txt", "ask.last.json"):
+                (folder / left).unlink(missing_ok=True)
+            keys.append(self.script.facts("one")[1]["topic"])
+            _, told, _, _ = self.a_round(f"{self.script.OPENERS[keys[-1]]} how was it?")
+            self.assertEqual([line for line in told.splitlines()
+                              if not line.startswith("topic looks:") and self.script.UNSEEN.search(line)], [])
+            asked += self.openers(keys[-1])
+        self.assertEqual(sorted(keys), sorted(self.script.OPENERS))
+
+    def test_a_value_that_is_no_number_does_not_stop_the_facts(self) -> None:
+        folder = self.run_folder()
+        for value in ("soon", None, [1]):
+            with self.subTest(value):
+                write(folder / "ask.last.json", json.dumps({"playtime": value, "badges": 1, "bosses": 0}))
+                self.assertIsNotNone(self.script.facts("one"))  # as if nothing was asked yet
+        write(folder / "shown.csv", "playtime,badges,label,picture\n\u00b2,2,damaged,1.png\n7200,2,Petalburg,2.png\n")
+        self.assertEqual(self.script.shown_since(folder, 0), ["Petalburg"])
 
     def test_a_question_without_its_opener_is_skipped_and_said(self) -> None:
         wrong, right = self.run_folder("wrong"), self.run_folder("right")

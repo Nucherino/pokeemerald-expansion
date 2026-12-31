@@ -8,7 +8,8 @@ A third party that has not seen the game puts one question to each run of this m
 least often (a skipped question counts as asked while the script runs; a tie goes by the run's own start row, see
 topic()); the interviewer chooses the words. A run's sessions share only its notes, so a fight is asked about only if the
 running session played it, and looks only when it was shown pictures since the last question (shown.csv); the play time
-the session began at tells which fights and pictures are its own. One headless call writes the questions of all runs
+the session began at tells which fights and pictures are its own, and a question is written only while the session it was
+asked for still runs (the launcher removes one that still waits when the next begins). One headless call writes the questions of all runs
 together; each that begins with its topic's opener and asks something after it goes to the run's ask.txt, a tool reply
 carries it to the player, and bug(kind="interview") files the answer in the run's interview.md. It loops every EVERY
 minutes (default 20) while a launcher runs and ends with them; --once: one round, the questions printed. Its cost is added
@@ -29,7 +30,7 @@ import sys
 import time
 import zlib
 
-from playthrough import CLIENT_ENV, HOME, REPO, RESULTS, RUNS, status
+from playthrough import CLIENT_ENV, HOME, REPO, RESULTS, RUNS, player_lives, status
 
 import backup
 
@@ -121,10 +122,27 @@ def bosses(folder) -> list[dict]:
         return []
 
 
+def log_number(log) -> int:
+    return int(re.sub(r"\D", "", log.stem) or 0)
+
+
+def session_logs(name: str) -> list:
+    """The run's session logs, NAME.sessions/session-N.json, the newest last."""
+    return sorted((RUNS / f"{name}.sessions").glob("session-*.json"), key=log_number)
+
+
+def session_running(name: str) -> int | None:
+    """The number of the session that runs now (its newest log), or None between sessions."""
+    if not player_lives(name):
+        return None
+    logs = session_logs(name)
+    return log_number(logs[-1]) if logs else None
+
+
 def session_began(name: str) -> int | None:
     """The game clock (seconds, to the minute) when the run's running session began: the play time in the first reply of
-    the newest log, NAME.sessions/session-N.json (every session calls `state` first). None: it has said none yet."""
-    logs = sorted((RUNS / f"{name}.sessions").glob("session-*.json"), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
+    the newest log (every session calls `state` first). None: it has said none yet."""
+    logs = session_logs(name)
     for line in lines(logs[-1]) if logs else []:
         if '"tool_result"' in line and (said := re.search(r"play time (\d+):(\d\d)", line)):
             return 3600 * int(said[1]) + 60 * int(said[2])
@@ -137,7 +155,7 @@ def shown_since(folder, since: int) -> list[str]:
     try:
         with open(folder / "shown.csv", newline="", errors="replace") as file:
             labels = [r["label"] for r in csv.DictReader(file)
-                      if r.get("label") and (r.get("playtime") or "").isdigit() and int(r["playtime"]) > since]
+                      if r.get("label") and (r.get("playtime") or "").isdecimal() and int(r["playtime"]) > since]
     except (OSError, csv.Error):
         return []
     return list(dict.fromkeys(reversed(labels)))[:10]
@@ -237,7 +255,7 @@ def facts(name: str, questions=()) -> tuple[str, dict] | None:
         return None
     try:
         last = json.loads((folder / "ask.last.json").read_text())
-        since_time, since_badges, since_fights = last["playtime"], last["badges"], last["bosses"]
+        since_time, since_badges, since_fights = int(last["playtime"]), int(last["badges"]), int(last["bosses"])
         pictures_since = since_time
     except (OSError, ValueError, KeyError, TypeError):
         since_time, since_badges, since_fights = 0, 0, 0
@@ -254,9 +272,11 @@ def facts(name: str, questions=()) -> tuple[str, dict] | None:
         party = "?"
     told = [f"## {name}", f"type {now.get('type', '?')}, starter {starter}, travels as a {now.get('travel', '?')}, "
             f"{now['badges']} badges, {clock(now['playtime'])} of play", f"party (species:level): {party}"]
-    # Fights and pictures before the running session began were another's: the player cannot say anything of them. To the
-    # minute, so one of that same minute, or one past the snapshot the session resumed from, still counts.
-    began = session_began(name)
+    # Fights and pictures before the running session began were another's, and between sessions there is none to ask. To
+    # the minute, so one of that same minute, or one past the snapshot the session resumed from, still counts; and a
+    # picture is listed before the reply that carries it has reached the player.
+    session = session_running(name)
+    began = None if session is None else session_began(name)
     seen = [r for r in fights[since_fights:] if began is not None and (r.get("start") or "").isdigit() and int(r["start"]) >= began]
     if not seen:
         told.append("no boss fight to ask about")
@@ -272,7 +292,8 @@ def facts(name: str, questions=()) -> tuple[str, dict] | None:
         told.append("shown since the last question: " + " | ".join(pictures))
     key, opener, _, what = topic(folder, bool(seen), bool(pictures))
     told.append(f'topic {key}: begin the question with "{opener}" and ask about: {what}')
-    mark = {"playtime": now["playtime"], "badges": now["badges"], "bosses": len(fights), "topic": key}
+    mark = {"playtime": now["playtime"], "badges": now["badges"], "bosses": len(fights), "topic": key,
+            "session": session}  # not stored: interview() takes it out again
     if own := own_question(folder, key, questions):
         told.append(f"round's question: {own}")
         mark["question"] = own
@@ -316,6 +337,11 @@ def keep(name: str) -> None:
         (backup.SAVED / name / "interview.md").write_bytes(answers.read_bytes())
 
 
+def miss(name: str, key: str) -> None:
+    missed = MISSED.setdefault(name, {})
+    missed[key] = missed.get(key, 0) + 1
+
+
 def interview() -> None:
     """One round."""
     due, asking = {}, round_questions()
@@ -329,7 +355,7 @@ def interview() -> None:
         except Exception as error:  # a file cut short, a status half written: this run waits for the next round
             print(f"{time.strftime('%H:%M')} {name}: skipped, {error!r}", flush=True)
             continue
-        if found:
+        if found and found[1]["session"] is not None:  # with no session running the answer could reach nobody: not paid for
             due[name] = found
     if not due:
         print(f"{time.strftime('%H:%M')} nothing new to ask about", flush=True)
@@ -338,32 +364,42 @@ def interview() -> None:
     found = re.search(r"\{.*\}", answer, re.S)
     try:
         questions = json.loads(found[0])
-        questions = {name: " ".join(questions[name].split()) for name in due if isinstance(questions.get(name), str)}
-    except (TypeError, ValueError, AttributeError):
-        print(f"{time.strftime('%H:%M')} no JSON in the answer, round skipped: {answer[:500]}", flush=True)
+    except (TypeError, ValueError):
+        for name, (_, mark) in due.items():
+            miss(name, mark["topic"])
+        print(f"{time.strftime('%H:%M')} no JSON in the answer, round skipped: {' '.join(answer[:500].split())}", flush=True)
         return
-    for name, question in questions.items():
-        folder = RUNS / name
-        if not question or not folder.is_dir():
+    for name, (_, mark) in due.items():
+        folder, question, key = RUNS / name, questions.get(name), mark["topic"]
+        if not isinstance(question, str) or not question.strip():
+            miss(name, key)
+            why = "its question is empty or no text" if name in questions else "the answer leaves it out"
+            print(f"{time.strftime('%H:%M')} {name}: skipped, {why}", flush=True)
             continue
-        key = due[name][1]["topic"]
+        if not folder.is_dir():
+            continue
+        question = " ".join(question.split())
         opener, fault = OPENERS[key], None
         if not question.lower().startswith(opener.lower()):  # no script could tell what its answer is about
             fault = "does not begin with"
         elif not any(map(str.isalnum, question[len(opener):])):
             fault = "asks nothing after"
-        elif words(due[name][1].get("question", "")) not in words(question):
+        elif words(mark.get("question", "")) not in words(question):
             fault = "does not hold the round's question after"
         if fault:
-            missed = MISSED.setdefault(name, {})
-            missed[key] = missed.get(key, 0) + 1
+            miss(name, key)
             print(f'{time.strftime("%H:%M")} {name}: skipped, the question {fault} "{opener}": {question}', flush=True)
+            continue
+        kept = dict(mark)
+        session = kept.pop("session")
+        if session_running(name) != session:  # the call takes a while: its session can end meanwhile
+            print(f"{time.strftime('%H:%M')} {name}: not asked, no session runs that the question was for", flush=True)
             continue
         try:  # beside it and then moved: a player never reads half a question
             (folder / "ask.asked.txt").unlink(missing_ok=True)
             (folder / "ask.tmp").write_text(question + "\n")
             (folder / "ask.tmp").replace(folder / "ask.txt")
-            (folder / "ask.last.json").write_text(json.dumps(due[name][1]))
+            (folder / "ask.last.json").write_text(json.dumps(kept))
         except OSError as error:
             print(f"{time.strftime('%H:%M')} {name}: not asked, {error!r}", flush=True)
             continue

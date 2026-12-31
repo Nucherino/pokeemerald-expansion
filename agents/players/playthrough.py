@@ -446,6 +446,22 @@ def keep_badge(name: str) -> None:
             print(f"{time.strftime('%H:%M')} {name}: no save kept for its newest Badge so far: {why}", flush=True)
 
 
+def drop_question(folder: Path) -> None:
+    """What the interviewer (interview.py) left waiting was for a session that has ended: the next one was not asked."""
+    left = False
+    for file in ("ask.txt", "ask.asked.txt"):
+        try:
+            (folder / file).unlink()
+            left = True
+        except OSError:
+            pass
+    if left:  # the run is due again, not held up for an hour
+        try:
+            (folder / "ask.last.json").unlink()
+        except OSError:
+            pass
+
+
 def session(name: str, kind: str, level: str, starter: int, model: str, until: int, number: int, budget: float, turns: int, effort: str = "low", plain: bool = False) -> None:
     """One headless Claude Code session. It ends when the agent stops, or here when the game clock stalls."""
     HOME.mkdir(parents=True, exist_ok=True)
@@ -473,6 +489,7 @@ def session(name: str, kind: str, level: str, starter: int, model: str, until: i
     out = RUNS / f"{name}.sessions" / f"session-{number}.json"
     if not shutil.which("claude"):  # the shell below would only end, and the launcher go on to the next game
         raise FileNotFoundError("claude is not installed here")
+    drop_question(folder)
     with open(out, "w") as log:
         # Little thinking: the tools do the planning a turn needs. Haiku always thinks (two thirds of what the ten runs of
         # Dec 17 wrote), and low effort is its minimum. (MAX_THINKING_TOKENS=0, sent until Dec 23, turns thinking off, which the
