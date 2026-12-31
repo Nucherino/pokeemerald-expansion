@@ -1,0 +1,10 @@
+# Direction A, final: the new fights only, for level_curve.py --plan THIS
+# Re-levelling of today's trainers is NOT in this file (the tool cannot do it; the balance seat's model.py does).
+# Against plan-a.txt: Tabitha and Matt added as the balance seat's plan-a-bal.txt has them (six each is its assumption),
+# Steven left out (he stays behind the credits), chapter 6 at level 92 and half required (two of four places).
+# name, after Badge (0-8), trainers, Pokemon each, their level, share that is required (0-1)
+Tower in the sand, 4, 10, 3, 37, 0.5
+Tabitha on the tower, 4, 1, 6, 39, 1.0
+The salvage, 5, 7, 3, 44, 0.5
+Matt on the wreck, 5, 1, 6, 46, 1.0
+Four places of the League, 8, 46, 4, 92, 0.5
