@@ -2732,3 +2732,36 @@ Times are UTC, Dec 30.
   lead (the measure of the players' models found it on Dec 30); the tools' author could not have seen it without
   a frame-by-frame probe; and a check written to hold the fix was itself dependent on chance, found only because
   the reviewer ran it 20 times. A review that runs a new play check many times is worth its minutes.
+- Dec 31, 00:44. TLS-232's documents: one writer (doc-keeper-157) on the integration branch from b933a51b, one
+  commit (19f113dc: a paragraph in the play tools' guide on the wait; it narrowed "every new map" to "while it
+  loads a map" and dropped a clause that the walking code contradicts); the reviewer accepted at 19f113dc after
+  trying the three readers in a stand-in emulator (0, 12 and 8 frames; the error after exactly 600) and the
+  tools' check (183 tests, OK, 4 skipped in a worktree without a build). The run (two agents, 194,200 tokens by
+  the workflow's own count) began at 00:40:17 and its last agent ended at 00:44:05. Own lines committed as
+  411cbb81; the ticket merged as ONE commit, b5d40b8a (00:44:48): the five code files are the blobs reviewed at
+  6c7ecb82, the guide is the blob at 19f113dc. On the merged state: the pages 0 differ, the documents check
+  clean, the settings check five lines with 0 faults, the tickets 445 with 0 faults, the evidence check 0 changed
+  or missing. Its tests on the merged state (the smoke test, the tools' check, the whole play tools' check) run
+  in the main checkout since 00:45:04; the first two passed (55 of 55 in 82 s; 183 tests in 60.247 s, OK, 3
+  skipped).
+- Dec 31, 00:44. The scripts the audit ran its tickets with are kept with the audit's records (3318e63b):
+  agents/results/audit-dec30/tools/ holds the four workflow scripts, the QA batch's script, the merge script, the
+  two small helpers and a page that says what each did; paths of this session and its link are replaced by
+  stand-ins. They are records, not tools: nothing in the repository calls them, and no document names them as a
+  command.
+- Dec 31, 00:47. DOC-025 (who builds an animation proposal before the owner picks; the owner's yes of Dec 30,
+  19:34 UTC, names the trial builds) is being written: doc-keeper-159 in a worktree of its own from 9487b644, two
+  documents (the animation team's brief and the teams' guide), no code, no build, no round. A SLIP OF MINE: the
+  first launch (00:47:03) carried a stand-in word where the base commit belongs; I stopped it at once (my own
+  task, by its id), saw that the worktree was untouched and no scratch folder had been made, and launched it
+  again at 00:47:21 with the commit. Nothing was written by the stopped run. Beside it, two builders (TLS-222,
+  TLS-216): two builders and one writer, as decided at 00:25.
+- Dec 31, 00:50. Read from the stored games for the next session's planning (no run;
+  agents/results/playthrough_runs.csv and gym_attempts.csv as they are): of a whole game's play time (games with
+  8 Badges, 284), the part before the first try at each Gym is, by the median, 4.6% (first), 3.7%, 5.8%, 8.5%,
+  1.7%, 9.0%, 12.9%, 12.6% (eighth), and 6.8% more before the first of the Elite Four: a game that ends at the
+  third Badge plays about 14% of a whole game, one that ends at the fifth about 24%, at the eighth about 59%
+  [ESTIMATED from stored play times, not from tokens: tokens a game are not stored by Badge]. Round 4's three
+  lines by the stored rows: 54 games with a median of 4,966 thousand weighted tokens and $0.49 a game ($27.43);
+  54 with 5,203 and $0.52 ($28.71); 18 with 2,355 and $3.38 ($61.11). This is what TLS-157's Badge and TLS-132's
+  bound for one game are to be set from in a request for a player round.
