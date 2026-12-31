@@ -37,13 +37,14 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TEAMS = {"balance": "BAL", "bugs": "BUG", "ui": "UI", "text": "TXT", "animation": "ANI", "sprites": "SPR", "docs": "DOC",
-         "tools": "TLS", "release": "REL"}
-# Who owns a ticket: the four teams, and the two specialists. LENS is where a ticket of one of the nine lenses goes
+TEAMS = {"balance": "BAL", "bugs": "BUG", "ui": "UI", "text": "TXT", "animation": "ANI", "sprites": "SPR", "story": "STY",
+         "maps": "MAP", "docs": "DOC", "tools": "TLS", "release": "REL"}
+# Who owns a ticket: the four teams, and the two specialists. LENS is where a ticket of one of the lenses goes
 # when nobody says otherwise; `set ID owner_team TEAM` changes it.
 OWNER_TEAMS = ["balance", "player-experience", "art", "engineering", "documentation", "qa"]
 LENS = {"balance": "balance", "bugs": "engineering", "ui": "art", "text": "player-experience", "animation": "art",
-        "sprites": "art", "docs": "documentation", "tools": "engineering", "release": "qa"}
+        "sprites": "art", "story": "player-experience", "maps": "art", "docs": "documentation", "tools": "engineering",
+        "release": "qa"}
 ORDER = ["discovered", "analyzed", "proposed", "approved", "implementing", "testing", "review", "complete"]
 HELD = ["blocked", "deferred"]  # set aside for now; `resume` says which state they go back to
 CLOSED = ["complete", "rejected"]  # these live in archive/

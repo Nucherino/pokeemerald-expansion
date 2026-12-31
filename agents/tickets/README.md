@@ -86,8 +86,8 @@ quotes the words names nobody. `log` refuses a text that is that line and nothin
 
 | Field | Meaning |
 |---|---|
-| `id`, `team` | the lens that found it and the id's prefix: `BAL` balance, `BUG` bugs, `UI`, `TXT` text, `ANI` animation, `SPR` sprites, `DOC` docs, `TLS` tools, `REL` release |
-| `owner_team` | who owns it: `balance`, `player-experience`, `art`, `engineering`, or a specialist, `documentation` or `qa`. Filled from the lens (bugs and tools to engineering; ui, animation and sprites to art; text to player-experience; docs to documentation; release to qa); `set` changes it |
+| `id`, `team` | the lens that found it and the id's prefix: `BAL` balance, `BUG` bugs, `UI`, `TXT` text, `ANI` animation, `SPR` sprites, `STY` story, `MAP` maps, `DOC` docs, `TLS` tools, `REL` release |
+| `owner_team` | who owns it: `balance`, `player-experience`, `art`, `engineering`, or a specialist, `documentation` or `qa`. Filled from the lens (bugs and tools to engineering; ui, animation, sprites and maps to art; text and story to player-experience; docs to documentation; release to qa); `set` changes it |
 | `status`, `resume` | the state (below). `resume` is the state a blocked or deferred ticket goes back to, `-` otherwise |
 | `priority` | `blocker`, `high`, `normal`, `low` |
 | `needs_owner`, `owner_yes` | `yes`: not built before the owner says so (balance, story, wild lists, new art, redesigns, anything public or that costs tokens). `set` makes it `yes` and never `no` again. `owner_yes` is the day of that yes and the owner's words, written by `yes`; a ticket that needs one does not become `approved` without it. `unyes` takes a recorded yes back and keeps it in the Log. The tool records the words; it cannot know who said them |

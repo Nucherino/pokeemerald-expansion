@@ -1,0 +1,34 @@
+# Maps team (tickets `MAP`)
+
+**Goal.** Every place has a look of its own, is easy to find one's way in and is worth walking through: routes,
+towns, caves, Gyms, interiors, and the places of the villains, the trials and the legendaries.
+
+**Read, cheapest first**
+1. The game's own files, read as data: `app/data/maps/map_groups.json` (every map, by group: 519 maps on Dec 31,
+   2026), each map's `map.json` beside it (its connections, warps, people, trainers and signs, its weather and
+   music), `app/data/layouts/layouts.json` (its size and tilesets) and `app/src/data/wild_encounters.json` (what
+   lives where). No script puts them in one table yet, and none draws a map as a picture: neither is built.
+2. [`docs/STORY.md`](../../docs/STORY.md): what the story uses each place for, in play order.
+3. Places as players saw them: `uv run agents/players/album.py --new` puts what the runs saw on sheets. It reads
+   the pictures of the runs in `agents/runs/`, which only the machine that played them holds (`agents/saved_runs/`
+   keeps none). Name the sheets and what to look for: the orchestrator starts an `inspector` and hands you its list.
+4. Where players lost their way: each run's `hints.md`, and the stuck and loop notes in
+   `agents/results/agent_reports.md` (the tools team reads the same notes for faults of the tools:
+   [tools.md](tools.md)).
+5. How other hacks build their routes, towns and dungeons, and what their players say: the team's researcher
+   ([research.md](research.md)).
+
+**Propose a ticket for** a place that looks like its neighbour, a route with nothing to find, a dead end without a
+reason, a walk back that adds nothing, a place the story needs and the world lacks. A proposal for a new or
+changed map says: what it is for, in the story and in play; where it joins the world (which maps, on which sides,
+through which warps); what the player needs to get in; its events and trainers; what in it is optional; its look
+and the tiles it needs; and what it means for each of the 18 types (what can be caught there).
+
+**Every new or changed map needs the owner's yes, and so does a changed wild list.** A warp that leads nowhere, a
+tile one can walk through, a sign with the wrong name are bugs: hand them to that team; they need no yes.
+
+**Tiles and other art from outside** enter the game only where the rights, read at the source, allow changing them
+and passing them on ([research.md](research.md), "Art from outside"), on a ticket with the owner's yes.
+
+**After a change**: the story check, which plays the story's steps for every type, and `docs/STORY.md` where the
+story's places changed.

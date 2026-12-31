@@ -66,9 +66,14 @@ The briefs are in `agents/teams/`.
 | `L-TXT` | `text.md` | player-experience | the story check's sheets of text boxes |
 | `L-ANI` | `animation.md` | art | `anim_sheet.py` |
 | `L-SPR` | `sprites.md` | art | `album.py` |
+| `L-STY` | `story.md` | player-experience | `docs/STORY.md`, the story check's steps, `gym_attempts.md`, `agent_reports.md` |
+| `L-MAP` | `maps.md` | art | the game's map files read as data, `album.py --new` |
 | `L-DOC` | `docs.md` | documentation | the diff since the last round |
 | `L-TLS` | `tools.md` | engineering | `check_harness.py`, `talk.py`, the tools' checks |
 | `L-REL` | `release.md` | qa | `make release`, smoke test on it, the showcase |
+
+`L-STY` and `L-MAP` were added on Dec 31, 2026, after the audit's registry was written: the registry does not
+hold them, and their rows are from their briefs.
 
 These say what a brief reads, not what you may run. Some of them play the ROM, and `make release` builds. Some
 write under `agents/results/`: `playthrough.py --report` writes stored tables again (`agent_reports.md` and

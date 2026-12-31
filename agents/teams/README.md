@@ -12,11 +12,18 @@ decisions. A round starts only when the owner says so.
 | text | typos, lines that overflow, lines that say the wrong thing | the story check's sheets of text boxes | an inspector per sheet | [text.md](text.md) |
 | animation | moves that should feel stronger | sheets of a move's frames | an inspector per sheet | [animation.md](animation.md) |
 | sprites | sprites that are misplaced, clipped or the wrong colour | the players' album sheets | an inspector per sheet | [sprites.md](sprites.md) |
+| story | scenes that contradict each other, stretches with nothing to do, people and villains without reasons | `docs/STORY.md`, the story check's steps, the players' reports | a researcher; players, for pacing | [story.md](story.md) |
+| maps | places without a look of their own, dead ends, walks back that add nothing, places the story lacks | the game's map files read as data, the players' album sheets | an inspector per sheet; a researcher | [maps.md](maps.md) |
 | docs | documents that no longer match the code | the diff since the last round | a doc-keeper | [docs.md](docs.md) |
 | tools | faults of the players' own tools, so they are not taken for game bugs | the tools' checks, hint and stuck logs | a coder per fix | [tools.md](tools.md) |
 | release | a patch people can play | release build, smoke test on it, showcase | none | [release.md](release.md) |
 
 There is no team of coders: any approved ticket goes to a `coder`, whichever team proposed it.
+
+Each team belongs to one of the owner's teams (`owner_team` in a ticket). Four of those have a lead: art (ui,
+sprites, animation, maps), player-experience (story, text), balance (balance) and engineering (bugs, tools). Docs
+belongs to documentation and release to qa, which have none. In a proposal round one lead leads all the teams of
+its owner team ("A proposal round").
 
 The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.png).
 
@@ -26,9 +33,9 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 |---|---|---|---|
 | Owner | the person | decides what the game should be; starts rounds; says yes to balance, story, wild lists, new art, redesigns | |
 | Orchestrator | the main Claude session | starts every agent (leads, inspectors, coders), reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
-| Team lead | `team-lead`: Fable, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them) | changes the game, starts players, a simulator run or other agents, runs `ticket.py` |
-| Analyst | `analyst`: Sonnet, high effort; some seats differ ("The seats") | analyses stored evidence for one team, returns findings and proposals | changes anything, starts a simulator run or a player |
-| Artist | `artist`: Sonnet, high effort; the art director differs ("The seats") | proposes and validates art | puts new art into the game |
+| Team lead | `team-lead`: Fable, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them); in a proposal round it leads all the teams of one of the owner's teams | changes the game, starts players, a simulator run or other agents, runs `ticket.py` |
+| Analyst | `analyst`: Sonnet, high effort; some seats differ ("The seats") | analyses stored evidence for one team, returns findings and proposals; as a team's researcher in a proposal round it also reads the web ([research.md](research.md)) | changes anything, starts a simulator run or a player |
+| Artist | `artist`: Sonnet, high effort; the art director differs ("The seats") | proposes and validates art; as a team's researcher in a proposal round it also reads the web ([research.md](research.md)) | puts new art into the game |
 | Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead (the orchestrator starts it), returns a short list | files tickets itself |
 | Coder | `coder`: Sonnet, high effort | builds one small or normal ticket and runs its checks | commits to `dev` or `master` |
 | Senior coder | `senior-coder`: Opus, medium effort | builds a hard ticket, or one a coder could not finish | |
@@ -164,6 +171,55 @@ number for it (the owner, Dec 30, 2026). This starts no round: a round starts on
 6. A `code-reviewer` that did not build the change reads it against its ticket and tries to make it fail; the orchestrator decides on its findings and has them fixed (its own work gets the same review). Before the change goes to `dev`, `python3 agents/orchestrator/pre_push.py` runs the checks its paths need and keeps their records, and the hook asks for them ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change"). The records are for one commit, so the work reaches `dev` by fast-forward; a merge commit needs the checks run again for itself. Once after each batch's merges and before QA, the orchestrator runs the whole folder of its own tests (`python3 -m unittest discover -s agents/orchestrator/tests`: a script, no tokens, six to nine minutes); the push gate at the landing stays the last line of defence (the owner, Dec 30, 2026). The orchestrator's own practice, not the owner's ruling: a test found to depend on what else runs on the machine is named in each record and run alone once the machine is quiet, and merges go on, until a ticket has put it right. `qa-release` checks a merged batch in a checkout of its own; a ticket closes only on its `ready`, unless every path of it is a document or a record ([`agents/tickets/README.md`](../tickets/README.md), "When QA is asked"). `dev` goes to `master` once for a batch, checked by the same gate; GitHub refuses a force-push to either branch and its deletion, and GitHub's own checks are off ("The checks on GitHub"). A `doc-keeper` is started if documents were not updated with the change.
 7. The round's cost and yield go into [`../results/rounds.md`](../results/rounds.md): tokens, tickets filed, tickets that were real.
 
+## A proposal round
+
+A round that only reads, researches and proposes. Nothing is built, the game does not change, and no player and no
+simulation runs in it: what such a run would add is written as a request to the owner. It starts on the owner's
+word like any round, and the owner's teams may work side by side in it (the owner, Dec 31, 2026).
+
+| Owner team, and its lead's seat | Its teams | Each team's researcher: a seat that exists ("The seats") |
+|---|---|---|
+| art, `art.lead` | ui, sprites, animation, maps | ui: `art.art-director`; sprites: `art.sprite-artist`; animation: `art.animation-artist`; maps: `art.environment-artist` |
+| player-experience, `player-experience.lead` | story, text | story: `player-experience.research-lead`; text: `player-experience.research-analyst` |
+| balance, `balance.lead` | balance | `balance.research-lead`; the three analysts of balance read the stored tables |
+| engineering, `engineering.lead` | bugs, tools | `engineering.architect` |
+| documentation and qa: no lead, the orchestrator reads their reports | docs, release | docs: `documentation-architectural`; release has none |
+
+1. **The owner** names the question and what the round may cost.
+2. **Scripts first.** The orchestrator has each team's evidence made by the scripts its brief names (tables,
+   sheets, lists) and cuts a large inventory into parts.
+3. **Audit.** For each team an agent of its owner team's seats (an analyst, an artist; for docs a doc-keeper)
+   reads that evidence against the team's brief and reports what is there, what is weak and what is not known. One
+   agent a part: an agent that reaches its seat's limit of turns is ended, and it may then report nothing (seen
+   with a writer of documents in the audit of Dec 30), so a part is small enough to end well before the limit
+   (`agents/config/models.yaml` gives each role file's).
+4. **Research.** Each team's researcher looks at what other hacks do and what their players say
+   ([research.md](research.md)), and returns its rows for the round's source list and, for art from outside, its
+   rights list; the orchestrator writes them in.
+5. **Proposals.** Each lead reads its teams' audits and research as reports, never the raw material, and writes
+   its proposals file. Where teams depend on each other the order is: the story's needs first; then maps, text and
+   balance answer them; the look (ui, sprites, animation) follows. They meet in one campaign brief that the
+   orchestrator keeps, not in messages between agents.
+6. **Review.** An agent that took no part reads each proposals file, checks its evidence and its sources, and looks
+   for what was not considered, with research of its own. A proposal of story, maps or balance that changes the
+   campaign gets two reviews, one of them by the research lead of another owner team.
+7. **QA** (`qa-release`) reads the reviewed proposals: are they true to the repository, complete, sourced, able to
+   be tested, and do they fit each other? Its word says a proposal is fit to be decided on. It is not the owner's
+   yes.
+8. **Whole options.** For a question about the whole campaign the orchestrator puts the accepted proposals together
+   into at least three options, each a game that hangs together, and names where proposals cannot stand together.
+9. **Filing.** The orchestrator files the proposals (`ticket.py propose`): every one that changes the game with
+   `needs_owner: yes`, in the state `proposed`. It approves none of them. The owner picks, and a ticket is built
+   only after its dated yes ("A round", steps 4 to 6).
+10. **Records.** The round's cost goes into [`../results/rounds.md`](../results/rounds.md), with the proposals
+    filed and how many the reviews and QA sent back.
+
+**A round's working papers.** While a round runs, its papers (the campaign brief, the source list `sources.csv`,
+the rights list `rights.csv`, audits, research reports, reviews) are kept in `agents/work/ROUND/` and committed as
+they grow ([`../work/README.md`](../work/README.md)). A file under `agents/results/` is stored evidence and may not
+change once it is on `dev` (`tests/evidence_check.py`), so nothing that is still being written goes there. When the
+round ends the orchestrator moves the papers to `agents/results/ROUND/` in one commit.
+
 ## Rules that keep the cost down
 
 1. **Scripts before agents.** The simulator, the tests, the story check and the picture sheets cost nothing. An agent is for judgement only.
@@ -174,10 +230,11 @@ number for it (the owner, Dec 30, 2026). This starts no round: a round starts on
    | Routine script work (tools, tests, documents) | none, unless one is needed; the orchestrator writes it, and one reviewer reads a batch |
    | A normal development round | one lead for each team the round concerns, and only the specialists it needs |
    | A full review | the leads of all four of the owner's teams (engineering, balance, player experience, art: `owner_team` in a ticket), each given summaries prepared by scripts, not raw material |
+   | A proposal round (the owner, Dec 31, 2026) | the leads of the owner's teams it concerns, one researcher for each team, the agents its audits need (one a part), reviewers and QA ("A proposal round") |
    | The whole fleet of specialists | major play-test rounds only |
 
    Not every seat is started for every ticket. Whichever kind: only the orchestrator starts agents, cloud sessions and scheduled tasks; no lead, coder, reviewer or other agent does.
-2. **One team at a time.** No round without the owner's word.
+2. **One team at a time** when a round builds, plays or simulates. In a proposal round the owner's teams may work side by side (the owner, Dec 31, 2026; "A proposal round"). No round without the owner's word.
 3. **No raw logs.** A lead reads tables and collected reports. One stretch of one game: `python3 agents/players/talk.py RUN FIRST LAST`.
 4. **Pictures go to an inspector**, a sheet at a time, and come back as a list. A lead cannot start one: it names the sheets and what to look for, and the orchestrator starts the inspector and hands the lead its list. A lead that opens sheets itself fills its context.
 5. **Every game starts at the beginning.** The launcher cannot start a new game from a save; `--until N` ends one early, at N Badges. A finished game in `agents/saved_runs` can be restored and looked at (`uv run agents/players/backup.py restore RUN`). Starting from a save at a Badge is planned, not built.

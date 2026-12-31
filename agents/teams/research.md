@@ -1,0 +1,46 @@
+# Research: what other hacks do, and what their players say
+
+A team's researcher is a member of its own, never its lead: the seat that [the teams' guide](README.md) names for
+the team ("A proposal round"). The orchestrator starts it. It reads the web and the repository, changes nothing,
+and hands back two things: what it found, and where it found it. It returns its rows for the two lists below in its
+report, and the orchestrator writes them into the files.
+
+**What counts as a finding**
+1. A finding names the feature, how it works, which problem it solves, what players praise and what they complain
+   of, and whether it would fit this game: one type a run, 18 types, the Emerald engine. "This hack has a good
+   story" is not a finding.
+2. What a hack contains is taken from its maker (the project's own thread, page or release notes); what players
+   think, from players (forum threads, community lists, comments). The two are kept apart. One list is not what
+   everyone thinks. Old fame, how popular a hack is now, how active its project is, how much it does technically
+   and how content its players are, are five different things: say which one a source shows.
+3. A hack is not played and not opened for research: no ROM, no patch and no saved game of another game is
+   downloaded, opened, stored or asked for. Research reads about games.
+
+**The source list.** Every source gets one row in the round's `sources.csv` (in the round's working papers; the
+teams' guide says where): `team`, `title`, `url`, `maker` (who wrote or made it), `dated` (the page's own date or
+its last update), `read_on`, `how_read`, `first_hand` (yes: the maker's own; no: someone else's account of it),
+`used_for`, `players_say`, `limits` (what the source cannot show). A claim in a report names its row.
+
+**How a page is read** (`how_read`). `direct`: the page itself was fetched and read. `search`: only what a web
+search returned of it was read; say so, and trust it less. Measured on Dec 31, 2026 in a cloud session. With an
+analyst's and an artist's seat: web search works, a direct read works on `smogon.com` and is refused by
+`pokecommunity.com`. From the machine itself: `pokecommunity.com` and `reddit.com` answer an automated reader with
+a refusal, and the robots file of `old.reddit.com` allows no automated reader at all. A site that refuses is read
+through search only. Nobody gets round a refusal: no made-up browser name, no login, no password kept anywhere. A
+page that matters and cannot be read is named in the report; the owner can read it in their own browser.
+
+**Art from outside** (sprites, tiles, pieces of screens, frames of animation). That a piece can be seen on the
+web is no permission. Each piece a proposal names gets one row in the round's `rights.csv`: `team`, `piece`,
+`maker`, `source_url`, `license` (its words, or "none stated"), `may_change`, `may_pass_on`, `credit_asked`,
+`limits` (no sale, no other projects, ask first), `checked` (yes: read at the source on the day named; no).
+`may_change` and `may_pass_on` say yes only where the source's own words allow it. A piece whose row says
+`checked: no` is a reference only, and so is a piece whose rights do not allow the use; the proposal says so. No
+file of a piece enters the repository before its row says yes to all three (`checked`, `may_change`,
+`may_pass_on`), its credit and limits can be kept to, and a ticket for it has the owner's yes.
+
+**Names.** A maker is credited by the name they publish under, with the link: a hack's author, an artist, a
+project. That is owed, and it is not what rule 9 of [`CLAUDE.md`](../../CLAUDE.md) keeps out. Private people stay
+out: no poster's real name, no address, nothing about a person beyond the public name a source is signed with.
+
+**A reviewer researches too.** Whoever reviews a proposal looks for other hacks and for another community's view
+with searches of its own. Reading the researcher's sources again is a check of the evidence, not a review.

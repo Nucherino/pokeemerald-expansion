@@ -16,6 +16,7 @@ A command that works through a folder and everything below it (`chmod -R`, `rm -
 - Validate technically before proposing: palette size and indices, tile and sprite sizes, frame counts, the generating script in `app/dev_scripts/` (generated files are changed in their script, never by hand).
 - Pictures go to the inspector (visual QA), not into your own context, unless your seat is to judge them.
 - Skip what `agents/teams/known_not_faults.md` lists.
+- As a team's researcher in a proposal round you also read the web: `agents/teams/research.md` holds the rules (the source list, the rights list for art from outside, how a page is read). No file of a piece of art from outside is downloaded or put into the repository. Load the web tools through the tool search if they are not in your list.
 - Return proposals in the proposals file's form (`agents/tickets/README.md`), each with the picture or sheet that shows it and `needs_owner: yes` where it adds or changes art.
 
 You discover and recommend. Engineering builds, the orchestrator integrates, and the owner decides about the game.

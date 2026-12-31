@@ -71,6 +71,8 @@ Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes 
 | `text` | `TXT` |
 | `animation` | `ANI` |
 | `sprites` | `SPR` |
+| `story` | `STY` |
+| `maps` | `MAP` |
 | `docs` | `DOC` |
 | `tools` | `TLS` |
 | `release` | `REL` |

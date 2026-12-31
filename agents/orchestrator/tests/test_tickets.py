@@ -504,7 +504,7 @@ class Proposals(Made):
                             (lambda text: text.replace("team: text\n", "team: text\nid: TXT-044\n"), "does not name its number or its state"),
                             (lambda text: text.replace("## A third proposal", "## TLS-044 A third proposal"), "a title and no number"),
                             (lambda text: text.replace("team: text\n", "team: text\nstatus: approved\n"), "does not name its number or its state"),
-                            (lambda text: text.replace("team: text\n", "team: story\n"), "its team is one of"),
+                            (lambda text: text.replace("team: text\n", "team: cooking\n"), "its team is one of"),
                             (lambda text: text.replace("team: text\n", "team: text\nassignee: me\n"), "is not one of its lines"),
                             (lambda text: text.replace("priority: high\n", "priority: urgent\n"), "has a value the tool does not know"),
                             (lambda text: text.replace("### Expected outcome\nSomething else.\n", ""), "it has no Expected outcome"),
@@ -524,6 +524,71 @@ class Proposals(Made):
             (self.here / "proposals.md").unlink()
             self.assertEqual(self.snapshot(), before)
         self.assertEqual(len(self.t.tickets()), 1)
+
+
+STORY_AND_MAPS = """# Two leads, a proposal round
+
+## A villain arrives unexplained
+team: story
+needs_owner: yes
+evidence: docs/STORY.md, one scene
+
+### What
+Nothing says why he is there.
+
+### Expected outcome
+A scene says why.
+
+## Two towns look alike
+team: maps
+needs_owner: yes
+evidence: agents/results/album, one sheet
+
+### What
+One town looks like its neighbour.
+
+### Expected outcome
+Each town has a look of its own.
+"""
+
+
+class Teams(Made):
+    def test_a_new_story_or_maps_ticket_has_its_prefix_and_owner_team(self) -> None:
+        tool = self.here / "ticket.py"
+        shutil.copy(TOOL, tool)
+        for team, ticket_id, owner_team in (("story", "STY-001", "player-experience"), ("maps", "MAP-001", "art")):
+            with self.subTest(team=team):
+                made = subprocess.run([sys.executable, str(tool), "new", team, "A fault"], capture_output=True, text=True)
+                self.assertEqual(made.returncode, 0, made.stderr)
+                t = self.get(ticket_id)
+                self.assertEqual((t["team"], t["owner_team"]), (team, owner_team))
+
+    def test_a_proposals_file_names_both_new_teams(self) -> None:
+        path = self.here / "proposals.md"
+        path.write_text(STORY_AND_MAPS)
+        self.t.propose(path)
+        self.assertEqual([(self.get(name)["team"], self.get(name)["owner_team"], self.get(name)["status"]) for name in ("STY-001", "MAP-001")],
+                         [("story", "player-experience", "proposed"), ("maps", "art", "proposed")])
+        self.assertEqual(self.t.faults(), [])
+
+    def test_an_id_is_told_by_its_prefix(self) -> None:
+        prefixes = list(self.t.TEAMS.values())
+        for prefix in prefixes:
+            self.assertRegex(prefix, r"\A[A-Z]{2,3}\Z")  # `propose` tells a number in a title by `[A-Z]{2,3}-\d+`
+        for at, one in enumerate(prefixes):
+            for other in prefixes[:at] + prefixes[at + 1:]:
+                self.assertFalse(other.startswith(one), f"{one} is {other} or its beginning")
+
+    def test_every_team_has_a_brief_a_row_and_an_owner_team(self) -> None:
+        guide = (REPO / "agents/teams/README.md").read_text()
+        first_table = re.search(r"(?:^\|.*\n)+", guide, re.M).group()
+        rows = [line.split("|")[1].strip() for line in first_table.splitlines()[2:]]
+        for team in self.t.TEAMS:
+            with self.subTest(team=team):
+                self.assertTrue((REPO / f"agents/teams/{team}.md").is_file(), f"agents/teams/{team}.md is missing")
+                self.assertEqual(rows.count(team), 1, "its rows in the first table of agents/teams/README.md")
+        self.assertEqual(set(self.t.LENS), set(self.t.TEAMS))
+        self.assertLessEqual(set(self.t.LENS.values()), set(self.t.OWNER_TEAMS))
 
 
 class Check(Made):

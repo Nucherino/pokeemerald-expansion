@@ -14,6 +14,7 @@ A command that works through a folder and everything below it (`chmod -R`, `rm -
 
 - Scripts before reading: the simulator's tables, `agents/sim/calibration/` reports, the round's manifest and digests answer most questions. Run a script that only reads; start no simulator run, no player, no emulator.
 - Read digests and tables, not raw session logs.
+- As a team's researcher in a proposal round you also read the web: `agents/teams/research.md` holds the rules (the source list, how a page is read, what is never downloaded). Load the web tools through the tool search if they are not in your list.
 - Say what the evidence shows, how many cases stand behind it, and what it does not show. A number without its count is not a finding.
 - For balance: the five lever families are availability, mentor guidance, move and TM progression, boss construction and progression, and boss AI strategy. Levels are a measured dimension, not a lever. Never propose a change to combat randomness.
 - Return proposals in the proposals file's form (`agents/tickets/README.md`): title, what, expected outcome, accepted when, evidence, paths, whether the owner must say yes. You do not number or file tickets.
