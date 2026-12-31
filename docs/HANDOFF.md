@@ -3,7 +3,7 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
-## Start here (Dec 31, 2026, 17:10 UTC)
+## Start here (Dec 31, 2026, 17:28 UTC)
 
 **What comes next is the game.** The owner's audit of Dec 30 and 31 is closed, the tools it asked for are built, and
 the first round of reading for the longer campaign is done and checked. The prompt for the next session is
@@ -13,8 +13,8 @@ the improvements that fit any campaign. The page that stood here at the audit's 
 
 - **The branches.** `dev` and `master` hold the same state, landed in the evening of Dec 31: all of the work named here.
   The two changes of the push gate's table are the one part that lands after it ("Working habits"). The first commands
-  of the prompt ("Repository authority: the first half hour") bring
-  the history that the checks need and take in `origin/dev`.
+  of the prompt ("Repository authority: the first half hour") bring the history that the checks need and take in
+  `origin/dev`.
 - **What Dec 31 brought** (the audit's hours: `agents/results/audit-dec30/ledger.md`, section 10; the afternoon after
   it: section 12).
   - *The first idea round, `ideas-1`, up to its proposals:* 17 audits of the whole game, 12 research papers on other
@@ -60,9 +60,9 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   UTC (rows O130 to O136 of the ledger), one more at 17:05 (O137); what follows from each stands in the prompt's table.
   Wanted from them: a `/usage` reading of the new week, and three pages of `agents/work/ideas-1/pages-for-the-owner.md`
   that turn automated readers away (rows 4, 6 and 7).
-- **Tickets.** 532 tickets at 17:10 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 437 closed, 22 turned
-  down, 33 approved and waiting, 36 proposed, 3 in review (DOC-058, DOC-061, TLS-264), 1 being built (TLS-294).
-  `agents/tickets/BOARD.md` lists every open one with its title.
+- **Tickets.** 533 tickets at 17:28 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 439 closed, 22 turned
+  down, 33 approved and waiting, 37 proposed, 1 in review (TLS-264), 1 being built (TLS-294). `agents/tickets/BOARD.md`
+  lists every open one with its title.
   - *Tool tickets wait* (the owner, O100): one is built only when it blocks work on the game. Those with the owner's yes
     keep it. When more than one is built: the ticket tool refuses two at work that share a file, and nearly all of them
     touch `tests/tools_check.py`, so they go one after the other.
@@ -88,8 +88,7 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   - A long run (a check, a simulator job, a player round) is split across cloud machines without asking again (O82, O83,
     O85). That starts nothing: what needs a yes still needs it.
   - GitHub's own checks stay off (O70). A release needs every check of the gate passed (O68). `master` takes `dev` when
-    a batch is
-    ready, and only what the remote's `dev` already holds; not during the next phase (the prompt).
+    a batch is ready, and only what the remote's `dev` already holds; not during the next phase (the prompt).
   - The owner is reached by a phone notification only when a step cannot go on without them, and once when a final
     report is ready (O59).
   - The session's link stays in a commit's message (O37). No exact model identifier goes into a file or a commit's
@@ -97,16 +96,15 @@ the improvements that fit any campaign. The page that stood here at the audit's 
 - **How the audit ended.** Fourteen of its fifteen end checks held. The fifteenth did not: the orchestrator had approved
   twelve follow-up tickets that the owner's rule says are asked first, and had committed a few lines of `CLAUDE.md`
   before an answer. The owner settled the tickets on Dec 31 (O114, O115). Their yes to the lines (O113) rests on a
-  question that said the lines had been shown to them, which was not so: they got them at 16:28 UTC and on a
-  question card at 16:40, and they stay (O131). The report is
-  `agents/results/audit-dec30/report.md`; what each part built is in the record page named above and in
-  `agents/tickets/CLOSED.md`; how each tool is used now is in `docs/ops/README.md` (an engineer) and
-  `docs/learn/README.md` (a student). Nothing of the game, the ROM, the simulator's hashed files, saved games or stored
-  results was changed by it; one sentence of one calibration page (`agents/sim/calibration/MACHINE.md`) was corrected on
-  the owner's yes (O65).
+  question that said the lines had been shown to them, which was not so: they got them at 16:28 UTC and on a question
+  card at 16:40, and they stay (O131). The report is `agents/results/audit-dec30/report.md`; what each part built is in
+  the record page named above and in `agents/tickets/CLOSED.md`; how each tool is used now is in `docs/ops/README.md`
+  (an engineer) and `docs/learn/README.md` (a student). Nothing of the game, the ROM, the simulator's hashed files,
+  saved games or stored results was changed by it; one sentence of one calibration page
+  (`agents/sim/calibration/MACHINE.md`) was corrected on the owner's yes (O65).
 - **Cost.** By the session's own count, weighted as the allowance counts (`agent_cost.py`, each message once), it had
-  used 750 million tokens on Dec 31 at 17:10 UTC, 778 million with the one-hour cache counted at 2: sonnet 453, fable
-  199, opus 86, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
+  used 754 million tokens on Dec 31 at 17:28 UTC, 782 million with the one-hour cache counted at 2: sonnet 455, fable
+  199, opus 88, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
   count stood at 623 million. A new week begins at 19:00 UTC on Dec 31; its reading has not been taken. The fable
   family's own allowance ended that morning at 199 million. Every reading and count: the ledger, sections 8 and 12.
 - **Machines.** No cloud machine of the session of Dec 30 and 31 is needed any more: the check machines, the trial's
@@ -125,16 +123,14 @@ The lasting rules are in `CLAUDE.md` and `agents/teams/README.md`.
   state or a verdict is read from the ticket or from the agent's own report. A count is stated only after a script
   counted it.
 - **A longer message to the owner is sure to arrive whole only at the end of a turn, on a question card or in a file.**
-  One that is
-  written in the middle of the work, before a tool is used, stands in the conversation's record as one or two sentences
-  that sum it up, unless it is short (up to about 170 characters is safe). On Dec 31 eight messages turned out to have
-  gone that way, the text for the design page and five questions among them. That the owner was told, asked or shown
-  something is written down only after the message was found in the record, never from a note or a summary (the ledger,
-  section 12, "What was never sent in full").
+  One that is written in the middle of the work, before a tool is used, stands in the conversation's record as one or
+  two sentences that sum it up, unless it is short (up to about 170 characters is safe). On Dec 31 eight messages turned
+  out to have gone that way, the text for the design page and five questions among them. That the owner was told, asked
+  or shown something is written down only after the message was found in the record, never from a note or a summary (the
+  ledger, section 12, "What was never sent in full").
 - An agent's commit in its worktree is never pushed as it is: its diff is applied and committed by the orchestrator
   (`python3 agents/orchestrator/workflows/after_accept.py merge`). A Log line by `code-reviewer` or `qa-release` holds
-  that agent's
-  own words; the orchestrator's words go in a line of its own.
+  that agent's own words; the orchestrator's words go in a line of its own.
 - When a later merge changes a file under an earlier ticket's paths, the earlier verdict no longer counts for that file:
   a reviewer looks at the commit QA ran at before the ticket closes.
 - Reviewers found the documents saying more than the scripts do, again and again. Have every sentence that states a rule
@@ -207,12 +203,11 @@ It is step 5 of the cycle (`agents/teams/README.md`, "The cycle") and starts as 
 the round is written with `python3 agents/orchestrator/scheduler.py authorize`, and each machine starts its games with
 `agents/players/fleet.sh play JOB=ID` (`docs/WORKFLOWS.md`, "Players"; the machine's brief is
 `agents/players/fleet_machine.md`). A job names its model, its effort, where its games end and a token bound for one
-game. How the trial of Dec 31 went is above and in
-`agents/results/trial-dec31/README.md`. The last full round (round 4, Dec 27: 126
-games, all with 8 Badges) was run before these tools; how is in `agents/results/handoff-dec31.md`, "A round of play
-testers". What it taught: players who read the game as text cannot answer questions about looks, and a question about a
-fight the session did not see gets a made-up answer (TLS-078). About 19 cloud sessions ran at one time; the 20th was
-refused.
+game. How the trial of Dec 31 went is above and in `agents/results/trial-dec31/README.md`. The last full round (round 4,
+Dec 27: 126 games, all with 8 Badges) was run before these tools; how is in `agents/results/handoff-dec31.md`, "A round
+of play testers". What it taught: players who read the game as text cannot answer questions about looks, and a question
+about a fight the session did not see gets a made-up answer (TLS-078). About 19 cloud sessions ran at one time; the 20th
+was refused.
 
 A fleet machine that is lost: start a new session on the same branch with the same line,
 `uv run agents/players/backup.py restore` first; the launcher takes up the saved games.
@@ -255,7 +250,7 @@ may paste them again from the ticket's draft.
   `CLAUDE_AUTO_BACKGROUND_TASKS`, moves one that takes 2 minutes to the background, with the next calls stuck behind it.
   `playthrough.py` changes both for its players (`CLIENT_ENV`); other clients of the tools need the same.
 - Never rebuild the ROM while emulators run. Two emulators and one test at a time is what 4 cores carry well.
-- `check_play.py` takes about 8 minutes, `check_server.py` 1.
+- `check_play.py` takes about 13 minutes (791 seconds on Dec 31), `check_server.py` 1.
 - To try a tool: `agents/players/lab.py` (its first lines say how), on a copy of a run whose name ends in `-lab`.
 
 ## Open with the owner

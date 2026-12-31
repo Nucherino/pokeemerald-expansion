@@ -469,6 +469,22 @@ for tokens are the sessions' own estimates. "Quiet": agents read documents besid
 | S-PLAY | `story`, part 4 of 5: `uv run tests/play/story_check.py -j 4 ELECTRIC GHOST POISON` | check machine 4, alone | 14:23:06, 14:41:13 | its session: 0.263M weighted | **passed**, exit 0, 1087.2 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/story.part-4-of-5.json` | none |
 | S-PLAY | `story`, part 5 of 5: `uv run tests/play/story_check.py -j 4 FAIRY GRASS PSYCHIC` | check machine 5, alone | 14:22:52, 14:40:26 | its session: 0.268M weighted | **passed**, exit 0, 1053.9 s | `agents/results/checks/c7f6bcce5b9afeb6181f154566eb33d0453c6cf3/story.part-5-of-5.json` | none |
 
+**The seventh landing: `cd03affc`** (Dec 31; the landing's worktree; started 17:00:46, ended 17:27:12 UTC). No file of the game
+changed, so nine of the 19 checks were asked for; all nine passed at the first try, on the session's machine. "Busy": agents ran
+tests of their own beside it until about 17:15:
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, busy | 17:00:47, 17:00:47 | none (a script) | **passed**, exit 0, 0.3 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, busy | 17:00:47, 17:00:50 | none (a script) | **passed**, exit 0, 2.5 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, busy | 17:00:50, 17:00:50 | none (a script) | **passed**, exit 0, 0.5 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 17:00:50, 17:00:53 | none (a script) | **passed**, exit 0, 2.5 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 17:00:53, 17:11:29 | none (a script) | **passed**, exit 0, 635.8 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/orchestrator-tests.json` | none |
+| S-TOOLS | `tools`: `python3 tests/tools_check.py` | M, busy | 17:11:29, 17:13:16 | none (a script) | **passed**, exit 0, 106.9 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/tools.json` | none |
+| S-GAME | `build`: `make -j4` | M, busy | 17:13:16, 17:13:18 | none (a script) | **passed**, exit 0, 2.1 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/build.json` | none |
+| S-MCP | `server`: `uv run tests/play/check_server.py` | M, busy | 17:13:18, 17:14:08 | none (a script) | **passed**, exit 0, 50.1 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/server.json` | none |
+| S-MCP | `play-tools`: `uv run tests/play/check_play.py` | M, busy | 17:14:08, 17:27:12 | none (a script) | **passed**, exit 0, 783.2 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/play-tools.json` | none |
+
 ## 2. The audit's inspections (no file changed)
 
 | Team | Ticket | Test | Preconditions | Where | Start, end | Tokens | Result | Evidence | Failure class | Reviewer | QA |
