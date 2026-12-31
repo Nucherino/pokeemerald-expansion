@@ -3126,12 +3126,12 @@ Times are UTC, Dec 30.
   [VERIFIED by execution, 03:23]: pokecommunity.com answers a plain request with 403 and a bot-check page, for
   its robots file and for a thread alike; reddit.com answers 403; the robots file of old.reddit.com disallows
   every automated reader. So the refusal comes before any login and an account would not lift it. Answered at
-  about 03:27: no account, and no password in the chat, in a file of this public repository or in notes; three
-  ways in the owner's form: search first and direct reads where a site allows them, each source marked by how it
-  was read (heavily recommended; it needs no setup and the research guide holds it); the owner's own browser on
-  their own computer, where they sign in themselves [UNVERIFIED whether a cloud round's agents can use it]; an
-  official key where a site offers one, saved by the owner through the secure form [UNVERIFIED what the site's
-  terms allow]. The orchestrator goes on with the first; the other two stay open for the owner.
+  03:29: no account, and no password in the chat, in a file of this public repository or in notes; three ways in
+  the owner's form: search first and direct reads where a site allows them, each source marked by how it was read
+  (heavily recommended; it needs no setup and the research guide holds it); the owner's own browser on their own
+  computer, where they sign in themselves [UNVERIFIED whether a cloud round's agents can use it]; an official key
+  where a site offers one, saved by the owner through the secure form [UNVERIFIED what the site's terms allow].
+  The orchestrator goes on with the first; the other two stay open for the owner.
 - Dec 31, 03:28. Three tickets filed for the owner's request (proposals file `audit-dec30-be.md`): TLS-257 (Story
   and Maps as teams of the ticket tool, their briefs, a research guide, a proposal round by owner team in the
   teams' guide, a folder for a running round's working papers; the owner's words of O87 as its yes), TLS-258 (a
@@ -3141,8 +3141,8 @@ Times are UTC, Dec 30.
   have (art: ui, sprites, animation, maps; player-experience: story, text; balance; engineering: bugs, tools;
   docs and release without a lead); no seat is added; a running round's papers go to `agents/work/ROUND/` because
   a file under `agents/results/` may not change once it is on `dev`. coder-217 builds TLS-257 in a worktree of
-  its own from 0cfafaa4, read by a reviewer that built none of it (started 03:30).
-- Dec 31, 03:33. QA N recorded [VERIFIED by reading its whole result, stored beside this ledger's working files]:
+  its own from 0cfafaa4, read by a reviewer that built none of it (started 03:31).
+- Dec 31, 03:34. QA N recorded [VERIFIED by reading its whole result, stored beside this ledger's working files]:
   five QA agents and two reviewers' looks at f59783a3, 1,435,122 tokens by the workflow's own count (02:53 to
   03:17). All fourteen tickets ready: TLS-216, TLS-247, TLS-218, TLS-222, TLS-235, TLS-237, TLS-157, TLS-232,
   TLS-244, DOC-035, DOC-025, TLS-209, TLS-214, TLS-219; the nine that later merges had touched (TLS-235, TLS-157,
@@ -3162,7 +3162,7 @@ Times are UTC, Dec 30.
   of 20' counted in TLS-244): three more for the list of slips (O78). One QA agent's own slip: its scratch folder
   grew to 329 MB against a limit of 50 MB, and it deleted the files at once. The guard sentences are stored for
   the landing; QA's seven checkouts and one older one were removed (43G free).
-- Dec 31, 03:36. DOC-024 started (the owner's O44: every simulation is a job of the queue; a standing yes with an
+- Dec 31, 03:35. DOC-024 started (the owner's O44: every simulation is a job of the queue; a standing yes with an
   end day for the orchestrator's own machine, of which none is recorded; a cloud job keeps its own yes): two
   writers one after another on one branch from f530adbd, a reviewer that wrote none of it, a fixer (O75, O76). It
   changes three documents and no script. A document writer works beside a coder here because no file of the one
