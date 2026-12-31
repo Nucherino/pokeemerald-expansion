@@ -3,7 +3,7 @@ id: TXT-039
 team: text
 owner_team: player-experience
 title: Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/audit/text-1-story-words.md, the table of voice
 depends_on: -
 paths: agents/teams/text-voices.md, agents/teams/text.md, agents/teams/base_lines.py, tests/tools_check.py, docs/WORKFLOWS.md
 assignee: coder-2
-reviewer: -
+reviewer: code-reviewer-3
 tests: python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -62,3 +62,6 @@ Other ways: leave it to each ticket's reviewer (that is how the green lines stay
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, the orchestrator: assignee set to 'coder-2' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-2: built on t/TXT-039 as 41dde966: agents/teams/text-voices.md (rival, family, Birch, villains, grunts, Wallace, Steven, 8 Leaders, the League's four, 18 mentors, six other rows; 100 quoted lines found by script; the audit's praise counts left off because not counted again), linked from text.md; agents/teams/base_lines.py with a case in tools_check and its command in WORKFLOWS. The script on three maps with --base: SootopolisCity 43 of Emerald's and 7 of the hack's, MtPyre_Summit 22 and 3, LilycoveCity 36 and 18. tools_check 255 tests (4 skipped), docs_check 0 missing, check_config 0 faults, the orchestrator's tests 984. No build.
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-3' (it was '-').

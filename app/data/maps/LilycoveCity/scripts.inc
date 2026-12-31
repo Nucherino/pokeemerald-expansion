@@ -729,8 +729,8 @@ LilycoveCity_Text_SawTallTowerOnRoute131:
 LilycoveCity_Text_JustArrivedAndSawRarePokemon:
 	.string "We just arrived here on our\n"
 	.string "honeymoon vacation.\p"
-	.string "We happened to see a DRAGON-type\n"
-	.string "POKéMON flying way up in the sky.\p"
+	.string "We happened to see a very rare\n"
+	.string "POKéMON on our way here.\p"
 	.string "Do cool POKéMON like that live in\n"
 	.string "the HOENN region?$"
 

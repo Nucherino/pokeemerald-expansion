@@ -1,0 +1,33 @@
+# Direction B, variant B2 (new ground). For: python3 agents/orchestrator/level_curve.py --plan THIS
+# Arc 1 as today, with B's Mirage Tower after Badge 4. Juan stays after the storm (ace 59); arc 2 stands after
+# Badge 8 on five new maps and in the two storm caves. The Leaders' rematch stays today's daily fight and is not
+# counted here. No fight in the Totem state is counted (three sleepers, two cave Pokemon, the type's legendary).
+# name, after Badge, trainers, Pokemon each, their level, share that is required
+# Limits, as in B's plan: the tool still holds today's fights after Badge 8 (12 spot grunts, Maxie, Archie,
+# Victory Road, Wally, the rival, the daily rematches) at today's levels in its last stretch, so the row
+# "League door" is the level before that stretch and "to SIDNEY" the level after it. B2 replaces or re-levels
+# nearly all of those fights in its own rows, so "League door" is the reading the paper uses.
+# The share 0.5 on a road is a choice of each new map (camps built like the hideouts), not a measurement.
+# For the reading "one road trainer in ten blocks the way": change every 0.5 below to 0.1 and run with --share 0.
+# Road levels stand 2 under their boss. The order of the three camps is fixed by the story (63, 68, 73).
+Mirage Tower, 4, 6, 3, 33, 0.5
+Harbour, 8, 4, 4, 58, 0.5
+Ember Dig road, 8, 16, 4, 61, 0.5
+Ember Dig captain, 8, 1, 6, 63, 1.0
+Wreckers Cay road, 8, 16, 4, 66, 0.5
+Wreckers Cay captain, 8, 1, 6, 68, 1.0
+Canopy Camp road, 8, 16, 4, 71, 0.5
+Canopy Camp captain, 8, 1, 6, 73, 1.0
+Slipway road, 8, 16, 4, 76, 0.5
+Rival and Matt, 8, 2, 6, 78, 1.0
+Storm caves, 8, 12, 4, 80, 0.5
+Tabitha and Shelly, 8, 2, 6, 82, 1.0
+Holdfast road, 8, 20, 4, 85, 0.5
+Tabitha at the Frame, 8, 1, 6, 87, 1.0
+Victory Road raised, 8, 12, 3, 77, 0.5
+Wally and rival raised, 8, 2, 6, 85, 1.0
+League door, 8, 1, 1, 1, 0.0
+# Not in the plan, the paper's question 2, third choice: the sixth seal, 15 optional trainers of four at 88 in
+# the Cave of Origin's three closed rooms, before the League. As a row above "League door":
+#   Sixth seal, 8, 15, 4, 88, 0.0
+# With it the tool gives at "League door": medium-fast 100 (all fought), 96 (three quarters), slow 95 (all).

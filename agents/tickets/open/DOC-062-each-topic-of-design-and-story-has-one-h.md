@@ -3,7 +3,7 @@ id: DOC-062
 team: docs
 owner_team: documentation
 title: Each topic of design and story has one home before the campaign is rewritten
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,8 +14,8 @@ found_by: The engineering lead (bugs, docs), round ideas-1
 evidence: agents/results/ideas-1/audit/docs-for-the-design-phase.md, 'Said in two places' and finding 10; agents/results/ideas-1/campaign-brief.md, 'What must be rewritten at the least'; docs/STORY.md, line 104; agents/results/ideas-1/review-engineering.md; agents/results/ideas-1/qa-balance-and-engineering.md
 depends_on: -
 paths: docs/DESIGN.md, docs/STORY.md, docs/README.md
-assignee: -
-reviewer: -
+assignee: doc-keeper-2
+reviewer: code-reviewer-2
 tests: python3 tests/docs_check.py; a search for each of the twelve topics finds its numbers on one of the two pages only
 tokens: 0
 ---
@@ -46,3 +46,10 @@ docs/README.md says which page owns what: DESIGN.md the rules and the numbers, S
 - 2026-12-31, the orchestrator: tests set to 'python3 tests/docs_check.py; a search for each of the twelve topics finds its numbers on one of the two pages only' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'doc-keeper-2' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, doc-keeper-2: built on t/DOC-062 as c0fa8145 (on top of DOC-064's line). DESIGN.md owns the rules and numbers of all twelve topics; STORY.md keeps the order, the spoken lines and a link. The pages did not contradict each other. Lines added and removed: DESIGN 46/28, STORY 44/70, README 2/2. The search found 49 patterns on both pages before, 5 after (pointers, spoken lines, mentions). docs_check and tools_check clean. Left as found, untrue against the code on DESIGN.md: 'two TMs against the rival's type' (Ground gets Rock Slide and Swords Dance), and 'the one that beat you' for Maxie and Archie (revenge.c leaves out their Terra and Marine Cave fights).
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-2' (it was '-').
+- 2026-12-31, code-reviewer-2: verdict fix for commit c0fa81457d3b263b368c411aa92bf4634a5c3dc1: fix. Must-fix, three facts gone from both pages: the Totem is of the player's type (DESIGN.md lines 158 to 160, old STORY step 13); the trials' guardians are of the player's type (DESIGN.md line 123, old step 14); each guardian waits in a place that fits it. Should-fix: DESIGN.md line 138 reads as if Next Step showed the League's two counts the whole game (mentor.c does it only with eight Badges); STORY.md step 14 no longer says what a trial is but names its stone; still told twice: Legends and the two counts, Field Moves, the Sky Pillar needing all trials; DESIGN.md line 95 links every mentor scene to Before Badge 1. Held: docs_check clean, anchors match, the 36 steps keep their numbers, the checked levels match the code.
+- 2026-12-31, orchestrator: testing to implementing. the reviewer's three must-fix points

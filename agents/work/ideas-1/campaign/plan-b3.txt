@@ -1,0 +1,31 @@
+# Direction B, variant B3 (the legendary last). For: python3 agents/orchestrator/level_curve.py --plan THIS
+# Juan stays after the storm (ace 59); arc 2 stands after Badge 8. The Leaders' rematch stays today's daily
+# fight and is not counted here. The type's legendary joins after the row "Tabitha on the peak" and gives no
+# experience; the tool counts trainers only, so the four Totem fights and the six side spots' Pokemon are not in it.
+# name, after Badge, trainers, Pokemon each, their level, share that is required
+# Limits, as in B's plan: the tool still holds today's fights after Badge 8 (12 spot grunts, Maxie, Archie,
+# Victory Road, Wally, the rival, the daily rematches) at today's levels in its last stretch, so the row
+# "League door" is the level before that stretch and "to SIDNEY" the level after it. B3 replaces or re-levels
+# those fights in its own rows, so "League door" is the reading the paper uses.
+# The share of one half for road trainers is B's assumption, kept so the two plans can be compared.
+Mirage Tower, 4, 6, 3, 33, 0.5
+Weather Institute, 8, 4, 4, 59, 0.5
+Underpass road, 8, 16, 4, 61, 0.5
+Underpass captain, 8, 1, 6, 63, 1.0
+Safari road, 8, 18, 4, 66, 0.5
+Safari captain, 8, 1, 6, 68, 1.0
+Faraway Island road, 8, 8, 4, 70, 0.5
+Matt on the island, 8, 1, 6, 72, 1.0
+Six side spots, 8, 12, 4, 74, 0.0
+Ship, 8, 14, 4, 76, 0.5
+Rival and ship's captain, 8, 2, 6, 78, 1.0
+Navel Rock down, 8, 16, 4, 80, 0.5
+Shelly at the bottom, 8, 1, 6, 82, 1.0
+Navel Rock up, 8, 6, 4, 84, 0.5
+Tabitha on the peak, 8, 1, 6, 86, 1.0
+Victory Road raised, 8, 12, 3, 77, 0.5
+Wally and rival raised, 8, 2, 6, 85, 1.0
+League door, 8, 1, 1, 1, 0.0
+# Read on Dec 31, 2026 (the row "League door"): medium-fast 94 with all fought, 91 with three quarters
+# (--share 0.75), 79 forced (--share 0); slow 90, 87, 75 (--growth slow); fluctuating 85; with --boost 1.2: 99.
+# B's plan by the same tool: 91, 88, 79; slow 86, 84, 74.
