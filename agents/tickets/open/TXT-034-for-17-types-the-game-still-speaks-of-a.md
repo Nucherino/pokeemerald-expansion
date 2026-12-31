@@ -3,7 +3,7 @@ id: TXT-034
 team: text
 owner_team: player-experience
 title: For 17 types the game still speaks of a green Pokémon in the sky
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: yes
@@ -51,3 +51,5 @@ and is not part of this.
 - 2026-12-31, the orchestrator: assignee set to 'coder-2' (it was '-').
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-2: 521d2bd2: the sky Pokémon's colour and squirm are out of 8 lines in 4 files; build, Monotype tests 157/157, game-tables, docs and evidence checks pass; boxes rendered from the ROM and looked at; smoke and story check not run. Line 1535 of Sootopolis: only the word flying taken out. Seen and not changed: line 1658, When that third POKéMON flew down.
+- 2026-12-31, orchestrator: implementing to testing.

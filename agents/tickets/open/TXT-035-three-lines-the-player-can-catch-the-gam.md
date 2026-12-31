@@ -3,7 +3,7 @@ id: TXT-035
 team: text
 owner_team: player-experience
 title: Three lines the player can catch the game out on
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -51,3 +51,5 @@ path of the generated file above is a guess of the orchestrator and is put right
 - 2026-12-31, the orchestrator: assignee set to 'coder-3' (it was '-').
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-3: Changed the Den mentor's, Fallarbor's, the off-type quest's and the Cave of Origin grunt's lines in monotype_boss_text.py and regenerated; build and Monotype tests (157/157) pass; lines not seen on screen; boss_text.h taken with --also. Commit d3dc2636 on t/TXT-035.
+- 2026-12-31, orchestrator: implementing to testing.

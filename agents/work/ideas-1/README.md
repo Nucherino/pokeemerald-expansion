@@ -10,6 +10,7 @@ owner's picks) belongs to the next session.
 | `evidence/` | tables made by scripts from the game's files and round 4's stored games, before any agent read |
 | `audit/` | one paper a part of a team: what is there, what is weak, what is not known; every move's animation has its class ([part 3](audit/animation-3-every-other-move.md) with seven tables came the same afternoon) |
 | `research/` | one paper a team: what other hacks do and what their players say |
+| `research/story-4-new-worlds.md`, `ui-2-look-and-comfort.md`, `balance-2-difficulty-hacks.md` | the research of the evening of Dec 31 on ten hacks the owner named: new regions and long campaigns; look and comfort; how hard hacks build their Leagues |
 | [`research/owner-retention-and-two-hoenn-hacks.md`](research/owner-retention-and-two-hoenn-hacks.md) | the owner's own research paper, handed in on Dec 31 with the next session's start: why players drop a long hack, Hoenn's Last Wish, Emerald EX, and what to measure beside the win rate. It answers rows 4, 6 and 7 of the pages for the owner |
 | [`campaign-brief.md`](campaign-brief.md) | what the writers of the three campaign directions work from: the owner's direction, the limits, the places and threads, the form of the paper |
 | [`campaign-facts.md`](campaign-facts.md) | the measured facts a campaign brief starts from (space, ids, levels, costs, open threads), checked by a second agent: the first page for the Story and Maps leads |
