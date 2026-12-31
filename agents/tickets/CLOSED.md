@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (411)
+## Complete (413)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -133,6 +133,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-222](archive/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 | code-reviewer |
 | [TLS-230](archive/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
 | [TLS-259](archive/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder | code-reviewer |
+| [TLS-267](archive/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
+| [TLS-268](archive/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-273](archive/TLS-273-a-proposal-round-s-qa-is-asked-for-resea.md) | tools | engineering | A proposal round's QA is asked for research of its own, and its form takes it | normal | 1 | small |  | coder | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |

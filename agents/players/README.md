@@ -57,8 +57,13 @@ stuck or spent (its sessions used the tokens one game may use), `ended` (UTC). A
 a model, effort, temper or ROM that changed since becomes `unknown`. The facts reach `status.json` when the first
 session ends.
 For a changed ROM, `rom_sha1_begun` and `rom_sha1_playing` hold the two sha1s, and the report (`--report`) names
-the game while they differ. Where the ROM a game began with was never written down, as in a game from before these
-facts, `rom_sha1_begun` is `unknown` and the report does not name the game.
+the game: while they differ, and apart from those once it is back on the ROM it began on. Where the ROM a game began
+with was never written down, as in a game from before these facts, `rom_sha1_begun` is `unknown` and the report does
+not name the game.
+
+**After a restore** the facts are the restored game's: `backup.py restore` removes what a start by mistake left of them
+in `agents/runs/NAME.sessions/facts`, and the launcher takes them from the restored `status.json`. It leaves the logs
+and the token total there. A saved game whose `status.json` has no facts yet gets none.
 
 **A save from after each Badge** is kept in the run's `badges/`, and `backup.py` stores it with the game. The launcher
 looks every 30 seconds and when a session ends; when the game's save holds a Badge that no kept one holds, it copies

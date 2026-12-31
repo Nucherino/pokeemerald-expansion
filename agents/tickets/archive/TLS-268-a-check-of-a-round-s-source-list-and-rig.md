@@ -3,7 +3,7 @@ id: TLS-268
 team: tools
 owner_team: engineering
 title: A check of a round's source list and rights list
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -38,6 +38,7 @@ and every proposals file's citations against the source list. It only reads and 
   named for use whose row does not say yes three times are each named; a clean round ends with 0.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -55,3 +56,6 @@ and every proposals file's citations against the source list. It only reads and 
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Three looks: the first (12:56 UTC) found that a `uses:` line in bold, a list or a quote was passed in silence, the second (13:00) that an address joined to a listed one by brackets was lost; both are put right and held by tests. The words for four documents were put in by the orchestrator at the merge.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 5bffbd48d125be210a40e60f1d94e8589d138b41: QA at 5bffbd48: a made-up round with right and wrong rows gives each fault by file, row and column; a clean one ends 0. The real ideas-1 folder passes read only (536 sources, 50 rights, no proposals yet). Guide and script agree.
+- 2026-12-31, orchestrator: The line above: QA's own words. Closed on QA's word. Its notes stay as they are: a line with no colon after the word uses is not looked at, which the file's opening text says; the research form takes free words where the check wants yes or no, and the check names the row.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

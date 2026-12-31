@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (10)
+## Review (8)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -13,8 +13,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-285](open/TLS-285-the-level-a-party-reaches-can-be-worked.md) | tools | balance | The level a party reaches can be worked out from the game's own files | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-226](open/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-263](open/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
-| [TLS-267](open/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
-| [TLS-268](open/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-245](open/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  | coder | code-reviewer |
 
 ## Implementing (2)
@@ -72,7 +70,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-056](open/DOC-056-lines-of-the-design-story-and-workflow-p.md) | docs | engineering | Lines of the design, story and workflow pages that no longer hold are put right | high | 1 | small |  |  |  |
 | [DOC-057](open/DOC-057-the-teams-guides-hold-the-owner-s-answer.md) | docs | engineering | The teams' guides hold the owner's answers of Dec 31 | high | 1 | small | **yes** |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** |  |  |
-| [TLS-286](open/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** |  |  |
+| [TLS-286](open/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [SPR-013](open/SPR-013-water-s-mentor-stands-on-dry-floors-as-a.md) | sprites | art | Water's mentor stands on dry floors as a swimmer in the water | normal | 2 | normal | **yes** |  |  |
 | [TLS-277](open/TLS-277-a-run-of-the-push-gate-that-is-asked-to.md) | tools | engineering | A run of the push gate that is asked to stop ends, and starts no further check | normal | 2 | small | **yes** |  |  |
 | [TXT-035](open/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small |  |  |  |
@@ -101,5 +99,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 411, in [CLOSED.md](CLOSED.md)
+- Complete: 413, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

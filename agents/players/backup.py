@@ -14,6 +14,8 @@ a restored run goes on from its last save in the game, at most a few battles bac
 sessions' logs are cut down to what was said, called and answered and what it cost; no ids, paths or account lines.
 A saved game is not written over by another game of its name, or by less of the same one (over_saved()): `save` names
 such a run, writes nothing of it and ends with 1.
+`restore` removes the facts that this machine holds of a game of that name (runs/NAME.sessions/facts, as a fresh start by
+mistake leaves them): the launcher takes the restored game's from its status.json. What the sessions used stays.
 A game's saves from after each Badge (badges/, kept by playthrough.py, keep_badge()) are stored beside its last one; `save`
 writes over none of them, `restore` brings them back and `prune` leaves them. No script starts a game from one."""
 import json
@@ -143,7 +145,8 @@ def over_saved(name: str) -> str:
     if not old:
         return "the saved game has no state in a status.json: nothing shows that this is the same game"
     if old.get("started") != new.get("started") and ("started" in old or not goes_on(run, kept, old)):
-        return "it is not the saved game: the two did not begin at the same time"
+        begun, this = (state.get("started", "not recorded") for state in (old, new))
+        return f"it is not the saved game (the saved one began: {begun}, this one: {this}): the two did not begin at the same time"
     for key in ("badges", "trainers", "used_tokens"):
         if isinstance(old.get(key), int) and not (isinstance(new.get(key), int) and new[key] >= old[key]):
             return f"the saved game is further: its {key} is {old[key]}, and this one's is {new.get(key, 'not recorded')}"
@@ -189,6 +192,9 @@ def restore(name: str) -> str:
         return "has no save in the game: start it anew"
     if not (repo / "pokeemerald.gba").exists():
         return "needs the ROM: run make first"
+    # Another start's facts would go into the restored status.json and make it another game. First: a restore that breaks
+    # off leaves a run folder that no second one touches.
+    (RUNS / f"{name}.sessions" / "facts").unlink(missing_ok=True)
     shutil.copytree(kept, run, ignore=shutil.ignore_patterns("sessions"))
     (run / "shots").mkdir(exist_ok=True)
     (run / "states").mkdir(exist_ok=True)

@@ -1195,6 +1195,30 @@ class Launcher(Folder):
         self.assertRegex(said.getvalue(), r"\A\d\d:\d\d skipped, fire-average-0-r9a: saved in agents/saved_runs/ [^\n]*\n\Z")
         self.assertFalse((self.root / "agents/runs/fire-average-0-r9a").exists())
 
+    def test_a_restored_game_is_backed_up_again_after_a_fresh_start_by_mistake(self) -> None:
+        """The fresh game's facts stay beside the sessions' logs; with them the restored game would count as another."""
+        name, earlier = "fire-average-0-r9a", "2026-01-01T00:00:00Z"
+        run, saved = self.root / "agents/runs" / name, self.root / "agents/saved_runs" / name / "status.json"
+        beside = self.root / "agents/runs" / f"{name}.sessions"
+        self.one_game(PLAYER_KTOKENS="7")  # the start by mistake, whose facts and token total stay on the machine
+        write(saved, json.dumps({**json.loads(saved.read_text()), "started": earlier}))  # the saved game is an older one
+        left = {file: (beside / file).read_bytes() for file in ("facts", "used")}
+        self.assertEqual(self.backup("restore", name).stdout, f"{name} is here already: left as it is\n")
+        self.assertEqual({file: (beside / file).read_bytes() for file in left}, left)
+        shutil.rmtree(run)  # moved aside by hand
+        self.assertEqual(self.backup("restore", name).stdout, f"{name} restored\n")
+        self.assertEqual(((beside / "facts").exists(), (beside / "used").read_bytes()), (False, left["used"]))
+        said = self.one_game(sessions=2)
+        self.assertEqual((len(self.started()), said["started"]), (1, earlier))
+        done = self.backup("save", name)
+        self.assertEqual((done.returncode, done.stdout), (0, f"{name} saved\n"))
+        self.assertEqual(json.loads(saved.read_text())["started"], earlier)
+        kept = self.saved()
+        write(run / "status.json", json.dumps({**said, "started": "2026-02-02T00:00:00Z"}))  # truly another game
+        done = self.backup("save", name)
+        self.assertEqual((done.returncode, self.saved()), (1, kept))
+        self.assertIn(f"(the saved one began: {earlier}, this one: 2026-02-02T00:00:00Z): the two did not begin at the same time\n", done.stdout)
+
     def test_the_backup_writes_over_no_saved_game_with_a_lesser_one(self) -> None:
         name = "fire-average-0-r9a"
         run = self.root / "agents/runs" / name
@@ -1280,6 +1304,18 @@ class Launcher(Folder):
                 self.assertIn(f"## On another ROM than they began with (1)\n- {line}\n",
                               (self.root / "agents/results/agent_reports.md").read_text())
                 (self.root / "agents/runs" / f"{name}.sessions/facts").unlink()  # then as put back once more
+
+    def test_a_game_back_on_the_rom_it_began_with_is_still_listed(self) -> None:
+        name, old = "fire-average-0-r9a", hashlib.sha1(b"the ROM").hexdigest()
+        self.one_game()
+        for sessions, rom in ((2, "a newer ROM"), (3, "the ROM")):  # there and back, as move_run.sh does
+            write(self.root / "agents/runs" / name / "game.gba", rom)
+            done = self.launch("FIRE", "--starters", "0", "--tag", "r9a", "--sessions", str(sessions))
+        line = f"{name}: began on ROM {old[:10]}, plays it again after another one"
+        report = (self.root / "agents/results/agent_reports.md").read_text()
+        self.assertIn(line + "\n", done.stdout)
+        self.assertIn(f"## Back on the ROM they began with (1)\n- {line}\n", report)
+        self.assertNotIn("## On another ROM", report)
 
     def test_a_rom_that_was_never_recorded_is_unknown(self) -> None:
         name, older = "fire-average-0-r9a", hashlib.sha1(b"an older ROM").hexdigest()

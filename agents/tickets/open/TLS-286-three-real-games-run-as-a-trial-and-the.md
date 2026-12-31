@@ -7,15 +7,15 @@ status: proposed
 resume: -
 priority: high
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Heavily recommended: 3 short games [Three types, only to the 2nd Badge. Shows that starting, saving, questions and collecting work before your next session relies on them.] (ledger O99, 12:16 UTC). Heavily recommended: Haiku, high [For the trial of three games, one cloud machine, to the 2nd Badge, each game limited to 2.5 million tokens, valid today only.] (ledger O126, 12:43 UTC).
 size: normal
 seen: 1
 found_by: The orchestrator, Dec 31, after the audit's end: the trial, four documents, and the faults of the game that the idea round confirmed
 evidence: agents/results/audit-dec30/ledger.md, section 4, O99 and O126 (the owner's answers of Dec 31, 12:16 and 12:43 UTC); agents/results/audit-dec30/player-round-request.md, section 3 ("Commits that write an approval": the tests that hold the approval's state change in the same commit, and back when the round is over)
 depends_on: -
 paths: agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_sim_jobs.py, docs/ops/reference/queue-and-locks.md, agents/results/trial-dec31/README.md
-assignee: -
-reviewer: -
+assignee: orchestrator
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -47,3 +47,6 @@ the approval is gone again when it is over.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-d.md.
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: 3 short games [Three types, only to the 2nd Badge. Shows that starting, saving, questions and collecting work before your next session relies on them.] (ledger O99, 12:16 UTC). Heavily recommended: Haiku, high [For the trial of three games, one cloud machine, to the 2nd Badge, each game limited to 2.5 million tokens, valid today only.] (ledger O126, 12:43 UTC)."
+- 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').

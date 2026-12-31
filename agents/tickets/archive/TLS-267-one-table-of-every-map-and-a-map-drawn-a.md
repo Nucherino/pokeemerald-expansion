@@ -3,7 +3,7 @@ id: TLS-267
 team: tools
 owner_team: art
 title: One table of every map, and a map drawn as a picture
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -41,6 +41,7 @@ out of reach, taken in the emulator from a saved game by a script.
 - Nothing under `app/` is written; `git status --short` shows nothing new after a run.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -56,3 +57,6 @@ out of reach, taken in the emulator from a saved game by a script.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look (12:56 UTC) had one must-fix: the count of games was described as maps entered, and it misses maps only walked through. The orchestrator typed the reviewer's words in, and at the merge 'a tool call' for 'a step', as the reviewer's last note asks.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 6633666dbea4c7bab66edf8640594769ffb324f8: QA at 5bffbd48: 519 rows match map_groups.json, six rows match their own files, games column matches 126 saved runs, pictures look right, app/ untouched. Should-fix: the people column also counts statues, ships, trucks and boxes.
+- 2026-12-31, orchestrator: The line above: QA's own words. Closed on QA's word at 5bffbd48, where the ticket's files are those of its own commit. The should-fix (the people column and the blue squares count statues, ships, boats, trucks and boxes, 21 of 36 in Mossdeep's Gym) becomes a follow-up ticket; the round's checks page says it to the leads.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

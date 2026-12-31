@@ -821,7 +821,7 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
     """The table and the CSVs. The runs in `others` are another launcher's, whose numbers are its own to report: the table
     keeps their rows as they stand, and nothing else here holds them."""
     RESULTS.mkdir(exist_ok=True)
-    runs, battles, tries, moved = [], [], [], []
+    runs, battles, tries, moved, back = [], [], [], [], []
     for folder in sorted(RUNS.glob("*-*-[0-2]*")):
         named = re.fullmatch(r"([a-z]+)-(\w+)-([0-2])(?:-(\w+))?", folder.name)  # the last part is --tag
         if not named or named[2] not in LEVELS or (kinds and named[1].upper() not in kinds) or folder.name in others:
@@ -831,8 +831,11 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
         lines = lambda file: len((folder / file).read_text().splitlines()) if (folder / file).exists() else 0
         s = status(folder.name)
         begun, playing = s.get("rom_sha1_begun", UNKNOWN), s.get("rom_sha1_playing", UNKNOWN)
-        if UNKNOWN not in (begun, playing) and begun != playing:
-            moved.append(f"{folder.name}: began on ROM {begun[:10]}, plays ROM {playing[:10]}")
+        if UNKNOWN not in (begun, playing):  # write_facts() writes both only for a game that has had two ROMs
+            if begun != playing:
+                moved.append(f"{folder.name}: began on ROM {begun[:10]}, plays ROM {playing[:10]}")
+            else:
+                back.append(f"{folder.name}: began on ROM {begun[:10]}, plays it again after another one")
         rows = list(csv.DictReader(open(folder / "battles.csv"), restkey="rest")) if (folder / "battles.csv").exists() else []
         # a row the PC's faulty RAM garbled (Dragon, Dec 18: "1\x10309\x0cRouTe116") is left out
         rows = [r for r in rows if "rest" not in r and (r["start"] or "").isdigit() and (r["end"] or "").isdigit()]
@@ -859,8 +862,9 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
     filed = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "bugs.md").exists() for line in (RUNS / r["run"] / "bugs.md").read_text().splitlines()]
     with open(RESULTS / "agent_reports.md", "w") as file:  # by kind, then by run: short lines for a phone
         file.write(f"# Agent reports, {time.strftime('%b %-d %H:%M')}\n\nUnchecked claims by the agents unless a ticket says otherwise.\n\n")
-        if moved:
-            file.write(f"## On another ROM than they began with ({len(moved)})\n" + "".join(f"- {line}\n" for line in moved) + "\n")
+        for title, lines in (("On another ROM than they began with", moved), ("Back on the ROM they began with", back)):
+            if lines:
+                file.write(f"## {title} ({len(lines)})\n" + "".join(f"- {line}\n" for line in lines) + "\n")
         lost = [(r["run"], line[2:]) for r in runs if (RUNS / r["run"] / "hints.md").exists() for line in (RUNS / r["run"] / "hints.md").read_text().splitlines()]
         for title, tag in (("Bugs", None), ("Issues", "] (issue) "), ("Ideas", "] (idea) "), ("Reviews", "] (review) "), ("Screens and menus", "] (ui) "), ("Lost, and asked for help", "lost")):
             rows = lost if tag == "lost" else [(run, line) for run, line in filed if (tag in line if tag else not re.search(r"\] \((issue|idea|review|ui)\) ", line))]
@@ -875,7 +879,7 @@ def report(kinds: list[str], others: frozenset[str] = frozenset()) -> None:
     print(f"{'run':<22}{'state':<9}{'badges':>6}{'hours':>7}{'battles':>8}{'losses':>7}{'caught':>7}{'calls':>7}{'ktok':>7}{'$':>7}{'bugs':>5}{'hints':>6}")
     for r in runs:
         print(f"{r['run']:<22}{r['state']:<9}{r['badges']:>6}{r['play_hours']:>7}{r['battles']:>8}{r['trainer_losses']:>7}{r['caught']:>7}{r['calls']:>7}{r['ktokens']:>7}{r['dollars']:>7}{r['bugs']:>5}{r['hints']:>6}")
-    for line in moved:
+    for line in moved + back:
         print(line)
 
 
