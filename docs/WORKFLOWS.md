@@ -1268,6 +1268,11 @@ written as text (tilesets, size, a legend that can copy a piece of a map that ex
 writes the two files a layout is made of. The plan's form and a worked example are in `--help`. A plan holds no doors,
 people or signs.
 
+**A changed map.** `python3 agents/orchestrator/map_check.py MAP` says, before anything is built, which doors lead
+nowhere, which edges do not fit the neighbour, which people or items stand on walls and which places nobody can walk
+to; with the map's name it also says what needs a field move, what it could not judge and into how many parts its ways
+in fall. Name the maps you changed: a run over all 519 only counts what it could not judge.
+
 **The level curve.** `python3 agents/orchestrator/level_curve.py [--plan FILE] [--need LEVEL]` prints the level at each
 boss for a team of six and for a roster that takes turns, from today's trainers and the game's own experience formula;
 `--plan` adds the trainers of stretches that do not exist yet, `--need` says how many more trainers it takes before the

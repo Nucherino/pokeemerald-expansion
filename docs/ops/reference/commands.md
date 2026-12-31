@@ -88,6 +88,14 @@ python3 agents/orchestrator/locks.py run --job ID --kind KIND [--wait MINUTES] -
 
 Options: `--checkout`, `--job`, `--kind`, `--wait`.
 
+## `agents/orchestrator/map_check.py`
+
+```text
+A map's doors, edges and paths, checked from the files: python3 agents/orchestrator/map_check.py [MAP ...] [--known]
+```
+
+Options: `--known`.
+
 ## `agents/orchestrator/map_sketch.py`
 
 ```text

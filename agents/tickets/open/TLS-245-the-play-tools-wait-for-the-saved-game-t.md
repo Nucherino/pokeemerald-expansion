@@ -3,7 +3,7 @@ id: TLS-245
 team: tools
 owner_team: engineering
 title: The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -47,3 +47,8 @@ error's text advises something that works in that state, or says that nothing bu
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. a coder starts in a worktree of its own
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 2f968abf44a48140657a244cde143c3aed4c3ffd: The error no longer promises a restart and names no tool; the rewrapped docstring reads correctly. My should-fix is put right, and nothing blocks the merge.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first word on the two new parts: both hold their clauses (fail without, 20 of 20 with). One note stays open: a player that ends its play on this message is started again by the launcher from the last snapshot, which may hold the same stuck state; to be filed if a real game ever shows it.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
