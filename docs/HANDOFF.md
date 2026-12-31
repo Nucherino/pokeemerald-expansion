@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 30, 23:27 UTC): the owner's audit of Dec 30 is in its last day on the branch
+**Start here (Dec 31, 00:00 UTC): the owner's audit of Dec 30 is in its last day on the branch
 `claude/nifty-ramanujan-kb2tzk`. `dev` is `531e5929`: four landings (the fourth at 22:23 UTC, `e9c480bd`), that
 landing's records, and the queue's entry for the simulator job's cloud run. `master` is untouched and takes `dev`
 once, at the end. The audit ends before the plan's week begins again (Dec 31, 19:00 UTC), with the final report,
@@ -28,28 +28,35 @@ does not say otherwise.**
   handed out; the files are also on the machine's own branch (`claude/pool-slot-3`). (A ticket filed for this,
   TLS-236, was rejected within minutes: its builder found that TLS-127 had already corrected the test.)
 - **A trap at the next landing.** A check machine reads the kinds' settings from `dev`. TLS-131's new queue script
-  refuses `dev`'s present setting (`sim-share` with one second try). So the push that puts the next landing's jobs
-  into `dev`'s queue must carry TLS-131's lines of `agents/config/resources.yaml` as well, with a second party's
-  word for that file, before any check machine starts; or that landing's checks all run on the orchestrator's
-  machine.
-- **Tickets.** 107 of the audit's 161 are closed. **Merged on the audit's branch and in review, waiting for QA:**
-  TLS-215 (the guard names the scripts the build runs), TLS-180 (a yes holds title, checks and files still),
-  TLS-213 (no script may import the simulator's file), TLS-217 (the QA seat cannot be a builder or reviewer),
-  DOC-034 (the check machine's brief), TLS-224 (the pool machine's brief and runner), TLS-133 (a replaced machine
-  does not overwrite saved games). **In hand:** TLS-131 (a yes names its job and its last day; a failed paid job
-  waits for the owner; no players' job on a cloud machine before one was measured) and TLS-234 (the simulator's
-  planner writes such a yes): both accepted by their reviewers, their documents are being written on one branch
-  (`t/docs-j16`), TLS-131 merges first. TLS-232: built, in review; by its builder's report the Badges and money
-  that read wrongly after a lost fight are a fault of the play tools, which read the saved game on the one frame
-  the game moves it, not a fault of the game. DOC-035 (the owner's rules of Dec 30 into the
-  guides): assigned, starts when TLS-131's documents are merged, because both write the same passage. DOC-008 (the
-  orchestrator's own records). **Approved, not built yet:** TLS-128, TLS-130, TLS-153, TLS-157, TLS-158, TLS-160,
-  TLS-161, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-214, TLS-216, TLS-218, TLS-219, TLS-221, TLS-222,
-  TLS-223, TLS-225, TLS-229, TLS-230, TLS-231, TLS-235, DOC-018, DOC-024, DOC-025, DOC-037, and DOC-036
-  (`CLAUDE.md`, at the end). **Approved, and by the owner's words not built in this audit:** TLS-156, TLS-136,
-  TLS-163 (first after it, O84). **Proposed:** TLS-159 (the owner decides with the numbers below), TLS-208,
-  TLS-210, TLS-211, TLS-220, and four that need the owner's yes: TLS-226, TLS-227, TLS-228, TLS-233. Closed since
-  the block below: TLS-143, TLS-127, TLS-212, TLS-132 (22:05 UTC, on QA's word; on `dev` with the next landing).
+  (merged on the audit's branch, not on `dev`) refuses `dev`'s present setting (`sim-share` with one second try).
+  So the push that puts the next landing's jobs into `dev`'s queue must carry TLS-131's lines of
+  `agents/config/resources.yaml` as well, with a second party's word for that file, before any check machine
+  starts; or that landing's checks all run on the orchestrator's machine. QA was asked (Dec 30, 23:54 UTC) whether
+  that order is safe and enough; its answer is in the ledger's log.
+- **Tickets.** 107 of the audit's 161 are closed. **Merged on the audit's branch, in review, and being read by QA
+  since Dec 30, 23:54 UTC (four QA agents, and one reviewer for three tickets whose files later merges changed):**
+  TLS-131 (a paid job's yes names its last day and the exact job; a failed job of such a kind waits for the owner
+  and has no second try; no players' job on a cloud machine before one was measured), TLS-234 (the simulator's
+  planner writes such a yes), TLS-215 (the guard names the scripts the build runs), TLS-180 (a yes holds title,
+  checks and files still), TLS-213 (no script may import the simulator's file), TLS-217 (the QA seat cannot be a
+  builder or reviewer), DOC-034 (the three briefs of the cloud machines), TLS-224 (the round's collector and the
+  job runner), TLS-133 (a replaced machine does not overwrite saved games). **Merged and in review, for the next
+  QA batch:** TLS-235 (a round's manifest counts the caretakers' tokens from a file the orchestrator writes when
+  it ends each machine's session; at the next landing that landing's round gets a `round.json` and such a file,
+  its first real use). **In hand:** TLS-232 (by its builder's report the Badges and money that read wrongly after
+  a lost fight are a fault of the play tools, which read the saved game on the one frame the game moves it, not a
+  fault of the game; its reviewer confirmed the cause and asked for one fix: the new play check failed 3 of 20
+  runs; a second coder is putting that right), TLS-157 (a players' job may name the Badge its games end at; its
+  builder started Dec 30, 23:59 UTC), DOC-035 (the owner's rules of Dec 30 into the guides; two writers one after
+  the other since 23:56 UTC), DOC-008 (the orchestrator's own records). **Approved, not built yet:** TLS-128,
+  TLS-130, TLS-153, TLS-158, TLS-160, TLS-161, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-214, TLS-216 (it
+  needs TLS-131 closed), TLS-218, TLS-219, TLS-221, TLS-222, TLS-223, TLS-225, TLS-229, TLS-230, TLS-231, DOC-018,
+  DOC-024, DOC-025, DOC-037, and DOC-036 (`CLAUDE.md`, at the end). **Approved, and by the owner's words not built
+  in this audit:** TLS-156, TLS-136, TLS-163 (first after it, O84). **Proposed:** TLS-159 (the owner decides with
+  the numbers below), TLS-208, TLS-210, TLS-211, TLS-220, and four that need the owner's yes: TLS-226, TLS-227,
+  TLS-228, TLS-233. Closed since the block below: TLS-143, TLS-127, TLS-212, TLS-132 (Dec 30, 22:05 UTC, on QA's
+  word; on `dev` with the next landing). An older block below says the simulator's kind has one second try: on
+  the audit's branch it has none since TLS-131.
 - **The fourth landing.** 18 checks on this machine, the story check in five parts: four on check machines, the
   fifth here, because one machine stopped at a tool call that needs the owner's tap and was found half an hour
   later. Look at a new machine's state a few minutes after its start. The five were archived after it.

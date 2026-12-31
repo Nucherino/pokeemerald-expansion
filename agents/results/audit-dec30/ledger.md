@@ -2520,3 +2520,63 @@ Times are UTC, Dec 30.
   before a ticket is filed for a failing test, the failing commit is compared with the audit's branch for that
   test's file. The push of `3c1c507b` to `dev` waits for a moment without an emulator on the machine (the builder
   and reviewer of TLS-232 play the game in their worktree), or goes with the fifth landing.
+- 23:30. TLS-232's reviewer ended at 23:30:30: fix. By its own report the cause and the tool fix hold (with the
+  play tools as they were, its check failed twice the way the builder described: Badges 0 and a wrong sum of
+  money read after a lost fight), and one thing must be put right: the new play check `check_whiteout` failed in
+  3 of the reviewer's 20 runs (the first fight's move takes two turns and the lead can survive), which would turn
+  the push gate red at random. A second coder (coder-192) started on it at 23:30:30. What this shows: a new check
+  that plays the game is run many times before it is believed; the builder's single passing run would not have
+  shown it.
+- 23:39. The documents of TLS-131 and TLS-234, by one writer after another on one integration branch (the run
+  from 23:20:30 to 23:39:03; five agents, 611,710 tokens). doc-keeper-150 wrote TLS-131's (four documents),
+  doc-keeper-151 TLS-234's (three). The reviewer accepted TLS-234's and asked for three sentences of TLS-131's to
+  be put right: a document said every failed paid job waits for the owner, while a script-only check on a pool
+  slot is paid too and is retried as its kind says (must-fix); a diagram's source still named a box that was
+  removed; a student's page said more than the job's digest covers. doc-keeper-152 put them right and the
+  reviewer's second look accepted both. By the reviewer's own report it also ran the whole orchestrator test
+  folder on that branch: 788 tests, OK. Decided on the notes: the scripts' own texts carry the same broad
+  sentence and go to TLS-216, which changes those files next (logged there); two pages show an empty queue's
+  output and go to the last pass over the documents (logged on DOC-018). A slip of the first writer's, by its own
+  report: two edit scripts went into the scratch folder's root; it removed them.
+- 23:39. TLS-235 built and accepted (the run from 23:31:41 to 23:39:05; two agents, 272,838 tokens): coder-195
+  built it at cb7e4042 (the round's collector and its tests; ten new tests; the `--check` output of the five
+  stored rounds byte for byte as before), and its reviewer accepted it with notes only; by its own report it
+  broke the code three times to see the tests fail and restored it each time. No second coder was needed.
+- 23:43. TLS-131 and TLS-234 merged on the audit's branch, one commit each: bd39248d (23:43:09) and 47e1458f
+  (23:43:20). Every merged file is the same blob as the reviewed one. On the merged state, in the orchestrator's
+  own test checkout at 47e1458f: the whole orchestrator test folder from 23:43:33 to 23:51:57: Ran 788 tests in
+  503.463s, OK, beside another agent's emulators (none at the start, four at 23:44:00, one at the end): the
+  audit's branch holds TLS-127, so the folder no longer reads the machine's real programs; the tools' check: Ran
+  178 tests in 69.859s, OK (skipped=3), ended 23:47:11; the stored replay: exit code 0, 35 lines; the generated
+  pages 0 differ; documents, settings, tickets and evidence checks clean; the stored queue reads as before (12
+  jobs: 11 done, 1 stopped). Both tickets in review at 23:52:37. TLS-131 alone (bd39248d without the next commit)
+  leaves six tests of the folder failing, as its builder said: the two are one step, and the commit's message
+  says so.
+- 23:54. QA of batch M started at 23:54:31, at the tip 3674d175 (the commit QA last read: 56ca01e6). Four QA
+  agents, each in a checkout of its own: m1 TLS-131 and TLS-234; m2 TLS-133, TLS-224 and DOC-034; m3 TLS-215,
+  TLS-180, TLS-217 and TLS-213; m4 two records that are no tickets (the old machines' total of O80 added again
+  from its file, and the simulator job's cloud run read against the request's own lines). Beside them one
+  reviewer looks at what later merges did to the files of TLS-180, TLS-213 and DOC-034: the ticket tool counts a
+  reviewer's verdict only for the files as that reviewer read them, and seven, one and three files under those
+  tickets' paths were changed by later tickets. m1 is also asked whether the order planned for the next landing
+  (the settings lines to `dev` first, with a second party's word) is safe and enough.
+- 23:55. TLS-235's documents and merge. One writer (doc-keeper-153: three documents) and one reviewer, from
+  23:49:17 to 23:53:37 (two agents, 248,346 tokens): accepted, notes only. Merged as efb0ae20 at 23:55:19, the
+  code the same blobs as reviewed. On the merged state: the collector's tests, Ran 67 tests in 6.517s, OK; the
+  `--check` output of the five stored rounds byte for byte what it was before the change (exit codes 0, 0, 1, 2,
+  2). In review at 23:55:58; it goes to the next QA batch. Decided: at the next landing the landing's own round
+  gets a round.json and a caretakers' file, the first real use of the change (a check round has had neither so
+  far); an older fault its reviewer found outside the change (a round with no games that holds an interviewer's
+  row ends in a traceback) gets a follow-up ticket.
+- 23:56. DOC-035's two writers started at 23:56:43, one after the other (doc-keeper-147: points 4 to 9;
+  doc-keeper-148: points 1 to 3; base a2f24845), after its notes were brought up to date: TLS-131, TLS-234 and
+  TLS-235 are in its base now. A slip of the orchestrator's: the notes first said TLS-235 was merged at 23:54;
+  the commit's own time is 23:55:19; corrected before the writers started.
+- 23:59. TLS-157 (a players' job may name the Badge its games end at: the owner's choice of 19:50) assigned to
+  coder-197 and started at 23:59:30 from a2f24845; a second coder (coder-198) only if the review asks. The
+  setting is named END_BADGE, not `until`: the last day of an owner's yes and the last moment of the spending
+  approval are both called `until` already, and STOP_AT is a moment, not a Badge. Shown with stand-ins only: no
+  player is started. At this moment two builders (TLS-232's second coder, TLS-157's coder), one writer, four QA
+  agents and one reviewer are at work.
+- Dec 31, 00:00. The handoff's start block brought up to date (the tickets' states, what QA reads, the trap at
+  the next landing). From here on an entry of this log names its day.
