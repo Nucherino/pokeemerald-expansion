@@ -24,17 +24,20 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-237](open/TLS-237-a-round-without-games-that-holds-an-inte.md) | tools | engineering | A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word | low | 1 | small |  | coder-205 | code-reviewer |
 | [TLS-244](open/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 | code-reviewer |
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-257](open/TLS-257-story-and-maps-are-teams-and-a-proposal.md) | tools | engineering | Story and Maps are teams, and a proposal round is run by owner team under its one lead | high | 1 | normal | **yes** 2026-12-31 | coder-217 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
-## Approved (29)
+## Approved (31)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [DOC-039](open/DOC-039-the-prompt-for-the-next-session-on-the-o.md) | docs | documentation | The prompt for the next session, on the owner's own draft | high | 1 | normal | **yes** 2026-12-31 |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** 2026-12-30 |  |  |
+| [TLS-258](open/TLS-258-a-workflow-script-for-the-steps-of-a-pro.md) | tools | engineering | A workflow script for the steps of a proposal round | high | 1 | small |  |  |  |
 | [DOC-024](open/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 |  |  |
 | [DOC-036](open/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |

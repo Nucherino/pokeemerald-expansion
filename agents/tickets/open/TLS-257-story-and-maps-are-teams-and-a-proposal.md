@@ -1,0 +1,77 @@
+---
+id: TLS-257
+team: tools
+owner_team: engineering
+title: Story and Maps are teams, and a proposal round is run by owner team under its one lead
+status: implementing
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: 2026-12-31: Note that I also added a map and story team, possibly switch around the teams from what you have set up. We can possibly combine a few teams like UI, sprites, maps, and animation under "Art" with 1 fable team lead and do the same to other teams if you believe it to be more efficient and better for communication. Adjust your orchestration tools now that you understand the follow up prompt to improve the game. [...] update the Claude.md and other files to work with this intention [The owner's message of Dec 31, 03:06 UTC, in part; it came with the owner's own draft of the prompt for the next session.]
+size: normal
+seen: 1
+found_by: The orchestrator, Dec 31: what the owner's next round needs from the tools (the owner's message of Dec 31, 03:06 UTC, with the prompt for the next session)
+evidence: the owner's message of Dec 31, 2026, 03:06 UTC, with the prompt for the next session (nine teams asked to audit, research and propose, two of them new: Story and Maps); `agents/tickets/ticket.py`, `TEAMS` and `LENS` (read Dec 31): nine teams, so a proposal with `team: story` or `team: maps` is refused; `agents/config/models.yaml`: four leads' seats already stand, one for each of the owner's teams, while `agents/teams/README.md`, "A round", starts one lead for one of the nine teams and rule 2 there allows one team at a time; `agents/orchestrator/tests/test_tickets.py` uses `story` as its example of a name that is no team
+depends_on: -
+paths: agents/tickets/ticket.py, agents/orchestrator/tests/test_tickets.py, .claude/agents/team-lead.md, .claude/agents/analyst.md, .claude/agents/artist.md, agents/tickets/README.md, agents/teams/README.md, agents/teams/story.md, agents/teams/maps.md, agents/teams/research.md, agents/work/README.md, agents/README.md, docs/team-setup.html, docs/team-setup.png, docs/ops/reference/teams.md, docs/ops/reference/ticket-states.md, docs/ops/reference/seats-and-models.md
+assignee: coder-217
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference test_check_config; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py; python3 agents/tickets/ticket.py check
+tokens: 0
+---
+
+## What
+The owner's next round asks every team to audit its side of the game, research other hacks and propose, with
+two teams that do not exist yet: Story and Maps. The ticket tool knows nine teams and refuses the two names,
+so their proposals could only be filed under another team's name. The teams' guide starts one lead for one of
+the nine teams and allows one team at a time, while the seats in force already hold one lead for each of the
+owner's four teams. No guide says what a team's researcher may read on the web, how a source or a piece of
+art from outside is recorded, or where a running round keeps papers that still change: a file under
+`agents/results/` may not change once it is on `dev`.
+
+## Expected outcome
+`story` (ids `STY-...`, owner team `player-experience`) and `maps` (ids `MAP-...`, owner team `art`) are
+teams of the ticket tool like the other nine, each with a brief. The teams' guide says how a proposal round
+runs: by owner team, each under its one lead, side by side, with a researcher for each team from the seats
+that exist, reviews, QA and the orchestrator's filing; nothing is built in it and nothing is approved by
+anyone but the owner. One guide holds the rules of research: the source list, the rights list for art from
+outside, how a page is read, and what is never done. A running round's papers have a folder of their own. No
+model, effort, list of tools or limit of turns of any seat changes, and no existing ticket changes.
+
+## Proposed change
+- `agents/tickets/ticket.py`: `TEAMS` gains `story: STY` and `maps: MAP`; `LENS` gains `story` to
+  `player-experience` and `maps` to `art`; the comment's count of lenses.
+- `agents/orchestrator/tests/test_tickets.py`: tests for the two teams (the id's prefix, the owner team, a
+  proposals file that names both), that no team's prefix is another's or its beginning, and that every team of
+  `TEAMS` has a brief `agents/teams/TEAM.md` and a row in the table of `agents/teams/README.md`. The test that
+  uses `story` as a name that is no team gets another made-up name and is as strict as before.
+- The three role files: the lead's description and steps name the eleven teams and the owner's teams it may
+  lead in a proposal round; the analyst's and the artist's gain one line each that points a researcher to
+  `agents/teams/research.md`. No other key of a head changes.
+- The documents, in the same commit: the two briefs, the research guide, the teams' guide (two rows, the
+  owner's teams, "A proposal round", the row and rule 2 of "Rules that keep the cost down"), the tickets'
+  guide (the prefixes and the owner teams), the working papers' folder with its row in `agents/README.md`, the
+  operations set's table of lens teams, the setup picture taken again, and the two generated reference pages
+  written by `agents/orchestrator/reference.py`.
+
+## Accepted when
+- The tests above pass, and the new tests fail without the change (shown for at least two of them).
+- In a made-up ticket folder: `new story` makes `STY-001` with owner team `player-experience`, `new maps`
+  makes `MAP-001` with owner team `art`, and `propose` files a file that names both teams.
+- `python3 agents/tickets/ticket.py check` shows no fault and no existing ticket file differs
+  (`git status --short agents/tickets` is empty after it).
+- `check_config.py`: five lines, each "0 faults"; of the three role files only `description` and lines of the
+  body differ (`git diff` shown); `reference.py --check`: 0 differ; `tests/docs_check.py`: 0 missing paths, 0
+  stale commands.
+- Every path and command the new guides name exists; the setup picture was taken again and looked at.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-be.md.
+- 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "Note that I also added a map and story team, possibly switch around the teams from what you have set up. We can possibly combine a few teams like UI, sprites, maps, and animation under "Art" with 1 fable team lead and do the same to other teams if you believe it to be more efficient and better for communication. Adjust your orchestration tools now that you understand the follow up prompt to improve the game. [...] update the Claude.md and other files to work with this intention [The owner's message of Dec 31, 03:06 UTC, in part; it came with the owner's own draft of the prompt for the next session.]"
+- 2026-12-31, orchestrator: proposed to approved.
+- 2026-12-31, orchestrator: What the owner left to the orchestrator in those words ("if you believe it to be more efficient"), and how it is decided here: the teams are grouped as the ticket tool and the seats already group them, by owner team, each under the one lead its seats hold since Dec 30 (art: ui, sprites, animation, maps; player-experience: story, text; balance; engineering: bugs, tools; docs and release without a lead). No seat is added, and no model, effort, list of tools or limit of turns changes. Maps goes under art as the owner named it; what the story needs of the maps travels through one campaign brief the orchestrator keeps. A researcher for each team is a seat that exists. Measured on Dec 31 before this ticket: an analyst's and an artist's seat, each started once from this session, load the web tools through the tool search; a search worked for both; a direct read worked on smogon.com and was refused by pokecommunity.com (HTTP 403). From this machine, pokecommunity.com and reddit.com answer an automated reader with 403, and old.reddit.com's robots file disallows every automated reader. The owner asked at 03:21 UTC whether an account would help and offered to make one: answered no (the refusal comes before any login, and a password has no safe place here), with three ways instead; the research guide holds the one that needs no setup.
+- 2026-12-31, orchestrator: assignee set to 'coder-217' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
