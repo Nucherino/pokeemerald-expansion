@@ -1,0 +1,15 @@
+{
+ "guard": "test-folders",
+ "commit": "cd03affc0c558ca41f037fe89f5f7a91f175cd43",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-286 at 18d386e6: Against what dev has now, the trial-dec31 job and its round entry are newly refused once this lands, and nothing newly passes. Against the state before the trial, resources.yaml, authorized_jobs.json, test_locks.py and test_sim_jobs.py are byte for byte the same, and tools_check.py and test_scheduler.py differ only by later tickets' added tests: nothing is looser. TLS-243 at 18d386e6: Newly refused: an authorized entry without a digest or changed since authorize, and a players' job whose queue entry and authorized entry name different rounds (the queue against this checkout's list, the play line against dev's queue). Nothing newly passes and nothing is looser; the digest is no signature, and the tests only gain cases (the made-up lists now carry the digest). TLS-256 at cc3e7dfb: A new file of 28 tests; no older test is touched. orchestrator-tests can now fail on workflow faults it did not see before; nothing refused before now passes. It works in temporary repositories. Some refusals remain untested, as listed. And the reviewer (seat code-reviewer, not the builder) where QA has no word of its own: TLS-288 at 64bfac61: No test is removed, skipped or weakened. The made-up town gains two things and its row expects them; 'people' stays 2 and the picture assertions are unchanged. Four real-map tests are added. test_map_check.py is not changed. The orchestrator: by script (git log), every change to these files from 4afa5c08 to the checked commit cd03affc belongs to one of the tickets named here.",
+ "paths": [
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_map_table.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_sim_jobs.py",
+  "agents/orchestrator/tests/test_workflows.py"
+ ],
+ "recorded": "2026-12-31T17:27:34Z"
+}

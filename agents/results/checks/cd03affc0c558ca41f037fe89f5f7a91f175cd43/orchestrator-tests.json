@@ -1,0 +1,42 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "cd03affc0c558ca41f037fe89f5f7a91f175cd43",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T17:00:53Z",
+ "ended": "2026-12-31T17:11:29Z",
+ "seconds": 635.8,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "............................................................................................................................................................................................................................................................................................................",
+  "note: TLS-226 (complete in 30f93baa54): tests/tools_check.py has a later commit, b1a9b6eeff, and 5 more after it",
+  "note: TLS-233 (complete in 96b789c4a0): docs/WORKFLOWS.md has a later commit, cc3e7dfb95",
+  "note: TLS-240 (complete in 30f93baa54): agents/players/README.md has a later commit, b1a9b6eeff, and 5 more after it",
+  "note: TLS-243 (complete in 9249f6b191): tests/tools_check.py has a later commit, 50fc5c7ce2, and 3 more after it",
+  "note: TLS-245 (complete in 30f93baa54): tests/play/check_play.py has a later commit, 262395a283",
+  "note: TLS-263 (complete in 30f93baa54): tests/play/check_play.py has a later commit, 262395a283",
+  "note: TLS-269 (complete in 6b728a4353): agents/players/README.md has a later commit, 262395a283, and 1 more after it",
+  "note: TLS-282 (complete in 30f93baa54): agents/players/interview.py has a later commit, b1a9b6eeff, and 2 more after it",
+  "note: TLS-286 (complete in 9249f6b191): tests/tools_check.py has a later commit, 50fc5c7ce2, and 2 more after it",
+  "note: TLS-287 (complete in 30f93baa54): agents/orchestrator/tests/test_locks.py has a later commit, 39f6a1cc8b",
+  "note: TLS-291 (complete in f0c9755f36): agents/players/README.md has a later commit, 2e90fd976f, and 1 more after it",
+  "....................................................................",
+  "----------------------------------------------------------------------",
+  "Ran 981 tests in 635.187s",
+  "OK"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "guard": "approvals",
+ "commit": "cd03affc0c558ca41f037fe89f5f7a91f175cd43",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-286 at 18d386e6: Against what dev has now, the trial-dec31 job and its round entry are newly refused once this lands, and nothing newly passes. Against the state before the trial, resources.yaml, authorized_jobs.json, test_locks.py and test_sim_jobs.py are byte for byte the same, and tools_check.py and test_scheduler.py differ only by later tickets' added tests: nothing is looser. TLS-243 at 18d386e6: Newly refused: an authorized entry without a digest or changed since authorize, and a players' job whose queue entry and authorized entry name different rounds (the queue against this checkout's list, the play line against dev's queue). Nothing newly passes and nothing is looser; the digest is no signature, and the tests only gain cases (the made-up lists now carry the digest). The four jobs of the League measurement at cd03affc: Four sim jobs appended, none older changed. Records, commands and result hashes agree; all ran here, one after another. The words are O95's, dated Dec 31, until Jan 7, 2027; O124 covers the purpose and is cited in round.json. The five story parts of the sixth landing at faef567a: Only the five story parts changed, assigned to done, history appended. State, times, slot, commit and command agree with each record. Their Dec 30 yes quotes O82 and the option of O83. No other entry changed. TLS-233 at 2e90fd97: Only tightens: JOB_ROM comes from the built ROM after job_auth.py passes, a caller's value is overwritten, an unreadable ROM exits 3, and the launcher only refuses on it. Who may start, on whose yes and with which settings is unchanged. TLS-291 at 262395a2: Stricter: a pause per run, also for --once, after a failed call and after a restart (by ask.last.json). Looser: first questions come sooner and runs are no longer bundled (four games: up to 12 paid calls an hour, not 3). The call, its tools and the opt-in are unchanged. TLS-269 at 50fc5c7c: Against dev: no call for a run without a running session; no question once that session ends. Newly possible: a dropped question or non-number ask.last.json leaves the run due, so payable again; questions.csv (TLS-264) adds a round's question to the call. Command, model, interval, who starts it: unchanged. TLS-264 at b1a9b6ee: Same model, no tools, same timing and cost record. New: with a committed questions.csv, its text enters the paid call and reaches players' notes; a reply without those words is refused as a miss. Without the file, identical. TLS-269 at 50fc5c7c: Newly: before each session the launcher deletes a waiting ask.txt or ask.asked.txt, then ask.last.json, so the interviewer can pay to ask that run again sooner. Nothing newly refused. Whether a player session starts, its command line, bounds and locks are as on dev. The orchestrator: by script (git log), every change to these files from 4afa5c08 to the checked commit cd03affc belongs to one of the tickets named here.",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/orchestrator/authorized_jobs.json",
+  "agents/orchestrator/job_auth.py",
+  "agents/orchestrator/queue.json",
+  "agents/orchestrator/scheduler.py",
+  "agents/players/fleet.sh",
+  "agents/players/interview.py",
+  "agents/players/playthrough.py"
+ ],
+ "recorded": "2026-12-31T17:27:33Z"
+}
