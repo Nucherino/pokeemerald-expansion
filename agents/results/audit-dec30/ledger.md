@@ -693,9 +693,26 @@ a caretaker's tokens are recorded in no file, TLS-235), archived the session at 
 
 **Against run 1: the same fights.** `summary_calibration_m1.csv` is byte for byte the same file (Roxanne against a
 Fire team: 95, 80 and 40 in its column `d0` for full, partial and no advice, 20 fights each); `calibration_m1.csv`
-holds the same 60 rows in another order (sorted, the two files are identical); `calibration_m1.json` differs only
-in the checkout's commit and the run's id. So the simulator gave the same fights on a cloud machine as on the
-orchestrator's: `[VERIFIED]` for this one line of 60 fights, and for no more than that.
+holds the same 60 rows in another order (sorted, the two files are identical); `calibration_m1.json` differs in
+three keys: the checkout's commit, the run's id, and `uncommitted` (true in run 1, where the runner had written the
+job's start into the queue's file before the command ran; false in run 2, where a slot's runner does not write the
+queue). An earlier wording of this sentence named only the first two; QA's reading of Dec 30, 23:58 UTC, found the
+third. So the simulator gave the same fights on a cloud machine as on the orchestrator's: `[VERIFIED]` for this
+one line of 60 fights, and for no more than that.
+
+**What QA's reading of the files added (Dec 30, 23:54 to 23:58 UTC, at `3674d175`; an agent of the QA seat that
+ran nothing of it; its verdict: ready, no must-fix).** (1) As in run 1, the settings file beside the result names
+the checkout's commit (`531e5929`: the queue's entry and its check records on top), not the job's commit
+`71b41f16`; between the two only the queue's file, five check records and the round's description differ, nothing
+under `agents/sim/` or `app/`, so the sources and the ROM are the job's. (2) The request's success line "the
+evidence check is clean" had no sentence for run 2 here: it was clean after the files were merged into the audit's
+branch (`851cd7a2`) and is clean at `3674d175`. (3) "One gap" is what the collector of the job's commit prints.
+The collector on the audit's branch since TLS-224 prints a second one for both stored rounds (the record names no
+`results`, so the three files are not shown to be the machine's by the record alone; QA compared them with the
+branch's files byte for byte: equal), with exit code 0 as before; the two stored manifests are what the collector
+of their day wrote, and they stay. (4) The stored manifest copies the description's untrue sentence about slot 1.
+(5) What only the session's own record shows (its seat, times, turns, the four token counts and the estimate) QA
+could not read; the arithmetic on the four counts is right and under the request's bound.
 
 **Cost.** The session reports 20 input, 4,094 output, 865,263 cache-read and 36,082 cache-write tokens: 152,119
 weighted (179,180 with the cache writes at 2) and $0.018 by its own estimate (an estimate, not a bill), under the
