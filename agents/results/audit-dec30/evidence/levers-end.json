@@ -1,0 +1,475 @@
+{
+ "until": "2026-12-31T07:58:27Z",
+ "agents": 845,
+ "agents_weighted": 367869107,
+ "tokens_by_kind": {
+  "agents": {
+   "input_tokens": 27084,
+   "cache_creation_input_tokens": 106601823,
+   "cache_read_input_tokens": 1411179636,
+   "output_tokens": 18694337
+  },
+  "orchestrator": {
+   "input_tokens": 9663,
+   "cache_creation_input_tokens": 23944503,
+   "cache_read_input_tokens": 1235108590,
+   "output_tokens": 8345172
+  }
+ },
+ "weighted": {
+  "agents": 367869011,
+  "orchestrator": 195177011
+ },
+ "not_cached_tokens": {
+  "agents": 125323244,
+  "orchestrator": 32299338
+ },
+ "cached_tokens_read": {
+  "agents": 1411179636,
+  "orchestrator": 1235108590
+ },
+ "by_stage": {
+  "audit": {
+   "agents": 20,
+   "weighted": 5688526,
+   "mean_weighted": 284426,
+   "median_minutes": 1.8
+  },
+  "build": {
+   "agents": 124,
+   "weighted": 71542216,
+   "mean_weighted": 576953,
+   "median_minutes": 8.3
+  },
+  "confirm": {
+   "agents": 121,
+   "weighted": 19612789,
+   "mean_weighted": 162089,
+   "median_minutes": 2.3
+  },
+  "confirm2": {
+   "agents": 1,
+   "weighted": 183100,
+   "mean_weighted": 183100,
+   "median_minutes": 2.6
+  },
+  "fix": {
+   "agents": 124,
+   "weighted": 35505477,
+   "mean_weighted": 286334,
+   "median_minutes": 2.8499999999999996
+  },
+  "fix2": {
+   "agents": 1,
+   "weighted": 211159,
+   "mean_weighted": 211159,
+   "median_minutes": 3.2
+  },
+  "look": {
+   "agents": 13,
+   "weighted": 6198179,
+   "mean_weighted": 476783,
+   "median_minutes": 2.8
+  },
+  "match": {
+   "agents": 1,
+   "weighted": 2084021,
+   "mean_weighted": 2084021,
+   "median_minutes": 7.8
+  },
+  "merge-review": {
+   "agents": 3,
+   "weighted": 666445,
+   "mean_weighted": 222148,
+   "median_minutes": 7.2
+  },
+  "other": {
+   "agents": 12,
+   "weighted": 5150540,
+   "mean_weighted": 429212,
+   "median_minutes": 5.550000000000001
+  },
+  "proposals": {
+   "agents": 1,
+   "weighted": 39532,
+   "mean_weighted": 39532,
+   "median_minutes": 0.1
+  },
+  "qa": {
+   "agents": 96,
+   "weighted": 110037929,
+   "mean_weighted": 1146228,
+   "median_minutes": 10.350000000000001
+  },
+  "rate": {
+   "agents": 2,
+   "weighted": 631552,
+   "mean_weighted": 315776,
+   "median_minutes": 3.25
+  },
+  "read": {
+   "agents": 3,
+   "weighted": 1675067,
+   "mean_weighted": 558356,
+   "median_minutes": 2.9
+  },
+  "research": {
+   "agents": 3,
+   "weighted": 117915,
+   "mean_weighted": 39305,
+   "median_minutes": 0.0
+  },
+  "review": {
+   "agents": 211,
+   "weighted": 52322754,
+   "mean_weighted": 247975,
+   "median_minutes": 3.2
+  },
+  "tickets": {
+   "agents": 1,
+   "weighted": 1491258,
+   "mean_weighted": 1491258,
+   "median_minutes": 6.6
+  },
+  "web tools probe": {
+   "agents": 2,
+   "weighted": 106701,
+   "mean_weighted": 53350,
+   "median_minutes": 10.850000000000001
+  },
+  "write": {
+   "agents": 102,
+   "weighted": 50894905,
+   "mean_weighted": 498970,
+   "median_minutes": 3.2
+  },
+  "writer": {
+   "agents": 4,
+   "weighted": 3709042,
+   "mean_weighted": 927260,
+   "median_minutes": 4.15
+  }
+ },
+ "by_role": {
+  "?": {
+   "agents": 2,
+   "weighted": 1101627,
+   "mean_weighted": 550814,
+   "median_minutes": 17.0
+  },
+  "analyst": {
+   "agents": 9,
+   "weighted": 4416677,
+   "mean_weighted": 490742,
+   "median_minutes": 3.2
+  },
+  "artist": {
+   "agents": 3,
+   "weighted": 130827,
+   "mean_weighted": 43609,
+   "median_minutes": 0.0
+  },
+  "claude-code-guide": {
+   "agents": 2,
+   "weighted": 203733,
+   "mean_weighted": 101866,
+   "median_minutes": 14.45
+  },
+  "code-reviewer": {
+   "agents": 369,
+   "weighted": 84757503,
+   "mean_weighted": 229695,
+   "median_minutes": 2.8
+  },
+  "coder": {
+   "agents": 164,
+   "weighted": 80092184,
+   "mean_weighted": 488367,
+   "median_minutes": 7.4
+  },
+  "doc-keeper": {
+   "agents": 186,
+   "weighted": 77699148,
+   "mean_weighted": 417737,
+   "median_minutes": 2.6
+  },
+  "inspector": {
+   "agents": 1,
+   "weighted": 50020,
+   "mean_weighted": 50020,
+   "median_minutes": 0.3
+  },
+  "qa-release": {
+   "agents": 96,
+   "weighted": 110037929,
+   "mean_weighted": 1146228,
+   "median_minutes": 10.350000000000001
+  },
+  "senior-coder": {
+   "agents": 9,
+   "weighted": 7195025,
+   "mean_weighted": 799447,
+   "median_minutes": 23.2
+  },
+  "team-lead": {
+   "agents": 4,
+   "weighted": 2184434,
+   "mean_weighted": 546108,
+   "median_minutes": 6.6
+  }
+ },
+ "review_verdicts": {
+  "accept": 133,
+  "fix": 61
+ },
+ "confirm_verdicts": {
+  "accept": 96,
+  "fix": 24
+ },
+ "builds": {
+  "agents": 226,
+  "reported_done": 211,
+  "reported_not_done": 12,
+  "no_journal": 3
+ },
+ "tickets_with_agents": 149,
+ "tickets_with_a_fix_stage": 91,
+ "tickets_with_two_fix_stages": 29,
+ "per_ticket_weighted": {
+  "median": 2903170,
+  "mean": 2995919,
+  "max": [
+   8660733,
+   "DOC-018"
+  ]
+ },
+ "before_first_write_share": {
+  "build": 0.866,
+  "fix": 0.84
+ },
+ "context_tokens": {
+  "build": {
+   "agents": 124,
+   "with_an_edit_tool": 34,
+   "median_at_first_edit": 93084,
+   "median_largest": 135218
+  },
+  "fix": {
+   "agents": 124,
+   "with_an_edit_tool": 35,
+   "median_at_first_edit": 65415,
+   "median_largest": 83048
+  },
+  "write": {
+   "agents": 102,
+   "with_an_edit_tool": 29,
+   "median_at_first_edit": 99918,
+   "median_largest": 136770
+  },
+  "review": {
+   "agents": 211,
+   "with_an_edit_tool": 1,
+   "median_at_first_edit": 86792,
+   "median_largest": 87706
+  },
+  "confirm": {
+   "agents": 121,
+   "with_an_edit_tool": 0,
+   "median_at_first_edit": null,
+   "median_largest": 73944
+  },
+  "qa": {
+   "agents": 96,
+   "with_an_edit_tool": 18,
+   "median_at_first_edit": 140334,
+   "median_largest": 223418
+  },
+  "audit": {
+   "agents": 20,
+   "with_an_edit_tool": 0,
+   "median_at_first_edit": null,
+   "median_largest": 97747
+  },
+  "verify": {
+   "agents": 0,
+   "with_an_edit_tool": 0,
+   "median_at_first_edit": null,
+   "median_largest": null
+  }
+ },
+ "asked_again": {
+  "transcripts": 17,
+  "new_weighted": 0,
+  "mean_new_weighted": 0
+ },
+ "parallel": {
+  "peak_agents_at_once": 20,
+  "agent_minutes": 6274,
+  "wall_minutes_first_to_last_agent": 1734,
+  "mean_agents_at_once": 3.62
+ },
+ "qa_lines": {
+  "lines": 127,
+  "tickets": 109,
+  "lines_that_say_not_ready": 13,
+  "tickets_with_a_not_ready": 11
+ },
+ "check_records": {
+  "build": {
+   "results": {
+    "skipped": 1,
+    "passed": 7
+   },
+   "median_seconds": 1.7
+  },
+  "calibration-check": {
+   "results": {
+    "passed": 7
+   },
+   "median_seconds": 51.1
+  },
+  "calibration-tests": {
+   "results": {
+    "passed": 7
+   },
+   "median_seconds": 1.9
+  },
+  "config": {
+   "results": {
+    "passed": 17
+   },
+   "median_seconds": 2.3
+  },
+  "docs": {
+   "results": {
+    "passed": 17
+   },
+   "median_seconds": 0.2
+  },
+  "double-ko": {
+   "results": {
+    "skipped": 1,
+    "passed": 5
+   },
+   "median_seconds": 21.3
+  },
+  "evidence": {
+   "results": {
+    "passed": 17
+   },
+   "median_seconds": 2.7
+  },
+  "guard-approvals": {
+   "results": {
+    "approved": 2
+   },
+   "median_seconds": null
+  },
+  "guard-check-scripts": {
+   "results": {
+    "approved": 4
+   },
+   "median_seconds": null
+  },
+  "guard-gate": {
+   "results": {
+    "approved": 4
+   },
+   "median_seconds": null
+  },
+  "guard-gate-inputs": {
+   "results": {
+    "approved": 2
+   },
+   "median_seconds": null
+  },
+  "guard-test-folders": {
+   "results": {
+    "approved": 4
+   },
+   "median_seconds": null
+  },
+  "harness": {
+   "results": {
+    "skipped": 1,
+    "passed": 5
+   },
+   "median_seconds": 10.2
+  },
+  "orchestrator-tests": {
+   "results": {
+    "failed": 2,
+    "passed": 14
+   },
+   "median_seconds": 284.6
+  },
+  "palettes": {
+   "results": {
+    "skipped": 1,
+    "passed": 5
+   },
+   "median_seconds": 6.3
+  },
+  "play-tools": {
+   "results": {
+    "skipped": 1,
+    "passed": 5
+   },
+   "median_seconds": 730.7
+  },
+  "server": {
+   "results": {
+    "skipped": 1,
+    "passed": 5
+   },
+   "median_seconds": 48.7
+  },
+  "sets": {
+   "results": {
+    "passed": 7,
+    "failed": 1
+   },
+   "median_seconds": 0.3
+  },
+  "sim-tests": {
+   "results": {
+    "passed": 7
+   },
+   "median_seconds": 0.6
+  },
+  "smoke": {
+   "results": {
+    "skipped": 1,
+    "passed": 5
+   },
+   "median_seconds": 71.9
+  },
+  "story": {
+   "results": {
+    "skipped": 1,
+    "passed": 12
+   },
+   "median_seconds": 1314.0
+  },
+  "tickets": {
+   "results": {
+    "passed": 17
+   },
+   "median_seconds": 0.3
+  },
+  "tools": {
+   "results": {
+    "passed": 8
+   },
+   "median_seconds": 37.0
+  },
+  "unit-tests": {
+   "results": {
+    "skipped": 1,
+    "passed": 5
+   },
+   "median_seconds": 812.9
+  }
+ },
+ "note": "Written by the audit's own script over the session's records (every agent's transcript, the workflows' journals, the tickets' Logs, the check records) at the time in `until`. The list of single agents is left out: the repository holds no session ids."
+}
