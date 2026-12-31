@@ -3,7 +3,7 @@ id: TXT-039
 team: text
 owner_team: player-experience
 title: Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -69,3 +69,5 @@ Other ways: leave it to each ticket's reviewer (that is how the green lines stay
 - 2026-12-31, orchestrator: testing to implementing. the reviewer's must-fix point
 - 2026-12-31, coder-2: second commit 018c032e on t/TXT-039: the page says only that direction B was chosen and that its story is open, the questions stay questions; the cackle list says 'for example' and names the Seafloor Cavern; the cut quote is marked; base_lines.py says when the base has no such map, with a case for it; the tools_check case fails when the named-elsewhere part is taken out (tried). tools_check 256 tests, 4 skipped; docs_check clean; check_config 0 faults.
 - 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer-3: verdict accept for commit 018c032e6e689e89705684b67368c0f32975db81: accept for 018c032e, nothing left to fix. The page no longer states the set-aside arc and decides nothing that is the owner's; the cackle list, the cut quote and the tools_check case are put right; the Totem Den is named as missing from the base; tools_check 256 tests (4 skipped), docs_check clean. Note only: with an incomplete base folder the script also calls one of Emerald's maps new.
+- 2026-12-31, orchestrator: testing to review. the reviewer accepted 018c032e; it waits for QA with its batch
