@@ -3,7 +3,7 @@ id: DOC-035
 team: docs
 owner_team: engineering
 title: The rules the owner settled on Dec 30, written where each lives
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -46,6 +46,7 @@ points to the release rule.
 - A reviewer who wrote none of it has compared each sentence with its row.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -64,3 +65,7 @@ points to the release rule.
 - 2026-12-31, orchestrator: implementing to testing. merged on the audit branch as one commit (72832757): the four documents are the same blobs as at the reviewed tip bf824575
 - 2026-12-31, orchestrator: The ticket's tests on the merged state (72832757, the main checkout, Dec 31): python3 tests/docs_check.py: 83 documents checked, 0 missing paths, 0 stale commands; python3 agents/orchestrator/check_config.py: five lines, each 0 faults; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; the ticket check: 435 tickets, 0 faults; the evidence check: 0 changed or missing.
 - 2026-12-31, orchestrator: testing to review. its tests pass on the merged state; the reviewer accepted these four files at bf824575, and they are the same in this commit; QA reads it with the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under DOC-035's paths at f59783a3: accept; the eight rules stand once each; DOC-025 reworded a neighbour in step 5 and TLS-216 added `spending.rounds` to the standing list's lead-in; docs and settings checks pass.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of DOC-035 at 72832757: ready; the eight rules at f59783a3 agree with rows O68-O79, stand once in the guides, none widened; my brief's checks pass. One should-fix: the closed list's gloss of "Phase 7 paid validation" drops the seat probe and the pool machine's test job.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's one should-fix: the standing list in docs/WORKFLOWS.md renders the brief's 'Phase 7 paid validation' as 'a paid trial run of players or of the simulator', while the owner's Phase 7 (row O12) also held the seat probe and a real pool machine with a test job; both stay closed by other items, so the effect is small. Filed as a small documents ticket and built before the last landing. Its notes: (a) the list is narrower than CLAUDE.md, 'Who decides' (nothing public, no round of a team other than players): the line DOC-036 adds to CLAUDE.md says that the list holds whatever else CLAUDE.md says, as decision (3) of this Log has it; (b) the sentence in the teams' guide that a test later found to depend on the machine 'is treated the same way' is the orchestrator's and says so; it loses its referent when the three-tests sentence goes with TLS-127 on dev: put right in the same small ticket; (c) the handoff tells two of the practices as a record of the audit, not as rules.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

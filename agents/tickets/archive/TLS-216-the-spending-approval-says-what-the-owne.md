@@ -3,7 +3,7 @@ id: TLS-216
 team: tools
 owner_team: engineering
 title: The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -69,6 +69,7 @@ It changes how the owner's spending approval is written and read: the owner's ye
   faults; the generated page follows.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -96,3 +97,7 @@ It changes how the owner's spending approval is written and read: the owner's ye
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit c442566b (code, pages and documents), TLS-247 right after it as a31330d9; its tests run on the state after both
 - 2026-12-31, orchestrator: Tests on the merged state, run by the orchestrator in the main checkout at a31330d9 (this ticket's commit c442566b and TLS-247's right after it; 0 of 4 emulators in use; Dec 31, 01:50:42 to 01:57:13 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_reference test_run_job test_sim_jobs`: Ran 238 tests in 157.158s, OK, exit 0; `python3 tests/tools_check.py`: Ran 184 tests in 61.964s, OK (skipped=3), exit 0; `python3 agents/orchestrator/check_config.py`: five lines, each 0 faults; `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands. All twelve files of this ticket are the blobs its reviewer accepted at 78276058. At this ticket's own commit alone the two older tests that TLS-247 puts right are red, as the Log says above; the two commits are pushed and landed together.
 - 2026-12-31, orchestrator: testing to review. its tests passed on the merged state a31330d9; every file under its paths is the blob the reviewer accepted at 78276058; QA follows in the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-216's paths at f59783a3: accept; its added lines are all there and its part of reference.py is untouched; scheduler, reference, run_job and sim_jobs tests pass, pages 0 differ; tests/tools_check.py not run.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-216 at c442566b: ready; tests OK (243 and 101 at f59783a3); old vs new on made-up states: more is handed out only to script checks after Dec 31 19:00 UTC or to jobs with a round entry (none recorded); one-push landing fails closed; notes only.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's four notes: (1) a made-up kind that starts players as a module, or the claude program with needs_model false, is accepted beside `no end day`: passed on to TLS-249 with QA's evidence; (2) an entry whose yes is dated after today is reported as having no day and no words of the owner, though it has both: passed on to TLS-249, which changes that file; (3) of the ten new tests one passes on the old scripts when the old settings are used with them, so 'every new test fails on the scripts before' holds with the repository's settings only: recorded as QA measured it; (4) my brief to QA said no frozen path differs in the range, which is wrong as written: agents/sim/calibration/MACHINE.md differs (TLS-219, on the owner's yes for that file). My slip, for the ledger's list. QA on the landing: scripts and settings in one push, with no check machine for that landing, is safe and sufficient; a machine kept from before must take the new scripts before its next job.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

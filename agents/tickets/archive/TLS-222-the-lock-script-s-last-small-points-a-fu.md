@@ -3,7 +3,7 @@ id: TLS-222
 team: tools
 owner_team: engineering
 title: The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -45,6 +45,7 @@ of a session that a detached program of the job leads. Then correct the opening 
 - The tests of TLS-127 pass unchanged; old script against new: no holder that was held is free now.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -73,3 +74,7 @@ of a session that a detached program of the job leads. Then correct the opening 
 - 2026-12-31, code-reviewer: verdict accept for commit 25efc9ec817f889df0b8b85355c2076504ad11ff: Second look at TLS-222 at 25efc9ec: accept; all five document findings are put right, only the six documents differ from 39c98509, checks clean, six single lock tests OK; four wording notes, none blocking.
 - 2026-12-31, orchestrator: The six lines above are the agents' own: three writers one after another (points 1 to 24 of the builders' proposals, several narrowed to what the code does), a reviewer that wrote none of it (fix: five places in the six documents that this ticket's code had made untrue and no point named), a fourth writer that put them right, and a second reviewer (accept at 25efc9ec, the commit that holds this ticket's code as reviewed at 2f25b94e and its six documents; six agents, 644,060 tokens by the workflow's own count). The second look's four wording notes block nothing and go to the documents' last pass (DOC-018's Log). The ticket is merged as ONE commit, code and documents together; its tests are run once more on the merged state.
 - 2026-12-31, orchestrator: Merged as ONE commit c59a6d5f565e08ed082b3fffea5141ddc1366257 (code and its six documents; Dec 31, 01:41 UTC): all eight files are the blobs the second reviewer accepted at 25efc9ec. Tests on the merged state, run by the orchestrator in the main checkout when no emulator ran (01:46:46 to 01:49:21; the checkout's head moved from c1ed8514 to efe40b25 meanwhile, by commits of ticket files only): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_run_job`: Ran 231 tests in 154.759s, OK, exit 0. Reference pages 0 differ, documents 0 missing, settings five lines 0 faults, tickets 0 faults, evidence 0 changed.
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-222's paths at f59783a3: accept; its added tests and all its passages in docs/WORKFLOWS.md are unchanged, locks.py has no later commit; TLS-247 changed only the Settings test; test_locks 59 OK.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-222 at c59a6d5f: ready; five points tried old against new in made-up folders, nothing held is freed beyond the named foreign shell; 8 of 10 new tests fail on the old script (2 pin limits), no older test changed; notes only.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's five notes: (1) two pages of the learning set said 'any program with that name' where a program that names another lock folder is not seen: DOC-018's merge (86b5edbb) already added 'points to the same locks'; (2) the line 'no locks: ... and what it left running was stopped' can still be printed while a program runs that a players' launcher started in a session of its own that is not listed (as before this ticket, and inside the limit the script states); (4) a lock folder whose path is not valid UTF-8: a starting shell of that folder is no longer counted; (5) while a detached program still leads its session, `status` lists only that program: these three passed on to TLS-248, which holds the lock script's small points; (3) a failures.jsonl that cannot be written no longer stops a run: deliberate, in the script's opening text, and tested. The guard sentence for `gate` names what is looser (a starting shell that names another lock folder or none is no longer waited for or stopped; an unwritable failures.jsonl no longer aborts a run): stored for the landing.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

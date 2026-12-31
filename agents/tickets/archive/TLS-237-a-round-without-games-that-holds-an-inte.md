@@ -3,7 +3,7 @@ id: TLS-237
 team: tools
 owner_team: engineering
 title: A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -42,6 +42,7 @@ guide gives) and names the row otherwise. Tests in `test_aggregate.py` for both,
   (`aggregate.py --check` on each stored round prints what it printed).
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -62,3 +63,7 @@ guide gives) and names the row otherwise. Tests in `test_aggregate.py` for both,
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit e69ab944 (code and document); its tests run on the merged state
 - 2026-12-31, orchestrator: Merged as ONE commit e69ab944eac9ee9276861e35a78257a1a3bda990 (Dec 31, 02:06 UTC): the script, its tests and the commands document are the blobs the second look accepted at a0ffc3f1. Tests on the merged state, run by the orchestrator in the main checkout (02:06:58 to 02:07:01 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_aggregate`: Ran 69 tests in 3.061s, OK; `aggregate.py ROUND --check` on the five stored rounds: exit codes 0, 0, 2, 2, 1 (audit-dec30-sim, audit-dec30-sim-pool, landing-dec30-2, landing-dec30-4, r4), as before the change. Reference pages 0 differ, documents 0 missing, settings five lines 0 faults, tickets 0 faults, evidence 0 changed or missing.
 - 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the three files are the blobs accepted at a0ffc3f1; QA follows in the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-237's paths at f59783a3: accept; its sentences in docs/WORKFLOWS.md are untouched by TLS-218 and TLS-214; test_aggregate 69 OK; --check on the five stored rounds exits 0, 0, 2, 2, 1 as its Log says.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-237 at e69ab944: ready; gameless interviewer row is one gap, no traceback; only a branch, slot or pool branch is a machine, a refused word is printed nowhere; both tests fail on the script before; note: a done round that crashed (1) now ends 0.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's note corrects this Log: 'no exit code changes' is not true for one kind of round. A round that is done and comparable and holds a gameless interviewer's row ended in a traceback with exit code 1 before and ends 0 now, with and without --check. The old script named no fault there; it crashed. A round that plans nothing or misses games still ends 1 under --check.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

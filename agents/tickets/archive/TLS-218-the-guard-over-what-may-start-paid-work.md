@@ -3,7 +3,7 @@ id: TLS-218
 team: tools
 owner_team: engineering
 title: The guard over what may start paid work also names what the players' starters load, and the queue's file
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -44,6 +44,7 @@ It changes a rule of the push gate: the owner's yes.
 - The new test fails on the table before and on a dropped or widened line; the generated page follows.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -65,3 +66,7 @@ It changes a rule of the push gate: the owner's yes.
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit 65f5dea4 (code as reviewed at 1f3cbb3d, documents as accepted at 88a2cc95); its tests run on the merged state
 - 2026-12-31, orchestrator: Merged as ONE commit 65f5dea428b77cbfab51a67db25a209dd0dde46b (Dec 31, 02:36 UTC): five files; the table, its test and the generated page are the blobs the code's reviewer accepted at 1f3cbb3d, the commands document and guide 16 the blobs the second look accepted at 88a2cc95. Tests on the merged state, run by the orchestrator in the main checkout: `cd agents/orchestrator/tests && python3 -m unittest test_routing test_reference`: Ran 70 tests in 23.941s, OK (02:36:32 to 02:36:56 UTC); `python3 -m unittest test_pre_push`: Ran 73 tests in 67.970s, OK (02:37:11 to 02:38:19 UTC); `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; the settings check: five lines, 0 faults each; `ticket.py check`: 449 tickets, 0 faults; the evidence check: 0 changed or missing. The guard is new for the landing: the push of this commit to `dev` changes a guarded table (guards `gate` and `test-folders` ask for a second party's word), and from then on every push to `dev` or `master` that changes the queue's file asks for the word for `approvals`.
 - 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the files are the blobs the reviewers accepted; QA follows in the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-218's paths at f59783a3: accept; TLS-214 changed only the Reference pages part of docs/WORKFLOWS.md; the guard names its 14 files, its sentences stand, test_routing 27 OK, pages 0 differ.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-218 at 65f5dea4: ready; over 33,785 tracked and 160 made-up paths no check or guard is lost; only the four named files gain `approvals`; the new test fails on the old table and on each of 14 dropped or widened lines; the guard comment's claims hold.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. No note on this ticket. The guard sentence for `gate` (the table gains four files under `approvals`, nothing loosened) is stored for the landing.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

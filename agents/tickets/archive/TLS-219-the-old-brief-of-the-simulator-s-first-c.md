@@ -3,7 +3,7 @@ id: TLS-219
 team: tools
 owner_team: engineering
 title: The old brief of the simulator's first cloud pass no longer asks a machine for a message
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -47,6 +47,7 @@ It changes a file of the frozen calibration folder and a check script: the owner
 - The list of files that may change gains exactly this one; a test fails when a second is added.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -62,3 +63,6 @@ It changes a file of the frozen calibration folder and a check script: the owner
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit 97f9043d (the four files are the blobs accepted at 83276463); its tests run on the merged state
 - 2026-12-31, orchestrator: Merged as ONE commit 97f9043d6009decf104ee8fe8092f992217b8cfb (Dec 31, 02:23 UTC): the four files are the blobs the reviewer accepted at 83276463; under agents/sim, app, agents/saved_runs, agents/mcp, agents/results and .claude the commit changes ONE file, the brief. Tests on the merged state, run by the orchestrator in the main checkout, which holds a build (02:23:51 to 02:25:05 UTC): `python3 tests/tools_check.py Evidence`: Ran 51 tests, OK (skipped=3); `python3 tests/tools_check.py`: Ran 186 tests in 61.871s, OK (skipped=3), exit 0; `python3 tests/evidence_check.py`: "4135 stored files and 251 closed tickets against 68370714b7, 4388 stored files and 377 closed tickets against origin/dev 531e592971, 1 later records: 0 changed or missing"; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; settings five lines 0 faults; reference pages 0 differ.
 - 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the files are the blobs accepted at 83276463; QA follows in the next batch
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-219 at 97f9043d: ready; only MACHINE.md differs among frozen files, in two places; the new script differs from the old only for that brief (content, gone, link, mode all pass); other calibration files still held; both tests fail on the old script; 0 changed or missing.
+- 2026-12-31, orchestrator: The line above is QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's two notes: (1) the corrected brief is now not held at all: any later edit passes, not only the cases the Log names; an entry that pins its bytes would hold it: passed on to TLS-250, which changes that list; (2) a file newly added to the calibration folder is named by neither the old nor the new script: older behaviour, recorded in this Log as decided. The guard sentence for `check-scripts` names the loosening (one more file may differ in any way, on the owner's yes): stored for the landing.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev

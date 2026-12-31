@@ -3,7 +3,7 @@ id: TLS-235
 team: tools
 owner_team: engineering
 title: A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -50,6 +50,7 @@ a bill. The two stored rounds have no such file and must read as before.
 - `aggregate.py audit-dec30-sim --check` ends with 0 and `aggregate.py r4 --check` with 1, as before.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -67,3 +68,7 @@ a bill. The two stored rounds have no such file and must read as before.
 - 2026-12-30, orchestrator: implementing to testing. merged on the audit's branch as efb0ae20 (one commit: the code as reviewed at cb7e4042 and its documents as accepted at 8528cc58 of the integration branch); its tests run on the merged state now
 - 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at efb0ae20, Dec 30, 23:55 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_aggregate`: Ran 67 tests in 6.517s, OK; `aggregate.py audit-dec30-sim --check` exit code 0 (6 lines) and `aggregate.py r4 --check` exit code 1 (9 lines); the `--check` output of all five stored rounds (these two, audit-dec30-sim-pool with 0, landing-dec30-2 and landing-dec30-4 with 2) is byte for byte what it was before the change (cmp against the outputs taken at bac54e23); the tools' check's one test that loads the collector passes. The merged files are the same blobs as the reviewed ones. `reference.py --check` 0 differ; docs, settings, ticket and evidence checks clean. The whole orchestrator test folder and the whole tools' check run on the next batch's merged state, before QA.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-235's paths at f59783a3: accept; TLS-237 takes fewer machine words in a caretakers' row and adds the gameless-round gap, the ticket's rules hold; test_aggregate 69 OK; --check of five stored rounds ends 0, 0, 2, 2, 1.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-235 at efb0ae20: ready; caretakers file tried whole, short, broken: gaps, no traceback; rounds without it and the five stored rounds read as before; --check writes nothing; new tests fail on the old script.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. No note on this ticket.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

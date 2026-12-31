@@ -3,7 +3,7 @@ id: TLS-214
 team: tools
 owner_team: engineering
 title: The page of the ticket states also follows the rule that says what a document is
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -41,6 +41,7 @@ if its sentence is found untrue when read against the function. No rule of the t
 - On the repository: "6 reference pages checked, 0 differ".
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -62,3 +63,6 @@ if its sentence is found untrue when read against the function. No rule of the t
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit 51d34df8 (code as reviewed at 9a749bc3, the sentence as accepted at 360ab50d); its tests run on the merged state
 - 2026-12-31, orchestrator: Merged as ONE commit 51d34df8d216ed959bcb077bf97585e3562feb60 (Dec 31, 02:43 UTC): four files; the script, its tests and the generated page are the blobs the code's reviewer accepted at 9a749bc3, the commands document the blob accepted at 360ab50d. Tests on the merged state, run by the orchestrator in the main checkout (02:43:40 to 02:44:21 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_reference test_tickets`: Ran 132 tests in 40.961s, OK; `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; the settings check: five lines, 0 faults each; `ticket.py check`: 449 tickets, 0 faults; the evidence check: 0 changed or missing.
 - 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the files are the blobs the reviewers accepted; QA follows in the next batch
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-214 at 51d34df8: ready; a change of each of the 14 names, a new read and a dropped one fail --check by name; 6 new or changed tests fail on the old script; the page holds against the function; 6 pages, 0 differ. Notes: exotic rebindings pass; a top-level name like a local is flagged.
+- 2026-12-31, orchestrator: The line above is QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's four notes: (1) more rebindings pass unseen than the script's text names (an attribute replaced inside a function, 'except ... as NAME', a match capture, sys.modules[__name__].NAME); the ticket tool uses none; (2) a top-level variable of ticket.py with the name of a local of documents_only() makes --check say the function now reads it, which errs on the strict side; (3) a constant rebound by a def with 'global' is reported with '()' as if it were a function: all three kept as notes for whoever next changes that script, no ticket; (4) the proposed ticket this Log announced (whether the tool should refuse a pattern whose wildcard can reach a nested .claude/ folder) was not filed at QA's commit: filed now, for the owner's list.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev

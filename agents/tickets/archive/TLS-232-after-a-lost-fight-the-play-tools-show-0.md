@@ -3,7 +3,7 @@ id: TLS-232
 team: tools
 owner_team: engineering
 title: After a lost fight the play tools show 0 Badges and money far above the cap: find out why
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -46,6 +46,7 @@ or the game, stop and bring it to the owner.
 - If the game: a ticket for the owner, and a line in `agents/teams/known_not_faults.md` until it is fixed.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -66,3 +67,7 @@ or the game, stop and bring it to the owner.
 - 2026-12-31, orchestrator: implementing to testing. merged as b5d40b8a: the five code files are the blobs reviewed at 6c7ecb82, the play tools' guide is the blob accepted at 19f113dc
 - 2026-12-31, orchestrator: Tests on the merged state (b5d40b8a, the main checkout, Dec 31): `uv run tests/play/smoke.py -j 4`: "55/55 passed in 82s", exit 0 (ended 00:46:27 UTC); `python3 tests/tools_check.py`: "Ran 183 tests in 60.247s, OK (skipped=3)", exit 0 (00:47:27); `uv run tests/play/check_play.py`, whole: exit 0 (00:58:11), 30 parts ok, among them the new one ("a lost fight: `state` reads 8 Badges and ¥275982 on the 1 frame(s) of the white-out where memory does not ..."); `check_bag`, the part that failed once by chance in the second look's run (TLS-246), passed in this run. Before them on the same state: the reference pages 0 differ, the documents check clean, the settings check five lines with 0 faults, the tickets 0 faults, the evidence check 0 changed or missing.
 - 2026-12-31, orchestrator: testing to review.
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-232's paths at f59783a3: accept; TLS-244 changed only the run-over message and added its own part; game.py's wait and check_whiteout are unchanged and still in PARTS; both files compile; no emulator or play check run by me.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-232 at b5d40b8a: ready; check_play whole exit 0, the lost fight's part fails with the wait taken out (frame 35: Badges 3, money garbage), smoke 55/55; code matches the Log's cause and the seven reports fit it. Waits and reads live, keeps nothing. CB2_InitBattle and error paths not tried.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's three notes: (1) my brief to QA said the tools 'show the last valid state' on those frames; the code does otherwise and the Log and agents/mcp/README.md say it correctly: it runs the game on, up to 600 frames, until the save can be read, and reads it live. My wording, my slip; (2) `state` can still report a save that is not loaded as 'Badges 0, 0 money' at the title screen, for example after the credits (two stored bug reports; not tried by QA): outside this ticket's cause, filed as a proposal; (3) no test holds the CB2_InitBattle clause or the error after 600 frames: TLS-245 holds both.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

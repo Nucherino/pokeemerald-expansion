@@ -3,7 +3,7 @@ id: DOC-025
 team: docs
 owner_team: art
 title: Who builds an animation proposal before the owner picks, and where
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -61,6 +61,7 @@ Three options; the owner picks one.
 - No file of the game changes.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -81,3 +82,6 @@ Three options; the owner picks one.
 - 2026-12-31, orchestrator: implementing to testing. merged as 9205655e: the two files are the blobs accepted at 3fe84a8f
 - 2026-12-31, orchestrator: Tests on the merged state (9205655e, the main checkout, Dec 31): `python3 tests/docs_check.py`: "83 documents checked, 0 missing paths, 0 stale commands"; `python3 tests/tools_check.py`: "Ran 183 tests in 63.003s, OK (skipped=3)", exit 0 (ended 01:10:33 UTC). Also: the reference pages 0 differ, the settings check five lines with 0 faults, the tickets 0 faults, the evidence check 0 changed or missing.
 - 2026-12-31, orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of DOC-025 at 9205655e: ready; animation.md and the teams' guide say who builds a trial, where, never merged, what follows the pick, and the header warning, as row O46; no game file changed; nothing claims a trial or round ran; settings check 0 faults.
+- 2026-12-31, orchestrator: The line above is QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. No note on this ticket.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev

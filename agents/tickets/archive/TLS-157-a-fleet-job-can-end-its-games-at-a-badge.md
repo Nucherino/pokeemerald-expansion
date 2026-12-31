@@ -3,7 +3,7 @@ id: TLS-157
 team: tools
 owner_team: player-experience
 title: A fleet job can end its games at a Badge
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -37,6 +37,7 @@ authorized job is made of, which is the owner's to allow.
 - The owner's yes for the change to the authorized job is recorded in the ticket.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -56,3 +57,7 @@ authorized job is made of, which is the owner's to allow.
 - 2026-12-31, orchestrator: implementing to testing. merged on the audit branch as one commit (6a6bea67): the four code files are the same blobs as the reviewer accepted at ba42acb2, the three documents the same as at 2edcd9b7
 - 2026-12-31, orchestrator: The ticket's tests on the merged state (6a6bea67, the main checkout, which holds a build; Dec 31, 00:27:12 to 00:28:19 UTC): python3 tests/tools_check.py: Ran 183 tests in 67.169s, OK (skipped=3), exit code 0. Beside it: the generated pages 0 differ; the documents check 83 documents, 0 missing paths, 0 stale commands; the settings check five lines, each 0 faults; the ticket check 435 tickets, 0 faults; the evidence check 0 changed or missing. The whole folder of the orchestrator's tests runs once on the batch's merged state before QA.
 - 2026-12-31, orchestrator: testing to review. its tests pass on the merged state; the reviewers accepted the code at ba42acb2 and the documents at 2edcd9b7, and those files are the same in this commit; QA reads it with the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-157's paths at f59783a3: accept; no line of the ticket altered; tools_check 186 OK (4 skipped), test_scheduler passes; in stand-ins a paid round's job with END_BADGE=3 starts with --until 3, with 9 or an uncovered round it starts nothing.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-157 at 6a6bea67: ready; stand-ins only: END_BADGE 1-8 reaches each game as --until, other values start nothing, no word = old line byte for byte; old vs new differs only so; 4 of 5 new tests fail on old scripts. Real settings and empty list: the play line starts nothing.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's three notes: (1) 'nothing old refused is started by new' is not true read literally: a job that names END_BADGE 1 to 8 was refused before and starts now, which is what the ticket is for (60,000 random settings: 1,381 newly taken, each a valid END_BADGE on an otherwise valid job); (2) the comment in fleet.sh that job_auth.py lets no setting fall to a default is not true for END_BADGE, which a job need not name: already recorded as left, with TLS-243; (3) `fleet.sh play` ignores an END_BADGE from the environment and refuses a Badge word on the play line; batch.sh and playthrough.py run by hand still start players with no job and no approval, unchanged and said in job_auth.py's own text (the risk register holds it). QA tried players with stand-ins only: no player ran.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

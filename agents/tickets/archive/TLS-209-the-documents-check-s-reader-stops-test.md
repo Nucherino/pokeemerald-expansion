@@ -3,7 +3,7 @@ id: TLS-209
 team: tools
 owner_team: engineering
 title: The documents check's reader-stops test holds on a machine that sets PYTHONUNBUFFERED
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -40,6 +40,7 @@ loosened, no test is removed, the script is not touched.
 - `python3 tests/tools_check.py`: the same tests as before pass; none is removed or skipped anew.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -55,3 +56,7 @@ loosened, no test is removed, the script is not touched.
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit dfee64b1 (the one test file is the blob accepted at 54a31741); its tests run on the merged state
 - 2026-12-31, orchestrator: Merged as ONE commit dfee64b15066c4e84465a443766ab84a9d37d077 (Dec 31, 02:13 UTC): tests/tools_check.py is the blob the reviewer accepted at 54a31741. Tests on the merged state, run by the orchestrator in the main checkout, which holds a build (02:13:51 to 02:14:56 UTC): `python3 tests/tools_check.py DocumentsSince`: Ran 13 tests in 1.066s, OK; `python3 tests/tools_check.py`: Ran 184 tests in 63.247s, OK (skipped=3), exit 0. Documents check 0 missing, evidence check 0 changed or missing.
 - 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the file is the blob accepted at 54a31741; QA follows in the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit f59783a36cb4391777c0878019cecd6c127fae93: Look at the later changes under TLS-209's paths at f59783a3: accept; test_a_reader_that_stops_early is byte for byte unchanged; DocumentsSince 13 OK; with flush=True taken out of the made-up copy of docs_check.py it fails with PYTHONUNBUFFERED set and unset.
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-209 at dfee64b1: ready; without flush=True (scratch copy) the test fails with PYTHONUNBUFFERED 1, empty and unset; the old one passed with 1; the real script passes; 184 tests at the merge as before (186 at f59783a3); none removed or weakened.
+- 2026-12-31, orchestrator: The two lines above are the look's and QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's note corrects this Log: the line of Dec 30 that says the file is under the guards check-scripts and test-folders is wrong; only check-scripts names tests/tools_check.py (agents/config/test-routing.yaml). No effect on the landing: the gate's script works the guards out itself.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); a reviewer's look at the later changes under its paths: accept; closed on QA's word on the audit's branch (O71), not yet on dev

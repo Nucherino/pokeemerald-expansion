@@ -49,3 +49,4 @@ deleted and a linked file. One sentence of the tests guide if its row names the 
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.
+- 2026-12-31, orchestrator: From QA N (Dec 31, at f59783a3), on TLS-219's entry: 'The brief is now not held at all: any later edit passes, not only deletion, a link or another mode. A PINNED entry would hold the corrected bytes.' (made-up repositories: the brief changed, deleted, linked, mode 755, renamed or made a folder gave exit 1 before and exit 0 now.) For this ticket's builder: whether the corrected file is held to its bytes again is inside what this ticket decides for a file that may differ.

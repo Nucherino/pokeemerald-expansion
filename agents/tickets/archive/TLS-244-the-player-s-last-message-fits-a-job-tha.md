@@ -3,7 +3,7 @@ id: TLS-244
 team: tools
 owner_team: player-experience
 title: The player's last message fits a job that ended at a Badge
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -38,6 +38,7 @@ for both cases in the play tools' check (`tests/play/check_play.py`, which needs
 - The message for a Hall of Fame game is unchanged, byte for byte.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -52,3 +53,6 @@ for both cases in the play tools' check (`tests/play/check_play.py`, which needs
 - 2026-12-31, orchestrator: implementing to testing. built at 95ba4681, accepted by its reviewer with notes only, merged as one commit 594c4bf6; its test runs on the merged state
 - 2026-12-31, orchestrator: Tests on the merged state (594c4bf6; run by the orchestrator, Dec 31). The ticket's own test, `uv run tests/play/check_play.py`, whole, in a worktree of its own at the merged commit with the finished build (four emulators; started at 01:36:38 when no other run held one): exit 0, every part ok, the last line "ok: a run ended at its job's Badge is asked about the part it played, one that reached the Hall of Fame about the whole game" (ended 01:46:44; the part `check_bag`, known to fail now and then, TLS-246, passed). In the main checkout at the same commit: `python3 tests/tools_check.py`: Ran 183 tests in 61.502s, OK (skipped=3); the new part alone: ok, exit 0; tickets, documents, evidence and settings checks: 0 faults. Both files are the blobs the reviewer accepted at 95ba4681.
 - 2026-12-31, orchestrator: testing to review. merged and its test passed on the merged state; waits for QA
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-244 at 594c4bf6: ready; check_run_over passes, fails on the old and four other broken wordings; Hall of Fame and stuck messages equal the old bytes; as the Log says, dropping the Badge-count clause fails no case (no player can load a state, so no wrong count). check_play whole exit 0.
+- 2026-12-31, orchestrator: The line above is QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. QA's note: the ticket's record '20 of 20' counts 20 runs of the part, not 20 cases as my brief to QA said (the part holds about eleven cases); and, as the Log says, no case fails if the Badge-count clause alone is dropped, because no player's job can reach that state.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev

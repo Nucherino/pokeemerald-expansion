@@ -3,7 +3,7 @@ id: TLS-247
 team: tools
 owner_team: engineering
 title: Two tests that quote the spending approval follow its new form
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -47,6 +47,7 @@ setting changes.
 - A reviewer that built neither ticket says so, and QA reads both tickets on the merged state.
 
 ## Decided
+2026-12-31: complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev
 
 
 ## Log
@@ -61,3 +62,6 @@ setting changes.
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit a31330d9, right after TLS-216; its tests run on the merged state
 - 2026-12-31, orchestrator: Merged as ONE commit a31330d9a78b1b52f156ed0f4b90d76a8a3ec034, right after TLS-216's c442566b (Dec 31, 01:50 UTC): both test files are the blobs the reviewer accepted at 71cff317. Tests on the merged state, run by the orchestrator in the main checkout (0 of 4 emulators in use; 01:53:20 to 01:56:09 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_sim_jobs`: Ran 72 tests in 169.487s, OK, exit 0.
 - 2026-12-31, orchestrator: testing to review. its two test modules passed on the merged state; both files are the blobs the reviewer accepted at 71cff317; QA follows in the next batch
+- 2026-12-31, qa-release: verdict ready for commit f59783a36cb4391777c0878019cecd6c127fae93: QA of TLS-247 at a31330d9: ready; both tests fail as of c442566b and pass now; each changed assertion is as strict; sim-share back, an end moment, a recorded round, six slots, a players' kind each fail the settings test; no entry or an ignored round fails the planner's.
+- 2026-12-31, orchestrator: The line above is QA's own. QA N ran at f59783a3 in checkouts of its own: five QA agents for fourteen tickets and two reviewers' looks at nine of them, 1,435,122 tokens by the workflow's own count. No note on this ticket. Its two tests reach dev in the same push as TLS-216's scripts and settings.
+- 2026-12-31, orchestrator: review to complete. QA ready at f59783a3 (QA N, Dec 31); closed on QA's word on the audit's branch (O71), not yet on dev
