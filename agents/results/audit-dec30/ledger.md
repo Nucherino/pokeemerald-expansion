@@ -262,7 +262,7 @@ reviewed and checked each, as it happens.
 |---|---|---|---|---|---|
 | BUG-019 | `catch` names the Pokémon it caught when it is asked during the evolution after a catch |  |  |  | proposed |
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
-| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 11 readings by the reviewer's seat (its Log) | ready | implementing |
+| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 12 readings by the reviewer's seat (its Log) | not ready | implementing |
 | DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | complete |
 | DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 | code-reviewer: accept | ready | complete |
 | DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | complete |
@@ -3776,11 +3776,29 @@ Times are UTC, Dec 30.
   DOC-053, before it was filed: the orchestrator's twelfth slip since 05:53 (O78). (5) An analyst with a fresh
   shallow clone went through the first hour of `docs/NEXT_SESSION.md` (10:09:19 to 10:14:03 UTC; 763,011 weighted
   tokens): it can be started, with 21 places where a session would stop or guess, four of them must-fix: the
-  evidence check cannot run in a cut-short clone; the round's script does not hand the owner's direction to its
-  agents; nothing said what may start before the owner's answers; the opening questions had no options. Its
-  answers are DOC-053, at work now. (6) The handoff's blocks of Dec 27 to 30 were moved word for word to
+  guides said that a changed role file counts only from the next session, so TLS-181 could not be tried in the
+  session that needs it; the seats of the fable family had no allowance left until 19:00 UTC; the round's script
+  does not hand the owner's direction to its agents; and TLS-271, meant to be built before the first research,
+  was not asked about. Its answers are DOC-053, at work now. (6) The handoff's blocks of Dec 27 to 30 were moved word for word to
   `agents/results/handoff-dec27-30.md`; what of them still holds stands in the handoff, below its first block.
   (7) The teams' guide said that role files are read when a session starts. The product's documentation (read
   that morning) says they are picked up while a session runs, and this session's own process, older than two role
   files, had started agents of both types by name; so TLS-181 can be built and tried in the session that needs
   it.
+- Dec 31, 10:54. The next session's prompt was read twice by a reviewer and by QA, and tried a second time
+  (DOC-053). (1) The reviewer (10:36:18 to 10:46:06 UTC, two looks, 830,454 weighted tokens) said fix twice, QA
+  (10:36:18 to 10:48:18, two looks, 1,577,710) said ready twice. What they found and what is put right: the
+  prompt asked again what the owner had already placed (O84, O94); it named five tool tickets where seven have
+  their place at the start; it sent pictures to a lead; it called bug fixes an exception in this phase, where the
+  owner's draft puts them after the build; and four numbers. (2) A second analyst, which had not read the ticket,
+  went through the page's first hour in a fresh clone (10:44:51 to 10:49:48 UTC, 801,344 weighted tokens): it can
+  be started, with one must-fix (the five and the seven), ten should-fix and seven notes. Among them: no page
+  gave the round's question in the owner's words; the list of ideas the design has dropped was not handed to the
+  teams; the ledger is too long to be read whole. (3) The page's first commands: the whole history is about 800
+  MB on GitHub; a fetch of the commits since Dec 28 with `dev` and `master` took 3.3 to 3.6 seconds and about 28
+  MB in two fresh clones, and the evidence check, the ticket check, the settings check, the queue's plan and the
+  push gate's list ran after it. The page now gives that. (4) Two slips of the orchestrator (O78), the thirteenth
+  and fourteenth since 05:53: this log's entry of 10:37 named three of the first rehearsal's four main points
+  wrongly, written from memory and not from its report (found by QA, corrected in the entry before it reached
+  `dev`); and a Log line on TLS-156 called its second half approved, which the owner has not approved (found by
+  the reviewer, corrected by a line below it).

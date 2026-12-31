@@ -18,9 +18,9 @@ One run is one step for the agents it is given: `audit`, `research`, `proposals`
 orchestrator calls the Workflow tool with the script's path and one object of arguments, reads what comes back,
 stores the papers, and decides what the next step gets. The script writes no file.
 
-The Workflow tool may be used only when the owner has asked for it in words of their own (the tool's own rule, as it
-stood on Dec 31, 2026); its advice that day was fewer than ten agents in one run. A larger step is cut into several
-runs.
+The Workflow tool may be used only when the owner has asked for it in words of their own (the tool's own rule, as
+it stood on Dec 31, 2026); its advice that day was fewer than ten agents in one run. A larger step is cut into
+several runs.
 
 ### The arguments
 
@@ -34,14 +34,14 @@ runs.
 | `dry` | `true`: every agent reads nothing and returns a made-up report in the fixed form; to try the plumbing |
 | `items` | one entry for each agent; how many run at once is the tool's own limit, set nowhere in the script |
 
-Every item names its seat:
-`"seat": {"name": "art.environment-artist", "role": "artist", "report_by": 55}`. `name` is the seat in
-[`agents/config/models.yaml`](../../config/models.yaml), `role` its role file, `report_by` the turn by which the
-agent must hand in its report: well below the role file's limit of turns (a seat ended at its limit reports
-nothing). Where the seat's model or effort differs from its role file's, the item also gives `model` and `effort`
-as `models.yaml` has them; the script itself names none. The script does not check that `role` names a role file
-in `.claude/agents/`. An item may also give `label`, the name its agent has in the run and in the results; left
-out, the script makes one from the step, the team or owner team (else the seat) and the part.
+Every item names its seat: `"seat": {"name": "art.environment-artist", "role": "artist", "report_by": 55}`.
+`name` is the seat in [`agents/config/models.yaml`](../../config/models.yaml), `role` its role file, `report_by`
+the turn by which the agent must hand in its report: well below the role file's limit of turns, about three
+quarters of its `maxTurns` (a seat ended at its limit reports nothing). Where the seat's model or effort differs
+from its role file's, the item also gives `model` and `effort` as `models.yaml` has them; the script itself names
+none. The script does not check that `role` names a role file in `.claude/agents/`. An item may also give
+`label`, the name its agent has in the run and in the results; left out, the script makes one from the step, the
+team or owner team (else the seat) and the part.
 
 What else an item holds, by step:
 
@@ -53,13 +53,14 @@ What else an item holds, by step:
 | `review` | `proposals` (the file); `papers`; `teams`; `kind` (what this reviewer looks at: the evidence, a second review from another owner team) |
 | `qa` | `proposals` (the files); `reviews` |
 
-**What an agent is told**: the round's `question`, `rules` and `machine`, the keys of its own item, its seat's role
-file, and the script's own words for the step, which name the pages it reads first (its team's brief among them;
-`docs/DESIGN.md` only for `research`). What the owner wants the game to become is on none of these pages, and
-neither is what this round asks of one team. So write the owner's direction and the owner's answers into one file
-of the round's folder (`agents/work/ROUND/direction.md`), say in `rules` that it is read first, and put what a team
-is asked for into its item: into `scope` for an audit, `topics` for research, `question` for proposals. (A ready
-text for `rules` stands in [`docs/NEXT_SESSION.md`](../../../docs/NEXT_SESSION.md), "Execution sequence".)
+**What an agent is told**: the round's `question`, `rules` and `machine`, the keys of its own item, its seat's
+role file, and the script's own words for the step, which name the pages it reads first (its team's brief among
+them; `docs/DESIGN.md` only for `research`). What the owner wants the game to become is on none of these pages,
+and neither is what this round asks of one team. So write the owner's direction and the owner's answers into one
+file of the round's folder (`agents/work/ROUND/direction.md`), say in `rules` that it is read first, and put what
+a team is asked for into its item: into `scope` for an audit, `topics` for research, `question` for proposals.
+(Ready texts for `question` and `rules` stand in [`docs/NEXT_SESSION.md`](../../../docs/NEXT_SESSION.md),
+"Execution sequence".)
 
 Before any agent starts, the script stops at an item that lacks a key its step needs: `audit` needs `team` and
 `files`; `research` needs `team` and `topics`; `proposals` needs `owner_team`, `teams` and `papers`; `review`
@@ -99,7 +100,9 @@ No verdict of these is an approval: `accept` and `ready` say a proposal is fit t
    summaries, not the papers. The pages under `could_not_read` are listed for the owner.
 3. **Before `proposals`**: put what the story needs into the campaign brief
    (`agents/work/ROUND/campaign-brief.md`) first, then start the leads whose teams answer it; a lead's `needs` go
-   into the brief for the next run.
+   into the brief for the next run. A lead whose teams do not all start together is run once for each part, with
+   other `teams`: `player-experience` first with `story`, later with `text`; `art` first with `maps`, later with
+   the look.
 4. **After `proposals`**, before `review`: write each result's `proposals_file` to a file of its own in
    `agents/work/ROUND/` and commit. `review` and `qa` are given these files. A ticket under `seen_again` is not
    proposed again: the orchestrator raises its `seen` ([the tickets' guide](../../tickets/README.md), "A

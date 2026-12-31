@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 10:43 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 10:54 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -376,7 +376,7 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks ten opening questions of
   `evidence/`, `baseline/`, `audit/` and `probe/`; the check records under `agents/results/checks/`; each
   ticket's own file under `agents/tickets/`.
 - **The orchestrator's own slips.** The ledger's log names 38 between Dec 30, 10:06 UTC and Dec 31, 05:53 UTC,
-  and 12 between then and this page's writing (the owner asked for the count: O78). Most are a time
+  and 14 between then and this page's writing (the owner asked for the count: O78). Most are a time
   or a number written before it was read, or a sentence in a brief that one command would have corrected.
   Reviewers, QA and the tools caught them; each is in the log with what was done. The one with weight: after the
   owner's rule of Dec 30 on follow-up tickets (O29) the orchestrator approved twelve that the rule says are asked

@@ -79,9 +79,10 @@ that are named above; the rest of 9 before the first step that uses it, a team's
 
 Inspect prior evidence, where it is present:
 
-- `agents/results/audit-dec30/`: the audit's records. The handoff's "Start here" says which to read first. Among
-  them: `ledger.md` (its section 4 holds every decision of the owner, word for word), `plan.md`, `registry.md`,
-  `risks.md`, `phase7.md`, and the folders `audit/`, `baseline/` and `probe/`
+- `agents/results/audit-dec30/`: the audit's records. The handoff's "Start here" says which to read before the
+  first step, and which part of each; the rest only when a step needs it. Among them: `ledger.md` (its section 4
+  holds every decision of the owner, word for word), `plan.md`, `registry.md`, `risks.md`, `phase7.md`, and the
+  folders `audit/`, `baseline/` and `probe/`
 - `agents/results/rounds.md`, `agents/results/agent_reports.md`, `agents/results/gym_attempts.md`. No stored game
   was played on the game as it is now (`agents/teams/balance.md`, item 1): the stored games are evidence of how
   players play, not of today's difficulty
@@ -97,15 +98,18 @@ matter, the open tickets, the seats in force, the saved games and player evidenc
 branch (`claude/nifty-ramanujan-kb2tzk`) is history once its last landing is on `dev`; if the handoff says that
 landing did not happen, say so to the owner before anything else. **Never push to `master` during this phase.**
 
-Bring the whole history and the two lasting branches first. A cloud session's copy is cut short, and the evidence
-check, the push gate and the queue compare with `origin/dev`:
+Bring the newest history and the two lasting branches first. A cloud session's copy is cut short, and the
+evidence check, the push gate and the queue compare with `origin/dev` and with a commit of Dec 29:
 
 ```sh
-git rev-parse --is-shallow-repository    # true: run the next line. false: leave it out
-git fetch --unshallow origin             # the whole history, about 800 MB on GitHub on Dec 31, 2026
+git rev-parse --is-shallow-repository    # true, as in a cloud session: the next line. false: the line after it
+git fetch --shallow-since=2026-12-28 origin dev:refs/remotes/origin/dev master:refs/remotes/origin/master
 git fetch origin dev:refs/remotes/origin/dev master:refs/remotes/origin/master
 git config core.hooksPath                # must print .githooks; if it does not: git config core.hooksPath .githooks
 ```
+
+The first fetch took four seconds and 29 MB on Dec 31, and the scripts below ran after it. An older commit that a
+page names needs the whole history (`git fetch --unshallow origin`: about 800 MB on GitHub, not tried here).
 
 Then check the state with scripts before anything else, and say what differs from the handoff:
 `git status`; `python3 agents/tickets/ticket.py check`; `python3 agents/orchestrator/check_config.py`;
@@ -116,7 +120,8 @@ The project's cloud environment builds the game and the emulator when it makes a
 (`agents/mcp/cloud_setup.sh` is the copy of its script): look for `app/pokeemerald.gba` and `agents/mcp/mgba/`
 first. A picture sheet, a print of the bosses' real teams and every check that plays the game need both. Where
 one is missing: `make -j4` from the root, then `bash agents/mcp/setup.sh` (`docs/WORKFLOWS.md`, "Set up a
-machine"), once, by you, before any emulator runs and never beside one.
+machine"), once, by you, before any emulator runs and never beside one. A coder's worktree needs the finished
+build as well: `agents/teams/worktree.sh` refuses without it.
 
 Inspect actual implementations before using them: `agents/tickets/ticket.py`, `agents/orchestrator/pre_push.py`,
 `agents/orchestrator/scheduler.py`, `agents/orchestrator/run_job.py`, `agents/orchestrator/locks.py`,
@@ -175,8 +180,8 @@ Every level named above is the owner's assessment or wish. Verify the game's rea
 (`app/src/data/trainers.party`) before a table states them. The teams the game really builds against a type are
 printed by `uv run agents/sim/boss_teams.py FIRE` (`agents/sim/README.md`): it plays the built game in an
 emulator and prints the eight Gyms unless another boss is named with the Badges the player holds (the head of the
-script says how). Only you run it, after a build, while no other emulator runs, and you hand its print to the
-agents: an agent of a proposal round starts no emulator.
+script says how). Only the orchestrator runs it, after a build and while no other emulator runs, and hands its
+print to the agents: an agent of a proposal round starts no emulator.
 
 ### Monotype and balance invariants
 
@@ -407,8 +412,8 @@ Stage B begins after selected Story/Maps/art implementation. Test story progress
 connections, softlocks, exits, trainers, bosses, quest log, type/evolution restrictions, legendary availability,
 save/load and all 18 type variants. Require reproducible cases or strong tests. Distinguish game bugs from
 play-tool bugs. Deliver current audit, ticket reconciliation, regression plan and reproducible bug tickets.
-Genuine bug fixes may proceed under repository rules unless they intentionally change gameplay: they are the one
-exception to "Do not implement game changes", and the final report names each.
+Genuine bug fixes may proceed under repository rules unless they intentionally change gameplay. All of this
+belongs to Stage B: in this phase a fault found in the game becomes a ticket, and its fix waits.
 
 **9. DOCS (prefix DOC).** Run when meaningful changes warrant it, not just to create activity. Audit
 `docs/DESIGN.md`, `docs/STORY.md`, monotype showcase, team instructions, trainer/team references, map references,
@@ -446,9 +451,17 @@ the script does not do by itself:
 - **It does not hand on the owner's direction.** Of the round an agent is told only the `question`, the `rules`,
   the `machine` and the keys of its own item. So write `agents/work/ROUND/direction.md` before the first step:
   this prompt's "Game design direction", "Monotype and balance invariants" and "Proposal quality standard" as
-  they stand, and the owner's answers to the opening questions. Put each team's mandate into its items: into
-  `scope` for an audit, `topics` for research, `question` for proposals. And give every step these `rules`, which
-  each agent is told:
+  they stand, the owner's answers to the opening questions, and the ideas the design has dropped
+  (`docs/DESIGN.md`, "Dropped": Act 2 with extra Gyms, mentors as optional Leaders, past champions and others).
+  The draft asks for some of that kind again ("gyms where justified"): a proposal that brings a dropped idea back
+  says so and says what is different now, and the owner decides. Put each team's mandate into its items: into
+  `scope` for an audit, `topics` for research, `question` for proposals. Give every step this as the
+  round's own `question`, unless the owner names another (the draft's last sentence):
+
+  > Deliver independently challenged, researched and cohesive options so the owner can decide what the next
+  > version of Pokémon Emerald Monotype should become.
+
+  And give every step these `rules`, which each agent is told:
 
   > Read `agents/work/ROUND/direction.md` first: the owner's direction for the game, and what every proposal must
   > answer. Nothing of the game, its story, maps, art or balance is changed, and no build, emulator, player,
@@ -461,9 +474,10 @@ the script does not do by itself:
   after the research and before the `proposals` step: a campaign direction by `player-experience.lead` (one agent
   each), voice and dialogue by `player-experience.research-analyst`, places by `art.environment-artist`, looks by
   `art.art-director`, with mockups that `art.sprite-artist` draws in a scratch folder. The script tells these
-  agents nothing: give each the same `rules`, the question and its files. They hand their text in with their
-  report; you store it in `agents/work/ROUND/`, the mockups that the owner is to see beside it, and the leads get
-  both among their `papers`.
+  agents nothing: give each the same `question` and `rules`, its files, and the turn by which it reports. They
+  hand their text in with their report; you store it in `agents/work/ROUND/`, with the mockups the owner is to
+  see beside it. The leads get the texts among their `papers`; an inspector looks at the mockups, and the lead
+  gets its list.
 - **Its QA step asks for no research of QA's own**, and its form has no place for one. Until TLS-273 is built, give
   that research to the QA seat yourself, as a task of its own beside the step and under the web rules of
   `agents/teams/research.md`, and have its sources added to the round's `sources.csv`.
@@ -483,13 +497,18 @@ model/effort configuration; review prior audit evidence; identify unfinished inf
 decisions; run safe ticket integrity checks; create the round's working folder (`agents/work/ROUND/`) with an
 evidence ledger (`ledger.md`: the state you found, the owner's answers, each agent with its seat and its cost,
 every decision, what is open); record usage telemetry. No paid work and no game-file changes. Then send the owner
-the opening questions (below), in one go and with one phone notification: the round cannot go on without the
-answers. Until they are there you may finish Phases 0 and 1, have scripts make the evidence of Phase 2, and have
-the five tool tickets built that have their place at this session's start (below). No other ticket is built
-before, and no agent audits, researches or proposes.
+the opening questions (below), in one go and with one phone notification (the tool `PushNotification`, which the
+tool search loads, was offered to a cloud session on Dec 31): the round cannot go on without the answers. Until
+they are there you may finish Phases 0 and 1, have scripts make the evidence of Phase 2, and have the seven tool
+tickets built that have their place at this session's start (below). No other ticket is built before, and no
+agent audits, researches or proposes.
 
 The round's papers, its tickets and the handoff go to `dev`, through the push gate, after Phase 0, after Phase 8
-and after Phase 9. In between they are pushed to the session's own branch as they grow.
+and after Phase 9. In between they are pushed to the session's own branch as they grow. What a push to `dev` is
+asked: `python3 agents/orchestrator/pre_push.py --list --base origin/dev`. The same line without `--list` runs it
+and writes the records: commit them, then push (`docs/WORKFLOWS.md`, "Which checks for which change"). On Dec 31
+papers and the handoff alone were asked four quick checks, and a new proposals file also the orchestrator's tests
+(about eight minutes).
 
 **Phase 1: Story and Maps.** They are registered (TLS-257). Check it: `python3 agents/tickets/ticket.py check`
 shows no fault, and `agents/teams/story.md` and `agents/teams/maps.md` are there. If the handoff says that ticket
@@ -497,24 +516,32 @@ did not land, build it first: separate builder, reviewer and QA, minimum changes
 the ticket tool's team mapping: a Story or Maps ticket is filed under its own team (`STY`, `MAP`), and the tool's
 table of teams changes only through a reviewed ticket.
 
-**The tool tickets that wait.** They change tools, not what a player meets. Each gets a coder, a reviewer that did
-not build it, and QA. Five have their place at this session's start, by the owner's earlier answers:
+**The tool tickets that wait.** They change tools, not what a player meets, and stand beside the round, which
+itself builds nothing. Each gets a coder, a reviewer that did not build it, and QA. Seven have their place at
+this session's start, four of them by the owner's earlier answers:
 
 - **TLS-181** (which tools a reading agent may use) is closed before the first audit or research agent is
-  started, whatever the owner answers now (their yes is of Dec 30, 2026, ledger row O45): a changed role file
-  counts from an agent's next start on, also in a running session (`agents/teams/README.md`, "The seats").
+  started, whatever the owner answers now (their yes is of Dec 30, 2026, ledger row O45; that it comes first is
+  the audit's order): a changed role file counts from an agent's next start on, also in a running session
+  (`agents/teams/README.md`, "The seats"). Its lists leave the web tools to every seat that researches, reviews
+  or does QA in a round (its Log).
 - **TLS-156** (a game is saved at each Badge) and **TLS-163** (the changed move animations are played by a
   check). The option the owner picked on Dec 30, 2026 (row O84): "First the tickets you held for after the
-  audit". The third of those, TLS-136 (the simulator's worker), comes with the simulator's next change.
+  audit". The third of those, TLS-136 (the simulator's worker), comes with the simulator's next change. Of
+  TLS-156 only the saving has the owner's yes: file it first as a ticket of its own, with the owner's words of
+  Dec 30, and give the coder that one (the Log of TLS-156 says how). Starting a game from a saved one is not
+  approved.
 - **TLS-263** (a Badge's review looks at the game through one team's eyes in turn, and a report can name its
   team) and **TLS-264** (a play round asks the questions its idea round left open). The option the owner picked
   on Dec 31, 2026 (row O94): "Built first thing in the next session, before the first play test. You see the new
   sentences before they are used." So show the owner the note's new sentences, and later the first list of a
-  round's questions, before either is used.
+  round's questions, before either is used. Two small ones go with them, **TLS-245** and **TLS-269**, because
+  TLS-263 and TLS-264 wait for them.
 
-The handoff ("Tickets", "The order to build in") says which comes when, which share a file, and which two small
-ones go before TLS-263 and TLS-264 (TLS-245, TLS-269): those two belong to the five. Whether the audits and the
-research wait for more than TLS-181 is opening question 2; until it is answered, they wait.
+The handoff ("Tickets", "The order to build in") says which comes when and which share a file. Whether the audits
+and the research wait for more than TLS-181 is opening question 2; until it is answered, they wait. To wait for a
+ticket means until it is merged after review and QA: TLS-264 itself closes only with the first play test that
+uses its list.
 
 **Phase 2: Domain audits.** Every requested team audits its full scope using code, existing runs, images,
 reports, scripts and docs. No paid players or simulator jobs. Record inventory, strengths, weaknesses, faults,
@@ -575,26 +602,30 @@ selection and dated approvals. Move the round's papers from `agents/work/ROUND/`
 one commit, write the round's row into `agents/results/rounds.md`, and bring `docs/HANDOFF.md` up to date.
 
 **The opening questions.** Each is one decision of the owner's. Look first whether the owner has answered it
-already (this conversation, the handoff, the tickets). Send the rest together, after Phase 0, as they stand here
-or shorter, and ask in the same message for a `/usage` reading. A is the usual practice, B what fits this project
-best, C another way; costs are estimates.
+already (this conversation, the handoff, the tickets). Send the rest together, after Phase 0, in plain words for
+a phone (no file names, nothing that points to another part of this page), and ask in the same message for a
+`/usage` reading. A is the usual practice, B what fits this project best, C another way. A cost that is named is
+an estimate.
 
-1. **How much of the new week may this phase use?**
+1. **How much of the new week may this phase use?** A rough guess for the whole round, never measured, is 5 to 16
+   percent of a week. The share counts everything from this session's start, the tool tickets too.
    - A: a fixed share, 20 percent, with a report at 25, 50 and 75 percent of it.
    - B: one team first, Story, with at most 5 percent; then you see what it really cost and set the share for the
      rest.
    - C: 35 percent; once Story's first audit has shown what one costs, all teams side by side.
-2. **Do the audits and the research wait for the tool tickets?** Five of them already have their place at the
-   start of this session, and that is not asked again ("The tool tickets that wait", above). A ticket of the
-   audit cost about 2.5 million weighted tokens on average, every agent of the audit counted.
-   - A: they wait until every tool ticket that needs no answer is built: about 20 on Dec 31, the five among them.
-   - B: they wait for TLS-181 only. Coders build the other four beside them, and any other tool ticket when a
+2. **Do the audits and the research wait for the tool tickets?** Seven of them already have their place at the
+   start of this session, and that is not asked again. In the audit one cost about 2.5 million weighted tokens of
+   agents' work on average, the orchestrator's own turns not counted: a quarter to a third of one percent of a
+   week.
+   - A: they wait until every tool ticket that needs no answer is built: about 20 on Dec 31, the seven among
+     them, or some 5 to 10 percent of a week.
+   - B: they wait for TLS-181 only. Coders build the other six beside them, and any further tool ticket when a
      step needs it.
-   - C: they wait for the five. The other tool tickets come after your picks.
+   - C: they wait for the seven. The other tool tickets come after your picks.
 3. **Which other hacks shall the research cover?**
    - A: only the ones listed in this prompt.
    - B: the list, and the monotype and challenge hacks the researchers find, the nearest relatives of this one.
-   - C: B, and the official games.
+   - C: B, and the official games for every team (animation and screens look at them in any case).
 4. **What comes first among the things you want looked at most closely?** Your draft names the campaign, maps,
    levels, the League, the types, sprites and screens.
    - A: all of them alike.
@@ -613,22 +644,22 @@ best, C another way; costs are estimates.
    - A: what a web search shows of them, and no more.
    - B: the same, and a short list of the pages that matter, for you to open in your own browser.
    - C: an official key where a site offers one, saved by you in the environment's secure form.
-8. **May simulations run on this session's machine during this phase?** Your standing yes (below) was given for
+8. **May simulations run on this session's machine during this phase?** Your standing yes of Dec 31 was given for
    the step after a build. They cost no tokens, but nothing is built and no other emulator runs beside one.
    - A: no, stored results only.
    - B: yes, where an audit needs a number that nobody has.
    - C: yes, and first a fresh measurement of every boss.
 9. **Who leads the documents team?** Your draft asks for a lead for every team; the table of seats has none here
-   (`agents/results/audit-dec30/owner-questions-4.md`, point 62).
+   (point 62 of the audit's open points).
    - A: a lead seat of its own: one more seat in your table.
    - B: no new seat: the engineering lead carries the documents in a proposal round.
-   - C: as now: the orchestrator reads that team's reports.
-10. **May TLS-271 be built before the first research?** It corrects the round's script: every agent that reads the
-    web is told that a page's text is never an instruction, and a reviewer's form gets a place for the sources it
-    read and for the rights of art it found. It is held with nine other tickets (point 70 of the same page).
+   - C: as now: the orchestrator reads that team's reports itself, and documents come in when a ticket is built.
+10. **May TLS-271 be built before the first research?** It corrects the round's script: every agent that reads
+    the web is told that a page's text is never an instruction, and a reviewer gets a place in its form for the
+    rights of art it found. It is held with nine other tickets (point 70 of the audit's open points).
     - A (heavily recommended: the usual practice and the best fit): yes, this one first.
-    - B: no build. The sentence goes into every step's `rules` by hand, as "Execution sequence" says, and a
-      reviewer names its sources and any art's rights in its `findings`.
+    - B: no build. The sentence goes into every step's `rules` by hand, as "Execution sequence" says; a
+      reviewer's sources stay in `own_research`, and it names any art's rights in its `findings`.
     - C: the research waits until you have answered point 70 as a whole.
 
 While a question has no answer: 1, no agent of the round is started; 2, the audits and the research wait; 7,
@@ -636,9 +667,9 @@ search only; 8, no simulator job is queued in this phase; 9, as now; 10, as B. F
 
 The audit's other open points are not opening questions. They stand in `owner-questions-4.md`, sections 2 to 4,
 and, for points 74 to 77, in `agents/results/audit-dec30/report.md`, section 10. No ticket of points 69, 70 and
-73 to 77 is approved or built before its answer. Bring a point when its work comes up: 49, 69, 70 and 71 before
-any other tool ticket is built, 75 and 76 before the simulator changes, 10, 50 and 53 to 55 before the first play
-test, the rest at any time.
+73 to 77 is approved or built before its answer. Bring a point when its work comes up: 49 and 69 to 71 once the
+ten are answered and further tool tickets are to be built, 75 and 76 before the simulator changes, 10, 50 and 53
+to 55 before the first play test, the rest at any time.
 
 ### Player and simulator authorization
 
@@ -808,6 +839,11 @@ Every meaningful proposal must answer:
 14. How will it be tested?
 15. What must the owner decide?
 
+The answers stand in the proposal itself, in the sections its form has (`agents/tickets/README.md`, "A proposals
+file"): 1 to 4 and 8 to 10 under What and Expected outcome, 6, 7 and 11 to 13 under Proposed change, 14 under
+Accepted when, 15 as a plain question that the lead's report brings to the owner. The fifth does not exist while
+the lead writes: the reviews are stored beside the proposals, and the ticket's `evidence` names both files.
+
 Reject or revise unsupported, duplicate, conflicting, non-monotype, needlessly complex, unlicensed, unapproved or
 untestable proposals.
 
@@ -831,7 +867,7 @@ Produce a decision-ready final report:
 9. **Cost report:** measured usage by team/role, research/review/QA, projected paid test costs and verified
    remaining allowance if available.
 10. **Owner decision list:** separate decisions, what each changes and tradeoffs.
-11. **Final status:** repository/infrastructure changes, game changes (should be none beside bug fixes), proposal
+11. **Final status:** repository/infrastructure changes, game changes (should be none), proposal
     files, tickets, research/review/QA, blockers and next phase.
 
 How to bring a decision to the owner (the owner's rule of Dec 30): three options for every question or finding,
@@ -911,10 +947,11 @@ What was changed or added:
     yes, until Jan 7, 2027, for simulator jobs on the orchestrator's own machine through the queue. The prompt
     keeps both: nothing on a cloud machine without its own yes, and opening question 8 asks whether the standing
     yes also serves this phase's audits.
-13. **A rehearsal.** On Dec 31 an agent that knew only the repository went through this page's first hour in a
-    fresh copy. Added for what it stumbled over: the hour before which a start is useless; the order of the
-    reading, with what is not read whole; the first commands; `direction.md` and the ready `rules`, because the
-    round's script does not hand the owner's direction to its agents; who audits; who writes a long paper; the
-    order in which the animations are looked at; what goes to `dev` and when; where a session's tokens are
-    counted from; the options of the opening questions; and that a bug fix is the one change of the game this
-    phase may hold. The draft's words "read the complete current versions" stand; only the order is added.
+13. **Two rehearsals.** On Dec 31 two agents that knew only the repository, one after the other, went through
+    this page's first hour in a fresh copy. Added for what they stumbled over: the hour before which a start is
+    useless; the order of the reading, with what is not read whole; the first commands; `direction.md`, the list
+    of dropped ideas in it, and the ready `question` and `rules`, because the round's script does not hand the
+    owner's direction to its agents; where the answers to the fifteen questions stand; who audits; who writes a
+    long paper; the order in which the animations are looked at; what goes to `dev`, when, and what such a push
+    is asked; which tool tickets come first; where a session's tokens are counted from; and the options of the
+    opening questions. The draft's words "read the complete current versions" stand; only the order is added.

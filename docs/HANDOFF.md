@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 10:43 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 10:54 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -18,14 +18,16 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   then `531e5929` (the fourth landing and its records, Dec 30), what this block names is on the branch
   `claude/nifty-ramanujan-kb2tzk` only, and the end of the ledger's log says where the work stopped.
 - **Read in this order.** `docs/NEXT_SESSION.md`: the owner's goal after the audit, the teams, the order of
-  rounds, and the questions to put to the owner first. Then, in `agents/results/audit-dec30/`: `report.md` (the
-  audit's final report: what is done, verified, blocked, not run and waiting for the owner), `synthesis.md` (what
-  the audit found across the teams and what it recommends, in order), `registry.md` (every team, seat and
-  subsystem with the state it ended in), `risks.md` (the 15 unsafe paths), `owner-questions-4.md` (what is open
-  with the owner: its sections 2 to 4), `player-round-request.md` (the request for a first small play test) and
-  `ledger.md` (the owner's answers word for word in section 4, O1 to O96, the cost in section 8). How each tool
-  works now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four
-  pictures. `docs/learn/README.md` teaches the same system to a newcomer.
+  rounds, and the questions to put to the owner first. Then three parts of `agents/results/audit-dec30/`: section
+  4 of `ledger.md` (the owner's answers word for word, O1 to O96; the whole file is very long), section 10 of
+  `report.md` (every open decision, with the letter the audit recommends) and sections 2 to 4 of
+  `owner-questions-4.md` (the same decisions with their options). The rest when a step needs it: `report.md` (what
+  is done, verified, blocked, not run), `synthesis.md` (what the audit found across the teams and what it
+  recommends, in order), `registry.md` (every team, seat and subsystem with the state it ended in), `risks.md`
+  (the 15 unsafe paths), `player-round-request.md` (the request for a first small play test) and the ledger's
+  other sections (the cost in 8, the completion matrix in 11, the log in 10). How each tool works now is in
+  `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four pictures.
+  `docs/learn/README.md` teaches the same system to a newcomer.
 - **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 149 are closed,
   2 rejected (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of
   TLS-250), 32 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-053
@@ -36,7 +38,8 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   - *First.* By the owner's words: TLS-156 (A game can start from a saved game at a Badge); TLS-163 (The move
     animations the hack changed are played by a standing check); TLS-136 (The simulator's worker gives up after
     failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
-    can name its team); TLS-264 (A play round asks the questions its idea round left open). Built with TLS-263
+    can name its team); TLS-264 (A play round asks the questions its idea round left open). Of TLS-156 only the
+    saving is approved, not the starting: the saving is filed first as a ticket of its own. Built with TLS-263
     and TLS-264, and approved by the orchestrator as a repair, not by the owner's words: TLS-269 (The interviewer
     offers a topic only from what a running session showed, and its tests read the brief as built).
   - *Approved and not built, 26 more.* They change tools and documents, not what a player meets. TLS-130 waits
@@ -105,8 +108,8 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   - *The order to build in.* The ticket tool refuses two tickets at work that share a file; the files named here
     are those that decide the order.
     1. TLS-181, alone (`.claude/agents/`, the teams' guide, `check_config.py`). It is closed before the first
-       audit or research agent of a round is started. The lists of the seats that research must hold the web
-       tools (its Log).
+       audit or research agent of a round is started. The lists of the seats that research, review or do QA in a
+       round must hold the web tools (its Log).
     2. Side by side, with no file in common: the saving half of TLS-156 (size hard, so a `senior-coder`; its Log
        says what is accepted now, and that the half becomes a ticket of its own), TLS-163 and TLS-245.
     3. TLS-263, once that half (`playthrough.py`) and TLS-245 (`check_play.py`) are closed (`synthesis.md`, R10).
@@ -119,7 +122,8 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
        beside TLS-273), once the orchestrator has approved it.
     7. TLS-136 with the simulator's next change, and after the owner's answer to point 75 of `report.md`: its
        test line names a file that does not exist.
-    8. The others at any time, except those that wait for an answer (above).
+    8. The others as the owner's answer to the prompt's opening question 2 says, except those that wait for an
+       answer of their own (above).
 - **What works now that did not before the audit.** One line each; the ticket ids lead to
   `agents/tickets/CLOSED.md`, and `docs/ops/` says how each part is used.
   - *Pushes and checks.* GitHub refuses a deletion or a force-push of `dev` and `master` (a ruleset the owner
