@@ -73,3 +73,43 @@ icons and the followers' palettes stay as they are.
 
 What the game does and why: [`docs/DESIGN.md`](../docs/DESIGN.md). How a change travels through the tools:
 [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).
+
+## Changing the game: where each thing is
+
+"Yes" means the owner agrees first ([`CLAUDE.md`](../CLAUDE.md), "Who decides"); a fault put right needs none. Every
+change also runs the checks in [`WORKFLOWS.md`](../docs/WORKFLOWS.md), "Which checks for which change". Paths are
+under `app/` unless they start with `tests/`, `agents/` or `docs/`.
+
+| What | Where, by hand or script | Order of rows | Looked at by | Yes |
+|---|---|---|---|---|
+| Scene, text by type | `dev_scripts/monotype_mentor_text.py`, `monotype_boss_text.py` write it ([`WORKFLOWS.md`](../docs/WORKFLOWS.md), "Dialogue and scenes"). A person's line by type: add it to `monotype_boss_text.py`, run that, and call it with `typeline LINE_X` in the map's `scripts.inc` | as the script lists it | width tests in `tests/unit/monotype.c`; `tests/play/story_check.py` | story: yes |
+| Scene written by hand | `data/maps/NAME/scripts.inc`, `data/scripts/monotype*.inc`; then [`STORY.md`](../docs/STORY.md) and `agents/mcp/play/story.py` | by label | a new step in the story check; no test measures text in a map's script | yes |
+| Boss's team | `src/data/trainers.party`; swaps and level shifts `src/monotype/data/bosses.h`, by hand and `agents/sim/`; the rival's and Wally's fights: `src/monotype/data/rivals.h` (`src/monotype/teams.c` builds the teams) | own team (`Party Size`; its first two are the ones a pair replaces), then swap pairs, then spares (head of `bosses.h`) | `agents/sim/check_sets.py`, `boss_teams.py`; the simulator; for a Leader, rerun `dev_scripts/monotype_gym_advice.py` | yes |
+| Trainer on a route | id in `include/constants/opponents.h` (none free: "Limits" below), team in `src/data/trainers.party`, person in `map.json`, battle in `scripts.inc`; by hand | ids are numbered; a team leads with its first | the build; a played game | yes |
+| Map | `data/maps/NAME/map.json` (doors, people) and `scripts.inc`, which `data/event_scripts.s` must include by a line of its own; `data/maps/map_groups.json`; layout in `data/layouts/` (`layouts.json`, binary `map.bin`, `border.bin`); by hand (the usual editor, Porymap, is not part of the repository) | a new map goes last in its group, or saves misread | `agents/orchestrator/map_table.py --draw` draws it | new map: yes |
+| Wild list | the game's tables `src/data/wild_encounters.json`; the type's picks `src/monotype/data/wild_lists.h`; a map's stretch `places.h` beside it; by hand. Then `dev_scripts/monotype_exchange.py`, `monotype_gym_tms.py` and `monotype_gym_advice.py` | picks by type and stretch; one `places.h` row per map | `tests/unit/monotype.c` | yes |
+| Next Step row | `src/monotype/data/quests.h` (`sStorySteps`), by hand | grouped by Badges, play order within a group; a new row goes before its group's last one, which always holds | the Next Step test in `tests/unit/monotype.c`: add its stage | with its story |
+| Pokémon's picture | `graphics/pokemon/`; colours and looks: above and [`WORKFLOWS.md`](../docs/WORKFLOWS.md), "The look" | - | a picture that was looked at | new art: yes |
+| Person or trainer picture | `graphics/object_events/pics/people/` with `src/data/object_events/`, `include/constants/event_objects.h`, `spritesheet_rules.mk`; `graphics/trainers/` with `src/data/graphics/trainers.h`; by hand | by constant | a picture that was looked at | new art: yes |
+| Animation | `data/battle_anim_scripts.s`, `src/monotype/battle_anim.c`, by hand | by move | `tests/play/anim_sheet.py`: before and after | yes ([`animation.md`](../agents/teams/animation.md)) |
+| Menu or screen | its file in `src/monotype/` (above); redrawn art by `dev_scripts/` | - | `tests/play/screens.py` | redesign: yes |
+| Rule | `src/monotype/` and its tables (above) | as each table says | a test in `tests/unit/monotype.c` or a story check step | balance or story: yes |
+
+### Limits
+
+Counted on Dec 31, 2026; the ROM in the build of Dec 30.
+
+| Limit | Now | From |
+|---|---|---|
+| Trainer ids | 864 of 864; 6 are named only there and in the team file (2 of them placeholders). Raising it moves later flags, the Badges among them, and breaks saves | `include/constants/opponents.h`, `flags.h` |
+| Lasting flags named UNUSED and nowhere else | 278 (daily ones not counted) | `include/constants/flags.h` |
+| Lasting variables with a name and no use | 35, of them 33 town and route states (a use by number would not show) | `include/constants/vars.h` |
+| Save block 1 | 15,744 of 15,872 bytes | `tests/unit/save.c`, `include/save.h` |
+| Save blocks 2 and 3 | 3,884 of 3,968; 4 of 1,624 bytes | the same |
+| Maps in a group | the largest, dungeons, has 109; a map's number is a signed byte (at most 128) | `data/maps/map_groups.json`, `include/global.h` |
+| Map size | (width + 15) × (height + 14) at most 10,240 squares | `include/fieldmap.h`, `src/fieldmap.c` |
+| Metatiles (a map's building squares) | 512 in each of its two tilesets; General holds 512, Facility 511, Mauville 510, Petalburg 144 | `include/fieldmap.h`, `data/tilesets/*/*/metatiles.bin` |
+| Text line | the scripts wrap at 34 characters; the tests allow 208 pixels | `dev_scripts/monotype_mentor_text.py`, `tests/unit/monotype.c` |
+| ROM | 27,415,956 of 33,554,432 bytes | `ld_script_modern.ld`; `pokeemerald.map` |
+
+The save test compares only the blocks' sizes: a renumbered flag, variable, trainer, quest or map passes it.

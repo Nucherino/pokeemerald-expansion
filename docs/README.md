@@ -18,6 +18,9 @@ they build, and keeps these documents true.
 
 A fact lives in one document; the others point to it.
 
+To change the game, start at [`app/README.md`](../app/README.md#changing-the-game-where-each-thing-is): where each
+thing is, what limits it and whether the owner says yes first.
+
 | Document | Holds | Changes when |
 |---|---|---|
 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | how the parts fit together and how work flows | a folder, a tool or the way of working changes |
