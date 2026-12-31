@@ -1,0 +1,43 @@
+{
+ "check": "server",
+ "commit": "a5f4a65498fb3f0c70a723d48c17e64f3286bbad",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_server.py"
+ ],
+ "kind": "play-checks",
+ "exit_code": 0,
+ "started": "2026-12-31T09:34:46Z",
+ "ended": "2026-12-31T09:35:32Z",
+ "seconds": 46.7,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "all checks passed"
+ ],
+ "last_lines": [
+  "check-a after 3 presses: frame 39 | check-b after waiting: frame 304",
+  "status: frame 39, screen CB2_InitCopyrightScreenAfterBootup",
+  "party: The party is empty.",
+  "read gMain: 0000000045a41608",
+  "screenshot: 2856 base64 characters of PNG",
+  "Tool 'press' failed: 'Error executing tool press: check-a: err unknown button Z'",
+  "bad button: Error executing tool press: check-a: err unknown button Z",
+  "save and load state: ok",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 24117 is still playing in /home/user/wt/land-1/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it any more: kill",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 24117 is still playing in /home/user/wt/land-1/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it any more: kill",
+  "a second start of a run in use: Error executing tool start: The run 'check-a' is in use: process 24117 is still playing in /home/user/wt/land-1/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it any ",
+  "The run 'check-a' is in use: process 24117 is still playing in /home/user/wt/land-1/agents/runs/check-a, so nothing there was changed. Given up after 3 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that holds it, or use another name where the job may; a",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 24117 is still playing in /home/user/wt/land-1/agents/runs/check-a, so nothing there was changed. Given up after 3 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that ",
+  "The run 'check-a' is in use: process 24117 is still playing in /home/user/wt/land-1/agents/runs/check-a, so nothing there was changed. Given up after 4 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that holds it, or use another name where the job may; a",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 24117 is still playing in /home/user/wt/land-1/agents/runs/check-a, so nothing there was changed. Given up after 4 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that ",
+  "the third refusal gives the name up, once, and the server goes on: ok",
+  "the same name starts once the first game is closed: ok",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: another job has /home/user/wt/land-1/agents/runs/check-a open (process 24095, since 2026-12-31T09:35:21Z), so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name.\"",
+  "a run that is being restarted is refused too: ok",
+  "all checks passed"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "a5f4a65498fb3f0c70a723d48c17e64f3286bbad",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l5-1, seat qa-release), for the push to master: d5928b57..d0984785: words at 9c55710b (names no loosening) and c8204d5b (sim-share added) cover their ranges; I read d5928b57..ea2b242d, which no word covers (spending approved for script checks, 5 machines; gate-part added), and 531e5929..d0984785 (no end day, TLS-216); ea2b242d..daba5eda is unchanged; no lock, time limit or check is removed. The same reader on this landing's own range: 531e5929..d0984785: resources.yaml: sim-share leaves spending.covers and its retries go 1 to 0; pool adds players_run_measured false; the end moment becomes `no end day` for the seven script-only kinds (loosened, TLS-216, the owner's O82/O83); no lock, time limit, command or machine count changes; no check, guard, rule or test is removed. The orchestrator: by script (git diff), no file of this guard differs between d0984785, which the reader read, and the checked commit a5f4a654; the commits between change documents, records, tickets and one part of the check of the players' tools (TLS-246).",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2026-12-31T11:24:04Z"
+}
