@@ -3,7 +3,7 @@ id: TLS-288
 team: tools
 owner_team: engineering
 title: The map table counts people and things apart
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -37,6 +37,7 @@ of a person.
 - No other column changes for any of the 519 maps.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -50,3 +51,6 @@ of a person.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look said fix: 360 empty decoration slots on 26 maps still counted as people. The builder put that right in the same worktree, and the reviewer read it again. The merge brings the three sentences of the documents and the word 'things' in the two lists the reviewer named. One note stays open: map_check.py keeps its own test for a decoration slot, which agrees with map_table.py's.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 64bfac61801320a41b1dba10550bc93af6a1b54c: QA for closing commit 64bfac61801320a41b1dba10550bc93af6a1b54c: ready. All 519 maps compared: every other column byte for byte; Mossdeep Gym 15 people, 21 things; 2,161 people, 55 things, 360 decoration slots on 26 maps. No being among things, no thing among people. 45 map tests and the document checks pass.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA worked at 25a8425f, which holds this commit and no later change of its files. Its notes: people still holds script-filled places (Union Room, contest halls); map_check.py keeps its own test for a decoration slot beside map_table.py's, and the two agree today.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit
