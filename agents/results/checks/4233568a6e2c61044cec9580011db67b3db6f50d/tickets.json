@@ -1,0 +1,27 @@
+{
+ "check": "tickets",
+ "commit": "4233568a6e2c61044cec9580011db67b3db6f50d",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/tickets/ticket.py",
+  "check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T11:48:08Z",
+ "ended": "2026-12-31T11:48:08Z",
+ "seconds": 0.6,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "496 tickets, 0 faults"
+ ],
+ "last_lines": [
+  "note: DOC-008 (complete in 2b3b442017): agents/results/audit-dec30/ledger.md has a later commit, a9296f9320, and 1 more after it",
+  "note: DOC-050 (complete in 8a5921cfe3): docs/NEXT_SESSION.md has a later commit, 676fcc6534, and 8 more after it",
+  "note: DOC-051 (complete in c2aebf379c): agents/teams/README.md has a later commit, 5a12dded0c, and 5 more after it",
+  "496 tickets, 0 faults"
+ ]
+}

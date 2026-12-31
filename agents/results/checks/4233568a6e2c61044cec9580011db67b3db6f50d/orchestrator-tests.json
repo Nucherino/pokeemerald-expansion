@@ -1,0 +1,33 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "4233568a6e2c61044cec9580011db67b3db6f50d",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T11:48:10Z",
+ "ended": "2026-12-31T11:57:42Z",
+ "seconds": 572.3,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "............................................................................................................................................................................................................................................................................................................",
+  "note: DOC-050 (complete in 8a5921cfe3): docs/NEXT_SESSION.md has a later commit, 676fcc6534, and 8 more after it",
+  "note: DOC-051 (complete in c2aebf379c): agents/teams/README.md has a later commit, 5a12dded0c, and 5 more after it",
+  "........................................",
+  "----------------------------------------------------------------------",
+  "Ran 849 tests in 571.728s",
+  "OK"
+ ]
+}
