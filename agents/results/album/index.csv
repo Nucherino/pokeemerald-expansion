@@ -1,0 +1,65 @@
+sheet,number,run,picture,map,played,label
+front-01.png,1,fairy-average-0-trial31,0001.png,Route101,0:00,TOGEPI against a wild ZIGZAGOON
+front-01.png,2,fairy-average-0-trial31,0037.png,Route103,0:05,"TOGEPI against MAY_ROUTE_103_TREECKO, BULBASAUR"
+front-01.png,3,fairy-average-0-trial31,0071.png,Route101,0:07,TOGEPI against a wild RALTS
+front-01.png,4,fairy-average-0-trial31,0072.png,Route101,0:08,TOGEPI against a wild SNUBBULL
+front-01.png,5,fairy-average-0-trial31,0079.png,Route101,0:09,TOGEPI against a wild SWABLU
+front-01.png,6,fairy-average-0-trial31,0081.png,Route101,0:09,TOGEPI against a wild MAKUHITA
+front-01.png,7,fairy-average-0-trial31,0084.png,Route101,0:13,TOGEPI against a wild SANDSHREW
+front-01.png,8,fairy-average-0-trial31,0085.png,Route101,0:13,TOGEPI against a wild CLEFFA
+front-01.png,9,fairy-average-0-trial31,0086.png,Route101,0:15,TOGEPI against a wild SEEDOT
+front-01.png,10,fairy-average-0-trial31,0087.png,Route101,0:18,TOGEPI against a wild EKANS
+front-01.png,11,fairy-average-0-trial31,0088.png,Route101,0:20,TOGEPI against a wild SHROOMISH
+front-01.png,12,fairy-average-0-trial31,0089.png,Route101,0:21,TOGEPI against a wild WURMPLE
+front-01.png,13,fairy-average-0-trial31,0090.png,Route101,0:22,TOGEPI against a wild VULPIX
+front-01.png,14,fairy-average-0-trial31,0091.png,Route101,0:25,TOGEPI against a wild DIGLETT
+front-01.png,15,fairy-average-0-trial31,0143.png,Route102,0:30,"TOGEPI against CALVIN_1, POOCHYENA"
+front-01.png,16,fairy-average-0-trial31,0146.png,Route102,0:32,"TOGEPI against ALLEN, TAILLOW"
+front-01.png,17,fairy-average-0-trial31,0221.png,Route104,0:47,"TOGEPI against DARIAN, MAGIKARP"
+front-01.png,18,fairy-average-0-trial31,0252.png,PetalburgWoods,0:52,"SWABLU against JAMES_1, NINCADA"
+front-01.png,19,fairy-average-0-trial31,0270.png,Route104,0:58,"SWABLU against HALEY_1, LOTAD"
+front-01.png,20,fairy-average-0-trial31,0274.png,Route104,1:00,TOGEPI against a wild WINGULL
+front-02.png,1,fairy-average-0-trial31,0275.png,Route104,1:01,TOGEPI against a wild GROWLITHE
+front-02.png,2,fairy-average-0-trial31,0280.png,RustboroCity_Gym,1:16,"CLEFAIRY against JOSH, GEODUDE"
+front-02.png,3,fairy-average-0-trial31,0284.png,RustboroCity_Gym,1:18,"SNUBBULL against TOMMY, DWEBBLE"
+front-02.png,4,fairy-average-0-trial31,0293.png,RustboroCity_Gym,1:23,"SNUBBULL against ROXANNE_1, AMAURA"
+front-02.png,5,fairy-average-0-trial31,0294.png,RustboroCity_Gym,1:24,"RALTS against ROXANNE_1, NOSEPASS"
+front-02.png,6,fairy-average-0-trial31,0313.png,Route116,1:26,"CLEFAIRY against JOEY, MACHOP"
+front-02.png,7,fairy-average-0-trial31,0326.png,Route116,1:32,"RALTS against JANICE, MARILL"
+front-02.png,8,fairy-average-0-trial31,0338.png,RusturfTunnel,1:36,RALTS against a wild WHISMUR
+front-02.png,9,fairy-average-0-trial31,0422.png,RustboroCity,1:41,"RALTS against MAY_RUSTBORO_TREECKO, BEEDRILL"
+front-02.png,10,fairy-average-0-trial31,0423.png,RustboroCity,1:42,"SNUBBULL against MAY_RUSTBORO_TREECKO, IVYSAUR"
+front-02.png,11,fairy-average-0-trial31,0458.png,DewfordTown_Gym,1:45,"CLEFAIRY against LAURA, MIENFOO"
+front-02.png,12,fairy-average-0-trial31,0461.png,DewfordTown_Gym,1:46,"CLEFAIRY against LILITH, CRABRAWLER"
+front-02.png,13,fairy-average-0-trial31,0464.png,DewfordTown_Gym,1:48,"RALTS against JOCELYN, MEDITITE"
+front-02.png,14,fairy-average-0-trial31,0474.png,DewfordTown_Gym,1:51,"RALTS against BRAWLY_1, SCRAGGY"
+front-02.png,15,fairy-average-0-trial31,0475.png,DewfordTown_Gym,1:52,"RALTS against BRAWLY_1, CROAGUNK"
+front-02.png,16,fighting-average-0-trial31,0038.png,Route103,0:05,"RIOLU against MAY_ROUTE_103_TREECKO, TOGEPI"
+front-02.png,17,fighting-average-0-trial31,0273.png,PetalburgWoods,0:36,RIOLU against a wild PURRLOIN
+front-02.png,18,fighting-average-0-trial31,0287.png,Route116,0:42,RIOLU against a wild ELECTRIKE
+front-02.png,19,fighting-average-0-trial31,0401.png,RustboroCity,0:56,"MACHOP against MAY_RUSTBORO_TREECKO, WIGGLYTUFF"
+front-02.png,20,steel-average-0-trial31,0036.png,Route103,0:05,"TINKATINK against MAY_ROUTE_103_TREECKO, CHARMANDER"
+front-03.png,1,steel-average-0-trial31,0376.png,RustboroCity,0:42,"SKARMORY against MAY_RUSTBORO_TREECKO, TORKOAL"
+front-03.png,2,steel-average-0-trial31,0377.png,RustboroCity,0:44,"SKARMORY against MAY_RUSTBORO_TREECKO, CHARMELEON"
+front-03.png,3,steel-average-0-trial31,0395.png,Route104,0:46,SKARMORY against a wild PAWNIARD
+front-03.png,4,steel-average-0-trial31,0401.png,Route104,0:57,SKARMORY against a wild KLINK
+front-03.png,5,steel-average-0-trial31,0404.png,Route104,1:20,SKARMORY against a wild NIDORAN_F
+back-01.png,1,fairy-average-0-trial31,0156.png,Route102,0:36,CLEFFA against a wild SWABLU
+back-01.png,2,fairy-average-0-trial31,0160.png,Route102,0:41,"SWABLU against ALLEN, TAILLOW"
+back-01.png,3,fairy-average-0-trial31,0272.png,Route104,0:59,CLEFAIRY against a wild SNUBBULL
+back-01.png,4,fairy-average-0-trial31,0276.png,Route104,1:02,SNUBBULL against a wild GROWLITHE
+back-01.png,5,fighting-average-0-trial31,0001.png,Route101,0:00,RIOLU against a wild ZIGZAGOON
+back-01.png,6,fighting-average-0-trial31,0454.png,DewfordTown_Gym,1:08,"MAKUHITA against TAKAO, MACHOP"
+back-01.png,7,steel-average-0-trial31,0001.png,Route101,0:00,TINKATINK against a wild ZIGZAGOON
+back-01.png,8,steel-average-0-trial31,0297.png,RusturfTunnel,0:39,"SKARMORY against GRUNT_RUSTURF_TUNNEL, POOCHYENA"
+evolve-01.png,1,fairy-average-0-trial31,0267.png,Route104,0:57,Congratulations! Your Cleffa evolved into Clefairy!
+dex-01.png,1,fairy-average-0-trial31,0154.png,Route102,0:34,"The Pokédex page of a new catch, CLEFFA"
+dex-01.png,2,fairy-average-0-trial31,0157.png,Route102,0:37,"The Pokédex page of a new catch, SWABLU"
+dex-01.png,3,fairy-average-0-trial31,0273.png,Route104,1:00,"The Pokédex page of a new catch, SNUBBULL"
+dex-01.png,4,fairy-average-0-trial31,0277.png,Route104,1:08,"The Pokédex page of a new catch, RALTS"
+dex-01.png,5,fighting-average-0-trial31,0290.png,Route116,0:44,"The Pokédex page of a new catch, MACHOP"
+dex-01.png,6,fighting-average-0-trial31,0409.png,PetalburgWoods,1:02,"The Pokédex page of a new catch, MAKUHITA"
+dex-01.png,7,steel-average-0-trial31,0396.png,Route104,0:47,"The Pokédex page of a new catch, PAWNIARD"
+dex-01.png,8,steel-average-0-trial31,0402.png,Route104,0:58,"The Pokédex page of a new catch, KLINK"
+boss-01.png,1,fairy-average-0-trial31,0292.png,RustboroCity_Gym,1:22,"CLEFAIRY against ROXANNE_1, GEODUDE"
+levelup-01.png,1,fairy-average-0-trial31,0080.png,Route101,0:09,The level-up box

@@ -1,4 +1,4 @@
-# Agent reports, Dec 31 14:38
+# Agent reports, Dec 31 14:45
 
 Unchecked claims by the agents unless a ticket says otherwise.
 
@@ -9,7 +9,7 @@ Unchecked claims by the agents unless a ticket says otherwise.
 
 ## Issues (2)
 
-### fairy-average-0-trial31 (1 badges, playing)
+### fairy-average-0-trial31 (2 badges, done)
 - **0:07 OldaleTown_PokemonCenter_1F**: Rival MAY on Route 103 challenged me right after the starter; her Bulbasaur (Lv3) beat my Lv5 Togepi (Fairy, Pound only real attack, Togepi's weak Speed/attack). Losing at the first fight with no Balls and no other Pokémon makes the start punishing. Also the Next line said to meet 'Birch's child' on Route 103 and the rival simply started a fight when I walked up, with no warning.
 - **0:33 OldaleTown_PokemonCenter_1F**: Auto-walk to Route 102 grass: Togepi L10 (27/27 HP, Pound/Growl/Sweet Kiss/Life Dew) lost a 2-trainer sequence to ALLEN (Zigzagoon L4 + Taillow L3) after 10 turns and was taken to the Center. A L10 against L4/L3 foes should not lose; check Togepi's damage output or the move choices made by the walker. Had beaten Calvin and Rick just before.
 

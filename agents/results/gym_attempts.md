@@ -8,13 +8,16 @@ Leader before was beaten, or since the last try. "Above": your highest level les
 | Leader | runs | won first try | tries to win | above at the win | wild battles in all |
 |---|---|---|---|---|---|
 | ROXANNE | 3 | 2 | 1.3 | 2.0 | 17.3 |
-| BRAWLY | 2 | 2 | 1.0 | 5.0 | 34.5 |
+| BRAWLY | 3 | 3 | 1.0 | 3.3 | 23.3 |
 
 ## fairy-average-0-trial31
 
 - **ROXANNE, try 1: won** (+3 above; before: 47 wild, 18 trainers, 82 min)
   - CLEFAIRY:13 TOGEPI:14 SWABLU:10 SNUBBULL:11 RALTS:10
   - against GEODUDE:8 AMAURA:9 NOSEPASS:11
+- **BRAWLY, try 1: won** (+0 above; before: 1 wild, 14 trainers, 26 min)
+  - RALTS:13 TOGEPI:17 SWABLU:13 SNUBBULL:16 CLEFAIRY:15
+  - against SCRAGGY:15 CROAGUNK:15 MACHOP:14 MAKUHITA:17
 
 ## fighting-average-0-trial31
 
