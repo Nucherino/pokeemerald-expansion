@@ -9,6 +9,7 @@ document's commands, what evidence_check.py says of changed evidence, and that n
 simulator's file, which runs when it is imported. What would need the ROM or an emulator is stood in for."""
 import argparse
 import ast
+import collections
 import contextlib
 import csv
 import datetime
@@ -4003,6 +4004,7 @@ class Interviewer(Folder):
         self.real_ask = self.script.ask
         self.script.ask = lambda told, asked: self.fail("no answer was made up for this call")
         self.script.QUESTIONS = self.root / "questions.csv"  # never a round's real one
+        self.script.EVERY = 0  # no pause between two calls of one test; the tests of the pause set their own
         self.play = self.load("agents/mcp/play_tools.py")
 
     def run_folder(self, name: str = "one", *asked: str, fight: bool = False, last: int = None) -> Path:
@@ -4224,10 +4226,17 @@ class Interviewer(Folder):
                               if not line.startswith("topic looks:") and self.script.UNSEEN.search(line)], [])
             asked += self.openers(keys[-1])
         self.assertEqual(sorted(keys), sorted(self.script.OPENERS))
+        folder = self.run_folder()  # and a round without a fight
+        for left in ("ask.txt", "ask.last.json"):
+            (folder / left).unlink(missing_ok=True)
+        _, told, _, _ = self.a_round(f"{self.script.OPENERS[self.script.facts('one')[1]['topic']]} how was it?")
+        self.assertIn("\nno boss fight to ask about\n", told)
+        self.assertEqual([line for line in told.splitlines()
+                          if not line.startswith("topic looks:") and self.script.UNSEEN.search(line)], [])
 
     def test_a_value_that_is_no_number_does_not_stop_the_facts(self) -> None:
         folder = self.run_folder()
-        for value in ("soon", None, [1]):
+        for value in ("soon", None, [1], float("inf")):
             with self.subTest(value):
                 write(folder / "ask.last.json", json.dumps({"playtime": value, "badges": 1, "bosses": 0}))
                 self.assertIsNotNone(self.script.facts("one"))  # as if nothing was asked yet
@@ -4429,6 +4438,137 @@ class Interviewer(Folder):
         _, told, _, _ = self.a_round("About your team: Was it raining?")
         self.assertIn("\nround's question: Was it raining?", told)
         self.assertEqual((folder / "ask.txt").read_text(), "About your team: Was it raining?\n")
+
+    def pauses(self, badges: int = 0) -> None:
+        """A made-up clock, made-up runs with `badges` and a stand-in that answers for every run; self.calls holds
+        (minute, names) of each call."""
+        self.minute, self.calls, self.failing, self.said = 0, [], False, io.StringIO()
+        self.badges, began = collections.defaultdict(lambda: badges), time.time()
+        self.script.EVERY = 20
+        self.script.time = types.SimpleNamespace(time=lambda: began + 60 * self.minute, strftime=time.strftime)
+        self.script.status = lambda name: {"state": "playing", "badges": self.badges[name], "playtime": 360}
+
+        def reply(told: str, asked: int) -> str:
+            names = re.findall(r"(?m)^## (.+)$", told)
+            self.calls.append((self.minute, names))
+            if self.failing:
+                raise ValueError("claude ended with 1")
+            openers = re.findall(r'begin the question with "([^"]+)"', told)
+            return json.dumps({name: f"{opener} how was it?" for name, opener in zip(names, openers)})
+
+        self.script.ask = reply
+
+    def look(self, *minutes: int) -> None:
+        """A look at each of these minutes; a question of the look before has been taken and answered."""
+        for self.minute in minutes:
+            for waiting in self.root.glob("*/ask.txt"):
+                waiting.unlink()
+            with contextlib.redirect_stdout(self.said):
+                with contextlib.suppress(ValueError):  # as main() does for a call that failed
+                    self.script.interview()
+
+    def test_looks_with_nothing_to_tell_pay_no_call_and_say_so_once(self) -> None:
+        self.run_folder()
+        self.pauses()
+        self.asked_file("weather,balance,x,Why?")  # its fault is said with a call, not at every look
+        self.look(*range(100))
+        self.assertEqual(self.calls, [])
+        self.assertEqual(self.said.getvalue().count("\n"), 1, self.said.getvalue())
+        self.badges["one"] = 1
+        self.look(100)
+        self.assertIn("line 2 left out", self.said.getvalue())
+        self.look(101)  # something was asked in between: said again
+        self.assertEqual(self.said.getvalue().count(" nothing new to ask about\n"), 2, self.said.getvalue())
+
+    def test_a_short_game_is_asked_at_the_next_look_and_again_only_after_the_pause(self) -> None:
+        folder = self.run_folder()
+        self.pauses()
+        self.look(*range(6))
+        self.badges["one"] = 1
+        self.look(6)
+        self.assertEqual(self.calls, [(6, ["one"])])
+        self.badges["one"] = 2  # a Badge and a boss fight in the pause change nothing
+        write(folder / "battles.csv", self.FIGHT)
+        self.look(*range(7, 26))
+        self.assertEqual(len(self.calls), 1)
+        self.look(26)
+        self.assertEqual(self.calls[1:], [(26, ["one"])])
+        self.look(*range(27, 90))  # the pause is over and nothing is new
+        self.assertEqual(len(self.calls), 2)
+
+    def test_a_failed_call_is_not_paid_again_before_the_pause_has_passed(self) -> None:
+        self.run_folder()
+        self.pauses(badges=1)
+        self.failing = True
+        self.look(*range(41))
+        self.assertEqual([minute for minute, _ in self.calls], [0, 20, 40])
+
+    def test_each_run_has_its_own_pause_and_one_call_takes_those_due_together(self) -> None:
+        for name in ("one", "two"):
+            self.run_folder(name)
+        self.pauses()
+        for minute in range(50):
+            if minute in (3, 9):
+                self.badges["one" if minute == 3 else "two"] = 1
+            if minute == 25:
+                self.badges.update(one=2, two=2)
+            if minute == 40:
+                self.badges.update(one=3, two=3)
+            self.look(minute)
+        # minute 40: "one" was last asked at 25, "two" at 29
+        self.assertEqual(self.calls, [(3, ["one"]), (9, ["two"]), (25, ["one"]), (29, ["two"]), (45, ["one"]), (49, ["two"])])
+        self.calls.clear()
+        self.badges.update(one=4, two=4)
+        self.look(100)
+        self.assertEqual(self.calls, [(100, ["one", "two"])])
+
+    def test_a_script_started_again_goes_by_the_time_of_the_last_question(self) -> None:
+        folder = self.run_folder()
+        self.pauses(badges=1)
+        self.look(0)
+        written = self.script.time.time()
+        os.utime(folder / "ask.last.json", (written, written))
+        self.script.CALLED.clear()  # what a new start does not have
+        self.badges["one"] = 2
+        self.look(*range(1, 20))
+        self.assertEqual(len(self.calls), 1)
+        self.look(20)
+        self.assertEqual([minute for minute, _ in self.calls], [0, 20])
+
+    def test_a_last_question_dated_in_the_future_holds_nothing_up(self) -> None:
+        folder = self.run_folder()
+        self.pauses(badges=1)
+        write(folder / "ask.last.json", "{}")
+        ahead = self.script.time.time() + 3600
+        os.utime(folder / "ask.last.json", (ahead, ahead))
+        self.look(0)
+        self.assertEqual(self.calls, [(0, ["one"])])
+
+    def test_a_run_that_cannot_be_read_is_said_once_not_at_every_look(self) -> None:
+        self.run_folder()
+        self.pauses()
+
+        def damaged(name: str) -> dict:
+            raise ValueError("cut short")
+
+        readable, self.script.status = self.script.status, damaged
+        self.look(*range(5))
+        self.assertEqual(self.said.getvalue().count(" one: skipped, "), 1, self.said.getvalue())
+        self.script.status = readable
+        self.look(5)
+        self.script.status = damaged
+        self.look(6)  # it could be read in between: said again
+        self.assertEqual(self.said.getvalue().count(" one: skipped, "), 2, self.said.getvalue())
+
+    def test_the_script_looks_every_minute_while_a_launcher_runs(self) -> None:
+        looks, slept = [], []
+        self.script.EVERY = 20
+        self.script.interview = lambda: looks.append(len(slept))
+        self.script.playing = lambda: len(slept) < 3
+        self.script.time = types.SimpleNamespace(time=lambda: 60 * len(slept), sleep=slept.append, strftime=time.strftime)
+        with mock.patch.object(sys, "argv", ["interview.py"]), contextlib.redirect_stdout(io.StringIO()):
+            self.script.main()
+        self.assertEqual((looks, slept), ([0, 1, 2], [60, 60, 60]))
 
     @unittest.skipUnless(shutil.which("node"), "node is not installed")
     def test_the_proposals_form_takes_a_question_and_does_not_ask_for_one(self) -> None:

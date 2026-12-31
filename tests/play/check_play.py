@@ -176,12 +176,15 @@ def check_numbers() -> None:
 
 def check_interview() -> None:
     """The interviewer (agents/players/interview.py) is told of the fights the running session played and no others, and
-    is not to ask about a fight when there is none (TLS-078): the facts it writes, with no player and no model."""
+    is not to ask about a fight when there is none (TLS-078), nor between two sessions (TLS-269): the facts it writes,
+    with no player and no model."""
     import interview
-    kept = interview.RUNS, interview.status
+    kept = interview.RUNS, interview.status, interview.player_lives
+    lives = [True]  # no process stands behind the made-up run
     with tempfile.TemporaryDirectory() as made:
         interview.RUNS = Path(made)
         interview.status = lambda name: {"state": "playing", "type": "BUG", "travel": "flyer", "badges": 2, "playtime": 7300}
+        interview.player_lives = lambda name: lives[0]
         run, sessions = Path(made) / "one", Path(made) / "one.sessions"
         run.mkdir()
         sessions.mkdir()
@@ -201,7 +204,11 @@ def check_interview() -> None:
         told = session(11, "2:00")
         assert "boss fight:" not in told and "no boss fight to ask about" in told, told
         assert "\ntopic " in told and "\ntopic fight:" not in told, told
-    interview.RUNS, interview.status = kept
+        lives[0] = False  # the session has ended: the fight it played is nobody's to answer for
+        told = session(12, "1:00")
+        assert "boss fight:" not in told and "no boss fight to ask about" in told, told
+        assert "\ntopic " in told and "\ntopic fight:" not in told and "\ntopic looks:" not in told, told
+    interview.RUNS, interview.status, interview.player_lives = kept
     print("ok: the interviewer asks only about the running session's fights, else about another topic")
 
 

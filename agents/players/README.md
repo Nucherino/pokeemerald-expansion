@@ -36,16 +36,26 @@ The owner saw this list on Dec 31, 2026 and chose all eight in turn
 | `pace` | "About the pace:" | balance, story |
 | `looks` | "About what you saw:" | sprites, ui, maps |
 
+**How often a game is asked.** While a launcher runs, the script looks at the runs every minute; a look reads files and
+costs nothing. A call is paid only for the runs that are due: a session runs, no question waits, there is a boss fight, a
+Badge or 40 minutes of play since the last question, and `EVERY` minutes (20 unless named) have gone since the last call
+that held the run, whatever came of it. So a game's first question comes at the look after it has something to tell, and
+a long game is asked at most three times an hour at 20 minutes. A script started again goes by the time of
+`ask.last.json`; where there is none (no question was written, or the launcher removed it) the run has no pause. The pause
+holds with `--once` too: a run asked less than `EVERY` minutes ago is not asked. Between two sessions a run is not asked
+at all.
+
 The script chooses the topic, the interviewer only the words, except where the round's `questions.csv` holds a question on
 that topic that the run has not answered: then that one is asked, word for word after the opener. It takes the topic
 the run has been asked least often: the answered questions in `interview.md`, plus those skipped while the script runs.
 A tie goes to the first from a start row that each run has by its name. `fight` can be asked only of a boss fight the
-running session played since the last question, `looks` only when it was shown pictures since then; between two sessions
-neither. A question that does not begin with its topic's opener, or asks nothing after it, is not asked, and an answer
+running session played since the last question, `looks` only when it was shown pictures since then. A question that does
+not begin with its topic's opener, or asks nothing after it, is not asked, and an answer
 that leaves a run out, gives it no text or holds no JSON counts as a skipped question too.
 
 A question is for the session it was asked for: one that has ended when the answer arrives gets none, and the launcher
-removes a question still waiting when the next session begins, so that the run is due again. The pictures shown are
+removes a question still waiting when the next session begins, so that the run is due again (when the `EVERY` minutes are
+over). The pictures shown are
 listed in the run's `shown.csv` (`../mcp/play_tools.py` writes it, `interview.py` reads it; a stored game does not keep
 it). It is written before the reply that carries them, the last the server can do: a reply that is lost leaves at most its
 own pictures of a session that has ended, and a question on looks never passes to another session.

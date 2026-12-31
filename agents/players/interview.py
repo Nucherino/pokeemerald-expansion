@@ -11,17 +11,21 @@ running session played it, and looks only when it was shown pictures since the l
 the session began at tells which fights and pictures are its own, and a question is written only while the session it was
 asked for still runs (the launcher removes one that still waits when the next begins). One headless call writes the questions of all runs
 together; each that begins with its topic's opener and asks something after it goes to the run's ask.txt, a tool reply
-carries it to the player, and bug(kind="interview") files the answer in the run's interview.md. It loops every EVERY
-minutes (default 20) while a launcher runs and ends with them; --once: one round, the questions printed. Its cost is added
-to agents/results/interview_cost.csv. It costs tokens: started only on the owner's
-word (fleet.sh, INTERVIEW=1).
+carries it to the player, and bug(kind="interview") files the answer in the run's interview.md. It looks every minute
+while a launcher runs, which costs nothing, and ends with them. A call takes the runs that are due in that look: one with
+something new and a running session, and, after a call that held it, only once EVERY minutes (default 20) have gone; so a
+run's first question comes with the first thing it has to tell. --once: one round, the questions printed; the pause holds
+there too, so a run asked less than EVERY minutes ago is not asked. Its cost is added to
+agents/results/interview_cost.csv. It costs tokens: started only on the owner's word (fleet.sh, INTERVIEW=1).
 
 A round's own questions, those its idea round left open: agents/players/questions.csv, first line
 topic,team,proposal,question (quote a cell that holds a comma; the question on one line, without the topic's opener and
 without double quotes). The orchestrator
 writes it and shows it to the owner with the request for the round. A run whose topic has one it has not answered is asked
 that one, word for word. No file: the interviewer asks as it always does."""
+import contextlib
 import csv
+import io
 import json
 import os
 import re
@@ -37,7 +41,8 @@ import backup
 sys.path.append(str(REPO / "agents" / "mcp"))
 from play.common import BOSS, clock
 
-EVERY = float(os.environ.get("EVERY", 20))  # minutes between rounds
+EVERY = float(os.environ.get("EVERY", 20))  # minutes between two questions to one run
+LOOK = 60  # seconds between two looks at the games
 PLAYED = 40 * 60  # seconds of play that make a run worth another question
 FORGOTTEN = 60 * 60  # seconds after which a question nobody answered (its session ended) stops holding up the next
 QUESTIONS = REPO / "agents" / "players" / "questions.csv"  # the round's own questions (the head of this file)
@@ -74,6 +79,10 @@ OPENERS = {key: opener for key, opener, _, _ in TOPICS}
 # The questions skipped since the script started (run name -> topic key -> how many), each counted as one asked: a run moves
 # on to its next topic and does not pay a call a round for the same miss. A restart forgets it: at most one more call a run.
 MISSED: dict[str, dict[str, int]] = {}
+CALLED: dict[str, float] = {}  # run name -> when the last call that held it began, whatever came of the call
+# What a look has said and the next does not say again: each run that cannot be read and why, and that nothing is new.
+UNREADABLE: dict[str, str] = {}
+QUIET = False
 BRIEF = """You have not seen the game. You interview players of a monotype ROM hack of Pokemon Emerald for its makers.
 You get a few facts about each run. For every run, ask ONE question, at most two sentences, on the topic the `topic` line
 of its facts names, beginning with that topic's opener, word for word.
@@ -247,6 +256,18 @@ def pending(folder) -> bool:
         return False
 
 
+def paused(folder) -> bool:
+    """Whether the run's last call is less than EVERY minutes ago. A script started again has only the time ask.last.json
+    was written to go by."""
+    called = CALLED.get(folder.name)
+    if called is None:
+        try:
+            called = (folder / "ask.last.json").stat().st_mtime
+        except OSError:
+            return False
+    return 0 <= time.time() - called < 60 * EVERY  # a time still to come (the clock set back) would stall the run
+
+
 def facts(name: str, questions=()) -> tuple[str, dict] | None:
     """(what the interviewer is told of this run, the mark to keep once it is asked), or None: nothing to ask now.
     `questions`: the round's own, as round_questions() gives them."""
@@ -257,7 +278,7 @@ def facts(name: str, questions=()) -> tuple[str, dict] | None:
         last = json.loads((folder / "ask.last.json").read_text())
         since_time, since_badges, since_fights = int(last["playtime"]), int(last["badges"]), int(last["bosses"])
         pictures_since = since_time
-    except (OSError, ValueError, KeyError, TypeError):
+    except (OSError, ValueError, KeyError, TypeError, OverflowError):  # OverflowError: int() of 1e999 or Infinity
         since_time, since_badges, since_fights = 0, 0, 0
         pictures_since = -1  # nothing was asked yet: every picture
     fights = bosses(folder)
@@ -343,23 +364,34 @@ def miss(name: str, key: str) -> None:
 
 
 def interview() -> None:
-    """One round."""
-    due, asking = {}, round_questions()
+    """One look: one call for the runs that are due, or none."""
+    global QUIET
+    due, faults = {}, io.StringIO()
+    with contextlib.redirect_stdout(faults):  # said with a call, not at every look
+        asking = round_questions()
     for folder in sorted(RUNS.glob("*")):
         name = folder.name
         if not folder.is_dir() or backup.SCRATCH.match(name) or not (RUNS / f"{name}.sessions").is_dir():
             continue  # (a test's or a lab's run: nobody plays it)
         try:
             keep(name)
-            found = facts(name, asking)
-        except Exception as error:  # a file cut short, a status half written: this run waits for the next round
-            print(f"{time.strftime('%H:%M')} {name}: skipped, {error!r}", flush=True)
+            found = None if paused(folder) else facts(name, asking)
+        except Exception as error:  # a file cut short, a status half written: this run waits for the next look
+            if UNREADABLE.get(name) != repr(error):
+                print(f"{time.strftime('%H:%M')} {name}: skipped, {error!r}", flush=True)
+            UNREADABLE[name] = repr(error)
             continue
+        UNREADABLE.pop(name, None)
         if found and found[1]["session"] is not None:  # with no session running the answer could reach nobody: not paid for
             due[name] = found
     if not due:
-        print(f"{time.strftime('%H:%M')} nothing new to ask about", flush=True)
+        if not QUIET:
+            print(f"{time.strftime('%H:%M')} nothing new to ask about", flush=True)
+        QUIET = True
         return
+    QUIET = False
+    print(faults.getvalue(), end="", flush=True)
+    CALLED.update(dict.fromkeys(due, time.time()))  # before the call: one that fails is not paid again at the next look
     answer = ask("\n\n".join(told for told, _ in due.values()), len(due))
     found = re.search(r"\{.*\}", answer, re.S)
     try:
@@ -417,13 +449,11 @@ def main() -> None:
     while once or playing():
         try:
             interview()
-        except Exception as error:  # a call that failed or took too long: the next round tries again
+        except Exception as error:  # a call that failed or took too long: tried again when its runs' pause is over
             print(f"{time.strftime('%H:%M')} round skipped: {error!r}", flush=True)
         if once:
             return
-        next_round = time.time() + 60 * EVERY
-        while time.time() < next_round and playing():
-            time.sleep(min(60, max(1, next_round - time.time())))
+        time.sleep(LOOK)
     for folder in RUNS.glob("*"):  # the last answers
         if (folder / "interview.md").exists() and not backup.SCRATCH.match(folder.name):
             keep(folder.name)
