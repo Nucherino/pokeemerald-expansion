@@ -1,0 +1,49 @@
+---
+id: TLS-240
+team: tools
+owner_team: engineering
+title: After a mistaken fresh start on a replaced machine a restored saved game is never backed up again
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M and from the reviews of TLS-235, TLS-157 and DOC-035
+evidence: QA of TLS-133 (Dec 31, at 3674d175, its Log): the launcher writes a game's facts (`agents/runs/NAME.sessions/facts`, among them when the game began) at a fresh start; `restore` puts the saved game back but leaves those facts; `agents/players/backup.py` then compares the restored game with facts of the other game and refuses every backup as "another game"; nothing is written over; and a game moved back to the ROM it began on drops out of the report of `backup.py`
+depends_on: -
+paths: agents/players/playthrough.py, agents/players/backup.py, tests/tools_check.py, agents/players/README.md
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py
+tokens: 0
+---
+
+## What
+TLS-133 keeps a replaced machine from writing over saved games. One path is left: a machine starts a game
+fresh by mistake, the caretaker notices and restores the saved game. The facts of the fresh game stay, and
+from then on the backup script takes the restored game for another one and never backs it up again; a second
+loss of the machine would then cost everything played since.
+
+## Expected outcome
+After `restore` the facts are the restored game's. The backup script's refusal "another game" names the two
+start times, so that a caretaker can see which is which. A game moved back to its first ROM is still listed.
+
+## Proposed change
+`backup.py restore` restores or removes the facts file together with the saved game (its own copy in the
+backup, if there is one; otherwise the facts are removed and the launcher writes them at the next session
+from the saved game). The refusal names both times. Tests with stand-in files only: no real saved game is
+read or written. It changes scripts that write saved games: the owner's yes.
+
+## Accepted when
+- Stand-in checkout: fresh start by mistake, restore, one more session, backup: the backup is taken.
+- The refusal for a truly different game still refuses and names both start times.
+- A game back on its first ROM is listed by the report.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-ay.md.
+- 2026-12-31, orchestrator: Needs the owner's yes (it changes scripts that write saved games); listed for the owner in the audit's final report and the handoff. Not built before.

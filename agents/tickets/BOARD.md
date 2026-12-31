@@ -19,7 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-222](open/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 |  |
 
-## Approved (28)
+## Approved (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -40,6 +40,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-218](open/TLS-218-the-guard-over-what-may-start-paid-work.md) | tools | engineering | The guard over what may start paid work also names what the players' starters load, and the queue's file | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-230](open/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  |  |  |
 | [TLS-231](open/TLS-231-the-tools-check-runs-on-every-push-that.md) | tools | engineering | The `tools` check runs on every push that changes a tracked Python file outside `app/` | normal | 1 | small |  |  |  |
+| [TLS-238](open/TLS-238-the-simulator-s-planner-can-plan-a-faile.md) | tools | engineering | The simulator's planner can plan a failed or ended share again on the owner's new yes | normal | 1 | normal |  |  |  |
+| [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  |  |  |
+| [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
@@ -51,14 +54,19 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  |  |  |
 | [TLS-229](open/TLS-229-unyes-refuses-a-ticket-with-a-damaged-st.md) | tools | engineering | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes | low | 1 | small |  |  |  |
+| [TLS-237](open/TLS-237-a-round-without-games-that-holds-an-inte.md) | tools | engineering | A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word | low | 1 | small |  |  |  |
+| [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  |  |  |
+| [TLS-244](open/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  |  |  |
 
-## Proposed (9)
+## Proposed (11)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
 | [TLS-226](open/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** |  |  |
 | [TLS-233](open/TLS-233-under-an-authorized-job-a-game-whose-own.md) | tools | engineering | Under an authorized job, a game whose own ROM is not the job's is refused | normal | 1 | small | **yes** |  |  |
+| [TLS-240](open/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** |  |  |
+| [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** |  |  |
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
 | [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small |  |  |  |

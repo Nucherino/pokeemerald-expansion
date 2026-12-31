@@ -331,7 +331,7 @@ reviewed and checked each, as it happens.
 | TLS-154 | A round's token rows are collected from every machine | coder-96 | code-reviewer: accept | ready | complete |
 | TLS-155 | The digest lists the first-hand answers | coder-75 | code-reviewer: accept | ready | complete |
 | TLS-156 | A game can start from a saved game at a Badge |  |  |  | approved |
-| TLS-157 | A fleet job can end its games at a Badge | coder-197 | code-reviewer (Log; not merged): accept |  | implementing |
+| TLS-157 | A fleet job can end its games at a Badge | coder-197 | code-reviewer: accept |  | review |
 | TLS-158 | The interviewer asks a player that reads the game as text nothing about looks |  |  |  | approved |
 | TLS-159 | A fleet job plays with Haiku unless the owner's yes names another model and why |  |  |  | proposed |
 | TLS-160 | A picture that a ticket cites is kept where a clone can see it |  |  |  | approved |
@@ -390,7 +390,7 @@ reviewed and checked each, as it happens.
 | TLS-213 | No script imports the simulator's file: importing it starts the simulator | coder-181 | code-reviewer: accept | ready | complete |
 | TLS-214 | The page of the ticket states also follows the rule that says what a document is |  |  |  | approved |
 | TLS-215 | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | coder-175 | code-reviewer: accept | ready | complete |
-| TLS-216 | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry |  |  |  | approved |
+| TLS-216 | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry | senior-coder-7 |  |  | implementing |
 | TLS-217 | A ticket's builder or reviewer may not be the QA seat | coder-183 | code-reviewer: accept | ready | complete |
 | TLS-218 | The guard over what may start paid work also names what the players' starters load, and the queue's file |  |  |  | approved |
 | TLS-219 | The old brief of the simulator's first cloud pass no longer asks a machine for a message |  |  |  | approved |
@@ -411,6 +411,14 @@ reviewed and checked each, as it happens.
 | TLS-234 | The simulator's planner names the last day of the owner's yes, and the stored replay follows | coder-189 | code-reviewer: accept | ready | complete |
 | TLS-235 | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session | coder-195 | code-reviewer: accept |  | review |
 | TLS-236 | One test of the locks fails whenever an emulator that no lock holds runs on the machine | coder-193 |  |  | rejected |
+| TLS-237 | A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word |  |  |  | approved |
+| TLS-238 | The simulator's planner can plan a failed or ended share again on the owner's new yes |  |  |  | approved |
+| TLS-239 | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id |  |  |  | approved |
+| TLS-240 | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again |  |  |  | proposed |
+| TLS-241 | The check that no script imports the simulator's file names two ways it cannot see |  |  |  | approved |
+| TLS-242 | The push gate's script has a word that asks for every check |  |  |  | approved |
+| TLS-243 | An authorized players' job carries a digest of its settings |  |  |  | proposed |
+| TLS-244 | The player's last message fits a job that ended at a Badge |  |  |  | approved |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 

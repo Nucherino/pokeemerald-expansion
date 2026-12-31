@@ -1,0 +1,49 @@
+---
+id: TLS-243
+team: tools
+owner_team: engineering
+title: An authorized players' job carries a digest of its settings
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M and from the reviews of TLS-235, TLS-157 and DOC-035
+evidence: the build and review of TLS-157 (Dec 31, its Log): a setting of an authorized play job (the Badge its games end at, the model, the token bound) changed in `agents/orchestrator/authorized_jobs.json` after the owner's yes is noticed by no script at run time: `job_auth.py` checks the entry's form, `scheduler.py authorize` writes no digest into it; what notices the change is the push gate's guard `approvals` on the way to `dev`; and the comment in `agents/players/fleet.sh` (the play branch, about line 52) "job_auth.py lets none of them fall to a default" no longer holds for the Badge
+depends_on: TLS-216
+paths: agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, agents/players/fleet.sh, docs/WORKFLOWS.md
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_scheduler; python3 tests/tools_check.py
+tokens: 0
+---
+
+## What
+The owner's yes for a players' job names its settings: which games, which model, the token bound for one
+game, where the games end. The entry in the authorized list holds them, but nothing ties the yes to them:
+the same entry with other settings is run. Today only the second party's word at the push to `dev` stands
+between a changed entry and a machine.
+
+## Expected outcome
+`scheduler.py authorize` writes a digest of the entry's settings beside the owner's words; the play line
+refuses an entry whose settings no longer fit its digest, with a line that says so. An entry without a
+digest is refused. The list on `dev` is empty, so no entry has to be written again.
+
+## Proposed change
+`scheduler.py authorize` and `job_auth.py`: the digest (over the settings, the games, the commit, the ROM
+and the last day) is written and checked; `fleet.sh`: the one comment is put right. Tests with made-up
+lists. It changes what authorizes a players' job: the owner's yes.
+
+## Accepted when
+- A made-up entry whose Badge, model, bound or games are changed after `authorize`: the play line refuses.
+- An entry as written by `authorize` runs the stand-in as before.
+- No real list is written; no player runs.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-ay.md.
+- 2026-12-31, orchestrator: Needs the owner's yes (it changes what authorizes a players' job); listed for the owner in the audit's final report and the handoff. Not built before. Until it is built, the control is the push gate's guard `approvals` on agents/orchestrator/authorized_jobs.json: a second party reads every change of an authorized entry on its way to `dev`.
