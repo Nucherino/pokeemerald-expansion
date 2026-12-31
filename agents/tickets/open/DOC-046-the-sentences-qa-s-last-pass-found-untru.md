@@ -3,7 +3,7 @@ id: DOC-046
 team: docs
 owner_team: documentation
 title: The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: no
@@ -57,3 +57,4 @@ these documents changes; no script changes.
 - 2026-12-31, orchestrator: proposed to approved. Documents only, no rule changes (the owner, O27): approved by the orchestrator; built now by one writer, read by a reviewer and QA with the audit's last documents.
 - 2026-12-31, orchestrator: assignee set to 'doc-keeper-230' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, orchestrator: implementing to testing.
