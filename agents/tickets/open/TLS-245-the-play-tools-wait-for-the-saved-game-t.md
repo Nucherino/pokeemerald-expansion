@@ -43,3 +43,4 @@ error's text advises something that works in that state, or says that nothing bu
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-az.md.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of this audit's reviews that changes no rule: approved by the orchestrator under the owner's word of Dec 30, 16:25 UTC (O29); built when time and budget allow, else it stays approved for a later session
+- 2026-12-31, orchestrator: For this ticket's builder (from the documents of TLS-232, Dec 31): the docstring of `wait_for_save` in agents/mcp/play/game.py says the game moves its saved data at 'every new map'; it moves it while it LOADS a map (walking over a map's edge into the next does not: LoadMapFromCameraTransition never calls MoveSaveBlocks_ResetHeap). Put the docstring right while changing the error's text.
