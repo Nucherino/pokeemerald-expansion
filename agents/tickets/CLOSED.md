@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (433)
+## Complete (434)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -59,6 +59,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-284](archive/TLS-284-a-map-s-doors-edges-and-paths-are-checke.md) | tools | engineering | A map's doors, edges and paths are checked without playing it | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-285](archive/TLS-285-the-level-a-party-reaches-can-be-worked.md) | tools | balance | The level a party reaches can be worked out from the game's own files | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-286](archive/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
+| [TLS-291](archive/TLS-291-the-interviewer-asks-a-short-game-too.md) | tools | engineering | The interviewer asks a short game too | high | 1 | small |  | coder | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |

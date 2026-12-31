@@ -26,7 +26,8 @@ live repository, current instructions, existing tickets and evidence, not on con
 
 **Your mission is the game.** Its audits and its research are done and checked. Turn them into a campaign the owner
 chooses and into improvements the owner picks, and then build what they pick. The owner's aim is a hack that as many
-people as possible enjoy. **Do not change the game before the owner has picked the change.**
+people as possible enjoy. **Do not change the game before the owner has picked the change**, apart from bug fixes
+(`CLAUDE.md`, "Who decides").
 
 You own orchestration, team assignments, research coordination, ticket creation, cross-team synthesis,
 independent review, QA, evidence and cost tracking. The owner retains all creative and gameplay decisions.
@@ -114,8 +115,9 @@ A script's head says what it does: read it before you run the script, for severa
 stored files when run. Do not trust old command examples without checking current source and docs. Current
 `CLAUDE.md` and actual repository behavior are authoritative.
 
-**4. Write to the owner once**: the state in two lines, a request for a `/usage` reading, and the opening questions
-that have no answer yet ("The opening questions", below). Then go on; no question here stops the work.
+**4. Write to the owner once**: the state in two lines, a request for a `/usage` reading, that you now build BUG-021
+(below), and the opening questions that have no answer yet ("The opening questions", below). Then go on; no question
+here stops the work.
 
 Never push to `master` during this phase.
 
@@ -273,9 +275,10 @@ UI-021, UI-024, UI-026. *Next:* a quest log with chapters, in three looks.
 
 **7. ANIMATION (prefix ANI).** *Asked:* every move's animation in an inventory, classed keep, minor polish, impact and
 readability, timing, type identity, major redesign or investigate; more effects are not assumed to be better; a trial
-build with before and after, never merged before the owner's pick. *Found:* the inventory is whole. Every move that can be
-met in this game was looked at, 751 of them: 180 in two papers, the other 571 the same afternoon
-(`audit/animation-3-every-other-move.md` with its seven tables; three in four read well and stay). Weight does not follow
+build with before and after, never merged before the owner's pick. *Found:* the inventory is whole: every move that a
+Pokémon learns, is taught or that a trainer's Pokémon has, 751 of them. 180 stand in two papers, the other 571 were read the same
+afternoon (`audit/animation-3-every-other-move.md` with its seven tables; three in four read well and stay; 79 were judged from
+their script alone; Struggle, Max and Z-moves were not looked at). Weight does not follow
 power: Wood Hammer, Stone Edge, Hydro Pump, Outrage, High Jump Kick and Body Slam stay small marks; Disarming Voice and
 Facade show nothing on the target; Ice's clips run 4.7 seconds in the middle against Normal's 1.5. Nothing is broken, but
 Hammer Arm's grey fist looks so (ANI-034). The options hold BATTLE SPEED FAST, which nobody has tested. *Next:* weight by
@@ -362,10 +365,12 @@ leaves out on purpose; its risks.
    cover ideas, reviews and directions only (O121). A picked change is then a round of its own (`agents/teams/README.md`, "A
    round"), beside this one.
 
-**The first thing to build is BUG-021**, on the first day: a bug fix, so it needs no yes and no share of the week named for
-building. A legendary that leaves the fight by itself (Golisopod in Marine Cave does so at half its HP) is gone for good, as
-if it had been beaten. The change is seven short scripts and asks all 19 checks; tell the owner when it is on `dev`, and ask then
-whether saved games in which it has happened should get their Pokémon back (nobody needs it if the next version starts new).
+**The first thing to build is BUG-021**: a bug fix, which `CLAUDE.md` lets you build without asking. Say so in your first
+message with its rough cost (a tool change measured 3.8 million weighted tokens with everything around it; this one asks all
+19 checks); it counts inside the 10 percent. Stop if the owner says to wait. A legendary that leaves the fight by itself
+(Golisopod in Marine Cave does so at half its HP) is gone for good, as if it had been beaten; the change is seven short scripts.
+Its build and its checks never run beside a simulation. Tell the owner when it is on `dev`, and ask then whether saved games in
+which it has happened should get their Pokémon back (nobody needs it if the next version starts new).
 
 Other small faults lie ready in the tickets. Two a player meets: TXT-034 (for 17 types the game still speaks of a green Pokémon in
 the sky) and TXT-035 (three lines a player can catch the game out on). Two no player meets: BUG-019 (the players' tool names a
@@ -407,6 +412,14 @@ a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows 4, 6 and 7).
 3. "May small mistakes in the text be put right now, before you choose the story? For 17 types, people still talk about a green
    Pokémon in the sky, and three other lines say something wrong. *A (heavily recommended):* yes. *B:* only the green lines.
    *C:* no, together with the new story." Without an answer: they wait.
+4. "May the tests of trainers, species and maps run by themselves before a push? The longer campaign changes just those files, and
+   today nobody is told when such a change breaks one of these tests. *A (heavily recommended):* yes, as a small check of half a
+   minute (TLS-289, its second way). *B:* yes, with the whole test folder, 8 to 16 minutes more for each such push. *C:* no, the
+   session runs them by hand." Without an answer: run them by hand before every push that changes one of those files.
+5. "May a round's lists and pictures be saved with the quick checks only? Today one list or picture in the folder of working
+   papers asks for every check, an hour and more, and nothing in that folder reaches the game. *A (heavily recommended):* yes
+   (TLS-294). *B:* leave it; they stay on the session's branch until a round ends. *C:* store lists as pages of text." Without
+   an answer: work by B.
 
 ### Player and simulator authorization
 
@@ -444,7 +457,7 @@ simulation, a story check or a player runs, and never import `agents/sim/sim.py`
 
 ### After the owner's picks (from track 2, or a chapter of the chosen direction): the cycle
 
-Nothing is built before the owner has named the share of the week for building.
+Nothing but a bug fix is built before the owner has named the share of the week for building.
 
 1. **Build** what the owner said yes to, one team at a time: a coder for each ticket in a worktree of its own, a
    reviewer that did not build it, then QA (`agents/teams/README.md`, "A round"). The first chapter is finished whole,
@@ -491,9 +504,8 @@ million. Count with `python3 agents/orchestrator/agent_cost.py FOLDER --session 
 `--marks` are the audit's): FILE is the newest `.jsonl` under `~/.claude/projects/-home-user-pokeemerald-expansion/`, FOLDER is
 `subagents` in the folder of the same name beside it. Never state an allowance, a balance or a cost that was not measured: mark an estimate as one.
 
-What Dec 30 and 31 measured, in weighted tokens of that script (the readings are in the audit's ledger, sections 8 and 12):
-between the owner's six readings one percent of the
-week was 8.2 to 14.6 million, 10.5 million on average; a paper of `ideas-1` cost 0.5 to 1.5 million, a checker 0.9
+What Dec 30 and 31 measured, in weighted tokens of that script (the readings are in the audit's ledger, sections 8 and
+12): between the owner's six readings one percent of the week was 8.2 to 14.6 million, 10.5 million on average; a paper of `ideas-1` cost 0.5 to 1.5 million, a checker 0.9
 million; one built, reviewed and tested tool change 3.8 million with everything around it. Your own turns are the
 dearest thing, because each reads the whole conversation again: do several commands in one turn, leave reading to the
 seats, and read their summaries. The orchestrator's guess for this phase up to the choice of a direction is 40 to 60
@@ -541,8 +553,8 @@ its row goes into `agents/results/rounds.md`, and `docs/HANDOFF.md` is brought u
 Start with the half hour above. Then read the brief, start the three directions and, beside them, the improvements
 that fit any campaign. Have everything reviewed and tested, and bring the owner a choice.
 
-Do not launch unauthorized paid player or simulator jobs. Do not change the game without the owner's pick. Do not
-approve tickets on the owner's behalf.
+Do not launch unauthorized paid player or simulator jobs. Do not change the game without the owner's pick, apart from
+bug fixes. Do not approve tickets on the owner's behalf.
 
 Deliver independently challenged, researched and cohesive options so the owner can decide what the next version of
 Pokémon Emerald Monotype should become, and then build it.
@@ -559,14 +571,14 @@ The draft's sections, their order and their rules are kept, in the owner's words
    research. All of it was done on Dec 31 (the owner's yes of 12:16 and 12:43 UTC), so the mandates now say what was
    asked, what was found and what comes next, and the list of hacks to research is replaced by the papers.
 2. **The owner's later answers of Dec 31 are built in** (the table under "Owner authorization"), and the ten opening
-   questions of this page's first version are gone. Three new ones take their place.
+   questions of this page's first version are gone. Five new ones take their place, the last two about checks.
 3. **The campaign is chosen before it is worked out.** The draft has every team propose first and then puts three
    packages together. Here the three directions come first, in the short form the owner chose (a table, a sketch, a
    scene), and only the chosen one is worked out. The items the draft wants in a package are the rows of the table.
 4. **Improvements beside the campaign.** The draft holds all building back until the end. On Dec 31 the owner asked for
    what lets the next session "jump into game improvement and design instead of orchestration items and tooling". The
    orchestrator reads that as leave to propose early what fits any campaign. Building still needs the owner's pick and
-   the owner's share for it.
+   the owner's share for it; only a bug fix does not (`CLAUDE.md`), and one stands first in line (BUG-021).
 5. **Teams under one lead each.** The owner offered to group the nine teams; the seats table of Dec 30 already does,
    by owner team. Every team keeps a researcher of its own. No seat was added.
 6. **No model's name.** The draft names the model in its title and its launch notes; the seats table holds family

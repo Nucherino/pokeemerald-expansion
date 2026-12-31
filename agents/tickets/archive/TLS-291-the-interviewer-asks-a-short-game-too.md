@@ -3,7 +3,7 @@ id: TLS-291
 team: tools
 owner_team: engineering
 title: The interviewer asks a short game too
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -40,6 +40,7 @@ after that game's last. No topic, opener or word of the brief changes.
 - `git diff` shows TOPICS and BRIEF unchanged; the players' guide says how often a game is asked.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -57,3 +58,6 @@ after that game's last. No topic, opener or word of the brief changes.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. merged as 262395a283c9e85503f3e4d3a7917cc35fef0072; one line of the script's head was wrapped after the second look, nothing else
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 262395a283c9e85503f3e4d3a7917cc35fef0072: QA at 262395a2: the six claims hold on made-up runs with a stand-in for the call, and the 247 tool tests pass (4 skipped). Eleven of my 13 mutations failed a test; no test holds that --once keeps the pause, which I checked by hand.
+- 2026-12-31, orchestrator: The line above: QA's own words. Its notes that stay: no test holds that --once keeps the pause (it does), nor that a changed fault of the same run is said again; after a restart the pause goes by the last question written, so a run whose later call wrote nothing can be asked once more; a machine whose games end and are followed by new ones within the hour can exceed twelve calls, one a minute at the very most. The whole of tests/play/check_play.py was not run by QA (the emulators were in use); the landing's own check runs it.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit
