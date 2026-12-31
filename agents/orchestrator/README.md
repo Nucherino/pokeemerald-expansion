@@ -53,4 +53,5 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `authorized_jobs.json` | the play jobs the owner approved (`scheduler.py authorize` writes it) |
 | `WORKER.md` | the brief of a pool machine that runs one job |
 | `CHECKER.md` | the brief of a check machine that is kept for several parts of a check |
+| `workflows/` | scripts for the orchestrator's Workflow tool: `proposal-round.js` runs one step of a proposal round ([its guide](workflows/README.md)) |
 | `tests/` | their tests: `python3 -m unittest discover -s agents/orchestrator/tests` |
