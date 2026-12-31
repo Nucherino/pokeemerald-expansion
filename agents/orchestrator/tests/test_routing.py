@@ -69,8 +69,8 @@ TOOLS_READS = [
     "app/include/constants/pokemon.h", "app/include/constants/species.h",  # mcp_server.py reads them when it is loaded
     "app/src/monotype/trials.c",  # the story check's trials, taken out of its source
 ]
-# What decides whether a job that costs money may start: the guard `approvals` holds these seven and the three of
-# STARTERS below, no file beside them.
+# What decides whether a job that costs money may start: the guard `approvals` holds these seven, the three of
+# STARTERS and the four of LOADED below, no file beside them.
 APPROVALS = [
     "agents/orchestrator/job_auth.py",  # reads the owner's dated yes
     "agents/orchestrator/scheduler.py", "agents/orchestrator/run_job.py",  # the queue and the job runner
@@ -84,6 +84,8 @@ BESIDE_APPROVALS = ["agents/orchestrator/aggregate.py", "agents/players/fleet_ma
 # third beside them. The same guard holds these three, not a file that lies beside them.
 STARTERS = ["agents/players/batch.sh", "agents/players/playthrough.py", "agents/players/interview.py"]
 BESIDE_STARTERS = ["agents/players/README.md", "agents/players/album.py"]
+# What those load or the play line starts, and the queue's file (TLS-218): the same guard.
+LOADED = ["agents/players/backup.py", "agents/players/keep.sh", "agents/mcp/mcp_server.py", "agents/orchestrator/queue.json"]
 # The rules as they were at d30a5046 (TLS-120), kept here because a shallow checkout does not hold that commit: no
 # tracked file asks for fewer checks than under these, the documents under agents/mcp/ excepted. A change that means
 # to ask for fewer changes this copy too and says why.
@@ -504,6 +506,11 @@ class Routing(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertIn(path, FILES)
                 self.assertEqual("approvals" in guards(path), path in STARTERS)
+
+    def test_the_guard_over_paid_work_names_these_fourteen_files_and_nothing_else(self) -> None:
+        named = next(guard["paths"] for guard in TABLE["guards"] if guard["name"] == "approvals")
+        self.assertEqual(sorted(named), sorted([*APPROVALS, *STARTERS, *LOADED]))
+        self.assertEqual([path for path in LOADED if path not in FILES or "approvals" not in guards(path)], [])
 
     def test_the_spending_approval_needs_the_word_of_both_guards_that_name_it(self) -> None:
         self.assertEqual(guards("agents/config/resources.yaml"), {"approvals", "gate-inputs"})

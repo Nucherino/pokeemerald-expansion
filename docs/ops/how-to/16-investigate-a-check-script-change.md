@@ -2,8 +2,18 @@
 
 A changed check can pass what it should refuse, and its own pass then says nothing. So the gate guards the files
 a check runs from: a push that changes one needs a second party's word for exactly those files. The files that
-decide whether a job that costs money may start, and the scripts that start its paid sessions, are guarded in the
-same way (guard `approvals`).
+decide whether a job that costs money may start, the scripts that start its paid sessions, three files that these
+load or start (`backup.py` and `keep.sh` in `agents/players/`, and the players' tool server
+`agents/mcp/mcp_server.py`) and the queue's file `agents/orchestrator/queue.json` are guarded in the same way
+(guard `approvals`).
+
+Two limits of that guard. What the tool server itself imports or starts is not named: a guard covers the files it
+names. Nor is `agents/mcp/play/common.py`, which `interview.py` imports itself, or a package, a folder `backup`
+beside `backup.py` (there is none today), which Python would load in its place. And every push to `dev` or
+`master` that changes the queue's file needs this word, so a landing that used check machines needs it for each
+push that records its jobs or their events. Whoever gives it reads the queue's changed lines first: for a landing
+they should hold that check's jobs (`gate-part`, script only, no model) and their events, and no job that starts
+players or a model.
 
 **A test or a check is never changed only so that it passes.**
 
@@ -169,8 +179,8 @@ git show origin/dev:agents/results/checks/<commit>/guard-NAME.json
 
 If the list also names `guard-NAME.run-2.json` or a higher number, read each the same way: any of them may be the
 one that counts. If the `paths` of one are the paths this push changes, the word already counts. With other
-paths, `--approve` writes `guard-NAME.run-2.json` beside it: the stored word stays, and the gate takes whichever
-names exactly the paths the push changes.
+paths, `--approve` writes a file beside them with the next number (`guard-NAME.run-2.json`, then `run-3` and so
+on): the words `HEAD` holds stay, and the gate takes any that names exactly the paths the push changes.
 
 ## Expected result
 

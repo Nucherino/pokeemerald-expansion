@@ -191,6 +191,15 @@ guards:
       - agents/players/batch.sh
       - agents/players/playthrough.py
       - agents/players/interview.py
+      # What these load or start (TLS-218, the owner's choice of Dec 30): playthrough.py and interview.py load
+      # backup.py, fleet.sh's play line starts keep.sh, which commits and pushes, and playthrough.py starts the tool
+      # server mcp_server.py inside every player's session. What the server itself imports is not named.
+      - agents/players/backup.py
+      - agents/players/keep.sh
+      - agents/mcp/mcp_server.py
+      # The queue (TLS-218): a job in it with a dated yes is what the planner gives a machine. A landing that used
+      # check machines changes it, so each such landing asks this word: whoever gives it reads the changed lines.
+      - agents/orchestrator/queue.json
     why: "what decides whether a job that costs money may start: the owner's yes, what reads it, and what starts the job"
   - name: check-scripts
     paths:

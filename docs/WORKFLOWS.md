@@ -80,9 +80,10 @@ same here and in `agents/orchestrator/CHECKER.md`:
    --base BASE --built FOLDER --yes-date DAY --yes-words "..."` writes a plan of N jobs of the kind `gate-part`
    (FOLDER: the checkout the candidate was built in; the yes is the owner's, copied). It refuses a ROM that is
    not the one the build's newest record names. Then `python3 agents/orchestrator/scheduler.py add PLAN.json` and
-   `python3 agents/orchestrator/scheduler.py plan`; the queue's commit goes to `dev` with its own checks. The
-   kind and the approval that covers it must be on `dev` too, because a machine reads them there, and a candidate
-   that changes that kind's limits is refused on a slot ("Jobs and locks").
+   `python3 agents/orchestrator/scheduler.py plan`; the queue's commit goes to `dev` with its own checks and a
+   second party's word for guard `approvals`. The kind and the approval that covers it must be on `dev` too,
+   because a machine reads them there, and a candidate that changes that kind's limits is refused on a slot
+   ("Jobs and locks").
 3. In the candidate's checkout `dev` is merged into the candidate and that branch is pushed. The merge commit is
    the one that is checked: nothing but records may be committed on it until the push. From here to the push of
    step 6 `dev` takes no other commit, no queue's event either: the push would be no fast-forward any more, and
@@ -117,9 +118,10 @@ same here and in `agents/orchestrator/CHECKER.md`:
    `event` commands, only for the jobs of this commit, and of each job only its last try. (Without `--base` it
    starts from `origin/dev`, which holds the change by then: it ends with 1 and says which commit to give.) Run
    them here, where those records lie: in the `dev` checkout of step 2 `started` would be recorded and `done`
-   refused, because the record's file is not there. Commit the result, let its own checks run and push it to
-   `dev`; before the push of step 6 that commit would make the records count for nothing. Bring the `dev`
-   checkout up to date (`git pull --ff-only origin dev`) before the next plan.
+   refused, because the record's file is not there. Commit the result, let its own checks run, have a second
+   party give the word for `approvals`, and push it to `dev`; before the push of step 6 that commit would make
+   the records count for nothing. Bring the `dev` checkout up to date (`git pull --ff-only origin dev`) before
+   the next plan.
 
 From step 1 on, a file under `agents/results/` that the candidate holds is not edited, neither on the candidate's
 branch nor on the branch it was made from, unless the evidence check lets it differ (`ALLOWED` in
@@ -207,7 +209,8 @@ on the candidate's branch and before the new plan:
    (DEV: that checkout). Left behind, it would keep the next checks from running.
 3. In the `dev` checkout run the printed `event` commands. A job that they do not name has no published record: end
    its session, if it has one, then `python3 agents/orchestrator/scheduler.py event slot-lost --job ID
-   --session-ended`. Commit, let its own checks run, and push to `dev`.
+   --session-ended`. Commit, let its own checks run, have a second party give the word for `approvals`, and push
+   to `dev`.
 4. Fix the candidate and begin at step 1 of the order, with `dev`'s new commit as BASE. The machines whose records
    were recorded are kept and take the new jobs of their slots; a slot whose session was ended needs a new one.
 
@@ -246,13 +249,15 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   so also a module put beside a script there; the two others that they run are under other guards,
   `agents/orchestrator/locks.py` under `gate` and `app/dev_scripts/monotype_rich_palettes.py` under
   `check-scripts`); what decides whether a job that costs money may start, and what starts its paid sessions (guard
-  `approvals`: `job_auth.py`, `scheduler.py`, `run_job.py` and `authorized_jobs.json` in `agents/orchestrator/`,
-  `agents/config/resources.yaml`, `.claude/settings.json`, and `fleet.sh`, `batch.sh`, `playthrough.py` and
-  `interview.py` in `agents/players/`); the script each check's command names, the folders the three
+  `approvals`: `job_auth.py`, `scheduler.py`, `run_job.py`, `authorized_jobs.json` and the queue's file
+  `queue.json` in `agents/orchestrator/`, `agents/config/resources.yaml`, `.claude/settings.json`, `fleet.sh`,
+  `batch.sh`, `playthrough.py`, `interview.py`, `backup.py` and `keep.sh` in `agents/players/`, and the players'
+  tool server `agents/mcp/mcp_server.py`); the script each check's command names, the folders the three
   `unittest discover` checks read, and `tests/unit/`. The pushed table is not whole when a check's command names a
   script, module or test folder of this repository without a guard, also with `-m`, as `--option=path` or as a
   folder without a slash. Not guarded: what a guarded file imports, reads or runs, apart from the files named here
-  (the data the build reads, as `app/sound/songs/midi/midi.cfg`: each of its lines becomes a make rule, but it
+  (what the players' tool server imports or starts, as `play_tools.py`, `play/` and `harness.lua` in `agents/mcp/`;
+  the data the build reads, as `app/sound/songs/midi/midi.cfg`: each of its lines becomes a make rule, but it
   changes whenever a song is added, and by the owner's choice of Dec 30 a change of it asks no second party's word;
   the sources of the tools the build compiles and runs, and the ready-made programs in `app/tools/mgba/`; a new
   module beside a script in a folder that no guard takes whole, as `app/dev_scripts/`), and what a command reaches
@@ -261,9 +266,15 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   `agents/config/resources.yaml`) a word for each:
   `python3 agents/orchestrator/pre_push.py --approve NAME --by WHO --why "..."`, after the change is committed and
   before the records are (`--list` names the guards a change asks for). The word is for one commit and the files it
-  names: it is given again after another commit, and once more for the whole batch before `master`
-  (`--base origin/master`). The guards of the branch's table and of the pushed one both count, so a push cannot
-  drop a guard for itself. A guard covers the files it names, not what those files import or read;
+  names: it is given again after another commit, and a batch to `master` is judged again, from `origin/master`
+  (`--base origin/master`), and needs a word for its own list of files. The guards of the branch's table and of
+  the pushed one both count, so a push cannot drop a guard for itself. A guard covers the files it names, not what
+  those files import or read. Every push to `dev` or `master` that changes the queue's file needs the word for
+  `approvals`, also one that only records jobs or their events: a landing that used check machines pushes such a
+  change to `dev` in steps 2 and 7 of the parts' order, and a batch to `master` that changes the file asks for the
+  word too (one already given for the same commit and files counts). Whoever gives it first reads the queue's
+  changed lines: for a landing they should hold that check's jobs (`gate-part`, script only, no model) and their
+  events, and no job that starts players or a model;
 - a record must be of the table's command with exit code 0, hold the passing line, and say the tree was clean; a
   check that plays the ROM counts only when it names the ROM the build's record names;
 - a check with `parts` counts with its whole record or, when the commit has none, with a full set of part
