@@ -7,26 +7,29 @@ differs. **ANS-** = `agents/work/ideas-1/answers/`, five papers written the same
 
 ## 1. Today's campaign in numbers
 
-| Stage (Leader's top level) | Steps | Places needed (dungeon maps) | Named fights, top level | Trainers must / all | r4 hours | r4 party top / average |
-|---|---|---|---|---|---|---|
-| Badge 1 (11) | 7 | Routes 101-104, Woods (1) | rival 5 | 2 / 26 | 0.6 | 14 / 13 |
-| 2 (16) | 5 | Rusturf Tunnel (1), Dewford | rival 15, optional | 1 / 23 | 0.5 | 19 / 17 |
-| 3 (25) | 7 | Granite Cave (4), Slateport, Route 110 | rival 20, Wally 21 | 4 / 51 | 0.8 | 26 / 25 |
-| 4 (33) | 5 | Fiery Path (1), Meteor Falls (5), Mt. Chimney, Jagged Pass (2) | Tabitha 26, Maxie 28 | 5 / 72 | 1.1 | 32 / 30.5 |
-| 5 (34) | 1 | Petalburg | none | 0 / 7 | 0.4 | 35 / 33 |
-| 6 (42) | 5 | Routes 118-120, Weather Institute, Fortree | Shelly 31, rival 32 | 7 / 88 | 1.3 | 42 / 39 |
-| 7 (50) | 6 | Mt. Pyre (8), Magma (8) and Aqua Hideout (3), Lilycove, Mossdeep | Tabitha 38, Matt 39, Maxie 40; rival 42, optional | 7 / 96 | 1.8 | 51 / 47 |
-| 8 (59) | 14 | Space Center, Seafloor (10), Cave of Origin (3), Sky Pillar (8) | Shelly 44, Archie 50, Maxie 52 | 16 / 88 | 1.6 | 58 / 54 |
-| League (67) | 3 | 3 of 6 legendary spots, 4 of 8 rematches, Victory Road (3) | Maxie 53, Archie 55, Wally 64, rival 66 | 12 / 40 | 2.9 with League | 71 / 67 |
+| Stage (Leader's top level) | Steps | Places needed (dungeon maps) | Named fights, top level | Trainers: story needs / all | Cannot be walked past | r4 hours | r4 party top / average |
+|---|---|---|---|---|---|---|---|
+| Badge 1 (11) | 7 | Routes 101-104, Woods (1) | rival 5 | 2 / 26 | 7 | 0.6 | 14 / 13 |
+| 2 (16) | 5 | Rusturf Tunnel (1), Dewford | rival 15, optional | 1 / 23 | 5 (3) | 0.5 | 19 / 17 |
+| 3 (25) | 7 | Granite Cave (4), Slateport, Route 110 | rival 20, Wally 21 | 4 / 51 | 11 (9) | 0.8 | 26 / 25 |
+| 4 (33) | 5 | Fiery Path (1), Meteor Falls (5), Mt. Chimney, Jagged Pass (2) | Tabitha 26, Maxie 28 | 5 / 72 | 18 (17) | 1.1 | 32 / 30.5 |
+| 5 (34) | 1 | Petalburg | none | 0 / 7 | 3 | 0.4 | 35 / 33 |
+| 6 (42) | 5 | Routes 118-120, Weather Institute, Fortree | Shelly 31, rival 32 | 7 / 88 | 12 (10) | 1.3 | 42 / 39 |
+| 7 (50) | 6 | Mt. Pyre (8), Magma (8) and Aqua Hideout (3), Lilycove, Mossdeep | Tabitha 38, Matt 39, Maxie 40; rival 42, optional | 7 / 96 | 29 (25) | 1.8 | 51 / 47 |
+| 8 (59) | 14 | Space Center, Seafloor (10), Cave of Origin (3), Sky Pillar (8) | Shelly 44, Archie 50, Maxie 52 | 16 / 88 | 13 | 1.6 | 58 / 54 |
+| League (67) | 3 | 3 of 6 legendary spots, 4 of 8 rematches, Victory Road (3) | Maxie 53, Archie 55, Wally 64, rival 66 | 12 / 40 | 18 | 2.9 with League | 71 / 67 |
 
-- Sources: steps counted in `app/src/monotype/data/quests.h` (53 before the credits, 11 after); trainers LC and LC `--share 0`, without Leaders; levels
+- Sources: steps counted in `app/src/monotype/data/quests.h` (53 before the credits, 11 after); trainers LC and LC `--share 0`, without Leaders; "cannot be walked past" ANS-forced, a model of the maps, not
+  played: with the bodies of beaten trainers in the way, in brackets where they are not; with every turning trainer slipped past 4, 2, 9, 5, 3, 9, 21, 8, 16; levels
   `app/src/data/trainers.party` and `app/src/monotype/data/rivals.h`, before shifts by type; the rest A-shape, A-dung.
 - Sum: 491 trainers, 953 Pokémon (LC); A-shape says about 890 Pokémon. r4 games beat a median of 369 trainers.
 - League tops: 67, 68, 71, 70, Wallace 72. The team is healed after each room.
 - **Thin**: Badge 4 to 5, one step and seven Gym trainers at Lv30. The desert opens there, optional; low review scores there prove no cause (CHK).
 - **Crowded**: Badge 7 to 8, 14 of 53 steps and the whole climax.
 - **Weak foes**: route trainers fall ever further behind; villains lost 94 to 99% of first fights in r4 (A-shape).
-- About 12 of 295 route trainers surely block the way: one unrepeated scratch count (CHK).
+- **What blocks the way** (ANS-forced): 116 (105) of about 490 fights with 260 (242) Pokémon, 77 (70) if every turning or walking trainer is slipped past; of 273 trainers with sight
+  on the outdoor routes 27 to 36. The longest run of fights with no other scene is 22 (19), from Stern's museum to the meteorite; the longest walk with no event about 430 steps.
+  The story-required column leaves out who blocks by sight and Petalburg Gym's three.
 - **The last climb** is 13 levels, Juan 59 to Wallace 72. Most of its foes stand under Juan: grunts 48 to 54, legends 50 to 55, Victory Road 54 to 57; rematches
   reach 62. r4 medians from Juan to Sidney: 118 game minutes, 31 trainers, 14.5 wild battles (122 games). The League's demand is a default the
   orchestrator chose (`docs/DESIGN.md`, "Defaults").
@@ -37,7 +40,7 @@ differs. **ANS-** = `agents/work/ideas-1/answers/`, five papers written the same
 ## 2. What 90, 95 and 100 ask for
 
 LC is a model: no wild battles, everyone in the party from the start. Six reach 71 at Sidney with every trainer beaten, 68 with 75% of the optional
-ones (`--share 0.75`), 56 with none (`--share 0`).
+ones (`--share 0.75`), 56 with none (`--share 0`); a team that fights only what cannot be walked past reaches 57 there and 43 at Juan (ANS-forced).
 
 **Extra trainers between Juan and the League**, three Pokémon each at the member's own level and all of today's trainers beaten, except where a row says otherwise. These are the tool's figures, in trainers. The audits count single foes and come out 10 to 20% higher for a team of six (to 90: 254 to 260 against the tool's 216; to 100: 388 to 400 against 351), so read them as rough:
 

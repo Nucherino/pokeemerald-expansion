@@ -14,7 +14,8 @@ wrong, 4 could not be settled. The writers' papers were corrected afterwards; th
 - **`docs/DESIGN.md` is right about the legendary "at Lv50 before Juan".** The paper on doubtful faults had called the line misleading.
 - **The fault behind BUG-021 is real**: 3 of 7 recorded fights with Golisopod ended without a win or a catch, and the script counts any such end as a legendary that is gone. Raging Bolt's Dragon Tail can
   do the same against a target at Lv54 or lower.
-- **The forced fights were counted too low at first**, because the model walked through the bodies of trainers. The paper was counted again; its own section says how.
+- **The forced fights were counted too low at first** (105, at the lowest 70), because the model walked through the bodies of trainers. Counted again with the bodies in the way they are 116, at the lowest 77; the
+  truth lies between, as a trainer who has seen the player has left his square. The paper gives both numbers.
 
 ## Statement by statement: what was wrong or only partly right
 
@@ -26,13 +27,13 @@ wrong, 4 could not be settled. The writers' papers were corrected afterwards; th
 | places-ready | only Lilycove and Sootopolis change tiles | by their story; Fortree's bridges change tiles in play too (`app/src/field_tasks.c`, lines 473 to 496) |
 | [story-lines](story-lines.md) | "at the least" 98 boxes for A | an estimate: its scenes and lines are picked by judgement; three boxes on Rayquaza in Pacifidlog are not in the count |
 | [doubtful-faults](doubtful-faults.md) | `docs/DESIGN.md` misleads on the legendary at Lv50 | **wrong**: after the calm in Sootopolis the summit shows the legendary with no Badge test, before Juan's door opens (`app/data/maps/SkyPillar_Top/scripts.inc`, lines 19 to 35) |
-| [forced-fights](forced-fights.md) | the list of fights that cannot be avoided; 70 as the lowest possible number | **wrong twice**: five trainers were missing (Devan and Clark on Route 116, Kaleb and Alyssa on Route 110, Tammy on Route 121); counted again with bodies in the way |
+| [forced-fights](forced-fights.md) | the list of fights that cannot be avoided; 70 as the lowest possible number | **wrong twice**: trainers were missing (Devan and Clark on Route 116, Kaleb and Alyssa on Route 110); counted again with bodies in the way, eleven names came to it. Tammy on Route 121 blocks only while a walking neighbour stands in the way: named in the paper, not counted |
 | forced-fights | the 56 stops are the quest log's steps | a list by hand in the order of the quest log's flags |
 
 ## Not settled
 
 - The cells of the table "families by stretch" in levels-by-type (only its sums were compared).
 - Whether 34 or 35 variables are unused: one more search over every value decides it.
-- The longest walk without an event (431 steps): 255 of them were measured a second time.
+- The longest walk without an event (433 steps, 431 in the first count): 255 of them were measured a second time.
 - Of doubtful-faults the parts 4 to 7 (totals, the extra shiny roll, experience, the level cap, the rule texts) were not looked at by the checker.
 - Nothing was played, and no picture of a screen was taken.

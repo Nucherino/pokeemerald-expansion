@@ -1,13 +1,15 @@
 # The walk model behind `forced-fights.md`, kept as text
 
 *Written by the writer of [`forced-fights.md`](forced-fights.md) on Dec 31, 2026. A record, not a tool: no check runs it, no test holds
-it, nothing reads it. It ran twice against the game of that day, the second time from the text below: 67 seconds, the same result.*
+it, nothing reads it. It ran against the game of that day, once with the bodies of standing trainers in the way (`run.py solid`) and once
+without (`run.py passable`), about 20 seconds each.*
 
 It walks the campaign from the first town to the League hall in 55 legs, over the squares a player can walk on, with doors, edges, dives,
 ledges, currents and the sight of every trainer, and says for each leg how long it is and which trainers cannot be passed. No tool of
 the repository does that: `agents/orchestrator/map_check.py` looks at one map at a time. Whoever plans a chapter can use it to see whether a
 changed map still joins the way and how many fights it forces: copy the three blocks into files of these names in a scratch folder, put
-the new stops into `legs.py`, and run `python3 run.py` there. It reads the repository and writes `result.json` beside itself.
+the new stops into `legs.py`, and run `python3 -B run.py solid` and `python3 -B run.py passable` there. It reads the repository and writes
+`result-solid.json` and `result-passable.json` beside itself. The truth lies between the two.
 
 What it cannot see: the player's timing, boulders and turning gates, and people whom a script moves (part "How it was counted" of the
 paper). A leg it calls open may still be shut by a story flag.
@@ -463,21 +465,41 @@ leg(8, "League hall", "walk", "EverGrandeCity EverGrandeCity_PokemonLeague_1F", 
 ## `run.py`: the search over every leg
 
 ```python
-"""Walk the legs: shortest steps, and the trainers no way goes round. python3 -B run.py  (writes result.json beside itself)."""
+"""Walk the legs and count the trainers no way goes round: python3 -B run.py solid|passable
+
+solid:    a standing trainer's square is a wall, beaten or not (the trainer is at home when the player comes back to a map).
+          Where that leaves no way at all, the trainer in the way is reopened and counts as fought.
+passable: a standing trainer's square is walked through by fighting it (a trainer who sees the player walks up and leaves it).
+Walking trainers block nothing in either. "strict": turners and walkers see every way they turn or walk; "sure": only a
+trainer that stands and faces one way sees (every turner is slipped past). Writes result-<setting>.json beside itself."""
+import collections
+import itertools
 import json
 import re
+import sys
 from pathlib import Path
 
-from world import W, M, Graph, map_objects, STEPS, FORCED, script_trainers
+from world import W, M, Graph, map_objects, STEPS
 from legs import L
+import level_curve as lc
 
 HERE = Path(__file__).parent
 FLY_FROM = {"LittlerootTown": (5, 9), "OldaleTown": (6, 17), "PetalburgCity": (20, 17), "RustboroCity": (16, 39),
             "DewfordTown": (2, 11), "SlateportCity": (19, 20), "MauvilleCity": (22, 6), "LavaridgeTown": (9, 7),
             "FallarborTown": (14, 8), "FortreeCity": (5, 7), "LilycoveCity": (24, 15), "MossdeepCity": (28, 17),
             "SootopolisCity": (43, 32)}
-# Manual squares: what the story closes (map, x, y) and what a script opens.
+# Teams that leave after their scene: the flag, and the leg after which they are gone.
+GONE_AFTER = {"FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA": "Maxie on Mt. Chimney", "FLAG_HIDE_ROUTE_119_TEAM_AQUA": "Shelly",
+              "FLAG_HIDE_MT_PYRE_SUMMIT_TEAM_AQUA": "Mt. Pyre summit", "FLAG_HIDE_MAGMA_HIDEOUT_GRUNTS": "Maxie, Magma",
+              "FLAG_HIDE_AQUA_HIDEOUT_GRUNTS": "Matt", "FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_1F_TEAM_MAGMA": "Space Center"}
+LEG_AT = {flag: next(i for i, l in enumerate(L) if l["name"].startswith(name)) for flag, name in GONE_AFTER.items()}
+# Petalburg Gym: talk trainers behind locked doors, one of each layer of rooms (one taken for each).
+PETALBURG = ["RANDALL", "ALEXIA", "JODY"]
+# Route 131 has the Sky Pillar layout when the player climbs it (Route131_EventScript_SetLayout).
+W.layouts["LAYOUT_ROUTE131"] = W.layouts["LAYOUT_ROUTE131_SKY_PILLAR"]
+W.grids.pop("Route131", None)
 SHUT_DESERT = [("Route111", t["x"], t["y"]) for t in M("Route111").triggers if "ViciousSandstorm" in str(t.get("script"))]
+STANDS = lambda t: t.kind not in ("walks", "walks-loop")  # noqa: E731
 
 
 class Slopes(Graph):
@@ -489,52 +511,31 @@ class Slopes(Graph):
 
 
 def moves(badges):
-    m = set()
-    if badges >= 1:
-        m.add("Cut")
-    if badges >= 3:
-        m.add("Rock Smash")
-    if badges >= 4:
-        m.add("Strength")
-    if badges >= 5:
-        m.add("Surf")
-    if badges >= 7:
-        m.add("Dive")
-    if badges >= 8:
-        m.add("Waterfall")
-    return m
+    needs = {"Cut": 1, "Rock Smash": 3, "Strength": 4, "Surf": 5, "Dive": 7, "Waterfall": 8}
+    return {m for m, n in needs.items() if badges >= n}
 
 
 def script_opens(name):
-    """Squares a map's own script redraws as passable (gates, doors, barriers)."""
-    s = M(name).scripts
-    return [(name, int(x), int(y)) for x, y, solid in re.findall(r"^\s*setmetatile (\d+), (\d+), \w+, (TRUE|FALSE|\d)", s, re.M)
-            if solid in ("FALSE", "0")]
+    found = re.findall(r"^\s*setmetatile (\d+), (\d+), \w+, (TRUE|FALSE|\d)", M(name).scripts, re.M)
+    return [(name, int(x), int(y)) for x, y, solid in found if solid in ("FALSE", "0")]
 
 
-def graph(leg, open_gates=False):
+def graph(leg):
     links = []
     if "Underwater_SeafloorCavern" in leg["maps"]:
         links.append((("Underwater_SeafloorCavern", 6, 5), ("SeafloorCavern_Entrance", 10, 17)))
     if "Underwater_SootopolisCity" in leg["maps"]:
-        for x in range(M("Underwater_SootopolisCity").width):
-            for y in range(M("Underwater_SootopolisCity").height):
-                if not M("Underwater_SootopolisCity").cells[x, y][0]:
-                    links.append((("Underwater_SootopolisCity", x, y), ("SootopolisCity", 29, 53)))
+        under = M("Underwater_SootopolisCity")
+        links += [(("Underwater_SootopolisCity", x, y), ("SootopolisCity", 29, 53)) for (x, y), c in under.cells.items() if not c[0]]
     for up, down in (("SkyPillar_4F", "SkyPillar_3F"), ("SkyPillar_2F", "SkyPillar_1F")):
-        if up in leg["maps"]:  # a cracked floor or a hole drops the player one floor (the Mach Bike puzzle)
+        if up in leg["maps"]:  # a cracked floor or a hole drops the player one floor
             links += [((up, x, y), (down, x, y)) for (x, y), c in M(up).cells.items()
                       if c[2].startswith("MB_CRACKED_FLOOR") and (x, y) in M(down).cells and not M(down).cells[x, y][0]]
-    open_cells = []
-    for name in leg["maps"]:
-        if True:
-            if name.startswith(("SootopolisCity_Gym", "PetalburgCity_Gym", "MauvilleCity_Gym")) or open_gates:
-                open_cells += script_opens(name)
+    opened = [c for n in leg["maps"] if n.startswith(("SootopolisCity_Gym", "PetalburgCity_Gym", "MauvilleCity_Gym")) for c in script_opens(n)]
     have = moves(leg["badges"])
     if leg["name"] in ("Surf from Wally's father", "Norman"):
         have.discard("Surf")
-    shut = SHUT_DESERT if leg["badges"] < 4 else []
-    return Slopes(leg["maps"], have, shut=shut, links=links, open_cells=open_cells)
+    return Slopes(leg["maps"], have, shut=SHUT_DESERT if leg["badges"] < 4 else [], links=links, open_cells=opened)
 
 
 def goals_of(leg, g):
@@ -552,112 +553,263 @@ def goals_of(leg, g):
     return out
 
 
-BADGES = [0]
-# Route 131 has the Sky Pillar layout when the player climbs it (Route131_EventScript_SetLayout).
-W.layouts["LAYOUT_ROUTE131"] = W.layouts["LAYOUT_ROUTE131_SKY_PILLAR"]
-W.grids.pop("Route131", None)
+def present(leg, i, name):
+    """The map's sight trainers that are there on leg i."""
+    if name.startswith("PetalburgCity_Gym"):
+        return []
+    return [t for t in map_objects(name)[0]
+            if not (t.id.startswith("GRUNT_SPOT_") or leg["badges"] <= 3 and t.flag == "FLAG_HIDE_MT_CHIMNEY_TRAINERS"
+                    or t.flag in LEG_AT and i > LEG_AT[t.flag])]
 
 
-def sights(maps, strict, gone):
-    """{(map, square): ids}, and each id's facts, for the trainers not yet fought."""
-    seeing, facts = {}, {}
-    for name in maps:
-        trainers, others = map_objects(name)
-        occupied = {(t.obj["x"], t.obj["y"]) for t in trainers if t.kind not in ("walks", "walks-loop")}
+def sights(leg, i, strict, gone, walls):
+    """{(map, square): ids} of the trainers not yet fought. `walls`: the bodies that are closed."""
+    seeing = {}
+    for name in leg["maps"]:
+        trainers = present(leg, i, name)
+        occupied = {t.home for t in trainers if STANDS(t)}
         for t in trainers:
-            if t.id in gone or name.startswith("PetalburgCity_Gym") or t.id.startswith("GRUNT_SPOT_") or BADGES[0] <= 3 and t.flag == "FLAG_HIDE_MT_CHIMNEY_TRAINERS":
+            if t.id in gone:
                 continue
             cells = t.seen(occupied, strict)
-            if t.kind not in ("walks", "walks-loop"):
-                cells = cells | {t.home}  # a body in the way is passed by fighting it
+            if STANDS(t) and (name, t.home) not in walls:
+                cells = cells | {t.home}
             for at in cells:
                 seeing.setdefault((name, at), set()).add(t.id)
-            facts.setdefault(t.id, []).append((name, t.kind, t.sight))
-    return seeing, facts
+    return seeing
 
 
-def starts_of(g, leg, pos, fly, visited=()):
-    where = leg["start"]
-    node = g.node(where[0], (where[1], where[2])) if where else pos
-    out = [node]
-    if fly and leg["fly"] and leg["badges"] >= 3:
-        out += [g.node(n, at) for n, at in FLY_FROM.items() if n in g.maps and n in visited]
+def mauville(strict, solid):
+    """The Mauville Gym with its barriers: a switch other than the last one stepped on swaps them. Returns (forced, picked)."""
+    m = M("MauvilleCity_Gym")
+    alt = {(int(x), int(y)): c == "TRUE" for x, y, c in re.findall(
+        r"setmetatile (\d+), (\d+), \w+, (TRUE|FALSE)", m.scripts.split("SetAltBarriers::")[1].split("end")[0])}
+    switch = {(t["x"], t["y"]): i for i, t in enumerate(m.triggers)}
+    g = graph(next(l for l in L if l["name"] == "Wattson"))
+    trainers = map_objects("MauvilleCity_Gym")[0]
+    homes = {t.home for t in trainers}
+    seeing = {}
+    for t in trainers:
+        for at in t.seen(homes, strict) | (set() if solid else {t.home}):
+            seeing.setdefault(at, set()).add(t.id)
+    closed = g.solid["MauvilleCity_Gym"] | (homes if solid else set())
+
+    def way(allowed):
+        start = ((4, 19), False, None)
+        seen, todo = {start}, [start]
+        while todo:
+            at, state, last = todo.pop()
+            if abs(at[0] - 5) + abs(at[1] - 2) == 1:
+                return True
+            for dx, dy in STEPS.values():
+                to = (at[0] + dx, at[1] + dy)
+                if to not in m.cells or to in closed or seeing.get(to, set()) - allowed:
+                    continue
+                if alt[to] if state and to in alt else m.cells[to][0]:
+                    continue
+                new = (to, not state, switch[to]) if to in switch and switch[to] != last else (to, state, last)
+                if new not in seen:
+                    seen.add(new)
+                    todo.append(new)
+        return False
+
+    ids = [t.id for t in trainers]
+    forced = [i for i in ids if not way(set(ids) - {i})]
+    for k in range(len(ids) + 1):
+        for some in itertools.combinations(sorted(set(ids) - set(forced), reverse=True), k):  # BEN first: the shorter walk
+            if way(set(forced) | set(some)):
+                return forced, list(some)
+    raise SystemExit("no way through the Mauville Gym")
+
+
+def walk(strict, solid):
+    gone, pos, rows, visited, reopened = set(), None, [], set(), []
+    for i, leg in enumerate(L):
+        g = graph(leg)
+        walls = {}
+        if solid:
+            walls = {(n, t.home): t.id for n in leg["maps"] for t in present(leg, i, n) if STANDS(t)}
+            for n, at in walls:
+                g.solid[n].add(at)
+
+        def starts(fly):
+            where = leg["start"]
+            out = [g.node(where[0], (where[1], where[2])) if where else pos]
+            if fly and leg["fly"] and leg["badges"] >= 3:
+                out += [g.node(n, at) for n, at in FLY_FROM.items() if n in g.maps and n in visited]
+            return out
+
+        # no way at all with bodies closed: reopen the fewest that give one
+        if walls and g.search(starts(True), goals_of(leg, g)) is None:
+            for k in (1, 2, 3):
+                found = None
+                for some in itertools.combinations(sorted(walls), k):
+                    for n, at in some:
+                        g.solid[n].discard(at)
+                    if g.search(starts(True), goals_of(leg, g)) is not None:
+                        found = some
+                        break
+                    for n, at in some:
+                        g.solid[n].add(at)
+                if found:
+                    for key in found:
+                        reopened.append((leg["name"], walls.pop(key)))
+                    break
+        goals = goals_of(leg, g)
+        walk_starts, fly_starts = starts(False), starts(True)
+        foot, flown = g.search(walk_starts, goals), g.search(fly_starts, goals)
+        best = foot or flown
+        if best is None:
+            raise SystemExit(f"no way: {leg['name']}")
+        seeing = sights(leg, i, strict, gone, walls)
+        first = g.search(fly_starts, goals, seeing)
+        forced = [t for t in sorted(first[0]) if g.search(fly_starts, goals, seeing, frozenset([t])) is None]
+        free = {k: v - set(forced) for k, v in seeing.items()}
+        either = sorted(g.search(fly_starts, goals, free)[0])
+        if leg["name"] == "Wattson":
+            forced, either = mauville(strict, solid)
+        if leg["name"] == "Norman":
+            either = PETALBURG
+        want = set(forced) | set(either)
+        full = g.search(walk_starts, goals, seeing) or g.search(fly_starts, goals, seeing)
+        path, met, marks = full[2], set(), []
+        for step, (n, at, _) in enumerate(path):
+            for t in sorted((seeing.get((n, at), set()) & want) - met):
+                met.add(t)
+                marks.append((step, t, n))
+        cuts = [0] + [s for s, _, _ in marks] + [len(path) - 1]
+        rows.append(dict(badges=leg["badges"], name=leg["name"], kind=leg["kind"], map=leg["goal"][1], scripted=leg["scripted"],
+                         forced=forced, either=either, order=[(t, n) for _, t, n in marks],
+                         segments=[b - a for a, b in zip(cuts, cuts[1:])], steps=best[1],
+                         water=sum(M(n).cells[at][2] in W.surfable for n, at, _ in best[2][1:]),
+                         flown=flown[1] if flown else best[1]))
+        visited |= {p[0] for p in best[2]} | {leg["goal"][1]} | ({leg["start"][0]} if leg["start"] else set())
+        gone |= want
+        pos = full[2][-1]
+    return rows, reopened
+
+
+# ---------------------------------------------------------------- the counts
+STRETCH = ["to Roxanne", "to Brawly", "to Wattson", "to Flannery", "to Norman", "to Winona", "to Tate and Liza", "to Juan", "to Sidney"]
+PUZZLE = ("MossdeepCity_Gym", "FortreeCity_Gym", "SeafloorCavern", "MagmaHideout", "VictoryRoad")
+
+
+def count(solid):
+    game, table = lc.Game(lc.REPO), lc.growth_table(lc.REPO, "medium-fast")
+    original = lc.trainers_of
+    base = original(game)
+    info = {n: team for rows in base for n, team, _ in rows}
+    mapof = {}
+    for n in W.by_name:
+        trainers, others = map_objects(n)
+        for t in trainers:
+            mapof.setdefault(t.id, n)
+        for _, ids in others:
+            for i in ids:
+                mapof.setdefault(i, n)
+    out = {}
+    for mode, strict in (("strict", True), ("sure", False)):
+        rows, reopened = walk(strict, solid)
+        fought = [dict() for _ in range(9)]  # stretch -> id: why
+
+        def add(k, i, why):
+            if not any(i in f for f in fought):
+                fought[k][i] = why
+        for r in rows:
+            for i in r["scripted"]:
+                if i != "BOSS":
+                    add(r["badges"], i, "script")
+            for i in r["forced"]:
+                add(r["badges"], i, "sight")
+            for i in r["either"]:
+                add(r["badges"], i, "either")
+        for n in [n for n, _, _ in base[8] if n.endswith("_5")][:4]:  # the gate: four rematches and three spots
+            add(8, n, "gate")
+        for n in sorted(n for n, _, _ in base[8] if n.startswith("GRUNT_SPOT_"))[:6]:
+            add(8, n, "gate")
+        out[mode] = dict(rows=rows, reopened=reopened, fought=fought)
+
+    def levels(fought):
+        taken = {i for f in fought for i in f}
+        made = [[(i, info[i], 1.0) for i in fought[k]] + [(n, team, 0.0) for n, team, _ in rows if n not in taken]
+                for k, rows in enumerate(base)]
+        lc.trainers_of = lambda g: made
+        try:
+            return [o["level"] for o in lc.curve(game, table, share=0.0, size=6)[0]]
+        finally:
+            lc.trainers_of = original
+
+    def stats(ids):
+        return [len(ids), sum(len(info[i]) for i in ids), max([lv for i in ids for _, lv in info[i]] or [0])]
+
+    for mode, o in out.items():
+        fought = o["fought"]
+        taken = {i for f in fought for i in f}
+        rest = [[n for n, _, _ in rows if n not in taken] for rows in base]
+        unsettled = [[n for n in r if mapof.get(n, "").startswith(PUZZLE)] for r in rest]
+        both = [dict(f) for f in fought]
+        for k in range(9):
+            both[k].update(dict.fromkeys(unsettled[k], "not settled"))
+        o["forced"] = [stats(list(f)) for f in fought]
+        o["avoidable"] = [stats([n for n in r if n not in u]) for r, u in zip(rest, unsettled)]
+        o["unsettled"] = [stats(u) for u in unsettled]
+        o["total"] = stats([i for f in fought for i in f])
+        o["total_avoidable"] = stats([n for r, u in zip(rest, unsettled) for n in r if n not in u])
+        o["total_unsettled"] = stats([n for u in unsettled for n in u])
+        o["levels"] = levels(fought)
+        o["levels_with_unsettled"] = levels(both)
+        route = lambda why: sorted(i for f in fought for i, w in f.items() if w == why and re.fullmatch(r"Route\d+", mapof.get(i, "")))  # noqa: E731
+        o["route_forced"], o["route_either"] = route("sight"), route("either")
+        events = []
+        for r in o["rows"]:
+            if r["name"] == "Norman":
+                events += [("fight", t) for t in PETALBURG]
+            events += [("fight", t) for t, _ in r["order"] if t != r["name"]]
+            if r["name"] not in ("Reach Mossdeep", "League hall"):
+                events.append((r["kind"], r["name"]))
+        for key, fights in (("fight_runs", True), ("quiet_runs", False)):
+            found, run = [], []
+            for e in events + [(None, "")]:
+                if e[0] is not None and (e[0] == "fight") == fights:
+                    run.append(e[1])
+                else:
+                    if len(run) >= 3:
+                        found.append((len(run), run))
+                    run = []
+            o[key] = sorted(found, key=lambda f: -f[0])
+        walks, carry, last = [], 0, "start"
+        for r in o["rows"]:
+            names = [t for t, _ in r["order"]] + [r["name"]]
+            for j, s in enumerate(r["segments"]):
+                carry += s
+                if j == len(r["segments"]) - 1 and r["name"] in ("Reach Mossdeep", "League hall"):
+                    break
+                name = names[j] if j < len(names) else r["name"]
+                walks.append((carry, last, name))
+                carry, last = 0, name
+        o["walks"] = sorted(walks, key=lambda w: -w[0])[:6]
+        o["route_ids"] = len({t.id for n in W.by_name if re.fullmatch(r"Route\d+", n) for t in map_objects(n)[0] if t.sight and not t.id.startswith("?")})
+        o["mapof"] = {i: mapof.get(i) for f in fought for i in f}
     return out
 
 
-def water_steps(path):
-    return sum(M(n).cells[at][2] in W.surfable for n, at, _ in path[1:])
-
-
-def run(strict):
-    gone, pos, rows, visited = set(), None, [], set()
-    for leg in L:
-        g = graph(leg)
-        goals = goals_of(leg, g)
-        walk_starts = starts_of(g, leg, pos, False)
-        fly_starts = starts_of(g, leg, pos, True, visited)
-        BADGES[0] = leg["badges"]
-        row = dict(badges=leg["badges"], name=leg["name"], kind=leg["kind"], scripted=leg["scripted"], flag=leg["flag"], map=leg["goal"][1])
-        foot = g.search(walk_starts, goals)
-        flown = g.search(fly_starts, goals)
-        if foot is None and flown is None:
-            row["fail"] = True
-            rows.append(row)
-            print("FAIL", leg["badges"], leg["name"], walk_starts, goals)
-            pos = g.node(leg["goal"][1], sorted(a for n, a in goals)[0])
-            continue
-        best = foot or flown
-        row["steps"], row["water"] = best[1], water_steps(best[2])
-        row["flown"] = None if flown is None else flown[1]
-        row["flies"] = bool(flown and flown[2][0] not in walk_starts)
-        # trainers
-        seeing, facts = sights(leg["maps"], strict, gone)
-        forced = []
-        for tid in sorted(facts):
-            if not any(tid in v for v in seeing.values()):
-                continue
-            if g.search(fly_starts, goals, seeing, frozenset([tid])) is None:
-                forced.append(tid)
-        free = {k: v - set(forced) for k, v in seeing.items()}
-        fight = g.search(fly_starts, goals, free)
-        either = sorted(fight[0])
-        groups = {}
-        for tid in either:  # who else could stand in for this one
-            groups[tid] = []
-            others = frozenset([tid])
-            alt = g.search(fly_starts, goals, free, others)
-            groups[tid] = sorted(alt[0]) if alt else None
-        row["forced"], row["either"], row["alts"] = forced, either, groups
-        # the order the forced and picked fights come in along the way, and the walks between events
-        full = g.search(walk_starts, goals, seeing) or g.search(fly_starts, goals, seeing)
-        visited |= {p[0] for p in best[2]} | {leg["goal"][1]} | ({leg["start"][0]} if leg["start"] else set())
-        path, met, marks = full[2], set(), []
-        want = set(forced) | set(either)
-        for i, (n, at, _) in enumerate(path):
-            new = (seeing.get((n, at), set()) & want) - met
-            for tid in sorted(new):
-                met.add(tid)
-                marks.append((i, tid, n))
-        row["order"] = [(t, n) for _, t, n in marks]
-        cuts = [0] + [i for i, _, _ in marks] + [len(path) - 1]
-        base_len = len(path) - 1
-        row["segments"] = [(b - a) for a, b in zip(cuts, cuts[1:])]
-        row["segmaps"] = [sorted({p[0] for p in path[a:b + 1]}, key=[p[0] for p in path].index) for a, b in zip(cuts, cuts[1:])]
-        row["fightpath_steps"] = base_len
-        gone |= want
-        pos = full[2][-1]
-        rows.append(row)
-    return rows, gone
+def main():
+    if sys.argv[1:] not in (["solid"], ["passable"]):
+        raise SystemExit(__doc__)
+    out = count(sys.argv[1] == "solid")
+    (HERE / f"result-{sys.argv[1]}.json").write_text(json.dumps(out))
+    for mode, o in out.items():
+        print(f"===== {sys.argv[1]} {mode}: forced {o['total']} avoidable {o['total_avoidable']} not settled {o['total_unsettled']}")
+        print("levels", o["levels"], "with not settled", o["levels_with_unsettled"])
+        print("forced by stretch", o["forced"])
+        print("route", len(o["route_forced"]), "one of a group", len(o["route_either"]), "of", o["route_ids"])
+        print("reopened bodies", o["reopened"])
+        print("fight runs", [(n, r[0], r[-1]) for n, r in o["fight_runs"]])
+        print("quiet runs", [(n, r[0], r[-1]) for n, r in o["quiet_runs"]])
+        print("walks", o["walks"])
+        print("steps", sum(r["steps"] for r in o["rows"]), "water", sum(r["water"] for r in o["rows"]), "fly", sum(r["flown"] for r in o["rows"]))
 
 
 if __name__ == "__main__":
-    out = {}
-    for label, strict in (("strict", True), ("sure", False)):
-        print("=====", label)
-        rows, gone = run(strict)
-        out[label] = rows
-        for r in rows:
-            if "fail" not in r:
-                print(f"{r['badges']} {r['name'][:38]:38} walk {r['steps']:5} water {r['water']:4} fly {r['flown']} forced {r['forced']} either {r['alts']}")
-    (HERE / "result.json").write_text(json.dumps(out))
+    main()
 ```
