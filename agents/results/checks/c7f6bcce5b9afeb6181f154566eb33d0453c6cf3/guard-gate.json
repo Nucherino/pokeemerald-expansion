@@ -1,0 +1,11 @@
+{
+ "guard": "gate",
+ "commit": "c7f6bcce5b9afeb6181f154566eb33d0453c6cf3",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-128 at ecde1e19: Newly passes: a job beside a holder's marked emulators started since its run, within its number. Newly refused: build with unit-tests in one checkout; at once, a job its own parent blocks. Older marked orphans count, as before the ticket. busy, status wording, exit codes unchanged. The orchestrator: by script (git log), every change to these files from af702c0f to the checked commit c7f6bcce belongs to one of the tickets named here.",
+ "paths": [
+  "agents/orchestrator/locks.py"
+ ],
+ "recorded": "2026-12-31T14:59:43Z"
+}

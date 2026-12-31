@@ -1,0 +1,16 @@
+{
+ "guard": "approvals",
+ "commit": "c7f6bcce5b9afeb6181f154566eb33d0453c6cf3",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-130 at e75c2995: Nothing refused before passes now. Newly refused: J above a players kind's count; a queue command whose JOB= is not its entry's id. Players kinds count four, so more emulator jobs are held beside them. TLS-128 at ecde1e19: Spending approval, covered kinds, priorities and numbers untouched. No paid job may start that could not before. Newly refused: only build beside unit-tests in one checkout. TLS-240 at 595229ab: Newly passes: saving a restored game after a mistaken fresh start. Nothing newly refused. restore now deletes that game's local facts; the token total stays, so no session bound loosens. playthrough.py changes only the report. TLS-281 at 2ef09786: What starts a paid session is unchanged; save now passes over a saved state lacking 'started' (all 126 stored) when the run's books continue its books, or it has none, no Badge, no trainer. Newly refused: overwriting a saved game whose status.json is missing or empty. TLS-282 at 9be4b7dd: Only the choice of the 'last review' told to the interviewer changed: team answers are skipped. When a question is asked, the claude command, model and tools are unchanged, so no new paid session can start. TLS-226 at ce91904f: Newly refused: a game whose run folder is locked or has an emulator, or whose unreadable state has no total anywhere. The counted total is the largest of status.json, 'used' and saved: never lower than before. I found no start that was refused before and now happens. And the reviewer (seat code-reviewer, not the builder) for what QA reads after the trial: TLS-286 at b7568a2f: Players, refused before, may now start only for job trial-dec31: three games, until Dec 31, with the known five-hour mark 0.85. Nothing is newly refused. the queue's five parts of the story check at 4a5460de: Over the three files at 4a5460de, what may now start and was refused before is the one players job trial-dec31 (with its round entry, until Dec 31) and five script-only parts of the story check of b7568a2f on up to five check machines; nothing is newly refused. The orchestrator: by script (git log), every change to these files from af702c0f to the checked commit c7f6bcce belongs to one of the tickets named here.",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/orchestrator/job_auth.py",
+  "agents/orchestrator/scheduler.py",
+  "agents/players/backup.py",
+  "agents/players/interview.py",
+  "agents/players/playthrough.py"
+ ],
+ "recorded": "2026-12-31T14:59:44Z"
+}

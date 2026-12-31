@@ -1,0 +1,20 @@
+{
+ "guard": "test-folders",
+ "commit": "c7f6bcce5b9afeb6181f154566eb33d0453c6cf3",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-282 at 9be4b7dd: New file with three tests; nothing removed. Newly refused: a team answer read as the player's review by either script, or the three team lists differing. TLS-211 at cccb93b1: Only one test added; none changed or removed. Nothing refused before may now pass. Newly refused: a gate_parts.py that does not name a 100755 part or job record, copies that part record, or changes these exit codes. TLS-285 at 98b7dc2f: New file, 19 tests. New refusals in orchestrator-tests: a boss over 5 levels from round 4, five species' yields (198, 263, 267, 112, 60) changed, the Mossdeep pair not required, a level curve that falls. Nothing refused before now passes. TLS-287 at e75c2995: Three tests now write a count of three into their own temporary settings, and fail loudly if that line is not found exactly once. Same assertions; nothing that was refused before passes, nothing new is refused. The real settings are checked elsewhere. TLS-128 at ecde1e19: Additions only, including one test for the orphan of an earlier try; no older test removed or weakened. A test file changes no job's permission: nothing newly passes or is refused by it. TLS-284 at 0886b391: New file, 22 tests; no older test changed. Orchestrator-tests can now be refused if map_check stops naming a fault kind or names a clean made-up map. Nothing refused before now passes. TLS-283 at 89ea21a2: New file, 11 tests; no older test changed. Orchestrator-tests can now fail if copies differ, refusals stop, app/ becomes writable, or the map facts it reads change (metatile 1 walkable, 3 a wall, a border differing). Nothing refused before now passes. TLS-267 at 6633666d: New file only: eight tests of the map table and picture on a made-up game, one comparing the rows with the real map_groups.json. It takes nothing away. Newly refused: a change that breaks these, including real map data the table cannot read. TLS-268 at 5bffbd48: New file only: nineteen tests of the round's list check, including that research.md names the script's columns. It takes nothing away. Newly refused: a change to the script or those columns that breaks these tests. TLS-130 at e75c2995: Three tests added. One allowed command changed from JOB=r6-fire to the entry's own id, which the new rule requires; no assertion removed or weakened. The new tests fail on the old code. TLS-263 at dd56e067: Three test methods added, none removed or weakened. Newly refused: a named report sorted by its words, a wrong named count, or notes.py's team list differing from the digest's. And the reviewer (seat code-reviewer, not the builder) for what QA reads after the trial: TLS-286 at b7568a2f: Where no paid round passed before, exactly the entry trial-dec31 passes now; no entry or any other round is newly refused. The day used as 'now' moved to Dec 31 without losing a case. The orchestrator: by script (git log), every change to these files from af702c0f to the checked commit c7f6bcce belongs to one of the tickets named here.",
+ "paths": [
+  "agents/orchestrator/tests/test_bug_lines.py",
+  "agents/orchestrator/tests/test_gate_parts.py",
+  "agents/orchestrator/tests/test_level_curve.py",
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_map_check.py",
+  "agents/orchestrator/tests/test_map_sketch.py",
+  "agents/orchestrator/tests/test_map_table.py",
+  "agents/orchestrator/tests/test_research_check.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_team_digest.py"
+ ],
+ "recorded": "2026-12-31T14:59:45Z"
+}
