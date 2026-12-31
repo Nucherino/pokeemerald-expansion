@@ -13,11 +13,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-268](open/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 
-## Implementing (7)
+## Implementing (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [DOC-054](open/DOC-054-one-page-says-where-each-thing-of-the-ga.md) | docs | documentation | One page says where each thing of the game is, how it is changed and what limits it | high | 1 | normal |  | doc-keeper | code-reviewer |
 | [TLS-283](open/TLS-283-a-map-can-be-sketched-from-a-text-plan-w.md) | tools | engineering | A map can be sketched from a text plan with the game's own tiles | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-284](open/TLS-284-a-map-s-doors-edges-and-paths-are-checke.md) | tools | engineering | A map's doors, edges and paths are checked without playing it | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-285](open/TLS-285-the-level-a-party-reaches-can-be-worked.md) | tools | balance | The level a party reaches can be worked out from the game's own files | high | 1 | normal |  | coder | code-reviewer |
@@ -95,5 +94,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 409, in [CLOSED.md](CLOSED.md)
+- Complete: 410, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)
