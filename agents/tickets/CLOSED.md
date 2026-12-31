@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (397)
+## Complete (399)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-107](archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) | tools | engineering | A change to a check's own script needs a second party's word | high | 2 | normal |  | coder-1 | code-reviewer |
 | [TLS-168](archive/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 | code-reviewer |
 | [TLS-198](archive/TLS-198-a-players-job-that-fails-at-its-start-wh.md) | tools | engineering | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | high | 2 | normal | **yes** 2026-12-30 | coder-158 | code-reviewer |
+| [DOC-039](archive/DOC-039-the-prompt-for-the-next-session-on-the-o.md) | docs | documentation | The prompt for the next session, on the owner's own draft | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [DOC-040](archive/DOC-040-the-cycle-of-idea-rounds-and-play-rounds.md) | docs | documentation | The cycle of idea rounds and play rounds, and what a play round gives each team | high | 1 | normal |  | doc-keeper-227 | code-reviewer |
 | [DOC-046](archive/DOC-046-the-sentences-qa-s-last-pass-found-untru.md) | docs | documentation | The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages | high | 1 | normal |  | doc-keeper-230 | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
@@ -80,6 +81,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-035](archive/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 | code-reviewer |
 | [DOC-036](archive/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-041](archive/DOC-041-the-picture-of-the-rounds-shows-the-cycl.md) | docs | documentation | The picture of the rounds shows the cycle, an idea round and what each team reads from a play test | normal | 1 | small |  | orchestrator | code-reviewer |
+| [DOC-048](archive/DOC-048-two-sentences-and-one-picture-that-the-l.md) | docs | documentation | Two sentences and one picture that the last readers found incomplete | normal | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |

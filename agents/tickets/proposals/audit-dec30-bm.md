@@ -1,0 +1,31 @@
+# The orchestrator, the audit of Dec 31: the third look's last wording points
+
+## One sentence of the next session's prompt and the order in the architecture picture
+team: docs
+owner_team: documentation
+priority: normal
+size: small
+seen: 1
+needs_owner: no
+evidence: The third look and QA of DOC-039 and DOC-048 (Dec 31; their lines in those tickets' Logs). `docs/NEXT_SESSION.md`, the paragraph on the scripts that exist: it sends a reader to `agents/tickets/BOARD.md` for a ticket's state today, and the board lists open tickets only (`agents/tickets/BOARD.md` ends with the count of closed ones "in CLOSED.md"); it says the register's rows name their time, and only the "Since" rows do; its sentence on QA's own research names no web rules. `docs/ARCHITECTURE.md`, the picture "How a change travels": the box added by DOC-048 draws QA before the orchestrator's review, while QA checks a merged batch (`agents/teams/README.md`, "A round", step 6; `.claude/agents/qa-release.md`); the owner's branch names neither public things nor what costs tokens, nor a change of a rule, a check or the push gate (`CLAUDE.md`, "Who decides").
+paths: docs/NEXT_SESSION.md, docs/ARCHITECTURE.md
+tests: python3 tests/docs_check.py
+
+### What
+Two places are a little off after the last corrections. The prompt for the next session names the board as
+the place of a ticket's state, which holds for an open ticket only. The architecture picture shows QA one
+step too early and leaves three things out of what the owner decides.
+
+### Expected outcome
+The prompt names both pages of the ticket tool, says which rows of the register carry a time, and puts QA's
+own research under the research guide's web rules. The picture shows the reviewer, then the orchestrator,
+then QA on the merged batch, and its owner's branch names what `CLAUDE.md` names.
+
+### Proposed change
+Three clauses in `docs/NEXT_SESSION.md`. In `docs/ARCHITECTURE.md` the box of DOC-048 is split in two (the
+reviewer before the orchestrator, QA after) and the owner's label gains the missing things.
+
+### Accepted when
+- Each new clause is true to the file it names, and no rule of the owner's draft is weaker.
+- The picture of `docs/ARCHITECTURE.md` still draws, and each arrow holds against `CLAUDE.md` and the teams' guide.
+- `python3 tests/docs_check.py` finds 0 missing paths and 0 stale commands.

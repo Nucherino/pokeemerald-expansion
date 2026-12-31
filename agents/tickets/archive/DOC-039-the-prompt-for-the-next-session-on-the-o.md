@@ -3,7 +3,7 @@ id: DOC-039
 team: docs
 owner_team: documentation
 title: The prompt for the next session, on the owner's own draft
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -47,6 +47,7 @@ start the next session with one sentence that points to it.
 - The list at the prompt's end names every place where it differs from the owner's draft, and why.
 
 ## Decided
+2026-12-31: complete. QA's ready at 9f328bba (Dec 31) after the reviewer's accept at b6df0b9d; no must-fix; the should-fix points go to DOC-049 and to the records of DOC-008.
 
 
 ## Log
@@ -75,3 +76,7 @@ start the next session with one sentence that points to it.
 - 2026-12-31, code-reviewer: verdict fix for commit 2faf729125fa6b614046e2345f4fe31247030dd1: Second look at DOC-039's corrections at 2faf7291: fix; the pass's points are put right, but line 106 says risks.md gives each unsafe path at the audit's end. It stands at Dec 30 and reads TLS-127, 131, 132, 135 and 137 as unbuilt or proposed; all are closed.
 - 2026-12-31, qa-release: verdict not-ready for commit 645e9a4e00a38ddf987b563afdf37fc8027b5f7b: QA of DOC-039 at 645e9a4e: not-ready; line 106 says risks.md shows where each unsafe path stands at the audit's end, but it is of Dec 30 and still calls TLS-131, 132, 135 and 137 only proposed; no rule of the draft found missing; the other earlier points hold; two should-fix.
 - 2026-12-31, orchestrator: The two lines above are the reviewer's and QA's own words (Dec 31). Their must-fix is put right in b6df0b9d, written by the orchestrator: the sentence now says what the two pages hold and where a ticket's state is read today, and the register itself was brought up to date from the tickets on Dec 31 at 06:24 UTC. In the same commit, QA's two should-fix points (QA's own research is given by the orchestrator until TLS-273 is built; the waiting tool tickets are named in the handoff's order) and four notes (the text brief; a stored round is read with --check only; the agent's own worktree; the list of differences names the additions of Phase 2). The reviewer's point on TLS-250 and TLS-272 is settled in those tickets. A third look and QA follow.
+- 2026-12-31, code-reviewer: verdict accept for commit b6df0b9d79f7527f048801a32f6a66098425a58c: Third look at DOC-039's corrections at b6df0b9d: accept; the unsafe-paths, QA research, ticket order and stored-round points are put right, no rule looser; closed tickets are in CLOSED.md, not on the board as line 108 implies.
+- 2026-12-31, qa-release: verdict ready for commit 9f328bba83e0864e1b567d7aec7253136a38f0f8: QA of DOC-039 at 9f328bba: ready; second-pass points corrected, no rule dropped or weaker, register matches the ticket files (0 of 80 differ), checks pass. Should-fix: closed tickets are in CLOSED.md, not on BOARD; risks.md lists TLS-230 under still open; HANDOFF still lists TLS-250 as approvable.
+- 2026-12-31, orchestrator: The two lines above are the reviewer's and QA's own words (Dec 31). No must-fix. Their should-fix points: the sentence that sends a reader to the board for a ticket's state leaves out CLOSED.md (goes to DOC-049, so that this ticket's file stays as it was read); one item of the register's path 10 stood under 'still open' although its ticket is complete, point 68 was not exact about which lines lean on which answer, and the handoff still listed TLS-250 as one the orchestrator may approve (all three are records of DOC-008 and are put right there before the landing).
+- 2026-12-31, orchestrator: review to complete. QA's ready at 9f328bba (Dec 31) after the reviewer's accept at b6df0b9d; no must-fix; the should-fix points go to DOC-049 and to the records of DOC-008.

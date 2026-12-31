@@ -3,7 +3,7 @@ id: DOC-048
 team: docs
 owner_team: documentation
 title: Two sentences and one picture that the last readers found incomplete
-status: testing
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: The second look and QA of DOC-046 and DOC-036 (Dec 31; their lines in 
 depends_on: -
 paths: docs/ops/reference/approvals.md, docs/ops/diagrams/3-who-may-start-what.md, docs/ARCHITECTURE.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/results/audit-dec30/tools/sets_check.py
 tokens: 0
 ---
@@ -40,6 +40,7 @@ one box is added between the coder and the orchestrator.
   no link from one set into the other.
 
 ## Decided
+2026-12-31: complete. QA's ready at 9f328bba (Dec 31) after the reviewer's accept at 955e37da; no must-fix; one should-fix and one note go to DOC-049.
 
 
 ## Log
@@ -48,3 +49,9 @@ one box is added between the coder and the orchestrator.
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. three small corrections written by the orchestrator itself at the audit's end; a reviewer and QA read them like any builder's
 - 2026-12-31, orchestrator: implementing to testing. written by the orchestrator in 955e37da; the documents' checks pass, and the changed picture draws
+- 2026-12-31, code-reviewer: verdict accept for commit 955e37da3594891080a7ca22990fa9820745b13e: Review of DOC-048 at 955e37da: accept; the three places are true to the scripts and rules they name, nothing looser, checks pass; note: the picture's owner branch still omits public things and costs.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. the reviewer accepts the three places at 955e37da (Dec 31)
+- 2026-12-31, qa-release: verdict ready for commit 9f328bba83e0864e1b567d7aec7253136a38f0f8: QA of DOC-048 at 9f328bba: ready; row and paragraph are true to the scripts, no rule looser, both pictures draw, the third picture's Mermaid block is unchanged, checks pass. Should-fix: the ARCHITECTURE picture puts QA before the orchestrator's review and merge; the teams' guide has QA after the merge.
+- 2026-12-31, orchestrator: The two lines above are the reviewer's and QA's own words (Dec 31). No must-fix. QA's should-fix (the picture draws QA before the orchestrator's review and the merge, while QA checks a merged batch) and the two readers' note (the owner's branch of the picture names neither public things nor costs) go to DOC-049.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 9f328bba (Dec 31) after the reviewer's accept at 955e37da; no must-fix; one should-fix and one note go to DOC-049.

@@ -240,9 +240,11 @@ keeping them closed; a reader in a hurry may not. Only the owner changes that fi
 **68. The lines of `CLAUDE.md` committed on Dec 31.** The owner chose three changes on Dec 31 at 03:18 UTC (O88:
 rounds that only read and propose may run side by side; new maps need the owner's yes; a maker of public work is
 credited). The exact lines were shown in the chat at 04:33 and committed at 05:49 (`fc10efef`); no answer of the
-owner's came in between. A reviewer and QA found them true to the repository and to the owner's rows. One line
-among them is not one of the three: "The order of rounds is in `agents/teams/README.md`, "The cycle"." It adds no
-rule: it says where the cycle the owner asked for on Dec 31 (O89 to O95) is written. A is heavily recommended.
+owner's came in between. A reviewer and QA found them true to the repository and to the owner's rows. The same
+commit holds the lines the owner approved on Dec 30 (O48, and the pointer to the list of what stays closed, O69).
+One line leans on no answer of its own: "The order of rounds is in `agents/teams/README.md`, "The cycle"." It adds
+no rule: it says where the cycle the owner asked for on Dec 31 (O89 to O95) is written. A is heavily
+recommended.
 - A: the lines stay as committed.
 - B: the pointer to the cycle is taken out again; the cycle stays in the teams' guide.
 - C: the owner gives other words for any of the lines, and the next session commits those.
