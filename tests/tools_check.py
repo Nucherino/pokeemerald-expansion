@@ -563,10 +563,10 @@ class Fleet(Folder):
         (job,) = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())["jobs"]
         self.assertEqual((job["id"], job["round"], job["branch"], job["games"], job["owner_yes"]["date"], job["expires"]),
                          ("trial-dec31", "trial-dec31", "claude/trial-dec31", 3, "2026-12-31", "2026-12-31"))
-        settings = {"MODEL": "haiku", "EFFORT": "high", "LEVELS": "average", "STARTERS": "0", "J": "3", "GAME_KTOKENS": "2500", "END_BADGE": "2"}
-        self.assertEqual({name: job["settings"][name] for name in settings}, settings)
-        self.assertLess(0, int(job["settings"]["STOP_AT"]))  # a moment, and before the owner's yes ends (19:00 UTC)
-        self.assertLess(int(job["settings"]["STOP_AT"]), 1798743600)
+        # no session starts after 17:15 UTC (the yes ends at 19:00); the five-hour mark is the one the owner knows, 0.85
+        self.assertEqual(job["settings"], {"TYPES": "STEEL FAIRY FIGHTING", "TAG": "trial31", "MODEL": "haiku", "EFFORT": "high", "LEVELS": "average",
+                                           "STARTERS": "0", "J": "3", "STOP_AT": "1798737300", "END_BADGE": "2", "GAME_KTOKENS": "2500",
+                                           "HOLD_FIVE": "0.85", "HOLD_WEEK": "0.98", "TRAVEL": "mixed", "INTERVIEW": "1"})
 
 
 class Batch(Folder):
