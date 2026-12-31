@@ -42,5 +42,6 @@ file of a piece enters the repository before its row says yes to all three (`che
 project. That is owed, and it is not what rule 9 of [`CLAUDE.md`](../../CLAUDE.md) keeps out. Private people stay
 out: no poster's real name, no address, nothing about a person beyond the public name a source is signed with.
 
-**A reviewer researches too.** Whoever reviews a proposal looks for other hacks and for another community's view
-with searches of its own. Reading the researcher's sources again is a check of the evidence, not a review.
+**A reviewer and QA research too.** Whoever reviews or checks a proposal looks for other hacks and for another
+community's view with searches of its own. Reading the researcher's sources again is a check of the evidence, not a
+review.

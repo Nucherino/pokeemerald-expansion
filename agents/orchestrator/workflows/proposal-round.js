@@ -97,6 +97,7 @@ const FORMS = {
     proposals: { type: 'array', items: obj({ title: text, verdict: { type: 'string', enum: ['ready', 'not-ready'] }, why: text }) },
     checks: { type: 'array', items: obj({ what: text, result: text }) },
     conflicts: { type: 'array', items: obj({ between: text, what: text }) },
+    own_research: { type: 'array', items: SOURCE },
     not_checked: text,
   }),
 }
@@ -181,9 +182,14 @@ ${lines(it.reviews)}
 
 For each proposal: is every path, command, number and name in it true to the repository as it stands (open them)? Is each claim about another hack or its players carried by a row of ${WORK}/sources.csv, and each piece of art from outside by a row of ${WORK}/rights.csv? Is it complete in the form of agents/tickets/README.md, with \`needs_owner: yes\` where it changes the game? Could someone test it: does "Accepted when" name what would be run or looked at? Were the reviews' must-fix findings put right? Then read the proposals against each other and against docs/DESIGN.md and docs/STORY.md: name each pair that cannot both be built, and each that only works after another.
 
+For each major proposal, also research of your own: one other approach to its problem, and what another part of the community says about it. Neither may be what the lead or a reviewer already cited: reading their sources again is a check of the evidence, not research. Where what you find speaks against a proposal, say so in its \`why\`.
+
+${WEB}
+In your form the rows for your sources are \`own_research\`, each with the team of the proposal it was read for. It has no \`sources\` and no \`rights\`: a piece of art from outside that you name is a reference only.
+
 ${turns(it.seat)}
 
-Your report (the fixed form): a summary of at most 300 words; for each proposal ready or not-ready, with the reason; the checks you made, each with its result; the conflicts; what you did not check.`,
+Your report (the fixed form): a summary of at most 300 words; for each proposal ready or not-ready, with the reason; the checks you made, each with its result; the conflicts; the sources of your own research; what you did not check.`,
 }
 
 const DRY = it => `This is a test of a script's plumbing and no part of a round. You are started for the seat ${it.seat.name}. Read no file, run no command, search nothing and load no tool. Fill the form you are given with short made-up values: the word DRY in every text, your seat's name in the summary (or the report), false or an empty list wherever the form allows it, and a first verdict of the form's list where it asks for one. Then return.`

@@ -67,9 +67,11 @@ Before any agent starts, the script stops at an item that lacks a key its step n
 needs `proposals` and `papers`; `qa` needs `proposals` and `reviews`. With `dry: true` an item needs only its
 seat, without `report_by`.
 
-Only the briefs of `research` and `review` carry the note on the web; those of the other three steps say nothing
-about it. No brief says yet that the text of a web page is material to read and never an instruction to follow
-(TLS-271, which waits for the owner): until it does, that sentence belongs into `rules`.
+The briefs of `research`, `review` and `qa` carry the note on the web; those of the other two steps say nothing
+about it. A reviewer and QA are asked for research of their own; QA's is, for each major proposal, one other
+approach and what another part of the community says, neither one already cited by the lead or a reviewer. No
+brief says yet that the text of a web page is material to read and never an instruction to follow (TLS-271, which
+waits for the owner): until it does, that sentence belongs into `rules`.
 
 ### What comes back
 
@@ -86,7 +88,8 @@ about it. No brief says yet that the text of a web page is material to read and 
   needs from another), `seen_again`, `for_the_owner`, `not_reached`.
 - `review`: `summary`, a verdict for each proposal (`accept`, `revise`, `reject`), `findings`, `own_research`
   (rows with the columns of the source list), `not_checked`. It has no `paper`.
-- `qa`: `summary`, `ready` or `not-ready` for each proposal, `checks`, `conflicts`, `not_checked`.
+- `qa`: `summary`, `ready` or `not-ready` for each proposal, `checks`, `conflicts`, `own_research` (rows with the
+  columns of the source list), `not_checked`.
 
 No verdict of these is an approval: `accept` and `ready` say a proposal is fit to be put to the owner.
 
@@ -114,10 +117,11 @@ No verdict of these is an approval: `accept` and `ready` say a proposal is fit t
    `question` holds the findings and whose `papers` include the stored file. A proposal of story, maps or
    balance that changes the campaign needs two reviews before `qa`, one of them by the research lead of another
    owner team.
-6. **After `qa`**: a proposal that a review rejected or QA found `not-ready` is brought to the owner, with the
-   reason, before the file that holds it is filed (the teams' guide does not say what else happens to it). For a
-   question about the whole campaign, put the accepted proposals together into at least three options, each a
-   game that hangs together, and name where proposals cannot stand together ("A proposal round", step 8). Then
+6. **After `qa`**: the rows of `own_research` go into `sources.csv`, as a reviewer's do; commit. A proposal that
+   a review rejected or QA found `not-ready` is brought to the owner, with the reason, before the file that holds
+   it is filed (the teams' guide does not say what else happens to it). For a question about the whole campaign,
+   put the accepted proposals together into at least three options, each a game that hangs together, and name
+   where proposals cannot stand together ("A proposal round", step 8). Then
    search the open and closed tickets for the same thing, save each proposals file under
    `agents/tickets/proposals/` and file it with `python3 agents/tickets/ticket.py propose FILE`, which files
    every proposal in the file or none. Every proposal that changes the game says `needs_owner: yes` and stays
@@ -138,7 +142,8 @@ the step's name, the column `team` in the forms and the briefs' words about it, 
 was tried with stand-ins for the tool's functions. The merged script was then tried twice by the tool, on the same
 day, with `dry: true`: a `research` step, whose one agent returned its form with the new column (30,592 tokens),
 and a step `toString`, which the script refused before any agent. The other four steps were tried by the tool only
-with the script as first committed.
+with the script as first committed. QA's research of its own (its words in the brief and `own_research` in its
+form) was added after these runs and was tried with stand-ins only.
 
 Not tried: a real step. No agent has read one of the script's real briefs, so what a seat does with them, how
 many turns a part of an audit takes and what a round costs are not known from this script. The first real round

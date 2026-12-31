@@ -207,7 +207,9 @@ word like any round, and the owner's teams may work side by side in it (the owne
    for what was not considered, with research of its own. A proposal of story, maps or balance that changes the
    campaign gets two reviews, one of them by the research lead of another owner team.
 7. **QA** (`qa-release`) reads the reviewed proposals: are they true to the repository, complete, sourced, able to
-   be tested, and do they fit each other? Its word says a proposal is fit to be decided on. It is not the owner's
+   be tested, and do they fit each other? For each major proposal it also does research of its own
+   ([research.md](research.md)): one other approach, and what another part of the community says, neither one
+   already cited by the lead or a reviewer. Its word says a proposal is fit to be decided on. It is not the owner's
    yes.
 8. **Whole options.** For a question about the whole campaign the orchestrator puts the accepted proposals together
    into at least three options, each a game that hangs together, and names where proposals cannot stand together.

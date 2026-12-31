@@ -448,7 +448,7 @@ review and owner decision. Never silently combine incompatible designs.
 The steps of Phases 2 to 6 are run with `agents/orchestrator/workflows/proposal-round.js` (its guide beside it
 says what each step takes and returns). It is run by the Workflow tool, which a session may use only on the
 owner's own word; if the owner's first message does not hold it, ask for it with the opening questions. The
-tool's own advice on Dec 31 was fewer than ten agents in one run: cut a larger step into several. Three things
+tool's own advice on Dec 31 was fewer than ten agents in one run: cut a larger step into several. Two things
 the script does not do by itself:
 
 - **It does not hand on the owner's direction.** Of the round an agent is told only the `question`, the `rules`,
@@ -481,9 +481,9 @@ the script does not do by itself:
   hand their text in with their report; you store it in `agents/work/ROUND/`, with the mockups the owner is to
   see beside it. The leads get the texts among their `papers`; an inspector looks at the mockups, and the lead
   gets its list.
-- **Its QA step asks for no research of QA's own**, and its form has no place for one. Until TLS-273 is built, give
-  that research to the QA seat yourself, as a task of its own beside the step and under the web rules of
-  `agents/teams/research.md`, and have its sources added to the round's `sources.csv`.
+
+Its QA step asks QA for research of its own on each major proposal, as its `review` step asks a reviewer (TLS-273,
+built after the audit): you add the rows of both to the round's `sources.csv`.
 
 It was tried with made-up reports only: start with the audit of ONE team, Story, on which everything else hangs,
 read what it cost and how many turns it took, and only then start the rest.
@@ -936,7 +936,7 @@ What was changed or added:
    work; how the game's real levels and a boss's real teams are read; that a maker is credited by the name they
    publish under (the owner's word of Dec 31); the emulator warning for the animation sheets; the count of maps,
    and the table first; each team's part of round 4's reports in Phase 2, with scripts first and a large
-   inventory cut into parts, one agent a part; that QA's own research is not yet in the round's script (TLS-273);
+   inventory cut into parts, one agent a part; that the round's script asks QA for research of its own (TLS-273);
    the `one_band` rule beside the matrix.
 8. **Budget.** The draft repeats the earlier figure of about 600 million tokens, which was never the account's
    own reading, and a two-day window that ends with the audit. They are replaced by the owner's own way of Dec 30
