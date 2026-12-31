@@ -96,7 +96,9 @@ Inspect actual implementations before using them: `agents/tickets/ticket.py`,
 `agents/orchestrator/locks.py`, `agents/orchestrator/job_auth.py`, `agents/orchestrator/sim_jobs.py`,
 `agents/orchestrator/agent_cost.py`, `agents/players/batch.sh`, `agents/players/fleet.sh`,
 `agents/players/playthrough.py`, `agents/players/album.py`, `agents/sim/`, `tests/play/`. Read them; several of
-them start paid work or write stored files when run (`docs/ops/reference/unsafe-paths.md` lists which).
+them start paid work or write stored files when run. A script's head says what it does;
+`docs/ops/reference/commands.md` lists what the orchestrator's scripts accept; `docs/ops/reference/unsafe-paths.md`
+holds the fifteen ways the audit found in which work could start that nobody asked for, and what holds each today.
 
 Do not trust old command examples without checking current source and docs. Current `CLAUDE.md` and actual
 repository behavior are authoritative.
@@ -157,7 +159,9 @@ Preserve the existing 27-cell difficulty matrix. Its labels and targets are in
 3. The median level of the player's party against the boss's highest level: at ace level / 1-2 below / 3-4 below.
 
 The measure is the first-try win rate. The file also names two level categories outside the 27 cells, for
-exploring only: above the ace, and 5 or more below. Do not silently redefine bands.
+exploring only: above the ace, and 5 or more below. Its `one_band` rule (the owner, Dec 29) comes on top: the
+bosses it lists, the rival and Wally fights among them, are judged by the partial-advice band whatever the team's
+advice. Do not silently redefine bands.
 
 Investigate whether advice should become less impactful around Gym 4 as the player's same-type roster expands.
 Measure available Pokémon, useful team compositions, TM access and advice effectiveness. Do not make advice
@@ -197,7 +201,9 @@ repository; the second review of a campaign proposal is by the research lead of 
 
 Two things about this table that were not tried: the seat that researches for docs runs on the doc-keeper's role
 file, which does not point to the research guide (name the guide in its brief), and its web tools were not
-tried. Docs has no lead because the owner's table has no such seat; a lead for it would be a new seat.
+tried. Docs has no lead because the owner's table has no such seat; a lead for it would be a new seat. Whether
+it gets one is open with the owner (`agents/results/audit-dec30/owner-questions-4.md`, point 62): opening
+question 8.
 
 Do not change `agents/config/models.yaml` or `.claude/agents/` without required owner approval. Do not invent
 seats, model names or effort settings. If an additional persistent seat is needed, create a separate proposal
@@ -403,13 +409,16 @@ questions (below), in one go.
 
 **Phase 1: Story and Maps.** They are registered (TLS-257). Check it: `python3 agents/tickets/ticket.py check`
 shows no fault, and `agents/teams/story.md` and `agents/teams/maps.md` are there. If the handoff says that ticket
-did not land, build it first: separate builder, reviewer and QA, minimum changes, no model settings.
+did not land, build it first: separate builder, reviewer and QA, minimum changes, no model settings. Do not bypass
+the ticket tool's team mapping: a Story or Maps ticket is filed under its own team (`STY`, `MAP`), and the tool's
+table of teams changes only through a reviewed ticket.
 
 **Two tool tickets the owner already approved** (Dec 31, 2026: "Built first thing in the next session, before the
 first play test. You see the new sentences before they are used."): TLS-263 (a Badge's review looks at the game
 through one team's eyes in turn, and a report can name its team) and TLS-264 (a play round asks the questions its
-idea round left open). Each gets a coder, a reviewer that did not build it and QA; a coder may work while the
-teams read, since no file is shared. Show the owner the note's new sentences, and later the first list of a
+idea round left open). Each gets a coder, a reviewer that did not build it and QA. Whether a coder may work
+on them while the teams read is opening question 2; until the owner has answered, they are built before the
+research starts. Show the owner the note's new sentences, and later the first list of a
 round's questions, before either is used. They change the players' tools, not the game.
 
 **Phase 2: Domain audits.** Every requested team audits its full scope using code, existing runs, images,
@@ -430,7 +439,8 @@ inspection where safe. Reviewers independently research major proposals.
 **Phase 4: Team proposals.** Leads combine repository evidence, research, player feedback, independent findings,
 feasibility and monotype constraints. Write proposal files in the repository's existing format. Use granular,
 meaningful, reviewable proposals rather than vague omnibus tickets. One lead for each owner team; the story's
-needs go into the campaign brief first, then maps, text and balance answer them.
+needs go into the campaign brief first, then maps, text and balance answer them, and the look (ui, sprites,
+animation) follows.
 
 **Phase 5: Independent review.** Reviewers verify evidence and research, seek alternatives, identify tradeoffs,
 check all 18 types, monotype coherence, dependencies and unsupported assumptions. Major Story, Maps and Balance
@@ -490,6 +500,9 @@ one commit, write the round's row into `agents/results/rounds.md`, and bring `do
    build. May simulator jobs on your own machine also run now, for the audits (the current bosses, the 27-cell
    matrix), or only what is stored? They cost no tokens, but the machine is busy while one runs. Until the owner
    has answered, queue no simulator job in this phase.
+8. A lead for the docs team. The draft asks for a lead for every team; the seats table has none for documents, so
+   you read that team's reports yourself. The owner's three choices are in
+   `agents/results/audit-dec30/owner-questions-4.md`, point 62. Until the owner has answered, add no seat.
 
 ### Player and simulator authorization
 
@@ -517,19 +530,20 @@ paid round is an entry under `spending.rounds` in `agents/config/resources.yaml`
 `python3 agents/orchestrator/scheduler.py authorize`; every simulation is a job of the queue and carries the
 owner's dated yes with a last day. No paid round and no players' job is recorded today. The queue holds every
 players' job for a cloud machine until one such run was measured and the owner decided on it
-(`pool.players_run_measured`). The request the audit prepared for a first measured run is in
-`agents/results/audit-dec30/phase7.md`.
+(`pool.players_run_measured`). The audit's request for a first small play test (what would run, its cost by
+round 4's figures, the order of events, what the owner's yes must name) is
+`agents/results/audit-dec30/player-round-request.md`; it starts nothing.
 
-**The standing yes for simulations** (the owner, Dec 31, 2026): "A standing yes for simulator jobs on the
-session's own machine, through the queue, until Jan 7, 2027 (renewed by you after that). The cycle does not stop
-for a yes at this step." It covers a simulator job that the queue starts on your own machine, and nothing else: a
-simulator job on a cloud machine and every play test keep a yes of their own. Write it into each such job with
-the planner's options (`python3 agents/orchestrator/sim_jobs.py`): `--where here` (without it the planner makes
-the job for a pool machine, which the standing yes does not cover), `--yes-date 2026-12-31`,
-`--yes-until 2027-01-07`, and `--yes-words` with the owner's sentence above. No script can tell a standing yes
-from a yes for one job, so keeping it to jobs for your own machine is your duty (`docs/WORKFLOWS.md`, "Balance").
-After Jan 7, 2027 ask the owner to renew it before you queue another. Never rebuild the ROM while a simulation
-runs.
+**The standing yes for simulations** (the option the owner picked on Dec 31, 2026; ledger row O95): "A standing yes
+for simulator jobs on the session's own machine, through the queue, until Jan 7, 2027 (renewed by you after that).
+The cycle does not stop for a yes at this step." It covers a simulator job that the queue starts on your own
+machine, and nothing else: a simulator job on a cloud machine and every play test keep a yes of their own. Write it
+into each such job with the planner's options (`python3 agents/orchestrator/sim_jobs.py`): `--where here` (without
+it the planner makes the job for a pool machine, which the standing yes does not cover), `--yes-date 2026-12-31`,
+`--yes-until 2027-01-07`, and `--yes-words` with the owner's words as row O95 of
+`agents/results/audit-dec30/ledger.md` holds them. No script can tell a standing yes from a yes for one job, so
+keeping it to jobs for your own machine is your duty (`docs/WORKFLOWS.md`, "Balance"). After Jan 7, 2027 ask the
+owner to renew it before you queue another. Never rebuild the ROM while a simulation runs.
 
 **Play tests inside the cycle** (the owner's answers of Dec 31, 2026, except where marked). Every play test starts
 only on the owner's own yes for that test. The sizes to ask for, unless the owner names another: a small one after
@@ -604,8 +618,9 @@ FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`, "Tickets"). The marks that 
 `agents/config/resources.yaml`) are the audit's: new ones are the owner's to name. Never state an allowance, a
 balance or a cost that was not measured: mark an estimate as an estimate.
 
-What the audit measured, for planning: by the owner's four readings on Dec 30, one percent of the week was about
-7.4 million of the cost script's count (an estimate from four points). By the tools' own counts (the audit's
+What the audit measured, for planning: between the owner's four readings on Dec 30, one percent of the week was
+7.3 to 11.3 million of the cost script's count (`agents/results/audit-dec30/ledger.md`, section 8). It is an
+estimate: the owner's other use of the same week is inside those percents. By the tools' own counts (the audit's
 ledger, section 8): an agent used about 30,000 tokens before it read anything; a reviewer of one change 43,000 to
 162,000 at its first look; five agents that wrote, reviewed and corrected one set of documents 556,000 together. A
 proposal round for the nine teams was never run. The orchestrator's guess for one, recorded nowhere else and not
@@ -694,9 +709,9 @@ Begin now.
 The draft's sections, their order and their rules are kept, in the owner's words wherever those are still true.
 What was changed or added:
 
-1. **No model's name.** The draft named the model in its title, its role and its launch notes. Nothing in this
-   repository names one beyond the family words of `agents/config/models.yaml`; the launch line points to the
-   `orchestrator` seat there and keeps the draft's high effort.
+1. **No model's name.** The draft named the model in its title, its role and its launch notes. The seats table
+   (`agents/config/models.yaml`) holds family words only, and which model serves a family is the session's own
+   setting; the launch line points to the `orchestrator` seat there and keeps the draft's high effort.
 2. **The branch.** The draft starts on the audit's branch. That branch ended with the audit; everything is on
    `dev`, and a fresh session gets a branch of its own.
 3. **Tags became headings**, so that the page can be read on GitHub and on a phone.
@@ -705,12 +720,18 @@ What was changed or added:
 5. **Teams under one lead each.** The draft asks for a lead for each of nine teams, and the owner offered to
    group them. The seats the owner approved on Dec 30 already hold one lead for each owner team, so a proposal
    round runs by owner team; every team keeps a researcher of its own from seats that exist. No seat was added
-   and no model or effort changed. Docs has no lead seat, which the staffing table says.
+   and no model or effort changed. Docs has no lead seat, which the staffing table says; opening question 8 asks
+   the owner.
 6. **The matrix's labels** are given as the live file has them (advice: full, partial, none; the file's two
    exploring categories named).
 7. **Added, each of them something the audit built or measured:** what decides and in which order; the commands
    of Phases 0, 1 and 8; how pages can be read; the two lists and the working folder; the campaign brief's place;
-   the workflow script; how a yes is recorded; the lines "from the audit, on running agents".
+   the workflow script; how a yes is recorded; the lines "from the audit, on running agents". Also added, each from
+   the repository as it is: that a fresh checkout holds no built game, and who starts an emulator; that several
+   of the scripts the draft names start paid work; how the game's real levels and a boss's real teams are read;
+   that a maker is credited by the name they publish under (the owner's word of Dec 31); the emulator warning for
+   the animation sheets; the count of maps, and the table first; each team's part of round 4's reports in
+   Phase 2; the `one_band` rule beside the matrix.
 8. **Budget.** The draft repeats the earlier figure of about 600 million tokens, which was never the account's own
    reading, and a two-day window that ends with the audit. They are replaced by the owner's own way of Dec 30 (a
    `/usage` reading at the start, marks at 25, 50 and 75 percent) and by what the audit measured. The draft's limit
@@ -721,7 +742,10 @@ What was changed or added:
     notes 4 and 5 are Phase 8 and "Player and simulator authorization". Note 6 (the recommended order: Story and
     Maps define the direction while Animation, Sprites and UI audit and research in parallel; Text aligns with
     the selected story; Balance recalibrates against the selected campaign; Bugs runs its large regression pass
-    after implementation) is the order "A proposal round" gives the leads, and Stage B of Balance and of Bugs.
+    after implementation) is kept as the order of what depends on what. Audits and research of all teams run side
+    by side. For proposals the teams' guide ("A proposal round") puts the story's needs first, lets maps, text
+    and balance answer them, and has the look (ui, sprites, animation) follow. Stage B of Balance and of Bugs
+    comes after implementation.
 11. **The cycle.** After the draft, on Dec 31, the owner asked that play tests give the Story and Art teams
     tickets of their own and that rounds from the code and from research run between play tests, and then
     chose: all eight topics for the interviewer in turn; reading and research beside a play test; a small play
