@@ -3,7 +3,7 @@ id: TXT-035
 team: text
 owner_team: player-experience
 title: Three lines the player can catch the game out on
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -53,3 +53,7 @@ path of the generated file above is a guess of the orchestrator and is put right
 - 2026-12-31, orchestrator: approved to implementing.
 - 2026-12-31, coder-3: Changed the Den mentor's, Fallarbor's, the off-type quest's and the Cave of Origin grunt's lines in monotype_boss_text.py and regenerated; build and Monotype tests (157/157) pass; lines not seen on screen; boss_text.h taken with --also. Commit d3dc2636 on t/TXT-035.
 - 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict accept for commit d3e8d8bc7d92583368785a01fdf1d5cdafd095d8: accept (commit d3dc2636). Notes, none blocks: (1) the second Accepted-when line asks for a test or a picture of each article line for ICE and ELECTRIC and there is neither for the article itself; the new strings put no article before a placeholder (app/dev_scripts/monotype_boss_text.py:525, :560), so they are right for all 18 types by construction; the existing test (tests/unit/monotype.c:2464) checks width only. (2) The grunt's "One will wake here" (app/data/maps/CaveOfOrigin_1F/scripts.inc:28-30) can still be heard after the Cave of Origin's legendary is caught: the grunts show on FLAG_BADGE08_GET alone; the old line had the same future tense. What held: all 8 Gym scripts gate the rematch on FLAG_BADGE08_GET and each win gives a cap; no other line says rematches or caps begin with the Champion; no other a/an before a type placeholder in the monotype scripts, data or generator; the grunt's line does not contradict docs/STORY.md (steps 27 and 28); the generator run on a copy of d3dc2636's app/ changed no file; only the ticket's lines changed, boss_text.h being the settled exception; the story-line width test covers all types (208 px), the grunt's lines are at most 32 characters. Not checked: make check not rerun (157/157 is the builder's word); no test reads the width of the map's .string text; nothing seen on screen, no emulator or story check; the article search did not cover the base game's non-monotype files beyond a partial grep.
+- 2026-12-31, orchestrator: merged as one commit, d3e8d8bc7d (3 files); checks passed before it: python3 tests/docs_check.py.
+- 2026-12-31, the orchestrator: testing to review.
+- 2026-12-31, orchestrator: Taken in with the change beside the ticket's paths: app/src/monotype/data/boss_text.h, the header the generator writes (the ticket named story_lines.h, which the change does not touch).
