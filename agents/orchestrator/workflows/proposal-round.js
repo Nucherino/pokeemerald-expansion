@@ -20,7 +20,9 @@ export const meta = {
 
 const A = args || {}
 const STEPS = { audit: 'Audit', research: 'Research', proposals: 'Proposals', review: 'Review', qa: 'QA' }
-if (!STEPS[A.step]) throw new Error('args.step must be one of: ' + Object.keys(STEPS).join(', '))
+// The keys a step's brief cannot do without (README.md beside this file says what each holds).
+const NEEDS = { audit: ['team', 'files'], research: ['team', 'topics'], proposals: ['owner_team', 'teams', 'papers'], review: ['proposals', 'papers'], qa: ['proposals', 'reviews'] }
+if (!Object.keys(STEPS).includes(A.step)) throw new Error('args.step must be one of: ' + Object.keys(STEPS).join(', '))
 if (!A.round || !/^[a-z0-9][a-z0-9-]*$/.test(A.round)) throw new Error('args.round must be the round\u2019s name: small letters, digits and hyphens')
 if (!Array.isArray(A.items) || !A.items.length) throw new Error('args.items must hold one entry for each agent')
 if (!A.dry && !A.question) throw new Error('args.question must hold the owner\u2019s question for the round')
@@ -30,9 +32,12 @@ const list = v => (Array.isArray(v) ? v : v ? [v] : [])
 const lines = v => list(v).map(x => `- ${x}`).join('\n') || '- (none given)'
 
 for (const [i, it] of A.items.entries()) {
+  if (!it || typeof it !== 'object' || Array.isArray(it)) throw new Error(`items[${i}] must be an object that holds the seat and the keys of its step`)
   const s = it.seat || {}
   if (!s.name || !s.role) throw new Error(`items[${i}].seat needs name (the seat in agents/config/models.yaml) and role (its role file)`)
   if (!A.dry && !(s.report_by > 0)) throw new Error(`items[${i}].seat.report_by must be the turn by which this seat reports, well below its limit of turns`)
+  const lacks = A.dry ? [] : NEEDS[A.step].filter(key => !list(it[key]).length)
+  if (lacks.length) throw new Error(`items[${i}] lacks ${lacks.join(' and ')}, which the step ${A.step} needs`)
 }
 
 // ---------------------------------------------------------------- the fixed forms
@@ -42,13 +47,13 @@ const texts = { type: 'array', items: text }
 const obj = (properties, required) => ({ type: 'object', properties, required: required || Object.keys(properties) })
 
 const SOURCE = obj({
-  title: text, url: text, maker: text, dated: text, read_on: text,
+  team: text, title: text, url: text, maker: text, dated: text, read_on: text,
   how_read: { type: 'string', enum: ['direct', 'search'] },
   first_hand: { type: 'string', enum: ['yes', 'no'] },
   used_for: text, players_say: text, limits: text,
 })
 const RIGHT = obj({
-  piece: text, maker: text, source_url: text, license: text, may_change: text, may_pass_on: text,
+  team: text, piece: text, maker: text, source_url: text, license: text, may_change: text, may_pass_on: text,
   credit_asked: text, limits: text, checked: { type: 'string', enum: ['yes', 'no'] },
 })
 
@@ -140,7 +145,7 @@ The sources the round already has (do not read them again; add to them): ${it.kn
 ${list(it.files).length ? 'What the team\'s audit found (so that you look for what answers it):\n' + lines(it.files) + '\n' : ''}
 ${turns(it.seat)}
 
-Your report (the fixed form): done; a summary of at most 300 words; the findings (the feature; the hack, with whether it is finished and still worked on; how it works; which problem it solves; praise; complaints; under fit, whether it suits one type a run, 18 types and the Emerald engine, and how it would have to be adapted to be better here than there; and the urls of its sources); one row for every source and one for every piece of art from outside; the pages that mattered and could not be read, with the reason; what you did not reach; and your paper in plain Markdown (at most 2,500 words).`,
+Your report (the fixed form): done; a summary of at most 300 words; the findings (the feature; the hack, with whether it is finished and still worked on; how it works; which problem it solves; praise; complaints; under fit, whether it suits one type a run, 18 types and the Emerald engine, and how it would have to be adapted to be better here than there; and the urls of its sources); one row for every source and one for every piece of art from outside, each with "${it.team}" as its team; the pages that mattered and could not be read, with the reason; what you did not reach; and your paper in plain Markdown (at most 2,500 words).`,
 
   proposals: it => `${head(it, `Your task: you lead the owner's team "${it.owner_team}" with its teams (${list(it.teams).join(', ')}) and write its proposals for the owner. You read reports; you do not read raw material, and you do no audit and no research yourself.`)}
 Read first: agents/teams/README.md ("A proposal round"), the brief of each of your teams (${list(it.teams).map(t => `agents/teams/${t}.md`).join(', ')}) and agents/tickets/README.md ("A proposals file").
@@ -166,7 +171,7 @@ ${WEB}
 
 ${turns(it.seat)}
 
-Your report (the fixed form): a summary of at most 300 words; for each proposal a verdict (accept: fit to go to QA; revise: name each must-fix; reject: the approach is wrong, say why); the findings; the sources of your own research; what you did not check. You approve nothing: a verdict says whether the proposal is fit to be decided on.`,
+Your report (the fixed form): a summary of at most 300 words; for each proposal a verdict (accept: fit to go to QA; revise: name each must-fix; reject: the approach is wrong, say why); the findings; the sources of your own research, each row with the team of the proposal it was read for; what you did not check. You approve nothing: a verdict says whether the proposal is fit to be decided on.`,
 
   qa: it => `${head(it, 'Your task: QA of reviewed proposals. You wrote and reviewed none of them. Your word says whether a proposal is fit to be put to the owner. It is not the owner\'s yes, and it approves nothing.')}
 The proposals:
@@ -197,5 +202,5 @@ const results = await parallel(A.items.map((it, i) => () => {
 
 const out = results.map((r, i) => r || { label: label(A.items[i], i), team: A.items[i].team || A.items[i].owner_team || null, seat: A.items[i].seat.name, result: null })
 const lost = out.filter(r => !r.result)
-if (lost.length) log(`${lost.length} of ${out.length} agents gave no report: ${lost.map(r => r.label).join(', ')}. Give each a narrower task before it is started again.`)
+if (lost.length) log(`${lost.length} of ${out.length} agents gave no report: ${lost.map(r => r.label).join(', ')}. Find out why before one is started again: the script does not check that seat.role names a role file, and an agent ended at its limit of turns needs a narrower task.`)
 return { step: A.step, round: A.round, dry: !!A.dry, results: out }

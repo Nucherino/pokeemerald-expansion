@@ -28,14 +28,16 @@ stores the papers, and decides what the next step gets. The script writes no fil
 | `rules` | what the owner allowed and forbade for this round, in a few lines (every agent is told) |
 | `machine` | what else runs on the machine, if anything (every agent is told) |
 | `dry` | `true`: every agent reads nothing and returns a made-up report in the fixed form; to try the plumbing |
-| `items` | one entry for each agent; at most eight run at once, the rest wait |
+| `items` | one entry for each agent; how many run at once is the tool's own limit, set nowhere in the script |
 
 Every item names its seat:
 `"seat": {"name": "art.environment-artist", "role": "artist", "report_by": 55}`. `name` is the seat in
 [`agents/config/models.yaml`](../../config/models.yaml), `role` its role file, `report_by` the turn by which the
 agent must hand in its report: well below the role file's limit of turns (a seat ended at its limit reports
 nothing). Where the seat's model or effort differs from its role file's, the item also gives `model` and `effort`
-as `models.yaml` has them; the script itself names none.
+as `models.yaml` has them; the script itself names none. The script does not check that `role` names a role file
+in `.claude/agents/`. An item may also give `label`, the name its agent has in the run and in the results; left
+out, the script makes one from the step, the team or owner team (else the seat) and the part.
 
 What else an item holds, by step:
 
@@ -47,6 +49,14 @@ What else an item holds, by step:
 | `review` | `proposals` (the file); `papers`; `teams`; `kind` (what this reviewer looks at: the evidence, a second review from another owner team) |
 | `qa` | `proposals` (the files); `reviews` |
 
+Before any agent starts, the script stops at an item that lacks a key its step needs: `audit` needs `team` and
+`files`; `research` needs `team` and `topics`; `proposals` needs `owner_team`, `teams` and `papers`; `review`
+needs `proposals` and `papers`; `qa` needs `proposals` and `reviews`. With `dry: true` an item needs only its
+seat, without `report_by`.
+
+Only the briefs of `research` and `review` carry the note on the web; those of the other three steps say nothing
+about it.
+
 ### What comes back
 
 `{step, round, dry, results}`, and in `results` one entry for each agent: its `label`, `team`, `seat` and
@@ -56,11 +66,12 @@ What else an item holds, by step:
   `paper`.
 - `research`: `done`, `summary`, `findings` (feature, hack, how it works, the problem it solves, praise,
   complaints, fit, sources), `sources` and `rights` (one row each, with the columns of
-  [`agents/teams/research.md`](../../teams/research.md)), `could_not_read`, `not_reached`, `paper`.
+  [`agents/teams/research.md`](../../teams/research.md), `team` among them), `could_not_read`, `not_reached`,
+  `paper`.
 - `proposals`: `done`, `report`, `proposals_file` (the text of one proposals file), `needs` (what this owner team
   needs from another), `seen_again`, `for_the_owner`, `not_reached`.
-- `review`: `summary`, a verdict for each proposal (`accept`, `revise`, `reject`), `findings`, `own_research`,
-  `not_checked`.
+- `review`: `summary`, a verdict for each proposal (`accept`, `revise`, `reject`), `findings`, `own_research`
+  (rows with the columns of the source list), `not_checked`. It has no `paper`.
 - `qa`: `summary`, `ready` or `not-ready` for each proposal, `checks`, `conflicts`, `not_checked`.
 
 No verdict of these is an approval: `accept` and `ready` say a proposal is fit to be put to the owner.
@@ -68,19 +79,35 @@ No verdict of these is an approval: `accept` and `ready` say a proposal is fit t
 ### Between two steps: the orchestrator's part
 
 1. **Before `audit`**: have each team's evidence made by the scripts its brief names, and cut a large inventory
-   into parts that an agent ends well before its limit.
+   into parts that an agent ends well before its limit. Start `agents/work/ROUND/` with `sources.csv` and
+   `rights.csv`, each with its line of columns.
 2. **After `audit` and `research`**: write each `paper` to `agents/work/ROUND/`, add the new rows to
    `sources.csv` and `rights.csv` (one row a source: drop a url the list already has), and commit. Read the
    summaries, not the papers. The pages under `could_not_read` are listed for the owner.
-3. **Before `proposals`**: put what the story needs into the campaign brief first, then start the leads whose
-   teams answer it; a lead's `needs` go into the brief for the next run.
-4. **After `review`**: a `revise` goes back to its lead as a new `proposals` run whose `question` holds the
-   findings; a proposal of story, maps or balance that changes the campaign needs two reviews before `qa`.
-5. **After `qa`**: search the open and closed tickets for the same thing, then file each proposals file with
-   `python3 agents/tickets/ticket.py propose FILE`. Every proposal that changes the game says `needs_owner: yes`
-   and stays `proposed`.
-6. **At the end**: the round's cost into `agents/results/rounds.md`; the papers move to `agents/results/ROUND/`
-   in one commit.
+3. **Before `proposals`**: put what the story needs into the campaign brief
+   (`agents/work/ROUND/campaign-brief.md`) first, then start the leads whose teams answer it; a lead's `needs` go
+   into the brief for the next run.
+4. **After `proposals`**, before `review`: write each result's `proposals_file` to a file of its own in
+   `agents/work/ROUND/` and commit. `review` and `qa` are given these files. A ticket under `seen_again` is not
+   proposed again: the orchestrator raises its `seen` ([the tickets' guide](../../tickets/README.md), "A
+   proposals file"). What stands under `for_the_owner` the orchestrator brings to the owner.
+5. **After `review`**, before `qa`: a review has no paper, so the orchestrator writes each result out itself (the
+   summary, the verdicts with their reasons, the findings, `own_research`, `not_checked`) to a file in
+   `agents/work/ROUND/`; `qa` is given these files. The rows of `own_research` go into `sources.csv` too: QA
+   checks claims against that list. Commit. A `revise` goes back to its lead as a new `proposals` run whose
+   `question` holds the findings and whose `papers` include the stored file. A proposal of story, maps or
+   balance that changes the campaign needs two reviews before `qa`, one of them by the research lead of another
+   owner team.
+6. **After `qa`**: a proposal that a review rejected or QA found `not-ready` is brought to the owner, with the
+   reason, before the file that holds it is filed (the teams' guide does not say what else happens to it). For a
+   question about the whole campaign, put the accepted proposals together into at least three options, each a
+   game that hangs together, and name where proposals cannot stand together ("A proposal round", step 8). Then
+   search the open and closed tickets for the same thing, save each proposals file under
+   `agents/tickets/proposals/` and file it with `python3 agents/tickets/ticket.py propose FILE`, which files
+   every proposal in the file or none. Every proposal that changes the game says `needs_owner: yes` and stays
+   `proposed`.
+7. **At the end**: the round's cost into `agents/results/rounds.md`, with the proposals filed and how many the
+   reviews and QA sent back; the papers move to `agents/results/ROUND/` in one commit.
 
 ### What was tried, and what was not
 
@@ -89,6 +116,10 @@ artists, three as analysts, one each as a doc-keeper, a lead, a code reviewer an
 form, and each ran on the model its item named or, where the item named none, on its role file's (seen in the
 runs' records, which do not show the effort). The nine agents used 271,978 tokens together by the Workflow
 tool's count, about 30,000 each before reading anything.
+
+Those runs were of the script as first committed. What was added after its review (the checks of an item and of
+the step's name, the column `team` in the forms and the briefs' words about it, the new words of the log line)
+was tried with stand-ins for the tool's functions, not by the tool.
 
 Not tried: a real step. No agent has read one of the script's real briefs, so what a seat does with them, how
 many turns a part of an audit takes and what a round costs are not known from this script. The first real round
