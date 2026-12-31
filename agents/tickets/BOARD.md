@@ -12,12 +12,17 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TXT-042](open/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | code-reviewer-4 |
 | [DOC-064](open/DOC-064-the-design-page-says-a-few-types-meet-a.md) | docs | documentation | The design page says "a few types" meet a League member above the next; it is 15 of 18 | low | 1 | small |  | doc-keeper | code-reviewer |
 
-## Implementing (2)
+## Testing (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TXT-043](open/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 | coder-4 | code-reviewer-5 |
+
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-037](open/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 |  |
-| [TXT-043](open/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 | coder-4 |  |
 
 ## Approved (34)
 

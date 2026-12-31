@@ -3,7 +3,7 @@ id: TXT-043
 team: text
 owner_team: player-experience
 title: Three more lines call the type's legendary a flying or a Dragon-type Pokémon
-status: implementing
+status: testing
 resume: -
 priority: low
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/tickets/open/TXT-034-characters-call-the-type-s-legendary-an-a.
 depends_on: -
 paths: app/data/maps/SootopolisCity/scripts.inc, app/data/maps/LilycoveCity/scripts.inc, app/data/maps/PacifidlogTown_House4/scripts.inc
 assignee: coder-4
-reviewer: -
+reviewer: code-reviewer-5
 tests: make -j4; make check -j4; python3 tests/docs_check.py; a picture of each changed line looked at
 tokens: 0
 ---
@@ -46,3 +46,6 @@ The owner has said yes to the new words; each changed line fits its box (a pictu
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, the orchestrator: assignee set to 'coder-4' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-4: built on t/TXT-043 as 1c27f875, wording only; the owner's yes to the words is still needed. Sootopolis: 'flew down' to 'came down', 'that flying POKéMON here?' to 'that third POKéMON here?'. Lilycove: 'see a DRAGON-type POKéMON flying way up in the sky.' to 'see a very rare POKéMON on our way here.'. Pacifidlog House 4: 'flying high above HOENN.' to 'roaming all over HOENN.', 'Is it flying around' to 'Is it roaming around', 'A sky POKéMON!' twice to 'A rare POKéMON!'. make -j4 passed; make check -j4 exit 0; docs_check clean; no width test covers these lines; a sheet of all changed boxes was looked at by the builder. Not run: smoke, the story check. Outside the three files, unchanged: FortreeCity scripts.inc lines 96 to 97, match_call.inc lines 2316 and 2330, MtPyre_Summit scripts.inc lines 633 to 638, event_scripts.s line 1117.
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-5' (it was '-').
