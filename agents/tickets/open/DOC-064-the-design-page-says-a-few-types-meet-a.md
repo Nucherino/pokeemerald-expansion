@@ -15,7 +15,7 @@ evidence: docs/DESIGN.md, line 236; agents/tickets/open/BUG-020-the-league-s-ris
 depends_on: -
 paths: docs/DESIGN.md, agents/sim/gym_round.py, app/src/monotype/monotype.c
 assignee: doc-keeper
-reviewer: -
+reviewer: code-reviewer
 tests: -
 tokens: 0
 ---
@@ -41,3 +41,5 @@ Each sentence is checked against the table it describes; the ROM is the same bef
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, the orchestrator: assignee set to 'doc-keeper' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, doc-keeper: built on t/DOC-064 as 36edba25: three lines, one a file. DESIGN.md says 15 of the 18 types (counted from sLeagueLevelShifts and the aces 67, 68, 71, 70, 72: Normal, Bug and Fairy have none); gym_round.py says up to four pairs (pairTypes[4], Juan uses four); monotype.c says not always the aces. ROM sha1 92c70bdd before and after. docs_check and tools_check clean. Outside the ticket: DESIGN line 236 still says the shifts were put in order so that no Elite Four member stood above the next one.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
