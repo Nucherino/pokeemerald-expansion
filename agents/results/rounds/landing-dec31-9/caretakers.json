@@ -1,0 +1,52 @@
+[
+ {
+  "machine": "claude/check-slot-1",
+  "family": "haiku",
+  "input_tokens": 577,
+  "cache_creation_input_tokens": 35008,
+  "cache_read_input_tokens": 1496362,
+  "output_tokens": 4143,
+  "dollars": 0.0252,
+  "day": "2026-12-31"
+ },
+ {
+  "machine": "claude/check-slot-2",
+  "family": "haiku",
+  "input_tokens": 585,
+  "cache_creation_input_tokens": 36076,
+  "cache_read_input_tokens": 1877167,
+  "output_tokens": 4661,
+  "dollars": 0.0297,
+  "day": "2026-12-31"
+ },
+ {
+  "machine": "claude/check-slot-3",
+  "family": "haiku",
+  "input_tokens": 583,
+  "cache_creation_input_tokens": 39378,
+  "cache_read_input_tokens": 1826535,
+  "output_tokens": 6168,
+  "dollars": 0.0305,
+  "day": "2026-12-31"
+ },
+ {
+  "machine": "claude/check-slot-4",
+  "family": "haiku",
+  "input_tokens": 579,
+  "cache_creation_input_tokens": 34641,
+  "cache_read_input_tokens": 1588834,
+  "output_tokens": 3847,
+  "dollars": 0.026,
+  "day": "2026-12-31"
+ },
+ {
+  "machine": "claude/check-slot-5",
+  "family": "haiku",
+  "input_tokens": 587,
+  "cache_creation_input_tokens": 36233,
+  "cache_read_input_tokens": 1965156,
+  "output_tokens": 4850,
+  "dollars": 0.0308,
+  "day": "2026-12-31"
+ }
+]
