@@ -314,7 +314,8 @@ def check_bag(save: Path) -> None:
     call("use_item", "no effect on CYNDAQUIL, HP", item="POTION", pokemon=1)
     call("go", "You are on OldaleTown", to="Oldale Town")
     call("fly", "You flew to OLDALE TOWN", to="Oldale")
-    # The Rare Candy made it Lv6: three moves, so the fourth box of the move menu is empty. Each move by its number.
+    # The Rare Candy took it up one level (to Lv6 or Lv7, as the saved game has it): three moves until Lv9, so the fourth
+    # box of the move menu is empty. Each move by its number.
     tools["go"](name=run, to="Route 101", fight=False)
     if not g.in_battle():
         tools["go"](name=run, to="wild", fight=False)
@@ -340,6 +341,10 @@ def check_bag(save: Path) -> None:
     call("catch", "Balls: 1 thrown, left 4 POKE_BALL.", weaken=False)
     call("catch", "Stopped: CYNDAQUIL is at ", weaken=False)
     # A catch whose experience brings a new move to decide on: the Ball is gone, so nothing may say that it was not used.
+    # TLS-246: the experience must take Cyndaquil (Lv6 to 9 here, as the saved game has it) to Lv20 exactly, where Quilava
+    # learns Flame Wheel: its evolution then asks, and the battle is still on for the `catch` below. Beldum's yield (60)
+    # stops at Lv19 from Lv7 up, Bulbasaur's (64) gets to Lv20 from each
+    g.e.write(g.at["gBattleMons"] + g.battle_mon_size, struct.pack("<H", 1))  # SPECIES_BULBASAUR
     reply = tools["battle"](name=run, action="ball MASTER_BALL")
     assert "move" in reply and "Nothing was used" not in reply, reply
     # The move screen names the four moves and the new one, and `answer` takes the one to forget, wherever the cursor is
@@ -356,6 +361,10 @@ def check_bag(save: Path) -> None:
     if g.move_screen():  # another new move: 5 keeps the four
         call("answer", "did not learn", choice=5)
         assert [move for move, _ in g.party()[0]["moves"]] == now, g.party()[0]
+    lead = g.party()[0]
+    assert g.in_battle(), (f"no battle is on after the learned move, so the evolution asked nothing: {lead['name']} reached Lv{lead['level']}, "
+                           "and it should be Quilava at Lv20, asking about Flame Wheel. Look at the experience yields (Bulbasaur's, the foe's here) "
+                           "and at the levels of Cyndaquil's evolution and of its and Quilava's moves")
     call("catch", ": caught. Balls: 0 thrown, left 3 POKE_BALL.")
     # A Ball that fails, then a knock-out: the bag's own "used the ... Ball" was told after the faint (TLS-030).
     meet_wild(tools, g, run)
