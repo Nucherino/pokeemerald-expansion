@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "7e129c9213b9068c5d9d892a356e7a4e0caec989",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which wrote none of it) at 7e129c92: Five story parts appended, older jobs untouched. Candidate, base, ROM and slots match the passed build. Owner's words and day copy the sixth landing's, matching O82 and O83's option (its last sentence omitted, about simulator and player jobs). Only these five checks on five machines newly start.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2026-12-31T17:39:11Z"
+}
