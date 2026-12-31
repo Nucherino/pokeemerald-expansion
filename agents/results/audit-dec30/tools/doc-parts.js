@@ -13,7 +13,8 @@ const SCRATCH = '/path/to/scratch'
 const MAIN = '/home/user/pokeemerald-expansion'
 const A = args
 const T = A.ticket
-const WT = `/home/user/wt/${T.id}`
+const WT = A.worktree || `/home/user/wt/${T.id}`
+const BR = A.branch || `t/${T.id}`
 // the seat documentation-architectural of agents/config/models.yaml: its model and effort are given at the start
 const WRITER = { agentType: 'doc-keeper', model: 'sonnet', effort: 'high' }
 
@@ -55,7 +56,7 @@ const TURNS = `YOUR SEAT ENDS YOU AT 60 TURNS, WITHOUT A WARNING AND WITHOUT YOU
 
 const LIMITS = `LIMITS:
 - ${A.machine || ''}
-- Work only in your worktree ${WT} (branch t/${T.id}); start every command there. Never change anything in ${MAIN} (the main checkout) or in another worktree. Change only the files the ticket's \`paths\` name.
+- Work only in your worktree ${WT} (branch ${BR}); start every command there. Never change anything in ${MAIN} (the main checkout) or in another worktree. Change only the files the ticket's \`paths\` name.
 - Never \`make\`, never an emulator, nothing under tests/play/, no simulator, nothing under agents/players/ outside a made-up folder behind stand-ins. Start no agent, no session, no scheduled task; never the \`claude\` program.
 - Do not run the writing words of agents/tickets/ticket.py (new, propose, set, yes, move, log, section, board); edit no ticket and not the board.
 - Never push, never \`git config\`, never \`git worktree add\`, never a copy or a clone of this repository (made-up repositories of a few files only). Scratch files only under ${SCRATCH}/${T.id}-k/, at most 50 MB; leave no process running.
@@ -64,7 +65,7 @@ const LIMITS = `LIMITS:
 function writePrompt(part, earlier) {
   return `You are the documents writer ${part.who} (the doc-keeper seat) for PART ${part.n} of ${A.parts.length} of the ticket ${T.id}: ${T.what}
 
-Your worktree: ${WT} (branch t/${T.id}, made from commit ${A.base}${earlier.length ? '; it already holds the commits of the writers of the earlier parts: keep them, and commit on top' : ''}). The ticket: ${T.file} in that worktree; read its What, Proposed change and Accepted when, and the lines of its Log that speak of YOUR sentences only.
+Your worktree: ${WT} (branch ${BR}, made from commit ${A.base}${earlier.length ? '; it already holds the commits of the writers of the earlier parts: keep them, and commit on top' : ''}). The ticket: ${T.file} in that worktree; read its What, Proposed change and Accepted when, and the lines of its Log that speak of YOUR sentences only.
 
 YOUR SENTENCES: the numbered points ${part.sentences.join(', ')} of the notes file, and no others.${earlier.length ? '\nWhat the writers before you did (for your information; do not redo it):\n' + earlier.map(e => `- part ${e.n}: ${e.log_line}`).join('\n') : ''}
 
@@ -80,7 +81,7 @@ Your report (the structured form): done; a short report; your commits; one entry
 function reviewPrompt(writes) {
   return `You are a code-reviewer for the documents ticket ${T.id}: ${T.what}
 
-You wrote none of it. The change: in ${WT}, the commits of branch t/${T.id} since ${A.base} (git -C ${WT} diff ${A.base} HEAD). The ticket: ${T.file} in that worktree; read its Log too. It was written in ${A.parts.length} parts by ${A.parts.length} writers, one after another.
+You wrote none of it. The change: in ${WT}, the commits of branch ${BR} since ${A.base} (git -C ${WT} diff ${A.base} HEAD). The ticket: ${T.file} in that worktree; read its Log too. It was written in ${A.parts.length} parts by ${A.parts.length} writers, one after another.
 
 What the writers reported, sentence by sentence:
 ${writes.map(w => `PART ${w.n} (${w.who}): ${w.out.report}\n` + w.out.sentences.map(s => `  ${s.n}. [${s.state}] ${s.sentence}\n     tried: ${s.tried}`).join('\n') + (w.out.found.length ? '\n  found: ' + w.out.found.join(' | ') : '')).join('\n')}
@@ -97,7 +98,7 @@ Verdict accept, fix or reject. A sentence that is untrue, or says more than the 
 function fixPrompt(findings) {
   return `You are the documents writer ${A.fixer} (the doc-keeper seat). A reviewer read the documents ticket ${T.id} (${T.what}) and found what is listed below. Put right every must-fix and should-fix finding, and nothing else.
 
-Your worktree: ${WT} (branch t/${T.id}; it holds the writers' commits since ${A.base}: keep them, commit on top). The ticket: ${T.file} in that worktree.
+Your worktree: ${WT} (branch ${BR}; it holds the writers' commits since ${A.base}: keep them, commit on top). The ticket: ${T.file} in that worktree.
 
 The findings:
 ${findings.map((f, i) => `${i + 1}. [${f.severity}] ${f.where}: ${f.what}\n   evidence: ${f.evidence}`).join('\n')}
