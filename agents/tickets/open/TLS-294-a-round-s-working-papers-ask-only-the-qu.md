@@ -3,20 +3,20 @@ id: TLS-294
 team: tools
 owner_team: engineering
 title: A round's working papers ask only the quick checks
-status: proposed
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2026-12-31: Heavily recommended: yes [The option's text: "Quick checks only for that folder. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card on Dec 31, answered at 16:44 UTC.]
 size: small
 seen: 1
 found_by: The orchestrator, Dec 31, 2026: what the trial of three real games showed, and the push gate's question on working papers
 evidence: agents/config/test-routing.yaml (`agents/work/` is named for Markdown pages only); on Dec 31 a list in `agents/work/ideas-1/` made the landing ask all 19 checks, the story check too, until it was turned into a page
 depends_on: -
-paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/WORKFLOWS.md
-assignee: -
+paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/WORKFLOWS.md, docs/ops/reference/
+assignee: coder
 reviewer: -
-tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py
+tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_reference; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
 
@@ -40,3 +40,9 @@ second party gives its word.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-h.md.
+- 2026-12-31, orchestrator: paths set to 'agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/WORKFLOWS.md, docs/ops/reference/' (it was 'agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/WORKFLOWS.md').
+- 2026-12-31, orchestrator: tests set to 'cd agents/orchestrator/tests && python3 -m unittest test_routing test_reference; python3 agents/orchestrator/check_config.py' (it was 'python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py').
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes [The option's text: "Quick checks only for that folder. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card on Dec 31, answered at 16:44 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 16:44 UTC
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built first; TLS-289 follows in the same worktree, by the same coder, because both change the same table

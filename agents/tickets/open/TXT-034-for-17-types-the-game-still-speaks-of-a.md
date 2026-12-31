@@ -3,11 +3,11 @@ id: TXT-034
 team: text
 owner_team: player-experience
 title: For 17 types the game still speaks of a green Pokémon in the sky
-status: proposed
+status: approved
 resume: -
 priority: high
-needs_owner: no
-owner_yes: -
+needs_owner: yes
+owner_yes: 2026-12-31: Heavily recommended: yes [The option's text: "The next session corrects them with its first bug fix. The new story may replace those scenes later." Asked by question card on Dec 31, answered at 16:44 UTC.]
 size: small
 seen: 3
 found_by: The orchestrator, Dec 31, after the audit's end: the trial, four documents, and the faults of the game that the idea round confirmed
@@ -45,3 +45,6 @@ and is not part of this.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-d.md.
 - 2026-12-31, orchestrator: section 'What' written.
+- 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes [The option's text: "The next session corrects them with its first bug fix. The new story may replace those scenes later." Asked by question card on Dec 31, answered at 16:44 UTC.]"
+- 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 16:44 UTC

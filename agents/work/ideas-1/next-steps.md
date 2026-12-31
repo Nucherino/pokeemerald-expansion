@@ -78,7 +78,8 @@ with `proposals`.
 
 **3. Five answers** to all three papers, side by side. Each agent also reads the brief and its papers' parts of `checks.md`. Store them,
 in the table's order, as `answer-maps.md`, `answer-balance.md`, `answer-engineering.md`, `answer-text.md` and `answer-look.md`: the reviews
-below name them.
+below name them. Say in each launch that the proposals form of its role file does not apply: it hands in what the table names, as one page
+in SCRATCH, and its report gives the path and at most ten lines.
 
 | Seat, role file, model, report by | Reads beside the three papers | Hands in |
 |---|---|---|

@@ -70,10 +70,15 @@ checkout. Or undo by hand: `git restore agents/tickets` (when nothing else there
 
 - Killed during the checks: the change is left staged, and the next run says that the checkout has changes.
   `git status` shows them. To undo, `git read-tree -m -u $(git write-tree) HEAD`; where that names a file as not up
-  to date (a check rewrote it), `git restore` that file first. Then run again. This unstages all that is staged.
+  to date (a check rewrote it), `git restore` that file first. Then run again. This unstages all that is staged. Where
+  `git status` names only files under `agents/tickets/` and `git log -1` shows the commit, it is the next case.
 - Killed after the commit: the next run says that the branch holds the change already (or that the ticket is in
-  `review`: then only the ticket files are left to commit), and `git log -1` shows the commit. Take it back with `git reset --keep HEAD~1` (after `git restore agents/tickets`, if ticket calls were
-  made) and run again.
+  `review`: then only the ticket files are left to commit), and `git log -1` shows the commit. Take it back with
+  `git reset --keep HEAD~1` (after `git restore agents/tickets`, if ticket calls were made) and run again.
+
+**`NOT taken back`**: somebody else's commit stands above the change's, so the change stays on the branch while its
+ticket is still at work. Either type the ticket's calls by hand (`python3 agents/tickets/ticket.py log` and `move`, with
+`--commit` and the id the message names), or take that one commit back with `git revert ID` and run again.
 
 ## `proposal-round.js`
 
