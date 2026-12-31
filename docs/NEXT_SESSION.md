@@ -105,11 +105,11 @@ An older commit that a page names needs the whole history (`git fetch --unshallo
 
 Read later, when a step needs it: `agents/teams/README.md` ("A proposal round", "The cycle") and
 `agents/orchestrator/workflows/README.md` before the first agents start; `agents/config/models.yaml` with them;
-`agents/tickets/BOARD.md` and `agents/tickets/README.md` before tickets are filed; the rest of `docs/DESIGN.md` before a boss or
-a screen is changed; `docs/WORKFLOWS.md` (a long page: its part on the thing you are about to do); `app/README.md` ("Changing
-the game: where each thing is") before a change is planned; a team's brief in `agents/teams/` before you judge that team's
-work. You read neither `agents/results/agent_reports.md` nor `gym_attempts.md` whole; the audit's folder
-`agents/results/audit-dec30/` is a record, not a reading list.
+`agents/tickets/BOARD.md` and `agents/tickets/README.md` before tickets are filed; the rest of `docs/DESIGN.md` before a
+boss or a screen is changed; `docs/WORKFLOWS.md` (a long page: its part on the thing you are about to do);
+`app/README.md` ("Changing the game: where each thing is") before a change is planned; a team's brief in `agents/teams/`
+before you judge that team's work. You read neither `agents/results/agent_reports.md` nor `gym_attempts.md` whole; the
+audit's folder `agents/results/audit-dec30/` is a record, not a reading list.
 
 A script's head says what it does: read it before you run the script, for several of them start paid work or write
 stored files when run. Do not trust old command examples without checking current source and docs. Current
@@ -151,12 +151,13 @@ sources, 50 rows of art with its rights, tables made by scripts. Everything lies
 
 - `campaign-facts.md`: the measured facts a campaign starts from (levels, places, open threads, costs, what other
   hacks do, what nobody knows). A second agent checked it. The first page for every lead.
-- `campaign-brief.md`: what the three directions start from, two pages: the owner's words and answers, the limits every direction
-  keeps, the places and threads there are, the form of a direction paper.
+- `campaign-brief.md`: what the three directions start from, two pages: the owner's words and answers, the limits every
+  direction keeps, the places and threads there are, the form of a direction paper.
 - `answers/`: five more papers of that afternoon on what a campaign depends on: how each type gets to level 100
-  (`levels-by-type.md`), which closed places can be used as they are (`places-ready.md`), every scene and line that tells
-  today's plot (`story-lines.md`), which reported faults are real (`doubtful-faults.md`), which fights and stops cannot be
-  avoided (`forced-fights.md`, with its model of the walk as text). Their own `checks.md` says what in them was wrong.
+  (`levels-by-type.md`), which closed places can be used as they are (`places-ready.md`), every scene and line that
+  tells today's plot (`story-lines.md`), which reported faults are real (`doubtful-faults.md`), which fights and stops
+  cannot be avoided (`forced-fights.md`, with its model of the walk as text). Their own `checks.md` says what in them
+  was wrong.
 - `checks.md`: what five checkers found. **Where a paper and this page differ, this page is right.** Whoever reads a
   paper reads its part here too.
 - `open.md`: 325 points the writers did not reach or could not know, one table a team.
@@ -213,48 +214,50 @@ done. "Found" names the strongest points, each with its paper in `agents/work/id
 **1. STORY (prefix STY).** *Asked:* at least three coherent campaign directions: **A** a conservative expansion that
 keeps most of the structure, strengthens weak sections and improves the villains' and legendaries' arcs; **B** a
 substantial one with more chapters, places, bosses and events, guardians, Totem and legendaries moved where they serve
-it, Gyms only if justified; **C** an ambitious one that restructures more of Hoenn, with a larger map, a deeper
-villain story and perhaps another order of the great events. Each includes premise, themes, opening, early, mid and
-late campaign, villain progression, rival and Wally, the mentor's role, guardians, Totem, legendaries, locations,
-bosses, gyms, level curve, League structure, estimated additional gameplay, how all 18 types stay coherent, and the
-Champion's ending; a milestone table with verified current levels, proposed levels, added content and purpose; the
-side effects on Badges, field moves, wild levels, mentors, quests, boss bands, flags and saves; and fights without a
-Badge compared with new Gyms. Do not add gyms merely to increase Badge count. *Found:* the villains' motives are told
-and hardly ever shown, and nothing is lost for good; the mentor never speaks of them; the type's legendary is mostly a
-change of name; today's plot stands in some 100 scenes, and between 98 (A, an estimate) and 543 text boxes (C) cannot stay as
-they are; the rival and Wally are missing from the storm; Birch's study has no midpoint; the stretch from Badge
-4 to 5 is one step, the one from 7 to 8 holds 14 of 53. The calmest gap with every field move in hand is between Juan
-and Victory Road. In a few voices, mostly search extracts, dark events are accepted when they leave a mark. *Next:* the three directions ("Execution
-sequence").
+it, Gyms only if justified; **C** an ambitious one that restructures more of Hoenn, with a larger map, a deeper villain
+story and perhaps another order of the great events. Each includes premise, themes, opening, early, mid and late
+campaign, villain progression, rival and Wally, the mentor's role, guardians, Totem, legendaries, locations, bosses,
+gyms, level curve, League structure, estimated additional gameplay, how all 18 types stay coherent, and the Champion's
+ending; a milestone table with verified current levels, proposed levels, added content and purpose; the side effects on
+Badges, field moves, wild levels, mentors, quests, boss bands, flags and saves; and fights without a Badge compared with
+new Gyms. Do not add gyms merely to increase Badge count. *Found:* the villains' motives are told and hardly ever shown,
+and nothing is lost for good; the mentor never speaks of them; the type's legendary is mostly a change of name; today's
+plot stands in some 100 scenes, and between 98 (A, an estimate) and 543 text boxes (C) cannot stay as they are; the
+rival and Wally are missing from the storm; Birch's study has no midpoint; the stretch from Badge 4 to 5 is one step,
+the one from 7 to 8 holds 14 of 53. The calmest gap with every field move in hand is between Juan and Victory Road. In a
+few voices, mostly search extracts, dark events are accepted when they leave a mark. *Next:* the three directions
+("Execution sequence").
 
 **2. MAPS (prefix MAP).** *Asked:* story defines what the campaign needs, maps where it stands: for every new place a
-purpose, a position, connections, what opens it, events, optional corners, a look of its own, its tiles, its effort
-and what it means for all 18 types. *Found:* eight towns have a face, Littleroot, Oldale, Petalburg and Verdanturf are
+purpose, a position, connections, what opens it, events, optional corners, a look of its own, its tiles, its effort and
+what it means for all 18 types. *Found:* eight towns have a face, Littleroot, Oldale, Petalburg and Verdanturf are
 mostly a stop, and no town keeps a mark of anything that happened; much of the sea is distance; 43 of 109 dungeon maps
 share one set of cave tiles. Many places could carry a chapter without new tiles: `campaign-facts.md`, part 3, lists
-them with size, way in and what they lack; most closed places can be walked as they are, and only a way in is missing. *Next:* a place for each chapter of each direction, and one sketch for
-each: `python3 agents/orchestrator/map_sketch.py` draws a plan written as text, `map_table.py --draw` draws a map that
-exists, `map_check.py` finds doors, edges and people that do not fit.
+them with size, way in and what they lack; most closed places can be walked as they are, and only a way in is missing.
+*Next:* a place for each chapter of each direction, and one sketch for each: `python3 agents/orchestrator/map_sketch.py`
+draws a plan written as text, `map_table.py --draw` draws a map that exists, `map_check.py` finds doors, edges and
+people that do not fit.
 
 **3. TEXT (prefix TXT).** *Asked:* a voice for each character, a tone guide, sample dialogue for each direction, and
 what to rewrite. Story owns the narrative; Text owns its expression. No game text is rewritten before the owner has
-chosen a direction. *Found:* the hack's own scenes carry the story (Wally, Norman, the villains' speeches); 100 of the 122
-lines that bosses say during a fight fill the type's name into one formula ("FIRE types"); the mentor's tips are one voice for all 18; no early scene introduces the quest
-log, and nothing in the game says that experience is scaled, that there is no level cap or that shinies of the type are
-twice as likely; the League's demands are told only after Badge 8; the mentor's Gym advice was not made again after
-the bosses changed on Dec 29. *Next:* one page of voices; the samples.
+chosen a direction. *Found:* the hack's own scenes carry the story (Wally, Norman, the villains' speeches); 100 of the
+122 lines that bosses say during a fight fill the type's name into one formula ("FIRE types"); the mentor's tips are one
+voice for all 18; no early scene introduces the quest log, and nothing in the game says that experience is scaled, that
+there is no level cap or that shinies of the type are twice as likely; the League's demands are told only after Badge 8;
+the mentor's Gym advice was not made again after the bosses changed on Dec 29. *Next:* one page of voices; the samples.
 
-**4. BALANCE (prefix BAL).** *Asked:* first the game as it is (done), then the chosen campaign: its progression, the
-27 cells for the bosses it touches, and the League at normal progression, at level, 1-2 and 3-4 below, with a full
+**4. BALANCE (prefix BAL).** *Asked:* first the game as it is (done), then the chosen campaign: its progression, the 27
+cells for the bosses it touches, and the League at normal progression, at level, 1-2 and 3-4 below, with a full
 level-100 team and a mixed one. Do not merely raise all levels, buff one Pokémon to patch every weakness, or assign a
 legendary to counter a boss. *Found:* of 542 judged cells 261 lie inside the owner's bands, 185 are easier and 96
 harder, but only 90 are settled; Gyms 1 to 3 punish a neutral team three or four levels under (36 percent against 50 to
-65); the worst fights at level are Psychic against Wally in Mauville (13 percent) and Grass against Winona (17
-percent); the League leans easy for a team below its level. With all of today's trainers beaten and new ones (three
-Pokémon each) at the team's own level, a team of six needs about 72 to 105 more of them after Juan for level 90 and 117
-to 162 for level 100, by the species' growth rate (an erratic one 26 and 45, a fluctuating one 149 and 235), and nearly
-twice as many where they stand at level 62; nearly the whole roster needs 900 to 2,300. The game gives 16 Rare Candies
-before the League. A team that fights only what cannot be walked past is about level 57 at Sidney, ten under him. No win rate exists for a League of 90 or more. *Next:* each direction's curve with
+65); the worst fights at level are Psychic against Wally in Mauville (13 percent) and Grass against Winona (17 percent);
+the League leans easy for a team below its level. With all of today's trainers beaten and new ones (three Pokémon each)
+at the team's own level, a team of six needs about 72 to 105 more of them after Juan for level 90 and 117 to 162 for
+level 100, by the species' growth rate (an erratic one 26 and 45, a fluctuating one 149 and 235), and nearly twice as
+many where they stand at level 62; nearly the whole roster needs 900 to 2,300. The game gives 16 Rare Candies before the
+League. A team that fights only what cannot be walked past is about level 57 at Sidney, ten under him. No win rate
+exists for a League of 90 or more. *Next:* each direction's curve with
 `python3 agents/orchestrator/level_curve.py --plan FILE`; the study of the League against a level-100 team.
 
 **5. SPRITES (prefix SPR).** *Asked:* a complete inventory, classed keep, technical, palette or position correction,
@@ -276,27 +279,28 @@ UI-021, UI-024, UI-026. *Next:* a quest log with chapters, in three looks.
 **7. ANIMATION (prefix ANI).** *Asked:* every move's animation in an inventory, classed keep, minor polish, impact and
 readability, timing, type identity, major redesign or investigate; more effects are not assumed to be better; a trial
 build with before and after, never merged before the owner's pick. *Found:* the inventory is whole: every move that a
-Pokémon learns, is taught or that a trainer's Pokémon has, 751 of them. 180 stand in two papers, the other 571 were read the same
-afternoon (`audit/animation-3-every-other-move.md` with its seven tables; three in four read well and stay; 79 were judged from
-their script alone; Struggle, Max and Z-moves were not looked at). Weight does not follow
-power: Wood Hammer, Stone Edge, Hydro Pump, Outrage, High Jump Kick and Body Slam stay small marks; Disarming Voice and
-Facade show nothing on the target; Ice's clips run 4.7 seconds in the middle against Normal's 1.5. Nothing is broken, but
-Hammer Arm's grey fist looks so (ANI-034). The options hold BATTLE SPEED FAST, which nobody has tested. *Next:* weight by
-power as one change, shown on five moves before and after; then the ten moves that gain most.
+Pokémon learns, is taught or that a trainer's Pokémon has, 751 of them. 180 stand in two papers, the other 571 were read
+the same afternoon (`audit/animation-3-every-other-move.md` with its seven tables; three in four read well and stay; 79
+were judged from their script alone; Struggle, Max and Z-moves were not looked at). Weight does not follow power: Wood
+Hammer, Stone Edge, Hydro Pump, Outrage, High Jump Kick and Body Slam stay small marks; Disarming Voice and Facade show
+nothing on the target; Ice's clips run 4.7 seconds in the middle against Normal's 1.5. Nothing is broken, but Hammer
+Arm's grey fist looks so (ANI-034). The options hold BATTLE SPEED FAST, which nobody has tested. *Next:* weight by power
+as one change, shown on five moves before and after; then the ten moves that gain most.
 
 **8. BUGS (prefix BUG).** *Asked:* now the known faults sorted; after a build the story, flags, doors, softlocks,
 trainers, quest log, type rules, legendaries, saves and all 18 variants, each fault with a case that can be repeated.
-*Found:* the engine has room for a much longer campaign; all 864 trainer ids are taken, 30 of them could be used
-again, and raising the limit breaks today's saves; the save test sees only the sizes; no check walks the story in
-order. Fifteen faults of today's game stand at the end of `checks.md`; the one that costs a player something is BUG-021 (below). *Next:* what each direction needs from the
-engine, and a test plan for it.
+*Found:* the engine has room for a much longer campaign; all 864 trainer ids are taken, 30 of them could be used again,
+and raising the limit breaks today's saves; the save test sees only the sizes; no check walks the story in order.
+Fifteen faults of today's game stand at the end of `checks.md`; the one that costs a player something is BUG-021
+(below). *Next:* what each direction needs from the engine, and a test plan for it.
 
-**9. DOCS (prefix DOC).** Run when meaningful changes warrant it, not just to create activity. *Found:* where a
-finished hack may be shown decides who can find it: the largest forum's rules, as a web search shows them, turn away
-text and art made with AI and allow very little code of that kind, so this hack would not pass as it is; another large
-site takes such a hack with a form that says so. The owner can read those
-rules in a browser (`pages-for-the-owner.md`, the first three rows) before anything is shown there. *Next:* for the chosen direction the list of pages it
-touches, how the documents are best ordered then, and what the showcase should say. Public showcase wording and releases require owner approval.
+**9. DOCS (prefix DOC).** Run when meaningful changes warrant it, not just to create activity. *Found:* where a finished
+hack may be shown decides who can find it: the largest forum's rules, as a web search shows them, turn away text and art
+made with AI and allow very little code of that kind, so this hack would not pass as it is; another large site takes
+such a hack with a form that says so. The owner can read those rules in a browser (`pages-for-the-owner.md`, the first
+three rows) before anything is shown there. *Next:* for the chosen direction the list of pages it touches, how the
+documents are best ordered then, and what the showcase should say. Public showcase wording and releases require owner
+approval.
 
 ### Cross-team coordination
 
@@ -317,9 +321,10 @@ then in detail for the chosen one alone, so that nobody works out what the owner
 **Track 1: the campaign.**
 
 1. **The brief** stands ready: `campaign-brief.md` in `agents/work/ideas-1/`, two pages, written on Dec 31 from
-   `campaign-facts.md`: the owner's direction and answers, mandate 1 word for word, the limits every direction keeps, the places
-   and the open threads there are, what is not known, and the form of a direction paper (below). Read it, write the owner's
-   answers to the opening questions into it, change what you see differently. From then on it is yours to keep.
+   `campaign-facts.md`: the owner's direction and answers, mandate 1 word for word, the limits every direction keeps,
+   the places and the open threads there are, what is not known, and the form of a direction paper (below). Read it,
+   write the owner's answers to the opening questions into it, change what you see differently. From then on it is yours
+   to keep.
 2. **Three directions, side by side.** Three agents on the seat `player-experience.lead`, one for each of A, B and C
    of mandate 1, started with the Agent tool.
 3. **The other teams answer** all three papers: `art.environment-artist` finds a place for every chapter and draws one
@@ -328,13 +333,14 @@ then in detail for the chosen one alone, so that nobody works out what the owner
    `player-experience.research-analyst` writes one scene of each as sample dialogue, for two types;
    `art.art-director` says in a few lines for each what it asks of screens, pictures and animations.
 4. **The writers finish**: each gets the answers to its own paper and hands in the final text.
-5. **Review and QA**: two reviews for each direction (`engineering.code-reviewer` on the evidence, `balance.research-lead`
-   as the view of another owner team), then one `qa-release` over all three. A must-fix goes back to the paper's writer once.
+5. **Review and QA**: two reviews for each direction (`engineering.code-reviewer` on the evidence,
+   `balance.research-lead` as the view of another owner team), then one `qa-release` over all three. A must-fix goes
+   back to the paper's writer once.
 6. **The owner chooses** from one page for a phone: a table of ten rows at most that compares the three (premise, new
    chapters and places, villains, mentor and legendaries, bosses and Gyms, levels and the way to 100, hours, look and
-   screens, effort and risk, what a player loses), the three sketches, the three scenes, and your own recommendation with its
-   reason. The full table, with every item of mandate 1, stays in the round's folder. Each direction must be a coherent game,
-   not a collage. The owner may mix them.
+   screens, effort and risk, what a player loses), the three sketches, the three scenes, and your own recommendation
+   with its reason. The full table, with every item of mandate 1, stays in the round's folder. Each direction must be a
+   coherent game, not a collage. The owner may mix them.
 7. **In detail, for the chosen direction only.** First extend the brief to the whole campaign: premise, chapters,
    Badges, the order of bosses, events, places, type rules, levels, guardians and Totem, legendaries, villains, the
    League as the end, tone, look, open decisions. Then the leads write proposals small enough to be built and judged one
@@ -343,51 +349,53 @@ then in detail for the chosen one alone, so that nobody works out what the owner
 
 **The form of a direction paper** (2,400 words at most): the premise in three sentences and the themes; what it keeps,
 changes and adds; a table of chapters (after which Badge or event, where, what happens, which boss, new Gym or fight
-without a Badge, what it costs in ids, flags and maps, about how many hours; and for `level_curve.py --plan`: new trainers,
-Pokémon each, their level, the share that must be fought); a table of levels (each stretch's top
-level today and proposed, what is added there and why, the League; a team of six and nearly the whole roster at level
-100, each with its own way and its cost); two or three lines for each of these: the villains, the rival and Wally, the
-mentor, the guardians and the Totem, the legendaries, the League and the Champion's ending; what it touches (Badges,
-field moves, wild levels, quests, boss bands, flags, saves); how the 18 types keep a journey of their own; what it
-leaves out on purpose; its risks.
+without a Badge, what it costs in ids, flags and maps, about how many hours; and for `level_curve.py --plan`: new
+trainers, Pokémon each, their level, the share that must be fought); a table of levels (each stretch's top level today
+and proposed, what is added there and why, the League; a team of six and nearly the whole roster at level 100, each with
+its own way and its cost); two or three lines for each of these: the villains, the rival and Wally, the mentor, the
+guardians and the Totem, the legendaries, the League and the Champion's ending; what it touches (Badges, field moves,
+wild levels, quests, boss bands, flags, saves); how the 18 types keep a journey of their own; what it leaves out on
+purpose; its risks.
 
 **Track 2: improvements that fit any campaign.** It needs other agents and starts the same day.
 
 1. `art.lead` for sprites, animation and ui, `player-experience.lead` for text, `balance.lead` for today's bosses and
    `engineering.lead` for bugs and docs each read their teams' papers with their parts of `checks.md` and write a
-   proposals file: eight at most, the strongest first, and only what holds under each of A, B and C as mandate 1 defines them.
+   proposals file: eight at most, the strongest first, and only what holds under each of A, B and C as mandate 1 defines
+   them.
 2. One review for each file, and a second by the research lead of another owner team for a proposal of story, maps or
    balance that changes the campaign; then QA in two parts.
 3. You file them. The owner gets one list for the phone: a line each, what a player notices, what it costs, a picture
    where it is about a look.
-4. What the owner picks may be built while the campaign is still being designed, one team at a time, once the owner
-   has also said what share of the week building may use. Ask for that share together with the list: the 10 percent
-   cover ideas, reviews and directions only (O121). A picked change is then a round of its own (`agents/teams/README.md`, "A
+4. What the owner picks may be built while the campaign is still being designed, one team at a time, once the owner has
+   also said what share of the week building may use. Ask for that share together with the list: the 10 percent cover
+   ideas, reviews and directions only (O121). A picked change is then a round of its own (`agents/teams/README.md`, "A
    round"), beside this one.
 
-**The first thing to build is BUG-021**: a bug fix, which `CLAUDE.md` lets you build without asking. Say so in your first
-message with its rough cost (a tool change measured 3.8 million weighted tokens with everything around it; this one asks all
-19 checks); it counts inside the 10 percent. Stop if the owner says to wait. A legendary that leaves the fight by itself
-(Golisopod in Marine Cave does so at half its HP) is gone for good, as if it had been beaten; the change is seven short scripts.
-Its build and its checks never run beside a simulation. Tell the owner when it is on `dev`, and ask then whether saved games in
-which it has happened should get their Pokémon back (nobody needs it if the next version starts new).
+**The first thing to build is BUG-021**: a bug fix, which `CLAUDE.md` lets you build without asking. Say so in your
+first message with its rough cost (a tool change measured 3.8 million weighted tokens with everything around it; this
+one asks all 19 checks); it counts inside the 10 percent. Stop if the owner says to wait. A legendary that leaves the
+fight by itself (Golisopod in Marine Cave does so at half its HP) is gone for good, as if it had been beaten; the change
+is seven short scripts. Its build and its checks never run beside a simulation. Tell the owner when it is on `dev`, and
+ask then whether saved games in which it has happened should get their Pokémon back (nobody needs it if the next version
+starts new).
 
-Other small faults lie ready in the tickets. Two a player meets: TXT-034 (for 17 types the game still speaks of a green Pokémon in
-the sky) and TXT-035 (three lines a player can catch the game out on). Two no player meets: BUG-019 (the players' tool names a
-Pokémon wrongly) and BUG-020 (comments in the code); they go with the next change of their files. SPR-013 (Water's mentor
-stands on dry floors as a swimmer) needs the owner's pick from pictures.
+Other small faults lie ready in the tickets. Two a player meets: TXT-034 (for 17 types the game still speaks of a green
+Pokémon in the sky) and TXT-035 (three lines a player can catch the game out on). Two no player meets: BUG-019 (the
+players' tool names a Pokémon wrongly) and BUG-020 (comments in the code); they go with the next change of their files.
+SPR-013 (Water's mentor stands on dry floors as a swimmer) needs the owner's pick from pictures.
 
-**How a step is run.** `next-steps.md` in the round's folder holds it ready to copy: the round's `question` and `rules`, what each
-agent of track 1 reads and hands in, and the script's calls for track 2, tried with stand-ins on Dec 31. The steps `proposals`,
-`review` and `qa` run with `agents/orchestrator/workflows/proposal-round.js` and the Workflow tool, fewer than ten agents a run.
-The script has no step for a long paper, and its QA asks for the form of a ticket: the direction papers, the answers and their
-QA come from agents started with the Agent tool. Give an agent its seat's model where that differs from its role file
-(`agents/config/models.yaml`), and the turn by which it reports.
+**How a step is run.** `next-steps.md` in the round's folder holds it ready to copy: the round's `question` and `rules`,
+what each agent of track 1 reads and hands in, and the script's calls for track 2, tried with stand-ins on Dec 31. The
+steps `proposals`, `review` and `qa` run with `agents/orchestrator/workflows/proposal-round.js` and the Workflow tool,
+fewer than ten agents a run. The script has no step for a long paper, and its QA asks for the form of a ticket: the
+direction papers, the answers and their QA come from agents started with the Agent tool. Give an agent its seat's model
+where that differs from its role file (`agents/config/models.yaml`), and the turn by which it reports.
 
-An agent started by hand saves its paper in a scratch folder and reports the path, so that you copy a file and do not write the
-text out again; the script's agents hand theirs in with the report. After every step: the texts into the round's folder, a line
-in its `ledger.md` and in `docs/HANDOFF.md` on where the round stands, `python3 agents/orchestrator/research_check.py
-agents/work/ideas-1`, a commit, and a push of the session's branch.
+An agent started by hand saves its paper in a scratch folder and reports the path, so that you copy a file and do not
+write the text out again; the script's agents hand theirs in with the report. After every step: the texts into the
+round's folder, a line in its `ledger.md` and in `docs/HANDOFF.md` on where the round stands,
+`python3 agents/orchestrator/research_check.py agents/work/ideas-1`, a commit, and a push of the session's branch.
 
 **Tickets** (the draft's Phase 8). Team leads do not run `ticket.py`; you import proposal files in the main checkout.
 For each proposal: verify the format (`agents/tickets/README.md`, "A proposals file"), look for the same thing among
@@ -397,36 +405,38 @@ the open and closed tickets, confirm evidence, paths, tests, owner requirement a
 issues, or approve on the owner's behalf. Use `needs_owner: yes` for story, balance, maps, new art, sprite
 replacements, animation, UI redesigns, wild availability, gameplay systems and public showcase changes.
 
-**The opening questions.** `docs/HANDOFF.md` says which of them the owner has answered. Ask what is open once, in these words,
-together with the `/usage` reading and the wish that the owner opens three pages of `pages-for-the-owner.md`: why players drop
-a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows 4, 6 and 7).
+**The opening questions.** `docs/HANDOFF.md` says which of them the owner has answered. Ask what is open once, in these
+words, together with the `/usage` reading and the wish that the owner opens three pages of `pages-for-the-owner.md`: why
+players drop a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows 4, 6 and 7).
 
-1. "The next version will be much bigger. May it start as a new game, so that today's saved games no longer load? *A (heavily
-   recommended):* yes; only then is there room for many more trainers and places. *B:* no, old saves must load; then about 30
-   new trainers fit, one short chapter. *C:* one small update that keeps the saves first, then the big version starts new."
-   Without an answer: work by A, and say in each direction what B would cost it.
-2. "Which Pokémon should be able to reach level 100 before the League? *A (usual):* your team of six. *B (best for this hack):*
-   your six through the story, and a quicker way, which anyone may skip, to raise the others. *C:* every Pokémon of your type, by
-   fighting alone: about a thousand more trainer fights, or two." Whatever the answer, each direction shows both goals apart, a
-   team of six and nearly the whole roster, with what each costs. Without an answer: work by B.
-3. "May small mistakes in the text be put right now, before you choose the story? For 17 types, people still talk about a green
-   Pokémon in the sky, and three other lines say something wrong. *A (heavily recommended):* yes. *B:* only the green lines.
-   *C:* no, together with the new story." Without an answer: they wait.
-4. "May the tests of trainers, species and maps run by themselves before a push? The longer campaign changes just those files, and
-   today nobody is told when such a change breaks one of these tests. *A (heavily recommended):* yes, as a small check of half a
-   minute (TLS-289, its second way). *B:* yes, with the whole test folder, 8 to 16 minutes more for each such push. *C:* no, the
-   session runs them by hand." Without an answer: run them by hand before every push that changes one of those files.
-5. "May a round's lists and pictures be saved with the quick checks only? Today one list or picture in the folder of working
-   papers asks for every check, an hour and more, and nothing in that folder reaches the game. *A (heavily recommended):* yes
-   (TLS-294). *B:* leave it; they stay on the session's branch until a round ends. *C:* store lists as pages of text." Without
-   an answer: work by B.
+1. "The next version will be much bigger. May it start as a new game, so that today's saved games no longer load? *A
+   (heavily recommended):* yes; only then is there room for many more trainers and places. *B:* no, old saves must load;
+   then about 30 new trainers fit, one short chapter. *C:* one small update that keeps the saves first, then the big
+   version starts new." Without an answer: work by A, and say in each direction what B would cost it.
+2. "Which Pokémon should be able to reach level 100 before the League? *A (usual):* your team of six. *B (best for this
+   hack):* your six through the story, and a quicker way, which anyone may skip, to raise the others. *C:* every Pokémon
+   of your type, by fighting alone: about a thousand more trainer fights, or two." Whatever the answer, each direction
+   shows both goals apart, a team of six and nearly the whole roster, with what each costs. Without an answer: work by
+   B.
+3. "May small mistakes in the text be put right now, before you choose the story? For 17 types, people still talk about
+   a green Pokémon in the sky, and three other lines say something wrong. *A (heavily recommended):* yes. *B:* only the
+   green lines. *C:* no, together with the new story." Without an answer: they wait.
+4. "May the tests of trainers, species and maps run by themselves before a push? The longer campaign changes just those
+   files, and today nobody is told when such a change breaks one of these tests. *A (heavily recommended):* yes, as a
+   small check of half a minute (TLS-289, its second way). *B:* yes, with the whole test folder, 8 to 16 minutes more
+   for each such push. *C:* no, the session runs them by hand." Without an answer: run them by hand before every push
+   that changes one of those files.
+5. "May a round's lists and pictures be saved with the quick checks only? Today one list or picture in the folder of
+   working papers asks for every check, an hour and more, and nothing in that folder reaches the game. *A (heavily
+   recommended):* yes (TLS-294). *B:* leave it; they stay on the session's branch until a round ends. *C:* store lists
+   as pages of text." Without an answer: work by B.
 
 ### Player and simulator authorization
 
-First use existing player evidence. Propose a study only where it helps to judge story pacing, navigation,
-repetition, difficulty, party diversity, the mentor, level progression, dialogue, screens or engagement. For each
-state purpose, teams, number of games, types, the one model you ask for, player profile, interview questions, expected
-outcome, estimated cost, spending ceiling and stop criteria. Every player starts at the beginning of the game; starting from a
+First use existing player evidence. Propose a study only where it helps to judge story pacing, navigation, repetition,
+difficulty, party diversity, the mentor, level progression, dialogue, screens or engagement. For each state purpose,
+teams, number of games, types, the one model you ask for, player profile, interview questions, expected outcome,
+estimated cost, spending ceiling and stop criteria. Every player starts at the beginning of the game; starting from a
 saved one is not approved. Do not assume simulator equals human play.
 
 Do not launch `fleet.sh play`, player rounds, simulator jobs, cloud fleets or any paid job outside existing approval.
@@ -436,24 +446,25 @@ something the tools read is in `docs/WORKFLOWS.md`, "Jobs and locks" and "Player
 `python3 agents/orchestrator/scheduler.py authorize`, and both reach `dev` before anything starts.
 
 **The play test tools were tried for real on Dec 31**: three games to the 2nd Badge on one cloud machine, Haiku at high
-effort, 12 to 16 minutes and 0.50 to 0.67 million weighted tokens each (`agents/results/trial-dec31/README.md`). Starting,
-ending, saving and collecting work. Nobody was interviewed, because the games were over before the interviewer's second look; since TLS-291 a game is
-asked as soon as it has something to tell, each at most three times an hour. A game that ends at an end Badge
-leaves no save of that Badge and sometimes no closing review (TLS-292). Before a round's games start, write its
-`agents/results/rounds/ROUND/round.json`: `aggregate.py` and the digests refuse to work without it.
+effort, 12 to 16 minutes and 0.50 to 0.67 million weighted tokens each (`agents/results/trial-dec31/README.md`).
+Starting, ending, saving and collecting work. Nobody was interviewed, because the games were over before the
+interviewer's second look; since TLS-291 a game is asked as soon as it has something to tell, each at most three times
+an hour. A game that ends at an end Badge leaves no save of that Badge and sometimes no closing review (TLS-292). Before
+a round's games start, write its `agents/results/rounds/ROUND/round.json`: `aggregate.py` and the digests refuse to work
+without it.
 
-**The standing yes for simulations** (the option the owner picked on Dec 31, 2026; ledger row O95): "A standing
-yes for simulator jobs on the session's own machine, through the queue, until Jan 7, 2027 (renewed by you after
-that). The cycle does not stop for a yes at this step." It covers a job that the queue starts on your own machine and
-nothing else. Plan it with `python3 agents/orchestrator/sim_jobs.py` and `--where here --yes-date 2026-12-31
---yes-until 2027-01-07`, and `--yes-words` with the owner's words of row O95; the whole line is in `docs/WORKFLOWS.md`,
-"Balance". In this phase it serves only a number
-nobody has (O124). Studies to propose: today's bosses and each direction's, the levels of the League, the
-27 cells, a level-100 team against the League, the mentor's advice, all 18 types. One of them needs no build and stands
-ready down to its command: today's League against teams 4 and 8 levels above its aces, the nearest stand-in for a
-level-100 team against aces at 95 and 90 (`next-steps.md`, "The number to get first"). Start it in your first half
-hour. A League at 90 or 95 needs changed teams and a build, so the owner's yes for the change first. Never rebuild the ROM while a
-simulation, a story check or a player runs, and never import `agents/sim/sim.py`: importing it starts the simulator.
+**The standing yes for simulations** (the option the owner picked on Dec 31, 2026; ledger row O95): "A standing yes for
+simulator jobs on the session's own machine, through the queue, until Jan 7, 2027 (renewed by you after that). The cycle
+does not stop for a yes at this step." It covers a job that the queue starts on your own machine and nothing else. Plan
+it with `python3 agents/orchestrator/sim_jobs.py` and `--where here --yes-date 2026-12-31 --yes-until 2027-01-07`, and
+`--yes-words` with the owner's words of row O95; the whole line is in `docs/WORKFLOWS.md`, "Balance". In this phase it
+serves only a number nobody has (O124). Studies to propose: today's bosses and each direction's, the levels of the
+League, the 27 cells, a level-100 team against the League, the mentor's advice, all 18 types. One of them needs no build
+and stands ready down to its command: today's League against teams 4 and 8 levels above its aces, the nearest stand-in
+for a level-100 team against aces at 95 and 90 (`next-steps.md`, "The number to get first"). Start it in your first half
+hour. A League at 90 or 95 needs changed teams and a build, so the owner's yes for the change first. Never rebuild the
+ROM while a simulation, a story check or a player runs, and never import `agents/sim/sim.py`: importing it starts the
+simulator.
 
 ### After the owner's picks (from track 2, or a chapter of the chosen direction): the cycle
 
@@ -469,8 +480,8 @@ Nothing but a bug fix is built before the owner has named the share of the week 
    before a release; each on the owner's own yes. While players play, nothing is built, and only the reading of code and
    research on the web go on; proposals wait until each team has read its part of the play test (O92).
 4. **Read it by team**, scripts first (`agents/teams/README.md`, "The cycle", step 6), then the next idea round begins
-   with what the players showed. The questions a proposal left open for players go into `questions.csv` of `agents/players/`;
-   show the owner that list with the request for the play test (TLS-264).
+   with what the players showed. The questions a proposal left open for players go into `questions.csv` of
+   `agents/players/`; show the owner that list with the request for the play test (TLS-264).
 
 ### Review and QA rules
 
@@ -489,27 +500,29 @@ Nothing but a bug fix is built before the owner has named the share of the week 
 10. A test, a check or a gate is never changed to make a failing run pass. A red check is put right before anything
     else.
 11. A command that works through a folder and everything below it gets an absolute path inside the agent's own folder.
-12. A file under `agents/results/` may not change once it is on `dev`: a running round's papers are kept in `agents/work/`.
-    Papers go to `dev` through the push gate when a step ends: `python3 agents/orchestrator/pre_push.py --list --base
-    origin/dev` says what is asked. In `agents/work/` only Markdown pages (`.md`) are cheap to push; a list, a picture or a plan
-    file there (`.csv`, `.png`, `.txt`) asks every check, the story check too. Keep those on the session's branch until the round
-    ends, and commit the pages for `dev` on a branch cut from `origin/dev`.
+12. A file under `agents/results/` may not change once it is on `dev`: a running round's papers are kept in
+    `agents/work/`. Papers go to `dev` through the push gate when a step ends:
+    `python3 agents/orchestrator/pre_push.py --list --base origin/dev` says what is asked. In `agents/work/` only
+    Markdown pages (`.md`) are cheap to push; a list, a picture or a plan file there (`.csv`, `.png`, `.txt`) asks every
+    check, the story check too. Keep those on the session's branch until the round ends, and commit the pages for `dev`
+    on a branch cut from `origin/dev`.
 13. Commit often and push the session's branch: the machine can go at any time.
 
 ### Budget and efficiency
 
 Ask the owner for a `/usage` reading at the start and count from there; the session cannot read the allowance itself.
-Report when a quarter, a half and three quarters of the 10 percent are used: by the average below that is at about 26, 53 and 79
-million. Count with `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE` (`docs/WORKFLOWS.md`, "Tickets"; its
-`--marks` are the audit's): FILE is the newest `.jsonl` under `~/.claude/projects/-home-user-pokeemerald-expansion/`, FOLDER is
-`subagents` in the folder of the same name beside it. Never state an allowance, a balance or a cost that was not measured: mark an estimate as one.
+Report when a quarter, a half and three quarters of the 10 percent are used: by the average below that is at about 26,
+53 and 79 million. Count with `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE` (`docs/WORKFLOWS.md`,
+"Tickets"; its `--marks` are the audit's): FILE is the newest `.jsonl` under
+`~/.claude/projects/-home-user-pokeemerald-expansion/`, FOLDER is `subagents` in the folder of the same name beside it.
+Never state an allowance, a balance or a cost that was not measured: mark an estimate as one.
 
 What Dec 30 and 31 measured, in weighted tokens of that script (the readings are in the audit's ledger, sections 8 and
-12): between the owner's six readings one percent of the week was 8.2 to 14.6 million, 10.5 million on average; a paper of `ideas-1` cost 0.5 to 1.5 million, a checker 0.9
-million; one built, reviewed and tested tool change 3.8 million with everything around it. Your own turns are the
-dearest thing, because each reads the whole conversation again: do several commands in one turn, leave reading to the
-seats, and read their summaries. The orchestrator's guess for this phase up to the choice of a direction is 40 to 60
-million, half of it your own turns.
+12): between the owner's six readings one percent of the week was 8.2 to 14.6 million, 10.5 million on average; a paper
+of `ideas-1` cost 0.5 to 1.5 million, a checker 0.9 million; one built, reviewed and tested tool change 3.8 million with
+everything around it. Your own turns are the dearest thing, because each reads the whole conversation again: do several
+commands in one turn, leave reading to the seats, and read their summaries. The orchestrator's guess for this phase up
+to the choice of a direction is 40 to 60 million, half of it your own turns.
 
 **The fable family has an allowance of its own.** On Dec 31 it ended at 198.9 million, nearly all of them the
 orchestrator's own turns, with about 70 percent of the week used. Ten seats need that family, yours among them. Count
@@ -525,13 +538,13 @@ merely repeating lead conclusions. Do not spend without improving decision quali
 ### Proposal quality standard
 
 Every meaningful proposal must answer: what is wrong or missing; what repository evidence proves it; what successful
-hacks do differently; what players value or criticize; what independent reviewers found; what exactly should change;
-why it is better than the alternatives; how it fits monotype; how it affects all 18 types; how it fits other teams'
+hacks do differently; what players value or criticize; what independent reviewers found; what exactly should change; why
+it is better than the alternatives; how it fits monotype; how it affects all 18 types; how it fits other teams'
 proposals; what it costs to build; its risks; what must happen first; how it will be tested; and what the owner must
 decide. `direction.md` says where each answer stands in a proposals file. The fifth does not exist while the lead
-writes: before you file a proposal, add the file of its reviews to its `evidence` line, under the path it will have at the
-round's end (`ideas-1/` in `agents/results/`). Reject or revise unsupported, duplicate, conflicting, non-monotype, needlessly complex,
-unlicensed, unapproved or untestable proposals.
+writes: before you file a proposal, add the file of its reviews to its `evidence` line, under the path it will have at
+the round's end (`ideas-1/` in `agents/results/`). Reject or revise unsupported, duplicate, conflicting, non-monotype,
+needlessly complex, unlicensed, unapproved or untestable proposals.
 
 ### Final output
 
@@ -543,9 +556,9 @@ question.
 What the repository holds at the end of the phase, decision-ready: a summary with the strongest direction, risks and
 owner decisions; the results team by team, with who led, researched, reviewed and tested; the three directions in one
 table; the table of levels, verified and proposed, with the way to level 100; the sources; the tickets with their IDs,
-priorities, needs-owner and dependencies; conflicts between teams; player and simulator requests with what each
-needs; the cost by team and role; the owner's decision list; and what was changed, which for the game is only what the
-owner picked. The round's papers move from `agents/work/ideas-1/` to a folder `ideas-1/` in `agents/results/` in one commit,
+priorities, needs-owner and dependencies; conflicts between teams; player and simulator requests with what each needs;
+the cost by team and role; the owner's decision list; and what was changed, which for the game is only what the owner
+picked. The round's papers move from `agents/work/ideas-1/` to a folder `ideas-1/` in `agents/results/` in one commit,
 its row goes into `agents/results/rounds.md`, and `docs/HANDOFF.md` is brought up to date.
 
 ### Final instruction
