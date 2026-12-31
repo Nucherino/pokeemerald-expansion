@@ -4,430 +4,204 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 00:22 UTC): the owner's audit of Dec 30 is in its last day on the branch
-`claude/nifty-ramanujan-kb2tzk`. `dev` is `531e5929`: four landings (the fourth at 22:23 UTC, `e9c480bd`), that
-landing's records, and the queue's entry for the simulator job's cloud run. `master` is untouched and takes `dev`
-once, at the end. The audit ends before the plan's week begins again (Dec 31, 19:00 UTC), with the final report,
-this handoff and a master prompt for the session after it. The blocks below this one are still true where this one
-does not say otherwise.**
-- **The one simulator job the owner approved has run both of its runs, and both passed.** On this machine at 18:45
-  UTC and on one cloud machine at 22:46 UTC (round `audit-dec30-sim-pool`, 20 seconds, exit code 0): the same 60
-  fights, the summary byte for byte the same file. The cloud machine found the push hook already set by the
-  environment's setup script. Its cost: about 0.15 million weighted tokens and two cents by the session's own
-  estimate. The full record is in `agents/results/audit-dec30/ledger.md`, section 9a. The owner's yes covered these
-  two runs and nothing more.
-- **A red check holds one push.** The commit that records the cloud run (`3c1c507b`: the queue's two events and the
-  round's files) is on the audit's branch (merged as `851cd7a2`) and NOT on `dev`: of its five checks
-  `orchestrator-tests` failed twice, each time at one test of `agents/orchestrator/tests/test_locks.py`, because
-  another agent's emulator ran on the machine at that minute. At `dev`'s state that test reads the machine's real
-  programs; TLS-127 corrected it on the audit's branch, and `dev` gets TLS-127 with the next landing. Both failed
-  records are kept under `agents/results/audit-dec30/evidence/`; nothing was changed to make the push go. To
-  finish: in the landing checkout, `python3 agents/orchestrator/pre_push.py --base 531e5929 --only
-  orchestrator-tests` while no emulator runs (`pgrep -af mgba` prints nothing), add the five records, push to
-  `dev`, merge `dev` back; or let it reach `dev` with the next landing. Until then `dev`'s queue shows that job as
-  handed out; the files are also on the machine's own branch (`claude/pool-slot-3`). (A ticket filed for this,
-  TLS-236, was rejected within minutes: its builder found that TLS-127 had already corrected the test.)
-- **The next landing: every check on the orchestrator's machine, the candidate pushed whole.** A check machine
-  reads the kinds' settings from `dev`, and the queue script since TLS-131 refuses `dev`'s present setting
-  (`sim-share` with one second try): on a check machine the new job runner ends with code 3 and runs nothing. The
-  first plan (push TLS-131's settings lines to `dev` first) does not work: QA showed (Dec 31) that `dev`'s own
-  tests expect the second try and that `dev`'s generated page would go stale, so that push would be refused. So no
-  check machine is started for the next landing: all 19 checks run on the orchestrator's machine at the candidate
-  (the story check whole, about 100 minutes; no emulator and no build beside it), and the push carries the second
-  party's words for every guard the change touches (`approvals` and `gate-inputs` for the settings file among
-  them). After that landing `dev` holds the new settings, and check machines can be used again.
-- **Tickets.** 116 of the audit's 161 are closed. **Closed on Dec 31, 00:22 UTC, on QA's word at `3674d175` (four
-  QA agents; a reviewer's second look for three tickets whose files later merges had changed; no must-fix in any
-  change; on `dev` with the next landing):** TLS-131 (a paid job's yes names its last day and the exact job; a
-  failed job of such a kind waits for the owner and has no second try; no players' job on a cloud machine before
-  one was measured), TLS-234 (the simulator's planner writes such a yes), TLS-215 (the guard names the scripts
-  the build runs), TLS-180 (a yes holds title, checks and files still), TLS-213 (no script may import the
-  simulator's file), TLS-217 (the QA seat cannot be a builder or reviewer), DOC-034 (the three briefs of the
-  cloud machines), TLS-224 (the round's collector and the job runner), TLS-133 (a replaced machine does not
-  overwrite saved games). **Merged and in review, for the next QA batch:** TLS-235 (a round's manifest counts
-  the caretakers' tokens from a file the orchestrator writes when it ends each machine's session), DOC-035 (the
-  owner's rules of Dec 30 in the guides: the standing list of what stays closed without the owner's dated yes is
-  now in `docs/WORKFLOWS.md`, "Jobs and locks"). **Also merged and in review:** TLS-157 (a players' job may name the Badge its games end at, `END_BADGE`),
-  TLS-232 (merged as `b5d40b8a`: the Badges and money that read wrongly after a lost fight
-  were a fault of the play tools, not of the game: the tools read the saved game while the game was moving it in
-  memory, as it does while it loads a map or starts a battle; they now wait, 600 frames at most, and then say
-  plainly that it cannot be read; its new play check failed 3 of 20 runs at first and was made certain by a
-  second coder; its three checks passed on the merged state) and DOC-025 (merged as `9205655e`:
-  before the owner picks, each animation proposal gets a trial build by an artist the orchestrator starts, in a
-  worktree of its own, never merged; the pick is the owner's dated yes on that proposal's ticket).
-  **Built and accepted by their reviewers, not merged yet (Dec 31, 01:25 UTC):** TLS-222 (the lock script's last
-  small points; in review on its code, its six documents are being written, then it is merged as one commit) and
-  TLS-216 (the spending approval's new form: checks in parts with no end day, a paid round by its own entry;
-  its documents are written after TLS-222's, because both change the same section of `docs/WORKFLOWS.md`). What
-  TLS-222 leaves, and a players' round must know: what outlived a players' program holds the players' lock until
-  it ends, also past the job's limit, and no script stops it. **In hand:** TLS-247 (two older tests that quote the
-  approval's earlier form follow the new one; TLS-216's own commit has those two tests red, and TLS-247 is merged
-  right after it), TLS-244 (a coder since 01:02 UTC), DOC-008 (the orchestrator's own records).
-  **Next:** TLS-130 and TLS-218 once TLS-216 is in review; builds stop at about 05:00 UTC, then the last QA batch,
-  the last documents and ONE landing. **Approved, not built yet:** TLS-128,
-  TLS-130, TLS-153, TLS-158, TLS-160, TLS-161, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-214, TLS-218,
-  TLS-219, TLS-221, TLS-223, TLS-225, TLS-229, TLS-230, TLS-231, the follow-ups of Dec 31 (TLS-237, TLS-238,
-  TLS-239, TLS-241, TLS-242, TLS-245, TLS-246), DOC-018, DOC-024, DOC-037, DOC-038 (three small sentences on
-  narrowed tests; before the first animation round), and DOC-036 (`CLAUDE.md`, at the end). **Approved, and by the owner's words not built in this audit:** TLS-156,
-  TLS-136, TLS-163 (first after it, O84). **Proposed:** TLS-159 (the owner decides with the numbers below),
-  TLS-208, TLS-210, TLS-211, TLS-220, and six that need the owner's yes: TLS-226, TLS-227, TLS-228, TLS-233,
-  TLS-240 (after a mistaken fresh start a restored saved game is never backed up again), TLS-243 (an authorized
-  players' job carries a digest of its settings).
-  Closed before, on Dec 30: TLS-143, TLS-127, TLS-212, TLS-132 (22:05 UTC, on QA's word; on `dev` with the next
-  landing). An older block below says the simulator's kind has one second try: on the audit's branch it has none
-  since TLS-131.
-- **The machine's disk filled once (Dec 31, about 00:13 UTC): 70 GB of worktrees.** A new worktree could not be
-  written; nothing tracked was damaged (the branch equals its pushed copy, the ticket check is clean). The
-  worktrees of closed tickets and of finished QA batches were removed (26 GB free afterwards). A worktree is
-  about 0.5 GB, a built one 0.9 GB: remove a ticket's worktree when the ticket closes.
-- **The fourth landing.** 18 checks on this machine, the story check in five parts: four on check machines, the
-  fifth here, because one machine stopped at a tool call that needs the owner's tap and was found half an hour
-  later. Look at a new machine's state a few minutes after its start. The five were archived after it.
-- **Two numbers the owner asked for.** Which model plays (O53, measured from round 4's stored evidence, no player
-  run): `agents/results/audit-dec30/player-models.md`; the decision is the owner's and comes in the final report.
-  What the simulator machines of Dec 28 to 29 cost (O80): the last row of `agents/results/rounds.md`: about 29.4
-  million weighted tokens and $49.51 by the sessions' own estimates for the 16 of 18 machines still listed, about
-  1.8 million a machine, two thirds of it cache reads.
-- **Budget.** This session's count stood at about 391 million weighted tokens at 22:18 UTC (with the machines it
-  paid for). The plan's line (90% of the week, O28) is at about 670 million of this count by the orchestrator's
-  estimate. Since 22:30 UTC: at most two builders and one writer at once, no second pass that a later ticket can
-  carry, tickets in the order of what the owner's large rounds need first, a count about every two and a half
-  hours, and new builds end between 04:00 and 08:00 UTC as the count says.
-- **Rules learned today, for whoever goes on.** A round's description (`round.json`) is written after `scheduler.py
-  plan` has named the slot (the cloud round's says slot 1, the record says 3; it is stored and stays). A cloud
-  session created from `dev` starts on `dev`: its launch text must tell it to make its slot's branch first (DOC-037
-  carries the brief's wording). A time in a record comes from a clock or a file read just before, never from
-  memory. A builder that plays the game in its worktree runs real emulators outside
-  the locks: at a commit without TLS-127 (`dev` until the next landing) the push gate's `orchestrator-tests` fails
-  beside one, so run it there only while none is alive. And before a ticket is filed for a failing test, compare
-  the failing commit with the audit's branch for that test's file.
-
-**Before that (Dec 30, 21:03 UTC): the owner's audit of Dec 30 is in its last day on the branch `claude/nifty-
-ramanujan-kb2tzk`. `dev` is `27f8bf6a` (three landings and two small pushes); a fourth landing is being cut now,
-with the story check in five parts on five fresh check machines. `master` is untouched and takes `dev` once, at the
-end. The audit ends before the plan's week begins again (Dec 31, 19:00 UTC), with the final report, this handoff and
-a master prompt for the session after it. The block below this one (19:09 UTC) is still true where this one does not
-say otherwise.**
-- **What the owner decided on Dec 30 between 19:29 and 20:21 UTC.** Nearly every open point: fifty-four answers,
-  each with its time and words in `agents/results/audit-dec30/ledger.md`, section 4 (O35 to O86), and each in one
-  line on `owner-questions-3.md` beside it. Still open there: point 34 (which tickets close on the reviewer's word),
-  46 (TLS-220), 47 (must a start by hand name a token bound), 48 (the standing yes for simulations on the
-  orchestrator's machine has no end day yet), and 10 (which model plays), which comes back with numbers from round
-  4's stored evidence.
-- **What the owner wants after the audit (O86).** Large player tests and battle simulations with every team, with
-  what other ROM hacks and forums say and the simulator's own numbers for difficulty. So the order of what is still
-  built: first what large rounds need, a bound for one game's cost (TLS-132, in its second round), the save guard
-  (TLS-133), a yes that names its job and its end day (TLS-131), the spending approval's new form (TLS-216: checks
-  in parts with no end day, a paid round by its own entry, more than five machines for a large round), then TLS-130
-  and TLS-157.
-- **The schedule (O60).** Tonight: the fourth landing, then the one simulator job once on one cloud machine, in a
-  round folder of its own (`audit-dec30-sim-pool`, O35). Until about 08:00 UTC on Dec 31: builds, three at once.
-  About 12:00: the last landing on `dev`. About 15:00: `master`, once, with all 19 checks recorded at that commit.
-  About 17:00: the final report. A ticket not built by then stays approved and is listed there.
-- **Tickets.** 103 of the audit's 144 are closed, each built by one party, read by a reviewer that did not build it
-  and found ready by QA that did neither (TLS-118 is the owner's own exception, O81). Closed at 21:02 UTC on QA's
-  word, on the audit's branch only: the spending approval covers the simulator's kind of job until Dec 31 19:00 UTC
-  (TLS-205); the job runner refuses a top-up that is not in the controlled mode (TLS-206); the guard over the
-  build's files names the game's make files (TLS-199); the ticket tool refuses to close a ticket of code without
-  QA's `ready` (TLS-172); the evidence check says "not run" for a stored file it cannot read (TLS-195); the settings
-  check faults more ways of writing a setting elsewhere (TLS-193). **In hand:** TLS-143 (a result file that is not
-  the machine's: code and documents accepted; merged after the landing's cut), TLS-127 (the locks do not take a
-  stranger for a job: code accepted at `4b06b6ca`; documents next), TLS-212 (the folder-command rule in every role
-  file: code accepted at `119afde3`; documents next), TLS-132 (second builder), DOC-008 (the orchestrator's own
-  records). **Approved, not built yet:** TLS-128, TLS-130, TLS-131, TLS-133, TLS-153, TLS-157, TLS-158, TLS-160,
-  TLS-161, TLS-180, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-213, TLS-214, TLS-215, TLS-216, TLS-217,
-  TLS-218, TLS-219, DOC-018, DOC-024, DOC-025, DOC-034, DOC-035, and DOC-036 (`CLAUDE.md`, at the end). **Approved,
-  and by the owner's words not built in this audit:** TLS-156 (saving at each Badge), TLS-136 (the simulator's
-  worker), TLS-163 (the animation check); they come first after it (O84). **Proposed:** TLS-159 (O53: measure
-  first), TLS-208, TLS-210, TLS-211, TLS-220.
-- **Paid, beyond the session's own agents.** The seat probe (ended); five check machines for the second landing
-  (archived at 20:28 UTC; each landing starts five fresh ones on the same five branch names, O47); the one simulator
-  job, which has run once, on this machine. No cloud simulator run yet, no player, no scheduled task. This session's
-  count stood at about 355 million weighted tokens at 20:53 UTC; the owner read 45% of the week at 20:14 UTC; the
-  plan's line (90% of the week, O28) is at about 670 million of this count by the orchestrator's estimate (the
-  ledger, section 8).
-- **Rules that changed today, for whoever goes on.** The owner is reached by a phone notification only when a step
-  cannot go on without them, and once when the final report is ready (O59). A long run is split across check
-  machines where it can be, without asking again; a simulator job or a player round still starts only on the owner's
-  own yes for that job (O82, O83, O85). No player runs in this audit (O61). Every launch text for an agent carries
-  the rule for commands that work through a folder, and the warning never to import `agents/sim/sim.py`, until
-  TLS-212 and TLS-213 are on `dev`.
-
-**Before that (Dec 30, 19:09 UTC): the owner's audit of Dec 30 is running on the branch
-`claude/nifty-ramanujan-kb2tzk`. Three landings are on `dev` (11:29, 12:46 and 18:35 UTC), and two small pushes
-after them for the one simulator job the owner approved; `dev` is `27f8bf6a`. `master` is untouched and takes `dev`
-once, at the end. **That simulator job ran once on this machine and passed** (18:45 UTC: 60 of 60 fights, exit code
-0, the same ROM; "The one simulator job" below); its second run, once on one cloud machine, comes after a fourth
-landing and before Dec 31 19:00 UTC. Beyond the session's own agents two kinds of paid thing have run: the seat probe
-(ended) and five check machines (ended; archived when the audit ends). No player has been started. At 18:38 UTC a
-coder's command changed file permissions across this cloud machine; nothing tracked changed ("In hand now").**
-- **Where its state is.** `agents/results/audit-dec30/`: `ledger.md` (the repository at the start, the owner's
-  thirty-four decisions word for word, the postconditions, the budget, the log), `plan.md` (the order of the work,
-  the two landings, the two sets of documents), `risks.md` (the fifteen unsafe paths, each with its ticket and a
-  line that says what changed since it was read), `registry.md` (every team, seat and subsystem, and where its audit
-  stands), `baseline/tests.md` (every test run, by whom, when, with what result), `audit/engineering.json` (what
-  eight auditors found and four verifiers confirmed), `audit/leads.json` (the balance, player-experience and art
-  leads' audits) and `audit/groups.json` (documentation, QA and release, the orchestrator itself and the
-  caretakers), each with its verifiers' verdicts, `probe/` (the seat probe's result) and `phase7.md` (the paid steps
-  that ran, and the request for one simulator job). Its tickets are TLS-107 to TLS-215 and DOC-007 to DOC-034
-  (`agents/tickets/BOARD.md`; the closed ones are in `agents/tickets/CLOSED.md`). What waits for the owner is in
-  `owner-questions-3.md` there: forty points, each with three options (`owner-questions-2.md` and
-  `owner-questions.md` are the same list as the third and the second landing stored it; the owner answered six of
-  its points at 16:25 UTC).
-- **What is true now that was not.** GitHub refuses the deletion of `master` and `dev` and every push to them that is
-  not a fast-forward (a ruleset the owner made on Dec 30; TLS-118). On the audit's branch: the owner's table of seats
-  is in force (TLS-109), and the one probe the owner approved showed each of the 25 seats served as the table says and
-  offered none of the session tools (TLS-142); a change to a check's own script needs a second party's word (TLS-107);
-  the story check can be run in parts, each with a record of its own (TLS-112; one real part passed here: two types in
-  709 s), and a set of parts from several machines is planned, published and collected by
-  `agents/orchestrator/gate_parts.py` (TLS-114; the first real machine ran one part on Dec 30 and its record passed,
-  "Being checked now" below), which also reads a later record of the same name (TLS-169); the gate never writes over a
-  record the branch holds (TLS-147); a pool job's own record frees its slot (TLS-113) and a pool machine reads the
-  approval, the kinds and the retired profiles from `dev` (TLS-121); the launcher reads a draw (TLS-110, tried with
-  stand-ins only); a round's collection brings a simulator job's result files from a machine's branch (TLS-111); the
-  ticket tool's `check` finds what its moves refuse (TLS-124), the board lists only what is open (TLS-123), a Log line
-  cannot pass for the tool's own line, and a ticket's text holds still once the owner's yes is recorded (TLS-145); the
-  cost counter counts the orchestrator's own turns, holds the total against the marks, sums by model family and counts
-  each message once when its agent was asked again (TLS-117, TLS-126, TLS-168); the evidence check also watches what
-  `dev` holds (TLS-125); GitHub's workflow holds every check of the table, and a test refuses any other change of it
-  (TLS-119; the workflow has not run on GitHub, which is the owner's to turn on); six reference pages for the engineer
-  are written by a script from the files that hold the facts (TLS-144); the project's settings allow no command
-  (TLS-115: both `fleet.sh play` rules are gone, on the owner's word of Dec 30, and the settings check holds the file
-  empty); the repository's setup script switches the push hook on, and a run of the checks in a checkout without the
-  hook says so in its last line (TLS-116; the script kept with the cloud environment does not have the line yet); the
-  table of checks asks for every check that reads a changed file, so a change to the game or to the code under
-  `agents/mcp/` asks for the story check too (TLS-120); the balance team's brief gives a simulation one way to start,
-  through the queue and on the owner's dated yes (DOC-019), and the animation team's brief names the cheap checks a
-  proposal gets before the owner picks (DOC-020; nobody has run its steps yet); the gate's guards catch every form in
-  which a check's command names a script, and a second party's word is asked for the Makefiles and the settings the
-  gate runs from (TLS-140); the queue can withdraw a job that is not whole or no longer wanted (TLS-122); and a
-  planned simulation can be turned into jobs of the queue by a script that starts nothing (TLS-150; none has been
-  queued, and a simulator job needs the owner's dated yes). Closed since, on the audit's branch only: a round's
-  collection and digest say what they could not read (TLS-134); the seat probe's check refuses made-up answers
-  (TLS-170); `tests/docs_check.py --since BASE` lists the documents a change touches (DOC-021); the workflow's test
-  reads a space and a comment as YAML does (TLS-167); the settings check sees a model or an effort set in the settings
-  files or in a tracked script that is no launcher (TLS-135; command and skill heads came with TLS-188; what it does
-  not see is named in its opening text and the teams guide, but for two ways of writing a flag in a launcher, which
-  TLS-193 lists); a reviewer's or QA's verdict is a line of a fixed form that names its commit, and the moves to
-  `review` and `complete` rest on it (TLS-171); the pool machine's brief says how the job's commit gets into the
-  checkout (DOC-022; no pool machine has run a job of it); the evidence check says "not run" for a `dev` it cannot
-  read, and its advice works in a clone of one branch (TLS-165); withdrawing a job from the queue refuses what would
-  hide a running job or break the queue's history (TLS-182); a pool slot runs a job only on a commit that `dev` holds,
-  unless the job's kind says `commit: any` (TLS-137); the reviewer's and QA's role files name the verdict words the
-  ticket tool takes (DOC-027); and three sentences about the settings check are exact (DOC-028). Closed after that, on
-  the audit's branch only: a collected simulator job keeps its settings file, and the manifest sets the jobs side by
-  side (TLS-152); the digest lists the first-hand answers (TLS-155); the gate's line about the hook holds in three
-  more cases (TLS-176); a change to what approves a paid job needs a second party's word (TLS-141), the page of the
-  gate's checks says when a guarded file is not there (TLS-189), and the guard over the build files also names the
-  lower-case spelling of the Makefile under `app/` (TLS-191); the evidence check's last edges and its opening text
-  (TLS-183, TLS-192); the settings check reads a committed local settings file and a role file's permission mode
-  (TLS-175); a change of a ticket's file, the board or the closed list asks for three checks where it asked for five
-  (TLS-138: the one place where the audit made the gate ask for less; point 32 of the questions page); the queue's
-  words name both ways a slot comes free (TLS-148); the lock script's message for a damaged file says what can be
-  checked (TLS-173); the workflow test says where its two readers differ (TLS-187); the seat probe counts a message
-  once (TLS-178); one sentence of the reviewer's role file (DOC-029); a round's token rows are collected from every
-  machine (TLS-154); a players job that does not start is recorded as failed (TLS-129, tried with stand-ins only); the
-  queue gives no slot to a job whose kind is held to `dev` and whose commit `dev` does not hold (TLS-190); a job's
-  record names the commit whose files its command read (TLS-186); the page of unsafe paths says where each path stands
-  today (TLS-166); and the ticket check names an archived ticket it cannot read, and goes on (TLS-196). Closed last,
-  with the third landing's second candidate: the job runner says what happened when starts collide or a record cannot
-  be written, and a slot refuses a kind whose limits differ from `dev`'s (TLS-149); the players' launcher refuses an
-  empty or unreadable draw, tried with stand-ins only (TLS-146); the settings check reads the heads of command and
-  skill files (TLS-188); the ticket tool refuses a yes that would leave a ticket stuck, takes `ready` and `not-ready`
-  from QA's seat only, and its check names what it cannot open (TLS-179); and the lock test's list of a job kind's
-  settings knows the setting that TLS-186 added (TLS-200: the one red check of the audit's landings). Closed after the
-  third landing's cut, on the audit's branch only: the table of checks asks for the settings check and the
-  orchestrator's tests where a file they read changes (TLS-174); the page of the queue shows a kind's `commit` and
-  `reads` (TLS-201); an animation sheet keeps the picture from before a change (TLS-162; no emulator was started); and
-  a top-up as a queue job fights only what is new (TLS-151; no simulator was run, every try was a made-up round).
-  **Closed at 17:39 and 18:00 UTC on QA's word (batch I):** the gate says what kind each of its reasons is, the check
-  machines' script sorts by that, a run's last line counts what was not run apart from what passed, and `--only ""`
-  is refused (TLS-177); `tests/docs_check.py --since` lists the pages a change touches more exactly (DOC-026); four
-  inputs of the animation sheet's "before" that ended badly or misled (TLS-202; no emulator was started); the teams'
-  guide says who counts toward the three that build at once (DOC-032). **Where each of these is:** `dev` holds,
-  since the first landing, everything of this paragraph up to TLS-120; since the second, TLS-168, TLS-145, TLS-169,
-  DOC-019, DOC-020, TLS-140, TLS-122, TLS-150, TLS-134, TLS-170, DOC-021 and DOC-023; since the third (18:35 UTC),
-  the thirty-five that were closed after the second's cut (in this paragraph: from TLS-167 to TLS-200). The eight
-  closed after the third's cut (batches H and I) are on the audit's branch only, and so is everything "In hand now"
-  names. Eighty-nine of the audit's 137 tickets are closed. Each was built by one party, read by a reviewer that did
-  not build it and found ready by QA that did neither, with one exception: the branch rules (TLS-118) were set by
-  the owner by hand and read back by the orchestrator. One is closed with a line of its "Accepted when" open, which
-  was a ticket of its own and is closed too (TLS-169; TLS-177).
-- **The two sets of documents.** `docs/learn/` for a student is whole and passed QA: four lessons, three pages of
-  rules and four pictures. `docs/ops/` for an engineer has its sixteen guides, twelve reference pages (six written
-  by a script, six by hand: DOC-016) and four pictures (DOC-017), and each passed QA. Last: the start pages, the
-  rows in
-  `docs/README.md` and one pass over both sets with every shown output run again (DOC-018, whose Log holds every
-  wording point the reviewers and QA left).
-- **What the owner approved for the audit** (the ledger's section 4 has the words). The work goes to `dev` after
-  review, QA and the gate's checks on this machine; `dev` goes to `master` once, at the end, only when all 19 checks
-  have real passing records (O1). Up to five cloud machines that run scripts only may play parts of the story check
-  until Dec 31, 19:00 UTC: the first one as a test, once the split check is on `dev`, and the other four only if its
-  record passed on the same ROM and it started nothing but its job (O19, O24). One fresh session may start every
-  seat once (done). Both `fleet.sh play` rules leave the settings and none is added (done, TLS-115). The audit
-  builds the tickets that stood approved when the owner was asked at 06:58 UTC: 23 by the board, "all 22" in the
-  question's words (the ledger's note on O22). Three more were approved by the orchestrator after the question, as
-  tool fixes (TLS-168, TLS-169, TLS-173); two of them are closed, and the owner said at about 08:37 UTC that both
-  stay (O26). After the approved tickets the proposed tool fixes and documents that need no yes of the owner's are
-  built too, under the same rule of three parties (O27): 17 of the set the owner saw are approved since, and two of
-  it stay proposed with the reason in their Logs (TLS-163 is about the game's own tests, which are frozen in this
-  audit; TLS-133 depends on a ticket that needs a yes). Twenty-five more were filed after that answer and approved
-  by the orchestrator as tool fixes or corrections of documents, outside the set the owner saw; point 26 of the
-  questions page names them, and five that were filed and not approved, because each changes a rule. The stop at 40%
-  of the week is lifted since about 08:27 UTC: the whole week may be used (O25), with no pause at the marks, a
-  report at each, and the end planned at 90% of the orchestrator's estimate (O28). That is the budget only. At 16:25
-  UTC the owner answered six more points (O29 to O34). The 28 tickets the orchestrator had approved by itself stand,
-  and from now on it approves a follow-up by itself only when the follow-up changes no rule (six since: TLS-206,
-  TLS-207, TLS-209, DOC-033, TLS-214, DOC-034; point 36 of the questions page). The four that change a rule are
-  built or being built (TLS-184 and TLS-185 merged; TLS-199 accepted by its reviewer; TLS-193 with its builder).
-  Three coders build at once, a coder that puts a review's findings right among them, and writers of documents work
-  beside them when their files do not overlap (DOC-032). ONE simulator job may run: 60 fights of a Fire team against
-  Roxanne, on this machine (done, passed) and then once on one cloud machine, for which the simulator's kind of job
-  joins the spending approval as a reviewed change until Dec 31 19:00 UTC (O32, TLS-205; the order of its steps, and
-  what the yes does not cover, are in the ledger under O32 and in its section 9a: after a failure nothing is run
-  again without the owner). The ticket tool refuses to close a ticket that touches the game, a check or the push
-  gate without QA's line, and documents close on the reviewer's word (O33, TLS-172: accepted by its reviewer, not
-  merged yet; in this audit every change still gets QA). A paid job that fails to start is not tried again by itself
-  (O34, TLS-198). Not approved: any simulator job but that one, players, a release, GitHub's checks, the tickets
-  that need a yes of their own (fifteen now: "Waiting for the owner" below), and any change of a frozen file.
-- **The spending approval (TLS-108).** On the audit's branch `spending.approved` is true and covers script-only check
-  jobs only (since TLS-114 also the kind `gate-part`: one part of a check through `pre_push.py`), on at most five
-  machines, until Dec 31 19:00 UTC, with marks at 150, 300 and 450 million weighted tokens. At a mark the orchestrator
-  tells the owner and carries on (O28; until then it stopped and asked). The third mark, 450M of the
-  orchestrator's count, was reached at about 01:40 UTC on Dec 31 (the count of 01:36: about 449.4M with the probe and
-  the machines; by the owner's own four readings that is about 60% of the week, an estimate): told to the owner, no
-  pause. The queue holds every other job that costs
-  tokens, players and pool simulator jobs included. A simulator job on the orchestrator's own machine costs no tokens,
-  so the approval does not bind it: it is held by its own dated yes of the owner alone. On `dev` the approval is true
-  with the same cover since the first landing (11:29 UTC); a slot reads it there. The owner's word of 16:25 UTC adds
-  one kind, `sim-share`, for the one approved job's run on a cloud machine: TLS-205 writes that. The job's run on
-  this machine has passed, so TLS-205 (accepted by its reviewer at `0ea32f6f`) is merged with its documents, read by
-  QA and carried to `dev` by the fourth landing. The approval then opens the whole kind until its end day; that only
-  ONE job runs rests on the owner's dated yes, which each job of the kind needs and only that one has.
-- **Landings.** `dev` takes the work in landings; `master` takes `dev` once, at the end (O1). A landing takes what
-  is merged, reviewed and found ready by QA: every check the gate asks for at the landing's commit, the words of a
-  second party for each guarded list of files, the records committed, then a fast-forward push through the hook.
-  **The first is done** (11:29 UTC, `d5928b57..ea2b242d`): all 19 checks passed at `1d7ffb0a` on this machine, the
-  story check in 115 minutes beside other work, and a QA agent gave the three guard words after it read every
-  guarded file. **The second is done** (12:46 UTC, `381c8c0d..12b673f6`, and its jobs' records at 12:52,
-  `..daba5eda`): 18 checks on this machine, the story check in five parts on five machines (18 to 26 minutes each),
-  three guard words by QA; the numbers are in `agents/results/audit-dec30/baseline/tests.md`, section 1a. **The
-  third is done** (18:35 UTC, `daba5eda..89575ef3`): all 19 checks passed at `9c55710b` on this machine, the story
-  check in 145 minutes beside other work, and five guard words by QA agents that had read every guarded file. Its
-  first candidate (`6cb9ff45`, cut at 14:42) had failed one of the 19 checks at 14:48: `orchestrator-tests`, one
-  test of 595, whose list of a job kind's settings did not know a setting that an earlier ticket had added
-  (TLS-186). Nothing was pushed then, and the failed record is kept; the test was corrected first, as a ticket of
-  its own with a builder, a reviewer and QA (TLS-200). **Two small pushes followed for the simulator job**, each
-  with the five checks the gate named for it: the queue's commit with the job's entry (18:44 UTC, `..f61dacb6`) and
-  the job's record and result files (18:56 UTC, `..27f8bf6a`). **A fourth** carries what QA has closed since the
-  third's cut, TLS-205 and DOC-033 among it; its story check can run on the five machines. What changed in how the
-  audit runs: after each batch's merges the orchestrator runs the whole folder of its tests once on the merged
-  state, before QA starts. Until then each agent ran its own change's test files, QA was told not to run the folder
-  beside the machine's other work, and four batches were merged between two landings without one run of it. For the
-  push to `master` at the end a second party gives its word for the guarded files of the whole change: the gate
-  takes one word for each list of paths. From 06:45 to 08:35 UTC this file said `master` would be pushed at each
-  landing; that went against O1 and was corrected before any push.
-- **In hand now (19:09 UTC).** `dev` takes a landing's commits and, for the one approved simulator job, took two
-  more: its entry in the queue and its records, each with the gate's checks (the request the owner said yes to names
-  both). Every page under `agents/results/` that a landing's candidate holds stays as it is after the cut, unless
-  the evidence check's own list allows it (the ledger, the plan, the registry, the risk register, the tests'
-  record): the questions go on in `owner-questions-3.md`, which `dev` does not hold yet. **The one simulator job
-  (O32).** Its run on this machine is done and passed: the ledger's section 9a holds every step, time and result
-  against the request's own lines, and one slip of the orchestrator's (the round's description was written after the
-  run, from the queue's entry of before it). An agent of the QA seat that ran nothing of it is reading its files.
-  Its second run needs, in this order: TLS-205 merged with its documents and found ready by QA; the fourth landing;
-  then a new job for the pool at `dev`'s tip from the same line with the same dated yes, a round description written
-  BEFORE the run, one caretaker session by `agents/orchestrator/WORKER.md`, and its record read from its branch.
-  After ANY failure the job is withdrawn at once and no `plan` is run (the kind says one second try, which the
-  owner's yes does not cover). **Merged, in review, with QA since 19:00 at `ec07588b`** (three QA agents in
-  `/home/user/wt/qa-j1` to `qa-j3`): a top-up's earlier rows come with the settings they were fought under
-  (TLS-203); no automatic second try for the players' kinds (TLS-198); the gate's table asks for the settings check
-  in three more cases (TLS-204); the settings check faults a file named like a standard module (TLS-184); a push
-  that changes a script that starts a paid player needs a second party's word (TLS-185); thirteen inexact sentences
-  of three documents (DOC-031); the check machines' brief and the pool machine's brief send no message, the branch
-  is the report (DOC-030, DOC-033). A reviewer read TLS-203 and DOC-031 again at that commit, because later merges
-  had changed files under their paths: accept for both (19:01). **Accepted by their reviewers, not merged**
-  (worktrees `/home/user/wt/TLS-206`, `TLS-205`, `TLS-199`, `TLS-172`, `TLS-195`): a top-up in the simulator's
-  played mode is refused (TLS-206); `sim-share` in the spending approval (TLS-205); the guard over the build's make
-  files (TLS-199); QA's `ready` before a ticket of the game, a check or the gate closes (TLS-172); the evidence
-  check ends with one line where it may not read a file (TLS-195). One writer writes the documents of the first
-  three on the branch `t/docs-j4` (`/home/user/wt/docs-j4`, which holds each accepted change as one commit); the
-  other two follow in a second pass on the same branch; then each ticket goes onto the audit's branch as one commit,
-  the whole folder of the orchestrator's tests is run once, and QA reads the batch. **With its builder:** the
-  settings check and a linked `.claude` folder (TLS-193, `/home/user/wt/TLS-193`). **An accident, 18:38:53 to
-  18:39:20 UTC.** A coder's probe script failed on a relative path and its later lines ran a recursive `chmod`, as
-  root, from the machine's root down. The coder said so first in its report. Measured and checked by the
-  orchestrator (the ledger's log has the numbers): no tracked file changed in content or mode in any of the 23
-  worktrees, the evidence check is clean, the ROM has its sha1; the modes of 6,330 object files of the shared `.git`
-  were put back; three copies of the coder's script lie outside the project (`/new.py`, `/tmp/new.py`,
-  `/tmp/claude-0/s/new.py`) because the session's safety check refused their removal, and that was not worked
-  around. Since 18:58 every launch text and every prepared notes file holds a rule for a command that works through
-  a folder (an absolute path under the agent's own scratch folder, `test -d` first); TLS-212 would carry it into the
-  role files and waits for the owner. A second thing learned the same hour: importing `agents/sim/sim.py` starts the
-  simulator (the file ends with a bare `main()`); a reviewer's try script did, in a checkout without a build, and
-  nothing ran. The briefs now say never to import it; TLS-213 and the owner's page (point 44) hold the ways to close
-  it, since the file is frozen. **How the documents of code tickets are written since 16:50:** by one writer at a
-  time (the teams' guide: no file of a writer's is another writer's). A code ticket's line ends at its reviewer's
-  accept. The accepted code of a batch is put on one branch, one writer writes the batch's documents there, one
-  reviewer reads them, and each ticket then goes onto the audit's branch as one commit. And one reviewer reads, at
-  the batch's last commit, every ticket whose files a later merge changed again: the ticket tool counts a verdict
-  only for the files it was given for. The notes for the tickets not yet built are in the orchestrator's scratch
-  folder (`wave11/`, `wave12/`; not in the repository), and so are the steps for the simulator job
-  (`sim/runbook.md`, to which the round's description must be added before the cloud run).
-  **The check machines.** Five sessions, each ended its one job; each shows as waiting for a person, because its
-  report by message waits for a permission. Nothing depends on that. Before a machine takes a second job, its
-  waiting message is cleared (the owner answers it, or the orchestrator interrupts the turn). DOC-030 (merged, with
-  QA) corrects the brief: the branch is the report. QA's two runs of the whole folder of the orchestrator's tests on
-  merged states were not a pass under load (three tests of the queue and the locks: TLS-127); the gate's own run of
-  that folder passed for the first landing, for the queue's commit and for the second landing's candidate, and
-  failed once for a real reason at the third's first candidate ("Landings" above); the orchestrator's own run on the
-  merged state at 18:28 failed in one of the three (two emulators of the landing still played), each of the three
-  passed alone at 18:37, and the gate's two runs of the folder for the simulator job's pushes passed.
-  **Housekeeping, learned at 11:57 UTC:** the disk filled up from finished agents' scratch copies of the repository.
-  A brief now gives an agent at most 50 MB of scratch (made-up repositories of a few files, no copy or clone of this
-  one), and the orchestrator deletes a wave's scratch folders and the worktrees of closed tickets when it has read
-  the results (`df -h /` before a wave of builders).
-- **Next.** QA's word for the eight in review, and their closing. The independent reading of the simulator job's
-  run. The documents of TLS-205, TLS-206 and TLS-199, their merges (one commit a ticket), then the second documents
-  pass (TLS-172, TLS-195), the whole folder of tests on the merged state, QA. From TLS-172's merge on the ticket
-  tool asks for QA's `ready` before a ticket that is not documents closes. The approved tickets, three coders at
-  most, those that share a file one after another: TLS-127 (hard: the tests that depend on the machine), then
-  TLS-128; TLS-143, then TLS-194; TLS-197, TLS-209, TLS-153 and TLS-161 (last of the gate's table, because it would
-  give the gate a twentieth check); TLS-214 after TLS-172; TLS-207 after TLS-193 (it also puts right two sentences
-  of `pre_push.py`'s opening text that TLS-199 made stale); documents by one writer at a time (DOC-034; DOC-018
-  last, the pass over both sets). **The fourth landing** when QA has closed TLS-205 and DOC-033: all 19 checks at
-  the candidate, the story check in five parts on the five machines, a second party's word for each guard (QA's
-  sentences of each batch are kept in the scratch folder, `land4_words_*.json`). Then the simulator job's second
-  run, once, on one cloud machine, before Dec 31 19:00 UTC. Then the cross-team report, when every row of the
-  registry is closed or blocked; a last landing with everything in it; `master`; and the audit's report.
-  Three orders to keep. A slot reads the kinds of job from `dev`, so TLS-137's new setting of each kind (`commit:`)
-  must be on `dev` one landing before the rule in `run_job.py` that reads it, or that landing's story check runs on
-  this machine: the third landing brings both at once, so its story check runs here, and the landings after it can
-  use the machines. No job of the kind `script-check` goes to a pool slot before TLS-186's setting `reads:
-  everything` is on `dev` (a slot reads the kinds from `dev`; without it the job's record could name a commit whose
-  files were not read). After that, only a job whose own commit holds the `run_job.py` that reads the setting (an
-  older script at the job's commit compares the listed files only, whatever `dev` says), and only to a slot whose
-  branch holds no earlier job's committed output outside the two record folders. And TLS-141 lands only after
-  TLS-189.
-- **What it has cost.** 329.4 million weighted tokens at 19:07 UTC, each message counted once (the orchestrator
-  121.9 million with its one-hour cache at 2, 499 agents 204.8 million, the probe's session 1.6 million, the five
-  check machines about 1.1 million together; the simulator job's run here cost no tokens of its own). The first
-  mark, 150 million, was passed between 09:50 and 09:55 UTC and the second, 300 million, between 17:23 and 17:31;
-  both were told to the owner; the next is 450 million, with no pause (O28). The owner read the week's usage three
-  times: 20% at 06:53 UTC, 24% at 08:44 and 37% at 16:17. By the three, one percent of the week is about 11 million
-  of this count (10.3 to 11.3) [an estimate], and the session uses about 19 million an hour. The stop at 40% no
-  longer holds (O25); the orchestrator plans to end by 90% of the week, about 820 million of this count at the
-  cautious end (O28). The week's count starts again on Dec 31 at 19:00 UTC: check machine 1's own session record
-  names that moment for its seven-day limit. The week would stand near 42% now and near 50% to 55% at the audit's
-  end [an estimate].
-- **Waiting for the owner** (none of it stops the work above): the forty points of
-  `agents/results/audit-dec30/owner-questions-3.md`, each with three options: the fifteen tickets that need a yes
-  (TLS-130, TLS-131, TLS-132, TLS-136, TLS-156 to TLS-160, TLS-180, TLS-181, DOC-024, DOC-025, and since 19:05
-  TLS-212 and TLS-215), what the three leads and the four groups ask (`audit/leads.json` and `audit/groups.json`,
-  `for_the_owner`), what the owner should know about how the audit was run (among it the accident of 18:38 and the
-  simulator's file, points 43 and 44), the exact line TLS-172 draws between a document and the rest (point 34), and
-  the hook's line in the stored cloud environment (TLS-116). Whether `CLAUDE.md`'s sentence on three coders should
-  say what the teams' guide now says comes with the second change of `CLAUDE.md`, which is shown to the owner first.
+**Start here (Dec 31, 05:52 UTC): the owner's audit of Dec 30 and 31 is done. What comes next is work on the
+game itself, and its prompt is [`NEXT_SESSION.md`](NEXT_SESSION.md). This block replaces the three that the
+audit wrote here while it ran; what happened hour by hour is the log of `agents/results/audit-dec30/ledger.md`
+(section 10). The blocks below this one are from before the audit and are still true where this one does not say
+otherwise.**
+- **The landing.** The audit's last landing was being checked when this block was written, and the commit after
+  it puts the result in this place. If this sentence is still what you read, the landing did not finish: `dev` is
+  then `531e5929` (the fourth landing and its records, Dec 30), what this block names is on the branch
+  `claude/nifty-ramanujan-kb2tzk` only, and the end of the ledger's log says where the work stopped.
+- **Read in this order.** `docs/NEXT_SESSION.md`: the owner's goal after the audit, the teams, the order of
+  rounds, and the questions to put to the owner first. Then, in `agents/results/audit-dec30/`: `report.md` (the
+  audit's final report: what is done, verified, blocked, not run and waiting for the owner), `synthesis.md`
+  (what the audit found across the teams and what it recommends, in order), `registry.md` (every team, seat and
+  subsystem with the state it ended in), `risks.md` (the 15 unsafe paths), `owner-questions-4.md` (what is open
+  with the owner: its sections 2 and 3), `player-round-request.md` (the request for a first small play test) and
+  `ledger.md` (the owner's 95 answers word for word in section 4, the cost in section 8). How each tool works
+  now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four
+  pictures. `docs/learn/README.md` teaches the same system to a newcomer.
+- **Tickets.** The audit filed 206 tickets (TLS-107 to TLS-271, DOC-007 to DOC-047): 140 are closed, 1 rejected
+  (TLS-236: a duplicate), 32 approved and not built, 28 proposed, and 5 not closed (DOC-008 implementing, DOC-046
+  implementing, DOC-036 testing, DOC-039 review, DOC-041 review). Each closed one was built by one agent, read by
+  a reviewer that did not build it and found ready by QA that did neither; the one exception is TLS-118 (the
+  owner set the branch rules by hand, the orchestrator read them back). `python3 agents/tickets/ticket.py check`
+  counts no fault. A ticket not built in the audit stays approved for a later session (O60). What is open, in the
+  order to take it:
+  - *First, by the owner's words.* TLS-156 (A game can start from a saved game at a Badge); TLS-163 (The move
+    animations the hack changed are played by a standing check); TLS-136 (The simulator's worker gives up after
+    failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
+    can name its team); TLS-264 (A play round asks the questions its idea round left open); TLS-269 (The
+    interviewer offers a topic only from what a running session showed, and its tests read the brief as built).
+  - *Approved and not built, 26 more.* They change tools and documents, not what a player meets. TLS-181 before
+    any reading seat of a round is started (its Log: the research seats' lists must hold the web tools); DOC-038
+    before the first animation round; TLS-130 waits for the owner's answer about its paths
+    (`owner-questions-4.md`, point 49). TLS-128 (The locks: waiting and counting); TLS-130 (A players job runs no
+    more emulators than its kind counts, and starts only itself); TLS-153 (The check of the sets says that the
+    build is missing); TLS-160 (A picture that a ticket cites is kept where a clone can see it); TLS-161 (A check
+    redraws each generated screen and compares it with the file in the game); TLS-181 (The seats that only read
+    are given a list of tools, and it is shown that each still does its work); TLS-194 (The queue's script: four
+    edges of entries written by hand); TLS-197 (The interviewers' cost rows record the time in UTC); TLS-207 (The
+    gate's own scripts cannot be made to load a file beside them in a standard module's place); TLS-221 (The
+    settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph);
+    TLS-223 (Tests that make a queue leave no lock file in the machine's real lock folder); TLS-225 (At `add`,
+    the files a simulator job builds on are looked at); TLS-229 (`unyes` refuses a ticket with a damaged status
+    in one line, and the page of the ticket states shows the way back from a yes); TLS-231 (The `tools` check
+    runs on every push that changes a tracked Python file outside `app/`); TLS-238 (The simulator's planner can
+    plan a failed or ended share again on the owner's new yes); TLS-239 (A yes copied to another entry of the
+    same work is held: the digest of a yes names the entry's id); TLS-241 (The check that no script imports the
+    simulator's file names two ways it cannot see); TLS-242 (The push gate's script has a word that asks for
+    every check); TLS-245 (The play tools' wait for the saved game: tests for its two untested paths, and an
+    error whose advice can be followed); TLS-246 (One part of the play tools' check fails now and then: the catch
+    after the learned move); TLS-248 (The lock script: four small points its two reviewers left as notes);
+    TLS-249 (A kind that starts the simulator another way cannot stand beside a spending approval with no end
+    day); TLS-259 (At the title screen `state` reads a game that is not loaded as no Badges and no money);
+    TLS-270 (The team digest refuses a linked output file and reads a damaged game file as damaged); TLS-271 (A
+    proposal round's review form takes sources and rights, and its briefs say that a web page's text is
+    material); DOC-038 (Three document points beside the animation brief: the artist's role file, the test-name
+    form of `TESTS=`, how long the tools' check takes).
+  - *Proposed, 17 that the orchestrator may approve* (a follow-up that changes no rule: O29). TLS-208 (Two broken
+    draw files are refused without the file's name); TLS-210 (A check record that is not UTF-8 ends the gate with
+    a traceback and not with a reason); TLS-211 (A part's record committed as executable is skipped by collect
+    without a line); TLS-250 (The evidence check after the audit: the audit's five lines go, and a file that may
+    differ is still a file); TLS-252 (The gate asks the settings check when a file appears beside a script the
+    build runs); TLS-253 (The push gate looks at the records `dev` holds, not only at those of the checkout);
+    TLS-254 (The documents check with `--since`: a file name without a dot, and a path part too long for the
+    disk); TLS-255 (The worktree script refuses an id that is no ticket being built); TLS-256 (The audit's
+    workflow scripts become tools of the repository); TLS-265 (A stored game keeps the list of pictures its
+    player was shown); TLS-266 (The simulator's guide of level shifts says what the script rewrites); TLS-267
+    (One table of every map, and a map drawn as a picture); TLS-268 (A check of a round's source list and rights
+    list); DOC-042 (The row of checks for a balance change no longer says to delete a results file); DOC-043 (The
+    guide of a proposal round says what the orchestrator does when a step did not finish); DOC-045 (The commands
+    document says that a yes for one job also serves once the standing yes is over); DOC-047 (The picture of the
+    teams and rounds: four labels).
+  - *Proposed, 11 that need the owner's yes* (each is a point of `owner-questions-4.md`, section 3). TLS-159 (A
+    fleet job plays with Haiku unless the owner's yes names another model and why); TLS-220 (The gate asks for
+    the settings check when a link named like a settings folder changes); TLS-226 (A game's carried total
+    survives a cut-short state file and a restore without a save, and a held game keeps its row); TLS-227 (Which
+    files under the stored results count as records when a ticket closes); TLS-228 (The script that writes the
+    reference pages is under a guard of the push gate); TLS-233 (Under an authorized job, a game whose own ROM is
+    not the job's is refused); TLS-240 (After a mistaken fresh start on a replaced machine a restored saved game
+    is never backed up again); TLS-243 (An authorized players' job carries a digest of its settings); TLS-251
+    (The guard over paid work: what the players' starters load beyond the files it names); TLS-260 (A ticket
+    whose paths hold a pattern that can reach a `.claude/` folder is not a documents-only ticket); DOC-044 (What
+    becomes of a proposal that its review rejected or QA found not ready).
+- **What works now that did not before the audit.** One line each; the ticket ids lead to
+  `agents/tickets/CLOSED.md`, and `docs/ops/` says how each part is used.
+  - *Pushes and checks.* GitHub refuses a deletion or a force-push of `dev` and `master` (a ruleset the owner
+    made; TLS-118). The push gate asks every check that reads a changed file (TLS-120, TLS-174), keeps a record
+    of each and never writes over one (TLS-147), and asks a second party's word, the reviewer's or QA's, for a
+    change to a check's own script, to the gate's own files, to the files the build runs from, and to what
+    approves or starts paid work (TLS-107, TLS-140, TLS-141, TLS-185, TLS-199, TLS-215, TLS-218). A long check can
+    be made of parts run on several cloud machines (TLS-112, TLS-114): at the fourth landing the story check's
+    five parts took 16 to 32 minutes each and were all back 30 minutes after the machines were made, against
+    about 100 minutes whole on one machine. GitHub's own checks stay off, by the owner's choice (O70); the
+    workflow file holds the same checks (TLS-119) and has not run.
+  - *The queue, the locks and paid work.* The spending approval says what it covers and the scripts hold to it:
+    script-only checks on up to five machines, with no end day (TLS-108, TLS-216; O83). A simulator job or a
+    players job is of a kind that needs the owner's own dated yes for that job: the yes names its end day and
+    the exact job, a failed paid job is not started a second time by itself, and such a job names a commit that
+    `dev` holds (TLS-131, TLS-137, TLS-190, TLS-234). No script may import `agents/sim/sim.py`: importing it
+    starts the simulator (TLS-213). The project's settings allow no command without a question (TLS-115; O21).
+  - *Players.* A job names where its games end and a token bound for one game, and a second launcher does not
+    pay for the same games (TLS-132, TLS-157); the launcher reads a draw (TLS-110, TLS-146); a replaced machine
+    does not write over saved games (TLS-133); a players job that does not start is recorded as failed
+    (TLS-129); after a lost fight the play tools read the right state (TLS-232). All of this was tried with
+    stand-in files and the game's own checks: no player ran in the audit (O61). The queue does not yet count a
+    players' job's emulators as the play line does (TLS-130, which waits for the owner's answer to point 49):
+    start nothing else on a machine beside a players' job.
+  - *A round's evidence.* A round is collected from every machine's branch, with a manifest that names what could
+    not be read, what was swapped and what each caretaker cost (TLS-111, TLS-134, TLS-143, TLS-152, TLS-154,
+    TLS-224, TLS-235); the evidence check also watches what `dev` holds (TLS-125).
+  - *The teams and the rounds (Dec 31, on the owner's words O87 to O95).* Story and Maps are teams, with ticket
+    ids `STY-` and `MAP-` (TLS-257). A proposal round is run by owner team under its one lead, with
+    `agents/orchestrator/workflows/proposal-round.js` (TLS-258; tried with made-up reports only: start with ONE
+    team and read what it cost). The order of rounds is "The cycle" in `agents/teams/README.md` (DOC-040), and
+    its picture is `docs/team-setup.png` (DOC-041). The interviewer asks eight topics in turn, and about looks
+    only what a player was shown (TLS-261, TLS-158). `agents/orchestrator/team_digest.py ROUND` sorts a play
+    round's reports, answers and lost places by team (TLS-262).
+  - *Tickets.* A reviewer's or QA's verdict is a line of a fixed form that names its commit; the moves to
+    `review` and `complete` rest on the reviewer's `accept` and QA's `ready`; builder, reviewer and QA are three
+    different seats (TLS-171, TLS-172, TLS-217). The owner's recorded yes holds a ticket's title, paths and tests
+    still (TLS-145, TLS-180).
+  - *Seats and cost.* The owner's table of seats is in force, and the one probe the owner approved showed each
+    of the 25 seats served as the table says (TLS-109, TLS-142). `agents/orchestrator/agent_cost.py` counts the
+    orchestrator's own turns with the agents', each message once, by model family (TLS-117, TLS-126, TLS-168).
+  - *Documents.* Two sets kept apart: `docs/learn/` for a student (12 pages) and `docs/ops/` for an engineer (33
+    pages), with six reference pages written by `agents/orchestrator/reference.py` from the files that hold the
+    facts (DOC-009 to DOC-018, TLS-144).
+- **The owner's words that bind the next session** (all 95 answers: the ledger, section 4).
+  - A play test starts only on the owner's own yes, each time: a small one (18 games, one a type) between
+    batches of changes, the full 126 before a release (O93). Beside a play test only reading and research run;
+    nothing is built (O92). No player ran in this audit; the request for a first small play test, with its
+    numbers and what the yes must name, is `agents/results/audit-dec30/player-round-request.md`.
+  - Simulator jobs on the orchestrator's own machine, through the queue, have the owner's standing yes until Jan
+    7, 2027 (O95); the owner renews it. A simulator job on a cloud machine keeps its own yes. Before a simulator
+    job is queued in an idea round, the prompt's opening question 7 is answered.
+  - First after the audit: the three tickets the owner held for it (TLS-156, the saving only; TLS-163; TLS-136
+    with the simulator's next change), before a player round is asked for (O84). TLS-263 and TLS-264 come before
+    the first play test (O94), and TLS-269 with them.
+  - A long run (a check, a simulator job, a player round) is split across cloud machines without asking again
+    (O82, O83, O85). That starts nothing: what needs a yes still needs it.
+  - GitHub's checks stay off (O70). A release needs all 19 checks passed (O68). `master` takes `dev` when a
+    batch is ready, and only what the remote's `dev` already holds.
+  - The owner is reached by a phone notification only when a step cannot go on without them, and once when a
+    final report is ready (O59, said for the audit: keep to it until the owner says otherwise).
+  - The session's link stays in a commit's message (O37); no model's name goes into any file or message.
+- **What the audit did not do.** No player ran and no round of a team was started. Of the paid validation
+  (phase 7 of the owner's brief) only what the owner approved step by step ran: the seat probe, the check
+  machines, and ONE simulator job, once on this machine and once on one cloud machine, with the same 60 fights
+  (`agents/results/audit-dec30/phase7.md`; the ledger, section 9a). GitHub's checks were not turned on. The
+  game, the ROM, the simulator's hashed files, saved games and stored results were not changed; one sentence of
+  one calibration file was corrected on the owner's yes (O65; `agents/sim/calibration/MACHINE.md`), and the
+  evidence check knows it.
+- **Cost.** By the session's own count (`agents/orchestrator/agent_cost.py` over the session's files; not the
+  account's reading): 512.7 million weighted tokens at 05:21 UTC on Dec 31, each message once (529.2 million with
+  the one-hour cache counted at 2): the orchestrator's own turns 179.9 million, 788 agents 332.8 million (QA
+  88.2, coders 80.7, reviewers 77.9, writers of documents 71.9). The seat probe and the cloud machines add about
+  3.9 million by their own figures [estimate]. Between the owner's four `/usage` readings of Dec 30 one percent
+  of the week was 7.3 to 11.3 million of this count, so the session stood at about 62 to 71 percent of the week
+  then [estimate: the owner's `/usage` is the real figure]. No bill was read; no allowance or balance is known to
+  a session. The ledger's section 8 holds every count.
+- **Machines.** No cloud session of the audit is alive: the ten check machines, the probe's session and the
+  simulator's pool machine are archived. The five branches `claude/check-slot-1` to `claude/check-slot-5` stay on
+  GitHub for the next landing's fresh machines (O62). The branches `claude/seat-probe-dec30` and
+  `claude/pool-slot-3` go once their records are on `dev` (O62): if `git ls-remote origin` still shows them after
+  the last landing, they can be deleted. A new cloud machine comes up with the push hook installed (the
+  environment's setup script, which the owner approved on Dec 30). A fresh checkout holds no built game: build
+  once before anything that plays it.
+- **Working rules the audit taught the orchestrator** (the lasting ones are in `CLAUDE.md` and
+  `agents/teams/README.md`; these are habits).
+  - A time in a record comes from a clock or a file read just before (`date -u`, a commit, a log), never from
+    memory. A state or a verdict is read from the ticket or from the agent's own report, never from a list of
+    running steps. A count is stated only after a script counted it.
+  - An agent's commit in its worktree is never pushed as it is: its diff is applied and committed by the
+    orchestrator (`agents/results/audit-dec30/tools/merge_ticket.py`). A Log line by `code-reviewer` or
+    `qa-release` holds that agent's own words; the orchestrator's words go in a line of its own.
+  - When a later merge changes a file under an earlier ticket's paths, the earlier verdict no longer counts for
+    that file: a reviewer looks at the commit QA ran at before the ticket closes.
+  - Reviewers found the documents saying more than the scripts do, again and again. Have every sentence that
+    states a rule compared with the script that is said to hold it.
+  - A chain of shell commands after a script begins with `set -e`. A builder or reviewer that works through a
+    folder uses absolute paths inside its own scratch folder and tests that a folder exists before removing
+    it (the rule is in every role file since TLS-212; one recursive command from the machine's root changed the
+    modes of 6,330 object files on Dec 30).
+  - A worktree with a build takes about 0.9 GB. The disk filled once, at about 47 worktrees: remove a worktree
+    when its ticket closes.
+  - An emulator that runs outside the locks makes the machine-dependent tests fail: run those while the machine
+    is quiet, and never rebuild beside one.
+  - Never import `agents/sim/sim.py`. Never run `agents/orchestrator/aggregate.py` on a stored round without
+    `--check`. `agents/results/rounds.md` only grows.
+  - In the first play test with the new interviewer, read its `skipped` lines: they show which topics found
+    nothing to ask about.
+  - A brief for QA is checked like any other document before it is sent: QA found claims of the orchestrator's
+    own briefs untrue more than once.
+  - pokecommunity.com and reddit.com refuse an automated reader (HTTP 403, Dec 31); web search and smogon.com
+    work. A password never goes into the repository, the conversation or notes.
+- **Open with the owner.** `agents/results/audit-dec30/owner-questions-4.md`, sections 2 and 3: each point with
+  three options. The prompt's eight opening questions are asked first; the points of that page can wait for the
+  moment their work comes up.
 
 **Before that (Dec 30, 03:00 UTC): phases 2 to 5 of the owner's directive are in `dev` and on `master`, on the
 owner's word of Dec 30. Nothing paid was started. The owner means to delete every branch but `master`.**
@@ -938,6 +712,14 @@ Read this block first.
 
 ## A round of play testers
 
+Since the audit of Dec 30 and 31 a play round is step 5 of the cycle (`agents/teams/README.md`, "The cycle"; the
+picture is `docs/team-setup.png`). It starts as an authorized job: the owner's yes for the round is written with
+`python3 agents/orchestrator/scheduler.py authorize`, and each machine starts its games with
+`agents/players/fleet.sh play JOB=ID` (`docs/WORKFLOWS.md`, "Players"). A job names its model, its effort, where
+its games end and a token bound for one game. The request for the first small play test is
+`agents/results/audit-dec30/player-round-request.md`. What follows is how round 4 ran, before those tools; the
+lines of that day start nothing now.
+
 Only on the owner's word. **The fourth round (Dec 27) is done:** 126 games on the build of `master` as it was,
 all with 8 Badges. Only about 19 cloud sessions run at one time (the 20th start was refused), so each of 18 machines
 played its type's seven games: each starter by Haiku at high effort as an explorer (tag `r4e`) and as a flyer (tag
@@ -1007,9 +789,15 @@ links when pasted (plain text); the owner may paste them again from the ticket's
 - How a fleet of machines is run: `agents/players/fleet.sh`, `batch.sh`, one branch a machine. Keep a machine awake by
   waiting on the process id.
 - After any move of files: `python3 tests/docs_check.py`.
+- The audit's records are in `agents/results/audit-dec30/` (start with `report.md`); its helper scripts are in
+  `agents/results/audit-dec30/tools/` (TLS-256 proposes them as tools of the repository). A proposal round's
+  working files go to `agents/work/ROUND/` (`agents/work/README.md`).
 
 ## The owner's standing words
 
+- Since the audit: all 95 answers the owner gave on Dec 30 and 31 are in `agents/results/audit-dec30/ledger.md`,
+  section 4, word for word; the ones that bind the next session are in the first block of this page. A question
+  or a finding goes to the owner with three options (`CLAUDE.md`, "Talking to the owner").
 - The goal of a round: every type with every starter through the whole game; every bug, visual ones too, and
   suggestions; agents as close to a human player as possible for the fewest tokens.
 - Bugs and tool faults are fixed without asking. Screens, sprites and animations: alternatives as pictures for the
@@ -1018,6 +806,8 @@ links when pasted (plain text); the owner may paste them again from the ticket's
 
 ## Traps
 
+- `tests/evidence_check.py` holds a stored file still once `dev` has it: what is new about a stored round or a
+  stored page goes into a new file. `agents/results/rounds.md` only grows.
 - A cloud container cuts tool calls off after 60 seconds (`MCP_TOOL_TIMEOUT`) and, where it sets
   `CLAUDE_AUTO_BACKGROUND_TASKS`, moves one that takes 2 minutes to the background, with the next calls stuck behind
   it. `playthrough.py` changes both for its players (`CLIENT_ENV`); other clients of the tools need the same.
@@ -1027,6 +817,8 @@ links when pasted (plain text); the owner may paste them again from the ticket's
 
 ## Open with the owner
 
+- From the audit: `agents/results/audit-dec30/owner-questions-4.md` (sections 2 and 3, each point with three
+  options), and the eight opening questions of `docs/NEXT_SESSION.md`.
 - Theirs if they wish: the wording of the bosses', practice-fight and revenge lines; the showcase's data after the
   level changes (`showcase/data.js` is regenerated, the page itself is updated only on their word).
 - Named before and never made a ticket: Winona as the late wall, two guardians that resist the player's own type; from
