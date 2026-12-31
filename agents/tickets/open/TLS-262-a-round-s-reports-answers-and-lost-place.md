@@ -3,7 +3,7 @@ id: TLS-262
 team: tools
 owner_team: engineering
 title: A round's reports, answers and lost places sorted by team, and what no game met
-status: implementing
+status: testing
 resume: -
 priority: high
 needs_owner: no
@@ -13,9 +13,9 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 31: play tests that feed the Story and Art teams, after the owner's request of Dec 31 (what round 4's stored games hold, counted)
 evidence: the stored games of round 4 (`agents/saved_runs/*-r4*/`, counted Dec 31): 2,186 reports in the `bugs.md` files (1,144 reviews, 619 on screens, 317 issues, 103 bugs, 3 ideas) and 206 lines of `hints.md`, none sorted by team; `agents/orchestrator/digest.py` counts interview answers by five themes and reads no report
 depends_on: -
-paths: agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py
+paths: agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py, docs/ops/reference/commands.md
 assignee: coder-220
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_team_digest
 tokens: 0
 ---
@@ -97,3 +97,7 @@ is skipped and says why.
 - 2026-12-31, coder-223: coder-223: two review points put right (0c6734be): team_digest.py's docstring says stops are counted by place under --team; "puzzle" and "layout" alone no longer send a report to maps (r4: 251 to 169 maps reports); 14 + 9 tests, check_config and evidence_check pass; make and the whole test folder not run.
 - 2026-12-31, code-reviewer: verdict accept for commit 0c6734be7981cb26b45fc5f8bde4f0a70e0d3994: Review of the fixes (0c6734be): accept. Both should-fix findings are fixed, the new test fails on the old word list, test_team_digest (14, 1 skipped) and test_digest (9) pass, check_config and evidence_check show no faults, round 4's line counts add up, and only the ticket's two files changed. Second party's word for the test folder: the tests write only to temporary folders and only read the real repository.
 - 2026-12-31, orchestrator: The four lines above are the agents' own: the builder (coder-220), a code-reviewer that built none of it, the fixer of its two should-fix points (coder-223, not the builder) and the reviewer's second look; each in the worktree of branch t/TLS-262. Two things differ from the ticket's text and are accepted by the orchestrator: `--team` counts the stops by place with the first stop's file and line (round 4 holds 1,799 stops; `teams.json` lists each), and the settings check counts 208 tracked scripts, one more, since it leaves out the test folders (the ticket's notes said two more). The script's document entries and the quoted count in two documents are DOC-040's. Left as notes for a later ticket, none of them reachable without a file made on purpose or a damaged one: a `teams.json` that is a hard link to a stored file is written through; a `status.json` whose list of maps is a string is read letter by letter; `quest` also counts `question` among the screens' words (128 against 125 on round 4); output cut off by `head` ends in a traceback.
+- 2026-12-31, orchestrator: paths set to 'agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py, docs/ops/reference/commands.md' (it was 'agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. Merged as one commit (28d525da343e528806ff6f9babcb8539197edf43: the three commits of branch t/TLS-262, both files as at its tip 0c6734be) after the reviewer's accept at the second look; the generated page of commands follows in 8a2b12067a16aea2aa51259a83e0a50d822d2111.
+- 2026-12-31, orchestrator: On the merged state (8a2b1206), run by the orchestrator in the main checkout: `cd agents/orchestrator/tests && python3 -m unittest test_team_digest test_digest`: Ran 23 tests, OK (skipped=1: the pairing with the interviewer's table, which waits for TLS-261's merge; the orchestrator runs it again then and records it here). `python3 agents/orchestrator/check_config.py`: five lines, each ending in 0 faults; the second counts 208 scripts. `python3 tests/evidence_check.py`: 0 changed or missing. `python3 tests/docs_check.py`: 91 documents checked, 0 missing paths, 0 stale commands. `python3 agents/orchestrator/reference.py --check` said 1 page differs right after the merge: the generated page of commands lacked the new script. Written anew by `reference.py` and committed (8a2b1206; the page's path is added to this ticket); the check then: 6 reference pages checked, 0 differ. The builder's worktree had not run that check: the page is generated from the scripts' own first lines. `python3 agents/orchestrator/team_digest.py r4` (it only reads): 126 games; 959 interview answers, 2186 reports, 206 hints, 1799 stops; lines and files not read: 0; `git status --short` showed nothing new after it. Not run here: the whole test folder of the orchestrator (once for the batch, before QA), the build, anything that plays the game.

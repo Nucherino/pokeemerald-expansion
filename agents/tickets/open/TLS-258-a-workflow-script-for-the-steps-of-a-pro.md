@@ -3,7 +3,7 @@ id: TLS-258
 team: tools
 owner_team: engineering
 title: A workflow script for the steps of a proposal round
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the audit of Dec 30 and 31 ran its agents through workflow scripts the
 depends_on: -
 paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/orchestrator/README.md, docs/ops/reference/teams.md, docs/learn/explanation/1-who-may-start-and-decide.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -67,3 +67,7 @@ each step takes and returns, and what the orchestrator does between two steps.
 - 2026-12-31, coder-221: coder-221: review findings put right in d711fc18 (guide: files stored between steps, step 8, unaccepted proposals, keys, label; script: needed item keys and odd step/items refused before any agent, team column in source and rights forms); docs_check, check_config, reference --check and node --check pass; tried with stand-ins only, not with the Workflow tool.
 - 2026-12-31, code-reviewer: verdict accept for commit d711fc18663e5e53a99650600b0cb32b725ef06b: code-reviewer: verdict accept for commit d711fc18663e5e53a99650600b0cb32b725ef06b: second look at the proposal-round script and guide; all nine findings are put right, only the two files in the ticket's paths changed, stand-in runs, docs_check, check_config and the reference check pass. Not run: the Workflow tool (the five dry runs are of the first script).
 - 2026-12-31, orchestrator: The two lines above are the agents' own: the fixer (coder-221; the builder was the orchestrator) and the code-reviewer's second look, in the worktree of branch t/TLS-258. All nine findings of the first review are put right. The reviewer notes that the five recorded dry runs were of the first script: the orchestrator tries the merged script once more with the real tool (a dry step) and records it here. What the guide leaves open, as the fixer and the reviewer say: what becomes of a proposal that review rejected or QA found not ready is not ruled in the teams' guide (it goes to the owner before it is filed), and what the orchestrator does with an agent's `done: false`.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. The fix merged as one commit (7a27adaf654677e0094e9c5cefcc9b53d94cea04: both files as at d711fc18, the tip of branch t/TLS-258) after the reviewer's accept at the second look.
+- 2026-12-31, orchestrator: On the merged state (7a27adaf and the two commits after it, which do not touch this ticket's files), run by the orchestrator: `node --check` on a wrapped copy of the script: no error. `python3 tests/docs_check.py`: 91 documents checked, 0 missing paths, 0 stale commands (91 with the next session's prompt, which is not committed yet). `python3 agents/orchestrator/check_config.py`: five lines, each ending in 0 faults. `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ (after TLS-262's page). TRIED WITH THE REAL TOOL, the merged script, twice: (1) the step `research` with `dry: true` and one item (the seat player-experience.research-analyst, role analyst): one agent started and returned the form, with the new column in place (`sources: []`, `rights: []`, `paper: DRY`); 30,592 tokens by the tool's count. (2) the step `toString` with `dry: true`: the script stopped before any agent with `args.step must be one of: audit, research, proposals, review, qa`; no agent, no tokens. So the reviewer's note (the five recorded dry runs were of the first script) is answered for these two cases; the other four steps were tried with the real tool only in their first form. Still not tried: a real step.
+- 2026-12-31, orchestrator: testing to review.
