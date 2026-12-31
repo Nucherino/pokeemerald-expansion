@@ -1,0 +1,24 @@
+# Suggestion 1, a rough ladder: six new Gyms between Tate and Liza (Badge 7) and the storm, aces 57 to 86.
+# The tool keeps today's Badge 7 to 8 fights and Juan at today's levels after these rows: read the level at each new Leader and on arrival at JUAN.
+Road to Gym 8, 7, 14, 4, 54, 0.5
+Gym 8 hall, 7, 5, 3, 55, 1.0
+Gym 8 Leader, 7, 1, 6, 57, 1.0
+Road to Gym 9, 7, 14, 4, 60, 0.5
+Gym 9 hall, 7, 5, 3, 61, 1.0
+Gym 9 Leader, 7, 1, 6, 63, 1.0
+Villain fight 1, 7, 2, 6, 65, 1.0
+Road to Gym 10, 7, 14, 4, 66, 0.5
+Gym 10 hall, 7, 5, 3, 67, 1.0
+Gym 10 Leader, 7, 1, 6, 69, 1.0
+Road to Gym 11, 7, 14, 4, 72, 0.5
+Gym 11 hall, 7, 5, 3, 73, 1.0
+Gym 11 Leader, 7, 1, 6, 75, 1.0
+Villain fight 3, 7, 2, 6, 77, 1.0
+Road to Gym 12, 7, 14, 4, 78, 0.5
+Gym 12 hall, 7, 5, 3, 79, 1.0
+Gym 12 Leader, 7, 1, 6, 81, 1.0
+Road to Gym 13, 7, 14, 4, 83, 0.5
+Gym 13 hall, 7, 5, 3, 84, 1.0
+Gym 13 Leader, 7, 1, 6, 86, 1.0
+Storm road raised, 7, 20, 4, 86, 0.5
+Maxie and Archie, 7, 2, 6, 88, 1.0
