@@ -233,7 +233,7 @@ the game still waits for the owner's yes.
   Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula, before the rematches went up, a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67.
-- **The League's per-type shifts were halved and put in order** so that no Elite Four member stood above the next one; a few types meet one or two that do (win rates came first): don't run
+- **The League's per-type shifts were halved and put in order** so that no Elite Four member stood above the next one; 15 of the 18 types meet one or two that do (win rates came first): don't run
   `rival_shift.py` on them again. Results at these levels: `git show e6375810e8:playtest/FINDINGS.md`.
   Glacia is two levels higher (the owner, Dec 27: she was won at the first try by 95% of games) and so stands a level
   above Drake.

@@ -307,7 +307,7 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
     return SPECIES_NONE;
 }
 
-// By Badges, the rule's own numbers for the fight ahead (a Gym, after Badge 8 the League): set near the aces, not the aces.
+// By Badges, the rule's own numbers for the fight ahead (a Gym, after Badge 8 the League): set near the aces, not always the aces.
 // Roxanne's and Brawly's own went down two (11 and 16) and stay 13 and 18 here, so that a team arrives as strong as before.
 static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 33, 34, 42, 50, 57, 63};
 
