@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "2ab76d04ec505566c534235585b8810c3253e51b",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-289 at bf427356: Two added lines give the new check its runnable command. No other key, kind, lock, core or emulator figure differs from 4abdca3a. Again at bf427356: Holds: unchanged since 12af313e. Only the new check's command is added. The orchestrator: by script (git log), every change to these files from 94defabd to the checked commit 2ab76d04 belongs to one of the tickets named here.",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2026-12-31T18:08:25Z"
+}
