@@ -20,8 +20,9 @@ def state(name: str) -> str:
     name/type/power/PP) and your bag. In a battle, the battle too."""
     g = game(name)
     if not g.loaded():  # no number of a saved game: a player that read them here took its game for lost (TLS-259)
+        g.bag_shown = None  # the next reading lists the bag whole: this reply shows none
         return (f"No game is loaded yet (screen: {g.screen()}): the title screen, its menu or a new game's introduction. A save is "
-                "not lost by this: at the title, START, then CONTINUE, goes on from it (`keys`, or `screenshot` to look).") + g.poll()
+                "not lost by this: at the title, START, then CONTINUE, goes on from it (`keys`; with look=True it shows the screen).") + g.poll()
     lines = []
     held = [badge for i, badge in enumerate(BADGES) if g.flag(g.badge_flag + i)]  # by name: a number alone read as one missing
     badges = f"Badges {len(held)}" + (f" ({', '.join(held)})" if held else "")
