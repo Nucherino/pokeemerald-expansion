@@ -2863,3 +2863,14 @@ Times are UTC, Dec 30.
   c0679e09: the audit's tip with TLS-222's and then TLS-216's reviewed code on top, one commit each (all ten
   files of TLS-216 are the reviewed blobs; the reference pages there: 0 differ). At this moment: two builders
   (TLS-244, TLS-247), one writer at a time, one reviewer; TLS-216's documents wait for TLS-222's merge.
+- Dec 31, 01:30. TLS-244's line ended (two agents, 190,790 tokens; 01:02:23 to 01:29:45): coder-201 built it at
+  95ba4681 (the last message of a game that ended at its job's Badge asks for a review of the part played,
+  "Badges: N of 8"; a Hall of Fame game and a stuck game get the same bytes as before); its reviewer: accept,
+  with notes only (the new part of the play check passed 20 of 20 runs and fails with the wording broken five
+  ways). Merged as ONE commit 594c4bf6 (01:30:36; the two files are the accepted blobs). On the merged state
+  [VERIFIED by execution]: tickets 0 faults, documents 0 missing, evidence 0 changed, settings five lines 0
+  faults; the tools' check "Ran 183 tests in 61.502s, OK (skipped=3)" (ended 01:32:05); the new part alone: ok,
+  exit 0. The ticket's own test, the whole play check, runs on the merged commit in the ticket's worktree, which
+  holds the finished build, as soon as another agent's run of the lock tests has ended (a real emulator beside
+  them makes three of those tests fail), so that the main checkout stays free for the next merges. The builder's
+  one optional sentence for the commands document went to DOC-018's Log.
