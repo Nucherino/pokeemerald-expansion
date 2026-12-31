@@ -57,14 +57,17 @@ agents/results/audit-dec30/probe/driver.md, which ran its job's commands at a co
 
 The names of Python files (the rule `module_names`, TLS-184): a script run by its path finds what is beside it before
 the standard library's, so a tracked .py file outside app/ that is named like a module of the standard library is a
-fault, and so is the __init__.py of a package of such a name, or a tracked link to such a package. Capitals make no
-difference: the cautious side, a disk may not tell them apart. A folder of such a name without __init__.py is none,
-since a module of the standard library that the platform has still comes first. The names are sys.stdlib_module_names of
-the Python that runs the check (3.10 or later), so another version finds other names (`pipes` is one up to 3.12 only),
-and `test`, the standard library's own tests, is not among them. Not looked at: what is under app/ (the game's and the base project's scripts,
-although other scripts put some of those folders on their path), a .pyw, .pyc or compiled module, and a file git does
-not track. Run by its path, this script keeps its own folder off the path while it imports, so that the file it looks
-for cannot take the place of a module it uses.
+fault, and so is the __init__.py of a package of such a name, or a tracked link to such a package. Since TLS-230 the same
+holds directly in each folder of app/ where the build runs a script (BUILD_FOLDERS), since the build would load such a
+file without a guarded one being touched. That list is written here: a test of test_check_config.py, not this check,
+holds it against the make files. Capitals in a file's or a package's name make no difference: the cautious side, a disk
+may not tell them apart. A folder of such a name without __init__.py is none, since a module of the standard library that
+the platform has still comes first. The names are sys.stdlib_module_names of the Python that runs the check (3.10 or
+later), so another version finds other names (`pipes` is one up to 3.12 only), and `test`, the standard library's own
+tests, is not among them. Not looked at: the rest of app/, the folders below a listed one too (the game's and the base
+project's scripts, although other scripts put some of those folders on their path), a .pyw, .pyc or compiled module, and
+a file git does not track. Run by its path, this script keeps its own folder off the path while it imports, so that the
+file it looks for cannot take the place of a module it uses.
 
 Commands that work through a folder (the rule `folder_commands`, the owner's yes of Dec 30, TLS-212): every role file
 in .claude/agents/, below its head, and agents/teams/README.md hold FOLDER_RULE as a paragraph of its own, word for
@@ -108,6 +111,16 @@ MODE = r"(?i)permission[_-]?mode"  # the key, however it is quoted, spaced, inde
 ALLOWED = r"(?i)allowed[_-]?tools"  # in a command's or a skill's head: what may run without a question
 IN_CLAUDE = r"(?i)(?:^|/)\.claude(?:/|$)"  # a .claude/ folder itself, or anything in one: none of it may be a link
 BINARY = r"!(?:!binary|<tag:yaml\.org,2002:binary>)"  # a text that only YAML's reader can turn back into letters
+# The folders of app/ where the build runs a script, each with one script it runs there (the rule `module_names`). A test
+# holds them against the make files: a script the build starts to run from another folder of app/ fails it.
+BUILD_FOLDERS = {
+    "app": "app/check_history.sh",
+    "app/dev_scripts": "app/dev_scripts/monotype_rich_palettes.py",
+    "app/tools/learnset_helpers": "app/tools/learnset_helpers/make_teachables.py",
+    "app/tools/mining_minigame": "app/tools/mining_minigame/analyze_sprites.py",
+    "app/tools/misc": "app/tools/misc/make_scr_cmd_constants.py",
+    "app/tools/wild_encounters": "app/tools/wild_encounters/wild_encounters_to_header.py",
+}
 # What every role file and the teams' guide say (the rule `folder_commands`). Changed here, it is changed there too.
 FOLDER_RULE = " ".join("""
 A command that works through a folder and everything below it (`chmod -R`, `rm -r`, `find` with `-delete` or `-exec`,
@@ -647,9 +660,11 @@ def unasked(root: Path) -> tuple[str, list[str]]:
 
 
 def module_names(root: Path) -> tuple[str, list[str]]:
-    """No tracked Python file outside app/ is named like a module of the standard library: see the head of this file."""
+    """No tracked Python file outside app/, or beside a script the build runs, is named like a module of the standard
+    library: see the head of this file."""
     standard = {name.lower(): name for name in sys.stdlib_module_names}
-    checked = (f"the tracked Python files outside app/ for a name of a module of Python "
+    checked = (f"the tracked Python files outside app/ and beside the build's scripts in {len(BUILD_FOLDERS)} folders of "
+               f"app/ ({', '.join(BUILD_FOLDERS)}) for a name of a module of Python "
                f"{sys.version_info.major}.{sys.version_info.minor}'s standard library")
     try:
         files = tracked(root)
@@ -657,18 +672,22 @@ def module_names(root: Path) -> tuple[str, list[str]]:
         return checked, [f"the tracked files cannot be listed, so no file's name was looked at: {error}"]
     faults = []
     for name in files:
-        if name.startswith("app/"):
-            continue
         path = Path(name)
-        if path.suffix.lower() == ".py":
-            module = path.parent.name if path.stem.lower() == "__init__" else path.stem
+        if path.suffix.lower() == ".py" and path.stem.lower() == "__init__":
+            path = path.parent  # what an import names is the package's folder
+            module = path.name
+        elif path.suffix.lower() == ".py":
+            module = path.stem
         elif (root / name / "__init__.py").is_file():  # git lists a link to a package's folder by the link's own name
             module = path.name
         else:
             continue
+        beside = BUILD_FOLDERS.get(path.parent.as_posix())  # the folder a script would find the module in
+        if name.startswith("app/") and not beside:
+            continue
         if found := standard.get(module.lower()):
             faults.append(f"{name}: a script run from beside it can take it for {found}, a module of Python's standard "
-                          f"library; it needs another name")
+                          f"library; it needs another name" + (f" (the build runs {beside} there)" if beside else ""))
     return checked, faults
 
 

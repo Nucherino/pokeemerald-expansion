@@ -11,6 +11,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(1, str(Path(__file__).resolve().parent))  # test_routing.py, when this file is run from the root
 import conf  # noqa: E402
 import pre_push  # noqa: E402
 
@@ -637,8 +638,58 @@ class ModuleNames(unittest.TestCase):
     def test_what_takes_no_modules_place(self) -> None:
         for file in ("agents/orchestrator/jsons.py", "agents/orchestrator/my_json.py", "agents/orchestrator/json.md",
                      "agents/orchestrator/typing.pyi", "agents/orchestrator/json/more.py", "agents/__init__.py",
-                     "agents/made_up/__init__.py", "app/json.py", "app/dev_scripts/subprocess/__init__.py"):
+                     "agents/made_up/__init__.py", "app/src/json.py", "app/dev_scripts/followers/subprocess/__init__.py"):
             self.one(file)
+
+    def test_a_module_beside_a_build_script(self) -> None:
+        for file, module, script in (
+                ("app/dev_scripts/struct.py", "struct", "app/dev_scripts/monotype_rich_palettes.py"),
+                ("app/dev_scripts/json/__init__.py", "json", "app/dev_scripts/monotype_rich_palettes.py"),
+                ("app/tools/learnset_helpers/Struct.py", "struct", "app/tools/learnset_helpers/make_teachables.py"),
+                ("app/tools/mining_minigame/subprocess.py", "subprocess", "app/tools/mining_minigame/analyze_sprites.py"),
+                ("app/tools/misc/re.py", "re", "app/tools/misc/make_scr_cmd_constants.py"),
+                ("app/tools/wild_encounters/os/__init__.py", "os", "app/tools/wild_encounters/wild_encounters_to_header.py"),
+                ("app/json.py", "json", "app/check_history.sh")):
+            with self.subTest(file=file):
+                self.write(file, "")
+                faults = self.faults()
+                (self.root / file).unlink()
+                self.assertEqual(faults, [f"{file}: a script run from beside it can take it for {module}, a module of Python's "
+                                          f"standard library; it needs another name (the build runs {script} there)"])
+        # none: an ordinary script beside one, a module below such a folder, and one where the build runs no script
+        for file in ("app/dev_scripts/gen2.py", "app/dev_scripts/followers/struct.py", "app/dev_scripts/json/more.py",
+                     "app/tools/find_func/struct.py", "app/tools/gbagfx/json/__init__.py", "app/tools/misc/more/re.py"):
+            self.one(file)
+
+    def test_a_tracked_link_to_a_package_beside_a_build_script(self) -> None:
+        self.git("init", "-q")
+        self.write("app/made_up/__init__.py", "")
+        (self.root / "app/dev_scripts").mkdir()
+        (self.root / "app/dev_scripts/subprocess").symlink_to("../made_up")
+        self.git("add", "-A")
+        self.assertEqual([fault.split(": ")[0] for fault in self.faults()], ["app/dev_scripts/subprocess"])
+
+    def held(self, later: str = "", new: tuple = (), without: str = "") -> tuple[list[str], list[str]]:
+        """BUILD_FOLDERS against the scripts that test_routing.py finds in the make files of the build (here with a line of
+        a made-up make file and its script added, or a text taken out): the scripts of app/ in a folder the list does not
+        name, and the listed folders whose script the build does not run."""
+        import test_routing as routing  # here: a fault of the routing table is no fault of the tests above
+
+        makes = {name: (REPO / name).read_text(encoding="utf-8").replace(without or "\0", "") for name in routing.FILES
+                 if (name.endswith(".mk") or Path(name).name in routing.MAKE_NAMES) and "gate-inputs" in routing.guards(name)}
+        scripts, lost = routing.build_scripts({**makes, "app/made_up.mk": later}, [*routing.FILES, *new])
+        self.assertEqual(lost, [], "a make file of the build runs what cannot be found, so its folder is not known")
+        folders = routing.check_config.BUILD_FOLDERS
+        return (sorted(name for name in scripts if name.startswith("app/") and Path(name).parent.as_posix() not in folders),
+                sorted(folder for folder, script in folders.items()
+                       if script not in scripts or Path(script).parent.as_posix() != folder))
+
+    def test_the_folders_are_those_of_the_scripts_the_build_runs(self) -> None:
+        self.assertEqual(self.held(), ([], []), "BUILD_FOLDERS in check_config.py and the make files do not agree")
+
+    def test_the_list_of_folders_is_held_both_ways(self) -> None:
+        self.assertEqual(self.held("x:\n\tpython3 made_up/gen.py\n", ("app/made_up/gen.py",)), (["app/made_up/gen.py"], []))
+        self.assertEqual(self.held(without="@$(SHELL) ./check_history.sh"), ([], ["app"]))
 
     def test_in_a_checkout_only_a_tracked_one_counts(self) -> None:
         self.git("init", "-q")

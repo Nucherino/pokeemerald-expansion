@@ -102,20 +102,20 @@ question; the repository has no such file today. A header stands between two lin
 called **YAML**. The script reads it with a reader of its own and, where **PyYAML**, an add-on that holds YAML's
 reader, is installed, with that one too. A header of these three kinds of file that YAML's reader cannot read is a
 fault. Without the add-on the line says that the script's own reader read alone. The fourth is about the names of
-files written in Python. A **module** is a file of ready code that a script can
-load, and Python's **standard library** is the set of modules that come with Python. A script can load a file that
-lies beside it in place of that set's module of the same name. The line says that no tracked Python file outside
-`app/`, the game's folder, is named like a module of that library. The fifth is about one paragraph of words: how
-an agent may run a command that works through a folder and everything below it, such as one that removes the
-folder. It says that every role file, below its header, and the teams' guide,
-[`agents/teams/README.md`](../../../agents/teams/README.md), hold that paragraph word for word. That a file holds
-the words does not show that an agent follows them.
+files written in Python. A **module** is a file of ready code that a script can load, and Python's **standard
+library** is the set of modules that come with Python. A script can load a file that lies beside it in place of
+that set's module of the same name. The line says that no tracked Python file is named like a module of that
+library, either outside `app/`, the game's folder, or directly in one of the six folders that the line names, in
+each of which the build runs a script. The fifth is about one paragraph of words: how an agent may run a command
+that works through a folder and everything below it, such as one that removes the folder. It says that every role
+file, below its header, and the teams' guide, [`agents/teams/README.md`](../../../agents/teams/README.md), hold
+that paragraph word for word. That a file holds the words does not show that an agent follows them.
 
 ```
 checked 9 role files (analyst, ..., team-lead) for the session tools: ...: 0 faults
-checked the settings files and 195 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
+checked the settings files and 206 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
 checked the .claude/ folders for a link, the heads of the role files for a permission mode and hooks and those of the command and skill files for allowed tools (by YAML's reader and its own), the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
-checked the tracked Python files outside app/ for a name of a module of Python 3.13's standard library: 0 faults
+checked the tracked Python files outside app/ and beside the build's scripts in 6 folders of app/ (app, app/dev_scripts, app/tools/learnset_helpers, app/tools/mining_minigame, app/tools/misc, app/tools/wild_encounters) for a name of a module of Python 3.13's standard library: 0 faults
 checked 9 role files and agents/teams/README.md for the paragraph on commands that work through a folder: 0 faults
 ```
 
