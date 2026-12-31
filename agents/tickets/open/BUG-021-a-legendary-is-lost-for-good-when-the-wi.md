@@ -3,7 +3,7 @@ id: BUG-021
 team: bugs
 owner_team: engineering
 title: A legendary is lost for good when the wild Pokémon leaves the fight by itself
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -53,3 +53,6 @@ version starts as a new game (the first opening question of the next session), n
 - 2026-12-31, orchestrator: approved to implementing.
 - 2026-12-31, coder-1: Built on t/BUG-021 as 3ebd7e9a (coder-1's word): in the seven spot scripts a legendary that teleports or flees goes to the 'ran' label, so it is there again; the story check fights each legendary twice and fails on the old scripts (0 of 2, flag set at all 7 spots), passes after for BUG and ELECTRIC (2 of 2, 807 s). make ok; Monotype tests 157/157; tools_check 252 OK, 3 skipped; check_double_ko ok; check_harness ok; smoke 55/55. Differs from the ticket: in Desert Ruins, Island Cave, Ancient Tomb and Sky Pillar the Pokemon was not removed, the spot only counted as faced. Not run: full make check, the story check for all types; MON_FLED is exercised by no step; no unit test (map scripts cannot run there).
 - 2026-12-31, the orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict accept for commit 0215e97852a6fba6cf4b0e097c99be7f7dd2e160: Accept for commit 3ebd7e9a; nothing must or should be fixed. Looked up in constants/battle.h, battle_script_commands.c and battle_util.c: the foe's Teleport, Roar, Whirlwind, Dragon Tail, Circle Throw, Emergency Exit or Wimp Out give outcome 10 and the foe fleeing gives 6, and both now go to the "ran" label; the player's versions (5) and running (4) already went there; a double KO (3) and a loss (2) white out with the flag unset; won (1) and caught (7) still set the flag. "Ran" sets no flag or storm variable, so re-entry shows the Pokemon again and the spot count is right. The level-50 write stays in the battle copy. Ran story_check.py --scenes sl: new ROM DRAGON clean (91 s), BUG and NORMAL 2 of 2 clean (89 s); the pre-change ROM with the new check fails for ELECTRIC with "flag is set" at all 7 spots. Notes, outside this ticket: NavelRock_Top/scripts.inc:66 and BirthIsland_Exterior/scripts.inc:90 check only the player's Teleport; no step exercises MON_FLED; at Terra and Marine Cave the step proves the battle starts again, not that the sprite is seen. Not checked: full story check, make check, smoke, tools_check, a one-script revert.
+- 2026-12-31, orchestrator: merged as one commit, 0215e97852 (8 files); checks passed before it: python3 tests/docs_check.py.
+- 2026-12-31, the orchestrator: testing to review.
