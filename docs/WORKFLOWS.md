@@ -444,8 +444,9 @@ after a balance change, and the documents that a story change touches.
 - The mentor: `app/dev_scripts/monotype_mentor_text.py` (prints the header:
   `python3 app/dev_scripts/monotype_mentor_text.py > app/src/monotype/data/mentor_text.h`).
 - Bosses (before the fight, and `SLIDES` during it), the rival, people's type lines, the rewritten villain scenes: `app/dev_scripts/monotype_boss_text.py`. The same
-  script rewrites the rival's, Wally's and field-move lines in the maps (`RIVAL`, `SCENES`, `TEXTS`): edit them
-  there, not in `scripts.inc`.
+  script rewrites the rival's, Wally's and field-move lines in the maps, the rival's match calls
+  (`app/data/text/match_call.inc`) and two of Wally's lines in `app/data/scripts/monotype_story.inc` (`RIVAL`, `SCENES`,
+  `TEXTS`): edit them there, not in the `.inc` files. Every other line of `monotype_story.inc` is written by hand.
 - The exchange aides' lists: `python3 app/dev_scripts/monotype_exchange.py`, after a change to types, evolutions or
   wild tables. The mentor's TMs after a lost Gym fight:
   `python3 app/dev_scripts/monotype_gym_tms.py`.
@@ -627,8 +628,8 @@ Players cost tokens: **never start one without the owner's word.**
   none and no Badge or beaten trainer either.
 - A game also keeps a save from after each Badge, in `badges/` of its folder (`agents/players/README.md`, "A save from
   after each Badge"). `backup.py save` stores them and writes over none, `restore` brings them back, `prune` leaves
-  them. They add little to git: at eight a game, about 1 MB for 18 games and 7.5 MB for 126, and less than
-  half of that once git has packed a game's saves together. No script starts a game from one: that is the owner's
+  them. They add little to git: at eight a game, about 1 MB for 18 games and 7.5 MB for 126, and about
+  half of that once git has packed them together (measured on 126 saves of different games). No script starts a game from one: that is the owner's
   decision after the next play round.
 - A start that names a saved game whose folder in `agents/runs/` lacks `game.gba` or `game.sav` starts nothing,
   none of its other games either: one line, `nothing is started: ...`, with the `backup.py restore` command, and

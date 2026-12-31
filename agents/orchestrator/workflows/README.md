@@ -124,8 +124,9 @@ No verdict of these is an approval: `accept` and `ready` say a proposal is fit t
    proposal of story, maps or balance that changes the campaign needs two reviews before `qa`, one of them by the
    research lead of another owner team.
 6. **After `qa`**: the rows of `own_research` go into `sources.csv`, as a reviewer's do; commit. A proposal that
-   a review rejected or QA found `not-ready` is brought to the owner, with the reason, before the file that holds
-   it is filed (the teams' guide does not say what else happens to it). For a question about the whole campaign,
+   a review rejected or QA found `not-ready` is taken out of its file before the file is filed, and stands in a
+   short list for the owner with the reason: no second try and no ticket unless the owner asks for it ("A proposal
+   round", step 9). For a question about the whole campaign,
    put the accepted proposals together into at least three options, each a game that hangs together, and name
    where proposals cannot stand together ("A proposal round", step 8). Then
    search the open and closed tickets for the same thing, save each proposals file under
@@ -134,6 +135,23 @@ No verdict of these is an approval: `accept` and `ready` say a proposal is fit t
    `proposed`.
 7. **At the end**: the round's cost into `agents/results/rounds.md`, with the proposals filed and how many the
    reviews and QA sent back; the papers move to `agents/results/ROUND/` in one commit.
+
+### When a step did not finish
+
+An agent says itself what it did not do. Nothing of it is dropped in silence: a part that was not reached is named
+in the round's report and never counted as covered.
+
+| What comes back | In which steps | What the orchestrator does |
+|---|---|---|
+| `result: null` | any | The agent gave no report, so nothing of its item counts as covered. Runs that item again, cut smaller, or names its part as not covered |
+| `done: false` | `audit`, `research`, `proposals` | Stores what came back as a part of the answer and reads `not_reached` for the rest |
+| `not_reached` with entries, also beside `done: true` | the same three | Names each entry in the round's report. Whether a second run takes them up is the orchestrator's choice |
+| `not_known` | `audit` | An open question, not a gap of the run: goes to the team's researcher as a topic or to its lead as a question; one that only a simulation or a player can answer goes into the request to the owner |
+| `could_not_read` | `research` | Goes into the short list of pages for the owner's own browser. Nobody gets round a refusal: a site that refuses is read through search only ([research.md](../../teams/research.md)), and what hangs on an unread page stays marked as unread |
+| `not_checked` | `review`, `qa` | Is said beside the verdict when the proposal goes to the owner |
+
+All of it is written into the round's `ledger.md` in `agents/work/ROUND/`. A second run costs what a first one does,
+and its cost goes into the round's row in `agents/results/rounds.md` with the rest.
 
 ### What was tried, and what was not
 
@@ -152,6 +170,7 @@ with the script as first committed. QA's research of its own (its words in the b
 form) was added after these runs and was tried with stand-ins only. So were `rights` in the reviewer's form and
 the sentences on a page's text, on a piece's rights, on a reviewer's rows and on QA's `checks` (TLS-271).
 
-Not tried: a real step. No agent has read one of the script's real briefs, so what a seat does with them, how
-many turns a part of an audit takes and what a round costs are not known from this script. The first real round
-finds that out; its orchestrator starts with one team's audit before it starts all of them.
+The first real round (`ideas-1`, Dec 31, 2026; its papers are in `agents/work/ideas-1/`) ran `audit` and `research`:
+six runs, 29 agents, 17 audits and 12 research papers. Every agent came back with `done: true`, and every one named
+things under `not_reached` as well (3 to 12 each). By the tool's count they used 5.9 million tokens together, about
+204,000 each. `proposals`, `review` and `qa` have not had a real run.

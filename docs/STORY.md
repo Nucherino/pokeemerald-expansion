@@ -1,9 +1,10 @@
 # Story: every change against Emerald, in play order
 
 Emerald's plot and places are kept. This file lists what is different, so a tester (or an agent's tools) knows
-what to expect. Dialogue is generated: mentors in `app/dev_scripts/monotype_mentor_text.py`; bosses, the rival, type
-lines and the rewritten villain scenes in `app/dev_scripts/monotype_boss_text.py`. `tests/play/story_check.py` plays
-all of it for the 18 types (scene letters in brackets below).
+what to expect. Much of the dialogue is generated: mentors in `app/dev_scripts/monotype_mentor_text.py`; bosses, the
+rival, type lines and the rewritten villain scenes in `app/dev_scripts/monotype_boss_text.py`. The rest (trials,
+legendary quests, systems, most of `monotype_story.inc`) is written by hand in `app/data/scripts/monotype_*.inc`.
+`tests/play/story_check.py` plays all of it for the 18 types (scene letters in brackets below).
 
 ## The frame
 - **Prof. Birch studies trainers who keep to one type.** That is why only Pokémon of the player's type stay in
@@ -100,8 +101,10 @@ flag either, so Birch's line and the mentor's goodbye speak of it.
     mentor calls out to press START). The party, money and Pokédex are as before afterwards, and a loss ends it with a kind
     line. A save already past that trial is asked once (yes or no) the next time the mentor is talked to: in a Center, at
     a Gym tip or at the Totem Den. [t] Where the place is New Mauville, the quest
-    log says that Wattson has its key. The guardian has the party's average level and perfect IVs. The quest log names the
-    place of the next trial, and so does Wallace (Cave of Origin, Sky Pillar) while one is missing. Then "TRIAL PASSED! (1 of 3)" with the reward; a guardian that finds the party full goes to the PC, and the game says so. [t]
+    log says that Wattson has its key. The guardian has the party's average level (at least 25, 36 or 46) and
+    perfect IVs. The quest log names the place of the next trial, and so does Wallace (Cave of Origin, Sky Pillar)
+    while one is missing. Then "TRIAL PASSED! (1 of 3)" with the reward; a guardian that finds the party full goes to
+    the PC, and the game says so. [t]
 15. **Mt. Chimney.** Maxie's speech rewritten. [b]
 
 ## Badges 5 to 7

@@ -13,9 +13,30 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 **Standing rules**
 - Changes apply to all 18 types by one rule. Nothing unexpected for players: no legendary handed over as a
   counter, no stat buffs for one type only.
-- Boss-side tuning is free. Wild availability, TMs, evolution levels, species stats and move power need approval.
+- Balance (levels, teams, moves, stats), wild lists, story, new maps and new art need the owner's yes first
+  (`CLAUDE.md`, "Who decides").
 - Story changes: offer short options first, then build.
-- A boss's average within 10 points of its target is good enough.
+- The win targets are the bands of `agents/sim/calibration/targets.json` ("Win targets", below).
+
+## Where the game is going (the owner's direction, Dec 31, 2026)
+These are wishes and limits for the next version, not what is built. Every proposal answers to them, and each change of
+the game still waits for the owner's yes.
+
+- **The core stays.** A monotype run of Emerald's Hoenn: all 18 types viable, each with a journey of its own, no heavy
+  grinding, no HM slaves, worth playing again.
+- **A much longer main story.** More chapters, places, dungeons and named fights. A new Gym only where the story needs
+  one, never to raise the Badge count.
+- **The League closes it.** Its aces stand around level 90 (67 to 72 today); 90, 95 and higher are compared before one
+  is chosen. No story follows the Champion. New Game+ stays.
+- **Level 100 before the League through play, not grinding.** Two goals, studied apart: a team of six, and nearly every
+  Pokémon of the type one can get. No faster experience, and no level cap without the owner's yes. A level-100 team must
+  still need good decisions.
+- **Slightly darker and more grown-up, still a Pokémon adventure.** Stakes, motives, consequences and mystery, and
+  villains with reasons. No gore, no change of genre.
+- **Weighed for all 18 types.** The 27 win targets stay, and difficulty is never moved by a hidden hand.
+- **Story, maps and the way to level 100 come first**, because the rest hangs on them.
+- **No art from outside without its rights:** maker, source, licence, and whether it may be changed and passed on.
+- **An idea dropped before may come back** if the proposal says what is different now.
 
 ## Core rules
 - Only Pokémon with the player's type stay in the party; others go to the PC, and the game says why. A Pokémon
@@ -24,8 +45,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - Mega Evolution is the only battle gimmick. The type chart is the official one.
 - **Wild levels follow the team**: a wild Pokémon is never more than 4 levels under the party's
   strongest, up to a level per Badge (`sNextAces`): 11 before Badge 1, 16 before Badge 2, then 2 under the next Gym's ace
-  (61 after Badge 8), or 8 under it for Winona, Tate & Liza and Juan (34, 42, 49, as their aces went up). It only raises, and not past the level before
-  the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks evolve instead, as they already did.
+  (61 after Badge 8); 8 under it for Winona and Tate & Liza and 10 under it for Juan (34, 42, 49: their aces went up).
+  It only raises, and not past the level before the wild one's own evolution (no Lv30 Zigzagoon); the type's own picks
+  evolve instead, as they already did.
   So a catch joins near the team and there is somewhere to train after a loss.
 - No level caps (a cap would hurt players who like to grind): scaled experience is
   the brake, with no early boost (owner, Dec 28: the opening felt too easy). The Exp. Share is a key item, on from the
@@ -135,8 +157,9 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
 - **The rival and Wally heal the team before every fight** (owner, Dec 28; `EventScript_RivalHealsParty`): each of
   them is fought at full strength, wherever the road before left the team. Round 5's players had met the Route 110
   rival at 79% HP and won 31% of first tries. The simulator starts those fights at full HP.
-- **Gyms** keep their type; team sizes 3/4/4/5/5/6/6/6. Three spare pairs per Gym; the player's type decides
-  which pair fills the first two slots (`sMonotypeBosses`). Some whole teams are a level higher against types
+- **Gyms** keep their type; team sizes 3/4/4/5/5/6/6/6. Spare pairs stand after each Leader's team (two for Norman
+  and for Tate & Liza, four for Juan, three for the other five); the player's type decides which pair fills the first
+  two slots (`sMonotypeBosses`). Some whole teams are a level higher against types
   that won over 90%. **Roxanne, Winona and Tate & Liza send their own first two against every type** in the first fight
   (the owner, Dec 29; see below): their pairs are the rematches'.
 - **The rival and Wally** are built from the tables a player of their type catches from
@@ -176,13 +199,16 @@ around it: starters, wild Pokémon, bosses, the rival, a mentor and the legendar
   the pairs otherwise (Flying weak and Normal strong against Brawly). The class follows the measured wins, not the type
   chart: Water reads weak against Flannery, whose team answers it. **A rival or Wally fight has one band, the partial advice's,
   for every advice** (the owner, Dec 29): the mentor advises for the Gyms and the League only, so at such a fight a
-  team's advice is the last Gym's and all three advice rows win alike (the rival on Route 110, neutral at his level:
-  59 of 100 with full, partial or no advice). **Every boss from Flannery on has the same one band** (the owner, Dec 29: "one band from Flannery on, 78-88% for a
-  neutral type at the bosses level"): full advice against none is worth 23 to 27 points at Roxanne and Brawly and 14
-  at Wattson, but 6 to 9 from Flannery to Juan and 0 to 4 in the League, so no change to a boss puts both rows in
-  bands 24 points apart. Roxanne, Brawly and Wattson keep the three bands. The rule is in
+  team's advice is the last Gym's and all three advice rows win nearly alike (the rival on Route 110, neutral at his
+  level, in `agents/results/calibration_bal034/`: 88, 87 and 89 of 100 with full, partial and no advice). **Every boss from Flannery on has the same one band** (the owner, Dec 29: "one band from Flannery on, 78-88% for a
+  neutral type at the bosses level"): full advice against none was worth 23 to 27 points at Roxanne and Brawly and 14
+  at Wattson, but 6 to 9 from Flannery to Juan and 0 to 4 in the League (neutral types at the ace's level, measured
+  before BAL-034), so no change to a boss puts both rows in bands 24 points apart. In the game as it is
+  (`agents/results/calibration_bal034/`) it is 31, 15 and 13, then 2 to 16, and -15 to 7 in the League.
+  Roxanne, Brawly and Wattson keep the three bands. The rule is in
   `agents/sim/calibration/targets.json` (`one_band`). No boss is changed before its cells are measured (BAL-026,
-  BAL-027). The paragraph below is the targets before these, kept until the new measurements replace it.
+  BAL-027). The paragraph below is the targets before these, kept as history: the game as it is was
+  measured in `agents/results/calibration_bal034/`.
 - **Win targets before Dec 28:** first tries won by real players, for a type with a good / even / bad
   matchup. Gyms 1 to 3 as they were (81 to 91%), one level up for the types the Leader beats; Gyms 4 to 6 75 / 65 / 50; Gyms 7 and 8
   70 / 55 / 40; each Elite Four fight about 80, Wallace 70 to 75 (the Champion is a little harder); the rival and Wally

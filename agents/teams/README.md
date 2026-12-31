@@ -23,7 +23,7 @@ There is no team of coders: any approved ticket goes to a `coder`, whichever tea
 Each team belongs to one of the owner's teams (`owner_team` in a ticket). Four of those have a lead: art (ui,
 sprites, animation, maps), player-experience (story, text), balance (balance) and engineering (bugs, tools). Docs
 belongs to documentation and release to qa, which have none. In a proposal round one lead leads all the teams of
-its owner team ("A proposal round").
+its owner team, and the engineering lead leads the documents too ("A proposal round").
 
 The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.png).
 
@@ -42,7 +42,7 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 | Doc-keeper | `doc-keeper`: Haiku, medium effort; more for the architecture's documents ("The seats") | fixes documents after a merge | changes the game |
 | Code reviewer | `code-reviewer`: Sonnet, medium effort | reads one change it did not build against its ticket, tries to make it fail, reports findings | changes or approves anything |
 | QA | `qa-release`: Sonnet, high effort | checks merged work it neither built nor reviewed, in a checkout of its own; runs the checks again | commits to the branch the work is on |
-| Player | Haiku, high effort, started by `agents/players/playthrough.py` | plays like a person and reports through the `bug` tool | reads the code |
+| Player | Haiku, high effort, started by `agents/players/playthrough.py`; "The cycle", step 5, says which games Sonnet plays | plays like a person and reports through the `bug` tool | reads the code |
 
 The roles are defined in [`.claude/agents/`](../../.claude/agents), and
 [`agents/config/models.yaml`](../config/models.yaml) holds the seats in force (the owner's table, decided Dec 30):
@@ -176,17 +176,24 @@ number for it (the owner, Dec 30, 2026). This starts no round: a round starts on
 
 ## A proposal round
 
-A round that only reads, researches and proposes. Nothing is built, the game does not change, and no player and no
-simulation runs in it: what such a run would add is written as a request to the owner. It starts on the owner's
-word like any round, and the owner's teams may work side by side in it (the owner, Dec 31, 2026).
+A round that only reads, researches and proposes. Nothing is built and the game does not change. It starts on the
+owner's word like any round, and the owner's teams may work side by side in it (the owner, Dec 31, 2026).
+
+What may run beside it (the owner, Dec 31, 2026):
+
+- **a simulation**, on the orchestrator's own machine under the owner's standing yes ("The cycle", step 4), only for
+  a number that an idea needs and nobody has yet, such as a League at level 90 or 95;
+- **a small player test**, only where an idea cannot be judged without one, each on the owner's own yes for it.
+
+Anything else such a run would add is written as a request to the owner.
 
 | Owner team, and its lead's seat | Its teams | Each team's researcher: a seat that exists ("The seats") |
 |---|---|---|
 | art, `art.lead` | ui, sprites, animation, maps | ui: `art.art-director`; sprites: `art.sprite-artist`; animation: `art.animation-artist`; maps: `art.environment-artist` |
 | player-experience, `player-experience.lead` | story, text | story: `player-experience.research-lead`; text: `player-experience.research-analyst` |
 | balance, `balance.lead` | balance | `balance.research-lead`; the three analysts of balance read the stored tables |
-| engineering, `engineering.lead` | bugs, tools | `engineering.architect` |
-| documentation and qa: no lead, the orchestrator reads their reports | docs, release | docs: `documentation-architectural`; release has none |
+| engineering, `engineering.lead` (it leads the documents too: the owner, Dec 31, 2026) | bugs, tools, docs | bugs, tools: `engineering.architect`; docs: `documentation-architectural` |
+| qa: no lead, the orchestrator reads its reports | release | none |
 
 1. **The owner** names the question and what the round may cost.
 2. **Scripts first.** The orchestrator has each team's evidence made by the scripts its brief names (tables,
@@ -215,9 +222,12 @@ word like any round, and the owner's teams may work side by side in it (the owne
    into at least three options, each a game that hangs together, and names where proposals cannot stand together.
 9. **Filing.** The orchestrator files the proposals (`ticket.py propose`): every one that changes the game with
    `needs_owner: yes`, in the state `proposed`. It approves none of them. The owner picks, and a ticket is built
-   only after its dated yes ("A round", steps 4 to 6).
-10. **Records.** The round's cost goes into [`../results/rounds.md`](../results/rounds.md), with the proposals
-    filed and how many the reviews and QA sent back.
+   only after its dated yes ("A round", steps 4 to 6). An idea that a review rejected or QA found not ready gets no
+   second try and no ticket: the owner sees it in a short list with the reasons and may ask for it (the owner, Dec 31,
+   2026).
+10. **Records.** What an agent did not reach is named in the round's report and never counted as covered ([the scripts'
+    guide](../orchestrator/workflows/README.md), "When a step did not finish"). The round's cost goes into
+    [`../results/rounds.md`](../results/rounds.md), with the proposals filed and how many the reviews and QA sent back.
 
 **A round's working papers.** While a round runs, its papers (the campaign brief, the source list `sources.csv`,
 the rights list `rights.csv`, audits, research reports, reviews) are kept in `agents/work/ROUND/` and committed as
@@ -233,7 +243,7 @@ and research alone between play rounds, and left the order to the orchestrator. 
 [the audit's ledger](../results/audit-dec30/ledger.md), section 4, rows O89 to O95.
 
 1. **An idea round**: a proposal round ("A proposal round"). It works from the code, the stored evidence and
-   research, the owner's teams side by side; nothing is built, and no player and no simulation runs in it.
+   research, the owner's teams side by side; nothing is built, and that section says what may run beside it.
 2. **The owner picks.** The proposals are tickets in the state `proposed`; a ticket is built only after its dated
    yes.
 3. **The build**: "A round", steps 4 to 6. One team at a time.
@@ -243,7 +253,9 @@ and research alone between play rounds, and left the order to the orchestrator. 
    "Balance").
 5. **A play round**, on the owner's yes for that round. The default sizes the owner chose: a small one after each
    batch of changes (18 games, one a type), the full one (126 games, as round 4 ran) only before a release; the
-   owner can name another size each time.
+   owner can name another size each time. **Who plays** (the owner, Dec 31, 2026): in the full one six games of each
+   type by Haiku and one by Sonnet; for any shorter one the orchestrator requests one model by name, and
+   the owner approves it or not.
 6. **Each team reads its part**, scripts first: `python3 agents/orchestrator/aggregate.py ROUND`, then
    `python3 agents/orchestrator/digest.py ROUND`, then `python3 agents/orchestrator/team_digest.py ROUND`, and the
    same with `--team TEAM`; the picture sheets go to an inspector. The next idea round's audit starts from these. A
