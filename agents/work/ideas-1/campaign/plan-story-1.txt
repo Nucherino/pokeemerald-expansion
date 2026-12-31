@@ -1,0 +1,56 @@
+# The Fourteen (story 1): road and plan as one. For: python3 agents/orchestrator/level_curve.py --plan THIS
+# name, after Badge (0-8), trainers, Pokemon each, their level, share that must be fought
+# Each block is one row of the road table in story-1-campaign.md; "R5" is that table's row 5.
+# How to read the tool's print: the six watch Gyms stand between Tate and Liza (Badge 7) and Juan, so their
+# rows are "after Badge 7". The tool still counts today's fights of that stretch (Space Center, Seafloor
+# Cavern, Juan's Gym, Juan at 59) at today's levels in its own row "to JUAN_1", after these rows, and today's
+# Terra Cave and Marine Cave fights in "to SIDNEY". The rows marked RAISED stand for the same fights at their
+# new levels and places, so those are counted twice, the second time at little worth. Read the six's level at
+# each Leader's row, at "Juan raised" and at "League door".
+# Not in the tool: the Totem fights and the legendaries (wild fights), wild battles, the Leaders' rematches.
+# New fights: 129 (R2 6, R5 19, R6 20, R7 19, R8 18, R9 18, R10 18, R11 11). Raised fights: 40.
+# Shares: 0.5 on roads as in B's plans; 0.6 in a Gym (three of five stand in the way), an assumption.
+# R2 Mirage Tower, after Flannery
+Mirage Tower, 4, 6, 3, 33, 0.5
+# R5 Gym 8, Ember Dig, Ground
+Desert Underpass and Ember Dig, 7, 12, 4, 53, 0.5
+Gym 8 trainers, 7, 5, 3, 55, 0.6
+Gym 8 Leader, 7, 1, 6, 57, 1.0
+Tabitha at Desert Ruins, 7, 1, 5, 59, 1.0
+# R6 Gym 9, the wreck's lower floor, Poison
+Route 108 and the wreck, 7, 12, 4, 59, 0.5
+Gym 9 trainers, 7, 5, 3, 61, 0.6
+Gym 9 Leader, 7, 1, 6, 63, 1.0
+Grunts at Island Cave, 7, 2, 3, 62, 1.0
+# R7 Gym 10, Canopy, Bug
+Safari east and Canopy, 7, 12, 4, 65, 0.5
+Gym 10 trainers, 7, 5, 3, 67, 0.6
+Gym 10 Leader, 7, 1, 6, 69, 1.0
+Matt at Ancient Tomb, 7, 1, 5, 71, 1.0
+# R8 Gym 11, Steven's cave, Steel; the first seal breaks
+Meteor Falls and the cave, 7, 12, 4, 71, 0.5
+Gym 11 trainers, 7, 5, 3, 73, 0.6
+Gym 11 Leader, 7, 1, 6, 75, 1.0
+Maxie at Terra Cave RAISED, 7, 1, 6, 77, 1.0
+# R9 Gym 12, Wreckers' Cay, Fairy; the second seal breaks
+S.S. Tidal and the Cay, 7, 12, 4, 77, 0.5
+Gym 12 trainers, 7, 5, 3, 79, 0.6
+Gym 12 Leader, 7, 1, 6, 81, 1.0
+Archie at Marine Cave RAISED, 7, 1, 6, 83, 1.0
+# R10 Gym 13, Holdfast Isle, Grass
+Holdfast Isle, 7, 12, 4, 82, 0.5
+Gym 13 trainers, 7, 5, 3, 84, 0.6
+Gym 13 Leader, 7, 1, 6, 86, 1.0
+# R11 the storm
+Seafloor Cavern grunts RAISED, 7, 5, 3, 85, 0.4
+Shelly in the Seafloor Cavern RAISED, 7, 1, 5, 86, 1.0
+Archie in the Seafloor Cavern RAISED, 7, 1, 6, 88, 1.0
+Cave of Origin closed rooms, 7, 10, 4, 85, 0.5
+Maxie in the closed rooms, 7, 1, 6, 89, 1.0
+# R13 Juan, the eighth Badge
+Juan's Gym trainers RAISED, 7, 10, 3, 89, 0.5
+Juan raised, 7, 1, 6, 92, 1.0
+# R14 the road to the League
+Victory Road RAISED, 8, 18, 3, 89, 0.5
+Wally and the rival RAISED, 8, 2, 6, 93, 1.0
+League door, 8, 1, 1, 1, 0.0
