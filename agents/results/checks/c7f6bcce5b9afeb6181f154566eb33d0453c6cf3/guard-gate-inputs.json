@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "c7f6bcce5b9afeb6181f154566eb33d0453c6cf3",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-130 at e75c2995: Only the two players kinds' emulators go from 3 to 4. The lock for them is stricter; no check, build or gate step is let through that was held before. No spending or machine number changes in this commit. TLS-128 at ecde1e19: Unchanged since ff9d7a5a. Nothing newly passes. Newly refused: build and unit-tests at once in one checkout, so one waits. Only that group and its description; no number, time limit or other kind changed. And the reviewer (seat code-reviewer, not the builder) for what QA reads after the trial: TLS-286 at b7568a2f: Player jobs of round trial-dec31, refused before, are covered on one machine until Dec 31 19:00 UTC. Check kinds are unchanged and nothing is newly refused. The orchestrator: by script (git log), every change to these files from af702c0f to the checked commit c7f6bcce belongs to one of the tickets named here.",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2026-12-31T14:59:44Z"
+}
