@@ -3,7 +3,7 @@ id: DOC-062
 team: docs
 owner_team: documentation
 title: Each topic of design and story has one home before the campaign is rewritten
-status: testing
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -51,3 +51,5 @@ docs/README.md says which page owns what: DESIGN.md the rules and the numbers, S
 - 2026-12-31, doc-keeper-2: built on t/DOC-062 as c0fa8145 (on top of DOC-064's line). DESIGN.md owns the rules and numbers of all twelve topics; STORY.md keeps the order, the spoken lines and a link. The pages did not contradict each other. Lines added and removed: DESIGN 46/28, STORY 44/70, README 2/2. The search found 49 patterns on both pages before, 5 after (pointers, spoken lines, mentions). docs_check and tools_check clean. Left as found, untrue against the code on DESIGN.md: 'two TMs against the rival's type' (Ground gets Rock Slide and Swords Dance), and 'the one that beat you' for Maxie and Archie (revenge.c leaves out their Terra and Marine Cave fights).
 - 2026-12-31, orchestrator: implementing to testing.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-2' (it was '-').
+- 2026-12-31, code-reviewer-2: verdict fix for commit c0fa81457d3b263b368c411aa92bf4634a5c3dc1: fix. Must-fix, three facts gone from both pages: the Totem is of the player's type (DESIGN.md lines 158 to 160, old STORY step 13); the trials' guardians are of the player's type (DESIGN.md line 123, old step 14); each guardian waits in a place that fits it. Should-fix: DESIGN.md line 138 reads as if Next Step showed the League's two counts the whole game (mentor.c does it only with eight Badges); STORY.md step 14 no longer says what a trial is but names its stone; still told twice: Legends and the two counts, Field Moves, the Sky Pillar needing all trials; DESIGN.md line 95 links every mentor scene to Before Badge 1. Held: docs_check clean, anchors match, the 36 steps keep their numbers, the checked levels match the code.
+- 2026-12-31, orchestrator: testing to implementing. the reviewer's three must-fix points
