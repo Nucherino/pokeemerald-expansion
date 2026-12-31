@@ -5,10 +5,11 @@ Dec 31, kept in its order and its rules, with every path, command and limit chec
 audit leaves it, and with what the audit learned about running agents added. The last section lists every place
 where it differs from the owner's draft, and why.
 
-**To start it** (the owner): open a fresh cloud session on this repository, with the model and effort of the
-`orchestrator` seat in [`../agents/config/models.yaml`](../agents/config/models.yaml), and give it one sentence:
-"Read `docs/NEXT_SESSION.md` and carry out the prompt in it." The session works on the branch it is started on, cut
-from `dev`; `dev` holds everything the audit landed.
+**To start it** (the owner): open a fresh cloud session on this repository, with the model of the `orchestrator`
+seat in [`../agents/config/models.yaml`](../agents/config/models.yaml) at high effort (the draft asks for high
+effort; the seat's line leaves the effort to the session), and give it one sentence: "Read `docs/NEXT_SESSION.md`
+and carry out the prompt in it." The session works on the branch it is started on, cut from `dev`: once the audit's
+last landing is there, `dev` holds everything the audit built (the handoff's "Start here" names the commit).
 
 If this page and [`HANDOFF.md`](HANDOFF.md) or the repository disagree, the handoff and the repository are right.
 
@@ -76,15 +77,18 @@ Inspect prior evidence:
 - The calibration reports under `agents/sim/calibration/`, the players' findings, the picture sheets, the
   animation reports and the proposals under `agents/tickets/proposals/`
 
-Record the current branch, commit and working tree, the commits of `dev` and `master`, the open tickets, the
-seats in force, the saved games and player evidence, and the teams. The audit's own branch
-(`claude/nifty-ramanujan-kb2tzk`) is history: everything it built is on `dev`. **Never push to `master` during
-this phase.**
+Record the current branch, commit and working tree, the commits of `dev` and `master`, the other branches that
+matter, the open tickets, the seats in force, the saved games and player evidence, and the teams. The audit's own
+branch (`claude/nifty-ramanujan-kb2tzk`) is history once its last landing is on `dev`; if the handoff says that
+landing did not happen, say so to the owner before anything else. **Never push to `master` during this phase.**
 
 Check the state with scripts before anything else, and say what differs from the handoff:
 `git status`; `python3 agents/tickets/ticket.py check`; `python3 agents/orchestrator/check_config.py`;
 `python3 tests/docs_check.py`; `python3 tests/evidence_check.py`;
 `python3 agents/orchestrator/scheduler.py plan --dry-run`; `python3 agents/orchestrator/locks.py status`.
+
+A fresh checkout holds no built game. A picture sheet, a print of the bosses' real teams and every check that
+plays the game need one: `make -j4` from the root, once, by you, before any emulator runs and never beside one.
 
 Inspect actual implementations before using them: `agents/tickets/ticket.py`,
 `agents/orchestrator/pre_push.py`, `agents/orchestrator/scheduler.py`, `agents/orchestrator/run_job.py`,
@@ -133,8 +137,11 @@ type-associated legendary, three guardian trials, Totem Den, other legendaries, 
 elements may be expanded or repositioned, but every addition needs a narrative and gameplay purpose.
 
 Every level named above is the owner's assessment or wish. Verify the game's real levels from its files
-(`app/src/data/trainers.party`; `uv run agents/sim/boss_teams.py FIRE` shows the teams the game really builds
-for a type) before a table states them.
+(`app/src/data/trainers.party`) before a table states them. The teams the game really builds against a type are
+printed by `uv run agents/sim/boss_teams.py FIRE` (`agents/sim/README.md`): it plays the built game in an
+emulator and prints the eight Gyms unless another boss is named with the Badges the player holds (the head of the
+script says how). Only you run it, after a build, while no other emulator runs, and you hand its print to the
+agents: an agent of a proposal round starts no emulator.
 
 ### Monotype and balance invariants
 
@@ -222,8 +229,8 @@ use one list as proof of consensus.
 
 For every source record title, URL, creator/author, publication/update date, access date, relevant feature, player
 reactions, source limitations and whether primary or secondary. Use creator sources for what a hack contains and
-community discussion for player sentiment. The round's source list is `agents/work/ROUND/sources.csv`
-(`research.md` names its columns).
+community discussion for player sentiment. The round's source list is `agents/work/ROUND/sources.csv` (ROUND is the
+name you give this round, for example `ideas-1`) (`research.md` names its columns).
 
 Each team researcher must compare relevant hacks: feature, implementation, problem solved, player response,
 complaints/tradeoffs, monotype fit, Emerald-engine feasibility and an improved adaptation for this project.
@@ -380,11 +387,12 @@ The steps of Phases 2 to 6 are run with `agents/orchestrator/workflows/proposal-
 says what each step takes and returns). It was tried with made-up reports only: start with ONE team's audit,
 read what it cost and how many turns it took, and only then start the rest.
 
-**Where this phase stands.** The owner set the order of rounds on Dec 31, 2026 (`agents/teams/README.md`, "The
-cycle"): an idea round from the code, the stored evidence and research; the owner's picks; the build, one team at
-a time; the simulator on every boss that changed; a play test; then each team reads its part of the play test, and
-the next idea round begins with what the players showed. This prompt is the first idea round (Phases 2 to 8) and
-the owner's picks (Phase 9). What comes after them is in "After this phase".
+**Where this phase stands.** The order of rounds was set on Dec 31, 2026, by the orchestrator at the owner's
+request; the owner chose what "The cycle" in `agents/teams/README.md` marks as theirs and can change the rest: an
+idea round from the code, the stored evidence and research; the owner's picks; the build, one team at a time; the
+simulator on every boss that changed; a play test; then each team reads its part of the play test, and the next
+idea round begins with what the players showed. This prompt is the first idea round (Phases 2 to 8) and the owner's
+picks (Phase 9). What comes after them is in "After this phase".
 
 **Phase 0: Initialize.** Read repository authority files; reconcile branch and tickets; inspect team registry and
 model/effort configuration; review prior audit evidence; identify unfinished infrastructure tickets and owner
@@ -408,7 +416,8 @@ reports, scripts and docs. No paid players or simulator jobs. Record inventory, 
 prior tickets, evidence, research questions and unknowns. Scripts first: every table, sheet and list a team's
 brief names is made before an agent reads. A large inventory (maps, sprites, move animations, text) is cut into
 parts, one agent a part. For what round 4's players left, each team starts from its own part:
-`python3 agents/orchestrator/team_digest.py r4 --team TEAM` (it only reads). It sorts reports by their kind and by
+`python3 agents/orchestrator/team_digest.py r4 --team TEAM` (it only reads; TEAM is one of balance, story, text,
+maps, sprites, ui, animation, bugs, tools: docs and release have no part). It sorts reports by their kind and by
 fixed words, so every count is a floor, and it lists what no game met: maps nobody entered, screens without a
 report. Round 4's interview answers were asked before the interviewer had topics, so they are sorted only by the
 stored digest's five themes (`agents/results/rounds/r4/interviews.json`); from the next play round on each answer
@@ -460,11 +469,15 @@ one commit, write the round's row into `agents/results/rounds.md`, and bring `do
 **The opening questions** (each is the owner's to decide; ask them together, before Phase 2):
 
 1. The week's budget for this phase and its marks ("Budget and efficiency").
-2. The tool tickets that wait: the three the owner held for after the audit (TLS-156 a saved game at each Badge,
-   TLS-163 a check that plays the changed move animations, TLS-136 the simulator's worker) and the approved ones
-   the handoff lists. They change tools, not what a player meets. Build them beside the research (coders work
-   while researchers read), after it, or first? When TLS-181 is built (lists of tools for the seats that only
-   read), the researchers' seats keep the web tools.
+2. The tool tickets that wait. The owner decided on Dec 30 that the three held for after the audit are the first
+   work after it, before a player round is asked for: TLS-156 (a saved game at each Badge: the saving only),
+   TLS-163 (a check that plays the changed move animations) and TLS-136 (the simulator's worker, built together
+   with the next change of the simulator that moves its fingerprint). On Dec 31 the owner approved TLS-263 and
+   TLS-264 for this session, before the first play test; TLS-269 (the interviewer between two sessions) goes with
+   them. The handoff lists the other approved ones. They change tools, not what a player meets. Ask only this:
+   may the research of this phase run beside them (coders work while researchers read), or do they come before
+   it? TLS-181 (lists of tools for the seats that only read) is approved and not built: its Log says that the
+   research seats' lists must hold the web tools.
 3. The research's scope: which hacks and places beyond the portfolio, and what the owner most wants to learn.
 4. How the campaign packages should be shown (tables, maps as pictures, sample dialogue).
 5. Whether a small study with players or the simulator may be asked for during this phase, or only at its end.
@@ -474,7 +487,8 @@ one commit, write the round's row into `agents/results/rounds.md`, and bring `do
    environment's secure form. Until then: search only.
 7. Simulations in this phase. The owner's standing yes (below) was given for the cycle's simulator step, after a
    build. May simulator jobs on your own machine also run now, for the audits (the current bosses, the 27-cell
-   matrix), or only what is stored? They cost no tokens, but the machine is busy while one runs.
+   matrix), or only what is stored? They cost no tokens, but the machine is busy while one runs. Until the owner
+   has answered, queue no simulator job in this phase.
 
 ### Player and simulator authorization
 
@@ -487,14 +501,15 @@ party diversity, mentor usefulness, level progression, story comprehension, dial
 For each proposed study state purpose, teams, number of games, types, player profile, start condition, whether
 from start, whether saved-game workflow exists, interview questions, estimated tokens/cost, spending ceiling,
 expected outcome and stop criteria. Inspect launcher before claiming saved-game starts are supported: today every
-player starts at the beginning of the game (starting from a saved game is planned, not built: TLS-156).
+player starts at the beginning of the game. TLS-156 (approved, not built) will leave a saved game at each Badge;
+starting a player from one is not approved: the owner decides that after the next round.
 
 Propose simulator studies for current bosses, proposed bosses, League levels, existing 27-cell matrix, level-100
 League stress, mentor advice and all 18 types. Do not assume simulator equals human play.
 
-Do not launch `fleet.sh play`, player rounds, simulator jobs, cloud fleets, Phase 7 validation or any paid job
-outside existing approval. Create exact approval requests specifying what runs, where, maximum cost and stop
-conditions.
+Do not launch `fleet.sh play`, player rounds, simulator jobs, cloud fleets, the validation runs the audit prepared
+(`agents/results/audit-dec30/phase7.md`) or any paid job outside existing approval. Create exact approval requests
+specifying what runs, where, maximum cost and stop conditions.
 
 How a yes becomes something the tools read (`docs/WORKFLOWS.md`, "Jobs and locks", "Players" and "Balance"): a
 paid round is an entry under `spending.rounds` in `agents/config/resources.yaml`; a players' job is written with
@@ -515,15 +530,17 @@ from a yes for one job, so keeping it to jobs for your own machine is your duty 
 After Jan 7, 2027 ask the owner to renew it before you queue another. Never rebuild the ROM while a simulation
 runs.
 
-**Play tests inside the cycle** (the owner, Dec 31, 2026). Every play test starts only on the owner's own yes for
-that test. The sizes to ask for, unless the owner names another: a small one after each batch of changes (18
-games, one a type), the full one (126 games, as round 4 ran) only before a release. Beside a running play test
-only reading and research may run; proposals wait until each team has read its part of the play test, and nothing
-is built while a player runs. No second play test before the teams have read the first. The interviewer asks each
-game eight topics in turn (the fight, the team, training, the story, the words, the places, the pace, what the
-player was shown), so that the Story team and the Art teams get answers of their own; what each team gets from a
-play test, and what play cannot show it, is in `agents/teams/README.md`, "The cycle". Animation gets nothing from
-players, who see still pictures: it works from its own sheets and an inspector.
+**Play tests inside the cycle** (the owner's answers of Dec 31, 2026, except where marked). Every play test starts
+only on the owner's own yes for that test. The sizes to ask for, unless the owner names another: a small one after
+each batch of changes (18 games, one a type), the full one (126 games, as round 4 ran) only before a release.
+Beside a running play test only reading and research may run; proposals wait until each team has read its part of
+the play test, and nothing is built while a player runs. No second play test before the teams have read the first
+(the orchestrator's order of work, which the owner can change). The interviewer runs only in a round that asks for
+one (`INTERVIEW=1`, `agents/players/README.md`) and asks each game eight topics in turn (the fight, the team,
+training, the story, the words, the places, the pace, what the player was shown), so that the Story team and the
+Art teams get answers of their own; what each team gets from a play test, and what play cannot show it, is in
+`agents/teams/README.md`, "The cycle". Animation gets nothing from players, who see still pictures: it works from
+its own sheets and an inspector.
 
 ### After this phase
 
@@ -534,7 +551,8 @@ When the owner has picked (Phase 9), the cycle goes on, in this session or a lat
 2. **Simulate** every boss that changed, as a job of the queue under the standing yes while it lasts.
 3. **Ask for a play test** of the size above, with what it costs and where it stops; start it only on the owner's
    yes. If its list of open questions is ready (TLS-264), show the list to the owner first.
-4. **Read it by team**, scripts first: `python3 agents/orchestrator/aggregate.py ROUND`, then
+4. **Read it by team**, scripts first (ROUND is the play round's folder under `agents/results/rounds/`, as `r4`):
+   `python3 agents/orchestrator/aggregate.py ROUND`, then
    `python3 agents/orchestrator/digest.py ROUND`, then `python3 agents/orchestrator/team_digest.py ROUND` and
    `--team TEAM` for each team; picture sheets go to an inspector. Leads read these, never a game's own files.
 5. **The next idea round** starts from what the players showed.
@@ -579,18 +597,20 @@ From the audit, on running agents:
 ### Budget and efficiency
 
 The session cannot read the account's allowance. At the start ask the owner for a `/usage` reading and for the
-share of the week this phase may use, and report at 25, 50 and 75 percent of it. Count what the session spent
-with `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`, "Tickets").
-The marks that line reads (`spending.marks` in `agents/config/resources.yaml`) are the audit's: new ones are the
-owner's to name. Never state an allowance, a balance or a cost that was not measured: mark an estimate as an
-estimate.
+share of the week this phase may use, and report at 25, 50 and 75 percent of it. The owner does not want useful
+capacity held back for its own sake, but do not spend without improving decision quality. Count what the session
+spent with `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`,
+"Tickets"). The marks that line reads (`spending.marks` in `agents/config/resources.yaml`) are the audit's: new
+ones are the owner's to name. Never state an allowance, a balance or a cost that was not measured: mark an estimate
+as an estimate.
 
 What the audit measured, for planning: by the owner's four readings on Dec 30, one percent of the week was about
-7.4 million of the cost script's count (an estimate from four points). By the workflow tool's own count, an agent
-used about 30,000 tokens before it read anything, a writer or a reviewer of documents 110,000 to 130,000, and a
-QA agent about 200,000. A proposal round for nine teams is estimated at 60 to 120 million of the cost script's
-count, most of it the orchestrator's own turns and the audits of the large inventories. That estimate was not
-executed: the first team's audit shows the real number.
+7.4 million of the cost script's count (an estimate from four points). By the tools' own counts (the audit's
+ledger, section 8): an agent used about 30,000 tokens before it read anything; a reviewer of one change 45,000
+to 160,000; five agents that wrote, reviewed and corrected one set of documents 556,000 together. A proposal
+round for the nine teams was never run. The orchestrator's guess for one, recorded nowhere else and not
+measured, is 60 to 120 million of the cost script's count, most of it the orchestrator's own turns and the audits
+of the large inventories: the first team's audit shows the real number, so measure it before the rest starts.
 
 Optimize for **useful, independently verified game-improvement decisions per million weighted tokens**.
 
@@ -676,7 +696,7 @@ What was changed or added:
 
 1. **No model's name.** The draft named the model in its title, its role and its launch notes. Nothing in this
    repository names one beyond the family words of `agents/config/models.yaml`; the launch line points to the
-   `orchestrator` seat there.
+   `orchestrator` seat there and keeps the draft's high effort.
 2. **The branch.** The draft starts on the audit's branch. That branch ended with the audit; everything is on
    `dev`, and a fresh session gets a branch of its own.
 3. **Tags became headings**, so that the page can be read on GitHub and on a phone.
@@ -693,7 +713,9 @@ What was changed or added:
    the workflow script; how a yes is recorded; the lines "from the audit, on running agents".
 8. **Budget.** The draft repeats the earlier figure of about 600 million tokens, which was never the account's
    own reading, and a two-day window that ends with the audit. They are replaced by the owner's own way of Dec 30
-   (a `/usage` reading at the start, marks at 25, 50 and 75 percent) and by what the audit measured.
+   (a `/usage` reading at the start, marks at 25, 50 and 75 percent) and by what the audit measured. The draft's
+   limit stays in the owner's words: capacity is not held back for its own sake, and nothing is spent without
+   improving decision quality.
 9. **The opening questions** and **the owner's three-option form** were added, so that the session can work alone
    for long after one round of answers.
 10. **Launch notes.** The draft's six notes are in the prompt itself: note 2 is Phase 0, note 3 is Phase 1,
