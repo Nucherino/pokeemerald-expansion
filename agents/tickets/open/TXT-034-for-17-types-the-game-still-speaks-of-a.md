@@ -24,7 +24,8 @@ tokens: 0
 "What is that green POKéMON?!" (SootopolisCity/scripts.inc:1520), "it's the green one that settles things!" (line 1564), "I saw a giant green
 POKéMON" and "I saw this huge green POKéMON" (match_call.inc:2315 and 2329), the legend on Mt. Pyre ("shining a vivid green", "the green
 POKéMON flew off", MtPyre_Summit/scripts.inc:635 to 638) and, least of them, a man in Fortree who saw it "squirm" (FortreeCity/scripts.inc:97)
-describe Rayquaza. In 17 of 18 types another Pokémon comes down from the sky.
+describe Rayquaza. In 17 of 18 types another Pokémon comes down from the sky. A second reading (agents/work/ideas-1/answers/doubtful-faults.md,
+part 3) adds one line that is odd for a legendary of the ground: "That flying POKéMON came down from the sky" (SootopolisCity/scripts.inc:1535).
 
 ## Expected outcome
 The lines fit whatever Pokémon the player's type brings.
@@ -43,3 +44,4 @@ and is not part of this.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-d.md.
+- 2026-12-31, orchestrator: section 'What' written.

@@ -1,0 +1,47 @@
+---
+id: BUG-021
+team: bugs
+owner_team: engineering
+title: A legendary is lost for good when the wild Pokémon leaves the fight by itself
+status: proposed
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: small
+seen: 3
+found_by: The orchestrator, Dec 31, 2026: the one fault of the game that costs a player something, found while reported faults were traced in the code
+evidence: agents/work/ideas-1/answers/doubtful-faults.md, part 1 and "Ready for a ticket"; app/data/maps/MarineCave_End/scripts.inc, lines 47 to 54 (the script asks only for won, ran and the player's own Teleport; anything else sets the flag as if the legendary had been beaten); recorded games: Golisopod in Marine Cave fled in 3 of 7 fights (runs bug-average-1-r4f, bug-average-2-r4e, bug-average-2-r4f)
+depends_on: -
+paths: app/data/maps/MarineCave_End/scripts.inc, app/data/maps/TerraCave_End/scripts.inc, app/data/maps/DesertRuins/scripts.inc, app/data/maps/AncientTomb/scripts.inc, app/data/maps/IslandCave/scripts.inc, app/data/maps/CaveOfOrigin_B1F/scripts.inc, app/data/maps/SkyPillar_Top/scripts.inc, tests/unit/monotype.c, tests/play/story_check.py
+assignee: -
+reviewer: -
+tests: make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4 BUG ELECTRIC
+tokens: 0
+---
+
+## What
+After Badge 8 a legendary of the player's type waits at each of six spots. Golisopod (Bug, Marine Cave) leaves the fight by itself when it
+falls to half its HP: that is its Ability, Emergency Exit. The spot's script does not know this ending and goes on as if the player had
+beaten it: the Pokémon never comes back, and the spot counts as faced. Raging Bolt (Electric in Terra Cave, Dragon in Ancient Tomb) can end
+the fight the same way with Dragon Tail; that one was read in the code and not seen in a game.
+
+## Expected outcome
+A legendary that leaves by itself is there again on the next visit, as after the player ran.
+
+## Proposed change
+In the seven scripts, the outcomes "the wild Pokémon left" (`B_OUTCOME_MON_TELEPORTED`, `B_OUTCOME_MON_FLED`) go to the same label as "the
+player ran". The words said there are looked at: they must fit both. No battle rule, no Ability, no number changes.
+Not part of it, and the owner's to say: whether a saved game in which this has already happened gets its Pokémon back. If the next
+version starts as a new game (the first opening question of the next session), nobody needs it.
+
+## Accepted when
+- A step of the story check ends such a fight by the foe's own leaving and finds the spot's flag unset and the Pokémon back after the room is
+  entered again; the step fails with today's scripts.
+- Won, caught, ran and lost end as they do today.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-j.md.

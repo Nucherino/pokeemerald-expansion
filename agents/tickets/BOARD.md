@@ -51,10 +51,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (34)
+## Proposed (35)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [BUG-021](open/BUG-021-a-legendary-is-lost-for-good-when-the-wi.md) | bugs | engineering | A legendary is lost for good when the wild Pokémon leaves the fight by itself | high | 3 | small |  |  |  |
 | [TXT-034](open/TXT-034-for-17-types-the-game-still-speaks-of-a.md) | text | player-experience | For 17 types the game still speaks of a green Pokémon in the sky | high | 3 | small |  |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** |  |  |
 | [TLS-289](open/TLS-289-a-change-to-the-trainers-the-species-or.md) | tools | engineering | A change to the trainers, the species or the maps runs the tests that read them | high | 1 | small | **yes** |  |  |
