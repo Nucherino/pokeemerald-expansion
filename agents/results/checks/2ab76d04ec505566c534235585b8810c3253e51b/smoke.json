@@ -1,0 +1,45 @@
+{
+ "check": "smoke",
+ "commit": "2ab76d04ec505566c534235585b8810c3253e51b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/smoke.py",
+  "-j",
+  "4"
+ ],
+ "kind": "smoke",
+ "exit_code": 0,
+ "started": "2026-12-31T18:05:06Z",
+ "ended": "2026-12-31T18:06:12Z",
+ "seconds": 65.9,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "55/55 passed in 64s"
+ ],
+ "last_lines": [
+  "ROCK      0 NACLI       ok   NACLI Lv5 HP 21/21 ROCK (2 turns)",
+  "ROCK      1 ROCKRUFF    ok   ROCKRUFF Lv5 HP 19/19 ROCK (3 turns)",
+  "ROCK      2 CRANIDOS    ok   CRANIDOS Lv5 HP 22/23 ROCK (2 turns)",
+  "GHOST     0 GASTLY      ok   GASTLY Lv5 HP 19/19 GHOST/POISON (2 turns)",
+  "GHOST     1 LITWICK     ok   LITWICK Lv5 HP 21/21 GHOST/FIRE (1 turns)",
+  "GHOST     2 GREAVARD    ok   GREAVARD Lv5 HP 20/20 GHOST (2 turns)",
+  "DRAGON    0 DRATINI     ok   DRATINI Lv5 HP 19/20 DRAGON (2 turns)",
+  "DRAGON    1 BAGON       ok   BAGON Lv5 HP 20/20 DRAGON (2 turns)",
+  "DRAGON    2 AXEW        ok   AXEW Lv5 HP 20/20 DRAGON (1 turns)",
+  "DARK      0 HOUNDOUR    ok   HOUNDOUR Lv5 HP 20/20 DARK/FIRE (2 turns)",
+  "DARK      1 ZORUA       ok   ZORUA Lv5 HP 20/20 DARK (3 turns)",
+  "DARK      2 SCRAGGY     ok   SCRAGGY Lv5 HP 20/21 DARK/FIGHTING (2 turns)",
+  "STEEL     0 TINKATINK   ok   TINKATINK Lv5 HP 19/21 FAIRY/STEEL (3 turns)",
+  "STEEL     1 HONEDGE     ok   HONEDGE Lv5 HP 20/20 STEEL/GHOST (1 turns)",
+  "STEEL     2 MAGNEMITE   ok   MAGNEMITE Lv5 HP 16/18 ELECTRIC/STEEL (4 turns)",
+  "FAIRY     0 TOGEPI      ok   TOGEPI Lv5 HP 18/19 FAIRY (5 turns)",
+  "FAIRY     1 FLABEBE     ok   FLABEBE_RED Lv5 HP 12/19 FAIRY (3 turns)",
+  "FAIRY     2 FIDOUGH     ok   FIDOUGH Lv5 HP 18/18 FAIRY (2 turns)",
+  "Pok\u00e9dex search        ok",
+  "55/55 passed in 64s"
+ ]
+}

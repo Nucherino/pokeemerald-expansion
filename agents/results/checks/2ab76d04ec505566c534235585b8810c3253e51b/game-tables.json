@@ -1,0 +1,31 @@
+{
+ "check": "game-tables",
+ "commit": "2ab76d04ec505566c534235585b8810c3253e51b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "agents/orchestrator/tests/test_level_curve.py",
+  "agents/orchestrator/tests/test_map_check.py",
+  "agents/orchestrator/tests/test_map_sketch.py",
+  "agents/orchestrator/tests/test_map_table.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T17:39:29Z",
+ "ended": "2026-12-31T17:39:37Z",
+ "seconds": 8.4,
+ "tree_clean": true,
+ "rom_sha1": "no ROM built",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "................................................................",
+  "----------------------------------------------------------------------",
+  "Ran 64 tests in 8.224s",
+  "OK"
+ ]
+}

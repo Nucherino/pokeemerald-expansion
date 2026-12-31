@@ -1,0 +1,23 @@
+{
+ "check": "calibration-check",
+ "commit": "2ab76d04ec505566c534235585b8810c3253e51b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/sim/calibration/check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T17:49:13Z",
+ "ended": "2026-12-31T17:50:10Z",
+ "seconds": 57.1,
+ "tree_clean": true,
+ "rom_sha1": "no ROM built",
+ "judged_on": [
+  "6 report folders checked, 0 faults"
+ ],
+ "last_lines": [
+  "6 report folders checked, 0 faults"
+ ]
+}
