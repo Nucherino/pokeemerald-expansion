@@ -3,7 +3,7 @@ id: TLS-286
 team: tools
 owner_team: engineering
 title: Three real games run as a trial, and the settings, the job list and their tests say so while it runs
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -43,6 +43,7 @@ the approval is gone again when it is over.
 - The trial's page names every fault it showed, each with its ticket.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -59,3 +60,8 @@ the approval is gone again when it is over.
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
 - 2026-12-31, code-reviewer: A second look for the guard 'approvals' at the small landing's commit 4a5460de: approve over agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json and agents/orchestrator/queue.json. What may now start and was refused before is the one players job trial-dec31 (with its round entry, until Dec 31) and five script-only parts of the story check of b7568a2f on up to five check machines; nothing is newly refused.
 - 2026-12-31, orchestrator: The reviewer's points beside that word: the words in the five new jobs are the owner's (O82 and O83 of the audit's ledger), but not those of the ten earlier jobs of that kind, as the orchestrator had written to it; the trial's branch is cut from the audit branch, whose sources are those of the job's commit, not from dev. The five parts are planned for the next landing's candidate, not for this small landing, which asks for no story check.
+- 2026-12-31, code-reviewer: verdict accept for commit 18d386e6fe726b8e76ff62be02daea0a8c1aa3db: The page's dollar figure, turn wording, TLS-293 row and the two aides are put right, TLS-293 now says what happened and needs a test that can fail, and the machine's 0.32M stands in the page and the rounds table.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words, at the trial's closing commit; the look before it asked for two corrections (a dollar figure, a sentence of TLS-293), which are made.
+- 2026-12-31, qa-release: verdict ready for commit 18d386e6fe726b8e76ff62be02daea0a8c1aa3db: QA at 18d386e6: the settings, the job list and their tests are back to their state before the trial, apart from TLS-264's and TLS-243's additions; the page's table matches its files and the trial branch; its tool faults have tickets. One sentence on the last commit's author is wrong.
+- 2026-12-31, orchestrator: The line above: QA's own words. The sentence on the last commit's author is put right in the commit after this one, on QA's own finding: the machine's last commit is the keeper's second round, and the name it carries is that of the commit before it.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

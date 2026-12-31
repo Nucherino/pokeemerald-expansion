@@ -3,7 +3,7 @@ id: TLS-243
 team: tools
 owner_team: engineering
 title: An authorized players' job carries a digest of its settings
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -42,6 +42,7 @@ lists. It changes what authorizes a players' job: the owner's yes.
 - No real list is written; no player runs.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -58,3 +59,6 @@ lists. It changes what authorizes a players' job: the owner's yes.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. First look: fix (a queue on dev that is not UTF-8 crashed job_auth.py, the guide did not say that the digest is no signature, fleet.sh's comment misled about END_BADGE); all four points are put right. For whoever changes the list later: scheduler.py's event refuses to record the end of a players' job whose authorized entry names another round.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 18d386e6fe726b8e76ff62be02daea0a8c1aa3db: QA at 18d386e6: an entry written by authorize starts the stand-in; changed by hand (settings, games, commit, ROM, branch, days, round, words, digest) the play line refuses it. A round differing from the queue's is refused; a missing or unreadable queue adds no refusal. Tests fail without the change.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA's note: a missing, broken or non-UTF-8 queue on dev lets the round's comparison pass, by design (the digest and the spending approval still hold); a digest written by hand is accepted, as the guide says.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

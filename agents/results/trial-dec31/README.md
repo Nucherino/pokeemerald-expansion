@@ -40,7 +40,7 @@ on Haiku (108 games, 11 to 12 hours played) and 2.4 million on Sonnet (18 games)
 | **No interview.** `interview.py` looks once at the start, when nobody has anything to tell, and then every 20 minutes. The games took 12 to 16 minutes. The eight topics, a round's own questions (TLS-264) and the interviewer's cost are therefore still shown with stand-ins only | TLS-291 |
 | **The save of the last Badge is missing.** The game stops at the moment the end Badge is won, before the player saves: each `badges.json` names a save for Badge 1 and none for Badge 2 | TLS-292 |
 | **One of three games gave no review at all.** The Fairy player passed over the note at Badge 1, and its last session had used its 40 turns when it won Badge 2, so nobody was there to answer the closing question | TLS-292 |
-| **`keep.log` holds a git error**: the machine's clone knew only its own branch, and `keep.sh` looks for the author of the last commit of `origin/master`. Its commit was made all the same and has the project's author, by git's own way out and not by the line as written; the last commit, which the machine's session made itself, has another author, so its files were stored here by content and its branch was not merged | TLS-293 |
+| **`keep.log` holds a git error**: the machine's clone knew only its own branch, and `keep.sh` looks for the author of the last commit of `origin/master`. Its commits were made all the same, each under the name of the commit before it: the first backup got the project's author that way, and the last one, made after a commit of the machine's own session, got that session's. So the files were stored here by content and the branch was not merged | TLS-293 |
 
 Known and as designed: a machine lost in the first 15 minutes would have taken these games with it; `slot` and `session_title`
 are unknown for a machine that is no slot of the pool; the tables made on the machine hold only its own games and are not merged.
@@ -50,7 +50,8 @@ are unknown for a machine that is no slot of the pool; the tables made on the ma
 Three voices, so no finding stands on them alone; the reports are in each game's `reports.md`.
 
 - **The boat.** Two of three found it hard to see that Mr. Briney's cottage is the way on: the story says "go to Dewford", the
-  boat cannot be reached on foot before he has been spoken to, and nothing says so. The scene itself was liked by both.
+  boat cannot be reached on foot before he has been spoken to, and nothing says so. The scene itself was liked by both. One
+  player's `interact` led it round the room and never began the talk; `go` to the same person did (TLS-296).
 - **The Professor's aide** offers a trade that needs three Pokémon of other types, which a run of one type hardly catches
   (Steel, Fairy). And there are two of them: the quest log promised the Fairy player a free Pokémon from the aide in Petalburg's
   Center, but it had walked on to Rustboro, asked the aide there, heard of the trade, called the log misleading and went

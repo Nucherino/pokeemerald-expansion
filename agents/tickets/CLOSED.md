@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (430)
+## Complete (432)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -57,6 +57,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-283](archive/TLS-283-a-map-can-be-sketched-from-a-text-plan-w.md) | tools | engineering | A map can be sketched from a text plan with the game's own tiles | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-284](archive/TLS-284-a-map-s-doors-edges-and-paths-are-checke.md) | tools | engineering | A map's doors, edges and paths are checked without playing it | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-285](archive/TLS-285-the-level-a-party-reaches-can-be-worked.md) | tools | balance | The level a party reaches can be worked out from the game's own files | high | 1 | normal |  | coder | code-reviewer |
+| [TLS-286](archive/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |
@@ -145,6 +146,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-226](archive/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-230](archive/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
 | [TLS-240](archive/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
+| [TLS-243](archive/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** 2026-12-31 | infrastructure-programmer | code-reviewer |
 | [TLS-259](archive/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder | code-reviewer |
 | [TLS-263](archive/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-267](archive/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |

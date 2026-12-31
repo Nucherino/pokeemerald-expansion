@@ -2,12 +2,10 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (3)
+## Review (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-286](open/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
-| [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** 2026-12-31 | infrastructure-programmer | code-reviewer |
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 
 ## Implementing (2)
@@ -53,7 +51,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (32)
+## Proposed (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -71,6 +69,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-279](open/TLS-279-the-simulator-s-fingerprint-of-a-fight-l.md) | tools | engineering | The simulator's fingerprint of a fight leaves out the program that steers the emulator | normal | 1 | small | **yes** |  |  |
 | [TLS-292](open/TLS-292-a-game-that-ends-at-its-end-badge-leaves.md) | tools | engineering | A game that ends at its end Badge leaves the save of that Badge and its closing review | normal | 1 | normal |  |  |  |
 | [TLS-294](open/TLS-294-a-round-s-working-papers-ask-only-the-qu.md) | tools | engineering | A round's working papers ask only the quick checks | normal | 1 | small | **yes** |  |  |
+| [TLS-295](open/TLS-295-the-animation-sheets-go-on-after-a-move.md) | tools | engineering | The animation sheets go on after a move whose turn never ends | normal | 1 | small |  |  |  |
 | [BUG-019](open/BUG-019-catch-names-the-pok-mon-it-caught-when-i.md) | bugs | player-experience | `catch` names the Pokémon it caught when it is asked during the evolution after a catch | low | 2 | small |  |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [TLS-280](open/TLS-280-two-role-files-forbid-the-one-ticket-com.md) | tools | engineering | Two role files forbid the one ticket command that their checks need | low | 2 | small | **yes** |  |  |
@@ -89,8 +88,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-278](open/TLS-278-the-checks-of-the-players-tools-hand-the.md) | tools | engineering | The checks of the players' tools hand their own network settings to the tool server they start | low | 1 | small | **yes** |  |  |
 | [TLS-290](open/TLS-290-two-leftovers-of-a-broken-start-a-mistak.md) | tools | engineering | Two leftovers of a broken start: a mistaken start's session logs after a restore, and a half-written table | low | 1 | small |  |  |  |
 | [TLS-293](open/TLS-293-the-keeper-of-a-play-machine-finds-the-a.md) | tools | engineering | The keeper of a play machine finds the author where the clone holds only its own branch | low | 1 | small |  |  |  |
+| [TLS-296](open/TLS-296-talking-to-a-person-who-walks-about-says.md) | tools | engineering | Talking to a person who walks about says what to do when they were not walked to | low | 1 | small |  |  |  |
 
 ## Closed
 
-- Complete: 430, in [CLOSED.md](CLOSED.md)
+- Complete: 432, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

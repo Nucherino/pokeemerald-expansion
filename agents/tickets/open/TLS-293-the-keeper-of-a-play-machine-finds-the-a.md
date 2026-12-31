@@ -21,7 +21,7 @@ tokens: 0
 ---
 
 ## What
-`keep.sh` takes the author of its commits from the last commit of `origin/master`. A cloud machine that was started on one branch has no such name in its clone: the look-up fails with an error in `keep.log`, and the name a backup carries then comes from git's own way out and not from the line as written. In the trial of Dec 31 that happened to be the project's author. A commit the machine's session makes itself carries the machine's own settings, another author.
+`keep.sh` takes the author of its commits from the last commit of `origin/master`. A cloud machine that was started on one branch has no such name in its clone: the look-up fails with an error in `keep.log`, the option that names the author is empty, and git then gives the backup the name of the commit before it. In the trial of Dec 31 the first backup got the project's author that way, and the last one, made after a commit of the machine's own session, got that session's (QA made both happen again in a scratch repository).
 
 ## Expected outcome
 The backups carry the project's author on every machine, and `keep.log` holds no error for it.
@@ -40,3 +40,4 @@ same for a commit the session makes itself.
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-h.md.
 - 2026-12-31, orchestrator: section 'What' written.
 - 2026-12-31, orchestrator: section 'Accepted when' written.
+- 2026-12-31, orchestrator: section 'What' written.
