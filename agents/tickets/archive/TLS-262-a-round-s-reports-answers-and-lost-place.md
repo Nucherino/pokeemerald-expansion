@@ -3,7 +3,7 @@ id: TLS-262
 team: tools
 owner_team: engineering
 title: A round's reports, answers and lost places sorted by team, and what no game met
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -85,6 +85,7 @@ is skipped and says why.
   folders at the push.
 
 ## Decided
+2026-12-31: complete. QA's ready at 7f5a8d94 (Dec 31); no must-fix; two should-fix points and three notes passed on to TLS-270 (approved).
 
 
 ## Log
@@ -105,3 +106,6 @@ is skipped and says why.
 - 2026-12-31, orchestrator: The line above is the reviewer's own: a code-reviewer the orchestrator started for the one commit that came after the accept (the generated page), because the ticket tool counts a verdict only for the commit it names once a ticket's paths were set after it. It ran six read-only commands in the main checkout and changed nothing; 43,415 tokens by the tool's count.
 - 2026-12-31, orchestrator: testing to review.
 - 2026-12-31, orchestrator: The pairing test of this ticket (the team digest's table of openers equals the interviewer's table) was skipped while the interviewer's change was not merged. On the merged state f7e22ac8 (Dec 31, 04:40 UTC, the orchestrator's run in the main checkout): `python3 -m unittest test_team_digest test_digest`: Ran 23 tests, OK, none skipped.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of TLS-262 at 28d525da: ready; r4 recounted 2186/959/206/1799, 0 unread, every line under a team or none; --out refusals and no-write hold. Should-fix: an opener the interviewer accepts in other case is sorted to no team; word counts include false matches, so 'floor' overstates.
+- 2026-12-31, orchestrator: The line above is QA's own at 7f5a8d94: ready, with two points that lose no line. Both, and three notes, are passed on to TLS-270, approved today with them: an opener in another case reaches no team; 'floor' overstates for the word counts; one sentence reads as its opposite; --out and another checkout's stored folders; the pairing test.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 7f5a8d94 (Dec 31); no must-fix; two should-fix points and three notes passed on to TLS-270 (approved).

@@ -3,7 +3,7 @@ id: DOC-037
 team: docs
 owner_team: documentation
 title: Two sentences of the commands document say more than the scripts do
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -39,6 +39,7 @@ it; read `head_of()` and where the YAML reader is called). No other sentence cha
 - `tests/docs_check.py` and `reference.py --check` pass.
 
 ## Decided
+2026-12-31: complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); no must-fix; three sentences go to DOC-046.
 
 
 ## Log
@@ -84,3 +85,7 @@ it; read `head_of()` and where the YAML reader is called). No other sentence cha
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit, 3085bc8c: the eight files are the same as at c05dcf0c, the commit the combined look accepted
 - 2026-12-31, orchestrator: Tests on the merged state (3085bc8c, the orchestrator's machine, Dec 31, 03:12 UTC, beside other agents' work): python3 tests/docs_check.py: 85 documents checked, 0 missing paths, 0 stale commands; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; agents/orchestrator/check_config.py: five lines, each 0 faults; the ticket tool's check: 456 tickets, 0 faults; the two sets (the audit's sets_check.py): 12 and 33 pages, each 0 not reached, 0 links to missing files, 0 links into the other set, 0 lines that name the other set; tests/evidence_check.py: 0 changed or missing. git diff --stat c05dcf0c 3085bc8c over the ticket's nine paths: empty.
 - 2026-12-31, orchestrator: testing to review. the checks pass on the merged state; QA reads it in the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit 7f5a8d94b389220280b983f45a2e4719b253691e: Look at the later changes under DOC-037's paths at 7f5a8d94: accept; later tickets extended or replaced only some lines, 22 sampled sentences stand, docs_check, check_config, reference and ticket checks are clean.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of DOC-037 at 3085bc8c: ready; 57 changed sentences true at 7f5a8d94; checks clean; should-fix: the settings-check sentence names no function (Accepted when); notes: guide 14 vs the standing list on bug fixes, the freeze sentence precedes the last landing, WORKER.md step 5.
+- 2026-12-31, orchestrator: The lines above are a reviewer's look and QA's own verdict at 7f5a8d94: ready. The settings-check row that names no function for one sentence (it is front_of() in check_config.py; the ticket's head_of() does not exist), guide 14's sentence on a fix, and the pool brief's sentence on a cut-off players' job are corrected with DOC-046. Two sentences are written as of after the last landing and become true with it; if the landing does not happen, the handoff says so. That the list of what stays closed does not say which items no script holds predates this ticket: it is in the audit's cross-team page (synthesis.md, point 7).
+- 2026-12-31, orchestrator: review to complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); no must-fix; three sentences go to DOC-046.

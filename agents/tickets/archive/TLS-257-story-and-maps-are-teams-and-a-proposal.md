@@ -3,7 +3,7 @@ id: TLS-257
 team: tools
 owner_team: engineering
 title: Story and Maps are teams, and a proposal round is run by owner team under its one lead
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -66,6 +66,7 @@ model, effort, list of tools or limit of turns of any seat changes, and no exist
 - Every path and command the new guides name exists; the setup picture was taken again and looked at.
 
 ## Decided
+2026-12-31: complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); nothing must be fixed; notes to DOC-046, TLS-268, DOC-047 and DOC-036.
 
 
 ## Log
@@ -84,3 +85,7 @@ model, effort, list of tools or limit of turns of any seat changes, and no exist
 - 2026-12-31, orchestrator: implementing to testing. merged onto the audit branch as one commit (6b0b41b9); its 17 files are as at the reviewed tip 1c381266
 - 2026-12-31, orchestrator: Checks on the merged state 6b0b41b9 (Dec 31, 03:49 to 03:51 UTC, this machine): cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference test_check_config: Ran 230 tests, OK; python3 agents/orchestrator/check_config.py: five lines, each 0 faults, exit 0; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; python3 tests/docs_check.py: 89 documents checked, 0 missing paths, 0 stale commands; python3 agents/tickets/ticket.py check: 461 tickets, 0 faults; the two sets' link check: 12 and 33 pages, 0 not reached, 0 links to missing files, 0 into the other set; python3 tests/evidence_check.py: 0 changed or missing; python3 tests/tools_check.py: Ran 186 tests, OK (skipped=3). Not run here: the whole folder of the orchestrator's tests (once for the batch, before QA), the build and anything that plays the game (the ticket changes no file of the game). The picture docs/team-setup.png was looked at by the builder, both reviewers and me.
 - 2026-12-31, orchestrator: testing to review.
+- 2026-12-31, code-reviewer: verdict accept for commit 7f5a8d94b389220280b983f45a2e4719b253691e: Look at the later changes under TLS-257's paths at 7f5a8d94: accept; its teams table, seats and proposal round are unchanged, the new parts and picture name the same teams and leads, test_tickets 88 OK, ticket check 0 faults.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of TLS-257 at 6b0b41b9: ready; old and new tool read all 477 tickets alike, story and maps need the yes like any team, two new tests fail without the change, checks pass; four notes (role-file wording, one-team glossary lines, no date column for rights, results files that may grow).
+- 2026-12-31, orchestrator: The lines above are a reviewer's look at what later merges did under this ticket's paths and QA's own verdict, both at 7f5a8d94: ready, nothing must be fixed. What is done with the notes: the three glossary lines that still say a round is one team's, and the sentence that every file under the results folder may not change, go to DOC-046 (built now); that the rights list has no column for the day a licence was read is passed on to TLS-268; the picture's name 'screens' for the ui team is DOC-047; CLAUDE.md's 'one team at a time' changes with DOC-036, on the owner's yes of Dec 31. The summary of the three role files that QA was given was the orchestrator's and was not exact; the ticket's own text is right (the analyst's and the artist's files gain a line on reading the web as a researcher, the lead's file the two teams and 15 report lines a team).
+- 2026-12-31, orchestrator: review to complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); nothing must be fixed; notes to DOC-046, TLS-268, DOC-047 and DOC-036.

@@ -3,7 +3,7 @@ id: TLS-258
 team: tools
 owner_team: engineering
 title: A workflow script for the steps of a proposal round
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -50,6 +50,7 @@ each step takes and returns, and what the orchestrator does between two steps.
 - The guide says plainly that no real round was run with the script.
 
 ## Decided
+2026-12-31: complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); no must-fix; the guide's sentence goes to DOC-046, the review form and the web rule to TLS-271 (approved, before the first real round).
 
 
 ## Log
@@ -71,3 +72,7 @@ each step takes and returns, and what the orchestrator does between two steps.
 - 2026-12-31, orchestrator: implementing to testing. The fix merged as one commit (7a27adaf654677e0094e9c5cefcc9b53d94cea04: both files as at d711fc18, the tip of branch t/TLS-258) after the reviewer's accept at the second look.
 - 2026-12-31, orchestrator: On the merged state (7a27adaf and the two commits after it, which do not touch this ticket's files), run by the orchestrator: `node --check` on a wrapped copy of the script: no error. `python3 tests/docs_check.py`: 91 documents checked, 0 missing paths, 0 stale commands (91 with the next session's prompt, which is not committed yet). `python3 agents/orchestrator/check_config.py`: five lines, each ending in 0 faults. `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ (after TLS-262's page). TRIED WITH THE REAL TOOL, the merged script, twice: (1) the step `research` with `dry: true` and one item (the seat player-experience.research-analyst, role analyst): one agent started and returned the form, with the new column in place (`sources: []`, `rights: []`, `paper: DRY`); 30,592 tokens by the tool's count. (2) the step `toString` with `dry: true`: the script stopped before any agent with `args.step must be one of: audit, research, proposals, review, qa`; no agent, no tokens. So the reviewer's note (the five recorded dry runs were of the first script) is answered for these two cases; the other four steps were tried with the real tool only in their first form. Still not tried: a real step.
 - 2026-12-31, orchestrator: testing to review.
+- 2026-12-31, code-reviewer: verdict accept for commit 7f5a8d94b389220280b983f45a2e4719b253691e: Look at the later changes under TLS-258's paths at 7f5a8d94: accept; DOC-040 left the workflows row standing and only moved the quoted count and added rules beside it; check_config (0 faults) and docs_check pass.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of TLS-258 at 7a27adaf: ready; stand-ins: one agent an item, bad input stops before any agent, no brief changes or starts anything; should-fix before a real round: the guide says the merged script was not tried by the tool (it was), and the review brief names form fields it lacks.
+- 2026-12-31, orchestrator: The lines above are a reviewer's look and QA's own verdict at 7f5a8d94: ready, with two points to put right before the first real round. The guide's sentence that the merged script was not tried by the tool is corrected with DOC-046 (it was tried, twice: this Log). That the review brief names form fields the review form lacks, that the short web rule leaves out its second half, and that no brief says a web page's text is material and no instruction, is TLS-271: approved, to be built before the first research step of a real round.
+- 2026-12-31, orchestrator: review to complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); no must-fix; the guide's sentence goes to DOC-046, the review form and the web rule to TLS-271 (approved, before the first real round).

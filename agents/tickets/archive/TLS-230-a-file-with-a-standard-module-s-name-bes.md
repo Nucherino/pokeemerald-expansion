@@ -3,7 +3,7 @@ id: TLS-230
 team: tools
 owner_team: engineering
 title: A file with a standard module's name beside a script the build runs is a fault of the settings check
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -41,6 +41,7 @@ against that finding). It reads names only.
 - Old script against new: every older fault is still named.
 
 ## Decided
+2026-12-31: complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); nothing must be fixed.
 
 
 ## Log
@@ -59,3 +60,7 @@ against that finding). It reads names only.
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit, 8956f803: the two code files and the five documents are the same as at dd6012a7, the commit the reviewer of the documents accepted (the code as accepted at 6e4a4acd)
 - 2026-12-31, orchestrator: Tests on the merged state (8956f803, the orchestrator's machine, Dec 31, 03:19 to 03:20 UTC, beside other agents' work): cd agents/orchestrator/tests && python3 -m unittest test_check_config test_routing: Ran 121 tests in 38.357s, OK; python3 agents/orchestrator/check_config.py: five lines, each 0 faults, the fourth naming the six folders of app/; python3 tests/docs_check.py: 85 documents checked, 0 missing paths, 0 stale commands; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; the ticket tool's check: 456 tickets, 0 faults; the two sets: 0 links into the other set; tests/evidence_check.py: 0 changed or missing. git diff --stat dd6012a7 8956f803 over the ticket's seven paths: empty.
 - 2026-12-31, orchestrator: testing to review. the tests pass on the merged state; QA runs them again in the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit 7f5a8d94b389220280b983f45a2e4719b253691e: Look at the later changes under TLS-230's paths at 7f5a8d94: accept; its sentences stand, both quoted blocks equal the check's output (208 scripts, five lines 0 faults); test_check_config 94 and test_routing 27 tests OK.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of TLS-230 at 8956f803: ready; old against new in made-up repositories: stricter only, four new tests fail on the old script, 0 faults here, five document places match the code at 7f5a8d94.
+- 2026-12-31, orchestrator: The lines above are a reviewer's look and QA's own verdict at 7f5a8d94: ready, nothing must be fixed.
+- 2026-12-31, orchestrator: review to complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); nothing must be fixed.

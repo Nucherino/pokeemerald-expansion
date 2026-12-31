@@ -3,7 +3,7 @@ id: DOC-018
 team: docs
 owner_team: documentation
 title: The two sets' start pages, the links between the pages of one set, and their rows in the index of documents
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -53,6 +53,7 @@ After every page of both sets is merged:
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-31: complete. Both sets found ready by two QA agents, and a reviewer's look, at 7f5a8d94 (Dec 31); no must-fix; the engineer's set's should-fix sentences are DOC-046, built now.
 
 
 ## Log
@@ -133,3 +134,8 @@ After every page of both sets is merged:
 - 2026-12-31, orchestrator: implementing to testing. merged as one commit 86b5edbb (34 files, each as the reviewer accepted it at 0690f0d7); its checks run on the merged state
 - 2026-12-31, orchestrator: Merged as ONE commit 86b5edbbcc1531f1faabd7d39f0f990c4a24b90c (Dec 31, 02:50 UTC): 34 files under docs/learn/, docs/ops/ and docs/README.md, each the blob of the accepted commit 0690f0d7 (the merge started from TLS-218's code, commit 31e579cd of the branch, which is not this ticket's change and was merged before as 65f5dea4). Checks on the merged state, run by the orchestrator in the main checkout (02:50:42 to 02:51:04 UTC): `python3 tests/docs_check.py`: 85 documents checked, 0 missing paths, 0 stale commands; `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ; the audit's own check of the two sets (agents/results/audit-dec30/tools/sets_check.py, stored with the next records): docs/learn 12 pages and docs/ops 33 pages, each page reached from its set's start page, 0 links to missing files, 0 links into the other set, 0 lines that name the other set; all eight pictures of the two sets draw (one block a page, each OK); the settings check: five lines, 0 faults each; `ticket.py check`: 449 tickets, 0 faults; the evidence check: 0 changed or missing.
 - 2026-12-31, orchestrator: testing to review. its checks passed on the merged state; the files are the blobs the reviewer accepted; QA reads the two sets against the ten quality gates in the next batch
+- 2026-12-31, code-reviewer: verdict accept for commit 7f5a8d94b389220280b983f45a2e4719b253691e: Look at the later changes under DOC-018's paths at 7f5a8d94: accept; only the standing-yes exception, the new teams and the quoted count changed; sets_check (0 links into the other set), docs_check and reference --check pass.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of DOC-018 at 86b5edbb: ready; the learner's set, at 7f5a8d94: 32 of 32 lesson commands as written, 4 of 4 diagrams draw and hold, sampled statements true, no link into the other set, nothing paid or written. No findings.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of DOC-018 at 86b5edbb: ready; the engineer's set, read at 7f5a8d94: checks as claimed, all arrows of 4 pictures hold, no must-fix; should-fix: frozen-surfaces.md still states the audit's freeze and says only the settings file changed since.
+- 2026-12-31, orchestrator: The lines above are a reviewer's look and the verdicts of two QA agents, one for each set, at 7f5a8d94: both ready, the learner's set without a finding. For the engineer's set: the page of frozen surfaces and the end of guide 15 still state the audit's freeze as a standing rule; guide 14 says a fix on the brief's list needs the owner; the page of approvals shows a look command that guide 14 has corrected; and three notes (guide 4, the HELD row, a line of guide 14). All are corrected with DOC-046, built now and read by a reviewer and QA with the audit's last documents.
+- 2026-12-31, orchestrator: review to complete. Both sets found ready by two QA agents, and a reviewer's look, at 7f5a8d94 (Dec 31); no must-fix; the engineer's set's should-fix sentences are DOC-046, built now.

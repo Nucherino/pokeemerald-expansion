@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (384)
+## Complete (394)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-107](archive/TLS-107-a-change-to-a-check-s-own-script-needs-a.md) | tools | engineering | A change to a check's own script needs a second party's word | high | 2 | normal |  | coder-1 | code-reviewer |
 | [TLS-168](archive/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 | code-reviewer |
 | [TLS-198](archive/TLS-198-a-players-job-that-fails-at-its-start-wh.md) | tools | engineering | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | high | 2 | normal | **yes** 2026-12-30 | coder-158 | code-reviewer |
+| [DOC-040](archive/DOC-040-the-cycle-of-idea-rounds-and-play-rounds.md) | docs | documentation | The cycle of idea rounds and play rounds, and what a play round gives each team | high | 1 | normal |  | doc-keeper-227 | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-098](archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | engineering | A refused run folder has a time limit and a failure state; no job retries without end | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-099](archive/TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | engineering | fleet.sh play starts players only for a validated, authorized job | high | 1 | normal |  | orchestrator | code-reviewer |
@@ -39,8 +40,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-216](archive/TLS-216-the-spending-approval-says-what-the-owne.md) | tools | engineering | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry | high | 1 | hard | **yes** 2026-12-30 | senior-coder-7 | code-reviewer |
 | [TLS-234](archive/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  | coder-189 | code-reviewer |
 | [TLS-247](archive/TLS-247-two-tests-that-quote-the-spending-approv.md) | tools | engineering | Two tests that quote the spending approval follow its new form | high | 1 | small |  | coder-203 | code-reviewer |
+| [TLS-257](archive/TLS-257-story-and-maps-are-teams-and-a-proposal.md) | tools | engineering | Story and Maps are teams, and a proposal round is run by owner team under its one lead | high | 1 | normal | **yes** 2026-12-31 | coder-217 | code-reviewer |
+| [TLS-258](archive/TLS-258-a-workflow-script-for-the-steps-of-a-pro.md) | tools | engineering | A workflow script for the steps of a proposal round | high | 1 | small |  | orchestrator | code-reviewer |
+| [TLS-261](archive/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 | code-reviewer |
+| [TLS-262](archive/TLS-262-a-round-s-reports-answers-and-lost-place.md) | tools | engineering | A round's reports, answers and lost places sorted by team, and what no game met | high | 1 | normal |  | coder-220 | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
+| [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |
 | [TLS-117](archive/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
 | [TLS-140](archive/TLS-140-the-guards-catch-every-form-in-which-a-c.md) | tools | engineering | The guards catch every form in which a check's command names a script | normal | 2 | normal |  | coder-45 | code-reviewer |
 | [TLS-142](archive/TLS-142-the-seat-probe-is-a-script-and-the-probe.md) | tools | engineering | The seat probe is a script, and the probe the owner approved is run with it | normal | 2 | normal | **yes** 2026-12-30 | coder-9 | code-reviewer |
@@ -65,6 +71,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-015](archive/DOC-015-how-to-check-evidence-and-limits-a-round.md) | docs | documentation | How to check evidence and limits: a round's manifest, work that needs the owner, a frozen surface | normal | 1 | normal |  | doc-keeper-6 | code-reviewer |
 | [DOC-016](archive/DOC-016-the-engineer-s-reference-where-each-fact.md) | docs | documentation | The engineer's reference: where each fact is held, and the pages no document held yet | normal | 1 | normal |  | doc-keeper-24 | code-reviewer |
 | [DOC-017](archive/DOC-017-four-pictures-for-the-engineer-the-push.md) | docs | documentation | Four pictures for the engineer: the push gate, locks in time, who may start what, what to do when something fails | normal | 1 | normal |  | doc-keeper-26 | code-reviewer |
+| [DOC-018](archive/DOC-018-the-two-sets-start-pages-the-links-betwe.md) | docs | documentation | The two sets' start pages, the links between the pages of one set, and their rows in the index of documents | normal | 1 | small |  | doc-keeper-169 | code-reviewer |
 | [DOC-019](archive/DOC-019-the-balance-brief-sends-a-simulation-thr.md) | docs | balance | The balance brief sends a simulation through the queue, as the teams' guide says | normal | 1 | small |  | doc-keeper-29 | code-reviewer |
 | [DOC-025](archive/DOC-025-who-builds-an-animation-proposal-before.md) | docs | art | Who builds an animation proposal before the owner picks, and where | normal | 1 | small | **yes** 2026-12-30 | doc-keeper-159 | code-reviewer |
 | [DOC-030](archive/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  | doc-keeper-84 | code-reviewer |
@@ -110,6 +117,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-217](archive/TLS-217-a-ticket-s-builder-or-reviewer-may-not-b.md) | tools | engineering | A ticket's builder or reviewer may not be the QA seat | normal | 1 | small | **yes** 2026-12-30 | coder-183 | code-reviewer |
 | [TLS-218](archive/TLS-218-the-guard-over-what-may-start-paid-work.md) | tools | engineering | The guard over what may start paid work also names what the players' starters load, and the queue's file | normal | 1 | small | **yes** 2026-12-30 | coder-211 | code-reviewer |
 | [TLS-222](archive/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 | code-reviewer |
+| [TLS-230](archive/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
 | [DOC-028](archive/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |
@@ -130,11 +138,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-031](archive/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  | doc-keeper-82 | code-reviewer |
 | [DOC-032](archive/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 | code-reviewer |
 | [DOC-034](archive/DOC-034-the-players-machine-brief-sends-no-messa.md) | docs | engineering | The players' machine brief sends no message, and the pool brief says what to do when a push is refused | low | 1 | small |  | doc-keeper-136 | code-reviewer |
+| [DOC-037](archive/DOC-037-two-sentences-of-the-commands-document-s.md) | docs | documentation | Two sentences of the commands document say more than the scripts do | low | 1 | small |  | doc-keeper-207 | code-reviewer |
 | [TLS-138](archive/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  | coder-94 | code-reviewer |
 | [TLS-146](archive/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 | code-reviewer |
 | [TLS-148](archive/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  | coder-82 | code-reviewer |
 | [TLS-149](archive/TLS-149-the-job-runner-says-what-happened-when-s.md) | tools | engineering | The job runner says what happened when starts collide or a record cannot be written | low | 1 | small |  | coder-114 | code-reviewer |
 | [TLS-155](archive/TLS-155-the-digest-lists-the-first-hand-answers.md) | tools | player-experience | The digest lists the first-hand answers | low | 1 | small |  | coder-75 | code-reviewer |
+| [TLS-158](archive/TLS-158-the-interviewer-asks-a-player-that-reads.md) | tools | player-experience | The interviewer asks a player that reads the game as text nothing about looks | low | 1 | small | **yes** 2026-12-30 | coder-219 | code-reviewer |
 | [TLS-162](archive/TLS-162-an-animation-sheet-keeps-the-picture-fro.md) | tools | art | An animation sheet keeps the picture from before the change | low | 1 | small |  | coder-126 | code-reviewer |
 | [TLS-165](archive/TLS-165-the-evidence-check-says-not-run-for-a-de.md) | tools | engineering | The evidence check says "not run" for a dev commit whose tree is missing, and reads only a real branch as dev | low | 1 | small |  | coder-79 | code-reviewer |
 | [TLS-167](archive/TLS-167-the-workflow-s-test-reads-a-line-as-gith.md) | tools | engineering | The workflow's test reads a line as GitHub would, whatever spaces it starts with | low | 1 | small |  | coder-57 | code-reviewer |

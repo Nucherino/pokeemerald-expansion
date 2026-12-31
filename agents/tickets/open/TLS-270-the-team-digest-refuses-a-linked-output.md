@@ -3,7 +3,7 @@ id: TLS-270
 team: tools
 owner_team: engineering
 title: The team digest refuses a linked output file and reads a damaged game file as damaged
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -13,7 +13,7 @@ seen: 1
 found_by: The orchestrator, the audit of Dec 31: the last follow-ups that reviewers passed on (the interviewer between two sessions, the team digest, a proposal round's guide, one sentence on the standing yes)
 evidence: the reviewers of TLS-262 on Dec 31 (that ticket's Log, the orchestrator's line after the second look, and the look at the merged commit 8a2b1206); `agents/orchestrator/team_digest.py`, `MAPS_WORDS`, the screen row "the quest log (START, QUESTS)" with the pattern `quest`, and the lines that write `teams.json`
 depends_on: -
-paths: agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py
+paths: agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py, agents/orchestrator/digest.py
 assignee: -
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests -p "test_team_digest.py"
@@ -55,3 +55,6 @@ phrase.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bi.md.
+- 2026-12-31, orchestrator: paths set to 'agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py, agents/orchestrator/digest.py' (it was 'agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py').
+- 2026-12-31, orchestrator: Passed on from QA of the last batch at 7f5a8d94 (Dec 31; the Logs of TLS-262 and DOC-040 hold QA's own lines), to be built with this ticket: (1) the interviewer accepts an opener in any case and stores it as written, the digest expects a capital 'About', so such an answer counts as without an opener and reaches no team (QA's stand-in round: 'about your team: how?' gave no topic and no team); (2) 'every count is a floor' is not true of the word counts: QA read 20 reports a team and found 18 of story's, 17 of maps' and 17 of text's to belong, so a count can be too high; (3) for sprites, ui and maps the output's sentence 'a play round cannot show this: what a player wrote about a picture it was shown is evidence' reads as the opposite of what is meant; (4) --out refuses only the stored folders of the repository it reads, so from a worktree another checkout's stored results could be written into; (5) the pairing test compares the openers, not which teams read each topic; (6) the head of agents/orchestrator/digest.py still says the themes are the five things the interviewer's brief covers, and the brief has eight topics (the paths gain that file).
+- 2026-12-31, orchestrator: proposed to approved. A follow-up that changes no rule (the owner, O29): approved by the orchestrator on Dec 31 with QA's six points added; to be built before the first play test's digests are read.

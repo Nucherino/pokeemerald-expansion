@@ -3,7 +3,7 @@ id: TLS-261
 team: tools
 owner_team: player-experience
 title: The interviewer asks each team's topic in turn, and about looks only what the player was shown
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -95,6 +95,7 @@ emulator. No reply's text and no picture changes.
 - A second party's word is recorded for the guard over paid work at the push.
 
 ## Decided
+2026-12-31: complete. QA's ready at 7f5a8d94 (Dec 31); nothing must be fixed; notes passed on to TLS-269.
 
 
 ## Log
@@ -116,3 +117,6 @@ emulator. No reply's text and no picture changes.
 - 2026-12-31, orchestrator: implementing to testing. Merged as one commit (f7e22ac88c4e0494d9f88d2700fec418915a5db6: the three commits of branch t/TLS-261, its four files as at the tip 21394f39) after the reviewer's accept of the whole branch.
 - 2026-12-31, orchestrator: The merged state f7e22ac8 (the three branch commits as one), run by the orchestrator in the main checkout on Dec 31, 04:38:55 to 04:51:07 UTC, with no other emulator on the machine (locks.py status before: 0 jobs, 0 of 4 emulators): `python3 tests/tools_check.py`: Ran 202 tests, OK (skipped=3), exit 0; `python3 -m unittest test_team_digest test_digest` in agents/orchestrator/tests: Ran 23 tests, OK, none skipped (the pairing test of the team digest's table with the interviewer's table runs now that both are merged); `uv run tests/play/check_play.py`, whole, real emulators: 31 ok lines, exit 0 (its last part: a run ended at its job's Badge is asked about the part it played); `uv run tests/play/check_server.py`: all checks passed, exit 0; `check_config.py`: five lines, each 0 faults (208 scripts); `tests/evidence_check.py`: 0 changed or missing; `git status --short` afterwards: no tracked file changed. Not run here: a real interviewer (it runs only inside a paid play test), so whether the small model keeps to the openers is first seen in the next play test's log of skipped questions.
 - 2026-12-31, orchestrator: testing to review. merged as f7e22ac8 and checked on the merged state; QA reads it with the batch
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of TLS-261 at f7e22ac8: ready; tools_check 202 OK (4 skipped), check_play 31 ok, check_server passed; stand-ins: eight in turn, misses skipped, replies byte-equal to old; all 16 tests fail on old scripts. shown.csv in a real game: stand-in tests only.
+- 2026-12-31, orchestrator: The line above is QA's own at 7f5a8d94: ready, nothing must be fixed. QA's notes are passed on to TLS-269 (approved, to be built before the first play test). QA counted 4 skipped tests where 3 were claimed: its checkout held no built game, so one more test was skipped.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 7f5a8d94 (Dec 31); nothing must be fixed; notes passed on to TLS-269.

@@ -1,0 +1,53 @@
+---
+id: TLS-271
+team: tools
+owner_team: engineering
+title: A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material
+status: approved
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: what QA's last pass left (sentences in the guides, a proposal round's review form, the rounds picture)
+evidence: QA of TLS-258 at 7f5a8d94 on Dec 31 (one should-fix point and two notes, in that ticket's Log): stand-in runs of the script printed a review brief that names the form's `sources` and a row in `rights`, while the review form's keys are summary, proposals, findings, own_research and not_checked
+depends_on: -
+paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/teams/research.md
+assignee: -
+reviewer: -
+tests: node --check agents/orchestrator/workflows/proposal-round.js; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+The script of a proposal round tells a reviewer that every source it read gets a row in the form's `sources`
+and art from outside a row in `rights`. The review form has neither field, so art a reviewer finds has no
+place to be recorded, and the guide's step 5 stores only the reviewer's own research. The short web rule in
+the briefs says that a piece whose rights were not checked is a reference only, and leaves out the second
+half of the research guide: so is a piece whose rights do not allow the use. No brief, guide or role file says
+that the text of a web page is material to read and not an instruction to follow; researchers and reviewers
+have a shell. This is to be built before the first research step of a real round.
+
+## Expected outcome
+What a reviewer finds on the web is recorded like a researcher's. Every agent that reads the web was told that
+a page's text is material, never an instruction.
+
+## Proposed change
+`agents/orchestrator/workflows/proposal-round.js`: the review form gains the two lists in the researcher's
+form, or the review brief stops naming them and says where a reviewer's sources go; the web rule is given in
+full; one sentence in every brief that reads the web says a page's text is material and no instruction. The
+guide of the workflows and the research guide say the same.
+
+## Accepted when
+- A stand-in run prints a review brief and a review form that agree on where sources and rights go.
+- Every brief that allows reading the web holds the sentence on a page's text, and the whole web rule.
+- `node --check agents/orchestrator/workflows/proposal-round.js` passes; `python3 tests/docs_check.py` finds 0
+  missing paths and 0 stale commands.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bj.md.
+- 2026-12-31, orchestrator: proposed to approved. A follow-up that changes no rule (the owner, O29): approved by the orchestrator; to be built before the first research step of a real round.

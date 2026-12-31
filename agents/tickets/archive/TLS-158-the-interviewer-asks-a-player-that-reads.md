@@ -3,7 +3,7 @@ id: TLS-158
 team: tools
 owner_team: player-experience
 title: The interviewer asks a player that reads the game as text nothing about looks
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -37,6 +37,7 @@ sheets and an inspector. The owner sees the changed list of questions first.
 - The owner's yes for the changed questions is recorded in the ticket.
 
 ## Decided
+2026-12-31: complete. QA's ready at 7f5a8d94 (Dec 31): built through TLS-261; the gap between two sessions is TLS-269 (approved, before the first play test).
 
 
 ## Log
@@ -52,3 +53,6 @@ sheets and an inspector. The owner sees the changed list of questions first.
 - 2026-12-31, orchestrator: implementing to testing. built by TLS-261's commits, merged as f7e22ac8; the reviewer's accept for this ticket names that commit
 - 2026-12-31, orchestrator: The merged state f7e22ac8, the orchestrator's run in the main checkout on Dec 31, 04:38:55 to 04:51:07 UTC (the same run as recorded on TLS-261): `python3 tests/tools_check.py`: Ran 202 tests, OK (skipped=3), the sixteen tests of the class Interviewer among them; `uv run tests/play/check_play.py` whole with real emulators: 31 ok lines, exit 0; `uv run tests/play/check_server.py`: all checks passed.
 - 2026-12-31, orchestrator: testing to review. reviewed at the merged commit and checked there; QA reads it with the batch
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of TLS-158 at f7e22ac8: ready; looks needs a picture in shown.csv from the running session's time on; the brief invites no animation or sound. Between two sessions the ended one's pictures are still listed (reproduced; TLS-269, build before the first play test).
+- 2026-12-31, orchestrator: The line above is QA's own at 7f5a8d94: ready. The gap between two sessions that QA reproduced is TLS-269 (approved, to be built before the first play test); the new list of questions is shown to the owner before it is used, as the owner ruled on Dec 30.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 7f5a8d94 (Dec 31): built through TLS-261; the gap between two sessions is TLS-269 (approved, before the first play test).

@@ -63,3 +63,5 @@ day; what the owner approved for the next session is marked as such.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: implementing to testing. drawn by the orchestrator, read by a code-reviewer three times and by an inspector once; accepted at 5423b79c
 - 2026-12-31, orchestrator: testing to review. accepted by its reviewer at this commit; QA reads it with the batch
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of DOC-041 at 5423b79c: ready; statements checked against the tip at 7f5a8d94; the stored picture equals a fresh render, nothing cut off; notes only (legend omits some largest-model seats, screen redesigns are missing from the owner's box, 'No tokens' does not hold for a cloud job).
+- 2026-12-31, orchestrator: The line above is QA's own at 7f5a8d94: ready. Its three notes on the picture and a reviewer's note (the ui team is called 'screens') are DOC-047, proposed, for the picture's next change; the owner is shown the new picture then.

@@ -3,7 +3,7 @@ id: DOC-040
 team: docs
 owner_team: documentation
 title: The cycle of idea rounds and play rounds, and what a play round gives each team
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -53,6 +53,7 @@ that quote the settings check get its new count of scripts. `tests/README.md` if
   settings check prints.
 
 ## Decided
+2026-12-31: complete. QA's ready at 7f5a8d94 (Dec 31); the one point left goes to TLS-270.
 
 
 ## Log
@@ -78,3 +79,6 @@ that quote the settings check get its new count of scripts. `tests/README.md` if
 - 2026-12-31, orchestrator: The merged state 7172d196, the orchestrator's run in the main checkout on Dec 31, 05:00 UTC: `python3 tests/docs_check.py`: 91 documents checked, 0 missing paths, 0 stale commands; `reference.py --check`: 6 reference pages checked, 0 differ; `check_config.py`: five lines, each 0 faults (208 scripts, as the two quoted blocks now say); `tests/evidence_check.py`: 0 changed or missing; `agents/results/audit-dec30/tools/sets_check.py`: both sets 0 not reached, 0 links to missing files, 0 links into the other set; `bash -n agents/players/fleet.sh` and a compile of agents/orchestrator/digest.py: clean; `git diff ded40d27 7172d196` of those two scripts: one comment each (two lines for one in digest.py, one line in fleet.sh), no code; `python3 -m unittest test_digest test_team_digest`: Ran 23 tests, OK. The merge took every file as at the reviewed tip 7804da21 (the merge helper's line: 18 files; 18 as at the tip).
 - 2026-12-31, orchestrator: testing to review. merged and checked on the merged state; QA reads it with the batch
 - 2026-12-31, orchestrator: `python3 tests/tools_check.py` on the merged state (the main checkout at 5e0658a5, which holds 7172d196; Dec 31, ended 05:02:30 UTC): OK (skipped=3), exit 0.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of DOC-040 at 7172d196: ready; cycle, team table, briefs and topics match the ledger rows and scripts; two scripts change one comment each. Should-fix left: digest.py line 9 still says the brief covers five things.
+- 2026-12-31, orchestrator: The line above is QA's own at 7f5a8d94: ready. The one point left (the head of digest.py still says five things where the brief has eight topics) is passed on to TLS-270, whose paths gained that file.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 7f5a8d94 (Dec 31); the one point left goes to TLS-270.

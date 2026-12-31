@@ -3,7 +3,7 @@ id: DOC-024
 team: docs
 owner_team: balance
 title: Who may start a simulation by hand: the commands document says one thing and the queue another
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -50,6 +50,7 @@ Three options; the owner picks one.
 - No file of the simulator's code changes.
 
 ## Decided
+2026-12-31: complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); nothing must be fixed; one sentence of a picture goes to DOC-046.
 
 
 ## Log
@@ -69,3 +70,7 @@ Three options; the owner picks one.
 - 2026-12-31, orchestrator: implementing to testing. merged onto the audit branch as one commit (b33b8b43); the three files are as at the reviewed tip 194d6584
 - 2026-12-31, orchestrator: Checks on the merged state b33b8b43 (Dec 31, 03:47 UTC, this machine): python3 tests/docs_check.py: 85 documents checked, 0 missing paths, 0 stale commands; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; python3 agents/orchestrator/check_config.py: five lines, each 0 faults; python3 tests/evidence_check.py: 0 changed or missing; the two sets' link check: 12 and 33 pages, 0 not reached, 0 links to missing files, 0 into the other set; python3 agents/tickets/ticket.py check: 461 tickets, 0 faults. Nothing that plays the game or starts a job was run: the ticket changes three documents.
 - 2026-12-31, orchestrator: testing to review.
+- 2026-12-31, code-reviewer: verdict accept for commit 7f5a8d94b389220280b983f45a2e4719b253691e: Look at the later changes under DOC-024's paths at 7f5a8d94: accept; DOC-040 records the standing yes (O95) without weakening the rule, the standing list agrees, the orchestrator guide's row stands, docs_check passes.
+- 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of DOC-024 at b33b8b43: ready; no sentence read is wider than O44 and O95 or claims a hold no script has; made-up yes dates behave as written. It stands at 7f5a8d94 with DOC-040 rewriting the standing-yes text.
+- 2026-12-31, orchestrator: The lines above are a reviewer's look and QA's own verdict at 7f5a8d94: ready. QA's note is a fact the handoff and the owner's page carry: no script keeps a standing yes to the orchestrator's own machine or ends the standing yes by itself; the documents say that these are rules the orchestrator keeps. The sentence 'its own dated yes' in the picture of who may start what is reworded with DOC-046.
+- 2026-12-31, orchestrator: review to complete. QA's ready and a reviewer's look at 7f5a8d94 (Dec 31); nothing must be fixed; one sentence of a picture goes to DOC-046.

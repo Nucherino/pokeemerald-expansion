@@ -42,3 +42,4 @@ and every proposals file's citations against the source list. It only reads and 
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bh.md.
+- 2026-12-31, orchestrator: Passed on from QA of TLS-257 at 7f5a8d94 (Dec 31): the research guide says 'checked' means read at the source on the day named, but the rights list has no column for a day and the workflow's form allows only yes or no, so the day a licence was read is not recorded. To be decided with this ticket.
