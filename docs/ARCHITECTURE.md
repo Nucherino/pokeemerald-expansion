@@ -55,12 +55,13 @@ Each layer is dearer than the one above, so a question goes to the cheapest laye
 flowchart TD
     T[A team finds something<br/>scripts first, agents for judgement] --> K[Ticket in agents/tickets]
     K --> O{"Orchestrator checks it:<br/>real? new? whose decision?"}
-    O -- "balance, story, wild lists,<br/>new art, redesigns" --> W[Owner says yes or no]
+    O -- "balance, story, wild lists,<br/>new maps, new art, redesigns" --> W[Owner says yes or no]
     O -- "bugs, visual and text faults,<br/>tools, documents" --> A[Approved]
     W -- yes --> A
     W -- no --> X[Dropped, with the reason]
     A --> C[A coder builds it on a branch<br/>and runs the checks for what it touched]
-    C --> R[Orchestrator reviews,<br/>runs the full checks for the batch]
+    C --> V["A reviewer that did not build it reads it;<br/>for the game, a check or a tool, QA runs the checks again"]
+    V --> R[Orchestrator reviews,<br/>runs the full checks for the batch]
     R --> M[Merged to dev, then master in batches<br/>documents updated, ticket done, cost recorded]
 ```
 
