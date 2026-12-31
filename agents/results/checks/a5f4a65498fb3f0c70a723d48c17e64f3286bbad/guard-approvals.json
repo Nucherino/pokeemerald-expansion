@@ -1,0 +1,21 @@
+{
+ "guard": "approvals",
+ "commit": "a5f4a65498fb3f0c70a723d48c17e64f3286bbad",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l5-1, seat qa-release, the whole range): 531e5929..d0984785: adds holds; loosened: checks never expire (TLS-216); round entries may cover paid jobs (none exist), checks skip their slots; END_BADGE jobs start (TLS-157); a left .part is removed (TLS-224); a withheld question can cost a call (TLS-261); fleet check takes GAME_KTOKENS; a failed lock record can read done; queue: one job done, none open; no check removed. QA of batch L (qa-l1), seat qa-release: 38e95653..56ca01e6: run_job.py refuses one more job (its record cannot be kept), names a tree or file id as one, adds `results` to a done record and says when the command did not run. Owner-yes and spending checks are unchanged; nothing it refused now runs. Nothing is loosened. QA of batch L (qa-l3), seat qa-release: 38e95653..56ca01e6: a players job must now name STOP_AT and GAME_KTOKENS, a start by hand the model and starters; the launcher adds a per-game bound and one launcher and session a game. Tighter; new acceptances only carry the new setting or option. Nothing loosened (run_job.py not mine). QA of batch M (m1), seat qa-release: 56ca01e6..3674d175: a paid yes now needs a last day and names the job, paid kinds get no retry, pool players jobs are held; nothing held before is free. Looser only: run_job.py (TLS-224) removes its own left .part file before the clean-tree check. playthrough.py adds a refusal. QA of batch M (m2), seat qa-release: 56ca01e6..3674d175: run_job.py now removes this try's own untracked plain .part probe before comparing the checkout (loosened: a job refused for that leftover now runs) and refuses a tracked one; playthrough.py adds a refusal and ROM records. Neither changes what approval a job needs. QA of batch N (n1), seat qa-release: 3674d175..f59783a3: paid work needs its round's entry (none recorded; one may take up to 18 slots). Loosened: checks have no end day and do not count a round's slots. sim-share out; END_BADGE is a new bounded setting. batch.sh, fleet.sh not judged. QA of batch N (n3), seat qa-release: 3674d175..f59783a3: (TLS-157's lines) a job naming END_BADGE 1-8, refused before, now starts and gets --until: its games only end sooner. Other values are refused, fleet.sh takes none from the environment, without it the line is as before; nothing else of what may start is loosened. QA of batch O (o2), seat qa-release: f59783a3..7f5a8d94: interview.py now picks each question's topic and withholds one without its opener; ask(), model, effort, tools, cost row, main() are unchanged, fleet.sh only a comment. Who may start it is not loosened; a withheld question can bring another call next round in the same job. QA of batch O (o3), seat qa-release: f59783a3..7f5a8d94: in fleet.sh one header comment line changed (INTERVIEW=1: one question at a time, eight topics in turn); no code and no file mode changed, so what may start paid work is as before. Nothing is loosened. The orchestrator: by script (git diff), no file of this guard differs between d0984785, which the reader read, and the checked commit a5f4a654; the commits between change documents, records, tickets and one part of the check of the players' tools (TLS-246).",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/orchestrator/job_auth.py",
+  "agents/orchestrator/queue.json",
+  "agents/orchestrator/run_job.py",
+  "agents/orchestrator/scheduler.py",
+  "agents/players/backup.py",
+  "agents/players/batch.sh",
+  "agents/players/fleet.sh",
+  "agents/players/interview.py",
+  "agents/players/keep.sh",
+  "agents/players/playthrough.py"
+ ],
+ "recorded": "2026-12-31T11:24:02Z"
+}

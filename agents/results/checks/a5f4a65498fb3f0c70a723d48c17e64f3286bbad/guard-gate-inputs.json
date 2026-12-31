@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "a5f4a65498fb3f0c70a723d48c17e64f3286bbad",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l5-1, seat qa-release, the whole range): 531e5929..d0984785: resources.yaml: sim-share leaves spending.covers and its retries go 1 to 0; pool adds players_run_measured false; the end moment becomes `no end day` for the seven script-only kinds (loosened, TLS-216, the owner's O82/O83); no lock, time limit, command or machine count changes; no check, guard, rule or test is removed. QA of batch M (m1), seat qa-release: 56ca01e6..3674d175: resources.yaml adds pool.players_run_measured: false (a new hold on pool players jobs), sets sim-share retries from 1 to 0 and says so in comments. No lock, time limit, command or spending line changes. Nothing is loosened. QA of batch N (n1), seat qa-release: 3674d175..f59783a3: resources.yaml: sim-share leaves `covers` (stricter); the end moment becomes `no end day` for seven script-only kinds (loosened: checks may start after Dec 31 19:00 UTC, the owner's O83). No job kind, lock or limit changes. The orchestrator: by script (git diff), no file of this guard differs between d0984785, which the reader read, and the checked commit a5f4a654; the commits between change documents, records, tickets and one part of the check of the players' tools (TLS-246).",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2026-12-31T11:24:01Z"
+}
