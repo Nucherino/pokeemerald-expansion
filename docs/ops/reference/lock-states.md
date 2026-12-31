@@ -50,6 +50,7 @@ counted (`test_an_emulator_started_outside_the_locks_is_counted`).
 | the command's own | - | the command and its detached programs ended; if the locks then cannot be freed, one line says so | - | `test_the_commands_exit_code_and_the_lock_while_it_runs`, `test_a_full_disk_when_the_locks_are_freed_does_not_hide_that_the_command_ran` |
 | 74 | `lock-timeout` | no locks within the wait; the command did not start | a line in `failures.jsonl` | `test_a_job_that_cannot_have_its_locks_ends_with_the_named_state` |
 | 74 | `lock-timeout` | the same job id already holds locks | nothing | `test_a_job_runs_once_and_an_unknown_kind_is_an_error` |
+| 74 | `lock-timeout` | asked for from inside a job (`MONOTYPE_JOB`) that alone is in its way: refused at once, the command did not start | a line in `failures.jsonl`, 0 s | `test_a_job_that_would_wait_for_the_job_it_runs_in_is_refused_at_once`, `test_a_run_inside_a_run_of_the_same_group_is_refused_and_not_waited_out` |
 | 76 | `timed-out` | longer than the kind's minutes; stopped | a line in `failures.jsonl` | `test_a_command_that_runs_too_long_is_stopped_with_what_it_started` |
 | 128 + N | - | `run` got SIGTERM, SIGHUP or Ctrl-C; command stopped, locks freed (held while a program of the command's session is still alive, or, for a kind with detached programs, one of those or what outlived the first program of a session with the job's mark) | - | `test_a_run_that_is_asked_to_stop_stops_its_command_and_frees_its_locks` |
 | 127 | - | the command could not be started | - | `locks.py`, `run` |

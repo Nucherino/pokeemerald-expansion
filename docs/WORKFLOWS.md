@@ -762,10 +762,13 @@ plans. The file starts nothing.
 
 - Two jobs of one group of run folders never run at once in one checkout (the story check, the harness check and
   the double-KO check share `story-TYPE`; the simulator has `sim-N`). Emulators are counted for the whole machine,
-  worktrees included: each job with the number its kind says, not with what its command really starts.
+  worktrees included: each job with the number its kind says, not with what its command really starts. An emulator
+  outside a job's sessions that carries the job's mark is taken as one of that number while there is room in it; the
+  rest are counted too. `build` and `unit-tests` share the group `unit-tests`, so one waits for the other.
 - A job that cannot have its locks waits ten minutes (`locks.wait_minutes`, or `--wait`), then fails with the
-  state `lock-timeout` and exit code 74; one line in `failures.jsonl` beside the locks says what held them. It is
-  not tried again by itself. A `run` that cannot read or write the locks before its command is started (a damaged
+  state `lock-timeout` and exit code 74; one line in `failures.jsonl` beside the locks says what held them. The wait is
+  measured on a clock that only runs forward. A job asked for from inside a job that alone is in its way fails so at
+  once. It is not tried again by itself. A `run` that cannot read or write the locks before its command is started (a damaged
   holders file, a full disk, a folder it may not write) says so in one line that begins `no locks:`, starts
   nothing and ends with 2.
 - A job that lasts longer than its kind's minutes is stopped: state `timed-out`, code 76. Stopped are the job's

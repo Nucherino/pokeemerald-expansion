@@ -66,6 +66,7 @@ groups:
   play-checks: "check_play.py and check_server.py: the run folders check-play, check-a, check-b"
   players: "games played by players: the run folders TYPE-TEMPER-STARTER-TAG"
   pictures: "the screen, animation and boss-team sheets: the run folders screens, anim-SIDE, boss-teams"
+  unit-tests: "make check: the test build in app/, which no other build may run beside"
 # What a job of each kind takes. minutes: after this long it has failed (state timed-out). retries: how often it goes
 # back in the queue after a failure; a failure after the last one stops the job and opens a ticket. A kind whose every
 # job needs the owner's own yes (a simulator's, one that starts players, one with model sessions; job_auth.py) has 0,
@@ -91,7 +92,7 @@ job_kinds:
     priority: blocking-test
     emulators: 4                  # make check -j4 runs four headless test emulators: the machine is full while it runs
     cores: 4
-    groups: []
+    groups: [unit-tests]
     minutes: 30
     retries: 1
     needs_model: false
@@ -219,7 +220,7 @@ job_kinds:
     priority: blocking-test
     emulators: 0
     cores: 4
-    groups: [story, sim, smoke, play-checks, players, pictures]   # no job that plays this checkout's ROM beside a build
+    groups: [story, sim, smoke, play-checks, players, pictures, unit-tests]   # no job that plays or builds in this checkout beside a build
     minutes: 30
     retries: 1
     needs_model: false

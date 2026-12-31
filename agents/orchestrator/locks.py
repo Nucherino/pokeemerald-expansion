@@ -13,6 +13,9 @@ file, in a folder outside every checkout: ~/.cache/monotype-locks, or the folder
 
 A job that cannot have its locks waits, and not without end: after locks.wait_minutes (or --wait) it fails with
 the state `lock-timeout`, exit code 74, and one line in failures.jsonl beside the locks that says what held them.
+The wait is measured on a clock that only runs forward, so a clock of the machine that is set back does not stretch
+it. A job asked for from inside a job that holds locks (its environment names that job) fails in the same way at
+once, and is told why, when what that job holds is by itself in the way: it ends only after what it started.
 A `run` that cannot read or write the locks before its command is started (a damaged holders file, a full disk, a
 folder it may not write) says so in one line that begins "no locks:", starts nothing and ends with 2. A line of
 failures.jsonl that cannot be written is said, and changes nothing else.
@@ -65,10 +68,12 @@ alive. Programs of the command's session that it could not stop then are written
 locks until they end; where that cannot be written either, it says so.
 
 Emulators that no lock accounts for (a script started by hand, a player) are counted too, from /proc, so a job
-waits for them as well; the tools themselves are not changed and take no lock when run by hand. That is the limit of
-this file: it keeps jobs started through `run` apart from each other and from what it can see running; it does not
-stop a person or an agent from starting a tool beside them. `busy` errs on the side of no build: any script of
-agents/sim, tests/play or agents/players that runs in the checkout counts, also one that plays no ROM. A holders file that cannot be read stops every `run`
+waits for them as well (one outside a job's sessions that carries a job's mark, as a player's does, is taken as
+one of that job's, as far as its number has room beside those in its sessions; the rest are counted too); the tools
+themselves are not changed and take no lock when run by hand. That is the limit of this file: it keeps jobs started
+through `run` apart from each other and from what it can see running; it does not stop a person or an agent from starting a tool beside them. `busy` errs on the side of no
+build: any script of agents/sim, tests/play or agents/players that runs in the checkout counts, also one that plays
+no ROM. A holders file that cannot be read stops every `run`
 until it is put right; one that was deleted reads as "nothing is held".
 """
 import argparse
@@ -293,6 +298,9 @@ class Locks:
 
     def __init__(self, root: Path = REPO, clock=time.time, sleep=time.sleep) -> None:
         self.root, self.clock, self.sleep = root, clock, sleep
+        # what a wait is measured on: it only runs forward. A stand-in `clock` stands for it too. `clock` itself is the
+        # wall clock, for what is written down and read again by other processes.
+        self.timer = time.monotonic if clock is time.time else clock
         self.settings = resources(root)
         self.where = folder()
         self.told: set[str] = set()  # the jobs of which this one has said that they could not be stopped
@@ -368,8 +376,8 @@ class Locks:
             shared = sorted(set(h["groups"]) & set(kind["groups"]))
             if h["checkout"] == checkout and shared:
                 out.append(f"the job {h['job']} ({h['kind']}, process {h['pid']}, since {h['since']}) holds the run folders of {', '.join(shared)} in this checkout")
-        sessions = {h.get("session") for h in holders} | {session_of(h["pid"]) for h in holders if started(h["pid"]) == h["started"]}
-        loose = [pid for pid, session, _ in emulators() if session not in sessions]
+        loose = [pid for pid, _ in unaccounted([(h, {h.get("session")} | ({session_of(h["pid"])} if started(h["pid"]) == h["started"] else set()))
+                                                for h in holders])]
         used = sum(h["emulators"] for h in holders) + len(loose)
         cap = self.settings["machine"]["emulators"]
         if kind["emulators"] and used + kind["emulators"] > cap:
@@ -386,7 +394,7 @@ class Locks:
             raise KeyError(f"'{kind_name}' is not a kind of job in agents/config/resources.yaml: {', '.join(kinds)}")
         kind, checkout = kinds[kind_name], str((checkout or self.root).resolve())
         limit = self.settings["locks"]["wait_minutes"] * 60 if wait_seconds is None else wait_seconds
-        began, pid = self.clock(), pid or os.getpid()
+        began, pid = self.timer(), pid or os.getpid()
         while True:
             with self.guarded():
                 holders, gone = self.living(self.read(), say)
@@ -404,11 +412,28 @@ class Locks:
                     return holder
                 if gone:
                     self.write(holders)
-            waited = self.clock() - began
+            waited, parent = self.timer() - began, self.own_job(holders)
+            if parent and self.never_beside(parent, kind, checkout):
+                self.note(say, job, kind_name, "lock-timeout", waited, blocked)
+                raise LockTimeout(f"the job {job} is run from inside the job {parent['job']}, which holds what it needs and ends only after it: "
+                                  "waiting cannot help, so it is refused at once: " + "; ".join(blocked), blocked)
             if waited >= limit:
                 self.note(say, job, kind_name, "lock-timeout", waited, blocked)
                 raise LockTimeout(f"the job {job} waited {round(waited)} s for its locks (the limit is {round(limit)} s) and gives up: " + "; ".join(blocked), blocked)
             self.sleep(min(self.settings["locks"]["poll_seconds"], max(limit - waited, 0.01)))
+
+    def own_job(self, holders: list[dict]) -> dict | None:
+        """The holder that this process was started for: the job its environment names, in this lock folder."""
+        job, named = os.environ.get(MARK), os.environ.get(FOLDER_MARK)
+        if named and os.path.realpath(named) != os.path.realpath(self.where):
+            return None
+        return next((h for h in holders if h["job"] == job), None)
+
+    def never_beside(self, holder: dict, kind: dict, checkout: str) -> bool:
+        """Whether this holder alone is in the way of a job of this kind, whatever else is freed."""
+        same_folders = holder["checkout"] == checkout and set(holder["groups"]) & set(kind["groups"])
+        too_many = kind["emulators"] and holder["emulators"] + kind["emulators"] > self.settings["machine"]["emulators"]
+        return bool(same_folders or too_many)
 
     def bind(self, job: str, session: int, until: float | None = None) -> None:
         """Records the session of the command a holder started and the time by which it must have ended, so the lock
@@ -451,13 +476,32 @@ class Locks:
         for h in holders:
             what = ", ".join(filter(None, [f"the run folders of {', '.join(h['groups'])}" if h["groups"] else "", f"{h['emulators']} emulators" if h["emulators"] else ""]))
             out.append(f"{h['job']} ({h['kind']}): {what or 'nothing'}, in {h['checkout']}, since {h['since']}, process {h['pid']}: {alive(h) or 'gone (the next job takes over)'}")
-        sessions = {h.get("session") for h in holders if alive(h)}
-        for pid, session, words in emulators():
-            if session not in sessions:
-                out.append(f"an emulator outside the locks: process {pid}, {' '.join(words)[:160]}")
+        living = [h for h in holders if alive(h)]
+        loose = unaccounted([(h, {h.get("session")}) for h in living])
+        out += [f"an emulator outside the locks: process {pid}, {' '.join(words)[:160]}" for pid, words in loose]
         cap = self.settings["machine"]["emulators"]
-        used = sum(h["emulators"] for h in holders if alive(h)) + sum(session not in sessions for _, session, _ in emulators())
+        used = sum(h["emulators"] for h in living) + len(loose)
         return out + [f"{len(holders)} jobs hold locks; {used} of {cap} emulators in use; the locks are in {self.where}"]
+
+
+def unaccounted(holders: list[tuple[dict, set]]) -> list[tuple[int, list[str]]]:
+    """(pid, command line) of every emulator that no holder's number accounts for. `holders`: each one that holds now,
+    with its sessions. An emulator in one of those sessions is accounted for. One outside them all that carries a
+    holder's mark is too, as long as that holder's number has room beside those that run in its sessions."""
+    found, sessions, room = emulators(), set(), {}
+    for h, own in holders:
+        sessions |= own
+        room[h["job"]] = h["emulators"] - sum(session in own for _, session, _ in found)
+    out = []
+    for pid, session, words in found:
+        if session in sessions:
+            continue
+        job = job_of(pid)
+        if room.get(job, 0) > 0 and of_this_folder(pid):
+            room[job] -= 1
+        else:
+            out.append((pid, words))
+    return out
 
 
 def session_of(pid: int) -> int | None:

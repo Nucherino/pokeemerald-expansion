@@ -20,6 +20,7 @@ work: [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks".
 | You see | From | Exit code |
 |---|---|---|
 | `lock-timeout: the job ID waited N s for its locks ... and gives up: ...` | `locks.py run` | 74 |
+| `lock-timeout: the job ID is run from inside the job P, ...`: refused at once, without a wait. Start the job after P has ended, not from inside it | `locks.py run` | 74 |
 | `timed-out: the job ID ran longer than the N minutes a KIND may take; it is stopped` | `locks.py run` | 76 |
 | `NAME: failed in N s: lock-timeout: ...` (or `timed-out: ...`) | the push gate | 1; 74 or 76 in the record |
 | `... *** no build now: ...` | `make`, which asks `locks.py busy` | 2 |

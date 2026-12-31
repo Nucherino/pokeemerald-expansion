@@ -582,7 +582,7 @@ def push_gate_checks(root: Path) -> str:
 # The queue and the locks
 
 # What the page says of Locks.in_the_way(): "One checkout holds a group for one job at a time."
-IN_THE_WAY_SHA256 = "bfe4a59ba8864ef2e43ff830b47daa1d8e7a54883e9404e948e564e859d6fa33"
+IN_THE_WAY_SHA256 = "4160f4d88d742fc67d3d75d17cfa016e3ea4ff16852384751e7ff2caf9c7bb18"
 
 
 def queue_and_locks(root: Path) -> str:

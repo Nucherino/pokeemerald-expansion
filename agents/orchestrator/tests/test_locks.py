@@ -318,6 +318,103 @@ class Taking(Machine):
 
 
 @unittest.skipUnless(Path("/proc/self/stat").exists(), "needs /proc")
+class Waiting(Machine):
+    """TLS-128: an emulator is counted once, a job waits where waiting helps and fails at once where it cannot."""
+
+    def within(self, job: str, folder: str = "locks"):
+        """The environment of a program that the job's `run` started: its mark and its lock folder."""
+        return mock.patch.dict(os.environ, {"MONOTYPE_JOB": job, "MONOTYPE_JOB_LOCKS": str(self.root / folder)})
+
+    def emulator(self, mark: str = "") -> int:
+        """A stand-in emulator in a session of its own, as a player's is."""
+        return self.process(str(self.one / "agents/runs/x/game.gba"), name="mgba-qt", session=True, mark=mark).pid
+
+    def test_an_emulator_that_carries_the_mark_of_a_holder_is_counted_once(self) -> None:
+        self.take("play-x", "targeted-play", self.one)  # counted with three emulators
+        own = [self.emulator("play-x") for _ in range(3)]
+        self.take("sheets", "picture-sheets", self.two)  # the fourth fits
+        said = self.locks().status()
+        self.assertFalse([line for line in said if line.startswith("an emulator outside the locks")], said)
+        self.assertIn("2 jobs hold locks; 4 of 4 emulators in use", said[-1])
+        self.locks().release("sheets")
+        others = [self.emulator("a-job-that-has-ended"), self.emulator()]
+        with self.assertRaisesRegex(locks.LockTimeout, rf"5 of this machine's 4 emulators are in use \(play-x 3; 2 started outside the locks: process "):
+            self.take("sheets", "picture-sheets", self.two)
+        self.assertEqual({int(line.split()[6].rstrip(",")) for line in self.locks().status() if line.startswith("an emulator outside")}, set(others))
+        self.locks().release("play-x")  # the job is over: what still carries its mark is outside again
+        with self.assertRaisesRegex(locks.LockTimeout, r"5 of this machine's 4 emulators are in use \(no job; 5 started outside the locks"):
+            self.take("sheets", "picture-sheets", self.two)
+        self.assertEqual(len(own), 3)
+
+    def test_a_job_accounts_for_no_more_emulators_than_its_number(self) -> None:
+        inside = self.emulator()  # it stands for one in the session of the job's command
+        self.take("play-x", "targeted-play", self.one, session=inside)  # counted with three emulators
+        for _ in range(2):
+            self.emulator("play-x")
+        self.take("sheets", "picture-sheets", self.two)  # one in its session and two with its mark: its three
+        self.locks().release("sheets")
+        self.emulator("play-x")  # one more than the job says, as after -j 4 or an earlier try of the same id
+        with self.assertRaisesRegex(locks.LockTimeout, r"4 of this machine's 4 emulators are in use \(play-x 3; 1 started outside the locks: process "):
+            self.take("sheets", "picture-sheets", self.two)
+        said = self.locks().status()
+        self.assertEqual(len([line for line in said if line.startswith("an emulator outside the locks")]), 1, said)
+        self.assertIn("1 jobs hold locks; 4 of 4 emulators in use", said[-1])
+
+    def test_an_emulator_of_a_job_that_is_counted_with_none_stays_counted(self) -> None:
+        self.take("thinking", "research", self.one)
+        self.emulator("thinking")
+        with self.assertRaisesRegex(locks.LockTimeout, r"1 started outside the locks"):
+            self.take("tests", "unit-tests", self.one)
+
+    def test_a_build_and_the_unit_tests_wait_for_each_other(self) -> None:
+        self.take("tests", "unit-tests", self.one)
+        with self.assertRaisesRegex(locks.LockTimeout, "the job tests .* holds the run folders of unit-tests in this checkout"):
+            self.take("build", "build", self.one, wait=30)
+        self.assertEqual(self.clock.sleeps, 6)  # it waited, where the build's own guard would have failed it
+        self.take("build-there", "build", self.two)  # another checkout builds another ROM
+        self.locks().release("tests")
+        self.take("build", "build", self.one)
+        with self.assertRaisesRegex(locks.LockTimeout, "the job build .* holds the run folders of unit-tests in this checkout"):
+            self.take("tests", "unit-tests", self.one)
+
+    def test_a_clock_that_is_set_back_does_not_stretch_a_wait(self) -> None:
+        self.take("held", "sim-share", self.one)
+        forward = Clock()
+
+        def sleep(seconds: float) -> None:
+            forward.sleep(seconds)
+            self.clock.now -= 100  # the wall clock is set back again and again
+            self.assertLess(forward.sleeps, 100, "the wait is measured on the wall clock")
+
+        waiting = locks.Locks(self.one, clock=self.clock.time, sleep=sleep)
+        waiting.timer = forward.time
+        with self.assertRaisesRegex(locks.LockTimeout, r"waited 30 s for its locks \(the limit is 30 s\)"):
+            waiting.acquire("late", "sim-share", self.one, 30, pid=self.process().pid, say=self.said.append)
+        self.assertEqual(forward.sleeps, 6)
+        self.assertIs(locks.Locks(self.one).timer, time.monotonic)  # what a `run` measures a wait on
+
+    def test_a_job_that_would_wait_for_the_job_it_runs_in_is_refused_at_once(self) -> None:
+        self.take("outer", "story-check", self.one)
+        with self.within("outer"):
+            for kind, checkout in (("story-check", self.one), ("play-checks", self.two)):  # its group; its emulators
+                with self.subTest(kind=kind), self.assertRaisesRegex(locks.LockTimeout, "the job inner is run from inside the job outer, which holds what it needs and ends only after it: waiting cannot help"):
+                    self.take("inner", kind, checkout, wait=600)
+                self.assertEqual(self.clock.sleeps, 0)
+            self.take("beside", "script-check", self.one, wait=600)  # it needs nothing of the outer job's
+        self.assertEqual([(f["job"], f["state"], f["seconds"]) for f in self.failures()], [("inner", "lock-timeout", 0)] * 2)
+
+    def test_a_job_inside_a_job_waits_where_waiting_helps(self) -> None:
+        self.take("outer", "play-checks", self.one)  # two emulators
+        self.take("other", "play-checks", self.two)  # the other two
+        with self.within("outer"), self.assertRaisesRegex(locks.LockTimeout, "waited 30 s"):
+            self.take("inner", "picture-sheets", self.two, wait=30)  # the other job's emulators may be freed
+        self.take("story", "research", self.two)
+        with self.within("outer", "another-folder"), self.assertRaisesRegex(locks.LockTimeout, "waited 30 s"):
+            self.take("inner", "play-checks", self.one, wait=30)  # the mark of another lock folder names no job here
+        self.assertEqual(self.clock.sleeps, 12)
+
+
+@unittest.skipUnless(Path("/proc/self/stat").exists(), "needs /proc")
 class Whose(Machine):
     """Which programs hold a job's lock, and which are stopped for it."""
 
@@ -595,6 +692,15 @@ class Run(Machine):
         self.assertRegex(done.stderr, r"^lock-timeout: the job late waited \d+ s for its locks \(the limit is 1 s\) and gives up: the job held ")
         self.assertFalse((self.one / "ran.txt").exists())
         self.assertEqual([f["state"] for f in self.failures()], ["lock-timeout"])
+
+    def test_a_run_inside_a_run_of_the_same_group_is_refused_and_not_waited_out(self) -> None:
+        inner = [sys.executable, "agents/orchestrator/locks.py", "run", "--job", "inner", "--kind", "play-checks", "--wait", "0.1",
+                 "--", sys.executable, "-c", "open('ran.txt', 'w')"]
+        done = self.run_job("--job", "outer", "--kind", "play-checks", "--", *inner)
+        self.assertEqual(done.returncode, locks.LOCK_TIMEOUT)
+        self.assertRegex(done.stderr, r"^lock-timeout: the job inner is run from inside the job outer, .*waiting cannot help")
+        self.assertFalse((self.one / "ran.txt").exists())
+        self.assertEqual(self.locks().read(), [])
 
     def test_a_command_that_runs_too_long_is_stopped_with_what_it_started(self) -> None:
         settings = self.one / "agents/config/resources.yaml"

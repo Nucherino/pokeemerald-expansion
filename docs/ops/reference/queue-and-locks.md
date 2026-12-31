@@ -10,7 +10,7 @@ As of 2026-12-30.
 
 | Kind | Priority | Emulators | Cores | Groups | Time limit, minutes | Retries | Needs a model | Left running | Commit | Reads | May run |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `unit-tests` | `blocking-test` | 4 | 4 | - | 30 | 1 | no | - | `any` | - | `make check` |
+| `unit-tests` | `blocking-test` | 4 | 4 | `unit-tests` | 30 | 1 | no | - | `any` | - | `make check` |
 | `story-check` | `blocking-test` | 4 | 4 | `story` | 150 | 1 | no | - | `any` | - | `uv run tests/play/story_check.py`; `uv run tests/play/check_harness.py`; `uv run tests/play/check_double_ko.py` |
 | `play-checks` | `blocking-test` | 2 | 2 | `play-checks` | 20 | 1 | no | - | `any` | - | `uv run tests/play/check_play.py`; `uv run tests/play/check_server.py` |
 | `smoke` | `ticket-test` | 4 | 4 | `smoke` | 10 | 1 | no | - | `any` | - | `uv run tests/play/smoke.py` |
@@ -20,7 +20,7 @@ As of 2026-12-30.
 | `fleet-share` | `full-fleet` | 3 | 4 | `players` | 300 | 0 | yes | `agents/players/batch.sh`, `agents/players/playthrough.py`, `agents/players/interview.py`, `agents/players/keep.sh` | `on dev` | - | `agents/players/fleet.sh play` |
 | `picture-sheets` | `picture-inspection` | 1 | 1 | `pictures` | 30 | 1 | no | - | `on dev` | - | `uv run tests/play/screens.py`; `uv run tests/play/anim_sheet.py` |
 | `research` | `research` | 0 | 1 | - | 60 | 0 | yes | - | `on dev` | - | - |
-| `build` | `blocking-test` | 0 | 4 | `story`, `sim`, `smoke`, `play-checks`, `players`, `pictures` | 30 | 1 | no | - | `any` | - | `make -j4` |
+| `build` | `blocking-test` | 0 | 4 | `story`, `sim`, `smoke`, `play-checks`, `players`, `pictures`, `unit-tests` | 30 | 1 | no | - | `any` | - | `make -j4` |
 | `script-check` | `blocking-test` | 0 | 1 | - | 20 | 1 | no | - | `any` | `everything` | `python3 tests/tools_check.py`; `python3 tests/docs_check.py`; `python3 tests/evidence_check.py`; `python3 agents/orchestrator/check_config.py`; `python3 agents/tickets/ticket.py check`; `python3 agents/sim/check_sets.py`; `python3 agents/sim/calibration/check.py`; `python3 app/dev_scripts/monotype_rich_palettes.py --check`; `python3 -m unittest discover -s agents/orchestrator/tests`; `python3 -m unittest discover -s agents/sim/calibration/tests`; `python3 -m unittest discover -s agents/sim/tests` |
 | `gate-part` | `blocking-test` | 0 | 4 | - | 150 | 0 | no | - | `any` | - | `python3 agents/orchestrator/pre_push.py --base` |
 | `idle-sim` | `idle-simulator` | 4 | 4 | `sim` | 120 | 0 | no | - | `on dev` | - | `uv run agents/sim/sim.py` |
@@ -41,6 +41,7 @@ One checkout holds a group for one job at a time.
 | `play-checks` | check_play.py and check_server.py: the run folders check-play, check-a, check-b |
 | `players` | games played by players: the run folders TYPE-TEMPER-STARTER-TAG |
 | `pictures` | the screen, animation and boss-team sheets: the run folders screens, anim-SIDE, boss-teams |
+| `unit-tests` | make check: the test build in app/, which no other build may run beside |
 
 ## Order of priorities
 
