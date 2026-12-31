@@ -171,16 +171,29 @@ class Stored(Folder):
         code, said = self.run_at(AT, LEVERS[0], more=said_yes(YES))
         self.assertEqual(code, 0, said[-2000:])
         self.assertEqual([job["owner_yes"] for job in self.jobs()], [YES] * len(self.jobs()))
-        # the real approval covers sim-share on a cloud machine until its last moment (the owner, Dec 30, 16:25 UTC: "it needs
-        # the simulator job type added to your spending approval, as a reviewed change, until Dec 31 19:00 UTC"): with a
-        # dated yes the queue holds none of these jobs up to then, and all of them after it. The script is handed the time.
-        for name, now, late in (("last", "2026-12-31T19:00:00Z", False), ("after", "2026-12-31T19:00:01Z", True)):
+        # the real approval holds no entry for a paid round (TLS-216): with a dated yes the queue still holds every one of
+        # these jobs on a cloud machine. With a made-up entry for their round none is held up to its last moment and all are
+        # held after it; an entry for another round covers none of them. The script is handed the time.
+        self.assertEqual({job["where"] for job in self.jobs()}, {"pool"})
+        last = "2026-12-31T19:00:00Z"
+        entry = {"round": "made-up", "kinds": ["sim-share"], "machines": 18, "until": last, "approved_on": "2026-12-30", "owner_words": "yes"}
+        uncovered = (f"the spending approval does not cover sim-share jobs: it covers {', '.join(REAL['spending']['covers']['kinds'])} "
+                     "(spending.covers.kinds); any other job needs an entry for its round, and no entry covers sim-share jobs of the round "
+                     "made-up (spending.rounds)")
+        for name, of_round, now, why in (
+                ("real", None, AT, uncovered), ("another", "another", AT, uncovered), ("last", "made-up", last, None),
+                ("after", "made-up", "2026-12-31T19:00:01Z",
+                 f"the spending approval covers the round made-up until {last}, and it is 2026-12-31T19:00:01Z (spending.rounds)")):
+            settings = contextlib.nullcontext()  # the real file, as the script reads it
+            if of_round:
+                made_up = {**REAL, "spending": {**REAL["spending"], "rounds": [{**entry, "round": of_round}]}}
+                settings = mock.patch.object(sim_jobs.conf, "load", return_value=made_up)
             out = self.root / f"{name}.json"
-            code, said = self.run_at(now, LEVERS[0], more=said_yes(YES), out=out)
-            self.assertEqual(code, 0, said[-2000:])
-            why = f"the spending approval covers jobs until 2026-12-31T19:00:00Z, and it is {now} (spending.covers.until)"
-            self.assertEqual([line for line in said.splitlines() if line.startswith("the queue would hold")],
-                             [f"the queue would hold {len(self.jobs(out)):,} of them now: {why}"] if late else [])
+            with self.subTest(name), settings:
+                code, said = self.run_at(now, LEVERS[0], more=said_yes(YES), out=out)
+                self.assertEqual(code, 0, said[-2000:])
+                self.assertEqual([line for line in said.splitlines() if line.startswith("the queue would hold")],
+                                 [f"the queue would hold {len(self.jobs(out)):,} of them now: {why}"] if why else [])
         for more in (("--yes-date", YES["date"]), ("--yes-words", YES["words"]), said_yes({"date": "2999-01-01", "words": "yes", "until": "2999-01-02"}),
                      said_yes({**YES, "words": "  "})):
             code, said = self.run_at(AT, LEVERS[0], more=more, out=self.root / "refused.json")
