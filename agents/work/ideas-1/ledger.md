@@ -144,3 +144,17 @@ The ones that decide the most, and who can settle them:
 - **Twelve tickets carry the owner's yes** (the owner's list of the same evening). The orchestrator recorded the yes before the tests of eleven were named; on the owner's "Yes" the yes was taken back, the tests named and the yes recorded again.
 - **Story 1, "The Fourteen", is chosen** (the owner, Dec 31, 2026, the fourth answer of the evening). With it: the six new Leaders are new people or characters of the games and shows who are not among the 18 mentors; more families for the types under 40 to 45, regional variants first, then re-typing of species nobody can catch today; routes are not overfilled, new routes where needed. The brief for the campaign paper and for the study of variety: [`story-1-brief.md`](story-1-brief.md). Not decided: what a watch Gym gives (a Badge or a seal mark), and any piece of new art. The owner has not yet answered on TXT-043's new words.
 
+## The owner's fifth answer of Dec 31 (about 23:40 UTC)
+
+In the owner's own words:
+
+> Yes BAL can change app/src/data/items.h. You can second types on catchable species. Also the nine retypes and four free additions. I also want to change the goal to be 40 families minimum per type, including gifts, guardians, and legendaries, with dragon and ice being pushed as close to 40 as we can get it. Add new art and new leaders instead of Greta, Spenser, and Anabel, have the gyms give new badges and the seal marks, or we can spread the seal marks between some of the 5-8 gyms as wel. Remove my rule of no adding badges.
+
+What follows from it:
+
+- **BAL-037** may change `app/src/data/items.h`; its paths hold the file now, and the yes stands recorded with these words.
+- **Variety.** The goal is 40 families at least for each type, counted with gifts, guardians and legendaries (the study's column "All"). By that count only Ice (39) and Dragon (38) stand under it today. Allowed: the four additions without a retype (Flamigo, Hisuian Sneasel and Aqua Tauros for Fighting, Hisuian Sliggoo for Steel), the nine retypes of species nobody catches (Panpour and Pansage as Fighting; Finneon as Ice; Basculin, Patrat and Yungoos as Dark; Cherubi, Alomomola and Gossifleur as Fairy), and second types on species another type catches. Dragon and Ice are brought as near to 40 as honest candidates allow. Each list still comes to the owner with its moves, its precedent and the boss fights it changes, as the orchestrator offered.
+- **The Leaders.** Greta, Spenser and Anabel are out. Three new people lead the Bug, Grass and Fairy Gyms, with new art. Each drawn piece is made for this game by the art team and shown to the owner as pictures before it goes in; no outside piece is used.
+- **Badges.** The six new Gyms give Badges, so the game has fourteen, and the seal marks stay as a second token. The seal marks need not all hang on the new Gyms: some may be given at today's Gyms 5 to 8. The rule in `docs/DESIGN.md` that a new Gym never raises the Badge count is removed by the owner; the page changes with the next landing.
+- **Not answered:** whether the four tickets not yet started (ANI-036, ANI-037, UI-033, BAL-035) wait for the next session or are built now over the phase's budget.
+
