@@ -149,6 +149,14 @@ python3 agents/orchestrator/sim_jobs.py FILE… --round ROUND --commit SHA --rat
 
 Options: `--round`, `--commit`, `--rate`, `--minutes`, `--where`, `--builds-on`, `--built`, `--yes-date`, `--yes-words`, `--yes-until`, `--out`, `--queue`.
 
+## `agents/orchestrator/team_digest.py`
+
+```text
+Sorts what a round's players left by team: python3 agents/orchestrator/team_digest.py ROUND [--team TEAM] [--out FOLDER]
+```
+
+Options: `--team`, `--out`.
+
 ## `agents/tickets/ticket.py`
 
 ```text
