@@ -515,10 +515,13 @@ def queue_and_locks(root: Path) -> str:
     approval = table(["Spending approval", "Value"], [
         ["Approved", cell(spending["approved"])],
         ["Since", cell(spending.get("approved_on"))],
-        ["Kinds of job it covers", codes(covers.get("kinds"), "nothing")],
+        ["Kinds of job covered whatever their round (`covers`)", codes(covers.get("kinds"), "nothing")],
         ["Pool slots at once", cell(covers.get("machines"))],
         ["Until", cell(covers.get("until"))],
         ["Marks, in weighted tokens", cell("; ".join(f"{mark:,}" for mark in spending.get("marks") or []))]])
+    rounds = table(["Paid round (`rounds`)", "Kinds of job", "Pool slots at once", "Until", "The owner's yes of"],
+                   [[code(one["round"]), codes(one["kinds"]), cell(one["machines"]), cell(one["until"]), cell(one["approved_on"])]
+                    for one in spending.get("rounds") or []]) if spending.get("rounds") else "No paid round is recorded (`spending.rounds`)."
     return page(
         "The queue and the locks", [RESOURCES],
         f"As of {cell(resources['as_of'])}.",
@@ -534,6 +537,7 @@ def queue_and_locks(root: Path) -> str:
         "## Waiting for a lock", settings("Setting of `locks`", resources["locks"]),
         "## The pool", settings("Setting of `pool`", resources["pool"]),
         "## Spending", approval,
+        "A job of any other kind is covered only by the entry that names its round and its kind.", rounds,
         live=("python3 agents/orchestrator/scheduler.py status", "python3 agents/orchestrator/locks.py status"))
 
 

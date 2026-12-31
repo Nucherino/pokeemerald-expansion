@@ -86,7 +86,11 @@ One checkout holds a group for one job at a time.
 | --- | --- |
 | Approved | yes |
 | Since | 2026-12-30 |
-| Kinds of job it covers | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check`, `gate-part`, `sim-share` |
+| Kinds of job covered whatever their round (`covers`) | `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`, `story-check`, `gate-part` |
 | Pool slots at once | 5 |
-| Until | 2026-12-31T19:00:00Z |
+| Until | no end day |
 | Marks, in weighted tokens | 150,000,000; 300,000,000; 450,000,000 |
+
+A job of any other kind is covered only by the entry that names its round and its kind.
+
+No paid round is recorded (`spending.rounds`).

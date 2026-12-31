@@ -103,14 +103,27 @@ def fresh_yes() -> dict:
     return {"date": today.isoformat(), "words": "yes, run it", "until": (today + datetime.timedelta(days=2)).isoformat()}
 
 
+AGAIN = "a new entry with a new id, its own result folder if it writes results, `repeat_on_purpose`"  # the lines of the queue say it
+CHECKS = ("script-check", "build", "unit-tests", "smoke", "play-checks", "story-check", "gate-part")  # what the owner's approval of Dec 30 covers
+
+
 def lost_slot() -> dict:
-    """lost-slot.json, with the last day that a simulator job's yes needs."""
-    script = json.loads((HERE / "lost-slot.json").read_text())
-    for step in script["steps"]:
-        for made in step.get("add", []):
-            if made["kind"] == "sim-share":
-                made["owner_yes"].setdefault("until", "2027-01-06")
-    return script
+    """lost-slot.json as it is stored."""
+    return json.loads((HERE / "lost-slot.json").read_text())
+
+
+def two_parts(*rounds: dict, **covers) -> dict:
+    """The real settings with a made-up approval in two parts: the script-only checks on five slots with no end day, and
+    these entries for paid rounds. In memory only."""
+    settings = approved()
+    settings["spending"] = {**SPENDING, "covers": {"kinds": list(CHECKS), "machines": 5, "until": "no end day", **covers}, "rounds": list(rounds)}
+    return settings
+
+
+def paid_round(**changed) -> dict:
+    """A made-up entry for the round r6: three machines for the simulator's kind. None takes a field away."""
+    entry = {"round": "r6", "kinds": ["sim-share"], "machines": 3, "until": "2027-01-08T19:00:00Z", "approved_on": "2027-01-05", "owner_words": "yes, this round", **changed}
+    return {name: value for name, value in entry.items() if value is not None}
 
 
 def queue_of(settings: dict, *jobs: dict) -> scheduler.Queue:
@@ -169,19 +182,20 @@ class Unapproved(unittest.TestCase):
 
 
 class AsRecorded(unittest.TestCase):
-    """The owner's approval as agents/config/resources.yaml has it: script-only checks, five machines, until Dec 31
-    19:00 UTC, and since the owner's words of Dec 30, 16:25 UTC ("it needs the simulator job type added to your
-    spending approval") the kind sim-share, each job with its own dated yes. A new approval changes these."""
+    """The owner's approval as agents/config/resources.yaml has it: script-only checks, five machines, no end day (the
+    owner, Dec 30, 20:14 UTC), and no paid round. A new approval changes these. FIRST is the approval as it stood on Dec 30
+    before that, in the form with one last moment for everything and the kind sim-share in the list: it reads as it did."""
     AT, LAST, AFTER = "2026-12-30T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
-    COVERED = ("script-check", "build", "unit-tests", "smoke", "play-checks", "story-check", "gate-part", "sim-share")  # sim-share: Dec 30, 16:25 UTC
+    COVERED = CHECKS
+    FIRST = {**REAL, "spending": {**REAL["spending"], "covers": {"kinds": [*CHECKS, "sim-share"], "machines": 5, "until": LAST}}}
 
     def job(self, name: str, kind: str, where: str = "pool") -> dict:
         return job(name, kind, where, owner_yes={"date": "2026-12-30", "words": "yes, run it"})
 
     def test_a_covered_kind_runs_on_a_pool_slot_until_the_last_moment(self) -> None:
-        for kind in self.COVERED:
+        for kind in (*CHECKS, "sim-share"):
             with self.subTest(kind=kind):
-                queue = queue_of(REAL, self.job("one", kind))
+                queue = queue_of(self.FIRST, self.job("one", kind))
                 slot = 3 if kind in ("build", "sim-share") else 1  # neither takes a test slot: simulation never does, and a build shares its run folders
                 for now in (self.AT, self.LAST):
                     self.assertEqual(short(queue.plan(now)), [f"START {slot} one"])
@@ -191,6 +205,15 @@ class AsRecorded(unittest.TestCase):
                 with self.assertRaisesRegex(scheduler.No, "one may not start: the spending approval covers jobs until"):
                     queue.event("started", "one", self.AFTER)  # planned in time, started too late
                 self.assertEqual(queue.event("started", "one", self.LAST), f"started on slot {slot}")
+
+    def test_a_check_is_planned_and_started_after_the_old_end_day(self) -> None:
+        self.assertEqual((REAL["spending"]["covers"], REAL["spending"].get("rounds")), ({"kinds": list(CHECKS), "machines": 5, "until": "no end day"}, None))
+        for kind in CHECKS:
+            for now in (self.AFTER, "2028-03-01T00:00:00Z"):
+                with self.subTest(kind=kind, now=now):
+                    queue = queue_of(REAL, self.job("one", kind))
+                    self.assertEqual(short(queue.plan(now, record=True)), [f"START {3 if kind == 'build' else 1} one"])
+                    self.assertTrue(queue.event("started", "one", now).startswith("started"))
 
     def test_a_sixth_machine(self) -> None:
         jobs = [self.job(f"story-{letter}", "story-check") for letter in "abcdef"]
@@ -212,13 +235,15 @@ class AsRecorded(unittest.TestCase):
             queue.event("started", "story-f", self.AT)
 
     def test_a_kind_it_does_not_name(self) -> None:
-        for kind in ("idle-sim", "fleet-share", "targeted-play", "fleet-check", "picture-sheets", "research"):  # not sim-share: Dec 30, 16:25 UTC
+        for kind in ("sim-share", "idle-sim", "fleet-share", "targeted-play", "fleet-check", "picture-sheets", "research"):
             settings = copy.deepcopy(REAL)
             settings["pool"]["idle_simulator_allowed"] = True  # so that only the approval holds the idle work
             with self.subTest(kind=kind):
                 queue = queue_of(settings, self.job("one", kind))
                 (held,) = queue.plan(self.AT, record=True)
-                self.assertEqual(held, f"HELD: one ({kind}): the spending approval does not cover {kind} jobs: it covers {', '.join(self.COVERED)} (spending.covers.kinds).")
+                self.assertEqual(held, f"HELD: one ({kind}): the spending approval does not cover {kind} jobs: it covers {', '.join(self.COVERED)} (spending.covers.kinds); any other job "
+                                       "needs an entry for its round, and " + (f"no entry covers {kind} jobs of the round r6" if kind in ("sim-share", "idle-sim") else "this one names no round")
+                                       + " (spending.rounds).")
                 self.assertEqual(queue.busy_slots(), {})
         (held,) = queue_of(REAL, self.job("one", "idle-sim")).plan(self.AT)
         self.assertIn("idle simulator work is not allowed yet (pool.idle_simulator_allowed)", held)  # and as the settings are, this first
@@ -226,8 +251,7 @@ class AsRecorded(unittest.TestCase):
     def test_every_job_still_needs_its_own_dated_yes(self) -> None:
         queue = queue_of(REAL, job("one", "story-check", yes=False))
         self.assertEqual(queue.plan(self.AT), ["HELD: one (story-check): it costs tokens (a cloud slot or model sessions) and has no dated yes of the owner."])
-        # the owner's words of Dec 30, 16:25 UTC cover the kind sim-share; each job of it still needs its own dated yes
-        queue = queue_of(REAL, job("sim", "sim-share", yes=False))
+        queue = queue_of(two_parts(paid_round()), job("sim", "sim-share", yes=False))  # nor does an entry for its round stand in for it
         for record in (False, True):
             self.assertEqual(queue.plan(self.AT, record=record), ["HELD: sim (sim-share): no simulator work without the owner's approval: the job has no dated yes of the owner."])
         self.assertEqual(queue.busy_slots(), {})
@@ -260,6 +284,170 @@ class AsRecorded(unittest.TestCase):
         settings = copy.deepcopy(REAL)
         settings["spending"]["covers"] = "everything"
         self.assertIn("does not say what it covers", scheduler.settings_fault(settings))
+
+
+class TwoParts(unittest.TestCase):
+    """TLS-216, the owner's decisions of Dec 30: checks in parts with no end day; a paid round by its own entry."""
+
+    def orders(self, settings: dict, *jobs: dict, now: str = NOW) -> list[str]:
+        return queue_of(settings, *jobs).plan(now, record=True)
+
+    def faulty(self, settings: dict, why: str) -> None:
+        """A fault of the settings: no queue is read with them, and the play line's own reading covers nothing."""
+        self.assertIn(why, scheduler.settings_fault(settings))
+        with self.assertRaisesRegex(scheduler.No, re.escape(why)):
+            scheduler.Queue({"jobs": []}, settings)
+        for kind in ("story-check", "sim-share", "fleet-share"):
+            self.assertIn(why, scheduler.spending_ok(settings, kind, NOW, "r6"))
+
+    def test_no_end_day_stands_beside_script_only_checks_alone(self) -> None:
+        why = "which is not a script-only check (spending.covers.until)"
+        checks = {*CHECKS, "fleet-check", "picture-sheets"}  # fleet-check and build hold the group sim beside others and are checks
+        for kind in REAL["job_kinds"]:
+            settings = two_parts(kinds=["story-check", kind])
+            with self.subTest(kind=kind):
+                if kind in checks:
+                    self.assertEqual(scheduler.settings_fault(settings), "")
+                else:
+                    self.faulty(settings, f"no end day and covers {kind}, {why}")
+                    settings["spending"]["covers"]["until"] = "2027-02-01T00:00:00Z"  # beside a moment: as it was
+                    self.assertEqual((scheduler.settings_fault(settings), scheduler.spending_ok(settings, kind, NOW)), ("", ""))
+        story, sim = REAL["job_kinds"]["story-check"], REAL["job_kinds"]["sim-share"]
+        runs = lambda *start: {"commands": [{"start": list(start), "rest": ""}]}  # noqa: E731
+        for label, made in (("model sessions", {**story, "needs_model": True, "retries": 0}), ("the simulator's folders", {**story, "groups": ["sim"], "retries": 0}),
+                            ("the simulator without emulators", {**sim, "emulators": 0}), ("the simulator by another path", {**story, **runs("uv", "run", "./agents/sim/sim.py"), "retries": 0}),
+                            ("idle work", {**story, "priority": "idle-simulator"}), ("a play line", {**story, **runs("agents/players/fleet.sh", "play")}),
+                            ("a launcher", {**story, **runs("python3", "./agents/players/playthrough.py")}), ("what it leaves running", {**story, "detached": ["agents/players/batch.sh"]}),
+                            ("the players' folders", {**story, "groups": ["players"]}), ("a session's own work", {**story, "commands": []})):
+            settings = two_parts(kinds=["story-check", "made-up"])
+            settings["job_kinds"]["made-up"] = made
+            with self.subTest(label):
+                self.faulty(settings, f"no end day and covers made-up, {why}")
+        for words in ("No end day", "no end", "never", "", None):
+            with self.subTest(words=words):
+                self.faulty(two_parts(until=words), "no last moment")
+        unknown = two_parts(kinds=["story-check", "mining"])
+        self.faulty(unknown, "a kind of job that job_kinds does not have: mining")
+        del unknown["job_kinds"]  # nothing says what the kinds are
+        self.assertIn("job_kinds does not have: story-check", scheduler.spending_ok(unknown, "story-check", NOW))
+
+    def test_an_entry_that_is_not_whole_is_a_settings_fault(self) -> None:
+        for change, why in (({"round": None}, "names no round"), ({"round": 6}, "names no round"), ({"round": "R 6"}, "names no round"),
+                            ({"kinds": None}, "names no kinds of job"), ({"kinds": []}, "names no kinds of job"), ({"kinds": "sim-share"}, "names no kinds of job"),
+                            ({"kinds": ["mining"]}, "a kind of job that job_kinds does not have: mining"), ({"kinds": ["sim-share", "smoke"]}, "names smoke, which spending.covers names too"),
+                            *(({"machines": number}, "no number of machines at once from 1 to the pool's 18") for number in (None, 0, -1, 19, True, "3", 2.0)),
+                            *(({"until": until}, "has no last moment") for until in (None, "no end day", "2027-01-08", "soon")),
+                            *(({"approved_on": day}, "no day and no words of the owner") for day in (None, "soon", "2027-13-01")),
+                            *(({"owner_words": words}, "no day and no words of the owner") for words in (None, " ", True))):
+            with self.subTest(change=change):
+                self.faulty(two_parts(paid_round(**change)), why)
+        self.faulty(two_parts(paid_round(), paid_round(kinds=["fleet-share"])), "two entries for the round r6")
+        self.faulty(two_parts(paid_round(), "r7"), "entry 2 of the spending approval's paid rounds names no round")
+        for rounds in ("r6", {"r6": paid_round()}, 1, False):
+            settings = two_parts()
+            settings["spending"]["rounds"] = rounds
+            with self.subTest(rounds=rounds):
+                self.faulty(settings, "are not a list (spending.rounds)")
+        settings = two_parts(paid_round(approved_on="2027-01-06"))  # a yes dated tomorrow: nothing that costs tokens is planned
+        self.assertEqual(short(self.orders(settings, job("sim", "sim-share"), job("story", "story-check"))), ["HELD story", "HELD sim"])
+        self.assertEqual(short(self.orders(settings, job("sim", "sim-share"), job("story", "story-check"), now="2027-01-06T00:00:00Z")), ["START 1 story", "START 3 sim"])
+        self.assertEqual(scheduler.settings_fault(two_parts(paid_round(machines=1), paid_round(round="r7", machines=18))), "")
+        settings = two_parts()
+        settings["spending"]["rounds"] = None  # `rounds:` with nothing under it
+        self.assertEqual(scheduler.settings_fault(settings), "")
+
+    def test_a_paid_job_needs_the_entry_of_its_round(self) -> None:
+        sim = job("sim", "sim-share")
+        self.assertEqual(short(self.orders(two_parts(paid_round()), sim)), ["START 3 sim"])
+        none = "HELD: sim (sim-share): the spending approval does not cover sim-share jobs: it covers"
+        for label, settings, made, now, start, why in (
+                ("no entry", two_parts(), sim, NOW, none, "no entry covers sim-share jobs of the round r6"),
+                ("another round's", two_parts(paid_round(round="r7")), sim, NOW, none, "no entry covers sim-share jobs of the round r6"),
+                ("another kind's", two_parts(paid_round(kinds=["fleet-share"])), sim, NOW, none, "no entry covers sim-share jobs of the round r6"),
+                ("past its moment", two_parts(paid_round()), sim, "2027-01-08T19:00:01Z", "HELD: sim (sim-share)", "covers the round r6 until 2027-01-08T19:00:00Z, and it is 2027-01-08T19:00:01Z (spending.rounds)")):
+            with self.subTest(label):
+                (order,) = self.orders(settings, made, now=now)
+                self.assertTrue(order.startswith(start), order)
+                self.assertIn(why, order)
+        self.assertEqual(short(self.orders(two_parts(paid_round()), sim, now="2027-01-08T19:00:00Z")), ["START 3 sim"])
+        players = {"kinds": ["fleet-share", "research"]}
+        (order,) = self.orders(two_parts(paid_round(**players)), job("fleet", "fleet-share"))
+        self.assertIn("this one names no round (spending.rounds)", order)
+        self.assertEqual(short(self.orders(two_parts(paid_round(**players)), job("fleet", "fleet-share", round="r6"))), ["START 1 fleet"])
+        # on this machine too, where the job has model sessions; and it is asked again at the start
+        self.assertEqual(short(self.orders(two_parts(paid_round()), job("think", "research", "here", round="r6"))), ["HELD think"])
+        self.assertEqual(short(self.orders(two_parts(paid_round(**players)), job("think", "research", "here", round="r6"))), ["RUN HERE think"])
+        queue = queue_of(two_parts(paid_round()), sim)
+        queue.plan(NOW, record=True)
+        with self.assertRaisesRegex(scheduler.No, "sim may not start: the spending approval covers the round r6 until"):
+            queue.event("started", "sim", "2027-01-08T19:00:01Z")
+        # a check's round is not looked at
+        self.assertEqual(short(self.orders(two_parts(), job("story", "story-check", round="r9"))), ["START 1 story"])
+
+    def test_each_part_counts_its_own_slots(self) -> None:
+        stories, sims = [job(f"story-{letter}", "story-check") for letter in "abcdef"], [job(f"sim-{n}", "sim-share") for n in range(4)]
+        for record in (False, True):  # a dry run counts what it would give, too
+            with self.subTest(record=record):
+                orders = queue_of(two_parts(paid_round()), *stories, *sims).plan(NOW, record=record)
+                self.assertEqual(short(orders), [f"START {n} story-{letter}" for n, letter in enumerate("abcde", 1)] + ["HELD story-f"] + [f"START {n + 6} sim-{n}" for n in range(3)] + ["HELD sim-3"])
+        (order,) = [order for order in orders if order.startswith("HELD: sim-3")]
+        self.assertEqual(order, "HELD: sim-3 (sim-share): the spending approval covers 3 machines at once for the round r6, and 3 pool slots are in use that count for it (spending.rounds).")
+        queue = queue_of(two_parts(paid_round()), *stories[:2], *sims)  # two checks and three of the round's: its fourth is held
+        self.assertEqual(short(queue.plan(NOW, record=True))[-2:], ["START 5 sim-2", "HELD sim-3"])
+        queue.add(stories[2:], NOW)  # the round's three take none of the checks' five
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["START 6 story-c", "START 7 story-d", "START 8 story-e", "HELD story-f", "HELD sim-3"])
+        self.assertIn("covers 5 machines at once, and 5 pool slots are in use that count for it (spending.covers.machines)", queue.plan(NOW)[0])
+        queue.job("sim-3").update(state="assigned", slot=9)  # a fourth slot written in by hand starts nothing either
+        with self.assertRaisesRegex(scheduler.No, "sim-3 may not start: the spending approval covers 3 machines at once for the round r6"):
+            queue.event("started", "sim-3", NOW)
+        two = two_parts(paid_round(machines=1), paid_round(round="r7", machines=1))  # two rounds, each with a number of its own
+        other = lambda n: job(f"other-{n}", "sim-share", round="r7", command=[*COMMANDS["sim-share"], *results(f"other-{n}", "r7"), "--seed", str(n)])  # noqa: E731
+        self.assertEqual(short(self.orders(two, *sims[:2], other(1), other(2))), ["START 3 sim-0", "HELD sim-1", "START 4 other-1", "HELD other-2"])
+        few = two_parts(paid_round(machines=5))  # the pool's own number holds for all of it together
+        few["pool"]["slots"] = 6
+        self.assertEqual(short(self.orders(few, *stories[:5], *sims)), [f"START {n} story-{letter}" for n, letter in enumerate("abcde", 1)] + ["START 6 sim-0"] + [f"WAITS sim-{n}" for n in (1, 2, 3)])
+
+    def test_a_slot_that_falls_under_no_part_counts_for_every_part(self) -> None:
+        settings = two_parts(paid_round(machines=1), machines=1)
+        queue = queue_of(settings, job("story", "story-check"), job("sim", "sim-share"), job("gone", "fleet-share", round="r5"))
+        self.assertEqual(short(queue.plan(NOW)), ["START 1 story", "START 3 sim", "HELD gone"])
+        queue.job("gone").update(state="running", slot=9, started=NOW, heartbeat=NOW)  # its round's entry was taken away while it ran
+        self.assertEqual(short(queue.plan(NOW)), ["HELD story", "HELD sim"])
+        queue.job("gone").update(state="done", slot=None)
+        for name in ("story", "sim"):  # an entry that is not whole: its word on what it runs is not taken
+            queue = queue_of(settings, job("story", "story-check"), job("sim", "sim-share"), job("broken", "story-check" if name == "sim" else "sim-share"))
+            queue.job("broken").update(state="running", slot=9, tries="none")
+            queue.job(name).update(state="assigned", slot=4)
+            with self.subTest(name), self.assertRaisesRegex(scheduler.No, f"{name} may not start: the spending approval covers 1 machines at once"):
+                queue.event("started", name, NOW)
+
+    def test_an_entry_does_not_lift_the_hold_on_players_and_idle_work(self) -> None:
+        settings = two_parts(paid_round(kinds=["targeted-play", "fleet-share", "idle-sim"], machines=18))
+        settings["pool"]["players_run_measured"] = False
+        for kind, why in (("targeted-play", "pool.players_run_measured"), ("fleet-share", "pool.players_run_measured"), ("idle-sim", "pool.idle_simulator_allowed")):
+            with self.subTest(kind=kind):
+                (order,) = self.orders(settings, job("one", kind, round="r6"))
+                self.assertTrue(order.startswith("HELD: one ("), order)
+                self.assertIn(why, order)
+
+    def test_a_replay_with_an_approval_of_its_own_takes_no_real_round(self) -> None:
+        recorded = {**REAL, "spending": {**REAL["spending"], "rounds": [paid_round(approved_on="2026-12-30")]}}  # a round recorded some day
+        self.assertEqual(scheduler.settings_fault(recorded), "")
+        self.assertEqual(scheduler.replay(lost_slot(), recorded), scheduler.replay(lost_slot(), REAL))
+
+    def test_what_the_lines_say_to_run_the_work_again_works(self) -> None:
+        queue = queue_of(approved(), job("sim", "sim-share"))
+        queue.plan(NOW, record=True)
+        queue.event("started", "sim", NOW)
+        queue.event("failed", "sim", NOW, reason="exit code 1", session_ended=True)
+        (order,) = queue.plan(NOW)
+        self.assertIn("a new entry with a new id, its own result folder if it writes results, `repeat_on_purpose` and, where the job needs one, the owner's yes for it", order)
+        again = {**job("sim", "sim-share"), "id": "sim-2", "command": [word.replace("/jobs/sim/", "/jobs/sim-2/") for word in own("sim-share", "sim")]}
+        for made, why in ((job("sim", "sim-share", repeat_on_purpose=True), "the queue already has a job"), (again, "unless the job says repeat_on_purpose")):
+            with self.subTest(why), self.assertRaisesRegex(scheduler.No, why):
+                queue.add([made], NOW)
+        queue.add([{**again, "repeat_on_purpose": True}], NOW)
+        self.assertEqual(short(queue.plan(NOW))[-1], "START 3 sim-2")
 
 
 class Order(unittest.TestCase):
@@ -621,7 +809,8 @@ class WhatHappened(unittest.TestCase):
                          "10:10:00Z sim-water: done",
                          "09:58:00Z sim-fire: slot-lost (the slot was lost), try 1: stopped, a ticket is asked for",
                          "09:59:00Z REFUSED: sim-fire-again: the job sim-fire already has its key",
-                         "10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.",
+                         "10:00:00Z TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it. "
+                         f"To run the work again: {AGAIN} and, where the job needs one, the owner's yes for it.",
                          "10:02:00Z REFUSED: sim-fire is stopped: only a job that has a slot",
                          "10:40:00Z REFUSED: sim-fire is stopped: only a job with a slot",
                          "11:40:00Z STOP: story on slot 1 has run 155 minutes, and a story-check may take 150",
@@ -686,7 +875,8 @@ class WhatHappened(unittest.TestCase):
         self.assertEqual(said, {"one-game": stopped, "fleet": stopped, "sim": stopped, "story": again})
         orders = queue.plan(NOW, record=True)
         self.assertEqual(short(orders), ["TICKET one-game", "TICKET fleet", "TICKET sim", "START 1 story"])
-        self.assertEqual(orders[0], "TICKET: one-game failed 1 times (exit code 1) and is stopped: open a ticket for it.")
+        self.assertEqual(orders[0], "TICKET: one-game failed 1 times (exit code 1) and is stopped: open a ticket for it. To run the work again: "
+                                    f"{AGAIN} and, where the job needs one, the owner's yes for it.")
 
     def test_a_job_that_got_a_slot_and_never_started_is_reported(self) -> None:
         queue = queue_of(approved(), job("a", "story-check"))
@@ -1152,7 +1342,8 @@ class ShapesAndLines(unittest.TestCase):
 class PaidWork(unittest.TestCase):
     """TLS-131, the owner's words of Dec 30: a yes names its end day and the exact job; a failed paid job waits; no
     players job on a cloud machine before one such run was measured."""
-    ANOTHER = "the owner's yes was given for another job than this entry now is: withdraw it and add the job again with the owner's yes for it"
+    ANOTHER = "the owner's yes was given for another job than this entry now is: withdraw it if it is in the queue, and add " \
+              f"{AGAIN} and the owner's new yes; a plan that was never added is made again with a yes that is good"
 
     def held(self, queue: scheduler.Queue, name: str, why: str, now: str = NOW) -> None:
         """Held with that one line, by the plan and by a start on a slot written in by hand."""
@@ -1274,14 +1465,15 @@ class PaidWork(unittest.TestCase):
         refused = [(name, with_retries(name, value)) for name in OWN_YES for value in (1, False, None, "0")]
         refused += [("thinking-more", with_retries("thinking-more", 1, needs_model=True)),
                     ("sim-renamed", with_retries("sim-renamed", 1, **{key: REAL["job_kinds"]["sim-share"][key] for key in ("groups", "commands")})),
-                    ("sim-beside", with_retries("sim-beside", 1, groups=["story", "sim"], commands=REAL["job_kinds"]["sim-share"]["commands"]))]
+                    ("sim-beside", with_retries("sim-beside", 1, groups=["story", "sim"], commands=REAL["job_kinds"]["sim-share"]["commands"])),
+                    ("sim-spelt", with_retries("sim-spelt", 1, groups=["story", "sim"], commands=[{"start": ["uv", "run", "./agents/sim/sim.py"], "rest": ""}]))]
         for name, settings in refused:
             with self.subTest(kind=name, retries=settings["job_kinds"][name]["retries"]):
                 why = scheduler.settings_fault(settings)
                 self.assertIn(f"the kind {name} has retries", why)
-                self.assertIn("a failed paid job waits for the owner", why)
+                self.assertIn("a failed job of a kind that needs the owner's own yes waits for the owner", why)
                 self.assertEqual(len(why.splitlines()), 1)
-                with self.assertRaisesRegex(scheduler.No, "a failed paid job waits for the owner"):
+                with self.assertRaisesRegex(scheduler.No, "a failed job of a kind that needs the owner's own yes waits for the owner"):
                     scheduler.Queue({"jobs": []}, settings)
         self.assertEqual(scheduler.settings_fault(REAL), "")
         for name in ("unit-tests", "story-check", "play-checks", "smoke", "fleet-check", "picture-sheets", "build", "script-check"):
@@ -1469,7 +1661,7 @@ class CommandLine(unittest.TestCase):
         before = self.queue.read_bytes()
         dry = self.tool("plan", "--dry-run", "--now", NOW)
         self.assertIn("HELD: fleet (fleet-share): the spending approval does not cover fleet-share jobs: it covers script-check, build, unit-tests, smoke, play-checks, "
-                      "story-check, gate-part, sim-share (spending.covers.kinds).", dry.stdout.splitlines())  # sim-share: the owner, Dec 30, 16:25 UTC
+                      "story-check, gate-part (spending.covers.kinds); any other job needs an entry for its round, and this one names no round (spending.rounds).", dry.stdout.splitlines())
         self.assertEqual(len(dry.stdout.splitlines()), 4)
         self.assertEqual(dry.stdout.splitlines()[-1], "dry run: nothing was recorded, and nothing was started")
         self.assertIn("RUN HERE: tests (unit-tests): `python3 agents/orchestrator/run_job.py tests --here`.", dry.stdout)
@@ -1506,10 +1698,7 @@ class CommandLine(unittest.TestCase):
 
     def test_the_real_queue_and_the_replay_write_nothing(self) -> None:
         listed = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--", "agents/orchestrator/queue.json", "agents/config"], capture_output=True, text=True).stdout
-        with tempfile.TemporaryDirectory() as folder:
-            day = Path(folder) / "day.json"
-            day.write_text(json.dumps(lost_slot()))
-            replayed = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "replay", str(day)], capture_output=True, text=True)
+        replayed = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "replay", str(HERE / "lost-slot.json")], capture_output=True, text=True)
         self.assertEqual((replayed.returncode, len(replayed.stdout.splitlines())), (0, 35))
         dry = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "plan", "--dry-run"], capture_output=True, text=True)
         self.assertEqual((dry.returncode, dry.stdout.splitlines()[-1]), (0, "dry run: nothing was recorded, and nothing was started"))
@@ -1550,6 +1739,26 @@ class Authorize(unittest.TestCase):
                                   "--expires", "2026-12-30", *self.SETTINGS], capture_output=True, text=True)
         self.assertEqual(refused.returncode, 1)
         self.assertIn("refused: the spending approval does not cover targeted-play jobs", refused.stderr)
+
+    def test_a_round_is_covered_by_its_own_entry_alone(self) -> None:
+        both = list(job_auth.PLAY_KINDS)
+        no_entry = "no entry covers targeted-play jobs of the round r6"
+        for label, settings, round_id, why in (
+                ("no round, new form", two_parts(paid_round(kinds=both)), None, "this one names no round"), ("no entry", two_parts(), "r6", no_entry),
+                ("another round", two_parts(paid_round(round="r7", kinds=both)), "r6", no_entry), ("an empty name", two_parts(paid_round(kinds=both)), "", "no entry covers"),
+                ("one kind", two_parts(paid_round(kinds=["targeted-play"])), "r6", "no entry covers fleet-share jobs of the round r6"),
+                ("the other kind", two_parts(paid_round(kinds=["fleet-share"])), "r6", no_entry),
+                ("past", two_parts(paid_round(kinds=both, until="2027-01-05T09:59:59Z")), "r6", "covers the round r6 until 2027-01-05T09:59:59Z"),
+                ("covered, but not as a round", approved(), "r6", no_entry), ("not whole", two_parts(paid_round(kinds=both, machines=0)), "r6", "no number of machines")):
+            with self.subTest(label), self.assertRaisesRegex(scheduler.No, why):
+                self.authorize(settings, round_id=round_id)
+        self.assertEqual(self.file.read_text(), '{"jobs": []}\n')
+        self.assertEqual(self.authorize(two_parts(paid_round(kinds=both)), round_id="r6")["round"], "r6")
+        self.assertEqual(json.loads(self.file.read_text())["jobs"][0]["round"], "r6")
+        self.assertNotIn("round", self.authorize(approved(), job_id="r5"))
+        refused = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "authorize", "r6", "--branch", "b", "--date", "2026-12-29", "--words", "yes",
+                                  "--expires", "2026-12-30", "--round", "r6", *self.SETTINGS], capture_output=True, text=True)
+        self.assertEqual((refused.returncode, no_entry in refused.stderr), (1, True), refused.stderr)  # the real settings hold no entry
 
     def test_a_job_the_play_line_accepts(self) -> None:
         made = self.authorize(approved())

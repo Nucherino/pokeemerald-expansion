@@ -13,13 +13,15 @@ players only when all of this holds:
   its day (not after today), the owner's words, how the allowance was checked, and the marks at which to stop and
   ask. Read from `dev` as GitHub has it, like the list; this checkout's own copy of that file is not read;
 - that approval covers, at this moment, both kinds of job that start players (PLAY_KINDS): it names them in
-  `covers.kinds`, and its `covers.until` has not passed. An approval without `covers` covers nothing;
+  `covers.kinds`, and its `covers.until` has not passed; or the job names a `round`, and the entry of
+  `spending.rounds` for that round names both, and its `until` has not passed. A job that names a round is covered by
+  that round's entry alone, one that names none by `covers` alone. An approval without `covers` covers nothing;
 - it is of kind `play`, in state `authorized`, with the owner's yes: its date (not after today) and its words;
 - today (UTC) is not after its `expires`, which is at most MOST_DAYS after the yes;
 - this checkout is on the job's `branch`. That ties a job to a branch's name, not to a machine: a second clone
-  on a branch of that name starts it too. Started again where its games are, it resumes them by their names; on a
-  machine that was replaced and has not put its games back first (`backup.py restore`), it plays them from the
-  start, a second time;
+  on a branch of that name starts it too. Started again where its games are, it resumes them by their names. On a
+  machine that was replaced and has not put its games back first (`backup.py restore`), the launcher starts nothing
+  where the checkout holds a saved game of theirs; a game it holds none of is played from the start, a second time;
 - the folders a game is made of and played with, and this file (SOURCES), are in this checkout exactly those of
   the job's commit, as git sees it, with nothing changed and nothing new in them;
 - the built ROM has the job's sha1;
@@ -65,6 +67,10 @@ SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim", "agents/orchestr
 MOST_DAYS = 7  # a yes is good for a week at most
 PLAY_KINDS = ("targeted-play", "fleet-share")  # the kinds of job that start players: a play line may be either
 SIM = "agents/sim/sim.py"  # the simulator, as a kind's command names it
+PLAYERS = "agents/players/"  # its scripts start players, but for FLEET_CHECK
+FLEET_CHECK = ["agents/players/fleet.sh", "check"]
+NO_END = "no end day"  # what spending.covers.until may say in place of a moment
+ROUND = r"[a-z0-9][a-z0-9._-]{0,31}"  # a round's name, in a job and in spending.rounds
 TYPES = ("NORMAL FIGHTING FLYING POISON GROUND ROCK BUG GHOST STEEL FIRE WATER GRASS ELECTRIC PSYCHIC ICE DRAGON DARK "
          "FAIRY").split()
 # The settings of a play line, in the order they are printed, each with what its value may be. No value can hold a
@@ -127,30 +133,93 @@ def needs_own_yes(name: str, kind: dict) -> bool:
     simulation runs beside them, and are checks."""
     if name in PLAY_KINDS or kind.get("needs_model") is not False:
         return True
-    simulates = kind.get("groups") == ["sim"] or any(SIM in entry["start"] for entry in kind.get("commands") or [])
-    return simulates and kind.get("emulators") != 0
+    return simulates(kind) and kind.get("emulators") != 0
 
 
-def covers_fault(covers, known=None) -> str:
-    """'' when spending.covers is whole: kinds of job (each one of `known`, when that is given), a number of pool slots
-    and a last moment."""
+def simulates(kind: dict) -> bool:
+    """Whether the kind holds the simulator's run folders alone or runs SIM, however its command spells the path."""
+    return kind.get("groups") == ["sim"] or any(os.path.normpath(word) == SIM for entry in kind.get("commands") or [] for word in entry["start"])
+
+
+def endless(name: str, kind) -> bool:
+    """Whether the spending approval may cover the kind with no end day: a script-only check (needs_own_yes says no),
+    and, stricter than that, by its own settings no idle work, no simulator's kind even without emulators, nothing
+    that starts players or leaves programs running, and not a session's own work (a kind without commands)."""
+    if not isinstance(kind, dict) or needs_own_yes(name, kind) or simulates(kind) or not kind.get("commands"):
+        return False
+    starts = [[os.path.normpath(word) for word in entry["start"]] for entry in kind["commands"]]
+    plays = any(word.startswith(PLAYERS) for start in starts if start[:2] != FLEET_CHECK for word in start)
+    return not plays and not kind.get("detached") and kind.get("groups") != ["players"] and kind.get("priority") != "idle-simulator"
+
+
+def covers_fault(covers, job_kinds, known: bool = True) -> str:
+    """'' when spending.covers is whole: kinds of job (with `known`, each one of `job_kinds`), a number of pool slots, and
+    a last moment or the words NO_END. The words stand only beside kinds that are all in `job_kinds` and `endless`."""
+    job_kinds = job_kinds if isinstance(job_kinds, dict) else {}
     if not isinstance(covers, dict):
         return "the spending approval does not say what it covers (spending.covers), so it covers nothing"
     kinds = covers.get("kinds")
     if not isinstance(kinds, list) or not kinds or not all(isinstance(kind, str) for kind in kinds):
         return "the spending approval names no kinds of job (spending.covers.kinds)"
-    unknown = [kind for kind in kinds if known is not None and kind not in known]
+    unknown = [kind for kind in kinds if (known or covers.get("until") == NO_END) and kind not in job_kinds]
     if unknown:
         return f"the spending approval covers a kind of job that job_kinds does not have: {unknown[0]} (spending.covers.kinds)"
     if type(covers.get("machines")) is not int or covers["machines"] < 1:
         return "the spending approval has no number of machines at once (spending.covers.machines)"
+    if covers.get("until") == NO_END:
+        paid = [kind for kind in kinds if not endless(kind, job_kinds[kind])]
+        return f"the spending approval has no end day and covers {paid[0]}, which is not a script-only check (spending.covers.until)" if paid else ""
     if moment_of(covers.get("until")) is None:
-        return "the spending approval has no last moment like 2026-12-31T19:00:00Z (spending.covers.until)"
+        return f"the spending approval has no last moment like 2026-12-31T19:00:00Z, nor the words `{NO_END}` (spending.covers.until)"
     return ""
 
 
-def spending_fault(settings, kind: str, when: datetime.datetime) -> str:
-    """'' when the owner's spending approval is recorded in full and covers a job of this kind at this moment;
+def rounds_fault(spending: dict, job_kinds, slots, today: str = "9999-12-31") -> str:
+    """'' when spending.rounds is left out or whole: a list with one entry for each paid round the owner said yes to.
+    An entry has its `round`, `kinds` that `covers` does not name, `machines` (1 to the pool's `slots`), `until` (a moment,
+    never NO_END) and the owner's yes: its day, up to `today`, and its words."""
+    rounds = spending.get("rounds")
+    if rounds is None:
+        return ""
+    if not isinstance(rounds, list):
+        return "the paid rounds of the spending approval are not a list (spending.rounds)"
+    job_kinds = job_kinds if isinstance(job_kinds, dict) else {}
+    covers = spending.get("covers")
+    covered, seen = covers.get("kinds") if isinstance(covers, dict) else None, []
+    for place, entry in enumerate(rounds, 1):
+        name = entry.get("round") if isinstance(entry, dict) else None
+        if not isinstance(name, str) or not re.fullmatch(ROUND, name):
+            return f"entry {place} of the spending approval's paid rounds names no round (spending.rounds)"
+        its = f"the spending approval's entry for the round {name}"
+        if name in seen:
+            return f"the spending approval has two entries for the round {name} (spending.rounds)"
+        seen.append(name)
+        kinds = entry.get("kinds")
+        if not isinstance(kinds, list) or not kinds or not all(isinstance(kind, str) for kind in kinds):
+            return f"{its} names no kinds of job (spending.rounds)"
+        if unknown := [kind for kind in kinds if kind not in job_kinds]:
+            return f"{its} names a kind of job that job_kinds does not have: {unknown[0]} (spending.rounds)"
+        if twice := [kind for kind in kinds if kind in (covered or [])]:
+            return f"{its} names {twice[0]}, which spending.covers names too (spending.rounds)"
+        if type(slots) is not int or type(entry.get("machines")) is not int or not 1 <= entry["machines"] <= slots:
+            return f"{its} has no number of machines at once from 1 to the pool's {slots} (spending.rounds, pool.slots)"
+        if moment_of(entry.get("until")) is None:
+            return f"{its} has no last moment like 2026-12-31T19:00:00Z (spending.rounds)"
+        if not dated_yes({"date": entry.get("approved_on"), "words": entry.get("owner_words")}, today):
+            return f"{its} has no day and no words of the owner (approved_on, owner_words in spending.rounds)"
+    return ""
+
+
+def part_of(spending: dict, kind, round_id) -> dict | None:
+    """The part of a whole spending approval that a job of this kind and round falls under, its last moment aside:
+    `covers` when it names the kind, whatever the round; else the entry of `rounds` for the round that names it."""
+    if kind in spending["covers"]["kinds"]:
+        return spending["covers"]
+    return next((entry for entry in spending.get("rounds") or [] if entry["round"] == round_id and kind in entry["kinds"]), None)
+
+
+def spending_fault(settings, kind: str, when: datetime.datetime, round_id=None) -> str:
+    """'' when the owner's spending approval is recorded in full and covers a job of this kind and round at this moment;
     otherwise what is missing, or what of the job is outside it. How many machines it covers is the queue's to count."""
     s = settings.get("spending") if isinstance(settings, dict) else None
     if not isinstance(s, dict) or s.get("approved") is not True:
@@ -162,29 +231,42 @@ def spending_fault(settings, kind: str, when: datetime.datetime) -> str:
         return "the spending approval does not say how the allowance was checked (spending.allowance_checked)"
     if not isinstance(s.get("marks"), list) or not s["marks"] or not all(type(mark) is int and mark > 0 for mark in s["marks"]):
         return "the spending approval has no marks at which to stop and ask (spending.marks)"
-    covers = s.get("covers")
-    if covers_fault(covers):
-        return covers_fault(covers)
-    if kind not in covers["kinds"]:
-        return f"the spending approval does not cover {kind} jobs: it covers {', '.join(covers['kinds'])} (spending.covers.kinds)"
-    if when > moment_of(covers["until"]):
-        return f"the spending approval covers jobs until {covers['until']}, and it is {when:%Y-%m-%dT%H:%M:%SZ} (spending.covers.until)"
+    covers, job_kinds, pool = s.get("covers"), settings.get("job_kinds"), settings.get("pool")
+    if why := covers_fault(covers, job_kinds, known=False):
+        return why
+    if why := rounds_fault(s, job_kinds, pool.get("slots") if isinstance(pool, dict) else None, when.strftime("%Y-%m-%d")):
+        return why
+    part = part_of(s, kind, round_id)
+    if part is None:
+        looked = "this one names no round" if round_id is None else f"no entry covers {kind} jobs of the round {str(round_id)[:40]}"
+        return (f"the spending approval does not cover {kind} jobs: it covers {', '.join(covers['kinds'])} (spending.covers.kinds); "
+                f"any other job needs an entry for its round, and {looked} (spending.rounds)")
+    if part["until"] != NO_END and when > moment_of(part["until"]):
+        what, where = ("jobs", "spending.covers.until") if part is covers else (f"the round {round_id}", "spending.rounds")
+        return f"the spending approval covers {what} until {part['until']}, and it is {when:%Y-%m-%dT%H:%M:%SZ} ({where})"
     return ""
 
 
-def play_fault(settings, when: datetime.datetime) -> str:
-    """'' when the spending approval covers players at this moment: every kind of job that starts them."""
-    return next(filter(None, (spending_fault(settings, kind, when) for kind in PLAY_KINDS)), "")
+def play_fault(settings, when: datetime.datetime, round_id=None) -> str:
+    """'' when the spending approval covers players at this moment: every kind of job that starts them. A play job that
+    names a round is covered by that round's entry of spending.rounds and by nothing else."""
+    for kind in PLAY_KINDS:
+        if why := spending_fault(settings, kind, when, round_id):
+            return why
+        if round_id is not None and part_of(settings["spending"], kind, round_id) is settings["spending"]["covers"]:
+            return f"the job names a round, and no entry covers {kind} jobs of the round {str(round_id)[:40]} (spending.rounds)"
+    return ""
 
 
-def spending_on_dev(when: datetime.datetime) -> None:
-    """No, unless `dev` (as fetched just before, by jobs_on_dev) records a spending approval that covers players now."""
+def spending_on_dev(when: datetime.datetime, round_id=None) -> None:
+    """No, unless `dev` (as fetched just before, by jobs_on_dev) records a spending approval that covers players now,
+    those of the job's round when it names one."""
     shown = git("show", f"{REF}:{RESOURCES}")
     if shown.returncode:
         raise No(f"`{BRANCH}` has no {RESOURCES}, so no spending approval is recorded")
     try:
-        why = play_fault(conf.loads(shown.stdout, RESOURCES), when)
-    except (ValueError, TypeError, RecursionError):
+        why = play_fault(conf.loads(shown.stdout, RESOURCES), when, round_id)
+    except (ValueError, TypeError, RecursionError, AttributeError, KeyError):
         raise No(f"{RESOURCES} on `{BRANCH}` cannot be read, so no spending approval is recorded") from None
     if why:
         raise No(f"on `{BRANCH}`, {why}")
@@ -305,7 +387,7 @@ def authorized(job_id: str, when: datetime.datetime) -> dict:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", job_id):
         raise No("a job's name is letters, digits, '.', '_' and '-'")
     found = [job for job in jobs_on_dev() if job.get("id") == job_id]
-    spending_on_dev(when)
+    spending_on_dev(when, found[0].get("round") if len(found) == 1 else None)
     if len(found) != 1:
         raise No(f"`{BRANCH}` has {len(found)} jobs of that name in {FILE}")
     settings = settings_of(found[0], when.strftime("%Y-%m-%d"))
@@ -331,14 +413,11 @@ if __name__ == "__main__":
             sys.exit(f"{why}")
         try:
             spending_on_dev(now)
-            spending = ""
         except No as why:
-            spending = str(why)
-            print(f"no job could start: {spending}")
+            print(f"no job that names no round could start: {why}")
         for job in listed:
             try:
-                if spending:
-                    raise No(spending)
+                spending_on_dev(now, job.get("round"))
                 settings_of(job, today)
                 this_checkout(job)
                 state = "could start here"

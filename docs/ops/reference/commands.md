@@ -122,11 +122,11 @@ python3 agents/orchestrator/scheduler.py plan [--now T]           the same, and 
 python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost --job ID [--at T] [--reason WHY] [--session-ended] [--record FILE]
 python3 agents/orchestrator/scheduler.py event withdrawn --job ID --reason TEXT [--at T] [--session-ended]   takes a job out of the queue for good
 python3 agents/orchestrator/scheduler.py replay FILE              a made-up queue and a made-up day, with a made-up clock: prints every decision, writes nothing
-python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...
+python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E [--round ROUND] NAME=value ...
                                                                   a play job for `fleet.sh play JOB=ID`, written into authorized_jobs.json
 ```
 
-Options: `--queue`, `--dry-run`, `--job`, `--slot`, `--reason`, `--session-ended`, `--record`, `--branch`, `--date`, `--words`, `--expires`, `--now`, `--at`.
+Options: `--queue`, `--dry-run`, `--job`, `--slot`, `--reason`, `--session-ended`, `--record`, `--branch`, `--date`, `--words`, `--expires`, `--round`, `--now`, `--at`.
 
 ## `agents/orchestrator/seat_probe.py`
 

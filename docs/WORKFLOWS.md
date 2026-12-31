@@ -649,9 +649,10 @@ Players cost tokens: **never start one without the owner's word.**
   and ROM, with every required setting named and none of an unknown name or form. Required are, among others, until
   when sessions start (`STOP_AT`: a moment in seconds since 1970, or `0` written out for games that run to their
   end) and what one game may use (`GAME_KTOKENS`). `dev` must also record a spending approval that covers both
-  kinds of job that start players, at that moment; the approval of Dec 30 covers neither. The branch
-  ties a job to a name, not to a machine: a second clone on a branch of that name starts it too. Started again where
-  its games are, a job resumes them by their names; a machine that was replaced must put its games back first
+  kinds of job that start players, at that moment: by the entry of `spending.rounds` for the round the job names,
+  or, for a job that names none, by `spending.covers`. Today neither part covers them. The branch ties a job to a
+  name, not to a machine: a second clone on a branch of that name starts it too. Started again where its games
+  are, a job resumes them by their names; a machine that was replaced must put its games back first
   (`backup.py restore`), or its launcher starts nothing and the line ends with 4. Where the checkout holds no saved
   game of a name, the job plays that game a second time. After a change of the sources or after its last day a job
   starts nothing, and the machine reports that instead.
@@ -670,8 +671,10 @@ Players cost tokens: **never start one without the owner's word.**
   `batch-TAG.pid` (no tag: `batch-high.pid`).
 - The queue gives a failed players job no second try (`retries: 0` of `targeted-play` and `fleet-share`; the
   owner's choice of Dec 30, 2026): `event failed` stops it, and so does `event slot-lost`, also before the job has
-  started. The next `plan` prints `TICKET: ID failed 1 times (REASON) and is stopped: open a ticket for it.` The
-  orchestrator looks before anything is started again. This holds the queue only: the play line does not read the
+  started. The next `plan` prints `TICKET: ID failed 1 times (REASON) and is stopped: open a ticket for it.` and,
+  on the same line, what running the work again takes: a new entry with a new id, its own result folder if it
+  writes results, `repeat_on_purpose` and, where the job needs one, the owner's yes for it. The orchestrator looks
+  before anything is started again. This holds the queue only: the play line does not read the
   queue, so typed again it can still start an authorized job. Nothing in the repository stops the player sessions
   that a launcher which died left running (the next launcher only leaves their games alone until they end):
   `playthrough.py` ties none of them to the launcher's life, and a job stops only the sessions that "Jobs and
@@ -764,23 +767,40 @@ plans. The file starts nothing.
   running job to done or withdrawn):
   - the order is the settings' `priorities`; simulation never takes the two test slots of the pool; on this
     machine one queued job runs at a time, in that order, so here a test waits for a simulation that already runs;
-  - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated
-    yes, and one that does not run here or has model sessions also unless the recorded spending approval covers
-    it. The approval covers only what `spending.covers` names: kinds of job, a number of pool slots at once and a
-    last moment (the approval of Dec 30: `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`,
-    `story-check`, `gate-part` (one part of a check, through `pre_push.py`) and, by the owner's words of 16:25
-    UTC that day, one kind of simulator job, `sim-share` (the planner's lines, each job with its own yes), five
-    slots, until Dec 31 19:00 UTC). A job of another kind, one slot more, or a job planned or started after that
-    moment is held, with the limit named. An approval without `covers` covers nothing, and a job that already
-    runs is not stopped. The slots are counted within one queue file: what a second queue file holds is not seen.
-    A yes in the queue is the orchestrator's record of the owner's words; the script cannot know who said them;
+  - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated yes,
+    and one that does not run here or has model sessions also unless the recorded spending approval covers it. The
+    approval has two parts. `spending.covers` names kinds of job, a number of pool slots at once and a last moment,
+    or the words `no end day`. Today it names `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`,
+    `story-check` and `gate-part` (one part of a check, through `pre_push.py`), on five slots with no end day, by
+    the owner's words of Dec 30, 20:14 UTC. `no end day` may stand only beside a script-only check that is no
+    simulator's kind (even one without emulators) and no idle work, starts no players, leaves no `detached`
+    programs and has a command: beside any other kind it is a fault of the settings. Those seven pass, and so would
+    `fleet-check` and `picture-sheets`, which `covers` does not name. `spending.rounds` is a list with one entry
+    for each paid round the owner said yes to: `round`, `kinds` that `covers` does not name, `machines` (1 to
+    `pool.slots`), `until` (always a moment), `approved_on` and `owner_words`. None is recorded today. For a job
+    that needs the approval, a kind in `covers` falls under `covers`, whatever the job's round; any other kind
+    falls under the entry that names the job's round and that kind, and without one the job is held. So is a job
+    for a pool slot when its part's slots are all in use, and one planned or started after its part's last moment;
+    the line names the limit. `covers` and each round count the slots of their own jobs: a round's do not count for
+    the checks or for another round, nor theirs for it. A slot whose job falls under no part, or whose entry in the
+    queue is not whole, counts for every part. `pool.slots` holds for everything together. A fault in
+    `spending.rounds` (an entry that is not whole, two entries for one round, a kind that `covers` names too) is a
+    fault of the settings: the queue then refuses everything, free work included. A yes dated after today in an
+    entry is no such fault: it holds every job that costs tokens, those of `covers` too, and free work goes on. An
+    entry does not replace a job's own dated yes, and it lifts neither `pool.players_run_measured` nor
+    `pool.idle_simulator_allowed`. An approval without `covers` covers nothing, and a job that already runs is not
+    stopped. The slots are counted within one queue file: what a second queue file holds is not seen. Scripts from
+    before this form (TLS-216) read `no end day` as a faulty approval and refuse the whole queue. So scripts and
+    settings go to `dev` in one push, and a pool machine whose checkout has the older scripts then runs no job
+    until it has the new ones (`run_job.py --slot` takes the approval from `dev`). A yes in the queue is the
+    orchestrator's record of the owner's words; the script cannot know who said them;
   - some kinds need the owner's own yes for each job: a simulator's (`sim-share`, `idle-sim`), one that starts
     players and one with model sessions. Every other kind is a script-only check, where one yes of the owner may
     serve many jobs (`fleet-check` is one, though it also runs a short simulation). `add` writes into a job's
     `owner_yes` a `digest` of the job the yes was given for: its kind, where, command, commit, ROM, round,
     `builds_on` and the yes's `until`. A job that no longer matches its digest is held, and so is a job of those
-    first kinds whose yes has none: it is withdrawn and, with the owner's yes for it, added again (under a new
-    id, with `repeat_on_purpose`; below).
+    first kinds whose yes has none: it is withdrawn and, with the owner's new yes, added again as a new entry (a
+    new id, its own result folder if it writes results, `repeat_on_purpose`; below).
     A script-only check's yes without a digest is taken as it is. `add` refuses a yes that already holds another
     digest. A hand that writes a new digest, or takes a script-only check's away, is not stopped;
   - a yes names its last day, `until`. A job of those kinds must have it, a script-only check may. It is a day
@@ -936,23 +956,25 @@ plans. The file starts nothing.
     outside those two folders an earlier job's committed output that the commit lacks (a check's record, a saved
     run, a result table); such a job needs a slot whose branch has neither. On a slot the rule holds only once
     `reads: everything` is on `dev`, and for a job whose commit has a `run_job.py` that reads it.
-- `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...`
-  writes a play job for `fleet.sh play JOB=ID` ("Players") into `agents/orchestrator/authorized_jobs.json`, of
-  this checkout's commit and ROM, checked as the play line will check it. It refuses unless the recorded
-  spending approval covers, at that moment, both kinds of job that start players (`targeted-play`,
-  `fleet-share`), and so does the play line itself, which reads that approval from `dev` on GitHub. Neither of
-  them counts machines. The approval of Dec 30 covers neither kind, so no players job can be written or started.
-  The tool
-  cannot know the owner said the words: the orchestrator answers for that.
+- `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E [--round
+  ROUND] NAME=value ...` writes a play job for `fleet.sh play JOB=ID` ("Players") into
+  `agents/orchestrator/authorized_jobs.json`, of this checkout's commit and ROM, checked as the play line will
+  check it. It refuses unless the recorded spending approval (this checkout's) covers, at that moment, both kinds
+  of job that start players (`targeted-play`, `fleet-share`), and so does the play line itself, which reads that
+  approval from `dev` on GitHub. With `--round` the job names a paid round, and only the entry of `spending.rounds`
+  for that round covers it; without it only `spending.covers` does, which cannot name those kinds beside `no end
+  day`. Neither of them counts machines, and neither compares the round with that of a job in the queue. No paid
+  round is recorded and `covers` names neither kind, so no players job can be written or started. The tool cannot
+  know the owner said the words: the orchestrator answers for that.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.
 
 **What stays closed without the owner's yes.** This is the standing list, kept here by the owner's choice of Dec 30,
 2026. Each of these is closed until the owner's explicit, dated yes for it is there and has been checked. The
-recorded spending approval opens nothing here beyond what `spending.covers` names, and it does not replace the yes
-that a job needs of its own (above). The list is the owner's brief of Dec 30 in plain words; the owner's own words
-are kept in `agents/results/audit-dec30/ledger.md`, "What stays closed without the owner's approval (the brief of
-Dec 30, word for word)".
+recorded spending approval opens nothing here beyond what `spending.covers` and the entries of `spending.rounds`
+name, and it does not replace the yes that a job needs of its own (above). The list is the owner's brief of Dec 30
+in plain words; the owner's own words are kept in `agents/results/audit-dec30/ledger.md`, "What stays closed
+without the owner's approval (the brief of Dec 30, word for word)".
 
 - Running `agents/players/fleet.sh play`.
 - Starting a cloud job, a player job or a simulator job.

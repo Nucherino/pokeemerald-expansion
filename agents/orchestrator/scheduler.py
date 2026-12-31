@@ -7,7 +7,7 @@
     python3 agents/orchestrator/scheduler.py event started|heartbeat|done|failed|slot-lost --job ID [--at T] [--reason WHY] [--session-ended] [--record FILE]
     python3 agents/orchestrator/scheduler.py event withdrawn --job ID --reason TEXT [--at T] [--session-ended]   takes a job out of the queue for good
     python3 agents/orchestrator/scheduler.py replay FILE              a made-up queue and a made-up day, with a made-up clock: prints every decision, writes nothing
-    python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E NAME=value ...
+    python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E [--round ROUND] NAME=value ...
                                                                       a play job for `fleet.sh play JOB=ID`, written into authorized_jobs.json
 
 Nothing here starts a session, a machine or a tool, and nothing here runs by itself: `plan` prints orders, and the
@@ -46,9 +46,16 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - a yes in the queue is the orchestrator's record of the owner's words: the script cannot know who said them. The
   digest catches an entry that was changed afterwards; a hand that writes a new digest as well, or takes the
   digest of a script-only check away, is not stopped by it;
-- the spending approval covers only what its `covers` names: kinds of job, a number of pool slots at once and a
-  last moment. A job of another kind, one slot more, or a job planned or started after that moment is held, with
-  the limit. An approval without `covers` covers nothing. A job that runs already is not stopped by it;
+- the spending approval has two parts (job_auth.py, `spending_fault`). `covers` names kinds of job, a number of pool
+  slots at once and a last moment, or the words `no end day`, which are a fault of the settings unless every kind it
+  names is a script-only check (job_auth.endless). `rounds` is a list with one entry for each paid round: its name,
+  kinds that `covers` does not name, its own number of slots, its own last moment, and the owner's dated yes. A job
+  of a kind in `covers` falls under `covers`, whatever its round; any other falls under the entry that names its round
+  and its kind, and without one it is held. So is one slot more than its part allows, and a job planned or started
+  after its part's last moment, with the limit. An entry that is not whole is a fault of the settings. An approval
+  without `covers` covers nothing. A job that runs already is not stopped by it;
+- a part's slots in use are those held by jobs that fall under it: a round's do not count for the checks, nor theirs
+  for a round. A slot whose job falls under no part, or whose entry is not whole, counts for every part;
 - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit: an ancestor of
   refs/remotes/origin/dev, GitHub's `dev` as this checkout last fetched or pushed it (the local branch may hold
   merges that no machine can see; this script runs no fetch, though in a partial clone git itself fetches a commit
@@ -77,7 +84,7 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
   hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
   and after that it is stopped and the plan asks for a ticket. An own-yes kind has no retry, and settings that give
-  it one are refused: a failed paid job waits for the owner;
+  it one are refused: a failed job of a kind that needs the owner's own yes waits for the owner;
 - a job that starts players (job_auth.PLAY_KINDS) gets no pool slot while pool.players_run_measured is not true:
   no such run on a pool machine has been measured;
 - a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
@@ -128,6 +135,8 @@ NAME = r"[a-z0-9][a-z0-9._-]{0,63}"
 WORD = r"[A-Za-z0-9_./=,:+@%-]+"  # what a word of a job's command may be made of
 STATES = ("waiting", "assigned", "running", "done", "stopped", "withdrawn")
 MOST_TRIES = 9
+# the way back for work whose job is stopped or whose yes is no good any more: `add` refuses the old id and the same work
+AGAIN = "a new entry with a new id, its own result folder if it writes results, `repeat_on_purpose`"
 FAILED = ("failed", "lock-timeout", "timed-out")  # the states run_job.py records for a job that did not end well
 LOCK_SECONDS = 30  # how long a command waits for another that is writing the queue
 KEPT = ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose", "pin_slot", "owner_yes", "round", "note", "builds_on")
@@ -161,9 +170,9 @@ def dated_yes(yes, today: str) -> bool:
     return job_auth.dated_yes(yes, today)
 
 
-def spending_ok(settings: dict, kind: str, now: str) -> str:
-    """'' when the owner's spending approval is recorded in full and covers a job of this kind at this moment."""
-    return job_auth.spending_fault(settings, kind, moment(now))
+def spending_ok(settings: dict, kind: str, now: str, round_id=None) -> str:
+    """'' when the owner's spending approval is recorded in full and covers a job of this kind and round at this moment."""
+    return job_auth.spending_fault(settings, kind, moment(now), round_id)
 
 
 NAMED = ("kind", "where", "command", "commit", "rom_sha1", "round", "builds_on")  # what of a job its yes names
@@ -276,13 +285,15 @@ def settings_fault(settings) -> str:
                 return f"{where}: the kind {name} has a rest that is not a pattern: {entry['rest'][:60]}"
         if job_auth.needs_own_yes(name, kind) and (type(kind.get("retries")) is not int or kind["retries"] != 0):
             return (f"{where}: the kind {name} has retries {kind.get('retries')!r}, and a kind whose every job needs the "
-                    "owner's own yes has 0: a failed paid job waits for the owner")
+                    "owner's own yes has 0: a failed job of a kind that needs the owner's own yes waits for the owner")
     retired = settings.get("retired_profiles", [])  # left out: nothing is retired. A text or a mapping would retire nothing too
     if not isinstance(retired, list) or not all(isinstance(name, str) for name in retired):
         return f"{where}: retired_profiles is not a list of names"
     spending = settings.get("spending")
-    if isinstance(spending, dict) and spending.get("covers") is not None and job_auth.covers_fault(spending["covers"], kinds):
-        return f"{where}: {job_auth.covers_fault(spending['covers'], kinds)}"  # without covers it is no fault: it covers nothing
+    if isinstance(spending, dict):
+        why = job_auth.covers_fault(spending["covers"], kinds) if spending.get("covers") is not None else ""  # without covers it is no fault: it covers nothing
+        if why := why or job_auth.rounds_fault(spending, kinds, pool["slots"]):
+            return f"{where}: {why}"
     return ""
 
 
@@ -362,6 +373,13 @@ class Queue:
         return {job["slot"]: str(job.get("id")) for job in self.data["jobs"]
                 if isinstance(job, dict) and job.get("state") in ("assigned", "running") and type(job.get("slot")) is int}
 
+    def holders(self) -> dict[int, dict | None]:
+        """The entry behind each of the busy_slots; None for one that is not whole or not alone, whose word on what it
+        runs is not taken."""
+        together = self.not_alone()
+        return {job["slot"]: None if place in together or self.fault(job) else job for place, job in enumerate(self.data["jobs"])
+                if isinstance(job, dict) and job.get("state") in ("assigned", "running") and type(job.get("slot")) is int}
+
     def command_fault(self, job: dict) -> str:
         """'' when the job's command is one its kind may run: one of the kind's starts, word for word, and the words
         after it matching that start's pattern as a whole."""
@@ -428,7 +446,7 @@ class Queue:
             return f"it uses the tuning profile {retired[0]}, which was made for an earlier game and is retired"
         if not isinstance(job.get("key"), str) or not job["key"].strip():
             return "a job has a key that says what it measures or checks, so that nothing is asked twice"
-        if job.get("round") is not None and (not isinstance(job["round"], str) or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,31}", job["round"])):
+        if job.get("round") is not None and (not isinstance(job["round"], str) or not re.fullmatch(job_auth.ROUND, job["round"])):
             return "its round is not a round's name (small letters, digits, dots and dashes)"
         pin = job.get("pin_slot")
         if pin is not None and (type(pin) is not int or not 1 <= pin <= pool["slots"] or job["where"] != "pool"):
@@ -463,31 +481,35 @@ class Queue:
             return "its builds_on names a file twice"
         return ""
 
-    def held(self, job: dict, now: str, taken: set | None = None) -> str:
+    def held(self, job: dict, now: str, taken: dict | None = None) -> str:
         """Why a whole entry may not be planned or started; '' when it may. Anything that does not run here costs.
-        `taken`: the pool slots in use, where the plan has given some it did not record; else those the queue names."""
+        `taken`: the pool slots in use, each with its entry, where the plan has given some it did not record; else the
+        queue's holders()."""
         kind, yes = self.kind(job), dated_yes(job.get("owner_yes"), now)
         paid = job.get("where") != "here" or kind["needs_model"] is not False
-        own = job_auth.needs_own_yes(job["kind"], kind)
+        own_yes = job_auth.needs_own_yes(job["kind"], kind)
         if self.is_idle(job) and self.settings["pool"].get("idle_simulator_allowed") is not True:
             return "idle simulator work is not allowed yet (pool.idle_simulator_allowed): the owner has approved no list of it"
         if self.is_sim(job) and not yes:
             return "no simulator work without the owner's approval: the job has no dated yes of the owner"
-        if (paid or own) and not yes:
+        if (paid or own_yes) and not yes:
             return "it costs tokens (a cloud slot or model sessions) and has no dated yes of the owner"
-        if paid and spending_ok(self.settings, job["kind"], now):
-            return spending_ok(self.settings, job["kind"], now)
+        if paid and (why := spending_ok(self.settings, job["kind"], now, job.get("round"))):
+            return why
         if why := self.yes_fault(job, now):
             return why
         if job["where"] == "pool" and job["kind"] in job_auth.PLAY_KINDS and self.settings["pool"].get("players_run_measured") is not True:
             return ("no players job gets a pool slot before one such run on a pool machine was measured "
                     "(pool.players_run_measured in agents/config/resources.yaml is not true)")
         if job["where"] == "pool":
-            own = {job.get("slot")} if job.get("state") in ("assigned", "running") else set()
-            others = (set(self.busy_slots()) if taken is None else taken) - own
-            most = self.settings["spending"]["covers"]["machines"]
-            if len(others) >= most:
-                return f"the spending approval covers {most} machines at once, and {len(others)} pool slots are in use (spending.covers.machines)"
+            own_slot = job.get("slot") if job.get("state") in ("assigned", "running") else None
+            others = [other for slot, other in (self.holders() if taken is None else taken).items() if slot != own_slot]
+            part = self.part(job)
+            counted = [other for other in others if other is None or self.part(other) in (None, part)]
+            if len(counted) >= part["machines"]:
+                whose, where = ("", "spending.covers.machines") if part is self.settings["spending"]["covers"] else (f" for the round {job['round']}", "spending.rounds")
+                count = f"{len(counted)} pool slots are in use" + (" that count for it" if len(counted) < len(others) else "")
+                return f"the spending approval covers {part['machines']} machines at once{whose}, and {count} ({where})"
             if self.ask_dev and (other := not_a_commit(job["commit"])):
                 return other
             lacks = not_on_dev(job["commit"]) if self.ask_dev and kind.get("commit") != "any" else ""  # as run_job.py asks on the machine
@@ -495,13 +517,17 @@ class Queue:
                 return f"a {job['kind']} job runs on a slot only on a commit that `{job_auth.BRANCH}` holds, and {lacks}"
         return ""
 
+    def part(self, job: dict) -> dict | None:
+        """The part of a recorded spending approval that a whole entry falls under (job_auth.part_of)."""
+        return job_auth.part_of(self.settings["spending"], job["kind"], job.get("round"))
+
     def yes_fault(self, job: dict, now: str) -> str:
         """'' unless the entry's yes is not one for this job, or has ended. A job with no yes is held()'s other rules'."""
         yes = job.get("owner_yes")
         if not isinstance(yes, dict):
             return ""
         own = job_auth.needs_own_yes(job["kind"], self.kind(job))
-        again = "withdraw it and add the job again with the owner's yes for it"
+        again = f"withdraw it if it is in the queue, and add {AGAIN} and the owner's new yes; a plan that was never added is made again with a yes that is good"
         if "digest" in yes:
             if yes["digest"] != digest_of(job):
                 return f"the owner's yes was given for another job than this entry now is: {again}"
@@ -600,11 +626,12 @@ class Queue:
                               f"stop it, then `event failed --job {job['id']} --reason timed-out`{ways}")
         for job in whole:
             if job["state"] == "stopped" and not job.get("ticket_asked"):
-                orders.append(f"TICKET: {job['id']} failed {job['tries']} times ({job.get('reason', 'no reason given')}) and is stopped: open a ticket for it.")
+                orders.append(f"TICKET: {job['id']} failed {job['tries']} times ({job.get('reason', 'no reason given')}) and is stopped: open a ticket for it. "
+                              f"To run the work again: {AGAIN} and, where the job needs one, the owner's yes for it.")
                 if record:
                     job["ticket_asked"] = True
         busy = self.busy_slots()
-        taken = set(busy)
+        taken = self.holders()
         free = [slot for slot in range(1, pool["slots"] + 1) if slot not in busy]
         idle_now = sum(1 for job in whole if job["state"] in ("assigned", "running") and self.is_idle(job))
         here_now = [job["id"] for job in whole if job["where"] == "here" and job["state"] == "running"]
@@ -637,7 +664,7 @@ class Queue:
                 continue
             slot = fits[0]
             free.remove(slot)
-            taken.add(slot)
+            taken[slot] = job
             idle_now += self.is_idle(job)
             brief = "CHECKER.md" if job["kind"] == "gate-part" else "WORKER.md"  # a check machine is kept, and publishes in its own way
             orders.append(f"START: slot {slot} takes {job['id']} ({job['kind']}) at commit {job['commit'][:10]}: a session with the brief "
@@ -785,6 +812,8 @@ def replay(script: dict, settings: dict) -> list[str]:
     settings = copy.deepcopy(settings)
     for section, values in script.get("settings", {}).items():
         settings[section] = {**settings.get(section, {}), **values} if isinstance(values, dict) else values
+        if section == "spending" and isinstance(values, dict) and "covers" in values and "rounds" not in values:
+            settings[section].pop("rounds", None)  # the day has an approval of its own: the real one's rounds are no part of it
     queue, lines = Queue(copy.deepcopy(script.get("queue", {"jobs": []})), settings), []
     for step in script["steps"]:
         at = step["at"]
@@ -804,14 +833,17 @@ def replay(script: dict, settings: dict) -> list[str]:
     return lines + [f"end: {line}" for line in queue.status()]
 
 
-def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pairs: list[str], settings: dict, now: str, root: Path = REPO) -> dict:
+def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pairs: list[str], settings: dict, now: str, root: Path = REPO,
+              round_id: str | None = None) -> dict:
     """A play job for `fleet.sh play JOB=ID`, of this checkout's commit and ROM, checked as job_auth.py will check
     it, and written into this checkout's authorized_jobs.json. It reaches a machine only when the orchestrator
     pushes that file to `dev`, and it starts players there only while `dev` also records a spending approval that
-    covers players. The tool cannot know that the owner said the words: the orchestrator answers for that."""
+    covers players. Asked here of this checkout's settings: with a `round_id`, which the job then names, only that
+    round's entry of spending.rounds covers it (job_auth.play_fault). The tool cannot know that the owner said the
+    words: the orchestrator answers for that."""
     when = moment(now)
-    if job_auth.play_fault(settings, when):
-        raise No(job_auth.play_fault(settings, when))
+    if why := job_auth.play_fault(settings, when, round_id):
+        raise No(why)
     today = when.strftime("%Y-%m-%d")
     rom = root / "app/pokeemerald.gba"
     if not rom.is_file():
@@ -822,6 +854,8 @@ def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pai
         raise No("a setting is given as NAME=value, each name once")
     job = {"id": job_id, "kind": "play", "state": "authorized", "owner_yes": {"date": date, "words": words}, "expires": expires, "branch": branch,
            "commit": commit, "rom_sha1": hashlib.sha1(rom.read_bytes()).hexdigest(), "settings": values}
+    if round_id is not None:
+        job["round"] = round_id
     if not re.fullmatch(NAME, job_id):
         raise No("a job has an id of small letters, digits, dots and dashes")
     try:
@@ -871,6 +905,7 @@ def main(arguments: list[str] | None = None) -> int:
     z.add_argument("id")
     for name in ("--branch", "--date", "--words", "--expires"):
         z.add_argument(name, required=True)
+    z.add_argument("--round", help="the paid round of spending.rounds that the job belongs to")
     z.add_argument("settings", nargs="*")
     for command in (a, p, e, z):
         command.add_argument("--now" if command is not e else "--at", dest="now", default=None, help="the time, like 2026-12-30T10:00:00Z (default: now)")
@@ -882,7 +917,7 @@ def main(arguments: list[str] | None = None) -> int:
             return 0
         now = text_of(moment(args.now)) if getattr(args, "now", None) else now_text()
         if args.word == "authorize":
-            job = authorize(args.id, args.branch, args.date, args.words, args.expires, args.settings, settings, now)
+            job = authorize(args.id, args.branch, args.date, args.words, args.expires, args.settings, settings, now, round_id=args.round)
             print(f"{job['id']}: {job['games']} games on the branch {job['branch']} until {job['expires']}, written into {job_auth.FILE}. "
                   f"It can start only once that file is on `dev`, and only while `dev` records a spending approval that covers players.")
             return 0

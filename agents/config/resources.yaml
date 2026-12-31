@@ -11,23 +11,37 @@ pool:
   idle_simulator_slots: 2         # at most this many slots for approved idle simulator work (the owner, Dec 29)
   idle_simulator_allowed: false   # none starts before the owner approves a list of such work and what it may spend
   players_run_measured: false     # no players job gets a pool slot while this is not true. Changed only on the owner's dated decision, after one players' run on a pool machine was measured (TLS-131)
-# The owner's spending approval (O2, O16 and O32 in agents/results/audit-dec30/ledger.md). It covers what `covers` names and
-# nothing else: the scripts hold a job that costs tokens when its kind is another one or `until` is past, and without
-# `covers` it covers nothing. (A simulator job that runs here without model sessions is held by its own dated yes.)
-# `machines` is counted by the queue alone, within one queue file; the play line's check (job_auth.py) counts none.
-# No job starts by it alone: each still needs its own dated yes in the queue.
+# The owner's spending approval (O2, O16, O66, O82, O83 and O85 in agents/results/audit-dec30/ledger.md). It has two
+# parts, and the scripts hold a job that costs tokens when it falls under neither, or after its part's last moment.
+# `covers`: the script-only checks. Their kinds, the pool slots they may hold at once, and `until`: a moment, or the words
+#   `no end day`, which are a fault unless every kind named is a script-only check. Without `covers` nothing is covered.
+# `rounds`: one entry for each paid round (of the simulator or of players) that the owner said yes to, written from that
+#   dated yes and never without one. A job whose kind `covers` does not name is covered only by the entry that names its
+#   `round` and its kind. `machines` is 1 to pool.slots, counted apart from the checks'; `until` is always a moment. No round
+#   is recorded today: the one simulator job the owner approved has run. An entry looks like this (a comment, not a setting):
+#     rounds:
+#       - round: r9
+#         kinds: [sim-share]
+#         machines: 12
+#         until: "2027-01-09T19:00:00Z"
+#         approved_on: "2027-01-05"
+#         owner_words: "the owner's words, as they were said"
+# (A simulator job that runs here without model sessions is held by its own dated yes.) `machines` is counted by the
+# queue alone, within one queue file; the play line's check (job_auth.py) counts none.
+# No job starts by the approval alone: each still needs its own dated yes in the queue.
 spending:
   approved: true
   approved_on: "2026-12-30"
-  owner_words: "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings. | Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed. | B (best fit): this machine, then once on one cloud machine, about 0.2–0.5 million tokens; it needs the simulator job type added to your spending approval, as a reviewed change, until Dec 31 19:00 UTC. (Dec 30, 2026, 16:25 UTC: the owner's answer 4) B.)"
+  owner_words: "Best for us: Claude check VMs. I start up to 5 script-only cloud sessions through the queue, each playing 4 types at once: about 15 minutes instead of 100. Estimated 0.1-0.3M weighted tokens per machine for its caretaker. Works today. I record your dated yes and the spending approval in the settings. | Heavily recommended: scoped. The approval names what it covers (script-only check jobs, 5 machines at most, until Dec 31 19:00 UTC, marks at 150M/300M/450M) and the scripts refuse everything outside it. A small reviewed change to the settings and their check; players and simulator stay closed. | B (best fit): this machine, then once on one cloud machine, about 0.2–0.5 million tokens; it needs the simulator job type added to your spending approval, as a reviewed change, until Dec 31 19:00 UTC. (Dec 30, 2026, 16:25 UTC: the owner's answer 4) B.) | Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words on the story check after the audit, Dec 30, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. A simulator job or a player round still starts only on your own yes for that job, as you chose today; once you gave it, splitting it needs no second yes. [The option the owner chose at 20:14 UTC, as it was put to them.] Also you are not locked to 5 machines for very large simulations or player runs you should use as many VMs/sessions are allowed [The owner's own message of 20:15 UTC.] Best for us: any gate check. Any check of the push gate may run in parts on the five machines, until the approval's end day. [The option the owner chose at 20:00 UTC.]"
   allowance_checked: "not read by the session: the owner reads /usage at each mark; the session reports only that the weekly window is allowed and resets Dec 31 19:00 UTC"
   marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
   covers:
     # gate-part is a script-only check as well: it runs one part of a check of the routing table (test-routing.yaml)
     # through the gate's own script, pre_push.py, and nothing else.
-    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part, sim-share]   # script-only checks, and one kind of simulator job, sim-share (the owner, Dec 30 16:25 UTC); no players, no idle simulator work
+    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part]   # script-only checks: no simulator job, no players, no idle simulator work
     machines: 5                   # pool slots at once
-    until: "2026-12-31T19:00:00Z"
+    # the owner, Dec 30, 20:14 UTC: a long check is split across machines without asking again, with no end day
+    until: "no end day"
 machine:
   cores: 4
   emulators: 4                    # at once on one machine, every checkout and worktree counted together
@@ -55,7 +69,9 @@ groups:
 # What a job of each kind takes. minutes: after this long it has failed (state timed-out). retries: how often it goes
 # back in the queue after a failure; a failure after the last one stops the job and opens a ticket. A kind whose every
 # job needs the owner's own yes (a simulator's, one that starts players, one with model sessions; job_auth.py) has 0,
-# and scheduler.py refuses the settings otherwise: a failed paid job waits for the owner.
+# and scheduler.py refuses the settings otherwise: a failed job of a kind that needs the owner's own yes waits for the
+# owner. Every other kind is a script-only check, `build` and `fleet-check` too, though they hold the group `sim`: on a
+# pool slot each job of one still needs a dated yes in the queue, as every job there does.
 # needs_model: it starts model sessions that cost tokens, so it needs the owner's yes each time.
 # commands: what a job of the kind may run. `start`: its first words, word for word. `rest`: a pattern that all the
 # words after them, each with a space before it, must match as a whole; so no other goal, option, variable or folder

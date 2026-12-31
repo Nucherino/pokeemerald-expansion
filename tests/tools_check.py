@@ -484,6 +484,39 @@ class Fleet(Folder):
         write(self.root / "agents/config/resources.yaml", ok)  # this checkout's own copy approves: `dev` decides, not this folder
         self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, "cannot be read")
 
+    def test_play_of_a_paid_round(self) -> None:
+        """A job that names a round is covered by `dev`'s entry for that round and by nothing else; one that names none
+        is covered only by `covers`, which cannot name the players' kinds beside `no end day`."""
+        real = (REPO / "agents/config/resources.yaml").read_text()
+        entry = ('  rounds:\n    - round: r6\n      kinds: [targeted-play, fleet-share]\n      machines: 2\n'
+                 '      until: "2099-01-01T00:00:00Z"\n      approved_on: "2026-12-01"\n      owner_words: "yes, this round"\n')
+        self.assertEqual(real.count("\nmachine:\n"), 1)
+        ok = real.replace('  approved_on: "2026-12-30"\n', '  approved_on: "2026-12-01"\n').replace("\nmachine:\n", f"\n{entry}machine:\n")
+        none = "no entry covers targeted-play jobs of the round "
+        for spending, round_id, why in ((ok, "r6", None), (ok, None, "this one names no round"), (ok, "r7", none + "r7"), (ok, ["r6"], none), (ok, "", none), (real, "r6", none + "r6"),
+                                        (ok.replace("2099-01-01T00:00:00Z", "2026-12-02T00:00:00Z"), "r6", "covers the round r6 until 2026-12-02T00:00:00Z"),
+                                        (ok.replace("[targeted-play, fleet-share]", "[targeted-play]"), "r6", "no entry covers fleet-share jobs of the round r6"),
+                                        (ok.replace("[targeted-play, fleet-share]", "[fleet-share]"), "r6", none + "r6"),
+                                        (ok.replace("      machines: 2\n", "      machines: 19\n"), "r6", "no number of machines at once"),
+                                        (ok.replace("    kinds: [script-check,", "    kinds: [fleet-share,"), None, "covers fleet-share, which is not a script-only check"),
+                                        (ok.replace("job_kinds:", "other_kinds:"), "r6", "job_kinds does not have"),
+                                        (self.SPENDING, None, None), (self.SPENDING, "r6", none + "r6")):
+            with self.subTest(why=why, round=round_id):
+                for left in ("origin.git", ".git", "agents/orchestrator/authorized_jobs.json", "agents/config/resources.yaml"):
+                    path = self.root / left
+                    shutil.rmtree(path) if path.is_dir() else path.unlink(missing_ok=True)
+                self.authorize(spending=spending, **({} if round_id is None else {"round": round_id}))
+                listed = subprocess.run([sys.executable, str(self.root / "agents/orchestrator/job_auth.py"), "list"], capture_output=True, text=True, env={**os.environ, **GIT_ENV})
+                done = self.fleet("play", "JOB=r6-fire")
+                if why:
+                    self.assert_no_players(done, 3, why)
+                    self.assertRegex(listed.stdout, rf"(?m)^r6-fire: no: .*{re.escape(why)}")
+                    continue
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                self.assertIn("r6-fire: could start here\n", listed.stdout)
+                self.started.unlink()
+                shutil.rmtree(self.root / "agents/results")
+
     def test_play_from_a_checkout_that_is_not_the_jobs(self) -> None:
         self.authorize()
         cases = {"another machine's branch": lambda: git(self.root, "checkout", "-q", "-b", "claude/other"),

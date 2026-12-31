@@ -275,6 +275,23 @@ class Reference(unittest.TestCase):
         shown = {row[0]: [row[place] for place in at] for row in rows if row[0] in ("`script-check`", "`whole`", "`held`")}
         self.assertEqual(shown, {"`script-check`": ["-", "-"], "`whole`": ["`any`", "`everything`"], "`held`": ["`on dev`", "-"]})
 
+    def test_both_parts_of_the_spending_approval(self) -> None:
+        page, file = "queue-and-locks.md", "agents/config/resources.yaml"
+        self.assertIn("\nNo paid round is recorded (`spending.rounds`).\n", self.written()[page])
+        self.assert_changes(page, file, 'until: "2026-12-31T19:00:00Z"', "until: no end day", "| Until | no end day |")
+        self.assert_changes(page, file, "machine:\n", """  rounds:
+    - round: r9
+      kinds: [sim-share, idle-sim]
+      machines: 12
+      until: "2027-01-08T19:00:00Z"
+      approved_on: "2027-01-05"
+      owner_words: "Words that stay in the settings."
+machine:
+""", "| `r9` | `sim-share`, `idle-sim` | 12 | 2027-01-08T19:00:00Z | 2027-01-05 |")
+        text = self.written()[page]
+        self.assertNotIn("Words that stay", text)
+        self.assertNotIn("No paid round", text)
+
     def test_a_changed_ticket_state(self) -> None:
         self.assert_changes("ticket-states.md", "agents/tickets/ticket.py", 'HELD = ["blocked"]', 'HELD = ["blocked", "complete"]',
                             "step 2, held, closed")

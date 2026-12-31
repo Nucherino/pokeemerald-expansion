@@ -3,9 +3,9 @@
 Find the action in the table before you do it. "The owner" means the owner's own dated word, given for this
 action. What does not count as a yes:
 [guide 14, escalate owner-gated work](../how-to/14-escalate-owner-gated-work.md), "Preconditions". The list of
-what stays closed without a yes is in [the ledger](../../../agents/results/audit-dec30/ledger.md), section 4,
-"What stays closed without the owner's approval". It wins over "built without asking" below. If in doubt, ask
-the orchestrator.
+what stays closed without a yes is in [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks"; the owner's own
+words for it are in [the ledger](../../../agents/results/audit-dec30/ledger.md), section 4. It wins over "built
+without asking" below. If in doubt, ask the orchestrator.
 
 ## The table
 
@@ -18,6 +18,7 @@ the orchestrator.
 | A round of a team | owner | no field of its own | no script; [`agents/teams/README.md`](../../../agents/teams/README.md), "A round" |
 | Other tokens beyond the session: a cloud session or agents outside the queue (such as the seat probe) | owner, each on its own exact request | ledger, section 4 (O10, O12, O18) | no script checks for a yes |
 | Record what may be spent | owner | `agents/config/resources.yaml`, `spending` | `agents/orchestrator/job_auth.py`, `spending_fault`: whole and covering |
+| Record a paid round (its kinds, machines and last moment) | owner, each round | `resources.yaml`, an entry of `spending.rounds` | `job_auth.py`, `rounds_fault`: whole; not that the owner said it |
 | A queue job on a cloud slot, or with model sessions | owner, each job; spending approval too | the job's `owner_yes` in the queue | `agents/orchestrator/scheduler.py`, `held` |
 | A simulator job in the queue | owner, each job | the job's `owner_yes` in the queue | `scheduler.py`, `held` |
 | Idle simulator work | owner, a list of such work | `resources.yaml`, `pool.idle_simulator_allowed` | `scheduler.py`, `held` |
@@ -44,26 +45,26 @@ the orchestrator.
 ## What is in force today
 
 Run these at the repository's root. They only read. Lines 1, 2 and 5 read your checkout; lines 3, 4 and 6 read
-`dev` as last fetched.
+`dev` as last fetched. Line 2 also prints each recorded paid round, `- round: NAME`, with its own last moment.
 
 ```
 grep -e "^  approved:" -e "^  approved_on:" agents/config/resources.yaml
-grep -e "^    kinds:" -e "^    machines:" -e "^    until:" agents/config/resources.yaml
+grep -E "^ +(- round|kinds|machines|until):" agents/config/resources.yaml
 git show origin/dev:agents/config/resources.yaml | grep -e "^  approved:" -e "^  marks:"
 git show origin/dev:agents/orchestrator/authorized_jobs.json | grep '"jobs"'
 python3 agents/orchestrator/check_config.py | grep "settings.json"
 git show origin/dev:.claude/settings.json | sha1sum
 ```
 
-On Dec 30 at 21:15 UTC, with `dev` at b1c92487 (lines 3, 4, 6) and a checkout that holds TLS-212 (lines 1, 2, 5),
-they printed what follows (comments cut at `...`).
+On Dec 30 at 21:15 UTC, with `dev` at b1c92487 (lines 3, 4, 6) and a checkout that holds TLS-212 (line 5), and in a
+checkout that holds TLS-216 (lines 1, 2; Dec 31), they printed what follows (comments cut at `...`).
 
 ```
   approved: true
   approved_on: "2026-12-30"
-    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part, sim-share]   # ...
+    kinds: [script-check, build, unit-tests, smoke, play-checks, story-check, gate-part]   # ...
     machines: 5                   # pool slots at once
-    until: "2026-12-31T19:00:00Z"
+    until: "no end day"
   approved: true
   marks: [150000000, 300000000, 450000000]   # weighted tokens at which the orchestrator stops and asks
  "jobs": []
@@ -73,7 +74,7 @@ b5cd898327a430f1eee888e0da1654409b0027de  -
 
 | Fact | What it means |
 |---|---|
-| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks and the simulator job kind `sim-share` (each job with its own dated yes), no players, no idle simulator work; ends at `until` |
+| Spending approval, your checkout (lines 1, 2) | `approved: true`: recorded; script-only checks on five slots, `no end day`; no `- round:`, so no paid round is recorded: no simulator job on a slot and no players are covered |
 | Spending approval, `dev` (line 3) | `approved: true`: `dev` records it; `approved: false`: it does not |
 | Players' jobs, `dev` (line 4) | `"jobs": []`: none is authorized; the list is read from `dev` each time the play line asks |
 | The play line (line 5) | the settings allow no command: the check's line says `0 faults`. The play line's own check of an authorized job (`job_auth.py`) is the gate |
