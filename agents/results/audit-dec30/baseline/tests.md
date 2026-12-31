@@ -420,6 +420,24 @@ machine, in 97. "Quiet": agents of the audit read documents beside it; no other 
 | S-PLAY | `double-ko`: `uv run tests/play/check_double_ko.py` | M, quiet | 09:45:48, 09:46:05 | none (a script) | **passed**, exit 0, 16.7 s | `agents/results/checks/a5f4a65498fb3f0c70a723d48c17e64f3286bbad/double-ko.json` | none |
 | S-PLAY | `story`: `uv run tests/play/story_check.py -j 4` | M, quiet | 09:46:05, 11:23:30 | none (a script) | **passed**, exit 0, 5845.1 s | `agents/results/checks/a5f4a65498fb3f0c70a723d48c17e64f3286bbad/story.json` | none |
 
+**The fifth landing, the second push: `4233568a`** (Dec 31; the main checkout; started 11:48:04, ended 11:59:58 UTC). Documents
+and records only, so the gate asked ten of the nineteen checks. Two runs before it, at `2b3b4420` and `a9296f93`, were
+stopped by the orchestrator (11:42 and 11:47) for corrections of the pages; four checks had passed in each, none had failed,
+and their records are not kept:
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, quiet | 11:48:04, 11:48:05 | none (a script) | **passed**, exit 0, 0.3 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, quiet | 11:48:05, 11:48:08 | none (a script) | **passed**, exit 0, 2.7 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, quiet | 11:48:08, 11:48:08 | none (a script) | **passed**, exit 0, 0.6 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, quiet | 11:48:08, 11:48:10 | none (a script) | **passed**, exit 0, 1.2 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, quiet | 11:48:10, 11:57:42 | none (a script) | **passed**, exit 0, 572.3 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/orchestrator-tests.json` | none |
+| S-TOOLS | `tools`: `python3 tests/tools_check.py` | M, quiet | 11:57:42, 11:59:01 | none (a script) | **passed**, exit 0, 78.8 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/tools.json` | none |
+| S-SIM | `sets`: `python3 agents/sim/check_sets.py` | M, quiet | 11:59:01, 11:59:02 | none (a script) | **passed**, exit 0, 0.4 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/sets.json` | none |
+| S-SIM | `sim-tests`: `python3 -m unittest discover -s agents/sim/tests` | M, quiet | 11:59:02, 11:59:02 | none (a script) | **passed**, exit 0, 0.6 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/sim-tests.json` | none |
+| S-CAL | `calibration-tests`: `python3 -m unittest discover -s agents/sim/calibration/tests` | M, quiet | 11:59:02, 11:59:05 | none (a script) | **passed**, exit 0, 2.2 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/calibration-tests.json` | none |
+| S-CAL | `calibration-check`: `python3 agents/sim/calibration/check.py` | M, quiet | 11:59:05, 11:59:58 | none (a script) | **passed**, exit 0, 53.4 s | `agents/results/checks/4233568a6e2c61044cec9580011db67b3db6f50d/calibration-check.json` | none |
+
 ## 2. The audit's inspections (no file changed)
 
 | Team | Ticket | Test | Preconditions | Where | Start, end | Tokens | Result | Evidence | Failure class | Reviewer | QA |
