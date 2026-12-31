@@ -475,7 +475,10 @@ class Routing(unittest.TestCase):
                      "app/src/metatile_behavior.c", "app/include/constants/metatile_behaviors.h", "app/include/constants/event_objects.h",
                      "app/include/constants/species.h", "app/include/constants/monotype_quests.h", "app/src/battle_script_commands.c",
                      "app/src/data/wild_encounters.json", "app/src/data/region_map/region_map_sections.json",
-                     "app/src/monotype/data/bosses.h", "app/src/monotype/data/rivals.h"):
+                     "app/src/monotype/data/bosses.h", "app/src/monotype/data/rivals.h",
+                     # what the check's command runs: its test files and the scripts they import
+                     *(f"agents/orchestrator/tests/test_{name}.py" for name in ("level_curve", "map_check", "map_sketch", "map_table")),
+                     *(f"agents/orchestrator/{name}.py" for name in ("level_curve", "map_check", "map_sketch", "map_table", "digest", "team_digest"))):
             with self.subTest(path=path):
                 self.assertIn(path, FILES)
                 self.assertIn("game-tables", needs(path))
