@@ -53,3 +53,4 @@ The sentences go where each rule lives; the older sentences go.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
 - 2026-12-31, orchestrator: review to complete. a ticket of documents closes on the reviewer's word
+- 2026-12-31, orchestrator: Correction of the line above that speaks of 13:16 UTC: the owner had not been shown those words then; the ledger holds the owner's answers this ticket rests on. See DOC-055's Log and the ledger of the audit, section 12, 'What was never sent' (Dec 31, 16:28 UTC).

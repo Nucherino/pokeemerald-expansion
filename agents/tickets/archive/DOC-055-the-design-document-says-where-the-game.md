@@ -51,3 +51,4 @@ A section "Where the game is going" in `docs/DESIGN.md`, after "The game", word 
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
 - 2026-12-31, orchestrator: review to complete. a ticket of documents closes on the reviewer's word
+- 2026-12-31, orchestrator: Correction of the lines above (Dec 31, 16:28 UTC): the text was NOT shown to the owner at 13:16 UTC. The conversation's own record holds no message with it, so the condition of O118 ('I show you the exact text here before it goes in') was not kept. It went to the owner word for word at 16:28 UTC, with the question whether it stays, is worded anew or comes out. The ledger of the audit, section 12, 'What was never sent'.
