@@ -120,7 +120,7 @@ writes).
 | `implementing` | one builder is on it | `testing`, or back to `approved` | its tests named |
 | `testing` | built; its checks are run | `review`, or back to `implementing` | a reviewer who is not the builder; once the Log holds a verdict, the reviewer's for `--commit` |
 | `review` | waits for the reviewer and the orchestrator | `complete`, or back to `implementing` | the reviewer named, not the builder; why (`--why`); once the Log holds a verdict, the reviewer's and QA's for `--commit`; QA's `ready`, unless every path is a document or a record ("When QA is asked") |
-| `complete` | merged into `dev`, documents updated | | |
+| `complete` | merged into `dev`, documents updated (in an audit: "When QA is asked") | | |
 | `rejected` | not a fault, a duplicate, or the owner said no | | from any state before `testing`, or from `review` (held from one of these too); why |
 | `blocked`, `deferred` | set aside: something else must happen first, or not now | back to the state it was in, or `rejected` if that state could be | why |
 
@@ -179,6 +179,9 @@ in whatever letter case (the role, command and skill files there steer the agent
 and nor is a pattern that stops inside that name (`.cl*.md`). Everything else asks for QA: a script, a settings file, a
 test, a file of the game, a folder or pattern that can hold one, and paths that are `-`, `unknown` or cannot be read. QA's
 line is a verdict, so the reviewer's is then asked too. The refusal names the words that record it.
+
+In an audit a ticket closes on QA's word on the audit's branch (the owner, Dec 30, 2026): the change need not be on
+`dev` first, and the audit's report lists what has landed on `dev`.
 
 The QA seat is never a ticket's builder or reviewer. Its name is `qa-release`, alone or with a number after it;
 capitals, marks, spaces and a "the" before it change nothing. `set` refuses the name. `move ID complete`, where it

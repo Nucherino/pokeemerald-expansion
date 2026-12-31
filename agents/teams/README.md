@@ -80,8 +80,8 @@ sessions and scheduled tasks, which every role file withholds
   a session that began after the role files got their line (measured on a scratch project; the first act of the next
   session is one probe with the real tools). An agent started without a role file, such as a reviewer in a workflow
   or the general-purpose agent above, is offered them.
-- Every agent has a shell, and a shell can run any command on the machine: the emulator, the `claude` program
-  itself, and the players' launcher, which starts paid sessions. The project's settings (`.claude/settings.json`) let
+- Every agent but a player and an interviewer (below) has a shell, and a shell can run any command on the machine:
+  the emulator, the `claude` program itself, and the players' launcher, which starts paid sessions. The project's settings (`.claude/settings.json`) let
   no command run without a question (the owner's yes of Dec 30; until then they let `agents/players/fleet.sh play` run
   so, for the fleet's machines). That rule does not reach a machine's own `settings.local.json` in `.claude/`, a
   user's own settings or a session's permission mode, and a session whose mode does not ask can still run that
@@ -94,10 +94,11 @@ sentence in its role file or brief, and "players only on the owner's word"): not
 tightly: `playthrough.py` starts it with no tools but the game's (the list is in the script, and a novice gets no
 type chart), and the interviewer with none at all.
 
-**What every seat is told about commands that work through a folder.** Every agent has a shell, so every role file
-holds the paragraph below (the owner's yes of Dec 30). Its words are kept in `check_config.py` (`FOLDER_RULE`), which
-fails when a role file in `.claude/agents/` or this guide does not hold them word for word, as a paragraph of their
-own. An agent started without a role file has them only if its brief says so.
+**What a role file tells its seat about commands that work through a folder.** Every role file holds the paragraph
+below (the owner's yes of Dec 30). The orchestrator, the player, the interviewer and the caretaker have no role file
+("The seats"); a player and an interviewer have no shell either (above). The paragraph's words are kept in
+`check_config.py` (`FOLDER_RULE`), which fails when a role file in `.claude/agents/` or this guide does not hold them
+word for word, as a paragraph of their own. An agent started without a role file has them only if its brief says so.
 
 A command that works through a folder and everything below it (`chmod -R`, `rm -r`, `find` with `-delete` or `-exec`,
 `git clean`, and any other like them) is run only with an absolute path that begins with your own scratch folder or
@@ -136,13 +137,16 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
 | player-experience.interviewer | Haiku, medium effort | none |
 | caretaker | Haiku, medium effort | none |
 
+A seat that has never worked is kept, and gets a first small task in the next round of its team, so that there is a
+number for it (the owner, Dec 30, 2026). This starts no round: a round starts on the owner's word.
+
 ## A round
 
 1. The owner names the team (and the budget, if any).
 2. The orchestrator starts one `team-lead` with the team's name and the round's question.
 3. The lead works through its brief, cheapest source first, and ends its report with a proposals file (`agents/tickets/README.md`); the orchestrator saves it and files it with `ticket.py propose`, which numbers the tickets. If it needs players, it says how many and why; the orchestrator asks the owner.
 4. The orchestrator checks the proposed tickets (real? a duplicate? already known not to be a fault?), brings the owner those marked **Owner** and records each yes with its day and words (`ticket.py yes`); a ticket that needs one does not become `approved` without it.
-5. Approved tickets go to coders: one ticket to a coder, each in its own git worktree. Several coders work at once only when the paths their tickets name do not overlap, three at most on one machine (the build needs its four cores). Those three are coders: a coder that puts a review's findings right is one of them. Writers of documents (the doc-keeper seat) work beside them, each in a worktree of its own, while no file of a writer's is a coder's or another writer's (the owner's decision, Dec 30). Reviewers and QA change nothing and are not counted. The orchestrator keeps the count.
+5. Approved tickets go to coders: one ticket to a coder, each in its own git worktree. Several coders work at once only when the paths their tickets name do not overlap, three at most on one machine (the build needs its four cores). Those three are coders: a coder that puts a review's findings right is one of them. Writers of documents (the doc-keeper seat) work beside them, each in a worktree of its own, while no file of a writer's is a coder's or another writer's (the owner's decision, Dec 30). The documents of one batch have one writer at a time, and one reviewer reads them (the owner, Dec 30, 2026). Reviewers and QA change nothing and are not counted. The orchestrator keeps the count.
    `sh agents/teams/worktree.sh ID` makes the folder with the finished build in it. It refuses when that build is not of
    the commit (a change or a new file under `app/` not committed, a file there newer than the ROM, a file taken out
    of `app/` by a commit made after the ROM was written, or a ROM older than the folder's own log of commits) and says
@@ -153,7 +157,7 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
    ([`agents/tickets/README.md`](../tickets/README.md), "A verdict and its commit"). A ticket names its builder,
    its reviewer and its paths before it is built; the tool refuses one name as both and a second ticket on a path
    that is being built.
-6. A `code-reviewer` that did not build the change reads it against its ticket and tries to make it fail; the orchestrator decides on its findings and has them fixed (its own work gets the same review). Before the change goes to `dev`, `python3 agents/orchestrator/pre_push.py` runs the checks its paths need and keeps their records, and the hook asks for them ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change"). The records are for one commit, so the work reaches `dev` by fast-forward; a merge commit needs the checks run again for itself. `qa-release` checks a merged batch in a checkout of its own; a ticket closes only on its `ready`, unless every path of it is a document or a record ([`agents/tickets/README.md`](../tickets/README.md), "When QA is asked"). `dev` goes to `master` once for a batch, checked by the same gate; GitHub refuses a force-push to either branch and its deletion, and GitHub's own checks are off ("The checks on GitHub"). A `doc-keeper` is started if documents were not updated with the change.
+6. A `code-reviewer` that did not build the change reads it against its ticket and tries to make it fail; the orchestrator decides on its findings and has them fixed (its own work gets the same review). Before the change goes to `dev`, `python3 agents/orchestrator/pre_push.py` runs the checks its paths need and keeps their records, and the hook asks for them ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md), "Which checks for which change"). The records are for one commit, so the work reaches `dev` by fast-forward; a merge commit needs the checks run again for itself. Once after each batch's merges and before QA, the orchestrator runs the whole folder of its own tests (`python3 -m unittest discover -s agents/orchestrator/tests`: a script, no tokens, six to nine minutes); the push gate at the landing stays the last line of defence (the owner, Dec 30, 2026). Three tests of that folder depended on what else the machine ran (a simulator job's and a players' job's in the queue's tests, and the lock's status text in `test_locks.py`): until TLS-127 is on `dev`, each record names the three, they are run alone once the machine is quiet, and merges go on (the owner, Dec 30, 2026). The orchestrator's own practice, not the owner's ruling: a test later found to depend on what else runs on the machine is treated the same way until a ticket has put it right. `qa-release` checks a merged batch in a checkout of its own; a ticket closes only on its `ready`, unless every path of it is a document or a record ([`agents/tickets/README.md`](../tickets/README.md), "When QA is asked"). `dev` goes to `master` once for a batch, checked by the same gate; GitHub refuses a force-push to either branch and its deletion, and GitHub's own checks are off ("The checks on GitHub"). A `doc-keeper` is started if documents were not updated with the change.
 7. The round's cost and yield go into [`../results/rounds.md`](../results/rounds.md): tokens, tickets filed, tickets that were real.
 
 ## Rules that keep the cost down
@@ -174,5 +178,5 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
 4. **Pictures go to an inspector**, a sheet at a time, and come back as a list. A lead cannot start one: it names the sheets and what to look for, and the orchestrator starts the inspector and hands the lead its list. A lead that opens sheets itself fills its context.
 5. **Every game starts at the beginning.** The launcher cannot start a new game from a save; `--until N` ends one early, at N Badges. A finished game in `agents/saved_runs` can be restored and looked at (`uv run agents/players/backup.py restore RUN`). Starting from a save at a Badge is planned, not built.
 6. **One ticket per fault.** Search before proposing; a repeat raises `seen`. A team whose round brings mostly repeats sleeps until the game changes.
-7. **Caps.** Every role has a turn limit in its definition. A lead or coder that reaches it reports what it has; it is not restarted on the same question without a narrower one.
+7. **Caps.** Every role has a turn limit in its definition (`maxTurns`), and these bounds stay. An agent ended at its bound hands in no report; it is not restarted on the same question without a narrower one. The orchestrator splits a big documents ticket into parts for writers one after another (the owner, Dec 30, 2026).
 8. **Record it.** Tokens per ticket (`tokens` in the ticket) and per round (`rounds.md`), so the next decision has numbers. The session's own agents (leads, coders, reviewers) are counted by `agents/orchestrator/agent_cost.py` (`--session FILE` adds the orchestrator's own turns); a round's players are separate sessions, most of a round's cost, and `playthrough.py` counts them itself (`ktok` in the report it prints, `ktokens` in `agents/results/playthrough_runs.csv`, which holds only the games on the machine that wrote it). The interviewers add theirs to a file `interview_cost.csv` in the results folder of the machine that asked (`interview.py`). `aggregate.py ROUND --from-branch` takes each machine's rows of both files, and the round's manifest totals them (`docs/WORKFLOWS.md`, "A round's evidence"). The fleet machines' own sessions are counted from the round's `caretakers.json`, which the orchestrator writes by hand when it ends each one; where the manifest says `unknown` for them, `rounds.md` gives them as an estimate. All weight tokens as the allowance does.

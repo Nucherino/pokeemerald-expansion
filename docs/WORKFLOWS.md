@@ -916,6 +916,30 @@ plans. The file starts nothing.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.
 
+**What stays closed without the owner's yes.** This is the standing list, kept here by the owner's choice of Dec 30,
+2026. Each of these is closed until the owner's explicit, dated yes for it is there and has been checked. The
+recorded spending approval opens nothing here beyond what `spending.covers` names, and it does not replace the yes
+that a job needs of its own (above). The list is the owner's brief of Dec 30 in plain words; the owner's own words
+are kept in `agents/results/audit-dec30/ledger.md`, "What stays closed without the owner's approval (the brief of
+Dec 30, word for word)".
+
+- Running `agents/players/fleet.sh play`.
+- Starting a cloud job, a player job or a simulator job.
+- A paid trial run of players or of the simulator (the brief's "Phase 7 paid validation"): a trial is a paid run
+  like any other.
+- Changing `.claude/settings.json`.
+- Changing what decides which jobs `fleet.sh play` may start players for: today the line's own check and the list
+  `agents/orchestrator/authorized_jobs.json` ("Players").
+- Changing the game, the ROM, the simulator's hashed files, the calibration data, saved games or stored results,
+  which the audit of Dec 30 to 31 froze. That freeze was the audit's; what holds at all times is in `CLAUDE.md`,
+  "Who decides", for the game and in `tests/evidence_check.py` for stored files.
+- Turning GitHub's checks on, or changing the branch protection.
+- Authorizing a new round of players.
+- Deciding a point of the game's design that is the owner's (`CLAUDE.md`, "Who decides").
+
+An approval is never read from an earlier recommendation, an empty or permissive configuration, a ticket marked
+ready, a dry run that passed, an agent's suggestion, an earlier conversation or an allowance that is there to use.
+
 ## A round's evidence
 
 One folder per round: `agents/results/rounds/ROUND/`. Its `round.json` (written by the orchestrator) says what was
@@ -1214,6 +1238,16 @@ rates.
 after a change to the look.
 
 ## Release
+
+A release is made only from a commit at which all of the push gate's checks (19 today) passed, none left out (the
+owner, Dec 30, 2026). The rule makes no release: that still takes the owner's word (step 5). To see that a commit
+meets it, check it out and run `python3 agents/orchestrator/pre_push.py --base e3efcd91~1`. The base is the commit
+before the one that added `agents/config/test-routing.yaml`: a base without that table asks for every check, whatever
+changed since. A check whose whole passing record the branch holds is not run again, and one that was left out with
+`--skip` is run. A set of part records does not count with this base: a check that passed in parts (the story check)
+is run again as a whole, and its new whole record is then judged alone, also when it fails ("Which checks for which
+change"). The last line has to count every check as passed (`19 of 19 checks passed for ...`). With `--list` added,
+the command only names the checks and runs none.
 
 1. `make release -j4` writes `app/pokeemerald-release.gba`.
 2. Smoke-test it: in `app/`, copy `pokeemerald-release.{gba,elf,map}` over `pokeemerald.{gba,elf,map}` (keep the
