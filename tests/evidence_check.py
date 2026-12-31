@@ -77,6 +77,9 @@ ALLOWED = {
     # The documents of the audit of Dec 30, rewritten as it goes. These lines go when that audit ends.
     **{f"agents/results/audit-dec30/{name}": ("differs", "Dec 30", "the audit of Dec 30 is still writing it")
        for name in ("ledger.md", "plan.md", "registry.md", "risks.md", "baseline/tests.md")},
+    # The brief of the simulator's first cloud pass (Dec 29), in the calibration folder. The owner, Dec 30: "The sentence
+    # is corrected with your yes for that one file, and the evidence check is told to allow it, as a reviewed change."
+    "agents/sim/calibration/MACHINE.md": ("differs", "Dec 30", "it no longer asks a machine for a message"),
 }
 # Records written after the audit's commit and kept as they are: path -> the id git gives its bytes
 # (`git hash-object PATH`). A new one is reported missing in the last commit until it is committed.

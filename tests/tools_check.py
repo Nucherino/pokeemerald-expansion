@@ -2301,6 +2301,41 @@ class Evidence(Folder):
         code, said = self.check()
         self.assertEqual(code, 0, said)
 
+    def test_the_first_pass_s_brief_may_differ_and_no_file_beside_it(self) -> None:
+        brief, beside = "agents/sim/calibration/MACHINE.md", "agents/sim/calibration/targets.json"
+        write(self.repo / brief, "kept\n")
+        write(self.repo / beside, "kept\n")
+        before, self.base = self.base, commit_all(self.repo)
+        write(self.script, self.script.read_text().replace(before, self.base))  # it stands in for the audit's commit
+        write(self.repo / brief, "corrected\n")
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+        self.assertIn("10 stored files", said)  # the brief and the file beside it are both held
+        commit_all(self.repo)
+        code, said = self.check()
+        self.assertEqual(code, 0, said)
+        for name in ("agents/results/sim.csv", "agents/saved_runs/run/game.sav", beside, "agents/sim/sim.py"):
+            write(self.repo / name, "other\n")
+        self.found("changed: agents/results/sim.csv", "changed: agents/saved_runs/run/game.sav", f"changed: {beside}",
+                   "changed: agents/sim/sim.py")
+
+    def test_the_list_of_what_may_differ_is_this_one(self) -> None:
+        spec = importlib.util.spec_from_file_location("evidence_listed", self.script)  # the real script's ALLOWED
+        checked = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checked)
+        self.maxDiff = None
+        self.assertEqual({path: entry[0] for path, entry in checked.ALLOWED.items()}, {
+            "agents/results/rounds.md": "grows",
+            "agents/results/gym_attempts.csv": "grows",
+            "agents/results/playthrough_runs.csv": "grows",
+            "agents/results/audit-dec30/ledger.md": "differs",
+            "agents/results/audit-dec30/plan.md": "differs",
+            "agents/results/audit-dec30/registry.md": "differs",
+            "agents/results/audit-dec30/risks.md": "differs",
+            "agents/results/audit-dec30/baseline/tests.md": "differs",
+            "agents/sim/calibration/MACHINE.md": "differs",
+        })
+
     def test_ticket_with_lines_added(self) -> None:
         (self.repo / self.TICKET).unlink()  # reopened: it moves out of archive/
         write(self.repo / self.TICKET.replace("archive/", ""),
