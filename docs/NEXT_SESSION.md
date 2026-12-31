@@ -438,6 +438,11 @@ players drop a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows 4, 6 and 7)
    recommended):* yes. *B:* leave it; they stay on the session's branch until a round ends. *C:* store lists
    as pages of text." (TLS-294.) Without an answer: work by B.
 
+Questions 6 and 7 stand in `docs/HANDOFF.md`, "Open with the owner", each with its three choices. They are about two
+texts that went in on Dec 31 before the owner had seen them: the section "Where the game is going" of `docs/DESIGN.md`,
+and the new lines of `CLAUDE.md`. If they are still open, ask them first. Until an answer both hold as they are written,
+and you change nothing in them.
+
 ### Player and simulator authorization
 
 First use existing player evidence. Propose a study only where it helps to judge story pacing, navigation, repetition,
