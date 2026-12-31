@@ -42,6 +42,14 @@ spending:
     machines: 5                   # pool slots at once
     # the owner, Dec 30, 20:14 UTC: a long check is split across machines without asking again, with no end day
     until: "no end day"
+  # one paid round: the trial of three short games (TLS-286). The entry leaves this file when the trial is over.
+  rounds:
+    - round: trial-dec31
+      kinds: [targeted-play, fleet-share]
+      machines: 1
+      until: "2026-12-31T19:00:00Z"
+      approved_on: "2026-12-31"
+      owner_words: "Heavily recommended: 3 short games. Three types, only to the 2nd Badge. Shows that starting, saving, questions and collecting work before your next session relies on them. [Dec 31, 2026, 12:16 UTC: the owner's answer to: Shall three real games run today as a trial, on one cloud machine, once the tools are finished?] | Heavily recommended: Haiku, high. Haiku at high effort plays all three. [Dec 31, 2026, 12:43 UTC: the owner's answer for the trial of three games, one cloud machine, to the 2nd Badge, each game limited to 2.5 million tokens, valid today only.]"
 machine:
   cores: 4
   emulators: 4                    # at once on one machine, every checkout and worktree counted together

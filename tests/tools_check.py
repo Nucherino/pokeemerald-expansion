@@ -488,7 +488,8 @@ class Fleet(Folder):
     def test_play_of_a_paid_round(self) -> None:
         """A job that names a round is covered by `dev`'s entry for that round and by nothing else; one that names none
         is covered only by `covers`, which cannot name the players' kinds beside `no end day`."""
-        real = (REPO / "agents/config/resources.yaml").read_text()
+        # without the paid rounds it may hold: this test puts in its own
+        real = re.sub(r"(?ms)^  rounds:\n.*?(?=^machine:\n)", "", (REPO / "agents/config/resources.yaml").read_text())
         entry = ('  rounds:\n    - round: r6\n      kinds: [targeted-play, fleet-share]\n      machines: 2\n'
                  '      until: "2099-01-01T00:00:00Z"\n      approved_on: "2026-12-01"\n      owner_words: "yes, this round"\n')
         self.assertEqual(real.count("\nmachine:\n"), 1)
@@ -556,9 +557,15 @@ class Fleet(Folder):
                 else:
                     self.assert_no_players(done, 3, why)
 
-    def test_the_real_list_authorizes_nothing_yet(self) -> None:
-        jobs = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())
-        self.assertEqual(jobs["jobs"], [])
+    def test_the_real_list_authorizes_the_trial_and_nothing_else(self) -> None:
+        """TLS-286: three games to the 2nd Badge, on Dec 31, 2026 only. When the trial is over the list is empty again."""
+        (job,) = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())["jobs"]
+        self.assertEqual((job["id"], job["round"], job["branch"], job["games"], job["owner_yes"]["date"], job["expires"]),
+                         ("trial-dec31", "trial-dec31", "claude/trial-dec31", 3, "2026-12-31", "2026-12-31"))
+        settings = {"MODEL": "haiku", "EFFORT": "high", "LEVELS": "average", "STARTERS": "0", "J": "3", "GAME_KTOKENS": "2500", "END_BADGE": "2"}
+        self.assertEqual({name: job["settings"][name] for name in settings}, settings)
+        self.assertLess(0, int(job["settings"]["STOP_AT"]))  # a moment, and before the owner's yes ends (19:00 UTC)
+        self.assertLess(int(job["settings"]["STOP_AT"]), 1798743600)
 
 
 class Batch(Folder):

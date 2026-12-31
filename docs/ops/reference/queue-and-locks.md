@@ -93,4 +93,6 @@ One checkout holds a group for one job at a time.
 
 A job of any other kind is covered only by the entry that names its round and its kind.
 
-No paid round is recorded (`spending.rounds`).
+| Paid round (`rounds`) | Kinds of job | Pool slots at once | Until | The owner's yes of |
+| --- | --- | --- | --- | --- |
+| `trial-dec31` | `targeted-play`, `fleet-share` | 1 | 2026-12-31T19:00:00Z | 2026-12-31 |
