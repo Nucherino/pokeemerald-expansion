@@ -8,12 +8,17 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-039](open/DOC-039-the-prompt-for-the-next-session-on-the-o.md) | docs | documentation | The prompt for the next session, on the owner's own draft | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
 
-## Implementing (2)
+## Testing (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [DOC-048](open/DOC-048-two-sentences-and-one-picture-that-the-l.md) | docs | documentation | Two sentences and one picture that the last readers found incomplete | normal | 1 | small |  | orchestrator |  |
+
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [DOC-048](open/DOC-048-two-sentences-and-one-picture-that-the-l.md) | docs | documentation | Two sentences and one picture that the last readers found incomplete | normal | 1 | small |  | orchestrator |  |
 
 ## Approved (33)
 

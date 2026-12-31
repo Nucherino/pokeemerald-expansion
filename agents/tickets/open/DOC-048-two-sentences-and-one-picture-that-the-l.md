@@ -3,7 +3,7 @@ id: DOC-048
 team: docs
 owner_team: documentation
 title: Two sentences and one picture that the last readers found incomplete
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -47,3 +47,4 @@ one box is added between the coder and the orchestrator.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of documents that changes no rule (the owner's O29): three places say less than the repository does
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. three small corrections written by the orchestrator itself at the audit's end; a reviewer and QA read them like any builder's
+- 2026-12-31, orchestrator: implementing to testing. written by the orchestrator in 955e37da; the documents' checks pass, and the changed picture draws
