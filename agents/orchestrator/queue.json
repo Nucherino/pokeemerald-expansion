@@ -496,15 +496,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "5fe3ed093a32d09ec501fca0c2022b198e081f9e20617a9b1042c558fa8c835a"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 1,
+   "slot": null,
    "added": "2026-12-31T14:02:07Z",
    "history": [
     "2026-12-31T14:02:07Z queued",
-    "2026-12-31T14:02:07Z assigned to slot 1"
+    "2026-12-31T14:02:07Z assigned to slot 1",
+    "2026-12-31T14:23:06Z started on slot 1",
+    "2026-12-31T14:48:23Z done; its record frees slot 1, and the session was kept"
    ],
-   "assigned": "2026-12-31T14:02:07Z"
+   "assigned": "2026-12-31T14:02:07Z",
+   "started": "2026-12-31T14:23:06Z",
+   "heartbeat": "2026-12-31T14:23:06Z",
+   "ended": "2026-12-31T14:48:23Z"
   },
   {
    "id": "story-2-of-5-b7568a2f-af702c0f",
@@ -529,15 +534,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "94121aeec8c18d6adb5234a6e64e5397da48a67095741060d48fbfada4feaad3"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 2,
+   "slot": null,
    "added": "2026-12-31T14:02:07Z",
    "history": [
     "2026-12-31T14:02:07Z queued",
-    "2026-12-31T14:02:07Z assigned to slot 2"
+    "2026-12-31T14:02:07Z assigned to slot 2",
+    "2026-12-31T14:22:55Z started on slot 2",
+    "2026-12-31T14:46:09Z done; its record frees slot 2, and the session was kept"
    ],
-   "assigned": "2026-12-31T14:02:07Z"
+   "assigned": "2026-12-31T14:02:07Z",
+   "started": "2026-12-31T14:22:55Z",
+   "heartbeat": "2026-12-31T14:22:55Z",
+   "ended": "2026-12-31T14:46:09Z"
   },
   {
    "id": "story-3-of-5-b7568a2f-af702c0f",
@@ -562,15 +572,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "f8235e759085ca67f0e0dc6ec5928c6d130e002b7cc20c1da634a993309d1db5"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 3,
+   "slot": null,
    "added": "2026-12-31T14:02:07Z",
    "history": [
     "2026-12-31T14:02:07Z queued",
-    "2026-12-31T14:02:07Z assigned to slot 3"
+    "2026-12-31T14:02:07Z assigned to slot 3",
+    "2026-12-31T14:22:52Z started on slot 3",
+    "2026-12-31T14:47:02Z done; its record frees slot 3, and the session was kept"
    ],
-   "assigned": "2026-12-31T14:02:07Z"
+   "assigned": "2026-12-31T14:02:07Z",
+   "started": "2026-12-31T14:22:52Z",
+   "heartbeat": "2026-12-31T14:22:52Z",
+   "ended": "2026-12-31T14:47:02Z"
   },
   {
    "id": "story-4-of-5-b7568a2f-af702c0f",
@@ -595,15 +610,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "aeb13c5d05f27dfffba4b2359f394a6cc9a5c90aaa8bf54de50b27767fd16825"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 4,
+   "slot": null,
    "added": "2026-12-31T14:02:07Z",
    "history": [
     "2026-12-31T14:02:07Z queued",
-    "2026-12-31T14:02:07Z assigned to slot 4"
+    "2026-12-31T14:02:07Z assigned to slot 4",
+    "2026-12-31T14:23:05Z started on slot 4",
+    "2026-12-31T14:41:13Z done; its record frees slot 4, and the session was kept"
    ],
-   "assigned": "2026-12-31T14:02:07Z"
+   "assigned": "2026-12-31T14:02:07Z",
+   "started": "2026-12-31T14:23:05Z",
+   "heartbeat": "2026-12-31T14:23:05Z",
+   "ended": "2026-12-31T14:41:13Z"
   },
   {
    "id": "story-5-of-5-b7568a2f-af702c0f",
@@ -628,15 +648,20 @@
     "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
     "digest": "02e6d8fd2562754543ed595dfdb2cc052226cc0d774a33aac028314cf21b7808"
    },
-   "state": "assigned",
+   "state": "done",
    "tries": 0,
-   "slot": 5,
+   "slot": null,
    "added": "2026-12-31T14:02:07Z",
    "history": [
     "2026-12-31T14:02:07Z queued",
-    "2026-12-31T14:02:07Z assigned to slot 5"
+    "2026-12-31T14:02:07Z assigned to slot 5",
+    "2026-12-31T14:22:51Z started on slot 5",
+    "2026-12-31T14:40:26Z done; its record frees slot 5, and the session was kept"
    ],
-   "assigned": "2026-12-31T14:02:07Z"
+   "assigned": "2026-12-31T14:02:07Z",
+   "started": "2026-12-31T14:22:51Z",
+   "heartbeat": "2026-12-31T14:22:51Z",
+   "ended": "2026-12-31T14:40:26Z"
   }
  ]
 }
