@@ -27,7 +27,8 @@ may come in: `switch` in a single battle, against twins and in STEVEN's tag batt
 given and taken and a Mega Evolution, on saves/league.sav (check_mega), and where
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
 and the League's rival (check_routes), Fortree's and Mossdeep's Leaders in one call each (check_rooms), and names, `buy` away from a counter, a walking trainer and what the replies
-say (check_tools). The interviewer's question
+say (check_tools), and what a player is asked when its run is over, at a job's Badge and at the Hall of Fame
+(check_run_over). The interviewer's question
 (ask.txt) reaches a reply once and its answer is filed. About fifteen minutes; `--only check_switch,check_faint` runs
 those parts alone (check_bag, check_boxes and check_lost need the save an earlier "main" left in agents/runs).
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
@@ -2312,6 +2313,67 @@ def check_replies() -> None:
           "trainer or fight that is not there")
 
 
+def check_run_over() -> None:
+    """What the tools say when a run is over (TLS-244), on the cable car's save with Badges and the game-clear flag written
+    into memory: a game that its job ended at a Badge is asked for a review of the part it played, with how far that was; one
+    that reached the Hall of Fame, by the flag or the room, for one of the whole game, in the same bytes as before."""
+    from play import books
+    run = "check-run-over"
+    tools, _, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+
+    def over(asked: str) -> str:
+        return (f"\n\nRUN OVER: the run has reached its goal. First your review of {asked}, bug(kind=\"review\"): your score out of 10 "
+                "written like 8/10 (7 is not allowed), the best and the worst of it, and whether your team felt powerful against strong "
+                "bosses. Then a last note with `note`, and end with your summary.")
+
+    whole = over("the whole game")
+
+    def part(badges: int) -> str:
+        return over(f"the part of the game you played (Badges: {badges} of 8)")
+
+    def game_at(badges: int, cleared: bool = False) -> None:
+        """A game still being played, with this many Badges, the Hall of Fame reached or not."""
+        for number, value in [(g.badge_flag + i, i < badges) for i in range(8)] + [(g.clear_flag, cleared)]:
+            at = g.save1() + g.flags_at + number // 8
+            g.e.write(at, bytes([g.u8(at) & ~(1 << number % 8) | value << number % 8]))
+        g.status.update(state="playing", badges=badges, progress_at=g.playtime())  # (not stuck, and no Badge just won)
+        g.warning = ""
+
+    kept = books.UNTIL_BADGES
+    try:
+        # `job`: the Badge the players' job names (PLAY_UNTIL_BADGES), 9 when it names none
+        books.UNTIL_BADGES = 3
+        for badges in (3, 4):  # through the tool a player calls
+            game_at(badges)
+            reply = tools["state"](name=run)
+            assert reply.endswith(part(badges)) and "whole game" not in reply, reply
+        game_at(3, cleared=True)
+        reply = tools["state"](name=run)
+        assert reply.endswith(whole), reply
+        game_at(2)
+        assert g.poll() == "" and g.status["state"] == "playing", g.status["state"]
+        for job, badges, cleared, said in ((1, 1, False, part(1)), (8, 8, False, part(8)), (8, 8, True, whole), (9, 8, True, whole)):
+            books.UNTIL_BADGES = job
+            game_at(badges, cleared)
+            reply = g.poll()
+            assert reply == said, (job, badges, cleared, reply)
+        game_at(8)  # no Badge named: 8 Badges end nothing
+        assert g.poll() == "" and g.status["state"] == "playing", g.status["state"]
+        books.UNTIL_BADGES, g.map_folder = 3, lambda: "EverGrandeCity_HallOfFame"  # its room, whatever the flag says
+        game_at(3)
+        reply = g.poll()
+        assert reply == whole, reply
+        del g.map_folder
+        game_at(3)
+        g.status.update(state="stuck", why="a reason")
+        reply = g.poll()
+        assert reply == "\n\nRUN OVER: this run is recorded as stuck (a reason). Write a last note with `note`, and end with your summary.", reply
+    finally:
+        books.UNTIL_BADGES = kept
+    tools["stop"](name=run)
+    print("ok: a run ended at its job's Badge is asked about the part it played, one that reached the Hall of Fame about the whole game")
+
+
 def on_save(check) -> None:
     """A check that plays on from the save made at Oldale's Center by main(): on a copy, as `start` empties its folder."""
     with tempfile.TemporaryDirectory() as folder:
@@ -2326,7 +2388,7 @@ PARTS = {  # in the order they run
     "check_long_text": check_long_text, "check_centers": check_centers, "check_arrows": check_arrows, "check_rematch": check_rematch,
     "check_faults": check_faults, "check_muddy_slope": check_muddy_slope, "check_pictures": check_pictures,
     "check_switch": check_switch, "check_routes": check_routes, "check_rooms": check_rooms, "check_tools": check_tools,
-    "check_replies": check_replies, "check_mega": check_mega}
+    "check_replies": check_replies, "check_mega": check_mega, "check_run_over": check_run_over}
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
