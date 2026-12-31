@@ -239,6 +239,8 @@ Every point the writers of `ideas-1` named themselves as not reached or not know
 
 ## animation
 
+Answered the same afternoon: the moves that parts 1 and 2 did not reach ([part 3](audit/animation-3-every-other-move.md)).
+
 | Team | Paper | Kind | What |
 |---|---|---|---|
 | animation | [animation-1-bug-to-ghost](audit/animation-1-bug-to-ghost.md) | not known | How the moves look in motion to a person at full speed, and whether the drag bothers. Players run with animations off. Could be found by an owner's look at a few GIFs, or a study with human players (the owner's time, no tokens). |

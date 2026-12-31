@@ -10,6 +10,7 @@ direction are in [`direction.md`](direction.md); what its checkers found is in [
 | Evidence by script | done: [`evidence/`](evidence/README.md) |
 | Audits (17) and research (12) | done, stored, checked: the tables below |
 | Five answers on what a campaign depends on | done, stored, checked: [`answers/`](answers/checks.md) |
+| The animations of the 571 other moves | done, stored, forty of them looked at a second time without the first word: [`audit/animation-3-every-other-move.md`](audit/animation-3-every-other-move.md) |
 | The campaign brief (what the directions' writers work from) | ready: [`campaign-brief.md`](campaign-brief.md); the owner's answers to the opening questions still go into its table |
 | **The three campaign directions** | **next**: the assignments stand in [`next-steps.md`](next-steps.md) |
 | Proposals, one lead for each of the owner's teams | next session |

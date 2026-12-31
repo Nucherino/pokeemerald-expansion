@@ -95,12 +95,12 @@ An older commit that a page names needs the whole history (`git fetch --unshallo
 `app/pokeemerald.gba` and `agents/mcp/mgba/`; where one is missing, `make -j4` from the root, then
 `bash agents/mcp/setup.sh`, once, by you, never beside an emulator.
 
-**3. Read, in this order** (about 110,000 characters):
+**3. Read, in this order** (about 140,000 characters):
 
 1. `CLAUDE.md`, then `docs/HANDOFF.md`
 2. of `docs/DESIGN.md` the parts "Where the game is going", "Core rules" and "Dropped"; then `docs/STORY.md`
-3. in `agents/work/ideas-1/`: `README.md`, `ledger.md`, `direction.md`, `campaign-facts.md`, `next-steps.md`, and the first
-   section of `checks.md`
+3. in `agents/work/ideas-1/`: `README.md`, `ledger.md`, `direction.md`, `campaign-facts.md`, `campaign-brief.md`,
+   `next-steps.md`, the first section of `checks.md` and the first of `answers/checks.md`
 
 Read later, when a step needs it: `agents/teams/README.md` ("A proposal round", "The cycle") and
 `agents/orchestrator/workflows/README.md` before the first agents start; `agents/config/models.yaml` with them;
@@ -144,11 +144,17 @@ and matchups, with coverage, AI, items, synergy, battle length and first-try win
 
 ### What is already known
 
-The round `ideas-1` (Dec 31) read the whole game and the web, on the owner's yes: 17 audits, 12 research papers, 536
+The round `ideas-1` (Dec 31) read the whole game and the web, on the owner's yes: 18 audits, 12 research papers, 536
 sources, 50 rows of art with its rights, tables made by scripts. Everything lies in `agents/work/ideas-1/`:
 
 - `campaign-facts.md`: the measured facts a campaign starts from (levels, places, open threads, costs, what other
   hacks do, what nobody knows). A second agent checked it. The first page for every lead.
+- `campaign-brief.md`: what the three directions start from, two pages: the owner's words and answers, the limits every direction
+  keeps, the places and threads there are, the form of a direction paper.
+- `answers/`: five more papers of that afternoon on what a campaign depends on: how each type gets to level 100
+  (`levels-by-type.md`), which closed places can be used as they are (`places-ready.md`), every scene and line that tells
+  today's plot (`story-lines.md`), which reported faults are real (`doubtful-faults.md`), which fights and stops cannot be
+  avoided (`forced-fights.md`, with its model of the walk as text). Their own `checks.md` says what in them was wrong.
 - `checks.md`: what five checkers found. **Where a paper and this page differ, this page is right.** Whoever reads a
   paper reads its part here too.
 - `open.md`: 325 points the writers did not reach or could not know, one table a team.
@@ -213,7 +219,8 @@ Champion's ending; a milestone table with verified current levels, proposed leve
 side effects on Badges, field moves, wild levels, mentors, quests, boss bands, flags and saves; and fights without a
 Badge compared with new Gyms. Do not add gyms merely to increase Badge count. *Found:* the villains' motives are told
 and hardly ever shown, and nothing is lost for good; the mentor never speaks of them; the type's legendary is mostly a
-change of name; the rival and Wally are missing from the storm; Birch's study has no midpoint; the stretch from Badge
+change of name; today's plot stands in some 100 scenes, and between 98 (A, an estimate) and 543 text boxes (C) cannot stay as
+they are; the rival and Wally are missing from the storm; Birch's study has no midpoint; the stretch from Badge
 4 to 5 is one step, the one from 7 to 8 holds 14 of 53. The calmest gap with every field move in hand is between Juan
 and Victory Road. In a few voices, mostly search extracts, dark events are accepted when they leave a mark. *Next:* the three directions ("Execution
 sequence").
@@ -223,7 +230,7 @@ purpose, a position, connections, what opens it, events, optional corners, a loo
 and what it means for all 18 types. *Found:* eight towns have a face, Littleroot, Oldale, Petalburg and Verdanturf are
 mostly a stop, and no town keeps a mark of anything that happened; much of the sea is distance; 43 of 109 dungeon maps
 share one set of cave tiles. Many places could carry a chapter without new tiles: `campaign-facts.md`, part 3, lists
-them with size, way in and what they lack. *Next:* a place for each chapter of each direction, and one sketch for
+them with size, way in and what they lack; most closed places can be walked as they are, and only a way in is missing. *Next:* a place for each chapter of each direction, and one sketch for
 each: `python3 agents/orchestrator/map_sketch.py` draws a plan written as text, `map_table.py --draw` draws a map that
 exists, `map_check.py` finds doors, edges and people that do not fit.
 
@@ -243,8 +250,9 @@ harder, but only 90 are settled; Gyms 1 to 3 punish a neutral team three or four
 65); the worst fights at level are Psychic against Wally in Mauville (13 percent) and Grass against Winona (17
 percent); the League leans easy for a team below its level. With all of today's trainers beaten and new ones (three
 Pokémon each) at the team's own level, a team of six needs about 72 to 105 more of them after Juan for level 90 and 117
-to 162 for level 100, by the species' growth rate, and nearly twice as many where they stand at level 62; nearly the
-whole roster needs 900 to 2,300. No win rate exists for a League of 90 or more. *Next:* each direction's curve with
+to 162 for level 100, by the species' growth rate (an erratic one 26 and 45, a fluctuating one 149 and 235), and nearly
+twice as many where they stand at level 62; nearly the whole roster needs 900 to 2,300. The game gives 16 Rare Candies
+before the League. A team that fights only what cannot be walked past is about level 57 at Sidney, ten under him. No win rate exists for a League of 90 or more. *Next:* each direction's curve with
 `python3 agents/orchestrator/level_curve.py --plan FILE`; the study of the League against a level-100 team.
 
 **5. SPRITES (prefix SPR).** *Asked:* a complete inventory, classed keep, technical, palette or position correction,
@@ -265,18 +273,19 @@ UI-021, UI-024, UI-026. *Next:* a quest log with chapters, in three looks.
 
 **7. ANIMATION (prefix ANI).** *Asked:* every move's animation in an inventory, classed keep, minor polish, impact and
 readability, timing, type identity, major redesign or investigate; more effects are not assumed to be better; a trial
-build with before and after, never merged before the owner's pick. *Found:* 180 moves looked at, ten a type. Weight
-does not follow power: Wood Hammer, Stone Edge, Hydro Pump, Outrage and High Jump Kick stay small marks; Disarming
-Voice shows nothing on its target; Ice's clips run 4.7 seconds in the middle against Normal's 1.5. The options hold
-BATTLE SPEED FAST, which nobody has tested. *Next:* the ten moves that gain most. The other entries of the move table
-(it holds 935) were not looked at: a part of 90 costs about one million tokens; tell the owner that price before you
-stop short of them.
+build with before and after, never merged before the owner's pick. *Found:* the inventory is whole. Every move that can be
+met in this game was looked at, 751 of them: 180 in two papers, the other 571 the same afternoon
+(`audit/animation-3-every-other-move.md` with its seven tables; three in four read well and stay). Weight does not follow
+power: Wood Hammer, Stone Edge, Hydro Pump, Outrage, High Jump Kick and Body Slam stay small marks; Disarming Voice and
+Facade show nothing on the target; Ice's clips run 4.7 seconds in the middle against Normal's 1.5. Nothing is broken, but
+Hammer Arm's grey fist looks so (ANI-034). The options hold BATTLE SPEED FAST, which nobody has tested. *Next:* weight by
+power as one change, shown on five moves before and after; then the ten moves that gain most.
 
 **8. BUGS (prefix BUG).** *Asked:* now the known faults sorted; after a build the story, flags, doors, softlocks,
 trainers, quest log, type rules, legendaries, saves and all 18 variants, each fault with a case that can be repeated.
 *Found:* the engine has room for a much longer campaign; all 864 trainer ids are taken, 30 of them could be used
 again, and raising the limit breaks today's saves; the save test sees only the sizes; no check walks the story in
-order. Fourteen faults of today's game stand at the end of `checks.md`. *Next:* what each direction needs from the
+order. Fifteen faults of today's game stand at the end of `checks.md`; the one that costs a player something is BUG-021 (below). *Next:* what each direction needs from the
 engine, and a test plan for it.
 
 **9. DOCS (prefix DOC).** Run when meaningful changes warrant it, not just to create activity. *Found:* where a
@@ -353,7 +362,12 @@ leaves out on purpose; its risks.
    cover ideas, reviews and directions only (O121). A picked change is then a round of its own (`agents/teams/README.md`, "A
    round"), beside this one.
 
-Small faults lie ready in the tickets. Two a player meets: TXT-034 (for 17 types the game still speaks of a green Pokémon in
+**The first thing to build is BUG-021**, on the first day: a bug fix, so it needs no yes and no share of the week named for
+building. A legendary that leaves the fight by itself (Golisopod in Marine Cave does so at half its HP) is gone for good, as
+if it had been beaten. The change is seven short scripts and asks all 19 checks; tell the owner when it is on `dev`, and ask then
+whether saved games in which it has happened should get their Pokémon back (nobody needs it if the next version starts new).
+
+Other small faults lie ready in the tickets. Two a player meets: TXT-034 (for 17 types the game still speaks of a green Pokémon in
 the sky) and TXT-035 (three lines a player can catch the game out on). Two no player meets: BUG-019 (the players' tool names a
 Pokémon wrongly) and BUG-020 (comments in the code); they go with the next change of their files. SPR-013 (Water's mentor
 stands on dry floors as a swimmer) needs the owner's pick from pictures.
@@ -410,7 +424,8 @@ something the tools read is in `docs/WORKFLOWS.md`, "Jobs and locks" and "Player
 
 **The play test tools were tried for real on Dec 31**: three games to the 2nd Badge on one cloud machine, Haiku at high
 effort, 12 to 16 minutes and 0.50 to 0.67 million weighted tokens each (`agents/results/trial-dec31/README.md`). Starting,
-ending, saving and collecting work. @@INTERVIEW@@ A game that ends at an end Badge
+ending, saving and collecting work. Nobody was interviewed, because the games were over before the interviewer's second look; since TLS-291 a game is
+asked as soon as it has something to tell, each at most three times an hour. A game that ends at an end Badge
 leaves no save of that Badge and sometimes no closing review (TLS-292). Before a round's games start, write its
 `agents/results/rounds/ROUND/round.json`: `aggregate.py` and the digests refuse to work without it.
 

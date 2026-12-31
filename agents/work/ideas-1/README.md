@@ -8,7 +8,7 @@ owner's picks) belongs to the next session.
 |---|---|
 | [`direction.md`](direction.md) | the owner's direction and answers; every agent reads it first |
 | `evidence/` | tables made by scripts from the game's files and round 4's stored games, before any agent read |
-| `audit/` | one paper a part of a team: what is there, what is weak, what is not known |
+| `audit/` | one paper a part of a team: what is there, what is weak, what is not known; every move's animation has its class ([part 3](audit/animation-3-every-other-move.md) with seven tables came the same afternoon) |
 | `research/` | one paper a team: what other hacks do and what their players say |
 | [`campaign-brief.md`](campaign-brief.md) | what the writers of the three campaign directions work from: the owner's direction, the limits, the places and threads, the form of the paper |
 | [`campaign-facts.md`](campaign-facts.md) | the measured facts a campaign brief starts from (space, ids, levels, costs, open threads), checked by a second agent: the first page for the Story and Maps leads |

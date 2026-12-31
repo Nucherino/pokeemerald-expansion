@@ -545,12 +545,17 @@ themselves stay as their writers wrote them.
 
 ## Faults of today's game that the round found
 
-Each was looked up in the files; none was changed. The tickets wait for the owner: TXT-034 (lines that call the
-legendary green), TXT-035 (the Bottle Cap line, "a Ice-type", a grunt in the Cave of Origin), SPR-013 (Water's
-mentor drawn as a swimmer on dry floors), BUG-020 (comments in the code that no longer hold).
+Each was looked up in the files; none was changed. BUG-021 (a legendary lost for good) is a bug fix and needs no yes: the
+first thing to build. The other tickets wait for the owner: TXT-034 (lines that call the legendary green), TXT-035 (the
+Bottle Cap line, "a Ice-type", a grunt in the Cave of Origin), SPR-013 (Water's mentor drawn as a swimmer on dry floors),
+BUG-020 (comments in the code that no longer hold). The lines of `monotype_boss_text.py` also stand in the header it writes
+(`app/src/monotype/data/boss_text.h`): they are changed in the script. The afternoon's answer papers have a page of their own
+on what was wrong in them: [`answers/checks.md`](answers/checks.md). One number of an audit it corrects: 16 Rare Candies lie before the
+League, not about 17 (balance-1).
 
 | Where | What stands there | What is wrong | A checker's better words |
 |---|---|---|---|
+| `app/data/maps/MarineCave_End/scripts.inc`, lines 47 to 54, and six more spots | the script asks whether the fight was won, or ended by the player's running or Teleport; any other end sets the flag "defeated" | a legendary that leaves by itself is gone for good: Golisopod in 3 of 7 recorded fights (Emergency Exit at half its HP) | the ends "the wild Pokémon left" go where "the player ran" goes (BUG-021) |
 | `app/data/maps/SootopolisCity/scripts.inc`, line 1520 | What is that green POKéMON?! | Sootopolis boy names a green Pokemon (wrong for 17 types) | Drop the colour: 'What is that new POKéMON?!' |
 | `app/data/maps/SootopolisCity/scripts.inc`, line 1564 | it's the green one that settles things! | Sootopolis Black Belt, same window, same fault | 'it's a third one that settles things!' |
 | `app/data/text/match_call.inc`, line 2315 | I saw a giant green POKéMON / flying high in the sky. | Girl rival's call reports a green Rayquaza (17 types) | 'I saw a giant POKéMON I didn't know up on the SKY PILLAR route.' or a line per type. |
