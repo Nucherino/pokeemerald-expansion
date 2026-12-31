@@ -47,19 +47,24 @@ does not say otherwise.**
   overwrite saved games). **Merged and in review, for the next QA batch:** TLS-235 (a round's manifest counts
   the caretakers' tokens from a file the orchestrator writes when it ends each machine's session), DOC-035 (the
   owner's rules of Dec 30 in the guides: the standing list of what stays closed without the owner's dated yes is
-  now in `docs/WORKFLOWS.md`, "Jobs and locks"). **In hand:** TLS-157 (a players' job may name the Badge its games
-  end at, `END_BADGE`: built and accepted, its documents are being written), TLS-232 (by its builder's report the
-  Badges and money that read wrongly after a lost fight are a fault of the play tools, which read the saved game
-  on the one frame the game moves it, not a fault of the game; the reviewer confirmed the cause; its new play
-  check failed 3 of 20 runs, a second coder put that right, the second look is running), TLS-222 (the lock
-  script's last small points; its builder started Dec 31, 00:09 UTC), DOC-008 (the orchestrator's own records).
-  **Next:** TLS-216 (the spending approval's new form: checks in parts with no end day, a paid round by its own
-  entry; a senior coder, once TLS-157 is merged), then TLS-130 and TLS-218. **Approved, not built yet:** TLS-128,
-  TLS-130, TLS-153, TLS-158, TLS-160, TLS-161, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-214, TLS-216,
-  TLS-218, TLS-219, TLS-221, TLS-223, TLS-225, TLS-229, TLS-230, TLS-231, DOC-018, DOC-024, DOC-025, DOC-037,
-  and DOC-036 (`CLAUDE.md`, at the end). **Approved, and by the owner's words not built in this audit:** TLS-156,
+  now in `docs/WORKFLOWS.md`, "Jobs and locks"). **Also merged, tests running:** TLS-157 (a players' job may name the Badge its games end at, `END_BADGE`; in review
+  for the next QA batch) and TLS-232 (merged as `b5d40b8a`: the Badges and money that read wrongly after a lost fight
+  were a fault of the play tools, not of the game: the tools read the saved game while the game was moving it in
+  memory, as it does while it loads a map or starts a battle; they now wait, 600 frames at most, and then say
+  plainly that it cannot be read; its new play check failed 3 of 20 runs at first and was made certain by a
+  second coder). **In hand:** TLS-216 (the spending approval's new form: checks in parts with no end day, a paid
+  round by its own entry; a senior coder since Dec 31, 00:31 UTC), TLS-222 (the lock script's last small points;
+  its builder since 00:09 UTC), DOC-008 (the orchestrator's own records).
+  **Next:** TLS-130 and TLS-218 once TLS-216 is in review; builds stop at about 05:00 UTC, then the last QA batch, the last
+  documents and ONE landing. **Approved, not built yet:** TLS-128,
+  TLS-130, TLS-153, TLS-158, TLS-160, TLS-161, TLS-181, TLS-194, TLS-197, TLS-207, TLS-209, TLS-214, TLS-218,
+  TLS-219, TLS-221, TLS-223, TLS-225, TLS-229, TLS-230, TLS-231, the follow-ups of Dec 31 (TLS-237, TLS-238,
+  TLS-239, TLS-241, TLS-242, TLS-244, TLS-245, TLS-246), DOC-018, DOC-024, DOC-025, DOC-037, and DOC-036
+  (`CLAUDE.md`, at the end). **Approved, and by the owner's words not built in this audit:** TLS-156,
   TLS-136, TLS-163 (first after it, O84). **Proposed:** TLS-159 (the owner decides with the numbers below),
-  TLS-208, TLS-210, TLS-211, TLS-220, and four that need the owner's yes: TLS-226, TLS-227, TLS-228, TLS-233.
+  TLS-208, TLS-210, TLS-211, TLS-220, and six that need the owner's yes: TLS-226, TLS-227, TLS-228, TLS-233,
+  TLS-240 (after a mistaken fresh start a restored saved game is never backed up again), TLS-243 (an authorized
+  players' job carries a digest of its settings).
   Closed before, on Dec 30: TLS-143, TLS-127, TLS-212, TLS-132 (22:05 UTC, on QA's word; on `dev` with the next
   landing). An older block below says the simulator's kind has one second try: on the audit's branch it has none
   since TLS-131.

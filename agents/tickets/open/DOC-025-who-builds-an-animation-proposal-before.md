@@ -3,7 +3,7 @@ id: DOC-025
 team: docs
 owner_team: art
 title: Who builds an animation proposal before the owner picks, and where
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: a follow-up from QA of DOC-020 
 evidence: QA of DOC-020 (its Log, Dec 30, commit ff024f0a): agents/teams/animation.md, "Before the pick", step 2 says "The change, then the build" and names nobody who makes the change and no place where it is made; the same brief speaks to the lead as "you" and says every change needs the owner's yes; agents/teams/README.md, "Who does what", says a lead never changes the game; CLAUDE.md says a ticket marked needs_owner is not built before the yes. The brief's last paragraph says of a proposal that is not picked "its files go back to the commit they came from": every move's animation is in the one file app/data/battle_anim_scripts.s.
 depends_on: DOC-020
 paths: agents/teams/animation.md, agents/teams/README.md
-assignee: -
+assignee: doc-keeper-159
 reviewer: -
 tests: python3 tests/docs_check.py; python3 tests/tools_check.py
 tokens: 0
@@ -67,3 +67,5 @@ Three options; the owner picks one.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-r.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best practice: trial builds. Each proposal gets a trial build in a worktree of its own, by an agent the orchestrator starts; never merged; the picked one becomes a ticket with your yes. [The option the owner chose, as it was put to them on Dec 30; answered at 19:34 UTC.]"
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-31, the orchestrator: assignee set to 'doc-keeper-159' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. the owner's yes of Dec 30 names option A; a documents ticket, written by one writer in a worktree of its own beside the two builders (no file of theirs is its)
