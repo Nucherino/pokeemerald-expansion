@@ -11,7 +11,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-035](open/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 | code-reviewer |
 | [TLS-157](open/TLS-157-a-fleet-job-can-end-its-games-at-a-badge.md) | tools | player-experience | A fleet job can end its games at a Badge | normal | 1 | normal | **yes** 2026-12-30 | coder-197 | code-reviewer |
 
-## Implementing (4)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,8 +19,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [DOC-025](open/DOC-025-who-builds-an-animation-proposal-before.md) | docs | art | Who builds an animation proposal before the owner picks, and where | normal | 1 | small | **yes** 2026-12-30 | doc-keeper-159 |  |
 | [TLS-222](open/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 |  |
+| [TLS-244](open/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 |  |
 
-## Approved (36)
+## Approved (35)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -58,7 +59,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-229](open/TLS-229-unyes-refuses-a-ticket-with-a-damaged-st.md) | tools | engineering | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes | low | 1 | small |  |  |  |
 | [TLS-237](open/TLS-237-a-round-without-games-that-holds-an-inte.md) | tools | engineering | A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word | low | 1 | small |  |  |  |
 | [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  |  |  |
-| [TLS-244](open/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  |  |  |
 | [TLS-245](open/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  |  |  |
 
 ## Proposed (11)
