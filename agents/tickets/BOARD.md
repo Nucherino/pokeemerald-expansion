@@ -2,12 +2,11 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
-| [DOC-050](open/DOC-050-the-next-session-s-prompt-names-the-foll.md) | docs | documentation | The next session's prompt names the follow-up tickets that wait for the owner's answer | normal | 1 | small |  | orchestrator |  |
 
 ## Approved (33)
 
@@ -47,12 +46,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 
-## Proposed (31)
+## Proposed (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** |  |  |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** |  |  |
+| [TLS-277](open/TLS-277-a-run-of-the-push-gate-that-is-asked-to.md) | tools | engineering | A run of the push gate that is asked to stop ends, and starts no further check | normal | 2 | small |  |  |  |
 | [DOC-043](open/DOC-043-the-guide-of-a-proposal-round-says-what.md) | docs | documentation | The guide of a proposal round says what the orchestrator does when a step did not finish | normal | 1 | small | **yes** |  |  |
 | [DOC-044](open/DOC-044-what-becomes-of-a-proposal-that-its-revi.md) | docs | engineering | What becomes of a proposal that its review rejected or QA found not ready | normal | 1 | small | **yes** |  |  |
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
@@ -85,5 +85,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 400, in [CLOSED.md](CLOSED.md)
+- Complete: 401, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

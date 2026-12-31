@@ -3,7 +3,7 @@ id: DOC-050
 team: docs
 owner_team: documentation
 title: The next session's prompt names the follow-up tickets that wait for the owner's answer
-status: implementing
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: The second and the third look at `agents/results/audit-dec30/owner-que
 depends_on: -
 paths: docs/NEXT_SESSION.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -39,6 +39,7 @@ records ticket (DOC-008).
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-31: complete. The prompt's opening question 2 holds back the ten approved follow-ups of point 70 and the proposed ones of points 69 and 73 until the owner has answered; a reviewer that wrote none of it accepted the sentence at the candidate.
 
 
 ## Log
@@ -47,3 +48,9 @@ records ticket (DOC-008).
 - 2026-12-31, orchestrator: Approved by the orchestrator: it changes no rule, check or refusal; it makes the prompt say what the owner's page says (a must-fix of the reviewer that read that page on Dec 31).
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict accept for commit 85fe25cef90c1c7907a4e5af5cadaff47e3f366b: Review of DOC-050 at 85fe25ce: accept; true to points 69, 70 and 73 and the tickets (by script); no rule weaker than at 0b7e7bab; docs_check 0 missing, 0 stale.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review.
+- 2026-12-31, orchestrator: The line above is the reviewer's own, from the last look at the landing's candidate (Dec 31; an agent that wrote none of it). Three earlier readings of the sentence at 0b7e7bab, by reviewers of the whole candidate, gave accept, then fix (for a line of the handoff outside this ticket, since corrected), then accept with one wording fault that erred on the strict side; the orchestrator then reworded the reason as that reviewer proposed and named point 73, and this last reviewer read the sentence as it stands. A document ticket: it closes on the reviewer's word; QA of the candidate read the same commit and found no must-fix.
+- 2026-12-31, orchestrator: review to complete. The prompt's opening question 2 holds back the ten approved follow-ups of point 70 and the proposed ones of points 69 and 73 until the owner has answered; a reviewer that wrote none of it accepted the sentence at the candidate.

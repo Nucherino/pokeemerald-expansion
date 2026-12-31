@@ -21,12 +21,7 @@ tokens: 0
 ---
 
 ## What
-Since TLS-127, `run()` of the lock script starts the command and then writes the holder's record. When that
-record cannot be written (a damaged holders file, a full disk) and the command has already ended by itself, the
-run returns the command's own exit code, 0 included. Before TLS-127 such a run ended with 127 or with a
-traceback. So a check or a job whose lock was never recorded can be recorded as passed (`pre_push.py`) or as done
-(`run_job.py`). It needs a fault of the disk or of the holders file, and a command that ends before the writing
-gives up.
+Since TLS-127, `run()` of the lock script starts the command and then writes the holder's record. When that record cannot be written (a damaged holders file, a full disk, or another program that holds the lock folder's guard longer than the script waits) and the command has already ended by itself, the run returns the command's own exit code, 0 included. This holds for the kinds of job that leave no program running; a players' kind, which leaves its games running, already ends with 2 there. Before TLS-127 such a run ended with 127 or with a traceback. So a check or a job whose lock was never recorded can be recorded as passed (`pre_push.py`) or as done (`run_job.py`). The test of the change must use a kind that leaves no program running. (Made exact on Dec 31 after QA's look at this ticket: the kinds it concerns, and the third cause.)
 
 ## Expected outcome
 A run whose lock record failed never ends with 0: its result is counted neither as a pass nor as done.
@@ -46,3 +41,4 @@ for follow-up tickets, Dec 30).
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bo.md.
+- 2026-12-31, orchestrator: section 'What' written.

@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 07:56 UTC): the owner's audit of Dec 30 and 31 is done. What comes next is work on the
+**Start here (Dec 31, 08:06 UTC): the owner's audit of Dec 30 and 31 is done. What comes next is work on the
 game itself, and its prompt is [`NEXT_SESSION.md`](NEXT_SESSION.md). This block replaces the three that the
 audit wrote here while it ran; what happened hour by hour is the log of `agents/results/audit-dec30/ledger.md`
 (section 10). The blocks below this one are from before the audit and are still true where this one does not say
@@ -22,13 +22,13 @@ otherwise.**
   `ledger.md` (the owner's answers word for word in section 4, O1 to O96, the cost in section 8). How each tool works
   now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four
   pictures. `docs/learn/README.md` teaches the same system to a newcomer.
-- **Tickets.** The audit filed 214 tickets (TLS-107 to TLS-276, DOC-007 to DOC-050): 146 are closed, 2 rejected
+- **Tickets.** The audit filed 215 tickets (TLS-107 to TLS-277, DOC-007 to DOC-050): 147 are closed, 2 rejected
   (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of TLS-250), 33
-  approved and not built, 31 proposed, and 2 not closed (DOC-008 implementing, DOC-050 implementing). Each closed
-  one was built by one agent, read by a reviewer that did not build it and found ready by QA that did neither;
-  the one exception is TLS-118 (the owner set the branch rules by hand, the orchestrator read them back).
-  `python3 agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit stays approved for a
-  later session (O60). What is open, in the order to take it:
+  approved and not built, 32 proposed, and 1 not closed (DOC-008 implementing). Each closed one was built by one
+  agent, read by a reviewer that did not build it and found ready by QA that did neither; the one exception is
+  TLS-118 (the owner set the branch rules by hand, the orchestrator read them back). `python3
+  agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit stays approved for a later
+  session (O60). What is open, in the order to take it:
   - *First, by the owner's words.* TLS-156 (A game can start from a saved game at a Badge); TLS-163 (The move
     animations the hack changed are played by a standing check); TLS-136 (The simulator's worker gives up after
     failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
@@ -65,11 +65,12 @@ otherwise.**
     material); TLS-273 (A proposal round's QA is asked for research of its own, and its form takes it); DOC-038
     (Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`,
     how long the tools' check takes).
-  - *Proposed, 5 that the orchestrator may approve* (a follow-up that changes no rule: O29). TLS-208 (Two broken
+  - *Proposed, 6 that the orchestrator may approve* (a follow-up that changes no rule: O29). TLS-208 (Two broken
     draw files are refused without the file's name); TLS-266 (The simulator's guide of level shifts says what the
-    script rewrites); DOC-042 (The row of checks for a balance change no longer says to delete a results file);
-    DOC-045 (The commands document says that a yes for one job also serves once the standing yes is over);
-    DOC-047 (The picture of the teams and rounds: four labels).
+    script rewrites); TLS-277 (A run of the push gate that is asked to stop ends, and starts no further check);
+    DOC-042 (The row of checks for a balance change no longer says to delete a results file); DOC-045 (The
+    commands document says that a yes for one job also serves once the standing yes is over); DOC-047 (The
+    picture of the teams and rounds: four labels).
   - *Proposed, 26 that need the owner's yes* (each is a point of `owner-questions-4.md`, sections 2 to 4).
     TLS-159 (A fleet job plays with Haiku unless the owner's yes names another model and why); TLS-210 (A check
     record that is not UTF-8 ends the gate with a traceback and not with a reason); TLS-211 (A part's record
@@ -164,13 +165,16 @@ otherwise.**
   one calibration file was corrected on the owner's yes (O65; `agents/sim/calibration/MACHINE.md`), and the
   evidence check knows it.
 - **Cost.** By the session's own count (`agents/orchestrator/agent_cost.py` over the session's files; not the
-  account's reading): 512.7 million weighted tokens at 05:21 UTC on Dec 31, each message once (529.2 million with
-  the one-hour cache counted at 2): the orchestrator's own turns 179.9 million, 788 agents 332.8 million (QA
-  88.2, coders 80.7, reviewers 77.9, writers of documents 71.9). The seat probe and the cloud machines add about
-  3.9 million by their own figures [estimate]. Between the owner's four `/usage` readings of Dec 30 one percent
-  of the week was 7.3 to 11.3 million of this count, so the session stood at about 62 to 71 percent of the week
-  then [estimate: the owner's `/usage` is the real figure]. No bill was read; no allowance or balance is known to
-  a session. The ledger's section 8 holds every count.
+  account's reading): 563.0 million weighted tokens at 07:58 UTC on Dec 31, each message once (581.0 million with
+  the one-hour cache counted at 2): the orchestrator's own turns 195.2 million, 828 agents 367.9 million (QA
+  110.0, coders 80.7, reviewers 85.3, writers of documents 77.7). The seat probe and the cloud machines add about
+  3.9 million by their own figures [estimate]. The owner's fifth `/usage` reading, on Dec 31 at 06:51 UTC, was
+  67% of the week (and 97% of the allowance of the model family the orchestrator runs on) at 556.7 million of
+  this count with the cache at 2. Between the readings one percent of the week was 7.3 to 11.3 million of this
+  count, so the session stood at about 69 to 70 percent of the week at this count; by model family, each message
+  once: sonnet 347.02M, fable 197.40M, haiku 11.43M, opus 7.20M [estimate: the owner's `/usage` is the real
+  figure]. No bill was read; no allowance or balance is known to a session. The ledger's section 8 holds every
+  count.
 - **Machines.** No cloud session of the audit is alive: the ten check machines, the probe's session and the
   simulator's pool machine are archived. The five branches `claude/check-slot-1` to `claude/check-slot-5` stay on
   GitHub for the next landing's fresh machines (O62). The branches `claude/seat-probe-dec30` and

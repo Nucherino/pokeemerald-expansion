@@ -303,7 +303,7 @@ reviewed and checked each, as it happens.
 | DOC-047 | The picture of the teams and rounds: four labels |  |  |  | proposed |
 | DOC-048 | Two sentences and one picture that the last readers found incomplete | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-049 | One sentence of the next session's prompt and the order in the architecture picture | orchestrator | code-reviewer: accept | ready | complete |
-| DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator |  |  | implementing |
+| DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator | code-reviewer: accept |  | complete |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -474,6 +474,7 @@ reviewed and checked each, as it happens.
 | TLS-274 | A run whose lock record could not be written does not end with the command's own 0 |  |  |  | proposed |
 | TLS-275 | The lock script says what it cannot do where the system has no process handles |  |  |  | proposed |
 | TLS-276 | The digest's pairing test fails, and no longer skips, when the interviewer's table of topics is missing |  |  |  | proposed |
+| TLS-277 | A run of the push gate that is asked to stop ends, and starts no further check |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -3597,3 +3598,29 @@ Times are UTC, Dec 30.
   kind of job); the other narrows a hold that TLS-127 added in the same range. Point 71 and section 11 say so
   now. (4) By the workflow tool's own counts: the last readers 9 agents and 1,590,491 tokens; the guard readers 2
   agents and 624,120 tokens.
+- Dec 31, 08:06. The candidate moved once, and a slip at its start. (1) The last look at the orchestrator's own
+  edits of the candidate (a reviewer and QA: 2 agents, 359,773 tokens by the tool's count) found no must-fix. Its
+  should-fix points and notes are answered. On the owner's page, point 73 had said that the second readers left
+  three notes: they left eleven, of which three became the tickets; that is corrected, with the kinds of job
+  TLS-274 concerns and one more cause. In the request three sentences are made exact. Both pages are held still
+  once `dev` has them, so the candidate moved from 85fe25ce to 5fb599fb (a commit in the landing's checkout,
+  merged into the audit's branch), and the 19 checks were started again at 08:03:57 UTC; a reviewer reads the six
+  changed sentences beside the run. DOC-050 is closed on the reviewer's own line at 85fe25ce. TLS-274's text
+  names the kinds of job it concerns. (2) Corrections of the entry of 07:55, from that look. QA's must-fix points
+  were four, not three: the fourth was that its third reading found TLS-274, TLS-275 and TLS-276 on no point of
+  the owner's page, which point 73 answers. And the second readers' notes that became no ticket are recorded
+  here: the ticket tool's command that takes a yes back lifts the hold on a ticket under a yes without a word of
+  the owner's, so that hold is a record and not a lock (the reader: not looser than before, since a rejection and
+  a reopening already set a yes aside, and the Log keeps the old yes); the play line's check mode now takes the
+  word GAME_KTOKENS, which ended with 2 before (it starts no player); one sentence of batch M's QA about the
+  replay test is out of date at the candidate, and the landing's word for the test folder says so. (3) A slip of
+  the orchestrator's, the ninth since 05:53, and a fault of the gate's script that it showed. To stop the run at
+  the first candidate the orchestrator sent the stop signal to the run's group, took the line that the running
+  check was stopped for the end of the run, and started the new run. The gate's script, asked to stop, stops the
+  running check, records it as failed and goes on with the next one. For about half a minute two runs worked in
+  one checkout: the first ran the tools' check and began the calibration check on the new candidate's files,
+  recording under the old candidate's folder. The orchestrator then stopped the first run's main process and its
+  check by their numbers. Its records were moved out of the checkout and none is used; no tracked file changed
+  (`git status` in the landing's checkout). If a check of the second run fails for this, it is run again alone.
+  The fault is filed as TLS-277 (proposed; a repair that changes no check, rule or refusal of the gate; not
+  approved by the orchestrator).
