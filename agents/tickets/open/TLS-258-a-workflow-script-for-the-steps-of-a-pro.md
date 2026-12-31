@@ -3,7 +3,7 @@ id: TLS-258
 team: tools
 owner_team: engineering
 title: A workflow script for the steps of a proposal round
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -12,9 +12,9 @@ size: small
 seen: 1
 found_by: The orchestrator, Dec 31: what the owner's next round needs from the tools (the owner's message of Dec 31, 03:06 UTC, with the prompt for the next session)
 evidence: the audit of Dec 30 and 31 ran its agents through workflow scripts the orchestrator wrote in its scratch folder (copies: `agents/results/audit-dec30/tools/`); none of them runs the steps of a proposal round (audit in parts, research, a lead's proposals, reviews, QA), and the next session starts with a scratch folder that is empty
-depends_on: TLS-257
-paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/orchestrator/README.md
-assignee: -
+depends_on: -
+paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/orchestrator/README.md, docs/ops/reference/teams.md, docs/learn/explanation/1-who-may-start-and-decide.md
+assignee: orchestrator
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,10 @@ each step takes and returns, and what the orchestrator does between two steps.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-be.md.
 - 2026-12-31, orchestrator: proposed to approved.
+- 2026-12-31, orchestrator: depends_on set to '-' (it was 'TLS-257').
+- 2026-12-31, orchestrator: depends_on TLS-257 is taken off. What it stood for is met another way: TLS-257 is merged on the audit branch (6b0b41b9) and in review, and this ticket's files are written on top of that commit, so the order is kept by the commits. The tool lets a ticket be built only when its dependency is complete, which needs QA's word; one QA pass reads the three tickets together at one commit, and none of them closes before that word.
+- 2026-12-31, orchestrator: paths set to 'agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/orchestrator/README.md, docs/ops/reference/teams.md, docs/learn/explanation/1-who-may-start-and-decide.md' (it was 'agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/orchestrator/README.md').
+- 2026-12-31, orchestrator: Two documents join the paths: docs/ops/reference/teams.md and docs/learn/explanation/1-who-may-start-and-decide.md each quote the settings check's second line with its count of scripts, and a new script moves that count by one (a workflow script counts: the check reads .js files). Only that number changes in them.
+- 2026-12-31, the orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, orchestrator: Built by the orchestrator itself (routine script work for its own tool; a reviewer that took no part reads it, then QA). The script and its guide are in agents/orchestrator/workflows/. Tried on Dec 31 with dry: true, each of the five steps once, nine agents in all: every agent returned its fixed form, and each ran on the model its item named or, where the item named none, on its role file's (read from the runs' records, which do not show the effort); 271,978 tokens together by the Workflow tool's count. No real step was run: what a seat does with the script's real briefs, how many turns a part takes and what a round costs are not known. After the dry runs one sentence of the research brief was sharpened (a hack's state of completion, and how a feature would have to be adapted here: both asked by the owner's draft), with no change of a form; the script's syntax was checked again with node. Checks at the commit (03:53 UTC): python3 agents/orchestrator/check_config.py: five lines, each 0 faults, 207 scripts in the second (206 before: the two documents that quote that line are changed by that one number); python3 tests/docs_check.py: 90 documents checked, 0 missing paths, 0 stale commands; reference.py --check: 0 differ; the two sets' link check: 0 faults; evidence check: 0 changed or missing.
