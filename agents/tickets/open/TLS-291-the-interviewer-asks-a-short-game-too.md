@@ -3,7 +3,7 @@ id: TLS-291
 team: tools
 owner_team: engineering
 title: The interviewer asks a short game too
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/trial-dec31/README.md (three games of 12 to 16 minutes,
 depends_on: -
 paths: agents/players/interview.py, tests/tools_check.py, tests/play/check_play.py, agents/players/README.md, docs/WORKFLOWS.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -52,3 +52,8 @@ after that game's last. No topic, opener or word of the brief changes.
 - 2026-12-31, orchestrator: paths set to 'agents/players/interview.py, tests/tools_check.py, tests/play/check_play.py, agents/players/README.md, docs/WORKFLOWS.md' (it was 'agents/players/interview.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md').
 - 2026-12-31, orchestrator: Paths: tests/play/check_play.py is in (no owner's yes is recorded on this ticket, so its paths may grow). Its part check_interview() makes up a run without a running session; since TLS-269 (50fc5c7c) no fight is told of such a run, so the part fails with 'no boss fight to ask about'. The check gets a stand-in for the running session, keeps every assertion, and gains the new rule itself: with the session ended no fight is told.
 - 2026-12-31, orchestrator: Calls, counted by the builder and the reviewer: at most three an hour for each game, as before for each game, but no longer bundled for a machine: with four games at once up to 12 calls an hour there instead of 3 (for 54 games on M machines at most min(162, 60 x M) an hour, before 3 x M). Each call carries its own brief, so a round with the interviewer costs more than before; the figure belongs into the request for the next round. The reviewer found that --once now honours the pause too: kept, and said in the script's head and in the guide.
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 262395a283c9e85503f3e4d3a7917cc35fef0072: First look: pause holds after failed, empty, skipped and dropped calls in one script run; TOPICS, BRIEF, OWN and the call unchanged; new tests fail without their part. Second look: The follow-up is sound: the README now states the restart and --once pauses as the code behaves, a future-dated time no longer stalls a run, and each of the three new test additions fails without its part.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. merged as 262395a283c9e85503f3e4d3a7917cc35fef0072; one line of the script's head was wrapped after the second look, nothing else
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

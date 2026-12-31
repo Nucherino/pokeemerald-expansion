@@ -3,7 +3,7 @@ id: TLS-233
 team: tools
 owner_team: engineering
 title: Under an authorized job, a game whose own ROM is not the job's is refused
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: a follow-up from the build of T
 evidence: the build of TLS-133 (Dec 30, commit `8cd58aec` of its branch): its builder records a game's second ROM (`rom_sha1_begun`, `rom_sha1_playing`, `rom_sha1` `unknown`, a line in the report) and stops there: the launcher `agents/players/playthrough.py` is not told which ROM the job named, and telling it needs a line in the play block of `agents/players/fleet.sh`, which is outside TLS-133's files and outside the owner's yes of Dec 30, 20:00 UTC (the launcher, the backup script, the keeper script, the players' machine brief)
 depends_on: TLS-133
 paths: agents/players/fleet.sh, agents/players/playthrough.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md
-assignee: -
+assignee: coder
 reviewer: -
 tests: python3 tests/tools_check.py
 tokens: 0
@@ -54,3 +54,5 @@ not refused. The play block is part of the rule that starts players, so this nee
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: refuse it. It does not go on. It starts again on the right version or is left out of the round. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC
 - 2026-12-31, orchestrator: From the reviewer of TLS-240: restore copies the built ROM to game.gba and leaves no facts file, while status.json keeps the saved game's ROM facts until the next session. A check that only hashes game.gba would pass a restored game of an older game file: judge from rom_sha1, or rom_sha1_begun and rom_sha1_playing, in status.json.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. TLS-291, which shares two files, is merged and in review; built today because every play round of the next phase runs under a job
