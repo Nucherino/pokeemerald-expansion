@@ -3,7 +3,7 @@ id: TXT-039
 team: text
 owner_team: player-experience
 title: Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -67,3 +67,5 @@ Other ways: leave it to each ticket's reviewer (that is how the green lines stay
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-3' (it was '-').
 - 2026-12-31, code-reviewer-3: verdict fix for commit 41dde966db819a10222443537b3a4cc7eab6cd6c: fix. Must-fix: text-voices.md line 184 states 'a second arc after Juan, with the dismissed admins as villains' as settled; the owner set that arc aside the same evening, so only 'direction B' stays. Should-fix: lines 44 to 48, the cackle list reads as complete though Emerald's Fufufu also stands around Archie's rewritten speech in SeafloorCavern_Room9; line 55 cuts a quote in mid-sentence; base_lines.py line 87 calls every text the hack's when the base lacks the map, without a word; the tools_check case near line 2570 would pass if the 'named elsewhere' part were lost. Held: all quotes found, attributions and both corrections (Maxie's Fufufu at Mt. Chimney and the Space Center), the box and cost claims, the script's marks on 87 texts, no writes, standard library only; tools_check and docs_check clean.
 - 2026-12-31, orchestrator: testing to implementing. the reviewer's must-fix point
+- 2026-12-31, coder-2: second commit 018c032e on t/TXT-039: the page says only that direction B was chosen and that its story is open, the questions stay questions; the cackle list says 'for example' and names the Seafloor Cavern; the cut quote is marked; base_lines.py says when the base has no such map, with a case for it; the tools_check case fails when the named-elsewhere part is taken out (tried). tools_check 256 tests, 4 skipped; docs_check clean; check_config 0 faults.
+- 2026-12-31, orchestrator: implementing to testing.
