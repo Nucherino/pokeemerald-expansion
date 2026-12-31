@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (408)
+## Complete (409)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -104,6 +104,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-124](archive/TLS-124-the-ticket-tool-s-check-finds-what-its-m.md) | tools | engineering | The ticket tool's check finds what its moves refuse | normal | 1 | normal |  | coder-11 | code-reviewer |
 | [TLS-125](archive/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 | code-reviewer |
 | [TLS-126](archive/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  | coder-12 | code-reviewer |
+| [TLS-128](archive/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  | coder | code-reviewer |
 | [TLS-134](archive/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  | coder-51 | code-reviewer |
 | [TLS-135](archive/TLS-135-the-settings-check-sees-a-model-wherever.md) | tools | engineering | The settings check sees a model wherever one can be set | normal | 1 | normal |  | coder-61 | code-reviewer |
 | [TLS-137](archive/TLS-137-a-job-for-players-or-the-simulator-names.md) | tools | engineering | A job for players or the simulator names a commit that dev holds | normal | 1 | small |  | coder-78 | code-reviewer |

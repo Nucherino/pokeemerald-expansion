@@ -3,7 +3,7 @@ id: TLS-128
 team: tools
 owner_team: engineering
 title: The locks: waiting and counting
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -40,6 +40,7 @@ environment is refused at once and told why.
 - Every test of `agents/orchestrator/tests` passes.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -56,3 +57,8 @@ environment is refused at once and told why.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look (12:43 UTC) had found one must-fix: a job's emulators beyond its declared number were counted nowhere. The orchestrator put the new fingerprint into reference.py and re-wrapped one line of the opening text at the merge; the words for four documents are the builder's.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, code-reviewer: verdict accept for commit ecde1e1961121562c55a6ef2e50f104ec83e6f50: A marked emulator older than its holder is now counted as outside the locks. The new test passes with the change and fails without it; two old emulators plus two new ones count as four.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words, on the correction QA asked for at the merge of 12:55 UTC (an emulator left by an earlier try of the same job id let one job in past the cap). The builder: 68 tests of the locks pass, the new one fails on the code before. QA looks at this commit.
+- 2026-12-31, qa-release: verdict ready for commit ecde1e1961121562c55a6ef2e50f104ec83e6f50: QA at ecde1e19: my orphan case is now refused; the new test fails on ff9d7a5a's locks.py; test_locks, test_reference, test_scheduler, reference.py and docs_check pass. Small should-fix: WORKFLOWS.md does not yet say the start-time condition.
+- 2026-12-31, orchestrator: The line above: QA's own words. The sentence in docs/WORKFLOWS.md is put right in the commit after this one, with QA's own words. The whole test folder and tools_check are left to the landing.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit
