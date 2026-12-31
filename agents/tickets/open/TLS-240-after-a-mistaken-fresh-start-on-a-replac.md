@@ -14,8 +14,8 @@ found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M a
 evidence: QA of TLS-133 (Dec 31, at 3674d175, its Log): the launcher writes a game's facts (`agents/runs/NAME.sessions/facts`, among them when the game began) at a fresh start; `restore` puts the saved game back but leaves those facts; `agents/players/backup.py` then compares the restored game with facts of the other game and refuses every backup as "another game"; nothing is written over; and a game moved back to the ROM it began on drops out of the report of `backup.py`
 depends_on: -
 paths: agents/players/playthrough.py, agents/players/backup.py, tests/tools_check.py, agents/players/README.md
-assignee: -
-reviewer: -
+assignee: coder
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -49,3 +49,5 @@ read or written. It changes scripts that write saved games: the owner's yes.
 - 2026-12-31, orchestrator: Needs the owner's yes (it changes scripts that write saved games); listed for the owner in the audit's final report and the handoff. Not built before.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes, today. Tested with made-up files only, no player. [The option the owner chose, as it was put to them on Dec 31; answered at 12:24 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:24 UTC
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
