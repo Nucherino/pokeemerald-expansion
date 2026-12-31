@@ -3,7 +3,7 @@ id: TLS-211
 team: tools
 owner_team: engineering
 title: A part's record committed as executable is skipped by collect without a line
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: yes
@@ -52,3 +52,8 @@ do not change.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. a coder starts in a worktree of its own
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit cccb93b162dd7774a6c7f780faa42dc48820ff2e: Meets both points: an executable record is now named with its reason. For all-100644 branches output and exit codes matched the old script in five calls. The new test fails without the change; 16 tests pass with it. Only the two allowed files changed. Notes only.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Left as it is: when a part's record has another mode, the same part's job record is still left out without a line (older than this change). The sentence in docs/WORKFLOWS.md was put in at the merge.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
