@@ -109,7 +109,9 @@ same here and in `agents/orchestrator/CHECKER.md`:
    hold records of more than one N for the commit, say which with `--parts N`: those of another N are left out,
    with a line each. Exit code 0: the gate counts the set, and every record asked for was copied or is here
    already (one that `--parts` leaves out is not copied either, and changes neither code); 1: otherwise; 2:
-   refused. Its last line names every record that was asked for and not copied, and why. After each `collect`: `git fetch origin dev` and `git rev-parse origin/dev`, which must print the
+   refused. Its last line names every record that was asked for, read and not copied, and why; a record of another
+   file mode than `publish` writes is not read: a line of its own names it, and it changes neither code. After each
+   `collect`: `git fetch origin dev` and `git rev-parse origin/dev`, which must print the
    commit the orchestrator pushed last. If it prints anything else, stop the machines and tell the owner: a
    machine can write to the repository, and only its brief and the hook, which can be passed by, keep it from
    `dev`. Then commit the records and push to `dev`.

@@ -51,10 +51,11 @@ later try only after it has the earlier one's end. After the push --base must be
 the default, holds the change by then.
 Each of the gate's reasons says beside its text what it is (pre_push.py, `Problem`: the check, the part, a kind), and
 `collect` sorts them by that, not by the wording. Its last line names every record that it did not copy though it was
-asked for, and why.
+asked for, and why. A record of another file mode than `publish` writes (100644) is not read at all: a line of its own
+names it, and the last line does not.
 Exit code 0: the gate counts the set, and every record that is asked for was copied or is here already. A record that
---parts leaves out is not copied either, and changes neither code. 1: the gate does not count the set, or a record that
-is asked for was not copied. 2: refused.
+--parts leaves out, or one of another file mode, is not copied either, and changes neither code. 1: the gate does not
+count the set, or a record that is asked for was not copied. 2: refused.
 """
 import argparse
 import json
@@ -178,10 +179,15 @@ def blob(name: str) -> bytes:
     return git("cat-file", "blob", name).stdout
 
 
+def tree(ref: str, *folders: str) -> dict[str, list[str]]:
+    """Every file a commit holds in these folders, with its [mode, type, blob]."""
+    lines = said("ls-tree", "-r", "-z", ref, "--", *folders).split("\0")
+    return {path: words.split() for words, path in (line.split("\t", 1) for line in lines if line)}
+
+
 def listed(ref: str, *folders: str) -> dict[str, str]:
     """The plain files a commit holds in these folders, with their blobs."""
-    lines = said("ls-tree", "-r", "-z", ref, "--", *folders).split("\0")
-    return {path: words.split()[2] for words, path in (line.split("\t", 1) for line in lines if line) if words.startswith("100644 blob ")}
+    return {path: words[2] for path, words in tree(ref, *folders).items() if words[:2] == ["100644", "blob"]}
 
 
 # -- plan ----------------------------------------------------------------------------------------------------------
@@ -380,6 +386,10 @@ def collect(args) -> int:
             left_out += [f"{ref}: {file} (a different file is here)"] if what == "kept" else []
             print(f"{ref}: {file} ({read(content).get('state')}): " + ("NOT copied: a different file is here, and it stays" if what == "kept" else what))
             taken.add(file)
+        for path, (mode, *_) in tree(commit_of(ref), folder, JOBS).items():  # what `listed` passes over is said too
+            file = path.removeprefix(f"{folder}/")
+            if mode != "100644" and (JOB_FILE.fullmatch(path) or (file.startswith(f"{args.name}.part-") and PART_FILE.fullmatch(file))):
+                print(f"{ref}: {file}: NOT copied: its file mode is {mode}, and publish writes 100644")
         jobs |= {path: one for path, one in jobs_on(files, commit, args.name).items() if args.parts in (None, (part_of(one[0]) or (0,))[-1])}
     for file in sorted(taken):  # after every branch: a failed record that a later one stands beside is left where it is
         if file == records_here(commit, PART_FILE.fullmatch(file)[1])[-1] and read((REPO / folder / file).read_bytes()).get("state") == "failed":

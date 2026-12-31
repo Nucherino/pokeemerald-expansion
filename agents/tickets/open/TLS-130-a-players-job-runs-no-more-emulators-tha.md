@@ -3,7 +3,7 @@ id: TLS-130
 team: tools
 owner_team: engineering
 title: A players job runs no more emulators than its kind counts, and starts only itself
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -54,3 +54,4 @@ it waits for the owner's yes.
 - 2026-12-31, orchestrator: paths set to 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md' (it was 'agents/orchestrator/job_auth.py, agents/config/resources.yaml, agents/orchestrator/scheduler.py, tests/tools_check.py, agents/orchestrator/tests/test_scheduler.py, docs/ops/reference/queue-and-locks.md, docs/WORKFLOWS.md').
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built now: TLS-281 is merged; the owner's yes of Dec 31

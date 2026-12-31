@@ -3,7 +3,7 @@ id: TLS-226
 team: tools
 owner_team: player-experience
 title: A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The orchestrator, the audit of Dec 30: follow-ups from the reviews, QA
 evidence: the code review of TLS-132 at `cc4f3af6` (Dec 30), its notes: `agents/players/playthrough.py`, `used_before()` (a cut-short `status.json` leaves only this machine's logs to count), `report()` (a launcher that skips a held game and plays another rewrites `agents/results/playthrough_runs.csv` without the held game's row), `WRITTEN_DOWN` (the launcher needs Linux's `/proc` and no line of the file's head says so); `agents/players/backup.py`, `restore()` (a game without `game.sav` is not restored and then counts from 0 although its saved `status.json` holds the total)
 depends_on: TLS-133
 paths: agents/players/playthrough.py, agents/players/backup.py, tests/tools_check.py
-assignee: -
-reviewer: -
+assignee: coder
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; cd agents/orchestrator/tests && python3 -m unittest test_scheduler
 tokens: 0
 ---
@@ -50,3 +50,6 @@ scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or
 - 2026-12-30, orchestrator: From QA of TLS-132 (Dec 30, at 56ca01e6): one more way a game's carried total falls short, beside the two this ticket names: on a lost and replaced machine the sessions since the last push are not in the restored total, so a game can end over its bound by more than its last session. It belongs to the owner's choice this ticket asks for.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes, today. Tested with made-up files, no player. The limit then holds in those cases too. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built now: TLS-281 is merged; the owner's yes of Dec 31

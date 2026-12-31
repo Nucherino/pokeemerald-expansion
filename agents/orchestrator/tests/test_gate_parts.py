@@ -598,6 +598,32 @@ class Parts(unittest.TestCase):
         self.assertEqual([line.split(":")[1] for line in against], [" check long, share 1 of 2", " check long, share 2 of 2"], said)
         self.assertRegex(said, r"(?m)^the gate still asks for other things \(2\): check lint, nothing recorded.*; the guard stand-in says: ")
 
+    def test_collect_names_a_record_of_another_file_mode(self) -> None:
+        """`publish` writes 100644 only, so such a branch is made by hand."""
+        base, merge, jobs = self.ready()
+        for slot, job in enumerate(jobs, 1):
+            at = self.machine(slot, merge, base)
+            self.tool("run_job.py", job["id"], "--slot", str(slot), at=at)
+            self.published(slot, at, job)
+        one, two = self.fetched()
+        self.tool("pre_push.py", "--base", base, "--without", "long")
+        file = f"agents/results/checks/{merge}/long.part-1-of-2.json"
+        job = f"agents/runs/jobs/{jobs[0]['id']}/record-try1.json"
+        self.git("checkout", "-q", "--detach", one, at=self.dev)
+        self.git("update-index", "--chmod=+x", file, job, at=self.dev)
+        self.git("commit", "-q", "-m", "executable", at=self.dev)  # not self.commit: its `add -A` would take the bit off
+        self.git("branch", "executable", "HEAD", at=self.dev)
+        why = "NOT copied: its file mode is 100755, and publish writes 100644"
+
+        said = self.tool("gate_parts.py", "collect", "long", "--from", "executable", two, "--base", base, code=1).splitlines()
+        self.assertIn(f"executable: long.part-1-of-2.json: {why}", said)
+        self.assertIn(f"executable: {job}: {why}", said)
+        self.assertEqual(said[-1], "long: the gate would NOT count what is here")
+        self.assertFalse((self.here / file).exists())
+
+        said = self.tool("gate_parts.py", "collect", "long", "--from", one, two, "executable", "--base", base)  # the exit code stays 0
+        self.assertIn(f"executable: long.part-1-of-2.json: {why}", said.splitlines())
+
     def test_the_last_line_names_what_was_not_copied_and_the_note_says_what_taking_a_file_out_does(self) -> None:
         base, merge, jobs = self.ready()
         for slot, job in enumerate(jobs, 1):
