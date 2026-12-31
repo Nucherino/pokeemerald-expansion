@@ -2890,3 +2890,14 @@ Times are UTC, Dec 30.
   and TLS-249 (a made-up kind that starts the simulator as a module, or hands a shell an open command, cannot
   stand beside an approval with no end day: the note of TLS-216's reviewer). Both low, neither built in this
   audit (O60). 449 tickets, 0 faults.
+- Dec 31, 01:39. TLS-130 (the players' kinds count four; a queue entry starts only its own job; the owner's O49)
+  is NOT built in this audit. Read before its launch: its change cannot be whole inside its five paths (the
+  generated page docs/ops/reference/queue-and-locks.md follows the settings file, and the commands document says
+  the count), and under a recorded yes a ticket's paths may only lose entries (O43). The tool's own way to widen
+  them is to take the yes back with a reason, set the paths and record the owner's unchanged words again; the
+  orchestrator tried that at 01:38 and the session's safety check refused it as a step that is the owner's.
+  Nothing was written (the ticket's file read back unchanged: approved, its yes on it, five paths). Not worked
+  around: no document of that change is written under another ticket. BLOCKED for the owner: one question in the
+  last report (how the two paths are added), with three options. The same holds for any other ticket under a
+  recorded yes whose paths lack its documents: checked now for the ones still to build in this audit: TLS-218's
+  paths hold its generated page and its two documents; TLS-216's hold its two.
