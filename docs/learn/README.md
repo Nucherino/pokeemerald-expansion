@@ -79,3 +79,8 @@ that text.
 - [Picture 4: locks, and what happens when something fails](diagrams/4-locks-and-failures.md): how jobs share one
   machine by **locks** (a lock is a note that says "in use", so that another job waits), and what happens when a job
   waits too long, runs too long or dies.
+
+These pages are about how work is checked. For the game itself,
+[`app/README.md`](../../app/README.md#changing-the-game-where-each-thing-is) says where each thing is, and
+[`WORKFLOWS.md`](../WORKFLOWS.md), "A round's evidence", describes the scripts that draw and check its maps and work
+out the level a party reaches.

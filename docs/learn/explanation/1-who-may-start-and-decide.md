@@ -137,7 +137,7 @@ brief, the text that tells it what to do, is then all that asks it not to use th
 
 **Limits.** Every agent that the orchestrator starts from a role file has a **shell**, a command line in which it
 can run any program on the machine. That includes the scripts that start paid players. Players and the
-**interviewer** (the agent that writes the questions put to them) are started without a shell:
+**interviewer** (the agent that puts questions to them) are started without a shell:
 `agents/players/playthrough.py` and `agents/players/interview.py` pass `--tools ""`, which asks for none of the
 built-in tools. About starting sessions the teams guide states it plainly: where a setting does not hold an agent,
 "a rule" does, "not a lock".

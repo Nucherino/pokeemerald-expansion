@@ -51,7 +51,8 @@ folders** (folders under `agents/runs/` where the tools keep the games they play
 **checkout** is one copy of the repository's files on disk), or too many of the machine's emulators. Waiting has an
 end, so that a stuck job cannot hold up all the others for ever. After ten minutes, the usual limit, the job fails
 with the state `lock-timeout` and **exit code** 74. An exit code is the number a program leaves when it ends; 0
-means success. The command never ran, so nothing is known about what it would have checked.
+means success. The command never ran, so nothing is known about what it would have checked. A job asked for from
+inside the job that alone is in its way fails so at once: waiting could not help.
 
 A job that is **running** has a time limit too, set for its kind (test runs, builds and so on each have one). Past
 it, the job is stopped: `timed-out`, code 76. A stopped check has no result, and no result is not a pass. When the

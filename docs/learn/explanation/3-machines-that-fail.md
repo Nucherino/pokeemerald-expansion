@@ -87,8 +87,8 @@ takes no lock and has no limit from it; its emulators are still counted.
 above, for a job of players: the session of such a program is seen once the session's first program has ended, if a
 program still alive in it has the mark and points to the same locks. A job whose `run` was killed is cleared only
 when another job asks. For a job of players, a **shell** (a program that runs commands) from somewhere else that
-carries the same job's name and points to the same locks is taken for this job's. And the script measures a wait
-by the machine's clock, which can be set back (ticket TLS-128).
+carries the same job's name and points to the same locks is taken for this job's. And the limit that the next job
+reads for a killed `run` is a time by the machine's clock, which can be set back.
 
 A comparison: a study room booked "from 2 to 3" is free at 3 even if the last group forgot to hand back the key.
 It stops fitting because a booking ends by itself, and here a process has to notice the time and stop the holder.

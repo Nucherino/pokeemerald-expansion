@@ -33,7 +33,7 @@ No path is closed in full: the last table of this page names what words alone st
 - BLOCKED until the owner opens players: path 14 (O61);
 - accepted for this audit: path 15, whose postcondition is that the guard's twelve lines stand as they were (P2 of
   `ledger.md`, section 7) and that rule 2 of `CLAUDE.md` holds what the guard does not see; its ticket TLS-128 is
-  approved and not built.
+  complete and did not change the guard.
 
 The register as a whole is postcondition P4 of `ledger.md`, section 7.
 
@@ -52,9 +52,9 @@ The register as a whole is postcondition P4 of `ledger.md`, section 7.
 | Remediation | first agreed (O4): the rule replaced by the queue's one command. Decided instead (O21): both play rules removed, none added |
 | Owner | yes: given (O21, which replaces O4) |
 | Verification | the settings file read word for word; the Fleet tests of `tests/tools_check.py` |
-| Tickets | TLS-115, TLS-121, TLS-132, TLS-157, TLS-216 (complete); TLS-233, TLS-243 (proposed) |
+| Tickets | TLS-115, TLS-121, TLS-130, TLS-132, TLS-157, TLS-216 (complete); TLS-233, TLS-243 (approved) |
 | Disposition | built: the project's settings allow no command, and an authorized job names when its sessions stop and what one game may use. Not closed: a session whose own mode does not ask can still run the line, so the line's own check of an authorized job stays the gate |
-| Since (Dec 31, 06:34 UTC) | TLS-115 and TLS-121: as written on Dec 30 (both complete). TLS-132 is complete: an authorized players' job must name until when its sessions start (`STOP_AT`) and what one game may use (`GAME_KTOKENS`, 1 to 20000 thousand weighted tokens). TLS-157 is complete: a job may name the Badge its games end at (`END_BADGE`). TLS-216 is complete: the spending approval covers script-only checks alone; a players' job is covered only by an entry of `spending.rounds` for its round, and none is recorded, so no players' job can be written or started. Still open: nothing compares an authorized job's settings with what the owner said yes to (TLS-243, proposed, needs the owner), and a game whose own ROM is not the job's is not refused (TLS-233, proposed, needs the owner) |
+| Since (Dec 31, 15:00 UTC) | TLS-115 and TLS-121: as written on Dec 30 (both complete). TLS-132 is complete: an authorized players' job must name until when its sessions start (`STOP_AT`) and what one game may use (`GAME_KTOKENS`, 1 to 20000 thousand weighted tokens). TLS-157 is complete: a job may name the Badge its games end at (`END_BADGE`). TLS-216 is complete: the spending approval covers script-only checks alone; a players' job is covered only by an entry of `spending.rounds` for its round; one was recorded on Dec 31 for one trial of three short games (TLS-286) and taken out when they had ended, so no players' job can be written or started. TLS-130 is complete: a queue entry starts only the job of its own id. With the owner's yes of Dec 31, and not yet built when this was written: an authorized job's settings are compared with what the owner said yes to (TLS-243), and a game whose own ROM is not the job's is refused (TLS-233) |
 
 ### 2. The launchers under it have no check of their own
 
@@ -188,9 +188,9 @@ The register as a whole is postcondition P4 of `ledger.md`, section 7.
 | Remediation | a holder's record carries the boot and the start time; a job's own record, not a typed word, ends it |
 | Owner | no |
 | Verification | two probes (an unrelated `sleep` was stopped; one program was left after `stop`) |
-| Tickets | TLS-113, TLS-127, TLS-173, TLS-222 (complete); TLS-128, TLS-223 (approved, not built) |
+| Tickets | TLS-113, TLS-127, TLS-128, TLS-173, TLS-222 (complete); TLS-223 (approved, not built) |
 | Disposition | built, in part; a tool started by hand is accepted as a limit |
-| Since (Dec 31, 06:34 UTC) | TLS-113: as written on Dec 30 (complete). TLS-127 is complete: a holder's record carries the machine's boot and the program's start, so a stranger that got a job's number after a restart is not taken for the job's program, and every program of a job's session is ended with it. TLS-173 is complete. TLS-222 is complete: a `run` that cannot read or write the locks starts nothing and says so in one line, and what outlived a players' program holds the players' lock until it ends, also past the job's limit: it is named, and no script stops it. Still open: a tool started by hand takes no lock; a build by hand is not counted (TLS-128, approved, not built); the queue's tests leave empty lock files in the machine's real lock folder (TLS-223, approved, not built) |
+| Since (Dec 31, 15:00 UTC) | TLS-113: as written on Dec 30 (complete). TLS-127 is complete: a holder's record carries the machine's boot and the program's start, so a stranger that got a job's number after a restart is not taken for the job's program, and every program of a job's session is ended with it. TLS-173 is complete. TLS-222 is complete: a `run` that cannot read or write the locks starts nothing and says so in one line, and what outlived a players' program holds the players' lock until it ends, also past the job's limit: it is named, and no script stops it. Still open: a tool or a build started by hand takes no lock and is not counted (TLS-128 is complete and did not change that); the queue's tests leave empty lock files in the machine's real lock folder (TLS-223, approved, not built) |
 
 ### 10. The settings check reads names as they are written
 
@@ -273,9 +273,9 @@ The register as a whole is postcondition P4 of `ledger.md`, section 7.
 | Remediation | the fixes below, then one measured job on the owner's yes |
 | Owner | yes: players |
 | Verification | none possible without players |
-| Tickets | TLS-129, TLS-131, TLS-132, TLS-133, TLS-157, TLS-198, TLS-216, TLS-232 (complete); TLS-130 (approved, not built); TLS-226, TLS-233, TLS-240, TLS-243 (proposed) |
+| Tickets | TLS-129, TLS-131, TLS-132, TLS-133, TLS-157, TLS-198, TLS-216, TLS-226, TLS-232, TLS-240 (complete); TLS-130 (complete); TLS-233, TLS-243 (approved) |
 | Disposition | blocked until the owner opens players: no players' job ran in this audit (O61); the request for a first measured run is `agents/results/audit-dec30/player-round-request.md`, and the audit's final report beside it holds the request in short (section 10, point 64) |
-| Since (Dec 31, 06:34 UTC) | TLS-129 and TLS-198: as written on Dec 30 (complete). Built since: TLS-131 (complete: no second start by itself, a yes with an end), TLS-132 (complete: a bound for one game, one launcher a game), TLS-133 (complete: saved games on a replaced machine), TLS-157 (complete: a job may end its games at a Badge), TLS-216 (complete: a players' round is covered only by its own entry of the approval) and TLS-232 (complete: the play tools no longer read a saved game while the game is moving it). Four games against three counted emulators: TLS-130 is approved, not built (the owner's O49). Still true: no players' job has ever run through the queue, the kinds' minutes are placeholders, and `pool.players_run_measured` is false, so no players' job gets a pool slot before one run was measured on the owner's yes. Four follow-ups need the owner (TLS-226, TLS-233, TLS-240, TLS-243) |
+| Since (Dec 31, 15:00 UTC) | TLS-129 and TLS-198: as written on Dec 30 (complete). Built since: TLS-131 (complete: no second start by itself, a yes with an end), TLS-132 (complete: a bound for one game, one launcher a game), TLS-133 (complete: saved games on a replaced machine), TLS-157 (complete: a job may end its games at a Badge), TLS-216 (complete: a players' round is covered only by its own entry of the approval) and TLS-232 (complete: the play tools no longer read a saved game while the game is moving it). TLS-130 is complete (the owner's O49 and O105): both players' kinds count four emulators, `job_auth.py` refuses a `J` above either count, and a queue entry starts only its own job. TLS-226 and TLS-240 are complete: a held game keeps its row and its count, and a restored saved game stays backed up. On Dec 31 three real games ran as a trial on one cloud machine (TLS-286; `agents/results/trial-dec31/README.md`). They were started by the play line and not through the queue, so it is still true that no players' job has ever run through the queue, that the kinds' minutes are placeholders, and that `pool.players_run_measured` is false: no players' job gets a pool slot before one run was measured on the owner's yes. TLS-233 and TLS-243 have the owner's yes of Dec 31 |
 
 ### 15. A build beside a live emulator
 
@@ -287,12 +287,12 @@ The register as a whole is postcondition P4 of `ledger.md`, section 7.
 | Likelihood, reach | low; results filed under the wrong ROM |
 | Held today by | the guard sees run folders, emulators with this checkout's ROM and jobs that hold emulators |
 | Gap | the guard is skipped when `locks.py` cannot run, and for the goals `check` and `generated` alone; it looks once, and a build by hand takes no lock, so a job can start during a build |
-| Remediation | a running build is counted by the locks (TLS-128). The guard's lines are frozen: no change to `app/Makefile` in this audit |
+| Remediation | a build started by hand is counted by the locks (not built). The guard's lines are frozen: no change to `app/Makefile` in this audit |
 | Owner | yes for any further line of `app/Makefile` |
 | Verification | the lines read |
-| Tickets | TLS-128 (approved, not built) |
+| Tickets | TLS-128 (complete) |
 | Disposition | accepted for this audit; rule 2 of `CLAUDE.md` holds it |
-| Since (Dec 31, 06:34 UTC) | Unchanged: the guard's lines are frozen in this audit, and TLS-128 (a running build is counted by the locks) is approved, not built |
+| Since (Dec 31, 15:00 UTC) | TLS-128 is complete: a job of the kind `build` and one of the kind `unit-tests` share a group, so one waits for the other. A build started by hand still takes no lock. The guard's lines in `app/Makefile` are unchanged |
 
 ## What the audit found beside the fifteen
 

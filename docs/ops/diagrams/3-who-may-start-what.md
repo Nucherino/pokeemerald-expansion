@@ -31,28 +31,22 @@ flowchart TD
     SP -->|"covers it? --slot<br/>reads dev's"| HELD
     HELD -->|"no"| NR(["does not run"])
     HELD -->|"yes"| CMD["the job's command<br/>under its locks"]
-    CMD -->|"a players job"| PLAY
-    P130{{"APPROVED, NOT BUILT: TLS-130<br/>players' kinds count four<br/>emulators; a queue entry<br/>starts only its own job"}} -.->|"would add"| CMD
+    CMD -->|"a players job:<br/>its own JOB= only"| PLAY
 
     ORC -->|"by rule, only it"| START["start a cloud<br/>session or<br/>a schedule"]
     PLAIN["plain session, or agent<br/>with no role file: has the tools"] -->|"offered the tools<br/>(the probe, Dec 30)"| START
     ROLE["agent from<br/>a role file"] -.-x|"not offered"| START
-
-    classDef prop fill:#fff8e1,stroke-dasharray:6 4
-    class P130 prop
 ```
 
 ## How to read it
 
-Shapes and lines carry the difference. A solid box or diamond is what this checkout holds. A hexagon with a dashed
-border is not built: it names one ticket ([the board](../../../agents/tickets/BOARD.md)), and its id is in the label
-and in the table. A slanted box is a way that no job check guards. Execution begins at two boxes, "players start"
-and "the job's command under its locks" (the checks of the push gate are in [picture 1](1-push-gate.md)). The queue
-starts nothing itself: for a pool job `scheduler.py plan` prints a START order, and the orchestrator carries it out
-by starting a session. A session or a schedule can also be started with no queue job, and the box at the bottom
-draws that as a start of its own. All that is drawn without a dashed border is built. A dotted line with a cross
-means the thing is not there. "CLOSED" and "EMPTY" are states of Dec 30. The script names are in `agents/players/`
-and `agents/orchestrator/`.
+Shapes and lines carry the difference. A box or diamond is what this checkout holds. A slanted box is a way that no
+job check guards. Execution begins at two boxes, "players start" and "the job's command under its locks" (the checks
+of the push gate are in [picture 1](1-push-gate.md)). The queue starts nothing itself: for a pool job
+`scheduler.py plan` prints a START order, and the orchestrator carries it out by starting a session. A session or a
+schedule can also be started with no queue job, and the box at the bottom draws that as a start of its own. All that
+is drawn is built. A dotted line with a cross means the thing is not there. "CLOSED" and "EMPTY" are states of
+Dec 30. The script names are in `agents/players/` and `agents/orchestrator/`.
 
 **Asking is not running.** The settings allow no command: the two `fleet.sh play` rules are gone and none is added
 (TLS-115). The play line still starts nothing without an authorized job, and its own check, `job_auth.py`, is the
@@ -98,8 +92,9 @@ own machine, good until Jan 7, 2027 (`docs/WORKFLOWS.md`, "Balance"); that it go
 The guard `approvals` names the queue's file too: a push to `dev` or `master` that changes it needs a second
 party's word. That word is asked at the push: it holds no run, and it does not check that the owner said a yes.
 
-**The dashed box.** TLS-130 has the owner's yes and is not built: it waits for the owner's decision on its list of
-files (the last line of the ticket's Log). There is no other dashed box.
+**A players job from the queue.** Both players' kinds count four emulators, the most that `J` can ask for. So such
+a job starts only when no emulator is in use, and no job with an emulator starts beside it. `job_auth.py` refuses a
+`J` above either count.
 
 **What the guard names.** Fourteen files: `agents/config/resources.yaml`, which holds the approval; `job_auth.py`,
 `scheduler.py`, `run_job.py`; the authorized jobs file; the queue's file, `agents/orchestrator/queue.json`;
@@ -158,8 +153,7 @@ two `fleet.sh play` rules. At `d5928b57` the first printed `approved: false` and
 | spending approval | queued, not held | a paid job is held with no approval, or with none that covers it (`covers` for the kinds it names, else its round's entry) before that part's last moment (`no end day` has none); with `--slot` the approval is `dev`'s; a players job gets no pool slot while `pool.players_run_measured` is not true | `scheduler.py`, `held` (`spending_ok`); `job_auth.py`, `part_of`, `endless`; `run_job.py`, `on_dev` |
 | queued, not held | does not run | exit code 3 with one line | `run_job.py`, `REFUSED` |
 | queued, not held | the job's command | runs through the locks | `run_job.py`, `run` |
-| the job's command | fleet.sh play | a players job's command is the play line | `agents/config/resources.yaml`, `job_kinds`, `targeted-play`, `fleet-share` |
-| TLS-130 (not built) | the job's command | would add: the two players' kinds count four emulators (today three), as many as a job may ask games at once, and a queue entry starts only the job of its own name | `agents/tickets/archive/TLS-130-a-players-job-runs-no-more-emulators-tha.md` |
+| the job's command | fleet.sh play | a players job's command is the play line, and its `JOB=` names no job but the entry's own | `agents/config/resources.yaml`, `job_kinds`, `targeted-play`, `fleet-share`; `scheduler.py`, `command_fault` |
 | orchestrator records it | start a session or schedule | the orchestrator alone starts them | the teams' guide, "Rules that keep the cost down" |
 | plain session | start a session or schedule | offered the tools | the teams' guide, "What an agent can really do"; `agents/results/audit-dec30/probe/driver.md` |
 | agent from a role file | start a session or schedule | not offered the tools | `agents/results/audit-dec30/probe/README.md`, `seats.json` (`withheld`); the teams' guide |

@@ -98,8 +98,9 @@ config (quick): python3 agents/orchestrator/check_config.py
 4 of 19 checks for the change from HEAD~1 to HEAD. The hook is installed in this checkout (...).
 ```
 
-This list is the answer; make no list of your own. A `guard` line asks for a second party's word, which the
-builder never gives ([a changed check script](16-investigate-a-check-script-change.md)).
+This list is the gate's answer; make no list of your own for it. What a builder also runs by hand is in step 5. A
+`guard` line asks for a second party's word, which the builder never gives
+([a changed check script](16-investigate-a-check-script-change.md)).
 
 ### 5. Build, and run the ticket's own checks
 

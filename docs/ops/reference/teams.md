@@ -67,7 +67,7 @@ The briefs are in `agents/teams/`.
 | `L-ANI` | `animation.md` | art | `anim_sheet.py` |
 | `L-SPR` | `sprites.md` | art | `album.py` |
 | `L-STY` | `story.md` | player-experience | `docs/STORY.md`, the story check's steps, `gym_attempts.md`, `agent_reports.md` |
-| `L-MAP` | `maps.md` | art | the game's map files read as data, `album.py --new` |
+| `L-MAP` | `maps.md` | art | the game's map files read as data (`map_table.py`, `map_sketch.py`, `map_check.py`), `album.py --new` |
 | `L-DOC` | `docs.md` | documentation | the diff since the last round |
 | `L-TLS` | `tools.md` | engineering | `check_harness.py`, `talk.py`, the tools' checks |
 | `L-REL` | `release.md` | qa | `make release`, smoke test on it, the showcase |

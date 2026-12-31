@@ -28,6 +28,11 @@ python3 agents/orchestrator/scheduler.py status # the stored queue: a line for e
 python3 agents/orchestrator/pre_push.py --list  # what a push would be asked, from origin/dev as last fetched
 ```
 
+To change the game, start at [`app/README.md`](../../app/README.md#changing-the-game-where-each-thing-is): where
+each thing is, what limits it and whether the owner says yes first. The scripts that draw and check maps, work out
+the level a party reaches and check a proposal round's sources are described in
+[`docs/WORKFLOWS.md`](../WORKFLOWS.md), "A round's evidence".
+
 ## How-to guides
 
 Each has the same eight parts: preconditions, the command or action, the expected result, the evidence to inspect,
