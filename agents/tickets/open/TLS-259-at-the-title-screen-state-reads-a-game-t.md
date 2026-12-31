@@ -3,7 +3,7 @@ id: TLS-259
 team: tools
 owner_team: engineering
 title: At the title screen `state` reads a game that is not loaded as no Badges and no money
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, Dec 31: two follow-ups from QA of the fourteen ticke
 evidence: `agents/saved_runs/ground-average-2-r4f/bugs.md`, line 13 (round 4, picture bug-13.png): after the Hall of Fame and the credits the game is back at the title screen and the `state` reading shows "Badges 0, ¥0" with a Littleroot next step, while the save holds 8 Badges and 12:18 played; QA of TLS-232 (Dec 31, at f59783a3) read the wait that ticket added (`agents/mcp/play/game.py`, `wait_for_save`) and found that its condition does not cover that screen (read, not run)
 depends_on: -
 paths: agents/mcp/play/looking.py, agents/mcp/play/game.py, tests/play/check_play.py
-assignee: -
+assignee: coder
 reviewer: -
 tests: uv run tests/play/check_play.py
 tokens: 0
@@ -48,3 +48,5 @@ game. Every other reading is as before.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bf.md.
 - 2026-12-31, orchestrator: proposed to approved.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session, before the week's allowance starts again; lands on dev only

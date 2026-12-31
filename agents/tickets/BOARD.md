@@ -2,11 +2,18 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Approved (32)
+## Implementing (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** 2026-12-30 |  |  |
+| [TLS-281](open/TLS-281-the-launcher-keeps-a-game-s-save-at-each.md) | tools | player-experience | The launcher keeps a game's save at each new Badge | high | 1 | hard | **yes** 2026-12-30 | senior-coder |  |
+| [TLS-259](open/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder |  |
+| [TLS-273](open/TLS-273-a-proposal-round-s-qa-is-asked-for-resea.md) | tools | engineering | A proposal round's QA is asked for research of its own, and its form takes it | normal | 1 | small |  | coder |  |
+
+## Approved (29)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
 | [TLS-269](open/TLS-269-the-interviewer-offers-a-topic-only-from.md) | tools | player-experience | The interviewer offers a topic only from what a running session showed, and its tests read the brief as built | high | 1 | small |  |  |  |
 | [TLS-271](open/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
@@ -21,11 +28,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-238](open/TLS-238-the-simulator-s-planner-can-plan-a-faile.md) | tools | engineering | The simulator's planner can plan a failed or ended share again on the owner's new yes | normal | 1 | normal |  |  |  |
 | [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
-| [TLS-259](open/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  |  |  |
 | [TLS-263](open/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [TLS-270](open/TLS-270-the-team-digest-refuses-a-linked-output.md) | tools | engineering | The team digest refuses a linked output file and reads a damaged game file as damaged | normal | 1 | small |  |  |  |
-| [TLS-273](open/TLS-273-a-proposal-round-s-qa-is-asked-for-resea.md) | tools | engineering | A proposal round's QA is asked for research of its own, and its form takes it | normal | 1 | small |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
@@ -39,10 +44,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 
-## Proposed (37)
+## Proposed (38)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** |  |  |
 | [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** |  |  |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** |  |  |
 | [TLS-277](open/TLS-277-a-run-of-the-push-gate-that-is-asked-to.md) | tools | engineering | A run of the push gate that is asked to stop ends, and starts no further check | normal | 2 | small | **yes** |  |  |

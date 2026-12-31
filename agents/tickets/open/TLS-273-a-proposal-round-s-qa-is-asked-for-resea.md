@@ -3,7 +3,7 @@ id: TLS-273
 team: tools
 owner_team: engineering
 title: A proposal round's QA is asked for research of its own, and its form takes it
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: what the last look and QA of th
 evidence: QA of DOC-039 (Dec 31; its line in that ticket's Log), a should-fix. `agents/orchestrator/workflows/proposal-round.js`: the brief of the step `qa` asks whether a proposal is true to the repository, sourced, in its form and free of conflicts, and names no search; the form `FORMS.qa` has no field for research, while `FORMS.review` has `own_research`. `agents/teams/README.md`, "A proposal round", step 7, asks no research of QA either. `docs/NEXT_SESSION.md`, "Research": "Reviewers and QA must independently research alternatives and a different community perspective", the owner's own rule for the next phase.
 depends_on: -
 paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/teams/README.md
-assignee: -
+assignee: coder
 reviewer: -
 tests: node --check agents/orchestrator/workflows/proposal-round.js; python3 tests/docs_check.py
 tokens: 0
@@ -46,3 +46,5 @@ teams' guide say the same. It shares its script with TLS-271: build the two one 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bl.md.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up that changes no rule (the owner's O29): the script is made to follow the rule the owner's draft and the next session's prompt already state
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session, before the week's allowance starts again; lands on dev only
