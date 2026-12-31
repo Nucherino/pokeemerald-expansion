@@ -3,7 +3,7 @@ id: DOC-025
 team: docs
 owner_team: art
 title: Who builds an animation proposal before the owner picks, and where
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: QA of DOC-020 (its Log, Dec 30, commit ff024f0a): agents/teams/animati
 depends_on: DOC-020
 paths: agents/teams/animation.md, agents/teams/README.md
 assignee: doc-keeper-159
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -77,3 +77,7 @@ Three options; the owner picks one.
 - 2026-12-31, doc-keeper-161: Second fix pass of DOC-025: four points written in the two files (557db245 to 3fe84a8f); point 4 narrowed to "-d would refuse a branch that has any"; listed checks pass; six earlier commits still carry attribution trailers.
 - 2026-12-31, code-reviewer: verdict accept for commit 3fe84a8f38ab444d28923ebdf1ddf9a4d28a40d2: Look at the second fix of DOC-025 at 3fe84a8f: accept. The four points stand and are true (point 4 as the nearest true sentence); option A only; checks pass. Notes: two small wordings; six early commits carry attribution lines.
 - 2026-12-31, orchestrator: The two lines above are the agents' own (the second fix pass and the look at it: two agents, 154,248 tokens by the workflow's own count; the reviewer wrote and reviewed none of the ticket before). Accept at 3fe84a8f, with notes only. The writer narrowed one of my sentences to the nearest true one (`git branch -d` refuses only a branch that has commits of its own), and the reviewer showed it in a made-up repository. Left as they are, by my decision: two small wordings the reviewer names as readable; the six early commit messages with trailer lines (no commit of the writers is pushed: the ticket reaches the audit's branch as one commit of mine).
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as 9205655e: the two files are the blobs accepted at 3fe84a8f
+- 2026-12-31, orchestrator: Tests on the merged state (9205655e, the main checkout, Dec 31): `python3 tests/docs_check.py`: "83 documents checked, 0 missing paths, 0 stale commands"; `python3 tests/tools_check.py`: "Ran 183 tests in 63.003s, OK (skipped=3)", exit 0 (ended 01:10:33 UTC). Also: the reference pages 0 differ, the settings check five lines with 0 faults, the tickets 0 faults, the evidence check 0 changed or missing.
+- 2026-12-31, orchestrator: testing to review.
