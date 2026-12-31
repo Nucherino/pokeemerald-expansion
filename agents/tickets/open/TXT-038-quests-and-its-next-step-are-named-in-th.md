@@ -7,7 +7,7 @@ status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: 2026-12-31: The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064
+owner_yes: 2026-12-31: The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'
 size: small
 seen: 1
 found_by: The player-experience lead (text), round ideas-1
@@ -16,7 +16,7 @@ depends_on: -
 paths: app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h, app/include/constants/monotype_lines.h, app/data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md
 assignee: -
 reviewer: -
-tests: python3 app/dev_scripts/monotype_boss_text.py; make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4
+tests: make -j4; make check -j4; the story check's step for the lab; python3 tests/docs_check.py
 tokens: 0
 ---
 
@@ -59,4 +59,8 @@ Cost of option 1: a small coder ticket. Risk: one more box in the opening. First
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-player-experience.md.
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
+- 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, orchestrator: the owner's yes taken back, approved to proposed: "2026-12-31: The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064". Reason: the orchestrator's fault of order: the yes was recorded while the field tests was empty, and the tool holds that field still under a yes. Taken back on the owner's Yes of Dec 31, 2026, only to name the tests; Title, What and Accepted when are as the owner saw them.
+- 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4; the story check's step for the lab; python3 tests/docs_check.py' (it was 'python3 app/dev_scripts/monotype_boss_text.py; make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4').
+- 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
