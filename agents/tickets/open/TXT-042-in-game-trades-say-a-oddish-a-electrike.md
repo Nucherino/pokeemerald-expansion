@@ -7,7 +7,7 @@ status: implementing
 resume: -
 priority: normal
 needs_owner: no
-owner_yes: 2026-12-31: The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064
+owner_yes: 2026-12-31: The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'
 size: small
 seen: 1
 found_by: The orchestrator, round ideas-1: follow-ups found by the reviewers of Dec 31
@@ -16,7 +16,7 @@ depends_on: -
 paths: app/data/maps/RustboroCity_House1/scripts.inc, app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc, app/dev_scripts/, tests/unit/monotype.c
 assignee: coder-1
 reviewer: -
-tests: -
+tests: make -j4; make check -j4 with a test that fails without the change; python3 tests/docs_check.py; a picture of one trade line looked at
 tokens: 0
 ---
 
@@ -40,4 +40,10 @@ A test in tests/unit/monotype.c or a step of the line check fails on "a " before
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, the orchestrator: assignee set to 'coder-1' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, orchestrator: implementing to approved. back for a moment to name its tests; the builder's work stands
+- 2026-12-31, orchestrator: the owner's yes taken back, approved to proposed: "2026-12-31: The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064". Reason: the orchestrator's fault of order: the yes was recorded while the field tests was empty, and the tool holds that field still under a yes. Taken back on the owner's Yes of Dec 31, 2026, only to name the tests; Title, What and Accepted when are as the owner saw them.
+- 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4 with a test that fails without the change; python3 tests/docs_check.py; a picture of one trade line looked at' (it was '-').
+- 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
+- 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, orchestrator: approved to implementing.
