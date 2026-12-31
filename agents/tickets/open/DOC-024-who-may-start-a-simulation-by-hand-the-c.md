@@ -3,7 +3,7 @@ id: DOC-024
 team: docs
 owner_team: balance
 title: Who may start a simulation by hand: the commands document says one thing and the queue another
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: both reviews of DOC-019 (its Log, Dec 30, commits ac37408d and 552ff49
 depends_on: DOC-019, TLS-150
 paths: docs/WORKFLOWS.md, agents/sim/README.md, agents/orchestrator/README.md
 assignee: doc-keeper-224
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -65,3 +65,7 @@ Three options; the owner picks one.
 - 2026-12-31, doc-keeper-226: Fix pass of DOC-024: all four findings put right (a full type's share is cut into jobs; where a job's rows go; "with none"; rival_shift.py's row); checks pass.
 - 2026-12-31, code-reviewer: verdict accept for commit 194d658404087d4c370ad394634c2014a9e7f0b7: Second look at DOC-024 at 194d6584: accept; the four findings are put right, the fix broke no sentence, checks pass. Notes only: rival_shift.py's docstring and the sim.csv row under "Which checks".
 - 2026-12-31, orchestrator: The lines above are the two writers', the reviewer's, the fixing writer's and the second look's own words (three doc-keepers one after another on one branch; a reviewer that wrote none of it; its four should-fix findings were all put right by doc-keeper-226 and looked at again). I read the whole change myself: it states no standing yes, keeps what a script holds apart from what is the orchestrator's duty by rule, and QA's should-fix on DOC-035 (the standing list's item on paid trial runs names all four steps of row O12) is in it as point 8. Left by the reviewers as notes, each passed on: (1) the docstring of agents/sim/rival_shift.py still names the rival and Wally (a simulator's file: not changed in this audit; a proposal follows); (2) the row 'teams, moves, stats, levels' under 'Which checks for which change' still says to delete agents/results/sim.csv (the same proposal); (3) the approvals page of the operations set says 'owner, each job' for a simulator job, which is true while no standing yes is recorded (the same proposal, for the day one is); (4) two questions for the owner go into the final report: how a standing yes for this machine and the words of row O83 fit together, and whether the short simulation of the fleet check counts as a simulation under the rule.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged onto the audit branch as one commit (b33b8b43); the three files are as at the reviewed tip 194d6584
+- 2026-12-31, orchestrator: Checks on the merged state b33b8b43 (Dec 31, 03:47 UTC, this machine): python3 tests/docs_check.py: 85 documents checked, 0 missing paths, 0 stale commands; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; python3 agents/orchestrator/check_config.py: five lines, each 0 faults; python3 tests/evidence_check.py: 0 changed or missing; the two sets' link check: 12 and 33 pages, 0 not reached, 0 links to missing files, 0 into the other set; python3 agents/tickets/ticket.py check: 461 tickets, 0 faults. Nothing that plays the game or starts a job was run: the ticket changes three documents.
+- 2026-12-31, orchestrator: testing to review.
