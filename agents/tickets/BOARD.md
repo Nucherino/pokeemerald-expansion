@@ -19,7 +19,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 | [TLS-222](open/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 |  |
 
-## Approved (34)
+## Approved (36)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -43,6 +43,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-238](open/TLS-238-the-simulator-s-planner-can-plan-a-faile.md) | tools | engineering | The simulator's planner can plan a failed or ended share again on the owner's new yes | normal | 1 | normal |  |  |  |
 | [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
+| [TLS-246](open/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 1 | small |  |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
@@ -57,6 +58,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-237](open/TLS-237-a-round-without-games-that-holds-an-inte.md) | tools | engineering | A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word | low | 1 | small |  |  |  |
 | [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  |  |  |
 | [TLS-244](open/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  |  |  |
+| [TLS-245](open/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  |  |  |
 
 ## Proposed (11)
 

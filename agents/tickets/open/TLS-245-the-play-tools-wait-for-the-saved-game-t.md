@@ -1,0 +1,45 @@
+---
+id: TLS-245
+team: tools
+owner_team: engineering
+title: The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed
+status: approved
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: two follow-ups from the reviews of TLS-232 (the play tools after a lost fight)
+evidence: the two reviews of TLS-232 (Dec 30 and 31, its Log): `agents/mcp/play/game.py`, `wait_for_save`: with the condition for `CB2_InitBattle` taken out, the play tools' check still passed (no test holds that clause); the error after 600 frames was reached only by a probe that set the game's VBlank callback to nothing; in that state the error advises `advance`, which raises the same error, and `press` and `save` raise it too, so the caller cannot tell whether the key or the save happened
+depends_on: -
+paths: agents/mcp/play/game.py, tests/play/check_play.py
+assignee: -
+reviewer: -
+tests: uv run tests/play/check_play.py
+tokens: 0
+---
+
+## What
+Since TLS-232 the play tools wait while the game moves its saved data and say plainly when it cannot be read.
+Two parts of that wait are held by no test, and the error's advice names a command that fails the same way.
+
+## Expected outcome
+A part of the play tools' check holds the clause for a battle's start (it fails with the clause taken out) and
+the error path (the plain error after the bound, no hang, and normal reads once the game runs again). The
+error's text advises something that works in that state, or says that nothing but waiting or a restart does.
+
+## Proposed change
+`tests/play/check_play.py`: two parts, the second by setting the game's own state as the reviewers' probe did.
+`game.py`: the error's text. No game file, no saved game and not the frozen harness changes.
+
+## Accepted when
+- Each new part fails with its clause taken out and passes with it; each passes 20 of 20 runs.
+- The error's text names no command that raises the same error.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-az.md.
+- 2026-12-31, orchestrator: proposed to approved. a follow-up of this audit's reviews that changes no rule: approved by the orchestrator under the owner's word of Dec 30, 16:25 UTC (O29); built when time and budget allow, else it stays approved for a later session
