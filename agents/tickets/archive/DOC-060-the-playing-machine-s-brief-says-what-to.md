@@ -3,7 +3,7 @@ id: DOC-060
 team: docs
 owner_team: engineering
 title: The playing machine's brief says what to do with a game that is on another ROM than its job's
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -37,6 +37,7 @@ its line in the last report.
 - `python3 tests/docs_check.py` finds nothing.
 
 ## Decided
+2026-12-31: complete. a ticket of documents closes on the reviewer's word
 
 
 ## Log
@@ -49,3 +50,6 @@ its line in the last report.
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; a reader who did not propose the words looks at it
 - 2026-12-31, code-reviewer: verdict fix for commit 2e90fd976f4223b5fd24157e8c017c39f7b13661: The new words hold against play() and not_the_jobs_rom(), and steps 3 and 4 agree. Two gaps remain: a start line whose games are all refused reads as a failed start, and the page never says how to find the refused lines.
 - 2026-12-31, orchestrator: The line above: the reader's own words. Both gaps and its note are put right in the next commit: step 2 has the case, step 3 has the command, step 4 leaves the move to the orchestrator.
+- 2026-12-31, code-reviewer: verdict accept for commit 6a25adaae37c8d3573de2fd8cdc5028563894fd0: The three points are settled. The new words match fleet.sh, the launcher and the refused-game lines, and steps 2 to 4 agree; one loose end in the closing paragraph remains as a note.
+- 2026-12-31, orchestrator: The line above: the reader's own words. The loose end: the closing paragraph says to stop where no game starts, also where the only line's games are all refused; nothing was played then, so nothing is lost. It goes with the next change of the page.
+- 2026-12-31, orchestrator: review to complete. a ticket of documents closes on the reviewer's word

@@ -3,7 +3,7 @@ id: TLS-233
 team: tools
 owner_team: engineering
 title: Under an authorized job, a game whose own ROM is not the job's is refused
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -46,6 +46,7 @@ not refused. The play block is part of the rule that starts players, so this nee
   change as a tightening.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -61,3 +62,6 @@ not refused. The play block is part of the rule that starts players, so this nee
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The reviewer looked twice at the builder's worktree; the five files at this commit are byte for byte those it accepted. The same commit holds two sentences of agents/players/fleet_machine.md (DOC-060). In the main checkout: Fleet, Launcher, Batch and BadgeSaves, 82 tests OK; docs_check 146 documents, 0 and 0; reference 6 pages, 0 differ; check_config 0 faults.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 2e90fd976f4223b5fd24157e8c017c39f7b13661: QA at 2e90fd97: the refusal holds, also through fleet.sh, job_auth.py, batch.sh and the launcher with a stand-in player. Five new tests fail without the change, no older test changed; 252 tools tests passed, 4 skipped. Nothing looser. The landing's guard word is still to be recorded.
+- 2026-12-31, orchestrator: The line above: QA's own words. Its second point (a second party names the change as a tightening at the next landing) is met with the guard's record of that landing; QA's and the reviewer's words for it are given. Three of QA's notes stay: when another game's session raises, the traceback stands below the repeated line, so the last eight lines of batch.log do not show it; with a facts file a game that was last played on another ROM and moved back is played, without one it is refused; a refused game that had used up its bound stays playing.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

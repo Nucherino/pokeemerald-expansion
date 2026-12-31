@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (434)
+## Complete (436)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -103,6 +103,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-050](archive/DOC-050-the-next-session-s-prompt-names-the-foll.md) | docs | documentation | The next session's prompt names the follow-up tickets that wait for the owner's answer | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-051](archive/DOC-051-the-guides-say-what-the-stored-evidence.md) | docs | documentation | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-059](archive/DOC-059-the-guides-for-engineers-and-students-kn.md) | docs | engineering | The guides for engineers and students know today's tools | normal | 1 | normal |  | doc-keeper | code-reviewer |
+| [DOC-060](archive/DOC-060-the-playing-machine-s-brief-says-what-to.md) | docs | engineering | The playing machine's brief says what to do with a game that is on another ROM than its job's | normal | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |
@@ -147,6 +148,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-222](archive/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 | code-reviewer |
 | [TLS-226](archive/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-230](archive/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
+| [TLS-233](archive/TLS-233-under-an-authorized-job-a-game-whose-own.md) | tools | engineering | Under an authorized job, a game whose own ROM is not the job's is refused | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-240](archive/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-243](archive/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** 2026-12-31 | infrastructure-programmer | code-reviewer |
 | [TLS-259](archive/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder | code-reviewer |
