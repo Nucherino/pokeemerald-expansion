@@ -2,27 +2,19 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (2)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
-| [DOC-064](open/DOC-064-the-design-page-says-a-few-types-meet-a.md) | docs | documentation | The design page says "a few types" meet a League member above the next; it is 15 of 18 | low | 1 | small |  | doc-keeper | code-reviewer |
-
-## Testing (2)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TXT-039](open/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
-| [TXT-042](open/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | code-reviewer-4 |
-
-## Implementing (1)
+## Review (7)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-062](open/DOC-062-each-topic-of-design-and-story-has-one-h.md) | docs | documentation | Each topic of design and story has one home before the campaign is rewritten | normal | 1 | normal |  | doc-keeper-2 | code-reviewer-2 |
+| [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
+| [TXT-038](open/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | text.reviewer |
+| [TXT-039](open/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
+| [TXT-042](open/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | code-reviewer-4 |
+| [DOC-064](open/DOC-064-the-design-page-says-a-few-types-meet-a.md) | docs | documentation | The design page says "a few types" meet a League member above the next; it is 15 of 18 | low | 1 | small |  | doc-keeper | code-reviewer |
+| [TXT-043](open/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 | coder-4 | code-reviewer-5 |
 
-## Approved (36)
+## Approved (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -31,7 +23,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-036](open/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [ANI-037](open/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
-| [BAL-037](open/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 |  |  |
+| [BAL-037](open/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [TLS-160](open/TLS-160-a-picture-that-a-ticket-cites-is-kept-wh.md) | tools | art | A picture that a ticket cites is kept where a clone can see it | normal | 1 | normal | **yes** 2026-12-30 |  |  |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  |  |  |
@@ -43,7 +35,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-270](open/TLS-270-the-team-digest-refuses-a-linked-output.md) | tools | engineering | The team digest refuses a linked output file and reads a damaged game file as damaged | normal | 1 | small |  |  |  |
-| [TXT-038](open/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [UI-033](open/UI-033-the-tag-battle-party-screen-gets-the-hac.md) | ui | art | The tag-battle party screen gets the hack's cards | normal | 1 | normal | **yes** 2026-12-31 |  |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
@@ -61,7 +52,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
-| [TXT-043](open/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 |  |  |
 
 ## Proposed (47)
 
@@ -114,6 +104,14 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-301](open/TLS-301-the-audit-s-four-workflow-scripts-become.md) | tools | engineering | The audit's four workflow scripts become tools of the repository | low | 1 | normal | **yes** |  |  |
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
+
+## Discovered (3)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  |  |  |
+| [TXT-045](open/TXT-045-four-more-places-call-the-type-s-legenda.md) | text | player-experience | Four more places call the type's legendary flying or of the sky (Fortree, a rival's call, Mt. Pyre's summit, the Sky Pillar) | normal | 2 | small | **yes** |  |  |
+| [DOC-065](open/DOC-065-the-design-page-says-two-things-the-code.md) | docs | documentation | The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights | normal | 1 | small |  |  |  |
 
 ## Closed
 

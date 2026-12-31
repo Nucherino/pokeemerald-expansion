@@ -3,7 +3,7 @@ id: DOC-062
 team: docs
 owner_team: documentation
 title: Each topic of design and story has one home before the campaign is rewritten
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -53,3 +53,7 @@ docs/README.md says which page owns what: DESIGN.md the rules and the numbers, S
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-2' (it was '-').
 - 2026-12-31, code-reviewer-2: verdict fix for commit c0fa81457d3b263b368c411aa92bf4634a5c3dc1: fix. Must-fix, three facts gone from both pages: the Totem is of the player's type (DESIGN.md lines 158 to 160, old STORY step 13); the trials' guardians are of the player's type (DESIGN.md line 123, old step 14); each guardian waits in a place that fits it. Should-fix: DESIGN.md line 138 reads as if Next Step showed the League's two counts the whole game (mentor.c does it only with eight Badges); STORY.md step 14 no longer says what a trial is but names its stone; still told twice: Legends and the two counts, Field Moves, the Sky Pillar needing all trials; DESIGN.md line 95 links every mentor scene to Before Badge 1. Held: docs_check clean, anchors match, the 36 steps keep their numbers, the checked levels match the code.
 - 2026-12-31, orchestrator: testing to implementing. the reviewer's three must-fix points
+- 2026-12-31, doc-keeper-2: second commit 4e543e9d on t/DOC-062: the three lost facts are back on DESIGN.md (the Totem's type, the guardians' type and their fitting place); the eight Badges are named with the two counts; STORY step 14 says again what a trial is; Legends and the counts, Field Moves have their home on DESIGN.md, the Sky Pillar's gate on STORY.md; each mentor scene links to its own section. The whole diff read again: 'while it waits' and 'ace' for Maxie and Archie restored. docs_check and tools_check clean.
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer-2: verdict accept for commit 4e543e9dbf99e182e3d90eb91e29e4678ae9a5d0: accept for 4e543e9d, no must-fix and no should-fix. The three facts are back and match the code (trials.c); the should-fix points are answered; a second pass over the removed STORY text found no fact gone from both pages; docs_check clean, anchors match, the 36 steps keep their numbers.
+- 2026-12-31, orchestrator: testing to review. the reviewer accepted 4e543e9d

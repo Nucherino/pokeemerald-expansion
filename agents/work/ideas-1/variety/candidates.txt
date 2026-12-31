@@ -1,0 +1,269 @@
+CANDIDATES. [BST]; (how it evolves>into what). 'exchange' = already on that type's exchange list.
+Families nobody catches or is given (no legendary/mythical/UB/Paradox): 16
+
+A. Regional-form lines no type can catch or is given
+  regional lines in the build: 40; uncaught by every type: 2; caught by at least one: 38
+  UNCAUGHT TAUROS_PALDEA_AQUA         FIGHTING/WATER            finals [490] exch=['FIGHTING', 'WATER']
+  UNCAUGHT ARTICUNO_GALAR             FLYING/PSYCHIC           LEGENDARY/special finals [580] exch=[]
+  Caught by some type, but not by every type it has (the type that misses it):
+  caught   RATTATA_ALOLA              DARK/NORMAL              by DARK; missing for NORMAL
+  caught   RAICHU_ALOLA               ELECTRIC/PSYCHIC         by ELECTRIC,PSYCHIC; missing for -
+  caught   SANDSHREW_ALOLA            ICE/STEEL                by STEEL,ICE; missing for -
+  caught   VULPIX_ALOLA               FAIRY/ICE                by ICE,FAIRY; missing for -
+  caught   DIGLETT_ALOLA              GROUND/STEEL             by GROUND,STEEL; missing for -
+  caught   MEOWTH_ALOLA               DARK                     by DARK; missing for -
+  caught   MEOWTH_GALAR               STEEL                    by STEEL; missing for -
+  caught   GROWLITHE_HISUI            FIRE/ROCK                by ROCK,FIRE; missing for -
+  caught   GEODUDE_ALOLA              ELECTRIC/ROCK            by ROCK,ELECTRIC; missing for -
+  caught   PONYTA_GALAR               FAIRY/PSYCHIC            by PSYCHIC,FAIRY; missing for -
+  caught   SLOWPOKE_GALAR             POISON/PSYCHIC           by POISON,PSYCHIC; missing for -
+  caught   FARFETCHD_GALAR            FIGHTING                 by FIGHTING; missing for -
+  caught   GRIMER_ALOLA               DARK/POISON              by POISON,DARK; missing for -
+  caught   VOLTORB_HISUI              ELECTRIC/GRASS           by GRASS,ELECTRIC; missing for -
+  caught   EXEGGUTOR_ALOLA            DRAGON/GRASS             by GRASS,DRAGON; missing for -
+  caught   MAROWAK_ALOLA              FIRE/GHOST               by GHOST,FIRE; missing for -
+  caught   WEEZING_GALAR              FAIRY/POISON             by POISON,FAIRY; missing for -
+  caught   MR_MIME_GALAR              ICE/PSYCHIC              by PSYCHIC,ICE; missing for -
+  caught   TAUROS_PALDEA_COMBAT       FIGHTING                 by FIGHTING; missing for -
+  caught   TAUROS_PALDEA_BLAZE        FIGHTING/FIRE            by FIGHTING,FIRE; missing for -
+  caught   ZAPDOS_GALAR               FIGHTING/FLYING          by FIGHTING; missing for FLYING special
+  caught   MOLTRES_GALAR              DARK/FLYING              by DARK; missing for FLYING special
+  caught   TYPHLOSION_HISUI           FIRE/GHOST               by GHOST,FIRE; missing for -
+  caught   WOOPER_PALDEA              GROUND/POISON            by POISON,GROUND; missing for -
+  caught   QWILFISH_HISUI             DARK/POISON              by POISON,DARK; missing for -
+  caught   SNEASEL_HISUI              FIGHTING/POISON          by POISON; missing for FIGHTING
+  caught   CORSOLA_GALAR              GHOST                    by GHOST; missing for -
+  caught   ZIGZAGOON_GALAR            DARK/NORMAL              by NORMAL,DARK; missing for -
+  caught   SAMUROTT_HISUI             DARK/WATER               by DARK; missing for WATER
+  caught   LILLIGANT_HISUI            FIGHTING/GRASS           by FIGHTING,GRASS; missing for -
+  caught   DARUMAKA_GALAR             ICE                      by ICE; missing for -
+  caught   YAMASK_GALAR               GHOST/GROUND             by GROUND,GHOST; missing for -
+  caught   ZORUA_HISUI                GHOST/NORMAL             by NORMAL,GHOST; missing for -
+  caught   STUNFISK_GALAR             GROUND/STEEL             by GROUND,STEEL; missing for -
+  caught   BRAVIARY_HISUI             FLYING/PSYCHIC           by FLYING,PSYCHIC; missing for -
+  caught   SLIGGOO_HISUI              DRAGON/STEEL             by DRAGON; missing for STEEL
+  caught   AVALUGG_HISUI              ICE/ROCK                 by ROCK,ICE; missing for -
+  caught   DECIDUEYE_HISUI            FIGHTING/GRASS           by FIGHTING,GRASS; missing for -
+
+B. Families with the type that a run of that type cannot catch or get today (no retype)
+-- NORMAL: nobody catches (5)
+   N BIDOOF                       NORMAL             finals [410] FINAL<450 exchange | Bidoof[250](15>BIBAREL) ; Bibarel[410]
+   N CHATOT                       NORMAL/FLYING      finals [411] FINAL<450 exchange | Chatot[411]
+   N PATRAT                       NORMAL             finals [420] FINAL<450 exchange | Patrat[255](20>WATCHOG) ; Watchog[420]
+   N RATTATA                      NORMAL             finals [413] FINAL<450 exchange | Rattata[253](20>RATICATE) ; Raticate[413]
+   N YUNGOOS                      NORMAL             finals [418] FINAL<450 exchange | Yungoos[253](20>GUMSHOOS) ; Gumshoos[418]
+   another type catches (12)
+   O AZURILL                      NORMAL/FAIRY       finals [450] exchange | Azurill[190](level>MARILL) ; Marill[250](18>AZUMARILL) ; Azumarill[450]
+   O BUNNELBY                     NORMAL             finals [423] FINAL<450 exchange | Bunnelby[237](20>DIGGERSBY) ; Diggersby[423]
+   O EEVEE                        NORMAL             finals [525] exchange | Eevee[325](item>JOLTEON,item>VAPOREON,item>FLAREON,level>SYLVEON,level>ESPEON,level>UMBREON,level>LEAFEON,item>LEAFEON,level>GLACEON,item>GLACEON) ; Jolteon[525] ; Vaporeon[525] ; Flareon[525] ; Sylveon[525] ; Espeon[525] ; Umbreon[525] ; Leafeon[525] ; Leafeon[525] ; Glaceon[525] ; Glaceon[525]
+   O FLETCHLING                   NORMAL/FLYING      finals [499] exchange | Fletchling[278](17>FLETCHINDER) ; Fletchinder[382](35>TALONFLAME) ; Talonflame[499]
+   O ORANGURU                     NORMAL/PSYCHIC     finals [490] exchange | Oranguru[490]
+   O PIDOVE                       NORMAL/FLYING      finals [488] exchange | Pidove[264](21>TRANQUILL) ; Tranquill[358](32>UNFEZANT) ; Unfezant[488]
+   O PIKIPEK                      NORMAL/FLYING      finals [485] exchange | Pikipek[265](14>TRUMBEAK) ; Trumbeak[355](28>TOUCANNON) ; Toucannon[485]
+   O RATTATA_ALOLA                DARK/NORMAL        finals [413] FINAL<450 exchange | Rattata Alola[253](20>RATICATE_ALOLA) ; Raticate Alola[413]
+   O SENTRET                      NORMAL/ICE         finals [450] exchange | Sentret[215](15>FURRET) ; Furret[450]
+   O SHROODLE                     POISON/NORMAL      finals [485] exchange | Shroodle[290](28>GRAFAIAI) ; Grafaiai[485]
+   O SPEAROW                      NORMAL/FLYING      finals [442] FINAL<450 exchange | Spearow[262](20>FEAROW) ; Fearow[442]
+   O SQUAWKABILLY_GREEN           NORMAL/FLYING      finals [417] FINAL<450 exchange | Squawkabilly Green[417]
+-- FIGHTING: nobody catches (1)
+   N TAUROS_PALDEA_AQUA           FIGHTING/WATER     finals [490] exchange | Tauros Paldea Aqua[490]
+   another type catches (2)
+   O FLAMIGO                      FLYING/FIGHTING    finals [500] exchange | Flamigo[500]
+   O SNEASEL_HISUI                FIGHTING/POISON    finals [510] exchange | Sneasel Hisui[430](level>SNEASLER,item>SNEASLER) ; Sneasler[510] ; Sneasler[510]
+-- FLYING: nobody catches (1)
+   N CHATOT                       NORMAL/FLYING      finals [411] FINAL<450 exchange | Chatot[411]
+   another type catches (10)
+   O DRAGONITE                    DRAGON/FLYING      finals [600] exchange | Dragonite[600]
+   O FARFETCHD                    FIGHTING/FLYING    finals [450] exchange | Farfetchd[450]
+   O MINIOR_METEOR_RED            ROCK/FLYING        finals [440] FINAL<450 exchange | Minior Meteor Red[440]
+   O MOTHIM_PLANT                 BUG/FLYING         finals [424] FINAL<450 exchange | Mothim Plant[424]
+   O ORICORIO_PAU                 PSYCHIC/FLYING     finals [476] exchange | Oricorio Pau[476]
+   O ORICORIO_POM_POM             ELECTRIC/FLYING    finals [476] exchange | Oricorio Pom Pom[476]
+   O ORICORIO_SENSU               GHOST/FLYING       finals [476] exchange | Oricorio Sensu[476]
+   O ROWLET                       GRASS/FLYING       finals [530] exchange | Rowlet[320](17>DARTRIX) ; Dartrix[420](34>DECIDUEYE,36>DECIDUEYE_HISUI) ; Decidueye[530] ; Decidueye Hisui[530]
+   O SALAMENCE                    DRAGON/FLYING      finals [600] exchange | Salamence[600]
+   O WOOBAT                       PSYCHIC/FLYING     finals [425] FINAL<450 exchange | Woobat[323](level>SWOOBAT) ; Swoobat[425]
+-- POISON: nobody catches (0)
+   another type catches (0)
+-- GROUND: nobody catches (0)
+   another type catches (1)
+   O LARVITAR                     ROCK/GROUND        finals [600] exchange | Larvitar[300](30>PUPITAR) ; Pupitar[410](45>TYRANITAR) ; Tyranitar[600]
+-- ROCK: nobody catches (0)
+   another type catches (1)
+   O ONIX                         ROCK/GROUND        finals [510] exchange | Onix[385](trade>STEELIX,item>STEELIX) ; Steelix[510] ; Steelix[510]
+-- BUG: nobody catches (0)
+   another type catches (1)
+   O SKORUPI                      POISON/BUG         finals [500] exchange | Skorupi[330](40>DRAPION) ; Drapion[500]
+-- GHOST: nobody catches (0)
+   another type catches (0)
+-- STEEL: nobody catches (0)
+   another type catches (1)
+   O SLIGGOO_HISUI                DRAGON/STEEL       finals [600] exchange | Sliggoo Hisui[452](50>GOODRA_HISUI,50>GOODRA_HISUI) ; Goodra Hisui[600] ; Goodra Hisui[600]
+-- FIRE: nobody catches (0)
+   another type catches (0)
+-- WATER: nobody catches (8)
+   N ALOMOMOLA                    WATER              finals [470] exchange | Alomomola[470]
+   N BASCULIN_RED_STRIPED         WATER              finals [460] exchange | Basculin Red Striped[460]
+   N BIBAREL                      NORMAL/WATER       finals [410] FINAL<450 exchange | Bibarel[410]
+   N FINNEON                      WATER              finals [460] exchange | Finneon[330](31>LUMINEON) ; Lumineon[460]
+   N PANPOUR                      WATER              finals [498] exchange | Panpour[316](item>SIMIPOUR) ; Simipour[498]
+   N PYUKUMUKU                    WATER              finals [410] FINAL<450 exchange | Pyukumuku[410]
+   N TAUROS_PALDEA_AQUA           FIGHTING/WATER     finals [490] exchange | Tauros Paldea Aqua[490]
+   N WISHIWASHI_SOLO              WATER              finals [175] FINAL<450 exchange | Wishiwashi Solo[175]
+   another type catches (7)
+   O ARCTOVISH                    WATER/ICE          finals [505] exchange | Arctovish[505]
+   O BASCULIN_WHITE_STRIPED       WATER              finals [530] exchange | Basculin White Striped[460](level>BASCULEGION_M,level>BASCULEGION_F) ; Basculegion M[530] ; Basculegion F[530]
+   O BRUXISH                      WATER/PSYCHIC      finals [475] exchange | Bruxish[475]
+   O CRAMORANT                    FLYING/WATER       finals [475] exchange | Cramorant[475]
+   O SAMUROTT_HISUI               WATER/DARK         finals [528]  | Samurott Hisui[528]
+   O SEEL                         WATER              finals [475] exchange | Seel[325](34>DEWGONG) ; Dewgong[475]
+   O SKRELP                       POISON/WATER       finals [494] exchange | Skrelp[320](40>DRAGALGE) ; Dragalge[494]
+-- GRASS: nobody catches (3)
+   N CHERUBI                      GRASS              finals [450] exchange | Cherubi[275](25>CHERRIM_OVERCAST) ; Cherrim Overcast[450]
+   N GOSSIFLEUR                   GRASS              finals [460] exchange | Gossifleur[250](20>ELDEGOSS) ; Eldegoss[460]
+   N PANSAGE                      GRASS              finals [498] exchange | Pansage[316](item>SIMISAGE) ; Simisage[498]
+   another type catches (3)
+   O FERROSEED                    GRASS/STEEL        finals [489] exchange | Ferroseed[305](40>FERROTHORN) ; Ferrothorn[489]
+   O PARAS                        BUG/GRASS          finals [405] FINAL<450 exchange | Paras[285](24>PARASECT) ; Parasect[405]
+   O WORMADAM_PLANT               BUG/GRASS          finals [424] FINAL<450 exchange | Wormadam Plant[424]
+-- ELECTRIC: nobody catches (0)
+   another type catches (5)
+   O ROTOM_FAN                    ELECTRIC/FLYING    finals [520] exchange | Rotom Fan[520]
+   O ROTOM_FROST                  ELECTRIC/ICE       finals [520] exchange | Rotom Frost[520]
+   O ROTOM_HEAT                   ELECTRIC/FIRE      finals [520] exchange | Rotom Heat[520]
+   O ROTOM_MOW                    ELECTRIC/GRASS     finals [520] exchange | Rotom Mow[520]
+   O ROTOM_WASH                   ELECTRIC/WATER     finals [520] exchange | Rotom Wash[520]
+-- PSYCHIC: nobody catches (1)
+   N UNOWN                        PSYCHIC            finals [336] FINAL<450 exchange | Unown[336]
+   another type catches (0)
+-- ICE: nobody catches (0)
+   another type catches (0)
+-- DRAGON: nobody catches (0)
+   another type catches (0)
+-- DARK: nobody catches (0)
+   another type catches (1)
+   O TYRANITAR                    ROCK/DARK          finals [600] exchange | Tyranitar[600]
+-- FAIRY: nobody catches (0)
+   another type catches (0)
+
+B summary
+NORMAL    catch  48  nobody-catches   5  only-other-types  12  given-family(skip)  0  special(left out)   1
+FIGHTING  catch  38  nobody-catches   1  only-other-types   2  given-family(skip)  0  special(left out)  13
+FLYING    catch  45  nobody-catches   1  only-other-types  10  given-family(skip)  0  special(left out)  12
+POISON    catch  36  nobody-catches   0  only-other-types   0  given-family(skip)  0  special(left out)   3
+GROUND    catch  38  nobody-catches   0  only-other-types   1  given-family(skip)  0  special(left out)   2
+ROCK      catch  38  nobody-catches   0  only-other-types   1  given-family(skip)  0  special(left out)   3
+BUG       catch  38  nobody-catches   0  only-other-types   1  given-family(skip)  0  special(left out)   2
+GHOST     catch  35  nobody-catches   0  only-other-types   0  given-family(skip)  0  special(left out)   5
+STEEL     catch  33  nobody-catches   0  only-other-types   1  given-family(skip)  0  special(left out)  13
+FIRE      catch  34  nobody-catches   0  only-other-types   0  given-family(skip)  0  special(left out)   7
+WATER     catch  60  nobody-catches   8  only-other-types   7  given-family(skip)  0  special(left out)   7
+GRASS     catch  49  nobody-catches   3  only-other-types   3  given-family(skip)  0  special(left out)  10
+ELECTRIC  catch  35  nobody-catches   0  only-other-types   5  given-family(skip)  0  special(left out)   8
+PSYCHIC   catch  44  nobody-catches   1  only-other-types   0  given-family(skip)  0  special(left out)  26
+ICE       catch  30  nobody-catches   0  only-other-types   0  given-family(skip)  0  special(left out)   3
+DRAGON    catch  30  nobody-catches   0  only-other-types   0  given-family(skip)  0  special(left out)  16
+DARK      catch  40  nobody-catches   0  only-other-types   1  given-family(skip)  0  special(left out)   9
+FAIRY     catch  36  nobody-catches   0  only-other-types   0  given-family(skip)  0  special(left out)   9
+Left out as legendary, mythical, Ultra Beast or Paradox (123 species or forms): ARCEUS_BUG, ARCEUS_DARK, ARCEUS_DRAGON, ARCEUS_ELECTRIC, ARCEUS_FAIRY, ARCEUS_FIGHTING, ARCEUS_FIRE, ARCEUS_FLYING, ARCEUS_GHOST, ARCEUS_GRASS, ARCEUS_GROUND, ARCEUS_ICE, ARCEUS_POISON, ARCEUS_PSYCHIC, ARCEUS_ROCK, ARCEUS_STEEL, ARCEUS_WATER, ARTICUNO_GALAR, BLACEPHALON, BRUTE_BONNET, BUZZWOLE, CALYREX, CALYREX_ICE, CALYREX_SHADOW, CELEBI, CELESTEELA, COSMOG, DIALGA, ENAMORUS_INCARNATE, ETERNATUS, FEZANDIPITI, FLUTTER_MANE, GENESECT, GIRATINA_ALTERED, GOUGING_FIRE, GREAT_TUSK, GUZZLORD, HOOPA_CONFINED, HOOPA_UNBOUND, HO_OH, IRON_BOULDER, IRON_BUNDLE, IRON_CROWN, IRON_HANDS, IRON_JUGULIS, IRON_LEAVES, IRON_MOTH, IRON_THORNS, IRON_TREADS, IRON_VALIANT, JIRACHI, KARTANA, KELDEO_ORDINARY, KORAIDON, KYUREM, LATIAS, LATIOS, LUGIA, LUNALA, MAGEARNA, MARSHADOW, MELMETAL, MELOETTA_ARIA, MELOETTA_PIROUETTE, MELTAN, MEW, MIRAIDON, MOLTRES_GALAR, MUNKIDORI, NAGANADEL, NECROZMA, NECROZMA_DAWN_WINGS, NECROZMA_DUSK_MANE, NECROZMA_ULTRA, OGERPON_CORNERSTONE, OGERPON_HEARTHFLAME, OGERPON_WELLSPRING, OKIDOGI, PALKIA, PHEROMOSA, PHIONE, POIPOLE, RAYQUAZA, RESHIRAM, ROARING_MOON, SANDY_SHOCKS, SCREAM_TAIL, SHAYMIN_LAND, SHAYMIN_SKY, SILVALLY_BUG, SILVALLY_DARK, SILVALLY_DRAGON, SILVALLY_ELECTRIC, SILVALLY_FAIRY, SILVALLY_FIGHTING, SILVALLY_FIRE, SILVALLY_FLYING, SILVALLY_GHOST, SILVALLY_GRASS, SILVALLY_GROUND, SILVALLY_ICE, SILVALLY_POISON, SILVALLY_PSYCHIC, SILVALLY_ROCK, SILVALLY_STEEL, SILVALLY_WATER, SLITHER_WING, SOLGALEO, STAKATAKA, TAPU_KOKO, TAPU_LELE, THUNDURUS_INCARNATE, URSHIFU_RAPID_STRIKE, URSHIFU_SINGLE_STRIKE, VICTINI, VIRIZION, YVELTAL, ZACIAN_CROWNED, ZAMAZENTA_CROWNED, ZAPDOS, ZAPDOS_GALAR, ZARUDE, ZEKROM
+
+C. The proposed additions, checked
+  ICE      WAILMER                retype-caught-elsewhere slot=wild finals=[500] moves: Ice Beam (T), Icy Wind (T) | polar-sea whale | first met on today's stretch 0 | in Hoenn's tables: ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS, DEWFORD_TOWN, EVER_GRANDE_CITY ... | BOSS teams: 2 (MATT, WALLACE)
+  ICE      ABSOL                  retype-caught-elsewhere slot=wild finals=[485] moves: Ice Beam (T), Icy Wind (T) | omen from snowy peaks | first met on today's stretch 5 | in Hoenn's tables: ROUTE119, ROUTE120 | MEGA must keep it | BOSS teams: 1 (SIDNEY)
+  ICE      FINNEON                retype-uncaught         slot=8    finals=[460] moves: Ice Beam (T), Icy Wind (T) | cold deep-water fish (weak link) | no Hoenn table
+  DRAGON   EKANS                  retype-caught-elsewhere slot=wild finals=[455] moves: Breaking Swipe (T), Dragon Tail (new) | serpent | first met on today's stretch 0 | in Hoenn's tables: PETALBURG_WOODS, ROUTE101, ROUTE102 ...
+  DRAGON   SILICOBRA              retype-caught-elsewhere slot=wild finals=[510] moves: Outrage (T), Dragon Rush (E) | sand serpent | first met on today's stretch 3 | in Hoenn's tables: DESERT_UNDERPASS, FIERY_PATH, JAGGED_PASS ...
+  DRAGON   DONDOZO                retype-caught-elsewhere slot=6    finals=[530] moves: Order Up (L), Outrage (T) | sea-serpent bulk, Tatsugiri's partner | no Hoenn table
+  STEEL    SLIGGOO_HISUI          no-retype               slot=6    finals=[600] moves: Iron Head (L), Iron Tail (L) | already Steel, no retype | no Hoenn table
+  STEEL    CLAUNCHER              retype-caught-elsewhere slot=4    finals=[500] moves: Flash Cannon (T), Metal Claw (new) | a launcher claw | no Hoenn table
+  STEEL    FALINKS                retype-caught-elsewhere slot=2    finals=[470] moves: Iron Head (T), Smart Strike (T) | armoured ranks | no Hoenn table | MEGA must keep it
+  STEEL    PHANPY                 retype-caught-elsewhere slot=wild finals=[500] moves: Iron Head (T), Smart Strike (T) | plated hide | first met on today's stretch 6 | in Hoenn's tables: MAGMA_HIDEOUT_1F, MAGMA_HIDEOUT_2F_1R, MAGMA_HIDEOUT_2F_2R ...
+  STEEL    VOLTORB                retype-caught-elsewhere slot=wild finals=[490] moves: Gyro Ball (L), Flash Cannon (new) | a metal shell | first met on today's stretch 3 | in Hoenn's tables: NEW_MAUVILLE_ENTRANCE, NEW_MAUVILLE_INSIDE, ROUTE114 | BOSS teams: 5 (WATTSON_1, WATTSON_2, WATTSON_3)
+  FIRE     KOFFING                retype-caught-elsewhere slot=wild finals=[490] moves: Heat Wave (L), Flamethrower (T) | burning gas | first met on today's stretch 3 | in Hoenn's tables: FIERY_PATH, NEW_MAUVILLE_ENTRANCE, NEW_MAUVILLE_INSIDE ... | BOSS teams: 5 (MAXIE_MAGMA_HIDEOUT, MAXIE_MT_CHIMNEY, MAXIE_TERRA_CAVE)
+  FIRE     DUSKULL                retype-caught-elsewhere slot=wild finals=[525] moves: Fire Punch (L), Flame Wheel (new) | will-o'-wisp | first met on today's stretch 3 | in Hoenn's tables: MT_PYRE_1F, MT_PYRE_2F, MT_PYRE_3F ... | BOSS teams: 1 (PHOEBE)
+  GHOST    GOTHITA                retype-caught-elsewhere slot=wild finals=[490] moves: Shadow Ball (T), Hex (new) | gothic watcher | first met on today's stretch 1 | in Hoenn's tables: GRANITE_CAVE_1F, GRANITE_CAVE_B1F, GRANITE_CAVE_B2F ...
+  GHOST    DROWZEE                retype-caught-elsewhere slot=wild finals=[483] moves: Shadow Ball (T), Hex (T) | night visitor | first met on today's stretch 0 | in Hoenn's tables: PETALBURG_WOODS, ROUTE104, ROUTE116 ... | BOSS teams: 2 (TATE_AND_LIZA_3, TATE_AND_LIZA_4)
+  GHOST    MUNNA                  retype-caught-elsewhere slot=2    finals=[487] moves: Shadow Ball (T), Hex (new) | dream mist | no Hoenn table
+  GHOST    KECLEON                retype-caught-elsewhere slot=wild finals=[450] moves: Shadow Claw (L), Shadow Sneak (L) | unseen lurker | first met on today's stretch 2 | in Hoenn's tables: ROUTE110, ROUTE118, ROUTE119 ... | BOSS teams: 2 (NORMAN_1, NORMAN_5)
+  ELECTRIC KLINK                  retype-caught-elsewhere slot=wild finals=[520] moves: Discharge (L), Charge Beam (L) | gears as a dynamo | only on maps without a stretch row (Rusturf Tunnel) | in Hoenn's tables: RUSTURF_TUNNEL
+  ELECTRIC WOOLOO                 retype-caught-elsewhere slot=0    finals=[490] moves: Wild Charge (T), Spark (new) | static fleece, as Mareep | no Hoenn table
+  ELECTRIC ELGYEM                 retype-caught-elsewhere slot=wild finals=[485] moves: Thunderbolt (T), Shock Wave (T) | signals from elsewhere | first met on today's stretch 5 | in Hoenn's tables: ROUTE119, ROUTE120
+  POISON   TANGELA                retype-caught-elsewhere slot=wild finals=[535] moves: Poison Jab (T), Sludge Bomb (T) | spore vines | first met on today's stretch 7 | in Hoenn's tables: ROUTE130
+  POISON   SHELMET                retype-caught-elsewhere slot=wild finals=[495] moves: Acid (L), Acid Spray (L) | Accelgor's toxins | first met on today's stretch 6 | in Hoenn's tables: SAFARI_ZONE_NORTH, SAFARI_ZONE_NORTHWEST, SAFARI_ZONE_SOUTH ...
+  POISON   GOOMY                  retype-caught-elsewhere slot=wild finals=[600] moves: Poison Tail (L), Acid Spray (L) | slime | first met on today's stretch 7 | in Hoenn's tables: CAVE_OF_ORIGIN_1F, CAVE_OF_ORIGIN_ENTRANCE, METEOR_FALLS_B1F_1R ... | BOSS teams: 1 (DRAKE)
+  FAIRY    CHERUBI                retype-uncaught         slot=9    finals=[450] moves: Dazzling Gleam (T), Play Rough (T) | blossom | no Hoenn table
+  FAIRY    GOSSIFLEUR             retype-uncaught         slot=12   finals=[460] moves: Fairy Wind (new), Dazzling Gleam (new) | cotton flower | no Hoenn table
+  FAIRY    ALOMOMOLA              retype-uncaught         slot=11   finals=[470] moves: Alluring Voice (T), Play Rough (T) | healer of the sea | no Hoenn table
+  FAIRY    PETILIL                retype-caught-elsewhere slot=2    finals=[480] moves: Alluring Voice (T), Dazzling Gleam (new) | flower maiden | no Hoenn table
+  FAIRY    HAPPINY                retype-caught-elsewhere slot=7    finals=[450, 540] moves: Disarming Voice (L), Alluring Voice (T) | kindness, pink | no Hoenn table | BOSS teams: 4 (NORMAN_2, NORMAN_3, NORMAN_4)
+  FAIRY    SKITTY                 retype-caught-elsewhere slot=wild finals=[465] moves: Play Rough (L), Disarming Voice (L) | pink charm | first met on today's stretch 0 | in Hoenn's tables: ROUTE116 | BOSS teams: 7 (NORMAN_1, NORMAN_5, WALLY_VR_1)
+  FAIRY    MINCCINO               retype-caught-elsewhere slot=wild finals=[470] moves: Alluring Voice (T), Dazzling Gleam (T) | dainty charm | first met on today's stretch 2 | in Hoenn's tables: ROUTE110, ROUTE117
+  FAIRY    BOUNSWEET              retype-caught-elsewhere slot=1    finals=[510] moves: Dazzling Gleam (T), Play Rough (T) | queen of fruit | no Hoenn table
+  FIGHTING TAUROS_PALDEA_AQUA     no-retype               slot=11   finals=[490] moves: Close Combat (L), Double Kick (L) | Paldean form, no retype | no Hoenn table
+  FIGHTING FLAMIGO                no-retype               slot=14   finals=[500] moves: Double Kick (L), Low Kick (L) | already Fighting, no retype | no Hoenn table
+  FIGHTING SNEASEL_HISUI          no-retype               slot=14   finals=[510] moves: Brick Break (L), Rock Smash (L) | already Fighting, no retype | no Hoenn table
+  FIGHTING ZANGOOSE               retype-caught-elsewhere slot=wild finals=[458] moves: Close Combat (L), Double Kick (L) | claw duellist | first met on today's stretch 5 | in Hoenn's tables: ROUTE119, ROUTE120 | BOSS teams: 1 (NORMAN_5)
+  FIGHTING CUBCHOO                retype-caught-elsewhere slot=0    finals=[505] moves: Superpower (L), Brick Break (T) | Beartic's strength | no Hoenn table | BOSS teams: 1 (GLACIA)
+  FIGHTING PANPOUR                retype-uncaught         slot=9    finals=[498] moves: Brick Break (T), Low Sweep (T) | brawling monkey | no Hoenn table
+  FIGHTING PANSAGE                retype-uncaught         slot=12   finals=[498] moves: Brick Break (T), Low Sweep (T) | brawling monkey | no Hoenn table
+  GROUND   CUFANT                 retype-caught-elsewhere slot=wild finals=[500] moves: Dig (L), High Horsepower (L) | digging elephant | first met on today's stretch 3 | in Hoenn's tables: FIERY_PATH, JAGGED_PASS, METEOR_FALLS_1F_1R ...
+  GROUND   ORTHWORM               retype-caught-elsewhere slot=wild finals=[480] moves: Dig (L), Bulldoze (L) | earthworm | first met on today's stretch 7 | in Hoenn's tables: CAVE_OF_ORIGIN_1F, CAVE_OF_ORIGIN_ENTRANCE
+  GROUND   ROGGENROLA             retype-caught-elsewhere slot=wild finals=[515] moves: Mud Slap (L), Earth Power (T) | clod of earth and ore | only on maps without a stretch row (Rusturf Tunnel) | in Hoenn's tables: RUSTURF_TUNNEL | BOSS teams: 1 (ROXANNE_5)
+  GROUND   KLAWF                  retype-caught-elsewhere slot=wild finals=[450] moves: High Horsepower (L), Dig (T) | cliff dweller | first met on today's stretch 1 | in Hoenn's tables: GRANITE_CAVE_1F, GRANITE_CAVE_B1F, GRANITE_CAVE_B2F ...
+  GROUND   BOUFFALANT             retype-caught-elsewhere slot=6    finals=[490] moves: Earthquake (T), Mud Shot (T) | charging bull | no Hoenn table
+  ROCK     TORKOAL                retype-caught-elsewhere slot=wild finals=[470] moves: Rock Slide (T), Rock Tomb (T) | coal shell | first met on today's stretch 3 | in Hoenn's tables: FIERY_PATH, MAGMA_HIDEOUT_1F, MAGMA_HIDEOUT_2F_1R ... | BOSS teams: 6 (FLANNERY_1, FLANNERY_2, FLANNERY_3)
+  ROCK     CORSOLA_GALAR          retype-caught-elsewhere slot=wild finals=[510] moves: Power Gem (L), Ancient Power (L) | dead coral | first met on today's stretch 7 | in Hoenn's tables: CAVE_OF_ORIGIN_1F, CAVE_OF_ORIGIN_ENTRANCE, SEAFLOOR_CAVERN_ROOM1 ...
+  ROCK     BERGMITE               retype-caught-elsewhere slot=2    finals=[514] moves: Rock Slide (T), Rock Tomb (T) | boulder of ice and stone | no Hoenn table
+  BUG      FOMANTIS               retype-caught-elsewhere slot=wild finals=[480] moves: X Scissor (L), Fury Cutter (L) | a mantis | first met on today's stretch 2 | in Hoenn's tables: ROUTE110, ROUTE118
+  BUG      CARNIVINE              retype-caught-elsewhere slot=4    finals=[454] moves: Leech Life (T), Bug Bite (T) | insect-eating plant | no Hoenn table
+  DARK     BASCULIN_RED_STRIPED   retype-uncaught         slot=8    finals=[460] moves: Crunch (L), Bite (L) | piranha | no Hoenn table
+  DARK     ARROKUDA               retype-caught-elsewhere slot=2    finals=[490] moves: Throat Chop (L), Crunch (L) | ambush hunter | no Hoenn table
+  DARK     GLAMEOW                retype-caught-elsewhere slot=2    finals=[452] moves: Sucker Punch (L), Knock Off (T) | alley cat | no Hoenn table
+  DARK     PATRAT                 retype-uncaught         slot=9    finals=[420] moves: Crunch (L), Bite (L) | night lookout | no Hoenn table
+  DARK     YUNGOOS                retype-uncaught         slot=10   finals=[418] moves: Crunch (L), Bite (L) | vicious hunter | no Hoenn table
+  PSYCHIC  KOMALA                 retype-caught-elsewhere slot=5    finals=[480] moves: Zen Headbutt (T), Psychic (new) | lives in a dream | no Hoenn table
+
+After the additions: catch now>after, catch-or-given now>after, slots added, stretch picks over 13 stretches
+  NORMAL    catch 48>48  given 56>56  retypes 0  slots 0  in S1-S13 30 (2.3 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  FIGHTING  catch 38>45  given 47>54  retypes 4  slots 6  in S1-S13 29 (2.2 each)  S8-S13 [0, 1, 0, 1, 1, 0]
+  FLYING    catch 45>45  given 53>53  retypes 0  slots 0  in S1-S13 29 (2.2 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  POISON    catch 36>39  given 44>47  retypes 3  slots 0  in S1-S13 22 (1.7 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  GROUND    catch 38>43  given 47>52  retypes 5  slots 1  in S1-S13 25 (1.9 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  ROCK      catch 38>41  given 47>50  retypes 3  slots 1  in S1-S13 22 (1.7 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  BUG       catch 38>40  given 44>46  retypes 2  slots 1  in S1-S13 26 (2.0 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  GHOST     catch 35>39  given 45>49  retypes 4  slots 1  in S1-S13 25 (1.9 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  STEEL     catch 33>38  given 41>46  retypes 4  slots 3  in S1-S13 22 (1.7 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  FIRE      catch 34>36  given 44>46  retypes 2  slots 0  in S1-S13 20 (1.5 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  WATER     catch 60>60  given 69>69  retypes 0  slots 0  in S1-S13 31 (2.4 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  GRASS     catch 49>49  given 57>57  retypes 0  slots 0  in S1-S13 30 (2.3 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  ELECTRIC  catch 35>38  given 43>46  retypes 3  slots 1  in S1-S13 21 (1.6 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  PSYCHIC   catch 44>45  given 54>55  retypes 1  slots 1  in S1-S13 29 (2.2 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  ICE       catch 30>33  given 39>42  retypes 3  slots 1  in S1-S13 22 (1.7 each)  S8-S13 [1, 0, 0, 0, 0, 0]
+  DRAGON    catch 30>33  given 38>41  retypes 3  slots 1  in S1-S13 17 (1.3 each)  S8-S13 [0, 0, 0, 0, 0, 0]
+  DARK      catch 40>45  given 49>54  retypes 5  slots 5  in S1-S13 30 (2.3 each)  S8-S13 [1, 1, 1, 0, 0, 0]
+  FAIRY     catch 36>44  given 45>53  retypes 8  slots 6  in S1-S13 27 (2.1 each)  S8-S13 [0, 1, 0, 1, 1, 0]
+Most type species on one map after the additions: 8 (today 8). Over 8: []
+Problems: []
+Additions by kind: {'retype-caught-elsewhere': 41, 'retype-uncaught': 9, 'no-retype': 4}; total 54
+
+D. Lines with one type, final BST 450 or more, given to no type (they could take a second type): 112
+  NORMAL    19: AIPOM, BOUFFALANT, GLAMEOW, HAPPINY, KECLEON, KOMALA, LECHONK, LICKITUNG, MILTANK, MINCCINO, PORYGON, SKITTY, SKWOVET, SPINDA, TANDEMAUS, WHISMUR, WOOLOO, ZANGOOSE, ZIGZAGOON
+  FIGHTING  10: CLOBBOPUS, FALINKS, FARFETCHD_GALAR, MACHOP, MAKUHITA, PASSIMIAN, SAWK, TAUROS_PALDEA_COMBAT, THROH, TYROGUE
+  POISON     5: EKANS, GRIMER, GULPIN, KOFFING, TRUBBISH
+  GROUND     4: DIGLETT, PHANPY, SANDSHREW, SILICOBRA
+  ROCK       2: KLAWF, ROGGENROLA
+  BUG        1: SHELMET
+  GHOST      4: CORSOLA_GALAR, DUSKULL, SHUPPET, YAMASK
+  STEEL      3: CUFANT, KLINK, ORTHWORM
+  FIRE       6: DARUMAKA, GROWLITHE, HEATMOR, PANSEAR, SCORBUNNY, TORKOAL
+  WATER     15: ALOMOMOLA, ARROKUDA, BASCULIN_RED_STRIPED, BUIZEL, CLAUNCHER, DONDOZO, FINIZEN, FINNEON, GOLDEEN, KRABBY, OSHAWOTT, PANPOUR, REMORAID, SOBBLE, WAILMER
+  GRASS     11: BOUNSWEET, CARNIVINE, CHERUBI, FOMANTIS, GOSSIFLEUR, MARACTUS, PANSAGE, PETILIL, SKIDDO, SUNKERN, TANGELA
+  ELECTRIC   6: BLITZLE, ELECTRIKE, PLUSLE, TADBULB, VOLTORB, YAMPER
+  PSYCHIC    6: DROWZEE, ELGYEM, ESPURR, GOTHITA, MUNNA, SPOINK
+  ICE        7: BERGMITE, CETODDLE, CRYOGONAL, CUBCHOO, DARUMAKA_GALAR, EISCUE_ICE, VANILLITE
+  DRAGON     2: DRUDDIGON, GOOMY
+  DARK       5: ABSOL, MASCHIFF, NICKIT, POOCHYENA, PURRLOIN
+  FAIRY      6: CLEFFA, COMFEY, MILCERY, SNUBBULL, SPRITZEE, SWIRLIX
+E. Only the additions with no retype or of a species nobody catches: type catch>after (with given>after)
+  NORMAL 48>48 (56>56); FIGHTING 38>43 (47>52); FLYING 45>45 (53>53); POISON 36>36 (44>44); GROUND 38>38 (47>47); ROCK 38>38 (47>47); BUG 38>38 (44>44); GHOST 35>35 (45>45); STEEL 33>34 (41>42); FIRE 34>34 (44>44); WATER 60>60 (69>69); GRASS 49>49 (57>57); ELECTRIC 35>35 (43>43); PSYCHIC 44>44 (54>54); ICE 30>31 (39>40); DRAGON 30>30 (38>38); DARK 40>43 (49>52); FAIRY 36>39 (45>48)
+F. Short of 45 today, to 45 and to 40: catch 125 and 59; catch or given 22 and 3

@@ -14,7 +14,7 @@ found_by: The balance lead, round ideas-1
 evidence: app/src/monotype/data/wild_lists.h, lines 94 (Ghost), 138 (Grass) and 160 (Psychic); app/src/data/pokemon/species_info/gen_1_families.h, lines 10867 and 10869, and gen_9_families.h, line 7585 (the evolutions by item); app/src/shop_criteria.c, `GetEvoItemShopBadges` (none of the three); app/src/monotype/data/gym_advice.h, line 152; agents/results/ideas-1/audit/balance-1-rosters-and-growth.md, line 51 and findings row 11; agents/results/ideas-1/review-balance.md; agents/results/ideas-1/review-balance-another-team.md; agents/results/ideas-1/qa-balance-and-engineering.md
 depends_on: -
 paths: app/src/shop_criteria.c, app/data/scripts/tm_shop.inc, tests/unit/monotype.c
-assignee: -
+assignee: coder-3
 reviewer: -
 tests: make -j4; make check -j4; python3 agents/sim/check_sets.py
 tokens: 0
@@ -47,3 +47,7 @@ A unit test finds, for every wild, starter, exchange and legendary pick whose ev
 - 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4; python3 agents/sim/check_sets.py' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'coder-3' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-3: built on t/BAL-037 as 1aa4834d, and not whole yet: the three items also need the line '.shopCriteriaFunc = ShopCriteria_EvoItemUnlocked' in app/src/data/items.h, which is not among the ticket's paths; without it the clerk sells them from the start, and two tests fail. The patch of three lines waits in the builder's scratch folder. Cuff, Wreath and Teacup at 2 Badges, when both lines turn wild. Prism Scale not added (Feebas evolves by Beauty; Lilycove's Pokéblocks) and Oval Stone not added (wild Chansey holds it, for Normal after Badge 7): from the files only. Teams that change: none in 144 cells of type and fight over 24 seeds. The new test fails before (Poltchageist, Slowpoke; 8 found) and passes with the patch; with the patch in a scratch copy the whole make check passed 5835, failed 0. In the worktree make -j4, docs_check, tools_check and check_sets pass. Outside the ticket: no Sweet can be had, so Milcery never evolves.
+- 2026-12-31, orchestrator: implementing to approved. it waits for the owner's word on one more path (app/src/data/items.h, three lines); its branch stands
