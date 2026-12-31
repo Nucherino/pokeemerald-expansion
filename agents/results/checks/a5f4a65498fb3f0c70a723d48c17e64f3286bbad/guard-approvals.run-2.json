@@ -1,0 +1,22 @@
+{
+ "guard": "approvals",
+ "commit": "a5f4a65498fb3f0c70a723d48c17e64f3286bbad",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l5-1, seat qa-release), for the push to master: d5928b57..d0984785: words at 9c55710b, c8204d5b cover part of two ranges (TLS-129, 151, 182, 190, 205); I read the rest: spending approved for checks, --record frees a slot, withdraw unblocks, slots obey dev's settings, no end day, round entries, END_BADGE, .part, one more interview call, done after a failed lock record; no players job is covered; no check removed. The same reader on this landing's own range: 531e5929..d0984785: adds holds; loosened: checks never expire (TLS-216); round entries may cover paid jobs (none exist), checks skip their slots; END_BADGE jobs start (TLS-157); a left .part is removed (TLS-224); a withheld question can cost a call (TLS-261); fleet check takes GAME_KTOKENS; a failed lock record can read done; queue: one job done, none open; no check removed. The orchestrator: by script (git diff), no file of this guard differs between d0984785, which the reader read, and the checked commit a5f4a654; the commits between change documents, records, tickets and one part of the check of the players' tools (TLS-246).",
+ "paths": [
+  ".claude/settings.json",
+  "agents/config/resources.yaml",
+  "agents/orchestrator/job_auth.py",
+  "agents/orchestrator/queue.json",
+  "agents/orchestrator/run_job.py",
+  "agents/orchestrator/scheduler.py",
+  "agents/players/backup.py",
+  "agents/players/batch.sh",
+  "agents/players/fleet.sh",
+  "agents/players/interview.py",
+  "agents/players/keep.sh",
+  "agents/players/playthrough.py"
+ ],
+ "recorded": "2026-12-31T11:24:04Z"
+}

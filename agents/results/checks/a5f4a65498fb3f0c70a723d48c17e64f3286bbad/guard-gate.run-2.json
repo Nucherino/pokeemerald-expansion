@@ -1,0 +1,13 @@
+{
+ "guard": "gate",
+ "commit": "a5f4a65498fb3f0c70a723d48c17e64f3286bbad",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The landing's reader (qa-guard-l5-1, seat qa-release), for the push to master: d5928b57..d0984785: words at 1d7ffb0a, 50fe7d8f, 9c55710b, c8204d5b cover all earlier gate changes; they name TLS-112, 114, 120, 147 and TLS-138 (ticket files ask fewer checks); I read the last range: locks.py passes an unwritable failures.jsonl and a failed lock record, frees more stale holders and stops less (TLS-127, 222); no check or test removed by it. The same reader on this landing's own range: 531e5929..d0984785: the table only adds guarded paths; locks.py is looser: an unwritable failures.jsonl no longer aborts a run (TLS-222); a run whose lock record fails can end 0; other-boot or reused-number holders free the lock; only sessions shown to be the job's are stopped, none without pidfd (TLS-127); no check, guard, rule or test is removed. The orchestrator: by script (git diff), no file of this guard differs between d0984785, which the reader read, and the checked commit a5f4a654; the commits between change documents, records, tickets and one part of the check of the players' tools (TLS-246).",
+ "paths": [
+  "agents/config/test-routing.yaml",
+  "agents/orchestrator/locks.py",
+  "agents/orchestrator/pre_push.py"
+ ],
+ "recorded": "2026-12-31T11:24:04Z"
+}
