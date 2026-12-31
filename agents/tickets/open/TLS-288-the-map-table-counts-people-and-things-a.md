@@ -3,7 +3,7 @@ id: TLS-288
 team: tools
 owner_team: engineering
 title: The map table counts people and things apart
-status: proposed
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -14,8 +14,8 @@ found_by: The orchestrator, Dec 31, from the builder of TLS-130 and from QA of T
 evidence: agents/orchestrator/map_table.py, the column `people` and the blue squares of --with-events; MossdeepCity_Gym reads 36 people, 21 of them statues
 depends_on: -
 paths: agents/orchestrator/map_table.py, agents/orchestrator/tests/test_map_table.py, agents/orchestrator/map_check.py
-assignee: -
-reviewer: -
+assignee: coder
+reviewer: code-reviewer
 tests: python3 -m unittest discover -s agents/orchestrator/tests -p "test_map_*.py"
 tokens: 0
 ---
@@ -41,3 +41,12 @@ of a person.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from dec31-after-the-audit-e.md.
+- 2026-12-31, orchestrator: proposed to approved. a tool fix that changes no rule; the leads of the next round read this column
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. small; before the trial starts
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 64bfac61801320a41b1dba10550bc93af6a1b54c: TLS-288 second look: decoration slots count and draw as neither; only people changed since the first version (360 fewer, 26 maps); 2,161 people, 55 things; no living being in THINGS; new test fails without is_slot; 45 tests, docs and reference checks pass.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look said fix: 360 empty decoration slots on 26 maps still counted as people. The builder put that right in the same worktree, and the reviewer read it again. The merge brings the three sentences of the documents and the word 'things' in the two lists the reviewer named. One note stays open: map_check.py keeps its own test for a decoration slot, which agrees with map_table.py's.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

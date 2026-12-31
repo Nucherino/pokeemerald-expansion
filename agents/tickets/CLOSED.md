@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (418)
+## Complete (428)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -53,6 +53,10 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-262](archive/TLS-262-a-round-s-reports-answers-and-lost-place.md) | tools | engineering | A round's reports, answers and lost places sorted by team, and what no game met | high | 1 | normal |  | coder-220 | code-reviewer |
 | [TLS-271](archive/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  | coder | code-reviewer |
 | [TLS-281](archive/TLS-281-the-launcher-keeps-a-game-s-save-at-each.md) | tools | player-experience | The launcher keeps a game's save at each new Badge | high | 1 | hard | **yes** 2026-12-30 | senior-coder | code-reviewer |
+| [TLS-282](archive/TLS-282-the-interviewer-and-the-boss-table-do-no.md) | tools | player-experience | The interviewer and the boss table do not take a team's answer for a player's review | high | 1 | small |  | coder | code-reviewer |
+| [TLS-283](archive/TLS-283-a-map-can-be-sketched-from-a-text-plan-w.md) | tools | engineering | A map can be sketched from a text plan with the game's own tiles | high | 1 | normal |  | coder | code-reviewer |
+| [TLS-284](archive/TLS-284-a-map-s-doors-edges-and-paths-are-checke.md) | tools | engineering | A map's doors, edges and paths are checked without playing it | high | 1 | normal |  | coder | code-reviewer |
+| [TLS-285](archive/TLS-285-the-level-a-party-reaches-can-be-worked.md) | tools | balance | The level a party reaches can be worked out from the game's own files | high | 1 | normal |  | coder | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [DOC-024](archive/DOC-024-who-may-start-a-simulation-by-hand-the-c.md) | docs | balance | Who may start a simulation by hand: the commands document says one thing and the queue another | normal | 2 | small | **yes** 2026-12-30 | doc-keeper-224 | code-reviewer |
@@ -111,6 +115,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-125](archive/TLS-125-the-evidence-check-also-watches-what-dev.md) | tools | engineering | The evidence check also watches what dev already holds | normal | 1 | normal |  | coder-19 | code-reviewer |
 | [TLS-126](archive/TLS-126-the-agents-cost-by-model-and-labels-that.md) | tools | engineering | The agents' cost by model, and labels that name several tickets | normal | 1 | small |  | coder-12 | code-reviewer |
 | [TLS-128](archive/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  | coder | code-reviewer |
+| [TLS-130](archive/TLS-130-a-players-job-runs-no-more-emulators-tha.md) | tools | engineering | A players job runs no more emulators than its kind counts, and starts only itself | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-134](archive/TLS-134-a-round-s-collection-does-not-call-junk.md) | tools | engineering | A round's collection does not call junk comparable | normal | 1 | small |  | coder-51 | code-reviewer |
 | [TLS-135](archive/TLS-135-the-settings-check-sees-a-model-wherever.md) | tools | engineering | The settings check sees a model wherever one can be set | normal | 1 | normal |  | coder-61 | code-reviewer |
 | [TLS-137](archive/TLS-137-a-job-for-players-or-the-simulator-names.md) | tools | engineering | A job for players or the simulator names a commit that dev holds | normal | 1 | small |  | coder-78 | code-reviewer |
@@ -136,11 +141,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-217](archive/TLS-217-a-ticket-s-builder-or-reviewer-may-not-b.md) | tools | engineering | A ticket's builder or reviewer may not be the QA seat | normal | 1 | small | **yes** 2026-12-30 | coder-183 | code-reviewer |
 | [TLS-218](archive/TLS-218-the-guard-over-what-may-start-paid-work.md) | tools | engineering | The guard over what may start paid work also names what the players' starters load, and the queue's file | normal | 1 | small | **yes** 2026-12-30 | coder-211 | code-reviewer |
 | [TLS-222](archive/TLS-222-the-lock-script-s-last-small-points-a-fu.md) | tools | engineering | The lock script's last small points: a full disk at the first write, a record without a session, a shell of another checkout | normal | 1 | normal |  | coder-199 | code-reviewer |
+| [TLS-226](archive/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-230](archive/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
+| [TLS-240](archive/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-259](archive/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder | code-reviewer |
+| [TLS-263](archive/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-267](archive/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-268](archive/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-273](archive/TLS-273-a-proposal-round-s-qa-is-asked-for-resea.md) | tools | engineering | A proposal round's QA is asked for research of its own, and its form takes it | normal | 1 | small |  | coder | code-reviewer |
+| [TLS-287](archive/TLS-287-three-tests-of-the-locks-carry-the-emula.md) | tools | engineering | Three tests of the locks carry the emulator count they need themselves | normal | 1 | small |  | coder | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
 | [DOC-028](archive/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |
@@ -181,6 +190,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-224](archive/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |
 | [TLS-237](archive/TLS-237-a-round-without-games-that-holds-an-inte.md) | tools | engineering | A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word | low | 1 | small |  | coder-205 | code-reviewer |
 | [TLS-244](archive/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 | code-reviewer |
+| [TLS-245](archive/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  | coder | code-reviewer |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |
 | [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | balance | Wallace is won 92% of first tries, target 70 to 75 |  | 118 | normal | **yes** |  |  |

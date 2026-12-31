@@ -3,7 +3,7 @@ id: TLS-285
 team: tools
 owner_team: balance
 title: The level a party reaches can be worked out from the game's own files
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -43,6 +43,7 @@ longer campaign can be compared in one table.
 - A plan that adds one stretch changes only what comes after it.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -56,3 +57,6 @@ longer campaign can be compared in one table.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix, with two must-fixes (44 species with the oldest generation's yield; the required Mossdeep double missing) and three should-fixes; the builder put all five in and showed each new test failing on a broken copy. The test against round 4 allows 5 levels and not the ticket's 3, my choice: a small balance change must not block a push; today's largest gap is 2.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 98b7dc2f362f117986a22fd059fa89acc33e5cf1: Ready at e34db986: my own sums for five trainers and the first stretch match; every boss is within 2 levels of round 4; a plan changes only later rows. Should-fix: game changes do not run its real-data tests.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA looked at e34db986, where this ticket's two files are as at the closing commit (`git diff` between the two: empty). Its should-fix is no fault of the change but of the routing: a change to the trainers, the species or the maps does not run the tests that read them. test-routing.yaml is under a guard and the change asks more of every push, so it becomes a follow-up ticket for the owner; until then docs/WORKFLOWS.md says to run the tests by hand.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

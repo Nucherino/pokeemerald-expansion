@@ -3,7 +3,7 @@ id: TLS-287
 team: tools
 owner_team: engineering
 title: Three tests of the locks carry the emulator count they need themselves
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -36,6 +36,7 @@ The three tests write the count of three into their own copy of the settings bef
 - No assertion of the file is changed or removed.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -49,3 +50,6 @@ The three tests write the count of three into their own copy of the settings bef
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. First look: fix (the helper asked for the number four); second look: accept.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit e75c2995b621a62f528c0122700a9e5c599f9e89: QA at b7568a2f: the three tests pass with four and with three in the settings; the old test_locks.py ends with three errors at four. No assertion line removed or changed. test_locks.py: 68 ran, OK. The tickets' own lines are unchanged since their closing commits; later edits are TLS-286's or in other WORKFLOWS.md sections. Their tests passed here and failed on the parents' files. Whole test files and document checks were run at b7568a2f only, not at those two commits.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA judged b7568a2f; asked whether its word holds for the closing commit, it said yes. test_locks.py differs between the two only by TLS-286's pin of its entry, in another class.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

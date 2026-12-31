@@ -3,7 +3,7 @@ id: TLS-283
 team: tools
 owner_team: engineering
 title: A map can be sketched from a text plan with the game's own tiles
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -47,6 +47,7 @@ One new script beside `map_table.py`, which uses its reading and drawing code an
 - The guide of the maps team names the commands (the orchestrator writes it at the merge).
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -60,3 +61,6 @@ One new script beside `map_table.py`, which uses its reading and drawing code an
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix, with five points (the game's size limit, a border from other tilesets, tests for the copied border and for a piece over another sign, the plan as its own output); all five were built. The size limit also holds for a picture alone: kept, a plan too large for the game would mislead.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 89ea21a2f9c6ed592f1e64116e0efb9445daf96d: Ready at e34db986: all 519 maps copied whole give their layout files byte for byte; my own plan drew correctly; refusals are one line; app/ untouched; 11 tests and the whole orchestrator run (944) pass.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA looked at e34db986, where this ticket's two files are as at the closing commit (`git diff` between the two: empty). Its note, that a change under app/data asks for none of these tests, goes into a follow-up ticket with the same finding on TLS-285.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

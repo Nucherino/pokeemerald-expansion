@@ -1,0 +1,110 @@
+# The ledger of the round `ideas-1`
+
+What ran, on whose word, what it cost, what was decided and what is still open. The round's question and the owner's
+direction are in [`direction.md`](direction.md); what its checkers found is in [`checks.md`](checks.md). Times are UTC, Dec 31, 2026.
+
+## Where the round stands
+
+| Step | State |
+|---|---|
+| Evidence by script | done: [`evidence/`](evidence/README.md) |
+| Audits (17) and research (12) | done, stored, checked: the tables below |
+| **The campaign brief** (the direction the leads write for) | **next**: it is written first, from the story, maps, balance and engine papers |
+| Proposals, one lead for each of the owner's teams | next session |
+| Review, QA, and the owner's picks | next session |
+
+## On whose word
+
+The owner's yes of Dec 31, 12:16 UTC ("Best for us: all of it today") and 12:43 UTC (the reading run as one script's workflow); every answer that
+binds the round stands in [the audit's ledger](../../results/audit-dec30/ledger.md), section 4, rows O97 to O128. What the owner set for its second half:
+
+- the first focus is the longer campaign: story, maps and the way to level 100 (O102);
+- three campaign directions as one table that compares them, with a map sketch and a few lines of sample dialogue for each (O122);
+- an idea that its reviewer or QA turns down is listed with the reason, gets no ticket and no second try (O117);
+- found art needs its row in `rights.csv`, and the script that checks the list passes before the art is proposed (O120);
+- the engineering lead carries the documents (O119);
+- a simulation only for a number nobody has (O124); a small player test only where an idea cannot be judged without one, each on its own yes (O123);
+- up to 10% of the owner's new week until they have picked, then ask (O121).
+
+## Who read what
+
+20 papers were written on sonnet and 9 on opus. The 9 opus papers belong to seats that sit on fable in
+[`agents/config/models.yaml`](../../config/models.yaml); that family's allowance was used up for the week, and the owner took opus
+as a stand-in for this day alone (O98). Tokens are counted as the plan's allowance counts them
+(`python3 agents/orchestrator/agent_cost.py`).
+
+| Paper | Seat | Model | From, to | Tokens |
+|---|---|---|---|---|
+| [`audit/story-1-plot.md`](audit/story-1-plot.md) | `player-experience.playtest-coordinator` | sonnet | 12:50 to 12:54 | 0.93M |
+| [`audit/story-2-shape.md`](audit/story-2-shape.md) | `player-experience.playtest-coordinator` | sonnet | 12:50 to 12:59 | 1.39M |
+| [`audit/text-1-story-words.md`](audit/text-1-story-words.md) | `player-experience.playtest-coordinator` | sonnet | 13:02 to 13:09 | 1.47M |
+| [`audit/text-2-game-words.md`](audit/text-2-game-words.md) | `player-experience.playtest-coordinator` | sonnet | 13:02 to 13:07 | 0.86M |
+| [`audit/balance-1-rosters-and-growth.md`](audit/balance-1-rosters-and-growth.md) | `balance.encounter-analyst` | sonnet | 13:02 to 13:08 | 1.01M |
+| [`audit/balance-2-bosses.md`](audit/balance-2-bosses.md) | `balance.experiment-analyst` | sonnet | 13:02 to 13:07 | 0.71M |
+| [`audit/bugs-engine-room.md`](audit/bugs-engine-room.md) | `engineering.architect` | opus, a stand-in for fable | 13:02 to 13:08 | 0.73M |
+| [`audit/tools-making-a-chapter.md`](audit/tools-making-a-chapter.md) | `engineering.architect` | opus, a stand-in for fable | 13:02 to 13:07 | 0.62M |
+| [`audit/docs-for-the-design-phase.md`](audit/docs-for-the-design-phase.md) | `documentation-architectural` | sonnet | 13:02 to 13:06 | 0.67M |
+| [`audit/maps-1-towns.md`](audit/maps-1-towns.md) | `art.environment-artist` | sonnet | 13:09 to 13:12 | 0.60M |
+| [`audit/maps-2-routes-and-sea.md`](audit/maps-2-routes-and-sea.md) | `art.environment-artist` | sonnet | 13:09 to 13:15 | 0.89M |
+| [`audit/maps-3-dungeons-and-unused.md`](audit/maps-3-dungeons-and-unused.md) | `art.environment-artist` | sonnet | 13:09 to 13:13 | 0.87M |
+| [`audit/sprites-1-pokemon.md`](audit/sprites-1-pokemon.md) | `art.sprite-artist` | sonnet | 13:09 to 13:14 | 0.91M |
+| [`audit/sprites-2-people-and-items.md`](audit/sprites-2-people-and-items.md) | `art.sprite-artist` | sonnet | 13:09 to 13:13 | 0.73M |
+| [`audit/animation-1-bug-to-ghost.md`](audit/animation-1-bug-to-ghost.md) | `art.animation-artist` | sonnet | 13:09 to 13:15 | 1.04M |
+| [`audit/animation-2-grass-to-water.md`](audit/animation-2-grass-to-water.md) | `art.animation-artist` | sonnet | 13:09 to 13:14 | 1.00M |
+| [`audit/ui-every-screen.md`](audit/ui-every-screen.md) | `art.sprite-artist` | sonnet | 13:09 to 13:13 | 0.76M |
+| [`research/story-1-long-campaigns.md`](research/story-1-long-campaigns.md) | `player-experience.research-lead` | opus, a stand-in for fable | 13:02 to 13:10 | 0.70M |
+| [`research/story-2-tone-and-villains.md`](research/story-2-tone-and-villains.md) | `player-experience.research-lead` | opus, a stand-in for fable | 13:02 to 13:08 | 0.51M |
+| [`research/story-3-nearest-relatives.md`](research/story-3-nearest-relatives.md) | `player-experience.research-lead` | opus, a stand-in for fable | 13:02 to 13:10 | 0.66M |
+| [`research/balance-level-and-league.md`](research/balance-level-and-league.md) | `balance.research-lead` | opus, a stand-in for fable | 13:12 to 13:20 | 0.71M |
+| [`research/text-writing.md`](research/text-writing.md) | `player-experience.research-analyst` | sonnet | 13:12 to 13:18 | 0.71M |
+| [`research/bugs-engine.md`](research/bugs-engine.md) | `engineering.architect` | opus, a stand-in for fable | 13:12 to 13:22 | 0.90M |
+| [`research/tools-places-and-scenes.md`](research/tools-places-and-scenes.md) | `engineering.architect` | opus, a stand-in for fable | 13:12 to 13:18 | 0.56M |
+| [`research/docs-for-players-and-makers.md`](research/docs-for-players-and-makers.md) | `documentation-architectural` | sonnet | 13:12 to 13:16 | 0.48M |
+| [`research/maps-places-and-dungeons.md`](research/maps-places-and-dungeons.md) | `art.environment-artist` | sonnet | 13:16 to 13:21 | 0.67M |
+| [`research/sprites-faces-and-sets.md`](research/sprites-faces-and-sets.md) | `art.sprite-artist` | sonnet | 13:16 to 13:22 | 0.63M |
+| [`research/animation-weight-and-pace.md`](research/animation-weight-and-pace.md) | `art.animation-artist` | sonnet | 13:16 to 13:23 | 0.92M |
+| [`research/ui-quests-map-roster.md`](research/ui-quests-map-roster.md) | `art.art-director` | opus, a stand-in for fable | 13:16 to 13:24 | 0.70M |
+| the five checkers of [`checks.md`](checks.md) | `code-reviewer` (three, the audits), `analyst` (two, the research) | sonnet | 13:17 to 13:31 | 4.39M |
+
+Together 27.7M: 23.3M for the 29 papers and 4.4M for the checkers. The owner had been told 50 to 80M.
+The pictures and tables the readers used were made by scripts and cost nothing.
+
+## What was decided, and by whom
+
+- The order of the runs, the split of a team's audit into parts, and who stands in for whom: the orchestrator, within the owner's answers.
+- Each paper stays as its writer wrote it. What a checker corrected stands in `checks.md`, not in the paper.
+- No second run was made for what a paper did not reach. The list below is what the leads and the next research start from.
+- Fourteen faults of today's game that the papers met are a table of their own at the end of `checks.md`. Three tickets of the text and
+  sprites teams (TXT-034, TXT-035, SPR-013) and one of the bugs team (BUG-020) are filed as proposed; none is built.
+- The findings are public, spoilers of a story that is not written yet included (the owner, O128).
+
+## What is open
+
+[`open.csv`](open.csv) holds every point the 29 writers named themselves, in their own words: 202 things a paper did not reach and
+123 that nobody knows, most of these with the way to find out. A lead reads the rows of its teams before it writes
+(`grep '^maps,' agents/work/ideas-1/open.csv`).
+
+| Team | Not reached | Not known |
+|---|---|---|
+| story | 38 | 16 |
+| maps | 26 | 23 |
+| balance | 22 | 17 |
+| text | 22 | 12 |
+| sprites | 21 | 13 |
+| animation | 15 | 12 |
+| bugs | 16 | 8 |
+| tools | 14 | 9 |
+| ui | 14 | 7 |
+| docs | 14 | 6 |
+
+The ones that decide the most, and who can settle them:
+
+| Open | Who or what settles it |
+|---|---|
+| Must a saved game of today's version still load in the next one? It decides whether the limit of 864 trainers can simply be raised, and what may be renumbered | the owner, before the campaign brief: the first question of the next session |
+| Win rates against a League at 90, 95 or higher, for strong, neutral and weak types; and of a level 100 team against today's League | a simulator job on the session's own machine. Today's League against a level 100 team needs no build; a higher League needs changed teams and a build, so the owner's yes first |
+| Can the campaign be walked from the first town to the credits after a change? | no script tries. `python3 agents/orchestrator/map_check.py MAP` looks at one map's doors, edges and paths; a check of the story's flags and doors does not exist |
+| Which roster can reach level 100, type by type (growth rates, thin types) | `python3 agents/orchestrator/level_curve.py`, with the rosters of `audit/balance-1-rosters-and-growth.md` |
+| Which unused places can be walked as they are | `map_check.py` and `map_table.py --draw`; then a small trial map on the owner's yes |
+| Whether people read the story, and which scenes they remember | the interviewer's topics on the story, the words and the places (new since Dec 31), in the next play round; AI players only |
+| Which tile sets may be changed and passed on | `rights.csv`: no row says so in words yet. The owner's page list ([`pages-for-the-owner.md`](pages-for-the-owner.md)) begins with the pages that could |

@@ -3,7 +3,7 @@ id: TLS-226
 team: tools
 owner_team: player-experience
 title: A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -42,6 +42,7 @@ scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or
 - No test reads or writes a file under `agents/saved_runs/` or `agents/mcp/saves/`.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -58,3 +59,6 @@ scripts, as for TLS-133. Tests use stand-in files; no real saved game is read or
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix, with two must-fixes (a stale total beside a saved one started a session past the bound; the line about an unreadable state file named a place that did not work). The one departure from its words: a run's own total still wins over a higher saved one, because an older test sets just that and stays as it is; the page says so.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit ce91904f19a8b4fdc46d04fe389b761fc367ee64: Ready at e34db986: in made-up folders none of the three ways lowered the total; 6 new tests fail on the old launcher; no file under the real saved_runs or saves was opened. A stale lower own total still starts a session (documented).
+- 2026-12-31, orchestrator: The line above: QA's own words. QA looked at e34db986, where this ticket's three files are as at the closing commit (`git diff` between the two: empty). Its four notes are no must-fix: a stale lower total still starts a session (docs/WORKFLOWS.md says so), a game at its bound with a cut-short state file keeps no copy of it, a launcher killed while it writes may leave one uncommitted file under agents/results, and backup.py needed no change.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

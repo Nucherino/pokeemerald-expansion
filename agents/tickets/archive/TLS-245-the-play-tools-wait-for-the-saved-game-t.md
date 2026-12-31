@@ -3,7 +3,7 @@ id: TLS-245
 team: tools
 owner_team: engineering
 title: The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -38,6 +38,7 @@ error's text advises something that works in that state, or says that nothing bu
 - The error's text names no command that raises the same error.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -52,3 +53,6 @@ error's text advises something that works in that state, or says that nothing bu
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first word on the two new parts: both hold their clauses (fail without, 20 of 20 with). One note stays open: a player that ends its play on this message is started again by the launcher from the last snapshot, which may hold the same stuck state; to be filed if a real game ever shows it.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 2f968abf44a48140657a244cde143c3aed4c3ffd: QA at e34db986: both new parts pass 20 of 20 runs and in the whole check, and each fails with its clause taken out. The old error text is refused for naming screenshot and advance. The new text names no tool.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA looked at e34db986, where this ticket's files are as at the closing commit (`git diff` between the two: empty). Its one note: the test that the error names no tool looks for names in backticks only.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

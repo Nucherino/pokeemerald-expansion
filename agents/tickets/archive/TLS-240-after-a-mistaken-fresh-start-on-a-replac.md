@@ -3,7 +3,7 @@ id: TLS-240
 team: tools
 owner_team: engineering
 title: After a mistaken fresh start on a replaced machine a restored saved game is never backed up again
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -42,6 +42,7 @@ read or written. It changes scripts that write saved games: the owner's yes.
 - A game back on its first ROM is listed by the report.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -57,3 +58,6 @@ read or written. It changes scripts that write saved games: the owner's yes.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Merged with the sentence its reviewer worded for the players' guide (a saved game whose status.json has no facts yet gets none).
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 595229abff0c08b382fdb364c656c6850a8b2874: QA at b7568a2f: all three points hold. A made-up mistaken fresh start, restore and next save worked with the new backup.py and were refused with the old one. Both new tests fail on the old scripts. tools_check: 222 ran, OK, 4 skipped. The tickets' own lines are unchanged since their closing commits; later edits are TLS-286's or in other WORKFLOWS.md sections. Their tests passed here and failed on the parents' files. Whole test files and document checks were run at b7568a2f only, not at those two commits.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA judged b7568a2f; asked whether its word holds for the closing commit, it said yes (its second sentence group above). Of this ticket's files only tests/tools_check.py differs between the two, in two Fleet tests of TLS-286, which have their own review. Its notes need nothing now; the second (higher-numbered session logs of a mistaken start stay beside a restored game) is older than this ticket.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

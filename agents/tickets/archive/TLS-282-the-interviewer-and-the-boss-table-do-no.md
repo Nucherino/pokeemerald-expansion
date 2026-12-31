@@ -3,7 +3,7 @@ id: TLS-282
 team: tools
 owner_team: player-experience
 title: The interviewer and the boss table do not take a team's answer for a player's review
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -39,6 +39,7 @@ is read differently.
   a plain review is read as before by both.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -52,3 +53,6 @@ is read differently.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look (13:09 UTC) asked for two copies in place of an import, because interview.py is guarded and bosses.py is not. The comment has the reviewer's own words since the merge. It lands together with TLS-263.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 9be4b7dd2fbbf1f25481e85a25db67a7d9bf2295: QA at e34db986: interviewer and boss table both leave out a team's answer; each script's test fails without its own change. On the 126 stored games the boss scores and the interviewer's text are the same as with the parent commit's scripts. All checks run passed.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA looked at e34db986, where this ticket's files are as at the closing commit (`git diff` between the two: empty).
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

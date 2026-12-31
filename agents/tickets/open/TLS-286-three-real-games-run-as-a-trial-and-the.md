@@ -3,7 +3,7 @@ id: TLS-286
 team: tools
 owner_team: engineering
 title: Three real games run as a trial, and the settings, the job list and their tests say so while it runs
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -52,3 +52,10 @@ the approval is gone again when it is over.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes is recorded (O99 and O126, Dec 31)
 - 2026-12-31, orchestrator: approved to implementing. TLS-130 and TLS-287, which share its paths, are merged and in review
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit b7568a2f94ee7bf9abfce8689427dbdf51e54dfc: Both points are put right: the five-hour hold is 0.85 again and the test pins all fourteen settings. The weekly 0.98 is stricter than the owner's no-mark word for the week ending today.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. First look: fix (the job had raised the five-hour mark to 0.95 without the owner's word: the orchestrator's slip, found before anything started). The owner's words for the weekly mark: docs/HANDOFF.md, 'The weekly mark was taken off that day, on the owner's word, for the week that ends on Dec 31', and the ledger, O96. The reviewer's notes: one machine and no second start before 17:15 UTC are held by the rule alone; a game can end over its 2.5 million by its last session; the interviewer's calls are not counted in it. The ticket stays in review until the trial is over and its entry has left the files.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, code-reviewer: A second look for the guard 'approvals' at the small landing's commit 4a5460de: approve over agents/config/resources.yaml, agents/orchestrator/authorized_jobs.json and agents/orchestrator/queue.json. What may now start and was refused before is the one players job trial-dec31 (with its round entry, until Dec 31) and five script-only parts of the story check of b7568a2f on up to five check machines; nothing is newly refused.
+- 2026-12-31, orchestrator: The reviewer's points beside that word: the words in the five new jobs are the owner's (O82 and O83 of the audit's ledger), but not those of the ten earlier jobs of that kind, as the orchestrator had written to it; the trial's branch is cut from the audit branch, whose sources are those of the job's commit, not from dev. The five parts are planned for the next landing's candidate, not for this small landing, which asks for no story check.

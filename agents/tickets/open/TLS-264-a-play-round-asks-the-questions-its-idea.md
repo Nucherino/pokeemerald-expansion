@@ -3,7 +3,7 @@ id: TLS-264
 team: tools
 owner_team: player-experience
 title: A play round asks the questions its idea round left open
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The orchestrator, the audit of Dec 31: play tests that feed the Story 
 evidence: `agents/orchestrator/workflows/proposal-round.js` (a proposal's form has no place for what only play can answer); `agents/players/interview.py` (its topics are the same for every round)
 depends_on: -
 paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/players/interview.py, tests/tools_check.py
-assignee: -
-reviewer: -
+assignee: coder
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -51,3 +51,6 @@ to ask that one.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: today. Your next session can then use it from its first ideas on. [The option the owner chose, as it was put to them on Dec 31; answered at 12:24 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:24 UTC
 - 2026-12-31, orchestrator: Found by the reviewer of DOC-043: the brief's constant turns() in proposal-round.js tells an agent that what it did not reach goes into not_reached 'and another agent takes it'. The guide now says that a second run is the orchestrator's choice ('When a step did not finish'): the words become 'and the orchestrator decides whether another agent takes it'.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. built today (the owner, 12:24 UTC)

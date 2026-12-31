@@ -3,7 +3,7 @@ id: TLS-284
 team: tools
 owner_team: engineering
 title: A map's doors, edges and paths are checked without playing it
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -42,6 +42,7 @@ It is not one of the push gate's checks.
 - `git status --short` shows nothing new after a run.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -55,3 +56,6 @@ It is not one of the push gate's checks.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix: a listed door also hid a new wrong destination at the same place (five doors pointed at no map ended with 0 faults). The builder let each listed oddity excuse one named fault only, and added the line that says into how many parts a map's ways in fall. The gap left: no test holds the step from water onto a shore.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit 0886b39140bd91f3dd112a82583a1c595d4415d2: Ready at e34db986: 519 maps in 10 s, 0 faults, 64 listed oddities; broken doors, edges and a wall across the only way were each named in my copies; 22 tests pass. One test gap: water onto shore.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA looked at e34db986, where this ticket's two files are as at the closing commit (`git diff` between the two: empty). Its note stays open: no test holds the step from water onto a shore.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

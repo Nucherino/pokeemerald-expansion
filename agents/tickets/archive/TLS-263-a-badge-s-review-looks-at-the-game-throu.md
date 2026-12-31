@@ -3,7 +3,7 @@ id: TLS-263
 team: tools
 owner_team: player-experience
 title: A Badge's review looks at the game through one team's eyes in turn, and a report can name its team
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -41,6 +41,7 @@ of the round: the owner sees the note's new sentences first.
 - The owner's yes for the note's sentences is recorded in the ticket.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -62,3 +63,6 @@ of the round: the owner sees the note's new sentences first.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. The reviewer's two should-fixes lie outside the ticket's paths (agents/players/interview.py:176, the last review; agents/players/bosses.py:52, a score in a team's answer); they are built as a ticket of their own that lands together with this one. The words for five documents were put in by the orchestrator at the merge.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit dd56e06742e6e5f0e2a5b691496a369c74a439dc: QA at e34db986: the whole play check passed (35 ok), including the three Badge questions and reports with and without a team. That part fails with the old books.py and notes.py. The three sentences match the owner's words exactly. Stored round 4 reads as before.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA looked at e34db986. Of this ticket's files only tests/play/check_play.py differs there from the closing commit: TLS-245 added two parts to it, under its own review; QA says that this ticket's point still holds with them. Its three notes need nothing now: the UI screen and the question share one index, the reports' page lists a team's answer among the reviews with its tag, and QA ran the ticket tool's reading check once although its role file says not to.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

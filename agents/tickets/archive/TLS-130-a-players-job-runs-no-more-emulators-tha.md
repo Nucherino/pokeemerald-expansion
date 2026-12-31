@@ -3,7 +3,7 @@ id: TLS-130
 team: tools
 owner_team: engineering
 title: A players job runs no more emulators than its kind counts, and starts only itself
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -39,6 +39,7 @@ it waits for the owner's yes.
   refused.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -60,3 +61,7 @@ it waits for the owner's yes.
 - 2026-12-31, orchestrator: The line above: the reviewer's own words. Its one note (J is held only where a kind has an integer count) stays: the file's own rule says so. Merged with TLS-287, whose test helper the orchestrator put right in the reviewer's words after its first look.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
+- 2026-12-31, qa-release: verdict ready for commit e75c2995b621a62f528c0122700a9e5c599f9e89: QA at b7568a2f: J above the count and another job's JOB= are refused; every new test fails without the change. Counts are four. scheduler 107, locks 68, run_job 78, sim_jobs 13, tools_check 222 (4 skipped), documents checks pass. Whole orchestrator folder not run here. The tickets' own lines are unchanged since their closing commits; later edits are TLS-286's or in other WORKFLOWS.md sections. Their tests passed here and failed on the parents' files. Whole test files and document checks were run at b7568a2f only, not at those two commits.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA judged b7568a2f; asked whether its word holds for the closing commit, it said yes. The files differ between the two only by TLS-286 (its entry in resources.yaml and the pins of it) and by other sections of docs/WORKFLOWS.md. QA corrects the reviewer's count: the commit adds three test methods to test_scheduler.py, not four. The whole folder of orchestrator tests ran at this commit's own landing, not in QA's checkout.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit
+- 2026-12-31, orchestrator: Correction of the orchestrator's line above: the whole folder of orchestrator tests has not run on this change yet. The landing's own gate run does it, at the merge commit, before anything reaches dev; the four test files that this change touches or uses ran in QA's checkout.
