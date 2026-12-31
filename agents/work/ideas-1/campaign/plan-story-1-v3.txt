@@ -1,0 +1,49 @@
+# The Fourteen, version 3: the ADDED fights only, in the form of level_curve.py --plan.
+# name, after Badge of today (0-8), trainers, Pokemon each, their level, share that must be fought
+# The tool cannot raise today's trainers, and this road raises them from Lavaridge to the League with their
+# Gyms. Run on this file the tool prints a floor: today's fights at today's levels plus these rows.
+# The paper's ladder is NOT the tool's: it comes from ladder_v3.py beside this file, which calls the tool's own
+# functions, raises each stretch by the same number as its Leader, moves the twelve spot grunts to their
+# Gyms and leaves the eight rematches out. Rows named "today's" are trainers the game has; in the tool's
+# print they are counted here and once more at today's levels in the last stretch.
+# Gym 5 Ground, Mirage Tower; ace 41; start of the stretch
+Desert Underpass, 4, 5, 3, 37, 0.5
+Mirage Tower floors, 4, 4, 3, 37, 0.5
+Gym 5 trainers, 4, 4, 3, 39, 1.0
+Gym 5 Leader, 4, 1, 6, 41, 1.0
+Ember Dig, 4, 5, 3, 38, 0.5
+Tabitha in Ember Dig, 4, 1, 5, 42, 1.0
+today's grunts at Desert Ruins, 4, 2, 3, 39, 0.5
+# Gym 7 Poison, the wreck; ace 50; start of the stretch
+Wreck's decks, 5, 4, 3, 46, 0.5
+Gym 7 trainers, 5, 4, 3, 48, 1.0
+Gym 7 Leader, 5, 1, 6, 50, 1.0
+today's grunts at Island Cave, 5, 2, 3, 48, 0.5
+# Gym 9 Grass, Canopy Camp; ace 63; start of the stretch
+Canopy Camp, 6, 10, 3, 59, 0.5
+Gym 9 pairs, 6, 4, 3, 61, 1.0
+Gym 9 Leader, 6, 1, 6, 63, 1.0
+today's grunts at Ancient Tomb, 6, 2, 3, 61, 0.5
+# Gym 10 Fairy, Mt. Pyre; ace 68; middle of the stretch
+Gym 10 mourners, 6, 5, 1, 66, 1.0
+Gym 10 Leader, 6, 1, 6, 68, 1.0
+Aqua Hideout's closed room, 6, 5, 3, 65, 0.5
+The Slipway, 6, 8, 4, 65, 0.5
+Archie at the Slipway, 6, 1, 5, 69, 1.0
+today's grunts at Terra Cave, 6, 2, 3, 66, 0.5
+# After Gym 11: the wreck's lower floor; levels hang on TATE_AND_LIZA_1; start of the stretch
+Wreck's lower floor, 7, 8, 4, 77, 0.5
+Matt on the lower floor, 7, 1, 5, 79, 1.0
+# Gym 12 Bug, Holdfast Isle; ace 86; middle of the stretch
+today's grunts at Marine Cave, 7, 2, 3, 82, 0.5
+Holdfast Isle, 7, 10, 4, 82, 0.5
+Gym 12 trainers, 7, 4, 3, 84, 1.0
+Gym 12 Leader, 7, 1, 6, 86, 1.0
+Tabitha on Holdfast Isle, 7, 1, 5, 87, 1.0
+# After Gym 13: the Cave of Origin; levels hang on JUAN_1; start of the stretch
+Cave of Origin's closed rooms, 8, 6, 4, 91, 0.5
+today's grunts in the Cave of Origin, 8, 2, 3, 91, 0.5
+# Gym 14 Steel, Steven's cave; ace 93; start of the stretch
+Meteor Falls' far side, 8, 5, 3, 89, 0.5
+Gym 14 Leader, 8, 1, 6, 93, 1.0
+S.S. Tidal at the pier, 8, 6, 3, 92, 0.5

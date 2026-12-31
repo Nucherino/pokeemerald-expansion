@@ -1,0 +1,166 @@
+"""Scratch, read-only: the road of story 1, version 3, through the level tool's own functions.
+
+agents/orchestrator/level_curve.py --plan can add fights but cannot raise today's trainers. This script calls the
+tool's classes (Game, Member, trainers_of, growth_table) and does what --plan does, with these additions: every trainer
+of a stretch is raised by the same number of levels as that stretch's Gym Leader; added rows can stand at the start or in
+the middle of a stretch; the twelve grunts at the legendary spots stand at their Gyms; the eight rematches are out.
+Each ace is set 2 above the six of a player who fights three quarters, so "2 under" is built in, not a finding.
+It reads only and starts nothing.  python3 ladder_v3.py [write]
+"""
+import sys
+from pathlib import Path
+REPO = Path("/home/user/pokeemerald-expansion")
+sys.path.insert(0, str(REPO / "agents/orchestrator"))
+import level_curve as lc
+
+game = lc.Game(REPO)
+TODAY = lc.trainers_of(game)
+BOSSES = [s["boss"] for s in lc.STRETCHES]
+YIELD = game.average_yield(45)
+OLD = "today's"   # a row of trainers the game has already: counted for experience, not as new
+
+# (name, stretch, position 0 or 0.5, rows before and with the Leader, rows after, ref)
+# a row: (label, trainers, Pokemon each, levels under the ace, required share); ref: no Leader, levels hang on that boss
+ADDED = [
+ ("Gym 5 Ground, Mirage Tower", 4, 0,
+  [("Desert Underpass", 5, 3, 4, 0.5), ("Mirage Tower floors", 4, 3, 4, 0.5), ("Gym 5 trainers", 4, 3, 2, 1.0), ("Gym 5 Leader", 1, 6, 0, 1.0)],
+  [("Ember Dig", 5, 3, 3, 0.5), ("Tabitha in Ember Dig", 1, 5, -1, 1.0), (OLD + " grunts at Desert Ruins", 2, 3, 2, 0.5)], None),
+ ("Gym 7 Poison, the wreck", 5, 0,
+  [("Wreck's decks", 4, 3, 4, 0.5), ("Gym 7 trainers", 4, 3, 2, 1.0), ("Gym 7 Leader", 1, 6, 0, 1.0)],
+  [(OLD + " grunts at Island Cave", 2, 3, 2, 0.5)], None),
+ ("Gym 9 Grass, Canopy Camp", 6, 0,
+  [("Canopy Camp", 10, 3, 4, 0.5), ("Gym 9 pairs", 4, 3, 2, 1.0), ("Gym 9 Leader", 1, 6, 0, 1.0)],
+  [(OLD + " grunts at Ancient Tomb", 2, 3, 2, 0.5)], None),
+ ("Gym 10 Fairy, Mt. Pyre", 6, 0.5,
+  [("Gym 10 mourners", 5, 1, 2, 1.0), ("Gym 10 Leader", 1, 6, 0, 1.0)],
+  [("Aqua Hideout's closed room", 5, 3, 3, 0.5), ("The Slipway", 8, 4, 3, 0.5), ("Archie at the Slipway", 1, 5, -1, 1.0),
+   (OLD + " grunts at Terra Cave", 2, 3, 2, 0.5)], None),
+ ("After Gym 11: the wreck's lower floor", 7, 0, [],
+  [("Wreck's lower floor", 8, 4, -1, 0.5), ("Matt on the lower floor", 1, 5, -3, 1.0)], "TATE_AND_LIZA_1"),
+ ("Gym 12 Bug, Holdfast Isle", 7, 0.5,
+  [(OLD + " grunts at Marine Cave", 2, 3, 4, 0.5), ("Holdfast Isle", 10, 4, 4, 0.5), ("Gym 12 trainers", 4, 3, 2, 1.0), ("Gym 12 Leader", 1, 6, 0, 1.0)],
+  [("Tabitha on Holdfast Isle", 1, 5, -1, 1.0)], None),
+ ("After Gym 13: the Cave of Origin", 8, 0, [],
+  [("Cave of Origin's closed rooms", 6, 4, -1, 0.5), (OLD + " grunts in the Cave of Origin", 2, 3, -1, 0.5)], "JUAN_1"),
+ ("Gym 14 Steel, Steven's cave", 8, 0,
+  [("Meteor Falls' far side", 5, 3, 4, 0.5), ("Gym 14 Leader", 1, 6, 0, 1.0)],
+  [("S.S. Tidal at the pier", 6, 3, 1, 0.5)], None),
+]
+TARGET, SOLVE_SHARE, PASSES, LEAGUE_CAP = -2, 0.75, 4, 98
+LAST = {"MAXIE_TERRA_CAVE": 2, "ARCHIE_MARINE_CAVE": 3}   # on the ship: above Steven's ace by this much
+
+
+def run(aces, share, growth="medium-fast"):
+    table = lc.growth_table(REPO, growth)
+    m = lc.Member(game, table)
+    sent, out = 1 / 6, []
+
+    def fight(team, need):
+        w = need + (1 - need) * share
+        for y, level in team:
+            m.fight(y, max(1, min(level, 100)), sent, w)
+
+    def added(block):
+        name, _, _, rows, after, ref = block
+        ace = aces.get(ref) if ref else aces.get(name)
+        if ace is None:
+            return True
+        for label, count, each, under, need in rows[:-1]:
+            for _ in range(count):
+                fight([(YIELD, ace - under)] * each, need)
+        if rows:
+            out.append((name, ace, m.level))
+            fight([(YIELD, ace)] * rows[-1][2], 1.0)
+        for label, count, each, under, need in after:
+            for _ in range(count):
+                fight([(YIELD, ace - under)] * each, need)
+        return False
+
+    for i, boss in enumerate(BOSSES):
+        top = max(lv for _, lv in game.team(boss))
+        ace = aces.get(boss, top)
+        d = (ace - top) if i >= 4 else 0
+        rows = []
+        for n, team, need in TODAY[i]:
+            if n.endswith("_5") or n.startswith("GRUNT_SPOT_"):
+                continue
+            up = d
+            if n == "MAXIE_MOSSDEEP" and "TATE_AND_LIZA_1" in aces:
+                up = aces["TATE_AND_LIZA_1"] + 2 - max(lv for _, lv in team)
+            if n in LAST:
+                up = aces.get("Gym 14 Steel, Steven's cave", ace) + LAST[n] - max(lv for _, lv in team)
+                need = 1.0
+            rows.append((n, [(y, lv + up) for y, lv in team], need))
+        rows.sort(key=lambda t: sum(lv for _, lv in t[1]) / len(t[1]))
+        blocks = [b for b in ADDED if b[1] == i]
+        split = any(b[2] == 0.5 for b in blocks)
+        for pos in (0, 0.5):
+            for b in blocks:
+                if b[2] == pos and added(b):
+                    return out
+            half = len(rows) // 2
+            part = (rows[:half] if pos == 0 else rows[half:]) if split else (rows if pos == 0 else [])
+            for n, team, need in part:
+                fight(team, need)
+        if i >= 4 and boss not in aces:
+            return out + [(boss, None, m.level)]
+        out.append((boss, top + d, m.level))
+        fight([(y, lv + d) for y, lv in game.team(boss)], 1.0)
+    return out
+
+
+def solve():
+    order = []
+    for i in range(4, 9):
+        for pos in (0, 0.5):
+            order += [b[0] for b in ADDED if b[1] == i and b[2] == pos and not b[5]]
+        order.append(BOSSES[i])
+    aces = {}
+    for p in range(PASSES):
+        floor = 33
+        for key in order:
+            cap = LEAGUE_CAP if key == "SIDNEY" else 100
+            for ace in range(min(floor + 1, cap), cap + 1):
+                trial = dict(aces); trial[key] = ace
+                if p == 0:
+                    trial = {k: v for k, v in trial.items() if order.index(k) <= order.index(key)}
+                arrive = [lv for n, a, lv in run(trial, SOLVE_SHARE) if n == key][-1]
+                if arrive - ace <= TARGET:
+                    break
+            aces[key] = ace
+            floor = ace
+    return aces, order
+
+
+if __name__ == "__main__":
+    aces, order = solve()
+    readings = [("all", 1.0, "medium-fast"), ("3/4", 0.75, "medium-fast"), ("half", 0.5, "medium-fast"),
+                ("forced", 0.0, "medium-fast"), ("slow all", 1.0, "slow"), ("slow 3/4", 0.75, "slow")]
+    got = {label: dict((n, lv) for n, a, lv in run(aces, share, growth)) for label, share, growth in readings}
+    print(f"{'fight (the six on arrival)':38}{'ace':>5}" + "".join(f"{label:>10}" for label, _, _ in readings))
+    for n in BOSSES[:4] + order:
+        ace = aces.get(n) or max(lv for _, lv in game.team(n))
+        print(f"{n[:37]:38}{ace:>5}" + "".join(f"{got[label][n]:>10}" for label, _, _ in readings))
+    rows = [r for b in ADDED for r in b[3] + b[4]]
+    print("new fights:", sum(r[1] for r in rows if not r[0].startswith(OLD)), "; today's grunts moved:", sum(r[1] for r in rows if r[0].startswith(OLD)))
+    raised = 0
+    for i in range(4, 9):
+        n = len([1 for t in TODAY[i] if not t[0].endswith('_5') and not t[0].startswith('GRUNT_SPOT_')])
+        raised += n
+        print(BOSSES[i], "stretch raised by", aces[BOSSES[i]] - max(lv for _, lv in game.team(BOSSES[i])), "; its trainers:", n)
+    print("today's trainers raised:", raised, "(the rival's and Wally's fights among them), and 12 grunts moved")
+    if "write" in sys.argv:
+        lines = ["# The Fourteen, version 3: the ADDED fights only, in the form of level_curve.py --plan.",
+                 "# name, after Badge of today (0-8), trainers, Pokemon each, their level, share that must be fought",
+                 "# The tool cannot raise today's trainers, and this road raises them from Lavaridge to the League with their",
+                 "# Gyms. Run on this file the tool prints a floor: today's fights at today's levels plus these rows.",
+                 "# The paper's ladder is NOT the tool's: it comes from ladder_v3.py beside this file, which calls the tool's own",
+                 "# functions, raises each stretch by the same number as its Leader, moves the twelve spot grunts to their",
+                 "# Gyms and leaves the eight rematches out. Rows named \"today's\" are trainers the game has; in the tool's",
+                 "# print they are counted here and once more at today's levels in the last stretch."]
+        for name, i, pos, rows, after, ref in ADDED:
+            ace = aces[ref] if ref else aces[name]
+            lines.append(f"# {name}; {'levels hang on ' + ref if ref else 'ace ' + str(ace)}; {'start' if pos == 0 else 'middle'} of the stretch")
+            for label, count, each, under, need in rows + after:
+                lines.append(f"{label}, {i}, {count}, {each}, {min(ace - under, 100)}, {need}")
+        Path("plan-story-1-v3.txt").write_text("\n".join(lines) + "\n")
