@@ -1,0 +1,1091 @@
+# Review of [`proposals-art.md`](proposals-art.md): the evidence
+
+Seat `engineering.code-reviewer`, round ideas-1, step `review`, Dec 31, 2026. The reviewer's own words, written out by the orchestrator from its report. No verdict here is an approval: `accept` says a proposal is fit to be put to the owner.
+
+## Summary
+
+All eight proposals need revising; none has a wrong approach. The repository facts I spot-checked mostly hold. The faults are in what the changes would touch and how they would be tested.
+
+Most important:
+- Quest log: does not say where the non-story entries go, undoes two earlier choices, and its unit test proves nothing.
+- Strong moves and critical hit: both add a hold, although docs/DESIGN.md says nothing waits for these effects. The strong moves I read already shake the target.
+- Critical hit, option B: there is no "plain hit mark" to replace.
+- TM count: the box also holds off-type Pokémon.
+- Pace: the promised outcome is far beyond five shortened clips, and Shock Wave shares its script with Pika Papow.
+- Backgrounds: a type-coloured field may swallow the type-coloured rim and aura, and changes the Totem's recorded tall grass.
+- Mentors and tag-battle screen: the named tests would pass without showing the result.
+
+Own research found one close case: trey-gonsoulin's expansion fork added box-from-party in October 2026 with no healing and listed places where it stays shut (link play, Frontier, Trainer Hill, underwater, Elite Four). I found no published rule for heavier strong moves and no critical-hit sign in another hack.
+
+I approve nothing, wrote no file and started nothing.
+
+## Verdicts
+
+| Proposal | Verdict | Why |
+|---|---|---|
+| The quest log shows the campaign in chapters | revise | The problem is real (read in quest_log.c). Must fix: say where the mentor, field moves, trials, Legends, rewards and side quests go; name the two earlier choices it changes; replace the empty unit test; add the missing paths. |
+| Each type's mentor is one person you can pick out, and so are the three admins | revise | The sprite facts hold. Must fix: the unit test would pass with an identical silhouette in a new palette, and the paths cannot hold new sprites, palettes or the admins' map objects. |
+| A strong move looks stronger than a weak one, by one rule | revise | Must fix: the hold bends a recorded rule; the exclusion list is ambiguous and miscounted; the recoil largely repeats shakes the move scripts already have; power-1 moves and BATTLE SPEED FAST are not handled. |
+| The TM screens count the box, and the box can be opened away from a Center | revise | Must fix: count only Pokemon of the run's type, and complete the list of places and moments where the box stays shut. The type rule itself already holds in the storage code. |
+| A critical hit can be seen and heard when it lands | revise | Must fix: option B replaces a hit mark that the battle engine does not have, and a hold or a foe-side sign changes recorded rules for feel.c without saying so. |
+| Battles keep their pace in a longer game: the fast setting is checked and shown early, and the longest clips are cut | revise | Must fix: the expected outcome cannot follow from the change; Shock Wave's script is shared with Pika Papow; some 'fixed waits' are the running time of the effect. |
+| The type's legendary, the guardians and the Totem fight on a ground in the type's colour | revise | Must fix: the clash with the type-coloured rim and aura is not considered, the Totem's recorded tall grass is changed silently, and the six legendary spots are left undefined. |
+| The last screens in Emerald's manner get the hack's cards, the tag-battle party first | revise | Small and well founded. Must fix: the smoke test does not reach a tag battle, so it cannot test the change. |
+
+## Findings
+
+- **must-fix**, The quest log shows the campaign in chapters: list every entry's place in each of the three looks, and keep Legends and waiting rewards visible on the first page.: Quest log: option B groups story chapters but never says where the mentor, field moves, trials, Legends, Pokedex rewards, Den, side quests and type quests go. Evidence: app/include/constants/monotype_quests.h has 23 entries, of which one is the story. quest_log.c QuestAtPlace puts LEGENDS right under Next Step because 52 playtest games missed it. Option B puts the open chapter's steps under the first row.
+- **must-fix**, The quest log shows the campaign in chapters: say that the header pick of Dec 26 and the reward-first order would change, and ask the owner.: Quest log: B changes the header to count chapter steps and moves rewards off the top without naming the earlier owner pick on the header. Evidence: UI-023's log (Dec 26): the owner's pick U7 option B is 'the header shows story progress, Badges won'. The order READY, OPEN, DONE is in quest_log.c ListEntries.
+- **must-fix**, The quest log shows the campaign in chapters: test that every step belongs to one chapter and that Next Step matches a named list of save states; add the missing paths.: Quest log: 'a unit test fails when a story step has no log entry or no place' tests nothing, and the paths are incomplete. Evidence: The story steps are the log's own table sStorySteps in app/src/monotype/data/quests.h, so no second list exists to compare with. agents/mcp/play/story.py and tests/play/story_check.py read that table from the built ROM. The paths name only quest_log.c and the constants; the table, mentor.c (BufferMonotypeQuestEntry) and story.py are missing.
+- **should-fix**, The quest log shows the campaign in chapters: say which button does which.: Quest log: options A and B use the A button to open a chapter, but A already turns the text's page. Evidence: quest_log.c Task_QuestLog: A_BUTTON with sLog->pages > 1 shows 'READ ON'.
+- **must-fix**, Each type's mentor is one person you can pick out: test the silhouette (the picture file) against the other people of the mentor's maps, and keep the inspector's sheet.: Mentors: the unit test (no other person on a mentor's map uses the mentor's sprite and palette) passes as soon as a new palette exists, even if the silhouette is identical. Evidence: Option B gives each mentor a palette of its own, so the pair sprite plus palette is unique by construction.
+- **must-fix**, Each type's mentor is one person you can pick out: list those files.: Mentors: the paths (mentor.c and pics/people) cannot carry the change. Evidence: A new palette and sprite need palette files, graphics info and constants; the admins stand as map objects in six map.json files that the audit lists.
+- **note**, Each type's mentor is one person you can pick out: engineering counts the 16 sprite palettes, not 4.: Mentors: the '4 palettes for people on a map' limit looks outdated in this base. Evidence: event_object_movement.c LoadObjectEventPalette loads sprite palettes by tag (LoadSpritePaletteIfTagExists); Lass carries OBJ_EVENT_PAL_TAG_NPC_4 as a tag. Read only; the busiest maps were not measured.
+- **must-fix**, A strong move looks stronger (and A critical hit can be seen): name the rule that changes, ask the owner, and give one order of precedence for jolt, weight and critical sign.: Weight rule and critical sign both add a hold of 2 to 3 frames and act on the foe's side, against the recorded rules for these effects. Evidence: docs/DESIGN.md, 'Hits you can feel': 'nothing waits for it' and 'A partner trainer's hits and the foe's have none'. feel.c head: 'None of them holds the battle up'. Neither proposal says it changes this. Neither settles one hit that is super effective, critical and of 120 power at once.
+- **must-fix**, A strong move looks stronger: define 'shakes' (platform or screen only) and say what the recoil adds on top of a target shake; show it on Iron Tail and Hydro Pump.: Weight rule: the recoil of the 60 to 119 bands largely repeats what the scripts already do, and 'left out: moves whose own script already shakes' would then exclude the examples if target shakes count. Evidence: Read in battle_anim_scripts.s: Stone Edge, Iron Tail, Body Slam, Outrage, High Jump Kick, Hydro Pump, Wave Crash and Tackle each already shake the target (ShakeMon, ShakeMon2 or ShakeMonInPlace on ANIM_TARGET); Iron Tail and Tackle use 3, 0, 6, 1.
+- **must-fix**, A strong move looks stronger: build the list of moves left out from the tickets.: Weight rule: the hack has redrawn 24 moves, not 22. Evidence: Completed tickets ANI-002 to ANI-029 cover Earthquake, Thunderbolt, Discharge, Flamethrower, Shadow Ball, Iron Head, Bulldoze, Rock Slide, Bite, Take Down, Dragon Pulse, Water Pulse, Night Slash, Air Slash, Rock Tomb, Moonblast, Psychic, Psybeam, Power Gem, Acrobatics, Zen Headbutt, Foul Play, Bug Buzz and Spark. The two audit samples miss Bite (524 uses in round 4, power 60) and Acrobatics.
+- **should-fix**, A strong move looks stronger: say how these three cases work, and film at FAST too.: Weight rule: moves with variable or fixed damage get nothing, multi-hit moves are judged per hit, and FAST halves the hold. Evidence: moves_info.h gives Heavy Slam, Low Kick, Grass Knot, Gyro Ball, Seismic Toss and Night Shade power 1; Heavy Slam is one of the audit's own weak strong moves. Icicle Spear is 25. main.c runs callback2 twice a frame at BATTLE SPEED FAST, so a 2-frame hold shows for 1.
+- **must-fix**, The TM screens count the box: count only Pokemon the run allows in the party, and test with off-type Pokemon in the box.: TM count: the box also holds off-type Pokemon, which can never join the party. Evidence: monotype.c IsBoxMonAllowedInParty; battle_script_commands.c around line 6063 sends off-type catches past the party, and the exchange aides take three of them. tm_facts.c checks only egg, learnability and known move.
+- **must-fix**, The TM screens count the box: list the maps by name, include the Frontier and Trainer Hill, and state that a swap between route fights (fresh bench for hurt Pokemon) is a balance question.: Box Link: the shut list misses story fights in a row and special places. Evidence: It names Gyms, the League, hideouts and trial sites. The Space Center, Weather Institute, Mt. Chimney, Seafloor Cavern, Mt. Pyre and Victory Road are not clearly covered. trey-gonsoulin's fork (issue 185, October 2026) also shuts it in link play, the Frontier, Trainer Hill and underwater, the Frontier partly because items and Pokemon could be cloned or deleted.
+- **note**, The TM screens count the box: say so, and keep the unit test.: Box Link: two of the unknowns are answerable by reading. Evidence: pokemon_storage_system.c lines 2863 and 6976 refuse off-type Pokemon in the party, whatever opened the box. OW_PC_HEAL is GEN_LATEST, so a round trip through the box does not heal.
+- **should-fix**, The TM screens count the box: name the button and count once when the list opens.: TM count: no button is named for the list on the Mart card, and the cost of scanning 14 boxes on each cursor move is not considered. Evidence: A on the Mart list buys. TOTAL_BOXES_COUNT is 14; tm_facts.c calls CanLearnTeachableMove per Pokemon. Not measured.
+- **must-fix**, A critical hit can be seen: add the burst at the blink, over whatever the move drew, and price the new burst picture.: Critical sign: option B puts a burst 'in place of the plain hit mark', but the engine draws no common hit mark. Evidence: A hit mark is made inside each move's animation script, and many moves have none. The engine's own feedback is the blink, the sound and the HP bar (animation-2 audit). The proposal's only path is feel.c.
+- **should-fix**, A critical hit can be seen: name the sound channel and test at FAST.: Critical sign: it sounds at the same moment as the effectiveness sound and, at FAST, is half as long; neither is discussed. Evidence: CancelerEffectivenessSound and CancelerHitAnimation in battle_move_resolution.c; feel.c plays the Mega thud on SE2 to avoid exactly this clash; main.c doubles callback2 at FAST.
+- **must-fix**, Battles keep their pace: reduce the outcome to the named clips, with a target length for each.: Pace: 'at either speed no weak move takes longer than a strong one of its type' cannot follow from cutting five moves. Evidence: In the audit's table Smog (30, 5.8 s) outlasts Gunk Shot (120, 4.7 s), Icicle Spear (25) takes 8.1 s against Blizzard's 7.1, and Freeze-Dry (70) 5.5 s against Ice Beam's 4.3. None of these is in the five, and the accepted-when lines do not test the outcome.
+- **must-fix**, Battles keep their pace: shorten the task's duration with the delay, and check Pika Papow or give Shock Wave its own copy.: Pace: Shock Wave's strike is shared with Pika Papow, and the named 'fixed waits' are partly the effect itself. Evidence: battle_anim_scripts.s: gBattleAnimMove_ShockWave and PikaPapowShockWave both call ShockWaveStrike (ANI-008 tuned Pika Papow to end on its hit). Shadow Sneak's 'delay 48' matches AnimTask_DestinyBondWhiteShadow's argument 48, so the delay alone cannot be cut; Icy Wind's 'delay 55' waits while the snowballs travel (argument 72).
+- **should-fix**, Battles keep their pace: say who listens, and add the paths.: Pace: step 1 and step 2 lack means and paths. Evidence: anim_sheet.py films at normal speed and records no sound, so cries and fanfares in step need a person or a tool change. Step 2 B needs the generator in app/dev_scripts and monotype_mentor.inc, which the paths omit.
+- **must-fix**, The type's legendary on a ground in the type's colour: make the pictures with rim and aura on, and choose shades that keep contrast.: Backgrounds: a field in the type's colour may hide the player's rim and aura, which are in the same colour, at exactly these fights. Evidence: docs/DESIGN.md: own Pokemon wear a solid rim in the team type's colour; from Badge 3 it flashes and breathes, from Badge 6 an effect in the type moves behind. The super effective tint is the move type's colour too.
+- **must-fix**, The type's legendary on a ground in the type's colour: name the fights that change, one by one, and the two recorded looks that go.: Backgrounds: option B changes the Totem's recorded tall-grass battle without saying so, and does not say what happens to the six legendary spots or to Groudon, Kyogre and Rayquaza. Evidence: docs/DESIGN.md, Totem Den: 'the battle is drawn in tall grass'. legendary_spots.h holds 6 legendaries a type, Groudon and Kyogre among them; Sky Pillar uses BattleSetup_StartLegendaryBattle and Rayquaza is the Dragon pick.
+- **must-fix**, The last screens in Emerald's manner: add a picture step that opens the party in the Space Center tag battle and fails on the old layout.: Tag-battle screen: 'the smoke test passes' cannot fail for this change. Evidence: tests/play/smoke.py has no mention of Space Center, Steven or a multi battle. party_grid.c line 21 keeps the multi layouts in the base's form.
+- **should-fix**, The last screens in Emerald's manner: word the outcome as the tag screen only, and add the paths.: Tag-battle screen: the outcome promises more than option A does, and the paths miss the layout's own code. Evidence: 'No screen on the story path looks like another game' but A leaves the box, PokeNav sub-screens, naming screen and Safari health box, which docs/DESIGN.md lists as still Emerald's. The multi layout's positions are in the base's party_menu.c and its data; B also needs pokemon_storage_system.c.
+
+## Own research
+
+- Open the Box from the party menu anywhere (R), unlocked by Lanette, with no healing and no exploits (issue 185), <https://github.com/trey-gonsoulin/pokeemerald-expansion/issues/185> (direct): Where a box from anywhere stays shut, how it is unlocked, and the faults it guarded against. 
+- Search results on box-from-anywhere in hacks (Black Pearl Emerald Pocket PC, Sacred Gold Plus R in the party menu), <https://www.pokecommunity.com/threads/pok%C3%A9mon-black-pearl-emerald-v1-0-1.530987/> (search): Two further cases of the feature beyond the researcher's list. No complaint about the feature found in my searches.
+- Side questing, good game design and the future of Reborn, <https://www.rebornevo.com/forums/topic/27848-side-questing-good-game-design-and-the-future-of-reborn/> (search): Another community on a long game with many side quests. With about 50 side quests in one episode, finding where to go was hard without forums and videos.
+- What Features Influence Impact Feel? A Study of Impact Feedback in Action Games, <https://arxiv.org/abs/2208.06155> (direct): A second source on hit stop: it, sound coherence and camera control may strongly influence impact feel. 
+- pokeemerald-expansion 1.16.3 release notes, <https://github.com/rh-hideout/pokeemerald-expansion/releases/tag/expansion%2F1.16.3> (direct): Whether the base has since added a critical-hit sign, battle speed or box-from-party: these notes show none. 
+- Search results on game feel and critical hits (Godot checklist, developer primers), <https://forum.godotengine.org/t/game-feel-checklist-for-godot-4-hit-stop-trauma-shake-coyote-time-and-more/145340.md> (search): Whether there is guidance on a critical sign that shows very often: none found. 
+- Search results on NPC palettes and sprite replacement threads, <https://ds-pokemon-hacking.github.io/docs/generation-iv/guides/overworld_sprites> (search): Whether another community reports players failing to tell recoloured story characters apart: nothing found. 
+
+## Not checked
+
+- N
+- o
+- t
+- h
+- i
+- n
+- g
+- 
+- w
+- a
+- s
+- 
+- b
+- u
+- i
+- l
+- t
+- 
+- o
+- r
+- 
+- r
+- u
+- n
+- :
+- 
+- n
+- o
+- 
+- p
+- i
+- c
+- t
+- u
+- r
+- e
+- ,
+- 
+- c
+- l
+- i
+- p
+- ,
+- 
+- s
+- h
+- e
+- e
+- t
+- 
+- o
+- r
+- 
+- r
+- u
+- n
+- n
+- i
+- n
+- g
+- 
+- g
+- a
+- m
+- e
+- 
+- w
+- a
+- s
+- 
+- s
+- e
+- e
+- n
+- ,
+- 
+- a
+- n
+- d
+- 
+- c
+- o
+- s
+- t
+- s
+- 
+- a
+- r
+- e
+- 
+- u
+- n
+- m
+- e
+- a
+- s
+- u
+- r
+- e
+- d
+- .
+- 
+- 
+- I
+- 
+- r
+- e
+- a
+- d
+- 
+- t
+- h
+- e
+- 
+- r
+- e
+- p
+- o
+- s
+- i
+- t
+- o
+- r
+- y
+- 
+- i
+- n
+- 
+- t
+- h
+- e
+- 
+- o
+- r
+- c
+- h
+- e
+- s
+- t
+- r
+- a
+- t
+- o
+- r
+- '
+- s
+- 
+- c
+- h
+- e
+- c
+- k
+- o
+- u
+- t
+- 
+- w
+- i
+- t
+- h
+- o
+- u
+- t
+- 
+- c
+- h
+- a
+- n
+- g
+- i
+- n
+- g
+- 
+- i
+- t
+- ,
+- 
+- a
+- n
+- d
+- 
+- m
+- a
+- d
+- e
+- 
+- n
+- o
+- 
+- s
+- c
+- r
+- a
+- t
+- c
+- h
+- 
+- w
+- o
+- r
+- k
+- t
+- r
+- e
+- e
+- .
+- 
+- T
+- h
+- e
+- 
+- u
+- n
+- t
+- r
+- a
+- c
+- k
+- e
+- d
+- 
+- f
+- i
+- l
+- e
+- s
+- 
+- a
+- g
+- e
+- n
+- t
+- s
+- /
+- w
+- o
+- r
+- k
+- /
+- i
+- d
+- e
+- a
+- s
+- -
+- 1
+- /
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- /
+- 
+- a
+- n
+- d
+- 
+- p
+- r
+- o
+- p
+- o
+- s
+- a
+- l
+- s
+- -
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- -
+- a
+- .
+- m
+- d
+- 
+- a
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- m
+- i
+- n
+- e
+- .
+- 
+- 
+- N
+- o
+- t
+- 
+- o
+- p
+- e
+- n
+- e
+- d
+- :
+- 
+- t
+- h
+- e
+- 
+- r
+- e
+- s
+- e
+- a
+- r
+- c
+- h
+- 
+- p
+- a
+- p
+- e
+- r
+- s
+- 
+- u
+- i
+- -
+- q
+- u
+- e
+- s
+- t
+- s
+- -
+- m
+- a
+- p
+- -
+- r
+- o
+- s
+- t
+- e
+- r
+- .
+- m
+- d
+- ,
+- 
+- u
+- i
+- -
+- 2
+- -
+- l
+- o
+- o
+- k
+- -
+- a
+- n
+- d
+- -
+- c
+- o
+- m
+- f
+- o
+- r
+- t
+- .
+- m
+- d
+- ,
+- 
+- s
+- p
+- r
+- i
+- t
+- e
+- s
+- -
+- f
+- a
+- c
+- e
+- s
+- -
+- a
+- n
+- d
+- -
+- s
+- e
+- t
+- s
+- .
+- m
+- d
+- 
+- a
+- n
+- d
+- 
+- o
+- w
+- n
+- e
+- r
+- -
+- r
+- e
+- t
+- e
+- n
+- t
+- i
+- o
+- n
+- -
+- a
+- n
+- d
+- -
+- t
+- w
+- o
+- -
+- h
+- o
+- e
+- n
+- n
+- -
+- h
+- a
+- c
+- k
+- s
+- .
+- m
+- d
+- 
+- (
+- r
+- e
+- a
+- d
+- 
+- o
+- n
+- l
+- y
+- 
+- t
+- h
+- r
+- o
+- u
+- g
+- h
+- 
+- c
+- h
+- e
+- c
+- k
+- s
+- .
+- m
+- d
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- p
+- r
+- o
+- p
+- o
+- s
+- a
+- l
+- s
+- )
+- ;
+- 
+- t
+- h
+- e
+- 
+- s
+- e
+- v
+- e
+- n
+- 
+- a
+- n
+- i
+- m
+- a
+- t
+- i
+- o
+- n
+- -
+- 3
+- 
+- t
+- a
+- b
+- l
+- e
+- s
+- ;
+- 
+- o
+- p
+- e
+- n
+- .
+- m
+- d
+- ;
+- 
+- t
+- h
+- e
+- 
+- t
+- e
+- a
+- m
+- 
+- b
+- r
+- i
+- e
+- f
+- s
+- ;
+- 
+- t
+- h
+- e
+- 
+- o
+- w
+- n
+- e
+- r
+- '
+- s
+- 
+- r
+- e
+- s
+- e
+- a
+- r
+- c
+- h
+- 
+- p
+- a
+- p
+- e
+- r
+- .
+- 
+- 
+- N
+- o
+- t
+- 
+- r
+- e
+- c
+- o
+- u
+- n
+- t
+- e
+- d
+- :
+- 
+- t
+- h
+- e
+- 
+- m
+- e
+- n
+- t
+- o
+- r
+- 
+- s
+- p
+- r
+- i
+- t
+- e
+- 
+- o
+- b
+- j
+- e
+- c
+- t
+- 
+- c
+- o
+- u
+- n
+- t
+- s
+- ,
+- 
+- t
+- h
+- e
+- 
+- r
+- o
+- u
+- n
+- d
+- -
+- 4
+- 
+- k
+- e
+- y
+- w
+- o
+- r
+- d
+- 
+- c
+- o
+- u
+- n
+- t
+- s
+- ,
+- 
+- t
+- h
+- e
+- 
+- a
+- u
+- d
+- i
+- t
+- '
+- s
+- 
+- 1
+- 3
+- 
+- o
+- f
+- 
+- 9
+- 0
+- 
+- s
+- h
+- a
+- k
+- e
+- 
+- c
+- o
+- u
+- n
+- t
+- ,
+- 
+- t
+- h
+- e
+- 
+- F
+- i
+- r
+- e
+- 
+- a
+- i
+- d
+- e
+- '
+- s
+- 
+- p
+- o
+- s
+- i
+- t
+- i
+- o
+- n
+- s
+- ,
+- 
+- m
+- o
+- n
+- t
+- m
+- o
+- g
+- u
+- r
+- i
+- '
+- s
+- 
+- b
+- r
+- a
+- n
+- c
+- h
+- ,
+- 
+- E
+- l
+- i
+- t
+- e
+- 
+- R
+- e
+- d
+- u
+- x
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- o
+- t
+- h
+- e
+- r
+- 
+- b
+- o
+- x
+- -
+- f
+- r
+- o
+- m
+- -
+- a
+- n
+- y
+- w
+- h
+- e
+- r
+- e
+- 
+- h
+- a
+- c
+- k
+- s
+- ,
+- 
+- t
+- h
+- e
+- 
+- S
+- e
+- r
+- e
+- b
+- i
+- i
+- 
+- p
+- o
+- l
+- l
+- ,
+- 
+- M
+- o
+- d
+- e
+- r
+- n
+- 
+- E
+- m
+- e
+- r
+- a
+- l
+- d
+- '
+- s
+- 
+- p
+- u
+- l
+- l
+- 
+- r
+- e
+- q
+- u
+- e
+- s
+- t
+- .
+- 
+- 
+- N
+- o
+- 
+- p
+- l
+- a
+- y
+- e
+- r
+- 
+- o
+- r
+- 
+- c
+- o
+- m
+- m
+- u
+- n
+- i
+- t
+- y
+- 
+- v
+- o
+- i
+- c
+- e
+- 
+- w
+- a
+- s
+- 
+- f
+- o
+- u
+- n
+- d
+- 
+- f
+- o
+- r
+- 
+- o
+- r
+- 
+- a
+- g
+- a
+- i
+- n
+- s
+- t
+- 
+- a
+- 
+- w
+- e
+- i
+- g
+- h
+- t
+- 
+- r
+- u
+- l
+- e
+- ,
+- 
+- a
+- 
+- c
+- r
+- i
+- t
+- i
+- c
+- a
+- l
+- -
+- h
+- i
+- t
+- 
+- s
+- i
+- g
+- n
+- 
+- o
+- r
+- 
+- t
+- y
+- p
+- e
+- -
+- c
+- o
+- l
+- o
+- u
+- r
+- e
+- d
+- 
+- b
+- a
+- t
+- t
+- l
+- e
+- 
+- g
+- r
+- o
+- u
+- n
+- d
+- s
+- ;
+- 
+- t
+- h
+- a
+- t
+- 
+- i
+- s
+- 
+- a
+- n
+- 
+- a
+- b
+- s
+- e
+- n
+- c
+- e
+- 
+- a
+- f
+- t
+- e
+- r
+- 
+- a
+- 
+- f
+- e
+- w
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- e
+- s
+- ,
+- 
+- n
+- o
+- t
+- 
+- p
+- r
+- o
+- o
+- f
+- .

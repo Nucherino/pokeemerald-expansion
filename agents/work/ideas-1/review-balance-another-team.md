@@ -1,0 +1,2046 @@
+# Review of [`proposals-balance.md`](proposals-balance.md): a second review from another owner team
+
+Seat `player-experience.research-lead`, round ideas-1, step `review`, Dec 31, 2026. The reviewer's own words, written out by the orchestrator from its report. No verdict here is an approval: `accept` says a proposal is fit to be put to the owner.
+
+## Summary
+
+Second review for player-experience of the balance lead's seven proposals: what each means for a person who plays. I opened the files cited where they bear on that, ran two read-only counts of my own on the stored played-games table (agents/results/bosses_r5b.csv: 54 agent-played games of round r5b, 3 a type, before the bosses were rebuilt on Dec 29; agents, not people), and read 8 outside pages (6 direct, 2 search only).
+
+Verdicts: 3 accept (the two League numbers, the classes read again, the mentor's advice kept), 1 accept with should-fixes (the evolution items), 3 revise (the League, Gyms 1 to 3, Grass).
+
+The League: the lead's pick, a ladder ending at 100, turns "can reach 100" into "must reach 100". Wallace then stands at the game's highest level, so training after a loss gives nothing, while the design says no cap because a cap hurts players who like to grind, and the owner chose that only the six reach 100. The proposal took the hard hacks' construction but not their other half: free or cheap levels after a loss. It also does not say what a loss replays: in the played games 20 of 53 League runs lost at least once and fought a median of 4 extra fights.
+
+Gyms 1 to 3: the played table says few players stand 3 or 4 under there (5, 8 and 16 of 54, with 2 more further under at Wattson), a loss cost a median of 12 to 19 minutes, and players were behind most often at Flannery (48 of 54) and Winona (41 of 54). The proposal uses a model of six where players field three.
+
+Grass: its count of 13 weak bosses rests on classes the lead's own third proposal calls out of date; a label for Grass alone bends the one-rule pillar.
+
+One sentence of the League proposal is wrong: the game has more than one double battle.
+
+Nothing was built, started or written in the repository.
+
+## Verdicts
+
+| Proposal | Verdict | Why |
+|---|---|---|
+| The League a team at level 100 meets: the owner picks one of three | revise | The three Leagues are a fair question for the owner and the measured numbers are quoted as next-steps.md has them. But the lead's pick is not fit to be decided on as written. Must-fix 1: say what a player may do who loses to a Wallace at 100. Training gives nothing at the highest level, the owner's own measure is about 20 minutes of training between a loss and the win, the design says no cap because it would hurt players who like to grind, and by the owner's choice only the six stand at 100, so a seventh Pokemon of the type is far below. The hacks the proposal leans on give levels free or cheaply after a loss (the research paper's part 3); the proposal took their construction and left that out, and candy as a reward is on the design's dropped list. Must-fix 2: say for each of the three what a loss replays and where losses are expected; a ladder puts them in the last room, where the replay is longest. Must-fix 3: the condition that the story brings a six to within four of 100 stands in the text but not under Accepted when, and option 1 makes about three quarters of the optional trainers required in effect; say that to the owner as the cost. Must-fix 4: a bag locked for both sides in the last five rooms is a rule that changes at the door; say where the game tells it. Must-fix 5: correct the sentence that one fight of the game is a double. |
+| Two numbers the choice of the League's level still lacks, and no build is needed for them | accept | It changes nothing a player meets and it answers the one number option 2 of the League hangs on: what play adds four levels above. From the player's side one free thing can go beside it: the stored played-games table already says what a League loss made players repeat (20 of 53 runs lost at least once, median 4 extra fights, on the League before Dec 29), which the simulator job cannot say. The simulated hands are rules and no person; the proposal says so. |
+| Strong, neutral and weak are read again from the game as it is | accept | For a player the class decides whether a hard fight counts as meant or as a fault, so reading it from today's bosses is right, and the rule itself stays the owner's. Two things to carry along, neither a must-fix: the classes come from simulated fights alone, and the lead's own Grass proposal says the simulator's order of types did not match real games on the older bosses; and the list of the 85 cells should say for each changed verdict which type's game gets a different judgement, since that is what the owner is asked to say yes to. |
+| Gyms 1 to 3 punish a team that is behind more than the bands ask | revise | The band figures are real, but the proposal does not show that many players stand in those cells, and the repository can say so today. Must-fix 1: put the played games beside the model. In 54 played games (agents, before Dec 29) the party's median level at the first try stood 1.0, 0.5 and 2.0 under the ace at Roxanne, Brawly and Wattson; 5, 8 and 16 of 54 stood 3 or 4 under and 2 more stood further under at Wattson; at the Route 110 rival 6 of 54. Players fielded a median of 3, 4 and 6 Pokemon there, so a model of six at Roxanne puts the player lower than players stood. Must-fix 2: say why these three and not the Gyms where players were behind most often: Flannery (48 of 54 three or more under, 25 of 54 first tries lost) and Winona (41 of 54). Must-fix 3: say what a loss costs there: the second try came after a median of 16, 19 and 12.5 minutes, inside the owner's 20. Should-fix: the design records the owner's remark of Dec 28 that the opening felt too easy; a proposal that eases the opening must name it. |
+| Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it | revise | The question to the owner, whether one type may be the hard road, is the right one and only the owner can answer it. Must-fix 1: the count of 13 weak bosses of 20 is read with the classes that the third proposal says are out of date for 85 of 360 cells; say that this proposal waits for the classes read again, or give the count both ways. Must-fix 2: choice 1 names Grass alone on the type screen. One type singled out bends the pillar that changes apply to all 18 types by one rule, and the type screen is a drawn screen, not a line of text; offer it as a rating for all 18 types from the same count, or as a line in the story's voice. Should-fix: 5.9 first-try losses over 20 bosses is what the weak band itself gives a type that is weak everywhere (60 to 75 of 100 with partial advice at level means 5 to 8 losses), so the matter is how often Grass gets the weak band, and the accepted-when line of under 5 losses asks for Grass above that band on average. Should-fix: the played games agree in direction (Grass lost 22 first tries in 3 games, second only to Ghost with 26), and the evolution-items proposal is a first cheap step of choice 2, since Sinistcha is a last form Grass cannot reach today. |
+| The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | accept | Keeping the advice protects the player who is behind, and the played games say that is most players from Gym 4 on: 48 of 54 stood three or more levels under Flannery's ace and 41 of 54 under Winona's. That is a second reason for the lead's pick which the proposal does not give. The fourth idea (the mentor names the danger, not the answer) is the only one that speaks to the owner's paper's reason to stop a hack, one team or move forced on the player; it is rightly left out as unmeasured, and should be kept on the list the owner sees. |
+| Two wild picks cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | accept | Fit to go on, with two should-fixes. My own search of app/src and app/data (files .c, .h, .inc, .json, .party) finds the Galarica Cuff, the Galarica Wreath and the Unremarkable Teacup in four files only: the item table, the icon table and the two families' evolution lines. So no pickup table, no wild held item, no script and no shop list gives them, and the clerk's list in app/src/shop_criteria.c does not hold them; not tried in the game. Should-fix 1: three types are touched, not two: the wild lists hold the counterfeit Poltchageist in two lists (lines 94 and 138, by their neighbours Ghost and Grass) and Galarian Slowpoke in one (line 160, Psychic). Should-fix 2: priority low undersells it: a Pokemon the mentor advises that can never evolve is a rule the game does not tell, and Ghost, Grass and Psychic are three of the four types that lost most first tries in the played games. |
+
+## Findings
+
+- **must-fix**, The League a team at level 100 meets: the owner picks one of three: A Wallace at level 100 is a fight no player can out-level, and the proposal does not say what a player who loses there may do. The design gives training as the way back after a loss and rules out a cap for the sake of players who like to grind; at the highest level both fall away for the last fight. By the owner's choice only the six reach 100, so changing the team means raising a Pokemon from far below. Evidence: docs/DESIGN.md, Core rules: no level caps (a cap would hurt players who like to grind), and a catch joins near the team so there is somewhere to train after a loss; Bosses and balance: the owner's measure of Dec 25, about 20 minutes of training between a loss and the win. agents/work/ideas-1/campaign-brief.md: the six you play with get there through the story, the others stay lower; wild levels end at 61 after Badge 8 today. agents/work/ideas-1/research/balance-2-difficulty-hacks.md, part 3: of the three hard hacks two make levels free after a loss and one sells them cheaply; here levels are not given. docs/DESIGN.md, Dropped: Exp. Candy rewards.
+- **must-fix**, The League a team at level 100 meets: the owner picks one of three: None of the three Leagues says what a loss replays. All keep today's rule: healed after each room, and a loss sends the player back to the first room. The lead's pick puts the hardest fight last, so the expected loss comes after four won rooms. The owner's paper names a long stretch to repeat after a loss among the reasons players stop a long hack. Evidence: My count over agents/results/bosses_r5b.csv (54 agent-played games, before Dec 29, the League as it was then): 53 runs reached the League, 33 cleared it without a loss, 20 lost at least once and fought a median of 4 extra League fights; the longest run was 23 League fights. Losses over all tries by room: Sidney 20, Phoebe 7, Drake 7, Wallace 6, Glacia 2. The second try at Sidney came after a median of 1 game minute: players went straight back in. research/balance-2-difficulty-hacks.md, part 8: League fights last a median of 16 turns at level, Phoebe 20. campaign-brief.md, the owner's paper: a long walk or puzzle to repeat after a loss. Limit: agents, not people; an older League; the script is mine and not stored.
+- **must-fix**, The League a team at level 100 meets: the owner picks one of three: The ladder turns the owner's wish that players can reach 100 before the League into a need to reach it. The proposal says so in half a sentence (it stands only if a six that fights about three quarters of the optional trainers comes within four levels of 100) and leaves it out of Accepted when. A player who skips side content meets a boss above what the way gave, which the owner's paper calls the first reason to stop. Evidence: proposals-balance.md, lines 26 and 32 against line 37. campaign-brief.md, table of what the climb costs: a six needs 72 to 105 more trainers to 90 and 117 to 162 to 100, so about 45 to 57 trainers' worth lies between a player at 90 and one at 100. In the played games on today's curve 27 of 53 parties stood above Sidney's ace at the first try, 12 at it and 14 below it (my count, same table).
+- **must-fix**, The League a team at level 100 meets: the owner picks one of three: Options 2 and 3 lock the bag for both sides in the five rooms only. A rule that changes at the last door must be told before it; the proposal does not say where. The nearest precedent ties the lock to a difficulty the player chose. A milder form is not offered: the five lose their Full Restore and the player's bag stays as it is. Evidence: The Pokemon Insurgence Wiki, Pokemon League (read directly, first half of the page): on Hard the player may use no items and the Elite Four and Champion are barred too, in its words for the sake of fairness; on Easy nothing changes. campaign-brief.md, the owner's paper: a rule the game does not tell is among the reasons to stop. docs/DESIGN.md, pillars: nothing unexpected for players.
+- **must-fix**, The League a team at level 100 meets: the owner picks one of three: The sentence that one fight of the game is a double is wrong as written. The audit it comes from says one double among the first teams of Gyms and League. The trainer file marks 70 teams as doubles under 25 names: Tate and Liza, 17 pairs of route trainers and seven other Leaders, by their names the later teams. This speaks for option 3 rather than against it: a player has met doubles before Wallace. Which of the 70 the game really fields I did not check. Evidence: grep of Double Battle: Yes in app/src/data/trainers.party: 70 lines; names without their number: 25. agents/work/ideas-1/audit/balance-2-bosses.md, findings row 9: one double battle (Tate and Liza) among the own first teams. agents/work/ideas-1/campaign-facts.md, line 184: the League's gate asks for 4 rematches.
+- **should-fix**, The League a team at level 100 meets: the owner picks one of three: The band the lead would pick for a team above the aces is the run of all five at the first try. Base Emerald lets a player save between the League's rooms, and a guide for an official game tells players to do exactly that and reopen the game after a loss. If this hack keeps that, many players never live the run of five as one gate, and the band measures less than it seems. Whether the hack changed saving in the League I did not check. Evidence: report-balance.md, For the owner, second question. Kotaku, Dec 22, 2022 (read directly): you should always be saving between fights at the Elite Four; if you lose, close the game and reopen it to start where you left off. One writer's advice, on Scarlet and Violet.
+- **note**, The League a team at level 100 meets: the owner picks one of three: Outside views on a double as the last fight are few and split, and the one voice that speaks of the Champion wants that fight single. On construction in place of levels an official remake is a closer model than the three hard hacks: it gave every League Pokemon an item and moves that answer the easy counter, at levels players already knew. Evidence: Smogon thread Would you prefer if the campaign was mostly double battles? (read directly, one page): about 9 posters for more doubles in a campaign, about 3 against or hesitant; one says doubles can drag on; one wishes the Elite Four as doubles and the Champion single, for dramatic effect. A Backloggd review of Emerald Double (search only): the final stretch felt a little too hard, not recommended because of AI faults. Screen Rant, Dec 7, 2021 (read directly): the remake's League is harder by items, coverage moves and abilities; the writer calls it a great improvement and adds that some may struggle; no player is quoted.
+- **must-fix**, Gyms 1 to 3 punish a team that is behind more than the bands ask: The proposal says the repository can count how often a player is that far behind and then counts it with a model of six without wild battles. The stored played games answer it directly and say: seldom at Roxanne and Brawly, a third of the time at Wattson. Players fielded three Pokemon at Roxanne, not six. Evidence: My count over agents/results/bosses_r5b.csv, first tries, median party level against the boss's ace, 54 games each: Roxanne median 1.0 under, 5 of 54 three or four under, none further; Brawly 0.5 under, 8 of 54; Wattson 2.0 under, 16 of 54 and 2 further; Route 110 rival level with the ace, 6 of 54. Median party size 3, 4, 6 and 5. Aces in the table: 11, 16, 25, as the proposal has them. Limit: agents, before Dec 29, 3 games a type.
+- **must-fix**, Gyms 1 to 3 punish a team that is behind more than the bands ask: Players were behind most often at Gyms the proposal leaves out. It says from Juan on the same teams win 63 and 84, and says nothing of Flannery to Tate and Liza. The lead's reason for leaving the later bosses (every direction moves levels from Gym 6 on) does not cover Flannery, the fourth Gym. Evidence: Same count: Flannery 31 of 54 three or four under and 17 further, 25 of 54 first tries lost, the most of any Gym; Winona 22 and 19 of 54; Tate and Liza 25 and 5; Juan 25 and 7 of 53. Boss levels changed on Dec 29, and I did not compare these aces with today's.
+- **must-fix**, Gyms 1 to 3 punish a team that is behind more than the bands ask: What a loss costs at these Gyms is not given, and it decides whether the cell below its band is a wall or a short detour. In the played games it lay inside the owner's own measure. Evidence: Same table, minutes before the second try: Roxanne median 16 (18 second tries), Brawly 19 (18), Wattson 12.5 (14). docs/DESIGN.md, Bosses and balance: about 20 minutes of training between a loss and the win is fine; a little grinding in particular spots is meant.
+- **should-fix**, Gyms 1 to 3 punish a team that is behind more than the bands ask: The design records the owner's remark that the opening felt too easy. A proposal that makes the first three Gyms milder, even only for a team that is behind, should name that remark and say why it does not go against it. Evidence: docs/DESIGN.md, Core rules, lines 55 and 56: no early boost (owner, Dec 28: the opening felt too easy).
+- **must-fix**, Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it: The headline count, Grass weak at 13 of 20 bosses, is read with the stored classes. The lead's third proposal says those classes are from before Dec 29 and that 85 of 360 cells change when read again. The Grass proposal does not carry that caveat or say that it waits. Evidence: proposals-balance.md, line 71 (every proposal below reads through these classes) against line 113 and the accepted-when line 131, which counts weak classes.
+- **must-fix**, Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it: Choice 1 tells the player on the type screen that Grass is the hard road, for Grass alone, and prices it at a line of text. One type singled out goes against one rule for all 18; the type screen is a drawn screen. The form that keeps the rule is a rating for every type from the same measured count, or a line in the story's voice at the choice. An official game does the second. Evidence: docs/DESIGN.md, line 14: changes apply to all 18 types by one rule. CLAUDE.md, Who decides: a redesigned screen needs the owner's yes and three options as pictures. Game Rant, Jan 12, 2023 (read directly), reporting one player's find: in FireRed Oak calls Bulbasaur easy to raise and says of Charmander that one should raise it patiently; the article gives no count of what players think of being told.
+- **should-fix**, Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it: A type that is weak at every boss and sits inside every band loses 5 to 8 of 20 first tries at level with partial advice: that is the owner's weak band at work. So 5.9 is the matrix as designed, applied 13 times to one type, and the accepted-when line (under 5 losses) asks for Grass to stand above the weak band on average. Say so plainly, so the owner sees that the question is how often one type may get the weak band. Evidence: agents/sim/calibration/targets.json, bands, at, weak, partial: 60 to 75.
+- **note**, Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it: The played games point the same way as the simulator, on few cases, and outside voices treat a hard type as part of what a one-type game is. Among those who play one type against other players, a hard type is spoken of as a difficulty one chooses. That speaks for telling the player rather than levelling the types, and for the pillar that the game is worth playing again. Evidence: My count over bosses_r5b.csv, first tries at all bosses, 3 games a type: Ghost lost 26, Grass 22, Fire 19, Psychic 18; Steel 11, the fewest. Smogon, SS Monotype Metagame Discussion, one page read directly: one poster writes that playing Rock sets Monotype to the highest difficulty setting; another calls Rock a story of overcoming your demons; two voices, about teams against other players, not a run of a game. Smogon's discussion of in-game tiers for Ruby, Sapphire and Emerald (search only): Grass starts well and gets worse as Fire, Steel and later Ice attacks become common; an ordinary playthrough of the official games.
+- **should-fix**, Two wild picks cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist: The check the proposal asks for first is nearly done, and three types are touched, not two. The proposed unit test covers evolutions by item only; a line that needs something a one-type party cannot hold (another species or another type in the party) would pass it. Whether the wild lists hold such a line I did not check. Evidence: grep for the three item names over app/src and app/data: only app/src/data/items.h, app/src/data/graphics/items.h and the evolution lines in gen_1_families.h (10867, 10869) and gen_9_families.h (7585). app/src/shop_criteria.c, GetEvoItemShopBadges: 24 items listed, none of the three. app/src/monotype/data/wild_lists.h, lines 94, 138 and 160. app/src/monotype/data/gym_advice.h, line 152: Galarian Slowpoke advised with the Dig TM. Not tried in the game.
+- **note**, The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one: The played games give the lead's pick a reason the proposal lacks: from Gym 4 on most players are the behind player that advice protects most. Evidence: My count over bosses_r5b.csv: three or more levels under the ace at the first try: Flannery 48 of 54, Winona 41 of 54, Tate and Liza 30 of 54, Juan 32 of 53, Norman 18 of 54. proposals-balance.md, line 142: advice is worth 16 to 28 points to a team that is behind.
+- **note**, Strong, neutral and weak are read again from the game as it is: The new classes come from simulated fights alone. The lead's Grass proposal says that on the older bosses the simulator's order of types did not match real games. The list of changed cells should mark the ones where the next play round can confirm the class. Evidence: proposals-balance.md, line 115 against lines 71 to 77.
+- **note**, Two numbers the choice of the League's level still lacks, and no build is needed for them: The job answers what play adds four levels above. It cannot say what a loss makes a player repeat; the stored played-games table can, at no cost, and belongs beside the job's table when the owner picks a League. Evidence: The League counts above from agents/results/bosses_r5b.csv; report-balance.md, point 4, says the table changes no decision today, which holds for today's bosses but not for the pick among three Leagues.
+
+## Own research
+
+- Would you prefer if the campaign was mostly double battles?, <https://www.smogon.com/forums/posts/8937733/> (direct): Players' view of doubles in a campaign and in the League, for the League option with Wallace as a double About 9 posters for more doubles, about 3 against or hesitant; one says doubles can drag on; one wishes the Elite Four as doubles and the Champion single for dramatic effect
+- SS Monotype Metagame Discussion [Crown Tundra], page 16, <https://www.smogon.com/forums/posts/9355264/> (direct): Whether players of one type see a hard type as a fault or as a difficulty they choose, for the Grass proposal One poster: playing Rock sets Monotype to the highest difficulty setting; one calls Rock a story of overcoming your demons; one quoted list calls some matchups unwinnable
+- How Pokemon FireRed communicates game difficulty, <https://gamerant.com/pokemon-firered-game-difficulty-communicated-how/> (direct): An official game that tells the player in the story's voice how hard the first choice is, for the choice of naming a hard type Reports one player's find: Oak calls Bulbasaur easy to raise and says Charmander should be raised patiently; no count of opinions
+- Pokemon Scarlet and Violet: how to beat Elite Four member Larry, <https://kotaku.com/pokemon-scarlet-violet-how-to-beat-elite-four-larry-1849925183> (direct): What players are told to do about a League loss: save between rooms and reopen the game, for the band on the run of five The writer: always save between fights at the Elite Four; after a loss close the game and reopen it; train to the mid-50s before a League of 57 to 62
+- Pokemon BDSP's harder battles and endgame training, <https://screenrant.com/pokemon-bdsp-harder-game-battles-grinding-endgame-training/> (direct): An official League made harder by items, coverage moves and abilities rather than by levels, for the League options held by construction The writer calls it a great improvement and says changing the party is certainly needed for the League; some may struggle; fans' criticism is named only in general
+- Pokemon League (The Pokemon Insurgence Wiki), <https://wiki.p-insurgence.com/Pokémon_League> (direct): A bag locked for both sides as a rule of a difficulty the player chose, for the League options that lock the bag nothing
+- Review of Pokemon Emerald Double on Backloggd, <https://www.backloggd.com/u/Kirbyster/review/1559076> (search): One player's view of a hack whose battles are all doubles, for Wallace as a double A solid hack with mostly even balance; the final stretch felt a little too hard; not recommended because the trainer AI does not work right
+- Pokemon Ruby, Sapphire, and Emerald In-Game Tier List Discussion, <https://www.smogon.com/forums/goto/post?id=8318810> (search): An outside reading of Grass in Hoenn that does not come from the simulator, for the Grass proposal Grass starts well and gets worse as foes use more Fire and Steel; past Lilycove good in attack and bad in defence as Water Pokemon and Ice attacks become common
+
+## Not checked
+
+- N
+- o
+- t
+- 
+- c
+- h
+- e
+- c
+- k
+- e
+- d
+- :
+- 
+- t
+- h
+- e
+- 
+- s
+- i
+- m
+- u
+- l
+- a
+- t
+- o
+- r
+- '
+- s
+- 
+- f
+- i
+- g
+- u
+- r
+- e
+- s
+- 
+- t
+- h
+- e
+- m
+- s
+- e
+- l
+- v
+- e
+- s
+- 
+- (
+- 4
+- ,
+- 1
+- 4
+- 0
+- 
+- L
+- e
+- a
+- g
+- u
+- e
+- 
+- f
+- i
+- g
+- h
+- t
+- s
+- ,
+- 
+- t
+- h
+- e
+- 
+- 5
+- 4
+- 2
+- 
+- c
+- e
+- l
+- l
+- s
+- ,
+- 
+- r
+- e
+- p
+- o
+- r
+- t
+- .
+- c
+- s
+- v
+- ,
+- 
+- t
+- h
+- e
+- 
+- 8
+- 5
+- 
+- c
+- e
+- l
+- l
+- s
+- 
+- t
+- h
+- a
+- t
+- 
+- c
+- h
+- a
+- n
+- g
+- e
+- 
+- c
+- l
+- a
+- s
+- s
+- ,
+- 
+- t
+- h
+- e
+- 
+- G
+- r
+- a
+- s
+- s
+- 
+- s
+- u
+- m
+- s
+- 
+- o
+- f
+- 
+- 5
+- .
+- 9
+- 
+- a
+- n
+- d
+- 
+- 1
+- 2
+- .
+- 7
+- )
+- :
+- 
+- a
+- n
+- o
+- t
+- h
+- e
+- r
+- 
+- r
+- e
+- v
+- i
+- e
+- w
+- e
+- r
+- 
+- h
+- a
+- s
+- 
+- t
+- h
+- e
+- 
+- e
+- v
+- i
+- d
+- e
+- n
+- c
+- e
+- ,
+- 
+- a
+- n
+- d
+- 
+- I
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- d
+- 
+- t
+- h
+- e
+- m
+- 
+- o
+- n
+- l
+- y
+- 
+- w
+- i
+- t
+- h
+- 
+- n
+- e
+- x
+- t
+- -
+- s
+- t
+- e
+- p
+- s
+- .
+- m
+- d
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- b
+- r
+- i
+- e
+- f
+- .
+- 
+- T
+- h
+- e
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- h
+- a
+- r
+- d
+- 
+- h
+- a
+- c
+- k
+- s
+- '
+- 
+- t
+- e
+- a
+- m
+- s
+- ,
+- 
+- i
+- t
+- e
+- m
+- s
+- 
+- a
+- n
+- d
+- 
+- b
+- a
+- g
+- 
+- r
+- u
+- l
+- e
+- s
+- 
+- f
+- r
+- o
+- m
+- 
+- t
+- h
+- e
+- 
+- u
+- n
+- c
+- h
+- e
+- c
+- k
+- e
+- d
+- 
+- e
+- v
+- e
+- n
+- i
+- n
+- g
+- 
+- p
+- a
+- p
+- e
+- r
+- :
+- 
+- n
+- o
+- t
+- 
+- l
+- o
+- o
+- k
+- e
+- d
+- 
+- u
+- p
+- 
+- a
+- g
+- a
+- i
+- n
+- .
+- 
+- T
+- h
+- e
+- 
+- a
+- u
+- d
+- i
+- t
+- s
+- 
+- b
+- a
+- l
+- a
+- n
+- c
+- e
+- -
+- 1
+- 
+- a
+- n
+- d
+- 
+- b
+- a
+- l
+- a
+- n
+- c
+- e
+- -
+- 2
+- 
+- b
+- e
+- y
+- o
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- l
+- i
+- n
+- e
+- s
+- 
+- n
+- a
+- m
+- e
+- d
+- 
+- a
+- b
+- o
+- v
+- e
+- ;
+- 
+- t
+- h
+- e
+- 
+- h
+- e
+- a
+- t
+- 
+- m
+- a
+- p
+- s
+- ;
+- 
+- a
+- n
+- s
+- w
+- e
+- r
+- s
+- /
+- f
+- o
+- r
+- c
+- e
+- d
+- -
+- f
+- i
+- g
+- h
+- t
+- s
+- .
+- m
+- d
+- ;
+- 
+- t
+- h
+- e
+- 
+- p
+- l
+- a
+- n
+- n
+- e
+- r
+- 
+- c
+- a
+- l
+- l
+- s
+- ,
+- 
+- n
+- o
+- n
+- e
+- 
+- o
+- f
+- 
+- w
+- h
+- i
+- c
+- h
+- 
+- I
+- 
+- r
+- a
+- n
+- .
+- 
+- 
+- L
+- i
+- m
+- i
+- t
+- s
+- 
+- o
+- f
+- 
+- m
+- y
+- 
+- o
+- w
+- n
+- 
+- c
+- o
+- u
+- n
+- t
+- s
+- :
+- 
+- t
+- h
+- e
+- y
+- 
+- c
+- o
+- m
+- e
+- 
+- f
+- r
+- o
+- m
+- 
+- a
+- g
+- e
+- n
+- t
+- s
+- /
+- r
+- e
+- s
+- u
+- l
+- t
+- s
+- /
+- b
+- o
+- s
+- s
+- e
+- s
+- _
+- r
+- 5
+- b
+- .
+- c
+- s
+- v
+- ,
+- 
+- t
+- h
+- e
+- 
+- d
+- i
+- g
+- e
+- s
+- t
+- 
+- t
+- a
+- b
+- l
+- e
+- 
+- o
+- f
+- 
+- r
+- o
+- u
+- n
+- d
+- 
+- r
+- 5
+- b
+- :
+- 
+- 5
+- 4
+- 
+- g
+- a
+- m
+- e
+- s
+- 
+- p
+- l
+- a
+- y
+- e
+- d
+- 
+- b
+- y
+- 
+- a
+- g
+- e
+- n
+- t
+- s
+- ,
+- 
+- 3
+- 
+- a
+- 
+- t
+- y
+- p
+- e
+- ,
+- 
+- b
+- e
+- f
+- o
+- r
+- e
+- 
+- t
+- h
+- e
+- 
+- b
+- o
+- s
+- s
+- e
+- s
+- 
+- w
+- e
+- r
+- e
+- 
+- r
+- e
+- b
+- u
+- i
+- l
+- t
+- 
+- o
+- n
+- 
+- D
+- e
+- c
+- 
+- 2
+- 9
+- .
+- 
+- A
+- g
+- e
+- n
+- t
+- s
+- 
+- a
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- p
+- e
+- o
+- p
+- l
+- e
+- ,
+- 
+- t
+- h
+- e
+- 
+- l
+- e
+- v
+- e
+- l
+- s
+- 
+- o
+- f
+- 
+- s
+- o
+- m
+- e
+- 
+- b
+- o
+- s
+- s
+- e
+- s
+- 
+- d
+- i
+- f
+- f
+- e
+- r
+- 
+- t
+- o
+- d
+- a
+- y
+- 
+- (
+- I
+- 
+- d
+- i
+- d
+- 
+- n
+- o
+- t
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- 
+- t
+- h
+- e
+- 
+- t
+- a
+- b
+- l
+- e
+- '
+- s
+- 
+- a
+- c
+- e
+- s
+- 
+- f
+- r
+- o
+- m
+- 
+- F
+- l
+- a
+- n
+- n
+- e
+- r
+- y
+- 
+- o
+- n
+- 
+- w
+- i
+- t
+- h
+- 
+- t
+- o
+- d
+- a
+- y
+- '
+- s
+- )
+- ,
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- s
+- c
+- r
+- i
+- p
+- t
+- s
+- 
+- w
+- e
+- r
+- e
+- 
+- r
+- u
+- n
+- 
+- o
+- n
+- c
+- e
+- 
+- f
+- r
+- o
+- m
+- 
+- t
+- h
+- e
+- 
+- s
+- h
+- e
+- l
+- l
+- 
+- a
+- n
+- d
+- 
+- a
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- s
+- t
+- o
+- r
+- e
+- d
+- .
+- 
+- 
+- N
+- o
+- t
+- 
+- v
+- e
+- r
+- i
+- f
+- i
+- e
+- d
+- :
+- 
+- w
+- h
+- e
+- t
+- h
+- e
+- r
+- 
+- t
+- h
+- i
+- s
+- 
+- h
+- a
+- c
+- k
+- 
+- l
+- e
+- t
+- s
+- 
+- a
+- 
+- p
+- l
+- a
+- y
+- e
+- r
+- 
+- s
+- a
+- v
+- e
+- 
+- b
+- e
+- t
+- w
+- e
+- e
+- n
+- 
+- t
+- h
+- e
+- 
+- L
+- e
+- a
+- g
+- u
+- e
+- '
+- s
+- 
+- r
+- o
+- o
+- m
+- s
+- 
+- (
+- b
+- a
+- s
+- e
+- 
+- E
+- m
+- e
+- r
+- a
+- l
+- d
+- 
+- d
+- o
+- e
+- s
+- )
+- ;
+- 
+- w
+- h
+- i
+- c
+- h
+- 
+- o
+- f
+- 
+- t
+- h
+- e
+- 
+- 7
+- 0
+- 
+- t
+- e
+- a
+- m
+- s
+- 
+- m
+- a
+- r
+- k
+- e
+- d
+- 
+- a
+- s
+- 
+- d
+- o
+- u
+- b
+- l
+- e
+- s
+- 
+- t
+- h
+- e
+- 
+- g
+- a
+- m
+- e
+- 
+- r
+- e
+- a
+- l
+- l
+- y
+- 
+- f
+- i
+- e
+- l
+- d
+- s
+- ,
+- 
+- a
+- n
+- d
+- 
+- w
+- h
+- e
+- t
+- h
+- e
+- r
+- 
+- t
+- h
+- e
+- 
+- L
+- e
+- a
+- d
+- e
+- r
+- s
+- '
+- 
+- r
+- e
+- m
+- a
+- t
+- c
+- h
+- e
+- s
+- 
+- h
+- e
+- r
+- e
+- 
+- a
+- r
+- e
+- 
+- d
+- o
+- u
+- b
+- l
+- e
+- s
+- ;
+- 
+- w
+- h
+- i
+- c
+- h
+- 
+- t
+- y
+- p
+- e
+- 
+- e
+- a
+- c
+- h
+- 
+- o
+- f
+- 
+- t
+- h
+- e
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- w
+- i
+- l
+- d
+- 
+- l
+- i
+- s
+- t
+- s
+- 
+- (
+- l
+- i
+- n
+- e
+- s
+- 
+- 9
+- 4
+- ,
+- 
+- 1
+- 3
+- 8
+- ,
+- 
+- 1
+- 6
+- 0
+- )
+- 
+- b
+- e
+- l
+- o
+- n
+- g
+- s
+- 
+- t
+- o
+- ,
+- 
+- r
+- e
+- a
+- d
+- 
+- f
+- r
+- o
+- m
+- 
+- t
+- h
+- e
+- i
+- r
+- 
+- n
+- e
+- i
+- g
+- h
+- b
+- o
+- u
+- r
+- s
+- 
+- o
+- n
+- l
+- y
+- ;
+- 
+- w
+- h
+- e
+- t
+- h
+- e
+- r
+- 
+- a
+- n
+- y
+- 
+- w
+- i
+- l
+- d
+- 
+- p
+- i
+- c
+- k
+- 
+- n
+- e
+- e
+- d
+- s
+- 
+- a
+- n
+- 
+- e
+- v
+- o
+- l
+- u
+- t
+- i
+- o
+- n
+- 
+- t
+- h
+- a
+- t
+- 
+- a
+- 
+- o
+- n
+- e
+- -
+- t
+- y
+- p
+- e
+- 
+- p
+- a
+- r
+- t
+- y
+- 
+- c
+- a
+- n
+- n
+- o
+- t
+- 
+- m
+- e
+- e
+- t
+- ;
+- 
+- w
+- h
+- e
+- t
+- h
+- e
+- r
+- 
+- t
+- h
+- e
+- 
+- m
+- a
+- s
+- t
+- e
+- r
+- p
+- i
+- e
+- c
+- e
+- 
+- P
+- o
+- l
+- t
+- c
+- h
+- a
+- g
+- e
+- i
+- s
+- t
+- 
+- c
+- a
+- n
+- 
+- b
+- e
+- 
+- c
+- a
+- u
+- g
+- h
+- t
+- ;
+- 
+- p
+- i
+- c
+- k
+- u
+- p
+- 
+- w
+- a
+- s
+- 
+- c
+- o
+- v
+- e
+- r
+- e
+- d
+- 
+- o
+- n
+- l
+- y
+- 
+- b
+- y
+- 
+- a
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- 
+- o
+- f
+- 
+- f
+- i
+- l
+- e
+- 
+- c
+- o
+- n
+- t
+- e
+- n
+- t
+- s
+- ,
+- 
+- n
+- o
+- t
+- 
+- b
+- y
+- 
+- r
+- e
+- a
+- d
+- i
+- n
+- g
+- 
+- t
+- h
+- e
+- 
+- p
+- i
+- c
+- k
+- u
+- p
+- 
+- c
+- o
+- d
+- e
+- .
+- 
+- 
+- W
+- e
+- b
+- :
+- 
+- a
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- 
+- e
+- x
+- t
+- r
+- a
+- c
+- t
+- 
+- t
+- o
+- l
+- d
+- 
+- o
+- f
+- 
+- o
+- n
+- e
+- 
+- P
+- o
+- k
+- e
+- C
+- o
+- m
+- m
+- u
+- n
+- i
+- t
+- y
+- 
+- p
+- o
+- s
+- t
+- e
+- r
+- 
+- w
+- h
+- o
+- 
+- g
+- a
+- v
+- e
+- 
+- u
+- p
+- 
+- a
+- 
+- h
+- a
+- r
+- d
+- -
+- m
+- o
+- d
+- e
+- 
+- r
+- u
+- n
+- 
+- o
+- n
+- 
+- l
+- e
+- a
+- r
+- n
+- i
+- n
+- g
+- 
+- t
+- h
+- a
+- t
+- 
+- t
+- h
+- e
+- 
+- w
+- h
+- o
+- l
+- e
+- 
+- E
+- l
+- i
+- t
+- e
+- 
+- F
+- o
+- u
+- r
+- 
+- w
+- o
+- u
+- l
+- d
+- 
+- b
+- e
+- 
+- d
+- o
+- u
+- b
+- l
+- e
+- s
+- ;
+- 
+- t
+- w
+- o
+- 
+- m
+- o
+- r
+- e
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- e
+- s
+- 
+- d
+- i
+- d
+- 
+- n
+- o
+- t
+- 
+- f
+- i
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- p
+- o
+- s
+- t
+- 
+- o
+- r
+- 
+- t
+- h
+- e
+- 
+- h
+- a
+- c
+- k
+- ,
+- 
+- s
+- o
+- 
+- i
+- t
+- 
+- h
+- a
+- s
+- 
+- n
+- o
+- 
+- r
+- o
+- w
+- 
+- a
+- n
+- d
+- 
+- c
+- o
+- u
+- n
+- t
+- s
+- 
+- f
+- o
+- r
+- 
+- n
+- o
+- t
+- h
+- i
+- n
+- g
+- 
+- h
+- e
+- r
+- e
+- .
+- 
+- P
+- o
+- k
+- e
+- C
+- o
+- m
+- m
+- u
+- n
+- i
+- t
+- y
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- R
+- e
+- b
+- o
+- r
+- n
+- 
+- f
+- o
+- r
+- u
+- m
+- 
+- r
+- e
+- f
+- u
+- s
+- e
+- 
+- a
+- 
+- d
+- i
+- r
+- e
+- c
+- t
+- 
+- r
+- e
+- a
+- d
+- ;
+- 
+- n
+- o
+- t
+- h
+- i
+- n
+- g
+- 
+- w
+- a
+- s
+- 
+- g
+- o
+- t
+- 
+- r
+- o
+- u
+- n
+- d
+- .
+- 
+- N
+- o
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- 
+- f
+- o
+- u
+- n
+- d
+- 
+- p
+- l
+- a
+- y
+- e
+- r
+- s
+- 
+- s
+- p
+- e
+- a
+- k
+- i
+- n
+- g
+- 
+- o
+- f
+- 
+- a
+- 
+- C
+- h
+- a
+- m
+- p
+- i
+- o
+- n
+- 
+- a
+- t
+- 
+- t
+- h
+- e
+- 
+- g
+- a
+- m
+- e
+- '
+- s
+- 
+- h
+- i
+- g
+- h
+- e
+- s
+- t
+- 
+- l
+- e
+- v
+- e
+- l
+- 
+- w
+- h
+- o
+- m
+- 
+- n
+- o
+- b
+- o
+- d
+- y
+- 
+- c
+- a
+- n
+- 
+- o
+- u
+- t
+- -
+- l
+- e
+- v
+- e
+- l
+- :
+- 
+- t
+- h
+- a
+- t
+- 
+- v
+- i
+- e
+- w
+- 
+- i
+- s
+- 
+- m
+- i
+- s
+- s
+- i
+- n
+- g
+- ,
+- 
+- n
+- o
+- t
+- 
+- n
+- e
+- g
+- a
+- t
+- i
+- v
+- e
+- .
+- 
+- N
+- o
+- 
+- a
+- r
+- t
+- 
+- f
+- r
+- o
+- m
+- 
+- o
+- u
+- t
+- s
+- i
+- d
+- e
+- 
+- i
+- s
+- 
+- n
+- a
+- m
+- e
+- d
+- .
+- 
+- 
+- S
+- t
+- o
+- p
+- p
+- e
+- d
+- 
+- a
+- t
+- 
+- a
+- b
+- o
+- u
+- t
+- 
+- t
+- u
+- r
+- n
+- 
+- 2
+- 7
+- 
+- o
+- f
+- 
+- 6
+- 0
+- ;
+- 
+- n
+- o
+- t
+- h
+- i
+- n
+- g
+- 
+- w
+- a
+- s
+- 
+- l
+- e
+- f
+- t
+- 
+- o
+- u
+- t
+- 
+- f
+- o
+- r
+- 
+- l
+- a
+- c
+- k
+- 
+- o
+- f
+- 
+- t
+- u
+- r
+- n
+- s
+- .

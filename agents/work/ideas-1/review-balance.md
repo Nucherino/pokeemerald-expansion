@@ -1,0 +1,783 @@
+# Review of [`proposals-balance.md`](proposals-balance.md): the evidence
+
+Seat `engineering.code-reviewer`, round ideas-1, step `review`, Dec 31, 2026. The reviewer's own words, written out by the orchestrator from its report. No verdict here is an approval: `accept` says a proposal is fit to be put to the owner.
+
+## Summary
+
+Verdicts: proposals 1, 2, 3, 5 and 7 need revision, 4 is the wrong approach, 6 is fit to decide on. The headline numbers I recomputed hold: League 85/94/98, Gym party levels 7/10/17, and no shop, map or script for the three items.
+
+The serious faults are:
+- Option 1 of proposal 1 puts some types' aces at 101 or 102. The code does not clamp that and would read past the experience table (read, not built).
+- Proposal 4's lever also eases teams at level, where several cells already sit at or above the top of their band.
+- Proposal 3's stored fights are too few for the save tool: it would write the historical grid over the measured classes.
+- Proposal 2's printed call plays 4,860 fights, none above the ace, and also removes the Mega Stones.
+
+I approve nothing. No build, emulator or simulation was started.
+
+## Verdicts
+
+| Proposal | Verdict | Why |
+|---|---|---|
+| The League a team at level 100 meets: the owner picks one of three | revise | Must-fix: option 1 with today's per-type shifts gives levels 101 and 102, which the code does not clamp. Must-fix: 'Accepted when' does not say at what level the player's team stands. The measured numbers hold. |
+| Two numbers the choice of the League's level still lacks, and no build is needed for them | revise | Must-fix: boss_items=0 also removes the five Mega Stones. Must-fix: the printed plan.py call does not produce the fights described (4,860 fights at and below the ace, none 8 above). |
+| Strong, neutral and weak are read again from the game as it is | revise | Must-fix: the stored fights hold 60 no-advice fights a boss and type and the save tool needs 150, so it falls back to the historical grid for all 21 bosses. Topping up only edge cells cannot work. The 5-point hold is a change of the rule. |
+| Gyms 1 to 3 punish a team that is behind more than the bands ask | reject | The problem is real, but boss_spread=-2 also raises first-try rates at level, by up to 26 points at these bosses in the old lever run. Today several at-level cells are already at or above their band, so 'Accepted when' is very unlikely to be met. |
+| Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it | revise | Must-fix: the count and its acceptance line are not workable as written (relative classes, an 'or' clause, classes that proposal 3 changes). Must-fix: the boss_pair lever at Winona would reverse the owner's Dec 29 first-fight rule, which is not said. |
+| The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | accept | The advice figures recompute (7.5 to 14 points at level, 16 to 28 behind) and keeping it costs nothing. One should-fix on the sample size if a weaker form is chosen. |
+| Two wild picks cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | revise | The fault holds in the files. It touches three types, not two, and the proposed test would also fail on Prism Scale and Oval Stone, which the proposal does not mention. |
+
+## Findings
+
+- **must-fix**, The League a team at level 100 meets: the owner picks one of three: Proposal 1, option 1: aces at 99 and 100 plus today's per-type shifts give levels above 100. Drake would be 101 against Rock, Bug, Steel, Ice and Fairy. Wallace would be 102 against Poison and Grass and 101 against Steel, Electric and Fairy. For the same reason 'level with Wallace' and 'five above Sidney' are false for many types: Wallace ranges 96 to 102 and Sidney 91 to 96. Evidence: sLeagueLevelShifts in app/src/monotype/data/bosses.h, lines 116 to 125, applied to 95/96/98/99/100 by a script. app/src/battle_setup.c adds the shift to mon.lvl with no clamp. CreateBoxMon (app/src/pokemon.c:1010) indexes gExperienceTables[rate][level], sized MAX_LEVEL+1. By reading, level 101 or 102 reads past the row and GetLevelFromMonExp would give level 0 or 1 for most growth rates. Not built or run.
+- **must-fix**, The League a team at level 100 meets: the owner picks one of three: Proposal 1: 'Accepted when' does not name the level of the player's team (100, the aces' level or another), so 'weak and average hands differ by at least what they differ today at the aces' level' and the run of five cannot be judged. The run-of-five band it relies on does not exist and five rooms in a row have not been fought. Evidence: The 'Accepted when' section. targets.json names 'above the ace' as exploratory only. next-steps.md line 46 says all five in a row were not fought. My recomputation: the weak-to-average step is 28.8 points at level and 7 eight levels above, so the line passes or fails on the unnamed level.
+- **should-fix**, The League a team at level 100 meets: the owner picks one of three: Proposal 1: the averages hide the spread over the 18 types. Four above, the multiplied run of five is 75 over all types but 28 for Normal, 33 for Fighting and 42 for Psychic. At level it is 4 for Psychic and 11 for Normal (6 fights a room, so very rough). No option says what is done for these, and higher levels alone do not fix Normal and Fighting at Phoebe. Evidence: Recomputed from agents/results/rounds/league-above/jobs/*/*.csv (average hands, partial advice). Normal and Fighting at Phoebe win 3 of 6 with partial advice eight above.
+- **should-fix**, The League a team at level 100 meets: the owner picks one of three: Proposal 1: 'all three give every League Pokemon an item and lock the bag for both sides' drops the condition of its source. The bag is locked only on Imperium's Normal setting and Inclement's Challenge setting; Imperium Easy and Inclement Normal and Hard allow it. Evidence: research/balance-2-difficulty-hacks.md, 'In short' point 3 ('on their standard or hardest setting') and the settings row of part 1.
+- **should-fix**, The League a team at level 100 meets: the owner picks one of three: Proposals 1 (options 2 and 3) and 2: an existing figure on held items is left out. In the old lever run, removing held items moved the League by +7 points at level, and sharp AI by about 0. That suggests items on ten more Pokemon are unlikely to make up eight levels in option 3. Options 2 and 3 also lock the player's bag, while the 94 and 98 'from levels alone' were fought with healing items on both sides. Evidence: audit/balance-2-bosses.md, part 6, rows 'no held items' and 'sharp AI' (game before BAL-034, so sizes may differ). app/src/monotype/sim.c, the player's bag at about lines 368 to 381.
+- **note**, The League a team at level 100 meets: the owner picks one of three: Proposal 1's paths leave out what a League at 95 to 100 also moves: the run-up (rival, Wally, Victory Road), the two weather-cave rows of the same shift table and sim.c's League levels. The text points to campaign-facts part 6 only. Evidence: sLeagueTrainers in bosses.h includes Maxie and Archie; sLeagueLevels in app/src/monotype/sim.c:96; campaign-facts.md part 6.
+- **must-fix**, Two numbers the choice of the League's level still lacks, and no build is needed for them: Proposal 2: boss_items=0 takes the Mega Stones too, so it measures the five League Megas together with the berries and orbs. It cannot answer what items given to the ten empty Pokemon would be worth. Evidence: agents/sim/README.md line 128: 'Its Pokemon hold nothing, no Mega Stone either'. app/src/monotype/sim.c:233 clears every held item.
+- **must-fix**, Two numbers the choice of the League's level still lacks, and no build is needed for them: Proposal 2: the call it gives prints 4,860 fights over levels 0 to -4 below the ace with all three advice rows. It has nothing 8 above and is not the '540 fights at level'. Evidence: I ran python3 agents/sim/calibration/plan.py --lever boss_items=0 --first 6 --bosses SIDNEY PHOEBE GLACIA DRAKE WALLACE (it only prints). The header reads 810 cells, 4,860 fights, with lines for --delta 0, -1 -2 and -3 -4.
+- **must-fix**, Strong, neutral and weak are read again from the game as it is: Proposal 3, step 1: saving classes from the stored fights of today's game would replace the measured classes of all 21 bosses with the old historical grid, because a boss needs 150 no-advice fights for each type and these have 60. Step 2, more fights only near an edge, cannot satisfy this either: a boss with any type short keeps the grid. Evidence: matchup.py from_controlled and save_measured (SAVED_WITH = 150). Run in memory on agents/results/sim_bal034.csv.gz with 150: 'bosses kept from historical grid: 21'. Nothing was written. To fix: read with report.py --matchups none --matchup-fights 60 into a scratch folder, and budget about 90 more fights for every boss and type (about 32,000) before saving.
+- **should-fix**, Strong, neutral and weak are read again from the game as it is: Proposal 3: 'no cell changes on 60 fights alone within 5 points of the edge' changes the rule that the same text says does not change. It also does not name a loop: today's bosses were fitted against the old classes, so a type lifted by relief can move up a class and then be held to a higher band. Evidence: targets.json matchup_rule has only the 10-point line. DESIGN.md, 'Win targets' defines the class as the type's own standing. My re-read at 60 fights changes 92 of 360 cells (the audit: 85), with moves in all directions.
+- **must-fix**, Gyms 1 to 3 punish a team that is behind more than the bands ask: Proposal 4: its reason for the lever ('a lower ace would also ease the cells at level') applies to the lever it picks too. boss_spread=-2 raised at-level rates in the old run: Brawly neutral +19, Brawly weak +26, Roxanne weak +14, Route 110 rival weak +15. Today Roxanne strong is 100 (band 88-95), Brawly neutral 89 (78-88) and Brawly weak 78 (60-75), so 'no cell at level leaves its band' already fails and the lever pushes further. Evidence: agents/results/calibration_lev/levers.csv (boss_spread_far, partial, at) beside agents/results/calibration_bal034/report.csv. Old-game sizes may differ, but the direction is the same at every level step in SENSITIVITY.md.
+- **should-fix**, Gyms 1 to 3 punish a team that is behind more than the bands ask: Proposal 4: its free step 1 is already answerable and does not give a clear stop. With half the optional trainers a six stands at 12, 15 and 22 against tops 11, 16 and 25; only at three quarters is it at all three aces (13, 16, 25). A forced-only player is 4 to 8 under, beyond the 3-4 band the test reads. Wild battles are not in the model. '440 to 1,220 fights a pooled figure' belongs to stretch pools; the single boss cells have 120 to 180. Evidence: python3 agents/orchestrator/level_curve.py --share 0, 0.25, 0.5, 0.75 and 1; fight counts in report.csv.
+- **must-fix**, Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it: Proposal 5: the acceptance line is weak and unstable. 'Weak at 10 or fewer, or losses under 5' passes on either. A type weak at 13 bosses that sits mid-band everywhere would lose about 5.2 by design. 'No other type's count rises' cannot be promised, because classes are relative and proposal 3 changes them (my re-read: Grass 14, Water 6 to 9). It must say which classes it counts and in which order it runs with proposal 3. Evidence: Band midpoints in targets.json: (13 x 0.325) + (4 x 0.17) + (3 x 0.085), taking the audit's 3/4/13 split, is about 5.2. matchups_measured.csv against my in-memory re-read of sim_bal034.
+- **must-fix**, Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it: Proposal 5: the boss_pair lever at Winona would give Grass a swapped pair in the first fight. The owner ruled on Dec 29 that Winona sends her own first two against every type. The proposal does not say adopting it reverses that. Evidence: bosses.h: TRAINER_WINONA_1 has .rematchPairsOnly = TRUE, with the comment 'the first fight sends its own first two against every type (the owner, Dec 29)'.
+- **should-fix**, Grass loses about six bosses at the first try where Rock loses two, and the 27 cells do not see it: Proposal 5: its free step 1 cannot answer its question. Grass at Winona at level has 10 wins in 60, spread over about as many team shapes with one win each (partial advice 1 of 20, full 6, none 3). The shapes are level shapes from real games, not kinds of team. The title also overstates: the cells do see Grass at Winona (all nine settled below band) and Wally in Mauville; what they miss is the sum. Coverage by move or TM before Winona, which players of the unmodified game name, is not offered. Evidence: My count from agents/results/sim_bal034.csv.gz and report.csv; Smogon in-game tier list (own_research).
+- **should-fix**, The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one: Proposal 6: the what-if at --first 20 gives a type about 20 fights a level step, which cannot show whether a type with three answers 'falls under its band'. The condition needs a larger run for those types, or a pooled measure. Evidence: plan.py output for --lever advised=1: 16,200 fights over 5 bosses x 18 types x 3 advice x 3 level steps.
+- **should-fix**, Two wild picks cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist: Proposal 7: the two lines are wild picks of three types (Ghost, Grass, Psychic). Its proposed test would also fail on ITEM_PRISM_SCALE (Feebas, Water) and ITEM_OVAL_STONE (Happiny, an exchange pick), which no shop, map or script gives. The test must count other ways (Feebas's beauty evolution, Chansey's held stone) or the clerk's list must cover them. Those ways were not checked in game. Evidence: wild_lists.h lines 94 (Ghost), 138 (Grass), 160 (Psychic). My scan of 42 evolution items over the wild, starter, exchange and legendary picks found five with no source: Galarica Cuff, Galarica Wreath, Unremarkable Teacup, Prism Scale, Oval Stone.
+
+## Own research
+
+- Pokemon Ruby, Sapphire, and Emerald In-Game Tier List [GP 1/1], <https://www.smogon.com/forums/threads/pokemon-ruby-sapphire-and-emerald-in-game-tier-list-gp-1-1.3752689/> (direct): Grass at Winona in the unmodified game, for the Grass proposal. Treecko finds Brawly, Wattson, Flannery and Winona difficult; Shroomish loses to Flannery, Winona, Tate and Liza and Phoebe.
+- Pokemon League (Pokemon Insurgence wiki), <https://wiki.p-insurgence.com/Pok%C3%A9mon_League> (direct): A further League design not brought by the researcher's second paper: first fight of one member at 87 to 92, rematch at 102 to 106, items locked for both sides only on Hard. 
+- Emerald Legacy documents, <https://mryakobo.github.io/poke-emerald-legacy-docs> (direct): Looked for a League design with higher levels or item rules; nothing usable found. 
+
+## Not checked
+
+- N
+- o
+- 
+- b
+- u
+- i
+- l
+- d
+- ,
+- 
+- e
+- m
+- u
+- l
+- a
+- t
+- o
+- r
+- ,
+- 
+- p
+- l
+- a
+- y
+- e
+- r
+- 
+- o
+- r
+- 
+- s
+- i
+- m
+- u
+- l
+- a
+- t
+- i
+- o
+- n
+- 
+- w
+- a
+- s
+- 
+- r
+- u
+- n
+- ,
+- 
+- s
+- o
+- 
+- t
+- h
+- e
+- 
+- l
+- e
+- v
+- e
+- l
+- 
+- 1
+- 0
+- 1
+- 
+- a
+- n
+- d
+- 
+- 1
+- 0
+- 2
+- 
+- b
+- e
+- h
+- a
+- v
+- i
+- o
+- u
+- r
+- 
+- i
+- s
+- 
+- f
+- r
+- o
+- m
+- 
+- r
+- e
+- a
+- d
+- i
+- n
+- g
+- 
+- t
+- h
+- e
+- 
+- c
+- o
+- d
+- e
+- .
+- 
+- I
+- 
+- d
+- i
+- d
+- 
+- n
+- o
+- t
+- 
+- c
+- h
+- e
+- c
+- k
+- :
+- 
+- t
+- h
+- e
+- 
+- '
+- t
+- h
+- r
+- e
+- e
+- 
+- o
+- f
+- 
+- f
+- o
+- u
+- r
+- 
+- o
+- u
+- t
+- s
+- i
+- d
+- e
+- 
+- l
+- i
+- s
+- t
+- s
+- '
+- 
+- s
+- o
+- u
+- r
+- c
+- e
+- s
+- 
+- o
+- n
+- 
+- t
+- h
+- e
+- i
+- r
+- 
+- p
+- a
+- g
+- e
+- s
+- ;
+- 
+- t
+- h
+- e
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- h
+- a
+- r
+- d
+- 
+- h
+- a
+- c
+- k
+- s
+- '
+- 
+- f
+- a
+- n
+- -
+- s
+- i
+- t
+- e
+- 
+- t
+- e
+- a
+- m
+- s
+- ;
+- 
+- t
+- h
+- e
+- 
+- r
+- e
+- s
+- e
+- a
+- r
+- c
+- h
+- 
+- p
+- a
+- p
+- e
+- r
+- '
+- s
+- 
+- '
+- n
+- o
+- 
+- h
+- a
+- c
+- k
+- 
+- f
+- a
+- d
+- e
+- s
+- 
+- i
+- t
+- s
+- 
+- h
+- e
+- l
+- p
+- '
+- ;
+- 
+- t
+- h
+- e
+- 
+- s
+- i
+- m
+- u
+- l
+- a
+- t
+- o
+- r
+- '
+- s
+- 
+- e
+- f
+- f
+- o
+- r
+- t
+- 
+- v
+- a
+- l
+- u
+- e
+- s
+- 
+- a
+- t
+- 
+- L
+- e
+- a
+- g
+- u
+- e
+- 
+- (
+- r
+- e
+- a
+- l
+- -
+- t
+- e
+- a
+- m
+- 
+- s
+- h
+- a
+- p
+- e
+- s
+- 
+- c
+- a
+- r
+- r
+- y
+- 
+- t
+- h
+- e
+- m
+- ,
+- 
+- b
+- u
+- t
+- 
+- a
+- 
+- l
+- e
+- v
+- e
+- l
+- -
+- 1
+- 0
+- 0
+- 
+- t
+- e
+- a
+- m
+- 
+- w
+- o
+- u
+- l
+- d
+- 
+- l
+- i
+- k
+- e
+- l
+- y
+- 
+- h
+- a
+- v
+- e
+- 
+- m
+- o
+- r
+- e
+- )
+- ;
+- 
+- w
+- h
+- e
+- t
+- h
+- e
+- r
+- 
+- F
+- e
+- e
+- b
+- a
+- s
+- 
+- o
+- r
+- 
+- H
+- a
+- p
+- p
+- i
+- n
+- y
+- 
+- c
+- a
+- n
+- 
+- e
+- v
+- o
+- l
+- v
+- e
+- 
+- i
+- n
+- 
+- g
+- a
+- m
+- e
+- ;
+- 
+- t
+- h
+- e
+- 
+- c
+- a
+- l
+- i
+- b
+- r
+- a
+- t
+- i
+- o
+- n
+- 
+- h
+- e
+- a
+- t
+- m
+- a
+- p
+- s
+- .
+- 
+- G
+- a
+- m
+- e
+- F
+- A
+- Q
+- s
+- 
+- r
+- e
+- f
+- u
+- s
+- e
+- d
+- 
+- a
+- 
+- d
+- i
+- r
+- e
+- c
+- t
+- 
+- r
+- e
+- a
+- d
+- 
+- (
+- 4
+- 0
+- 3
+- )
+- .
+- 
+- O
+- n
+- e
+- 
+- l
+- e
+- v
+- e
+- l
+- _
+- c
+- u
+- r
+- v
+- e
+- .
+- p
+- y
+- 
+- -
+- -
+- h
+- e
+- l
+- p
+- 
+- c
+- a
+- l
+- l
+- 
+- r
+- a
+- n
+- 
+- w
+- i
+- t
+- h
+- o
+- u
+- t
+- 
+- -
+- B
+- 
+- a
+- n
+- d
+- 
+- m
+- a
+- y
+- 
+- h
+- a
+- v
+- e
+- 
+- l
+- e
+- f
+- t
+- 
+- a
+- n
+- 
+- i
+- g
+- n
+- o
+- r
+- e
+- d
+- 
+- _
+- _
+- p
+- y
+- c
+- a
+- c
+- h
+- e
+- _
+- _
+- 
+- u
+- n
+- d
+- e
+- r
+- 
+- a
+- g
+- e
+- n
+- t
+- s
+- /
+- o
+- r
+- c
+- h
+- e
+- s
+- t
+- r
+- a
+- t
+- o
+- r
+- ;
+- 
+- n
+- o
+- 
+- t
+- r
+- a
+- c
+- k
+- e
+- d
+- 
+- f
+- i
+- l
+- e
+- 
+- w
+- a
+- s
+- 
+- c
+- h
+- a
+- n
+- g
+- e
+- d
+- .
+- 
+- g
+- i
+- t
+- 
+- s
+- t
+- a
+- t
+- u
+- s
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- u
+- n
+- t
+- r
+- a
+- c
+- k
+- e
+- d
+- 
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- 
+- f
+- i
+- l
+- e
+- s
+- 
+- u
+- n
+- d
+- e
+- r
+- 
+- a
+- g
+- e
+- n
+- t
+- s
+- /
+- w
+- o
+- r
+- k
+- /
+- i
+- d
+- e
+- a
+- s
+- -
+- 1
+- /
+- 
+- t
+- h
+- a
+- t
+- 
+- a
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- m
+- i
+- n
+- e
+- .

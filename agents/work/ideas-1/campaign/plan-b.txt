@@ -1,0 +1,30 @@
+# Direction B, for: python3 agents/orchestrator/level_curve.py --plan THIS
+# name, after Badge, trainers, Pokemon each, their level, share that is required
+# The tool cannot move Juan: it counts arc 2 as "after Badge 7" and still holds Juan's Gym, Victory Road,
+# the 12 grunts and the 8 rematches at today's levels. Rows marked stand-in add those fights again at B's levels.
+# Arc 1, one seeding chapter in the thin stretch
+Mirage Tower, 4, 6, 3, 33, 0.5
+# Arc 2, "The Mending": after the storm, before Juan
+Harbour, 7, 4, 4, 58, 0.5
+Seal 1 road, 7, 12, 4, 60, 0.5
+Seal 1 captain, 7, 1, 6, 62, 1.0
+Seal 2 road, 7, 12, 4, 64, 0.5
+Seal 2 captain, 7, 1, 6, 66, 1.0
+Seal 3 road, 7, 12, 4, 68, 0.5
+Seal 3 captain, 7, 1, 6, 70, 1.0
+Machine rooms, 7, 14, 4, 73, 0.5
+Rival and Matt, 7, 2, 6, 76, 1.0
+Storm caves, 7, 12, 4, 78, 0.5
+Tabitha and Shelly 1, 7, 2, 6, 80, 1.0
+The deep seal, 7, 10, 4, 82, 0.5
+Shelly and Tabitha 2, 7, 2, 6, 84, 1.0
+# optional: seven Leaders' rematches in three tiers before Juan (existing ids ROXANNE_2 to _4 and so on)
+Leaders tier 1, 7, 7, 6, 66, 0.0
+Leaders tier 2, 7, 7, 6, 74, 0.0
+Leaders tier 3, 7, 7, 6, 82, 0.0
+# after Juan (stand-ins for today's fights raised to B's levels, and the last tier)
+Juan's Gym raised (stand-in), 8, 10, 3, 84, 0.5
+Juan raised (stand-in), 8, 1, 6, 86, 1.0
+Victory Road raised (stand-in), 8, 12, 3, 86, 0.5
+Wally and rival raised (stand-in), 8, 2, 6, 89, 1.0
+Leaders tier 4, 8, 8, 6, 88, 0.0

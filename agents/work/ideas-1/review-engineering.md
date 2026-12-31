@@ -1,0 +1,1079 @@
+# Review of [`proposals-engineering.md`](proposals-engineering.md): the evidence
+
+Seat `engineering.code-reviewer`, round ideas-1, step `review`, Dec 31, 2026. The reviewer's own words, written out by the orchestrator from its report. No verdict here is an approval: `accept` says a proposal is fit to be put to the owner.
+
+## Summary
+
+Seven proposals reviewed by reading code and pages; nothing built or run. One is fit to go to QA (one home per topic). Six need revision. The largest errors:
+
+1. Gates: the story check already tests, through Next Step, the flags that open the Route 119 bridge and the sea east of Lilycove, so half of the proposed "Accepted when" holds today. Fortree's Kecleon gate is missed.
+2. Base: tag expansion/1.18.1 exists (Dec 31, 11:18 UTC). checks.md is wrong here, and the proposal follows it.
+3. Updates: the "add only at the end" rule is credited to Pokémon World; the cited page has no such rule. A new flag normally takes a free slot mid-range, so the stated test rule is wrong for flags. It adds a check, so it needs the owner's yes.
+4. Old saves: the paths omit the main menu, New Game and tests; a v1.0 champion would lose New Game+ carry-over, which is not said.
+5. Caves: time-of-day colours cannot reach underground maps; plain Emerald has the same fog and map type.
+6. Player documents: the recommended option needs a script and pages outside its paths.
+
+Proposals 1, 6 and 7 all edit README.md, so their tickets cannot run side by side.
+
+## Verdicts
+
+| Proposal | Verdict | Why |
+|---|---|---|
+| A saved game of version 1.0 is told that the next version starts anew, instead of being loaded wrongly | revise | The problem is real and the zero-bytes premise holds by code reading. Must fix: the paths omit the files that show Continue and write the number, and the tests; the loss of New Game+ carry-over for a finished v1.0 save is not stated. |
+| The gates of the main road open in the story check from the state a player really has | revise | Two of the four flags are already tested by the story check, the acceptance criterion is partly met today, and at least one main-road gate (Fortree's Kecleon) is missing. |
+| The inner rooms of Terra Cave and Marine Cave are washed out: walls and floor are hard to tell apart | revise | The reports and pictures are true, but the time-of-day question is already answered by the code, and the acceptance line does not separate today's picture from a fixed one. |
+| From the next version's release on, an update cannot quietly move what a save holds | revise | The gap is real. The test rule is wrong for flags, trainer ids and layout ids are left out, an outside rule is misattributed, and a new check needs the owner's yes. |
+| Each topic of design and story has one home before the campaign is rewritten | accept | The double telling is real (audit, confirmed by its checker), the paths are right, the test is clear and docs_check.py runs clean today. Two small wording points are in the findings. |
+| What a player finds beside the next version: a word on saves, what is new, pictures, and how much reference | revise | The three options are sound, but the recommended option 2 has no paths for its script and pages, and its acceptance checks one type of 18 by hand. |
+| The documents name the state of the base the game stands on, and the base's later battle fixes are listed against it | revise | Its central premise is false: tag 1.18.1 exists upstream. The size and scope of the fix list are also wrong. |
+
+## Findings
+
+- **must-fix**, Say what is really missing: walking through the barrier after the flag (objects, metatiles) for Route 119 and Lilycove, and both flag and walk for Route 110 (Museum) and Juan's door (FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, set only after talking to Maxie and Archie). Rewrite 'Accepted when' so each step fails for something that passes today.: Gates: the story check already tests that the flags opening Route 119 and the sea east of Lilycove get set by their scenes. The proposal says such a door would pass every check. Evidence: tests/play/story_check.py NEXT_STEP (lines 162-206): SHELLY_WEATHER_INSTITUTE ends on FLAG_HIDE_ROUTE_119_TEAM_AQUA ('The bridge by the INSTITUTE is free') and MATT on FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE ('The sea is open'). boss() wins the fight and calls next_step(), which leaves that one step as the scene's script left it. people() restores the Aqua flag (line 1333) before the bosses. So removing the setflag line should fail the check today. Read, not run.
+- **must-fix**, Derive the list from the gate rows of app/src/monotype/data/quests.h and mark each row held or not held before choosing steps.: The list of unheld gates is presented as complete and is not. Evidence: app/data/maps/FortreeCity/map.json:118 FLAG_HIDE_FORTREE_CITY_KECLEON blocks the Gym; sStorySteps has FLAG_RECEIVED_DEVON_SCOPE and FLAG_KECLEON_FLED_FORTREE, neither is in NEXT_STEP, and grep for Kecleon in story_check.py finds nothing. Route 112's Magma grunts and the Jagged Pass emblem door are not named in the check either. The audit said 'most road blocks' and gave four as examples.
+- **must-fix**, Compare against the tag, reword option 3 (the tag can be taken now), and date the changelog.: Base: a tag 1.18.1 exists upstream. The proposal (and checks.md, on which it rests) says none does, and offers option 3 'once it exists'. Evidence: git ls-remote --tags lists refs/tags/expansion/1.18.1 (c64fd307); its commit is '1.18.1 Release', 2026-12-31 12:18 +0100, with EXPANSION_TAGGED_RELEASE TRUE. It predates the research paper (13:23 UTC), which was right. The round's rule that checks.md wins does not hold on this point; the orchestrator should correct checks.md.
+- **should-fix**, List all Fixed entries (overworld and crash fixes too). In the option to take only some, count fixes that touch anything a player or a foe can use, not only what a player can have.: Base: the fix list is larger and wider than 'about 40 battle fixes', and more than one fix is missing here. Evidence: The 1.18.1 changelog's Fixed bullets: 32 battle, 10 overworld, 5 general, 2 Pokemon, plus docs, test and sprite entries. Of the src/data/include files changed between tags 1.18.0 and 1.18.1, 12 are byte-identical to 1.18.1 in app/, 12 are still the 1.18.0 version and 37 differ from both (hack edits or partial). So at least 12 files lack upstream changes. Which entries they are was not mapped.
+- **note**, Say Water.: The proposal says no paper says which types can obtain Palafin. Evidence: research/bugs-engine.md says it would touch Water runs; SPECIES_FINIZEN is in the [TYPE_WATER] list of app/src/monotype/data/wild_lists.h and in exchange.h:512.
+- **must-fix**, Attribute it to Super Emerald and the researcher, or drop it.: Updates: the rule 'add only at the end, zero means not yet' is credited to Pokemon World and cited to its releases page. It is not there. Evidence: The releases page states no such rule (fetched), and grep of its RELEASING.md finds none. In research/bugs-engine.md 'append only' belongs to Super Emerald (table row 'Append only' and row 2), and 'let zero mean not yet' is the researcher's own lesson.
+- **must-fix**, Test rule: every named number keeps its value; a free slot may be taken; an id may not be reused. Add trainer ids and layout ids, and state whether species, items and moves are in or out.: Updates: 'adding at the end passes, a change in the middle fails' is wrong for flags and variables, and the list of saved numbers is incomplete. Evidence: New flags are made by renaming an UNUSED slot in the middle of the range (app/include/constants/flags.h; campaign-facts.md 'New flag: an unused one'). Trainer ids are left out although audit finding 7 names them. SaveBlock1 also stores mapLayoutId (global.h:1134), read as gMapLayouts[id - 1] (overworld.c:619), so a layout inserted in layouts.json moves saved places. Species, item and move ids were not considered.
+- **must-fix**, Set needs_owner: yes and add the plain question.: Updates: marked needs_owner: no, but it adds a check. Evidence: CLAUDE.md, 'Who decides': a follow-up ticket that changes a rule, a check or the push gate waits for the owner. This test will fail other people's changes.
+- **must-fix**, Add app/src/main_menu.c, app/src/new_game.c, the file holding the message and tests/unit or tests/play.: Old saves: the paths cannot deliver the change. Evidence: Continue is offered in app/src/main_menu.c (Task_MainMenuCheckSaveFile switches on gSaveFileStatus). New Game clears SaveBlock3 in app/src/new_game.c (ClearSav3), so the number must be written there. The acceptance asks for a unit test or play step, and no tests/ path is listed.
+- **must-fix**, State the loss in the What and in the owner's question, or name a carry-over of the finished-types record as a further option.: Old saves: a finished v1.0 save loses New Game+ (finished types, Pokedex, play time, trainer ID), and the proposal does not say so. Evidence: New Game+ is started only from a continued save (data/scripts/monotype_story.inc:247) and carries these over (new_game.c:177-213). With no Continue it cannot be reached. direction.md asks to preserve New Game+ unless a proposal addresses it.
+- **should-fix**, Require a marker value at an offset that was zero in v1.0 and stays put through later layout changes; reuse the existing overwrite warning; do not fake the empty status without saying what else it changes.: Old saves: the number needs a fixed place and value, and part of the promised behaviour already exists. Evidence: v1.0 uses bytes 0-3 of SaveBlock3; HandleWriteSector zeros each sector, so only bytes beyond 4 are zero in an old save (confirmed by reading, not tested). The start menu already warns before overwriting a different save file (start_menu.c: gDifferentSaveFile, gText_DifferentSaveFile). Treating an old save as SAVE_STATUS_EMPTY would also trigger RtcReset (new_game.c).
+- **should-fix**, The README and release words should say: in-game save only, do not load old save states, keep a copy of the .sav.: Old saves: emulator save states are not considered. A v1.0 state loaded in the new ROM never passes through the title menu, so no version check can speak. Evidence: No mention in the proposal or in proposal 6's word on saves. Super Emerald's thread (seen through search) asks players to save in-game and back up the .sav before updating.
+- **should-fix**, Drop 'by day and by night'. Expect the base to look the same, so put the owner's three choices first, with one comparison picture.: Caves: the time-of-day question is already answered, and the day/night pictures prove nothing. Evidence: app/src/overworld.c:1781 MapHasNaturalLight is true only for town, city, route and ocean route; both maps are MAP_TYPE_UNDERGROUND. pret's pokeemerald has the same WEATHER_FOG_HORIZONTAL and map type for both rooms, and the same fog blend (12, 8, 3); ours adds only a shadow colour call. Tilesets and palettes were not compared, and no base picture was taken.
+- **should-fix**, Accept against a side-by-side with the entrance room chosen by the owner, or a named contrast measure; take a Terra Cave picture.: Caves: 'an inspector tells wall from floor' may already pass today, and only one of the two rooms has a picture. Evidence: In fire-average-1-r4s/shots/bug-18.png and ground-average-2-r4s/shots/bug-15.png (both MarineCave_End 20,4) the wall columns can be made out, faintly. The pictures are clearly washed out. No Terra Cave picture was found among these.
+- **must-fix**, Add the script and page paths (or make option 2 its own ticket) and require a script check of all 18 pages against the game's files.: Player documents: option 2, the recommended one, needs a script and 18 pages, but paths lists only README.md, and its check covers one type by hand. Evidence: proposals-engineering.md, sixth section: 'paths: README.md'; 'the page of one type was compared by hand'. Wild lists and boss teams differ for all 18.
+- **note**, Write three posts by three posters.: Player documents: 'one poster finds documents hard to find and wants everything inside the game' merges two posters. Evidence: Smogon page 480: #11,992 (KalosianPorygon) says documentation can be hard to find; #11,997 (Siggu) wants all information in the game; #11,993 also complains of poor documentation.
+- **note**, Reword the sentence and include the step 14 fix in the ticket.: One home per topic: the scene counts (13, 19, 72) are offered as how often these topics are rewritten. They count scenes each direction touches, and are a judgement. The audit also notes the two pages do not wholly agree (STORY step 14 omits the guardian's minimum level). Evidence: campaign-facts.md section 4; audit/docs-for-the-design-phase.md row 32.
+- **note**, Drop the remark and correct checks.md.: Gates: the proposal repeats that the checker corrected Pokemon World's run counts, but 438/438 and 406/406 are on the cited README. Evidence: curl of test/overworld/world-playthrough/README.md, lines 146 and 167-168; 240/240 and 232/232 are the first runs.
+- **note**, Run their tickets one after another.: Proposals 1, 6 and 7 all list README.md. Evidence: Their paths lines.
+
+## Own research
+
+- pokeemerald MarineCave_End and TerraCave_End map.json, <https://raw.githubusercontent.com/pret/pokeemerald/master/data/maps/MarineCave_End/map.json> (direct): The plain game has the same fog and underground map type in both rooms (TerraCave_End read at its sibling address) 
+- pokeemerald field_weather_effect.c, <https://raw.githubusercontent.com/pret/pokeemerald/master/src/field_weather_effect.c> (direct): Fog blend values of the plain game 
+- pokeemerald-expansion tag expansion/1.18.1 and its changelog, <https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/expansion/1.18.1/docs/changelogs/1.18.x/1.18.1.md> (direct): Tag exists; count of fixes; file comparison with app/ (tags fetched with git into a scratch folder) 
+- Pokemon World releases, <https://github.com/evilchinesefood/PKMN-World/releases> (direct): Refusal of old saves confirmed; no append-only rule found 
+- Pokemon World release rules, <https://raw.githubusercontent.com/evilchinesefood/PKMN-World/master/RELEASING.md> (direct): Save change leads the notes; no append-only rule; rollback words warn that New Game erases the old save 
+- Pokemon World world-playthrough README, <https://raw.githubusercontent.com/evilchinesefood/PKMN-World/master/test/overworld/world-playthrough/README.md> (direct): Run counts 438/438 and 406/406 are on the page 
+- Pokemon World pull request 358, <https://github.com/evilchinesefood/PKMN-World/pull/358> (direct): Eleven blockers, League door and save in a cleared room confirmed 
+- Pokemon Super Emerald thread post, <https://www.pokecommunity.com/threads/pok%C3%A9mon-super-emerald-gba-an-adventure-across-hoenn-johto-kanto-the-sevii-islands-and-sinnoh.544663/post-11019761> (search): Advice to save in-game and back up the .sav before updating 
+- Smogon, Unpopular opinions, page 480, <https://www.smogon.com/forums/threads/unpopular-opinions.3530232/page-480> (direct): Who said what about hack documentation Three posts: documentation hard to find; poor documentation of changes; wants everything in the game
+- Hackdex FAQ, <https://www.hackdex.app/faq> (direct): Screenshot and AI disclosure rules confirmed 
+
+## Not checked
+
+- N
+- o
+- t
+- h
+- i
+- n
+- g
+- 
+- w
+- a
+- s
+- 
+- b
+- u
+- i
+- l
+- t
+- ,
+- 
+- r
+- u
+- n
+- 
+- o
+- r
+- 
+- p
+- l
+- a
+- y
+- e
+- d
+- :
+- 
+- t
+- h
+- e
+- 
+- g
+- a
+- t
+- e
+- ,
+- 
+- s
+- a
+- v
+- e
+- 
+- a
+- n
+- d
+- 
+- c
+- a
+- v
+- e
+- 
+- c
+- l
+- a
+- i
+- m
+- s
+- 
+- r
+- e
+- s
+- t
+- 
+- o
+- n
+- 
+- r
+- e
+- a
+- d
+- i
+- n
+- g
+- 
+- c
+- o
+- d
+- e
+- .
+- 
+- N
+- o
+- 
+- e
+- m
+- u
+- l
+- a
+- t
+- o
+- r
+- 
+- p
+- i
+- c
+- t
+- u
+- r
+- e
+- 
+- o
+- f
+- 
+- p
+- l
+- a
+- i
+- n
+- 
+- E
+- m
+- e
+- r
+- a
+- l
+- d
+- 
+- o
+- r
+- 
+- o
+- f
+- 
+- T
+- e
+- r
+- r
+- a
+- 
+- C
+- a
+- v
+- e
+- ;
+- 
+- t
+- i
+- l
+- e
+- s
+- e
+- t
+- s
+- 
+- a
+- n
+- d
+- 
+- p
+- a
+- l
+- e
+- t
+- t
+- e
+- s
+- 
+- o
+- f
+- 
+- t
+- h
+- e
+- 
+- t
+- w
+- o
+- 
+- r
+- o
+- o
+- m
+- s
+- 
+- n
+- o
+- t
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- d
+- .
+- 
+- W
+- h
+- e
+- t
+- h
+- e
+- r
+- 
+- t
+- h
+- e
+- 
+- P
+- a
+- l
+- a
+- f
+- i
+- n
+- 
+- f
+- a
+- u
+- l
+- t
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- h
+- e
+- r
+- e
+- ,
+- 
+- a
+- n
+- d
+- 
+- w
+- h
+- i
+- c
+- h
+- 
+- c
+- h
+- a
+- n
+- g
+- e
+- l
+- o
+- g
+- 
+- e
+- n
+- t
+- r
+- i
+- e
+- s
+- 
+- m
+- a
+- t
+- c
+- h
+- 
+- t
+- h
+- e
+- 
+- 1
+- 2
+- 
+- f
+- i
+- l
+- e
+- s
+- 
+- s
+- t
+- i
+- l
+- l
+- 
+- a
+- t
+- 
+- 1
+- .
+- 1
+- 8
+- .
+- 0
+- ,
+- 
+- w
+- e
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- w
+- o
+- r
+- k
+- e
+- d
+- 
+- o
+- u
+- t
+- .
+- 
+- T
+- h
+- e
+- 
+- c
+- l
+- a
+- i
+- m
+- 
+- t
+- h
+- a
+- t
+- 
+- t
+- h
+- e
+- 
+- t
+- r
+- a
+- i
+- n
+- e
+- r
+- 
+- l
+- i
+- m
+- i
+- t
+- 
+- r
+- i
+- s
+- e
+- s
+- 
+- u
+- n
+- d
+- e
+- r
+- 
+- e
+- a
+- c
+- h
+- 
+- o
+- f
+- 
+- d
+- i
+- r
+- e
+- c
+- t
+- i
+- o
+- n
+- s
+- 
+- A
+- ,
+- 
+- B
+- 
+- a
+- n
+- d
+- 
+- C
+- 
+- w
+- a
+- s
+- 
+- n
+- o
+- t
+- 
+- c
+- h
+- e
+- c
+- k
+- e
+- d
+- 
+- i
+- n
+- 
+- t
+- h
+- e
+- 
+- d
+- i
+- r
+- e
+- c
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- p
+- e
+- r
+- s
+- .
+- 
+- T
+- h
+- e
+- 
+- t
+- w
+- e
+- l
+- v
+- e
+- 
+- d
+- o
+- u
+- b
+- l
+- e
+- d
+- 
+- t
+- o
+- p
+- i
+- c
+- s
+- 
+- w
+- e
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- r
+- e
+- -
+- r
+- e
+- a
+- d
+- 
+- o
+- n
+- e
+- 
+- b
+- y
+- 
+- o
+- n
+- e
+- .
+- 
+- C
+- r
+- o
+- s
+- s
+- r
+- o
+- a
+- d
+- s
+- ,
+- 
+- P
+- r
+- o
+- j
+- e
+- c
+- t
+- D
+- i
+- t
+- t
+- o
+- ,
+- 
+- P
+- o
+- l
+- i
+- s
+- h
+- e
+- d
+- 
+- C
+- r
+- y
+- s
+- t
+- a
+- l
+- ,
+- 
+- E
+- m
+- e
+- r
+- a
+- l
+- d
+- 
+- L
+- e
+- g
+- a
+- c
+- y
+- ,
+- 
+- P
+- o
+- k
+- é
+- C
+- o
+- m
+- m
+- u
+- n
+- i
+- t
+- y
+- '
+- s
+- 
+- r
+- u
+- l
+- e
+- s
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- o
+- w
+- n
+- e
+- r
+- '
+- s
+- 
+- t
+- w
+- o
+- 
+- v
+- o
+- i
+- c
+- e
+- s
+- 
+- b
+- e
+- y
+- o
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- l
+- i
+- n
+- e
+- s
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- e
+- d
+- 
+- w
+- e
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- r
+- e
+- o
+- p
+- e
+- n
+- e
+- d
+- ;
+- 
+- g
+- b
+- a
+- t
+- e
+- m
+- p
+- 
+- r
+- e
+- f
+- u
+- s
+- e
+- d
+- 
+- t
+- h
+- e
+- 
+- r
+- e
+- a
+- d
+- e
+- r
+- 
+- (
+- 4
+- 0
+- 3
+- )
+- .
+- 
+- M
+- y
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- e
+- s
+- 
+- f
+- o
+- u
+- n
+- d
+- 
+- n
+- o
+- 
+- p
+- l
+- a
+- y
+- e
+- r
+- s
+- '
+- 
+- v
+- i
+- e
+- w
+- 
+- o
+- n
+- 
+- p
+- u
+- b
+- l
+- i
+- s
+- h
+- i
+- n
+- g
+- 
+- b
+- o
+- s
+- s
+- 
+- t
+- e
+- a
+- m
+- s
+- 
+- a
+- n
+- d
+- 
+- n
+- o
+- 
+- o
+- t
+- h
+- e
+- r
+- 
+- r
+- e
+- p
+- o
+- r
+- t
+- 
+- o
+- f
+- 
+- t
+- h
+- e
+- 
+- w
+- h
+- i
+- t
+- e
+- 
+- c
+- a
+- v
+- e
+- s
+- .
+- 
+- N
+- o
+- 
+- t
+- i
+- c
+- k
+- e
+- t
+- 
+- o
+- r
+- 
+- b
+- o
+- a
+- r
+- d
+- 
+- f
+- i
+- l
+- e
+- 
+- w
+- a
+- s
+- 
+- t
+- o
+- u
+- c
+- h
+- e
+- d
+- ;
+- 
+- t
+- h
+- e
+- 
+- o
+- n
+- l
+- y
+- 
+- w
+- r
+- i
+- t
+- e
+- s
+- 
+- w
+- e
+- r
+- e
+- 
+- a
+- 
+- b
+- a
+- r
+- e
+- 
+- g
+- i
+- t
+- 
+- f
+- e
+- t
+- c
+- h
+- 
+- a
+- n
+- d
+- 
+- t
+- e
+- m
+- p
+- o
+- r
+- a
+- r
+- y
+- 
+- f
+- i
+- l
+- e
+- s
+- 
+- i
+- n
+- 
+- t
+- h
+- e
+- 
+- s
+- c
+- r
+- a
+- t
+- c
+- h
+- 
+- f
+- o
+- l
+- d
+- e
+- r
+- .
+- 
+- T
+- h
+- e
+- 
+- r
+- e
+- p
+- o
+- s
+- i
+- t
+- o
+- r
+- y
+- 
+- a
+- l
+- r
+- e
+- a
+- d
+- y
+- 
+- h
+- a
+- d
+- 
+- u
+- n
+- t
+- r
+- a
+- c
+- k
+- e
+- d
+- 
+- f
+- i
+- l
+- e
+- s
+- 
+- (
+- a
+- g
+- e
+- n
+- t
+- s
+- /
+- w
+- o
+- r
+- k
+- /
+- i
+- d
+- e
+- a
+- s
+- -
+- 1
+- /
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- /
+- ,
+- 
+- p
+- r
+- o
+- p
+- o
+- s
+- a
+- l
+- s
+- -
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- -
+- a
+- .
+- m
+- d
+- )
+- 
+- t
+- h
+- a
+- t
+- 
+- a
+- r
+- e
+- 
+- n
+- o
+- t
+- 
+- m
+- i
+- n
+- e
+- .

@@ -1,0 +1,1214 @@
+# Review of [`proposals-player-experience.md`](proposals-player-experience.md): the evidence
+
+Seat `engineering.code-reviewer`, round ideas-1, step `review`, Dec 31, 2026. The reviewer's own words, written out by the orchestrator from its report. No verdict here is an approval: `accept` says a proposal is fit to be put to the owner.
+
+## Summary
+
+I checked the seven player-experience proposals against the repository and against round 4's hint requests. One (QUESTS named early) is fit to go to QA; six need revision. None has a wrong approach as a whole.
+
+The main faults:
+- The levels proposal relies on a mentor in the League hall who does not exist; the line cited is QUESTS text. Next Step also has no row for four rival fights, and trial guardians have no fixed level.
+- In the demands proposal, every legendary place and rematch opens only at Badge 8, when Juan already tells the demands. The 61 legend and gate hint requests I matched all ask where or how.
+- The line check would miss a live fault: in-game trades print "a ODDISH", "a ELECTRIKE" and "a EKANS" today. That is worth its own ticket.
+- Several path lists leave out the files that must change.
+- The mentor pool is under-costed and leaves out the trial calls and storm line that it names.
+
+A verdict says only whether a proposal is fit to be decided on. Nothing was built, run in a game, or changed.
+
+## Verdicts
+
+| Proposal | Verdict | Why |
+|---|---|---|
+| The rules a player plans by are told inside the game, in one place that can be read again | revise | Must-fix: the paths miss app/src/monotype/mentor.c and app/include/constants/monotype_quests.h, without which a QUESTS entry cannot be added. Should-fix: the claim that only the aide explains the exchange is false. |
+| Before each required boss that is not a Gym, the League among them, the game tells its highest level | revise | Must-fix: there is no mentor in the League hall. Option 2 cannot reach the Rustboro, Route 110, Route 119 and Lilycove rival fights, which have no Next Step row. 'Each required boss' includes trial guardians with no fixed level, so the acceptance test cannot be met as written. |
+| What the story demands is said when its first piece opens, with the reason | revise | Must-fix: for the League's demands, today's game already does what option 1 asks. The evidence offered for late telling does not show it. The paths miss files that hold the texts. The trials half stands. |
+| A check builds every line of the hack for all 18 types and both rivals, and fails on a wrong article or a line too wide | revise | Must-fix: the article check covers only the generators' strings, so it misses wrong articles that show today in the in-game trade lines. The title promises every line of the hack. |
+| Before a chapter is written: a writer's sheet of the voices as they are, and a list of Emerald's lines left around each rewritten scene | revise | Must-fix: the paths name neither deliverable, the writer's page or the read-only script. The evidence and approach hold. |
+| QUESTS and its Next Step are named in the first hour | accept | The gap is real: no early scene names QUESTS. Option 1 is cheap and testable. Should-fix items on paths and on one precedent the researcher missed do not change the choice the owner is offered. |
+| The mentor's repeated talk: one shared body, and each mentor's own first line that says who is speaking | revise | Must-fix: 108 lines cannot serve both the advice before a Gym and the talk after a loss. The trial calls and storm line named under What are in neither the option nor the paths. |
+
+## Findings
+
+- **must-fix**, Before each required boss that is not a Gym, the League among them, the game tells its highest level: Levels proposal: 'In the League's hall the mentor says only to stock up on Revives' is false, and option 2 builds on 'the League's hall mentor' saying the five aces' levels. No such mentor exists. Evidence: app/src/monotype/mentor.c line 504 is inside BufferLeagueStep, commented 'The quest log's next step inside the POKéMON LEAGUE'. It is QUESTS text. A grep for Mentor in app/data/maps/EverGrandeCity*/scripts.inc finds only the Ever Grande Pokemon Center.
+- **must-fix**, Before each required boss that is not a Gym, the League among them, the game tells its highest level: Levels proposal: option 2 puts the level on 'the Next Step line of the step that leads to a required boss'. Four rival fights have no such step, so they stay untold. Trial guardians are required but have no fixed highest level. The acceptance test ('walks every required boss') therefore cannot pass. Evidence: app/src/monotype/data/quests.h has rival rows only for Route 103 and Victory Road, none for Rustboro, Route 110, Route 119 or Lilycove. docs/DESIGN.md, 'Three trials': a guardian meets the player at the party's average level (25, 36 or 46 at least). The proposal should list which bosses it covers and say what happens to the others.
+- **should-fix**, Before each required boss that is not a Gym, the League among them, the game tells its highest level: Levels proposal: 'Not verified: whether a boss's highest level differs by type' can be answered now. It does, for the League and the Gyms. The number for the League therefore differs per type, and no function computes the League's number for a text today. Evidence: app/src/monotype/monotype.c lines 624 to 647 (GetMonotypeBossLevelShift: sLeagueLevelShifts[i][type], sGymLevelShifts, levelUpTypes). The Gym guide's number comes from GetGymAce in loss.c, which takes a Gym index only.
+- **should-fix**, Before each required boss that is not a Gym, the League among them, the game tells its highest level: Levels proposal: 'No hack was found that tells the level after the eighth Badge' misses a counterexample. Radical Red 4.1 is reported to show the live level cap in its Stat Scanner, the Elite Four's included. This is one third-party walkthrough, and it shows a cap, which this game does not have. Evidence: https://pokefirered.com/pokemon-radical-red-walkthrough/ (fetched): 'The Stat Scanner shows the live value, which is the number to trust.' It offers a fourth design: a readout the player can open, instead of speech.
+- **must-fix**, What the story demands is said when its first piece opens, with the reason: Demands proposal, League half: option 1 asks that the demands be told 'no later than the first legendary place or the first rematch a player can reach'. Today every one of those opens only with Badge 8, the moment Juan tells the demands. The option would change nothing there, and 'learns there what was needed three Badges ago' does not apply to the League. Evidence: app/src/braille_puzzles.c line 98 (the Sealed Chamber opens the ruins only with FLAG_BADGE08_GET); the Gym scripts have goto_if_unset FLAG_BADGE08_GET to NoRematch; CaveOfOrigin_B1F/scripts.inc line 24; docs/STORY.md, steps 26 to 30. Say that the case is only for a new direction that opens pieces earlier, and keep the trials half.
+- **must-fix**, What the story demands is said when its first piece opens, with the reason: Demands proposal: the hint counts do not show that players learn of the demands too late. They show players could not find places. The two code comments offered as earlier play record faults that the same code has since fixed. Evidence: A read-only count over agents/saved_runs/*r4*/hints.md gives 206 hint requests. My word match finds 61 on legends or the gate (the audit's rougher match gave 69). All 61 ask where, which or how, and 59 were sent at 8 Badges, after Juan's speech. The quests.h comment at STEP_TRIALS explains why the trial row with its count was added. The quest_log.c comment explains why LEGENDS was moved under Next Step.
+- **must-fix**, What the story demands is said when its first piece opens, with the reason: Demands proposal: the paths do not hold the texts it would change. Evidence: The paths are monotype_trials.inc, quests.h and story_check.py. The Three Trials and Legends entries are built in app/src/monotype/mentor.c (cases QUEST_TRIALS and QUEST_LEGENDS). The League texts are in SootopolisCity_Gym_1F/scripts.inc and EverGrandeCity/scripts.inc.
+- **should-fix**, What the story demands is said when its first piece opens, with the reason: Demands proposal: option 2 (a QUESTS entry from the first Badge listing everything the League asks) goes against an owner's decision, which the proposal does not say. Option 1 also does not say that the Three Trials entry already appears at the first trial, so only the sentence that the trials are required is missing. Evidence: agents/tickets/archive/TXT-031 (the owner, Dec 28): the Three Trials entry stays hidden until the mentor first speaks of the trials. mentor.c: 'Not listed until the first trial opens'.
+- **must-fix**, A check builds every line of the hack for all 18 types and both rivals, and fails on a wrong article or a line too wide: Line check: the article test runs only over the two generators' strings, and map-script texts get only the width test. Wrong articles that the game shows today in map scripts would pass. This is also a live fault that deserves its own bug ticket. Evidence: RustboroCity_House1/scripts.inc lines 39 and 47 say 'a {STR_VAR_1}'. STR_VAR_1 is the requested species (app/src/trade.c GetInGameTradeSpeciesInfo), taken from gMonotypeEarlyWildMons[type][0]: ODDISH for Grass and ELECTRIKE for Electric. FortreeCity_House1 lines 45 and 60 use [type][1]: EKANS for Poison. Read in the code, not seen on screen.
+- **should-fix**, A check builds every line of the hack for all 18 types and both rivals, and fails on a wrong article or a line too wide: Line check: a cheaper way was not considered, and the size 'small' is doubtful. The generators wrap by 34 characters and know no pixel widths, and they are run by hand, not by the build. The hand-written C strings in mentor.c and quests.h are also outside the check. Evidence: tests/unit/monotype.c already has TextFits (GetStringWidth, 208 pixels) and a test that builds every story line for every type (line 2466). Adding an article scan there reuses both. Also, TXT-035 (branch t/TXT-035) edits monotype_boss_text.py, so 'First: nothing' should name it.
+- **must-fix**, The rules a player plans by are told inside the game, in one place that can be read again: Rules proposal: the paths cannot deliver a new QUESTS entry. Evidence: Entries are built by BufferMonotypeQuestEntry in app/src/monotype/mentor.c (line 891), and their ids and QUEST_COUNT are in app/include/constants/monotype_quests.h ('the ids are kept in the save'). Neither is listed, and no test file is, although 'Accepted when' asks for a test.
+- **should-fix**, The rules a player plans by are told inside the game, in one place that can be read again: Rules proposal: 'The exchange aide ... is explained only by the aide when spoken to' is false. The case for the pointing line at the catch still holds. Evidence: app/data/scripts/monotype_mentor.inc, Common_Text_LossTrade: 'PROF. BIRCH's aide here will swap three of your others for a new {T}-type partner.' Next Step also tells of the Petalburg aide's gift. The audit's finding 6 names both.
+- **should-fix**, QUESTS and its Next Step are named in the first hour: QUESTS proposal: a Birch line needs files outside the paths. The researcher's 'When a log is introduced: not found' also misses a precedent that supports option 1. Unbound hands over its Mission Log in an early story scene. Evidence: The paths miss the generated app/src/monotype/data/boss_text.h (and, for a new line id, monotype_lines.h and LittlerootTown_ProfessorBirchsLab/scripts.inc) and tests/play/story_check.py. https://unboundwiki.com/walkthrough/part-1/ (a fan wiki, fetched): the player's mother 'also gives you a Mission Log'.
+- **must-fix**, The mentor's repeated talk: one shared body, and each mentor's own first line that says who is speaking: Mentor proposal: 'three openings and three closings ... (108 short lines)' goes before and after a shared body in two different situations, before a Gym and after a loss. One pool cannot fit both, so the cost is likely about double, or the lines must be bland. Evidence: The advice body begins 'Good, I caught you before the GYM.' and ends 'Good luck!' (mentor.c lines 357 to 394), so it already has an opening and a closing. The loss talk (monotype_mentor.inc) is a different talk after a defeat.
+- **must-fix**, The mentor's repeated talk: one shared body, and each mentor's own first line that says who is speaking: Mentor proposal: What names the trial calls and storm lines as shared by all 18, and Expected outcome promises a voiced first line outside the written scenes. The paths cannot reach either. Evidence: The trial calls are in app/data/scripts/monotype_trials.inc (Common_Text_MentorTrialCall). The storm line is MENTOR_STORM in app/dev_scripts/monotype_boss_text.py. Neither file is in the paths.
+- **should-fix**, The mentor's repeated talk: one shared body, and each mentor's own first line that says who is speaking: Mentor proposal: every option 1 talk gets longer (an opening and a closing), while the owner already finds the mentor involved too often. The proposal cites that remark but does not weigh it as a risk of its own change. 'Drawn in turn' also needs a stored or random pick, which is not costed. Evidence: agents/tickets/archive/TXT-031, the owner on Dec 28: the mentor is involved too often; cuts are theirs to pick.
+- **must-fix**, Before a chapter is written: a writer's sheet of the voices as they are, and a list of Emerald's lines left around each rewritten scene: Writer's sheet: the paths name neither the new page nor the new script, so both would be changes outside the ticket. Evidence: The paths are agents/teams/text.md and app/dev_scripts/monotype_boss_text.py. 'Proposed change' asks for 'a page for writers beside the text team's brief' and 'a script that only reads'.
+- **should-fix**, Before a chapter is written: a writer's sheet of the voices as they are, and a list of Emerald's lines left around each rewritten scene: Writer's sheet: the script lists 'every phone call after' a map, but nothing ties a match call to a map. Its own acceptance case includes two such calls. It also does not say how it knows which lines the hack did not write. Evidence: The rival's calls changed by TXT-034 are in app/data/text/match_call.inc (lines 2315 and 2330), which is not a map folder. The proposal should say how calls are matched and against which base commit 'not written by the hack' is judged.
+- **note**, All seven: For all seven: few say what must not change, for example the saved quest ids, the Gym guide's and loss talk's level lines, or story-check scenes that pass today. Three proposals also add to the same files (quests.h and mentor.c), so their tickets cannot be built side by side. Evidence: Only the line check and the writer's sheet say that nothing a player sees changes. The rules, levels and demands proposals all touch Next Step or QUESTS.
+
+## Own research
+
+- Pokemon Unbound walkthrough, part 1, <https://unboundwiki.com/walkthrough/part-1/> (direct): A precedent for introducing a quest log in an early story scene nothing
+- Pokemon Radical Red walkthrough: boss order and level caps, <https://pokefirered.com/pokemon-radical-red-walkthrough/> (direct): A counterexample: the live level cap, the Elite Four's included, readable in the game nothing
+- Pokemon Elite Redux guide and walkthrough: level caps and Gym Leaders, <https://romhackguides.com/hacks/elite-redux/> (direct): Checked whether another hack shows the League's level in the game nothing
+- Elite Redux level caps by Badge, <https://elitereduxdex.com/level-caps> (direct): The same check nothing
+
+## Not checked
+
+- N
+- o
+- 
+- l
+- i
+- n
+- e
+- 
+- w
+- a
+- s
+- 
+- s
+- e
+- e
+- n
+- 
+- o
+- n
+- 
+- s
+- c
+- r
+- e
+- e
+- n
+- :
+- 
+- I
+- 
+- r
+- a
+- n
+- 
+- n
+- o
+- 
+- b
+- u
+- i
+- l
+- d
+- ,
+- 
+- e
+- m
+- u
+- l
+- a
+- t
+- o
+- r
+- ,
+- 
+- s
+- t
+- o
+- r
+- y
+- 
+- c
+- h
+- e
+- c
+- k
+- 
+- o
+- r
+- 
+- u
+- n
+- i
+- t
+- 
+- t
+- e
+- s
+- t
+- ,
+- 
+- s
+- o
+- 
+- t
+- h
+- e
+- 
+- t
+- r
+- a
+- d
+- e
+- -
+- l
+- i
+- n
+- e
+- 
+- a
+- r
+- t
+- i
+- c
+- l
+- e
+- 
+- f
+- a
+- u
+- l
+- t
+- 
+- a
+- n
+- d
+- 
+- a
+- l
+- l
+- 
+- b
+- o
+- x
+- 
+- w
+- i
+- d
+- t
+- h
+- s
+- 
+- r
+- e
+- s
+- t
+- 
+- o
+- n
+- 
+- r
+- e
+- a
+- d
+- i
+- n
+- g
+- 
+- t
+- h
+- e
+- 
+- c
+- o
+- d
+- e
+- .
+- 
+- 
+- O
+- u
+- t
+- s
+- i
+- d
+- e
+- 
+- s
+- o
+- u
+- r
+- c
+- e
+- s
+- :
+- 
+- o
+- f
+- 
+- t
+- h
+- e
+- 
+- r
+- e
+- s
+- e
+- a
+- r
+- c
+- h
+- e
+- r
+- s
+- '
+- 
+- p
+- a
+- g
+- e
+- s
+- 
+- I
+- 
+- r
+- e
+- -
+- r
+- e
+- a
+- d
+- 
+- o
+- n
+- l
+- y
+- 
+- S
+- y
+- v
+- i
+- n
+- 
+- (
+- f
+- o
+- u
+- r
+- 
+- u
+- s
+- e
+- r
+- s
+- 
+- w
+- e
+- r
+- e
+- 
+- s
+- t
+- u
+- c
+- k
+- 
+- o
+- r
+- 
+- a
+- s
+- k
+- i
+- n
+- g
+- ;
+- 
+- o
+- n
+- e
+- 
+- o
+- f
+- 
+- t
+- h
+- e
+- m
+- 
+- a
+- s
+- k
+- e
+- d
+- 
+- a
+- b
+- o
+- u
+- t
+- 
+- t
+- h
+- e
+- 
+- I
+- t
+- e
+- m
+- f
+- i
+- n
+- d
+- e
+- r
+- ,
+- 
+- n
+- o
+- t
+- 
+- w
+- h
+- e
+- r
+- e
+- 
+- t
+- o
+- 
+- g
+- o
+- )
+- ,
+- 
+- W
+- i
+- k
+- i
+- p
+- e
+- d
+- i
+- a
+- 
+- o
+- n
+- 
+- H
+- o
+- p
+- 
+- (
+- h
+- o
+- l
+- d
+- s
+- )
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- E
+- m
+- e
+- r
+- a
+- l
+- d
+- 
+- L
+- e
+- g
+- a
+- c
+- y
+- 
+- d
+- o
+- c
+- u
+- m
+- e
+- n
+- t
+- 
+- (
+- c
+- u
+- t
+- 
+- o
+- f
+- f
+- 
+- b
+- e
+- f
+- o
+- r
+- e
+- 
+- t
+- h
+- e
+- 
+- c
+- h
+- e
+- c
+- k
+- l
+- i
+- s
+- t
+- ,
+- 
+- s
+- o
+- 
+- t
+- h
+- a
+- t
+- 
+- c
+- l
+- a
+- i
+- m
+- 
+- i
+- s
+- 
+- u
+- n
+- c
+- o
+- n
+- f
+- i
+- r
+- m
+- e
+- d
+- )
+- .
+- 
+- I
+- 
+- d
+- i
+- d
+- 
+- n
+- o
+- t
+- 
+- r
+- e
+- -
+- r
+- e
+- a
+- d
+- 
+- t
+- h
+- e
+- 
+- S
+- e
+- a
+- g
+- l
+- a
+- s
+- s
+- 
+- b
+- l
+- o
+- g
+- ,
+- 
+- t
+- h
+- e
+- 
+- E
+- e
+- v
+- e
+- e
+- 
+- E
+- x
+- p
+- o
+- 
+- t
+- h
+- r
+- e
+- a
+- d
+- s
+- ,
+- 
+- M
+- i
+- c
+- r
+- o
+- s
+- o
+- f
+- t
+- '
+- s
+- 
+- g
+- u
+- i
+- d
+- e
+- ,
+- 
+- t
+- h
+- e
+- 
+- n
+- a
+- m
+- e
+- 
+- b
+- o
+- x
+- 
+- p
+- a
+- g
+- e
+- 
+- o
+- r
+- 
+- t
+- h
+- e
+- 
+- P
+- o
+- k
+- e
+- C
+- o
+- m
+- m
+- u
+- n
+- i
+- t
+- y
+- 
+- t
+- h
+- r
+- e
+- a
+- d
+- .
+- 
+- 
+- O
+- w
+- n
+- 
+- s
+- e
+- a
+- r
+- c
+- h
+- e
+- s
+- :
+- 
+- I
+- 
+- f
+- o
+- u
+- n
+- d
+- 
+- n
+- o
+- 
+- e
+- v
+- i
+- d
+- e
+- n
+- c
+- e
+- 
+- e
+- i
+- t
+- h
+- e
+- r
+- 
+- w
+- a
+- y
+- 
+- f
+- o
+- r
+- 
+- a
+- 
+- h
+- a
+- c
+- k
+- 
+- t
+- h
+- a
+- t
+- 
+- s
+- t
+- a
+- t
+- e
+- s
+- 
+- a
+- 
+- g
+- a
+- t
+- e
+- '
+- s
+- 
+- d
+- e
+- m
+- a
+- n
+- d
+- s
+- 
+- i
+- n
+- 
+- t
+- h
+- e
+- 
+- g
+- a
+- m
+- e
+- ,
+- 
+- t
+- e
+- s
+- t
+- s
+- 
+- i
+- t
+- s
+- 
+- t
+- e
+- x
+- t
+- 
+- a
+- c
+- r
+- o
+- s
+- s
+- 
+- i
+- d
+- e
+- n
+- t
+- i
+- t
+- i
+- e
+- s
+- ,
+- 
+- o
+- r
+- 
+- g
+- i
+- v
+- e
+- s
+- 
+- o
+- n
+- e
+- 
+- c
+- o
+- m
+- p
+- a
+- n
+- i
+- o
+- n
+- 
+- m
+- a
+- n
+- y
+- 
+- v
+- o
+- i
+- c
+- e
+- s
+- .
+- 
+- T
+- h
+- e
+- 
+- p
+- o
+- k
+- e
+- r
+- o
+- m
+- w
+- i
+- k
+- i
+- 
+- p
+- a
+- g
+- e
+- 
+- o
+- n
+- 
+- E
+- l
+- i
+- t
+- e
+- 
+- R
+- e
+- d
+- u
+- x
+- 
+- r
+- e
+- f
+- u
+- s
+- e
+- d
+- 
+- t
+- h
+- e
+- 
+- r
+- e
+- a
+- d
+- e
+- r
+- 
+- (
+- 4
+- 0
+- 3
+- )
+- .
+- 
+- 
+- A
+- l
+- s
+- o
+- 
+- n
+- o
+- t
+- 
+- c
+- h
+- e
+- c
+- k
+- e
+- d
+- :
+- 
+- t
+- h
+- e
+- 
+- n
+- a
+- m
+- e
+- 
+- b
+- o
+- x
+- 
+- i
+- n
+- 
+- b
+- a
+- t
+- t
+- l
+- e
+- ,
+- 
+- t
+- h
+- e
+- 
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- 
+- b
+- r
+- i
+- e
+- f
+- '
+- s
+- 
+- b
+- o
+- x
+- 
+- c
+- o
+- u
+- n
+- t
+- s
+- 
+- b
+- e
+- y
+- o
+- n
+- d
+- 
+- i
+- t
+- s
+- 
+- o
+- w
+- n
+- 
+- l
+- i
+- n
+- e
+- s
+- ,
+- 
+- t
+- h
+- e
+- 
+- a
+- u
+- d
+- i
+- t
+- '
+- s
+- 
+- c
+- o
+- u
+- n
+- t
+- s
+- 
+- o
+- f
+- 
+- 5
+- 8
+- 
+- o
+- f
+- 
+- 6
+- 0
+- 
+- a
+- n
+- d
+- 
+- 1
+- 0
+- 0
+- 
+- o
+- f
+- 
+- 1
+- 2
+- 2
+- ,
+- 
+- a
+- n
+- d
+- 
+- w
+- h
+- e
+- t
+- h
+- e
+- r
+- 
+- t
+- h
+- e
+- 
+- s
+- h
+- i
+- n
+- y
+- 
+- d
+- o
+- u
+- b
+- l
+- i
+- n
+- g
+- 
+- w
+- o
+- r
+- k
+- s
+- 
+- a
+- s
+- 
+- D
+- E
+- S
+- I
+- G
+- N
+- .
+- m
+- d
+- 
+- s
+- a
+- y
+- s
+- .
+- 
+- 
+- T
+- h
+- e
+- 
+- o
+- r
+- c
+- h
+- e
+- s
+- t
+- r
+- a
+- t
+- o
+- r
+- '
+- s
+- 
+- c
+- h
+- e
+- c
+- k
+- o
+- u
+- t
+- 
+- h
+- o
+- l
+- d
+- s
+- 
+- u
+- n
+- t
+- r
+- a
+- c
+- k
+- e
+- d
+- 
+- f
+- i
+- l
+- e
+- s
+- 
+- u
+- n
+- d
+- e
+- r
+- 
+- a
+- g
+- e
+- n
+- t
+- s
+- /
+- w
+- o
+- r
+- k
+- /
+- i
+- d
+- e
+- a
+- s
+- -
+- 1
+- /
+- 
+- (
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- /
+- 
+- a
+- n
+- d
+- 
+- p
+- r
+- o
+- p
+- o
+- s
+- a
+- l
+- s
+- -
+- c
+- a
+- m
+- p
+- a
+- i
+- g
+- n
+- -
+- a
+- .
+- m
+- d
+- )
+- 
+- t
+- h
+- a
+- t
+- 
+- I
+- 
+- d
+- i
+- d
+- 
+- n
+- o
+- t
+- 
+- m
+- a
+- k
+- e
+- 
+- o
+- r
+- 
+- o
+- p
+- e
+- n
+- .
+- 
+- I
+- 
+- w
+- r
+- o
+- t
+- e
+- 
+- n
+- o
+- 
+- f
+- i
+- l
+- e
+- .

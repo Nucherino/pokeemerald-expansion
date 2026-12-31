@@ -1,0 +1,7 @@
+# Direction A, the new trainers only. level_curve.py cannot re-level today's trainers:
+# run alone, this file shows what the new fights give on top of TODAY's levels (a floor).
+# name, after Badge (0-8), trainers, Pokemon each, their level, share that is required (0-1)
+Tower in the sand: Route111 and MirageTower, 4, 10, 3, 37, 0.5
+The salvage: Route108 and AbandonedShip, 5, 7, 3, 44, 0.5
+Long way round: MtPyre 3F-6F ShoalCave DesertUnderpass MeteorFalls, 8, 46, 4, 89, 0
+Steven: MeteorFalls_StevensCave, 8, 1, 6, 94, 0
