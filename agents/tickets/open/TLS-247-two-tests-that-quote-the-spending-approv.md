@@ -3,7 +3,7 @@ id: TLS-247
 team: tools
 owner_team: engineering
 title: Two tests that quote the spending approval follow its new form
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the build of TLS-216 (Dec 31, its Log; commit 08709b6a on its branch):
 depends_on: -
 paths: agents/orchestrator/tests/test_locks.py, agents/orchestrator/tests/test_sim_jobs.py
 assignee: coder-203
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_locks test_sim_jobs
 tokens: 0
 ---
@@ -57,3 +57,7 @@ setting changes.
 - 2026-12-31, coder-203: 71cff317, the two tests now hold the approval of Dec 30 (seven script-only kinds, five slots, no end day, no paid round; the planner's jobs held without an entry for their round); 14 tests OK, orchestrator folder 819 OK, tools_check OK, mutations fail as they should; guard test-folders needs a second party's word.
 - 2026-12-31, code-reviewer: verdict accept for commit 71cff317da07bf7b36cd128b0b13ec0c060aea9b: reviewer: TLS-247 at 71cff317 accepted; both tests fail in c0679e09 and pass with the change, the breaks fail them, 14 and 819 tests OK, only the two test files changed.
 - 2026-12-31, orchestrator: The two lines above are the agents' own (builder and reviewer: two agents, 205,804 tokens by the workflow's own count). Accept at 71cff317, notes only, so no second coder ran. Each new assertion was shown to be as strict as the one it replaces: the builder's and the reviewer's mutations (the simulator's kind covered again, an end moment, a recorded round, six slots, the made-up entry taken out, scripts that ignore the round) each made a test fail. Merged as ONE commit right after TLS-216, whose settings and scripts these two tests quote.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit a31330d9, right after TLS-216; its tests run on the merged state
+- 2026-12-31, orchestrator: Merged as ONE commit a31330d9a78b1b52f156ed0f4b90d76a8a3ec034, right after TLS-216's c442566b (Dec 31, 01:50 UTC): both test files are the blobs the reviewer accepted at 71cff317. Tests on the merged state, run by the orchestrator in the main checkout (0 of 4 emulators in use; 01:53:20 to 01:56:09 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_locks test_sim_jobs`: Ran 72 tests in 169.487s, OK, exit 0.
+- 2026-12-31, orchestrator: testing to review. its two test modules passed on the merged state; both files are the blobs the reviewer accepted at 71cff317; QA follows in the next batch

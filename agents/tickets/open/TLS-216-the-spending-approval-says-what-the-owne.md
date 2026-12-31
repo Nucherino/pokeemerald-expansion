@@ -3,7 +3,7 @@ id: TLS-216
 team: tools
 owner_team: engineering
 title: The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the ledger of the audit, section 4, rows O66, O82, O83 and O85 (the ow
 depends_on: TLS-131
 paths: agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/config/resources.yaml, agents/orchestrator/reference.py, docs/ops/reference/approvals.md, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_reference.py, tests/tools_check.py, docs/WORKFLOWS.md, docs/ops/how-to/14-escalate-owner-gated-work.md
 assignee: senior-coder-7
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_reference test_run_job test_sim_jobs; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -92,3 +92,7 @@ It changes how the owner's spending approval is written and read: the owner's ye
 - 2026-12-31, doc-keeper-167: TLS-216 documents part 2 (points 4-9) written in docs/WORKFLOWS.md and how-to 14 (2124f27d to 78276058); docs_check, reference, check_config and ticket check clean; three more documents for DOC-018.
 - 2026-12-31, code-reviewer: verdict accept for commit 78276058e851fb01c448fc461002edbac8d7d860: Review of TLS-216 at 78276058: accept the documents; all 9 points hold against the code on made-up queues, only the two documents differ, checks clean. Notes: the 20:14 attribution, the landing rule, the grep's key order; other stale documents are DOC-018's.
 - 2026-12-31, orchestrator: The three lines above are the agents' own: two writers one after another (points 1 to 3: the commands document's 'Jobs and locks'; points 4 to 9: its players' part, what stays closed, and the guide for owner-gated work), then a reviewer that wrote none of it and built none of the code: accept at 78276058, the commit that holds this ticket's code and pages as reviewed at 56032ed0 and its two documents (three agents, 371,003 tokens by the workflow's own count; no fix round was needed). Its three wording notes go to DOC-037's Log; the documents outside this ticket's paths that still describe the old approval are DOC-018's (named in its Log). Merged as ONE commit, code, pages and documents together; TLS-247 (the two older tests outside its paths) is merged right after it, and this ticket's tests run on the state after both.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit c442566b (code, pages and documents), TLS-247 right after it as a31330d9; its tests run on the state after both
+- 2026-12-31, orchestrator: Tests on the merged state, run by the orchestrator in the main checkout at a31330d9 (this ticket's commit c442566b and TLS-247's right after it; 0 of 4 emulators in use; Dec 31, 01:50:42 to 01:57:13 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_scheduler test_reference test_run_job test_sim_jobs`: Ran 238 tests in 157.158s, OK, exit 0; `python3 tests/tools_check.py`: Ran 184 tests in 61.964s, OK (skipped=3), exit 0; `python3 agents/orchestrator/check_config.py`: five lines, each 0 faults; `python3 agents/orchestrator/reference.py --check`: 6 reference pages checked, 0 differ; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands. All twelve files of this ticket are the blobs its reviewer accepted at 78276058. At this ticket's own commit alone the two older tests that TLS-247 puts right are red, as the Log says above; the two commits are pushed and landed together.
+- 2026-12-31, orchestrator: testing to review. its tests passed on the merged state a31330d9; every file under its paths is the blob the reviewer accepted at 78276058; QA follows in the next batch
