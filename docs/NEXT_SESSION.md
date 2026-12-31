@@ -88,7 +88,8 @@ Check the state with scripts before anything else, and say what differs from the
 `python3 agents/orchestrator/scheduler.py plan --dry-run`; `python3 agents/orchestrator/locks.py status`.
 
 A fresh checkout holds no built game. A picture sheet, a print of the bosses' real teams and every check that
-plays the game need one: `make -j4` from the root, once, by you, before any emulator runs and never beside one.
+plays the game need one, and the emulator: `make -j4` from the root, then `bash agents/mcp/setup.sh`
+(`docs/WORKFLOWS.md`, "Set up a machine"), once, by you, before any emulator runs and never beside one.
 
 Inspect actual implementations before using them: `agents/tickets/ticket.py`,
 `agents/orchestrator/pre_push.py`, `agents/orchestrator/scheduler.py`, `agents/orchestrator/run_job.py`,
@@ -597,18 +598,17 @@ From the audit, on running agents:
 ### Budget and efficiency
 
 The session cannot read the account's allowance. At the start ask the owner for a `/usage` reading and for the
-share of the week this phase may use, and report at 25, 50 and 75 percent of it. The owner does not want useful
-capacity held back for its own sake, but do not spend without improving decision quality. Count what the session
-spent with `python3 agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`,
-"Tickets"). The marks that line reads (`spending.marks` in `agents/config/resources.yaml`) are the audit's: new
-ones are the owner's to name. Never state an allowance, a balance or a cost that was not measured: mark an estimate
-as an estimate.
+share of the week this phase may use, and report at 25, 50 and 75 percent of it. The owner's limit: do not spend
+without improving decision quality. Count what the session spent with `python3 agents/orchestrator/agent_cost.py
+FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`, "Tickets"). The marks that line reads (`spending.marks` in
+`agents/config/resources.yaml`) are the audit's: new ones are the owner's to name. Never state an allowance, a
+balance or a cost that was not measured: mark an estimate as an estimate.
 
 What the audit measured, for planning: by the owner's four readings on Dec 30, one percent of the week was about
 7.4 million of the cost script's count (an estimate from four points). By the tools' own counts (the audit's
-ledger, section 8): an agent used about 30,000 tokens before it read anything; a reviewer of one change 45,000
-to 160,000; five agents that wrote, reviewed and corrected one set of documents 556,000 together. A proposal
-round for the nine teams was never run. The orchestrator's guess for one, recorded nowhere else and not
+ledger, section 8): an agent used about 30,000 tokens before it read anything; a reviewer of one change 43,000 to
+162,000 at its first look; five agents that wrote, reviewed and corrected one set of documents 556,000 together. A
+proposal round for the nine teams was never run. The orchestrator's guess for one, recorded nowhere else and not
 measured, is 60 to 120 million of the cost script's count, most of it the orchestrator's own turns and the audits
 of the large inventories: the first team's audit shows the real number, so measure it before the rest starts.
 
@@ -711,11 +711,10 @@ What was changed or added:
 7. **Added, each of them something the audit built or measured:** what decides and in which order; the commands
    of Phases 0, 1 and 8; how pages can be read; the two lists and the working folder; the campaign brief's place;
    the workflow script; how a yes is recorded; the lines "from the audit, on running agents".
-8. **Budget.** The draft repeats the earlier figure of about 600 million tokens, which was never the account's
-   own reading, and a two-day window that ends with the audit. They are replaced by the owner's own way of Dec 30
-   (a `/usage` reading at the start, marks at 25, 50 and 75 percent) and by what the audit measured. The draft's
-   limit stays in the owner's words: capacity is not held back for its own sake, and nothing is spent without
-   improving decision quality.
+8. **Budget.** The draft repeats the earlier figure of about 600 million tokens, which was never the account's own
+   reading, and a two-day window that ends with the audit. They are replaced by the owner's own way of Dec 30 (a
+   `/usage` reading at the start, marks at 25, 50 and 75 percent) and by what the audit measured. The draft's limit
+   stays: do not spend without improving decision quality; its remark about next week ended with that window.
 9. **The opening questions** and **the owner's three-option form** were added, so that the session can work alone
    for long after one round of answers.
 10. **Launch notes.** The draft's six notes are in the prompt itself: note 2 is Phase 0, note 3 is Phase 1,

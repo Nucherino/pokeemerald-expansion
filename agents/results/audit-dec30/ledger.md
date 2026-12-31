@@ -605,6 +605,24 @@ million weighted tokens):
 | 15:28 | 82 (and TLS-149, TLS-146, TLS-188, TLS-200, TLS-179, found ready at `e496477d` by two QA agents new to them, each in a checkout of its own; each built by one coder, read by a reviewer that did not build it, its documents by a writer and another reviewer; the whole folder of the orchestrator's tests run on the merged state by the orchestrator and once more by QA). Accepted by their reviewers but not counted: TLS-174, TLS-201, TLS-162 (not merged, no QA yet) | 166: the 156, and 10 more, each with its lines in the ticket's Log. Found by a script and confirmed by agents, 1: the gate's run for the third landing found a test that TLS-186 had made out of date (the orchestrator's run of that test alone; TLS-200's builder, its reviewer and QA, each by runs). Put right by a second agent and confirmed by the finder's second look, 4: two in TLS-179 (the page of the ticket's states gave the verdict rule without its exception, found by two reviewers each on its own; the tool's advice for a yes without 'Accepted when' could not be followed), one in the documents of TLS-149 (the check machine's brief had no step for the runner's new line), one in the documents of TLS-188 (the handoff's sentence on the settings check said too much). Found by one agent and confirmed by another, 5: the page of the queue shows neither a kind's `commit` nor its `reads` (TLS-200's reviewer; TLS-201's builder and reviewer, by a test that fails on the old script); in TLS-174, a wide rule would drop a path no rule knows from 19 checks to 4 (the builder; the reviewer by runs; the second coder's test), guide 08's example of a documents-only commit is out of date, and the new row's 'every script' says too much (the writer; the documents' reviewer by runs in made-up repositories); guide 11's sample row lacks the two new cells (TLS-201's builder; its reviewer against the page). Not counted: QA's two should-fix of batch G (a line of the job runner, line numbers quoted in guide 09) and its notes, which no second agent has confirmed; the gate's last line, which counts checks that were not run as passed (the orchestrator's reading of the log: TLS-177); the notes of the two readers of the guards; the fault of the orchestrator's own script with TLS-174 | 266.62M | 0.93 (248 / 266.62); changes alone: 0.31 |
 | 17:31 | 86 (and TLS-174, TLS-201, TLS-162, TLS-151, found ready at `12f784b2` by two QA agents new to them, each in a checkout of its own; each built by one coder, read by a reviewer that did not build it, its documents by a writer and another reviewer). Merged, accepted by their reviewers and with QA now, not counted: DOC-026, TLS-202, DOC-032, TLS-177, TLS-203. Accepted by their reviewers and not merged, not counted: TLS-204, TLS-184 | not counted again in this row (the 166 of 15:28 stand; what reviewers and QA found since is in the tickets' Logs and is counted once, at the end, in the refreshed report of the levers) | 300.96M | changes alone: 0.29 (86 / 300.96); with the 166 findings of 15:28: 0.84 |
 
+What single agents and runs cost on Dec 31 between 04:23 and 05:12 UTC, each by the figure the tool gave when the
+agent or the run ended [V: the tool's own figure; these tokens are inside the cost script's count, not beside it].
+They are the numbers the next session's prompt gives for planning (`docs/NEXT_SESSION.md`, "Budget and
+efficiency"):
+
+| The agent or the run | Agents | Tokens, by the tool's own count |
+|---|---|---|
+| One step of the proposal round's script, tried dry on a made-up report (an agent that reads nothing of its own) | 1 | 30,592 |
+| The reviewer of one generated page (TLS-262's) | 1 | 43,415 |
+| The inspector of the rounds picture (DOC-041) | 1 | 43,914 |
+| The reviewer of TLS-158 at the merged commit | 1 | 74,816 |
+| The third look at DOC-040 | 1 | 81,647 |
+| The reviewer of the rounds picture's statements (DOC-041): its first look; with its second and third | 1 | 135,540; 149,328 |
+| The reviewer of the next session's prompt (DOC-039): its first look; with its second | 1 | 161,896; 175,813 |
+| TLS-261's second round of fixes (a fixer and a reviewer) | 2 | 159,042 |
+| DOC-040: two writers, a reviewer, a fixer and a second look | 5 | 555,913 |
+| The wave of three tool tickets (TLS-261, TLS-262 and TLS-258's fixes: builders, reviewers, fixers) | [U] not counted here | 892,365 |
+
 ## 9. Blocked, and what unblocks it
 
 What waits for the owner's decision, each point with three options, is in `owner-questions-2.md` beside this
