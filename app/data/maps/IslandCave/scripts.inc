@@ -105,6 +105,8 @@ IslandCave_EventScript_Regice::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, IslandCave_EventScript_DefeatedRegice
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, IslandCave_EventScript_RanFromRegice
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, IslandCave_EventScript_RanFromRegice
+	goto_if_eq VAR_RESULT, B_OUTCOME_MON_TELEPORTED, IslandCave_EventScript_RanFromRegice @ Monotype: it left by itself (Emergency Exit, Dragon Tail): it is there again
+	goto_if_eq VAR_RESULT, B_OUTCOME_MON_FLED, IslandCave_EventScript_RanFromRegice
 	setflag FLAG_DEFEATED_REGICE
 	release
 	end

@@ -42,6 +42,8 @@ CaveOfOrigin_B1F_EventScript_Legend::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, CaveOfOrigin_B1F_EventScript_DefeatedLegend
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, CaveOfOrigin_B1F_EventScript_RanFromLegend
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, CaveOfOrigin_B1F_EventScript_RanFromLegend
+	goto_if_eq VAR_RESULT, B_OUTCOME_MON_TELEPORTED, CaveOfOrigin_B1F_EventScript_RanFromLegend @ Monotype: it left by itself (Emergency Exit, Dragon Tail): it is there again
+	goto_if_eq VAR_RESULT, B_OUTCOME_MON_FLED, CaveOfOrigin_B1F_EventScript_RanFromLegend
 	setflag FLAG_DEFEATED_ORIGIN_LEGEND
 	release
 	end

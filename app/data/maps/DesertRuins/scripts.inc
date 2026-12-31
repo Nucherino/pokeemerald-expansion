@@ -72,6 +72,8 @@ DesertRuins_EventScript_Regirock::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, DesertRuins_EventScript_DefeatedRegirock
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, DesertRuins_EventScript_RanFromRegirock
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, DesertRuins_EventScript_RanFromRegirock
+	goto_if_eq VAR_RESULT, B_OUTCOME_MON_TELEPORTED, DesertRuins_EventScript_RanFromRegirock @ Monotype: it left by itself (Emergency Exit, Dragon Tail): it is there again
+	goto_if_eq VAR_RESULT, B_OUTCOME_MON_FLED, DesertRuins_EventScript_RanFromRegirock
 	setflag FLAG_DEFEATED_REGIROCK
 	setvar VAR_0x8004, MONOTYPE_SPOT_DESERT_RUINS
 	special SetMonotypeSpotBattle @ only to read the species again

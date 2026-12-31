@@ -68,6 +68,9 @@ TRIALS = {t: [(m1, s1), (m2, s2), (m3, s3)] for t, m1, s1, m2, s2, m3, s3 in re.
 STRUGGLE = int(re.search(r"MOVE_STRUGGLE = (\d+),", source("include/constants/moves.h")).group(1))
 WATER_GUN = int(re.search(r"MOVE_WATER_GUN = (\d+),", source("include/constants/moves.h")).group(1))
 SPLASH = int(re.search(r"MOVE_SPLASH = (\d+),", source("include/constants/moves.h")).group(1))
+TACKLE, TELEPORT, DRAGON_TAIL = (int(re.search(rf"MOVE_{name} = (\d+),", source("include/constants/moves.h")).group(1))
+                                 for name in ("TACKLE", "TELEPORT", "DRAGON_TAIL"))
+MON_LEFT = (6, 10)  # B_OUTCOME_MON_FLED, B_OUTCOME_MON_TELEPORTED
 VAR_MONOTYPE_GYM_TIPS, VAR_MONOTYPE_BEATEN_BY_1 = 0x40A1, 0x40F7
 SUICIDE_MOVES = {int(n) for n in re.findall(r"MOVE_(?:SELF_DESTRUCT|EXPLOSION|MISTY_EXPLOSION|FINAL_GAMBIT|MIND_BLOWN|STEEL_BEAM) = (\d+),", source("include/constants/moves.h"))}
 TRAINER_IDS = {name: int(number) for name, number in re.findall(r"#define TRAINER_(\w+)\s+(\d+)", source("include/constants/opponents.h"))}
@@ -267,6 +270,7 @@ class Run:
         self.sturdy = False  # from the Lv91 lead on
         self.losing = False  # the next fight is to be lost
         self.strike = STRUGGLE  # the sturdy lead's move
+        self.leaving = None  # the foe of the next fight leaves by itself: by this move of its own, or 0 by Emergency Exit
         self.heard, self.vs = [], False  # the texts of the last battle; was the VS screen up before it
         self.birch_said = ""             # Prof. Birch's words about the mentor, in the lab
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
@@ -451,6 +455,14 @@ class Run:
                 if battler % 2 == 0 and hp > 0:  # the player's side can't faint and has Struggle, which hits every type,
                     self.emu.write(mon + 42, struct.pack("<H", 999)); self.emu.write(mon + 46, struct.pack("<H", 999))
                     self.emu.write(mon + 12, struct.pack("<H", self.strike)); self.emu.write(mon + 37, bytes([20] * 4))
+                    if self.leaving == DRAGON_TAIL:  # it ends a wild battle only against a level no higher than its user's
+                        self.emu.write(mon + 44, bytes([50]))
+                elif battler % 2 == 1 and self.leaving:
+                    self.emu.write(mon + 12, struct.pack("<4H", *[self.leaving] * 4)); self.emu.write(mon + 37, bytes([20] * 4))
+                elif battler % 2 == 1 and self.leaving == 0:  # just over half of its most HP: the next hit sends it away
+                    most = struct.unpack("<H", self.emu.read(mon + 46, 2))[0]
+                    if hp == most > 1:
+                        self.emu.write(mon + 42, struct.pack("<H", most // 2 + 1))
                 elif battler % 2 == 1 and hp > 1:  # and the other side falls to one hit
                     self.emu.write(mon + 42, struct.pack("<H", 1))
             # The player's battlers: 0, and 2 in a double battle.
@@ -864,24 +876,48 @@ class Run:
         if self.var(VAR_SKY_PILLAR_STATE) != 3:
             self.problems.append(f"sootopolis: VAR_SKY_PILLAR_STATE is {self.var(VAR_SKY_PILLAR_STATE)} after the scene, wanted 3")
         self.next_step("sootopolis")
-        self.warp("SKY_PILLAR_TOP", (14, 7))
-        self.press("UP", hold=2, release=12)
-        self.shot("sky-legendary-00-room")
-        self.press("A", release=60)
-        for _ in range(60):
-            if self.screen() == "BattleMainCB2":
-                break
-            self.press("B", hold=2, release=30)
-        else:
-            self.problems.append("sky pillar: the legendary's battle did not start")
-            return
-        self.emu.command("wait 200")
-        self.shot("sky-legendary-01-battle")
-        foe = gba.describe_pokemon(self.emu.read(self.emu.symbols["gParties"] + 6 * gba.POKEMON_SIZE, gba.POKEMON_SIZE), self.emu.types_of)
-        if not (foe.startswith(LEGENDARIES[self.type]) and " Lv50 " in foe):  # the name may carry a form: XERNEAS_ACTIVE
-            self.problems.append(f"sky pillar: met {foe}, wanted {LEGENDARIES[self.type]} at Lv50")
-        self.fight()
-        self.finish_scene("sky pillar legendary")
+
+        def wake() -> None:
+            self.warp("SKY_PILLAR_TOP", (14, 7))
+            self.press("UP", hold=2, release=12)
+            self.shot("sky-legendary-room")
+            self.press("A", release=60)
+
+        self.legendary("sky-legendary", LEGENDARIES[self.type], 50, SKY["FLAG_DEFEATED_RAYQUAZA"], wake)
+
+    def legendary(self, label: str, species: str, level: int, flag: int, wake) -> None:
+        """A legendary's fight, twice. First it leaves by itself (Golisopod by its Emergency Exit, Raging Bolt by its
+        Dragon Tail, any other by Teleport): its flag stays unset and it is there on the next visit (BUG-021). Then it
+        is beaten, and the flag is set. `wake` brings the player into the room and wakes it."""
+        for leaves in (True, False):
+            wake()
+            for _ in range(60):
+                if self.screen() == "BattleMainCB2":
+                    break
+                self.press("B", hold=2, release=30)
+            else:
+                self.problems.append(f"{label}: the legendary's battle did not start" + ("" if leaves else " again"))
+                return
+            self.emu.command("wait 200")
+            self.shot(f"{label}-battle")
+            foe = gba.describe_pokemon(self.emu.read(self.emu.symbols["gParties"] + 6 * gba.POKEMON_SIZE, gba.POKEMON_SIZE), self.emu.types_of)
+            if not (foe.startswith(species) and f" Lv{level} " in foe):  # the name may carry a form: XERNEAS_ACTIVE
+                self.problems.append(f"{label}: met {foe}, wanted {species} at Lv{level}")
+            if leaves:
+                self.leaving = {"GOLISOPOD": 0, "RAGING_BOLT": DRAGON_TAIL}.get(species, TELEPORT)
+                self.strike = SPLASH if self.leaving else TACKLE  # (Tackle cannot take the half of its HP it has left)
+            self.fight()
+            self.leaving, self.strike = None, STRUGGLE
+            self.finish_scene(label)
+            if not leaves:
+                if not self.flag(flag):
+                    self.problems.append(f"{label}: the spot's flag is not set after the win")
+                continue
+            outcome = self.emu.read(self.emu.symbols["gBattleOutcome"], 1)[0]
+            if outcome not in MON_LEFT:
+                self.problems.append(f"{label}: {species} was to leave by itself, and the fight ended with outcome {outcome}")
+            if self.flag(flag):
+                self.problems.append(f"{label}: {species} left by itself, and the spot's flag is set: it never comes back")
 
     def league_road(self) -> None:
         """Before the League (docs/DESIGN.md, Decided Dec 18): the official at Victory Road turns the player back, three
@@ -899,23 +935,8 @@ class Run:
                 self.problems.append(f"league gate {label}: open flag {self.flag(ROAD['FLAG_LEAGUE_GATE_OPEN'])}, player at {self.position()}")
             self.next_step(f"league gate {label}")
 
-        def legend(label: str, spot: int, level: int, flag: str) -> None:
-            for _ in range(60):
-                if self.screen() == "BattleMainCB2":
-                    break
-                self.press("B", hold=2, release=30)
-            else:
-                self.problems.append(f"{label}: the legendary's battle did not start")
-                return
-            self.emu.command("wait 200")
-            self.shot(f"{label}-battle")
-            foe = gba.describe_pokemon(self.emu.read(self.emu.symbols["gParties"] + 6 * gba.POKEMON_SIZE, gba.POKEMON_SIZE), self.emu.types_of)
-            if not (foe.startswith(SPOTS[self.type][spot]) and f" Lv{level} " in foe):
-                self.problems.append(f"{label}: met {foe}, wanted {SPOTS[self.type][spot]} at Lv{level}")
-            self.fight()
-            self.finish_scene(label)
-            if not self.flag(ROAD[flag]):
-                self.problems.append(f"{label}: {flag} is not set after the win")
+        def legend(label: str, spot: int, level: int, flag: str, wake) -> None:
+            self.legendary(label, SPOTS[self.type][spot], level, ROAD[flag], wake)
 
         gate("closed", False)
         self.set_flag(flag_ids("FLAG_HIDE_CAVE_OF_ORIGIN_B1F_WALLACE")["FLAG_HIDE_CAVE_OF_ORIGIN_B1F_WALLACE"])  # he left at Badge 7; the legendary rests on his spot
@@ -925,10 +946,14 @@ class Run:
                 self.press(key, hold=16, release=12)
         if self.position() != (8, 13):
             self.problems.append(f"Cave of Origin: walked from the door to {self.position()}, not to the legendary's side (8, 13)")
-        self.press("RIGHT", hold=2, release=12)
-        self.shot("origin-room")
-        self.press("A", release=60)
-        legend("origin", 5, 50, "FLAG_DEFEATED_ORIGIN_LEGEND")
+
+        def wake_origin() -> None:
+            self.warp("CAVE_OF_ORIGIN_B1F", (8, 13))  # entered anew each time (the walk above is the way in)
+            self.press("RIGHT", hold=2, release=12)
+            self.shot("origin-room")
+            self.press("A", release=60)
+
+        legend("origin", 5, 50, "FLAG_DEFEATED_ORIGIN_LEGEND", wake_origin)
         for cave, boss, start, step, trigger, spot, level, flag in (
                 ("TERRA_CAVE_END", "MAXIE_TERRA_CAVE", (6, 26), "RIGHT", (16, 26), 0, 54, "FLAG_DEFEATED_GROUDON"),
                 ("MARINE_CAVE_END", "ARCHIE_MARINE_CAVE", (20, 27), "LEFT", (10, 26), 1, 55, "FLAG_DEFEATED_KYOGRE")):
@@ -951,16 +976,21 @@ class Run:
             self.finish_scene(f"boss {boss}", shots=f"{boss}-leaves")
             if not self.flag(0x500 + TRAINER_IDS[boss]) or not self.flag(ROAD["FLAG_HIDE_" + ("TERRA_CAVE_MAXIE" if spot == 0 else "MARINE_CAVE_ARCHIE")]):
                 self.problems.append(f"boss {boss}: he is still there after the win")
-            self.warp(cave, trigger)  # next to the tile that wakes the legendary
-            self.press(step, hold=16, release=12)
-            legend(cave.lower(), spot, level, flag)
+
+            def wake_cave() -> None:
+                self.warp(cave, trigger)  # next to the tile that wakes the legendary
+                self.press(step, hold=16, release=12)
+
+            legend(cave.lower(), spot, level, flag, wake_cave)
         for chamber, spot, level, flag in (("DESERT_RUINS", 2, 51, "FLAG_DEFEATED_REGIROCK"), ("ISLAND_CAVE", 3, 52, "FLAG_DEFEATED_REGICE"),
                                            ("ANCIENT_TOMB", 4, 53, "FLAG_DEFEATED_REGISTEEL")):
-            self.warp(chamber, (8, 8))
-            self.press("UP", hold=2, release=12); self.press("UP", hold=2, release=12)
-            self.shot(f"{chamber.lower()}-room")
-            self.press("A", release=60)
-            legend(chamber.lower(), spot, level, flag)
+            def wake_chamber() -> None:
+                self.warp(chamber, (8, 8))
+                self.press("UP", hold=2, release=12); self.press("UP", hold=2, release=12)
+                self.shot(f"{chamber.lower()}-room")
+                self.press("A", release=60)
+
+            legend(chamber.lower(), spot, level, flag, wake_chamber)
             self.set_flag(ROAD[flag], False)  # the gate below counts three spots, not six
         # The grunts at the spots (Decided Dec 18, 16:30): one Magma and one Aqua pair is met; the Cave of Origin's
         # two are gone without the eighth Badge (the story passes through there at seven).
