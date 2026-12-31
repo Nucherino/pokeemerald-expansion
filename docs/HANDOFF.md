@@ -293,7 +293,10 @@ coder's command changed file permissions across this cloud machine; nothing trac
 - **The spending approval (TLS-108).** On the audit's branch `spending.approved` is true and covers script-only check
   jobs only (since TLS-114 also the kind `gate-part`: one part of a check through `pre_push.py`), on at most five
   machines, until Dec 31 19:00 UTC, with marks at 150, 300 and 450 million weighted tokens. At a mark the orchestrator
-  tells the owner and carries on (O28; until then it stopped and asked). The queue holds every other job that costs
+  tells the owner and carries on (O28; until then it stopped and asked). The third mark, 450M of the
+  orchestrator's count, was reached at about 01:40 UTC on Dec 31 (the count of 01:36: about 449.4M with the probe and
+  the machines; by the owner's own four readings that is about 60% of the week, an estimate): told to the owner, no
+  pause. The queue holds every other job that costs
   tokens, players and pool simulator jobs included. A simulator job on the orchestrator's own machine costs no tokens,
   so the approval does not bind it: it is held by its own dated yes of the owner alone. On `dev` the approval is true
   with the same cover since the first landing (11:29 UTC); a slot reads it there. The owner's word of 16:25 UTC adds

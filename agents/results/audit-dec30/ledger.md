@@ -2874,3 +2874,19 @@ Times are UTC, Dec 30.
   holds the finished build, as soon as another agent's run of the lock tests has ended (a real emulator beside
   them makes three of those tests fail), so that the main checkout stays free for the next merges. The builder's
   one optional sentence for the commands document went to DOC-018's Log.
+- Dec 31, 01:36. Count [VERIFIED by the cost script over this session's own transcripts; the allowance itself is
+  NOT telemetry]: agents once 277.35M (646 agents), orchestrator 154.34M (+13.84M for the one-hour cache at 2):
+  431.69M once, 445.52M with the cache at 2, about 449.4M with the probe and the machines (about 3.9M by their
+  own figures) [ESTIMATED]. By role: coder 74.88M, QA 71.24M, reviewer 62.57M, doc-keeper 54.90M, senior coder
+  7.20M, analyst 4.21M, lead 2.14M. By family: sonnet 259.59M, fable 156.49M, haiku 8.41M, opus 7.20M. THE THIRD
+  MARK: 450M of this count (75% of the brief's 600M, a figure that is [UNVERIFIED] and no reading of the account)
+  is reached at about 01:40 [ESTIMATED from the pace of 9 to 14M an hour]. By the owner's own four readings of
+  Dec 30 (20% at 06:53, 24% at 08:43, 37% at 16:16, 45% at 20:14) one percent of the week is about 7.4M of this
+  count, so 450M is about 60% of the week [ESTIMATED]. By the owner's O28 there is no pause at a mark: reported
+  to the owner in one line of the next reply and in the handoff, and the work goes on. The plan's line stays 90%
+  of the week by this estimate (about 670M of this count).
+- Dec 31, 01:36. Two follow-ups filed from `agents/tickets/proposals/audit-dec30-bc.md` and approved by the
+  orchestrator as changes of no rule (O29): TLS-248 (the lock script: the four notes of TLS-222's two reviewers)
+  and TLS-249 (a made-up kind that starts the simulator as a module, or hands a shell an open command, cannot
+  stand beside an approval with no end day: the note of TLS-216's reviewer). Both low, neither built in this
+  audit (O60). 449 tickets, 0 faults.
