@@ -610,3 +610,76 @@ League, not about 17 (balance-1).
   guidelines, Unbound wiki, Rejuvenation and review-site views, terms of the registered-items, move-description and
   field-mugshot branches, and the lienne port's base version; No art was opened, nothing was built or run, and nothing
   in the repository was changed.
+
+## The evening's three research papers (checked at 21:30 UTC, Dec 31)
+
+One agent that wrote none of them looked up ten claims of each of the three papers on the ten hacks the owner named. 30 claims: 11 hold, 13 hold in part, 4 are wrong, 2 could not be settled. No paper fails. None of the three campaign directions cites a claim found wrong. Its new sources are in `sources.csv`. Its words:
+
+Totals: 30 claims looked up; holds 11; holds in part 13; wrong 4; could not be settled 2. No paper fails as a whole.
+
+How I read: direct means the page's own text was fetched with curl; search means only a web search. romhackguides.com answered a direct read with a bot challenge (403), so I used web search only for it, although the three papers marked it direct. Nothing of any game was downloaded.
+
+### research/story-4-new-worlds.md
+
+- Lazarus caps 12 to 58; Champion 56, 60 on Hard (line 9, line 31). HOLDS IN PART. Search of the guide gives caps 12 to 58, the same in both modes, Normal soft and Hard hard. The per-boss aces (53 to 56, 57 to 60) did not come back and the page refuses a reader. https://romhackguides.com/hacks/lazarus/walkthrough/
+- 44 areas, 58 bosses, 446 trainers, 80 side quests; nine parts (line 40, lines 21 to 31). HOLDS IN PART. Search confirms 446 trainers; 80, 58 and 44 did not come back. The walkthrough page is now titled "10 parts, in story order" against the paper's nine rows (the tenth may be post-game; not seen). https://romhackguides.com/hacks/lazarus/
+- Side quests "keep the player busy and lower grinding: 3 voices"; Hard "challenging but fair: 3 voices" (lines 46, 47). HOLDS IN PART. Sean praises the quest rewards and says Hard has bite; he says nothing about grinding or fairness. Both phrases are GameFever ID's alone among the two pages read, and its "fair" is about difficulty in general. The Backloggd third voice could not be read. https://seanniftykeen.wordpress.com/2026/01/16/pokemon-lazarus-will-make-you-feel-like-a-child-again/ ; https://gamefever.co.id/review/review-pokemon-fan-made-pokemon-lazarus/
+- Super Emerald level table (lines 65 to 73). HOLDS. The maker's trainer files give every figure in the table (Maylene 77; rematch tiers up to 100). https://raw.githubusercontent.com/LiderMorti00/SuperEmerald/HEAD/src/data/trainers.party and the five other tables
+- "Each later region is a plateau. Eight Gyms stand within two levels" (line 75). WRONG for Kanto. Kanto's eight aces are 61, 61, 61, 62, 59, 64, 62, 65: six levels, as the paper's own table says (59 to 65). True of Johto (61 to 63) and Sinnoh (76 to 77). This matters for line 126. https://raw.githubusercontent.com/LiderMorti00/SuperEmerald/HEAD/src/data/trainers_frlg.party
+- Entry counts: Hoenn 531 (median 28), about 1,350 past Hoenn with about 3,490 Pokémon, about 440 rematch entries (lines 82 to 89). HOLDS IN PART. My own count: Hoenn 519, median 27; past Hoenn 1,355 entries, about 3,530 Pokémon, 439 rematch entries; Johto, Kanto and Sinnoh medians match. The size of the finding holds; the exact figures depend on how rematches are set apart.
+- After Hoenn: Johto, then Kanto with Sevii or Sinnoh; "Each region has its own villain arc and League" (line 59). HOLDS IN PART. The order holds. Kanto and the Sevii Islands have no League of their own (Kanto's badges strengthen the League rematch), and Rocket's case is one trail across Johto, Kanto and Sevii. https://github.com/LiderMorti00/SuperEmerald
+- Glazed: 81 bosses, 20 Gyms, 11 League, 20 rival, 14 villain, 16 mini (line 97). HOLDS. The tracker's list counts the same. https://nuzlocke.app/guides/glazed
+- Glazed: "The villain boss falls between Gyms 6 and 7. His lieutenant is then fought six more times in the later regions" (line 100). WRONG. In the 2016 walkthrough the seventh Badge (Nicole) comes first; Fusion Labs, where Regina and then Michael are beaten, follows it, before the eighth (Tyson): between Gyms 7 and 8. Between 6 and 7 Michael only takes Palkia. Regina is fought six times in all, the first at Fusion Labs, so five more; the rebalance guide calls her and Michael both bosses of the team. https://seatgem.com/2016/09/walkthrough-pokemon-glazed-tunod-region.html ; https://nuzlocke.app/guides/glazed
+- Blazed Glazed: League 52 to 58, Johto Gyms 55 to 69, League 72 to 80, Rankor 77 to 83, last Champion 88, over 60 hours (line 101). HOLDS. https://pokuniverse.com/rom-hacks/pokemon-blazed-glazed-guide/
+
+### research/ui-2-look-and-comfort.md
+
+- Seaglass redrawn toward Game Boy Color; items, title screen, heroes by named contributors (line 14). HOLDS. The copied maker's list and notes say so. https://www.pokeharbor.com/2024/08/pokemon-emerald-seaglass/
+- "Five additions" to towns (line 18). HOLDS IN PART. Found: Fallarbor as a berry town, the Contest Hall in Verdanturf, the Rustboro wishing well (and the Pacifidlog diving game). Not found on either named page or their subpages: the grass behind a tree in Oldale, the Battle Tent moved to Lilycove, a way to Pacifidlog from Slateport. "None from the maker's own text" is also off: the copied maker's list names the diving game and the wishing well. https://nuzlockeatlas.com/emerald-seaglass/ ; the obsidian notes
+- Book with Hard Mode and cap switches; soft cap on by default; DexNav from Mom; party Exp. Share from Scott; field moves from the bag; auto-run on R (line 20). HOLDS. https://nuzlockeatlas.com/emerald-seaglass/ ; https://www.pokeharbor.com/2024/08/pokemon-emerald-seaglass/
+- "Fans call it breezy, full of care"; the maker quoted as "not a difficulty hack" (line 22). HOLDS IN PART. "Care" is in GAMINGbible; "breezy" is not in either press piece, it is one player's notes (and there partly about cheat codes he used). "Not a difficulty hack" is Nuzlocke Atlas's account of the maker's documentation, not a quotation. https://www.gamingbible.com/news/pokemon-emerald-seaglass-best-games-years-662903-20250513
+- No licence words for Seaglass art; the third-party repository's sentence (line 24). HOLDS. The README's words match. https://github.com/bottlebrushes/emerald-seaglass-assets
+- Legacy: "106 get new stats" (line 30). WRONG. The makers' document's Stat Changes table has 104 Pokémon (104 rows, each with six stats and a total); I found no "106" count. https://mryakobo.github.io/poke-emerald-legacy-docs/
+- Legacy League 53 to 58 (line 30). HOLDS. The makers' own team tables: aces 53, 54, 55, 56, Champion 58. Same address.
+- Legacy's rule of change, the list left out, never a type change, the comfort list (lines 28, 32). HOLDS. Same address.
+- How players take Legacy: DaniRainbow "executes almost perfectly"; one voice "so tedious" (line 36). COULD NOT BE SETTLED. Search did not bring back the review; Backloggd refuses a reader. The Exp. Share complaint came back by search in substance. https://backloggd.com/u/DaniRainbow/review/2570874
+- Emerald++ comfort list, v10.1, June 2024, rating 3.9 from 30 votes (lines 8, 40). HOLDS. The copied list matches. Maker's "work has stopped" not reproduced by search. https://visualboyadvance.org/gba-roms/pokemon-emerald-plus-plus/
+
+Also: line 14 cites Bupigeon as "read"; its row says how_read search, and the address now answers 404. Seaglass v2.0 and later has cheat codes that give a first-stage Pokémon of a chosen type, all 18 (maker's list as copied; the obsidian notes print them); neither this paper nor balance-2 (line 66) mentions it.
+
+### research/balance-2-difficulty-hacks.md
+
+- Imperium: 19 caps, 15 to 85, hard; Gym tops 15, 25, 34, 47, 59, 68, 76, 82; Easy 2 levels lower with bag; Normal Set and no bag (lines 21 to 24). HOLDS. Nuzlocke Atlas, from the hack's source, agrees. "More below it" not found. https://nuzlockeatlas.com/emerald-imperium/level-caps/
+- Inclement: three cap lists; Normal without trainer effort values, Hard with, Challenge no bag and Set; 1 point at the cap (lines 22, 23). HOLDS. https://nuzlockeatlas.com/inclement-emerald/level-caps/
+- Inclement: "Foes follow the player's strongest" (line 21). HOLDS IN PART. Only trainers with custom moves and held items follow (the thread names bosses, Ace Trainers, Veterans); others use fixed levels. Wild 3 to 6 under the median holds. https://nuzlockeatlas.com/inclement-emerald/
+- Imperium's last Gym and League: Juan's team, five League members with Cynthia, Wallace and Steven together (line 32). COULD NOT BE SETTLED. Search gives only Diancie 82 as Juan's ace and 85 for Wallace and Steven. The pages refuse a reader; Atlas has no team page for it. https://romhackguides.com/hacks/emerald-imperium/
+- Inclement's teams: rain, three Swift Swim users and Mega Kingdra; snow with Aurora Veil twice; sand; four of Drake's six set up; six with items each (line 34). HOLDS IN PART. A second tracker agrees on rain, snow, sand, Veil and set-up, but shows four Swift Swim (Kingdra counted), and no item on Juan's Kingdra or Wallace's Milotic (likely custom Mega Stones it does not name; not settled). https://nuzlocke.app/guides/inclement-emerald
+- Kaizo: Juan 76 to 77, League 100; Tentacruel on Sidney; Hidden Power 4 of 6 and 5 of 6; 26 of 30 Lum Berries; legendaries (line 36). HOLDS IN PART. Every count checks against the mastersheet as Atlas copies it. Missing and material for team size: Juan is the second half of a double battle with Wallace as a leader, so the last Gym is two teams of six. The thread's current version is 2.0, the guide's numbers are labelled v1.1. https://nuzlockeatlas.com/emerald-kaizo/boss-teams/
+- "Mono": one fan page says starter's type, "another says it gives every Mega Stone" (line 67). WRONG. Both pages say Mono chooses the starter's type (Retro Dodo: "Choose your starter Pokémon's type"; Axeetech: "Lets you choose your starter's type for monotype starters"). Every Mega Stone is Axeetech's other code, "Mega". So Imperium does offer a one-type start. https://retrododo.com/pokemon-emerald-imperium-cheats/ ; https://axeetech.com/pokemon-emerald-imperium-cheat-codes/
+- Too Many Types: the three makers, for Alpharad, 62 types, 118 moves, three types; the sequel 80 (line 72). HOLDS IN PART. All but 80 confirmed (Kotaku also lists Too Many Productions); 80 did not come back by search and the thread refuses a reader. https://kotaku.com/games/pokemon-too-many-types
+- "All three lock the bag for both sides" (line 11). HOLDS IN PART. Kaizo: held items only. For Imperium and Inclement the pages read restrict the player's bag; nothing read says their trainers use no items. https://nuzlockeatlas.com/emerald-kaizo/
+- "After a loss, two of them make levels free and one sells them cheaply" (line 12). HOLDS IN PART. Imperium's nurse does. Nothing read shows Inclement giving free levels; the paper's own table (line 45) does not say so either, and Atlas names a Training Band (5 times experience). Cheap candy in Kaizo holds. https://nuzlockeatlas.com/inclement-emerald/
+
+### Lists, credit, voices, art
+
+- Addresses without a row: one, https://ko-fi.com/nemo622 (story-4, line 17). All other cited addresses have rows.
+- Dates: DualShockers' row says 2025-11-09; the page shows July 14, 2025.
+- Credit: story-4 line 95 says Blazed Glazed is "by another maker" without naming him; search gives Tudou. The Seaglass documentation credits Zaebucca for tiles (Atlas); no rights.csv row names that name. Other makers are credited by their published names.
+- Players say on one or two voices:
+  - ui-2 line 79: "Players of the best-loved hack of the three complain about the one part that does not match" rests on one voice (line 16; another liked it).
+  - ui-2 line 78 and line 73: "the weak point across hacks is finding the switch" rests on about two Seaglass comments and one for Emerald++; the Seaglass comments are from 2024, so "still ask" is strong.
+  - ui-2 line 65: "the comforts players name most often" has no count behind it.
+  - story-4 line 147: Lazarus's "quests and puzzles are what its players name as the cure": puzzles rest on one reviewer, and no Lazarus player speaks of Glazed's monotony.
+  - story-4 line 12 is a paper's summary without a count; line 141 says honestly one or two voices.
+- Outside art: no paper proposes using any piece (no "uses:" line). Seaglass and Legacy rows say reference only.
+
+### Pages that refused a reader
+
+- https://romhackguides.com (walkthrough, level caps, hub; Imperium and Inclement and Kaizo team pages): all three papers. Look for Lazarus's boss aces, parts and side-quest count; Imperium's Juan, five League members and last double; Legacy's and Kaizo's levels.
+- https://boundbyflame.com/pokemon-emerald-imperium-rom-hack-review/ : balance-2. The "never unfairly difficult" line and the Gym 3 quote.
+- https://www.giantbomb.com/profile/devoureroftime/lists/contractually-obligated-game-of-the-year-list-2023/375307/ : balance-2. The learning-as-appeal voice.
+- https://www.pokecommunity.com (not fetched, search only): all three. Emerald++'s stop note; Too Many Types 2's 80 types; Imperium's AI words.
+- https://backloggd.com (not fetched, search only): story-4 and ui-2. UselessCleric, Okaten, DaniRainbow, the two critical Seaglass reviews.
+- https://www.reddit.com (not fetched; search returned mirror addresses, which I did not open): ui-2.
+- https://tvtropes.org (not fetched, search only): balance-2. Its Kaizo split came back as the paper says.
+- https://github.com/cRz-Shadows/Pokemon_Emerald_Legacy/releases : ui-2. Not a site refusal: this session's GitHub access does not cover it; not read.

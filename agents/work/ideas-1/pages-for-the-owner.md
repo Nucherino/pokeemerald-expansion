@@ -19,3 +19,12 @@ named in the papers they belong to.
 | [PokéCommunity, Heart & Soul](https://www.pokecommunity.com/threads/heart-soul-completed-johto-gba-decomp-hack-v2-0-2-out-now.538287/) | sprites | Whether others may use its sprites of Leaders, and who drew them: some of the twelve mentors have no picture of their own |
 | [PokéCommunity, the quest menu](https://www.pokecommunity.com/threads/unbound-quest-menu.477500/latest) | screens | Pictures, faults its users met, and its terms of use |
 | [PokéCommunity, number of trainers](https://pokecommunity.com/showthread.php?p=10085135) | engine | What broke for makers who raised the limit of 864 trainers, which this game has reached |
+
+## From the evening's research on the ten hacks you named
+
+These refused a reader too. Worth opening only if a number from them is going to decide something:
+
+- [ROM Hack Guides](https://romhackguides.com): the boss teams and level caps of Lazarus, Emerald Imperium, Inclement Emerald and Emerald Kaizo. Nearly every level in `research/balance-2-difficulty-hacks.md` comes from it, read through search only.
+- The makers' own pages for Lazarus, Glazed and Emerald Seaglass (documentation, Ko-fi, itch.io) and Emerald++'s thread on PokéCommunity: what each hack contains in its maker's words, and why Emerald++ stopped.
+- Backloggd's reviews of Seaglass and Lazarus: the two critical Seaglass reviews the look paper names.
+
