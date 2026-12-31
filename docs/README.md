@@ -21,7 +21,7 @@ A fact lives in one document; the others point to it.
 | Document | Holds | Changes when |
 |---|---|---|
 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | how the parts fit together and how work flows | a folder, a tool or the way of working changes |
-| [`team-setup.png`](team-setup.png) | one picture of the play testers, the teams and the way a change travels, as round 4 ran it | the fleet's shape or the teams change (edit `team-setup.html`, then take the picture again: `WORKFLOWS.md`, "The setup picture") |
+| [`team-setup.png`](team-setup.png) | one picture of how rounds work: the cycle of idea rounds, builds and play tests, an idea round and a play test from the inside, what each team reads from a play test, and the way a change travels | the cycle, the fleet's shape or the teams change (edit `team-setup.html`, then take the picture again: `WORKFLOWS.md`, "The setup picture") |
 | [`WORKFLOWS.md`](WORKFLOWS.md) | every command: build, test, simulate, run players, redraw screens, update the showcase, release | a command or a script changes |
 | [`DESIGN.md`](DESIGN.md) | what the game does and why, with the win targets | the game's rules, numbers or systems change |
 | [`STORY.md`](STORY.md) | every story change against Emerald, in play order (spoilers) | a scene or a line changes |
