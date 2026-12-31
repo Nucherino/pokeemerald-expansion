@@ -485,6 +485,43 @@ tests of their own beside it until about 17:15:
 | S-MCP | `server`: `uv run tests/play/check_server.py` | M, busy | 17:13:18, 17:14:08 | none (a script) | **passed**, exit 0, 50.1 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/server.json` | none |
 | S-MCP | `play-tools`: `uv run tests/play/check_play.py` | M, busy | 17:14:08, 17:27:12 | none (a script) | **passed**, exit 0, 783.2 s | `agents/results/checks/cd03affc0c558ca41f037fe89f5f7a91f175cd43/play-tools.json` | none |
 
+**The eighth landing: `2ab76d04`** (Dec 31; the landing's worktree and a second checkout of the same commit; started
+17:39:23; ended here 18:06:44, on the last check machine 18:07:35, the second run of `sets` 18:08:01 UTC). The push
+gate's own table changed, so all 20 checks were asked for, and all 20 passed, 19 of them at the first try. Nineteen ran
+on the session's machine, for the first time in two checkouts side by side: the checks that start no emulator in the
+one, the others in the other. The check of the sets failed at first: it had been put among those that need no build, and
+it reads a file that the build writes; run again in the built checkout, it passed. The two runs took 27 minutes, against
+40 for the sixth landing's eighteen one after the other. The story check ran in five parts, each on a check machine of
+its own. The parts' figures for tokens are the sessions' own estimates. "Busy": the other checkout's checks:
+
+| Team | Check and command | Where | Start, end | Tokens | Result | Evidence | Failure class |
+|---|---|---|---|---|---|---|---|
+| S-DOCS | `docs`: `python3 tests/docs_check.py` | M, busy | 17:39:23, 17:39:23 | none (a script) | **passed**, exit 0, 0.4 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/docs.json` | none |
+| S-EVIDENCE | `evidence`: `python3 tests/evidence_check.py` | M, busy | 17:39:24, 17:39:26 | none (a script) | **passed**, exit 0, 2.7 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/evidence.json` | none |
+| S-TICKETS | `tickets`: `python3 agents/tickets/ticket.py check` | M, busy | 17:39:27, 17:39:27 | none (a script) | **passed**, exit 0, 0.4 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/tickets.json` | none |
+| S-CONFIG | `config`: `python3 agents/orchestrator/check_config.py` | M, busy | 17:39:27, 17:39:29 | none (a script) | **passed**, exit 0, 1.4 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/config.json` | none |
+| S-QUEUE, S-LOCKS, S-GATE | `orchestrator-tests`: `python3 -m unittest discover -s agents/orchestrator/tests` | M, busy | 17:39:38, 17:49:08 | none (a script) | **passed**, exit 0, 570.6 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/orchestrator-tests.json` | none |
+| S-GATE | `game-tables`: `python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py` | M, busy | 17:39:29, 17:39:37 | none (a script) | **passed**, exit 0, 8.4 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/game-tables.json` | none |
+| S-TOOLS | `tools`: `python3 tests/tools_check.py` | M, busy | 17:52:02, 17:53:32 | none (a script) | **passed**, exit 0, 89.9 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/tools.json` | none |
+| S-SIM | `sets`: `python3 agents/sim/check_sets.py` | M, busy | 17:49:09, 17:49:09 | none (a script) | **failed**, exit 1, 0.3 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/sets.json` | the orchestrator's split: this checkout had no build, and the check reads a file that the build writes. Not the change. The next run, in the built checkout, passed; TLS-153 is the ticket for a message that says so |
+| S-SIM | `sets`: `python3 agents/sim/check_sets.py` | M, busy | 18:08:01, 18:08:01 | none (a script) | **passed**, exit 0, 0.3 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/sets.run-2.json` | none |
+| S-SIM | `sim-tests`: `python3 -m unittest discover -s agents/sim/tests` | M, busy | 17:49:09, 17:49:10 | none (a script) | **passed**, exit 0, 0.7 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/sim-tests.json` | none |
+| S-CAL | `calibration-tests`: `python3 -m unittest discover -s agents/sim/calibration/tests` | M, busy | 17:49:10, 17:49:12 | none (a script) | **passed**, exit 0, 2.0 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/calibration-tests.json` | none |
+| S-CAL | `calibration-check`: `python3 agents/sim/calibration/check.py` | M, busy | 17:49:13, 17:50:10 | none (a script) | **passed**, exit 0, 57.1 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/calibration-check.json` | none |
+| S-GAME | `build`: `make -j4` | M, busy | 17:39:23, 17:39:24 | none (a script) | **passed**, exit 0, 1.5 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/build.json` | none |
+| S-UNIT | `unit-tests`: `make check -j4` | M, busy | 17:53:40, 18:05:05 | none (a script) | **passed**, exit 0, 685.7 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/unit-tests.json` | none |
+| S-GAME | `palettes`: `python3 app/dev_scripts/monotype_rich_palettes.py --check` | M, busy | 17:53:33, 17:53:39 | none (a script) | **passed**, exit 0, 6.4 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/palettes.json` | none |
+| S-PLAY | `smoke`: `uv run tests/play/smoke.py -j 4` | M, busy | 18:05:06, 18:06:12 | none (a script) | **passed**, exit 0, 65.9 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/smoke.json` | none |
+| S-MCP | `server`: `uv run tests/play/check_server.py` | M, busy | 17:51:15, 17:52:02 | none (a script) | **passed**, exit 0, 47.5 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/server.json` | none |
+| S-MCP | `play-tools`: `uv run tests/play/check_play.py` | M, busy | 17:39:25, 17:51:14 | none (a script) | **passed**, exit 0, 709.3 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/play-tools.json` | none |
+| S-PLAY | `harness`: `uv run tests/play/check_harness.py` | M, busy | 18:06:12, 18:06:22 | none (a script) | **passed**, exit 0, 9.5 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/harness.json` | none |
+| S-PLAY | `double-ko`: `uv run tests/play/check_double_ko.py` | M, busy | 18:06:22, 18:06:44 | none (a script) | **passed**, exit 0, 22.3 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/double-ko.json` | none |
+| S-PLAY | `story`, part 1 of 5: `uv run tests/play/story_check.py -j 4 BUG FIGHTING GROUND ROCK` | check machine 1, alone | 17:43:36, 18:05:53 | its session: 0.239M weighted | **passed**, exit 0, 1336.9 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/story.part-1-of-5.json` | none |
+| S-PLAY | `story`, part 2 of 5: `uv run tests/play/story_check.py -j 4 DARK FIRE ICE STEEL` | check machine 2, alone | 17:43:31, 18:07:35 | its session: 0.218M weighted | **passed**, exit 0, 1444.3 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/story.part-2-of-5.json` | none |
+| S-PLAY | `story`, part 3 of 5: `uv run tests/play/story_check.py -j 4 DRAGON FLYING NORMAL WATER` | check machine 3, alone | 17:43:31, 18:06:52 | its session: 0.227M weighted | **passed**, exit 0, 1400.9 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/story.part-3-of-5.json` | none |
+| S-PLAY | `story`, part 4 of 5: `uv run tests/play/story_check.py -j 4 ELECTRIC GHOST POISON` | check machine 4, alone | 17:43:30, 18:02:32 | its session: 0.218M weighted | **passed**, exit 0, 1142.7 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/story.part-4-of-5.json` | none |
+| S-PLAY | `story`, part 5 of 5: `uv run tests/play/story_check.py -j 4 FAIRY GRASS PSYCHIC` | check machine 5, alone | 17:43:15, 17:59:08 | its session: 0.190M weighted | **passed**, exit 0, 952.9 s | `agents/results/checks/2ab76d04ec505566c534235585b8810c3253e51b/story.part-5-of-5.json` | none |
+
 ## 2. The audit's inspections (no file changed)
 
 | Team | Ticket | Test | Preconditions | Where | Start, end | Tokens | Result | Evidence | Failure class | Reviewer | QA |

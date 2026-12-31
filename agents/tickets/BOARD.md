@@ -8,19 +8,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 
-## Implementing (1)
-
-| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
-|---|---|---|---|---|---|---|---|---|---|
-| [TLS-294](open/TLS-294-a-round-s-working-papers-ask-only-the-qu.md) | tools | engineering | A round's working papers ask only the quick checks | normal | 1 | small | **yes** 2026-12-31 | coder |  |
-
-## Approved (33)
+## Approved (32)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BUG-021](open/BUG-021-a-legendary-is-lost-for-good-when-the-wi.md) | bugs | engineering | A legendary is lost for good when the wild Pokémon leaves the fight by itself | high | 3 | small |  |  |  |
 | [TXT-034](open/TXT-034-for-17-types-the-game-still-speaks-of-a.md) | text | player-experience | For 17 types the game still speaks of a green Pokémon in the sky | high | 3 | small | **yes** 2026-12-31 |  |  |
-| [TLS-289](open/TLS-289-a-change-to-the-trainers-the-species-or.md) | tools | engineering | A change to the trainers, the species or the maps runs the tests that read them | high | 1 | small | **yes** 2026-12-31 | coder |  |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 |  |  |
 | [TXT-035](open/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small | **yes** 2026-12-31 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
@@ -96,5 +89,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 439, in [CLOSED.md](CLOSED.md)
+- Complete: 441, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

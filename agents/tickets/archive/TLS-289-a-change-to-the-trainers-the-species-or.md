@@ -3,7 +3,7 @@ id: TLS-289
 team: tools
 owner_team: engineering
 title: A change to the trainers, the species or the maps runs the tests that read them
-status: approved
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/config/test-routing.yaml; agents/orchestrator/tests/test_level_
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/config/resources.yaml, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_ci.py, .github/workflows/ci.yml, docs/WORKFLOWS.md, docs/ops/, docs/learn/tutorials/4-read-a-push-gate-record.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_ci test_pre_push test_reference; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -41,6 +41,7 @@ Two things more, on the owner's word of 17:05:58 UTC (row O137 of the audit's le
 - The table in docs/WORKFLOWS.md says so.
 
 ## Decided
+2026-12-31: complete. the reviewer accepted it and QA said ready at this commit
 
 
 ## Log
@@ -57,3 +58,12 @@ Two things more, on the owner's word of 17:05:58 UTC (row O137 of the audit's le
 - 2026-12-31, orchestrator: section 'Accepted when' written.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: small [The option's text: "A small check of about half a minute. I build it today if it still fits before 19:00 UTC, otherwise the next session does." Asked by question card, answered at 16:44 UTC.] Then "A", at 17:05:58 UTC, to the question "May I add that entry to agents/config/resources.yaml and let the check also run for those files?" [The option's text: "yes to both. It lands tonight if its checks finish before 19:00 UTC, otherwise with the next session's first bug fix."]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's two answers of Dec 31, 16:44 and 17:05:58 UTC (rows O135 and O137)
+- 2026-12-31, orchestrator: approved to implementing. TLS-294 is in review: the shared files are free
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit bf42735683d5372e37079588abad5740b565ba00: Judged uncommitted, with the resources entry: no path asks less; game-tables passes in 12 seconds and fails on a failing test; the four tests read no tracked file that misses it; 172 tests pass; only exact command added. (The merged commit 12af313e: same patch as 816bd8c3, the same 15 files and nothing more, matching the worktree I judged.) At bf427356 the test lists exactly the second rule's ten paths; it passes, and fails on all ten with that rule taken out.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. One question came up while it was built: the queue's list of commands needed an entry outside the ticket's paths, and the other files those tests read needed the rule too. The owner was asked and said yes (O137) before either was built.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA read this commit
+- 2026-12-31, qa-release: verdict ready for commit bf42735683d5372e37079588abad5740b565ba00: All three accepted points hold, game-tables passes and can turn red, and the four modules pass. Without the second rule the new paths fail ten times.
+- 2026-12-31, orchestrator: The line above: QA's own words. QA also found: the check allows five levels at each boss, so a run that passes is no proof that no trainer's level changed; and an older test already held the second rule, so bf427356 repeats it in part.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepted it and QA said ready at this commit

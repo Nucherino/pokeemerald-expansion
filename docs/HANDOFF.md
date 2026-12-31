@@ -3,7 +3,7 @@
 For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it current: rewrite it when a step is
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
-## Start here (Dec 31, 2026, 17:28 UTC)
+## Start here (Dec 31, 2026, 18:08 UTC)
 
 **What comes next is the game.** The owner's audit of Dec 30 and 31 is closed, the tools it asked for are built, and
 the first round of reading for the longer campaign is done and checked. The prompt for the next session is
@@ -59,9 +59,9 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   UTC (rows O130 to O136 of the ledger), one more at 17:05 (O137); what follows from each stands in the prompt's table.
   Wanted from them: a `/usage` reading of the new week, and three pages of `agents/work/ideas-1/pages-for-the-owner.md`
   that turn automated readers away (rows 4, 6 and 7).
-- **Tickets.** 533 tickets at 17:28 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 439 closed, 22 turned
-  down, 33 approved and waiting, 37 proposed, 1 in review (TLS-264), 1 being built (TLS-294). `agents/tickets/BOARD.md`
-  lists every open one with its title.
+- **Tickets.** 533 tickets at 18:08 UTC (0 faults, by `python3 agents/tickets/ticket.py check`): 441 closed, 22 turned
+  down, 32 approved and waiting, 37 proposed, 1 in review (TLS-264). `agents/tickets/BOARD.md` lists every open one with
+  its title.
   - *Tool tickets wait* (the owner, O100): one is built only when it blocks work on the game. Those with the owner's yes
     keep it. When more than one is built: the ticket tool refuses two at work that share a file, and nearly all of them
     touch `tests/tools_check.py`, so they go one after the other.
@@ -102,8 +102,8 @@ the improvements that fit any campaign. The page that stood here at the audit's 
   saved games or stored results was changed by it; one sentence of one calibration page
   (`agents/sim/calibration/MACHINE.md`) was corrected on the owner's yes (O65).
 - **Cost.** By the session's own count, weighted as the allowance counts (`agent_cost.py`, each message once), it had
-  used 754 million tokens on Dec 31 at 17:28 UTC, 782 million with the one-hour cache counted at 2: sonnet 455, fable
-  199, opus 88, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
+  used 756 million tokens on Dec 31 at 18:08 UTC, 784 million with the one-hour cache counted at 2: sonnet 455, fable
+  199, opus 91, haiku 11 million. The owner's last reading of the week was 73 percent, at 12:12 UTC on Dec 31, when the
   count stood at 623 million. A new week begins at 19:00 UTC on Dec 31; its reading has not been taken. The fable
   family's own allowance ended that morning at 199 million. Every reading and count: the ledger, sections 8 and 12.
 - **Machines.** No cloud machine of the session of Dec 30 and 31 is needed any more: the check machines, the trial's

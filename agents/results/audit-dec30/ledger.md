@@ -618,6 +618,7 @@ the week (about 405M of this count by the first reading alone; about 660M since 
 | Dec 31, 12:00:37 | 246.27M (224.77M and 21.50M) | 394.95M (854 agents: QA 127.62M, reviewers 92.41M, coders and fixers 81.07M, writers of documents 77.70M, senior coders 7.20M, analysts 6.34M, leads 2.18M, helpers 0.42M) | as above | 641.22M [V]; about 645.1M with the machines [E] | **the audit's end**: `dev` and `master` had just taken its second push. By family: sonnet 374.07M, fable 198.89M (unchanged since 08:21), opus 35.30M (28.10M of it the orchestrator's own turns since 08:32), haiku 11.47M. Since the owner's fifth reading (67%) 84.52M more: at 7.3M to 11.3M a percent the week stood at 74.5% to 78.6%, about 76% at the pace of the last step [E] |
 | Dec 31, 12:12:23 | 247.55M (225.92M and 21.64M) | 396.78M (QA 127.86M, reviewers 92.52M, coders and fixers 82.06M, writers of documents 77.70M, senior coders 7.69M, analysts 6.34M, leads 2.18M, helpers 0.42M) | as above | 644.33M [V]; about 648.2M with the machines [E] | the second of the owner's sixth reading (73% used), counted afterwards: section 12. By family, each message once: sonnet 375.40M, fable 198.89M, opus 36.94M, haiku 11.47M |
 | Dec 31, 16:58 | 292.43M (265.07M and 27.35M) | 480.00M (978 agents: qa-release 140.70M, code-reviewer 109.25M, coder 96.13M, doc-keeper 79.99M, analyst 28.42M, artist 14.13M, senior-coder 8.82M, team-lead 2.18M, claude-code-guide 0.20M, inspector 0.13M, web-fetch 0.04M) | about 7.3M by their own figures [E]: the 3.9M above, the sixth landing's five machines 1.38M, the trial's players 1.73M and its machine 0.32M | 772.43M [V]; about 779.7M with the machines [E] | the last count before the seventh landing: section 12. By family, each message once: sonnet 450.23M, fable 198.89M, opus 84.48M, haiku 11.47M |
+| Dec 31, 18:08 | 299.15M (271.13M and 28.02M) | 485.22M (981 agents: qa-release 143.43M, code-reviewer 110.87M, coder 97.00M, doc-keeper 79.99M, analyst 28.42M, artist 14.13M, senior-coder 8.82M, team-lead 2.18M, claude-code-guide 0.20M, inspector 0.13M, web-fetch 0.04M) | about 8.4M by their own figures [E]: the 3.9M above, the sixth landing's five machines 1.38M, the eighth's five 1.09M, the trial's players 1.73M and its machine 0.32M | 784.37M [V]; about 792.8M with the machines [E] | the last count of the session's records: section 12. By family, each message once: sonnet 455.45M, fable 198.89M, opus 90.54M, haiku 11.47M |
 
 The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.62M at that second (each message once, the one-hour cache at
@@ -3995,6 +3996,9 @@ count, from the first to the sixth on average 10.5M (553.71M for 53 percent) [E:
 | sixth, first push | 14:18:33 (`8ab378c3`) | with the main push | the trial's entry in the owner's approvals and its job (TLS-286), and the queue's five parts of the story check | six of six on this machine |
 | sixth, main push | 14:59:52 (`215de865`), 15:00:18 (`4afa5c08`) | 15:00:38 (`4afa5c08`) | the tools for places, levels, sources and plans (TLS-259, 281 to 285, 287), the safety fixes the owner had said yes to (TLS-130, 226, 240, 263, 271), smaller tool fixes (TLS-128, 211, 245, 267, 268, 273), the documents for them (DOC-043, 054 to 057), the owner's direction in `docs/DESIGN.md`, the round's 29 papers and what its five checkers said | 19 of 19: 18 on this machine, the story check in five parts on five check machines |
 | seventh | 17:27:40 (`e6699a82`) | 17:27:45 (`e6699a82`) | what the trial of the play tools taught (TLS-243, 264, 269, 286, 288, 291), the refusal of a game on another ROM (TLS-233) with the playing machine's brief (DOC-060), one command for the steps after a review (TLS-256), the five answers to what a campaign depends on and their checkers' page, the campaign's facts and brief, the animations of the other 571 moves, the measurement of the League against stronger teams, the next session's prompt (DOC-058, 059), the owner's seven answers in it and in the design page (DOC-061), the handoff and these records | nine of nine, all on this machine (17:00:46 to 17:27:12), and a second party's word for four guards |
+| the papers after it | 17:28:26 (`285e290b`) | 17:28:30 (`285e290b`) | the prompt, the handoff and the round's pages as their readers left them (DOC-058, 061 closed), the seventh landing's rows | four of four |
+| the queue's plan | 17:39:14 (`94defabd`) | 17:39:17 (`94defabd`) | the five parts of the next landing's story check | five of five, and a second party's word for one guard |
+| eighth | 18:08:28 (`620b1e73`) | 18:08:31 (`620b1e73`) | the push gate's two changes (TLS-289, 294), and what the prompt and the handoff say of them | 20 of 20: 19 on this machine in two checkouts at once (17:39:23 to 18:06:44), the story check in five parts on five check machines, and a second party's word for four guards. The check of the sets passed at its second run: the first had been started where no build was |
 
 **The first idea round** (`agents/work/ideas-1/ledger.md` holds its own record): 29 papers by 29 agents, 23.33M
 weighted tokens; five checkers, 4.39M; together 27.72M [V: the cost script over the agents' files]. The owner had been
@@ -4028,7 +4032,8 @@ that clashed; eleven smaller points. All thirteen were put right or answered on 
 to O136). In a third fresh copy, of that state (16:59:34 to 16:59:53 UTC), the commands ran again without a fault; the
 tester said "ready" with no must-fix, while a second reader (twelve points) and the counter of the League's fights
 (nine) sent the pages back for their wording, looked at them again once they were corrected, and said "accept" and
-"ready" at 17:11. Everybody's own words are in DOC-058's and DOC-061's Logs.
+"ready" at 17:11. Everybody's own words are in DOC-058's and DOC-061's Logs. A fourth fresh copy, of `dev` itself after
+the seventh landing (17:31:22 to 17:31:43 UTC), ran the same commands without a fault [V].
 
 **The play trial** (O99, O126; `agents/results/trial-dec31/README.md`): three real games on one cloud machine, each to
 the 2nd Badge, played by Haiku at high effort: 12 to 16 minutes a game, 1.73M weighted tokens for the three, and about
@@ -4041,11 +4046,24 @@ the quick checks only; before, the table had no rule for them and every check wa
 time for a list. TLS-289: `game-tables`, a twentieth check of a few seconds, runs the tests that read the trainers, the
 species and the maps when one of those files changes; until then somebody had to remember them. One coder built both, a
 reviewer compared by script what every tracked file asks before and after (only files under `agents/work/` ask for
-less), and filed what is still missing beside it (TLS-303, which waits for the owner).
+less), and filed what is still missing beside it (TLS-303, which waits for the owner). QA turned the new check red with
+a failing test and ran the table's four test files (172 tests) at the merged commit; its first word had been
+"not-ready", for one reason: the orchestrator's brief had told it to hold that long run back. The two landed by
+themselves, after the day's other work, because a change of this table asks for every check.
 
-**Cost of the extension.** Counted at 16:58 UTC [V, the same script]: 745.07M with each message once, 772.43M with the
-one-hour cache at 2; the orchestrator 265.07M, 978 agents 480.00M. By family: sonnet 450.23M, fable 198.89M, opus
-84.48M, haiku 11.47M. Since the sixth reading 122.4M more: at 10.5M a percent about 12 percent, so about 85% of the week
+**Cost of the extension.** Counted at 18:08 UTC [V, the same script]: 756.36M with each message once, 784.37M with the
+one-hour cache at 2; the orchestrator 271.13M, 981 agents 485.22M. By family: sonnet 455.45M, fable 198.89M, opus
+90.54M, haiku 11.47M. Since the sixth reading 133.7M more: at 10.5M a percent about 13 percent, so about 86% of the week
 [E]; the owner's next reading decides. Not in this count, by the sessions' own figures: the five check machines of the
-sixth landing 1.38M (about $0.17), the trial's three players 1.73M (about $0.17) and its machine's session 0.32M. The
-four simulator jobs of the League's measurement cost machine time and no tokens.
+sixth landing 1.38M (about $0.17), the eighth's five 1.09M (about $0.13), the trial's three players 1.73M (about $0.17)
+and its machine's session 0.32M. The four simulator jobs of the League's measurement cost machine time and no tokens.
+
+**How the extension ended**, in the brief's five words, at the eighth landing:
+
+| | What |
+|---|---|
+| Completed | 36 tickets, 27 of tools and 9 of documents, in three landings (above); the first idea round, the trial of the play tools and the measurement of the League; the next session's prompt, the handoff and a start page that only the owner sees |
+| Verified | each of the 27 by a reviewer who had not built it and a tester who had neither built nor reviewed it; the nine documents by a reviewer, one of them (DOC-058) by a tester too; every push by the checks its files ask for, the eighth landing by all 20; the next session's first commands in four fresh copies, its first hour by a tester who acted it out |
+| Blocked | nothing of the owner's task of 12:12. Without a dated yes for the exact job stay closed: `fleet.sh play`, any player beyond the trial's three, a simulator job on a cloud machine, a release. GitHub's own checks are off, as the owner has set them |
+| Not run | the full play test of 126 games (before a release only) and a small one of 18. 28 approved tickets of tools and documents are not built: they wait until one of them blocks work on the game (O100, O115, O116). TLS-264 waits in review for the first play round that asks its new questions |
+| Waiting for the owner | the pick among the campaign directions and from the four team leads' lists, which the next session brings; 20 proposed tickets that need the owner's yes, named on the board (`agents/tickets/BOARD.md`), TLS-303 the newest of them |
