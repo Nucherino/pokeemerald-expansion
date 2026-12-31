@@ -2,11 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
+| [DOC-050](open/DOC-050-the-next-session-s-prompt-names-the-foll.md) | docs | documentation | The next session's prompt names the follow-up tickets that wait for the owner's answer | normal | 1 | small |  | orchestrator |  |
 
 ## Approved (33)
 
@@ -50,9 +51,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal |  |  |  |
-| [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal |  |  |  |
-| [DOC-043](open/DOC-043-the-guide-of-a-proposal-round-says-what.md) | docs | documentation | The guide of a proposal round says what the orchestrator does when a step did not finish | normal | 1 | small |  |  |  |
+| [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** |  |  |
+| [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** |  |  |
+| [DOC-043](open/DOC-043-the-guide-of-a-proposal-round-says-what.md) | docs | documentation | The guide of a proposal round says what the orchestrator does when a step did not finish | normal | 1 | small | **yes** |  |  |
 | [DOC-044](open/DOC-044-what-becomes-of-a-proposal-that-its-revi.md) | docs | engineering | What becomes of a proposal that its review rejected or QA found not ready | normal | 1 | small | **yes** |  |  |
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
 | [TLS-226](open/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** |  |  |
@@ -60,23 +61,23 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-240](open/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** |  |  |
 | [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** |  |  |
 | [TLS-250](open/TLS-250-the-evidence-check-after-the-audit-the-a.md) | tools | engineering | The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file | normal | 1 | small | **yes** |  |  |
-| [TLS-267](open/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal |  |  |  |
-| [TLS-268](open/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small |  |  |  |
+| [TLS-267](open/TLS-267-one-table-of-every-map-and-a-map-drawn-a.md) | tools | art | One table of every map, and a map drawn as a picture | normal | 1 | normal | **yes** |  |  |
+| [TLS-268](open/TLS-268-a-check-of-a-round-s-source-list-and-rig.md) | tools | engineering | A check of a round's source list and rights list | normal | 1 | small | **yes** |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [DOC-042](open/DOC-042-the-row-of-checks-for-a-balance-change-n.md) | docs | documentation | The row of checks for a balance change no longer says to delete a results file | low | 1 | small |  |  |  |
 | [DOC-045](open/DOC-045-the-commands-document-says-that-a-yes-fo.md) | docs | documentation | The commands document says that a yes for one job also serves once the standing yes is over | low | 1 | small |  |  |  |
 | [DOC-047](open/DOC-047-the-picture-of-the-teams-and-rounds-four.md) | docs | documentation | The picture of the teams and rounds: four labels | low | 1 | small |  |  |  |
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
-| [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
-| [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small |  |  |  |
+| [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small | **yes** |  |  |
+| [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small | **yes** |  |  |
 | [TLS-220](open/TLS-220-the-gate-asks-for-the-settings-check-whe.md) | tools | engineering | The gate asks for the settings check when a link named like a settings folder changes | low | 1 | small | **yes** |  |  |
 | [TLS-227](open/TLS-227-which-files-under-the-stored-results-cou.md) | tools | engineering | Which files under the stored results count as records when a ticket closes | low | 1 | small | **yes** |  |  |
 | [TLS-228](open/TLS-228-the-script-that-writes-the-reference-pag.md) | tools | engineering | The script that writes the reference pages is under a guard of the push gate | low | 1 | small | **yes** |  |  |
-| [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small |  |  |  |
-| [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small |  |  |  |
-| [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small |  |  |  |
+| [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small | **yes** |  |  |
+| [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** |  |  |
+| [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** |  |  |
 | [TLS-260](open/TLS-260-a-ticket-whose-paths-hold-a-pattern-that.md) | tools | engineering | A ticket whose paths hold a pattern that can reach a `.claude/` folder is not a documents-only ticket | low | 1 | small | **yes** |  |  |
-| [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small |  |  |  |
+| [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** |  |  |
 | [TLS-266](open/TLS-266-the-simulator-s-guide-of-level-shifts-sa.md) | tools | balance | The simulator's guide of level shifts says what the script rewrites | low | 1 | small |  |  |  |
 
 ## Closed

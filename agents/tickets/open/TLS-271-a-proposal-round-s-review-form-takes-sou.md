@@ -51,3 +51,4 @@ guide of the workflows and the research guide say the same.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bj.md.
 - 2026-12-31, orchestrator: proposed to approved. A follow-up that changes no rule (the owner, O29): approved by the orchestrator; to be built before the first research step of a real round.
+- 2026-12-31, orchestrator: Not built before the owner's answer to point 70 of agents/results/audit-dec30/owner-questions-4.md. The orchestrator approved this follow-up itself; on Dec 31 two reviewers that had approved none of the audit's follow-ups found that it brings a new fault of a check, a change of the push gate or a new refusal, or could not rule it out, and the owner's rule of Dec 30 (the ledger, O29) says such a follow-up is asked first. The ticket tool has no way back from approved to proposed, so this line and the handoff hold it. On the owner's yes: `set needs_owner yes`, then `yes` with the owner's words.

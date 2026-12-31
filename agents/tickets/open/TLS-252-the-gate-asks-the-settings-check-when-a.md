@@ -6,7 +6,7 @@ title: The gate asks the settings check when a file appears beside a script the 
 status: proposed
 resume: -
 priority: low
-needs_owner: no
+needs_owner: yes
 owner_yes: -
 size: small
 seen: 1
@@ -46,3 +46,5 @@ generated page follows; one row of the commands document's table "Which checks f
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.
 - 2026-12-31, orchestrator: Passed on from TLS-230's documents (its reviewer's note at dd6012a7): docs/WORKFLOWS.md, 'Which checks for which change', the row that begins 'anything but a document in `app/dev_scripts/`' gives the reason the settings check is asked as 'the names of the tracked Python files outside `app/`'; since TLS-230 the check also reads the names directly in the six folders of `BUILD_FOLDERS`. This ticket changes that row: say it there.
+- 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.

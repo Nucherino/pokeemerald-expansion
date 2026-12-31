@@ -303,6 +303,7 @@ reviewed and checked each, as it happens.
 | DOC-047 | The picture of the teams and rounds: four labels |  |  |  | proposed |
 | DOC-048 | Two sentences and one picture that the last readers found incomplete | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-049 | One sentence of the next session's prompt and the order in the architecture picture | orchestrator | code-reviewer: accept | ready | complete |
+| DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator |  |  | implementing |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
@@ -699,6 +700,7 @@ is blocked for another reason, or was.
 | A play test (the players' part of Phase 7) | the owner: no player runs in this audit (O61); no players' job is authorized (`python3 agents/orchestrator/job_auth.py list`: 0 jobs) | the owner's dated yes for the exact job; the request is `player-round-request.md` |
 | GitHub's own checks | turned off by the owner's decision (O70) | the owner turns them on; then one run of the workflow at `dev`'s tip is compared with the gate's records (`registry.md`, S-CI) |
 | Three empty helper files that an agent left outside the repository on the audit's cloud machine (`/new.py`, `/tmp/new.py`, `/tmp/claude-0/s/new.py`) | the session's safety check refused their removal; not done another way | nothing: they are gone when that machine is (point 65 of `owner-questions-4.md`) |
+| The ten approved follow-ups of point 70 of `owner-questions-4.md` (TLS-221, TLS-225, TLS-231, TLS-238, TLS-239, TLS-241, TLS-242, TLS-249, TLS-270, TLS-271) | the orchestrator approved each itself after the owner's rule of O29, which says that a follow-up bringing a new fault of a check, a new guarded file or a new refusal is asked first (found on Dec 31 by a reviewer and two audits) | the owner's answer to point 70; each ticket's Log and the handoff say that it is not built before |
 | The two branches on GitHub that the audit no longer needs (`claude/seat-probe-dec30`, `claude/pool-slot-3`; O62) | they are deleted last, after their records are on `dev` | BRANCHES-STATUS |
 
 ## 9a. The one simulator job (the owner's yes of Dec 30, 16:25 UTC: O32)
@@ -867,7 +869,19 @@ are beside this file.
 | Gate 8: the documents | PASS | P9; both sets read by reviewers and QA (the tickets' Logs) | nothing |
 | Gate 9: the final evidence | M-GATE9-STATUS | M-GATE9-EVIDENCE | M-GATE9-BLOCKS |
 
-M-NOTE-APPROVALS
+The follow-ups that the orchestrator approved itself. The owner's rule of Dec 30 (O29) lets the orchestrator
+approve a follow-up only when it changes no rule. On Dec 31 the reviewer of the audit's last pass found proposed
+follow-ups that change a check or the push gate and said they need no yes. Two reviewers that had approved none of
+the tickets then read 73 follow-ups against the rule's words, and the reader of the owner's page went through
+their rows (the log, Dec 31, 07:01 and 07:17). Found: 2 closed tickets (TLS-222, which also loosens one hold of
+the lock script for players' jobs, and TLS-230, a new fault of the settings check), 10 approved and not built, and
+11 proposed (9 by the audits, 2 more on which the readers did not agree). They are points 69 to 71 of
+`owner-questions-4.md`. The 11 proposed carry `needs_owner: yes` now; the 10 approved are not built before the
+owner's answer (section 9). Every closed change has its ticket, a builder, a reviewer that did not build it, QA
+and evidence, and no check or gate was passed by, which is what Gate 5 asks; that two closed changes and ten
+approvals went past the owner's rule for follow-ups is a fault of the orchestrator's approvals. It is counted
+against the last phase's check that nothing the owner decides was changed without a yes, and it is the owner's to
+judge (point 71).
 
 ## 10. Log
 
@@ -3515,8 +3529,35 @@ Times are UTC, Dec 30.
   ones filed after the rule with no yes recorded), each by a reviewer that approved none of them; a writer for
   the request for a play test and the page of the players' models; a writer for the page of the owner's open
   points, who gets the audits' rows; a reviewer and a QA agent for a second look at each writer's work, with at
-  most two rounds of fixes. A slip of the orchestrator for the list (O78), the fourth since 05:53 and the one
+  most two rounds of fixes. A slip of the orchestrator for the list (O78), the fifth since 05:53 and the one
   with weight: after the owner's rule of Dec 30, 16:25 UTC it approved follow-ups by its own reading of "changes
   no rule" without holding each against the row's own words (a new fault of a check, a new guarded file, a new
   refusal of a tool that people use). Found by the reviewer of pass 2a. None of the tickets in question is built
   before the audits' result is on the owner's page.
+- Dec 31, 07:17. The two audits of the follow-ups ended (with the page's first writer, three looks and two rounds
+  of fixes: nine agents, 1,413,517 tokens, 321 tool uses, 17.0 minutes by the workflow's own count). Of 73
+  tickets the two reviewers marked 21 as the owner's to decide: closed, TLS-222 (it also loosens one hold of the
+  lock script for players' jobs, as QA's own sentence for the guard says) and TLS-230 (a new fault of the
+  settings check); approved and not built, TLS-221, TLS-225, TLS-231, TLS-238, TLS-239, TLS-241, TLS-242,
+  TLS-249, TLS-270, TLS-271; proposed, DOC-043, TLS-210, TLS-252, TLS-253, TLS-255, TLS-256, TLS-265, TLS-267,
+  TLS-268. Eight of the nineteen open ones are judgement calls that the reader marked because it could not rule
+  them out. The page's reader called TLS-254 and TLS-211 borderline in two looks (repairs of scripts that the
+  gate uses); the orchestrator took the stricter reading and added both. Done with the ticket tool: `needs_owner:
+  yes` and a Log line on the eleven proposed; on each of the ten approved a Log line that it is not built before
+  the owner's answer (the tool has no way back from approved to proposed); nothing was written into the two
+  closed tickets. The owner's page holds them as points 69, 70 and 71, each with three options, and point 72 (may
+  the prompt and the handoff be public as they are). The orchestrator's decision, for the owner to change: the
+  two closed changes land with the rest (each has a builder, a reviewer, QA, and QA's sentence for each guarded
+  file at the push), and the owner decides in point 71 whether they stay, are read again or are taken back.
+  Follow-ups under one of the gate's guards that the audits classed as repairs are not asked one by one; the
+  report names them (approved: TLS-223, TLS-229, TLS-245, TLS-246, TLS-248, TLS-259, TLS-269; proposed: TLS-208).
+- Dec 31, 07:17. The page of the owner's points was corrected by a writer and read three times by a reviewer that
+  wrote none of it (fix, fix, fix; after the third look no must-fix was left in the page itself: the one that
+  stood was outside it, in the handoff and the prompt, which let the next session build or approve what points 69
+  and 70 hold for the owner). Answered by the orchestrator: one sentence in opening question 2 of the prompt
+  (DOC-050, filed and approved by the orchestrator; it waits for its reviewer), the handoff's lists, and in the
+  page the notes of the three looks. Two slips of the orchestrator for the list (O78), the sixth and seventh
+  since 05:53: the request for a play test was the orchestrator's own page and had the three faults QA found; and
+  both writers of 07:01 were started without naming the seat for architectural documents, so they ran on the
+  routine seat: one finished, the other reached its bound of 60 turns and returned nothing, and at 07:08 a writer
+  on the architectural seat took over its unfinished work.

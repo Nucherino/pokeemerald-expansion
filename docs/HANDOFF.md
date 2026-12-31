@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 05:52 UTC): the owner's audit of Dec 30 and 31 is done. What comes next is work on the
+**Start here (Dec 31, 07:22 UTC): the owner's audit of Dec 30 and 31 is done. What comes next is work on the
 game itself, and its prompt is [`NEXT_SESSION.md`](NEXT_SESSION.md). This block replaces the three that the
 audit wrote here while it ran; what happened hour by hour is the log of `agents/results/audit-dec30/ledger.md`
 (section 10). The blocks below this one are from before the audit and are still true where this one does not say
@@ -18,28 +18,31 @@ otherwise.**
   audit's final report: what is done, verified, blocked, not run and waiting for the owner), `synthesis.md`
   (what the audit found across the teams and what it recommends, in order), `registry.md` (every team, seat and
   subsystem with the state it ended in), `risks.md` (the 15 unsafe paths), `owner-questions-4.md` (what is open
-  with the owner: its sections 2 and 3), `player-round-request.md` (the request for a first small play test) and
-  `ledger.md` (the owner's 95 answers word for word in section 4, the cost in section 8). How each tool works
+  with the owner: its sections 2 to 4), `player-round-request.md` (the request for a first small play test) and
+  `ledger.md` (the owner's answers word for word in section 4, O1 to O96, the cost in section 8). How each tool works
   now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four
   pictures. `docs/learn/README.md` teaches the same system to a newcomer.
-- **Tickets.** The audit filed 206 tickets (TLS-107 to TLS-271, DOC-007 to DOC-047): 140 are closed, 1 rejected
-  (TLS-236: a duplicate), 32 approved and not built, 28 proposed, and 5 not closed (DOC-008 implementing, DOC-046
-  implementing, DOC-036 testing, DOC-039 review, DOC-041 review). Each closed one was built by one agent, read by
-  a reviewer that did not build it and found ready by QA that did neither; the one exception is TLS-118 (the
-  owner set the branch rules by hand, the orchestrator read them back). `python3 agents/tickets/ticket.py check`
-  counts no fault. A ticket not built in the audit stays approved for a later session (O60). What is open, in the
-  order to take it:
+- **Tickets.** The audit filed 211 tickets (TLS-107 to TLS-273, DOC-007 to DOC-050): 146 are closed, 2 rejected
+  (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of TLS-250), 33
+  approved and not built, 28 proposed, and 2 not closed (DOC-008 implementing, DOC-050 implementing). Each closed
+  one was built by one agent, read by a reviewer that did not build it and found ready by QA that did neither;
+  the one exception is TLS-118 (the owner set the branch rules by hand, the orchestrator read them back).
+  `python3 agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit stays approved for a
+  later session (O60). What is open, in the order to take it:
   - *First, by the owner's words.* TLS-156 (A game can start from a saved game at a Badge); TLS-163 (The move
     animations the hack changed are played by a standing check); TLS-136 (The simulator's worker gives up after
     failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
     can name its team); TLS-264 (A play round asks the questions its idea round left open); TLS-269 (The
     interviewer offers a topic only from what a running session showed, and its tests read the brief as built).
-  - *Approved and not built, 26 more.* They change tools and documents, not what a player meets. TLS-181 before
+  - *Approved and not built, 27 more.* They change tools and documents, not what a player meets. TLS-181 before
     any reading seat of a round is started (its Log: the research seats' lists must hold the web tools); DOC-038
     before the first animation round; TLS-130 waits for the owner's answer about its paths
-    (`owner-questions-4.md`, point 49). TLS-128 (The locks: waiting and counting); TLS-130 (A players job runs no
-    more emulators than its kind counts, and starts only itself); TLS-153 (The check of the sets says that the
-    build is missing); TLS-160 (A picture that a ticket cites is kept where a clone can see it); TLS-161 (A check
+    (`owner-questions-4.md`, point 49). Ten of these are not built before the owner's answer to point 70 of
+    `owner-questions-4.md` (the audit's orchestrator approved them itself, although the owner's rule of O29 says
+    that such a follow-up is asked first): TLS-221, TLS-225, TLS-231, TLS-238, TLS-239, TLS-241, TLS-242,
+    TLS-249, TLS-270, TLS-271. TLS-128 (The locks: waiting and counting); TLS-130 (A players job runs no more
+    emulators than its kind counts, and starts only itself); TLS-153 (The check of the sets says that the build
+    is missing); TLS-160 (A picture that a ticket cites is kept where a clone can see it); TLS-161 (A check
     redraws each generated screen and compares it with the file in the game); TLS-181 (The seats that only read
     are given a list of tools, and it is shown that each still does its work); TLS-194 (The queue's script: four
     edges of entries written by hand); TLS-197 (The interviewers' cost rows record the time in UTC); TLS-207 (The
@@ -59,34 +62,35 @@ otherwise.**
     day); TLS-259 (At the title screen `state` reads a game that is not loaded as no Badges and no money);
     TLS-270 (The team digest refuses a linked output file and reads a damaged game file as damaged); TLS-271 (A
     proposal round's review form takes sources and rights, and its briefs say that a web page's text is
-    material); DOC-038 (Three document points beside the animation brief: the artist's role file, the test-name
-    form of `TESTS=`, how long the tools' check takes).
-  - *Proposed, 17 that the orchestrator may approve* (a follow-up that changes no rule: O29). TLS-208 (Two broken
-    draw files are refused without the file's name); TLS-210 (A check record that is not UTF-8 ends the gate with
-    a traceback and not with a reason); TLS-211 (A part's record committed as executable is skipped by collect
-    without a line); TLS-250 (The evidence check after the audit: the audit's five lines go, and a file that may
-    differ is still a file); TLS-252 (The gate asks the settings check when a file appears beside a script the
-    build runs); TLS-253 (The push gate looks at the records `dev` holds, not only at those of the checkout);
-    TLS-254 (The documents check with `--since`: a file name without a dot, and a path part too long for the
-    disk); TLS-255 (The worktree script refuses an id that is no ticket being built); TLS-256 (The audit's
-    workflow scripts become tools of the repository); TLS-265 (A stored game keeps the list of pictures its
-    player was shown); TLS-266 (The simulator's guide of level shifts says what the script rewrites); TLS-267
-    (One table of every map, and a map drawn as a picture); TLS-268 (A check of a round's source list and rights
-    list); DOC-042 (The row of checks for a balance change no longer says to delete a results file); DOC-043 (The
-    guide of a proposal round says what the orchestrator does when a step did not finish); DOC-045 (The commands
-    document says that a yes for one job also serves once the standing yes is over); DOC-047 (The picture of the
-    teams and rounds: four labels).
-  - *Proposed, 11 that need the owner's yes* (each is a point of `owner-questions-4.md`, section 3). TLS-159 (A
-    fleet job plays with Haiku unless the owner's yes names another model and why); TLS-220 (The gate asks for
-    the settings check when a link named like a settings folder changes); TLS-226 (A game's carried total
-    survives a cut-short state file and a restore without a save, and a held game keeps its row); TLS-227 (Which
-    files under the stored results count as records when a ticket closes); TLS-228 (The script that writes the
-    reference pages is under a guard of the push gate); TLS-233 (Under an authorized job, a game whose own ROM is
-    not the job's is refused); TLS-240 (After a mistaken fresh start on a replaced machine a restored saved game
-    is never backed up again); TLS-243 (An authorized players' job carries a digest of its settings); TLS-251
-    (The guard over paid work: what the players' starters load beyond the files it names); TLS-260 (A ticket
-    whose paths hold a pattern that can reach a `.claude/` folder is not a documents-only ticket); DOC-044 (What
-    becomes of a proposal that its review rejected or QA found not ready).
+    material); TLS-273 (A proposal round's QA is asked for research of its own, and its form takes it); DOC-038
+    (Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`,
+    how long the tools' check takes).
+  - *Proposed, 5 that the orchestrator may approve* (a follow-up that changes no rule: O29). TLS-208 (Two broken
+    draw files are refused without the file's name); TLS-266 (The simulator's guide of level shifts says what the
+    script rewrites); DOC-042 (The row of checks for a balance change no longer says to delete a results file);
+    DOC-045 (The commands document says that a yes for one job also serves once the standing yes is over);
+    DOC-047 (The picture of the teams and rounds: four labels).
+  - *Proposed, 23 that need the owner's yes* (each is a point of `owner-questions-4.md`, sections 2 to 4).
+    TLS-159 (A fleet job plays with Haiku unless the owner's yes names another model and why); TLS-210 (A check
+    record that is not UTF-8 ends the gate with a traceback and not with a reason); TLS-211 (A part's record
+    committed as executable is skipped by collect without a line); TLS-220 (The gate asks for the settings check
+    when a link named like a settings folder changes); TLS-226 (A game's carried total survives a cut-short state
+    file and a restore without a save, and a held game keeps its row); TLS-227 (Which files under the stored
+    results count as records when a ticket closes); TLS-228 (The script that writes the reference pages is under
+    a guard of the push gate); TLS-233 (Under an authorized job, a game whose own ROM is not the job's is
+    refused); TLS-240 (After a mistaken fresh start on a replaced machine a restored saved game is never backed
+    up again); TLS-243 (An authorized players' job carries a digest of its settings); TLS-250 (The evidence check
+    after the audit: the audit's five lines go, and a file that may differ is still a file); TLS-251 (The guard
+    over paid work: what the players' starters load beyond the files it names); TLS-252 (The gate asks the
+    settings check when a file appears beside a script the build runs); TLS-253 (The push gate looks at the
+    records `dev` holds, not only at those of the checkout); TLS-254 (The documents check with `--since`: a file
+    name without a dot, and a path part too long for the disk); TLS-255 (The worktree script refuses an id that
+    is no ticket being built); TLS-256 (The audit's workflow scripts become tools of the repository); TLS-260 (A
+    ticket whose paths hold a pattern that can reach a `.claude/` folder is not a documents-only ticket); TLS-265
+    (A stored game keeps the list of pictures its player was shown); TLS-267 (One table of every map, and a map
+    drawn as a picture); TLS-268 (A check of a round's source list and rights list); DOC-043 (The guide of a
+    proposal round says what the orchestrator does when a step did not finish); DOC-044 (What becomes of a
+    proposal that its review rejected or QA found not ready).
 - **What works now that did not before the audit.** One line each; the ticket ids lead to
   `agents/tickets/CLOSED.md`, and `docs/ops/` says how each part is used.
   - *Pushes and checks.* GitHub refuses a deletion or a force-push of `dev` and `master` (a ruleset the owner
@@ -199,8 +203,10 @@ otherwise.**
     own briefs untrue more than once.
   - pokecommunity.com and reddit.com refuse an automated reader (HTTP 403, Dec 31); web search and smogon.com
     work. A password never goes into the repository, the conversation or notes.
-- **Open with the owner.** `agents/results/audit-dec30/owner-questions-4.md`, sections 2 and 3: each point with
-  three options. The prompt's eight opening questions are asked first; the points of that page can wait for the
+- **Open with the owner.** `agents/results/audit-dec30/owner-questions-4.md`, sections 2 to 4: each point with
+  three options. Its points 69 to 71 are follow-up tickets that the audit's orchestrator approved, or left open as
+  needing no yes, against the owner's rule of O29: nothing of points 69 and 70 is approved or built before the
+  owner's answer. The prompt's eight opening questions are asked first; the points of that page can wait for the
   moment their work comes up.
 
 **Before that (Dec 30, 03:00 UTC): phases 2 to 5 of the owner's directive are in `dev` and on `master`, on the

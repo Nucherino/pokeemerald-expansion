@@ -6,7 +6,7 @@ title: A check of a round's source list and rights list
 status: proposed
 resume: -
 priority: normal
-needs_owner: no
+needs_owner: yes
 owner_yes: -
 size: small
 seen: 1
@@ -43,3 +43,5 @@ and every proposals file's citations against the source list. It only reads and 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bh.md.
 - 2026-12-31, orchestrator: Passed on from QA of TLS-257 at 7f5a8d94 (Dec 31): the research guide says 'checked' means read at the source on the day named, but the rights list has no column for a day and the workflow's form allows only yes or no, so the day a licence was read is not recorded. To be decided with this ticket.
+- 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.

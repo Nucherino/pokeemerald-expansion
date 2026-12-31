@@ -499,7 +499,11 @@ one commit, write the round's row into `agents/results/rounds.md`, and bring `do
    TLS-163 (a check that plays the changed move animations) and TLS-136 (the simulator's worker, built together
    with the next change of the simulator that moves its fingerprint). On Dec 31 the owner approved TLS-263 and
    TLS-264 for this session, before the first play test; TLS-269 (the interviewer between two sessions) goes with
-   them. The handoff lists the other approved ones. They change tools, not what a player meets. Ask only this:
+   them. The handoff lists the other approved ones. They change tools, not what a player meets. Ten of them are
+   not built before the owner has answered point 70 of `agents/results/audit-dec30/owner-questions-4.md`, and
+   no proposed ticket of that page's point 69 is approved before its answer: the audit found on its last day
+   that its orchestrator had passed these without asking, although each changes a check, the push gate or a
+   refusal, or may (the handoff names them). Ask only this:
    may the research of this phase run beside them (coders work while researchers read), or do they come before
    it? TLS-181 (lists of tools for the seats that only read) is approved and not built: its Log says that the
    research seats' lists must hold the web tools. Whatever the answer, build TLS-181 before any reading seat of

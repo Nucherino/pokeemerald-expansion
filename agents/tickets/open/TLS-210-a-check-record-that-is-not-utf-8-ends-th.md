@@ -6,7 +6,7 @@ title: A check record that is not UTF-8 ends the gate with a traceback and not w
 status: proposed
 resume: -
 priority: low
-needs_owner: no
+needs_owner: yes
 owner_yes: -
 size: small
 seen: 1
@@ -46,3 +46,5 @@ keeps, that script and its page are changed with it.
 
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-an.md.
+- 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.
