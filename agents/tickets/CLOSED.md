@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (394)
+## Complete (395)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -77,6 +77,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-030](archive/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  | doc-keeper-84 | code-reviewer |
 | [DOC-033](archive/DOC-033-the-pool-machine-s-brief-sends-no-messag.md) | docs | engineering | The pool machine's brief sends no message: its branch is the report | normal | 1 | small |  | doc-keeper-117 | code-reviewer |
 | [DOC-035](archive/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 | code-reviewer |
+| [DOC-041](archive/DOC-041-the-picture-of-the-rounds-shows-the-cycl.md) | docs | documentation | The picture of the rounds shows the cycle, an idea round and what each team reads from a play test | normal | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |

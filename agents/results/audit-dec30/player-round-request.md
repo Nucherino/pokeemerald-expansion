@@ -70,8 +70,9 @@ owner's `/usage` reading before it starts and after its three games end.
 4. The owner has answered points 50, 53, 54 and 55 of `owner-questions-4.md` (the token total's three rare
    cases, a game on another ROM, the backup after a mistaken fresh start, the fingerprint of a job's settings).
    The orchestrator recommends building what the owner approves of them before the first paid game.
-5. The spending approval on `dev` covers the round: today it covers script-only checks and one kind of simulator
-   job, and `python3 agents/orchestrator/job_auth.py list` says that no players' job could start [V, Dec 31]. A
+5. The spending approval on `dev` covers the round: once the audit's last landing is on `dev` it covers script-only
+   checks only (TLS-216 took the simulator's kind out of it: a simulator job rests on its own dated yes), and
+   `python3 agents/orchestrator/job_auth.py list` says that no players' job could start [V, Dec 31]. A
    change of that file needs a second party's word at the push.
 6. Each machine's job is in `agents/orchestrator/authorized_jobs.json` on `dev`, with the owner's dated yes, its
    words and its last day (a week after the yes at most). The list is empty today [V].

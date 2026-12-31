@@ -3,7 +3,7 @@ id: DOC-036
 team: docs
 owner_team: engineering
 title: CLAUDE.md after the audit: the lines the owner approved on Dec 30
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the ledger of the audit, section 4, rows O11 (CLAUDE.md is changed at 
 depends_on: -
 paths: CLAUDE.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -57,3 +57,7 @@ It changes the project's first instructions: the owner's yes, given on the diff.
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
 - 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict accept for commit fc10efef1572c50751e7127cfe07ef31d6f60571: Review of DOC-036 at fc10efef: accept; CLAUDE.md equals the two shown diffs byte for byte, the leaned-on tickets are complete, docs_check and check_config pass; the pointer line lacks the 'whatever else this file says' the Log names, and 'new maps' is missing from other documents.
+- 2026-12-31, orchestrator: The line above is the reviewer's own (a code-reviewer that wrote none of it): the two diffs the owner was shown give the committed file byte for byte, and every ticket a line leans on is complete. Its should-fix is about this Log: an earlier line here said the pointer line 'says that the list holds whatever else this file says'; the committed line does not say that. It says where the list is, as the owner was shown it, and only the owner changes it: the half sentence is point 67 of agents/results/audit-dec30/owner-questions-4.md. Its notes: the lists in other documents that repeat who decides now name new maps too (commit 1ec95ec6, under DOC-046); the fleet check typed by hand is said in the commands document (the same commit) and is the owner's open point 59.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. committed as fc10efef, as the owner was shown it; the reviewer's accept is for that commit; QA reads it at the tip

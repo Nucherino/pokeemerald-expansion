@@ -2,7 +2,7 @@
 
 This page continues `owner-questions-3.md` beside it, which stays as the fourth landing put it on `dev`: a stored
 file is not changed once `dev` holds it. It holds every point that was open when the audit ended on Dec 31. None
-of them stops the next session's start: that session asks its own seven opening questions first
+of them stops the next session's start: that session asks its own eight opening questions first
 (`docs/NEXT_SESSION.md`, "The opening questions"), and each point here can wait until its work comes up. The
 owner's words for the answers given so far are in `ledger.md`, section 4 (O1 to O95).
 
@@ -213,3 +213,23 @@ when the next session reaches that step of the cycle.
   of the story. Say so if a part of it should not be public.
 - Whether the two branches the audit no longer needs are gone from GitHub is said in the audit's report; if
   GitHub refused the session, they are the owner's to delete.
+
+**66. The evidence check's lines for this audit's own pages (TLS-272).** `tests/evidence_check.py` lets five
+pages of this folder differ from what `dev` holds (`ledger.md`, `plan.md`, `registry.md`, `risks.md`,
+`baseline/tests.md`), under the comment "These lines go when that audit ends". Taking them out changes a check
+script, so it waits for the owner, and the push needs a second party's word. Until then a later session could
+change those five pages and the check would say nothing. A is heavily recommended.
+- A: yes: the five lines go with the next session's first landing, built by a coder with a reviewer and QA;
+  from then on the audit's pages are held like every other stored file.
+- B: the lines stay until the first round after the audit has ended, so that a late correction of the audit's
+  pages needs no new line; then they go.
+- C: the lines stay, and the comment is changed to say so.
+
+**67. One half sentence for `CLAUDE.md`.** The line added on Dec 31 says where the list of what stays closed
+without the owner's yes is (`docs/WORKFLOWS.md`, "Jobs and locks"). The reviewer of that change found that the
+line does not say which of the two wins: a few lines above it, tool fixes are built without asking, and the list
+closes some changes of tools (the settings file, what authorizes a play job). The reviewer read the line as
+keeping them closed; a reader in a hurry may not. Only the owner changes that file. A is heavily recommended.
+- A: the line gains "and it holds whatever else this file says", with the next session's first landing.
+- B: "tool fixes" in the line above gains "(the list below comes first)".
+- C: no change.

@@ -3,7 +3,7 @@ id: DOC-041
 team: docs
 owner_team: documentation
 title: The picture of the rounds shows the cycle, an idea round and what each team reads from a play test
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -45,6 +45,7 @@ day; what the owner approved for the next session is marked as such.
 - `python3 tests/docs_check.py`: 0 missing paths, 0 stale commands.
 
 ## Decided
+2026-12-31: complete. QA's ready at 7f5a8d94 (Dec 31); notes only, filed as DOC-047.
 
 
 ## Log
@@ -65,3 +66,6 @@ day; what the owner approved for the next session is marked as such.
 - 2026-12-31, orchestrator: testing to review. accepted by its reviewer at this commit; QA reads it with the batch
 - 2026-12-31, qa-release: verdict ready for commit 7f5a8d94b389220280b983f45a2e4719b253691e: QA of DOC-041 at 5423b79c: ready; statements checked against the tip at 7f5a8d94; the stored picture equals a fresh render, nothing cut off; notes only (legend omits some largest-model seats, screen redesigns are missing from the owner's box, 'No tokens' does not hold for a cloud job).
 - 2026-12-31, orchestrator: The line above is QA's own at 7f5a8d94: ready. Its three notes on the picture and a reviewer's note (the ui team is called 'screens') are DOC-047, proposed, for the picture's next change; the owner is shown the new picture then.
+- 2026-12-31, code-reviewer: verdict accept for commit 7f5a8d94b389220280b983f45a2e4719b253691e: Look at the later changes under DOC-041's paths at 7f5a8d94: accept; only 892c8d5a's added NEXT_SESSION.md row in docs/README.md, which leaves the picture and its row as reviewed and contradicts neither.
+- 2026-12-31, orchestrator: The line above is the reviewer's own (a code-reviewer that built none of it), for QA's commit 7f5a8d94: the one later change under the ticket's paths is a row for another page in docs/README.md. The tool had refused the close on Dec 31 without this look.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 7f5a8d94 (Dec 31); notes only, filed as DOC-047.

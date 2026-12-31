@@ -10,7 +10,7 @@ each row is kept current in section 5; the test records are in `baseline/tests.m
 |---|---|---|
 | Owner's teams and other groups of seats | 8 groups, 29 seats | `agents/config/models.yaml` (`seats`); `agents/teams/README.md`, "The seats" [V] |
 | Role files | 9 | `.claude/agents/*.md`; four seats have none (orchestrator, player, interviewer, caretaker) [V] |
-| Teams that look at one side of the game ("lens teams") | 9 | `agents/teams/README.md`, the first table, and one brief each in `agents/teams/` [V]; `agents/teams/known_not_faults.md` is the list all of them read so that a known thing is not reported again |
+| Teams that look at one side of the game ("lens teams") | 11: 9 at the audit's start; story and maps were made teams on Dec 31, on the owner's words (ledger, O87; TLS-257) | `agents/teams/README.md`, the first table, and one brief each in `agents/teams/` [V]; `agents/teams/known_not_faults.md` is the list all of them read so that a known thing is not reported again |
 | Subsystems (scripts, checks, stores) | 24 | the folders and scripts named in section 4 [V] |
 
 A ticket carries both names: `team` is the lens team, `owner_team` the owner's team. For most tickets the two
@@ -18,7 +18,8 @@ fit together like this [V, counted from the 360 ticket files on Dec 30, 08:31 UT
 player-experience = text; art = ui + animation + sprites; engineering = bugs + tools; documentation = docs; qa =
 release. Not every ticket keeps to it: 15 tickets of the lens team tools belong to another owner's team
 (player-experience 7, art 4, balance 4), and 4 of the lens team docs belong to engineering (2), balance (1) and
-art (1).
+art (1). Since Dec 31 the owner's teams hold two more lens teams: player-experience = story + text; art = ui +
+animation + sprites + maps.
 
 ## 2. The groups of seats
 
@@ -36,7 +37,7 @@ decision of Dec 30); on `dev` the older settings stand until the first landing.
 | G-ORC | orchestrator | `CLAUDE.md`; `models.yaml` `orchestrator` | starts every agent, writes tickets, reads every diff, merges, keeps ledger and documents, brings the owner the decisions | every other row | Fable | the session's | 9.65M of the session's 19.82M weighted tokens at 04:27 UTC [V] | DOC-007, DOC-008; TLS-117 | none | this ledger and the tickets' Logs, read by QA | every decision that is the owner's |
 | G-CARE | caretaker | `models.yaml` `caretaker`; `agents/orchestrator/WORKER.md`; `agents/players/fleet_machine.md` | the cloud session that looks after one machine: runs the job it is given and writes its record | S-QUEUE, S-LOCKS, S-APPROVAL, S-CLOUD | Haiku | medium | never started in this form [V: the audit's one cloud session so far, the seat probe's of 06:42 UTC, was a plain session without the caretaker's brief: `probe/driver.md`] | TLS-113, TLS-114, TLS-121 | none | `run_job.py` tests; the first check machine is the real test (the owner's yes O19) | every machine: O16 and O19, script-only, five at most, until Dec 31 19:00 UTC |
 
-## 3. The nine lens teams
+## 3. The lens teams: nine at the audit's start, eleven at its end
 
 Each is one brief that a team lead (Fable, high effort since TLS-109) follows for one round; a round starts only
 on the owner's word. "Reads first" costs no tokens.
@@ -52,6 +53,8 @@ on the owner's word. "Reads first" costs no tokens.
 | L-DOC | docs | `agents/teams/docs.md` (14) | documents that no longer match the code | the diff since the last round | a doc-keeper | 16 complete, 6 open (08:31 UTC, Dec 30) | G-DOC | the check `docs` | `CLAUDE.md`, the showcase |
 | L-TLS | tools | `agents/teams/tools.md` (14) | faults of the players' own tools and the orchestrator's scripts | `check_harness.py`, `talk.py`, the tools' checks | a coder a fix | 180 tickets of the lens team: 130 complete, 50 open (08:55 UTC, Dec 30) | G-ENG | the checks `tools`, `orchestrator-tests`, `harness`, `play-tools` | none for tool fixes |
 | L-REL | release | `agents/teams/release.md` (11) | a patch people can play | `make release`, smoke on it, the showcase | none | 1 complete | G-QA | not run in this audit | a release |
+| L-STY | story (a team since Dec 31) | `agents/teams/story.md` (45 lines) | scenes that contradict each other, stretches with nothing to do, people and villains without reasons | `docs/STORY.md`, the story check's steps, the story's scripts, the players' reports by team (`agents/orchestrator/team_digest.py`) | a researcher; players, for pacing | none of its own yet (ids `STY-`); made a team by TLS-257 (complete) | G-PX | none of its own: no round of it has run, so nothing is measured [U] | story: the owner decides what the story is |
+| L-MAP | maps (a team since Dec 31) | `agents/teams/maps.md` (41 lines) | places without a look of their own, dead ends, walks back that add nothing, places the story lacks | the game's map files read as data (519 maps on Dec 31), the players' album sheets | an inspector a sheet; a researcher | none of its own yet (ids `MAP-`); made a team by TLS-257 (complete); TLS-267 (one table of every map) is proposed | G-ART | none of its own: no round of it has run, so nothing is measured [U] | new maps, new art |
 
 ## 4. The subsystems
 
