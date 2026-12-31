@@ -296,7 +296,8 @@ played, while it lives.
 At each Badge the note also asks one of three questions in turn, the owner's words of Dec 31 (`TEAM_QUESTIONS` in
 `agents/mcp/play/books.py`): one for Story, one for Text, one for Maps. The answer is a report that names its team,
 and the digest puts it under that team alone; so a round holds reports made for these three teams, and not only those
-that a word sent there. TLS-264 (a play round asks the questions its idea round left open) is approved.
+that a word sent there. A play round also asks the questions its idea round left open: the file `questions.csv` of
+`agents/players/`, which the owner sees with the request for the round (TLS-264).
 
 ## Rules that keep the cost down
 

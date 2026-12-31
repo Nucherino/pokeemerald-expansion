@@ -3935,7 +3935,9 @@ class Interviewer(Folder):
         self.script.RUNS = self.root
         self.script.backup.SAVED = self.root / "saved"
         self.script.status = lambda name: {"state": "playing", "type": "BUG", "travel": "flyer", "badges": 2, "playtime": 7300}
+        self.real_ask = self.script.ask
         self.script.ask = lambda told, asked: self.fail("no answer was made up for this call")
+        self.script.QUESTIONS = self.root / "questions.csv"  # never a round's real one
         self.play = self.load("agents/mcp/play_tools.py")
 
     def run_folder(self, name: str = "one", *asked: str, fight: bool = False, last: int = None) -> Path:
@@ -4155,6 +4157,140 @@ class Interviewer(Folder):
                 tools["state"]()
                 self.assertEqual((folder / "shown.csv").exists(), pictures)
         self.assertEqual((folder / "shown.csv").read_text().splitlines()[1:], ["7,3,Petalburg,0001.png"])
+
+    HEADER = "topic,team,proposal,question\n"
+
+    def asked_file(self, *rows: str) -> None:
+        write(self.script.QUESTIONS, self.HEADER + "".join(f"{row}\n" for row in rows))
+
+    def a_round(self, reply: str) -> tuple:
+        """A round with the script's own ask(), only the client stood in for: (the command it would run, what was printed)."""
+        commands, said = [], io.StringIO()
+        self.script.ask, self.script.HOME, self.script.RESULTS = self.real_ask, self.root / "home", self.root / "results"
+
+        def client(command, **_):
+            commands.append(command)
+            return types.SimpleNamespace(returncode=0, stderr="", stdout=json.dumps({"result": json.dumps({"one": reply})}))
+
+        with mock.patch.object(self.script.subprocess, "run", client), contextlib.redirect_stdout(said):
+            self.script.interview()
+        brief = commands[0][commands[0].index("--system-prompt") + 1]
+        return commands[0], commands[0][2], brief, said.getvalue()
+
+    def test_a_rounds_question_of_the_runs_topic_is_asked_once(self) -> None:
+        folder = self.run_folder()  # its topic: "team"
+        self.asked_file('story,story,Mt. Pyre,"Why do you go to Mt. Pyre, as far as you know?"',
+                        "team,balance,The pool,Which Pokemon did you miss?", "team,balance,The pool,Which one did you drop?")
+        _, told, brief, _ = self.a_round("About your team: which  pokemon did you MISS?")
+        self.assertIn("\nround's question: Which Pokemon did you miss?", told)
+        self.assertNotIn("Mt. Pyre", told)  # another topic's
+        self.assertNotIn("did you drop", told)  # one at a time: the first of the file
+        self.assertEqual(brief, self.script.BRIEF + self.script.OWN)
+        self.assertEqual((folder / "ask.txt").read_text(), "About your team: which pokemon did you MISS?\n")
+        others = self.openers("training", "story", "words", "places", "pace") * 2
+        for left in ("ask.txt", "ask.last.json"):  # answered, and a later round
+            (folder / left).unlink()
+        for asked, then in ((["which pokemon did you miss?"], "Which one did you drop?"),
+                            (["which pokemon did you miss?", "Which one  did you drop?"], None)):
+            self.run_folder("one", *(f"About your team: {question}" for question in asked), *others)
+            told = self.script.facts("one", self.script.round_questions())[0]
+            self.assertIn("\ntopic team: ", told)
+            if then:
+                self.assertIn(f"\nround's question: {then}", told)
+            else:
+                self.assertNotIn("round's question", told)
+
+    def test_words_that_stand_only_in_an_answer_were_not_asked(self) -> None:
+        folder = self.run_folder()
+        write(folder / "interview.md", "- [1:00, 2 badges] Q: About training: much? | A: Which one did you miss?\n")
+        told = self.script.facts("one", [("team", "Which one did you miss?")])[0]
+        self.assertIn("\nround's question: Which one did you miss?", told)
+
+    def test_a_question_without_the_rounds_words_is_a_miss(self) -> None:
+        folder = self.run_folder()
+        self.asked_file("team,balance,The pool,Which Pokemon did you miss?")
+        *_, said = self.a_round("About your team: which Pokemon did you want?")
+        self.assertIn(' one: skipped, the question does not hold the round\'s question after "About your team:": ', said)
+        self.assertFalse((folder / "ask.txt").exists())
+        self.assertEqual(self.script.MISSED, {"one": {"team": 1}})
+
+    def test_without_the_file_or_with_a_bad_one_the_call_is_the_same(self) -> None:
+        folder = self.run_folder()
+
+        def once() -> tuple:
+            for left in ("ask.txt", "ask.last.json"):
+                (folder / left).unlink(missing_ok=True)
+            self.script.MISSED.clear()  # each file on its own: a miss would move the run on to another topic
+            command, _, _, said = self.a_round("About your team: full?")
+            return command, (folder / "ask.last.json").read_text(), said
+
+        command, mark, said = once()
+        # byte for byte what it was before there was a file: the brief, the facts and the mark
+        self.assertEqual(command[command.index("--system-prompt") + 1], self.script.BRIEF)
+        self.assertEqual(command[2], "\n".join((
+            "## one", "type BUG, starter ?, travels as a flyer, 2 badges, 2:01 of play", "party (species:level): ?",
+            "no boss fight to ask about",
+            f'topic team: begin the question with "About your team:" and ask about: {self.script.TOPICS[1][3]}')))
+        self.assertEqual(mark, '{"playtime": 7300, "badges": 2, "bosses": 0, "topic": "team"}')
+        self.assertNotIn("questions.csv", said)
+        row = self.HEADER + "team,balance,x,"
+        for text, why in (("", "lacks a column"), ("topic,question\nteam,Why?\n", "lacks a column"), (self.HEADER, ""),
+                          (self.HEADER + "weather,balance,x,Why?\n", "line 2 left out, unknown topic 'weather'"),
+                          (row + "\n", "it has no question"), (row + "Why, then?\n", "more cells than columns"),
+                          (row + "Did the music fit?\n", "not asked about 'music'"),
+                          (row + "Was the VS screen long?\n", "not asked about 'VS screen'"),
+                          (row + "Did the type aura help?\n", "not asked about 'aura'"),
+                          (row + "Was an animation slow?\n", "not asked about 'animation'"),
+                          (row + "Which sounds stayed?\n", "not asked about 'sounds'"),
+                          (row + '"Why?\nteam,balance,x,Was it raining?\n', "it cannot be read"),  # a quote never closed
+                          (row + '"Why did you\nstop?"\n', "its question holds a line break"),
+                          (row + "Why did you\x00 stop?\n", "a character that cannot be printed"),
+                          (row + "Why did you\x07 stop?\n", "a character that cannot be printed"),
+                          (row + 'Was the "gym" hard?\n', "write it without double quotes"),
+                          (b"\xff\xfe\x00", "it cannot be read"), (None, "it cannot be read")):
+            with self.subTest(text):
+                if text is None:
+                    self.script.QUESTIONS.unlink()
+                    self.script.QUESTIONS.mkdir()  # there, and no file that can be opened
+                else:
+                    self.script.QUESTIONS.write_bytes(text if isinstance(text, bytes) else text.encode())
+                again, kept, said = once()
+                self.assertEqual((again, kept), (command, mark))
+                self.assertIn(why, said)
+
+    def test_a_row_left_out_leaves_the_other_rows(self) -> None:
+        self.asked_file("weather,balance,x,Why?", "team,balance,x,Did it sound right?", "team,balance,x,Why\x00?",
+                        'team,balance,x,Was the "gym" hard?', 'team,balance,x,"Why\nthen?"', "team,balance,x,Was it raining?")
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(self.script.round_questions(), [("team", "Was it raining?")])
+        folder = self.run_folder()
+        _, told, _, _ = self.a_round("About your team: Was it raining?")
+        self.assertIn("\nround's question: Was it raining?", told)
+        self.assertEqual((folder / "ask.txt").read_text(), "About your team: Was it raining?\n")
+
+    @unittest.skipUnless(shutil.which("node"), "node is not installed")
+    def test_the_proposals_form_takes_a_question_and_does_not_ask_for_one(self) -> None:
+        """proposal-round.js run as the body of a function, with stand-ins for the Workflow tool's: no agent."""
+        probe = """
+const source = require('fs').readFileSync(process.argv[1], 'utf8').replace('export ', '')
+const run = new (Object.getPrototypeOf(async () => {}).constructor)('args', 'agent', 'parallel', 'log', source)
+const seen = {}
+const item = { seat: { name: 's', role: 'r', report_by: 5 }, owner_team: 'o', teams: ['story'], papers: ['p'] }
+run({ step: 'proposals', round: 'made-up', question: 'q', items: [item] },
+  async (prompt, opts) => { Object.assign(seen, { prompt, form: opts.schema }); return {} },
+  all => Promise.all(all.map(one => one())), () => {}).then(() => console.log(JSON.stringify(seen)))
+"""
+        done = subprocess.run(["node", "-e", probe, str(REPO / "agents/orchestrator/workflows/proposal-round.js")],
+                              capture_output=True, text=True, timeout=60)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        seen = json.loads(done.stdout)
+        field = seen["form"]["properties"]["questions"]
+        self.assertNotIn("questions", seen["form"]["required"])
+        self.assertIn("proposals_file", seen["form"]["required"])
+        self.assertEqual(field["items"]["required"], ["proposal", "team", "topic", "question"])
+        self.assertEqual(field["items"]["properties"]["topic"]["enum"], list(self.script.OPENERS))
+        self.assertIn("names ONE question", seen["prompt"])
+        self.assertIn("the orchestrator decides whether another agent takes it", seen["prompt"])
 
 
 if __name__ == "__main__":

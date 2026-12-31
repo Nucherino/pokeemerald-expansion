@@ -88,7 +88,8 @@ go under `rights`, and QA's form has none.
   [`agents/teams/research.md`](../../teams/research.md), `team` among them), `could_not_read`, `not_reached`,
   `paper`.
 - `proposals`: `done`, `report`, `proposals_file` (the text of one proposals file), `needs` (what this owner team
-  needs from another), `seen_again`, `for_the_owner`, `not_reached`.
+  needs from another), `seen_again`, `for_the_owner`, `not_reached`, and, only where a proposal rests on a guess that
+  players can test, `questions` (the proposal's title, the team, the interviewer's topic, one question).
 - `review`: `summary`, a verdict for each proposal (`accept`, `revise`, `reject`), `findings`, `own_research`
   (rows with the columns of the source list), `rights` (rows with the columns of the rights list), `not_checked`.
   It has no `paper`.
@@ -136,6 +137,14 @@ No verdict of these is an approval: `accept` and `ready` say a proposal is fit t
 7. **At the end**: the round's cost into `agents/results/rounds.md`, with the proposals filed and how many the
    reviews and QA sent back; the papers move to `agents/results/ROUND/` in one commit.
 
+**Questions for the next play round** (a result's `questions`): the orchestrator writes them into the file
+`questions.csv` of `agents/players/`, first line `topic,team,proposal,question` (a cell with a comma in quotes, the
+question without its opener and without double quotes), and shows it to the owner with the request for the play round.
+The owner's yes for it is recorded with the round's job, and the file is committed before that job is authorized, so the
+job's commit holds it.
+`agents/players/interview.py` asks them; the answers reach the teams by the topic's opener (`team_digest.py`). For the
+next round the file is removed or replaced.
+
 ### When a step did not finish
 
 An agent says itself what it did not do. Nothing of it is dropped in silence: a part that was not reached is named
@@ -168,7 +177,8 @@ day, with `dry: true`: a `research` step, whose one agent returned its form with
 and a step `toString`, which the script refused before any agent. The other four steps were tried by the tool only
 with the script as first committed. QA's research of its own (its words in the brief and `own_research` in its
 form) was added after these runs and was tried with stand-ins only. So were `rights` in the reviewer's form and
-the sentences on a page's text, on a piece's rights, on a reviewer's rows and on QA's `checks` (TLS-271).
+the sentences on a page's text, on a piece's rights, on a reviewer's rows and on QA's `checks` (TLS-271). The field
+`questions` and the lead's words on it (TLS-264) were not tried by the tool.
 
 The first real round (`ideas-1`, Dec 31, 2026; its papers are in `agents/work/ideas-1/`) ran `audit` and `research`:
 six runs, 29 agents, 17 audits and 12 research papers. Every agent came back with `done: true`, and every one named

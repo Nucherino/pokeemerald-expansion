@@ -36,10 +36,11 @@ The owner saw this list on Dec 31, 2026 and chose all eight in turn
 | `pace` | "About the pace:" | balance, story |
 | `looks` | "About what you saw:" | sprites, ui, maps |
 
-The script chooses the topic, the interviewer only the words. It takes the one the run has been asked least often:
-the answered questions in `interview.md`, plus those skipped while the script runs. A tie goes to the first from a
-start row that each run has by its name. `fight` can be asked only of a boss fight the running session played
-since the last question, `looks` only when it was shown pictures since then. A question that does not begin with its
+The script chooses the topic, the interviewer only the words, except where the round's `questions.csv` holds a question on
+that topic that the run has not answered: then that one is asked, word for word after the opener. It takes the topic
+the run has been asked least often: the answered questions in `interview.md`, plus those skipped while the script runs.
+A tie goes to the first from a start row that each run has by its name. `fight` can be asked only of a boss fight the
+running session played since the last question, `looks` only when it was shown pictures since then. A question that does not begin with its
 topic's opener, or asks nothing after it, is not asked. The pictures shown are listed in the run's `shown.csv`
 (`../mcp/play_tools.py` writes it, `interview.py` reads it; a stored game does not keep it).
 
