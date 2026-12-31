@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 10:54 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 11:01 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -21,13 +21,13 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   rounds, and the questions to put to the owner first. Then three parts of `agents/results/audit-dec30/`: section
   4 of `ledger.md` (the owner's answers word for word, O1 to O96; the whole file is very long), section 10 of
   `report.md` (every open decision, with the letter the audit recommends) and sections 2 to 4 of
-  `owner-questions-4.md` (the same decisions with their options). The rest when a step needs it: `report.md` (what
-  is done, verified, blocked, not run), `synthesis.md` (what the audit found across the teams and what it
-  recommends, in order), `registry.md` (every team, seat and subsystem with the state it ended in), `risks.md`
-  (the 15 unsafe paths), `player-round-request.md` (the request for a first small play test) and the ledger's
-  other sections (the cost in 8, the completion matrix in 11, the log in 10). How each tool works now is in
-  `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four pictures.
-  `docs/learn/README.md` teaches the same system to a newcomer.
+  `owner-questions-4.md` (the same decisions with their options; those of points 74 to 77 stand in `report.md`).
+  The rest when a step needs it: `report.md` (what is done, verified, blocked, not run), `synthesis.md` (what the
+  audit found across the teams and what it recommends, in order), `registry.md` (every team, seat and subsystem
+  with the state it ended in), `risks.md` (the 15 unsafe paths), `player-round-request.md` (the request for a
+  first small play test) and the ledger's other sections (the cost in 8, the completion matrix in 11, the log in
+  10). How each tool works now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a
+  script writes six, four pictures. `docs/learn/README.md` teaches the same system to a newcomer.
 - **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 149 are closed,
   2 rejected (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of
   TLS-250), 32 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-053
@@ -116,8 +116,8 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
        The part of it in `team_digest.py`, a file its paths do not name, is built as its Log says.
     4. TLS-269, once the saving half of TLS-156 is closed (`tests/tools_check.py`).
     5. The round's script, one after another: TLS-271 on the owner's yes (the prompt's opening question 10),
-       before the first research step; TLS-273, before the first QA step; TLS-264, once TLS-269 is closed too
-       (`interview.py`), before the first play test.
+       before the first research step; TLS-273, before the first QA step (until then QA gets that task by hand,
+       as the prompt says); TLS-264, once TLS-269 is closed too (`interview.py`), before the first play test.
     6. After TLS-181: DOC-038 (`artist.md`), before the first animation round; DOC-052 (the teams' guide, so not
        beside TLS-273), once the orchestrator has approved it.
     7. TLS-136 with the simulator's next change, and after the owner's answer to point 75 of `report.md`: its
@@ -254,8 +254,8 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
 - **Open with the owner.** `agents/results/audit-dec30/owner-questions-4.md`, sections 2 to 4: each point with
   three options. Its points 69 to 71 are follow-up tickets that the audit's orchestrator approved, or left open
   as needing no yes, against the owner's rule of O29: nothing of points 69 and 70 is approved or built before the
-  owner's answer. Points 74 to 77, found after that page was stored, are in section 10 of `report.md` beside it. The
-  prompt's ten opening questions are asked first; the points of that page can wait for the moment their work
+  owner's answer. Points 74 to 77, found after that page was stored, are in section 10 of `report.md` beside it.
+  The prompt's ten opening questions are asked first; the points of that page can wait for the moment their work
   comes up.
 
 **Carried over from before the audit.** The blocks of Dec 27 to 30 that stood here are a record now, word for word:
