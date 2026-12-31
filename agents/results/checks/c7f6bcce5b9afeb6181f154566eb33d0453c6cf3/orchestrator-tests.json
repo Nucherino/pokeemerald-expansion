@@ -1,0 +1,36 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "c7f6bcce5b9afeb6181f154566eb33d0453c6cf3",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2026-12-31T14:19:11Z",
+ "ended": "2026-12-31T14:29:03Z",
+ "seconds": 592.2,
+ "tree_clean": true,
+ "rom_sha1": "015f9ed3b7783a2c8a3d083925d49304634591b3",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "............................................................................................................................................................................................................................................................................................................",
+  "note: TLS-128 (complete in 5331b51c95): agents/config/resources.yaml has a later commit, e75c2995b6, and 1 more after it",
+  "note: TLS-259 (complete in dd56e06742): agents/mcp/play/game.py has a later commit, 2f968abf44",
+  "note: TLS-271 (complete in 18add66bda): agents/orchestrator/workflows/README.md has a later commit, 5bffbd48d1, and 1 more after it",
+  "note: TLS-273 (complete in 50d6f41dcf): agents/orchestrator/workflows/README.md has a later commit, 225749d7ff, and 3 more after it",
+  "note: TLS-281 (complete in b571766490): tests/tools_check.py has a later commit, b7568a2f94",
+  "........................................",
+  "----------------------------------------------------------------------",
+  "Ran 947 tests in 591.310s",
+  "OK"
+ ]
+}
