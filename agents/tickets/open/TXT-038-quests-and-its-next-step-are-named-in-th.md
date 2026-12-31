@@ -3,7 +3,7 @@ id: TXT-038
 team: text
 owner_team: player-experience
 title: QUESTS and its Next Step are named in the first hour
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -66,3 +66,5 @@ Cost of option 1: a small coder ticket. Risk: one more box in the opening. First
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, the orchestrator: assignee set to 'coder-5' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-5: built on t/TXT-038 as 6982a1a3 (on top of TXT-042 and DOC-062). The box: 'PROF. BIRCH: Your menu has QUESTS.' / 'Next Step there says where to go.' The new test 'Monotype: Prof. Birch names QUESTS in the lab, for every type' fails before (EXPECT failed) and passes after. make -j4 ok; Monotype 159 of 159; make check exit 0 (5835 passed, 18 known failing, 18 assumptions failed, 393 to do); docs_check and tools_check clean. Story check not run: the step stands in the scene mentor_introduced for both rivals. A picture of the box for Fire was taken. Not done: the ticket's optional play round, which needs the owner's own yes.
+- 2026-12-31, orchestrator: implementing to testing.
