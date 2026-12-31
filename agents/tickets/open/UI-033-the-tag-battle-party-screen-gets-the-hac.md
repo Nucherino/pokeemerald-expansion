@@ -3,7 +3,7 @@ id: UI-033
 team: ui
 owner_team: art
 title: The tag-battle party screen gets the hack's cards
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
@@ -51,3 +51,4 @@ Pictures of the tag-battle party screen with the longest names, one fainted Pok√
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-art.md.
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
+- 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026

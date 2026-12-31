@@ -3,7 +3,7 @@ id: BAL-037
 team: balance
 owner_team: balance
 title: Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist
-status: proposed
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
@@ -42,3 +42,4 @@ A unit test finds, for every wild, starter, exchange and legendary pick whose ev
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-balance.md.
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
+- 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026

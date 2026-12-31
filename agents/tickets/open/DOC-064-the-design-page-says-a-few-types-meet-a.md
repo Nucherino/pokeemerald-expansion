@@ -3,7 +3,7 @@ id: DOC-064
 team: docs
 owner_team: documentation
 title: The design page says "a few types" meet a League member above the next; it is 15 of 18
-status: proposed
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, round ideas-1: follow-ups found by the reviewers of 
 evidence: docs/DESIGN.md, line 236; agents/tickets/open/BUG-020-the-league-s-rising-order-does-not-hold-f.md, the reviewer's notes in its Log; app/src/monotype/data/bosses.h, the League's shifts
 depends_on: -
 paths: docs/DESIGN.md, agents/sim/gym_round.py, app/src/monotype/monotype.c
-assignee: -
+assignee: doc-keeper
 reviewer: -
 tests: -
 tokens: 0
@@ -38,3 +38,6 @@ Each sentence is checked against the table it describes; the ROM is the same bef
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-follow-ups.md.
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
+- 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'doc-keeper' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.

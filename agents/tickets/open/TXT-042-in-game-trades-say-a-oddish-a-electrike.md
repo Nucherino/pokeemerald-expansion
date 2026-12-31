@@ -3,7 +3,7 @@ id: TXT-042
 team: text
 owner_team: player-experience
 title: In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS"
-status: proposed
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, round ideas-1: follow-ups found by the reviewers of 
 evidence: agents/results/ideas-1/review-player-experience.md, the finding on the line check; app/data/maps/RustboroCity_House1/scripts.inc, lines 39 and 47
 depends_on: -
 paths: app/data/maps/RustboroCity_House1/scripts.inc, app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc, app/dev_scripts/, tests/unit/monotype.c
-assignee: -
+assignee: coder-1
 reviewer: -
 tests: -
 tokens: 0
@@ -38,3 +38,6 @@ A test in tests/unit/monotype.c or a step of the line check fails on "a " before
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-follow-ups.md.
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
+- 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'coder-1' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.

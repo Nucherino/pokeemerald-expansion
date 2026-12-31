@@ -3,7 +3,7 @@ id: TXT-039
 team: text
 owner_team: player-experience
 title: Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene
-status: proposed
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The player-experience lead (text), round ideas-1
 evidence: agents/results/ideas-1/audit/text-1-story-words.md, the table of voices, findings 7 to 10 and the ten points a writer must know first, read with its part of agents/results/ideas-1/checks.md; the review, agents/results/ideas-1/review-player-experience.md (until the round ends agents/results/ideas-1/review-player-experience.md); looked up for this correction: app/data/text/match_call.inc lines 2315 and 2330, the paths of TXT-034; agents/results/ideas-1/research/text-writing.md, findings 1, 4 and 6; agents/results/ideas-1/research/owner-retention-and-two-hoenn-hacks.md, parts 1.3 and 6 (P1.4); agents/results/ideas-1/qa-art-and-player-experience.md
 depends_on: -
 paths: agents/teams/text-voices.md, agents/teams/text.md, agents/teams/base_lines.py, tests/tools_check.py, docs/WORKFLOWS.md
-assignee: -
+assignee: coder-2
 reviewer: -
 tests: python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -59,3 +59,6 @@ Other ways: leave it to each ticket's reviewer (that is how the green lines stay
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from ideas-1-player-experience.md.
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's reply of Dec 31, 2026 to the question 'How much of the improvements may I build?' was the list: ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064"
+- 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'coder-2' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
