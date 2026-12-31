@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "ddb0d5bd065e462fb3b9f58204512e9ff2d3e317",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which wrote none of it) at ddb0d5bd: Only the five story parts changed: assigned to done, history appended, slots freed. Times and state equal each stored record, identical to its slot branch's. No approval, older or new job changed. Nothing waits or is assigned, so nothing new can start.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2026-12-31T18:20:20Z"
+}
