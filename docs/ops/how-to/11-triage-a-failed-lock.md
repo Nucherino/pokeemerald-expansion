@@ -85,7 +85,7 @@ The holder's state says what the repository does by itself:
 |---|---|---|
 | `running` | the job goes on and frees its locks when it ends | wait for it |
 | `gone (the next job takes over)` | the next job that asks takes over and says `took over from the job ...` | nothing to the locks |
-| ``its `run` is gone and its command still runs`` (or `what its command left behind still runs`) | the lock stays held until the job's limit; then the next job that asks stops what is left, says `stopped what was left of the job ...` and takes over; what it may not stop, or could not, it names with `could not stop all that was left of the job ...`, and the lock stays held | wait for the limit, or tell the orchestrator |
+| ``its `run` is gone and its command still runs`` (or `what its command left behind still runs`) | the lock stays held until the job's limit; then the next job that asks stops what is left, says `stopped what was left of the job ...` and takes over; what it may not stop, or could not, it names with `could not stop all that was left of the job ...`, and the lock stays held while it is counted; what outlived the first program of a session in a players job is never stopped for that alone. Past the limit, where only that is left, the next job stops none of it, a shell there neither: it says `could not stop all that was left of the job ...`, and the lock stays held until those programs end. Where `run` could neither write the command's session nor stop the command, there is no limit: no job stops anything, and the lock stays held until those programs end | wait for the limit, or tell the orchestrator. No script ends what outlived such a session: the orchestrator finds whose it is |
 | `an emulator outside the locks: ...` | it is counted; a job waits while there is no room | find whose it is; do not stop another's |
 
 **Recovery that the repository defines:**
@@ -125,10 +125,11 @@ The holder's state says what the repository does by itself:
 
 **What the locks do not hold:**
 
-- For a kind with `detached` programs, a shell, `setsid` or `nohup` counts as a job's by the job's id alone,
-  whatever its checkout ([`WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks").
-- When `run` could not write its command's session into the record and then cannot stop the command, the holder
-  reads as gone while the command still runs. It takes both faults at once.
+- For a kind with `detached` programs, a shell, `setsid` or `nohup` with the job's id that names this lock folder
+  counts as the job's, whatever its checkout ([`WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks").
+- When `run` cannot write its command's session into the record, cannot stop the command and cannot write the
+  record again, the holder may read as gone once `run` has ended, while the command still runs. It takes all three
+  faults; `run` says `the record of the job ID could not be written either ...`.
 
 A program that someone starts by hand takes no lock: only `run` takes one (the first lines of
 [`locks.py`](../../../agents/orchestrator/locks.py)).
@@ -166,15 +167,16 @@ A program that someone starts by hand takes no lock: only `run` takes one (the f
 |---|---|
 | `the job ID already holds locks on this machine: a job runs once` (exit 74, no line in the log) | it runs already; look at `status`; start no second one |
 | `no locks: ... holders.json cannot be read ...` (exit 2) | stop; run the `grep` command that the line prints (it only reads); give the line and the list to the orchestrator; delete nothing |
+| `no locks: the locks of the job ID could not be taken: ... Its command was not started` (exit 2) | nothing ran; tell the orchestrator, who has the disk or folder put right |
 | `no locks: the guard of the locks (...) was not free for 30 s: ...` | a process holds it; no command frees it; tell the orchestrator |
 | `'<kind>' is not a kind of job in agents/config/resources.yaml: ...` (exit 2) | take a kind from the reference page |
 | `stopped: the job ID was asked to stop (...)` | someone's signal stopped it; find out whose before a new run |
 | `timed-out` again | tell the orchestrator; do not raise the limit |
 | a holder names a process that has nothing to do with the job | start no job; tell the orchestrator. A session without the job's mark is not stopped, and the lock stays held while it lives |
-| `could not stop all that was left of the job ...` | the lock stays held; find whose the named process is; tell the orchestrator |
-| `the job ID is over, and of its programs N still alive (process ...)` | `status` shows whether the lock is still held; tell the orchestrator |
+| `could not stop all that was left of the job ...` | the lock stays held unless a `took over from the job ...` line follows (`status` says). For a players job the line ends `; what outlived the first program of its session is not stopped for that alone, and holds the locks until it ends`; where only that was left, nothing was tried. Find whose the named process is; tell the orchestrator |
+| `the job ID is over, and of its programs N still alive (process ...)` | `status` shows whether the lock is still held (it is for what outlived the first program of a session in a players job, until that ends); tell the orchestrator |
 | `the locks of the job ID could not be freed: ... Its command ...` | the end of the line says what became of the command; tell the orchestrator, who has the disk freed or the holders file put right; the next job takes the locks over once `run` and what it started have ended |
-| `no locks: the command of the job ID was started, then the locks could not be written: ...` | the end of the line says whether the command ran to its end, was stopped, or could not be stopped (then it still runs); tell the orchestrator; no new run before the cause is put right |
+| `no locks: the command of the job ID was started, then the locks could not be written: ...` | the end of the line says whether the command ran to its end, was stopped (`has ended` where programs are left), or could not be stopped (then it still runs), and names what is still alive; tell the orchestrator; no new run before the cause is put right |
 
 ## Blast radius
 

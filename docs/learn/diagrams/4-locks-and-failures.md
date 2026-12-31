@@ -64,8 +64,11 @@ it is killed, nobody watches: the command goes on and the locks stay held, which
 still use what they guard. `locks.py status` shows this, but nothing acts on it until another job asks for locks.
 After the limit, that job stops what is left, writes down `timed-out` and takes over. Here no exit code exists,
 only that line. It stops only what it can show to be the job's, by the job's name, which the programs a job
-starts are given. If something is left, it says so, and the locks stay held. If everything has ended by itself,
-the next job takes over and says so.
+starts are given. One thing it does not stop, in a job that starts players: where the command and the players'
+programs are gone and only what they left running apart from the command still runs, that job says so, stops
+nothing and does not take over. If something is left, it says so, and the locks stay held while what is left still
+counts as the job's ("What fails together" says what counts). If everything has ended by itself, the next job
+takes over and says so.
 
 An emulator that no lock accounts for, started by hand, counts toward the machine's four too. A job waits only if
 it needs emulators and the total would then pass four. Beside one such emulator a job that needs two still runs,
@@ -89,9 +92,12 @@ script reads git's own log of the commits since the build, and refuses.
 A fault reaches as far as what is shared. The picture follows one job; this is what stands around it.
 
 - **One job** has its own locks. Its time limit ends them: `timed-out`. `run` sees to that or, if `run` was killed,
-  the next job that asks. A program that cannot be stopped can keep them held, but not in every case: `run` names a
-  players' program that has cut itself loose from the command and will not stop, and frees the locks all the same.
-  A job that never got its locks held none: it ends as `lock-timeout`, or with `no locks:` (below).
+  the next job that asks. A program that cannot be stopped keeps them held while it counts as the job's. What
+  counts is the command and what it started, as long as that has not cut itself loose, that is, set itself up to
+  run apart from them, in a group of its own that the computer calls a **session**. In a job that starts players,
+  more counts. A program that runs them and has the job's name counts, loose or not. So does any program with that
+  name, loose too, once the first program of its session has ended, whoever started that session; it is not stopped
+  for that alone. A job that never got its locks held none: it ends as `lock-timeout`, or with `no locks:` (below).
 - **One checkout** shares a ROM and run folders. A second job of the same group waits, and may end as
   `lock-timeout`. While something plays this ROM, `make` refuses to build it. That is no state of a job: `make`
   stops with a line that starts `no build now`. Another checkout has its own ROM and run folders.

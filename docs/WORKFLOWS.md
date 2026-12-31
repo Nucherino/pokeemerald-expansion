@@ -701,37 +701,57 @@ plans. The file starts nothing.
   worktrees included: each job with the number its kind says, not with what its command really starts.
 - A job that cannot have its locks waits ten minutes (`locks.wait_minutes`, or `--wait`), then fails with the
   state `lock-timeout` and exit code 74; one line in `failures.jsonl` beside the locks says what held them. It is
-  not tried again by itself.
+  not tried again by itself. A `run` that cannot read or write the locks before its command is started (a damaged
+  holders file, a full disk, a folder it may not write) says so in one line that begins `no locks:`, starts
+  nothing and ends with 2.
 - A job that lasts longer than its kind's minutes is stopped: state `timed-out`, code 76. Stopped are the job's
   programs in the command's own session, whatever process group they are in, and those in the sessions of the
-  programs its kind names as `detached` that the job started; a program the command started in yet another session,
-  which the settings do not name, is not seen.
+  programs its kind names as `detached` that the job started and that still run; a program the command started in
+  yet another session, which the settings do not name, is not seen (for a kind with `detached` programs, one case
+  below is).
 - A session is stopped only when it is shown to be the job's: `run` still holds its command's process, or a live
   program in the session carries the job's mark (`MONOTYPE_JOB` in its environment, the job's id, which what the
   command starts inherits). Then every program of the session is stopped, also one that was started without the
   mark. What is still alive afterwards is counted and said, and the locks stay held while a program of the
-  command's session is. A kernel before 5.3 has no way to signal safely, so there nothing is signalled.
+  command's session is, or, for a kind with `detached` programs, one of those programs or what has outlived the
+  first program of its session (below). A kernel before 5.3 has no way to signal safely, so there nothing is
+  signalled.
 - A players job is not over when its command returns: the launcher returns at once and the games go on. The job
   keeps its locks, its slot and its limit until none of the kind's `detached` programs (the launcher, the players,
   the interviews, the keeper) that it started still runs. `run` knows its own by that mark; a players line someone
   started by hand, or an editor open on one of those files, is neither waited for nor stopped. A program of the
   job that is still a shell, `setsid` or `nohup` is on its way to be one of them: it is waited for at most ten
-  seconds after the command returned or one of them was last seen, and stopped with them at the end. The mark is
-  the job's id and nothing else, and no checkout is looked at for these three: one that carries the same id from
-  elsewhere (a job of that id under another `MONOTYPE_LOCKS`, a mark set by hand) counts as this job's, and is
-  waited for and stopped with its session.
+  seconds after the command returned or one of them was last seen, and stopped with them at the end. Beside the
+  id, `run` gives its command the folder of its locks (`MONOTYPE_JOB_LOCKS`). Such a shell, `setsid` or `nohup`
+  counts only when its environment names this lock folder (that variable, or `MONOTYPE_LOCKS` as an older `run`
+  passed it on); one that names no folder counts when the script uses the default one. No checkout is looked at
+  for these three: with one folder, a mark set by hand counts as this job's, and is waited for and stopped with
+  its session.
+- What a `detached` program started in its session is in no list once that program has ended. So, for a kind with
+  `detached` programs, a session whose first program has ended holds the job's locks while a live program in it
+  has the job's id and names this lock folder. It is named, and it is not stopped for that alone: the locks are
+  held until it ends, also past the job's limit.
 - `run` asked to stop (SIGTERM, SIGHUP, Ctrl-C) stops its command and frees its locks. `run` killed outright
   leaves the command running and the lock held; once the job's limit is past, the next job that asks for locks
   stops what is left and says so. What it may not stop, or could not, it names (`could not stop all that was left
-  of the job ...`), and the lock stays held while a program of the command's session, or one of the job's
-  `detached` programs, is alive. A lock whose holder is gone altogether is taken over, and the taker says so.
+  of the job ...`), and the lock stays held while a program of the command's session is alive, or, for a kind with
+  `detached` programs, one of those programs or what outlived the first program of its session with the job's
+  mark. Past the limit, where no program of the command's session and none of the `detached` programs is left, and
+  only what outlived the first program of a session still holds, the next job stops none of it, a shell there
+  neither: it says `could not stop all that was left of the job ...`, and the lock stays held until those programs
+  end. A lock whose holder is gone altogether is taken over, and the taker says so.
 - The holder's record names the machine's boot and when its processes started, so after a restart, or when a
-  process number was given out again, another program does not count as the holder. Where those cannot be read, or
-  an older version of the script wrote the record, the number alone says who holds; what is stopped still needs
-  the proof above.
+  process number was given out again, another program does not count as the holder. One case is left: a session
+  that was given the command's number and whose own first program has already ended (as after a daemon's double
+  fork) cannot be told from what the command left, so it holds the locks; without the job's mark it is not
+  stopped. Where the boot or a start cannot be read, or an older version of the script wrote the record, the
+  number alone says who holds; what is stopped still needs the proof above.
 - When the locks cannot be freed (a full disk, a damaged holders file), `run` says so and returns the same exit
   code as otherwise. When they cannot be written right after the command started, `run` stops the command, says so
   and ends with 2, or with the command's own code if it had already ended and its kind has no `detached` programs.
+  What it says then names what is still alive. Programs of the command's session that could not be stopped then
+  are written down without a limit and hold the locks until they end; where that cannot be written either, `run`
+  says so.
 - The locks are in `~/.cache/monotype-locks` (or where `MONOTYPE_LOCKS` says), outside every checkout. A holders
   file that cannot be read stops every job until it is put right; a deleted one reads as "nothing is held".
 - The queue: `python3 agents/orchestrator/scheduler.py status`, `… add PLAN.json`, `… plan --dry-run`, `… plan`,

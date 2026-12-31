@@ -13,40 +13,56 @@ file, in a folder outside every checkout: ~/.cache/monotype-locks, or the folder
 
 A job that cannot have its locks waits, and not without end: after locks.wait_minutes (or --wait) it fails with
 the state `lock-timeout`, exit code 74, and one line in failures.jsonl beside the locks that says what held them.
+A `run` that cannot read or write the locks before its command is started (a damaged holders file, a full disk, a
+folder it may not write) says so in one line that begins "no locks:", starts nothing and ends with 2. A line of
+failures.jsonl that cannot be written is said, and changes nothing else.
 A command that runs longer than its kind's `minutes` is stopped with the state `timed-out`, exit code 76: the job's
 programs in the command's own session are ended, whatever process group they are in, and so are those in the session
-of every program its kind names as `detached` that this job started. A program the command started in yet another
-session, which the settings do not name, is not seen.
+of every program its kind names as `detached` that this job started and that still runs. A program the command started in yet another
+session, which the settings do not name, is not seen (for a kind with `detached` programs, one case below is).
 
 What proves that a session is the job's: `run` still holds its own command's process, or a live program of the session
 carries the job's mark (below). Then every program of it is the job's, also one started with an environment of its own:
 a program comes into a session only by being started in it. A session with no such proof is not stopped, whatever its
 number: another's program stopped is worse than the job's own left. Each signal goes to the process that was looked
 at and to no later one with its number. What is still alive afterwards is counted and said, and the job's locks stay
-held while a program of the command's session is.
+held while a program of the command's session is, or, for a kind with `detached` programs, one of those programs or
+what has outlived the first program of its session (below).
 
 A kind with `detached` programs (the players: their launcher returns at once and the games go on): the job lasts,
 with its locks and its limit, until none of those programs that it started still runs. A program of the job that is
 still a shell, `setsid` or `nohup` is on its way to be one: it is waited for too, for at most STARTING_SECONDS after
 the command has returned or the last such program was seen, and stopped with them at the end. "It started" is read from
-the mark `run` puts in its command's environment (MONOTYPE_JOB, the job's id), which every program the command
-starts inherits; and only an interpreter (python, uv, a shell) with the program among its first words counts. So a
-players line started by hand, an editor or a `tail` on one of those files is neither waited for nor stopped; and a
-program that empties its environment before it starts another would not be seen (none of the players' tools does).
-The mark holds the id and nothing else, and for a shell, `setsid` or `nohup` no checkout is looked at: one that carries
-the same id from elsewhere (a job of that id under another MONOTYPE_LOCKS, a mark set by hand) counts as this job's, is
-waited for and is stopped with its session.
+the mark `run` puts in its command's environment (MONOTYPE_JOB, the job's id, and beside it MONOTYPE_JOB_LOCKS, the
+folder of its locks), which every program the command starts inherits; and only an interpreter (python, uv, a shell)
+with the program among its first words counts. So a players line started by hand, an editor or a `tail` on one of
+those files is neither waited for nor stopped; and a program that empties its environment before it starts another would not be seen (none of the players' tools does).
+A shell, `setsid` or `nohup` with the job's id counts only when its environment also names this lock folder
+(MONOTYPE_JOB_LOCKS, or MONOTYPE_LOCKS as a `run` of an older version passed it on); one that names no folder counts
+when this script uses the default one. No checkout is looked at for these three: with one folder, a mark set by hand
+counts as this job's, is waited for and is stopped with its session. A program of the kind's list is known by its
+file in this checkout and the job's id alone.
+A `detached` program leads a session of its own, and what it started there is in no list once it has ended. So, for
+a kind with `detached` programs, a session whose first program has ended holds the job's locks while a live program
+in it has the job's id and names this lock folder, whoever opened that session. It is named, and it is not stopped
+for that alone: the locks are held until it ends, also past the job's limit. Without such a program, a session whose
+first program has ended is not counted.
 
 A holder is the `run` process, the command it started and the kind's detached programs. Its record names the boot of
 the machine and when the `run` process and the first program of the command's session started: after a restart, or
-when a number was given out again, what has the number now is not the holder. Where the boot or a start cannot be
-read, or an older version of this script wrote the record, the number alone says who holds (what is stopped still
-needs the proof above). When all are gone the lock is taken over, and the taker says so. When the `run` process is
+when a number was given out again, what has the number now is not the holder. One case is left: a session that has
+been given the command's number and whose own first program has already ended (as after a daemon's double fork)
+cannot be told from what the command left, so it holds the locks; without the job's mark it is not stopped. Where the
+boot or a start cannot be read, or an older version of this script wrote the record, the number alone says who holds
+(what is stopped still needs the proof above). When all are gone the lock is taken over, and the taker says so. When the `run` process is
 gone (killed) and the rest still runs, the lock stays held until the job's limit; after that the next job that asks
-stops what is left, says so, and takes over. What it may not stop, or could not, it names, and the lock stays held.
+stops what is left, says so, and takes over. What it may not stop, or could not, it names, and the lock stays held
+while it is counted as above.
 A `run` that is asked to stop (SIGTERM, SIGHUP, Ctrl-C) stops its command and frees its locks first. When the locks
 cannot be freed (a full disk, a damaged holders file) `run` says so and still returns the command's exit code; when
-they cannot be written right after the command was started, it stops the command and says that.
+they cannot be written right after the command was started, it stops the command and says that, and what is still
+alive. Programs of the command's session that it could not stop then are written down, without a limit, and hold the
+locks until they end; where that cannot be written either, it says so.
 
 Emulators that no lock accounts for (a script started by hand, a player) are counted too, from /proc, so a job
 waits for them as well; the tools themselves are not changed and take no lock when run by hand. That is the limit of
@@ -56,6 +72,7 @@ agents/sim, tests/play or agents/players that runs in the checkout counts, also 
 until it is put right; one that was deleted reads as "nothing is held".
 """
 import argparse
+import contextlib
 import datetime
 import fcntl
 import hashlib
@@ -78,6 +95,7 @@ GUARD_SECONDS = 30  # how long anything waits for the guard of the holders file
 PROC = Path("/proc")
 RUNS_A_SCRIPT = re.compile(r"python[0-9.]*|uv|sh|bash|dash")
 MARK = "MONOTYPE_JOB"  # in the environment of a job's command, and so of all it starts: the job's id
+FOLDER_MARK = "MONOTYPE_JOB_LOCKS"  # beside it: the lock folder of the `run` that set the mark, links followed
 ON_THE_WAY = ("sh", "bash", "dash", "setsid", "nohup")  # a job's program that is still one of these is being started
 # How long such a program is waited for after the command returned. From fork to the program itself takes milliseconds,
 # on a machine with too much to do seconds; a shell the job leaves for good must not hold the job much longer than that.
@@ -107,8 +125,12 @@ class LockTimeout(Exception):
         self.held_by = held_by
 
 
+def default_folder() -> Path:
+    return Path.home() / ".cache/monotype-locks"
+
+
 def folder() -> Path:
-    return Path(os.environ.get("MONOTYPE_LOCKS") or Path.home() / ".cache/monotype-locks")
+    return Path(os.environ.get("MONOTYPE_LOCKS") or default_folder())
 
 
 def resources(root: Path = REPO) -> dict:
@@ -181,15 +203,28 @@ def path_of(word: str, pid: int) -> Path | None:
         return None
 
 
-def job_of(pid: int) -> str | None:
-    """The job a process was started for: the mark in its environment. None: no mark, or its environment is not ours to read."""
+def in_environment(pid: int, name: str) -> str | None:
+    """A variable in a process's environment. None: it has none, or its environment is not ours to read."""
     try:
         for entry in (PROC / str(pid) / "environ").read_bytes().split(b"\0"):
-            if entry.startswith(MARK.encode() + b"="):
-                return entry[len(MARK) + 1:].decode(errors="replace")
+            if entry.startswith(name.encode() + b"="):
+                return entry[len(name) + 1:].decode(errors="replace")
     except OSError:
         pass
     return None
+
+
+def job_of(pid: int) -> str | None:
+    """The job a process was started for: the mark in its environment."""
+    return in_environment(pid, MARK)
+
+
+def of_this_folder(pid: int) -> bool:
+    """Whether a process's environment names the lock folder this script uses: by the mark of its `run`, or else by
+    MONOTYPE_LOCKS. One that names none is of the default folder."""
+    named = in_environment(pid, FOLDER_MARK) or in_environment(pid, "MONOTYPE_LOCKS")
+    there = path_of(named, pid) if named else Path(os.path.realpath(default_folder()))
+    return there == Path(os.path.realpath(folder()))
 
 
 def detached(checkout: Path, entries: list[str], job: str) -> list[int]:
@@ -203,8 +238,20 @@ def detached(checkout: Path, entries: list[str], job: str) -> list[int]:
 
 def starting(job: str) -> list[int]:
     """The processes of this job that are still the shell, `setsid` or `nohup` which will become a program of it. By
-    the mark alone: what such a process will become, and of which checkout, is not to be read from it yet."""
-    return [pid for pid, _, words in programs() if pid != os.getpid() and Path(words[0]).name in ON_THE_WAY and job_of(pid) == job]
+    the mark and the lock folder: what such a process will become, and of which checkout, is not to be read from it yet."""
+    return [pid for pid, _, words in programs()
+            if pid != os.getpid() and Path(words[0]).name in ON_THE_WAY and job_of(pid) == job and of_this_folder(pid)]
+
+
+def outlived(job: str) -> list[int]:
+    """The processes of the sessions whose first program has ended and in which a live program has this job's mark and
+    names this lock folder: what a `detached` program of the job may have left behind. For a kind with such programs
+    they are counted, and not stopped for that alone."""
+    found = programs()
+    led = {pid for pid, _, _ in found}
+    sessions = {session for pid, session, _ in found
+                if session > 1 and session not in led and pid != os.getpid() and job_of(pid) == job and of_this_folder(pid)}
+    return [pid for session in sessions for pid in session_alive(session) if pid != os.getpid()]
 
 
 def session_held(holder: dict) -> int | None:
@@ -226,7 +273,8 @@ def alive(holder: dict) -> str:
     rest = session_alive(session) if session else []
     if rest:
         return f"its `run` is gone and its command still runs (process {', '.join(map(str, rest))})"
-    left = detached(Path(holder["checkout"]), holder.get("detached") or [], holder["job"])
+    entries = holder.get("detached") or []
+    left = sorted({*detached(Path(holder["checkout"]), entries, holder["job"]), *(outlived(holder["job"]) if entries else [])})
     return f"its `run` is gone and what its command left behind still runs (process {', '.join(map(str, left))})" if left else ""
 
 
@@ -281,8 +329,13 @@ class Locks:
 
     def write(self, holders: list[dict]) -> None:
         scratch = self.where / f"holders.json.{os.getpid()}.tmp"
-        scratch.write_text(json.dumps(holders, indent=1))
-        os.replace(scratch, self.where / "holders.json")
+        try:
+            scratch.write_text(json.dumps(holders, indent=1))
+            os.replace(scratch, self.where / "holders.json")
+        except OSError:  # what was written halfway is taken away; the holders file is as it was
+            with contextlib.suppress(OSError):
+                scratch.unlink()
+            raise
 
     def living(self, holders: list[dict], say=None) -> tuple[list[dict], list[dict]]:
         """(the holders that still hold, those that are gone). With `say` (a job is asking for locks): a holder whose
@@ -290,14 +343,19 @@ class Locks:
         for h in holders if say else []:
             was = alive(h) if started(h["pid"]) != h["started"] and h.get("until") is not None and self.clock() > h["until"] else ""
             if was:
-                left = stop_all(session_held(h), Path(h["checkout"]), h.get("detached") or [], h["job"])
+                session, checkout, entries = session_held(h), Path(h["checkout"]), h.get("detached") or []
+                if session and session_alive(session) or detached(checkout, entries, h["job"]):
+                    left = stop_all(session, checkout, entries, h["job"])
+                else:  # held by nothing but what outlived a session: counted, and nothing is signalled for it, a shell there neither
+                    left = outlived(h["job"]) if entries else []
                 if left and h["job"] in self.told:
                     continue
-                self.failure(h["job"], h["kind"], "timed-out", self.clock() - h["until"], [was])
+                self.note(say, h["job"], h["kind"], "timed-out", self.clock() - h["until"], [was])
                 if left:
                     self.told.add(h["job"])
                     say(f"could not stop all that was left of the job {h['job']} ({h['kind']}): {was}, and its limit was {stamp(h['until'])}; "
-                        f"{still_run(left)}. A session without a program that carries the job's mark is not touched")
+                        f"{still_run(left)}. A session without a program that carries the job's mark is not touched"
+                        + ("; what outlived the first program of its session is not stopped for that alone, and holds the locks until it ends" if h.get("detached") else ""))
                 else:
                     say(f"stopped what was left of the job {h['job']} ({h['kind']}): {was}, and its limit was {stamp(h['until'])}")
         gone = [h for h in holders if not alive(h)]
@@ -348,7 +406,7 @@ class Locks:
                     self.write(holders)
             waited = self.clock() - began
             if waited >= limit:
-                self.failure(job, kind_name, "lock-timeout", waited, blocked)
+                self.note(say, job, kind_name, "lock-timeout", waited, blocked)
                 raise LockTimeout(f"the job {job} waited {round(waited)} s for its locks (the limit is {round(limit)} s) and gives up: " + "; ".join(blocked), blocked)
             self.sleep(min(self.settings["locks"]["poll_seconds"], max(limit - waited, 0.01)))
 
@@ -366,11 +424,20 @@ class Locks:
         with self.guarded():
             self.write([h for h in self.read() if h["job"] != job])
 
-    def leave(self, job: str) -> None:
-        """In place of release(), when programs of the command's session could not be stopped: the holder counts as one
-        whose `run` is gone, also while this process goes on, so the lock is held until those programs have ended."""
+    def leave(self, job: str, session: int | None = None, since: str | None = None) -> None:
+        """In place of release(), when programs of the job could not be stopped or are not to be: the holder counts as
+        one whose `run` is gone, also while this process goes on, so the lock is held until those programs have ended.
+        `session` and `since`: the command's, while programs are left in it; also where bind() never wrote them."""
         with self.guarded():
-            self.write([{**h, "started": "ended"} if h["job"] == job else h for h in self.read()])
+            self.write([{**h, "started": "ended", "session": session, "session_started": since} if h["job"] == job else h
+                        for h in self.read()])
+
+    def note(self, say, job: str, kind: str, state: str, seconds: float, held_by: list[str]) -> None:
+        """failure(), where a log that cannot be written must not take the place of what happened."""
+        try:
+            self.failure(job, kind, state, seconds, held_by)
+        except OSError as error:
+            say(f"failures.jsonl does not have that: {error}")
 
     def failure(self, job: str, kind: str, state: str, seconds: float, held_by: list[str]) -> None:
         self.where.mkdir(parents=True, exist_ok=True)
@@ -484,11 +551,14 @@ def stop(session: int, job: str, ours: bool = False) -> list[int]:
 def stop_all(session: int | None, checkout: Path, entries: list[str], job: str, ours: bool = False) -> list[int]:
     """Ends what a job left: its command's session, then the sessions of its detached programs and of what is on the way
     to be one. The mark says that each of those was started under the job's command, in a session the command or one of its
-    programs opened. It is as good as the id is one job's: see the opening text. Returns what is still alive."""
+    programs opened. It is as good as the id is one job's: see the opening text. Returns what is still alive, also
+    what outlived the first program of its session and so is not stopped here."""
     left = stop(session, job, ours) if session else []
     pids = detached(checkout, entries, job) + starting(job) if entries else []
     for other in {session_of(pid) for pid in pids} - {None, session, os.getsid(0)}:
         left += stop(other, job)
+    if entries:
+        left += [pid for pid in outlived(job) if pid not in left]
     return left
 
 
@@ -544,6 +614,9 @@ def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None
     except LocksDamaged as damaged:
         print(f"no locks: {damaged}", file=sys.stderr)
         return 2
+    except OSError as error:  # nothing was started, and a holders file is written whole or not at all
+        print(f"no locks: the locks of the job {job} could not be taken: {error}. Its command was not started", file=sys.stderr)
+        return 2
     kind = locks.settings["job_kinds"][kind_name]
     limit, leaves, poll = kind["minutes"] * 60, list(kind.get("detached") or []), locks.settings["locks"]["poll_seconds"]
     child, handlers, began, code, first, unbound = None, {}, time.monotonic(), 127, None, None  # 127: what is returned when the command cannot be started
@@ -555,7 +628,7 @@ def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None
         handlers = {number: signal.signal(number, asked_to_stop) for number in (signal.SIGTERM, signal.SIGHUP, signal.SIGINT)}
     try:
         try:
-            child = subprocess.Popen(command, cwd=root, start_new_session=True, stdout=output, stderr=subprocess.STDOUT if output else None, env={**os.environ, MARK: job})
+            child = subprocess.Popen(command, cwd=root, start_new_session=True, stdout=output, stderr=subprocess.STDOUT if output else None, env={**os.environ, MARK: job, FOLDER_MARK: os.path.realpath(locks.where)})
             first = started(child.pid)
         except OSError as error:
             print(f"the command could not be started: {error}", file=sys.stderr)
@@ -583,7 +656,8 @@ def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None
             signal.signal(number, signal.SIG_IGN)
         by_itself = child is not None and ended(child, 0)
         left = stop_all(child.pid, root, leaves, job, ours=first is not None and started(child.pid) == first) if child is not None else []  # none is left after a job that ended by itself
-        held = child is not None and bool(session_alive(child.pid))
+        rest = child is not None and bool(session_alive(child.pid))
+        held = rest or child is not None and bool(leaves and (detached(root, leaves, job) or outlived(job)))
         own = child.poll() if child is not None else None
         fate = "was not started" if child is None else f"ran and ended with exit code {own}" if by_itself else "could not be stopped" if own is None else "was stopped"
         code = own if code is None else code
@@ -591,13 +665,20 @@ def run(job: str, kind_name: str, command: list[str], wait_minutes: float | None
             print(f"the job {job} is over, and of its programs {still_run(left)}", file=sys.stderr)
         if unbound:
             code = own if by_itself and not leaves else 2  # a launcher's own exit code says nothing of the games that were stopped
-            print(f"no locks: the command of the job {job} was started, then the locks could not be written: {unbound}. The command {fate}"
-                  + (", and what it left running was stopped" if leaves and by_itself else ""), file=sys.stderr)
+            print(f"no locks: the command of the job {job} was started, then the locks could not be written: {unbound}. The command "
+                  + ("has ended" if left and fate == "was stopped" else fate)  # "was stopped": only when nothing is left
+                  + (f", and of the job's programs {still_run(left)}" if left else ", and what it left running was stopped" if leaves and by_itself else ""), file=sys.stderr)
         try:
-            (locks.leave if held else locks.release)(job)
+            if held:
+                locks.leave(job, child.pid if rest else None, first if rest else None)
+            else:
+                locks.release(job)
         except (LocksDamaged, OSError) as error:
             if not unbound:
                 print(f"the locks of the job {job} could not be freed: {error}. Its command {fate}", file=sys.stderr)
+            elif rest:
+                print(f"the record of the job {job} could not be written either ({error}): it does not name the command's session, so the locks "
+                      f"may read as free once this `run` has ended, while {still_run(left)}", file=sys.stderr)
         for number, before in handlers.items():
             signal.signal(number, before)
     return code

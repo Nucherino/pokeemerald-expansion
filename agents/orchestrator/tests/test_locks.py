@@ -142,7 +142,7 @@ class Machine(unittest.TestCase):
     @staticmethod
     def marked(job: str = "") -> dict:
         """This process's environment with this job's mark, or with none (these tests are themselves run as a job by the push gate)."""
-        plain = {name: value for name, value in os.environ.items() if name != "MONOTYPE_JOB"}
+        plain = {name: value for name, value in os.environ.items() if name not in ("MONOTYPE_JOB", "MONOTYPE_JOB_LOCKS")}
         return {**plain, "MONOTYPE_JOB": job} if job else plain
 
     def edited(self, **fields) -> None:
@@ -700,8 +700,12 @@ class Run(Machine):
 
     def quietly(self, *command: str, kind: str = "script-check") -> tuple[int, list[str]]:
         """locks.run in this process: its exit code and the lines it prints."""
-        said = io.StringIO()
-        with contextlib.redirect_stderr(said):
+        said, real = io.StringIO(), subprocess.Popen
+
+        def kept(*words, **more) -> subprocess.Popen:  # a command `run` could not stop is waited for by end_all, not dropped while it runs
+            self.started.append(real(*words, **more))
+            return self.started[-1]
+        with contextlib.redirect_stderr(said), mock.patch.object(locks.subprocess, "Popen", kept):
             code = locks.run("r6-tools", kind, list(command), root=self.one)
         return code, said.getvalue().splitlines()
 
@@ -845,6 +849,240 @@ class Run(Machine):
         job.kill()  # a `run` that was killed: what its command left running is still listed
         job.wait()
         self.assertIn(command, listed(said.stderr))
+
+    def end_later(self, pid: int) -> None:
+        """A program the test started through another one, whose number it read from it: ended after the test, if it is still the same."""
+        since = locks.started(pid)
+        self.addCleanup(lambda: since and locks.started(pid) == since and not gone(pid) and os.kill(pid, signal.SIGKILL))
+
+    def players(self) -> None:
+        """The kind like the players', looked at often."""
+        self.settings("retired_profiles:", MADE_UP_KIND.replace("MINUTES", "1") + "retired_profiles:")
+        self.settings("  poll_seconds: 5\n", "  poll_seconds: 0.1\n")
+
+    def leaving(self, stays: float = 0, env: str = "None", words: str = "[sys.executable, '-c', 'import time; time.sleep(60)']") -> list[str]:
+        """The players' launcher, whose program starts one of its own that is in no list (`left.pid`), in its own session, and
+        ends after `stays` seconds. `env`: that one's environment, and `words`: its command line, both as Python."""
+        command = self.launcher(stays)
+        (self.one / "agents/players/playthrough.py").write_text(
+            "import os, subprocess, sys, time\n"
+            f"left = subprocess.Popen({words}, env={env}, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)\n"
+            "open('left.pid', 'w').write(str(left.pid))\n"
+            "open('player.pid', 'w').write(str(os.getpid()))\n"
+            "time.sleep(float(sys.argv[-1]))\n")
+        return command
+
+    def test_a_full_disk_at_the_first_write_is_one_line_and_nothing_is_started(self) -> None:
+        line = "no locks: the locks of the job r6-tools could not be taken: [Errno 28] No space left on device. Its command was not started"
+        full = OSError(errno.ENOSPC, "No space left on device")
+        for case, disk in (("no write", self.full_disk(0)), ("half a write", mock.patch.object(locks.os, "replace", side_effect=full))):
+            with self.subTest(case=case):
+                with disk:
+                    code, said = self.quietly(sys.executable, "-c", "open('ran.txt', 'w')")
+                self.assertEqual((code, said), (2, [line]))
+                self.assertFalse((self.one / "ran.txt").exists())
+                self.assertEqual(self.locks().read(), [])
+                self.assertEqual(list((self.root / "locks").glob("*.tmp")), [])
+        (self.root / "not-a-folder").write_text("")
+        with mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(self.root / "not-a-folder")}):
+            done = self.run_job("--job", "r6-tools", "--kind", "script-check", "--", sys.executable, "-c", "open('ran.txt', 'w')")
+        self.assertEqual((done.returncode, done.stderr.count("\n")), (2, 1), done.stderr)
+        self.assertRegex(done.stderr, "^no locks: the locks of the job r6-tools could not be taken: .* Its command was not started$")
+        self.assertFalse((self.one / "ran.txt").exists())
+
+    def test_a_log_of_failures_that_cannot_be_written_changes_no_state(self) -> None:
+        command = self.left_behind()
+        full = mock.patch.object(locks.Locks, "failure", side_effect=OSError(errno.ENOSPC, "No space left on device"))
+        line = "failures.jsonl does not have that: [Errno 28] No space left on device"
+        said = io.StringIO()
+        with full, contextlib.redirect_stderr(said):  # within the limit of what was left
+            code = locks.run("late", "sim-share", [sys.executable, "-c", "open('ran.txt', 'w')"], wait_minutes=0, root=self.one)
+        self.assertEqual((code, said.getvalue().splitlines()[0]), (locks.LOCK_TIMEOUT, line))
+        self.assertRegex(said.getvalue().splitlines()[1], "^lock-timeout: the job late waited ")
+        self.assertFalse((self.one / "ran.txt").exists())
+        self.clock.now += 601
+        with full:
+            self.take("sim-b", "sim-share")  # past the limit: what was left is stopped, and the lock taken over, as with a log
+        self.assertEqual(self.said[0], line)
+        self.assertRegex(self.said[1], "^stopped what was left of the job sim-a")
+        self.assertIsNotNone(command.wait(timeout=10))
+
+    def test_a_command_that_could_not_be_recorded_or_stopped_holds_its_lock(self) -> None:
+        """Two faults at once: the write of the session fails, and nothing can be signalled. With a third, the write of the
+        holder that is left fails too, and that is said."""
+        self.settings("    cores: 1\n    groups: []\n    minutes: 60\n", "    cores: 1\n    groups: [pictures]\n    minutes: 0.01\n")
+        sleeper = "import os, sys, time; open(sys.argv[1], 'w').write(str(os.getpid())); time.sleep(60)"
+        unsignalled = mock.patch.object(locks.os, "pidfd_open", side_effect=OSError(errno.ENOSYS, "Function not implemented"))
+        for writes, held in (((1,), True), ((1, 2), False)):
+            with self.subTest(writes=writes):
+                name = f"command-{len(writes)}.pid"
+                with unsignalled, self.full_disk(*writes):
+                    code, said = self.quietly(sys.executable, "-c", sleeper, name, kind="research")
+                command = self.pid_in(self.one / name)
+                self.end_later(command)
+                self.assertEqual(code, 2)
+                self.assertEqual(said[:2], [f"the job r6-tools is over, and of its programs 1 still alive (process {command})",
+                                            "no locks: the command of the job r6-tools was started, then the locks could not be written: [Errno 28] No space left on device. "
+                                            f"The command could not be stopped, and of the job's programs 1 still alive (process {command})"])
+                if held:
+                    self.assertEqual(len(said), 2)
+                    (holder,) = self.locks().read()
+                    self.assertEqual((holder["session"], holder["session_started"]), (command, locks.started(command)))
+                    self.assertIn(f"its `run` is gone and its command still runs (process {command})", self.locks().status()[0])
+                    with self.assertRaisesRegex(locks.LockTimeout, "the job r6-tools .* holds the run folders of pictures"):
+                        self.take("next", "research")  # no limit was written down: nothing is stopped by this one either
+                    self.assertFalse(gone(command))
+                else:
+                    self.assertEqual(said[2:], ["the record of the job r6-tools could not be written either ([Errno 28] No space left on device): it does not name the command's session, "
+                                                f"so the locks may read as free once this `run` has ended, while 1 still alive (process {command})"])
+                os.kill(command, signal.SIGKILL)
+                wait_until(self, lambda: gone(command))
+                self.locks().release("r6-tools")
+
+    def test_a_shell_that_names_another_lock_folder_is_not_the_jobs(self) -> None:
+        here, other = str(self.root / "locks"), str(self.root / "other-locks")
+
+        def shell(**names: str) -> int:
+            env = {name: value for name, value in self.marked("r6-fire").items() if name != "MONOTYPE_LOCKS"}
+            process = subprocess.Popen(["sh", "-c", "sleep 60; true"], cwd=self.one, start_new_session=True, env={**env, **names})
+            self.started.append(process)
+            self.addCleanup(lambda: process.poll() is None and os.killpg(process.pid, signal.SIGKILL))  # a session and group of its own
+            wait_until(self, lambda: (Path("/proc") / str(process.pid) / "cmdline").read_bytes().startswith(b"sh\0"))
+            return process
+        foreign = {"another folder, as an older `run` passed it on": shell(MONOTYPE_LOCKS=other),
+                   "another folder by the mark of its `run`": shell(MONOTYPE_JOB_LOCKS=other, MONOTYPE_LOCKS=here),
+                   "no folder named: the default one, which this is not": shell()}
+        own = {"the mark of its `run`, its own locks moved": shell(MONOTYPE_JOB_LOCKS=here, MONOTYPE_LOCKS=other),
+               "an older `run`, which passed the folder on": shell(MONOTYPE_LOCKS=here),
+               "a folder named from the program's own": shell(MONOTYPE_LOCKS="../locks")}
+        self.assertEqual(sorted(locks.starting("r6-fire")), sorted(process.pid for process in own.values()))
+        with mock.patch.dict(os.environ, {"HOME": str(self.root / "home")}):  # this script uses the default folder now
+            del os.environ["MONOTYPE_LOCKS"]
+            self.assertEqual(locks.starting("r6-fire"), [foreign["no folder named: the default one, which this is not"].pid])
+        for process in own.values():
+            os.killpg(process.pid, signal.SIGKILL)
+            process.wait()
+        self.players()
+        done = self.run_job("--job", "r6-fire", "--kind", "left-behind", "--", "sh", "-c", "echo \"$MONOTYPE_JOB_LOCKS\" > named.txt; exit 3")
+        self.assertEqual((done.returncode, done.stderr), (3, ""))
+        self.assertEqual((self.one / "named.txt").read_text(), here + "\n")
+        self.assertEqual({case: process.poll() for case, process in foreign.items()}, dict.fromkeys(foreign))  # not waited for, not stopped
+
+    def test_the_line_for_locks_that_cannot_be_written_names_what_is_still_alive(self) -> None:
+        """A players job whose program cannot be stopped: the launcher ended by itself, or was stopped."""
+        self.players()
+        real_signal = locks.signalled
+        for stays, fate in ((False, "ran and ended with exit code 0"), (True, "has ended")):
+            with self.subTest(fate=fate):
+                (self.one / "player.pid").unlink(missing_ok=True)
+                player: list[int] = []
+                command = self.launcher(60)
+                if stays:
+                    command[-1] += "; import time; time.sleep(60)"
+
+                def bind(self_, job: str, session: int, until: float | None = None) -> None:
+                    player.append(self.pid_in(self.one / "player.pid"))
+                    self.end_later(player[0])
+                    if not stays:
+                        wait_until(self, lambda: gone(session))
+                    raise OSError(errno.ENOSPC, "No space left on device")
+
+                def signalled(pid: int, since: str | None, session: int, sign: int) -> None:
+                    if pid not in player:
+                        real_signal(pid, since, session, sign)
+                with mock.patch.object(locks.Locks, "bind", bind), mock.patch.object(locks, "signalled", signalled):
+                    code, said = self.quietly(*command, kind="left-behind")
+                self.assertEqual((code, said), (2, [f"the job r6-tools is over, and of its programs 1 still alive (process {player[0]})",
+                                                    "no locks: the command of the job r6-tools was started, then the locks could not be written: [Errno 28] No space left on device. "
+                                                    f"The command {fate}, and of the job's programs 1 still alive (process {player[0]})"]))
+                self.assertIn(f"its `run` is gone and what its command left behind still runs (process {player[0]})", self.locks().status()[0])
+                os.kill(player[0], signal.SIGKILL)
+                wait_until(self, lambda: gone(player[0]))
+                self.locks().release("r6-tools")
+
+    def test_what_a_player_leaves_in_its_session_holds_the_lock_and_is_not_stopped(self) -> None:
+        self.players()
+        done = self.run_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.leaving())
+        left = self.pid_in(self.one / "left.pid")
+        self.end_later(left)
+        self.assertEqual((done.returncode, done.stderr), (0, f"the job r6-fire is over, and of its programs 1 still alive (process {left})\n"))
+        self.assertFalse(gone(left))
+        self.assertIn(f"its `run` is gone and what its command left behind still runs (process {left})", self.locks().status()[0])
+        self.assertEqual(self.run_job("--job", "second", "--kind", "left-behind", "--wait", "0.005", "--", "true").returncode, locks.LOCK_TIMEOUT)
+        os.kill(left, signal.SIGKILL)
+        wait_until(self, lambda: gone(left))
+        after = self.run_job("--job", "second", "--kind", "left-behind", "--", "true")
+        self.assertEqual(after.returncode, 0)
+        self.assertRegex(after.stderr, "^took over from the job r6-fire ")
+
+    def test_after_a_killed_run_what_a_player_left_holds_the_lock_past_the_limit(self) -> None:
+        self.players()
+        job = self.start_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.leaving(stays=60))
+        player, left = self.pid_in(self.one / "player.pid"), self.pid_in(self.one / "left.pid")
+        self.end_later(player)
+        self.end_later(left)
+        wait_until(self, lambda: self.locks().read()[0]["until"] is not None)
+        job.kill()
+        job.wait()
+        os.kill(player, signal.SIGKILL)  # the listed program ends; what it started goes on in its session
+        wait_until(self, lambda: gone(player))
+        self.assertIn(f"its `run` is gone and what its command left behind still runs (process {left})", self.locks().status()[0])
+        self.clock.now = self.locks().read()[0]["until"] + 1
+        with self.assertRaisesRegex(locks.LockTimeout, "the job r6-fire .* holds the run folders of players"):
+            self.take("second", "left-behind")
+        self.assertEqual(len(self.said), 1)
+        self.assertRegex(self.said[0], rf"^could not stop all that was left of the job r6-fire \(left-behind\): .*; 1 still alive \(process {left}\)\. A session without a program that "
+                                       r"carries the job's mark is not touched; what outlived the first program of its session is not stopped for that alone, and holds the locks until it ends$")
+        self.assertFalse(gone(left))
+
+    def test_after_a_killed_run_a_shell_a_player_left_is_not_stopped_at_the_limit(self) -> None:
+        """A shell is what `starting` finds: where nothing but what outlived the player holds, it is not stopped either."""
+        self.players()
+        job = self.start_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.leaving(stays=60, words="['sh', '-c', 'sleep 60 & echo $! > under.pid; wait']"))
+        player, shell, under = (self.pid_in(self.one / name) for name in ("player.pid", "left.pid", "under.pid"))
+        for pid in (player, shell, under):
+            self.end_later(pid)
+        wait_until(self, lambda: self.locks().read()[0]["until"] is not None)
+        job.kill()
+        job.wait()
+        os.kill(player, signal.SIGKILL)
+        wait_until(self, lambda: gone(player))
+        self.assertEqual(locks.starting("r6-fire"), [shell])
+        self.clock.now = self.locks().read()[0]["until"] + 1
+        with self.assertRaisesRegex(locks.LockTimeout, "the job r6-fire .* holds the run folders of players"):
+            self.take("second", "left-behind")
+        self.assertEqual((gone(shell), gone(under)), (False, False))
+        self.assertEqual(len(self.said), 1)
+        self.assertRegex(self.said[0], r"^could not stop all that was left of the job r6-fire \(left-behind\): .*; 2 still alive ")
+
+    def test_what_a_player_leaves_without_the_mark_of_this_folder_is_not_counted(self) -> None:
+        """As before: without the proof a session is not the job's."""
+        self.players()
+        elsewhere = "{**{k: v for k, v in os.environ.items() if k != 'MONOTYPE_JOB_LOCKS'}, 'MONOTYPE_LOCKS': 'elsewhere'}"
+        for env in ("{}", elsewhere):
+            with self.subTest(env=env):
+                (self.one / "left.pid").unlink(missing_ok=True)
+                done = self.run_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.leaving(env=env))
+                left = self.pid_in(self.one / "left.pid")
+                self.end_later(left)
+                self.assertEqual((done.returncode, done.stderr), (0, ""))
+                self.assertFalse(gone(left))
+                self.assertEqual(self.locks().read(), [])
+
+    def test_a_session_number_whose_new_first_program_has_ended_holds_and_is_not_stopped(self) -> None:
+        """The limit that the opening text names: such a session cannot be told from what the command left."""
+        stranger = subprocess.Popen(["sh", "-c", "sleep 60 > /dev/null & echo $!"], start_new_session=True, stdout=subprocess.PIPE, text=True, env=self.marked())
+        self.started.append(stranger)
+        sleeper = int(stranger.stdout.readline())
+        self.end_later(sleeper)
+        stranger.stdout.close()
+        stranger.wait()
+        self.assertEqual(os.getsid(sleeper), stranger.pid)
+        self.take("sim-a", "sim-share")
+        self.edited(started="ended", session=stranger.pid, session_started="1", until=self.clock.time() - 1)
+        with self.assertRaisesRegex(locks.LockTimeout, "the job sim-a .* holds the run folders of sim"):
+            self.take("sim-b", "sim-share")
+        self.assertFalse(gone(sleeper))
 
     def test_no_command_and_an_unknown_kind(self) -> None:
         self.assertEqual(self.run_job("--job", "x", "--kind", "mining", "--", "true").returncode, 2)

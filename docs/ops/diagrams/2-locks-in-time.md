@@ -67,6 +67,9 @@ while the machine's emulators would be too many. The numbers are the settings' o
 stop that reaches all that is left. When the next job may not or cannot stop it, the lock stays held. That, a
 players job, and what the locks do not see, are in [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks".
 
+Case 3 shows the locks freed after the stop. They stay held when a program of the command's session survives it.
+For a players job, one of its listed programs, or what outlived the first program of a session, holds them too.
+
 ## Where each line comes from
 
 In this table `locks.py` is `agents/orchestrator/locks.py`, and "tests" is
