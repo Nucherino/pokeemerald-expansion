@@ -1,6 +1,6 @@
 # What the audit found across the teams, and what it recommends (audit of Dec 30 and 31, phase 6)
 
-Written on Dec 31, 11:06 UTC, after every row of the registry had reached its end state (`registry.md` beside
+Written on Dec 31, 11:30 UTC, after every row of the registry had reached its end state (`registry.md` beside
 this file, section 5). It reads across the teams: what one team's audit could not see. It rests on the audits of
 the four leads and of the engineering team (`audit/leads.json`, `audit/groups.json`, `audit/engineering.json`),
 on what building 149 tickets showed (`baseline/tests.md`), and on the session's own record (`ledger.md`).
@@ -14,14 +14,14 @@ owner's yes where the last column of its table says so.
 
 | What | Number | From |
 |---|---|---|
-| Tickets the audit filed | 222: 149 closed, 2 rejected, 32 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-053 in implementing) [V] | the ticket tool, Dec 31, 11:06 UTC |
+| Tickets the audit filed | 222: 149 closed, 2 rejected, 32 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-053 in review) [V] | the ticket tool, Dec 31, 11:30 UTC |
 | Closed tickets whose reviewer's verdicts have the fixed form | 103; 33 of them got a `fix` before the `accept` [V] | the tickets' Logs |
-| QA's lines that say not ready | 15 lines on 11 tickets, of QA's 171 lines on 148 tickets, counted by a script over the Logs of the audit's tickets at Dec 31, 09:17 UTC; 3 of them have the Log's fixed form (3 on DOC-039). After that count QA wrote 16 more lines up to 11:06 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these figures. On every closed ticket among them a later line of QA's says ready [V] | the tickets' Logs; `evidence/levers-end.json` |
+| QA's lines that say not ready | 15 lines on 11 tickets, of QA's 171 lines on 148 tickets, counted by a script over the Logs of the audit's tickets at Dec 31, 09:17 UTC; 3 of them have the Log's fixed form (3 on DOC-039). After that count QA wrote 17 more lines up to 11:30 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these figures. On every closed ticket among them a later line of QA's says ready [V] | the tickets' Logs; `evidence/levers-end.json` |
 | The session's weighted tokens, each message counted once | 574.45M at Dec 31, 09:17 UTC [V by the cost script; not the account's own count] | `ledger.md`, section 8 |
 | Of them the orchestrator's own turns | 200.96M (35%) [V] | the same |
 | QA, coders, reviewers, writers of documents | 113.48M, 81.07M, 87.05M, 77.70M [V] | the same |
 | Files that the most open tickets name | `tests/tools_check.py` 18, `docs/WORKFLOWS.md` 16, `agents/config/test-routing.yaml` 9 [V] | the open tickets' `paths` |
-| The story check | 93 to 145 minutes whole on one machine (5,569 s at the audit's start; 6,923 s and 8,716 s at the first and third landings, both beside agents' tests); in five parts on five machines each part took 16 to 32 minutes. At the fourth landing four parts were back within about 30 minutes; one machine stalled, its part ran on the orchestrator's machine, and the check ended 68 minutes after the machines were made [V] | `baseline/tests.md`, section 1a |
+| The story check | 93 to 145 minutes whole on one machine (5,569 s at the audit's start; 6,923 s and 8,716 s at the first and third landings, both beside agents' tests; 5,845 s at the fifth, whole on this machine); in five parts on five machines each part took 16 to 32 minutes. At the fourth landing four parts were back within about 30 minutes; one machine stalled, its part ran on the orchestrator's machine, and the check ended 68 minutes after the machines were made [V] | `baseline/tests.md`, section 1a |
 | A worktree | 0.5 GB without a build [V, measured on Dec 31, 09:30 UTC], 0.9 GB with one; on Dec 31 at 00:13 UTC the disk was full with about 70 GB of worktrees, 28 of them built [V] | `du` on a checkout; `ledger.md`, the log |
 | A cloud machine for checks | about 0.24 million weighted tokens for its caretaker: 952,771 for four machines of the fourth landing [V] | `baseline/tests.md`, section 1a |
 

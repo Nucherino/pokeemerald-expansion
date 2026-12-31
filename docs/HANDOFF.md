@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 11:06 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 11:30 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -13,10 +13,12 @@ itself, and its prompt is [`NEXT_SESSION.md`](NEXT_SESSION.md). This block repla
 wrote here while it ran; what happened hour by hour is the log of `agents/results/audit-dec30/ledger.md`
 (section 10). What was still open from before the audit stands below this block; the older blocks themselves are a
 record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done because it stands there.**
-- **The landing.** The audit's last landing was being checked when this block was written, and the commit after
-  it puts the result in this place. If this sentence is still what you read, the landing did not finish: `dev` is
-  then `531e5929` (the fourth landing and its records, Dec 30), what this block names is on the branch
-  `claude/nifty-ramanujan-kb2tzk` only, and the end of the ledger's log says where the work stopped.
+- **The landing.** The audit's work is on `dev` and on `master`. On Dec 31 the fifth landing's commit `a5f4a654`
+  passed all 19 checks of the push gate; `dev` took it at 11:24 UTC and `master` at 11:25 UTC. This block, the
+  final report and the last records came with a second push of documents and records only. Start from `dev`: the
+  first commands of `docs/NEXT_SESSION.md` ("Repository authority") bring it and the history that the checks
+  need, then `git checkout -B <your branch> origin/dev`. The branch `claude/nifty-ramanujan-kb2tzk` holds nothing
+  that `dev` does not.
 - **Read in this order.** `docs/NEXT_SESSION.md`: the owner's goal after the audit, the teams, the order of
   rounds, and the questions to put to the owner first. Then three parts of `agents/results/audit-dec30/`: section
   4 of `ledger.md` (the owner's answers word for word, O1 to O96; the whole file is very long), section 10 of
@@ -30,11 +32,11 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   script writes six, four pictures. `docs/learn/README.md` teaches the same system to a newcomer.
 - **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 149 are closed,
   2 rejected (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of
-  TLS-250), 32 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-053
-  implementing). Each closed one was built by one agent, read by a reviewer that did not build it and found ready
-  by QA that did neither; the one exception is TLS-118 (the owner set the branch rules by hand, the orchestrator
-  read them back). `python3 agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit
-  stays approved for a later session (O60). What is open, in the order to take it:
+  TLS-250), 32 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-053 review). Each
+  closed one was built by one agent, read by a reviewer that did not build it and found ready by QA that did
+  neither; the one exception is TLS-118 (the owner set the branch rules by hand, the orchestrator read them
+  back). `python3 agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit stays approved
+  for a later session (O60). What is open, in the order to take it:
   - *First.* By the owner's words: TLS-156 (A game can start from a saved game at a Badge); TLS-163 (The move
     animations the hack changed are played by a standing check); TLS-136 (The simulator's worker gives up after
     failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
@@ -213,10 +215,11 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
 - **Machines.** No cloud session of the audit is alive: the ten check machines, the probe's session and the
   simulator's pool machine are archived. The five branches `claude/check-slot-1` to `claude/check-slot-5` stay on
   GitHub for the next landing's fresh machines (O62). The branches `claude/seat-probe-dec30` and
-  `claude/pool-slot-3` go once their records are on `dev` (O62): if `git ls-remote origin` still shows them after
-  the last landing, they can be deleted. A new cloud machine comes up with the push hook installed (the
-  environment's setup script, which the owner approved on Dec 30). A fresh checkout holds no built game: build
-  once before anything that plays it.
+  `claude/pool-slot-3` are no longer needed: each of their seven files is on `dev`, byte for byte (read on Dec 31
+  at 11:25 UTC). The owner decided to have them deleted (O62), but GitHub refused that to the audit's session
+  (HTTP 403) and it was not tried another way: the owner can delete them on GitHub's page of branches. A new
+  cloud machine comes up with the push hook installed (the environment's setup script, which the owner approved
+  on Dec 30). A fresh checkout holds no built game: build once before anything that plays it.
 - **Working rules the audit taught the orchestrator** (the lasting ones are in `CLAUDE.md` and
   `agents/teams/README.md`; these are habits).
   - A time in a record comes from a clock or a file read just before (`date -u`, a commit, a log), never from

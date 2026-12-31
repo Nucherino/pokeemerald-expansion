@@ -307,7 +307,7 @@ reviewed and checked each, as it happens.
 | DOC-050 | The next session's prompt names the follow-up tickets that wait for the owner's answer | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-051 | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | orchestrator | code-reviewer: accept | ready | complete |
 | DOC-052 | A brief for the player-experience team: what its seats read after a play test and what they hand in |  |  |  | proposed |
-| DOC-053 | The next session's prompt says what a fresh copy needs, and its opening questions carry their options | orchestrator | code-reviewer (Log; not merged): accept | ready | implementing |
+| DOC-053 | The next session's prompt says what a fresh copy needs, and its opening questions carry their options | orchestrator | code-reviewer: accept | ready | review |
 | TLS-107 | A change to a check's own script needs a second party's word | coder-1 | code-reviewer: accept | ready | complete |
 | TLS-108 | The spending approval says what it covers, and the scripts hold to it | coder-2 | code-reviewer: accept | ready | complete |
 | TLS-109 | The seats the owner proposed on Dec 29 are in force (decision D4) | coder-3 | code-reviewer: accept | ready | complete |
