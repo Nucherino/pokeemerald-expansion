@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 09:19 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 09:38 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -83,7 +83,7 @@ register as refreshed at the audit's end]:
 | 11. The ticket tool sees one clone | open: confirmed | low; the tickets' records | no | TLS-124, TLS-145, TLS-171, TLS-172, TLS-179, TLS-180, TLS-217 (complete); TLS-229 (approved, not built); TLS-227 (proposed) | built, in part; two clones numbering at once is accepted as a limit of files in git |
 | 12. The role files' withheld tools are unproven | open: confirmed. One sign on Dec 30: an agent started from the `code-reviewer` role file in this session said it was offered none of the six withheld tools | low; paid sessions without a bound | yes: given (O10, O18) | TLS-142, TLS-170, TLS-212 (complete); TLS-181 (approved, not built) | run once on the owner's yes (O18): shown for the 25 seats on Dec 30; lists of tools for the seats that only read are approved, not built (TLS-181, the owner's O45) |
 | 13. The simulator's own loop asks again | partly held: confirmed | low; four emulator places until the queue's limit of 120 minutes | yes: the file is frozen | TLS-213 (complete); TLS-136 (approved, not built) | approved, and by the owner's words not built in this audit (O58): with the simulator's next change |
-| 14. A players job through the queue is unproven | open: confirmed. New on Dec 30: `fleet.sh play` ends with success whatever the batch did, so a job that started nothing is recorded as done; a job may ask for four games where its kind counts three emulators | high once players run; one slot's spending and games without a record | yes: players | TLS-129, TLS-131, TLS-132, TLS-133, TLS-157, TLS-198, TLS-216, TLS-232 (complete); TLS-130 (approved, not built); TLS-226, TLS-233, TLS-240, TLS-243 (proposed) | blocked until the owner opens players: no players' job ran in this audit (O61); the request for a first measured run is in the audit's final report |
+| 14. A players job through the queue is unproven | open: confirmed. New on Dec 30: `fleet.sh play` ends with success whatever the batch did, so a job that started nothing is recorded as done; a job may ask for four games where its kind counts three emulators | high once players run; one slot's spending and games without a record | yes: players | TLS-129, TLS-131, TLS-132, TLS-133, TLS-157, TLS-198, TLS-216, TLS-232 (complete); TLS-130 (approved, not built); TLS-226, TLS-233, TLS-240, TLS-243 (proposed) | blocked until the owner opens players: no players' job ran in this audit (O61); the request for a first measured run is `agents/results/audit-dec30/player-round-request.md`, and the audit's final report beside it holds the request in short (section 10, point 64) |
 | 15. A build beside a live emulator | partly held: confirmed; nothing material changed since Dec 29 | low; results filed under the wrong ROM | yes for any further line of `app/Makefile` | TLS-128 (approved, not built) | accepted for this audit; rule 2 of `CLAUDE.md` holds it |
 
 ## 4. The baseline
@@ -107,17 +107,19 @@ audit (the owner, O79: each gets a first small task in its team's next round).
 
 ## 5. What was changed
 
-Every change is a ticket of the one ticket tool. For each ticket, `ledger.md`, section 5, gives the problem, the
-builder, the reviewer, QA, the files and the state, and `baseline/tests.md`, section 3, gives the tests that
-were run, by whom, when, what they cost and what they showed. The ticket's own file holds the evidence, each
-agent's own lines and the commits.
+Every change is a ticket of the one ticket tool. For each ticket, `ledger.md`, section 5, gives the title, the
+builder, the reviewer, QA and the state, and `baseline/tests.md`, section 3, gives the tests that were run, by
+whom, when, what they cost and what they showed. The ticket's own file holds the problem, the files, the evidence,
+each agent's own lines and the commits.
 
 - **Closed: 148** [V]; 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272
   (the same change as the first half of TLS-250). Each was built by one agent, read by a reviewer that did not
-  build it and found ready by a QA agent that did neither, each verdict for a named commit. One exception,
-  accepted by the owner (O81): TLS-118, the branch rules, which the owner made by hand. Where the orchestrator
-  itself wrote a change (the rules file as the owner approved it, the next session's prompt, the picture of the
-  rounds, last corrections of two documents), a reviewer and QA read it like any other.
+  build it and found ready by a QA agent that did neither, each verdict for a named commit (but one: QA's line on
+  TLS-164 names none). One exception, accepted by the owner (O81): TLS-118, the branch rules, which the owner
+  made by hand. DOC-050, one sentence of the next session's prompt, was closed on its reviewer's word alone, as a
+  ticket of documents may be; QA read it afterwards, on Dec 31, and found it ready. Where the orchestrator itself
+  wrote a change (the rules file as the owner approved it, the next session's prompt, the picture of the rounds,
+  last corrections of two documents), a reviewer and QA read it like any other.
 - **The four first tickets** (TLS-110, TLS-111, TLS-119, TLS-107) are among them, and the correction of the lock
   test made before the audit got its review and its QA (`ledger.md`, section 6).
 - **Tests and gates.** No test, check or gate was changed to make it pass. One test of the gate was corrected
@@ -125,7 +127,11 @@ agent's own lines and the commits.
   check of the players' tools failed in a part whose result hung on the level that an earlier part of the same
   check happens to save the game at. The failed record is kept, the cause was measured, and the correction had
   its builder, its reviewer, QA (twenty runs of the changed part on saved games of both kinds, all passed) and
-  the second party's word before the checks ran again from the first. Where a check's own script changed, a
+  the second party's word before the checks ran again from the first. The ticket had asked for 40 whole runs of
+  40, to catch a cause that was not known; when it was known, the orchestrator put another proof in their place
+  while the ticket was being built (the part as it was fails on the one kind of saved game, the changed part
+  passes on both). QA judged that proof at least as strong for this fault, and named its limit: it would miss
+  another, rarer fault of chance elsewhere in the check (the ticket's Log). Where a check's own script changed, a
   second party read the change and gave its word at the push (the guards of the gate; the words are stored with
   each landing's records).
 - **Taking a change back.** The repository defines no procedure for a change that `dev` already holds
@@ -149,7 +155,7 @@ Two sets, kept apart: neither links into the other, and a script checks it
 | Set | For whom | Pages |
 |---|---|---|
 | `docs/learn/` | a student in the first year of computer science | 12: a start page, four lessons (`tutorials/`), three explanations (`explanation/`), four pages of pictures (`diagrams/`: the parts, a change's way, the layers of safety, locks and failures) |
-| `docs/ops/` | an engineer new to this repository | 33: a start page, sixteen guides (`how-to/`), twelve reference pages (`reference/`, six of them written by a script from the tools themselves), four pages of pictures (`diagrams/`: the push gate, the locks in time, who may start what, when something fails) |
+| `docs/ops/` | an engineer new to this repository | 33: a start page, sixteen guides (`how-to/`), eleven reference pages and their own start page (`reference/`; a script writes six of the eleven from the tools themselves), four pages of pictures (`diagrams/`: the push gate, the locks in time, who may start what, when something fails) |
 
 Review and QA [V, the tickets' Logs]: the sets were written under DOC-009 to DOC-018 and corrected under
 DOC-037 and DOC-046; each ticket was read by reviewers that wrote none of it and found ready by QA. QA's last
@@ -163,7 +169,7 @@ The brief's ten gates for the documents:
 | 1, 2, 3. Every command, option and path exists | `python3 tests/docs_check.py` (91 documents checked, 0 missing paths, 0 stale commands); `python3 agents/orchestrator/reference.py --check` (6 reference pages checked, 0 differ); QA ran every command of the lessons |
 | 4. Every described move of a ticket's state | the page `docs/ops/reference/ticket-states.md` is written from the ticket tool itself; QA tried the moves on made-up tickets |
 | 5. Every arrow of a picture | read against the scripts by a reviewer and by QA (DOC-018, DOC-037) |
-| 6. Every picture draws | the audit's own script drew every Mermaid block of the ten pages that hold one (ten blocks) on Dec 31, nine at 06:33 UTC and the tenth, the order of work in `synthesis.md`, at 07:59 UTC, and each drew; QA drew the first nine too (DOC-018, DOC-037, DOC-048) |
+| 6. Every picture draws | the audit's own script drew every Mermaid block of the ten pages that hold one (ten blocks) on Dec 31, the last time at 09:23 UTC, and each drew; QA drew them too (DOC-018, DOC-037, DOC-048) |
 | 7. Every link | the sets check: 0 links to missing files in either set |
 | 8. The two audiences stay apart | the sets check: 0 links and 0 lines from one set into the other |
 | 9. Nothing unsafe as a routine exercise | every lesson and guide uses a dry run or a command that only reads; the guides mark each line that writes; QA: "nothing paid or written" |
@@ -198,7 +204,10 @@ The matrix (each phase and each of the brief's nine gates with PASS, FAIL, BLOCK
 what still blocks it) is kept in `ledger.md`, section 11, which can still be written after this page is stored.
 This page was written after the first push of the last landing, so it holds the real result of the gate on the
 push. One row is decided after this page, by the readers of these very pages and by the second push: the gate
-on the final evidence. The rows as this page finds them:
+on the final evidence. The brief's fifteen checks before the work is called complete stand there too, one by one.
+One of them does not hold: "Verify no unauthorized owner-gated mutation occurred." Two closed follow-up tickets
+changed what a check or the lock script does without the yes that the owner's rule asks for (section 10, point
+71). That is why Phase 9 is no PASS. The rows as this page finds them:
 
 | Phase or gate | Status | Evidence | What still blocks |
 |---|---|---|---|
@@ -215,7 +224,7 @@ on the final evidence. The rows as this page finds them:
 | Phase 8: the two sets of documents | PASS | section 7 | nothing |
 | Phase 9: the last integration | NOT RUN | [written at the landing] | |
 | Gate 1: the repository | PASS | section 1; `ledger.md`, section 3 | nothing |
-| Gate 2: the tickets | PASS | one tool; 491 tickets, 0 faults; the 274 earlier tickets are unchanged (the evidence check) | nothing; DOC-008, the ticket of these records, closes after its reviewer and QA have read them |
+| Gate 2: the tickets | PASS | one tool; 491 tickets, 0 faults; the 274 earlier tickets hold what they held (the evidence check; TLS-102 gained the two lines of its review and QA) | nothing; DOC-008, the ticket of these records, closes after its reviewer and QA have read them |
 | Gate 3: the safety audit | PASS | `risks.md` | nothing |
 | Gate 4: every team covered | PASS | `registry.md` | nothing |
 | Gate 5: how the changes were made | PASS | section 5; the postconditions of `ledger.md`, section 7 | one exception accepted by the owner (TLS-118, O81). Two closed changes went past the owner's rule for follow-up tickets; each has its ticket, builder, reviewer, QA and evidence, so they are counted against Phase 9, not here, and are put to the owner (section 10, point 71) |
@@ -228,9 +237,10 @@ on the final evidence. The rows as this page finds them:
 
 The points are on `owner-questions-4.md`, each with three options in the owner's form; an answer is the number
 and the letter. Point 74 was found after that page was stored: its options stand below the table. None is needed
-for the next session to start. Points 69, 70 and 73 each hold several
-tickets of one kind (eleven, ten and four); the owner may answer them ticket by ticket, which is option B of each.
-One row a decision:
+for the next session to start. Points 69, 70 and 73 each hold several tickets of one kind (eleven, ten and four).
+Each ticket may be answered on its own, by its number ("TLS-274 yes, TLS-275 no"). Option B of points 69 and 70
+says just that; option B of point 73 is another thing (three of its tickets are built, and TLS-275 becomes one
+sentence). One row a decision:
 
 | Point | The decision | What it touches | If the owner says yes | If it waits | The words that approve it |
 |---|---|---|---|---|---|
@@ -259,7 +269,7 @@ One row a decision:
 | 67 | one half sentence for `CLAUDE.md` | `CLAUDE.md` | the list of what stays closed wins over "tool fixes are built without asking" | a reader in a hurry could read the two lines against each other | "67 A" |
 | 68 | the lines of `CLAUDE.md` committed on Dec 31: shown to the owner at 04:33 UTC and committed at 05:49 without an answer in between; one of them, a pointer to the order of rounds, is not one of the three changes of O88 | `CLAUDE.md` | the lines stay as committed | the file holds one line the owner has not answered | "68 A" |
 | 69 | eleven proposed follow-up tickets that the owner's rule of Dec 30 (O29) says are asked first: six change a check, the gate or a refusal, three are judgement calls, two are repairs on which the readers did not agree | the gate's table and script, the worktree script, a new check of rights, the backup script and others | with A, each may be built in the next session with a builder, a reviewer and QA; TLS-268 only if point 63 is answered with A | they stay proposed; the audit's helpers as tools (TLS-256) wait with them | "69 A" |
-| 70 | ten follow-up tickets that the orchestrator approved itself although the rule says they are asked first | the settings check, the gate's table and script, refusals of the queue and of the authorized list, two tools of a proposal round | with A, they stay approved and are built with the three parties | none is built; among them the fix for a yes copied to a second entry (TLS-239) | "70 A" |
+| 70 | ten follow-up tickets that the orchestrator approved itself although the rule says they are asked first | the settings check, the gate's table and script, refusals of the queue and of the authorized list, two tools of a proposal round | with A, they stay approved and are built with the three parties | none is built; among them the fix for a yes copied to a second entry (TLS-239). Only words hold the ten (their Logs, the handoff, the next session's prompt): the ticket tool itself would let one be started | "70 A" |
 | 71 | two such tickets that are already built and closed: TLS-222 (the lock script; it also makes one case looser: a failure log that cannot be written no longer ends a run) and TLS-230 (a new fault of the settings check) | `agents/orchestrator/locks.py`, `agents/orchestrator/check_config.py` and their tests | with A, both stay as built; with B one is read again; with C one is taken back | both reach `dev` and `master` with the last landing, as built | "71 A" |
 | 72 | may the next session's prompt and the handoff be public as they are (the prompt holds the story's direction) | `docs/NEXT_SESSION.md`, `docs/HANDOFF.md`; both are public already | they stay as they are | the same; a passage taken out later stays in the earlier commits | "72 A" |
 | 73 | four small tickets from the last landing. Three from its second readers: a run of the lock script whose lock record failed can end with 0 (TLS-274); no time limit holds on a system without process handles (TLS-275); one test skips where it should fail (TLS-276). One from its first tries: a run of the push gate that is asked to stop goes on with its next check of the same stage (TLS-277) | `agents/orchestrator/locks.py`, `agents/orchestrator/pre_push.py`, one test of the team digest | with A, each is built in the next session with the three parties and the second party's word | the four limits stay as they are; none stops the next session | "73 A" |
@@ -268,14 +278,23 @@ One row a decision:
 **74. The checks of the players' tools in a new checkout (TLS-278).** On Dec 31 QA's first run of
 `uv run tests/play/check_play.py` in a new checkout on the cloud machine ended before it had tested anything: the
 tool server that the check starts gets none of the machine's network settings, so it could not fetch its one
-package. Once the package was in the machine's store the same run passed. The change touches two check scripts,
-so it waits for the owner. A is heavily recommended: it is the usual practice and the best fit here.
+package. After `uv sync --script agents/mcp/mcp_server.py` in that checkout the same run passed. The change
+touches two check scripts, so it waits for the owner. A is heavily recommended: it is the usual practice and the
+best fit here.
 - A: yes: the scripts hand their own environment on; built in the next session by a coder, with a reviewer, QA and
   the second party's word. Nothing that is checked changes.
 - B: the scripts stay; the cloud machine's set-up fetches the package once for the main checkout. A new checkout
-  beside it can still meet the fault.
+  beside it can still meet the fault, as QA's did on a machine whose other checkouts had started the server.
 - C: nothing changes; whoever meets it runs `uv sync --script agents/mcp/mcp_server.py` in that checkout and
   starts the check again.
+
+**64. The request for the first small play test, in short** (the owner asked that this report hold it: O61). It
+asks for nothing now. 18 games, one a type, each until its 8th Badge, so without the League. Proposed: Sonnet at
+low effort, at most 3.5 million weighted tokens a game. About 42 million tokens and about $61 for the players,
+about $71 with interviewers and caretakers. The other way: Haiku at high effort, at most 11 million a game, about
+94 million tokens, about $9 and $19 [all E, from round 4's stored figures; nothing was run]. One machine plays
+three games first and is measured; the other fifteen wait for a second yes. The words each yes must hold, what
+must be true before it and what stops the test are in `player-round-request.md`.
 
 The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions of its own before it starts.
 
@@ -286,10 +305,10 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   fifth in two pushes (the second carries this page), and with the fifth the first landing on `master` since the
   audit began.
 - **Verified** (by a party that did not do the work). Each closed ticket: built by one agent, read by a reviewer
-  that did not build it, found ready by QA that did neither, each verdict for a named commit (one has no
-  reviewer's line, TLS-118: the owner made it by hand, O81). The gate's checks at every landing, each with a stored
-  record. The one simulator job the owner approved, run twice with the same 60 fights. The lock test's correction
-  from before the audit. The two sets of documents, whose lessons' commands QA ran.
+  that did not build it, found ready by QA that did neither (three notes in section 5: TLS-118, which the owner
+  made by hand, O81; TLS-164; DOC-050). The gate's checks at every landing, each with a stored record. The one
+  simulator job the owner approved, run twice with the same 60 fights. The lock test's correction from before the
+  audit. The two sets of documents, whose lessons' commands QA ran.
 - **Completed and not verified by a second party.** What was written after the last readers' look: the ledger's
   last rows and entries, the last rebuild of the registry, of the tickets' table and of the handoff by their
   scripts, and the last count of tokens. These pages themselves are read once more before the second push
@@ -327,5 +346,6 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   and DOC-050 (closed) and BUG-019 (proposed: one wrong name in a tool's reply). Also decided alone: that TLS-211
   and TLS-254 are put to the owner on the stricter reading; that the two closed changes of point 71 land with the
   rest; that the last landing is two pushes, with the story check whole on this machine; the shape of the request
-  for a play test; that its own last corrections of documents were read by a reviewer and QA like any builder's;
+  for a play test; that TLS-246 is proven in another way than its ticket first asked (section 5); that its own last
+  corrections of documents were read by a reviewer and QA like any builder's;
   that a row of the registry with an approved ticket not built reads BLOCKED and not VERIFIED.

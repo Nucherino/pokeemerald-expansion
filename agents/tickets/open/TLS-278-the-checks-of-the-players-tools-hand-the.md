@@ -21,10 +21,7 @@ tokens: 0
 ---
 
 ## What
-The two checks of the players' tools, and the small script that tries the tools by hand, start the tool server
-with an environment of one variable. On a machine whose network needs a proxy's certificate, the server's first
-start in a new checkout then cannot fetch its one package, and the check fails before it has tested anything. It
-passes once the package is in the machine's store, so it shows only on a new machine or in a new checkout.
+The two checks of the players' tools, and the small script that tries the tools by hand, start the tool server with an environment of one variable. On a machine whose network needs a proxy's certificate, the server's first start in a new checkout then cannot fetch its one package, and the check fails before it has tested anything. It passes after `uv sync --script agents/mcp/mcp_server.py` was run in that checkout, so it shows only in a new checkout, also on a machine whose other checkouts have started the server before.
 
 ## Expected outcome
 The first run in a new checkout on a cloud machine starts the server as every later run does.
@@ -44,3 +41,4 @@ owner's yes, and the push needs a second party's word.
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bq.md.
+- 2026-12-31, orchestrator: section 'What' written.

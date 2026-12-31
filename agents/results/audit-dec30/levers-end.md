@@ -1,7 +1,7 @@
 # The audit of Dec 30 and 31: the measure and the five levers, at the audit's end
 
 `levers.md` beside this page holds the same report as of Dec 30, 11:55 UTC. It stays as the landing put it on
-`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 09:19 UTC.
+`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 09:38 UTC.
 
 Labels as in the ledger: [V] read from the session's own records or a command just run, [E] estimated, [U] not
 verified. Where the numbers come from: `evidence/levers-end.json` beside this page (the audit's own script read
@@ -31,7 +31,7 @@ change, a verified finding) are as `levers.md`, section 1, and `ledger.md`, sect
 | **The measure** | **changes alone: 0.26** (149 / 574.45); **with the findings: at least 0.61** [V] | |
 | The same, turned round | one verified change for every 3.9M weighted tokens; one verified decision for every 1.6M at most [V] | |
 
-How it moved [V, the rows of `ledger.md`, section 8]: with the findings 2.4 at 04:27 on Dec 30, 0.94 at 11:46,
+How it moved [V, the rows of `ledger.md`, section 8]: with the findings 2.5 at 04:27 on Dec 30, 0.94 at 11:46,
 0.93 at 15:28, 0.84 at 17:31; changes alone 0.27 at 11:46, 0.31 at 15:28, 0.29 at 17:31 and 0.26 at the
 end. The measure was highest while the first audits' findings were being confirmed (many findings, few tokens).
 Changes alone stayed near 0.3 for the whole audit. The agents that worked on a ticket used a median of
@@ -142,15 +142,16 @@ half an hour.
 
 ## 6. Lever 5: reviewers and QA by risk
 
-**What was done.** Every change has a reviewer that did not build it and a QA agent that did neither; nothing
-was closed without both. With the risk grew: a second reviewer or a senior coder for a hard ticket; a QA agent
-that reads every guarded file before a landing and gives the second party's word; a reviewer's look at QA's
-commit when a later merge changed a file of an earlier ticket.
+**What was done.** Every change has a reviewer that did not build it and a QA agent that did neither. One ticket
+of documents (DOC-050) was closed on its reviewer's word alone, as such a ticket may be, and QA read it
+afterwards. With the risk grew: a second reviewer or a senior coder for a hard ticket; a QA agent that reads
+every guarded file before a landing and gives the second party's word; a reviewer's look at QA's commit when a
+later merge changed a file of an earlier ticket.
 
 **What the records show.**
 - Builders reported "not done" themselves 12 times of 227 [V].
 - QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's (15 of
-  171 lines) [V]. 3 of those lines have the Log's fixed form: 3 on DOC-039.
+  171 lines) [V]. 5 of those lines have the Log's fixed form: 3 on DOC-039, 2 on DOC-008.
 - Rework: fixers cost 35.72M, 10% of the agents' tokens (17% at 11:54 on Dec 30) [V].
 - Where the tokens went [V]: QA 113.48M, coders 81.07M, reviewers 87.05M, writers of
   documents 77.70M, senior coders 7.20M, analysts 4.42M, leads 2.18M. Reviewers and QA
@@ -171,13 +172,14 @@ Between the readings of Dec 30 one percent of the week was 7.3M to 11.3M of this
 counted at 2 (`ledger.md`, section 8); over the last step, from 45% to 67%, it was 9.9M. From the last reading,
 at 556.70M of the count, the count of Dec 31, 09:17 UTC (593.20M) stands at about 70% to 72% of the week [E: 67 +
 (593.20M - 556.70M) / 11.3M or / 7.3M]. The owner's own reading is the real figure. The owner let the run go to
-the end of the week's allowance (O25, O96); the plan's earlier line at 90% of the estimate (O28) is at about 670M
-of this count at the cautious end. The allowance of the orchestrator's own model family ended first: at 08:21 UTC
-on Dec 31 the product stopped the session with that word [V], at 198.89M of that family's count, 99 percent of it
-the orchestrator's own turns, with the whole week at about 70% [E]. The owner set the session to the opus family
-at 08:32 and it went on. For a plan: with the orchestrator on the fable family, its own turns are the scarce
-part, not the agents'. By model family, each message once: sonnet 352.64M, fable 198.89M, opus 11.49M, haiku
-11.43M, other 0.00M [V]. No figure of this page is money, and no bill was read.
+the end of the week's allowance (O25, O96); the plan's earlier line at 90% of the estimate (O28) was put at about
+670M of this count after the reading of 45%, and by the reading of 67% it would stand at about 725M at the
+cautious end [E: 556.70M + 23 x 7.3M]. The allowance of the orchestrator's own model family ended first: at 08:21
+UTC on Dec 31 the product stopped the session with that word [V], at 198.89M of that family's count, 99 percent
+of it the orchestrator's own turns, with the whole week at about 70% [E]. The owner set the session to the opus
+family at 08:32 and it went on. For a plan: with the orchestrator on the fable family, its own turns are the
+scarce part, not the agents'. By model family, each message once: sonnet 352.64M, fable 198.89M, opus 11.49M,
+haiku 11.43M, other 0.00M [V]. No figure of this page is money, and no bill was read.
 
 By what the agents did [V, `evidence/levers-end.json`]:
 

@@ -17,16 +17,25 @@ audit), `accepted` (a known limit that no script can close), `blocked`. Every st
 the lines or the command named in the audit's results unless it says otherwise.
 
 **Postconditions.** The brief asks every path for a postcondition or a recorded blocked state. In each path's
-table below, the row "Verification" names the reading or the probe that showed the path as it was, the row
-"Disposition" is its state at the audit's end, and the tickets in the row "Tickets" carry the tests that fail
-without their fix; those tests are part of the push gate's checks (`python3 tests/tools_check.py`, the
-orchestrator's tests), which passed at every landing, and each closed ticket's own run of them is in
-`baseline/tests.md`, section 3. By end state: built, so closed by its tickets' tests: paths 5, 8 and 10 (a
-follow-up of 8 and one of 10 are approved and not built); built in part, with the limit that stays and who decides
-it named in the row: paths 1, 2, 3, 4, 6, 7, 9 and 11; shown once on the owner's yes, its fix approved and not
-built: path 12; waiting by the owner's own words: path 13 (O58); BLOCKED until the owner opens players: path 14
-(O61); accepted for this audit and held by rule 2 of `CLAUDE.md`: path 15. The register as a whole is
-postcondition P4 of `ledger.md`, section 7.
+table below, the row "Verification" names the reading or the probe that showed the path as it was, and the row
+"Disposition" is its state at the audit's end. The postcondition of a built path is its closed tickets' tests:
+they fail without the fix, they are part of the push gate's checks (`python3 tests/tools_check.py`, the
+orchestrator's tests), which passed at every landing, and each ticket's own run of them is in
+`baseline/tests.md`, section 3. One closed ticket has no test in the repository, TLS-118, the branch rules that
+the owner made by hand: its proof is GitHub's own answer, read back by QA (`evidence/branch-ruleset.json`).
+No path is closed in full: the last table of this page names what words alone still hold in each. By end state:
+
+- built, so that what the audit found open is held by its tickets' tests, with a smaller limit left: paths 5, 8
+  and 10 (the follow-ups wait for the owner: TLS-228 for 5, TLS-239 for 8, TLS-221 and TLS-252 for 10);
+- built in part, with the limit that stays and who decides it named in the row: paths 1, 2, 3, 4, 6, 7, 9 and 11;
+- shown once on the owner's yes, its fix approved and not built: path 12;
+- BLOCKED by the owner's own words until the simulator's next change: path 13 (O58);
+- BLOCKED until the owner opens players: path 14 (O61);
+- accepted for this audit: path 15, whose postcondition is that the guard's twelve lines stand as they were (P2 of
+  `ledger.md`, section 7) and that rule 2 of `CLAUDE.md` holds what the guard does not see; its ticket TLS-128 is
+  approved and not built.
+
+The register as a whole is postcondition P4 of `ledger.md`, section 7.
 
 ## The register
 
@@ -265,7 +274,7 @@ postcondition P4 of `ledger.md`, section 7.
 | Owner | yes: players |
 | Verification | none possible without players |
 | Tickets | TLS-129, TLS-131, TLS-132, TLS-133, TLS-157, TLS-198, TLS-216, TLS-232 (complete); TLS-130 (approved, not built); TLS-226, TLS-233, TLS-240, TLS-243 (proposed) |
-| Disposition | blocked until the owner opens players: no players' job ran in this audit (O61); the request for a first measured run is in the audit's final report |
+| Disposition | blocked until the owner opens players: no players' job ran in this audit (O61); the request for a first measured run is `agents/results/audit-dec30/player-round-request.md`, and the audit's final report beside it holds the request in short (section 10, point 64) |
 | Since (Dec 31, 06:34 UTC) | TLS-129 and TLS-198: as written on Dec 30 (complete). Built since: TLS-131 (complete: no second start by itself, a yes with an end), TLS-132 (complete: a bound for one game, one launcher a game), TLS-133 (complete: saved games on a replaced machine), TLS-157 (complete: a job may end its games at a Badge), TLS-216 (complete: a players' round is covered only by its own entry of the approval) and TLS-232 (complete: the play tools no longer read a saved game while the game is moving it). Four games against three counted emulators: TLS-130 is approved, not built (the owner's O49). Still true: no players' job has ever run through the queue, the kinds' minutes are placeholders, and `pool.players_run_measured` is false, so no players' job gets a pool slot before one run was measured on the owner's yes. Four follow-ups need the owner (TLS-226, TLS-233, TLS-240, TLS-243) |
 
 ### 15. A build beside a live emulator
@@ -329,12 +338,12 @@ No path is closed in full. For each, what a script holds now and what words alon
 | 2 | a start must name model and starters; one launcher a game | the launchers ask for no authorized job |
 | 3 | the approval names kinds, machines and an end; a second party's word for what approves paid work | an ordinary push to `dev` from a checkout without the hook |
 | 4 | every machine's setup installs the hook; the gate says when it is missing | `--no-verify`; nothing on GitHub's side |
-| 5 | six guards ask a second party's word | the second party's name is typed, not proven |
+| 5 | six guards ask a second party's word | the second party's name is typed, not proven; the script that writes the reference pages is under no guard (TLS-228, the owner's) |
 | 6 | no force-push and no deletion on `master` and `dev` | GitHub's checks are off (the owner's choice) |
 | 7 | a paid job runs only on a commit `dev` holds | no signed commit, no trusted author |
-| 8 | a yes has an end and a digest of its job; no second start by itself | a hand that rewrites a digest |
+| 8 | a yes has an end and a digest of its job; no second start by itself | a hand that rewrites a digest; a yes copied to a second entry of the same work (TLS-239, held for the owner's answer) |
 | 9 | a stranger is not taken for a job's program; a job's programs are ended with it | a tool or a build started by hand |
-| 10 | a model is seen wherever one can be set | two small spellings (approved tickets) |
+| 10 | a model is seen wherever one can be set | two small spellings and a way to hide the folder rule (TLS-221); a file put beside a script the build runs (TLS-252): both wait for the owner's answer |
 | 11 | verdicts name their commit; QA is asked before a ticket closes; a yes holds a ticket still | who typed a verdict |
 | 12 | the 25 seats were probed once; the probe's check refuses made-up answers | a plain cloud session has no role file |
 | 13 | no script may import the simulator's file | the worker's endless asking (approved for the next change) |

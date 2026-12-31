@@ -1,6 +1,6 @@
 # What the audit found across the teams, and what it recommends (audit of Dec 30 and 31, phase 6)
 
-Written on Dec 31, 09:19 UTC, after every row of the registry had reached its end state (`registry.md` beside
+Written on Dec 31, 09:38 UTC, after every row of the registry had reached its end state (`registry.md` beside
 this file, section 5). It reads across the teams: what one team's audit could not see. It rests on the audits of
 the four leads and of the engineering team (`audit/leads.json`, `audit/groups.json`, `audit/engineering.json`),
 on what building 148 tickets showed (`baseline/tests.md`), and on the session's own record (`ledger.md`).
@@ -14,16 +14,16 @@ owner's yes where the last column of its table says so.
 
 | What | Number | From |
 |---|---|---|
-| Tickets the audit filed | 217: 148 closed, 2 rejected, 32 approved and not built, 34 proposed, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them) [V] | the ticket tool, Dec 31, 09:19 UTC |
+| Tickets the audit filed | 217: 148 closed, 2 rejected, 32 approved and not built, 34 proposed, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them) [V] | the ticket tool, Dec 31, 09:38 UTC |
 | Closed tickets whose reviewer's verdicts have the fixed form | 102; 32 of them got a `fix` before the `accept` [V] | the tickets' Logs |
-| QA's lines that say not ready | 15 lines on 11 tickets, of QA's 171 lines on 148 tickets, counted by a script over the Logs of the audit's tickets; 3 of them have the Log's fixed form (3 on DOC-039). On every closed ticket among them a later line of QA's says ready [V] | the tickets' Logs; `evidence/levers-end.json` |
+| QA's lines that say not ready | 15 lines on 11 tickets, of QA's 171 lines on 148 tickets, counted by a script over the Logs of the audit's tickets; 5 of them have the Log's fixed form (3 on DOC-039, 2 on DOC-008). On every closed ticket among them a later line of QA's says ready [V] | the tickets' Logs; `evidence/levers-end.json` |
 | The session's weighted tokens, each message counted once | 574.45M at Dec 31, 09:17 UTC [V by the cost script; not the account's own count] | `ledger.md`, section 8 |
 | Of them the orchestrator's own turns | 200.96M (35%) [V] | the same |
 | QA, coders, reviewers, writers of documents | 113.48M, 81.07M, 87.05M, 77.70M [V] | the same |
 | Files that the most open tickets name | `tests/tools_check.py` 18, `docs/WORKFLOWS.md` 16, `agents/config/test-routing.yaml` 9 [V] | the open tickets' `paths` |
 | The story check | 93 to 145 minutes whole on one machine (5,569 s at the audit's start; 6,923 s and 8,716 s at the first and third landings, both beside agents' tests); in five parts on five machines each part took 16 to 32 minutes. At the fourth landing four parts were back within about 30 minutes; one machine stalled, its part ran on the orchestrator's machine, and the check ended 68 minutes after the machines were made [V] | `baseline/tests.md`, section 1a |
-| A worktree | about 0.5 GB, 0.9 GB with a build; the disk was full at 70 GB and about 47 worktrees [V, Dec 31, 00:13 UTC] | `ledger.md`, the log |
-| A cloud machine for checks | about 0.24 million weighted tokens for its caretaker [V for four machines of the fourth landing] | `ledger.md`, section 8 |
+| A worktree | 0.5 GB without a build [V, measured on Dec 31, 09:30 UTC], 0.9 GB with one; on Dec 31 at 00:13 UTC the disk was full with about 70 GB of worktrees, 28 of them built [V] | `du` on a checkout; `ledger.md`, the log |
+| A cloud machine for checks | about 0.24 million weighted tokens for its caretaker: 952,771 for four machines of the fourth landing [V] | `baseline/tests.md`, section 1a |
 
 ## 2. The findings, by the brief's fifteen points
 
@@ -170,7 +170,7 @@ cycle") [V].
    one session that starts, reads and records all of it. Shorter sessions that start from the handoff, and
    helpers that live in the repository, save more than any saving inside a team (R1, R7).
 2. **Shared files set the pace, not the number of coders.** Three coders at once helps only while their tickets
-   name different files. Two files are named by most open tickets (R2, R3).
+   name different files. 31 of the 67 open tickets name at least one of the same two files (R2, R3).
 3. **A verdict's life is as long as its files stay still.** Merging in an order that keeps shared files for the
    end of a batch saves second looks (R2, and the order of work in a batch).
 4. **The machines read `dev`, so the form of the settings is an interface between the orchestrator and every
@@ -303,7 +303,7 @@ say yes; where it stands in the order; the way back; how it is checked.
 | | R11. Before the first play test, and one way to start players after it |
 |---|---|
 | Teams | player experience [G-PX, S-PLAYERS, S-ROUND], engineering [S-QUEUE], the caretakers [G-CARE], the owner |
-| Depends on | the last landing on `dev`; the owner's held tickets (O84); TLS-263, TLS-264, TLS-269 (O94); the owner's answers to points 10, 50, 53, 54 and 55, on which the request depends (`owner-questions-4.md`, point 64); the owner's yes for the round (`player-round-request.md`) |
+| Depends on | the last landing on `dev`; the owner's held tickets (O84); TLS-263 and TLS-264 (O94), and TLS-269, which the orchestrator put with them; the owner's answers to points 10, 50, 53, 54 and 55, on which the request depends (`owner-questions-4.md`, point 64); the owner's yes for the round (`player-round-request.md`) |
 | Brings | the first real run of everything that was tried with stand-ins only, on ONE machine first; then a choice between the two ways to start players, from what was measured |
 | Risk | tokens; a fault in a path that never ran. The staged start bounds both |
 | Owner | yes: every play test, and the choice of the one way |
@@ -329,7 +329,7 @@ say yes; where it stands in the order; the way back; how it is checked.
 | Brings | a follow-up whose files stand under one of the gate's guards is approved only with the owner's recorded yes, or with a reviewer's line that classes it a repair; the rule's own words stand where the orchestrator approves (the teams' guide), not only in the ledger |
 | Risk | it is itself a new refusal of a tool, so it waits for the owner; a reviewer's line for each repair costs a few thousand tokens a ticket [E] |
 | Owner | yes |
-| Order | with the first batch of tool tickets; until then the orchestrator asks a reviewer for the class of every follow-up under a guard before it approves one |
+| Order | with the first tool tickets built after the owner's answers; until then the orchestrator asks a reviewer for the class of every follow-up under a guard before it approves one |
 | Way back | take the refusal out: the tool approves as it does today |
 | Checked by | tests in a made-up tickets folder: a guarded follow-up with neither line is refused; the audit's twelve cases as examples |
 
@@ -343,24 +343,30 @@ flowchart TD
   L --> R6[R6 tool lists for reading seats]
   R1 --> R2["R2 split the tools' test file, on the owner's yes"]
   R6 --> I[The first idea round]
-  L --> H["The owner's held tickets, then TLS-263, TLS-264, TLS-269"]
+  L --> H["The owner's held tickets: TLS-156 and TLS-163"]
+  L --> R10["R10 the play checks proven steady (TLS-245)"]
+  H --> N["TLS-263 and TLS-264, and TLS-269 with them"]
+  R10 --> N
   I --> B[The owner's picks are built]
   O64["The owner's answers to points 10, 50, 53, 54 and 55"] --> P[R11 the first small play test]
-  H --> P
+  N --> P
   B --> P
   R9a["R9 TLS-239 and TLS-243, each on the owner's yes"] --> P
-  R8[R8 a game records its model] --> P
+  R8["R8 a game records its model, the launcher's part on the owner's yes"] --> P
   P --> W[R11 one way to start players]
   W --> R12[R12 one form of the owner's yes]
   R2 --> T[The next large batch of tool tickets]
-  T --- IN["Built in that batch, each on the owner's yes: R13 a second reader for follow-ups (points 67 and 69 to 71); R9 TLS-242, TLS-228 and TLS-251"]
+  T --- IN["Built in that batch, each on the owner's yes: R9 TLS-242, TLS-228 and TLS-251"]
+  O71["The owner's answers to points 67 and 69 to 71"] --> R13["R13 a second reader for follow-ups, with the first tool tickets after the answers"]
   Q[The owner's answer to point 60] --> R3["R3 small documents by the builder, from then on"]
 ```
 
-R4 and R7 are ways of working: they wait for no ticket and no answer (R7 asks that the handoff and the prompt
-are current at each phase's end). R10 waits for one approved ticket, TLS-245. R13
-and the rest of R9 are built in the next tool batch, each on the owner's yes; the batch itself does not wait for
-them (the line without an arrow). What the owner must answer, and in which point, is in `owner-questions-4.md`.
+R4 and R7 are ways of working: they wait for no ticket and no answer (R7 asks that the handoff and the prompt are
+current at each phase's end). R10 is one approved ticket, TLS-245, and comes before TLS-263, which changes the
+play tools and their check; it can be built beside TLS-156 and TLS-163, for the three share no file. The third of
+the owner's held tickets, TLS-136, is built with the simulator's next change, whenever that is. The rest of R9 is
+built in the next tool batch, each ticket on the owner's yes; the batch itself does not wait for it (the line
+without an arrow). What the owner must answer, and in which point, is in `owner-questions-4.md`.
 
 ## 6. What this page leaves open
 

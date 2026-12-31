@@ -4,14 +4,15 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 09:19 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 09:38 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
-are asked first, and two of them were built: `agents/results/audit-dec30/owner-questions-4.md`, points 70 and
-71). Every phase and gate is in the completion matrix (`agents/results/audit-dec30/ledger.md`, section 11). What
-comes next is work on the game itself, and its prompt is [`NEXT_SESSION.md`](NEXT_SESSION.md). This block
-replaces the three that the audit wrote here while it ran; what happened hour by hour is the log of
-`agents/results/audit-dec30/ledger.md` (section 10). The blocks below this one are from before the audit and are
-still true where this one does not say otherwise.**
+are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
+`agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
+completion matrix (`agents/results/audit-dec30/ledger.md`, section 11). What comes next is work on the game
+itself, and its prompt is [`NEXT_SESSION.md`](NEXT_SESSION.md). This block replaces the three that the audit
+wrote here while it ran; what happened hour by hour is the log of `agents/results/audit-dec30/ledger.md`
+(section 10). The blocks below this one are from before the audit and are still true where this one does not say
+otherwise.**
 - **The landing.** The audit's last landing was being checked when this block was written, and the commit after
   it puts the result in this place. If this sentence is still what you read, the landing did not finish: `dev` is
   then `531e5929` (the fourth landing and its records, Dec 30), what this block names is on the branch
@@ -37,7 +38,9 @@ still true where this one does not say otherwise.**
     failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
     can name its team); TLS-264 (A play round asks the questions its idea round left open). Built with TLS-263
     and TLS-264, and approved by the orchestrator as a repair, not by the owner's words: TLS-269 (The interviewer
-    offers a topic only from what a running session showed, and its tests read the brief as built).
+    offers a topic only from what a running session showed, and its tests read the brief as built). TLS-245
+    (below, approved) can be built beside TLS-156 and TLS-163, for the three share no file, and is closed before
+    TLS-263, which changes the same play tools and their check (`synthesis.md`, R10).
   - *Approved and not built, 26 more.* They change tools and documents, not what a player meets. TLS-181 before
     any reading seat of a round is started (its Log: the research seats' lists must hold the web tools); DOC-038
     before the first animation round; TLS-130 waits for the owner's answer about its paths
@@ -145,7 +148,7 @@ still true where this one does not say otherwise.**
   - *Documents.* Two sets kept apart: `docs/learn/` for a student (12 pages) and `docs/ops/` for an engineer (33
     pages), with six reference pages written by `agents/orchestrator/reference.py` from the files that hold the
     facts (DOC-009 to DOC-018, TLS-144).
-- **The owner's words that bind the next session** (all 96 answers: the ledger, section 4).
+- **The owner's words that bind the next session** (every answer, O1 to O96: the ledger, section 4).
   - A play test starts only on the owner's own yes, each time: a small one (18 games, one a type) between
     batches of changes, the full 126 before a release (O93). Beside a play test only reading and research run;
     nothing is built (O92). No player ran in this audit; the request for a first small play test, with its
@@ -155,7 +158,7 @@ still true where this one does not say otherwise.**
     job is queued in an idea round, the prompt's opening question 7 is answered.
   - First after the audit: the three tickets the owner held for it (TLS-156, the saving only; TLS-163; TLS-136
     with the simulator's next change), before a player round is asked for (O84). TLS-263 and TLS-264 come before
-    the first play test (O94), and TLS-269 with them.
+    the first play test (O94); TLS-269 goes with them, which is the orchestrator's addition.
   - A long run (a check, a simulator job, a player round) is split across cloud machines without asking again
     (O82, O83, O85). That starts nothing: what needs a yes still needs it.
   - GitHub's checks stay off (O70). A release needs all 19 checks passed (O68). `master` takes `dev` when a
@@ -208,8 +211,8 @@ still true where this one does not say otherwise.**
     folder uses absolute paths inside its own scratch folder and tests that a folder exists before removing
     it (the rule is in every role file since TLS-212; one recursive command from the machine's root changed the
     modes of 6,330 object files on Dec 30).
-  - A worktree with a build takes about 0.9 GB. The disk filled once, at about 47 worktrees: remove a worktree
-    when its ticket closes.
+  - A worktree with a build takes about 0.9 GB. The disk filled once, with 28 built ones among about 70 GB of
+    worktrees: remove a worktree when its ticket closes.
   - An emulator that runs outside the locks makes the machine-dependent tests fail: run those while the machine
     is quiet, and never rebuild beside one.
   - When a check fails, copy its run's folder before anything is started again: the cause of the fault that stopped
