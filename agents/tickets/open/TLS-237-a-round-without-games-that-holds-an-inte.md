@@ -3,7 +3,7 @@ id: TLS-237
 team: tools
 owner_team: engineering
 title: A round without games that holds an interviewer's row ends in a traceback, and a caretaker's row may name a machine by an id-like word
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M a
 evidence: the review of TLS-235 (Dec 30, its Log): `agents/orchestrator/aggregate.py`, the helper `last_end` in the part that reads `caretakers.json`: with no game in the round and a row for the interviewer's machine it reads the end of an empty list; the same review: a row's `machine` is checked for its form but a word that looks like a session's id is accepted
 depends_on: -
 paths: agents/orchestrator/aggregate.py, agents/orchestrator/tests/test_aggregate.py
-assignee: -
+assignee: coder-205
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_aggregate
 tokens: 0
@@ -47,3 +47,5 @@ guide gives) and names the row otherwise. Tests in `test_aggregate.py` for both,
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-ay.md.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of this audit's reviews and QA that changes no rule: approved by the orchestrator under the owner's word of Dec 30, 16:25 UTC (O29); built when time and budget allow, else it stays approved for a later session
+- 2026-12-31, orchestrator: assignee set to 'coder-205' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. one builder (coder-205) in a worktree of its own; its two paths are no other ticket's that is being built
