@@ -102,8 +102,10 @@ Inspect actual implementations before using them: `agents/tickets/ticket.py`,
 `agents/players/playthrough.py`, `agents/players/album.py`, `agents/sim/`, `tests/play/`. Read them; several of
 them start paid work or write stored files when run. A script's head says what it does;
 `docs/ops/reference/commands.md` lists what the orchestrator's scripts accept; `docs/ops/reference/unsafe-paths.md`
-is the audit's register of fifteen unsafe paths (ways to start something paid, or to let a fault pass), each with
-the status the audit read; where each stands at the audit's end is in `agents/results/audit-dec30/risks.md`.
+is the audit's list of fifteen unsafe paths (ways to start something paid, or to let a fault pass), each with
+the status the audit read on Dec 30 and what the audit's tickets changed afterwards. It is written from
+`agents/results/audit-dec30/risks.md`, whose rows name the time they were written (Dec 31, at the audit's end).
+A ticket's state today is in its own file and on `agents/tickets/BOARD.md`, not in either page.
 
 Do not trust old command examples without checking current source and docs. Current `CLAUDE.md` and actual
 repository behavior are authoritative.
@@ -397,7 +399,10 @@ review and owner decision. Never silently combine incompatible designs.
 
 The steps of Phases 2 to 6 are run with `agents/orchestrator/workflows/proposal-round.js` (its guide beside it
 says what each step takes and returns). It was tried with made-up reports only: start with ONE team's audit,
-read what it cost and how many turns it took, and only then start the rest.
+read what it cost and how many turns it took, and only then start the rest. Its QA step checks each proposal
+against the repository, its sources, its form and its conflicts; it asks QA for no research of its own, and its
+form has no place for one. Until TLS-273 is built, give that research to the QA seat yourself, as a task of its
+own beside the step, and have its sources added to the round's `sources.csv`.
 
 **Where this phase stands.** The order of rounds was set on Dec 31, 2026, by the orchestrator at the owner's
 request; the owner chose what "The cycle" in `agents/teams/README.md` marks as theirs and can change the rest: an
@@ -429,9 +434,10 @@ round's questions, before either is used. They change the players' tools, not th
 **Phase 2: Domain audits.** Every requested team audits its full scope using code, existing runs, images,
 reports, scripts and docs. No paid players or simulator jobs. Record inventory, strengths, weaknesses, faults,
 prior tickets, evidence, research questions and unknowns. Scripts first: every table, sheet and list a team's
-brief names is made before an agent reads, where it can be made: the players' album sheets (the sprites, maps and
-ui briefs name them) need the pictures of a play round's runs, which no clone holds. A large inventory (maps, sprites, move animations, text) is cut into
-parts, one agent a part. For what round 4's players left, each team starts from its own part:
+brief names is made before an agent reads, where it can be made: the players' album sheets (the sprites, maps,
+ui and text briefs name them) need the pictures of a play round's runs, which no clone holds. A large inventory
+(maps, sprites, move animations, text) is cut into parts, one agent a part. For what round 4's players left,
+each team starts from its own part:
 `python3 agents/orchestrator/team_digest.py r4 --team TEAM` (it only reads; TEAM is one of balance, story, text,
 maps, sprites, ui, animation, bugs, tools: docs and release have no part). It sorts reports by their kind and by
 fixed words, so every count is a floor, and it lists what no game met: maps nobody entered, screens without a
@@ -497,8 +503,8 @@ one commit, write the round's row into `agents/results/rounds.md`, and bring `do
    research seats' lists must hold the web tools. Whatever the answer, build TLS-181 before any reading seat of
    a round is started, and DOC-038 (three points in the documents beside the animation brief) before the first
    animation round: the handoff gives the same order. Until the owner has answered, the others come before the
-   research too, and the audits of Phase 2 count as research: TLS-263, TLS-264 and TLS-269, then TLS-156 and
-   TLS-163; TLS-136 waits for the simulator's next change.
+   research too, and the audits of Phase 2 count as research: TLS-156 and TLS-163, then TLS-263, TLS-264 and
+   TLS-269, in the order of the handoff's list; TLS-136 waits for the simulator's next change.
 3. The research's scope: which hacks and places beyond the portfolio, and what the owner most wants to learn.
 4. How the campaign packages should be shown (tables, maps as pictures, sample dialogue).
 5. Whether a small study with players or the simulator may be asked for during this phase, or only at its end.
@@ -576,8 +582,9 @@ When the owner has picked (Phase 9), the cycle goes on, in this session or a lat
 2. **Simulate** every boss that changed, as a job of the queue under the standing yes while it lasts.
 3. **Ask for a play test** of the size above, with what it costs and where it stops; start it only on the owner's
    yes. If its list of open questions is ready (TLS-264), show the list to the owner first.
-4. **Read it by team**, scripts first (ROUND is the play round's folder under `agents/results/rounds/`, as `r4`):
-   `python3 agents/orchestrator/aggregate.py ROUND`, then
+4. **Read it by team**, scripts first (ROUND is the new play round's folder under `agents/results/rounds/`;
+   `aggregate.py` writes the round's `manifest.json`, so a stored round such as `r4` is looked at only with
+   `--check`): `python3 agents/orchestrator/aggregate.py ROUND`, then
    `python3 agents/orchestrator/digest.py ROUND`, then `python3 agents/orchestrator/team_digest.py ROUND` and
    `--team TEAM` for each team; picture sheets go to an inspector. Leads read these, never a game's own files.
 5. **The next idea round** starts from what the players showed.
@@ -613,8 +620,9 @@ From the audit, on running agents:
   before it is stated.
 - A test, a check or a gate is never changed to make a failing run pass.
 - A command that works through a folder and everything below it is run only as the role files say (an absolute
-  path inside the agent's own scratch folder, after `test -d`). Never import `agents/sim/sim.py`: importing it
-  starts the simulator. Never rebuild the ROM while a simulation, a story check or a player runs.
+  path inside the agent's own scratch folder or its own worktree, after `test -d`). Never import
+  `agents/sim/sim.py`: importing it starts the simulator. Never rebuild the ROM while a simulation, a story check
+  or a player runs.
 - A file under `agents/results/` may not change once it is on `dev` (`tests/evidence_check.py`): a running
   round's papers are kept in `agents/work/ROUND/`.
 - Commit often and push the session's branch: the machine can go at any time.
@@ -623,11 +631,11 @@ From the audit, on running agents:
 
 The session cannot read the account's allowance. At the start ask the owner for a `/usage` reading and for the
 share of the week this phase may use, and report at 25, 50 and 75 percent of it, asking for a new reading at each
-mark (the owner's way since Dec 30: the owner reads `/usage`, the session counts its tokens). The owner's limit: do not spend
-without improving decision quality. Count what the session spent with `python3 agents/orchestrator/agent_cost.py
-FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`, "Tickets"). The marks that line reads (`spending.marks` in
-`agents/config/resources.yaml`) are the audit's: new ones are the owner's to name. Never state an allowance, a
-balance or a cost that was not measured: mark an estimate as an estimate.
+mark (the owner's way since Dec 30: the owner reads `/usage`, the session counts its tokens). The owner's limit: do
+not spend without improving decision quality. Count what the session spent with `python3
+agents/orchestrator/agent_cost.py FOLDER --session FILE --marks` (`docs/WORKFLOWS.md`, "Tickets"). The marks that
+line reads (`spending.marks` in `agents/config/resources.yaml`) are the audit's: new ones are the owner's to name.
+Never state an allowance, a balance or a cost that was not measured: mark an estimate as an estimate.
 
 What the audit measured, for planning: between the owner's four readings on Dec 30, one percent of the week was
 7.3 to 11.3 million of the cost script's count (`agents/results/audit-dec30/ledger.md`, section 8). It is an
@@ -742,7 +750,8 @@ What was changed or added:
    of the scripts the draft names start paid work; how the game's real levels and a boss's real teams are read;
    that a maker is credited by the name they publish under (the owner's word of Dec 31); the emulator warning for
    the animation sheets; the count of maps, and the table first; each team's part of round 4's reports in
-   Phase 2; the `one_band` rule beside the matrix.
+   Phase 2, with scripts first and a large inventory cut into parts, one agent a part; that QA's own research
+   is not yet in the round's script (TLS-273); the `one_band` rule beside the matrix.
 8. **Budget.** The draft repeats the earlier figure of about 600 million tokens, which was never the account's own
    reading, and a two-day window that ends with the audit. They are replaced by the owner's own way of Dec 30 (a
    `/usage` reading at the start, marks at 25, 50 and 75 percent) and by what the audit measured. The draft's limit
