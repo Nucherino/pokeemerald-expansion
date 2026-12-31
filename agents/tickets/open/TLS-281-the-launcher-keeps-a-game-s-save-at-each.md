@@ -3,7 +3,7 @@ id: TLS-281
 team: tools
 owner_team: player-experience
 title: The launcher keeps a game's save at each new Badge
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: TLS-156 and its Log (the owner's word of Dec 30: "Build only the savin
 depends_on: -
 paths: agents/players/playthrough.py, agents/players/backup.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md
 assignee: senior-coder
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -65,3 +65,8 @@ here does it.
 - 2026-12-31, orchestrator: For the builder: the two edges of `backup.py save` are described in the Log of TLS-156 (Dec 30). The seat is senior-coder, as `docs/HANDOFF.md` said for this half (size hard).
 - 2026-12-31, orchestrator: assignee set to 'senior-coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session, before the week's allowance starts again; lands on dev only
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 2ef09786636f9d052f09dbdc6c9df5412fe6a699: The changes since my first look hold: 214 tools checks pass (3 skipped), BadgeSaves passed in 8 runs, four beside each other, and both new tests fail when their change is taken out. The temporary name and the report comparison are settled. Nothing blocks a real session.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The growth the ticket asks for, measured by the builder with git pack-objects on the 126 stored saves: one save median 7.3 KB, largest 8.9 KB; at eight a game about 1.05 MB for 18 games (at most 1.3) and 7.4 MB for 126 (at most 9.0); packed together about 0.5 and 3.4 MB. The reviewer packed the 126 stored saves together: 467,512 bytes, about 3.7 KB each. A game that ends at Badge N usually has no save for Badge N: the next save in the game is what is kept. The builder saw one failure of the whole test file that it could not name (its log was gone); it did not come back in its three later runs, nor in the reviewer's.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
