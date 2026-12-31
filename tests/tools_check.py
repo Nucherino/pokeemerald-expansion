@@ -2121,16 +2121,20 @@ class DocumentsSince(Folder):
         base = self.base({"one.md": "`tools/run.py`\n"})
         write(self.root / "tools/run.py", "two\n")
         commit_all(self.root)
+        # PYTHONUNBUFFERED writes at once, so the last flush is only tried without it, whatever this machine sets
+        buffered = {name: value for name, value in GIT_ENV.items() if name != "PYTHONUNBUFFERED"}
         for lines in (1, 2000):  # the pipe breaks at the last flush, and in the middle of the list
             write(self.root / "one.md", "`tools/run.py`\n" * lines)
-            read, broken = os.pipe()
-            os.close(read)  # nobody reads: the first write fails
-            try:
-                done = subprocess.run([sys.executable, "tests/docs_check.py", "--since", base], cwd=self.root,
-                                      env=GIT_ENV, stdout=broken, stderr=subprocess.PIPE, text=True)
-            finally:
-                os.close(broken)
-            self.assertEqual((done.returncode, done.stderr), (0, ""), f"{lines} lines")
+            for unbuffered, env in (("unset", buffered), ("set", dict(buffered, PYTHONUNBUFFERED="1"))):
+                read, broken = os.pipe()
+                os.close(read)  # nobody reads: the first write fails
+                try:
+                    done = subprocess.run([sys.executable, "tests/docs_check.py", "--since", base], cwd=self.root,
+                                          env=env, stdout=broken, stderr=subprocess.PIPE, text=True)
+                finally:
+                    os.close(broken)
+                self.assertEqual((done.returncode, done.stderr), (0, ""),
+                                 f"{lines} lines, PYTHONUNBUFFERED {unbuffered}")
 
     def test_an_empty_base(self) -> None:
         self.base({"one.md": "`tools/run.py`\n"})
