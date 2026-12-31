@@ -3,7 +3,7 @@ id: TLS-230
 team: tools
 owner_team: engineering
 title: A file with a standard module's name beside a script the build runs is a fault of the settings check
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the code review of TLS-215 at `d0806baf` (Dec 30), its note: a new mod
 depends_on: TLS-212
 paths: agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, docs/WORKFLOWS.md, agents/README.md, agents/orchestrator/README.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/ops/reference/teams.md
 assignee: coder-215
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_check_config test_routing; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -55,3 +55,7 @@ against that finding). It reads names only.
 - 2026-12-31, doc-keeper-222: the five document places of TLS-230 written (81a02042..dd6012a7); quoted blocks match the run (script count 206); docs, reference, config and sets checks pass; open: the next row of the WORKFLOWS checks table still names only files outside app/.
 - 2026-12-31, code-reviewer: verdict accept for commit dd6012a7bfbbbc4ad4f7a63aeec776417069aed6: Review of TLS-230 at dd6012a7: accept; the five places match the script and its run, checks pass, only the five documents changed; for the merge: the next row of WORKFLOWS' table still names only files outside app/.
 - 2026-12-31, orchestrator: The two lines above are the agents' own: the writer of this ticket's five document places (doc-keeper-222) and a reviewer that wrote none of it, on a branch that holds the code as its reviewer accepted it at 6e4a4acd (the two files compared: the same). The reviewer's note, a sixth place in docs/WORKFLOWS.md (the row that begins 'anything but a document in `app/dev_scripts/`': true, but it names only the files outside app/), is not written after the accept: it is passed on to TLS-252, which changes that very row. The quoted blocks' second line now says 206 scripts, as the run prints it today; the number moves with every new script, so the blocks are read against the run once more at the audit's last candidate. Merged next as one commit, code and documents.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit, 8956f803: the two code files and the five documents are the same as at dd6012a7, the commit the reviewer of the documents accepted (the code as accepted at 6e4a4acd)
+- 2026-12-31, orchestrator: Tests on the merged state (8956f803, the orchestrator's machine, Dec 31, 03:19 to 03:20 UTC, beside other agents' work): cd agents/orchestrator/tests && python3 -m unittest test_check_config test_routing: Ran 121 tests in 38.357s, OK; python3 agents/orchestrator/check_config.py: five lines, each 0 faults, the fourth naming the six folders of app/; python3 tests/docs_check.py: 85 documents checked, 0 missing paths, 0 stale commands; python3 agents/orchestrator/reference.py --check: 6 reference pages checked, 0 differ; the ticket tool's check: 456 tickets, 0 faults; the two sets: 0 links into the other set; tests/evidence_check.py: 0 changed or missing. git diff --stat dd6012a7 8956f803 over the ticket's seven paths: empty.
+- 2026-12-31, orchestrator: testing to review. the tests pass on the merged state; QA runs them again in the next batch
