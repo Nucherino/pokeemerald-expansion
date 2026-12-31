@@ -5,8 +5,8 @@
 
 // Tailored bosses (2026-12-12). A boss's first two Pokémon are swap-in slots: against some types they are
 // replaced by a pair the boss lists after its own team in trainers.party ("Party Size" says where the team
-// ends; up to three pairs follow). By convention the first pair is harder (for types that beat the boss too
-// easily), the second softer (for types the boss walls) and the third whatever that boss still needs. Every
+// ends; up to four pairs follow). By convention the first pair is harder (for types that beat the boss too
+// easily), the second softer (for types the boss walls) and a third or fourth what that boss still needs. Every
 // type is placed by the same rule, its win rate in the T2 simulator, not by the type chart alone: check the
 // lists with agents/sim/bands.py after each run, and the real teams with agents/sim/boss_teams.py. A boss's own
 // first two should be its strongest Pokémon after the ace, so that a soft pair takes real pressure off.
@@ -108,8 +108,8 @@ static const s8 sGymLevelShifts[NUM_BADGES][NUMBER_OF_MON_TYPES] =
 // The League's levels against each type of player: the rival's rule (sRivalLevelShifts in data/rivals.h), for
 // the five fights that pairs alone cannot even out, because a Mega ace decides them. Each cell is placed by that
 // type's sim win rate. Written by agents/sim/rival_shift.py.
-// (the levels climb from Sidney to Wallace for every type, aces about 65 to 70: the first five rows were
-// halved and put in order, so do not run rival_shift.py on them again)
+// (the first five rows were halved after that script wrote them,
+// so do not run rival_shift.py on them again)
 // (Maxie and Archie in the weather caves are tailored per type like the League: the last two rows)
 static const u16 sLeagueTrainers[] = {TRAINER_SIDNEY, TRAINER_PHOEBE, TRAINER_GLACIA, TRAINER_DRAKE, TRAINER_WALLACE,
                                       TRAINER_MAXIE_TERRA_CAVE, TRAINER_ARCHIE_MARINE_CAVE};

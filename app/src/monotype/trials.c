@@ -234,7 +234,7 @@ u32 GetMonotypeTrialInfo(u32 type, u32 stage, u32 field)
 
 // --- The totem den: from badge 3, once a day, a totem Pokémon of the player's type stands in the Totem Den,
 // a clearing in the woods behind the gap in the trees on Route 118's west bank (map TotemDen; the sign by the gap is
-// Route118_EventScript_DenSign). It is taken from the pool (GetMonotypePool) and as strong as the last Gym's ace. The
+// Route118_EventScript_DenSign). It is taken from the pool (GetMonotypePool) at the den's own level (below). The
 // tiles around it are tall grass, so the battle is drawn in grass. Beaten or caught it leaves the day's
 // item; FLAG_DAILY_TOTEM_DEN keeps it away until tomorrow. ---
 
@@ -254,8 +254,8 @@ static bool32 LineReaches(u32 species, u32 target)
 }
 
 #define DEN_BADGES 3
-static const u8 sDenLevels[NUM_BADGES + 1] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: that Gym's ace
-#define DEN_CHAMPION_LEVEL 66 // the Champion's ace
+static const u8 sDenLevels[NUM_BADGES + 1] = {0, 15, 19, 24, 29, 31, 33, 42, 46}; // by badges: the den's own, not the Gym aces
+#define DEN_CHAMPION_LEVEL 66 // after the League: the den's own, under Wallace's ace
 
 static u32 CountBadges(void)
 {

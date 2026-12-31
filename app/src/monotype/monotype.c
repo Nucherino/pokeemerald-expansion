@@ -307,7 +307,7 @@ static enum Species GetWildLevelEvolution(struct Pokemon *mon, enum Species spec
     return SPECIES_NONE;
 }
 
-// The strongest Pokémon ahead: each Gym's ace, and the Elite Four's first after Badge 8.
+// By Badges, the rule's own numbers for the fight ahead (a Gym, after Badge 8 the League): set near the aces, not the aces.
 // Roxanne's and Brawly's own went down two (11 and 16) and stay 13 and 18 here, so that a team arrives as strong as before.
 static const u8 sNextAces[NUM_BADGES + 1] = {13, 18, 25, 33, 34, 42, 50, 57, 63};
 
@@ -321,10 +321,10 @@ static u32 CountBadges(void)
 }
 
 // Wild levels follow the team: a wild Pokémon is never more than 4 levels under the party's
-// strongest, up to 2 under the next Gym's ace (the Elite Four's first after Badge 8), or 8 under it for the three
-// Leaders raised later (Winona, Tate and Liza, Juan). A catch joins near the
-// team, and after a loss there is somewhere to train. It only raises. (Agents' logs: Roxanne was met with a
-// Lv16 starter and Lv10 catches, and lost 46 times in 62.)
+// strongest, up to 2 under the next number in sNextAces (after Badge 8 the League's), or 8 under it for the three
+// Leaders raised later (Winona, Tate and Liza, Juan; Juan's number is already 2 under his ace, so 10 in all).
+// A catch joins near the team, and after a loss there is somewhere to train. It only raises. (Agents' logs:
+// Roxanne was met with a Lv16 starter and Lv10 catches, and lost 46 times in 62.)
 static u32 GetTeamWildLevel(u32 level)
 {
     u32 best = 0, badges = CountBadges();
