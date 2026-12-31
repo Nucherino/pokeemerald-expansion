@@ -248,6 +248,23 @@ class Fleet(Folder):
         self.assertEqual(sorted(self.started.read_text().splitlines()),
                          ["batch", "nohup sh agents/players/keep.sh", "nohup uv run agents/players/interview.py"])
 
+    def test_play_hands_the_launcher_the_jobs_rom(self) -> None:
+        """The ROM the launcher holds the games to is the one built here, which the job names: a JOB_ROM of the caller's
+        never counts, and where the ROM cannot be read, nothing starts."""
+        job = self.authorize()
+        python = self.root / "bin/python3"
+        real = shutil.which("python3")
+        python.unlink()
+        write(python, f'#!/bin/sh\n[ "$2" != -c ] || exit 1\nexec "{real}" "$@"\n')  # job_auth.py runs, the look at the ROM fails
+        python.chmod(0o755)
+        self.assert_no_players(self.fleet("play", "JOB=r6-fire", JOB_ROM=job["rom_sha1"]), 3, "no players: the built ROM cannot be read")
+        python.unlink()
+        python.symlink_to(real)
+        done = self.fleet("play", "JOB=r6-fire", JOB_ROM="0" * 40)
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        given = (self.root / "given").read_text().splitlines()
+        self.assertEqual([line for line in given if line.startswith("JOB_ROM=")], [f"JOB_ROM={job['rom_sha1']}"])
+
     def test_play_ends_with_the_batchs_failure(self) -> None:
         self.authorize()
         done = self.fleet("play", "JOB=r6-fire", BATCH_ENDS="7")
@@ -1406,6 +1423,85 @@ class Launcher(Folder):
         write(run / "game.gba", "an older ROM")
         said = self.one_game(sessions=2)
         self.assertEqual([said[key] for key in ("rom_sha1", "rom_sha1_begun", "rom_sha1_playing")], ["unknown", "unknown", older])
+
+    def test_under_a_job_a_game_on_another_rom_gets_no_session(self) -> None:
+        job, other = hashlib.sha1(b"the ROM").hexdigest()[:10], hashlib.sha1(b"another ROM").hexdigest()[:10]
+        under = {"JOB_ROM": hashlib.sha1(b"the ROM").hexdigest()}
+        words = ("FIRE", "--tag", "r9a", "--starters", "0", "1", "--sessions")
+        name, second = "fire-average-0-r9a", "fire-average-1-r9a"
+        run = self.root / "agents/runs" / name
+        self.assertEqual((self.launch(*words, "1", **under).returncode, len(self.started())), (0, 2))  # new games are played
+        write(run / "game.gba", "another ROM")  # put on another build
+        done = self.launch(*words, "2", **under)
+        self.assertEqual((done.returncode, list(self.started())), (0, [second]), done.stdout + done.stderr)  # the other goes on
+        last = done.stdout.splitlines()[-1]
+        self.assertEqual(last[6:], f"{name}: NOT PLAYED under this job, it is on ROM {other}, the job's ROM is {job}: move it with "
+                         f"`sh agents/players/move_run.sh {name}` while nobody plays it, or leave it out of the round")
+        self.assertEqual(done.stdout.count(last), 2)  # when it was refused, and last
+        done = self.launch(*words, "2")  # a start by hand plays it on, as before
+        self.assertEqual((done.returncode, list(self.started())), (0, [name]), done.stdout + done.stderr)
+        self.assertNotIn("NOT PLAYED", done.stdout)
+        write(run / "game.gba", "the ROM")  # as move_run.sh leaves it: it began on the job's ROM
+        done = self.launch(*words, "3", **under)
+        self.assertEqual((done.returncode, sorted(self.started())), (0, [name, second]), done.stdout + done.stderr)
+        self.assertNotIn("NOT PLAYED", done.stdout)
+        write(run / "game.gba", "another ROM")
+        write(run / "status.json", json.dumps({**json.loads((run / "status.json").read_text()), "state": "done"}))
+        self.assertNotIn("NOT PLAYED", self.launch(*words, "4", **under).stdout)  # a game that is over gets no session anyway
+
+    def test_under_a_job_the_refusal_is_said_again_when_another_game_raises(self) -> None:
+        words = ("FIRE", "--tag", "r9a", "--starters", "0", "1", "--sessions")
+        self.launch(*words, "1")
+        write(self.root / "agents/runs/fire-average-0-r9a/game.gba", "another ROM")
+        journal = self.root / "agents/runs/fire-average-1-r9a/journal.md"
+        journal.unlink()
+        journal.mkdir()  # the second game's session raises when it reads its notes
+        done = self.launch(*words, "2", JOB_ROM=hashlib.sha1(b"the ROM").hexdigest())
+        self.assertEqual(done.returncode, 1, done.stdout + done.stderr)
+        self.assertIn("IsADirectoryError", done.stderr)
+        refused = [line for line in done.stdout.splitlines() if "fire-average-0-r9a: NOT PLAYED under this job" in line]
+        self.assertEqual((len(refused), len(set(refused))), (2, 1), done.stdout)
+
+    def test_under_a_job_a_restored_game_is_judged_by_its_record_too(self) -> None:
+        """`restore` puts the built ROM beside a saved game, whatever that one was played on."""
+        name, words = "fire-average-0-r9a", ("FIRE", "--tag", "r9a", "--starters", "0", "--sessions", "2")  # restore brings the first's log
+        job, older = hashlib.sha1(b"the ROM").hexdigest(), hashlib.sha1(b"an older ROM").hexdigest()
+        saved, kept = self.root / "agents/saved_runs" / name, self.root / "kept"
+        self.one_game()
+        said = {key: value for key, value in json.loads((saved / "status.json").read_text()).items() if not key.startswith("rom_sha1")}
+        shutil.copytree(saved, kept)
+        for record, named, alone in (({"rom_sha1": older}, older, False),
+                                     ({"rom_sha1": "unknown", "rom_sha1_begun": older, "rom_sha1_playing": job}, older, False),
+                                     ({"rom_sha1": "unknown", "rom_sha1_begun": job, "rom_sha1_playing": older}, older, False),
+                                     ({"rom_sha1": job}, None, False), ({"rom_sha1": "unknown"}, None, True), ({}, None, True)):
+            with self.subTest(record=record):
+                shutil.rmtree(self.root / "agents/runs")
+                shutil.rmtree(saved)
+                shutil.copytree(kept, saved)  # as it was after its one session
+                write(saved / "status.json", json.dumps({**said, **record}))
+                self.assertEqual(self.backup("restore", name).stdout, f"{name} restored\n")
+                done = self.launch(*words, JOB_ROM=job)
+                self.assertEqual((done.returncode, len(self.started())), (0, 0 if named else 1), done.stdout + done.stderr)
+                self.assertEqual("its game.gba alone is judged" in done.stdout, alone, done.stdout)
+                if named:
+                    self.assertEqual(done.stdout.splitlines()[-1][6:], f"{name}: NOT PLAYED under this job, its record names ROM {named[:10]}, "
+                                     f"its game.gba is ROM {job[:10]}, the job's ROM is {job[:10]}: move_run.sh changes the copy and not that "
+                                     "record, so it starts again as a new game under a new --tag, or is left out of the round")
+
+    def test_under_a_job_a_game_with_no_recorded_rom_is_judged_by_its_copy(self) -> None:
+        name, job = "fire-average-0-r9a", hashlib.sha1(b"the ROM").hexdigest()
+        run, words = self.root / "agents/runs" / name, ("FIRE", "--tag", "r9a", "--starters", "0", "--sessions", "1")
+        write(run / "game.gba", "an older ROM")  # a game from before the facts
+        write(run / "game.sav", "a save")
+        write(run / "status.json", json.dumps({"state": "playing", "badges": 2, "trainers": 9, "playtime": 50, "progress_at": 0, "losses": {}}))
+        done = self.launch(*words, JOB_ROM=job)
+        self.assertEqual((done.returncode, self.started()), (0, {}), done.stdout + done.stderr)
+        self.assertIn(f"the job's ROM is {job[:10]} (no ROM of it is recorded, so its game.gba alone is judged): move it with",
+                      done.stdout.splitlines()[-1])
+        write(run / "game.gba", "the ROM")
+        done = self.launch(*words, JOB_ROM=job)
+        self.assertEqual((done.returncode, len(self.started())), (0, 1), done.stdout + done.stderr)
+        self.assertIn(f"{name}: on the job's ROM {job[:10]} (no ROM of it is recorded, so its game.gba alone is judged)\n", done.stdout)
 
     def test_the_table_keeps_the_row_of_a_game_it_did_not_play(self) -> None:
         def rows() -> list[tuple[str, str]]:

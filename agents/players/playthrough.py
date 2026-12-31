@@ -51,6 +51,8 @@ A game's status.json also holds its facts, under the names agents/orchestrator/a
 model, effort, temper, slot (SLOT), session_title (SESSION_TITLE), started and, once it is done, stuck or spent, ended.
 A game that no longer plays the ROM it began with (put back on another build, move_run.sh) has rom_sha1 unknown and
 both in rom_sha1_begun and rom_sha1_playing, and the report names it.
+Under a job (JOB_ROM, which `fleet.sh play` sets) a game on another ROM than the job's gets no session
+(not_the_jobs_rom()).
 Results: agents/results/playthrough_runs.csv and playthrough_battles.csv (the second is not in git).
 """
 
@@ -529,6 +531,36 @@ def put_back(names: list[str]) -> str:
             "or start a new game under a new --tag")
 
 
+REFUSED: list[str] = []  # a job's games that got no session: said again when the launcher ends
+
+
+def not_the_jobs_rom(name: str) -> str:
+    """Why a game that has begun gets no session under a job ("": it may have one). JOB_ROM is the ROM that job_auth.py
+    checked; without it, a start by hand, nothing is looked at."""
+    job, copy = os.environ.get("JOB_ROM"), RUNS / name / "game.gba"
+    if not job or status(name)["state"] in OVER or not copy.exists():
+        return ""
+    playing = hashlib.sha1(copy.read_bytes()).hexdigest()
+    try:
+        said = json.loads(facts_file(name).read_text())
+        recorded = [said.get("rom_sha1_begun") or said.get("rom_sha1")]
+    except (OSError, ValueError):  # a game put back from saved_runs/ has them in its status.json only
+        said = status(name)
+        # and what it was last played on: `restore` puts the built ROM beside a saved game of any ROM
+        recorded = [said.get("rom_sha1_begun") or said.get("rom_sha1"), said.get("rom_sha1_playing")]
+    known = [rom for rom in recorded if rom and rom != UNKNOWN]
+    alone = "" if known else " (no ROM of it is recorded, so its game.gba alone is judged)"
+    if others := [rom for rom in known if rom != job]:
+        return (f"its record names ROM {others[0][:10]}, its game.gba is ROM {playing[:10]}, the job's ROM is {job[:10]}: move_run.sh "
+                "changes the copy and not that record, so it starts again as a new game under a new --tag, or is left out of the round")
+    if playing != job:
+        return (f"it is on ROM {playing[:10]}, the job's ROM is {job[:10]}{alone}: move it with `sh agents/players/move_run.sh {name}` "
+                "while nobody plays it, or leave it out of the round")
+    if alone:
+        print(f"{time.strftime('%H:%M')} {name}: on the job's ROM {job[:10]}{alone}", flush=True)
+    return ""
+
+
 def keep_backup(name: str) -> None:
     if why := backup.save(name):
         print(f"{time.strftime('%H:%M')} {name}: NOT backed up, the saved game stays as it is: {why}", flush=True)
@@ -537,8 +569,8 @@ def keep_backup(name: str) -> None:
 def play(name: str, *job) -> bool:
     """One game, by one launcher: the lock is the kernel's, so a launcher that dies frees it, and the file it leaves
     means nothing. A player session can outlive its launcher: the game waits for that one too, or it would be paid for
-    twice. False: the game was left alone, because it is played already, it has to be put back first (unrestored()) or
-    what it has used is not known (total_unknown())."""
+    twice. False: the game was left alone, because it is played already, it has to be put back first (unrestored()),
+    what it has used is not known (total_unknown()) or it is not on the job's ROM (not_the_jobs_rom())."""
     path = RUNS / f"{name}.sessions" / "lock"  # not in the run's own folder: the player's first `start` empties that one
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "a") as lock:
@@ -560,6 +592,10 @@ def play(name: str, *job) -> bool:
             unread = f"agents/{'runs' if backup.said(RUNS / name) is None else 'saved_runs'}/{name}/status.json"
             print(f"{time.strftime('%H:%M')} {name}: not started: {unread} cannot be read and nothing else holds what the game's sessions "
                   f'used: write {{"used_tokens": N}}, with that number for N, into {used_file(name)}', flush=True)
+            return False
+        if why := not_the_jobs_rom(name):
+            REFUSED.append(f"{time.strftime('%H:%M')} {name}: NOT PLAYED under this job, {why}")
+            print(REFUSED[-1], flush=True)
             return False
         play_on(name, *job)
     return True
@@ -954,11 +990,15 @@ def main() -> None:
         # the others could not be started beside it (batch.sh).
         if lost := [job[0] for job in jobs if unrestored(job[0])]:
             parser.exit(3, f"playthrough.py: nothing is started: {put_back(lost)}\n")
-        with ThreadPoolExecutor(args.j) as pool:
-            played = list(pool.map(lambda job: play(*job), jobs))
-        mine = {job[0] for job, was_mine in zip(jobs, played) if was_mine}
-        if mine:  # a launcher that played nothing has nothing to report
-            report(kinds, frozenset(job[0] for job in jobs) - mine)
+        try:
+            with ThreadPoolExecutor(args.j) as pool:
+                played = list(pool.map(lambda job: play(*job), jobs))
+            mine = {job[0] for job, was_mine in zip(jobs, played) if was_mine}
+            if mine:  # a launcher that played nothing has nothing to report
+                report(kinds, frozenset(job[0] for job in jobs) - mine)
+        finally:  # also when a game's session raised
+            for line in REFUSED:  # again: the other games' lines have long buried it
+                print(line, flush=True)
     else:
         report(kinds)
 

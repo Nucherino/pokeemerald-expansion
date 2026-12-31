@@ -78,6 +78,18 @@ the game: while they differ, and apart from those once it is back on the ROM it 
 with was never written down, as in a game from before these facts, `rom_sha1_begun` is `unknown` and the report does
 not name the game.
 
+**Under a job** a game plays on the job's ROM or not at all. `fleet.sh play` hands the launcher the sha1 of the ROM
+that the job names (`JOB_ROM`), and before it plays a game that has begun it looks at the game's own copy, `game.gba`,
+and at the ROM the game began with, where that was written down. Where the launcher has no facts file of the game (a
+game put back from `saved_runs/`, or one from before these facts), the ROM it was last played on counts too: a
+restored game has a fresh copy of the built ROM whatever it was played on. A game with no ROM written down is judged by
+its copy alone, and the launcher's line says so. A refused game gets no session: one line says `NOT PLAYED under this
+job` with both sha1s, the other games go on, and the launcher says the line again when it ends. Where only the copy is
+on another ROM, `sh agents/players/move_run.sh NAME` moves it (only while nobody plays it). Where the record names
+another ROM, moving changes nothing: the game starts again as a new game under a new `--tag`, or is left out of the
+round. A game that is over (done, stuck, spent, parked) is not looked at. A start by hand has no `JOB_ROM` and plays
+on as before.
+
 **After a restore** the facts are the restored game's: `backup.py restore` removes what a start by mistake left of them
 in `agents/runs/NAME.sessions/facts`, and the launcher takes them from the restored `status.json`. It leaves the logs
 and the token total there. A saved game whose `status.json` has no facts yet gets none.

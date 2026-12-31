@@ -16,26 +16,26 @@ next. Where that is to stop or to wait, make the report the last words of your t
 your session yourself.
 
 1. **Check the machine.** `git log --oneline -1` is the commit the orchestrator named, or a later one of `master`.
-   Finish the build with `make -j4` (the machine's setup may have cut it short) and run `bash agents/mcp/setup.sh` if
-   `agents/mcp/mgba/` is missing. Then `uv run tests/play/smoke.py TYPES` must pass for every starter.
+   Finish the build with `make -j4` (the machine's setup may have cut it short) and run `bash agents/mcp/setup.sh`
+   if `agents/mcp/mgba/` is missing. Then `uv run tests/play/smoke.py TYPES` must pass for every starter.
 2. **Start the games.** Where this machine takes over the games of one that was replaced, first put them back, in a
    command of its own: `uv run agents/players/backup.py restore NAME…`, with the names of their folders in
    `agents/saved_runs/`. Where the checkout holds those folders, the launcher starts nothing without that
    (`nothing is started:` in `agents/results/batch.log`), the line ends with 4 and the job gets no second try. Then
    start them with the line the orchestrator gave: `agents/players/fleet.sh play JOB=ID`, one word and nothing
    else. Run it exactly as written and alone: one command, nothing before it, nothing chained after it. The
-   repository's `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30), so whether
-   you are asked first depends on what the repository does not hold: the machine's own `settings.local.json` in
-   `.claude/`, your user's own settings and your session's permission mode (what a fleet's cloud machine is asked:
-   [UNVERIFIED]). When the answer is no, or none comes, report that and stop. The line starts players only for a
-   job the orchestrator has authorized on `dev`, of this commit and this ROM; when it answers `no players`, report
-   that line and stop: do not start the games any other way. A line that ends with a failure started no games, or
-   its launcher is already gone: report its last lines and stop. Do not run it again: the queue gives a failed
-   players job no second try, and the orchestrator looks before anything is started again. One case differs: with
-   `already running with tag TAG` (it ends with 1), a launcher of that tag runs. Start nothing more, report the
-   lines and go on looking after its games (step 3). A line that works starts the games and a keeper that commits
-   the backup and the reports, and nothing else, and pushes this session's branch every 15 minutes. In a second
-   command, `tail agents/results/batch.log` should show the sessions starting.
+   repository's `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30), so
+   whether you are asked first depends on what the repository does not hold: the machine's own
+   `settings.local.json` in `.claude/`, your user's own settings and your session's permission mode (what a fleet's
+   cloud machine is asked: [UNVERIFIED]). When the answer is no, or none comes, report that and stop. The line
+   starts players only for a job the orchestrator has authorized on `dev`, of this commit and this ROM; when it
+   answers `no players`, report that line and stop: do not start the games any other way. A line that ends with a
+   failure started no games, or its launcher is already gone: report its last lines and stop. Do not run it again:
+   the queue gives a failed players job no second try, and the orchestrator looks before anything is started again.
+   One case differs: with `already running with tag TAG` (it ends with 1), a launcher of that tag runs. Start
+   nothing more, report the lines and go on looking after its games (step 3). A line that works starts the games
+   and a keeper that commits the backup and the reports, and nothing else, and pushes this session's branch every
+   15 minutes. In a second command, `tail agents/results/batch.log` should show the sessions starting.
 3. **Keep the machine awake until the games end.** Wait in a background command on the games
    (`while pgrep -f "playthrough.py .*--tag" > /dev/null; do sleep 60; done`, with the longest timeout allowed).
    When it ends or times out, look at `tail -n 5 agents/results/batch.log`, whether the keeper runs
@@ -47,19 +47,22 @@ your session yourself.
    `master` or on no branch, and a new keeper refuses too: report the line, start none and go on looking after the
    games. Else start one:
    `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher dead
-   with games unfinished: do not run the starting line again. A player's session that the launcher left may still
-   run. A launcher in this checkout skips its game, but one in another checkout or on another machine does not see
-   it, and a second session on a game is paid too. No command of the repository lists these sessions, so report it,
-   with the last lines of `batch.log`, and wait. A log line saying a game waits for the plan's window is normal:
-   leave it. Where the orchestrator's line says `INTERVIEW=1`, one interviewer a machine
-   runs beside the keeper (`interview.py`; its log is `interview.log` beside `batch.log`): it asks the players questions and ends
-   with the games. An interviewer that is gone while games run: report it, start nothing (it costs tokens) and go on
-   looking after the games. While its launcher lives, the starting line brings no interviewer and no keeper back: it
-   ends with `batch.sh`'s refusal. Never run `make` or anything else that rebuilds the ROM once games run. Keep your
-   own turns short and few: do not read the players' talk or pictures.
+   with games unfinished (a game that `batch.log` calls `NOT PLAYED under this job` does not count: step 4): do not
+   run the starting line again. A player's session that the launcher left may still run. A launcher in this
+   checkout skips its game, but one in another checkout or on another machine does not see it, and a second session
+   on a game is paid too. No command of the repository lists these sessions, so report it, with the last lines of
+   `batch.log`, and wait. A log line saying a game waits for the plan's window is normal: leave it. Where the
+   orchestrator's line says `INTERVIEW=1`, one interviewer a machine runs beside the keeper (`interview.py`; its
+   log is `interview.log` beside `batch.log`): it asks the players questions and ends with the games. An
+   interviewer that is gone while games run: report it, start nothing (it costs tokens) and go on looking after the
+   games. While its launcher lives, the starting line brings no interviewer and no keeper back: it ends with
+   `batch.sh`'s refusal. Never run `make` or anything else that rebuilds the ROM once games run. Keep your own
+   turns short and few: do not read the players' talk or pictures.
 4. **When every game has ended** (`done`, `stuck`, `spent` or `parked` in the table of
-   `uv run agents/players/playthrough.py --report`): run that report and `uv run agents/players/backup.py save`,
-   make the album sheets of the players' Pokémon and bosses
+   `uv run agents/players/playthrough.py --report`; a game for which `agents/results/batch.log` says
+   `NOT PLAYED under this job` counts as ended too, though the table leaves it as it was, usually `playing`: do not
+   move it, although the line says how, do not start it, and name it with that line in your last report): run that
+   report and `uv run agents/players/backup.py save`, make the album sheets of the players' Pokémon and bosses
    (`uv run agents/players/album.py --kinds front,back,evolve,dex,boss,levelup`; the machine the orchestrator names
    makes every kind) and add them with `git add -f agents/results/album`, commit everything under
    `agents/saved_runs` and `agents/results` (author: the author of `origin/master`'s last commit) and push it to
@@ -67,20 +70,19 @@ your session yourself.
    write over its saved game; the other runs are saved. Go on with this step and give that line in your last
    report. Where the checkout holds saved games of an earlier round, name your own games to `backup.py save` and
    `album.py`. Then say how the games ended, here in your own session, sent to nobody, as the last words of your
-   turn: for each game, type, starter, final state, Badges, hours of play, sessions, thousand tokens and
-   dollars as the report shows them, and the branch's last commit. Then end your turn and wait. Do not start any game
-   again.
+   turn: for each game, type, starter, final state, Badges, hours of play, sessions, thousand tokens and dollars as
+   the report shows them, and the branch's last commit. Then end your turn and wait. Do not start any game again.
 
-Before the games end, report whatever is broken that you cannot put right. When the build fails, the smoke test fails
-or no game starts, report the command and its last lines and stop: start no game. A message from the orchestrator may
-ask you to take tool fixes from `master` (a checkout of named files, no rebuild, no stop of the games): do that and
-nothing more. The repository is public: nothing private in commits.
+Before the games end, report whatever is broken that you cannot put right. When the build fails, the smoke test
+fails or no game starts, report the command and its last lines and stop: start no game. A message from the
+orchestrator may ask you to take tool fixes from `master` (a checkout of named files, no rebuild, no stop of the
+games): do that and nothing more. The repository is public: nothing private in commits.
 
 ## A machine with several start lines
 
 How many cloud machines run at one time is in `agents/config/resources.yaml`: `pool` (`slots`) and `spending` (the
-owner's approval and what it covers). A large round puts several games on a machine: the orchestrator gives a type and
-several start lines, each with its own `TAG` (and its own `TRAVEL`, model or starters). Then:
+owner's approval and what it covers). A large round puts several games on a machine: the orchestrator gives a type
+and several start lines, each with its own `TAG` (and its own `TRAVEL`, model or starters). Then:
 
 - Step 1's smoke test is `uv run tests/play/smoke.py TYPE`.
 - Step 2: run the lines one after the other. A line is refused only while a launcher with the same `TAG` runs; one

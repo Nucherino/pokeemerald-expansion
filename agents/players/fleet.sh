@@ -21,13 +21,16 @@ cd "$(dirname "$0")/../.." || exit 1
 mode=$1; [ $# -gt 0 ] && shift
 if [ "$mode" = play ]; then
     case "$#$1" in 1JOB=?*) ;; *) echo "no players: the play line is 'agents/players/fleet.sh play JOB=ID' and nothing else"; exit 2 ;; esac
-    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT END_BADGE GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES EVERY  # EVERY: interview.py's
+    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT END_BADGE GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES EVERY JOB_ROM  # EVERY: interview.py's
     # -I: Python loads no module from this folder or the environment
     settings=$(python3 -I agents/orchestrator/job_auth.py play "${1#JOB=}") || { printf '%s\n' "${settings:-no players: job_auth.py failed}"; exit 3; }
     while IFS= read -r word; do export "$word"; done <<SETTINGS
 $settings
 SETTINGS
     set --
+    # The ROM that job_auth.py has just compared with the job's: playthrough.py plays on no game that is on another.
+    JOB_ROM=$(python3 -I -c 'import hashlib; print(hashlib.sha1(open("app/pokeemerald.gba", "rb").read()).hexdigest())') || { echo "no players: the built ROM cannot be read"; exit 3; }
+    export JOB_ROM
 fi
 for word in "$@"; do
     case "$word" in

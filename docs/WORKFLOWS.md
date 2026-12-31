@@ -615,8 +615,9 @@ Players cost tokens: **never start one without the owner's word.**
 - Each run keeps its own copy of the ROM (`agents/runs/NAME/game.gba`) and plays that build until
   `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run). The move
   records nothing of this: when the launcher next runs a session of the game, its `status.json` gets the ROM it now
-  plays, and the one it began with where that was written down (`agents/players/README.md`, "A game's facts"). No
-  job refuses such a game: a job checks the built ROM, not the game's copy.
+  plays, and the one it began with where that was written down (`agents/players/README.md`, "A game's facts").
+  Under a job, `fleet.sh play` hands the launcher the job's ROM, and a game that is on another one, by its copy or
+  by its record, gets no session; a start by hand plays it on (the same file, "Under a job").
 - `agents/runs/` is not in git. `uv run agents/players/backup.py save` copies the runs to `agents/saved_runs/` (the
   launcher does it after every session); then commit and push.
 - A saved game is a folder in `agents/saved_runs/` with a `game.sav`, unless its type is still `NONE`. Nothing is
@@ -744,9 +745,9 @@ Players cost tokens: **never start one without the owner's word.**
   Those are held by the session's permission mode and by who may start sessions, not by this check.
 - How the play line ends: when `batch.sh` fails (as when a launcher with the job's tag runs already), the line
   ends with its failure and starts nothing beside it. It ends with 4 when the launcher is not running 65 seconds
-  after the start, also when every one of its games had ended before. A launcher that dies after that does not
-  make the line fail. Each tag's launcher has its process id in a file of its own in `agents/results/`,
-  `batch-TAG.pid` (no tag: `batch-high.pid`).
+  after the start, also when every one of its games had ended before or was not on the job's ROM. A launcher that
+  dies after that does not make the line fail. Each tag's launcher has its process id in a file of its own in
+  `agents/results/`, `batch-TAG.pid` (no tag: `batch-high.pid`).
 - The queue gives a failed players job no second try (`retries: 0` of `targeted-play` and `fleet-share`; the
   owner's choice of Dec 30, 2026): `event failed` stops it, and so does `event slot-lost`, also before the job has
   started. The next `plan` prints `TICKET: ID failed 1 times (REASON) and is stopped: open a ticket for it.` and,
