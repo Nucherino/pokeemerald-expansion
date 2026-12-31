@@ -16,7 +16,7 @@ Look at `agents/tickets/BOARD.md`. Keep `docs/HANDOFF.md` current and commit it 
 | `app/` | the game: everything compiled into the ROM and the patch | `app/README.md` |
 | `tests/` | `unit/` runs inside the game (`make check`); `play/` plays the built ROM | `tests/README.md` |
 | `agents/` | the AI teams: emulator tools, players, simulator, briefs, tickets, the orchestrator's scripts (`agents/orchestrator/`) | `agents/README.md`, `agents/teams/README.md` |
-| `docs/` | design, story, architecture, every command, the base project's docs | `docs/README.md` |
+| `docs/` | design, story, architecture, every command, a student's guide (`docs/learn/`), an engineer's guide (`docs/ops/`), the base project's docs | `docs/README.md` |
 | `showcase/` | the page that presents the hack | `docs/WORKFLOWS.md`, "Showcase" |
 
 Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `make -j4`, `make check -j4`,
@@ -25,10 +25,14 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
 ## Who decides
 
 - **You build without asking**: bug fixes, visual and text faults, tool fixes, documents.
-- **The owner says yes first**: balance (levels, teams, moves, stats), story, wild lists, new art, a redesigned
-  screen (offer three options as pictures), anything public (a release, the showcase's wording, the repository's
-  settings), and anything that costs tokens beyond this session (players, a round of a team).
+- **The owner says yes first**: balance (levels, teams, moves, stats), story, wild lists, new maps, new art, a
+  redesigned screen (offer three options as pictures), anything public (a release, the showcase's wording, the
+  repository's settings), and anything that costs tokens beyond this session (players, a round of a team).
 - A ticket marked `needs_owner: yes` is not built before the yes. Ask in plain words, with what it changes.
+- A follow-up ticket found while building may be approved by you when it changes no rule; one that changes a rule,
+  a check or the push gate waits for the owner.
+- What stays closed without the owner's dated yes is listed in `docs/WORKFLOWS.md`, "Jobs and locks" ("What stays
+  closed without the owner's yes").
 
 ## Rules for changes
 
@@ -37,7 +41,9 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
    change"). `dev` goes to `master` when a batch is ready. Both pushes are checked on the machine that pushes (the
    push gate, `agents/orchestrator/pre_push.py`); GitHub's own checks run only while the owner has them turned on
    ("The checks on GitHub"). A red check is put right before anything else. No pull request unless the owner asks.
-2. Never rebuild the ROM while a simulation, a story check or a player runs.
+2. Never rebuild the ROM while a simulation, a story check or a player runs. Every simulation is a job of the queue
+   (`agents/orchestrator/scheduler.py`) and starts on the owner's dated yes. No script imports `agents/sim/sim.py`:
+   importing it starts the simulator.
 3. Generated files are changed in their script (`app/dev_scripts/`), never by hand: dialogue headers, redrawn
    screens, exchange lists, Gym TMs.
 4. The hack's C code goes in `app/src/monotype/` where it can, its tables in `app/src/monotype/data/`; a change to
@@ -49,23 +55,35 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
 7. Report results as they are: failed checks with their output, skipped steps as skipped.
 8. Commit often and push. Cloud machines can go at any time; the owner's PC has faulty RAM (after a build or a
    restart, check `git status` for files cut short).
-9. The repository is public: no names, addresses, ids, raw session logs or ROMs in it.
+9. The repository is public: no names, addresses, ids, raw session logs or ROMs in it. One exception: a commit
+   message of yours may end with the link to its session, which opens only for the owner. The maker of public work
+   (another hack, a tool, a piece of art) is credited by the name they publish under, with a link.
 
 ## Rules for the teams
 
 The teams, roles, models and a round's steps are in `agents/teams/README.md`. In short:
 
-- A round starts only on the owner's word, one team at a time.
+- A round starts only on the owner's word. One team at a time when a round builds, plays or simulates; in a
+  proposal round, which only reads, researches and proposes, the owner's teams work side by side. The order of
+  rounds is in `agents/teams/README.md`, "The cycle".
 - Scripts before agents: the simulator, tests, story check and picture sheets cost nothing.
 - Leads read digests, never raw logs; pictures go to an inspector; players start at the beginning of the game
   (starting from a saved game is planned, not built).
 - Code is written by `coder` (Sonnet, high effort); `senior-coder` (Opus, medium effort) only for tickets marked
   hard or a second try. Each coder gets one ticket and its own git worktree; at most three at once, and side by
-  side only when their tickets' paths do not overlap.
+  side only when their tickets' paths do not overlap. Writers of documents work beside them while no file is shared.
+- Builder, reviewer and QA of a change are three different agents. The ticket tool closes a ticket of the game, a
+  check or a tool only on QA's word; a ticket of documents closes on the reviewer's.
+- A command that works through a whole folder (`rm -r`, `chmod -R`, `git clean`, `find ... -delete`) gets an absolute
+  path inside the agent's own folder, never a relative one.
+- A cloud machine sends no message: its branch is its report. Check machines are started fresh for each landing,
+  five at most, inside the owner's spending approval (`agents/config/resources.yaml`).
 - You review every change before it reaches `dev`, and you record each round's cost in
   `agents/results/rounds.md`.
 
 ## Talking to the owner
 
 They often read on a phone: short replies, plain words, the result first. Say "updated" for the showcase, not
-"published". Show a picture when the question is how something looks.
+"published". Show a picture when the question is how something looks. A question or a finding comes with three
+options: the usual practice, the best fit for this project, and one other; where the first two are the same, say
+that it is heavily recommended and give two others.
