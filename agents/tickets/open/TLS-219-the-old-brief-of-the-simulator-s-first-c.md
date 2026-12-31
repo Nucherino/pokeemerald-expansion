@@ -3,7 +3,7 @@ id: TLS-219
 team: tools
 owner_team: engineering
 title: The old brief of the simulator's first cloud pass no longer asks a machine for a message
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the ledger of the audit, section 4, rows O47 and O65 (the owner, Dec 3
 depends_on: -
 paths: agents/sim/calibration/MACHINE.md, tests/evidence_check.py, tests/tools_check.py, tests/README.md
 assignee: coder-213
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py; python3 tests/evidence_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -58,3 +58,7 @@ It changes a file of the frozen calibration folder and a check script: the owner
 - 2026-12-31, coder-213: the first pass's brief now tells a machine to send no message (its pushed branch and commit message are the report) and says at its head that the queue's brief replaced it; evidence check allows that one file, two tests hold it (both fail on the old script); tools_check 186 OK (4 skipped), evidence 0 changed or missing, docs, config and ticket checks 0 faults; a deleted brief would not be flagged; commit 83276463.
 - 2026-12-31, code-reviewer: verdict accept for commit 832764636aab332046c8f656df515af7151755e1: Review of TLS-219 at 83276463: accept. Both acceptance tests fail on BASE's script and on the list, kind and folder mutations; tools_check ran 186 tests OK (4 skipped); evidence check 0 changed or missing; four files in scope, one of them in calibration. Notes only: "differs" also lets the brief be deleted or linked; step 4 asks the message for its own commit; the old first paragraph and step 1 wording remain.
 - 2026-12-31, orchestrator: The two lines above are the agents' own (two agents, 184,084 tokens by the workflow's own count; no fix round). ONE file of the frozen calibration folder changes, the brief, in the two places the ticket names, on the owner's yes of Dec 30 for that one file (O65); the evidence check gains one entry for it and nothing else, and two tests hold the list and show that every other file of the folder is still held. What I do with the reviewer's notes: (1) the kind `differs` also lets the brief be deleted, replaced by a link or given another mode: the script's older logic, not changed here; a proposed follow-up ticket; (2) step 4 asks the commit's message for the branch's last commit, which is that commit itself: the brief is a record that nobody starts machines with, so it stays; (3) the first paragraph and step 1 keep their old wording under the new head line: outside the two places the owner's yes names, so they stay; (4) a wholly new file in the calibration folder is not named by the check: the script's documented older behaviour. The builder's one sentence for the commands document (the row of the evidence check in 'Which checks for which change' names what may differ) cannot join this commit: this ticket is under a recorded yes, so its paths may not gain a file; it is passed to DOC-037, which holds that document and is written next, and lands with this change. Merged as one commit.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. merged as one commit 97f9043d (the four files are the blobs accepted at 83276463); its tests run on the merged state
+- 2026-12-31, orchestrator: Merged as ONE commit 97f9043d6009decf104ee8fe8092f992217b8cfb (Dec 31, 02:23 UTC): the four files are the blobs the reviewer accepted at 83276463; under agents/sim, app, agents/saved_runs, agents/mcp, agents/results and .claude the commit changes ONE file, the brief. Tests on the merged state, run by the orchestrator in the main checkout, which holds a build (02:23:51 to 02:25:05 UTC): `python3 tests/tools_check.py Evidence`: Ran 51 tests, OK (skipped=3); `python3 tests/tools_check.py`: Ran 186 tests in 61.871s, OK (skipped=3), exit 0; `python3 tests/evidence_check.py`: "4135 stored files and 251 closed tickets against 68370714b7, 4388 stored files and 377 closed tickets against origin/dev 531e592971, 1 later records: 0 changed or missing"; `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; settings five lines 0 faults; reference pages 0 differ.
+- 2026-12-31, orchestrator: testing to review. its tests passed on the merged state; the files are the blobs accepted at 83276463; QA follows in the next batch
