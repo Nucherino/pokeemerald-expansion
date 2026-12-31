@@ -3,7 +3,7 @@ id: TXT-034
 team: text
 owner_team: player-experience
 title: For 17 types the game still speaks of a green Pokémon in the sky
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -53,3 +53,6 @@ and is not part of this.
 - 2026-12-31, orchestrator: approved to implementing.
 - 2026-12-31, coder-2: 521d2bd2: the sky Pokémon's colour and squirm are out of 8 lines in 4 files; build, Monotype tests 157/157, game-tables, docs and evidence checks pass; boxes rendered from the ROM and looked at; smoke and story check not run. Line 1535 of Sootopolis: only the word flying taken out. Seen and not changed: line 1658, When that third POKéMON flew down.
 - 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict accept for commit 36be59df9f88aaabc8ad121182e9366ae447a54b: accept (commit 521d2bd2). No must-fix or should-fix finding inside the ticket. Notes: (1) app/data/maps/SootopolisCity/scripts.inc:1681 still says "It was you who brought that flying POKéMON here?" (Woman2Rayquaza, line 869): the same oddity the ticket named at line 1535, neither colour nor shape and not named by the ticket, so a follow-up. (2) "giant", "huge" and "gigantic" remain (app/data/text/match_call.inc:2315 and 2329, app/data/maps/FortreeCity/scripts.inc:96); the ticket's own wording keeps "giant". (3) SootopolisCity/scripts.inc:1592 "A pretty POKéMON came down from the sky" is a child's opinion; leave it. (4) The labels WhatIsThatGreenPokemon and GreenOneSettlesThings still say Green; no player sees them. (5) MtPyre_Summit/scripts.inc:633-636 says "the POKéMON of the sky" in two sentences running: the ticket's own wording. Held: the diff is 8 string lines in the ticket's 4 files and nothing else, every \n, \l, \p and $ as before; each changed sentence is good English with its neighbours; the builder's three choices are removals, not a retelling; no other line of the four files or of the Sootopolis, Sky Pillar and Pacifidlog scenes calls that Pokémon green or serpent-like; widths by my own script: the longest changed lines are 190, 169 and 149 px, the limit of 208 itself not verified. Not checked: make check and ticket.py check not rerun; the builder's pictures not seen; no emulator or story check; the match call window not measured.
+- 2026-12-31, orchestrator: merged as one commit, 36be59df9f (4 files); checks passed before it: python3 tests/docs_check.py.
+- 2026-12-31, the orchestrator: testing to review.
