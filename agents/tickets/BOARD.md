@@ -64,21 +64,28 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 
-## Proposed (11)
+## Proposed (18)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal |  |  |  |
+| [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal |  |  |  |
 | [TLS-159](open/TLS-159-a-fleet-job-plays-with-haiku-unless-the.md) | tools | player-experience | A fleet job plays with Haiku unless the owner's yes names another model and why | normal | 1 | small | **yes** |  |  |
 | [TLS-226](open/TLS-226-a-game-s-carried-total-survives-a-cut-sh.md) | tools | player-experience | A game's carried total survives a cut-short state file and a restore without a save, and a held game keeps its row | normal | 1 | normal | **yes** |  |  |
 | [TLS-233](open/TLS-233-under-an-authorized-job-a-game-whose-own.md) | tools | engineering | Under an authorized job, a game whose own ROM is not the job's is refused | normal | 1 | small | **yes** |  |  |
 | [TLS-240](open/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** |  |  |
 | [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** |  |  |
+| [TLS-250](open/TLS-250-the-evidence-check-after-the-audit-the-a.md) | tools | engineering | The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file | normal | 1 | small |  |  |  |
+| [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
 | [TLS-211](open/TLS-211-a-part-s-record-committed-as-executable.md) | tools | engineering | A part's record committed as executable is skipped by collect without a line | low | 1 | small |  |  |  |
 | [TLS-220](open/TLS-220-the-gate-asks-for-the-settings-check-whe.md) | tools | engineering | The gate asks for the settings check when a link named like a settings folder changes | low | 1 | small | **yes** |  |  |
 | [TLS-227](open/TLS-227-which-files-under-the-stored-results-cou.md) | tools | engineering | Which files under the stored results count as records when a ticket closes | low | 1 | small | **yes** |  |  |
 | [TLS-228](open/TLS-228-the-script-that-writes-the-reference-pag.md) | tools | engineering | The script that writes the reference pages is under a guard of the push gate | low | 1 | small | **yes** |  |  |
+| [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small |  |  |  |
+| [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small |  |  |  |
+| [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small |  |  |  |
 
 ## Closed
 

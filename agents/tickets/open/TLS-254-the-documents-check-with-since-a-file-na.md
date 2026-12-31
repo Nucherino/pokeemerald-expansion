@@ -1,0 +1,46 @@
+---
+id: TLS-254
+team: tools
+owner_team: engineering
+title: The documents check with `--since`: a file name without a dot, and a path part too long for the disk
+status: proposed
+resume: -
+priority: low
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the reviews of TLS-218, TLS-219 and TLS-230, the writers and reviewers of DOC-018, and the audit's own way of working
+evidence: read and tried by the orchestrator (Dec 31) after notes of the reviews of the `--since` listing: in `tests/docs_check.py`, `since()` builds its table of bare file names only from names that hold a dot (`"." in short`), so a unique name without one (a script without an ending, a make file) is not followed; `look()` asks `(ROOT / name).exists()` for each word in backticks, and that call raises `[Errno 36] File name too long` for a path part over 255 characters (tried on this machine with Python 3.13: the call alone, not the whole check), which nothing catches. Neither was seen on a tracked document
+depends_on: -
+paths: tests/docs_check.py, tests/tools_check.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py DocumentsSince; python3 tests/tools_check.py; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+The documents check can list what a change since a commit left stale. Two narrow inputs are read wrongly:
+a file known by a name without a dot is never matched, and an over-long path part stops the check with
+Python's own error. Neither is a fault of today's documents.
+
+## Expected outcome
+A unique tracked file name is followed with or without a dot. An over-long path part is one line that names
+the document, and the check goes on.
+
+## Proposed change
+`tests/docs_check.py`: the name matcher takes unique tracked names without a dot (never a common word: only
+names that are a tracked file's whole name and appear in backticks); the path test catches the system's
+"name too long" error. Two tests in the class DocumentsSince.
+
+## Accepted when
+- The two new tests fail on the script before and pass after; on the repository: 0 missing paths, 0 stale
+  commands, and no new line for a common word.
+- A second party's word is recorded for the guard over check scripts at the push.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.

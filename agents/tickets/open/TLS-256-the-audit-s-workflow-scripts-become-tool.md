@@ -1,0 +1,56 @@
+---
+id: TLS-256
+team: tools
+owner_team: engineering
+title: The audit's workflow scripts become tools of the repository
+status: proposed
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the reviews of TLS-218, TLS-219 and TLS-230, the writers and reviewers of DOC-018, and the audit's own way of working
+evidence: `agents/results/audit-dec30/tools/README.md` (Dec 31): the scripts the audit ran its tickets with (one ticket from builder to documents, documents in parts and in lanes, QA of a batch with reviewers' looks at later changes, the merge of a ticket as one commit, the comparison of a ticket's files with its reviewer's commit, calls of the ticket tool from a script) are stored there as records, with the session's paths taken out; nothing runs them, no test holds them, and the gate's table names none of them. The owner confirmed this way of working on Dec 30 (the ledger, section 4, rows O71 to O78) and plans rounds of every team next (row O86)
+depends_on: -
+paths: agents/orchestrator/workflows/, agents/orchestrator/tests/test_workflows.py, agents/config/test-routing.yaml, agents/orchestrator/README.md, agents/teams/README.md, docs/WORKFLOWS.md
+assignee: -
+reviewer: -
+tests: cd agents/orchestrator/tests && python3 -m unittest test_workflows test_routing; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
+tokens: 0
+---
+
+## What
+The audit's orchestrator wrote its own scripts for the steps every ticket goes through, and kept the order
+of those steps by hand. A later session that builds many tickets (the rounds the owner plans) would have to
+start from the stored copies, find its own paths in them, and learn their order from a guide's paragraph.
+What is kept by hand is also what went wrong in the audit: a base commit left as a stand-in, a worktree
+not removed, a verdict about an older commit.
+
+## Expected outcome
+The scripts live in a folder of the orchestrator's tools, take the session's scratch folder and the
+machine's state as arguments, and are held by tests where they are Python. One command runs the steps after
+an accept in their fixed order (own lines, merge as one commit, compare the files, the checks on the merged
+state, the moves) and stops at the first refusal. The teams' guide names them where it describes a round.
+
+## Proposed change
+A folder `agents/orchestrator/workflows/` with the workflow scripts (ticket line, documents in parts and in
+lanes, QA of a batch) and the Python helpers (`merge_ticket.py`, `diff_check.py`, `tk.py`, the check of the
+two sets of documents) from the stored copies, their paths as arguments; a script `after_accept.py` for the
+fixed order after a reviewer's accept; tests for the Python helpers in made-up repositories; the gate's
+table gives the folder its checks. No script starts a cloud session, a player or a simulation, and none
+writes an approval. The stored copies stay as records.
+
+## Accepted when
+- In a made-up repository: `merge_ticket.py` makes one commit that equals the reviewed tip file by file and
+  refuses on a changed checkout; `diff_check.py` names a file changed after a reviewer's verdict;
+  `after_accept.py` stops at the ticket tool's first refusal and leaves no half-done move.
+- The settings check and the documents check pass; the gate's table asks `orchestrator-tests` for the folder.
+- The teams' guide and the commands document name the scripts; a reviewer follows the guide's steps once
+  with a made-up ticket.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.

@@ -1,0 +1,51 @@
+---
+id: TLS-250
+team: tools
+owner_team: engineering
+title: The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file
+status: proposed
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the reviews of TLS-218, TLS-219 and TLS-230, the writers and reviewers of DOC-018, and the audit's own way of working
+evidence: `tests/evidence_check.py`, `ALLOWED` (read Dec 31): five files of `agents/results/audit-dec30/` (ledger.md, plan.md, registry.md, risks.md, baseline/tests.md) may differ "while the audit of Dec 30 is still writing" them, and the comment above them says "These lines go when that audit ends"; the audit ends with its last landing. The review of TLS-219 (Dec 31; its Log): the kind "differs" lets a file be deleted or replaced by a link without a line, where "grows" does not (the builder: "a deleted brief would not be flagged"; the reviewer tried a deleted and a linked `agents/sim/calibration/MACHINE.md` in a made-up repository)
+depends_on: -
+paths: tests/evidence_check.py, tests/tools_check.py, tests/README.md
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py Evidence; python3 tests/tools_check.py; python3 tests/evidence_check.py
+tokens: 0
+---
+
+## What
+The evidence check holds stored files to their bytes. Two things in its list of exceptions are now out of
+date or wider than meant. The audit's five records were allowed to change while the audit wrote them; after
+its last landing they are stored results like any other. And a file whose kind is "differs" may also vanish
+or become a link, which no exception was written to allow.
+
+## Expected outcome
+After the audit's last landing its five records are held to their bytes like every stored result. A file
+that may differ must still be there as a plain file: a deleted one, or a link in its place, is named.
+
+## Proposed change
+`tests/evidence_check.py`: the five lines of the audit leave `ALLOWED` (first make sure that `dev` holds the
+audit's last versions, so that the check has something to hold them to); the kind "differs" keeps meaning
+"other bytes" and no longer covers a missing file or a link. The tests of the class Evidence in
+`tests/tools_check.py` that hold the list (written by TLS-219) follow, each as strict as before, and gain a
+deleted and a linked file. One sentence of the tests guide if its row names the list.
+
+## Accepted when
+- On a made-up repository as the class Evidence builds one: a changed audit record is named; a deleted and a
+  linked file of kind "differs" are named; a changed `agents/sim/calibration/MACHINE.md` is still no fault.
+- The new tests fail on the script before; no older test is removed or weakened.
+- On the repository after the audit's last landing: `0 changed or missing`.
+- A second party's word is recorded for the guard over check scripts at the push.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.
