@@ -3,7 +3,7 @@ id: TXT-043
 team: text
 owner_team: player-experience
 title: Three more lines call the type's legendary a flying or a Dragon-type Pokémon
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, round ideas-1: follow-ups found by the reviewers of 
 evidence: agents/tickets/open/TXT-034-characters-call-the-type-s-legendary-an-a.md, the reviewer's notes in its Log; app/data/maps/SootopolisCity/scripts.inc, lines 1658 and 1681; app/data/maps/LilycoveCity/scripts.inc, line 732; agents/results/ideas-1/audit/text-1-story-words.md, "Emerald lines that no longer fit"
 depends_on: -
 paths: app/data/maps/SootopolisCity/scripts.inc, app/data/maps/LilycoveCity/scripts.inc, app/data/maps/PacifidlogTown_House4/scripts.inc
-assignee: -
+assignee: coder-4
 reviewer: -
 tests: make -j4; make check -j4; python3 tests/docs_check.py; a picture of each changed line looked at
 tokens: 0
@@ -44,3 +44,5 @@ The owner has said yes to the new words; each changed line fits its box (a pictu
 - 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4; python3 tests/docs_check.py; a picture of each changed line looked at' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'coder-4' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.

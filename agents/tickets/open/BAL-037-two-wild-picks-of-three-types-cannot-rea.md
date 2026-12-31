@@ -14,7 +14,7 @@ found_by: The balance lead, round ideas-1
 evidence: app/src/monotype/data/wild_lists.h, lines 94 (Ghost), 138 (Grass) and 160 (Psychic); app/src/data/pokemon/species_info/gen_1_families.h, lines 10867 and 10869, and gen_9_families.h, line 7585 (the evolutions by item); app/src/shop_criteria.c, `GetEvoItemShopBadges` (none of the three); app/src/monotype/data/gym_advice.h, line 152; agents/results/ideas-1/audit/balance-1-rosters-and-growth.md, line 51 and findings row 11; agents/results/ideas-1/review-balance.md; agents/results/ideas-1/review-balance-another-team.md; agents/results/ideas-1/qa-balance-and-engineering.md
 depends_on: -
 paths: app/src/shop_criteria.c, app/data/scripts/tm_shop.inc, tests/unit/monotype.c
-assignee: -
+assignee: coder-3
 reviewer: -
 tests: make -j4; make check -j4; python3 agents/sim/check_sets.py
 tokens: 0
@@ -47,3 +47,4 @@ A unit test finds, for every wild, starter, exchange and legendary pick whose ev
 - 2026-12-31, the orchestrator: tests set to 'make -j4; make check -j4; python3 agents/sim/check_sets.py' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'coder-3' (it was '-').
