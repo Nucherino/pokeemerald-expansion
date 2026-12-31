@@ -1,0 +1,26 @@
+# Direction C after the five answers: new fights only, in the form of the balance seat's campaign/plan-c-bal.txt.
+# Cut against that file: S.S. Tidal (9), the outer islands (30). Changed: the order Trench then Furnace is fixed, so
+# the Furnace stands higher (road 73 -> 77, Tabitha 76 -> 81); Navel Rock gives way to the currents and the Sealed
+# Chamber (road 81 -> 82, test 83 -> 85); deep seal 86 -> 87.
+# Two rows are stand-ins and take no trainer id: "Currents" stands for today's 24 trainers of Route132 to Route134
+# raised in place (their team sizes were not counted), "Hall test" for the guardians' fourth trial (its size is not
+# known). New trainer ids: 132, with 423 Pokemon (every row but those two).
+# name, after Badge, trainers, Pokemon each, level, share that is required
+# for: python3 agents/orchestrator/level_curve.py --plan THIS_FILE [--growth slow] [--share 0.75]; act III is entered
+# "after Badge 7" because the tool cannot move Juan, and what C raises in place is not in this file: a lower bound.
+Dry Post, 4, 10, 3, 32, 0.5
+Dry Post Tabitha, 4, 1, 5, 35, 1.0
+Wreck, 5, 6, 3, 41, 0.5
+Wreck Matt, 5, 1, 5, 44, 1.0
+Mt Pyre and Aqua Hideout, 6, 10, 3, 48, 0.6
+Archie at Mt Pyre, 6, 1, 6, 50, 1.0
+Clash Tabitha and second, 7, 2, 6, 58, 1.0
+Marked Hoenn crews, 7, 12, 3, 60, 0.5
+Watch posts, 7, 35, 3, 65, 0.4
+Trench, 7, 22, 3, 73, 0.5
+Trench Matt, 7, 1, 6, 76, 1.0
+Furnace, 7, 22, 3, 77, 0.5
+Furnace Tabitha, 7, 1, 6, 81, 1.0
+Currents stand-in, 7, 16, 3, 82, 0.5
+Hall test stand-in, 7, 1, 6, 85, 1.0
+Deep seal, 7, 8, 4, 87, 0.75

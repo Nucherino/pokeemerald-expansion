@@ -1,106 +1,125 @@
-# Campaign direction C: The Long Weather
+# Campaign direction C: The Long Weather (final text)
 
-*Round `ideas-1`, seat player-experience.lead, Dec 31, 2026. Nothing was built, played or simulated. **F** = `campaign-facts.md` (its part), **A1** = the plot audit, **R1** to **R4** = the story research papers, **B2** = the second balance research, **OWN** = the owner's paper, **LC** = `agents/orchestrator/level_curve.py` on the two plan files beside this paper, a model. R4 and B2 had one reader each. Beside it: `map-sketch-c.png`, `sample-dialogue-c.md` (also: who changes and why), `plan-c-new-only.txt`, `plan-c-with-raised.txt`.*
+<!-- The final text, stored as the writer handed it in on Dec 31, 2026 after the five answers; the first text is this file's earlier state in the repository's history. Its plan is stored as `campaign/final-plan-c.txt` (plan-c-final.txt); the writer's sketch and sample lines of the first text (`campaign/writer-sketch-c.png`, `campaign/writer-sample-c.md`) were not redone and show places the final text has cut. -->
+
+*Round `ideas-1`, seat player-experience.lead, Dec 31, 2026. Nothing built, played or simulated. **F** = `campaign-facts.md` (its part); **BAL**, **ENG**, **MAPS**, **TEXT**, **LOOK** = the five answers; **MT** = `agents/orchestrator/map_table.py`; **LC** = `level_curve.py` on `plan-c-final.txt` beside this paper, a lower bound.*
 
 ## Premise
 
-Hoenn's land and sea were stilled once by keepers who each gave everything to one kind of Pokémon, because Groudon and Kyogre yield only to what is as wholly one thing as they are; the Gyms kept the teaching, the League kept the title, and the keeping was forgotten. Maxie and Archie wake the two at the middle of the game, the player comes too late to prevent it, and the type's legendary can part them but not put them to sleep, because the lock is broken: the Orbs are gone from `MtPyre_Summit`, and the cave under `SootopolisCity` was "made to keep something from getting out" (F4). The second half is played in a Hoenn that keeps the marks, where the player, the mentor, the Leaders and the two men who caused it do the old keeping again; Juan gives the last Badge when his city is safe, and the League decides who keeps the door.
+Hoenn's land and sea were stilled once by keepers, Trainers who each gave a life to one kind of Pokémon; each kind's legendary answered its keepers, and together they held Groudon and Kyogre asleep. The Gyms kept the teaching and the League the title; the legend is still told in every region, as a story, and the post stood empty. Maxie and Archie wake the two at the middle of the game, the player's legendary can part them but not put them to sleep, and the second half is played in a Hoenn that keeps the marks, until the lock is mended, Juan gives the last Badge and the League decides who keeps the door.
 
-**Themes:** one kind held to the end; a cure that costs those it was for; mending is slower than breaking; Drake's "a virtuous heart" against Maxie's "arithmetic".
+**Themes:** one kind held to the end; a cure that costs those it was for; mending is slower than breaking; the type or the Trainer.
 
-**Written for this hack:** the one-type rule explains the Gyms, the guardians, the type's legendary, the League's wish for legends and the Champion's seat, all open threads today (F4, A1). Hoenn changes on screen, and its people stay who they are (OWN 1.3).
+**Written for this hack:** the one-type rule explains the Gyms, the guardians, the type's legendary and the Champion's seat (F4). The premise says whom a legendary answered, never what it is, so it holds for HO-OH, KYUREM (TEXT) and all 18.
 
 ## Keeps, changes, adds
 
-- **Keeps:** eight Badges, no new Gym, Badges 1 to 7 where they are, field moves by Badge, the trial places by type, the six legendary spots, the League's five, New Game+, every rule of F9.
-- **Changes:** (1) Kyogre wakes while Matt holds the player in `AquaHideout_B2F`; today Archie waits a whole Gym. (2) The clash is the midpoint and ends in a truce. (3) Juan's Gym stays shut until the weather is settled, as today; that now takes the second half, so Badge 8 comes last. (4) The League's gate (3 spots, 4 rematches) becomes story. (5) Levels from Norman up.
-- **Adds:** 179 trainers with 567 Pokémon; 8 new named fights without a Badge; about 60 existing maps the story does not use today; four second layouts and three doors from today's tiles; a second count of progress, the Posts.
+- **Keeps:** eight Badges, no new Gym, Badges 1 to 7 and every field move where they are, the trial places, the six legendary spots behind Badge 8 with the gate of three, New Game+, the rules of F9.
+- **Changes:** (1) Kyogre wakes while Matt holds the player in `AquaHideout_B2F`. (2) The clash is the midpoint and ends in a truce. (3) Juan's Gym stays shut until the weather is settled: Badge 8 is last. (4) The gate's four rematches become the Watch, before Badge 8. (5) Levels from Norman up.
+- **Adds:** 132 trainer ids, 423 Pokémon (limit 996, my sum; 864 today, ENG); 7 named fights without a Badge and a fourth trial; two second layouts; one door; a stage key beside the Badges; nothing drawn.
 
 ## Chapters
 
-**A camp that heals stands before each boss** (the person named); the game saves anywhere. **After a loss** the mentor in the last Center offers the way straight back to the boss's door, as after a lost Gym today (`docs/STORY.md`, step 8): beaten trainers stay beaten, the scene plays in one box, no money is lost, nothing is walked or fought again. Hours are round 4's agent hours (about 58 trainers an hour, F1); a person's are not known. Last column, for LC: trainers x Pokémon @ level : share needed.
+**A camp that heals stands before each boss** (the person named); the game saves anywhere. **After a loss** the mentor in the last Center offers the way back to the boss's door, as after a lost Gym today (`docs/STORY.md`, step 8): no money lost, nothing walked or fought again. Hours are agents' (58 trainers an hour, F1); a person's are not known. LC: trainers x Pokémon @ level : share required.
 
-|#|After; where|What happens. *Gives what the one before did not*|Boss; camp|Ids, flags, maps; hours|LC|
+|#|After; where|What happens. *Gives what the one before did not*|Boss; camp|Cost; hours|LC|
 |--|--|--|--|--|--|
-|1 The harm first|start; `SlateportCity`, `RustboroCity_DevonCorp_1F`, `FallarborTown`|Lines only: a market seller, a quarry man, a farmer, each met again. The player carries the submarine's parts. *A reason before any speech*|none|3 flags; 0.1|none|
-|2 The Dry Post|Badge 4; `Route111`, `MirageTower_1F` to `4F`|Magma measures the desert a titan made. The mentor shows the type's empty post. *A place Emerald never used; the legend told early*|Tabitha 35; mentor|11 ids, 4 flags; 0.4|10x3@32:0.5 1x5@35:1|
-|3 The Wreck|Badge 5; `AbandonedShip_*`|Matt's crew strips it for the submarine. Shelly, who read the Weather Institute's numbers, stays away. *An admin with a reason*|Matt 44; a sailor on `AbandonedShip_Deck`|7 ids, 3 flags; 0.3|6x3@41:0.5 1x5@44:1|
-|4 Two wakings|Badge 6; `MtPyre_3F` to `MtPyre_Summit`, `MagmaHideout_4F`, `AquaHideout_UnusedRubyMap1` to `3`|Phoebe trains on Mt. Pyre. Archie fights for the Orb. Groudon wakes and ignores Maxie. Shelly opens the last door too late: rain. *What the player cannot stop; no won fight told as a loss*|Archie 50, Maxie 51, Matt 52; Shelly|11 ids, 6 flags, 2 doors and the pads' warps; 0.6|10x3@48:0.6 1x6@50:1|
-|5 The clash|Badge 7, won in the rain; `MossdeepCity_SpaceCenter_2F`, `SeafloorCavern_Room9`, `SootopolisCity`, `SkyPillar_Top`|Tabitha takes the fuel when Maxie will not. Rival and Wally work on the shore. The legendary parts the two. *The turn; every friend in one place*|Tabitha and a second, 58, with Steven; Wallace|2 ids, 5 flags; 0.3|2x6@58:1|
-|6 Marked Hoenn|the clash; `SlateportCity`, `FallarborTown`, `LavaridgeTown`, `PacifidlogTown`|Market under water, ash, machines, houses gone. Norman leads the relief; Maxie digs, Archie ferries. Storms hold the last crews. The rival talks and does not fight. *A Hoenn that remembers*|none; Norman|12 ids, 8 flags, 4 layouts; 0.6|12x3@60:0.5|
-|7 The Watch|chapter 6; `MeteorFalls_1F_1R`, `GraniteCave_B2F`, `NewMauville_Inside`, `ScorchedSlab`, `SafariZone_South`, `Route119_WeatherInstitute_2F`, `ShoalCave_LowTideInnerRoom`|Each Leader holds a post and tests the player: four of seven, any order. *A free order*|a Leader, ace 62 to 70 by Posts held, said aloud; an aide|35 ids, 9 flags; 1.4|35x3@65:0.4|
-|8 The Trench|the Watch; `Underwater_Route124` to `129`, `SeafloorCavern_*`, `MarineCave_End`|Matt hunts Kyogre to give Archie his sea back. Archie dives with the player. The spot's legend keeps the door. *A peopled sea floor*|Matt 76; Shelly's boat|23 ids, 6 flags; 0.9|22x3@73:0.5 1x6@76:1|
-|9 The Furnace|the Watch, before or after 8; `MagmaHideout_*`, `DesertUnderpass`, `TerraCave_End`|Tabitha drills for Groudon: one must win or Hoenn has two skies for good. Maxie comes along. *The villains' argument, fought among themselves*|Tabitha 76; mentor|23 ids, 6 flags; 0.9|22x3@73:0.5 1x6@76:1|
-|10 The outer sea|both Orbs; `SSTidalCorridor`, `NavelRock_*`; optional `FarawayIsland_*`, `SouthernIsland_*`, `BirthIsland_*`|In the keepers' hall the mentor asks to be shown it was the Trainer: the player's type against itself. *The sea beyond the map; the mentor's own answer*|mentor 83; the ferry|47 ids, 8 flags, 30 maps scripted; 1.0, optional 0.8|16x3@81:0.5 1x6@83:1 30x3@83:0|
-|11 The lock|chapter 10; `MtPyre_Summit`, `CaveOfOrigin_UnusedRubySapphireMap1` to `3`, `SootopolisCity_Gym_1F`|The Orbs go home, the cave is shut, Juan opens his Gym. *Badge 8 as the story's close*|Juan 90, **Badge 8**; Wallace|8 ids, 6 flags, 1 door; 0.5|8x4@86:0.75|
-|12 Ever Grande|Badge 8; `VictoryRoad_1F`, the League|Wally, the send-off, the rival at the door. *The end*|Wally 92, rival 93, League 94 to 98; the Center|as today|today's, raised|
+|1 The harm first|start; `SlateportCity`, `FallarborTown`|Lines only: a market seller, a farmer. Birch first asks his question. *A reason, and the question*|none|3 flags; 0.1|none|
+|2 The Dry Post|Badge 4; `Route111`, `MirageTower_1F`|Magma measures the desert a titan made; the mentor tells the legend. No upper floor (2F needs the Mach Bike, MAPS); a script holds the tower. *A place Emerald never used*|Tabitha 35; mentor|11 ids, 4 flags; 0.4|10x3@32:0.5 1x5@35:1|
+|3 The Wreck|Badge 5; `AbandonedShip_*` above water (below needs Dive, MAPS)|Matt's crew strips it for the submarine; Shelly, who read the Weather Institute's numbers, stays away. *An admin with a reason*|Matt 44 in `AbandonedShip_CaptainsOffice`; a sailor (the Deck is three types' trial, MAPS)|7 ids, 3 flags; 0.3|6x3@41:0.5 1x5@44:1|
+|4 Two wakings|Badge 6; `MtPyre_Exterior`, `MtPyre_Summit`, `MagmaHideout_4F`, `AquaHideout_B2F`|Archie fights for the Orb. Groudon wakes and ignores Maxie. Kyogre wakes while Matt holds the player. *What the player cannot stop*|Archie 50, Maxie 51, Matt 52; Shelly|11 ids, 6 flags; 0.5|10x3@48:0.6 1x6@50:1|
+|5 The clash|Badge 7, won in the rain; `SeafloorCavern_Room9`, `SootopolisCity`, `SkyPillar_Top`|Tabitha takes the fuel when Maxie will not. Rival and Wally work on the shore. The legendary parts the two. *The turn; every friend in one place*|Tabitha and a second, 58, with Steven; Wallace|2 ids, 5 flags; 0.3|2x6@58:1|
+|6 Marked Hoenn|the clash; `SlateportCity`, `FallarborTown`, `Route110`, `Route113`|Water round the market's stalls, ash on Fallarbor; seller and farmer met again. Norman leads the relief, Maxie digs, Archie ferries. Storm crews hold both roads. *A Hoenn that remembers*|none; Norman|12 ids, 8 flags, 2 layouts; 0.6|12x3@60:0.5|
+|7 The Watch|chapter 6; `MeteorFalls_1F_1R`, `GraniteCave_B2F`, `NewMauville_Inside`, `FieryPath`, `PetalburgWoods`, `Route119`, `MossdeepCity`|Each Leader holds a post and tests the player: four of seven. *A free order*|a Leader, ace 62 to 70 by Posts held, said aloud; an aide|35 ids, 9 flags; 1.4|35x3@65:0.4|
+|8 The Trench|the Watch; `SeafloorCavern_*`, in air; nobody stands under water|Matt hunts Kyogre to give Archie his sea back; Archie comes along. *An enemy who loves his friend*|Matt 76; Shelly's boat|23 ids, 6 flags; 0.9|22x3@73:0.5 1x6@76:1|
+|9 The Furnace|the Trench (rain first, or the furnace floods); `MagmaHideout_*`|Tabitha drills for Groudon: one must win, or Hoenn keeps two skies. Maxie comes along. *The villains' own argument*|Tabitha 81; mentor|23 ids, 6 flags; 0.9|22x3@77:0.5 1x6@81:1|
+|10 The keepers' hall|both Orbs; `Route132` to `Route134`, `Underwater_SealedChamber`, `SealedChamber_OuterRoom`|Names cut into the wall, a row a kind. The mentor asks to be shown it was the player. The ruins stay shut. *The mentor's answer*|the type's three guardians, a fourth trial, 85; mentor|no id: the routes' 24 trainers (MT) raised in place; 4 flags; 0.5|stand-ins 16x3@82:0.5 1x6@85:1|
+|11 The lock|chapter 10; `MtPyre_Summit`, `CaveOfOrigin_UnusedRubySapphireMap1` to `3`, `SootopolisCity_Gym_1F`|The Orbs go home, the cave is shut, Juan opens his Gym. *Badge 8 as the story's close*|Juan 90, **Badge 8**; Wallace|8 ids, 6 flags, 1 door; 0.5|8x4@87:0.75|
+|12 Ever Grande|Badge 8; `SealedChamber_InnerRoom`, `DesertRuins`, `IslandCave`, `AncientTomb`, `TerraCave_End`, `MarineCave_End`, `VictoryRoad_1F`, the League|The Badge opens the three ruins, as today; the two sleep in their caves; three of six spots. Wally; the rival. *The end*|Wally 91, rival 92, League 93 to 97; the Center|as today|today's, raised|
 
-About 7 agent hours on today's 11 (F1); 64 of 279 free flags; a trainer limit near 1,050 for 864 (F5).
+About 6.4 agent hours on today's 11 (F1); 60 of 278 free flags (ENG).
 
 ## Levels
 
-|Stretch|Top today (F1, F6)|Proposed|Six arrive (LC)|Why|
-|--|--|--|--|--|
-|Roxanne to Flannery|11, 16, 25, 33|same|as today|set by the owner, Dec 28|
-|Norman|34|38|35 to 39|fills the one-step stretch|
-|Winona; Tate & Liza|42; 50|46; 55|43 to 48; 52 to 57| |
-|the clash|Maxie 52, Archie 50|58|54 to 59|villains lost 94 to 99% (F1)|
-|the Watch|rematches 62|62 to 70|58 to 73|free order, then a step (R4)|
-|Trench, Furnace|Archie 55, Maxie 53|76|72 to 84| |
-|Navel Rock|none|83|80 to 88| |
-|Juan|59|90|88 to 96|8 under the Champion; today 13|
-|League|67, 68, 71, 70, 72|94, 95, 97, 96, 98|91 to 99|below|
+Roxanne to Flannery stay at 11, 16, 25, 33.
 
-"Six arrive" runs from a slow six that fights three quarters of the optional trainers to a medium-fast six that fights all; new trainers only, a lower bound. At Sidney: medium-fast 99 and 96, slow 94 and 91 (95 with friendship), fluctuating 89; with the raised fights entered again, an upper bound, 100, 100, 100 and 98. The shortest road ends at 76 to 88 (today 56 against a League of 67). Not in the model: 16 Rare Candies, wild battles. LC asked for 117 to 162 trainers at the team's level (F2); the plan has 179. **The others:** a catch joins at most 4 under the strongest; a roster of 48 taking turns stands near 60 (LC).
+|Stretch|Top today (F1, F6)|Proposed|Full six over the boss (BAL, first paper)|
+|--|--|--|--|
+|Norman; Winona; Tate & Liza|34; 42; 50|38; 46; 55|+1; +2; +3|
+|the clash|Maxie 52, Archie 50|58|no fault|
+|the Watch|rematches 62|62 to 70|not given|
+|Trench; Furnace|Archie 55, Maxie 53|76; 81|the second +13 at 76|
+|the hall|none|85|+10 at 83|
+|Juan|59|90|+10|
+|League|67, 68, 71, 70, 72|93, 94, 96, 95, 97|Sidney +6 at 94|
+
+- **The way to 100.** BAL's model of the first paper, at the League door: medium-fast 100 with about 333 of 468 optional fights, slow 98 with all; without the islands, cut here, 100 and 94 with all. The ship's nine are cut too: not modelled. In LC the cut costs 3 levels (medium-fast, all fought, 99 to 96). So a medium-fast six reaches 100 with nearly all fought; a slow six does not, in any direction (BAL). To win the 3 back, the 57 trainers of `Route124` to `Route131` (MT) can be raised in place: not fitted.
+- **The forced team** stands 6 to 8 under every boss from Norman to Juan (BAL; today 8 to 15), Wreck Matt 8 and the clash 7 among them. I keep both: no level cures both ends, and six bound for 100 must pass Juan's 90 early. The camp and the way back are C's answer.
+- **The others.** With seven Badges the wild cap follows Juan's ace less 8 to 10, about 80, while the six stand at 90 to 100 (BAL): a late catch joins 10 to 20 under; 48 taking turns reach about 62 (today 43). C does not cure this.
 
 ## The people
 
-- **Villains.** Five people, no stranger. Maxie and Archie break at the midpoint and are seen working until the credits. Tabitha still believes the sum; Matt wants to give Archie his sea back; Shelly read the numbers and acts on them. Darker by what is lost (a market, a town's houses), never by a death.
-- **Rival and Wally.** A counter to the player is no answer to a storm: "…I'll think about it." is picked up on the shore and answered at the League's door: somebody must be able to stop the keeper. Wally's parents see him in the storm and believe him.
-- **Mentor.** Wants to see the keeping done once, doubts after the clash, is answered on Navel Rock. Ten scenes for six.
-- **Guardians and Totem.** The three guard the type's old post, said at the first trial; a keeper trained in `TotemDen`, whose level follows the Posts.
-- **Legendaries.** The role is written first (R3: no model exists): the third voice, wholly one kind, with one passage a type that admits the odd ones. It waits on `SkyPillar_Top` and counters no boss. Water and Ground get their line when Kyogre and Groudon are stilled.
-- **Ending.** Wallace keeps the door, and the seat is the keeping. Rival and Birch run in as today; Birch gets his answer before the credits. Nothing follows the Champion; New Game+ is the next keeper of another kind.
+- **Villains.** Five people, no stranger. Maxie and Archie break at the midpoint and work until the credits. Tabitha still believes the sum; Matt wants to give Archie his sea back; Shelly read the numbers. Their nine pre-fight laughs (TEXT) are rewritten. Darker by what is lost, never by a death.
+- **Rival and Wally.** The rival's doubt on the shore is answered at the League's door: somebody must be able to stop the keeper. Wally's parents see him in the storm.
+- **Mentor.** Told the legend at home as a story, hoped it was the type, and asks one thing: "Show me it was you" (TEXT's scene). Does not fight.
+- **Guardians and Totem.** The three guard the type's old post and return in the hall.
+- **Legendaries.** The one that answered this kind's keepers, one passage a type; it waits on `SkyPillar_Top`.
+- **Ending.** Wallace keeps the door. Birch is answered before the credits; New Game+ asks again.
 
 ## The League
 
-Aces 94, 95, 97, 96, 98: today's shape, 26 to 27 higher. For a six at 100, first try, five in a row, on today's teams moved up (arithmetic on the three measured points of F2, not a measurement):
-
-|Champion's ace|90|95|**98**|100|
-|--|--|--|--|--|
-|average hands win|89 or more|about 85|about 70|about 57|
-|weak hands win|58 or more|about 44|about 20|about 11|
-|a six arriving at 92 stands|above all|3 under|6 under|8 under|
-
-At 90 and 95 the levels decide; at 98 the hands do; at 100 nobody stands above the League, but everybody must arrive at 100. What each fight asks, to be built and measured (F8): Sidney punishes the turn spent setting up; Phoebe outlasts; Glacia opens under her own weather; Drake brings one boosted threat; Wallace is the even test. All 30 hold an item (of 69 first-team Pokémon 36 hold none today, B2). After a loss: no money lost, the mentor in the lobby names who felled the most and one answer, and the rooms pay experience (today 32,300 a member a run at 90, `answers/levels-by-type.md`).
+Aces 93, 94, 96, 95, 97. With the shifts by type the ceilings are 99 for Sidney and Phoebe and 98 for the others (BAL); the first paper's Wallace stood at 100 against Grass and Poison. Now the highest is 99, a six at 100 stands 1 to 11 above every ace, and "Champion 100" is withdrawn. Five rooms in a row at the first try, six at 100, read across the three measured points (sound, says BAL, but no measurement; no shifts): Champion 95, average hands about 85%, weak about 44; 97, about 76 and 27; 98, about 70 and 20. Phoebe, the hardest room already, gets no added length (BAL).
 
 ## What it touches
 
-Badges: eight; Waterfall comes with the last and Dig moves to Badge 7. Wild levels: the rule holds; the cap follows Juan's new ace. Shops, Vs. Seeker, Totem tiers, exchanges and `sStorySteps` count Posts beside Badges. Boss bands: 8 new bosses at about 16,200 fights each for a first measure (F5), every boss from Norman up measured again; the Watch's levels by Posts are a rule said in the game. Text: at least 72 scenes and 543 boxes, nearer 1,164 (F4), plus new chapters and 72 mentor texts. Against new Gyms: a ninth Badge touches 69 files (F5) and was dropped; these bosses are people the player knows. Saves: a new game. Work for every team: maps, text, balance, engine, the quest log.
+- **The storm.** Its state stands in 29 files (ENG). C rewrites it as one state table; ENG calls that possible, read and not tested.
+- **Stage key** (ENG, hard): wild cap, shops, `TotemDen`, mentor scenes, rematches and Next Step follow it; Waterfall still refuses before Juan.
+- **Layouts.** A neighbour draws a town from its fixed header (ENG): both layouts keep today's edge strip.
+- **Bosses for 18 types:** 7 named, 7 Watch Leaders on today's rematch ids (as ENG says of B's tiers), the fourth trial; all from Norman up again. Uncut: about 32 bosses, 518,000 fights, 39 to 66 hours (ENG, arithmetic).
+- **Text:** 2,000 to 3,100 boxes uncut (ENG). **Next Step:** about 32 new rows, the 14 of Badge 7 to 8 reordered (ENG). **Work:** about 65 coder tickets, 17 hard, uncut (ENG). **Saves:** a new game.
 
 ## The 18 types
 
-A type's own journey comes from its trial places, its mentor's ten scenes, its passage of the legend, the order it picks (four of seven posts, Trench or Furnace first), who speaks to it (Aqua to Water, Magma to Fire and Ground, R3) and rewards from one table by type. The outer islands' wild lists give thin types new families late (Electric has one at 6 Badges). The mentor's fight sets a type against itself: neutral or resisted for 16 types, super effective both ways for Dragon and Ghost.
+A type's journey comes from its trial places, its mentor (TEXT's hall scene, without its box 8), its passage of the legend, the posts it picks and rewards by type. The fourth trial sets a type against its own: 9 resist themselves, 7 are neutral, Dragon and Ghost hit hard both ways (TEXT); no line leans on it.
 
 ## Left out on purpose
 
-A new town or region, new tiles, caps, candies, foes that follow the party, a second difficulty, a choice of side, deaths, doubles in the League, the Battle Frontier in the story.
+- **Cut after the answers.** Navel Rock, the ferry and three islands (31 maps behind credits and tickets, old scripts, five flags the Hall of Fame clears; MAPS, ENG): loses the sea beyond the map and late families for thin types. The unused Aqua rooms (39 warp events, a door tile): a longer hideout. People under water (four sprites) and the mentor's fight (12 pictures, LOOK). Layouts for `LavaridgeTown` and `PacifidlogTown`; sunk stalls, drills. Trench or Furnace first. `DesertUnderpass` and the weather caves.
+- **As before:** new towns, new tiles, caps, candies, a choice of side, deaths.
 
 ## Risks, and what only the owner can decide
 
-- **Size.** Without chapters 1 to 5 it is a second arc on today's order.
-- **Thirty-five levels between Badges 7 and 8.** Nobody knows how long players go without one; one hack climbs 10 levels over five named fights before its last Gym (R4, one fan guide).
-- **The slow team.** A slow six that skips a quarter reaches Sidney at 91 to 98: up to 7 under Wallace.
-- **Changed towns** may go unseen (R2 found no player's word). **Replays:** a longer shared story, 18 times, needs a short form of seen scenes (R3); cost not measured.
-- **Not known:** a person's hours; win rates of a changed League.
-- **First:** readers judge chapters 4 to 6 in writing; then the simulator on each new boss (the owner's dated yes).
+- **Thirty-five levels, no Badge** between Tate & Liza and Juan; the Posts must carry it.
+- **Required road.** Today 27 to 36 of 273 route trainers are forced; at one in ten the forced team meets C's League at 73. About 11 road fights stand in a row in Trench and Furnace (both BAL): a scene goes between.
+- **First** (ENG): limit and saves; the stage key; chapters 4 and 5 as a state table; Fallarbor in ash, walked in from `Route113`, saved and loaded.
 
-1. Juan's Badge: after the clash as today, with over 30 levels and no Badge behind it; last, with Posts in the quest log (C); or after the Watch, near 72?
-2. The Champion's ace: 95, 98 (C) or 100?
-3. May the mentor be fought once, though "mentors as optional Leaders" was dropped: no fight, one required fight that ends the mentor's story (C), or an optional one?
+1. Juan's Badge: after the clash as today; last (C); after the Watch?
+2. Champion's ace: 95; 97 (C); 98, the ceiling?
+3. The hall's test: the guardians, nothing drawn (C); the mentor, a class picture for 13 kinds and five drawn (LOOK); twelve faces drawn?
+4. Posts as a second count: in Next Step only; in the quest log (C); also on the Trainer Card?
+5. The declined goal mark on the map (UI-021): declined (C); posts only; in full?
+6. Bosses without a Badge (recorded: "The admins have none"): none (C); a VS row for the last three; VS rows and music?
+7. The Watch's level by Posts held: said aloud (C); one level for all; by the Gyms' order?
 
 A question for players: Which person you have met so far would you miss most if they left the story, and why?
 
+## Changed after the answers
+
+1. Words: the legendary "answered" its keepers; the post lapsed, not the legend; the mentor asks one thing; nothing leans on type against itself; Birch asks in chapter 1.
+2. Art: none drawn. Trench in air, guardians take the test, Slateport water alone.
+3. Places: nothing shut before Badge 8 is used; islands and Aqua rooms cut; the tower's foot only; four posts moved; ruins in chapter 12.
+4. Levels: fixed order, Tabitha 81, hall 85; wild cap corrected; forced gap kept, said.
+5. League: 93 to 97; no ace passes 99 with its shift.
+6. Engine: stage key, edge strips, the Watch's 7 bosses, ENG's counts.
+7. Screens: questions 4 to 7.
+
+## Not verified or reached
+
+- Nothing walked, no trainer placed; sizes are MT's. The Sealed Chamber's gates are read from `braille_puzzles.c` and Emerald, not tried.
+- Not known: the fourth trial's size; whether the simulator sees it or the double with Steven; whether the Cave of Origin door needs a new tile (then the lock moves to `CaveOfOrigin_B1F`).
+- BAL's model is not stored: no figure for this plan comes from it. Tickets, boxes and simulator hours after the cut: not known.
+- A person's hours; win rates of a changed League.
+
 ## Three sentences
 
-C makes the one-type rule the oldest fact of Hoenn: the Gyms, the guardians, your legendary and the Champion's seat become one story, and the storm is its middle, not its end. In the model six stand at 99 or 100 before the League by play alone, through 179 new trainers in places that already exist, and the League stands at 94 to 98 because at 90 the levels would decide, not the player. It is the dearest of the three and rewrites most of today's plot: choose it only if you want a Hoenn that remembers what happened to it, and tell me first where Juan's Badge should stand.
+C makes the one-type rule the oldest fact of Hoenn: Gyms, guardians, your legendary and the Champion's seat become one story, and the storm is its middle, not its end. It is now smaller and asks for no drawing: 132 new trainers in places that exist, a League at 93 to 97, and a medium-fast six that reaches 100 only if nearly everything is fought. It is still the dearest of the three, because it rewrites the storm's machine: choose it only if you want a Hoenn that remembers, and tell me first where Juan's Badge should stand.
