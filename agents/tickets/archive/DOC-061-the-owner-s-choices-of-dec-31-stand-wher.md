@@ -3,7 +3,7 @@ id: DOC-061
 team: docs
 owner_team: engineering
 title: The owner's choices of Dec 31 stand where the next session reads the direction
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -38,6 +38,7 @@ stay as they were written.
 - No page of `docs/` or `agents/work/ideas-1/` still calls one of the two an open question.
 
 ## Decided
+2026-12-31: complete. a ticket of documents closes on the reviewer's word
 
 
 ## Log
@@ -49,3 +50,5 @@ stay as they were written.
 - 2026-12-31, orchestrator: implementing to testing. documents check passed: 146 documents, 0 missing
 - 2026-12-31, orchestrator: testing to review. the reader of the prompt reads it with DOC-058
 - 2026-12-31, code-reviewer: verdict fix for commit cd03affc0c558ca41f037fe89f5f7a91f175cd43: The dated choices match rows O132 and O133, but the facts page still puts the old-saves question to the owner, against the ticket's own acceptance line.
+- 2026-12-31, code-reviewer: verdict accept for commit 671d7674d007725d2bcae3778bf2b963c88afa01: My accept holds for commit 671d7674: the round ledger's added sentence widens nothing on the owner's choices. (Before, at 049b6c92: The old-saves question is closed on the facts page with O132, and direction.md, the round's ledger and open.md say no more than rows O132 and O133.)
+- 2026-12-31, orchestrator: review to complete. a ticket of documents closes on the reviewer's word

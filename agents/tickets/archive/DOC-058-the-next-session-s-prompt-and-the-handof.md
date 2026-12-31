@@ -3,7 +3,7 @@ id: DOC-058
 team: docs
 owner_team: engineering
 title: The next session's prompt and the handoff say what is done and begin with the game
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -40,6 +40,7 @@ real, and that a round's question for players must make sense at any point of th
 - `python3 tests/docs_check.py` names no missing path.
 
 ## Decided
+2026-12-31: complete. a ticket of documents closes on the reviewer's word; the tester of the start and the counter of the League's fights say ready too
 
 
 ## Log
@@ -64,3 +65,6 @@ real, and that a round's question for players must make sense at any point of th
 - 2026-12-31, qa-release: verdict ready for commit cd03affc0c558ca41f037fe89f5f7a91f175cd43: The next session reaches the game within its first hour and waits for no reply. No must-fix. Four should-fix: frozen ticket paths for TXT-035, and three sentences or lines that are stale or not yet true.
 - 2026-12-31, qa-release: verdict not-ready for commit cd03affc0c558ca41f037fe89f5f7a91f175cd43: Every per-fight number matches my own count. Four pages turn single-member win rates into 'the League falls at first try'; five in a row was never fought and multiplies out far lower. Queue records agree with their files and the owner's words.
 - 2026-12-31, orchestrator: The last two lines are of two agents: the first acted out the next session's start, the second counted the League's 4,140 fights again. Both also named smaller points; all are taken up in the commit after this line, but for the ones that ask for nothing.
+- 2026-12-31, code-reviewer: verdict accept for commit 671d7674d007725d2bcae3778bf2b963c88afa01: My accept holds for commit 671d7674: both notes are in and I found nothing new that is wrong. (Before, at 049b6c92: The points are settled, the rates read as single fights everywhere I looked, and no page contradicts another.)
+- 2026-12-31, qa-release: verdict ready for commit 671d7674d007725d2bcae3778bf2b963c88afa01: The ready holds for 671d7674 for the files of DOC-058 and DOC-061: the four-file diff is true (each of the five fights had a different team and dice), docs_check finds nothing. The handoff's pushed-branch sentence is true only once that push and both Log lines are done.
+- 2026-12-31, orchestrator: review to complete. a ticket of documents closes on the reviewer's word; the tester of the start and the counter of the League's fights say ready too

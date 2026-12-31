@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (437)
+## Complete (439)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,6 +19,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-055](archive/DOC-055-the-design-document-says-where-the-game.md) | docs | engineering | The design document says where the game is going | high | 1 | small | **yes** 2026-12-31 | orchestrator | code-reviewer |
 | [DOC-056](archive/DOC-056-lines-of-the-design-story-and-workflow-p.md) | docs | engineering | Lines of the design, story and workflow pages that no longer hold are put right | high | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-057](archive/DOC-057-the-teams-guides-hold-the-owner-s-answer.md) | docs | engineering | The teams' guides hold the owner's answers of Dec 31 | high | 1 | small | **yes** 2026-12-31 | orchestrator | code-reviewer |
+| [DOC-058](archive/DOC-058-the-next-session-s-prompt-and-the-handof.md) | docs | engineering | The next session's prompt and the handoff say what is done and begin with the game | high | 1 | normal |  | the orchestrator | code-reviewer |
+| [DOC-061](archive/DOC-061-the-owner-s-choices-of-dec-31-stand-wher.md) | docs | engineering | The owner's choices of Dec 31 stand where the next session reads the direction | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-098](archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | engineering | A refused run folder has a time limit and a failure state; no job retries without end | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-099](archive/TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | engineering | fleet.sh play starts players only for a validated, authorized job | high | 1 | normal |  | orchestrator | code-reviewer |

@@ -47,3 +47,4 @@ path of the generated file above is a guess of the orchestrator and is put right
 - 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes [The option's text: "The next session corrects them with its first bug fix. The new story may replace those scenes later." Asked by question card on Dec 31, answered at 16:44 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 16:44 UTC
+- 2026-12-31, orchestrator: The generated file in paths (app/src/monotype/data/story_lines.h) does not exist; the script writes these lines to app/src/monotype/data/boss_text.h, as the ticket's own text expected might be. The owner's yes is to the three lines, so nothing is asked again: the merge takes that file in with --also and says so here.
