@@ -104,8 +104,9 @@ them start paid work or write stored files when run. A script's head says what i
 `docs/ops/reference/commands.md` lists what the orchestrator's scripts accept; `docs/ops/reference/unsafe-paths.md`
 is the audit's list of fifteen unsafe paths (ways to start something paid, or to let a fault pass), each with
 the status the audit read on Dec 30 and what the audit's tickets changed afterwards. It is written from
-`agents/results/audit-dec30/risks.md`, whose rows name the time they were written (Dec 31, at the audit's end).
-A ticket's state today is in its own file and on `agents/tickets/BOARD.md`, not in either page.
+`agents/results/audit-dec30/risks.md`, whose "Since" rows name the time they were written (Dec 31, at the
+audit's end). A ticket's state today is in its own file, on `agents/tickets/BOARD.md` while it is open and in
+`agents/tickets/CLOSED.md` once it is closed, not in either page.
 
 Do not trust old command examples without checking current source and docs. Current `CLAUDE.md` and actual
 repository behavior are authoritative.
@@ -402,7 +403,8 @@ says what each step takes and returns). It was tried with made-up reports only: 
 read what it cost and how many turns it took, and only then start the rest. Its QA step checks each proposal
 against the repository, its sources, its form and its conflicts; it asks QA for no research of its own, and its
 form has no place for one. Until TLS-273 is built, give that research to the QA seat yourself, as a task of its
-own beside the step, and have its sources added to the round's `sources.csv`.
+own beside the step and under the web rules of `agents/teams/research.md`, and have its sources added to the
+round's `sources.csv`.
 
 **Where this phase stands.** The order of rounds was set on Dec 31, 2026, by the orchestrator at the owner's
 request; the owner chose what "The cycle" in `agents/teams/README.md` marks as theirs and can change the rest: an
