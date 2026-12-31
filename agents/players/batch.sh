@@ -3,6 +3,7 @@
 # MODEL and STARTERS (0: one game a type; "0 1 2": three): a start must name both, there is no default for either.
 # EFFORT, TAG, LEVELS: another player (high, high, average). HOLD_FIVE, HOLD_WEEK, STOP_AT: playthrough.py.
 # GAME_KTOKENS=9000: no further session of a game that has used that many thousand weighted tokens (none named: no bound).
+# END_BADGE=3 (1 to 8): the games end at that many Badges, the launcher's --until (none named: at the Hall of Fame).
 # J=4: games at once (4 cores).  TYPES="DARK STEEL": only these. Stop it: kill the process id in agents/results/batch-TAG.pid, one file a tag (no TAG: batch-high.pid; kill -- -PID: its games too).
 # agents/players/batch.sh DRAW=FILE (from the repository's root): temper and way of travel as this draw names them
 # (agents/orchestrator/draw.py). The one word this line takes. A DRAW in the environment is not read: fleet.sh play runs
@@ -17,6 +18,8 @@ set +f
 # Said here, not only in the log. Set and empty is refused too: an unset variable in a line would mean a game without a bound.
 case "${GAME_KTOKENS-1}" in ''|0*|*[!0-9]*|??????*) bad=1 ;; *) [ "${GAME_KTOKENS-1}" -le 20000 ] && bad= || bad=1 ;; esac
 [ -z "$bad" ] || { echo "not a number from 1 to 20000 in GAME_KTOKENS: $GAME_KTOKENS"; exit 2; }
+# Set and empty is refused here too: an unset variable in a line would mean games to the Hall of Fame.
+case "${END_BADGE-1}" in [1-8]) ;; *) echo "not a number of Badges from 1 to 8 in END_BADGE: $END_BADGE"; exit 2 ;; esac
 draw=
 for word in "$@"; do
     case "$word" in DRAW=?*) draw=${word#DRAW=} ;; *) echo "batch.sh takes one word, DRAW=FILE (the rest from the environment): $word"; exit 2 ;; esac
@@ -33,7 +36,7 @@ pgrep -f "playthrough.py .*[-]-tag ${TAG:-high}\$" > /dev/null && { echo "alread
 # The launcher reads the draw first, and starts nothing by it: a draw it refuses is said here, not only in the log.
 [ -z "$draw" ] || uv run agents/players/playthrough.py ${TYPES:-ALL} --levels ${LEVELS:-average} --starters $STARTERS --draw "$draw" --check-draw || exit $?
 # The word haiku in ${MODEL:-haiku} never reaches the launcher, MODEL is named by now: check_config.py reads the player seat's model there.
-setsid nohup uv run agents/players/playthrough.py ${TYPES:-ALL} --levels ${LEVELS:-average} --starters $STARTERS -j "${J:-4}" ${draw:+--draw "$draw"} ${GAME_KTOKENS:+--game-ktokens "$GAME_KTOKENS"} \
+setsid nohup uv run agents/players/playthrough.py ${TYPES:-ALL} --levels ${LEVELS:-average} --starters $STARTERS -j "${J:-4}" ${draw:+--draw "$draw"} ${GAME_KTOKENS:+--game-ktokens "$GAME_KTOKENS"} ${END_BADGE:+--until "$END_BADGE"} \
     --model ${MODEL:-haiku} --effort ${EFFORT:-high} --tag ${TAG:-high} >> agents/results/batch.log 2>&1 < /dev/null &
 echo $! > "agents/results/batch-${TAG:-high}.pid"
 echo "started, log in agents/results/batch.log"

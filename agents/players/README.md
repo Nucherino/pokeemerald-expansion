@@ -6,10 +6,10 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 | Script | What |
 |---|---|
 | `playthrough.py` | the launcher: starts a type's games, resumes them after a crash, collects reports (`--report`); `--draw FILE` takes each game's temper and way of travel from a draw; a start names `--model` and `--starters` |
-| `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet (`batch.sh DRAW=FILE` is `--draw`); `batch.sh` starts nothing without `MODEL` and `STARTERS`; `keep.sh` commits and pushes the backup and the reports while the games run |
+| `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet (`batch.sh DRAW=FILE` is `--draw`); `batch.sh` starts nothing without `MODEL` and `STARTERS`, and `END_BADGE=N` (1 to 8) ends its games at N Badges; `keep.sh` commits and pushes the backup and the reports while the games run |
 | `interview.py` | a third party that asks the running players about bosses, party and fun, about a fight only if the running session played it (checked by `tests/play/check_play.py`, check_interview; `INTERVIEW=1` with `fleet.sh play`; `--once`: one round); answers in the run's `interview.md`, cost in `../results/interview_cost.csv` |
 | `fleet_machine.md` | the brief of the cloud session that looks after one machine of a fleet |
-| `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `save` first checks that a run is not another game than the saved one, or less of it (`docs/WORKFLOWS.md`, "Players"); `prune` drops the pictures and talk of runs whose round has been read |
+| `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `save` leaves a saved game as it is when the run fails a check against it (which checks, and their limit: `docs/WORKFLOWS.md`, "Players"); `prune` drops the pictures and talk of runs whose round has been read |
 | `move_run.sh NAME` | put a run on the current build of the ROM |
 | `talk.py RUN [FIRST LAST]` | read what a player said, called and got back |
 | `lab.py`, `try_play.py` | try a tool on a copy of a run |

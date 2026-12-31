@@ -24,10 +24,14 @@ players only when all of this holds:
   the job's commit, as git sees it, with nothing changed and nothing new in them;
 - the built ROM has the job's sha1;
 - every setting has a name and a value this file knows (RULES), with no type, temper or starter twice, the settings
-  that decide what a game costs are all there (REQUIRED), among them where the games end (STOP_AT, 0 written out for
-  games that run to their end) and how many thousand weighted tokens one game may use (GAME_KTOKENS: no further
-  session starts once they are used, so a game can end over it by its last session), and types x tempers x starters is
-  the number of games the job was authorized for.
+  that decide what a game costs are all there (REQUIRED), among them until when sessions start (STOP_AT, a moment,
+  0 written out for games that run to their end) and how many thousand weighted tokens one game may use
+  (GAME_KTOKENS: no further session starts once they are used, so a game can end over it by its last session), and
+  types x tempers x starters is the number of games the job was authorized for.
+
+A job may also name END_BADGE, 1 to 8: the number of Badges at which its games end. A job that names none plays to the
+Hall of Fame. STOP_AT is a moment, not a Badge. This file checks the form of END_BADGE only: it does not read it in the
+words of the owner's yes, which name it by the orchestrator's care.
 
 By rule only the orchestrator writes that list, on the owner's word (`scheduler.py authorize`, which refuses
 without the recorded spending approval), and pushes it to `dev`. Whoever can push to `dev` can write a job and the
@@ -74,6 +78,8 @@ RULES = {
     "STARTERS": r"[012](?: [012])*",
     "J": r"[1-4]",
     "STOP_AT": r"0|[1-9][0-9]{9}",  # seconds since 1970, or 0: no moment, the games run to their end. Said either way
+    # the Badges at which the games end. Not in REQUIRED, and no 9 (the launcher's "to the Hall of Fame"): naming none says it
+    "END_BADGE": r"[1-8]",
     # 1 to 20000: about twice the dearest game of rounds 1 to 4 (9,442 in agents/results/playthrough_runs.csv); more bounds nothing
     "GAME_KTOKENS": r"[1-9][0-9]{0,3}|1[0-9]{4}|20000",
     "HOLD_FIVE": r"0(?:\.[0-9]{1,2})?|1(?:\.0{1,2})?",

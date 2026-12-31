@@ -10,6 +10,8 @@
 # them in agents/orchestrator/authorized_jobs.json, and agents/orchestrator/job_auth.py says when a job may start (the
 # owner's dated yes, this machine's branch, this commit, this ROM, every value checked) and what that check cannot
 # hold. Without such a job it starts nothing.
+# A job may name END_BADGE, 1 to 8: its games end at that many Badges (none named: at the Hall of Fame). STOP_AT is a
+# moment, not a Badge. check plays no game and takes no END_BADGE.
 # check takes its settings as NAME=value words after the mode (or the environment), these names only: TYPES TAG MODEL
 # EFFORT LEVELS STARTERS J STOP_AT GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES. Any other ends it with 2.
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
@@ -19,7 +21,7 @@ cd "$(dirname "$0")/../.." || exit 1
 mode=$1; [ $# -gt 0 ] && shift
 if [ "$mode" = play ]; then
     case "$#$1" in 1JOB=?*) ;; *) echo "no players: the play line is 'agents/players/fleet.sh play JOB=ID' and nothing else"; exit 2 ;; esac
-    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES EVERY  # EVERY: interview.py's
+    unset TYPES TAG MODEL EFFORT LEVELS STARTERS J STOP_AT END_BADGE GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES EVERY  # EVERY: interview.py's
     # -I: Python loads no module from this folder or the environment
     settings=$(python3 -I agents/orchestrator/job_auth.py play "${1#JOB=}") || { printf '%s\n' "${settings:-no players: job_auth.py failed}"; exit 3; }
     while IFS= read -r word; do export "$word"; done <<SETTINGS

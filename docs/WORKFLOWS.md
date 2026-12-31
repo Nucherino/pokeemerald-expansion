@@ -553,9 +553,10 @@ Players cost tokens: **never start one without the owner's word.**
   tempers, and reviews each stretch after a Badge. `--plain` is the old way. `hint` gives the story hints and writes
   each use to the run's `hints.md`.
 - Each run keeps its own copy of the ROM (`agents/runs/NAME/game.gba`) and plays that build until
-  `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run). A game that
-  no longer plays the ROM it began with has that recorded (`agents/players/README.md`, "A game's facts"). No job
-  refuses it: a job checks the built ROM, not the game's copy.
+  `sh agents/players/move_run.sh NAME` moves it to the current one (only while nobody plays the run). The move
+  records nothing of this: when the launcher next runs a session of the game, its `status.json` gets the ROM it now
+  plays, and the one it began with where that was written down (`agents/players/README.md`, "A game's facts"). No
+  job refuses such a game: a job checks the built ROM, not the game's copy.
 - `agents/runs/` is not in git. `uv run agents/players/backup.py save` copies the runs to `agents/saved_runs/` (the
   launcher does it after every session); then commit and push.
 - A saved game is a folder in `agents/saved_runs/` with a `game.sav`, unless its type is still `NONE`. Nothing is
@@ -606,6 +607,16 @@ Players cost tokens: **never start one without the owner's word.**
   counts from the logs the machine holds, which a prune may have dropped. The sessions of a player that picked
   another type and was started over count too. An interviewer's tokens do not. Both rules are tried with stand-ins
   only: no player has played under a bound or beside a second launcher (Dec 30).
+- An end at a Badge: `--until N` ends a game at N Badges (`END_BADGE=N` for `batch.sh`, 1 to 8; any other value,
+  an empty one too, ends it with exit code 2 before anything starts). An authorized job may name `END_BADGE`; one
+  that names none plays to the Hall of Fame, and `fleet.sh check`, which plays no game, does not take it. A game
+  that reaches the Badge is `done`, as after the Hall of Fame: the report and the round's collector count it as
+  done, and its `badges` say how far it got. A `done` game gets no further session, also when a later job with the
+  same `TAG` names a higher Badge or none, so a job that names a Badge gets a `TAG` of its own. The owner's yes for
+  a job names the Badge. No script reads it in the words of the yes, and none notices an `END_BADGE` added, changed
+  or removed in the list after the yes. What stands in the way: the list is read from `dev` only, and the push gate
+  asks a second party's word for a change of the list on its way there (guard `approvals`, "Which checks for which
+  change"). Tried with stand-ins only: no player has run with `END_BADGE` (Dec 31).
 - `python3 agents/players/talk.py RUN` reads what a player did; `agents/players/lab.py` tries a tool on a copy of a
   run; `uv run agents/players/album.py [RUN…]` puts everything the runs saw on sheets in `agents/results/album/`
   (`--new`: only what no earlier sheet showed).
@@ -619,10 +630,10 @@ Players cost tokens: **never start one without the owner's word.**
 - `agents/players/fleet.sh check TYPES="FIRE WATER"` runs one machine's story check and short boss simulation, and ends
   with a failure when either of them did.
 - Several machines: `agents/players/fleet.sh` and `batch.sh` (`TAG`, `MODEL`, `STARTERS`, `LEVELS`, `TYPES`,
-  `STOP_AT`, `GAME_KTOKENS`; `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far trips; an
-  explorer's flies only where the way it would walk passes no trainer left to beat, and else walks past them and
-  beats them (to a Pokémon Center either of them flies where that is shorter, as `heal` does); `mixed` gives half
-  the games each, by type and starter).
+  `STOP_AT`, `GAME_KTOKENS`, `END_BADGE`; `TRAVEL=flyer`, `explorer` or `mixed`: a flyer's `go` flies first on far
+  trips; an explorer's flies only where the way it would walk passes no trainer left to beat, and else walks past
+  them and beats them (to a Pokémon Center either of them flies where that is shorter, as `heal` does); `mixed`
+  gives half the games each, by type and starter).
   A cloud machine starts its games with one command, alone: `agents/players/fleet.sh play JOB=ID`.
   `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30, which ended a rule of Dec
   28 for this line; `python3 agents/orchestrator/check_config.py` holds the file to it, and fails on some
@@ -635,10 +646,10 @@ Players cost tokens: **never start one without the owner's word.**
   are those of the job as the branch `dev` has it on GitHub in `agents/orchestrator/authorized_jobs.json` (this
   checkout's own copy of the list is not read). A job starts players only with the owner's dated yes and its words,
   until the end of its last day (UTC, a week after the yes at most), on the one branch it names, on the job's commit
-  and ROM, with every setting named and of a known form, among them where its games end (`STOP_AT`: a moment in
-  seconds since 1970, or `0` written out for games that run to their end) and what one game may use
-  (`GAME_KTOKENS`). `dev` must also record a spending approval that covers both kinds of job that start players,
-  at that moment; the approval of Dec 30 covers neither. The branch
+  and ROM, with every required setting named and none of an unknown name or form. Required are, among others, until
+  when sessions start (`STOP_AT`: a moment in seconds since 1970, or `0` written out for games that run to their
+  end) and what one game may use (`GAME_KTOKENS`). `dev` must also record a spending approval that covers both
+  kinds of job that start players, at that moment; the approval of Dec 30 covers neither. The branch
   ties a job to a name, not to a machine: a second clone on a branch of that name starts it too. Started again where
   its games are, a job resumes them by their names; a machine that was replaced must put its games back first
   (`backup.py restore`), or its launcher starts nothing and the line ends with 4. Where the checkout holds no saved

@@ -154,7 +154,7 @@ class Fleet(Folder):
 
     def fleet(self, *words: str, story: int = 0, sim: int = 0, script: Path | None = None,
               **environment: str) -> subprocess.CompletedProcess:
-        env = {name: value for name, value in os.environ.items() if name not in self.NAMES}
+        env = {name: value for name, value in os.environ.items() if name not in (*self.NAMES, "END_BADGE")}
         env.update(GIT_ENV, PATH=str(self.root / "bin"), STORY_ENDS=str(story), SIM_ENDS=str(sim))
         env.update(environment)
         return subprocess.run(["sh", script or self.script, *words], capture_output=True, text=True, env=env, timeout=60)
@@ -311,6 +311,83 @@ class Fleet(Folder):
                         break
                     time.sleep(0.01)
                 self.assertEqual(lines, [launcher + "FIRE WATER --levels average --starters 0 1 2 -j 3 --game-ktokens 9000 --model haiku --effort high --tag r6"])
+
+    LAUNCHED = "nohup uv run agents/players/playthrough.py "
+
+    def launched(self, count: int = 1) -> list[str]:
+        """The launcher's command lines in `started`, once there are `count` of them: its stand-in runs beside the script."""
+        lines = []
+        for _ in range(500):
+            said = self.started.read_text().splitlines() if self.started.exists() else []
+            lines = [line for line in said if line.startswith(self.LAUNCHED)]
+            if len(lines) >= count:
+                break
+            time.sleep(0.01)
+        return lines
+
+    def test_a_job_may_end_its_games_at_a_badge(self) -> None:
+        """With the real `batch.sh`: the job's END_BADGE is the launcher's `--until`, a job without it starts the line it
+        always did, and an END_BADGE of the environment reaches neither."""
+        copy("agents/players/batch.sh", self.root)
+        for named, environment in ((None, {}), (None, {"END_BADGE": "1"}), (None, {"END_BADGE": "x"}), ("1", {}),
+                                   ("5", {"END_BADGE": "1"}), ("8", {"END_BADGE": ""})):
+            with self.subTest(named=named, environment=environment):
+                for left in ("origin.git", ".git", "agents/results"):
+                    shutil.rmtree(self.root / left, ignore_errors=True)
+                self.started.unlink(missing_ok=True)
+                self.authorize(settings={**self.SETTINGS, **({"END_BADGE": named} if named else {})})
+                done = self.fleet("play", "JOB=r6-fire", **environment)
+                self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+                until = f"--until {named} " if named else ""
+                self.assertEqual(self.launched(), [self.LAUNCHED + "FIRE WATER --levels average --starters 0 1 2 -j 3 --game-ktokens 9000 "
+                                                   f"{until}--model haiku --effort high --tag r6"])
+
+    def test_a_badge_no_job_can_name(self) -> None:
+        not_one = "its END_BADGE is not a value END_BADGE can have"
+        for settings, why in (*(({"END_BADGE": value}, not_one) for value in
+                                ("", "0", "9", "10", "03", "-1", "a", "3 4", "3 --model x", "3\n", "3" * 40, 3, True, None)),
+                              ({"end_badge": "3"}, "a setting this check does not know: 'end_badge'"),
+                              ({"UNTIL": "3"}, "a setting this check does not know: 'UNTIL'")):
+            with self.subTest(settings=settings):
+                for left in ("origin.git", ".git"):
+                    shutil.rmtree(self.root / left, ignore_errors=True)
+                self.authorize(settings={**self.SETTINGS, **settings})
+                self.assert_no_players(self.fleet("play", "JOB=r6-fire", END_BADGE="3"), 3, why)
+
+    def test_one_launcher_a_tag_when_the_job_names_a_badge(self) -> None:
+        """With the real `batch.sh` and a `pgrep` that matches its pattern against the running launchers' command lines."""
+        copy("agents/players/batch.sh", self.root)
+        write(self.root / "bin/pgrep", f'#!/bin/sh\ncase "$2" in *playthrough.py*) grep -Eq -- "$2" "{self.root}/launchers" 2>/dev/null ;; *) exit 1 ;; esac\n')
+        self.authorize(settings={**self.SETTINGS, "END_BADGE": "3"})
+        done = self.fleet("play", "JOB=r6-fire")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        for _ in range(500):  # the launcher's stand-in writes down its line beside the script
+            if (self.root / "launchers").exists() and (self.root / "launchers").read_text().endswith("\n"):
+                break
+            time.sleep(0.01)
+        done = self.fleet("play", "JOB=r6-fire")
+        self.assertEqual((done.returncode, done.stdout), (1, "already running with tag r6\n"), done.stderr)
+        self.assertEqual(len(self.launched()), 1)
+
+    def test_check_takes_no_end_badge(self) -> None:
+        """The check line plays no game."""
+        done = self.fleet("check", "TYPES=FIRE", "END_BADGE=3")
+        self.assert_no_players(done, 2, f"unknown name in END_BADGE=3. It takes: {' '.join(self.NAMES)}")
+
+    def test_a_start_by_hand_with_an_end_badge(self) -> None:
+        """`batch.sh` alone: the same values as a job's, any other refused with one line before anything starts."""
+        batch = copy("agents/players/batch.sh", self.root)
+        results = self.root / "agents/results"
+        results.mkdir(parents=True)
+        for value in ("", "0", "9", "10", "03", "-1", "a", "*", "3 4", "3 --model x", "3" * 40):
+            with self.subTest(END_BADGE=value):
+                done = self.fleet(script=batch, MODEL="haiku", STARTERS="0", END_BADGE=value)
+                self.assertEqual((done.returncode, done.stdout), (2, f"not a number of Badges from 1 to 8 in END_BADGE: {value}\n"), done.stderr)
+                self.assertFalse(self.started.exists())
+                self.assertEqual(list(results.iterdir()), [])  # no log, no process id
+        done = self.fleet(script=batch, MODEL="haiku", STARTERS="0", END_BADGE="3")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertEqual(self.launched(), [self.LAUNCHED + "ALL --levels average --starters 0 -j 4 --until 3 --model haiku --effort high --tag high"])
 
     def test_play_a_job_that_may_not_start(self) -> None:
         tomorrow = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)).strftime("%Y-%m-%d")

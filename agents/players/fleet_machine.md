@@ -18,10 +18,10 @@ wait, make the report the last words of your turn and end the turn. Do not end y
    `agents/mcp/mgba/` is missing. Then `uv run tests/play/smoke.py TYPES` must pass for every starter.
 2. **Start the games.** Where this machine takes over the games of one that was replaced, first put them back, in a
    command of its own: `uv run agents/players/backup.py restore NAME…`, with the names of their folders in
-   `agents/saved_runs/`. Without that the launcher starts nothing (`nothing is started:` in
-   `agents/results/batch.log`), the line ends with 4 and the job gets no second try. Then start them with the line
-   the orchestrator gave: `agents/players/fleet.sh play JOB=ID`, one word and nothing else. Run it exactly as
-   written and alone: one command, nothing before it, nothing chained after it. The
+   `agents/saved_runs/`. Where the checkout holds those folders, the launcher starts nothing without that
+   (`nothing is started:` in `agents/results/batch.log`), the line ends with 4 and the job gets no second try. Then
+   start them with the line the orchestrator gave: `agents/players/fleet.sh play JOB=ID`, one word and nothing
+   else. Run it exactly as written and alone: one command, nothing before it, nothing chained after it. The
    repository's `.claude/settings.json` lets no command run without a question (the owner's yes of Dec 30), so whether
    you are asked first depends on what the repository does not hold: the machine's own `settings.local.json` in
    `.claude/`, your user's own settings and your session's permission mode (what a fleet's cloud machine is asked:
@@ -42,7 +42,8 @@ wait, make the report the last words of your turn and end the turn. Do not end y
    not reach GitHub: report its line and go on; the keeper's next round that works removes it. A `NOT backed up`
    line means the launcher did not write a game over its saved copy: report the line and go on. Keeper gone while
    games run: look at `tail -n 5 agents/results/keep.log`. With `NO BACKUP` there, the checkout is on `dev`, on
-   `master` or on no branch: report the line, as a new keeper refuses too. Else start one:
+   `master` or on no branch, and a new keeper refuses too: report the line, start none and go on looking after the
+   games. Else start one:
    `ROUNDS=100 setsid nohup sh agents/players/keep.sh > agents/results/keep.log 2>&1 < /dev/null &`. Launcher dead
    with games unfinished: do not run the starting line again. A player's session that the launcher left may still
    run. A launcher in this checkout skips its game, but one in another checkout or on another machine does not see
