@@ -49,7 +49,7 @@ guard gate: a second party's word (--approve gate): the gate, its hook and this 
     agents/config/test-routing.yaml
     agents/orchestrator/pre_push.py
 ...
-19 of 19 checks for the change from origin/dev to HEAD. The hook is installed in this checkout (...).
+20 of 20 checks for the change from origin/dev to HEAD. The hook is installed in this checkout (...).
 ```
 
 For a batch that goes to `master`, add `--base origin/master`.

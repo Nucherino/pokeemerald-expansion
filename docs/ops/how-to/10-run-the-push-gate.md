@@ -40,7 +40,7 @@ python3 agents/orchestrator/pre_push.py --list --base HEAD
 docs (quick): python3 tests/docs_check.py
     run for every change
 ...
-3 of 19 checks for the change from HEAD to HEAD. The hook is installed in this checkout (...).
+3 of 20 checks for the change from HEAD to HEAD. The hook is installed in this checkout (...).
 ```
 
 ### 2. Know what it costs (reads)
@@ -69,6 +69,7 @@ quick evidence - 2.4
 quick tickets - 0.1
 quick config - 0.3
 quick orchestrator-tests - 57.8
+quick game-tables - no record
 quick tools - 23.5
 quick sets - 0.3
 quick sim-tests - 0.6
@@ -87,7 +88,7 @@ play story needs-ROM no record
 
 - Minutes, not seconds: `unit-tests` (about 9) and `play-tools` (about 12). `story` is longer still.
 - `build` took 1.7 s there. A build that has more to compile takes longer.
-- That set holds no `story` record. Two others hold a whole run, 6923.2 s and 8715.7 s:
+- That set holds no `game-tables` record (the check is newer than it) and no `story` record. Two others hold a whole run, 6923.2 s and 8715.7 s:
   `agents/results/checks/1d7ffb0a7139c1b410de439a0654858890f77908/story.json` and
   `agents/results/checks/9c55710bf1c4251050c41b52700d6e03b4554179/story.json`. One part of nine (two types) took
   709.1 s on one machine on Dec 30: `agents/results/audit-dec30/baseline/trial/`.

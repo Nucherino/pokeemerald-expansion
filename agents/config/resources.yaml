@@ -261,6 +261,8 @@ job_kinds:
         rest: ""
       - start: [python3, "-m", unittest, discover, "-s", agents/sim/tests]
         rest: ""
+      - start: [python3, "-m", unittest, agents/orchestrator/tests/test_level_curve.py, agents/orchestrator/tests/test_map_check.py, agents/orchestrator/tests/test_map_sketch.py, agents/orchestrator/tests/test_map_table.py]
+        rest: ""
   gate-part:
     priority: blocking-test
     emulators: 0                  # none and no groups of its own: the check it runs takes its own kind's locks, and none is taken twice

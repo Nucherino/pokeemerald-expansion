@@ -95,7 +95,7 @@ docs (quick): python3 tests/docs_check.py
 config (quick): python3 agents/orchestrator/check_config.py
     the settings check reads them: docs/STORY.md
     the table the branch holds now asks for it (the settings check reads them: docs/STORY.md)
-4 of 19 checks for the change from HEAD~1 to HEAD. The hook is installed in this checkout (...).
+4 of 20 checks for the change from HEAD~1 to HEAD. The hook is installed in this checkout (...).
 ```
 
 This list is the gate's answer; make no list of your own for it. What a builder also runs by hand is in step 5. A

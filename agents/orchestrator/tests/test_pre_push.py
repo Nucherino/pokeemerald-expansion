@@ -131,10 +131,10 @@ class Routing(unittest.TestCase):
     def test_twelve_changes_get_the_checks_the_table_names(self) -> None:
         for paths, expected in (
             (["app/src/pokemon.c"], ["build", "unit-tests", "smoke", "story"]),
-            (["app/data/maps/Route101/scripts.inc"], ["orchestrator-tests", "tools", "build", "unit-tests", "smoke", "story"]),
+            (["app/data/maps/Route101/scripts.inc"], ["orchestrator-tests", "game-tables", "tools", "build", "unit-tests", "smoke", "story"]),
             (["app/src/monotype/mentor.c"], ["build", "unit-tests", "smoke", "double-ko", "story"]),
             (["app/src/battle_main.c"], ["build", "unit-tests", "smoke", "double-ko", "story"]),
-            (["app/src/data/trainers.party"], ["sets", "build", "unit-tests", "smoke", "story"]),
+            (["app/src/data/trainers.party"], ["game-tables", "sets", "build", "unit-tests", "smoke", "story"]),
             (["app/graphics/pokemon/treecko/normal.pal"], ["build", "unit-tests", "palettes", "smoke", "story"]),
             (["agents/mcp/harness.lua"], ["config", "tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),
             (["agents/mcp/play_tools.py"], ["config", "orchestrator-tests", "tools", "build", "smoke", "server", "play-tools", "harness", "double-ko", "story"]),

@@ -133,6 +133,8 @@ jobs:
         run: python3 -m unittest discover -s agents/sim/calibration/tests
       - name: Check the calibration reports
         run: python3 agents/sim/calibration/check.py
+      - name: The tests that read the game's trainers, species and maps
+        run: python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py
       - name: Install the compiler
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends $COMPILER
       - name: The tests of the orchestrator's scripts
@@ -408,10 +410,12 @@ def read(text: str) -> dict[str, dict]:
 
 def target_of(line: str, checks: dict) -> list[str]:
     """The checks a line of a script speaks of: by the script or folder their command names, or by make's targets."""
-    named = []
-    for name, check in checks.items():
-        if check["command"][0] != "make" and any("/" in word and word in line for word in check["command"]):
-            named.append(name)
+    said_of = {name: [word for word in check["command"] if "/" in word and word in line]
+               for name, check in checks.items() if check["command"][0] != "make"}
+    # A check may run files of a folder that another check runs whole (game-tables, orchestrator-tests): a folder that is
+    # only said as part of another check's file is not spoken of.
+    longer = [word for words in said_of.values() for word in words]
+    named = [name for name, words in said_of.items() if any(not any(other.startswith(f"{word}/") for other in longer) for word in words)]
     for after in re.findall(r"(?<![\w./-])make(?![\w./-])([^;&|]*)", line):
         targets = [word for word in after.split() if not word.startswith("-") and word != "$(nproc)"]
         if targets == ["release"]:  # the release build is the workflow's own: no check of the table
@@ -706,6 +710,18 @@ class Workflow(unittest.TestCase):
 
     def test_it_runs_the_checks_of_the_table(self) -> None:
         self.assertEqual(faults(self.text, self.table), [], "the workflow and the routing table have parted ways")
+
+    def test_files_of_a_folder_that_one_check_runs_whole_are_their_own_checks_and_no_other_line_passes(self) -> None:
+        tables = " ".join(self.table["checks"]["game-tables"]["command"])
+        folder = " ".join(self.table["checks"]["orchestrator-tests"]["command"])
+        self.assertEqual(target_of(tables, self.table["checks"]), ["game-tables"])
+        self.assertEqual(target_of(folder, self.table["checks"]), ["orchestrator-tests"])
+        self.assert_fault(self.changed(f"        run: {tables}\n", "        run: echo\n"), "check game-tables", "no step")
+        one = self.table["checks"]["game-tables"]["command"][-1]
+        for line in (f"python3 -m unittest {one}", f"python3 -m unittest {folder.split()[-1]}/test_ci.py", f"{folder} && {tables}"):
+            with self.subTest(line=line):
+                self.assertTrue(self.changed(f"        run: {folder}\n", f"        run: {line}\n"))
+                self.assertTrue(self.changed(f"        run: {tables}\n", f"        run: {line}\n"))
 
     def test_it_is_the_workflow_written_out_here(self) -> None:
         self.maxDiff = None

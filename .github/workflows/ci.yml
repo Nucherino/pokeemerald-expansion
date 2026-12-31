@@ -49,6 +49,8 @@ jobs:
         run: python3 -m unittest discover -s agents/sim/calibration/tests
       - name: Check the calibration reports
         run: python3 agents/sim/calibration/check.py
+      - name: The tests that read the game's trainers, species and maps
+        run: python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py
       # One of the orchestrator's tests asks the Makefile with the compiler, and is skipped without it. Those tests
       # come last: a failure there leaves no check above unrun.
       - name: Install the compiler

@@ -76,7 +76,7 @@ as_of: "2026-12-30"
 | 6 | `python3 tests/evidence_check.py` | `...: 0 changed or missing` |
 | 7 | `python3 agents/orchestrator/reference.py --check` | `6 reference pages checked, 0 differ` |
 | 8 | `python3 agents/orchestrator/scheduler.py --help` | `usage: scheduler.py [-h] [--queue QUEUE]` |
-| 9 | `python3 agents/orchestrator/pre_push.py --list` | `19 of 19 checks for the change from origin/dev to HEAD. ...` |
+| 9 | `python3 agents/orchestrator/pre_push.py --list` | `20 of 20 checks for the change from origin/dev to HEAD. ...` |
 | 10 | `grep -e "^  approved:" -e "^  approved_on:" agents/config/resources.yaml` | `approved: true`, `approved_on: "2026-12-30"` |
 | 11 | `python3 agents/orchestrator/scheduler.py status` | `12 jobs: 0 waiting, 0 assigned, 0 running, 11 done, 1 stopped` |
 | 12 | `python3 agents/orchestrator/locks.py status` | `0 jobs hold locks; 0 of 4 emulators in use; ...` |

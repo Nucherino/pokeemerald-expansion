@@ -21,6 +21,7 @@ The live state: `python3 agents/orchestrator/pre_push.py --list`.
 | `tickets` | quick | `script-check` | `python3 agents/tickets/ticket.py check` | no | - |
 | `config` | quick | `script-check` | `python3 agents/orchestrator/check_config.py` | no | - |
 | `orchestrator-tests` | quick | `script-check` | `python3 -m unittest discover -s agents/orchestrator/tests` | no | - |
+| `game-tables` | quick | `script-check` | `python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py` | no | - |
 | `tools` | quick | `script-check` | `python3 tests/tools_check.py` | no | - |
 | `sets` | quick | `script-check` | `python3 agents/sim/check_sets.py` | no | - |
 | `sim-tests` | quick | `script-check` | `python3 -m unittest discover -s agents/sim/tests` | no | - |
@@ -45,6 +46,8 @@ A changed path that no rule names gets every check.
 | `app/**`, `Makefile` | `app/**/*.md` | `unit-tests`, `smoke`, `story` | what the game is built from |
 | `app/src/battle*`, `app/src/monotype/**`, `app/data/battle_*`, `app/include/battle*` | - | `double-ko` | the battle's turns, its menus and the knock-out animations |
 | `app/src/data/**`, `app/src/monotype/data/**`, `app/include/constants/**`, `app/include/config/**` | - | `sets` | teams, moves, stats and levels |
+| `app/src/data/trainers.party`, `app/src/data/pokemon/**`, `app/data/maps/**`, `app/data/layouts/**`, `app/data/tilesets/**`, `app/src/data/tilesets/*.h`, `app/src/graphics.c`, `app/src/metatile_behavior.c`, `app/include/constants/metatile_behaviors.h`, `app/include/constants/event_objects.h`, `app/include/constants/species.h`, `app/include/constants/monotype_quests.h`, `app/src/battle_script_commands.c`, `app/src/data/wild_encounters.json`, `app/src/data/region_map/region_map_sections.json`, `app/src/monotype/data/bosses.h`, `app/src/monotype/data/rivals.h` | - | `game-tables` | tests read the game's trainers, species and maps as they are |
+| `agents/orchestrator/tests/test_level_curve.py`, `agents/orchestrator/tests/test_map_check.py`, `agents/orchestrator/tests/test_map_sketch.py`, `agents/orchestrator/tests/test_map_table.py`, `agents/orchestrator/level_curve.py`, `agents/orchestrator/map_check.py`, `agents/orchestrator/map_sketch.py`, `agents/orchestrator/map_table.py`, `agents/orchestrator/digest.py`, `agents/orchestrator/team_digest.py` | - | `game-tables` | the tests of game-tables and what they import |
 | `app/graphics/**`, `app/dev_scripts/monotype_rich_palettes.py`, `app/src/data/graphics/**`, `app/src/data/pokemon_graphics/**` | - | `palettes` | the Pokémon's colours, pictures and palettes |
 | `agents/mcp/**` | `agents/mcp/**/*.md` | `play-tools`, `server`, `tools`, `smoke`, `harness`, `double-ko`, `story` | the emulator server, its script inside the emulator and the players' tools |
 | `agents/mcp/play/__init__.py`, `agents/mcp/play/common.py` | - | `sets` | check_sets.py imports them for the names it prints |
