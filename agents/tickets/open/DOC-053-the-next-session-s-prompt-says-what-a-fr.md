@@ -3,7 +3,7 @@ id: DOC-053
 team: docs
 owner_team: documentation
 title: The next session's prompt says what a fresh copy needs, and its opening questions carry their options
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: an analyst that knew only the repository went through the first hour o
 depends_on: -
 paths: docs/NEXT_SESSION.md, agents/orchestrator/workflows/README.md, agents/teams/README.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -71,3 +71,7 @@ decision a question.
 - 2026-12-31, orchestrator: The rest of the commands the page names, in a fresh clone of depth 50 at 8a174b64 (Dec 31, 10:59 UTC). Run: 'sim_jobs.py --help', 'scheduler.py authorize --help', 'agent_cost.py --help' and 'digest.py --help' end with 0; 'aggregate.py r4 --check' ends with 1 and names round r4's known gaps (its evidence is older than the rules it is measured by); 'team_digest.py r4 --team' ends with 0 for all nine teams. Not run, and why: 'scheduler.py authorize' itself writes down a yes of the owner's; 'sim_jobs.py' without --help makes jobs; 'aggregate.py ROUND' and 'digest.py ROUND' need a new round's folder; 'pre_push.py' without --list runs the checks (it is run at each landing); 'make -j4', 'setup.sh' and 'boss_teams.py' build or start an emulator, which the landing's running check forbids; 'git fetch --unshallow' the page itself calls not tried.
 - 2026-12-31, code-reviewer: verdict accept for commit d50963c5999c4e12c8486e09cbec3d5bf5909e81: Reviewer at d50963c5: accept, no must-fix. My should-fix and five notes are answered. The new facts hold against the repository, the check-machine paragraph gives no more than O82 and O83, and nothing of the owner's draft is lost. Four notes on wording remain.
 - 2026-12-31, qa-release: verdict ready for commit d50963c5999c4e12c8486e09cbec3d5bf5909e81: QA at d50963c5: ready, no must-fix; three checks clean. Third walk found no must-fix. Do not close yet: accepted-when 1 does not hold by its words (some commands not run; the plain fetch line unrecorded). Points 2 to 4 hold.
+- 2026-12-31, orchestrator: The two lines above are the reviewer's and QA's own. QA's condition for the closing (each command of the page run in a fresh clone, or named with its reason) is met now. Run on Dec 31 in fresh clones of depth 50 at 8a174b64. 11:04 UTC: the plain 'git fetch origin dev:... master:...' after the first fetch: nothing printed, exit 0, 0.3 s; 'digest.py r4': exit 0; 'aggregate.py r4' (it wrote its manifest, in that clone only); 'ticket.py propose' with a made-up file: exit 0, '497 tickets, 0 faults' (that clone only). After the landing's checks had ended, 11:23:50 to 11:28:20 UTC: 'git fetch --unshallow origin': exit 0, 55 s, .git from 164 to 833 MB, 23,266 commits; the plain fetch as the first one in a cut-short copy: exit 0, 58 s, it brings the whole history too (the page says so now); 'make -j4': exit 0, 181 s, the ROM with the sha1 015f9ed3... of the landing; 'bash agents/mcp/setup.sh': exit 0, 1 s, 26 MB; 'uv run agents/sim/boss_teams.py FIRE': exit 0, 29 s, the eight Leaders' teams; 'sim_jobs.py FILE --round rehearsal --commit ... --rate 2.5 --minutes 60 --where here --out FILE --built .': exit 0, one job of 756 fights written to a file outside the repository, 'Nothing is queued', and 'the queue would hold 1 of them now: no simulator work without the owner's approval'. Not run, and why: 'scheduler.py authorize' (it writes down a yes of the owner's; only its --help was run) and 'pre_push.py' without --list in a fresh clone (it runs the checks; the landing's second push, which holds this page, runs it).
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. written and read; the page's commands have been run
+- 2026-12-31, orchestrator: testing to review. the reviewer accepted the page at this commit
