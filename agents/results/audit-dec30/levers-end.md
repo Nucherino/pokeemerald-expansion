@@ -155,7 +155,7 @@ later merge changed a file of an earlier ticket.
 - Builders reported "not done" themselves 12 times of 227 [V].
 - QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's (15 of 171 lines, counted at Dec
   31, 09:17 UTC) [V]. 3 of those lines have the Log's fixed form: 3 on DOC-039. After that count QA wrote 20 more
-  lines up to 11:43 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these
+  lines up to 11:38 UTC, 7 of them with the verdict not-ready (5 on DOC-008, 2 on DOC-051); they are not in these
   figures.
 - Rework: fixers cost 35.72M, 10% of the agents' tokens (17% at 11:54 on Dec 30) [V].
 - Where the tokens went [V]: QA 113.48M, coders 81.07M, reviewers 87.05M, writers of

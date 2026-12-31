@@ -4,8 +4,9 @@ The one record of this audit's state: what was found, what the owner approved, w
 checked and what it cost. The marks: **[V]** verified here by a command or a file, **[E]** estimated, not
 executed, **[U]** unverified. A line without a mark of its own has its section's:
 - Sections 1 to 3 mark each row.
-- Section 4: the words in quotation marks are the owner's own [V, the session's record of them]. What a choice
-  does not cover, and the paragraphs around the table, are the orchestrator's reading of them.
+- Section 4: the words in quotation marks are the owner's own [V, the session's record of them], but for a quoted
+  question, which is the orchestrator's. What a choice does not cover, and the paragraphs around the table, are the
+  orchestrator's reading of them.
 - Section 5: a script writes it from the tickets [V].
 - Sections 6, 7, 9, 9a and 11: [V] by the command, commit, file or ticket that a line or its
   paragraph names.
@@ -274,7 +275,7 @@ reviewed and checked each, as it happens.
 |---|---|---|---|---|---|
 | BUG-019 | `catch` names the Pokémon it caught when it is asked during the evolution after a catch |  |  |  | proposed |
 | DOC-007 | Four sentences of CLAUDE.md that are no longer true | orchestrator | code-reviewer: accept | ready | complete |
-| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 16 readings by the reviewer's seat (its Log) | ready | complete |
+| DOC-008 | The audit of Dec 30: its ledger, registers and reports | orchestrator | 17 readings by the reviewer's seat (its Log) | ready | complete |
 | DOC-009 | A student's four lessons: a ticket's life, the queue's dry run, a round's evidence, a check's record | doc-keeper-1 | code-reviewer: accept | ready | complete |
 | DOC-010 | Why the work is arranged this way: ten rules and the reason for each | doc-keeper-2 | code-reviewer: accept | ready | complete |
 | DOC-011 | Four pictures for the student: the parts, a change's way, the layers of safety, locks and what fails | doc-keeper-3 | code-reviewer: accept | ready | complete |
@@ -932,7 +933,7 @@ phase is not a pass, and the audit is not called a clean success:
 | 12 | "Verify no unauthorized owner-gated mutation occurred." | does NOT hold | two closed follow-ups (TLS-222, TLS-230) changed what a check or the lock script does without the yes that the owner's rule asks for, and ten more were approved so and not built (points 70 and 71; the note below). Beside them, lines of `CLAUDE.md` that the owner had asked for were committed after they had been shown and before an answer to their exact words (point 68) |
 | 13 | "Verify all evidence paths." | holds | every path that `report.md`, `synthesis.md`, `levers-end.md` and this ledger's sections 7, 9 and 11 name. By script: 131 named, and each exists but `tests/play/check_sim.py`, which point 75 names because it does not exist |
 | 14 | "Verify all documentation diagrams." | holds | P9: every block of the ten pages that hold one was drawn by the orchestrator's script; nine of the ten by QA too, the tenth by a reviewer |
-| 15 | "Verify the state ledger is internally consistent." | holds | by script: the owner's answers O1 to O96 without a gap or a repeat, section 5 equal to the tickets; and this page read by a reviewer and by QA, on Dec 31 at `518e24a5` (accept and ready) and once more, for what had changed, at `2b3b4420`. There both found one gap, in the opening rule for the marks; it is closed, and their word on the closing is in the log |
+| 15 | "Verify the state ledger is internally consistent." | holds | by script: the owner's answers O1 to O96 without a gap or a repeat, section 5 equal to the tickets; and this page read by a reviewer and by QA, on Dec 31 at `518e24a5` (accept and ready) and once more, for what had changed, at `2b3b4420`. There both found one gap, in the opening rule for the marks; it is closed, and at `a9296f93` they said accept and ready (the log, 11:48) |
 
 The follow-ups that the orchestrator approved itself. The owner's rule of Dec 30 (O29) lets the orchestrator
 approve a follow-up only when it changes no rule. On Dec 31 the reviewer of the audit's last pass found proposed
@@ -3866,3 +3867,10 @@ Times are UTC, Dec 30.
   and says which part of section 4 is the owner's. The orchestrator stopped its own run of the second push's checks
   for it at 11:42:32 (four of the ten had passed, none had failed; the records of a stopped run are not kept) and
   starts all ten again at the corrected commit.
+- Dec 31, 11:48. Both readers' word on the corrected rule, at `a9296f93` (11:44:39 to 11:46:52 UTC; with their looks
+  of 11:38, 303,498 and 674,303 weighted tokens): the reviewer accept, QA ready, no must-fix point. Three small points of
+  theirs are put right in the same commit as this entry: a quoted question in section 4 is the orchestrator's and
+  not the owner's; the count of QA's later lines in `synthesis.md` and `levers-end.md` is as of 11:38, not 11:43;
+  and Gate 9 and check 15 rest on their word, which is now written here and in the Log of DOC-008. The second run of
+  the ten checks was stopped for it at 11:47 (four had passed, none had failed), because those two pages cannot be
+  changed once `dev` holds them; all ten start again at this commit.

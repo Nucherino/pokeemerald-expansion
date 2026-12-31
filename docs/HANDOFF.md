@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 11:43 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 11:48 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
