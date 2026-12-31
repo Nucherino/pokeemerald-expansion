@@ -12,7 +12,9 @@ direction are in [`direction.md`](direction.md); what its checkers found is in [
 | Five answers on what a campaign depends on | done, stored, checked: [`answers/`](answers/checks.md) |
 | The animations of the 571 other moves | done, stored, forty of them looked at a second time without the first word: [`audit/animation-3-every-other-move.md`](audit/animation-3-every-other-move.md) |
 | The campaign brief (what the directions' writers work from) | ready: [`campaign-brief.md`](campaign-brief.md), with the owner's answers of Dec 31, 16:42 UTC: a new game, and level 100 for the team of six |
-| **The three campaign directions** | **next**: the assignments stand in [`next-steps.md`](next-steps.md) |
+| The owner's own research paper (Dec 31, with the next session's first message) | stored: [`research/owner-retention-and-two-hoenn-hacks.md`](research/owner-retention-and-two-hoenn-hacks.md); its 14 new sources are in `sources.csv`, marked as read by the owner's researcher; the brief names it |
+| Research on ten hacks the owner named in that message (Lazarus, Super Emerald, Glazed; Seaglass, Emerald Legacy, Emerald++; Emerald Imperium, Emerald Kaizo, Inclement Emerald, Too Many Types) | running since 19:14 UTC: three researchers (story, ui, balance) in one run of the script's step `research`; the writers of the directions and the leads start when it is stored, so that they read it |
+| **The three campaign directions** | **next**, after that research: the assignments stand in [`next-steps.md`](next-steps.md) |
 | Proposals, one lead for each of the owner's teams | next session |
 | Review, QA, and the owner's picks | next session |
 

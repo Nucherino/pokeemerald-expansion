@@ -112,6 +112,15 @@ a layout and a door; more than about 30 new trainers, a higher trainer limit (to
 its story between Gyms 4 and 6, another puts four stages behind the last Gym, which one writer calls overlong; for level 100 most sell or give
 candies, and none was found that raises a whole roster by fights.
 
+**What the owner handed in on Dec 31** ([`research/owner-retention-and-two-hoenn-hacks.md`](research/owner-retention-and-two-hoenn-hacks.md), their own
+research; read its summary, part 1 and parts 2.3, 3.8 and 6): players stop a long hack over friction and not over difficulty: a boss above what the
+way gives in levels, one team or move forced on them, a rule the game does not tell, a long walk or puzzle to repeat after a loss, a save they cannot
+trust. Hoenn's Last Wish makes its changed Hoenn the consequence of its premise and publishes its teams; Emerald EX weaves eight more Gyms between
+the old ones, and one early player met a first boss 3 to 6 levels above the party. Its lesson for a longer campaign: "add a progression node only
+when it has a distinct gameplay or narrative purpose, a fair preparation path, and a reward that makes the extra detour feel earned." So say for each
+chapter of your direction what it gives a player that the chapter before did not, where a player heals and saves before its boss, and what is walked
+again after a loss.
+
 ## What nobody knows
 
 Win rates of a League with other teams than today's, at any level (levels alone are measured); the hours a person needs; whether people like this

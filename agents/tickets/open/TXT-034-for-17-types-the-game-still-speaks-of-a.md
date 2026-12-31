@@ -3,7 +3,7 @@ id: TXT-034
 team: text
 owner_team: player-experience
 title: For 17 types the game still speaks of a green Pokémon in the sky
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The orchestrator, Dec 31, after the audit's end: the trial, four docum
 evidence: agents/work/ideas-1/audit/story-1-plot.md, text-1-story-words.md and docs-for-the-design-phase.md; confirmed by two checkers: the type's own legendary takes Rayquaza's part for every type but Dragon (`gMonotypeLegendaries`, app/src/monotype/monotype.c), and a player of any type can reach the lines
 depends_on: -
 paths: app/data/maps/SootopolisCity/scripts.inc, app/data/text/match_call.inc, app/data/maps/MtPyre_Summit/scripts.inc, app/data/maps/FortreeCity/scripts.inc
-assignee: -
-reviewer: -
+assignee: coder-2
+reviewer: code-reviewer
 tests: make check -j4 TESTS=Monotype; python3 agents/tickets/ticket.py check
 tokens: 0
 ---
@@ -48,3 +48,6 @@ and is not part of this.
 - 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes [The option's text: "The next session corrects them with its first bug fix. The new story may replace those scenes later." Asked by question card on Dec 31, answered at 16:44 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 16:44 UTC
+- 2026-12-31, the orchestrator: assignee set to 'coder-2' (it was '-').
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.

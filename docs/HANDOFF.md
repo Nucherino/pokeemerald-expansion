@@ -5,6 +5,15 @@ done, and commit it with the work. The repository is public: no names, addresses
 
 ## Start here (Dec 31, 2026, 18:08 UTC)
 
+**The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
+the state it started from.
+
+- 19:15 UTC. The six start checks passed with no fault. The owner's `/usage` reading of the new week: 0 percent, all models and the fable family.
+  The owner handed in a research paper of their own (`agents/work/ideas-1/research/owner-retention-and-two-hoenn-hacks.md`), which answers rows
+  4, 6 and 7 of the pages for the owner, and asked for research on ten more hacks by name: three researchers run (the round's ledger). The three
+  writers of the campaign directions and the four leads start when that research is stored. BUG-021, TXT-034 and TXT-035 are `implementing`,
+  each with a coder in a worktree under `/home/user/wt/`; BUG-020 follows when one of the three is done.
+
 **What comes next is the game.** The owner's audit of Dec 30 and 31 is closed, the tools it asked for are built, and
 the first round of reading for the longer campaign is done and checked. The prompt for the next session is
 [`NEXT_SESSION.md`](NEXT_SESSION.md): three directions for the campaign, for the owner to choose from, and beside them

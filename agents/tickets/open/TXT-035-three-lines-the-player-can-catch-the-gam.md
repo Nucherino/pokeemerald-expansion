@@ -3,7 +3,7 @@ id: TXT-035
 team: text
 owner_team: player-experience
 title: Three lines the player can catch the game out on
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The orchestrator, Dec 31, after the audit's end: the trial, four docum
 evidence: agents/work/ideas-1/audit/text-1-story-words.md, confirmed by the round's first checker (agents/work/ideas-1/checks.md)
 depends_on: -
 paths: app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/story_lines.h, app/data/maps/CaveOfOrigin_1F/scripts.inc
-assignee: -
-reviewer: -
+assignee: coder-3
+reviewer: code-reviewer
 tests: python3 app/dev_scripts/monotype_boss_text.py; make check -j4 TESTS=Monotype
 tokens: 0
 ---
@@ -48,3 +48,6 @@ path of the generated file above is a guess of the orchestrator and is put right
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes [The option's text: "The next session corrects them with its first bug fix. The new story may replace those scenes later." Asked by question card on Dec 31, answered at 16:44 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 16:44 UTC
 - 2026-12-31, orchestrator: The generated file in paths (app/src/monotype/data/story_lines.h) does not exist; the script writes these lines to app/src/monotype/data/boss_text.h, as the ticket's own text expected might be. The owner's yes is to the three lines, so nothing is asked again: the merge takes that file in with --also and says so here.
+- 2026-12-31, the orchestrator: assignee set to 'coder-3' (it was '-').
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.

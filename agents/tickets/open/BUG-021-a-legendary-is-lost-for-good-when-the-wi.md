@@ -3,7 +3,7 @@ id: BUG-021
 team: bugs
 owner_team: engineering
 title: A legendary is lost for good when the wild Pokémon leaves the fight by itself
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,8 +14,8 @@ found_by: The orchestrator, Dec 31, 2026: the one fault of the game that costs a
 evidence: agents/work/ideas-1/answers/doubtful-faults.md, part 1 and "Ready for a ticket"; app/data/maps/MarineCave_End/scripts.inc, lines 47 to 54 (the script asks only for won, ran and the player's own Teleport; anything else sets the flag as if the legendary had been beaten); recorded games: Golisopod in Marine Cave fled in 3 of 7 fights (runs bug-average-1-r4f, bug-average-2-r4e, bug-average-2-r4f)
 depends_on: -
 paths: app/data/maps/MarineCave_End/scripts.inc, app/data/maps/TerraCave_End/scripts.inc, app/data/maps/DesertRuins/scripts.inc, app/data/maps/AncientTomb/scripts.inc, app/data/maps/IslandCave/scripts.inc, app/data/maps/CaveOfOrigin_B1F/scripts.inc, app/data/maps/SkyPillar_Top/scripts.inc, tests/unit/monotype.c, tests/play/story_check.py
-assignee: -
-reviewer: -
+assignee: coder-1
+reviewer: code-reviewer
 tests: make check -j4 TESTS=Monotype; uv run tests/play/story_check.py -j 4 BUG ELECTRIC
 tokens: 0
 ---
@@ -48,3 +48,6 @@ version starts as a new game (the first opening question of the next session), n
 - 2026-12-31, orchestrator: proposed to approved. a fault of the game, which CLAUDE.md lets the orchestrator put right without asking; the next session builds it first
 - 2026-12-31, orchestrator: For its builder, from the test of the next session's start (Dec 31): (1) the words can stay: 'The … flew away!' (app/data/event_scripts.s, said today after the player ran) fits a Pokémon that left by itself too, so that file is not in the paths. (2) The story check's own fight() sets the foe to 1 HP, where it faints and Emergency Exit does not fire: for this ticket's step set the foe just above half of its most HP and let one hit land. (3) BUG-020 (comments) lands with it: one set of checks for both.
 - 2026-12-31, orchestrator: The question this ticket's text calls the first opening question of the next session, whether today's saved games must still load, is answered: no, the next version starts as a new game (the owner, Dec 31, row O132 of the audit's ledger). So nothing is to be done for games in which the fault has happened.
+- 2026-12-31, the orchestrator: assignee set to 'coder-1' (it was '-').
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
