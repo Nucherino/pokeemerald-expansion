@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 10:31 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 10:35 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built; it also committed a few lines of `CLAUDE.md` before an answer:
 `agents/results/audit-dec30/owner-questions-4.md`, points 68, 70 and 71). Every phase and gate is in the
@@ -26,9 +26,9 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   `ledger.md` (the owner's answers word for word in section 4, O1 to O96, the cost in section 8). How each tool
   works now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four
   pictures. `docs/learn/README.md` teaches the same system to a newcomer.
-- **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 148 are closed,
+- **Tickets.** The audit filed 222 tickets (TLS-107 to TLS-280, DOC-007 to DOC-053, and BUG-019): 149 are closed,
   2 rejected (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of
-  TLS-250), 33 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-051
+  TLS-250), 32 approved and not built, 37 proposed, and 2 not closed (DOC-008 implementing, DOC-053
   implementing). Each closed one was built by one agent, read by a reviewer that did not build it and found ready
   by QA that did neither; the one exception is TLS-118 (the owner set the branch rules by hand, the orchestrator
   read them back). `python3 agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit
@@ -38,41 +38,35 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
     failures in a row); TLS-263 (A Badge's review looks at the game through one team's eyes in turn, and a report
     can name its team); TLS-264 (A play round asks the questions its idea round left open). Built with TLS-263
     and TLS-264, and approved by the orchestrator as a repair, not by the owner's words: TLS-269 (The interviewer
-    offers a topic only from what a running session showed, and its tests read the brief as built). TLS-245
-    (below, approved) can be built beside TLS-156 and TLS-163, for the three share no file, and is closed before
-    TLS-263, which changes the same play tools and their check (`synthesis.md`, R10). TLS-136 waits for the
-    answer to point 75 of `report.md` first: its test line names a file that does not exist.
-  - *Approved and not built, 27 more.* They change tools and documents, not what a player meets. TLS-181 before
-    any reading seat of a round is started (its Log: the research seats' lists must hold the web tools); DOC-038
-    before the first animation round; TLS-130 waits for the owner's answer about its paths
-    (`owner-questions-4.md`, point 49). Ten of these are not built before the owner's answer to point 70 of
-    `owner-questions-4.md` (the audit's orchestrator approved them itself, although the owner's rule of O29 says
-    that such a follow-up is asked first): TLS-221, TLS-225, TLS-231, TLS-238, TLS-239, TLS-241, TLS-242,
-    TLS-249, TLS-270, TLS-271. TLS-128 (The locks: waiting and counting); TLS-130 (A players job runs no more
-    emulators than its kind counts, and starts only itself); TLS-153 (The check of the sets says that the build
-    is missing); TLS-160 (A picture that a ticket cites is kept where a clone can see it); TLS-161 (A check
-    redraws each generated screen and compares it with the file in the game); TLS-181 (The seats that only read
-    are given a list of tools, and it is shown that each still does its work); TLS-194 (The queue's script: four
-    edges of entries written by hand); TLS-197 (The interviewers' cost rows record the time in UTC); TLS-207 (The
-    gate's own scripts cannot be made to load a file beside them in a standard module's place); TLS-221 (The
-    settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph);
-    TLS-223 (Tests that make a queue leave no lock file in the machine's real lock folder); TLS-225 (At `add`,
-    the files a simulator job builds on are looked at); TLS-229 (`unyes` refuses a ticket with a damaged status
-    in one line, and the page of the ticket states shows the way back from a yes); TLS-231 (The `tools` check
-    runs on every push that changes a tracked Python file outside `app/`); TLS-238 (The simulator's planner can
-    plan a failed or ended share again on the owner's new yes); TLS-239 (A yes copied to another entry of the
-    same work is held: the digest of a yes names the entry's id); TLS-241 (The check that no script imports the
-    simulator's file names two ways it cannot see); TLS-242 (The push gate's script has a word that asks for
-    every check); TLS-245 (The play tools' wait for the saved game: tests for its two untested paths, and an
-    error whose advice can be followed); TLS-248 (The lock script: four small points its two reviewers left as
-    notes); TLS-249 (A kind that starts the simulator another way cannot stand beside a spending approval with no
-    end day); TLS-259 (At the title screen `state` reads a game that is not loaded as no Badges and no money);
-    TLS-270 (The team digest refuses a linked output file and reads a damaged game file as damaged); TLS-271 (A
-    proposal round's review form takes sources and rights, and its briefs say that a web page's text is
-    material); TLS-273 (A proposal round's QA is asked for research of its own, and its form takes it); DOC-038
-    (Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`,
-    how long the tools' check takes); DOC-053 (The next session's prompt says what a fresh copy needs, and its
-    opening questions carry their options).
+    offers a topic only from what a running session showed, and its tests read the brief as built).
+  - *Approved and not built, 26 more.* They change tools and documents, not what a player meets. TLS-130 waits
+    for the owner's answer about its paths (`owner-questions-4.md`, point 49). Ten of these are not built before
+    the owner's answer to point 70 of `owner-questions-4.md` (the audit's orchestrator approved them itself,
+    although the owner's rule of O29 says that such a follow-up is asked first): TLS-221, TLS-225, TLS-231,
+    TLS-238, TLS-239, TLS-241, TLS-242, TLS-249, TLS-270, TLS-271. TLS-128 (The locks: waiting and counting);
+    TLS-130 (A players job runs no more emulators than its kind counts, and starts only itself); TLS-153 (The
+    check of the sets says that the build is missing); TLS-160 (A picture that a ticket cites is kept where a
+    clone can see it); TLS-161 (A check redraws each generated screen and compares it with the file in the game);
+    TLS-181 (The seats that only read are given a list of tools, and it is shown that each still does its work);
+    TLS-194 (The queue's script: four edges of entries written by hand); TLS-197 (The interviewers' cost rows
+    record the time in UTC); TLS-207 (The gate's own scripts cannot be made to load a file beside them in a
+    standard module's place); TLS-221 (The settings check: a binary tag written with a percent escape, and ways
+    to hide the folder rule's paragraph); TLS-223 (Tests that make a queue leave no lock file in the machine's
+    real lock folder); TLS-225 (At `add`, the files a simulator job builds on are looked at); TLS-229 (`unyes`
+    refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from
+    a yes); TLS-231 (The `tools` check runs on every push that changes a tracked Python file outside `app/`);
+    TLS-238 (The simulator's planner can plan a failed or ended share again on the owner's new yes); TLS-239 (A
+    yes copied to another entry of the same work is held: the digest of a yes names the entry's id); TLS-241 (The
+    check that no script imports the simulator's file names two ways it cannot see); TLS-242 (The push gate's
+    script has a word that asks for every check); TLS-245 (The play tools' wait for the saved game: tests for its
+    two untested paths, and an error whose advice can be followed); TLS-248 (The lock script: four small points
+    its two reviewers left as notes); TLS-249 (A kind that starts the simulator another way cannot stand beside a
+    spending approval with no end day); TLS-259 (At the title screen `state` reads a game that is not loaded as
+    no Badges and no money); TLS-270 (The team digest refuses a linked output file and reads a damaged game file
+    as damaged); TLS-271 (A proposal round's review form takes sources and rights, and its briefs say that a web
+    page's text is material); TLS-273 (A proposal round's QA is asked for research of its own, and its form takes
+    it); DOC-038 (Three document points beside the animation brief: the artist's role file, the test-name form of
+    `TESTS=`, how long the tools' check takes).
   - *Proposed, 7 that the orchestrator may approve* (a follow-up that changes no rule: O29). TLS-208 (Two broken
     draw files are refused without the file's name); TLS-266 (The simulator's guide of level shifts says what the
     script rewrites); DOC-042 (The row of checks for a balance change no longer says to delete a results file);
@@ -108,6 +102,22 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
     program that steers the emulator); TLS-280 (Two role files forbid the one ticket command that their checks
     need); DOC-043 (The guide of a proposal round says what the orchestrator does when a step did not finish);
     DOC-044 (What becomes of a proposal that its review rejected or QA found not ready).
+  - *The order to build in.* The ticket tool refuses two tickets at work that share a file; the files named here
+    are those that decide the order.
+    1. TLS-181, alone (`.claude/agents/`, the teams' guide, `check_config.py`). It is closed before the first
+       audit or research agent of a round is started. The lists of the seats that research must hold the web
+       tools (its Log).
+    2. Side by side, with no file in common: TLS-156 (size hard, so a `senior-coder`), TLS-163 and TLS-245.
+    3. TLS-263, once TLS-156 (`playthrough.py`) and TLS-245 (`check_play.py`) are closed (`synthesis.md`, R10).
+    4. TLS-269, once TLS-156 is closed (`tests/tools_check.py`).
+    5. The round's script, one after another: TLS-271 on the owner's yes (the prompt's opening question 10),
+       before the first research step; TLS-273, before the first QA step; TLS-264, once TLS-269 is closed too
+       (`interview.py`), before the first play test.
+    6. After TLS-181: DOC-038 (`artist.md`), before the first animation round; DOC-052 (the teams' guide), once
+       the orchestrator has approved it.
+    7. TLS-136 with the simulator's next change, and after the owner's answer to point 75 of `report.md`: its
+       test line names a file that does not exist.
+    8. The others at any time, except those that wait for an answer (above).
 - **What works now that did not before the audit.** One line each; the ticket ids lead to
   `agents/tickets/CLOSED.md`, and `docs/ops/` says how each part is used.
   - *Pushes and checks.* GitHub refuses a deletion or a force-push of `dev` and `master` (a ruleset the owner
@@ -160,7 +170,7 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
     numbers and what the yes must name, is `agents/results/audit-dec30/player-round-request.md`.
   - Simulator jobs on the orchestrator's own machine, through the queue, have the owner's standing yes until Jan
     7, 2027 (O95); the owner renews it. A simulator job on a cloud machine keeps its own yes. Before a simulator
-    job is queued in an idea round, the prompt's opening question 7 is answered.
+    job is queued in an idea round, the prompt's opening question 8 is answered.
   - First after the audit: the three tickets the owner held for it (TLS-156, the saving only; TLS-163; TLS-136
     with the simulator's next change), before a player round is asked for (O84). TLS-263 and TLS-264 come before
     the first play test (O94); TLS-269 goes with them, which is the orchestrator's addition.
@@ -216,6 +226,9 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
     folder uses absolute paths inside its own scratch folder and tests that a folder exists before removing
     it (the rule is in every role file since TLS-212; one recursive command from the machine's root changed the
     modes of 6,330 object files on Dec 30).
+  - On a cloud machine the first `tests/play/check_play.py` or `tests/play/check_server.py` in a new worktree fails
+    before it tests anything, because the tool server cannot fetch its one package: run
+    `uv sync --script agents/mcp/mcp_server.py` there first (TLS-278, point 74 of `report.md`).
   - A worktree with a build takes about 0.9 GB. The disk filled once, with 28 built ones among about 70 GB of
     worktrees: remove a worktree when its ticket closes.
   - An emulator that runs outside the locks makes the machine-dependent tests fail: run those while the machine
@@ -236,7 +249,7 @@ record now, `agents/results/handoff-dec27-30.md`, and nothing is to be done beca
   three options. Its points 69 to 71 are follow-up tickets that the audit's orchestrator approved, or left open
   as needing no yes, against the owner's rule of O29: nothing of points 69 and 70 is approved or built before the
   owner's answer. Points 74 to 77, found after that page was stored, are in section 10 of `report.md` beside it. The
-  prompt's eight opening questions are asked first; the points of that page can wait for the moment their work
+  prompt's ten opening questions are asked first; the points of that page can wait for the moment their work
   comes up.
 
 **Carried over from before the audit.** The blocks of Dec 27 to 30 that stood here are a record now, word for word:
@@ -251,7 +264,7 @@ still holds on Dec 31:
     team: a proposal with a measurement.
   - The mentor's advice table (`app/src/monotype/data/gym_advice.h`) was not made again for the boss teams of Dec
     29. A rerun of its script changes 35 of the 144 rows, which is a balance change: the owner's yes and a new
-    measurement.
+        measurement.
   - Furthest from their bands after the change, besides her: Tate and Liza, Winona and Glacia (above); Wally in
     Mauville (neutral types 92 at his level, above, and 46 three or four under it, below); the rival at Ever Grande
     and Drake (neutral types 76 at their level, 2 under the floor; against Drake strong types are above at every
@@ -270,12 +283,14 @@ still holds on Dec 31:
   only); the mentor's answers about TMs, aide and PC after a lost fight against the rival, on screen (unit tests
   only); a player under Lv60 against the Leaders' rematches of BAL-019.
 - **Small things.** The mentor's advice table with the TMs' prices was promised to the owner on Dec 28, and no
-  record says that they got it: `python3 app/dev_scripts/monotype_gym_advice.py --markdown` prints it.
-  `showcase/look.png` shows the look before the auras changed: it is taken again when the owner says the showcase
-  is updated. Round 5's players' notes on screens were never read by a team, and that round's games are not in the
-  repository (whether the owner has a copy was asked on Dec 29 and not answered). Where a fixed copy of the
-  emulator may be kept was asked the same day and not answered. `BtlController_HandleFaintAnimation` starts each
-  knock-out animation twice (the base's code, seen on Dec 28 and left).
+  record says that they got it. `python3 app/dev_scripts/monotype_gym_advice.py --markdown` prints such a table,
+  but it first writes the game's own table anew (the 35 rows above): run it only in a worktree of its own, and what
+  it prints is the new table, not the one the game has. `showcase/look.png` shows the look before the auras
+  changed: it is taken again when the owner says the showcase is updated. Round 5's players' notes on screens were
+  never read by a team, and that round's games are not in the repository (whether the owner has a copy was asked on
+  Dec 29 and not answered). Where a fixed copy of the emulator may be kept was asked the same day and not answered.
+  `BtlController_HandleFaintAnimation` starts each knock-out animation twice (the base's code, seen on Dec 28 and
+  left).
 
 ## A round of play testers
 
@@ -386,7 +401,7 @@ from the ticket's draft.
 ## Open with the owner
 
 - From the audit: `agents/results/audit-dec30/owner-questions-4.md` (sections 2 to 4, each point with three
-  options), and the eight opening questions of `docs/NEXT_SESSION.md`.
+  options), and the ten opening questions of `docs/NEXT_SESSION.md`.
 - Theirs if they wish: the wording of the bosses', practice-fight and revenge lines; the showcase's data after the
   level changes (`showcase/data.js` is regenerated, the page itself is updated only on their word).
 - Named before and never made a ticket: Winona as the late wall, two guardians that resist the player's own type; from

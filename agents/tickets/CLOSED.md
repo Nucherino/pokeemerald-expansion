@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (402)
+## Complete (403)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -85,6 +85,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-048](archive/DOC-048-two-sentences-and-one-picture-that-the-l.md) | docs | documentation | Two sentences and one picture that the last readers found incomplete | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-049](archive/DOC-049-one-sentence-of-the-next-session-s-promp.md) | docs | documentation | One sentence of the next session's prompt and the order in the architecture picture | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-050](archive/DOC-050-the-next-session-s-prompt-names-the-foll.md) | docs | documentation | The next session's prompt names the follow-up tickets that wait for the owner's answer | normal | 1 | small |  | orchestrator | code-reviewer |
+| [DOC-051](archive/DOC-051-the-guides-say-what-the-stored-evidence.md) | docs | documentation | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | normal | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |

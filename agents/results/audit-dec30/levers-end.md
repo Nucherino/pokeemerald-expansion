@@ -1,7 +1,7 @@
 # The audit of Dec 30 and 31: the measure and the five levers, at the audit's end
 
 `levers.md` beside this page holds the same report as of Dec 30, 11:55 UTC. It stays as the landing put it on
-`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 10:31 UTC.
+`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 10:35 UTC.
 
 Labels as in the ledger: [V] read from the session's own records or a command just run, [E] estimated, [U] not
 verified. Where the numbers come from: `evidence/levers-end.json` beside this page (the audit's own script read
@@ -17,10 +17,10 @@ change, a verified finding) are as `levers.md`, section 1, and `ledger.md`, sect
 |---|---|---|
 | Decisions proposed: tickets | 222 (TLS-107 to TLS-280, DOC-007 to DOC-053, BUG-019) [V] | the ticket tool |
 | Decisions proposed: audit claims that got a verdict | 170, as on Dec 30: each team and subsystem was audited once [V] | `audit/*.json` |
-| Accepted (approved by the owner's word or, for tool fixes and documents, by the orchestrator) | 183: 148 closed, 33 approved and not built, 2 not closed (DOC-008 in implementing, DOC-051 in implementing). 37 stay proposed, 30 of them for the owner. 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272 (the same change as the first half of TLS-250) [V] | the ticket tool |
-| Built, reviewed by an agent that did not build it, found ready by QA and closed | 148 [V] | the tickets' Logs; `baseline/tests.md`, section 3 |
-| Verified changes | 149: those 148 and one test correction made before the audit, reviewed and QA'd in it (TLS-102) [V] | `ledger.md`, sections 6 and 8 |
-| Verified findings | at least 203: the 166 counted by hand up to Dec 30, 15:28 UTC, and 37 since. The 37 are counted by a script: one for each `fix` of a reviewer and each `not-ready` of QA, in the Log's fixed form, on one of the 63 closed tickets that are not among the 86 changes of the ledger's count of Dec 30, 17:31 UTC (its section 8); each was put right by a second party and accepted by a later look before the ticket closed. A verdict that held several faults counts once, and a verdict written before the Log had its fixed form is not counted, and neither is a finding made between 15:28 and 17:31 on one of the 86, so this is a floor [V for the floor] | `ledger.md`, section 8; the tickets' Logs |
+| Accepted (approved by the owner's word or, for tool fixes and documents, by the orchestrator) | 183: 149 closed, 32 approved and not built, 2 not closed (DOC-008 in implementing, DOC-053 in implementing). 37 stay proposed, 30 of them for the owner. 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272 (the same change as the first half of TLS-250) [V] | the ticket tool |
+| Built, reviewed by an agent that did not build it, found ready by QA and closed | 149 [V] | the tickets' Logs; `baseline/tests.md`, section 3 |
+| Verified changes | 150: those 149 and one test correction made before the audit, reviewed and QA'd in it (TLS-102) [V] | `ledger.md`, sections 6 and 8 |
+| Verified findings | at least 208: the 166 counted by hand up to Dec 30, 15:28 UTC, and 42 since. The 42 are counted by a script: one for each `fix` of a reviewer and each `not-ready` of QA, in the Log's fixed form, on one of the 64 closed tickets that are not among the 86 changes of the ledger's count of Dec 30, 17:31 UTC (its section 8); each was put right by a second party and accepted by a later look before the ticket closed. A verdict that held several faults counts once, and a verdict written before the Log had its fixed form is not counted, and neither is a finding made between 15:28 and 17:31 on one of the 86, so this is a floor [V for the floor] | `ledger.md`, section 8; the tickets' Logs |
 | Requiring rework | 91 of the 150 tickets that had agents went through at least one fix stage, 29 through two or more. QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's [V] | `evidence/levers-end.json` |
 | Weighted tokens | 574.45M at Dec 31, 09:17 UTC, each message once (593.20M with the one-hour cache counted at 2) [V by the cost script; it is not the account's count]. The seat probe and the cloud machines add about 3.9M by their own figures [E] | `ledger.md`, section 8 |
 | Tokens not read from a cache (input, cache writes, output; unweighted) | 160.53M: agents 126.90M, orchestrator 33.63M [V] | `evidence/levers-end.json` |
@@ -28,8 +28,8 @@ change, a verified finding) are as `levers.md`, section 1, and `ledger.md`, sect
 | Agents | 834, in 851 transcripts (17 are later turns of an agent that was asked again); at most 20 at once, 3.51 on average [V] | the same |
 | The orchestrator's own use | 200.96M of the 574.45M (35%) [V] | the same |
 | Wall-clock time | from Dec 30, 02:30 UTC to this page's time; the agents worked 6,337 agent-minutes in the 1,808 minutes between the first and the last [V] | the same |
-| **The measure** | **changes alone: 0.26** (149 / 574.45); **with the findings: at least 0.61** [V] | |
-| The same, turned round | one verified change for every 3.9M weighted tokens; one verified decision for every 1.6M at most [V] | |
+| **The measure** | **changes alone: 0.26** (150 / 574.45); **with the findings: at least 0.62** [V] | |
+| The same, turned round | one verified change for every 3.8M weighted tokens; one verified decision for every 1.6M at most [V] | |
 
 How it moved [V, the rows of `ledger.md`, section 8]: with the findings 2.5 at 04:27 on Dec 30, 0.94 at 11:46,
 0.93 at 15:28, 0.84 at 17:31; changes alone 0.27 at 11:46, 0.31 at 15:28, 0.29 at 17:31 and 0.26 at the
@@ -98,7 +98,7 @@ QA agents that read a batch on the merged state, each ticket with its own verdic
   the whole audit [V]. Measured on Dec 30, 11:54: 0.31M a ticket in a batch of three or four, 0.82M for a ticket
   read alone. The whole audit's figure lies between the two; it holds every QA agent, also those that read
   pages and landings and no single ticket.
-- The chains did not shorten. Of the 72 audit tickets that are not closed, 18 name
+- The chains did not shorten. Of the 71 audit tickets that are not closed, 18 name
   `tests/tools_check.py`, 16 `docs/WORKFLOWS.md`, 9 `agents/config/test-routing.yaml`
   and 7 `agents/orchestrator/scheduler.py` [V, the tickets' `paths`]. The tool lets no two tickets that
   share a path be built at once.
@@ -151,9 +151,9 @@ later merge changed a file of an earlier ticket.
 **What the records show.**
 - Builders reported "not done" themselves 12 times of 227 [V].
 - QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's (15 of 171 lines, counted at Dec
-  31, 09:17 UTC) [V]. 5 of those lines have the Log's fixed form: 3 on DOC-039, 2 on DOC-008. After that count QA
-  wrote 7 more lines up to 10:31 UTC, 3 of them with the verdict not-ready (1 on DOC-008, 2 on DOC-051); they are
-  not in these figures.
+  31, 09:17 UTC) [V]. 3 of those lines have the Log's fixed form: 3 on DOC-039. After that count QA wrote 9 more
+  lines up to 10:35 UTC, 6 of them with the verdict not-ready (4 on DOC-008, 2 on DOC-051); they are not in these
+  figures.
 - Rework: fixers cost 35.72M, 10% of the agents' tokens (17% at 11:54 on Dec 30) [V].
 - Where the tokens went [V]: QA 113.48M, coders 81.07M, reviewers 87.05M, writers of
   documents 77.70M, senior coders 7.20M, analysts 4.42M, leads 2.18M. Reviewers and QA

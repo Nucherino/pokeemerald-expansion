@@ -72,11 +72,14 @@ on a command line, put into a job, given at an agent's start or held in a user's
 Run by hand, neither `playthrough.py` nor `batch.sh` has a default model: a start names it. The effort, unless
 named, is low in `playthrough.py` and high in `batch.sh`. For `playthrough.py`, `models.yaml` says `none`; for
 `batch.sh` it says the seat's own model, which `check_config.py` wants there and which never reaches the launcher.
-Rounds are started through `batch.sh`. Claude Code reads the role files when a
-session starts; in a session that began before a role file existed, start a general-purpose agent with the file's
-text as its brief and the seat's model and effort (a session that began before a file changed gives them at the
-start too).
-Such an agent is not held by the role file's header: it is offered the tools that start cloud
+Rounds are started through `batch.sh`.
+
+Claude Code watches `.claude/agents/` while a session runs: a role file that is added or changed there counts from the
+next start of an agent on, with no restart (its documentation, `code.claude.com/docs/en/sub-agents`, read on Dec 31,
+2026; and seen that day: a session that had begun before `analyst.md` and `artist.md` existed started both by their
+names). The exception it names is a folder added with `--add-dir`, which is not watched. Where a role file is not
+there or does not load, start a general-purpose agent with the file's text as its brief and the seat's model and
+effort. Such an agent is not held by the role file's header: it is offered the tools that start cloud
 sessions and scheduled tasks, which every role file withholds
 (`python3 agents/orchestrator/check_config.py`). Only the orchestrator starts those; say so in the brief.
 

@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 10:31 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 10:35 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -18,7 +18,7 @@ command just run, [E] estimated, [U] not verified. Every path without a folder i
 | | When the audit began (Dec 30, 02:30 UTC) [V, `ledger.md`, section 1] | At its end |
 |---|---|---|
 | Branches | `dev` and `master`, both at `d5928b57` | [written at the landing] |
-| Tickets | 274 (254 complete, 20 rejected), 0 faults | 496 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 222: 148 closed, 2 rejected, 33 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-051 in implementing) |
+| Tickets | 274 (254 complete, 20 rejected), 0 faults | 496 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 222: 149 closed, 2 rejected, 32 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-053 in implementing) |
 | Stored evidence | 4135 stored files and 251 closed tickets unchanged against `68370714b7` | 4135 stored files and 251 closed tickets against 68370714b7, 4388 stored files and 377 closed tickets against origin/dev 531e592971, 1 later records: 0 changed or missing [V] |
 | Push hook | not installed on a new cloud machine | installed by the cloud environment's setup script on every new machine (TLS-116; the owner approved that change in the product's own prompt, O58a) |
 | GitHub's own checks | 79 runs, the last on Dec 25 | off, by the owner's decision (O70). Nothing ran on GitHub in this audit |
@@ -99,7 +99,7 @@ register as refreshed at the audit's end]:
 | How often a first build was not right | a first review said `fix` 61 times of 195 (31%); a second look 24 of 121; 91 of 150 tickets had a round of fixes | `levers-end.md`, sections 3 and 6 |
 | How often QA sent a reviewed change back | "not ready" on 11 of 148 tickets | the same |
 | Review and QA at work | 195 first reviews, 121 second looks, 98 QA agents; reviewers and QA are 54% of the agents' tokens | `levers-end.md`, sections 6 and 7 |
-| Cost of a verified decision | one verified change for every 3.9M weighted tokens (149 changes); with the verified findings, at most 1.6M a decision (at least 203 findings) | `levers-end.md`, section 1 |
+| Cost of a verified decision | one verified change for every 3.8M weighted tokens (150 changes); with the verified findings, at most 1.6M a decision (at least 208 findings) | `levers-end.md`, section 1 |
 
 Not measured, and why [U]: the account's allowance and what is left of it (a session cannot read them); money
 (no bill was read); the teams Story and Maps (no round of theirs has run); the seats that got no task in this
@@ -112,7 +112,7 @@ builder, the reviewer, QA and the state, and `baseline/tests.md`, section 3, giv
 whom, when, what they cost and what they showed. The ticket's own file holds the problem, the files, the evidence,
 each agent's own lines and the commits.
 
-- **Closed: 148** [V]; 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272
+- **Closed: 149** [V]; 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272
   (the same change as the first half of TLS-250). Each was built by one agent, read by a reviewer that did not
   build it and found ready by a QA agent that did neither, each verdict for a named commit (but one: QA's line on
   TLS-164 names none). One exception, accepted by the owner (O81): TLS-118, the branch rules, which the owner
@@ -150,7 +150,7 @@ each agent's own lines and the commits.
 - **Taking a change back.** The repository defines no procedure for a change that `dev` already holds
   (`docs/ops/how-to/09-pass-review-and-qa.md`, "Rollback"); each guide says what can be taken back at its own
   step. No closed ticket of the audit had to be taken back.
-- **Approved and not built: 33; proposed: 37** (30 wait for the
+- **Approved and not built: 32; proposed: 37** (30 wait for the
   owner). `docs/HANDOFF.md`, "Start here", lists them in the order to build them.
 
 ## 6. Across the teams
@@ -205,7 +205,7 @@ The brief's ten gates for the documents:
 | Outside this count | the seat probe and the cloud machines: about 3.9M by their own figures [E] |
 | What is left | not known [U]. From the owner's last reading (67% at 556.70M of this count with the one-hour cache at 2) and the steps between the readings, the count of Dec 31, 09:17 UTC stands at about 70% to 72% of the week [E] |
 | By phase | `levers-end.md`, section 7: by what the agents did [V], and by the brief's phases [E] |
-| Verified decisions for each million weighted tokens | changes alone 0.26; with the findings at least 0.61 [V] |
+| Verified decisions for each million weighted tokens | changes alone 0.26; with the findings at least 0.62 [V] |
 | The marks | 150M, 300M and 450M were each reported to the owner when passed. The owner lifted the first stop (O25), set the end at 90% of the estimate (O28), and on Dec 31 let the run go to the end of the week's allowance (O96) |
 | Money | none stated: no bill was read. The dollar figures in `agents/results/rounds.md` are earlier rounds' own records |
 
@@ -341,11 +341,12 @@ about $71 with interviewers and caretakers. The other way: Haiku at high effort,
 three games first and is measured; the other fifteen wait for a second yes. The words each yes must hold, what
 must be true before it and what stops the test are in `player-round-request.md`.
 
-The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions of its own before it starts.
+The next session's prompt (`docs/NEXT_SESSION.md`) asks ten opening questions of its own before it starts
+(`owner-questions-4.md` was stored when they were eight).
 
 ## 11. The handoff
 
-- **Completed.** 148 tickets closed; the register of the fifteen paths; the registry of every team and
+- **Completed.** 149 tickets closed; the register of the fifteen paths; the registry of every team and
   subsystem; the two sets of documents; the request for a first small play test; five landings on `dev`, the
   fifth in two pushes (the second carries this page), and with the fifth the first landing on `master` since the
   audit began.
@@ -358,7 +359,7 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   last rows and entries, the last rebuild of the registry, of the tickets' table and of the handoff by their
   scripts, and the last count of tokens. These pages themselves are read once more before the second push
   (DOC-008; the verdicts are in its Log). No count of this session was ever compared with the account's own.
-- **Blocked.** 33 approved tickets not built before the audit's end (O60), among them TLS-130 until point 49 is
+- **Blocked.** 32 approved tickets not built before the audit's end (O60), among them TLS-130 until point 49 is
   answered, ten more until point 70 is and TLS-136 until point 75 is; players (O61); GitHub's own checks (off,
   O70).
 - **Not run.** `fleet.sh play`; any player; a release; anything on GitHub; any simulator job but the one the

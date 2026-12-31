@@ -3,7 +3,7 @@ id: DOC-051
 team: docs
 owner_team: documentation
 title: The guides say what the stored evidence cannot show, and what the tracing of the findings left over
-status: implementing
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -52,6 +52,7 @@ sentence is a fact with its source, and what a rule would have to say is left to
   document edits no record shows as read (`6be0ba49`, `c6d08474`, `a17f0343`, `e58dd02e`).
 
 ## Decided
+2026-12-31: complete. the reviewer accepts it and QA finds it ready at 68154899, with no must-fix on this ticket's files
 
 
 ## Log
@@ -73,3 +74,10 @@ sentence is a fact with its source, and what a rule would have to say is left to
 - 2026-12-31, orchestrator: review to implementing. QA's verdict: one untrue sentence in the simulator's guide, and sentences of the audit's own pages that go further than the records
 - 2026-12-31, code-reviewer: verdict fix for commit 3ab9eb337182a6bb82bde72ae273f37cbfa92b40: Review at 3ab9eb33: fix. The simulator guide's new passage holds; the audit report names a ticket, DOC-053, that this commit does not hold, and one sentence on TLS-164 overlooks QA's own Log line.
 - 2026-12-31, qa-release: verdict not-ready for commit 3ab9eb337182a6bb82bde72ae273f37cbfa92b40: QA at 3ab9eb33: not-ready; the simulator's guide and the trace table's corrections hold, but report.md now names a ticket DOC-053 that does not exist, and two pages count DOC-051's not-ready line among QA totals that leave it out; the five light checks pass.
+- 2026-12-31, orchestrator: implementing to testing. the second readers' findings are answered in 68154899
+- 2026-12-31, code-reviewer: verdict accept for commit 68154899ababf8d4c2c2eb06781d84e4657f925e: Review at 68154899: accept. The findings at 3ab9eb33 on the simulator's guide, DOC-053 and TLS-164 are answered; the balance brief's note on round 4's books is right in its figures, though it gives one of two causes.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit 68154899ababf8d4c2c2eb06781d84e4657f925e: QA at 68154899: ready; the three points are answered (the guide's commit sentences hold, the trace table matches its sources, DOC-053 now exists), the five light checks pass, and one should-fix stays in the balance guide's account of round 4's short battle books.
+- 2026-12-31, orchestrator: The lines above are the reviewer's and QA's own, read at 68154899 (the ticket's own work is in f44f3ff9, corrected in 3ab9eb33 and 68154899). The should-fix both name (round 4's battle books are short for two reasons, not one) is put right under DOC-008 in the commit after this line, which has readers of its own.
+- 2026-12-31, orchestrator: review to complete. the reviewer accepts it and QA finds it ready at 68154899, with no must-fix on this ticket's files

@@ -30,8 +30,9 @@ against the boss's strongest).
 `python3 agents/orchestrator/team_digest.py ROUND --team balance`. Its lines: the answers on the fight, the team,
 training and the pace, and the reports that hold a balance word, each as game, file and line with its first words.
 The battles are in each game's `battles.csv` (under `agents/saved_runs/`), which this command does not read. Round 4's
-are short (TLS-083 put the cause right for later rounds): a battle over in one turn got no row, so 8,788 of its 37,735
-trainer battles have none, and four boss wins are missing. Its first tries at a boss stand within that; its counts of
+are short (TLS-083 put it right for later rounds): a battle over in one turn got no row, and of two battles in one
+call only one did. So 8,788 of its 37,735 trainer battles have none (8,248 of them over in one turn), and four boss
+wins are missing. Its first tries at a boss stand within that; its counts of
 trainers and wild Pokémon fought before a boss, and those of `teams_r4.md`, read low. Play cannot show a boss fight no
 game had: the simulator does (item 3 above).
 

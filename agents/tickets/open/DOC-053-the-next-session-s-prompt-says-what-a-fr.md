@@ -3,7 +3,7 @@ id: DOC-053
 team: docs
 owner_team: documentation
 title: The next session's prompt says what a fresh copy needs, and its opening questions carry their options
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: what a rehearsal of the next se
 evidence: an analyst that knew only the repository went through the first hour of `docs/NEXT_SESSION.md` at `f44f3ff9` in a fresh shallow clone (Dec 31, 10:09 to 10:14 UTC) and reported 21 stumbles: its evidence check could not run (a cut-short history), `git config core.hooksPath` was empty, the round's script hands an agent only `question`, `rules`, `machine` and its own item's keys, no page says who writes a long paper or who audits, the opening questions have no options although the page asks for three each, and `agents/teams/README.md` says role files are read when a session starts, which the product's documentation (`code.claude.com/docs/en/sub-agents`, read the same day) and this session (types `analyst` and `artist` started by name in a process older than their files) contradict
 depends_on: -
 paths: docs/NEXT_SESSION.md, agents/orchestrator/workflows/README.md, agents/teams/README.md
-assignee: -
+assignee: orchestrator
 reviewer: -
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -57,3 +57,5 @@ decision a question.
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bs.md.
 - 2026-12-31, orchestrator: proposed to approved. documents only: it brings a page in line with what the repository and the product already hold, gives the owner's questions their options, and changes no rule, no check and no tool
+- 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. DOC-051, which held two of its files, is closed
