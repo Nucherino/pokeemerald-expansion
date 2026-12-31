@@ -89,9 +89,11 @@ builds on, last day), so an entry in which one of these was changed afterwards i
 itself. For such a kind `add` refuses a yes with no last day, one with a last day more than 7 days after its date,
 and one that carries another job's digest (`add`, `refusal`; `job_auth.py`, `until_fault`). No script knows that
 the owner said the words, or for which job: one plan's yes is written into each of its entries (`sim_jobs.py`), and
-the digest does not hold the job's id. That nobody adds a new entry with an old yes is a rule. The guard
-`approvals` names the queue's file too: a push to `dev` or `master` that changes it needs a second party's word.
-That word is asked at the push: it holds no run, and it does not check that the owner said a yes.
+the digest does not hold the job's id. That nobody adds a new entry with an old yes is a rule, with one exception:
+a standing yes, within what it covers. The owner gave one on Dec 31, 2026 for simulator jobs on the orchestrator's
+own machine, good until Jan 7, 2027 (`docs/WORKFLOWS.md`, "Balance"); that it goes into no other job is a rule too.
+The guard `approvals` names the queue's file too: a push to `dev` or `master` that changes it needs a second
+party's word. That word is asked at the push: it holds no run, and it does not check that the owner said a yes.
 
 **The dashed box.** TLS-130 has the owner's yes and is not built: it waits for the owner's decision on its list of
 files (the last line of the ticket's Log). There is no other dashed box.

@@ -8,6 +8,11 @@ nothing clipped, nothing overlapping.
 2. The players' `ui` reports in `agents/results/agent_reports.md` (one upgrade suggested per stretch).
 3. `uv run agents/players/album.py --new`: what the players saw that no earlier sheet showed.
 
+**From a play round** ([the teams' guide](README.md), "The cycle"):
+`python3 agents/orchestrator/team_digest.py ROUND --team ui`. Its lines: the answers on what a player saw and the
+`ui` reports, each as game, file and line with its first words. Play cannot show a screen no `ui` report names (the
+same command without `--team` lists those), and the pictures go to an inspector (items 1 and 3 above).
+
 **Propose a ticket for** clipped or overlapping text, a value with no label, a screen that needs a second look to read,
 a wish many players share (give the count in `seen`).
 

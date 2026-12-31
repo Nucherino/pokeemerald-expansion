@@ -22,7 +22,7 @@ picture shows what may start and where the owner's yes stands in the way:
 | a successful dry run | the queue's plan says nothing is wrong |
 | an agent's suggestion | a lead's proposal, a coder's report |
 | an earlier conversation | what you remember was said, with no record of it |
-| an allowance that is there | tokens left, or a spending approval: each job still needs its own yes |
+| an allowance that is there | tokens left, or a spending approval: each job still needs the owner's dated yes (for a simulator job on the orchestrator's own machine that can be the standing yes of Dec 31, 2026, good until Jan 7, 2027: `docs/WORKFLOWS.md`, "Balance") |
 
 ## Command or action
 

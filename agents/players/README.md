@@ -7,7 +7,7 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 |---|---|
 | `playthrough.py` | the launcher: starts a type's games, resumes them after a crash, collects reports (`--report`); `--draw FILE` takes each game's temper and way of travel from a draw; a start names `--model` and `--starters` |
 | `batch.sh`, `fleet.sh`, `keep.sh` | many games on one machine, or one machine of a fleet (`batch.sh DRAW=FILE` is `--draw`); `batch.sh` starts nothing without `MODEL` and `STARTERS`, and `END_BADGE=N` (1 to 8) ends its games at N Badges; `keep.sh` commits and pushes the backup and the reports while the games run |
-| `interview.py` | a third party that asks the running players about bosses, party and fun, about a fight only if the running session played it (checked by `tests/play/check_play.py`, check_interview; `INTERVIEW=1` with `fleet.sh play`; `--once`: one round); answers in the run's `interview.md`, cost in `../results/interview_cost.csv` |
+| `interview.py` | a third party that asks the running players one question at a time, on eight topics in turn (below), about a fight only if the running session played it (checked by `tests/play/check_play.py`, check_interview; `INTERVIEW=1` with `fleet.sh play`; `--once`: one round); answers in the run's `interview.md`, cost in `../results/interview_cost.csv` |
 | `fleet_machine.md` | the brief of the cloud session that looks after one machine of a fleet |
 | `backup.py save` / `restore` / `prune` | copy runs into `../saved_runs` (in git) and back onto a new machine; `save` leaves a saved game as it is when the run fails a check against it (which checks, and their limit: `docs/WORKFLOWS.md`, "Players"); `prune` drops the pictures and talk of runs whose round has been read |
 | `move_run.sh NAME` | put a run on the current build of the ROM |
@@ -20,6 +20,28 @@ Starts Claude sessions that play the game through the tools in `../mcp`, and loo
 | `watch_usage.sh` | not in use: it only watches a tmux session named `agents`, which no script here starts, so it ends at once. The launcher makes games wait by itself (`HOLD_FIVE`, `HOLD_WEEK` in `playthrough.py`) |
 
 How a player is briefed (what it sees, its temper, how it reports) is in `playthrough.py`, `RULES` and `TEMPERS`.
+
+**The interviewer's topics** (`interview.py`, `TOPICS`). A question is on one topic and begins with its opener.
+The owner saw this list on Dec 31, 2026 and chose all eight in turn
+([the audit's ledger](../results/audit-dec30/ledger.md), row O90).
+
+| Topic | A question begins with | Teams that read the answers |
+|---|---|---|
+| `fight` | "About the fight:" | balance |
+| `team` | "About your team:" | balance |
+| `training` | "About training:" | balance |
+| `story` | "About the story:" | story |
+| `words` | "About the words:" | text |
+| `places` | "About the places:" | maps |
+| `pace` | "About the pace:" | balance, story |
+| `looks` | "About what you saw:" | sprites, ui, maps |
+
+The script chooses the topic, the interviewer only the words. It takes the one the run has been asked least often:
+the answered questions in `interview.md`, plus those skipped while the script runs. A tie goes to the first from a
+start row that each run has by its name. `fight` can be asked only of a boss fight the running session played
+since the last question, `looks` only when it was shown pictures since then. A question that does not begin with its
+topic's opener, or asks nothing after it, is not asked. The pictures shown are listed in the run's `shown.csv`
+(`../mcp/play_tools.py` writes it, `interview.py` reads it; a stored game does not keep it).
 
 **A draw** (`python3 agents/orchestrator/draw.py ROUND --out FILE`) names every game's temper and way of travel; a game
 it does not name (another type, starter or level) is refused before any player starts. Without one they follow from type

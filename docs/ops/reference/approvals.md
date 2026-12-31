@@ -20,7 +20,7 @@ without asking" below. If in doubt, ask the orchestrator.
 | Record what may be spent | owner | `agents/config/resources.yaml`, `spending` | `agents/orchestrator/job_auth.py`, `spending_fault`: whole and covering |
 | Record a paid round (its kinds, machines and last moment) | owner, each round | `resources.yaml`, an entry of `spending.rounds` | `job_auth.py`, `rounds_fault`: whole; not that the owner said it |
 | A queue job on a cloud slot, or with model sessions | owner, each job; spending approval too | the job's `owner_yes` in the queue | `agents/orchestrator/scheduler.py`, `held` |
-| A simulator job in the queue | owner, each job | the job's `owner_yes` in the queue | `scheduler.py`, `held` |
+| A simulator job in the queue | owner: a dated yes in each job. On the orchestrator's own machine that can be the standing yes of Dec 31, 2026 (until Jan 7, 2027) written into the job; on a cloud machine, a yes of its own | the job's `owner_yes` in the queue; the standing yes also in the ledger, section 4 (O95) | `scheduler.py`, `held`: a dated yes and its last day, not whether it is a standing one |
 | Idle simulator work | owner, a list of such work | `resources.yaml`, `pool.idle_simulator_allowed` | `scheduler.py`, `held` |
 | Players through `fleet.sh play` | owner, each job; spending approval too | `agents/orchestrator/authorized_jobs.json` on `dev` | `agents/orchestrator/job_auth.py`, `authorized` |
 | Players by hand (`batch.sh`, `playthrough.py`) | owner | nowhere | no script ([the unsafe paths](unsafe-paths.md), path 2) |

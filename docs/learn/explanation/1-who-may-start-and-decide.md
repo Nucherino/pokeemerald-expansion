@@ -113,7 +113,7 @@ that paragraph word for word. That a file holds the words does not show that an 
 
 ```
 checked 9 role files (analyst, ..., team-lead) for the session tools: ...: 0 faults
-checked the settings files and 207 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
+checked the settings files and 208 scripts for a model or an effort set elsewhere, and agents/config/models.yaml against the role files, the launchers and agents/teams/README.md: 0 faults
 checked the .claude/ folders for a link, the heads of the role files for a permission mode and hooks and those of the command and skill files for allowed tools (by YAML's reader and its own), the tracked files for a second settings file, and .claude/settings.json for an empty permissions.allow and nothing else: 0 faults
 checked the tracked Python files outside app/ and beside the build's scripts in 6 folders of app/ (app, app/dev_scripts, app/tools/learnset_helpers, app/tools/mining_minigame, app/tools/misc, app/tools/wild_encounters) for a name of a module of Python 3.13's standard library: 0 faults
 checked 9 role files and agents/teams/README.md for the paragraph on commands that work through a folder: 0 faults
@@ -194,15 +194,17 @@ costs money there are more barriers, apart from the tickets:
   that the list is empty and that the approval does not cover players.
 
 How far a yes reaches differs. Every paid job is held while its entry in the queue has no dated yes. For a check
-that only runs scripts, one yes of the owner may serve many jobs. A simulator job, a job that starts players and
-a job that runs AI sessions need the owner's own yes. Of that, the scripts hold four things: such a job is held
-without a dated yes in its entry; that yes must name its last day, at most 7 days after its date; it must carry
-the queue's note of this job (TLS-131, above), which `scheduler.py add` writes; and when the job fails it is not
-tried again by itself (its kind must have `retries: 0`). They do not hold that the yes was said for this one job.
-One yes can serve every job of one plan: `agents/orchestrator/sim_jobs.py`, which cuts a simulator run into jobs,
-writes it into each entry. The queue's note of which job a yes stands in (TLS-131, above) is written for whatever
-yes `scheduler.py add` is handed. So a new entry that repeats an old yes, before its last day is over, is taken.
-That nobody does this is a rule.
+that only runs scripts, one yes of the owner may serve many jobs. A simulator job, a job that starts players and a
+job that runs AI sessions need the owner's own yes. Of that, the scripts hold four things: such a job is held
+without a dated yes in its entry; that yes must name its last day, at most 7 days after its date; it must carry the
+queue's note of this job (TLS-131, above), which `scheduler.py add` writes; and when the job fails it is not tried
+again by itself (its kind must have `retries: 0`). They do not hold that the yes was said for this one job. One yes
+can serve every job of one plan: `agents/orchestrator/sim_jobs.py`, which cuts a simulator run into jobs, writes it
+into each entry. The queue's note of which job a yes stands in (TLS-131, above) is written for whatever yes
+`scheduler.py add` is handed. So a new entry that repeats an old yes, before its last day is over, is taken. That
+nobody repeats one is a rule, except for a standing yes, within what it covers. The owner gave one on Dec 31, 2026,
+good until Jan 7, 2027 ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Balance"): the orchestrator writes it into each
+new simulator job on its own machine, and that it goes into no other job is a rule too.
 
 A push to `dev` or `master` that changes the queue's file asks for one more word, as for every file that
 [page 2](2-how-a-change-earns-trust.md) calls guarded: that of a **second party**, from a fixed list (the owner, a

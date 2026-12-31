@@ -20,6 +20,12 @@ against the boss's strongest).
    fights. Never while a build runs.
 4. Real first tries (tokens: ask the orchestrator): one Haiku player per type, from the beginning of the game.
 
+**From a play round** ([the teams' guide](README.md), "The cycle"):
+`python3 agents/orchestrator/team_digest.py ROUND --team balance`. Its lines: the answers on the fight, the team,
+training and the pace, and the reports that hold a balance word, each as game, file and line with its first words.
+The battles are in each game's `battles.csv` (under `agents/saved_runs/`), which this command does not read. Play
+cannot show a boss fight no game had: the simulator does (item 3 above).
+
 **Propose a ticket when** a fight is outside its band for a type in real games, or in the simulator by more than 10
 points; a team has a move it cannot learn (`python3 agents/sim/check_sets.py`); a stretch needs grinding (levels
 gained on wild Pokémon before a boss, in `gym_attempts.csv`).

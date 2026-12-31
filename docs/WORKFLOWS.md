@@ -494,13 +494,17 @@ locks"). So the `sim.py` lines below are what a job's command is made of, not li
 its `--out` and `--summary` right after `-j`, in its own folder): a typed line takes no lock of its kind, writes no
 record and asks for no yes of the owner.
 
-Each job needs the owner's dated yes with its last day. By the rule, a job on the orchestrator's own machine may
-run under a standing yes of the owner that has an end day, which the orchestrator then writes into each such job; a
-job on a cloud machine needs its own yes. No standing yes is recorded (Dec 31, 2026), so every simulator job waits
-for a yes of its own. The scripts hold a job without a dated yes, or with one that runs more than seven days after
-its date; a job for a cloud machine also waits for an entry in `spending.rounds` (none is recorded). That no line
-is typed by hand, and that a standing yes goes only into jobs for this machine, no script holds: both are the
-orchestrator's duty by rule.
+Each job needs the owner's dated yes with its last day. A job on the orchestrator's own machine may run under a
+standing yes of the owner that has an end day; a job on a cloud machine needs its own yes. On Dec 31, 2026 the
+owner gave such a standing yes for simulator jobs on the orchestrator's own machine, through the queue, good until
+Jan 7, 2027. The orchestrator writes it into each such job with the planner's options `--where here` (without it a
+job is for a pool machine), `--yes-date 2026-12-31`, `--yes-until 2027-01-07` and, for `--yes-words`, the owner's
+words as row O95 of `agents/results/audit-dec30/ledger.md` holds them. From the first moment after Jan 7 (UTC) the
+queue holds such a job; a later job needs a new dated yes, which the owner gives by renewing the standing one. The
+scripts hold a job without a dated yes, or with one that runs more than seven days after its date; a job for a
+cloud machine also waits for an entry in `spending.rounds` (none is recorded). That no line is typed by hand, that
+a standing yes goes only into jobs for this machine, and that a new yes is written only after the owner gave it, no
+script holds: all three are the orchestrator's duty by rule.
 
 - One fight: `uv run agents/sim/sim.py -j 4 --bosses ROXANNE_1 --types FIRE`. Without `--bosses`, every boss but
   the rematches; without `--types`, every type: both left out is far more than one job holds. About 60 battles a
@@ -1045,7 +1049,8 @@ in plain words; the owner's own words are kept in `agents/results/audit-dec30/le
 without the owner's approval (the brief of Dec 30, word for word)".
 
 - Running `agents/players/fleet.sh play`.
-- Starting a cloud job, a player job or a simulator job.
+- Starting a cloud job, a player job or a simulator job (for a simulator job on the orchestrator's own machine,
+  the standing yes in "Balance" is that yes while it lasts).
 - A paid trial run (the brief's "Phase 7 paid validation"): the seat probe, one real pool machine with a test job,
   one simulator job, and players only after those three passed, each on a yes of its own. A trial is a paid run
   like any other.
@@ -1215,6 +1220,16 @@ not what the stored answers give, or when their number is not the manifest's. Ro
 number, none left unread; at least 139 of the 194 answers about how a fight looked say the player did not see it (a
 session remembers only itself). Twelve questions with a scale are written down as a proposal in
 `agents/config/questions.proposed.yaml`; no script reads it and no player has been asked.
+
+**The round by team.** `python3 agents/orchestrator/team_digest.py ROUND` sorts what the round's games left
+(reports, interview answers, hints, places where the tools found no way, places entered) by team, and prints the
+counts and what no game met. It reads the round's manifest, so `aggregate.py` runs first. `--team TEAM` prints one
+team's entries, each as game, file and line; its stops are counted by place. `--out FOLDER` also writes
+`FOLDER/teams.json`, and a folder under `agents/saved_runs` or `agents/results` is refused: stored evidence is
+never added to. Without `--out` it writes nothing. An answer goes to a team by its question's opener
+(`agents/players/README.md`, "The interviewer's topics"); round 4's were asked before the openers and stand under
+no team. A report goes by its kind and by fixed words in it, so every count is a floor. What a play round gives
+each team: `agents/teams/README.md`, "The cycle".
 
 **Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets
 only two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and

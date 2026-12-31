@@ -220,6 +220,63 @@ they grow ([`../work/README.md`](../work/README.md)). A file under `agents/resul
 change once it is on `dev` (`tests/evidence_check.py`), so nothing that is still being written goes there. When the
 round ends the orchestrator moves the papers to `agents/results/ROUND/` in one commit.
 
+## The cycle
+
+The order in which rounds follow one another. On Dec 31, 2026 the owner asked for rounds that work from the code
+and research alone between play rounds, and left the order to the orchestrator. Their answers of that day:
+[the audit's ledger](../results/audit-dec30/ledger.md), section 4, rows O89 to O95.
+
+1. **An idea round**: a proposal round ("A proposal round"). It works from the code, the stored evidence and
+   research, the owner's teams side by side; nothing is built, and no player and no simulation runs in it.
+2. **The owner picks.** The proposals are tickets in the state `proposed`; a ticket is built only after its dated
+   yes.
+3. **The build**: "A round", steps 4 to 6. One team at a time.
+4. **The simulator**, on what changed for a boss. Every simulation is a job of the queue. On the orchestrator's own
+   machine it runs under the owner's standing yes of Dec 31, 2026, good until Jan 7, 2027 and renewed by the owner
+   after that; a job on a cloud machine needs its own yes ([`docs/WORKFLOWS.md`](../../docs/WORKFLOWS.md),
+   "Balance").
+5. **A play round**, on the owner's yes for that round. The default sizes the owner chose: a small one after each
+   batch of changes (18 games, one a type), the full one (126 games, as round 4 ran) only before a release; the
+   owner can name another size each time.
+6. **Each team reads its part**, scripts first: `python3 agents/orchestrator/aggregate.py ROUND`, then
+   `python3 agents/orchestrator/digest.py ROUND`, then `python3 agents/orchestrator/team_digest.py ROUND`, and the
+   same with `--team TEAM`; the picture sheets go to an inspector. The next idea round's audit starts from these. A
+   lead starts from the digests and opens the lines they point to, not the games' raw logs.
+
+- **Beside a play round only reading and research run**; proposals wait until each team has read its part of the
+  play round (the owner, Dec 31, 2026). Nothing is built while one runs, and the ROM is never rebuilt while a
+  player, a story check or a simulation runs ([`CLAUDE.md`](../../CLAUDE.md), rule 2).
+- **No second play round before the teams have read the first**: the orchestrator's order of work, which the owner
+  can change.
+- **Every round starts on the owner's word.** A play round needs a yes of its own, and so does a simulator job on a
+  cloud machine.
+
+**What a play round gives each team, and what it cannot.** The interviewer's topics are those
+`agents/orchestrator/team_digest.py` sends to the team; "answers" are the answers on them.
+
+| Team | A play round gives it | It cannot give | Interviewer's topics |
+|---|---|---|---|
+| balance | answers; reports with its words; every battle, in each game's `battles.csv` | a boss fight no game had: the simulator | the fight, your team, training, the pace |
+| bugs | the reports of kind `bug`, each with its picture and the save of its moment | a fault no player met or noticed: the tests and the story check | none |
+| ui | answers; the `ui` reports (one asked for at each Badge) with their pictures | a screen no `ui` report names: `team_digest.py ROUND` lists those | what you saw |
+| text | answers; reports with its words; the album's sheets of text boxes for an inspector | a line no game showed: nothing lists them | the words |
+| animation | nothing on motion: the script lists reports with its words (round 4: one), but players see still pictures, so none speaks for or against an animation | all of it: it works from its own sheets and an inspector | none |
+| sprites | answers; reports with its words; the album's sheets of Pokémon and bosses for an inspector | a Pokémon no game met | what you saw |
+| story | answers; every line of `hints.md`; reports with its words, reviews among them | what no game reached | the story, the pace |
+| maps | answers; where players asked the way (`hints.md`) and the tools found none (`stops.log`); reports with its words; the album's sheets of places for an inspector | a map no game entered: `--team maps` only names it | the places, what you saw |
+| docs | nothing | all of it: it works from the diff | none |
+| tools | `stops.log`, counted by place | a fault that stopped no game: the tools' own checks | none |
+| release | nothing | all of it | none |
+
+The answers come only where the round runs an interviewer (`INTERVIEW=1`); round 4's were asked before the topics'
+openers and stand under no team. Reports reach balance, story, text, maps, sprites and animation by fixed words in
+them, so every count is a floor. A stored game does not keep its album's pictures: the sheets
+(`uv run agents/players/album.py`) are made on the machine that played, while it lives.
+
+Two tickets are approved for the next session and not built: TLS-263 (a Badge's review looks through one team's
+eyes in turn, and a report can name its team) and TLS-264 (a play round asks the questions its idea round left
+open).
+
 ## Rules that keep the cost down
 
 1. **Scripts before agents.** The simulator, the tests, the story check and the picture sheets cost nothing. An agent is for judgement only.

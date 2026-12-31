@@ -15,7 +15,7 @@
 # check takes its settings as NAME=value words after the mode (or the environment), these names only: TYPES TAG MODEL
 # EFFORT LEVELS STARTERS J STOP_AT GAME_KTOKENS HOLD_FIVE HOLD_WEEK TRAVEL INTERVIEW BOSSES. Any other ends it with 2.
 #   TRAVEL=mixed: half the games walk past the trainers (explorers), half fly first on far trips (flyers); playthrough.py, travel()
-# INTERVIEW=1: one interviewer a machine asks the running players about bosses, party and fun (interview.py).
+# INTERVIEW=1: one interviewer a machine asks the running players one question at a time, on eight topics in turn (interview.py).
 # The session that started the fleet collects both: git fetch, checkout of saved_runs and results/fleet, backup.py restore, --report.
 cd "$(dirname "$0")/../.." || exit 1
 mode=$1; [ $# -gt 0 ] && shift

@@ -29,7 +29,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 ROUNDS = "agents/results/rounds"
 LINE = re.compile(r"- \[(\d+):(\d\d), (\d+) badges?\] Q: (.*?) \| A: (.+)")
-# The five things the interviewer's brief covers (agents/players/interview.py), by words a question of that kind uses.
+# Five themes of the interviewer's questions as they were asked up to round 4, by words a question of that kind uses. From
+# the eight topics on (agents/players/interview.py, TOPICS) an answer is sorted by its question's opener: team_digest.py.
 THEMES = {
     "boss fight": r"too hard|too easy|\bfair(ness)?\b|unfair|difficult|\bspike|challeng|how hard|as hard|pressure|in doubt|one-sided|\bloss(es)?\b|\blost\b"
                   r"|\blosing\b|how did .{0,100}\bgo\b|play(ed)? out|compare with what you expected|strength compare",

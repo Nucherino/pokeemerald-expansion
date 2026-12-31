@@ -7,6 +7,12 @@
 2. `docs/STORY.md`: what each scene should say, in play order.
 3. The players' reports that quote a line.
 
+**From a play round** ([the teams' guide](README.md), "The cycle"):
+`python3 agents/orchestrator/team_digest.py ROUND --team text`. Its lines: the answers on the words and the reports
+that hold a text word (a typo, a text box, an overflow), each as game, file and line with its first words. Play
+cannot show a line no game showed: the story check's sheets (item 1 above) hold its scenes. How a shown line sat
+in its box is for an inspector: `uv run agents/players/album.py --kinds text`, on the machine that played.
+
 **Where the words live.** The mentor: `app/dev_scripts/monotype_mentor_text.py`. Bosses, the rival, Wally, people's type
 lines, the villains' scenes: `app/dev_scripts/monotype_boss_text.py`. A coder edits there and runs the script (on a ticket; a
 lead changes nothing under `app/`); nobody edits the generated header or `scripts.inc`.
