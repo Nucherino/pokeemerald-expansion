@@ -3,7 +3,7 @@ id: DOC-039
 team: docs
 owner_team: documentation
 title: The prompt for the next session, on the owner's own draft
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the owner's words of Dec 30, 20:21 UTC (the ledger, section 4, O86: he
 depends_on: -
 paths: docs/NEXT_SESSION.md, docs/README.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -62,3 +62,8 @@ start the next session with one sentence that points to it.
 - 2026-12-31, orchestrator: The line above is the reviewer's own (a code-reviewer that wrote none of it read the prompt against the owner's draft, the ledger and the repository: four must-fix, six should-fix, four notes and five places a fresh session would stumble). All are taken in by the orchestrator: opening question 2 no longer asks what the owner decided on Dec 30 (the three held tickets come first, before a player round is asked for; TLS-136 with the next change of the simulator) and asks only whether research may run beside them; the order of rounds is named as the orchestrator's, at the owner's request, and "no second play test before the teams have read the first" as the orchestrator's order of work; the launch line keeps the draft's high effort (the seat's line in agents/config/models.yaml leaves the effort to the session); the draft's limit on spending is back in the owner's words; the print of the bosses' real teams is the orchestrator's to run, after a build, never an agent's (it plays the game in an emulator); the sentence on TLS-181 cites that ticket's Log, which now says it; no simulator job is queued in this phase before opening question 7 is answered; the planning numbers name their source or are called a guess; the team digest's nine teams are listed; `dev` is said to hold everything only once the last landing is there; TLS-156 is the saving only; the audit's validation runs are named by their file; ROUND is explained at its first use and for a play round; a fresh checkout's missing build has its own sentence; the interviewer runs only in a round that asks for one. Two of its notes are answered by the audit's last steps, not by this file: the lines of CLAUDE.md the prompt leans on (teams side by side in a proposal round; makers credited) land with it (DOC-036), and docs/HANDOFF.md is rewritten at the end. `python3 tests/docs_check.py`: 91 documents checked, 0 missing paths, 0 stale commands.
 - 2026-12-31, code-reviewer: verdict fix for commit e70815ea07fcc37a83e92e410616209284c98f1e: Second look at DOC-039 at e70815ea: fix; the earlier points are put right; one budget sentence is not the owner's wording, and the cited ledger counts are not yet in section 8.
 - 2026-12-31, orchestrator: The line above is the reviewer's own (the same code-reviewer, its second look). Both points and its note are taken in by the orchestrator: the budget's limit is the draft's own ("do not spend without improving decision quality"), and the list of differences says that the draft's remark about the following week ended with that window; the ledger's section 8 now holds the counts the prompt cites (ten agents and runs of Dec 31, each by the tool's own figure), and the prompt's range for a reviewer is the ledger's (43,000 to 162,000 at its first look); the sentence on a fresh checkout names the emulator's setup command as well (`docs/WORKFLOWS.md`, "Set up a machine").
+- 2026-12-31, code-reviewer: verdict accept for commit 2aab8dd53bc46d29da841160b618d882e8ef10c4: Third look at DOC-039 at 2aab8dd5: accept; the budget limit is the draft's own, the cited counts are in the ledger's section 8, the build sentence names the emulator's setup, and docs_check passes.
+- 2026-12-31, orchestrator: The line above is the reviewer's own (the same code-reviewer, its third look). `python3 tests/docs_check.py` at 2aab8dd5, the orchestrator's run: 91 documents checked, 0 missing paths, 0 stale commands; `python3 tests/evidence_check.py`: 0 changed or missing (the ledger gained a table; nothing stored on `dev` changed). A slip of the orchestrator's, for the audit's list: the commit of the second corrections was first made with the ticket's lines alone, because the script that writes the corrections had stopped at its first replacement and the commands after it ran on; it was seen at once in the commit's list of files, the corrections were made, and the unpushed commit was made again with them (2aab8dd5 is that commit).
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. written by the orchestrator, read three times by a code-reviewer that wrote none of it; accepted at 2aab8dd5
+- 2026-12-31, orchestrator: testing to review. accepted by its reviewer at this commit; QA reads it with the batch
