@@ -6,7 +6,7 @@ title: The evidence check after the audit: the audit's five lines go, and a file
 status: proposed
 resume: -
 priority: normal
-needs_owner: no
+needs_owner: yes
 owner_yes: -
 size: small
 seen: 1
@@ -50,3 +50,5 @@ deleted and a linked file. One sentence of the tests guide if its row names the 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.
 - 2026-12-31, orchestrator: From QA N (Dec 31, at f59783a3), on TLS-219's entry: 'The brief is now not held at all: any later edit passes, not only deletion, a link or another mode. A PINNED entry would hold the corrected bytes.' (made-up repositories: the brief changed, deleted, linked, mode 755, renamed or made a folder gave exit 1 before and exit 0 now.) For this ticket's builder: whether the corrected file is held to its bytes again is inside what this ticket decides for a file that may differ.
+- 2026-12-31, orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2026-12-31, orchestrator: Dec 31: marked as needing the owner. It changes a check script (tests/evidence_check.py), and a follow-up that changes a check waits for the owner (CLAUDE.md, 'Who decides'). A reviewer found (second look of Dec 31) that TLS-272, filed on Dec 31 as needing the owner, asks for the first half of this ticket again while this one said no owner was needed: a slip of the orchestrator's, which filed TLS-272 without finding this ticket. TLS-272 is rejected as the same change; the owner's point 66 names this ticket.

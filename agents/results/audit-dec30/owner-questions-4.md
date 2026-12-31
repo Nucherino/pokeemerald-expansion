@@ -214,11 +214,14 @@ when the next session reaches that step of the cycle.
 - Whether the two branches the audit no longer needs are gone from GitHub is said in the audit's report; if
   GitHub refused the session, they are the owner's to delete.
 
-**66. The evidence check's lines for this audit's own pages (TLS-272).** `tests/evidence_check.py` lets five
-pages of this folder differ from what `dev` holds (`ledger.md`, `plan.md`, `registry.md`, `risks.md`,
-`baseline/tests.md`), under the comment "These lines go when that audit ends". Taking them out changes a check
-script, so it waits for the owner, and the push needs a second party's word. Until then a later session could
-change those five pages and the check would say nothing. A is heavily recommended.
+**66. The evidence check after the audit (TLS-250).** `tests/evidence_check.py` lets five pages of this folder
+differ from what `dev` holds (`ledger.md`, `plan.md`, `registry.md`, `risks.md`, `baseline/tests.md`), under the
+comment "These lines go when that audit ends". Taking them out changes a check script, so it waits for the
+owner, and the push needs a second party's word. Until then a later session could change those five pages and
+the check would say nothing. The same ticket makes one more thing stricter: a file that may differ must still be
+there as a plain file. (The ticket was first filed as one the orchestrator could approve, and the five lines a
+second time as TLS-272; a reviewer found both, TLS-272 is rejected, and TLS-250 waits for the owner.) A is
+heavily recommended.
 - A: yes: the five lines go with the next session's first landing, built by a coder with a reviewer and QA;
   from then on the audit's pages are held like every other stored file.
 - B: the lines stay until the first round after the audit has ended, so that a late correction of the audit's
@@ -233,3 +236,13 @@ keeping them closed; a reader in a hurry may not. Only the owner changes that fi
 - A: the line gains "and it holds whatever else this file says", with the next session's first landing.
 - B: "tool fixes" in the line above gains "(the list below comes first)".
 - C: no change.
+
+**68. The lines of `CLAUDE.md` committed on Dec 31.** The owner chose three changes on Dec 31 at 03:18 UTC (O88:
+rounds that only read and propose may run side by side; new maps need the owner's yes; a maker of public work is
+credited). The exact lines were shown in the chat at 04:33 and committed at 05:49 (`fc10efef`); no answer of the
+owner's came in between. A reviewer and QA found them true to the repository and to the owner's rows. One line
+among them is not one of the three: "The order of rounds is in `agents/teams/README.md`, "The cycle"." It adds no
+rule: it says where the cycle the owner asked for on Dec 31 (O89 to O95) is written. A is heavily recommended.
+- A: the lines stay as committed.
+- B: the pointer to the cycle is taken out again; the cycle stays in the teams' guide.
+- C: the owner gives other words for any of the lines, and the next session commits those.

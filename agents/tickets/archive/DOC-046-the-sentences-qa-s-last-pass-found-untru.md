@@ -3,7 +3,7 @@ id: DOC-046
 team: docs
 owner_team: documentation
 title: The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages
-status: testing
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of the audit's last batch at 7f5a8d94 on Dec 31 (seven QA agents an
 depends_on: -
 paths: docs/ops/reference/frozen-surfaces.md, docs/ops/how-to/15-verify-a-frozen-surface.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/reference/approvals.md, docs/ops/diagrams/3-who-may-start-what.md, docs/ops/reference/lock-states.md, docs/ops/how-to/04-assign-a-builder.md, docs/WORKFLOWS.md, docs/README.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/learn/explanation/2-how-a-change-earns-trust.md, agents/work/README.md, agents/teams/README.md, agents/orchestrator/WORKER.md, agents/orchestrator/workflows/README.md, docs/ops/README.md, docs/learn/diagrams/1-the-parts.md, docs/learn/diagrams/4-locks-and-failures.md, agents/tickets/README.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/how-to/02-create-a-ticket.md
 assignee: doc-keeper-230
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -50,6 +50,7 @@ these documents changes; no script changes.
 - The two sets of guides still do not link into each other.
 
 ## Decided
+2026-12-31: complete. QA's ready at 645e9a4e (Dec 31) after the reviewer's accept at 1ec95ec6; no must-fix; three should-fix points filed as DOC-048.
 
 
 ## Log
@@ -61,3 +62,9 @@ these documents changes; no script changes.
 - 2026-12-31, code-reviewer: verdict fix for commit 507b5b84b5524fffdcb42eaca92b53c317e572a8: Review of DOC-046 at 507b5b84: fix; diagram 3 says every players' job's yes is in its queue entry (the play line reads authorized_jobs.json); docs/README.md gives each owner team a lead (documentation and qa have none). 15 points addressed, 4 checks pass.
 - 2026-12-31, orchestrator: paths set to 'docs/ops/reference/frozen-surfaces.md, docs/ops/how-to/15-verify-a-frozen-surface.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/reference/approvals.md, docs/ops/diagrams/3-who-may-start-what.md, docs/ops/reference/lock-states.md, docs/ops/how-to/04-assign-a-builder.md, docs/WORKFLOWS.md, docs/README.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/learn/explanation/2-how-a-change-earns-trust.md, agents/work/README.md, agents/teams/README.md, agents/orchestrator/WORKER.md, agents/orchestrator/workflows/README.md, docs/ops/README.md, docs/learn/diagrams/1-the-parts.md, docs/learn/diagrams/4-locks-and-failures.md, agents/tickets/README.md, docs/ops/how-to/08-stage-a-zero-cost-change.md, docs/ops/how-to/02-create-a-ticket.md' (it was 'docs/ops/reference/frozen-surfaces.md, docs/ops/how-to/15-verify-a-frozen-surface.md, docs/ops/how-to/14-escalate-owner-gated-work.md, docs/ops/reference/approvals.md, docs/ops/diagrams/3-who-may-start-what.md, docs/ops/reference/lock-states.md, docs/ops/how-to/04-assign-a-builder.md, docs/WORKFLOWS.md, docs/README.md, docs/learn/explanation/1-who-may-start-and-decide.md, docs/learn/explanation/2-how-a-change-earns-trust.md, agents/work/README.md, agents/teams/README.md, agents/orchestrator/WORKER.md, agents/orchestrator/workflows/README.md').
 - 2026-12-31, orchestrator: The line above is the reviewer's own (a code-reviewer that wrote none of it). Its two must-fix points, its two should-fix points and its notes are put right in 1ec95ec61638ae2596d07dd3884356731bea94c9 by the orchestrator (not the writer, not the reviewer): a players' job's yes is in the authorized jobs file; a lead for each owner team that has one; who says yes for a stored file; guide 15's row in the index; two more glossary lines on a round; the gate's guard on app/Makefile. With them, found by this reviewer and by DOC-036's: six lists that repeat who decides now name new maps, as CLAUDE.md does since Dec 31; the commands document says what the fleet check typed by hand starts. Six files were added to the ticket's paths for it. A second look and QA follow.
+- 2026-12-31, code-reviewer: verdict accept for commit 1ec95ec61638ae2596d07dd3884356731bea94c9: Second look at DOC-046 at 1ec95ec6: accept; the pass's points are put right and the checks pass. Left: diagram 3 omits a queued players job's own queue yes; the approvals row names only stored files; docs/ARCHITECTURE.md:58, outside the paths, still lacks new maps.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. the reviewer's second look accepts the corrections at 1ec95ec6 (Dec 31)
+- 2026-12-31, qa-release: verdict ready for commit 645e9a4e00a38ddf987b563afdf37fc8027b5f7b: QA of DOC-046 at 645e9a4e: ready; 15 points and reviewer findings addressed, checks as claimed, no rule found looser. Should-fix: approvals.md:31 says nothing of the owner for hashed files; diagram 3:69 gives a queued players job's yes only one of its two places.
+- 2026-12-31, orchestrator: The two lines above are the reviewer's and QA's own words (Dec 31). No must-fix. Their three should-fix points (the approvals row says nothing of the owner for the simulator's hashed files; diagram 3 gives a queued players' job's yes one of its two places; the picture in docs/ARCHITECTURE.md, outside this ticket's paths, leaves out new maps) go to a ticket of their own, DOC-048, so that this ticket's files stay as the reviewer and QA read them. QA's note on guide 08 (its first condition still reads as the audit's freeze) errs on the strict side and is not acted on.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 645e9a4e (Dec 31) after the reviewer's accept at 1ec95ec6; no must-fix; three should-fix points filed as DOC-048.

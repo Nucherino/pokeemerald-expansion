@@ -3,7 +3,7 @@ id: TLS-272
 team: tools
 owner_team: engineering
 title: The evidence check holds the audit's five working pages still, now that the audit has ended
-status: proposed
+status: rejected
 resume: -
 priority: normal
 needs_owner: yes
@@ -42,7 +42,9 @@ a check script: the owner's yes first (`CLAUDE.md`, "Who decides"), and the push
 - The test of the list in `tests/tools_check.py` names the entries that are left, and fails with the old list.
 
 ## Decided
+2026-12-31: rejected. the same change as the first half of TLS-250, which was filed first (found by a reviewer on Dec 31); TLS-250 now needs the owner, and point 66 names it
 
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bk.md.
+- 2026-12-31, orchestrator: proposed to rejected. the same change as the first half of TLS-250, which was filed first (found by a reviewer on Dec 31); TLS-250 now needs the owner, and point 66 names it

@@ -3,7 +3,7 @@ id: DOC-036
 team: docs
 owner_team: engineering
 title: CLAUDE.md after the audit: the lines the owner approved on Dec 30
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -47,6 +47,7 @@ It changes the project's first instructions: the owner's yes, given on the diff.
 - Each line left out is named in `docs/HANDOFF.md` with the ticket it waits for.
 
 ## Decided
+2026-12-31: complete. QA's ready at 645e9a4e (Dec 31) after the reviewer's accept at fc10efef; CLAUDE.md is unchanged since; the record's gap on the Dec 31 lines is written in the Log and put to the owner as point 68.
 
 
 ## Log
@@ -61,3 +62,6 @@ It changes the project's first instructions: the owner's yes, given on the diff.
 - 2026-12-31, orchestrator: The line above is the reviewer's own (a code-reviewer that wrote none of it): the two diffs the owner was shown give the committed file byte for byte, and every ticket a line leans on is complete. Its should-fix is about this Log: an earlier line here said the pointer line 'says that the list holds whatever else this file says'; the committed line does not say that. It says where the list is, as the owner was shown it, and only the owner changes it: the half sentence is point 67 of agents/results/audit-dec30/owner-questions-4.md. Its notes: the lists in other documents that repeat who decides now name new maps too (commit 1ec95ec6, under DOC-046); the fleet check typed by hand is said in the commands document (the same commit) and is the owner's open point 59.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: testing to review. committed as fc10efef, as the owner was shown it; the reviewer's accept is for that commit; QA reads it at the tip
+- 2026-12-31, qa-release: verdict ready for commit 645e9a4e00a38ddf987b563afdf37fc8027b5f7b: QA of DOC-036 at 645e9a4e: ready; lines agree with repo and owner rows; ticket tool and no-import test behave as said. Should-fix: no stored owner answer to the Dec 31 lines shown; ARCHITECTURE.md:58 omits new maps. Note: fleet-check needs no own yes (point 59).
+- 2026-12-31, orchestrator: The line above is QA's own (Dec 31). On its first should-fix, what the record shows: the three changes of Dec 31 were chosen by the owner at 03:18 UTC (the ledger's row O88); the exact new lines (those three, the pointer of O69 and one pointer to the order of rounds, which is not one of the three) were written at 04:23, shown to the owner in the chat at 04:33 (O11: each diff shown before it is committed) and committed at 05:49 as fc10efef. No message of the owner's came between 04:33 and the commit; the owner's last message before it was of 04:18. So the three changes rest on O88, the diff of Dec 30 on O48 and O69, and the pointer to the order of rounds on no answer of its own: it is put to the owner as point 68 of owner-questions-4.md, with the choice to take it out. The second should-fix (docs/ARCHITECTURE.md) goes to DOC-048.
+- 2026-12-31, orchestrator: review to complete. QA's ready at 645e9a4e (Dec 31) after the reviewer's accept at fc10efef; CLAUDE.md is unchanged since; the record's gap on the Dec 31 lines is written in the Log and put to the owner as point 68.

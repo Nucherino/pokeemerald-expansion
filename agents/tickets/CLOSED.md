@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (395)
+## Complete (397)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -12,6 +12,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-168](archive/TLS-168-the-cost-count-takes-each-message-once-a.md) | tools | engineering | The cost count takes each message once, also when an agent was asked again | high | 2 | small |  | coder-39 | code-reviewer |
 | [TLS-198](archive/TLS-198-a-players-job-that-fails-at-its-start-wh.md) | tools | engineering | A players job that fails at its start: whether the queue tries once more, and what the second try may meet | high | 2 | normal | **yes** 2026-12-30 | coder-158 | code-reviewer |
 | [DOC-040](archive/DOC-040-the-cycle-of-idea-rounds-and-play-rounds.md) | docs | documentation | The cycle of idea rounds and play rounds, and what a play round gives each team | high | 1 | normal |  | doc-keeper-227 | code-reviewer |
+| [DOC-046](archive/DOC-046-the-sentences-qa-s-last-pass-found-untru.md) | docs | documentation | The sentences QA's last pass found untrue or unclear in the two guides and the teams' pages | high | 1 | normal |  | doc-keeper-230 | code-reviewer |
 | [TLS-097](archive/TLS-097-worktree-sh-refuses-a-rom-that-still-hol.md) | tools | engineering | worktree.sh refuses a ROM that still holds a deleted source | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-098](archive/TLS-098-a-refused-run-folder-has-a-time-limit-an.md) | tools | engineering | A refused run folder has a time limit and a failure state; no job retries without end | high | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-099](archive/TLS-099-fleet-sh-play-starts-players-only-for-a.md) | tools | engineering | fleet.sh play starts players only for a validated, authorized job | high | 1 | normal |  | orchestrator | code-reviewer |
@@ -77,6 +78,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-030](archive/DOC-030-the-check-machine-s-brief-and-the-landin.md) | docs | documentation | The check machine's brief and the landing's steps, after the first run on real machines | normal | 1 | small |  | doc-keeper-84 | code-reviewer |
 | [DOC-033](archive/DOC-033-the-pool-machine-s-brief-sends-no-messag.md) | docs | engineering | The pool machine's brief sends no message: its branch is the report | normal | 1 | small |  | doc-keeper-117 | code-reviewer |
 | [DOC-035](archive/DOC-035-the-rules-the-owner-settled-on-dec-30-wr.md) | docs | engineering | The rules the owner settled on Dec 30, written where each lives | normal | 1 | normal |  | doc-keeper-147 | code-reviewer |
+| [DOC-036](archive/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-041](archive/DOC-041-the-picture-of-the-rounds-shows-the-cycl.md) | docs | documentation | The picture of the rounds shows the cycle, an idea round and what each team reads from a play test | normal | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
@@ -402,11 +404,12 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [UI-029](archive/UI-029-summary-info-page-stray-stat-names-drawn.md) | ui | art | Summary INFO page: stray stat names drawn across the page header (seen once) |  | 1 | small |  |  |  |
 | [UI-031](archive/UI-031-totem-den-its-own-small-map-entered-thro.md) | ui | art | Totem Den: its own small map, entered through a gap in the trees on Route 118 |  | 1 | hard |  |  |  |
 
-## Rejected (21)
+## Rejected (22)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-236](archive/TLS-236-one-test-of-the-locks-fails-whenever-an.md) | tools | engineering | One test of the locks fails whenever an emulator that no lock holds runs on the machine | high | 2 | small |  | coder-193 |  |
+| [TLS-272](archive/TLS-272-the-evidence-check-holds-the-audit-s-fiv.md) | tools | engineering | The evidence check holds the audit's five working pages still, now that the audit has ended | normal | 1 | small | **yes** |  |  |
 | [BAL-011](archive/BAL-011-gyms-4-and-5-flannery-and-norman-sit-abo.md) | balance | balance | Gyms 4 and 5: Flannery and Norman sit above or below target by matchup |  | 190 | normal | **yes** |  |  |
 | [UI-018](archive/UI-018-bag-the-other-pockets-are-only-tiny-unla.md) | ui | art | Bag: the other pockets are only tiny unlabelled icons |  | 53 | normal | **yes** |  |  |
 | [UI-020](archive/UI-020-battle-how-well-a-move-works-shows-only.md) | ui | art | Battle: how well a move works shows only as a small arrow for the chosen move |  | 47 | normal | **yes** |  |  |

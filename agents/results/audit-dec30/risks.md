@@ -1,4 +1,4 @@
-# The fifteen unsafe paths: where each stands on Dec 30
+# The fifteen unsafe paths: as read on Dec 30, and where each stands at the audit's end
 
 The list is the one in `agents/results/implementation-status.md`, section 5 (Dec 29). Each path was read again at
 the commit on `master` (`d5928b57`) by an auditor that built none of it, and its status was then attacked by a
@@ -7,16 +7,14 @@ verifier that neither built nor audited it. Their full results: `audit/engineeri
 How to read a row. **Status** is what the auditor showed and the verifier confirmed at that commit: `open`,
 `partly held` or `held`. **Held today by** and **Gap** describe that commit too, the repository before this
 audit's tickets: where a ticket has closed a gap since, the gap's row still says what was read then, and
-**Since** says what changed. **Since** is what this audit's tickets changed afterwards, on the audit's branch,
-with the time it was written. Since the first landing (Dec 30, 11:29 UTC) `dev` holds what was merged up to
-`1d7ffb0a`, so every ticket a **Since** row written before 09:00 UTC calls complete is on `dev`; what closed
-later comes with the next landings, and none of it is on `master` yet. A ticket called complete there was built,
-reviewed by an agent that did not build it and found ready by QA. **Tickets** gives each ticket's state when
-**Since** was last written. **Likelihood** is the auditor's. **Owner** says whether closing it needs the owner's decision.
-**Disposition** is what this audit does about it: `built` (a ticket of this audit closes or narrows it),
-`proposed` (a ticket is filed and waits), `accepted` (a known limit that no script can close), `blocked`.
-Every statement here is [VERIFIED] by the lines or the command named in the audit's results unless it says
-otherwise.
+**Since** says what changed. **Since** is what this audit's tickets changed afterwards, with the time it was
+written, and **Tickets** gives each ticket's state at that time, read from the tickets' files. A ticket called
+complete there was built, reviewed by an agent that did not build it and found ready by QA; what `dev` and
+`master` hold of it is said in one place, `docs/HANDOFF.md`. **Likelihood** is the auditor's. **Owner** says
+whether closing it needs the owner's decision. **Disposition** is what this audit did about it: `built` (a
+ticket of this audit closes or narrows it), `approved` (decided, and by the owner's words not built in this
+audit), `accepted` (a known limit that no script can close), `blocked`. Every statement here is [VERIFIED] by
+the lines or the command named in the audit's results unless it says otherwise.
 
 ## The register
 
@@ -33,9 +31,9 @@ otherwise.
 | Remediation | first agreed (O4): the rule replaced by the queue's one command. Decided instead (O21): both play rules removed, none added |
 | Owner | yes: given (O21, which replaces O4) |
 | Verification | the settings file read word for word; the Fleet tests of `tests/tools_check.py` |
-| Tickets | TLS-115 (the rule), TLS-121 (the approval from `dev`), TLS-132 (a bound for a game: proposed) |
-| Disposition | built: the project's settings allow no command. Not closed: a session whose own mode does not ask can still run the line, so the line's own check of an authorized job stays the gate |
-| Since (Dec 30, 08:40 UTC) | the owner decided at 07:22 UTC (the ledger, O21): both `fleet.sh play` rules go and none is added. TLS-115 is complete (built, accepted by its reviewer, found ready by QA at 08:05 UTC): the settings file holds an empty `allow` list (sha1 `b5cd898327a430f1eee888e0da1654409b0027de`), and the settings check fails for anything else in it. TLS-121 is complete: the queue's command with `--slot` reads the approval, the pool, the kinds and the retired profiles from `dev`. TLS-132 waits for the owner |
+| Tickets | TLS-115, TLS-121, TLS-132, TLS-157, TLS-216 (complete); TLS-233, TLS-243 (proposed) |
+| Disposition | built: the project's settings allow no command, and an authorized job names when its sessions stop and what one game may use. Not closed: a session whose own mode does not ask can still run the line, so the line's own check of an authorized job stays the gate |
+| Since (Dec 31, 06:24 UTC) | TLS-115 and TLS-121: as written on Dec 30 (both complete). TLS-132 is complete: an authorized players' job must name until when its sessions start (`STOP_AT`) and what one game may use (`GAME_KTOKENS`, 1 to 20000 thousand weighted tokens). TLS-157 is complete: a job may name the Badge its games end at (`END_BADGE`). TLS-216 is complete: the spending approval covers script-only checks alone; a players' job is covered only by an entry of `spending.rounds` for its round, and none is recorded, so no players' job can be written or started. Still open: nothing compares an authorized job's settings with what the owner said yes to (TLS-243, proposed, needs the owner), and a game whose own ROM is not the job's is not refused (TLS-233, proposed, needs the owner) |
 
 ### 2. The launchers under it have no check of their own
 
@@ -50,9 +48,9 @@ otherwise.
 | Remediation | `playthrough.py` and `interview.py` start a model only for an authorized job or an explicit word of the owner; a bound for one game |
 | Owner | yes: how players are started |
 | Verification | a search of the four scripts for the authorization: none |
-| Tickets | TLS-132 (proposed, needs the owner) |
-| Disposition | proposed |
-| Since (Dec 30, 07:35 UTC) | unchanged: TLS-132 is proposed and needs the owner |
+| Tickets | TLS-132, TLS-133 (complete) |
+| Disposition | built, in part: a start by hand must say what it starts; the launchers still ask for no one's yes |
+| Since (Dec 31, 06:24 UTC) | TLS-132 is complete: `playthrough.py` and `batch.sh` refuse a start that does not name the model and the starters (there is no default for either, so no bare command starts a line of games), a bound for one game can be named (`--game-ktokens`, `GAME_KTOKENS`), and a second launcher does not play, and pay for, a game that another launcher has. TLS-133 is complete: a new game on a replaced machine does not write over saved games of the same names, and a backup that fails is seen. Still open, as the audit found it: the launchers themselves ask for no authorized job, `interview.py` included, so a person at a terminal, or a session whose mode does not ask, can start players by hand. That only the orchestrator starts players, on the owner's dated yes, is a rule in words (`CLAUDE.md`, the briefs) |
 
 ### 3. Who can push `dev` can authorize; on the orchestrator's machine nothing needs pushing
 
@@ -67,9 +65,9 @@ otherwise.
 | Remediation | the approval says what it covers and until when; a pool machine reads it from `dev`; a second party for the two approval files would need GitHub's review rules |
 | Owner | yes for GitHub's rules |
 | Verification | `job_auth.py` and `run_job.py` read; the ruleset read back |
-| Tickets | TLS-108, TLS-121 (built); TLS-118 (the ruleset: complete) |
-| Disposition | built, in part; a required review on GitHub is the owner's to add |
-| Since (Dec 30, 07:35 UTC) | TLS-108, TLS-118 and TLS-121 are complete: the approval names its kinds, its machines and its end, and the scripts hold to it; a pool machine reads it from `dev` (which corrects the Status line above); `dev` and `master` refuse a force-push and a deletion. Still open: an ordinary push to `dev` by anyone with write access, a caretaker machine included, which only its brief's words stop (the caretakers' audit, G-CARE-1; TLS-141, approved, asks for a second party's word in the gate, which holds on a machine with the hook), and tampering inside a machine's own clone (TLS-149, approved) |
+| Tickets | TLS-108, TLS-118, TLS-121, TLS-131, TLS-137, TLS-141, TLS-149, TLS-216, TLS-218 (complete) |
+| Disposition | built, in part; a required review on GitHub is the owner's to add (the owner left GitHub's checks off, O70) |
+| Since (Dec 31, 06:24 UTC) | TLS-108, TLS-118 and TLS-121: as written on Dec 30 (complete). TLS-141 is complete: the push gate asks a second party's recorded word for a change of what approves paid work (the guard `approvals`: the approval's script, the queue's scripts, the settings, the list of authorized jobs, the project's settings file, the players' line and its launchers); TLS-218 (complete) adds what the players' starters load and the queue's file. TLS-131 is complete: a job's yes carries its end and a digest of the job it was given for. TLS-137 is complete: a job for players or the simulator is held unless `dev` holds its commit. TLS-149 is complete. Still open: the gate is a hook on the machine that pushes (path 4), so an ordinary push to `dev` from a checkout without the hook is accepted by GitHub, and no script can tell the owner's hand from another's |
 
 ### 4. The hook is this machine's, not GitHub's
 
@@ -84,9 +82,9 @@ otherwise.
 | Remediation | every machine's setup installs the hook and the gate says when it is missing; GitHub's workflow runs the table's checks and is required on `master` once it has been seen green |
 | Owner | yes for turning GitHub's checks on (not asked for in this audit: the owner chose check machines, O2) |
 | Verification | the hook file and the gate's first lines; `test_a_record_by_hand` |
-| Tickets | TLS-116, TLS-119 (built; the workflow is not run) |
-| Disposition | built, in part: it keeps a mistake out, not an intent, until GitHub requires a check |
-| Since (Dec 30, 08:40 UTC) | TLS-119 is complete: the workflow holds every check of the table, and its test fails for a plain edit of the workflow. The workflow has not run on GitHub. TLS-116 is complete (QA found it ready at 08:05 UTC): `agents/mcp/cloud_setup.sh` switches the hook on before the build, and a run of the checks in a checkout without the hook says so in its last line. The setup script kept with the cloud environment does not have the line yet: that change needs the owner's approval there |
+| Tickets | TLS-116, TLS-119 (complete); TLS-242 (approved, not built) |
+| Disposition | built, in part: it keeps a mistake out, not an intent; nothing on GitHub's side checks a push (the owner's choice, O70) |
+| Since (Dec 31, 06:24 UTC) | TLS-116 and TLS-119: as written on Dec 30 (complete). The setup script kept with the cloud environment installs the hook since Dec 30, about 19:53 UTC (the owner approved that change on the product's own card), so a new cloud session of this project has it. The workflow has still not run on GitHub: the owner decided to leave GitHub's checks off (O70), and the local gate and the check machines hold the rule. TLS-242 (approved, not built) gives the gate's script a word that asks for every check. Still open: `git push --no-verify`, a checkout without the hook, and a record written by hand |
 
 ### 5. A check's own script can change in the same push as what it checks
 
@@ -101,9 +99,9 @@ otherwise.
 | Remediation | a list of guarded files in the routing table; a push that changes one needs a second party's recorded word |
 | Owner | no |
 | Verification | the gate compares only a check's table entry |
-| Tickets | TLS-107 |
+| Tickets | TLS-107, TLS-125, TLS-141, TLS-147, TLS-215, TLS-218 (complete); TLS-228 (proposed) |
 | Disposition | built |
-| Since (Dec 30, 08:40 UTC) | TLS-107 is complete: four guards (`gate`, `check-scripts`, `test-folders`, `unit-tests`) ask for a second party's word before a push that changes a guarded file. TLS-147 is complete: a record the branch holds is never written over, and a word for a second pushed branch can be given (QA found its code ready, and after seven sentences of its documents were corrected, the whole at 07:53 UTC). Limits: the second party's name is typed, not proven; a record is a file anyone with the checkout can write, and the evidence check reports a changed or missing one, not one that is only added (TLS-125) |
+| Since (Dec 31, 06:24 UTC) | TLS-107 and TLS-147: as written on Dec 30 (complete). Six guards now ask a second party's recorded word: `gate`, `gate-inputs` (TLS-215, complete: the data file and the scripts that the build turns into rules or runs; the music list is left out, the owner's choice O40), `approvals` (TLS-141, complete), `check-scripts`, `test-folders` and `unit-tests`. TLS-125 is complete: the evidence check also watches what `dev` already holds. Limits, unchanged: the second party's name is typed, not proven; a guard covers the files it names, not what they import; the script that writes the reference pages is under no guard (TLS-228, proposed, needs the owner) |
 
 ### 6. GitHub's own checks have not run since Dec 25, and no branch was protected
 
@@ -118,9 +116,9 @@ otherwise.
 | Remediation | the workflow matches the table (built, not run); the owner turns Actions on, sees a green run, makes it required |
 | Owner | yes |
 | Verification | `gh api` for the runs, the ruleset and each branch's rules: `evidence/branch-ruleset.json` |
-| Tickets | TLS-118 (complete), TLS-119 |
-| Disposition | built, in part; turning the checks on is the owner's |
-| Since (Dec 30, 07:35 UTC) | TLS-118 is complete (the ruleset as read back is stored in `evidence/branch-ruleset.json`). The workflow: as in path 4. GitHub's checks stay off: turning them on is the owner's |
+| Tickets | TLS-118, TLS-119, TLS-187 (complete) |
+| Disposition | built for the branches; the checks stay off by the owner's choice (O70) |
+| Since (Dec 31, 06:24 UTC) | TLS-118 and TLS-119: as written on Dec 30 (complete); TLS-187 is complete (the workflow's test says where its two readers still differ). The owner decided on Dec 30 to leave GitHub's checks off (O70): the local push gate and the check machines hold the rule, and nothing ran on GitHub in this audit. The ruleset (no deletion and no force-push on `master` and `dev`) is unchanged |
 
 ### 7. A job is tied to a branch's name, not to a signed commit
 
@@ -135,9 +133,9 @@ otherwise.
 | Remediation | jobs that make results run only on a commit `dev` holds; a check job may name any commit, by design |
 | Owner | no for the script; yes for signed commits or reviews on GitHub |
 | Verification | the code read; no signature and no ancestry is looked at |
-| Tickets | TLS-137 (proposed), TLS-121 (built) |
-| Disposition | proposed |
-| Since (Dec 30, 07:35 UTC) | unchanged: TLS-137 is proposed |
+| Tickets | TLS-121, TLS-137 (complete) |
+| Disposition | built, in part: a paid job runs only on a commit that `dev` holds; signed commits or reviews on GitHub are the owner's |
+| Since (Dec 31, 06:24 UTC) | TLS-137 is complete: a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit (the players' kinds and the simulator's among them); a check job may name any commit, by design. Still open: nothing ties the queue's file or a commit to a trusted author, so whoever can push `dev` can queue a job (path 3) |
 
 ### 8. A yes on a queued job has no end and is not tied to the job's command
 
@@ -152,9 +150,9 @@ otherwise.
 | Remediation | the yes carries an end and a digest; no retry for paid kinds |
 | Owner | yes: a rule about paid work |
 | Verification | the probe |
-| Tickets | TLS-108 (built); TLS-131 (proposed, needs the owner) |
-| Disposition | built, in part; proposed |
-| Since (Dec 30, 07:35 UTC) | TLS-108 is complete: the spending approval has an end and names what it covers. A job's own yes still has no end: TLS-131 is proposed and needs the owner |
+| Tickets | TLS-108, TLS-131, TLS-198, TLS-216, TLS-218 (complete); TLS-239 (approved, not built) |
+| Disposition | built |
+| Since (Dec 31, 06:24 UTC) | TLS-108: as written on Dec 30 (complete). TLS-131 is complete: a yes on a job that needs the owner's own yes names its end (`until`) and carries a digest of the job it was given for (its kind, where, command, commit, ROM, round and what it builds on); a job that no longer matches its digest is held, and a paid job that failed is not started again by itself. TLS-198 is complete: a failed players' job gets no second try. TLS-216 is complete: a paid round is covered only by its own entry of the approval, with its own last moment. Still open: a hand that writes a new digest is not stopped (the guard `approvals` asks a second party's word for the queue's scripts and, with TLS-218 (complete), for the queue's file); a yes copied to another entry of the same work is not held yet (TLS-239, approved, not built) |
 
 ### 9. The locks hold what goes through them
 
@@ -169,9 +167,9 @@ otherwise.
 | Remediation | a holder's record carries the boot and the start time; a job's own record, not a typed word, ends it |
 | Owner | no |
 | Verification | two probes (an unrelated `sleep` was stopped; one program was left after `stop`) |
-| Tickets | TLS-127, TLS-113 (built); TLS-128 (proposed) |
+| Tickets | TLS-113, TLS-127, TLS-173, TLS-222 (complete); TLS-128, TLS-223 (approved, not built) |
 | Disposition | built, in part; a tool started by hand is accepted as a limit |
-| Since (Dec 30, 07:35 UTC) | TLS-113 is complete (a pool job's own record frees its slot). TLS-127 (hard) and TLS-173 are approved, not built; TLS-128 is proposed |
+| Since (Dec 31, 06:24 UTC) | TLS-113: as written on Dec 30 (complete). TLS-127 is complete: a holder's record carries the machine's boot and the program's start, so a stranger that got a job's number after a restart is not taken for the job's program, and every program of a job's session is ended with it. TLS-173 is complete. TLS-222 is complete: a `run` that cannot read or write the locks starts nothing and says so in one line, and what outlived a players' program holds the players' lock until it ends, also past the job's limit: it is named, and no script stops it. Still open: a tool started by hand takes no lock; a build by hand is not counted (TLS-128, approved, not built); the queue's tests leave empty lock files in the machine's real lock folder (TLS-223, approved, not built) |
 
 ### 10. The settings check reads names as they are written
 
@@ -186,9 +184,9 @@ otherwise.
 | Remediation | the check reads the settings files and every tracked script |
 | Owner | no |
 | Verification | four probes on a scratch copy |
-| Tickets | TLS-109 (the seats, built); TLS-135 (proposed) |
-| Disposition | proposed |
-| Since (Dec 30, 07:35 UTC) | TLS-109 is complete (the seats of Dec 29 are in force and checked). TLS-135 is proposed |
+| Tickets | TLS-109, TLS-135, TLS-188, TLS-193, TLS-230 (complete); TLS-221 (approved, not built) |
+| Disposition | built |
+| Since (Dec 31, 06:24 UTC) | TLS-109: as written on Dec 30 (complete). TLS-135 is complete: the check sees a model wherever one can be set (the project's settings files and every tracked script). TLS-188 and TLS-193 are complete: a model in a command or a skill file, a second effort in a launcher, a linked `.claude` folder, hooks in a role file's head and a key written another way are seen. Still open, small: a binary tag written with a percent escape and ways to hide the folder rule's paragraph (TLS-221, approved, not built); a file with a standard module's name beside a script the build runs (TLS-230, complete) |
 
 ### 11. The ticket tool sees one clone
 
@@ -203,9 +201,9 @@ otherwise.
 | Remediation | `check` finds what the moves refuse; a write to a shared id is refused |
 | Owner | no |
 | Verification | probes on a scratch copy of the tickets |
-| Tickets | TLS-124 (built) |
+| Tickets | TLS-124, TLS-145, TLS-171, TLS-172, TLS-179, TLS-180, TLS-217 (complete); TLS-229 (approved, not built); TLS-227 (proposed) |
 | Disposition | built, in part; two clones numbering at once is accepted as a limit of files in git |
-| Since (Dec 30, 08:40 UTC) | TLS-124 is complete (the tool's check finds what its moves refuse; it refuses to write in a linked worktree). Still open: a reviewer's or QA's verdict is a line the orchestrator types under a free name, and it names no commit (the audits, G-ORC-1 and G-QA-2): TLS-145 is being built (its builder's commit is accepted by its reviewer; not merged), TLS-171 and TLS-172 are proposed |
+| Since (Dec 31, 06:24 UTC) | TLS-124: as written on Dec 30 (complete). TLS-145 is complete: a Log line cannot pass for the tool's own, and a ticket's text holds still after the owner's yes. TLS-171 is complete: a verdict names the commit it is about, and a move rests only on a verdict that counts for the move's commit. TLS-172 is complete: the tool refuses to close a ticket that changes more than documents and records without QA's `ready`. TLS-180 and TLS-217 are complete: a recorded yes holds a ticket's title, tests and files still (the list of files may only lose entries), and the QA seat can be neither a ticket's builder nor its reviewer. Still open: a verdict is a line the orchestrator types under a seat's name, and the tool cannot show who wrote it; which stored files count as records when a ticket closes (TLS-227, proposed, needs the owner); two clones numbering at once, accepted |
 
 ### 12. The role files' withheld tools are unproven
 
@@ -220,9 +218,9 @@ otherwise.
 | Remediation | every seat is started once and asked what it is offered |
 | Owner | yes: given (O10, O18) |
 | Verification | the probe's stored answers |
-| Tickets | phase 7, step 1 |
-| Disposition | approved to run once TLS-109 is on the session's branch |
-| Since (Dec 30, 07:35 UTC) | the probe ran once, at 06:42 UTC, in a cloud session of its own (O18): each of the 25 seats was served the family and the effort of `agents/config/models.yaml`, each listed the six session tools as withheld, and none could load one (`probe/README.md`). The session that ran it has no role file and was offered the tools that start sessions and schedules: a plain cloud session, such as a check machine, is held by its brief alone (O24: after machine 1's one part everything it did is read, and the other four start only if it started nothing else). TLS-170 (the probe refuses four made-up answers) is proposed |
+| Tickets | TLS-142, TLS-170, TLS-212 (complete); TLS-181 (approved, not built) |
+| Disposition | run once on the owner's yes (O18): shown for the 25 seats on Dec 30; lists of tools for the seats that only read are approved, not built (TLS-181, the owner's O45) |
+| Since (Dec 31, 06:24 UTC) | The probe of Dec 30, 06:42 UTC: as written that day (each of the 25 seats was served the family and the effort of the settings, and none could load a withheld tool). TLS-142 and TLS-170 are complete: the probe is a script, and its check refuses made-up answers. TLS-212 is complete: every role file and the teams' guide carry the rule for a command that works through a folder (after a coder's accident on Dec 30), and the settings check faults a role file without it. TLS-181 is approved, not built: it gives each seat that only reads a list of tools, and is the first ticket of the next session. Still open: a plain cloud session (a check machine, a pool machine) has no role file and is held by its brief alone |
 
 ### 13. The simulator's own loop asks again
 
@@ -237,9 +235,9 @@ otherwise.
 | Remediation | count failures in a row, at the next change that moves the file's hash |
 | Owner | yes: the file is frozen |
 | Verification | the lines read; not run |
-| Tickets | TLS-136 (proposed, needs the owner) |
-| Disposition | proposed; frozen in this audit |
-| Since (Dec 30, 07:35 UTC) | unchanged: frozen in this audit; TLS-136 is proposed and needs the owner |
+| Tickets | TLS-213 (complete); TLS-136 (approved, not built) |
+| Disposition | approved, and by the owner's words not built in this audit (O58): with the simulator's next change |
+| Since (Dec 31, 06:24 UTC) | The owner decided on Dec 30 (O58): TLS-136 (approved, not built) is built together with the next change of the simulator that moves its fingerprint anyway. TLS-213 is complete: no tracked script may import the simulator's file (importing it starts the simulator), and a check faults one that does. The simulator's file is unchanged in this audit |
 
 ### 14. A players job through the queue is unproven
 
@@ -254,9 +252,9 @@ otherwise.
 | Remediation | the fixes below, then one measured job on the owner's yes |
 | Owner | yes: players |
 | Verification | none possible without players |
-| Tickets | TLS-129, TLS-130, TLS-131 (proposed) |
-| Disposition | blocked until the owner opens players (O12: after the probe, a pool machine and a simulator job) |
-| Since (Dec 30, 14:05 UTC) | TLS-129 is built and merged on the audit's branch (on `dev` with the third landing): `fleet.sh play` ends with the batch's failure when the batch refuses, and with 4 when the launcher is not running after the wait, so a job whose batch refused, or whose launcher is gone after the wait, is recorded as failed, where it was recorded as done (the line knows no more than that: a launcher that stays alive and starts no session still ends with success). Since TLS-198 (the owner's choice of Dec 30: no automatic second try; built on the audit's branch, on `dev` with the fourth landing) both kinds say `retries: 0`: the queue stops a failed players job and asks for a ticket. Open: four games against three counted emulators (TLS-130) and a yes without an end (TLS-131), both proposed. Players stay closed. The probe adds: a plain cloud session is offered the tools that start sessions and schedules (path 12) |
+| Tickets | TLS-129, TLS-131, TLS-132, TLS-133, TLS-157, TLS-198, TLS-216, TLS-232 (complete); TLS-130 (approved, not built); TLS-226, TLS-233, TLS-240, TLS-243 (proposed) |
+| Disposition | blocked until the owner opens players: no players' job ran in this audit (O61); the request for a first measured run is in the audit's final report |
+| Since (Dec 31, 06:24 UTC) | TLS-129 and TLS-198: as written on Dec 30 (complete). Built since: TLS-131 (complete: no second start by itself, a yes with an end), TLS-132 (complete: a bound for one game, one launcher a game), TLS-133 (complete: saved games on a replaced machine), TLS-157 (complete: a job may end its games at a Badge), TLS-216 (complete: a players' round is covered only by its own entry of the approval) and TLS-232 (complete: the play tools no longer read a saved game while the game is moving it). Four games against three counted emulators: TLS-130 is approved, not built (the owner's O49). Still true: no players' job has ever run through the queue, the kinds' minutes are placeholders, and `pool.players_run_measured` is false, so no players' job gets a pool slot before one run was measured on the owner's yes. Four follow-ups need the owner (TLS-226, TLS-233, TLS-240, TLS-243) |
 
 ### 15. A build beside a live emulator
 
@@ -271,9 +269,9 @@ otherwise.
 | Remediation | a running build is counted by the locks (TLS-128). The guard's lines are frozen: no change to `app/Makefile` in this audit |
 | Owner | yes for any further line of `app/Makefile` |
 | Verification | the lines read |
-| Tickets | TLS-128 (proposed) |
+| Tickets | TLS-128 (approved, not built) |
 | Disposition | accepted for this audit; rule 2 of `CLAUDE.md` holds it |
-| Since (Dec 30, 07:35 UTC) | unchanged: TLS-128 is proposed |
+| Since (Dec 31, 06:24 UTC) | Unchanged: the guard's lines are frozen in this audit, and TLS-128 (a running build is counted by the locks) is approved, not built |
 
 ## What the audit found beside the fifteen
 
@@ -282,16 +280,18 @@ in the fleet machine's brief does end). The ones that matter most:
 
 | Finding | Where | Ticket |
 |---|---|---|
-| A change to the emulator tools or to the story check's own script asks for neither the story check nor the checks that import it | the routing table | TLS-120 |
-| A pool machine reads the spending approval from its own checkout | `run_job.py` | TLS-121 |
-| A stranger's program can be stopped as a job's after a restart | `locks.py` | TLS-127 |
-| The evidence check watches only what existed on Dec 28 | `tests/evidence_check.py` | TLS-125 |
-| A players job that started nothing is recorded as done | `fleet.sh` | TLS-129 |
-| A new game on a replaced machine writes over the saved games of the same names | `playthrough.py`, `backup.py` | TLS-133 |
-| The board is 55 thousand bytes of closed tickets that every session reads | `ticket.py` | TLS-123 |
-| The cost table adds the tokens of all models as equal | `agent_cost.py` | TLS-126 |
+| A change to the emulator tools or to the story check's own script asks for neither the story check nor the checks that import it | the routing table | TLS-120 (complete) |
+| A pool machine reads the spending approval from its own checkout | `run_job.py` | TLS-121 (complete) |
+| A stranger's program can be stopped as a job's after a restart | `locks.py` | TLS-127 (complete) |
+| The evidence check watches only what existed on Dec 28 | `tests/evidence_check.py` | TLS-125 (complete) |
+| A players job that started nothing is recorded as done | `fleet.sh` | TLS-129 (complete) |
+| A new game on a replaced machine writes over the saved games of the same names | `playthrough.py`, `backup.py` | TLS-133 (complete) |
+| The board is 55 thousand bytes of closed tickets that every session reads | `ticket.py` | TLS-123 (complete) |
+| The cost table adds the tokens of all models as equal | `agent_cost.py` | TLS-126 (complete) |
 
 ## Summary
+
+At the audit's start (the commit on `master` named above):
 
 | Status | Paths |
 |---|---|
@@ -299,12 +299,35 @@ in the fleet machine's brief does end). The ones that matter most:
 | Partly held | 1, 13, 15 |
 | Open | 2, 3, 4, 5, 6 (the checks), 7, 8, 9, 10, 11, 12, 14 |
 
+What the audit did (Dec 31, 06:24 UTC):
+
 | Disposition in this audit | Paths |
 |---|---|
-| Built (closed or narrowed by a reviewed ticket) | 1, 3, 4, 5, 6, 8, 9, 11 |
+| Built (closed or narrowed by a reviewed ticket) | 1, 2, 3, 4, 5, 6 (the branches), 7, 8, 9, 10, 11 |
 | Run once on the owner's yes (O18) | 12 |
-| Proposed, waiting | 2, 7, 10, 13 |
-| Blocked until players are opened | 14 |
-| Accepted as a limit for now | 15 |
+| Approved, and by the owner's words not built in this audit | 13 |
+| Blocked until the owner opens players | 14 |
+| Accepted as a limit | 15 |
 
-"Built" is true when the ticket named is `complete` on the board; until then it reads "being built".
+No path is closed in full. For each, what a script holds now and what words alone still hold:
+
+| Path | A script holds | Still held by words alone, or open |
+|---|---|---|
+| 1 | the settings allow no command; the line starts only an authorized job of `dev`, with a bound for a game | a session whose mode does not ask; the job's settings carry no digest |
+| 2 | a start must name model and starters; one launcher a game | the launchers ask for no authorized job |
+| 3 | the approval names kinds, machines and an end; a second party's word for what approves paid work | an ordinary push to `dev` from a checkout without the hook |
+| 4 | every machine's setup installs the hook; the gate says when it is missing | `--no-verify`; nothing on GitHub's side |
+| 5 | six guards ask a second party's word | the second party's name is typed, not proven |
+| 6 | no force-push and no deletion on `master` and `dev` | GitHub's checks are off (the owner's choice) |
+| 7 | a paid job runs only on a commit `dev` holds | no signed commit, no trusted author |
+| 8 | a yes has an end and a digest of its job; no second start by itself | a hand that rewrites a digest |
+| 9 | a stranger is not taken for a job's program; a job's programs are ended with it | a tool or a build started by hand |
+| 10 | a model is seen wherever one can be set | two small spellings (approved tickets) |
+| 11 | verdicts name their commit; QA is asked before a ticket closes; a yes holds a ticket still | who typed a verdict |
+| 12 | the 25 seats were probed once; the probe's check refuses made-up answers | a plain cloud session has no role file |
+| 13 | no script may import the simulator's file | the worker's endless asking (approved for the next change) |
+| 14 | a failed start is recorded as failed; no second try; a bound for a game; a round's own approval | no players' job has ever run through the queue |
+| 15 | the build's guard, as on Dec 29 | a job can start during a build by hand |
+
+"Built" is true where the tickets named in a path's **Tickets** row read `complete`; a ticket that reads otherwise
+there is named with its state.
