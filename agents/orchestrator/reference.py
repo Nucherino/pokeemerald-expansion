@@ -14,7 +14,8 @@ in a way that could change it (handed_on), an option whose name is not a plain s
 begins with a number (NUMBERED) and is not one of its paths in order, a line of an entry that reads as its Since line
 (SINCE) and is not that one row, a ticket cell that cannot be read, and a function this script says something about
 whose text is not the one the sentence was written for (the *_SHA256 constants below: read the function, put the sentence
-right, set the constant to the fingerprint the line gives). A script whose text cannot be read is only listed as
+right, set the constant to the fingerprint the line gives). DOCUMENTS_SHA256 holds one for every name that ticket.py's
+documents_only() reads, and a name more or less ends the run too. A script whose text cannot be read is only listed as
 such in commands.md, unless a sentence stands on it. A new fact in a source is on its page only if the page has a
 place for it: the functions below say which.
 
@@ -101,6 +102,15 @@ def page(title: str, sources: list[str], *blocks: str, live: tuple[str, ...] = (
 
 # Sentences about what a function does: each is pinned to the function's text
 
+def sha256(text: str, nodes: list[ast.stmt]) -> str:
+    """sha256 of the lines of these statements of `text`, as `ast` gives them, a `def` with its decorators."""
+    lines, out = text.split("\n"), []
+    for node in nodes:
+        first = min([node.lineno, *(mark.lineno for mark in getattr(node, "decorator_list", []))])
+        out += lines[first - 1:node.end_lineno]
+    return hashlib.sha256("\n".join(out).encode("utf-8")).hexdigest()
+
+
 def fingerprint(text: str, function: str) -> str | None:
     """sha256 of the lines of a function (`name`, or `Class.name`) as `ast` gives them; None when it is not there."""
     body, node = ast.parse(text).body, None
@@ -109,8 +119,7 @@ def fingerprint(text: str, function: str) -> str | None:
         if not found:
             return None
         node, body = found[-1], found[-1].body
-    first = min([node.lineno, *(mark.lineno for mark in node.decorator_list)])
-    return hashlib.sha256("\n".join(text.split("\n")[first - 1:node.end_lineno]).encode("utf-8")).hexdigest()
+    return sha256(text, [node])
 
 
 def unchanged(root: Path, file: str, *pins: tuple[str, str]) -> None:
@@ -128,6 +137,61 @@ def unchanged(root: Path, file: str, *pins: tuple[str, str]) -> None:
         elif new != old:
             faults.append(f"{function}() in {file} has changed: read it, put right the sentence about it in {SELF} if need be, "
                           f"and set {constant} there from {old} to {new}")
+    if faults:
+        raise Changed("; ".join(faults))
+
+
+def statements(tree: ast.Module, name: str) -> list[ast.stmt]:
+    """The statements at the top of a script that give `name` its value or change it by that name: a `def` or `class` of
+    it, an import that brings it, an assignment or a changing method (changes()), and a `def` that declares it `global`.
+    Not seen: a list or mapping changed inside a function without `global`."""
+    out = []
+    for top in tree.body:
+        if isinstance(top, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+            found = top.name == name or any(isinstance(node, ast.Global) and name in node.names for node in ast.walk(top))
+        else:
+            found = bool(changes(top, {name}, set())) or any(
+                isinstance(node, ast.alias) and (node.asname or node.name).split(".")[0] == name
+                or isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)) and node.name == name
+                for node in ast.walk(top))
+        if found:
+            out.append(top)
+    return out
+
+
+def reads(tree: ast.Module, first: str) -> dict[str, list[ast.stmt]]:
+    """`first` and every name it reads, itself or through another, that the script gives a value at its top, each with
+    the statements() of it. The names are taken from the code, so a new one cannot be left out; built-ins and local
+    names that the top of the script does not give a value are not among them."""
+    out, todo = {}, [first]
+    while todo:
+        name = todo.pop()
+        if name not in out and (found := statements(tree, name)):
+            out[name] = found
+            todo += [node.id for top in found for node in ast.walk(top) if isinstance(node, ast.Name)]
+    return out
+
+
+def unchanged_reads(root: Path, file: str, first: str, constant: str) -> None:
+    """Changed, unless `first`() of `file` reads just the names that the mapping `constant` holds (reads()), each with
+    the fingerprint held for it there."""
+    text = read(root, file)
+    found, old = reads(ast.parse(text), first), globals()[constant]
+    if first not in found:
+        raise Changed(f"{first}() is not in {file}: put right the sentence about it and {constant} in {SELF}")
+    faults, right = [], f"put right the sentence about {first}() in {SELF} if need be"
+    for name in sorted({*found, *old}):
+        if name not in found:
+            faults.append(f"{first}() in {file} no longer reads {name}: {right}, and take \"{name}\" out of {constant} there")
+            continue
+        new = sha256(text, found[name])
+        called = name + "()" if isinstance(found[name][-1], ast.FunctionDef) else name
+        if name not in old:
+            faults.append(f"{first}() in {file} now reads {called}: read it, {right}, "
+                          f"and add \"{name}\": \"{new}\" to {constant} there")
+        elif new != old[name]:
+            faults.append(f"{called} in {file} has changed: read it, {right}, "
+                          f"and set {constant}[\"{name}\"] there from {old[name]} to {new}")
     if faults:
         raise Changed("; ".join(faults))
 
@@ -329,11 +393,30 @@ def ticket_tables(text: str) -> dict:
 MOVE_SHA256 = "fce192a5a7039142adf73ee8b2e1c9d8a6fc1ad552bee0e6e7531be833f65c49"
 # What the page says of set_field(): the column "Changed with `ticket.py set`" and the sentence under "## Fields".
 SET_FIELD_SHA256 = "368fcd9fc1b8e1c168d24d43168dbcad4b5b7493cbbebae2e27f8c1b897859c6"
+# What the page says of documents_only(): the sentences under "## States" on which tickets close without QA's `ready`.
+# One fingerprint for each name it reads (reads()). Read those sentences against the changed code before renewing one.
+DOCUMENTS_SHA256 = {
+    "documents_only": "218a7f562b6c574e1fa8660b848b2b30bedff7f50f8d1ea5cad72b90ccbe724e",
+    "DOCUMENT": "f3dcdbe1b5938a5c85ec3d879292090510fa08df9175dbb2f18cca2cd7a9c2dd",
+    "RECORDS": "83f6e583502b0669854832d222332127cf4fb9e8424c491ab098228b93b0c2d6",
+    "STEERING": "0e96561336cc749b837cf5b11a2cdc27197c17dfc7090c52e498db16f57f4ff5",
+    "HERE": "31701891196b39cb92e11d9535a06f3b340f6562de3d14af1369aac47f8a1823",
+    "reach": "395e148ee25c5147e302d336dce87b43f34ff94b96168e1c3a10336e00d52e81",
+    "paths_fault": "11d1d0cc324255940c0300d3dc9b3295d2fd59f2ccf2f7e5eb52bf8287f65853",
+    "names": "54463a073d9c19cb535be4e07e8c28e7fa5195563a27c2d22d2694541469563b",
+    "plain_path": "3093a6c447a7dc6c8c696d6a2e780af53adf8f577ee5bb216442abd557a32587",
+    "PATH": "bd3de3bced8bae86db95b7d8179f7f7858f13fe11f09f6ef52643975cb776c6b",
+    "NONE": "b1aa7bb1d49c8941dd695fd1a0b05eb206e4084ff47baf2f9b822ccb666c458c",
+    "UNKNOWN": "90b1d50f1b297997b6eeb4b244a83c317ddb92671013c7eac90a45bb7dee2b33",
+    "re": "66ec018201fb03f10df19f1a56a1264beb2654e8f07c2f163f023ebd53a751e4",
+    "Path": "6d69f2ac09017b8a49d050ab336e953b8fa02ae08c24396916ea7ea42418e627",
+}
 
 
 def ticket_states(root: Path) -> str:
     t = ticket_tables(read(root, TICKETS))
     unchanged(root, TICKETS, ("move", "MOVE_SHA256"), ("set_field", "SET_FIELD_SHA256"))
+    unchanged_reads(root, TICKETS, "documents_only", "DOCUMENTS_SHA256")
 
     def kind(state: str) -> str:
         words = [f"step {t['ORDER'].index(state) + 1}"] if state in t["ORDER"] else []
@@ -353,7 +436,8 @@ def ticket_states(root: Path) -> str:
         "refused unless the newest verdict of `qa-release` is `ready`, except for a ticket whose paths are all documents "
         "or records: a file ending `.md`, or anything under `docs/`, `agents/results/` or `agents/tickets/proposals/`. "
         "Nothing in a `.claude/` folder is either, whatever its ending or letter case, and nor is a pattern that stops "
-        "inside that name.",
+        "inside that name. Of a pattern (a path with `*`, `?` or `[`) the folders are read only from the text before the "
+        "first such mark: a `.claude/` named after it is not seen, so `docs/*/.claude/a.py` counts as a record.",
         "A move to `complete` that asks for QA's `ready` is also refused where the QA seat (`qa-release`, with or without "
         "a number) is the ticket's builder or reviewer, or was its builder as a line of its Log says.",
         states,

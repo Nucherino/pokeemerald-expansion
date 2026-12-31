@@ -163,7 +163,25 @@ PINNED = [
     ("agents/orchestrator/pre_push.py", "gate", "GATE_SHA256", "is not deleted from here", "is deleted"),
     ("agents/orchestrator/pre_push.py", "unapproved", "UNAPPROVED_SHA256", 'return "its record cannot be read"', 'return ""'),
     ("agents/orchestrator/locks.py", "in_the_way", "IN_THE_WAY_SHA256", "and shared:", "or shared:"),
+    ("agents/tickets/ticket.py", "documents_only", 'DOCUMENTS_SHA256["documents_only"]', "return not paths_fault(paths) and all(",
+     "return all("),
 ]
+# The other names documents_only() reads, itself or through another, each with a made-up change of its definition
+READ = {
+    "DOCUMENT": ('".md"', '".txt"'),
+    "RECORDS": ('"docs/", ', ""),
+    "STEERING": ('".claude"', '".agents"'),
+    "HERE": (".parent", ".parent.parent"),
+    "reach": ('spec.rstrip("/")', "spec"),
+    "paths_fault": ("not words or odd", "odd"),
+    "names": ("(NONE, UNKNOWN)", "(NONE,)"),
+    "plain_path": ('("", ".", "..")', '("", "..")'),
+    "PATH": ("[A-Za-z0-9_.]", "[A-Za-z0-9_]"),
+    "NONE": ('"-"', '"none"'),
+    "UNKNOWN": ('"unknown"', '"?"'),
+    "re": ("import re", "import regex as re"),
+    "Path": ("import Path", "import PurePath as Path"),
+}
 
 
 def lines_of(text: str, function: str) -> str:
@@ -171,9 +189,28 @@ def lines_of(text: str, function: str) -> str:
     return "\n".join(text.split("\n")[node.lineno - 1:node.end_lineno])
 
 
+def top_of(text: str, name: str) -> str:
+    """The lines of the statement at the top of `text` that defines, assigns or imports `name`."""
+    node = next(node for node in ast.parse(text).body if getattr(node, "name", None) == name
+                or isinstance(node, ast.Assign) and any(getattr(one, "id", None) == name for one in node.targets)
+                or isinstance(node, (ast.Import, ast.ImportFrom)) and any(one.name == name for one in node.names))
+    return "\n".join(text.split("\n")[node.lineno - 1:node.end_lineno])
+
+
 for file, function, *_ in PINNED:
     before = SOURCES.get(file, "class Locks:\n" if function == "in_the_way" else "")
     SOURCES[file] = f"{before}\n{lines_of((REPO / file).read_text(), function)}\n"
+for name in READ:
+    SOURCES["agents/tickets/ticket.py"] += f"\n{top_of((REPO / 'agents/tickets/ticket.py').read_text(), name)}\n"
+
+
+def loaded(file: Path):
+    """A script of this repository as a module; no compiled copy is written."""
+    spec = importlib.util.spec_from_file_location(file.stem, file)
+    module = importlib.util.module_from_spec(spec)
+    with mock.patch.object(sys, "dont_write_bytecode", True), mock.patch.object(sys, "path", [*sys.path]):
+        spec.loader.exec_module(module)
+    return module
 
 
 def run(*words: object) -> subprocess.CompletedProcess:
@@ -679,6 +716,80 @@ def show(parser, was):
             since = [(name.removeprefix("Since "), value) for name, value in said.items() if name.startswith("Since (")]
             self.assertEqual(cells[2], said["Status"], row[:6])
             self.assertEqual(cells[5], " ".join(since[0]) if since else "none (the register has no `Since` line)", row[:6])
+
+    def assert_documents_fault(self, *words: str) -> None:
+        """Writing and --check each end with one line that holds these words, and no page is written."""
+        for more in ([], ["--check"]):
+            done = run(self.root, *more)
+            self.assertEqual((done.returncode, done.stderr), (1, ""), done.stdout)
+            self.assertEqual(len(done.stdout.splitlines()), 1, done.stdout)
+            for word in ("ticket-states.md cannot be written", "documents_only()", "agents/orchestrator/reference.py", *words):
+                self.assertIn(word, done.stdout)
+        self.assertFalse((self.root / FOLDER).exists())
+
+    def test_a_changed_name_that_documents_only_reads(self) -> None:
+        file = "agents/tickets/ticket.py"
+        source, real = (self.root / file).read_text(), (REPO / file).read_text()
+        for name, (old, new) in READ.items():
+            with self.subTest(name):
+                before = top_of(real, name)
+                self.assertIn(old, before)
+                after = before.replace(old, new, 1)
+                self.change(file, before, after)
+                prints = [hashlib.sha256(text.encode()).hexdigest() for text in (before, after)]
+                called = f"{name}()" if before.startswith("def ") else name
+                self.assert_documents_fault(f"{called} in {file} has changed",
+                                            f'set DOCUMENTS_SHA256["{name}"] there from {prints[0]} to {prints[1]}')
+                (self.root / file).write_text(source)
+
+    def test_a_name_documents_only_reads_changed_in_a_second_place(self) -> None:
+        file = "agents/tickets/ticket.py"
+        source = (self.root / file).read_text()
+        for name, added in (("RECORDS", 'RECORDS += ("app/",)'), ("RECORDS", 'if True:\n    RECORDS = ("app/",)'),
+                            ("RECORDS", "def more():\n    global RECORDS\n    RECORDS = ()"),
+                            ("reach", "def reach(spec):\n    return spec, False"), ("reach", "from more import other as reach"),
+                            ("reach", "try:\n    import reach\nexcept ImportError:\n    pass")):
+            with self.subTest(added):
+                (self.root / file).write_text(f"{source}{added}\n")
+                self.assert_documents_fault(f'set DOCUMENTS_SHA256["{name}"] there from ')
+
+    def test_documents_only_reading_a_name_more_or_less(self) -> None:
+        file = "agents/tickets/ticket.py"
+        source = (self.root / file).read_text()
+        self.change(file, "word.endswith(DOCUMENT)", "word.endswith((DOCUMENT, OTHER))")
+        with (self.root / file).open("a") as made_up:
+            made_up.write('\nOTHER = ".rst"\n')
+        value = hashlib.sha256(b'OTHER = ".rst"').hexdigest()
+        self.assert_documents_fault(f"documents_only() in {file} now reads OTHER", f'add "OTHER": "{value}" to DOCUMENTS_SHA256')
+        (self.root / file).write_text(source)
+        self.change(file, "word.endswith(DOCUMENT)", 'word.endswith(".md")')
+        self.assert_documents_fault("no longer reads DOCUMENT", 'take "DOCUMENT" out of DOCUMENTS_SHA256')
+        (self.root / file).write_text(source)
+        self.change(file, "def documents_only(", "def records_only(")
+        self.assert_documents_fault(f"documents_only() is not in {file}", "DOCUMENTS_SHA256")
+
+    def test_a_change_beside_what_documents_only_reads(self) -> None:
+        self.assertIn("documents_only", loaded(SCRIPT).DOCUMENTS_SHA256)  # without it, there is nothing to be beside
+        file = "agents/tickets/ticket.py"
+        self.change(file, "def documents_only(", "# a comment\ndef documents_only(")
+        with (self.root / file).open("a") as made_up:  # locals of the same names, and a function it does not read
+            made_up.write("\ndef elsewhere(reach):\n    RECORDS = reach\n    names = [RECORDS]\n    return names\n")
+        self.written()
+
+    def test_the_names_documents_only_reads(self) -> None:
+        """The script takes the names from the text; here they are read from this repository's compiled function."""
+        ticket = loaded(REPO / "agents/tickets/ticket.py")
+        seen, codes = set(), [ticket.documents_only.__code__]
+        while codes:
+            code = codes.pop()
+            codes += [one for one in code.co_consts if hasattr(one, "co_names")]
+            for name in set(code.co_names) & set(vars(ticket)) - seen:
+                seen.add(name)
+                codes += [vars(ticket)[name].__code__] if hasattr(vars(ticket)[name], "__code__") else []
+        self.assertIn("plain_path", seen)
+        self.assertTrue(ticket.documents_only("docs/*/.claude/a.py"))  # the page's own example of a pattern
+        self.assertEqual({*seen, "documents_only", "Path"}, set(loaded(SCRIPT).DOCUMENTS_SHA256))  # Path: what HERE is made of
+        self.assertEqual({*READ, "documents_only"}, set(loaded(SCRIPT).DOCUMENTS_SHA256))
 
     def test_a_change_beside_a_pinned_function(self) -> None:
         self.change("agents/orchestrator/locks.py", "class Locks:\n", "class Locks:\n    OTHER = 1\n")

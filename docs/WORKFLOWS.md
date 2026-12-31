@@ -1234,12 +1234,16 @@ that hold the facts, and are not edited by hand. After a change of `agents/ticke
 with the change. `python3 agents/orchestrator/reference.py --check` writes nothing and names each page that
 differs or is missing; the orchestrator's tests run it too (`test_reference.py`). When the script says that a
 function has changed, read that function, put right the sentence about it in the script if it is no longer true,
-and set the constant the line names to the new fingerprint, in the same commit. It ends without writing a page
-where a source has a form it does not read (a table of the ticket tool changed after its assignment or used in a
-way that could change it, an option whose name is not a plain text, a range of tickets it cannot read, a heading
-of `risks.md` that begins with a number and is not one of its fifteen paths in order, a line that reads as a
-path's Since line and is not its one row `| Since (when) | what |`). A hand edit of a page, and a change without its
-page of a source named above, is found by the push gate: the routing table asks for the orchestrator's tests there.
+and set the constant the line names to the new fingerprint, in the same commit. The same holds for every top-level
+name of the ticket tool that `documents_only()` reads, itself or through another (`DOCUMENTS_SHA256`, an entry a
+name), when the script says that one has changed, is now read or is no longer read: set, add or take out its entry
+as the line says, after checking the sentences on which tickets close without QA's `ready` (on the page
+`ticket-states.md`), which stand in the script. It ends without writing a page where a source has a form it does
+not read (a table of the ticket tool changed after its assignment or used in a way that could change it, an option
+whose name is not a plain text, a range of tickets it cannot read, a heading of `risks.md` that begins with a
+number and is not one of its fifteen paths in order, a line that reads as a path's Since line and is not its one
+row `| Since (when) | what |`). A hand edit of a page, and a change without its page of a source named above, is
+found by the push gate: the routing table asks for the orchestrator's tests there.
 
 The push gate's table may name a file that is not there, as a guard does so that nobody adds it unseen. The page
 writes such a name outside a code span, with "(no such file today)", so that the documents check does not ask for
