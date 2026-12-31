@@ -3,7 +3,7 @@ id: DOC-041
 team: docs
 owner_team: documentation
 title: The picture of the rounds shows the cycle, an idea round and what each team reads from a play test
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: `docs/team-setup.html`, its head ("As round 4 ran it") and its band "R
 depends_on: -
 paths: docs/team-setup.html, docs/team-setup.png, docs/README.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -58,3 +58,8 @@ day; what the owner approved for the next session is marked as such.
 - 2026-12-31, orchestrator: The line above is the reviewer's own (a code-reviewer that drew none of it read the picture's source statement by statement: about 100 statements, about 88 backed as written, 2 must-fix, 6 should-fix, 5 notes). An inspector looked at the picture itself in three parts: nothing cut off, overlapping or misaligned; five should-fix (a box colour the legend did not name; the two-coloured research box explained nowhere; an empty cell in the last row; two phrases hard to read) and two notes. All of both lists is taken in by the orchestrator: the caretaker "starts the games, watches them and reports" (agents/players/fleet_machine.md: a dead launcher is not started again); the doc-keeper's box has the small model's colour with "Sonnet for architecture" (agents/config/models.yaml); the rows of story, text, maps, screens, animation, balance and bugs/tools follow the table of agents/teams/README.md, "The cycle", as DOC-040 writes it; a line under the table says how answers and reports reach a team and that every count is a floor; "the checks its paths need, at the push"; the orchestrator "brings you the decisions that are yours"; the owner's box names wild lists and spending beyond a session; "at least three whole options"; the interviewer "runs when the round asks for one" and the bold topics have their key; "topics with no answer"; the legend names the largest model's seats and "the game and its tools"; the note on researchers explains the box of two colours. Left as it is, by the orchestrator's choice: `dev` and `master` stay in the colour of what costs no tokens; docs and release have no row (a play test gives them nothing: the guide's table says so). The picture was taken again with the documented command (1360 x 7532 pixels) and looked at whole in parts by the orchestrator.
 - 2026-12-31, code-reviewer: verdict fix for commit f7c9c6b3b34449ea1565f49367deec6bc4661999: Second look at DOC-041 at f7c9c6b3: fix; findings 1 to 8 are put right and no table row says more than the guide, but "the four topics added on Dec 31" should be three (story, words, places; "what you saw" was asked before as looks).
 - 2026-12-31, orchestrator: The line above is the reviewer's own (the same code-reviewer read the corrected source). Its one point is taken in by the orchestrator: "Bold: the three topics added on Dec 31.", and "what you saw" is drawn like the four older topics (the ledger's row O90 counts three new topics). Its note (the rows of maps, sprites and balance leave out the reports that use their words: the picture says less than the guide there) stays: the line under the table covers every team. The picture was taken again and the changed place looked at.
+- 2026-12-31, code-reviewer: verdict accept for commit 5423b79c6bc2877598582176e79900b2cd1f8a6f: Third look at DOC-041 at 5423b79c: accept; only the two lines changed, the bold now marks the three topics added on Dec 31 (story, words, places) and the note says three.
+- 2026-12-31, orchestrator: The line above is the reviewer's own (the same code-reviewer, its third look; it read the source, not the drawn picture). The drawn picture at 5423b79c was looked at by the orchestrator (whole, in parts, at f7c9c6b3; the one changed place again at 5423b79c); the inspector saw the drawing of 2447bf11, before the corrections, so QA looks at the final drawing once more. `python3 tests/docs_check.py` at 5423b79c: 91 documents checked, 0 missing paths, 0 stale commands.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: implementing to testing. drawn by the orchestrator, read by a code-reviewer three times and by an inspector once; accepted at 5423b79c
+- 2026-12-31, orchestrator: testing to review. accepted by its reviewer at this commit; QA reads it with the batch
