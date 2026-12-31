@@ -1,0 +1,65 @@
+---
+id: TLS-269
+team: tools
+owner_team: player-experience
+title: The interviewer offers a topic only from what a running session showed, and its tests read the brief as built
+status: approved
+resume: -
+priority: high
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: the last follow-ups that reviewers passed on (the interviewer between two sessions, the team digest, a proposal round's guide, one sentence on the standing yes)
+evidence: the code-reviewer of TLS-158 at the merged commit f7e22ac8 on Dec 31 (two should-fix points and one note, in that ticket's Log) and the reviewers of TLS-261 (an answer that leaves a run out, gives an empty question or holds no JSON counts no miss, in that ticket's Log); `agents/players/interview.py`, `shown_since`, `topic`, `facts` and `ask`; `tests/tools_check.py`, class `Interviewer`, `test_nothing_asks_about_what_a_player_cannot_see_or_hear`
+depends_on: -
+paths: agents/players/interview.py, tests/tools_check.py, agents/mcp/play_tools.py, agents/players/README.md
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py; uv run tests/play/check_play.py
+tokens: 0
+---
+
+## What
+The owner ruled on Dec 30 that a question about looks is asked only of what a player was shown as a picture.
+The script keeps that rule while a session runs. Between two sessions of one run it does not: after a session
+has ended and before the run's next one starts, the script still offers the topic of looks (and of a fight)
+from the ended session's pictures, and the question then waits for the next session, which was shown none of
+them. The test that guards "nothing asks about what a player cannot see or hear" reads the script's fixed
+texts, not the brief the script builds for a run, so no test fails when the sentence that forbids questions
+on animation and sound is taken out of the built brief or when the facts given to the interviewer gain a line
+on animation. Two smaller things: the list of shown pictures is written before the reply has reached the
+player; an answer of the interviewer that leaves a run out, gives it an empty question or holds no JSON counts
+no miss, so that run is asked the same topic again at the next round. This is to be built before the first
+play test of the cycle.
+
+## Expected outcome
+No question on looks or on a fight reaches a session that was not shown the pictures or did not have the
+fight. A test fails when the built brief loses the forbidding sentence or gains a question on animation or
+sound. An answer the script cannot use counts as a miss.
+
+## Proposed change
+`agents/players/interview.py`: the topics of looks and of a fight are offered only for a session that is
+running now; a question left waiting from a session that has ended is dropped, not delivered to the next;
+each of the three kinds of answer the script cannot use counts as one miss for the runs it left out.
+`tests/tools_check.py`, class `Interviewer`: tests on the brief as the script builds it, and tests for the
+time between two sessions. `agents/mcp/play_tools.py`: the list of shown pictures is written once the reply
+is given, or the players' guide says why it is written before. No opener and no topic changes: the eight
+questions stay as the owner saw them.
+
+## Accepted when
+- A test with a made-up run whose session has ended and whose next has not begun: neither looks nor a fight
+  is offered, and a question left waiting from the ended session is not delivered to the next one.
+- A test fails on a copy of the script whose built brief lacks the sentence that forbids questions on
+  animation and sound, and one fails on a copy whose facts gain a line on animation.
+- Three tests: an answer that leaves a run out, one with an empty question and one without JSON each count
+  as a miss.
+- `git diff` shows `TOPICS` unchanged.
+- `python3 tests/tools_check.py` and `uv run tests/play/check_play.py` pass.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bi.md.
+- 2026-12-31, orchestrator: proposed to approved. a tool fix that changes no rule and no question: it makes the script keep the owner's rule of Dec 30 (looks only of what a player was shown) between two sessions as well, and gives that rule tests on the brief as built; the orchestrator approves such follow-ups itself (the owner's answer of Dec 30, 16:25 UTC). To be built in the next session before the first play test
