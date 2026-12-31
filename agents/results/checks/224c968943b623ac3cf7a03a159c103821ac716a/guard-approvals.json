@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "224c968943b623ac3cf7a03a159c103821ac716a",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which wrote none of it) at 224c9689: queue.json is unchanged since 759dbd53. Against d829a5e8 it only appends story-1..5-of-5-c084032f-d829a5e8 (gate-part, slots 1-5, pre_push.py --only story --part K/5, commit c084032f, ROM 92c70bdd, which my own build matches). No older entry changed. Each names the owner's approval of Dec 30, in words ten older entries carry. check_config.py reports 0 faults.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2026-12-31T21:15:50Z"
+}

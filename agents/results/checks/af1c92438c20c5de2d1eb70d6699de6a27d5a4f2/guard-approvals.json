@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "af1c92438c20c5de2d1eb70d6699de6a27d5a4f2",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which wrote none of it) at af1c9243: against c68e2470, queue.json changes only story-1..5-of-5-c084032f-d829a5e8. Each gains its started and done history, done state, freed slot and times matching its record. Approvals, commands and other entries are unchanged; no job is queued or assigned, so nothing new may start. All five records say exit 0, commit c084032f, ROM 92c70bdd. check_config.py reports 0 faults. caretakers.json has five haiku rows, claude/check-slot-1 to -5, with no session id, title or name.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2026-12-31T21:16:59Z"
+}
