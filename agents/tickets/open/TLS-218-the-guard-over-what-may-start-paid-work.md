@@ -3,7 +3,7 @@ id: TLS-218
 team: tools
 owner_team: engineering
 title: The guard over what may start paid work also names what the players' starters load, and the queue's file
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: from the owner's answers of 19:
 evidence: the ledger of the audit, section 4, rows O52 and O67 (the owner, Dec 30 19:47 and 20:01 UTC); `agents/config/test-routing.yaml`, the guard `approvals`: ten files since TLS-185, among them the three scripts that start a paid session, and neither `agents/players/backup.py` (loaded by both starters), `agents/players/keep.sh` (started by the play line of `agents/players/fleet.sh`; it commits and pushes), `agents/mcp/mcp_server.py` (the tool server that `agents/players/playthrough.py` starts inside every player's session) nor `agents/orchestrator/queue.json` (the queue: a job in it with a dated yes is what the planner gives a machine)
 depends_on: TLS-215
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md, docs/WORKFLOWS.md, docs/ops/how-to/16-investigate-a-check-script-change.md
-assignee: -
+assignee: coder-211
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py
 tokens: 0
@@ -50,3 +50,5 @@ It changes a rule of the push gate: the owner's yes.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-aq.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Best for us: the three files. The guard gains the three named files, with a test that holds the list. [The option the owner chose on Dec 30 at 19:47 UTC; the three files as the question named them: agents/players/backup.py, agents/players/keep.sh and the players' tool server under agents/mcp/.] Best for us: gate guards both. The push gate also asks a second party's word for a change of the queue's file (a small ticket). GitHub stays as it is. [The option the owner chose at 20:01 UTC.]"
 - 2026-12-30, orchestrator: proposed to approved. the owner's words of Dec 30 are recorded on it
+- 2026-12-31, orchestrator: assignee set to 'coder-211' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. one builder (coder-211) in a worktree of its own; TLS-237, which changed the commands document last, is in review; no other ticket that is being built shares a path with it
