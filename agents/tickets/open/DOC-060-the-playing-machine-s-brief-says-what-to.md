@@ -3,7 +3,7 @@ id: DOC-060
 team: docs
 owner_team: engineering
 title: The playing machine's brief says what to do with a game that is on another ROM than its job's
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the reviewer of TLS-233 (Dec 31, its fifth finding); agents/players/fl
 depends_on: -
 paths: agents/players/fleet_machine.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py
 tokens: 0
 ---
@@ -44,3 +44,6 @@ its line in the last report.
 - 2026-12-31, orchestrator: proposed to approved. a document that must match what TLS-233 changes; no rule changes
 - 2026-12-31, orchestrator: assignee set to 'orchestrator' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. written with TLS-233's merge
+- 2026-12-31, orchestrator: implementing to testing. written; docs_check finds nothing
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; a reader who did not propose the words looks at it

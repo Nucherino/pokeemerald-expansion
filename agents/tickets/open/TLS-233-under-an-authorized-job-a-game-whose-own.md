@@ -3,7 +3,7 @@ id: TLS-233
 team: tools
 owner_team: engineering
 title: Under an authorized job, a game whose own ROM is not the job's is refused
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the build of TLS-133 (Dec 30, commit `8cd58aec` of its branch): its bu
 depends_on: TLS-133
 paths: agents/players/fleet.sh, agents/players/playthrough.py, tests/tools_check.py, agents/players/README.md, docs/WORKFLOWS.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/tools_check.py
 tokens: 0
 ---
@@ -56,3 +56,8 @@ not refused. The play block is part of the rule that starts players, so this nee
 - 2026-12-31, orchestrator: From the reviewer of TLS-240: restore copies the built ROM to game.gba and leaves no facts file, while status.json keeps the saved game's ROM facts until the next session. A check that only hashes game.gba would pass a restored game of an older game file: judge from rom_sha1, or rom_sha1_begun and rom_sha1_playing, in status.json.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. TLS-291, which shares two files, is merged and in review; built today because every play round of the next phase runs under a job
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 2e90fd976f4223b5fd24157e8c017c39f7b13661: First look: the refusal held and two small faults needed fixing. Second look: both are fixed (README covers any game without a facts file; a finally repeats the refusal after a crash). The new test fails without the finally; Launcher and Fleet pass. Two notes stand.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The reviewer looked twice at the builder's worktree; the five files at this commit are byte for byte those it accepted. The same commit holds two sentences of agents/players/fleet_machine.md (DOC-060). In the main checkout: Fleet, Launcher, Batch and BadgeSaves, 82 tests OK; docs_check 146 documents, 0 and 0; reference 6 pages, 0 differ; check_config 0 faults.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

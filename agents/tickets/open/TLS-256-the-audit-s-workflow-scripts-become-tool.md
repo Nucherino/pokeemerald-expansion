@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the r
 evidence: `agents/results/audit-dec30/tools/README.md` (Dec 31): the scripts the audit ran its tickets with (one ticket from builder to documents, documents in parts and in lanes, QA of a batch with reviewers' looks at later changes, the merge of a ticket as one commit, the comparison of a ticket's files with its reviewer's commit, calls of the ticket tool from a script) are stored there as records, with the session's paths taken out; nothing runs them, no test holds them, and the gate's table names none of them. The owner confirmed this way of working on Dec 30 (the ledger, section 4, rows O71 to O78) and plans rounds of every team next (row O86)
 depends_on: -
 paths: agents/orchestrator/workflows/, agents/orchestrator/tests/test_workflows.py, agents/config/test-routing.yaml, agents/orchestrator/README.md, agents/teams/README.md, docs/WORKFLOWS.md
-assignee: -
+assignee: coder
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_workflows test_routing; python3 agents/orchestrator/check_config.py; python3 tests/docs_check.py
 tokens: 0
@@ -60,3 +60,5 @@ writes an approval. The stored copies stay as records.
 - 2026-12-31, orchestrator: The last sentence of the line above is not right: the next session does keep an evidence ledger of its own (docs/NEXT_SESSION.md, Phase 0). Its form is not set, so there is nothing yet that a script for the audit's table could read; the wish of finding G-ORC-7 is declined for that reason. QA of DOC-051 found it.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
+- 2026-12-31, orchestrator: For the builder, Dec 31. Built now: the helpers in Python and after_accept.py, with their tests and guides, which is what 'Accepted when' asks for. The four scripts for the Workflow tool are split off as TLS-301, which waits for the owner: their texts describe the audit's machine, the tool needs the owner's word each time, and no line of 'Accepted when' is about them. The gate's table is changed only if it does not ask orchestrator-tests for the folder already.
+- 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
