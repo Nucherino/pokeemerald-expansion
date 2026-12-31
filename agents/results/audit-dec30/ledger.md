@@ -2765,3 +2765,56 @@ Times are UTC, Dec 30.
   lines by the stored rows: 54 games with a median of 4,966 thousand weighted tokens and $0.49 a game ($27.43);
   54 with 5,203 and $0.52 ($28.71); 18 with 2,355 and $3.38 ($61.11). This is what TLS-157's Badge and TLS-132's
   bound for one game are to be set from in a request for a player round.
+- Dec 31, 00:55. TLS-216 (the spending approval's new form; a senior coder, its run began 00:31:45) came back NOT
+  DONE after 23 minutes for one reason: with the repository's approval in the new form, two older tests in files
+  outside the ticket's paths fail because they quote the approval as it stood
+  (test_locks.Settings.test_what_the_owner_set_and_what_must_agree;
+  test_sim_jobs.Stored.test_the_yes_is_the_callers_and_is_written_as_given). Everything inside the paths is built
+  (08709b6a; the pages written again by the script, 56032ed0): `spending.covers` may say `no end day` for
+  script-only checks alone; `spending.rounds` holds one entry for each paid round, with its own slots and last
+  moment; each part counts its own slots; the play line and `authorize` take a round; the repository's file names
+  seven check kinds, five slots, no end day and no round. The builder's guard: the old scripts against the new on
+  approvals in today's form (41 approvals, two pools, 37,440 plans over 279,408 jobs): the same verdicts. The
+  scripts before this change read the new file as a faulty approval and refuse the whole queue (the safe side): a
+  landing pushes scripts and settings together.
+- Dec 31, 00:59. MY DECISION on TLS-216 (aea5d61a): the owner's recorded yes holds a ticket's list of files still
+  (O43: it may lose an entry, never gain one), so the two tests are changed by a ticket of their own, TLS-247
+  (filed and approved under O29: the tests' side of a change the owner decided), built on TLS-216's reviewed
+  commit by another coder, read by a reviewer that built neither, and merged right after it; the commit of
+  TLS-216 alone is never pushed. I ran the two tests at 56032ed0, saw both fail as the builder says, and stored
+  the output (evidence/tls-247-red-at-08709b6a.txt): the failure as it was is kept. Four documents outside the
+  paths that become untrue with the change (a diagram, a how-to, a tutorial, an explanation page) are passed on
+  to DOC-018, whose paths hold them. A SLIP OF MINE in the builder's notes: I called
+  docs/ops/reference/approvals.md a page the script writes; it is written by hand (the builder said so and
+  changed it as a document; it is in the ticket's paths). The review of the change as built began at 00:57:52;
+  the build's result was taken from the first run's record, nothing was built twice.
+- Dec 31, 00:59. TLS-232 is in review: its tests on the merged state (b5d40b8a) passed: the smoke test 55 of 55
+  in 82 s (ended 00:46:27), the tools' check 183 tests, OK, 3 skipped (00:47:27), the whole play tools' check
+  with exit code 0 (00:58:11; 30 parts, the new one for the lost fight among them; `check_bag`, the part that
+  failed once by chance in a reviewer's run, passed). It joins TLS-235, DOC-035 and TLS-157 for the next QA
+  batch. Its worktree and its documents' worktree are removed (39 GB free).
+- Dec 31, 00:59. DOC-025 (the animation brief: who makes a proposal's trial build; the owner's O46): written by
+  doc-keeper-159 in six commits, read by a reviewer (fix at 9acda4e3: one sentence gave CLAUDE.md's rule 2 a word
+  it does not hold, and nothing said whether an artist's trial build takes one of the three builders' places),
+  put right by doc-keeper-160, looked at again: fix at bdc215c1 for one sentence of the fix itself ("Those three
+  are the ones that build": QA builds too and is not counted). Four agents, 334,213 tokens by the workflow's own
+  count, from 00:47:21 to 00:59:26. MY DECISIONS (7a5a4fbe, 01:03:11; on the ticket): a second fix pass
+  (doc-keeper-161), read by a reviewer that wrote and reviewed none of it, begun at 01:02:23; an artist's trial
+  build takes one of the three builders' places (my rule for the machine, written without the owner's name); the
+  guide's steps 3 and 4 hold for the animation team too (every proposal is a ticket in the state `proposed`; the
+  pick is the owner's dated yes on the picked one's ticket; the others are rejected with that reason), which
+  changes nothing of the owner's rule; three points outside the ticket's paths are DOC-038 (filed, approved under
+  O29, to be built before the first animation round): the artist's role file still ends "Engineering builds", the
+  commands document lacks the test-name form of `TESTS=`, and the tests' guide gives the tools' check "a few
+  seconds".
+- Dec 31, 01:02. TLS-244 (the player's last message fits a game that ended at its job's Badge; a follow-up of
+  TLS-157's review) started: coder-201 in a worktree of its own with the finished build, from b4052099; its run
+  began at 01:02:23. At work now: two built changes with their reviewers (TLS-222 at its second look, TLS-216 at
+  its first), one builder (TLS-244), one writer (DOC-025's second pass).
+- Dec 31, 01:03. The count: agents once 274.3M (638 agents), the orchestrator 150.7M (and 13.5M more with the
+  one-hour cache counted at 2); the total once 425.1M, with the one-hour cache at 2: 438.5M; with the probe and
+  the machines about 442M [ESTIMATED: this session's own records as the script counts them, not the account's
+  figure]. Since 00:25: 9.1M in 38 minutes, about 14M an hour: on the line that ends at the plan's 90%. By role:
+  coders 74.1M, QA 71.2M, reviewers 61.4M, writers of documents 53.9M, senior coders 7.2M, analysts 4.2M, leads
+  2.1M. The 450M mark is about half an hour away; section 8's two tables end at 20:53 and 17:31 and are brought
+  up to date with the last count.
