@@ -2,14 +2,19 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Implementing (4)
+## Review (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [TLS-271](open/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  | coder |  |
+| [TLS-271](open/TLS-271-a-proposal-round-s-review-form-takes-sou.md) | tools | engineering | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material | high | 1 | small |  | coder | code-reviewer |
+| [TLS-259](open/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder | code-reviewer |
+
+## Implementing (2)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
 | [TLS-281](open/TLS-281-the-launcher-keeps-a-game-s-save-at-each.md) | tools | player-experience | The launcher keeps a game's save at each new Badge | high | 1 | hard | **yes** 2026-12-30 | senior-coder |  |
 | [TLS-128](open/TLS-128-the-locks-waiting-and-counting.md) | tools | engineering | The locks: waiting and counting | normal | 1 | normal |  | coder |  |
-| [TLS-259](open/TLS-259-at-the-title-screen-state-reads-a-game-t.md) | tools | engineering | At the title screen `state` reads a game that is not loaded as no Badges and no money | normal | 1 | small |  | coder |  |
 
 ## Approved (27)
 

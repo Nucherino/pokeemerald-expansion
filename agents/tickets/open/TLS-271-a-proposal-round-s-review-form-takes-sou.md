@@ -3,7 +3,7 @@ id: TLS-271
 team: tools
 owner_team: engineering
 title: A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-258 at 7f5a8d94 on Dec 31 (one should-fix point and two note
 depends_on: -
 paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/teams/research.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: node --check agents/orchestrator/workflows/proposal-round.js; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -57,3 +57,8 @@ guide of the workflows and the research guide say the same.
 - 2026-12-31, orchestrator: The hold of point 70 is lifted for this ticket by the owner's own yes above. For the builder also, from QA of TLS-273 (Dec 31): what QA finds in its research has a place only where it speaks against a proposal; the brief of the step qa asks for it in the list of checks as well, so that it reaches the owner for a ready proposal too.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. the owner's yes of Dec 31; the first research of the idea round waits for it
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 225749d7ff9f52a723f4355ca794f556ba9f96cc: Accept: stand-in runs show the review brief and form agree on sources and rights; research, review and qa carry the page-text sentence and whole web rule, base does not; audit and proposals unchanged; only the three allowed files differ. A researcher can do its job from the research brief.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The orchestrator read the change too. The briefs of audit and proposals allow no web reading and get the sentence with the round's rules; docs/NEXT_SESSION.md says so.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit

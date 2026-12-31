@@ -3,7 +3,7 @@ id: TLS-259
 team: tools
 owner_team: engineering
 title: At the title screen `state` reads a game that is not loaded as no Badges and no money
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: `agents/saved_runs/ground-average-2-r4f/bugs.md`, line 13 (round 4, pi
 depends_on: -
 paths: agents/mcp/play/looking.py, agents/mcp/play/game.py, tests/play/check_play.py
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: uv run tests/play/check_play.py
 tokens: 0
 ---
@@ -50,3 +50,8 @@ game. Every other reading is as before.
 - 2026-12-31, orchestrator: proposed to approved.
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built after the audit's end, in the same session, before the week's allowance starts again; lands on dev only
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 81b5951cedfb74af51428ce5ebca6cca1036af2d: `state` now says no game is loaded after a reset and at the title screen; the new part passes and fails without the change. Only CB2_NewGame and CB2_ContinueSavedGame start the clock, and only a new game's data or a reset stops it.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. At the merge the orchestrator put the better words of the reviewer's one note on the reply into it (a new game's introduction is named too); QA reads them. For later: `look` and `todo` have no such guard (outside this ticket), and the comment in agents/mcp/play/books.py that the credits end at the title goes to TLS-263, which changes that file. The smoke test is QA's.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
