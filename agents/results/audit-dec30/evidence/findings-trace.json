@@ -1,0 +1,2751 @@
+{
+ "about": "What became of each finding of the audit's three stored audits (audit/engineering.json, audit/leads.json, audit/groups.json). Three agents of the QA seat that made none of them read the records at commit 522d1aa4 on Dec 31, 2026, 09:39 to 09:46 UTC, and gave each finding one end: a ticket, an answer or an open point of the owner, a path of the risk register, another record, nothing to do, or no end found. The states of the tickets are those of that commit. 'left' is what the named end does not cover. 'since' is the orchestrator's: what was done with a point that had no end or was carried only in part. Points of the owner are named O with a number (the ledger, section 4) or point with a number (the pages of questions; points 74 to 77 are in report.md, section 10).",
+ "counts": {
+  "findings": 156,
+  "ends": {
+   "ticket": 105,
+   "owner": 22,
+   "no end found": 11,
+   "recorded": 9,
+   "nothing to do": 6,
+   "register": 3
+  },
+  "no_end": 11,
+  "carried_only_in_part": 16,
+  "since": {
+   "guide": 10,
+   "ticket or point": 5,
+   "nothing more": 4,
+   "register": 3,
+   "declined": 2,
+   "answered": 2,
+   "note on a ticket": 1
+  }
+ },
+ "findings": [
+  {
+   "id": "ev-1",
+   "audit": "audit/engineering.json",
+   "group": "evidence",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-125"
+   ],
+   "why": "Evidence check also compares with origin/dev: a stored file or closed ticket that dev holds must stay.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-125": "complete"
+   }
+  },
+  {
+   "id": "ev-2",
+   "audit": "audit/engineering.json",
+   "group": "evidence",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-134"
+   ],
+   "why": "Only 40 hex digits count as a commit or ROM hash; anything else is a fault and is not compared.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-134": "complete"
+   }
+  },
+  {
+   "id": "ev-3",
+   "audit": "audit/engineering.json",
+   "group": "evidence",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-134"
+   ],
+   "why": "comparable is unknown, not yes, while a planned game or job is missing.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-134": "complete"
+   }
+  },
+  {
+   "id": "ev-4",
+   "audit": "audit/engineering.json",
+   "group": "evidence",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-134"
+   ],
+   "why": "A run named twice in the table of games is a fault that names both rows.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-134": "complete"
+   }
+  },
+  {
+   "id": "ev-5",
+   "audit": "audit/engineering.json",
+   "group": "evidence",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-125"
+   ],
+   "why": "Documents now say what is watched: the audit commit and what origin/dev holds (tests/README.md:8).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-125": "complete"
+   }
+  },
+  {
+   "id": "ev-6",
+   "audit": "audit/engineering.json",
+   "group": "evidence",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-134"
+   ],
+   "why": "digest.py --check fails when its count of answers is not the manifest's.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-134": "complete"
+   }
+  },
+  {
+   "id": "L-1",
+   "audit": "audit/engineering.json",
+   "group": "launchers",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-132"
+   ],
+   "why": "play() takes a flock for each run; a second launcher skips that game.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-132": "complete"
+   }
+  },
+  {
+   "id": "L-2",
+   "audit": "audit/engineering.json",
+   "group": "launchers",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "refuted",
+   "end": "nothing to do",
+   "where": [
+    "agents/results/audit-dec30/risks.md:299",
+    "agents/results/audit-dec30/audit/engineering.json"
+   ],
+   "why": "Refuted by the verifier: the wait loop does end. risks.md says so."
+  },
+  {
+   "id": "L-3",
+   "audit": "audit/engineering.json",
+   "group": "launchers",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-133"
+   ],
+   "why": "A start that names a saved game with no run to continue starts nothing and says how to restore.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-133": "complete"
+   }
+  },
+  {
+   "id": "L-4",
+   "audit": "audit/engineering.json",
+   "group": "launchers",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-132"
+   ],
+   "why": "An authorized job must name STOP_AT and GAME_KTOKENS (job_auth.REQUIRED); launcher has a token bound.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-132": "complete"
+   }
+  },
+  {
+   "id": "L-5",
+   "audit": "audit/engineering.json",
+   "group": "launchers",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-132"
+   ],
+   "why": "A start must name --model and --starters; there is no default.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-132": "complete"
+   }
+  },
+  {
+   "id": "L-6",
+   "audit": "audit/engineering.json",
+   "group": "launchers",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-133"
+   ],
+   "why": "keep.sh commits only the backup paths, refuses dev and master, has no fixed trailer.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-133": "complete"
+   }
+  },
+  {
+   "id": "L-7",
+   "audit": "audit/engineering.json",
+   "group": "launchers",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-129"
+   ],
+   "why": "batch.sh writes batch-TAG.pid and its comment names it.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-129": "complete"
+   }
+  },
+  {
+   "id": "cost-1",
+   "audit": "audit/engineering.json",
+   "group": "cost",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-126"
+   ],
+   "why": "A line of tokens for each model family, per ticket too; no prices. The guide's coder-rule paragraph was not reworded.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-126": "complete"
+   }
+  },
+  {
+   "id": "cost-2",
+   "audit": "audit/engineering.json",
+   "group": "cost",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-181"
+   ],
+   "why": "Approved, not built: a tools list for each seat that only reads (O45).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-181": "approved"
+   }
+  },
+  {
+   "id": "cost-3",
+   "audit": "audit/engineering.json",
+   "group": "cost",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-135",
+    "TLS-188"
+   ],
+   "why": "Settings check reads both settings files (also env), every tracked script, command and skill heads.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-135": "complete",
+    "TLS-188": "complete"
+   }
+  },
+  {
+   "id": "cost-4",
+   "audit": "audit/engineering.json",
+   "group": "cost",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-126"
+   ],
+   "why": "A transcript ending in a tool call with no result gets the still-running note.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-126": "complete"
+   }
+  },
+  {
+   "id": "appr-1",
+   "audit": "audit/engineering.json",
+   "group": "approval",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-130"
+   ],
+   "why": "Approved, not built: J held to what the kind counts (owner chose four, O49); point 49 asks how to add two files.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-130": "approved"
+   }
+  },
+  {
+   "id": "appr-2",
+   "audit": "audit/engineering.json",
+   "group": "approval",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-129"
+   ],
+   "why": "fleet.sh play ends with batch.sh's failure, and 4 if the launcher is not alive after the wait.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-129": "complete"
+   }
+  },
+  {
+   "id": "appr-3",
+   "audit": "audit/engineering.json",
+   "group": "approval",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "recorded",
+   "where": [
+    "docs/HANDOFF.md:343"
+   ],
+   "why": "The D6 clause is gone; the handoff says D6 is closed (O21) and the settings allow no command."
+  },
+  {
+   "id": "appr-4",
+   "audit": "audit/engineering.json",
+   "group": "approval",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-133"
+   ],
+   "why": "keep.sh commits with no session or model trailer (owner O37).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-133": "complete"
+   }
+  },
+  {
+   "id": "tix-1",
+   "audit": "audit/engineering.json",
+   "group": "tickets",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-124"
+   ],
+   "why": "check now names earlier builders, unfinished and circular dependencies, empty What or Accepted when.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-124": "complete"
+   },
+   "left": "check still passes a ticket whose state was set by hand with no Log line of any move (tried on a made-up ticket in review).",
+   "since": {
+    "kind": "register",
+    "what": "Named in the last table of `risks.md`, path 11, as held by words alone."
+   }
+  },
+  {
+   "id": "tix-2",
+   "audit": "audit/engineering.json",
+   "group": "tickets",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-123"
+   ],
+   "why": "BOARD.md holds open tickets and counts; closed rows are in CLOSED.md.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-123": "complete"
+   }
+  },
+  {
+   "id": "tix-3",
+   "audit": "audit/engineering.json",
+   "group": "tickets",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-124"
+   ],
+   "why": "ticket.py section writes What and Accepted when before approval.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-124": "complete"
+   }
+  },
+  {
+   "id": "tix-4",
+   "audit": "audit/engineering.json",
+   "group": "tickets",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-124"
+   ],
+   "why": "A held ticket is rejected only where its resume state could be; README says the same.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-124": "complete"
+   }
+  },
+  {
+   "id": "tix-5",
+   "audit": "audit/engineering.json",
+   "group": "tickets",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-124"
+   ],
+   "why": "--by must be one line of a known name.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-124": "complete"
+   }
+  },
+  {
+   "id": "tix-6",
+   "audit": "audit/engineering.json",
+   "group": "tickets",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-124"
+   ],
+   "why": "Standing faults are computed once a write (ticket.py refuse_new_faults).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-124": "complete"
+   }
+  },
+  {
+   "id": "tix-7",
+   "audit": "audit/engineering.json",
+   "group": "tickets",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-124"
+   ],
+   "why": "A failure after the ticket was written says what was and was not written.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-124": "complete"
+   }
+  },
+  {
+   "id": "lk-1",
+   "audit": "audit/engineering.json",
+   "group": "locks",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-127"
+   ],
+   "why": "Holder record carries boot id and start time; only a program with the job mark is stopped.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-127": "complete"
+   }
+  },
+  {
+   "id": "lk-2",
+   "audit": "audit/engineering.json",
+   "group": "locks",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-128"
+   ],
+   "why": "Approved, not built: an emulator with a holder's mark is not counted as outside.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-128": "approved"
+   }
+  },
+  {
+   "id": "lk-3",
+   "audit": "audit/engineering.json",
+   "group": "locks",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-128"
+   ],
+   "why": "Approved, not built: unit-tests and build share a group.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-128": "approved"
+   }
+  },
+  {
+   "id": "lk-4",
+   "audit": "audit/engineering.json",
+   "group": "locks",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-128"
+   ],
+   "why": "Approved, not built: waits are measured with a clock that only runs forward.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-128": "approved"
+   },
+   "left": "A killed job's `until` limit is still on the wall clock: TLS-128 names waits only (locks.py:344).",
+   "since": {
+    "kind": "note on a ticket",
+    "what": "Noted in the Log of TLS-128 (approved, not built), whose builder meets the same lines."
+   }
+  },
+  {
+   "id": "lk-5",
+   "audit": "audit/engineering.json",
+   "group": "locks",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-128"
+   ],
+   "why": "Approved, not built: a job that would wait for its own parent is refused at once.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-128": "approved"
+   }
+  },
+  {
+   "id": "lk-6",
+   "audit": "audit/engineering.json",
+   "group": "locks",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-127"
+   ],
+   "why": "stop() signals every program of the session and says what is left.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-127": "complete"
+   }
+  },
+  {
+   "id": "queue-1",
+   "audit": "audit/engineering.json",
+   "group": "queue",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-121"
+   ],
+   "why": "With --slot, spending, pool and job_kinds are read from dev.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-121": "complete"
+   }
+  },
+  {
+   "id": "queue-2",
+   "audit": "audit/engineering.json",
+   "group": "queue",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-121"
+   ],
+   "why": "A run refused because the job runs already writes no record and leaves still-running.json.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-121": "complete"
+   }
+  },
+  {
+   "id": "queue-3",
+   "audit": "audit/engineering.json",
+   "group": "queue",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-122",
+    "TLS-182"
+   ],
+   "why": "event withdrawn takes a waiting, assigned, stopped or invalid job out; add works afterwards.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-122": "complete",
+    "TLS-182": "complete"
+   }
+  },
+  {
+   "id": "queue-4",
+   "audit": "audit/engineering.json",
+   "group": "queue",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-131",
+    "TLS-198"
+   ],
+   "why": "Players kinds have retries 0; a failed paid job waits for the owner.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-131": "complete",
+    "TLS-198": "complete"
+   }
+  },
+  {
+   "id": "queue-5",
+   "audit": "audit/engineering.json",
+   "group": "queue",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-113"
+   ],
+   "why": "done and failed can be checked against the job's record (--record). Path 9 of risks.md names a typed done as a threat.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-113": "complete"
+   },
+   "left": "started, heartbeat and the push of queue.json are still by hand, and a done typed with no --record is still taken.",
+   "since": {
+    "kind": "register",
+    "what": "Named in the last table of `risks.md`, path 9, as open."
+   }
+  },
+  {
+   "id": "queue-6",
+   "audit": "audit/engineering.json",
+   "group": "queue",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-130"
+   ],
+   "why": "Approved, not built: the queue pattern asks for JOB= and the entry's own id.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-130": "approved"
+   }
+  },
+  {
+   "id": "queue-7",
+   "audit": "audit/engineering.json",
+   "group": "queue",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-121"
+   ],
+   "why": "The write of the last event has its own message: the command ran, and names the record file.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-121": "complete"
+   }
+  },
+  {
+   "id": "gate-1",
+   "audit": "audit/engineering.json",
+   "group": "gate",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-120"
+   ],
+   "why": "agents/mcp/** asks story and double-ko; story_check.py asks double-ko and harness.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-120": "complete"
+   }
+  },
+  {
+   "id": "gate-2",
+   "audit": "audit/engineering.json",
+   "group": "gate",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-120"
+   ],
+   "why": "agents/players/**, app/Makefile and saved_runs ask config and orchestrator-tests.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-120": "complete"
+   }
+  },
+  {
+   "id": "gate-3",
+   "audit": "audit/engineering.json",
+   "group": "gate",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "recorded",
+   "where": [
+    "agents/tickets/archive/TLS-118-master-and-dev-refuse-a-force-push-and-a.md:55",
+    "docs/WORKFLOWS.md:386"
+   ],
+   "why": "QA of TLS-118 named the stale paragraph, done in the next commit (e58dd02e); the section is rewritten."
+  },
+  {
+   "id": "gate-4",
+   "audit": "audit/engineering.json",
+   "group": "gate",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-120"
+   ],
+   "why": "The agents/mcp/** rule leaves out its .md files.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-120": "complete"
+   }
+  },
+  {
+   "id": "gate-5",
+   "audit": "audit/engineering.json",
+   "group": "gate",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-138"
+   ],
+   "why": "Ticket files, board and closed list ask only the always-run checks; ticket.py check holds the board.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-138": "complete"
+   },
+   "left": "A push of the queue file still runs orchestrator-tests, on purpose: a test reads the real one (test-routing.yaml:286).",
+   "since": {
+    "kind": "nothing more",
+    "what": "On purpose: a test reads the queue's real file, so a push that changes it runs that test (the Log of TLS-138)."
+   }
+  },
+  {
+   "id": "eng-missed-1",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-124"
+   ],
+   "why": "find() refuses to write to an id that two files share.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-124": "complete"
+   }
+  },
+  {
+   "id": "eng-missed-2",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-126"
+   ],
+   "why": "Short forms that name several tickets get a (several) row or (not shared out).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-126": "complete"
+   }
+  },
+  {
+   "id": "eng-missed-3",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-129"
+   ],
+   "why": "A batch that refuses or a launcher dead after the wait makes the job fail.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-129": "complete"
+   }
+  },
+  {
+   "id": "eng-missed-4",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-130"
+   ],
+   "why": "Approved, not built: the players kinds' count and J become one number.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-130": "approved"
+   }
+  },
+  {
+   "id": "eng-missed-5",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-120",
+    "TLS-125"
+   ],
+   "why": "rounds/** and playthrough_runs.csv ask config and orchestrator-tests; stored files dev holds are watched.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-120": "complete",
+    "TLS-125": "complete"
+   }
+  },
+  {
+   "id": "eng-missed-6",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-119"
+   ],
+   "why": "ci.yml runs every check of the routing table; test_ci.py holds the two together.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-119": "complete"
+   }
+  },
+  {
+   "id": "eng-missed-7",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-120"
+   ],
+   "why": "Every app/** file but documents now asks the story check.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-120": "complete"
+   }
+  },
+  {
+   "id": "eng-missed-8",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-133",
+    "TLS-233"
+   ],
+   "why": "TLS-133 records a game on another ROM; TLS-233 (proposed, point 53) would refuse it under a job.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-133": "complete",
+    "TLS-233": "proposed"
+   }
+  },
+  {
+   "id": "eng-missed-9",
+   "audit": "audit/engineering.json",
+   "group": "",
+   "kind": "missed by the auditors, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-133"
+   ],
+   "why": "A failed push writes backup-failed.log, and the players' machine brief tells the caretaker to look.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-133": "complete"
+   }
+  },
+  {
+   "id": "BAL-F1",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-150"
+   ],
+   "why": "Planner lines become jobs the queue accepts; QA queued all 2,713 stored lines into made-up queues.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-150": "complete"
+   }
+  },
+  {
+   "id": "BAL-F2",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-151",
+    "TLS-203"
+   ],
+   "why": "A job names earlier result files and fights only what is new; their settings travel with the rows.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-151": "complete",
+    "TLS-203": "complete"
+   }
+  },
+  {
+   "id": "BAL-F3",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-150"
+   ],
+   "why": "Its What names this; each queued share's record holds minutes and command. Runs made before have none.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-150": "complete"
+   }
+  },
+  {
+   "id": "BAL-F4",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-152"
+   ],
+   "why": "Collection takes the settings file beside each result; manifest lists configuration hash and ROM.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-152": "complete"
+   }
+  },
+  {
+   "id": "BAL-F5",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "no end found",
+   "where": [],
+   "why": "No ticket, owner point, risk path or audit record names it. Re-counted: 38 files, 60,526 rows, no JSON, no config column.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into `agents/sim/README.md` (DOC-051): 38 tables, 60,526 fights, nothing stored says what made them."
+   }
+  },
+  {
+   "id": "BAL-F6",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-152",
+    "TLS-137",
+    "agents/results/audit-dec30/ledger.md:779"
+   ],
+   "why": "A round compares config and ROM; a paid job runs on a commit dev holds; the ledger records the misleading commit field.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-152": "complete",
+    "TLS-137": "complete"
+   },
+   "left": "The configuration still leaves out the emulator's driver (sim.py:473-474 hashes no harness.lua, gba.py or mcp_server.py), and no ticket or record decides that.",
+   "since": {
+    "kind": "ticket or point",
+    "what": "TLS-279, proposed; point 76 of `report.md`, section 10. The simulator's guide names the gap since Dec 31 (DOC-051)."
+   }
+  },
+  {
+   "id": "BAL-F7",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "DOC-019",
+    "DOC-023",
+    "DOC-024"
+   ],
+   "why": "Step 3 of balance.md: the lead starts nothing; the orchestrator queues. Lead role and hand runs follow.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-019": "complete",
+    "DOC-023": "complete",
+    "DOC-024": "complete"
+   }
+  },
+  {
+   "id": "BAL-F8",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-153"
+   ],
+   "why": "The check of the sets says in one line that the build is missing. Approved, not built.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-153": "approved"
+   }
+  },
+  {
+   "id": "BAL-F9",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "owner",
+   "where": [
+    "O79",
+    "point 16"
+   ],
+   "why": "Only the seats part: never-worked seats are kept and get a first task.",
+   "left": "No record names the two reports balance_r2x54.md and balance_r3x54.md (cited by 8 tickets, not tracked) or the lead's overruns with no tokens.",
+   "since": {
+    "kind": "guide",
+    "what": "The two reports were taken out on purpose on Dec 27 with DOC-002 (`16d4482c` on GitHub); where they can be read is in `agents/teams/balance.md` (DOC-051). The lead's two overruns are in `agents/results/rounds.md` as 'not reported'."
+   }
+  },
+  {
+   "id": "BAL-F10",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-136"
+   ],
+   "why": "Its Log line 43 takes the finding in: builder writes the test, 'tests' line corrected at approval.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-136": "approved"
+   },
+   "left": "The 'tests' line still names tests/play/check_sim.py, which does not exist, and the recorded yes now holds it (ticket.py:579); no ticket adds a known-battle test of sim.py.",
+   "since": {
+    "kind": "ticket or point",
+    "what": "Point 75 of `report.md`, section 10, asks the owner for the yes on TLS-136 again, on the corrected ticket."
+   }
+  },
+  {
+   "id": "BAL-O1",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-150"
+   ],
+   "why": "sim_jobs.py: the proposed new script, words in order, job folder, shares cut to the limit.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-150": "complete"
+   }
+  },
+  {
+   "id": "BAL-O2",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-151",
+    "TLS-203"
+   ],
+   "why": "Built as proposed: named earlier files with sha1, copied before the start.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-151": "complete",
+    "TLS-203": "complete"
+   }
+  },
+  {
+   "id": "BAL-O3",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-152"
+   ],
+   "why": "Takes the JSON beside each --out; --check compares jobs of one lever setting only.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-152": "complete"
+   }
+  },
+  {
+   "id": "BAL-O4",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "DOC-019"
+   ],
+   "why": "Step 3 and the tools paragraph say the orchestrator queues; lines are never started by hand.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-019": "complete"
+   }
+  },
+  {
+   "id": "balance-owner-1",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O32",
+    "O95",
+    "point 6",
+    "point 48"
+   ],
+   "why": "One job got its yes and ran; standing yes on the own machine until Jan 7; a cloud job needs its own."
+  },
+  {
+   "id": "balance-owner-2",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O79",
+    "point 16"
+   ],
+   "why": "Seats kept; each gets a first small task in the next round of its team."
+  },
+  {
+   "id": "balance-owner-3",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O80",
+    "point 17",
+    "agents/results/rounds.md:24"
+   ],
+   "why": "Owner said total it; the row of Dec 30 holds the total (16 of 18 sessions still listed)."
+  },
+  {
+   "id": "PLA-F1",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "owner",
+   "where": [
+    "O93",
+    "O54",
+    "TLS-157"
+   ],
+   "why": "Play tests are now small between batches, full only before a release; a job may end at a Badge.",
+   "ticket_states": {
+    "TLS-157": "complete"
+   }
+  },
+  {
+   "id": "PLA-F2",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-159",
+    "point 10"
+   ],
+   "why": "A costlier model needs the owner's words. Proposed; point 10 is open, with measured numbers.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-159": "proposed"
+   }
+  },
+  {
+   "id": "PLA-F3",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-156"
+   ],
+   "why": "A game starts from a saved game at a Badge. Approved; only the saving is built first (O55).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-156": "approved"
+   }
+  },
+  {
+   "id": "PLA-F4",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-155",
+    "TLS-158",
+    "TLS-261",
+    "TLS-269"
+   ],
+   "why": "Digest lists first-hand answers; TLS-155's Log names the first interviewed round as the measure.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-155": "complete",
+    "TLS-158": "complete",
+    "TLS-261": "complete",
+    "TLS-269": "approved"
+   }
+  },
+  {
+   "id": "PLA-F5",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-154",
+    "TLS-235"
+   ],
+   "why": "Token rows of players, interviewers and caretakers are collected; round 5's lost figures stay lost.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-154": "complete",
+    "TLS-235": "complete"
+   }
+  },
+  {
+   "id": "PLA-F6",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "register",
+   "where": [
+    "path 2",
+    "path 3",
+    "agents/results/audit-dec30/risks.md:83",
+    "docs/WORKFLOWS.md:716"
+   ],
+   "why": "Path 2: launchers ask for no one's yes, built in part. Branch-not-machine is written in WORKFLOWS."
+  },
+  {
+   "id": "PLA-F7",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "owner",
+   "where": [
+    "O79",
+    "point 16",
+    "agents/results/audit-dec30/player-round-request.md:26"
+   ],
+   "why": "Seats kept with a first task; the request names the Haiku-medium interviewer, first measured on machine 1.",
+   "left": "No brief was written for the playtest coordinator or for the player-experience team, and no ticket asks for one.",
+   "since": {
+    "kind": "ticket or point",
+    "what": "DOC-052, proposed: a brief for the team, to be written before the first play test's evidence is read."
+   }
+  },
+  {
+   "id": "PLA-F8",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-157"
+   ],
+   "why": "Its What states the 16 of 22; an authorized job may end its games at a Badge.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-157": "complete"
+   }
+  },
+  {
+   "id": "PLA-O1",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-155"
+   ],
+   "why": "Built: first_hand.json lists the first-hand answers by theme with run and line.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-155": "complete"
+   }
+  },
+  {
+   "id": "PLA-O2",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-157",
+    "O93",
+    "TLS-264"
+   ],
+   "why": "END_BADGE in the job (built); 18 games by default (O93); the round's question is TLS-264 (approved).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-157": "complete",
+    "TLS-264": "approved"
+   }
+  },
+  {
+   "id": "PLA-O3",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-156"
+   ],
+   "why": "The proposal itself: keep a save at each Badge and start from one.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-156": "approved"
+   }
+  },
+  {
+   "id": "PLA-O4",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-159"
+   ],
+   "why": "The proposal itself. Proposed; waits for point 10.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-159": "proposed"
+   }
+  },
+  {
+   "id": "PLA-O5",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-154",
+    "TLS-235"
+   ],
+   "why": "Collection takes the two token files per machine; caretakers from caretakers.json.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-154": "complete",
+    "TLS-235": "complete"
+   }
+  },
+  {
+   "id": "player-experience-owner-1",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 10",
+    "O53",
+    "TLS-159"
+   ],
+   "why": "Open: which model plays, with the measured cost and yield.",
+   "ticket_states": {
+    "TLS-159": "proposed"
+   }
+  },
+  {
+   "id": "player-experience-owner-2",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O93",
+    "O54",
+    "point 11"
+   ],
+   "why": "18 games between batches; a job may name the Badge they end at."
+  },
+  {
+   "id": "player-experience-owner-3",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O55",
+    "point 12"
+   ],
+   "why": "Only the saving is built; starting from a save is decided after the next round."
+  },
+  {
+   "id": "player-experience-owner-4",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O79",
+    "point 16"
+   ],
+   "why": "The seats are kept.",
+   "left": "Who writes the player-experience team's brief was never put to the owner.",
+   "since": {
+    "kind": "ticket or point",
+    "what": "DOC-052, proposed: the next session's orchestrator may approve it; it makes no seat and no rule."
+   }
+  },
+  {
+   "id": "ART-F1",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-160"
+   ],
+   "why": "The cited sheet is kept in the repository (O57). Approved, not built; old lost sheets stay lost.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-160": "approved"
+   }
+  },
+  {
+   "id": "ART-F2",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "high",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-160",
+    "agents/teams/README.md"
+   ],
+   "why": "TLS-160's evidence names F2; sheets a ticket cites are kept and pool sheets reach an inspector.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-160": "approved"
+   },
+   "left": "The album, the sprites team's first source, still cannot be made from a clone: it needs a played machine (the teams' guide says so).",
+   "since": {
+    "kind": "nothing more",
+    "what": "Stays as the teams' guide says it: an album's sheets can be made only on a machine that played. TLS-160 keeps the sheet a ticket cites."
+   }
+  },
+  {
+   "id": "ART-F3",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-161"
+   ],
+   "why": "A check redraws each generated screen and compares with the committed file. Approved, not built.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-161": "approved"
+   }
+  },
+  {
+   "id": "ART-F4",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "no end found",
+   "where": [],
+   "why": "No ticket or record takes it. rounds.md:9 shows one inspector on Dec 25; no run of the lead-names-sheets flow is shown.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into the teams' guide, rule 4 (DOC-051): the first art round is the first trial of it."
+   }
+  },
+  {
+   "id": "ART-F5",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "DOC-020",
+    "DOC-025"
+   ],
+   "why": "Cheap checks before the pick, full checks on the picked batch; trial builds in worktrees.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-020": "complete",
+    "DOC-025": "complete"
+   }
+  },
+  {
+   "id": "ART-F6",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-154",
+    "TLS-126"
+   ],
+   "why": "TLS-154 cites F6 (collects round token rows); TLS-126 shares out labels that name several tickets.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-154": "complete",
+    "TLS-126": "complete"
+   },
+   "left": "Nothing records tokens per inspector or sheet, and TLS-154 does not touch art tickets' token fields; old zeros stay.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into the teams' guide, rule 8 (DOC-051). The zeros of old tickets stay: closed tickets are history."
+   }
+  },
+  {
+   "id": "ART-F7",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-160"
+   ],
+   "why": "A picture job writes into the round's job folder and the collection lists the sheets.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-160": "approved"
+   }
+  },
+  {
+   "id": "ART-F8",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "low",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "no end found",
+   "where": [],
+   "why": "Only the archived UI tickets name monotype_ui_options.py. The file is absent; no record says why or who redraws options.",
+   "since": {
+    "kind": "guide",
+    "what": "The script was taken out on purpose on Dec 27 with DOC-002 (`0c49bec5` on GitHub; the clone QA read is shallow and does not reach it). Written into `agents/teams/ui.md` (DOC-051)."
+   }
+  },
+  {
+   "id": "ART-F9",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "finding",
+   "severity": "medium",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "no end found",
+   "where": [],
+   "why": "Teams' guide and synthesis point 7 only restate that rules hold it; no decision, ticket or risk path. TLS-181 covers reading seats only.",
+   "since": {
+    "kind": "register",
+    "what": "Named under the last table of `risks.md` as held by rules alone."
+   }
+  },
+  {
+   "id": "ART-O1",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-160"
+   ],
+   "why": "The proposal itself, with sprite sheets added to the picture job's kind.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-160": "approved"
+   }
+  },
+  {
+   "id": "ART-O2",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-161"
+   ],
+   "why": "The proposal itself: a check outside app/ redraws into a scratch folder.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-161": "approved"
+   }
+  },
+  {
+   "id": "ART-O3",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "DOC-020"
+   ],
+   "why": "Built as proposed in animation.md.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-020": "complete"
+   }
+  },
+  {
+   "id": "ART-O4",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "proposed improvement",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "no end found",
+   "where": [],
+   "why": "No ticket or record on labelling lead, inspector and artist starts by team and sheet. synthesis R8 is only a ticket's cost field.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into the teams' guide, rule 8 (DOC-051): what an agent's start must say to be counted by team and sheet."
+   }
+  },
+  {
+   "id": "art (lens teams ui, animation, sprites)-owner-1",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O57",
+    "point 14"
+   ],
+   "why": "Owner chose: keep the one cited sheet. So a sprite round still follows a play round."
+  },
+  {
+   "id": "art (lens teams ui, animation, sprites)-owner-2",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O46",
+    "point 4",
+    "DOC-020",
+    "DOC-025"
+   ],
+   "why": "Trial build each, never merged; the brief has only cheap checks before the pick.",
+   "ticket_states": {
+    "DOC-020": "complete",
+    "DOC-025": "complete"
+   }
+  },
+  {
+   "id": "art (lens teams ui, animation, sprites)-owner-3",
+   "audit": "audit/leads.json",
+   "group": "art (lens teams ui, animation, sprites)",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "O79",
+    "point 16"
+   ],
+   "why": "Seats kept; each gets a first small task."
+  },
+  {
+   "id": "balance-missed-1",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "no end found",
+   "where": [],
+   "why": "No record says it. Checked: gym_attempts.csv holds all54, r2x54, r3x54 and r4 tags, no r5b.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into `agents/teams/balance.md`, step 1, and `docs/NEXT_SESSION.md` (DOC-051): no stored game was played on the game as it is now."
+   }
+  },
+  {
+   "id": "balance-missed-2",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "DOC-019",
+    "DOC-023"
+   ],
+   "why": "The brief no longer tells the team to start a run; guide and lead role say the same.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-019": "complete",
+    "DOC-023": "complete"
+   }
+  },
+  {
+   "id": "balance-missed-3",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-150"
+   ],
+   "why": "A queued share's record holds its minutes and command. The old machines' logs are not recovered.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-150": "complete"
+   }
+  },
+  {
+   "id": "balance-missed-4",
+   "audit": "audit/leads.json",
+   "group": "balance",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-151"
+   ],
+   "why": "Its What names .csv.gz against .csv; the job runner unpacks the named earlier files.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-151": "complete"
+   }
+  },
+  {
+   "id": "player-experience-missed-1",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-155"
+   ],
+   "why": "Names TLS-078 and, in its Log, the first interviewed round as where its fix is measured.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-155": "complete"
+   }
+  },
+  {
+   "id": "player-experience-missed-2",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-158",
+    "TLS-261",
+    "TLS-269"
+   ],
+   "why": "Looks asked only of what a player was shown; gap between sessions is TLS-269.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-158": "complete",
+    "TLS-261": "complete",
+    "TLS-269": "approved"
+   }
+  },
+  {
+   "id": "player-experience-missed-3",
+   "audit": "audit/leads.json",
+   "group": "player-experience",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "recorded",
+   "where": [
+    "agents/results/audit-dec30/player-round-request.md:26",
+    "agents/results/audit-dec30/player-round-request.md:69"
+   ],
+   "why": "The request states round 4's interviewers were Sonnet, this seat is Haiku medium, and compares costs with that said.",
+   "left": "Nothing says round 4's answers are no baseline for quality; TLS-155's Log plans to compare the second-hand share with round 4 without naming the model change.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into the teams' guide beside what a play round gives (DOC-051): round 4's answers are no measure of a new interviewer's."
+   }
+  },
+  {
+   "id": "art-missed-1",
+   "audit": "audit/leads.json",
+   "group": "art",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-163"
+   ],
+   "why": "A standing check plays the changed animations. Approved, waits (O64).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-163": "approved"
+   }
+  },
+  {
+   "id": "art-missed-2",
+   "audit": "audit/leads.json",
+   "group": "art",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-160"
+   ],
+   "why": "Its What and evidence name the gone branches; it keeps the cited picture instead.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-160": "approved"
+   },
+   "left": "Nothing keeps or recovers the proposal branches the tickets cite, and nobody checked whether their commits survive.",
+   "since": {
+    "kind": "nothing more",
+    "what": "Checked on Dec 31, 09:45 UTC: GitHub holds ten branches, and none that the tickets cite is among them. Nothing can bring them back; TLS-160 keeps the cited picture from now on."
+   }
+  },
+  {
+   "id": "art-missed-3",
+   "audit": "audit/leads.json",
+   "group": "art",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-160"
+   ],
+   "why": "Proposed change: the picture job's kind may also draw sprite sheets (not in its Accepted when).",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-160": "approved"
+   }
+  },
+  {
+   "id": "art-missed-4",
+   "audit": "audit/leads.json",
+   "group": "art",
+   "kind": "missed by the lead, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-162",
+    "TLS-202"
+   ],
+   "why": "anim_sheet.py keeps a 'before' and draws one sheet of both.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-162": "complete",
+    "TLS-202": "complete"
+   }
+  },
+  {
+   "id": "G-DOC-1",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "DOC-021"
+   ],
+   "why": "docs_check.py --since lists pages naming changed files; agents/teams/docs.md runs it before a merge that changes a script and after a batch.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-021": "complete"
+   }
+  },
+  {
+   "id": "G-DOC-2",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "DOC-018"
+   ],
+   "why": "docs/README.md:33-36 has rows for both sets; step 3 of the docs brief already re-runs named commands.",
+   "covers": "part",
+   "ticket_states": {
+    "DOC-018": "complete"
+   },
+   "left": "Neither agents/teams/docs.md nor the doc-keeper role file names the two sets or says that reference.py writes some reference pages.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into `agents/teams/docs.md` (DOC-051). The role file of the documents' keeper is the owner's and stays."
+   }
+  },
+  {
+   "id": "G-DOC-3",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "DOC-021"
+   ],
+   "why": "The rule is in agents/teams/docs.md (no counts, commit ids or line numbers in shown output), not in the doc-keeper role file.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-021": "complete"
+   }
+  },
+  {
+   "id": "G-DOC-4",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "no end found",
+   "where": [
+    "agents/results/audit-dec30/levers-end.md:164"
+   ],
+   "why": "DOC-021 cites finding 4 but only attacks stale pages; no record takes or refuses the one-look review rule. levers-end.md:164 only keeps review and QA.",
+   "since": {
+    "kind": "declined",
+    "what": "Declined: it would be a new rule for reviewers, which is the owner's to make, and the audit's own verifier refuted its headline (rework cost less than writing). The numbers a later decision needs are in `levers-end.md`, sections 3 and 6."
+   }
+  },
+  {
+   "id": "G-DOC-5",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "nothing to do",
+   "where": [
+    "agents/results/audit-dec30/audit/groups.json"
+   ],
+   "why": "Auditor proposed no change; the verifier added one outside edit that the ticket Log records."
+  },
+  {
+   "id": "G-DOC-6",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "owner",
+   "where": [
+    "O69",
+    "point 18",
+    "DOC-035",
+    "docs/WORKFLOWS.md:1046"
+   ],
+   "why": "Owner chose the commands document; the standing list stands there and CLAUDE.md points to it.",
+   "ticket_states": {
+    "DOC-035": "complete"
+   }
+  },
+  {
+   "id": "G-DOC-owner-1",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 18",
+    "O69",
+    "DOC-035",
+    "DOC-036"
+   ],
+   "why": "Asked and answered; built.",
+   "ticket_states": {
+    "DOC-035": "complete",
+    "DOC-036": "complete"
+   }
+  },
+  {
+   "id": "G-CARE-1",
+   "audit": "audit/groups.json",
+   "group": "G-CARE (caretaker and its cloud machines)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "register",
+   "where": [
+    "path 3",
+    "path 4",
+    "O67",
+    "TLS-116"
+   ],
+   "why": "Path 3: ordinary push to dev still accepted by GitHub; built in part. Hook installed before machine 1 (TLS-116); queue file guarded (O67).",
+   "ticket_states": {
+    "TLS-116": "complete"
+   }
+  },
+  {
+   "id": "G-CARE-2",
+   "audit": "audit/groups.json",
+   "group": "G-CARE (caretaker and its cloud machines)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "DOC-030",
+    "TLS-114"
+   ],
+   "why": "docs/WORKFLOWS.md:169-179 says the LOOK line is expected, how to judge liveness, and after how long (150 min).",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-030": "complete",
+    "TLS-114": "complete"
+   }
+  },
+  {
+   "id": "G-CARE-3",
+   "audit": "audit/groups.json",
+   "group": "G-CARE (caretaker and its cloud machines)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "DOC-022"
+   ],
+   "why": "WORKER.md step 1 has the checkout commands; agents/players/fleet_machine.md points to resources.yaml for the number of machines.",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-022": "complete"
+   }
+  },
+  {
+   "id": "G-CARE-4",
+   "audit": "audit/groups.json",
+   "group": "G-CARE (caretaker and its cloud machines)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "recorded",
+   "where": [
+    "docs/WORKFLOWS.md:142",
+    "agents/results/audit-dec30/phase7.md:20",
+    "agents/results/audit-dec30/ledger.md:2329",
+    "agents/results/audit-dec30/ledger.md:2593"
+   ],
+   "why": "WORKFLOWS says no script holds one-then-five; machine 1 passed, same ROM, before 2-5; sessions archived."
+  },
+  {
+   "id": "G-CARE-5",
+   "audit": "audit/groups.json",
+   "group": "G-CARE (caretaker and its cloud machines)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "register",
+   "where": [
+    "path 12",
+    "O24"
+   ],
+   "why": "Path 12 Since line: a plain cloud session has no role file and is held by its brief alone. The probe driver showed what such a session is offered."
+  },
+  {
+   "id": "G-CARE (caretaker and its cloud machines)-owner-1",
+   "audit": "audit/groups.json",
+   "group": "G-CARE (caretaker and its cloud machines)",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 19",
+    "O67",
+    "TLS-218"
+   ],
+   "why": "Owner: the gate guards the queue file and the approval; GitHub stays as it is.",
+   "ticket_states": {
+    "TLS-218": "complete"
+   }
+  },
+  {
+   "id": "G-QA-1",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-172",
+    "TLS-217"
+   ],
+   "why": "ticket.py refuses to close a game, check or gate ticket without QA ready (O33); teams guide step 6 says it. The push gate asks no QA verdict.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-172": "complete",
+    "TLS-217": "complete"
+   }
+  },
+  {
+   "id": "G-QA-2",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-171",
+    "DOC-027"
+   ],
+   "why": "Verdict lines have a fixed form with the commit; check lists closed tickets whose files changed later.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-171": "complete",
+    "DOC-027": "complete"
+   }
+  },
+  {
+   "id": "G-QA-3",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "owner",
+   "where": [
+    "point 20",
+    "O68",
+    "DOC-035",
+    "docs/WORKFLOWS.md"
+   ],
+   "why": "Owner: a release needs all checks passed, none left out; release brief and WORKFLOWS Release say so and hold the full steps.",
+   "ticket_states": {
+    "DOC-035": "complete"
+   }
+  },
+  {
+   "id": "G-QA-4",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "recorded",
+   "where": [
+    "agents/results/audit-dec30/registry.md:125"
+   ],
+   "why": "No change was proposed; the registry row names the release steps that were not run and that a release is the owner’s."
+  },
+  {
+   "id": "G-QA-5",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "nothing to do",
+   "where": [
+    "agents/results/audit-dec30/audit/groups.json"
+   ],
+   "why": "Auditor: no further change warranted; confirmed."
+  },
+  {
+   "id": "G-QA-6",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-178",
+    "TLS-171"
+   ],
+   "why": "TLS-178 had a reviewer read the opening text of agent_cost.py line by line (the unread lines); TLS-171 lists such later changes.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-178": "complete",
+    "TLS-171": "complete"
+   }
+  },
+  {
+   "id": "G-QA (qa-release, team release, release build, showcase)-owner-1",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 1",
+    "O33",
+    "TLS-172"
+   ],
+   "why": "Owner: QA needed for game, check and gate tickets; documents close on the reviewer.",
+   "ticket_states": {
+    "TLS-172": "complete"
+   }
+  },
+  {
+   "id": "G-QA (qa-release, team release, release build, showcase)-owner-2",
+   "audit": "audit/groups.json",
+   "group": "G-QA (qa-release, team release, release build, showcase)",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 20",
+    "O68",
+    "DOC-035"
+   ],
+   "why": "Owner: never.",
+   "ticket_states": {
+    "DOC-035": "complete"
+   }
+  },
+  {
+   "id": "G-ORC-1",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "ticket",
+   "where": [
+    "TLS-171",
+    "TLS-172",
+    "point 25",
+    "O78"
+   ],
+   "why": "A verdict names its commit and a move is refused on another one; the owner kept that fix alone (O78).",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-171": "complete",
+    "TLS-172": "complete"
+   },
+   "left": "The move compares with the commit the caller names, not HEAD, and no script checks a merge made before review; the orchestrator still types the line.",
+   "since": {
+    "kind": "nothing more",
+    "what": "The owner kept the built fix alone (O78): a verdict names its commit, and a move is refused on another one."
+   }
+  },
+  {
+   "id": "G-ORC-2",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "no end found",
+   "where": [
+    "agents/results/audit-dec30/report.md:350"
+   ],
+   "why": "No Own-change trailer, list or rule exists. report.md:350 says only that the last document corrections were read by others.",
+   "since": {
+    "kind": "answered",
+    "what": "Measured on Dec 31 with `tools/own_changes.py` at `a5f4a654`: 174 commits changed code, a check or a document, each belongs to a ticket, and for 172 a reviewer or QA had the change in the checkout it read. The other two (`6be0ba49`, `c6d08474`) had their document edits read by the reviewer of DOC-051; that QA read `6be0ba49` itself stands in TLS-164's Log only in a line of the orchestrator's. The script is named in TLS-256 for whoever makes the audit's scripts tools."
+   }
+  },
+  {
+   "id": "G-ORC-3",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "recorded",
+   "where": [
+    "docs/HANDOFF.md:31",
+    "O81"
+   ],
+   "why": "The handoff now names TLS-118 as the one exception."
+  },
+  {
+   "id": "G-ORC-4",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "nothing to do",
+   "where": [
+    "agents/results/audit-dec30/audit/groups.json"
+   ],
+   "why": "Verifier: the proposed test exists; no change needed."
+  },
+  {
+   "id": "G-ORC-5",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "confirmed",
+   "end": "nothing to do",
+   "where": [
+    "agents/results/audit-dec30/audit/groups.json"
+   ],
+   "why": "Confirmed: no change warranted."
+  },
+  {
+   "id": "G-ORC-6",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "ticket",
+   "where": [
+    "TLS-168"
+   ],
+   "why": "Repeated messages are counted once; the practice of fresh agents is recorded in ledger.md section 8 and levers.md.",
+   "covers": "part",
+   "ticket_states": {
+    "TLS-168": "complete"
+   },
+   "left": "The teams’ guide does not say to give a second look or QA to a fresh agent with a short brief when the history is long.",
+   "since": {
+    "kind": "guide",
+    "what": "Written into the teams' guide, rule 7 (DOC-051), as what was measured, not as a rule."
+   }
+  },
+  {
+   "id": "G-ORC-7",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "finding",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "partly",
+   "end": "no end found",
+   "where": [
+    "agents/results/audit-dec30/synthesis.md"
+   ],
+   "why": "No script writes the ledger table or budget row; TLS-256 does not cover record writing; R7 (shorter sessions) is another remedy, not an answer.",
+   "since": {
+    "kind": "declined",
+    "what": "Declined: the script would serve a ledger of the audit's form, and the next session keeps none (its records are the tickets, `rounds.md` and the handoff). Noted in the Log of TLS-256."
+   }
+  },
+  {
+   "id": "G-ORC-owner-1",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 21",
+    "O81"
+   ],
+   "why": "Owner accepted TLS-118 as an exception."
+  },
+  {
+   "id": "G-ORC-owner-2",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "for the owner",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 22",
+    "O66",
+    "TLS-216"
+   ],
+   "why": "Owner: any gate check may run in parts; built.",
+   "ticket_states": {
+    "TLS-216": "complete"
+   }
+  },
+  {
+   "id": "G-DOC-missed-1",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-168"
+   ],
+   "why": "agent_cost.py counts each message once across all transcripts.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-168": "complete"
+   }
+  },
+  {
+   "id": "G-DOC-missed-2",
+   "audit": "audit/groups.json",
+   "group": "G-DOC",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "DOC-037",
+    "DOC-018"
+   ],
+   "why": "DOC-018 Log: points outside the two sets are passed to DOC-037; the tickets README row review is corrected (3085bc8c).",
+   "covers": "whole",
+   "ticket_states": {
+    "DOC-037": "complete",
+    "DOC-018": "complete"
+   }
+  },
+  {
+   "id": "G-QA-missed-1",
+   "audit": "audit/groups.json",
+   "group": "G-QA",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "no end found",
+   "where": [
+    ".claude/agents/qa-release.md:15",
+    "agents/config/test-routing.yaml:36"
+   ],
+   "why": "The role file still says run no ticket.py, and the always-run tickets check is ticket.py check. No ticket or record.",
+   "since": {
+    "kind": "ticket or point",
+    "what": "TLS-280, proposed; point 77 of `report.md`, section 10: the role files are the owner's."
+   }
+  },
+  {
+   "id": "G-QA-missed-2",
+   "audit": "audit/groups.json",
+   "group": "G-QA",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "recorded",
+   "where": [
+    "agents/results/audit-dec30/ledger.md:1056",
+    "TLS-171"
+   ],
+   "why": "Ledger 06:30 records the fault, the later looks and the rule since; TLS-171 ties verdicts to commits.",
+   "ticket_states": {
+    "TLS-171": "complete"
+   }
+  },
+  {
+   "id": "G-ORC-missed-1",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "ticket",
+   "where": [
+    "TLS-172"
+   ],
+   "why": "A ticket of more than documents closes only with QA ready.",
+   "covers": "whole",
+   "ticket_states": {
+    "TLS-172": "complete"
+   }
+  },
+  {
+   "id": "G-ORC-missed-2",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "no end found",
+   "where": [
+    "agents/results/audit-dec30/audit/groups.json"
+   ],
+   "why": "No record says anyone read the document edits of a17f0343 and e58dd02e, or why not.",
+   "since": {
+    "kind": "answered",
+    "what": "The reviewer of DOC-051 compared the document edits of `a17f0343` and `e58dd02e` with today's pages (Dec 31): each sentence is still true or was replaced by later tickets."
+   }
+  },
+  {
+   "id": "G-ORC-missed-3",
+   "audit": "audit/groups.json",
+   "group": "G-ORC",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "owner",
+   "where": [
+    "point 24",
+    "O71",
+    "DOC-035"
+   ],
+   "why": "Owner: in an audit a ticket closes on QA’s word and the report lists what has landed.",
+   "ticket_states": {
+    "DOC-035": "complete"
+   }
+  },
+  {
+   "id": "G-CARE-missed-1",
+   "audit": "audit/groups.json",
+   "group": "G-CARE",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "recorded",
+   "where": [
+    "agents/results/audit-dec30/phase7.md:22",
+    "agents/results/audit-dec30/ledger.md:1524",
+    "O21"
+   ],
+   "why": "Five real machines ran the brief’s commands; what did wait was a message and one connector call, and the briefs now forbid both."
+  },
+  {
+   "id": "G-CARE-missed-2",
+   "audit": "audit/groups.json",
+   "group": "G-CARE",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "recorded",
+   "where": [
+    "agents/results/audit-dec30/phase7.md:22",
+    "agents/results/audit-dec30/ledger.md:1473"
+   ],
+   "why": "Machine 1 was tested on the second landing’s candidate, a later one that asked for the story check."
+  },
+  {
+   "id": "G-CARE-missed-3",
+   "audit": "audit/groups.json",
+   "group": "G-CARE",
+   "kind": "missed by the auditor, found by a verifier",
+   "severity": "",
+   "verdict_of_the_audits_verifier": "",
+   "end": "nothing to do",
+   "where": [
+    "agents/results/audit-dec30/audit/groups.json"
+   ],
+   "why": "A correction to one auditor’s sum (7.1M); no page repeats the sum, and the verifier’s 10.1M stands beside it."
+  }
+ ]
+}

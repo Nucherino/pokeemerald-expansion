@@ -9,7 +9,8 @@ the generated look-up pages or the queue's file:
 
 - its tickets are those that its message names; where the message names none, those whose text names the commit;
 - a reader's line is a line of a ticket's Log under the reviewer's or QA's name, whatever its verdict. It is about the
-  commit its verdict names; an older line, written before verdicts had a form, about every commit it names;
+  commit its verdict names; a line without a verdict in that form (most are older than the form) is about every commit
+  it names, also in passing;
 - the commit counts as "in front of a reader" when a reader's line of any ticket is about the commit itself, or when
   one of its own tickets is about a later commit that contains it, or about a commit where every file it changed has
   the same content. A file it deleted counts only in the first two ways.

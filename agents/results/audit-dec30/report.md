@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 09:38 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 10:06 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -18,7 +18,7 @@ command just run, [E] estimated, [U] not verified. Every path without a folder i
 | | When the audit began (Dec 30, 02:30 UTC) [V, `ledger.md`, section 1] | At its end |
 |---|---|---|
 | Branches | `dev` and `master`, both at `d5928b57` | [written at the landing] |
-| Tickets | 274 (254 complete, 20 rejected), 0 faults | 491 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 217: 148 closed, 2 rejected, 32 approved and not built, 34 proposed, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them) |
+| Tickets | 274 (254 complete, 20 rejected), 0 faults | 495 tickets, 0 faults (`python3 agents/tickets/ticket.py check`) [V]. The audit filed 221: 148 closed, 2 rejected, 32 approved and not built, 37 proposed, 2 not closed (DOC-008 in implementing, DOC-051 in implementing) |
 | Stored evidence | 4135 stored files and 251 closed tickets unchanged against `68370714b7` | 4135 stored files and 251 closed tickets against 68370714b7, 4388 stored files and 377 closed tickets against origin/dev 531e592971, 1 later records: 0 changed or missing [V] |
 | Push hook | not installed on a new cloud machine | installed by the cloud environment's setup script on every new machine (TLS-116; the owner approved that change in the product's own prompt, O58a) |
 | GitHub's own checks | 79 runs, the last on Dec 25 | off, by the owner's decision (O70). Nothing ran on GitHub in this audit |
@@ -134,10 +134,21 @@ each agent's own lines and the commits.
   another, rarer fault of chance elsewhere in the check (the ticket's Log). Where a check's own script changed, a
   second party read the change and gave its word at the push (the guards of the gate; the words are stored with
   each landing's records).
+- **What became of each finding.** The three audits stored under `audit/` hold 156 findings. On Dec 31, 09:39 to
+  09:46 UTC, three QA agents traced each one to its end, from the records alone: 105 to a ticket, 22 to an answer
+  of the owner, 3 to the risk register, 9 to another record, 6 needed nothing. **Eleven had no end anywhere, and 16
+  were carried only in part.** Since then: ten of these 27 points are in the guides (DOC-051), three in the risk
+  register, five in tickets or points for the owner (TLS-279, TLS-280, DOC-052, points 75 to 77) and one in a note
+  on an approved ticket (TLS-128); two are answered by a script and a reader (below), two are declined with their
+  reason, and four need nothing more, for the reason the table gives. The table, one row a finding, is
+  `evidence/findings-trace.json`. One of the eleven asked which of the audit's changes nobody else had read. A
+  script now answers that (`tools/own_changes.py`): of 174 commits that changed code, a check or a document, 172
+  were in front of a reviewer or QA at that commit or a later one; the other two were read after the script named
+  them (DOC-051).
 - **Taking a change back.** The repository defines no procedure for a change that `dev` already holds
   (`docs/ops/how-to/09-pass-review-and-qa.md`, "Rollback"); each guide says what can be taken back at its own
   step. No closed ticket of the audit had to be taken back.
-- **Approved and not built: 32; proposed: 34** (28 wait for the
+- **Approved and not built: 32; proposed: 37** (30 wait for the
   owner). `docs/HANDOFF.md`, "Start here", lists them in the order to build them.
 
 ## 6. Across the teams
@@ -224,7 +235,7 @@ changed what a check or the lock script does without the yes that the owner's ru
 | Phase 8: the two sets of documents | PASS | section 7 | nothing |
 | Phase 9: the last integration | NOT RUN | [written at the landing] | |
 | Gate 1: the repository | PASS | section 1; `ledger.md`, section 3 | nothing |
-| Gate 2: the tickets | PASS | one tool; 491 tickets, 0 faults; the 274 earlier tickets hold what they held (the evidence check; TLS-102 gained the two lines of its review and QA) | nothing; DOC-008, the ticket of these records, closes after its reviewer and QA have read them |
+| Gate 2: the tickets | PASS | one tool; 495 tickets, 0 faults; the 274 earlier tickets hold what they held (the evidence check; TLS-102 gained the two lines of its review and QA) | nothing; DOC-008, the ticket of these records, closes after its reviewer and QA have read them |
 | Gate 3: the safety audit | PASS | `risks.md` | nothing |
 | Gate 4: every team covered | PASS | `registry.md` | nothing |
 | Gate 5: how the changes were made | PASS | section 5; the postconditions of `ledger.md`, section 7 | one exception accepted by the owner (TLS-118, O81). Two closed changes went past the owner's rule for follow-up tickets; each has its ticket, builder, reviewer, QA and evidence, so they are counted against Phase 9, not here, and are put to the owner (section 10, point 71) |
@@ -236,11 +247,11 @@ changed what a check or the lock script does without the yes that the owner's ru
 ## 10. What waits for the owner
 
 The points are on `owner-questions-4.md`, each with three options in the owner's form; an answer is the number
-and the letter. Point 74 was found after that page was stored: its options stand below the table. None is needed
-for the next session to start. Points 69, 70 and 73 each hold several tickets of one kind (eleven, ten and four).
-Each ticket may be answered on its own, by its number ("TLS-274 yes, TLS-275 no"). Option B of points 69 and 70
-says just that; option B of point 73 is another thing (three of its tickets are built, and TLS-275 becomes one
-sentence). One row a decision:
+and the letter. Points 74 to 77 were found after that page was stored: their options stand below the table. None
+is needed for the next session to start. Points 69, 70 and 73 each hold several tickets of one kind (eleven, ten
+and four). Each ticket may be answered on its own, by its number ("TLS-274 yes, TLS-275 no"). Option B of points
+69 and 70 says just that; option B of point 73 is another thing (three of its tickets are built, and TLS-275
+becomes one sentence). One row a decision:
 
 | Point | The decision | What it touches | If the owner says yes | If it waits | The words that approve it |
 |---|---|---|---|---|---|
@@ -274,6 +285,9 @@ sentence). One row a decision:
 | 72 | may the next session's prompt and the handoff be public as they are (the prompt holds the story's direction) | `docs/NEXT_SESSION.md`, `docs/HANDOFF.md`; both are public already | they stay as they are | the same; a passage taken out later stays in the earlier commits | "72 A" |
 | 73 | four small tickets from the last landing. Three from its second readers: a run of the lock script whose lock record failed can end with 0 (TLS-274); no time limit holds on a system without process handles (TLS-275); one test skips where it should fail (TLS-276). One from its first tries: a run of the push gate that is asked to stop goes on with its next check of the same stage (TLS-277) | `agents/orchestrator/locks.py`, `agents/orchestrator/pre_push.py`, one test of the team digest | with A, each is built in the next session with the three parties and the second party's word | the four limits stay as they are; none stops the next session | "73 A" |
 | 74 | the two checks of the players' tools hand the machine's network settings to the tool server they start (TLS-278); found by QA of TLS-246 on the last morning | `tests/play/check_play.py`, `tests/play/check_server.py`, one small script of the players | with A, it is built in the next session with the three parties and the second party's word | the first run of these checks in a new checkout on a cloud machine can fail before it has tested anything | "74 A" |
+| 75 | the owner's yes on TLS-136 (O58) is asked again: the ticket names a test file that does not exist and has no place for a test among its files | the ticket TLS-136: the simulator's worker gives up after failures in a row | with A, the yes stands on the corrected ticket; it is still built only with the next change of the simulator | the ticket cannot be built as it is written; nothing else waits for it | "75 A" |
+| 76 | the fingerprint of a simulated fight takes in the program that steers the emulator (TLS-279) | `agents/sim/sim.py`, a frozen file | with A, fights made after a change of that program stand apart from those made before it | after such a change, fights from before and after it could be added up as equal; the program did not change in this audit | "76 A" |
+| 77 | one sentence in two role files forbids the one ticket command that their checks need (TLS-280) | `.claude/agents/qa-release.md`, `.claude/agents/code-reviewer.md` | with B, the sentence is corrected in both, in the same change as TLS-181 | a QA agent leaves that check out or breaks a line of its role file | "77 B" |
 
 **74. The checks of the players' tools in a new checkout (TLS-278).** On Dec 31 QA's first run of
 `uv run tests/play/check_play.py` in a new checkout on the cloud machine ended before it had tested anything: the
@@ -287,6 +301,35 @@ best fit here.
   beside it can still meet the fault, as QA's did on a machine whose other checkouts had started the server.
 - C: nothing changes; whoever meets it runs `uv sync --script agents/mcp/mcp_server.py` in that checkout and
   starts the check again.
+
+**75. A yes that holds a wrong line (TLS-136).** On Dec 30 the owner said yes to this ticket, to be built with
+the next change of the simulator (O58). Its line for the test names `tests/play/check_sim.py`, which does not
+exist, and its list of files has no place for the test that it asks for. Under a yes the ticket tool keeps both
+lines as they are. A is heavily recommended: it is the usual practice and the best fit here.
+- A: the yes is taken back and given again on the corrected ticket. Its test becomes a new file under
+  `agents/sim/tests/`, which needs no emulator and which the gate's check `sim-tests` runs. It is still built only
+  with the next change of the simulator.
+- B: nothing now; the orchestrator asks again when a change of the simulator is planned.
+- C: the ticket is closed unbuilt. What ends such a worker is then, as today, the queue's limit of 120 minutes.
+
+**76. What a fight's fingerprint covers (TLS-279).** The simulator marks each fight with a fingerprint of what made
+it, and only fights with the same one are added up. The two files that start and steer the emulator
+(`agents/mcp/mcp_server.py`, `agents/mcp/harness.lua`) are not in it, and repairs of the players' tools change
+them. A is heavily recommended: it is the usual practice and the best fit here.
+- A: both files go into the fingerprint, in the same change as TLS-136. From then on new fights stand apart from
+  the stored ones, as after any change of the simulator.
+- B: the fingerprint stays. After a change of one of the two files, 60 stored fights are fought again on the
+  orchestrator's machine and compared before new fights are added to old ones (about half a minute of fights, as
+  in the one approved job).
+- C: nothing changes. The simulator's guide names the gap, as it does since Dec 31.
+
+**77. The role files of the reviewer and of QA (TLS-280).** Both say: run no `agents/tickets/ticket.py`. One check
+that every change asks for is that script's `check`, which only reads. In this audit some QA agents left the check
+out and said so, and others ran it.
+- A (usual practice): the sentence is corrected in both files at once, as a ticket of its own.
+- B (best fit): the same correction, built together with TLS-181, which the owner has approved and which changes
+  the same two files: one change and one review.
+- C: the files stay, and the orchestrator runs that check itself, as it does before each landing.
 
 **64. The request for the first small play test, in short** (the owner asked that this report hold it: O61). It
 asks for nothing now. 18 games, one a type, each until its 8th Badge, so without the League. Proposed: Sonnet at
@@ -313,11 +356,12 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   last rows and entries, the last rebuild of the registry, of the tickets' table and of the handoff by their
   scripts, and the last count of tokens. These pages themselves are read once more before the second push
   (DOC-008; the verdicts are in its Log). No count of this session was ever compared with the account's own.
-- **Blocked.** 32 approved tickets not built before the audit's end (O60), among them TLS-130 until
-  point 49 is answered and ten more until point 70 is; players (O61); GitHub's own checks (off, O70).
+- **Blocked.** 32 approved tickets not built before the audit's end (O60), among them TLS-130 until point 49 is
+  answered, ten more until point 70 is and TLS-136 until point 75 is; players (O61); GitHub's own checks (off,
+  O70).
 - **Not run.** `fleet.sh play`; any player; a release; anything on GitHub; any simulator job but the one the
   owner approved.
-- **Awaiting the owner's approval.** Every point of section 10. In short: 28 proposed tickets
+- **Awaiting the owner's approval.** Every point of section 10. In short: 30 proposed tickets
   that need the owner's yes; the ten approved tickets of point 70 and the two closed changes of point 71; the
   lines of `CLAUDE.md` of points 67 and 68; whether the prompt and the handoff may be public as they are (point
   72); every play test, each job on its own dated yes (point 64); a release; GitHub's checks.
@@ -329,7 +373,7 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   `evidence/`, `baseline/`, `audit/` and `probe/`; the check records under `agents/results/checks/`; each
   ticket's own file under `agents/tickets/`.
 - **The orchestrator's own slips.** The ledger's log names 38 between Dec 30, 10:06 UTC and Dec 31, 05:53 UTC,
-  and 10 between then and this page's writing (the owner asked for the count: O78). Most are a time
+  and 11 between then and this page's writing (the owner asked for the count: O78). Most are a time
   or a number written before it was read, or a sentence in a brief that one command would have corrected.
   Reviewers, QA and the tools caught them; each is in the log with what was done. The one with weight: after the
   owner's rule of Dec 30 on follow-up tickets (O29) the orchestrator approved twelve that the rule says are asked
@@ -342,8 +386,9 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   on Dec 31, and are named here as the owner asked for such tickets (O74): closed, DOC-037, DOC-046, DOC-048,
   TLS-224, TLS-232, TLS-234, TLS-235, TLS-237, TLS-244, TLS-246, TLS-247; approved and not built, DOC-038,
   TLS-223, TLS-229, TLS-245, TLS-248, TLS-259, TLS-269, TLS-273; proposed and still the orchestrator's to
-  approve, DOC-042, DOC-045, DOC-047, TLS-208, TLS-266; filed after that reading, the document tickets DOC-049
-  and DOC-050 (closed) and BUG-019 (proposed: one wrong name in a tool's reply). Also decided alone: that TLS-211
+  approve, DOC-042, DOC-045, DOC-047, TLS-208, TLS-266; filed after that reading, the document tickets DOC-049,
+  DOC-050 and DOC-051 (closed), DOC-052 (proposed: a brief for the player-experience team) and BUG-019 (proposed:
+  one wrong name in a tool's reply). Also decided alone: that TLS-211
   and TLS-254 are put to the owner on the stricter reading; that the two closed changes of point 71 land with the
   rest; that the last landing is two pushes, with the story check whole on this machine; the shape of the request
   for a play test; that TLS-246 is proven in another way than its ticket first asked (section 5); that its own last
