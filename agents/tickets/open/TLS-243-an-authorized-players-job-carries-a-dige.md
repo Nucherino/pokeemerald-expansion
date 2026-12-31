@@ -3,7 +3,7 @@ id: TLS-243
 team: tools
 owner_team: engineering
 title: An authorized players' job carries a digest of its settings
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,8 +14,8 @@ found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M a
 evidence: the build and review of TLS-157 (Dec 31, its Log): a setting of an authorized play job (the Badge its games end at, the model, the token bound) changed in `agents/orchestrator/authorized_jobs.json` after the owner's yes is noticed by no script at run time: `job_auth.py` checks the entry's form, `scheduler.py authorize` writes no digest into it; what notices the change is the push gate's guard `approvals` on the way to `dev`; and the comment in `agents/players/fleet.sh` (the play branch, about line 52) "job_auth.py lets none of them fall to a default" no longer holds for the Badge
 depends_on: TLS-216
 paths: agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, agents/players/fleet.sh, docs/WORKFLOWS.md
-assignee: -
-reviewer: -
+assignee: infrastructure-programmer
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_scheduler; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -50,3 +50,6 @@ lists. It changes what authorizes a players' job: the owner's yes.
 - 2026-12-31, orchestrator: From TLS-216's reviewer (Dec 31; tried with made-up files at 56032ed0): nothing compares the round an authorized players' entry names with the round of the queue's job. A queue job of round r7 whose command is `JOB=r6-fire` is planned, and the play line lets it start under r6's entry in `spending.rounds`; its slot is counted under r7. It cannot start players without any entry. The approval's earlier form had no rounds, so this is not looser than before. It belongs to this ticket's digest (the entry and the job would name the same round), or to a small ticket of its own if this one is not approved.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Heavily recommended: yes, today. Any change after your yes makes the entry invalid until you say yes again. [The option the owner chose, as it was put to them on Dec 31; answered at 12:21 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:21 UTC
+- 2026-12-31, orchestrator: assignee set to 'infrastructure-programmer' (it was '-').
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. the trial's games have ended and its job has left the list
