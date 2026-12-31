@@ -1,0 +1,12 @@
+{
+ "guard": "check-scripts",
+ "commit": "c7f6bcce5b9afeb6181f154566eb33d0453c6cf3",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "QA (seat qa-release, which built and reviewed none of it), ticket by ticket: TLS-245 at 2f968abf: Added check_battle_start, check_unreadable, two PARTS entries, docstring lines; one PARTS line rewrapped; nothing removed. Newly refused: no wait at battle start; no error, or wrong opening or wait length, for an unreadable save; error naming a backticked tool; different state afterwards. Nothing newly passes. TLS-263 at dd56e067: Added check_badge_note, its PARTS entry and a docstring phrase; PARTS' closing line rewrapped; nothing removed. Newly refused: a Badge note without exactly one team question, three Badges not asking all three, an unknown team, unscored plain review or 7 accepted, team answers counting against the two-report limit. Nothing newly passes. TLS-259 at c8c1bd48: Unchanged by c8c1bd48. Only additions: check_title, its PARTS entry and a header sentence; no older assertion or part changed. Nothing refused before may now pass; newly refused: `state` giving Badges, money or a next step after a reset or at the title. TLS-240 at 595229ab: TLS-240 only adds two tests and removes no line. Nothing refused before passes now; newly refused: stale facts surviving a restore, a refusal without both times, a returned game missing from the report. TLS-226 at ce91904f: Added: 6 Launcher tests and helper follow_the_line; one comment in an Evidence test reworded; nothing removed or weakened. The tools check now also refuses a launcher that loses a total, pays for a held folder or drops a table row. TLS-281 at 2ef09786: Only 12 tests are added (280 lines, none removed), so nothing refused before now passes, and the only new refusal is a failure of these badge-save and over_saved() cases. And the reviewer (seat code-reviewer, not the builder) for what QA reads after the trial: TLS-286 at b7568a2f: Where only an empty job list passed before, exactly one trial-dec31 job with all fourteen settings passes now; an empty list, a second job or any changed setting is newly refused. The orchestrator: by script (git log), every change to these files from af702c0f to the checked commit c7f6bcce belongs to one of the tickets named here.",
+ "paths": [
+  "tests/play/check_play.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2026-12-31T15:00:11Z"
+}
