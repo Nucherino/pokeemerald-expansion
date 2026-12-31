@@ -1,0 +1,27 @@
+# Direction C, "The Long Weather": new trainers only (today's trainers stay at today's levels: a lower bound)
+# name, after Badge, trainers, Pokemon each, level, share required
+Dry Post (Route 111 and Mirage Tower), 4, 10, 3, 32, 0.5
+Dry Post boss Tabitha, 4, 1, 5, 35, 1.0
+Wreck (Abandoned Ship), 5, 6, 3, 41, 0.5
+Wreck boss Matt, 5, 1, 5, 44, 1.0
+Mt Pyre and long Aqua Hideout, 6, 10, 3, 48, 0.6
+Archie at Mt Pyre, 6, 1, 6, 50, 1.0
+Clash bosses Tabitha and a second (a double with Steven), 7, 2, 6, 58, 1.0
+Marked Hoenn weather crews, 7, 12, 3, 60, 0.5
+Watch posts, 7, 35, 3, 65, 0.4
+Trench, 7, 22, 3, 73, 0.5
+Trench boss Matt, 7, 1, 6, 76, 1.0
+Furnace, 7, 22, 3, 73, 0.5
+Furnace boss Tabitha, 7, 1, 6, 76, 1.0
+Navel Rock, 7, 16, 3, 81, 0.5
+Navel boss mentor, 7, 1, 6, 83, 1.0
+Outer islands optional, 7, 30, 3, 83, 0.0
+Deep seal (Cave of Origin rooms), 7, 8, 4, 86, 0.75
+# Today's fights that C raises, entered again at their new level (today's low copies stay in the model: an upper bound)
+Raised 12 hold-out grunts, 7, 12, 3, 62, 0.5
+Raised Leaders of the Watch, 7, 7, 6, 68, 0.57
+Raised S.S. Tidal trainers, 7, 9, 3, 80, 0.3
+Raised Sootopolis Gym trainers, 7, 10, 3, 86, 0.5
+Raised Juan, 7, 1, 6, 90, 1.0
+Raised Victory Road, 8, 16, 3, 90, 0.5
+Raised Wally and rival, 8, 2, 6, 93, 1.0
