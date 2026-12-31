@@ -12,18 +12,21 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-230](open/TLS-230-a-file-with-a-standard-module-s-name-bes.md) | tools | engineering | A file with a standard module's name beside a script the build runs is a fault of the settings check | normal | 1 | small |  | coder-215 | code-reviewer |
 | [DOC-037](open/DOC-037-two-sentences-of-the-commands-document-s.md) | docs | documentation | Two sentences of the commands document say more than the scripts do | low | 1 | small |  | doc-keeper-207 | code-reviewer |
 
-## Implementing (2)
+## Implementing (4)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-258](open/TLS-258-a-workflow-script-for-the-steps-of-a-pro.md) | tools | engineering | A workflow script for the steps of a proposal round | high | 1 | small |  | orchestrator |  |
+| [TLS-261](open/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 |  |
+| [TLS-262](open/TLS-262-a-round-s-reports-answers-and-lost-place.md) | tools | engineering | A round's reports, answers and lost places sorted by team, and what no game met | high | 1 | normal |  | coder-220 |  |
 | [DOC-008](open/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator |  |
 
-## Approved (30)
+## Approved (31)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-039](open/DOC-039-the-prompt-for-the-next-session-on-the-o.md) | docs | documentation | The prompt for the next session, on the owner's own draft | high | 1 | normal | **yes** 2026-12-31 |  |  |
+| [DOC-040](open/DOC-040-the-cycle-of-idea-rounds-and-play-rounds.md) | docs | documentation | The cycle of idea rounds and play rounds, and what a play round gives each team | high | 1 | normal |  |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** 2026-12-30 |  |  |
 | [DOC-036](open/DOC-036-claude-md-after-the-audit-the-lines-the.md) | docs | engineering | CLAUDE.md after the audit: the lines the owner approved on Dec 30 | normal | 1 | small | **yes** 2026-12-30 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
@@ -54,7 +57,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 
-## Proposed (19)
+## Proposed (22)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -66,6 +69,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-240](open/TLS-240-after-a-mistaken-fresh-start-on-a-replac.md) | tools | engineering | After a mistaken fresh start on a replaced machine a restored saved game is never backed up again | normal | 1 | small | **yes** |  |  |
 | [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** |  |  |
 | [TLS-250](open/TLS-250-the-evidence-check-after-the-audit-the-a.md) | tools | engineering | The evidence check after the audit: the audit's five lines go, and a file that may differ is still a file | normal | 1 | small |  |  |  |
+| [TLS-263](open/TLS-263-a-badge-s-review-looks-at-the-game-throu.md) | tools | player-experience | A Badge's review looks at the game through one team's eyes in turn, and a report can name its team | normal | 1 | normal | **yes** |  |  |
+| [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** |  |  |
 | [TLS-251](open/TLS-251-the-guard-over-paid-work-what-the-player.md) | tools | engineering | The guard over paid work: what the players' starters load beyond the files it names | low | 2 | small | **yes** |  |  |
 | [TLS-208](open/TLS-208-two-broken-draw-files-are-refused-withou.md) | tools | engineering | Two broken draw files are refused without the file's name | low | 1 | small |  |  |  |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small |  |  |  |
@@ -77,6 +82,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small |  |  |  |
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small |  |  |  |
 | [TLS-260](open/TLS-260-a-ticket-whose-paths-hold-a-pattern-that.md) | tools | engineering | A ticket whose paths hold a pattern that can reach a `.claude/` folder is not a documents-only ticket | low | 1 | small | **yes** |  |  |
+| [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small |  |  |  |
 
 ## Closed
 

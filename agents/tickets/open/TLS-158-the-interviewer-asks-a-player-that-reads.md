@@ -43,3 +43,4 @@ sheets and an inspector. The owner sees the changed list of questions first.
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, the orchestrator: the owner's yes of 2026-12-30 recorded: "Heavily recommended: only shown. Questions about looks are asked only of what a player was shown a picture of; you see the new list of questions before it is used. [The option the owner chose, as it was put to them on Dec 30; answered at 19:50 UTC.]"
 - 2026-12-30, orchestrator: proposed to approved.
+- 2026-12-31, orchestrator: This ticket's rule is built as part of TLS-261 (one change of the interviewer's brief for both; one coder, one ticket): TLS-158 follows TLS-261 through review and QA with the same commits, and its two bullets of "Accepted when" are read there. The owner's yes for the changed questions: the eight topics were shown to the owner on Dec 31, about 04:05 UTC; they answered at 04:11 UTC "Option 1: all eight topics in turn".

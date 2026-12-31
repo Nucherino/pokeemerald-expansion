@@ -1,0 +1,47 @@
+---
+id: TLS-264
+team: tools
+owner_team: player-experience
+title: A play round asks the questions its idea round left open
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: play tests that feed the Story and Art teams, after the owner's request of Dec 31 (what round 4's stored games hold, counted)
+evidence: `agents/orchestrator/workflows/proposal-round.js` (a proposal's form has no place for what only play can answer); `agents/players/interview.py` (its topics are the same for every round)
+depends_on: -
+paths: agents/orchestrator/workflows/proposal-round.js, agents/orchestrator/workflows/README.md, agents/players/interview.py, tests/tools_check.py
+assignee: -
+reviewer: -
+tests: python3 tests/tools_check.py
+tokens: 0
+---
+
+## What
+An idea round ends with proposals. Some of them rest on a guess that only players can test ("do players
+understand why they are sent to Mt. Pyre"). Nothing carries such a question from the idea round to the next
+play round: the interviewer's topics are the same for every round.
+
+## Expected outcome
+A proposal can name the one question a play round should answer about it; the next round's interviewer asks
+it under its topic; the answers come back to the team that asked.
+
+## Proposed change
+The proposals' form gains an optional field for that question and its topic. The orchestrator puts a round's
+questions into one file that the owner sees with the request for the round. The interviewer reads the file
+and, when a run's topic has a question of the round that the run has not been asked, tells the interviewer
+to ask that one.
+
+## Accepted when
+- A test: a run whose topic has an open question of the round is told to ask it once; without the file the
+  interviewer does what it did before.
+- The owner's yes for the first such list is recorded with the round's job.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bg.md.

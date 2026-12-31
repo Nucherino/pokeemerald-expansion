@@ -1,0 +1,47 @@
+---
+id: TLS-263
+team: tools
+owner_team: player-experience
+title: A Badge's review looks at the game through one team's eyes in turn, and a report can name its team
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The orchestrator, the audit of Dec 31: play tests that feed the Story and Art teams, after the owner's request of Dec 31 (what round 4's stored games hold, counted)
+evidence: `agents/mcp/play/books.py`, the note after a Badge (a review and one screen; nothing on the story, the words or the places); `agents/mcp/play/notes.py`, `bug` (kinds bug, issue, idea, review, ui, interview; no team); round 4's stored games: 1,144 reviews, 3 ideas
+depends_on: -
+paths: agents/mcp/play/books.py, agents/mcp/play/notes.py, agents/players/playthrough.py, tests/play/check_play.py
+assignee: -
+reviewer: -
+tests: uv run tests/play/check_play.py
+tokens: 0
+---
+
+## What
+The reviews are the largest thing a round's players write (1,144 in round 4), and the note that asks for one
+names what was fun, what dragged, what confused and whether the team felt powerful. As it names one screen in
+turn for the UI team, it could name one more thing in turn: the story so far, a line that was unclear, a
+place. And a report says its kind but not which team it is for, so a script sorts reports by their words.
+
+## Expected outcome
+The players' own reports cover the story, the words and the places as they cover the screens, and a report
+that names its team is sorted without guessing.
+
+## Proposed change
+The Badge note gains one sentence that changes with the Badge and the run, as the screen does: the story so
+far in two sentences, or one line of text that was unclear, or one place. The report tool takes an optional
+word for the team; `team_digest.py` reads it before it reads words. What a round asks of its players is part
+of the round: the owner sees the note's new sentences first.
+
+## Accepted when
+- The play tools' check shows the note's sentence for three Badges and a report with and without a team.
+- The owner's yes for the note's sentences is recorded in the ticket.
+
+## Decided
+
+
+## Log
+- 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bg.md.
