@@ -3,7 +3,7 @@ id: BUG-020
 team: bugs
 owner_team: engineering
 title: Comments in the code name levels and pairs the game no longer has
-status: implementing
+status: testing
 resume: -
 priority: low
 needs_owner: no
@@ -44,3 +44,9 @@ The comments only; no number changes. The tables of levels that a longer campaig
 - 2026-12-31, the orchestrator: assignee set to 'coder-4' (it was '-').
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, coder-4: BUG-020: comments corrected (Totem Den levels, Juan's ace and wild level, four pairs); no code change, ROM identical (015f9ed3), Monotype tests 157/157; commit 17d047f8. One more comment of the kind at trials.c:237 was corrected too. Seen and left: monotype.c:310 and data/bosses.h:111.
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict fix for commit 17d047f816b34303b17f12a324bc2cac17d74065: Two comments under the paths are still untrue: monotype.c:310 (sNextAces ends 57, 63; Juan's ace is 59 and Sidney's first is 62) and data/bosses.h:111 (aces about 65 to 70; the base aces are 67, 68, 71, 70, 72 and with the shifts the levels do not climb for 15 of 18 types). Notes: monotype.c:324-325 and legendary_spots.h:32 copy numbers that go stale; words would do. Held: every changed line is a comment, line counts equal, the ROM's sum 015f9ed3, trials.c 237 and 257-258 true, four pairs true, the wild rule's numbers agree with the code and DESIGN. Not checked: no rebuild of a base ROM, no make check.
+- 2026-12-31, orchestrator: testing to implementing. the reviewer's two should-fix findings go back to the builder
+- 2026-12-31, coder-4: Second commit 981bcd01: the reviewer's four points put right (monotype.c:310 and 324-325, data/bosses.h:111-112, data/legendary_spots.h:32), comments only; the ROM's sum unchanged (015f9ed3), Monotype tests 157/157. The words 'halved after that script wrote them' keep the old comment's claim, which was not verified.
+- 2026-12-31, orchestrator: implementing to testing.
