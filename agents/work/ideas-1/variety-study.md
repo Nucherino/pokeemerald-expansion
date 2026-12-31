@@ -2,6 +2,8 @@
 
 *`ideas-1`, balance.encounter-analyst, Dec 31, 2026. Counted by `count_families.py`. Nothing changed, played or simulated.*
 
+*Checked by a second agent ([`variety-study-check.md`](variety-study-check.md)): the 18 counts, the 16 families and the 38 of 40 regional lines hold. What the check corrects, and this page does not yet: all 16 families can be had today through the exchange aides, so none is out of reach, only not catchable as the type's own; Water catches no Basculin (Ghost has the white line, as Basculegion); Mega Absol Z is Dark and Ghost, so Absol cannot keep Ice through that Mega; seven moves marked L stand only on an evolved form; of the 123 legendary species and forms left out only 26 are given to no type; 36 of the 50 retypes have fewer than two damaging level-up moves of the new type; the round's research holds no precedent for any proposed retype.*
+
 ## Result first
 
 - The game has almost run out of species: only 16 non-legendary families are caught by nobody.
