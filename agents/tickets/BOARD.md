@@ -2,11 +2,12 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (2)
+## Review (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-286](open/TLS-286-three-real-games-run-as-a-trial-and-the.md) | tools | engineering | Three real games run as a trial, and the settings, the job list and their tests say so while it runs | high | 1 | normal | **yes** 2026-12-31 | orchestrator | code-reviewer |
+| [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** 2026-12-31 | infrastructure-programmer | code-reviewer |
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 
 ## Implementing (2)
@@ -14,14 +15,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-058](open/DOC-058-the-next-session-s-prompt-and-the-handof.md) | docs | engineering | The next session's prompt and the handoff say what is done and begin with the game | high | 1 | normal |  | the orchestrator |  |
-| [TLS-243](open/TLS-243-an-authorized-players-job-carries-a-dige.md) | tools | engineering | An authorized players' job carries a digest of its settings | normal | 1 | normal | **yes** 2026-12-31 | infrastructure-programmer | code-reviewer |
+| [TLS-269](open/TLS-269-the-interviewer-offers-a-topic-only-from.md) | tools | player-experience | The interviewer offers a topic only from what a running session showed, and its tests read the brief as built | high | 1 | small |  | coder |  |
 
-## Approved (32)
+## Approved (31)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** 2026-12-31 |  |  |
-| [TLS-269](open/TLS-269-the-interviewer-offers-a-topic-only-from.md) | tools | player-experience | The interviewer offers a topic only from what a running session showed, and its tests read the brief as built | high | 1 | small |  |  |  |
 | [TLS-291](open/TLS-291-the-interviewer-asks-a-short-game-too.md) | tools | engineering | The interviewer asks a short game too | high | 1 | small |  |  |  |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |

@@ -3,7 +3,7 @@ id: TLS-243
 team: tools
 owner_team: engineering
 title: An authorized players' job carries a digest of its settings
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -53,3 +53,8 @@ lists. It changes what authorizes a players' job: the owner's yes.
 - 2026-12-31, orchestrator: assignee set to 'infrastructure-programmer' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. the trial's games have ended and its job has left the list
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 18d386e6fe726b8e76ff62be02daea0a8c1aa3db: The three findings and the non-object entry note are put right in the same worktree; test_scheduler.Authorize ran 7 tests, all OK, and nothing else was rerun.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. First look: fix (a queue on dev that is not UTF-8 crashed job_auth.py, the guide did not say that the digest is no signature, fleet.sh's comment misled about END_BADGE); all four points are put right. For whoever changes the list later: scheduler.py's event refuses to record the end of a players' job whose authorized entry names another round.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
