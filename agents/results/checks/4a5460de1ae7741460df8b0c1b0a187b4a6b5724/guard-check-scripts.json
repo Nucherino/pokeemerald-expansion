@@ -1,0 +1,11 @@
+{
+ "guard": "check-scripts",
+ "commit": "4a5460de1ae7741460df8b0c1b0a187b4a6b5724",
+ "state": "approved",
+ "by": "code-reviewer",
+ "why": "The reviewer of TLS-286 (seat code-reviewer, not its builder): Where only an empty job list passed before, exactly one trial-dec31 job with all fourteen settings passes now; an empty list, a second job or any changed setting is newly refused. The orchestrator: by script (git diff), these files at the checked commit 4a5460de hold the change the reviewer read at b7568a2f; the reviewer built none of it.",
+ "paths": [
+  "tests/tools_check.py"
+ ],
+ "recorded": "2026-12-31T14:18:12Z"
+}

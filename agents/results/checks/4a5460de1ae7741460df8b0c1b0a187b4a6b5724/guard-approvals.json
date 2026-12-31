@@ -1,0 +1,13 @@
+{
+ "guard": "approvals",
+ "commit": "4a5460de1ae7741460df8b0c1b0a187b4a6b5724",
+ "state": "approved",
+ "by": "code-reviewer",
+ "why": "The reviewer of TLS-286 (seat code-reviewer, not its builder): Players, refused before, may now start only for job trial-dec31: three games, until Dec 31, with the known five-hour mark 0.85. Nothing is newly refused. On the three files at 4a5460de, the queue's five story parts included: Over the three files at 4a5460de, what may now start and was refused before is the one players job trial-dec31 (with its round entry, until Dec 31) and five script-only parts of the story check of b7568a2f on up to five check machines; nothing is newly refused. The orchestrator: by script (git diff), these files at the checked commit 4a5460de hold the change the reviewer read at b7568a2f; the reviewer built none of it.",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/orchestrator/authorized_jobs.json",
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2026-12-31T14:18:12Z"
+}
