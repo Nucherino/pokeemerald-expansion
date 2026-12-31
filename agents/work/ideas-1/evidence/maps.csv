@@ -1,0 +1,520 @@
+group,map,name,width,height,primary_tileset,secondary_tileset,music,weather,connections,warps,warps_to,people,trainers,item_balls,hidden_items,signs,wild,games
+TownsAndRoutes,PetalburgCity,PETALBURG CITY,30,30,General,Petalburg,MUS_PETALBURG,SUNNY,left: Route104; right: Route102,6,PetalburgCity_House1; PetalburgCity_WallysHouse; PetalburgCity_Gym; PetalburgCity_PokemonCenter_1F; PetalburgCity_House2; PetalburgCity_Mart,7,0,2,1,7,water 5-35; fishing 5-45,126
+TownsAndRoutes,SlateportCity,SLATEPORT CITY,40,60,General,Slateport,MUS_SLATEPORT,SUNNY,up: Route110; down: Route109; right: Route134,11,SlateportCity_PokemonCenter_1F; SlateportCity_Mart; SlateportCity_SternsShipyard_1F; SlateportCity_BattleTentLobby; SlateportCity_PokemonFanClub; SlateportCity_OceanicMuseum_1F; SlateportCity_NameRatersHouse; SlateportCity_Harbor; SlateportCity_House,35,0,0,0,13,water 5-35; fishing 5-45,126
+TownsAndRoutes,MauvilleCity,MAUVILLE CITY,40,20,General,Mauville,MUS_RUSTBORO,SUNNY,up: Route111; down: Route110; left: Route117; right: Route118,7,MauvilleCity_Gym; MauvilleCity_PokemonCenter_1F; MauvilleCity_BikeShop; MauvilleCity_Mart; MauvilleCity_House1; MauvilleCity_GameCorner; MauvilleCity_House2,10,0,1,0,8,,126
+TownsAndRoutes,RustboroCity,RUSTBORO CITY,40,60,General,Rustboro,MUS_RUSTBORO,SUNNY,up: Route115; down: Route104; right: Route116,12,RustboroCity_Gym; RustboroCity_Flat1_1F; RustboroCity_Mart; RustboroCity_PokemonCenter_1F; RustboroCity_PokemonSchool; RustboroCity_DevonCorp_1F; RustboroCity_House1; RustboroCity_CuttersHouse; RustboroCity_House2; RustboroCity_Flat2_1F; RustboroCity_House3,15,0,1,0,10,,126
+TownsAndRoutes,FortreeCity,FORTREE CITY,40,20,General,Fortree,MUS_FORTREE,SUNNY,left: Route119; right: Route120,9,FortreeCity_PokemonCenter_1F; FortreeCity_House1; FortreeCity_Gym; FortreeCity_Mart; FortreeCity_House2; FortreeCity_House3; FortreeCity_House4; FortreeCity_House5; FortreeCity_DecorationShop,7,0,0,0,6,,126
+TownsAndRoutes,LilycoveCity,LILYCOVE CITY,80,40,General,Lilycove,MUS_LILYCOVE,SUNNY,left: Route121; right: Route124,14,LilycoveCity_DepartmentStore_1F; LilycoveCity_CoveLilyMotel_1F; LilycoveCity_PokemonCenter_1F; LilycoveCity_LilycoveMuseum_1F; LilycoveCity_ContestLobby; LilycoveCity_PokemonTrainerFanClub; AquaHideout_1F; LilycoveCity_MoveDeletersHouse; LilycoveCity_House1; LilycoveCity_House2; LilycoveCity_House3; LilycoveCity_House4; LilycoveCity_Harbor,21,0,1,3,10,water 5-35; fishing 5-45,123
+TownsAndRoutes,MossdeepCity,MOSSDEEP CITY,80,40,General,Mossdeep,MUS_RUSTBORO,SUNNY,up: Route125; down: Route127; left: Route124,10,MossdeepCity_House1; MossdeepCity_Gym; MossdeepCity_PokemonCenter_1F; MossdeepCity_House2; MossdeepCity_Mart; MossdeepCity_House3; MossdeepCity_StevensHouse; MossdeepCity_House4; MossdeepCity_SpaceCenter_1F; MossdeepCity_GameCorner_1F,17,0,1,0,8,water 5-35; fishing 5-45,126
+TownsAndRoutes,SootopolisCity,SOOTOPOLIS CITY,60,60,General,Sootopolis,MUS_SOOTOPOLIS,SUNNY,,13,SootopolisCity_PokemonCenter_1F; SootopolisCity_Mart; SootopolisCity_Gym_1F; CaveOfOrigin_Entrance; SootopolisCity_House1; SootopolisCity_House2; SootopolisCity_House3; SootopolisCity_House4; SootopolisCity_House5; SootopolisCity_House6; SootopolisCity_House7; SootopolisCity_LotadAndSeedotHouse; SootopolisCity_MysteryEventsHouse_1F,23,0,0,0,6,water 5-39; fishing 5-45,126
+TownsAndRoutes,EverGrandeCity,EVER GRANDE CITY,40,80,General,EverGrande,MUS_EVER_GRANDE,SUNNY,left: Route128,4,EverGrandeCity_PokemonLeague_1F; EverGrandeCity_PokemonCenter_1F; VictoryRoad_1F,2,0,0,0,5,water 5-44; fishing 5-45,126
+TownsAndRoutes,LittlerootTown,LITTLEROOT TOWN,20,20,General,Petalburg,MUS_LITTLEROOT,SUNNY,up: Route101,3,LittlerootTown_MaysHouse_1F; LittlerootTown_BrendansHouse_1F; LittlerootTown_ProfessorBirchsLab,9,0,0,0,4,,16
+TownsAndRoutes,OldaleTown,OLDALE TOWN,20,20,General,Petalburg,MUS_OLDALE,SUNNY,up: Route103; down: Route101; left: Route102,4,OldaleTown_House1; OldaleTown_House2; OldaleTown_PokemonCenter_1F; OldaleTown_Mart,4,0,0,0,5,,23
+TownsAndRoutes,DewfordTown,DEWFORD TOWN,20,20,General,Dewford,MUS_DEWFORD,SUNNY,up: Route106; right: Route107,5,DewfordTown_Hall; DewfordTown_PokemonCenter_1F; DewfordTown_Gym; DewfordTown_House1; DewfordTown_House2,5,0,0,0,5,water 5-35; fishing 5-45,126
+TownsAndRoutes,LavaridgeTown,LAVARIDGE TOWN,20,20,General,Lavaridge,MUS_OLDALE,SUNNY,right: Route112,6,LavaridgeTown_HerbShop; LavaridgeTown_Gym_1F; LavaridgeTown_Mart; LavaridgeTown_PokemonCenter_1F; LavaridgeTown_House,9,0,0,1,7,,126
+TownsAndRoutes,FallarborTown,FALLARBOR TOWN,20,20,General,Fallarbor,MUS_FALLARBOR,SUNNY,left: Route114; right: Route113,5,FallarborTown_Mart; FallarborTown_BattleTentLobby; FallarborTown_PokemonCenter_1F; FallarborTown_CozmosHouse; FallarborTown_MoveRelearnersHouse,4,0,0,1,7,,125
+TownsAndRoutes,VerdanturfTown,VERDANTURF TOWN,20,20,General,Mauville,MUS_VERDANTURF,SUNNY,up: Route116; right: Route117,7,VerdanturfTown_BattleTentLobby; VerdanturfTown_Mart; VerdanturfTown_PokemonCenter_1F; VerdanturfTown_WandasHouse; RusturfTunnel; VerdanturfTown_FriendshipRatersHouse; VerdanturfTown_House,4,0,0,0,8,,58
+TownsAndRoutes,PacifidlogTown,PACIFIDLOG TOWN,20,40,General,Pacifidlog,MUS_LILYCOVE,SUNNY,left: Route132; right: Route131,6,PacifidlogTown_PokemonCenter_1F; PacifidlogTown_House1; PacifidlogTown_House2; PacifidlogTown_House3; PacifidlogTown_House4; PacifidlogTown_House5,4,0,0,0,3,water 5-39; fishing 5-45,52
+TownsAndRoutes,Route101,ROUTE 101,20,20,General,Petalburg,MUS_ROUTE101,SUNNY,up: OldaleTown; down: LittlerootTown,0,,6,0,0,0,1,land 2-3,113
+TownsAndRoutes,Route102,ROUTE 102,50,20,General,Petalburg,MUS_ROUTE101,SUNNY,left: PetalburgCity; right: OldaleTown,0,,6,4,1,0,2,land 3-4; water 5-35; fishing 5-45,126
+TownsAndRoutes,Route103,ROUTE 103,80,22,General,Petalburg,MUS_ROUTE101,SUNNY,down: OldaleTown; right: Route110,1,AlteringCave,13,9,2,0,1,land 2-4; water 5-35; fishing 5-45,126
+TownsAndRoutes,Route104,ROUTE 104,40,80,General,Rustboro,MUS_ROUTE104,SUNNY,up: RustboroCity; down: Route105; right: PetalburgCity,8,Route104_MrBrineysHouse; Route104_PrettyPetalFlowerShop; PetalburgWoods,19,8,4,5,5,land 3-5; water 10-30; fishing 5-45,126
+TownsAndRoutes,Route105,ROUTE 105,40,80,General,Dewford,MUS_ROUTE104,SUNNY,up: Route104; down: Route106; dive: Underwater_Route105,1,IslandCave,7,7,1,2,0,water 5-35; fishing 5-45,72
+TownsAndRoutes,Route106,ROUTE 106,80,20,General,Dewford,MUS_ROUTE104,SUNNY,up: Route105; down: DewfordTown,1,GraniteCave_1F,4,4,1,3,1,water 5-35; fishing 5-45,126
+TownsAndRoutes,Route107,ROUTE 107,60,20,General,Dewford,MUS_ROUTE104,SUNNY,left: DewfordTown; right: Route108,0,,7,7,0,0,0,water 5-35; fishing 5-45,55
+TownsAndRoutes,Route108,ROUTE 108,60,20,General,Slateport,MUS_ROUTE104,SUNNY,left: Route107; right: Route109,1,AbandonedShip_Deck,6,6,1,1,0,water 5-35; fishing 5-45,50
+TownsAndRoutes,Route109,ROUTE 109,40,63,General,Slateport,MUS_ROUTE104,SUNNY,up: SlateportCity; left: Route108,1,Route109_SeashoreHouse,22,14,2,6,2,water 5-35; fishing 5-45,126
+TownsAndRoutes,Route110,ROUTE 110,40,100,General,Mauville,MUS_ROUTE110,SUNNY,up: MauvilleCity; down: SlateportCity; left: Route103,6,NewMauville_Entrance; Route110_TrickHouseEntrance; Route110_SeasideCyclingRoadNorthEntrance; Route110_SeasideCyclingRoadSouthEntrance,31,14,3,4,11,land 12-13; water 5-35; fishing 5-45,126
+TownsAndRoutes,Route111,ROUTE 111,40,140,General,Mauville,MUS_ROUTE110,SUNNY,down: MauvilleCity; left: Route113; left: Route112,5,Route111_WinstrateFamilysHouse; DesertRuins; Route111_OldLadysRestStop; MirageTower_1F; TrainerHill_Entrance,36,17,4,3,7,land 19-22; water 5-35; rock smash 5-20; fishing 5-45,126
+TownsAndRoutes,Route112,ROUTE 112,40,60,General,Lavaridge,MUS_ROUTE110,SUNNY,up: Route113; left: LavaridgeTown; right: Route111,6,Route112_CableCarStation; JaggedPass; FieryPath,9,6,1,0,3,land 14-16,126
+TownsAndRoutes,Route113,ROUTE 113,100,20,General,Fallarbor,MUS_ROUTE113,SUNNY,down: Route112; left: FallarborTown; right: Route111,3,Route113_GlassWorkshop; TerraCave_Entrance,13,11,3,3,4,land 14-16,126
+TownsAndRoutes,Route114,ROUTE 114,40,80,General,Fallarbor,MUS_ROUTE110,SUNNY,left: Route115; right: FallarborTown,5,MeteorFalls_1F_1R; Route114_FossilManiacsHouse; Route114_LanettesHouse; TerraCave_Entrance,16,13,3,2,3,land 15-18; water 5-35; rock smash 5-20; fishing 5-45,126
+TownsAndRoutes,Route115,ROUTE 115,40,80,General,Fallarbor,MUS_ROUTE104,SUNNY,down: RustboroCity; right: Route114,3,MeteorFalls_1F_1R; TerraCave_Entrance,11,10,6,1,2,land 23-26; water 5-35; fishing 5-45,45
+TownsAndRoutes,Route116,ROUTE 116,100,20,General,Rustboro,MUS_ROUTE104,SUNNY,down: VerdanturfTown; left: RustboroCity,5,RusturfTunnel; Route116_TunnelersRestHouse; TerraCave_Entrance,14,10,5,2,5,land 6-8,126
+TownsAndRoutes,Route117,ROUTE 117,60,20,General,Mauville,MUS_ROUTE110,SUNNY,left: VerdanturfTown; right: MauvilleCity,1,Route117_PokemonDayCare,21,10,2,1,3,land 13-14; water 5-35; fishing 5-45,106
+TownsAndRoutes,Route118,ROUTE 118,80,20,General,Mauville,MUS_ROUTE118,SUNNY,up: Route119; left: MauvilleCity; right: Route123,4,TerraCave_Entrance; TotemDen,16,7,1,2,3,land 24-27; water 5-35; fishing 5-45,126
+TownsAndRoutes,Route119,ROUTE 119,40,140,General,Fortree,MUS_ROUTE119,SUNNY,down: Route118; right: FortreeCity,2,Route119_WeatherInstitute_1F; Route119_House,28,17,9,4,3,land 24-27; water 5-35; fishing 5-45,126
+TownsAndRoutes,Route120,ROUTE 120,40,100,General,Fortree,MUS_ROUTE120,SUNNY,left: FortreeCity; right: Route121,2,AncientTomb; ScorchedSlab,27,13,5,4,2,land 25-27; water 5-35; fishing 5-45,126
+TownsAndRoutes,Route121,ROUTE 121,80,20,General,Lilycove,MUS_ROUTE120,SUNNY,down: Route122; left: Route120; right: LilycoveCity,1,Route121_SafariZoneEntrance,15,11,3,4,2,land 25-28; water 5-35; fishing 5-45,126
+TownsAndRoutes,Route122,ROUTE 122,40,40,General,Lilycove,MUS_ROUTE122,SUNNY,up: Route121; down: Route123,1,MtPyre_1F,0,0,0,0,0,water 5-35; fishing 5-45,85
+TownsAndRoutes,Route123,ROUTE 123,140,20,General,Lilycove,MUS_ROUTE122,SUNNY,up: Route122; left: Route118,1,Route123_BerryMastersHouse,17,16,5,5,3,land 25-28; water 5-35; fishing 5-45,71
+TownsAndRoutes,Route124,ROUTE 124,80,80,General,Mossdeep,MUS_ROUTE120,SUNNY,down: Route126; left: LilycoveCity; right: Route125; right: MossdeepCity; dive: Underwater_Route124,1,Route124_DivingTreasureHuntersHouse,9,9,3,0,1,water 5-35; fishing 5-45,126
+TownsAndRoutes,Route125,ROUTE 125,80,40,General,Mossdeep,MUS_ROUTE120,SUNNY,down: MossdeepCity; left: Route124; dive: Underwater_Route125,1,ShoalCave_LowTideEntranceRoom,9,9,1,0,0,water 5-35; fishing 5-45,59
+TownsAndRoutes,Route126,ROUTE 126,80,80,General,Mossdeep,MUS_ROUTE120,SUNNY,up: Route124; right: Route127; dive: Underwater_Route126,0,,8,8,1,0,0,water 5-35; fishing 5-45,126
+TownsAndRoutes,Route127,ROUTE 127,80,80,General,Mossdeep,MUS_ROUTE120,SUNNY,up: MossdeepCity; down: Route128; left: Route126; dive: Underwater_Route127,0,,8,8,3,0,0,water 5-35; fishing 5-45,126
+TownsAndRoutes,Route128,ROUTE 128,120,40,General,Mossdeep,MUS_ROUTE120,SUNNY,up: Route127; down: Route129; right: EverGrandeCity; dive: Underwater_Route128,0,,10,7,0,3,0,water 5-39; fishing 5-45,126
+TownsAndRoutes,Route129,ROUTE 129,80,40,General,Mossdeep,MUS_ROUTE119,SUNNY,up: Route128; left: Route130; dive: Underwater_Route129,0,,5,5,0,0,0,water 5-40; fishing 5-45,126
+TownsAndRoutes,Route130,ROUTE 130,80,40,General,Cave,MUS_ROUTE119,SUNNY,left: Route131; right: Route129,0,,3,3,0,0,0,land 5-50; water 5-39; fishing 5-45,126
+TownsAndRoutes,Route131,ROUTE 131,60,40,General,Pacifidlog,MUS_ROUTE119,SUNNY,left: PacifidlogTown; right: Route130,1,SkyPillar_Entrance,8,8,0,0,0,water 5-39; fishing 5-45,126
+TownsAndRoutes,Route132,ROUTE 132,80,40,General,Pacifidlog,MUS_ROUTE119,SUNNY,left: Route133; right: PacifidlogTown,0,,8,8,2,0,0,water 5-39; fishing 5-45,56
+TownsAndRoutes,Route133,ROUTE 133,80,40,General,Pacifidlog,MUS_ROUTE119,SUNNY,left: Route134; right: Route132,0,,7,7,3,0,0,water 5-39; fishing 5-45,49
+TownsAndRoutes,Route134,ROUTE 134,80,40,General,Pacifidlog,MUS_ROUTE119,SUNNY,left: SlateportCity; right: Route133,0,,9,9,2,0,0,water 5-39; fishing 5-45,36
+TownsAndRoutes,Underwater_Route124,UNDERWATER,80,80,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,down: Underwater_Route126; emerge: Route124,0,,0,0,0,7,0,water 20-35,0
+TownsAndRoutes,Underwater_Route126,UNDERWATER,80,80,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,up: Underwater_Route124; right: Underwater_Route127; emerge: Route126,1,Underwater_SootopolisCity,0,0,0,8,0,water 20-35,35
+TownsAndRoutes,Underwater_Route127,UNDERWATER,80,80,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,emerge: Route127; left: Underwater_Route126; down: Underwater_Route128,2,Underwater_MarineCave,0,0,0,4,0,,12
+TownsAndRoutes,Underwater_Route128,UNDERWATER,120,40,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,up: Underwater_Route127; emerge: Route128,1,Underwater_SeafloorCavern,0,0,0,2,0,,27
+TownsAndRoutes,Underwater_Route129,UNDERWATER,80,40,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,emerge: Route129,2,Underwater_MarineCave,0,0,0,0,0,,10
+TownsAndRoutes,Underwater_Route105,UNDERWATER,40,80,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,emerge: Route105,2,Underwater_MarineCave,0,0,0,0,0,,11
+TownsAndRoutes,Underwater_Route125,UNDERWATER,80,40,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,emerge: Route125,2,Underwater_MarineCave,0,0,0,0,0,,15
+IndoorLittleroot,LittlerootTown_BrendansHouse_1F,LITTLEROOT TOWN,11,9,Building,BrendansMaysHouse,MUS_LITTLEROOT,NONE,,3,LittlerootTown; LittlerootTown_BrendansHouse_2F,7,0,0,0,0,,33
+IndoorLittleroot,LittlerootTown_BrendansHouse_2F,LITTLEROOT TOWN,9,8,Building,BrendansMaysHouse,MUS_LITTLEROOT,NONE,,1,LittlerootTown_BrendansHouse_1F,15,0,1,0,4,,119
+IndoorLittleroot,LittlerootTown_MaysHouse_1F,LITTLEROOT TOWN,11,9,Building,BrendansMaysHouse,MUS_LITTLEROOT,NONE,,3,LittlerootTown; LittlerootTown_MaysHouse_2F,7,0,0,0,0,,0
+IndoorLittleroot,LittlerootTown_MaysHouse_2F,LITTLEROOT TOWN,9,8,Building,BrendansMaysHouse,MUS_LITTLEROOT,NONE,,1,LittlerootTown_MaysHouse_1F,15,0,1,0,4,,0
+IndoorLittleroot,LittlerootTown_ProfessorBirchsLab,LITTLEROOT TOWN,13,13,Building,Lab,MUS_BIRCH_LAB,NONE,,2,LittlerootTown,3,0,3,0,15,,126
+IndoorOldale,OldaleTown_House1,OLDALE TOWN,10,9,Building,GenericBuilding,MUS_OLDALE,NONE,,2,OldaleTown,1,0,0,0,0,,0
+IndoorOldale,OldaleTown_House2,OLDALE TOWN,11,8,Building,GenericBuilding,MUS_OLDALE,NONE,,2,OldaleTown,2,0,0,0,0,,0
+IndoorOldale,OldaleTown_PokemonCenter_1F,OLDALE TOWN,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,OldaleTown; OldaleTown_PokemonCenter_2F,6,0,0,0,0,,76
+IndoorOldale,OldaleTown_PokemonCenter_2F,OLDALE TOWN,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,OldaleTown_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorOldale,OldaleTown_Mart,OLDALE TOWN,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,OldaleTown,4,0,0,0,0,,26
+IndoorDewford,DewfordTown_House1,DEWFORD TOWN,10,8,Building,GenericBuilding,MUS_DEWFORD,NONE,,2,DewfordTown,3,0,0,0,0,,0
+IndoorDewford,DewfordTown_PokemonCenter_1F,DEWFORD TOWN,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,DewfordTown; DewfordTown_PokemonCenter_2F,5,0,0,0,0,,126
+IndoorDewford,DewfordTown_PokemonCenter_2F,DEWFORD TOWN,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,DewfordTown_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorDewford,DewfordTown_Gym,DEWFORD TOWN,18,28,Building,DewfordGym,MUS_GYM,NONE,,2,DewfordTown,8,6,0,0,4,,126
+IndoorDewford,DewfordTown_Hall,DEWFORD TOWN,17,9,Building,GenericBuilding,MUS_DEWFORD,NONE,,2,DewfordTown,9,0,0,0,2,,4
+IndoorDewford,DewfordTown_House2,DEWFORD TOWN,10,9,Building,GenericBuilding,MUS_DEWFORD,NONE,,2,DewfordTown,2,0,0,0,0,,0
+IndoorLavaridge,LavaridgeTown_HerbShop,LAVARIDGE TOWN,11,8,Building,Shop,MUS_OLDALE,NONE,,2,LavaridgeTown,3,0,0,0,0,,0
+IndoorLavaridge,LavaridgeTown_Gym_1F,LAVARIDGE TOWN,17,19,Building,LavaridgeGym,MUS_GYM,FOG_HORIZONTAL,,26,LavaridgeTown; LavaridgeTown_Gym_B1F,6,4,0,0,2,,126
+IndoorLavaridge,LavaridgeTown_Gym_B1F,LAVARIDGE TOWN,17,19,Building,LavaridgeGym,MUS_GYM,FOG_HORIZONTAL,,24,LavaridgeTown_Gym_1F,4,4,0,0,0,,126
+IndoorLavaridge,LavaridgeTown_House,LAVARIDGE TOWN,10,8,Building,GenericBuilding,MUS_OLDALE,NONE,,2,LavaridgeTown,3,0,0,0,0,,0
+IndoorLavaridge,LavaridgeTown_Mart,LAVARIDGE TOWN,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,LavaridgeTown,4,0,0,0,0,,50
+IndoorLavaridge,LavaridgeTown_PokemonCenter_1F,LAVARIDGE TOWN,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,4,LavaridgeTown; LavaridgeTown_PokemonCenter_2F,6,0,0,0,0,,126
+IndoorLavaridge,LavaridgeTown_PokemonCenter_2F,LAVARIDGE TOWN,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,LavaridgeTown_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorFallarbor,FallarborTown_Mart,FALLARBOR TOWN,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,FallarborTown,6,0,0,0,0,,26
+IndoorFallarbor,FallarborTown_BattleTentLobby,FALLARBOR TOWN,13,10,Building,BattleTent,MUS_B_TOWER_RS,NONE,,2,FallarborTown,5,0,0,0,1,,0
+IndoorFallarbor,FallarborTown_BattleTentCorridor,FALLARBOR TOWN,5,8,Building,BattleTent,MUS_B_TOWER_RS,NONE,,0,,1,0,0,0,0,,0
+IndoorFallarbor,FallarborTown_BattleTentBattleRoom,FALLARBOR TOWN,10,9,Building,BattleTent,MUS_B_TOWER_RS,NONE,,0,,3,0,0,0,0,,0
+IndoorFallarbor,FallarborTown_PokemonCenter_1F,FALLARBOR TOWN,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,FallarborTown; FallarborTown_PokemonCenter_2F,5,0,0,0,0,,126
+IndoorFallarbor,FallarborTown_PokemonCenter_2F,FALLARBOR TOWN,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,FallarborTown_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorFallarbor,FallarborTown_CozmosHouse,FALLARBOR TOWN,10,9,Building,GenericBuilding,MUS_FALLARBOR,NONE,,2,FallarborTown,2,0,0,0,0,,0
+IndoorFallarbor,FallarborTown_MoveRelearnersHouse,FALLARBOR TOWN,11,8,Building,GenericBuilding,MUS_FALLARBOR,NONE,,2,FallarborTown,1,0,0,0,0,,0
+IndoorVerdanturf,VerdanturfTown_BattleTentLobby,VERDANTURF TOWN,13,10,Building,BattleTent,MUS_B_TOWER_RS,NONE,,2,VerdanturfTown,6,0,0,0,1,,0
+IndoorVerdanturf,VerdanturfTown_BattleTentCorridor,VERDANTURF TOWN,5,8,Building,BattleTent,MUS_B_TOWER_RS,NONE,,0,,1,0,0,0,0,,0
+IndoorVerdanturf,VerdanturfTown_BattleTentBattleRoom,VERDANTURF TOWN,13,9,General,BattleTent,MUS_B_TOWER_RS,NONE,,0,,3,0,0,0,0,,0
+IndoorVerdanturf,VerdanturfTown_Mart,VERDANTURF TOWN,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,VerdanturfTown,5,0,0,0,0,,27
+IndoorVerdanturf,VerdanturfTown_PokemonCenter_1F,VERDANTURF TOWN,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,VerdanturfTown; VerdanturfTown_PokemonCenter_2F,5,0,0,0,0,,68
+IndoorVerdanturf,VerdanturfTown_PokemonCenter_2F,VERDANTURF TOWN,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,VerdanturfTown_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorVerdanturf,VerdanturfTown_WandasHouse,VERDANTURF TOWN,17,8,Building,GenericBuilding,MUS_VERDANTURF,NONE,,2,VerdanturfTown,5,0,0,0,0,,0
+IndoorVerdanturf,VerdanturfTown_FriendshipRatersHouse,VERDANTURF TOWN,11,8,Building,GenericBuilding,MUS_VERDANTURF,NONE,,2,VerdanturfTown,2,0,0,0,0,,0
+IndoorVerdanturf,VerdanturfTown_House,VERDANTURF TOWN,10,9,Building,GenericBuilding,MUS_VERDANTURF,NONE,,2,VerdanturfTown,2,0,0,0,0,,0
+IndoorPacifidlog,PacifidlogTown_PokemonCenter_1F,PACIFIDLOG TOWN,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,PacifidlogTown; PacifidlogTown_PokemonCenter_2F,6,0,0,0,0,,83
+IndoorPacifidlog,PacifidlogTown_PokemonCenter_2F,PACIFIDLOG TOWN,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,PacifidlogTown_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorPacifidlog,PacifidlogTown_House1,PACIFIDLOG TOWN,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,PacifidlogTown,2,0,0,0,0,,0
+IndoorPacifidlog,PacifidlogTown_House2,PACIFIDLOG TOWN,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,PacifidlogTown,3,0,0,0,0,,0
+IndoorPacifidlog,PacifidlogTown_House3,PACIFIDLOG TOWN,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,PacifidlogTown,2,0,0,0,0,,0
+IndoorPacifidlog,PacifidlogTown_House4,PACIFIDLOG TOWN,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,PacifidlogTown,3,0,0,0,0,,0
+IndoorPacifidlog,PacifidlogTown_House5,PACIFIDLOG TOWN,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,PacifidlogTown,2,0,0,0,0,,0
+IndoorPetalburg,PetalburgCity_WallysHouse,PETALBURG CITY,11,8,Building,GenericBuilding,MUS_PETALBURG,NONE,,2,PetalburgCity,2,0,0,0,0,,126
+IndoorPetalburg,PetalburgCity_Gym,PETALBURG CITY,9,112,Building,PetalburgGym,MUS_GYM,NONE,,38,PetalburgCity; PetalburgCity_Gym,11,7,0,0,14,,126
+IndoorPetalburg,PetalburgCity_House1,PETALBURG CITY,10,9,Building,GenericBuilding,MUS_PETALBURG,NONE,,2,PetalburgCity,2,0,0,0,0,,0
+IndoorPetalburg,PetalburgCity_House2,PETALBURG CITY,10,8,Building,GenericBuilding,MUS_PETALBURG,NONE,,2,PetalburgCity,2,0,0,0,0,,0
+IndoorPetalburg,PetalburgCity_PokemonCenter_1F,PETALBURG CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,PetalburgCity; PetalburgCity_PokemonCenter_2F,7,0,0,0,0,,126
+IndoorPetalburg,PetalburgCity_PokemonCenter_2F,PETALBURG CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,PetalburgCity_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorPetalburg,PetalburgCity_Mart,PETALBURG CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,PetalburgCity,5,0,0,0,0,,43
+IndoorSlateport,SlateportCity_SternsShipyard_1F,SLATEPORT CITY,21,15,General,Facility,MUS_SLATEPORT,NONE,,3,SlateportCity; SlateportCity_SternsShipyard_2F,4,0,0,0,0,,126
+IndoorSlateport,SlateportCity_SternsShipyard_2F,SLATEPORT CITY,17,15,General,Facility,MUS_SLATEPORT,NONE,,1,SlateportCity_SternsShipyard_1F,3,0,0,0,0,,17
+IndoorSlateport,SlateportCity_BattleTentLobby,SLATEPORT CITY,13,10,Building,BattleTent,MUS_B_TOWER_RS,NONE,,2,SlateportCity,5,0,0,0,1,,0
+IndoorSlateport,SlateportCity_BattleTentCorridor,SLATEPORT CITY,5,8,Building,BattleTent,MUS_B_TOWER_RS,NONE,,0,,1,0,0,0,0,,0
+IndoorSlateport,SlateportCity_BattleTentBattleRoom,SLATEPORT CITY,10,9,Building,BattleTent,MUS_B_TOWER_RS,NONE,,0,,3,0,0,0,0,,0
+IndoorSlateport,SlateportCity_NameRatersHouse,SLATEPORT CITY,10,8,Building,GenericBuilding,MUS_SLATEPORT,NONE,,2,SlateportCity,1,0,0,0,0,,0
+IndoorSlateport,SlateportCity_PokemonFanClub,SLATEPORT CITY,14,11,Building,PokemonFanClub,MUS_SLATEPORT,NONE,,2,SlateportCity,9,0,0,0,0,,0
+IndoorSlateport,SlateportCity_OceanicMuseum_1F,SLATEPORT CITY,20,9,Building,OceanicMuseum,MUS_OCEANIC_MUSEUM,NONE,,3,SlateportCity; SlateportCity_OceanicMuseum_2F,14,0,0,0,13,,126
+IndoorSlateport,SlateportCity_OceanicMuseum_2F,SLATEPORT CITY,20,9,Building,OceanicMuseum,MUS_OCEANIC_MUSEUM,NONE,,1,SlateportCity_OceanicMuseum_1F,7,0,0,0,21,,126
+IndoorSlateport,SlateportCity_Harbor,SLATEPORT CITY,24,15,General,Facility,MUS_SLATEPORT,NONE,,4,SlateportCity,8,0,0,0,0,,126
+IndoorSlateport,SlateportCity_House,SLATEPORT CITY,11,8,Building,GenericBuilding,MUS_SLATEPORT,NONE,,2,SlateportCity,2,0,0,0,0,,0
+IndoorSlateport,SlateportCity_PokemonCenter_1F,SLATEPORT CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,SlateportCity; SlateportCity_PokemonCenter_2F,5,0,0,0,0,,120
+IndoorSlateport,SlateportCity_PokemonCenter_2F,SLATEPORT CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,SlateportCity_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorSlateport,SlateportCity_Mart,SLATEPORT CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,SlateportCity,4,0,0,0,0,,61
+IndoorMauville,MauvilleCity_Gym,MAUVILLE CITY,10,21,Building,MauvilleGym,MUS_GYM,NONE,,2,MauvilleCity,7,5,0,0,2,,126
+IndoorMauville,MauvilleCity_BikeShop,MAUVILLE CITY,12,9,General,BikeShop,MUS_RUSTBORO,NONE,,2,MauvilleCity,2,0,0,0,2,,14
+IndoorMauville,MauvilleCity_House1,MAUVILLE CITY,11,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,MauvilleCity,1,0,0,0,0,,0
+IndoorMauville,MauvilleCity_GameCorner,MAUVILLE CITY,22,11,Building,MauvilleGameCorner,MUS_GAME_CORNER,NONE,,2,MauvilleCity,12,0,0,0,24,,0
+IndoorMauville,MauvilleCity_House2,MAUVILLE CITY,10,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,MauvilleCity,1,0,0,0,0,,0
+IndoorMauville,MauvilleCity_PokemonCenter_1F,MAUVILLE CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,MauvilleCity; MauvilleCity_PokemonCenter_2F,8,0,0,0,0,,126
+IndoorMauville,MauvilleCity_PokemonCenter_2F,MAUVILLE CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,MauvilleCity_PokemonCenter_1F; UnionRoom; TradeCenter,5,0,0,0,0,,1
+IndoorMauville,MauvilleCity_Mart,MAUVILLE CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,MauvilleCity,4,0,0,0,0,,52
+IndoorRustboro,RustboroCity_DevonCorp_1F,RUSTBORO CITY,19,9,Building,Facility,MUS_RUSTBORO,NONE,,3,RustboroCity; RustboroCity_DevonCorp_2F,3,0,0,0,2,,25
+IndoorRustboro,RustboroCity_DevonCorp_2F,RUSTBORO CITY,19,9,General,Facility,MUS_RUSTBORO,NONE,,2,RustboroCity_DevonCorp_1F; RustboroCity_DevonCorp_3F,6,0,0,0,0,,12
+IndoorRustboro,RustboroCity_DevonCorp_3F,RUSTBORO CITY,19,9,Building,Facility,MUS_RUSTBORO,NONE,,1,RustboroCity_DevonCorp_2F,3,0,0,0,2,,99
+IndoorRustboro,RustboroCity_Gym,RUSTBORO CITY,11,20,Building,RustboroGym,MUS_GYM,NONE,,2,RustboroCity,5,3,0,0,2,,126
+IndoorRustboro,RustboroCity_PokemonSchool,RUSTBORO CITY,12,11,Building,PokemonSchool,MUS_SCHOOL,NONE,,2,RustboroCity,7,0,0,0,5,,0
+IndoorRustboro,RustboroCity_PokemonCenter_1F,RUSTBORO CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,RustboroCity; RustboroCity_PokemonCenter_2F,7,0,0,0,0,,126
+IndoorRustboro,RustboroCity_PokemonCenter_2F,RUSTBORO CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,RustboroCity_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,1
+IndoorRustboro,RustboroCity_Mart,RUSTBORO CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,RustboroCity,5,0,0,0,0,,74
+IndoorRustboro,RustboroCity_Flat1_1F,RUSTBORO CITY,14,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,3,RustboroCity; RustboroCity_Flat1_2F,2,0,0,0,0,,1
+IndoorRustboro,RustboroCity_Flat1_2F,RUSTBORO CITY,14,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,1,RustboroCity_Flat1_1F,8,0,0,0,0,,0
+IndoorRustboro,RustboroCity_House1,RUSTBORO CITY,13,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,RustboroCity,2,0,0,0,0,,0
+IndoorRustboro,RustboroCity_CuttersHouse,RUSTBORO CITY,11,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,RustboroCity,2,0,0,0,0,,0
+IndoorRustboro,RustboroCity_House2,RUSTBORO CITY,12,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,RustboroCity,2,0,0,0,0,,0
+IndoorRustboro,RustboroCity_Flat2_1F,RUSTBORO CITY,14,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,3,RustboroCity; RustboroCity_Flat2_2F,2,0,0,0,0,,0
+IndoorRustboro,RustboroCity_Flat2_2F,RUSTBORO CITY,14,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,RustboroCity_Flat2_1F; RustboroCity_Flat2_3F,2,0,0,0,0,,0
+IndoorRustboro,RustboroCity_Flat2_3F,RUSTBORO CITY,14,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,1,RustboroCity_Flat2_2F,2,0,0,0,0,,0
+IndoorRustboro,RustboroCity_House3,RUSTBORO CITY,12,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,RustboroCity,3,0,0,0,0,,0
+IndoorFortree,FortreeCity_House1,FORTREE CITY,8,6,Building,GenericBuilding,MUS_FORTREE,NONE,,2,FortreeCity,3,0,0,0,0,,0
+IndoorFortree,FortreeCity_Gym,FORTREE CITY,20,25,Building,FortreeGym,MUS_GYM,NONE,,2,FortreeCity,8,6,0,0,2,,126
+IndoorFortree,FortreeCity_PokemonCenter_1F,FORTREE CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,FortreeCity; FortreeCity_PokemonCenter_2F,7,0,0,0,0,,126
+IndoorFortree,FortreeCity_PokemonCenter_2F,FORTREE CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,FortreeCity_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorFortree,FortreeCity_Mart,FORTREE CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,FortreeCity,5,0,0,0,0,,47
+IndoorFortree,FortreeCity_House2,FORTREE CITY,8,6,Building,GenericBuilding,MUS_FORTREE,NONE,,2,FortreeCity,2,0,0,0,0,,0
+IndoorFortree,FortreeCity_House3,FORTREE CITY,8,6,Building,GenericBuilding,MUS_FORTREE,NONE,,2,FortreeCity,2,0,0,0,0,,3
+IndoorFortree,FortreeCity_House4,FORTREE CITY,8,6,Building,GenericBuilding,MUS_FORTREE,NONE,,2,FortreeCity,3,0,0,0,0,,0
+IndoorFortree,FortreeCity_House5,FORTREE CITY,8,6,Building,GenericBuilding,MUS_FORTREE,NONE,,2,FortreeCity,3,0,0,0,0,,0
+IndoorFortree,FortreeCity_DecorationShop,FORTREE CITY,8,6,Building,GenericBuilding,MUS_FORTREE,NONE,,2,FortreeCity,4,0,0,0,0,,26
+IndoorLilycove,LilycoveCity_CoveLilyMotel_1F,LILYCOVE CITY,12,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,3,LilycoveCity; LilycoveCity_CoveLilyMotel_2F,1,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_CoveLilyMotel_2F,LILYCOVE CITY,12,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,1,LilycoveCity_CoveLilyMotel_1F,7,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_LilycoveMuseum_1F,LILYCOVE CITY,21,14,Building,LilycoveMuseum,MUS_LILYCOVE_MUSEUM,NONE,,3,LilycoveCity; LilycoveCity_LilycoveMuseum_2F,10,0,0,0,16,,0
+IndoorLilycove,LilycoveCity_LilycoveMuseum_2F,LILYCOVE CITY,22,13,Building,LilycoveMuseum,MUS_LILYCOVE_MUSEUM,NONE,,1,LilycoveCity_LilycoveMuseum_1F,4,0,0,0,12,,0
+IndoorLilycove,LilycoveCity_ContestLobby,LILYCOVE CITY,31,12,Building,Contest,MUS_CONTEST_LOBBY,NONE,,4,LilycoveCity; LilycoveCity_ContestHall,25,0,0,0,12,,0
+IndoorLilycove,LilycoveCity_ContestHall,LILYCOVE CITY,51,33,Building,Contest,MUS_CONTEST_LOBBY,NONE,,4,LilycoveCity_ContestLobby,32,0,0,0,6,,0
+IndoorLilycove,LilycoveCity_PokemonCenter_1F,LILYCOVE CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,LilycoveCity; LilycoveCity_PokemonCenter_2F,8,0,0,0,0,,121
+IndoorLilycove,LilycoveCity_PokemonCenter_2F,LILYCOVE CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,LilycoveCity_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_UnusedMart,LILYCOVE CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,LilycoveCity,0,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_PokemonTrainerFanClub,LILYCOVE CITY,12,14,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,LilycoveCity,9,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_Harbor,LILYCOVE CITY,24,15,General,Facility,MUS_LILYCOVE,NONE,,2,LilycoveCity,5,0,0,0,0,,1
+IndoorLilycove,LilycoveCity_MoveDeletersHouse,LILYCOVE CITY,11,8,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,LilycoveCity,1,0,0,0,0,,35
+IndoorLilycove,LilycoveCity_House1,LILYCOVE CITY,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,LilycoveCity,2,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_House2,LILYCOVE CITY,8,8,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,LilycoveCity,1,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_House3,LILYCOVE CITY,11,8,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,LilycoveCity,6,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_House4,LILYCOVE CITY,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,LilycoveCity,2,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_DepartmentStore_1F,LILYCOVE CITY,18,8,Building,Shop,MUS_LILYCOVE,NONE,,4,LilycoveCity; LilycoveCity_DepartmentStore_2F; LilycoveCity_DepartmentStoreElevator,6,0,0,0,1,,1
+IndoorLilycove,LilycoveCity_DepartmentStore_2F,LILYCOVE CITY,18,8,Building,Shop,MUS_POKE_MART,NONE,,3,LilycoveCity_DepartmentStore_1F; LilycoveCity_DepartmentStore_3F; LilycoveCity_DepartmentStoreElevator,5,0,0,0,0,,19
+IndoorLilycove,LilycoveCity_DepartmentStore_3F,LILYCOVE CITY,18,8,Building,Shop,MUS_POKE_MART,NONE,,3,LilycoveCity_DepartmentStore_2F; LilycoveCity_DepartmentStore_4F; LilycoveCity_DepartmentStoreElevator,5,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_DepartmentStore_4F,LILYCOVE CITY,18,8,Building,Shop,MUS_POKE_MART,NONE,,3,LilycoveCity_DepartmentStore_3F; LilycoveCity_DepartmentStore_5F; LilycoveCity_DepartmentStoreElevator,5,0,0,0,0,,2
+IndoorLilycove,LilycoveCity_DepartmentStore_5F,LILYCOVE CITY,18,8,Building,Shop,MUS_POKE_MART,NONE,,3,LilycoveCity_DepartmentStore_4F; LilycoveCity_DepartmentStoreElevator; LilycoveCity_DepartmentStoreRooftop,7,0,0,0,0,,0
+IndoorLilycove,LilycoveCity_DepartmentStoreRooftop,LILYCOVE CITY,18,12,Building,Shop,MUS_LILYCOVE,NONE,,1,LilycoveCity_DepartmentStore_5F,4,0,0,0,2,,0
+IndoorLilycove,LilycoveCity_DepartmentStoreElevator,LILYCOVE CITY,5,6,Building,BattleFrontier,MUS_LILYCOVE,NONE,,2,MAP_DYNAMIC,1,0,0,0,0,,0
+IndoorMossdeep,MossdeepCity_Gym,MOSSDEEP CITY,26,36,Building,MossdeepGym,MUS_GYM,NONE,,14,MossdeepCity; MossdeepCity_Gym,36,12,0,0,2,,126
+IndoorMossdeep,MossdeepCity_House1,MOSSDEEP CITY,11,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,MossdeepCity,2,0,0,0,0,,0
+IndoorMossdeep,MossdeepCity_House2,MOSSDEEP CITY,10,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,MossdeepCity,3,0,0,0,0,,0
+IndoorMossdeep,MossdeepCity_PokemonCenter_1F,MOSSDEEP CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,MossdeepCity; MossdeepCity_PokemonCenter_2F,7,0,0,0,0,,126
+IndoorMossdeep,MossdeepCity_PokemonCenter_2F,MOSSDEEP CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,MossdeepCity_PokemonCenter_1F; UnionRoom; TradeCenter,5,0,0,0,0,,1
+IndoorMossdeep,MossdeepCity_Mart,MOSSDEEP CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,MossdeepCity,5,0,0,0,0,,57
+IndoorMossdeep,MossdeepCity_House3,MOSSDEEP CITY,11,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,MossdeepCity,1,0,0,0,0,,0
+IndoorMossdeep,MossdeepCity_StevensHouse,MOSSDEEP CITY,11,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,MossdeepCity,2,0,1,0,4,,126
+IndoorMossdeep,MossdeepCity_House4,MOSSDEEP CITY,10,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,MossdeepCity,3,0,0,0,0,,0
+IndoorMossdeep,MossdeepCity_SpaceCenter_1F,MOSSDEEP CITY,16,10,General,Facility,MUS_RUSTBORO,NONE,,3,MossdeepCity; MossdeepCity_SpaceCenter_2F,11,4,0,0,0,,126
+IndoorMossdeep,MossdeepCity_SpaceCenter_2F,MOSSDEEP CITY,16,10,General,Facility,MUS_RUSTBORO,NONE,,1,MossdeepCity_SpaceCenter_1F,9,0,0,0,0,,126
+IndoorMossdeep,MossdeepCity_GameCorner_1F,MOSSDEEP CITY,12,10,Building,MossdeepGameCorner,MUS_RUSTBORO,NONE,,3,MossdeepCity; MossdeepCity_GameCorner_B1F,2,0,0,0,3,,0
+IndoorMossdeep,MossdeepCity_GameCorner_B1F,MOSSDEEP CITY,12,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,1,MossdeepCity_GameCorner_1F,1,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_Gym_1F,SOOTOPOLIS CITY,17,26,Building,SootopolisGym,MUS_GYM,NONE,,3,SootopolisCity; SootopolisCity_Gym_B1F,2,0,0,0,2,,126
+IndoorSootopolis,SootopolisCity_Gym_B1F,SOOTOPOLIS CITY,17,26,Building,SootopolisGym,MUS_GYM,NONE,,1,SootopolisCity_Gym_1F,10,10,0,0,0,,11
+IndoorSootopolis,SootopolisCity_PokemonCenter_1F,SOOTOPOLIS CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,SootopolisCity; SootopolisCity_PokemonCenter_2F,6,0,0,0,0,,126
+IndoorSootopolis,SootopolisCity_PokemonCenter_2F,SOOTOPOLIS CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,SootopolisCity_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_Mart,SOOTOPOLIS CITY,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,SootopolisCity,4,0,0,0,0,,23
+IndoorSootopolis,SootopolisCity_House1,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,2,0,0,0,0,,3
+IndoorSootopolis,SootopolisCity_House2,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,1,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_House3,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,2,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_House4,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,3,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_House5,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,2,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_House6,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,1,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_House7,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,2,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_LotadAndSeedotHouse,SOOTOPOLIS CITY,8,7,Building,GenericBuilding,MUS_SOOTOPOLIS,NONE,,2,SootopolisCity,2,0,0,0,2,,0
+IndoorSootopolis,SootopolisCity_MysteryEventsHouse_1F,SOOTOPOLIS CITY,11,8,Building,MysteryEventsHouse,MUS_SOOTOPOLIS,NONE,,3,SootopolisCity; SootopolisCity_MysteryEventsHouse_B1F,1,0,0,0,0,,0
+IndoorSootopolis,SootopolisCity_MysteryEventsHouse_B1F,SOOTOPOLIS CITY,12,9,Building,MysteryEventsHouse,MUS_SOOTOPOLIS,NONE,,1,SootopolisCity_MysteryEventsHouse_1F,1,0,0,0,0,,0
+IndoorEverGrande,EverGrandeCity_SidneysRoom,EVER GRANDE CITY,13,14,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,2,EverGrandeCity_Hall5; EverGrandeCity_Hall1,1,0,0,0,0,,126
+IndoorEverGrande,EverGrandeCity_PhoebesRoom,EVER GRANDE CITY,13,14,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,2,EverGrandeCity_Hall1; EverGrandeCity_Hall2,1,0,0,0,0,,126
+IndoorEverGrande,EverGrandeCity_GlaciasRoom,EVER GRANDE CITY,13,14,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,2,EverGrandeCity_Hall2; EverGrandeCity_Hall3,1,0,0,0,0,,126
+IndoorEverGrande,EverGrandeCity_DrakesRoom,EVER GRANDE CITY,13,14,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,2,EverGrandeCity_Hall3; EverGrandeCity_Hall4,1,0,0,0,0,,126
+IndoorEverGrande,EverGrandeCity_ChampionsRoom,EVER GRANDE CITY,13,13,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,2,EverGrandeCity_Hall4; EverGrandeCity_HallOfFame,3,0,0,0,0,,126
+IndoorEverGrande,EverGrandeCity_Hall1,EVER GRANDE CITY,11,13,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,4,EverGrandeCity_SidneysRoom; EverGrandeCity_PhoebesRoom,0,0,0,0,0,,0
+IndoorEverGrande,EverGrandeCity_Hall2,EVER GRANDE CITY,11,13,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,4,EverGrandeCity_PhoebesRoom; EverGrandeCity_GlaciasRoom,0,0,0,0,0,,0
+IndoorEverGrande,EverGrandeCity_Hall3,EVER GRANDE CITY,11,13,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,4,EverGrandeCity_GlaciasRoom; EverGrandeCity_DrakesRoom,0,0,0,0,0,,0
+IndoorEverGrande,EverGrandeCity_Hall4,EVER GRANDE CITY,11,34,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,2,EverGrandeCity_DrakesRoom; EverGrandeCity_ChampionsRoom,0,0,0,0,0,,10
+IndoorEverGrande,EverGrandeCity_Hall5,EVER GRANDE CITY,11,13,Building,EliteFour,MUS_VICTORY_ROAD,NONE,,4,EverGrandeCity_PokemonLeague_1F; EverGrandeCity_SidneysRoom,0,0,0,0,0,,10
+IndoorEverGrande,EverGrandeCity_PokemonLeague_1F,EVER GRANDE CITY,19,12,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,5,EverGrandeCity; EverGrandeCity_Hall5; EverGrandeCity_PokemonLeague_2F,4,0,0,0,0,,126
+IndoorEverGrande,EverGrandeCity_HallOfFame,EVER GRANDE CITY,15,17,Building,CableClub,MUS_HALL_OF_FAME_ROOM,NONE,,1,EverGrandeCity_ChampionsRoom,1,0,0,0,0,,7
+IndoorEverGrande,EverGrandeCity_PokemonCenter_1F,EVER GRANDE CITY,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,EverGrandeCity; EverGrandeCity_PokemonCenter_2F,6,0,0,0,0,,126
+IndoorEverGrande,EverGrandeCity_PokemonCenter_2F,EVER GRANDE CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,EverGrandeCity_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+IndoorEverGrande,EverGrandeCity_PokemonLeague_2F,EVER GRANDE CITY,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,EverGrandeCity_PokemonLeague_1F; UnionRoom; TradeCenter,4,0,0,0,0,,5
+IndoorRoute104,Route104_MrBrineysHouse,ROUTE 104,12,9,Building,GenericBuilding,MUS_PETALBURG,NONE,,2,Route104,2,0,0,0,0,,126
+IndoorRoute104,Route104_PrettyPetalFlowerShop,ROUTE 104,15,9,Building,PrettyPetalFlowerShop,MUS_PETALBURG,NONE,,2,Route104,3,0,0,0,0,,0
+IndoorRoute111,Route111_WinstrateFamilysHouse,ROUTE 111,11,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,Route111,4,0,0,0,0,,0
+IndoorRoute111,Route111_OldLadysRestStop,ROUTE 111,10,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,Route111,1,0,0,0,0,,0
+IndoorRoute112,Route112_CableCarStation,ROUTE 112,13,12,General,Facility,MUS_ROUTE110,NONE,,2,Route112,2,0,0,0,0,,62
+IndoorRoute112,MtChimney_CableCarStation,MT. CHIMNEY,13,12,General,Facility,MUS_ROUTE110,NONE,,2,MtChimney,2,0,0,0,0,,65
+IndoorRoute114,Route114_FossilManiacsHouse,ROUTE 114,10,8,Building,GenericBuilding,MUS_FALLARBOR,NONE,,3,Route114; Route114_FossilManiacsTunnel,1,0,0,0,4,,2
+IndoorRoute114,Route114_FossilManiacsTunnel,ROUTE 114,13,26,General,Fallarbor,MUS_FALLARBOR,NONE,,3,Route114_FossilManiacsHouse; DesertUnderpass,1,0,0,0,0,,0
+IndoorRoute114,Route114_LanettesHouse,ROUTE 114,11,8,Building,Lab,MUS_FALLARBOR,NONE,,2,Route114,1,0,0,0,3,,1
+IndoorRoute116,Route116_TunnelersRestHouse,ROUTE 116,10,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,Route116,3,0,0,0,0,,0
+IndoorRoute117,Route117_PokemonDayCare,ROUTE 117,12,9,Building,PokemonDayCare,MUS_RUSTBORO,NONE,,2,Route117,1,0,0,0,0,,1
+IndoorRoute121,Route121_SafariZoneEntrance,ROUTE 121,18,14,Building,Shop,MUS_FORTREE,NONE,,4,SafariZone_South; Route121,3,0,0,0,1,,0
+Dungeons,MeteorFalls_1F_1R,METEOR FALLS,30,42,General,MeteorFalls,MUS_CAVE_OF_ORIGIN,NONE,,6,Route114; Route115; MeteorFalls_1F_2R; MeteorFalls_B1F_1R; MeteorFalls_StevensCave,7,0,4,0,1,land 14-20; water 5-35; fishing 5-45,125
+Dungeons,MeteorFalls_1F_2R,METEOR FALLS,30,32,General,MeteorFalls,MUS_CAVE_OF_ORIGIN,NONE,,4,MeteorFalls_1F_1R; MeteorFalls_B1F_1R,3,3,0,0,1,land 33-40; water 5-35; fishing 5-45,0
+Dungeons,MeteorFalls_B1F_1R,METEOR FALLS,29,38,General,MeteorFalls,MUS_CAVE_OF_ORIGIN,NONE,,6,MeteorFalls_1F_2R; MeteorFalls_B1F_2R; MeteorFalls_1F_1R,0,0,0,0,0,land 33-40; water 5-44; fishing 5-45,0
+Dungeons,MeteorFalls_B1F_2R,METEOR FALLS,11,18,General,MeteorFalls,MUS_CAVE_OF_ORIGIN,NONE,,1,MeteorFalls_B1F_1R,0,0,1,0,0,land 25-40; water 5-44; fishing 5-45,0
+Dungeons,RusturfTunnel,RUSTURF TUNNEL,36,24,General,RusturfTunnel,MUS_PETALBURG_WOODS,FOG_HORIZONTAL,,3,Route116; VerdanturfTown,7,1,2,0,0,land 5-8,126
+Dungeons,Underwater_SootopolisCity,UNDERWATER,20,10,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,,2,Underwater_Route126,0,0,0,0,0,,14
+Dungeons,DesertRuins,DESERT RUINS,17,33,General,Cave,MUS_SEALED_CHAMBER,NONE,,3,Route111; DesertRuins,3,2,0,0,3,,13
+Dungeons,GraniteCave_1F,GRANITE CAVE,42,15,General,Cave,MUS_PETALBURG_WOODS,NONE,,4,Route106; GraniteCave_B1F; GraniteCave_StevensRoom,2,0,1,0,0,land 6-10,112
+Dungeons,GraniteCave_B1F,GRANITE CAVE,32,26,General,Cave,MUS_PETALBURG_WOODS,NONE,,7,GraniteCave_1F; GraniteCave_B2F,0,0,1,0,0,land 9-11,80
+Dungeons,GraniteCave_B2F,GRANITE CAVE,32,26,General,Cave,MUS_PETALBURG_WOODS,NONE,,5,GraniteCave_B1F,0,0,2,2,0,land 10-12; rock smash 5-20,45
+Dungeons,GraniteCave_StevensRoom,GRANITE CAVE,15,14,General,Cave,MUS_PETALBURG_WOODS,NONE,,1,GraniteCave_1F,1,0,0,0,0,land 6-10,126
+Dungeons,PetalburgWoods,PETALBURG WOODS,48,44,General,Rustboro,MUS_PETALBURG_WOODS,SHADE,,6,Route104,8,2,4,4,2,land 5-7,126
+Dungeons,MtChimney,MT. CHIMNEY,40,47,General,Lavaridge,MUS_MT_CHIMNEY,VOLCANIC_ASH,,4,MtChimney_CableCarStation; JaggedPass,31,8,0,0,2,,126
+Dungeons,JaggedPass,JAGGED PASS,30,46,General,Lavaridge,MUS_PETALBURG_WOODS,NONE,,5,Route112; MtChimney; MagmaHideout_1F,6,5,1,2,0,land 20-22,126
+Dungeons,FieryPath,FIERY PATH,35,38,General,Lavaridge,MUS_PETALBURG_WOODS,NONE,,2,Route112,1,0,2,0,0,land 14-16,83
+Dungeons,MtPyre_1F,MT. PYRE,22,19,General,Facility,MUS_MT_PYRE,NONE,,6,Route122; MtPyre_Exterior; MtPyre_2F,3,0,0,0,0,land 22-29,92
+Dungeons,MtPyre_2F,MT. PYRE,13,13,General,Facility,MUS_MT_PYRE,NONE,,5,MtPyre_1F; MtPyre_3F,7,5,1,0,0,land 22-29,6
+Dungeons,MtPyre_3F,MT. PYRE,13,13,General,Facility,MUS_MT_PYRE,NONE,,6,MtPyre_2F; MtPyre_4F,3,3,1,0,0,land 22-29,0
+Dungeons,MtPyre_4F,MT. PYRE,13,13,General,Facility,MUS_MT_PYRE,NONE,,6,MtPyre_5F; MtPyre_3F,1,1,1,0,0,land 22-29,0
+Dungeons,MtPyre_5F,MT. PYRE,13,13,General,Facility,MUS_MT_PYRE,NONE,,5,MtPyre_6F; MtPyre_4F,1,1,1,0,0,land 22-29,0
+Dungeons,MtPyre_6F,MT. PYRE,13,13,General,Facility,MUS_MT_PYRE,NONE,,2,MtPyre_5F,2,2,1,0,0,land 22-29,0
+Dungeons,MtPyre_Exterior,MT. PYRE,38,51,General,Facility,MUS_MT_PYRE_EXTERIOR,NONE,,3,MtPyre_1F; MtPyre_Summit,0,0,2,2,0,land 25-29,56
+Dungeons,MtPyre_Summit,MT. PYRE,50,37,General,Facility,MUS_MT_PYRE_EXTERIOR,FOG_HORIZONTAL,,3,MtPyre_Exterior,9,4,0,2,0,land 24-30,126
+Dungeons,AquaHideout_1F,AQUA HIDEOUT,28,30,General,Facility,MUS_AQUA_MAGMA_HIDEOUT,NONE,,3,LilycoveCity; AquaHideout_B1F,3,1,0,0,0,,126
+Dungeons,AquaHideout_B1F,AQUA HIDEOUT,51,24,General,Facility,MUS_AQUA_MAGMA_HIDEOUT,NONE,,25,AquaHideout_1F; AquaHideout_B2F; AquaHideout_B1F,4,4,5,0,0,,126
+Dungeons,AquaHideout_B2F,AQUA HIDEOUT,34,24,General,Facility,MUS_AQUA_MAGMA_HIDEOUT,NONE,,10,AquaHideout_B1F; AquaHideout_B2F,5,3,1,0,0,,126
+Dungeons,Underwater_SeafloorCavern,UNDERWATER,14,9,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,,1,Underwater_Route128,4,0,0,0,0,,47
+Dungeons,SeafloorCavern_Entrance,SEAFLOOR CAVERN,20,20,General,Cave,MUS_MT_CHIMNEY,NONE,,2,Underwater_Route128; SeafloorCavern_Room1,2,0,0,0,0,water 5-39; fishing 5-45,118
+Dungeons,SeafloorCavern_Room1,SEAFLOOR CAVERN,20,21,General,Cave,MUS_MT_CHIMNEY,NONE,,3,SeafloorCavern_Entrance; SeafloorCavern_Room5; SeafloorCavern_Room2,2,2,0,0,0,land 28-36,126
+Dungeons,SeafloorCavern_Room2,SEAFLOOR CAVERN,18,12,General,Cave,MUS_MT_CHIMNEY,NONE,,4,SeafloorCavern_Room1; SeafloorCavern_Room4; SeafloorCavern_Room6; SeafloorCavern_Room7,0,0,0,0,0,land 28-36,18
+Dungeons,SeafloorCavern_Room3,SEAFLOOR CAVERN,16,17,General,Cave,MUS_MT_CHIMNEY,NONE,,3,SeafloorCavern_Room8; SeafloorCavern_Room7; SeafloorCavern_Room6,2,2,0,0,0,land 28-36,126
+Dungeons,SeafloorCavern_Room4,SEAFLOOR CAVERN,18,19,General,Cave,MUS_MT_CHIMNEY,NONE,,4,SeafloorCavern_Room2; SeafloorCavern_Room5; SeafloorCavern_Entrance,2,2,0,0,0,land 28-36,3
+Dungeons,SeafloorCavern_Room5,SEAFLOOR CAVERN,20,20,General,Cave,MUS_MT_CHIMNEY,NONE,,3,SeafloorCavern_Room1; SeafloorCavern_Room4,0,0,0,0,0,land 28-36,2
+Dungeons,SeafloorCavern_Room6,SEAFLOOR CAVERN,24,23,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,3,SeafloorCavern_Room2; SeafloorCavern_Room3; SeafloorCavern_Entrance,0,0,0,0,0,land 28-36; water 5-39; fishing 5-45,14
+Dungeons,SeafloorCavern_Room7,SEAFLOOR CAVERN,23,25,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,2,SeafloorCavern_Room2; SeafloorCavern_Room3,0,0,0,0,0,land 28-36; water 5-39; fishing 5-45,2
+Dungeons,SeafloorCavern_Room8,SEAFLOOR CAVERN,11,14,General,Cave,MUS_MT_CHIMNEY,NONE,,2,SeafloorCavern_Room9; SeafloorCavern_Room3,0,0,0,0,0,land 28-36,12
+Dungeons,SeafloorCavern_Room9,SEAFLOOR CAVERN,27,46,General,Cave,MUS_MT_CHIMNEY,FOG_HORIZONTAL,,1,SeafloorCavern_Room8,6,0,1,0,0,,126
+Dungeons,CaveOfOrigin_Entrance,CAVE OF ORIGIN,19,26,General,Cave,MUS_CAVE_OF_ORIGIN,NONE,,2,SootopolisCity; CaveOfOrigin_1F,0,0,0,0,0,land 28-36,126
+Dungeons,CaveOfOrigin_1F,CAVE OF ORIGIN,23,23,General,Cave,MUS_CAVE_OF_ORIGIN,NONE,,2,CaveOfOrigin_Entrance; CaveOfOrigin_B1F,2,2,0,0,0,land 30-36,126
+Dungeons,CaveOfOrigin_UnusedRubySapphireMap1,CAVE OF ORIGIN,23,23,General,Cave,MUS_CAVE_OF_ORIGIN,NONE,,2,CaveOfOrigin_1F; CaveOfOrigin_UnusedRubySapphireMap2,0,0,0,0,0,land 30-36,0
+Dungeons,CaveOfOrigin_UnusedRubySapphireMap2,CAVE OF ORIGIN,21,21,General,Cave,MUS_CAVE_OF_ORIGIN,FOG_HORIZONTAL,,2,CaveOfOrigin_UnusedRubySapphireMap1; CaveOfOrigin_UnusedRubySapphireMap3,0,0,0,0,0,land 30-36,0
+Dungeons,CaveOfOrigin_UnusedRubySapphireMap3,CAVE OF ORIGIN,19,21,General,Cave,MUS_CAVE_OF_ORIGIN,FOG_HORIZONTAL,,2,CaveOfOrigin_UnusedRubySapphireMap2; CaveOfOrigin_B1F,0,0,0,0,0,land 30-36,0
+Dungeons,CaveOfOrigin_B1F,CAVE OF ORIGIN,19,19,General,Cave,MUS_NONE,FOG_HORIZONTAL,,1,CaveOfOrigin_1F,2,0,0,0,0,,126
+Dungeons,VictoryRoad_1F,VICTORY ROAD,46,45,General,Cave,MUS_VICTORY_ROAD,NONE,,5,EverGrandeCity; VictoryRoad_B1F,7,5,2,1,0,land 36-40,126
+Dungeons,VictoryRoad_B1F,VICTORY ROAD,46,31,General,Cave,MUS_VICTORY_ROAD,NONE,,7,VictoryRoad_B2F; VictoryRoad_1F,5,5,2,0,0,land 38-42; rock smash 30-40,126
+Dungeons,VictoryRoad_B2F,VICTORY ROAD,46,31,General,Cave,MUS_VICTORY_ROAD,NONE,,4,VictoryRoad_B1F,6,6,1,2,0,land 40-44; water 25-40; fishing 5-45,126
+Dungeons,ShoalCave_LowTideEntranceRoom,SHOAL CAVE,35,35,General,Cave,MUS_MT_PYRE,NONE,,4,Route125; ShoalCave_LowTideInnerRoom,2,0,1,0,0,land 26-32; water 5-35; fishing 5-45,28
+Dungeons,ShoalCave_LowTideInnerRoom,SHOAL CAVE,46,38,General,Cave,MUS_MT_PYRE,NONE,,8,ShoalCave_LowTideEntranceRoom; ShoalCave_LowTideStairsRoom; ShoalCave_LowTideLowerRoom,0,0,1,0,6,land 26-32; water 5-35; fishing 5-45,0
+Dungeons,ShoalCave_LowTideStairsRoom,SHOAL CAVE,21,15,General,Cave,MUS_MT_PYRE,NONE,,2,ShoalCave_LowTideInnerRoom,0,0,1,0,1,land 26-32,0
+Dungeons,ShoalCave_LowTideLowerRoom,SHOAL CAVE,31,14,General,Cave,MUS_MT_PYRE,NONE,,4,ShoalCave_LowTideInnerRoom; ShoalCave_LowTideIceRoom,1,0,0,0,1,land 26-32,0
+Dungeons,ShoalCave_HighTideEntranceRoom,SHOAL CAVE,35,35,General,Cave,MUS_MT_PYRE,NONE,,0,,0,0,0,0,0,,0
+Dungeons,ShoalCave_HighTideInnerRoom,SHOAL CAVE,46,38,General,Cave,MUS_MT_PYRE,NONE,,0,,0,0,0,0,0,,0
+Dungeons,NewMauville_Entrance,NEW MAUVILLE,9,9,General,Facility,MUS_MT_PYRE,NONE,,2,Route110; NewMauville_Inside,0,0,0,0,0,land 22-26,37
+Dungeons,NewMauville_Inside,NEW MAUVILLE,41,41,General,BikeShop,MUS_MT_PYRE,NONE,,1,NewMauville_Entrance,1,0,8,0,8,land 22-30,36
+Dungeons,AbandonedShip_Deck,ABANDONED SHIP,23,21,General,Facility,MUS_ABANDONED_SHIP,NONE,,5,Route108; AbandonedShip_Corridors_1F; AbandonedShip_CaptainsOffice,1,0,0,0,0,,21
+Dungeons,AbandonedShip_Corridors_1F,ABANDONED SHIP,18,12,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,12,AbandonedShip_Deck; AbandonedShip_Rooms_1F; AbandonedShip_Rooms2_1F; AbandonedShip_Corridors_B1F,2,1,0,0,0,,1
+Dungeons,AbandonedShip_Rooms_1F,ABANDONED SHIP,18,17,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,6,AbandonedShip_Corridors_1F,3,2,1,0,0,,0
+Dungeons,AbandonedShip_Corridors_B1F,ABANDONED SHIP,13,10,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,8,AbandonedShip_Rooms2_B1F; AbandonedShip_Rooms_B1F; AbandonedShip_Room_B1F; AbandonedShip_Corridors_1F,2,1,0,0,1,,1
+Dungeons,AbandonedShip_Rooms_B1F,ABANDONED SHIP,27,8,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,3,AbandonedShip_Corridors_B1F,1,0,1,0,0,water 5-35; fishing 5-35,0
+Dungeons,AbandonedShip_Rooms2_B1F,ABANDONED SHIP,18,8,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,4,AbandonedShip_Corridors_B1F,1,0,1,0,0,,0
+Dungeons,AbandonedShip_Underwater1,ABANDONED SHIP,8,8,General,InsideShip,MUS_UNDERWATER,UNDERWATER_BUBBLES,,2,AbandonedShip_Underwater2,0,0,0,0,0,,0
+Dungeons,AbandonedShip_Room_B1F,ABANDONED SHIP,9,8,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,2,AbandonedShip_Corridors_B1F,0,0,1,0,0,,0
+Dungeons,AbandonedShip_Rooms2_1F,ABANDONED SHIP,9,17,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,3,AbandonedShip_Corridors_1F,4,4,1,0,0,,0
+Dungeons,AbandonedShip_CaptainsOffice,ABANDONED SHIP,9,7,General,Facility,MUS_ABANDONED_SHIP,SHADE,,2,AbandonedShip_Deck,1,0,1,0,0,,1
+Dungeons,AbandonedShip_Underwater2,ABANDONED SHIP,21,7,General,InsideShip,MUS_UNDERWATER,UNDERWATER_BUBBLES,,1,AbandonedShip_Underwater1,0,0,0,0,0,,0
+Dungeons,AbandonedShip_HiddenFloorCorridors,ABANDONED SHIP,13,11,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,6,AbandonedShip_HiddenFloorRooms,0,0,0,0,4,water 5-35; fishing 5-35,0
+Dungeons,AbandonedShip_HiddenFloorRooms,ABANDONED SHIP,44,15,General,InsideShip,MUS_ABANDONED_SHIP,SHADE,,9,AbandonedShip_HiddenFloorCorridors,0,0,4,4,6,,0
+Dungeons,IslandCave,ISLAND CAVE,17,33,General,Cave,MUS_SEALED_CHAMBER,NONE,,3,Route105; IslandCave,3,2,0,0,3,,6
+Dungeons,AncientTomb,ANCIENT TOMB,17,33,General,Cave,MUS_SEALED_CHAMBER,NONE,,3,Route120; AncientTomb,3,2,0,0,3,,0
+Dungeons,Underwater_Route134,UNDERWATER,18,10,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,,1,Underwater_SealedChamber,0,0,0,0,0,,0
+Dungeons,Underwater_SealedChamber,UNDERWATER,22,48,General,Underwater,MUS_UNDERWATER,UNDERWATER_BUBBLES,,1,Underwater_Route134,0,0,0,0,1,,0
+Dungeons,SealedChamber_OuterRoom,SEALED CHAMBER,21,23,General,Cave,MUS_SEALED_CHAMBER,NONE,,1,SealedChamber_InnerRoom,0,0,0,0,29,,22
+Dungeons,SealedChamber_InnerRoom,SEALED CHAMBER,21,23,General,Cave,MUS_SEALED_CHAMBER,NONE,,1,SealedChamber_OuterRoom,0,0,0,0,9,,14
+Dungeons,ScorchedSlab,SCORCHED SLAB,15,20,General,Cave,MUS_PETALBURG_WOODS,NONE,,1,Route120,1,0,1,0,0,,8
+Dungeons,AquaHideout_UnusedRubyMap1,AQUA HIDEOUT,28,30,General,Facility,MUS_AQUA_MAGMA_HIDEOUT,NONE,,0,,0,0,0,0,0,,0
+Dungeons,AquaHideout_UnusedRubyMap2,AQUA HIDEOUT,62,24,General,Facility,MUS_AQUA_MAGMA_HIDEOUT,NONE,,0,,0,0,0,0,0,,0
+Dungeons,AquaHideout_UnusedRubyMap3,AQUA HIDEOUT,34,24,General,Facility,MUS_AQUA_MAGMA_HIDEOUT,NONE,,0,,0,0,0,0,0,,0
+Dungeons,SkyPillar_Entrance,SKY PILLAR,18,18,General,Cave,MUS_MT_CHIMNEY,NONE,,2,Route131; SkyPillar_Outside,0,0,0,0,0,,103
+Dungeons,SkyPillar_Outside,SKY PILLAR,28,23,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,2,SkyPillar_Entrance; SkyPillar_1F,1,0,0,0,0,,34
+Dungeons,SkyPillar_1F,SKY PILLAR,14,14,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,3,SkyPillar_Outside; SkyPillar_2F,0,0,0,0,0,land 33-38,47
+Dungeons,SkyPillar_2F,SKY PILLAR,14,14,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,2,SkyPillar_1F; SkyPillar_3F,0,0,0,0,0,,21
+Dungeons,SkyPillar_3F,SKY PILLAR,14,14,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,3,SkyPillar_2F; SkyPillar_4F,0,0,0,0,0,land 33-38,34
+Dungeons,SkyPillar_4F,SKY PILLAR,14,14,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,3,SkyPillar_3F; SkyPillar_5F,0,0,0,0,0,,11
+Dungeons,ShoalCave_LowTideIceRoom,SHOAL CAVE,20,30,General,Cave,MUS_MT_PYRE,NONE,,1,ShoalCave_LowTideLowerRoom,0,0,2,0,0,land 26-32,1
+Dungeons,SkyPillar_5F,SKY PILLAR,14,14,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,2,SkyPillar_4F; SkyPillar_Top,0,0,0,0,0,land 33-39,36
+Dungeons,SkyPillar_Top,SKY PILLAR,27,24,General,Pacifidlog,MUS_MT_CHIMNEY,NONE,,1,SkyPillar_5F,2,0,0,0,0,,126
+Dungeons,MagmaHideout_1F,MAGMA HIDEOUT,37,38,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,4,JaggedPass; MagmaHideout_2F_1R; MagmaHideout_2F_2R; MagmaHideout_2F_3R,3,2,1,0,0,land 27-33,126
+Dungeons,MagmaHideout_2F_1R,MAGMA HIDEOUT,33,39,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,3,MagmaHideout_2F_2R; MagmaHideout_1F; MagmaHideout_3F_1R,4,4,0,0,0,land 27-33,126
+Dungeons,MagmaHideout_2F_2R,MAGMA HIDEOUT,49,28,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,2,MagmaHideout_2F_1R; MagmaHideout_1F,4,4,2,0,0,land 27-33,1
+Dungeons,MagmaHideout_3F_1R,MAGMA HIDEOUT,28,24,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,3,MagmaHideout_4F; MagmaHideout_3F_2R; MagmaHideout_2F_1R,2,2,1,0,0,land 27-33,126
+Dungeons,MagmaHideout_3F_2R,MAGMA HIDEOUT,24,17,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,1,MagmaHideout_3F_1R,1,1,1,0,0,land 27-33,0
+Dungeons,MagmaHideout_4F,MAGMA HIDEOUT,59,28,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,2,MagmaHideout_3F_1R; MagmaHideout_3F_3R,7,4,1,0,0,land 27-33,126
+Dungeons,MagmaHideout_3F_3R,MAGMA HIDEOUT,33,24,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,2,MagmaHideout_2F_3R; MagmaHideout_4F,0,0,1,0,0,land 27-33,0
+Dungeons,MagmaHideout_2F_3R,MAGMA HIDEOUT,60,19,General,Lavaridge,MUS_AQUA_MAGMA_HIDEOUT,NONE,,2,MagmaHideout_1F; MagmaHideout_3F_3R,0,0,0,0,0,land 27-33,0
+Dungeons,MirageTower_1F,MIRAGE TOWER,21,17,General,MirageTower,MUS_MT_CHIMNEY,NONE,,2,Route111; MirageTower_2F,0,0,0,0,0,land 20-24,0
+Dungeons,MirageTower_2F,MIRAGE TOWER,21,17,General,MirageTower,MUS_MT_CHIMNEY,NONE,,2,MirageTower_3F; MirageTower_1F,0,0,0,0,0,land 20-24,0
+Dungeons,MirageTower_3F,MIRAGE TOWER,21,17,General,MirageTower,MUS_MT_CHIMNEY,NONE,,2,MirageTower_2F; MirageTower_4F,0,0,0,0,0,land 20-24,0
+Dungeons,MirageTower_4F,MIRAGE TOWER,13,10,General,MirageTower,MUS_MT_CHIMNEY,NONE,,1,MirageTower_3F,2,0,0,0,0,land 20-24,0
+Dungeons,DesertUnderpass,DESERT UNDERPASS,139,23,General,Cave,MUS_MT_CHIMNEY,NONE,,1,Route114_FossilManiacsTunnel,1,0,0,0,0,land 35-45,1
+Dungeons,ArtisanCave_B1F,ARTISAN CAVE,46,54,General,Cave,MUS_PETALBURG_WOODS,NONE,,2,BattleFrontier_OutsideWest; ArtisanCave_1F,0,0,1,4,0,land 40-50,0
+Dungeons,ArtisanCave_1F,ARTISAN CAVE,21,22,General,Cave,MUS_PETALBURG_WOODS,NONE,,2,BattleFrontier_OutsideEast; ArtisanCave_B1F,0,0,1,0,0,land 40-50,0
+Dungeons,Underwater_MarineCave,UNDERWATER,20,10,General,Underwater,MUS_PETALBURG_WOODS,UNDERWATER_BUBBLES,,1,MAP_DYNAMIC,0,0,0,0,0,,27
+Dungeons,MarineCave_Entrance,MARINE CAVE,20,20,General,Cave,MUS_PETALBURG_WOODS,NONE,,1,MarineCave_End,2,2,0,0,0,,118
+Dungeons,MarineCave_End,MARINE CAVE,27,30,General,Cave,MUS_PETALBURG_WOODS,FOG_HORIZONTAL,,1,MarineCave_Entrance,2,1,0,0,0,,118
+Dungeons,TerraCave_Entrance,TERRA CAVE,20,20,General,Cave,MUS_PETALBURG_WOODS,NONE,,2,MAP_DYNAMIC; TerraCave_End,2,2,0,0,0,,119
+Dungeons,TerraCave_End,TERRA CAVE,27,30,General,Cave,MUS_PETALBURG_WOODS,FOG_HORIZONTAL,,1,TerraCave_Entrance,2,1,0,0,0,,118
+Dungeons,AlteringCave,ALTERING CAVE,32,24,General,Cave,MUS_RG_SEVII_CAVE,NONE,,1,Route103,0,0,0,0,0,land 3-29,0
+Dungeons,MeteorFalls_StevensCave,METEOR FALLS,30,32,General,MeteorFalls,MUS_CAVE_OF_ORIGIN,NONE,,1,MeteorFalls_1F_1R,1,0,0,0,0,land 33-40,0
+Dungeons,TotemDen,TOTEM DEN,18,20,General,Rustboro,MUS_PETALBURG_WOODS,SHADE,,2,Route118,2,0,0,0,0,,0
+IndoorDynamic,SecretBase_RedCave1,SECRET BASE,11,9,SecretBase,SecretBaseRedCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BrownCave1,SECRET BASE,11,9,SecretBase,SecretBaseBrownCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BlueCave1,SECRET BASE,11,9,SecretBase,SecretBaseBlueCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_YellowCave1,SECRET BASE,11,9,SecretBase,SecretBaseYellowCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Tree1,SECRET BASE,11,9,SecretBase,SecretBaseTree,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Shrub1,SECRET BASE,11,9,SecretBase,SecretBaseShrub,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_RedCave2,SECRET BASE,7,16,SecretBase,SecretBaseRedCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BrownCave2,SECRET BASE,14,9,SecretBase,SecretBaseBrownCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BlueCave2,SECRET BASE,15,7,SecretBase,SecretBaseBlueCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_YellowCave2,SECRET BASE,14,9,SecretBase,SecretBaseYellowCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Tree2,SECRET BASE,7,16,SecretBase,SecretBaseTree,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Shrub2,SECRET BASE,15,7,SecretBase,SecretBaseShrub,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_RedCave3,SECRET BASE,15,8,SecretBase,SecretBaseRedCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BrownCave3,SECRET BASE,15,11,SecretBase,SecretBaseBrownCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BlueCave3,SECRET BASE,10,17,SecretBase,SecretBaseBlueCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_YellowCave3,SECRET BASE,12,11,SecretBase,SecretBaseYellowCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Tree3,SECRET BASE,17,8,SecretBase,SecretBaseTree,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Shrub3,SECRET BASE,13,11,SecretBase,SecretBaseShrub,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_RedCave4,SECRET BASE,9,15,SecretBase,SecretBaseRedCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BrownCave4,SECRET BASE,14,12,SecretBase,SecretBaseBrownCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_BlueCave4,SECRET BASE,9,17,SecretBase,SecretBaseBlueCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_YellowCave4,SECRET BASE,13,14,SecretBase,SecretBaseYellowCave,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Tree4,SECRET BASE,14,14,SecretBase,SecretBaseTree,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,SecretBase_Shrub4,SECRET BASE,14,11,SecretBase,SecretBaseShrub,MUS_FORTREE,NONE,,1,MAP_DYNAMIC,15,0,0,0,0,,0
+IndoorDynamic,BattleColosseum_2P,,14,9,Building,CableClub,MUS_EVER_GRANDE,NONE,,2,MAP_DYNAMIC,1,0,0,0,0,,0
+IndoorDynamic,TradeCenter,,12,9,Building,CableClub,MUS_EVER_GRANDE,NONE,,2,MAP_DYNAMIC,1,0,0,0,0,,0
+IndoorDynamic,RecordCorner,,20,10,Building,CableClub,MUS_EVER_GRANDE,NONE,,4,MAP_DYNAMIC,1,0,0,0,0,,0
+IndoorDynamic,BattleColosseum_4P,,14,9,Building,CableClub,MUS_EVER_GRANDE,NONE,,4,MAP_DYNAMIC,0,0,0,0,0,,0
+IndoorDynamic,ContestHall,,15,11,General,Contest,MUS_CONTEST,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,UnusedContestHall1,,1,1,Building,Contest,MUS_GSC_PEWTER,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,UnusedContestHall2,,1,1,Building,Contest,MUS_GSC_PEWTER,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,UnusedContestHall3,,1,1,Building,Contest,MUS_GSC_PEWTER,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,UnusedContestHall4,,1,1,Building,Contest,MUS_GSC_PEWTER,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,UnusedContestHall5,,1,1,Building,Contest,MUS_GSC_PEWTER,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,UnusedContestHall6,,1,1,Building,Contest,MUS_GSC_PEWTER,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,ContestHallBeauty,,15,11,General,Contest,MUS_CONTEST,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,ContestHallTough,,15,11,General,Contest,MUS_CONTEST,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,ContestHallCool,,15,11,General,Contest,MUS_CONTEST,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,ContestHallSmart,,15,11,General,Contest,MUS_CONTEST,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,ContestHallCute,,15,11,General,Contest,MUS_CONTEST,NONE,,0,,14,0,1,0,0,,0
+IndoorDynamic,InsideOfTruck,INSIDE OF TRUCK,5,5,General,InsideOfTruck,MUS_NONE,NONE,,3,MAP_DYNAMIC,3,0,0,0,5,,0
+IndoorDynamic,SSTidalCorridor,,18,13,General,InsideShip,MUS_SAILING,NONE,,9,SSTidalRooms; SSTidalLowerDeck,5,0,0,0,12,,0
+IndoorDynamic,SSTidalLowerDeck,,17,13,General,InsideShip,MUS_SAILING,NONE,,1,SSTidalCorridor,2,2,0,1,0,,0
+IndoorDynamic,SSTidalRooms,,36,18,General,InsideShip,MUS_SAILING,NONE,,12,SSTidalCorridor,8,7,0,0,2,,0
+IndoorDynamic,BattlePyramidSquare01,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare02,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare03,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare04,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare05,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare06,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare07,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare08,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare09,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare10,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare11,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare12,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare13,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare14,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare15,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,BattlePyramidSquare16,,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,4,4,3,0,0,,0
+IndoorDynamic,UnionRoom,,15,12,Building,UnionRoom,MUS_EVER_GRANDE,NONE,,2,MAP_DYNAMIC,9,0,0,0,0,,0
+SpecialArea,SafariZone_Northwest,SAFARI ZONE,40,40,General,Lilycove,MUS_SAFARI_ZONE,NONE,right: SafariZone_North; down: SafariZone_Southwest,0,,1,0,1,0,0,land 27-31; water 20-40; fishing 5-40,0
+SpecialArea,SafariZone_North,SAFARI ZONE,40,40,General,Lilycove,MUS_SAFARI_ZONE,NONE,left: SafariZone_Northwest; down: SafariZone_South; right: SafariZone_Northeast,0,,2,0,1,0,0,land 27-31; rock smash 5-30,0
+SpecialArea,SafariZone_Southwest,SAFARI ZONE,40,40,General,Lilycove,MUS_SAFARI_ZONE,NONE,up: SafariZone_Northwest; right: SafariZone_South,1,SafariZone_RestHouse,1,0,1,0,1,land 25-29; water 20-35; fishing 5-40,0
+SpecialArea,SafariZone_South,SAFARI ZONE,40,40,General,Lilycove,MUS_SAFARI_ZONE,NONE,up: SafariZone_North; left: SafariZone_Southwest; right: SafariZone_Southeast,1,Route121_SafariZoneEntrance,6,0,0,0,0,land 25-29,0
+SpecialArea,BattleFrontier_OutsideWest,BATTLE FRONTIER,56,72,General,BattleFrontierOutsideWest,MUS_B_FRONTIER,NONE,right: BattleFrontier_OutsideEast,11,BattleFrontier_BattlePikeLobby; BattleFrontier_BattleDomeLobby; BattleFrontier_BattleFactoryLobby; BattleFrontier_Lounge2; BattleFrontier_Mart; BattleFrontier_ScottsHouse; BattleFrontier_Lounge4; BattleFrontier_Lounge7; BattleFrontier_ReceptionGate; ArtisanCave_B1F,24,0,0,0,5,,0
+SpecialArea,BattleFrontier_BattleTowerLobby,BATTLE FRONTIER,25,10,Building,BattleFrontier,MUS_B_TOWER,NONE,,3,BattleFrontier_OutsideEast; BattleFrontier_BattleTowerBattleRoom,9,0,0,0,5,,0
+SpecialArea,BattleFrontier_BattleTowerElevator,BATTLE FRONTIER,5,7,Building,BattleFrontier,MUS_B_TOWER,NONE,,0,,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleTowerCorridor,BATTLE FRONTIER,17,5,Building,BattleFrontier,MUS_B_TOWER,NONE,,0,,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleTowerBattleRoom,BATTLE FRONTIER,10,9,Building,BattleFrontier,MUS_B_TOWER,NONE,,2,BattleFrontier_BattleTowerLobby,3,0,0,0,0,,0
+SpecialArea,SouthernIsland_Exterior,SOUTHERN ISLAND,33,30,General,Rustboro,MUS_ABANDONED_SHIP,NONE,,2,SouthernIsland_Interior,2,0,0,0,1,,0
+SpecialArea,SouthernIsland_Interior,SOUTHERN ISLAND,27,24,General,Rustboro,MUS_ABANDONED_SHIP,SHADE,,2,SouthernIsland_Exterior,2,0,0,0,1,,0
+SpecialArea,SafariZone_RestHouse,SAFARI ZONE,10,9,Building,GenericBuilding,MUS_SAFARI_ZONE,NONE,,2,SafariZone_Southwest,3,0,0,0,0,,0
+SpecialArea,SafariZone_Northeast,SAFARI ZONE,40,40,General,Lilycove,MUS_SAFARI_ZONE,NONE,left: SafariZone_North; down: SafariZone_Southeast,0,,3,0,1,2,0,land 33-40; rock smash 20-40,0
+SpecialArea,SafariZone_Southeast,SAFARI ZONE,40,40,General,Lilycove,MUS_SAFARI_ZONE,NONE,left: SafariZone_South; up: SafariZone_Northeast,0,,4,0,1,2,0,land 33-40; water 25-40; fishing 25-40,0
+SpecialArea,BattleFrontier_OutsideEast,BATTLE FRONTIER,72,72,General,BattleFrontierOutsideEast,MUS_B_FRONTIER,NONE,left: BattleFrontier_OutsideWest,14,BattleFrontier_BattleTowerLobby; BattleFrontier_BattleArenaLobby; BattleFrontier_BattlePalaceLobby; BattleFrontier_BattlePyramidLobby; BattleFrontier_RankingHall; BattleFrontier_Lounge1; BattleFrontier_ExchangeServiceCorner; BattleFrontier_Lounge5; BattleFrontier_Lounge6; BattleFrontier_Lounge3; BattleFrontier_Lounge8; BattleFrontier_Lounge9; BattleFrontier_PokemonCenter_1F; ArtisanCave_1F,26,0,0,0,8,,0
+SpecialArea,BattleFrontier_BattleTowerMultiPartnerRoom,BATTLE FRONTIER,21,15,Building,BattleFrontier,MUS_B_TOWER,NONE,,0,,9,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleTowerMultiCorridor,BATTLE FRONTIER,17,5,Building,BattleFrontier,MUS_B_TOWER,NONE,,0,,4,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleTowerMultiBattleRoom,BATTLE FRONTIER,10,9,Building,BattleFrontier,MUS_B_TOWER,NONE,,0,,6,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleDomeLobby,BATTLE FRONTIER,23,17,Building,BattleDome,MUS_B_DOME_LOBBY,NONE,,2,BattleFrontier_OutsideWest,6,0,0,0,4,,0
+SpecialArea,BattleFrontier_BattleDomeCorridor,BATTLE FRONTIER,48,7,Building,BattleDome,MUS_B_DOME_LOBBY,NONE,,2,BattleFrontier_OutsideWest,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleDomePreBattleRoom,BATTLE FRONTIER,9,8,Building,BattleDome,MUS_B_DOME,NONE,,2,BattleFrontier_OutsideWest,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleDomeBattleRoom,BATTLE FRONTIER,20,10,Building,BattleDome,MUS_B_DOME,NONE,,0,,15,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePalaceLobby,BATTLE FRONTIER,25,12,Building,BattlePalace,MUS_B_PALACE,NONE,,3,BattleFrontier_OutsideEast; BattleFrontier_BattlePalaceCorridor,6,0,0,0,3,,0
+SpecialArea,BattleFrontier_BattlePalaceCorridor,BATTLE FRONTIER,17,14,General,BattlePalace,MUS_B_PALACE,NONE,,4,BattleFrontier_BattlePalaceLobby; BattleFrontier_BattlePalaceBattleRoom,7,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePalaceBattleRoom,BATTLE FRONTIER,15,10,General,BattlePalace,MUS_B_PALACE,NONE,,2,BattleFrontier_BattlePalaceCorridor,5,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePyramidLobby,BATTLE FRONTIER,15,18,Building,BattlePyramid,MUS_B_PYRAMID,NONE,,1,BattleFrontier_OutsideEast,4,0,0,0,2,,0
+SpecialArea,BattleFrontier_BattlePyramidFloor,BATTLE FRONTIER,8,8,Building,BattlePyramid,MUS_NONE,NONE,,0,,16,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePyramidTop,BATTLE FRONTIER,34,23,Building,BattlePyramid,MUS_NONE,NONE,,0,,2,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleArenaLobby,BATTLE FRONTIER,16,13,Building,BattleArena,MUS_B_ARENA,NONE,,1,BattleFrontier_OutsideEast,5,0,0,0,2,,0
+SpecialArea,BattleFrontier_BattleArenaCorridor,BATTLE FRONTIER,18,14,Building,BattleArena,MUS_B_ARENA,NONE,,0,,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleArenaBattleRoom,BATTLE FRONTIER,16,11,Building,BattleArena,MUS_B_ARENA,NONE,,0,,9,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleFactoryLobby,BATTLE FRONTIER,19,12,Building,BattleFactory,MUS_B_FACTORY,NONE,,2,BattleFrontier_OutsideWest,6,0,0,0,3,,0
+SpecialArea,BattleFrontier_BattleFactoryPreBattleRoom,BATTLE FRONTIER,17,14,Building,BattleFactory,MUS_B_FACTORY,NONE,,0,,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattleFactoryBattleRoom,BATTLE FRONTIER,13,12,Building,BattleFactory,MUS_B_FACTORY,NONE,,0,,8,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePikeLobby,BATTLE FRONTIER,11,13,Building,BattlePike,MUS_B_PIKE,NONE,,3,BattleFrontier_OutsideWest,4,0,0,0,2,,0
+SpecialArea,BattleFrontier_BattlePikeCorridor,BATTLE FRONTIER,14,8,Building,BattlePike,MUS_B_PIKE,NONE,,0,,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePikeThreePathRoom,BATTLE FRONTIER,13,11,Building,BattlePike,MUS_B_PIKE,NONE,,0,,2,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePikeRoomNormal,BATTLE FRONTIER,9,8,Building,BattlePike,MUS_B_PIKE,NONE,,0,,2,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePikeRoomFinal,BATTLE FRONTIER,5,8,Building,BattlePike,MUS_B_PIKE,NONE,,0,,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_BattlePikeRoomWildMons,BATTLE FRONTIER,9,20,Building,BattlePike,MUS_B_PIKE,NONE,,0,,0,0,0,0,0,,0
+SpecialArea,BattleFrontier_RankingHall,BATTLE FRONTIER,53,15,Building,BattleFrontierRankingHall,MUS_LILYCOVE_MUSEUM,NONE,,2,BattleFrontier_OutsideEast,3,0,0,0,12,,0
+SpecialArea,BattleFrontier_Lounge1,BATTLE FRONTIER,9,10,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,1,BattleFrontier_OutsideEast,3,0,0,0,0,,0
+SpecialArea,BattleFrontier_ExchangeServiceCorner,BATTLE FRONTIER,15,11,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,3,BattleFrontier_OutsideEast,9,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge2,BATTLE FRONTIER,13,8,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,2,BattleFrontier_OutsideWest,5,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge3,BATTLE FRONTIER,9,10,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,1,BattleFrontier_OutsideEast,5,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge4,BATTLE FRONTIER,9,10,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,1,BattleFrontier_OutsideWest,3,0,0,0,0,,0
+SpecialArea,BattleFrontier_ScottsHouse,BATTLE FRONTIER,6,8,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,2,BattleFrontier_OutsideWest,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge5,BATTLE FRONTIER,13,8,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,2,BattleFrontier_OutsideEast,4,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge6,BATTLE FRONTIER,9,10,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,1,BattleFrontier_OutsideEast,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge7,BATTLE FRONTIER,9,10,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,1,BattleFrontier_OutsideWest,4,0,0,0,0,,0
+SpecialArea,BattleFrontier_ReceptionGate,BATTLE FRONTIER,9,14,General,BattleFrontier,MUS_B_TOWER_RS,NONE,,2,BattleFrontier_OutsideWest,5,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge8,BATTLE FRONTIER,9,10,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,1,BattleFrontier_OutsideEast,3,0,0,0,0,,0
+SpecialArea,BattleFrontier_Lounge9,BATTLE FRONTIER,9,10,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,2,BattleFrontier_OutsideEast,1,0,0,0,0,,0
+SpecialArea,BattleFrontier_PokemonCenter_1F,BATTLE FRONTIER,14,9,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,BattleFrontier_OutsideEast; BattleFrontier_PokemonCenter_2F,6,0,0,0,0,,0
+SpecialArea,BattleFrontier_PokemonCenter_2F,BATTLE FRONTIER,14,10,Building,PokemonCenter,MUS_POKE_CENTER,NONE,,3,BattleFrontier_PokemonCenter_1F; UnionRoom; TradeCenter,4,0,0,0,0,,0
+SpecialArea,BattleFrontier_Mart,BATTLE FRONTIER,11,8,Building,Shop,MUS_POKE_MART,NONE,,2,BattleFrontier_OutsideWest,4,0,0,0,0,,0
+SpecialArea,FarawayIsland_Entrance,FARAWAY ISLAND,34,46,General,Rustboro,MUS_ABANDONED_SHIP,NONE,,2,FarawayIsland_Interior,2,0,0,0,1,,0
+SpecialArea,FarawayIsland_Interior,FARAWAY ISLAND,29,26,General,Fortree,MUS_ABANDONED_SHIP,SHADE,,2,FarawayIsland_Entrance,1,0,0,0,0,,0
+SpecialArea,BirthIsland_Exterior,BIRTH ISLAND,30,30,General,Dewford,MUS_NONE,NONE,,1,BirthIsland_Harbor,2,0,0,0,0,,0
+SpecialArea,BirthIsland_Harbor,BIRTH ISLAND,17,13,General,IslandHarbor,MUS_NONE,NONE,,1,BirthIsland_Exterior,2,0,0,0,0,,0
+SpecialArea,TrainerHill_Entrance,TRAINER HILL,19,17,Building,TrainerHill,MUS_B_TOWER_RS,NONE,,3,Route111; TrainerHill_1F,5,0,0,0,1,,0
+SpecialArea,TrainerHill_1F,TRAINER HILL,16,21,Building,TrainerHill,MUS_B_TOWER_RS,NONE,,2,TrainerHill_Entrance; TrainerHill_2F,0,0,0,0,0,,0
+SpecialArea,TrainerHill_2F,TRAINER HILL,16,21,Building,TrainerHill,MUS_B_TOWER_RS,NONE,,2,TrainerHill_1F; TrainerHill_3F,0,0,0,0,0,,0
+SpecialArea,TrainerHill_3F,TRAINER HILL,16,21,Building,TrainerHill,MUS_B_TOWER_RS,NONE,,2,TrainerHill_2F; TrainerHill_4F,0,0,0,0,0,,0
+SpecialArea,TrainerHill_4F,TRAINER HILL,16,21,Building,TrainerHill,MUS_B_TOWER_RS,NONE,,2,TrainerHill_3F; TrainerHill_Roof,0,0,0,0,0,,0
+SpecialArea,TrainerHill_Roof,TRAINER HILL,25,16,Building,TrainerHill,MUS_B_TOWER_RS,NONE,,2,TrainerHill_4F; TrainerHill_Elevator,1,0,0,0,0,,0
+SpecialArea,NavelRock_Exterior,NAVEL ROCK,21,24,General,Dewford,MUS_RG_SEVII_ROUTE,NONE,,2,NavelRock_Harbor; NavelRock_Entrance,0,0,0,0,0,,0
+SpecialArea,NavelRock_Harbor,NAVEL ROCK,17,13,General,IslandHarbor,MUS_RG_SEVII_ROUTE,NONE,,1,NavelRock_Exterior,2,0,0,0,0,,0
+SpecialArea,NavelRock_Entrance,NAVEL ROCK,21,32,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_B1F; NavelRock_Exterior,0,0,0,0,0,,0
+SpecialArea,NavelRock_B1F,NAVEL ROCK,23,11,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Entrance; NavelRock_Fork,0,0,0,0,0,,0
+SpecialArea,NavelRock_Fork,NAVEL ROCK,27,86,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,3,NavelRock_Up1; NavelRock_B1F; NavelRock_Down01,0,0,0,0,0,,0
+SpecialArea,NavelRock_Up1,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Fork; NavelRock_Up2,0,0,0,0,0,,0
+SpecialArea,NavelRock_Up2,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Up1; NavelRock_Up3,0,0,0,0,0,,0
+SpecialArea,NavelRock_Up3,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Up2; NavelRock_Up4,0,0,0,0,0,,0
+SpecialArea,NavelRock_Up4,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Up3; NavelRock_Top,0,0,0,0,0,,0
+SpecialArea,NavelRock_Top,NAVEL ROCK,25,28,General,NavelRock,MUS_RG_SEVII_CAVE,SHADE,,1,NavelRock_Up4,1,0,0,1,0,,0
+SpecialArea,NavelRock_Down01,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Fork; NavelRock_Down02,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down02,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down01; NavelRock_Down03,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down03,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down02; NavelRock_Down04,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down04,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down03; NavelRock_Down05,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down05,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down04; NavelRock_Down06,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down06,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down05; NavelRock_Down07,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down07,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down06; NavelRock_Down08,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down08,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down07; NavelRock_Down09,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down09,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down08; NavelRock_Down10,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down10,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Down09; NavelRock_Down11,0,0,0,0,0,,0
+SpecialArea,NavelRock_Down11,NAVEL ROCK,9,8,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,2,NavelRock_Bottom; NavelRock_Down10,0,0,0,0,0,,0
+SpecialArea,NavelRock_Bottom,NAVEL ROCK,22,22,General,NavelRock,MUS_RG_SEVII_CAVE,NONE,,1,NavelRock_Down11,1,0,0,0,0,,0
+SpecialArea,TrainerHill_Elevator,TRAINER HILL,5,7,Building,BattleFrontier,MUS_B_TOWER_RS,NONE,,2,TrainerHill_Roof,1,0,0,0,0,,0
+IndoorRoute104Prototype,Route104_Prototype,ROUTE 104,1,1,General,Rustboro,MUS_ROUTE104,SUNNY,,0,,0,0,0,0,0,,0
+IndoorRoute104Prototype,Route104_PrototypePrettyPetalFlowerShop,ROUTE 104,15,9,Building,PrettyPetalFlowerShop,MUS_ROUTE104,NONE,,0,,0,0,0,0,0,,0
+IndoorRoute109,Route109_SeashoreHouse,ROUTE 109,15,10,Building,SeashoreHouse,MUS_DEWFORD,NONE,,2,Route109,4,3,0,0,0,,0
+IndoorRoute110,Route110_TrickHouseEntrance,ROUTE 110,12,8,Building,GenericBuilding,MUS_TRICK_HOUSE,NONE,,3,Route110; Route110_TrickHousePuzzle1,1,0,0,0,1,,6
+IndoorRoute110,Route110_TrickHouseEnd,ROUTE 110,12,8,Building,GenericBuilding,MUS_TRICK_HOUSE,NONE,,2,Route110_TrickHousePuzzle1; Route110_TrickHouseCorridor,1,0,0,1,0,,0
+IndoorRoute110,Route110_TrickHouseCorridor,ROUTE 110,15,24,Building,GenericBuilding,MUS_TRICK_HOUSE,NONE,,4,Route110_TrickHouseEnd; Route110_TrickHouseEntrance,0,0,0,0,0,,0
+IndoorRoute110,Route110_TrickHousePuzzle1,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,3,Route110_TrickHouseEntrance; Route110_TrickHouseEnd,3,3,1,0,1,,0
+IndoorRoute110,Route110_TrickHousePuzzle2,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,3,Route110_TrickHouseEntrance; Route110_TrickHouseEnd,3,3,2,0,1,,0
+IndoorRoute110,Route110_TrickHousePuzzle3,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,3,Route110_TrickHouseEntrance; Route110_TrickHouseEnd,3,3,2,0,1,,0
+IndoorRoute110,Route110_TrickHousePuzzle4,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,3,Route110_TrickHouseEntrance; Route110_TrickHouseEnd,3,3,1,0,1,,0
+IndoorRoute110,Route110_TrickHousePuzzle5,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,3,Route110_TrickHouseEntrance; Route110_TrickHouseEnd,5,0,0,0,1,,0
+IndoorRoute110,Route110_TrickHousePuzzle6,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,3,Route110_TrickHouseEntrance; Route110_TrickHouseEnd,3,3,1,0,1,,0
+IndoorRoute110,Route110_TrickHousePuzzle7,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,13,Route110_TrickHouseEntrance; Route110_TrickHouseEnd; Route110_TrickHousePuzzle7,8,6,1,0,1,,0
+IndoorRoute110,Route110_TrickHousePuzzle8,ROUTE 110,15,22,Building,TrickHousePuzzle,MUS_TRICK_HOUSE,NONE,,3,Route110_TrickHouseEntrance; Route110_TrickHouseEnd,3,3,1,0,1,,0
+IndoorRoute110,Route110_SeasideCyclingRoadSouthEntrance,ROUTE 110,15,6,Building,Shop,MUS_SLATEPORT,NONE,,4,Route110,1,0,0,0,0,,26
+IndoorRoute110,Route110_SeasideCyclingRoadNorthEntrance,ROUTE 110,15,6,Building,Shop,MUS_SLATEPORT,NONE,,4,Route110,1,0,0,0,0,,1
+IndoorRoute113,Route113_GlassWorkshop,ROUTE 113,10,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,Route113,2,0,0,0,0,,0
+IndoorRoute123,Route123_BerryMastersHouse,ROUTE 123,11,8,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,Route123,2,0,0,0,0,,0
+IndoorRoute119,Route119_WeatherInstitute_1F,ROUTE 119,20,13,Building,Lab,MUS_RUSTBORO,NONE,,3,Route119; Route119_WeatherInstitute_2F,5,2,0,0,4,,126
+IndoorRoute119,Route119_WeatherInstitute_2F,ROUTE 119,20,11,Building,Lab,MUS_RUSTBORO,NONE,,1,Route119_WeatherInstitute_1F,8,4,0,0,0,,126
+IndoorRoute119,Route119_House,ROUTE 119,10,9,Building,GenericBuilding,MUS_RUSTBORO,NONE,,2,Route119,7,0,0,0,0,,0
+IndoorRoute124,Route124_DivingTreasureHuntersHouse,ROUTE 124,10,9,Building,GenericBuilding,MUS_LILYCOVE,NONE,,2,Route124,1,0,0,0,1,,0
