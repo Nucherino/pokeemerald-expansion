@@ -55,7 +55,7 @@ class ReadsPokemon:
 
     def boxed(self, own: bool, but: set = frozenset()) -> list[tuple[int, int, str]]:
         """(box, place, name) of the Pokémon in the PC: those of your type (own), or all the others."""
-        out, start, size = [], self.u32(self.at["gPokemonStoragePtr"]) + self.boxes_at, self.box_mon_size
+        out, start, size = [], self.storage() + self.boxes_at, self.box_mon_size
         for box in range(14):
             data = self.e.read(start + box * 30 * size, 30 * size)
             for place in range(30):

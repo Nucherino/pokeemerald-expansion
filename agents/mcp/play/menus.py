@@ -187,7 +187,7 @@ def start_menu(g: Game, entry: int) -> bool:
 def pc_cursor(g: Game, box: int, place: int) -> bool:
     """With the PC's boxes open: walk the cursor to a place in a box."""
     for _ in range(60):  # sCursorArea: 0 in the box, 2 the box's title, where LEFT and RIGHT turn to another box
-        where, at, now = g.u8(g.at["sCursorArea"]), g.u8(g.at["sCursorPosition"]), g.u8(g.u32(g.at["gPokemonStoragePtr"]))
+        where, at, now = g.u8(g.at["sCursorArea"]), g.u8(g.at["sCursorPosition"]), g.u8(g.storage())
         if now != box:
             press = "UP" if where == 0 else ("RIGHT" if (box - now) % 14 <= 7 else "LEFT") if where == 2 else "DOWN"
         elif where != 0:

@@ -13,7 +13,8 @@ saves/cable-car.sav, `go` from Mt. Chimney's cable car station (check_cable_car)
 without the emblem that opens its door, and `heal` from beside Maxie in it (check_hideout),
 that no button is lost on a screen that fades or changes (check_settled), `catch` when the lead faints
 and who `battle` "auto" says fainted (check_faint), what `catch` says when it did not weaken (check_weaken) and when another battle follows a catch (check_next_battle), that no tool fights a wild Pokémon of your type you lack (check_wanted), a lost or
-drawn battle as the tools tell and count it (check_lost), choice
+drawn battle as the tools tell and count it (check_lost), what `state` reads while the game moves its saved data after a
+lost battle, on saves/victory-road.sav (check_whiteout), choice
 boxes as the screen shows them (check_boxes), `go` where the story shuts a road, on saves/wally.sav (check_blocked),
 that a reply carries what the game told during a long script: a beaten guardian that joins, an item handed over
 (check_told), a long box whole (check_long_text), which Pokémon Center `heal` picks (check_centers), the ways out of
@@ -734,6 +735,63 @@ def check_lost(save: Path) -> None:
     got = [t["result"] for t in bosses.tries("fire-average-0-check", rows, "", {"state": "done"})]
     assert got == ["drew"] * 5 + ["won with help", "drew"], got
     print("ok: a lost battle and a draw are said, by `train`, on a trip and by `catch`; a drawn boss fight is a loss")
+
+
+def check_whiteout() -> None:
+    """The game moves its saved data while it loads a map or starts a battle, and a tool that read it there showed 0 Badges and
+    money in the millions after a lost fight (TLS-232). A wild battle is lost on Victory Road (8 Badges); the white-out is
+    stepped a frame at a time to the Pokémon Center, and at every frame where memory itself reads wrong `state` reads right."""
+    run = "check-whiteout"
+    tools, _, g = continued(run, REPO / "agents/mcp/saves/victory-road.sav")
+    meet_wild(tools, g, run)
+    for i in range(1, 6):  # one Pokémon left, so that one knock-out whites you out
+        g.e.write(g.at["gParties"] + 100 * i + 86, bytes(2))
+    mine = uncatchable(g, 24)  # MOVE_DOUBLE_KICK: twice, as a friend of yours may hang on through one hit
+    foe = mine + g.battle_mon_size
+    for at, value in ((mine + g.bm_hp, 1), (mine + g.bm_moves - 6, 1), (foe + g.bm_moves - 10, 999), (foe + g.bm_moves - 8, 999),
+                      (foe + g.bm_moves - 6, 999), (foe + g.bm_hp, 999), (foe + g.bm_max_hp, 999)):  # Speed: yours 1, its 999
+        g.e.write(at, struct.pack("<H", value))
+    for _ in range(8):  # until the loss: a friend of yours may dodge or hang on, and in DIG's second turn the foe misses
+        reply = tools["battle"](name=run, action="fight 1")
+        if "You were overwhelmed" in reply:
+            break
+    assert "You were overwhelmed" in reply and g.screen() == "CB2_WhiteOut", reply
+    money, start = g.money(), g.e.folder / "states" / "white.ss"
+    g.e.command(f"savestate {start}")
+
+    def raw() -> tuple[int, int]:
+        """Badges and money as memory has them now, without the tools' wait for the game."""
+        one, two = (g.u32(g.at[name]) for name in ("gSaveBlock1Ptr", "gSaveBlock2Ptr"))
+        held = sum(g.u8(one + g.flags_at + flag // 8) >> (flag % 8) & 1 for flag in range(g.badge_flag, g.badge_flag + 8))
+        return held, g.u32(one + g.money_at) ^ g.u32(two + g.key_at)
+
+    def rewind(attempt: int, frames: int) -> None:
+        g.e.command(f"loadstate {start}")
+        if attempt:  # other random numbers: the saved data goes to another address
+            g.e.write(g.at["gRngValue"], bytes([attempt * 37]) * 16)
+        g.e.command(f"wait {frames}")
+
+    for attempt in range(4):  # one time in 32 it is put back where it was, and then nothing reads wrong
+        rewind(attempt, 0)
+        wrong = []
+        for frame in range(1, 300):
+            g.e.command("wait 1")
+            if raw() != (8, money):
+                wrong.append(frame)
+            if g.screen() == "CB2_Overworld":
+                break
+        assert g.screen() == "CB2_Overworld", g.screen()
+        if wrong:
+            break
+    assert wrong, "no frame of the white-out read wrong: does the game still move its saved data there?"
+    for frame in wrong:
+        rewind(attempt, frame)
+        assert raw() != (8, money), frame
+        reply = tools["state"](name=run)
+        assert ("EverGrandeCity_PokemonCenter_1F" in reply and "Badges 8 (" in reply and f"¥{money}," in reply
+                and "BIRCH" not in reply), f"frame {frame} of the white-out, memory {raw()}:\n{reply}"
+    tools["stop"](name=run)
+    print(f"ok: a lost fight: `state` reads 8 Badges and ¥{money} on the {len(wrong)} frame(s) of the white-out where memory does not")
 
 
 def check_blocked() -> None:
@@ -2264,7 +2322,7 @@ PARTS = {  # in the order they run
     "main": lambda: asyncio.run(main()), "check_bag": lambda: on_save(check_bag), "check_cable_car": check_cable_car,
     "check_hideout": check_hideout, "check_settled": check_settled, "check_boxes": lambda: on_save(check_boxes),
     "check_faint": check_faint, "check_weaken": check_weaken, "check_next_battle": check_next_battle, "check_wanted": check_wanted,
-    "check_lost": lambda: on_save(check_lost), "check_blocked": check_blocked, "check_told": check_told,
+    "check_lost": lambda: on_save(check_lost), "check_whiteout": check_whiteout, "check_blocked": check_blocked, "check_told": check_told,
     "check_long_text": check_long_text, "check_centers": check_centers, "check_arrows": check_arrows, "check_rematch": check_rematch,
     "check_faults": check_faults, "check_muddy_slope": check_muddy_slope, "check_pictures": check_pictures,
     "check_switch": check_switch, "check_routes": check_routes, "check_rooms": check_rooms, "check_tools": check_tools,

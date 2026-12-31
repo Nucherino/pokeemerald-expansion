@@ -18,6 +18,9 @@ from .books import KeepsBooks
 
 gba = None  # mcp_server, set by play_tools.register()
 
+# The longest one read of the saved game waits for the game to have it in one piece (10 s of game time; a new map takes a few frames).
+SAVE_WAIT_FRAMES = 600
+
 
 class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
     """What the tools know about one emulator: addresses, struct layout, and the run's books."""
@@ -159,11 +162,33 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
     def u32(self, address: int) -> int:
         return struct.unpack("<I", self.e.read(address, 4))[0]
 
+    def wait_for_save(self) -> None:
+        """Let the game run while it may be moving the saved game in memory. Every new map and every battle puts the two save
+        blocks and the PC at another address (MoveSaveBlocks_ResetHeap, src/load_save.c): the pointers first, then the data,
+        then the key that money and the bag are encrypted with. A command that ends in between leaves the game there, and it
+        read as 0 Badges, money in the millions, another map and the story's first line (TLS-232: seven players, after a lost
+        fight). The game has no VBlank callback all that time, but for the key at a battle's start, in CB2_InitBattle."""
+        for _ in range(SAVE_WAIT_FRAMES // 4):
+            screen, vblank = struct.unpack("<I4xI", self.e.read(self.at["gMain"] + 4, 12))  # callback2, vblankCallback
+            if vblank and screen & ~1 != self.at["CB2_InitBattle"]:
+                return
+            self.e.command("wait 4")
+        raise gba.ToolError(f"The saved game can't be read now: the game has been loading for {SAVE_WAIT_FRAMES // 60} s "
+                            f"(screen {self.screen()}). Nothing is lost by this. Use `screenshot` to look, or `advance` and ask again.")
+
+    # Where the saved game is now. Ask for it at every read: the game moves it.
     def save1(self) -> int:
+        self.wait_for_save()
         return self.u32(self.at["gSaveBlock1Ptr"])
 
     def save2(self) -> int:
+        self.wait_for_save()
         return self.u32(self.at["gSaveBlock2Ptr"])
+
+    def storage(self) -> int:
+        """The PC's Pokémon."""
+        self.wait_for_save()
+        return self.u32(self.at["gPokemonStoragePtr"])
 
     def flag(self, flag: int) -> bool:
         return bool(self.u8(self.save1() + self.flags_at + flag // 8) >> (flag % 8) & 1)

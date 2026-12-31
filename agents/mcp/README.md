@@ -80,4 +80,11 @@ read.
 A braille sign is said in ordinary letters, as "(In braille) ...". On the naming screen the reply says so, and the keys
 that leave it with the old name.
 
+The game moves its saved data while it loads a map or starts a battle. A command can end in the middle of that, and
+the data then reads wrong. So the tools ask `Game.save1()`, `save2()` or `storage()` where it is, and each first
+lets the game run while there is no VBlank callback or the screen is `CB2_InitBattle` (`wait_for_save`; 600 frames
+at most, 10 s of game time). So even `state` can run the game a few frames before it answers. Where the wait runs
+out, the tool answers with an error that the saved game can't be read now. `read_memory` reads memory as it is,
+without the wait.
+
 The checks for these files are in `tests/play` (`check_harness.py`, `check_play.py`, `check_server.py`).

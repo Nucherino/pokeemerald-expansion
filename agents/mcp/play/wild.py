@@ -141,7 +141,7 @@ def holds(g, personality: int) -> bool:
     """Is the Pokémon with this personality, which a caught one keeps, in the party or in the PC?"""
     if any(mon["id"][0] == personality for mon in g.party()):
         return True
-    start, size = g.u32(g.at["gPokemonStoragePtr"]) + g.boxes_at, g.box_mon_size
+    start, size = g.storage() + g.boxes_at, g.box_mon_size
     for box in range(14):
         data = g.e.read(start + box * 30 * size, 30 * size)
         if any(struct.unpack_from("<I", data, at)[0] == personality and data[at + 19] & 2 for at in range(0, len(data), size)):
