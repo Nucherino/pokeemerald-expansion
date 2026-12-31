@@ -1,9 +1,9 @@
 # What the audit found across the teams, and what it recommends (audit of Dec 30 and 31, phase 6)
 
-Written on Dec 31, 07:58 UTC, after every row of the registry had reached its end state (`registry.md` beside this file,
-section 5). It reads across the teams: what one team's audit could not see. It rests on the audits of the four
-leads and of the engineering team (`audit/leads.json`, `audit/groups.json`, `audit/engineering.json`), on what
-building 146 tickets showed (`baseline/tests.md`), and on the session's own record (`ledger.md`).
+Written on Dec 31, 09:19 UTC, after every row of the registry had reached its end state (`registry.md` beside
+this file, section 5). It reads across the teams: what one team's audit could not see. It rests on the audits of
+the four leads and of the engineering team (`audit/leads.json`, `audit/groups.json`, `audit/engineering.json`),
+on what building 148 tickets showed (`baseline/tests.md`), and on the session's own record (`ledger.md`).
 
 A line marked [V] was read from a stored file, a ticket or a command's output; [E] is an estimate that was not
 executed; [U] is not known. A team's name in brackets is its row in the registry. **Nothing on this page is a
@@ -14,14 +14,14 @@ owner's yes where the last column of its table says so.
 
 | What | Number | From |
 |---|---|---|
-| Tickets the audit filed | 214: 146 closed, 2 rejected, 33 approved and not built, 31 proposed, 2 not closed (DOC-008 in implementing, DOC-050 in implementing) [V] | the ticket tool, Dec 31, 07:58 UTC |
-| Closed tickets whose reviewer's verdicts have the fixed form | 100; 32 of them got a `fix` before the `accept` [V] | the tickets' Logs |
-| QA's `not-ready` in the fixed form | 0 lines, all on DOC-039 (the prompt for the next session), each answered before the next look, the last look `ready`; before the form existed QA said "not ready" 7 times on 6 tickets [V] | the tickets' Logs; registry, row G-QA |
-| The session's weighted tokens, each message counted once | 563.05M at Dec 31, 07:58 UTC [V by the cost script; not the account's own count] | `ledger.md`, section 8 |
-| Of them the orchestrator's own turns | 195.18M (35%) [V] | the same |
-| QA, coders, reviewers, writers of documents | 110.04M, 80.68M, 85.27M, 77.70M [V] | the same |
-| Files that the most open tickets name | `tests/tools_check.py` 18, `docs/WORKFLOWS.md` 15, `agents/config/test-routing.yaml` 9 [V] | the open tickets' `paths` |
-| The story check | about 100 minutes whole on one machine; in five parts on five machines all back after 30 minutes [V, the fourth landing] | `baseline/tests.md`, section 1a |
+| Tickets the audit filed | 217: 148 closed, 2 rejected, 32 approved and not built, 34 proposed, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them) [V] | the ticket tool, Dec 31, 09:19 UTC |
+| Closed tickets whose reviewer's verdicts have the fixed form | 102; 32 of them got a `fix` before the `accept` [V] | the tickets' Logs |
+| QA's lines that say not ready | 15 lines on 11 tickets, of QA's 171 lines on 148 tickets, counted by a script over the Logs of the audit's tickets; 3 of them have the Log's fixed form (3 on DOC-039). On every closed ticket among them a later line of QA's says ready [V] | the tickets' Logs; `evidence/levers-end.json` |
+| The session's weighted tokens, each message counted once | 574.45M at Dec 31, 09:17 UTC [V by the cost script; not the account's own count] | `ledger.md`, section 8 |
+| Of them the orchestrator's own turns | 200.96M (35%) [V] | the same |
+| QA, coders, reviewers, writers of documents | 113.48M, 81.07M, 87.05M, 77.70M [V] | the same |
+| Files that the most open tickets name | `tests/tools_check.py` 18, `docs/WORKFLOWS.md` 16, `agents/config/test-routing.yaml` 9 [V] | the open tickets' `paths` |
+| The story check | 93 to 145 minutes whole on one machine (5,569 s at the audit's start; 6,923 s and 8,716 s at the first and third landings, both beside agents' tests); in five parts on five machines each part took 16 to 32 minutes. At the fourth landing four parts were back within about 30 minutes; one machine stalled, its part ran on the orchestrator's machine, and the check ended 68 minutes after the machines were made [V] | `baseline/tests.md`, section 1a |
 | A worktree | about 0.5 GB, 0.9 GB with a build; the disk was full at 70 GB and about 47 worktrees [V, Dec 31, 00:13 UTC] | `ledger.md`, the log |
 | A cloud machine for checks | about 0.24 million weighted tokens for its caretaker [V for four machines of the fourth landing] | `ledger.md`, section 8 |
 
@@ -43,7 +43,7 @@ owner's yes where the last column of its table says so.
 
 **2. Shared dependencies.**
 - One test file, `tests/tools_check.py`, is named by 18 open tickets, and the commands document by
-  15 [V]. The ticket tool lets no two tickets that share a path be built at once, so these are
+  16 [V]. The ticket tool lets no two tickets that share a path be built at once, so these are
   built one after another.
 - One machine with four cores carries the orchestrator, every agent, every emulator and every build. All agents
   run as the same user with the same rights: one recursive command from the machine's root changed the modes of
@@ -102,20 +102,22 @@ owner's yes where the last column of its table says so.
   for the first, its reading of the code for the second]: a run whose lock record could not be written can end
   with the command's own 0 and be counted as passed or done (TLS-274, proposed); on a system without process
   handles nothing is stopped at a kind's time limit (TLS-275, proposed).
-- Not held by a script: a job's yes can be copied to a second entry of the same work (TLS-239, approved; it waits for the owner's
-  answer to point 70 of `owner-questions-4.md`); the
-  script that writes the reference pages is under no guard (TLS-228, the owner's); "a failed paid job waits for
-  the owner" holds in the queue, not against a line typed by hand [V].
+- Not held by a script: a job's yes can be copied to a second entry of the same work (TLS-239, approved; it waits
+  for the owner's answer to point 70 of `owner-questions-4.md`); the script that writes the reference pages is
+  under no guard (TLS-228, the owner's); "a failed paid job waits for the owner" holds in the queue, not against
+  a line typed by hand [V].
 - The push gate runs on the machine that pushes. `git push --no-verify` passes it by, and GitHub's own checks
   are off by the owner's choice (O70); GitHub itself refuses only a force-push and a deletion of the two
   lasting branches [V].
 - An agent's limits are its brief and its role file. The lists of tools for the seats that only read are
   approved and not built (TLS-181) [V].
 
-**8. Where review was the bottleneck.** Of 100 closed tickets with verdicts in the fixed form,
+**8. Where review was the bottleneck.** Of 102 closed tickets with verdicts in the fixed form,
 32 needed a round of fixes [V]. Verdicts stopped counting after later merges on shared files. One reviewer
-ran a new play check twenty times and found that it fails now and then (TLS-246) [V]: a single run would have
-passed it.
+ran a new play check twenty times and found that it fails now and then [V]: a single run would have passed it.
+The same kind of fault, in another part (TLS-246), stopped the last landing's first full run of the gate. It had
+been filed that morning and not built; its cause was found in fifteen minutes once the failing run's saved game
+was kept and played again: the result hung on the level that an earlier part of the check saved the game at [V].
 
 **9. Where QA was the bottleneck.** QA worked in batches, so a ticket waited for its batch, up to about 90
 minutes [E from the log's times]. QA took 20% of the session's tokens [V]. QA cannot run the story check
@@ -205,8 +207,8 @@ say yes; where it stands in the order; the way back; how it is checked.
 | Depends on | the gate's table (`agents/config/test-routing.yaml`) names the check: its change needs a second party's word |
 | Brings | tool tickets on different parts can be built side by side; a ticket runs the tests of its part |
 | Risk | a test lost in the move; the gate asking for less than before |
-| Owner | no for the split; yes if any change would make the gate ask for fewer checks |
-| Order | after R1, before the next large batch of tool tickets |
+| Owner | yes: the split changes a check's own test file and the gate's table, and a follow-up that changes a check or the push gate waits for the owner (`CLAUDE.md`, "Who decides"; O29) |
+| Order | after R1 and the owner's yes, before the next large batch of tool tickets |
 | Way back | revert the commit: it moves tests and changes no tool |
 | Checked by | the same number of tests before and after; for a sample of changes the gate asks the same checks or more |
 
@@ -238,8 +240,8 @@ say yes; where it stands in the order; the way back; how it is checked.
 | Depends on | TLS-255 (proposed) for the script's part |
 | Brings | no full disk in the middle of a batch |
 | Risk | a worktree removed while its branch holds work that is not merged: the script must refuse that |
-| Owner | no |
-| Order | with R1 |
+| Owner | yes for the script's part: TLS-255 adds a refusal to the worktree script, is proposed, and is one of the tickets of point 69 (`owner-questions-4.md`). Removing a closed ticket's worktree by hand needs no yes |
+| Order | the removing at each close, from the start; the script's part with R1, once the owner has answered point 69 |
 | Way back | none needed |
 | Checked by | the script's tests; the disk's free space in each batch's record |
 
@@ -282,7 +284,7 @@ say yes; where it stands in the order; the way back; how it is checked.
 | Depends on | TLS-239 and TLS-242 are approved and wait for the owner's answer to point 70; TLS-243, TLS-228 and TLS-251 wait for the owner (`owner-questions-4.md`, points 55, 52 and 56) |
 | Brings | a yes that cannot be copied to another entry; a players' job tied to its settings; the page writer under a guard |
 | Risk | each touches a guarded file: a second party's word at the push |
-| Owner | yes for three of the five |
+| Owner | yes for all five: TLS-239 and TLS-242 under point 70; TLS-243, TLS-228 and TLS-251 under points 55, 52 and 56 |
 | Order | TLS-239 and TLS-243 before the first play test; the others with the next tool batch |
 | Way back | revert each commit; the gate then asks as before |
 | Checked by | each ticket's tests, which fail on the script as it is today |
@@ -290,7 +292,7 @@ say yes; where it stands in the order; the way back; how it is checked.
 | | R10. Play checks are proven steady before they guard anything |
 |---|---|
 | Teams | engineering [S-PLAY, S-MCP], QA [G-QA] |
-| Depends on | TLS-246 and TLS-245 (approved) |
+| Depends on | TLS-245 (approved). TLS-246, the first of the two, was built and closed on Dec 31, when its fault stopped the last landing's run |
 | Brings | a red check means a fault, not chance |
 | Risk | twenty runs of a play check take the machine for a long time |
 | Owner | no |
@@ -301,7 +303,7 @@ say yes; where it stands in the order; the way back; how it is checked.
 | | R11. Before the first play test, and one way to start players after it |
 |---|---|
 | Teams | player experience [G-PX, S-PLAYERS, S-ROUND], engineering [S-QUEUE], the caretakers [G-CARE], the owner |
-| Depends on | the last landing on `dev`; the owner's held tickets (O84); TLS-263, TLS-264, TLS-269 (O94); the owner's yes for the round (`player-round-request.md`) |
+| Depends on | the last landing on `dev`; the owner's held tickets (O84); TLS-263, TLS-264, TLS-269 (O94); the owner's answers to points 10, 50, 53, 54 and 55, on which the request depends (`owner-questions-4.md`, point 64); the owner's yes for the round (`player-round-request.md`) |
 | Brings | the first real run of everything that was tried with stand-ins only, on ONE machine first; then a choice between the two ways to start players, from what was measured |
 | Risk | tokens; a fault in a path that never ran. The staged start bounds both |
 | Owner | yes: every play test, and the choice of the one way |
@@ -336,28 +338,29 @@ say yes; where it stands in the order; the way back; how it is checked.
 ```mermaid
 flowchart TD
   L[The audit's last landing on dev] --> R1[R1 helpers as tools]
-  O[The owner's answers to points 69 to 71] --> R1
-  O --> R13[R13 a second reader for follow-ups]
-  R13 --> T
+  O69[The owner's answer to point 69] --> R1
+  O69 --> R5["R5 the worktree script's part (removing a closed ticket's worktree waits for nothing)"]
   L --> R6[R6 tool lists for reading seats]
-  R1 --> R5[R5 worktrees and disk]
-  R1 --> R2[R2 split the tools' test file]
+  R1 --> R2["R2 split the tools' test file, on the owner's yes"]
   R6 --> I[The first idea round]
-  L --> H[The owner's held tickets, then TLS-263, TLS-264, TLS-269]
+  L --> H["The owner's held tickets, then TLS-263, TLS-264, TLS-269"]
   I --> B[The owner's picks are built]
-  H --> P[R11 the first small play test]
+  O64["The owner's answers to points 10, 50, 53, 54 and 55"] --> P[R11 the first small play test]
+  H --> P
   B --> P
-  R9a[R9 TLS-239 and TLS-243, each on the owner's yes] --> P
+  R9a["R9 TLS-239 and TLS-243, each on the owner's yes"] --> P
   R8[R8 a game records its model] --> P
   P --> W[R11 one way to start players]
   W --> R12[R12 one form of the owner's yes]
-  Q[The owner's answer to point 60] --> R3[R3 small documents by the builder]
   R2 --> T[The next large batch of tool tickets]
-  R3 --> T
+  T --- IN["Built in that batch, each on the owner's yes: R13 a second reader for follow-ups (points 67 and 69 to 71); R9 TLS-242, TLS-228 and TLS-251"]
+  Q[The owner's answer to point 60] --> R3["R3 small documents by the builder, from then on"]
 ```
 
-R4, R7 and R10 are ways of working and wait for nothing. What the owner must answer, and in which point, is
-in `owner-questions-4.md`.
+R4 and R7 are ways of working: they wait for no ticket and no answer (R7 asks that the handoff and the prompt
+are current at each phase's end). R10 waits for one approved ticket, TLS-245. R13
+and the rest of R9 are built in the next tool batch, each on the owner's yes; the batch itself does not wait for
+them (the line without an arrow). What the owner must answer, and in which point, is in `owner-questions-4.md`.
 
 ## 6. What this page leaves open
 

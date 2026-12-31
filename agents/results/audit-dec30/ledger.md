@@ -555,6 +555,7 @@ the week (about 405M of this count by the first reading alone; about 660M since 
 | Dec 31, 06:51:27 | 207.96M (190.49M and 17.47M) | 348.74M (QA 100.49M, reviewers 80.89M, coders and fixers 80.68M, writers of documents 72.50M, senior coders 7.20M, analysts 4.42M, leads 2.18M, four helpers 0.38M) | as above | 556.70M [V]; about 560.6M with the machines [E] | the second of the owner's fifth reading, counted afterwards. By family, each message once: sonnet 330.91M, fable 192.72M, haiku 8.41M, opus 7.20M |
 | Dec 31, 07:58 | 213.14M (195.18M and 17.96M) | 367.87M (QA 110.04M, reviewers 85.27M, coders and fixers 80.68M, writers of documents 77.70M, the others as above) | as above | 581.00M [V]; about 584.9M with the machines [E] | before the landing's run at its second candidate. By family: sonnet 347.02M, fable 197.40M, haiku 11.43M, opus 7.20M |
 | Dec 31, 08:21:01 | 214.82M (196.67M and 18.15M) | 371.67M (QA 112.76M, reviewers 86.35M, coders and fixers 80.68M, writers of documents 77.70M, the others as above) | as above | 586.49M [V]; about 590.4M with the machines [E] | the second at which the week's allowance of the orchestrator's model family ended (below). By family: sonnet 350.83M, fable 198.89M, haiku 11.43M, opus 7.20M |
+| Dec 31, 09:17:17 | 219.71M (200.96M and 18.75M) | 373.49M (834 agents: QA 113.48M, reviewers 87.05M, coders and fixers 81.07M, writers of documents 77.70M, the others as above) | as above | 593.20M [V]; about 597.1M with the machines [E] | the landing's checks run again after the red check was put right. By family: sonnet 352.64M, fable 198.89M (unchanged since 08:21), opus 11.49M (4.29M of it the orchestrator's own turns since 08:32), haiku 11.43M |
 
 The owner's readings (O5), and what they say about this count [E]. At 06:53:23 UTC the owner read 20% of the
 week's usage in the product. This count stood at 90.62M at that second (each message once, the one-hour cache at
@@ -688,6 +689,7 @@ million weighted tokens):
 | 15:28 | 82 (and TLS-149, TLS-146, TLS-188, TLS-200, TLS-179, found ready at `e496477d` by two QA agents new to them, each in a checkout of its own; each built by one coder, read by a reviewer that did not build it, its documents by a writer and another reviewer; the whole folder of the orchestrator's tests run on the merged state by the orchestrator and once more by QA). Accepted by their reviewers but not counted: TLS-174, TLS-201, TLS-162 (not merged, no QA yet) | 166: the 156, and 10 more, each with its lines in the ticket's Log. Found by a script and confirmed by agents, 1: the gate's run for the third landing found a test that TLS-186 had made out of date (the orchestrator's run of that test alone; TLS-200's builder, its reviewer and QA, each by runs). Put right by a second agent and confirmed by the finder's second look, 4: two in TLS-179 (the page of the ticket's states gave the verdict rule without its exception, found by two reviewers each on its own; the tool's advice for a yes without 'Accepted when' could not be followed), one in the documents of TLS-149 (the check machine's brief had no step for the runner's new line), one in the documents of TLS-188 (the handoff's sentence on the settings check said too much). Found by one agent and confirmed by another, 5: the page of the queue shows neither a kind's `commit` nor its `reads` (TLS-200's reviewer; TLS-201's builder and reviewer, by a test that fails on the old script); in TLS-174, a wide rule would drop a path no rule knows from 19 checks to 4 (the builder; the reviewer by runs; the second coder's test), guide 08's example of a documents-only commit is out of date, and the new row's 'every script' says too much (the writer; the documents' reviewer by runs in made-up repositories); guide 11's sample row lacks the two new cells (TLS-201's builder; its reviewer against the page). Not counted: QA's two should-fix of batch G (a line of the job runner, line numbers quoted in guide 09) and its notes, which no second agent has confirmed; the gate's last line, which counts checks that were not run as passed (the orchestrator's reading of the log: TLS-177); the notes of the two readers of the guards; the fault of the orchestrator's own script with TLS-174 | 266.62M | 0.93 (248 / 266.62); changes alone: 0.31 |
 | 17:31 | 86 (and TLS-174, TLS-201, TLS-162, TLS-151, found ready at `12f784b2` by two QA agents new to them, each in a checkout of its own; each built by one coder, read by a reviewer that did not build it, its documents by a writer and another reviewer). Merged, accepted by their reviewers and with QA now, not counted: DOC-026, TLS-202, DOC-032, TLS-177, TLS-203. Accepted by their reviewers and not merged, not counted: TLS-204, TLS-184 | not counted again in this row (the 166 of 15:28 stand; what reviewers and QA found since is in the tickets' Logs and is counted once, at the end, in the refreshed report of the levers) | 300.96M | changes alone: 0.29 (86 / 300.96); with the 166 findings of 15:28: 0.84 |
 | Dec 31, 06:37 | 146: the 145 tickets of the audit that are complete in the ticket tool (each built or written by one party, read by a reviewer that did neither, and found ready by QA), and the lock test's correction (section 6) | at least 203: the 166 counted by hand up to Dec 30, 15:28, and 37 counted by a script since: one for each `fix` of a reviewer and each `not-ready` of QA, in the Log's fixed form, on a ticket closed after that count; each was put right and accepted by a later look before the ticket closed (`levers-end.md`, section 1) | 536.26M with each message once (553.56M with the one-hour cache at 2) | 0.65 (349 / 536.26); changes alone: 0.27. One verified change for every 3.7M weighted tokens |
+| Dec 31, 09:17 | 149: the 148 tickets of the audit that are complete in the ticket tool, and the lock test's correction (section 6) | at least 203: the 166 of 15:28 and 37 counted by the script, as in the row above | 574.45M with each message once (593.20M with the one-hour cache at 2) | 0.61 (352 / 574.45); changes alone: 0.26. One verified change for every 3.9M weighted tokens |
 
 What single agents and runs cost on Dec 31 between 04:23 and 05:12 UTC, each by the figure the tool gave when the
 agent or the run ended [V: the tool's own figure; these tokens are inside the cost script's count, not beside it].
@@ -916,19 +918,22 @@ phase is not a pass, and the audit is not called a clean success:
 
 The follow-ups that the orchestrator approved itself. The owner's rule of Dec 30 (O29) lets the orchestrator
 approve a follow-up only when it changes no rule. On Dec 31 the reviewer of the audit's last pass found proposed
-follow-ups that change a check or the push gate and said they need no yes. Two reviewers that had approved none of
-the tickets then read 73 follow-ups against the rule's words, and a third reader, that of the owner's page, read every ticket
-they marked and a sample of those they passed (the log, Dec 31, 07:01 and 07:17). Found: 2 closed tickets (TLS-222, which also makes the lock script looser in one case (a failure log that cannot be written no longer
-ends a run, for every kind of job), and TLS-230, a new fault of the settings check), 10 approved and not built, and
-11 proposed (9 by the audits, 2 more on which the readers did not agree). They are points 69 to 71 of
-`owner-questions-4.md`. The 11 proposed carry `needs_owner: yes` now; the 10 approved are not built before the
-owner's answer (section 9). Every closed change except TLS-118 (the row of Gate 5 above) has its ticket, a builder, a reviewer that did not build it, QA
-and evidence, and no check or gate was passed by, which is what Gate 5 asks; that two closed changes and ten
-approvals went past the owner's rule for follow-ups is a fault of the orchestrator's approvals. It is counted
-against the last phase's check that nothing the owner decides was changed without a yes, and it is the owner's to
-judge (point 71). On the same day three notes of the two second readers of the last landing's guarded files, and one fault of
-the push gate's script that the landing's first tries showed, were filed as proposed tickets with
-`needs_owner: yes` (TLS-274, TLS-275, TLS-276 and TLS-277: point 73 of `owner-questions-4.md`).
+follow-ups that change a check or the push gate and said they need no yes. Two reviewers that had approved none
+of the tickets then read 73 follow-ups against the rule's words, and a third reader, that of the owner's page,
+read every ticket they marked and a sample of those they passed (the log, Dec 31, 07:01 and 07:17). Found: 2
+closed tickets (TLS-222, which also makes the lock script looser in one case (a failure log that cannot be
+written no longer ends a run, for every kind of job), and TLS-230, a new fault of the settings check), 10
+approved and not built, and 11 proposed (9 by the audits, 2 more on which the readers did not agree). They are
+points 69 to 71 of `owner-questions-4.md`. The 11 proposed carry `needs_owner: yes` now; the 10 approved are not
+built before the owner's answer (section 9). Every closed change except TLS-118 (the row of Gate 5 above) has its
+ticket, a builder, a reviewer that did not build it, QA and evidence, and no check or gate was passed by, which
+is what Gate 5 asks; that two closed changes and ten approvals went past the owner's rule for follow-ups is a
+fault of the orchestrator's approvals. It is counted against the last phase's check that nothing the owner
+decides was changed without a yes, and it is the owner's to judge (point 71). On the same day three notes of the
+two second readers of the last landing's guarded files, and one fault of the push gate's script that the
+landing's first tries showed, were filed as proposed tickets with `needs_owner: yes` (TLS-274, TLS-275, TLS-276
+and TLS-277: point 73 of `owner-questions-4.md`). One more, found by the QA of TLS-246 after that page was
+stored, changes two check scripts and waits too (TLS-278: point 74, in section 10 of `report.md`).
 
 ## 10. Log
 
@@ -1620,9 +1625,9 @@ Times are UTC, Dec 30.
   failed gets the one more try the queue gives the two players kinds, and where a dead launcher left sessions
   running that try could start a second session on a game. The orchestrator reads the diff of the two scripts
   itself before the merge.
-- 13:28 to 13:35: nine tickets are in `review` (TLS-183, DOC-029, TLS-192, TLS-148, TLS-175, TLS-187, TLS-178, TLS-173,
-  TLS-138). Two QA agents that built and reviewed none of it start, each in a checkout of its own, with five
-  and four tickets; both are asked for the guards' sentences (`check-scripts`, `gate`, `approvals`,
+- 13:28 to 13:35: nine tickets are in `review` (TLS-183, DOC-029, TLS-192, TLS-148, TLS-175, TLS-187, TLS-178,
+  TLS-173, TLS-138). Two QA agents that built and reviewed none of it start, each in a checkout of its own, with
+  five and four tickets; both are asked for the guards' sentences (`check-scripts`, `gate`, `approvals`,
   `test-folders`) that the third landing's reader will be given.
 - 13:36: TLS-190, TLS-186 and TLS-166 go to builders (coder-102, coder-103, coder-104). TLS-186 asked the
   orchestrator to choose between two ways: chosen, the strict first one (a kind's setting `reads: everything`
@@ -3272,13 +3277,14 @@ Times are UTC, Dec 30.
   changes. Five writers, a reviewer for each part, writers for the findings, a second look for each lane; then
   the two lanes go on one branch and one reviewer's look at the whole is the ticket's verdict.
 - Dec 31, 02:53. The batch's one run of the whole orchestrator test folder before QA (O73) [VERIFIED by
-  execution, the orchestrator, a checkout of its own at 51d34df8, 02:43:40 to 02:52:21, beside other agents' work;
-  the lock script showed no emulator in use at 02:46 and 02:53]: `python3 -m unittest discover -s
-  agents/orchestrator/tests`: Ran 827 tests in 520.121s, OK, exit 0. QA of batch N started at 02:53:02 at the commit f59783a3 (which differs from 51d34df8 only by ticket files):
-  fourteen merged tickets in five groups, each QA agent in a checkout of its own (one of them with a finished
-  build, for the play checks in real emulators), and beside them two reviewers that look at what later merges did
-  to the files of nine earlier tickets (the ticket tool counts a reviewer's verdict only for the files as the
-  reviewer read them). Not in this batch: DOC-018, DOC-037 and TLS-230, which go to the last batch.
+  execution, the orchestrator, a checkout of its own at 51d34df8, 02:43:40 to 02:52:21, beside other agents'
+  work; the lock script showed no emulator in use at 02:46 and 02:53]: `python3 -m unittest discover -s
+  agents/orchestrator/tests`: Ran 827 tests in 520.121s, OK, exit 0. QA of batch N started at 02:53:02 at the
+  commit f59783a3 (which differs from 51d34df8 only by ticket files): fourteen merged tickets in five groups,
+  each QA agent in a checkout of its own (one of them with a finished build, for the play checks in real
+  emulators), and beside them two reviewers that look at what later merges did to the files of nine earlier
+  tickets (the ticket tool counts a reviewer's verdict only for the files as the reviewer read them). Not in this
+  batch: DOC-018, DOC-037 and TLS-230, which go to the last batch.
 - Dec 31, 02:47. The count [VERIFIED by the cost script, which adds the stored token counts of every agent's and
   the orchestrator's messages once]: agents 298.59M weighted tokens (709 agents), the orchestrator 161.62M
   (14.62M more with the one-hour cache counted at 2); together 460.21M, or 474.83M with the cache at 2; with the

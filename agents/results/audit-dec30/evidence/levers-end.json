@@ -1,32 +1,32 @@
 {
- "until": "2026-12-31T07:58:27Z",
- "agents": 845,
- "agents_weighted": 367869107,
+ "until": "2026-12-31T09:17:17",
+ "agents": 851,
+ "agents_weighted": 373486611,
  "tokens_by_kind": {
   "agents": {
-   "input_tokens": 27084,
-   "cache_creation_input_tokens": 106601823,
-   "cache_read_input_tokens": 1411179636,
-   "output_tokens": 18694337
+   "input_tokens": 27448,
+   "cache_creation_input_tokens": 107935372,
+   "cache_read_input_tokens": 1438561144,
+   "output_tokens": 18936747
   },
   "orchestrator": {
-   "input_tokens": 9663,
-   "cache_creation_input_tokens": 23944503,
-   "cache_read_input_tokens": 1235108590,
-   "output_tokens": 8345172
+   "input_tokens": 9907,
+   "cache_creation_input_tokens": 25003580,
+   "cache_read_input_tokens": 1266154586,
+   "output_tokens": 8616080
   }
  },
  "weighted": {
-  "agents": 367869011,
-  "orchestrator": 195177011
+  "agents": 373486512,
+  "orchestrator": 200960241
  },
  "not_cached_tokens": {
-  "agents": 125323244,
-  "orchestrator": 32299338
+  "agents": 126899567,
+  "orchestrator": 33629567
  },
  "cached_tokens_read": {
-  "agents": 1411179636,
-  "orchestrator": 1235108590
+  "agents": 1438561144,
+  "orchestrator": 1266154586
  },
  "by_stage": {
   "audit": {
@@ -36,15 +36,15 @@
    "median_minutes": 1.8
   },
   "build": {
-   "agents": 124,
-   "weighted": 71542216,
-   "mean_weighted": 576953,
-   "median_minutes": 8.3
+   "agents": 125,
+   "weighted": 71936021,
+   "mean_weighted": 575488,
+   "median_minutes": 8.2
   },
   "confirm": {
    "agents": 121,
-   "weighted": 19612789,
-   "mean_weighted": 162089,
+   "weighted": 19907227,
+   "mean_weighted": 164523,
    "median_minutes": 2.3
   },
   "confirm2": {
@@ -84,10 +84,16 @@
    "median_minutes": 7.2
   },
   "other": {
-   "agents": 12,
-   "weighted": 5150540,
-   "mean_weighted": 429212,
-   "median_minutes": 5.550000000000001
+   "agents": 13,
+   "weighted": 5295044,
+   "mean_weighted": 407311,
+   "median_minutes": 4.7
+  },
+  "pass2b": {
+   "agents": 1,
+   "weighted": 643951,
+   "mean_weighted": 643951,
+   "median_minutes": 3.7
   },
   "proposals": {
    "agents": 1,
@@ -96,9 +102,9 @@
    "median_minutes": 0.1
   },
   "qa": {
-   "agents": 96,
-   "weighted": 110037929,
-   "mean_weighted": 1146228,
+   "agents": 98,
+   "weighted": 113484940,
+   "mean_weighted": 1158010,
    "median_minutes": 10.350000000000001
   },
   "rate": {
@@ -120,9 +126,9 @@
    "median_minutes": 0.0
   },
   "review": {
-   "agents": 211,
-   "weighted": 52322754,
-   "mean_weighted": 247975,
+   "agents": 212,
+   "weighted": 53016549,
+   "mean_weighted": 250078,
    "median_minutes": 3.2
   },
   "tickets": {
@@ -176,15 +182,15 @@
    "median_minutes": 14.45
   },
   "code-reviewer": {
-   "agents": 369,
-   "weighted": 84757503,
-   "mean_weighted": 229695,
+   "agents": 372,
+   "weighted": 86534191,
+   "mean_weighted": 232619,
    "median_minutes": 2.8
   },
   "coder": {
-   "agents": 164,
-   "weighted": 80092184,
-   "mean_weighted": 488367,
+   "agents": 165,
+   "weighted": 80485989,
+   "mean_weighted": 487794,
    "median_minutes": 7.4
   },
   "doc-keeper": {
@@ -200,9 +206,9 @@
    "median_minutes": 0.3
   },
   "qa-release": {
-   "agents": 96,
-   "weighted": 110037929,
-   "mean_weighted": 1146228,
+   "agents": 98,
+   "weighted": 113484940,
+   "mean_weighted": 1158010,
    "median_minutes": 10.350000000000001
   },
   "senior-coder": {
@@ -219,25 +225,25 @@
   }
  },
  "review_verdicts": {
-  "accept": 133,
+  "accept": 134,
   "fix": 61
  },
  "confirm_verdicts": {
-  "accept": 96,
+  "accept": 97,
   "fix": 24
  },
  "builds": {
-  "agents": 226,
-  "reported_done": 211,
+  "agents": 227,
+  "reported_done": 212,
   "reported_not_done": 12,
   "no_journal": 3
  },
- "tickets_with_agents": 149,
+ "tickets_with_agents": 150,
  "tickets_with_a_fix_stage": 91,
  "tickets_with_two_fix_stages": 29,
  "per_ticket_weighted": {
-  "median": 2903170,
-  "mean": 2995919,
+  "median": 2881076,
+  "mean": 2988044,
   "max": [
    8660733,
    "DOC-018"
@@ -249,10 +255,10 @@
  },
  "context_tokens": {
   "build": {
-   "agents": 124,
-   "with_an_edit_tool": 34,
-   "median_at_first_edit": 93084,
-   "median_largest": 135218
+   "agents": 125,
+   "with_an_edit_tool": 35,
+   "median_at_first_edit": 94174,
+   "median_largest": 134854
   },
   "fix": {
    "agents": 124,
@@ -267,10 +273,10 @@
    "median_largest": 136770
   },
   "review": {
-   "agents": 211,
+   "agents": 212,
    "with_an_edit_tool": 1,
    "median_at_first_edit": 86792,
-   "median_largest": 87706
+   "median_largest": 87758
   },
   "confirm": {
    "agents": 121,
@@ -279,7 +285,7 @@
    "median_largest": 73944
   },
   "qa": {
-   "agents": 96,
+   "agents": 98,
    "with_an_edit_tool": 18,
    "median_at_first_edit": 140334,
    "median_largest": 223418
@@ -304,58 +310,58 @@
  },
  "parallel": {
   "peak_agents_at_once": 20,
-  "agent_minutes": 6274,
-  "wall_minutes_first_to_last_agent": 1734,
-  "mean_agents_at_once": 3.62
+  "agent_minutes": 6337,
+  "wall_minutes_first_to_last_agent": 1808,
+  "mean_agents_at_once": 3.51
  },
  "qa_lines": {
-  "lines": 127,
-  "tickets": 109,
-  "lines_that_say_not_ready": 13,
+  "lines": 171,
+  "tickets": 148,
+  "lines_that_say_not_ready": 15,
   "tickets_with_a_not_ready": 11
  },
  "check_records": {
   "build": {
    "results": {
     "skipped": 1,
-    "passed": 7
+    "passed": 8
    },
    "median_seconds": 1.7
   },
   "calibration-check": {
    "results": {
-    "passed": 7
+    "passed": 8
    },
-   "median_seconds": 51.1
+   "median_seconds": 50.7
   },
   "calibration-tests": {
    "results": {
-    "passed": 7
+    "passed": 8
    },
    "median_seconds": 1.9
   },
   "config": {
    "results": {
-    "passed": 17
+    "passed": 18
    },
-   "median_seconds": 2.3
+   "median_seconds": 2.2
   },
   "docs": {
    "results": {
-    "passed": 17
+    "passed": 18
    },
    "median_seconds": 0.2
   },
   "double-ko": {
    "results": {
     "skipped": 1,
-    "passed": 5
+    "passed": 6
    },
-   "median_seconds": 21.3
+   "median_seconds": 21.1
   },
   "evidence": {
    "results": {
-    "passed": 17
+    "passed": 18
    },
    "median_seconds": 2.7
   },
@@ -392,83 +398,85 @@
   "harness": {
    "results": {
     "skipped": 1,
-    "passed": 5
+    "passed": 6
    },
-   "median_seconds": 10.2
+   "median_seconds": 10.1
   },
   "orchestrator-tests": {
    "results": {
     "failed": 2,
-    "passed": 14
+    "passed": 15
    },
-   "median_seconds": 284.6
+   "median_seconds": 303.6
   },
   "palettes": {
    "results": {
     "skipped": 1,
-    "passed": 5
+    "passed": 6
    },
-   "median_seconds": 6.3
+   "median_seconds": 6.1
   },
   "play-tools": {
    "results": {
     "skipped": 1,
-    "passed": 5
+    "passed": 5,
+    "failed": 1
    },
    "median_seconds": 730.7
   },
   "server": {
    "results": {
     "skipped": 1,
-    "passed": 5
+    "passed": 6
    },
-   "median_seconds": 48.7
+   "median_seconds": 48.4
   },
   "sets": {
    "results": {
-    "passed": 7,
+    "passed": 8,
     "failed": 1
    },
    "median_seconds": 0.3
   },
   "sim-tests": {
    "results": {
-    "passed": 7
+    "passed": 8
    },
    "median_seconds": 0.6
   },
   "smoke": {
    "results": {
     "skipped": 1,
-    "passed": 5
+    "passed": 6
    },
-   "median_seconds": 71.9
+   "median_seconds": 68.3
   },
   "story": {
    "results": {
     "skipped": 1,
-    "passed": 12
+    "passed": 12,
+    "failed": 1
    },
    "median_seconds": 1314.0
   },
   "tickets": {
    "results": {
-    "passed": 17
+    "passed": 18
    },
    "median_seconds": 0.3
   },
   "tools": {
    "results": {
-    "passed": 8
+    "passed": 9
    },
-   "median_seconds": 37.0
+   "median_seconds": 40.0
   },
   "unit-tests": {
    "results": {
     "skipped": 1,
-    "passed": 5
+    "passed": 6
    },
-   "median_seconds": 812.9
+   "median_seconds": 809.7
   }
  },
  "note": "Written by the audit's own script over the session's records (every agent's transcript, the workflows' journals, the tickets' Logs, the check records) at the time in `until`. The list of single agents is left out: the repository holds no session ids."

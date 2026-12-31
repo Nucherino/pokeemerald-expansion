@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 09:16 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
+**Start here (Dec 31, 09:19 UTC): the owner's audit of Dec 30 and 31 has ended, and not as a clean pass: one of its
 fifteen end checks did not hold (the orchestrator approved twelve follow-up tickets that the owner's rule says
 are asked first, and two of them were built: `agents/results/audit-dec30/owner-questions-4.md`, points 70 and
 71). Every phase and gate is in the completion matrix (`agents/results/audit-dec30/ledger.md`, section 11). What
@@ -171,14 +171,18 @@ still true where this one does not say otherwise.**
   one calibration file was corrected on the owner's yes (O65; `agents/sim/calibration/MACHINE.md`), and the
   evidence check knows it.
 - **Cost.** By the session's own count (`agents/orchestrator/agent_cost.py` over the session's files; not the
-  account's reading): 563.0 million weighted tokens at 07:58 UTC on Dec 31, each message once (581.0 million with
-  the one-hour cache counted at 2): the orchestrator's own turns 195.2 million, 828 agents 367.9 million (QA
-  110.0, coders 80.7, reviewers 85.3, writers of documents 77.7). The seat probe and the cloud machines add about
+  account's reading): 574.4 million weighted tokens at 09:17 UTC on Dec 31, each message once (593.2 million with
+  the one-hour cache counted at 2): the orchestrator's own turns 201.0 million, 834 agents 373.5 million (QA
+  113.5, coders 81.1, reviewers 87.0, writers of documents 77.7). The seat probe and the cloud machines add about
   3.9 million by their own figures [estimate]. The owner's fifth `/usage` reading, on Dec 31 at 06:51 UTC, was
-  67% of the week (and 97% of the allowance of the model family the orchestrator runs on) at 556.7 million of
-  this count with the cache at 2. Between the readings one percent of the week was 7.3 to 11.3 million of this
-  count, so the session stood at about 69 to 70 percent of the week at this count; by model family, each message
-  once: sonnet 347.02M, fable 197.40M, haiku 11.43M, opus 7.20M [estimate: the owner's `/usage` is the real
+  67% of the week (and 97% of the allowance of the model family the orchestrator then ran on) at 556.7 million of
+  this count with the cache at 2. That family's own allowance ended at 08:21 UTC, at 198.9 million of its count,
+  99 percent of it the orchestrator's own turns, while the whole week stood at about 70 percent [estimate]; the
+  owner set the session to the opus family and it went on. So a session whose orchestrator runs on the fable
+  family ends that family's allowance first: keep the orchestrator's turns few and give the reading and building
+  to the seats. Between the readings one percent of the week was 7.3 to 11.3 million of this count, so the
+  session stood at about 70 to 72 percent of the week at this count; by model family, each message once: sonnet
+  352.64M, fable 198.89M, opus 11.49M, haiku 11.43M, other 0.00M [estimate: the owner's `/usage` is the real
   figure]. No bill was read; no allowance or balance is known to a session. The ledger's section 8 holds every
   count.
 - **Machines.** No cloud session of the audit is alive: the ten check machines, the probe's session and the

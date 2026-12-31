@@ -1,12 +1,12 @@
 # The audit of Dec 30 and 31: the measure and the five levers, at the audit's end
 
 `levers.md` beside this page holds the same report as of Dec 30, 11:55 UTC. It stays as the landing put it on
-`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 07:58 UTC.
+`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 09:19 UTC.
 
 Labels as in the ledger: [V] read from the session's own records or a command just run, [E] estimated, [U] not
 verified. Where the numbers come from: `evidence/levers-end.json` beside this page (the audit's own script read
 every agent's transcript, the workflows' stored results, the tickets' Logs and the check records up to
-Dec 31, 07:58 UTC); the ticket tool; the cost rows and the decision rows of `ledger.md`, section 8.
+Dec 31, 09:17 UTC); the ticket tool; the cost rows and the decision rows of `ledger.md`, section 8.
 
 ## 1. The measure
 
@@ -15,27 +15,29 @@ change, a verified finding) are as `levers.md`, section 1, and `ledger.md`, sect
 
 | What the brief asks to track | At the audit's end | Source |
 |---|---|---|
-| Decisions proposed: tickets | 214 (TLS-107 to TLS-276, DOC-007 to DOC-050) [V] | the ticket tool |
+| Decisions proposed: tickets | 217 (TLS-107 to TLS-278, DOC-007 to DOC-050, BUG-019) [V] | the ticket tool |
 | Decisions proposed: audit claims that got a verdict | 170, as on Dec 30: each team and subsystem was audited once [V] | `audit/*.json` |
-| Accepted (approved by the owner's word or, for tool fixes and documents, by the orchestrator) | 181: 146 closed, 33 approved and not built, 2 not closed (DOC-008 in implementing, DOC-050 in implementing). 31 stay proposed, 26 of them for the owner. 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272 (the same change as the first half of TLS-250) [V] | the ticket tool |
-| Built, reviewed by an agent that did not build it, found ready by QA and closed | 146 [V] | the tickets' Logs; `baseline/tests.md`, section 3 |
-| Verified changes | 147: those 146 and one test correction made before the audit, reviewed and QA'd in it (TLS-102) [V] | `ledger.md`, sections 6 and 8 |
-| Verified findings | at least 203: the 166 counted by hand up to Dec 30, 15:28 UTC, and 37 since. The 37 are counted by a script: one for each `fix` of a reviewer and each `not-ready` of QA, in the Log's fixed form, on one of the 61 tickets closed after that count; each was put right by a second party and accepted by a later look before the ticket closed. A verdict that held several faults counts once, and a verdict written before the Log had its fixed form is not counted, so this is a floor [V for the floor] | `ledger.md`, section 8; the tickets' Logs |
-| Requiring rework | 91 of the 149 tickets that had agents went through at least one fix stage, 29 through two or more. QA's lines say "not ready" on 11 of the 109 tickets that have a line of QA's [V] | `evidence/levers-end.json` |
-| Weighted tokens | 563.05M at Dec 31, 07:58 UTC, each message once (581.00M with the one-hour cache counted at 2) [V by the cost script; it is not the account's count]. The seat probe and the cloud machines add about 3.9M by their own figures [E] | `ledger.md`, section 8 |
-| Tokens not read from a cache (input, cache writes, output; unweighted) | 157.62M: agents 125.32M, orchestrator 32.30M [V] | `evidence/levers-end.json` |
-| Tokens read from a cache | 2646.29M: agents 1411.18M, orchestrator 1235.11M [V] | the same |
-| Agents | 828, in 845 transcripts (17 are later turns of an agent that was asked again); at most 20 at once, 3.62 on average [V] | the same |
-| The orchestrator's own use | 195.18M of the 563.05M (35%) [V] | the same |
-| Wall-clock time | from Dec 30, 02:30 UTC to this page's time; the agents worked 6,274 agent-minutes in the 1,734 minutes between the first and the last [V] | the same |
-| **The measure** | **changes alone: 0.26** (147 / 563.05); **with the findings: at least 0.62** [V] | |
-| The same, turned round | one verified change for every 3.8M weighted tokens; one verified decision for every 1.6M at most [V] | |
+| Accepted (approved by the owner's word or, for tool fixes and documents, by the orchestrator) | 181: 148 closed, 32 approved and not built, 1 not closed (DOC-008, the ticket of the audit's own records, which closes after its reviewer and QA have read them). 34 stay proposed, 28 of them for the owner. 2 were rejected: TLS-236 (the fault it names was already corrected by TLS-127) and TLS-272 (the same change as the first half of TLS-250) [V] | the ticket tool |
+| Built, reviewed by an agent that did not build it, found ready by QA and closed | 148 [V] | the tickets' Logs; `baseline/tests.md`, section 3 |
+| Verified changes | 149: those 148 and one test correction made before the audit, reviewed and QA'd in it (TLS-102) [V] | `ledger.md`, sections 6 and 8 |
+| Verified findings | at least 203: the 166 counted by hand up to Dec 30, 15:28 UTC, and 37 since. The 37 are counted by a script: one for each `fix` of a reviewer and each `not-ready` of QA, in the Log's fixed form, on one of the 63 closed tickets that are not among the 86 changes of the ledger's count of Dec 30, 17:31 UTC (its section 8); each was put right by a second party and accepted by a later look before the ticket closed. A verdict that held several faults counts once, and a verdict written before the Log had its fixed form is not counted, and neither is a finding made between 15:28 and 17:31 on one of the 86, so this is a floor [V for the floor] | `ledger.md`, section 8; the tickets' Logs |
+| Requiring rework | 91 of the 150 tickets that had agents went through at least one fix stage, 29 through two or more. QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's [V] | `evidence/levers-end.json` |
+| Weighted tokens | 574.45M at Dec 31, 09:17 UTC, each message once (593.20M with the one-hour cache counted at 2) [V by the cost script; it is not the account's count]. The seat probe and the cloud machines add about 3.9M by their own figures [E] | `ledger.md`, section 8 |
+| Tokens not read from a cache (input, cache writes, output; unweighted) | 160.53M: agents 126.90M, orchestrator 33.63M [V] | `evidence/levers-end.json` |
+| Tokens read from a cache | 2704.72M: agents 1438.56M, orchestrator 1266.15M [V] | the same |
+| Agents | 834, in 851 transcripts (17 are later turns of an agent that was asked again); at most 20 at once, 3.51 on average [V] | the same |
+| The orchestrator's own use | 200.96M of the 574.45M (35%) [V] | the same |
+| Wall-clock time | from Dec 30, 02:30 UTC to this page's time; the agents worked 6,337 agent-minutes in the 1,808 minutes between the first and the last [V] | the same |
+| **The measure** | **changes alone: 0.26** (149 / 574.45); **with the findings: at least 0.61** [V] | |
+| The same, turned round | one verified change for every 3.9M weighted tokens; one verified decision for every 1.6M at most [V] | |
 
 How it moved [V, the rows of `ledger.md`, section 8]: with the findings 2.4 at 04:27 on Dec 30, 0.94 at 11:46,
 0.93 at 15:28, 0.84 at 17:31; changes alone 0.27 at 11:46, 0.31 at 15:28, 0.29 at 17:31 and 0.26 at the
 end. The measure was highest while the first audits' findings were being confirmed (many findings, few tokens).
-Changes alone stayed near 0.3 for the whole audit: a closed ticket cost a median of 2.90M across its
-agents (2.26M at 11:54 on Dec 30), and the dearest, DOC-018 with the two sets of documents, 8.66M [V].
+Changes alone stayed near 0.3 for the whole audit. The agents that worked on a ticket used a median of
+2.88M for each of the 150 tickets that had agents (2.26M at 11:54 on Dec 30), and the most for
+DOC-018, the two sets of documents: 8.66M [V]. An agent that worked on several tickets is counted in
+full for each of them, so these figures do not add up to the agents' total.
 
 ## 2. Lever 1: context isolation
 
@@ -45,8 +47,10 @@ structured reports back to the orchestrator, which reads no agent's transcript.
 
 **What the records show.**
 - Reading again is still the price. A builder spends 87% of its tokens before its first edit and a
-  fixer 84% [V] (86% and 90% at 11:54 on Dec 30). The median builder holds 93,084 tokens at its
-  first edit and 135,218 at its largest [V].
+  fixer 84% [V] (86% and 90% at 11:54 on Dec 30). The median builder holds 94,174 tokens at its
+  first edit and 134,854 at its largest [V]. These figures are from the 35 of 125 builders
+  and the 35 of 124 fixers whose records show a call of an edit tool; for the others no first
+  edit can be read.
 - After Dec 30, 06:42 no agent was asked again by a message: the 17 later turns are all from before [V].
   A fix went to a fresh agent with the findings in its brief.
 - The orchestrator's share did not fall: 35% of all tokens at the end, 35% at 11:46 on Dec 30 [V]. It
@@ -68,8 +72,8 @@ on a copy; since Dec 30, 11:24 UTC the orchestrator tries its own sentence about
 and since Dec 30, 20:33 UTC no time goes into a record unless a clock, a commit or a log file gave it.
 
 **What the records show.**
-- A first review said `fix` 61 times of 194 (31%), a second look after a fix
-  24 times of 120 (20%) [V, the workflows' stored results]. So about one change
+- A first review said `fix` 61 times of 195 (31%), a second look after a fix
+  24 times of 121 (20%) [V, the workflows' stored results]. So about one change
   in three was not right as first built, and a reviewer with the ticket and the diff found it.
 - The orchestrator's own sentences stayed the weakest evidence. The ledger's log names 38 slips of its own
   between Dec 30, 10:06 UTC and Dec 31, 05:53 UTC (a time written from memory, a claim in a brief that a
@@ -90,15 +94,15 @@ file one after another; accepted tickets merged in a batch, one writer after ano
 QA agents that read a batch on the merged state, each ticket with its own verdict for its own commit.
 
 **What the records show.**
-- QA: 96 QA agents for the 109 tickets that have a line of QA's, 1.01M a ticket over
+- QA: 98 QA agents for the 148 tickets that have a line of QA's, 0.77M a ticket over
   the whole audit [V]. Measured on Dec 30, 11:54: 0.31M a ticket in a batch of three or four, 0.82M for a ticket
-  read alone. The later batches were larger and their QA read deeper (every guarded file, both sets of
-  documents), so the average rose.
-- The chains did not shorten. Of the 66 audit tickets that are not closed, 18 name
-  `tests/tools_check.py`, 15 `docs/WORKFLOWS.md`, 9 `agents/config/test-routing.yaml`
+  read alone. The whole audit's figure lies between the two; it holds every QA agent, also those that read
+  pages and landings and no single ticket.
+- The chains did not shorten. Of the 67 audit tickets that are not closed, 18 name
+  `tests/tools_check.py`, 16 `docs/WORKFLOWS.md`, 9 `agents/config/test-routing.yaml`
   and 7 `agents/orchestrator/scheduler.py` [V, the tickets' `paths`]. The tool lets no two tickets that
   share a path be built at once.
-- Landings were batches too: four on `dev` before this page was written, and the fifth carries this page.
+- Landings were batches too: five on `dev`, the fifth in two pushes, of which the second carries this page.
 
 **Verdict.** Kept. The next step is the one proposed on Dec 30 and not built: split the files that carry the
 chains (`synthesis.md`, section 4).
@@ -111,18 +115,27 @@ orchestrator's tests once after each batch's merges (the owner, O73); the story 
 machines where a landing allowed it (the owner, O2 and O82).
 
 **What the records show** (the check records under `agents/results/checks/` [V]):
-- The story check: 12 passed, median 1,314 seconds a record; the whole check on this machine took 5,566 to 6,923 seconds at the
-  first and third landings, and its parts on five machines 16 to 32 minutes each at the second and fourth.
-- The orchestrator's tests: 14 passed and 2 failed, median 285 seconds. One failed record is from the night before the audit (Dec 30,
-  00:31 UTC). The other is the third landing's first try (Dec 30, 14:42 UTC): the gate found a test that another
-  ticket had made out of date, before anything was pushed, and it was put right (TLS-200). Two more failures of
-  this check, at a commit of records only, are in the ledger (section 9a) and not among the stored records: a
-  test that depended on the machine's load, made steady since (TLS-127). That commit reaches `dev` with the last
-  landing, after the check has passed on it.
-- The game's own tests: 5 passed, median 813 seconds. The check of the teams' sets: 7 passed and 1 failed; the failed record is from the
-  night before the audit (Dec 30, 00:39 UTC).
-- Checks avoided: the audit's last commits before the landing change documents and records only, and the gate
-  asks 6 of its 19 checks for them (`pre_push.py --list`) [V].
+- The story check: 12 passed, median 1,314 seconds a record; one more record says failed, and that is the run of
+  the last landing that the orchestrator stopped by hand after 519 seconds (exit code 143). The whole check on
+  this machine took 5,569 seconds at the audit's start, 6,923 at the first landing and 8,716 at the third (both
+  beside agents' tests); its parts on five machines took 16 to 32 minutes each at the second and fourth. At the
+  fourth, one machine stalled, its part ran on this machine, and the check ended 68 minutes after the machines
+  were made.
+- The orchestrator's tests: 15 passed and 2 failed, median 304 seconds. One failed record is from the night
+  before the audit (Dec 30, 00:31 UTC). The other is the third landing's first try (Dec 30, 14:42 UTC): the gate
+  found a test that another ticket had made out of date, before anything was pushed, and it was put right
+  (TLS-200). Two more failures of this check, at a commit of records only, are in the ledger (section 9a) and not
+  among the stored records: a test that depended on the machine's load, made steady since (TLS-127). That commit
+  reaches `dev` with the last landing, after the check has passed on it.
+- The check of the players' tools: 5 passed and 1 failed, median 731 seconds a passed run. The failed one is the
+  last landing's first full run (Dec 31, 08:26 UTC): one part of the check hung on the level of a Pokémon in a
+  saved game that the check itself makes. The check was corrected with a builder, a reviewer and QA, and all 19
+  checks were started again (TLS-246).
+- The game's own tests: 6 passed, median 810 seconds. The check of the teams' sets: 8 passed and 1 failed; the
+  failed record is from the night before the audit (Dec 30, 00:39 UTC).
+- Checks avoided: the second push of the last landing changes documents and records only, and the gate asks
+  [N] of its 19 checks for it (`python3 agents/orchestrator/pre_push.py --list --base origin/dev`,
+  run after the first push) [V].
 
 **Verdict.** Kept. The story check is still most of a landing's time; in parts on five machines it is about
 half an hour.
@@ -135,13 +148,15 @@ that reads every guarded file before a landing and gives the second party's word
 commit when a later merge changed a file of an earlier ticket.
 
 **What the records show.**
-- Builders reported "not done" themselves 12 times of 226 [V].
-- QA said "not ready" on 11 of 109 tickets after their reviewer had accepted them [V]. Of the
-  tickets whose Log has the fixed form, QA's `not-ready` stands in: DOC-039.
+- Builders reported "not done" themselves 12 times of 227 [V].
+- QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's (15 of
+  171 lines) [V]. 3 of those lines have the Log's fixed form: 3 on DOC-039.
 - Rework: fixers cost 35.72M, 10% of the agents' tokens (17% at 11:54 on Dec 30) [V].
-- Where the tokens went [V]: QA 110.04M, coders 80.68M, reviewers 85.27M, writers of
+- Where the tokens went [V]: QA 113.48M, coders 81.07M, reviewers 87.05M, writers of
   documents 77.70M, senior coders 7.20M, analysts 4.42M, leads 2.18M. Reviewers and QA
-  together are 53% of the agents' tokens.
+  together are 54% of the agents' tokens. These are the cost script's figures; the table by role in
+  `evidence/levers-end.json` holds 1.10M of the coders' and the reviewers' tokens under no role
+  (2 agents whose role its script could not read).
 - One exception to the three different agents, accepted by the owner (O81): TLS-118, the branch rules, was made
   by the owner by hand; the orchestrator read it back and QA read it again from GitHub.
 
@@ -151,32 +166,37 @@ commit when a later merge changed a file of an earlier ticket.
 
 The allowance is not something this session can read [U], and the brief's 600M is a planning number [U]. The
 owner read the week's usage five times: on Dec 30 20% at 06:53 UTC, 24% at 08:43, 37% at 16:16 and 45% at 20:14,
-and on Dec 31 67% at 06:51 (with it, 97% of the allowance of the model family the orchestrator runs on). Between
-the readings of Dec 30 one percent of the week was 7.3M to 11.3M of this count with the one-hour cache counted
-at 2 (`ledger.md`, section 8); over the last step, from 45% to 67%, it was 9.7M. From the last reading, at
-556.70M of the count, the count of Dec 31, 07:58 UTC (581.00M) stands at about 69% to 70% of the
-week [E: 67 + (581.00M - 556.70M) / 11.3M or / 7.3M]. The owner's own reading is the real figure. The owner
-let the run go to the end of the week's allowance (O25, O96); the plan's earlier line at 90% of the estimate
-(O28) is at about 670M of this count at the cautious end. By model family, each message once: sonnet 347.02M, fable 197.40M, haiku 11.43M, opus 7.20M [V].
-No figure of this page is money, and no bill was read.
+and on Dec 31 67% at 06:51 (with it, 97% of the allowance of the model family the orchestrator then ran on).
+Between the readings of Dec 30 one percent of the week was 7.3M to 11.3M of this count with the one-hour cache
+counted at 2 (`ledger.md`, section 8); over the last step, from 45% to 67%, it was 9.9M. From the last reading,
+at 556.70M of the count, the count of Dec 31, 09:17 UTC (593.20M) stands at about 70% to 72% of the week [E: 67 +
+(593.20M - 556.70M) / 11.3M or / 7.3M]. The owner's own reading is the real figure. The owner let the run go to
+the end of the week's allowance (O25, O96); the plan's earlier line at 90% of the estimate (O28) is at about 670M
+of this count at the cautious end. The allowance of the orchestrator's own model family ended first: at 08:21 UTC
+on Dec 31 the product stopped the session with that word [V], at 198.89M of that family's count, 99 percent of it
+the orchestrator's own turns, with the whole week at about 70% [E]. The owner set the session to the opus family
+at 08:32 and it went on. For a plan: with the orchestrator on the fable family, its own turns are the scarce
+part, not the agents'. By model family, each message once: sonnet 352.64M, fable 198.89M, opus 11.49M, haiku
+11.43M, other 0.00M [V]. No figure of this page is money, and no bill was read.
 
 By what the agents did [V, `evidence/levers-end.json`]:
 
 | Stage | Agents | Weighted tokens |
 |---|---|---|
-| building a ticket | 124 | 71.54M |
+| building a ticket | 125 | 71.94M |
 | fixing after a review or QA | 125 | 35.72M |
-| first reviews | 211 | 52.32M |
-| second looks after a fix | 122 | 19.80M |
+| first reviews | 212 | 53.02M |
+| second looks after a fix | 122 | 20.09M |
 | looks at what a later merge changed | 16 | 6.86M |
-| QA | 96 | 110.04M |
+| QA | 98 | 113.48M |
 | writing documents | 102 | 50.89M |
 | the teams' and subsystems' audits | 20 | 5.69M |
-| everything else (match, other, proposals, rate, read, research, tickets, web tools probe, writer) | 29 | 15.01M |
-| all agents | 845 transcripts | 367.87M |
-| the orchestrator's own turns | | 195.18M |
+| everything else (match, other, pass2b, proposals, rate, read, research, tickets, web tools probe, writer) | 31 | 15.79M |
+| all agents | 851 transcripts | 373.49M |
+| the orchestrator's own turns | | 200.96M |
 
-By model family, agents and orchestrator together [V, the cost script]: sonnet 347.02M, fable 197.40M, haiku 11.43M, opus 7.20M.
+By model family, agents and orchestrator together [V, the cost script]: sonnet 352.64M, fable 198.89M, opus
+11.49M, haiku 11.43M, other 0.00M.
 
 By the brief's phases [E, from the stages above and the log's times; the session did not count by phase]:
 reconciling, the risk register and the four first tickets (phases 0 to 2) about 30M; the audits of every team
