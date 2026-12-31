@@ -10,7 +10,7 @@ h1{font-size:25px;margin-bottom:4px}
 .row{display:flex;gap:10px}
 .box{flex:1;border-radius:10px;padding:10px 11px;font-size:15px}
 .box b{display:block;font-size:16.5px;margin-bottom:2px}
-.box small{display:block;font-size:13.5px;opacity:.9}
+.box small{display:block;font-size:13.5px;opacity:.9;margin-top:4px}
 .owner{background:#ffe2a8;border:1.5px solid #c98a12}
 .orch{background:#22262e;color:#fff}
 .lead{background:#c9e6ff;border:1.5px solid #1f78c8}
@@ -66,15 +66,15 @@ th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6b6558;te
 
 <div class="band"><h2>Who decides</h2>
 <div class="row">
-<div class="box owner"><b>You, the owner</b>Balance, story, maps, art, anything public, and when a round starts<small>You see tickets marked for you, pictures and numbers</small></div>
-<div class="box orch"><b>Orchestrator</b>This session. Starts every agent and machine, reviews every change, keeps the documents<small>Reads summaries, never raw logs</small></div>
+<div class="box owner"><b>You, the owner</b>Balance, story, maps, wild lists, art, anything public, spending beyond a session, and when a round starts<small>You see tickets marked for you, pictures and numbers</small></div>
+<div class="box orch"><b>Orchestrator</b>The Claude session you talk to. Starts every agent and machine, reviews every change, keeps the documents<small>Brings you the decisions that are yours</small></div>
 </div></div>
 
 <div class="arrow"><b>▼</b>one round at a time, in this order</div>
 
 <div class="band"><h2>The cycle</h2>
 <div class="step"><div class="n">1</div><div class="box lead"><b>Idea round</b><span class="tag you">on your word</span><span class="t">The teams read the code and the stored evidence and research other hacks, side by side. Nothing is built, no player runs.</span></div></div>
-<div class="step"><div class="n">2</div><div class="box owner"><b>You pick</b><span class="t">Proposals reach you as tickets, reviewed and checked. A question about the whole campaign comes as three whole options.</span></div></div>
+<div class="step"><div class="n">2</div><div class="box owner"><b>You pick</b><span class="t">Proposals reach you as tickets, reviewed and checked. A question about the whole campaign comes as at least three whole options.</span></div></div>
 <div class="step"><div class="n">3</div><div class="box sonnet"><b>Build</b><span class="t">One team at a time. Coders, a reviewer, QA, the checks, then dev.</span></div></div>
 <div class="step"><div class="n">4</div><div class="box script"><b>Simulator</b><span class="tag you">standing yes to Jan 7</span><span class="t">A script replays the battles of every boss that changed. No tokens. On a cloud machine: your yes for that job.</span></div></div>
 <div class="step"><div class="n">5</div><div class="box haiku"><b>Play test</b><span class="tag you">your yes each time</span><span class="t">Small after each batch of changes: 18 games, one a type. Full before a release: 126. Beside it: reading and research only, never a build.</span></div></div>
@@ -91,7 +91,7 @@ th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6b6558;te
 <div class="box lead"><b>Art</b>one lead<div class="kids"><span>screens</span><span>sprites</span><span>animation</span><span>maps</span></div></div>
 <div class="box lead"><b>Engineering</b>one lead<div class="kids"><span>bugs</span><span>tools</span></div></div>
 </div>
-<p class="note">Docs and release have no lead: the orchestrator reads their reports. Every team but release has a researcher.</p>
+<p class="note">Docs and release have no lead: the orchestrator reads their reports. Every team but release has a researcher: for some teams a seat on the largest model, for the others one on Sonnet (the box of two colours).</p>
 <div class="pipe">
 <div class="box script"><b>Scripts</b>tables, sheets, lists</div><i>→</i>
 <div class="box sonnet"><b>Audit</b>what is there, what is weak</div><i>→</i>
@@ -106,7 +106,7 @@ th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6b6558;te
 <div class="band"><h2>Inside a play test</h2>
 <div class="wrap"><div class="stack"><div class="machine">
 <p><b>One cloud machine = one type</b> (here: Fire) &nbsp;×18</p>
-<div class="box haiku" style="margin-bottom:8px"><b>Caretaker</b>Builds the game, runs a smoke test, starts the games, restarts what dies. Does not play.</div>
+<div class="box haiku" style="margin-bottom:8px"><b>Caretaker</b>Builds the game, runs a smoke test, starts the games, watches them and reports. Does not play.</div>
 <div class="grid7">
 <div class="chip haiku"><b>Explorer</b>starter 1</div><div class="chip haiku"><b>Explorer</b>starter 2</div><div class="chip haiku"><b>Explorer</b>starter 3</div>
 <div class="chip haiku"><b>Flyer</b>starter 1</div><div class="chip haiku"><b>Flyer</b>starter 2</div><div class="chip haiku"><b>Flyer</b>starter 3</div>
@@ -114,9 +114,9 @@ th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6b6558;te
 </div>
 <p class="note" style="margin:2px 0 8px">A full round as round 4 ran it: 7 players a machine, each a whole game from the first step. A small round: one game a type.</p>
 <div class="box game" style="margin-bottom:8px"><b>Each player has</b>its own emulator with the game, and play tools: go, battle, catch, buy, report a bug, write a review. It reads the game as text and is shown still pictures of new places, Pokémon and a few screens.</div>
-<div class="box haiku" style="margin-bottom:8px"><b>Interviewer</b>Has not seen the game. One question at a time; the topic a game was asked least comes next:
+<div class="box haiku" style="margin-bottom:8px"><b>Interviewer</b>Runs when the round asks for one. Has not seen the game. One question at a time; the topic a game was asked least comes next:
 <div class="topics"><span>the fight</span><span>your team</span><span>training</span><span>the pace</span><span class="new">the story</span><span class="new">the words</span><span class="new">the places</span><span class="new">what you saw</span></div>
-<small style="margin-top:6px">"What you saw": only pictures that player was shown. Never animation or sound.</small></div>
+<small style="margin-top:6px">"What you saw": only pictures that player was shown. Never animation or sound. Bold: the four topics added on Dec 31.</small></div>
 <div class="box script"><b>Keeper</b> (a script) saves every game to GitHub every 15 minutes</div>
 </div></div></div>
 </div>
@@ -124,18 +124,19 @@ th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6b6558;te
 <div class="arrow"><b>▼</b>each game leaves: its save, a journal, every battle, reports, reviews out of 10, answers by topic, every "where do I go?", pictures</div>
 
 <div class="band"><h2>Reading a play test, team by team</h2>
-<div class="box script" style="margin-bottom:8px"><b>Scripts first (free)</b>Boss win rates, move use, cost table, picture sheets, and now: reports, answers and lost places sorted by team, and what no game met (places nobody entered, topics nobody was asked, screens no report names)</div>
+<div class="box script" style="margin-bottom:8px"><b>Scripts first (free)</b>Boss win rates, move use, cost table, picture sheets, and now: reports, answers and lost places sorted by team, and what no game met (places nobody entered, topics with no answer, screens no report names)</div>
 <table>
 <tr><th>Team</th><th>What a play test gives it</th><th>What play cannot show</th></tr>
-<tr><td>story</td><td>answers on the story and the pace · every "where do I go?" · reviews</td><td>the parts no game reached</td></tr>
-<tr><td>text</td><td>answers on the words · sheets of text boxes for an inspector</td><td>lines no game read</td></tr>
-<tr><td>maps</td><td>answers on the places · where players got lost · pictures of places for an inspector</td><td>places nobody entered: listed</td></tr>
+<tr><td>story</td><td>answers on the story and the pace · every "where do I go?" · reports and reviews that use its words</td><td>the parts no game reached</td></tr>
+<tr><td>text</td><td>answers on the words · reports that use its words · sheets of text boxes for an inspector</td><td>lines no game showed</td></tr>
+<tr><td>maps</td><td>answers on the places and on what they saw · where players asked the way or the tools found none · sheets of places for an inspector</td><td>places nobody entered: listed</td></tr>
 <tr><td>sprites</td><td>answers on what they saw · sheets of Pokémon and bosses for an inspector</td><td>Pokémon no game met</td></tr>
-<tr><td>screens</td><td>one screen a Badge reviewed by each player, with its picture</td><td>screens no report names: listed</td></tr>
-<tr><td>animation</td><td>nothing: players see still pictures</td><td>all of it. It uses its own animation sheets and an inspector</td></tr>
-<tr><td>balance</td><td>answers on the fight, the team and training · every battle</td><td>fights nobody had: the simulator</td></tr>
-<tr><td>bugs, tools</td><td>bug reports with the saved moment · where the tools found no way</td><td>&nbsp;</td></tr>
+<tr><td>screens</td><td>answers on what they saw · one screen asked for at each Badge, with its picture</td><td>screens no report names: listed</td></tr>
+<tr><td>animation</td><td>nothing on motion: players see still pictures</td><td>all of it. It uses its own animation sheets and an inspector</td></tr>
+<tr><td>balance</td><td>answers on the fight, the team, training and the pace · every battle</td><td>boss fights nobody had: the simulator</td></tr>
+<tr><td>bugs, tools</td><td>bug reports with the saved moment · where the tools found no way</td><td>faults no player met: the tests · faults that stopped no game: the tools' own checks</td></tr>
 </table>
+<p class="note" style="margin-top:2px">An answer reaches a team by its topic, a report by its kind and by fixed words in it: every count is a floor.</p>
 <div class="row" style="margin-top:6px">
 <div class="box lead"><b>Team leads</b>Read their part as summaries and write proposals; the orchestrator files them. They do not change the game</div>
 <div class="box sonnet" style="flex:.62"><b>Inspectors</b>Look at the picture sheets for a lead</div>
@@ -143,18 +144,18 @@ th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6b6558;te
 <div class="plan"><b>Approved for the next session:</b> after each Badge the review also asks one thing in turn about the story, a line or a place, and a report can name its team · an idea round can hand the next play test a question to ask</div>
 </div>
 
-<div class="arrow"><b>▼</b>tickets on the board &nbsp;·&nbsp; yours to decide come to you first</div>
+<div class="arrow"><b>▼</b>tickets on the board &nbsp;·&nbsp; the ones you decide come to you first</div>
 
 <div class="band"><h2>Building the changes</h2>
 <div class="row">
 <div class="box sonnet"><b>Coders</b>One ticket each, own copy of the code, at most three at once</div>
 <div class="box opus" style="flex:.7"><b>Senior coder</b>Only hard tickets or a second try</div>
-<div class="box sonnet" style="flex:.7"><b>Doc-keeper</b>Keeps documents true after a merge</div>
+<div class="box haiku" style="flex:.7"><b>Doc-keeper</b>Keeps documents true after a merge; Sonnet for architecture</div>
 </div>
 <div class="pipe">
 <div class="box sonnet"><b>Review, QA</b>two agents that did not build it</div><i>→</i>
 <div class="box orch"><b>Orchestrator</b>reads every change</div><i>→</i>
-<div class="box script"><b>dev</b>19 checks at the push</div><i>→</i>
+<div class="box script"><b>dev</b>the checks its paths need, at the push</div><i>→</i>
 <div class="box script"><b>master</b>what visitors see</div><i>→</i>
 <div class="box owner"><b>Patch</b>your word</div>
 </div></div>
@@ -162,10 +163,11 @@ th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#6b6558;te
 <div class="legend">
 <span><em style="background:#ffe2a8;border:1.5px solid #c98a12"></em>you</span>
 <span><em style="background:#22262e"></em>orchestrator</span>
-<span><em style="background:#c9e6ff;border:1.5px solid #1f78c8"></em>leads (largest model)</span>
+<span><em style="background:#c9e6ff;border:1.5px solid #1f78c8"></em>largest model (leads, research leads)</span>
 <span><em style="background:#dcdcff;border:1.5px solid #5b5bd6"></em>Sonnet</span>
 <span><em style="background:#f0d5f7;border:1.5px solid #a044b8"></em>Opus</span>
 <span><em style="background:#cdeee6;border:1.5px solid #2c9c84"></em>small model (Haiku)</span>
 <span><em style="background:#ebe8e0;border:1.5px dashed #8a8475"></em>scripts, no tokens</span>
+<span><em style="background:#fff3f0;border:1.5px solid #d9634a"></em>the game and its tools</span>
 </div>
 </body></html>
