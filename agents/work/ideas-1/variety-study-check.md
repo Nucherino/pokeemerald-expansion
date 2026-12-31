@@ -11,7 +11,7 @@ No type differs, not even by one. Mean 39.3, lowest 30, highest 60, as `docs/DES
 - Outside those, I found no other uncaught non-legendary family.
 - Legendary, mythical, Ultra Beast, Paradox: 26 Pokémon (by Pokédex number) are given to no type, of 125 in the build. With forms that is 68 families by my grouping. The study's "123 left out" (line 92) is a list of species and forms; many are given to some type.
 - "Only other free additions": holds. Larvitar (Dark) also gets the type only at its last form.
-- Larvitar, Onix, Skorupi barred: **holds** (`tests/unit/monotype.c:68-83, 233-254`). All three are still on aide lists (`exchange.h:195,217,243`). Onix changes by Metal Coat, like the approved Scyther exception (line 232).
+- Larvitar, Onix, Skorupi barred: **holds** (`tests/unit/monotype.c`, lines 68 to 83 and 233 to 254). All three are still on aide lists (`exchange.h`, lines 195, 217 and 243). Onix changes by Metal Coat, like the approved Scyther exception (line 232).
 
 ## 3. 40 regional lines, 38 caught: holds
 Same. Uncaught: Aqua Tauros and Galarian Articuno. Aqua Tauros is on two aide lists. The six "one type misses it" cases match. White Basculin (Hisui's form in the games) is not counted; Ghost catches it as Basculegion (`wild_lists.h` (line 97)).
