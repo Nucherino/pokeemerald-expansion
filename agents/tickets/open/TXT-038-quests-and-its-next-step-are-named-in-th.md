@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/audit/text-2-game-words.md, finding 1 (app/data
 depends_on: -
 paths: app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h, app/include/constants/monotype_lines.h, app/data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md
 assignee: coder-5
-reviewer: -
+reviewer: text.reviewer
 tests: make -j4; make check -j4; the story check's step for the lab; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -68,3 +68,5 @@ Cost of option 1: a small coder ticket. Risk: one more box in the opening. First
 - 2026-12-31, orchestrator: approved to implementing.
 - 2026-12-31, coder-5: built on t/TXT-038 as 6982a1a3 (on top of TXT-042 and DOC-062). The box: 'PROF. BIRCH: Your menu has QUESTS.' / 'Next Step there says where to go.' The new test 'Monotype: Prof. Birch names QUESTS in the lab, for every type' fails before (EXPECT failed) and passes after. make -j4 ok; Monotype 159 of 159; make check exit 0 (5835 passed, 18 known failing, 18 assumptions failed, 393 to do); docs_check and tools_check clean. Story check not run: the step stands in the scene mentor_introduced for both rivals. A picture of the box for Fire was taken. Not done: the ticket's optional play round, which needs the owner's own yes.
 - 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, the orchestrator: reviewer set to 'text.reviewer' (it was '-').
+- 2026-12-31, text.reviewer: verdict accept for commit 6982a1a38309a422c72fd236c7c8aaa2aeb12f3a: accept. No must-fix. The generator's output matches the committed files and the line count is right; QUESTS and Next Step are written as the menu and the log write them; the first line is exactly 34 characters. In a scratch copy the new test passes, and with the four product files at the parent commit it fails at line 1910; the width test passes; docs_check clean. Both yes and no paths of the lab's script reach the box once. Notes: the test reads the line's bytes between two labels, so it would not catch a jump that skips the line; a save already past the lab never hears it. Not run: the story check, a player, the whole make check. The inspector looked at the picture of the box for Fire: both lines inside the frame, no fault found, letters unsure at that size.
