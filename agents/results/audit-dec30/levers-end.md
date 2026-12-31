@@ -1,7 +1,7 @@
 # The audit of Dec 30 and 31: the measure and the five levers, at the audit's end
 
 `levers.md` beside this page holds the same report as of Dec 30, 11:55 UTC. It stays as the landing put it on
-`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 10:06 UTC.
+`dev`: a stored file is not changed once `dev` holds it. This page is its end state, written on Dec 31, 10:22 UTC.
 
 Labels as in the ledger: [V] read from the session's own records or a command just run, [E] estimated, [U] not
 verified. Where the numbers come from: `evidence/levers-end.json` beside this page (the audit's own script read
@@ -151,7 +151,7 @@ later merge changed a file of an earlier ticket.
 **What the records show.**
 - Builders reported "not done" themselves 12 times of 227 [V].
 - QA's lines say "not ready" on 11 of the 148 tickets that have a line of QA's (15 of
-  171 lines) [V]. 5 of those lines have the Log's fixed form: 3 on DOC-039, 2 on DOC-008.
+  171 lines) [V]. 6 of those lines have the Log's fixed form: 3 on DOC-039, 2 on DOC-008, 1 on DOC-051.
 - Rework: fixers cost 35.72M, 10% of the agents' tokens (17% at 11:54 on Dec 30) [V].
 - Where the tokens went [V]: QA 113.48M, coders 81.07M, reviewers 87.05M, writers of
   documents 77.70M, senior coders 7.20M, analysts 4.42M, leads 2.18M. Reviewers and QA

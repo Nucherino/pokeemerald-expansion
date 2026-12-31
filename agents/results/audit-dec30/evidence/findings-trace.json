@@ -1060,7 +1060,7 @@
    "why": "No ticket, owner point, risk path or audit record names it. Re-counted: 38 files, 60,526 rows, no JSON, no config column.",
    "since": {
     "kind": "guide",
-    "what": "Written into `agents/sim/README.md` (DOC-051): 38 tables, 60,526 fights, nothing stored says what made them."
+    "what": "Written into `agents/sim/README.md` (DOC-051): 38 tables, 60,526 fights, no settings file and no hash of the ROM or the save file. For 59,400 of the fights a stored page names a commit (QA of DOC-051 found that; the guide first said that nothing does)."
    }
   },
   {
@@ -1085,7 +1085,7 @@
    "left": "The configuration still leaves out the emulator's driver (sim.py:473-474 hashes no harness.lua, gba.py or mcp_server.py), and no ticket or record decides that.",
    "since": {
     "kind": "ticket or point",
-    "what": "TLS-279, proposed; point 76 of `report.md`, section 10. The simulator's guide names the gap since Dec 31 (DOC-051)."
+    "what": "TLS-279, proposed; point 76 of `report.md`, section 10. The simulator's guide names the gap since Dec 31 (DOC-051). The file meant by `gba.py` is `agents/mcp/mcp_server.py`, which the simulator loads under that name."
    }
   },
   {
@@ -1623,7 +1623,7 @@
    "left": "The album, the sprites team's first source, still cannot be made from a clone: it needs a played machine (the teams' guide says so).",
    "since": {
     "kind": "nothing more",
-    "what": "Stays as the teams' guide says it: an album's sheets can be made only on a machine that played. TLS-160 keeps the sheet a ticket cites."
+    "what": "Stays as the teams' guide says it: an album's sheets can be made only on a machine that played. TLS-160 (approved, not built) is to keep the sheet a ticket cites."
    }
   },
   {
@@ -1698,7 +1698,7 @@
    "left": "Nothing records tokens per inspector or sheet, and TLS-154 does not touch art tickets' token fields; old zeros stay.",
    "since": {
     "kind": "guide",
-    "what": "Written into the teams' guide, rule 8 (DOC-051). The zeros of old tickets stay: closed tickets are history."
+    "what": "Written into the teams' guide, rule 8 (DOC-051). The zeros of old tickets stay: closed tickets are history. The built script gives a label that names several tickets a row of its own; it does not share it out, as the reason above says."
    }
   },
   {
@@ -2023,7 +2023,7 @@
    "left": "Nothing keeps or recovers the proposal branches the tickets cite, and nobody checked whether their commits survive.",
    "since": {
     "kind": "nothing more",
-    "what": "Checked on Dec 31, 09:45 UTC: GitHub holds ten branches, and none that the tickets cite is among them. Nothing can bring them back; TLS-160 keeps the cited picture from now on."
+    "what": "Checked on Dec 31, 09:45 UTC: GitHub holds ten branches, and none that the tickets cite is among them. Whether their commits survive elsewhere was not checked. TLS-160 (approved, not built) is to keep the picture a ticket cites."
    }
   },
   {
@@ -2132,7 +2132,7 @@
    "why": "DOC-021 cites finding 4 but only attacks stale pages; no record takes or refuses the one-look review rule. levers-end.md:164 only keeps review and QA.",
    "since": {
     "kind": "declined",
-    "what": "Declined: it would be a new rule for reviewers, which is the owner's to make, and the audit's own verifier refuted its headline (rework cost less than writing). The numbers a later decision needs are in `levers-end.md`, sections 3 and 6."
+    "what": "Declined: the audit's own verifier refuted its headline (rework cost less than writing), so no new rule for reviewers was put to the owner. The numbers a later decision needs are in `levers-end.md`, sections 3 and 6."
    }
   },
   {
@@ -2451,7 +2451,7 @@
    "left": "The move compares with the commit the caller names, not HEAD, and no script checks a merge made before review; the orchestrator still types the line.",
    "since": {
     "kind": "nothing more",
-    "what": "The owner kept the built fix alone (O78): a verdict names its commit, and a move is refused on another one."
+    "what": "The owner kept the built fix alone when asked about lines written by a script (O78): a verdict names its commit, and a move is refused on another one. A comparison with the commit at hand and a check for a merge made before the review were not put to the owner and are not built."
    }
   },
   {
@@ -2547,7 +2547,7 @@
    "why": "No script writes the ledger table or budget row; TLS-256 does not cover record writing; R7 (shorter sessions) is another remedy, not an answer.",
    "since": {
     "kind": "declined",
-    "what": "Declined: the script would serve a ledger of the audit's form, and the next session keeps none (its records are the tickets, `rounds.md` and the handoff). Noted in the Log of TLS-256."
+    "what": "Declined: the script would serve a table of the audit's own ledger. The next round keeps an evidence ledger of its own (`docs/NEXT_SESSION.md`, Phase 0), whose form is not set, so there is nothing yet for such a script to read. Noted in the Log of TLS-256."
    }
   },
   {

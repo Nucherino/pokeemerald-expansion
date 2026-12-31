@@ -15,7 +15,7 @@ evidence: three QA agents traced each of the 156 findings of the audit's three s
 depends_on: -
 paths: agents/sim/README.md, agents/teams/README.md, agents/teams/balance.md, agents/teams/ui.md, agents/teams/docs.md, docs/NEXT_SESSION.md
 assignee: orchestrator
-reviewer: -
+reviewer: code-reviewer
 tests: python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -65,3 +65,9 @@ sentence is a fact with its source, and what a rule would have to say is left to
 - 2026-12-31, orchestrator: The line above is the reviewer's own (a new agent of the reviewer's seat, 09:57 to 10:00 UTC). It gave eight findings: three must-fix, three should-fix, two notes. All three untrue sentences are corrected in the commit that brings this line: the balance brief names the file that holds round 5's tries, the teams' guide says what is on record of inspectors, and the documents' brief points to the page that lists the six written ones. Also put right: the risk register's sentence on ART-F9 (DOC-008's file), the sentence of the next session's prompt on stored games, two statements in DOC-052, and the audit's script tools/own_changes.py, which could count a passing mention or a removed file as read (its numbers for the audit's range are the same after the correction: 174 commits, 172 in front of a reader). The reviewer read the four commits' document edits that no line names: each is still true or was replaced since.
 - 2026-12-31, code-reviewer: verdict fix for commit fae8fb6bbf8b97a412750cdd9807c384a0437f28: Second look at DOC-051 at fae8fb6b: fix; the three untrue sentences are now true, but the next session's prompt newly says that points 74 to 77 stand in section 10 of the audit's report, where only point 74 is.
 - 2026-12-31, orchestrator: The line above is the reviewer's own, a second look (10:04 to 10:05 UTC). It found the first look's points answered and one new must-fix: the next session's prompt sent the reader to points 75 to 77 of the report, and the report in the repository did not hold them yet (only the orchestrator's draft did). The commit that brings this line stores the report, the synthesis, the levers page, the registry and the handoff built again with those points, and the table of the findings' ends. The note on the opening text of tools/own_changes.py is taken over.
+- 2026-12-31, orchestrator: implementing to testing. built by the orchestrator; three looks of one reviewer, the last one an accept
+- 2026-12-31, code-reviewer: verdict accept for commit f44f3ff98e8d067570262fce59888dbf07121805: Third look at DOC-051 at f44f3ff9: accept; points 74 to 77 and their texts are now in section 10 of the audit's report and agree with the next session's prompt, the handoff and the four tickets, and the note on the script's opening text is answered.
+- 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. the reviewer's accept at this commit; QA reads the same commit
+- 2026-12-31, qa-release: verdict not-ready for commit f44f3ff98e8d067570262fce59888dbf07121805: QA of DOC-051 at f44f3ff9: not-ready, because one added sentence in the simulator's guide is untrue (stored pages name the commit that made 59,400 of the 60,526 fights), while the other added sentences I checked held, no new rule is set and the light checks pass.
+- 2026-12-31, orchestrator: review to implementing. QA's verdict: one untrue sentence in the simulator's guide, and sentences of the audit's own pages that go further than the records

@@ -1,6 +1,6 @@
 # The audit of Dec 30 and 31, 2026: the final report
 
-Written on Dec 31, 10:06 UTC, between the two pushes of the audit's last landing: after the first, which brought
+Written on Dec 31, 10:22 UTC, between the two pushes of the audit's last landing: after the first, which brought
 the audit's work to `dev` and to `master`, and before the second, which carries this page. A stored page is not
 changed once `dev` holds it, so what came after this writing (the last readers' verdicts on these pages, the
 second push, the last count of tokens) is not on this page: it is in `ledger.md`, sections 8, 10 and 11, and in
@@ -143,8 +143,9 @@ each agent's own lines and the commits.
   reason, and four need nothing more, for the reason the table gives. The table, one row a finding, is
   `evidence/findings-trace.json`. One of the eleven asked which of the audit's changes nobody else had read. A
   script now answers that (`tools/own_changes.py`): of 174 commits that changed code, a check or a document, 172
-  were in front of a reviewer or QA at that commit or a later one; the other two were read after the script named
-  them (DOC-051).
+  were in front of a reviewer or QA at that commit or a later one. The document edits of the other two were read
+  after the script named them (DOC-051); that QA had read the code of one of them (TLS-164) stands in that ticket's
+  Log in a line of the orchestrator's, not in QA's own words.
 - **Taking a change back.** The repository defines no procedure for a change that `dev` already holds
   (`docs/ops/how-to/09-pass-review-and-qa.md`, "Rollback"); each guide says what can be taken back at its own
   step. No closed ticket of the audit had to be taken back.
@@ -387,10 +388,10 @@ The next session's prompt (`docs/NEXT_SESSION.md`) asks eight opening questions 
   TLS-224, TLS-232, TLS-234, TLS-235, TLS-237, TLS-244, TLS-246, TLS-247; approved and not built, DOC-038,
   TLS-223, TLS-229, TLS-245, TLS-248, TLS-259, TLS-269, TLS-273; proposed and still the orchestrator's to
   approve, DOC-042, DOC-045, DOC-047, TLS-208, TLS-266; filed after that reading, the document tickets DOC-049,
-  DOC-050 and DOC-051 (closed), DOC-052 (proposed: a brief for the player-experience team) and BUG-019 (proposed:
-  one wrong name in a tool's reply). Also decided alone: that TLS-211
-  and TLS-254 are put to the owner on the stricter reading; that the two closed changes of point 71 land with the
-  rest; that the last landing is two pushes, with the story check whole on this machine; the shape of the request
-  for a play test; that TLS-246 is proven in another way than its ticket first asked (section 5); that its own last
-  corrections of documents were read by a reviewer and QA like any builder's;
-  that a row of the registry with an approved ticket not built reads BLOCKED and not VERIFIED.
+  DOC-050, DOC-051 and DOC-053 (their states are in the ticket tool), DOC-052 (proposed: a brief for the
+  player-experience team) and BUG-019 (proposed: one wrong name in a tool's reply). Also decided alone: that
+  TLS-211 and TLS-254 are put to the owner on the stricter reading; that the two closed changes of point 71 land
+  with the rest; that the last landing is two pushes, with the story check whole on this machine; the shape of
+  the request for a play test; that TLS-246 is proven in another way than its ticket first asked (section 5);
+  that its own last corrections of documents were read by a reviewer and QA like any builder's; that a row of the
+  registry with an approved ticket not built reads BLOCKED and not VERIFIED.
