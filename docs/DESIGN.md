@@ -89,22 +89,29 @@ the game still waits for the owner's yes.
   Diancie comes with Diancite, Normal gets Arceus).
 
 ## Systems
-- **Mentor**: six scenes with gifts (an early TM of the type, the held item, a strong TM of the type, two TMs against
-  the rival's type; Dragon and Fairy get the strong one, Dragon Claw or Dazzling Gleam, after Badge 1 and the item after
-  Badge 2, because they lost the most before Badge 3), a phone call for each trial, advice before each Gym (the
-  first in Oldale's scene, the others in that town's Center), Hyper Training at the Totem Den (the list says where each stat stands, MAX or
-  its IV out of 31; picking a MAX stat goes back to the list).
-- **The advice before a Gym** (owner, Dec 28; it was a free TM): two or three Pokémon of the type the player can catch by then
-  and for each a TM the Mart sells at that Badge count, for the player to buy (1000 to 5000 a TM). One rule for all types in
+- **Mentor**: six scenes with gifts, in this order: an early same-type TM, the type's held item, a strong same-type TM
+  (75 power or more), then two TMs against the rival's type (Dragon and Fairy get the strong one, Dragon Claw or
+  Dazzling Gleam, second and the item third, because they lost the most before Badge 3). Where each scene plays and what
+  is said is in [`STORY.md`](STORY.md#before-badge-1).
+- **The advice before a Gym** (owner, Dec 28; it was a free TM, and now the mentor hands over nothing): the Leader's
+  type, then two or three Pokémon of the type the player can catch by then, with the place where the grass has them, and
+  for each a TM the Mart sells at that Badge count, for the player to buy (1000 to 5000 a TM; Dewford has no Mart, so
+  Petalburg's is named, the nearest to Mr. Briney's cottage). Where a TM is not super effective the mentor says so. Once
+  a Gym. One rule for all types in
   `app/dev_scripts/monotype_gym_advice.py`: the type's wild kinds whose places are open (before Roxanne the starters
   too), rated with the damage formula against the team the Leader really sends; no TM the player has for nothing by then, no
   move the Pokémon learns itself; super effective TMs first. The table is `app/src/monotype/data/gym_advice.h`; the
   mentor's words are made from it, and Oldale's hand-written box is checked against it.
-- **A loss teaches** (owner, Dec 26): the Gym's guide says the Leader's strongest level before the first try. After a
-  lost Gym fight the mentor speaks in the Center (type, level, the Pokémon that felled the most, one answer the player
-  has, or that Gym's TM for free, `app/dev_scripts/monotype_gym_tms.py`) and offers the way back to the Gym's door (`app/src/monotype/loss.c`, lines in
-  `app/data/scripts/monotype_mentor.inc`). The mentor speaks the same way after every lost fight against the rival
-  (owner, Dec 27; not Wally or Steven), with no way back offered; what he says in each case is in `STORY.md`, step 8.
+- **A loss teaches** (owner, Dec 26): the Gym's guide adds "Their strongest is Lv N." before the first try. After a
+  lost Gym fight the mentor is in the Center where the player wakes and, after the Nurse, gives the Leader's type and
+  strongest level, the Pokémon that felled the most of the player's, and one answer: a super effective move someone in
+  the party or PC knows; else that Gym's TM (`app/dev_scripts/monotype_gym_tms.py`; handed over free, or "teach it" if
+  it is already in the Bag and someone can still learn it); else train up to the level. Then he offers the way back to
+  the Gym's door (`app/src/monotype/loss.c`, lines in `app/data/scripts/monotype_mentor.inc`). The mentor speaks the
+  same way after every lost fight against the rival (owner, Dec 27; not Wally or Steven): the rival's type against the
+  player's, the level to aim for, the Pokémon that felled the most, and one answer: a super effective move in the party
+  or PC; else a TM in the Bag someone in the party can learn; else Birch's aide's exchange (if one can be made now); else
+  train up to the level. No way back is offered. The others have no mentor's talk.
   The species that felled the most is kept per Gym until that Leader is beaten (`VAR_MONOTYPE_BEATEN_BY_1` to `_8`,
   0x40F7 to 0x40FE).
 - **Friendship helps in battle, and stays** (owner, Dec 27): the base's `B_AFFECTION_MECHANICS` is on. A Pokémon of the
@@ -113,16 +120,23 @@ the game still waits for the owner's yes.
   every game has one there before the League (121 of 126 in round 4); in round 5 it was two of five Pokémon in the League and a
   quarter of them at Tate & Liza (`agents/results/real_teams_r5b.md`). It is part of the player feeling powerful, and the
   real games' win rates include it; so do the simulator's, whose teams have it as often.
-- **Three trials** (Badges 3, 5, 7): guardian, relic, Master Ball. A guardian meets the player at the party's average level (25, 36 or
-  46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed level). Its aura counts only in the
-  battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or 2 hits felled them before).
-- **Trying the Mega** (owner, Dec 26): after the second trial the mentor lends the guardian its stone for one short fight
-  that costs and gives nothing (`app/src/monotype/practice.c`). A save past that trial is asked once, at the next mentor.
+- **Three trials** (Badges 3, 5, 7; all three are needed for the Sky Pillar): guardian, relic, Master Ball. Beaten or
+  caught, the guardian joins (to the PC when the party is full, and the game says so). The relics are the type's Plate,
+  then the guardian's Mega Stone with the Mega Ring, then the Poké Flute. A guardian meets the player at the party's
+  average level (25, 36 or 46 at least) with perfect IVs, and joins like that (it joins the party, so no high fixed
+  level). Its aura counts only in the battle: +1 to +2 a stat at the first trial, +2 to +3 at the second and third (1 or
+  2 hits felled them before).
+- **Trying the Mega** (owner, Dec 26): after the second trial the mentor lends the guardian its stone for one short
+  practice fight that costs and gives nothing (`app/src/monotype/practice.c`): the Bag is shut, the foe holds on at 1 HP
+  through a first turn without the Mega, the party, money and Pokédex are as before afterwards, and a loss ends it with a
+  kind line. A save already past that trial is asked once (yes or no) the next time the mentor is talked to: in a Center,
+  at a Gym tip or at the Totem Den.
 - **Start menu:** an icon by each line; QUESTS and CARD (the Trainer Card) are lines of it, and each time it opens the
   cursor is on POKéMON. One tile wider than Emerald's, with its own palette (`app/src/monotype/start_menu.c`).
-- **Quest log** (QUESTS in the start menu, or SELECT there): Next Step (a line for each step of the story and after the credits, `docs/STORY.md`), the mentor (always the next meeting, with its place and what for), Field Moves (each move's Badge, where its HM is), the trials (from the first one on), rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
-  (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands, and inside the League Next
-  Step names the next opponent and counts the Elite Four beaten.
+- **Quest log** (QUESTS in the start menu, or SELECT there): Next Step (a line for each step of the story and after the credits, `docs/STORY.md`), the mentor (always the next meeting, from Oldale to the goodbye
+  in Littleroot: who, where, when and what for; the order is in `GetMentorMeeting`, `mentor.c`), Field Moves (each move's Badge, where its HM is), the trials (from the first one on), rewards to collect, side quests (after Badge 8, Legends right under Next Step). One full page
+  (`app/src/monotype/quest_log.c`): the list with NEW, REWARD and DONE marks, the text of the chosen quest below. A trial's entry says where on the route or in the town its guardian stands. Before the League Next Step
+  shows the League's two counts, and inside the League it names the next opponent and counts the Elite Four beaten.
 - **Bag:** the Items pocket has 43 slots (30 before). They took the unused room after the bag in the save, so nothing else moved;
   an older save's bag is moved over once when it loads (`UpdateOldBagLayout`, `app/src/item.c`).
 - **TM pocket:** the move's type in a box of its colour, and in place of the bag's picture and the disc the whole party:
@@ -137,13 +151,15 @@ the game still waits for the owner's yes.
   starters open at Badge 5 (sooner if wild sooner), evolved ones with the stretch they are wild in or their level.
   Held items go back to the bag; a shiny or a legendary asks twice. **Petalburg's aide has a gift** for Dragon, Fairy,
   Fire, Ice and Steel, the types with the smallest teams at Roxanne: one Pokémon from the same list, without the families the
-  run is given later, for nothing, once, before the first Badge (`DoMonotypeGift`). It is not one of the nine, and Next Step tells of it. The list is written by
+  run is given later, for nothing, once, before the first Badge (`DoMonotypeGift`). It is not one of the nine. The list is written by
   `python3 app/dev_scripts/monotype_exchange.py`: rerun it after a change to types, evolutions or the wild tables.
 - **Pokédex rewards** every 25 caught, and a Master Ball for all of the
   type's kinds; **in-game trades** stay inside the type.
 - **Totem Den**, a small clearing of its own (map `TotemDen`) behind the gap in the trees at Route 118's west end, from
-  Badge 3, once a day: the totem in a ring of flowers and tall grass, the mentor (Hyper Training) near the entrance.
-  The den lies in shade, as Petalburg Woods does (the owner's pick), and the battle is drawn in tall grass.
+  Badge 3, once a day: the totem in a ring of flowers and tall grass, at the den's own level (Lv66 after the League), and
+  the mentor near the entrance, who does Hyper Training for a Bottle Cap (the list says where each stat stands, MAX or
+  its IV out of 31; picking a MAX stat goes back to the list). The den lies in shade, as Petalburg Woods does (the
+  owner's pick), and the battle is drawn in tall grass.
 - **DexNav** (R on the Pokédex list, on maps with wild
   Pokémon: elsewhere and in search results the hint is gone and R only buzzes; a box with nothing in it says
   "No wild Pokémon here." and the cursor passes over it). The Pokédex's **AREA** page marks the maps
@@ -156,9 +172,10 @@ the game still waits for the owner's yes.
 
 ## Bosses and balance
 - **A lost boss fight costs no money** (owner, Dec 26): Leaders, the rival, Wally, the villains' leaders and admins,
-  the League (by trainer class, `IsMonotypeBossClass`). The rival's Rustboro fight can be had again until won.
-- **The rival and Wally heal the team before every fight** (owner, Dec 28; `EventScript_RivalHealsParty`): each of
-  them is fought at full strength, wherever the road before left the team. Round 5's players had met the Route 110
+  the League (by trainer class, `IsMonotypeBossClass`). Every other loss costs what it does in the base game. The
+  rival's Rustboro fight can be had again until won.
+- **The rival and Wally heal the team before every fight** (owner, Dec 28; `EventScript_RivalHealsParty`, a jingle, no
+  words): each of them is fought at full strength, wherever the road before left the team. Round 5's players had met the Route 110
   rival at 79% HP and won 31% of first tries. The simulator starts those fights at full HP.
 - **Gyms** keep their type; team sizes 3/4/4/5/5/6/6/6. Spare pairs stand after each Leader's team (two for Norman
   and for Tate & Liza, four for Juan, three for the other five); the player's type decides which pair fills the first
@@ -228,8 +245,9 @@ the game still waits for the owner's yes.
 - **Maxie at the Space Center and Archie in the Seafloor Cavern** stand at the player's own level (team average 52 there): Maxie's team
   Lv51 to 52, Archie's 47 to 50, each with a second held item. At the old levels (ace 44) players won 99% of first tries.
   They stay easier than a Leader: about 85 to 90% of first tries.
-- **Levels after Badge 8**: legendary spots 50 to 55, their grunts 48 to 54, Maxie 53, Archie 55, Leader
-  rematches 60 (ace 62; up four on the owner's word, Dec 27: players arrive at Lv60 to 68), Victory Road 54 to 57, Wally 62, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 71, 70,
+- **Levels after Badge 8**: legendary spots 50 to 55 (Cave of Origin 50, Desert Ruins 51, Island Cave 52, Ancient
+  Tomb 53, Terra Cave 54, Marine Cave 55), their grunts 48 to 54, Maxie 53, Archie 55, Leader
+  rematches (six Pokémon, one per Leader a day) 60 (ace 62; up four on the owner's word, Dec 27: players arrive at Lv60 to 68), Victory Road 54 to 57, Wally 62 with a Mega, the rival 64 (lead 66), at Lilycove 40 (lead 42), Elite Four aces 67, 68, 71, 70,
   Wallace 72, each with a shift per type (20 of 20 beat Sidney at the first try; best Pokémon there 70, team average 65). The party is healed after each Elite Four room. **Calculated, not played:** by the game's experience formula, before the rematches went up, a team that does the shortest road
   (three spots, four rematches, six grunts) meets Sidney at Lv60 to 61 and Wallace at about 63; one that does
   everything meets Wallace at 66 to 67.
