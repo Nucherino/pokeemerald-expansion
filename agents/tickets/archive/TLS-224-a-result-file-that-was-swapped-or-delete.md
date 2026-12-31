@@ -3,7 +3,7 @@ id: TLS-224
 team: tools
 owner_team: engineering
 title: A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -40,6 +40,7 @@ with the branch's, not only its name. Reword the opening text. Remove the job's 
 - The stored round `audit-dec30-sim` still reads with `--check` as it does today.
 
 ## Decided
+2026-12-31: complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as e582b43d; not yet on dev (it lands with the next landing)
 
 
 ## Log
@@ -60,3 +61,6 @@ with the branch's, not only its name. Reword the opening text. Remove the job's 
 - 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (e582b43d): the code as reviewed at d5ab93e9, compared file by file, and its documents as accepted at a062a830
 - 2026-12-30, orchestrator: Tests on the merged state (e582b43d, in the orchestrator's own test checkout, Dec 30, started 22:48:50, ended 22:51:31 UTC): `cd agents/orchestrator/tests && python3 -m unittest test_aggregate test_run_job test_scheduler test_sim_jobs`: "Ran 229 tests in 161.274s", OK, exit code 0. The two stored rounds read as before this ticket: `aggregate.py audit-dec30-sim --check` exit code 0, `aggregate.py r4 --check` exit code 1 (its known gaps); nothing in the checkout changed. The four code files are the same as at the reviewed commit d5ab93e9 (compared blob by blob). Machine-dependent: the tests of test_scheduler and test_run_job that wait on a clock ran beside two builders and one other test run on four cores, and passed. Reference pages 0 differ, documents check clean, settings check five lines of 0 faults, 433 tickets with 0 faults.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit 3674d17555d6b513e86a224884418413754e06c1: QA of TLS-224 at e582b43d: ready; old and new collector compared on made-up rounds, the new one never says less; stored rounds read as before. Note: a link at a file only the branch's record names, with a hand-edited record here, is not faulted (as before). WHY: each claimed point holds against old and new on made-up rounds, and stored rounds read as before FINDINGS: [note] agents/orchestrator/aggregate.py, link check near line 275 and results_from_branch (714); docs/WORKFLOWS.md:946: A link at a result file that only the branch's record names, where the record here was changed by hand, is not a fault: the round reads complete. The old collector did the same, so no regression, but the sentence 'A link where a result file belongs ... is a fault' does not hold there.
+- 2026-12-31, orchestrator: The line above is QA's, in its own words (an agent of the QA seat that built and reviewed none of this, in a checkout of its own at 3674d175; the run from Dec 30, 23:54:31 UTC). Ready. Its one note (a link where a result file belongs is not faulted when only the branch's record names the file and the record here was changed by hand; the collector before did the same) makes one sentence of the commands document say more than the script does: logged on DOC-037.
+- 2026-12-31, orchestrator: review to complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as e582b43d; not yet on dev (it lands with the next landing)

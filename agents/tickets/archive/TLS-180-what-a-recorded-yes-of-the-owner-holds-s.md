@@ -3,7 +3,7 @@ id: TLS-180
 team: tools
 owner_team: engineering
 title: What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -52,6 +52,7 @@ One of three, as the owner chooses:
 - The guide to escalation (`docs/ops/how-to/14-escalate-owner-gated-work.md`) names the way back.
 
 ## Decided
+2026-12-31: complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 1c180c82; not yet on dev (it lands with the next landing)
 
 
 ## Log
@@ -71,3 +72,7 @@ One of three, as the owner chooses:
 - 2026-12-30, orchestrator: implementing to testing. merged as 1c180c82 (code as reviewed at efb5bdb2, documents as reviewed at 7d0da186); its tests run on the merged state
 - 2026-12-30, orchestrator: Tests on the merged state, in the orchestrator's own test checkout at 1c180c82: test_tickets with test_reference from 21:51:36 to 21:52:09 (Ran 123 tests in 32.198s, OK; beside four real emulators of the landing's story part); in the main checkout at the merge: `ticket.py check` 429 tickets, 0 faults; `reference.py --check` 6 reference pages checked, 0 differ; `tests/docs_check.py` 83 documents checked, 0 missing paths, 0 stale commands. Each of the five code files is byte for byte the reviewed commit's (efb5bdb2). From here on this repository's own tickets live under the new rule: paths and tests are set before a yes is recorded.
 - 2026-12-30, orchestrator: testing to review. its tests passed on the merged state; QA reads it next
+- 2026-12-31, code-reviewer: verdict accept for commit 3674d17555d6b513e86a224884418413754e06c1: Look at the later changes under TLS-180's paths at 3674d175: accept; only a guard hash of its own changed (TLS-217); 126 unit tests, ticket check and reference check pass; held fields, shrinking paths and unyes behave as accepted in a made-up folder. WHY: TLS-217, TLS-131 and TLS-234 only add beside it; the one altered line of its own is a guard hash, and its refusals and unyes behave as before.
+- 2026-12-31, qa-release: verdict ready for commit 3674d17555d6b513e86a224884418413754e06c1: QA of TLS-180 at 1c180c82: ready; under a yes title, tests and added paths are refused with the file unchanged, unyes works as described, nothing else newly allowed in 14,400 random steps; note: a ticket in review whose path another builds cannot go back. WHY: held fields and unyes behave as claimed, and nothing else refused before is allowed now FINDINGS: [note] agents/tickets/ticket.py, unyes() (the refusal for implementing, testing, review); docs/ops/how-to/14-escalate-owner-gated-work.md, Rollback: A ticket in review whose paths another ticket is now building cannot be moved back, so its yes cannot be taken back until the other leaves. The unyes refusal names 'move ID implementing', which is then refused, and guide 14 gives that way without the exception. TLS-180's Log and TLS-229 name only a ticket held from implementing: TLS-229 should cover review too.
+- 2026-12-31, orchestrator: The two lines above are a reviewer's look at what later merges changed under this ticket's paths, and QA's, each in its own words (agents that built and reviewed none of this, in checkouts of their own at 3674d175; the run from Dec 30, 23:54:31 UTC). Accept and ready. QA's note (a ticket in review whose path another ticket is building cannot be moved back, so its yes cannot be taken back until the other has left; the refusal names a move that is then refused) is logged on TLS-229, which changes `unyes` next.
+- 2026-12-31, orchestrator: review to complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 1c180c82; not yet on dev (it lands with the next landing)

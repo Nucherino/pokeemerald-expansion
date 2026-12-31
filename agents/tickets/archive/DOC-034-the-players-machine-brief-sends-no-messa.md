@@ -3,7 +3,7 @@ id: DOC-034
 team: docs
 owner_team: engineering
 title: The players' machine brief sends no message, and the pool brief says what to do when a push is refused
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -41,6 +41,7 @@ its own session. Step 4 names what follows a refused push. Nothing about how pla
 - No script, test or setting changes; the tools' tests that read the brief pass unchanged.
 
 ## Decided
+2026-12-31: complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 28055ff5; not yet on dev (it lands with the next landing)
 
 
 ## Log
@@ -62,3 +63,7 @@ its own session. Step 4 names what follows a refused push. Nothing about how pla
 - 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (28055ff5: the four files byte for byte as reviewed at 13f949e5 of the ticket's branch)
 - 2026-12-30, orchestrator: Checks on the merged state (the orchestrator, Dec 30): at 28055ff5 in the main checkout `tests/docs_check.py`: 83 documents, 0 missing paths, 0 stale commands; `check_config.py`: five lines, each 0 faults; `reference.py --check`: 6 pages, 0 differ; `ticket.py check`: 432 tickets, 0 faults; the evidence check: 0 changed or missing. In a checkout of its own at the same commit, ended 22:37 UTC, beside one reviewer's tests: `python3 tests/tools_check.py`: 'Ran 167 tests in 56.724s', 'OK (skipped=4)', exit 0 (the writers' worktrees, made from an older commit, ran 157 tests with 3 skipped). Machine-dependent: the skipped tests are those that need a state of the machine. QA has not read it yet.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-31, code-reviewer: verdict accept for commit 3674d17555d6b513e86a224884418413754e06c1: Look at the later changes under DOC-034's paths at 3674d175: accept; no added sentence sends a message, starts a session or calls a connector tool; its points still hold. Note: TLS-133's 'NO BACKUP ... report the line' names no next action. WHY: The later additions send no message and call no connector tool, and each of its points still holds. FINDINGS: [note] agents/players/fleet_machine.md, lines 44-45 (step 3, added by fd3713b4, TLS-133): 'With NO BACKUP there ... report the line, as a new keeper refuses too' names no next action. DOC-034's opening rule says to report and 'then do what that sentence says next', and the other reports in the brief say to go on, wait or stop. The likely reading is to go on looking after the games. It sends no message and makes no DOC-034 point untrue.
+- 2026-12-31, qa-release: verdict ready for commit 3674d17555d6b513e86a224884418413754e06c1: QA of DOC-034 at 28055ff5: ready; no path in the three briefs ends in a message or a connector tool; the tests that play their commands pass (not tried on a real machine). Note: no test reads a brief's text, the tests play their own copy of the commands. WHY: no path in the three briefs sends a message or calls a connector tool, and the tests that play their commands pass FINDINGS: [note] agents/orchestrator/tests/test_gate_parts.py, test_scheduler.py, test_run_job.py: No test reads a brief's text: they play their own copy of the commands, so a wrong edit of a brief's command would not fail them. 'The tools' tests that read the briefs pass' means no more than that.
+- 2026-12-31, orchestrator: The two lines above are a reviewer's look at what later merges changed under this ticket's paths, and QA's, each in its own words (agents that built and reviewed none of this, in checkouts of their own at 3674d175; the run from Dec 30, 23:54:31 UTC). Accept and ready. The reviewer's note (step 3 of the players' machine brief names no next action after 'report the line') is handed to the writer of TLS-157's documents, who changes that brief today. QA's note stands as a limit: no test reads a brief's text; the tests play their own copy of the commands, and no brief has been followed on a real machine since the change (the next landing's checks run on the orchestrator's machine: see TLS-131's Log).
+- 2026-12-31, orchestrator: review to complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 28055ff5; not yet on dev (it lands with the next landing)

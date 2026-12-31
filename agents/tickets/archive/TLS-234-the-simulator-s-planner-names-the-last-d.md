@@ -3,7 +3,7 @@ id: TLS-234
 team: tools
 owner_team: engineering
 title: The simulator's planner names the last day of the owner's yes, and the stored replay follows
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -48,6 +48,7 @@ this carries the rule of TLS-131 into the tool that writes the yes.
   writes no file.
 
 ## Decided
+2026-12-31: complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 47e1458f; not yet on dev (it lands with the next landing)
 
 
 ## Log
@@ -67,3 +68,6 @@ this carries the rule of TLS-131 into the tool that writes the yes.
 - 2026-12-30, orchestrator: implementing to testing. merged on the audit's branch as 47e1458f (one commit: the code as reviewed at 7e2d0127, the regenerated commands page, and its documents as accepted at 63da7115 of the integration branch), right after TLS-131 (bd39248d); its tests run on the merged state now
 - 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at 47e1458f): the ticket's three test files are part of the whole folder's run there (`python3 -m unittest discover -s agents/orchestrator/tests`: Ran 788 tests in 503.463s, OK, Dec 30, 23:43:33 to 23:51:57 UTC); `python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json`: exit code 0, 35 lines, 'TICKET: sim-fire failed 1 times (the slot was lost) and is stopped: open a ticket for it.', last line 'end: 3 jobs: 0 waiting, 1 assigned, 0 running, 1 done, 1 stopped' (23:52 UTC). The merged files are the same blobs as the reviewed ones (7e2d0127 for the three code files; the integration tip 63da7115 for the documents and the generated page). `reference.py --check` 0 differ; docs, settings, ticket and evidence checks clean.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit 3674d17555d6b513e86a224884418413754e06c1: QA of TLS-234 at 47e1458f: ready; three yes options or none, no plan for a bad yes, 15 failures on the old planner, replay exit 0 in 35 lines. Open: a failed job cannot be planned again by the planner, and no test runs lost-slot.json as stored. WHY: All three yes options or none, no plan file for a bad yes, the replay runs, and the planner does not import the simulator FINDINGS: [note] agents/orchestrator/tests/test_sim_jobs.py and lost-slot.json: '15 of its tests fail' is 15 failures counting subtests, in 4 of the 13 test methods. Older tests are as strict as before (yes now dated 2026-12-30 with a last day, made-up clock, digest written where `add` would). lost-slot.json changes the three yeses' `until` and also its 'about' sentence.
+- 2026-12-31, orchestrator: The line above is QA's, in its own words (an agent of the QA seat that built and reviewed none of this, in a checkout of its own at 3674d175; the run from Dec 30, 23:54:31 UTC). Ready. Its two open points are TLS-131's (2) and (4): a failed share cannot be planned again by the planner (a follow-up ticket), and no test runs the stored example as stored (TLS-216's builder).
+- 2026-12-31, orchestrator: review to complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 47e1458f; not yet on dev (it lands with the next landing)

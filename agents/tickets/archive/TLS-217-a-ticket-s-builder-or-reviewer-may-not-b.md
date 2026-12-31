@@ -3,7 +3,7 @@ id: TLS-217
 team: tools
 owner_team: engineering
 title: A ticket's builder or reviewer may not be the QA seat
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -44,6 +44,7 @@ It adds a refusal to the ticket tool: the owner's yes.
 - `ticket.py check` gives 0 faults on the repository; no move that was refused before is allowed.
 
 ## Decided
+2026-12-31: complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 20dc63f3; not yet on dev (it lands with the next landing)
 
 
 ## Log
@@ -65,3 +66,6 @@ It adds a refusal to the ticket tool: the owner's yes.
 - 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (20dc63f3: the code as reviewed at ce2c704b and the documents as reviewed at 0efd28cd and de4be475; the four code files compared byte for byte with the reviewed commit, the twelve merged files as at the integration branch's tip)
 - 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at 20dc63f3, Dec 30, from 22:22 UTC, beside three builders): `cd agents/orchestrator/tests && python3 -m unittest test_tickets test_reference`: 'Ran 126 tests in 23.796s', 'OK', exit 0. On the same commit: `ticket.py check`: 431 tickets, 0 faults (the main checkout's tool is the merged one from here on); `reference.py --check`: 6 pages, 0 differ; `tests/docs_check.py`: 83 documents, 0 missing paths, 0 stale commands; `check_config.py`: five lines, each 0 faults; the evidence check: 0 changed or missing. Nothing machine-dependent in these tests. QA has not read it yet.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit 3674d17555d6b513e86a224884418413754e06c1: QA of TLS-217 at 20dc63f3: ready; set, complete and check treat the QA seat as the guide says, hand-written seats included, nothing refused before is allowed, its 3 new tests fail on the old tool, quoted lines match the tool. WHY: the QA seat is refused as the guide says, and nothing is newly allowed
+- 2026-12-31, orchestrator: The line above is QA's, in its own words (an agent of the QA seat that built and reviewed none of this, in a checkout of its own at 3674d175; the run from Dec 30, 23:54:31 UTC). Ready, nothing to decide.
+- 2026-12-31, orchestrator: review to complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 20dc63f3; not yet on dev (it lands with the next landing)

@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (361)
+## Complete (370)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -25,13 +25,17 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-121](archive/TLS-121-a-pool-machine-takes-the-approval-and-th.md) | tools | engineering | A pool machine takes the approval and the kinds from dev, and a refused second run writes no record | high | 1 | normal |  | coder-16 | code-reviewer |
 | [TLS-127](archive/TLS-127-the-locks-do-not-take-a-stranger-for-a-j.md) | tools | engineering | The locks do not take a stranger for a job's program, and end every program of a job | high | 1 | hard |  | senior-coder-2 | code-reviewer |
 | [TLS-129](archive/TLS-129-a-players-job-that-does-not-start-is-not.md) | tools | engineering | A players job that does not start is not recorded as done | high | 1 | small |  | coder-98 | code-reviewer |
+| [TLS-131](archive/TLS-131-a-paid-job-is-not-started-a-second-time.md) | tools | engineering | A paid job is not started a second time by itself, and its yes has an end | high | 1 | normal | **yes** 2026-12-30 | coder-179 | code-reviewer |
 | [TLS-132](archive/TLS-132-one-game-has-a-bound-and-a-second-launch.md) | tools | engineering | One game has a bound, and a second launcher does not pay for the same games | high | 1 | hard | **yes** 2026-12-30 | senior-coder-5 | code-reviewer |
+| [TLS-133](archive/TLS-133-a-replaced-machine-does-not-overwrite-sa.md) | tools | engineering | A replaced machine does not overwrite saved games, and a backup that fails is seen | high | 1 | normal |  | coder-187 | code-reviewer |
 | [TLS-147](archive/TLS-147-the-gate-does-not-write-over-a-check-s-r.md) | tools | engineering | The gate does not write over a check's record that the branch already holds | high | 1 | normal |  | coder-31 | code-reviewer |
 | [TLS-164](archive/TLS-164-the-seat-probe-passes-no-seat-whose-sear.md) | tools | engineering | The seat probe passes no seat whose search answered with an error, and reads a name however it is spelled | high | 1 | small |  | coder-27 | code-reviewer |
 | [TLS-189](archive/TLS-189-the-page-of-the-gate-s-checks-names-a-gu.md) | tools | engineering | The page of the gate's checks names a guarded file that is not there without saying it exists | high | 1 | small |  | coder-80 | code-reviewer |
 | [TLS-200](archive/TLS-200-the-lock-test-s-list-of-a-job-kind-s-set.md) | tools | engineering | The lock test's list of a job kind's settings knows `reads` | high | 1 | small |  | coder-122 | code-reviewer |
 | [TLS-205](archive/TLS-205-the-spending-approval-covers-the-one-kin.md) | tools | engineering | The spending approval covers the one kind of simulator job the owner approved | high | 1 | small | **yes** 2026-12-30 | coder-161 | code-reviewer |
 | [TLS-212](archive/TLS-212-a-command-that-works-through-a-folder-on.md) | tools | engineering | A command that works through a folder: one rule in the teams' guide and in every role file | high | 1 | small | **yes** 2026-12-30 | coder-173 | code-reviewer |
+| [TLS-213](archive/TLS-213-no-script-imports-the-simulator-s-file-i.md) | tools | engineering | No script imports the simulator's file: importing it starts the simulator | high | 1 | small |  | coder-181 | code-reviewer |
+| [TLS-234](archive/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  | coder-189 | code-reviewer |
 | [TLS-171](archive/TLS-171-a-verdict-names-the-commit-it-is-about-a.md) | tools | engineering | A verdict names the commit it is about, and the tool shows a closed ticket whose files changed afterwards | normal | 3 | normal |  | coder-63 | code-reviewer |
 | [DOC-021](archive/DOC-021-a-page-is-listed-when-a-file-it-names-ch.md) | docs | engineering | A page is listed when a file it names changed after it | normal | 2 | normal |  | coder-53 | code-reviewer |
 | [TLS-117](archive/TLS-117-the-orchestrator-s-own-turns-are-counted.md) | tools | engineering | The orchestrator's own turns are counted with the agents' | normal | 2 | normal |  | coder-6 | code-reviewer |
@@ -41,6 +45,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-169](archive/TLS-169-the-check-machines-script-reads-a-later.md) | tools | engineering | The check machines' script reads a later record of the same name | normal | 2 | normal |  | coder-41 | code-reviewer |
 | [TLS-174](archive/TLS-174-a-change-to-a-file-the-settings-check-sc.md) | tools | engineering | A change to a file the settings check scans asks for the settings check | normal | 2 | small |  | coder-118 | code-reviewer |
 | [TLS-175](archive/TLS-175-the-settings-check-reads-a-committed-loc.md) | tools | engineering | The settings check reads a committed local settings file too | normal | 2 | small |  | coder-84 | code-reviewer |
+| [TLS-180](archive/TLS-180-what-a-recorded-yes-of-the-owner-holds-s.md) | tools | engineering | What a recorded yes of the owner holds still: the title, the paths and the tests, and how a yes is taken back | normal | 2 | small | **yes** 2026-12-30 | coder-177 | code-reviewer |
 | [TLS-191](archive/TLS-191-the-guard-over-the-build-files-names-app.md) | tools | engineering | The guard over the build files names `app/makefile` too | normal | 2 | small |  | coder-108 | code-reviewer |
 | [TLS-193](archive/TLS-193-the-settings-check-a-linked-claude-folde.md) | tools | engineering | The settings check: a linked `.claude` folder, hooks in a role file's head, and a key written another way | normal | 2 | normal | **yes** 2026-12-30 | coder-162 | code-reviewer |
 | [TLS-195](archive/TLS-195-the-evidence-check-a-stored-file-on-disk.md) | tools | engineering | The evidence check: a stored file on disk that cannot be read, and the guides' line for an unreadable packed-refs | normal | 2 | small |  | coder-146 | code-reviewer |
@@ -93,6 +98,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-196](archive/TLS-196-the-ticket-check-names-an-archived-ticke.md) | tools | engineering | The ticket check names an archived ticket it cannot read, and goes on | normal | 1 | small |  | coder-110 | code-reviewer |
 | [TLS-199](archive/TLS-199-the-guard-over-the-build-files-names-the.md) | tools | engineering | The guard over the build files names the make files the build includes and runs in other folders | normal | 1 | small |  | coder-166 | code-reviewer |
 | [TLS-206](archive/TLS-206-a-top-up-is-refused-unless-it-runs-in-th.md) | tools | engineering | A top-up is refused unless it runs in the simulator's controlled mode | normal | 1 | small |  | coder-169 | code-reviewer |
+| [TLS-217](archive/TLS-217-a-ticket-s-builder-or-reviewer-may-not-b.md) | tools | engineering | A ticket's builder or reviewer may not be the QA seat | normal | 1 | small | **yes** 2026-12-30 | coder-183 | code-reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
 | [DOC-028](archive/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |
@@ -112,6 +118,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-029](archive/DOC-029-the-reviewer-s-role-file-says-which-verd.md) | docs | documentation | The reviewer's role file says which verdict a change outside the ticket's paths gets | low | 1 | small |  | doc-keeper-53 | code-reviewer |
 | [DOC-031](archive/DOC-031-two-sentences-of-docs-workflows-md-that.md) | docs | engineering | Two sentences of `docs/WORKFLOWS.md` that QA found inexact | low | 1 | small |  | doc-keeper-82 | code-reviewer |
 | [DOC-032](archive/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 | code-reviewer |
+| [DOC-034](archive/DOC-034-the-players-machine-brief-sends-no-messa.md) | docs | engineering | The players' machine brief sends no message, and the pool brief says what to do when a push is refused | low | 1 | small |  | doc-keeper-136 | code-reviewer |
 | [TLS-138](archive/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  | coder-94 | code-reviewer |
 | [TLS-146](archive/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 | code-reviewer |
 | [TLS-148](archive/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  | coder-82 | code-reviewer |
@@ -124,6 +131,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-182](archive/TLS-182-after-a-withdrawal-the-queue-takes-new-j.md) | tools | engineering | After a withdrawal the queue takes new jobs again, and a withdrawal it cannot do refuses in one line | low | 1 | small |  | coder-69 | code-reviewer |
 | [TLS-201](archive/TLS-201-the-page-of-the-queue-shows-each-kind-s.md) | tools | engineering | The page of the queue shows each kind's `commit` and `reads` | low | 1 | small |  | coder-128 | code-reviewer |
 | [TLS-202](archive/TLS-202-the-animation-sheet-s-before-four-inputs.md) | tools | engineering | The animation sheet's "before": four inputs that end badly or mislead | low | 1 | small |  | coder-140 | code-reviewer |
+| [TLS-215](archive/TLS-215-the-guard-over-the-build-s-files-the-dat.md) | tools | engineering | The guard over the build's files: the data file and the scripts that the build turns into rules or runs | low | 1 | small | **yes** 2026-12-30 | coder-175 | code-reviewer |
+| [TLS-224](archive/TLS-224-a-result-file-that-was-swapped-or-delete.md) | tools | engineering | A result file that was swapped or deleted is named in the round's faults, and a branch given twice is read once | low | 1 | small |  | coder-185 | code-reviewer |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |
 | [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | balance | Wallace is won 92% of first tries, target 70 to 75 |  | 118 | normal | **yes** |  |  |

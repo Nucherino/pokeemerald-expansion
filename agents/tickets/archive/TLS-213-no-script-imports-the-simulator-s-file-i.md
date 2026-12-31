@@ -3,7 +3,7 @@ id: TLS-213
 team: tools
 owner_team: engineering
 title: No script imports the simulator's file: importing it starts the simulator
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: no
@@ -48,6 +48,7 @@ changes.
   clean.
 
 ## Decided
+2026-12-31: complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as ef047c24; not yet on dev (it lands with the next landing)
 
 
 ## Log
@@ -69,3 +70,7 @@ changes.
 - 2026-12-30, orchestrator: implementing to testing. merged onto the audit branch as one commit (ef047c24: the code as reviewed at 92176728 and the tests' guide's row as reviewed at c523361c; each of the three files compared byte for byte with its reviewed commit)
 - 2026-12-30, orchestrator: Tests on the merged state (the orchestrator, in a checkout of its own at ef047c24, Dec 30, 22:14:15 to 22:15:55 UTC, beside the four real emulators of a landing's story part and three builders): `python3 tests/tools_check.py`: 'Ran 167 tests in 100.532s', 'OK (skipped=4)', exit 0. On the same commit: `python3 tests/docs_check.py`: 83 documents checked, 0 missing paths, 0 stale commands; `reference.py --check`: 0 differ; `check_config.py`: five lines, each 0 faults; the evidence check: 0 changed or missing; `ticket.py check`: 0 faults. Machine-dependent: the four skipped tests (they need an emulator's own files or a tool this machine lacks; QA names them). QA has not read it yet.
 - 2026-12-30, orchestrator: testing to review.
+- 2026-12-31, code-reviewer: verdict accept for commit 3674d17555d6b513e86a224884418413754e06c1: Look at the later changes under TLS-213's paths at 3674d175: accept; TLS-133 adds tests elsewhere in tools_check.py, SimulatorImports is unchanged and its 10 tests pass, sim.py is unchanged, the whole tools check ran 178 tests OK (skipped=4). WHY: TLS-133 changed tools_check.py elsewhere; the SimulatorImports class and what it uses are unchanged and it runs.
+- 2026-12-31, qa-release: verdict ready for commit 3674d17555d6b513e86a224884418413754e06c1: QA of TLS-213 at ef047c24: ready; the made-up imports are faulted with name and line, the repository gives none, sim.py unchanged, 8 of 10 new tests fail without the check; note: a mock.patch("sim.x") target imports the file and is neither flagged nor named. WHY: the accepted import forms are faulted, the repository is clean and sim.py is unchanged FINDINGS: [note] tests/tools_check.py, the comment 'What it cannot see' and import_lines (above class SimulatorImports): A string target of mock.patch imports the module, so mock.patch("sim.main") or mock.patch("agents.sim.sim.finish") in a test would start the simulator. The check does not flag it and its list of blind spots does not name it, while the simulator's guide says the check faults a file that imports it. builtins.exec("import sim") also passes. No such line is in the repository today. Name these in the limits, or read them.
+- 2026-12-31, orchestrator: The two lines above are a reviewer's look at what later merges changed under this ticket's paths, and QA's, each in its own words (agents that built and reviewed none of this, in checkouts of their own at 3674d175; the run from Dec 30, 23:54:31 UTC). Accept and ready. QA's note (a string target of mock.patch, or an exec of an import line, imports the simulator's file and is neither faulted nor named among the check's limits; no such line is in the repository) gets a small follow-up ticket. The tools' check skips four tests in a checkout without a build and three in a built one: both counts are right.
+- 2026-12-31, orchestrator: review to complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as ef047c24; not yet on dev (it lands with the next landing)

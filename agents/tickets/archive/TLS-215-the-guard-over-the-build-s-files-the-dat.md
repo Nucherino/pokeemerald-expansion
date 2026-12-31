@@ -3,7 +3,7 @@ id: TLS-215
 team: tools
 owner_team: engineering
 title: The guard over the build's files: the data file and the scripts that the build turns into rules or runs
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -40,6 +40,7 @@ scripts (not the music list); or nothing changes and the limit stays written in 
 - No path asks for fewer checks or guards than before.
 
 ## Decided
+2026-12-31: complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 07fd1d0f; not yet on dev (it lands with the next landing)
 
 
 ## Log
@@ -60,3 +61,6 @@ scripts (not the music list); or nothing changes and the limit stays written in 
 - 2026-12-30, orchestrator: implementing to testing. merged as 07fd1d0f (code as reviewed at d0806baf, documents as reviewed at 7d0da186); its tests run on the merged state
 - 2026-12-30, orchestrator: Tests on the merged state, in the orchestrator's own test checkout at 1c180c82 (this ticket's merge 07fd1d0f and TLS-180's on top; no file of this ticket's paths differs between the two): the three test files of the ticket's tests line ran in two commands, test_reference with test_tickets from 21:51:36 to 21:52:09 (Ran 123 tests in 32.198s, OK) and test_routing, test_pre_push and test_gate_parts from 21:52:09 to 21:56:32 (Ran 114 tests in 263.622s, OK), both beside four real emulators of the landing's story part and a load above 10; `reference.py --check`: 6 reference pages checked, 0 differ. Each of the three code files is byte for byte the reviewed commit's (d0806baf).
 - 2026-12-30, orchestrator: testing to review. its tests passed on the merged state; QA reads it next
+- 2026-12-31, qa-release: verdict ready for commit 3674d17555d6b513e86a224884418413754e06c1: QA of TLS-215 at 07fd1d0f: ready; 9 build scripts gain gate-inputs, midi.cfg left out as chosen, no path loses a check or guard (33,756 tracked, 252 made-up), its 4 new tests fail on the old table, the changed documents match the table. WHY: the guard gains exactly the build's 9 other scripts, nothing loses a check or guard, and the limit is written NOT CHECKED (the whole group): The whole orchestrator test folder (the orchestrator's 788 tests) was not rerun, and test_locks.py was not run. Nothing was built and no emulator was used: the list of build scripts comes from the make files. The gate itself was only listed (--list), not run or tried with --gate. The builders' own counts (2,992 and 21,936 made-up cases) were not reproduced; I made my own comparison. The Real class of test_tickets was left out of the old-against-new runs. The other five files under the test-folders guard belong to other QA agents. The changes in tests/tools_check.py from TLS-133 I read for the guard sentence but did not judge. The later edits of TLS-131 and TLS-234 to shared pages I did not judge beyond reference.py --check and docs_check. Known limits left out of the findings because they are decided or ticketed: the pre_push.py opening text (TLS-207), a standard-library name beside the palettes script (TLS-230), the tools check not running for every script (TLS-231), the unyes traceback on a damaged status (TLS-229), and QA-seat names such as 'qa-release-v2' or two names in one value.
+- 2026-12-31, orchestrator: The line above is QA's, in its own words (an agent of the QA seat that built and reviewed none of this, in a checkout of its own at 3674d175; the run from Dec 30, 23:54:31 UTC). Ready, nothing to decide.
+- 2026-12-31, orchestrator: review to complete. QA: ready at 3674d175, no must-fix in the change; its reviewer's verdict counts for that commit; merged on the audit branch as 07fd1d0f; not yet on dev (it lands with the next landing)
