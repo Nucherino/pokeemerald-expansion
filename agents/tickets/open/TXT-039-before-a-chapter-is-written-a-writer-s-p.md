@@ -3,7 +3,7 @@ id: TXT-039
 team: text
 owner_team: player-experience
 title: Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene
-status: testing
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -65,3 +65,5 @@ Other ways: leave it to each ticket's reviewer (that is how the green lines stay
 - 2026-12-31, coder-2: built on t/TXT-039 as 41dde966: agents/teams/text-voices.md (rival, family, Birch, villains, grunts, Wallace, Steven, 8 Leaders, the League's four, 18 mentors, six other rows; 100 quoted lines found by script; the audit's praise counts left off because not counted again), linked from text.md; agents/teams/base_lines.py with a case in tools_check and its command in WORKFLOWS. The script on three maps with --base: SootopolisCity 43 of Emerald's and 7 of the hack's, MtPyre_Summit 22 and 3, LilycoveCity 36 and 18. tools_check 255 tests (4 skipped), docs_check 0 missing, check_config 0 faults, the orchestrator's tests 984. No build.
 - 2026-12-31, orchestrator: implementing to testing.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-3' (it was '-').
+- 2026-12-31, code-reviewer-3: verdict fix for commit 41dde966db819a10222443537b3a4cc7eab6cd6c: fix. Must-fix: text-voices.md line 184 states 'a second arc after Juan, with the dismissed admins as villains' as settled; the owner set that arc aside the same evening, so only 'direction B' stays. Should-fix: lines 44 to 48, the cackle list reads as complete though Emerald's Fufufu also stands around Archie's rewritten speech in SeafloorCavern_Room9; line 55 cuts a quote in mid-sentence; base_lines.py line 87 calls every text the hack's when the base lacks the map, without a word; the tools_check case near line 2570 would pass if the 'named elsewhere' part were lost. Held: all quotes found, attributions and both corrections (Maxie's Fufufu at Mt. Chimney and the Space Center), the box and cost claims, the script's marks on 87 texts, no writes, standard library only; tools_check and docs_check clean.
+- 2026-12-31, orchestrator: testing to implementing. the reviewer's must-fix point
