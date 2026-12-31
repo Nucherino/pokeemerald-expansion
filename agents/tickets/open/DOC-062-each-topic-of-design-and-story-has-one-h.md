@@ -3,7 +3,7 @@ id: DOC-062
 team: docs
 owner_team: documentation
 title: Each topic of design and story has one home before the campaign is rewritten
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The engineering lead (bugs, docs), round ideas-1
 evidence: agents/results/ideas-1/audit/docs-for-the-design-phase.md, 'Said in two places' and finding 10; agents/results/ideas-1/campaign-brief.md, 'What must be rewritten at the least'; docs/STORY.md, line 104; agents/results/ideas-1/review-engineering.md; agents/results/ideas-1/qa-balance-and-engineering.md
 depends_on: -
 paths: docs/DESIGN.md, docs/STORY.md, docs/README.md
-assignee: -
+assignee: doc-keeper-2
 reviewer: -
 tests: python3 tests/docs_check.py; a search for each of the twelve topics finds its numbers on one of the two pages only
 tokens: 0
@@ -46,3 +46,5 @@ docs/README.md says which page owns what: DESIGN.md the rules and the numbers, S
 - 2026-12-31, the orchestrator: tests set to 'python3 tests/docs_check.py; a search for each of the twelve topics finds its numbers on one of the two pages only' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2026-12-31, the orchestrator: assignee set to 'doc-keeper-2' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing.
