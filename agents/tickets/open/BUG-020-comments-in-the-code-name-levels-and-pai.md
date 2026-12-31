@@ -3,7 +3,7 @@ id: BUG-020
 team: bugs
 owner_team: engineering
 title: Comments in the code name levels and pairs the game no longer has
-status: testing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -50,3 +50,6 @@ The comments only; no number changes. The tables of levels that a longer campaig
 - 2026-12-31, orchestrator: testing to implementing. the reviewer's two should-fix findings go back to the builder
 - 2026-12-31, coder-4: Second commit 981bcd01: the reviewer's four points put right (monotype.c:310 and 324-325, data/bosses.h:111-112, data/legendary_spots.h:32), comments only; the ROM's sum unchanged (015f9ed3), Monotype tests 157/157. The words 'halved after that script wrote them' keep the old comment's claim, which was not verified.
 - 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, code-reviewer: verdict accept for commit 8c557dad5732dd15e7a84ed8718542ec674c0986: accept (commit 981bcd01, the ticket's whole change). Both should-fix findings are answered. Only comment lines changed (4/4, 2/2, 1/1); the ROM, rebuilt after the last edit, has SHA-1 015f9ed3b7783a2c8a3d083925d49304634591b3, and the tree is clean. data/bosses.h:111-112: keep it; it gives the reason for the warning, docs/DESIGN.md:236 says the same, and rival_shift.py does write those five League rows; the halving itself could not be checked (the history starts Dec 28 with the comment already there). Note, monotype.c:310: "not the aces" overstates it, since 25, 33, 34, 42 and 50 equal the aces; "not always the aces" would be exact; it does not block. monotype.c:324-327 and legendary_spots.h:32 are true and agree with the code. For the merge: docs/DESIGN.md:236 says "a few types" meet a League member above the next, but by the sum of base aces and shifts it is 15 of 18. Not checked: no rebuild of my own, no make check, no emulator or story check.
+- 2026-12-31, orchestrator: merged as one commit, 8c557dad57 (4 files); checks passed before it: python3 tests/docs_check.py.
+- 2026-12-31, the orchestrator: testing to review.
