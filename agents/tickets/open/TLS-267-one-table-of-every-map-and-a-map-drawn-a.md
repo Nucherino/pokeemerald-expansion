@@ -3,7 +3,7 @@ id: TLS-267
 team: tools
 owner_team: art
 title: One table of every map, and a map drawn as a picture
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: `agents/teams/maps.md` ("No script puts them in one table yet, and non
 depends_on: -
 paths: agents/orchestrator/map_table.py, agents/orchestrator/tests/test_map_table.py, agents/teams/maps.md
 assignee: coder
-reviewer: -
+reviewer: code-reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_map_table
 tokens: 0
 ---
@@ -51,3 +51,8 @@ out of reach, taken in the emulator from a saved game by a script.
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing. built today on the owner's yes, in a worktree of its own
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 6633666dbea4c7bab66edf8640594769ffb324f8: The games column is now described as a floor in the script's opening text, entered's docstring and maps.md, and the merged wild lists are said. Columns matched the sources on all 519 maps; pictures and app/ refusals held.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. The first look (12:56 UTC) had one must-fix: the count of games was described as maps entered, and it misses maps only walked through. The orchestrator typed the reviewer's words in, and at the merge 'a tool call' for 'a step', as the reviewer's last note asks.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
