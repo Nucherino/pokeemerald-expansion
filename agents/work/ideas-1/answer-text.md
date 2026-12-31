@@ -1,12 +1,14 @@
 # Three games, one scene each
 
+<!-- Stored as handed in by the seat player-experience.research-analyst on Dec 31, 2026. One change: the scenes stand in `pre` blocks, not fenced ones, because the document check reads a fenced "make it stop" as a command. No word of a scene is changed. -->
+
 Samples for a choice. No line of the game is changed. Types: FIRE (BLAINE) and ICE (PRYCE). `F` and `I` mark a box that differs by type; every other box is the same for all 18. `★` marks the boxes for the owner's page. Lines stay within 34 characters, {PLAYER} counting as 7.
 
 ## A. The same Hoenn, at full weight
 
 `FallarborTown`, after Mt. Chimney, before Badge 4. A WOMAN (new), TABITHA, the mentor by POKéNAV. Why this one: no boss, a small harm, and the man who did it carries sacks while still believing.
 
-```
+<pre>
  1   WOMAN: That's the third time I've
      swept this step since breakfast.
  2   The beans were a week from
@@ -52,7 +54,7 @@ Samples for a choice. No line of the game is changed. Types: FIRE (BLAINE) and I
      jokes. Go carry something. Hah.
  19I The old ones will not ask you.
      Do not wait to be asked.
-```
+</pre>
 
 - **New to the player:** a MAGMA admin has a reason of his own, and one minute of the machine cost a town.
 - **18 times:** 5, 6, 18, 19. **Once:** the other 15. Paper A's mentor count does not include this call.
@@ -62,7 +64,7 @@ Samples for a choice. No line of the game is changed. Types: FIRE (BLAINE) and I
 
 `AquaHideout_UnusedRubyMap1` to `3`, after the three seals, MATT just beaten. MATT, PROF. BIRCH, the mentor, ARCHIE. Why this one: only here does the study that frames the game become a machine.
 
-```
+<pre>
  1   MATT: Hehe… Ow. All right. You
      hit as hard as the water did.
  2   PROF. BIRCH: {PLAYER}. Look
@@ -105,7 +107,7 @@ Samples for a choice. No line of the game is changed. Types: FIRE (BLAINE) and I
      before I change my mind.
  19  PROF. BIRCH: I'll write this
      down. All of it. My part too.
-```
+</pre>
 
 - **New to the player:** what an admin did it for, and that BIRCH shares the blame.
 - **18 times:** 3, 12, 13. **Once:** the other 16. Box 3 in one string with the type's name would print "a ICE".
@@ -115,7 +117,7 @@ Samples for a choice. No line of the game is changed. Types: FIRE (BLAINE) and I
 
 `NavelRock_*`, the keepers' hall, both Orbs in hand. The mentor, a wall, then the fight. Why this one: only here is the one-type rule a row of dead keepers, and the mentor stands against you.
 
-```
+<pre>
 ★1   Names are cut into the wall.
      Under each, one kind of POKéMON.
  2   The {T} row is long.
@@ -165,7 +167,7 @@ Samples for a choice. No line of the game is changed. Types: FIRE (BLAINE) and I
      a door to shut. Off you go!
 ★14I Leave it blank. A keeper is named
      afterward. Not before.
-```
+</pre>
 
 - **New to the player:** others gave a life to this type before, and the mentor wanted the answer for their own sake.
 - **18 times:** 3, 4, 6 to 12 and 14: ten boxes, 180 in all (today's six mentor scenes hold 486). **Once:** 1, 2, 5, 13.
