@@ -3,7 +3,7 @@ id: TLS-240
 team: tools
 owner_team: engineering
 title: After a mistaken fresh start on a replaced machine a restored saved game is never backed up again
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -51,3 +51,4 @@ read or written. It changes scripts that write saved games: the owner's yes.
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:24 UTC
 - 2026-12-31, orchestrator: assignee set to 'coder' (it was '-').
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
+- 2026-12-31, orchestrator: approved to implementing. TLS-226 is merged and in review; the worktree stands on it

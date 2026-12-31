@@ -3,7 +3,7 @@ id: TLS-284
 team: tools
 owner_team: engineering
 title: A map's doors, edges and paths are checked without playing it
-status: implementing
+status: review
 resume: -
 priority: high
 needs_owner: no
@@ -50,3 +50,8 @@ It is not one of the push gate's checks.
 - 2026-12-31, orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, orchestrator: proposed to approved. approved by the orchestrator: a script that only reads (or a page), no rule, check or gate changes; within the owner's request of Dec 31, 12:12 UTC, for items that let the next session begin with the game
 - 2026-12-31, orchestrator: approved to implementing. built now
+- 2026-12-31, orchestrator: implementing to testing. built in a worktree; its tests ran there
+- 2026-12-31, code-reviewer: verdict accept for commit 0886b39140bd91f3dd112a82583a1c595d4415d2: Broken destinations at listed doors are now named, a cut route shows its groups to whoever names it, and water is mounted from elevation 3 only. 519 maps: 0 faults, 64 known. One minor test gap remains.
+- 2026-12-31, orchestrator: The line above: the reviewer's own words. Its first verdict was fix: a listed door also hid a new wrong destination at the same place (five doors pointed at no map ended with 0 faults). The builder let each listed oddity excuse one named fault only, and added the line that says into how many parts a map's ways in fall. The gap left: no test holds the step from water onto a shore.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
+- 2026-12-31, orchestrator: testing to review. merged into the audit's branch; QA reads this commit
