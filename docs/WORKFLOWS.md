@@ -752,8 +752,8 @@ Players cost tokens: **never start one without the owner's word.**
   started. The next `plan` prints `TICKET: ID failed 1 times (REASON) and is stopped: open a ticket for it.` and,
   on the same line, what running the work again takes: a new entry with a new id, its own result folder if it
   writes results, `repeat_on_purpose` and, where the job needs one, the owner's yes for it. The orchestrator looks
-  before anything is started again. This holds the queue only: the play line does not read the
-  queue, so typed again it can still start an authorized job. Nothing in the repository stops the player sessions
+  before anything is started again. This holds the queue only: the play line reads the queue for the job's round
+  alone, so typed again it can still start an authorized job. Nothing in the repository stops the player sessions
   that a launcher which died left running (the next launcher only leaves their games alone until they end):
   `playthrough.py` ties none of them to the launcher's life, and a job stops only the sessions that "Jobs and
   locks" names. Not checked: whether the `claude` program then ends by itself.
@@ -1056,14 +1056,21 @@ plans. The file starts nothing.
     `reads: everything` is on `dev`, and for a job whose commit has a `run_job.py` that reads it.
 - `python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E [--round
   ROUND] NAME=value ...` writes a play job for `fleet.sh play JOB=ID` ("Players") into
-  `agents/orchestrator/authorized_jobs.json`, of this checkout's commit and ROM, checked as the play line will
-  check it. It refuses unless the recorded spending approval (this checkout's) covers, at that moment, both kinds
-  of job that start players (`targeted-play`, `fleet-share`), and so does the play line itself, which reads that
-  approval from `dev` on GitHub. With `--round` the job names a paid round, and only the entry of `spending.rounds`
-  for that round covers it; without it only `spending.covers` does, which cannot name those kinds beside `no end
-  day`. Neither of them counts machines, and neither compares the round with that of a job in the queue. No paid
-  round is recorded and `covers` names neither kind, so no players job can be written or started. The tool cannot
-  know the owner said the words: the orchestrator answers for that.
+  `agents/orchestrator/authorized_jobs.json`, of this checkout's commit and ROM, checked as the play line will check
+  it. Beside the owner's words it writes a `digest` of the job: the sha256 of its id, settings, games, commit, ROM,
+  branch, last day, round, and the day and words of the yes. A change of any of these asks for a new yes and a new
+  `authorize` (old entry taken out first): the play line and `job_auth.py list` (of what `dev` has) say `its
+  settings no longer fit the owner's yes`, or `has no digest`. The digest is no signature: it catches a change that
+  did not go through `authorize`, but whoever writes a new digest, or authorizes again with the old words, passes
+  it, and what a second party reads is still the push gate's `approvals` word on the list. It refuses unless the
+  recorded spending approval (this checkout's) covers, at that moment, both kinds of job that start players
+  (`targeted-play`, `fleet-share`), and so does the play line itself, which reads that approval from `dev` on
+  GitHub. With `--round` the job names a paid round, and only the entry of `spending.rounds` for that round covers
+  it; without it only `spending.covers` does, which cannot name those kinds beside `no end day`. Neither of them
+  counts machines. A queue's job and the authorized job it starts must name the same round: the queue refuses one
+  that differs from this checkout's list, the play line one that differs from `dev`'s queue. No paid round is
+  recorded and `covers` names neither kind, so no players job can be written or started. The tool cannot know the
+  owner said the words: the orchestrator answers for that.
 - The tools themselves take no lock when run by hand; their emulators are still seen and counted, and a job
   started through `run` waits for them. Nothing here stops a person or an agent from starting a tool beside a job.
 

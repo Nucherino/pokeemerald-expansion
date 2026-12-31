@@ -17,6 +17,10 @@ players only when all of this holds:
   `spending.rounds` for that round names both, and its `until` has not passed. A job that names a round is covered by
   that round's entry alone, one that names none by `covers` alone. An approval without `covers` covers nothing;
 - it is of kind `play`, in state `authorized`, with the owner's yes: its date (not after today) and its words;
+- beside those words stands the `digest` that `scheduler.py authorize` wrote: of the job's id, settings, games,
+  commit, ROM, branch, last day, round and the yes itself (DIGESTED). An entry without one, or changed in any of
+  these since, starts nothing: a change asks for a new yes and a new `authorize`;
+- where the queue on `dev` has a players' job of this id that is not withdrawn, both name the same round, or none;
 - today (UTC) is not after its `expires`, which is at most MOST_DAYS after the yes;
 - this checkout is on the job's `branch`. That ties a job to a branch's name, not to a machine: a second clone
   on a branch of that name starts it too. Started again where its games are, it resumes them by their names. On a
@@ -43,10 +47,11 @@ spending approval: that is what GitHub's branch rules are for, and they are the 
 
 What this is, and is not. It keeps the play line from starting players by mistake or outside a plan: with the
 scripts as they are, nothing but an authorized job starts. It is not a lock against a session that changes the
-checkout. The play line runs whatever `fleet.sh` the checkout holds, so a session that may write files without
-a question can change that script or this one, hide a change from git, or point `origin` elsewhere. And
-`playthrough.py` and `batch.sh` still start players for whoever runs them by hand. What holds those is the
-session's permission mode and who may start sessions at all, not this file.
+checkout, and the digest is no signature: whoever writes the list can write a new one. The play line runs whatever
+`fleet.sh` the checkout holds, so a session that may write files without a question can change that script or this
+one, hide a change from git, or point `origin` elsewhere. And `playthrough.py` and `batch.sh` still start players
+for whoever runs them by hand. What holds those is the session's permission mode and who may start sessions at all,
+not this file.
 """
 import datetime
 import hashlib
@@ -62,6 +67,7 @@ import conf  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[2]
 FILE = "agents/orchestrator/authorized_jobs.json"
+QUEUE = "agents/orchestrator/queue.json"  # read from `dev` for one thing: the round of the job that starts this one
 BRANCH = "dev"  # fixed on purpose: not an option and not read from the environment
 REF = "refs/job-auth/dev"  # where the fetched copy is kept, apart from every branch
 RESOURCES = "agents/config/resources.yaml"
@@ -97,6 +103,18 @@ RULES = {
 }
 REQUIRED = ["TYPES", "TAG", "MODEL", "EFFORT", "LEVELS", "STARTERS", "J", "STOP_AT", "GAME_KTOKENS", "HOLD_FIVE", "HOLD_WEEK", "TRAVEL",
             "INTERVIEW"]
+# What the owner's yes is tied to (digest_of). `kind` and `state` are left out: each has one value that runs.
+DIGESTED = (
+    "id",         # a yes copied to another entry does not fit it
+    "owner_yes",  # the words the owner said and their day; the digest itself is left out
+    "settings",   # every setting of the play line: types, model, effort, bounds, END_BADGE, games at once
+    "games",      # how many games the yes was for
+    "commit",     # the code the games are played with
+    "rom_sha1",   # the game that is played
+    "branch",     # the machine
+    "expires",    # the last day it may start
+    "round",      # which entry of spending.rounds pays for it (none: null)
+)
 SHA = r"[0-9a-f]{40}"
 DATE = r"20\d\d-\d\d-\d\d"
 TIME = DATE + r"T\d\d:\d\d:\d\dZ"
@@ -323,6 +341,49 @@ def until_fault(yes: dict, required: bool) -> str:
     return ""
 
 
+def digest_of(job: dict) -> str:
+    """The sha256, in hex, of the job's DIGESTED fields as JSON: keys sorted, no space, UTF-8."""
+    named = {key: job.get(key) for key in DIGESTED}
+    if isinstance(named["owner_yes"], dict):
+        named["owner_yes"] = {key: value for key, value in named["owner_yes"].items() if key != "digest"}
+    text = json.dumps(named, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    return hashlib.sha256(text.encode("utf-8", "surrogatepass")).hexdigest()  # half a pair in the words is no crash
+
+
+def digest_fault(job: dict) -> str:
+    """'' when the job is still the one the owner's yes was given for."""
+    yes = job.get("owner_yes")
+    given = yes.get("digest") if isinstance(yes, dict) else None
+    if given is None:
+        return "its owner_yes has no digest of its settings: `scheduler.py authorize` writes one, on the owner's yes"
+    if given != digest_of(job):
+        return ("its settings no longer fit the owner's yes (the digest in its owner_yes is not theirs): "
+                "any change asks for a new yes and a new `scheduler.py authorize`")
+    return ""
+
+
+def round_fault(listed: dict, queued: dict) -> str:
+    """'' unless the queue's job and the authorized job it starts name different rounds: the play line would ask for
+    the spending approval of one round, and the queue would count the slot under the other."""
+    if listed.get("round") == queued.get("round"):
+        return ""
+    ours, theirs = (f"the round {str(job['round'])[:40]}" if job.get("round") is not None else "no round" for job in (queued, listed))
+    return f"the queue's job names {ours} and its authorized job names {theirs}: the two must name the same round"
+
+
+def queued_fault(listed: dict) -> str:
+    """round_fault against the players' job of this id in the queue as `dev` has it (fetched by jobs_on_dev). A queue
+    that is not there or cannot be read has no such job: run_job.py starts nothing from it."""
+    try:
+        shown = git("show", f"{REF}:{QUEUE}")  # git's text is decoded here: a file that is not UTF-8 is a ValueError
+        queued = [] if shown.returncode else json.loads(shown.stdout)["jobs"]
+        mine = [job for job in queued if isinstance(job, dict) and job.get("id") == listed.get("id") and job.get("kind") in PLAY_KINDS
+                and job.get("state") != "withdrawn"]
+    except (ValueError, KeyError, TypeError, RecursionError):
+        return ""
+    return next((why for job in mine if (why := round_fault(listed, job))), "")
+
+
 def settings_of(job: dict, today: str, resources=None) -> dict:
     """The job's settings, or No with the first thing that is not as it must be. `resources`: the settings of
     RESOURCES, whose emulator counts hold J; where they name no count, RULES alone does."""
@@ -370,6 +431,8 @@ def settings_of(job: dict, today: str, resources=None) -> dict:
         counted = kind.get("emulators") if isinstance(kind, dict) else None
         if type(counted) is int and int(settings["J"]) > counted:
             raise No(f"its J asks for {settings['J']} games at once, and a {name} job counts {counted} emulators (job_kinds in {RESOURCES})")
+    if why := digest_fault(job):  # last, so that a setting that is wrong in itself is named
+        raise No(why)
     return settings
 
 
@@ -402,6 +465,8 @@ def authorized(job_id: str, when: datetime.datetime) -> dict:
     if len(found) != 1:
         raise No(f"`{BRANCH}` has {len(found)} jobs of that name in {FILE}")
     settings = settings_of(found[0], when.strftime("%Y-%m-%d"), resources)
+    if why := queued_fault(found[0]):
+        raise No(why)
     this_checkout(found[0])
     return settings
 
@@ -428,7 +493,11 @@ if __name__ == "__main__":
             print(f"no job that names no round could start: {why}")
         for job in listed:
             try:
+                if why := digest_fault(job):  # first: said whatever else keeps the job from starting
+                    raise No(why)
                 settings_of(job, today, spending_on_dev(now, job.get("round")))
+                if why := queued_fault(job):
+                    raise No(why)
                 this_checkout(job)
                 state = "could start here"
             except No as why:

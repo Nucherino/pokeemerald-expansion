@@ -9,6 +9,7 @@
     python3 agents/orchestrator/scheduler.py replay FILE              a made-up queue and a made-up day, with a made-up clock: prints every decision, writes nothing
     python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E [--round ROUND] NAME=value ...
                                                                       a play job for `fleet.sh play JOB=ID`, written into authorized_jobs.json
+                                                                      with a digest of it: a change afterwards asks for a new yes (job_auth.py)
 
 Nothing here starts a session, a machine or a tool, and nothing here runs by itself: `plan` prints orders, and the
 orchestrator's session carries them out and records what happened with `event`. While no session of the
@@ -75,7 +76,8 @@ what the script cannot see is a hand that sets a running job's state to done or 
   does name is allowed, so a pattern is as safe as it is narrow. A simulator job writes its two result files into
   its own folder of its round (agents/results/rounds/ROUND/jobs/ID/) and nowhere else, and reads levels, shapes
   and an earlier run's options only from CSV and JSON files under agents/results and agents/sim. A players job's
-  `JOB=` is its entry's own id;
+  `JOB=` is its entry's own id, and where this checkout's list of authorized jobs has a job of that id, both name the
+  same round (job_auth.round_fault; the play line asks the same of `dev`'s queue and list);
 - a top-up names the earlier result files it builds on: `builds_on`, a list of pairs, each a file and its sha1 (of the
   file as it is stored, packed or not). Only a simulator job has it, and only .csv and .csv.gz files under its own
   round's folder, outside the job's own, each named once. run_job.py checks the files themselves and puts their rows
@@ -331,14 +333,15 @@ def record_fault(job: dict, what: str, record: dict) -> str:
 class Queue:
     """The queue as a dict ({"jobs": [...]}) with the settings it is judged by. Every time is given, never taken
     from the machine's clock, so a made-up day plays the same every time. With `ask_dev`, a job for a slot is also
-    held by what this repository says of its commit (not_on_dev)."""
+    held by what this repository says of its commit (not_on_dev). `listed`: the authorized players' jobs, whose
+    rounds the queue's entries of their ids must name."""
 
-    def __init__(self, data: dict, settings: dict, ask_dev: bool = False) -> None:
+    def __init__(self, data: dict, settings: dict, ask_dev: bool = False, listed: tuple | list = ()) -> None:
         if not isinstance(data, dict) or not isinstance(data.setdefault("jobs", []), list):
             raise No("the queue is not a list of jobs")
         if settings_fault(settings):
             raise No(settings_fault(settings))
-        self.data, self.settings, self.ask_dev = data, settings, ask_dev
+        self.data, self.settings, self.ask_dev, self.listed = data, settings, ask_dev, listed
 
     # -- reading ---------------------------------------------------------------------------------------------------
     def kind(self, job: dict) -> dict:
@@ -400,6 +403,9 @@ class Queue:
         # the play line's JOB= names an authorized job with its own games and yes: another entry's is not this one's to start
         if other := next((word for word in command if word.startswith("JOB=") and word != f"JOB={job.get('id')}"), ""):
             return f"{other}: a queue entry starts only the job of its own name (JOB={job.get('id')})"
+        if f"JOB={job.get('id')}" in command:
+            if why := next((why for listed in self.listed if listed.get("id") == job.get("id") and (why := job_auth.round_fault(listed, job))), ""):
+                return why
         own = f"{ROUNDS}/{job.get('round')}/jobs/{job.get('id')}/"
         for option, word in zip(command, command[1:]):
             if option in WRITES and not (isinstance(job.get("round"), str) and word.startswith(own) and "/" not in word[len(own):]):
@@ -864,6 +870,7 @@ def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pai
         raise No("a job has an id of small letters, digits, dots and dashes")
     try:
         job["games"] = job_auth.games(values)
+        job["owner_yes"]["digest"] = job_auth.digest_of(job)  # of the job as written: nothing of it is changed after this
         job_auth.settings_of(job, today, settings)
     except job_auth.No as why:
         raise No(str(why)) from None
@@ -876,6 +883,15 @@ def authorize(job_id: str, branch: str, date: str, words: str, expires: str, pai
     listed["jobs"].append(job)
     path.write_text(json.dumps(listed, indent=1) + "\n")
     return job
+
+
+def listed_here() -> list:
+    """The authorized jobs of this checkout, for their rounds. A list that cannot be read has none here: the play line
+    reads `dev`'s and refuses one it cannot read."""
+    try:
+        return [job for job in json.loads((REPO / job_auth.FILE).read_text())["jobs"] if isinstance(job, dict)]
+    except (OSError, ValueError, KeyError, TypeError, RecursionError):
+        return []
 
 
 def load(path: Path) -> dict:
@@ -926,7 +942,7 @@ def main(arguments: list[str] | None = None) -> int:
                   f"It can start only once that file is on `dev`, and only while `dev` records a spending approval that covers players.")
             return 0
         if args.word == "status" or (args.word == "plan" and args.dry_run):
-            queue = Queue(load(args.queue), settings, ask_dev=True)
+            queue = Queue(load(args.queue), settings, ask_dev=True, listed=listed_here())
             if args.word == "status":
                 print("\n".join(queue.status()))
                 return 0
@@ -935,7 +951,7 @@ def main(arguments: list[str] | None = None) -> int:
             print("dry run: nothing was recorded, and nothing was started")
             return 0
         with locked(args.queue):
-            queue = Queue(load(args.queue), settings, ask_dev=True)
+            queue = Queue(load(args.queue), settings, ask_dev=True, listed=listed_here())
             if args.word == "add":
                 plan = json.loads(args.file.read_text())
                 queue.add(plan.get("jobs") if isinstance(plan, dict) else None, now)

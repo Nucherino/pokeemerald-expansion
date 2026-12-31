@@ -1787,6 +1787,52 @@ class Authorize(unittest.TestCase):
         with self.assertRaisesRegex(scheduler.No, "already has a job r6-fire-water"):
             self.authorize(approved())
 
+    def test_authorize_writes_the_digest_that_the_play_line_asks_for(self) -> None:
+        made = self.authorize(approved(), [*self.SETTINGS, "END_BADGE=3"])
+        (written,) = json.loads(self.file.read_text())["jobs"]
+        self.assertEqual(written, made)
+        yes = {"date": "2027-01-05", "words": "yes, the two types"}
+        named = {key: written.get(key) for key in ("id", "settings", "games", "commit", "rom_sha1", "branch", "expires", "round")} | {"owner_yes": yes}
+        text = json.dumps(named, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+        self.assertEqual(written["owner_yes"], {**yes, "digest": hashlib.sha256(text.encode()).hexdigest()})
+        self.assertEqual(job_auth.settings_of(dict(reversed(list(written.items()))), "2027-01-06")["END_BADGE"], "3")  # the order of keys says nothing
+        fewer = {**written["settings"], "STARTERS": "0"}
+        for label, change in (("Badge", {"settings": {**written["settings"], "END_BADGE": "8"}}), ("model", {"settings": {**written["settings"], "MODEL": "opus"}}),
+                              ("bound", {"settings": {**written["settings"], "GAME_KTOKENS": "20000"}}), ("games", {"settings": fewer, "games": 2}),
+                              ("a Badge left out", {"settings": {key: value for key, value in written["settings"].items() if key != "END_BADGE"}}),
+                              ("id", {"id": "r6-other"}), ("commit", {"commit": "3" * 40}), ("ROM", {"rom_sha1": "4" * 40}), ("branch", {"branch": "claude/slot-4"}),
+                              ("last day", {"expires": "2027-01-09"}), ("round", {"round": "r7"}), ("the words", {"owner_yes": {**written["owner_yes"], "words": "yes"}}),
+                              ("the day", {"owner_yes": {**written["owner_yes"], "date": "2027-01-04"}})):
+            with self.subTest(changed=label), self.assertRaisesRegex(job_auth.No, "its settings no longer fit the owner's yes"):
+                job_auth.settings_of({**written, **change}, "2027-01-06")
+        with self.assertRaisesRegex(job_auth.No, "has no digest of its settings"):
+            job_auth.settings_of({**written, "owner_yes": yes}, "2027-01-06")
+
+    def test_the_queues_job_and_the_authorized_job_name_one_round(self) -> None:
+        line = ["agents/players/fleet.sh", "play", "JOB=p1"]
+        for listed, round_id, why in (("r6", "r7", "names the round r7 and its authorized job names the round r6"),
+                                      ("r6", None, "names no round and its authorized job names the round r6"),
+                                      (None, "r7", "names the round r7 and its authorized job names no round"), ("r6", "r6", None), (None, None, None)):
+            with self.subTest(listed=listed, queued=round_id):
+                entry = job("p1", "fleet-share", command=line, **({} if round_id is None else {"round": round_id}))
+                named = [{"id": "other", "round": "r9"}, {"id": "p1", **({} if listed is None else {"round": listed})}]
+                said = scheduler.Queue({"jobs": []}, approved(), listed=named).command_fault(entry)
+                self.assertEqual(said, "") if why is None else self.assertIn(why, said)
+                # the play line, with `dev`'s queue stood in for
+                shown = subprocess.CompletedProcess([], 0, stdout=json.dumps({"jobs": [entry]}))
+                with mock.patch.object(job_auth, "git", return_value=shown):
+                    said = job_auth.queued_fault(named[1])
+                self.assertEqual(said, "") if why is None else self.assertIn(why, said)
+        for label, shown in (("no queue", (1, "")), ("not a queue", (0, "[")), ("another kind", (0, json.dumps({"jobs": [{"id": "p1", "kind": "smoke", "round": "r7"}]}))),
+                             ("withdrawn", (0, json.dumps({"jobs": [{"id": "p1", "kind": "fleet-share", "round": "r7", "state": "withdrawn"}]})))):
+            with self.subTest(label), mock.patch.object(job_auth, "git", return_value=subprocess.CompletedProcess([], shown[0], stdout=shown[1])):
+                self.assertEqual(job_auth.queued_fault({"id": "p1", "round": "r6"}), "")
+        with mock.patch.object(job_auth, "git", side_effect=UnicodeDecodeError("utf-8", b"\xff", 0, 1, "made up")):
+            self.assertEqual(job_auth.queued_fault({"id": "p1", "round": "r6"}), "")  # a queue that is not UTF-8
+        odd = json.dumps({"jobs": [5, {"id": "p1", "kind": "fleet-share", "round": "r7"}]})  # one entry that is no object
+        with mock.patch.object(job_auth, "git", return_value=subprocess.CompletedProcess([], 0, stdout=odd)):
+            self.assertIn("names the round r7", job_auth.queued_fault({"id": "p1", "round": "r6"}))
+
     def test_no_more_games_at_once_than_the_players_kinds_count(self) -> None:
         most = [number for number in range(1, 10) if re.fullmatch(job_auth.RULES["J"], str(number))][-1]
         self.assertEqual([REAL["job_kinds"][kind]["emulators"] for kind in job_auth.PLAY_KINDS], [most] * 2)  # one number

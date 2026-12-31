@@ -40,6 +40,8 @@ from pathlib import Path
 from unittest import mock
 
 REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / "agents/orchestrator"))
+import job_auth  # noqa: E402  (a made-up list's digest is the one the tool writes)
 
 
 def write(path: Path, text: str) -> None:
@@ -181,6 +183,8 @@ class Fleet(Folder):
                "expires": day(1), "branch": "claude/r6-fire", "commit": commit, "rom_sha1": hashlib.sha1(b"the ROM").hexdigest(), "games": 6,
                "settings": dict(self.SETTINGS)}
         job.update(changes)
+        if isinstance(job["owner_yes"], dict):  # as `scheduler.py authorize` writes it, by the same function
+            job["owner_yes"] = {**job["owner_yes"], "digest": job_auth.digest_of(job)}
         write(self.root / "agents/orchestrator/authorized_jobs.json", json.dumps({"jobs": [job]}))
         commit_all(self.root)
         git(self.root, "init", "-q", "--bare", "origin.git")
@@ -556,6 +560,58 @@ class Fleet(Folder):
                     shutil.rmtree(self.root / "agents/results")
                 else:
                     self.assert_no_players(done, 3, why)
+
+    def publish(self, path: str, jobs: list) -> None:
+        """A list of jobs committed here and pushed to the stand-in's `dev`."""
+        write(self.root / path, json.dumps({"jobs": jobs}))
+        commit_all(self.root)
+        git(self.root, "push", "-q", "origin", "HEAD:refs/heads/dev")
+
+    def listed(self) -> str:
+        return subprocess.run([sys.executable, str(self.root / "agents/orchestrator/job_auth.py"), "list"], capture_output=True, text=True,
+                              env={**os.environ, **GIT_ENV}).stdout
+
+    def test_play_an_entry_as_authorize_writes_it_and_as_changed_afterwards(self) -> None:
+        """`scheduler.py authorize` itself writes the entry, which runs the stand-in; changed after that, it does not."""
+        self.authorize()
+        for name in ("scheduler.py", "locks.py"):
+            copy(f"agents/orchestrator/{name}", self.root)
+        path = "agents/orchestrator/authorized_jobs.json"
+        write(self.root / path, '{"jobs": []}')
+        day = lambda days: (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=days)).strftime("%Y-%m-%d")  # noqa: E731
+        made = subprocess.run([sys.executable, str(self.root / "agents/orchestrator/scheduler.py"), "authorize", "r6-fire", "--branch", "claude/r6-fire",
+                               "--date", day(0), "--words", "yes, six games", "--expires", day(1), "END_BADGE=3",
+                               *(f"{name}={value}" for name, value in self.SETTINGS.items())], capture_output=True, text=True, env={**os.environ, **GIT_ENV})
+        self.assertEqual(made.returncode, 0, made.stderr)
+        (entry,) = json.loads((self.root / path).read_text())["jobs"]
+        self.publish(path, [entry])
+        done = self.fleet("play", "JOB=r6-fire")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertIn("END_BADGE=3", (self.root / "given").read_text().splitlines())
+        self.started.unlink()
+        shutil.rmtree(self.root / "agents/results")
+        settings, yes = entry["settings"], entry["owner_yes"]
+        other, none = "its settings no longer fit the owner's yes", "its owner_yes has no digest of its settings"
+        for label, change, why in (("Badge", {"settings": {**settings, "END_BADGE": "8"}}, other), ("model", {"settings": {**settings, "MODEL": "opus"}}, other),
+                                   ("bound", {"settings": {**settings, "GAME_KTOKENS": "20000"}}, other),
+                                   ("games", {"settings": {**settings, "TYPES": "FIRE WATER GRASS"}, "games": 9}, other),
+                                   ("no digest", {"owner_yes": {key: value for key, value in yes.items() if key != "digest"}}, none)):
+            with self.subTest(changed=label):
+                self.publish(path, [{**entry, **change}])
+                self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, why)
+                self.assertRegex(self.listed(), rf"(?m)^r6-fire: no: {re.escape(why)}")
+
+    def test_play_of_a_queues_job_of_another_round(self) -> None:
+        self.authorize()
+        queued = {"id": "r6-fire", "kind": "fleet-share", "round": "r7", "command": ["agents/players/fleet.sh", "play", "JOB=r6-fire"]}
+        self.publish("agents/orchestrator/queue.json", [queued])
+        why = "the queue's job names the round r7 and its authorized job names no round"
+        self.assert_no_players(self.fleet("play", "JOB=r6-fire"), 3, why)
+        self.assertIn(f"r6-fire: no: {why}", self.listed())
+        del queued["round"]
+        self.publish("agents/orchestrator/queue.json", [queued])
+        done = self.fleet("play", "JOB=r6-fire")
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
 
     def test_the_real_list_authorizes_nothing_yet(self) -> None:
         jobs = json.loads((REPO / "agents/orchestrator/authorized_jobs.json").read_text())

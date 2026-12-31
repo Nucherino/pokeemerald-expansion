@@ -167,6 +167,7 @@ python3 agents/orchestrator/scheduler.py event withdrawn --job ID --reason TEXT 
 python3 agents/orchestrator/scheduler.py replay FILE              a made-up queue and a made-up day, with a made-up clock: prints every decision, writes nothing
 python3 agents/orchestrator/scheduler.py authorize ID --branch B --date D --words "..." --expires E [--round ROUND] NAME=value ...
                                                                   a play job for `fleet.sh play JOB=ID`, written into authorized_jobs.json
+                                                                  with a digest of it: a change afterwards asks for a new yes (job_auth.py)
 ```
 
 Options: `--queue`, `--dry-run`, `--job`, `--slot`, `--reason`, `--session-ended`, `--record`, `--branch`, `--date`, `--words`, `--expires`, `--round`, `--now`, `--at`.

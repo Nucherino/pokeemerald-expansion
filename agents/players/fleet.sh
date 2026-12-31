@@ -49,7 +49,8 @@ check)
     tail -n 5 "agents/results/fleet/story-$name.txt"; wc -l "agents/results/fleet/sim-$name.csv" || failed=1
     exit $failed ;;
 play)
-    # Every setting is the job's: job_auth.py lets none of them fall to a default.
+    # Every setting is the job's, tied to the owner's yes by its digest (job_auth.py). Every required setting is named;
+    # END_BADGE alone may be left out, and the games then go to the Hall of Fame (the longest).
     mkdir -p agents/results
     sh agents/players/batch.sh || exit $?  # no batch: nothing is started beside it
     sleep 5
