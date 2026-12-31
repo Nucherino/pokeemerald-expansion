@@ -1,0 +1,213 @@
+# What waits for the owner at the audit's end (audit of Dec 30 and 31), page 4
+
+This page continues `owner-questions-3.md` beside it, which stays as the fourth landing put it on `dev`: a stored
+file is not changed once `dev` holds it. It holds every point that was open when the audit ended on Dec 31. None
+of them stops the next session's start: that session asks its own seven opening questions first
+(`docs/NEXT_SESSION.md`, "The opening questions"), and each point here can wait until its work comes up. The
+owner's words for the answers given so far are in `ledger.md`, section 4 (O1 to O95).
+
+Each point has three options: **A** is the usual practice, **B** is what suits this project best, **C** is
+another way. Where the usual practice and the best fit are the same, the point says "A is heavily recommended"
+and B and C are two other ways. An answer is the number and the letter ("49 A"). A point keeps the number it had
+on page 3; new points start at 49.
+
+Words used below: a *seat* is one role an agent can be started in; the *queue* is the list of jobs that
+`agents/orchestrator/scheduler.py` keeps; the *push gate* is the script that checks a push to `dev` or `master`
+on the machine that pushes; a *guard* is a list of files whose change needs the word of the reviewer or of QA
+before the gate lets it through.
+
+## 1. Answered since page 3 (Dec 31; the ledger, O87 to O95)
+
+- **48 (the end day of the standing yes for simulations):** answered on Dec 31, 04:18 UTC (O95). Simulator jobs
+  on the orchestrator's own machine, through the queue, have a standing yes until Jan 7, 2027; the owner renews
+  it. A simulator job on a cloud machine and every play test keep their own yes.
+- **30 (TLS-169's open line):** nothing was asked for; the open part was built as TLS-177 and is closed.
+
+## 2. Carried over from page 3
+
+**34. Which tickets close on the reviewer's word (TLS-172).** As built, a ticket closes without QA only when
+every file it names is a document or a record: a file whose name ends in `.md`, or anything under `docs/`,
+`agents/results/` or `agents/tickets/proposals/`; nothing under `.claude/` counts. In this audit every change
+got QA either way. Points 51 and 57 below are two small gaps of the same rule.
+- A (usual practice): narrower: only `docs/` and the stored records count. A brief, a guide beside code and
+  `CLAUDE.md` ask for QA.
+- B (best fit): as built, and the briefs that agents work by ask for QA too (`agents/teams/`, the players' and
+  the two machines' briefs): a wrong sentence there steers agents that cost tokens. One small ticket.
+- C: as built.
+
+**10. Which model plays in a fleet (TLS-159), now with the numbers** (`player-models.md` beside this page;
+measured from round 4's stored games, no player ran). A single report is about as good from either line. A
+report that can be acted on costs about 4.5 cents from the Haiku line and about 26 cents from the Sonnet line.
+A Sonnet game found more for each game: 12 of the round's 24 tickets have a report from its 18 games, 13 from
+the 108 Haiku games, and each line found things the other did not (6 and 7 tickets). The two lines also
+differed in effort and in games a type, so the measure cannot say the model alone made the difference.
+- A (usual practice): one default, as the ticket proposes: a fleet plays with Haiku at high effort unless the
+  owner's yes for the round names another model and why. Rounds then compare with each other and with rounds 1
+  to 4.
+- B (best fit): no default: every yes for a play test names its model, and the request recommends one each time
+  from what the last round showed. For the first small play test of 18 games that is Sonnet at low effort, the
+  line that found more for each game in round 4 (its 18 games cost $61.11 then).
+- C: as in round 4 at every size: six Haiku games and one Sonnet game a type.
+
+**46. The gate does not ask for the settings check when a link named like a settings folder is all a push adds
+(TLS-220).** The fault is found at the next push that touches a settings file or a script. The change asks for
+more checks, never fewer; it changes the gate's table, so it waits for the owner. A is heavily recommended.
+- A: build it as its own small ticket, with builder, reviewer and QA.
+- B: build it together with the next ticket that changes the same table, to save one round of building.
+- C: no change; the limit is written where the check is described.
+
+**47. Must a start of players by hand name a token bound too (found while building TLS-132)?** A job names a
+bound for one game. A start typed by hand may name one and need not: without one its games are bounded only by
+their sessions and turns. A is heavily recommended.
+- A: every start names a bound: a start by hand without one is refused, like one without a model.
+- B: by hand the bound stays a choice, and the launcher prints one line that says there is none and what the
+  sessions and turns allow at most.
+- C: no change.
+
+## 3. New at the audit's end
+
+**49. The players' kinds count four emulators (TLS-130): how its two missing files are added.** The owner said
+yes to this ticket on Dec 30 (O49). It could not be built whole: the change also needs the page that a script
+writes from the settings (`docs/ops/reference/queue-and-locks.md`) and one paragraph of `docs/WORKFLOWS.md`, and
+neither is among the ticket's files. Since the owner's rule of Dec 30 (O43) the list of files under a recorded
+yes may lose entries and never gain one. The orchestrator did not take the yes back by itself. Until this is
+built, no other job is started beside a players job. A is heavily recommended.
+- A: the owner says yes again to the same change with the two files added; the ticket's old yes is taken back
+  and the new one recorded, with this reason.
+- B: a second small ticket carries the page and the paragraph and is built, reviewed and landed together with
+  TLS-130; the first ticket's files stay as they are.
+- C: the rule of O43 gains one exception: a page that a script writes may always be added to a ticket's files.
+
+**50. A game's carried token total survives three rare cases (TLS-226).** The bound for one game rests on a
+total kept in the game's status file. It can begin again after a state file cut short, after a restore on
+another machine without a saved game, or when a second launcher rewrites the table. The fix changes the players'
+launcher and the script that saves and restores games, so it needs the owner's yes, as TLS-133 did. Tests use
+stand-in files only. A is heavily recommended.
+- A: yes, and built before the first play test that runs under a token bound.
+- B: yes, and built after the first small play test: the three cases are rare, and that test shows whether any
+  of them happens.
+- C: no change; the three cases are written where the bound is described.
+
+**51. Which files under the stored results count as records when a ticket closes (TLS-227).** The tool counts
+every file under `agents/results/` as a record, scripts among them, so a ticket that changes only such a script
+would close without QA. The evidence check holds those scripts still today, so nothing is open now. A is
+heavily recommended.
+- A: under `agents/results/` only files with a data or text ending count as records; anything else needs QA.
+- B: the rule stays, and the tickets' guide says that the evidence check is what holds such scripts.
+- C: nothing under `agents/results/` counts as a record for closing: every such ticket needs QA.
+
+**52. The script that writes the reference pages is under no guard (TLS-228).** A change of
+`agents/orchestrator/reference.py` could make a page say something other than the tool it describes while its
+check still reports no difference. A is heavily recommended.
+- A: the script joins the guard over the checks' own scripts: its change needs a second party's word.
+- B: it stays outside, and its tests gain a case for each page that ties one sentence to the tool's own text.
+- C: no change.
+
+**53. A game that goes on with another ROM than its job's (TLS-233).** After a restore or a move a game may
+play on its own older copy of the ROM. Today the launcher records both fingerprints and plays on, so a job's
+record can name a ROM that one of its games did not play. The fix changes the play line of
+`agents/players/fleet.sh` by one handed-over word, so it needs the owner's yes. A is heavily recommended.
+- A: such a game is refused; it starts again on the job's ROM or is left out of the round.
+- B: it plays on, and the round's manifest sets its numbers apart as "another ROM".
+- C: no change: the report's line names it.
+
+**54. After a mistaken fresh start, a restored saved game is never backed up again (TLS-240).** One path is left
+after TLS-133: a machine starts a game fresh by mistake and the caretaker restores the saved game; the fresh
+game's facts stay, and the backup script then takes the restored game for another one. A second loss of that
+machine would cost everything played since. The fix changes the backup script. A is heavily recommended.
+- A: yes: a restore also restores or removes the facts file; tests with stand-in files only.
+- B: no code: the players' machine brief tells the caretaker to remove the facts file by hand after such a
+  restore.
+- C: no change.
+
+**55. A players' job on the authorized list carries no fingerprint of its settings (TLS-243).** The owner's yes
+for a players' job names its games, its model, the token bound and where the games end. Nothing ties the yes to
+them: the same entry with other settings would run. Today only the second party's word at the push to `dev`
+stands between a changed entry and a machine. The fix changes what authorizes a players' job. A is heavily
+recommended.
+- A: yes, built before the first play test: the entry carries a fingerprint, and an entry that no longer
+  matches it is refused.
+- B: yes, built after the first small play test, with that test's entry as the first real case.
+- C: no change; the second party's word stays the only hold.
+
+**56. What the players' starters load beyond the files the guard names (TLS-251).** The guard over paid work
+names fourteen files. Two things a guarded starter loads are outside it: the play tools' shared names and
+tables, which the interviewer imports, and a folder that could take the backup script's place.
+- A (usual practice): both join the guard.
+- B (best fit): only the folder that could take the backup script's place joins it. The shared names and
+  tables change with ordinary tool fixes, and each such fix would then need a second word.
+- C: no change; both sets of documents already say what the guard does not name.
+
+**57. A ticket path that can reach a `.claude/` folder through a pattern (TLS-260).** The test for "documents
+only" reads a pattern up to its first wildcard, so `docs/*/.claude/a.py` counts as a document. No such folder
+exists, so nothing is open today. A is heavily recommended.
+- A: the test reads every part of a pattern.
+- B: the tool refuses such a pattern in a ticket's files.
+- C: no change; the ticket is rejected with the owner's words.
+
+**58. What becomes of a proposal that its review turned down (DOC-044).** In a proposal round every proposal is
+read by a reviewer and by QA before the owner sees it. The guide does not say what happens to one that is
+turned down.
+- A (usual practice): it goes back to its lead once with the reasons; turned down a second time, it is listed
+  for the owner as "turned down, with the reasons" and not filed.
+- B (best fit): no second try: it is listed for the owner in the round's report with the reviewer's reasons and
+  not filed, and the owner may ask for it.
+- C: it is dropped and only counted.
+
+**59. The kind `fleet-check` runs a short simulation without a yes of its own.** Since Dec 30 every simulation
+is a job of the queue and starts on the owner's dated yes (O44). One kind of job is counted as a script-only
+check although it runs a short simulation: `fleet-check` (`agents/players/fleet.sh check`: the story check of
+some types, then a short boss simulation of them, about 25 minutes, results under `agents/results/fleet/`). It
+starts no model session. `docs/WORKFLOWS.md`, "Jobs and locks", says so openly. A is heavily recommended.
+- A: it stays a check: the rule of O44 is about the simulator's result runs, and the sentence in the commands
+  document names this one exception.
+- B: the check loses its simulation step; the fleet's start then rests on the other steps.
+- C: it becomes a kind that needs its own yes, like every other simulation.
+
+**60. Who writes the documents of a small change.** In the audit the documents of every change were written by
+a writer of their own, one at a time for a batch, and read by a reviewer (O75). For one changed paragraph that
+cost two more agents: one ticket's three small files took about 285,000 tokens. Rule 6 of `CLAUDE.md` stays
+either way: documents change in the same commit as what they describe.
+- A (usual practice): the builder writes the documents of its own change, and the same reviewer reads both.
+- B (best fit): the builder writes them when the change touches one document and no more than a paragraph of
+  it; anything larger keeps the one writer a batch.
+- C: as now.
+
+**61. Where the design direction lives.** The owner's draft for the next session holds a design direction and
+the monotype and balance invariants. They are in `docs/NEXT_SESSION.md` now, a page for one session.
+`docs/DESIGN.md` is the document for what the game should be. A is heavily recommended.
+- A: the next session moves the lasting parts into `docs/DESIGN.md` as its first documents ticket, shows the
+  owner the diff, and the prompt then points there.
+- B: they stay in the prompt for this phase and move when the first campaign package is approved.
+- C: they stay in the prompt only.
+
+**62. A lead for documents.** The owner's draft asked for a lead for each team. The seats approved on Dec 30
+hold one lead for each of four owner teams (balance, player experience, art, engineering); the documents team
+has two writer seats and no lead: in a proposal round the orchestrator reads its report itself.
+- A (usual practice): a lead seat for documents, which reads every round's proposals for what they mean for
+  the documents. One more seat: the owner's table changes.
+- B (best fit): no new seat: the engineering lead carries the documents in a proposal round, and writers work
+  ticket by ticket as now.
+- C: as now: documents come in when a ticket is built.
+
+**63. The rule for assets found online.** The draft says: never import an asset without verified rights;
+unverified assets are reference-only. The next session's prompt keeps that and adds a list each round must
+fill (`agents/work/ROUND/rights.csv`: creator, original source, licence, the rights to change and pass on,
+attribution, commercial limits, verified or not). A check of that list by script is proposed as TLS-268. A is
+heavily recommended.
+- A: as written in the prompt, and the check by script is built before the first asset is proposed for import.
+- B: as written in the prompt, without the script: the reviewer of each proposal reads the list.
+- C: stricter: no asset from outside at all; everything is drawn for this project.
+
+**64. The request for a play test** is `player-round-request.md` beside this page: what would run, on what,
+with which bounds and what it would cost by the stored figures. It asks for nothing now. The owner answers it
+when the next session reaches that step of the cycle.
+
+**65. Three small things only the owner can do.**
+- Three empty helper files that an agent left outside the repository on the audit's cloud machine could not be
+  removed by the session (its safety check refused, and it was not done another way). They are gone when that
+  machine is; nothing is to be done unless the owner wants the session's record of it.
+- The next session's prompt and the handoff are public with the repository, and the prompt holds the direction
+  of the story. Say so if a part of it should not be public.
+- Whether the two branches the audit no longer needs are gone from GitHub is said in the audit's report; if
+  GitHub refused the session, they are the owner's to delete.
