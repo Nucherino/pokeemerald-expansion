@@ -3084,9 +3084,9 @@ Times are UTC, Dec 30.
   changes. Five writers, a reviewer for each part, writers for the findings, a second look for each lane; then
   the two lanes go on one branch and one reviewer's look at the whole is the ticket's verdict.
 - Dec 31, 02:53. The batch's one run of the whole orchestrator test folder before QA (O73) [VERIFIED by
-  execution, the orchestrator, a checkout of its own at 51d34df8, 02:43:40 to 02:52:21, beside five writers and
-  no emulator]: `python3 -m unittest discover -s agents/orchestrator/tests`: Ran 827 tests in 520.121s, OK, exit
-  0. QA of batch N started at 02:53:02 at the commit f59783a3 (which differs from 51d34df8 only by ticket files):
+  execution, the orchestrator, a checkout of its own at 51d34df8, 02:43:40 to 02:52:21, beside other agents' work;
+  the lock script showed no emulator in use at 02:46 and 02:53]: `python3 -m unittest discover -s
+  agents/orchestrator/tests`: Ran 827 tests in 520.121s, OK, exit 0. QA of batch N started at 02:53:02 at the commit f59783a3 (which differs from 51d34df8 only by ticket files):
   fourteen merged tickets in five groups, each QA agent in a checkout of its own (one of them with a finished
   build, for the play checks in real emulators), and beside them two reviewers that look at what later merges did
   to the files of nine earlier tickets (the ticket tool counts a reviewer's verdict only for the files as the
