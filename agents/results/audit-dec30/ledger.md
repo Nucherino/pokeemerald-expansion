@@ -3229,9 +3229,74 @@ Times are UTC, Dec 30.
 - Dec 31, 04:21. The picture of the rounds drawn anew from the owner's answers (the cycle of six steps, an idea
   round and a play test from the inside, what each team reads from a play test) and shown to the owner in the
   chat; it enters the repository with a ticket of its own once the two scripts it shows are merged. The exact new
-  lines of `CLAUDE.md` (O88, O69, and a pointer to the order of rounds) written at 04:23 and shown to the owner in the chat at 04:34, before they are committed (O11).
+  lines of `CLAUDE.md` (O88, O69, and a pointer to the order of rounds) written at 04:23 and shown to the owner in
+  the chat at 04:33, before they are committed (O11).
 - Dec 31, 04:23. Count [VERIFIED by the cost script]: 492.15M once, 507.86M with the one-hour cache at 2; with
   the probe and the machines (about 3.9M) about 511.8M [ESTIMATED], about 69% of the week by the owner's four
   readings. Since the count of 02:47: about 32M in 96 minutes. By role so far: coder 80.15M, qa-release 80.14M,
   code-reviewer 74.96M, doc-keeper 70.82M, senior-coder 7.20M, analyst 4.38M, team-lead 2.18M; the orchestrator
   171.99M.
+- Dec 31, 04:31 to 04:34 (the commits' own times). TLS-262 merged (28d525da:
+  `agents/orchestrator/team_digest.py`, which sorts a play round's reports, answers and lost places by team and
+  lists what no game met; on round 4 its first line reads 126 games, 959 interview answers, 2186 reports, 206
+  hints, 1799 stops, lines and files not read: 0) and TLS-258's fix of nine review findings (7a27adaf). The
+  generated page of commands gained the new script one commit later (8a2b1206, written by `reference.py`): a slip
+  of the orchestrator's, the page was not checked before the merge and `reference.py --check` on the merged state
+  showed it. Both in review for QA.
+- Dec 31, 04:38 (the commit's own time). TLS-261 merged (f7e22ac8) after a second round of fixes and its
+  reviewer's accept: the interviewer of a play test asks eight topics in turn, the topic a game was asked least
+  first, about a fight only if the running session had it, about looks only of pictures the running session was
+  shown (`shown.csv`, written by the play tools). The owner's rule on looks (TLS-158, O56) is built by the same
+  commit. No interviewer and no player was started: the script's call to a model is replaced by a stand-in in
+  every test.
+- Dec 31, 04:38:55 to 04:51:04 (the runner's own times). The merged state f7e22ac8 checked in the main checkout,
+  no emulator in use before [VERIFIED by execution]: `python3 tests/tools_check.py`: Ran 202 tests, OK
+  (skipped=3); the tests of the team digest and the digest: Ran 23 tests, OK, none skipped; `uv run
+  tests/play/check_play.py`: 31 ok lines, exit 0; `uv run tests/play/check_server.py`: all checks passed, exit 0;
+  `check_config.py`: five lines, each 0 faults (208 scripts); `tests/evidence_check.py`: 0 changed or missing.
+- Dec 31, 04:52 to 04:54 (the commits' own times). TLS-158 had no review of its own, since its rule was built
+  inside TLS-261: a code-reviewer read it alone at the merged commit and accepted it, with two should-fix points
+  that became TLS-269 (below). In review.
+- Dec 31, 04:52 to 05:01 (the commits' own times). DOC-041, the picture of the rounds, drawn by the orchestrator
+  (e4418abd, 2447bf11). A code-reviewer read every statement of its source (about 100: 2 must-fix, 6 should-fix,
+  5 notes) and an inspector looked at the drawing (nothing cut off; five should-fix). A slip of the
+  orchestrator's: the first drawing said that the caretaker restarts what dies and drew the doc-keeper in another
+  model's colour. All findings taken in (f7c9c6b3); the reviewer's second look found one more (three topics are
+  new, not four: 5423b79c); its third look: accept. In review.
+- Dec 31, 04:40 to 05:02. DOC-040, the cycle's documents ("The cycle" in the teams' guide with a table of what a
+  play round gives each team; "From a play round" in seven briefs; the interviewer's topics; the team digest's
+  command; the standing yes of O95 in the commands document and the approvals page): two writers one after
+  another, a reviewer (fix, three points), a fixer, a second look (fix, one point), the orchestrator's own last
+  corrections, and a third look by another code-reviewer: accept. Merged as one commit, 7172d196, at 05:00:13 (18
+  files, each as at the reviewed tip). On the merged state [VERIFIED by execution]: `tests/docs_check.py`: 91
+  documents checked, 0 missing paths, 0 stale commands; `reference.py --check`: 6 reference pages checked, 0
+  differ; `check_config.py`: five lines, each 0 faults; `tests/evidence_check.py`: 0 changed or missing; the sets
+  check: 0 faults; `tests/tools_check.py`: Ran 202 tests, OK (skipped=3), ended 05:02:30. In review. Two slips of
+  agents: a writer made an empty file in the machine's temporary folder by a stray command and removed it two
+  minutes later; a reviewer removed its own scratch folder before the `test -d` the rule asks for.
+- Dec 31, 05:02 to 05:13 (the commits' own times). DOC-039, the prompt for the next session
+  (`docs/NEXT_SESSION.md`), written by the orchestrator on the owner's own draft of Dec 31 (the draft is not in
+  the repository). A code-reviewer read it against the draft, section 4 of this ledger and the repository: fix
+  (four must-fix: opening question 2 asked again what the owner decided in O84; "the owner set the order of
+  rounds" was untrue; the draft's high effort and its limit on spending were lost; six should-fix, four notes).
+  Corrected (e70815ea); second look: fix (the limit was not in the owner's wording; the counts the prompt cited
+  were not in this ledger: section 8 holds them now); corrected (2aab8dd5); third look: accept. In review.
+  TLS-181's Log gained a line: the research seats' lists of tools must hold the web tools. A slip of the
+  orchestrator's: the commit of the second corrections was first made with the ticket's lines alone, because the
+  script that writes the corrections had stopped and the commands after it ran on; seen at once in the commit's
+  list of files, and the unpushed commit was made again with the corrections.
+- Dec 31, 05:07 (the commit's own time). The last follow-ups filed (proposals file `audit-dec30-bi.md`): TLS-269
+  (the interviewer between two sessions, and tests on the brief as built: approved by the orchestrator as a tool
+  fix that changes no rule and no question (O29), to be built before the first play test), TLS-270 (six small
+  faults of the team digest), DOC-043 (the proposal round's guide: a step that did not finish), DOC-044 (what
+  becomes of a proposal its review turned down: the owner's to decide), DOC-045 (one sentence on the standing
+  yes). `ticket.py check`: 477 tickets, 0 faults.
+- Dec 31, 05:04:52 to 05:13:41 (the run's own times). The whole folder of the orchestrator's tests, once for this
+  batch (O73), in a checkout of its own at 892c8d5a, no emulator in use before [VERIFIED by execution]: `python3
+  -m unittest discover -s agents/orchestrator/tests`: Ran 849 tests in 528.267s, OK, exit 0. The commits after
+  892c8d5a changed only documents and ticket files.
+- Dec 31, 05:15. QA O started at 7f5a8d94: seven QA agents, each in a checkout of its own (TLS-257 and TLS-258;
+  TLS-261, TLS-158 and TLS-262, with the finished build and real emulators for the two play checks; TLS-230,
+  DOC-024 and DOC-040; DOC-018's two sets, one agent each; DOC-037; DOC-039 and DOC-041), and beside them two
+  code-reviewers that look at what later merges did to the files of six earlier tickets. The approved change of
+  `CLAUDE.md` (DOC-036) is committed only after QA's word on the tickets its lines lean on (O48).
