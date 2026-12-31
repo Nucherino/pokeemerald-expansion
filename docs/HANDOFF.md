@@ -4,7 +4,7 @@ For a session that starts on a new machine. Read this after `CLAUDE.md`. Keep it
 done, and commit it with the work. The repository is public: no names, addresses, ids or raw session logs in here.
 
 
-**Start here (Dec 31, 07:22 UTC): the owner's audit of Dec 30 and 31 is done. What comes next is work on the
+**Start here (Dec 31, 07:56 UTC): the owner's audit of Dec 30 and 31 is done. What comes next is work on the
 game itself, and its prompt is [`NEXT_SESSION.md`](NEXT_SESSION.md). This block replaces the three that the
 audit wrote here while it ran; what happened hour by hour is the log of `agents/results/audit-dec30/ledger.md`
 (section 10). The blocks below this one are from before the audit and are still true where this one does not say
@@ -22,9 +22,9 @@ otherwise.**
   `ledger.md` (the owner's answers word for word in section 4, O1 to O96, the cost in section 8). How each tool works
   now is in `docs/ops/README.md`: sixteen guides, eleven reference pages of which a script writes six, four
   pictures. `docs/learn/README.md` teaches the same system to a newcomer.
-- **Tickets.** The audit filed 211 tickets (TLS-107 to TLS-273, DOC-007 to DOC-050): 146 are closed, 2 rejected
+- **Tickets.** The audit filed 214 tickets (TLS-107 to TLS-276, DOC-007 to DOC-050): 146 are closed, 2 rejected
   (TLS-236: TLS-127 had already corrected its fault; TLS-272: the same change as the first half of TLS-250), 33
-  approved and not built, 28 proposed, and 2 not closed (DOC-008 implementing, DOC-050 implementing). Each closed
+  approved and not built, 31 proposed, and 2 not closed (DOC-008 implementing, DOC-050 implementing). Each closed
   one was built by one agent, read by a reviewer that did not build it and found ready by QA that did neither;
   the one exception is TLS-118 (the owner set the branch rules by hand, the orchestrator read them back).
   `python3 agents/tickets/ticket.py check` counts no fault. A ticket not built in the audit stays approved for a
@@ -70,7 +70,7 @@ otherwise.**
     script rewrites); DOC-042 (The row of checks for a balance change no longer says to delete a results file);
     DOC-045 (The commands document says that a yes for one job also serves once the standing yes is over);
     DOC-047 (The picture of the teams and rounds: four labels).
-  - *Proposed, 23 that need the owner's yes* (each is a point of `owner-questions-4.md`, sections 2 to 4).
+  - *Proposed, 26 that need the owner's yes* (each is a point of `owner-questions-4.md`, sections 2 to 4).
     TLS-159 (A fleet job plays with Haiku unless the owner's yes names another model and why); TLS-210 (A check
     record that is not UTF-8 ends the gate with a traceback and not with a reason); TLS-211 (A part's record
     committed as executable is skipped by collect without a line); TLS-220 (The gate asks for the settings check
@@ -88,9 +88,12 @@ otherwise.**
     is no ticket being built); TLS-256 (The audit's workflow scripts become tools of the repository); TLS-260 (A
     ticket whose paths hold a pattern that can reach a `.claude/` folder is not a documents-only ticket); TLS-265
     (A stored game keeps the list of pictures its player was shown); TLS-267 (One table of every map, and a map
-    drawn as a picture); TLS-268 (A check of a round's source list and rights list); DOC-043 (The guide of a
-    proposal round says what the orchestrator does when a step did not finish); DOC-044 (What becomes of a
-    proposal that its review rejected or QA found not ready).
+    drawn as a picture); TLS-268 (A check of a round's source list and rights list); TLS-274 (A run whose lock
+    record could not be written does not end with the command's own 0); TLS-275 (The lock script says what it
+    cannot do where the system has no process handles); TLS-276 (The digest's pairing test fails, and no longer
+    skips, when the interviewer's table of topics is missing); DOC-043 (The guide of a proposal round says what
+    the orchestrator does when a step did not finish); DOC-044 (What becomes of a proposal that its review
+    rejected or QA found not ready).
 - **What works now that did not before the audit.** One line each; the ticket ids lead to
   `agents/tickets/CLOSED.md`, and `docs/ops/` says how each part is used.
   - *Pushes and checks.* GitHub refuses a deletion or a force-push of `dev` and `master` (a ruleset the owner
@@ -823,7 +826,7 @@ links when pasted (plain text); the owner may paste them again from the ticket's
 
 ## Open with the owner
 
-- From the audit: `agents/results/audit-dec30/owner-questions-4.md` (sections 2 and 3, each point with three
+- From the audit: `agents/results/audit-dec30/owner-questions-4.md` (sections 2 to 4, each point with three
   options), and the eight opening questions of `docs/NEXT_SESSION.md`.
 - Theirs if they wish: the wording of the bosses', practice-fight and revenge lines; the showcase's data after the
   level changes (`showcase/data.js` is regenerated, the page itself is updated only on their word).

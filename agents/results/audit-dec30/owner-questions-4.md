@@ -2,7 +2,7 @@
 
 This page continues `owner-questions-3.md` beside it, which stays as the fourth landing put it on `dev`: a stored
 file is not changed once `dev` holds it. It holds every point that was open when the audit ended on Dec 31, the
-follow-up tickets that wait for the owner's yes included (points 69 to 71). None of them stops the next session's start: that session asks its own eight opening questions first
+follow-up tickets that wait for the owner's yes included (points 69 to 71 and 73). None of them stops the next session's start: that session asks its own eight opening questions first
 (`docs/NEXT_SESSION.md`, "The opening questions"), and each point here can wait until its work comes up. The
 owner's words for the answers given so far are in `ledger.md`, section 4 (O1 to O96).
 
@@ -47,8 +47,8 @@ the 108 Haiku games, and each line found things the other did not (6 and 7 ticke
 differed in effort and in games a type, so the measure cannot say the model alone made the difference. The
 owner's table of seats (Dec 30) gives the player's seat Haiku at high effort, so another model is an exception
 that a yes must name.
-These three options also replace the three in `player-models.md`, which were written before the owner chose the
-small play test (O93). Costs are estimates from round 4's stored per-game figures: a Haiku game (high effort) cost
+`player-models.md` beside this page gives the same three options with the measurements behind them; its first
+three, written on Dec 30 for a full round, were replaced when the owner chose the small play test (O93). Costs are estimates from round 4's stored per-game figures: a Haiku game (high effort) cost
 $0.52 on average (108 games, $56.14) and a Sonnet game (low effort) $3.40 (18 games, $61.11). [ESTIMATED — NOT
 EXECUTED: nothing is run by this page.]
 - A (usual practice): one default, as the ticket proposes and the seats table says: a fleet plays with Haiku at
@@ -283,9 +283,10 @@ new fault of a check, a new guarded file or a new refusal of a tool that people 
 asked. A reviewer of the audit's last pass found on Dec 31 that some follow-ups were not handled so. Two agents
 that had approved none of them then held 73 follow-ups against the rule's words (33 approved and not built, 16
 proposed that said they need no yes, 24 closed ones that were filed after the rule and hold no recorded yes), and
-a third reader went through their rows. Points 69 to 71 hold what they found: 11 proposed tickets, 10 approved
-ones and 2 closed ones. Where the readers could not tell, or did not agree, the ticket is here. Other follow-ups
-that wait for the owner have points of their own above (10, 46, 49 to 58 and 66).
+a third reader read every ticket they marked and a sample of those they passed. Points 69 to 71 hold what they
+found: 11 proposed tickets, 10 approved ones and 2 closed ones. Where the readers could not tell, or did not
+agree, the ticket is here. Other follow-ups that wait for the owner have points of their own above (10, 46, 49 to
+58 and 66).
 
 **69. Proposed follow-up tickets that the rule of O29 asks about (11 tickets).** None is built. Six change a
 check, the push gate or a refusal (TLS-210, TLS-252, TLS-253, TLS-255, TLS-256, TLS-268). Three change none of
@@ -342,7 +343,7 @@ before the owner's answer: each ticket's Log and the handoff say so.
   `tests/tools_check.py` also reads the first argument of `mock.patch` calls, and a string target that names the
   simulator's module is a fault.
 - TLS-242, "The push gate's script has a word that asks for every check": one word of `pre_push.py` (for example
-  `--all`) runs or lists every check. A separate change makes the gate for a push to `master` ask for all of them,
+  `--all`) runs or lists every check. The ticket also makes the gate for a push to `master` ask for all of them,
   whatever the changed paths are: every push to `master` then asks for every check. Nothing asked today is asked less.
 - TLS-249, "A kind that starts the simulator another way cannot stand beside a spending approval with no end day":
   `job_auth.py` knows the simulator's other spelling and refuses a kind whose start reads its command from `rest`.
@@ -367,7 +368,10 @@ O29 although they change a rule or a check; both are closed.
   names what is looser for `gate`. The second party's word for each guarded file was not given at the merge
   (`c59a6d5f`): QA's sentence for `gate` is stored for the landing push, as the TLS-230 paragraph says. For
   `test-folders` (`test_locks.py`) QA's stored sentence covers this ticket's ten lock tests together with twelve
-  tests of another script ("10 lock and 12 collector tests added").
+  tests of another script ("10 lock and 12 collector tests added"). On Dec 31 the second reader of `gate` for the
+  landing read the whole change of `locks.py` against `dev` and gave its word. It found that of the two cases the
+  first only narrows a hold that TLS-127 added in this same landing (`dev` has no such hold), and that the second
+  is looser than `dev` for every kind of job.
 - TLS-230, "A file with a standard module's name beside a script the build runs is a fault of the settings check":
   the settings check faults such a file in a folder of `app/`. What it had: a builder; a reviewer that did not build
   it (accept at `6e4a4acd`, and of the five document places at `dd6012a7`); QA (one verdict, ready: run at `8956f803`, recorded for
@@ -389,3 +393,22 @@ this point asks only whether any of it is kept private.
   repository's history.
 - C: the story's direction leaves the prompt and the handoff, and the owner keeps it in a note that is not in the
   repository; the prompt says only that such a note exists.
+
+**73. Three small tickets from the second readers of the last landing (TLS-274, TLS-275, TLS-276).** Two QA
+agents read every guarded file of the landing for the second party's word that the gate asks; both gave it, and
+nothing had to be put right first. They left three notes. Each would add a refusal or make a test stricter, so
+each is filed as a proposed ticket that waits for you:
+- TLS-274: a run of the lock script whose lock record could not be written can end with the command's own 0,
+  and so be counted as passed or as done (since TLS-127; it needs a fault of the disk or of the lock folder's
+  file). Proposed: such a run ends with 2.
+- TLS-275: on a system without process handles (a kernel before 5.3) the lock script stops nothing when a
+  kind's time limit is reached (since TLS-127; read from the code, not tried; this audit's machines have such
+  handles). Proposed: either a refusal at the start of a job there, or one sentence where the script is described.
+- TLS-276: one test of the team digest skips, where it should fail, if the interviewer's table of topics is
+  missing.
+
+A is heavily recommended.
+- A: all three are built in the next session, each with a builder, a reviewer and QA and the second party's
+  word at the push; TLS-275 as a refusal.
+- B: TLS-274 and TLS-276 are built so; TLS-275 becomes the one sentence and no refusal.
+- C: none is built; the three limits are written where the lock script and the tests are described.

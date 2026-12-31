@@ -471,6 +471,9 @@ reviewed and checked each, as it happens.
 | TLS-271 | A proposal round's review form takes sources and rights, and its briefs say that a web page's text is material |  |  |  | approved |
 | TLS-272 | The evidence check holds the audit's five working pages still, now that the audit has ended |  |  |  | rejected |
 | TLS-273 | A proposal round's QA is asked for research of its own, and its form takes it |  |  |  | approved |
+| TLS-274 | A run whose lock record could not be written does not end with the command's own 0 |  |  |  | proposed |
+| TLS-275 | The lock script says what it cannot do where the system has no process handles |  |  |  | proposed |
+| TLS-276 | The digest's pairing test fails, and no longer skips, when the interviewer's table of topics is missing |  |  |  | proposed |
 
 ## 6. The lock test's correction (commit `2c0fabee`)
 
@@ -872,16 +875,17 @@ are beside this file.
 The follow-ups that the orchestrator approved itself. The owner's rule of Dec 30 (O29) lets the orchestrator
 approve a follow-up only when it changes no rule. On Dec 31 the reviewer of the audit's last pass found proposed
 follow-ups that change a check or the push gate and said they need no yes. Two reviewers that had approved none of
-the tickets then read 73 follow-ups against the rule's words, and the reader of the owner's page went through
-their rows (the log, Dec 31, 07:01 and 07:17). Found: 2 closed tickets (TLS-222, which also loosens one hold of
-the lock script for players' jobs, and TLS-230, a new fault of the settings check), 10 approved and not built, and
+the tickets then read 73 follow-ups against the rule's words, and a third reader, that of the owner's page, read every ticket
+they marked and a sample of those they passed (the log, Dec 31, 07:01 and 07:17). Found: 2 closed tickets (TLS-222, which also makes the lock script looser in one case (a failure log that cannot be written no longer
+ends a run, for every kind of job), and TLS-230, a new fault of the settings check), 10 approved and not built, and
 11 proposed (9 by the audits, 2 more on which the readers did not agree). They are points 69 to 71 of
 `owner-questions-4.md`. The 11 proposed carry `needs_owner: yes` now; the 10 approved are not built before the
-owner's answer (section 9). Every closed change has its ticket, a builder, a reviewer that did not build it, QA
+owner's answer (section 9). Every closed change except TLS-118 (the row of Gate 5 above) has its ticket, a builder, a reviewer that did not build it, QA
 and evidence, and no check or gate was passed by, which is what Gate 5 asks; that two closed changes and ten
 approvals went past the owner's rule for follow-ups is a fault of the orchestrator's approvals. It is counted
 against the last phase's check that nothing the owner decides was changed without a yes, and it is the owner's to
-judge (point 71).
+judge (point 71). On the same day the two second readers of the last landing's guarded files left three notes that are filed as
+proposed tickets with `needs_owner: yes` (TLS-274, TLS-275, TLS-276: point 73 of `owner-questions-4.md`).
 
 ## 10. Log
 
@@ -3561,3 +3565,35 @@ Times are UTC, Dec 30.
   both writers of 07:01 were started without naming the seat for architectural documents, so they ran on the
   routine seat: one finished, the other reached its bound of 60 turns and returned nothing, and at 07:08 a writer
   on the architectural seat took over its unfinished work.
+- Dec 31, 07:55. The last readers before the landing's candidate. (1) The request for a play test
+  (`player-round-request.md`) went through four rounds of a writer on the seat for architectural documents and
+  three looks of QA. The third look found that, run as written, the commits that write an approval would be
+  refused by the gate's own tests, which pin the approval's state as it is today (in `tests/tools_check.py` and
+  in `test_scheduler.py`, `test_locks.py` and `test_reference.py` of the orchestrator's tests). The orchestrator
+  ruled: a commit that writes an approval changes the pinned tests and writes the reference page again in the
+  same commit, under a ticket that needs the owner, and the words of each yes say so. The fourth writer wrote
+  that into the request's section 3 and found more pinned places. (2) Two fresh readers, QA and a reviewer, then
+  read the whole candidate three times, with two rounds of fixes by a writer between. QA's must-fix points: two
+  rules of the owner's were missing from the request (a failed paid job waits for the owner: O34 and O50; the
+  owner sees the new sentences and the first list of questions before they are used: O94), and one cell was
+  untrue (where round 4's games ended); all three are corrected, and four of its notes are answered with a
+  sentence each. The reviewer's must-fix was outside the pages: the handoff's last section named sections 2 and 3
+  of the owner's page and left out section 4. The orchestrator corrected it, and the reviewer's other points: the
+  reason given in the prompt's sentence on the held follow-ups; two sentences of section 11; the registry's rows
+  that hold tickets of point 70; and the registry's line on TLS-118, which has QA's line and lacks a reviewer's
+  accept. A slip of the orchestrator's, the eighth since 05:53: the fix rounds' writer was given the three pages
+  only, so that one line of the handoff stood through three readings. A correction of the entry of 07:17: it says
+  eight judgement calls among the nineteen open follow-ups that the audits marked; the rows hold seven (TLS-225,
+  TLS-238, TLS-270, TLS-271, DOC-043, TLS-265, TLS-267). (3) Two QA agents read every guarded file of the landing
+  for the second party's word: for the push to `dev` the range from 531e5929 to d0984785, and for the push to
+  `master` the longer lists, where the earlier landings' ranges rest on the words stored at their pushes and the
+  readers read themselves what no stored word named. Both gave their word for all five guards on both lists, with
+  no must-fix. Their notes: since TLS-127 the lock script has two cases that no earlier sentence named (a run
+  whose lock record could not be written can end with the command's own 0; on a system without process handles
+  nothing is stopped at a time limit), and one test of the team digest skips where it should fail. They are filed
+  as TLS-274, TLS-275 and TLS-276, proposed, each needing the owner's yes, and are point 73 of the owner's page;
+  a fourth note went to TLS-250, which held it already. Of the two cases in which QA had called TLS-222 looser,
+  the reader found one looser than `dev` (a failure log that cannot be written no longer ends a run, for every
+  kind of job); the other narrows a hold that TLS-127 added in the same range. Point 71 and section 11 say so
+  now. (4) By the workflow tool's own counts: the last readers 9 agents and 1,590,491 tokens; the guard readers 2
+  agents and 624,120 tokens.
