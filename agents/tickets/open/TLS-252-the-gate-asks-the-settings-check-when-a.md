@@ -45,3 +45,4 @@ generated page follows; one row of the commands document's table "Which checks f
 
 ## Log
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bd.md.
+- 2026-12-31, orchestrator: Passed on from TLS-230's documents (its reviewer's note at dd6012a7): docs/WORKFLOWS.md, 'Which checks for which change', the row that begins 'anything but a document in `app/dev_scripts/`' gives the reason the settings check is asked as 'the names of the tracked Python files outside `app/`'; since TLS-230 the check also reads the names directly in the six folders of `BUILD_FOLDERS`. This ticket changes that row: say it there.
