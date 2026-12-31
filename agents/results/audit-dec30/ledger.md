@@ -2818,3 +2818,48 @@ Times are UTC, Dec 30.
   coders 74.1M, QA 71.2M, reviewers 61.4M, writers of documents 53.9M, senior coders 7.2M, analysts 4.2M, leads
   2.1M. The 450M mark is about half an hour away; section 8's two tables end at 20:53 and 17:31 and are brought
   up to date with the last count.
+- Dec 31, 01:08. DOC-025's second fix pass ended (two agents, 154,248 tokens by the workflow's own count;
+  01:02:23 to 01:08:07): doc-keeper-161 wrote the four points, and a reviewer new to the ticket accepted them at
+  3fe84a8f, with notes only. The writer narrowed one sentence I had given to the nearest true one (`git branch
+  -d` refuses only a branch that has commits of its own); the reviewer showed that in a made-up repository.
+  Merged as ONE commit 9205655e (01:09:25; the two files are the accepted blobs). Checks on the merged state:
+  reference pages 0 differ, documents 0 missing paths, the settings check five lines with 0 faults, tickets 0
+  faults, evidence 0 changed or missing; the tools' check 183 tests OK (3 skipped), ended 01:10:33. DOC-025 is in
+  review (91de822a) [VERIFIED by execution].
+- Dec 31, 01:09. TLS-222's line ended (four agents, 533,345 tokens; 00:08:59 to 01:09:29). Built at 4b6db1c3 by
+  coder-199; the first reviewer accepted with one should-fix: in one state the new script sent a signal the old
+  one did not (past the limit, a shell a player left behind had its whole session stopped), and the builder's
+  report had said there was no new signal. coder-200 took that signal away again at 2f25b94e, with a test that
+  fails without it; a second reviewer accepted, after comparing old and new on 18 made-up states (nothing that
+  was held is freed; no new signal). What stays, and matters for player rounds: what outlived a players' program
+  holds the players' lock until it ends, also past the job's limit, and no script stops it; the documents will
+  say so. The reviewers' four notes that are not built go to a follow-up ticket of low priority.
+- Dec 31, 01:10. TLS-216's review as built ended (one agent, 142,945 tokens; the resumed run 00:57:52 to
+  01:10:39): accept at 56032ed0, nothing in the ticket's files to put right. The reviewer ran the orchestrator's
+  whole test folder at the builder's commit (809 tests: only the two outside tests fail, each for the builder's
+  reason; both pass with the base's scripts and settings) and compared old and new on 1,266 random queues in
+  today's form (0 differences). From its findings: two sentences of the builder's proposed document text are
+  written otherwise (`covers` names seven kinds today, two more script-only checks may stand beside `no end day`;
+  an entry that is not whole refuses the whole queue, free work included); more documents for DOC-018; nothing
+  compares the round an authorized players' entry names with the queue job's round (to TLS-243, which needs the
+  owner); a made-up kind spelled as a module or through `bash -c` would pass beside `no end day` (a low
+  follow-up).
+- Dec 31, 01:16. THE TICKET TOOL REFUSED to add docs/WORKFLOWS.md to TLS-222's paths: "TLS-216 and TLS-222 are
+  both being built and share a path". Not worked around. The tool's rule (two tickets being built never share a
+  file) and rule 6 (documents in the commit of what they describe) meet in the commands document, which both
+  tickets must change, while TLS-216's list of files is held by the owner's recorded yes; and TLS-247 could not
+  start while TLS-222 was being built (both name test_locks.py), although TLS-216 cannot pass its tests without
+  TLS-247. The one legal order, by the ticket guide's own words for the states: TLS-222 is built and accepted, so
+  it moved to `testing`, its tests ran on the audit's tip with its reviewed code on top (integration commit
+  39c98509: "Ran 231 tests in 231.906s, OK", 01:18:21 to 01:22:13 [VERIFIED by execution]), and it moved to
+  `review` at 2f25b94e; then its paths gained its six documents, and TLS-247 could be started. TLS-222 is NOT on
+  the audit's branch yet: it is merged with its documents as one commit. A finding for the synthesis:
+  docs/WORKFLOWS.md is one file that nearly every tool ticket must change, and with the tool's path rule it makes
+  a queue of tickets that could otherwise be built side by side.
+- Dec 31, 01:23. Two jobs started. (1) TLS-222's documents: 24 numbered sentences in six documents, three writers
+  one after another (doc-keeper-162, 163, 164; fixer doc-keeper-165) on the integration branch t/docs-j20 (base
+  39c98509), then one reviewer; my split-documents script got two more arguments (a worktree and a branch) so
+  that it can run on an integration branch. (2) TLS-247 (coder-203, fixer coder-204) in a worktree cut from
+  c0679e09: the audit's tip with TLS-222's and then TLS-216's reviewed code on top, one commit each (all ten
+  files of TLS-216 are the reviewed blobs; the reference pages there: 0 differ). At this moment: two builders
+  (TLS-244, TLS-247), one writer at a time, one reviewer; TLS-216's documents wait for TLS-222's merge.
