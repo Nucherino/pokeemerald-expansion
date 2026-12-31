@@ -1,0 +1,1 @@
+- [0:30, 0 badges, RustboroCity_PokemonCenter_1F] Monotype Fighting run: only Riolu L14 with Quick Attack, Endure, Feint, Metal Claw. Lost to Roxanne's team (Geodude 8, Amaura 9, Nosepass 11) and then to wild Ralts. Which Fighting-type Pokémon can I catch early, and how to beat Roxanne with few moves?

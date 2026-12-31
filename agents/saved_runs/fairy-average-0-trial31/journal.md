@@ -1,0 +1,15 @@
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] (auto) The run began: type FAIRY, starter TOGEPI:5. In Prof. Birch's lab in Littleroot.
+- [0:04, 0 badges, LittlerootTown_ProfessorBirchsLab] Run start: starter TOGEPI (Fairy, L5). Goal: head north via Route 101, Oldale, Route 103 to meet rival/Birch's child for Balls.
+- [0:06, 0 badges, LittlerootTown_BrendansHouse_1F] (auto) Lost to MAY_ROUTE_103_TREECKO: BULBASAUR:3. Party: TOGEPI:5.
+- [0:28, 0 badges, Route101] Took over run at Route 101 (play time 0:28). Togepi L10, 3 Potions, no Balls yet. Plan: Oldale, then Route 103 to meet rival/Birch's child.
+- [0:30, 0 badges, LittlerootTown_ProfessorBirchsLab] Beat May on Route 103 (friendly, she gave Pokedex, 5 Balls, Exp Share from Birch). Togepi L10. Next: catch Fairy-types on Route 102/103 and buy Balls at Oldale.
+- [0:33, 0 badges, OldaleTown_PokemonCenter_1F] (auto) Lost to ALLEN: ZIGZAGOON:4 TAILLOW:3. Party: TOGEPI:10.
+- [0:34, 0 badges, Route102] (auto) Caught: CLEFFA:6. Party: TOGEPI:10 CLEFFA:6.
+- [0:35, 0 badges, Route102] Caught CLEFFA L6 on Route 102 (fairy). Party: Togepi L10, Cleffa L6. Hunting more fairy wilds on Route 102 grass, then Petalburg (Dad's gym, Norman).
+- [0:37, 0 badges, Route102] (auto) Caught: SWABLU:6. Party: CLEFFA:7 TOGEPI:11 SWABLU:6.
+- [0:42, 0 badges, PetalburgCity_PokemonCenter_1F] Took over at Petalburg Pokemon Center (play 0:42). Team: Cleffa L8, Togepi L11, Swablu L6 (all Fairy). 13 Poke Balls, 4 Potions, Exp Share. Next: Dad (Norman) at Petalburg Gym, then Route 104.
+- [1:00, 0 badges, Route104] (auto) Caught: SNUBBULL:8. Party: SWABLU:9 CLEFAIRY:10 TOGEPI:12 SNUBBULL:8.
+- [1:08, 0 badges, Route104] (auto) Caught: RALTS:9. Party: TOGEPI:13 CLEFAIRY:11 SWABLU:10 SNUBBULL:10 RALTS:9.
+- [1:10, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro, play 1:10. Team: Togepi L14, Clefairy L12 (evolved from Cleffa), Swablu L10, Snubbull L10 (caught Rt104), Ralts L9 (caught Rt104). Wally got the Route 102 Ralts tutorial. 11 Poke Balls, 1 Great, 1 Premier. Aide in Rustboro Center: needs 3 NON-fairy in PC, then he trades for a fairy (once, +1 per badge). Togepi fainting often: keep Togepi healthy.
+- [1:15, 0 badges, Route104] Took over run at play 1:15, on Route 104 heading to Rustboro. Team: Togepi L14, Clefairy L12, Swablu L10, Snubbull L11, Ralts L9 (all fairy-type). 11 Poke Balls, 5 Potions, Exp Share. Next: Roxanne (Rustboro Gym), but first check the Professor's aide for a free Pokemon (per Next line).
+- [1:16, 0 badges, RustboroCity_PokemonCenter_1F] Rustboro Center aide needs 3 NON-fairy catches in PC before he trades a Fairy (PC currently empty of others). Next line in state was misleading ('free Pokemon now'). Heading to Roxanne at Rustboro Gym.
