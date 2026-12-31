@@ -27,8 +27,8 @@ may come in: `switch` in a single battle, against twins and in STEVEN's tag batt
 given and taken and a Mega Evolution, on saves/league.sav (check_mega), and where
 `go` must end up: a tile by map, who is there now, a storm's cave, shut doors, the Seafloor Cavern, Petalburg Gym
 and the League's rival (check_routes), Fortree's and Mossdeep's Leaders in one call each (check_rooms), and names, `buy` away from a counter, a walking trainer and what the replies
-say (check_tools), and what a player is asked when its run is over, at a job's Badge and at the Hall of Fame
-(check_run_over). The interviewer's question
+say (check_tools), what a player is asked when its run is over, at a job's Badge and at the Hall of Fame
+(check_run_over), and that `state` gives no Badges or money where no game is loaded (check_title). The interviewer's question
 (ask.txt) reaches a reply once and its answer is filed. About fifteen minutes; `--only check_switch,check_faint` runs
 those parts alone (check_bag, check_boxes and check_lost need the save an earlier "main" left in agents/runs).
 Run it after changing play_tools.py, play/, harness.lua or mcp_server.py."""
@@ -2384,6 +2384,39 @@ def check_run_over() -> None:
     print("ok: a run ended at its job's Badge is asked about the part it played, one that reached the Hall of Fame about the whole game")
 
 
+def check_title() -> None:
+    """Where no game is loaded, `state` says so and gives no number of one (TLS-259: after the credits a player read
+    "Badges 0, ¥0" and the story's first step, and took its save for lost). On the cable car's save, by the game's soft
+    reset, which the credits end in too: just after it, when memory holds no save, and at the title screen; continued,
+    `state` reads the game again."""
+    run = "check-title"
+    tools, _, g = continued(run, REPO / "agents/mcp/saves/cable-car.sav")
+    before = tools["state"](name=run).split("\n")[0]
+    assert "Badges 5" in before, before
+
+    def unloaded(where: str) -> None:
+        reply = tools["state"](name=run)
+        assert reply.startswith("No game is loaded yet") and not any(word in reply for word in ("Badges", "¥", "Next:")), f"{where}:\n{reply}"
+
+    tools["press"](name=run, buttons="A+B+START+SELECT", hold=8, release=60)
+    unloaded("just after the reset")
+    for _ in range(20):
+        if "Task_TitleScreenPhase3" in g.tasks():
+            break
+        tools["press"](name=run, buttons="START", release=30)
+    assert "Task_TitleScreenPhase3" in g.tasks(), g.tasks()
+    unloaded("at the title screen")
+    for _ in range(20):
+        if g.screen() == "CB2_Overworld":
+            break
+        tools["press"](name=run, buttons="A", release=45)
+    tools["advance"](name=run)
+    reply = tools["state"](name=run)
+    assert reply.split("\n")[0] == before and "\nNext: " in reply, reply
+    tools["stop"](name=run)
+    print("ok: at the title screen and after a reset `state` says that no game is loaded, and reads it again once continued")
+
+
 def on_save(check) -> None:
     """A check that plays on from the save made at Oldale's Center by main(): on a copy, as `start` empties its folder."""
     with tempfile.TemporaryDirectory() as folder:
@@ -2398,7 +2431,7 @@ PARTS = {  # in the order they run
     "check_long_text": check_long_text, "check_centers": check_centers, "check_arrows": check_arrows, "check_rematch": check_rematch,
     "check_faults": check_faults, "check_muddy_slope": check_muddy_slope, "check_pictures": check_pictures,
     "check_switch": check_switch, "check_routes": check_routes, "check_rooms": check_rooms, "check_tools": check_tools,
-    "check_replies": check_replies, "check_mega": check_mega, "check_run_over": check_run_over}
+    "check_replies": check_replies, "check_mega": check_mega, "check_run_over": check_run_over, "check_title": check_title}
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()

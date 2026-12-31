@@ -206,6 +206,12 @@ class Game(ReadsPokemon, ReadsScreen, KeepsBooks):
     def in_battle(self) -> bool:
         return bool(self.u8(self.at["gMain"] + self.main_state + 1) & 2)
 
+    def loaded(self) -> bool:
+        """A game is in play: CONTINUE or NEW GAME started its clock (sPlayTimeCounterState, src/play_time.c), which a reset
+        stops. Until then the saved game in memory is not one the player is in: after a reset there is none for some
+        seconds, and it read as 0 Badges, ¥0 and the story's first step (TLS-259: after the credits)."""
+        return bool(self.u8(self.at["sPlayTimeCounterState"]))
+
     def locked(self) -> bool:
         return bool(self.u8(self.at["sLockFieldControls"]))
 
