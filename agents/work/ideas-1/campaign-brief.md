@@ -9,20 +9,18 @@ what one team needs from another is written here. It proposes nothing: it says w
 - **A much longer main story that the League closes.** "The Elite Four and Champion must remain the final required story content." No
   new story after them.
 - **A League with aces around level 90** (today 67 to 72), reached without faster experience. Show 90, 95 and higher with what each costs.
-- **Level 100 before the League through play and not through grinding**, looked at apart for a team of six (goal A) and for nearly the
-  whole roster of the type (goal B). A level-100 team must still need good decisions.
+- **Level 100 before the League through play and not through grinding**, for the team of six a player uses: "The six you play with get there
+  through the story. The others stay lower." (the owner's choice of Dec 31). A level-100 team must still need good decisions.
+- **The next version starts as a new game** (the owner's choice of Dec 31): today's saves need not load, so a direction may lay out flags,
+  variables and the space of a save anew and is not bound to the room for about 30 trainers that is left today.
 - **"A slightly darker, more mature tone"** with the feel of a Pokémon adventure: "meaningful stakes, character motivations,
   consequences, mystery, conflict and stronger villain motivations, not gratuitous gore or a genre change."
 - **All 18 types, each with a journey of its own.** Every addition has a purpose in the story and in play.
 - The three directions are shown to the owner as "One table that compares them, and for each a map sketch and a few lines of sample
   dialogue." The owner picks one or mixes them; only then is it worked out.
 
-**What the owner has not answered yet, and what you assume until then** (the orchestrator writes the answers in here):
-
-| Question | Assume | Say in your paper |
-|---|---|---|
-| May the next version start as a new game, so that today's saves no longer load? | yes | what a "no" would cost your direction (then about 30 new trainers fit) |
-| Which Pokémon should be able to reach level 100 before the League? | the six through the story, and a quicker way, which anyone may skip, to raise the others | both goals apart, a team of six and nearly the whole roster, each with its cost |
+No question of this page waits for the owner any more. What your paper finds open and only the owner can decide goes into its risks, as a
+question with three choices.
 
 ## The task, in the words of the owner's draft
 
@@ -111,8 +109,8 @@ closed islands' old scripts still run. Write "not known" where your paper rests 
 The premise in three sentences and the themes; what it keeps, changes and adds; a table of chapters (after which Badge or
 event, where, what happens, which boss, new Gym or fight without a Badge, what it costs in ids, flags and maps, about how
 many hours; and for `level_curve.py --plan`: new trainers, Pokémon each, their level, the share that must be fought); a table
-of levels (each stretch's top level today and proposed, what is added there and why, the League; a team of six and nearly the
-whole roster at level 100, each with its own way and its cost); two or three lines for each of these: the villains, the rival
+of levels (each stretch's top level today and proposed, what is added there and why, the League; the way of a team of six to level
+100 with its cost, and where the others of the type then stand); two or three lines for each of these: the villains, the rival
 and Wally, the mentor, the guardians and the Totem, the legendaries, the League and the Champion's ending; what it touches
 (Badges, field moves, wild levels, quests, boss bands, flags, saves); how the 18 types keep a journey of their own; what it
 leaves out on purpose; its risks.

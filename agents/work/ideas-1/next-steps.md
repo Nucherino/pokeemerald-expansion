@@ -59,8 +59,8 @@ before `balance.encounter-analyst` starts.
 
 **1. The brief stands ready**: [`campaign-brief.md`](campaign-brief.md), written on Dec 31 from `campaign-facts.md`. It holds the owner's
 direction and answers; mandate 1 of the prompt word for word; the limits every direction keeps; the places and open threads there
-are; what is not known; and the form of a direction paper. It is yours to keep from now on: read it, write the owner's answers to
-the opening questions into its table, change what you see differently, and start the three writers.
+are; what is not known; and the form of a direction paper. The owner's answers of the afternoon of Dec 31 are in it. It is yours to keep
+from now on: read it, change what you see differently, and start the three writers.
 
 **2. Three writers**, side by side: seat `player-experience.lead`, role file `team-lead`, report by turn 45.
 

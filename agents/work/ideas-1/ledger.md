@@ -11,7 +11,7 @@ direction are in [`direction.md`](direction.md); what its checkers found is in [
 | Audits (17) and research (12) | done, stored, checked: the tables below |
 | Five answers on what a campaign depends on | done, stored, checked: [`answers/`](answers/checks.md) |
 | The animations of the 571 other moves | done, stored, forty of them looked at a second time without the first word: [`audit/animation-3-every-other-move.md`](audit/animation-3-every-other-move.md) |
-| The campaign brief (what the directions' writers work from) | ready: [`campaign-brief.md`](campaign-brief.md); the owner's answers to the opening questions still go into its table |
+| The campaign brief (what the directions' writers work from) | ready: [`campaign-brief.md`](campaign-brief.md), with the owner's answers of Dec 31, 16:42 UTC: a new game, and level 100 for the team of six |
 | **The three campaign directions** | **next**: the assignments stand in [`next-steps.md`](next-steps.md) |
 | Proposals, one lead for each of the owner's teams | next session |
 | Review, QA, and the owner's picks | next session |
@@ -19,7 +19,7 @@ direction are in [`direction.md`](direction.md); what its checkers found is in [
 ## On whose word
 
 The owner's yes of Dec 31, 12:16 UTC ("Best for us: all of it today") and 12:43 UTC (the reading run as one script's workflow); every answer that
-binds the round stands in [the audit's ledger](../../results/audit-dec30/ledger.md), section 4, rows O97 to O128. What the owner set for its second half:
+binds the round stands in [the audit's ledger](../../results/audit-dec30/ledger.md), section 4, rows O97 to O136. What the owner set for its second half:
 
 - the first focus is the longer campaign: story, maps and the way to level 100 (O102);
 - three campaign directions as one table that compares them, with a map sketch and a few lines of sample dialogue for each (O122);

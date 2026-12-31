@@ -74,6 +74,11 @@ section 4; they are not asked again):
 | Who plays | a full test: six games of each type on Haiku and one on Sonnet; a shorter one: ask for one model by name | O111 |
 | Tool tickets | they wait; one is built only when it blocks work on the game | O100 |
 | Findings and ideas | may stand in the public repository, spoilers too | O128 |
+| Today's saved games | need not load: the next version starts as a new game | O132 |
+| Level 100 before the League | the team of six a player uses, through the story; the others of the type stay lower | O133 |
+| Small mistakes in the text | TXT-034 and TXT-035 go with the first bug fix | O134 |
+| The tests of trainers, species and maps; a round's lists and pictures | a small check that runs by itself before a push (TLS-289); the quick checks only (TLS-294) | O135, O136 |
+| The section "Where the game is going" of `docs/DESIGN.md`, and the lines of `CLAUDE.md` of Dec 31 | both stay as they are | O130, O131 |
 
 ### Repository authority: the first half hour
 
@@ -116,19 +121,22 @@ A script's head says what it does: read it before you run the script, for severa
 stored files when run. Do not trust old command examples without checking current source and docs. Current
 `CLAUDE.md` and actual repository behavior are authoritative.
 
-**4. Write to the owner once**: the state in two lines, a request for a `/usage` reading, that you now build BUG-021
-(below), and the opening questions that have no answer yet ("The opening questions", below). Then go on; no question
-here stops the work.
+**4. Write to the owner once**: the state in two lines; a request for a `/usage` reading of the new week; that you now
+build BUG-021 with the two text corrections (below) and what that costs; and the wish that they open three pages of
+`agents/work/ideas-1/pages-for-the-owner.md`: why players drop a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows
+4, 6 and 7). A longer message arrives whole only as the last words of a turn, on a question card or in a file
+(`docs/HANDOFF.md`, "Working habits"): so write this one when the first agents are at work, and end the turn with it;
+their reports wake you. The seven opening questions were answered on Dec 31, and nothing here waits for a reply.
 
 Never push to `master` during this phase.
 
 ### Game design direction
 
 The owner's direction stands in `docs/DESIGN.md`, "Where the game is going", and in the owner's own longer words in
-`agents/work/ideas-1/direction.md`. In one breath: a monotype run of Emerald's Hoenn with a much longer, slightly
-darker main story that the League closes, its aces around level 90, level 100 before it through play and not through
-grinding, every one of the 18 types with a journey of its own, no story after the Champion. Every agent of this phase
-reads `direction.md` first. Do not substitute generic assumptions for either page.
+`agents/work/ideas-1/direction.md`. In one breath: a monotype run of Emerald's Hoenn with a much longer, slightly darker
+main story that the League closes, its aces around level 90, a team of six at level 100 before it through play and not
+through grinding, every one of the 18 types with a journey of its own, no story after the Champion. Every agent of this
+phase reads `direction.md` first. Do not substitute generic assumptions for either page.
 
 Verify the game's real levels from its files (`app/src/data/trainers.party`) before a table states them;
 `campaign-facts.md` holds those of today, checked on Dec 31. The teams the game really builds against a type are
@@ -256,9 +264,9 @@ harder, but only 90 are settled; Gyms 1 to 3 punish a neutral team three or four
 the League leans easy for a team below its level. With all of today's trainers beaten and new ones (three Pokémon each)
 at the team's own level, a team of six needs about 72 to 105 more of them after Juan for level 90 and 117 to 162 for
 level 100, by the species' growth rate (an erratic one 26 and 45, a fluctuating one 149 and 235), and nearly twice as
-many where they stand at level 62; nearly the whole roster needs 900 to 2,300. The game gives 16 Rare Candies before the
-League. A team that fights only what cannot be walked past is about level 57 at Sidney, ten under him. No win rate
-exists for a League of 90 or more. *Next:* each direction's curve with
+many where they stand at level 62. Nearly the whole roster would need 900 to 2,300; the owner does not ask for it
+(O133). The game gives 16 Rare Candies before the League. A team that fights only what cannot be walked past is about
+level 57 at Sidney, ten under him. No win rate exists for a League of 90 or more. *Next:* each direction's curve with
 `python3 agents/orchestrator/level_curve.py --plan FILE`; the study of the League against a level-100 team.
 
 **5. SPRITES (prefix SPR).** *Asked:* a complete inventory, classed keep, technical, palette or position correction,
@@ -323,8 +331,8 @@ then in detail for the chosen one alone, so that nobody works out what the owner
 
 1. **The brief** stands ready: `campaign-brief.md` in `agents/work/ideas-1/`, two pages, written on Dec 31 from
    `campaign-facts.md`: the owner's direction and answers, mandate 1 word for word, the limits every direction keeps,
-   the places and the open threads there are, what is not known, and the form of a direction paper (below). Read it,
-   write the owner's answers to the opening questions into it, change what you see differently. From then on it is yours
+   the places and the open threads there are, what is not known, and the form of a direction paper (below). The owner's
+   answers of the afternoon of Dec 31 are in it. Read it and change what you see differently; from then on it is yours
    to keep.
 2. **Three directions, side by side.** Three agents on the seat `player-experience.lead`, one for each of A, B and C
    of mandate 1, started with the Agent tool.
@@ -353,11 +361,11 @@ then in detail for the chosen one alone, so that nobody works out what the owner
 changes and adds; a table of chapters (after which Badge or event, where, what happens, which boss, new Gym or fight
 without a Badge, what it costs in ids, flags and maps, about how many hours; and for `level_curve.py --plan`: new
 trainers, Pokémon each, their level, the share that must be fought); a table of levels (each stretch's top level today
-and proposed, what is added there and why, the League; a team of six and nearly the whole roster at level 100, each with
-its own way and its cost); two or three lines for each of these: the villains, the rival and Wally, the mentor, the
-guardians and the Totem, the legendaries, the League and the Champion's ending; what it touches (Badges, field moves,
-wild levels, quests, boss bands, flags, saves); how the 18 types keep a journey of their own; what it leaves out on
-purpose; its risks.
+and proposed, what is added there and why, the League; the way of a team of six to level 100 with its cost, and where
+the others of the type then stand); two or three lines for each of these: the villains, the rival and Wally, the mentor,
+the guardians and the Totem, the legendaries, the League and the Champion's ending; what it touches (Badges, field
+moves, wild levels, quests, boss bands, flags, saves); how the 18 types keep a journey of their own; what it leaves out
+on purpose; its risks.
 
 **Track 2: improvements that fit any campaign.** It needs other agents and starts the same day.
 
@@ -375,20 +383,20 @@ purpose; its risks.
    round"), beside this one.
 
 **The first thing to build is BUG-021**: a bug fix, which `CLAUDE.md` lets you build without asking. Say so in your
-first message with its rough cost (5 to 6 million weighted tokens, about half a percent of the week, an estimate: a tool
-change measured 3.8 million with everything around it, and this one asks all 19 checks); it counts inside the 10
-percent. Stop if the owner says to wait. A legendary that leaves the fight by itself (Golisopod in Marine Cave does so
-at half its HP) is gone for good, as if it had been beaten; the change is seven short scripts. Land BUG-020 (comments in
-the code) with it, and TXT-034 and TXT-035 if the owner has said yes to opening question 3 by then: one set of checks
-for all. That landing's story check runs in five parts on five check machines (`docs/WORKFLOWS.md`, "Which checks for
-which change"): a machine that runs only checks has the owner's lasting yes (rows O2 and O83) and is none of the cloud
-jobs that the authorization above leaves out. No build and no check of it runs beside a simulation. Tell the owner when
-it is on `dev`, and ask then whether saved games in which it has happened should get their Pokémon back (nobody needs it
-if the next version starts new).
+first message with its rough cost (8 to 10 million weighted tokens for the four tickets of this landing, just under one
+percent of the week, an estimate: a tool change measured 3.8 million with everything around it, and this one asks most
+of the push gate's checks, the long story check among them); it counts inside the 10 percent. Stop if the owner says to
+wait. A legendary that leaves the fight by itself (Golisopod in Marine Cave does so at half its HP) is gone for good, as
+if it had been beaten; the change is seven short scripts. With it land BUG-020 (comments in the code) and the two text
+corrections the owner said yes to on Dec 31 (O134): TXT-034 (for 17 types the game still speaks of a green Pokémon in
+the sky) and TXT-035 (three lines a player can catch the game out on). One set of checks for all. That landing's story
+check runs in five parts on five check machines (`docs/WORKFLOWS.md`, "Which checks for which change"): a machine that
+runs only checks has the owner's lasting yes (rows O2 and O83) and is none of the cloud jobs that the authorization
+above leaves out. No build and no check of it runs beside a simulation. Tell the owner when it is on `dev`. Saved games
+in which it has happened need nothing: the next version starts as a new game (O132).
 
-Other small faults lie ready in the tickets. Two a player meets: TXT-034 (for 17 types the game still speaks of a green
-Pokémon in the sky) and TXT-035 (three lines a player can catch the game out on). BUG-019 (the players' tool names a
-Pokémon wrongly) goes with the next change of its files.
+Other small faults lie ready in the tickets. BUG-019 (the players' tool names a Pokémon wrongly) goes with the next
+change of its files.
 SPR-013 (Water's mentor stands on dry floors as a swimmer) needs the owner's pick from pictures.
 
 **How a step is run.** `next-steps.md` in the round's folder holds it ready to copy: the round's `question` and `rules`,
@@ -411,37 +419,16 @@ the open and closed tickets, confirm evidence, paths, tests, owner requirement a
 issues, or approve on the owner's behalf. Use `needs_owner: yes` for story, balance, maps, new art, sprite
 replacements, animation, UI redesigns, wild availability, gameplay systems and public showcase changes.
 
-**The opening questions.** `docs/HANDOFF.md` says which of them the owner has answered. Ask what is open once, in these
-words, together with the `/usage` reading and the wish that the owner opens three pages of `pages-for-the-owner.md`: why
-players drop a long hack, "Hoenn's Last Wish" and "Emerald EX" (rows 4, 6 and 7).
+**The opening questions are answered.** The seven that this page asked were put to the owner on Dec 31 and answered at
+16:42 and 16:44 UTC (rows O130 to O136; the table above). What follows from two of them for the campaign:
 
-1. "The next version will be much bigger. May it start as a new game, so that today's saved games no longer load? *A
-   (heavily recommended):* yes; only then is there room for many more trainers and places. *B:* no, old saves must load;
-   then about 30 new trainers fit, one short chapter. *C:* one small update that keeps the saves first, then the big
-   version starts new." Without an answer: work by A, and say in each direction what B would cost it.
-2. "Which Pokémon should be able to reach level 100 before the League? *A (usual):* your team of six. *B (best for this
-   hack):* your six through the story, and a quicker way, which anyone may skip, to raise the others. *C:* every Pokémon
-   of your type, by fighting alone: about a thousand more trainer fights, or two." Whatever the answer, each direction
-   shows both goals apart, a team of six and nearly the whole roster, with what each costs. Without an answer: work by
-   B.
-3. "May small mistakes in the text be put right now, before you choose the story? For 17 types, people still talk about
-   a green Pokémon in the sky, and three other lines say something wrong. *A (heavily recommended):* yes. *B:* only the
-   green lines. *C:* no, together with the new story." It is asked, although a text fault needs no yes, because the
-   lines stand in scenes that the new story may replace. Without an answer: they wait.
-4. "May the tests of trainers, species and maps run by themselves before a push? The longer campaign changes just those
-   files, and today nobody is told when such a change breaks one of these tests. *A (heavily recommended):* yes, as a
-   small check of half a minute. *B:* yes, with the whole test folder, 8 to 16 minutes more for each such push. *C:* no,
-   the session runs them by hand." (TLS-289; A is its second way.) Without an answer: run them by hand before every push
-   that changes one of those files.
-5. "May a round's lists and pictures be saved with the quick checks only? Today one list or picture in the folder of
-   working papers asks for every check, an hour and more, and nothing in that folder reaches the game. *A (heavily
-   recommended):* yes. *B:* leave it; they stay on the session's branch until a round ends. *C:* store lists
-   as pages of text." (TLS-294.) Without an answer: work by B.
+- *The next version starts as a new game (O132).* A direction may lay out flags, variables and the space of a save anew
+  and is not bound to the room for about 30 trainers that is left in today's. It need not say what keeping the old saves
+  would cost.
+- *Level 100 is for the team of six (O133).* A direction plans the fights, places and events that bring the six a player
+  uses there, and says in a line where the others of the type then stand. It plans no way of its own for them.
 
-Questions 6 and 7 stand in `docs/HANDOFF.md`, "Open with the owner", each with its three choices. They are about two
-texts that went in on Dec 31 before the owner had seen them: the section "Where the game is going" of `docs/DESIGN.md`,
-and the new lines of `CLAUDE.md`. If they are still open, ask them first. Until an answer both hold as they are written,
-and you change nothing in them.
+Ask the owner again only what is new: a choice that is theirs and that no row answers.
 
 ### Player and simulator authorization
 
@@ -563,7 +550,8 @@ needlessly complex, unlicensed, unapproved or untestable proposals.
 What the owner reads fits a phone: the result first, short, plain words, a picture when the question is how something
 looks. A question or a finding comes with three options, one that is best practice, one that fits this project best,
 and one more; where the first two are the same, say that it is heavily recommended and add two more. One decision a
-question.
+question. Before a record says that the owner was told or shown something, look whether it stands in the conversation as
+you wrote it.
 
 What the repository holds at the end of the phase, decision-ready: a summary with the strongest direction, risks and
 owner decisions; the results team by team, with who led, researched, reviewed and tested; the three directions in one
@@ -596,8 +584,8 @@ The draft's sections, their order and their rules are kept, in the owner's words
 1. **What is done is taken out.** The draft asks for the set-up of the Story and Maps teams, for audits and for
    research. All of it was done on Dec 31 (the owner's yes of 12:16 and 12:43 UTC), so the mandates now say what was
    asked, what was found and what comes next, and the list of hacks to research is replaced by the papers.
-2. **The owner's later answers of Dec 31 are built in** (the table under "Owner authorization"), and the ten opening
-   questions of this page's first version are gone. Five new ones take their place, the last two about checks.
+2. **The owner's later answers of Dec 31 are built in** (the table under "Owner authorization"), and the opening
+   questions of this page's earlier versions are gone: the last seven were answered the same afternoon.
 3. **The campaign is chosen before it is worked out.** The draft has every team propose first and then puts three
    packages together. Here the three directions come first, in the short form the owner chose (a table, a sketch, a
    scene), and only the chosen one is worked out. The items the draft wants in a package are the rows of the table.

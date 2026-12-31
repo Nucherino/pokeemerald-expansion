@@ -46,12 +46,18 @@ In this order, and it stops at the first refusal:
    `agents/tickets` outside git. A refusal there, or at the first real call, shows the ticket tool's words and takes
    the commit back, unless HEAD has moved on from it, which it then says.
 
+What it does not see yet (TLS-302), so look yourself: a report in a code fence or with a line before it is not read as
+JSON, and a "fix" in it would be recorded as an accept, so put the words alone into the file; a file taken in with
+`--also` is named nowhere in the ticket, so name it in a line of your own; a new file that `.gitignore` covers stays
+behind in the worktree without a word (`git status --ignored` there shows it).
+
 Commit the ticket files. After QA's `ready` on the merged commit, with QA's words in a file (a JSON report must say
 `ready`), and the commit named by its id:
 
     python3 agents/orchestrator/workflows/after_accept.py close ID --commit SHA --ready FILE [--line "WORDS"]
 
-A ticket of documents, which needs no QA, is moved to `complete` with the ticket tool itself. Neither command
+Take that id from the branch's own `git log`: a commit that is not on the branch is not refused. A ticket of documents,
+which needs no QA, is moved to `complete` with the ticket tool itself. Neither command
 pushes or removes a worktree (`merge` prints the line that would).
 
 Alone: `merge_ticket.py WORKTREE --message FILE [--check "CMD"]... [--looked-at "WORDS"]` (no ticket, no paths),

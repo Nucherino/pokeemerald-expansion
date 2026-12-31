@@ -2,18 +2,18 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (3)
+## Review (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [DOC-058](open/DOC-058-the-next-session-s-prompt-and-the-handof.md) | docs | engineering | The next session's prompt and the handoff say what is done and begin with the game | high | 1 | normal |  | the orchestrator | code-reviewer |
-| [TLS-256](open/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [DOC-061](open/DOC-061-the-owner-s-choices-of-dec-31-stand-wher.md) | docs | engineering | The owner's choices of Dec 31 stand where the next session reads the direction | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-294](open/TLS-294-a-round-s-working-papers-ask-only-the-qu.md) | tools | engineering | A round's working papers ask only the quick checks | normal | 1 | small | **yes** 2026-12-31 | coder |  |
 
 ## Approved (33)
@@ -54,7 +54,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (35)
+## Proposed (36)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -93,8 +93,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-299](open/TLS-299-the-walk-through-the-whole-campaign-as-a.md) | tools | engineering | The walk through the whole campaign as a tool | low | 1 | normal |  |  |  |
 | [TLS-300](open/TLS-300-two-sentences-of-the-interviewer-s-guide.md) | tools | engineering | Two sentences of the interviewer's guide have no test: the pause under `--once`, and a changed fault said again | low | 1 | small |  |  |  |
 | [TLS-301](open/TLS-301-the-audit-s-four-workflow-scripts-become.md) | tools | engineering | The audit's four workflow scripts become tools of the repository | low | 1 | normal | **yes** |  |  |
+| [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 
 ## Closed
 
-- Complete: 436, in [CLOSED.md](CLOSED.md)
+- Complete: 437, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)

@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (436)
+## Complete (437)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -47,6 +47,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-216](archive/TLS-216-the-spending-approval-says-what-the-owne.md) | tools | engineering | The spending approval says what the owner decided: checks in parts with no end day, a paid round by its own entry | high | 1 | hard | **yes** 2026-12-30 | senior-coder-7 | code-reviewer |
 | [TLS-234](archive/TLS-234-the-simulator-s-planner-names-the-last-d.md) | tools | engineering | The simulator's planner names the last day of the owner's yes, and the stored replay follows | high | 1 | small |  | coder-189 | code-reviewer |
 | [TLS-247](archive/TLS-247-two-tests-that-quote-the-spending-approv.md) | tools | engineering | Two tests that quote the spending approval follow its new form | high | 1 | small |  | coder-203 | code-reviewer |
+| [TLS-256](archive/TLS-256-the-audit-s-workflow-scripts-become-tool.md) | tools | engineering | The audit's workflow scripts become tools of the repository | high | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-257](archive/TLS-257-story-and-maps-are-teams-and-a-proposal.md) | tools | engineering | Story and Maps are teams, and a proposal round is run by owner team under its one lead | high | 1 | normal | **yes** 2026-12-31 | coder-217 | code-reviewer |
 | [TLS-258](archive/TLS-258-a-workflow-script-for-the-steps-of-a-pro.md) | tools | engineering | A workflow script for the steps of a proposal round | high | 1 | small |  | orchestrator | code-reviewer |
 | [TLS-261](archive/TLS-261-the-interviewer-asks-each-team-s-topic-i.md) | tools | player-experience | The interviewer asks each team's topic in turn, and about looks only what the player was shown | high | 1 | normal | **yes** 2026-12-31 | coder-219 | code-reviewer |

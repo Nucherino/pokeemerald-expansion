@@ -3,7 +3,7 @@ id: TLS-256
 team: tools
 owner_team: engineering
 title: The audit's workflow scripts become tools of the repository
-status: review
+status: complete
 resume: -
 priority: high
 needs_owner: yes
@@ -50,6 +50,7 @@ writes an approval. The stored copies stay as records.
   with a made-up ticket.
 
 ## Decided
+2026-12-31: complete. Closed on QA's ready for the merged commit, with this ticket's own command. QA's six should-fix points are filed as TLS-302; until it is built, the guide says what the command does not see.
 
 
 ## Log
@@ -69,3 +70,6 @@ writes an approval. The stored copies stay as records.
 - 2026-12-31, orchestrator: merged as one commit, cc3e7dfb95 (9 files); checks passed before it: cd agents/orchestrator/tests && python3 -m unittest test_workflows test_routing; python3 agents/orchestrator/check_config.py; python3 agents/orchestrator/reference.py --check; python3 tests/docs_check.py.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was '-').
 - 2026-12-31, the orchestrator: testing to review.
+- 2026-12-31, qa-release: verdict ready for commit cc3e7dfb95360858301a02a4c778256b06ab06d8: QA of cc3e7dfb: the checks pass (55 tests), the guide's steps run from accept to close, no must-fix. Should-fix: fenced fix/not-ready reports are recorded as accept/ready; --also leaves no trace; ignored new files are dropped silently; close takes off-branch commits; several refusals have no test.
+- 2026-12-31, orchestrator: Closed on QA's ready for the merged commit, with this ticket's own command. QA's six should-fix points are filed as TLS-302; until it is built, the guide says what the command does not see.
+- 2026-12-31, the orchestrator: review to complete. Closed on QA's ready for the merged commit, with this ticket's own command. QA's six should-fix points are filed as TLS-302; until it is built, the guide says what the command does not see.

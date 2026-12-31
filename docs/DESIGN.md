@@ -30,13 +30,16 @@ the game still waits for the owner's yes.
   is chosen. No story follows the Champion. New Game+ stays.
 - **Level 100 before the League through play, not grinding.** Two goals, studied apart: a team of six, and nearly every
   Pokémon of the type one can get. No faster experience, and no level cap without the owner's yes. A level-100 team must
-  still need good decisions.
+  still need good decisions. *Chosen on Dec 31:* the first. The six a player uses get there through the story; the others
+  stay lower.
 - **Slightly darker and more grown-up, still a Pokémon adventure.** Stakes, motives, consequences and mystery, and
   villains with reasons. No gore, no change of genre.
 - **Weighed for all 18 types.** The 27 win targets stay, and difficulty is never moved by a hidden hand.
 - **Story, maps and the way to level 100 come first**, because the rest hangs on them.
 - **No art from outside without its rights:** maker, source, licence, and whether it may be changed and passed on.
 - **An idea dropped before may come back** if the proposal says what is different now.
+- *Chosen on Dec 31:* **the next version starts as a new game**; today's saved games need not load, which makes room for
+  many more trainers and places.
 
 ## Core rules
 - Only Pokémon with the player's type stay in the party; others go to the PC, and the game says why. A Pokémon

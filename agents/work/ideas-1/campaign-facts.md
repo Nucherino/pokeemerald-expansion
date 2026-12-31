@@ -207,12 +207,13 @@ Levels come mostly from one fan site; the makers' own papers were not checked (C
 
 ## 8. What nobody knows yet
 
+Answered by the owner on Dec 31: today's saves need not load (the next version starts as a new game), and level 100 before the League is for the
+team of six, not for nearly the whole roster.
+
 | Not known | What settles it |
 |---|---|
-| Must today's saves load? | the owner |
 | Win rates at 90, 95, 100 by type, and the band that judges them | simulator after a build, on the owner's dated yes; the band: the owner |
 | A level-100 team against today's League | simulator, no build, on the owner's dated yes |
-| Does "nearly every Pokémon" mean wild (39), with gifts (48) or with exchanges? | the owner |
 | Hours a person needs; whether people like this story | human testers |
 | Levels players reach on today's bosses | a play round, on the owner's yes |
 | Whether the closed islands' old scripts still work | an emulator test |
