@@ -3,7 +3,7 @@ id: DOC-062
 team: docs
 owner_team: documentation
 title: Each topic of design and story has one home before the campaign is rewritten
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/audit/docs-for-the-design-phase.md, 'Said in tw
 depends_on: -
 paths: docs/DESIGN.md, docs/STORY.md, docs/README.md
 assignee: doc-keeper-2
-reviewer: -
+reviewer: code-reviewer-2
 tests: python3 tests/docs_check.py; a search for each of the twelve topics finds its numbers on one of the two pages only
 tokens: 0
 ---
@@ -48,3 +48,6 @@ docs/README.md says which page owns what: DESIGN.md the rules and the numbers, S
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
 - 2026-12-31, the orchestrator: assignee set to 'doc-keeper-2' (it was '-').
 - 2026-12-31, orchestrator: approved to implementing.
+- 2026-12-31, doc-keeper-2: built on t/DOC-062 as c0fa8145 (on top of DOC-064's line). DESIGN.md owns the rules and numbers of all twelve topics; STORY.md keeps the order, the spoken lines and a link. The pages did not contradict each other. Lines added and removed: DESIGN 46/28, STORY 44/70, README 2/2. The search found 49 patterns on both pages before, 5 after (pointers, spoken lines, mentions). docs_check and tools_check clean. Left as found, untrue against the code on DESIGN.md: 'two TMs against the rival's type' (Ground gets Rock Slide and Swords Dance), and 'the one that beat you' for Maxie and Archie (revenge.c leaves out their Terra and Marine Cave fights).
+- 2026-12-31, orchestrator: implementing to testing.
+- 2026-12-31, the orchestrator: reviewer set to 'code-reviewer-2' (it was '-').
