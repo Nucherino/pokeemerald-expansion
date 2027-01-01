@@ -3,7 +3,7 @@ id: TLS-312
 team: tools
 owner_team: engineering
 title: The push gate's table knows tests/gfx_check.py and tests/play/clip.py
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: -
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, docs/ops/reference/push-gate-checks.md
-assignee: -
+assignee: coder-38
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing; python3 agents/orchestrator/reference.py --check
 tokens: 0
@@ -46,3 +46,5 @@ pre_push.py --list for a change of tests/gfx_check.py alone, and of tests/play/c
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes the two new scripts, tests/gfx_check.py (TLS-161) and tests/play/clip.py (TLS-309), get their entries in the push gate's table [the owner's own words, Jan 1, 2027, about 18:00 UTC]"
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: assignee set to 'coder-38' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

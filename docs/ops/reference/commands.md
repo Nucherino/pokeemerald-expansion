@@ -199,9 +199,11 @@ python3 agents/sim/calibration/plan.py … | python3 agents/orchestrator/sim_job
 python3 agents/orchestrator/sim_jobs.py FILE… --round ROUND --commit SHA --rate N [--minutes M] [--where pool|here]
                                         [--built FOLDER] [--yes-date DAY --yes-words "..." --yes-until DAY]
                                         [--out FILE] [--queue FILE] [--builds-on RESULT…]
+python3 agents/orchestrator/sim_jobs.py --again --round ROUND --yes-date DAY --yes-words "..." --yes-until DAY
+                                        [--out FILE] [--queue FILE]
 ```
 
-Options: `--round`, `--commit`, `--rate`, `--minutes`, `--where`, `--builds-on`, `--built`, `--yes-date`, `--yes-words`, `--yes-until`, `--out`, `--queue`.
+Options: `--again`, `--round`, `--commit`, `--rate`, `--minutes`, `--where`, `--builds-on`, `--built`, `--yes-date`, `--yes-words`, `--yes-until`, `--out`, `--queue`.
 
 ## `agents/orchestrator/team_digest.py`
 
