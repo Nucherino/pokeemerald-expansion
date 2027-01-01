@@ -4,7 +4,7 @@
 The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), the names fleet.sh takes,
 that a start of the emulator that fails leaves none running, that no saved game of the players' is written over and what
 their keeper commits and pushes, that the players' scripts and screens.py stop when not told
-what to read, how the story check reads `--bosses`, worktree.sh's look at the build, which lines base_lines.py calls
+what to read, how the story check reads `--bosses`, clip.py's words and its joining, worktree.sh's look at the build, which lines base_lines.py calls
 Emerald's, what docs_check.py says of a document's commands, what evidence_check.py says of changed evidence, and that no tracked Python file imports the
 simulator's file, which runs when it is imported. What would need the ROM or an emulator is stood in for."""
 import argparse
@@ -3940,6 +3940,98 @@ LOADS_BY_NAME = {"import_module": (0, "name"), "__import__": (0, "name"), "run_m
 SCOPES = (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda, ast.ClassDef)
 # a blank of `%` or .format, and the signs those two write twice for one of its own
 BLANK = re.compile(r"\{\{|\}\}|%%|\{[^{}\n]*\}|%(\([^()\n]*\))?[-#0+]*[\d.*]*[sradif]")
+
+
+class Clip(Folder):
+    """clip.py's words and its joining of pictures and sound, with stand-ins for the emulator and ffmpeg."""
+
+    MOVES = {"SLASH": ("Slash", "Move_SLASH", 20), "SPLASH": ("Splash", "Move_SPLASH", 40),
+             "ICY_WIND": ("Icy Wind", "Move_ICY_WIND", 15)}
+
+    def setUp(self) -> None:
+        super().setUp()
+        with mock.patch.object(sys, "path", [str(REPO / "tests/play"), *sys.path]), mock.patch.dict(sys.modules):
+            spec = importlib.util.spec_from_file_location("clip_checked", REPO / "tests/play/clip.py")
+            self.script = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(self.script)
+        self.filmed = []
+
+    def run_it(self, *words: str) -> tuple[int, str]:
+        def film(turns, player, foe, folder, out):
+            battle = self.script.anim_sheet.Battle
+            self.filmed.append((turns, player, foe, out, battle.fast, battle.item, battle.hp))
+            return "the line", True
+
+        stubs = {"story_check": types.SimpleNamespace(SPECIES_IDS={"DRAGONITE": 1, "AMPHAROS": 2, "FARFETCHD": 3}),
+                 "play": types.ModuleType("play"), "play.common": types.SimpleNamespace(ITEM_IDS={"LEEK": 393})}
+        complained = io.StringIO()
+        with mock.patch.object(self.script, "film", film), mock.patch.object(self.script, "REPO", self.root), \
+                mock.patch.object(self.script.anim_sheet, "move_table", return_value=self.MOVES), \
+                mock.patch.dict(sys.modules, stubs), mock.patch.object(sys, "path", list(sys.path)), \
+                mock.patch.object(sys, "argv", ["clip.py", *words]), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(complained), \
+                self.assertRaises(SystemExit) as end:
+            self.script.main()
+        return end.exception.code, complained.getvalue()
+
+    def test_the_words_become_turns_and_options(self) -> None:
+        self.assertEqual(self.run_it("Slash", "icy wind/SLASH", "--user", "Farfetchd", "--item", "leek", "--fast",
+                                     "--hp", "500"), (0, ""))
+        out = self.root / "tests/play/results/clips/slash-icy_wind-fast.mp4"
+        self.assertEqual(self.filmed, [([("SLASH", "SPLASH"), ("ICY_WIND", "SLASH")], "FARFETCHD", "AMPHAROS", out,
+                                        True, 393, 500)])
+        self.assertEqual(self.run_it("Slash", "--out", str(self.root / "a.mp4")), (0, ""))
+        self.assertEqual(self.filmed[-1][3:], (self.root / "a.mp4", False, 0, 0))
+
+    def test_a_wrong_word_stops_it_before_the_emulator(self) -> None:
+        for words, said in ((("Slosh",), "no such move: Slosh"), (("Slash/Slosh",), "no such move: Slosh"),
+                            (("Slash", "--user", "Nobody"), "no such species: NOBODY"),
+                            (("Slash", "--item", "Twig"), "no such item: Twig"), (("Slash", "--hp", "1000"), "--hp"),
+                            ((), "MOVE[/FOEMOVE]")):
+            code, complained = self.run_it(*words)
+            self.assertEqual(code, 2, words)
+            self.assertIn(said, complained)
+        self.assertEqual(self.filmed, [])
+
+    def test_the_sound_is_cut_where_it_begins_and_the_devices_silences_are_taken_out(self) -> None:
+        cut, loud, soft, quiet = self.script.cut, struct.pack("<2h", 900, -900), struct.pack("<2h", 3, 3), bytes(4)
+        frame = round(1 / self.script.FPS * 48000)  # pairs of samples in one frame
+        part, taken, left = cut(quiet * 5000 + loud * frame * 3 + quiet * 5000, 2, 48000, 2)
+        self.assertEqual((part, taken, left), (loud * round(2 / self.script.FPS * 48000), 0, 0))
+        dry = quiet * self.script.GAP_SAMPLES
+        self.assertEqual(cut(loud * 100 + dry + loud * 2000, 2, 48000, 2), (loud * round(2 / self.script.FPS * 48000),
+                                                                           self.script.GAP_SAMPLES, 0))
+        faded = loud * 100 + soft * 20 + dry + soft * 20 + loud * 2000  # the game's own silence: it stays
+        part, taken, left = cut(faded, 2, 48000, 2)
+        self.assertEqual((taken, left, part), (0, 1, faded[:len(part)]))
+        long = loud * 100 + quiet * (self.script.DRY_SAMPLES + 1) + loud * 2000
+        self.assertEqual(cut(long, 2, 48000, 5)[1:], (0, 1))
+        self.assertEqual(cut(quiet * 10 + loud * 7, 2, 48000, 2), (loud * 7, 0, 0))  # a short recording stays short
+
+    def test_ffmpeg_gets_the_pictures_and_the_sound(self) -> None:
+        with mock.patch.object(self.script.subprocess, "run") as run:
+            self.script.join(self.root, b"abcd", 2, 48000, self.root / "out.mp4")
+        command = run.call_args.args[0]
+        self.assertEqual((self.root / "sound.raw").read_bytes(), b"abcd")
+        self.assertEqual(run.call_args.kwargs, {"check": True})
+        pictures = command[command.index("-framerate"):command.index("-f")]
+        self.assertEqual(pictures, ["-framerate", "59.7275", "-i", str(self.root / "%05d.png")])
+        sound = command[command.index("-f"):command.index("-vf")]
+        self.assertEqual(sound, ["-f", "s16le", "-ar", "48000", "-ac", "2", "-i", str(self.root / "sound.raw")])
+        self.assertIn("scale=720:480:flags=neighbor,format=yuv420p", command)
+        self.assertEqual(command[-1], str(self.root / "out.mp4"))
+
+    def test_the_sound_is_read_from_the_pipe(self) -> None:
+        pipe = self.root / "pipe"
+        os.mkfifo(pipe)
+        sound = self.script.Sound(pipe)
+        sound.kept = bytearray()
+        sound.start()
+        header = bytearray(44)
+        struct.pack_into("<HI", header, 22, 2, 48000)
+        pipe.write_bytes(bytes(header) + b"wxyz" * 100)
+        sound.join(timeout=10)
+        self.assertEqual((sound.channels, sound.rate, bytes(sound.kept)), (2, 48000, b"wxyz" * 100))
 
 
 def simulator_module(name: str) -> bool:
