@@ -3,7 +3,7 @@ id: TLS-194
 team: tools
 owner_team: engineering
 title: The queue's script: four edges of entries written by hand
-status: implementing
+status: approved
 resume: -
 priority: low
 needs_owner: no
@@ -63,3 +63,5 @@ reason.
 - 2026-12-30, orchestrator: From the documents' review of TLS-203 (Dec 30, at a6da8f32), for this ticket's builder, since this ticket changes agents/orchestrator/sim_jobs.py: its opening text and its printed line say that sim.py fights only what is lacking 'of the same game, simulator and switches' and name only the result files for the commit; since TLS-203 the settings files (.json) beside the named results must be in the job's commit too, and a controlled job with other settings is stopped by the simulator instead of fighting what is lacking. Make those sentences true here.
 - 2027-01-01, the orchestrator: assignee set to 'coder-22' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, the orchestrator: implementing to approved.
+- 2027-01-01, orchestrator: Not started: the only free slots' branches hold variety work that is not joined yet. It is built once the join is in the session branch.
