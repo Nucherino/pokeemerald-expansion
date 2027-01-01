@@ -1723,7 +1723,7 @@ class Run:
             self.press("A", release=110)  # HP
             self.shot(label + "-done")
             self.finish_scene(label)
-            # Not checked here: that the Bottle Cap is spent (a stat with a perfect IV keeps it; test/monotype.c has the rule).
+            # Not checked here: that the Bottle Cap is spent (a stat with a perfect IV keeps it; test/monotype/shops.c has the rule).
         # Last, because the Egg takes a party slot the exchange needs.
         # Prof. Birch's Pokédex scene also gives the Exp. Share, switched on (FLAG_EXP_SHARE, 0x20).
         self.set_flag(0x20, False)

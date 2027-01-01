@@ -8,7 +8,7 @@
 3. Players (tokens: ask the orchestrator). Each game starts at the beginning (`agents/teams/README.md`, rule 5).
 
 **Before proposing a ticket**, reproduce it: load the report's save with `agents/players/lab.py`, or describe the
-failing case so that a coder can write it as a test in `tests/unit/monotype.c` (a lead does not edit tests). Check `known_not_faults.md`. If the tool misbehaved and the game did not, it is a `TLS`
+failing case so that a coder can write it as a test in `tests/unit/monotype/` (a lead does not edit tests). Check `known_not_faults.md`. If the tool misbehaved and the game did not, it is a `TLS`
 ticket for the tools team.
 
 **A bug fix needs no yes from the owner.** A fix that changes what the game does on purpose (a rule, a reward) does.

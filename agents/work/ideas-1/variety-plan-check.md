@@ -24,7 +24,7 @@ Gifts, trades, static fights, mentor lines and story checks: nothing more found.
 Eleven, not ten: add the Space Center tag fight. The other ten are right. 52 ordinary trainers, 14 rival types and 13 Wally types hold.
 
 ## 6. Where they stand: holds
-My port of the placing code: no stretch above six, no map above eight, every pick shows and comes back (`place.py`, after `tests/unit/monotype.c` (line 435) and `app/src/monotype/data/places.h`). The list of fuller maps is short: also Dark S5 (7 to 8), and Electric before Gym 1 (2 to 3) and S1 (4 to 5) from early Klink.
+My port of the placing code: no stretch above six, no map above eight, every pick shows and comes back (`place.py`, after `tests/unit/monotype/` (line 435) and `app/src/monotype/data/places.h`). The list of fuller maps is short: also Dark S5 (7 to 8), and Electric before Gym 1 (2 to 3) and S1 (4 to 5) from early Klink.
 
 ## 7. The proposals: holds in part
 The parser accepts all nine. Form, paths that exist, and owner's yes are there. No title is a duplicate.

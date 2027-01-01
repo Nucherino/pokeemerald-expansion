@@ -9,7 +9,7 @@ QA of 13 proposals: 8 ready, 5 not-ready. A "ready" is not the owner's yes.
 Not ready: the League, strong/neutral/weak, the one-weak-type count, the save-numbers check and the base move cannot deliver what they describe within their `paths`, which may only shrink after a yes. The gates proposal is also not-ready, for one outside claim its two cited pages do not carry. Each fix is small text or path work.
 
 Must-fix:
-1. League: `tests/unit/monotype.c` and `tests/evidence_check.py` are missing (targets.json and sim.c are held byte for byte).
+1. League: `tests/unit/monotype/` and `tests/evidence_check.py` are missing (targets.json and sim.c are held byte for byte).
 2. Classes: matchups_measured.csv is held too, and step 2 adds fights to stored result files.
 3. Grass: report.py is held, and no path carries choices 1 to 3.
 4. Save numbers: the generated push-gate page is missing.

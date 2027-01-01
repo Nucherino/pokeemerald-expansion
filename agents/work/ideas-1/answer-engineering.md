@@ -32,7 +32,7 @@
 - 64 route trainers have four later teams each (256 teams, checked in `gRematchTable`). They top out at 28 to 46 and would stand under their own first fights: they move by the same rule, or the Vs. Seeker tiers go. So A re-levels about 750 teams, not 491.
 - Inside a stretch the levels must climb by map, or the first route after Norman stands at Winona's level.
 
-The wild cap is one line (`sNextAces`, `monotype.c` 312) and its test (294); the other written levels are at lines 1764, 3358, 3931 and 3972 of `tests/unit/monotype.c`. Smallest proof: `--relevel RULE` in the model, no game change. Breaks first: every boss's fitted shifts.
+The wild cap is one line (`sNextAces`, `monotype.c` 312) and its test (294); the other written levels are at lines 1764, 3358, 3931 and 3972 of `tests/unit/monotype/`. Smallest proof: `--relevel RULE` in the model, no game change. Breaks first: every boss's fitted shifts.
 
 **B, Juan last.** The base can do it; the hack's own counting cannot yet. Badge 8 is named in 25 files of the game and means "late game": Waterfall (`field_move.c`), the braille ruins (`braille_puzzles.c`), the Desert Underpass tunnel, every Gym's rematch, the Cave of Origin. B uses the ruins, the Underpass and Leader rematches before Badge 8, so each gate is re-keyed. The wild cap, wild lists, shops, Totem Den and mentor scenes count Badges in three loops (`monotype.c` 319, `trials.c` 68 and 265) and `shop_criteria.c`: with 36 levels inside one count they need a stage beside the Badge. Seals "at 62, 66, 70 by order" is a level set by a variable for 39 trainers: the hook exists for listed bosses only (`battle_setup.c` 2293). Smallest proof: a state "storm over, Badge 8 not held" in which the cap, a shop and Next Step follow the stage and Waterfall still refuses. Breaks first: Next Step, whose rows are grouped by Badge (about 36 rows in one group).
 
@@ -51,7 +51,7 @@ Coder tickets are my judgement, not a plan.
 |In all|about 28, 5 hard|about 46, 11 hard|about 65, 17 hard|
 
 - A chapter with a boss: trainers and map events (normal), scenes, flags and Next Step (normal), the boss for 18 types (hard), its story-check step (small); closed rooms add one hard.
-- Side by side: text for 18 types, map plans with `map_sketch.py`, and chapters in different map folders. Every chapter also writes to `opponents.h`, `trainers.party`, `bosses.h`, `quests.h`, the story check and `tests/unit/monotype.c`, so one early ticket reserves all ids, flags and quest rows; otherwise chapters land one at a time.
+- Side by side: text for 18 types, map plans with `map_sketch.py`, and chapters in different map folders. Every chapter also writes to `opponents.h`, `trainers.party`, `bosses.h`, `quests.h`, the story check and `tests/unit/monotype/`, so one early ticket reserves all ids, flags and quest rows; otherwise chapters land one at a time.
 - Checks per chapter: unit tests 9 to 14 minutes, smoke 1, story check 97 to 145 today. Counted as about 46 scenes and fights (my count), that grows to about 125 to 185 (A), 155 to 230 (B), 175 to 265 (C); arithmetic, no time per scene is recorded.
 - Cut it differently: a letter per chapter (18 types, minutes), a walk in order with one type, and the whole check when `dev` goes to `master`. That changes the push gate, so the owner decides.
 

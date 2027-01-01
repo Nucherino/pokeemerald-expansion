@@ -188,7 +188,7 @@ keeping them would have asked. Whether a longer campaign endangers saves depends
 | `app/dev_scripts/monotype_gym_advice.py` | arrival levels (line 44); writes `app/src/monotype/data/gym_advice.h` |
 | `app/dev_scripts/monotype_gym_tms.py` | power bands by Gym; writes `app/src/monotype/data/gym_tms.h` |
 | `app/dev_scripts/monotype_exchange.py` | wild caps (line 33), already unlike `sNextAces`; writes `app/src/monotype/data/exchange.h` |
-| `tests/unit/monotype.c` | levels written out: wild (line 294), guardians (1764), bosses (3358), League (3931), rematches (3972) |
+| `tests/unit/monotype/` | levels written out: wild (line 294), guardians (1764), bosses (3358), League (3931), rematches (3972) |
 | `tests/play/story_check.py` | a Lv91 lead (line 519), Lv50 (line 881), spots (line 932) |
 | `agents/mcp/play/story.py`, `agents/orchestrator/level_curve.py` | "Lv48-54" (line 291); the stretches |
 | `agents/sim/calibration/targets.json`, `agents/sim/calibration/matchups_measured.csv` | the 27 targets; classes measured at today's levels |

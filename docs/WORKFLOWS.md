@@ -20,7 +20,7 @@ Run everything from the repository's root. Machines differ: the cloud container 
 |---|---|
 | `make -j4` | `app/pokeemerald.gba`, with the debug menu |
 | `make check -j4` | builds the test ROM and runs `tests/unit` |
-| `make check -j4 TESTS="test/monotype.c"` | only one file of tests (here the hack's own) |
+| `make check -j4 TESTS="test/monotype/wild.c"` | only one file of tests (here one area of the hack's own) |
 | `make release -j4` | `app/pokeemerald-release.gba` (optimised, no debug menu) |
 
 A build is refused, with one line that names the process, while an emulator plays this checkout's ROM or a job

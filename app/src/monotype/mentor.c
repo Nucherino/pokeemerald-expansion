@@ -42,7 +42,7 @@ struct Mentor
     u16 gfx;
     // Scene 1: the early STAB TM. 2: the type's held item. 3: the 75+ power STAB TM, a badge early. Dragon and Fairy get
     // 3's TM at 2, before BRAWLY, and the item at 3 (the owner, Dec 26: they lost the most there).
-    // 4 and 5: TMs that are super effective against the rival's type (test/monotype.c checks that). Ground is the
+    // 4 and 5: TMs that are super effective against the rival's type (test/monotype/mentor.c checks that). Ground is the
     // exception: none of its Pokémon learn a TM that beats Water, so it gets Rock Slide and Swords Dance.
     u16 gifts[MENTOR_SCENES - 1];
 };

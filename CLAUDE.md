@@ -48,8 +48,9 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
    screens, exchange lists, Gym TMs.
 4. The hack's C code goes in `app/src/monotype/` where it can, its tables in `app/src/monotype/data/`; a change to
    the base's code stays small and says why in a comment.
-5. A gameplay change comes with a test in `tests/unit/monotype.c` or a step in `tests/play/story_check.py` that fails
-   without it. A screen change comes with a picture that was looked at.
+5. A gameplay change comes with a test in `tests/unit/monotype/` (the file of its area; a new area gets a new file)
+   or a step in `tests/play/story_check.py` that fails without it. A screen change comes with a picture that was
+   looked at.
 6. Documents change in the same commit as what they describe. A fact lives in one document (`docs/README.md` says
    which). After a story change: `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together.
 7. Report results as they are: failed checks with their output, skipped steps as skipped.

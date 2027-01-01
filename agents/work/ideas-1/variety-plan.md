@@ -60,7 +60,7 @@ Other forms of the 35 lines:
 
 - No starter, Egg, guardian, spot or trial uses it.
 - Bosses: Glacia's own six, Lapras fifth (all types). Juan's pair "Azumarill, Lapras" (Dragon players only, first fight and rematch). "Gyms keep their type", so that Lapras needs a Water replacement.
-- Also changes: Water's and Ice's gym advice name Lapras (`app/src/monotype/data/gym_advice.h` (lines 122 and 166)). Two of the hack's tests use it as the Water pick (`tests/unit/monotype.c` (lines 494 and 549)). A base test uses it as a Water type (`tests/unit/battle/move_effect_secondary/salt_cure.c` (lines 59 and 83)).
+- Also changes: Water's and Ice's gym advice name Lapras (`app/src/monotype/data/gym_advice.h` (lines 122 and 166)). Two of the hack's tests use it as the Water pick (`tests/unit/monotype/` (lines 494 and 549)). A base test uses it as a Water type (`tests/unit/battle/move_effect_secondary/salt_cure.c` (lines 59 and 83)).
 
 ### Tropius: take, and give Winona another Flying Pokémon
 

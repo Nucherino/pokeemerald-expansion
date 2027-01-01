@@ -10,7 +10,7 @@ The Badge each one opens at:
     line is wild sooner);
   - for one that only has the type evolved, the stretch it is wild in, or else the first whose wild levels reach its
     evolution level; by strength if it evolves without one.
-The level is not in the table: Lv5, or the evolution level (GetMonotypeWildMinLevel). test/monotype.c checks the table."""
+The level is not in the table: Lv5, or the evolution level (GetMonotypeWildMinLevel). test/monotype/exchange.c checks the table."""
 import os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # paths are from app/
 import collections
 import json

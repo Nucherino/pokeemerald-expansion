@@ -111,7 +111,7 @@ Tools first: a script that shifts trainers' levels by stretch, and the simulator
 
 First piece: Gym 5 at Mirage Tower with the tower's fall and legendary 1.
 
-Checks for every part: a unit test in `tests/unit/monotype.c` (the mark is set, the door counts it, the ruin's door opens); a new stop in `tests/play/story_check.py` and its hint in `agents/mcp/play/story.py`; `make check -j4`; the smoke test; then the simulator on that part's Leader and the bosses it moved, on a dated yes.
+Checks for every part: a unit test in `tests/unit/monotype/` (the mark is set, the door counts it, the ruin's door opens); a new stop in `tests/play/story_check.py` and its hint in `agents/mcp/play/story.py`; `make check -j4`; the smoke test; then the simulator on that part's Leader and the bosses it moved, on a dated yes.
 
 ## Open decisions for the owner
 

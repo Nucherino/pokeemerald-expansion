@@ -11,7 +11,7 @@ Common_EventScript_TMClerk::
 	end
 
 	.align 2
-Common_TMShop_AllTMs:: @ global for tests/unit/monotype.c
+Common_TMShop_AllTMs:: @ global for tests/unit/monotype/shops.c
 	.2byte ITEM_TM01
 	.2byte ITEM_TM02
 	.2byte ITEM_TM03

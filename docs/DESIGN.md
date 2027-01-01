@@ -62,7 +62,7 @@ the game still waits for the owner's yes.
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116; three
   for Dragon, Fairy and Ice, with Druddigon, Swablu and Sentret, and four for Fire, with Numel and Torkoal), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
-  (`app/src/monotype/data/`; `tests/unit/monotype.c` checks every table). A run can catch 39 families of its type on average, from
+  (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 39 families of its type on average, from
   30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (Route 102's Normal and Dark Pokémon are immune to their only attacks).
@@ -427,7 +427,7 @@ sub-screens, the Frontier Pass, contest and minigame screens, the city pictures 
 health box.
 
 ## Tools (commands: `WORKFLOWS.md`)
-- `make check`: the engine's tests plus `tests/unit/monotype.c`.
+- `make check`: the engine's tests plus `tests/unit/monotype/`.
 - `tests/play/smoke.py`: every type and starter through the first battle.
 - `tests/play/story_check.py`: every scene in STORY.md for the 18 types, with sheets of the text boxes.
 - `agents/sim/sim.py` and the tuning scripts: boss win rates. The sim's player is shaped like the teams real players

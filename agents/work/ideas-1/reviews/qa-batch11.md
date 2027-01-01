@@ -42,7 +42,7 @@
 
 - df7e2340 (seat settings) is in the landing and in no ticket of the batch.
 - The push gate also asks a second party's word for `check-scripts` (`tests/play/story_check.py`,
-  `tests/tools_check.py`) and `unit-tests` (`tests/unit/monotype.c`). I read those diffs: checks are added, none is
+  `tests/tools_check.py`) and `unit-tests` (`tests/unit/monotype/`). I read those diffs: checks are added, none is
   weakened (the TM counter's item list is longer, the mentor scene reads 20 presses instead of 18). I recorded no
   approval.
 - The "Move Animations don't leak" tests do not run in `make check` (`T_SHOULD_RUN_MOVE_ANIM` is FALSE). I ran them

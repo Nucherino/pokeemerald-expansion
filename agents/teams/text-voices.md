@@ -125,7 +125,7 @@ the GYM.", "{PLAYER}, it's me."
    its fourth box and the others keep only the first and the last: those must make sense alone. Oldale's fifth box names
    exactly the Pokémon and TMs of the advice table.
 7. One line serves all 18 types. Never write "a {T}": it gives "a ICE".
-8. Edit the generator and run it, never what it writes. The unit tests (`tests/unit/monotype.c`) measure the fit of
+8. Edit the generator and run it, never what it writes. The unit tests (`tests/unit/monotype/`) measure the fit of
    the mentors', bosses', type, quest and some other lines. They check no grammar and no truth, and a line written by
    hand in a map may have no test at all.
 9. Emerald's lines around a rewritten scene stay unless you rewrite them too. Check the whole scene and what later

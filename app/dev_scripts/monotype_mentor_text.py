@@ -2,7 +2,7 @@
 
 Six scenes per mentor, in the order of src/monotype/mentor.c: Oldale (before Route 103), Rustboro (badge 1),
 Slateport (badge 2, before Route 110), Mauville (badge 5, before Route 119), Lilycove (badge 6), Ever Grande.
-Each scene is a list of text boxes; this script wraps them to the message box (test/monotype.c measures the
+Each scene is a list of text boxes; this script wraps them to the message box (test/monotype/mentor.c measures the
 result in pixels). Each scene ends just before the gift, so its last box leads into it:
 TM of the type, the type's item, strong TM of the type (these two the other way round for Dragon and Fairy), two
 coverage TMs, three Full Restores.

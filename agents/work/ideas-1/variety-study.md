@@ -258,7 +258,7 @@ No addition is of a family the type is given.
 
 **1. Add the four free kinds.** What: Flamigo, Hisuian Sneasel, Aqua Tauros (Fighting), Hisuian Sliggoo (Steel). Expected: Fighting 41, Steel 34 by catch. Accepted when: unit tests and story check pass and the count shows them. Evidence: section 2. Paths: `app/src/monotype/data/wild_lists.h`; its generated lists by script. Owner's yes: yes.
 
-**2. Retype list by list.** What: the tables above. Expected: the catch figures shown. Accepted when: two level moves of the new type, finals 450 BST or more, Megas keep it, tests pass, changed boss fights measured. Evidence: `candidates.txt`, part C. Paths: `app/src/data/pokemon/`, `app/src/monotype/data/`, `tests/unit/monotype.c`. Owner's yes: yes.
+**2. Retype list by list.** What: the tables above. Expected: the catch figures shown. Accepted when: two level moves of the new type, finals 450 BST or more, Megas keep it, tests pass, changed boss fights measured. Evidence: `candidates.txt`, part C. Paths: `app/src/data/pokemon/`, `app/src/monotype/data/`, `tests/unit/monotype/`. Owner's yes: yes.
 
 **Question for the owner: how far?**
 
