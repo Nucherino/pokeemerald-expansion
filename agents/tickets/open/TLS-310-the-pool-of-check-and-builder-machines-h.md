@@ -6,7 +6,7 @@ title: The pool of check and builder machines holds ten at once, on the owner's 
 status: approved
 resume: -
 priority: normal
-needs_owner: no
+needs_owner: yes
 owner_yes: 2027-01-01: The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side: 'You have free rein to as manyVMs as you need'. The orchestrator then told the owner it would raise the pool from five to ten through a ticket.
 size: small
 seen: 1
@@ -48,3 +48,4 @@ python3 agents/orchestrator/check_config.py reports 0 faults; the whole folder o
 - 2027-01-01, orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side: 'You have free rein to as manyVMs as you need'. The orchestrator then told the owner it would raise the pool from five to ten through a ticket."
 - 2027-01-01, the orchestrator: assignee set to 'coder-15' (it was '-').
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: needs_owner set to 'yes' (it was 'no').

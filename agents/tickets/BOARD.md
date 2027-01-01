@@ -50,7 +50,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  |  |  |
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-270](open/TLS-270-the-team-digest-refuses-a-linked-output.md) | tools | engineering | The team digest refuses a linked output file and reads a damaged game file as damaged | normal | 1 | small |  |  |  |
-| [TLS-310](open/TLS-310-the-pool-of-check-and-builder-machines-h.md) | tools | engineering | The pool of check and builder machines holds ten at once, on the owner's word | normal | 1 | small |  | coder-15 |  |
+| [TLS-310](open/TLS-310-the-pool-of-check-and-builder-machines-h.md) | tools | engineering | The pool of check and builder machines holds ten at once, on the owner's word | normal | 1 | small | **yes** 2027-01-01 | coder-15 |  |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  |  |  |
 | [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
