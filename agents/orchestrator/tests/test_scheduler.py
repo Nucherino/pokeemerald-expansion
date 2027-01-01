@@ -710,6 +710,113 @@ class TopUps(unittest.TestCase):
             queue.add([self.top_up("not-there", [["agents/results/rounds/r6/gone.csv.gz", "d" * 40]], commit=commit)], NOW)
 
 
+class TopUpFiles(unittest.TestCase):
+    """`add` reads the files a job builds on from the job's commit, in a made-up repository."""
+
+    PLAIN, PACKED = "agents/results/rounds/r6/jobs/first/sim.csv", "agents/results/rounds/r6/jobs/other/sim.csv.gz"
+    ROWS = b"pair,outcome\r\n0,won\r\n"
+
+    def setUp(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        self.env = {**{name: value for name, value in os.environ.items() if not name.startswith("GIT_")},
+                    "GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"}
+        patched = mock.patch.object(scheduler, "REPO", self.root)
+        patched.start()
+        self.addCleanup(patched.stop)
+        self.files = {self.PLAIN: self.ROWS, self.PACKED: gzip.compress(b"pair,outcome\r\n1,won\r\n", mtime=0)}
+        self.git("init", "-q")
+        for name, data in self.files.items():
+            self.write(name, data)
+        self.commit = self.commit_all("stored results")
+
+    def git(self, *words: str) -> str:
+        return subprocess.run(["git", "-C", str(self.root), "-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false", *words],
+                              capture_output=True, text=True, check=True, env=self.env).stdout.strip()
+
+    def write(self, name: str, data: bytes) -> None:
+        (self.root / name).parent.mkdir(parents=True, exist_ok=True)
+        (self.root / name).write_bytes(data)
+
+    def commit_all(self, message: str) -> str:
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", message)
+        return self.git("rev-parse", "HEAD")
+
+    def top_up(self, name: str, builds_on: list, commit: str = "") -> dict:
+        command = [*COMMANDS["sim-share"], *results(name), "--seed", "1"]
+        return {**job(name, "sim-share", command=command, commit=commit or self.commit), "builds_on": builds_on}
+
+    def sha(self, name: str) -> str:
+        return hashlib.sha1(self.files[name]).hexdigest()
+
+    def queue(self) -> scheduler.Queue:
+        return scheduler.Queue({"jobs": []}, approved(), ask_dev=True)
+
+    def refused(self, why: str, builds_on: list, commit: str = "") -> None:
+        queue = self.queue()
+        with self.assertRaisesRegex(scheduler.No, why) as caught:
+            queue.add([self.top_up("second", builds_on, commit)], NOW)
+        self.assertEqual((queue.data["jobs"], len(str(caught.exception).splitlines())), ([], 1))
+
+    def test_the_files_as_the_commit_holds_them_are_accepted(self) -> None:
+        named = [[self.PLAIN, self.sha(self.PLAIN)], [self.PACKED, self.sha(self.PACKED)]]  # packed: by the sha1 as stored
+        queue = self.queue()
+        queue.add([self.top_up("second", named)], NOW)
+        self.assertEqual(queue.job("second")["builds_on"], named)
+        self.write(self.PLAIN, b"changed since, in the checkout only\n")
+        (self.root / self.PACKED).unlink()
+        self.queue().add([self.top_up("second", named)], NOW)  # the commit's content counts, not the checkout's
+
+    def test_another_content_than_the_commits_is_refused(self) -> None:
+        there = self.sha(self.PLAIN)
+        self.refused(f"{self.PLAIN} with the sha1 aaaaaaaaaa, and in the job's commit {self.commit[:10]} its sha1 is {there[:10]}", [[self.PLAIN, "a" * 40]])
+        self.refused("with the sha1", [[self.PACKED, self.sha(self.PACKED)], [self.PLAIN, "a" * 40]])  # every file is read
+        unpacked = hashlib.sha1(gzip.decompress(self.files[self.PACKED])).hexdigest()
+        self.refused("with the sha1", [[self.PACKED, unpacked]])  # the sha1 is of the file as stored
+        later = b"pair,outcome\r\n0,lost\r\n"
+        self.write(self.PLAIN, later)
+        self.commit_all("other rows")
+        self.refused("with the sha1", [[self.PLAIN, hashlib.sha1(later).hexdigest()]])  # the job's commit, not the latest
+
+    def test_a_file_the_commit_does_not_hold_is_refused(self) -> None:
+        gone = "agents/results/rounds/r6/jobs/gone/sim.csv"
+        why = f"{gone}, which this repository does not show in the job's commit {self.commit[:10]}"
+        self.refused(why, [[gone, "a" * 40]])
+        self.write(gone, self.ROWS)  # in the checkout, not in the commit
+        self.refused(why, [[gone, hashlib.sha1(self.ROWS).hexdigest()]])
+        self.commit_all("stored later")
+        self.refused(why, [[gone, hashlib.sha1(self.ROWS).hexdigest()]])
+        self.refused("does not show in the job's commit 1111111111", [[self.PLAIN, self.sha(self.PLAIN)]], commit=COMMIT)  # no such commit here
+
+    def test_a_made_up_sha1_does_not_get_a_second_job_past_the_first(self) -> None:
+        queue = self.queue()
+        queue.add([self.top_up("first-top", [[self.PLAIN, self.sha(self.PLAIN)]])], NOW)
+        with self.assertRaisesRegex(scheduler.No, "with the sha1"):
+            queue.add([self.top_up("second", [[self.PLAIN, "a" * 40]])], NOW)
+        with self.assertRaisesRegex(scheduler.No, "the job first-top already has its kind, command, commit and ROM"):
+            queue.add([self.top_up("second", [[self.PLAIN, self.sha(self.PLAIN)]])], NOW)
+
+    def test_add_alone_asks_and_only_a_queue_that_asks_the_repository(self) -> None:
+        made = self.top_up("second", [[self.PLAIN, "a" * 40]])
+        scheduler.Queue({"jobs": []}, approved()).add([made], NOW)  # as `replay` adds: it has no repository to ask
+        queue = self.queue()
+        queue.data["jobs"].append(as_added(made))  # an entry that is in the queue already is not read again
+        self.assertNotIn("INVALID", " ".join(queue.plan(NOW)))
+
+    def test_the_command_line_asks(self) -> None:
+        own_locks(self, self.root)
+        queue, plan = self.root / "queue.json", self.root / "plan.json"
+        self.write("agents/config/resources.yaml", (REPO / "agents/config/resources.yaml").read_bytes())
+        for sha1, code in (("a" * 40, 1), (self.sha(self.PLAIN), 0)):
+            plan.write_text(json.dumps({"jobs": [self.top_up("second", [[self.PLAIN, sha1]])]}))
+            out, err = io.StringIO(), io.StringIO()
+            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+                self.assertEqual(scheduler.main(["--queue", str(queue), "add", str(plan), "--now", NOW]), code, err.getvalue())
+            self.assertEqual((queue.exists(), "with the sha1" in err.getvalue()), (code == 0, code == 1), err.getvalue())
+
+
 class ByHand(unittest.TestCase):
     """A queue file is a file: someone can write into it. Every rule is checked again at each plan and each start,
     so an entry that was changed by hand is judged like a new one; and one that may be running holds everything up."""
