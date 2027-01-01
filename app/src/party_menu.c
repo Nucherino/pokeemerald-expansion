@@ -261,6 +261,8 @@ static void LoadPartyBoxPalette(struct PartyMenuBox *, u8);
 static void DrawEmptySlot(u8 windowId);
 static void BlitBitmapToPartyWindow_Card(u8, u8, u8, u8, u8, bool8);
 static bool32 PartyGridLayout(void);
+static u32 PartyCardCell(u32 layout, u32 slot);
+static s8 PartyTagStep(s8 slot, s32 dir, u32 column);
 static void LoadPartyTypeChips(void);
 static void UpdatePartyTypeChips(struct Pokemon *mon, struct PartyMenuBox *menuBox);
 static void UpdatePartyCardExpBar(struct Pokemon *mon, struct PartyMenuBox *menuBox);
@@ -1018,10 +1020,17 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
         sPartyMenuBoxes[i].typeSpriteIds[0] = sPartyMenuBoxes[i].typeSpriteIds[1] = SPRITE_NONE;
     }
 
-    if (MonotypePartyGridLayout(layout)) // Monotype: six equal cards
+    if (MonotypePartyGridLayout(layout)) // Monotype: six equal cards, a tag battle's in another order
     {
         for (i = 0; i < PARTY_SIZE; i++)
+        {
+            u32 cell = PartyCardCell(layout, i);
+
             sPartyMenuBoxes[i].infoRects = &sPartyBoxInfoRects[PARTY_BOX_CARD];
+            sPartyMenuBoxes[i].spriteCoords = sPartyMenuSpriteCoords[layout][cell];
+            SetWindowAttribute(i, WINDOW_TILEMAP_LEFT, cell % 2 * PARTY_CARD_WIDTH + 1);
+            SetWindowAttribute(i, WINDOW_TILEMAP_TOP, cell / 2 * PARTY_CARD_HEIGHT);
+        }
         return;
     }
 
@@ -1047,7 +1056,7 @@ static void RenderPartyMenuBox(u8 slot)
             LoadPartyBoxPalette(menuBox, PARTY_PAL_MULTI_ALT);
         CopyWindowToVram(menuBox->windowId, COPYWIN_GFX);
         PutWindowTilemap(menuBox->windowId);
-        ScheduleBgCopyTilemapToVram(2);
+        ScheduleBgCopyTilemapToVram(0); // Monotype: every card's window is on BG0
     }
     else if (gPartyMenu.menuType == PARTY_MENU_TYPE_MULTI_SHOWCASE && slot >= MULTI_PARTY_SIZE)
     {
@@ -1058,7 +1067,7 @@ static void RenderPartyMenuBox(u8 slot)
             LoadPartyBoxPalette(menuBox, PARTY_PAL_MULTI_ALT);
         CopyWindowToVram(menuBox->windowId, COPYWIN_GFX);
         PutWindowTilemap(menuBox->windowId);
-        ScheduleBgCopyTilemapToVram(2);
+        ScheduleBgCopyTilemapToVram(0);
     }
     else if (gPartiesCount[B_TRAINER_PLAYER] != 0)
     {
@@ -1344,6 +1353,7 @@ static void CreatePartyMonSprites(u8 slot)
             else
                 status = GetAilmentFromStatus(partnerMon->status);
             CreatePartyMonStatusSpriteParameterized(partnerMon->species, status, menuBox);
+            UpdatePartyTypeChipsParameterized(partnerMon->species, FALSE, menuBox); // Monotype
         }
     }
     else if (GetMonData(mon, MON_DATA_SPECIES) != SPECIES_NONE)
@@ -1370,8 +1380,9 @@ static void CreateCancelConfirmPokeballSprites(void)
     if (gPartyMenu.menuType == PARTY_MENU_TYPE_MULTI_SHOWCASE
      || gPartyMenu.menuType == PARTY_MENU_TYPE_MULTI_FULL_SHOWCASE)
     {
-        // The showcase has no Cancel/Confirm buttons
-        FillBgTilemapBufferRect(1, 14, 23, 17, 7, 2, 1);
+        // The showcase has no Cancel/Confirm buttons. Monotype: and its cards reach down here.
+        if (!PartyGridLayout())
+            FillBgTilemapBufferRect(1, 14, 23, 17, 7, 2, 1);
     }
     else
     {
@@ -1913,6 +1924,11 @@ static void UpdatePartySelectionSingleLayout(s8 *slotPtr, s8 movementDir)
 
     if (*slotPtr < PARTY_SIZE)
         sPartyMenuInternal->lastSelectedSlot = *slotPtr; // whose column CONFIRM and CANCEL go back to
+    if (gPartyMenu.layout == PARTY_LAYOUT_MULTI) // a tag battle's two half teams, one a column
+    {
+        *slotPtr = PartyTagStep(*slotPtr, movementDir, PartyCardCell(PARTY_LAYOUT_MULTI, sPartyMenuInternal->lastSelectedSlot) % 2);
+        return;
+    }
     *slotPtr = MonotypePartyGridStep(*slotPtr, movementDir, gPartiesCount[partyTrainer], sPartyMenuInternal->chooseNumber, sPartyMenuInternal->lastSelectedSlot % 2);
 }
 
@@ -2381,18 +2397,7 @@ static enum CanMoveBeLearned CanTeachMove(struct Pokemon *mon, enum Move move)
 
 static void InitPartyMenuWindows(enum PartyMenuLayout layout)
 {
-    switch (layout)
-    {
-    case PARTY_LAYOUT_MULTI_SHOWCASE:
-        InitWindows(sShowcaseMultiPartyMenuWindowTemplate);
-        break;
-    case PARTY_LAYOUT_MULTI:
-        InitWindows(sMultiPartyMenuWindowTemplate);
-        break;
-    default: // Singles, doubles and full-party multibattle menus
-        InitWindows(sGridPartyMenuWindowTemplate);
-        break;
-    }
+    InitWindows(sGridPartyMenuWindowTemplate); // Monotype: six cards in every layout; LoadPartyMenuBoxes places a tag battle's
     LoadPartyMenuWindows();
 }
 
@@ -2506,6 +2511,63 @@ static void BlitBitmapToPartyWindow_RightColumn(u8 windowId, u8 x, u8 y, u8 widt
 static bool32 PartyGridLayout(void)
 {
     return MonotypePartyGridLayout(gPartyMenu.layout);
+}
+
+// Monotype: the card (0 to 5, two a row) that a place of the menu stands on: the same number, but in a tag battle of
+// half teams, where your three are the left column and your partner's the right one (GetPartyAndSlotFromPartyMenuId).
+static u32 PartyCardCell(u32 layout, u32 slot)
+{
+    static const u8 sTag[PARTY_SIZE] = {0, 1, 2, 4, 3, 5};         // 0, 2 and 3 are yours (its own inverse)
+    static const u8 sTagShowcase[PARTY_SIZE] = {0, 2, 4, 1, 3, 5}; // 0 to 2 are yours, 3 to 5 the partner's
+
+    if (slot < PARTY_SIZE && layout == PARTY_LAYOUT_MULTI)
+        return sTag[slot];
+    if (slot < PARTY_SIZE && layout == PARTY_LAYOUT_MULTI_SHOWCASE)
+        return sTagShowcase[slot];
+    return slot;
+}
+
+// Monotype: a card of the right column and its words `right` tiles right of their place, cut off at the screen's edge:
+// the partner's three slide in this way before a tag battle.
+static void SlidePartyCard(u32 windowId, u32 right)
+{
+    u32 home = GetWindowAttribute(windowId, WINDOW_TILEMAP_LEFT) - 1;
+    u32 top = GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP);
+    u32 block = GetWindowAttribute(windowId, WINDOW_BASE_BLOCK);
+    u32 palette = GetWindowAttribute(windowId, WINDOW_PALETTE_NUM);
+
+    FillBgTilemapBufferRect(0, 0, home, top, DISPLAY_TILE_WIDTH - home, PARTY_CARD_HEIGHT, 0);
+    FillBgTilemapBufferRect(1, 0, home, top, DISPLAY_TILE_WIDTH - home, PARTY_CARD_HEIGHT, 0);
+    for (u32 column = 0; column < PARTY_CARD_WIDTH && home + right + column < DISPLAY_TILE_WIDTH; column++)
+    {
+        u32 part = (column == 0) ? 0 : (column == PARTY_CARD_WIDTH - 1) ? 2 : 1;
+
+        for (u32 row = 0; row < PARTY_CARD_HEIGHT; row++)
+        {
+            u32 band = (row == 0) ? 0 : (row == PARTY_CARD_HEIGHT - 1) ? 2 : 1;
+
+            FillBgTilemapBufferRect(1, PARTY_CARD_TILE + band * 3 + part, home + right + column, top + row, 1, 1, palette);
+            if (column != 0) // the window has no first column
+                FillBgTilemapBufferRect(0, block + row * (PARTY_CARD_WIDTH - 1) + column - 1, home + right + column, top + row, 1, 1, palette);
+        }
+    }
+    ScheduleBgCopyTilemapToVram(0);
+    ScheduleBgCopyTilemapToVram(1);
+}
+
+// Monotype: a tag battle's cursor: as MonotypePartyGridStep over all six cards, past the places where a team has no
+// Pokémon. There is no CONFIRM in a battle.
+static s8 PartyTagStep(s8 slot, s32 dir, u32 column)
+{
+    s8 next = slot;
+
+    for (u32 i = 0; i < PARTY_SIZE / 2; i++) // a column has three cards
+    {
+        next = PartyCardCell(PARTY_LAYOUT_MULTI, MonotypePartyGridStep(PartyCardCell(PARTY_LAYOUT_MULTI, next), dir, PARTY_SIZE, FALSE, column));
+        if (next >= PARTY_SIZE || GetMonData(GetPartyMonFromPartyMenuId(next), MON_DATA_SPECIES) != SPECIES_NONE)
+            return next;
+    }
+    return slot;
 }
 
 // Monotype: the card is BG1 tiles, and its window holds only the words and the bars. Only the whole of it is drawn
@@ -2899,14 +2961,14 @@ static bool32 PartyCursorInLowestRow(void)
 {
     s32 slot = *GetCurrentPartySlotPtr();
 
-    return PartyGridLayout() && slot >= PARTY_SIZE - 2 && slot < PARTY_SIZE;
+    return PartyGridLayout() && slot < PARTY_SIZE && PartyCardCell(gPartyMenu.layout, slot) >= PARTY_SIZE - 2;
 }
 
 static bool32 PartyCursorInRightColumn(void)
 {
     s32 slot = *GetCurrentPartySlotPtr();
 
-    return PartyGridLayout() && slot % 2 == 1 && slot < PARTY_SIZE;
+    return PartyGridLayout() && slot < PARTY_SIZE && PartyCardCell(gPartyMenu.layout, slot) % 2 == 1;
 }
 
 // Monotype: the menus stand at the screen's right and their prompts at its left. For a card of the right column they
@@ -8476,7 +8538,14 @@ static void SlideMultiPartyMenuBoxSpritesOneStep(u8 taskId)
             MoveMultiPartyMenuBoxSprite(sPartyMenuBoxes[i].itemSpriteId, tXPos - 8);
             MoveMultiPartyMenuBoxSprite(sPartyMenuBoxes[i].pokeballSpriteId, tXPos - 8);
             MoveMultiPartyMenuBoxSprite(sPartyMenuBoxes[i].statusSpriteId, tXPos - 8);
+            for (u32 j = 0; j < ARRAY_COUNT(sPartyMenuBoxes[i].typeSpriteIds); j++) // Monotype
+            {
+                if (sPartyMenuBoxes[i].typeSpriteIds[j] != SPRITE_NONE)
+                    MoveMultiPartyMenuBoxSprite(sPartyMenuBoxes[i].typeSpriteIds[j], tXPos - 8);
+            }
         }
+        if (PartyGridLayout() && tXPos >= 8) // Monotype: the cards and their words come with the sprites
+            SlidePartyCard(sPartyMenuBoxes[i].windowId, (tXPos - 8) / 8);
     }
     ChangeBgX(2, 0x800, BG_COORD_ADD);
 }

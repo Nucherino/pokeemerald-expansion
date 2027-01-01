@@ -4878,6 +4878,12 @@ TEST("Party grid: the cursor reaches every card and never an empty one")
     EXPECT_EQ(MonotypePartyGridStep(PARTY_SIZE + 1, PARTY_GRID_UP, PARTY_SIZE, FALSE, 1), 5);
 }
 
+TEST("Party grid: a tag battle's two party screens have the cards too")
+{
+    EXPECT(MonotypePartyGridLayout(PARTY_LAYOUT_MULTI));
+    EXPECT(MonotypePartyGridLayout(PARTY_LAYOUT_MULTI_SHOWCASE));
+}
+
 TEST("Party grid: the EXP bar goes from empty to full within a level")
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];

@@ -15,10 +15,10 @@
 
 static const u8 sWordColors[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, 6}; // as the names: 6 is the card's shadow tint
 
-// A tag battle of two half teams keeps the base's layout: two leads and four small boxes.
+// Every layout has the cards, the two of a tag battle of half teams too (src/party_menu.c places those).
 bool32 MonotypePartyGridLayout(u32 layout)
 {
-    return layout != PARTY_LAYOUT_MULTI && layout != PARTY_LAYOUT_MULTI_SHOWCASE;
+    return layout < PARTY_LAYOUT_COUNT;
 }
 
 // The card itself is nine BG1 tiles in the slot's own palette, so its colours follow the slot's state. An empty slot

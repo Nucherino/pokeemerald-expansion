@@ -381,8 +381,10 @@ The party screen is six cards in two columns of three (`src/monotype/party_grid.
 the level under it, name and gender, type chips with a gap between them, the status at the far right, HP with its numbers,
 a thin EXP bar and the held item's name in words. The chosen card is the player's colour, a fainted one pink, an empty place
 pale. Up and down stay in a column, left and right change it. A menu opens at the left for a card of the right column, and a message about a card of the
-lowest row stands at the top. While a TM, a stone or a choice of three is asked about, ABLE, FIRST and so on replace the HP and EXP. Only the tag
-battles with three Pokémon each keep Emerald's arrangement. A field move in a card's menu is blue where it works and
+lowest row stands at the top. While a TM, a stone or a choice of three is asked about, ABLE, FIRST and so on replace the HP and EXP. A tag battle
+with three Pokémon each has the same six cards: yours in the left column, your partner's in the right one on a paler blue.
+Up and down pass an empty place. Before the battle the partner's three slide in. Link and Battle Tower battles of two
+half teams use the same screens. A field move in a card's menu is blue where it works and
 pale grey where choosing it would only say that it can't be used (`src/monotype/field_moves.c`); choosing it answers
 as it did.
 
@@ -415,8 +417,8 @@ Pokémon no longer sit on Emerald's coloured squares, and are shown in the form 
 one (Galarian Zapdos on a Fighting run); the narrow capital X no longer reads as an N. `uv run tests/play/screens.py OUT --run RUN` takes pictures of all of these from a saved run (`agents/saved_runs/`).
 
 **Still in Emerald's style:** the PC's box wallpapers and data panel, the naming screen, the PokéNav's
-sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, link and
-multi-battle party layouts, the Safari health box.
+sub-screens, the Frontier Pass, contest and minigame screens, the city pictures in the map's zoom view, the Safari
+health box.
 
 ## Tools (commands: `WORKFLOWS.md`)
 - `make check`: the engine's tests plus `tests/unit/monotype.c`.
