@@ -3,7 +3,7 @@ id: TLS-306
 team: tools
 owner_team: engineering
 title: The unit-test file of the hack is split by area, so that tickets stop sharing it
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py
 assignee: coder-10
-reviewer: -
+reviewer: tools.reviewer-3
 tests: make -j4; make check -j4 with the list of test names before and after compared; python3 tests/docs_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -49,3 +49,8 @@ make check -j4 runs exactly the tests it ran before the split: the same count of
 - 2027-01-01, orchestrator: paths made shorter so that TLS-307 can be built beside it: docs/WORKFLOWS.md, CLAUDE.md, the routing table and tests/tools_check.py are left out (the guard already names tests/unit/**). The lines in documents outside the paths that name the file are written by the orchestrator at the merge.
 - 2027-01-01, the orchestrator: assignee set to 'coder-10' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-10: Built on branch t/TLS-306 (1ff08171): tests/unit/monotype.c (162 tests) is now 14 files by area and one shared header in tests/unit/monotype/. No test changed, added or dropped. make check -j4 before and after: 5844 passed, 0 failed, 18 known failing, 393 to do, 6282 total; the 6282 per-test result lines are the same. docs_check is not clean on the branch alone: 12 places outside the ticket's paths still name the old file, and the orchestrator writes them at the merge.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-3' (it was '-').
+- 2027-01-01, tools.reviewer-3: verdict accept for commit 1ff0817107bd6e8d4eade01e9f35b82e791a6847: Review: accept, no must-fix. Own parser over both commits: 162 tests before and after, each old test present once with the same text, none new; the only other differences are 14 include lines, the header, 13 helpers made static inline and one table made global. All 14 files compile and link with no warning; the test runner, once per file, passed 162 of 162. One should-fix for the merge: the README's line on screens.c. The places that name the old file outside the ticket's paths are the merge's.
+- 2027-01-01, the orchestrator: testing to review.
