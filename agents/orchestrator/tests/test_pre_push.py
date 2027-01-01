@@ -204,7 +204,14 @@ class Routing(unittest.TestCase):
                 with self.subTest(guard=name, path=path):
                     self.assertTrue(any(pre_push.pattern(glob).fullmatch(path) for glob in guard["paths"]))
         scripts = next(guard for guard in TABLE["guards"] if guard["name"] == "check-scripts")["paths"]
-        for script in scripts:  # each one is needed: the table without it is not whole
+        # These two are checks run from inside tests/tools_check.py, so no check's command names them and the table without
+        # their names is still whole. They are guarded all the same (the owner's choice, Jan 1, 2027, TLS-312).
+        run_from_tools_check = ["tests/gfx_check.py", "tests/play/clip.py"]
+        for script in run_from_tools_check:
+            self.assertIn(script, scripts)
+        for script in scripts:  # each other one is needed: the table without it is not whole
+            if script in run_from_tools_check:
+                continue
             less = [{**guard, "paths": [glob for glob in guard["paths"] if glob != script]} for guard in TABLE["guards"]]
             with self.subTest(script=script), self.assertRaisesRegex(pre_push.No, f"no guard names {script}, which the check"):
                 pre_push.guarded_in_full({**TABLE, "guards": less})
