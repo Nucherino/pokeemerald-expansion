@@ -317,3 +317,15 @@ question any unlisted sprites are CC BY-SA 4.0 from those two copyright holders 
   bases under that licence, each with its row in the rights table, credit, and the same licence on the edited
   picture; Miner is left alone (adapted from another game's sprite); the search for pieces with a licence on
   their own line goes on. Written on SPR-015.
+
+## Jan 1, 2027, 21:41 UTC: TLS-181 and BUG-027
+
+The owner's words, whole: "TLS-181 Accept it as it stands / BUG-027 Fix both".
+
+- **TLS-181, option 1:** the ticket is accepted with the seat probe's result as stored
+  (`agents/work/ideas-1/probe-jan01/`: 23 of 25 seats pass; the inspector has no tool search, the routine
+  doc-keeper made no search; no seat had a tool outside its list). A follow-up ticket lets the probe pass a seat
+  that has no tool search; as a change of a check it waits for the owner's own yes.
+- **BUG-027, option 1:** both rematch teams are put right. Wattson's in code (the first fight's swaps stop
+  applying to the rematch). For Flannery the Balance lead proposes three replacements for the second Magcargo and
+  the owner picks one. The two exceptions leave the test.

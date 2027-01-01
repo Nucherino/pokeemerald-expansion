@@ -3,11 +3,11 @@ id: BUG-027
 team: bugs
 owner_team: engineering
 title: Two rematch teams send one species twice: Wattson's and Flannery's
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-01: BUG-027 Fix both [the owner's own words, Jan 1, 2027, 21:41 UTC; option 1 as asked: Wattson's in code; for Flannery the Balance lead proposes three replacements for the second Magcargo and the owner picks; the two exceptions leave the test]
 size: normal
 seen: 1
 found_by: orchestrator
@@ -41,3 +41,7 @@ The test in tests/unit/monotype/bosses.c holds no exception and passes; the boss
 - 2027-01-01, the orchestrator: section 'Proposed change' written.
 - 2027-01-01, the orchestrator: section 'Accepted when' written.
 - 2027-01-01, the orchestrator: paths set to 'app/src/monotype/monotype.c, app/src/monotype/data/bosses.h, app/src/data/trainers.party, tests/unit/monotype/bosses.c, docs/DESIGN.md' (it was 'app/src/monotype/bosses.c, app/src/data/trainers.party, tests/unit/monotype/bosses.c, docs/DESIGN.md').
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "BUG-027 Fix both [the owner's own words, Jan 1, 2027, 21:41 UTC; option 1 as asked: Wattson's in code; for Flannery the Balance lead proposes three replacements for the second Magcargo and the owner picks; the two exceptions leave the test]"
+- 2027-01-01, the orchestrator: proposed to approved.
