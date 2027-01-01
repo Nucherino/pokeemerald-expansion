@@ -1466,16 +1466,13 @@ class MadeUp(unittest.TestCase):
         self.assertEqual((m["failed"]["jobs"], m["jobs"][0]["results"]), (["shots"], []))
         self.assertEqual(m["faults"], [f"job shots: {self.own('shots', 'sheets/surf.png')} is {aggregate.LINKED}"])
 
-    def test_the_picture_kind_may_draw_into_its_own_folder_and_draw_sprite_sheets(self) -> None:
+    def test_the_picture_kind_may_draw_into_its_own_folder_and_no_other(self) -> None:
         queue = types.SimpleNamespace(settings=conf.load(REPO / "agents/config/resources.yaml"))
         fault = lambda *command: scheduler.Queue.command_fault(queue, {"kind": "picture-sheets", "id": "shots", "round": "r9", "command": list(command)})  # noqa: E731
         anim = ("uv", "run", "tests/play/anim_sheet.py", "SURF")
         self.assertEqual(fault(*anim, "--out", self.own("shots", "sheets")), "")
         self.assertIn("its own folder", fault(*anim, "--out", self.own("other", "sheets")))
         self.assertIn("may only go on as", fault(*anim, "--out", "agents/results/sheets"))
-        sprites = ("uv", "run", "--with", "pillow", "app/dev_scripts/monotype_sprite_looks.py", "--sheet")
-        self.assertEqual(fault(*sprites, "tests/play/results/sprites", "dugtrio"), "")
-        self.assertIn("may only go on as", fault(*sprites, "app/graphics/x"))
 
     @unittest.skipUnless(shutil.which("git"), "needs git")
     def test_the_sheet_a_ticket_cites_is_kept_and_counted(self) -> None:
