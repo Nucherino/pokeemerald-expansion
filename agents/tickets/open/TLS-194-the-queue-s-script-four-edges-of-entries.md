@@ -3,7 +3,7 @@ id: TLS-194
 team: tools
 owner_team: engineering
 title: The queue's script: four edges of entries written by hand
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-1
 evidence: the build and the review of TLS-182, Dec 30, at `1a3bf628` (the notes are on the Log of TLS-148); the build of TLS-148 at `225fbb5e` left all four, as its report says
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
-assignee: -
+assignee: coder-22
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
@@ -61,3 +61,5 @@ reason.
 - 2026-12-30, orchestrator: From the review of TLS-149 (Dec 30, at `7ad20e9a`), for this ticket's builder: `held()` asks whether a job's commit is a commit (`not_a_commit`) only for a job for the pool. For a job for this machine whose commit is a tag's id, `plan` says RUN HERE and `run_job.py --here` then refuses it. Hold it in the plan as well, with a test.
 - 2026-12-30, orchestrator: From QA of TLS-151 (Dec 30, at 12f784b2), a note for this ticket's builder, since this ticket changes agents/orchestrator/sim_jobs.py: for a planner line cut into parts, each part's note says its own count of fights 'is the whole line', which is untrue (a made-up round, --rate 0.01, a line of 126 fights cut into 2 jobs with --builds-on: each note reads '63 fights, about 105 minutes at 0.01 a second; that is the whole line, and it builds on 1 earlier files'). Put right here, with a test.
 - 2026-12-30, orchestrator: From the documents' review of TLS-203 (Dec 30, at a6da8f32), for this ticket's builder, since this ticket changes agents/orchestrator/sim_jobs.py: its opening text and its printed line say that sim.py fights only what is lacking 'of the same game, simulator and switches' and name only the result files for the commit; since TLS-203 the settings files (.json) beside the named results must be in the job's commit too, and a controlled job with other settings is stopped by the simulator instead of fighting what is lacking. Make those sentences true here.
+- 2027-01-01, the orchestrator: assignee set to 'coder-22' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
