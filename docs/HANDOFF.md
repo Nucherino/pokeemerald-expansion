@@ -8,7 +8,7 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
-- Jan 1, 2027, 14:10 UTC. **Seven variety tickets are joined and in the session branch** (137b041a; the joined
+- Jan 1, 2027, 13:54 UTC. **Seven variety tickets are joined and in the session branch** (137b041a; the joined
   branch is `land/variety`, checkout `/home/user/wt/variety`, ROM sha1 603f17ac): BAL-039, BAL-040, BAL-041, BAL-043,
   BAL-044 without its Mudbray line, BAL-045, BAL-046; with them TLS-270 and the clip tool TLS-309. The joiner's runs:
   whole `make check` 5849 passed, no failure; smoke 55 of 55; skipped, to-do and known failing counts as on the base.
