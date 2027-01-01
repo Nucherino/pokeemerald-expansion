@@ -1,0 +1,73 @@
+{
+ "ticket": "TLS-254",
+ "slot": 6,
+ "from": "62c5bd1888550b2870ff7ec80f444e866cdc8fb4",
+ "commit": "ae41c63b5bc4fe49cea701efc54a69634cfb1e41",
+ "summary": "tests/docs_check.py --since now follows a unique tracked name without a dot, and a name too long for the disk is one line on stderr naming the document and line, after which the list goes on (os.stat and errno, so that Python 3.14, whose exists() returns False there, says it too). Narrower than the ticket's words in one way, on purpose: a name without a dot counts only when it is all that its code span or fenced line holds, because counting it among other words would list every `test -d` against app/test (the ticket: no new line for a common word). Two tests added to DocumentsSince.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built (before the change; the change is Python only)"
+  },
+  {
+   "command": "python3 tests/tools_check.py DocumentsSince (new tests on the old script, before the fix)",
+   "exit_code": 1,
+   "result": "Ran 15 tests, FAILED (failures=2): the dotless name was not listed; OSError 36 traceback"
+  },
+  {
+   "command": "python3 tests/tools_check.py DocumentsSince",
+   "exit_code": 0,
+   "result": "Ran 15 tests, OK"
+  },
+  {
+   "command": "python3 tests/tools_check.py",
+   "exit_code": 0,
+   "result": "Ran 266 tests, OK (skipped=3)"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "235 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 tests/docs_check.py --since e6375810e888b581644e77ac1239abe10c632ba4, old and new script, diffed",
+   "exit_code": 0,
+   "result": "5404 lines both times, no difference; nothing on stderr (the range changes app/test and .githooks/pre-push)"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "ae41c63b5bc4fe49cea701efc54a69634cfb1e41",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "A name without a dot beside other words (`bash keeper`, `keeper -d x`) is not followed: narrower than the ticket's expected outcome, asserted by the new test and said in the script's description",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "agents/teams/docs.md, step 4 (outside the paths), lists what --since does not see and does not name this limit",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The plain check, without --since, still stops with a traceback on a name too long (Python 3.13); it did before, and the ticket is about --since",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The stderr line does not say which word was too long; two such words on one line print the same line twice",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "python3 agents/orchestrator/reference.py --check fails on the start commit and on the change alike: docs/ops/reference/commands.md differs in the sim_jobs.py section (--again)",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The second 'Accepted when' line, a second party's word for the guard over check scripts at the push, is the orchestrator's to record. The plain check's crash on an over-long name was left (outside the ticket). agents/teams/docs.md was not edited (outside the paths). The orchestrator's tests and the push gate were not run (not in the ticket's tests line).",
+ "minutes": 7
+}

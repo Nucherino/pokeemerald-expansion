@@ -17,13 +17,15 @@ lists what is wrong.
 from BASE to HEAD changed, removed or renamed, or a folder that holds one, so that those pages are read again. A name
 is taken from a code span, a fenced block or a relative link: a path from the root or from the document's folder, in
 code also a path of two parts or more from inside `app/`, as the game's documents write it (`src/x.c`; each one that is
-there), or a file name that only one file has. A folder counts in code only when written with a `/`, and a top folder
-(TOP) named alone does not count: something under it changes with almost every commit. The lines of one page stand
-together, and the pages that name a changed file come before those that only name a folder. It writes nothing and ends
-with 0 whatever it lists, also when the reader of the list stops early (`| head`), and with 2 when BASE is empty or git
-cannot compare with it.
+there), or a file name that only one file has (a name without a dot only where it is all that the code span or fenced
+line holds: `test -d` names no file). A name too long for the disk is a line on stderr, and the list goes on. A folder
+counts in code only when written with a `/`, and a top folder (TOP) named alone does not count: something under it
+changes with almost every commit. The lines of one page stand together, and the pages that name a changed file come
+before those that only name a folder. It writes nothing and ends with 0 whatever it lists, also when the reader of the
+list stops early (`| head`), and with 2 when BASE is empty or git cannot compare with it.
 """
 import argparse
+import errno
 import os
 import posixpath
 import re
@@ -162,8 +164,14 @@ def named(doc: Path, changed: set[str], folders: set[str], only: dict[str, str])
                 out.add((number, name))
             elif a_folder and name in folders:
                 out.add((number, name + "/"))
-            elif not (ROOT / name).exists():
-                continue
+            else:
+                try:
+                    os.stat(ROOT / name)  # not exists(): from Python 3.14 it says only False to a name too long
+                except (OSError, ValueError) as error:
+                    if getattr(error, "errno", None) != errno.ENAMETOOLONG:
+                        continue
+                    print(f"docs_check.py: {doc.relative_to(ROOT)}:{number}: a name too long for the disk", file=sys.stderr)
+                    return
             there = True
         if not there and written in only:
             out.add((number, only[written]))
@@ -181,7 +189,8 @@ def named(doc: Path, changed: set[str], folders: set[str], only: dict[str, str])
                     inside = posixpath.normpath(posixpath.join("app", token))  # `src/x.c` is app/src/x.c
                     if "/" in token.rstrip("/") and inside.startswith("app/"):  # not `data/`, `../README.md`
                         names.append(inside)
-                    look(at(start + word.start()), token, names, "/" in token)
+                    short = token if "." in token or len(text.split()) == 1 else ""  # `test -d`: a common word
+                    look(at(start + word.start()), short, names, "/" in token)
         for link in [] if fenced else re.finditer(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", line):
             if "://" not in link[1]:
                 target = link[1].lstrip("/") if link[1].startswith("/") else posixpath.join(folder, link[1])
@@ -205,7 +214,7 @@ def since(base: str) -> int:
     for name in changed.union(git_names("ls-files")):
         files.setdefault(posixpath.basename(name), []).append(name)
     only = {short: names[0] for short, names in files.items()
-            if "." in short and len(names) == 1 and names[0] in changed}
+            if len(names) == 1 and names[0] in changed}
     pages = [(doc, found) for doc in documents() if (found := named(doc, changed, folders, only))]
     pages.sort(key=lambda page: all(path.endswith("/") for _, path in page[1]))  # those that name a file first
     try:
