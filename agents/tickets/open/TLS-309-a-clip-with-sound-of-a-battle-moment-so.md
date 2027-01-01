@@ -1,0 +1,50 @@
+---
+id: TLS-309
+team: tools
+owner_team: engineering
+title: A clip with sound of a battle moment, so the owner can hear a change
+status: implementing
+resume: -
+priority: normal
+needs_owner: no
+owner_yes: -
+size: small
+seen: 1
+found_by: orchestrator
+evidence: -
+depends_on: -
+paths: tests/play/anim_sheet.py, tests/play/clip.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, agents/mcp/README.md
+assignee: coder-11
+reviewer: -
+tests: python3 tests/tools_check.py
+tokens: 0
+---
+
+## What
+ANI-036 and ANI-037 are accepted when the owner has seen and heard them. The tools film a move as pictures without sound (tests/play/anim_sheet.py), and no ROM leaves the repository, so the owner on a phone has no way to hear a change. On Jan 1, 2027 the owner asked: 'How do I hear the ani tickets?'
+
+## Expected outcome
+One command writes a short video file with the game's own sound of a chosen battle moment, at either battle speed, that plays on a phone.
+
+## Proposed change
+An option of tests/play/anim_sheet.py (or a small script beside it) that records the emulator's sound while it films and joins both into an mp4 with ffmpeg. The sound comes from the emulator itself (for example SDL's disk audio driver, or the emulator's own recorder), not from a made-up track. Picture and sound start together within two frames.
+
+## Accepted when
+The command writes a clip of the player's critical hit, one of a critical hit that is super effective, one at BATTLE SPEED FAST, and one of a shortened move at each speed; each plays with sound in a common player; a test in tests/tools_check.py covers the command's arguments and the joining step with a stand-in; tests/README.md and docs/WORKFLOWS.md name the command. The owner has the clips.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: section 'What' written.
+- 2027-01-01, the orchestrator: section 'Expected outcome' written.
+- 2027-01-01, the orchestrator: section 'Proposed change' written.
+- 2027-01-01, the orchestrator: section 'Accepted when' written.
+- 2027-01-01, the orchestrator: paths set to 'tests/play/anim_sheet.py, tests/play/clip.py, tests/tools_check.py, tests/README.md, docs/WORKFLOWS.md, agents/mcp/README.md' (it was '-').
+- 2027-01-01, the orchestrator: tests set to 'python3 tests/tools_check.py' (it was '-').
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, orchestrator: Approved by the orchestrator: a tool, no rule, check or gate changes; the owner asked how to hear the two tickets.
+- 2027-01-01, the orchestrator: assignee set to 'coder-11' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
