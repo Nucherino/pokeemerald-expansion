@@ -3,7 +3,7 @@ id: TLS-194
 team: tools
 owner_team: engineering
 title: The queue's script: four edges of entries written by hand
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -49,6 +49,7 @@ reason.
 - The existing tests of `test_scheduler.py` pass unchanged.
 
 ## Decided
+2027-01-01: complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.
 
 
 ## Log
@@ -84,3 +85,4 @@ reason.
 - 2027-01-01, tools.reviewer-15: verdict accept for commit 6cfcc69958e7123b6b900c8311ea5754679499b4: Review of 6cfcc699: accept, no must-fix. Skipping is right: authorize builds no queue and asks what the play line asks; 5753 made-up settings gave no traceback and no entry written on a refusal. The skip is one command wide: status, add, plan, replay and all six events still refuse a misspelt key. The new test fails with the old line. tools_check 264 OK; test_scheduler 117 OK.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf (both tries): ready. Three mutations caught, the first try's fault among them; the replay's output unchanged; test_scheduler 117 OK. Should-fix: docs/WORKFLOWS.md, 'Jobs and locks', lags the change. Paper: agents/work/ideas-1/reviews/qa-tools14.md.
+- 2027-01-01, the orchestrator: review to complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.

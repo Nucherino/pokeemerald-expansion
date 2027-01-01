@@ -3,7 +3,7 @@ id: TLS-153
 team: tools
 owner_team: balance
 title: The check of the sets says that the build is missing
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -39,6 +39,7 @@ the table marks the check as one that needs the build. The check script is guard
 - The push that brings it carries a second party's word for the guarded script.
 
 ## Decided
+2027-01-01: complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.
 
 
 ## Log
@@ -52,3 +53,4 @@ the table marks the check as one that needs the build. The check script is guard
 - 2027-01-01, tools.reviewer-9: verdict accept for commit c8aa3961926960762db4a829e9fbad92c3944713: The machine's reviewer: accept after 0 fix rounds.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf: ready. Without a build: one line, exit 3; removing the guard or needs_build fails its tests; the table gains only needs_build on sets, no file asks for less. Paper: agents/work/ideas-1/reviews/qa-tools14.md.
+- 2027-01-01, the orchestrator: review to complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.

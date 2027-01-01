@@ -3,7 +3,7 @@ id: TLS-160
 team: tools
 owner_team: art
 title: A picture that a ticket cites is kept where a clone can see it
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -40,6 +40,7 @@ repository grows with every kept picture: how much is kept is the owner's.
 - The owner's decision on what is kept is recorded in the ticket.
 
 ## Decided
+2027-01-01: complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.
 
 
 ## Log
@@ -54,3 +55,4 @@ repository grows with every kept picture: how much is kept is the owner's.
 - 2027-01-01, tools.reviewer-10: verdict accept for commit 8af2d3d6dc864bf47beac7a523cf1e897f179384: The machine's reviewer: accept after 1 fix round (a comment and a docstring said only the cited sheet is kept in git, while a machine's branch holds every sheet; fixed).
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf: ready. Bad inputs refused, two mutations caught; check_play 35 ok, check_server all passed. Should-fix: no document names 'backup.py sheet' or 'cited'; no test holds keep_sheets_out() in aggregate.main. Paper: agents/work/ideas-1/reviews/qa-tools14.md.
+- 2027-01-01, the orchestrator: review to complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.

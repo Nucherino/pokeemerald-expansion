@@ -3,7 +3,7 @@ id: TLS-270
 team: tools
 owner_team: engineering
 title: The team digest refuses a linked output file and reads a damaged game file as damaged
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -51,6 +51,7 @@ phrase.
   "lines and files not read: 0"; the ticket's Log names every count that changed and why.
 
 ## Decided
+2027-01-01: complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.
 
 
 ## Log
@@ -68,3 +69,4 @@ phrase.
 - 2027-01-01, tools.reviewer-7: verdict accept for commit b4b92b8f54d8a883ad7bc8299acdbcd84e5ddb96: The machine's reviewer: accept after 1 fix round (--out through a folder not yet made and then .. passed the link refusal, fixed). Not must-fix: one report of a blocked place is no longer counted for maps.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready; its 25 tests pass; the counts of the log hold. Should-fix: docs/WORKFLOWS.md line 1351 and agents/teams/README.md line 295 still say 'every count is a floor'.
+- 2027-01-01, the orchestrator: review to complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578): the reviewer's accept and QA's ready stand for the files as landed.

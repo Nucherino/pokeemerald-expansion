@@ -8,6 +8,25 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 17:55 UTC. **The fourteenth landing is on `dev`: the tools batch** (43d82578): TLS-153, TLS-160,
+  TLS-194, TLS-210, TLS-223, TLS-229, TLS-270, TLS-309, tickets and papers; the game is untouched. It was made as
+  ONE commit on `dev`'s tree with the session branch's files outside the game (c4a0bdaf), because every tool work was
+  built on commits that hold the variety batch: a merge would have marked the variety's commits as merged without
+  their files. 19 checks here and the story check in five parts on check machines (slots 6 to 10) passed; QA ready
+  (`agents/work/ideas-1/reviews/qa-tools14.md`); five guards' words by a second party. Closed: TLS-153, TLS-160,
+  TLS-194, TLS-229, TLS-270; TLS-210, TLS-223, TLS-309 and TLS-306 wait for a merge reviewer's accept (running).
+  **The variety batch is still off `dev`**: the cause of Dragon's failed story check is known. The game is right;
+  the check's fight driver (`Run.fight()`, `tests/play/story_check.py`) takes the party menu for the fight's end
+  when a Pokemon faints with the fight still on, and never picks the next one (3 of 10 tries on the batch at the
+  Lilycove rival, 0 of 40 on the base). TLS-311 (proposed, `needs_owner: yes`) is the fix; the session's permission
+  check refused my approving it myself, so it waits for the owner. After the owner's yes: a coder builds TLS-311,
+  review, QA, then the variety candidate is made anew from `land/variety` and `origin/dev`. BAL-049 (discovered):
+  a rival's lead does not always come out last. **Builders:** TLS-238 built and reviewed on a machine, merged into
+  the session branch (review). TLS-225 stopped (blocked): its rule makes a test in `test_sim_jobs.py` fail, outside
+  its paths; its work stays on `claude/build-slot-5`, so slot 5 is parked beside slots 1 to 3 (BAL-042, BAL-038,
+  TLS-161). Wave 7 started 17:45 UTC on slots 4, 6, 7, 8, 9: TLS-239, TLS-254, TLS-253, TLS-231, TLS-181; their
+  queue commit (with the round `landing-jan01-14`) is local in `/home/user/wt/batch12` (branch `land/tools14`) and
+  goes to `dev` after its five checks and the `approvals` word. `/home/user/wt/dev` is behind: `git pull --ff-only`.
 - Jan 1, 2027, 16:05 UTC. **The thirteenth landing is stopped: the story check fails for Dragon** on the joined
   batch (17 types pass; the 19 other checks passed here; QA's word was ready). Nothing of the batch is on `dev`.
   `dev` is at d3315534: it holds the queue's commit with the five story parts of candidate 7ea5e8ec (slots 6 to 10;
