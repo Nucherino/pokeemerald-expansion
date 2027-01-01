@@ -8,6 +8,22 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 14:10 UTC. **Seven variety tickets are joined and in the session branch** (137b041a; the joined
+  branch is `land/variety`, checkout `/home/user/wt/variety`, ROM sha1 603f17ac): BAL-039, BAL-040, BAL-041, BAL-043,
+  BAL-044 without its Mudbray line, BAL-045, BAL-046; with them TLS-270 and the clip tool TLS-309. The joiner's runs:
+  whole `make check` 5849 passed, no failure; smoke 55 of 55; skipped, to-do and known failing counts as on the base.
+  The Gym advice table took the batch's own 17 rows; Ground before Roxanne stays, because Oldale's hand-written box
+  names it (asked of the owner); the rows that had drifted before are BAL-048. Families a run can catch: average 41,
+  from 34 (Dragon) to 60 (Water). **QA of the batch is running** (its report goes to
+  `agents/work/ideas-1/reviews/`). **Then the thirteenth landing**, with check machines for the story check; after
+  it the simulations of the League and the Gyms on the new build (queue, standing yes), and the closing of the seven
+  tickets that are whole. The play test waits: the owner's yes is for when the variety is finished, and BAL-038 and
+  BAL-042 are parked on the owner's choices (their machines' sessions are open, slots 1 and 2), BAL-044's Mudbray
+  too. Four tool tickets are on machines (TLS-194, TLS-153, TLS-160, TLS-210 on slots 4 to 7, from 80501f52).
+  A slot's branch must be contained in the commit a new start is made from: after a join is merged into the session
+  branch every joined slot is free again. The scheduler gives the lowest free slot and cannot be told which. The
+  machines' usage so far is noted for the round's row: coders 7 to 86 minutes and an estimated 1.5 to 5.2 dollars a
+  ticket, the senior coder's BAL-039 148 minutes and 11.2. The `dev` checkout holds queue commits that are not pushed.
 - Jan 1, 2027, 11:55 UTC. **The twelfth landing is on `dev`** (2432a07f): the pool of builders' and check machines
   holds ten (TLS-310, closed), TLS-248 (QA ready; it closes on a merge reviewer's accept, asked for), the queue's
   entries for the builders and the round `league-four`. Six checks passed, four guards had a second party's word, QA's
