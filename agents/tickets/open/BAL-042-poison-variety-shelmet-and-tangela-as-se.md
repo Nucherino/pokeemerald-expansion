@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
 assignee: coder-37
-reviewer: -
+reviewer: balance.reviewer-27
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -48,3 +48,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, orchestrator: The owner's answer of Jan 1, 2027, about 18:00 UTC: 'Shelmet evolves with the linking chord': Shelmet becomes Accelgor with the Linking Cord the shop already sells. The first builder's work (Tangela and Tangrowth built, Shelmet not) is on claude/build-slot-1 (99b682b1).
 - 2027-01-01, the orchestrator: assignee set to 'coder-37' (it was 'coder-16').
 - 2027-01-01, orchestrator: A second builder (coder-37) finishes the ticket on a machine of its own, from the session branch as it is now. The first builder's partial work (claude/build-slot-1, 99b682b1: Tangela and Tangrowth) is read as material.
+- 2027-01-01, coder-37: Built whole by the second builder on a machine (slot 10, from 19a3c082, 33 minutes), the first builder's part ported by hand. Shelmet and Accelgor Bug/Poison (Shelmet Acid Spray at 20; Accelgor its two Poison moves at level 1); Tangela and Tangrowth Grass/Poison (Acid Spray 14, Sludge Bomb 36), Tangela in Poison's seventh stretch; the exchange list remade by its script. Shelmet evolves with the Linking Cord, ADDED beside the level-up with a Karrablast in the party, not in its place, so a Bug run keeps its way. Tests: four rows and the wild slot in the second-type test, a new test for the cord; four base tests that needed a single-type Grass species now use Chikorita. The advice script's difference was read against a run on the start commit: this ticket changes no advice row, gym_advice.h stays as committed (the drift of 30 rows is BAL-048's). make check Monotype 171 of 171; story check POISON GRASS BUG 3 of 3 clean in 766 s. Owed before landing: the whole make check and the whole story check. Not measured: the Grass runs the ticket names.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-27' (it was '-').
+- 2027-01-01, balance.reviewer-27: verdict accept for commit 5c5b942b19bb056c7a07fa43c02adf38a96bc3fd: Review on the machine at 6785cbd5: accept, no fix round. Open, none must-fix: the showcase's data is updated when this reaches dev; the advice drift is not from this change.
