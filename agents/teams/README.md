@@ -81,6 +81,9 @@ sends a message, publishes or starts an agent, none of a connector and none of t
 list narrows what a reviewer, QA, an analyst or a lead holds and does not make it unable to change a file.
 `check_config.py` fails when such a file has no `tools` line or names tools with a `*`. The probe below was made
 before the lists, so it does not show what a seat is offered with one.
+The inspector's line names `ToolSearch` too, and on Jan 1, 2027 the runtime gave it none: it was offered `Read` and
+`Glob` alone, with nothing to load later, which is the likely reason. The seat probe passes such a seat and says
+`no tool search` ([that day's result](../work/ideas-1/probe-jan01/README.md), written before the probe did so).
 
 Claude Code watches `.claude/agents/` while a session runs: a role file that is added or changed there counts from the
 next start of an agent on, with no restart (its documentation, `code.claude.com/docs/en/sub-agents`, read on Dec 31,

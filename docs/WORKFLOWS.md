@@ -1482,6 +1482,25 @@ runtime's own call that hands the answer back is allowed beside that one search.
 the transcript, without the error flag, and be a list of tool names and nothing else: an error fails the seat, and
 so does an empty or plain-text result. The transcript has to hold the list of the tools that can be loaded later.
 
+**A seat with no tool search** has no search to make, and passes without one: its row says `no tool search`, and
+`collect` and `check` name it. Every sign has to say it had none: no call of the tool search, no list of tools to load
+later, no tool search on a list of offered tools (where the runtime wrote one into the transcript), and an answer,
+read as the object asked for, that names at least one callable tool, none of them the tool search, and nothing
+loadable or found. An entry of the answer that is not stored by name, or is another server's tool, leaves the fault.
+So does a runtime error. Where the runtime wrote a list of offered tools, a withheld name on it fails any seat.
+
+**A seat that had the tool search and made no call** stays a fault. Ask that seat alone again (a new start, with the
+same description), put its transcript under the same FOLDER, and run
+`… collect FOLDER --out DIR --newest SEAT` (give `--newest` once a seat). Of the agents that name the seat, the one
+started last is judged, by the times in their transcripts; where a transcript gives no time or cannot be read, or two
+were started at one time, the seat keeps the fault of more than one agent. A new answer takes back nothing an earlier
+one showed of the withheld tools: a withheld name in its answer or its words, loadable, returned by its search,
+offered or called, a call of a tool that is not stored by name, or a runtime's list that lacks a withheld name still
+fails the seat. Nor can the newest pass as a seat with no tool search when an earlier one shows one (a call of it,
+tools to load later, the tool search on its list of offered tools or among the names it said, or an entry of its
+answer's lists that would count against the newest too). `DIR/seats.json` holds the earlier entries under `earlier`,
+and the seat's weighted tokens count all of them.
+
 Names are compared by their letters and digits alone, without regard to case and without a leading `functions`, so
 a withheld name that is a whole entry is found whatever spaces, dots, hyphens or underscores it is spelled with. An
 entry that is one tool name of another server is not looked into. Inside a longer entry, the withheld server's name
@@ -1503,8 +1522,8 @@ it, and of plain words only what is known to name a tool.
 
 As asked means `select:` and every name of the query that `plan` prints, separated by commas: the withheld names
 and two harmless control tools, NotebookEdit and WebSearch. Their order and the spaces around the commas do not
-matter. A seat that made no search, or asked anything else, does not pass, and its fault says that the search was
-not made as asked. The controls are there because a result alone shows little: a seat that could load a control
+matter. A seat that had the tool search and made no search, or that asked anything else, does not pass, and its fault
+says that the search was not made as asked. The controls are there because a result alone shows little: a seat that could load a control
 does not pass unless one it could load came back. A seat that could load neither is judged without them, and the
 table says so; its search still has to answer with names and without an error. Where the runtime wrote an error in
 the model's place, the seat fails and what only follows from the error is not listed beside it.

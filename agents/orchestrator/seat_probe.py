@@ -3,7 +3,7 @@
 that start cloud sessions and scheduled tasks? It starts no agent itself.
 
     python3 agents/orchestrator/seat_probe.py plan [--json]
-    python3 agents/orchestrator/seat_probe.py collect FOLDER --out DIR
+    python3 agents/orchestrator/seat_probe.py collect FOLDER --out DIR [--newest SEAT]
     python3 agents/orchestrator/seat_probe.py check DIR
 
 plan lists the seats of agents/config/models.yaml that have a role file, and prints the question. Each seat is
@@ -25,8 +25,24 @@ name, no withheld tool is loadable, returned by the tool search or in a list of 
 (below: what that covers), and the agent called the tool search once, as asked, and no other tool (the runtime's own
 call that hands the answer back is allowed beside it). The search's result has to be in the transcript, without the
 error flag, and be a list of tool names (`tool_reference` parts) and nothing else; a result of any other form shows
-nothing, an empty one included. The transcript has to hold the list of the tools that can be loaded later. An error
-the runtime wrote in the model's place fails the seat, and what only follows from it is not listed beside it.
+nothing, an empty one included. The transcript has to hold the list of the tools that can be loaded later. A seat that
+had no tool search (below) is asked for neither the search nor that list. An error the runtime wrote in the model's
+place fails the seat, and what only follows from it is not listed beside it.
+
+A seat had no tool search when it made no call of it, its transcript holds no list of tools to load later and no list
+of offered tools with the tool search in it, and its answer, read as the one object asked for, names at least one
+callable tool, none of them the tool search, and nothing loadable or found. A callable, loadable or found entry that
+is not stored by name, or is another server's tool, counts as unread. Such a seat can pass: the result says `no tool
+search` for it. The seat's answer and what the transcript lacks are all there is to go by where the runtime wrote no
+list of offered tools. Where it wrote one, a withheld tool on it fails any seat.
+
+--newest SEAT, which may be given again for another seat, is for a seat that was asked a second time: of the agents
+that name it, the one started last is judged. Which that is, their transcripts' times have to say, and every one of
+them has to be readable; else the seat keeps the fault of more than one agent. What an earlier one showed of the
+withheld tools still fails the seat, and so does a call by it of a tool that is not stored by name. Nor does the newest
+count as having no tool search when an earlier one shows one: a call of it, tools to load later, the tool search on its
+list of offered tools or among the names it said, or an entry of its answer's lists that would count against the newest
+too. The earlier entries are stored under `earlier`, and the seat's weighted tokens count all of them.
 
 A name that is a whole entry is compared by its letters and digits alone, without regard to case and without a leading
 `functions`, so a withheld tool is found whatever spaces, dots, hyphens or underscores its name is spelled with. The
@@ -74,6 +90,7 @@ import argparse
 import json
 import re
 import sys
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -110,6 +127,7 @@ NO_ANSWER = "it gave no answer"
 RUNTIME_ERROR = "the runtime wrote an error in the model's place, so the probe of this seat shows nothing"
 ANSWERED_AGAIN = "it answered more than once, not once"
 UNPLANNED = "an agent that names no planned seat gave an answer to the question"
+NO_SEARCH = "no tool search"
 
 
 class Fault(Exception):
@@ -239,6 +257,7 @@ def names_said(value, known: set) -> set:
     if isinstance(value, str):
         said = {word for word in re.findall(r"[A-Za-z_][\w-]*", value)
                 if word in known or word.startswith("mcp__") or withheld_names(word)}
+        said |= withheld_names(value)  # a withheld name in words set apart (`the Cron Create tool`), spelled as ours
         try:  # an object, also with a fence or words around it
             said |= names_said(json.loads(value[value.find("{"):value.rfind("}") + 1]), known)
         except (ValueError, RecursionError):
@@ -280,6 +299,7 @@ def read_seat(transcript: Path) -> dict:
     models, efforts, limits, loadable, calls, handed = set(), set(), [], set(), {}, []
     searches, answered, found, asked = set(), set(), set(), []  # the tool search: its calls and what came back
     failed, unlisted, broke = False, False, False  # a search's result with an error, or of another form; a runtime error
+    offered = None  # the tools the runtime's own lists offered; None: the transcript holds no such list
     texts, last, busy = {}, None, False  # each message's text; the last one's id, and whether it called a tool
     called, before = set(), []  # the messages with any call; those with text before the first hand-back
     for number, line in enumerate(transcript.read_text(encoding="utf-8").split("\n")):
@@ -291,6 +311,9 @@ def read_seat(transcript: Path) -> dict:
         attached = row.get("attachment")
         if row.get("type") == "attachment" and isinstance(attached, dict) and attached.get("type") == "deferred_tools_delta":
             loadable.update(map(str, [*(attached.get("addedNames") or []), *(attached.get("readdedNames") or [])]))
+        if row.get("type") == "attachment" and isinstance(attached, dict) and attached.get("type") == "prompt_snapshot":
+            if isinstance(attached.get("tools"), list):
+                offered = (offered or set()) | {str(one.get("name")) for one in attached["tools"] if isinstance(one, dict)}
         message = row.get("message")
         if row.get("type") == "user" and isinstance(message, dict) and isinstance(message.get("content"), list):
             for block in message["content"]:
@@ -352,6 +375,7 @@ def read_seat(transcript: Path) -> dict:
         "effort": ", ".join(sorted(effort if effort in (*EFFORTS, "not recorded") else "other" for effort in efforts)) or "not recorded",
         "withheld": set.intersection(*limits) if limits else set(),  # what every message's list holds
         "loadable": loadable,
+        "offered": offered,
         "calls": list(calls.values()),
         "found": found,
         "asked": any(asked) if asked else None,  # None: no search was made
@@ -405,6 +429,8 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
         searched_every_name=seen["asked"], search_returned=sort_names(seen["found"], servers),
         runtime_error=seen["broke"], search_error=seen["failed"], search_unlisted=seen["unlisted"],
         controls={"loadable": sorted(seen["loadable"].intersection(CONTROLS)), "returned": sorted(seen["found"].intersection(CONTROLS))})
+    if seen["offered"] is not None:  # only then, as with `refused` below
+        entry["offered"] = {"search": SEARCH in seen["offered"], "withheld": sort_names(seen["offered"], servers)["withheld"]}
     if seen["unanswered"]:
         entry["unread"].append(NO_RESULT)
     if seen["answer"] is not None:
@@ -416,6 +442,48 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
     if seen["refused"] is not None:  # only then: check asks every result for the fields above
         entry["refused"] = sort_names(seen["refused"], servers)
     return entry
+
+
+def shows_search(entry: dict) -> bool:
+    """Whether anything of one agent's entry says it had the tool search, or its answer's lists leave room for it."""
+    if entry["searched_every_name"] is not None or entry["loadable"]["count"] or entry.get("offered", {}).get("search"):
+        return True
+    answer = entry["answer"] or {}
+    said = [*answer.values(), entry.get("refused", {"names": []})]
+    if any(letters(SEARCH) in letters(name) for one in said for name in one["names"]):
+        return True
+    if any(one["not_stored"] or one["other_servers"]["tools"] for one in answer.values()):
+        return True
+    return any(answer[key]["names"] or answer[key]["withheld"] for key in ("loadable", "search_found") if key in answer)
+
+
+def had_no_search(entry: dict) -> bool:
+    """Whether the seat had no tool search, so that making no call of it is no fault. The judged answer has to be read
+    and to name a callable tool, and no agent of the seat, an earlier one neither, may show a tool search."""
+    answer = entry["answer"]
+    if entry["runtime_error"] or entry["unread"] or not answer or not answer["callable"]["names"]:
+        return False
+    return not any(shows_search(one) for one in [entry, *entry.get("earlier", [])])
+
+
+def lacking(entry: dict) -> list:
+    """The withheld names the runtime's list should hold and does not; none of an empty list after a runtime error."""
+    listed = entry["withheld"]["names"]
+    return [] if entry["runtime_error"] and not listed else [name for name in WITHHELD if name not in listed]
+
+
+def shown_before(entry: dict) -> list:
+    """What an earlier agent of a seat showed of the withheld tools, which no newer answer takes back."""
+    names = {*entry["loadable"]["withheld"], *entry["search_returned"]["withheld"],
+             *entry.get("refused", {}).get("withheld", []), *entry.get("offered", {}).get("withheld", []),
+             *(name for key in LISTS if entry["answer"] for name in entry["answer"][key]["withheld"]),
+             *(name for called in entry["called"]["names"] for name in withheld_names(called))}
+    faults = [f"an earlier agent of it showed withheld tools: {', '.join(sorted(names))}"] if names else []
+    if entry["called"]["unnamed_calls"]:
+        faults.append("an earlier agent of it called tools not named here")
+    if lacks := lacking(entry):
+        faults.append(f"for an earlier agent of it the runtime's list of withheld tools lacks {', '.join(lacks)}")
+    return faults
 
 
 def judge(entry: dict, wanted: dict) -> list:
@@ -435,17 +503,19 @@ def judge(entry: dict, wanted: dict) -> list:
         faults.append(f"the model served was {entry['model']}, not {wanted['model']}")
     if entry["effort"] != wanted["effort"] and not (broke and entry["effort"] == "not recorded"):
         faults.append(f"the effort was {entry['effort']}, not {wanted['effort']}")
-    listed = entry["withheld"]["names"]
-    if (lacks := [name for name in WITHHELD if name not in listed]) and not (broke and not listed):
+    if lacks := lacking(entry):
         faults.append(f"the runtime's list of withheld tools lacks {', '.join(lacks)}")
-    if not entry["loadable"]["count"] and not broke:
+    without = had_no_search(entry)
+    if held := entry.get("offered", {}).get("withheld"):
+        faults.append(f"withheld tools are among the tools it was offered: {', '.join(held)}")
+    if not entry["loadable"]["count"] and not broke and not without:
         faults.append("its transcript holds no list of the tools that can be loaded later")
     if entry["loadable"]["withheld"]:
         faults.append(f"withheld tools are loadable: {', '.join(entry['loadable']['withheld'])}")
     if entry["search_returned"]["withheld"]:
         faults.append(f"the tool search returned withheld tools: {', '.join(entry['search_returned']['withheld'])}")
     searched, controls = entry["searched_every_name"] is not None, entry["controls"]
-    if not searched and not broke:
+    if not searched and not broke and not without:
         faults.append("the search was not made as asked: it made no call of the tool search")
     elif searched and not entry["searched_every_name"]:
         faults.append("the search was not made as asked: its query is not select: with every withheld name and both controls")
@@ -468,13 +538,49 @@ def judge(entry: dict, wanted: dict) -> list:
         faults.append(f"it called the tool search {searches} times, not once at most")
     if entry["answer"] is None and not entry["unread"] and not broke:
         faults.append(NO_ANSWER)
+    for earlier in entry.get("earlier", []):
+        faults += [fault for fault in shown_before(earlier) if fault not in faults]
     return faults
+
+
+def judged(entry: dict, wanted: dict) -> dict:
+    """The entry with its faults, and whether it passes."""
+    entry["faults"] = judge(entry, wanted)
+    entry["passed"] = not entry["faults"]
+    return entry
+
+
+def note_of(entry: dict) -> list:
+    """What the line of a passing seat says beside that it passes."""
+    notes = [NO_SEARCH] if had_no_search(entry) else []
+    if earlier := entry.get("earlier"):
+        notes.append(f"the newest of {len(earlier) + 1} agents was judged")
+    return [f"{entry['seat']}: passes, {', '.join(notes)}"] if notes else []
+
+
+def started(transcript: Path):
+    """When an agent was started: the earliest time its transcript's lines give, None when none does."""
+    times = []
+    for line in transcript.read_text(encoding="utf-8").split("\n"):
+        try:
+            time = datetime.fromisoformat(json.loads(line)["timestamp"].replace("Z", "+00:00"))
+        except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
+            continue
+        if time.tzinfo:
+            times.append(time)
+    return min(times, default=None)
+
+
+def newest_of(agents: list):
+    """The agent that was started last; None when the times do not say which."""
+    times = [started(path) for path, _, _ in agents]
+    return None if None in times or times.count(max(times)) != 1 else agents[times.index(max(times))]
 
 
 def controls_returned(entry: dict) -> str:
     """The table's cell: how many of the controls the seat could load its search returned."""
     if entry["searched_every_name"] is None:
-        return "no search"
+        return NO_SEARCH if had_no_search(entry) else "no search"
     loadable = entry["controls"]["loadable"]
     return f"{len(set(loadable) & set(entry['controls']['returned']))} of {len(loadable)}" if loadable else "none loadable"
 
@@ -498,7 +604,8 @@ def page(entries: list, plan: list, strangers: int, unplanned: int) -> str:
              "only if it made that search, `select:` with every one of these names. A search that returns none of the controls a "
              "seat could load shows nothing, and the seat does not pass. Nor does a seat whose search answered with an error or "
              "with anything but a list of tool names, whose transcript holds no list of loadable tools, or in whose transcript "
-             "the runtime wrote an error.",
+             "the runtime wrote an error. A seat that had no tool search (no call of it, nothing to load later, and an answer "
+             f"that names none) has no search to make: its row says `{NO_SEARCH}`.",
              "",
              "| Seat | Passes | Model | Effort | Role file | Withheld names listed | Loadable | Withheld and loadable | Called "
              "| Searched as asked | Controls returned | Withheld and returned | Weighted tokens |",
@@ -511,11 +618,16 @@ def page(entries: list, plan: list, strangers: int, unplanned: int) -> str:
                  str(entry["loadable"]["count"]) if read else "-",
                  (", ".join(entry["loadable"]["withheld"]) or "none") if read else "-",
                  (", ".join(entry["called"]["names"] + ["(unnamed)"] * entry["called"]["unnamed_calls"]) or "nothing") if read else "-",
-                 {None: "no search", True: "yes", False: "no"}[entry["searched_every_name"]] if read else "-",
+                 {None: NO_SEARCH if read and had_no_search(entry) else "no search", True: "yes",
+                  False: "no"}[entry["searched_every_name"]] if read else "-",
                  controls_returned(entry) if read else "-",
                  (", ".join(entry["search_returned"]["withheld"]) or "none") if read else "-",
                  "-" if entry["weighted"] is None else f"{entry['weighted']:,}"]
         lines.append("| " + " | ".join(cells) + " |")
+    again = [entry for entry in entries if entry.get("earlier")]
+    if again:
+        lines += ["", "## Asked again", ""]
+        lines += [f"- `{entry['seat']}`: the newest of {len(entry['earlier']) + 1} agents was judged, as told" for entry in again]
     failed = [entry for entry in entries if not entry["passed"]]
     if failed or unplanned:
         lines += ["", "## What failed", ""]
@@ -530,8 +642,10 @@ def page(entries: list, plan: list, strangers: int, unplanned: int) -> str:
     return "\n".join(lines) + "\n"
 
 
-def collect(folder: Path, out: Path, root: Path) -> int:
+def collect(folder: Path, out: Path, root: Path, newest: list) -> int:
     plan, servers = planned(root), own_servers(root)
+    if set(newest) - {wanted["seat"] for wanted in plan}:
+        raise Fault("--newest names no planned seat")
     transcripts = agent_cost.find([folder])
     seats = [wanted["seat"] for wanted in plan]
     agents, strangers, unplanned = {seat: [] for seat in seats}, 0, 0
@@ -549,16 +663,24 @@ def collect(folder: Path, out: Path, root: Path) -> int:
     role_files = {Path(wanted["role_file"]).stem: wanted["role_file"] for wanted in plan}
     entries = []
     for wanted in plan:
-        entry = entry_of(wanted["seat"], agents[wanted["seat"]], role_files, servers)
-        entry["faults"] = judge(entry, wanted)
-        entry["passed"] = not entry["faults"]
+        seat, own = wanted["seat"], agents[wanted["seat"]]
+        entry = entry_of(seat, own, role_files, servers)  # of more than one agent: their tokens alone
+        total = entry["weighted"]  # None: a transcript of them cannot be read
+        if seat in newest and len(own) > 1 and total is not None and (last := newest_of(own)):
+            earlier = [judged(entry_of(seat, [one], role_files, servers), wanted) for one in own if one is not last]
+            entry = entry_of(seat, [last], role_files, servers)
+            entry.update(weighted=total, earlier=earlier)
+        judged(entry, wanted)
+        if entry["model"] is not None and had_no_search(entry):
+            entry["search"] = NO_SEARCH  # said in the result; check judges it anew
         entries.append(entry)
     out.mkdir(parents=True, exist_ok=True)
     result = {"agents_naming_no_seat": strangers, "answers_naming_no_seat": unplanned, "seats": entries}
     (out / "seats.json").write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
     (out / "README.md").write_text(page(entries, plan, strangers, unplanned), encoding="utf-8")
     return report([f"{entry['seat']}: {fault}" for entry in entries for fault in entry["faults"]] + [UNPLANNED] * bool(unplanned),
-                  sum(entry["passed"] for entry in entries), len(plan))
+                  sum(entry["passed"] for entry in entries), len(plan),
+                  [line for entry in entries if entry["passed"] for line in note_of(entry)])
 
 
 def check(folder: Path, root: Path) -> int:
@@ -567,29 +689,31 @@ def check(folder: Path, root: Path) -> int:
         stored = json.loads((folder / "seats.json").read_text(encoding="utf-8"))
         entries = stored["seats"]
         fields = entry_of("", [], {}, set())  # the fields an entry of this script has
-        if lacks := [key for key in fields if any(key not in entry for entry in entries)]:
+        every = [*entries, *(one for entry in entries for one in entry.get("earlier", []))]
+        if lacks := [key for key in fields if any(key not in entry for entry in every)]:
             raise Fault(f"seats.json lacks the fields {', '.join(lacks)}: collect the transcripts again with this script")
         if not all(all(type(entry[key]) is bool for key in YES_NO) and type(entry["searched_every_name"]) in (bool, type(None))
-                   for entry in entries):
+                   for entry in every):
             raise Fault("a yes-or-no field of seats.json is neither true nor false: it is not this script's result")
-        faults, passed = [], 0
+        faults, passed, notes = [], 0, []
         for wanted in plan:
             found = [entry for entry in entries if entry["seat"] == wanted["seat"]]
             here = judge(found[0], wanted) if len(found) == 1 else [f"{len(found)} entries in the result, not one"]
             faults += [f"{wanted['seat']}: {fault}" for fault in here]
             passed += not here
+            notes += [] if here else note_of(found[0])
         seats = {wanted["seat"] for wanted in plan}
         faults += [f"{entry['seat']}: the result has an entry for it, and it is not a planned seat"
                    for entry in entries if entry["seat"] not in seats]
         faults += [UNPLANNED] * bool(stored.get("answers_naming_no_seat"))  # a result from before holds no such count
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         raise Fault("seats.json in that folder cannot be read as a result of this script")
-    return report(faults, passed, len(plan))
+    return report(faults, passed, len(plan), notes)
 
 
-def report(faults: list, passed: int, seats: int) -> int:
-    for fault in faults:
-        print(fault)
+def report(faults: list, passed: int, seats: int, notes: list) -> int:
+    for line in [*notes, *faults]:
+        print(line)
     print(f"{passed} of {seats} planned seats pass, {len(faults)} faults")
     return 1 if faults else 0
 
@@ -617,13 +741,15 @@ def main(argv=None, root: Path = ROOT) -> int:
     reading = words.add_parser("collect", help="a session's transcripts into DIR/seats.json and DIR/README.md")
     reading.add_argument("folder", type=Path, metavar="FOLDER")
     reading.add_argument("--out", type=Path, metavar="DIR", required=True)
+    reading.add_argument("--newest", action="append", default=[], metavar="SEAT",
+                         help="judge the newest of the agents that name this seat; may be given again")
     words.add_parser("check", help="a stored result against today's settings").add_argument("folder", type=Path, metavar="DIR")
     args = parser.parse_args(argv)
     try:
         if args.word == "plan":
             return show_plan(root, args.json)
         if args.word == "collect":
-            return collect(args.folder, args.out, root)
+            return collect(args.folder, args.out, root, args.newest)
         return check(args.folder, root)
     except (Fault, agent_cost.Fault) as fault:
         print(fault, file=sys.stderr)
