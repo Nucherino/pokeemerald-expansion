@@ -54,3 +54,4 @@ The command writes a clip of the player's critical hit, one of a critical hit th
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-4' (it was '-').
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, orchestrator: At the merge the orchestrator tried the routing entry the reviewer named (clip.py beside anim_sheet.py in agents/config/test-routing.yaml) and took it out again: the test that no file may ask for fewer checks than before fails on it, by design, and a change of the push gate's table is the owner's. Without the entry a change to clip.py asks for every check.
+- 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready; tools check 262 tests; two clips filmed, each with a picture and a sound stream; the clips were not heard.

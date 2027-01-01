@@ -67,3 +67,4 @@ phrase.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-7' (it was '-').
 - 2027-01-01, tools.reviewer-7: verdict accept for commit b4b92b8f54d8a883ad7bc8299acdbcd84e5ddb96: The machine's reviewer: accept after 1 fix round (--out through a folder not yet made and then .. passed the link refusal, fixed). Not must-fix: one report of a blocked place is no longer counted for maps.
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready; its 25 tests pass; the counts of the log hold. Should-fix: docs/WORKFLOWS.md line 1351 and agents/teams/README.md line 295 still say 'every count is a floor'.
