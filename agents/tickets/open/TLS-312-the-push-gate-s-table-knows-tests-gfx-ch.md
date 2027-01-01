@@ -3,8 +3,8 @@ id: TLS-312
 team: tools
 owner_team: engineering
 title: The push gate's table knows tests/gfx_check.py and tests/play/clip.py
-status: implementing
-resume: -
+status: blocked
+resume: implementing
 priority: normal
 needs_owner: yes
 owner_yes: 2027-01-01: Yes the two new scripts, tests/gfx_check.py (TLS-161) and tests/play/clip.py (TLS-309), get their entries in the push gate's table [the owner's own words, Jan 1, 2027, about 18:00 UTC]
@@ -48,3 +48,5 @@ pre_push.py --list for a change of tests/gfx_check.py alone, and of tests/play/c
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-38' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-38: The builder stopped (slot 3, from 5b2c11d4, 11 minutes; work on claude/build-slot-3 at 70aef8f2, not reviewed, NOT to be merged as it is). Built: both scripts stand in the guard check-scripts and in the three rules their sibling scripts stand in (tools, the settings check, the orchestrator's tests); each asks 6 of 20 checks, as anim_sheet.py and screens.py do; the floor test excepts these two only; a new test pins what they ask; the reference page remade; test_routing 32 OK. What stops it: test_pre_push.Routing.test_the_gate_the_check_scripts_and_the_test_folders_are_guarded, outside the paths, requires every file of check-scripts to be named by a check's command, and no command names these two (tools_check.py runs one and loads the other); it fails twice with the change. The builder's proposal: leave exactly these two names out of that test's loop and assert that both are in the guard (tried in a scratch copy: the 15 tests of test_pre_push.Routing pass). That changes a test of the gate and the ticket's paths: the owner's to allow. Asked of the owner on Jan 1, 2027.
+- 2027-01-01, the orchestrator: implementing to blocked. A test of the gate outside the paths fails with the change; changing it or the ticket's paths is the owner's to allow
