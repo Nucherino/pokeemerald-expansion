@@ -3,7 +3,7 @@ id: TXT-046
 team: text
 owner_team: player-experience
 title: The Oldale mentor's box for Ground names the moves the new advice gives
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -55,3 +55,5 @@ The mentor script's own assertion (box against advice) passes without an excepti
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: approved to implementing.
 - 2027-01-01, coder-46: Built on a machine (slot 1, from 3104a193, 7 minutes) up to the generated header, and merged into the session branch: the Ground box in monotype_mentor_text.py ends 'METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both.' (6 lines as before, none over 34); Ground's first row of gym_advice.h (Sandshrew: METAL CLAW to THIEF), the other 24 rows of the older drift kept as they were; a unit test in tests/unit/monotype/mentor.c (no TM advised before Roxanne for a move learnt by level by 12; fails with the old row). The mentor script's assertion passes for all 18 types with no exception. make check TESTS=Monotype 184 of 184; the mentor scene of the story check for GROUND clean; the builder looked at the box's picture on its machine (whole box, nothing cut off). The builder stopped before the header because the ticket's paths named a folder that does not exist; no reviewer read the work on the machine. To decide: Clay does not say that THIEF is not super effective, though the advice script's notes say the mentor does and some other Oldale boxes do; the words the owner was shown were used.
+- 2027-01-01, orchestrator: The orchestrator made app/src/monotype/data/mentor_text.h again with the script (one line differs: the Ground box of Oldale) after the paths were corrected.
+- 2027-01-01, the orchestrator: implementing to testing.

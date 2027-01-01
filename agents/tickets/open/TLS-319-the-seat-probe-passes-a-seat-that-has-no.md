@@ -3,18 +3,18 @@ id: TLS-319
 team: tools
 owner_team: engineering
 title: The seat probe passes a seat that has no tool search, and says so
-status: proposed
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-01: yes build TLS-319 [the owner's own words, Jan 1, 2027, 21:59 UTC]
 size: small
 seen: 1
 found_by: orchestrator
 evidence: agents/work/ideas-1/probe-jan01/README.md
 depends_on: -
 paths: agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py, .claude/agents/inspector.md, agents/teams/README.md, docs/WORKFLOWS.md
-assignee: -
+assignee: coder-47
 reviewer: -
 tests: -
 tokens: 0
@@ -42,3 +42,7 @@ seat_probe.py check on the stored result of Jan 1 names the inspector as passing
 - 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/seat_probe.py, agents/orchestrator/tests/test_seat_probe.py, .claude/agents/inspector.md, agents/teams/README.md, docs/WORKFLOWS.md' (it was '-').
 - 2027-01-01, the orchestrator: discovered to analyzed.
 - 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "yes build TLS-319 [the owner's own words, Jan 1, 2027, 21:59 UTC]"
+- 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: assignee set to 'coder-47' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

@@ -329,3 +329,16 @@ The owner's words, whole: "TLS-181 Accept it as it stands / BUG-027 Fix both".
 - **BUG-027, option 1:** both rematch teams are put right. Wattson's in code (the first fight's swaps stop
   applying to the rematch). For Flannery the Balance lead proposes three replacements for the second Magcargo and
   the owner picks one. The two exceptions leave the test.
+
+## Jan 1, 2027, 21:59 UTC: Coalossal; TLS-319; why ask
+
+The owner's words, whole: "Coalossal, yes build TLS-319, bug and tool tickets can be fixed without my approval why
+ask".
+
+- **BUG-027:** Coalossal (Rock/Fire, ability Flash Fire as the Balance lead proposed) takes the second Magcargo's
+  place in Flannery's rematch.
+- **TLS-319:** yes, built.
+- **Why it was asked:** `CLAUDE.md` lets bug and tool fixes be built without asking; these two were asked because
+  BUG-027 changes a Leader's team (balance) and TLS-319 changes a check ("a follow-up ... that changes a rule, a
+  check or the push gate waits for the owner"). Whether tool tickets that change a check or the push gate should
+  also go without asking is asked of the owner once; until an answer the rule stands as written.
