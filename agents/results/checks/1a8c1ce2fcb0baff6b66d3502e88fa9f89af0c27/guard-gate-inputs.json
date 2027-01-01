@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "1a8c1ce2fcb0baff6b66d3502e88fa9f89af0c27",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the diff of resources.yaml: only a comment and an optional --out into the job's own sheets folder for anim_sheet.py; no lock, the pool or any spending word changed.",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2027-01-01T17:43:30Z"
+}

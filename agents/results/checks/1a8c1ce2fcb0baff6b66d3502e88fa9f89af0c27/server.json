@@ -1,0 +1,43 @@
+{
+ "check": "server",
+ "commit": "1a8c1ce2fcb0baff6b66d3502e88fa9f89af0c27",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/check_server.py"
+ ],
+ "kind": "play-checks",
+ "exit_code": 0,
+ "started": "2027-01-01T17:25:48Z",
+ "ended": "2027-01-01T17:26:37Z",
+ "seconds": 49.8,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "all checks passed"
+ ],
+ "last_lines": [
+  "check-a after 3 presses: frame 40 | check-b after waiting: frame 303",
+  "status: frame 40, screen CB2_InitCopyrightScreenAfterBootup",
+  "party: The party is empty.",
+  "read gMain: 000000005da41608",
+  "screenshot: 2856 base64 characters of PNG",
+  "Tool 'press' failed: 'Error executing tool press: check-a: err unknown button Z'",
+  "bad button: Error executing tool press: check-a: err unknown button Z",
+  "save and load state: ok",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 26056 is still playing in /home/user/wt/batch12/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it any more: kil",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 26056 is still playing in /home/user/wt/batch12/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it any more: kil",
+  "a second start of a run in use: Error executing tool start: The run 'check-a' is in use: process 26056 is still playing in /home/user/wt/batch12/agents/runs/check-a, so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name. If no job owns it any",
+  "The run 'check-a' is in use: process 26056 is still playing in /home/user/wt/batch12/agents/runs/check-a, so nothing there was changed. Given up after 3 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that holds it, or use another name where the job may; ",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 26056 is still playing in /home/user/wt/batch12/agents/runs/check-a, so nothing there was changed. Given up after 3 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that",
+  "The run 'check-a' is in use: process 26056 is still playing in /home/user/wt/batch12/agents/runs/check-a, so nothing there was changed. Given up after 4 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that holds it, or use another name where the job may; ",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: process 26056 is still playing in /home/user/wt/batch12/agents/runs/check-a, so nothing there was changed. Given up after 4 refused starts in 20 s (the limit is 3 starts or 60 s): do not ask for it again. End the job that",
+  "the third refusal gives the name up, once, and the server goes on: ok",
+  "the same name starts once the first game is closed: ok",
+  "Tool 'start' failed: \"Error executing tool start: The run 'check-a' is in use: another job has /home/user/wt/batch12/agents/runs/check-a open (process 26044, since 2027-01-01T17:26:25Z), so nothing there was changed. Stop it in the job that started it, wait for that job to end, or use another name.\"",
+  "a run that is being restarted is refused too: ok",
+  "all checks passed"
+ ]
+}

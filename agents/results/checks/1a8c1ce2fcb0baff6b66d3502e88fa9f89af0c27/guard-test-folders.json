@@ -1,0 +1,16 @@
+{
+ "guard": "test-folders",
+ "commit": "1a8c1ce2fcb0baff6b66d3502e88fa9f89af0c27",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Read the diff of the six test files: no test method is removed (1002 before, 1028 after), one message assertion follows the new wording and the lock folder is set another way but as strictly, and the five modules pass 382 of 382 here.",
+ "paths": [
+  "agents/orchestrator/tests/test_aggregate.py",
+  "agents/orchestrator/tests/test_pre_push.py",
+  "agents/orchestrator/tests/test_reference.py",
+  "agents/orchestrator/tests/test_scheduler.py",
+  "agents/orchestrator/tests/test_team_digest.py",
+  "agents/orchestrator/tests/test_tickets.py"
+ ],
+ "recorded": "2027-01-01T17:43:30Z"
+}
