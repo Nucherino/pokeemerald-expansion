@@ -52,6 +52,12 @@ static u32 FindExchangeLine(u32 type, enum Species species)
     return n;
 }
 
+// Cubone's line has Fire, and Hoenn cannot turn it into Alolan Marowak: Fire is offered both (BAL-045).
+TEST("Monotype: Fire's exchange has Cubone and Alolan Marowak both")
+{
+    EXPECT_NE(FindExchangeLine(TYPE_FIRE, SPECIES_CUBONE), FindExchangeLine(TYPE_FIRE, SPECIES_MAROWAK_ALOLA));
+}
+
 TEST("Monotype: the exchange takes three off-type Pokémon from the PC for the one asked for, once and once more per Badge")
 {
     struct Pokemon *party = gParties[B_TRAINER_PLAYER];
