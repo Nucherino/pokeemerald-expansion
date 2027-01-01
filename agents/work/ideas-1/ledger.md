@@ -273,3 +273,22 @@ for Mote and Lumi but have Lumis map character changed to option B / BAL-050 opt
   ticket that builds each Gym.
 - **BAL-050:** option 2: every addition of the list but Dragon Dance for the lines that became Dragon. Lapras and
   Tropius, which learn Dragon Dance today, keep it.
+
+## Jan 1, 2027, 18:30 UTC: the Art team's methods
+
+The owner asked: "Can we improve the art teams ability? Is there tool skills or software we can have them use to
+make the sprites, animations, and maps? Would adding a style reviewer help them too? It needs to be better for
+their Art". Three options were put: 1, the usual practice (pieces made by people, with verified rights and credit,
+which our artists only adapt); 2, the best fit here (a style kit measured from the game's own Leaders, a style
+reviewer seat on Opus that sends pictures back before the owner sees them, and the rule "edit the game's own
+pictures first"; choosing it includes the yes to the new seat); 3, a stronger model for the sprite artist alone.
+
+The owner's answer, whole: "Art option 1 and 2 together. Shelf Sorrel until better methods are obtained then
+resuggest fixes for all the new gym leader sprites and small adjustments to any old gym leader sprites."
+
+- **Options 1 and 2 together**, with the new seat `art.style-reviewer` on Opus. The effort was not named to the
+  owner; medium is proposed in the ticket and told to the owner.
+- **Sorrel is shelved** (rounds 1 to 3 stay in the session's scratch folder; none is picked).
+- **After the methods exist:** a round that proposes fixes for all three new Leaders' pictures (Sorrel, Lumi,
+  Mote; the picks of 18:20 UTC stand until then) and small adjustments to the game's old Leaders' pictures. Every
+  one is a proposal shown as a picture; none goes into the game without the owner's pick.
