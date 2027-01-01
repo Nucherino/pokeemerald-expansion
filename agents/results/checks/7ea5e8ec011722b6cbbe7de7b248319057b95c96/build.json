@@ -1,0 +1,41 @@
+{
+ "check": "build",
+ "commit": "7ea5e8ec011722b6cbbe7de7b248319057b95c96",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "make",
+  "-j4"
+ ],
+ "kind": "build",
+ "exit_code": 0,
+ "started": "2027-01-01T14:53:12Z",
+ "ended": "2027-01-01T14:53:30Z",
+ "seconds": 17.9,
+ "tree_clean": true,
+ "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+ "judged_on": [
+  "tools/gbafix/gbafix pokeemerald.gba -p --silent"
+ ],
+ "last_lines": [
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "tools/scaninc/scaninc -M build/emerald/src/monotype/monotype.d -g build/assets -I include -I tools/agbcc/include src/monotype/monotype.c",
+  "tools/scaninc/scaninc -M build/emerald/src/monotype/mentor.d -g build/assets -I include -I tools/agbcc/include src/monotype/mentor.c",
+  "tools/scaninc/scaninc -M build/emerald/src/pokemon.d -g build/assets -I include -I tools/agbcc/include src/pokemon.c",
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.",
+  "python3 tools/learnset_helpers/make_teaching_types.py tools/learnset_helpers/build/all_teaching_types.json",
+  "/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/emerald/src/pokemon.o src/pokemon.c",
+  "/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/emerald/src/monotype/mentor.o src/monotype/mentor.c",
+  "/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/emerald/src/monotype/monotype.o src/monotype/monotype.c",
+  "Memory region         Used Size  Region Size  %age Used",
+  "           EWRAM:      234308 B       256 KB     89.38%",
+  "           IWRAM:       27996 B        32 KB     85.44%",
+  "             ROM:    27419496 B        32 MB     81.72%",
+  "cd build/emerald && arm-none-eabi-ld -Map ../../pokeemerald.map --print-memory-usage --gc-sections -T ../../ld_script_modern.ld -o ../../pokeemerald.elf <objs> <libs> | cat",
+  "tools/gbafix/gbafix pokeemerald.elf -t\"POKEMON EMER\" -cBPEE -m01 -r0 --silent",
+  "arm-none-eabi-objcopy -O binary pokeemerald.elf pokeemerald.gba",
+  "tools/gbafix/gbafix pokeemerald.gba -p --silent"
+ ]
+}

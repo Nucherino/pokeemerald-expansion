@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "0feffe1ee7257f0221954ac3d75e2a4ddb480adb",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The queue only adds builders' jobs under the owner's standing yes and five story-check parts under the Dec 30 splitting words, changes older jobs only by their own events, and never holds more than ten pool slots at once (five before 11:50 UTC on Jan 1).",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T15:07:47Z"
+}
