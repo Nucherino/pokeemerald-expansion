@@ -97,6 +97,9 @@ what the script cannot see is a hand that sets a running job's state to done or 
   under the job's --out before the start. Two jobs that build on other contents are not the same work, and the same
   rows stored packed (.gz) and plain are the same contents: a packed file is read as the job's commit has it, and
   counts by its stored sha1 alone where this repository cannot show it;
+- `add` reads each named file from the job's commit in this repository and refuses the job when the commit does not
+  hold it with that sha1, or this repository cannot show it. `add` alone asks this: a plan and a start do not, and
+  `replay` has no repository to ask;
 - a pool job that misses two "still running" files, runs longer than its kind's minutes, or is not started half an
   hour after it got its slot is reported, not touched; a failed or lost job goes back in the queue once per retry,
   and after that it is stopped and the plan asks for a ticket. An own-yes kind has no retry, and settings that give
@@ -232,6 +235,14 @@ def not_a_commit(commit: str) -> str:
     return "" if what in ("", "commit") else f"its commit {commit[:10]} is the id of a {what}, not of a commit: a job names the commit itself"
 
 
+def stored_in(repo: Path, commit: str, path: str) -> bytes | None:
+    """The file's bytes as the commit has them; None where this repository cannot show them. May raise OSError or
+    subprocess.TimeoutExpired."""
+    shown = subprocess.run(["git", "-C", str(repo), "--no-replace-objects", "cat-file", "blob", f"{commit}:{path}"], capture_output=True,
+                           timeout=120, env={name: value for name, value in os.environ.items() if not name.startswith("GIT_")})
+    return None if shown.returncode else shown.stdout
+
+
 @functools.lru_cache(maxsize=None)  # a packed result is large, and a plan compares each top-up with every other
 def rows_sha1(repo: Path, commit: str, path: str, stored: str) -> str:
     """The sha1 of an earlier file's rows, unpacked: of a plain file the stored one. A packed file is read as the job's
@@ -239,11 +250,10 @@ def rows_sha1(repo: Path, commit: str, path: str, stored: str) -> str:
     if not path.endswith(".gz"):
         return stored
     try:
-        shown = subprocess.run(["git", "-C", str(repo), "--no-replace-objects", "cat-file", "blob", f"{commit}:{path}"], capture_output=True,
-                               timeout=120, env={name: value for name, value in os.environ.items() if not name.startswith("GIT_")})
-        if shown.returncode or hashlib.sha1(shown.stdout).hexdigest() != stored:
+        data = stored_in(repo, commit, path)
+        if data is None or hashlib.sha1(data).hexdigest() != stored:
             return stored
-        return hashlib.sha1(gzip.decompress(shown.stdout)).hexdigest()
+        return hashlib.sha1(gzip.decompress(data)).hexdigest()
     except (OSError, EOFError, ValueError, zlib.error, subprocess.TimeoutExpired):
         return stored
 
@@ -374,8 +384,8 @@ def record_fault(job: dict, what: str, record: dict) -> str:
 class Queue:
     """The queue as a dict ({"jobs": [...]}) with the settings it is judged by. Every time is given, never taken
     from the machine's clock, so a made-up day plays the same every time. With `ask_dev`, a job for a slot is also
-    held by what this repository says of its commit (not_on_dev). `listed`: the authorized players' jobs, whose
-    rounds the queue's entries of their ids must name."""
+    held by what this repository says of its commit (not_on_dev), and `add` asks it for the files a job builds on
+    (files_fault). `listed`: the authorized players' jobs, whose rounds the queue's entries of their ids must name."""
 
     def __init__(self, data: dict, settings: dict, ask_dev: bool = False, listed: tuple | list = ()) -> None:
         if not isinstance(data, dict) or not isinstance(data.setdefault("jobs", []), list):
@@ -512,7 +522,8 @@ class Queue:
 
     def builds_on_fault(self, job: dict) -> str:
         """'' unless the entry has a `builds_on` that is not a simulator job's list of earlier result files of its own
-        round, each with its sha1. The files themselves are run_job.py's to check, in the checkout that runs the job."""
+        round, each with its sha1. The files themselves are not read here: files_fault() reads them from the job's
+        commit when it is added, and run_job.py checks them in the checkout that runs it."""
         if "builds_on" not in job:
             return ""
         named, round_id, command = job["builds_on"], job.get("round"), job["command"]
@@ -532,6 +543,23 @@ class Queue:
                 return f"its builds_on does not give {path[:120]} a sha1 of 40 hex digits (small letters)"
         if len({path for path, _ in named}) != len(named):
             return "its builds_on names a file twice"
+        return ""
+
+    def files_fault(self, job: dict) -> str:
+        """'' unless this repository does not show that the job's commit holds each file of its `builds_on` with the
+        sha1 the job gives. Asked of a job being added, whose entry fault() has passed."""
+        commit = job["commit"]
+        for path, sha1 in job.get("builds_on", []):
+            this = f"its builds_on names {path[:120]}"
+            try:
+                data = stored_in(REPO, commit, path)
+            except (OSError, subprocess.TimeoutExpired):
+                return f"{this}, and git could not be asked about it"
+            if data is None:
+                return (f"{this}, which this repository does not show in the job's commit {commit[:10]}: the commit has no "
+                        "such file, or it is not here")
+            if (found := hashlib.sha1(data).hexdigest()) != sha1:
+                return f"{this} with the sha1 {sha1[:10]}, and in the job's commit {commit[:10]} its sha1 is {found[:10]}"
         return ""
 
     def held(self, job: dict, now: str, taken: dict | None = None) -> str:
@@ -613,7 +641,7 @@ class Queue:
     def refusal(self, job) -> str:
         """Why a job may not be queued; '' when it may."""
         made = {**job, "state": "waiting", "tries": 0, "slot": None} if isinstance(job, dict) else job
-        why = self.fault(made)
+        why = self.fault(made) or (self.files_fault(made) if self.ask_dev else "")
         if why:
             return why
         others = [other for other in self.data["jobs"] if isinstance(other, dict)]

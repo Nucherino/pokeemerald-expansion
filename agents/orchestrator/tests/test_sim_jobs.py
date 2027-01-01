@@ -307,10 +307,38 @@ class TopUp(Folder):
         file.write_bytes(data)
         return file
 
+    def repository(self) -> None:
+        """The made-up checkout as a made-up repository whose one commit holds the stored files: `--commit HEAD` is that
+        commit, and `add` reads the files from it."""
+        env = {**{name: value for name, value in os.environ.items() if not name.startswith("GIT_")},
+               "GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"}
+
+        def git(*words: str) -> str:
+            return subprocess.run(["git", "-C", str(self.root), "-c", "user.name=t", "-c", "user.email=t@example.invalid", *words],
+                                  capture_output=True, text=True, check=True, env=env).stdout.strip()
+
+        self.stored("agents/config/resources.yaml", (REPO / "agents/config/resources.yaml").read_bytes())  # `add` reads it there
+        git("init", "-q")
+        git("add", "agents")
+        git("commit", "-q", "-m", "stored results")
+        for patched in (mock.patch.object(scheduler, "REPO", self.root),
+                        mock.patch.object(sim_jobs.gate_parts, "commit_of", return_value=git("rev-parse", "HEAD"))):
+            patched.start()
+            self.addCleanup(patched.stop)
+
+    def add(self, path: Path | None = None) -> str:
+        """Folder.add in this process, so that it is the made-up repository that `scheduler.py add` asks."""
+        said, errors = io.StringIO(), io.StringIO()
+        with mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(self.root / "locks")}), contextlib.redirect_stdout(said), contextlib.redirect_stderr(errors):
+            code = scheduler.main(["--queue", str(self.queue), "add", str(path or self.out)])
+        self.assertEqual(code, 0, errors.getvalue()[-2000:])
+        return said.getvalue()
+
     def test_a_line_names_the_files_of_its_out_name_with_their_sha1(self) -> None:
         folder = "agents/results/rounds/made-up/jobs"
         packed = gzip.compress(b"pair,outcome\r\n1,won\r\n", mtime=0)
         plain, other = self.stored(f"{folder}/one/sim_ctl_fire.csv"), self.stored(f"{folder}/two/sim_ctl_fire.csv.gz", packed)
+        self.repository()
         both = self.lines(f"{self.LINE}\n{self.WATER}\n")
         code, said = self.run_script(both, out=self.root / "without.json")
         self.assertEqual(code, 0, said)
