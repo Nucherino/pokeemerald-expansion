@@ -63,8 +63,8 @@ After a record of a skip or a failure it runs. A committed build that passed is 
 this one is another or none and a check that plays it is still to run (or with --only build): no record is written,
 and a build that gives another ROM than the record names is refused. A second party's word for another list of paths
 (the run before `master`) is a file beside the first; the gate takes any of them that names exactly the paths the
-push changes. The highest-numbered file of a name is written again when it is only in the folder, not committed: no
-file left there stays newer than a later run.
+push changes, unless one of them is not UTF-8 text, which refuses the push. The highest-numbered file of a name is
+written again when it is only in the folder, not committed: no file left there stays newer than a later run.
 
 The gate reads the records from the commit that is pushed, not from the folder on disk. They may be for the pushed
 commit itself or for an ancestor from which the pushed commit differs only by files under agents/results/checks/
@@ -751,12 +751,20 @@ def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = 
     return problems
 
 
+def not_text(commit: str, file: str) -> str:
+    """The gate's reason for a committed record whose bytes git() cannot give as text: it does not read, and here is where."""
+    return f"its record cannot be read: {RECORDS}/{commit}/{file} is not UTF-8 text"
+
+
 def record_at(tip: str, commit: str, file: str, root: Path = REPO) -> tuple[dict | None, str]:
     """(the newest record of this name, '') as the pushed commit holds it, or (None, why there is none)."""
     files = numbered(held(tip, commit, root), file)
     if not files:
         return None, NO_RECORD
-    shown = git("show", f"{tip}:{RECORDS}/{commit}/{files[-1]}", root=root)
+    try:
+        shown = git("show", f"{tip}:{RECORDS}/{commit}/{files[-1]}", root=root)
+    except UnicodeDecodeError:
+        return None, not_text(commit, files[-1])
     if shown.returncode:
         return None, NO_RECORD
     try:
@@ -808,7 +816,8 @@ def part_records(name: str, table: dict, older: dict | None, tip: str, commit: s
 
 def unapproved(name: str, paths: list[str], commit: str, tip: str, second_parties: list[str], root: Path = REPO) -> str:
     """'' when the pushed commit holds a second party's word for exactly these guarded paths; else what is missing.
-    There may be a word for each list of paths (a push to dev, the batch to master): any of them may be the one."""
+    There may be a word for each list of paths (a push to dev, the batch to master): any of them may be the one,
+    unless one of them is not UTF-8 text."""
     ask = f"(pre_push.py --approve {name} --by WHO --why \"...\", one of {', '.join(second_parties)})"
 
     def fault(file: str) -> str:
@@ -826,7 +835,12 @@ def unapproved(name: str, paths: list[str], commit: str, tip: str, second_partie
             return f"its word is for other paths than the push changes: it names {record.get('paths')}, the push changes {', '.join(paths)} {ask}"
         return ""
 
-    faults = [fault(file) for file in numbered(held(tip, commit, root), f"guard-{name}")]
+    faults = []
+    for file in numbered(held(tip, commit, root), f"guard-{name}"):
+        try:
+            faults.append(fault(file))
+        except UnicodeDecodeError:  # refused whatever another word says: such a push does not pass beside a good word either
+            return not_text(commit, file)
     if not faults:
         return f"the push changes {', '.join(paths)} and the pushed commit holds no second party's word for {commit[:10]} {ask}"
     return "" if "" in faults else faults[-1]
