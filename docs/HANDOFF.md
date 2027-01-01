@@ -8,6 +8,20 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 11:55 UTC. **The twelfth landing is on `dev`** (2432a07f): the pool of builders' and check machines
+  holds ten (TLS-310, closed), TLS-248 (QA ready; it closes on a merge reviewer's accept, asked for), the queue's
+  entries for the builders and the round `league-four`. Six checks passed, four guards had a second party's word, QA's
+  report is `agents/work/ideas-1/reviews/qa-batch13.md`; DOC-066 holds three pages on locks that are untrue now.
+  **Ten machines are out.** Two have published and are parked on a choice of the owner's, their work on their
+  branches, not reviewed, their sessions still open: slot 2, BAL-038 (Lapras and Aggron's line built; Tropius waits
+  for Winona's replacement; Juan's Dewgong in place of Lapras was the builder's own choice and needs the owner's
+  word; the Aggron line needs one line in `app/src/monotype/trials.c`, which is outside the ticket's paths and needs
+  the owner's word too); slot 1, BAL-042 (Tangela built; Shelmet cannot evolve in a Poison run and waits for the
+  owner: Linking Cord, a level, or left out). Still building: BAL-039 to BAL-041 (slots 3 to 5, from 03a4c40b),
+  BAL-043 to BAL-046 and TLS-270 (slots 6 to 10, from 0907331d, started 11:51 UTC). The `dev` checkout holds one
+  commit that is not pushed (the five starts). TLS-309 (the clip tool) lands with the variety: a new script asks for
+  every check, and the routing entry its reviewer named is not added, because it makes a file ask for fewer checks
+  than before, which is the owner's to allow. **Next:** as in the entry below, from "when a machine publishes".
 - Jan 1, 2027, 11:15 UTC. **The owner is away for about twelve hours and left these words** (all in
   `agents/work/ideas-1/ledger.md`): no cap on tokens for the plan; the variety tickets side by side on machines of
   their own, joined by one senior coder; machines as needed (the scripts hold five until TLS-310 lands: ten); picture
