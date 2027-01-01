@@ -1,0 +1,42 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "eefc2ef1f36c30a2c0845119ac42c11b392bd77a",
+ "state": "failed",
+ "why": "exit code 1",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 1,
+ "started": "2027-01-01T18:56:05Z",
+ "ended": "2027-01-01T19:06:34Z",
+ "seconds": 629.3,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [],
+ "last_lines": [
+  "............................................................................................................................................................................................................................................................................................................",
+  "======================================================================",
+  "FAIL: test_a_jobs_own_folder_decides_also_inside_another_job (test_locks.Run.test_a_jobs_own_folder_decides_also_inside_another_job)",
+  "A `run` of an older version passes only MONOTYPE_LOCKS on: inside a newer job, that job's mark stays beside it.",
+  "----------------------------------------------------------------------",
+  "Traceback (most recent call last):",
+  "  File \"/home/user/wt/dev/agents/orchestrator/tests/test_locks.py\", line 1105, in test_a_jobs_own_folder_decides_also_inside_another_job",
+  "    self.assertEqual(locks.starting(\"r6-fire\"), [shell.pid])",
+  "    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "AssertionError: Lists differ: [23406, 23407] != [23406]",
+  "First list contains 1 additional elements.",
+  "First extra element 1:",
+  "23407",
+  "- [23406, 23407]",
+  "+ [23406]",
+  "----------------------------------------------------------------------",
+  "Ran 1028 tests in 628.594s",
+  "FAILED (failures=1)"
+ ]
+}
