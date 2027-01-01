@@ -303,3 +303,17 @@ The owner's words, whole: "TLS-312 option 2 / Art team option 1".
 - **Human-made pieces, option 1:** the owner posts one question to the Tuxemon project; the text is in
   `agents/work/ideas-1/research/tuxemon-question.md`. Nothing is taken before an answer names each file's licence.
 - The style reviewer's effort was asked twice and not answered: medium stands.
+
+## Jan 1, 2027, 19:15 UTC: Xatu for Winona; Tuxemon's answer
+
+The owner's words, whole: "Xatu. I privately message Tuxemon and that was the response I got so either use them or
+keep searching for sprites you can more easily verify their licenses yourself." (Before it: "Yes I posted the
+question any unlisted sprites are CC BY-SA 4.0 from those two copyright holders I gave you".)
+
+- **BAL-038:** in Winona's rematch, Xatu stands in place of the second Jumpluff (the pair against Ghost, Psychic,
+  Poison and Fighting players).
+- **Tuxemon:** the project answered the owner in private that its unlisted sprites are CC BY-SA 4.0. The choice
+  between using them and searching on was left to the orchestrator: Granny, Fisher and Disciple may be used as
+  bases under that licence, each with its row in the rights table, credit, and the same licence on the edited
+  picture; Miner is left alone (adapted from another game's sprite); the search for pieces with a licence on
+  their own line goes on. Written on SPR-015.
