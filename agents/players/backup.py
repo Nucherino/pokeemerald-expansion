@@ -7,6 +7,9 @@
   uv run agents/players/backup.py restore [RUN …]   on a new machine: put them back into runs/ on the ROM built here
   uv run agents/players/backup.py prune [RUN …]     once a round has been read and its tickets filed: drop the pictures and talk
                                                     from saved_runs/ (the saves and the books stay)
+  uv run agents/players/backup.py sheet ROUND FILE …  the one sheet a ticket cites: copy it into the round's folder of
+                                                    agents/results/rounds/, where git keeps it, and print the path to cite
+  uv run agents/players/backup.py cited             count the art tickets whose cited picture git holds, and name the rest
 
 Without names: every agent run. Commit and push after `save`; the launcher (playthrough.py) saves by itself after every
 session. What is left out: the ROM (build it), the album's pictures (look at the sheets while the machine lives) and the emulator's snapshots (they only fit the ROM they were made on), so
@@ -18,6 +21,7 @@ such a run, writes nothing of it and ends with 1.
 mistake leaves them): the launcher takes the restored game's from its status.json. What the sessions used stays.
 A game's saves from after each Badge (badges/, kept by playthrough.py, keep_badge()) are stored beside its last one; `save`
 writes over none of them, `restore` brings them back and `prune` leaves them. No script starts a game from one."""
+import hashlib
 import json
 import os
 import re
@@ -30,6 +34,9 @@ HERE = Path(__file__).resolve().parent.parent  # agents/
 RUNS, SAVED = HERE / "runs", HERE / "saved_runs"
 FILES = ("game.sav", "game.sav.note", "status.json", "journal.md", "bugs.md", "interview.md", "hints.md", "battles.csv", "stops.log")
 BADGE_SAVE = re.compile(r"badge-([1-8])_played-(\d+)_rom-([0-9a-f]{40})\.sav")  # the Badges in it, its play time in seconds, the ROM's sha1
+PICTURES = {".png": b"\x89PNG\r\n\x1a\n", ".gif": b"GIF8"}  # how each kind of picture begins
+ART_TEAMS = ("ui", "animation", "sprites", "maps")  # whose tickets are judged by a picture
+CITES = re.compile(r"(?i)\bsheets?\b|anim_sheet|\bpictures?\b|\bscreens\b|\balbum|\.(png|gif)\b")  # evidence that speaks of a picture
 SCRATCH = re.compile(r"(smoke|story|check|cloud-demo)\b|.*\.sessions$|.*-lab$")  # the test scripts' runs are made anew each time
 
 
@@ -206,6 +213,44 @@ def restore(name: str) -> str:
     return "restored"
 
 
+def keep_sheet(round_id: str, file: Path, root: Path = HERE.parent) -> str:
+    """Copies one sheet into agents/results/rounds/ROUND/sheets/ and returns its path from the root, for a ticket's
+    evidence. A kept sheet is never written over: another picture of the same name gets its sha1 into its name."""
+    if not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,31}", round_id):
+        raise ValueError("a round's name is small letters, digits, dots and dashes")
+    try:
+        data = file.read_bytes()
+    except OSError as error:
+        raise ValueError(f"{file} cannot be read: {error.strerror}") from None
+    if not data.startswith(PICTURES.get(file.suffix, b"no picture")):  # the repository is public: nothing else goes in
+        raise ValueError(f"{file} is not a .png or .gif picture")
+    folder = root / "agents/results/rounds" / round_id / "sheets"
+    stem = re.sub(r"[^A-Za-z0-9_.-]", "_", file.stem).lstrip(".")
+    to = folder / f"{stem}{file.suffix}"
+    if to.exists() and to.read_bytes() != data:
+        to = folder / f"{stem}-{hashlib.sha1(data).hexdigest()[:8]}{file.suffix}"
+    folder.mkdir(parents=True, exist_ok=True)
+    to.write_bytes(data)
+    return to.relative_to(root).as_posix()
+
+
+def cited(root: Path = HERE.parent) -> tuple[int, list[str]]:
+    """(how many art tickets name a sheet or picture as evidence, the ids of those that name none git holds). The game's
+    own pictures in app/ are not what a ticket was judged on; a player's report's picture is in saved_runs/."""
+    held = set(subprocess.run(["git", "-C", str(root), "ls-files", "-z"], capture_output=True, text=True, check=True).stdout.split("\0"))
+    count, without = 0, []
+    for ticket in sorted((root / "agents/tickets").glob("*/*.md")):
+        text = ticket.read_text()
+        team, evidence = (re.search(rf"^{field}: (.*)$", text, re.M) for field in ("team", "evidence"))
+        if not team or not evidence or team[1] not in ART_TEAMS or not CITES.search(evidence[1]):
+            continue
+        count += 1
+        paths = (re.sub(r"^agents/runs/", "agents/saved_runs/", path) for path in re.findall(r"[A-Za-z0-9_./-]+\.(?:png|gif)\b", evidence[1]))
+        if not any(path in held and not path.startswith("app/") for path in paths):
+            without.append("-".join(ticket.name.split("-")[:2]))
+    return count, without
+
+
 def main() -> None:
     what, names = (sys.argv[1] if len(sys.argv) > 1 else ""), sys.argv[2:]
     if what == "save":
@@ -221,6 +266,17 @@ def main() -> None:
             if run.is_dir() and (not names or run.name in names):
                 for bulky in ("shots", "sessions", "album"):
                     shutil.rmtree(run / bulky, ignore_errors=True)
+    elif what == "sheet" and len(names) > 1:
+        try:
+            for file in names[1:]:
+                print(keep_sheet(names[0], Path(file)))
+        except ValueError as why:
+            sys.exit(str(why))
+    elif what == "cited" and not names:
+        count, without = cited()
+        print(f"art tickets that cite a sheet or picture: {count}; of those, cite one that git holds: {count - len(without)}")
+        if without:
+            print("cite none that git holds:", " ".join(without))
     elif what == "restore":
         for name in names or sorted(p.name for p in SAVED.iterdir()):
             print(name, restore(name))
