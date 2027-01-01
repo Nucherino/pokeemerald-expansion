@@ -351,3 +351,34 @@ TEST("Monotype: a caught Low Key Toxtricity stays Low Key after the battle")
     TryBoxMonFormChange(&mon->box, FORM_CHANGE_FAINT);
     EXPECT_EQ(GetMonData(mon, MON_DATA_SPECIES), species);
 }
+
+// The variety retypes (the owner, Jan 1, 2027): every stage of each line named here has its second type, and two
+// damaging moves of it by level.
+static const struct
+{
+    enum Species species;
+    enum Type type;
+} sSecondTypes[] =
+{
+    {SPECIES_SHELMET, TYPE_POISON},
+    {SPECIES_ACCELGOR, TYPE_POISON},
+    {SPECIES_TANGELA, TYPE_POISON},
+    {SPECIES_TANGROWTH, TYPE_POISON},
+};
+
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sSecondTypes); i++)
+    {
+        const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(sSecondTypes[i].species);
+        u32 attacks = 0;
+
+        for (u32 j = 0; learnset[j].move != LEVEL_UP_MOVE_END; j++)
+        {
+            if (GetMoveType(learnset[j].move) == sSecondTypes[i].type && GetMoveCategory(learnset[j].move) != DAMAGE_CATEGORY_STATUS)
+                attacks++;
+        }
+        if (GetSpeciesType(sSecondTypes[i].species, 1) != sSecondTypes[i].type || attacks < 2)
+            EXPECT_EQ(sSecondTypes[i].species, SPECIES_NONE); // prints the species
+    }
+}
