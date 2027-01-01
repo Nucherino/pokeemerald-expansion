@@ -3,7 +3,7 @@ id: TLS-248
 team: tools
 owner_team: engineering
 title: The lock script: four small points its two reviewers left as notes
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -55,3 +55,5 @@ holder that is held today is read as gone.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-5' (it was '-').
 - 2027-01-01, coder-12: Built on a cloud machine of its own, the first (the trial of TLS-307): branch claude/build-slot-1, last commit 82eeaf12, 2 files changed (locks.py and test_locks.py), 15 minutes from start to the published branch. Its checks: 7 of 8 ended with 0; the eighth is the new tests run on the old locks.py, which must fail and does (4 of 5). The machine's reviewer: accept after 0 fix rounds. Left by the reviewer, not must-fix: three pages (the lock states, the how-to on a failed lock, one line of docs/WORKFLOWS.md) are untrue for a holder that is only outlived and should change with this landing; a starting shell marked for another folder is now counted for both; QA's three earlier points stay as they were, as the ticket allows.
 - 2027-01-01, tools.reviewer-5: verdict accept for commit 82eeaf12db6649b1d3eb54a5245420d108d63e1d: The machine's reviewer (a second agent on the builder's machine): accept, 0 fix rounds, no must-fix.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: testing to review.
