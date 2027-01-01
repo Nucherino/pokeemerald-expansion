@@ -1426,12 +1426,13 @@ League. `--help` gives the plan file's line and says what is not counted. It is 
 levels, not a measurement: the table says so and prints round 4's averages beside it.
 
 **Raising a stretch.** `python3 agents/orchestrator/raise_stretch.py BOSS --leader LEVEL --add N [--also NAME ...]`
-prints every trainer of the stretch that ends at that Leader (`NORMAN_1`, `SIDNEY` for the road to the League) with
+prints the trainers of the stretch that ends at that Leader (`NORMAN_1`, `SIDNEY` for the road to the League) with
 the old and the new levels, the same trainers as `level_curve.py` counts; `--write` then changes the `Level:` lines of
 `app/src/data/trainers.party` and nothing else. `--leader` is the Leader's highest level now: when the file says
 another, it refuses, so a second run does nothing. It also refuses a level above 100. Rematches, the grunts at the
-legendary spots and the rest of the League are listed as left out and are raised only when `--also` names them, in the
-same run. The rival's and Wally's fights are built from `app/src/monotype/data/rivals.h` and are not raised. A real
+legendary spots and the trainers that `level_curve.py` counts in no stretch (the rest of the League, the Trick House
+from its second round on, Gabby and Ty, the S.S. Tidal, Steven) are listed as left out and are raised only when
+`--also` names them, in the same run. The rival's and Wally's fights are built from `app/src/monotype/data/rivals.h` and are not raised. A real
 use is a balance change and needs the owner's own yes.
 
 **Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets

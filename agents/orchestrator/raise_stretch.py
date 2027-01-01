@@ -7,8 +7,9 @@ BOSS     the Leader that ends the stretch: ROXANNE_1 to JUAN_1, or SIDNEY for th
          those level_curve.py counts in that stretch, and BOSS.
 --leader the highest level of BOSS's team now. When the file says another, nothing is done, so a second run does nothing.
 --add    the levels each Pokemon of those trainers gains, a Leader's swap pairs and spares included.
---also   trainers that are left out otherwise: rematches, the grunts at the legendary spots, the rest of the League.
-         Name them in the same run: afterwards --leader is no longer the old level.
+--also   trainers that are left out otherwise: rematches, the grunts at the legendary spots, and the trainers in no
+         stretch (the rest of the League, the Trick House from its second round on, Gabby and Ty, among others). Name
+         them in the same run: afterwards --leader is no longer the old level.
 --write  changes app/src/data/trainers.party, its `Level:` lines only. Without it the script only prints.
 
 The rival's and Wally's Pokemon are built in play from app/src/monotype/data/rivals.h and are never raised here. The
@@ -26,9 +27,9 @@ from digest import No
 
 SETUP = "app/src/battle_setup.c"
 SPOTS = "GRUNT_SPOT_"  # the grunts at the legendary spots, placed away from their stretch
-LEAGUE = ("PHOEBE", "GLACIA", "DRAKE", "WALLACE")  # behind SIDNEY, so in none of level_curve's stretches
 BUILT = ("BRENDAN_", "MAY_", "WALLY_")  # their entries in trainers.party are not what is fought
 LEVEL = re.compile(r"^Level: *(\d+)", re.M)
+FOUGHT = re.compile(r"^\s*(?:trainerbattle(?!_rematch)\w*|multi_2_vs_\d)\s+([^@\n]*)", re.M)  # as level_curve.py reads
 
 
 def rematches(root: Path) -> dict:
@@ -40,18 +41,28 @@ def rematches(root: Path) -> dict:
     return {ids[0]: [n for n in dict.fromkeys(ids[1:]) if n != ids[0]] for ids in rows}
 
 
+def fought(root: Path) -> list:
+    """The ids of the trainers a map's script or a common script starts a battle with."""
+    files = [*sorted((root / "app/data/maps").glob("*/scripts.inc")), *sorted((root / "app/data/scripts").glob("*.inc"))]
+    lines = [line for file in files for line in FOUGHT.findall(level_curve.read(root, file.relative_to(root).as_posix()))]
+    return list(dict.fromkeys(name for line in lines for name in re.findall(r"\bTRAINER_(\w+)", line)))
+
+
 def choose(root: Path, boss: str, also: list) -> tuple:
     """The trainers to raise, in the stretch's order with BOSS and the named ones last, and what is left out and why."""
     index = [s["boss"] for s in level_curve.STRETCHES].index(boss)
-    found = level_curve.trainers_of(level_curve.Game(root))[index]
-    stretch = [name for name, _, _ in found if " " not in name] + [boss]  # "rival 2" and "wally 1" are no ids
+    game = level_curve.Game(root)
+    stretches = level_curve.trainers_of(game)
+    stretch = [name for name, _, _ in stretches[index] if " " not in name] + [boss]  # "rival 2", "wally 1" are no ids
+    counted = {name for rows in stretches for name, _, _ in rows} | {s["boss"] for s in level_curve.STRETCHES}
     later = rematches(root)
     again = {name for ids in later.values() for name in ids}
     chosen = [n for n in stretch if n not in again and not n.startswith(SPOTS)]
     left = {
         "rematches": [m for n in chosen for m in later.get(n, [])] + [n for n in stretch if n in again],
         "grunts at the legendary spots": [n for n in stretch if n.startswith(SPOTS)],
-        "the rest of the League": list(LEAGUE) if boss == "SIDNEY" else [],
+        "in no stretch of level_curve.py": [n for n in fought(root) if n in game.teams and n not in counted | again
+                                            and not n.startswith(BUILT)],
     }
     chosen += [n for n in dict.fromkeys(also) if n not in chosen]
     left = {why: [n for n in dict.fromkeys(names) if n not in chosen] for why, names in left.items()}

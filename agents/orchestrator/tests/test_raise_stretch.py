@@ -21,12 +21,15 @@ MADE = {
     "OUTSIDER": [7],  # a trainer of another stretch
     "SIDNEY": [67],
     "PHOEBE": [68],
+    "STEVEN": [77],  # in no stretch, like PHOEBE
+    "GABBY_1": [17],  # in no stretch and started by a common script
+    "UNPLACED": [9],  # an entry that no script fights: never listed
     "EDGAR": [55],
     "GRUNT_SPOT_1": [50],
     "WALLY_MAUVILLE": [19],
 }
 MAPS = {"PetalburgCity_Gym": ["ANNA", "BEN_1"], "Route101": ["OUTSIDER"], "TerraCave_Entrance": ["GRUNT_SPOT_1"],
-        "VictoryRoad_1F": ["EDGAR"]}
+        "VictoryRoad_1F": ["EDGAR"], "EverGrandeCity_PhoebesRoom": ["PHOEBE"], "MeteorFalls_StevensCave": ["STEVEN"]}
 # level_curve.py asks for every Leader and every trainer a story step needs, whatever the stretch
 OTHERS = [n for s in level_curve.STRETCHES for n in [s["boss"], *s["required"].split()] if n not in MADE]
 
@@ -59,6 +62,7 @@ def make(root: Path, levels: dict, ends: str = "\n"):
     }
     for name, trainers in MAPS.items():
         files[f"app/data/maps/{name}/scripts.inc"] = "".join(f"\ttrainerbattle_single TRAINER_{n}, A, B\n" for n in trainers)
+    files["app/data/scripts/gabby.inc"] = "\ttrainerbattle_double TRAINER_GABBY_1, A, B, C\n"
     for file, text in files.items():
         path = root / file
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -134,12 +138,20 @@ class Stretch(Case):
         self.assertIn("rematches: NORMAN_2, NORMAN_5\n", out)
         self.assertEqual(self.path.read_bytes(), self.expected("ANNA BEN_1 BEN_2 NORMAN_1", 12))  # ANNA once
 
+    def test_trainers_in_no_stretch_are_listed_and_raised_when_named(self):
+        _, out, _ = self.run_("NORMAN_1", "--leader", "34", "--add", "12")
+        self.assertIn("in no stretch of level_curve.py: PHOEBE, STEVEN, GABBY_1\n", out)
+        code, out, err = self.run_("NORMAN_1", "--leader", "34", "--add", "12", "--also", "STEVEN", "GABBY_1", "--write")
+        self.assertEqual(code, 0, err)
+        self.assertIn("in no stretch of level_curve.py: PHOEBE\n", out)
+        self.assertEqual(self.path.read_bytes(), self.expected("ANNA BEN_1 NORMAN_1 STEVEN GABBY_1", 12))
+
     def test_spots_league_rival_and_wally(self):
         code, out, err = self.run_("SIDNEY", "--leader", "67", "--add", "3")
         self.assertEqual(code, 0, err)
         self.assertEqual(sorted(self.listed(out)), ["EDGAR", "SIDNEY"])
         self.assertIn("grunts at the legendary spots: GRUNT_SPOT_1\n", out)
-        self.assertIn("the rest of the League: PHOEBE, GLACIA, DRAKE, WALLACE\n", out)
+        self.assertIn("in no stretch of level_curve.py: PHOEBE, STEVEN, GABBY_1\n", out)
         self.assertIn("rematches: NORMAN_5\n", out)
         self.assertIn("rivals.h (in this stretch: the rival's fight 6, Wally's fight 2)", out)
         code, _, err = self.run_("SIDNEY", "--leader", "67", "--add", "3", "--also", "GRUNT_SPOT_1", "PHOEBE", "--write")
