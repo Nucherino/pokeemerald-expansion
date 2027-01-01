@@ -3,8 +3,8 @@ id: TLS-225
 team: tools
 owner_team: engineering
 title: At `add`, the files a simulator job builds on are looked at
-status: implementing
-resume: -
+status: blocked
+resume: implementing
 priority: low
 needs_owner: no
 owner_yes: 2026-12-31: Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]
@@ -46,3 +46,5 @@ gives; a missing file or another content is a fault at `add`.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]"
 - 2027-01-01, the orchestrator: assignee set to 'coder-30' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-30: Built on a machine (slot 5, from 9491cae4, last commit 0234acc9, 8 minutes) and STOPPED: it cannot be finished inside its paths. Built and committed on claude/build-slot-5: add reads each builds_on file from the job's commit and refuses a missing file or another sha1 (scheduler.py, files_fault; new tests in test_scheduler.py: 9 OK, 4 of 6 fail on the old script). One test outside the paths now fails: test_sim_jobs.TopUp.test_a_line_names_the_files_of_its_out_name_with_their_sha1 writes made-up result files that no commit holds, then runs add with --commit HEAD. To finish: agents/orchestrator/tests/test_sim_jobs.py would join the paths and the test would get a made-up repository that holds the files (its assertion stays). Also outside the paths: a sentence of docs/WORKFLOWS.md on builds_on, and sim_jobs.py's docstring line. Not reviewed. The work is not merged.
+- 2027-01-01, the orchestrator: implementing to blocked. Its work on claude/build-slot-5 fails one test outside its paths (test_sim_jobs, a top-up test whose made-up result files no commit holds). Changing that test's fixture is a change to a test of a gate check: asked of the owner on Jan 1, 2027.

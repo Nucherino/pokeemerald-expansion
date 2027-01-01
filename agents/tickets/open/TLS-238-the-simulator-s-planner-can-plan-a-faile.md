@@ -3,7 +3,7 @@ id: TLS-238
 team: tools
 owner_team: engineering
 title: The simulator's planner can plan a failed or ended share again on the owner's new yes
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: QA of TLS-131 and TLS-234 (Dec 31, at 3674d175, their Logs): after a s
 depends_on: -
 paths: agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_sim_jobs.py, docs/WORKFLOWS.md
 assignee: coder-29
-reviewer: -
+reviewer: tools.reviewer-16
 tests: cd agents/orchestrator/tests && python3 -m unittest test_sim_jobs test_scheduler
 tokens: 0
 ---
@@ -52,3 +52,8 @@ script is not changed here (its texts are TLS-216's).
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]"
 - 2027-01-01, the orchestrator: assignee set to 'coder-29' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-29: Built on a machine (slot 4, from 9491cae4, last commit 844686a1, 14 minutes). sim_jobs.py has a new option, --again --round ROUND with the new dated yes: it reads the queue's sim-share entries and writes a plan of new entries (id ending -againN, a result folder of its own, repeat_on_purpose, the new yes) for the round's shares whose newest entry is stopped, or waits with a yes whose last day is over; it queues nothing. Tests in made-up queues; a paragraph in docs/WORKFLOWS.md. test_sim_jobs and test_scheduler: 138 OK; the 8 new tests fail on the old planner. Not done: the orchestrator's whole test folder, a run on a real queue, a top-up with .gz files. A choice to look at: a share whose newest entry is withdrawn is not planned, while scheduler.py's own text says to withdraw first (outside the paths).
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-16' (it was '-').
+- 2027-01-01, tools.reviewer-16: verdict accept for commit 844686a13119d9f978f443ef02a70c6a960bcaf6: Review on the machine at dd8c2822: accept after one fix round. Must-fix, fixed: the sentence in docs/WORKFLOWS.md said --again writes the new entry for a job held for its digest or a withdrawn one; it writes neither. Not must-fix, open: following scheduler.py's text for an ended yes (withdraw, then add) leaves the share out of --again for good; 'done' is judged by key, so a failed share planned afresh at another commit or cut and done is still planned; the same yes as the failed job's is accepted as the new one; a queue broken by hand gives a KeyError traceback in again(); a stopped entry whose digest no longer matches is copied with the new yes; a past --yes-until is refused with words about the new id.
+- 2027-01-01, the orchestrator: testing to review.
