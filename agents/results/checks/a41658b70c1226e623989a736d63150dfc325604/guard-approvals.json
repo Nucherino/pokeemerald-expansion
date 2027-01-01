@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "a41658b70c1226e623989a736d63150dfc325604",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked queue.json from origin/dev to HEAD: the five story parts' started and done events match their records (done, exit 0, same times), build-tls-238 is done, the five new ticket-build entries carry the owner's builder words with fitting digests and make nine of ten pool machines running, and nothing else changed.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T17:57:59Z"
+}
