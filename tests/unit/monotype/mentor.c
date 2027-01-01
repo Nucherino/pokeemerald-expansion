@@ -411,6 +411,30 @@ TEST("Monotype: the mentor's advice before a Gym holds for every type: catchable
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
+// TXT-046: Sandshrew learns Metal Claw by level at 12, the level players reach ROXANNE with (monotype_gym_advice.py,
+// ARRIVE), so the mentor no longer sends anyone to buy it.
+TEST("Monotype: before Roxanne the mentor advises no TM for a move the Pokémon learns by itself by then")
+{
+    for (u32 type = 0; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (GetMonotypeMentorName(type) == NULL)
+            continue;
+
+        const struct MonotypeGymAdvice *advice = GetMonotypeGymAdvice(type, 0);
+
+        for (u32 i = 0; i < MONOTYPE_ADVICE_PICKS && advice[i].species != SPECIES_NONE; i++)
+        {
+            const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(advice[i].species);
+
+            for (u32 j = 0; learnset[j].move != LEVEL_UP_MOVE_END; j++)
+            {
+                if (learnset[j].level <= 12)
+                    EXPECT_NE(learnset[j].move, GetItemTMHMMoveId(advice[i].tm));
+            }
+        }
+    }
+}
+
 TEST("Monotype: the mentor's words before a Gym name the table's Pokémon, places and TMs, and fit the message box")
 {
     void BufferMonotypeGymTip(void);
