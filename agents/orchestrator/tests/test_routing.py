@@ -187,6 +187,12 @@ rules:
 '''
 
 
+# The one exception to FLOOR (TLS-312): these two, and no third, ask for fewer checks than under it, where no rule knew
+# them and they asked every check. The owner, Jan 1, 2027: "Yes the two new scripts, tests/gfx_check.py (TLS-161) and
+# tests/play/clip.py (TLS-309), get their entries in the push gate's table". Each is given with the script it stands beside.
+OWNERS_YES = {"tests/gfx_check.py": "tests/play/screens.py", "tests/play/clip.py": "tests/play/anim_sheet.py"}
+
+
 # What check_config.py reads and can fault: files that asked for no `config` before TLS-174, one or more for each folder,
 # pattern and kind of script. How they are known: settings_check_reads() below, by the script's own lists (an audit hook
 # on the script's process showed the same files being opened).
@@ -660,6 +666,15 @@ class Routing(unittest.TestCase):
                 self.assertEqual(sorted(files - now.get(guard, set()))[:10], [], "no longer guarded")
         self.assertIn("app/check_history.sh", now["gate-inputs"] - before["gate-inputs"])  # the copy is of the table before
 
+    # TLS-312: each of the two is guarded as a check's script, and asks what the script beside it asks for.
+    def test_the_two_new_scripts_ask_what_the_script_beside_each_asks_and_are_guarded(self) -> None:
+        for path, beside in OWNERS_YES.items():
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertEqual(needs(path), needs(beside))
+                self.assertEqual(needs(path), {*TABLE["always"], "tools", "config", "orchestrator-tests"})
+                self.assertEqual(guards(path), {"check-scripts"})
+
     def test_each_file_a_checks_script_imports_asks_for_that_check(self) -> None:
         missing = []
         for check, entry in TABLE["checks"].items():
@@ -680,7 +695,7 @@ class Routing(unittest.TestCase):
         before = dict(TABLE, rules=conf.loads(FLOOR, "FLOOR")["rules"])
         fewer = {}
         for name in FILES:
-            if name.startswith("agents/mcp/") and name.endswith(".md"):
+            if name.startswith("agents/mcp/") and name.endswith(".md") or name in OWNERS_YES:
                 continue
             if lost := needs(name, before) - needs(name):
                 fewer[name] = sorted(lost)
