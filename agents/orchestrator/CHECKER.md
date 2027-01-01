@@ -56,12 +56,15 @@ If one is missing, stop: go to step 8 and say which.
    `git config user.name "$(git log -1 --format=%an)"` and `git config user.email "$(git log -1 --format=%ae)"`.
    Both print nothing. Write the name and the address nowhere else.
 4. **Build.** If the folder `agents/mcp/mgba/` is missing, run `bash agents/mcp/setup.sh` first. Then, in a
-   background command with the longest timeout allowed,
+   background command with the timeout set to 7200000 milliseconds (two hours, the longest allowed),
    `python3 agents/orchestrator/pre_push.py --base BASE --only build`
    It must print a line that starts with `build: passed`.
 5. **Compare the ROM.** `sha1sum app/pokeemerald.gba`: it must print ROM.
-6. **Run the job, once,** alone, in a background command with the longest timeout allowed:
+6. **Run the job, once,** alone, in a background command with the timeout set to 7200000 milliseconds (two hours, the longest allowed):
    `python3 agents/orchestrator/run_job.py ID --slot SLOT`
+   Write that number yourself and no smaller one: with a shorter timeout the command is ended before the part has
+   its record, and the part is lost (on Jan 1, 2027 a machine gave 600000, ten minutes, and its part had to be run
+   again elsewhere). Do not pipe the command into another (`| tail`, `| tee`): run it as it stands.
    Wait until it has ended; do nothing else meanwhile. It must print one line that starts with `ID: done` or with
    `ID: failed`, `ID: lock-timeout` or `ID: timed-out`. Go on to step 7 with each of these: a failed check is a
    result. When it prints `does not run` (for one, because `dev` does not hold the job, its kind or the approval

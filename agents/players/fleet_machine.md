@@ -40,7 +40,7 @@ your session yourself.
    and a keeper that commits the backup and the reports, and nothing else, and pushes this session's branch every
    15 minutes. In a second command, `tail agents/results/batch.log` should show the sessions starting.
 3. **Keep the machine awake until the games end.** Wait in a background command on the games
-   (`while pgrep -f "playthrough.py .*--tag" > /dev/null; do sleep 60; done`, with the longest timeout allowed).
+   (`while pgrep -f "playthrough.py .*--tag" > /dev/null; do sleep 60; done`, with the timeout set to 7200000 milliseconds (two hours, the longest allowed)).
    When it ends or times out, look at `tail -n 5 agents/results/batch.log`, whether the keeper runs
    (`pgrep -f keep.sh`), whether `agents/results/` holds `backup-failed.log` and what
    `grep 'NOT backed up' agents/results/batch.log` and `grep 'NOT PLAYED under this job' agents/results/batch.log`

@@ -84,7 +84,7 @@ settled, no players job is given to a slot.
 
    In each case the line answers `does not run` with its reason. A stored result that the command names is
    compared as well.
-3. **Run the line** exactly as given, alone, in a background command with the longest timeout allowed. It reads the
+3. **Run the line** exactly as given, alone, in a background command with the timeout set to 7200000 milliseconds (two hours, the longest allowed). It reads the
    queue as `dev` has it on GitHub, checks the job (assigned to this slot, approved where it needs approval, a
    command its kind may run, a commit that `dev` holds unless its kind says `commit: any`, this commit, this ROM,
    and its kind's minutes, emulators, groups, retries and `detached` list as `dev` has them),
