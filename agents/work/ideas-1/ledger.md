@@ -343,7 +343,7 @@ ask".
   check or the push gate waits for the owner"). Whether tool tickets that change a check or the push gate should
   also go without asking is asked of the owner once; until an answer the rule stands as written.
 
-## Jan 1, 2027, 22:03 UTC: the asking rule is loosened
+## Jan 1, 2027, 22:00 UTC: the asking rule is loosened
 
 The owner's words, whole: "Option 2 loosen it". The option as asked: "Loosen it for checks: I build tool tickets
 that make a check stricter or repair it, and only ask when a change would let something pass that fails today, or
