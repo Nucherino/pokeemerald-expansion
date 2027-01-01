@@ -1,0 +1,147 @@
+{
+ "ticket": "BAL-042",
+ "slot": 1,
+ "from": "96a80a09fdfa7757fcd3b118403cf12ff5068a29",
+ "commit": "aab2477852e50c69e39c4159ce98fd28773b1ac7",
+ "summary": "STOPPED on half of the ticket: the Shelmet line needs a decision that is not the builder's. Shelmet evolves only with Karrablast in the party, and a Poison run can't have a Karrablast (pure Bug) there. Retyped Poison, Shelmet joins Poison's exchange and stays unevolved; the test 'every evolution of a pick that needs an item or a partner can be had' fails on it.\nBuilt and left on the branch (sound): Tangela and Tangrowth Grass/Poison, Acid Spray 14 and Sludge Bomb 36; Tangela a Poison pick after Badge 7; exchange.h regenerated; the new test in tests/unit/monotype/rules.c (rows for Tangela and Tangrowth only); one DESIGN.md bullet; three base tests that needed a pure Grass species now use Chikorita (hidden_power.c, anticipation.c, beat_up.c). Poison gains one family of the two.\nDecision for the owner, choices: (1) give Shelmet a second way to evolve that a Poison run can use, such as an item the clerk sells; (2) take the ticket's reserve, Carnivine, in Shelmet's place (not looked at here); (3) keep Shelmet unevolved on a Poison run and list it as an exception in that test, as Milcery is.\nThe Shelmet edits as first built (types, Acid Spray 20, test rows) are in commit 1138efc647199c99956c5e88017911c0c951f1fc of this branch, taken out again by the last commit.\ngym_tms.h is unchanged by its script. gym_advice.h was left as committed: its script rewrites 35 rows on the untouched start commit already, and gives that same file with this change, so the ticket causes none of the difference.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built at the start commit, and again before the story check"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "on the last commit: no change to the committed exchange.h"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "on the last commit: gym_tms.h unchanged"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "on the last commit: 35 rows differ from the committed file, identical to a rerun on the untouched start commit; restored"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\"",
+   "exit_code": 2,
+   "result": "with app/src/data/pokemon put back to the start commit, as meant: 1 of 1 FAILED, EXPECT_EQ(114, 0) (Tangela)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 2,
+   "result": "with Shelmet still retyped (commit f544b81b18): PASSED 165, FAILED 1 'every evolution of a pick that needs an item or a partner can be had' (shops.c:196)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "on the last commit: PASSED 166 of 166"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Every monotype\"",
+   "exit_code": 0,
+   "result": "PASSED 1 of 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"No monotype\"",
+   "exit_code": 0,
+   "result": "PASSED 1 of 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Party grid\"",
+   "exit_code": 0,
+   "result": "PASSED 5 of 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/species.c\"",
+   "exit_code": 0,
+   "result": "PASSED 8 of 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/pokemon.c\"",
+   "exit_code": 0,
+   "result": "PASSED 28 of 28"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/hidden_power.c\"",
+   "exit_code": 0,
+   "result": "PASSED 3 of 3"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/anticipation.c\"",
+   "exit_code": 0,
+   "result": "PASSED 21, KNOWN_FAILING 1, TO_DO 5 of 27"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/beat_up.c\"",
+   "exit_code": 0,
+   "result": "PASSED 15 of 15"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/protect.c\"",
+   "exit_code": 0,
+   "result": "PASSED 40 of 40"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/rototiller.c\"",
+   "exit_code": 0,
+   "result": "PASSED 6 of 6"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/metronome.c\"",
+   "exit_code": 0,
+   "result": "PASSED 4 of 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/flower_shield.c\"",
+   "exit_code": 0,
+   "result": "PASSED 4 of 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai.c\"",
+   "exit_code": 0,
+   "result": "PASSED 85, TO_DO 1, 1 skipped on an ASSUME at ai.c:146 (Typhlosion's second type; neither file is changed here) of 87"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_switching.c\"",
+   "exit_code": 0,
+   "result": "PASSED 144, KNOWN_FAILING 1 of 145"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/dancer.c\"",
+   "exit_code": 0,
+   "result": "PASSED 36 of 36"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/aerilate.c\"",
+   "exit_code": 0,
+   "result": "PASSED 13, TO_DO 2 of 15"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_animations/all_anims.c\"",
+   "exit_code": 0,
+   "result": "PASSED 12 of 12"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 poison grass",
+   "exit_code": 1,
+   "result": "wrong argument by the builder: the type names must be capitals ('poison' is not in list)"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 POISON GRASS",
+   "exit_code": 0,
+   "result": "2/2 types clean in 613s"
+  }
+ ],
+ "review": {
+  "verdict": "not-reviewed",
+  "commit": null,
+  "fix_rounds": 0,
+  "findings": []
+ },
+ "not_done": "Stopped at step 5: Shelmet and Accelgor are not retyped, so the ticket is not complete and Poison gains one family, not two. Not reviewed (step 7 not run). The whole make check and the whole story check were not run: only the files and the two types named under checks. No balance runs; the Grass runs the ticket names are not measured. The story sheets of the story check were not looked at. Outside the ticket's paths and not updated: the showcase's data (showcase/showcase_data.py reads wild_lists.h). DESIGN.md's average of families a run can catch was not recounted.",
+ "minutes": 24
+}
