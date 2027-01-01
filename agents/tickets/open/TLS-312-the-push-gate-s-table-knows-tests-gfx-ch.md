@@ -3,7 +3,7 @@ id: TLS-312
 team: tools
 owner_team: engineering
 title: The push gate's table knows tests/gfx_check.py and tests/play/clip.py
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: agents/config/test-routing.yaml, agents/orchestrator/tests/test_routing.py, agents/orchestrator/tests/test_pre_push.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-40
-reviewer: -
+reviewer: tools.reviewer-21
 tests: cd agents/orchestrator/tests && python3 -m unittest test_routing; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -58,3 +58,8 @@ pre_push.py --list for a change of tests/gfx_check.py alone, and of tests/play/c
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes the two new scripts, tests/gfx_check.py (TLS-161) and tests/play/clip.py (TLS-309), get their entries in the push gate's table [the owner's own words, Jan 1, 2027, about 18:00 UTC]. Then, asked how to go on when a test of the gate outside the paths failed: 'TLS-312 option 2' [the owner's own words, about 18:50 UTC; option 2 as put to them: keep the two scripts guarded and let the ticket change that one test, which keeps its rule for every other script, names these two as exceptions and asserts both are guarded; this adds agents/orchestrator/tests/test_pre_push.py to the paths]"
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-40: Finished by the second builder at db4fd0be (branch t/TLS-312, on the first builder's 70aef8f2): in test_pre_push.py, lines 207 to 214, a named list run_from_tools_check holds the two files with the reason, an assertIn for each, and the loop leaves out only them. test_pre_push, test_routing, test_reference 160 OK; reference.py --check 0 differ; check_config 0 faults; docs_check clean. In a scratch copy a third script added to check-scripts without a command still fails the test. Outside the paths: docs/WORKFLOWS.md, 'Which checks for which change', does not name tests/gfx_check.py in the tools_check.py row.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-21' (it was '-').
+- 2027-01-01, tools.reviewer-21: verdict accept for commit db4fd0be457c5285bd6437ed95377c8e5fa81dcf: Review at db4fd0be: accept, no must-fix. Old against new table over all tracked files and lookalike paths: only the two scripts changed; each goes from 20 checks to 6 (the owner's yes) and gains the guard check-scripts; no other path lost a check or guard; an unknown path still asks 20. A third guarded script with no command fails the gate test; a third file losing checks fails the floor test; taking one exception out of the guard fails both. The exceptions are named lists. No clash with TLS-231. Ran: four test modules 254 OK, check_config 0 faults, docs_check clean, reference.py --check 0 differ. Not must-fix: docs/WORKFLOWS.md line 430 names clip.py for tools_check.py but not gfx_check.py.
+- 2027-01-01, the orchestrator: testing to review.
