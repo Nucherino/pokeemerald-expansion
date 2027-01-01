@@ -216,7 +216,7 @@ SINGLE_BATTLE_TEST("Beat Up's damage is typeless (up to Gen4)", s16 damage)
     PARAMETRIZE { defender = SPECIES_REGISTEEL; }   // Steel
     PARAMETRIZE { defender = SPECIES_CHIMCHAR; }    // Fire
     PARAMETRIZE { defender = SPECIES_WARTORTLE; }   // Water
-    PARAMETRIZE { defender = SPECIES_TANGELA; }     // Grass
+    PARAMETRIZE { defender = SPECIES_CHIKORITA; }   // Grass (monotype: Tangela is Grass/Poison)
     PARAMETRIZE { defender = SPECIES_PIKACHU; }     // Electric
     PARAMETRIZE { defender = SPECIES_ABRA; }        // Psychic
     PARAMETRIZE { defender = SPECIES_SNORUNT; }     // Ice

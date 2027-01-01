@@ -27,11 +27,13 @@ SINGLE_BATTLE_TEST("Metronome's called powder move fails against Grass Types")
     GIVEN {
         WITH_CONFIG(B_POWDER_GRASS, GEN_6);
         ASSUME(IsPowderMove(MOVE_POISON_POWDER));
-        ASSUME(GetSpeciesType(SPECIES_TANGELA, 0) == TYPE_GRASS);
+        // monotype: Chikorita, since Tangela's Poison type would stop the powder without the Grass rule
+        ASSUME(GetSpeciesType(SPECIES_CHIKORITA, 0) == TYPE_GRASS);
+        ASSUME(GetSpeciesType(SPECIES_CHIKORITA, 1) == TYPE_GRASS);
         ASSUME(GetMoveEffect(MOVE_POISON_POWDER) == EFFECT_NON_VOLATILE_STATUS);
         ASSUME(GetMoveNonVolatileStatus(MOVE_POISON_POWDER) == MOVE_EFFECT_POISON);
         PLAYER(SPECIES_WOBBUFFET);
-        OPPONENT(SPECIES_TANGELA);
+        OPPONENT(SPECIES_CHIKORITA);
     } WHEN {
         TURN { MOVE(player, MOVE_METRONOME, WITH_RNG(RNG_METRONOME, MOVE_POISON_POWDER)); }
     } SCENE {
@@ -39,7 +41,7 @@ SINGLE_BATTLE_TEST("Metronome's called powder move fails against Grass Types")
         ANIMATION(ANIM_TYPE_MOVE, MOVE_METRONOME, player);
         MESSAGE("Waggling a finger let it use Poison Powder!");
         NOT ANIMATION(ANIM_TYPE_MOVE, MOVE_POISON_POWDER, player);
-        MESSAGE("It doesn't affect the opposing Tangela…");
+        MESSAGE("It doesn't affect the opposing Chikorita…");
         NOT STATUS_ICON(opponent, poison: TRUE);
     }
 }

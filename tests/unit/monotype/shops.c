@@ -196,6 +196,18 @@ TEST("Monotype: every evolution of a pick that needs an item or a partner can be
     EXPECT_EQ(stuck, 0);
 }
 
+// A Poison run can't keep a Karrablast in the party, so Shelmet has the cord too (the owner, Jan 1, 2027; BAL-042).
+TEST("Monotype: Shelmet becomes Accelgor with the Linking Cord, no Karrablast needed")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    bool32 canStopEvo = TRUE;
+
+    ZeroPlayerPartyMons();
+    CreateMon(mon, SPECIES_SHELMET, 20, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetEvolutionTargetSpecies(mon, EVO_MODE_ITEM_USE, ITEM_LINKING_CORD, NULL, &canStopEvo, CHECK_EVO),
+              SPECIES_ACCELGOR);
+}
+
 TEST("Monotype: the mentor's Hyper Training raises one stat once, and not an Egg's")
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];

@@ -117,6 +117,11 @@ the game still waits for the owner's yes.
   Grass/Fairy, Alomomola Water/Fairy. Two attacks of the new type by level on every stage; Watchog and Gumshoos raised
   to 450. Four that had the type joined its list: Flamigo, Hisuian Sneasel and Aqua Tauros (Fighting), Hisuian Sliggoo
   (Steel). Counting gifts, guardians and legendaries too, Fighting and Dark have 52 families, Fairy 48, Ice 46, Steel 45.
+- **A second Poison type** (the owner, Jan 1, 2027; BAL-042; for variety): the Shelmet line Bug/Poison and the Tangela
+  line Grass/Poison, each stage with two Poison attacks by level (Shelmet Acid Spray 20; Accelgor's two are at level 1,
+  by the move reminder; Tangela and Tangrowth Acid Spray 14, Sludge Bomb 36). Shelmet also becomes Accelgor with the
+  Linking Cord the TM clerk sells, since a Poison run can't keep a Karrablast. Hoenn's own tables hold Tangela only on
+  Mirage Island, so it joins Poison's seventh stretch.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.

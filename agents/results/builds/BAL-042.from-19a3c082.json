@@ -1,0 +1,153 @@
+{
+ "ticket": "BAL-042",
+ "slot": 10,
+ "from": "19a3c082b04a9414070c11d5d40f3acbb49522a4",
+ "commit": "6785cbd5acdd16b28b884c9ca4bb284dcdc9bd33",
+ "summary": "Built the whole ticket, both lines; the first builder's work was ported by hand.\nShelmet and Accelgor are Bug/Poison (Shelmet Acid Spray 20; Accelgor has its two Poison moves at level 1). Tangela and Tangrowth are Grass/Poison (Acid Spray 14, Sludge Bomb 36); Tangela is in Poison's seventh stretch. exchange.h regenerated; DESIGN.md has the bullet.\nShelmet evolves with the Linking Cord (the owner's answer in the Log). The cord was ADDED beside the level-up with a Karrablast in the party, not put in its place, so a Bug run keeps its way too.\nTests: four rows and the wild slot in the second-type test (rules.c), one new test for the cord (shops.c). Base tests that needed a single-type Grass species use Chikorita (hidden_power.c, anticipation.c, beat_up.c), and so does the Metronome powder test, which Tangela's Poison type would have let pass without the Grass rule.\nThe advice script's difference was read against a run on the start commit: this ticket changes no advice row, so gym_advice.h stays as committed (the earlier drift is BAL-048's).",
+ "checks": [
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\"",
+   "exit_code": 2,
+   "result": "before the change, new test rows only, as meant: 1 of 1 FAILED, rules.c:287 EXPECT_EQ(114, 0) (Tangela)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: Shelmet\"",
+   "exit_code": 2,
+   "result": "before the change, as meant: 1 of 1 FAILED, shops.c:207 EXPECT_EQ(0, 617) (no way with the Linking Cord)"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "on the committed work: no change to the committed exchange.h"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "on the committed work: gym_tms.h unchanged"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "30 rows differ from the committed gym_advice.h, and the whole output is identical to a run on the untouched start commit; restored"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built at the start commit and again on the committed work, before the story check"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "PASSED: 171 TOTAL: 171"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Every monotype\"",
+   "exit_code": 0,
+   "result": "PASSED: 1 TOTAL: 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"No monotype\"",
+   "exit_code": 0,
+   "result": "PASSED: 1 TOTAL: 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/species.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 8 TOTAL: 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/pokemon.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 28 TOTAL: 28"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/hidden_power.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 3 TOTAL: 3"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/beat_up.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 15 TOTAL: 15"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/metronome.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 4 TOTAL: 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/protect.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 40 TOTAL: 40"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/rototiller.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 6 TOTAL: 6"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/flower_shield.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 4 TOTAL: 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/anticipation.c\"",
+   "exit_code": 0,
+   "result": "KNOWN_FAILING: 1 TO_DO: 5 PASSED: 21 TOTAL: 27"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/dancer.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 36 TOTAL: 36"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/aerilate.c\"",
+   "exit_code": 0,
+   "result": "TO_DO: 2 PASSED: 13 TOTAL: 15"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai.c\"",
+   "exit_code": 0,
+   "result": "ASSUMPTIONS_FAILED: 1 TO_DO: 1 PASSED: 85 TOTAL: 87"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_switching.c\"",
+   "exit_code": 0,
+   "result": "KNOWN_FAILING: 1 PASSED: 144 TOTAL: 145"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_animations/all_anims.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 12 TOTAL: 12"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 POISON GRASS BUG",
+   "exit_code": 0,
+   "result": "3/3 types clean in 766s"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "6785cbd5acdd16b28b884c9ca4bb284dcdc9bd33",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "The ticket's Log has no line saying the advice difference was read and why gym_advice.h is unchanged (the report's summary says it; a Log line at the merge would cover it)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "app/src/monotype/data/gym_advice.h: a rerun of the advice script differs in 30 rows already on the start commit; not caused by this change",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The showcase's data has to be updated when this reaches dev",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The whole make check and the whole story check were not run (only the files and the three types named under checks); both are still owed before landing. The one skipped ASSUME in ai.c (line 146) and one the reviewer saw at change_type_on_item.c:21 were not run on the start commit; neither names a species changed here. No balance runs: the Grass runs the ticket names are not measured. No simulation or player. The story sheets were not looked at. DESIGN.md's average of families a run can catch was not recounted. Outside the ticket's paths and not updated: the showcase's data.",
+ "minutes": 33
+}
