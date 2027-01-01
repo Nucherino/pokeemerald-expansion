@@ -1,0 +1,152 @@
+{
+ "ticket": "BAL-038",
+ "slot": 2,
+ "from": "03a4c40b792f09fbdc155ec9bb26ac4b7d87e9ff",
+ "commit": "48293151396d094ef2112130812f43b982a78231",
+ "summary": "STOPPED in step 5, two of three lines built, in two commits. Two things are needed first.\n1. The owner's pick: the ticket says the owner has picked Winona's replacement for Tropius, and no record names one (ticket, ledger, variety plan). Tropius is therefore untouched, and so are both Winona teams.\n2. A file outside the paths: app/src/monotype/trials.c. With Dragon Claw at 34, Aggron (Steel's second guardian) has no Steel attack among its last four moves at Lv48 (by its learnset until Iron Tail at 56), and a test of the hack fails. One line in sGuardianAttacks, {TYPE_STEEL, SPECIES_AGGRON, MOVE_IRON_HEAD}, was tried and made the whole file of tests pass; it was taken out again.\nCommit 1, Lapras Ice/Dragon with its Gigantamax: Dragon Breath 15, Dragon Pulse 35; out of Water's list; all tests run on it alone passed. Commit 2, Aron, Lairon, Aggron and Mega Steel/Dragon: Dragon Tail 15, Dragon Claw 34; it must not land without the line above.\nTo confirm: the ticket names no Pokemon for Juan's pair, so Dewgong (Water/Ice, as Lapras was; Encore in place of Sing, same level and items) was my choice, in the first fight and the rematch. It is weaker by base stats than Lapras.\nNew tests: 'every second type holds on every stage, with two attacks of it' (rules.c, one row per species, other tickets can add rows; Tropius's row is missing) and 'no Leader or Elite Four member fields a Pokemon outside their type' (bosses.c). Both, and the changed wild test, were seen to fail without their change.\nFound: Winona's rematch ace Altaria is Dragon/Fairy in this build, so that team was off type before this ticket; the new boss test leaves her rematch out and says so. The Leaders' teams 2 to 4 hold off-type Pokemon too (Juan 4 a Lapras), but nothing starts them, so they are as they were.\nMore base tests broke than the ticket names: assist, ai_switching, ai_flag_risky and effectiveness in doubles; spread_moves would have passed without testing anything. They use Probopass, Bastiodon, Shieldon or Nosepass now. Water's fifth stretch has three kinds, and Route 119's water shows two picks in place of three.",
+ "checks": [
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/rules.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 17 TOTAL: 17"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/wild.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 11 TOTAL: 11"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 20 TOTAL: 20"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/exchange.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 9 TOTAL: 9"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/trials.c\"",
+   "exit_code": 2,
+   "result": "FAILED: 1 PASSED: 7 TOTAL: 8; FAIL 'Monotype: every trial guardian knows an attack of the player's type, at any level it comes at' 5/9: 'Aggron at 48'"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/mentor.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 12 TOTAL: 12"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/boss_talk.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 16 TOTAL: 16"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 12 TOTAL: 12"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim_levers.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 7 TOTAL: 7"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/effectiveness.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 4 TOTAL: 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/spread_moves.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 30 TOTAL: 30"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/revelation_dance.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 5 TOTAL: 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/assist.c\"",
+   "exit_code": 0,
+   "result": "TO_DO: 11 PASSED: 3 TOTAL: 14"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect_secondary/salt_cure.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 10 TOTAL: 10"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_switching.c\"",
+   "exit_code": 0,
+   "result": "KNOWN_FAILING: 1 PASSED: 144 TOTAL: 145"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_flag_risky.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 5 TOTAL: 5"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_multi.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 14 TOTAL: 14"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_thinking_time.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 6 TOTAL: 6"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/ally_switch.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 21 TOTAL: 21"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/endure.c\"",
+   "exit_code": 0,
+   "result": "TO_DO: 7 PASSED: 6 TOTAL: 13"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/fixed_hp_damage.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 4 TOTAL: 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/photon_geyser.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 3 TOTAL: 3"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/trainer_control.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 21 TOTAL: 21"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "Rock 41 to 40, Water 76 to 75, Ice 32, Dragon 30 to 32 exchange lines; its output is committed whole"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "writes the same file as before: no change"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "run on COMMIT it already changes 35 lines of its own; run on the change it differs from that by 4 lines (Water 6 and 8, Ice 6 and 8), and only those 4 are committed"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the ROM builds"
+  }
+ ],
+ "review": {
+  "verdict": "not-reviewed",
+  "commit": null,
+  "fix_rounds": 0,
+  "findings": []
+ },
+ "not_done": "Stopped at step 5 (see summary), so no reviewer was started. Tropius and Winona's teams: not built. The line in trials.c: not in the work. Not run: all of make check (only the files that the change touches or that name a changed species), the story check, the smoke test, any simulation (Glacia, Juan, Steven, the Space Center, Steel's second guardian are unmeasured). Documents outside the paths that become untrue: showcase/index.html names Aggron as Steel/Rock. The counts in DESIGN.md of what a run can catch (30 to 60 families) were not counted again.",
+ "minutes": 13
+}
