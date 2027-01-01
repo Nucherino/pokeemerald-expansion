@@ -44,7 +44,10 @@ hook does: given a name such as `HEAD`, the script may look for records under th
 
 - Look at `agents/results/checks/<commit>/`. A record on disk and not committed does not count: commit it.
 - A new commit or a merge commit has no records of its own, even when an older commit passed.
-- Next: [run the check](10-run-the-push-gate.md) with `--only NAME`, commit the record.
+- `dev` may already hold it: `git fetch origin dev`, then
+  `git ls-tree --name-only origin/dev agents/results/checks/<commit>/`. If it does, bring it from `dev`
+  ([run the push gate](10-run-the-push-gate.md), step 3) instead of running the check.
+- Else: [run the check](10-run-the-push-gate.md) with `--only NAME`, commit the record.
 - With `; its part records do not count: ...` added: the table (the pushed one or the branch's) names no such
   parts. The whole check is needed.
 
@@ -64,8 +67,8 @@ hook does: given a name such as `HEAD`, the script may look for records under th
 - **`failed`**: copy the record first. If the change is at fault, fix it in a new commit and run for that commit.
   If the cause is outside the commit (no emulator, a lock), run `--only NAME` again. If you think the check is at
   fault, see [a changed check script](16-investigate-a-check-script-change.md).
-- **Run again** (a check or a part): a committed record stays, and the new one beside it is the one the gate
-  reads ([run the push gate](10-run-the-push-gate.md), "Preconditions").
+- **Run again** (a check or a part): a record that `HEAD` or `dev` holds stays, and the new one beside it is the
+  one the gate reads ([run the push gate](10-run-the-push-gate.md), "Preconditions").
 - **`build` rebuilds the ROM.** Never run it while a simulation, a story check or a player runs. Look first:
   [run the push gate](10-run-the-push-gate.md), "Preconditions".
 - **The table line** ends by naming a second party's decision, or a table change in another push. Neither is the
@@ -140,7 +143,8 @@ Nothing reached the remote, so there is nothing to roll back there. For records,
 
 ## Escalation
 
-- The orchestrator: a fault of the table, a record `dev` holds, a line you cannot explain.
+- The orchestrator: a fault of the table, a record that differs from the one `dev` holds under its name, a line
+  you cannot explain.
 - A second party (the owner, `code-reviewer`, `qa-release`; never the builder): a check to leave out, a word
   on guarded files.
 - The owner: a push to `master` that the table does not allow.

@@ -9,7 +9,8 @@ The whole path as a picture: [which checks does a push need](../diagrams/1-push-
 
 ## Preconditions
 
-- The change is committed, and `origin/dev` is current.
+- The change is committed, and `origin/dev` is current: fetch it (`git fetch origin dev`). The script reads
+  `dev`'s records as last fetched and fetches nothing.
 - **Never rebuild the ROM while a simulation, a story check or a player runs.** `build` is such a rebuild.
   Look first:
 
@@ -22,9 +23,9 @@ with a `locks.py busy: ...` or `locks.py busy could not look ...` line on the er
 do not build, and give the line to the orchestrator.
 
 - The compiler and the emulator are set up ([`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Set up a machine").
-- Records that the branch holds need no care: the gate never writes over a record that `HEAD` holds, and does
-  not run a check again whose committed record is a pass ([status](01-check-branch-and-gate-status.md), step 6,
-  shows what `dev` holds).
+- Records that the branch or `dev` holds need no care: a run never writes over one or under its name, and does
+  not run a check again whose newest record there is a pass. Where only `dev` holds that pass, the line says so and
+  how to bring it (step 3; [status](01-check-branch-and-gate-status.md), step 6, shows what `dev` holds).
 
 ## Command or action
 
@@ -95,8 +96,8 @@ play story needs-ROM no record
 
 ### 3. Run (writes records)
 
-Every check the change needs, in the order quick, build, play. A check whose committed record is a pass is not
-run again (one line says so):
+Every check the change needs, in the order quick, build, play. A check whose committed record is a pass, in the
+branch or on `dev`, is not run again (one line says so):
 
 ```sh
 python3 agents/orchestrator/pre_push.py
@@ -109,14 +110,29 @@ python3 agents/orchestrator/pre_push.py --only NAME
 ```
 
 A check that needs the ROM runs with `--only` where a passing build record for the commit names the ROM that is
-here. Else it is refused, and `--only build` comes first:
+here. Else it is refused, and the line says what comes first:
 
-- `dev` holds no `build.json` for the commit: that run builds and records the build. Where your branch already
-  holds a passing record, it only makes the ROM and writes none.
-- `dev` holds it ([status](01-check-branch-and-gate-status.md), step 6): do not build over it. The script looks
-  at `HEAD`, not at `dev`, so build only where your branch holds the record too: the run then makes the ROM here
-  and writes no record (over a failed one it writes `build.run-2.json`). A build that gives another ROM than the
-  record names is refused: report it.
+- Neither the branch nor `dev` holds a passing build record: `--only build` builds and records the build.
+- The branch holds one: `--only build` only makes the ROM here and writes no record.
+- Only `dev` holds one: bring it (below), then run the check again.
+
+A build that gives another ROM than the recorded one is refused: report it. Nothing that plays the ROM runs on
+this machine for that commit. Such a check runs on a machine whose build gives the recorded ROM (the one that made
+the record does); where there is none, a second party decides whether it is left out (`--skip`).
+
+**Bring a record from `dev`.** `dev` holds the records together with the commit they are for, so take `dev` in,
+without a merge commit. Commit your own records first, then:
+
+```sh
+git rebase origin/dev
+```
+
+With no commit of your own this is a fast-forward. Your commits of records only are put on top of `dev`'s, and
+they still count as the commit before them. Where `dev` has moved on with other changes, the next run is for its
+newest commit. Git does not go over an uncommitted file that `dev` holds under the same name: such a file is not
+committed (step 4); report it, move it out of the repository, then rebase. Do not merge: a merge commit is another
+commit, and no record counts for it. Do not copy `dev`'s files into a commit of your own: it stands beside `dev`'s,
+and no push can send it.
 
 `--base REF` sets where the change starts (default `origin/dev`; for a batch to `master`, `origin/master`).
 
@@ -126,12 +142,20 @@ First look at what the run wrote:
 
 ```sh
 git status --short agents/results/checks
+git fetch origin dev
+git ls-files --others agents/results/checks | while read -r file; do
+  git cat-file -e "origin/dev:$file" 2>/dev/null && ! git show "origin/dev:$file" | cmp -s - "$file" &&
+    echo "dev holds another: $file"
+done
 ```
 
 It must show new files only (lines starting `??`). A changed file (`M`) is a committed record written over, which
 the gate itself never does. If `origin/dev` holds a changed file, do not commit it: report it to the orchestrator.
 A changed record that has not reached `dev` may be committed again once you know what wrote it, and that it was
 not edited by hand; otherwise give it to the orchestrator.
+
+A `dev holds another:` line names a new file that `dev` holds under the same name with other content (written
+before you fetched `dev`'s): do not commit it, report it to the orchestrator.
 
 Then commit the folder `agents/results/checks/<commit>/` in a commit that adds only records. It still counts as
 the commit before it. Push by fast-forward; the hook judges the push.
@@ -150,7 +174,7 @@ python3 agents/orchestrator/pre_push.py --only story --part K/N
 ```
 
 - `--without story` runs every other needed check. Then run each `K` from 1 to `N`. As in step 3, a check or a
-  part whose committed record is a pass is not run again.
+  part whose committed record is a pass, in the branch or on `dev`, is not run again.
 - One `N` for all parts of a commit, and the same `--base` in every run.
 - A part runs only where this commit's build record names the ROM that is there.
 - Copy the part files of all machines into one plain commit. A merge is a commit of its own.
@@ -201,20 +225,18 @@ Exit code: 0 all passed, 1 a check failed, 2 the script refused to run.
 |---|---|
 | `refused: commit first: ...` | commit, then run |
 | `refused: NAME is not a check this change needs (...)` | use a name from `--list`, with the same `--base` |
-| `refused: NAME plays the ROM: run the build for this commit first ...` | Read step 3 first. Where it lets you build, run `--only build`, then the check. Where only `dev` holds `build.json`, no way is defined and the orchestrator decides (under this table). |
+| `refused: NAME plays the ROM: run the build for this commit first ...` | run `--only build`, then the check |
+| `refused: NAME plays the ROM: origin/dev holds the passing build record ... bring it from dev ...` | bring the record (step 3), then run the check again |
 | `refused: NAME plays the ROM: the build record the branch holds ... names ... and the ROM here is ...` | the ROM here is not the recorded one (it may be left from another commit): `--only build`, which builds this commit here and leaves that record, then the check |
-| `refused: the build here gives another ROM ...` | this machine's build of the commit differs from the recorded one: nothing that plays the ROM runs here for this commit; report it |
+| `refused: the build here gives another ROM ...` | this machine's build of the commit differs from the recorded one (the branch's or `dev`'s, as the line says): nothing that plays the ROM runs here for this commit; report it (step 3 says where such a check runs) |
+| `NAME: not run: origin/dev holds its passing record ... This branch does not hold it ...` | bring the record before the push (step 3) |
+| `NAME: origin/dev holds FILE, which this branch does not; this record is ... beside it` | `dev`'s record of that name is another run (a failure or a skip). The new record is the newer one; commit it, then bring `dev`'s too (step 3), so the branch holds both |
 | `NAME: not run (a check of the tier ... failed); no record` | settle the failure in the earlier tier |
 | `lock-timeout` or `timed-out` | [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks" |
 | in `build.json`: `no build now: ...`, from `locks.py` | wait for what it names; do not stop another's job |
 
-No way is defined yet for this case: `dev` holds `build.json` for the commit, a check that needs the ROM has no
-record, the script refuses to run it here, and either your branch does not hold that `build.json` or a build of
-the commit here gives another ROM than it names. Give it to the orchestrator.
-
 The script does not keep a check's whole output. For a `failed` check, copy its record file out of the
-repository before you run it again: the new run writes over it unless `HEAD` holds it. Do not run it again when
-`dev` holds the record and your branch does not: the script keeps what `HEAD` holds and does not look at `dev`.
+repository before you run it again: the new run writes over it unless `HEAD` or `dev` (as last fetched) holds it.
 Then see [a refused push](12-triage-a-failed-push-gate.md), or
 [a changed check script](16-investigate-a-check-script-change.md) when you think the check is wrong.
 
@@ -228,7 +250,7 @@ Then see [a refused push](12-triage-a-failed-push-gate.md), or
 
 No rollback is defined. The script removes no record. A check whose record `HEAD` holds as a pass the gate
 would count is not run again (step 3 names the one exception, the build that is run again to make the ROM
-here). Any other later run of the same check for the same commit writes beside a record that `HEAD` holds
+here). Any other later run of the same check for the same commit writes beside a record that `HEAD` or `dev` holds
 (`NAME.run-2.json`), and over the newest one when it is only in the folder.
 
 ## Escalation

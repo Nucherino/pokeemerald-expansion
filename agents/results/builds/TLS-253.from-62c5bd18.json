@@ -1,0 +1,68 @@
+{
+ "ticket": "TLS-253",
+ "slot": 7,
+ "from": "62c5bd1888550b2870ff7ec80f444e866cdc8fb4",
+ "commit": "4db8ef9e1ee294cace4b364eb3a13902023c882b",
+ "summary": "A run of pre_push.py also reads origin/dev's records of the commit, as last fetched. A new record takes no name dev holds (it is numbered past dev's, and a line says where dev's is). A pass that only dev holds is not run and one line says how to bring it. A play check is refused with that advice when only dev holds the passing build record. The gate itself is unchanged: it still judges the pushed commit alone.\nThe advice is 'commit your own records, then git rebase origin/dev', not a copy of the files: the reviewer showed that a commit of copies cannot be pushed, and a merge commit has no records. The case guide 10 called undefined is now written down: dev's build record is brought this way, and where a build gives another ROM the check runs on a machine that gives the recorded one, or a second party leaves it out.\nThe five new tests were seen to fail on the script before (the reviewer); the older tests are unchanged (the test diff only adds lines).\nUnsure: the advice is a rebase, which on a branch whose record commits are already pushed would need a forced push of that branch.",
+ "checks": [
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_routing",
+   "exit_code": 0,
+   "result": "Ran 109 tests: OK"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_gate_parts",
+   "exit_code": 0,
+   "result": "Ran 16 tests: OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/pre_push.py --list",
+   "exit_code": 0,
+   "result": "12 of 20 checks for the change from origin/dev to HEAD. The hook is installed in this checkout"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "235 documents checked, 0 missing paths, 0 stale commands"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "4db8ef9e1ee294cace4b364eb3a13902023c882b",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "pre_push.py bring() and the guides: the advice to copy dev's records into a commit of one's own left a branch that git refuses to push to dev",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "pre_push.py bring(): the printed checkout could write over an uncommitted record of the same name without a word (gone with the fix above: a rebase refuses instead)",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "pre_push.py bring(): 'commit your own records' is wrong for a record written before a fetch under a name dev holds: committing it gives a conflict on the rebase (nothing is lost, git rebase --abort). Guide 10 says to report it and move it out; the script's line does not",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/WORKFLOWS.md ('A check whose newest committed record is a pass ...') and guide 10 'Rollback' say a committed pass is not run again, without the exception that dev holds a newer failure or skip of that name, when it runs",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "guide 10, step 4: the 'dev holds another:' loop looks at untracked files only, so a staged or committed file with a colliding name is not listed; the loop can end with a non-zero status with nothing wrong",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "where dev has moved on with other changes, the rebase succeeds and the next run is for dev's newest commit; guide 10 says so, the script's line does not",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Not run: the rest of the orchestrator's tests, any other check of the gate, any play of the ROM, a push against the real origin. The second party's word for guard gate (the ticket's third acceptance line) and for guard test-folders, which this change also asks for, is given at the push, not here. The review findings marked not fixed.",
+ "minutes": 23
+}

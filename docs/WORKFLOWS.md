@@ -381,19 +381,27 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   in the folder, not committed, so no file left there stays newer than a later run. A check whose newest
   committed record is a pass the gate would count (or, with no whole record, a full set of part records) is not
   run: one line says so with the record's time. After a skip or a failure it runs, and the new record is the one
-  that counts (if it fails, a skip has to be given again). The script looks at `HEAD` for this, not at `dev`: where
-  `dev` holds a record for this commit that the branch lacks, do not run that check again but merge `dev` first,
-  since a run there writes a file of the same name with other content. A record file that differs from the one
-  `origin/dev` holds under its name is not committed but reported to the orchestrator;
+  that counts (if it fails, a skip has to be given again);
+- a run reads `dev`'s records of the commit too (`origin/dev` as last fetched: the script fetches nothing, so fetch
+  first), because a push to `dev` is a fast-forward and holds them. No new record takes a name `dev` holds: it is
+  numbered past `dev`'s, and a line says where `dev`'s is. A check whose newest record of the two is a pass that
+  only `dev` holds is not run, and one line says how to bring it (the gate judges the pushed commit alone): commit
+  your own records, then `git rebase origin/dev`. That is a fast-forward, or puts your commits of records on top of
+  `dev`'s, where they still count as the commit before them; never a merge commit, which no record counts for, and
+  never a commit of copied files, which stands beside `dev`'s and cannot be pushed. A check
+  that plays the ROM, where only `dev` holds the commit's passing build record, is refused with the same advice:
+  bring that record. A record file that differs from the one `origin/dev` holds under its name (written before a
+  fetch) is not committed but reported to the orchestrator;
 - so the run of every check before `master` (`--base origin/master`) runs only what has no passing record the
   gate would count for the last commit: read its `not run` lines, with their times, beside the results of what
   did run, then commit the new files. A second party's word for `master` that names another list of paths than
   the word for `dev` is a file beside the first (`--approve NAME ... --base origin/master`); the gate takes any
   of them that names exactly the paths the push changes;
-- a committed passing build is run again only to make the ROM on this machine (there is none or another one, and
-  a check that plays it is still to run, or with `--only build`): no record is written (over a committed failed
-  build the run writes `build.run-2.json` like any check). A build that gives another ROM than the committed
-  record names is refused with both hashes, and nothing that plays the ROM runs here for that commit;
+- a passing build that the branch or `dev` holds is run again only to make the ROM on this machine (there is none
+  or another one, and a check that plays it is still to run, or with `--only build`): no record is written (over a
+  committed failed build the run writes `build.run-2.json` like any check). A build that gives another ROM than
+  that record names is refused with both hashes, and nothing that plays the ROM runs here for that commit: such a
+  check runs on a machine whose build gives the recorded ROM, or a second party leaves it out (`--skip`);
 - what this does not hold: a record is a file anyone with the checkout can write. A well-formed file written by
   hand beside a committed record is read as the newest, and the evidence check does not report a file that is
   only added (TLS-125 reports a changed or missing one);
