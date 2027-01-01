@@ -8,6 +8,24 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 07:40 UTC. **The tenth landing is under way; two tool tickets are being built.** Since Dec 31 the owner chose
+  direction B with story 1, "The Fourteen" (`agents/work/ideas-1/story-1-campaign-v3.md`; every answer of the owner is in
+  `agents/work/ideas-1/ledger.md`), and said yes to twelve tickets of the improvements list and to nine of variety (BAL-038 to
+  BAL-046, not built). Built, accepted by their reviewers and found ready by QA
+  (`agents/work/ideas-1/reviews/qa-batch10.md`, `qa-batch11.md`): DOC-062, DOC-064, TXT-038, TXT-039, TXT-042, TXT-043, BAL-037,
+  ANI-036, ANI-037, UI-033, TLS-304. They are on the landing branch with the session's papers; the story check runs in five
+  parts on five check machines and the other checks here (`docs/WORKFLOWS.md`, "Which checks for which change"). After the
+  push the tickets are closed, except ANI-036 and ANI-037, which stay in review until the owner has heard the chime and
+  listened at BATTLE SPEED FAST. Still approved and not built: BAL-036. To run through the queue on the landed build when
+  nothing builds: BAL-035's 720 simulated fights (the owner's standing yes for simulations on the session's machine, to
+  Jan 7). **Being built:** TLS-306 (the hack's unit tests split by area) and TLS-307 (builders on cloud machines of their
+  own), for the owner's standard of Jan 1: five builders at once, each on its own cloud machine, in one pool of five with the
+  check machines (`agents/teams/README.md`, "A round", step 5). They land next, then a trial: one builder machine with a
+  small ticket, then five. **Seats:** the balance and engineering leads run on opus since Jan 1
+  (`agents/config/models.yaml`). **Open with the owner:** BAL-047 (Milcery cannot evolve: no Sweet can be had); the owner's
+  ear for ANI-036 and ANI-037; the campaign chapter by chapter, beginning with fourteen Badges and Gym 5; pictures of the
+  three new Leaders before any art is made. **Known and left:** `showcase/data.js` lacks BAL-037's three items until the
+  next update of the showcase the owner agrees to. The blocks below are older.
 - 21:27 UTC. **The ninth landing is done.** `dev` holds BUG-020, BUG-021, TXT-034 and TXT-035 (`c68e2470`) and the jobs' records
   with the queue's events (`d09b3cd7`). Story check: five parts on five check machines, all passed; 13 other checks passed here; QA
   ready, no must-fix. The four tickets are closed, the machines' sessions are ended (their rows:

@@ -143,14 +143,15 @@ class Case(unittest.TestCase):
 
 
 class Plan(Case):
-    def test_today_has_25_seats_and_6_with_model_and_effort_to_give(self):
+    def test_today_has_25_seats_and_8_with_model_and_effort_to_give(self):
         code, out, _ = self.run_it("plan", "--json")
         self.assertEqual(code, 0)
         plan = json.loads(out)
         self.assertEqual(len(plan["seats"]), 25)
         self.assertEqual(sorted(seat["seat"] for seat in plan["seats"] if seat["give_at_start"]),
-                         ["art.art-director", "balance.research-lead", "balance.simulation-analyst",
-                          "documentation-architectural", "engineering.architect", "player-experience.research-lead"])
+                         ["art.art-director", "art.lead", "balance.research-lead", "balance.simulation-analyst",
+                          "documentation-architectural", "engineering.architect", "player-experience.lead",
+                          "player-experience.research-lead"])
         for name in ("CronCreate", "CronDelete", "CronList", "ScheduleWakeup", "RemoteTrigger", f"{SERVER}__create_session",
                      f"{SERVER}__create_trigger", f"{SERVER}__send_message"):
             self.assertIn(name, plan["question"].split("select:")[1].split("\n")[0].split(","))
@@ -162,7 +163,7 @@ class Plan(Case):
         ran = subprocess.run([sys.executable, str(HERE / "seat_probe.py"), "plan"], capture_output=True, text=True, timeout=60)
         self.assertEqual(ran.returncode, 0, ran.stderr)
         self.assertEqual(sum(".claude/agents/" in line for line in ran.stdout.split("\n")), 25)
-        self.assertIn("25 seats, 6 with model and effort to give at the start", ran.stdout)
+        self.assertIn("25 seats, 8 with model and effort to give at the start", ran.stdout)
         self.assertIn(seat_probe.QUESTION, ran.stdout)
 
 

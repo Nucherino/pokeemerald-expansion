@@ -1,0 +1,51 @@
+---
+id: TLS-306
+team: tools
+owner_team: engineering
+title: The unit-test file of the hack is split by area, so that tickets stop sharing it
+status: implementing
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: 2027-01-01: The owner, Jan 1, 2027, to three options for faster development: "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward." And to the question of the number: "Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me"
+size: small
+seen: 1
+found_by: orchestrator
+evidence: -
+depends_on: -
+paths: tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py
+assignee: coder-10
+reviewer: -
+tests: make -j4; make check -j4 with the list of test names before and after compared; python3 tests/docs_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
+tokens: 0
+---
+
+## What
+Every gameplay ticket adds its test to tests/unit/monotype.c, so every such ticket names that file in its paths, and the rule lets builders work side by side only when paths do not overlap. On Jan 1, 2027 four tickets (BAL-037, ANI-036, ANI-037, UI-033) were built one after another for that reason and took 5 hours 40 minutes.
+
+## Expected outcome
+
+
+## Proposed change
+tests/unit/monotype.c becomes several files by area (one each for teams and bosses, shops and items, text, battle feel and animation, screens, story and gates, or as the file's own sections suggest), with what they share in one header. No test is changed, added or dropped: the tests only move. The documents that name the file (CLAUDE.md rule 5, tests/README.md, docs/WORKFLOWS.md, app/README.md, the routing table and its guard for the unit tests) name the folder or the new files. A ticket then names the one file of its area, or a new file of its own.
+
+## Accepted when
+make check -j4 runs exactly the tests it ran before the split: the same count of tests with the same names, passed, known failing, assumptions failed and to do, compared by a list of the names before and after. The guard for the unit tests covers every new file. docs_check, tools_check and check_config are clean. A second party's word for the guard is recorded at the landing.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: section 'What' written.
+- 2027-01-01, the orchestrator: section 'Proposed change' written.
+- 2027-01-01, the orchestrator: section 'Accepted when' written.
+- 2027-01-01, the orchestrator: paths set to 'tests/unit/, tests/README.md, docs/WORKFLOWS.md, docs/ARCHITECTURE.md, app/README.md, CLAUDE.md, agents/config/test-routing.yaml, app/Makefile, tests/tools_check.py, tests/docs_check.py' (it was '-').
+- 2027-01-01, the orchestrator: tests set to 'make -j4; make check -j4 with the list of test names before and after compared; python3 tests/docs_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py' (it was '-').
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, to three options for faster development: "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward." And to the question of the number: "Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me""
+- 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: paths set to 'tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py' (it was 'tests/unit/, tests/README.md, docs/WORKFLOWS.md, docs/ARCHITECTURE.md, app/README.md, CLAUDE.md, agents/config/test-routing.yaml, app/Makefile, tests/tools_check.py, tests/docs_check.py').
+- 2027-01-01, orchestrator: paths made shorter so that TLS-307 can be built beside it: docs/WORKFLOWS.md, CLAUDE.md, the routing table and tests/tools_check.py are left out (the guard already names tests/unit/**). The lines in documents outside the paths that name the file are written by the orchestrator at the merge.
+- 2027-01-01, the orchestrator: assignee set to 'coder-10' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
