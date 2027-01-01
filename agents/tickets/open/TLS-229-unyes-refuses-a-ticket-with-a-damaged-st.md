@@ -53,3 +53,4 @@ No refusal of the tool is taken away.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-13' (it was '-').
 - 2027-01-01, tools.reviewer-13: verdict accept for commit ac290017456664ab69070e5303e970fd26b5aa5f: The machine's reviewer: accept after 1 fix round (for a held review ticket with a verdict the new line named a move without --commit; fixed).
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf: ready. The old ticket.py fails the new tests; a page edited by hand is reported; reference.py --check 0 differ. Should-fix: docs/ops/how-to/14, Rollback, leaves out the exception for shared paths. Paper: agents/work/ideas-1/reviews/qa-tools14.md.

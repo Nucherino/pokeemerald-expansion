@@ -53,3 +53,4 @@ holds a lock.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-14' (it was '-').
 - 2027-01-01, tools.reviewer-14: verdict accept for commit 0fc21f9369e1ffb6d49b9fb2df3a27b76926e91d: The machine's reviewer: accept after 0 fix rounds.
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf: ready. A full run with a lock folder of its own left only guard.lock, no queue files; the orchestrator's tests 1028 OK. Paper: agents/work/ideas-1/reviews/qa-tools14.md.

@@ -57,3 +57,4 @@ keeps, that script and its page are changed with it.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-11' (it was '-').
 - 2027-01-01, tools.reviewer-11: verdict accept for commit 758884cb1bb7274aa69f53623c21ee7e6a920628: The machine's reviewer: accept after 0 fix rounds.
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf: ready. With the old script the three new test cases fail. Paper: agents/work/ideas-1/reviews/qa-tools14.md.

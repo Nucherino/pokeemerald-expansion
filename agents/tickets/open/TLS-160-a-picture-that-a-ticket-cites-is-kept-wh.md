@@ -53,3 +53,4 @@ repository grows with every kept picture: how much is kept is the owner's.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-10' (it was '-').
 - 2027-01-01, tools.reviewer-10: verdict accept for commit 8af2d3d6dc864bf47beac7a523cf1e897f179384: The machine's reviewer: accept after 1 fix round (a comment and a docstring said only the cited sheet is kept in git, while a machine's branch holds every sheet; fixed).
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf: ready. Bad inputs refused, two mutations caught; check_play 35 ok, check_server all passed. Should-fix: no document names 'backup.py sheet' or 'cited'; no test holds keep_sheets_out() in aggregate.main. Paper: agents/work/ideas-1/reviews/qa-tools14.md.
