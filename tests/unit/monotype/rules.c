@@ -235,10 +235,19 @@ static const struct
     {SPECIES_PALAFIN_HERO,    TYPE_WATER,    TYPE_ICE},
     {SPECIES_ARROKUDA,        TYPE_WATER,    TYPE_ICE},
     {SPECIES_BARRASKEWDA,     TYPE_WATER,    TYPE_ICE},
+    // Steel (BAL-044)
+    {SPECIES_SANDSHREW,       TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_SANDSLASH,       TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_FALINKS,         TYPE_FIGHTING, TYPE_STEEL},
+    {SPECIES_FALINKS_MEGA,    TYPE_FIGHTING, TYPE_STEEL},
+    {SPECIES_PHANPY,          TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_DONPHAN,         TYPE_GROUND,   TYPE_STEEL},
 };
 
 TEST("Monotype: every second type holds on every stage, with two attacks of it")
 {
+    bool32 steelFindsFalinks = FALSE;
+
     for (u32 i = 0; i < ARRAY_COUNT(sSecondTypes); i++)
     {
         enum Species species = sSecondTypes[i].species;
@@ -250,6 +259,10 @@ TEST("Monotype: every second type holds on every stage, with two attacks of it")
     // Where an Electric player meets them in the wild
     EXPECT_EQ(gMonotypeEarlyWildMons[TYPE_ELECTRIC][2], SPECIES_KLINK);
     EXPECT_EQ(gMonotypeSegmentMons[TYPE_ELECTRIC][6][2].species, SPECIES_PORYGON);
+    // Falinks is the one Steel line Emerald's own grass doesn't hold: Steel finds it in the second stretch, as Fighting does.
+    for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
+        steelFindsFalinks |= gMonotypeSegmentMons[TYPE_STEEL][1][i].species == SPECIES_FALINKS;
+    EXPECT(steelFindsFalinks);
     EXPECT(HasType(SPECIES_SAMUROTT_HISUI, TYPE_DARK) && !HasType(SPECIES_SAMUROTT_HISUI, TYPE_ICE));
     // An Ice player's Palafin may stay in the party as a Hero too.
     VarSet(VAR_MONOTYPE, TYPE_ICE);

@@ -67,7 +67,7 @@ DOUBLE_BATTLE_TEST("Spread Moves: A spread move attack will activate both resist
         PLAYER(SPECIES_GARDEVOIR);
         PLAYER(SPECIES_RALTS);
         OPPONENT(SPECIES_RAICHU) { Item(ITEM_CHILAN_BERRY); }
-        OPPONENT(SPECIES_SANDSLASH) { Item(ITEM_CHILAN_BERRY); }
+        OPPONENT(SPECIES_DUGTRIO) { Item(ITEM_CHILAN_BERRY); }
     } WHEN {
         TURN { MOVE(playerLeft, MOVE_HYPER_VOICE); }
         TURN { MOVE(playerLeft, MOVE_HYPER_VOICE); }
@@ -82,7 +82,7 @@ DOUBLE_BATTLE_TEST("Spread Moves: A spread move attack will activate both resist
         HP_BAR(opponentRight, captureDamage: &opponentRightDmg[0]);
 
         MESSAGE("The opposing Raichu's Chilan Berry lessened the damage it took!");
-        MESSAGE("The opposing Sandslash's Chilan Berry lessened the damage it took!");
+        MESSAGE("The opposing Dugtrio's Chilan Berry lessened the damage it took!");
 
 
         ANIMATION(ANIM_TYPE_MOVE, MOVE_HYPER_VOICE, playerLeft);
@@ -466,7 +466,7 @@ DOUBLE_BATTLE_TEST("Spread Moves: Doesn't affect any target")
 DOUBLE_BATTLE_TEST("Spread Moves: Unless move hits every target user will not include partner in the target count")
 {
     GIVEN {
-        PLAYER(SPECIES_SANDSLASH);
+        PLAYER(SPECIES_DUGTRIO);
         PLAYER(SPECIES_WYNAUT) { HP(1); }
         PLAYER(SPECIES_RALTS);
         OPPONENT(SPECIES_TORKOAL);
@@ -475,7 +475,7 @@ DOUBLE_BATTLE_TEST("Spread Moves: Unless move hits every target user will not in
         TURN { MOVE(opponentRight, MOVE_ICY_WIND); MOVE(playerLeft, MOVE_ROCK_SLIDE); SEND_OUT(playerRight, 2); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ICY_WIND, opponentRight);
-        EFFECTIVENESS_SE(playerLeft, SE_SUPER_EFFECTIVE); // SE against sandslash
+        EFFECTIVENESS_SE(playerLeft, SE_SUPER_EFFECTIVE); // SE against dugtrio
         HP_BAR(playerLeft);
         HP_BAR(playerRight);
 

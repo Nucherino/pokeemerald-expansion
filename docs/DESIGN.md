@@ -83,7 +83,7 @@ the game still waits for the owner's yes.
   asked for by fans). Dragon: Serperior Grass/Dragon (Blaze Black 2 Redux), Huntail Water/Dragon (Emerald Seaglass).
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
-  has 33 families). Each has moves of its new type by level, as the STAB rule asks.
+  had 33 families then). Each has moves of its new type by level, as the STAB rule asks.
 - **A second Bug type** (the owner, Jan 1, 2027; BAL-043): Fomantis, Lurantis and its totem Grass/Bug, Zangoose
   Normal/Bug (Norman's rematch fields one), with the Bug attacks they already learn by level. No wild list changed: a
   Bug player finds them in Hoenn's own grass (Routes 110 and 118 for Fomantis, 119 and 120 for Zangoose) and at the
@@ -99,6 +99,13 @@ the game still waits for the owner's yes.
   attacks by level. In Ice's lists Remoraid and Arrokuda are wild from Badge 2, Finizen from Badge 3 (all three when
   surfing or fishing), and Oshawott is a rare; Buizel and Krabby are in no Ice list (the exchange aides give them). The
   advice before a Gym was not made again for it.
+- **Steel as a second type** (the owner, Jan 1, 2027; for variety): the Sandshrew and Phanpy lines Ground/Steel, and
+  Falinks and its Mega Fighting/Steel (Alolan Sandshrew and Sandslash stay Ice/Steel). Every stage has two Steel attacks
+  by level: Sandshrew's line Metal Claw at 12 and Gyro Ball, Falinks Smart Strike at 15 and Iron Head at 33, Phanpy's
+  line Metal Claw at 12 and Iron Head at 33. Falinks joins Steel's second stretch; the other two are in Hoenn's own wild
+  tables already. Steel has 36 families with them. Mudbray's line, in the same yes, is not in yet: with Iron Head at 24,
+  Ground's first guardian, Mudsdale, would know no Ground attack at Lv25 to 27. The mentor's advice before a Gym was not
+  made again for this either, so Ground's first tip still sells Metal Claw for Sandshrew, which now learns it at Lv12.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
