@@ -3,7 +3,7 @@ id: TLS-315
 team: tools
 owner_team: engineering
 title: The style kit: a script measures the game's own people pictures, scores a new one against them and lays out its sheets
-status: approved
+status: implementing
 resume: -
 priority: high
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The engineering lead, round ideas-1, for the tools team: the Art team'
 evidence: agents/work/ideas-1/ledger.md, "Jan 1, 2027, 18:30 UTC: the Art team's methods" (the owner's choice of options 1 and 2); agents/work/ideas-1/leaders/lumi-battle.png and mote-battle.png beside app/graphics/trainers/front_pics/leader_norman.png
 depends_on: -
 paths: agents/orchestrator/style_kit.py, agents/orchestrator/sprite_parts.py, agents/orchestrator/tests/test_style_kit.py, agents/orchestrator/tests/test_sprite_parts.py, agents/orchestrator/README.md, agents/teams/art-measures.csv, agents/teams/art-parts.csv, docs/WORKFLOWS.md, docs/ops/reference/commands.md
-assignee: -
+assignee: senior-coder-6
 reviewer: -
 tests: python3 -m unittest agents/orchestrator/tests/test_style_kit.py agents/orchestrator/tests/test_sprite_parts.py; python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/reference.py --check; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -71,3 +71,5 @@ sprite_parts.py:
 - 2027-01-01, the orchestrator: filed as proposed from art-methods.md.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Art option 1 and 2 together. Shelf Sorrel until better methods are obtained then resuggest fixes for all the new gym leader sprites and small adjustments to any old gym leader sprites. [the owner's own words, Jan 1, 2027, about 18:30 UTC; option 1 was pieces made by people with verified rights and credit, option 2 a style kit, a style reviewer seat on Opus and the rule to edit the game's own pictures first; choosing 2 was said to include the yes to the new seat]"
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: assignee set to 'senior-coder-6' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
