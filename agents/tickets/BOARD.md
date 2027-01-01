@@ -16,7 +16,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-309](open/TLS-309-a-clip-with-sound-of-a-battle-moment-so.md) | tools | engineering | A clip with sound of a battle moment, so the owner can hear a change | normal | 1 | small |  | coder-11 | tools.reviewer-4 |
 
-## Approved (40)
+## Implementing (1)
+
+| Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
+|---|---|---|---|---|---|---|---|---|---|
+| [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  | coder-12 |  |
+
+## Approved (39)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -54,7 +60,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  |  |  |
 | [TLS-229](open/TLS-229-unyes-refuses-a-ticket-with-a-damaged-st.md) | tools | engineering | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes | low | 1 | small |  |  |  |
 | [TLS-241](open/TLS-241-the-check-that-no-script-imports-the-sim.md) | tools | engineering | The check that no script imports the simulator's file names two ways it cannot see | low | 1 | small |  |  |  |
-| [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  |  |  |
 | [TLS-249](open/TLS-249-a-kind-that-starts-the-simulator-another.md) | tools | engineering | A kind that starts the simulator another way cannot stand beside a spending approval with no end day | low | 1 | small |  |  |  |
 | [TLS-252](open/TLS-252-the-gate-asks-the-settings-check-when-a.md) | tools | engineering | The gate asks the settings check when a file appears beside a script the build runs | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 |  |  |

@@ -3,7 +3,7 @@ id: TLS-248
 team: tools
 owner_team: engineering
 title: The lock script: four small points its two reviewers left as notes
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: two follow-ups from the reviews
 evidence: the two reviews of TLS-222 (Dec 31; its Log, and the reviewers' findings as the orchestrator stored them with the audit's records): in `agents/orchestrator/locks.py`, `run()` calls `leave(job, child.pid if rest else None, ...)`, so a holder kept only for detached or outlived programs has the session that `bind()` recorded written over with nothing, where the script before TLS-222 kept it (read from the diff, the race not reproduced); `of_this_folder()` lets an outer `MONOTYPE_JOB_LOCKS` outrank a job's own `MONOTYPE_LOCKS`, so an older `run` started inside a new job has its starting shells judged to be of the outer folder (shown with one made-up shell: counted before, not counted now); the opening text's sentence that begins "Without such a program, a session whose first" says more than the code if read alone (the command's own session is still counted by its number without a mark); `living()` prints "could not stop all that was left of the job" for a holder held only by what outlived a session, where nothing is tried (the second reviewer's probe printed it for two such states)
 depends_on: -
 paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py
-assignee: -
+assignee: coder-12
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_run_job
 tokens: 0
@@ -50,3 +50,5 @@ holder that is held today is read as gone.
 - 2026-12-31, the orchestrator: filed as proposed from audit-dec30-bc.md.
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of a review that changes no rule (the owner's O29 of Dec 30); low priority, not built in this audit (O60)
 - 2026-12-31, orchestrator: From QA N (Dec 31, at f59783a3), three more small points of the lock script, for this ticket's builder to put right or to name as left: (a) run()'s line 'no locks: ... and what it left running was stopped' can still be printed while a program runs that a players' launcher started in a session of its own that is not listed (as the old script; inside the stated limit of what is not seen); (b) of_this_folder(): when the lock folder's path is not valid UTF-8, a starting shell of this very folder is not counted (the old script counted it); (c) alive(): while a detached program still leads its session, `status` lists only that program and not the others in it; they are counted in run's 'N still alive' line.
+- 2027-01-01, the orchestrator: assignee set to 'coder-12' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
