@@ -16,8 +16,8 @@ SINGLE_BATTLE_TEST("Effectiveness strings are correct in Single Battles")
     PARAMETRIZE { move = MOVE_WATER_GUN; } // It's super effective!
     PARAMETRIZE { move = MOVE_KARATE_CHOP; } // It's extremely effective!
     GIVEN {
-        PLAYER(SPECIES_AGGRON);
-        OPPONENT(SPECIES_AGGRON);
+        PLAYER(SPECIES_PROBOPASS);
+        OPPONENT(SPECIES_PROBOPASS);
     } WHEN {
         TURN { MOVE(player, move); MOVE(opponent, move); }
     } SCENE {
@@ -51,8 +51,8 @@ SINGLE_BATTLE_TEST("Effectiveness strings aren't printed if the attack missed")
 
     GIVEN {
         ASSUME(GetItemHoldEffect(ITEM_BRIGHT_POWDER) == HOLD_EFFECT_EVASION_UP);
-        PLAYER(SPECIES_AGGRON) { Item(ITEM_BRIGHT_POWDER); }
-        OPPONENT(SPECIES_AGGRON) { Item(ITEM_BRIGHT_POWDER); }
+        PLAYER(SPECIES_PROBOPASS) { Item(ITEM_BRIGHT_POWDER); }
+        OPPONENT(SPECIES_PROBOPASS) { Item(ITEM_BRIGHT_POWDER); }
     } WHEN {
         TURN { MOVE(player, move, hit: FALSE); MOVE(opponent, move, hit: FALSE); }
     } SCENE {
@@ -62,8 +62,8 @@ SINGLE_BATTLE_TEST("Effectiveness strings aren't printed if the attack missed")
             MESSAGE("It's super effective!");
             MESSAGE("It's extremely effective!");
         }
-        MESSAGE("The opposing Aggron avoided the attack!");
-        MESSAGE("Aggron avoided the attack!");
+        MESSAGE("The opposing Probopass avoided the attack!");
+        MESSAGE("Probopass avoided the attack!");
     }
 }
 
@@ -82,8 +82,8 @@ SINGLE_BATTLE_TEST("Effectiveness strings are printed for every hit of a multihi
         ASSUME(IsMultiHitMove(move));
         ASSUME(GetMoveEffect(MOVE_SUBSTITUTE) == EFFECT_SUBSTITUTE);
         // HP is set to a high value to allow for a high Substitute HP
-        PLAYER(SPECIES_AGGRON) { HP(999); Attack(1); SpAttack(1); }
-        OPPONENT(SPECIES_AGGRON) { HP(999); Attack(1); SpAttack(1); }
+        PLAYER(SPECIES_PROBOPASS) { HP(999); Attack(1); SpAttack(1); }
+        OPPONENT(SPECIES_PROBOPASS) { HP(999); Attack(1); SpAttack(1); }
     } WHEN {
         TURN { MOVE(player, MOVE_SUBSTITUTE); MOVE(opponent, MOVE_SUBSTITUTE); }
         TURN { MOVE(player, move); MOVE(opponent, move); }
@@ -122,30 +122,30 @@ DOUBLE_BATTLE_TEST("Effectiveness strings are correct in Double Battles")
     PARAMETRIZE { move = MOVE_EARTHQUAKE; } // It's extremely effective!
     GIVEN {
         ASSUME(GetMoveTarget(move) == TARGET_FOES_AND_ALLY);
-        PLAYER(SPECIES_AGGRON) { Attack(1); SpAttack(1); }
-        PLAYER(SPECIES_AGGRON) { Attack(1); SpAttack(1); }
-        OPPONENT(SPECIES_AGGRON) { Attack(1); SpAttack(1); }
-        OPPONENT(SPECIES_AGGRON) { Attack(1); SpAttack(1); }
+        PLAYER(SPECIES_PROBOPASS) { Attack(1); SpAttack(1); }
+        PLAYER(SPECIES_PROBOPASS) { Attack(1); SpAttack(1); }
+        OPPONENT(SPECIES_PROBOPASS) { Attack(1); SpAttack(1); }
+        OPPONENT(SPECIES_PROBOPASS) { Attack(1); SpAttack(1); }
     } WHEN {
         TURN { MOVE(playerLeft, move); MOVE(opponentLeft, move); }
     } SCENE {
         switch (move)
         {
             case MOVE_BOOMBURST:
-                MESSAGE("It's mostly ineffective on the opposing Aggron and Aggron.");
-                MESSAGE("It's mostly ineffective on Aggron and Aggron.");
+                MESSAGE("It's mostly ineffective on the opposing Probopass and Probopass.");
+                MESSAGE("It's mostly ineffective on Probopass and Probopass.");
                 break;
             case MOVE_SYNCHRONOISE:
-                MESSAGE("It's not very effective on the opposing Aggron and Aggron.");
-                MESSAGE("It's not very effective on Aggron and Aggron.");
+                MESSAGE("It's not very effective on the opposing Probopass and Probopass.");
+                MESSAGE("It's not very effective on Probopass and Probopass.");
                 break;
             case MOVE_SURF:
-                MESSAGE("It's super effective on the opposing Aggron and Aggron!");
-                MESSAGE("It's super effective on Aggron and Aggron!");
+                MESSAGE("It's super effective on the opposing Probopass and Probopass!");
+                MESSAGE("It's super effective on Probopass and Probopass!");
                 break;
             case MOVE_EARTHQUAKE:
-                MESSAGE("It's extremely effective on the opposing Aggron and Aggron!");
-                MESSAGE("It's extremely effective on Aggron and Aggron!");
+                MESSAGE("It's extremely effective on the opposing Probopass and Probopass!");
+                MESSAGE("It's extremely effective on Probopass and Probopass!");
                 break;
             default:
                 break;

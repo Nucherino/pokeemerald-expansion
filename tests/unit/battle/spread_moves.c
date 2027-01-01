@@ -589,7 +589,7 @@ DOUBLE_BATTLE_TEST("Spread Moves: Results aren't printed for battlers not presen
         ASSUME(GetMoveTarget(MOVE_COTTON_SPORE) == TARGET_BOTH);
         PLAYER(SPECIES_WOBBUFFET) { Speed(2); }
         PLAYER(SPECIES_WHIMSICOTT) { Speed(3); Ability(ABILITY_PRANKSTER); }
-        OPPONENT(SPECIES_AGGRON) { Defense(1); Speed(4); }
+        OPPONENT(SPECIES_PROBOPASS) { Defense(1); Speed(4); }
         OPPONENT(SPECIES_HERACROSS) { Speed(1); }
     } WHEN {
         TURN {
@@ -608,18 +608,18 @@ DOUBLE_BATTLE_TEST("Spread Moves: Results aren't printed for battlers not presen
         NONE_OF {
             EFFECTIVENESS_SE(opponentLeft, SE_EFFECTIVE);
             HP_BAR(opponentLeft);
-            MESSAGE("It's extremely effective on the opposing Aggron!");
+            MESSAGE("It's extremely effective on the opposing Probopass!");
         }
         ANIMATION(ANIM_TYPE_MOVE, MOVE_COTTON_SPORE, playerRight);
         NONE_OF {
             ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, opponentLeft);
-            MESSAGE("The opposing Aggron's Speed harshly fell!");
+            MESSAGE("The opposing Probopass's Speed harshly fell!");
         }
         MESSAGE("Whimsicott used Cotton Spore!");
         NONE_OF {
-            MESSAGE("The opposing Aggron is protected by the Psychic Terrain!");
+            MESSAGE("The opposing Probopass is protected by the Psychic Terrain!");
             ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_STATS_CHANGE, opponentLeft);
-            MESSAGE("The opposing Aggron's Speed harshly fell!");
+            MESSAGE("The opposing Probopass's Speed harshly fell!");
             MESSAGE("But it failed!");
         }
     }

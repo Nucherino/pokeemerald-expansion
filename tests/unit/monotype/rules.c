@@ -175,6 +175,10 @@ TEST("Monotype: every second type holds on every stage, with two attacks of it")
 {
     static const struct { u16 species; u8 kept; u8 added; } lines[] =
     {
+        {SPECIES_ARON, TYPE_STEEL, TYPE_DRAGON}, // was part Rock
+        {SPECIES_LAIRON, TYPE_STEEL, TYPE_DRAGON},
+        {SPECIES_AGGRON, TYPE_STEEL, TYPE_DRAGON},
+        {SPECIES_AGGRON_MEGA, TYPE_STEEL, TYPE_DRAGON},
         {SPECIES_LAPRAS, TYPE_ICE, TYPE_DRAGON}, // was part Water
         {SPECIES_LAPRAS_GMAX, TYPE_ICE, TYPE_DRAGON},
     };
