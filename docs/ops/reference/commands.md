@@ -24,6 +24,16 @@ python3 agents/orchestrator/aggregate.py ROUND --from-branch REF ... first copie
 
 Options: `--check`, `--from-branch`.
 
+## `agents/orchestrator/build_parts.py`
+
+```text
+python3 agents/orchestrator/build_parts.py publish --branch claude/build-slot-N --report FILE [--remote NAME]     on a builder's machine, at the end
+python3 agents/orchestrator/build_parts.py list [--remote NAME]     on the orchestrator's machine: what each fetched branch holds
+python3 agents/orchestrator/build_parts.py merge --into BRANCH REF ...     there too: the accepted ones, in the order given, into the landing branch
+```
+
+Options: `--branch`, `--report`, `--remote`, `--into`.
+
 ## `agents/orchestrator/check_config.py`
 
 ```text
