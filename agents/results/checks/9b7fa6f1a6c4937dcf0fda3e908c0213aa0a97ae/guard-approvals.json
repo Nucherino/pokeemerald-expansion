@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "9b7fa6f1a6c4937dcf0fda3e908c0213aa0a97ae",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Compared the queue with origin/dev: the stopped landing's events match its five story-part records (part 3 failed), two builds done, five gate parts carry the earlier copied yes, two builders carry the standing builders' yes within the ten-machine pool, and nothing else was altered.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T16:50:29Z"
+}

@@ -1,0 +1,23 @@
+{
+ "job": "story-3-of-5-7ea5e8ec-2432a07f",
+ "kind": "gate-part",
+ "try": 1,
+ "slot": 8,
+ "commit": "7ea5e8ec011722b6cbbe7de7b248319057b95c96",
+ "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+ "command": [
+  "python3",
+  "agents/orchestrator/pre_push.py",
+  "--base",
+  "2432a07fd6262f31a640c36f580f1a417f1f1da3",
+  "--only",
+  "story",
+  "--part",
+  "3/5"
+ ],
+ "started": "2027-01-01T15:10:36Z",
+ "ended": "2027-01-01T15:25:12Z",
+ "exit_code": 1,
+ "state": "failed",
+ "minutes": 14.6
+}
