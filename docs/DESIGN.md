@@ -84,6 +84,10 @@ the game still waits for the owner's yes.
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
   has 33 families). Each has moves of its new type by level, as the STAB rule asks.
+- **Six Water lines are Water/Ice** (the owner, Jan 1, 2027): Remoraid, Buizel, Krabby (its Gigantamax too),
+  Oshawott (Hisuian Samurott stays Water/Dark), Finizen (both Palafin forms) and Arrokuda, each stage with two Ice
+  attacks by level. In Ice's lists Remoraid and Arrokuda are wild after Badge 1, Finizen after Badge 2, and Oshawott
+  is a rare; Buizel and Krabby are in no Ice list (the exchange aides give them). The advice before a Gym was not made again for it.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
