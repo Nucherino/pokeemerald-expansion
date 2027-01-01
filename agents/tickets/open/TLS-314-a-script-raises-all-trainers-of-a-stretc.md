@@ -54,3 +54,4 @@ One command names a stretch of the road (from one Leader to the next) and the le
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-27' (it was '-').
 - 2027-01-01, tools.reviewer-27: verdict accept for commit e5ca528f6bf6f391e273dfcd2336028c730eaa41: Review on the machine at 908d542e: accept after one fix round (must-fix, fixed: 36 trainers in no stretch were neither raised nor listed). Open, none must-fix: --also takes any trainer of the file without comment; the file is written in place, not atomically; the heading reads '1 levels up'.
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.

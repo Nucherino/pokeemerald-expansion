@@ -51,3 +51,4 @@ tests/docs_check.py and agents/orchestrator/reference.py --check are clean; a re
 - 2027-01-01, the orchestrator: tests set to 'python3 tests/docs_check.py; python3 agents/orchestrator/reference.py --check' (it was '-').
 - 2027-01-01, the orchestrator: implementing to testing.
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit f8ba2de1f191edd228b3cf1cba8f9a123e5a66c1: QA at f8ba2de1 (agents/work/ideas-1/reviews/qa-tools15.md): ready. The batch's checks there: the orchestrator's tests 1100 OK, tools_check 275 OK, docs_check, reference pages, check_config and the ticket check clean.
