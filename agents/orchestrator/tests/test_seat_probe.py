@@ -776,6 +776,37 @@ class AskedAgain(Case):
                 self.assertEqual(code, 1)
                 self.assertIn(reason, entries[SEAT]["faults"])
 
+    def bare_twice(self, first):
+        """A probe in which BARE was started twice: `first` at minute 1, a seat with no tool search at minute 2."""
+        shutil.rmtree(self.folder, ignore_errors=True)
+        self.probe(BARE, **bare(at=1, **first))
+        self.agent(next(one for one in PLAN if one["seat"] == BARE), **bare(at=2))
+        code, out, err = self.run_it("collect", self.folder, "--out", self.out, "--newest", BARE)
+        self.assertEqual(err, "")
+        self.assertEqual(self.run_it("check", self.out)[:2], (code, out))
+        return code, out
+
+    def test_an_earlier_agent_that_showed_a_tool_search_leaves_no_pass_without_one(self):
+        for case, first in {"on the list of offered tools": {"offered": ["Read", "ToolSearch"]},
+                            "tools to load later": {"delta": True},
+                            "a call of it": {"calls": ("ToolSearch",)},
+                            "in its answer": {"answer": said(["Read", "ToolSearch"])},
+                            "in its words": {"text": "I have Read and ToolSearch."},
+                            "something loadable": {"answer": said(loadable=["WebFetch"])},
+                            "a name that is not stored": {"answer": said(["Read", "tool_search"])}}.items():
+            with self.subTest(case):
+                code, out = self.bare_twice(first)
+                self.assertEqual(code, 1)
+                self.assertIn(f"{BARE}: {NONE_MADE}\n", out)
+                self.assertNotIn(f"{BARE}: passes", out)
+                stored = json.loads((self.out / "seats.json").read_text())["seats"]
+                self.assertNotIn("search", next(one for one in stored if one["seat"] == BARE))
+
+    def test_a_seat_without_a_tool_search_may_be_asked_again(self):
+        code, out = self.bare_twice({"text": "Here are my tools."})
+        self.assertEqual((code, out), (0, f"{BARE}: passes, no tool search, the newest of 2 agents was judged\n"
+                                          "25 of 25 planned seats pass, 0 faults\n"))
+
     def test_times_or_a_transcript_that_cannot_say_which_is_newest(self):
         for case, first, second in (("no time", {"at": None}, None), ("one time for both", {"at": 2}, None),
                                     ("one without a time", {}, {"at": None}), ("an earlier one cut short", {"cut": True}, None)):

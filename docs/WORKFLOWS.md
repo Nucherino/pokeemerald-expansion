@@ -1496,8 +1496,10 @@ started last is judged, by the times in their transcripts; where a transcript gi
 were started at one time, the seat keeps the fault of more than one agent. A new answer takes back nothing an earlier
 one showed of the withheld tools: a withheld name in its answer or its words, loadable, returned by its search,
 offered or called, a call of a tool that is not stored by name, or a runtime's list that lacks a withheld name still
-fails the seat. `DIR/seats.json` holds the earlier entries under `earlier`, and the seat's weighted tokens count all
-of them.
+fails the seat. Nor can the newest pass as a seat with no tool search when an earlier one shows one (a call of it,
+tools to load later, the tool search on its list of offered tools or among the names it said, or an entry of its
+answer's lists that would count against the newest too). `DIR/seats.json` holds the earlier entries under `earlier`,
+and the seat's weighted tokens count all of them.
 
 Names are compared by their letters and digits alone, without regard to case and without a leading `functions`, so
 a withheld name that is a whole entry is found whatever spaces, dots, hyphens or underscores it is spelled with. An

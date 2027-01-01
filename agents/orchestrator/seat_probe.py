@@ -39,8 +39,10 @@ list of offered tools. Where it wrote one, a withheld tool on it fails any seat.
 --newest SEAT, which may be given again for another seat, is for a seat that was asked a second time: of the agents
 that name it, the one started last is judged. Which that is, their transcripts' times have to say, and every one of
 them has to be readable; else the seat keeps the fault of more than one agent. What an earlier one showed of the
-withheld tools still fails the seat, and so does a call by it of a tool that is not stored by name. The earlier entries
-are stored under `earlier`, and the seat's weighted tokens count all of them.
+withheld tools still fails the seat, and so does a call by it of a tool that is not stored by name. Nor does the newest
+count as having no tool search when an earlier one shows one: a call of it, tools to load later, the tool search on its
+list of offered tools or among the names it said, or an entry of its answer's lists that would count against the newest
+too. The earlier entries are stored under `earlier`, and the seat's weighted tokens count all of them.
 
 A name that is a whole entry is compared by its letters and digits alone, without regard to case and without a leading
 `functions`, so a withheld tool is found whatever spaces, dots, hyphens or underscores its name is spelled with. The
@@ -442,19 +444,26 @@ def entry_of(seat: str, agents: list, role_files: dict, servers: set) -> dict:
     return entry
 
 
+def shows_search(entry: dict) -> bool:
+    """Whether anything of one agent's entry says it had the tool search, or its answer's lists leave room for it."""
+    if entry["searched_every_name"] is not None or entry["loadable"]["count"] or entry.get("offered", {}).get("search"):
+        return True
+    answer = entry["answer"] or {}
+    said = [*answer.values(), entry.get("refused", {"names": []})]
+    if any(letters(SEARCH) in letters(name) for one in said for name in one["names"]):
+        return True
+    if any(one["not_stored"] or one["other_servers"]["tools"] for one in answer.values()):
+        return True
+    return any(answer[key]["names"] or answer[key]["withheld"] for key in ("loadable", "search_found") if key in answer)
+
+
 def had_no_search(entry: dict) -> bool:
-    """Whether the seat had no tool search, so that making no call of it is no fault. Every sign has to say so: one that
-    is there, or an answer that cannot be read, leaves the fault."""
+    """Whether the seat had no tool search, so that making no call of it is no fault. The judged answer has to be read
+    and to name a callable tool, and no agent of the seat, an earlier one neither, may show a tool search."""
     answer = entry["answer"]
-    if entry["searched_every_name"] is not None or entry["loadable"]["count"] or entry.get("offered", {}).get("search") \
-            or entry["runtime_error"] or entry["unread"] or not answer:
+    if entry["runtime_error"] or entry["unread"] or not answer or not answer["callable"]["names"]:
         return False
-    if any(answer[key]["not_stored"] or answer[key]["other_servers"]["tools"] for key in LISTS):
-        return False
-    callable_ = answer["callable"]["names"]
-    if not callable_ or any(letters(SEARCH) in letters(name) for name in callable_):
-        return False
-    return not any(answer[key]["names"] or answer[key]["withheld"] for key in ("loadable", "search_found"))
+    return not any(shows_search(one) for one in [entry, *entry.get("earlier", [])])
 
 
 def lacking(entry: dict) -> list:
