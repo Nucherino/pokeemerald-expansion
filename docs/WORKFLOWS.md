@@ -557,6 +557,30 @@ script no longer draws or applies them (`IN_GAME`). Alolan Dugtrio's back pictur
 the owner's pick of Dec 27) is in the game too, and the script refuses it the same way. The looks not picked stay
 in the script: it is the sprites team's tool for the next Pokémon a player calls dull.
 
+**A new picture of a person** is held against the game's own before anyone else looks at it. The scripts need no Pillow,
+only read the game and refuse to write under `app/`; their first lines say how each number is made:
+
+- `python3 agents/orchestrator/style_kit.py score FILE --kind battle` (or `--kind map`) says what is wrong with the
+  format (size, 16 colours, the clear entry 0, two colours that become one in the game, a map figure's shared palette),
+  then which measures lie outside the game's usual range, each with the two nearest of the game's people. `--head X,Y,W,H`
+  and `--eyes X,Y,W,H` give the boxes that the head's height and the eyes' size need; without them the line says "not
+  measured". It ends with 0 when nothing is missed, 1 when only measures are, 2 when the format is wrong, 3 when it
+  could not work.
+- `python3 agents/orchestrator/style_kit.py sheet OUT.png FILE... --beside norman winona` draws the new pictures at 1x and
+  4x with their map figures beside the game's people, all feet on one line.
+- `python3 agents/orchestrator/sprite_parts.py cut OUT [NAME...]` cuts the heads, eyes, hands and poses named in
+  `agents/teams/art-parts.csv` out of the game's pictures, with one sheet of them all. They stay out of git.
+- `python3 agents/orchestrator/sprite_parts.py walk FIGURE.png --like norman --out FILE.png` lays out the nine frames the
+  game walks with (`--frames 3`: the short sheet that only stands and turns) and prints which are still the pattern's and
+  have to be drawn.
+
+The measures cannot judge whether a pose has life, whether the person is the one the story describes, or whether a prop
+reads at a glance: a picture can pass every one and be dull.
+
+The yardstick is `agents/teams/art-measures.csv`, made from the eight Gyms' Leaders, the Elite Four and Wallace; new
+Leaders never join it. After a change to one of those pictures or to the boxes, `python3
+agents/orchestrator/style_kit.py measure --check` ends with 1, and `measure` writes the file again.
+
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the
 Pokémon, `--side foe` shows the move as the other side uses it, `--step N` puts every Nth frame on the sheet (a shake

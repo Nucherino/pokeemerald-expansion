@@ -205,6 +205,27 @@ python3 agents/orchestrator/sim_jobs.py --again --round ROUND --yes-date DAY --y
 
 Options: `--again`, `--round`, `--commit`, `--rate`, `--minutes`, `--where`, `--builds-on`, `--built`, `--yes-date`, `--yes-words`, `--yes-until`, `--out`, `--queue`.
 
+## `agents/orchestrator/sprite_parts.py`
+
+```text
+Cuts named parts out of the game's pictures and lays out the sheet a map figure walks with:
+    python3 agents/orchestrator/sprite_parts.py cut OUT [NAME...]
+    python3 agents/orchestrator/sprite_parts.py walk FIGURE.png --like PATTERN --out FILE.png [--frames 3]
+```
+
+Options: `--like`, `--out`, `--frames`.
+
+## `agents/orchestrator/style_kit.py`
+
+```text
+Measures the game's own pictures of people and holds a new one against them:
+    python3 agents/orchestrator/style_kit.py measure [--check] [--out FILE.csv]
+    python3 agents/orchestrator/style_kit.py score FILE --kind battle|map [--head X,Y,W,H] [--eyes X,Y,W,H]
+    python3 agents/orchestrator/style_kit.py sheet OUT.png FILE... --beside NAME...
+```
+
+Options: `--check`, `--out`, `--kind`, `--head`, `--eyes`, `--beside`.
+
 ## `agents/orchestrator/team_digest.py`
 
 ```text
