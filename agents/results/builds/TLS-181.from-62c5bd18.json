@@ -1,0 +1,83 @@
+{
+ "ticket": "TLS-181",
+ "slot": 9,
+ "from": "62c5bd1888550b2870ff7ec80f444e866cdc8fb4",
+ "commit": "04bfcb653ac038ba7d1d8b243ec98d44cd495549",
+ "summary": "Each of the seven role files of seats that do not build (analyst, artist, code-reviewer, doc-keeper, inspector, qa-release, team-lead) has a `tools` line; coder and senior-coder have none. check_config.py has a new rule, tool_lists: such a file without the line, with an empty one or with a name holding `*` is a fault. Tests for it, and the teams' guide says what a seat holds.\nChoices to check: only artist (the trial builds of animation.md) and doc-keeper have Edit and Write; the inspector has Read, Glob and ToolSearch alone; code-reviewer and qa-release also have Monitor and TaskStop for long test runs; no list holds a connector or the gba server.\nSeen on this machine: a reviewer started after the change, in a session begun before it, was offered tools outside its line; the same reviewer, resumed some minutes later, was held to the line (it reported the other tools removed and a call of two of them refused) and could read, search and run tests. The cause of the difference is not established.\nFor the merge: check_config.py is a guarded check script (agents/config/test-routing.yaml, check-scripts), and docs/ops/reference/seats-and-models.md has to be written again (see not_done).",
+ "checks": [
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "every rule 0 faults, among them: checked 7 role files of seats that do not build for a `tools` line: 0 faults"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_check_config.py",
+   "exit_code": 0,
+   "result": "Ran 100 tests, OK"
+  },
+  {
+   "command": "python3 -m unittest agents.orchestrator.tests.test_check_config.ToolLists (the new test file on the files of the starting commit, in a scratch worktree)",
+   "exit_code": 1,
+   "result": "FAILED (failures=23): the new tests fail without the change"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_seat_probe.py (at the commit before the last, which changes only the guide)",
+   "exit_code": 0,
+   "result": "Ran 55 tests, OK"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "235 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_reference.py",
+   "exit_code": 1,
+   "result": "Ran 48 tests, FAILED (failures=1): test_the_repository, docs/ops/reference pages are not what their sources give (see not_done)"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 1,
+   "result": "6 reference pages checked, 2 differ: seats-and-models.md (this change) and commands.md (already differs at the starting commit: sim_jobs.py --again)"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "04bfcb653ac038ba7d1d8b243ec98d44cd495549",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "At its first start the reviewer was offered many tools outside the code-reviewer list (a session begun before the line was added). Resumed, it was held to the list; the guide now records what was seen and says to check a changed header from a session begun after it.",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "seat_probe.py (outside the paths) fails a seat with no list of loadable tools, which the inspector's Read, Glob, ToolSearch may not have, so `seat_probe.py check` may not pass for it (read from the code, not run). It also fails a seat that calls more than the tool search, so the real web search and page read need a separate start.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "check_config.py, tool_lists: without PyYAML, `tools: ~`, `null`, `{}`, `false` and `|` are not faulted.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "check_config.py, tool_lists: any name passes (`tools: SendMessage, Agent`, `tools: all`), as its text says; only the test of the repository's own lists holds which names they are.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/ops/reference/seats-and-models.md (outside the paths, generated) has no `tools` column yet.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "agents/teams/README.md could also say that the resumed reviewer was held to its list.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Not done: the ticket's proof. No reading seat was started for it and seat_probe.py check was not run on new answers (the orchestrator's own session, begun after the change); no QA run; no real web search or page read by any seat. What every seat but the reviewer is offered with its list is not known.\nOutside the paths, to do at the merge: run python3 agents/orchestrator/reference.py and commit the pages (seats-and-models.md gains the tools column; test_reference.py fails until then, and on commands.md already before this change). The row of check_config.py in agents/orchestrator/README.md and the row for `.claude/` in docs/WORKFLOWS.md, \"Which checks for which change\", list what the check holds and do not name the new rule.\nNot run: the rest of the orchestrator's tests, make check, the story check, the push gate's full set (no file of the game changed). Not touched: the sentence on ticket.py in the reviewer's and QA's role files (TLS-280).",
+ "minutes": 12
+}
