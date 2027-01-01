@@ -23,3 +23,7 @@ two refused an automated reader and were left alone).
 Jan 1, 2027, later: the owner shelved Sorrel and asked that, once the Art team has better methods (a style kit,
 a style reviewer, pieces made by people with verified rights), fixes be proposed again for all three new Leaders'
 pictures and small adjustments for the old Leaders'. The picks above stand until then.
+
+Kept here so they outlast the session's scratch folder: the sheets of every round (`sorrel-options-round-1.png` to
+`sorrel-options-round-3.png`, `lumi-options-round-2.png`, `mote-options-round-2.png`) and Sorrel's option F
+(`sorrel-f-battle-shelved.png`, `sorrel-f-map-shelved.png`), which is shelved, not picked.
