@@ -1,0 +1,59 @@
+{
+ "check": "story",
+ "commit": "da6c7a90b9316fe88f5dcb375a16b8392b0fad4d",
+ "state": "failed",
+ "why": "exit code 1",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/story_check.py",
+  "-j",
+  "4",
+  "DRAGON",
+  "FLYING",
+  "NORMAL",
+  "WATER"
+ ],
+ "kind": "story-check",
+ "exit_code": 1,
+ "started": "2027-01-01T15:10:37Z",
+ "ended": "2027-01-01T15:25:12Z",
+ "seconds": 875.7,
+ "tree_clean": true,
+ "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+ "judged_on": [
+  "3/4 types clean in 873s; sheets in tests/play/results/story/"
+ ],
+ "last_lines": [
+  "          - PetalburgCity_Gym: no path from (27, 8) to (4, 2)",
+  "          - Route119_WeatherInstitute_2F: no path from (27, 8) to (4, 6)",
+  "          - FortreeCity_Gym: no path from (27, 8) to (15, 2)",
+  "          - AquaHideout_B2F: no path from (27, 8) to (23, 19)",
+  "          - MagmaHideout_4F: no path from (27, 8) to (22, 4)",
+  "          - MagmaHideout_4F: no path from (27, 8) to (16, 21)",
+  "          - MossdeepCity_Gym: no path from (27, 8) to (23, 7)",
+  "          - SeafloorCavern_Room3: no path from (27, 8) to (9, 5)",
+  "          - boss ARCHIE: no battle started",
+  "          - SootopolisCity_Gym_1F: no path from (27, 8) to (8, 2)",
+  "          - EverGrandeCity_SidneysRoom: no path from (27, 8) to (6, 5)",
+  "          - EverGrandeCity_PhoebesRoom: no path from (27, 8) to (6, 5)",
+  "          - EverGrandeCity_GlaciasRoom: no path from (27, 8) to (6, 5)",
+  "          - EverGrandeCity_DrakesRoom: no path from (27, 8) to (6, 5)",
+  "          - EverGrandeCity_ChampionsRoom: no path from (27, 8) to (6, 5)",
+  "          - ngplus: CB2_MainMenu never opened (CB2_InitPartyMenu)",
+  "FLYING    ok   party: LUGIA Lv95 HP 346/346 PSYCHIC/FLYING; STARAVIA Lv56 HP 136/136 NORMAL/FLYING; SKARMORY Lv58 HP 167/167 STEEL/FLYING; PIDGEOT Lv59 HP 191/191 NORMAL/FLYING; TOGEKISS Lv62 HP 202/202 FAIRY/FLYING; (egg) ARCHEN",
+  "NORMAL    ok   party: ARCEUS_NORMAL Lv95 HP 378/378 NORMAL; URSARING Lv55 HP 175/175 NORMAL; FURFROU_NATURAL Lv60 HP 185/185 NORMAL; KANGASKHAN Lv60 HP 221/221 NORMAL; FARIGIRAF Lv60 HP 239/239 NORMAL/PSYCHIC; (egg) TAUROS",
+  "WATER     ok   party: PALKIA Lv95 HP 317/317 WATER/DRAGON; MARSHTOMP Lv56 HP 167/167 WATER/GROUND; AZUMARILL Lv62 HP 234/234 WATER/FAIRY; BARBARACLE Lv60 HP 181/181 ROCK/WATER; GRENINJA Lv60 HP 181/181 WATER/DARK; (egg) TIRTOUGA",
+  "3/4 types clean in 873s; sheets in tests/play/results/story/"
+ ],
+ "part": {
+  "k": 3,
+  "n": 5,
+  "words": [
+   "DRAGON",
+   "FLYING",
+   "NORMAL",
+   "WATER"
+  ]
+ }
+}
