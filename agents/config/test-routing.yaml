@@ -291,7 +291,17 @@ rules:
       - "app/dev_scripts/monotype_*_gfx.py"
       - app/dev_scripts/monotype_font.py
       - app/dev_scripts/monotype_type_chips.py
-      - "app/graphics/**"
+      - "app/graphics/bag/**"
+      - "app/graphics/battle_interface/**"
+      - "app/graphics/dexnav/**"
+      - "app/graphics/fonts/**"
+      - "app/graphics/party_menu/**"
+      - "app/graphics/pokedex/**"
+      - "app/graphics/pokenav/**"
+      - "app/graphics/summary_screen/**"
+      - "app/graphics/text_window/**"
+      - "app/graphics/trainer_card/**"
+      - "app/graphics/types/**"
       - app/src/monotype/data/aura_gfx.h
     checks: [tools]
     why: "a generated screen is what its script draws (tests/gfx_check.py, run by tests/tools_check.py)"

@@ -4139,22 +4139,20 @@ class GeneratedScreens(Folder):
         git(self.root, "clone", "-q", "--depth", "1", self.repo.as_uri(), "shallow")
         self.assertIn("not run: this clone is shallow", self.check(3, repo=self.root / "shallow"))
 
-    def test_the_routing_table_runs_this_check_for_a_generator_and_a_generated_picture(self) -> None:
+    def test_the_game_itself_and_the_routing_table(self) -> None:
+        """Every screen of the game is as drawn, and a change of each drawn file and of its script asks for this check."""
+        done = subprocess.run([sys.executable, "tests/gfx_check.py", "-v"], cwd=REPO, capture_output=True, text=True)
+        if done.returncode == 3:  # a shallow clone, as on GitHub's machines
+            self.skipTest(done.stdout.strip().splitlines()[-1])
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        drawn = re.findall(r"^(\S+): same \((\S+)\)$", done.stdout, re.MULTILINE)
+        self.assertTrue(drawn)
         spec = importlib.util.spec_from_file_location("pre_push_routed", REPO / "agents/orchestrator/pre_push.py")
         pre_push = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(pre_push)
         table = pre_push.routing()
-        for path in ("app/dev_scripts/monotype_bag_gfx.py", "app/dev_scripts/monotype_font.py",
-                     "app/dev_scripts/monotype_type_chips.py", "app/graphics/bag/menu.png",
-                     "app/src/monotype/data/aura_gfx.h"):
-            with self.subTest(path=path):
-                self.assertIn("tools", pre_push.needed([path], table)[0])
-
-    def test_the_game_itself(self) -> None:
-        done = subprocess.run([sys.executable, "tests/gfx_check.py"], cwd=REPO, capture_output=True, text=True)
-        if done.returncode == 3:  # a shallow clone, as on GitHub's machines
-            self.skipTest(done.stdout.strip().splitlines()[-1])
-        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        paths = {path for path, _ in drawn} | {f"app/dev_scripts/{name}" for _, name in drawn}
+        self.assertEqual([path for path in sorted(paths) if "tools" not in pre_push.needed([path], table)[0]], [])
 
 
 def simulator_module(name: str) -> bool:
