@@ -72,16 +72,16 @@ The teams, roles, models and a round's steps are in `agents/teams/README.md`. In
   (starting from a saved game is planned, not built).
 - Code is written by `coder` (Sonnet, high effort); `senior-coder` (Opus, medium effort) only for tickets marked
   hard or a second try. Each coder gets one ticket, and coders work side by side only when their tickets' paths do
-  not overlap. The standard (the owner's standing yes, Jan 1, 2027): each builder on a cloud machine of its own, five
-  at once at most, from one pool of five machines shared with the check machines. On one machine: each in its own
+  not overlap. The standard (the owner's standing yes, Jan 1, 2027): each builder on a cloud machine of its own, ten
+  at once at most, from one pool of ten machines shared with the check machines. On one machine: each in its own
   git worktree, three at most. Writers of documents work beside them while no file is shared.
 - Builder, reviewer and QA of a change are three different agents. The ticket tool closes a ticket of the game, a
   check or a tool only on QA's word; a ticket of documents closes on the reviewer's.
 - A command that works through a whole folder (`rm -r`, `chmod -R`, `git clean`, `find ... -delete`) gets an absolute
   path inside the agent's own folder, never a relative one.
 - A cloud machine sends no message: its branch is its report. Check machines are started fresh for each landing,
-  five at most, inside the owner's spending approval (`agents/config/resources.yaml`); builder machines are counted
-  in the same five.
+  ten at most, inside the owner's spending approval (`agents/config/resources.yaml`); builder machines are counted
+  in the same ten.
 - You review every change before it reaches `dev`, and you record each round's cost in
   `agents/results/rounds.md`.
 

@@ -58,7 +58,7 @@ Start a short branch from a current `origin/dev`. Change only what `paths` names
 its documents), which files are made by a script, and what never goes into the public repository.
 
 A coder gets a cloud machine of its own or a worktree instead, from the orchestrator
-([assign a builder](04-assign-a-builder.md)). At most five coders work at once on machines of their own, three on one
+([assign a builder](04-assign-a-builder.md)). At most ten coders work at once on machines of their own, three on one
 machine, and only on paths that do not overlap ([the teams guide](../../../agents/teams/README.md), "A round").
 
 **Never rebuild the ROM while a simulation, a story check or a player runs.** Before any `make`:

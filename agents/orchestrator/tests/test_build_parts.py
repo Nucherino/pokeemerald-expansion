@@ -1,4 +1,4 @@
-"""Builders on machines of their own (TLS-307): the queue's one pool of five, the hook on a builder's machine, and
+"""Builders on machines of their own (TLS-307): the queue's one pool of ten, the hook on a builder's machine, and
 agents/orchestrator/build_parts.py with a made-up repository, a bare repository as its origin and clones of it as the
 machines. No real machine, session, check or queue is touched, and nothing is pushed anywhere real.
 
@@ -35,40 +35,40 @@ def builder(name: str, **more) -> dict:
 
 
 class OnePool(unittest.TestCase):
-    """The settings as they are: five machines for builders and checks together."""
+    """The settings as they are: ten machines for builders and checks together."""
 
-    def test_a_sixth_machine_is_held_whatever_the_five_are(self) -> None:
-        for builders in range(6):
-            first = [builder(f"tls-{n}") for n in range(builders)] + [job(f"story-{letter}", "story-check") for letter in "abcde"[builders:]]
-            for sixth, held in ((builder("sixth"), "5 machines at once for builders and checks together, and 5 pool slots are in use (spending.builders.machines)"),
-                                (job("sixth", "gate-part"), "5 machines at once, and 5 pool slots are in use (spending.covers.machines)")):
-                with self.subTest(builders=builders, sixth=sixth["kind"]):
+    def test_an_eleventh_machine_is_held_whatever_the_ten_are(self) -> None:
+        for builders in range(11):
+            first = [builder(f"tls-{n}") for n in range(builders)] + [job(f"story-{letter}", "story-check") for letter in "abcdefghij"[builders:]]
+            for eleventh, held in ((builder("eleventh"), "10 machines at once for builders and checks together, and 10 pool slots are in use (spending.builders.machines)"),
+                                   (job("eleventh", "gate-part"), "10 machines at once, and 10 pool slots are in use (spending.covers.machines)")):
+                with self.subTest(builders=builders, eleventh=eleventh["kind"]):
                     queue = queue_of(REAL, *first)
-                    self.assertEqual(sum(order.startswith("START") for order in queue.plan(NOW, record=True)), 5)
-                    queue.add([sixth], NOW)
+                    self.assertEqual(sum(order.startswith("START") for order in queue.plan(NOW, record=True)), 10)
+                    queue.add([eleventh], NOW)
                     for record in (False, True):
-                        self.assertEqual(queue.plan(NOW, record=record), [f"HELD: sixth ({sixth['kind']}): the spending approval covers {held}."])
-                    queue.job("sixth").update(state="assigned", slot=6)  # a slot written in by hand starts nothing either
-                    with self.assertRaisesRegex(scheduler.No, "sixth may not start: the spending approval covers 5 machines at once"):
-                        queue.event("started", "sixth", NOW)
+                        self.assertEqual(queue.plan(NOW, record=record), [f"HELD: eleventh ({eleventh['kind']}): the spending approval covers {held}."])
+                    queue.job("eleventh").update(state="assigned", slot=11)  # a slot written in by hand starts nothing either
+                    with self.assertRaisesRegex(scheduler.No, "eleventh may not start: the spending approval covers 10 machines at once"):
+                        queue.event("started", "eleventh", NOW)
 
-    def test_six_at_one_plan_and_a_slot_that_is_free_again(self) -> None:
-        queue = queue_of(REAL, *(builder(f"tls-{n}") for n in range(6)))
+    def test_eleven_at_one_plan_and_a_slot_that_is_free_again(self) -> None:
+        queue = queue_of(REAL, *(builder(f"tls-{n}") for n in range(11)))
         orders = queue.plan(NOW, record=True)
-        self.assertEqual(short(orders), [f"START {n + 1} tls-{n}" for n in range(5)] + ["HELD tls-5"])
+        self.assertEqual(short(orders), [f"START {n + 1} tls-{n}" for n in range(10)] + ["HELD tls-10"])
         self.assertEqual(orders[0], f"START: slot 1 takes tls-0 (ticket-build) at commit 1111111111: a session with the brief agents/orchestrator/BUILDER.md and its words "
                                     f"(TICKET, FROM, COMMIT {COMMIT}, SLOT 1, BRANCH claude/build-slot-1).")
         queue.event("started", "tls-0", NOW)
         with self.assertRaisesRegex(scheduler.No, "end the session of slot 1 first"):
             queue.event("done", "tls-0", NOW)
         queue.event("done", "tls-0", NOW, session_ended=True)
-        self.assertEqual(short(queue.plan(NOW, record=True)), ["START 1 tls-5"])
+        self.assertEqual(short(queue.plan(NOW, record=True)), ["START 1 tls-10"])
 
     def test_a_round_is_counted_apart_and_the_smaller_number_holds(self) -> None:
         settings = copy.deepcopy(REAL)
         settings["spending"]["rounds"] = [{"round": "r6", "kinds": ["sim-share"], "machines": 3, "until": "2027-01-08T19:00:00Z", "approved_on": "2027-01-05", "owner_words": "yes"}]
-        queue = queue_of(settings, job("sim", "sim-share"), *(builder(f"tls-{n}") for n in range(6)))
-        self.assertEqual(sorted(short(queue.plan(NOW, record=True))), ["HELD tls-5", *(f"START {n + 1} tls-{n}" for n in range(5)), "START 6 sim"])
+        queue = queue_of(settings, job("sim", "sim-share"), *(builder(f"tls-{n}") for n in range(11)))
+        self.assertEqual(sorted(short(queue.plan(NOW, record=True))), sorted(["HELD tls-10", *(f"START {n + 1} tls-{n}" for n in range(10)), "START 11 sim"]))
         for part in ("covers", "builders"):
             settings = copy.deepcopy(REAL)
             settings["spending"][part]["machines"] = 1

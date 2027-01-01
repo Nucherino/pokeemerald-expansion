@@ -182,8 +182,8 @@ class Unapproved(unittest.TestCase):
 
 
 class AsRecorded(unittest.TestCase):
-    """The owner's approval as agents/config/resources.yaml has it: script-only checks, five machines, no end day (the
-    owner, Dec 30, 20:14 UTC), and no paid round. A new approval changes these. FIRST is the approval as it stood on Dec 30
+    """The owner's approval as agents/config/resources.yaml has it: script-only checks, ten machines (five until the
+    owner allowed more on Jan 1, 2027), no end day (the owner, Dec 30, 20:14 UTC), and no paid round. A new approval changes these. FIRST is the approval as it stood on Dec 30
     before that, in the form with one last moment for everything and the kind sim-share in the list: it reads as it did."""
     AT, LAST, AFTER = "2026-12-30T12:00:00Z", "2026-12-31T19:00:00Z", "2026-12-31T19:00:01Z"
     COVERED = CHECKS
@@ -207,7 +207,7 @@ class AsRecorded(unittest.TestCase):
                 self.assertEqual(queue.event("started", "one", self.LAST), f"started on slot {slot}")
 
     def test_a_check_is_planned_and_started_after_the_old_end_day(self) -> None:
-        self.assertEqual((REAL["spending"]["covers"], REAL["spending"].get("rounds")), ({"kinds": list(CHECKS), "machines": 5, "until": "no end day"}, None))
+        self.assertEqual((REAL["spending"]["covers"], REAL["spending"].get("rounds")), ({"kinds": list(CHECKS), "machines": 10, "until": "no end day"}, None))
         for kind in CHECKS:
             for now in (self.AFTER, "2028-03-01T00:00:00Z"):
                 with self.subTest(kind=kind, now=now):
@@ -215,24 +215,24 @@ class AsRecorded(unittest.TestCase):
                     self.assertEqual(short(queue.plan(now, record=True)), [f"START {3 if kind == 'build' else 1} one"])
                     self.assertTrue(queue.event("started", "one", now).startswith("started"))
 
-    def test_a_sixth_machine(self) -> None:
-        jobs = [self.job(f"story-{letter}", "story-check") for letter in "abcdef"]
-        most = "HELD: story-f (story-check): the spending approval covers 5 machines at once, and 5 pool slots are in use (spending.covers.machines)."
+    def test_an_eleventh_machine(self) -> None:
+        jobs = [self.job(f"story-{letter}", "story-check") for letter in "abcdefghijk"]
+        most = "HELD: story-k (story-check): the spending approval covers 10 machines at once, and 10 pool slots are in use (spending.covers.machines)."
         queue = queue_of(REAL, *jobs)
         for record in (False, True):  # a dry run counts what it would give, too
             with self.subTest(record=record):
                 orders = queue.plan(self.AT, record=record)
-                self.assertEqual(short(orders), [f"START {n} story-{letter}" for n, letter in enumerate("abcde", 1)] + ["HELD story-f"])
+                self.assertEqual(short(orders), [f"START {n} story-{letter}" for n, letter in enumerate("abcdefghij", 1)] + ["HELD story-k"])
                 self.assertEqual(orders[-1], most)
         self.assertEqual(queue.plan(self.AT, record=True), [most])
-        queue.event("started", "story-a", self.AT)  # the five that have their slots start
+        queue.event("started", "story-a", self.AT)  # the ten that have their slots start
         queue.event("done", "story-a", self.AT, session_ended=True)
-        self.assertEqual(short(queue.plan(self.AT, record=True)), ["START 1 story-f"])
+        self.assertEqual(short(queue.plan(self.AT, record=True)), ["START 1 story-k"])
         queue = queue_of(REAL, *jobs)
         queue.plan(self.AT, record=True)
-        queue.job("story-f").update(state="assigned", slot=6)  # a sixth slot written in by hand starts nothing either
-        with self.assertRaisesRegex(scheduler.No, "story-f may not start: the spending approval covers 5 machines at once"):
-            queue.event("started", "story-f", self.AT)
+        queue.job("story-k").update(state="assigned", slot=11)  # an eleventh slot written in by hand starts nothing either
+        with self.assertRaisesRegex(scheduler.No, "story-k may not start: the spending approval covers 10 machines at once"):
+            queue.event("started", "story-k", self.AT)
 
     def test_a_kind_it_does_not_name(self) -> None:
         for kind in ("sim-share", "idle-sim", "fleet-share", "targeted-play", "fleet-check", "picture-sheets", "research"):
