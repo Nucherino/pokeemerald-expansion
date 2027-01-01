@@ -1,0 +1,88 @@
+{
+ "ticket": "BAL-038",
+ "slot": 2,
+ "from": "f97951e2c55028f5b57afa61785a21586b7e0288",
+ "commit": "1758db91e1a6f0bb35ac02a308ec2addfbe75e7a",
+ "summary": "Fix round after the review. In TRAINER_WINONA_5, Xatu stands in place of the Jumpluff of the pair against Ghost, Psychic, Poison and Fighting (the pair is Xatu and Chatot; Sitrus Berry, level 60). Rematch teams list no moves and the game generates them: Xatu gets Psychic, Air Slash, Shadow Ball, Dazzling Gleam. No moves are listed in trainers.party because listed ones would be overwritten. A new test in tests/unit/monotype/bosses.c fails when a Leader's or Elite Four member's team, as sent against a type, holds a species twice. docs/DESIGN.md says who stands where.\nFOR THE OWNER: two older rematch teams do send doubles. Wattson's sends Lanturn and Emolga twice against Ground, Grass and Dragon (it looks like a code fault: the first fight's spare swaps also apply to the rematch, whose list has no spares). Flannery's sends Magcargo twice against Steel, Ice, Bug and Grass (its second pair holds one and her own team has one). Nothing in the repository shows either is meant. Both are named in the test as exceptions so that it passes, which goes past 'except only what is meant'; neither team is changed.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the ROM builds"
+  },
+  {
+   "command": "with COMMIT's trainers.party: make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 2,
+   "result": "FAILED: 1 as it must: EXPECT_EQ(189, 0), two Jumpluff; PASSED: 20"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 21 TOTAL: 21"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/boss_talk.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 16 TOTAL: 16"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim_levers.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 7 TOTAL: 7"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/trials.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 8 TOTAL: 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim.c\"",
+   "exit_code": 0,
+   "result": "PASSED: 12 TOTAL: 12"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "no change to its file"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "no change to its file"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "25 rows of older drift, the same file byte for byte with COMMIT's trainers.party; not taken"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 2 FLYING PSYCHIC",
+   "exit_code": 0,
+   "result": "2/2 types clean"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "1758db91e1a6f0bb35ac02a308ec2addfbe75e7a",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "tests/unit/monotype/bosses.c excepts the rematch teams of Wattson and Flannery though nothing shows their doubles are meant; follow-up ticket and the owner's word (Wattson: PickMonotypeBossParty applies the first fight's sMonotypeSwaps to the rematch; Flannery: data, as Winona's was)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Each exception holds for a trainer and species against any type and any number of copies, so a further double of the same species would still pass; the follow-up should remove the exceptions or tie them to the types",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "For the merge: the showcase data needs its usual update, Winona's rematch team changed",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Not run: all of make check (the reviewer ran every 'Monotype:' test: 149 of 149), the smoke test, the story check for the other 16 types (Dragon's known failure is TLS-311). No simulation: Xatu's effect on the rematch is not measured. Outside the paths and left from before: showcase/index.html still says Aggron is Steel/Rock, and docs/HANDOFF.md.",
+ "minutes": 30
+}
