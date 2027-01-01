@@ -14,7 +14,7 @@ found_by: The balance encounter analyst, round ideas-1: variety
 evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
-assignee: coder-16
+assignee: coder-37
 reviewer: -
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -46,3 +46,5 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets from one start (03a4c40b), on the owner's word of Jan 1, 2027; its state follows when its report is in.
 - 2027-01-01, coder-16: The builder's machine stopped in step 5 and published half (branch claude/build-slot-1, 99b682b1, 24 minutes, not reviewed): Tangela and Tangrowth as second Poison types are built. Shelmet is not: it evolves only with a Karrablast in the party, which a Poison run cannot have, and the test that every evolution of a pick can be had fails on it. Waiting for the owner: how Shelmet evolves for Poison (the Linking Cord the shop sells, a level, or Shelmet left out).
 - 2027-01-01, orchestrator: The owner's answer of Jan 1, 2027, about 18:00 UTC: 'Shelmet evolves with the linking chord': Shelmet becomes Accelgor with the Linking Cord the shop already sells. The first builder's work (Tangela and Tangrowth built, Shelmet not) is on claude/build-slot-1 (99b682b1).
+- 2027-01-01, the orchestrator: assignee set to 'coder-37' (it was 'coder-16').
+- 2027-01-01, orchestrator: A second builder (coder-37) finishes the ticket on a machine of its own, from the session branch as it is now. The first builder's partial work (claude/build-slot-1, 99b682b1: Tangela and Tangrowth) is read as material.

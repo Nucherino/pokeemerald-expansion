@@ -2,24 +2,24 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (4)
+## Review (6)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 | coder-33 | tools.reviewer-17 |
 | [TLS-238](open/TLS-238-the-simulator-s-planner-can-plan-a-faile.md) | tools | engineering | The simulator's planner can plan a failed or ended share again on the owner's new yes | normal | 1 | normal |  | coder-29 | tools.reviewer-16 |
+| [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  | coder-31 | tools.reviewer-18 |
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-306](open/TLS-306-the-unit-test-file-of-the-hack-is-split.md) | tools | engineering | The unit-test file of the hack is split by area, so that tickets stop sharing it | normal | 1 | small | **yes** 2027-01-01 | coder-10 | merge.reviewer-2 |
 | [TLS-307](open/TLS-307-builders-work-on-cloud-machines-of-their.md) | tools | engineering | Builders work on cloud machines of their own, five at once from the pool the check machines use | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-1 | tools.reviewer-2 |
 
-## Implementing (7)
+## Implementing (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 | senior-coder-2 |  |
-| [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 | coder-33 |  |
+| [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 | senior-coder-5 |  |
 | [TLS-181](open/TLS-181-the-seats-that-only-read-are-given-a-lis.md) | tools | engineering | The seats that only read are given a list of tools, and it is shown that each still does its work | normal | 1 | small | **yes** 2026-12-30 | coder-35 |  |
 | [TLS-231](open/TLS-231-the-tools-check-runs-on-every-push-that.md) | tools | engineering | The `tools` check runs on every push that changes a tracked Python file outside `app/` | normal | 1 | small |  | coder-34 |  |
-| [TLS-239](open/TLS-239-a-yes-copied-to-another-entry-of-the-sam.md) | tools | engineering | A yes copied to another entry of the same work is held: the digest of a yes names the entry's id | normal | 1 | small |  | coder-31 |  |
 | [TLS-311](open/TLS-311-the-story-check-s-fight-driver-picks-the.md) | tools | engineering | The story check's fight driver picks the next Pokemon when the game asks for one | normal | 1 | normal | **yes** 2027-01-01 | coder-36 |  |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 |  |
 
@@ -33,7 +33,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-041](open/BAL-041-ice-variety-six-water-lines-take-ice-as.md) | balance | balance | Ice variety: six Water lines take Ice as a second type | high | 1 | normal | **yes** 2027-01-01 | coder-14 | balance.reviewer-22 |
 | [TXT-044](open/TXT-044-after-an-in-game-trade-four-people-still.md) | text | player-experience | After an in-game trade four people still name Emerald's species, not the one the type received | normal | 2 | small |  |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
-| [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** 2027-01-01 | coder-16 |  |
+| [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** 2027-01-01 | coder-37 |  |
 | [BAL-043](open/BAL-043-bug-variety-fomantis-and-zangoose-as-sec.md) | balance | balance | Bug variety: Fomantis and Zangoose as second Bug types | normal | 1 | normal | **yes** 2027-01-01 | coder-17 | balance.reviewer-23 |
 | [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** 2027-01-01 | coder-18 | balance.reviewer-25 |
 | [BAL-045](open/BAL-045-fire-variety-cubone-and-snubbull-as-seco.md) | balance | balance | Fire variety: Cubone and Snubbull as second Fire types | normal | 1 | normal | **yes** 2027-01-01 | coder-19 | balance.reviewer-26 |

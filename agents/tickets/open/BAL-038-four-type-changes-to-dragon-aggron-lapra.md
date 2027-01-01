@@ -14,7 +14,7 @@ found_by: The balance encounter analyst, round ideas-1: variety
 evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md, app/src/data/trainers.party, app/src/monotype/trials.c
-assignee: senior-coder-2
+assignee: senior-coder-5
 reviewer: -
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -60,3 +60,5 @@ The changed lines have the new types on every stage, Mega and Gigantamax form an
 - 2027-01-01, the orchestrator: assignee set to 'senior-coder-2' (it was 'senior-coder-2').
 - 2027-01-01, the orchestrator: approved to implementing.
 - 2027-01-01, orchestrator: The owner's answers of Jan 1, 2027, about 18:00 UTC: 'Winona gets jumpluff, Juan gets Empoleon' (Jumpluff in Tropius's place for Winona; Empoleon in Lapras's place for Juan, so the Dewgong the first builder put in on its own goes out) and 'Yes add app/src/monotype/trials.c to BAL-038's paths' (one line: Aggron, Steel's second guardian, gets Iron Head, so that Steel/Dragon passes the guardians' test at level 48). The paths are widened; the yes is recorded again.
+- 2027-01-01, the orchestrator: assignee set to 'senior-coder-5' (it was 'senior-coder-2').
+- 2027-01-01, orchestrator: A second builder (senior-coder-5) finishes the ticket on a machine of its own, from the session branch as it is now (the seven joined variety tickets in it). The first builder's partial work (claude/build-slot-2, 15c534d6: Lapras Ice/Dragon, the Aggron line Steel/Dragon, Dewgong for Juan) is read as material; Dewgong goes out for Empoleon.
