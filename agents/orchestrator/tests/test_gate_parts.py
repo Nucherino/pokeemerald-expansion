@@ -107,7 +107,7 @@ class Parts(unittest.TestCase):
             shutil.copy(HERE.parent / name, self.here / "agents/orchestrator" / name)
         settings = (REPO / "agents/config/resources.yaml").read_text()
         settings, found = re.subn(r'(?m)^    until: ".*"$', '    until: "2099-12-31T19:00:00Z"', settings)  # the real one ends; the machine's own clock is read here
-        self.assertEqual(found, 1)
+        self.assertEqual(found, 2)  # the checks' and the builders'
         settings = re.sub(r'(?m)^  approved_on: ".*"$', '  approved_on: "2026-12-01"', settings)
         shutil.copytree(REPO / ".githooks", self.here / ".githooks")
         for path, text in {"agents/config/resources.yaml": settings, "agents/config/test-routing.yaml": TABLE, "tests/say.py": SAY, "src/game.txt": "one\n",

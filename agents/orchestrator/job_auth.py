@@ -74,6 +74,7 @@ RESOURCES = "agents/config/resources.yaml"
 SOURCES = ["app", "agents/mcp", "agents/players", "agents/sim", "agents/orchestrator/job_auth.py", "agents/orchestrator/conf.py"]
 MOST_DAYS = 7  # a yes is good for a week at most
 PLAY_KINDS = ("targeted-play", "fleet-share")  # the kinds of job that start players: a play line may be either
+BUILD_KINDS = ("ticket-build",)  # the kinds of job that are a builder's machine: covered by spending.builders alone, in one pool with the checks
 SIM = "agents/sim/sim.py"  # the simulator, as a kind's command names it
 PLAYERS = "agents/players/"  # its scripts start players, but for FLEET_CHECK
 FLEET_CHECK = ["agents/players/fleet.sh", "check"]
@@ -150,10 +151,19 @@ def needs_own_yes(name: str, kind: dict) -> bool:
     that starts players (PLAY_KINDS) and a job with model sessions. Every other kind is a script-only check, which the
     spending approval covers as a whole. A simulator's kind runs emulators, and either holds the simulator's run
     folders alone or runs SIM itself: `build` and `fleet-check` hold the group `sim` beside others, so that no
-    simulation runs beside them, and are checks."""
-    if name in PLAY_KINDS or kind.get("needs_model") is not False:
+    simulation runs beside them, and are checks. A builder's machine (`builds`) runs model sessions and is the one
+    exception: the owner gave it a standing yes, which spending.builders records."""
+    if name in PLAY_KINDS or (kind.get("needs_model") is not False and not builds(name, kind)):
         return True
     return simulates(kind) and kind.get("emulators") != 0
+
+
+def builds(name: str, kind) -> bool:
+    """Whether the kind is a builder's machine and nothing else: named in BUILD_KINDS, a session's own work with no
+    command, no emulators, no run folders and nothing left running. One that could start the simulator or players by
+    its own settings is none, whatever its name."""
+    return (name in BUILD_KINDS and isinstance(kind, dict) and kind.get("needs_model") is True and kind.get("commands") == []
+            and kind.get("emulators") == 0 and kind.get("groups") == [] and not kind.get("detached") and kind.get("priority") != "idle-simulator")
 
 
 def simulates(kind: dict) -> bool:
@@ -219,6 +229,8 @@ def rounds_fault(spending: dict, job_kinds, slots, today: str = "9999-12-31") ->
             return f"{its} names no kinds of job (spending.rounds)"
         if unknown := [kind for kind in kinds if kind not in job_kinds]:
             return f"{its} names a kind of job that job_kinds does not have: {unknown[0]} (spending.rounds)"
+        if built := [kind for kind in kinds if kind in BUILD_KINDS]:
+            return f"{its} names {built[0]}, and a builder's machine is counted with the checks' alone (spending.builders)"
         if twice := [kind for kind in kinds if kind in (covered or [])]:
             return f"{its} names {twice[0]}, which spending.covers names too (spending.rounds)"
         if type(slots) is not int or type(entry.get("machines")) is not int or not 1 <= entry["machines"] <= slots:
@@ -230,11 +242,46 @@ def rounds_fault(spending: dict, job_kinds, slots, today: str = "9999-12-31") ->
     return ""
 
 
+def builders_fault(spending: dict, job_kinds) -> str:
+    """'' when spending.builders is left out or whole: the owner's standing yes for builders' machines. It has `kinds`
+    (each one `builds`, none that `covers` names too), `machines`, `until` (a moment or NO_END) and the owner's yes: its
+    day and its words. Whether that day has come is asked for a builder's job alone (spending_fault)."""
+    entry = spending.get("builders")
+    if entry is None:
+        return ""
+    its = "the spending approval's entry for builders"
+    if not isinstance(entry, dict):
+        return f"{its} is not a list of settings (spending.builders)"
+    kinds, job_kinds = entry.get("kinds"), job_kinds if isinstance(job_kinds, dict) else {}
+    if not isinstance(kinds, list) or not kinds or not all(isinstance(kind, str) for kind in kinds):
+        return f"{its} names no kinds of job (spending.builders.kinds)"
+    if other := [kind for kind in kinds if not builds(kind, job_kinds.get(kind))]:
+        return f"{its} names {other[0]}, which is not a builder's machine (spending.builders.kinds)"
+    covers = spending.get("covers")
+    if twice := [kind for kind in kinds if kind in ((covers.get("kinds") if isinstance(covers, dict) else None) or [])]:
+        return f"{its} names {twice[0]}, which spending.covers names too (spending.builders.kinds)"
+    if type(entry.get("machines")) is not int or entry["machines"] < 1:
+        return f"{its} has no number of machines at once (spending.builders.machines)"
+    if entry.get("until") != NO_END and moment_of(entry.get("until")) is None:
+        return f"{its} has no last moment like 2026-12-31T19:00:00Z, nor the words `{NO_END}` (spending.builders.until)"
+    if not dated_yes({"date": entry.get("approved_on"), "words": entry.get("owner_words")}, "9999-12-31"):
+        return f"{its} has no day and no words of the owner (approved_on, owner_words in spending.builders)"
+    return ""
+
+
+def one_pool(spending: dict) -> list[dict]:
+    """The parts of a whole spending approval whose slots are counted together: the checks' and the builders'."""
+    return [part for part in (spending["covers"], spending.get("builders")) if part is not None]
+
+
 def part_of(spending: dict, kind, round_id) -> dict | None:
     """The part of a whole spending approval that a job of this kind and round falls under, its last moment aside:
-    `covers` when it names the kind, whatever the round; else the entry of `rounds` for the round that names it."""
+    `covers` when it names the kind, or `builders`, whatever the round; else the entry of `rounds` for the round that
+    names it."""
     if kind in spending["covers"]["kinds"]:
         return spending["covers"]
+    if kind in (spending.get("builders") or {}).get("kinds", []):
+        return spending["builders"]
     return next((entry for entry in spending.get("rounds") or [] if entry["round"] == round_id and kind in entry["kinds"]), None)
 
 
@@ -256,13 +303,20 @@ def spending_fault(settings, kind: str, when: datetime.datetime, round_id=None) 
         return why
     if why := rounds_fault(s, job_kinds, pool.get("slots") if isinstance(pool, dict) else None, when.strftime("%Y-%m-%d")):
         return why
+    if why := builders_fault(s, job_kinds):
+        return why
     part = part_of(s, kind, round_id)
+    if part is None and kind in BUILD_KINDS:
+        return f"the spending approval does not cover {kind} jobs: it has no entry for builders' machines that names them (spending.builders)"
     if part is None:
         looked = "this one names no round" if round_id is None else f"no entry covers {kind} jobs of the round {str(round_id)[:40]}"
         return (f"the spending approval does not cover {kind} jobs: it covers {', '.join(covers['kinds'])} (spending.covers.kinds); "
                 f"any other job needs an entry for its round, and {looked} (spending.rounds)")
+    if part is s.get("builders") and part["approved_on"] > when.strftime("%Y-%m-%d"):
+        return f"the owner's yes for builders' machines is of {part['approved_on']}, and it is {when:%Y-%m-%d} (spending.builders.approved_on)"
     if part["until"] != NO_END and when > moment_of(part["until"]):
-        what, where = ("jobs", "spending.covers.until") if part is covers else (f"the round {round_id}", "spending.rounds")
+        what, where = (("jobs", "spending.covers.until") if part is covers else ("builders' machines", "spending.builders.until") if part is s.get("builders")
+                       else (f"the round {round_id}", "spending.rounds"))
         return f"the spending approval covers {what} until {part['until']}, and it is {when:%Y-%m-%dT%H:%M:%SZ} ({where})"
     return ""
 

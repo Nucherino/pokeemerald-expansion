@@ -498,7 +498,7 @@ def seats_and_models(root: Path) -> str:
 # "Tiers, in the order they run" and "only those of every change".
 NEEDED_SHA256 = "d9f7773931cce437388f4888e6e64512466b118a2f192eea8d45874fec10d9c5"
 # What the page says of gate() and unapproved(): "A push that changes a guarded file needs a second party's word."
-GATE_SHA256 = "2f4f8a1eb94a72c1a154c2d6c134e578f41d35bf626b2a140442040b5d1b957c"
+GATE_SHA256 = "39c42f5d34007eb519bba38505fd26d28fe0d0b1d07a0c7683bcd6a8156e85a2"
 UNAPPROVED_SHA256 = "a214febcd377b86a7370bbc9c33e94e1f6e970aa3ad7fa135f70cd6f65408a8f"
 
 
@@ -603,6 +603,12 @@ def queue_and_locks(root: Path) -> str:
         ["Pool slots at once", cell(covers.get("machines"))],
         ["Until", cell(covers.get("until"))],
         ["Marks, in weighted tokens", cell("; ".join(f"{mark:,}" for mark in spending.get("marks") or []))]])
+    built = spending.get("builders") or {}
+    builders = table(["Builders' machines (`builders`)", "Value"], [
+        ["Kinds of job", codes(built.get("kinds"), "nothing")],
+        ["Pool slots at once, the checks' counted in them", cell(built.get("machines"))],
+        ["Until", cell(built.get("until"))],
+        ["The owner's yes of", cell(built.get("approved_on"))]]) if built else "No builder's machine is covered (`spending.builders`)."
     rounds = table(["Paid round (`rounds`)", "Kinds of job", "Pool slots at once", "Until", "The owner's yes of"],
                    [[code(one["round"]), codes(one["kinds"]), cell(one["machines"]), cell(one["until"]), cell(one["approved_on"])]
                     for one in spending.get("rounds") or []]) if spending.get("rounds") else "No paid round is recorded (`spending.rounds`)."
@@ -620,7 +626,7 @@ def queue_and_locks(root: Path) -> str:
         "## This machine", settings("Setting of `machine`", resources["machine"]),
         "## Waiting for a lock", settings("Setting of `locks`", resources["locks"]),
         "## The pool", settings("Setting of `pool`", resources["pool"]),
-        "## Spending", approval,
+        "## Spending", approval, builders,
         "A job of any other kind is covered only by the entry that names its round and its kind.", rounds,
         live=("python3 agents/orchestrator/scheduler.py status", "python3 agents/orchestrator/locks.py status"))
 
