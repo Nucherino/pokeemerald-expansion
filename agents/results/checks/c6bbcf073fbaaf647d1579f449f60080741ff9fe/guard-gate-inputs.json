@@ -1,0 +1,11 @@
+{
+ "guard": "gate-inputs",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I compared resources.yaml parsed at base and head and found only additions (spending.builders, the kind ticket-build, the date), with every earlier kind, limit, lock and time limit unchanged.",
+ "paths": [
+  "agents/config/resources.yaml"
+ ],
+ "recorded": "2027-01-01T10:18:44Z"
+}

@@ -1,0 +1,11 @@
+{
+ "guard": "check-scripts",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the diff of tests/play/story_check.py and found that only one comment changed, the path of the unit test it names.",
+ "paths": [
+  "tests/play/story_check.py"
+ ],
+ "recorded": "2027-01-01T10:18:44Z"
+}

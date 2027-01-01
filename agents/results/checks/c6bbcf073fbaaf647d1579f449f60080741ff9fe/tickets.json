@@ -1,0 +1,31 @@
+{
+ "check": "tickets",
+ "commit": "c6bbcf073fbaaf647d1579f449f60080741ff9fe",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/tickets/ticket.py",
+  "check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-01T10:16:22Z",
+ "ended": "2027-01-01T10:16:23Z",
+ "seconds": 0.5,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "575 tickets, 0 faults"
+ ],
+ "last_lines": [
+  "note: BAL-037 (complete in 3e0ae9cad0): tests/unit/monotype.c has a later commit, 1ff0817107, and 1 more after it",
+  "note: DOC-062 (complete in 3e0ae9cad0): docs/DESIGN.md has a later commit, 35f603fc99",
+  "note: DOC-064 (complete in 3e0ae9cad0): docs/DESIGN.md has a later commit, 35f603fc99",
+  "note: TXT-038 (complete in 3e0ae9cad0): tests/unit/monotype.c has a later commit, 1ff0817107, and 1 more after it",
+  "note: TXT-039 (complete in 3e0ae9cad0): docs/WORKFLOWS.md has a later commit, 1f08222d1a, and 4 more after it",
+  "note: TXT-042 (complete in 3e0ae9cad0): tests/unit/monotype.c has a later commit, 1ff0817107, and 1 more after it",
+  "note: UI-033 (complete in 3e0ae9cad0): tests/unit/monotype.c has a later commit, 1ff0817107, and 1 more after it",
+  "575 tickets, 0 faults"
+ ]
+}
