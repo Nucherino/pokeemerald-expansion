@@ -1,0 +1,12 @@
+{
+ "guard": "test-folders",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read both test diffs against the Jan 1 seat change and found the same assertions, still exact (eight named seats, one unambiguous senior-coder swap), and both files pass (55 and 94 tests).",
+ "paths": [
+  "agents/orchestrator/tests/test_check_config.py",
+  "agents/orchestrator/tests/test_seat_probe.py"
+ ],
+ "recorded": "2027-01-01T08:00:49Z"
+}

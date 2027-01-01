@@ -1,0 +1,28 @@
+{
+ "check": "tickets",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "agents/tickets/ticket.py",
+  "check"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-01T07:58:47Z",
+ "ended": "2027-01-01T07:58:47Z",
+ "seconds": 0.5,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "573 tickets, 0 faults"
+ ],
+ "last_lines": [
+  "note: BUG-020 (complete in 11db656bb4): app/src/monotype/monotype.c has a later commit, 36edba2592",
+  "note: BUG-021 (complete in 11db656bb4): tests/unit/monotype.c has a later commit, 047ac2a32c, and 9 more after it",
+  "note: TXT-034 (complete in 11db656bb4): app/data/maps/SootopolisCity/scripts.inc has a later commit, 1c27f87567",
+  "note: TXT-035 (complete in 11db656bb4): app/dev_scripts/monotype_boss_text.py has a later commit, 6982a1a383, and 1 more after it",
+  "573 tickets, 0 faults"
+ ]
+}

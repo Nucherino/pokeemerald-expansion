@@ -1,0 +1,12 @@
+{
+ "guard": "check-scripts",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the diffs of story_check.py and tools_check.py and found only added checks and test classes, with the one raised press count (18 to 20) following a longer scene and no assertion removed or loosened.",
+ "paths": [
+  "tests/play/story_check.py",
+  "tests/tools_check.py"
+ ],
+ "recorded": "2027-01-01T08:00:49Z"
+}

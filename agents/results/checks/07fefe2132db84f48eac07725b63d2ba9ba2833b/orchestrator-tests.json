@@ -1,0 +1,34 @@
+{
+ "check": "orchestrator-tests",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "agents/orchestrator/tests"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-01T07:58:48Z",
+ "ended": "2027-01-01T08:08:02Z",
+ "seconds": 553.3,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "OK"
+ ],
+ "last_lines": [
+  "............................................................................................................................................................................................................................................................................................................",
+  "note: BUG-021 (complete in 11db656bb4): tests/unit/monotype.c has a later commit, 047ac2a32c, and 9 more after it",
+  "note: TXT-034 (complete in 11db656bb4): app/data/maps/SootopolisCity/scripts.inc has a later commit, 1c27f87567",
+  "note: TXT-035 (complete in 11db656bb4): app/dev_scripts/monotype_boss_text.py has a later commit, 6982a1a383, and 1 more after it",
+  "....................................................................",
+  "----------------------------------------------------------------------",
+  "Ran 984 tests in 552.561s",
+  "OK"
+ ]
+}
