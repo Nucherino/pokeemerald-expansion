@@ -41,15 +41,16 @@ folder of its locks), which every program the command starts inherits; and only 
 with the program among its first words counts. So a players line started by hand, an editor or a `tail` on one of
 those files is neither waited for nor stopped; and a program that empties its environment before it starts another would not be seen (none of the players' tools does).
 A shell, `setsid` or `nohup` with the job's id counts only when its environment also names this lock folder
-(MONOTYPE_JOB_LOCKS, or MONOTYPE_LOCKS as a `run` of an older version passed it on); one that names no folder counts
-when this script uses the default one. No checkout is looked at for these three: with one folder, a mark set by hand
-counts as this job's, is waited for and is stopped with its session. A program of the kind's list is known by its
-file in this checkout and the job's id alone.
+(MONOTYPE_JOB_LOCKS, or MONOTYPE_LOCKS: a `run` of an older version passes only that on, and inside another job that
+one's MONOTYPE_JOB_LOCKS stays beside it); one that names no folder counts when this script uses the default one. No
+checkout is looked at for these three: with one folder, a mark set by hand counts as this job's, is waited for and is
+stopped with its session. A program of the kind's list is known by its file in this checkout and the job's id alone.
 A `detached` program leads a session of its own, and what it started there is in no list once it has ended. So, for
 a kind with `detached` programs, a session whose first program has ended holds the job's locks while a live program
 in it has the job's id and names this lock folder, whoever opened that session. It is named, and it is not stopped
 for that alone: the locks are held until it ends, also past the job's limit. Without such a program, a session whose
-first program has ended is not counted.
+first program has ended is not counted, unless it has the number of the job's command: that one is counted by its
+number, with the mark or without (below).
 
 A holder is the `run` process, the command it started and the kind's detached programs. Its record names the boot of
 the machine and when the `run` process and the first program of the command's session started: after a restart, or
@@ -226,11 +227,12 @@ def job_of(pid: int) -> str | None:
 
 
 def of_this_folder(pid: int) -> bool:
-    """Whether a process's environment names the lock folder this script uses: by the mark of its `run`, or else by
-    MONOTYPE_LOCKS. One that names none is of the default folder."""
-    named = in_environment(pid, FOLDER_MARK) or in_environment(pid, "MONOTYPE_LOCKS")
-    there = path_of(named, pid) if named else Path(os.path.realpath(default_folder()))
-    return there == Path(os.path.realpath(folder()))
+    """Whether a process's environment names the lock folder this script uses, in MONOTYPE_LOCKS or in the mark of a
+    `run`. The job's own MONOTYPE_LOCKS is not outranked by the mark: a `run` of an older version passes only that on,
+    and inside a job it leaves the outer job's mark in place. One that names none is of the default folder."""
+    named = [value for value in (in_environment(pid, "MONOTYPE_LOCKS"), in_environment(pid, FOLDER_MARK)) if value]
+    there = [path_of(value, pid) for value in named] or [Path(os.path.realpath(default_folder()))]
+    return Path(os.path.realpath(folder())) in there
 
 
 def detached(checkout: Path, entries: list[str], job: str) -> list[int]:
@@ -353,14 +355,19 @@ class Locks:
             was = alive(h) if started(h["pid"]) != h["started"] and h.get("until") is not None and self.clock() > h["until"] else ""
             if was:
                 session, checkout, entries = session_held(h), Path(h["checkout"]), h.get("detached") or []
-                if session and session_alive(session) or detached(checkout, entries, h["job"]):
+                tried = bool(session and session_alive(session) or detached(checkout, entries, h["job"]))
+                if tried:
                     left = stop_all(session, checkout, entries, h["job"])
                 else:  # held by nothing but what outlived a session: counted, and nothing is signalled for it, a shell there neither
                     left = outlived(h["job"]) if entries else []
                 if left and h["job"] in self.told:
                     continue
                 self.note(say, h["job"], h["kind"], "timed-out", self.clock() - h["until"], [was])
-                if left:
+                if left and not tried:
+                    self.told.add(h["job"])
+                    say(f"nothing was tried to stop what is left of the job {h['job']} ({h['kind']}): {was}, and its limit was {stamp(h['until'])}; "
+                        f"{still_run(left)}. What outlived the first program of its session is not stopped for that alone, and holds the locks until it ends")
+                elif left:
                     self.told.add(h["job"])
                     say(f"could not stop all that was left of the job {h['job']} ({h['kind']}): {was}, and its limit was {stamp(h['until'])}; "
                         f"{still_run(left)}. A session without a program that carries the job's mark is not touched"
@@ -453,10 +460,11 @@ class Locks:
     def leave(self, job: str, session: int | None = None, since: str | None = None) -> None:
         """In place of release(), when programs of the job could not be stopped or are not to be: the holder counts as
         one whose `run` is gone, also while this process goes on, so the lock is held until those programs have ended.
-        `session` and `since`: the command's, while programs are left in it; also where bind() never wrote them."""
+        `session` and `since`: the command's, while programs are left in it; also where bind() never wrote them. Without
+        a `session` the record keeps the one it has."""
+        given = {"session": session, "session_started": since} if session else {}
         with self.guarded():
-            self.write([{**h, "started": "ended", "session": session, "session_started": since} if h["job"] == job else h
-                        for h in self.read()])
+            self.write([{**h, "started": "ended", **given} if h["job"] == job else h for h in self.read()])
 
     def note(self, say, job: str, kind: str, state: str, seconds: float, held_by: list[str]) -> None:
         """failure(), where a log that cannot be written must not take the place of what happened."""

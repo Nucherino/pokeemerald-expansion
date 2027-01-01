@@ -14,7 +14,7 @@ found_by: The balance lead, round ideas-1
 evidence: agents/results/ideas-1/next-steps.md, lines 39 to 47 (the column four above has 'not run' for weak and strong hands); agents/results/rounds/league-above/jobs/league-above-weak/record-try1.json (the line the queue ran: 720 fights in 14.1 minutes); app/src/monotype/sim.c, lines 233 to 234, and agents/sim/README.md, line 128 (`boss_items=0` empties every held item, the Mega Stones too); agents/results/bosses_r5b.csv; agents/results/ideas-1/review-balance.md; agents/results/ideas-1/review-balance-another-team.md; agents/results/ideas-1/qa-balance-and-engineering.md
 depends_on: -
 paths: agents/results/rounds/
-assignee: -
+assignee: orchestrator
 reviewer: -
 tests: the queue's records of both lines (720 fights); python3 tests/docs_check.py
 tokens: 0
@@ -55,3 +55,5 @@ The table of next-steps.md, 'Measured already', has no 'not run' left in its col
 - 2026-12-31, the orchestrator: tests set to 'the queue's records of both lines (720 fights); python3 tests/docs_check.py' (it was '-').
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's 'Yes' of the same evening to: 'May I take your yes back on those eleven tickets, name their tests, and record your yes again with today's date?'"
 - 2026-12-31, orchestrator: proposed to approved. the owner's list of Dec 31, 2026
+- 2027-01-01, the orchestrator: assignee set to 'orchestrator' (it was '-').
+- 2027-01-01, orchestrator: Fought on Jan 1, 2027 through the queue on the build of dev (ROM b7b9354a), two jobs of 360 fights, 6.0 and 5.4 minutes, no tokens: four levels above the League's aces, weak hands win 75.3 of 100 (271 of 360, one draw), strong hands 96.4 (347 of 360); the stored row of average hands is 94. So weak and average hands lie 19 points apart there, average and strong 2. By room, weak hands: Sidney 81, Phoebe 72, Glacia 76, Drake 76, Wallace 71. Weakest types in weak hands: Grass and Water 60, Fighting and Psychic 65, Bug and Flying 70; in strong hands Fighting 80, Normal 90. The average row was not fought again on this build (the build is not that of the stored round): that comparison mixes two builds. Records: the round league-four, in the dev checkout, not yet on dev.
