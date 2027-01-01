@@ -24,7 +24,8 @@ TEST("Monotype: the exchange list has every type's lines, each once, from its ea
             EXPECT(!info->isRestrictedLegendary && !info->isSubLegendary && !info->isMythical && !info->isUltraBeast && !info->isParadox);
             EXPECT_LE(GetMonotypeExchangeBadges(type, n), NUM_BADGES);
             preEvo = GetSpeciesPreEvolution(species);
-            EXPECT(preEvo == SPECIES_NONE || !HasType(preEvo, type));
+            // Hoenn cannot evolve Cubone into Alolan Marowak: for Fire they are two lines (BAL-045)
+            EXPECT(preEvo == SPECIES_NONE || !HasType(preEvo, type) || (type == TYPE_FIRE && species == SPECIES_MAROWAK_ALOLA));
             for (m = 1; m < n; m++)
                 EXPECT_NE(GetMonotypeExchangeSpecies(type, m), species);
             if (GetMonotypeWildMinLevel(species) > 13) // not before the first Gym
@@ -49,6 +50,12 @@ static u32 FindExchangeLine(u32 type, enum Species species)
     for (n = 1; GetMonotypeExchangeSpecies(type, n) != species; n++)
         EXPECT_NE(GetMonotypeExchangeSpecies(type, n), SPECIES_NONE);
     return n;
+}
+
+// Cubone's line has Fire, and Hoenn cannot turn it into Alolan Marowak: Fire is offered both (BAL-045).
+TEST("Monotype: Fire's exchange has Cubone and Alolan Marowak both")
+{
+    EXPECT_NE(FindExchangeLine(TYPE_FIRE, SPECIES_CUBONE), FindExchangeLine(TYPE_FIRE, SPECIES_MAROWAK_ALOLA));
 }
 
 TEST("Monotype: the exchange takes three off-type Pokémon from the PC for the one asked for, once and once more per Badge")

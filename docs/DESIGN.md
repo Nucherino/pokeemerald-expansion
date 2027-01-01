@@ -106,6 +106,10 @@ the game still waits for the owner's yes.
   tables already. Steel has 36 families with them. Mudbray's line, in the same yes, is not in yet: with Iron Head at 24,
   Ground's first guardian, Mudsdale, would know no Ground attack at Lv25 to 27. The mentor's advice before a Gym was not
   made again for this either, so Ground's first tip still sells Metal Claw for Sandshrew, which now learns it at Lv12.
+- **A second Fire type for two lines** (owner, Jan 1, 2027, for variety): Cubone and Marowak Ground/Fire (Flame Wheel
+  14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
+  Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
+  `app/dev_scripts/monotype_exchange.py`).
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.

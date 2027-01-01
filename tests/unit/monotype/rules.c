@@ -242,6 +242,11 @@ static const struct
     {SPECIES_FALINKS_MEGA,    TYPE_FIGHTING, TYPE_STEEL},
     {SPECIES_PHANPY,          TYPE_GROUND,   TYPE_STEEL},
     {SPECIES_DONPHAN,         TYPE_GROUND,   TYPE_STEEL},
+    // Fire (BAL-045)
+    {SPECIES_CUBONE,          TYPE_GROUND,   TYPE_FIRE},
+    {SPECIES_MAROWAK,         TYPE_GROUND,   TYPE_FIRE},
+    {SPECIES_SNUBBULL,        TYPE_FAIRY,    TYPE_FIRE},
+    {SPECIES_GRANBULL,        TYPE_FAIRY,    TYPE_FIRE},
 };
 
 TEST("Monotype: every second type holds on every stage, with two attacks of it")
