@@ -3,7 +3,7 @@ id: BAL-038
 team: balance
 owner_team: balance
 title: Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out
-status: testing
+status: review
 resume: -
 priority: high
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md, app/src/data/trainers.party, app/src/monotype/trials.c
 assignee: coder-42
-reviewer: balance.reviewer-28
+reviewer: balance.reviewer-30
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -70,3 +70,5 @@ The changed lines have the new types on every stage, Mega and Gigantamax form an
 - 2027-01-01, coder-42: Fix round built on a machine (slot 2, from f97951e2, 30 minutes) and merged into the session branch: in TRAINER_WINONA_5 Xatu stands in place of the second Jumpluff (the pair against Ghost, Psychic, Poison and Fighting is Xatu and Chatot; Sitrus Berry, level 60; the game generates its moves: Psychic, Air Slash, Shadow Ball, Dazzling Gleam). New test in tests/unit/monotype/bosses.c: fails when a Leader's or Elite Four member's team, as sent against a type, holds a species twice (fails on the commit before: two Jumpluff). bosses.c 21 of 21; story check FLYING PSYCHIC clean. Found, older and not changed: Wattson's rematch sends Lanturn and Emolga twice against Ground, Grass and Dragon (the first fight's spare swaps also apply to the rematch); Flannery's rematch sends Magcargo twice against Steel, Ice, Bug and Grass. Both are excepted by name in the new test. Not run: the whole make check, the smoke test, the other 16 types; no simulation.
 - 2027-01-01, balance.reviewer-30: verdict accept for commit 97aad0904506545f20f680fe3c9062567ee7b142: Review of the fix round on the machine at 1758db91: accept, no fix round; every 'Monotype:' test run: 149 of 149. Open, none must-fix: the test's two exceptions (Wattson, Flannery) hold for a trainer and a species against any type and any number of copies; a follow-up removes them or ties them to the types, on the owner's word. For the merge: the showcase's data needs its usual update.
 - 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-30' (it was 'balance.reviewer-28').
+- 2027-01-01, the orchestrator: testing to review.
