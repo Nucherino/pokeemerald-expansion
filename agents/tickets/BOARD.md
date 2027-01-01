@@ -23,7 +23,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-311](open/TLS-311-the-story-check-s-fight-driver-picks-the.md) | tools | engineering | The story check's fight driver picks the next Pokemon when the game asks for one | normal | 1 | normal | **yes** 2027-01-01 | coder-36 |  |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 |  |
 
-## Approved (30)
+## Approved (34)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -41,6 +41,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [BAL-047](open/BAL-047-milcery-a-fairy-exchange-pick-cannot-evo.md) | balance | balance | Milcery, a Fairy exchange pick, cannot evolve: no Sweet can be had | normal | 1 | small | **yes** 2027-01-01 |  |  |
 | [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 |  |  |
 | [BUG-024](open/BUG-024-a-tag-partner-s-pokemon-can-change-gende.md) | bugs | engineering | A tag partner's Pokemon can change gender from one build to the next | normal | 1 | small |  |  |  |
+| [BUG-025](open/BUG-025-every-count-of-badges-reads-one-list-in.md) | bugs | engineering | Every count of Badges reads one list, in road order | normal | 1 | hard | **yes** 2027-01-01 |  |  |
+| [BUG-026](open/BUG-026-what-follows-a-leader-today-keeps-follow.md) | bugs | engineering | What follows a Leader today keeps following that Leader when a Gym is added | normal | 1 | hard | **yes** 2027-01-01 |  |  |
 | [DOC-038](open/DOC-038-three-document-points-beside-the-animati.md) | docs | documentation | Three document points beside the animation brief: the artist's role file, the test-name form of `TESTS=`, how long the tools' check takes | normal | 1 | small |  |  |  |
 | [DOC-065](open/DOC-065-the-design-page-says-two-things-the-code.md) | docs | documentation | The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights | normal | 1 | small |  |  |  |
 | [TLS-163](open/TLS-163-the-move-animations-the-hack-changed-are.md) | tools | art | The move animations the hack changed are played by a standing check | normal | 1 | normal |  |  |  |
@@ -48,6 +50,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-305](open/TLS-305-the-reach-test-counts-a-sold-held-item-o.md) | tools | engineering | The reach test counts a sold held item on a trade evolution as a way | normal | 1 | small |  |  |  |
 | [TLS-312](open/TLS-312-the-push-gate-s-table-knows-tests-gfx-ch.md) | tools | engineering | The push gate's table knows tests/gfx_check.py and tests/play/clip.py | normal | 1 | small | **yes** 2027-01-01 |  |  |
+| [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 |  |  |
+| [TLS-314](open/TLS-314-a-script-raises-all-trainers-of-a-stretc.md) | tools | engineering | A script raises all trainers of a stretch by a number of levels | normal | 1 | normal | **yes** 2027-01-01 |  |  |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |

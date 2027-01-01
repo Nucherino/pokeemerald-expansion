@@ -1,0 +1,53 @@
+---
+id: BUG-026
+team: bugs
+owner_team: engineering
+title: What follows a Leader today keeps following that Leader when a Gym is added
+status: approved
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: 2027-01-01: Yes build those tickets of campaign piece 1 that a player cannot see and that need no choice, art, map or words from you [the owner's own words, Jan 1, 2027, about 18:00 UTC; which tickets those are was taken from the corrected table of agents/work/ideas-1/campaign-piece-1.md]
+size: hard
+seen: 1
+found_by: The engineering lead, campaign piece 1
+evidence: agents/work/ideas-1/campaign-piece-1.md, part 2 and CAMP-4; agents/work/ideas-1/reviews/story-1-v4-second-reading.md, "Wrong", 2
+depends_on: BUG-025
+paths: app/include/constants/vars.h, app/include/monotype.h, app/src/monotype/trials.c, app/src/monotype/mentor.c, app/src/monotype/loss.c, app/src/monotype/revenge.c, app/src/monotype/monotype.c, app/src/monotype/data/quests.h, app/src/monotype/data/places.h, tests/unit/monotype/trials.c, tests/unit/monotype/mentor.c, tests/unit/monotype/quests.c, tests/unit/monotype/boss_talk.c, tests/unit/monotype/wild.c
+assignee: -
+reviewer: -
+tests: make check -j4 TESTS="test/monotype/trials.c"; make check -j4 TESTS="test/monotype/mentor.c"; make check -j4; uv run tests/play/smoke.py; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+Campaign piece 1, draft CAMP-4 (agents/work/ideas-1/campaign-piece-1.md). Many things in the game come "after Norman" or "before Juan" but are written as bare numbers of Badges. With a new Gym in the middle every later number would be wrong by one. Files in app/src/monotype/, today's lines: the trials at 3, 5 and 7 (trials.c 34), the mentor's visits (mentor.c 52 and 615 to 635), the wild level rule (monotype.c 343) and the rare Pokemon (monotype.c 958), the wild stretches (data/places.h) and Next Step (data/quests.h).
+
+The mentor's memory of the Gyms is full too: 16 bits for eight Gyms (VAR_MONOTYPE_GYM_TIPS, app/include/constants/vars.h, line 187), and the "beaten by" records have eight places (lines 273 to 280).
+
+Waits for: the ticket "Every count of Badges reads one list, in road order" of this same piece, which must have landed (it changes trials.c, mentor.c, monotype.c, places.h and the same tests). Also for the approved tickets that hold the same files: BAL-038 (trials.c), BAL-050 (app/src/monotype/, tests/unit/monotype/), BAL-039 to BAL-046 and TXT-046 (tests/unit/monotype/). It shares no file with "The players' tools and the play checks" and can be built beside it.
+
+## Expected outcome
+The trials stay after Wattson, Norman and Tate and Liza, the mentor's visits after their Leaders, the wild lists on their maps, whatever Gym is added between them. With today's eight Gyms nothing is different.
+
+## Proposed change
+- Ask for the same number of Badges as today, but read the number from the Leader's place on the road (Norman: 5 today). Do not ask for that Leader's own Badge: a player can beat Wattson before Brawly or leave Winona out, and would then notice a change.
+- A Gym says which wild stretch it belongs to; each of the eight keeps its own. The rows of data/quests.h keep their form and, in the built game, their numbers: agents/mcp/play/story.py reads them there. The wording of sStretchPlaces stays readable for app/dev_scripts/monotype_gym_advice.py (line 140).
+- The save keeps its layout. Today's eight Leaders keep their bits in VAR_MONOTYPE_GYM_TIPS and their places in VAR_MONOTYPE_BEATEN_BY_1 to _8. The six later Gyms get seven variables that are marked unused and named nowhere else: VAR_DEWFORD_TOWN_STATE, VAR_VERDANTURF_TOWN_STATE, VAR_PACIFIDLOG_TOWN_STATE, VAR_MAUVILLE_CITY_STATE, VAR_FORTREE_CITY_STATE, VAR_LILYCOVE_CITY_STATE, VAR_EVER_GRANDE_CITY_STATE (new names, same numbers). A place belongs to a Leader, never to a number on the road.
+- The record shared by the rival, Maxie, Archie and the League (vars.h 281) counts its people from the rival, not from the number of Badges (revenge.c 68 and 77).
+- Left alone, because a choice of the owner's or a later ticket decides it: the aura's stages, the Totem Den's levels, the simulator's own numbers, and the wild list of a new stretch.
+
+## Accepted when
+- Tests in tests/unit/monotype/trials.c and mentor.c hand in a made-up road with one more Gym between Flannery and Norman. The trials open and the mentor's visits come at the place of the same Leaders, one Badge later from Norman on. They fail with the bare numbers.
+- A test for all 256 sets of today's eight Badges (so also out of order) finds the open trial, the mentor's visit, the wild level, the pool and Next Step the same as a copy of today's numbers written into the test gives.
+- A test writes the variables as today's game does (both bits and the record of each of the eight Leaders, then the record of each of the eight others) and reads every one back. It then writes the places of six later Gyms and finds the first ones unchanged.
+- An old save loads and shows no difference to a player: no variable in vars.h changes its number, the layout test above passes, and the smoke test and the whole story check pass unchanged.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: filed as proposed from campaign-piece-1-first-four.md.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes build those tickets of campaign piece 1 that a player cannot see and that need no choice, art, map or words from you [the owner's own words, Jan 1, 2027, about 18:00 UTC; which tickets those are was taken from the corrected table of agents/work/ideas-1/campaign-piece-1.md]"
+- 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: depends_on set to 'BUG-025' (it was '-').

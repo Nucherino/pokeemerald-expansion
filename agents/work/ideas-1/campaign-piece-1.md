@@ -151,7 +151,8 @@ a Lv. 41 Brandon who gives no Badge yet, while Norman stands at 34 until CAMP-11
   wrong again at each new Gym.
 - **Expected outcome:** The trials stay after Wattson, Norman and Tate and Liza, the scenes after their Leaders, the wild lists
   on their maps. Later Gyms need no new numbers.
-- **Proposed change:** Tie each of these to a Leader's Badge. Let a Gym say which wild stretch it belongs to; with eight Gyms each keeps its
+- **Proposed change:** Ask for the same number of Badges as today, but read it from the Leader's place on the road. Not for that Leader's own
+  Badge: Wattson can fall before Brawly and Winona can be left out, and such a player would notice. Let a Gym say which wild stretch it belongs to; with eight Gyms each keeps its
   own. Make room for fourteen Gyms in the mentor's memory and the "beaten by" records.
 - **Old saves:** the layout stays. Today's eight Leaders keep their bits in `VAR_MONOTYPE_GYM_TIPS` (`app/include/constants/vars.h`:187) and their
   places in `VAR_MONOTYPE_BEATEN_BY_1` to `_8` (lines 273 to 280). Only the six new Gyms get new places: one more variable for the mentor's
