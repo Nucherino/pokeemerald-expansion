@@ -1872,6 +1872,22 @@ class Authorize(unittest.TestCase):
                                   "--expires", "2026-12-30", "--round", "r6", *self.SETTINGS], capture_output=True, text=True)
         self.assertEqual((refused.returncode, no_entry in refused.stderr), (1, True), refused.stderr)  # the real settings hold no entry
 
+    def test_the_command_asks_of_the_settings_only_what_the_play_line_asks(self) -> None:
+        """`authorize` reads no queue: settings the queue is not read with are no reason to refuse a play job."""
+        misspelt = approved()
+        misspelt["job_kinds"]["smoke"]["Reads"] = "everything"
+        words = ["authorize", "r6-fire-water", "--branch", "claude/slot-3", "--date", "2027-01-05", "--words", "yes, the two types",
+                 "--expires", "2027-01-08", "--now", NOW, *self.SETTINGS]
+        real = scheduler.authorize
+        for label, settings in (("only the approval", {"spending": approved()["spending"]}), ("a misspelt key of a kind", misspelt)):
+            self.file.write_text('{"jobs": []}\n')
+            with self.subTest(label), mock.patch.object(scheduler.conf, "load", return_value=settings), \
+                    mock.patch.object(scheduler, "authorize", lambda *given, **named: real(*given, **named, root=self.root)), \
+                    contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as said:
+                self.assertNotEqual(scheduler.settings_fault(settings), "")
+                self.assertEqual((scheduler.main(words), said.getvalue()), (0, ""))
+                self.assertEqual([job["id"] for job in json.loads(self.file.read_text())["jobs"]], ["r6-fire-water"])
+
     def test_a_job_the_play_line_accepts(self) -> None:
         made = self.authorize(approved())
         self.assertEqual((made["games"], made["rom_sha1"], made["state"]), (6, hashlib.sha1(b"a made-up ROM").hexdigest(), "authorized"))
