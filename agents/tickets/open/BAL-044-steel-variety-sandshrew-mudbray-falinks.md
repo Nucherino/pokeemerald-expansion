@@ -14,7 +14,7 @@ found_by: The balance encounter analyst, round ideas-1: variety
 evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
-assignee: coder-18
+assignee: coder-39
 reviewer: balance.reviewer-25
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -49,3 +49,5 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, balance.reviewer-25: verdict accept for commit 6441c4d489f95f39a4e39950ba1b505351d31be9: The machine's reviewer: accept of what is built after 1 fix round (the Mudbray line failed the guardians' test and was taken out, not fixed). The ticket is not complete and must not close as it is.
 - 2027-01-01, qa-release: QA of the joined batch (137b041a): what is built is ready to land; the ticket is not ready to close (the Mudbray line waits for the owner). Should-fix: docs/DESIGN.md line 107 says level 25 where it is 24 to 27.
 - 2027-01-01, orchestrator: The owner's answer of Jan 1, 2027, about 18:00 UTC: 'Yes Mudbray takes Steel (BAL-044): Iron Head at level 28'. This is the part left out of the first build (joined and QA'd in part at 137b041a): Mudbray and Mudsdale Ground/Steel, Iron Head by level at 28, nothing else changed.
+- 2027-01-01, the orchestrator: assignee set to 'coder-39' (it was 'coder-18').
+- 2027-01-01, orchestrator: A second builder (coder-39) builds the part left out, on a machine of its own from the session branch as it is now: Mudbray and Mudsdale Ground/Steel, Iron Head by level at 28 (the owner's words of Jan 1, 2027), and whatever of the ticket's lists and tests names them (the exchange list by its script, the guardians' test).
