@@ -1,0 +1,62 @@
+{
+ "ticket": "TLS-312",
+ "slot": 3,
+ "from": "5b2c11d46acafc86dfdb6e26139eae60e2ecf32d",
+ "commit": "44499e7faa48de73ba94e9d285149288d24f5a19",
+ "summary": "STOPPED: DO NOT MERGE AS IT IS, it turns the check orchestrator-tests red. The ticket's change is built and committed: tests/gfx_check.py and tests/play/clip.py stand in the guard check-scripts and in the three rules their sibling scripts stand in (tools, the settings check, the orchestrator's tests); the floor test excepts these two files only; a new test pins what they ask; the reference page is made again. Each asks 6 of 20 checks, as anim_sheet.py and screens.py do. But test_pre_push.Routing.test_the_gate_the_check_scripts_and_the_test_folders_are_guarded, outside the ticket's paths, requires every file of check-scripts to be named by a check's command, and no command names these two (tools_check.py runs one and loads the other). It passes at the start commit and fails twice with the change. Proposed fix, for a ticket whose paths hold agents/orchestrator/tests/test_pre_push.py: leave exactly these two names out of that test's loop over check-scripts and assert that both are in the guard. Tried in a scratch copy, not committed: the 15 tests of test_pre_push.Routing pass with it. That file is under the guard test-folders, and the change loosens a test of the gate, so whether it is covered by the owner's yes is the orchestrator's to judge. In a shallow clone: gfx_check.py ends with 3 where a generator needs old commits and compares nothing for it, and the test of it in tools_check skips, so the check tools that these entries ask for passes there without proving the game's screens; the tests on made-up generators still run. This run was in a full clone.",
+ "checks": [
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_routing",
+   "exit_code": 0,
+   "result": "Ran 32 tests, OK (the new test failed for both scripts before the table change)"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_reference",
+   "exit_code": 1,
+   "result": "Ran 128 tests, FAILED (failures=2): no guard names tests/gfx_check.py / tests/play/clip.py not raised"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_build_parts test_check_config test_ci test_gate_parts test_scheduler",
+   "exit_code": 0,
+   "result": "Ran 265 tests, OK"
+  },
+  {
+   "command": "cd tests && python3 -m unittest tools_check.GeneratedScreens tools_check.Clip",
+   "exit_code": 0,
+   "result": "Ran 14 tests, OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "0 faults"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "239 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 agents/orchestrator/pre_push.py --list --base <commit>, in a scratch worktree, for a change of tests/gfx_check.py alone and of tests/play/clip.py alone",
+   "exit_code": 0,
+   "result": "each: 6 of 20 checks (docs, evidence, tickets, config, orchestrator-tests, tools) and guard check-scripts"
+  },
+  {
+   "command": "test_routing's floor test with a third unknown file (.mcp.json) put into a rule, in a scratch worktree",
+   "exit_code": 1,
+   "result": "FAILED (failures=1): 1 files ask for fewer checks, as it must"
+  }
+ ],
+ "review": {
+  "verdict": "not-reviewed",
+  "commit": null,
+  "fix_rounds": 0,
+  "findings": []
+ },
+ "not_done": "Stopped at step 6: the ticket cannot be done inside its paths (see summary), so step 7 was not run and no reviewer has read the commit. Not run: all of tools_check.py, all twenty checks. Outside the paths and now short of a name: the row of docs/WORKFLOWS.md, 'Which checks for which change', that lists what asks for tools_check.py names clip.py but not tests/gfx_check.py.",
+ "minutes": 11
+}
