@@ -1,13 +1,23 @@
 #!/bin/sh
 # Before a push to dev or master: it must be a fast-forward, and every check the change needs must have a passing
 # record in the pushed commit (agents/orchestrator/pre_push.py). Installed with: git config core.hooksPath .githooks
+# On a builder's machine (the setting monotype.buildSlot, or a branch claude/build-slot-N checked out) every push is
+# asked about, and only its own branch goes through (agents/orchestrator/BUILDER.md).
 # This runs on the machine that pushes. It is not GitHub's branch protection, and `git push --no-verify` skips it.
 status=0
+builder=
+git config --get-all monotype.buildSlot >/dev/null 2>&1
+[ $? -eq 1 ] || builder=yes  # 1: the setting is not there; any other answer is asked about
+case "$(git symbolic-ref --quiet HEAD)" in
+    refs/heads/claude/build-slot-*) builder=yes ;;
+esac
 while read -r local_ref local_sha remote_ref remote_sha; do
     case "$remote_ref" in
-        refs/heads/dev|refs/heads/master)
-            python3 "$(git rev-parse --show-toplevel)/agents/orchestrator/pre_push.py" --gate "$remote_sha" "$local_sha" --ref "$remote_ref" --remote "$1" || status=1
-            ;;
+        refs/heads/dev|refs/heads/master) asked=yes ;;
+        *) asked=$builder ;;
     esac
+    if [ -n "$asked" ]; then
+        python3 "$(git rev-parse --show-toplevel)/agents/orchestrator/pre_push.py" --gate "$remote_sha" "$local_sha" --ref "$remote_ref" --remote "$1" || status=1
+    fi
 done
 exit $status

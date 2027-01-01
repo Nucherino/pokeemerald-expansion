@@ -40,8 +40,9 @@ what the script cannot see is a hand that sets a running job's state to done or 
   the JSON text of its kind, where, command, commit, rom_sha1, round, builds_on (an absent one as null) and the
   yes's `until`, keys sorted, with no space, in ASCII (digest_of). `add` refuses a yes that already holds another
   digest. A job whose digest is not the entry's is held. Some kinds need the owner's own yes for each job
-  (job_auth.needs_own_yes: a simulator's job, a job that starts players, a job with model sessions): a yes of such
-  a job without a digest is held too. A yes of any other kind, a script-only check, without one is taken as it is;
+  (job_auth.needs_own_yes: a simulator's job, a job that starts players, a job with model sessions but for a builder's
+  machine): a yes of such a job without a digest is held too. A yes of any other kind, a script-only check or a
+  builder's machine, without one is taken as it is;
 - a yes has a last day, `until`: of an own-yes kind it must be given, of the others it may be. It is a day from
   the yes's own date to job_auth.MOST_DAYS after it, and from the first moment after it (UTC) the job is held;
 - a yes in the queue is the orchestrator's record of the owner's words: the script cannot know who said them. The
@@ -55,8 +56,12 @@ what the script cannot see is a hand that sets a running job's state to done or 
   and its kind, and without one it is held. So is one slot more than its part allows, and a job planned or started
   after its part's last moment, with the limit. An entry that is not whole is a fault of the settings. An approval
   without `covers` covers nothing. A job that runs already is not stopped by it;
+- beside the two stands `builders`: the owner's standing yes for builders' machines (job_auth.builds: the kind
+  `ticket-build`, a session's own work), with its kinds, its number of slots, its last moment or `no end day`, and the
+  owner's dated yes. Such a job runs on a slot alone, and no entry of `rounds` may name its kind;
 - a part's slots in use are those held by jobs that fall under it: a round's do not count for the checks, nor theirs
-  for a round. A slot whose job falls under no part, or whose entry is not whole, counts for every part;
+  for a round. The checks' and the builders' are one pool: each job of either counts the slots of both, against the
+  smaller of the two numbers. A slot whose job falls under no part, or whose entry is not whole, counts for every part;
 - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit: an ancestor of
   refs/remotes/origin/dev, GitHub's `dev` as this checkout last fetched or pushed it (the local branch may hold
   merges that no machine can see; this script runs no fetch, though in a partial clone git itself fetches a commit
@@ -289,13 +294,15 @@ def settings_fault(settings) -> str:
         if job_auth.needs_own_yes(name, kind) and (type(kind.get("retries")) is not int or kind["retries"] != 0):
             return (f"{where}: the kind {name} has retries {kind.get('retries')!r}, and a kind whose every job needs the "
                     "owner's own yes has 0: a failed job of a kind that needs the owner's own yes waits for the owner")
+        if name in job_auth.BUILD_KINDS and (type(kind.get("retries")) is not int or kind["retries"] != 0):
+            return f"{where}: the kind {name} has retries {kind.get('retries')!r}, and a builder's machine has 0: a failed build is started again on the orchestrator's word alone"
     retired = settings.get("retired_profiles", [])  # left out: nothing is retired. A text or a mapping would retire nothing too
     if not isinstance(retired, list) or not all(isinstance(name, str) for name in retired):
         return f"{where}: retired_profiles is not a list of names"
     spending = settings.get("spending")
     if isinstance(spending, dict):
         why = job_auth.covers_fault(spending["covers"], kinds) if spending.get("covers") is not None else ""  # without covers it is no fault: it covers nothing
-        if why := why or job_auth.rounds_fault(spending, kinds, pool["slots"]):
+        if why := why or job_auth.rounds_fault(spending, kinds, pool["slots"]) or job_auth.builders_fault(spending, kinds):
             return f"{where}: {why}"
     return ""
 
@@ -440,6 +447,8 @@ class Queue:
             return f"'{job.get('state')}' is not a state of a job"
         if type(job.get("tries")) is not int or not 0 <= job["tries"] <= MOST_TRIES:
             return f"its tries are not a number from 0 to {MOST_TRIES}"
+        if job["kind"] in job_auth.BUILD_KINDS and job["where"] != "pool":
+            return f"a {job['kind']} job is a machine of its own (where: pool): a builder on the orchestrator's machine is no job of the queue"
         slot = job.get("slot")
         if slot is not None and (type(slot) is not int or not 1 <= slot <= pool["slots"] or job["where"] != "pool"):
             return "its slot is not one of the pool's slots, or it has a slot and runs here"
@@ -515,11 +524,15 @@ class Queue:
             own_slot = job.get("slot") if job.get("state") in ("assigned", "running") else None
             others = [other for slot, other in (self.holders() if taken is None else taken).items() if slot != own_slot]
             part = self.part(job)
-            counted = [other for other in others if other is None or self.part(other) in (None, part)]
-            if len(counted) >= part["machines"]:
-                whose, where = ("", "spending.covers.machines") if part is self.settings["spending"]["covers"] else (f" for the round {job['round']}", "spending.rounds")
+            spending = self.settings["spending"]
+            pool = job_auth.one_pool(spending)
+            together = pool if any(one is part for one in pool) else [part]  # the checks' machines and the builders' are one pool
+            counted = [other for other in others if other is None or (its := self.part(other)) is None or any(one is its for one in together)]
+            if len(counted) >= (most := min(one["machines"] for one in together)):
+                whose, where = (("", "spending.covers.machines") if part is spending["covers"] else (f" for the round {job['round']}", "spending.rounds") if part is not spending.get("builders")
+                                else (" for builders and checks together", "spending.builders.machines"))
                 count = f"{len(counted)} pool slots are in use" + (" that count for it" if len(counted) < len(others) else "")
-                return f"the spending approval covers {part['machines']} machines at once{whose}, and {count} ({where})"
+                return f"the spending approval covers {most} machines at once{whose}, and {count} ({where})"
             if self.ask_dev and (other := not_a_commit(job["commit"])):
                 return other
             lacks = not_on_dev(job["commit"]) if self.ask_dev and kind.get("commit") != "any" else ""  # as run_job.py asks on the machine
@@ -677,8 +690,11 @@ class Queue:
             taken[slot] = job
             idle_now += self.is_idle(job)
             brief = "CHECKER.md" if job["kind"] == "gate-part" else "WORKER.md"  # a check machine is kept, and publishes in its own way
+            line = f"the line `python3 agents/orchestrator/run_job.py {job['id']} --slot {slot}`"
+            if job["kind"] in job_auth.BUILD_KINDS:  # a session's own work: no line to run, and its branch holds its report
+                brief, line = "BUILDER.md", f"its words (TICKET, FROM, COMMIT {job['commit']}, SLOT {slot}, BRANCH claude/build-slot-{slot})"
             orders.append(f"START: slot {slot} takes {job['id']} ({job['kind']}) at commit {job['commit'][:10]}: a session with the brief "
-                          f"agents/orchestrator/{brief} and the line `python3 agents/orchestrator/run_job.py {job['id']} --slot {slot}`.")
+                          f"agents/orchestrator/{brief} and {line}.")
             if record:
                 job.update(state="assigned", slot=slot, assigned=now)
                 job.setdefault("history", []).append(f"{now} assigned to slot {slot}")

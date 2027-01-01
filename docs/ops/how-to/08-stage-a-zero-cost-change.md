@@ -57,9 +57,9 @@ Start a short branch from a current `origin/dev`. Change only what `paths` names
 [`CLAUDE.md`](../../../CLAUDE.md), "Rules for changes": it says what a change brings with it (a test, a picture,
 its documents), which files are made by a script, and what never goes into the public repository.
 
-A coder gets a worktree instead, from the orchestrator ([assign a builder](04-assign-a-builder.md)). At most
-three coders work at once, and only on paths that do not overlap
-([the teams guide](../../../agents/teams/README.md), "A round").
+A coder gets a cloud machine of its own or a worktree instead, from the orchestrator
+([assign a builder](04-assign-a-builder.md)). At most five coders work at once on machines of their own, three on one
+machine, and only on paths that do not overlap ([the teams guide](../../../agents/teams/README.md), "A round").
 
 **Never rebuild the ROM while a simulation, a story check or a player runs.** Before any `make`:
 

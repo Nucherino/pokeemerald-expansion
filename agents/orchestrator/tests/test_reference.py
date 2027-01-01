@@ -316,6 +316,16 @@ class Reference(unittest.TestCase):
         page, file = "queue-and-locks.md", "agents/config/resources.yaml"
         self.assertIn("\nNo paid round is recorded (`spending.rounds`).\n", self.written()[page])
         self.assert_changes(page, file, 'until: "2026-12-31T19:00:00Z"', "until: no end day", "| Until | no end day |")
+        self.assertIn("\nNo builder's machine is covered (`spending.builders`).\n", self.written()[page])
+        self.assert_changes(page, file, "machine:\n", """  builders:
+    kinds: [ticket-build]
+    machines: 5
+    until: no end day
+    approved_on: "2027-01-01"
+    owner_words: "Words that stay in the settings."
+machine:
+""", "| Pool slots at once, the checks' counted in them | 5 |")
+        self.assertNotIn("No builder's machine", self.written()[page])
         self.assert_changes(page, file, "machine:\n", """  rounds:
     - round: r9
       kinds: [sim-share, idle-sim]

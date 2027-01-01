@@ -4,7 +4,7 @@
 %%{init: {"flowchart": {"wrappingWidth": 330}}}%%
 flowchart TD
     OWN["owner: a dated yes<br/>(guide 14)"] --> ORC["orchestrator<br/>records it (writes)"]
-    ORC --> SP["spending approval:<br/>covers script-only checks,<br/>5 pool slots, no end day.<br/>Paid rounds: none"]
+    ORC --> SP["spending approval:<br/>covers script-only checks<br/>and builders' machines,<br/>5 pool slots, no end day.<br/>Paid rounds: none"]
     G141["guard approvals (TLS-141):<br/>a push that changes one of<br/>its files needs a second<br/>party's word"] -->|"guards"| SP
     ORC --> LIST["authorized jobs file:<br/>EMPTY (Dec 30)"]
     ORC --> Q["the queue:<br/>queue.json<br/>(guide 07)"]
@@ -55,9 +55,11 @@ gate. A session whose own mode does not ask can still run a command, the play li
 `check_config.py` (rule `unasked`) faults one, and changing the file needs the owner's yes. [UNVERIFIED]: how the
 product applies the settings and a session's mode; the repository cannot show it.
 
-**Today.** This checkout holds the approval and the settings as the picture draws them. The approval has two parts.
+**Today.** This checkout holds the approval and the settings as the picture draws them. The approval has three parts.
 `spending.covers` names seven script-only kinds of job (`script-check`, `build`, `unit-tests`, `smoke`,
-`play-checks`, `story-check`, `gate-part`), five pool slots at once and `no end day`. `spending.rounds` holds the
+`play-checks`, `story-check`, `gate-part`), five pool slots at once and `no end day`. `spending.builders` is the
+owner's standing yes of Jan 1, 2027 for builders' machines (`ticket-build`), in the same five slots, also with `no end
+day`; each such job's entry still carries that dated yes. `spending.rounds` holds the
 paid rounds, each with its own kinds, machines and last moment, and none is recorded. So no players are covered, and
 `sim-share`, the simulator's job kind, is not covered either. Every simulator job and every players' job also needs
 a dated yes of its own: a simulator job's in its queue entry; a players' job's in the authorized jobs file
@@ -75,11 +77,12 @@ jobs ([escalate owner-gated work](../how-to/14-escalate-owner-gated-work.md)). T
 
 **Who writes.** A yes, a list entry and the approval are the orchestrator's, and only on the owner's word.
 `run_job.py` runs a job and writes its record: a machine under its brief (`agents/orchestrator/WORKER.md`,
-`agents/orchestrator/CHECKER.md`) or the orchestrator. Never type the play line to try it: an authorized job starts
+`agents/orchestrator/CHECKER.md`) or the orchestrator. A builder's machine (`agents/orchestrator/BUILDER.md`) runs none:
+its job has no command. Never type the play line to try it: an authorized job starts
 paid players. The whole list of who must say yes to what is in [who must say yes](../reference/approvals.md).
 
 **What the scripts hold, and what only a rule holds.** A job of a kind that needs the owner's own yes (players, a
-simulator that runs emulators, model sessions: `job_auth.py`, `needs_own_yes`) is held without a dated yes in its
+simulator that runs emulators, model sessions but for a builder's machine: `job_auth.py`, `needs_own_yes`) is held without a dated yes in its
 queue entry. `add` writes into that yes a digest of the job (kind, place, command, commit, ROM, round, the files it
 builds on, last day), so an entry in which one of these was changed afterwards is held (`scheduler.py`,
 `yes_fault`), and so is a yes past its last day. Such a kind has `retries: 0`: a failed job is not tried again by
@@ -150,7 +153,7 @@ two `fleet.sh play` rules. At `d5928b57` the first printed `approved: false` and
 | a session | run_job.py | runs the queue's command; whether it asks is the mode's [UNVERIFIED] | `run_job.py`, first lines |
 | run_job.py | queued, not held | checks the job first: it waits here, or is assigned to that slot; this commit and ROM; with `--slot`, the kind's limits are `dev`'s, and a job whose kind does not say `commit: any` runs only on a commit `dev` holds | `run_job.py`, `checked`, `this_checkout`, `same_limits`, `on_reviewed_commit` |
 | the queue | queued, not held | `--slot` reads the queue from `dev`, `--here` this checkout's; a yes for another job than the entry, or one that has ended, holds it | `run_job.py`, `on_dev`, `main`; `job_auth.py`, `BRANCH = "dev"`; `scheduler.py`, `held` (`yes_fault`) |
-| spending approval | queued, not held | a paid job is held with no approval, or with none that covers it (`covers` for the kinds it names, else its round's entry) before that part's last moment (`no end day` has none); with `--slot` the approval is `dev`'s; a players job gets no pool slot while `pool.players_run_measured` is not true | `scheduler.py`, `held` (`spending_ok`); `job_auth.py`, `part_of`, `endless`; `run_job.py`, `on_dev` |
+| spending approval | queued, not held | a paid job is held with no approval, or with none that covers it (`covers` for the kinds it names, `builders` for a builder's machine, else its round's entry) before that part's last moment (`no end day` has none); with `--slot` the approval is `dev`'s; a players job gets no pool slot while `pool.players_run_measured` is not true | `scheduler.py`, `held` (`spending_ok`); `job_auth.py`, `part_of`, `endless`; `run_job.py`, `on_dev` |
 | queued, not held | does not run | exit code 3 with one line | `run_job.py`, `REFUSED` |
 | queued, not held | the job's command | runs through the locks | `run_job.py`, `run` |
 | the job's command | fleet.sh play | a players job's command is the play line, and its `JOB=` names no job but the entry's own | `agents/config/resources.yaml`, `job_kinds`, `targeted-play`, `fleet-share`; `scheduler.py`, `command_fault` |

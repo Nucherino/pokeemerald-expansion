@@ -37,6 +37,7 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 |---|---|
 | `pre_push.py` | the checks a change needs, their runs and records, and the gate the push hook asks |
 | `gate_parts.py` | one check on several machines: plans the queue's jobs, publishes a machine's records, collects them |
+| `build_parts.py` | builders on machines of their own: publishes a machine's commits with its report, lists what the machines' branches hold, merges the accepted ones into a landing branch and stops at a conflict |
 | `scheduler.py` | the queue: which waiting job may go to which slot, what is held and why; it decides and records |
 | `sim_jobs.py` | the planner's `sim.py` lines as a plan of `sim-share` jobs for `scheduler.py add`; it starts nothing. By the owner's rule every simulation is a job of the queue: `docs/WORKFLOWS.md`, "Balance" |
 | `run_job.py` | runs one job of the queue on a machine, after checking that it is the queue's and of this commit and ROM |
@@ -59,5 +60,6 @@ check machine after all takes a new plan with new jobs, a new merge commit and e
 | `authorized_jobs.json` | the play jobs the owner approved (`scheduler.py authorize` writes it) |
 | `WORKER.md` | the brief of a pool machine that runs one job |
 | `CHECKER.md` | the brief of a check machine that is kept for several parts of a check |
+| `BUILDER.md` | the brief of a builder's machine: one ticket, its tests, its reviewer, one branch |
 | `workflows/` | `proposal-round.js`, for the orchestrator's Workflow tool, runs one step of a proposal round; `after_accept.py` (with `merge_ticket.py` and `diff_check.py`) takes a ticket from its reviewer's accept to `review`, and from QA's `ready` to `complete`; `sets_check.py` checks the two sets of documents ([its guide](workflows/README.md)) |
 | `tests/` | their tests: `python3 -m unittest discover -s agents/orchestrator/tests` |

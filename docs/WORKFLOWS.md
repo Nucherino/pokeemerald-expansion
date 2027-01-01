@@ -246,6 +246,73 @@ session is gone or after the 150 minutes, a candidate that is given up, and what
 and in `CHECKER.md`. For the scripts, and for what the orchestrator runs in these cases, the only tests are with
 made-up repositories; the brief's changed sentences have not been tried.
 
+**Builders on machines of their own.** The standard for building tickets (the owner's standing yes of Jan 1, 2027):
+each builder on a cloud machine of its own, five at once at most, in one pool of five with the check machines. The
+order, for one machine or five (`agents/orchestrator/build_parts.py`; the words TICKET, FROM, COMMIT, SLOT and BRANCH
+are those of `agents/orchestrator/BUILDER.md`; BRANCH is `claude/build-slot-SLOT`):
+
+1. The tickets are `approved`, no two of them share a path, each names its builder and is moved to `implementing`,
+   and that is committed: a machine reads the ticket as COMMIT has it, and its `paths` are what the machine may
+   change. FROM is pushed, and COMMIT, its last commit, holds `BUILDER.md` and the hook. One COMMIT for all machines
+   of a batch.
+2. Each ticket gets an entry in a plan for `python3 agents/orchestrator/scheduler.py add PLAN.json`:
+
+   ```json
+   {"jobs": [{"id": "build-tls-400", "kind": "ticket-build", "where": "pool", "commit": "COMMIT", "rom_sha1": "ROM",
+              "command": [], "key": "ticket-build TLS-400 from COMMIT",
+              "owner_yes": {"date": "2027-01-01", "words": "the owner's words, copied from spending.builders"}}]}
+   ```
+
+   (ROM: the sha1 of the ROM built for COMMIT; the queue asks every job for it, and a builder's machine does not
+   compare it.) Then `python3 agents/orchestrator/scheduler.py plan` prints a START line for each machine that may
+   start, with its SLOT, and holds the rest. The machine does not read the queue, so nothing has to be on `dev` for it.
+3. The branch of a slot may hold an earlier ticket: `git ls-remote origin "refs/heads/claude/build-slot-*"`. A machine
+   refuses to build over commits that COMMIT does not hold. Merge such a branch first, or delete it once nothing on it
+   is wanted.
+4. For each START line the orchestrator starts one fresh session with the brief `agents/orchestrator/BUILDER.md` and
+   its words, and records `python3 agents/orchestrator/scheduler.py event started --job ID`. The session is started
+   with the model and effort of the coder's seat, or of the senior coder's for a ticket of size `hard` or a second try
+   (the message then says that it is one), as `agents/config/models.yaml` holds them; the machine reads that seat's
+   role file, `.claude/agents/coder.md` or `.claude/agents/senior-coder.md`. The pool counts slots, not live sessions:
+   a check machine's session that was kept after its job is ended by the orchestrator before a builder takes its slot.
+   The machine builds, runs
+   the ticket's own tests, has a second agent review the change, and publishes its branch: its commits and, last, the
+   report. It sends no message. From 30 minutes on `plan` prints `LOOK: ... has sent no 'still running' file ...` for
+   each: that is expected, a builder's machine sends none. Look at the session's state a few minutes after its message
+   and now and then: one that waits for a person's approval does not go on by itself.
+5. `git fetch --prune origin "+refs/heads/claude/build-slot-*:refs/remotes/origin/claude/build-slot-*"`, then
+   `python3 agents/orchestrator/build_parts.py list`. For each branch: the ticket, the reviewer's verdict, the checks
+   with their exit codes, the findings, what was not done and the minutes; or `NOT PUBLISHED` with the reason (also
+   when the report's `from` is on no fetched branch but a builder's own: fetch FROM too where it is not here). Exit
+   code 1 when one of them is not published whole.
+6. The orchestrator reads each change (`git diff COMMIT...origin/claude/build-slot-SLOT`, and `git log --stat
+   COMMIT..origin/claude/build-slot-SLOT` for what one commit added and a later one removed: both go into the history)
+   and decides. On the landing branch, checked out here with nothing uncommitted: `python3
+   agents/orchestrator/build_parts.py merge --into LANDING origin/claude/build-slot-2 origin/claude/build-slot-1 ...`,
+   the accepted ones in the order they are to go in. It reads all of them first and merges none when one has no whole
+   report, no `accept`, or has a commit that changes a file that is not its ticket's, also when a later commit takes
+   that back. At a conflict it names the files, undoes that one merge and stops with exit code 1; what went in before
+   stays. `merge` does not read the report's checks: the orchestrator reads `list` first and does not merge a work
+   whose report shows a failed check. Put the conflict right by hand (`git merge`), or leave that ticket out. It pushes nothing and does not merge
+   into `dev` or `master`.
+7. The orchestrator ends each session, after it has read its usage for the round's row, and then records
+   `python3 agents/orchestrator/scheduler.py event done --job ID --session-ended` (or `failed` with `--reason`). That
+   frees the slot for the next ticket or a check machine. Each report's log lines go into the tickets, which move on
+   here.
+8. The whole suite runs once for the batch, QA is a third agent on the merged batch, and the landing follows as
+   above. The reports stay in the folder `builds` of `agents/results/`, one file for a ticket and its COMMIT
+   (TICKET.from-XXXXXXXX.json); once `dev` holds one, it is a stored result.
+
+The first run is one machine with one small ticket, then five. No script holds that order: it is the orchestrator's.
+Nothing of this has run on a real machine yet (Jan 1, 2027); the scripts are tested with made-up repositories
+(`agents/orchestrator/tests/test_build_parts.py`), and the kind's 240 minutes are an estimate.
+
+On a builder's machine the hook asks about every push and lets one branch through, its own, new commits only: every
+other branch, a tag, a deletion and a push that is no fast-forward are refused, whatever records the commit holds. It
+knows such a machine by git's setting `monotype.buildSlot` (step 1 of the brief) or by a branch `claude/build-slot-N`
+that is checked out; where the two disagree nothing goes. A check machine has no such setting: what holds it is its
+brief, `gate_parts.py publish`, which takes only the slot's own branch, and the gate before `dev` and `master`.
+
 Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same script (`--gate`):
 - the push must be a fast-forward, and every needed check must have a passing record in the pushed commit;
 - a change is judged by two tables, the one it brings and the one the branch already has: a commit cannot empty
@@ -857,7 +924,7 @@ plans. The file starts nothing.
     machine one queued job runs at a time, in that order, so here a test waits for a simulation that already runs;
   - a job that does not run here, has model sessions, or is of the simulator is held without the owner's dated yes,
     and one that does not run here or has model sessions also unless the recorded spending approval covers it. The
-    approval has two parts. `spending.covers` names kinds of job, a number of pool slots at once and a last moment,
+    approval has three parts. `spending.covers` names kinds of job, a number of pool slots at once and a last moment,
     or the words `no end day`. Today it names `script-check`, `build`, `unit-tests`, `smoke`, `play-checks`,
     `story-check` and `gate-part` (one part of a check, through `pre_push.py`), on five slots with no end day. The
     kinds are the script-only checks that the approval covered before it lost its end day (the owner's O16, and O66
@@ -866,7 +933,13 @@ plans. The file starts nothing.
     `no end day` may stand only beside a script-only check that is no simulator's kind (even one without emulators)
     and no idle work, starts no players, leaves no `detached` programs and has a command: beside any other kind it
     is a fault of the settings. Those seven pass, and so would `fleet-check` and `picture-sheets`, which `covers`
-    does not name. `spending.rounds` is a list with one entry for each paid round the owner said yes to: `round`,
+    does not name. `spending.builders` is the owner's standing yes of Jan 1, 2027 for builders' machines: the kind
+    `ticket-build` alone, five slots, no end day, with the owner's words ("Which checks for which change", "Builders on
+    machines of their own"). Its slots and those of `covers` are one pool: a job of either is held while the two
+    together hold five (the smaller of the two numbers, should they differ). That kind has model sessions and still
+    asks no yes of its own for each job, the one exception; its entry carries the day and the words of the standing
+    yes. It runs on a slot alone, has no command, and an entry of `rounds` may not name it. Without `builders` such a
+    job is held, and a `builders` that is not whole is a fault of the settings. `spending.rounds` is a list with one entry for each paid round the owner said yes to: `round`,
     `kinds` that `covers` does not name, `machines` (1 to `pool.slots`), `until` (always a moment), `approved_on`
     and `owner_words`. None is recorded today. For a job that needs the approval, a kind in `covers` falls under
     `covers`, whatever the job's round; any other kind falls under the entry that names the job's round and that
@@ -887,8 +960,8 @@ plans. The file starts nothing.
     takes the approval from `dev`). A yes in the queue is the orchestrator's record of the owner's words; the
     script cannot know who said them;
   - some kinds need the owner's yes written into each job and tied to it: a simulator's (`sim-share`, `idle-sim`),
-    one that starts players and one with model sessions. Every other kind is a script-only check, whose yes need
-    not name the job (`fleet-check` is one, though it also runs a short simulation). `add` writes into a job's
+    one that starts players and one with model sessions, but for a builder's machine (`ticket-build`, above). Every
+    other kind is a script-only check, whose yes need not name the job (`fleet-check` is one, though it also runs a short simulation). `add` writes into a job's
     `owner_yes` a `digest` of the job the yes was given for: its kind, where, command, commit, ROM, round,
     `builds_on` and the yes's `until`. A job that no longer matches its digest is held, and so is a job of those
     first kinds whose yes has none: it is withdrawn and, with the owner's new yes, added again as a new entry (a
@@ -900,8 +973,9 @@ plans. The file starts nothing.
     day (UTC) the job is held; one that already runs is not stopped. So a standing yes of the owner ("Balance") is
     renewed at least that often; it is written into each job like any other, and the queue cannot tell it from a
     yes for that one job;
-  - a kind that needs its own yes has `retries: 0`, and the script refuses settings that give it one: such a
-    failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot too;
+  - a kind that needs its own yes has `retries: 0` (so has `ticket-build`), and the script refuses settings that give
+    it one: such a failed job waits for the owner. A script-only check keeps the retries its kind has, on a pool slot
+    too;
   - a job that starts players gets no pool slot while `pool.players_run_measured` in `resources.yaml` is not
     `true`. It is `false`: no players' run on a pool machine has been measured;
   - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit. For the queue,
@@ -991,7 +1065,8 @@ plans. The file starts nothing.
   `--here` all of it is this checkout's, nothing is compared, and `dev` is not asked about the commit. A second run
   of a job that already runs on the machine is refused and writes nothing. A pool machine's brief is
   `agents/orchestrator/WORKER.md`. The brief of a check machine that is kept for several parts of a check is
-  `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". The orchestrator
+  `agents/orchestrator/CHECKER.md`; the order of events is in "Which checks for which change". A builder's machine
+  (`agents/orchestrator/BUILDER.md`) runs no `run_job.py`: its job has no command. The orchestrator
   learns that a pool job has ended, or stopped early, from the branch the machine pushed, which holds the job's
   record, and from the machine's session: its state and what it last said (by `WORKER.md`, the branch's name among
   it). No message comes: `WORKER.md` has the machine send none. Where no record was pushed (the build failed, the

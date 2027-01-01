@@ -4,7 +4,7 @@ This page is written by `agents/orchestrator/reference.py` from `agents/config/r
 
 The live state: `python3 agents/orchestrator/scheduler.py status` and `python3 agents/orchestrator/locks.py status`.
 
-As of 2026-12-30.
+As of 2027-01-01.
 
 ## Kinds of job
 
@@ -23,6 +23,7 @@ As of 2026-12-30.
 | `build` | `blocking-test` | 0 | 4 | `story`, `sim`, `smoke`, `play-checks`, `players`, `pictures`, `unit-tests` | 30 | 1 | no | - | `any` | - | `make -j4` |
 | `script-check` | `blocking-test` | 0 | 1 | - | 20 | 1 | no | - | `any` | `everything` | `python3 tests/tools_check.py`; `python3 tests/docs_check.py`; `python3 tests/evidence_check.py`; `python3 agents/orchestrator/check_config.py`; `python3 agents/tickets/ticket.py check`; `python3 agents/sim/check_sets.py`; `python3 agents/sim/calibration/check.py`; `python3 app/dev_scripts/monotype_rich_palettes.py --check`; `python3 -m unittest discover -s agents/orchestrator/tests`; `python3 -m unittest discover -s agents/sim/calibration/tests`; `python3 -m unittest discover -s agents/sim/tests`; `python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py` |
 | `gate-part` | `blocking-test` | 0 | 4 | - | 150 | 0 | no | - | `any` | - | `python3 agents/orchestrator/pre_push.py --base` |
+| `ticket-build` | `ticket-test` | 0 | 4 | - | 240 | 0 | yes | - | `any` | - | - |
 | `idle-sim` | `idle-simulator` | 4 | 4 | `sim` | 120 | 0 | no | - | `on dev` | - | `uv run agents/sim/sim.py` |
 
 Commit: `any` lets a pool machine run the kind on a commit that `dev` does not hold yet, and `on dev` runs it only on a commit that `dev` holds (a kind without the setting is read as `on dev`).
@@ -91,6 +92,13 @@ One checkout holds a group for one job at a time.
 | Pool slots at once | 5 |
 | Until | no end day |
 | Marks, in weighted tokens | 150,000,000; 300,000,000; 450,000,000 |
+
+| Builders' machines (`builders`) | Value |
+| --- | --- |
+| Kinds of job | `ticket-build` |
+| Pool slots at once, the checks' counted in them | 5 |
+| Until | no end day |
+| The owner's yes of | 2027-01-01 |
 
 A job of any other kind is covered only by the entry that names its round and its kind.
 

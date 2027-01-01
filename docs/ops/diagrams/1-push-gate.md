@@ -17,7 +17,11 @@ flowchart TD
     J -->|"no"| KO["record: failed (beside a<br/>committed one: NAME.run-2.json)<br/>later tiers do not run (guide 12)"]
     J -->|"yes"| OK["record: passed<br/>COMMIT/NAME.json (beside a<br/>committed one: NAME.run-2.json)"]
     OK --> PU["commit the records,<br/>push (guide 10)"]
-    PU --> HK{"pre-push hook:<br/>to dev or<br/>master?"}
+    PU --> BM{"pre-push hook:<br/>from a builder's<br/>machine?"}
+    BM -->|"yes"| OWN{"new commits on<br/>its own branch,<br/>and nothing else?"}
+    OWN -->|"yes"| SENT
+    OWN -->|"no"| NO
+    BM -->|"no"| HK{"to dev or<br/>master?"}
     HK -->|"another branch"| NJ(["not judged"])
     HK -->|"yes"| G1{"no deletion, and<br/>the table is whole,<br/>in the commit and<br/>as checked out?"}
     G1 -->|"yes"| G2{"master:<br/>allowed, and<br/>already on dev?"}
@@ -42,7 +46,10 @@ given; that rebuild writes no record. So a second run can rebuild the ROM: look 
 ([guide 10](../how-to/10-run-the-push-gate.md), "Preconditions"). Where a check's entry names `parts` and an
 `equal` line, a pass also needs that line's count to be the number of words the run played: a part's share, or all
 of `parts` for a whole run. The lower half is what the hook asks at a push; there the change is counted from the
-commit the remote branch holds. Diamonds are questions, and any "no" refuses the push. A deletion, a table fault or
+commit the remote branch holds. On a builder's machine (`agents/orchestrator/BUILDER.md`) the hook asks about every
+push, to any branch or tag, and only new commits on that machine's own branch, `claude/build-slot-N`, go through; no
+record is asked for there, and none opens `dev` or `master`. Everywhere else only a push to `dev` or `master` is
+judged. Diamonds are questions; from "no deletion" on, any "no" refuses the push. A deletion, a table fault or
 a push that is not a fast-forward ends the questions at once. The other problems are printed together, one `no push
 to` line each. Records count for the pushed commit, or for an earlier one when only records were added since. The
 hook is this machine's: it is not GitHub's branch protection.
@@ -69,8 +76,12 @@ In this table `pre_push.py` is `agents/orchestrator/pre_push.py`, and "routing" 
 | exit code, pass line, equal counts | record: passed | a pass, stored; beside a committed record it is NAME.run-2.json | `pre_push.py`, `write_record` |
 | record: passed | commit the records, push | records travel with the push | `pre_push.py`, `run`, `covered` |
 | commit, push | pre-push hook | Git asks the hook | `.githooks/pre-push` |
-| pre-push hook | not judged | only `dev` and `master` are asked | `.githooks/pre-push` |
-| pre-push hook | no deletion | the hook asks `--gate` | `.githooks/pre-push`; `pre_push.py`, `gate` |
+| from a builder's machine | its own branch | git's setting `monotype.buildSlot`, or a branch `claude/build-slot-N` checked out: every push is asked about | `.githooks/pre-push`; `pre_push.py`, `build_branch` |
+| its own branch | the push goes on | new commits on `claude/build-slot-N` | `pre_push.py`, `builder_fault` |
+| its own branch | push refused | another branch or a tag, a deletion, no fast-forward, or a slot that cannot be told | `pre_push.py`, `builder_fault` |
+| from a builder's machine | to dev or master | any other checkout | `.githooks/pre-push` |
+| to dev or master | not judged | from any other checkout only `dev` and `master` are asked | `.githooks/pre-push` |
+| to dev or master | no deletion | the hook asks `--gate` | `.githooks/pre-push`; `pre_push.py`, `gate` |
 | no deletion | master: allowed | next question | `pre_push.py`, `gate` |
 | master: allowed | a fast-forward | next question | `pre_push.py`, `gate` |
 | a fast-forward | a record for this commit | next question | `pre_push.py`, `gate` |

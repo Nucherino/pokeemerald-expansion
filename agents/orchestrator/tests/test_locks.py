@@ -1229,6 +1229,9 @@ class Settings(unittest.TestCase):
         self.assertEqual(sorted(covers["kinds"]), ["build", "gate-part", "play-checks", "script-check", "smoke", "story-check", "unit-tests"])
         self.assertEqual(set(covers["kinds"]) & {"targeted-play", "fleet-share", "fleet-check", "sim-share", "idle-sim"}, set())  # no players kind and no simulator kind
         self.assertEqual((covers["machines"], covers["until"], s["spending"].get("rounds")), (5, "no end day", None))
+        # the owner's standing yes of Jan 1, 2027: five builders at once, in the five machines of the checks (TLS-307)
+        builders = s["spending"]["builders"]
+        self.assertEqual((builders["kinds"], builders["machines"], builders["until"], builders["approved_on"]), (["ticket-build"], covers["machines"], "no end day", "2027-01-01"))
         # the owner, Dec 30: "no automatic second try for paid jobs; a failed start comes back to me" (TLS-198): the two players kinds
         self.assertEqual((s["job_kinds"]["targeted-play"]["retries"], s["job_kinds"]["fleet-share"]["retries"]), (0, 0))
         self.assertEqual(s["priorities"], ["blocking-test", "ticket-test", "targeted-play", "balance-experiment", "full-fleet", "picture-inspection",
