@@ -23,8 +23,9 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - `retired_profiles` in the settings is a list of names, or left out; anything else is a fault of the settings, and
   the queue is not read with them (status, add, plan, event, replay);
 - a kind of job has only the keys that a script reads (KIND_KEYS), its `commit` is `any` or `on dev` and its `reads`
-  is `everything`, each where it has one; anything else is a fault of the settings to this command line (settings_fault).
-  run_job.py does not ask it this: a machine goes by what it reads itself;
+  is `everything`, each where it has one; anything else is a fault of the settings (settings_fault), and the queue is
+  not read with them (the same words of this command line). run_job.py does not ask it this: a machine goes by what
+  it reads itself. `authorize` reads no queue and asks only what the play line asks (job_auth.py);
 - a job whose history is not a list is held, and no event of it is recorded (`started`, `heartbeat`, `done`,
   `failed`, `slot-lost`, `withdrawn`): it is put right by hand;
 - the reason of `failed`, `slot-lost` and `withdrawn` is one line of printable text; in one that was written into the
@@ -981,7 +982,8 @@ def main(arguments: list[str] | None = None) -> int:
     args = parser.parse_args(arguments)
     try:
         settings = conf.load(REPO / "agents/config/resources.yaml")
-        if why := settings_fault(settings):
+        # authorize reads no queue: it asks of the settings what the play line will ask of `dev`'s, and no more
+        if args.word != "authorize" and (why := settings_fault(settings)):
             raise No(why)
         if args.word == "replay":
             print("\n".join(replay(json.loads(args.file.read_text()), settings)))
