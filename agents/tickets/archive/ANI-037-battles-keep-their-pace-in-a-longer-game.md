@@ -3,7 +3,7 @@ id: ANI-037
 team: animation
 owner_team: art
 title: Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/research/animation-weight-and-pace.md, "Read th
 depends_on: -
 paths: app/data/battle_anim_scripts.s, app/dev_scripts/monotype_mentor_text.py, app/src/monotype/data/mentor_text.h, tests/unit/monotype.c, tests/play/story_check.py, tests/play/anim_sheet.py
 assignee: coder-7
-reviewer: animation.reviewer-2
+reviewer: merge.reviewer
 tests: make -j4; make check -j4; python3 tests/tools_check.py; sheets of tests/play/anim_sheet.py before and after looked at
 tokens: 0
 ---
@@ -48,6 +48,7 @@ Step 2, the test that fails without the change: the story check finds the words 
 Step 3, the test that fails without the change: for each cut move the frame count the sheet prints is at or under the figure named in its ticket. The compare sheet of each has been looked at, Pika Papow's with Shock Wave's, the frames before and after are listed, and the tests "Move Animations don't leak" pass.
 
 ## Decided
+2027-01-01: complete. On dev since the tenth landing. The owner saw and heard the shortened moves and BATTLE SPEED FAST in clips with the game's sound on Jan 1, 2027 (a one-minute clip, not ten minutes of play): 'The clips look good both crit and fast pace have my approval.'
 
 
 ## Log
@@ -68,3 +69,6 @@ Step 3, the test that fails without the change: for each cut move the frame coun
 - 2027-01-01, orchestrator: a correction to coder-7's line above: the seconds in brackets are the orchestrator's arithmetic from the script's frames (frames / 59.73), not the builder's figures; the builder gave 2.75, 3.48, 4.49, 4.49, 4.89 s by each starting figure's own measure.
 - 2027-01-01, qa-release: verdict ready for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: QA of the batch at its tip: all 18 mentors name both options; the five clips are shorter by QA's own films (whole turn 363, 407, 431, 499, 493 frames before; 331, 363, 371, 443, 411 after); the leak tests pass. Step 3 is met by the shorter frame count, not by the sheet's whole-turn count; listening at FAST waits for the owner. Report: agents/work/ideas-1/reviews/qa-batch11.md
 - 2027-01-01, orchestrator: The owner, Jan 1, 2027, about 10:30 UTC, after six clips with the game's own sound (a critical hit plain, super effective and at BATTLE SPEED FAST; Flash Cannon at both speeds; a minute of battle at FAST): 'The clips look good both crit and fast pace have my approval.' The owner judged the pace from the one-minute clip; ten minutes of play at FAST were not listened to.
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer' (it was 'animation.reviewer-2').
+- 2027-01-01, merge.reviewer: verdict accept for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: The reviewed change read again in the merged state: the animation scripts, the generator, mentor_text.h, story_check.py and anim_sheet.py are the same at 75c4ea42 and 753649e2; the ticket's one unit test (the mentors name both speeds) is unchanged; the one reviewed test that differs, the TM counter's, was extended by BAL-037 and is not this ticket's. No build or test run: a reading.
+- 2027-01-01, the orchestrator: review to complete. On dev since the tenth landing. The owner saw and heard the shortened moves and BATTLE SPEED FAST in clips with the game's sound on Jan 1, 2027 (a one-minute clip, not ten minutes of play): 'The clips look good both crit and fast pace have my approval.'

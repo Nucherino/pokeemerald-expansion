@@ -3,7 +3,7 @@ id: ANI-036
 team: animation
 owner_team: art
 title: A critical hit can be seen and heard when it lands
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/audit/animation-2-grass-to-water.md, findings 1
 depends_on: -
 paths: app/src/monotype/feel.c, app/include/monotype.h, app/src/battle_move_resolution.c, tests/unit/monotype.c, docs/DESIGN.md
 assignee: coder-6
-reviewer: animation.reviewer
+reviewer: merge.reviewer
 tests: make -j4; make check -j4; uv run tests/play/smoke.py; clips at both battle speeds looked at
 tokens: 0
 ---
@@ -50,6 +50,7 @@ The test that fails without the change, in tests/unit/monotype.c: a counter besi
 The owner has seen and heard a clip of a critical hit, one with a super effective hit at once, and one at BATTLE SPEED FAST.
 
 ## Decided
+2027-01-01: complete. On dev since the tenth landing. The owner heard the sign in clips with the game's sound on Jan 1, 2027: 'The clips look good both crit and fast pace have my approval.'
 
 
 ## Log
@@ -69,3 +70,6 @@ The owner has seen and heard a clip of a critical hit, one with a super effectiv
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: QA of the batch at its tip: three of four sign tests fail without the call; the frame test fails when the chime is slowed and passes as built. The owner still has to see and hear the clips. Report: agents/work/ideas-1/reviews/qa-batch11.md
 - 2027-01-01, orchestrator: The owner, Jan 1, 2027, about 10:30 UTC, after six clips with the game's own sound (a critical hit plain, super effective and at BATTLE SPEED FAST; Flash Cannon at both speeds; a minute of battle at FAST): 'The clips look good both crit and fast pace have my approval.'
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer' (it was 'animation.reviewer').
+- 2027-01-01, merge.reviewer: verdict accept for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: The reviewed change read again in the merged state: feel.c, monotype.h and battle_move_resolution.c are the same at d4ed47f5 and 753649e2; the four tests of the critical hit's sign have the same names and bodies; every line the ticket added to the test file and to docs/DESIGN.md is there, and the later edits to DESIGN.md (Gyms, the tag battle's party screen) do not touch them. No build or test run: a reading.
+- 2027-01-01, the orchestrator: review to complete. On dev since the tenth landing. The owner heard the sign in clips with the game's sound on Jan 1, 2027: 'The clips look good both crit and fast pace have my approval.'

@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (454)
+## Complete (456)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -84,6 +84,8 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-235](archive/TLS-235-a-round-s-manifest-counts-its-caretakers.md) | tools | engineering | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session | normal | 2 | normal |  | coder-195 | code-reviewer |
 | [TLS-246](archive/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 2 | small |  | coder | code-reviewer |
 | [TXT-035](archive/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small | **yes** 2026-12-31 | coder-3 | code-reviewer |
+| [ANI-036](archive/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 | coder-6 | merge.reviewer |
+| [ANI-037](archive/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 | coder-7 | merge.reviewer |
 | [BAL-037](archive/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 | merge.reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |

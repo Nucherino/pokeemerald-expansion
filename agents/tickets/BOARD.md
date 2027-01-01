@@ -2,12 +2,10 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (5)
+## Review (3)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [ANI-036](open/ANI-036-a-critical-hit-can-be-seen-and-heard-whe.md) | animation | art | A critical hit can be seen and heard when it lands | normal | 1 | small | **yes** 2026-12-31 | coder-6 | animation.reviewer |
-| [ANI-037](open/ANI-037-battles-keep-their-pace-in-a-longer-game.md) | animation | art | Battles keep their pace in a longer game: the fast setting is checked and shown early, and five long clips are cut | normal | 1 | normal | **yes** 2026-12-31 | coder-7 | animation.reviewer-2 |
 | [TLS-264](open/TLS-264-a-play-round-asks-the-questions-its-idea.md) | tools | player-experience | A play round asks the questions its idea round left open | normal | 1 | normal | **yes** 2026-12-31 | coder | code-reviewer |
 | [TLS-306](open/TLS-306-the-unit-test-file-of-the-hack-is-split.md) | tools | engineering | The unit-test file of the hack is split by area, so that tickets stop sharing it | normal | 1 | small | **yes** 2027-01-01 | coder-10 | tools.reviewer-3 |
 | [TLS-307](open/TLS-307-builders-work-on-cloud-machines-of-their.md) | tools | engineering | Builders work on cloud machines of their own, five at once from the pool the check machines use | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-1 | tools.reviewer-2 |
@@ -128,5 +126,5 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 ## Closed
 
-- Complete: 454, in [CLOSED.md](CLOSED.md)
+- Complete: 456, in [CLOSED.md](CLOSED.md)
 - Rejected: 22, in [CLOSED.md](CLOSED.md)
