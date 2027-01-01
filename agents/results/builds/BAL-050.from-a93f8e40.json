@@ -1,0 +1,78 @@
+{
+ "ticket": "BAL-050",
+ "slot": 1,
+ "from": "a93f8e40903aa19adbd6b129d7c474c9a019fe73",
+ "commit": "606703fc54ebbe3586f9ae0bd7b47ab48489a872",
+ "summary": "177 additions in all_learnables.json: the list's 187 less 10 Dragon Dance rows (Ekans, Arbok, Eelektrik, Eelektross, Aron, Lairon, Aggron, Dondozo, Clauncher, Clawitzer; Tynamo had none in the list). Draco Meteor is in; Lapras and Tropius keep Dragon Dance.\nList against the game at COMMIT: every type and every Has / Add / Not added entry agrees. The only difference is the paper's State column: what it calls decided is built. Nothing the list does not name was added. I see nothing missing under the list's rule.\nScripts: monotype_gym_tms.py changed gym_tms.h (committed; spare TMs only: Fighting gym 8, Electric 4 and 5, Psychic 8, Ice 6, Dark 8). monotype_exchange.py changed nothing. monotype_gym_advice.py rewrites gym_advice.h, identically with old and new learnsets, so the difference is older drift (BAL-048): its output was not kept.\nNo item or rule needed a code change. New: tests/unit/monotype/items.c, a move test in rules.c, a paragraph in docs/DESIGN.md.\n\nThe added moves, by learnset:\nEKANS, EELEKTRIK, ARON, LAIRON: BREAKING_SWIPE, DRAGON_CLAW, DRAGON_PULSE, OUTRAGE, DRACO_METEOR\nARBOK: DRAGON_CLAW, DRAGON_PULSE, OUTRAGE, DRACO_METEOR\nDONDOZO: BREAKING_SWIPE, DRAGON_PULSE, DRACO_METEOR\nCLAUNCHER, CLAWITZER: BREAKING_SWIPE, DRAGON_CLAW, OUTRAGE, DRACO_METEOR\nTYNAMO: DRAGON_CLAW\nEELEKTROSS, AGGRON, LAPRAS, TROPIUS: BREAKING_SWIPE, DRACO_METEOR\nSANDSHREW, SANDSLASH: IRON_HEAD, FLASH_CANNON, HEAVY_SLAM\nPHANPY, DONPHAN: METAL_CLAW, FLASH_CANNON\nFALINKS: FLASH_CANNON, HEAVY_SLAM\nMUDBRAY, MUDSDALE: FLASH_CANNON\nKRABBY, KINGLER, PALAFIN: SNOWSCAPE, ICE_FANG\nREMORAID, OCTILLERY, FINNEON, LUMINEON, BUIZEL, FLOATZEL: SNOWSCAPE\nARROKUDA: ICY_WIND, SNOWSCAPE, ICE_BEAM, BLIZZARD, ICICLE_CRASH\nBARRASKEWDA: ICY_WIND, SNOWSCAPE, ICICLE_CRASH\nFINIZEN: SNOWSCAPE, ICE_FANG, ICE_PUNCH\nCUBONE, MAROWAK: FLAME_CHARGE, WILL_O_WISP, OVERHEAT\nSNUBBULL, GRANBULL: FLAME_CHARGE, WILL_O_WISP\nPORYGON, PORYGON2, PORYGON_Z: VOLT_SWITCH, ELECTRIC_TERRAIN, WILD_CHARGE\nKLINK, KLANG: THUNDER, ELECTRIC_TERRAIN\nELGYEM, BEHEEYEM: VOLT_SWITCH, THUNDER, ELECTRIC_TERRAIN, WILD_CHARGE\nZANGOOSE: STRUGGLE_BUG, BUG_BITE\nFOMANTIS, LURANTIS: STRUGGLE_BUG, BUG_BUZZ\nCHERUBI: PLAY_ROUGH, MISTY_TERRAIN\nCHERRIM: MISTY_TERRAIN\nGOSSIFLEUR, ELDEGOSS: DRAINING_KISS, DAZZLING_GLEAM, PLAY_ROUGH, MISTY_TERRAIN\nALOMOMOLA: DRAINING_KISS, DAZZLING_GLEAM\nPANSAGE, SIMISAGE, PANPOUR, SIMIPOUR: BULK_UP, DRAIN_PUNCH, CLOSE_COMBAT, COUNTER\nPATRAT: SNARL, THIEF, TAUNT, KNOCK_OFF, DARK_PULSE\nWATCHOG: SNARL, THIEF, TAUNT, DARK_PULSE\nYUNGOOS: SNARL, KNOCK_OFF, NASTY_PLOT, DARK_PULSE\nGUMSHOOS: SNARL, NASTY_PLOT, DARK_PULSE\nBASCULIN: SNARL, THIEF, KNOCK_OFF, NASTY_PLOT, DARK_PULSE\nTANGELA: VENOSHOCK, POISON_JAB, GUNK_SHOT\nTANGROWTH: VENOSHOCK, GUNK_SHOT\nSHELMET, ACCELGOR: POISON_JAB, GUNK_SHOT",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "on the last commit; the ROM builds"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "on the last commit; Tests PASSED: 180, TOTAL: 180 (the log also prints ASSUME failed for evolution_tracker.c:6 and change_type_on_item.c:21, base tests this work does not change)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/items.c\"",
+   "exit_code": 0,
+   "result": "on the last commit; Tests PASSED: 6, TOTAL: 6"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type brings\"",
+   "exit_code": 2,
+   "result": "failed on purpose, before the commit, with the old all_learnables.json: species 753, move 522"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/items.c\"",
+   "exit_code": 2,
+   "result": "failed on purpose, before the commit, with the old types of Tangela, Sandshrew, Cubone, Krabby and Tropius put back: 6 of 6 FAILED"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "gym_tms.h changed"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "no file changed"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "gym_advice.h rewritten by older drift; not kept"
+  }
+ ],
+ "review": {
+  "verdict": "fix",
+  "commit": "606703fc54ebbe3586f9ae0bd7b47ab48489a872",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "should fix: items.c has no test for some type rules of the list: sandstorm immunity (Falinks is newly immune through Steel), Net Ball on the new Bug lines, paralysis immunity of the new Electric lines. Read as held items only, the reviewer says the work can be accepted as it stands.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "note: the move test checks only the added moves; Oshawott, Dewott, Samurott and Klinklang have none, and moves a line already had are not guarded.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "note: the item tests also pass at COMMIT, where the types were already changed; they guard the behaviour and do not show a change.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "note for the merge: tests/README.md (lines 14 to 19) does not name items.c; the ticket Log has no list of what was added; rival and Wally teams draw TMs from these lists, unmeasured; showcase data is due when this reaches dev.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The verdict is fix with no must-fix, so no fix round was run. No test for sandstorm, Net Ball or paralysis immunity. Not run: all of make check, the story check, any player or simulation. tests/README.md (outside the paths) should name items.c. The ticket and its Log were not edited.",
+ "minutes": 16
+}

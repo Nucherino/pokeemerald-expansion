@@ -132,6 +132,13 @@ the game still waits for the owner's yes.
   by the move reminder; Tangela and Tangrowth Acid Spray 14, Sludge Bomb 36). Shelmet also becomes Accelgor with the
   Linking Cord the TM clerk sells, since a Poison run can't keep a Karrablast. Hoenn's own tables hold Tangela only on
   Mirage Island, so it joins Poison's seventh stretch.
+- **A retyped line learns its new type's moves** (the owner, Jan 1, 2027; BAL-050): on every stage and form, each TM and
+  tutor move of the new type that at least half of that type's Pokémon learn in the official games, or that the line
+  learns by level here. By body shape there is no Dragon Claw for Lapras, Dondozo or Tropius, no Metal Claw for Falinks,
+  Mudbray or Mudsdale, no Bug Buzz for Zangoose, and Tynamo takes Dragon Claw alone. The lines that became Dragon get no
+  Dragon Dance (the owner); Lapras and Tropius keep theirs. What a held item or a status does by type follows the new
+  types by itself. The moves are written into `app/src/data/pokemon/all_learnables.json`: `make clean-teachables` would
+  remake that file and lose them.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
