@@ -169,6 +169,37 @@ TEST("Monotype: every segment pick and rare keeps its type, and every segment ha
     }
 }
 
+// The species that took a second type for variety (the owner, Jan 1, 2027): all of it, with the totem form.
+// Exactly these two types; two different attacks of the new one by level.
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    static const struct { u16 species; u8 kept; u8 added; } lines[] =
+    {
+        {SPECIES_FOMANTIS, TYPE_GRASS, TYPE_BUG},
+        {SPECIES_LURANTIS, TYPE_GRASS, TYPE_BUG},
+        {SPECIES_LURANTIS_TOTEM, TYPE_GRASS, TYPE_BUG},
+        {SPECIES_ZANGOOSE, TYPE_NORMAL, TYPE_BUG},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(lines); i++)
+    {
+        const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(lines[i].species);
+        enum Move first = MOVE_NONE;
+        u32 attacks = 0;
+
+        for (u32 j = 0; learnset[j].move != LEVEL_UP_MOVE_END; j++)
+        {
+            if (learnset[j].move != first && IsStabAttack(learnset[j].move, lines[i].added, 1))
+            {
+                first = learnset[j].move;
+                attacks++;
+            }
+        }
+        if (!HasType(lines[i].species, lines[i].kept) || !HasType(lines[i].species, lines[i].added) || attacks < 2)
+            EXPECT_EQ(lines[i].species, SPECIES_NONE); // prints the species
+    }
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)

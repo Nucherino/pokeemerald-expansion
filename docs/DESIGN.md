@@ -84,6 +84,10 @@ the game still waits for the owner's yes.
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
   has 33 families). Each has moves of its new type by level, as the STAB rule asks.
+- **A second Bug type** (the owner, Jan 1, 2027; BAL-043): Fomantis, Lurantis and its totem Grass/Bug, Zangoose
+  Normal/Bug (Norman's rematch fields one), with the Bug attacks they already learn by level. No wild list changed: a
+  Bug player finds them in Hoenn's own grass (Routes 110 and 118 for Fomantis, 119 and 120 for Zangoose) and at the
+  exchange.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
