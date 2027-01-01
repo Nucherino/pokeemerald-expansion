@@ -1,7 +1,7 @@
 ---
 name: team-lead
 description: Leads one team (balance, bugs, ui, text, animation, sprites, story, maps, docs, tools, release) for one round, or in a proposal round one of the owner's teams (balance, player-experience, art, engineering) with all its teams. Give it the team's name and what the round is for. It runs the team's scripts, reads digests, and proposes tickets. It does not change the game.
-model: fable
+model: opus
 effort: high
 maxTurns: 60
 disallowedTools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger

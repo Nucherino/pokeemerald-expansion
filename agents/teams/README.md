@@ -33,7 +33,7 @@ The whole setup in one picture: [`docs/team-setup.png`](../../docs/team-setup.pn
 |---|---|---|---|
 | Owner | the person | decides what the game should be; starts rounds; says yes to balance, story, wild lists, new maps, new art, redesigns | |
 | Orchestrator | the main Claude session | starts every agent (leads, inspectors, coders), reviews every change, merges, keeps the documents and the board current | builds a `needs_owner` ticket before the yes |
-| Team lead | `team-lead`: Fable, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them); in a proposal round it leads all the teams of one of the owner's teams | changes the game, starts players, a simulator run or other agents, runs `ticket.py` |
+| Team lead | `team-lead`: Opus, high effort | runs the team's scripts, reads digests, proposes tickets in its report (the orchestrator files them); in a proposal round it leads all the teams of one of the owner's teams | changes the game, starts players, a simulator run or other agents, runs `ticket.py` |
 | Analyst | `analyst`: Sonnet, high effort; some seats differ ("The seats") | analyses stored evidence for one team, returns findings and proposals; as a team's researcher in a proposal round it also reads the web ([research.md](research.md)) | changes anything, starts a simulator run or a player |
 | Artist | `artist`: Sonnet, high effort; the art director differs ("The seats") | proposes and validates art; as a team's researcher in a proposal round it also reads the web ([research.md](research.md)) | puts new art into the game |
 | Inspector | `inspector`: Sonnet, low effort | looks at pictures for a lead (the orchestrator starts it), returns a short list | files tickets itself |
@@ -131,9 +131,12 @@ before Dec 29 have a coder's own number or none), and the rule changes when the 
 
 ### The seats
 
+The owner moved the balance lead and the engineering lead to Opus on Jan 1, 2027, to spare the Fable family's own allowance; the art lead and the player-experience lead stay on Fable for now. The role file `team-lead` says Opus, so the orchestrator gives Fable at each start of those two.
+
 | Seats | Runs with | Role file |
 |---|---|---|
-| balance.lead, player-experience.lead, art.lead, engineering.lead | Fable, high effort | `team-lead` |
+| balance.lead, engineering.lead | Opus, high effort | `team-lead` |
+| player-experience.lead, art.lead | Fable, high effort | `team-lead` |
 | balance.research-lead, player-experience.research-lead, engineering.architect | Fable, high effort | `analyst` |
 | balance.simulation-analyst | Fable, medium effort | `analyst` |
 | balance.encounter-analyst, balance.experiment-analyst, player-experience.playtest-coordinator, player-experience.research-analyst | Sonnet, high effort | `analyst` |

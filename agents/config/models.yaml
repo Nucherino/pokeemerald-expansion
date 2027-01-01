@@ -1,4 +1,6 @@
 # The seats in force: which model and effort each agent runs with (the owner's table, decision D4, Dec 30, 2026).
+# Jan 1, 2027, the owner: the balance lead and the engineering lead run on opus, to spare the fable family's own
+# allowance; the art lead and the player-experience lead stay on fable for now.
 # A role file, a launcher's own default or a table in agents/teams/README.md that says something else makes
 # `python3 agents/orchestrator/check_config.py` fail. The owner decides models and efforts.
 #
@@ -6,10 +8,10 @@
 # seats have (in a tie, that of the first in its list). Where a seat's own setting differs, the orchestrator gives
 # the seat's model and effort at each start.
 in_force: true
-as_of: "2026-12-30"
+as_of: "2027-01-01"
 # Every seat, as [model, effort]. "session": the main session's own effort, chosen by the owner when starting it.
 seats:
-  balance.lead: [fable, high]
+  balance.lead: [opus, high]
   balance.research-lead: [fable, high]
   balance.simulation-analyst: [fable, medium]
   balance.encounter-analyst: [sonnet, high]
@@ -26,7 +28,7 @@ seats:
   art.animation-artist: [sonnet, high]
   art.environment-artist: [sonnet, high]
   art.visual-qa: [sonnet, low]
-  engineering.lead: [fable, high]
+  engineering.lead: [opus, high]
   engineering.architect: [fable, high]
   engineering.gameplay-programmer: [sonnet, high]
   engineering.infrastructure-programmer: [sonnet, high]
@@ -42,7 +44,7 @@ seats:
 role_files:
   .claude/agents/team-lead.md:
     seats: [balance.lead, player-experience.lead, art.lead, engineering.lead]
-    model: fable
+    model: opus
     effort: high
     max_turns: 60
   .claude/agents/analyst.md:

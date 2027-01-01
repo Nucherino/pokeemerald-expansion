@@ -158,3 +158,18 @@ What follows from it:
 - **Badges.** The six new Gyms give Badges, so the game has fourteen, and the seal marks stay as a second token. The seal marks need not all hang on the new Gyms: some may be given at today's Gyms 5 to 8. The rule in `docs/DESIGN.md` that a new Gym never raises the Badge count is removed by the owner; the page changes with the next landing.
 - **Not answered:** whether the four tickets not yet started (ANI-036, ANI-037, UI-033, BAL-035) wait for the next session or are built now over the phase's budget.
 
+## The owner's answers of Jan 1, 2027 (about 00:00 to 00:30 UTC)
+
+In the owner's own words:
+
+> Go over the 105 million to build all of them now, our usage is currently holding well but the fable usage is too high, try to figure a way to minimize fable usage but still output high quality.
+
+> I would do a mix of these, ideally if every type was closer to 45-50 with gift, egg, guardian, and legendary Pokémon's it would be ideal since we increased the game time by a significant amount: 1. The first three of each, each with two moves of its new type added by level (my pick). 3. Allow a type to be dropped where another hack did it (Lapras, Tropius, Aggron or Gyarados as part Dragon), as you once allowed for Empoleon. Move balance and engineering leads to Opus leave Art and Player experience as fable for now, write this down and adjust the files so this decision remains in newer session.
+
+What follows from them:
+
+- **Budget.** The four tickets not yet started (ANI-036, ANI-037, UI-033, BAL-035) are built now, over the 105 million of the phase.
+- **Fable.** The three builds run as one scripted chain on Sonnet seats; the orchestrator writes fewer and larger turns; paper work goes to Sonnet seats; the next phase starts in a fresh session.
+- **Seats.** `balance.lead` and `engineering.lead` run on Opus; `art.lead` and `player-experience.lead` stay on Fable for now. Changed in `agents/config/models.yaml`, the role file `team-lead`, `agents/teams/README.md` and the reference page written from them.
+- **Variety.** The goal is now 45 to 50 families for every type, counted with gifts, the Egg, guardians and legendaries. For Dragon and Ice: the first three of each list (Dondozo, Ekans and Clauncher as part Dragon; Remoraid, Buizel and Krabby as part Ice), each with two damaging moves of its new type added by level. And a type may be dropped where another hack did it: Lapras, Tropius, Aggron and Gyarados as part Dragon, as once for Empoleon. Precedent is no longer required for a second type. The full plan for all types under 45 is being written; each type's list becomes a ticket.
+
