@@ -42,6 +42,7 @@ from unittest import mock
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "agents/orchestrator"))
+import conf  # noqa: E402
 import job_auth  # noqa: E402  (a made-up list's digest is the one the tool writes)
 
 
@@ -80,11 +81,13 @@ def commit_all(folder: Path) -> str:
 
 
 class CheckSets(Folder):
-    def run_on(self, *mon: str) -> subprocess.CompletedProcess:
-        """check_sets.py on a made-up party file and made-up learnsets (it reads them from the folder it runs in)."""
+    def run_on(self, *mon: str, built: bool = True) -> subprocess.CompletedProcess:
+        """check_sets.py on a made-up party file and made-up learnsets (it reads them from the folder it runs in).
+        `built=False`: without the table the build writes."""
         data = self.root / "app/src/data"
         write(data / "pokemon/all_learnables.json", '{"ZIGZAGOON": ["MOVE_TACKLE"]}')
-        write(data / "pokemon/teachable_learnsets.h", "")
+        if built:
+            write(data / "pokemon/teachable_learnsets.h", "")
         write(data / "pokemon/egg_moves.h", "")
         write(data / "trainers.party", "=== TRAINER_ROXANNE_1 ===\nName: ROXANNE\n\n" + "\n".join(mon) + "\n")
         return subprocess.run([sys.executable, REPO / "agents/sim/check_sets.py", "ROXANNE_1"],
@@ -103,6 +106,14 @@ class CheckSets(Folder):
         done = self.run_on("Wingull", "- Tackle")
         self.assertEqual(done.returncode, 1, done.stderr)
         self.assertIn("no learnset found", done.stdout)
+
+    def test_without_a_build_it_is_not_run(self) -> None:
+        done = self.run_on("Zigzagoon @ Oran Berry", "- Tackle", "- Surf", built=False)  # a set with a fault: not looked at
+        self.assertEqual((done.returncode, done.stderr), (3, ""), done.stdout)
+        self.assertEqual(done.stdout, "not run: app/src/data/pokemon/teachable_learnsets.h is missing; the build writes it (make -j4)\n")
+
+    def test_the_routing_table_says_it_needs_the_build(self) -> None:
+        self.assertIs(conf.load(REPO / "agents/config/test-routing.yaml")["checks"]["sets"].get("needs_build"), True)
 
     @unittest.skipUnless((REPO / "app/src/data/pokemon/teachable_learnsets.h").exists(), "the build writes a table it reads")
     def test_the_game_itself(self) -> None:

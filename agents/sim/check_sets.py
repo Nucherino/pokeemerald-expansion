@@ -4,7 +4,8 @@ Checks every Pokémon of the tailored bosses in trainers.party (or of the traine
 all_learnables.json (every move the species learns in any official game), this hack's level-up, egg and
 teachable tables, and the same for its earlier evolution stages. Also checks that every move and held item in
 trainers.party has a name in the tables the simulator prints with, and fails if one has none. Prints nothing
-when every set is fair; ends with 1 when it printed a fault.
+when every set is fair; ends with 1 when it printed a fault. Without a build, a table it reads is not there: it then
+checks nothing, prints one line that begins "not run:" and names the file, and ends with 3.
 """
 import glob
 import json
@@ -17,15 +18,19 @@ from play.common import ITEM_NAMES, MOVE_NAMES  # what sim.py and boss_teams.py 
 
 DEFAULT = ["ROXANNE_1", "BRAWLY_1", "WATTSON_1", "FLANNERY_1", "NORMAN_1", "WINONA_1", "TATE_AND_LIZA_1", "JUAN_1",
            "SIDNEY", "PHOEBE", "GLACIA", "DRAKE", "WALLACE"]
+TEACHABLE = "app/src/data/pokemon/teachable_learnsets.h"  # the build writes it; git does not hold it
 
 
 def key(name: str) -> str:
     return re.sub(r"[^A-Z0-9]+", "_", name.upper()).strip("_")
 
 
+if not Path(TEACHABLE).is_file():
+    print(f"not run: {TEACHABLE} is missing; the build writes it (make -j4)")
+    sys.exit(3)
+
 learnable = {species: set(moves) for species, moves in json.load(open("app/src/data/pokemon/all_learnables.json")).items()}
-for path in glob.glob("app/src/data/pokemon/level_up_learnsets/gen_9.h") + ["app/src/data/pokemon/teachable_learnsets.h",
-                                                                        "app/src/data/pokemon/egg_moves.h"]:
+for path in glob.glob("app/src/data/pokemon/level_up_learnsets/gen_9.h") + [TEACHABLE, "app/src/data/pokemon/egg_moves.h"]:
     for name, body in re.findall(r"s(\w+?)(?:LevelUp|Teachable|EggMove)Learnset\[\] = \{(.*?)\};", open(path).read(), re.S):
         learnable.setdefault(key(re.sub(r"(?<=[a-z])(?=[A-Z])", "_", name)), set()).update(re.findall(r"MOVE_\w+", body))
 for moves in learnable.values():
