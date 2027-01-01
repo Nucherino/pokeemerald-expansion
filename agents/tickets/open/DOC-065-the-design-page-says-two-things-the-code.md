@@ -3,7 +3,7 @@ id: DOC-065
 team: docs
 owner_team: documentation
 title: The design page says two things the code does not do: two TMs against the rival's type for Ground, and the one that beat you for Maxie's and Archie's cave fights
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -53,3 +53,6 @@ python3 tests/docs_check.py is clean.
 - 2027-01-01, the orchestrator: section 'Accepted when' written.
 - 2027-01-01, the orchestrator: paths set to 'docs/DESIGN.md' (it was '-').
 - 2027-01-01, the orchestrator: tests set to 'python3 tests/docs_check.py' (it was '-').
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: proposed to approved.

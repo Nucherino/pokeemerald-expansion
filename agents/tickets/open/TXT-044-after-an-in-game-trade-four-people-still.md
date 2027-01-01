@@ -3,7 +3,7 @@ id: TXT-044
 team: text
 owner_team: player-experience
 title: After an in-game trade four people still name Emerald's species, not the one the type received
-status: discovered
+status: approved
 resume: -
 priority: normal
 needs_owner: no
@@ -67,3 +67,6 @@ In tests/unit/monotype/exchange.c: the three after-trade texts are added to `lin
 - 2027-01-01, the orchestrator: section 'Accepted when' written.
 - 2027-01-01, the orchestrator: paths set to 'app/data/maps/FortreeCity_House1/scripts.inc, app/data/maps/PacifidlogTown_House3/scripts.inc, app/data/maps/BattleFrontier_Lounge6/scripts.inc, tests/unit/monotype/exchange.c' (it was '-').
 - 2027-01-01, the orchestrator: tests set to 'make check -j4, uv run tests/play/smoke.py, uv run tests/play/story_check.py -j 4' (it was '-').
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: proposed to approved.
