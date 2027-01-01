@@ -3,7 +3,7 @@ id: TLS-307
 team: tools
 owner_team: engineering
 title: Builders work on cloud machines of their own, five at once from the pool the check machines use
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: agents/orchestrator/, agents/config/resources.yaml, agents/config/test-routing.yaml, .githooks/, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/, CLAUDE.md, agents/README.md, tests/tools_check.py, agents/results/rounds.md
 assignee: senior-coder-1
-reviewer: -
+reviewer: tools.reviewer-2
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py; python3 tests/docs_check.py; one real run on one machine
 tokens: 0
 ---
@@ -50,3 +50,8 @@ The tests that fail without the change: in the orchestrator's tests, the queue r
 - 2027-01-01, orchestrator: depends_on taken out: the scripts do not need the split of TLS-306; only the first real run follows both. The two tickets share no path now.
 - 2027-01-01, the orchestrator: assignee set to 'senior-coder-1' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, senior-coder-1: Built in three rounds on branch t/TLS-307 (nine commits, tip 8af751916bf761903402a3f24c4dd28e73870fdc; the commit messages were reworded by the orchestrator to name no model, the files are the same as the reviewed tip). The brief agents/orchestrator/BUILDER.md, the script build_parts.py (publish, list, merge), the queue's kind ticket-build and the spending entry builders, one pool of five slots with the check machines, the hook and the gate refuse every push from a builder's machine but a fast-forward of its own branch claude/build-slot-N. Own runs: test_build_parts.py 16 of 16; check_config 0 faults; reference.py --check 0 differ; tools_check 257 OK; docs_check 0 missing. Not done: the real run on one machine, then five (the orchestrator's, after the landing).
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-2' (it was '-').
+- 2027-01-01, tools.reviewer-2: verdict accept for commit 8af751916bf761903402a3f24c4dd28e73870fdc: Review in three passes. Pass 1: three must-fix (a file added and removed again inside the work passed the path check; picture 1 and guide 14 of the engineer's guide), all put right in round 2 and checked. Pass 2: accept, no must-fix, three should-fix (the seat of a builder's session; a report's start that hides a commit; odd text in a report), done in round 3. Pass 3: accept, no must-fix. Tried: 3000 random sequences of queue events never held more than 5 slots; real pushes from a builder's checkout to dev, master, other slots, tags: all refused; the new tests fail without the change (8 of 16 on the last round's code alone). Not checked: anything on a real cloud machine.
+- 2027-01-01, the orchestrator: testing to review.
