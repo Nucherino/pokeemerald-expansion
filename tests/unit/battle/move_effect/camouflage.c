@@ -10,8 +10,10 @@ SINGLE_BATTLE_TEST("Camouflage changes the type of the user based on battle envi
         PARAMETRIZE { environment = j; }
 
     GIVEN {
-        ASSUME(GetSpeciesType(SPECIES_EKANS, 0) == TYPE_POISON);
-        PLAYER(SPECIES_EKANS);
+        // Swalot, not Ekans: Ekans is Poison/Dragon here, and Camouflage fails into a type the user has.
+        ASSUME(GetSpeciesType(SPECIES_SWALOT, 0) == TYPE_POISON);
+        ASSUME(GetSpeciesType(SPECIES_SWALOT, 1) == TYPE_POISON);
+        PLAYER(SPECIES_SWALOT);
         OPPONENT(SPECIES_WOBBUFFET);
         Environment(environment);
     } WHEN {

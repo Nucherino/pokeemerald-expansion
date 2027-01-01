@@ -209,6 +209,16 @@ static const struct
     {SPECIES_KLINKLANG,       TYPE_STEEL,    TYPE_ELECTRIC},
     {SPECIES_ELGYEM,          TYPE_PSYCHIC,  TYPE_ELECTRIC},
     {SPECIES_BEHEEYEM,        TYPE_PSYCHIC,  TYPE_ELECTRIC},
+    // Dragon (BAL-040)
+    {SPECIES_DONDOZO,         TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_EKANS,           TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_ARBOK,           TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_CLAUNCHER,       TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_CLAWITZER,       TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_TYNAMO,          TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTRIK,       TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS,      TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS_MEGA, TYPE_ELECTRIC, TYPE_DRAGON},
 };
 
 TEST("Monotype: every second type holds on every stage, with two attacks of it")
@@ -224,6 +234,24 @@ TEST("Monotype: every second type holds on every stage, with two attacks of it")
     // Where an Electric player meets them in the wild
     EXPECT_EQ(gMonotypeEarlyWildMons[TYPE_ELECTRIC][2], SPECIES_KLINK);
     EXPECT_EQ(gMonotypeSegmentMons[TYPE_ELECTRIC][6][2].species, SPECIES_PORYGON);
+}
+
+// BAL-040: the two of them Dragon players are shown by a stretch's list (the others are in Hoenn's own grass and water).
+TEST("Monotype: Dragon's wild lists hold Clauncher after Badge 4 and Dondozo after Badge 6")
+{
+    static const u16 picks[][2] = {{3, SPECIES_CLAUNCHER}, {5, SPECIES_DONDOZO}};
+
+    for (u32 i = 0; i < ARRAY_COUNT(picks); i++)
+    {
+        bool32 found = FALSE;
+
+        for (u32 j = 0; j < MONOTYPE_SEGMENT_PICKS; j++)
+        {
+            const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[TYPE_DRAGON][picks[i][0]][j];
+            found |= pick->species == picks[i][1] && pick->waterOnly;
+        }
+        EXPECT(found);
+    }
 }
 
 TEST("No monotype starter is an early wild mon")
