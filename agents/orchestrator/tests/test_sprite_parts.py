@@ -49,20 +49,20 @@ class Cut(Parts):
         self.assertEqual(sorted(path.name for path in (self.root / "out").iterdir()), ["ann-hand.png", "ann-head.png", "ben-pose.png", "parts.png"])
         whole, hand = Picture(self.root / "app/front/ann.png"), Picture(self.root / "out/ann-hand.png")
         self.assertEqual((hand.width, hand.height, hand.depth, hand.palette), (7, 5, 4, PALETTE))
-        self.assertEqual(hand.rows, [row[38:45] for row in whole.rows[40:45]])
+        self.same(hand.rows, [row[38:45] for row in whole.rows[40:45]])
         self.assertTrue(any(map(any, hand.rows)))
 
     def test_colours_left_out_become_clear(self) -> None:
         self.run_parts("cut", self.root / "out", "ben-pose")
         whole, pose = Picture(self.root / "app/front/ben.png"), Picture(self.root / "out/ben-pose.png")
-        self.assertEqual(pose.rows, [[0 if entry in (15, 2) else entry for entry in row[10:50]] for row in whole.rows[5:63]])
+        self.same(pose.rows, [[0 if entry in (15, 2) else entry for entry in row[10:50]] for row in whole.rows[5:63]])
         self.assertFalse((self.root / "out/ann-head.png").exists())
 
     def test_the_sheet_shows_the_part_at_4x(self) -> None:
         self.run_parts("cut", self.root / "out", "ann-head")
         made, head = points(self.root / "out/parts.png"), Picture(self.root / "out/ann-head.png")
         colours = [PAPER, *PALETTE[1:]]
-        self.assertEqual([row[GAP:GAP + 24 * LARGE:LARGE] for row in made[GAP:GAP + 10 * LARGE:LARGE]], [[colours[entry] for entry in row] for row in head.rows])
+        self.same([row[GAP:GAP + 24 * LARGE:LARGE] for row in made[GAP:GAP + 10 * LARGE:LARGE]], [[colours[entry] for entry in row] for row in head.rows])
 
     def test_what_is_refused(self) -> None:
         before = sorted((self.root / "app").rglob("*"))
@@ -91,18 +91,18 @@ class Walk(Parts):
         figure = person(10, 18, 3, 30, (16, 32))
         made, said = self.walk(figure, joined(pattern))
         self.assertEqual((made.width, made.height, made.depth, made.palette), (144, 32, 4, PALETTE))
-        self.assertEqual(made.frame(0), figure)
+        self.same(made.frame(0), figure)
         for n in (1, 2, 5, 6, 7, 8):
-            self.assertEqual(made.frame(n), pattern[n], n)
+            self.same(made.frame(n), pattern[n])
         for n in (3, 4):  # the figure one row lower, as the pattern's body goes, on the pattern's legs
-            self.assertEqual(made.frame(n), [[0] * 16, *figure[:27], *pattern[n][28:]], n)
+            self.same(made.frame(n), [[0] * 16, *figure[:27], *pattern[n][28:]])
         self.assertIn("still the pattern's, to be drawn: 1 up, 2 left, 5 step up, 6 step up, 7 step left, 8 step left", said)
 
     def test_the_pattern_takes_the_figures_palette(self) -> None:
         pattern = walker()
         made, _ = self.walk(person(10, 18, 3, 30, (16, 32)), joined(pattern), palette=OTHER)
         self.assertEqual(made.palette, OTHER)
-        self.assertEqual([[OTHER[entry] for entry in row] for row in made.frame(8)], [[PALETTE[entry] for entry in row] for row in pattern[8]])
+        self.same([[OTHER[entry] for entry in row] for row in made.frame(8)], [[PALETTE[entry] for entry in row] for row in pattern[8]])
         # a colour the figure does not have becomes the nearest, never the clear one
         self.assertEqual(sprite_parts.recolour([(0, 0, 0), (250, 0, 0), (112, 200, 160)], [(112, 200, 160), (0, 0, 255), (200, 0, 0), (100, 180, 150)]), [0, 2, 3])
 

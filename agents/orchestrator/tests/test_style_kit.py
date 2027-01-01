@@ -76,6 +76,12 @@ class Studio(unittest.TestCase):
         self.addCleanup(people.stop)
         self.assertEqual(self.run_it("measure")[0], 0)
 
+    def same(self, made: list, wanted: list) -> None:
+        """Two pictures are equal; the first pixel that differs is named (a whole picture's difference takes minutes to print)."""
+        self.assertEqual([len(row) for row in made], [len(row) for row in wanted])
+        wrong = next(((x, y, a, b) for y, rows in enumerate(zip(made, wanted)) for x, (a, b) in enumerate(zip(*rows)) if a != b), None)
+        self.assertIsNone(wrong, "x, y, made, wanted")
+
     def write(self, name: str, data: bytes) -> Path:
         path = self.root / name
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -244,10 +250,10 @@ class Sheet(Studio):
         colours = [PAPER, *PALETTE[1:]]
         # 1x: the figure's lowest row, 60, stands right above the line of the feet, and every pixel is the picture's
         top = feet - 61
-        self.assertEqual([row[GAP:GAP + 64] for row in made[top:top + 61]], [[colours[entry] for entry in row] for row in rows[:61]])
+        self.same([row[GAP:GAP + 64] for row in made[top:top + 61]], [[colours[entry] for entry in row] for row in rows[:61]])
         # the map figure of the same name came along, at 1x behind the two battle pictures
         left = GAP + 64 + GAP + 64 * LARGE + GAP
-        self.assertEqual([row[left:left + 16] for row in made[feet - 32:feet]], [[colours[entry] for entry in row] for row in figure])
+        self.same([row[left:left + 16] for row in made[feet - 32:feet]], [[colours[entry] for entry in row] for row in figure])
         for x, wide in ((GAP + 64 + GAP, 64 * LARGE), (GAP + one + 2 * GAP, 64)):  # the new one at 4x, ann at 1x: feet on the line
             self.assertTrue(any(colour != PAPER for colour in made[feet - 1][x:x + wide]))
         self.assertEqual(set(made[feet]), {PAPER})
