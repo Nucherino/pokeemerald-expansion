@@ -1,0 +1,78 @@
+{
+ "ticket": "TLS-231",
+ "slot": 8,
+ "from": "62c5bd1888550b2870ff7ec80f444e866cdc8fb4",
+ "commit": "871f5af01a5943a4adab82a1c587c0e9d17fccd3",
+ "summary": "One new rule in test-routing.yaml asks for `tools` for a changed .py file outside app/; a test and the generated gate page go with it.\nNot `**/*.py`, the rule tried in the ticket's words: that would make a script in a new folder a known path, so it would get `tools` instead of every check. The rule names the folders other rules already know, and five scripts of tests/play/ by name.\nOne old assertion changed: a script under agents/work/ now asks for `tools` too.\nWith the new tests on the old table: 31 tests, 8 failures. Old against new table over 67867 real and made-up paths: none asks for fewer checks; guards and checks unchanged.\nMissed, as the rule's why says: a Python file whose name does not end in .py; three stored copies under agents/work/ideas-1/ (*.py.txt) are such files.\nThe ticket's question of Dec 31, named and not changed: only the rule of unit-tests, smoke and story leaves out app/**/*.md; a new document under app/src/monotype/ still asks for build and double-ko, under data/ also sets.",
+ "checks": [
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_routing test_pre_push test_reference",
+   "exit_code": 1,
+   "result": "Ran 154 tests; FAILED (failures=1): test_reference test_the_repository, docs/ops/reference/commands.md is not what its source gives today (so at the start commit too)"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 1,
+   "result": "6 reference pages checked, 1 differ: commands.md only; the same at the start commit"
+  },
+  {
+   "command": "python3 agents/orchestrator/pre_push.py --list",
+   "exit_code": 0,
+   "result": "20 of 20 checks for the change from origin/dev to HEAD; guards gate, test-folders and unit-tests ask for a second party's word"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_check_config test_ci test_gate_parts",
+   "exit_code": 0,
+   "result": "Ran 132 tests; OK"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "235 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "against the role files, the launchers and agents/teams/README.md: 0 faults"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "871f5af01a5943a4adab82a1c587c0e9d17fccd3",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "The batch's orchestrator-tests will fail on docs/ops/reference/commands.md, out of date at the start commit (the sim_jobs.py --again line and option); outside this ticket's paths: to be put right at the merge or before.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Three tracked *.py.txt files under agents/work/ideas-1/ that the check reads do not ask for `tools`; accepted because the rule's why says so. To close it: add agents/work/**/*.py.txt to the rule.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/WORKFLOWS.md, 'Which checks for which change' (outside the paths), is now incomplete: no row says a changed .py under the listed folders asks for tools_check.py, and the row for agents/work/ says config 'and no other' (plus the orchestrator's tests for a script).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The merge needs a second party's word for the guards gate (test-routing.yaml) and test-folders (test_routing.py); the push asks for every check because the table of checks changes.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The owner's yes on the ticket reads 'approved, parked ... built only when it blocks work on the game', and the Log does not say what it blocks: to be looked at before merging.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Theoretical: a file name holding a newline under some folders would get fewer checks if handed straight to needed(); the gate's changed() takes git's quoted form, which no rule matches, so a real push still gets every check.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Not run: the whole orchestrator folder, tests/tools_check.py by the builder (the reviewer ran it: 264 tests passed, 4 skipped, 84 s) and the other gate checks; no emulator. Not changed, outside the paths: docs/WORKFLOWS.md and docs/ops/reference/commands.md.",
+ "minutes": 35
+}

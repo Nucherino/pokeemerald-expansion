@@ -462,7 +462,7 @@ class Routing(unittest.TestCase):
         self.assertEqual(set(pre_push.needed(papers, TABLE)[0]), quick)
         for path in ("agents/work/ideas-1/tool.py", "agents/work/ideas-1/evidence/run.sh", "agents/work/tool.py"):
             with self.subTest(script=path):
-                self.assertEqual(needs(path), quick | {"orchestrator-tests"})
+                self.assertEqual(needs(path), quick | {"orchestrator-tests"} | ({"tools"} if path.endswith(".py") else set()))
         for path in ("agents/list.csv", "agents/workshop/list.csv"):
             with self.subTest(beside=path):
                 self.assertEqual(needs(path), set(TABLE["checks"]))
@@ -506,6 +506,30 @@ class Routing(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertIn(path, FILES)
                 self.assertIn("tools", needs(path))
+
+    # TLS-231: tests/tools_check.py reads every tracked Python file outside app/ (class SimulatorImports).
+    def test_a_changed_python_file_outside_app_asks_for_tools(self) -> None:
+        for path in ("agents/orchestrator/scheduler.py", "agents/tickets/ticket.py", "showcase/showcase_data.py", "tests/play/smoke.py"):
+            with self.subTest(path=path):
+                self.assertIn(path, FILES)
+                self.assertIn("tools", needs(path))
+        outside = sorted(name for name in PYTHON if not name.startswith("app/"))
+        self.assertEqual([name for name in outside if "tools" not in needs(name)][:10], [])
+        folders = (".claude", ".githooks", ".github", "agents/config", "agents/orchestrator", "agents/tickets", "agents/results",
+                   "agents/saved_runs", "agents/work", "docs", "showcase", "tests/unit")
+        made_up = [f"{folder}/{depth}new.py" for folder in folders for depth in ("", "a/b/")]  # none of these exists
+        self.assertEqual([path for path in made_up if "tools" not in needs(path)], [])
+
+    # A rule that names a path no other rule knows would take every check but its own from it.
+    def test_the_rule_for_python_files_names_only_paths_another_rule_knows(self) -> None:
+        found = [rule for rule in TABLE["rules"] if rule["why"].startswith("tests/tools_check.py reads every tracked Python file")]
+        self.assertEqual([rule["checks"] for rule in found], [["tools"]])
+        without = dict(TABLE, rules=[rule for rule in TABLE["rules"] if rule is not found[0]])
+        made_up = [glob.replace("**/", depth).replace("*", "new") for glob in found[0]["paths"] for depth in ("", "a/b/")]
+        self.assertEqual(pre_push.needed(made_up, without)[1], [])
+        for path in ("new.py", "new_folder/new.py", "agents/new.py", "agents/new/new.py", "tests/new.py", "tests/play/check_new.py"):
+            with self.subTest(unknown=path):
+                self.assertEqual(needs(path), set(TABLE["checks"]))
 
     def test_every_file_the_rom_is_built_from_asks_for_the_story_check(self) -> None:
         built = [name for name in FILES if name == "Makefile" or (name.startswith("app/") and not name.endswith(".md"))]

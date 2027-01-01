@@ -328,6 +328,30 @@ rules:
       - app/src/monotype/trials.c
     checks: [tools]
     why: "tests/tools_check.py loads, copies or reads them by path"
+  # TLS-231: tests/tools_check.py reads every tracked Python file outside app/. The folders are written out, and the five
+  # scripts of tests/play/ by name: a rule may name only a path that another rule already knows. `**/*.py` would also know
+  # a script in a new folder, which gets every check today and would then get `tools` alone. The folders whose own rules
+  # ask for `tools` above and below are not repeated here.
+  - paths:
+      - ".claude/**/*.py"
+      - ".githooks/**/*.py"
+      - ".github/**/*.py"
+      - "agents/config/**/*.py"
+      - "agents/orchestrator/**/*.py"
+      - "agents/tickets/**/*.py"
+      - "agents/results/**/*.py"
+      - "agents/saved_runs/**/*.py"
+      - "agents/work/**/*.py"
+      - "docs/**/*.py"
+      - "showcase/**/*.py"
+      - "tests/unit/**/*.py"
+      - tests/play/smoke.py
+      - tests/play/check_server.py
+      - tests/play/check_play.py
+      - tests/play/check_harness.py
+      - tests/play/check_double_ko.py
+    checks: [tools]
+    why: "tests/tools_check.py reads every tracked Python file outside app/ for an import of agents/sim/sim.py; it is not asked for here for a Python file whose name does not end in .py (the check knows one by its first line)"
   # A ticket's file, the board and the closed list are left out: what was compared with them only in the orchestrator's
   # tests, `ticket.py check` compares itself, for every change. The queue's file stays in: a test reads the real one.
   - paths:
