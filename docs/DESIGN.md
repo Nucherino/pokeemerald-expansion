@@ -99,14 +99,15 @@ the game still waits for the owner's yes.
   attacks by level. In Ice's lists Remoraid and Arrokuda are wild from Badge 2, Finizen from Badge 3 (all three when
   surfing or fishing), and Oshawott is a rare; Buizel and Krabby are in no Ice list (the exchange aides give them). The
   rows of the advice before a Gym that this changes were made again by the script.
-- **Steel as a second type** (the owner, Jan 1, 2027; for variety): the Sandshrew and Phanpy lines Ground/Steel, and
-  Falinks and its Mega Fighting/Steel (Alolan Sandshrew and Sandslash stay Ice/Steel). Every stage has two Steel attacks
-  by level: Sandshrew's line Metal Claw at 12 and Gyro Ball, Falinks Smart Strike at 15 and Iron Head at 33, Phanpy's
-  line Metal Claw at 12 and Iron Head at 33. Falinks joins Steel's second stretch; the other two are in Hoenn's own wild
-  tables already. A Steel run can now catch 37 families. Mudbray's line, in the same yes, is not in yet: with Iron Head at 24,
-  Ground's first guardian, Mudsdale, would know no Ground attack at Lv25 to 27. The rows
-  of the mentor's advice that this changes were made again by the script, but for Ground before Roxanne: it still sells Metal Claw for
-  Sandshrew, which now learns it at Lv12, because Oldale's hand-written box names it.
+- **Steel as a second type** (the owner, Jan 1, 2027; for variety): the Sandshrew, Mudbray and Phanpy lines
+  Ground/Steel, and Falinks and its Mega Fighting/Steel (Alolan Sandshrew and Sandslash stay Ice/Steel). Every stage has
+  two Steel attacks by level: Sandshrew's line Metal Claw at 12 and Gyro Ball, Mudbray's Iron Head at 28 and Heavy Slam,
+  Falinks Smart Strike at 15 and Iron Head at 33, Phanpy's line Metal Claw at 12 and Iron Head at 33. Iron Head comes no
+  sooner for Mudbray's line (the owner), so that Ground's first guardian, Mudsdale, still knows Bulldoze at Lv24 to 27.
+  Falinks joins Steel's second stretch; the other three are in Hoenn's own wild tables already. A Steel run can now catch
+  38 families. The rows of the mentor's advice that this changes were made again by the script, but for Ground before
+  Roxanne: it still sells Metal Claw for Sandshrew, which now learns it at Lv12, because Oldale's hand-written box names
+  it.
 - **A second Fire type for two lines** (owner, Jan 1, 2027, for variety): Cubone and Marowak Ground/Fire (Flame Wheel
   14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
   Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
@@ -116,7 +117,7 @@ the game still waits for the owner's yes.
   Water/Dark (Red- and Blue-Striped only: the White-Striped one evolves into Water/Ghost), Cherubi's and Gossifleur's
   Grass/Fairy, Alomomola Water/Fairy. Two attacks of the new type by level on every stage; Watchog and Gumshoos raised
   to 450. Four that had the type joined its list: Flamigo, Hisuian Sneasel and Aqua Tauros (Fighting), Hisuian Sliggoo
-  (Steel). Counting gifts, guardians and legendaries too, Fighting and Dark have 52 families, Fairy 48, Ice 46, Steel 45.
+  (Steel). Counting gifts, guardians and legendaries too, Fighting and Dark have 52 families, Fairy 48, Ice 46, Steel 46.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
