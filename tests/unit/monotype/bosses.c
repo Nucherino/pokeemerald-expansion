@@ -190,6 +190,50 @@ TEST("Monotype: no Leader or Elite Four member fields a Pokémon outside their t
     }
 }
 
+// The teams as sent against each type, own Pokémon, pair and spares together: a boss's list may repeat a species, a team may not.
+// Two rematch teams are older than the rule and are excepted, though nothing says they are meant to do it: Wattson's sends
+// Lanturn and Emolga twice against Ground, Grass and Dragon, Flannery's Magcargo against Steel, Ice, Bug and Grass.
+TEST("Monotype: no Leader or Elite Four member sends two of the same species")
+{
+    // A row of sMonotypeBosses each: the eight Gym Leaders, then the Elite Four.
+    static const struct { u16 first; u16 rematch; } bosses[] =
+    {
+        {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5}, {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5}, {TRAINER_WATTSON_1, TRAINER_WATTSON_5},
+        {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5}, {TRAINER_NORMAN_1, TRAINER_NORMAN_5}, {TRAINER_WINONA_1, TRAINER_WINONA_5},
+        {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5}, {TRAINER_JUAN_1, TRAINER_JUAN_5},
+        {TRAINER_SIDNEY, TRAINER_NONE}, {TRAINER_PHOEBE, TRAINER_NONE}, {TRAINER_GLACIA, TRAINER_NONE}, {TRAINER_DRAKE, TRAINER_NONE},
+    };
+    u32 picks[PARTY_SIZE];
+
+    for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+    {
+        for (u32 fight = 0; fight < 2; fight++)
+        {
+            u32 id = fight == 0 ? bosses[i].first : bosses[i].rematch;
+            const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][id];
+
+            if (id == TRAINER_NONE)
+                continue;
+            for (u32 type = TYPE_NONE; type < NUMBER_OF_MON_TYPES; type++)
+            {
+                PickMonotypeBossParty(i, trainer, fight == 1, type, picks, trainer->partySize);
+                for (u32 j = 1; j < trainer->partySize; j++)
+                {
+                    for (u32 k = 0; k < j; k++)
+                    {
+                        enum Species species = trainer->party[picks[j]].species;
+
+                        if (species == trainer->party[picks[k]].species
+                         && !(id == TRAINER_WATTSON_5 && (species == SPECIES_LANTURN || species == SPECIES_EMOLGA))
+                         && !(id == TRAINER_FLANNERY_5 && species == SPECIES_MAGCARGO))
+                            EXPECT_EQ(species, SPECIES_NONE); // prints the species
+                    }
+                }
+            }
+        }
+    }
+}
+
 // The second combined measurement, put into the game (the owner, Dec 29; BAL-034).
 TEST("Monotype: the others of nine bosses stand nearer their ace, in the pairs and spares too")
 {
