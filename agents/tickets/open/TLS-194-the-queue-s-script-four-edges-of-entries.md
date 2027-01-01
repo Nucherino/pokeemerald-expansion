@@ -3,7 +3,7 @@ id: TLS-194
 team: tools
 owner_team: engineering
 title: The queue's script: four edges of entries written by hand
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -65,3 +65,5 @@ reason.
 - 2027-01-01, the orchestrator: approved to implementing.
 - 2027-01-01, the orchestrator: implementing to approved.
 - 2027-01-01, orchestrator: Not started: the only free slots' branches hold variety work that is not joined yet. It is built once the join is in the session branch.
+- 2027-01-01, the orchestrator: assignee set to 'coder-22' (it was 'coder-22').
+- 2027-01-01, the orchestrator: approved to implementing.
