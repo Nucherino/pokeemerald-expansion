@@ -9,8 +9,8 @@ usual range of each measure, from the second lowest to the second highest. --che
 the file no longer fits the pictures or the boxes. A new Leader never joins PEOPLE: the yardstick stays the game's own.
 
 score looks at the format first, then at the measures. Each miss is one line. It ends with 0 when nothing is missed, 1
-when only measures are, 2 when the format is wrong, 3 when it could not work (a file that is not there, a path under
-app/). A picture of PEOPLE is scored with itself left out of the range.
+when only measures are, 2 when the format is wrong, 3 when it could not work (a wrong option, a file that is not
+there, a table cut short, a path under app/). A picture of PEOPLE is scored with itself left out of the range.
 
 sheet draws each FILE at 1x and 4x with its map figure, then each NAME of PEOPLE, all feet on one line. A map figure named
 right after a battle picture goes with it; without one, NAME-map.png beside NAME-battle.png is taken.
@@ -187,8 +187,8 @@ def parts(root: Path) -> list[dict]:
     try:
         with (root / PARTS).open(newline="", encoding="utf-8") as file:
             rows = list(csv.DictReader(file))
-    except OSError as why:
-        raise No(f"{PARTS} cannot be read: {why.strerror}") from None
+    except (OSError, UnicodeDecodeError, csv.Error) as why:
+        raise No(f"{PARTS} cannot be read: {why}") from None
     made = []
     for row in rows:
         name = row.get("name") or ""
@@ -329,8 +329,10 @@ def measure(root: Path, out: Path | None, check: bool) -> int:
         return 0
     try:
         old = path.read_text(encoding="utf-8")
-    except OSError as why:
-        raise No(f"{path} cannot be read: {why.strerror}; `measure` writes it") from None
+    except (OSError, UnicodeDecodeError) as why:
+        raise No(f"{path} cannot be read: {why}; `measure` writes it") from None
+    if not old.startswith(",".join(HEAD) + "\n"):
+        raise No(f"{path} is not a table of this script; `measure` writes it")
     if old == made:
         print(f"{path} fits the pictures")
         return 0
@@ -339,7 +341,7 @@ def measure(root: Path, out: Path | None, check: bool) -> int:
     for picture in sorted({now[k]["picture"] for k in now if k in before and now[k]["blob"] != before[k].get("blob")}):
         print(f"changed since it was measured: {picture}")
     for k in [*now, *(k for k in before if k not in now)]:
-        shown = [f"{row['value']}{row['low']}{' to ' if row['low'] else ''}{row['high']}" if row else "none" for row in (before.get(k), now.get(k))]
+        shown = [f"{row['value'] or ''}{row['low'] or ''}{' to ' if row['low'] else ''}{row['high'] or ''}" if row else "none" for row in (before.get(k), now.get(k))]
         if shown[0] != shown[1]:
             print(f"{' '.join(map(str, k))}: the file says {shown[0]}, the pictures {shown[1]}")
     print(f"{path} does not fit: run `measure` again when the change is meant to stay")
@@ -409,12 +411,18 @@ def faults(picture: Picture, kind: str, root: Path) -> tuple:
 def yardstick(root: Path) -> list[dict]:
     try:
         with (root / MEASURES).open(newline="", encoding="utf-8") as file:
-            rows = [row for row in csv.DictReader(file) if row["picture"]]
-            return [{**row, "value": int(row["value"])} for row in rows]
+            rows = [{**row, "value": int(row["value"])} for row in csv.DictReader(file) if row["picture"]]
+            found = {(row["kind"], row["picture"], row["measure"]) for row in rows}
     except OSError as why:
         raise Missing(f"{MEASURES} cannot be read: {why.strerror}; `measure` writes it") from None
-    except (KeyError, TypeError, ValueError):
+    except (KeyError, TypeError, ValueError, csv.Error):
         raise Missing(f"{MEASURES} is not a table of this script; `measure` writes it") from None
+    for _, battle, figures in PEOPLE:  # a table that was cut short would let any picture pass
+        for kind, path in [("battle", battle), *(("map", figure) for figure in figures)]:
+            lost = [name for name in WORDS if name not in BOXED and (kind, path, name) not in found]
+            if lost:
+                raise Missing(f"{MEASURES} is not whole: {path} has no {', '.join(lost)}; `measure` writes it")
+    return rows
 
 
 def score(file: Path, kind: str, head: tuple | None, eyes: tuple | None, root: Path) -> int:
@@ -570,8 +578,16 @@ def box(text: str) -> tuple:
     return x, y, width, height
 
 
+class Parser(argparse.ArgumentParser):
+    """A wrong command line ends with 3: argparse's own 2 means a wrong format here."""
+
+    def error(self, message: str) -> None:
+        self.print_usage(sys.stderr)
+        self.exit(3, f"{self.prog}: error: {message}\n")
+
+
 def main(arguments: list[str] | None = None, root: Path = REPO) -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = Parser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     does = parser.add_subparsers(dest="does", required=True)
     one = does.add_parser("measure", help="measure the game's own pictures")
     one.add_argument("--check", action="store_true", help="write nothing; end with 1 when the table no longer fits")

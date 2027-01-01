@@ -229,6 +229,27 @@ class Score(Studio):
         self.assertEqual(code, 3)
         self.assertIn("none.png cannot be read", said)
 
+    def test_a_table_cut_short_lets_nothing_pass(self) -> None:
+        table = self.root / style_kit.MEASURES
+        whole = table.read_bytes().splitlines(keepends=True)
+        for data in (b"", whole[0], b"".join(whole[:19]), b"".join(whole[:-20]), b"a,b\n1,2\n", b"\xff\xfe"):
+            with self.subTest(data[:20]):
+                table.write_bytes(data)
+                code, said = self.score(person(26, 52, 15, 62))
+                self.assertEqual(code, 3, said)
+                self.assertIn("`measure` writes it", said)
+                self.assertEqual(self.run_it("measure", "--check")[0], 1 if data[:5] == b"kind," else 3)
+
+    def test_a_wrong_command_line_is_no_wrong_format(self) -> None:
+        for more in (("--kind", "battle", "--head", "1,2"), ("--kind", "foot"), ()):
+            with self.subTest(more), self.assertRaises(SystemExit) as end, contextlib.redirect_stderr(io.StringIO()):
+                style_kit.main(["score", "new.png", *more], self.root)
+            self.assertEqual(end.exception.code, 3)
+
+    def test_a_parts_table_that_is_no_text_is_refused(self) -> None:
+        self.write(style_kit.PARTS, b"\xff\xfe")
+        self.assertEqual(self.run_it("measure", "--check")[0], 3)
+
     def test_a_stale_table_is_said(self) -> None:
         self.draw("app/front/eve.png", person(30, 50, 2, 62))
         self.assertIn("note: app/front/eve.png is not as it was measured", self.score(person(26, 52, 2, 62))[1])
