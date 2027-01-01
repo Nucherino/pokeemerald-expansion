@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "2dda0a13a6808feab540e357b38229afc1dd2209",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I compared the queue with origin/dev: seven ticket-build jobs went from running to done, two ticket-build jobs were added with the owner's words unchanged from earlier builder jobs and digests that match them, nothing else changed, and five slots are in use.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T19:25:33Z"
+}
