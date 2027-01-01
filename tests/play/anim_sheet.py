@@ -132,6 +132,7 @@ class Battle:
     """One emulator, standing at the action menu of a wild battle (the first one). `player` and `foe` are species constants."""
 
     fast = False  # BATTLE SPEED in the options; set before an emulator is made (--fast)
+    item, hp = 0, 0  # what the player's Pokémon holds, and both Pokémon's HP (0: their own), for clip.py
 
     def __init__(self, player: str, foe: str, side: str):
         import story_check  # reads the game's sources and the build: not needed for --list-shared
@@ -162,16 +163,16 @@ class Battle:
     def controller(self, battler: int) -> str:
         return self.game.functions.get(self.game.u32("gBattlerControllerFuncs", 4 * battler) & ~1, "?")
 
-    def pokemon(self, species: int, name: str, trainer_id: int) -> bytes:
+    def pokemon(self, species: int, name: str, trainer_id: int, item: int = 0) -> bytes:
         """A struct Pokemon (include/pokemon.h): Lv50, perfect IVs, no EVs, a neutral nature, Splash."""
         info = self.symbols["gSpeciesInfo"] - self.gba.ROM_START + species * self.gba.SPECIES_INFO_SIZE
         hp, attack, defense, speed, sp_attack, sp_defense = self.emu.rom[info:info + 6]
         stat = lambda base: (2 * base + IV) * LEVEL // 100 + 5
-        max_hp = (2 * hp + IV) * LEVEL // 100 + LEVEL + 10
+        max_hp = self.hp or (2 * hp + IV) * LEVEL // 100 + LEVEL + 10
         personality = 240  # male; a multiple of 24, so the four substructs are stored in their own order
         while (trainer_id >> 16 ^ trainer_id & 0xFFFF ^ personality >> 16 ^ personality & 0xFFFF) < 16:
             personality += 24 * 256  # not shiny
-        growth = species.to_bytes(2, "little") + bytes(2) + struct.pack("<I", LEVEL ** 3 | 0xFF << 21) + struct.pack("<BBH", 0, 70, 4 | 0xFF << 6)
+        growth = struct.pack("<HH", species, item) + struct.pack("<I", LEVEL ** 3 | 0xFF << 21) + struct.pack("<BBH", 0, 70, 4 | 0xFF << 6)
         attacks = struct.pack("<4H4B", self.move_ids["SPLASH"], 0, 0, 0, 40, 0, 0, 0)
         ivs = struct.pack("<BBHI", 0, 0, LEVEL, 0x3FFFFFFF)
         secure = (growth + attacks).ljust(24, b"\0") + bytes(12) + ivs.ljust(12, b"\0")
@@ -201,7 +202,8 @@ class Battle:
         party = self.symbols["gParties"]
         foes = party + 6 * self.gba.POKEMON_SIZE  # gParties[B_TRAINER_OPPONENT_A]
         self.names = [s.replace("_", " ").title()[:10] for s in (player, foe)]  # nicknames, by battler
-        mons = [self.pokemon(story_check.SPECIES_IDS[s], name, trainer_id) for s, name in zip((player, foe), self.names)]
+        mons = [self.pokemon(story_check.SPECIES_IDS[s], name, trainer_id, item)
+                for s, name, item in zip((player, foe), self.names, (self.item, 0))]
         emu.write(foes, bytes(self.gba.POKEMON_SIZE))
         game.press("A", 2, release=60)                  # the bag, the type menu
         emu.command("wait 90")
