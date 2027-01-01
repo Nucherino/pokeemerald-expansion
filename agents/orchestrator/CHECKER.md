@@ -60,7 +60,8 @@ If one is missing, stop: go to step 8 and say which.
    `python3 agents/orchestrator/pre_push.py --base BASE --only build`
    It must print a line that starts with `build: passed`.
 5. **Compare the ROM.** `sha1sum app/pokeemerald.gba`: it must print ROM.
-6. **Run the job, once,** alone, in a background command with the timeout set to 7200000 milliseconds (two hours, the longest allowed):
+6. **Run the job, once,** alone, in a background command with the timeout set to 7200000 milliseconds (two hours,
+   the longest allowed):
    `python3 agents/orchestrator/run_job.py ID --slot SLOT`
    Write that number yourself and no smaller one: with a shorter timeout the command is ended before the part has
    its record, and the part is lost (on Jan 1, 2027 a machine gave 600000, ten minutes, and its part had to be run
