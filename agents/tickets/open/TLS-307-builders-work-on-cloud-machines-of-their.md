@@ -1,0 +1,48 @@
+---
+id: TLS-307
+team: tools
+owner_team: engineering
+title: Builders work on cloud machines of their own, five at once from the pool the check machines use
+status: approved
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: 2027-01-01: The owner, Jan 1, 2027, to three options for faster development: "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward." And to the question of the number: "Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me"
+size: hard
+seen: 1
+found_by: orchestrator
+evidence: -
+depends_on: TLS-306
+paths: agents/orchestrator/, agents/config/resources.yaml, agents/config/test-routing.yaml, .githooks/, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/, CLAUDE.md, agents/README.md, tests/tools_check.py, agents/results/rounds.md
+assignee: -
+reviewer: -
+tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py; python3 tests/docs_check.py; one real run on one machine
+tokens: 0
+---
+
+## What
+Three builds on one 4-core machine slow each other, and the rule held builders to three. The owner set the standard on Jan 1, 2027: each builder on a cloud machine of its own, five at once at most, counted in one pool of five machines with the check machines, as a standing yes with no end day. Nothing for it is built: there is no brief for a builder's machine, no branch of its own, no kind of job in the queue, and the spending approval (agents/config/resources.yaml) names only the check machines.
+
+## Expected outcome
+
+
+## Proposed change
+1. A brief for a builder's machine beside agents/orchestrator/CHECKER.md: it builds one ticket in a fresh checkout, runs the ticket's own tests, has a second agent review the change (at most two fix rounds, each only on a reviewer's must-fix), and publishes one branch of its own (claude/build-slot-N) with the commits and a short report file; it writes no ticket file, sends no message and never pushes to dev or master. 2. The hook and the push gate refuse a builder's machine any branch but its own, as they do for a check machine. 3. A kind of job for it in the queue and an entry in the spending approval written from the owner's words, so that builders and check machines together never hold more than five pool slots; the orchestrator's count of builders follows it. 4. A script that lists the machines' branches, says which have published, and merges the accepted ones into a landing branch in the order given, stopping at a conflict. 5. The first run is one machine with one small ticket, then five. Its time and tokens are measured and written into agents/results/rounds.md, and the estimate given to the owner (a batch of eight tickets in about three hours) is put right by it.
+
+## Accepted when
+The tests that fail without the change: in the orchestrator's tests, the queue refuses a sixth machine when builders and check machines together hold five, and the gate refuses a push from a builder's slot to any branch but its own. One real run on one machine built a small approved ticket, published its branch and was merged here; its minutes and weighted tokens are recorded. The documents (CLAUDE.md, agents/teams/README.md, docs/WORKFLOWS.md, the engineer's guide) say the same as the scripts.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: section 'What' written.
+- 2027-01-01, the orchestrator: section 'Proposed change' written.
+- 2027-01-01, the orchestrator: section 'Accepted when' written.
+- 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/, agents/config/resources.yaml, agents/config/test-routing.yaml, .githooks/, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/, CLAUDE.md, agents/README.md, tests/tools_check.py, agents/results/rounds.md' (it was '-').
+- 2027-01-01, the orchestrator: tests set to 'python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py; python3 tests/docs_check.py; one real run on one machine' (it was '-').
+- 2027-01-01, the orchestrator: depends_on set to 'TLS-306' (it was '-').
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, to three options for faster development: "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward." And to the question of the number: "Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me""
+- 2027-01-01, the orchestrator: proposed to approved.

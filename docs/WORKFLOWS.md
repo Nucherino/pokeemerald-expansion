@@ -1089,7 +1089,9 @@ without the owner's approval (the brief of Dec 30, word for word)".
 
 - Running `agents/players/fleet.sh play`.
 - Starting a cloud job, a player job or a simulator job (for a simulator job on the orchestrator's own machine,
-  the standing yes in "Balance" is that yes while it lasts).
+  the standing yes in "Balance" is that yes while it lasts; for a builder's machine, the owner's standing yes of
+  Jan 1, 2027, with no end day: five builders at once at most, each on a cloud machine of its own, counted in one
+  pool of five with the check machines; `agents/teams/README.md`, "A round", step 5).
 - A paid trial run (the brief's "Phase 7 paid validation"): the seat probe, one real pool machine with a test job,
   one simulator job, and players only after those three passed, each on a yes of its own. A trial is a paid run
   like any other.
