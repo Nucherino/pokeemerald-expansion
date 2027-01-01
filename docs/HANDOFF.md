@@ -8,6 +8,30 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 11:15 UTC. **The owner is away for about twelve hours and left these words** (all in
+  `agents/work/ideas-1/ledger.md`): no cap on tokens for the plan; the variety tickets side by side on machines of
+  their own, joined by one senior coder; machines as needed (the scripts hold five until TLS-310 lands: ten); picture
+  proposals for Sorrel, Lumi and Mote (made, shown, no pick yet); one play test of three Haiku players (Dragon, Ice,
+  Fairy, to the 2nd Badge) once the variety is on `dev`; BAL-047 by a Strawberry Sweet in the shop; the first campaign
+  piece as tickets (written: `agents/work/ideas-1/campaign-piece-1.md`, sixteen drafts, nothing filed or built).
+  **State:** the eleventh landing is on `dev` (TLS-306, TLS-307's code, TLS-308). ANI-036 and ANI-037 are closed on
+  the owner's ear. The trial of the builders' machines: one machine built TLS-248 in 15 minutes (accept, published;
+  its work is merged into the session branch and waits for QA and a landing). Five machines run now: BAL-038 to
+  BAL-041 on slots 2 to 5 from commit 03a4c40b, BAL-042 on slot 1 from 96a80a09. A slot's branch keeps its last
+  ticket, and this session cannot delete a branch on GitHub: before a slot is used again, its work is merged into the
+  branch the next start is made from. The ticket tool lets one of tickets that share a path be `implementing`: the
+  other variety tickets stay `approved` while they are built, with a log line. **Next, in order:** when a machine
+  publishes, `build_parts.py list`, end its session (its usage goes into the round's row), `scheduler.py event done
+  --job ID --session-ended` in the `dev` checkout, log the ticket; then BAL-043 to BAL-046, BAL-047 and BAL-036 on
+  the free slots; one senior coder joins the nine (`build_parts.py merge`, conflicts by hand, generated tables by
+  their scripts); QA; the landing with check machines; the League and Gym simulations on the new build; the play
+  test; the four found faults (BUG-024, DOC-065, TLS-305, TXT-044, approved) and the tool tickets on free slots;
+  TLS-309 and TLS-310 with a landing of tools. **The `dev` checkout holds commits that are not pushed**: the queue's
+  entries for the builders and the round `league-four` (BAL-035: four levels above the aces weak hands win 75 of 100,
+  strong 96). **Waiting for the owner:** the six story decisions of `agents/work/ideas-1/story-1-campaign-v4.md`,
+  the Leaders' pictures, the words of TXT-045 (`agents/work/ideas-1/txt-045-words.md`), whether the tickets of the
+  first campaign piece that a player cannot see may be built, whether the play test may have ten players, and
+  whether the showcase's data may be updated.
 - Jan 1, 2027, 09:25 UTC. **The tenth landing is done** (`dev` at the merge commit `07fefe21`, its records after it). It
   holds the eleven tickets named in the block below and the session's papers. Closed: all but ANI-036 and ANI-037, which
   wait for the owner's ear. One check machine cut its job short with a ten-minute limit; its part ran here, and the briefs
