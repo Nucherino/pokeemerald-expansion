@@ -3,7 +3,7 @@ id: BAL-050
 team: balance
 owner_team: balance
 title: A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: -
 depends_on: -
 paths: app/src/data/pokemon/all_learnables.json, app/src/data/pokemon/special_movesets.json, app/src/monotype/, tests/unit/monotype/, docs/DESIGN.md
-assignee: -
+assignee: coder-45
 reviewer: -
 tests: make check -j4 TESTS="Monotype"
 tokens: 0
@@ -48,3 +48,5 @@ For every retyped species a test shows it can be taught the TMs and HMs of its n
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, balance.analyst-9: Step 1 is done: the list is in agents/work/ideas-1/variety/bal-050-retyped-teachables.md (read on land/variety at 1ff1f89b, no build, no emulator). Rule proposed: a retyped line gains, on every stage and form, each TM, HM and tutor move of its new type that at least half of that type's Pokemon can learn in the official games, plus any such move it learns by level here; 187 additions over 35 lines; no HM is added. Body exceptions: no Dragon Claw for Lapras, Dondozo, Tropius; no Metal Claw for Falinks, Mudbray, Mudsdale; no Bug Buzz for Zangoose; Tynamo only Dragon Claw. What reads a type: every item and rule reads the species table, so nothing to change there; hand lists that miss are inside BAL-038, BAL-042 and BAL-044 (exchange list rerun, wild list, Leader teams, guardians). Asked of the owner: all 187, or without Dragon Dance, or without Dragon Dance and Draco Meteor. To build after BAL-038, BAL-042 and Mudbray are joined; do not run make clean-teachables (it loses the additions); rerun monotype_gym_tms.py after (spare TMs of six Gyms change, no first choice). Rival and Wally draw TMs from these lists: unmeasured.
 - 2027-01-01, orchestrator: The owner's pick (Jan 1, 2027, 'BAL-050 option 2'): every addition of the list but Dragon Dance for the lines that became Dragon (the Ekans, Clauncher, Tynamo and Aron lines, Dondozo). Draco Meteor stays in. Lapras and Tropius learn Dragon Dance today and keep it. That makes 187 less the Dragon Dance rows: the builder counts them from the paper.
+- 2027-01-01, the orchestrator: assignee set to 'coder-45' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
