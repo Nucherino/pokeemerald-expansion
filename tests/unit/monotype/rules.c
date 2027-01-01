@@ -246,6 +246,8 @@ static const struct
     // Steel (BAL-044)
     {SPECIES_SANDSHREW,             TYPE_GROUND,   TYPE_STEEL},
     {SPECIES_SANDSLASH,             TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_MUDBRAY,               TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_MUDSDALE,              TYPE_GROUND,   TYPE_STEEL},
     {SPECIES_FALINKS,               TYPE_FIGHTING, TYPE_STEEL},
     {SPECIES_FALINKS_MEGA,          TYPE_FIGHTING, TYPE_STEEL},
     {SPECIES_PHANPY,                TYPE_GROUND,   TYPE_STEEL},
