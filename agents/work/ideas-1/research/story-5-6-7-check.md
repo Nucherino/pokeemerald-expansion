@@ -24,7 +24,7 @@ No correction changes a line of [the campaign plan](../story-1-campaign-v3.md).
 
 ### Add or soften
 
-- **Light Platinum is close to one Gym per type.** Its 16 Gyms use 16 different types, by the teams and town notes in the two walkthroughs ([part 1](https://www.emulatorhacks.com/2021/04/pokemon-light-platinum-walkthrough.html), [part 2](https://www.emulatorhacks.com/2021/04/pokemon-light-platinum-walkthrough_16.html), page). Only Dark is missing, and it sits in the second League. The paper's "none found" for a GBA hack stays true, narrowly.
+- **Light Platinum is close to one Gym per type.** Its 16 Gyms use 16 different types, by the teams and town notes in the two walkthroughs ([part 1](https://www.emulatorhacks.com/2021/04/pokemon-light-platinum-walkthrough.html), [part 2](https://www.emulatorhacks.com/2021/04/pokemon-light-platinum-walkthrough_16.html), page). Only Dark is missing, and each of the two Leagues has a Dark member. The paper's "none found" for a GBA hack stays true, narrowly.
 - "Eighteen comes from its maker's online league" is the paper's reading. The [interview](https://novastreamnetwork.com/games/dev-interview-pokemon-reborn/) says the game grew from that league. It does not say why there are 18.
 
 ### Confirmed
@@ -89,7 +89,7 @@ Conclusion 5, on a second threat, stands on very few voices. Say so next to it.
 
 ### Could not check
 
-RPGFan's score of 60; the Bulbagarden poster; the Backloggd line on Nobles; that Gold/Silver's last Gym stays shut and Platinum's lake timing (the cited pages refuse a reader); Reborn's Hardy page beyond "17th Badge".
+RPGFan's score of 60; the Bulbagarden poster; the Backloggd line on Nobles; that Gold/Silver's last Gym stays shut; Platinum's lake timing; Reborn's Hardy page beyond "17th Badge".
 
 ### Makers
 
