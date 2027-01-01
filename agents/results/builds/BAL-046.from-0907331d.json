@@ -1,0 +1,203 @@
+{
+ "ticket": "BAL-046",
+ "slot": 9,
+ "from": "0907331dd8f7b37c62d496044a7201a4bbd4b63f",
+ "commit": "7ad5a4eb8fddf27774e467ed35245cdf7630eee7",
+ "summary": "Porygon, Porygon2 and Porygon-Z are Normal/Electric; Klink, Klang and Klinklang Steel/Electric; Elgyem and Beheeyem Psychic/Electric with Charge Beam at 15 and Thunderbolt at 34.\nKlink is Electric's third early kind (starters.h) and Porygon is in Electric's stretch 7. Elgyem gets no slot: Hoenn's tables hold it on Routes 119 and 120. No choice of the owner's came up.\nNew test in rules.c lists the eight stages; the Hidden Power base test takes Cufant for its pure Steel target.\nTo look at: gym_advice.h is not the script's whole output. Only the line for Psychic before Juan is taken from it (Elgyem now learns Thunderbolt by level); the 35 cells that differed on the base are left as they were, and docs/DESIGN.md says so.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the ROM is built from the committed work"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "Electric gains Porygon, Klink and Elgyem (40 to 43 lines)"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "two of Electric's Gym TM rows change, no other type's"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "on the base it already changes 35 cells; this ticket changes one more result, Psychic before Juan"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\" with app/src put back to the base",
+   "exit_code": 2,
+   "result": "expected failure: rules.c:204 EXPECT_EQ(137, 0), Porygon; the tree was restored afterwards"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/boss_talk.c\"",
+   "exit_code": 0,
+   "result": "16 of 16 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 0,
+   "result": "19 of 19 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/exchange.c\"",
+   "exit_code": 0,
+   "result": "9 of 9 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/feel.c\"",
+   "exit_code": 0,
+   "result": "14 of 14 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/mentor.c\"",
+   "exit_code": 0,
+   "result": "12 of 12 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/quests.c\"",
+   "exit_code": 0,
+   "result": "8 of 8 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/rules.c\"",
+   "exit_code": 0,
+   "result": "17 of 17 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/screens.c\"",
+   "exit_code": 0,
+   "result": "10 of 10 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/shops.c\"",
+   "exit_code": 0,
+   "result": "7 of 7 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim.c\"",
+   "exit_code": 0,
+   "result": "12 of 12 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim_levers.c\"",
+   "exit_code": 0,
+   "result": "7 of 7 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/story.c\"",
+   "exit_code": 0,
+   "result": "13 of 13 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/trials.c\"",
+   "exit_code": 0,
+   "result": "8 of 8 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/wild.c\"",
+   "exit_code": 0,
+   "result": "11 of 11 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/body_press.c\"",
+   "exit_code": 0,
+   "result": "7 of 7 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/skill_swap.c\"",
+   "exit_code": 0,
+   "result": "5 of 5 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/guard_split.c\"",
+   "exit_code": 0,
+   "result": "4 of 4 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/hidden_power.c\"",
+   "exit_code": 0,
+   "result": "3 of 3 passed after Klink was swapped for Cufant (before that the test was skipped on a failed assumption)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_doubles.c\"",
+   "exit_code": 0,
+   "result": "58 of 64 passed, the rest known failing, to do or a failed assumption, the same on the base"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_switching.c\"",
+   "exit_code": 0,
+   "result": "144 of 145 passed, one known failing, the same on the base"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/switch_in_abilities.c\"",
+   "exit_code": 0,
+   "result": "8 of 8 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_animations/all_anims.c\"",
+   "exit_code": 0,
+   "result": "12 of 12 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/download.c\"",
+   "exit_code": 0,
+   "result": "5 of 5 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/truant.c\"",
+   "exit_code": 0,
+   "result": "44 of 44 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/rivalry.c\"",
+   "exit_code": 0,
+   "result": "4 of 4 passed"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 NORMAL STEEL PSYCHIC ELECTRIC",
+   "exit_code": 0,
+   "result": "4/4 types clean"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "7ad5a4eb8fddf27774e467ed35245cdf7630eee7",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "The ticket's full checks (all of make check, the story check for all types) have not run.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The runs of Normal and Psychic are not measured (that needs the owner's dated yes). Electric's runs change too: Klink early, Porygon in stretch 7, new Gym TM rows.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "showcase/data.js, outside the ticket's paths and written by a script, still gives Electric's early kinds as Electrike and Joltik.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Psychic's advice before Juan now names Galarian Mr. Mime at MAP_SKY_PILLAR_1F in place of Elgyem, as the script writes it; not checked in play that Sky Pillar reads well as a place to send the player.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Merging the variety tickets: expect conflicts in exchange.h (the ranges), docs/DESIGN.md's sentence on early kinds, the comment in starters.h and sSecondTypeMons in rules.c. Rerun the three scripts after merging and again take only the intended advice cells.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/DESIGN.md's average of 39 families per type was not recounted; recount once after all variety tickets land.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "All of make check was not run: only the 14 files of tests/unit/monotype and the 11 battle test files that name a retyped species. The story check ran for Normal, Steel, Psychic and Electric only. No simulation or player measured any run. The smoke test was not run. showcase/data.js was not remade.",
+ "minutes": 38
+}
