@@ -139,6 +139,14 @@ python3 agents/orchestrator/pre_push.py --gate BASE TIP --ref REF [--remote NAME
 
 Options: `--base`, `--list`, `--only`, `--part`, `--without`, `--skip`, `--approve`, `--by`, `--why`, `--gate`, `--ref`, `--remote`.
 
+## `agents/orchestrator/raise_stretch.py`
+
+```text
+python3 agents/orchestrator/raise_stretch.py BOSS --leader LEVEL --add N [--also NAME ...] [--write]
+```
+
+Options: `--leader`, `--add`, `--also`, `--write`.
+
 ## `agents/orchestrator/reference.py`
 
 ```text

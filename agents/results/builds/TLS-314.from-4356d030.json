@@ -1,0 +1,73 @@
+{
+ "ticket": "TLS-314",
+ "slot": 1,
+ "from": "4356d030f13fe3ef7b1a410ffcdf3b0711f205ed",
+ "commit": "908d542e2d1d7d70e43299f5bed49f0b0e9f8a47",
+ "summary": "New agents/orchestrator/raise_stretch.py BOSS --leader LEVEL --add N [--also NAME ...] [--write], with its test and its lines in docs/WORKFLOWS.md, the orchestrator's README and the command reference. A stretch is level_curve.py's trainers up to BOSS, and BOSS (pool pairs and spares included). It changes only the digits of the Level lines, and only with --write. Rematches (gRematchTable), the grunts at the legendary spots and every trainer a script fights that is in no stretch are listed as left out.\nTo know before a real use: the stretch to SIDNEY raises Sidney but not Phoebe, Glacia, Drake or Wallace unless named; name everything in one run, a second is refused; the refusal above 100 looks at the file's levels only, not at the shifts by type that bosses.h adds in play. No trainer's level changes with this ticket. The script was run only on a scratch copy of the game's files.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the build ended; the ROM was made (before the change, step 3)"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_raise_stretch.py",
+   "exit_code": 0,
+   "result": "Ran 10 tests, OK"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_reference.py",
+   "exit_code": 0,
+   "result": "Ran 48 tests, OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "every line ends: 0 faults"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "241 documents checked, 0 missing paths, 0 stale commands"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "908d542e2d1d7d70e43299f5bed49f0b0e9f8a47",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "raise_stretch.py choose(): 36 trainers in no stretch (later Trick House rounds, the S.S. Tidal, Steven, Gabby and Ty) were neither raised nor listed",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "raise_stretch.py --also takes any trainer of the file without comment; a wrong but real name is raised (the printed table shows it)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "raise_stretch.py writes trainers.party in place, not atomically; a crash during the write leaves it cut short",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "raise_stretch.py heading: with --add 1 it reads '1 levels up'",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/WORKFLOWS.md, 'Raising a stretch': one line is longer than those around it",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The ticket names the whole folder of the orchestrator's tests: only test_raise_stretch.py and test_reference.py were run; the rest is for the batch. The test with the script moved away was tried once, before the first commit: it fails on import. No play test or simulation.",
+ "minutes": 10
+}
