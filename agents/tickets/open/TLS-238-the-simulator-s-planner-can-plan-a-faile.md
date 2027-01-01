@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: follow-ups from QA of batch M a
 evidence: QA of TLS-131 and TLS-234 (Dec 31, at 3674d175, their Logs): after a simulator job failed, or its yes ended, `scheduler.py add` refuses the same id ("the queue already has a job"), and `sim_jobs.py` writes the same ids, folders and key for the same plan, so a new entry is refused as the same work unless the plan's file is edited by hand (a new folder, `repeat_on_purpose`); `docs/WORKFLOWS.md` describes the hand edit
 depends_on: -
 paths: agents/orchestrator/sim_jobs.py, agents/orchestrator/tests/test_sim_jobs.py, docs/WORKFLOWS.md
-assignee: -
+assignee: coder-29
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_sim_jobs test_scheduler
 tokens: 0
@@ -50,3 +50,4 @@ script is not changed here (its texts are TLS-216's).
 - 2026-12-31, orchestrator: proposed to approved. a follow-up of this audit's reviews and QA that changes no rule: approved by the orchestrator under the owner's word of Dec 30, 16:25 UTC (O29); built when time and budget allow, else it stays approved for a later session
 - 2026-12-31, orchestrator: Not built before the owner's answer to point 70 of agents/results/audit-dec30/owner-questions-4.md. The orchestrator approved this follow-up itself; on Dec 31 two reviewers that had approved none of the audit's follow-ups found that it brings a new fault of a check, a change of the push gate or a new refusal, or could not rule it out, and the owner's rule of Dec 30 (the ledger, O29) says such a follow-up is asked first. The ticket tool has no way back from approved to proposed, so this line and the handoff hold it. On the owner's yes: `set needs_owner yes`, then `yes` with the owner's words.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]"
+- 2027-01-01, the orchestrator: assignee set to 'coder-29' (it was '-').
