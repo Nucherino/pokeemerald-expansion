@@ -1,0 +1,53 @@
+{
+ "ticket": "TLS-210",
+ "slot": 7,
+ "from": "80501f52790d8e8d458d1fbd68e01e932d95040b",
+ "commit": "b308807d32be4401cdbf3b1d4ad86ca826d56fac",
+ "summary": "A committed record whose bytes are not UTF-8 now refuses the push with a `no push` line instead of a traceback: 'its record cannot be read: <path> is not UTF-8 text'. Both places where the gate reads a committed record do this (a check's record, whole or part, and a guard's word). The sentence for a record that is not JSON is unchanged, because a test compares it exactly; only the new case adds the path.\nA guard's word that is not UTF-8 refuses the push even beside a good word, as the traceback did, so no refusal is loosened. A word that is text but not JSON is still passed over beside a good one, as before.\nreference.py: the fingerprint of unapproved() is updated; its page is unchanged. Two docstrings of pre_push.py say the new rule.",
+ "checks": [
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_reference",
+   "exit_code": 0,
+   "result": "Ran 123 tests in 99.154s, OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "the two new tests, before the change to pre_push.py",
+   "exit_code": 1,
+   "result": "Ran 2 tests, FAILED (failures=3), each on a traceback (expected: they fail without the change)"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "b308807d32be4401cdbf3b1d4ad86ca826d56fac",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "docs/ops/how-to/16-investigate-a-check-script-change.md (outside the ticket's paths), about lines 180-184: it says the gate takes any word that names exactly the changed paths. A committed word that is not UTF-8 refuses the push beside a good one, and --approve adds a file beside it, so the remedy is to delete the bad file in a commit; the guide and the gate's sentence do not say so.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "pre_push.py: a guard's word that is not JSON is ignored beside a good word, one that is not UTF-8 refuses. The reviewer thinks this is right to keep.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "pre_push.py, table_at() and gate(): a committed routing table or resources.yaml that is not UTF-8 can probably still end in a traceback (read from the code, not run). These are not check records.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's Log has no builder line (a builder does not edit tickets).",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Only the two test files of the ticket's `tests` line were run, not the whole folder of the orchestrator's tests, make check or the emulator. No test has a part record that is not UTF-8 (it is read by the same function as the whole record). Checked on Linux only. The guide named in the first finding was not changed: it is outside the paths.",
+ "minutes": 8
+}
