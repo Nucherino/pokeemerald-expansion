@@ -27,3 +27,11 @@ If any of them may not be used this way, or you would rather they were not used 
 say so and I will leave them alone.
 
 Thank you.
+
+## Jan 1, 2027, 19:03 UTC: the README's licence line is about the code
+
+The owner sent the licence line of the project's front page ("GPL v3+", with the two copyright holders' names).
+Read on https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/README.md the sentence before it says:
+"With the exception of the lib folder which may have its own license, all code in this project is licenced under
+the GPLv3." So it covers the program's code. The art is licensed piece by piece in `ATTRIBUTIONS.md`, and the four
+files asked about have no licence on their lines there: the question still needs its answer.
