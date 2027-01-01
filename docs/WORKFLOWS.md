@@ -982,8 +982,9 @@ plans. The file starts nothing.
     `owner_yes` a `digest` of the job the yes was given for: its kind, where, command, commit, ROM, round,
     `builds_on` and the yes's `until`. A job that no longer matches its digest is held, and so is a job of those
     first kinds whose yes has none: it is withdrawn and, with the owner's new yes, added again as a new entry (a
-    new id, its own result folder if it writes results, `repeat_on_purpose`; below; for a round's simulator shares
-    `sim_jobs.py --again` writes these entries, "Balance").
+    new id, its own result folder if it writes results, `repeat_on_purpose`; below). `sim_jobs.py --again`
+    ("Balance") does not write that entry for a simulator share that waits with a yes whose last day is not over, or
+    for one that is withdrawn.
     A script-only check's yes without a digest is taken as it is. `add` refuses a yes that already holds another
     digest. A hand that writes a new digest, or takes a script-only check's away, is not stopped;
   - a yes names its last day, `until`. A job of those kinds must have it, a script-only check may. It is a day
