@@ -3,7 +3,7 @@ id: TLS-223
 team: tools
 owner_team: engineering
 title: Tests that make a queue leave no lock file in the machine's real lock folder
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the builder of TLS-127 (Dec 30): about 1,159 leftover `queue-*.lock` f
 depends_on: -
 paths: agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_sim_jobs.py, agents/orchestrator/tests/test_gate_parts.py
 assignee: coder-27
-reviewer: -
+reviewer: tools.reviewer-14
 tests: python3 -m unittest discover -s agents/orchestrator/tests
 tokens: 0
 ---
@@ -48,3 +48,8 @@ holds a lock.
 - 2026-12-30, orchestrator: From QA of TLS-127 (Dec 30): QA's own run of the queue's tests probably added empty queue-*.lock files to the machine's real lock folder, as this ticket says every such run does.
 - 2027-01-01, the orchestrator: assignee set to 'coder-27' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-27: Built on a machine of its own (branch claude/build-slot-4, 0fc21f93, 45 minutes): four tests of test_scheduler.py took the queue's lock in the machine's lock folder and the file stayed; a helper gives a test a lock folder of its own; a new test runs those four with a made-up HOME and fails when any file is left (before the fix: 4 queue files). The reviewer ran the whole folder on the change: 1023 tests, OK, no queue file left. Not fixed: test_locks.BuildGuard still makes one fixed file in the default lock folder (outside the paths); the proposed line in docs/WORKFLOWS.md on removing old queue lock files is not written (outside the paths).
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-14' (it was '-').
+- 2027-01-01, tools.reviewer-14: verdict accept for commit 0fc21f9369e1ffb6d49b9fb2df3a27b76926e91d: The machine's reviewer: accept after 0 fix rounds.
+- 2027-01-01, the orchestrator: testing to review.

@@ -13,7 +13,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-307](open/TLS-307-builders-work-on-cloud-machines-of-their.md) | tools | engineering | Builders work on cloud machines of their own, five at once from the pool the check machines use | normal | 1 | hard | **yes** 2027-01-01 | senior-coder-1 | tools.reviewer-2 |
 | [TLS-309](open/TLS-309-a-clip-with-sound-of-a-battle-moment-so.md) | tools | engineering | A clip with sound of a battle moment, so the owner can hear a change | normal | 1 | small |  | coder-11 | tools.reviewer-4 |
 | [TLS-153](open/TLS-153-the-check-of-the-sets-says-that-the-buil.md) | tools | balance | The check of the sets says that the build is missing | low | 2 | small |  | coder-23 | tools.reviewer-9 |
-| [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  | coder-22 | tools.reviewer-8 |
+| [TLS-223](open/TLS-223-tests-that-make-a-queue-leave-no-lock-fi.md) | tools | engineering | Tests that make a queue leave no lock file in the machine's real lock folder | low | 2 | small |  | coder-27 | tools.reviewer-14 |
 | [TLS-210](open/TLS-210-a-check-record-that-is-not-utf-8-ends-th.md) | tools | engineering | A check record that is not UTF-8 ends the gate with a traceback and not with a reason | low | 1 | small | **yes** 2026-12-31 | coder-25 | tools.reviewer-11 |
 | [TLS-229](open/TLS-229-unyes-refuses-a-ticket-with-a-damaged-st.md) | tools | engineering | `unyes` refuses a ticket with a damaged status in one line, and the page of the ticket states shows the way back from a yes | low | 1 | small |  | coder-28 | tools.reviewer-13 |
 
@@ -22,7 +22,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 | senior-coder-2 |  |
-| [TLS-223](open/TLS-223-tests-that-make-a-queue-leave-no-lock-fi.md) | tools | engineering | Tests that make a queue leave no lock file in the machine's real lock folder | low | 2 | small |  | coder-27 |  |
+| [TLS-194](open/TLS-194-the-queue-s-script-four-edges-of-entries.md) | tools | engineering | The queue's script: four edges of entries written by hand | low | 2 | small |  | senior-coder-4 | tools.reviewer-8 |
 
 ## Approved (34)
 

@@ -3,7 +3,7 @@ id: TLS-194
 team: tools
 owner_team: engineering
 title: The queue's script: four edges of entries written by hand
-status: review
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: found by the reviewers of TLS-1
 evidence: the build and the review of TLS-182, Dec 30, at `1a3bf628` (the notes are on the Log of TLS-148); the build of TLS-148 at `225fbb5e` left all four, as its report says
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py
-assignee: coder-22
+assignee: senior-coder-4
 reviewer: tools.reviewer-8
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
@@ -76,3 +76,5 @@ reason.
 - 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py' (it was 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py').
 - 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, tests/tools_check.py' (it was 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py').
 - 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py' (it was 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, tests/tools_check.py').
+- 2027-01-01, the orchestrator: review to implementing.
+- 2027-01-01, the orchestrator: assignee set to 'senior-coder-4' (it was 'coder-22').
