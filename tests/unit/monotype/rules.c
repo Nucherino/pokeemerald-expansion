@@ -169,6 +169,157 @@ TEST("Monotype: every segment pick and rare keeps its type, and every segment ha
     }
 }
 
+// How many different attacks of the type the Pokémon learns by level.
+static u32 CountLevelUpAttacks(enum Species species, enum Type type)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+    u32 count = 0;
+
+    for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+    {
+        bool32 seen = FALSE;
+
+        for (u32 j = 0; j < i; j++)
+            seen |= learnset[j].move == learnset[i].move;
+        if (!seen && IsStabAttack(learnset[i].move, type, 1))
+            count++;
+    }
+    return count;
+}
+
+// The lines given a second type for variety (the owner, Jan 1, 2027): every stage and form, the type it keeps and the
+// one it gains.
+static const struct
+{
+    u16 species;
+    u8 kept, gained;
+} sSecondTypes[] =
+{
+    // Bug (BAL-043)
+    {SPECIES_FOMANTIS,        TYPE_GRASS,    TYPE_BUG},
+    {SPECIES_LURANTIS,        TYPE_GRASS,    TYPE_BUG},
+    {SPECIES_LURANTIS_TOTEM,  TYPE_GRASS,    TYPE_BUG},
+    {SPECIES_ZANGOOSE,        TYPE_NORMAL,   TYPE_BUG},
+    // Electric (BAL-046)
+    {SPECIES_PORYGON,         TYPE_NORMAL,   TYPE_ELECTRIC},
+    {SPECIES_PORYGON2,        TYPE_NORMAL,   TYPE_ELECTRIC},
+    {SPECIES_PORYGON_Z,       TYPE_NORMAL,   TYPE_ELECTRIC},
+    {SPECIES_KLINK,           TYPE_STEEL,    TYPE_ELECTRIC},
+    {SPECIES_KLANG,           TYPE_STEEL,    TYPE_ELECTRIC},
+    {SPECIES_KLINKLANG,       TYPE_STEEL,    TYPE_ELECTRIC},
+    {SPECIES_ELGYEM,          TYPE_PSYCHIC,  TYPE_ELECTRIC},
+    {SPECIES_BEHEEYEM,        TYPE_PSYCHIC,  TYPE_ELECTRIC},
+    // Dragon (BAL-040)
+    {SPECIES_DONDOZO,         TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_EKANS,           TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_ARBOK,           TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_CLAUNCHER,       TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_CLAWITZER,       TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_TYNAMO,          TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTRIK,       TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS,      TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS_MEGA, TYPE_ELECTRIC, TYPE_DRAGON},
+    // Ice (BAL-041)
+    {SPECIES_REMORAID,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_OCTILLERY,       TYPE_WATER,    TYPE_ICE},
+    {SPECIES_BUIZEL,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_FLOATZEL,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KRABBY,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KINGLER,         TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KINGLER_GMAX,    TYPE_WATER,    TYPE_ICE},
+    {SPECIES_OSHAWOTT,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_DEWOTT,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_SAMUROTT,        TYPE_WATER,    TYPE_ICE}, // Hisuian Samurott stays Water/Dark: Hoenn can't reach it
+    {SPECIES_FINIZEN,         TYPE_WATER,    TYPE_ICE},
+    {SPECIES_PALAFIN_ZERO,    TYPE_WATER,    TYPE_ICE},
+    {SPECIES_PALAFIN_HERO,    TYPE_WATER,    TYPE_ICE},
+    {SPECIES_ARROKUDA,        TYPE_WATER,    TYPE_ICE},
+    {SPECIES_BARRASKEWDA,     TYPE_WATER,    TYPE_ICE},
+    // Steel (BAL-044)
+    {SPECIES_SANDSHREW,       TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_SANDSLASH,       TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_FALINKS,         TYPE_FIGHTING, TYPE_STEEL},
+    {SPECIES_FALINKS_MEGA,    TYPE_FIGHTING, TYPE_STEEL},
+    {SPECIES_PHANPY,          TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_DONPHAN,         TYPE_GROUND,   TYPE_STEEL},
+    // Fire (BAL-045)
+    {SPECIES_CUBONE,          TYPE_GROUND,   TYPE_FIRE},
+    {SPECIES_MAROWAK,         TYPE_GROUND,   TYPE_FIRE},
+    {SPECIES_SNUBBULL,        TYPE_FAIRY,    TYPE_FIRE},
+    {SPECIES_GRANBULL,        TYPE_FAIRY,    TYPE_FIRE},
+};
+
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    bool32 steelFindsFalinks = FALSE;
+
+    for (u32 i = 0; i < ARRAY_COUNT(sSecondTypes); i++)
+    {
+        enum Species species = sSecondTypes[i].species;
+
+        if (GetSpeciesType(species, 0) != sSecondTypes[i].kept || GetSpeciesType(species, 1) != sSecondTypes[i].gained
+         || CountLevelUpAttacks(species, sSecondTypes[i].gained) < 2)
+            EXPECT_EQ(species, SPECIES_NONE); // prints the species
+    }
+    // Where an Electric player meets them in the wild
+    EXPECT_EQ(gMonotypeEarlyWildMons[TYPE_ELECTRIC][2], SPECIES_KLINK);
+    EXPECT_EQ(gMonotypeSegmentMons[TYPE_ELECTRIC][6][2].species, SPECIES_PORYGON);
+    // Falinks is the one Steel line Emerald's own grass doesn't hold: Steel finds it in the second stretch, as Fighting does.
+    for (u32 i = 0; i < MONOTYPE_SEGMENT_PICKS; i++)
+        steelFindsFalinks |= gMonotypeSegmentMons[TYPE_STEEL][1][i].species == SPECIES_FALINKS;
+    EXPECT(steelFindsFalinks);
+    EXPECT(HasType(SPECIES_SAMUROTT_HISUI, TYPE_DARK) && !HasType(SPECIES_SAMUROTT_HISUI, TYPE_ICE));
+    // An Ice player's Palafin may stay in the party as a Hero too.
+    VarSet(VAR_MONOTYPE, TYPE_ICE);
+    CreatePartyMon(0, SPECIES_PALAFIN_ZERO);
+    EXPECT(IsSpeciesAllowedInParty(SPECIES_PALAFIN_ZERO) && IsSpeciesAllowedInParty(SPECIES_PALAFIN_HERO));
+    EXPECT(!IsPartyFormChangeBlocked(&gParties[B_TRAINER_PLAYER][0].box, SPECIES_PALAFIN_HERO));
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
+// BAL-040: the two of them Dragon players are shown by a stretch's list (the others are in Hoenn's own grass and water).
+TEST("Monotype: Dragon's wild lists hold Clauncher after Badge 4 and Dondozo after Badge 6")
+{
+    static const u16 picks[][2] = {{3, SPECIES_CLAUNCHER}, {5, SPECIES_DONDOZO}};
+
+    for (u32 i = 0; i < ARRAY_COUNT(picks); i++)
+    {
+        bool32 found = FALSE;
+
+        for (u32 j = 0; j < MONOTYPE_SEGMENT_PICKS; j++)
+        {
+            const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[TYPE_DRAGON][picks[i][0]][j];
+            found |= pick->species == picks[i][1] && pick->waterOnly;
+        }
+        EXPECT(found);
+    }
+}
+
+// Where Ice meets its new lines in the wild: Remoraid and Arrokuda from the second Badge, Finizen from the third,
+// Oshawott among the rares. Buizel and Krabby are in none of the Ice lists.
+TEST("Monotype: Ice's wild lists hold its Water lines")
+{
+    static const struct { u16 species; u8 stretch; } picks[] = {{SPECIES_REMORAID, 1}, {SPECIES_ARROKUDA, 1}, {SPECIES_FINIZEN, 2}};
+    bool32 rare = FALSE;
+
+    for (u32 i = 0; i < ARRAY_COUNT(picks); i++)
+    {
+        bool32 found = FALSE;
+
+        for (u32 j = 0; j < MONOTYPE_SEGMENT_PICKS; j++)
+        {
+            const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[TYPE_ICE][picks[i].stretch][j];
+
+            found |= pick->species == picks[i].species && pick->waterOnly;
+        }
+        if (!found)
+            EXPECT_EQ(picks[i].species, SPECIES_NONE); // prints the species
+    }
+    for (u32 i = 0; i < MONOTYPE_RARE_PICKS; i++)
+        rare |= gMonotypeRareMons[TYPE_ICE][i] == SPECIES_OSHAWOTT;
+    EXPECT(rare);
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)

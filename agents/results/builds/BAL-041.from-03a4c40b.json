@@ -1,0 +1,93 @@
+{
+ "ticket": "BAL-041",
+ "slot": 5,
+ "from": "03a4c40b792f09fbdc155ec9bb26ac4b7d87e9ff",
+ "commit": "7bb7bc0bde3e7649d4309a30ef68a9b9970844c1",
+ "summary": "Remoraid, Buizel, Krabby (with Gigantamax Kingler), Oshawott, Finizen (both Palafin forms) and Arrokuda are Water/Ice on all 15 stages and forms; Hisuian Samurott stays Water/Dark. Ice moves added by level as the ticket lists them (Remoraid's line already had two). Ice's wild lists: Remoraid and Arrokuda from Badge 2, Finizen from Badge 3 (all water picks), Oshawott a rare. Exchange and Gym TM tables rerun (Ice only changes: 32 to 38 exchange lines, five of the new six open from the start). Two new tests in tests/unit/monotype/rules.c. Three base tests (galvanize, raging_bull, revelation_dance) now use a species that is still only Water.\nFor the join: app/src/monotype/data/gym_advice.h was NOT taken. A rerun on the start commit already changes many rows of all types, among them Ice's first Gym, whose hand-written mentor box names Sentret and Swinub. Against that rerun, this ticket alone changes four rows: Ice Gyms 4, 5 (adds Arrokuda) and 8 (Remoraid in Lapras's place) and Water Gym 6. Whether and how to take the advice is to be decided once, for the whole batch.",
+ "checks": [
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\" (before the change, new test only)",
+   "exit_code": 2,
+   "result": "expected failure: EXPECT_EQ(223, 0), Remoraid"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: Ice's wild lists\" (before the change, new test only)",
+   "exit_code": 2,
+   "result": "expected failure: EXPECT_EQ(223, 0), Remoraid"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "no difference from the committed exchange.h"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "no difference from the committed gym_tms.h"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "runs; rewrites gym_advice.h, which was put back as committed (see summary)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 167, TOTAL: 167"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Every monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 1, TOTAL: 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"No monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 1, TOTAL: 1"
+  },
+  {
+   "command": "make check -j4 TESTS=<file>, one file at a time, for: test/battle/ability/battle_armor.c test/battle/ability/dancer.c test/battle/ability/galvanize.c test/battle/ability/hyper_cutter.c test/battle/ability/moody.c test/battle/ability/mummy.c test/battle/ability/water_veil.c test/battle/ability/zero_to_hero.c test/battle/ai/ai.c test/battle/ai/ai_switching.c test/battle/ai/check_bad_move.c test/battle/form_change/end_battle.c test/battle/hold_effect/red_card.c test/battle/move_effect/ally_switch.c test/battle/move_effect/gastro_acid.c test/battle/move_effect/hit_switch_target.c test/battle/move_effect/ivy_cudgel.c test/battle/move_effect/overwrite_ability.c test/battle/move_effect/parting_shot.c test/battle/move_effect/raging_bull.c test/battle/move_effect/revelation_dance.c test/battle/move_effect/revival_blessing.c test/battle/move_effect/roar.c test/battle/move_effect/role_play.c test/battle/move_effect/skill_swap.c test/battle/move_effect/sleep_talk.c test/battle/move_effect_secondary/ion_deluge.c test/battle/move_flags/ignores_target_ability.c",
+   "exit_code": 0,
+   "result": "all 28 files exit 0; one assumption failure in ai/ai.c, there before the change too"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 2 ICE WATER",
+   "exit_code": 0,
+   "result": "2/2 types clean"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "7bb7bc0bde3e7649d4309a30ef68a9b9970844c1",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "docs/DESIGN.md and a comment in tests/unit/monotype/rules.c gave each new wild line one Badge too early",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "docs/DESIGN.md, 'Pokemon and moves', 'from 30 (Ice and Dragon) to 60 (Water)' is not true for Ice; set it once at the merge, as other variety tickets change the same figures",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "gym_advice.h is not regenerated although the ticket says the three scripts are rerun; the reviewer thinks leaving it is right",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "showcase data reads wild_lists.h and may need making again; not checked",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Not the whole make check: only the tests named above. Story check for Ice and Water only, not all 18 types. smoke.py not run. No simulation: how the new types play (Water runs, and rival or Wally teams drawn from these lists) is not measured. Gym advice not taken (see summary). The catch counts in docs/DESIGN.md were not recomputed. Showcase data not remade (outside the ticket's paths).",
+ "minutes": 49
+}

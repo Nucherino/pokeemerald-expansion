@@ -209,7 +209,7 @@ SINGLE_BATTLE_TEST("Beat Up's damage is typeless (up to Gen4)", s16 damage)
     PARAMETRIZE { defender = SPECIES_MACHAMP; }     // Fighting
     PARAMETRIZE { defender = SPECIES_TORNADUS; }    // Flying
     PARAMETRIZE { defender = SPECIES_GRIMER; }      // Poison
-    PARAMETRIZE { defender = SPECIES_SANDSHREW; }   // Ground
+    PARAMETRIZE { defender = SPECIES_DIGLETT; }     // Ground
     PARAMETRIZE { defender = SPECIES_NOSEPASS; }    // Rock
     PARAMETRIZE { defender = SPECIES_CATERPIE; }    // Bug
     PARAMETRIZE { defender = SPECIES_DUSKULL; }     // Ghost

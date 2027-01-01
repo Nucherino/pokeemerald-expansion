@@ -60,7 +60,7 @@ the game still waits for the owner's yes.
 
 ## Pokémon and moves
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116; three
-  for Dragon, Fairy and Ice, with Druddigon, Swablu and Sentret, and four for Fire, with Numel and Torkoal), and
+  for Dragon, Fairy, Ice and Electric, with Druddigon, Swablu, Sentret and Klink, and four for Fire, with Numel and Torkoal), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
   (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 39 families of its type on average, from
   30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
@@ -83,7 +83,33 @@ the game still waits for the owner's yes.
   asked for by fans). Dragon: Serperior Grass/Dragon (Blaze Black 2 Redux), Huntail Water/Dragon (Emerald Seaglass).
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
-  has 33 families). Each has moves of its new type by level, as the STAB rule asks.
+  had 33 families then). Each has moves of its new type by level, as the STAB rule asks.
+- **A second Bug type** (the owner, Jan 1, 2027; BAL-043): Fomantis, Lurantis and its totem Grass/Bug, Zangoose
+  Normal/Bug (Norman's rematch fields one), with the Bug attacks they already learn by level. No wild list changed: a
+  Bug player finds them in Hoenn's own grass (Routes 110 and 118 for Fomantis, 119 and 120 for Zangoose) and at the
+  exchange.
+- **Electric variety** (the owner, Jan 1, 2027; BAL-046): the Porygon line is Normal/Electric, the Klink line
+  Steel/Electric, Elgyem and Beheeyem Psychic/Electric, each stage with two Electric attacks by level. Klink is an
+  early Electric catch and Porygon is in Electric's seventh stretch.
+- **Four more retypes for Dragon** (the owner, Jan 1, 2027; BAL-040): Dondozo and Clauncher's line Water/Dragon, Ekans's
+  line Poison/Dragon, Tynamo's line and Mega Eelektross Electric/Dragon. Each stage learns two Dragon attacks by level.
+  Dragon's wild lists gain Clauncher after Badge 4 and Dondozo after Badge 6; Ekans and Tynamo need no slot.
+- **Six Water lines are Water/Ice** (the owner, Jan 1, 2027): Remoraid, Buizel, Krabby (its Gigantamax too),
+  Oshawott (Hisuian Samurott stays Water/Dark), Finizen (both Palafin forms) and Arrokuda, each stage with two Ice
+  attacks by level. In Ice's lists Remoraid and Arrokuda are wild from Badge 2, Finizen from Badge 3 (all three when
+  surfing or fishing), and Oshawott is a rare; Buizel and Krabby are in no Ice list (the exchange aides give them). The
+  advice before a Gym was not made again for it.
+- **Steel as a second type** (the owner, Jan 1, 2027; for variety): the Sandshrew and Phanpy lines Ground/Steel, and
+  Falinks and its Mega Fighting/Steel (Alolan Sandshrew and Sandslash stay Ice/Steel). Every stage has two Steel attacks
+  by level: Sandshrew's line Metal Claw at 12 and Gyro Ball, Falinks Smart Strike at 15 and Iron Head at 33, Phanpy's
+  line Metal Claw at 12 and Iron Head at 33. Falinks joins Steel's second stretch; the other two are in Hoenn's own wild
+  tables already. Steel has 36 families with them. Mudbray's line, in the same yes, is not in yet: with Iron Head at 24,
+  Ground's first guardian, Mudsdale, would know no Ground attack at Lv25 to 27. The mentor's advice before a Gym was not
+  made again for this either, so Ground's first tip still sells Metal Claw for Sandshrew, which now learns it at Lv12.
+- **A second Fire type for two lines** (owner, Jan 1, 2027, for variety): Cubone and Marowak Ground/Fire (Flame Wheel
+  14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
+  Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
+  `app/dev_scripts/monotype_exchange.py`).
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
@@ -215,6 +241,7 @@ the game still waits for the owner's yes.
   The level shifts by type, `sMonotypeSwaps` and everyone's level relief are as they were.
   The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again: it is what the measured
   teams followed. A rerun of `app/dev_scripts/monotype_gym_advice.py` now would read the new teams and change some of it.
+  One cell was made again since, Psychic's before Juan (BAL-046: Elgyem learns Thunderbolt by level now).
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
   matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate
   over all types) by the mentor's advice (all of it, some, none) by the party's median level against the boss's

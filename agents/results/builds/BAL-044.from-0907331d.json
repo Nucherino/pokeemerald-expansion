@@ -1,0 +1,88 @@
+{
+ "ticket": "BAL-044",
+ "slot": 7,
+ "from": "0907331dd8f7b37c62d496044a7201a4bbd4b63f",
+ "commit": "322948f55fe143b3615055baf986737e6acd2c34",
+ "summary": "BUILT: Sandshrew and Phanpy lines Ground/Steel, Falinks and Mega Falinks Fighting/Steel, two Steel attacks by level on every stage; Falinks added to Steel's second stretch; exchange and Gym TM tables made again by their scripts; a test in tests/unit/monotype/rules.c ('Monotype: every second type holds on every stage, with two attacks of it'); base tests that relied on these species use Diglett, Dugtrio, Trapinch, Wailmer; DESIGN. Steel catches 36 families (33 before).\nNOT BUILT, A CHOICE IS NEEDED: the Mudbray line. With Iron Head at 24 as the ticket says, Mudsdale's last four level-up moves at Lv25-27 lose Bulldoze, so Ground's first guardian knows no Ground attack (trials.c fails). The whole line was built and then left out by the last commit alone (322948f55f); reverting it brings the line back, with its test rows, exchange row and DESIGN text (Steel 37). With other tickets merged, rerun the exchange script instead of merging its table by hand. Options: (1) best fit, as I see it: Iron Head at 28 instead of 24 for Mudbray and Mudsdale, inside the paths but it changes a level the yes names; it also keeps a Ground attack on a caught Mudbray. Tried uncommitted: trials.c 8/8. (2) The project's usual way: keep 24 and add {TYPE_GROUND, SPECIES_MUDSDALE, MOVE_BULLDOZE} to sGuardianAttacks in app/src/monotype/trials.c, outside the paths; a caught Mudbray or Mudsdale still has no Ground attack in its default four at Lv24-27. Tried uncommitted: trials.c 8/8. (3) Leave Mudbray's line pure Ground.\nADVICE TABLE NOT TAKEN: gym_advice.h is as it was. A rerun changes 35 cells on the untouched base; this change adds its own only in Ground 1 (Sandshrew's TM becomes Thief), Ground 2 (order), Fighting 6, Steel 3 and 5 (Falinks comes in). So Ground's tip before Roxanne still sells Metal Claw for Sandshrew, which now learns it at Lv12. Taking the new Ground row also needs Oldale's hand-written box in app/dev_scripts/monotype_mentor_text.py (outside the paths), which names METAL CLAW on DRILBUR or SANDSHREW; by reading that script, it would stop.",
+ "checks": [
+  {
+   "command": "make -j4 (on the last commit)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "no difference from the committed table"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "no difference from the committed table"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "writes differences in gym_advice.h, not taken (see summary); file restored"
+  },
+  {
+   "command": "make check -j4 TESTS=<file>, once for each of the 14 files of tests/unit/monotype/",
+   "exit_code": 0,
+   "result": "all passed; rules.c 17/17, trials.c 8/8, mentor.c 12/12"
+  },
+  {
+   "command": "make check -j4 TESTS=<file>, once for each of 38 files of tests/unit/battle/ that name the retyped species or their replacements",
+   "exit_code": 0,
+   "result": "no test failed; one ASSUMPTION_FAIL each in ai.c and ai_doubles.c, on Typhlosion's and Charizard's types, which this change does not touch (not run on the base)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\"",
+   "exit_code": 0,
+   "result": "1 of 1 passed"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\", with app/src as on the base (run on the first version of the test)",
+   "exit_code": 2,
+   "result": "FAIL as it should: EXPECT_EQ(27, 0), Sandshrew"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/trials.c\" (on d3027f22e0, with the Mudbray line in)",
+   "exit_code": 2,
+   "result": "7 of 8 passed: Mudsdale at 25 knows no Ground attack"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 4 GROUND STEEL FIGHTING (on the last commit)",
+   "exit_code": 0,
+   "result": "3/3 types clean"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "322948f55fe143b3615055baf986737e6acd2c34",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "gen_9.h, Mudbray and Mudsdale: Iron Head at 24 pushes Bulldoze out, so no Ground attack at Lv24-27 and trials.c fails. Settled by leaving the line out of this work, not by a fix of the line.",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "The ticket is only partly done (the Mudbray line is not built): it should not be closed as complete, and its log needs a line on what was left out.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "gym_advice.h, Ground before Roxanne: still sells TM Metal Claw for Sandshrew, which now learns it at Lv12.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Balance: same-type gaps in the default four moves grow. Falinks has no Fighting attack at Lv20-29 (was 25-29) and now at Lv45-49, which changes Fighting runs the ticket does not mention; Donphan no Ground attack at Lv15-29 (was 19-29); Sandshrew no Steel attack at Lv24-35 and Sandslash none at Lv26-45.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The Mudbray line (see summary). The advice table was not taken. The whole make check was not run, nor the story check of the other 15 types. showcase/data.js (outside the paths) needs its script rerun. The simulator's measurement of Ground's runs waits for the owner's dated yes. The other variety tickets may add a test of the same name: the tables of lines are to be joined.",
+ "minutes": 86
+}

@@ -174,7 +174,11 @@ DOUBLE_BATTLE_TEST("Order Up is always boosted by Sheer Force", s16 damage)
         MESSAGE("Dondozo used Order Up!");
         HP_BAR(opponentRight, captureDamage: &results[i].damage);
     } FINALLY {
-        EXPECT_MUL_EQ(results[0].damage, UQ_4_12(1.3), results[1].damage);
-        EXPECT_MUL_EQ(results[0].damage, UQ_4_12(1.3), results[2].damage);
+        // Dondozo is Water/Dragon here: the same-type bonus on Order Up rounds once more, so 2 off is still 1.3 times.
+        for (u32 j = 1; j <= 2; j++)
+        {
+            EXPECT_GE(results[j].damage, results[0].damage * 13 / 10 - 2);
+            EXPECT_LE(results[j].damage, results[0].damage * 13 / 10 + 2);
+        }
     }
 }
