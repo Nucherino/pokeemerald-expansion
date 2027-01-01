@@ -569,7 +569,11 @@ class Run:
         if not self.walk_to(folder, MENTOR_SPOT):
             return
         self.press("A", release=30)
-        self.read_text(f"mentor{scene + 1}", 18)  # the longest first scene is 16 boxes; B after the end does nothing
+        if scene == 0:  # ANI-037: the first meeting says where the speed options are (the buffer holds the whole visit)
+            said = decode(self.emu.read(self.emu.symbols["gStringVar4"], 1000))
+            if not all(words in said for words in ("TEXT SPEED", "BATTLE SPEED")):
+                self.problems.append(f"mentor scene 1: no word of TEXT SPEED and BATTLE SPEED, the mentor said {said!r}")
+        self.read_text(f"mentor{scene + 1}", 20)  # the longest first scene takes 18 presses; B after the end does nothing
         self.press("B", 6, release=40)
         if self.var(VAR_MONOTYPE_MENTOR) != scene + 1:
             self.problems.append(f"mentor scene {scene + 1}: the scene did not finish (variable is {self.var(VAR_MONOTYPE_MENTOR)})")

@@ -1878,6 +1878,35 @@ static bool32 TextContains(const u8 *text, const u8 *part)
     return FALSE;
 }
 
+// ANI-037: the player learns of the speed options at the mentor's first meeting. The visit still says it once the
+// rival on Route 103 is beaten, when it is cut short (ShortenMentorScene).
+TEST("Monotype: every mentor's first meeting names TEXT SPEED and BATTLE SPEED")
+{
+    static const u8 sTextSpeed[] = _("TEXT SPEED"), sBattleSpeed[] = _("BATTLE SPEED"), sRoute[] = _("103"); // ROUTE 103 may wrap in two
+
+    for (u32 type = TYPE_NORMAL; type < NUMBER_OF_MON_TYPES; type++)
+    {
+        if (gMonotypeStarters[type][0] == SPECIES_NONE)
+            continue;
+        VarSet(VAR_MONOTYPE, type);
+        VarSet(VAR_MONOTYPE_MENTOR, 0);
+        gSpecialVar_0x8004 = 0; // Oldale
+        for (u32 won = 0; won < 2; won++)
+        {
+            if (won)
+                FlagSet(FLAG_DEFEATED_RIVAL_ROUTE103);
+            else
+                FlagClear(FLAG_DEFEATED_RIVAL_ROUTE103);
+            BufferMonotypeMentorScene();
+            EXPECT(TextContains(gStringVar4, sTextSpeed));
+            EXPECT(TextContains(gStringVar4, sBattleSpeed));
+            EXPECT_EQ(TextContains(gStringVar4, sRoute), !won); // the short visit was the one read
+        }
+    }
+    FlagClear(FLAG_DEFEATED_RIVAL_ROUTE103);
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 // TXT-038: where Prof. Birch names the mentor he also names the menu's QUESTS: no scene of the first hour did.
 TEST("Monotype: Prof. Birch names QUESTS in the lab, for every type")
 {
