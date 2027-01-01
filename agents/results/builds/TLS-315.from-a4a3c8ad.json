@@ -1,0 +1,123 @@
+{
+ "ticket": "TLS-315",
+ "slot": 1,
+ "from": "a4a3c8ad520cbde40427828df920de262c52cb07",
+ "commit": "8677b2db6dfb48beff64dd2091f9368e5abdbd0e",
+ "summary": "Two scripts in plain Python without Pillow. style_kit.py: measure (writes agents/teams/art-measures.csv from the 13 battle pictures and 14 map figures; --check), score (format, then measures) and sheet. sprite_parts.py: cut (46 parts of agents/teams/art-parts.csv: 13 heads, 13 eyes, 10 hands, 10 poses) and walk. Brightness below 40 as 'nearly black' gives the ticket's own numbers again (top 31 to 55, left 15 to 56, filled 21 to 36; Lumi 95/96/39, Mote 95/96/45). Looked at by the builder: the sheet of Lumi and Mote beside Norman and Winona (all feet on one line, each with the map figure and name; the black ring of our two is plain beside Norman and Winona), the parts sheet (each box holds its part; flannery-head also takes in part of her raised arm, glacia's hand holds a ball and is named so), and the walking sheets of Norman, Lumi and Mote (Lumi's steps lose her gown below row 28 and show Norman's legs, as the script's first lines say; her back and side are still Norman's in her colours). The reviewer looked at the first two as well and found every box to hold its part. Measures each of the game's battle pictures misses with itself left out: Roxanne left, right, light, filled; Wattson right, bottom, width, eyes' width; Flannery head, eyes' width and height; Norman head; Winona top, light; Tate and Liza width, filled; Juan light, height, head; Phoebe left (below), bottom, width, filled, eyes' height; Glacia left, light; Drake top, bottom; Wallace ramps, ramp steps, all four outlines (below), width, filled, eyes' width; Brawly and Sidney none. None has a format fault, none is above the range on top and left both (of the map figures Liza is). Choices to know: a refusal of style_kit.py ends with 3, so that 2 only means a wrong format; entry 0 is judged by standing around the figure, since the game's files mark no entry as clear; --frames 3 takes a pattern of three frames, nine frames need nine; Tate's head and eyes stand for the picture of the twins. Unsure of: ramps are guessed from the palette alone (skin and a brown coat can share one).",
+ "checks": [
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_style_kit.py agents/orchestrator/tests/test_sprite_parts.py",
+   "exit_code": 0,
+   "result": "Ran 34 tests, OK; on copies with one line broken each (6 tried, before the fix round) they failed"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_reference.py agents/orchestrator/tests/test_check_config.py agents/orchestrator/tests/test_routing.py",
+   "exit_code": 0,
+   "result": "Ran 173 tests, OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "0 faults"
+  },
+  {
+   "command": "python3 tests/tools_check.py",
+   "exit_code": 0,
+   "result": "Ran 273 tests, OK with skips"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "241 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 agents/orchestrator/style_kit.py measure --check",
+   "exit_code": 0,
+   "result": "art-measures.csv fits the pictures"
+  },
+  {
+   "command": "the same in a copy with one pixel of leader_norman.png changed (run before the first commit)",
+   "exit_code": 1,
+   "result": "changed since it was measured: app/graphics/trainers/front_pics/leader_norman.png"
+  },
+  {
+   "command": "python3 agents/orchestrator/style_kit.py score agents/work/ideas-1/leaders/lumi-battle.png --kind battle",
+   "exit_code": 1,
+   "result": "0 faults of the format, 7 measures missed, the lit side's outline (95 and 96) and the filled frame (39) among them"
+  },
+  {
+   "command": "python3 agents/orchestrator/style_kit.py score agents/work/ideas-1/leaders/mote-battle.png --kind battle",
+   "exit_code": 1,
+   "result": "0 faults of the format, 6 measures missed, the lit side's outline (95 and 96) and the filled frame (45) among them"
+  },
+  {
+   "command": "python3 agents/orchestrator/style_kit.py score on lumi-map.png and mote-map.png --kind map",
+   "exit_code": 1,
+   "result": "missed: lowest row: 31; the game's range is 30 to 30 (both)"
+  },
+  {
+   "command": "python3 agents/orchestrator/sprite_parts.py walk with norman.png as figure and pattern",
+   "exit_code": 0,
+   "result": "frames 0 to 2 and 5 to 8 equal his colour for colour; 3 and 4 differ in the arms"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "8677b2db6dfb48beff64dd2091f9368e5abdbd0e",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "style_kit.py, yardstick(): an empty or cut measures table let score pass any picture",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "style_kit.py: a wrong option ended with 2 (wrong format), an unreadable table with a traceback",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "style_kit.py, writable(): a hard link to a game picture that the command does not read gets past the refusal of app/",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/WORKFLOWS.md, The look: 'a change to the boxes' makes measure --check end with 1 only when a head or eyes box changes a number; hand and pose boxes are not in the table",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "sprite_parts.py: walk --out FOLDER prints its success lines before it refuses",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "style_kit.py, faults(): two entries that become one colour are not named when neither is used, or when one is entry 0; harmless in the game",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "style_kit.py, yardstick(): a table cut inside the last number of its last data row is still read",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "style_kit.py: measure --check on a table with a field over 131,072 characters ends in a traceback",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "style_kit.py, score(): a missing shared palette file of the game is reported as a wrong format (2), not 3",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No ROM was built (the order said none is needed). The whole folder of the orchestrator's tests was not run, only the files the change touches. The findings that were no must-fix, but for the exit codes, are open. The ticket's file, board and log are untouched.",
+ "minutes": 23
+}
