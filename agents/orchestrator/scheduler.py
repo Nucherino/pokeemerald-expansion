@@ -22,10 +22,16 @@ AND again each time the queue is planned or a job is started. An entry changed b
 what the script cannot see is a hand that sets a running job's state to done or withdrawn:
 - `retired_profiles` in the settings is a list of names, or left out; anything else is a fault of the settings, and
   the queue is not read with them (status, add, plan, event, replay);
-- a job whose history is not a list is held, and nothing that would be written into it is recorded (`started`, `done`,
-  `failed`, `slot-lost`): it is put right by hand. The reason of `failed` and `slot-lost` is one line;
-- a job's commit is a commit's own id: a job for a slot whose id names another object this repository has, such as an
-  annotated tag, is held, whatever its kind says of commits. run_job.py refuses it on any machine;
+- a kind of job has only the keys that a script reads (KIND_KEYS), its `commit` is `any` or `on dev` and its `reads`
+  is `everything`, each where it has one; anything else is a fault of the settings to this command line (settings_fault).
+  run_job.py does not ask it this: a machine goes by what it reads itself;
+- a job whose history is not a list is held, and no event of it is recorded (`started`, `heartbeat`, `done`,
+  `failed`, `slot-lost`, `withdrawn`): it is put right by hand;
+- the reason of `failed`, `slot-lost` and `withdrawn` is one line of printable text; in one that was written into the
+  file by hand, `status` and a plan print what does not print as its escape;
+- a job's commit is a commit's own id: a job whose id names another object this repository has, such as an
+  annotated tag, is held, for a slot or for this machine, whatever its kind says of commits. run_job.py refuses it
+  on any machine;
 - an entry that is not whole (its kind, where it runs, its state, its tries, its commit and ROM, its command), two
   entries with one id, and two entries that hold one slot are reported as INVALID and never planned; and while
   such an entry says it is assigned or running, or its state cannot be read, it may hold a slot or this machine,
@@ -63,8 +69,9 @@ what the script cannot see is a hand that sets a running job's state to done or 
   for a round. The checks' and the builders' are one pool: each job of either counts the slots of both, against the
   smaller of the two numbers. A slot whose job falls under no part, or whose entry is not whole, counts for every part;
 - a job for a slot whose kind does not say `commit: any` is held unless `dev` holds its commit: an ancestor of
-  refs/remotes/origin/dev, GitHub's `dev` as this checkout last fetched or pushed it (the local branch may hold
-  merges that no machine can see; this script runs no fetch, though in a partial clone git itself fetches a commit
+  refs/remotes/origin/dev, GitHub's `dev` as this checkout last fetched or pushed it (that ref by its whole name: no
+  branch or tag of the name stands in for it. The local branch may hold merges that no machine can see; this script
+  runs no fetch, though in a partial clone git itself fetches a commit
   it lacks when asked about it). Without that ref, without the commit, or in a shallow
   clone that does not show it, the job is held too, and the line says which. `add` takes such a job, held, and it
   is planned once `dev` holds the commit. run_job.py asks again on the machine. A job for this machine is not
@@ -98,8 +105,9 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
   (--session-ended), whether the job was done, failed or lost. Or, for done and failed, it gives the job's own record
   as run_job.py wrote it (--record FILE), which shows that the job has ended: the session is kept and can serve the
-  slot's next job. The record counts only when it names this job, this try, the entry's slot, commit, ROM and
-  command, and an end, and says the job ended as the event does. A lost slot has no record and needs --session-ended;
+  slot's next job. The record counts only when it names this job, this try, the entry's slot (`here` for a job of this
+  machine), commit, ROM and command, and an end, and says the job ended as the event does. A lost slot has no record and
+  needs --session-ended;
 - a job that is not wanted any more is withdrawn: one that waits, is assigned or is stopped, or whose entry is not
   whole; not one that is running or done, and not an id two entries have. An assigned pool job's slot is free only
   with --session-ended. The entry stays in the file, with its id, key and tries, and nothing is recorded on it or
@@ -107,8 +115,7 @@ what the script cannot see is a hand that sets a running job's state to done or 
 - an entry that is not whole and whose state is neither waiting nor stopped may still run, so withdrawing it needs
   --session-ended on this machine as well: for a job that runs here the word says that the caller has seen that it
   no longer runs (the machine's locks still count its programs until they end);
-- the reason of a withdrawal is one line, --slot does not go with it, and an entry whose history is not a list is
-  not withdrawn: it is put right by hand.
+- --slot does not go with a withdrawal.
 """
 import argparse
 import contextlib
@@ -147,6 +154,9 @@ MOST_TRIES = 9
 AGAIN = "a new entry with a new id, its own result folder if it writes results, `repeat_on_purpose`"
 FAILED = ("failed", "lock-timeout", "timed-out")  # the states run_job.py records for a job that did not end well
 LOCK_SECONDS = 30  # how long a command waits for another that is writing the queue
+# every key of a kind in job_kinds that a script reads, and the words that two of them may hold
+KIND_KEYS = ("priority", "emulators", "cores", "groups", "minutes", "retries", "needs_model", "commit", "reads", "detached", "commands")
+KIND_WORDS = {"commit": ("any", "on dev"), "reads": ("everything",)}
 KEPT = ("id", "kind", "where", "commit", "rom_sha1", "command", "key", "profile", "repeat_on_purpose", "pin_slot", "owner_yes", "round", "note", "builds_on")
 
 
@@ -197,6 +207,20 @@ def plain(text) -> str:
     return re.sub(r"\s+", "", str(text)).casefold()
 
 
+def reason_fault(reason: str) -> str:
+    """'' when the reason is empty or one line of printable text: `status` prints it as it is."""
+    if reason and reason.splitlines() != [reason]:
+        return "the reason holds a line break: give it as one line"
+    if not reason.isprintable():
+        return "the reason holds a character that does not print, such as a tab or a terminal's escape: give it as plain text"
+    return ""
+
+
+def shown(reason) -> str:
+    """A stored reason as a line may print it: one written into the file by hand may hold anything."""
+    return "".join(char if char.isprintable() else char.encode("unicode_escape").decode("ascii") for char in str(reason))
+
+
 def not_a_commit(commit: str) -> str:
     """'' unless this repository has an object of this id that is no commit: git peels an annotated tag's id to the
     commit it names, and a job's commit is a commit's own id."""
@@ -233,11 +257,12 @@ def not_on_dev(commit: str) -> str:
     No fetch is run here; in a partial clone git itself fetches a commit it lacks when asked about it."""
     short = commit[:10]
     try:
-        if not job_auth.git("merge-base", "--is-ancestor", commit, DEV).returncode:
-            return ""
-        if job_auth.git("rev-parse", "--verify", "--quiet", f"{DEV}^{{commit}}").returncode:
+        # asked first, by the whole name: where the ref is missing, git reads a branch or a tag of that name in its place
+        if job_auth.git("show-ref", "--verify", "--quiet", DEV).returncode:
             return (f"this checkout has no origin/{job_auth.BRANCH} to show that it holds its commit {short} "
                     f"(`git fetch origin +refs/heads/{job_auth.BRANCH}:{DEV}` brings it)")
+        if not job_auth.git("merge-base", "--is-ancestor", commit, DEV).returncode:
+            return ""
         if job_auth.git("cat-file", "-e", f"{commit}^{{commit}}").returncode:
             return f"this repository does not have its commit {short}"
         if job_auth.git("rev-parse", "--is-shallow-repository").stdout.strip() == "true":  # git's no may be for want of history
@@ -267,8 +292,10 @@ def locked(path: Path, seconds: float | None = None):
         yield
 
 
-def settings_fault(settings) -> str:
-    """'' when agents/config/resources.yaml has what this script reads from it, in the shape it reads it."""
+def settings_fault(settings, words: bool = True) -> str:
+    """'' when agents/config/resources.yaml has what this script reads from it, in the shape it reads it. With `words`,
+    also no key of a kind that no script reads, and no word of `commit` or `reads` that the scripts do not know: a
+    Queue that run_job.py makes is not asked that, and run_job.py refuses what it cannot go by itself."""
     where = "agents/config/resources.yaml"
     if not isinstance(settings, dict):
         return f"{where} is not a list of settings"
@@ -283,6 +310,12 @@ def settings_fault(settings) -> str:
         if not isinstance(kind, dict) or kind.get("priority") not in priorities or not isinstance(kind.get("groups"), list) \
                 or type(kind.get("minutes")) not in (int, float) or type(kind.get("needs_model")) is not bool:
             return f"{where}: the kind {name} does not have its priority (one of the priorities), groups, minutes and needs_model"
+        if words:
+            if unknown := [key for key in kind if key not in KIND_KEYS]:
+                return f"{where}: the kind {name} has a key that no script reads: {repr(unknown[0])[:60]}"
+            for key, known in KIND_WORDS.items():
+                if key in kind and kind[key] not in known:
+                    return f"{where}: the kind {name} has `{key}` {repr(kind[key])[:60]}, and the scripts know only {' and '.join(f'`{word}`' for word in known)}"
         for entry in kind.get("commands") if isinstance(kind.get("commands"), list) else [None]:
             if not isinstance(entry, dict) or not isinstance(entry.get("start"), list) or not entry["start"] or not all(isinstance(word, str) for word in entry["start"]) \
                     or not isinstance(entry.get("rest"), str):
@@ -346,8 +379,8 @@ class Queue:
     def __init__(self, data: dict, settings: dict, ask_dev: bool = False, listed: tuple | list = ()) -> None:
         if not isinstance(data, dict) or not isinstance(data.setdefault("jobs", []), list):
             raise No("the queue is not a list of jobs")
-        if settings_fault(settings):
-            raise No(settings_fault(settings))
+        if why := settings_fault(settings, words=False):  # the command line asks for the words as well (main)
+            raise No(why)
         self.data, self.settings, self.ask_dev, self.listed = data, settings, ask_dev, listed
 
     # -- reading ---------------------------------------------------------------------------------------------------
@@ -533,10 +566,10 @@ class Queue:
                                 else (" for builders and checks together", "spending.builders.machines"))
                 count = f"{len(counted)} pool slots are in use" + (" that count for it" if len(counted) < len(others) else "")
                 return f"the spending approval covers {most} machines at once{whose}, and {count} ({where})"
-            if self.ask_dev and (other := not_a_commit(job["commit"])):
-                return other
-            lacks = not_on_dev(job["commit"]) if self.ask_dev and kind.get("commit") != "any" else ""  # as run_job.py asks on the machine
-            if lacks:
+        if self.ask_dev and (other := not_a_commit(job["commit"])):  # here too: run_job.py refuses it on any machine
+            return other
+        if job["where"] == "pool" and self.ask_dev and kind.get("commit") != "any":  # as run_job.py asks on the machine
+            if lacks := not_on_dev(job["commit"]):
                 return f"a {job['kind']} job runs on a slot only on a commit that `{job_auth.BRANCH}` holds, and {lacks}"
         return ""
 
@@ -649,7 +682,7 @@ class Queue:
                               f"stop it, then `event failed --job {job['id']} --reason timed-out`{ways}")
         for job in whole:
             if job["state"] == "stopped" and not job.get("ticket_asked"):
-                orders.append(f"TICKET: {job['id']} failed {job['tries']} times ({job.get('reason', 'no reason given')}) and is stopped: open a ticket for it. "
+                orders.append(f"TICKET: {job['id']} failed {job['tries']} times ({shown(job.get('reason', 'no reason given'))}) and is stopped: open a ticket for it. "
                               f"To run the work again: {AGAIN} and, where the job needs one, the owner's yes for it.")
                 if record:
                     job["ticket_asked"] = True
@@ -722,7 +755,7 @@ class Queue:
         why = self.fault(job)
         if why:
             raise No(f"{job_id}: the queue's entry is not whole ({why}); nothing is recorded on it")
-        if what != "heartbeat" and history_fault(job):
+        if history_fault(job):
             raise No(f"{job_id}: {history_fault(job)}: put the queue's file right by hand")
         pool = job["where"] == "pool"
         if what == "started":
@@ -744,8 +777,8 @@ class Queue:
             job["heartbeat"] = at
             return "still running"
         elif what in ("done", "failed", "slot-lost"):
-            if what != "done" and reason and reason.splitlines() != [reason]:
-                raise No(f"{job_id}: the reason holds a line break: give it as one line")
+            if what != "done" and (unfit := reason_fault(reason)):
+                raise No(f"{job_id}: {unfit}")
             if what == "done" and job["state"] != "running":
                 raise No(f"{job_id} is {job['state']}, not running")
             if job["state"] not in ("running", "assigned"):
@@ -790,8 +823,8 @@ class Queue:
             raise No(f"{job_id}: its history is not a list, so the withdrawal cannot be written into it: put the queue's file right by hand")
         if not reason.strip():
             raise No(f"{job_id}: say why with --reason: the queue's history keeps it")
-        if reason.splitlines() != [reason]:
-            raise No(f"{job_id}: the reason holds a line break: give it as one line")
+        if unfit := reason_fault(reason):
+            raise No(f"{job_id}: {unfit}")
         if record is not None:
             raise No(f"{job_id}: {record_fault(job, 'withdrawn', record)}")
         # a slot's session may be alive unless the job waits or is stopped, or it surely runs here and names no slot
@@ -818,13 +851,13 @@ class Queue:
         out, gone = [], []
         for job in self.data["jobs"]:
             if self.withdrawn(job):
-                gone.append(f"  {self.name(job)}: {job.get('kind')}, {job.get('where')}, try {job.get('tries')}, {job.get('reason', 'no reason given')}")
+                gone.append(f"  {self.name(job)}: {job.get('kind')}, {job.get('where')}, try {job.get('tries')}, {shown(job.get('reason', 'no reason given'))}")
                 continue
             if self.fault(job):
                 out.append(f"{self.name(job)}: INVALID: {self.fault(job)}")
                 continue
             where = "here" if job["where"] == "here" else f"slot {job['slot']}" if job.get("slot") else "pool"
-            out.append(f"{job['id']}: {job['state']}, {job['kind']}, {where}, try {job['tries']}" + (f", {job['reason']}" if job.get("reason") else ""))
+            out.append(f"{job['id']}: {job['state']}, {job['kind']}, {where}, try {job['tries']}" + (f", {shown(job['reason'])}" if job.get("reason") else ""))
         if gone:
             out += ["withdrawn, never planned again:", *gone]
         counts = ", ".join(f"{sum(isinstance(job, dict) and job.get('state') == state for job in self.data['jobs'])} {state}"
@@ -948,6 +981,8 @@ def main(arguments: list[str] | None = None) -> int:
     args = parser.parse_args(arguments)
     try:
         settings = conf.load(REPO / "agents/config/resources.yaml")
+        if why := settings_fault(settings):
+            raise No(why)
         if args.word == "replay":
             print("\n".join(replay(json.loads(args.file.read_text()), settings)))
             return 0

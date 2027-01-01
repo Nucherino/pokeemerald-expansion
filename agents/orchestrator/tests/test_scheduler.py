@@ -7,6 +7,7 @@ import copy
 import datetime
 import gzip
 import hashlib
+import io
 import json
 import os
 import re
@@ -1357,6 +1358,69 @@ class ShapesAndLines(unittest.TestCase):
                     self.assertEqual(queue.data, before)
         self.assertIn("stopped, a ticket is asked for", queue.event("failed", "a", NOW, reason="timed-out", session_ended=True))
 
+    def test_a_running_job_whose_history_is_not_a_list_takes_no_heartbeat(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"))
+        queue.plan(NOW, record=True)
+        queue.event("started", "a", NOW)
+        queue.job("a")["history"] = "queued"
+        before = copy.deepcopy(queue.data)
+        with self.assertRaisesRegex(scheduler.No, "^a: its history is not a list, .*: put the queue's file right by hand$"):
+            queue.event("heartbeat", "a", "2027-01-05T10:15:00Z")
+        self.assertEqual(queue.data, before)
+
+    def test_a_reason_with_a_character_that_does_not_print_is_refused(self) -> None:
+        said = "^a: the reason holds a character that does not print, such as a tab or a terminal's escape: give it as plain text$"
+        for what in ("failed", "slot-lost", "withdrawn"):
+            queue = queue_of(approved(), job("a", "story-check"))
+            queue.plan(NOW, record=True)
+            before = copy.deepcopy(queue.data)
+            for reason in ("timed\x1b[2Jout", "\x1b]0;a title\x07", "timed\tout", "bell\x07", "back\x08", "nul\x00", "csi\x9b2J", "turned\u202eround", "half\udcff"):
+                with self.subTest(what=what, reason=reason):
+                    with self.assertRaisesRegex(scheduler.No, said):
+                        queue.event(what, "a", NOW, reason=reason, session_ended=True)
+                    self.assertEqual(queue.data, before)
+            queue.event(what, "a", NOW, reason="the owner's words: \u00ab stop \u00bb, 10 \u00b0C", session_ended=True)  # any text that prints
+            self.assertEqual(queue.job("a")["reason"], "the owner's words: \u00ab stop \u00bb, 10 \u00b0C")
+
+    def test_a_reason_written_in_by_hand_is_printed_as_one_line_of_text(self) -> None:
+        queue = queue_of(approved(), job("waits", "story-check"), job("stopped", "story-check"), job("gone", "story-check"))
+        for name, state in (("waits", "waiting"), ("stopped", "stopped"), ("gone", "withdrawn")):
+            queue.job(name).update(state=state, reason="x\x1b[2J\nwaits: done")
+        written = "x\\x1b[2J\\nwaits: done"
+        status = queue.status()
+        self.assertEqual([line for line in status if written in line],
+                         [f"waits: waiting, story-check, pool, try 0, {written}", f"stopped: stopped, story-check, pool, try 0, {written}",
+                          f"  gone: story-check, pool, try 0, {written}"])
+        ticket = [line for line in queue.plan(NOW) if line.startswith("TICKET")]
+        self.assertEqual(len(ticket), 1)
+        self.assertIn(f"({written}) and is stopped", ticket[0])
+        self.assertTrue(all(line.isprintable() for line in status + ticket), status + ticket)
+
+    def test_a_kind_with_a_key_or_a_word_that_no_script_knows_is_a_fault_of_the_settings(self) -> None:
+        where = "agents/config/resources.yaml: the kind smoke has"
+        for change, why in (({"Reads": "everything"}, "a key that no script reads: 'Reads'"), ({"commits": "any"}, "a key that no script reads: 'commits'"),
+                            ({"commit": "Any"}, "`commit` 'Any', and the scripts know only `any` and `on dev`"),
+                            ({"commit": None}, "`commit` None, and the scripts know only `any` and `on dev`"),
+                            ({"reads": "sources"}, "`reads` 'sources', and the scripts know only `everything`"),
+                            ({"reads": ["everything"]}, "`reads` ['everything'], and the scripts know only `everything`")):
+            settings = approved()
+            settings["job_kinds"]["smoke"].update(change)
+            with self.subTest(change=change):
+                self.assertEqual(scheduler.settings_fault(settings), f"{where} {why}")
+                scheduler.Queue({"jobs": []}, settings)  # run_job.py's queue: a machine goes by what it reads itself
+                with tempfile.TemporaryDirectory() as folder, mock.patch.object(scheduler.conf, "load", return_value=settings), \
+                        mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(Path(folder) / "locks")}):
+                    queue = Path(folder) / "queue.json"
+                    for words in (["status"], ["plan", "--dry-run"], ["plan"]):
+                        with contextlib.redirect_stderr(io.StringIO()) as said:
+                            self.assertEqual(scheduler.main(["--queue", str(queue), *words]), 1)
+                        self.assertEqual(said.getvalue(), f"refused: {where} {why}\n")
+                    self.assertFalse(queue.exists())
+        settings = approved()
+        del settings["job_kinds"]["smoke"]["commit"]  # left out: read as `on dev`
+        settings["job_kinds"]["smoke"].update(reads="everything", detached=[])
+        self.assertEqual(scheduler.settings_fault(settings), "")
+
 
 class PaidWork(unittest.TestCase):
     """TLS-131, the owner's words of Dec 30: a yes names its end day and the exact job; a failed paid job waits; no
@@ -1661,6 +1725,26 @@ class OnlyWhatDevHolds(unittest.TestCase):
         why = f"its commit {tag[:10]} is the id of a tag, not of a commit: a job names the commit itself"
         self.assertEqual(sorted(self.plan()), [f"HELD: part (gate-part): {why}.", f"HELD: sim (sim-share): {why}."])
         self.assertEqual([j["state"] for j in json.loads(self.queue.read_text())["jobs"]], ["waiting", "waiting"])
+
+    def test_a_tag_s_id_is_held_for_this_machine_too(self) -> None:
+        self.git("tag", "-a", "-m", "a made-up tag", "v1", self.on)
+        tag = self.git("rev-parse", "v1")
+        self.add(job("here", "unit-tests", "here", commit=tag))
+        why = f"its commit {tag[:10]} is the id of a tag, not of a commit: a job names the commit itself"
+        self.assertEqual(self.plan(), [f"HELD: here (unit-tests): {why}."])
+        refused = self.tool("event", "started", "--job", "here", "--at", NOW)
+        self.assertEqual((refused.returncode, refused.stderr), (1, f"refused: here may not start: {why}\n"))
+
+    def test_no_branch_or_tag_stands_in_for_a_missing_origin_dev(self) -> None:
+        self.add(job("sim", "sim-share", commit=self.on))
+        self.git("update-ref", "-d", self.DEV)
+        why = self.held("sim", "sim-share", f"this checkout has no origin/dev to show that it holds its commit {self.on[:10]} "
+                                            f"(`git fetch origin +refs/heads/dev:{self.DEV}` brings it)")
+        for stand_in in (f"refs/heads/{self.DEV}", f"refs/tags/{self.DEV}"):
+            with self.subTest(stand_in):
+                self.git("update-ref", stand_in, self.on)
+                self.assertEqual(self.plan(), [why])
+                self.git("update-ref", "-d", stand_in)
 
 
 class CommandLine(unittest.TestCase):
