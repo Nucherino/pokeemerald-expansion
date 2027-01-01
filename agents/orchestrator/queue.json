@@ -1932,18 +1932,20 @@
     "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.]",
     "digest": "01c25c67900b8f5df9a0fc31bd505508d42d91cd9c9de5ece1a67662b5575eb2"
    },
-   "state": "running",
+   "state": "done",
    "tries": 0,
-   "slot": 3,
+   "slot": null,
    "added": "2027-01-01T11:06:09Z",
    "history": [
     "2027-01-01T11:06:09Z queued",
     "2027-01-01T11:06:09Z assigned to slot 3",
-    "2027-01-01T11:06:49Z started on slot 3"
+    "2027-01-01T11:06:49Z started on slot 3",
+    "2027-01-01T13:36:14Z done"
    ],
    "assigned": "2027-01-01T11:06:09Z",
    "started": "2027-01-01T11:06:49Z",
-   "heartbeat": "2027-01-01T11:06:49Z"
+   "heartbeat": "2027-01-01T11:06:49Z",
+   "ended": "2027-01-01T13:36:14Z"
   },
   {
    "id": "build-bal-040",
