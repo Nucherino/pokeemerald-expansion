@@ -133,6 +133,13 @@ def queue_of(settings: dict, *jobs: dict) -> scheduler.Queue:
     return queue
 
 
+def own_locks(test: unittest.TestCase, root: Path) -> None:
+    """Until the test ends, it and everything it starts take their locks below `root`, not in the machine's folder."""
+    patched = mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(root / "locks")})
+    patched.start()
+    test.addCleanup(patched.stop)
+
+
 def short(orders: list[str]) -> list[str]:
     """START slot N job | HELD job | WAITS job | RUN HERE job | LOOK job | STOP job | TICKET job."""
     out = []
@@ -1058,6 +1065,7 @@ class TheRecordFreesTheSlot(unittest.TestCase):
     def test_the_command_line_reads_the_record_from_its_file(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
+            own_locks(self, root)
             queue, made = root / "queue.json", self.running()
             queue.write_text(json.dumps(made.data))
             before, fits = queue.read_bytes(), self.record(made)
@@ -1753,6 +1761,7 @@ class CommandLine(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
         self.queue = self.root / "queue.json"
+        own_locks(self, self.root)
 
     def tool(self, *words: str) -> subprocess.CompletedProcess:
         return subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(self.queue), *words], capture_output=True, text=True)
@@ -1956,8 +1965,8 @@ class RunJob(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name).resolve()
         self.work, origin = self.root / "work", self.root / "origin.git"
-        self.env = {**{k: v for k, v in os.environ.items() if not k.startswith("GIT_")}, "MONOTYPE_LOCKS": str(self.root / "locks"), "GIT_CONFIG_GLOBAL": "/dev/null",
-                    "GIT_CONFIG_SYSTEM": "/dev/null"}
+        own_locks(self, self.root)
+        self.env = {**{k: v for k, v in os.environ.items() if not k.startswith("GIT_")}, "GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"}
         subprocess.run(["git", "init", "-q", "--bare", "-b", "dev", str(origin)], check=True, env=self.env)
         subprocess.run(["git", "init", "-q", "-b", "dev", str(self.work)], check=True, env=self.env)
         for name in ("run_job.py", "scheduler.py", "locks.py", "conf.py", "job_auth.py"):
@@ -2138,7 +2147,7 @@ class RunJob(unittest.TestCase):
         self.assertEqual(running.wait(timeout=60), 0)
         self.assertGreater(time.monotonic() - began, 2.0)
         self.assertEqual(self.in_queue("tools")["state"], "done")
-        with scheduler.locked(queue, seconds=0.2):  # this process's own lock folder: free
+        with scheduler.locked(queue, seconds=0.2):  # the run's lock folder: free again
             pass
 
     def test_a_players_job_is_not_over_while_its_players_run(self) -> None:
@@ -2199,6 +2208,25 @@ class RunJob(unittest.TestCase):
         self.queue(self.job(round="r9"))
         self.assertEqual(self.run_job("tools", "--here").returncode, 0)
         self.assertEqual(json.loads((self.work / "agents/results/rounds/r9/jobs/tools/record-try1.json").read_text())["state"], "done")
+
+
+class LockFolder(unittest.TestCase):
+    """The tests that write a made-up queue leave nothing in the machine's lock folder."""
+
+    def test_a_made_up_queue_leaves_the_machines_lock_folder_as_it_was(self) -> None:
+        """The machine's own folder is the one locks.py takes when MONOTYPE_LOCKS names none: here below a made-up home,
+        so that nothing else on this machine is counted and a failure leaves nothing behind either."""
+        writers = [CommandLine("test_add_a_dry_run_a_plan_and_what_happened"),
+                   CommandLine("test_a_command_that_writes_waits_for_the_one_that_is_writing_and_not_without_end"),
+                   TheRecordFreesTheSlot("test_the_command_line_reads_the_record_from_its_file"),
+                   RunJob("test_the_queue_has_one_writer_at_a_time")]
+        with tempfile.TemporaryDirectory() as home, mock.patch.dict(os.environ, {"HOME": home}):
+            os.environ.pop("MONOTYPE_LOCKS", None)
+            before = sorted(locks.default_folder().glob("*"))
+            result = unittest.TestResult()
+            unittest.TestSuite(writers).run(result)
+            self.assertEqual((result.testsRun, result.errors, result.failures), (len(writers), [], []))
+            self.assertEqual(sorted(locks.default_folder().glob("*")), before)
 
 
 if __name__ == "__main__":

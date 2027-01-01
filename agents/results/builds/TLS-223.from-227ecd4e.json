@@ -1,0 +1,53 @@
+{
+ "ticket": "TLS-223",
+ "slot": 4,
+ "from": "227ecd4ebb0ae26f460e9189e3e5d066f26ee0f4",
+ "commit": "1063fb8f2ba547469624c26cdc163d999181bdc4",
+ "summary": "Four tests of test_scheduler.py (two of CommandLine, the record-from-its-file test, the one-writer test of RunJob) took the queue's lock in the machine's lock folder and the file stayed. A helper own_locks gives a test a lock folder of its own. A new test, LockFolder, runs those four with a made-up HOME and fails when any file is left; before the fix it failed with 4 queue files. The other three files of the ticket's paths already set MONOTYPE_LOCKS and needed no change. The new test runs only those four: a later test that writes a queue without own_locks is not caught by it.",
+ "checks": [
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_scheduler.py",
+   "exit_code": 0,
+   "result": "Ran 116 tests, OK; ls ~/.cache/monotype-locks | wc -l was 1 before and after"
+  },
+  {
+   "command": "PYTHONPATH=agents/orchestrator/tests python3 -m unittest test_scheduler.LockFolder",
+   "exit_code": 0,
+   "result": "Ran 1 test, OK"
+  },
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "the ROM built (on COMMIT, before the change)"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "1063fb8f2ba547469624c26cdc163d999181bdc4",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "Outside the paths: test_locks.BuildGuard still makes guard.lock in the default lock folder when it is not there (it runs app/Makefile without MONOTYPE_LOCKS). One fixed file, it does not pile up; on a fresh machine the count goes from 0 to 1. A small follow-up in test_locks.py would cover it.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's proposed line in the commands document (how to remove old queue-*.lock files while no job holds a lock) is not written: docs/WORKFLOWS.md is outside the paths.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The docstring of LockFolder speaks of all tests that write a made-up queue; the test runs only four named ones.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's log has no builder line; a builder does not change the ticket.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The builder did not run the whole folder of the orchestrator's tests on the change (only test_scheduler.py); it ran it once on COMMIT with a made-up HOME to find the leaking tests (1022 tests, no failure). The reviewer ran it on the change (1023 tests, OK, no queue file left). The line in docs/WORKFLOWS.md is not written. Seen beside the ticket: `python3 -m unittest agents/orchestrator/tests/test_scheduler.py` cannot import test_locks when the file is run alone, as on COMMIT.",
+ "minutes": 45
+}
