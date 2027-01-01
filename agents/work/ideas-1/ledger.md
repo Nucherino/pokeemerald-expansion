@@ -198,3 +198,65 @@ What follows from them:
   changed; it is asked of the owner.
 - Five more machines started on slots 6 to 10: BAL-043 to BAL-046 and TLS-270.
 
+## Jan 1, 2027, 18:00 UTC: the owner's answers after eight hours away
+
+The owner's message, whole:
+
+> Show me 3 new sorrel designs
+> Lumi option 3 but improve it so the art style fits the rest of the characters
+> Mote option C, iterate once more to improve that style
+>
+> Yes build those tickets of campaign piece 1 that a player cannot see and that need no choice, art, map or words from you
+>
+> Yes the play test can be ten Haiku players, one per changed type, in place of three
+>
+> Yes update the showcase, make this always a yes for me, always update the showcase when the game changes
+>
+> Yes to all the recommendations for the six story decisions
+>
+> Winona gets jumpluff, Juan gets Empoleon
+>
+> Shelmet evolves with the linking chord
+>
+> Yes add app/src/monotype/trials.c to BAL-038's paths
+>
+> Yes Mudbray takes Steel (BAL-044): Iron Head at level 28
+>
+> Yes update Mays advice
+>
+> Yes the two new scripts, tests/gfx_check.py (TLS-161) and tests/play/clip.py (TLS-309), get their entries in the push gate's table
+>
+> Yes have agents/orchestrator/tests/test_sim_jobs.py join TLS-225's paths
+>
+> For TLS-311, fix the driver, with a test, and change nothing in what a run must show to pass
+>
+> Also make sure any changed pokemon types also changes the TM/HMs they can learn and how type specific held items work.
+
+How each is read and what follows:
+
+- **Leaders' pictures:** three new designs for Sorrel; Lumi's third option (C) redrawn so its style fits the game's
+  other characters; Mote's option C taken one round further. Proposals only, shown to the owner; no art enters the
+  game on this.
+- **Campaign piece 1:** the tickets a player cannot see and that need no choice, art, map or words of the owner's
+  may be built. Which those are is taken from the corrected table of `campaign-piece-1.md` (the second reading found
+  two of the drafts not ready as written), strictly: old saves count as something a player sees.
+- **Play test:** ten Haiku players, one for each changed type, in place of three; still when the variety is on `dev`.
+- **Showcase: a standing yes.** The showcase's data is updated whenever the game changes, without asking. Written
+  into `CLAUDE.md` and `docs/WORKFLOWS.md`. Its wording and anything else public stay the owner's.
+- **The six story decisions:** all as recommended in `story-1-campaign-v4.md` (storm after Badge 11 and ended after
+  12; Groudon and Kyogre to the Cave of Origin for Ground and Water players; one storm at a time; the League asks
+  fourteen Badges and both orbs, rematches optional; Brandon stays; aces at 98, 98, 99, 99, 100). The owner decided
+  before the corrected paper was in; what the second reading found about them is told to the owner as findings.
+- **BAL-038:** Winona gets Jumpluff in Tropius's place; Juan gets Empoleon in Lapras's place (not Dewgong, which the
+  builder had put in on its own); `app/src/monotype/trials.c` joins its paths for Aggron's Iron Head.
+- **BAL-042:** Shelmet evolves with the Linking Cord.
+- **BAL-044:** Mudbray takes Steel, Iron Head at level 28.
+- **"Yes update Mays advice"** is read as the answer to the question that began "May the Oldale mentor's box for
+  Ground change to match the new advice": yes, it changes (TXT-046). Every other question of that message has its
+  own answer, and this is the one left.
+- **The push gate's table:** `tests/gfx_check.py` and `tests/play/clip.py` get their entries (TLS-312).
+- **TLS-225:** `agents/orchestrator/tests/test_sim_jobs.py` joins its paths.
+- **TLS-311:** approved: the driver is fixed, with a test, and nothing changes in what a run must show to pass.
+- **New, for every changed type:** the TMs and HMs a retyped Pokemon can learn follow its new type, and items that
+  work by the holder's type are checked for it (BAL-050).
+

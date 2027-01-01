@@ -28,6 +28,8 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
 - **The owner says yes first**: balance (levels, teams, moves, stats), story, wild lists, new maps, new art, a
   redesigned screen (offer three options as pictures), anything public (a release, the showcase's wording, the
   repository's settings), and anything that costs tokens beyond this session (players, a round of a team).
+- The showcase's data is updated whenever a game change reaches `dev`, without asking (the owner's standing yes,
+  Jan 1, 2027; `docs/WORKFLOWS.md`, "Showcase"). Its wording still waits for the owner.
 - A ticket marked `needs_owner: yes` is not built before the yes. Ask in plain words, with what it changes.
 - A follow-up ticket found while building may be approved by you when it changes no rule; one that changes a rule,
   a check or the push gate waits for the owner.

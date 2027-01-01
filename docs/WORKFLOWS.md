@@ -1555,6 +1555,11 @@ and a last line that is only half written refuses the count: run it again.
 The page's source is in `showcase/`. Part 1 stays spoiler-free; teams, places and levels go in Part 2. It shows no
 win rates.
 
+**The owner's standing yes (Jan 1, 2027, no end day):** "Yes update the showcase, make this always a yes for me,
+always update the showcase when the game changes". So the page's data (`data.js`, `sprites.png`, and the
+screenshots where a shown screen changed) is made again and the page updated, without asking, whenever a game
+change reaches `dev`. The page's wording, a new section, and anything else public stay the owner's to allow.
+
 1. `uv run showcase/showcase_data.py > /tmp/data.js`, then copy it over `showcase/data.js` (the script also writes
    `showcase/sprites.png`).
 2. Publish `index.html`, `data.js`, `sprites.png` and `look.png` to the artifact (the orchestrator knows its id).

@@ -3,18 +3,18 @@ id: TLS-311
 team: tools
 owner_team: engineering
 title: The story check's fight driver picks the next Pokemon when the game asks for one
-status: proposed
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-01: For TLS-311, fix the driver, with a test, and change nothing in what a run must show to pass [the owner's own words, Jan 1, 2027, about 18:00 UTC]
 size: normal
 seen: 1
 found_by: orchestrator
 evidence: -
 depends_on: -
 paths: tests/play/story_check.py, tests/play/check_harness.py, tests/README.md
-assignee: -
+assignee: coder-36
 reviewer: -
 tests: uv run tests/play/check_harness.py; uv run tests/play/story_check.py DRAGON
 tokens: 0
@@ -46,3 +46,7 @@ The new test fails on the old driver and passes on the new one. uv run tests/pla
 - 2027-01-01, the orchestrator: needs_owner set to 'yes' (it was 'no').
 - 2027-01-01, the orchestrator: discovered to analyzed.
 - 2027-01-01, the orchestrator: analyzed to proposed.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "For TLS-311, fix the driver, with a test, and change nothing in what a run must show to pass [the owner's own words, Jan 1, 2027, about 18:00 UTC]"
+- 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: assignee set to 'coder-36' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
