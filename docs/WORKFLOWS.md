@@ -385,9 +385,10 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
 - a run reads `dev`'s records of the commit too (`origin/dev` as last fetched: the script fetches nothing, so fetch
   first), because a push to `dev` is a fast-forward and holds them. No new record takes a name `dev` holds: it is
   numbered past `dev`'s, and a line says where `dev`'s is. A check whose newest record of the two is a pass that
-  only `dev` holds is not run, and one line says how to bring it:
-  `git checkout origin/dev -- agents/results/checks/<commit>/FILE`, then commit (the gate judges the pushed commit
-  alone; a commit that adds only records still counts as the commit before it, a merge commit does not). A check
+  only `dev` holds is not run, and one line says how to bring it (the gate judges the pushed commit alone): commit
+  your own records, then `git rebase origin/dev`. That is a fast-forward, or puts your commits of records on top of
+  `dev`'s, where they still count as the commit before them; never a merge commit, which no record counts for, and
+  never a commit of copied files, which stands beside `dev`'s and cannot be pushed. A check
   that plays the ROM, where only `dev` holds the commit's passing build record, is refused with the same advice:
   bring that record. A record file that differs from the one `origin/dev` holds under its name (written before a
   fetch) is not committed but reported to the orchestrator;

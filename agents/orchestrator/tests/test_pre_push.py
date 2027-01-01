@@ -1452,10 +1452,14 @@ class Gate(unittest.TestCase):
         self.git("reset", "-q", "--hard", change)
         return f"agents/results/checks/{change}"
 
-    def bring(self, *paths: str) -> None:
-        """What the script says to do with a record only dev holds."""
-        self.git("checkout", "-q", "origin/dev", "--", *paths)
-        self.git("commit", "-q", "-m", "records brought from dev")
+    def advice(self, *paths: str) -> str:
+        """The script's words for records that only dev holds."""
+        return (f"bring it from dev, which holds {' '.join(paths)}: commit your own records, then git rebase origin/dev "
+                "(no merge: no record counts for a merge commit)")
+
+    def bring(self) -> None:
+        """What those words say to do, once this checkout's own records are committed."""
+        self.git("rebase", "-q", "origin/dev")
 
     def test_a_pass_only_on_dev_is_not_run_again_and_says_where_it_is(self) -> None:
         self.write("src/game.c", "int main(void) { return 1; }\n")
@@ -1469,10 +1473,10 @@ class Gate(unittest.TestCase):
                 self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
                 for name in words[1:] or ("lint", "units", "play"):
                     self.assertIn(f"{name}: not run: origin/dev holds its passing record for {change[:10]}, of {ended[name]}; no record is written. This branch does not "
-                                  f"hold it: before the push, bring it from dev and commit it (git checkout origin/dev -- {folder}/{name}.json)", ran.stdout)
+                                  f"hold it: before the push, {self.advice(f'{folder}/{name}.json')}", ran.stdout)
                 self.assertNotIn(" passed in ", ran.stdout)
                 self.assertEqual(self.stored(), {})
-        self.bring(*(f"{folder}/{name}.json" for name in ended))
+        self.bring()
         again = self.tool("--base", self.first)
         self.assertIn(f"play: not run: the branch holds its passing record for {change[:10]}, of {ended['play']}; no record is written\n", again.stdout, again.stderr)
         self.assertEqual(self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev").returncode, 0)
@@ -1485,12 +1489,12 @@ class Gate(unittest.TestCase):
         folder = self.only_dev_holds(change)
         theirs = self.git("show", f"origin/dev:{folder}/play.json").stdout
         said = (f"play: origin/dev holds {folder}/play.json, which this branch does not; this record is play.run-2.json, beside it. "
-                f"To have dev's too, bring it from dev and commit it (git checkout origin/dev -- {folder}/play.json)")
+                f"To have dev's too, {self.advice(f'{folder}/play.json')}")
         ran = self.tool("--base", self.first, "--only", "play")
         self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
         self.assertIn(said, ran.stdout)
         self.assertEqual(sorted(path.name for path in (self.work / folder).iterdir()), ["play.run-2.json"])
-        self.git("checkout", "-q", "origin/dev", "--", f"{folder}/play.json")  # brought and not committed: not written over either
+        self.git("checkout", "-q", "origin/dev", "--", f"{folder}/play.json")  # copied by hand and not committed: not written over either
         self.assertEqual(self.tool("--base", self.first, "--only", "play", SAY_PLAY_CODE="2").returncode, 1)
         self.assertEqual((self.work / folder / "play.json").read_text(), theirs)
         self.assertEqual(self.record(change, "play.run-2")["why"], "exit code 2")
@@ -1499,6 +1503,19 @@ class Gate(unittest.TestCase):
         skipped = self.tool("--skip", "play", "--by", "owner", "--why", "not on this machine")
         self.assertIn(said, skipped.stdout, skipped.stderr)
         self.assertIn(f"the record is {folder}/play.run-2.json", skipped.stdout)
+
+    def test_the_advice_followed_ends_in_a_push_that_dev_takes(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool(SAY_PLAY_CODE="1").returncode, 1)
+        self.commit("the records, play failed")
+        folder = self.only_dev_holds(change)
+        self.checked("play, run again", "--base", self.first)  # only play runs: the passes are dev's
+        self.assertEqual(sorted(path.name for path in (self.work / folder).iterdir()), ["play.run-2.json"])
+        self.bring()
+        pushed = self.push()  # the real hook judges it
+        self.assertEqual(pushed.returncode, 0, pushed.stderr)
+        self.assertEqual(self.on_dev(), self.git("rev-parse", "HEAD").stdout.strip())
 
     def test_a_build_record_only_on_dev_is_brought_before_anything_plays(self) -> None:
         self.write("agents/config/test-routing.yaml", WITH_ROM)
@@ -1514,7 +1531,7 @@ class Gate(unittest.TestCase):
         self.commit("the build, and rom-play left out")
         ended = self.record(change, "build")["ended"]
         folder = self.only_dev_holds(change)
-        rom, build = self.work / "app/pokeemerald.gba", f"git checkout origin/dev -- {folder}/build.json"
+        rom, build = self.work / "app/pokeemerald.gba", f"{folder}/build.json"
         for there in (True, False):  # the ROM the record names is here, or no ROM at all
             if not there:
                 rom.unlink()
@@ -1522,12 +1539,12 @@ class Gate(unittest.TestCase):
             with self.subTest(rom_here=there):
                 self.assertEqual(refused.returncode, 2, refused.stdout + refused.stderr)
                 self.assertIn(f"refused: rom-play plays the ROM: origin/dev holds the passing build record for {change[:10]}, and this branch does not: "
-                              f"bring it from dev and commit it ({build}), then run this again", refused.stderr)
+                              f"{self.advice(build)}, then run this again", refused.stderr)
                 self.assertNotIn("run the build for this commit first", refused.stderr)
         kept = self.stored()  # the records of the set-up, which the branch does hold
         made = self.tool("--base", start, "--only", "build")  # the ROM is made here, and no record is written
         self.assertEqual((made.returncode, rom.read_bytes(), self.stored()), (0, b"rom", kept), made.stdout + made.stderr)
-        self.assertIn(f"; origin/dev holds its passing record of {ended}, so none is written. To have it in this branch, bring it from dev and commit it ({build})", made.stdout)
+        self.assertIn(f"; origin/dev holds its passing record of {ended}, so none is written. To have it in this branch, {self.advice(build)}", made.stdout)
         self.write("src/rom.says", "not the same")  # and on a machine whose build gives another ROM
         (self.work / ".git/info/exclude").write_text("src/rom.says\n")
         rom.unlink()
@@ -1537,7 +1554,7 @@ class Gate(unittest.TestCase):
         self.assertEqual(self.stored(), kept)
         (self.work / "src/rom.says").unlink()
         rom.write_text("rom")
-        self.bring(f"{folder}/build.json")
+        self.bring()
         played = self.tool("--base", start, "--only", "rom-play")
         self.assertEqual(played.returncode, 0, played.stdout + played.stderr)
         self.assertEqual(self.record(change, "rom-play.run-2")["state"], "passed")  # dev holds the skip under rom-play.json
@@ -1556,9 +1573,9 @@ class Gate(unittest.TestCase):
         self.assertIn(f"long part 2/2: not run: origin/dev holds its passing record for {change[:10]}", one.stdout, one.stderr)
         whole = self.tool("--base", self.base)
         self.assertIn(f"long: not run: origin/dev holds its passing record for {change[:10]}", whole.stdout, whole.stderr)
-        self.assertIn(f"git checkout origin/dev -- {folder}/long.part-2-of-2.json)", whole.stdout)
+        self.assertIn(self.advice(f"{folder}/long.part-2-of-2.json"), whole.stdout)
         self.assertFalse((self.work / folder / "long.json").exists())
-        self.bring(f"{folder}/long.part-2-of-2.json")
+        self.bring()
         judged = self.tool("--gate", self.base, "HEAD", "--ref", "refs/heads/dev")
         self.assertEqual((judged.returncode, judged.stderr), (0, ""))
 

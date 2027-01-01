@@ -120,17 +120,19 @@ A build that gives another ROM than the recorded one is refused: report it. Noth
 this machine for that commit. Such a check runs on a machine whose build gives the recorded ROM (the one that made
 the record does); where there is none, a second party decides whether it is left out (`--skip`).
 
-**Bring a record from `dev`.** The run prints the command with the file names. It adds `dev`'s files to your
-branch, in a commit of records only, which still counts as the commit before it:
+**Bring a record from `dev`.** `dev` holds the records together with the commit they are for, so take `dev` in,
+without a merge commit. Commit your own records first, then:
 
 ```sh
-git checkout origin/dev -- agents/results/checks/<commit>/NAME.json
-git commit -m "records brought from dev"
+git rebase origin/dev
 ```
 
-If the folder already holds an uncommitted file of that name with other content, copy it out of the repository
-first: the command writes over it. Do not bring a record with a merge commit: that is another commit, and no record
-counts for it.
+With no commit of your own this is a fast-forward. Your commits of records only are put on top of `dev`'s, and
+they still count as the commit before them. Where `dev` has moved on with other changes, the next run is for its
+newest commit. Git does not go over an uncommitted file that `dev` holds under the same name: such a file is not
+committed (step 4); report it, move it out of the repository, then rebase. Do not merge: a merge commit is another
+commit, and no record counts for it. Do not copy `dev`'s files into a commit of your own: it stands beside `dev`'s,
+and no push can send it.
 
 `--base REF` sets where the change starts (default `origin/dev`; for a batch to `master`, `origin/master`).
 
@@ -147,10 +149,10 @@ git ls-files --others agents/results/checks | while read -r file; do
 done
 ```
 
-It must show new files only (lines starting `??`; `A` for one brought from `dev`). A changed file (`M`) is a
-committed record written over, which the gate itself never does. If `origin/dev` holds a changed file, do not
-commit it: report it to the orchestrator. A changed record that has not reached `dev` may be committed again once
-you know what wrote it, and that it was not edited by hand; otherwise give it to the orchestrator.
+It must show new files only (lines starting `??`). A changed file (`M`) is a committed record written over, which
+the gate itself never does. If `origin/dev` holds a changed file, do not commit it: report it to the orchestrator.
+A changed record that has not reached `dev` may be committed again once you know what wrote it, and that it was
+not edited by hand; otherwise give it to the orchestrator.
 
 A `dev holds another:` line names a new file that `dev` holds under the same name with other content (written
 before you fetched `dev`'s): do not commit it, report it to the orchestrator.
@@ -228,7 +230,7 @@ Exit code: 0 all passed, 1 a check failed, 2 the script refused to run.
 | `refused: NAME plays the ROM: the build record the branch holds ... names ... and the ROM here is ...` | the ROM here is not the recorded one (it may be left from another commit): `--only build`, which builds this commit here and leaves that record, then the check |
 | `refused: the build here gives another ROM ...` | this machine's build of the commit differs from the recorded one (the branch's or `dev`'s, as the line says): nothing that plays the ROM runs here for this commit; report it (step 3 says where such a check runs) |
 | `NAME: not run: origin/dev holds its passing record ... This branch does not hold it ...` | bring the record before the push (step 3) |
-| `NAME: origin/dev holds FILE, which this branch does not; this record is ... beside it` | `dev`'s record of that name is another run (a failure or a skip). The new record is the newer one; bring `dev`'s too with the printed command, so the branch holds both |
+| `NAME: origin/dev holds FILE, which this branch does not; this record is ... beside it` | `dev`'s record of that name is another run (a failure or a skip). The new record is the newer one; commit it, then bring `dev`'s too (step 3), so the branch holds both |
 | `NAME: not run (a check of the tier ... failed); no record` | settle the failure in the earlier tier |
 | `lock-timeout` or `timed-out` | [`docs/WORKFLOWS.md`](../../WORKFLOWS.md), "Jobs and locks" |
 | in `build.json`: `no build now: ...`, from `locks.py` | wait for what it names; do not stop another's job |

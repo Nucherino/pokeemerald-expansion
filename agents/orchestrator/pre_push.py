@@ -513,8 +513,10 @@ def only_dev(commit: str, stem: str, root: Path = REPO) -> list[str]:
 
 
 def bring(commit: str, files: list[str]) -> str:
-    """How these records of dev get into the branch."""
-    return "bring it from dev and commit it (git checkout origin/dev -- " + " ".join(f"{RECORDS}/{commit}/{file}" for file in files) + ")"
+    """How these records of dev get into the branch: dev is taken in without a merge commit, which no record counts
+    for. (A commit of copies of the files would stand beside dev's, and no push could send it.)"""
+    paths = " ".join(f"{RECORDS}/{commit}/{file}" for file in files)
+    return f"bring it from dev, which holds {paths}: commit your own records, then git rebase origin/dev (no merge: no record counts for a merge commit)"
 
 
 def newest_here(commit: str, stem: str, root: Path = REPO, also: str | None = None) -> dict:
