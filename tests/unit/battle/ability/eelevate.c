@@ -92,16 +92,17 @@ AI_SINGLE_BATTLE_TEST("Eelevate is seen correctly by switch AI")
     enum Ability ability = ABILITY_NONE;
     enum Item item = ITEM_NONE;
 
-    PARAMETRIZE { ability = ABILITY_OWN_TEMPO, item = ITEM_NONE ; }
+    PARAMETRIZE { ability = ABILITY_LIMBER, item = ITEM_NONE ; }
     PARAMETRIZE { ability = ABILITY_MOLD_BREAKER, item = ITEM_NONE ; }
     PARAMETRIZE { ability = ABILITY_MOLD_BREAKER, item = ITEM_ABILITY_SHIELD ; }
 
     GIVEN {
         ASSUME(GetMoveType(MOVE_MUD_SLAP) == TYPE_GROUND);
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_OMNISCIENT);
-        PLAYER(SPECIES_TINKATON) { Ability(ability); Speed(3); }
+        // Hawlucha, not Tinkaton: Mega Eelektross is Electric/Dragon here, and the AI holds it back from a Fairy.
+        PLAYER(SPECIES_HAWLUCHA) { Ability(ability); Speed(3); }
         OPPONENT(SPECIES_PONYTA) { Level(1); Item(ITEM_EJECT_PACK); Moves(MOVE_OVERHEAT); Speed(4); } // Forces switchout
-        OPPONENT(SPECIES_EELEKTROSS_MEGA) { HP(1); Speed(1); Ability(ABILITY_EELEVATE); Moves(MOVE_FLAMETHROWER); Item(item); }
+        OPPONENT(SPECIES_EELEKTROSS_MEGA) { HP(1); Speed(1); Ability(ABILITY_EELEVATE); Moves(MOVE_THUNDERBOLT); Item(item); }
         OPPONENT(SPECIES_HYPNO) { Speed(1); Moves(MOVE_IRON_HEAD); }
     } WHEN {
         if ((ability == ABILITY_MOLD_BREAKER) && (item != ITEM_ABILITY_SHIELD))
