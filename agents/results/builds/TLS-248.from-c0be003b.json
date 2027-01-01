@@ -1,0 +1,78 @@
+{
+ "ticket": "TLS-248",
+ "slot": 1,
+ "from": "c0be003b083e7296b54c89aa3b98f53075728fef",
+ "commit": "698a9aa15c3d34f0dc349bac2e89ba8042e27114",
+ "summary": "agents/orchestrator/locks.py and its tests. (1) leave() keeps the recorded session when it is given none. (2) of_this_folder() counts a process when MONOTYPE_LOCKS or MONOTYPE_JOB_LOCKS names this folder, so the mark of an outer job no longer outranks a job's own folder. (3) The opening text says the command's own session is counted by its number, and the sentence on the two variables was brought up to date. (4) Past the limit, a holder held only by what outlived a session now gets a line of its own.\nFor the writer, documents now untrue for that one state (all outside the ticket's paths; docs/WORKFLOWS.md is not among those the ticket lists). Old words: 'could not stop all that was left of the job ...'. New words: 'nothing was tried to stop what is left of the job ...', ending 'What outlived the first program of its session is not stopped for that alone, and holds the locks until it ends'. Places: docs/ops/reference/lock-states.md, the paragraph on lines 38-41; docs/ops/how-to/11-triage-a-failed-lock.md, line 90 (sentence 'Past the limit, where only that is left') and line 178 ('where only that was left, nothing was tried' moves to a row for the new line); docs/WORKFLOWS.md, line 899. The old words stay right for the other states.\nUnsure: (a) 'No signal is sent that is not sent today' cannot be kept to the letter for point 2: a starting shell of an older run inside a newer job is now counted, so it can be waited for and stopped with its session. (b) One existing made-up shell (mark names another folder, MONOTYPE_LOCKS names this one) is the ticket's case, so its test now expects it as the job's; a shell whose mark alone names another folder stands in its old place. (c) With the session kept, a number given out again to a session whose first program has ended holds the lock (the one case the opening text names). By reading the code, not tried: past the limit, in that case and with a player's shell outlived, stop_all is reached and would stop that shell.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "built app/pokeemerald.gba (before the change; no compiled file changed)"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_locks",
+   "exit_code": 0,
+   "result": "Ran 70 tests in 109.603s, OK"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_scheduler",
+   "exit_code": 0,
+   "result": "Ran 109 tests in 14.718s, OK"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_run_job",
+   "exit_code": 0,
+   "result": "Ran 78 tests in 41.134s, OK"
+  },
+  {
+   "command": "python3 -m unittest test_locks.Run.test_a_holder_kept_for_what_outlived_a_session_keeps_the_commands_session",
+   "exit_code": 0,
+   "result": "Ran 1 test, OK"
+  },
+  {
+   "command": "python3 -m unittest test_locks.Run.test_a_jobs_own_folder_decides_also_inside_another_job",
+   "exit_code": 0,
+   "result": "Ran 1 test, OK"
+  },
+  {
+   "command": "the two new and three changed tests of test_locks, run on locks.py as at the start commit",
+   "exit_code": 1,
+   "result": "expected: Ran 5 tests, FAILED (failures=4): the two new and the two for the new words; the changed shell test passes on both"
+  },
+  {
+   "command": "a script of the builder's, not committed: locks.py before against after over made-up folder names and holders",
+   "exit_code": 0,
+   "result": "of_this_folder differs in 2 of 18 (own MONOTYPE_LOCKS, other mark); after leave() with no session a holder is held where its command or the kept number's session still runs; no holder held before reads as gone"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "698a9aa15c3d34f0dc349bac2e89ba8042e27114",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "Should fix: the branch's commit named no document with old and new words, and did not say whether QA's points (a) to (c) were put right or left. No code change needed; both are in this report.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "For the merge: lock-states.md, 11-triage-a-failed-lock.md and docs/WORKFLOWS.md:899 are untrue for the outlived-only state; the writer's change should land with this one.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "A starting shell whose mark names another folder and MONOTYPE_LOCKS this one is now counted, so stop_all can stop it; it counts for both folders. Follows from point 2, though 'No new signal' reads more strictly.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The kept session number, if given to a session whose first program has ended, holds the lock; the case the opening text already names, and nothing without the job's mark is stopped for it.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "QA N's three points are left as they were, since 'Accepted when' allows only the two named changes of verdict: (a) the 'what it left running was stopped' line while an unlisted program of a players' launcher runs (inside the stated limit of what is not seen); (b) a lock folder whose path is not valid UTF-8 (a third change of verdict); (c) status lists only the detached program that leads a session (a listing, not one of the four points).\nNot covered by point 2: an older run in the default folder, with MONOTYPE_LOCKS unset, inside a job of another folder is still judged of the outer one.\nOnly the ticket's three test files were run, not the whole folder of the orchestrator's tests. The documents above are not changed.",
+ "minutes": 15
+}
