@@ -85,11 +85,14 @@ before the lists, so it does not show what a seat is offered with one.
 Claude Code watches `.claude/agents/` while a session runs: a role file that is added or changed there counts from the
 next start of an agent on, with no restart (its documentation, `code.claude.com/docs/en/sub-agents`, read on Dec 31,
 2026; and seen that day: a session that had begun before `analyst.md` and `artist.md` existed started both by their
-names). The exception it names is a folder added with `--add-dir`, which is not watched. Where a role file is not
-there or does not load, start a general-purpose agent with the file's text as its brief and the seat's model and
-effort. Such an agent is not held by the role file's header: it has no list of tools, and it is offered the tools that start cloud
-sessions and scheduled tasks, which every role file withholds
-(`python3 agents/orchestrator/check_config.py`). Only the orchestrator starts those; say so in the brief.
+names). The exception it names is a folder added with `--add-dir`, which is not watched. It did not hold once: on Jan 1,
+2027, in a cloud session begun before `code-reviewer.md` got its `tools` line, a reviewer started after the change was
+still offered tools outside the line, and the session had not listed its agents again. The cause was not established. So
+what a changed header gives its seat is checked from a session begun after the change. Where a role file is not there or
+does not load, start a general-purpose agent with the file's text as its brief and the seat's model and effort. Such an
+agent is not held by the role file's header: it has no list of tools, and it is offered the tools that start cloud
+sessions and scheduled tasks, which every role file withholds (`python3 agents/orchestrator/check_config.py`). Only the
+orchestrator starts those; say so in the brief.
 
 **What an agent can really do.** Three things, each measured on Dec 29.
 - No agent the orchestrator starts has the tool that starts another agent of the session, so the orchestrator starts
