@@ -3,8 +3,8 @@ id: TLS-161
 team: tools
 owner_team: art
 title: A check redraws each generated screen and compares it with the file in the game
-status: testing
-resume: -
+status: blocked
+resume: testing
 priority: normal
 needs_owner: no
 owner_yes: -
@@ -50,3 +50,4 @@ lists such files, and none is "repaired" by the ticket.
 - 2027-01-01, the orchestrator: implementing to testing.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-12' (it was '-').
 - 2027-01-01, tools.reviewer-12: verdict fix for commit 32fd2bb45542be9cb629785c097a0de65b66d4fe: The machine's reviewer: fix, with no must-fix: it asks for tests/gfx_check.py in the guard check-scripts and in the rule that lists tests/tools_check.py. Both change the push gate's table and are the owner's to allow; the builder ran no fix round.
+- 2027-01-01, the orchestrator: testing to blocked. Built and read; its reviewer's verdict is fix with no must-fix, and what it asks for (the new script in the guard check-scripts and in a rule of the routing table) changes the push gate, which is the owner's to allow. Asked of the owner on Jan 1, 2027. The work stays on its machine's branch.
