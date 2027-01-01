@@ -7,11 +7,12 @@ the tools found no way (stops.log) and places it entered (status.json) under age
 prints the counts by team and the headlines of what no game of the round met. --team TEAM prints that team's entries,
 each as game, file and line with its first words; its stops are not listed one by one but counted by place, each place with
 the game, file and line of its first stop and no words. --out FOLDER also writes FOLDER/teams.json (everything sorted, each
-stop too, as game, file and line); a folder under agents/saved_runs or agents/results is refused: stored evidence is never
-added to.
+stop too, as game, file and line); a folder under agents/saved_runs or agents/results, of this checkout or of another one, is
+refused: stored evidence is never added to. So is a teams.json that is a link or has a second name: writing it would change
+the other file.
 
 The sorting, by fixed rules:
-- an interview answer goes by its question's opener: "About X:" is the topic X, and TOPIC_TEAMS says who reads it. An
+- an interview answer goes by its question's opener, in any case: "About X:" is the topic X, and TOPIC_TEAMS says who reads it. An
   answer whose question has no opener, or a topic the table does not hold, is counted as such and stands under no team;
 - a report that names its team (its text begins "[story] ", or another word of NAMED_TEAMS) stands under that team only;
   how many did is said;
@@ -21,13 +22,16 @@ The sorting, by fixed rules:
 - a line that cannot be read is counted as not read and named, never dropped.
 
 What it is not: it does not understand a report or an answer. A word in a report says only that the word is there, not
-what was said about it, and a report that says the same thing in other words is not found: every count is a floor.
+what was said about it, so a count made by words can be too high (the word was used of something else) or too low (the same
+thing was said in other words).
 It writes nothing without --out, starts nothing and costs nothing.
 """
 import argparse
 import ast
 import json
+import os
 import re
+import stat
 import sys
 from collections import Counter
 from pathlib import Path
@@ -58,10 +62,12 @@ STORY_WORDS = ("story*", "scene", "scenes", "cutscene*", "cut scene*", "plot", "
 TEXT_WORDS = ("typo", "typos", "dialog*", "text box*", "textbox*", "message box*", "wording", "worded", "spelled", "spelling", "misspel*", "grammar",
               "garbled", "glyph*", "overflow*", "line break*", "cut off text", "cut off label", "cut off word", "text is cut off")
 # Words about finding the way through a place, and its puzzles.
-# "puzzle" and "layout" alone are not among them: reports also use them of a battle and of a screen.
+# "puzzle" and "layout" alone are not among them: reports also use them of a battle and of a screen. Nor are "ladder" and
+# "way through": reports use them of a row of fights and of a way to win one.
 MAPS_WORDS = ("maze*", "dead end*", "backtrack*", "back track*", "gym puzzle*", "gym's puzzle*", "puzzle room*", "floor puzzle*", "door puzzle*",
-              "trap puzzle*", "boulder puzzle*", "strength puzzle*", "detour*", "ledge*", "warp*", "stairs", "ladder*", "signpost*",
-              "where to go", "way back", "way out", "way through", "way forward", "got lost", "felt lost", "no path", "blocked path", "blocked way")
+              "trap puzzle*", "boulder puzzle*", "strength puzzle*", "detour*", "ledge*", "warp*", "stairs", "signpost*",
+              "ladders", "ladder down", "ladder up", "down the ladder", "up the ladder",
+              "where to go", "way back", "way out", "way forward", "got lost", "felt lost", "no path", "blocked path", "blocked way")
 # Words about a picture of a Pokemon or a person that is wrong.
 SPRITES_WORDS = ("sprite*", "palette*", "clipped", "clipping", "blob", "misplaced", "silhouette*", "graphics")
 # Words about motion on the screen.
@@ -71,19 +77,19 @@ WORDS = {"balance": BALANCE_WORDS, "story": STORY_WORDS, "text": TEXT_WORDS, "ma
 SCREEN_WORDS = {
     "the START menu": r"start menu", "the party screen and the menu on one Pokémon": r"party (screen|menu|list|card)", "a Pokémon's summary, every page": r"summary",
     "the bag, two pockets": r"\bbag\b", "the battle screen with FIGHT open (in your next battle)": r"battle screen|battle menu|fight menu|move list",
-    "a Pokédex entry, every page": r"pok[eé]dex", "the quest log (START, QUESTS)": r"quest", "the DexNav": r"dexnav",
+    "a Pokédex entry, every page": r"pok[eé]dex", "the quest log (START, QUESTS)": r"\bquest(s|[ -]?log)?\b", "the DexNav": r"dexnav",
     "the PC's boxes (in a Pokémon Center)": r"\bPC\b|\bboxes\b", "a shop's list (in a Mart)": r"\bshop\b|\bmart\b",
     "the PokéNav's map": r"pok[eé]nav|town map|region map", "the trainer card and the Options (look, change nothing)": r"trainer card|options? (menu|screen)"}
 # What a play round cannot show a team, printed with that team's part.
-SEEN_PICTURES = "what a player wrote about a picture it was shown is evidence; the pictures themselves go to an inspector"
-CANNOT_SHOW = {"animation": "no player sees motion or hears sound, so nothing in a round speaks for or against an animation",
+SEEN_PICTURES = "the pictures themselves, which go to an inspector (what a player wrote about a picture it was shown is evidence)"
+CANNOT_SHOW = {"animation": "motion or sound: no player sees or hears them, so nothing in a round speaks for or against an animation",
                "sprites": SEEN_PICTURES, "ui": SEEN_PICTURES, "maps": SEEN_PICTURES}
 
 REPORT = re.compile(r"- \[(\d+):(\d\d), (\d+) badges?, ([^\]]+)\] \(([\w-]+)\) (.+)")
 HINT = re.compile(r"- \[(\d+):(\d\d), (\d+) badges?, ([^\]]+)\] (.+)")
 NAMED = re.compile(r"\[(\w+)\] ")
 STOP = re.compile(r"(\w+) (\d+) (map \d+\.\d+|\S+)(?: (.*))?")
-OPENER = re.compile(r"\s*About ([^:]+):")
+OPENER = re.compile(r"\s*About ([^:]+):", re.I)  # the interviewer takes an opener in any case and stores it as written
 FILES = {"interview.md": "answers", "bugs.md": "reports", "hints.md": "hints", "stops.log": "stops"}
 
 
@@ -164,6 +170,8 @@ def collect(round_id: str, root: Path = REPO) -> dict:
                 entries[kind].append({"game": game, "file": file, "line": number, **made})
         try:
             maps = json.loads((folder / "status.json").read_text(encoding="utf-8"))["maps"]
+            if not isinstance(maps, list) or not all(isinstance(place, str) for place in maps):
+                raise ValueError("maps is not a list of names")  # a single string would be read letter by letter
             entered.update(set(maps))
         except (OSError, ValueError, KeyError, TypeError):
             not_read.append(f"{game}/status.json")
@@ -202,7 +210,8 @@ def pictures(made: dict) -> dict:
 
 
 def rules() -> list[str]:
-    return ["a floor, by fixed rules: nothing here understands a report. An answer goes by its question's opener \"About X:\";",
+    return ["by fixed rules: nothing here understands a report, so a count by words can be too high or too low.",
+            "an answer goes by its question's opener \"About X:\";",
             "a report that names its team stands under that team only;",
             "any other report by its kind (ui to ui, bug to bugs) and, any kind, by these words (* a stem):",
             *[f"  {team}: {', '.join(words)}" for team, words in WORDS.items()],
@@ -259,9 +268,10 @@ def first_words(text: str) -> str:
 def team_lines(made: dict, team: str) -> list[str]:
     mine = of_team(made, team)
     out = [f"{made['round']}, team {team}: {len(mine['answers'])} answers, {len(mine['reports'])} reports, {len(mine['hints'])} hints, {len(mine['stops'])} stops",
-           "a floor, by fixed rules (a question's opener; a report's named team, else its kind and words): nothing here understands an entry."]
+           "by fixed rules (a question's opener; a report's named team, else its kind and words): nothing here understands an entry,",
+           "so one listed here can be about something else, and one about this team's work can be missing."]
     if team in CANNOT_SHOW:
-        out.append(f"a play round cannot show this: {CANNOT_SHOW[team]}.")
+        out.append(f"a play round cannot show {CANNOT_SHOW[team]}.")
     out += not_read_lines(made)
     if team == "maps":
         if made["never_entered"] is None:
@@ -296,7 +306,8 @@ def as_json(made: dict) -> dict:
     where = lambda entry: {key: entry[key] for key in ("game", "file", "line", "badge", "place", "kind", "topic") if key in entry}  # noqa: E731
     listed = lambda entries: [where(entry) for kind in entries.values() for entry in kind]  # noqa: E731
     return {"round": made["round"], "written_by": "agents/orchestrator/team_digest.py",
-            "how": "a floor, by fixed rules: see the script's docstring. A line is a game's folder of agents/saved_runs, a file and a line number.",
+            "how": "by fixed rules, and a count can be too high or too low: see the script's docstring. A line is a game's folder of agents/saved_runs, "
+                   "a file and a line number.",
             "words": WORDS, "games": made["games"], "teams": {team: listed(of_team(made, team)) for team in TEAMS},
             "under_no_team": listed({kind: [entry for entry in entries if not entry["teams"]] for kind, entries in made["entries"].items()}),
             "not_read": made["not_read"],
@@ -306,10 +317,30 @@ def as_json(made: dict) -> dict:
 
 
 def stored(path: Path, root: Path) -> bool:
-    """Is this path, links and `..` resolved, in one of the folders of stored evidence?"""
+    """Is this path, links and `..` resolved, in one of the folders of stored evidence, of this checkout or of another one?
+    Another checkout's is known by its name and by the folder orchestrator beside it."""
     real = path.resolve()
     kept = [(root / folder).resolve() for folder in STORED]
-    return any(place == folder or (place.exists() and folder.exists() and place.samefile(folder)) for place in (real, *real.parents) for folder in kept)
+    return any(any(place == folder or (place.exists() and folder.exists() and place.samefile(folder)) for folder in kept)
+               or (f"{place.parent.name}/{place.name}" in STORED and (place.parent / "orchestrator").is_dir())
+               for place in (real, *real.parents))
+
+
+def linked(path: Path) -> bool:
+    """Would writing this file change one that another name leads to: is it a symbolic link, or a file with a second name?"""
+    try:
+        found = path.lstat()
+    except OSError:
+        return False  # not there, or not to be looked at: the writing makes it, or says why it cannot
+    return stat.S_ISLNK(found.st_mode) or (stat.S_ISREG(found.st_mode) and found.st_nlink > 1)
+
+
+def say(lines: list[str]) -> None:
+    """Prints the lines. A reader that stops reading (`| head -1`) ends the output, and that is no error."""
+    try:
+        print("\n".join(lines), flush=True)
+    except BrokenPipeError:
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())  # or the flush at the script's end fails in its turn
 
 
 def main(arguments: list[str] | None = None, root: Path = REPO) -> int:
@@ -323,12 +354,16 @@ def main(arguments: list[str] | None = None, root: Path = REPO) -> int:
             raise No(f"'{a.round}' is not a round's name")
         if a.out is not None and (stored(a.out, root) or stored(a.out / "teams.json", root)):
             raise No(f"{a.out} is under {' or '.join(STORED)}: stored evidence is never added to; name another folder")
+        # Looked at and written through the resolved folder: as it is written, `new/../x` reaches nothing until `new` is made.
+        folder = None if a.out is None else a.out.resolve()
+        if folder is not None and linked(folder / "teams.json"):
+            raise No(f"{a.out}/teams.json is a link or has a second name: writing it would change the other file; name another folder")
         made = collect(a.round, root)
-        print("\n".join(team_lines(made, a.team) if a.team else summary(made)))
-        if a.out is not None:
+        say(team_lines(made, a.team) if a.team else summary(made))
+        if folder is not None:
             try:
-                a.out.mkdir(parents=True, exist_ok=True)
-                (a.out / "teams.json").write_text(json.dumps(as_json(made), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+                folder.mkdir(parents=True, exist_ok=True)
+                (folder / "teams.json").write_text(json.dumps(as_json(made), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
             except OSError as why:
                 raise No(f"{a.out}/teams.json cannot be written: {why.strerror}") from None
     except No as why:

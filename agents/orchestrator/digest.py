@@ -6,8 +6,9 @@ manifest lists: run aggregate.py first) and writes agents/results/rounds/ROUND/i
 there are by Badge, by type and by theme, and how many of each theme at each Badge. It prints the same in a few
 lines. A lead reads this to know where the answers are, then reads those answers; it does not read them for anyone.
 
-What it is not: it does not understand an answer. A theme is given by the words of the QUESTION (the five things
-the interviewer's brief covers), a question can carry several themes or none, and both numbers are printed. An
+What it is not: it does not understand an answer. A theme is given by the words of the QUESTION (five themes, of
+the questions as they were asked up to round 4; the interviewer's eight topics of today are sorted by team_digest.py),
+a question can carry several themes or none, and both numbers are printed. An
 answer counts as second-hand when it says, in a few known phrases, that the player did not see the fight itself;
 that count is a floor. A line of interview.md that is not a question and an answer is counted as not read, never
 dropped. The answers' number is compared with the manifest's.
