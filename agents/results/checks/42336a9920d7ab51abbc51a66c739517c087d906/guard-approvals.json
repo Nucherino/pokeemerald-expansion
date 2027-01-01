@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "42336a9920d7ab51abbc51a66c739517c087d906",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked that the queue diff only marks build-tls-319 done and adds five gate-part jobs whose owner yes repeats an earlier one word for word, with seven slots in use.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T23:27:57Z"
+}

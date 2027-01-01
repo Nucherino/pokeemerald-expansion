@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "035577c8cb8c941f56aff222c58001296c3dc1d6",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "The queue only marks two builder jobs done and adds one started ticket-build job for TLS-314, whose owner yes matches earlier ticket-build jobs on origin/dev word for word, with four of ten slots in use.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T19:38:35Z"
+}

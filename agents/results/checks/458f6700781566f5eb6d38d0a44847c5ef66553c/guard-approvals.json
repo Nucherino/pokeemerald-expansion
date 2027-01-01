@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "458f6700781566f5eb6d38d0a44847c5ef66553c",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I checked that the queue only marks two builder jobs done and adds three ticket-build jobs whose owner yes repeats earlier ones word for word, with three slots in use and the scheduler plan running.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T22:22:06Z"
+}
