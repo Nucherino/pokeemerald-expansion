@@ -8,6 +8,33 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 19:38 UTC. **The owner is back and has answered everything asked; the variety is built whole and
+  waits for its landing.** Every answer is in `agents/work/ideas-1/ledger.md` (sections of Jan 1, 18:00 UTC on),
+  word for word. `dev` is at 7c45bcf6 (queue pushes only since the fourteenth landing; one more queue push, commit
+  991ecd06 in `/home/user/wt/dev`, waits for the `approvals` word). The session branch holds, merged and not yet on
+  `dev`: **the variety** (BAL-039 to BAL-046 with BAL-038 whole: Jumpluff for Winona, Empoleon for Juan, Aggron's
+  Iron Head; BAL-042 whole: Shelmet with the Linking Cord; BAL-044's Mudbray with Iron Head at 28) and **tools**:
+  TLS-238, TLS-253, TLS-231, TLS-161, TLS-312, TLS-254, TLS-181, TLS-225, TLS-315 (the Art team's style kit), each
+  reviewed and in `review`, none with QA's word yet. TLS-239 is built and reviewed but NOT merged
+  (`claude/build-slot-4`): it changes how a queued job's yes is matched, so it lands alone when the queue holds no
+  waiting or assigned entry. **Running:** the Xatu fix of BAL-038 (Winona's rematch pair; builder machine, slot 2),
+  TLS-314 (slot 1), a review of TLS-311 (the story check's driver, built at bcd22755 on `t/TLS-311` in
+  `/home/user/wt/variety`: Dragon clean 3 of 3). **Next, in order:** merge TLS-311 after its review; the Xatu fix;
+  then BAL-050 (TMs for retyped Pokemon, the owner's option 2: all of the list but Dragon Dance for the new
+  Dragons; list in `agents/work/ideas-1/variety/bal-050-retyped-teachables.md`) and TXT-046 (Ground mentor's
+  box), one after the other because their paths meet; QA of the whole batch; a candidate from the session branch
+  and `origin/dev`; the fifteenth landing with check machines; then the showcase's data (the owner's standing yes,
+  `docs/WORKFLOWS.md`, "Showcase"), the League and Gym simulations of all 18 types through the queue (standing yes
+  until Jan 7), and the play test: ten Haiku players, one per changed type. **Art:** the owner chose human-made
+  pieces plus a style kit and a style reviewer; Sorrel is shelved; Mote and Lumi are picked as first drawn
+  (`agents/work/ideas-1/leaders/`). Tickets TLS-315 (built), TLS-316 (the reviewer seat, Opus, medium effort; waits
+  for TLS-315 to be complete), DOC-067, TLS-317, SPR-015. Tuxemon's Granny, Fisher and Disciple may be used under
+  CC BY-SA 4.0 (`agents/work/ideas-1/research/tuxemon-question.md`). **Campaign piece 1:** four tickets a player
+  cannot see are approved (BUG-025, BUG-026, TLS-313, TLS-314); the first three wait for the variety to land.
+  **Open with the owner:** the campaign's five open decisions (1, 3, 4, 6, 7 of `story-1-campaign-v4.md`),
+  TXT-045's words, the Trainer Card layout, whether later levels rise in piece 1, TLS-318 (a lock test that failed
+  once under load). **Lessons of this stretch:** read a builder's session (`get_session`) before calling its branch
+  unpublished; stop a process by its id, never by name (two coders' test runs were killed by a name pattern).
 - Jan 1, 2027, 17:46 UTC. **The fourteenth landing is on `dev`: the tools batch** (43d82578): TLS-153, TLS-160,
   TLS-194, TLS-210, TLS-223, TLS-229, TLS-270, TLS-309, tickets and papers; the game is untouched. It was made as
   ONE commit on `dev`'s tree with the session branch's files outside the game (c4a0bdaf), because every tool work was
