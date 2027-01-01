@@ -44,3 +44,4 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-16' (it was '-').
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets from one start (03a4c40b), on the owner's word of Jan 1, 2027; its state follows when its report is in.
+- 2027-01-01, coder-16: The builder's machine stopped in step 5 and published half (branch claude/build-slot-1, 99b682b1, 24 minutes, not reviewed): Tangela and Tangrowth as second Poison types are built. Shelmet is not: it evolves only with a Karrablast in the party, which a Poison run cannot have, and the test that every evolution of a pick can be had fails on it. Waiting for the owner: how Shelmet evolves for Poison (the Linking Cord the shop sells, a level, or Shelmet left out).
