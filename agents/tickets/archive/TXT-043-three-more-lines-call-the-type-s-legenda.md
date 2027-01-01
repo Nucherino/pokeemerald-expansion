@@ -3,7 +3,7 @@ id: TXT-043
 team: text
 owner_team: player-experience
 title: Three more lines call the type's legendary a flying or a Dragon-type Pokémon
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -33,6 +33,7 @@ No character describes the type's legendary by something that is true of Rayquaz
 The owner has said yes to the new words; each changed line fits its box (a picture was looked at) and reads true for the legendaries of at least Fire, Ice and Dragon.
 
 ## Decided
+2027-01-01: complete. On dev with the tenth landing (Jan 1, 2027): accepted by its reviewer, found ready by QA, every check of the push gate passed at 07fefe21.
 
 
 ## Log
@@ -55,3 +56,4 @@ The owner has said yes to the new words; each changed line fits its box (a pictu
 - 2026-12-31, orchestrator: The owner's yes to the new words, Dec 31, 2026: 'TXT-043 has my approval', in answer to the five changed lines shown with old and new words ('came down', 'that third POKéMON', 'a very rare POKéMON on our way here', 'roaming', 'A rare POKéMON!').
 - 2027-01-01, qa-release: verdict ready for commit 5d3430c91a0303080e16f25e7802a43552a73856: ready, in a checkout of its own at the batch's commit 5d3430c9 (on dev d09b3cd7): build ok; make check 5835 passed, 0 failed, 18 known failing, 18 assumptions failed, 393 to do; docs_check and tools_check clean; smoke 55 of 55; the lab's scene of the story check for Fire and Water 2 of 2. Not run: the whole story check, which is the landing's. The report of the batch's QA holds each ticket's own points.
 - 2027-01-01, orchestrator: QA's note: this ticket has no unit test of its own; its lines were read and measured (widest 183 of 208 px).
+- 2027-01-01, the orchestrator: review to complete. On dev with the tenth landing (Jan 1, 2027): accepted by its reviewer, found ready by QA, every check of the push gate passed at 07fefe21.

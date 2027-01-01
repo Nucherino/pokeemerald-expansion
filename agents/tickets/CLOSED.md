@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. The open tickets are on [`BOARD.md`](BOARD.md).
 
-## Complete (445)
+## Complete (454)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -84,6 +84,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-235](archive/TLS-235-a-round-s-manifest-counts-its-caretakers.md) | tools | engineering | A round's manifest counts its caretakers' tokens from a file the orchestrator writes when it ends each machine's session | normal | 2 | normal |  | coder-195 | code-reviewer |
 | [TLS-246](archive/TLS-246-one-part-of-the-play-tools-check-fails-n.md) | tools | engineering | One part of the play tools' check fails now and then: the catch after the learned move | normal | 2 | small |  | coder | code-reviewer |
 | [TXT-035](archive/TXT-035-three-lines-the-player-can-catch-the-gam.md) | text | player-experience | Three lines the player can catch the game out on | normal | 2 | small | **yes** 2026-12-31 | coder-3 | code-reviewer |
+| [BAL-037](archive/BAL-037-two-wild-picks-of-three-types-cannot-rea.md) | balance | balance | Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist | normal | 1 | small | **yes** 2026-12-31 | coder-3 | merge.reviewer |
 | [DOC-006](archive/DOC-006-the-five-lever-families-and-the-rule-on.md) | docs | documentation | The five lever families and the rule on who starts agents, the same in every document | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-007](archive/DOC-007-four-sentences-of-claude-md-that-are-no.md) | docs | documentation | Four sentences of CLAUDE.md that are no longer true | normal | 1 | small | **yes** 2026-12-30 | orchestrator | code-reviewer |
 | [DOC-008](archive/DOC-008-the-audit-of-dec-30-its-ledger-registers.md) | docs | documentation | The audit of Dec 30: its ledger, registers and reports | normal | 1 | normal |  | orchestrator | code-reviewer |
@@ -111,6 +112,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-051](archive/DOC-051-the-guides-say-what-the-stored-evidence.md) | docs | documentation | The guides say what the stored evidence cannot show, and what the tracing of the findings left over | normal | 1 | small |  | orchestrator | code-reviewer |
 | [DOC-059](archive/DOC-059-the-guides-for-engineers-and-students-kn.md) | docs | engineering | The guides for engineers and students know today's tools | normal | 1 | normal |  | doc-keeper | code-reviewer |
 | [DOC-060](archive/DOC-060-the-playing-machine-s-brief-says-what-to.md) | docs | engineering | The playing machine's brief says what to do with a game that is on another ROM than its job's | normal | 1 | small |  | orchestrator | code-reviewer |
+| [DOC-062](archive/DOC-062-each-topic-of-design-and-story-has-one-h.md) | docs | documentation | Each topic of design and story has one home before the campaign is rewritten | normal | 1 | normal |  | doc-keeper-2 | merge.reviewer |
 | [TLS-101](archive/TLS-101-tickets-the-new-fields-and-states-legal.md) | tools | engineering | Tickets: the new fields and states, legal moves, an open folder, proposals filed by one script | normal | 1 | hard |  | orchestrator | code-reviewer |
 | [TLS-102](archive/TLS-102-the-pool-s-settings-the-locks-and-no-reb.md) | tools | engineering | The pool's settings, the locks, and no rebuild beside a live emulator | normal | 1 | normal |  | orchestrator | code-reviewer |
 | [TLS-103](archive/TLS-103-the-queue-with-its-dry-run-and-the-one-w.md) | tools | engineering | The queue with its dry run, and the one way a machine runs a job | normal | 1 | hard |  | orchestrator | code-reviewer |
@@ -165,6 +167,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-273](archive/TLS-273-a-proposal-round-s-qa-is-asked-for-resea.md) | tools | engineering | A proposal round's QA is asked for research of its own, and its form takes it | normal | 1 | small |  | coder | code-reviewer |
 | [TLS-287](archive/TLS-287-three-tests-of-the-locks-carry-the-emula.md) | tools | engineering | Three tests of the locks carry the emulator count they need themselves | normal | 1 | small |  | coder | code-reviewer |
 | [TLS-294](archive/TLS-294-a-round-s-working-papers-ask-only-the-qu.md) | tools | engineering | A round's working papers ask only the quick checks | normal | 1 | small | **yes** 2026-12-31 | coder | code-reviewer |
+| [TLS-304](archive/TLS-304-the-players-party-cursor-walks-the-tag-b.md) | tools | engineering | The players' party cursor walks the tag battle's new card screen | normal | 1 | small |  | coder-9 | tools.reviewer |
+| [TXT-038](archive/TXT-038-quests-and-its-next-step-are-named-in-th.md) | text | player-experience | QUESTS and its Next Step are named in the first hour | normal | 1 | small | **yes** 2026-12-31 | coder-5 | merge.reviewer |
+| [TXT-039](archive/TXT-039-before-a-chapter-is-written-a-writer-s-p.md) | text | player-experience | Before a chapter is written: a writer's page of the voices as they are, and a script that lists Emerald's lines left around a rewritten scene | normal | 1 | normal | **yes** 2026-12-31 | coder-2 | code-reviewer-3 |
+| [TXT-042](archive/TXT-042-in-game-trades-say-a-oddish-a-electrike.md) | text | player-experience | In-game trades say "a ODDISH", "a ELECTRIKE" and "a EKANS" | normal | 1 | small |  | coder-1 | merge.reviewer |
+| [UI-033](archive/UI-033-the-tag-battle-party-screen-gets-the-hac.md) | ui | art | The tag-battle party screen gets the hack's cards | normal | 1 | normal | **yes** 2026-12-31 | coder-8 | merge.reviewer |
 | [DOC-023](archive/DOC-023-the-teams-guide-and-the-lead-s-role-file.md) | docs | balance | The teams' guide and the lead's role file say that a lead starts no simulator run | low | 2 | small |  | doc-keeper-35 | code-reviewer |
 | [DOC-027](archive/DOC-027-the-reviewer-s-role-file-names-the-verdi.md) | docs | documentation | The reviewer's role file names the verdicts the ticket tool takes | low | 2 | small |  | doc-keeper-49 | code-reviewer |
 | [DOC-028](archive/DOC-028-three-sentences-about-the-settings-check.md) | docs | documentation | Three sentences about the settings check say what the check does | low | 2 | small |  | doc-keeper-49 | code-reviewer |
@@ -187,6 +194,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [DOC-032](archive/DOC-032-the-teams-guide-says-who-counts-toward-t.md) | docs | documentation | The teams' guide says who counts toward the three that build at once | low | 1 | small | **yes** 2026-12-30 | doc-keeper-106 | code-reviewer |
 | [DOC-034](archive/DOC-034-the-players-machine-brief-sends-no-messa.md) | docs | engineering | The players' machine brief sends no message, and the pool brief says what to do when a push is refused | low | 1 | small |  | doc-keeper-136 | code-reviewer |
 | [DOC-037](archive/DOC-037-two-sentences-of-the-commands-document-s.md) | docs | documentation | Two sentences of the commands document say more than the scripts do | low | 1 | small |  | doc-keeper-207 | code-reviewer |
+| [DOC-064](archive/DOC-064-the-design-page-says-a-few-types-meet-a.md) | docs | documentation | The design page says "a few types" meet a League member above the next; it is 15 of 18 | low | 1 | small |  | doc-keeper | merge.reviewer |
 | [TLS-138](archive/TLS-138-a-ticket-or-queue-change-asks-for-second.md) | tools | engineering | A ticket or queue change asks for seconds of checks, not a minute | low | 1 | small |  | coder-94 | code-reviewer |
 | [TLS-146](archive/TLS-146-the-players-launcher-refuses-an-empty-dr.md) | tools | player-experience | The players' launcher refuses an empty draw and names the file it could not read | low | 1 | small |  | coder-115 | code-reviewer |
 | [TLS-148](archive/TLS-148-the-queue-s-words-name-both-ways-a-slot.md) | tools | engineering | The queue's words name both ways a slot comes free, and a record names its slot | low | 1 | small |  | coder-82 | code-reviewer |
@@ -208,6 +216,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. The open ticke
 | [TLS-244](archive/TLS-244-the-player-s-last-message-fits-a-job-tha.md) | tools | player-experience | The player's last message fits a job that ended at a Badge | low | 1 | small |  | coder-201 | code-reviewer |
 | [TLS-245](archive/TLS-245-the-play-tools-wait-for-the-saved-game-t.md) | tools | engineering | The play tools' wait for the saved game: tests for its two untested paths, and an error whose advice can be followed | low | 1 | small |  | coder | code-reviewer |
 | [TLS-288](archive/TLS-288-the-map-table-counts-people-and-things-a.md) | tools | engineering | The map table counts people and things apart | low | 1 | small |  | coder | code-reviewer |
+| [TXT-043](archive/TXT-043-three-more-lines-call-the-type-s-legenda.md) | text | player-experience | Three more lines call the type's legendary a flying or a Dragon-type Pokémon | low | 1 | small | **yes** 2026-12-31 | coder-4 | code-reviewer-5 |
 | [TLS-076](archive/TLS-076-catch-stops-with-no-ball-in-a-third-of-i.md) | tools | engineering | catch stops with no Ball in a third of its calls, and the player must switch or override by hand |  | 126 | normal |  |  |  |
 | [TLS-078](archive/TLS-078-the-interviewer-asks-about-fights-the-pl.md) | tools | engineering | The interviewer asks about fights the player never saw: a quarter of the answers are 'I cannot say' |  | 121 | small |  |  |  |
 | [BAL-012](archive/BAL-012-wallace-is-won-92-of-first-tries-target.md) | balance | balance | Wallace is won 92% of first tries, target 70 to 75 |  | 118 | normal | **yes** |  |  |

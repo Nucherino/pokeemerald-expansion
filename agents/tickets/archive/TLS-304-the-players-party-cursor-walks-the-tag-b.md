@@ -3,7 +3,7 @@ id: TLS-304
 team: tools
 owner_team: engineering
 title: The players' party cursor walks the tag battle's new card screen
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: no
@@ -33,6 +33,7 @@ In the tag layout party_cursor presses LEFT when the cursor stands on a partner'
 The test that fails without the change: a case in the tools' own check (tests/play/check_play.py or tests/tools_check.py, whichever holds party_cursor's cases) in which the cursor starts on a partner's card of the tag layout and party_cursor reaches each of the player's three cards. check_play.py passes on the ROM built from the landing branch. The README's line and the comment match the screen.
 
 ## Decided
+2027-01-01: complete. On dev with the tenth landing (Jan 1, 2027): accepted by its reviewer, found ready by QA, every check of the push gate passed at 07fefe21.
 
 
 ## Log
@@ -53,3 +54,4 @@ The test that fails without the change: a case in the tools' own check (tests/pl
 - 2027-01-01, tools.reviewer: verdict accept for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: accept, for 753649e2. tools_check PartyCursor passes with the change and fails on the landing branch's menus.py (24 failures, for example: yours=3, start=1, target=0, the cursor stopped at 5); tools_check 257 OK (4 skipped); docs_check clean. No emulator was started by the reviewer.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: QA of the batch at its tip: on the real ROM the new cursor code reached its card in 24 of 24 walks where the old failed 10; the tools_check case fails on the old code; check_play passes. Report: agents/work/ideas-1/reviews/qa-batch11.md
+- 2027-01-01, the orchestrator: review to complete. On dev with the tenth landing (Jan 1, 2027): accepted by its reviewer, found ready by QA, every check of the push gate passed at 07fefe21.

@@ -3,7 +3,7 @@ id: DOC-064
 team: docs
 owner_team: documentation
 title: The design page says "a few types" meet a League member above the next; it is 15 of 18
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: docs/DESIGN.md, line 236; agents/tickets/open/BUG-020-the-league-s-ris
 depends_on: -
 paths: docs/DESIGN.md, agents/sim/gym_round.py, app/src/monotype/monotype.c
 assignee: doc-keeper
-reviewer: code-reviewer
+reviewer: merge.reviewer
 tests: python3 tests/docs_check.py; python3 tests/tools_check.py; make -j4 with the ROM's sha1 the same before and after
 tokens: 0
 ---
@@ -33,6 +33,7 @@ The three sentences say what the tables hold.
 Each sentence is checked against the table it describes; the ROM is the same before and after (a comment and two documents).
 
 ## Decided
+2027-01-01: complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.
 
 
 ## Log
@@ -54,3 +55,6 @@ Each sentence is checked against the table it describes; the ROM is the same bef
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. the reviewer accepted 36edba25; it waits for QA with its batch
 - 2027-01-01, qa-release: verdict ready for commit 5d3430c91a0303080e16f25e7802a43552a73856: ready, in a checkout of its own at the batch's commit 5d3430c9 (on dev d09b3cd7): build ok; make check 5835 passed, 0 failed, 18 known failing, 18 assumptions failed, 393 to do; docs_check and tools_check clean; smoke 55 of 55; the lab's scene of the story check for Fire and Water 2 of 2. Not run: the whole story check, which is the landing's. The report of the batch's QA holds each ticket's own points.
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer' (it was 'code-reviewer').
+- 2027-01-01, merge.reviewer: verdict accept for commit 5d3430c91a0303080e16f25e7802a43552a73856: Review of the merged state QA checked (5d3430c91a): the change its first reviewer accepted is there whole and unaltered; every other hunk on the ticket's paths is another ticket's: docs/DESIGN.md, DOC-062's rewrite. No merge between the accepted commit and this one has a combined hunk. Read only; no test was run for this word.
+- 2027-01-01, the orchestrator: review to complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.

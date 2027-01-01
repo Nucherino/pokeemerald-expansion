@@ -3,7 +3,7 @@ id: BAL-037
 team: balance
 owner_team: balance
 title: Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: app/src/monotype/data/wild_lists.h, lines 94 (Ghost), 138 (Grass) and 
 depends_on: -
 paths: app/src/shop_criteria.c, app/data/scripts/tm_shop.inc, tests/unit/monotype.c, app/src/data/items.h
 assignee: coder-3
-reviewer: balance.reviewer
+reviewer: merge.reviewer
 tests: make -j4; make check -j4; python3 agents/sim/check_sets.py
 tokens: 0
 ---
@@ -37,6 +37,7 @@ The clerk who sells evolution items by Badge sells the three items from the Badg
 A unit test finds, for every wild, starter, exchange and legendary pick whose evolution needs an item, that item in a shop list, on a map or in a script, or another way of the same evolution that the test names with its reason; it also fails on an evolution that needs another species or another type in the party; `python3 agents/sim/check_sets.py` stays clean.
 
 ## Decided
+2027-01-01: complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.
 
 
 ## Log
@@ -62,3 +63,6 @@ A unit test finds, for every wild, starter, exchange and legendary pick whose ev
 - 2027-01-01, balance.reviewer: verdict accept for commit d5ce55e91454b5ce7e7c187a961d233177105422: accept, for 1aa4834d and d5ce55e9 together (the first alone fails two tests, as its message says). Monotype 159 of 159 with the change; with the non-test changes reverted the reach test and the Badge-gate test fail. No boss team can differ; the team builder reads only the Badge gate. Should-fix for the orchestrator: Milcery (Fairy) still cannot evolve, as no Sweet can be had; the test excepts the seven Sweets openly; a follow-up ticket for the owner. Notes: showcase/data.js is stale after this; the test counts a sold held item on a trade evolution as met; Stern gives only one of Tooth or Scale. Whole make check, docs, tools and story checks not rerun by the reviewer.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: QA of the batch at its tip: the clerk holds the three items to 2 Badges; the two tests fail without the change; check_sets is silent. Milcery still cannot evolve (BAL-047, for the owner). Report: agents/work/ideas-1/reviews/qa-batch11.md
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer' (it was 'balance.reviewer').
+- 2027-01-01, merge.reviewer: verdict accept for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: Review of the merged state QA checked (753649e29b): the change its first reviewer accepted is there whole and unaltered; every other hunk on the ticket's paths is another ticket's: unit tests added by ANI-037, TXT-038, UI-033 and ANI-036. No merge between the accepted commit and this one has a combined hunk. Read only; no test was run for this word.
+- 2027-01-01, the orchestrator: review to complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.
