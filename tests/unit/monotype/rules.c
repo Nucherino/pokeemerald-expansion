@@ -169,6 +169,45 @@ TEST("Monotype: every segment pick and rare keeps its type, and every segment ha
     }
 }
 
+// The lines given a second type for variety: every stage, its two types.
+static const u16 sSecondTypeMons[][3] =
+{
+    // Electric (BAL-046)
+    {SPECIES_PORYGON,    TYPE_NORMAL,  TYPE_ELECTRIC},
+    {SPECIES_PORYGON2,   TYPE_NORMAL,  TYPE_ELECTRIC},
+    {SPECIES_PORYGON_Z,  TYPE_NORMAL,  TYPE_ELECTRIC},
+    {SPECIES_KLINK,      TYPE_STEEL,   TYPE_ELECTRIC},
+    {SPECIES_KLANG,      TYPE_STEEL,   TYPE_ELECTRIC},
+    {SPECIES_KLINKLANG,  TYPE_STEEL,   TYPE_ELECTRIC},
+    {SPECIES_ELGYEM,     TYPE_PSYCHIC, TYPE_ELECTRIC},
+    {SPECIES_BEHEEYEM,   TYPE_PSYCHIC, TYPE_ELECTRIC},
+};
+
+static u32 CountLevelUpAttacks(enum Species species, enum Type type)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+    u32 count = 0;
+
+    for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+        count += IsStabAttack(learnset[i].move, type, 1);
+    return count;
+}
+
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sSecondTypeMons); i++)
+    {
+        enum Species species = sSecondTypeMons[i][0];
+
+        if (GetSpeciesType(species, 0) != sSecondTypeMons[i][1] || GetSpeciesType(species, 1) != sSecondTypeMons[i][2]
+         || CountLevelUpAttacks(species, sSecondTypeMons[i][2]) < 2)
+            EXPECT_EQ(species, SPECIES_NONE); // prints the species
+    }
+    // Where an Electric player meets them in the wild
+    EXPECT_EQ(gMonotypeEarlyWildMons[TYPE_ELECTRIC][2], SPECIES_KLINK);
+    EXPECT_EQ(gMonotypeSegmentMons[TYPE_ELECTRIC][6][2].species, SPECIES_PORYGON);
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)
