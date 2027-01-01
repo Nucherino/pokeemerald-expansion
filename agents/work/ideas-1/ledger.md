@@ -260,3 +260,16 @@ How each is read and what follows:
 - **New, for every changed type:** the TMs and HMs a retyped Pokemon can learn follow its new type, and items that
   work by the holder's type are checked for it (BAL-050).
 
+
+## Jan 1, 2027, 18:20 UTC: the owner's picks after the second round of pictures
+
+The owner's words, whole: "Sorrels is the one, give me some different options like F / Use both the original art
+for Mote and Lumi but have Lumis map character changed to option B / BAL-050 option 2".
+
+- **Sorrel:** read as: option F, the rope splicer, is the direction; the owner wants several different takes
+  inside it. A third round of three (G, H, I) is being drawn.
+- **Mote and Lumi:** read as: the first round's option C for both, as first shown, not the redraws C2 and C3;
+  Lumi's map figure is option B's. Stored in `agents/work/ideas-1/leaders/`. Nothing goes into the game before the
+  ticket that builds each Gym.
+- **BAL-050:** option 2: every addition of the list but Dragon Dance for the lines that became Dragon. Lapras and
+  Tropius, which learn Dragon Dance today, keep it.
