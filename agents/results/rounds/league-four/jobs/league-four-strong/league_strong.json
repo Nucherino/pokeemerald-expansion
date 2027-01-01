@@ -1,0 +1,85 @@
+{
+ "runs": [
+  {
+   "config": "f8d063806027",
+   "settings": {
+    "mode": "controlled",
+    "seed": 0,
+    "skill": "strong",
+    "healed": false,
+    "levers": {
+     "all": {}
+    },
+    "rom": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+    "save": "c5843bdb1595ff9954fd0a22f5ed5e66728ac9b1",
+    "shapes": "8c7336cef746adab7e1847463bbbf0451e035a9a",
+    "emulator": "b2e64f557ddab96d29f9464f17a69c6d9d6d9c8d",
+    "scripts": [
+     "13716b7eae574c12d2c19beb6125a156f7390c7c",
+     "0cd94ba3b72aea4323a9153fe44907dafe3faecc"
+    ]
+   },
+   "options": {
+    "mode": "controlled",
+    "delta": [
+     4
+    ],
+    "profile": "",
+    "seed": 0,
+    "n": 4,
+    "rerun": 5,
+    "fights": 10,
+    "bosses": [
+     "SIDNEY",
+     "PHOEBE",
+     "GLACIA",
+     "DRAKE",
+     "WALLACE"
+    ],
+    "types": [
+     "NORMAL",
+     "FIGHTING",
+     "FLYING",
+     "POISON",
+     "GROUND",
+     "ROCK",
+     "BUG",
+     "GHOST",
+     "STEEL",
+     "FIRE",
+     "WATER",
+     "GRASS",
+     "ELECTRIC",
+     "PSYCHIC",
+     "ICE",
+     "DRAGON",
+     "DARK",
+     "FAIRY"
+    ],
+    "offsets": [
+     0
+    ],
+    "advice": [
+     "partial"
+    ],
+    "teams": "real",
+    "after_loss": false,
+    "levels": null,
+    "shapes": "agents/results/real_teams_r5b.csv",
+    "healed": false,
+    "replay": false,
+    "skill": "strong",
+    "weak": 3,
+    "levers": {
+     "all": {},
+     "per_boss": {}
+    }
+   },
+   "commit": "4740e97e4cbedbd550f64bc26de33bb97edc6a27",
+   "uncommitted": true,
+   "fights": 360,
+   "seeds": "ca00b897b2b4",
+   "run": "9ab738d71225"
+  }
+ ]
+}
