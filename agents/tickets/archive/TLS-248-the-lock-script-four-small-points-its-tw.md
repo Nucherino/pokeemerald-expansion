@@ -3,7 +3,7 @@ id: TLS-248
 team: tools
 owner_team: engineering
 title: The lock script: four small points its two reviewers left as notes
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the two reviews of TLS-222 (Dec 31; its Log, and the reviewers' findin
 depends_on: -
 paths: agents/orchestrator/locks.py, agents/orchestrator/tests/test_locks.py
 assignee: coder-12
-reviewer: tools.reviewer-5
+reviewer: merge.reviewer
 tests: cd agents/orchestrator/tests && python3 -m unittest test_locks test_scheduler test_run_job
 tokens: 0
 ---
@@ -44,6 +44,7 @@ holder that is held today is read as gone.
   `docs/ops/reference/lock-states.md`) are named for the writer, with the old and the new words.
 
 ## Decided
+2027-01-01: complete. On dev since the twelfth landing (Jan 1, 2027); the first ticket built on a cloud machine of its own.
 
 
 ## Log
@@ -57,3 +58,7 @@ holder that is held today is read as gone.
 - 2027-01-01, tools.reviewer-5: verdict accept for commit 82eeaf12db6649b1d3eb54a5245420d108d63e1d: The machine's reviewer (a second agent on the builder's machine): accept, 0 fix rounds, no must-fix.
 - 2027-01-01, the orchestrator: implementing to testing.
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit 548fcff6aeed0aa28198f3af297ebb8f1024ef9d: QA of the batch (548fcff6): the old locks.py fails 4 of the 5 tests and the new passes; test_locks 70, test_scheduler 109, test_run_job 78 OK; the whole folder 1002 OK. Recorded, not a reason to hold it: 'no signal is sent that is not sent today' is not true to the letter. In one narrow case (a run that ended with only outlived programs, its session number given out again, a shell with the job's mark started afterwards, the limit past) the new script stops that shell, which carries the job's own mark, where the old one left it. Three pages are untrue for a holder that is only outlived and get a ticket of their own.
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer' (it was 'tools.reviewer-5').
+- 2027-01-01, merge.reviewer: verdict accept for commit 548fcff6aeed0aa28198f3af297ebb8f1024ef9d: Merge review at 548fcff6: locks.py is the same as at the reviewed commit 82eeaf12; test_locks.py differs by one hunk, the pool's number in the settings test, which is TLS-310's; both tests the ticket added are there, 70 tests at both commits; test_locks at 548fcff6: 70 tests, OK.
+- 2027-01-01, the orchestrator: review to complete. On dev since the twelfth landing (Jan 1, 2027); the first ticket built on a cloud machine of its own.

@@ -16,6 +16,8 @@ tiers: [quick, build, play]
 # fail: a line no passing run prints. equal: two numbers in one line that must be the same (12/12 passed).
 # needs_rom: it plays or reads the built ROM. The check named build runs before it, and its record counts only when it
 # names the same ROM as the build's record for the commit.
+# needs_build: it reads a file the build writes, not the ROM. The gate runs no build for it: without one it ends as not
+# run (exit code 3, one line that names the file), which is not a pass.
 # parts: the plain words the command can be run with, in the order they are shared out (pre_push.py --only NAME --part
 # K/N). The whole check runs without them and plays them all; with `equal`, the number counted must be theirs. A push
 # that adds or changes parts needs the whole check once.
@@ -64,6 +66,7 @@ checks:
     tier: quick
     kind: script-check
     command: [python3, agents/sim/check_sets.py]
+    needs_build: true
     # It prints nothing when every set is fair and one line for each fault: an empty output passes, any line fails.
     pass: "^$"
     fail: "."

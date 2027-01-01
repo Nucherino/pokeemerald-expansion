@@ -685,6 +685,16 @@ class Gate(unittest.TestCase):
         tip = self.commit("a record whose pass line stands above the lines kept")
         self.assertEqual(self.tool("--gate", self.first, tip, "--ref", "refs/heads/dev").returncode, 0)
 
+    def test_a_record_that_is_not_utf_8_is_a_reason_of_the_gate_and_no_traceback(self) -> None:
+        self.write("docs/a.md", "one\n")
+        change = self.commit("a document")
+        self.assertEqual(self.tool().returncode, 0)
+        where = f"agents/results/checks/{change}/lint.json"
+        (self.work / where).write_bytes(b"\x00\xff\xfe\x01")
+        tip = self.commit("a record that is not text")
+        gate = self.tool("--gate", self.first, tip, "--ref", "refs/heads/dev")
+        self.assertEqual((gate.returncode, gate.stderr), (1, f"no push to refs/heads/dev: lint: its record cannot be read: {where} is not UTF-8 text\n"))
+
     def test_a_push_is_not_judged_by_its_own_table_alone(self) -> None:
         """What got past the first version: a commit that empties the table, takes a check out, redefines one, or names its own second party."""
         easier = MADE_UP.replace("always: [lint]", "always: []").replace("checks: [units, play]", "checks: []").replace("    checks: [units]\n", "    checks: []\n")
@@ -1339,6 +1349,22 @@ class Gate(unittest.TestCase):
         self.write("tests/evidence_check.py", LONGER)
         self.commit("a guarded script changed")
         return base
+
+    def test_a_guards_word_that_is_not_utf_8_refuses_the_push_beside_a_good_one_too(self) -> None:
+        base = self.changed_guarded_script()
+        change = self.git("rev-parse", "HEAD").stdout.strip()
+        self.checked()
+        self.word("check-scripts")
+        self.commit("the word")
+        self.assertEqual(self.judged(base).returncode, 0)
+        folder = f"agents/results/checks/{change}"
+        for file in ("guard-check-scripts.run-2.json", "guard-check-scripts.json"):  # beside the good word, then in its place
+            (self.work / folder / file).write_bytes(b"\x00\xff\xfe\x01")
+            self.commit("a word that is not text")
+            judged = self.judged(base)
+            with self.subTest(file=file):
+                self.assertEqual((judged.returncode, judged.stderr), (1, f"no push to refs/heads/dev: guard check-scripts: its record cannot be read: {folder}/{file} is not UTF-8 text\n"))
+            (self.work / folder / file).unlink()
 
     def test_an_empty_name_for_approve_or_skip_is_refused(self) -> None:
         self.changed_guarded_script()

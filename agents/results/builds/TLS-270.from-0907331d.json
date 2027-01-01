@@ -1,0 +1,73 @@
+{
+ "ticket": "TLS-270",
+ "slot": 10,
+ "from": "0907331dd8f7b37c62d496044a7201a4bbd4b63f",
+ "commit": "87ada31fe0e1fba1ec72ae63a4f1fc02555d57e6",
+ "summary": "team_digest.py: refuses a teams.json that is a link or has a second name (also reached through .. of a folder not yet made), and the stored folders of another checkout (agents/saved_runs or agents/results with a folder orchestrator beside it); places in status.json that are not a list of names count as not read; the quest log is matched by whole words; a reader that stops reading ends it quietly.\nMaps' words: 'way through' taken out, 'ladder' narrowed to 'ladders', 'ladder down', 'ladder up', 'down the ladder', 'up the ladder'; the test names every phrase.\nQA's six points of the ticket's Log: openers in any case; 'a floor' replaced by 'too high or too low'; the sentence on pictures reworded; other checkouts refused; a test pairs each topic's teams with interview.py; digest.py's head corrected.\nFor the ticket's Log, round 4 before -> after (first line unchanged: 126 games, not read 0): maps reports 169 -> 160 and reports under several teams 278 -> 275, under no team 781 -> 786 ('way through' 7 reports, 'ladder' 2); the pictures counts of maps and no team move with them; quest log ui reports 128 -> 125 ('question' twice, 'requested' once).\nUnsure: one of those dropped reports is about a blocked place (fighting-average-1-r4f/bugs.md line 18, 'the only way through'). 'the quest line' and 'side quest' still count for the quest log.",
+ "checks": [
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p \"test_team_digest.py\"",
+   "exit_code": 0,
+   "result": "Ran 25 tests ... OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p \"test_digest.py\"",
+   "exit_code": 0,
+   "result": "Ran 9 tests ... OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p \"test_map_table.py\"",
+   "exit_code": 0,
+   "result": "Ran 12 tests ... OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p \"test_team_digest.py\" (with team_digest.py as at the start commit, before the review's fix)",
+   "exit_code": 1,
+   "result": "Ran 25 tests, FAILED (failures=8): the new tests fail without the change"
+  },
+  {
+   "command": "python3 agents/orchestrator/team_digest.py r4 | head -1",
+   "exit_code": 0,
+   "result": "r4: 126 games; 959 interview answers, 2186 reports, 206 hints, 1799 stops (pipe statuses 0 0)"
+  },
+  {
+   "command": "python3 agents/orchestrator/digest.py r4 --check",
+   "exit_code": 0,
+   "result": "r4: 959 answers from 126 games"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "87ada31fe0e1fba1ec72ae63a4f1fc02555d57e6",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "team_digest.py main(): --out through a folder not yet made and then .. passed the link refusal and the linked file was written.",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "One report of a blocked place (fighting-average-1-r4f/bugs.md line 18) is no longer counted for maps.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's Log does not yet name the changed counts, which the last 'Accepted when' line asks for (they are in the summary).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "docs/WORKFLOWS.md:1349 and agents/teams/README.md:295 still say every count is a floor; the --out sentence in docs/WORKFLOWS.md does not mention the two new refusals.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The quest log pattern counts 'the quest line' and 'side quest'.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The ticket's Log is not edited (not the builder's). Outside the paths, for the merge: docs/WORKFLOWS.md near 1343-1349 ('a folder under agents/saved_runs or agents/results is refused' and 'every count is a floor') and agents/teams/README.md:295 ('every count is a floor'). The whole folder of the orchestrator's tests was not run, nor test_routing.py; no race between the link check and the write was tried.",
+ "minutes": 7
+}

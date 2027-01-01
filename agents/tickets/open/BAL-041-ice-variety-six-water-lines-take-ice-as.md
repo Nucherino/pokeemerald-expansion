@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
 assignee: coder-14
-reviewer: -
+reviewer: balance.reviewer-22
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -46,3 +46,7 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: assignee set to 'coder-14' (it was '-').
 - 2027-01-01, the orchestrator: assignee set to 'coder-14' (it was 'coder-14').
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets from one start, on the owner's word of Jan 1, 2027 ('Yes run the variety tickets side by side'); one senior coder joins them. The ticket tool lets only one of tickets that share a path stand as implementing, so this ticket's state follows when its report is in.
+- 2027-01-01, coder-14: Built on a machine of its own (branch claude/build-slot-5, 78fbc85e, 49 minutes): Remoraid, Buizel, Krabby (with Gigantamax Kingler), Oshawott, Finizen (both Palafin forms) and Arrokuda are Water/Ice on all 15 stages and forms; Hisuian Samurott stays Water/Dark; Ice moves by level as listed; Ice's wild lists: Remoraid and Arrokuda from Badge 2, Finizen from Badge 3, Oshawott a rare; exchange (Ice 32 to 38 lines) and Gym TM tables rerun; two new tests; three base tests use a species that is still only Water. Not run: the whole make check; the story check beyond Ice and Water; smoke. For the join: gym_advice.h not taken (a rerun on the start commit already moves many rows of all types; this ticket alone changes four rows).
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-22' (it was '-').
+- 2027-01-01, balance.reviewer-22: verdict accept for commit 78fbc85ead5c285618ee559c4274f0ce957a8da5: The machine's reviewer: accept after 1 fix round (DESIGN.md and a test comment gave each new wild line one Badge too early, fixed). Not must-fix: DESIGN.md's 'from 30 (Ice and Dragon)' is untrue for Ice now, to set once at the join; gym_advice.h not regenerated.
+- 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready. Types and moves read from the species files match the ticket on every stage and form; nothing changed that no ticket names; the shared test fails when one species' type is put back; generated tables match their scripts; whole make check 5849 of 6287 with skips unchanged; smoke 55 of 55. The ticket's simulator lines are not made yet.

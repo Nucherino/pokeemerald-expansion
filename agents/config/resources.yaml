@@ -202,6 +202,11 @@ job_kinds:
     commands:
       - start: [agents/players/fleet.sh, play]
         rest: " JOB=[a-z0-9][a-z0-9._-]*"
+  # A sheet of anim_sheet.py that a pool machine draws reaches an inspector: `--out .../jobs/ID/sheets`, the job's own
+  # folder, which the machine pushes and aggregate.py --from-branch collects. screens.py takes no --out, and run_job.py
+  # refuses a word under agents/results that no --out or --summary precedes: its sheets stay in the ignored folder they
+  # are drawn into. A pool machine's own branch holds every sheet it drew. On `dev` only the sheet a ticket cites is to be
+  # kept (backup.py sheet): collect such a branch with --from-branch, which ignores the rest, and do not merge it.
   picture-sheets:
     priority: picture-inspection
     emulators: 1
@@ -215,7 +220,7 @@ job_kinds:
       - start: [uv, run, tests/play/screens.py]
         rest: " (tests/play/results|agents/runs)/[A-Za-z0-9_/-]+( --run [a-z0-9-]+)?( --scale [1-4])?( [a-z_]+)*"
       - start: [uv, run, tests/play/anim_sheet.py]
-        rest: "( [A-Z0-9_]+)+( --user [A-Z_]+)?( --target [A-Z_]+)?( --side (player|foe))?( --step [0-9]+)?"
+        rest: "( [A-Z0-9_]+)+( --user [A-Z_]+)?( --target [A-Z_]+)?( --side (player|foe))?( --step [0-9]+)?( --out agents/results/rounds/[a-z0-9][a-z0-9._-]*/jobs/[a-z0-9][a-z0-9._-]*/sheets)?"
   research:
     priority: research
     emulators: 0

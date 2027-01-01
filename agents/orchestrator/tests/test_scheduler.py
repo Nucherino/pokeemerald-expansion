@@ -7,6 +7,7 @@ import copy
 import datetime
 import gzip
 import hashlib
+import io
 import json
 import os
 import re
@@ -130,6 +131,13 @@ def queue_of(settings: dict, *jobs: dict) -> scheduler.Queue:
     queue = scheduler.Queue({"jobs": []}, settings)
     queue.add(list(jobs), "2027-01-05T09:00:00Z")
     return queue
+
+
+def own_locks(test: unittest.TestCase, root: Path) -> None:
+    """Until the test ends, it and everything it starts take their locks below `root`, not in the machine's folder."""
+    patched = mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(root / "locks")})
+    patched.start()
+    test.addCleanup(patched.stop)
 
 
 def short(orders: list[str]) -> list[str]:
@@ -1057,6 +1065,7 @@ class TheRecordFreesTheSlot(unittest.TestCase):
     def test_the_command_line_reads_the_record_from_its_file(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
+            own_locks(self, root)
             queue, made = root / "queue.json", self.running()
             queue.write_text(json.dumps(made.data))
             before, fits = queue.read_bytes(), self.record(made)
@@ -1356,6 +1365,69 @@ class ShapesAndLines(unittest.TestCase):
                         queue.event(what, "a", NOW, reason=reason, session_ended=True)
                     self.assertEqual(queue.data, before)
         self.assertIn("stopped, a ticket is asked for", queue.event("failed", "a", NOW, reason="timed-out", session_ended=True))
+
+    def test_a_running_job_whose_history_is_not_a_list_takes_no_heartbeat(self) -> None:
+        queue = queue_of(approved(), job("a", "story-check"))
+        queue.plan(NOW, record=True)
+        queue.event("started", "a", NOW)
+        queue.job("a")["history"] = "queued"
+        before = copy.deepcopy(queue.data)
+        with self.assertRaisesRegex(scheduler.No, "^a: its history is not a list, .*: put the queue's file right by hand$"):
+            queue.event("heartbeat", "a", "2027-01-05T10:15:00Z")
+        self.assertEqual(queue.data, before)
+
+    def test_a_reason_with_a_character_that_does_not_print_is_refused(self) -> None:
+        said = "^a: the reason holds a character that does not print, such as a tab or a terminal's escape: give it as plain text$"
+        for what in ("failed", "slot-lost", "withdrawn"):
+            queue = queue_of(approved(), job("a", "story-check"))
+            queue.plan(NOW, record=True)
+            before = copy.deepcopy(queue.data)
+            for reason in ("timed\x1b[2Jout", "\x1b]0;a title\x07", "timed\tout", "bell\x07", "back\x08", "nul\x00", "csi\x9b2J", "turned\u202eround", "half\udcff"):
+                with self.subTest(what=what, reason=reason):
+                    with self.assertRaisesRegex(scheduler.No, said):
+                        queue.event(what, "a", NOW, reason=reason, session_ended=True)
+                    self.assertEqual(queue.data, before)
+            queue.event(what, "a", NOW, reason="the owner's words: \u00ab stop \u00bb, 10 \u00b0C", session_ended=True)  # any text that prints
+            self.assertEqual(queue.job("a")["reason"], "the owner's words: \u00ab stop \u00bb, 10 \u00b0C")
+
+    def test_a_reason_written_in_by_hand_is_printed_as_one_line_of_text(self) -> None:
+        queue = queue_of(approved(), job("waits", "story-check"), job("stopped", "story-check"), job("gone", "story-check"))
+        for name, state in (("waits", "waiting"), ("stopped", "stopped"), ("gone", "withdrawn")):
+            queue.job(name).update(state=state, reason="x\x1b[2J\nwaits: done")
+        written = "x\\x1b[2J\\nwaits: done"
+        status = queue.status()
+        self.assertEqual([line for line in status if written in line],
+                         [f"waits: waiting, story-check, pool, try 0, {written}", f"stopped: stopped, story-check, pool, try 0, {written}",
+                          f"  gone: story-check, pool, try 0, {written}"])
+        ticket = [line for line in queue.plan(NOW) if line.startswith("TICKET")]
+        self.assertEqual(len(ticket), 1)
+        self.assertIn(f"({written}) and is stopped", ticket[0])
+        self.assertTrue(all(line.isprintable() for line in status + ticket), status + ticket)
+
+    def test_a_kind_with_a_key_or_a_word_that_no_script_knows_is_a_fault_of_the_settings(self) -> None:
+        where = "agents/config/resources.yaml: the kind smoke has"
+        for change, why in (({"Reads": "everything"}, "a key that no script reads: 'Reads'"), ({"commits": "any"}, "a key that no script reads: 'commits'"),
+                            ({"commit": "Any"}, "`commit` 'Any', and the scripts know only `any` and `on dev`"),
+                            ({"commit": None}, "`commit` None, and the scripts know only `any` and `on dev`"),
+                            ({"reads": "sources"}, "`reads` 'sources', and the scripts know only `everything`"),
+                            ({"reads": ["everything"]}, "`reads` ['everything'], and the scripts know only `everything`")):
+            settings = approved()
+            settings["job_kinds"]["smoke"].update(change)
+            with self.subTest(change=change):
+                self.assertEqual(scheduler.settings_fault(settings), f"{where} {why}")
+                scheduler.Queue({"jobs": []}, settings)  # run_job.py's queue: a machine goes by what it reads itself
+                with tempfile.TemporaryDirectory() as folder, mock.patch.object(scheduler.conf, "load", return_value=settings), \
+                        mock.patch.dict(os.environ, {"MONOTYPE_LOCKS": str(Path(folder) / "locks")}):
+                    queue = Path(folder) / "queue.json"
+                    for words in (["status"], ["plan", "--dry-run"], ["plan"]):
+                        with contextlib.redirect_stderr(io.StringIO()) as said:
+                            self.assertEqual(scheduler.main(["--queue", str(queue), *words]), 1)
+                        self.assertEqual(said.getvalue(), f"refused: {where} {why}\n")
+                    self.assertFalse(queue.exists())
+        settings = approved()
+        del settings["job_kinds"]["smoke"]["commit"]  # left out: read as `on dev`
+        settings["job_kinds"]["smoke"].update(reads="everything", detached=[])
+        self.assertEqual(scheduler.settings_fault(settings), "")
 
 
 class PaidWork(unittest.TestCase):
@@ -1662,6 +1734,26 @@ class OnlyWhatDevHolds(unittest.TestCase):
         self.assertEqual(sorted(self.plan()), [f"HELD: part (gate-part): {why}.", f"HELD: sim (sim-share): {why}."])
         self.assertEqual([j["state"] for j in json.loads(self.queue.read_text())["jobs"]], ["waiting", "waiting"])
 
+    def test_a_tag_s_id_is_held_for_this_machine_too(self) -> None:
+        self.git("tag", "-a", "-m", "a made-up tag", "v1", self.on)
+        tag = self.git("rev-parse", "v1")
+        self.add(job("here", "unit-tests", "here", commit=tag))
+        why = f"its commit {tag[:10]} is the id of a tag, not of a commit: a job names the commit itself"
+        self.assertEqual(self.plan(), [f"HELD: here (unit-tests): {why}."])
+        refused = self.tool("event", "started", "--job", "here", "--at", NOW)
+        self.assertEqual((refused.returncode, refused.stderr), (1, f"refused: here may not start: {why}\n"))
+
+    def test_no_branch_or_tag_stands_in_for_a_missing_origin_dev(self) -> None:
+        self.add(job("sim", "sim-share", commit=self.on))
+        self.git("update-ref", "-d", self.DEV)
+        why = self.held("sim", "sim-share", f"this checkout has no origin/dev to show that it holds its commit {self.on[:10]} "
+                                            f"(`git fetch origin +refs/heads/dev:{self.DEV}` brings it)")
+        for stand_in in (f"refs/heads/{self.DEV}", f"refs/tags/{self.DEV}"):
+            with self.subTest(stand_in):
+                self.git("update-ref", stand_in, self.on)
+                self.assertEqual(self.plan(), [why])
+                self.git("update-ref", "-d", stand_in)
+
 
 class CommandLine(unittest.TestCase):
     def setUp(self) -> None:
@@ -1669,6 +1761,7 @@ class CommandLine(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
         self.queue = self.root / "queue.json"
+        own_locks(self, self.root)
 
     def tool(self, *words: str) -> subprocess.CompletedProcess:
         return subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(self.queue), *words], capture_output=True, text=True)
@@ -1779,6 +1872,22 @@ class Authorize(unittest.TestCase):
                                   "--expires", "2026-12-30", "--round", "r6", *self.SETTINGS], capture_output=True, text=True)
         self.assertEqual((refused.returncode, no_entry in refused.stderr), (1, True), refused.stderr)  # the real settings hold no entry
 
+    def test_the_command_asks_of_the_settings_only_what_the_play_line_asks(self) -> None:
+        """`authorize` reads no queue: settings the queue is not read with are no reason to refuse a play job."""
+        misspelt = approved()
+        misspelt["job_kinds"]["smoke"]["Reads"] = "everything"
+        words = ["authorize", "r6-fire-water", "--branch", "claude/slot-3", "--date", "2027-01-05", "--words", "yes, the two types",
+                 "--expires", "2027-01-08", "--now", NOW, *self.SETTINGS]
+        real = scheduler.authorize
+        for label, settings in (("only the approval", {"spending": approved()["spending"]}), ("a misspelt key of a kind", misspelt)):
+            self.file.write_text('{"jobs": []}\n')
+            with self.subTest(label), mock.patch.object(scheduler.conf, "load", return_value=settings), \
+                    mock.patch.object(scheduler, "authorize", lambda *given, **named: real(*given, **named, root=self.root)), \
+                    contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as said:
+                self.assertNotEqual(scheduler.settings_fault(settings), "")
+                self.assertEqual((scheduler.main(words), said.getvalue()), (0, ""))
+                self.assertEqual([job["id"] for job in json.loads(self.file.read_text())["jobs"]], ["r6-fire-water"])
+
     def test_a_job_the_play_line_accepts(self) -> None:
         made = self.authorize(approved())
         self.assertEqual((made["games"], made["rom_sha1"], made["state"]), (6, hashlib.sha1(b"a made-up ROM").hexdigest(), "authorized"))
@@ -1872,8 +1981,8 @@ class RunJob(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name).resolve()
         self.work, origin = self.root / "work", self.root / "origin.git"
-        self.env = {**{k: v for k, v in os.environ.items() if not k.startswith("GIT_")}, "MONOTYPE_LOCKS": str(self.root / "locks"), "GIT_CONFIG_GLOBAL": "/dev/null",
-                    "GIT_CONFIG_SYSTEM": "/dev/null"}
+        own_locks(self, self.root)
+        self.env = {**{k: v for k, v in os.environ.items() if not k.startswith("GIT_")}, "GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"}
         subprocess.run(["git", "init", "-q", "--bare", "-b", "dev", str(origin)], check=True, env=self.env)
         subprocess.run(["git", "init", "-q", "-b", "dev", str(self.work)], check=True, env=self.env)
         for name in ("run_job.py", "scheduler.py", "locks.py", "conf.py", "job_auth.py"):
@@ -2054,7 +2163,7 @@ class RunJob(unittest.TestCase):
         self.assertEqual(running.wait(timeout=60), 0)
         self.assertGreater(time.monotonic() - began, 2.0)
         self.assertEqual(self.in_queue("tools")["state"], "done")
-        with scheduler.locked(queue, seconds=0.2):  # this process's own lock folder: free
+        with scheduler.locked(queue, seconds=0.2):  # the run's lock folder: free again
             pass
 
     def test_a_players_job_is_not_over_while_its_players_run(self) -> None:
@@ -2115,6 +2224,25 @@ class RunJob(unittest.TestCase):
         self.queue(self.job(round="r9"))
         self.assertEqual(self.run_job("tools", "--here").returncode, 0)
         self.assertEqual(json.loads((self.work / "agents/results/rounds/r9/jobs/tools/record-try1.json").read_text())["state"], "done")
+
+
+class LockFolder(unittest.TestCase):
+    """The tests that write a made-up queue leave nothing in the machine's lock folder."""
+
+    def test_a_made_up_queue_leaves_the_machines_lock_folder_as_it_was(self) -> None:
+        """The machine's own folder is the one locks.py takes when MONOTYPE_LOCKS names none: here below a made-up home,
+        so that nothing else on this machine is counted and a failure leaves nothing behind either."""
+        writers = [CommandLine("test_add_a_dry_run_a_plan_and_what_happened"),
+                   CommandLine("test_a_command_that_writes_waits_for_the_one_that_is_writing_and_not_without_end"),
+                   TheRecordFreesTheSlot("test_the_command_line_reads_the_record_from_its_file"),
+                   RunJob("test_the_queue_has_one_writer_at_a_time")]
+        with tempfile.TemporaryDirectory() as home, mock.patch.dict(os.environ, {"HOME": home}):
+            os.environ.pop("MONOTYPE_LOCKS", None)
+            before = sorted(locks.default_folder().glob("*"))
+            result = unittest.TestResult()
+            unittest.TestSuite(writers).run(result)
+            self.assertEqual((result.testsRun, result.errors, result.failures), (len(writers), [], []))
+            self.assertEqual(sorted(locks.default_folder().glob("*")), before)
 
 
 if __name__ == "__main__":

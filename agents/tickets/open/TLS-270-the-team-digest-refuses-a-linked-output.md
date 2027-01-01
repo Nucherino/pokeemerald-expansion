@@ -3,7 +3,7 @@ id: TLS-270
 team: tools
 owner_team: engineering
 title: The team digest refuses a linked output file and reads a damaged game file as damaged
-status: approved
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -14,8 +14,8 @@ found_by: The orchestrator, the audit of Dec 31: the last follow-ups that review
 evidence: the reviewers of TLS-262 on Dec 31 (that ticket's Log, the orchestrator's line after the second look, and the look at the merged commit 8a2b1206); `agents/orchestrator/team_digest.py`, `MAPS_WORDS`, the screen row "the quest log (START, QUESTS)" with the pattern `quest`, and the lines that write `teams.json`
 depends_on: -
 paths: agents/orchestrator/team_digest.py, agents/orchestrator/tests/test_team_digest.py, agents/orchestrator/digest.py
-assignee: -
-reviewer: -
+assignee: coder-21
+reviewer: tools.reviewer-7
 tests: python3 -m unittest discover -s agents/orchestrator/tests -p "test_team_digest.py"
 tokens: 0
 ---
@@ -60,3 +60,11 @@ phrase.
 - 2026-12-31, orchestrator: proposed to approved. A follow-up that changes no rule (the owner, O29): approved by the orchestrator on Dec 31 with QA's six points added; to be built before the first play test's digests are read.
 - 2026-12-31, orchestrator: Not built before the owner's answer to point 70 of agents/results/audit-dec30/owner-questions-4.md. The orchestrator approved this follow-up itself; on Dec 31 two reviewers that had approved none of the audit's follow-ups found that it brings a new fault of a check, a change of the push gate or a new refusal, or could not rule it out, and the owner's rule of Dec 30 (the ledger, O29) says such a follow-up is asked first. The ticket tool has no way back from approved to proposed, so this line and the handoff hold it. On the owner's yes: `set needs_owner yes`, then `yes` with the owner's words.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Best for us: approved, parked. They stay approved with your yes, and one is built only when it blocks work on the game. [The option the owner chose, as it was put to them on Dec 31 for this ticket and eight others; answered at 12:26 UTC.]"
+- 2027-01-01, the orchestrator: assignee set to 'coder-21' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-21: Built on a machine of its own (branch claude/build-slot-10, b4b92b8f, 7 minutes): team_digest.py refuses a teams.json that is a link or has a second name, and the stored folders of another checkout; places in status.json that are not a list of names count as not read; the quest log is matched by whole words; a reader that stops reading ends it quietly; maps' words narrowed. Round 4 before and after (126 games, not read 0, unchanged): maps reports 169 to 160; reports under several teams 278 to 275; under no team 781 to 786; quest log ui reports 128 to 125. Unsure: one dropped report is about a blocked place ('the only way through'). For the merge, outside the paths: docs/WORKFLOWS.md near 1343 to 1349 and agents/teams/README.md line 295 ('every count is a floor').
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-7' (it was '-').
+- 2027-01-01, tools.reviewer-7: verdict accept for commit b4b92b8f54d8a883ad7bc8299acdbcd84e5ddb96: The machine's reviewer: accept after 1 fix round (--out through a folder not yet made and then .. passed the link refusal, fixed). Not must-fix: one report of a blocked place is no longer counted for maps.
+- 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready; its 25 tests pass; the counts of the log hold. Should-fix: docs/WORKFLOWS.md line 1351 and agents/teams/README.md line 295 still say 'every count is a floor'.

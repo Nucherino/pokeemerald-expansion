@@ -135,9 +135,13 @@ class Made(unittest.TestCase):
         self.assertIn("fire-average-0-t/interview.md:6  (about what you saw, Badges 3) Unfinished.\n", maps)
         self.assertIn("  fire-average-0-t/stops.log:1  Route104: 2 (loop 1, noway 1)\n  fire-average-0-t/stops.log:3  map 1.2: 1 (loop 1)\n", maps)
         animation = self.run_main("t1", "--team", "animation")[1]
-        self.assertIn("a play round cannot show this: no player sees motion or hears sound, so nothing in a round speaks for or against an animation.\n", animation)
+        self.assertIn("a play round cannot show motion or sound: no player sees or hears them, so nothing in a round speaks for or against an animation.\n",
+                      animation)
         self.assertNotIn("bugs.md:", animation)
         self.assertNotIn("cannot show", self.run_main("t1", "--team", "story")[1])
+        for team in ("sprites", "ui", "maps"):
+            self.assertIn("a play round cannot show the pictures themselves, which go to an inspector (what a player wrote about a picture it was shown is "
+                          "evidence).\n", self.run_main("t1", "--team", team)[1], team)
 
     def test_out_writes_one_file_and_without_it_nothing(self) -> None:
         before = self.files()
@@ -165,6 +169,70 @@ class Made(unittest.TestCase):
             self.assertIn("stored evidence is never added to; name another folder", why)
         self.assertEqual(self.files(), before)
 
+    def test_out_refuses_a_teams_json_that_is_a_link(self) -> None:
+        self.write("agents/results/rounds/t1/kept.json", "kept")
+        self.write("elsewhere.json", "mine")
+        kept, mine = self.root / "agents/results/rounds/t1/kept.json", self.root / "elsewhere.json"
+        for folder in ("hard", "soft", "hard-outside"):
+            (self.root / folder).mkdir()
+        os.link(kept, self.root / "hard/teams.json")
+        (self.root / "soft/teams.json").symlink_to(mine)
+        os.link(mine, self.root / "hard-outside/teams.json")
+        before = self.files()
+        for folder in ("hard", "soft", "hard-outside", "new/../hard", "new/../soft"):
+            code, said, why = self.run_main("t1", "--out", str(self.root / folder))
+            self.assertEqual((code, said), (2, ""), folder)
+            self.assertIn("teams.json is a link or has a second name", why, folder)
+        self.assertEqual((kept.read_text(), mine.read_text(), self.files()), ("kept", "mine", before))
+
+    def test_out_under_another_checkouts_stored_evidence_is_refused(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        other = Path(folder.name)
+        (other / "agents/orchestrator").mkdir(parents=True)
+        for out in ("agents/results", "agents/results/rounds/t1", "agents/saved_runs/new"):
+            code, said, why = self.run_main("t1", "--out", str(other / out))
+            self.assertEqual((code, said), (2, ""), out)
+            self.assertIn("stored evidence is never added to", why)
+        self.assertEqual(sorted(path.name for path in other.rglob("*")), ["agents", "orchestrator"])
+        self.assertEqual(self.run_main("t1", "--out", str(other / "agents/work"))[0], 0)
+        self.assertEqual(self.run_main("t1", "--out", str(other / "not-a-checkout/agents/results"))[0], 0)  # no folder orchestrator beside it
+
+    def test_places_that_are_not_a_list_of_names_are_not_read(self) -> None:
+        for maps in ("Route105", {"Route105": 1}, ["Route105", 3], None):
+            self.write("agents/saved_runs/water-average-1-t/status.json", json.dumps({"maps": maps}))
+            made = team_digest.collect("t1", self.root)
+            self.assertIn("water-average-1-t/status.json", made["not_read"], maps)
+            self.assertEqual(made["entered"], {"Route104": 1, "RustboroCity_Gym": 1}, maps)
+
+    def test_a_question_is_not_the_quest_log(self) -> None:
+        report = "- [1:00, 1 badges, title screen] (ui) {}\n"
+        counted = lambda: team_digest.collect("t1", self.root)["screens"]["the quest log (START, QUESTS)"]  # noqa: E731
+        self.write("agents/saved_runs/water-average-1-t/bugs.md",
+                   "".join(map(report.format, ("A question about the DexNav.", "I requested a map.", "The questionable colours."))))
+        self.assertEqual(counted(), 0)
+        self.write("agents/saved_runs/water-average-1-t/bugs.md",
+                   "".join(map(report.format, ("The Quest log is long.", "QUESTS is clear.", "One quest-log line.", "The questlog scrolls.", "A side quest."))))
+        self.assertEqual(counted(), 5)
+
+    def test_a_reader_that_stops_reading_is_no_error(self) -> None:
+        run = "import sys; from pathlib import Path; import team_digest; sys.exit(team_digest.main(sys.argv[2:], Path(sys.argv[1])))"
+        out = self.root / "made"
+        for command in ([sys.executable, "-c", run, str(self.root), "t1", "--out", str(out)], [sys.executable, str(HERE.parent / "team_digest.py"), "r4"]):
+            read, write = os.pipe()
+            os.close(read)  # the reader is gone before the first line, as `| head -1` is after it
+            try:
+                done = subprocess.run(command, cwd=HERE.parent, stdout=write, stderr=subprocess.PIPE, text=True)
+            finally:
+                os.close(write)
+            self.assertEqual((done.returncode, done.stderr), (0, ""), command[-1])
+        self.assertTrue((out / "teams.json").is_file())  # what --out asks for is still written
+
+    def test_an_opener_in_any_case(self) -> None:
+        for question, topic in (("about the story: how?", "the story"), ("ABOUT YOUR TEAM: how?", "your team"), ("  About The Pace: how?", "the pace")):
+            made = team_digest.sort_line("interview.md", f"- [1:00, 1 badge] Q: {question} | A: Well.")
+            self.assertEqual((made["topic"], made["teams"]), (topic, list(team_digest.TOPIC_TEAMS[topic])), question)
+
     def test_no_manifest(self) -> None:
         code, _, why = self.run_main("t2")
         self.assertEqual(code, 2)
@@ -181,6 +249,24 @@ class Rules(unittest.TestCase):
             self.assertNotIn("maps", team_digest.sort_line("bugs.md", f"- [1:00, 1 badges, title screen] (ui) {text}")["teams"], text)
         for text in ("The Gym puzzle room is long.", "Victory Road's boulder puzzles dragged."):
             self.assertIn("maps", team_digest.sort_line("bugs.md", f"- [1:00, 1 badges, title screen] (ui) {text}")["teams"], text)
+
+    def test_each_of_the_maps_words_and_no_other(self) -> None:
+        said = {"maze*": "The mazes were long.", "dead end*": "Three dead-ends in a row.", "backtrack*": "Much backtracking.",
+                "back track*": "I had to back track.", "gym puzzle*": "The gym puzzles were fun.", "gym's puzzle*": "This Gym's puzzle is slow.",
+                "puzzle room*": "The puzzle room again.", "floor puzzle*": "A floor puzzle.", "door puzzle*": "The door puzzles.",
+                "trap puzzle*": "A trap puzzle.", "boulder puzzle*": "The boulder puzzle.", "strength puzzle*": "A Strength puzzle.",
+                "detour*": "A long detour.", "ledge*": "I fell off the ledges.", "warp*": "The warps are unclear.", "stairs": "Where are the stairs?",
+                "signpost*": "No signposts here.", "ladders": "Too many ladders.", "ladder down": "I missed the ladder down.",
+                "ladder up": "The ladder up is hidden.", "down the ladder": "I went down the ladder again.", "up the ladder": "Back up the ladder.",
+                "where to go": "I did not know where to go.", "way back": "The way back is long.", "way out": "I found no way out.",
+                "way forward": "The way forward is hidden.", "got lost": "I got lost.", "felt lost": "I felt lost.", "no path": "There is no path.",
+                "blocked path": "A blocked path.", "blocked way": "A blocked way."}
+        self.assertEqual(sorted(said), sorted(team_digest.MAPS_WORDS))
+        for word, text in said.items():
+            self.assertIsNotNone(team_digest.pattern((word,)).search(text), word)
+        for text in ("The Master Ball was my only way through that fight.", "The Elite Four are a clear, escalating ladder.",
+                     "The trainers give a steady ladder."):
+            self.assertNotIn("maps", team_digest.sort_line("bugs.md", f"- [1:00, 1 badges, title screen] (review) {text}")["teams"], text)
 
     def test_a_report_that_names_its_team_stands_under_that_team_only(self) -> None:
         line = "- [1:00, 1 badges, RustboroCity_Gym (4, 2), bug-1.png] ({}) {}"
@@ -215,6 +301,13 @@ class Rules(unittest.TestCase):
         if not re.search(r"^TOPICS\b", source, re.M):
             self.skipTest("agents/players/interview.py has no table TOPICS yet (it comes with another ticket): there are no openers to pair with")
         self.assertEqual(sorted(self.interviewer_openers()), sorted(f"About {topic}:" for topic in team_digest.TOPIC_TEAMS))
+
+
+    def test_each_topic_is_read_by_the_teams_the_interviewer_names(self) -> None:
+        tree = ast.parse((REPO / "agents/players/interview.py").read_text(encoding="utf-8"))
+        tables = [ast.literal_eval(node.value) for node in tree.body if isinstance(node, ast.Assign)
+                  and any(getattr(target, "id", None) == "TOPICS" for target in node.targets)]
+        self.assertEqual({opener.removeprefix("About ").removesuffix(":"): teams for _, opener, teams, _ in tables[0]}, team_digest.TOPIC_TEAMS)
 
 
 class Round4(unittest.TestCase):

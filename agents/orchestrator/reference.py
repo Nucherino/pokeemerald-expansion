@@ -393,6 +393,8 @@ def ticket_tables(text: str) -> dict:
 MOVE_SHA256 = "fce192a5a7039142adf73ee8b2e1c9d8a6fc1ad552bee0e6e7531be833f65c49"
 # What the page says of set_field(): the column "Changed with `ticket.py set`" and the sentence under "## Fields".
 SET_FIELD_SHA256 = "368fcd9fc1b8e1c168d24d43168dbcad4b5b7493cbbebae2e27f8c1b897859c6"
+# What the page says of unyes(): the sentence under the table of "## States".
+UNYES_SHA256 = "2f5254b78a457c614d067ae628c6822b139b08e85aa499d0bca3b0ec8a765803"
 # What the page says of documents_only(): the sentences under "## States" on which tickets close without QA's `ready`.
 # One fingerprint for each name it reads (reads()). Read those sentences against the changed code before renewing one.
 DOCUMENTS_SHA256 = {
@@ -415,7 +417,7 @@ DOCUMENTS_SHA256 = {
 
 def ticket_states(root: Path) -> str:
     t = ticket_tables(read(root, TICKETS))
-    unchanged(root, TICKETS, ("move", "MOVE_SHA256"), ("set_field", "SET_FIELD_SHA256"))
+    unchanged(root, TICKETS, ("move", "MOVE_SHA256"), ("set_field", "SET_FIELD_SHA256"), ("unyes", "UNYES_SHA256"))
     unchanged_reads(root, TICKETS, "documents_only", "DOCUMENTS_SHA256")
 
     def kind(state: str) -> str:
@@ -441,6 +443,8 @@ def ticket_states(root: Path) -> str:
         "A move to `complete` that asks for QA's `ready` is also refused where the QA seat (`qa-release`, with or without "
         "a number) is the ticket's builder or reviewer, or was its builder as a line of its Log says.",
         states,
+        "`unyes ID --why TEXT` is not a `move` and is not in the table: it takes the owner's yes back from a `proposed` or "
+        "`approved` ticket, and takes an `approved` one back to `proposed` in the same step.",
         "## Fields",
         "Under a recorded yes of the owner, `set` refuses `title` and `tests`, and takes `paths` only where every entry "
         "of the new list is an entry of the old one and the list is not empty; `unyes ID --why TEXT` takes the yes back.",
@@ -499,7 +503,7 @@ def seats_and_models(root: Path) -> str:
 NEEDED_SHA256 = "d9f7773931cce437388f4888e6e64512466b118a2f192eea8d45874fec10d9c5"
 # What the page says of gate() and unapproved(): "A push that changes a guarded file needs a second party's word."
 GATE_SHA256 = "010442f79f72b46d26677cdaa152faafe0648ff9c445bcc33775fc8d1114e13b"
-UNAPPROVED_SHA256 = "a214febcd377b86a7370bbc9c33e94e1f6e970aa3ad7fa135f70cd6f65408a8f"
+UNAPPROVED_SHA256 = "fb6b1b97cd9e5210b1f16672061c1dab3db803ea4b524a2c0dff2f603926605c"
 
 
 def repository_files(root: Path) -> set[str] | None:

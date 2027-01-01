@@ -1,0 +1,98 @@
+{
+ "ticket": "TLS-194",
+ "slot": 4,
+ "from": "80501f52790d8e8d458d1fbd68e01e932d95040b",
+ "commit": "a23eec22fcd1d960eed455a25dc8604b85e396e4",
+ "summary": "Changed scheduler.py and its tests. Edge 1 (history not a list) and edge 2 (line breaks) were already built by TLS-149 with tests; the one gap left, a heartbeat on a running job with such a history, is now refused too. Edge 3: failed, slot-lost and withdrawn refuse a reason with a character that does not print, and status and plan print a stored one escaped. Edge 4: nothing changed, it is not a fault. The plan never assigns a job of this machine and run_job.py --here starts only a waiting one, so a hand-written 'assigned' entry has no session to end; the existing test of that case stands. From the ticket's Log: the opening text names 'here' for a record; a branch or tag named refs/remotes/origin/dev no longer stands in for the missing ref; a tag's id as a commit is held for this machine too; the command line refuses settings with a key of a kind that no script reads, or another word for commit or reads. That last check is not asked of a Queue made by run_job.py, so that its own refusal of a reads word (tested in test_run_job.py) stays. Unsure: the reason rule (str.isprintable) also refuses a no-break space and a joined emoji.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_scheduler.py",
+   "exit_code": 1,
+   "result": "ModuleNotFoundError: No module named 'test_locks' (the ticket's command as written; the import is older than this change)"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_scheduler.py",
+   "exit_code": 0,
+   "result": "Ran 115 tests, OK"
+  },
+  {
+   "command": "the same, with scheduler.py as at the start commit (before the commit was made)",
+   "exit_code": 1,
+   "result": "failures=20, errors=1: every new test method fails without the change"
+  },
+  {
+   "command": "python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json",
+   "exit_code": 0,
+   "result": "35 lines, the same as with the script at the start commit"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_run_job.py",
+   "exit_code": 0,
+   "result": "Ran 78 tests, OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_build_parts.py",
+   "exit_code": 0,
+   "result": "Ran 16 tests, OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_gate_parts.py",
+   "exit_code": 0,
+   "result": "Ran 16 tests, OK"
+  },
+  {
+   "command": "python3 -m unittest discover -s agents/orchestrator/tests -p test_sim_jobs.py",
+   "exit_code": 0,
+   "result": "Ran 13 tests, OK"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "a23eec22fcd1d960eed455a25dc8604b85e396e4",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "Should fix: three points the ticket's Log gives this builder are in agents/orchestrator/sim_jobs.py, which the ticket's paths never got: no ask_dev=True on its Queue (TLS-190 note), each part of a cut line says it is the whole line (TLS-151 note), its opening text and printed line leave out the settings files (TLS-203 note). No other open ticket was seen to take them.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Should fix (record only): the decision on the fourth edge was written nowhere the reviewer could see. It is in this report's summary.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: str.isprintable() refuses more than control characters (a no-break space, a narrow one, an emoji joined by U+200D), and the message then names a tab or a terminal's escape.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: other fields written by hand are still printed raw (an id or a kind in an INVALID line; kind, where and tries of a withdrawn entry).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note for the merge: docs/WORKFLOWS.md, 'Jobs and locks', says less than the code (unprintable reasons, heartbeat, a tag's id on this machine, the new settings fault).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: the ticket's first test command fails as written with ModuleNotFoundError for test_locks; the discover form works.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: QA of TLS-149 gave TLS-194 one more point that never reached this ticket's Log and is not built: a 'commit: any' job with an id git does not know gets a slot and is refused only on the machine.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The three sim_jobs.py points of the ticket's Log (outside its paths). docs/WORKFLOWS.md, 'Jobs and locks' (outside the paths): the sentences on withdrawal and on failed and slot-lost name only a line break; a history that is not a list now also stops heartbeat; the annotated-tag sentence names only a job for a slot; the new settings fault is not there, and the sentence that a kind with another commit word is read as on dev now holds only for run_job.py. The builder ran five test files, not the whole folder of the orchestrator's tests, and not check_config.py; no emulator, simulation or push gate.",
+ "minutes": 20
+}

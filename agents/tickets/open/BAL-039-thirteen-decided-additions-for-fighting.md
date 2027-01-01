@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
 assignee: senior-coder-3
-reviewer: -
+reviewer: balance.reviewer-27
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -46,3 +46,7 @@ Each of the nine retyped lines has its new type on every stage and form, the exc
 - 2027-01-01, the orchestrator: assignee set to 'senior-coder-3' (it was '-').
 - 2027-01-01, the orchestrator: assignee set to 'senior-coder-3' (it was 'senior-coder-3').
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets from one start, on the owner's word of Jan 1, 2027 ('Yes run the variety tickets side by side'); one senior coder joins them. The ticket tool lets only one of tickets that share a path stand as implementing, so this ticket's state follows when its report is in.
+- 2027-01-01, senior-coder-3: Built on a machine of its own (branch claude/build-slot-3, fae81e1c, 148 minutes): nine lines have their new second type on every stage with two level-up attacks of it; Watchog and Gumshoos total 450; the ticket's kinds are in the wild picks of Fighting, Steel, Ice, Dark and Fairy; exchange.h and gym_tms.h are the full output of their scripts; gym_advice.h takes only the four rows this ticket changes. The reviewer ran the whole make check and the story check on the commit. Found, not fixed: Fighting's TM after a loss to Juan goes from Close Combat (77 of 100 kinds learn it) to Energy Ball (17 of 100) by the script's rule, which takes a super effective TM once a sixth of the kinds learn it; the showcase's data holds species types and was not made again; the simulator runs for Normal and Grass of the last 'Accepted when' line are not made; the rival's and Wally's teams draw from the changed lists and are not measured.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-27' (it was '-').
+- 2027-01-01, balance.reviewer-27: verdict accept for commit fae81e1cf84c29f4f1e54311e56d2a933f978322: The machine's reviewer: accept after 0 fix rounds, no must-fix.
+- 2027-01-01, qa-release: verdict ready for commit 137b041ae6c3cdeffec08292ae431332122e429a: QA of the joined batch (137b041a): ready. Types and moves read from the species files match the ticket on every stage and form; nothing changed that no ticket names; the shared test fails when one species' type is put back; generated tables match their scripts; whole make check 5849 of 6287 with skips unchanged; smoke 55 of 55. The ticket's simulator lines are not made yet.

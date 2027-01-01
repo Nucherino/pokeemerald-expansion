@@ -1,0 +1,78 @@
+{
+ "ticket": "TLS-229",
+ "slot": 5,
+ "from": "227ecd4ebb0ae26f460e9189e3e5d066f26ee0f4",
+ "commit": "16a5b155e3ed215e35207037cf7cf370ddb6db0e",
+ "summary": "`unyes` now refuses, in one line, a status the tool does not know (it was a traceback) and names the file and the states to write.\nWhere the way back is closed by another ticket building a shared path (testing, review, or held from implementing, testing or review), the line names that ticket, the steps to take once it has left, and for a held review ticket with verdicts the `--commit` the move needs or the accept it lacks.\nThe states page says that `unyes` takes an approved ticket back to proposed, through reference.py, with `unyes` pinned there (UNYES_SHA256).\nNo refusal was taken away.",
+ "checks": [
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_tickets",
+   "exit_code": 0,
+   "result": "Ran 92 tests, OK"
+  },
+  {
+   "command": "cd agents/orchestrator/tests && python3 -m unittest test_reference",
+   "exit_code": 0,
+   "result": "Ran 48 tests, OK"
+  },
+  {
+   "command": "python3 agents/tickets/ticket.py check",
+   "exit_code": 0,
+   "result": "578 tickets, 0 faults"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 0,
+   "result": "6 reference pages checked, 0 differ"
+  },
+  {
+   "command": "make -j4 (at the starting commit, step 3)",
+   "exit_code": 0,
+   "result": "built"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "16a5b155e3ed215e35207037cf7cf370ddb6db0e",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "ticket.py unyes: for a held review ticket with a verdict in its Log, the new line named `move ID review` without --commit, and named it also where the newest verdict does not pass, so the move was refused",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "ticket.py unyes: the advice for an unknown status allows any of the eleven states to be written by hand; naming the status of the Log's last move would be better, and how-to 14 (Rollback) says not to edit a ticket by hand",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "ticket.py unyes (older): a held ticket with an unknown or `-` resume is answered with a `move` that cannot work",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "ticket.py unyes (from reading `move`): the named `implementing` step can also be refused for a reopened depends_on ticket, and the line does not say so",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "ticket.py unyes (older): without a holder, a held review ticket with verdicts is still told `move ID review` without --commit, and with a newest verdict that does not pass that move is refused",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "ticket.py unyes: the commit named after `--commit` is the verdict's own, which `move` refuses if this clone no longer has it",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "ticket.py unyes: a reviewer's name with a space is printed unquoted in the `log` command of the line",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "Three documents outside the ticket's paths, which the ticket's Log asks the writer to change with this ticket: docs/learn/diagrams/2-a-changes-way.md (picture and table of moves do not show `unyes` taking approved to proposed); docs/ops/how-to/14-escalate-owner-gated-work.md, Rollback, and the `unyes` paragraph of agents/tickets/README.md (neither says that the yes cannot be taken back while another ticket builds a path of the ticket, nor that a held review ticket whose newest verdict does not pass first needs an accept, else only `rejected` is open).\n`make check` and the play tests were not run: no game code changed.",
+ "minutes": 10
+}
