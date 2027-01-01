@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py
 assignee: coder-10
-reviewer: tools.reviewer-3
+reviewer: merge.reviewer-2
 tests: make -j4; make check -j4 with the list of test names before and after compared; python3 tests/docs_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
 ---
@@ -55,3 +55,6 @@ make check -j4 runs exactly the tests it ran before the split: the same count of
 - 2027-01-01, tools.reviewer-3: verdict accept for commit 1ff0817107bd6e8d4eade01e9f35b82e791a6847: Review: accept, no must-fix. Own parser over both commits: 162 tests before and after, each old test present once with the same text, none new; the only other differences are 14 include lines, the header, 13 helpers made static inline and one table made global. All 14 files compile and link with no warning; the test runner, once per file, passed 162 of 162. One should-fix for the merge: the README's line on screens.c. The places that name the old file outside the ticket's paths are the merge's.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit 35f603fc995751d628b1a0118b81248ebbfa0a42: QA of the batch (35f603fc): only tests moved, 162 before and after with the same names and bodies; make check -j4 5844 passed, 0 failed, 6282 total, as before the split; the one file wild.c 11 passed; smoke 55 of 55; the whole folder of the orchestrator's tests 1000 OK. Report: agents/work/ideas-1/reviews/qa-batch12.md
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer-2' (it was 'tools.reviewer-3').
+- 2027-01-01, merge.reviewer-2: verdict accept for commit 43d8257825d906d256441af4d8f8cdb5a25e0c16: Merge review at 43d82578: accept. Only tests/README.md differs: TLS-309's clip.py lines and the screens.c description its reviewer asked for. tests/unit and its other paths are identical.
+- 2027-01-01, orchestrator: Not closed at the fourteenth landing: QA's ready is for 35f603fc, and tests/README.md has since gained TLS-309's lines. The merge reviewer accepted the landed files; QA's word on them is asked with the next batch.

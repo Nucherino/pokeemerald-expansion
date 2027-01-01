@@ -3,7 +3,7 @@ id: TLS-210
 team: tools
 owner_team: engineering
 title: A check record that is not UTF-8 ends the gate with a traceback and not with a reason
-status: review
+status: complete
 resume: -
 priority: low
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: QA of TLS-177 at `a02565ae` (its report of Dec 30; the note is in that
 depends_on: -
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/reference.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-25
-reviewer: tools.reviewer-11
+reviewer: merge.reviewer-2
 tests: cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_reference; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -42,6 +42,7 @@ keeps, that script and its page are changed with it.
 - Every other test of the gate passes unchanged.
 
 ## Decided
+2027-01-01: complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578); a merge reviewer accepted the files as landed.
 
 
 ## Log
@@ -58,3 +59,6 @@ keeps, that script and its page are changed with it.
 - 2027-01-01, tools.reviewer-11: verdict accept for commit 758884cb1bb7274aa69f53623c21ee7e6a920628: The machine's reviewer: accept after 0 fix rounds.
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, qa-release: verdict ready for commit c4a0bdafc6187481db99e85b4256476ae548e1f9: QA of the tools batch at c4a0bdaf: ready. With the old script the three new test cases fail. Paper: agents/work/ideas-1/reviews/qa-tools14.md.
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer-2' (it was 'tools.reviewer-11').
+- 2027-01-01, merge.reviewer-2: verdict accept for commit 43d8257825d906d256441af4d8f8cdb5a25e0c16: Merge review at 43d82578: accept. Only reference.py differs from the reviewed commit: TLS-229's unyes fingerprint and sentence. The other three files are identical, both new tests included.
+- 2027-01-01, the orchestrator: review to complete. On dev with the fourteenth landing of Jan 1, 2027 (43d82578); a merge reviewer accepted the files as landed.
