@@ -87,8 +87,9 @@ next start of an agent on, with no restart (its documentation, `code.claude.com/
 2026; and seen that day: a session that had begun before `analyst.md` and `artist.md` existed started both by their
 names). The exception it names is a folder added with `--add-dir`, which is not watched. It did not hold once: on Jan 1,
 2027, in a cloud session begun before `code-reviewer.md` got its `tools` line, a reviewer started after the change was
-still offered tools outside the line, and the session had not listed its agents again. The cause was not established. So
-what a changed header gives its seat is checked from a session begun after the change. Where a role file is not there or
+still offered tools outside the line, and the session had not listed its agents again. The cause was not established.
+Resumed in that same session, the reviewer was held to its list. So what a changed header gives its seat is checked
+from a session begun after the change. Where a role file is not there or
 does not load, start a general-purpose agent with the file's text as its brief and the seat's model and effort. Such an
 agent is not held by the role file's header: it has no list of tools, and it is offered the tools that start cloud
 sessions and scheduled tasks, which every role file withholds (`python3 agents/orchestrator/check_config.py`). Only the
@@ -303,9 +304,9 @@ and research alone between play rounds, and left the order to the orchestrator. 
 The answers come only where the round runs an interviewer (`INTERVIEW=1`); round 4's were asked before the topics'
 openers and stand under no team. Its interviewers also ran on Sonnet, where the seat is Haiku's since Dec 30, 2026:
 a new round's answers cannot be measured against round 4's as if only the questions had changed. Reports reach
-balance, story, text, maps, sprites and animation by fixed words in them, so every count is a floor. A stored game
-does not keep its album's pictures: the sheets (`uv run agents/players/album.py`) are made on the machine that
-played, while it lives.
+balance, story, text, maps, sprites and animation by fixed words in them, so their counts are estimates: a count can
+be too high. A stored game does not keep its album's pictures: the sheets (`uv run agents/players/album.py`) are made
+on the machine that played, while it lives.
 
 At each Badge the note also asks one of three questions in turn, the owner's words of Dec 31 (`TEAM_QUESTIONS` in
 `agents/mcp/play/books.py`): one for Story, one for Text, one for Maps. The answer is a report that names its team,

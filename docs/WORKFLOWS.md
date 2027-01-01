@@ -384,10 +384,12 @@ Before a push to `dev` or `master`, the hook `.githooks/pre-push` asks the same 
   that counts (if it fails, a skip has to be given again);
 - a run reads `dev`'s records of the commit too (`origin/dev` as last fetched: the script fetches nothing, so fetch
   first), because a push to `dev` is a fast-forward and holds them. No new record takes a name `dev` holds: it is
-  numbered past `dev`'s, and a line says where `dev`'s is. A check whose newest record of the two is a pass that
-  only `dev` holds is not run, and one line says how to bring it (the gate judges the pushed commit alone): commit
-  your own records, then `git rebase origin/dev`. That is a fast-forward, or puts your commits of records on top of
-  `dev`'s, where they still count as the commit before them; never a merge commit, which no record counts for, and
+  numbered past `dev`'s, and a line says where `dev`'s is. A check whose newest record of the two is a pass is not
+  run; where only `dev` holds that pass, one line says how to bring it (the gate judges the pushed commit alone):
+  commit your own records (not one that `dev` holds under its name with other content, below), then
+  `git rebase origin/dev`. A newer failure or skip that `dev` holds is the newest of the two, so the check runs.
+  That is a fast-forward, or puts your commits of records on top of `dev`'s, where they still count as the commit
+  before them; never a merge commit, which no record counts for, and
   never a commit of copied files, which stands beside `dev`'s and cannot be pushed. A check
   that plays the ROM, where only `dev` holds the commit's passing build record, is refused with the same advice:
   bring that record. A record file that differs from the one `origin/dev` holds under its name (written before a
@@ -421,13 +423,14 @@ the checkout that pushes, so a changed script can stop asking for the guards too
 | anything in `app/` but its documents (`.md`; a rule that does not leave documents out still applies, as the double-KO check's to one under `app/src/monotype/`), or the root `Makefile` | `make check -j4`, then `uv run tests/play/smoke.py` (report every FAIL or WARN) and `uv run tests/play/story_check.py -j 4` |
 | dialogue, scenes, map scripts | also update `docs/STORY.md` and the hints in `agents/mcp/play/story.py` together |
 | a screen | also a picture of it: `uv run tests/play/screens.py OUT --run RUN` (`RUN`: a game in `agents/saved_runs/`, such as `water-average-0-r4e`), and look at it |
+| a generated screen: `app/dev_scripts/monotype_*_gfx.py`, `monotype_font.py`, `monotype_type_chips.py`, `app/src/monotype/data/aura_gfx.h`, or the pictures under `app/graphics/` that those scripts write (`bag/`, `battle_interface/`, `dexnav/`, `fonts/`, `party_menu/`, `pokedex/`, `pokenav/`, `summary_screen/`, `text_window/`, `trainer_card/`, `types/`) | `python3 tests/tools_check.py`, which runs `tests/gfx_check.py`: every generated screen is redrawn on a scratch copy and each file of the game that differs from what its script wrote is named (about ten seconds; needs git and Pillow). A picture is changed by its script, not by hand |
 | the Pokémon's colours, or a Pokémon's picture or palette | also `python3 app/dev_scripts/monotype_rich_palettes.py --check` (after `make`), and look at the sprites |
 | a move's animation | its sheet before and after: `uv run tests/play/anim_sheet.py MOVE --before DIR` on the ROM built before the change and again on the one built after it, and look at `MOVE-compare.png` (and the two GIFs, for the timing) |
 | the battle's turns, its menus or the knock-out animations | also `uv run tests/play/check_double_ko.py` |
 | teams, moves, stats, levels | also `python3 agents/sim/check_sets.py`, a simulation of the fights touched, and delete `agents/results/sim.csv` |
 | the trainers (`app/src/data/trainers.party`), a species' data (`app/src/data/pokemon/`), a map's files (`app/data/maps/`, `app/data/layouts/`), or what else the same tests read: `app/data/tilesets/`, the `.h` files of `app/src/data/tilesets/`, `app/src/graphics.c`, `metatile_behavior.c`, `battle_script_commands.c`, `app/include/constants/metatile_behaviors.h`, `event_objects.h`, `species.h`, `monotype_quests.h`, `app/src/data/wild_encounters.json`, `region_map/region_map_sections.json`, `app/src/monotype/data/bosses.h`, `rivals.h` | also `python3 -m unittest agents/orchestrator/tests/test_level_curve.py agents/orchestrator/tests/test_map_check.py agents/orchestrator/tests/test_map_sketch.py agents/orchestrator/tests/test_map_table.py`, the push gate's check `game-tables` (about 10 seconds; the gate asks for it too when one of these test files or a script they import changes). A figure that is meant to change is changed in the same work, with the reviewer's word |
 | anything in `agents/mcp/` but its documents (the server, its script inside the emulator, the players' tools, the setup scripts) | `make -j4` and `python3 tests/tools_check.py`, then `uv run tests/play/smoke.py`, `check_server.py`, `check_play.py`, `check_harness.py`, `check_double_ko.py` and `story_check.py -j 4`; for `play/common.py` and `play/__init__.py` also `python3 agents/sim/check_sets.py` |
-| anything in `agents/players/` or `agents/teams/` (the check tests `fleet.sh`, `bosses.py`, `moves.py`, `grind.py` and `worktree.sh`, and that no tracked Python file outside `app/` imports `agents/sim/sim.py` or loads it by its path), `agents/sim/check_sets.py`, `screens.py`, `lag_survey.py`, `anim_sheet.py`, `clip.py`, the story check (its `--bosses`), `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` itself, and what the check loads or reads by path: `agents/config/resources.yaml`, `agents/orchestrator/authorized_jobs.json`, `aggregate.py`, `conf.py`, `draw.py`, `job_auth.py`, `app/data/maps/Route101/scripts.inc`, `app/include/constants/pokemon.h`, `species.h`, `app/src/monotype/trials.c` | `python3 tests/tools_check.py` |
+| anything in `agents/players/` or `agents/teams/` (the check tests `fleet.sh`, `bosses.py`, `moves.py`, `grind.py` and `worktree.sh`, and that no tracked Python file outside `app/` imports `agents/sim/sim.py` or loads it by its path), `agents/sim/check_sets.py`, `screens.py`, `lag_survey.py`, `anim_sheet.py`, `clip.py`, `gfx_check.py`, the story check (its `--bosses`), `tests/docs_check.py`, `tests/evidence_check.py`, `tests/tools_check.py` itself, and what the check loads or reads by path: `agents/config/resources.yaml`, `agents/orchestrator/authorized_jobs.json`, `aggregate.py`, `conf.py`, `draw.py`, `job_auth.py`, `app/data/maps/Route101/scripts.inc`, `app/include/constants/pokemon.h`, `species.h`, `app/src/monotype/trials.c` | `python3 tests/tools_check.py` |
 | `tests/play/story_check.py` | the story check, `uv run tests/play/check_double_ko.py` and `uv run tests/play/check_harness.py` (both import it), and `python3 tests/tools_check.py` |
 | `agents/players/playthrough.py` or `backup.py` | also `uv run tests/play/check_play.py` and `uv run tests/play/check_server.py` (they import them) |
 | `agents/players/bosses.py` or `interview.py` | also `uv run tests/play/check_play.py` (it imports them) |
@@ -438,7 +441,8 @@ the checkout that pushes, so a changed script can stop asking for the guards too
 | anything but a document in `app/dev_scripts/`, `agents/mcp/`, `agents/sim/`, `agents/teams/`, `docs/`, `showcase/` or `tests/unit/`; a script under `agents/results/`; the root `Makefile`; `app/*.mk`; `tests/docs_check.py`, `evidence_check.py`, `tools_check.py`; the scripts of `tests/play/` that the routing file names; a file in a `.claude/` folder further down the tree, the folder's name written in any case (`.Claude/`, `.CLAUDE/`); a document in such a folder at the root written with capitals (any other file there gets every check); a file under `agents/results/` whose name holds no dot | also `python3 agents/orchestrator/check_config.py` (it reads them: a script for a model or an effort, but none in `tests/`, in the orchestrator's tests or in `app/` outside `app/dev_scripts/`, and not `check_config.py` itself; these folders for a retired name; every `.claude/` folder, written in any case; a file without an ending may be a script; the names of the tracked Python files outside `app/`) |
 | a script (`.py`, `.sh`) under `agents/mcp/`, `agents/sim/`, `agents/results/` or `agents/teams/`, a `.py` in `tests/unit/`, the scripts of `tests/play/` that the routing file names, `app/dev_scripts/monotype_boss_text.py` or `monotype_rich_palettes.py`, `agents/sim/calibration/matchups_measured.csv` or `targets.json`, `app/*.mk`, `.gitignore` | also `python3 -m unittest discover -s agents/orchestrator/tests` (its tests read them) |
 | a document the settings check searches for a retired name: a `.md` in the root or directly in `app/`, or anywhere in `app/dev_scripts/`, `agents/`, `docs/`, `showcase/` or `tests/`, but not in `agents/runs/`, `saved_runs/`, `results/` or `tickets/` | also `python3 agents/orchestrator/check_config.py` |
-| a file under `agents/work/` (a running round's working papers: pages, lists, pictures) | `python3 agents/orchestrator/check_config.py` beside the checks of every change, and no other, for nothing there reaches the game; a script (`.py`, `.sh`) there also `python3 -m unittest discover -s agents/orchestrator/tests` |
+| a file under `agents/work/` (a running round's working papers: pages, lists, pictures) | `python3 agents/orchestrator/check_config.py` beside the checks of every change, and nothing more, for nothing there reaches the game; a script (`.py`, `.sh`) there also `python3 -m unittest discover -s agents/orchestrator/tests`, and a `.py` there also the row of `.py` files outside `app/` below |
+| a `.py` file outside `app/` in `.claude/`, `.githooks/`, `.github/`, `agents/config/`, `agents/orchestrator/`, `agents/tickets/`, `agents/results/`, `agents/saved_runs/`, `agents/work/`, `docs/`, `showcase/` or `tests/unit/`, or one of the five scripts of `tests/play/` (`smoke.py`, `check_server.py`, `check_play.py`, `check_harness.py`, `check_double_ko.py`) | also `python3 tests/tools_check.py`, which reads every tracked Python file outside `app/` for an import of `agents/sim/sim.py` or a load of it by path. A `.py` in a folder that no row names gets every check. |
 | a `.md` directly in `agents/tickets/open/` or `agents/tickets/archive/` (a ticket's file or not), `agents/tickets/BOARD.md` or `agents/tickets/CLOSED.md` | `python3 agents/tickets/ticket.py check`, one of the checks every change gets, and nothing more for them (it faults a file in those two folders that is no ticket, and holds the board and the closed list to what `board` would write). Any other file in `agents/tickets/` also asks for `check_config.py` and the orchestrator's tests |
 | the calibration reports' scripts (`agents/sim/calibration/`) | `python3 -m unittest discover -s agents/sim/calibration/tests`, then `report.py` (and `levers.py`, if it was touched) again and look at its pictures |
 | the tuning scripts from before the 27 bands ("Balance") and `agents/sim/owner_yes.py` | `python3 -m unittest discover -s agents/sim/tests` |
@@ -578,8 +582,9 @@ The measures cannot judge whether a pose has life, whether the person is the one
 reads at a glance: a picture can pass every one and be dull.
 
 The yardstick is `agents/teams/art-measures.csv`, made from the eight Gyms' Leaders, the Elite Four and Wallace; new
-Leaders never join it. After a change to one of those pictures or to the boxes, `python3
-agents/orchestrator/style_kit.py measure --check` ends with 1, and `measure` writes the file again.
+Leaders never join it. After a change to one of those pictures, or to the head or eyes box of one in
+`agents/teams/art-parts.csv`, `python3 agents/orchestrator/style_kit.py measure --check` ends with 1, and `measure`
+writes the file again.
 
 A move's animation: `uv run tests/play/anim_sheet.py MOVE [MOVE…]` plays each move in a battle and writes a sheet (every
 fourth frame) and a GIF at the game's speed to `tests/play/results/anim/` (not in git). `--user` and `--target` pick the
@@ -1062,7 +1067,8 @@ plans. The file starts nothing.
     (`job_auth.py` refuses a `J` above either kind's count);
   - a simulator job may name earlier result files to build on, `builds_on`: a list of pairs, each a file and its
     sha1 (of the file as stored, packed or not). They are `.csv` or `.csv.gz` files under its own round's folder,
-    not in the job's own, each named once, and such a job has a round and a `--out`;
+    not in the job's own, each named once, and such a job has a round and a `--out`; `add` refuses a file that the
+    job's commit does not hold, or that holds another sha1 there;
   - a pool job's slot is free again in one of two ways. The orchestrator says its session has been ended
     (`--session-ended`), however the job ended. Or, for `done` and `failed`, it gives the job's own record as
     `run_job.py` wrote it, taken from the branch the machine pushed (`--record FILE`): the session is kept and
@@ -1396,7 +1402,8 @@ team's entries, each as game, file and line; its stops are counted by place. `--
 never added to. Without `--out` it writes nothing. An answer goes to a team by its question's opener
 (`agents/players/README.md`, "The interviewer's topics"); round 4's were asked before the openers and stand under
 no team. A report that names its team goes to that team alone; any other by its kind and by fixed words in it, so
-every count is a floor. What a play round gives each team: `agents/teams/README.md`, "The cycle".
+its counts are estimates: a count can be too high, as a report can be counted under a team it does not belong to.
+What a play round gives each team: `agents/teams/README.md`, "The cycle".
 
 **A proposal round's lists.** `python3 agents/orchestrator/research_check.py agents/work/ROUND` names, before the
 proposals are filed, each incomplete row of `sources.csv` and `rights.csv`, each cited address without a row, and
@@ -1432,8 +1439,8 @@ the old and the new levels, the same trainers as `level_curve.py` counts; `--wri
 another, it refuses, so a second run does nothing. It also refuses a level above 100. Rematches, the grunts at the
 legendary spots and the trainers that `level_curve.py` counts in no stretch (the rest of the League, the Trick House
 from its second round on, Gabby and Ty, the S.S. Tidal, Steven) are listed as left out and are raised only when
-`--also` names them, in the same run. The rival's and Wally's fights are built from `app/src/monotype/data/rivals.h` and are not raised. A real
-use is a balance change and needs the owner's own yes.
+`--also` names them, in the same run. The rival's and Wally's fights are built from `app/src/monotype/data/rivals.h` and
+are not raised. A real use is a balance change and needs the owner's own yes.
 
 **Who plays what in a fleet.** Without a draw a game's temper follows from its type and starter, so a starter meets
 only two of the six tempers; every game travels as a flyer unless the round is started with `TRAVEL=mixed`, and

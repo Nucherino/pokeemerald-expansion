@@ -121,7 +121,8 @@ this machine for that commit. Such a check runs on a machine whose build gives t
 the record does); where there is none, a second party decides whether it is left out (`--skip`).
 
 **Bring a record from `dev`.** `dev` holds the records together with the commit they are for, so take `dev` in,
-without a merge commit. Commit your own records first, then:
+without a merge commit. Commit your own records first (not one that `dev` holds under its name with other content:
+step 4), then:
 
 ```sh
 git rebase origin/dev
@@ -143,14 +144,16 @@ First look at what the run wrote:
 ```sh
 git status --short agents/results/checks
 git fetch origin dev
-git ls-files --others agents/results/checks | while read -r file; do
+git status --porcelain --untracked-files=all -- agents/results/checks | cut -c4- | while read -r file; do
   git cat-file -e "origin/dev:$file" 2>/dev/null && ! git show "origin/dev:$file" | cmp -s - "$file" &&
     echo "dev holds another: $file"
 done
 ```
 
-It must show new files only (lines starting `??`). A changed file (`M`) is a committed record written over, which
-the gate itself never does. If `origin/dev` holds a changed file, do not commit it: report it to the orchestrator.
+It must show new files only (lines starting `??`), and the loop must print no `dev holds another:` line: `dev` may
+hold a new file's name with other content, which `git status` does not show. A changed file (`M`) is a committed
+record written over, which the gate itself never does. If `origin/dev` holds a changed file, do not commit it: report
+it to the orchestrator.
 A changed record that has not reached `dev` may be committed again once you know what wrote it, and that it was
 not edited by hand; otherwise give it to the orchestrator.
 
@@ -248,9 +251,10 @@ Then see [a refused push](12-triage-a-failed-push-gate.md), or
 
 ## Rollback
 
-No rollback is defined. The script removes no record. A check whose record `HEAD` holds as a pass the gate
-would count is not run again (step 3 names the one exception, the build that is run again to make the ROM
-here). Any other later run of the same check for the same commit writes beside a record that `HEAD` or `dev` holds
+No rollback is defined. The script removes no record. A check whose newest record that `HEAD` or `dev` (as last
+fetched) holds is a pass the gate would count is not run again (step 3 names the one exception, the build that is
+run again to make the ROM here). A newer failure or skip that `dev` holds is the newest, so the check runs. Any other
+later run of the same check for the same commit writes beside a record that `HEAD` or `dev` holds
 (`NAME.run-2.json`), and over the newest one when it is only in the folder.
 
 ## Escalation
