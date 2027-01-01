@@ -39,3 +39,4 @@ The owner has said yes to the new words; each changed line fits its box (a pictu
 - 2026-12-31, the orchestrator: section 'What' written.
 - 2026-12-31, the orchestrator: section 'Accepted when' written.
 - 2026-12-31, the orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2027-01-01, orchestrator: QA of the batch found one more line for this ticket: MtPyre_Summit scripts.inc line 544 ('and the sky').

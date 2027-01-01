@@ -53,3 +53,4 @@ Each sentence is checked against the table it describes; the ROM is the same bef
 - 2026-12-31, orchestrator: implementing to testing.
 - 2026-12-31, the orchestrator: reviewer set to 'code-reviewer' (it was 'code-reviewer').
 - 2026-12-31, orchestrator: testing to review. the reviewer accepted 36edba25; it waits for QA with its batch
+- 2027-01-01, qa-release: verdict ready for commit 5d3430c91a0303080e16f25e7802a43552a73856: ready, in a checkout of its own at the batch's commit 5d3430c9 (on dev d09b3cd7): build ok; make check 5835 passed, 0 failed, 18 known failing, 18 assumptions failed, 393 to do; docs_check and tools_check clean; smoke 55 of 55; the lab's scene of the story check for Fire and Water 2 of 2. Not run: the whole story check, which is the landing's. The report of the batch's QA holds each ticket's own points.
