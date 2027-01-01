@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "ef4e43603bfe50ada61244f436b340b4f26c3564",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I checked that only the queue changed, adding five gate-part story jobs for 682ddbd1 from d09b3cd7 on slots 1 to 5 under the owner's Dec 30 standing yes, with no earlier job altered.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T07:46:06Z"
+}
