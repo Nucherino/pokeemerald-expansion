@@ -498,7 +498,7 @@ def seats_and_models(root: Path) -> str:
 # "Tiers, in the order they run" and "only those of every change".
 NEEDED_SHA256 = "d9f7773931cce437388f4888e6e64512466b118a2f192eea8d45874fec10d9c5"
 # What the page says of gate() and unapproved(): "A push that changes a guarded file needs a second party's word."
-GATE_SHA256 = "39c42f5d34007eb519bba38505fd26d28fe0d0b1d07a0c7683bcd6a8156e85a2"
+GATE_SHA256 = "010442f79f72b46d26677cdaa152faafe0648ff9c445bcc33775fc8d1114e13b"
 UNAPPROVED_SHA256 = "a214febcd377b86a7370bbc9c33e94e1f6e970aa3ad7fa135f70cd6f65408a8f"
 
 

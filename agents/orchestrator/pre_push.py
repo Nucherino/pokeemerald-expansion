@@ -681,8 +681,11 @@ def asked(paths: list[str] | None, table: dict, older: dict) -> dict[str, list[s
 def gate(base: str, tip: str, ref: str, root: Path = REPO, remote: str | None = None) -> list[str]:
     """Why tip may not go to ref; an empty list when it may. Each reason is a Problem: a text, with what it is. On a
     builder's machine nothing but its own branch is pushed, whatever records a commit holds."""
-    if (own := build_branch(root)) is not None:
-        return builder_fault(own, base, tip, ref, root)
+    try:
+        if (own := build_branch(root)) is not None:
+            return builder_fault(own, base, tip, ref, root)
+    except OSError as why:  # without git nothing is known of this checkout, and nothing goes
+        return [Problem(str(why), "table")]
     if tip == ZEROS:
         return [Problem(f"{ref} is not deleted from here", "delete")]
     try:

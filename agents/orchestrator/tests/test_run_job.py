@@ -345,6 +345,7 @@ class ReviewedCommit(Made):
         kinds = conf.load(REPO / RESOURCES)["job_kinds"]
         said = {name: kind.get("commit") for name, kind in kinds.items()}
         checks = {"unit-tests", "story-check", "play-checks", "smoke", "build", "script-check", "gate-part"}
+        checks.add("ticket-build")  # a builder's machine makes a change on its way to dev, and no result (TLS-307)
         self.assertEqual(said, {name: "any" if name in checks else "on dev" for name in kinds})
 
 
