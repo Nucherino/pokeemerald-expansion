@@ -8,8 +8,8 @@ status=0
 builder=
 git config --get-all monotype.buildSlot >/dev/null 2>&1
 [ $? -eq 1 ] || builder=yes  # 1: the setting is not there; any other answer is asked about
-case "$(git symbolic-ref --quiet --short HEAD)" in
-    claude/build-slot-*) builder=yes ;;
+case "$(git symbolic-ref --quiet HEAD)" in
+    refs/heads/claude/build-slot-*) builder=yes ;;
 esac
 while read -r local_ref local_sha remote_ref remote_sha; do
     case "$remote_ref" in

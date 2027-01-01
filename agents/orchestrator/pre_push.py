@@ -178,7 +178,7 @@ def build_branch(root: Path = REPO) -> str | None:
     """The one branch this checkout may push when it is a builder's machine; None when it is none. It is one when git's
     setting BUILD_SLOT is there, or when a builder's branch is checked out. Where the two disagree, or the setting is no
     slot or cannot be read, '': no branch at all."""
-    said, here = git("config", "--get-all", BUILD_SLOT, root=root), git("symbolic-ref", "--quiet", "--short", "HEAD", root=root).stdout.strip()
+    said, here = git("config", "--get-all", BUILD_SLOT, root=root), git("symbolic-ref", "--quiet", "HEAD", root=root).stdout.strip().removeprefix("refs/heads/")
     names = {f"claude/build-slot-{value}" for value in said.stdout.splitlines()}
     if here.startswith("claude/build-slot-"):
         names.add(here)

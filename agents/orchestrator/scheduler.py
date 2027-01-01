@@ -294,6 +294,8 @@ def settings_fault(settings) -> str:
         if job_auth.needs_own_yes(name, kind) and (type(kind.get("retries")) is not int or kind["retries"] != 0):
             return (f"{where}: the kind {name} has retries {kind.get('retries')!r}, and a kind whose every job needs the "
                     "owner's own yes has 0: a failed job of a kind that needs the owner's own yes waits for the owner")
+        if name in job_auth.BUILD_KINDS and (type(kind.get("retries")) is not int or kind["retries"] != 0):
+            return f"{where}: the kind {name} has retries {kind.get('retries')!r}, and a builder's machine has 0: a failed build is started again on the orchestrator's word alone"
     retired = settings.get("retired_profiles", [])  # left out: nothing is retired. A text or a mapping would retire nothing too
     if not isinstance(retired, list) or not all(isinstance(name, str) for name in retired):
         return f"{where}: retired_profiles is not a list of names"
