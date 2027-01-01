@@ -169,6 +169,72 @@ TEST("Monotype: every segment pick and rare keeps its type, and every segment ha
     }
 }
 
+// How many different attacks of the type the Pokémon learns by level.
+static u32 CountLevelUpAttacks(enum Species species, enum Type type)
+{
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
+    u32 count = 0;
+
+    for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+    {
+        bool32 seen = FALSE;
+
+        for (u32 j = 0; j < i; j++)
+            seen |= learnset[j].move == learnset[i].move;
+        if (!seen && IsStabAttack(learnset[i].move, type, 1))
+            count++;
+    }
+    return count;
+}
+
+// The variety retypes (BAL-040): each keeps its old type and gains one, with two attacks of the new one.
+static const struct
+{
+    u16 species;
+    u8 kept, gained;
+} sSecondTypes[] =
+{
+    {SPECIES_DONDOZO,         TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_EKANS,           TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_ARBOK,           TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_CLAUNCHER,       TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_CLAWITZER,       TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_TYNAMO,          TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTRIK,       TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS,      TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS_MEGA, TYPE_ELECTRIC, TYPE_DRAGON},
+};
+
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sSecondTypes); i++)
+    {
+        enum Species species = sSecondTypes[i].species;
+
+        if (!HasType(species, sSecondTypes[i].kept) || !HasType(species, sSecondTypes[i].gained)
+         || CountLevelUpAttacks(species, sSecondTypes[i].gained) < 2)
+            EXPECT_EQ(species, SPECIES_NONE); // prints the species
+    }
+}
+
+// BAL-040: the two of them Dragon players are shown by a stretch's list (the others are in Hoenn's own grass and water).
+TEST("Monotype: Dragon's wild lists hold Clauncher after Badge 4 and Dondozo after Badge 6")
+{
+    static const u16 picks[][2] = {{3, SPECIES_CLAUNCHER}, {5, SPECIES_DONDOZO}};
+
+    for (u32 i = 0; i < ARRAY_COUNT(picks); i++)
+    {
+        bool32 found = FALSE;
+
+        for (u32 j = 0; j < MONOTYPE_SEGMENT_PICKS; j++)
+        {
+            const struct MonotypeWildPick *pick = &gMonotypeSegmentMons[TYPE_DRAGON][picks[i][0]][j];
+            found |= pick->species == picks[i][1] && pick->waterOnly;
+        }
+        EXPECT(found);
+    }
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)
