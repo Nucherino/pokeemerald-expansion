@@ -409,7 +409,7 @@ TEST("Monotype: every second type holds on every stage, with two attacks of it")
     VarSet(VAR_MONOTYPE, TYPE_NONE);
 }
 
-// Where Ice meets its new lines in the wild: Remoraid and Arrokuda after the first Badge, Finizen after the second,
+// Where Ice meets its new lines in the wild: Remoraid and Arrokuda from the second Badge, Finizen from the third,
 // Oshawott among the rares. Buizel and Krabby are in none of the Ice lists.
 TEST("Monotype: Ice's wild lists hold its Water lines")
 {
