@@ -3,7 +3,7 @@ id: TLS-160
 team: tools
 owner_team: art
 title: A picture that a ticket cites is kept where a clone can see it
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/leads.json, art: ART-F1 (partly), ART
 depends_on: -
 paths: agents/orchestrator/aggregate.py, agents/config/resources.yaml, agents/players/backup.py, agents/orchestrator/tests/test_aggregate.py
 assignee: coder-24
-reviewer: -
+reviewer: tools.reviewer-10
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 tests/tools_check.py
 tokens: 0
 ---
@@ -48,3 +48,8 @@ repository grows with every kept picture: how much is kept is the owner's.
 - 2026-12-30, orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-24' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-24: Built on a machine of its own (branch claude/build-slot-6, 8af2d3d6, 50 minutes): anim_sheet.py as a picture job may write into the round's job folder; aggregate.py lists the PNG and GIF files there as the job's results, takes them from a machine's branch, and puts a .gitignore beside them; backup.py sheet ROUND FILE copies the one cited sheet into the round's sheets folder and prints the path to cite. 16 of 16 checks. Not done: sprite sheets are not in the picture kind (a new start there changes a generated reference page outside the paths). Not fixed: no document names backup.py sheet; check_play.py and check_server.py are owed at the landing because backup.py changed.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-10' (it was '-').
+- 2027-01-01, tools.reviewer-10: verdict accept for commit 8af2d3d6dc864bf47beac7a523cf1e897f179384: The machine's reviewer: accept after 1 fix round (a comment and a docstring said only the cited sheet is kept in git, while a machine's branch holds every sheet; fixed).
+- 2027-01-01, the orchestrator: testing to review.

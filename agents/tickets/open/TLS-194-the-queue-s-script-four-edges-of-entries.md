@@ -3,7 +3,7 @@ id: TLS-194
 team: tools
 owner_team: engineering
 title: The queue's script: four edges of entries written by hand
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the build and the review of TLS-182, Dec 30, at `1a3bf628` (the notes 
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py
 assignee: coder-22
-reviewer: -
+reviewer: tools.reviewer-8
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
 ---
@@ -67,3 +67,8 @@ reason.
 - 2027-01-01, orchestrator: Not started: the only free slots' branches hold variety work that is not joined yet. It is built once the join is in the session branch.
 - 2027-01-01, the orchestrator: assignee set to 'coder-22' (it was 'coder-22').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-22: Built on a machine of its own (branch claude/build-slot-4, 107b5754, 20 minutes): edges 1 and 2 were already built by TLS-149; the one gap left, a heartbeat on a running job with such a history, is refused too. Edge 3: failed, slot-lost and withdrawn refuse a reason with a character that does not print, and status and plan print a stored one escaped. Edge 4: nothing changed, it is not a fault (the report says why). Every new test fails without the change. Not fixed: three points of the Log are in sim_jobs.py, outside the paths; isprintable() refuses more than control characters; docs/WORKFLOWS.md, 'Jobs and locks', says less than the code. The ticket's test command as written fails on an older import (test_locks); run from the tests folder it passes.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-8' (it was '-').
+- 2027-01-01, tools.reviewer-8: verdict accept for commit 107b5754fa597a998920f16e02b1ebb08fe9bacc: The machine's reviewer: accept after 0 fix rounds.
+- 2027-01-01, the orchestrator: testing to review.

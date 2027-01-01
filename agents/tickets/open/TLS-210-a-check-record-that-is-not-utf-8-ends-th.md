@@ -3,7 +3,7 @@ id: TLS-210
 team: tools
 owner_team: engineering
 title: A check record that is not UTF-8 ends the gate with a traceback and not with a reason
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: QA of TLS-177 at `a02565ae` (its report of Dec 30; the note is in that
 depends_on: -
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, agents/orchestrator/reference.py, docs/ops/reference/push-gate-checks.md
 assignee: coder-25
-reviewer: -
+reviewer: tools.reviewer-11
 tests: cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_reference; python3 agents/orchestrator/reference.py --check
 tokens: 0
 ---
@@ -52,3 +52,8 @@ keeps, that script and its page are changed with it.
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
 - 2027-01-01, the orchestrator: assignee set to 'coder-25' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-25: Built on a machine of its own (branch claude/build-slot-7, 758884cb, 8 minutes): a committed record whose bytes are not UTF-8 refuses the push with a 'no push' line that names the file, in both places where the gate reads a committed record (a check's record and a guard's word). Two new tests fail on a traceback without the change. Not fixed: a how-to page outside the paths (docs/ops/how-to/16-investigate-a-check-script-change.md, about lines 180 to 184); a committed routing table or settings file that is not UTF-8 can probably still end in a traceback (read, not run).
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-11' (it was '-').
+- 2027-01-01, tools.reviewer-11: verdict accept for commit 758884cb1bb7274aa69f53623c21ee7e6a920628: The machine's reviewer: accept after 0 fix rounds.
+- 2027-01-01, the orchestrator: testing to review.
