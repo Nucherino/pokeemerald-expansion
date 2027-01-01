@@ -357,6 +357,12 @@ none of it, so the simulator's battles have none either, and nothing waits for i
 - The player's own super effective hit on a foe: as the foe starts to blink, the field and the Pokémon jolt sideways
   and the field (not the Pokémon or the health boxes) is tinted the move's type's colour, for a sixth of a second. A move
   that strikes several times does it on its first strike only. A partner trainer's hits and the foe's have none.
+- The player's own critical hit on a foe: as the foe starts to blink, a small gold burst with a white edge stands on it
+  for a third of a second (half that at BATTLE SPEED FAST), over whatever the move drew, and a short chime sounds
+  (Detect's, twice as fast). No stop, flash or shake, so no turn takes a frame longer. A move that strikes several times
+  has it on its first critical strike only; a move that hits both foes has a burst on each one it hits critically, and
+  one chime. A super effective critical hit has the jolt as well. A partner trainer's and the foe's critical hits have
+  none.
 - A boss with one Pokémon left, and that one out (in a double battle it may be out already): the music changes to the
   theme one step above the one the fight had, once. Victory music and the low HP beeping are as ever.
 

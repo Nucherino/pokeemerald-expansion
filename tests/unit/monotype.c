@@ -6056,3 +6056,110 @@ TEST("Monotype: a trainer's team is rolled the same wherever the team lies in th
     EXPECT(memcmp(&a, &b, sizeof(a)) == 0);
     EXPECT(memcmp(&a, &c, sizeof(a)) != 0);
 }
+
+// The sign of a critical hit (monotype/feel.c): the burst and its sound, at the blink. These are battles, whose
+// PARAMETRIZE is another one than the tests above use: so their header comes here, and they stay at the end.
+#include "test/battle.h"
+
+SINGLE_BATTLE_TEST("Monotype: the critical hit's sign shows on the player's own, once a move")
+{
+    enum Move playerMove, foeMove;
+    bool32 playerCrit, foeCrit;
+    u32 signs, jolts;
+
+    PARAMETRIZE { playerMove = MOVE_SCRATCH; foeMove = MOVE_CELEBRATE; playerCrit = TRUE; foeCrit = FALSE; signs = 1; jolts = 0; }
+    PARAMETRIZE { playerMove = MOVE_SCRATCH; foeMove = MOVE_CELEBRATE; playerCrit = FALSE; foeCrit = FALSE; signs = 0; jolts = 0; }
+    PARAMETRIZE { playerMove = MOVE_CELEBRATE; foeMove = MOVE_SCRATCH; playerCrit = FALSE; foeCrit = TRUE; signs = 0; jolts = 0; } // the foe's own
+    PARAMETRIZE { playerMove = MOVE_ROCK_BLAST; foeMove = MOVE_CELEBRATE; playerCrit = TRUE; foeCrit = FALSE; signs = 1; jolts = 1; } // every strike is critical
+    PARAMETRIZE { playerMove = MOVE_THUNDERBOLT; foeMove = MOVE_CELEBRATE; playerCrit = TRUE; foeCrit = FALSE; signs = 1; jolts = 1; } // and super effective
+    FORCE_MOVE_ANIM(TRUE);
+    GIVEN {
+        PLAYER(SPECIES_GYARADOS);
+        OPPONENT(SPECIES_GYARADOS) { HP(9999); MaxHP(9999); }
+    } WHEN {
+        TURN { MOVE(player, playerMove, criticalHit: playerCrit); MOVE(opponent, foeMove, criticalHit: foeCrit); }
+    } SCENE {
+    } THEN {
+        FORCE_MOVE_ANIM(FALSE);
+        EXPECT_EQ(gMonotypeFeel.crits, signs);
+        EXPECT_EQ(gMonotypeFeel.critBursts, signs);
+        EXPECT_EQ(gMonotypeFeel.jolts, jolts);
+        EXPECT_EQ(GetSpriteTileStartByTag(MONOTYPE_CRIT_BURST_TAG), 0xFFFF); // nothing of it stays
+        EXPECT_EQ(IndexOfSpritePaletteTag(MONOTYPE_CRIT_BURST_TAG), 0xFF);
+    }
+}
+
+DOUBLE_BATTLE_TEST("Monotype: the critical hit's sign stands on each foe a spread move hits critically")
+{
+    FORCE_MOVE_ANIM(TRUE);
+    GIVEN {
+        PLAYER(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_ROCK_SLIDE, criticalHit: TRUE); }
+    } SCENE {
+    } THEN {
+        FORCE_MOVE_ANIM(FALSE);
+        EXPECT_EQ(gMonotypeFeel.crits, 1); // one sound
+        EXPECT_EQ(gMonotypeFeel.critBursts, 2);
+        EXPECT_EQ(GetSpriteTileStartByTag(MONOTYPE_CRIT_BURST_TAG), 0xFFFF);
+        EXPECT_EQ(IndexOfSpritePaletteTag(MONOTYPE_CRIT_BURST_TAG), 0xFF);
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Monotype: the critical hit's sign is off with BATTLE SCENE off")
+{
+    GIVEN {
+        gBattleTestRunnerState->data.recordedBattle.battleScene = TRUE; // TRUE is "off"
+        AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_SCRATCH, criticalHit: TRUE); }
+    } SCENE {
+        MESSAGE("A critical hit!");
+    } THEN {
+        EXPECT_EQ(gMonotypeFeel.crits, 0);
+        EXPECT_EQ(gMonotypeFeel.critBursts, 0);
+    }
+}
+
+// Each pair is one turn without the sign and one with it. Arm Thrust is the hard case: several strikes, each
+// waiting for the sounds before it, under the short sound of a hit that is not very effective.
+SINGLE_BATTLE_TEST("Monotype: the critical hit's sign adds no frame to the turn", u32 frames)
+{
+    enum Move move;
+    bool32 fast, sign;
+
+    PARAMETRIZE { move = MOVE_SCRATCH; fast = FALSE; sign = FALSE; }
+    PARAMETRIZE { move = MOVE_SCRATCH; fast = FALSE; sign = TRUE; }
+    PARAMETRIZE { move = MOVE_SCRATCH; fast = TRUE; sign = FALSE; }
+    PARAMETRIZE { move = MOVE_SCRATCH; fast = TRUE; sign = TRUE; }
+    PARAMETRIZE { move = MOVE_ARM_THRUST; fast = FALSE; sign = FALSE; }
+    PARAMETRIZE { move = MOVE_ARM_THRUST; fast = FALSE; sign = TRUE; }
+    PARAMETRIZE { move = MOVE_ARM_THRUST; fast = TRUE; sign = FALSE; }
+    PARAMETRIZE { move = MOVE_ARM_THRUST; fast = TRUE; sign = TRUE; }
+    FORCE_MOVE_ANIM(TRUE);
+    GIVEN {
+        gSaveBlock2Ptr->optionsFastBattles = fast;
+        gMonotypeNoCritSign = !sign;
+        gMonotypeCritFrame = 0;
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_GYARADOS) { HP(9999); MaxHP(9999); }
+    } WHEN {
+        TURN { MOVE(player, move, criticalHit: TRUE); }
+    } SCENE {
+    } THEN {
+        FORCE_MOVE_ANIM(FALSE);
+        gSaveBlock2Ptr->optionsFastBattles = FALSE;
+        gMonotypeNoCritSign = FALSE;
+        EXPECT_EQ(gMonotypeFeel.crits, sign ? 1 : 0);
+        EXPECT_NE(gMonotypeCritFrame, 0);
+        results[i].frames = gMain.vblankCounter1 - gMonotypeCritFrame;
+    } FINALLY {
+        for (u32 j = 0; j < 8; j += 2)
+            EXPECT_EQ(results[j + 1].frames, results[j].frames);
+    }
+}

@@ -4,6 +4,7 @@
 #include "battle_controllers.h"
 #include "battle_util.h"
 #include "data.h"
+#include "decompress.h"
 #include "gpu_regs.h"
 #include "m4a.h"
 #include "monotype.h"
@@ -16,9 +17,10 @@
 #include "constants/songs.h"
 #include "constants/trainers.h"
 
-// Three things that make a fight be felt: the player's super effective hit jolts the field and flashes it in the
-// move's type's colour, a boss's last Pokemon brings new music, and the player's Mega Evolution has a thud at its
-// burst. None of them holds the battle up, and with BATTLE SCENE off there is none of them (docs/DESIGN.md).
+// Four things that make a fight be felt: the player's super effective hit jolts the field and flashes it in the
+// move's type's colour, the player's critical hit has a burst on its target and a sound, a boss's last Pokemon brings
+// new music, and the player's Mega Evolution has a thud at its burst. None of them holds the battle up, and with BATTLE
+// SCENE off there is none of them (docs/DESIGN.md).
 
 EWRAM_DATA struct MonotypeFeel gMonotypeFeel = {0};
 
@@ -106,6 +108,124 @@ void MonotypeSuperHit(enum BattlerId attacker, enum Move move, u32 hit)
 #undef tColor
 #undef tShift
 #undef tField
+
+// The critical hit.
+
+// The burst is the base's impact picture in colours of our own: its edge white, the line inside it orange, the body
+// gold. It grows for four frames and stands; BATTLE SPEED FAST shows it half as long. The blink is longer than it
+// is, so it is gone before the HP bar moves.
+#define CRIT_BURST_FRAMES 20
+
+#if TESTING
+EWRAM_DATA bool8 gMonotypeNoCritSign = FALSE;
+EWRAM_DATA u32 gMonotypeCritFrame = 0;
+#endif
+
+static const u16 sCritBurstColors[16] = {[2] = RGB_WHITE, [3] = RGB(31, 11, 0), [4] = RGB(31, 27, 4)};
+
+static const union AffineAnimCmd sAffineAnim_CritBurst[] =
+{
+    AFFINEANIMCMD_FRAME(0x90, 0x90, 0, 0),
+    AFFINEANIMCMD_FRAME(0x1C, 0x1C, 0, 4),
+    AFFINEANIMCMD_END,
+};
+
+static const union AffineAnimCmd *const sAffineAnims_CritBurst[] = {sAffineAnim_CritBurst};
+
+static void SpriteCB_CritBurst(struct Sprite *sprite);
+
+static const struct SpriteTemplate sCritBurstTemplate =
+{
+    .tileTag = MONOTYPE_CRIT_BURST_TAG,
+    .paletteTag = MONOTYPE_CRIT_BURST_TAG,
+    .oam = &gOamData_AffineNormal_ObjNormal_32x32,
+    .affineAnims = sAffineAnims_CritBurst,
+    .callback = SpriteCB_CritBurst,
+};
+
+#define sTimer data[0]
+
+// Once no burst is up, the tiles and the palette go back.
+static void TryFreeCritBurst(void)
+{
+    u32 i;
+
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].callback == SpriteCB_CritBurst)
+            return;
+    }
+    FreeSpriteTilesByTag(MONOTYPE_CRIT_BURST_TAG);
+    FreeSpritePaletteByTag(MONOTYPE_CRIT_BURST_TAG);
+}
+
+static void SpriteCB_CritBurst(struct Sprite *sprite)
+{
+    if (++sprite->sTimer < CRIT_BURST_FRAMES)
+        return;
+    FreeSpriteOamMatrix(sprite);
+    DestroySprite(sprite);
+    TryFreeCritBurst();
+}
+
+#undef sTimer
+
+// With no room for the palette, the tiles or a sprite there is no picture, and the sound alone tells.
+static void ShowCritBurst(enum BattlerId battler)
+{
+    struct CompressedSpriteSheet sheet = gBattleAnimTable[GET_TRUE_SPRITE_INDEX(ANIM_TAG_IMPACT)].pic;
+    struct SpritePalette palette = {sCritBurstColors, MONOTYPE_CRIT_BURST_TAG};
+
+    sheet.tag = MONOTYPE_CRIT_BURST_TAG;
+    if (LoadSpritePalette(&palette) == 0xFF) // one that is loaded already is not loaded twice
+        return;
+    if (GetSpriteTileStartByTag(MONOTYPE_CRIT_BURST_TAG) == 0xFFFF)
+        LoadCompressedSpriteSheetUsingHeap(&sheet);
+    if (GetSpriteTileStartByTag(MONOTYPE_CRIT_BURST_TAG) == 0xFFFF
+     || CreateSprite(&sCritBurstTemplate, GetBattlerSpriteCoord(battler, BATTLER_COORD_X_2),
+                     GetBattlerSpriteCoord(battler, BATTLER_COORD_Y_PIC_OFFSET),
+                     GetBattlerSpriteSubpriority(battler) - 1) == MAX_SPRITES)
+    {
+        TryFreeCritBurst();
+        return;
+    }
+    gMonotypeFeel.critBursts++;
+}
+
+// Called as the hit Pokemon start to blink, with a bit for each of them.
+void MonotypeCritHit(enum BattlerId attacker, u32 hit)
+{
+    u32 battler, crit = 0;
+
+    if (!gSpecialStatuses[attacker].multiHitOn)
+        gMonotypeFeel.critShown = FALSE; // a move's first strike
+    if (!IsFeelOn() || GetBattlerTrainer(attacker) != B_TRAINER_PLAYER)
+        return;
+    for (battler = 0; battler < gBattlersCount; battler++)
+    {
+        if ((hit & (1u << battler)) && !IsOnPlayerSide(battler) && gSpecialStatuses[battler].criticalHit)
+            crit |= 1u << battler;
+    }
+    // Only the first critical strike of a move that strikes more than once, for the reason the jolt has.
+    if (crit == 0 || gMonotypeFeel.critShown)
+        return;
+    gMonotypeFeel.critShown = TRUE;
+#if TESTING
+    gMonotypeCritFrame = gMain.vblankCounter1;
+    if (gMonotypeNoCritSign)
+        return;
+#endif
+    gMonotypeFeel.crits++;
+    PlaySE2WithPanning(SE_M_DETECT, SOUND_PAN_TARGET); // the sound of effectiveness is on the other player
+    // Twice as fast, so that it ends inside the shortest of those: the next strike waits for both players, and at
+    // BATTLE SPEED FAST the chime at its own pace held it up.
+    m4aMPlayTempoControl(&gMPlayInfo_SE2, 0x200); // 0x100 is as it is
+    for (battler = 0; battler < gBattlersCount; battler++)
+    {
+        if (crit & (1u << battler))
+            ShowCritBurst(battler);
+    }
+}
 
 // The last stand.
 
