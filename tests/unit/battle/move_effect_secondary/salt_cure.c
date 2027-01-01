@@ -56,7 +56,7 @@ SINGLE_BATTLE_TEST("Salt Cure inflicts 1/4 to Water/Steel types of their maximum
 {
     enum Species species;
 
-    PARAMETRIZE { species = SPECIES_LAPRAS; }
+    PARAMETRIZE { species = SPECIES_VAPOREON; }
     PARAMETRIZE { species = SPECIES_JIRACHI; }
 
     GIVEN {
@@ -80,7 +80,7 @@ SINGLE_BATTLE_TEST("Salt Cure inflicts 1/8 to Water/Steel types of their maximum
 {
     u32 species;
 
-    PARAMETRIZE { species = SPECIES_LAPRAS; }
+    PARAMETRIZE { species = SPECIES_VAPOREON; }
     PARAMETRIZE { species = SPECIES_JIRACHI; }
 
     GIVEN {

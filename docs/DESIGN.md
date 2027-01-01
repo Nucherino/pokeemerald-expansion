@@ -84,6 +84,9 @@ the game still waits for the owner's yes.
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
   has 33 families). Each has moves of its new type by level, as the STAB rule asks.
+- **Lapras gives up Water to become Ice/Dragon** (the owner's pick, Jan 1, 2027; BAL-038), with Dragon Breath at 15 and
+  Dragon Pulse at 35. It left Water's wild list, and in Juan's pair against Dragon a Dewgong stands in for it. Glacia
+  keeps hers.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.

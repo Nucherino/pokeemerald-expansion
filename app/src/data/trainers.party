@@ -5942,12 +5942,12 @@ IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Punch
 - Rollout
 
-Lapras @ Leftovers
+Dewgong @ Leftovers
 Level: 58
 IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Ice Beam
 - Surf
-- Sing
+- Encore
 - Body Slam
 
 === TRAINER_JERRY_1 ===
@@ -16830,7 +16830,7 @@ Azumarill @ Sitrus Berry
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
-Lapras @ Sitrus Berry
+Dewgong @ Sitrus Berry
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 

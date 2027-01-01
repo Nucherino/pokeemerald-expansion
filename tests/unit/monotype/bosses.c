@@ -160,6 +160,35 @@ const struct Trainer sGameTrainers[DIFFICULTY_COUNT][TRAINERS_COUNT] =
 #include "../src/data/trainers.h"
 };
 
+// Their pairs and spares too. Not the Leaders' second to fourth teams, which nothing in the game starts, and not Winona's
+// rematch: its ace is an Altaria, which is Dragon/Fairy here.
+TEST("Monotype: no Leader or Elite Four member fields a Pokémon outside their type")
+{
+    static const struct { u16 first; u16 rematch; u8 type; } bosses[] =
+    {
+        {TRAINER_ROXANNE_1, TRAINER_ROXANNE_5, TYPE_ROCK}, {TRAINER_BRAWLY_1, TRAINER_BRAWLY_5, TYPE_FIGHTING},
+        {TRAINER_WATTSON_1, TRAINER_WATTSON_5, TYPE_ELECTRIC}, {TRAINER_FLANNERY_1, TRAINER_FLANNERY_5, TYPE_FIRE},
+        {TRAINER_NORMAN_1, TRAINER_NORMAN_5, TYPE_NORMAL}, {TRAINER_WINONA_1, TRAINER_NONE, TYPE_FLYING},
+        {TRAINER_TATE_AND_LIZA_1, TRAINER_TATE_AND_LIZA_5, TYPE_PSYCHIC}, {TRAINER_JUAN_1, TRAINER_JUAN_5, TYPE_WATER},
+        {TRAINER_SIDNEY, TRAINER_NONE, TYPE_DARK}, {TRAINER_PHOEBE, TRAINER_NONE, TYPE_GHOST},
+        {TRAINER_GLACIA, TRAINER_NONE, TYPE_ICE}, {TRAINER_DRAKE, TRAINER_NONE, TYPE_DRAGON},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(bosses); i++)
+    {
+        for (u32 fight = 0; fight < 2; fight++)
+        {
+            const struct Trainer *trainer = &sGameTrainers[DIFFICULTY_NORMAL][fight == 0 ? bosses[i].first : bosses[i].rematch];
+
+            for (u32 j = 0; j < max(trainer->partySize, trainer->poolSize); j++)
+            {
+                if (!HasType(trainer->party[j].species, bosses[i].type))
+                    EXPECT_EQ(trainer->party[j].species, SPECIES_NONE); // prints the species
+            }
+        }
+    }
+}
+
 // The second combined measurement, put into the game (the owner, Dec 29; BAL-034).
 TEST("Monotype: the others of nine bosses stand nearer their ace, in the pairs and spares too")
 {
