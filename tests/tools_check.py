@@ -5,7 +5,8 @@ The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, la
 that a start of the emulator that fails leaves none running, that no saved game of the players' is written over and what
 their keeper commits and pushes, that the players' scripts and screens.py stop when not told
 what to read, how the story check reads `--bosses`, clip.py's words and its joining, worktree.sh's look at the build, which lines base_lines.py calls
-Emerald's, what docs_check.py says of a document's commands, what evidence_check.py says of changed evidence, and that no tracked Python file imports the
+Emerald's, what docs_check.py says of a document's commands, what evidence_check.py says of changed evidence, that
+gfx_check.py names a generated screen that its script does not draw, and that no tracked Python file imports the
 simulator's file, which runs when it is imported. What would need the ROM or an emulator is stood in for."""
 import argparse
 import ast
@@ -4043,6 +4044,115 @@ class Clip(Folder):
         pipe.write_bytes(bytes(header) + b"wxyz" * 100)
         sound.join(timeout=10)
         self.assertEqual((sound.channels, sound.rate, bytes(sound.kept)), (2, 48000, b"wxyz" * 100))
+
+
+# A made-up picture generator, made as the real ones are: it goes to app/, draws from an old commit with `git show` and
+# writes a picture (a grey row, a pixel for each letter of art.txt) and a text palette with Windows line ends.
+GENERATOR = r"""import os, struct, subprocess, zlib
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+pixels = subprocess.run(["git", "show", "HEAD:art.txt"], capture_output=True, check=True).stdout.strip()
+def chunk(kind, data): return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
+open("graphics/made_up/screen.png", "wb").write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", len(pixels), 1, 8, 0, 0, 0, 0))
+                                                + chunk(b"IDAT", zlib.compress(b"\0" + pixels)) + chunk(b"IEND", b""))
+open("graphics/made_up/screen.pal", "wb").write(b"JASC-PAL\r\n" + pixels + b"\r\n")
+"""
+
+
+def grey_row(pixels: bytes, level: int = -1) -> bytes:
+    """The PNG the made-up generator writes; another `level` packs the same picture into other bytes."""
+    def chunk(kind: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
+    head = struct.pack(">IIBBBBB", len(pixels), 1, 8, 0, 0, 0, 0)
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", head) + chunk(b"IDAT", zlib.compress(b"\0" + pixels, level)) + chunk(b"IEND", b"")
+
+
+class GeneratedScreens(Folder):
+    PICTURE, PALETTE = "app/graphics/made_up/screen.png", "app/graphics/made_up/screen.pal"
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.repo = self.root / "repo"
+        copy("tests/gfx_check.py", self.repo)
+        self.generator = self.repo / "app/dev_scripts/monotype_made_up_gfx.py"
+        write(self.generator, GENERATOR)
+        write(self.repo / "art.txt", "abcd\n")
+        write(self.repo / self.PALETTE, "JASC-PAL\nabcd\n")
+        (self.repo / self.PICTURE).write_bytes(grey_row(b"abcd"))
+        git(self.repo, "init", "-q")
+        commit_all(self.repo)
+
+    def check(self, code: int, *arguments: str, repo: Path | None = None) -> str:
+        done = subprocess.run([sys.executable, "tests/gfx_check.py", *arguments], cwd=repo or self.repo, env=GIT_ENV,
+                              capture_output=True, text=True)
+        self.assertEqual(done.returncode, code, done.stdout + done.stderr)
+        return done.stdout
+
+    def test_a_screen_as_its_script_draws_it_passes(self) -> None:
+        said = self.check(0, "-v")
+        self.assertIn(f"{self.PICTURE}: same (monotype_made_up_gfx.py)", said)
+        self.assertIn("1 picture generators, 2 files compared, 0 differ, 0 generators failed", said)
+
+    def test_one_changed_pixel_fails_and_names_the_file_and_nothing_is_written(self) -> None:
+        (self.repo / self.PICTURE).write_bytes(grey_row(b"abXd"))
+        said = self.check(1)
+        self.assertIn(f"{self.PICTURE}: not what monotype_made_up_gfx.py draws\n", said)
+        self.assertNotIn(self.PALETTE, said)
+        self.assertEqual((self.repo / self.PICTURE).read_bytes(), grey_row(b"abXd"))
+        self.assertEqual(git(self.repo, "status", "--porcelain").split(), ["M", self.PICTURE])
+
+    def test_a_changed_palette_fails_and_names_the_file(self) -> None:
+        write(self.repo / self.PALETTE, "JASC-PAL\nabXd\n")
+        self.assertIn(f"{self.PALETTE}: not what monotype_made_up_gfx.py draws\n", self.check(1))
+
+    @unittest.skipUnless(importlib.util.find_spec("PIL"), "Pillow is not installed")
+    def test_the_same_picture_packed_otherwise_passes(self) -> None:
+        self.assertNotEqual(grey_row(b"abcd", 0), grey_row(b"abcd"))
+        (self.repo / self.PICTURE).write_bytes(grey_row(b"abcd", 0))
+        self.check(0)
+
+    def test_a_drawn_file_that_is_not_in_the_game_is_named(self) -> None:
+        (self.repo / self.PICTURE).unlink()
+        self.assertIn(f"{self.PICTURE}: monotype_made_up_gfx.py draws it and it is not in the game", self.check(1))
+        self.assertFalse((self.repo / self.PICTURE).exists())
+
+    def test_a_generator_that_fails_or_writes_nothing_is_named(self) -> None:
+        write(self.repo / "app/dev_scripts/monotype_broken_gfx.py", "raise SystemExit('no art')\n")
+        write(self.repo / "app/dev_scripts/monotype_idle_gfx.py", "pass\n")
+        said = self.check(1)
+        self.assertIn("app/dev_scripts/monotype_broken_gfx.py: ended with exit code 1: no art", said)
+        self.assertIn("app/dev_scripts/monotype_idle_gfx.py: wrote no file", said)
+        self.assertIn("0 differ, 2 generators failed", said)
+
+    def test_a_file_one_generator_writes_is_put_back_before_the_next_one(self) -> None:
+        write(self.repo / "app/dev_scripts/monotype_zzz_gfx.py",  # runs after the made-up one and copies what it finds
+              "import os\nos.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))\n"
+              "found = open('graphics/made_up/screen.png', 'rb').read()\nopen('graphics/made_up/screen.png', 'wb').write(found)\n")
+        (self.repo / self.PICTURE).write_bytes(grey_row(b"abXd"))
+        said = self.check(1)
+        self.assertIn(f"{self.PICTURE}: not what monotype_made_up_gfx.py draws", said)
+        self.assertNotIn(f"{self.PICTURE}: not what monotype_zzz_gfx.py draws", said)
+
+    def test_a_shallow_clone_without_the_old_commit_is_not_run(self) -> None:
+        write(self.generator, GENERATOR.replace("HEAD:art.txt", "HEAD~1:art.txt"))
+        commit_all(self.repo)
+        self.check(0)
+        git(self.root, "clone", "-q", "--depth", "1", self.repo.as_uri(), "shallow")
+        self.assertIn("not run: this clone is shallow", self.check(3, repo=self.root / "shallow"))
+
+    def test_the_game_itself_and_the_routing_table(self) -> None:
+        """Every screen of the game is as drawn, and a change of each drawn file and of its script asks for this check."""
+        done = subprocess.run([sys.executable, "tests/gfx_check.py", "-v"], cwd=REPO, capture_output=True, text=True)
+        if done.returncode == 3:  # a shallow clone, as on GitHub's machines
+            self.skipTest(done.stdout.strip().splitlines()[-1])
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        drawn = re.findall(r"^(\S+): same \((\S+)\)$", done.stdout, re.MULTILINE)
+        self.assertTrue(drawn)
+        spec = importlib.util.spec_from_file_location("pre_push_routed", REPO / "agents/orchestrator/pre_push.py")
+        pre_push = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(pre_push)
+        table = pre_push.routing()
+        paths = {path for path, _ in drawn} | {f"app/dev_scripts/{name}" for _, name in drawn}
+        self.assertEqual([path for path in sorted(paths) if "tools" not in pre_push.needed([path], table)[0]], [])
 
 
 def simulator_module(name: str) -> bool:

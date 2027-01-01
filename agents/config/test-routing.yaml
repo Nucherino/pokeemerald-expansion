@@ -286,6 +286,25 @@ rules:
   - paths: ["app/graphics/**", "app/dev_scripts/monotype_rich_palettes.py", "app/src/data/graphics/**", "app/src/data/pokemon_graphics/**"]
     checks: [palettes]
     why: "the Pokémon's colours, pictures and palettes"
+  # The generated screens (TLS-161): tests/tools_check.py has tests/gfx_check.py redraw them all, about ten seconds.
+  - paths:
+      - "app/dev_scripts/monotype_*_gfx.py"
+      - app/dev_scripts/monotype_font.py
+      - app/dev_scripts/monotype_type_chips.py
+      - "app/graphics/bag/**"
+      - "app/graphics/battle_interface/**"
+      - "app/graphics/dexnav/**"
+      - "app/graphics/fonts/**"
+      - "app/graphics/party_menu/**"
+      - "app/graphics/pokedex/**"
+      - "app/graphics/pokenav/**"
+      - "app/graphics/summary_screen/**"
+      - "app/graphics/text_window/**"
+      - "app/graphics/trainer_card/**"
+      - "app/graphics/types/**"
+      - app/src/monotype/data/aura_gfx.h
+    checks: [tools]
+    why: "a generated screen is what its script draws (tests/gfx_check.py, run by tests/tools_check.py)"
   - paths: ["agents/mcp/**"]
     except: ["agents/mcp/**/*.md"]
     checks: [play-tools, server, tools, smoke, harness, double-ko, story]
