@@ -196,57 +196,77 @@ static const struct
 } sSecondTypes[] =
 {
     // Bug (BAL-043)
-    {SPECIES_FOMANTIS,        TYPE_GRASS,    TYPE_BUG},
-    {SPECIES_LURANTIS,        TYPE_GRASS,    TYPE_BUG},
-    {SPECIES_LURANTIS_TOTEM,  TYPE_GRASS,    TYPE_BUG},
-    {SPECIES_ZANGOOSE,        TYPE_NORMAL,   TYPE_BUG},
+    {SPECIES_FOMANTIS,              TYPE_GRASS,    TYPE_BUG},
+    {SPECIES_LURANTIS,              TYPE_GRASS,    TYPE_BUG},
+    {SPECIES_LURANTIS_TOTEM,        TYPE_GRASS,    TYPE_BUG},
+    {SPECIES_ZANGOOSE,              TYPE_NORMAL,   TYPE_BUG},
     // Electric (BAL-046)
-    {SPECIES_PORYGON,         TYPE_NORMAL,   TYPE_ELECTRIC},
-    {SPECIES_PORYGON2,        TYPE_NORMAL,   TYPE_ELECTRIC},
-    {SPECIES_PORYGON_Z,       TYPE_NORMAL,   TYPE_ELECTRIC},
-    {SPECIES_KLINK,           TYPE_STEEL,    TYPE_ELECTRIC},
-    {SPECIES_KLANG,           TYPE_STEEL,    TYPE_ELECTRIC},
-    {SPECIES_KLINKLANG,       TYPE_STEEL,    TYPE_ELECTRIC},
-    {SPECIES_ELGYEM,          TYPE_PSYCHIC,  TYPE_ELECTRIC},
-    {SPECIES_BEHEEYEM,        TYPE_PSYCHIC,  TYPE_ELECTRIC},
+    {SPECIES_PORYGON,               TYPE_NORMAL,   TYPE_ELECTRIC},
+    {SPECIES_PORYGON2,              TYPE_NORMAL,   TYPE_ELECTRIC},
+    {SPECIES_PORYGON_Z,             TYPE_NORMAL,   TYPE_ELECTRIC},
+    {SPECIES_KLINK,                 TYPE_STEEL,    TYPE_ELECTRIC},
+    {SPECIES_KLANG,                 TYPE_STEEL,    TYPE_ELECTRIC},
+    {SPECIES_KLINKLANG,             TYPE_STEEL,    TYPE_ELECTRIC},
+    {SPECIES_ELGYEM,                TYPE_PSYCHIC,  TYPE_ELECTRIC},
+    {SPECIES_BEHEEYEM,              TYPE_PSYCHIC,  TYPE_ELECTRIC},
     // Dragon (BAL-040)
-    {SPECIES_DONDOZO,         TYPE_WATER,    TYPE_DRAGON},
-    {SPECIES_EKANS,           TYPE_POISON,   TYPE_DRAGON},
-    {SPECIES_ARBOK,           TYPE_POISON,   TYPE_DRAGON},
-    {SPECIES_CLAUNCHER,       TYPE_WATER,    TYPE_DRAGON},
-    {SPECIES_CLAWITZER,       TYPE_WATER,    TYPE_DRAGON},
-    {SPECIES_TYNAMO,          TYPE_ELECTRIC, TYPE_DRAGON},
-    {SPECIES_EELEKTRIK,       TYPE_ELECTRIC, TYPE_DRAGON},
-    {SPECIES_EELEKTROSS,      TYPE_ELECTRIC, TYPE_DRAGON},
-    {SPECIES_EELEKTROSS_MEGA, TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_DONDOZO,               TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_EKANS,                 TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_ARBOK,                 TYPE_POISON,   TYPE_DRAGON},
+    {SPECIES_CLAUNCHER,             TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_CLAWITZER,             TYPE_WATER,    TYPE_DRAGON},
+    {SPECIES_TYNAMO,                TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTRIK,             TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS,            TYPE_ELECTRIC, TYPE_DRAGON},
+    {SPECIES_EELEKTROSS_MEGA,       TYPE_ELECTRIC, TYPE_DRAGON},
     // Ice (BAL-041)
-    {SPECIES_REMORAID,        TYPE_WATER,    TYPE_ICE},
-    {SPECIES_OCTILLERY,       TYPE_WATER,    TYPE_ICE},
-    {SPECIES_BUIZEL,          TYPE_WATER,    TYPE_ICE},
-    {SPECIES_FLOATZEL,        TYPE_WATER,    TYPE_ICE},
-    {SPECIES_KRABBY,          TYPE_WATER,    TYPE_ICE},
-    {SPECIES_KINGLER,         TYPE_WATER,    TYPE_ICE},
-    {SPECIES_KINGLER_GMAX,    TYPE_WATER,    TYPE_ICE},
-    {SPECIES_OSHAWOTT,        TYPE_WATER,    TYPE_ICE},
-    {SPECIES_DEWOTT,          TYPE_WATER,    TYPE_ICE},
-    {SPECIES_SAMUROTT,        TYPE_WATER,    TYPE_ICE}, // Hisuian Samurott stays Water/Dark: Hoenn can't reach it
-    {SPECIES_FINIZEN,         TYPE_WATER,    TYPE_ICE},
-    {SPECIES_PALAFIN_ZERO,    TYPE_WATER,    TYPE_ICE},
-    {SPECIES_PALAFIN_HERO,    TYPE_WATER,    TYPE_ICE},
-    {SPECIES_ARROKUDA,        TYPE_WATER,    TYPE_ICE},
-    {SPECIES_BARRASKEWDA,     TYPE_WATER,    TYPE_ICE},
+    {SPECIES_REMORAID,              TYPE_WATER,    TYPE_ICE},
+    {SPECIES_OCTILLERY,             TYPE_WATER,    TYPE_ICE},
+    {SPECIES_BUIZEL,                TYPE_WATER,    TYPE_ICE},
+    {SPECIES_FLOATZEL,              TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KRABBY,                TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KINGLER,               TYPE_WATER,    TYPE_ICE},
+    {SPECIES_KINGLER_GMAX,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_OSHAWOTT,              TYPE_WATER,    TYPE_ICE},
+    {SPECIES_DEWOTT,                TYPE_WATER,    TYPE_ICE},
+    {SPECIES_SAMUROTT,              TYPE_WATER,    TYPE_ICE}, // Hisuian Samurott stays Water/Dark: Hoenn can't reach it
+    {SPECIES_FINIZEN,               TYPE_WATER,    TYPE_ICE},
+    {SPECIES_PALAFIN_ZERO,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_PALAFIN_HERO,          TYPE_WATER,    TYPE_ICE},
+    {SPECIES_ARROKUDA,              TYPE_WATER,    TYPE_ICE},
+    {SPECIES_BARRASKEWDA,           TYPE_WATER,    TYPE_ICE},
     // Steel (BAL-044)
-    {SPECIES_SANDSHREW,       TYPE_GROUND,   TYPE_STEEL},
-    {SPECIES_SANDSLASH,       TYPE_GROUND,   TYPE_STEEL},
-    {SPECIES_FALINKS,         TYPE_FIGHTING, TYPE_STEEL},
-    {SPECIES_FALINKS_MEGA,    TYPE_FIGHTING, TYPE_STEEL},
-    {SPECIES_PHANPY,          TYPE_GROUND,   TYPE_STEEL},
-    {SPECIES_DONPHAN,         TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_SANDSHREW,             TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_SANDSLASH,             TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_FALINKS,               TYPE_FIGHTING, TYPE_STEEL},
+    {SPECIES_FALINKS_MEGA,          TYPE_FIGHTING, TYPE_STEEL},
+    {SPECIES_PHANPY,                TYPE_GROUND,   TYPE_STEEL},
+    {SPECIES_DONPHAN,               TYPE_GROUND,   TYPE_STEEL},
     // Fire (BAL-045)
-    {SPECIES_CUBONE,          TYPE_GROUND,   TYPE_FIRE},
-    {SPECIES_MAROWAK,         TYPE_GROUND,   TYPE_FIRE},
-    {SPECIES_SNUBBULL,        TYPE_FAIRY,    TYPE_FIRE},
-    {SPECIES_GRANBULL,        TYPE_FAIRY,    TYPE_FIRE},
+    {SPECIES_CUBONE,                TYPE_GROUND,   TYPE_FIRE},
+    {SPECIES_MAROWAK,               TYPE_GROUND,   TYPE_FIRE},
+    {SPECIES_SNUBBULL,              TYPE_FAIRY,    TYPE_FIRE},
+    {SPECIES_GRANBULL,              TYPE_FAIRY,    TYPE_FIRE},
+    // Fighting, Ice, Dark and Fairy (BAL-039)
+    {SPECIES_PANPOUR,               TYPE_WATER,    TYPE_FIGHTING},
+    {SPECIES_SIMIPOUR,              TYPE_WATER,    TYPE_FIGHTING},
+    {SPECIES_PANSAGE,               TYPE_GRASS,    TYPE_FIGHTING},
+    {SPECIES_SIMISAGE,              TYPE_GRASS,    TYPE_FIGHTING},
+    {SPECIES_FINNEON,               TYPE_WATER,    TYPE_ICE},
+    {SPECIES_LUMINEON,              TYPE_WATER,    TYPE_ICE},
+    {SPECIES_PATRAT,                TYPE_NORMAL,   TYPE_DARK},
+    {SPECIES_WATCHOG,               TYPE_NORMAL,   TYPE_DARK},
+    {SPECIES_YUNGOOS,               TYPE_NORMAL,   TYPE_DARK},
+    {SPECIES_GUMSHOOS,              TYPE_NORMAL,   TYPE_DARK},
+    {SPECIES_GUMSHOOS_TOTEM,        TYPE_NORMAL,   TYPE_DARK},
+    {SPECIES_BASCULIN_RED_STRIPED,  TYPE_WATER,    TYPE_DARK},
+    {SPECIES_BASCULIN_BLUE_STRIPED, TYPE_WATER,    TYPE_DARK},
+    {SPECIES_CHERUBI,               TYPE_GRASS,    TYPE_FAIRY},
+    {SPECIES_CHERRIM_OVERCAST,      TYPE_GRASS,    TYPE_FAIRY},
+    {SPECIES_CHERRIM_SUNSHINE,      TYPE_GRASS,    TYPE_FAIRY},
+    {SPECIES_GOSSIFLEUR,            TYPE_GRASS,    TYPE_FAIRY},
+    {SPECIES_ELDEGOSS,              TYPE_GRASS,    TYPE_FAIRY},
+    {SPECIES_ALOMOMOLA,             TYPE_WATER,    TYPE_FAIRY},
 };
 
 TEST("Monotype: every second type holds on every stage, with two attacks of it")
@@ -261,6 +281,13 @@ TEST("Monotype: every second type holds on every stage, with two attacks of it")
          || CountLevelUpAttacks(species, sSecondTypes[i].gained) < 2)
             EXPECT_EQ(species, SPECIES_NONE); // prints the species
     }
+    // White-Striped Basculin evolves into a Water/Ghost one, so it stays as it was.
+    EXPECT_EQ(GetSpeciesType(SPECIES_BASCULIN_WHITE_STRIPED, 1), TYPE_WATER);
+    EXPECT(!HasType(SPECIES_BASCULEGION_M, TYPE_DARK));
+    EXPECT(!HasType(SPECIES_BASCULEGION_F, TYPE_DARK));
+    // Raised: a final form has 450 or more.
+    EXPECT_EQ(GetSpeciesBaseStatTotal(SPECIES_WATCHOG), 450);
+    EXPECT_EQ(GetSpeciesBaseStatTotal(SPECIES_GUMSHOOS), 450);
     // Where an Electric player meets them in the wild
     EXPECT_EQ(gMonotypeEarlyWildMons[TYPE_ELECTRIC][2], SPECIES_KLINK);
     EXPECT_EQ(gMonotypeSegmentMons[TYPE_ELECTRIC][6][2].species, SPECIES_PORYGON);

@@ -62,8 +62,8 @@ the game still waits for the owner's yes.
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116; three
   for Dragon, Fairy, Ice and Electric, with Druddigon, Swablu, Sentret and Klink, and four for Fire, with Numel and Torkoal), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
-  (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 39 families of its type on average, from
-  30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
+  (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 40 families of its type on average, from
+  30 (Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (Route 102's Normal and Dark Pokémon are immune to their only attacks).
 - **Every route has its own mix**: each place shows some of its stretch's kinds, three from
@@ -79,7 +79,7 @@ the game still waits for the owner's yes.
   can't be of one either; what a player picks from the exchange aides is not checked against it.
 - **Retypes and stats** follow Renegade Platinum and Polished Crystal; every final form has 450 BST or more. A
   retype never drops a type from part of a line; Megas may add a type, never drop one.
-- **Six more retypes for Ice and Dragon** (30 families each, only with precedent in other hacks or
+- **Six more retypes for Ice and Dragon** (30 families each then, only with precedent in other hacks or
   asked for by fans). Dragon: Serperior Grass/Dragon (Blaze Black 2 Redux), Huntail Water/Dragon (Emerald Seaglass).
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
@@ -110,6 +110,12 @@ the game still waits for the owner's yes.
   14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
   Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
   `app/dev_scripts/monotype_exchange.py`).
+- **Nine second types for kinds nobody caught** (owner, Dec 31, 2026; BAL-039), each wild for the new type: Panpour's
+  line Water/Fighting, Pansage's Grass/Fighting, Finneon's Water/Ice, Patrat's and Yungoos's Normal/Dark, Basculin
+  Water/Dark (Red- and Blue-Striped only: the White-Striped one evolves into Water/Ghost), Cherubi's and Gossifleur's
+  Grass/Fairy, Alomomola Water/Fairy. Two attacks of the new type by level on every stage; Watchog and Gumshoos raised
+  to 450. Four that had the type joined its list: Flamigo, Hisuian Sneasel and Aqua Tauros (Fighting), Hisuian Sliggoo
+  (Steel). Counting gifts, guardians and legendaries too, Fighting and Dark have 52 families, Fairy 48, Steel 42, Ice 40.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
@@ -240,7 +246,9 @@ the game still waits for the owner's yes.
 
   The level shifts by type, `sMonotypeSwaps` and everyone's level relief are as they were.
   The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again: it is what the measured
-  teams followed. A rerun of `app/dev_scripts/monotype_gym_advice.py` now would read the new teams and change some of it.
+  teams followed. A rerun of `app/dev_scripts/monotype_gym_advice.py` now would read the new teams and change some of it
+  (also Roxanne's row of Ice and Dragon, which Oldale's hand-written boxes name). BAL-039 took from a rerun only the four
+  rows its own new kinds changed: Steel and Dark before Juan, Fairy before Tate & Liza and before Juan.
   One cell was made again since, Psychic's before Juan (BAL-046: Elgyem learns Thunderbolt by level now).
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
   matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate

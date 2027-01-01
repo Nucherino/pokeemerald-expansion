@@ -223,6 +223,43 @@ TEST("Monotype: a stretch shows all its picks, each place has its own mix, and e
     }
 }
 
+TEST("Monotype: the kinds added to a type's list are in their stretch, once, and show there")
+{
+    static const struct { enum Species species; u8 type, stretch; bool8 water; } added[] =
+    {
+        // had the type already
+        {SPECIES_FLAMIGO, TYPE_FIGHTING, 8}, {SPECIES_SNEASEL_HISUI, TYPE_FIGHTING, 8}, {SPECIES_TAUROS_PALDEA_AQUA, TYPE_FIGHTING, 4},
+        {SPECIES_SLIGGOO_HISUI, TYPE_STEEL, 6},
+        // by their second type
+        {SPECIES_PANPOUR, TYPE_FIGHTING, 6}, {SPECIES_PANSAGE, TYPE_FIGHTING, 7}, {SPECIES_FINNEON, TYPE_ICE, 8, TRUE},
+        {SPECIES_PATRAT, TYPE_DARK, 4}, {SPECIES_YUNGOOS, TYPE_DARK, 6}, {SPECIES_BASCULIN_RED_STRIPED, TYPE_DARK, 7, TRUE},
+        {SPECIES_CHERUBI, TYPE_FAIRY, 4}, {SPECIES_GOSSIFLEUR, TYPE_FAIRY, 6}, {SPECIES_ALOMOMOLA, TYPE_FAIRY, 7, TRUE},
+    };
+
+    VarSet(VAR_STARTER_MON, 0);
+    for (u32 i = 0; i < ARRAY_COUNT(added); i++)
+    {
+        u32 times = 0, stretch = 0;
+
+        for (u32 row = 0; row < NUM_BADGES; row++)
+        {
+            for (u32 j = 0; j < MONOTYPE_SEGMENT_PICKS; j++)
+            {
+                if (gMonotypeSegmentMons[added[i].type][row][j].species == added[i].species)
+                {
+                    times++;
+                    stretch = row + 1;
+                }
+            }
+        }
+        VarSet(VAR_MONOTYPE, added[i].type);
+        if (times != 1 || stretch != added[i].stretch || !HasType(added[i].species, added[i].type)
+         || !IsPickInStretch(added[i].species, added[i].stretch, added[i].water))
+            EXPECT_EQ(added[i].species, SPECIES_NONE); // prints the species
+    }
+    VarSet(VAR_MONOTYPE, TYPE_NONE);
+}
+
 TEST("Monotype: DexNav lists the map's picks by habitat")
 {
     u16 picks[MONOTYPE_MAX_MAP_PICKS];
