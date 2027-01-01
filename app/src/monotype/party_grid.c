@@ -15,7 +15,7 @@
 
 static const u8 sWordColors[] = {TEXT_COLOR_TRANSPARENT, TEXT_COLOR_DARK_GRAY, 6}; // as the names: 6 is the card's shadow tint
 
-// Every layout has the cards, the two of a tag battle of half teams too (src/party_menu.c places those).
+// Every layout has the cards, the two of a tag battle of half teams too (MonotypePartyCardCell places those).
 bool32 MonotypePartyGridLayout(u32 layout)
 {
     return layout < PARTY_LAYOUT_COUNT;
@@ -113,4 +113,63 @@ s8 MonotypePartyGridStep(s8 slot, s32 dir, u32 count, bool32 confirm, u32 column
     default:
         return (slot ^ 1) < count ? slot ^ 1 : slot; // no card beside the last of an odd number
     }
+}
+
+// The card (0 to 5, two a row) that a place of the menu stands on: the same number, but in a tag battle of half teams,
+// where your three are the left column and your partner's the right one (GetPartyAndSlotFromPartyMenuId, party_menu.c).
+u32 MonotypePartyCardCell(u32 layout, u32 slot)
+{
+    static const u8 sTag[PARTY_SIZE] = {0, 1, 2, 4, 3, 5};         // 0, 2 and 3 are yours (its own inverse)
+    static const u8 sTagShowcase[PARTY_SIZE] = {0, 2, 4, 1, 3, 5}; // 0 to 2 are yours, 3 to 5 the partner's
+
+    if (slot < PARTY_SIZE && layout == PARTY_LAYOUT_MULTI)
+        return sTag[slot];
+    if (slot < PARTY_SIZE && layout == PARTY_LAYOUT_MULTI_SHOWCASE)
+        return sTagShowcase[slot];
+    return slot;
+}
+
+// A tag battle's cursor: as MonotypePartyGridStep over all six cards, past the places where a team has no Pokémon.
+// taken: a bit for each place of the menu that has one. last: the place the cursor stood on before CANCEL. There is no
+// CONFIRM in a battle.
+s8 MonotypePartyTagStep(s8 slot, s32 dir, u32 taken, u32 last)
+{
+    u32 column = MonotypePartyCardCell(PARTY_LAYOUT_MULTI, last) % 2;
+    s8 next = slot;
+
+    for (u32 i = 0; i < PARTY_SIZE / 2; i++) // a column has three cards
+    {
+        next = MonotypePartyCardCell(PARTY_LAYOUT_MULTI, MonotypePartyGridStep(MonotypePartyCardCell(PARTY_LAYOUT_MULTI, next), dir, PARTY_SIZE, FALSE, column));
+        if (next >= PARTY_SIZE || (taken & (1 << next)))
+            return next;
+    }
+    return slot;
+}
+
+// A card of the right column and its words `right` tiles right of their place, cut off at the screen's edge: the
+// partner's three slide in this way before a tag battle.
+void MonotypePartySlideCard(u32 windowId, u32 right)
+{
+    u32 home = GetWindowAttribute(windowId, WINDOW_TILEMAP_LEFT) - 1;
+    u32 top = GetWindowAttribute(windowId, WINDOW_TILEMAP_TOP);
+    u32 block = GetWindowAttribute(windowId, WINDOW_BASE_BLOCK);
+    u32 palette = GetWindowAttribute(windowId, WINDOW_PALETTE_NUM);
+
+    FillBgTilemapBufferRect(0, 0, home, top, DISPLAY_TILE_WIDTH - home, PARTY_CARD_HEIGHT, 0);
+    FillBgTilemapBufferRect(1, 0, home, top, DISPLAY_TILE_WIDTH - home, PARTY_CARD_HEIGHT, 0);
+    for (u32 column = 0; column < PARTY_CARD_WIDTH && home + right + column < DISPLAY_TILE_WIDTH; column++)
+    {
+        u32 part = (column == 0) ? 0 : (column == PARTY_CARD_WIDTH - 1) ? 2 : 1;
+
+        for (u32 row = 0; row < PARTY_CARD_HEIGHT; row++)
+        {
+            u32 band = (row == 0) ? 0 : (row == PARTY_CARD_HEIGHT - 1) ? 2 : 1;
+
+            FillBgTilemapBufferRect(1, PARTY_CARD_TILE + band * 3 + part, home + right + column, top + row, 1, 1, palette);
+            if (column != 0) // the window has no first column
+                FillBgTilemapBufferRect(0, block + row * (PARTY_CARD_WIDTH - 1) + column - 1, home + right + column, top + row, 1, 1, palette);
+        }
+    }
+    ScheduleBgCopyTilemapToVram(0);
+    ScheduleBgCopyTilemapToVram(1);
 }

@@ -4884,6 +4884,78 @@ TEST("Party grid: a tag battle's two party screens have the cards too")
     EXPECT(MonotypePartyGridLayout(PARTY_LAYOUT_MULTI_SHOWCASE));
 }
 
+// In the battle the places 0, 2 and 3 are yours and 1, 4 and 5 the partner's; before it 0 to 2 are yours.
+TEST("Party grid: in a tag battle your cards are the left column, your partner's the right")
+{
+    u32 tag = 0, showcase = 0;
+    for (u32 slot = 0; slot < PARTY_SIZE; slot++)
+    {
+        u32 cell = MonotypePartyCardCell(PARTY_LAYOUT_MULTI, slot);
+        EXPECT_EQ(cell % 2, slot == 1 || slot == 4 || slot == 5);
+        tag |= 1 << cell;
+        cell = MonotypePartyCardCell(PARTY_LAYOUT_MULTI_SHOWCASE, slot);
+        EXPECT_EQ(cell % 2, slot >= MULTI_PARTY_SIZE);
+        showcase |= 1 << cell;
+        EXPECT_EQ(MonotypePartyCardCell(PARTY_LAYOUT_SINGLE, slot), slot);
+    }
+    EXPECT_EQ(tag, (1 << PARTY_SIZE) - 1); // six places, six cards
+    EXPECT_EQ(showcase, (1 << PARTY_SIZE) - 1);
+    EXPECT_EQ(MonotypePartyCardCell(PARTY_LAYOUT_MULTI, PARTY_SIZE + 1), PARTY_SIZE + 1); // CANCEL
+}
+
+// Every team size of one to three on each side: from each Pokémon and CANCEL, each of them is reached and no other place.
+TEST("Party grid: a tag battle's cursor reaches every Pokemon and never an empty place")
+{
+    static const s8 dirs[] = {PARTY_GRID_UP, PARTY_GRID_DOWN, PARTY_GRID_LEFT, PARTY_GRID_RIGHT};
+    static const u8 sPlaces[2][MULTI_PARTY_SIZE] = {{0, 2, 3}, {1, 4, 5}};
+    const u32 cancel = PARTY_SIZE + 1;
+
+    for (u32 yours = 1; yours <= MULTI_PARTY_SIZE; yours++)
+    {
+        for (u32 theirs = 1; theirs <= MULTI_PARTY_SIZE; theirs++)
+        {
+            u32 taken = 0;
+            for (u32 i = 0; i < yours; i++)
+                taken |= 1 << sPlaces[0][i];
+            for (u32 i = 0; i < theirs; i++)
+                taken |= 1 << sPlaces[1][i];
+            u32 valid = taken | (1 << cancel);
+
+            for (u32 start = 0; start <= cancel; start++)
+            {
+                if (!(valid & (1 << start)))
+                    continue;
+                // A place and the last card the cursor stood on, which CANCEL goes back from.
+                u32 seen[PARTY_SIZE] = {0};
+                u32 reached = 1 << start;
+                seen[start < PARTY_SIZE ? start : 0] = 1 << start;
+                for (u32 round = 0; round < 16; round++)
+                {
+                    for (u32 last = 0; last < PARTY_SIZE; last++)
+                    {
+                        for (u32 slot = 0; slot <= cancel; slot++)
+                        {
+                            for (u32 d = 0; (seen[last] & (1 << slot)) && d < ARRAY_COUNT(dirs); d++)
+                            {
+                                s32 next = MonotypePartyTagStep(slot, dirs[d], taken, last);
+                                EXPECT(next >= 0 && next <= cancel && (valid & (1 << next)));
+                                seen[next < PARTY_SIZE ? next : last] |= 1 << next;
+                                reached |= 1 << next;
+                            }
+                        }
+                    }
+                }
+                EXPECT_EQ(reached, valid);
+            }
+        }
+    }
+    // Your two and the partner's three: down from your second goes to CANCEL, and left of the partner's third is no card.
+    EXPECT_EQ(MonotypePartyTagStep(2, PARTY_GRID_DOWN, 0x37, 2), cancel);
+    EXPECT_EQ(MonotypePartyTagStep(5, PARTY_GRID_LEFT, 0x37, 5), 5);
+    EXPECT_EQ(MonotypePartyTagStep(cancel, PARTY_GRID_UP, 0x37, 0), 2);
+    EXPECT_EQ(MonotypePartyTagStep(cancel, PARTY_GRID_UP, 0x37, 1), 5);
+}
+
 TEST("Party grid: the EXP bar goes from empty to full within a level")
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
