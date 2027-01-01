@@ -2,7 +2,7 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (27)
+## Review (28)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -30,16 +30,16 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-311](open/TLS-311-the-story-check-s-fight-driver-picks-the.md) | tools | engineering | The story check's fight driver picks the next Pokemon when the game asks for one | normal | 1 | normal | **yes** 2027-01-01 | coder-36 | tools.reviewer-26 |
 | [TLS-312](open/TLS-312-the-push-gate-s-table-knows-tests-gfx-ch.md) | tools | engineering | The push gate's table knows tests/gfx_check.py and tests/play/clip.py | normal | 1 | small | **yes** 2027-01-01 | coder-40 | tools.reviewer-21 |
 | [TLS-314](open/TLS-314-a-script-raises-all-trainers-of-a-stretc.md) | tools | engineering | A script raises all trainers of a stretch by a number of levels | normal | 1 | normal | **yes** 2027-01-01 | coder-44 | tools.reviewer-27 |
+| [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 | tools.reviewer-28 |
 | [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 | text.reviewer-12 |
 | [TLS-225](open/TLS-225-at-add-the-files-a-simulator-job-builds.md) | tools | engineering | At `add`, the files a simulator job builds on are looked at | low | 1 | small |  | coder-41 | tools.reviewer-24 |
 | [TLS-254](open/TLS-254-the-documents-check-with-since-a-file-na.md) | tools | engineering | The documents check with `--since`: a file name without a dot, and a path part too long for the disk | low | 1 | small | **yes** 2026-12-31 | coder-32 | tools.reviewer-22 |
 
-## Implementing (2)
+## Implementing (1)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BUG-027](open/BUG-027-two-rematch-teams-send-one-species-twice.md) | bugs | engineering | Two rematch teams send one species twice: Wattson's and Flannery's | normal | 1 | normal | **yes** 2027-01-01 | coder-48 |  |
-| [TLS-319](open/TLS-319-the-seat-probe-passes-a-seat-that-has-no.md) | tools | engineering | The seat probe passes a seat that has no tool search, and says so | normal | 1 | small | **yes** 2027-01-01 | coder-47 |  |
 
 ## Approved (26)
 

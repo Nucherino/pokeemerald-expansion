@@ -194,11 +194,11 @@ Options: `--queue`, `--dry-run`, `--job`, `--slot`, `--reason`, `--session-ended
 
 ```text
 python3 agents/orchestrator/seat_probe.py plan [--json]
-python3 agents/orchestrator/seat_probe.py collect FOLDER --out DIR
+python3 agents/orchestrator/seat_probe.py collect FOLDER --out DIR [--newest SEAT]
 python3 agents/orchestrator/seat_probe.py check DIR
 ```
 
-Options: `--json`, `--out`.
+Options: `--json`, `--out`, `--newest`.
 
 ## `agents/orchestrator/sim_jobs.py`
 
