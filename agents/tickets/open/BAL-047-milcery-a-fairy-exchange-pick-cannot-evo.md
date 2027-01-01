@@ -7,16 +7,16 @@ status: discovered
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-01: The owner, Jan 1, 2027, about 11:15 UTC, asked which of three ways (a Strawberry Sweet sold in the shop beside the other evolution items; Milcery comes from the exchange holding one; Milcery replaced by another Fairy family): 'Sell a Strawberry Sweet in the shop.'
 size: small
 seen: 1
 found_by: balance.reviewer
 evidence: -
 depends_on: -
-paths: -
+paths: app/data/maps/*/scripts.inc, app/data/scripts/*.inc, app/src/data/items.h, tests/unit/monotype/shops.c, docs/DESIGN.md
 assignee: -
 reviewer: -
-tests: -
+tests: make check -j4 TESTS="test/monotype/shops.c"; make check -j4
 tokens: 0
 ---
 
@@ -24,16 +24,22 @@ tokens: 0
 Alcremie needs one of seven Sweets, and no shop, map or script gives one. BAL-037's test (tests/unit/monotype.c, sNoShopEvoItems) excepts the seven Sweets under a comment that says this is not another way. Closing it changes Fairy (a Sweet sold or given, or Milcery replaced), so it is the owner's; whoever fixes it removes the seven entries from the test's list. Found at the review of BAL-037.
 
 ## Expected outcome
-
+A player of the Fairy type who takes Milcery at the exchange can evolve it into Alcremie.
 
 ## Proposed change
-
+A Strawberry Sweet is sold in the shop that sells the other evolution items (where BAL-037 put them), at a price in line with them. The seven Sweets leave the list of exceptions in the test of BAL-037 (sNoShopEvoItems, now in tests/unit/monotype/shops.c) as far as the test then holds: the Strawberry Sweet at least, and the other six only if the test counts one obtainable Sweet as a way for Alcremie.
 
 ## Accepted when
-
+The shop's list holds the Strawberry Sweet; the unit test of shop evolution items passes without excepting it and fails when the item is taken out of the shop again; make check -j4 passes.
 
 ## Decided
 
 
 ## Log
 - 2027-01-01, the orchestrator: section 'What' written.
+- 2027-01-01, the orchestrator: section 'Proposed change' written.
+- 2027-01-01, the orchestrator: section 'Expected outcome' written.
+- 2027-01-01, the orchestrator: section 'Accepted when' written.
+- 2027-01-01, the orchestrator: paths set to 'app/data/maps/*/scripts.inc, app/data/scripts/*.inc, app/src/data/items.h, tests/unit/monotype/shops.c, docs/DESIGN.md' (it was '-').
+- 2027-01-01, the orchestrator: tests set to 'make check -j4 TESTS="test/monotype/shops.c"; make check -j4' (it was '-').
+- 2027-01-01, orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, about 11:15 UTC, asked which of three ways (a Strawberry Sweet sold in the shop beside the other evolution items; Milcery comes from the exchange holding one; Milcery replaced by another Fairy family): 'Sell a Strawberry Sweet in the shop.'"

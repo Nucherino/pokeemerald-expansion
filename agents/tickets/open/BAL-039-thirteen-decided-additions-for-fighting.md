@@ -3,7 +3,7 @@ id: BAL-039
 team: balance
 owner_team: balance
 title: Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy
-status: proposed
+status: approved
 resume: -
 priority: high
 needs_owner: yes
@@ -42,3 +42,4 @@ Each of the nine retyped lines has its new type on every stage and form, the exc
 - 2027-01-01, orchestrator: the owner's yes taken back: "2026-12-31: The owner, Dec 31, 2026: 'You can second types on catchable species. Also the nine retypes and four free additions.' The four additions without a retype and the nine retypes of species nobody catches are this ticket's thirteen.". Reason: The owner, Jan 1, 2027, asked 'May I change that one path entry, from tests/unit/monotype.c to tests/unit/monotype/, on the tickets that carry your yes?': 'Yes you may change the path entry'. The test file was split by area (TLS-306); nothing else of the ticket changes, and the yes is recorded again with its own day and words.
 - 2027-01-01, the orchestrator: paths set to 'app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md' (it was 'app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype.c, tests/unit/battle, docs/DESIGN.md').
 - 2027-01-01, orchestrator: the owner's yes of 2026-12-31 recorded: "The owner, Dec 31, 2026: 'You can second types on catchable species. Also the nine retypes and four free additions.' The four additions without a retype and the nine retypes of species nobody catches are this ticket's thirteen."
+- 2027-01-01, the orchestrator: proposed to approved.
