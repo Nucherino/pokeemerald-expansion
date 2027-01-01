@@ -15,8 +15,8 @@ In `unit/monotype/` each area has its file: `rules.c` (the type rule and the tab
 moves), `wild.c` (wild picks, levels, DexNav), `shops.c` (shops, evolution items, Bag, Hyper Training), `sim.c` and
 `sim_levers.c` (the balance simulator), `bosses.c` (boss teams), `boss_talk.c` (lines around a fight, who is remembered),
 `mentor.c`, `story.c` (Next Step, Field Moves, gates), `quests.c` (quest log, totem den), `exchange.c` (exchange, gifts,
-in-game trades), `trials.c` (trials, practice fight), `screens.c` (party grid, colours, menus) and `feel.c` (battle feel and animation). A new area
-gets a new file; `monotype_test.h` holds the includes and the helpers that more than one file uses.
+in-game trades), `trials.c` (trials, practice fight), `screens.c` (party grid, colours, menus), `feel.c` (battle feel and animation) and
+`items.c` (held items and rules that go by a Pokémon's type, for retyped species). A new area gets a new file; `monotype_test.h` holds the includes and the helpers that more than one file uses.
 
 ## tests/play
 
