@@ -3,7 +3,7 @@ id: BAL-037
 team: balance
 owner_team: balance
 title: Two wild picks of three types cannot reach their last form: Galarian Slowpoke and the counterfeit Poltchageist
-status: implementing
+status: testing
 resume: -
 priority: normal
 needs_owner: yes
@@ -56,3 +56,5 @@ A unit test finds, for every wild, starter, exchange and legendary pick whose ev
 - 2026-12-31, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner's list of Dec 31, 2026 in reply to 'How much of the improvements may I build?': ANI-036 ANI-037 UI-033 TXT-038 BAL-037 BAL-035 BAL-036 TXT-039 DOC-062 TXT-042 TXT-043 DOC-064. And the owner's words of the same evening to the question whether the ticket may also change the item table: 'Yes BAL can change app/src/data/items.h.'"
 - 2026-12-31, orchestrator: proposed to approved.
 - 2026-12-31, orchestrator: approved to implementing.
+- 2027-01-01, coder-3: second commit d5ce55e9 on 1aa4834d: the three lines in app/src/data/items.h, on the owner's word. make -j4 ok; Monotype tests 153 of 153; make check 5835 of 6273 passed, 0 failed (393 to do, 18 known failing, 18 assumptions failed); check_sets exit 0; docs_check and tools_check clean. The new test failed before (8 found) and passes; the Badge-gate test passes. Teams that change: none, the 144 cells run again with the patch are the same.
+- 2027-01-01, orchestrator: implementing to testing.
