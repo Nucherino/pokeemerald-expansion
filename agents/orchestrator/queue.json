@@ -2482,6 +2482,171 @@
    "assigned": "2027-01-01T14:16:25Z",
    "started": "2027-01-01T14:17:01Z",
    "heartbeat": "2027-01-01T14:17:01Z"
+  },
+  {
+   "id": "story-1-of-5-7ea5e8ec-2432a07f",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "7ea5e8ec011722b6cbbe7de7b248319057b95c96",
+   "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "2432a07fd6262f31a640c36f580f1a417f1f1da3",
+    "--only",
+    "story",
+    "--part",
+    "1/5"
+   ],
+   "key": "gate-part story 1/5 of 7ea5e8ec011722b6cbbe7de7b248319057b95c96 from 2432a07fd6262f31a640c36f580f1a417f1f1da3",
+   "pin_slot": 6,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
+    "digest": "e0c6346b2d49138ac6a14720507cbfcf9b8f9132e9d0f097cd3397514ffdb6bf"
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 6,
+   "added": "2027-01-01T14:58:09Z",
+   "history": [
+    "2027-01-01T14:58:09Z queued",
+    "2027-01-01T14:58:09Z assigned to slot 6"
+   ],
+   "assigned": "2027-01-01T14:58:09Z"
+  },
+  {
+   "id": "story-2-of-5-7ea5e8ec-2432a07f",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "7ea5e8ec011722b6cbbe7de7b248319057b95c96",
+   "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "2432a07fd6262f31a640c36f580f1a417f1f1da3",
+    "--only",
+    "story",
+    "--part",
+    "2/5"
+   ],
+   "key": "gate-part story 2/5 of 7ea5e8ec011722b6cbbe7de7b248319057b95c96 from 2432a07fd6262f31a640c36f580f1a417f1f1da3",
+   "pin_slot": 7,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
+    "digest": "6d3c5b0e0c63c3bee3f4f3edbab7da328464c49284528b57ab974dfcd82d1292"
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 7,
+   "added": "2027-01-01T14:58:09Z",
+   "history": [
+    "2027-01-01T14:58:09Z queued",
+    "2027-01-01T14:58:09Z assigned to slot 7"
+   ],
+   "assigned": "2027-01-01T14:58:09Z"
+  },
+  {
+   "id": "story-3-of-5-7ea5e8ec-2432a07f",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "7ea5e8ec011722b6cbbe7de7b248319057b95c96",
+   "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "2432a07fd6262f31a640c36f580f1a417f1f1da3",
+    "--only",
+    "story",
+    "--part",
+    "3/5"
+   ],
+   "key": "gate-part story 3/5 of 7ea5e8ec011722b6cbbe7de7b248319057b95c96 from 2432a07fd6262f31a640c36f580f1a417f1f1da3",
+   "pin_slot": 8,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
+    "digest": "ff4e2d17beb3d26a28e9682a910b21516629c101569e0e18217d7755a76f05f4"
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 8,
+   "added": "2027-01-01T14:58:09Z",
+   "history": [
+    "2027-01-01T14:58:09Z queued",
+    "2027-01-01T14:58:09Z assigned to slot 8"
+   ],
+   "assigned": "2027-01-01T14:58:09Z"
+  },
+  {
+   "id": "story-4-of-5-7ea5e8ec-2432a07f",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "7ea5e8ec011722b6cbbe7de7b248319057b95c96",
+   "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "2432a07fd6262f31a640c36f580f1a417f1f1da3",
+    "--only",
+    "story",
+    "--part",
+    "4/5"
+   ],
+   "key": "gate-part story 4/5 of 7ea5e8ec011722b6cbbe7de7b248319057b95c96 from 2432a07fd6262f31a640c36f580f1a417f1f1da3",
+   "pin_slot": 9,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
+    "digest": "06ef6a6c7ac6a323198b72159eeb2d2496616d3158b7b83d0d4a837ca090dff4"
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 9,
+   "added": "2027-01-01T14:58:09Z",
+   "history": [
+    "2027-01-01T14:58:09Z queued",
+    "2027-01-01T14:58:09Z assigned to slot 9"
+   ],
+   "assigned": "2027-01-01T14:58:09Z"
+  },
+  {
+   "id": "story-5-of-5-7ea5e8ec-2432a07f",
+   "kind": "gate-part",
+   "where": "pool",
+   "commit": "7ea5e8ec011722b6cbbe7de7b248319057b95c96",
+   "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+   "command": [
+    "python3",
+    "agents/orchestrator/pre_push.py",
+    "--base",
+    "2432a07fd6262f31a640c36f580f1a417f1f1da3",
+    "--only",
+    "story",
+    "--part",
+    "5/5"
+   ],
+   "key": "gate-part story 5/5 of 7ea5e8ec011722b6cbbe7de7b248319057b95c96 from 2432a07fd6262f31a640c36f580f1a417f1f1da3",
+   "pin_slot": 10,
+   "owner_yes": {
+    "date": "2026-12-30",
+    "words": "Keep it, and run it in parts on check machines. Record this as always bring a yes from me, I would always want long runs split like this where possible. [The owner's own words, Dec 30, 2026, 20:09 UTC.] Heavily recommended: splitting. Whenever a run is long (a check, a simulator job, a player round) I split it across up to five cloud machines without asking again, with no end day. Checks start freely. [The option the owner chose at 20:14 UTC.]",
+    "digest": "622c932cfaa3fa56dee0bec16da5d3b231ed1d2c86ffd31e710961204f78e126"
+   },
+   "state": "assigned",
+   "tries": 0,
+   "slot": 10,
+   "added": "2027-01-01T14:58:09Z",
+   "history": [
+    "2027-01-01T14:58:09Z queued",
+    "2027-01-01T14:58:09Z assigned to slot 10"
+   ],
+   "assigned": "2027-01-01T14:58:09Z"
   }
  ]
 }
