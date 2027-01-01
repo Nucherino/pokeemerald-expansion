@@ -3,7 +3,7 @@ id: TLS-306
 team: tools
 owner_team: engineering
 title: The unit-test file of the hack is split by area, so that tickets stop sharing it
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: -
 depends_on: -
 paths: tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py
-assignee: -
+assignee: coder-10
 reviewer: -
 tests: make -j4; make check -j4 with the list of test names before and after compared; python3 tests/docs_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -47,3 +47,5 @@ make check -j4 runs exactly the tests it ran before the split: the same count of
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: paths set to 'tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py' (it was 'tests/unit/, tests/README.md, docs/WORKFLOWS.md, docs/ARCHITECTURE.md, app/README.md, CLAUDE.md, agents/config/test-routing.yaml, app/Makefile, tests/tools_check.py, tests/docs_check.py').
 - 2027-01-01, orchestrator: paths made shorter so that TLS-307 can be built beside it: docs/WORKFLOWS.md, CLAUDE.md, the routing table and tests/tools_check.py are left out (the guard already names tests/unit/**). The lines in documents outside the paths that name the file are written by the orchestrator at the merge.
+- 2027-01-01, the orchestrator: assignee set to 'coder-10' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
