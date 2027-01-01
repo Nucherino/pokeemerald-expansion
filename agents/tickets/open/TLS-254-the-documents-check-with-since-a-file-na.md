@@ -3,7 +3,7 @@ id: TLS-254
 team: tools
 owner_team: engineering
 title: The documents check with `--since`: a file name without a dot, and a path part too long for the disk
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: read and tried by the orchestrator (Dec 31) after notes of the reviews
 depends_on: -
 paths: tests/docs_check.py, tests/tools_check.py
 assignee: coder-32
-reviewer: -
+reviewer: tools.reviewer-22
 tests: python3 tests/tools_check.py DocumentsSince; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -50,3 +50,8 @@ names that are a tracked file's whole name and appear in backticks); the path te
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
 - 2027-01-01, the orchestrator: assignee set to 'coder-32' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-32: Built on a machine (slot 6, from 62c5bd18, 7 minutes; published 17:53 UTC, taken in at 19:15 because the orchestrator misread its branch as not yet published). tests/docs_check.py --since follows a unique tracked name without a dot, and a name too long for the disk is one line on stderr naming the document and line, after which the list goes on. Narrower than the ticket's words on purpose: a dotless name counts only when it is all its code span or fenced line holds. Two tests added; the new tests fail on the old script; tools_check 266 OK, 3 skipped; docs_check clean.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-22' (it was '-').
+- 2027-01-01, tools.reviewer-22: verdict accept for commit a5d17bd8cf92dc15a16c56f43b32a54216c874d3: Review on the machine at ae41c63b: accept, no fix round. Open, none must-fix: a dotless name beside other words is not followed (asserted by the new test and said in the script's description); agents/teams/docs.md step 4 does not name this limit; the plain check without --since still stops with a traceback on an over-long name, as before; the stderr line does not say which word was too long.
+- 2027-01-01, the orchestrator: testing to review.

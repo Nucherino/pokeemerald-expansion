@@ -3,7 +3,7 @@ id: TLS-181
 team: tools
 owner_team: engineering
 title: The seats that only read are given a list of tools, and it is shown that each still does its work
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 10 and 
 depends_on: TLS-135
 paths: .claude/agents/, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
 assignee: coder-35
-reviewer: -
+reviewer: tools.reviewer-23
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py
 tokens: 0
 ---
@@ -65,3 +65,8 @@ With A or B the settings check gains a rule: a reading seat's role file has a `t
 - 2026-12-31, orchestrator: For whoever builds this, from the second rehearsal of the next session's start (Dec 31, at 5a12dded): the reviewers and QA of a proposal round do research of their own as well (the owner's draft: 'Reviewers and QA must independently research alternatives and a different community perspective'), so the lists of code-reviewer, qa-release, doc-keeper, analyst, artist and team-lead all hold WebSearch, WebFetch and ToolSearch (the tool search loads the first two where they are not offered at once). Shown by one real search and one page read in each of these seats' own start, not by the list alone.
 - 2027-01-01, the orchestrator: assignee set to 'coder-35' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-35: Built on a machine (slot 9, from 62c5bd18, 12 minutes; published 17:57 UTC, taken in at 19:15). Each of the seven role files of seats that do not build (analyst, artist, code-reviewer, doc-keeper, inspector, qa-release, team-lead) has a tools line; coder and senior-coder have none. check_config.py has a new rule, tool_lists. Only artist and doc-keeper have Edit and Write; the inspector has Read, Glob and ToolSearch alone; code-reviewer and qa-release also Monitor and TaskStop; no list holds a connector or the emulator's server. test_check_config 100 OK (23 new tests fail without the change); test_seat_probe 55 OK. NOT DONE: the ticket's proof, starting each reading seat once from the owner's own session and running seat_probe.py check on the answers. The reference page seats-and-models.md remade at the merge.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-23' (it was '-').
+- 2027-01-01, tools.reviewer-23: verdict accept for commit 026e15f448a9b1e56179afa3d9a6f200fa282f0d: Review on the machine at 04bfcb65: accept after one fix round (must-fix, fixed: a reviewer started in a session begun before the line was added was offered tools outside its list; resumed, it was held to it; the guide records this). Open, none must-fix: seat_probe.py may fail the inspector, which has no loadable tools (read from the code, not run); tool_lists does not fault 'tools: ~' and the like without PyYAML, and lets any name pass; agents/teams/README.md could say the resumed reviewer was held to its list.
+- 2027-01-01, the orchestrator: testing to review.
