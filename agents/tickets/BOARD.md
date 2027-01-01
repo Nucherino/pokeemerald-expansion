@@ -2,13 +2,14 @@
 
 Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** marks tickets that need the owner's yes; a day beside it says the yes is recorded.
 
-## Review (17)
+## Review (18)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 | coder-42 | balance.reviewer-30 |
 | [TLS-315](open/TLS-315-the-style-kit-a-script-measures-the-game.md) | tools | engineering | The style kit: a script measures the game's own people pictures, scores a new one against them and lays out its sheets | high | 1 | hard |  | senior-coder-6 | tools.reviewer-25 |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 | coder-33 | tools.reviewer-17 |
+| [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 | balance.reviewer-31 |
 | [DOC-068](open/DOC-068-the-documents-catch-up-with-the-tools-bu.md) | docs | documentation | The documents catch up with the tools built on Jan 1: the reviews' open notes | normal | 1 | small |  | docs.keeper-7 | docs.reviewer-9 |
 | [TLS-161](open/TLS-161-a-check-redraws-each-generated-screen-an.md) | tools | art | A check redraws each generated screen and compares it with the file in the game | normal | 1 | normal |  | coder-26 | tools.reviewer-20 |
 | [TLS-181](open/TLS-181-the-seats-that-only-read-are-given-a-lis.md) | tools | engineering | The seats that only read are given a list of tools, and it is shown that each still does its work | normal | 1 | small | **yes** 2026-12-30 | coder-35 | tools.reviewer-23 |
@@ -28,9 +29,9 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
-| [BAL-050](open/BAL-050-a-retyped-pokemon-learns-the-tms-and-hms.md) | balance | balance | A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it | normal | 1 | small | **yes** 2027-01-01 | coder-45 |  |
+| [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 | coder-46 |  |
 
-## Approved (36)
+## Approved (35)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -60,7 +61,6 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-242](open/TLS-242-the-push-gate-s-script-has-a-word-that-a.md) | tools | engineering | The push gate's script has a word that asks for every check | normal | 1 | small |  |  |  |
 | [TLS-305](open/TLS-305-the-reach-test-counts-a-sold-held-item-o.md) | tools | engineering | The reach test counts a sold held item on a trade evolution as a way | normal | 1 | small |  |  |  |
 | [TLS-313](open/TLS-313-the-players-tools-and-the-play-checks-re.md) | tools | engineering | The players' tools and the play checks read the Badges from the built game | normal | 1 | normal | **yes** 2027-01-01 |  |  |
-| [TXT-046](open/TXT-046-the-oldale-mentor-s-box-for-ground-names.md) | text | player-experience | The Oldale mentor's box for Ground names the moves the new advice gives | normal | 1 | small | **yes** 2027-01-01 |  |  |
 | [TLS-197](open/TLS-197-the-interviewers-cost-rows-record-the-ti.md) | tools | engineering | The interviewers' cost rows record the time in UTC | low | 2 | small |  |  |  |
 | [TLS-136](open/TLS-136-the-simulator-s-worker-gives-up-after-fa.md) | tools | engineering | The simulator's worker gives up after failures in a row | low | 1 | small | **yes** 2026-12-30 |  |  |
 | [TLS-221](open/TLS-221-the-settings-check-a-binary-tag-written.md) | tools | engineering | The settings check: a binary tag written with a percent escape, and ways to hide the folder rule's paragraph | low | 1 | small |  |  |  |

@@ -3,7 +3,7 @@ id: TXT-046
 team: text
 owner_team: player-experience
 title: The Oldale mentor's box for Ground names the moves the new advice gives
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: orchestrator
 evidence: -
 depends_on: -
 paths: app/dev_scripts/monotype_mentor_text.py, app/dev_scripts/monotype_gym_advice.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/dialogue/, tests/unit/monotype/
-assignee: -
+assignee: coder-46
 reviewer: -
 tests: make check -j4 TESTS="Monotype"
 tokens: 0
@@ -46,3 +46,5 @@ The mentor script's own assertion (box against advice) passes without an excepti
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes update Mays advice [the owner's own words, Jan 1, 2027, about 18:00 UTC, in answer to: 'May the Oldale mentor's box for Ground change to match the new advice (for example "METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both."), or does it stay as it is?']"
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: assignee set to 'coder-46' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

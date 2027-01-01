@@ -3,7 +3,7 @@ id: BAL-050
 team: balance
 owner_team: balance
 title: A retyped Pokemon learns the TMs and HMs of its new type, and items that go by the holder's type work for it
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: app/src/data/pokemon/all_learnables.json, app/src/data/pokemon/special_movesets.json, app/src/monotype/, tests/unit/monotype/, docs/DESIGN.md
 assignee: coder-45
-reviewer: -
+reviewer: balance.reviewer-31
 tests: make check -j4 TESTS="Monotype"
 tokens: 0
 ---
@@ -51,3 +51,8 @@ For every retyped species a test shows it can be taught the TMs and HMs of its n
 - 2027-01-01, the orchestrator: assignee set to 'coder-45' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
 - 2027-01-01, coder-45: Step 2 built on a machine (slot 1, from a93f8e40, 16 minutes) and merged into the session branch at 296d604c. 177 additions in all_learnables.json: the list's 187 less 10 Dragon Dance rows (Ekans, Arbok, Eelektrik, Eelektross, Aron, Lairon, Aggron, Dondozo, Clauncher, Clawitzer; Tynamo had none in the list). Draco Meteor is in; Lapras and Tropius keep Dragon Dance. The list agrees with the game at the start commit in every type and entry. By learnset: the new Dragons get Breaking Swipe, Dragon Claw, Dragon Pulse, Outrage, Draco Meteor (each where the list names it); the new Steels Iron Head, Flash Cannon, Heavy Slam, Metal Claw; the new Ice types Snowscape, Ice Fang, Icy Wind, Ice Beam, Blizzard, Icicle Crash, Ice Punch; the new Fire types Flame Charge, Will-O-Wisp, Overheat; the new Electric types Volt Switch, Electric Terrain, Wild Charge, Thunder; the new Bug types Struggle Bug, Bug Bite, Bug Buzz; Cherubi Play Rough and Misty Terrain (the whole list by species is in agents/results/builds/BAL-050.from-a93f8e40.json). monotype_gym_tms.py changed gym_tms.h (spare TMs only: Fighting Gym 8, Electric 4 and 5, Psychic 8, Ice 6, Dark 8); the exchange script changed nothing. No item or rule needed a code change. New: tests/unit/monotype/items.c (6 tests), a move test in rules.c, a paragraph in docs/DESIGN.md. make check TESTS=Monotype: 180 of 180. Not run: the whole make check, the story check.
+- 2027-01-01, coder-45: Fix round built on the machine (one commit, tests only, moved onto d7332b7d; 29 minutes) and merged: three tests in tests/unit/monotype/items.c: a sandstorm does not hurt Falinks; a Net Ball gets its bonus on Zangoose (and on Krabby as before); Porygon, Klink and Elgyem cannot be paralysed. Each fails with the old types put back. make check TESTS=Monotype: 183 of 183; items.c 9 of 9. No Net Ball case for Fomantis. To know: the machine could not publish the fix round over its own first report and waited from 21:01 to 21:44 UTC for the orchestrator's answer.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-31' (it was '-').
+- 2027-01-01, balance.reviewer-31: verdict accept for commit 0bb479995b4098e9a811b9cb3facde378a9e7b1e: Review on the machine: fix at 606703fc with no must-fix (should fix: tests for sandstorm, Net Ball and paralysis on retyped lines), then accept at b7f79cb5 after the fix round. Open, none must-fix: the move test checks only the added moves; the item tests guard the behaviour and also pass at the start commit, where the types were already changed; rival and Wally teams draw TMs from these lists, unmeasured; a comment in items.c about Glare and the type chart is inexact.
+- 2027-01-01, the orchestrator: testing to review.
