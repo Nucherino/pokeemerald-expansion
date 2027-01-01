@@ -3,7 +3,7 @@ id: TLS-310
 team: tools
 owner_team: engineering
 title: The pool of check and builder machines holds ten at once, on the owner's word
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/build_parts.py, agents/orchestrator/check_config.py, agents/orchestrator/reference.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_build_parts.py, agents/orchestrator/tests/test_check_config.py, agents/orchestrator/tests/test_reference.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/BUILDER.md, agents/orchestrator/CHECKER.md, CLAUDE.md, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/, agents/README.md, agents/orchestrator/tests/test_locks.py, docs/learn/
 assignee: coder-15
-reviewer: -
+reviewer: tools.reviewer-6
 tests: python3 agents/orchestrator/check_config.py; cd agents/orchestrator/tests && python3 -m unittest discover; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -62,3 +62,6 @@ python3 agents/orchestrator/check_config.py reports 0 faults; the whole folder o
 - 2027-01-01, the orchestrator: approved to implementing.
 - 2027-01-01, coder-15: Built on branch t/TLS-310 (88c3c4c4, after a merge of the session branch): both numbers of the settings are 10, the owner's new words stand beside the earlier ones, which are unchanged; CLAUDE.md, agents/teams/README.md, docs/WORKFLOWS.md, six pages of docs/ops and two of docs/learn say ten; test_build_parts.py and test_scheduler.py show ten held and the eleventh held, builders and checks together; test_locks.py's pinned number is ten. check_config 0 faults; docs_check clean; reference pages 0 differ; the whole folder of the orchestrator's tests: 1002 tests, OK.
 - 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-6' (it was '-').
+- 2027-01-01, tools.reviewer-6: verdict accept for commit 88c3c4c47c77dd2c34eea787e2daf63f906589fb: Review of 3c147f05 and 88c3c4c4: accept, no must-fix. Both numbers are 10 and nothing else of the settings moved (pool.slots, test_slots, marks, end days, kinds, the story check's five parts); the earlier quotes are unchanged and the new words match the owner_yes; no five-slot limit in code or hook, and the branch patterns take two digits; only the pool's sentences of CLAUDE.md changed; no test loosened; with the number at 5 or 11 the new tests fail. Notes: the owner's words name no number, ten is the orchestrator's choice and the entries say so; if the two numbers differ the smaller holds, and only one test asks that they agree; one lock test failed once under load and passed on the second run (a process-timing test of TLS-248).
+- 2027-01-01, the orchestrator: testing to review.
