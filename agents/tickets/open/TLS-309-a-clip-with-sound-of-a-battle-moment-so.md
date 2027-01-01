@@ -3,7 +3,7 @@ id: TLS-309
 team: tools
 owner_team: engineering
 title: A clip with sound of a battle moment, so the owner can hear a change
-status: testing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -52,3 +52,4 @@ The command writes a clip of the player's critical hit, one of a critical hit th
 - 2027-01-01, the orchestrator: implementing to testing.
 - 2027-01-01, tools.reviewer-4: verdict accept for commit b3ccc19b6d6ae1a0ad42c6b87db45b01a4784253: Review of b3ccc19b: accept, no must-fix. Inside its paths; merges cleanly; the emulator lock is the usual one; no argument reaches a shell unquoted; the 5 clip tests pass. Not must-fix: a bad --out (no extension, a folder, ffmpeg missing) is found only after filming and the film is lost: check it first; a stop by signal leaves the temp folder and a display process behind (the display's from the shared play server, so other play tools share it); cut() can take out real silence with loud edges; filming itself and anim_sheet's item and HP have no test. For the merge: clip.py beside anim_sheet.py in the three lists of agents/config/test-routing.yaml.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-4' (it was '-').
+- 2027-01-01, the orchestrator: testing to review.

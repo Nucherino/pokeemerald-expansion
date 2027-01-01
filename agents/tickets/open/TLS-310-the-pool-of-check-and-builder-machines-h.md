@@ -3,7 +3,7 @@ id: TLS-310
 team: tools
 owner_team: engineering
 title: The pool of check and builder machines holds ten at once, on the owner's word
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -53,3 +53,4 @@ python3 agents/orchestrator/check_config.py reports 0 faults; the whole folder o
 - 2027-01-01, the orchestrator: paths set to 'agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/build_parts.py, agents/orchestrator/check_config.py, agents/orchestrator/reference.py, agents/orchestrator/tests/test_scheduler.py, agents/orchestrator/tests/test_build_parts.py, agents/orchestrator/tests/test_check_config.py, agents/orchestrator/tests/test_reference.py, agents/orchestrator/tests/test_run_job.py, agents/orchestrator/tests/test_gate_parts.py, agents/orchestrator/BUILDER.md, agents/orchestrator/CHECKER.md, CLAUDE.md, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/, agents/README.md' (it was 'agents/config/resources.yaml, agents/orchestrator/job_auth.py, agents/orchestrator/scheduler.py, agents/orchestrator/build_parts.py, agents/orchestrator/check_config.py, agents/orchestrator/reference.py, agents/orchestrator/tests/, agents/orchestrator/BUILDER.md, agents/orchestrator/CHECKER.md, CLAUDE.md, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/, agents/README.md').
 - 2027-01-01, orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side: 'You have free rein to as manyVMs as you need'. The orchestrator then told the owner it would raise the pool from five to ten through a ticket."
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: approved to implementing.
