@@ -1,0 +1,88 @@
+{
+ "ticket": "TLS-319",
+ "slot": 2,
+ "from": "48b15ac5e885e6f060a3233175e288efbb470197",
+ "commit": "d4bbaf1685dd7a66f7f5fcebef5bbe1436f09bb2",
+ "summary": "AT THE MERGE: run python3 agents/orchestrator/reference.py and commit docs/ops/reference/commands.md with it (outside the ticket's paths). The new --newest option changes that page, and test_reference.py fails 1 of 48 until it is remade.\nA seat with no tool search (no call of it, nothing to load later, no search on the runtime's list of offered tools, an answer that reads and names none) now passes and the result says 'no tool search'. A seat that had it and made no call stays a fault; collect --newest SEAT judges the agent started last (by the transcripts' times). What an earlier one showed of the withheld tools still fails the seat, and one that showed a tool search leaves the newest no pass without one. A withheld name on the runtime's list of offered tools now fails any seat. The inspector's role file is unchanged (a change there would also change a reference page); the teams guide says why it gets no search, as the likely reason and not a proven one.\nTo know: the stored Jan 1 result holds no list of offered tools, so the inspector passes there on its answer and the missing list of loadable tools. Where a transcript holds no such list, a seat's own answer and the missing loadable list are all there is to go by.",
+ "checks": [
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_seat_probe.py",
+   "exit_code": 0,
+   "result": "Ran 70 tests ... OK"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "0 faults on every line"
+  },
+  {
+   "command": "python3 agents/orchestrator/seat_probe.py check agents/work/ideas-1/probe-jan01",
+   "exit_code": 1,
+   "result": "art.visual-qa: passes, no tool search; documentation-routine the one fault; 24 of 25 planned seats pass, 1 faults (what the ticket asks for)"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_seat_probe.py, with the script of 48b15ac5 (at 72f51771)",
+   "exit_code": 1,
+   "result": "Ran 68 tests: FAILED (failures=4, errors=22)"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "243 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 agents/orchestrator/reference.py --check",
+   "exit_code": 1,
+   "result": "6 reference pages checked, 1 differ: docs/ops/reference/commands.md"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_reference.py (at 72f51771)",
+   "exit_code": 1,
+   "result": "Ran 48 tests: FAILED (failures=1), test_the_repository: the same page"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_check_config.py (at 72f51771)",
+   "exit_code": 0,
+   "result": "Ran 100 tests ... OK"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "d4bbaf1685dd7a66f7f5fcebef5bbe1436f09bb2",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "--newest could pass a seat whose earlier agent showed it had the tool search and made no call (seat_probe.py)",
+    "must_fix": true,
+    "fixed": true
+   },
+   {
+    "finding": "docs/WORKFLOWS.md, the --newest paragraph: 'in its answer or its words' and 'among the names it said' promise more than the code does; words beside a call or after a hand-back are not judged",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "an earlier agent whose only sign is prose spelled 'the Tool Search tool' is not recognised; a real seat with the search would also show its list of loadable tools",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "an earlier answer in words such as 'no ToolSearch' counts as showing the search, so asking that seat again cannot clear it (errs on the safe side)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "the header of the generated README leaves the list of offered tools out of its definition of 'no tool search'",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "a seat with nothing loadable passes with callable ['SubagentHandback'] or ['None'], or with an empty list of offered tools beside an answer naming Read and Glob",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "docs/ops/reference/commands.md not remade (outside the paths). Not run: the whole folder of the orchestrator's tests, make check, the emulator. collect was not run on the Jan 1 transcripts (not in the repository); no seat or probe was started, so the routine doc-keeper has not been asked again. The review's notes above that are not must-fix were not worked on.",
+ "minutes": 13
+}
