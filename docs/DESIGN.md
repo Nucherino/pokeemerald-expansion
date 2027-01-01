@@ -84,6 +84,10 @@ the game still waits for the owner's yes.
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
   has 33 families). Each has moves of its new type by level, as the STAB rule asks.
+- **A second Fire type for two lines** (owner, Jan 1, 2027, for variety): Cubone and Marowak Ground/Fire (Flame Wheel
+  14, Fire Punch 34), Snubbull and Granbull Fairy/Fire (Fire Punch 30; Fire Fang from level 1). Alolan Marowak keeps
+  Fire/Ghost and stays on Fire's exchange list beside Cubone, which Hoenn cannot evolve into it (`KEPT` in
+  `app/dev_scripts/monotype_exchange.py`).
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.

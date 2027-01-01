@@ -30,6 +30,8 @@ NAMES = {"ROTOM_HEAT": "Heat Rotom", "ROTOM_WASH": "Wash Rotom", "ROTOM_FROST": 
          "TAUROS_PALDEA_AQUA": "Aqua Tauros", "BASCULIN_WHITE_STRIPED": "White Basculin", "ORICORIO_POM_POM": "Pom-Pom Oricorio",
          "ORICORIO_PAU": "Pa'u Oricorio", "ORICORIO_SENSU": "Sensu Oricorio", "ORICORIO_BAILE": "Baile Oricorio"}
 OWN_LINES = {"BASCULIN_WHITE_STRIPED"}  # same types as another form, but it evolves
+# (type, species) listed although the one before it has the type: Hoenn cannot evolve Cubone into Alolan Marowak (BAL-045)
+KEPT = {("FIRE", "MAROWAK_ALOLA")}
 CAPS = [13, 18, 23, 29, 30, 34, 41, 45, 59]  # GetTeamWildLevel's, by Badge
 
 # the type tables, and monotype.c for the late finals
@@ -145,7 +147,8 @@ def lines(kind: str) -> list:
     """(badge, species) of every line of the type, soonest first and in the Pokédex's order."""
     wild, seen, found = wild_stretches(kind), set(), []
     for name, mon in DEX.items():
-        if mon["special"] or SKIP.search(name) or kind not in mon["types"] or (name in before and kind in DEX[before[name][0]]["types"]):
+        later = name in before and kind in DEX[before[name][0]]["types"] and (kind, name) not in KEPT
+        if mon["special"] or SKIP.search(name) or kind not in mon["types"] or later:
             continue
         key = name if name in OWN_LINES else (mon["nat"], tuple(sorted(set(mon["types"]))))
         if key not in seen:

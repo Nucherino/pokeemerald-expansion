@@ -169,6 +169,35 @@ TEST("Monotype: every segment pick and rare keeps its type, and every segment ha
     }
 }
 
+// The second types given for variety, every stage of a line named: it has the type and learns two attacks of it by level.
+TEST("Monotype: every second type holds on every stage, with two attacks of it")
+{
+    static const struct { enum Species species; enum Type type; } stages[] =
+    {
+        {SPECIES_CUBONE, TYPE_FIRE}, {SPECIES_MAROWAK, TYPE_FIRE},
+        {SPECIES_SNUBBULL, TYPE_FIRE}, {SPECIES_GRANBULL, TYPE_FIRE},
+    };
+
+    for (u32 i = 0; i < ARRAY_COUNT(stages); i++)
+    {
+        const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(stages[i].species);
+        enum Move first = MOVE_NONE;
+        bool32 second = FALSE;
+
+        for (u32 j = 0; learnset[j].move != LEVEL_UP_MOVE_END; j++)
+        {
+            if (!IsStabAttack(learnset[j].move, stages[i].type, 1))
+                continue;
+            if (first == MOVE_NONE)
+                first = learnset[j].move;
+            else if (learnset[j].move != first)
+                second = TRUE;
+        }
+        if (!HasType(stages[i].species, stages[i].type) || !second)
+            EXPECT_EQ(stages[i].species, SPECIES_NONE); // prints the species
+    }
+}
+
 TEST("No monotype starter is an early wild mon")
 {
     for (enum Type starterType = TYPE_NONE + 1; starterType < NUMBER_OF_MON_TYPES; starterType++)
