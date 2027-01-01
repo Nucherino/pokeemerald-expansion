@@ -344,6 +344,11 @@ the game still waits for the owner's yes.
 - **The trainers inside the Gyms** (about 890 played fights, none lost) stand two to five levels under their Leader's ace instead of
   five to sixteen, evolved where the level says so: 8 or 9, 13 or 14, 21, 27 to 29, 30, 34 to 37, 44 or 45, 47 to 50. No trainer was taken out.
 - **Wattson against Grass, Dragon and Ground**: Manectric and Electrike bring Bite, Fire Fang and Ice Fang (`sMonotypeSwaps`).
+  The first fight only: his rematch lists no spares, and against those types it sends Lanturn, Emolga, Ampharos, Raichu,
+  Electivire and Manectric (BUG-027).
+- **Flannery's rematch against Steel, Ice, Bug and Grass** sends Camerupt, Coalossal (Rock/Fire, with Flash Fire),
+  Arcanine, Magcargo, Turtonator and Torkoal: Coalossal is the second of the pair, where a second Magcargo stood (the
+  owner, Jan 1, 2027; BUG-027).
 - **Juan**: Gorebyss, Whiscash and Walrein in place of Luvdisc, a weak Whiscash and Sealeo; ace 59; Kingdra has Dragon Pulse, not Double Team.
   Every Pokémon of his own six holds an item (Sitrus Berries, Mystic Water, Leftovers, Kingdra's Chesto Berry).
 - **The League fields six Pokémon each**, the sixth just before the Mega ace, most with better moves and held items:

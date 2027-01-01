@@ -41,7 +41,8 @@ static const struct
 // More swaps: a boss that would have to be five or more levels down against a type instead trades
 // one or two more Pokémon of its team (`slot`) for a spare, and its level shift stays within four. The spares stand at
 // the end of its list in trainers.party, after the pairs: `spare` counts from the last one (0) backwards. With
-// the pair that is up to four Pokémon traded; the ace stays, but a spare may be the ace with other moves.
+// the pair that is up to four Pokémon traded; the ace stays, but a spare may be the ace with other moves. A Gym
+// Leader's swaps are the first fight's alone: the rematch lists no spares.
 static const struct
 {
     u16 trainerId;
