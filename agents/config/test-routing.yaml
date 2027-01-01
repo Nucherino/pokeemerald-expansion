@@ -227,6 +227,9 @@ guards:
       - tests/play/check_harness.py
       - tests/play/check_double_ko.py
       - tests/play/story_check.py
+      # Run or loaded by tests/tools_check.py (TLS-312).
+      - tests/gfx_check.py
+      - tests/play/clip.py
     why: "the scripts the checks run: one can be made to pass what it should refuse"
   - name: test-folders
     paths: ["agents/orchestrator/tests/**", "agents/sim/tests/**", "agents/sim/calibration/tests/**"]
@@ -332,6 +335,8 @@ rules:
       - tests/play/lag_survey.py
       - tests/play/anim_sheet.py
       - tests/play/story_check.py
+      - tests/gfx_check.py
+      - tests/play/clip.py
     checks: [tools]
     why: "tools that have their tests in tests/tools_check.py"
   - paths:
@@ -465,11 +470,13 @@ rules:
       - tests/docs_check.py
       - tests/evidence_check.py
       - tests/tools_check.py
+      - tests/gfx_check.py
       - tests/play/anim_sheet.py
       - tests/play/check_double_ko.py
       - tests/play/check_harness.py
       - tests/play/check_play.py
       - tests/play/check_server.py
+      - tests/play/clip.py
       - tests/play/lag_survey.py
       - tests/play/screens.py
       - tests/play/smoke.py
@@ -709,11 +716,13 @@ rules:
       - "agents/work/**/*.py"
       - "agents/work/**/*.sh"
       - "tests/unit/**/*.py"
+      - tests/gfx_check.py
       - tests/play/anim_sheet.py
       - tests/play/check_double_ko.py
       - tests/play/check_harness.py
       - tests/play/check_play.py
       - tests/play/check_server.py
+      - tests/play/clip.py
       - tests/play/lag_survey.py
       - tests/play/screens.py
       - tests/play/smoke.py
