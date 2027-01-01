@@ -1,0 +1,103 @@
+{
+ "ticket": "TLS-161",
+ "slot": 3,
+ "from": "227ecd4ebb0ae26f460e9189e3e5d066f26ee0f4",
+ "commit": "c76e00e14929ada54e66a249437170c8ae88a528",
+ "summary": "New tests/gfx_check.py runs each picture generator (every monotype_*_gfx.py, plus monotype_font.py and monotype_type_chips.py: 12) on a scratch copy and names each file in the game that differs from what its script wrote; nothing under app/ is written. tests/tools_check.py runs it on made-up generators and on the game. The routing table asks for the check `tools` for a generator or a drawn folder: no new check name, because that would also need .github/workflows/ci.yml, outside the paths.\nThe reviewer's verdict is `fix` with no must-fix, so no fix round was run and nothing was changed after its reading; `merge` takes only an accept, so the orchestrator has to decide.\nTo decide: the reviewer asks for tests/gfx_check.py in the guard check-scripts (a change of the push gate, not made) and in the rule that lists tests/tools_check.py. As I read test_routing.py (not run), that second part would fail its floor test: the file is unknown to the old rules today and so asks for every check.\nAt landing: run python3 agents/orchestrator/reference.py (docs/ops/reference/push-gate-checks.md, one line; test_reference.py fails until then). The tools check fails on this machine from the start commit on, in one Fleet test.\nFirst run on the repository: 85 files, all the same, none differs, no generator failed. Paths below are under app/.\nmonotype_aura_gfx.py: src/monotype/data/ aura_gfx.h\nmonotype_bag_gfx.py: graphics/bag/ menu.png\nmonotype_battle_gfx.py: graphics/battle_interface/ expbar.png, healthbox_singles_player.png, hpbar.png, hpbar_anim.png, monotype_healthbar.pal, monotype_healthbox.pal, text.pal, textbox.png, textbox_0.pal, textbox_map.bin\nmonotype_card_gfx.py: graphics/trainer_card/ badge_slots.png, tiles.png\nmonotype_dex_gfx.py: graphics/dexnav/ gui.pal, gui_tilemap.bin, gui_tiles.png; graphics/pokedex/ region_map.pal, region_map_kanto.pal, region_map_sevii123.pal, region_map_sevii45.pal, region_map_sevii67.pal; graphics/pokedex/hgss/ SelectBar.bin, SelectBar_clear.bin, palette_default.pal, palette_default_dark.pal, palette_national.pal, palette_national_dark.pal, palette_search_menu.pal, palette_search_menu_dark.pal, palette_search_results.pal, palette_search_results_dark.pal, tilemap_cry_screen.bin, tilemap_evo_screen.bin, tilemap_evo_screen_PE.bin, tilemap_forms_screen.bin, tilemap_info_screen.bin, tilemap_list_screen.bin, tilemap_list_screen_underlay.bin, tilemap_list_screen_underlay_no_dexnav.bin, tilemap_size_screen.bin, tilemap_start_menu.bin, tilemap_start_menu_search_results.bin, tilemap_stats_screen.bin, tileset_menu1.png, tileset_menu2.png, tileset_menu3.png, tileset_menu_list.png, tileset_menu_list_DECA.png; graphics/pokenav/region_map/ frame.png, map.pal, map_kanto.pal, map_sevii_123.pal, map_sevii_45.pal, map_sevii_67.pal\nmonotype_font.py: graphics/fonts/ latin_narrow.png, latin_narrower.png, latin_normal.png, latin_short.png, latin_short_narrow.png, latin_short_narrower.png, latin_small.png, latin_small_narrow.png, latin_small_narrower.png\nmonotype_frame_gfx.py: graphics/text_window/ 1.png, message_box.png, signpost.png\nmonotype_mega_tab_gfx.py: graphics/battle_interface/ mega_tab.png\nmonotype_party_gfx.py: graphics/party_menu/ bg.png\nmonotype_pokenav_gfx.py: graphics/pokenav/options/ beauty.png, cancel.png, condition.png, cool.png, cute.png, hoenn_map.png, match_call.png, party.png, ribbons.png, search.png, smart.png, switch_off.png, tough.png\nmonotype_summary_gfx.py: graphics/summary_screen/ tiles.png\nmonotype_type_chips.py: graphics/types/ type_chips1.png, type_chips2.png",
+ "checks": [
+  {
+   "command": "make -j4 (on the start commit)",
+   "exit_code": 0,
+   "result": "the build ended with exit code 0"
+  },
+  {
+   "command": "python3 tests/gfx_check.py",
+   "exit_code": 0,
+   "result": "12 picture generators, 85 files compared, 0 differ, 0 generators failed"
+  },
+  {
+   "command": "python3 tests/tools_check.py",
+   "exit_code": 1,
+   "result": "Ran 273 tests; FAILED (failures=1, skipped=3): Fleet.test_play_an_entry_as_authorize_writes_it_and_as_changed_afterwards, 'agents/config/resources.yaml: priorities is not a list of names'; that test alone fails the same way on the start commit"
+  },
+  {
+   "command": "python3 agents/orchestrator/check_config.py",
+   "exit_code": 0,
+   "result": "every line ends with 0 faults"
+  },
+  {
+   "command": "python3 tests/docs_check.py",
+   "exit_code": 0,
+   "result": "233 documents checked, 0 missing paths, 0 stale commands"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_routing.py",
+   "exit_code": 0,
+   "result": "Ran 29 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_ci.py",
+   "exit_code": 0,
+   "result": "Ran 22 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_pre_push.py",
+   "exit_code": 0,
+   "result": "Ran 75 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_gate_parts.py",
+   "exit_code": 0,
+   "result": "Ran 16 tests; OK"
+  },
+  {
+   "command": "python3 -m unittest agents/orchestrator/tests/test_reference.py",
+   "exit_code": 1,
+   "result": "Ran 48 tests; FAILED (failures=1): test_the_repository, docs/ops/reference/push-gate-checks.md is not what its source gives today"
+  },
+  {
+   "command": "python3 tests/gfx_check.py (a scratch worktree with one pixel of app/graphics/bag/menu.png changed, before the commit)",
+   "exit_code": 1,
+   "result": "app/graphics/bag/menu.png: not what monotype_bag_gfx.py draws"
+  }
+ ],
+ "review": {
+  "verdict": "fix",
+  "commit": "c76e00e14929ada54e66a249437170c8ae88a528",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "Should fix: tests/gfx_check.py is not in the guard check-scripts of agents/config/test-routing.yaml, so it can be weakened without a second party's word; and no rule names it, so a change of it asks for every check. The guard part changes the push gate.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: in a shallow clone the check ends as not run and its test in tools_check.py is skipped, which the gate's pass line counts as a pass; GitHub's build job is shallow, so the screens are never checked there. A generator broken otherwise reads as not run there too. tests/README.md's sentence on the push gate does not say this.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: without Pillow, tools_check.py fails on this part instead of skipping it; agents/mcp/cloud_setup.sh does not install Pillow. Not checked whether a fresh machine has it (this one does).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: a file counts as written only if its time is not 0, so a future generator that copies with shutil.copy2 would not be compared. No current one does.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note for the merge: docs/WORKFLOWS.md does not list python3 tests/gfx_check.py (outside the paths).",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Note: the ticket's Log has no line from the builder, so the first run's result file by file is not in it (it is in this report's summary; a builder does not change ticket files).",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The reviewer's findings are not worked on. Not run: the whole folder of the orchestrator's tests (only routing, ci, pre_push, gate_parts, reference), make check, the emulator, GitHub's workflow. Outside the paths and not changed: docs/ops/reference/push-gate-checks.md; docs/WORKFLOWS.md, where 'Which checks for which change' has no row that sends a picture generator or a drawn picture to python3 tests/tools_check.py, and the paragraph on the redrawn screens does not name tests/gfx_check.py. The failing Fleet test was not looked into.",
+ "minutes": 29
+}
