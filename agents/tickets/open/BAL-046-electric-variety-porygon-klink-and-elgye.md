@@ -7,7 +7,7 @@ status: proposed
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-01: The owner, Jan 1, 2027, in answer to 'Should Lapras become Ice/Dragon, Water/Dragon or stay Water/Ice?' and 'May I record your yes on BAL-038 and BAL-040 to BAL-046 as the plan lists them?': 'Lapras Ice/Dragon, and yes to all eight tickets as listed'
 size: normal
 seen: 1
 found_by: The balance encounter analyst, round ideas-1: variety
@@ -37,3 +37,4 @@ Every line named has its new type on every stage and form, the exceptions above 
 
 ## Log
 - 2027-01-01, the orchestrator: filed as proposed from proposals-variety.md.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, in answer to 'Should Lapras become Ice/Dragon, Water/Dragon or stay Water/Ice?' and 'May I record your yes on BAL-038 and BAL-040 to BAL-046 as the plan lists them?': 'Lapras Ice/Dragon, and yes to all eight tickets as listed'"

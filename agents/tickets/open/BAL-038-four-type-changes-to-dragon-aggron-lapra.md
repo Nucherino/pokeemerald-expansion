@@ -7,7 +7,7 @@ status: proposed
 resume: -
 priority: high
 needs_owner: yes
-owner_yes: -
+owner_yes: 2027-01-01: The owner, Jan 1, 2027, in answer to 'Should Lapras become Ice/Dragon, Water/Dragon or stay Water/Ice?' and 'May I record your yes on BAL-038 and BAL-040 to BAL-046 as the plan lists them?': 'Lapras Ice/Dragon, and yes to all eight tickets as listed'
 size: hard
 seen: 1
 found_by: The balance encounter analyst, round ideas-1: variety
@@ -42,3 +42,4 @@ The changed lines have the new types on every stage, Mega and Gigantamax form an
 ## Log
 - 2027-01-01, the orchestrator: filed as proposed from proposals-variety.md.
 - 2027-01-01, orchestrator: The owner's words of Jan 1, 2027 cover part of this ticket: 'The first three of each, each with two moves of its new type added by level' and 'Allow a type to be dropped where another hack did it (Lapras, Tropius, Aggron or Gyarados as part Dragon), as you once allowed for Empoleon.' The ticket holds more than those words name (Lapras's pair, Tynamo in Gyarados's place, more than three lines for Ice), so no yes is recorded until the owner has seen the list.
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, in answer to 'Should Lapras become Ice/Dragon, Water/Dragon or stay Water/Ice?' and 'May I record your yes on BAL-038 and BAL-040 to BAL-046 as the plan lists them?': 'Lapras Ice/Dragon, and yes to all eight tickets as listed'"
