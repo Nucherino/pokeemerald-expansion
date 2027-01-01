@@ -1,0 +1,12 @@
+{
+ "guard": "approvals",
+ "commit": "548fcff6aeed0aa28198f3af297ebb8f1024ef9d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read resources.yaml and every new queue job: the pool is ten on the owner's word (his sentence is quoted with one extra word, as), no old job changed, the ten new jobs' digests fit, their yes matches the recorded standing words, and at most five machines ran at once.",
+ "paths": [
+  "agents/config/resources.yaml",
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T11:50:01Z"
+}

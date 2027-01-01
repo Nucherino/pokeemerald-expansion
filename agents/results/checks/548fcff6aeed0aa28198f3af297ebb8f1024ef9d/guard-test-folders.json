@@ -1,0 +1,13 @@
+{
+ "guard": "test-folders",
+ "commit": "548fcff6aeed0aa28198f3af297ebb8f1024ef9d",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the diff of the three test files and ran them in a scratch clone (195 tests, OK): no test is removed or skipped, two are added, the five-machine tests now pin ten and the eleventh held, and the one changed lock expectation is covered by a new test.",
+ "paths": [
+  "agents/orchestrator/tests/test_build_parts.py",
+  "agents/orchestrator/tests/test_locks.py",
+  "agents/orchestrator/tests/test_scheduler.py"
+ ],
+ "recorded": "2027-01-01T11:50:01Z"
+}

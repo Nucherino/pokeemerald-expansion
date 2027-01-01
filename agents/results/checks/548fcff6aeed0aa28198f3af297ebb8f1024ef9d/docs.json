@@ -1,0 +1,23 @@
+{
+ "check": "docs",
+ "commit": "548fcff6aeed0aa28198f3af297ebb8f1024ef9d",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "python3",
+  "tests/docs_check.py"
+ ],
+ "kind": "script-check",
+ "exit_code": 0,
+ "started": "2027-01-01T11:29:07Z",
+ "ended": "2027-01-01T11:29:08Z",
+ "seconds": 0.5,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "232 documents checked, 0 missing paths, 0 stale commands"
+ ],
+ "last_lines": [
+  "232 documents checked, 0 missing paths, 0 stale commands"
+ ]
+}
