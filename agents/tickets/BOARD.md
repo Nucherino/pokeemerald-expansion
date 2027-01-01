@@ -58,11 +58,15 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (47)
+## Proposed (56)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [ANI-035](open/ANI-035-a-strong-move-looks-stronger-than-a-weak.md) | animation | art | A strong move looks stronger than a weak one, by one rule | high | 1 | normal | **yes** |  |  |
+| [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** |  |  |
+| [BAL-039](open/BAL-039-thirteen-decided-additions-for-fighting.md) | balance | balance | Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy | high | 1 | hard | **yes** 2026-12-31 |  |  |
+| [BAL-040](open/BAL-040-dragon-variety-dondozo-ekans-clauncher-a.md) | balance | balance | Dragon variety: Dondozo, Ekans, Clauncher and Tynamo | high | 1 | normal | **yes** |  |  |
+| [BAL-041](open/BAL-041-ice-variety-six-water-lines-take-ice-as.md) | balance | balance | Ice variety: six Water lines take Ice as a second type | high | 1 | normal | **yes** |  |  |
 | [BUG-022](open/BUG-022-a-saved-game-of-version-1-0-is-told-that.md) | bugs | engineering | A saved game of version 1.0 is told that the next version starts anew, instead of being loaded wrongly | high | 1 | normal | **yes** |  |  |
 | [TLS-156](open/TLS-156-a-game-can-start-from-a-saved-game-at-a.md) | tools | player-experience | A game can start from a saved game at a Badge | high | 1 | hard | **yes** |  |  |
 | [TXT-036](open/TXT-036-a-check-finds-a-wrong-article-or-a-line.md) | text | player-experience | A check finds a wrong article or a line too wide in every text the game fills with a type, a species or a name | high | 1 | normal | **yes** |  |  |
@@ -71,6 +75,11 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [ANI-034](open/ANI-034-three-moves-strike-with-a-fist-that-does.md) | animation | art | Three moves strike with a fist that does not read as one | normal | 4 | small | **yes** |  |  |
 | [SPR-013](open/SPR-013-water-s-mentor-stands-on-dry-floors-as-a.md) | sprites | art | Water's mentor stands on dry floors as a swimmer in the water | normal | 3 | normal | **yes** |  |  |
 | [TLS-277](open/TLS-277-a-run-of-the-push-gate-that-is-asked-to.md) | tools | engineering | A run of the push gate that is asked to stop ends, and starts no further check | normal | 2 | small | **yes** |  |  |
+| [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** |  |  |
+| [BAL-043](open/BAL-043-bug-variety-fomantis-and-zangoose-as-sec.md) | balance | balance | Bug variety: Fomantis and Zangoose as second Bug types | normal | 1 | normal | **yes** |  |  |
+| [BAL-044](open/BAL-044-steel-variety-sandshrew-mudbray-falinks.md) | balance | balance | Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types | normal | 1 | normal | **yes** |  |  |
+| [BAL-045](open/BAL-045-fire-variety-cubone-and-snubbull-as-seco.md) | balance | balance | Fire variety: Cubone and Snubbull as second Fire types | normal | 1 | normal | **yes** |  |  |
+| [BAL-046](open/BAL-046-electric-variety-porygon-klink-and-elgye.md) | balance | balance | Electric variety: Porygon, Klink and Elgyem as second Electric types | normal | 1 | normal | **yes** |  |  |
 | [DOC-044](open/DOC-044-what-becomes-of-a-proposal-that-its-revi.md) | docs | engineering | What becomes of a proposal that its review rejected or QA found not ready | normal | 1 | small | **yes** |  |  |
 | [DOC-052](open/DOC-052-a-brief-for-the-player-experience-team-w.md) | docs | documentation | A brief for the player-experience team: what its seats read after a play test and what they hand in | normal | 1 | normal |  |  |  |
 | [DOC-063](open/DOC-063-what-a-player-finds-beside-the-next-vers.md) | docs | documentation | What a player finds beside the next version: a word on saves, what is new, pictures, and how much reference | normal | 1 | normal | **yes** |  |  |

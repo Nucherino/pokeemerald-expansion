@@ -1,0 +1,41 @@
+---
+id: BAL-039
+team: balance
+owner_team: balance
+title: Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy
+status: proposed
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: 2026-12-31: The owner, Dec 31, 2026: 'You can second types on catchable species. Also the nine retypes and four free additions.' The four additions without a retype and the nine retypes of species nobody catches are this ticket's thirteen.
+size: hard
+seen: 1
+found_by: The balance encounter analyst, round ideas-1: variety
+evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
+depends_on: -
+paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype.c, tests/unit/battle, docs/DESIGN.md
+assignee: -
+reviewer: -
+tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+The four additions without a retype and the nine retypes of species nobody catches were allowed on Dec 31. Six of the nine have no damaging move of the new type by level.
+
+## Expected outcome
+Fighting 47 to 52, Dark 49 to 52, Fairy 45 to 48; Steel and Ice each gain 1.
+
+## Proposed change
+List slots (today's stretch): Flamigo 8, Hisuian Sneasel 8, Aqua Tauros 4 (Fighting); Hisuian Sliggoo 6 (Steel); Panpour 6 and Pansage 7 (Fighting, Low Sweep 13, Brick Break 28); Finneon 8 (Ice, Icy Wind 13, Ice Beam 33); Patrat 4, Yungoos 6, Basculin 7 (Dark, moves already there; Watchog and Gumshoos raised to 450; totem Gumshoos takes Dark too; Basculin means Red and Blue Striped only, White-Striped Basculin and Basculegion stay Water and Water/Ghost). Fairy: Cherubi 4 (Draining Kiss 13, Dazzling Gleam 30; Sunshine form too), Gossifleur 6 (Disarming Voice 10, Dazzling Gleam 30), Alomomola 7 (Draining Kiss 13, Play Rough 33).
+Normal and Grass players get some of these from the exchange aides, so their runs change too.
+
+## Accepted when
+Each of the nine retyped lines has its new type on every stage and form, the exceptions above apart; each stage has two damaging moves of that type by level; a new test, "Monotype: every second type holds on every stage, with two attacks of it", lists each line named here and fails without the change; no family is given twice; the whole `make check -j4` passes (a base test that names a retyped species is changed with it). The three scripts are rerun. A rerun of the advice script also changes other advice (docs/DESIGN.md, line 216): the difference is read before it is taken. The same test, or one beside it, checks that the four additions without a retype are in their stretch lists and show there. The runs of Normal and Grass are measured by the simulator on the owner's dated yes.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: filed as proposed from proposals-variety.md.
+- 2027-01-01, the orchestrator: the owner's yes of 2026-12-31 recorded: "The owner, Dec 31, 2026: 'You can second types on catchable species. Also the nine retypes and four free additions.' The four additions without a retype and the nine retypes of species nobody catches are this ticket's thirteen."

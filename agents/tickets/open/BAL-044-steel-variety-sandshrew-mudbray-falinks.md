@@ -1,0 +1,39 @@
+---
+id: BAL-044
+team: balance
+owner_team: balance
+title: Steel variety: Sandshrew, Mudbray, Falinks and Phanpy as second Steel types
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The balance encounter analyst, round ideas-1: variety
+evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
+depends_on: -
+paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype.c, tests/unit/battle, docs/DESIGN.md
+assignee: -
+reviewer: -
+tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+Steel stands at 41. Mudsdale is Ground's first guardian, so that trial changes. A Steel player would meet a second Sandshrew beside the Alolan one. Alolan Sandshrew and Sandslash keep Ice/Steel. Ground players' own lines gain Steel, so their runs change.
+
+## Expected outcome
+With Hisuian Sliggoo (thirteen decided), Steel stands at 46.
+
+## Proposed change
+Sandshrew line Ground/Steel (adds Metal Claw 12; Gyro Ball stays). Mudbray line Ground/Steel (adds Iron Head 24; Heavy Slam stays). Falinks and Mega Falinks Fighting/Steel (Smart Strike 15, Iron Head 33), slot 2. Phanpy line Ground/Steel (Metal Claw 12, Iron Head 33). Only Falinks needs a slot.
+
+## Accepted when
+Every line named has its new type on every stage and form, the exceptions above apart; each stage has two damaging moves of that type by level; a new test, "Monotype: every second type holds on every stage, with two attacks of it", lists each line named here and fails without the change; no family is given twice; the whole `make check -j4` passes (a base test that names a retyped species is changed with it). The three scripts are rerun. A rerun of the advice script also changes other advice (docs/DESIGN.md, line 216): the difference is read before it is taken. Ground's first guardian and the runs of Ground are measured by the simulator on the owner's dated yes.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: filed as proposed from proposals-variety.md.

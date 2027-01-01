@@ -1,0 +1,39 @@
+---
+id: BAL-046
+team: balance
+owner_team: balance
+title: Electric variety: Porygon, Klink and Elgyem as second Electric types
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The balance encounter analyst, round ideas-1: variety
+evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
+depends_on: -
+paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype.c, tests/unit/battle, docs/DESIGN.md, app/src/monotype/data/starters.h
+assignee: -
+reviewer: -
+tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+Electric stands at 43. Porygon and Klink already learn two Electric moves by level. Normal and Psychic players' runs change. Klink as an early catch makes Electric's fullest early map 3 (today 2) and stretch 1 five (today 4), both far under eight.
+
+## Expected outcome
+Electric 46.
+
+## Proposed change
+Porygon line Normal/Electric, slot 7: Hoenn's tables hold it only on Mirage Island. Klink line Steel/Electric, Electric's early list. Elgyem and Beheeyem Psychic/Electric (Charge Beam 15, Thunderbolt 34), no slot. Reserve: Wooloo.
+
+## Accepted when
+Every line named has its new type on every stage and form, the exceptions above apart; each stage has two damaging moves of that type by level; a new test, "Monotype: every second type holds on every stage, with two attacks of it", lists each line named here and fails without the change; no family is given twice; the whole `make check -j4` passes (a base test that names a retyped species is changed with it). The three scripts are rerun. A rerun of the advice script also changes other advice (docs/DESIGN.md, line 216): the difference is read before it is taken. Klink's moves pass the early-line test. The runs of Normal and Psychic are measured on the owner's dated yes.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: filed as proposed from proposals-variety.md.

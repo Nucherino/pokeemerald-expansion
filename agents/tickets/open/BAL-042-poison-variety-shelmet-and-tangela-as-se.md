@@ -1,0 +1,39 @@
+---
+id: BAL-042
+team: balance
+owner_team: balance
+title: Poison variety: Shelmet and Tangela as second Poison types
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The balance encounter analyst, round ideas-1: variety
+evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
+depends_on: -
+paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype.c, tests/unit/battle, docs/DESIGN.md
+assignee: -
+reviewer: -
+tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+Poison stands at 44. Grass players' Tangela gains a Psychic weakness, so their runs change.
+
+## Expected outcome
+Poison 46.
+
+## Proposed change
+Shelmet and Accelgor Bug/Poison (Shelmet adds Acid Spray 20), no slot. Tangela and Tangrowth Grass/Poison (Acid Spray 14, Sludge Bomb 36), slot 7: Hoenn's tables hold Tangela only on Mirage Island. Reserve: Carnivine.
+
+## Accepted when
+Every line named has its new type on every stage and form, the exceptions above apart; each stage has two damaging moves of that type by level; a new test, "Monotype: every second type holds on every stage, with two attacks of it", lists each line named here and fails without the change; no family is given twice; the whole `make check -j4` passes (a base test that names a retyped species is changed with it). The three scripts are rerun. A rerun of the advice script also changes other advice (docs/DESIGN.md, line 216): the difference is read before it is taken. Accelgor's two Poison moves are at level 1 only, by the move reminder. The runs of Grass are measured on the owner's dated yes.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: filed as proposed from proposals-variety.md.

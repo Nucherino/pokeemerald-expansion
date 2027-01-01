@@ -1,0 +1,40 @@
+---
+id: BAL-041
+team: balance
+owner_team: balance
+title: Ice variety: six Water lines take Ice as a second type
+status: proposed
+resume: -
+priority: high
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: The balance encounter analyst, round ideas-1: variety
+evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
+depends_on: -
+paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype.c, tests/unit/battle, docs/DESIGN.md
+assignee: -
+reviewer: -
+tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
+tokens: 0
+---
+
+## What
+Ice stands at 39. Hisuian Samurott keeps Water/Dark (Hoenn cannot reach it). Gigantamax Kingler takes Ice too. The owner picked Remoraid, Buizel and Krabby on Jan 1. Oshawott, Finizen and Arrokuda bring it past 45. All are Water/Ice afterwards, a narrow mix; Wailmer is the reserve but Wallace and Matt use it.
+
+## Expected outcome
+With Finneon (thirteen decided), Ice stands at 46.
+
+## Proposed change
+Remoraid line (moves already there), slot 2. Buizel line (Ice Fang 15, Ice Spinner 33), no slot. Krabby line (Ice Fang 13, Ice Hammer 36), no slot. Oshawott line (Aurora Beam 14, Ice Beam 36), Ice's rare list. Finizen and both Palafin forms (Ice Fang 14, Ice Punch 34), slot 3. Arrokuda line (Ice Fang 15, Icicle Crash 35), slot 2.
+
+## Accepted when
+Every line named has its new type on every stage and form, the exceptions above apart; each stage has two damaging moves of that type by level; a new test, "Monotype: every second type holds on every stage, with two attacks of it", lists each line named here and fails without the change; no family is given twice; the whole `make check -j4` passes (a base test that names a retyped species is changed with it). The three scripts are rerun. A rerun of the advice script also changes other advice (docs/DESIGN.md, line 216): the difference is read before it is taken. Palafin's Hero form is Water/Ice and an Ice player's Palafin can change into it.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: filed as proposed from proposals-variety.md.
+- 2027-01-01, orchestrator: The owner's words of Jan 1, 2027 cover part of this ticket: 'The first three of each, each with two moves of its new type added by level' and 'Allow a type to be dropped where another hack did it (Lapras, Tropius, Aggron or Gyarados as part Dragon), as you once allowed for Empoleon.' The ticket holds more than those words name (Lapras's pair, Tynamo in Gyarados's place, more than three lines for Ice), so no yes is recorded until the owner has seen the list.
