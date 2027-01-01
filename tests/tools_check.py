@@ -2777,6 +2777,27 @@ class DocumentsSince(Folder):
         commit_all(self.root)
         self.assertEqual(self.listed(base).splitlines()[:-1], ["one.md:1: tools/sub/deep.py"])
 
+    def test_a_file_name_without_a_dot(self) -> None:
+        base = self.base({"one.md": "The `keeper` script.\n```sh\nkeeper:12\n```\n",
+                          "two.md": "`keeper -d x`, `bash keeper`, and the word keeper.\n", "tools/sub/keeper": "one\n"})
+        write(self.root / "tools/sub/keeper", "two\n")
+        commit_all(self.root)
+        self.assertEqual(self.listed(base).splitlines()[:-1], ["one.md:1: tools/sub/keeper", "one.md:3: tools/sub/keeper"])
+
+    def test_a_name_too_long_for_the_disk(self) -> None:
+        long = "x" * 300
+        base = self.base({"one.md": f"`tools/{long}/a.py`\n[a link]({long}.md)\n`tools/run.py`\n",
+                          "two.md": "`tools/run.py`\n"})
+        write(self.root / "tools/run.py", "two\n")
+        commit_all(self.root)
+        done = self.since(base)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual(done.stdout.splitlines()[:-1], ["one.md:3: tools/run.py", "two.md:1: tools/run.py"])
+        said = done.stderr.splitlines()
+        self.assertEqual(len(said), 2, done.stderr)
+        for line, number in zip(said, (1, 2)):
+            self.assertIn(f"one.md:{number}: a name too long for the disk", line)
+
     def test_a_renamed_file(self) -> None:
         base = self.base({"one.md": "`tools/run.py`\n"})
         git(self.root, "mv", "tools/run.py", "tools/moved.py")
