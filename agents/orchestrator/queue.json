@@ -2042,18 +2042,20 @@
     "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.]",
     "digest": "69d9fbd10fb3c816030b4f1b175cee35bfbbba325b5dda58a9c1ea0bdd59babb"
    },
-   "state": "running",
+   "state": "done",
    "tries": 0,
-   "slot": 1,
+   "slot": null,
    "added": "2027-01-01T11:11:53Z",
    "history": [
     "2027-01-01T11:11:53Z queued",
     "2027-01-01T11:11:54Z assigned to slot 1",
-    "2027-01-01T11:12:09Z started on slot 1"
+    "2027-01-01T11:12:09Z started on slot 1",
+    "2027-01-01T18:55:42Z done"
    ],
    "assigned": "2027-01-01T11:11:54Z",
    "started": "2027-01-01T11:12:09Z",
-   "heartbeat": "2027-01-01T11:12:09Z"
+   "heartbeat": "2027-01-01T11:12:09Z",
+   "ended": "2027-01-01T18:55:42Z"
   },
   {
    "id": "league-four-average",
@@ -3097,18 +3099,20 @@
     "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
     "digest": "5b3fa482869c57c86faf202091703ade9495e88fc71a20855210021f6e179c6a"
    },
-   "state": "running",
+   "state": "done",
    "tries": 0,
-   "slot": 10,
+   "slot": null,
    "added": "2027-01-01T18:12:11Z",
    "history": [
     "2027-01-01T18:12:11Z queued",
     "2027-01-01T18:12:11Z assigned to slot 10",
-    "2027-01-01T18:12:35Z started on slot 10"
+    "2027-01-01T18:12:35Z started on slot 10",
+    "2027-01-01T18:55:42Z done"
    ],
    "assigned": "2027-01-01T18:12:11Z",
    "started": "2027-01-01T18:12:35Z",
-   "heartbeat": "2027-01-01T18:12:35Z"
+   "heartbeat": "2027-01-01T18:12:35Z",
+   "ended": "2027-01-01T18:55:42Z"
   },
   {
    "id": "build-bal-044-c",
@@ -3161,6 +3165,32 @@
    "assigned": "2027-01-01T18:30:34Z",
    "started": "2027-01-01T18:31:10Z",
    "heartbeat": "2027-01-01T18:31:10Z"
+  },
+  {
+   "id": "build-tls-315",
+   "kind": "ticket-build",
+   "where": "pool",
+   "commit": "a4a3c8ad520cbde40427828df920de262c52cb07",
+   "rom_sha1": "603f17ac2ef16544551e6566b8b7397366e314b8",
+   "command": [],
+   "key": "ticket-build TLS-315 from a4a3c8ad520cbde40427828df920de262c52cb07",
+   "owner_yes": {
+    "date": "2027-01-01",
+    "words": "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward. [The owner, Jan 1, 2027, to three options for faster development.] Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me [The owner, Jan 1, 2027, to the question of the number.] You have free rein to as manyVMs as you need [The owner, Jan 1, 2027, about 10:45 UTC, after allowing the variety tickets to be built side by side. The orchestrator then told the owner it would raise the pool from five to ten.]",
+    "digest": "f63356db786ef9687fd260ee03885c8a09cd8065f8df6927c52265a8e8f335b3"
+   },
+   "state": "running",
+   "tries": 0,
+   "slot": 1,
+   "added": "2027-01-01T18:55:42Z",
+   "history": [
+    "2027-01-01T18:55:42Z queued",
+    "2027-01-01T18:55:42Z assigned to slot 1",
+    "2027-01-01T18:55:57Z started on slot 1"
+   ],
+   "assigned": "2027-01-01T18:55:42Z",
+   "started": "2027-01-01T18:55:57Z",
+   "heartbeat": "2027-01-01T18:55:57Z"
   }
  ]
 }
