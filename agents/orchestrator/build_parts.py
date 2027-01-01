@@ -20,10 +20,12 @@ the work began), added by the last commit of the branch and by nothing else. Its
               not-reviewed; the commit the reviewer read last (null when not reviewed); 0 to 2; and a list of {"finding", "must_fix", "fixed"}
     not_done  what was not done or not checked ("nothing" when it is so)
     minutes   how long the machine worked on it
-Refused: a field that is missing, unknown or of another form; an accept of another commit than `commit`, or beside a
+Refused: a field that is missing, unknown or of another form (a text that is no valid Unicode too); an accept of another commit than `commit`, or beside a
 must-fix that is not fixed; a work in which any one commit changes a file outside the ticket's paths (as COMMIT's own
 ticket file names them) or one of KEPT, the files of the orchestrator alone. Every commit is asked, not the sum of them:
-what one commit adds and a later one takes out is merged with them, and stays in the history. `publish` asks this before it pushes, `list` and `merge` ask
+what one commit adds and a later one takes out is merged with them, and stays in the history. And a `from` that no
+fetched branch but a builder's own holds: it is not where the orchestrator had the work begin, and a commit before it
+would be asked by nobody. `publish` asks this before it pushes, `list` and `merge` ask
 it again of the branch: a machine could have pushed by hand.
 
 `publish` needs the checkout to be that slot's builder's machine (git's setting monotype.buildSlot) with the hook
@@ -34,7 +36,7 @@ commits which the work does not start from is refused, for they may be another t
 one checked out, and never dev, master or a machine's. What a branch brings beside the ticket's paths, because it began
 at a commit BRANCH does not hold, is refused too. At the first conflict it puts the checkout back to before that merge,
 names the files and stops: what was merged before it stays. That a reviewer accepted is the machine's own word; the
-orchestrator's reading of the change comes before this.
+orchestrator's reading of the change comes before this. Nor does it ask whether the report's checks passed: `list` shows it.
 Exit code 0: done, or every branch reads. 1: a conflict, or a branch of the list that does not read. 2: refused.
 """
 import argparse
@@ -63,11 +65,16 @@ NOT_INTO = re.compile(r"dev|master|main|claude/(?:build|check|pool)-slot-.*")
 
 # -- the report ----------------------------------------------------------------------------------------------------
 def text(value) -> bool:
-    return isinstance(value, str) and bool(value.strip())
+    return string(value) and bool(value.strip())
 
 
-def number(value, most: float = float("inf")) -> bool:
-    return type(value) in (int, float) and 0 <= value <= most
+def string(value) -> bool:
+    """A text that can be printed: JSON may hold half a character ("\\ud800"), at which print() stops."""
+    return isinstance(value, str) and not re.search(r"[\ud800-\udfff]", value)
+
+
+def number(value) -> bool:
+    return type(value) in (int, float) and 0 <= value < float("inf")
 
 
 FIELDS = {
@@ -81,7 +88,7 @@ FIELDS = {
     "not_done": text,
     "minutes": number,
 }
-CHECK = {"command": text, "exit_code": lambda value: type(value) is int, "result": lambda value: isinstance(value, str)}
+CHECK = {"command": text, "exit_code": lambda value: type(value) is int, "result": string}
 REVIEW = {
     "verdict": lambda value: value in VERDICTS,
     "commit": lambda value: value is None or isinstance(value, str) and bool(SHA.fullmatch(value)),
@@ -97,7 +104,7 @@ def form_fault(value, fields: dict, where: str) -> str:
     if missing := [name for name in fields if name not in value]:
         return f"{where} has no {', '.join(missing)}"
     if unknown := [str(name) for name in value if name not in fields]:
-        return f"{where} has a field that is not defined: {', '.join(unknown)}"
+        return f"{where} has a field that is not defined: {line(', '.join(unknown))}"
     if wrong := [name for name, right in fields.items() if not right(value[name])]:
         return f"{where}: {wrong[0]} is not of its form ({json.dumps(value[wrong[0]])[:80]})"
     return ""
@@ -130,7 +137,8 @@ def report_path(report: dict) -> str:
 
 
 def line(words: str) -> str:
-    return " ".join(words.split())
+    """The words on one line, what is not printable (a terminal's control characters) as its escape."""
+    return "".join(sign if sign.isprintable() else sign.encode("unicode_escape").decode() for sign in " ".join(words.split()))
 
 
 def files_between(old: str, new: str, *more: str) -> list[str]:
@@ -168,6 +176,9 @@ def work_fault(report: dict) -> str:
         commit_of(report[name])
     if not ancestor(report["from"], report["commit"]):
         return f"the work ({report['commit'][:10]}) does not start from {report['from'][:10]}"
+    holders = said("for-each-ref", "--format=%(refname)", "--contains", report["from"], "refs/remotes").splitlines()
+    if all("/claude/build-slot-" in ref for ref in holders):
+        return f"the report's from, {report['from'][:10]}, is on no fetched branch but a builder's own: it is COMMIT, where the work began, and FROM is fetched"
     if other := outside(report, report["from"], KEPT):
         return f"the work changes what is not the ticket's: {', '.join(other[:5])}" + (f" and {len(other) - 5} more" if len(other) > 5 else "")
     return ""
@@ -248,7 +259,7 @@ def listing(args) -> int:
             report, tip = published(ref)
         except No as why:
             unread += 1
-            print(f"{name}: NOT PUBLISHED: {why}")
+            print(f"{name}: NOT PUBLISHED: {line(str(why))}")
             continue
         review, bad = report["review"], [one for one in report["checks"] if one["exit_code"]]
         rounds = f" after {review['fix_rounds']} fix round{'s' * (review['fix_rounds'] != 1)}" if review["commit"] else ""

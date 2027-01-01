@@ -270,14 +270,20 @@ are those of `agents/orchestrator/BUILDER.md`; BRANCH is `claude/build-slot-SLOT
    refuses to build over commits that COMMIT does not hold. Merge such a branch first, or delete it once nothing on it
    is wanted.
 4. For each START line the orchestrator starts one fresh session with the brief `agents/orchestrator/BUILDER.md` and
-   its words, and records `python3 agents/orchestrator/scheduler.py event started --job ID`. The machine builds, runs
+   its words, and records `python3 agents/orchestrator/scheduler.py event started --job ID`. The session is started
+   with the model and effort of the coder's seat, or of the senior coder's for a ticket of size `hard` or a second try
+   (the message then says that it is one), as `agents/config/models.yaml` holds them; the machine reads that seat's
+   role file, `.claude/agents/coder.md` or `.claude/agents/senior-coder.md`. The pool counts slots, not live sessions:
+   a check machine's session that was kept after its job is ended by the orchestrator before a builder takes its slot.
+   The machine builds, runs
    the ticket's own tests, has a second agent review the change, and publishes its branch: its commits and, last, the
    report. It sends no message. From 30 minutes on `plan` prints `LOOK: ... has sent no 'still running' file ...` for
    each: that is expected, a builder's machine sends none. Look at the session's state a few minutes after its message
    and now and then: one that waits for a person's approval does not go on by itself.
 5. `git fetch --prune origin "+refs/heads/claude/build-slot-*:refs/remotes/origin/claude/build-slot-*"`, then
    `python3 agents/orchestrator/build_parts.py list`. For each branch: the ticket, the reviewer's verdict, the checks
-   with their exit codes, the findings, what was not done and the minutes; or `NOT PUBLISHED` with the reason. Exit
+   with their exit codes, the findings, what was not done and the minutes; or `NOT PUBLISHED` with the reason (also
+   when the report's `from` is on no fetched branch but a builder's own: fetch FROM too where it is not here). Exit
    code 1 when one of them is not published whole.
 6. The orchestrator reads each change (`git diff COMMIT...origin/claude/build-slot-SLOT`, and `git log --stat
    COMMIT..origin/claude/build-slot-SLOT` for what one commit added and a later one removed: both go into the history)
@@ -286,7 +292,8 @@ are those of `agents/orchestrator/BUILDER.md`; BRANCH is `claude/build-slot-SLOT
    the accepted ones in the order they are to go in. It reads all of them first and merges none when one has no whole
    report, no `accept`, or has a commit that changes a file that is not its ticket's, also when a later commit takes
    that back. At a conflict it names the files, undoes that one merge and stops with exit code 1; what went in before
-   stays. Put the conflict right by hand (`git merge`), or leave that ticket out. It pushes nothing and does not merge
+   stays. `merge` does not read the report's checks: the orchestrator reads `list` first and does not merge a work
+   whose report shows a failed check. Put the conflict right by hand (`git merge`), or leave that ticket out. It pushes nothing and does not merge
    into `dev` or `master`.
 7. The orchestrator ends each session, after it has read its usage for the round's row, and then records
    `python3 agents/orchestrator/scheduler.py event done --job ID --session-ended` (or `failed` with `--reason`). That

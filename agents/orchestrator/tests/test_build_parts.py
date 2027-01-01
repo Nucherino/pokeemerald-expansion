@@ -260,7 +260,10 @@ class Machines(unittest.TestCase):
         for name in whole["review"]:
             self.assertEqual(build_parts.report_fault({**whole, "review": {key: value for key, value in whole["review"].items() if key != name}}), f"the report's review has no {name}")
         for change, why in (({"note": "x"}, "not defined: note"), ({"summary": " "}, "summary is not of its form"), ({"not_done": ""}, "not_done is not"), ({"minutes": "12"}, "minutes is not"),
-                            ({"minutes": float("nan")}, "minutes is not"), ({"slot": True}, "slot is not"), ({"from": "1" * 39}, "from is not"), ({"ticket": "../x"}, "ticket is not"),
+                            ({"minutes": float("nan")}, "minutes is not"), ({"minutes": float("inf")}, "minutes is not"),
+                            ({"summary": "half \ud800"}, "summary is not"), ({"not_done": "\udfff"}, "not_done is not"), ({"\ud800\x1b": 1}, r"not defined: \ud800\x1b"),
+                            ({"checks": [{"command": "x", "exit_code": 0, "result": "\ud800"}]}, "a check of the report: result is not"),
+                            ({"review": {**whole["review"], "findings": [{"finding": "\ud800", "must_fix": False, "fixed": False}]}}, "a finding of the report: finding is not"), ({"slot": True}, "slot is not"), ({"from": "1" * 39}, "from is not"), ({"ticket": "../x"}, "ticket is not"),
                             ({"checks": [{"command": "x", "result": "y"}]}, "a check of the report has no exit_code"), ({"checks": []}, "names no check that ran"),
                             ({"review": {**whole["review"], "verdict": "fine"}}, "verdict is not"), ({"review": {**whole["review"], "fix_rounds": 3}}, "fix_rounds is not"),
                             ({"review": {**whole["review"], "commit": "3" * 40}}, "accept of 3333333333, and the work ends at 1111111111"),
@@ -343,6 +346,24 @@ class Machines(unittest.TestCase):
         self.assertIn(why, self.tool("merge", "--into", "claude/landing", "origin/claude/build-slot-1", code=2))
         self.assertEqual(self.git("rev-parse", "HEAD"), first)
 
+    def test_a_start_that_only_the_machine_has_is_refused(self) -> None:
+        """A `from` after the work's first commit would hide that commit from the question of the paths."""
+        at = self.machine(1)
+        self.write("docs/big.bin", "a ROM\n", at=at)
+        late = self.commit("TLS-1: too much", at=at)
+        self.write("src/game.txt", "two\n", at=at)
+        report = {**self.report(1, 1, self.commit("TLS-1: made up", at=at)), "from": late}
+        why = f"the report's from, {late[:10]}, is on no fetched branch but a builder's own"
+        self.assertIn(why, self.publish(at, report, code=2))
+        self.assertNotIn("build-slot", self.on_origin())
+        self.write(f"agents/results/builds/TLS-1.from-{late[:8]}.json", json.dumps(report), at=at)  # pushed by hand, past the script
+        self.commit("a report by hand", at=at)
+        self.git("push", "-q", "origin", "HEAD:refs/heads/claude/build-slot-1", at=at)
+        tip = self.git("rev-parse", "HEAD", at=at)  # the machine's own branch is fetched there now, and is none to start from
+        self.assertIn(why, self.publish(at, {**self.report(1, 1, tip), "from": late}, code=2))
+        self.fetch()
+        self.assertIn(f"origin/claude/build-slot-1: NOT PUBLISHED: {why}", self.tool("list", code=1))
+
     def test_a_machine_that_stopped_early_still_publishes_and_is_not_merged(self) -> None:
         at = self.machine(1)
         none = {"verdict": "not-reviewed", "commit": None, "fix_rounds": 0, "findings": []}
@@ -375,6 +396,23 @@ class Machines(unittest.TestCase):
         self.assertIn("  must-fix, fixed: made up", listed)
         self.assertTrue(any(line.startswith("origin/claude/build-slot-2: NOT PUBLISHED: no report") for line in listed))
         self.assertEqual(listed[-2:], ["origin/claude/build-slot-10: NOT PUBLISHED: the report has no review", "3 builders' branches fetched from origin: 1 published, 2 not"])
+
+    def test_list_prints_no_raw_control_character_and_goes_on_after_half_a_one(self) -> None:
+        at = self.machine(1)
+        bad = self.report(1, 1, self.start, summary="half \ud800")
+        self.write(f"agents/results/builds/TLS-1.from-{self.start[:8]}.json", json.dumps(bad), at=at)  # pushed by hand, past the script
+        self.commit("a report by hand", at=at)
+        self.git("push", "-q", "origin", "HEAD:refs/heads/claude/build-slot-1", at=at)
+        at = self.machine(2)
+        good = self.report(2, 2, self.start, summary="caf\u00e9 \x1b[2J\nnext")
+        good["review"]["findings"] = [{"finding": "a bell \x07", "must_fix": False, "fixed": False}]
+        self.publish(at, good)
+        self.fetch()
+        listed = self.tool("list", code=1)
+        self.assertIn('origin/claude/build-slot-1: NOT PUBLISHED: the report: summary is not of its form ("half \\ud800")', listed)
+        self.assertIn("origin/claude/build-slot-2: TLS-2: accept", listed)
+        self.assertIn("  summary: caf\u00e9 \\x1b[2J next\n", listed)
+        self.assertIn("  finding, NOT fixed: a bell \\x07\n", listed)
 
     def test_merge_takes_the_named_ones_in_order_and_stops_at_a_conflict(self) -> None:
         self.built(1, 1, "src/game.txt", "two\n")

@@ -42,7 +42,9 @@ If one is missing, stop: say which as the last words of your turn. Without the w
    git asks the gate before every push from here. `git status --porcelain` must print nothing, and the last line of
    `python3 agents/orchestrator/locks.py status` must start with `0 jobs hold locks; 0 of`.
 2. **Get the commit.** `git rev-parse --is-shallow-repository`; only if it prints `true`, run
-   `git fetch --unshallow origin`. Then `git fetch origin dev FROM`, `git checkout --force -B BRANCH COMMIT`, and
+   `git fetch --unshallow origin`. Then
+   `git fetch origin "+refs/heads/dev:refs/remotes/origin/dev" "+refs/heads/FROM:refs/remotes/origin/FROM"` (step 9
+   asks these two whether COMMIT is on one of them), `git checkout --force -B BRANCH COMMIT`, and
    `git rev-parse HEAD`: it must print COMMIT. Then `git ls-remote origin refs/heads/BRANCH`. It prints nothing, or
    the id of an earlier ticket's last commit; in that case `git fetch origin BRANCH` and
    `git merge-base --is-ancestor FETCH_HEAD COMMIT`, which must end with exit code 0. If it does not, the branch holds
@@ -52,8 +54,10 @@ If one is missing, stop: say which as the last words of your turn. Without the w
 3. **Make the machine ready.** `bash agents/mcp/setup.sh` if the folder `agents/mcp/mgba/` is missing, then `make -j4`
    in a background command with the longest timeout allowed. It must end with exit code 0.
 4. **Read.** `CLAUDE.md`; the ticket, whole (its file in `agents/tickets/open/` begins with its id); what its paths touch in
-   `docs/ARCHITECTURE.md`; and the brief of a builder's seat, `.claude/agents/coder.md`. Where that brief and this one
-   differ, this one holds.
+   `docs/ARCHITECTURE.md`; and the role file of your seat: `.claude/agents/senior-coder.md` when the ticket's `size` is
+   `hard` or the message says it is a second try, else `.claude/agents/coder.md`. The orchestrator started this session
+   with that seat's model and effort, as `agents/config/models.yaml` holds them. Where the role file and this brief
+   differ, this brief holds.
 5. **Build it.** The smallest change that does what the ticket says, inside the ticket's `paths` and nowhere else;
    step 9 looks at every commit since COMMIT and refuses the work when one of them changes another file, also when a
    later commit takes that out again. If it happened, make the commits anew without it (`git reset --soft COMMIT`, take
