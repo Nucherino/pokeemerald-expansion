@@ -35,3 +35,18 @@ Read on https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/README.md 
 "With the exception of the lib folder which may have its own license, all code in this project is licenced under
 the GPLv3." So it covers the program's code. The art is licensed piece by piece in `ATTRIBUTIONS.md`, and the four
 files asked about have no licence on their lines there: the question still needs its answer.
+
+## Jan 1, 2027, 19:10 UTC: posted; what the owner reports
+
+The owner: "Yes I posted the question any unlisted sprites are CC BY-SA 4.0 from those two copyright holders I gave
+you". Recorded as the owner's report. Not yet verified on a page: the issue's address is not known here, and the
+project's issue search answered an automated reader with 403. Before a piece is taken, the rights table needs the
+project's own words with the address of the page that holds them.
+
+What `ATTRIBUTIONS.md` itself says of the four (read Jan 1, 2027 on
+https://raw.githubusercontent.com/Tuxemon/Tuxemon/development/ATTRIBUTIONS.md), none with a licence on its line:
+Fisher, main and overland sprite by Sanglorian, "hat based on a Catch Challenger sprite"; Granny, "Overland
+sprites by Pixel Scuba. Face sprite by Superpowers Asset Packs"; Miner, adapted by Sanglorian "from a sprite by
+Catch Challenger"; Disciple, "CC0 on OGA" with a link to OpenGameArt. So three of the four name makers other than
+the project's two copyright holders, and a licence given by the project for unlisted pieces has to be one those
+makers gave the project.
