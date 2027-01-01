@@ -105,9 +105,9 @@ class Folder(unittest.TestCase):
     def jobs(self, path: Path | None = None) -> list[dict]:
         return json.loads((path or self.out).read_text())["jobs"]
 
-    def add(self) -> str:
+    def add(self, path: Path | None = None) -> str:
         """`scheduler.py add` of the plan, into this folder's queue with this folder's locks."""
-        done = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(self.queue), "add", str(self.out)],
+        done = subprocess.run([sys.executable, str(HERE.parent / "scheduler.py"), "--queue", str(self.queue), "add", str(path or self.out)],
                               capture_output=True, text=True, env={**os.environ, "MONOTYPE_LOCKS": str(self.root / "locks")})
         self.assertEqual(done.returncode, 0, done.stderr[-2000:])
         return done.stdout
@@ -352,6 +352,140 @@ class TopUp(Folder):
                 self.assertFalse(self.out.exists())
         code, said = self.run_script(self.lines(self.LINE), rate="1e304")
         self.assertEqual(code, 0, said)
+
+
+class Again(Folder):
+    """--again: a round's failed shares, and those whose yes ended, planned anew from a made-up queue."""
+
+    LINE = ("uv run agents/sim/sim.py -j 4 --mode controlled --bosses SIDNEY --types FIRE --advice full --delta 0 -n 63 "
+            "--out agents/results/sim_ctl_FIRE.csv --summary agents/results/summary_sim_ctl_FIRE.csv")
+    WATER = LINE.replace("FIRE", "WATER")
+    THEN = {"date": "2026-12-30", "words": "yes, run it", "until": "2026-12-31"}  # over at NOW
+    NEW = {"date": "2027-01-05", "words": "yes, again", "until": "2027-01-06"}
+
+    def queued(self, *states: str, until: str = "2026-12-31", lines: str | None = None) -> list[dict]:
+        """A queue of one share a state, made by the planner and `add`; the state is set by hand, as `event` leaves it."""
+        lines = lines or "\n".join(self.LINE.replace("FIRE", kind) for kind in ("FIRE", "WATER", "GRASS", "ICE")[:len(states)])
+        code, said = self.run_at(AT, self.lines(lines), more=said_yes({**self.THEN, "until": until}), out=self.root / "first.json")
+        self.assertEqual(code, 0, said)
+        self.add(self.root / "first.json")
+        data = json.loads(self.queue.read_text())
+        for job, state in zip(data["jobs"], states):
+            job["state"] = state
+            if state == "stopped":
+                job.update(tries=1, reason="timed-out")
+        self.write_queue(data["jobs"])
+        return data["jobs"]
+
+    def write_queue(self, jobs: list) -> None:
+        self.queue.write_text(json.dumps({"jobs": jobs}))
+
+    def again(self, now: str = NOW, yes: dict | None = NEW, more: tuple = (), round_id: str = "made-up", out: Path | None = None) -> tuple[int, str]:
+        words = ["--again", "--round", round_id, "--queue", str(self.queue), "--out", str(out or self.out),
+                 *(said_yes(yes) if yes else ()), *more]
+        said = io.StringIO()
+        with contextlib.redirect_stdout(said), contextlib.redirect_stderr(said), mock.patch.object(scheduler, "now_text", return_value=now):
+            code = sim_jobs.main(words)
+        return code, said.getvalue()
+
+    def refused(self, why: str, **given) -> str:
+        before = self.queue.read_bytes() if self.queue.exists() else None
+        code, said = self.again(**given)
+        self.assertEqual((code, len(said.splitlines())), (2, 1), said)
+        self.assertIn(why, said)
+        self.assertFalse(self.out.exists())
+        self.assertEqual(self.queue.read_bytes() if self.queue.exists() else None, before)
+        return said
+
+    def test_the_failed_share_is_planned_and_the_done_one_is_not(self) -> None:
+        failed, done = self.queued("stopped", "done")
+        before = self.queue.read_bytes()
+        code, said = self.again()
+        self.assertEqual(code, 0, said)
+        self.assertEqual(self.queue.read_bytes(), before)  # the planner queues nothing
+        (job,) = self.jobs()
+        self.assertEqual(job["id"], f"{failed['id']}-again2")
+        self.assertEqual(job["owner_yes"], self.NEW)
+        self.assertIs(job["repeat_on_purpose"], True)
+        for name in ("kind", "where", "commit", "rom_sha1", "key", "round"):
+            self.assertEqual(job[name], failed[name], name)
+        self.assertEqual(kept(job["command"]), kept(failed["command"]))
+        self.assertEqual(after(job["command"], "-j"), after(failed["command"], "-j"))
+        folder = f"agents/results/rounds/made-up/jobs/{job['id']}/"
+        self.assertEqual([job["command"][6], job["command"][8]], [folder + "sim_ctl_fire.csv", folder + "summary_sim_ctl_fire.csv"])
+        self.assertIn(f"{failed['id']} (stopped, timed-out) -> {job['id']}", said)
+        self.assertNotIn(done["id"], said)
+        self.assertIn("1 done", said)
+        self.assertIn("3 jobs: 1 waiting", self.add())
+        orders = scheduler.Queue(json.loads(self.queue.read_text()), COVERED).plan(NOW)
+        (start,) = [order for order in orders if order.startswith("START: ")]
+        self.assertIn(job["id"], start)
+
+    def test_a_share_whose_yes_ended_is_planned_and_one_with_a_good_yes_waits(self) -> None:
+        (ended,) = self.queued("waiting")
+        self.refused("nothing to plan again in the round made-up", now="2026-12-31T23:59:59Z", yes={**self.THEN, "words": "yes, again"})
+        code, said = self.again(now="2027-01-01T00:00:00Z", yes={"date": "2027-01-01", "words": "yes, again", "until": "2027-01-02"})
+        self.assertEqual(code, 0, said)
+        self.assertEqual([job["id"] for job in self.jobs()], [f"{ended['id']}-again2"])
+        self.assertIn("(its yes ended 2026-12-31)", said)
+        self.assertIn(f"withdraw the entries whose yes ended (scheduler.py event withdrawn --job ID --reason TEXT): {ended['id']}\n", said)
+        self.add()
+
+    def test_a_share_is_planned_once_and_never_after_it_is_done(self) -> None:
+        (first,) = self.queued("stopped")
+        self.assertEqual(self.again()[0], 0)
+        self.add()
+        data = json.loads(self.queue.read_text())["jobs"]
+        second = data[1]
+        self.out = self.root / "second.json"
+        self.refused("(1 still waiting or running)")
+        for state in ("assigned", "running"):
+            self.write_queue([first, {**second, "state": state, "slot": 5}])
+            self.refused("(1 still waiting or running)")
+        self.write_queue([first, {**second, "state": "done"}])
+        self.refused("(1 done)")
+        self.write_queue([first, {**second, "state": "withdrawn"}])  # the newest entry says the share is not wanted
+        self.refused("(1 withdrawn)")
+        self.write_queue([first, {**second, "state": "stopped", "tries": 1}])  # both failed: one entry, after the newer one
+        code, said = self.again()
+        self.assertEqual(code, 0, said)
+        self.assertEqual([job["id"] for job in self.jobs()], [f"{first['id']}-again3"])
+        self.assertTrue(self.jobs()[0]["note"].endswith(f"; again for {second['id']}"))
+        self.assertEqual(self.jobs()[0]["note"].count("again for"), 1)
+
+    def test_the_same_work_done_under_another_round_or_key_is_not_planned(self) -> None:
+        (failed,) = self.queued("stopped")
+        for change in ({"round": "another"}, {"key": "typed by hand"}):  # one key, or one command, commit and ROM
+            with self.subTest(change=change):
+                done = {**copy.deepcopy(failed), **change, "id": "by-hand", "state": "done"}
+                self.write_queue([failed, done])
+                self.refused("(1 done)")
+
+    def test_without_a_good_new_yes_nothing_is_written(self) -> None:
+        self.queued("stopped", "done")
+        self.refused("--again writes nothing without the owner's new yes", yes=None)
+        self.refused("that day is over", yes=self.THEN)
+        self.refused("is before the day of the yes", yes={**self.NEW, "until": "2027-01-04"})
+        self.refused("a yes is good for 7 at most", yes={**self.NEW, "until": "2027-01-13"})
+        self.refused("all three, or none", yes=None, more=("--yes-date", "2027-01-05"))
+
+    def test_a_round_with_nothing_failed_writes_nothing(self) -> None:
+        self.refused("(the queue has no sim-share job of it)")  # no queue file at all
+        self.queued("done", "done")
+        self.refused("nothing to plan again in the round made-up: none of its shares is stopped or waits with a yes that ended (2 done)")
+        self.refused("(the queue has no sim-share job of it)", round_id="another")
+
+    def test_what_the_queue_says_is_not_given_again(self) -> None:
+        self.queued("stopped")
+        for more in (("--commit", "HEAD"), ("--rate", "2.5"), ("--minutes", "5"), ("--where", "here"), ("--built", "."),
+                     ("--builds-on", "x.csv"), ("lines.txt",)):
+            with self.subTest(more=more):
+                self.refused("--again reads the shares from the queue and takes no", more=more)
+
+    def test_an_entry_that_is_not_whole_is_named_and_not_copied(self) -> None:
+        (failed,) = self.queued("stopped")
+        self.write_queue([{**failed, "commit": "short"}])
+        self.refused(f"{failed['id']}: the queue's entry is not whole")
 
 
 class Refused(Folder):
