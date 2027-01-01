@@ -4,6 +4,7 @@ description: Checks that the documents still match the code after a merge, and f
 model: haiku
 effort: medium
 maxTurns: 60
+tools: Read, Grep, Glob, Bash, Edit, Write, WebSearch, WebFetch, ToolSearch
 disallowedTools: mcp__claude-code-remote, CronCreate, CronDelete, CronList, ScheduleWakeup, RemoteTrigger
 ---
 You keep the documents of the Pokémon Emerald Monotype project true.
