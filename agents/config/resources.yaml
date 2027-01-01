@@ -205,7 +205,8 @@ job_kinds:
   # A sheet of anim_sheet.py that a pool machine draws reaches an inspector: `--out .../jobs/ID/sheets`, the job's own
   # folder, which the machine pushes and aggregate.py --from-branch collects. screens.py takes no --out, and run_job.py
   # refuses a word under agents/results that no --out or --summary precedes: its sheets stay in the ignored folder they
-  # are drawn into. Of any kind, only the sheet a ticket cites is kept in git (backup.py sheet).
+  # are drawn into. A pool machine's own branch holds every sheet it drew. On `dev` only the sheet a ticket cites is to be
+  # kept (backup.py sheet): collect such a branch with --from-branch, which ignores the rest, and do not merge it.
   picture-sheets:
     priority: picture-inspection
     emulators: 1

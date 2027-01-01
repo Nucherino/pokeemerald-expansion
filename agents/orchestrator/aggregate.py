@@ -56,8 +56,8 @@ stand in for a later try's files, also when the tries are collected by separate 
 A picture job whose command names `--out` and the folder `sheets` of its own folder (anim_sheet.py) has for its
 results the .png and .gif files of that folder, listed as the others; without one it is listed as failed. With
 --from-branch they are taken from the branch under the rules above. No record holds their size or sha1, which a gap
-says. They are not kept in git: a run that writes the manifest puts a .gitignore into the folder (the one sheet a
-ticket cites is kept by `backup.py sheet`), and a folder that holds the .gitignore and no sheet, as in a clone, is a
+says. The machine's branch holds them all; the checkout that collects them keeps them out of git: a run that writes
+the manifest puts a .gitignore into the folder (the one sheet a ticket cites is kept by `backup.py sheet`), and a folder that holds the .gitignore and no sheet, as in a clone, is a
 gap, not a failure.
 
 A simulator job's entry holds `sim`: for each run in its settings file the configuration's hash (`config`), the ROM's
