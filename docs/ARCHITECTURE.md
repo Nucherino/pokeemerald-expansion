@@ -49,6 +49,10 @@ Generated files are never edited by hand: change the script and run it. `app/REA
 
 Each layer is dearer than the one above, so a question goes to the cheapest layer that can answer it.
 
+The hack's own unit tests are in `tests/unit/monotype/`, one file per area (rules, wild, bosses, story and so on:
+[`tests/README.md`](../tests/README.md) says which holds what), so that two tickets rarely change the same file; a new
+area gets a new file.
+
 ## How a change travels
 
 ```mermaid
