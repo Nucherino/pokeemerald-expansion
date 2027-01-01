@@ -31,8 +31,9 @@ Every command is in `docs/WORKFLOWS.md`. The ones used daily, from the root: `ma
 - The showcase's data is updated whenever a game change reaches `dev`, without asking (the owner's standing yes,
   Jan 1, 2027; `docs/WORKFLOWS.md`, "Showcase"). Its wording still waits for the owner.
 - A ticket marked `needs_owner: yes` is not built before the yes. Ask in plain words, with what it changes.
-- A follow-up ticket found while building may be approved by you when it changes no rule; one that changes a rule,
-  a check or the push gate waits for the owner.
+- A follow-up ticket found while building may be approved by you when it changes no rule. A tool ticket that
+  makes a check stricter or repairs it is also yours to approve (the owner's standing yes, Jan 1, 2027). One that
+  changes a rule, would let something pass that fails today, or touches the push gate's table waits for the owner.
 - What stays closed without the owner's dated yes is listed in `docs/WORKFLOWS.md`, "Jobs and locks" ("What stays
   closed without the owner's yes").
 

@@ -342,3 +342,10 @@ ask".
   BUG-027 changes a Leader's team (balance) and TLS-319 changes a check ("a follow-up ... that changes a rule, a
   check or the push gate waits for the owner"). Whether tool tickets that change a check or the push gate should
   also go without asking is asked of the owner once; until an answer the rule stands as written.
+
+## Jan 1, 2027, 22:03 UTC: the asking rule is loosened
+
+The owner's words, whole: "Option 2 loosen it". The option as asked: "Loosen it for checks: I build tool tickets
+that make a check stricter or repair it, and only ask when a change would let something pass that fails today, or
+touches the push gate's table." Written into `CLAUDE.md`, "Who decides", as a standing yes. Unchanged: a ticket
+that changes a rule or a Leader's team, or anything else on the list of what stays closed, waits for the owner.
