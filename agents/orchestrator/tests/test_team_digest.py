@@ -179,7 +179,7 @@ class Made(unittest.TestCase):
         (self.root / "soft/teams.json").symlink_to(mine)
         os.link(mine, self.root / "hard-outside/teams.json")
         before = self.files()
-        for folder in ("hard", "soft", "hard-outside"):
+        for folder in ("hard", "soft", "hard-outside", "new/../hard", "new/../soft"):
             code, said, why = self.run_main("t1", "--out", str(self.root / folder))
             self.assertEqual((code, said), (2, ""), folder)
             self.assertIn("teams.json is a link or has a second name", why, folder)

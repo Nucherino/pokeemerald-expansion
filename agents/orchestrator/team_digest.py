@@ -354,14 +354,16 @@ def main(arguments: list[str] | None = None, root: Path = REPO) -> int:
             raise No(f"'{a.round}' is not a round's name")
         if a.out is not None and (stored(a.out, root) or stored(a.out / "teams.json", root)):
             raise No(f"{a.out} is under {' or '.join(STORED)}: stored evidence is never added to; name another folder")
-        if a.out is not None and linked(a.out / "teams.json"):
+        # Looked at and written through the resolved folder: as it is written, `new/../x` reaches nothing until `new` is made.
+        folder = None if a.out is None else a.out.resolve()
+        if folder is not None and linked(folder / "teams.json"):
             raise No(f"{a.out}/teams.json is a link or has a second name: writing it would change the other file; name another folder")
         made = collect(a.round, root)
         say(team_lines(made, a.team) if a.team else summary(made))
-        if a.out is not None:
+        if folder is not None:
             try:
-                a.out.mkdir(parents=True, exist_ok=True)
-                (a.out / "teams.json").write_text(json.dumps(as_json(made), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+                folder.mkdir(parents=True, exist_ok=True)
+                (folder / "teams.json").write_text(json.dumps(as_json(made), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
             except OSError as why:
                 raise No(f"{a.out}/teams.json cannot be written: {why.strerror}") from None
     except No as why:
