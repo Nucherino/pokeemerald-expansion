@@ -3,7 +3,7 @@ id: TLS-181
 team: tools
 owner_team: engineering
 title: The seats that only read are given a list of tools, and it is shown that each still does its work
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: the second half of TLS-135, spl
 evidence: agents/results/audit-dec30/audit/engineering.json, unsafe item 10 and finding cost-3 (partly); TLS-135 as it was filed (this is its second half); agents/results/audit-dec30/probe/README.md (what each seat was offered on Dec 30)
 depends_on: TLS-135
 paths: .claude/agents/, agents/orchestrator/check_config.py, agents/orchestrator/tests/test_check_config.py, agents/teams/README.md
-assignee: -
+assignee: coder-35
 reviewer: -
 tests: python3 agents/orchestrator/check_config.py; python3 -m unittest agents/orchestrator/tests/test_check_config.py
 tokens: 0
@@ -63,3 +63,5 @@ With A or B the settings check gains a rule: a reading seat's role file has a `t
 - 2026-12-31, orchestrator: For whoever builds this: the seats that research (the research leads, the research analyst, the art director, and every seat a proposal round gives a research step: agents/teams/README.md, "A proposal round") read the web, so their lists of tools must hold the web search and the page fetch, or a proposal round's research step can read nothing. The ticket's text does not say so; the reviewer of the next session's prompt (DOC-039) found on Dec 31 that the prompt promised it and no record did.
 - 2026-12-31, orchestrator: From the tracing of Dec 31 (G-QA-missed-1): the role files of the reviewer and of QA say 'run no agents/tickets/ticket.py', and the check 'tickets' that every change asks for is that script's 'check', which only reads. TLS-280 asks for the owner's yes to correct the two sentences; point 77 of the audit's report offers to do it together with this ticket, which changes the heads of the same two files.
 - 2026-12-31, orchestrator: For whoever builds this, from the second rehearsal of the next session's start (Dec 31, at 5a12dded): the reviewers and QA of a proposal round do research of their own as well (the owner's draft: 'Reviewers and QA must independently research alternatives and a different community perspective'), so the lists of code-reviewer, qa-release, doc-keeper, analyst, artist and team-lead all hold WebSearch, WebFetch and ToolSearch (the tool search loads the first two where they are not offered at once). Shown by one real search and one page read in each of these seats' own start, not by the list alone.
+- 2027-01-01, the orchestrator: assignee set to 'coder-35' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

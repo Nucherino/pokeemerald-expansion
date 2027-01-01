@@ -3,7 +3,7 @@ id: TLS-254
 team: tools
 owner_team: engineering
 title: The documents check with `--since`: a file name without a dot, and a path part too long for the disk
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the r
 evidence: read and tried by the orchestrator (Dec 31) after notes of the reviews of the `--since` listing: in `tests/docs_check.py`, `since()` builds its table of bare file names only from names that hold a dot (`"." in short`), so a unique name without one (a script without an ending, a make file) is not followed; `look()` asks `(ROOT / name).exists()` for each word in backticks, and that call raises `[Errno 36] File name too long` for a path part over 255 characters (tried on this machine with Python 3.13: the call alone, not the whole check), which nothing catches. Neither was seen on a tracked document
 depends_on: -
 paths: tests/docs_check.py, tests/tools_check.py
-assignee: -
+assignee: coder-32
 reviewer: -
 tests: python3 tests/tools_check.py DocumentsSince; python3 tests/tools_check.py; python3 tests/docs_check.py
 tokens: 0
@@ -48,3 +48,5 @@ names that are a tracked file's whole name and appear in backticks); the path te
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). For this ticket the readers did not agree (a repair of a script that the push gate uses); the stricter reading is taken. It is approved only on the owner's recorded yes.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
+- 2027-01-01, the orchestrator: assignee set to 'coder-32' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

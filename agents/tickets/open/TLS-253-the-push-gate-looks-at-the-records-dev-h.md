@@ -3,7 +3,7 @@ id: TLS-253
 team: tools
 owner_team: engineering
 title: The push gate looks at the records `dev` holds, not only at those of the checkout
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 31: the last follow-ups, from the r
 evidence: two writers and a reviewer of DOC-018 (Dec 31; its Log; guide 10 of the operations set now states the limit as a rule): in `agents/orchestrator/pre_push.py`, `write_record` never writes over a record that HEAD holds but does not look at `origin/dev`, so a checkout that lacks dev's record commit writes a new record under the same name as dev's; `run` raises "run the build for this commit first (--only build)" also when only `dev` holds the commit's build record, where a build here can give another ROM than that record names; `passed_before` and `held()` look at HEAD alone. Read from the code by each of them, not tried with a push
 depends_on: -
 paths: agents/orchestrator/pre_push.py, agents/orchestrator/tests/test_pre_push.py, docs/ops/how-to/10-run-the-push-gate.md, docs/ops/how-to/12-triage-a-failed-push-gate.md, docs/WORKFLOWS.md
-assignee: -
+assignee: coder-33
 reviewer: -
 tests: cd agents/orchestrator/tests && python3 -m unittest test_pre_push test_routing; python3 agents/orchestrator/pre_push.py --list
 tokens: 0
@@ -54,3 +54,5 @@ the script now does.
 - 2026-12-31, orchestrator: needs_owner is now yes: this ticket is in point 69 of agents/results/audit-dec30/owner-questions-4.md. On Dec 31 two reviewers that had approved none of the audit's follow-ups held them against the owner's rule of Dec 30 (the ledger, O29: a follow-up that brings a new fault of a check, a new guarded file or a new refusal of a tool is asked first). They found that this one changes a check, the push gate or a refusal, or could not rule it out. It is approved only on the owner's recorded yes.
 - 2026-12-31, orchestrator: the owner's yes of 2026-12-31 recorded: "Extra: all of them. All eleven are approved; I build what fits before 19:00 and park the rest. [The option the owner chose, as it was put to them on Dec 31 for this ticket and ten others; answered at 12:26 UTC.]"
 - 2026-12-31, orchestrator: proposed to approved. the owner's yes of Dec 31, 12:26 UTC
+- 2027-01-01, the orchestrator: assignee set to 'coder-33' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
