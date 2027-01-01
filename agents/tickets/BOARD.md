@@ -63,7 +63,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-255](open/TLS-255-the-worktree-script-refuses-an-id-that-i.md) | tools | engineering | The worktree script refuses an id that is no ticket being built | low | 1 | small | **yes** 2026-12-31 |  |  |
 | [TLS-265](open/TLS-265-a-stored-game-keeps-the-list-of-pictures.md) | tools | engineering | A stored game keeps the list of pictures its player was shown | low | 1 | small | **yes** 2026-12-31 |  |  |
 
-## Proposed (47)
+## Proposed (48)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
@@ -86,6 +86,7 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-279](open/TLS-279-the-simulator-s-fingerprint-of-a-fight-l.md) | tools | engineering | The simulator's fingerprint of a fight leaves out the program that steers the emulator | normal | 1 | small | **yes** |  |  |
 | [TLS-292](open/TLS-292-a-game-that-ends-at-its-end-badge-leaves.md) | tools | engineering | A game that ends at its end Badge leaves the save of that Badge and its closing review | normal | 1 | normal |  |  |  |
 | [TLS-295](open/TLS-295-the-animation-sheets-go-on-after-a-move.md) | tools | engineering | The animation sheets go on after a move whose turn never ends | normal | 1 | small |  |  |  |
+| [TLS-311](open/TLS-311-the-story-check-s-fight-driver-picks-the.md) | tools | engineering | The story check's fight driver picks the next Pokemon when the game asks for one | normal | 1 | normal | **yes** |  |  |
 | [TXT-040](open/TXT-040-the-first-trial-s-call-says-what-the-thr.md) | text | player-experience | The first trial's call says what the three trials are for, and a later demand before a door is told when its first piece opens | normal | 1 | small | **yes** |  |  |
 | [TXT-041](open/TXT-041-outside-the-written-scenes-each-mentor-o.md) | text | player-experience | Outside the written scenes each mentor opens in their own voice: one own first line for the Gym advice, the talk after a loss and the trial call | normal | 1 | normal | **yes** |  |  |
 | [TLS-298](open/TLS-298-the-tool-that-films-a-move-never-presses.md) | tools | engineering | The tool that films a move never presses a button, and crashes when a message waits for one | low | 4 | small |  |  |  |
@@ -115,12 +116,13 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 | [TLS-302](open/TLS-302-the-command-after-an-accept-sees-four-mo.md) | tools | engineering | The command after an accept sees four more ways to go wrong | low | 1 | small |  |  |  |
 | [TLS-303](open/TLS-303-scripts-in-the-working-folders-and-the-r.md) | tools | engineering | Scripts in the working folders and the results also ask the check that reads every Python file | low | 1 | small | **yes** |  |  |
 
-## Discovered (4)
+## Discovered (5)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [TXT-045](open/TXT-045-four-more-places-call-the-type-s-legenda.md) | text | player-experience | Four more places call the type's legendary flying or of the sky (Fortree, a rival's call, Mt. Pyre's summit, the Sky Pillar) | normal | 2 | small | **yes** |  |  |
 | [BAL-048](open/BAL-048-the-gym-advice-table-no-longer-matches-i.md) | balance | balance | The Gym advice table no longer matches its script: about 35 rows at the start of the variety batch, 14 more after it | normal | 1 | small |  |  |  |
+| [BAL-049](open/BAL-049-a-rival-s-lead-does-not-always-come-out.md) | balance | balance | A rival's lead does not always come out last, though the rivals' table says it does | normal | 1 | small |  |  |  |
 | [DOC-066](open/DOC-066-three-pages-say-a-holder-that-is-only-ou.md) | docs | documentation | Three pages say a holder that is only outlived is stopped or reported in a way the lock script no longer does | normal | 1 | small |  |  |  |
 | [TLS-308](open/TLS-308-a-check-machine-gave-its-job-a-ten-minut.md) | tools | engineering | A check machine gave its job a ten-minute limit and the part was lost; the briefs give the limit as a number | normal | 1 | small |  |  |  |
 

@@ -1,0 +1,48 @@
+---
+id: TLS-311
+team: tools
+owner_team: engineering
+title: The story check's fight driver picks the next Pokemon when the game asks for one
+status: proposed
+resume: -
+priority: normal
+needs_owner: yes
+owner_yes: -
+size: normal
+seen: 1
+found_by: orchestrator
+evidence: -
+depends_on: -
+paths: tests/play/story_check.py, tests/play/check_harness.py, tests/README.md
+assignee: -
+reviewer: -
+tests: uv run tests/play/check_harness.py; uv run tests/play/story_check.py DRAGON
+tokens: 0
+---
+
+## What
+Found on Jan 1, 2027 when the thirteenth landing's story check failed for Dragon (17 types passed), on a check machine and again on the session's machine. A senior coder traced it: the game is right. In the rival's fight in Lilycove the rival's Ice team is drawn from the type's lists, which BAL-041 changed (base: Galarian Darmanitan, Minun, Jynx, Froslass; batch: Arctozolt, Jynx, Vanillish, Froslass). Rayquaza was paralysed, Froslass moved first with Destiny Bond, both fainted, and with a Pokemon of the rival's still to come the game asked for the player's next Pokemon (CB2_UpdatePartyMenu, Task_HandleChooseMonInput). Run.fight() in tests/play/story_check.py (about line 433) returns whenever the screen is not BattleMainCB2: it takes the party menu for the fight's end and never picks a replacement, so every later step fails. A real player picks one and the fight goes on (tried by hand: Axew chosen, fight won, scene ended). The probe stuck in 3 of 10 fights on the batch and 0 of 40 on the base, so a green rerun proves nothing.
+
+## Expected outcome
+A story run in which the player's Pokemon faints while the fight goes on does what a player does: it picks the next Pokemon that can fight and plays the fight to its end. What a run must show to pass is unchanged: no step is skipped, softened or retried for this.
+
+## Proposed change
+In Run.fight(): when the game waits in the party menu for a replacement during a fight, choose the first party member that can fight (not an Egg, HP above 0), confirm, and go on with the fight. If no member can fight, the fight is lost as the game has it. A test drives one staged fight in which the lead faints with another of the foe's to come, and fails without the change. This changes a check's script, so it is the owner's to allow, and at its landing the guard for check scripts asks a second party's word.
+
+## Accepted when
+The new test fails on the old driver and passes on the new one. uv run tests/play/story_check.py DRAGON passes on the variety batch's ROM in three runs out of three, and the probe that stuck in 3 of 10 fights sticks in none of 10. The story check's other steps and what they judge are unchanged (the diff shows no changed assertion). tests/README.md says in one sentence what the driver does when a Pokemon faints.
+
+## Decided
+
+
+## Log
+- 2027-01-01, the orchestrator: section 'What' written.
+- 2027-01-01, the orchestrator: section 'Expected outcome' written.
+- 2027-01-01, the orchestrator: section 'Proposed change' written.
+- 2027-01-01, the orchestrator: section 'Accepted when' written.
+- 2027-01-01, the orchestrator: paths set to 'tests/play/story_check.py, tests/play/check_harness.py, tests/README.md' (it was '-').
+- 2027-01-01, the orchestrator: tests set to 'uv run tests/play/check_harness.py; uv run tests/play/story_check.py DRAGON' (it was '-').
+- 2027-01-01, the orchestrator: size set to 'normal' (it was 'small').
+- 2027-01-01, the orchestrator: needs_owner set to 'yes' (it was 'no').
+- 2027-01-01, the orchestrator: discovered to analyzed.
+- 2027-01-01, the orchestrator: analyzed to proposed.
