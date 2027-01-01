@@ -16,21 +16,21 @@ Written by `python3 agents/tickets/ticket.py board`: do not edit. **Owner** mark
 |---|---|---|---|---|---|---|---|---|---|
 | [TLS-309](open/TLS-309-a-clip-with-sound-of-a-battle-moment-so.md) | tools | engineering | A clip with sound of a battle moment, so the owner can hear a change | normal | 1 | small |  | coder-11 | tools.reviewer-4 |
 
-## Implementing (1)
+## Implementing (2)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
+| [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 | senior-coder-2 |  |
 | [TLS-248](open/TLS-248-the-lock-script-four-small-points-its-tw.md) | tools | engineering | The lock script: four small points its two reviewers left as notes | low | 1 | small |  | coder-12 |  |
 
-## Approved (39)
+## Approved (38)
 
 | Ticket | Team | Owner team | Title | Priority | Seen | Size | Owner | Builder | Reviewer |
 |---|---|---|---|---|---|---|---|---|---|
 | [BAL-035](open/BAL-035-what-play-is-worth-four-levels-above-the.md) | balance | balance | What play is worth four levels above the League's aces: the one number the pick lacks that needs no build | high | 1 | small | **yes** 2026-12-31 |  |  |
-| [BAL-038](open/BAL-038-four-type-changes-to-dragon-aggron-lapra.md) | balance | balance | Four type changes to Dragon: Aggron, Lapras and Tropius, with Gyarados left out | high | 1 | hard | **yes** 2027-01-01 |  |  |
-| [BAL-039](open/BAL-039-thirteen-decided-additions-for-fighting.md) | balance | balance | Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy | high | 1 | hard | **yes** 2026-12-31 |  |  |
-| [BAL-040](open/BAL-040-dragon-variety-dondozo-ekans-clauncher-a.md) | balance | balance | Dragon variety: Dondozo, Ekans, Clauncher and Tynamo | high | 1 | normal | **yes** 2027-01-01 |  |  |
-| [BAL-041](open/BAL-041-ice-variety-six-water-lines-take-ice-as.md) | balance | balance | Ice variety: six Water lines take Ice as a second type | high | 1 | normal | **yes** 2027-01-01 |  |  |
+| [BAL-039](open/BAL-039-thirteen-decided-additions-for-fighting.md) | balance | balance | Thirteen decided additions for Fighting, Steel, Ice, Dark and Fairy | high | 1 | hard | **yes** 2026-12-31 | senior-coder-3 |  |
+| [BAL-040](open/BAL-040-dragon-variety-dondozo-ekans-clauncher-a.md) | balance | balance | Dragon variety: Dondozo, Ekans, Clauncher and Tynamo | high | 1 | normal | **yes** 2027-01-01 | coder-13 |  |
+| [BAL-041](open/BAL-041-ice-variety-six-water-lines-take-ice-as.md) | balance | balance | Ice variety: six Water lines take Ice as a second type | high | 1 | normal | **yes** 2027-01-01 | coder-14 |  |
 | [TLS-253](open/TLS-253-the-push-gate-looks-at-the-records-dev-h.md) | tools | engineering | The push gate looks at the records `dev` holds, not only at those of the checkout | normal | 2 | normal | **yes** 2026-12-31 |  |  |
 | [BAL-036](open/BAL-036-the-mentor-s-advice-stays-as-strong-as-i.md) | balance | balance | The mentor's advice stays as strong as it is from Gym 4; its two weaker forms are measured only if the owner wants one | normal | 1 | small | **yes** 2026-12-31 |  |  |
 | [BAL-042](open/BAL-042-poison-variety-shelmet-and-tangela-as-se.md) | balance | balance | Poison variety: Shelmet and Tangela as second Poison types | normal | 1 | normal | **yes** 2027-01-01 |  |  |

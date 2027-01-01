@@ -14,7 +14,7 @@ found_by: The balance encounter analyst, round ideas-1: variety
 evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/ideas-1/variety-plan-check.md; agents/work/ideas-1/variety-study.md and variety-study-check.md; agents/work/ideas-1/ledger.md (the owner's words of Dec 31 and Jan 1)
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
-assignee: -
+assignee: senior-coder-3
 reviewer: -
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
@@ -43,3 +43,6 @@ Each of the nine retyped lines has its new type on every stage and form, the exc
 - 2027-01-01, the orchestrator: paths set to 'app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md' (it was 'app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype.c, tests/unit/battle, docs/DESIGN.md').
 - 2027-01-01, orchestrator: the owner's yes of 2026-12-31 recorded: "The owner, Dec 31, 2026: 'You can second types on catchable species. Also the nine retypes and four free additions.' The four additions without a retype and the nine retypes of species nobody catches are this ticket's thirteen."
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: assignee set to 'senior-coder-3' (it was '-').
+- 2027-01-01, the orchestrator: assignee set to 'senior-coder-3' (it was 'senior-coder-3').
+- 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets from one start, on the owner's word of Jan 1, 2027 ('Yes run the variety tickets side by side'); one senior coder joins them. The ticket tool lets only one of tickets that share a path stand as implementing, so this ticket's state follows when its report is in.
