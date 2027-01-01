@@ -3,7 +3,7 @@ id: TLS-194
 team: tools
 owner_team: engineering
 title: The queue's script: four edges of entries written by hand
-status: implementing
+status: review
 resume: -
 priority: low
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: the build and the review of TLS-182, Dec 30, at `1a3bf628` (the notes 
 depends_on: -
 paths: agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py
 assignee: senior-coder-4
-reviewer: tools.reviewer-8
+reviewer: tools.reviewer-15
 tests: python3 -m unittest agents/orchestrator/tests/test_scheduler.py; python3 agents/orchestrator/scheduler.py replay agents/orchestrator/tests/lost-slot.json
 tokens: 0
 ---
@@ -78,3 +78,8 @@ reason.
 - 2027-01-01, the orchestrator: paths set to 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py' (it was 'agents/orchestrator/scheduler.py, agents/orchestrator/tests/test_scheduler.py, tests/tools_check.py, tests/tools_check.py').
 - 2027-01-01, the orchestrator: review to implementing.
 - 2027-01-01, the orchestrator: assignee set to 'senior-coder-4' (it was 'coder-22').
+- 2027-01-01, senior-coder-4: Second try (branch t/TLS-194-2, 6cfcc699): the first try ran the settings check before every command, authorize included, which reads no queue; main() now skips it for authorize only, and a new test runs authorize with approval-only settings and with a misspelt kind key (both fail without the fix). tests/tools_check.py is unchanged: 264 tests OK. The four edges are untouched. Still open from the first report: three points in sim_jobs.py and the sentences of docs/WORKFLOWS.md, 'Jobs and locks', both outside the paths.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-15' (it was 'tools.reviewer-8').
+- 2027-01-01, tools.reviewer-15: verdict accept for commit 6cfcc69958e7123b6b900c8311ea5754679499b4: Review of 6cfcc699: accept, no must-fix. Skipping is right: authorize builds no queue and asks what the play line asks; 5753 made-up settings gave no traceback and no entry written on a refusal. The skip is one command wide: status, add, plan, replay and all six events still refuse a misspelt key. The new test fails with the old line. tools_check 264 OK; test_scheduler 117 OK.
+- 2027-01-01, the orchestrator: testing to review.
