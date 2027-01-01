@@ -349,3 +349,10 @@ The owner's words, whole: "Option 2 loosen it". The option as asked: "Loosen it 
 that make a check stricter or repair it, and only ask when a change would let something pass that fails today, or
 touches the push gate's table." Written into `CLAUDE.md`, "Who decides", as a standing yes. Unchanged: a ticket
 that changes a rule or a Leader's team, or anything else on the list of what stays closed, waits for the owner.
+
+## Jan 1, 2027, 22:08 UTC: Clay's box says what helps the player
+
+The owner's words, whole: "Say what helps the player". The option as asked (2 of 3, for TXT-046): "Clay tells the
+player to teach Drilbur Metal Claw and that Sandshrew learns it by itself by level 12. The advice table's row for
+Sandshrew changes with it." Built as a second round of TXT-046 after BUG-027 (their paths meet in the unit tests'
+folder); the finished box is shown to the owner.
