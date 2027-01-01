@@ -3,8 +3,8 @@ id: TLS-161
 team: tools
 owner_team: art
 title: A check redraws each generated screen and compares it with the file in the game
-status: blocked
-resume: testing
+status: review
+resume: -
 priority: normal
 needs_owner: no
 owner_yes: -
@@ -53,3 +53,5 @@ lists such files, and none is "repaired" by the ticket.
 - 2027-01-01, the orchestrator: testing to blocked. Built and read; its reviewer's verdict is fix with no must-fix, and what it asks for (the new script in the guard check-scripts and in a rule of the routing table) changes the push gate, which is the owner's to allow. Asked of the owner on Jan 1, 2027. The work stays on its machine's branch.
 - 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-20' (it was 'tools.reviewer-12').
 - 2027-01-01, tools.reviewer-20: verdict accept for commit 32fd2bb45542be9cb629785c097a0de65b66d4fe: Second review at 32fd2bb4, with the gate entries set aside (they are TLS-312): accept, no must-fix. Ran: gfx_check in a full clone, 85 files, 0 differ, exit 0, 5 s; all 85 drawn files altered at once, all 85 named; GeneratedScreens 9 pass and all 9 fail on the start commit; tools_check in a shallow clone 273 tests, 5 skipped, 1 Fleet failure that also fails on the start commit; docs_check 0 missing; check_config 0 faults; test_routing 29 pass. Not must-fix: in a shallow clone (the session's own checkout is one) a changed picture gives exit 3, not a failure, and the tools_check test then skips, so the gate there checks no screens until the clone is made whole; docs/WORKFLOWS.md does not name gfx_check.py. Not run: make, emulator, the other orchestrator tests, a run without Pillow.
+- 2027-01-01, the orchestrator: blocked to testing.
+- 2027-01-01, the orchestrator: testing to review.

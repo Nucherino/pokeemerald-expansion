@@ -3,7 +3,7 @@ id: TLS-311
 team: tools
 owner_team: engineering
 title: The story check's fight driver picks the next Pokemon when the game asks for one
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: -
 depends_on: -
 paths: tests/play/story_check.py, tests/play/check_harness.py, tests/README.md
 assignee: coder-36
-reviewer: -
+reviewer: tools.reviewer-26
 tests: uv run tests/play/check_harness.py; uv run tests/play/story_check.py DRAGON
 tokens: 0
 ---
@@ -50,3 +50,8 @@ The new test fails on the old driver and passes on the new one. uv run tests/pla
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-36' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-36: Built at bcd22755 (branch t/TLS-311; tests/README.md, tests/play/check_harness.py, tests/play/story_check.py; 97 lines added, 7 removed; no step or assertion changed). Run.fight(): off the battle screen it returns only when fight_goes_on() is false (gMain.inBattle off or gBattleOutcome set); otherwise send_next() waits, or in the send-out party menu sends the first Pokemon that is no Egg and has HP above 0; one added press of A answers the wild 'Use next Pokemon?' prompt. New test check_fight_sends_next in check_harness.py (Roxanne and a wild Regirock): the old driver fails it ('the driver left the fight at CB2_InitPartyMenu with outcome 0, wanted 1'). check_harness exit 0; story check DRAGON three times clean (831 s, 772 s, 696 s), WATER once clean (857 s); the Lilycove fight replayed ten times: 0 stuck, the lead fainted in 4, all 4 reached the party screen and won. tools_check 262 OK; the orchestrator's tests 1010 OK. Not run: the other 16 types. Not handled: a tag battle's party layout (none in the story check's list of bosses).
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer-26' (it was '-').
+- 2027-01-01, tools.reviewer-26: verdict accept for commit bcd2275521e860b1d0a86a4ddce1ecd8d45c576d: Review at bcd22755: accept, no must-fix. 'Nothing changed in what a run must show' holds: no assertion, step, expected value or exit path differs; the added A changes only how the driver plays (it answers 'Use next Pokemon?' with yes; without it the test's wild fight ends as ran away). The fight loop stays capped at 4000 steps; a loss still ends as outcome 2. Ran: check_harness ok; the old fight() fails the trainer and the wild case; scratch probes: an Egg is skipped, all fainted loses, a double battle refuses the partner already out and then wins; DRAGON -j 2 clean in 720 s; DRAGON rivals only, 6 runs clean, one with a faint, a replacement and a win; PSYCHIC rivals and bosses clean; tools_check 262 OK. Not must-fix: other screens in the middle of a battle (Revival Blessing, the move-learn summary) now wait out the cap and report 'a battle did not end'; a multi battle's layout differs (not reached by the story check); the test does not cover an Egg.
+- 2027-01-01, the orchestrator: testing to review.
