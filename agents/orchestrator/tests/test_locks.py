@@ -1077,7 +1077,7 @@ class Run(Machine):
             wait_until(self, lambda: (Path("/proc") / str(process.pid) / "cmdline").read_bytes().startswith(b"sh\0"))
             return process
         foreign = {"another folder, as an older `run` passed it on": shell(MONOTYPE_LOCKS=other),
-                   "another folder by the mark of its `run`": shell(MONOTYPE_JOB_LOCKS=other, MONOTYPE_LOCKS=here),
+                   "another folder by the mark of its `run`": shell(MONOTYPE_JOB_LOCKS=other),
                    "no folder named: the default one, which this is not": shell()}
         own = {"the mark of its `run`, its own locks moved": shell(MONOTYPE_JOB_LOCKS=here, MONOTYPE_LOCKS=other),
                "an older `run`, which passed the folder on": shell(MONOTYPE_LOCKS=here),
@@ -1094,6 +1094,15 @@ class Run(Machine):
         self.assertEqual((done.returncode, done.stderr), (3, ""))
         self.assertEqual((self.one / "named.txt").read_text(), here + "\n")
         self.assertEqual({case: process.poll() for case, process in foreign.items()}, dict.fromkeys(foreign))  # not waited for, not stopped
+
+    def test_a_jobs_own_folder_decides_also_inside_another_job(self) -> None:
+        """A `run` of an older version passes only MONOTYPE_LOCKS on: inside a newer job, that job's mark stays beside it."""
+        env = {**self.marked("r6-fire"), "MONOTYPE_LOCKS": str(self.root / "locks"), "MONOTYPE_JOB_LOCKS": str(self.root / "outer-locks")}
+        shell = subprocess.Popen(["sh", "-c", "sleep 60; true"], cwd=self.one, start_new_session=True, env=env)
+        self.started.append(shell)
+        self.addCleanup(lambda: shell.poll() is None and os.killpg(shell.pid, signal.SIGKILL))
+        wait_until(self, lambda: (Path("/proc") / str(shell.pid) / "cmdline").read_bytes().startswith(b"sh\0"))
+        self.assertEqual(locks.starting("r6-fire"), [shell.pid])
 
     def test_the_line_for_locks_that_cannot_be_written_names_what_is_still_alive(self) -> None:
         """A players job whose program cannot be stopped: the launcher ended by itself, or was stopped."""
@@ -1142,6 +1151,16 @@ class Run(Machine):
         self.assertEqual(after.returncode, 0)
         self.assertRegex(after.stderr, "^took over from the job r6-fire ")
 
+    def test_a_holder_kept_for_what_outlived_a_session_keeps_the_commands_session(self) -> None:
+        """`run` gives no session then, since none of its command's programs is left: the one it recorded stays."""
+        self.players()
+        code, said = self.quietly(*self.leaving(), kind="left-behind")
+        command, left = self.started[-1].pid, self.pid_in(self.one / "left.pid")
+        self.end_later(left)
+        self.assertEqual((code, said), (0, [f"the job r6-tools is over, and of its programs 1 still alive (process {left})"]))
+        (holder,) = self.locks().read()
+        self.assertEqual((holder["started"], holder["session"], bool(holder["session_started"])), ("ended", command, True))
+
     def test_after_a_killed_run_what_a_player_left_holds_the_lock_past_the_limit(self) -> None:
         self.players()
         job = self.start_job("--job", "r6-fire", "--kind", "left-behind", "--", *self.leaving(stays=60))
@@ -1158,8 +1177,8 @@ class Run(Machine):
         with self.assertRaisesRegex(locks.LockTimeout, "the job r6-fire .* holds the run folders of players"):
             self.take("second", "left-behind")
         self.assertEqual(len(self.said), 1)
-        self.assertRegex(self.said[0], rf"^could not stop all that was left of the job r6-fire \(left-behind\): .*; 1 still alive \(process {left}\)\. A session without a program that "
-                                       r"carries the job's mark is not touched; what outlived the first program of its session is not stopped for that alone, and holds the locks until it ends$")
+        self.assertRegex(self.said[0], rf"^nothing was tried to stop what is left of the job r6-fire \(left-behind\): .*; 1 still alive \(process {left}\)\. "
+                                       r"What outlived the first program of its session is not stopped for that alone, and holds the locks until it ends$")
         self.assertFalse(gone(left))
 
     def test_after_a_killed_run_a_shell_a_player_left_is_not_stopped_at_the_limit(self) -> None:
@@ -1180,7 +1199,7 @@ class Run(Machine):
             self.take("second", "left-behind")
         self.assertEqual((gone(shell), gone(under)), (False, False))
         self.assertEqual(len(self.said), 1)
-        self.assertRegex(self.said[0], r"^could not stop all that was left of the job r6-fire \(left-behind\): .*; 2 still alive ")
+        self.assertRegex(self.said[0], r"^nothing was tried to stop what is left of the job r6-fire \(left-behind\): .*; 2 still alive ")
 
     def test_what_a_player_leaves_without_the_mark_of_this_folder_is_not_counted(self) -> None:
         """As before: without the proof a session is not the job's."""
