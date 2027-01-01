@@ -1,0 +1,54 @@
+{
+ "check": "story",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/story_check.py",
+  "-j",
+  "4",
+  "BUG",
+  "FIGHTING",
+  "GROUND",
+  "ROCK"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-01T07:59:46Z",
+ "ended": "2027-01-01T08:16:04Z",
+ "seconds": 978.0,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "4/4 types clean in 975s; sheets in tests/play/results/story/"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "Installed 29 packages in 10ms",
+  "BUG credits: 168s to THE END watched, 5.7s with START",
+  "GROUND credits: 168s to THE END watched, 5.7s with START",
+  "BUG played, 966s: ['party: GENESECT Lv95 HP 318/318 BUG/STEEL; VOLCARONA Lv52 HP 169/169 BUG/FIRE; VESPIQUEN Lv59 HP 176/176 BUG/FLYING; PINSIR Lv58 HP 167/167 BUG; ARMALDO Lv63 HP 193/193 ROCK/BUG; (egg) HERACROSS']",
+  "FIGHTING credits: 168s to THE END watched, 5.7s with START",
+  "ROCK credits: 168s to THE END watched, 5.7s with START",
+  "FIGHTING played, 973s: ['party: ZAMAZENTA_HERO Lv95 HP 325/325 FIGHTING; MIENSHAO Lv55 HP 149/149 FIGHTING; HAWLUCHA Lv60 HP 188/188 FIGHTING/FLYING; EMBOAR Lv59 HP 223/223 FIRE/FIGHTING; KOMMO_O Lv58 HP 179/179 DRAGON/FIGHTING; (egg) HERACROSS']",
+  "GROUND played, 973s: ['party: LANDORUS_THERIAN Lv95 HP 315/315 GROUND/FLYING; KROKOROK Lv56 HP 143/143 GROUND/DARK; MUDSDALE Lv60 HP 215/215 GROUND; STEELIX Lv60 HP 185/185 STEEL/GROUND; GARCHOMP Lv58 HP 217/217 DRAGON/GROUND; (egg) SWINUB']",
+  "ROCK played, 975s: ['party: DIANCIE Lv95 HP 238/238 ROCK/FAIRY; RAMPARDOS Lv57 HP 186/186 ROCK; STONJOURNER Lv58 HP 207/207 ROCK; AERODACTYL Lv58 HP 184/184 ROCK/FLYING; TYRANITAR Lv58 HP 207/207 ROCK/DARK; (egg) KABUTO']",
+  "BUG       ok   party: GENESECT Lv95 HP 318/318 BUG/STEEL; VOLCARONA Lv52 HP 169/169 BUG/FIRE; VESPIQUEN Lv59 HP 176/176 BUG/FLYING; PINSIR Lv58 HP 167/167 BUG; ARMALDO Lv63 HP 193/193 ROCK/BUG; (egg) HERACROSS",
+  "FIGHTING  ok   party: ZAMAZENTA_HERO Lv95 HP 325/325 FIGHTING; MIENSHAO Lv55 HP 149/149 FIGHTING; HAWLUCHA Lv60 HP 188/188 FIGHTING/FLYING; EMBOAR Lv59 HP 223/223 FIRE/FIGHTING; KOMMO_O Lv58 HP 179/179 DRAGON/FIGHTING; (egg) HERACROSS",
+  "GROUND    ok   party: LANDORUS_THERIAN Lv95 HP 315/315 GROUND/FLYING; KROKOROK Lv56 HP 143/143 GROUND/DARK; MUDSDALE Lv60 HP 215/215 GROUND; STEELIX Lv60 HP 185/185 STEEL/GROUND; GARCHOMP Lv58 HP 217/217 DRAGON/GROUND; (egg) SWINUB",
+  "ROCK      ok   party: DIANCIE Lv95 HP 238/238 ROCK/FAIRY; RAMPARDOS Lv57 HP 186/186 ROCK; STONJOURNER Lv58 HP 207/207 ROCK; AERODACTYL Lv58 HP 184/184 ROCK/FLYING; TYRANITAR Lv58 HP 207/207 ROCK/DARK; (egg) KABUTO",
+  "4/4 types clean in 975s; sheets in tests/play/results/story/"
+ ],
+ "part": {
+  "k": 1,
+  "n": 5,
+  "words": [
+   "BUG",
+   "FIGHTING",
+   "GROUND",
+   "ROCK"
+  ]
+ }
+}

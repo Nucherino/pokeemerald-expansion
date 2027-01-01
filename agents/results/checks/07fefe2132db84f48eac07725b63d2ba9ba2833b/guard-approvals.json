@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the queue diff and found only five added script-only gate-part story jobs for 682ddbd1 from d09b3cd7 on slots 1 to 5, each with a digest that fits the queue's own function and the Dec 30 standing yes, and no earlier job or other guarded file changed.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T08:00:49Z"
+}
