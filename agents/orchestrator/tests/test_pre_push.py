@@ -1444,6 +1444,124 @@ class Gate(unittest.TestCase):
         self.assertEqual(pushed.returncode, 0, pushed.stderr)
         self.git("fetch", "-q", "origin")
 
+    def only_dev_holds(self, change: str) -> str:
+        """Pushes this checkout's records to the made-up dev and takes the branch back to `change`: what a checkout
+        that was not brought up to date holds. Returns the records' folder, from the root."""
+        self.assertEqual(self.push("HEAD:dev", "--no-verify").returncode, 0)
+        self.git("fetch", "-q", "origin")
+        self.git("reset", "-q", "--hard", change)
+        return f"agents/results/checks/{change}"
+
+    def bring(self, *paths: str) -> None:
+        """What the script says to do with a record only dev holds."""
+        self.git("checkout", "-q", "origin/dev", "--", *paths)
+        self.git("commit", "-q", "-m", "records brought from dev")
+
+    def test_a_pass_only_on_dev_is_not_run_again_and_says_where_it_is(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.checked()
+        ended = {name: self.record(change, name)["ended"] for name in ("lint", "units", "play")}
+        folder = self.only_dev_holds(change)
+        for words in ((), ("--only", "play")):
+            ran = self.tool("--base", self.first, *words)
+            with self.subTest(words=words):
+                self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
+                for name in words[1:] or ("lint", "units", "play"):
+                    self.assertIn(f"{name}: not run: origin/dev holds its passing record for {change[:10]}, of {ended[name]}; no record is written. This branch does not "
+                                  f"hold it: before the push, bring it from dev and commit it (git checkout origin/dev -- {folder}/{name}.json)", ran.stdout)
+                self.assertNotIn(" passed in ", ran.stdout)
+                self.assertEqual(self.stored(), {})
+        self.bring(*(f"{folder}/{name}.json" for name in ended))
+        again = self.tool("--base", self.first)
+        self.assertIn(f"play: not run: the branch holds its passing record for {change[:10]}, of {ended['play']}; no record is written\n", again.stdout, again.stderr)
+        self.assertEqual(self.tool("--gate", self.first, "HEAD", "--ref", "refs/heads/dev").returncode, 0)
+
+    def test_a_failed_record_only_on_dev_keeps_its_name(self) -> None:
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool(SAY_PLAY_CODE="1").returncode, 1)
+        self.commit("the records, play failed")
+        folder = self.only_dev_holds(change)
+        theirs = self.git("show", f"origin/dev:{folder}/play.json").stdout
+        said = (f"play: origin/dev holds {folder}/play.json, which this branch does not; this record is play.run-2.json, beside it. "
+                f"To have dev's too, bring it from dev and commit it (git checkout origin/dev -- {folder}/play.json)")
+        ran = self.tool("--base", self.first, "--only", "play")
+        self.assertEqual(ran.returncode, 0, ran.stdout + ran.stderr)
+        self.assertIn(said, ran.stdout)
+        self.assertEqual(sorted(path.name for path in (self.work / folder).iterdir()), ["play.run-2.json"])
+        self.git("checkout", "-q", "origin/dev", "--", f"{folder}/play.json")  # brought and not committed: not written over either
+        self.assertEqual(self.tool("--base", self.first, "--only", "play", SAY_PLAY_CODE="2").returncode, 1)
+        self.assertEqual((self.work / folder / "play.json").read_text(), theirs)
+        self.assertEqual(self.record(change, "play.run-2")["why"], "exit code 2")
+        shutil.rmtree(self.work / folder)
+        self.git("reset", "-q")
+        skipped = self.tool("--skip", "play", "--by", "owner", "--why", "not on this machine")
+        self.assertIn(said, skipped.stdout, skipped.stderr)
+        self.assertIn(f"the record is {folder}/play.run-2.json", skipped.stdout)
+
+    def test_a_build_record_only_on_dev_is_brought_before_anything_plays(self) -> None:
+        self.write("agents/config/test-routing.yaml", WITH_ROM)
+        self.commit("a table with a build and a check that plays the ROM")
+        self.checked()
+        self.assertEqual(self.push("HEAD:dev", "--no-verify").returncode, 0)  # the set-up: this table is the branch's from here on
+        self.git("fetch", "-q", "origin")
+        start = self.git("rev-parse", "HEAD").stdout.strip()
+        self.write("src/game.c", "int main(void) { return 1; }\n")
+        change = self.commit("a change to the game")
+        self.assertEqual(self.tool("--skip", "rom-play", "--by", "owner", "--why", "later").returncode, 0)
+        self.assertEqual(self.tool("--only", "build").returncode, 0)
+        self.commit("the build, and rom-play left out")
+        ended = self.record(change, "build")["ended"]
+        folder = self.only_dev_holds(change)
+        rom, build = self.work / "app/pokeemerald.gba", f"git checkout origin/dev -- {folder}/build.json"
+        for there in (True, False):  # the ROM the record names is here, or no ROM at all
+            if not there:
+                rom.unlink()
+            refused = self.tool("--base", start, "--only", "rom-play")
+            with self.subTest(rom_here=there):
+                self.assertEqual(refused.returncode, 2, refused.stdout + refused.stderr)
+                self.assertIn(f"refused: rom-play plays the ROM: origin/dev holds the passing build record for {change[:10]}, and this branch does not: "
+                              f"bring it from dev and commit it ({build}), then run this again", refused.stderr)
+                self.assertNotIn("run the build for this commit first", refused.stderr)
+        kept = self.stored()  # the records of the set-up, which the branch does hold
+        made = self.tool("--base", start, "--only", "build")  # the ROM is made here, and no record is written
+        self.assertEqual((made.returncode, rom.read_bytes(), self.stored()), (0, b"rom", kept), made.stdout + made.stderr)
+        self.assertIn(f"; origin/dev holds its passing record of {ended}, so none is written. To have it in this branch, bring it from dev and commit it ({build})", made.stdout)
+        self.write("src/rom.says", "not the same")  # and on a machine whose build gives another ROM
+        (self.work / ".git/info/exclude").write_text("src/rom.says\n")
+        rom.unlink()
+        other = self.tool("--base", start, "--only", "build")
+        self.assertEqual(other.returncode, 2, other.stdout + other.stderr)
+        self.assertIn(f"than the one the build record origin/dev holds for {change[:10]} names ({hashlib.sha1(b'rom').hexdigest()[:10]})", other.stderr)
+        self.assertEqual(self.stored(), kept)
+        (self.work / "src/rom.says").unlink()
+        rom.write_text("rom")
+        self.bring(f"{folder}/build.json")
+        played = self.tool("--base", start, "--only", "rom-play")
+        self.assertEqual(played.returncode, 0, played.stdout + played.stderr)
+        self.assertEqual(self.record(change, "rom-play.run-2")["state"], "passed")  # dev holds the skip under rom-play.json
+
+    def test_parts_of_the_branch_and_of_dev_make_one_set(self) -> None:
+        change = self.parted_dev()
+        self.assertEqual(self.tool("--without", "long").returncode, 0)
+        self.assertEqual(self.tool("--only", "long", "--part", "1/2").returncode, 0)
+        self.commit("the others, and part 1")
+        mine = self.git("rev-parse", "HEAD").stdout.strip()
+        self.assertEqual(self.tool("--only", "long", "--part", "2/2").returncode, 0)
+        self.commit("part 2")
+        self.only_dev_holds(mine)
+        folder = f"agents/results/checks/{change}"
+        one = self.tool("--base", self.base, "--only", "long", "--part", "2/2")
+        self.assertIn(f"long part 2/2: not run: origin/dev holds its passing record for {change[:10]}", one.stdout, one.stderr)
+        whole = self.tool("--base", self.base)
+        self.assertIn(f"long: not run: origin/dev holds its passing record for {change[:10]}", whole.stdout, whole.stderr)
+        self.assertIn(f"git checkout origin/dev -- {folder}/long.part-2-of-2.json)", whole.stdout)
+        self.assertFalse((self.work / folder / "long.json").exists())
+        self.bring(f"{folder}/long.part-2-of-2.json")
+        judged = self.tool("--gate", self.base, "HEAD", "--ref", "refs/heads/dev")
+        self.assertEqual((judged.returncode, judged.stderr), (0, ""))
+
     def test_a_second_run_at_a_committed_pass_changes_no_file(self) -> None:
         self.write("src/game.c", "int main(void) { return 1; }\n")
         change = self.commit("a change to the game")

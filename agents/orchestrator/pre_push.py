@@ -66,6 +66,12 @@ and a build that gives another ROM than the record names is refused. A second pa
 push changes, unless one of them is not UTF-8 text, which refuses the push. The highest-numbered file of a name is
 written again when it is only in the folder, not committed: no file left there stays newer than a later run.
 
+A run reads dev's records of the commit too (refs/remotes/origin/dev as last fetched: the script fetches nothing),
+because a push to dev is a fast-forward and holds them. Beside HEAD's, they number the next record: no new one takes
+a name dev holds, and a line says where dev's is. A check whose newest record of the two is a pass on dev is not
+run, and a build record that only dev holds is brought from there before a check plays the ROM: one line says how.
+The gate itself judges the pushed commit alone.
+
 The gate reads the records from the commit that is pushed, not from the folder on disk. They may be for the pushed
 commit itself or for an ancestor from which the pushed commit differs only by files under agents/results/checks/
 (so the records can be committed after the checks ran; a later run or `--skip` writes for that same commit). The
@@ -111,6 +117,8 @@ ROUTING = "agents/config/test-routing.yaml"
 RESOURCES = "agents/config/resources.yaml"
 DEFINES = ("command", "kind", "tier", "pass", "fail", "equal", "needs_rom")  # what a check is
 RECORDS = "agents/results/checks"
+DEV = "refs/remotes/origin/dev"  # dev as this checkout last fetched it; the script fetches nothing
+SEEN = ("HEAD", DEV)  # what a run looks at: the branch's records, and dev's beside them
 ZEROS = "0" * 40
 # Python's -m: alone, with its module attached, or after other one-letter options; and uv's --module
 MODULE = re.compile(r"-[bBdEhiIOPqRsSuvVx]*m(.*)|--module(?:=(.*))?")
@@ -489,15 +497,33 @@ def numbered(files: list[str], stem: str) -> list[str]:
     return [found[run] for run in sorted(found)]
 
 
-def held(tip: str, commit: str, root: Path = REPO) -> list[str]:
-    """The names of the files that `tip` holds in the records' folder of `commit`."""
-    listed = file_names("ls-tree", "--name-only", "-z", tip, f"{RECORDS}/{commit}/", root=root)
-    return [path.rsplit("/", 1)[-1] for path in listed]
+def held(tip: str | tuple[str, ...], commit: str, root: Path = REPO) -> list[str]:
+    """The names of the files that `tip` holds in the records' folder of `commit`; of several tips, each name once.
+    A tip git does not know (origin/dev before a first fetch) holds none."""
+    tips = (tip,) if isinstance(tip, str) else tip
+    listed = [path for one in tips for path in file_names("ls-tree", "--name-only", "-z", one, f"{RECORDS}/{commit}/", root=root)]
+    return list(dict.fromkeys(path.rsplit("/", 1)[-1] for path in listed))
 
 
-def newest_here(commit: str, stem: str, root: Path = REPO) -> dict:
-    """The newest record of this name in the folder, committed or not; empty when there is none that reads."""
-    files = numbered([path.name for path in (root / RECORDS / commit).glob("*.json")], stem)
+def only_dev(commit: str, stem: str, root: Path = REPO) -> list[str]:
+    """The files of this name (its later runs and its parts too) that dev holds and the branch does not."""
+    mine = held("HEAD", commit, root)
+    said = rf"{re.escape(stem)}(?:[.]part-[0-9]+-of-[0-9]+)?(?:{AGAIN})?[.]json"
+    return [file for file in held(DEV, commit, root) if file not in mine and re.fullmatch(said, file)]
+
+
+def bring(commit: str, files: list[str]) -> str:
+    """How these records of dev get into the branch."""
+    return "bring it from dev and commit it (git checkout origin/dev -- " + " ".join(f"{RECORDS}/{commit}/{file}" for file in files) + ")"
+
+
+def newest_here(commit: str, stem: str, root: Path = REPO, also: str | None = None) -> dict:
+    """The newest record of this name in the folder, committed or not; empty when there is none that reads.
+    `also`: a tip whose record counts when its number is higher than every one in the folder."""
+    here = [path.name for path in (root / RECORDS / commit).glob("*.json")]
+    files = numbered([*here, *(held(also, commit, root) if also else [])], stem)
+    if files and files[-1] not in here:
+        return record_at(also, commit, stem, root)[0] or {}
     try:
         record = json.loads((root / RECORDS / commit / files[-1]).read_text()) if files else {}
     except (OSError, ValueError):
@@ -506,10 +532,11 @@ def newest_here(commit: str, stem: str, root: Path = REPO) -> dict:
 
 
 def write_record(root: Path, commit: str, name: str, record: dict) -> Path:
-    """Never over a record that HEAD holds. The gate reads the highest number, so the folder's files count too: the
-    highest one is written again when HEAD does not hold it, else the new one goes beside it. So no file left in the
-    folder stays newer than this record."""
-    folder, stored = root / RECORDS / commit, held("HEAD", commit, root)
+    """Never over a record that HEAD or dev holds, nor under its name. The gate reads the highest number, so the
+    folder's files count too: the highest one is written again when neither holds it, else the new one goes beside
+    it. So no file left in the folder stays newer than this record. Where dev holds one the branch does not, a line
+    says where."""
+    folder, stored = root / RECORDS / commit, held(SEEN, commit, root)
     files = numbered([*stored, *(path.name for path in folder.glob("*.json"))], name)
     if not files:
         path = folder / f"{name}.json"
@@ -519,6 +546,9 @@ def write_record(root: Path, commit: str, name: str, record: dict) -> Path:
         path = folder / f"{name}.run-{int(re.search(rf'(?:{AGAIN})?[.]json$', files[-1])[1] or 1) + 1}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(record, indent=1) + "\n")
+    if theirs := numbered(only_dev(commit, name, root), name):
+        print(f"{name}: origin/dev holds {RECORDS}/{commit}/{theirs[-1]}, which this branch does not; this record is {path.name}, "
+              f"beside it. To have dev's too, {bring(commit, theirs)}")
     return path
 
 
@@ -538,19 +568,21 @@ def same_parts(name: str, table: dict, older: dict | None) -> bool:
     return bool(parts) and older is not None and older["checks"].get(name, {}).get("parts") == parts
 
 
-def passed_before(name: str, table: dict, older: dict | None, commit: str, root: Path = REPO, part: tuple[int, int] | None = None) -> str:
-    """The time of the pass that HEAD holds for the check or the part, when the gate would count it; else ''."""
+def passed_before(name: str, table: dict, older: dict | None, commit: str, root: Path = REPO, part: tuple[int, int] | None = None,
+                  at: str | tuple[str, ...] = "HEAD") -> str:
+    """The time of the pass that `at` holds for the check or the part, when the gate would count it; else ''. With
+    SEEN: the newest record of the branch's and dev's, as a push to dev would hold them."""
     check = table["checks"][name]
     words = share(check["parts"], *part) if part else None
-    record, fault = record_at("HEAD", commit, f"{name}.part-{part[0]}-of-{part[1]}" if part else name, root)
+    record, fault = record_at(at, commit, f"{name}.part-{part[0]}-of-{part[1]}" if part else name, root)
     records = [record] if record else []
     if not part and fault == NO_RECORD and check.get("parts"):  # no whole record: a full set of parts counts as one
-        found, faults = part_records(name, table, older, "HEAD", commit, root)
+        found, faults = part_records(name, table, older, at, commit, root)
         records = [] if faults else list(found.values())
     elif not record or record.get("check") != name or record.get("commit") != commit or record.get("state") != "passed" or vouches(record, check, words):
         return ""
     if name != "build" and check.get("needs_rom"):
-        built = newest_here(commit, "build", root)
+        built = newest_here(commit, "build", root, None if at == "HEAD" else DEV)
         if built.get("state") != "passed" or any(one.get("rom_sha1") != built.get("rom_sha1") or not re.fullmatch(r"[0-9a-f]{40}", str(one.get("rom_sha1")))
                                                  for one in records):
             return ""
@@ -596,9 +628,13 @@ def run(base: str | None, only: str | None, root: Path = REPO, part: str | None 
         checks = {name: reasons for name, reasons in checks.items() if name != without}
     if only:
         share_of = the_part(part, only, table["checks"][only]) if part is not None else None
-        if table["checks"][only].get("needs_rom") and only != "build" and not passed_before(only, table, older, commit, root, share_of):
+        if table["checks"][only].get("needs_rom") and only != "build" and not passed_before(only, table, older, commit, root, share_of, SEEN):
             record, rom = newest_here(commit, "build", root), rom_sha1(root)
             if record.get("state") != "passed" or record.get("commit") != commit or record.get("rom_sha1") != rom:
+                theirs, newest = only_dev(commit, "build", root), numbered(held(SEEN, commit, root), "build")
+                if newest and newest[-1] in theirs and (record_at(SEEN, commit, "build", root)[0] or {}).get("state") == "passed":
+                    raise No(f"{only} plays the ROM: origin/dev holds the passing build record for {commit[:10]}, and this branch does not: "
+                             f"{bring(commit, theirs)}, then run this again")
                 stored = record_at("HEAD", commit, "build", root)[0] or {}
                 if stored.get("state") == "passed" and stored.get("rom_sha1") != rom and rom != "no ROM built":
                     raise No(f"{only} plays the ROM: the build record the branch holds for {commit[:10]} names {str(stored.get('rom_sha1'))[:10]} and the ROM here is {rom[:10]}. "
@@ -608,13 +644,20 @@ def run(base: str | None, only: str | None, root: Path = REPO, part: str | None 
     failed, stopped_at, not_run = [], None, 0
     for name in checks:
         tier, label = table["checks"][name]["tier"], f"{name} part {part}" if share_of else name
-        before = passed_before(name, table, older, commit, root, share_of)
-        stored = (record_at("HEAD", commit, name, root)[0] or {}).get("rom_sha1") if before and name == "build" else None
+        before = passed_before(name, table, older, commit, root, share_of, SEEN)
+        mine = passed_before(name, table, older, commit, root, share_of) if before else ""
+        before, theirs = mine or before, []  # theirs: the files to bring, when only dev's make it a pass
+        if before and not mine:
+            theirs = only_dev(commit, f"{name}.part-{share_of[0]}-of-{share_of[1]}" if share_of else name, root)
+            theirs += only_dev(commit, "build", root) if name != "build" and table["checks"][name].get("needs_rom") else []
+        holder = "origin/dev" if theirs else "the branch"
+        stored = (record_at(SEEN, commit, name, root)[0] or {}).get("rom_sha1") if before and name == "build" else None
         # a build that passed is run again only to make the ROM here, for what is still to play it
         rebuild = stored is not None and stored != rom_sha1(root) and (only == "build" or any(
-            other != "build" and table["checks"][other].get("needs_rom") and not passed_before(other, table, older, commit, root) for other in checks))
+            other != "build" and table["checks"][other].get("needs_rom") and not passed_before(other, table, older, commit, root, None, SEEN) for other in checks))
         if before and not rebuild:
-            print(f"{label}: not run: the branch holds its passing record for {commit[:10]}, of {before}; no record is written")
+            print(f"{label}: not run: {holder} holds its passing record for {commit[:10]}, of {before}; no record is written"
+                  + (f". This branch does not hold it: before the push, {bring(commit, theirs)}" if theirs else ""))
             continue
         if failed and tier != stopped_at:
             print(f"{name}: not run (a check of the tier {stopped_at} failed); no record")
@@ -622,10 +665,11 @@ def run(base: str | None, only: str | None, root: Path = REPO, part: str | None 
             continue
         record = run_check(name, table["checks"][name], commit, root, share_of, keep=not rebuild)
         if rebuild and record["state"] == "passed" and record["rom_sha1"] != stored:
-            raise No(f"the build here gives another ROM ({record['rom_sha1'][:10]}) than the one the build record the branch holds for {commit[:10]} names "
+            raise No(f"the build here gives another ROM ({record['rom_sha1'][:10]}) than the one the build record {holder} holds for {commit[:10]} names "
                      f"({str(stored)[:10]}): no record of the build is written, and nothing that plays the ROM runs here for this commit")
         print(f"{label}: {record['state']} in {record['seconds']} s" + (f": {record['why']}" if record["why"] else "")
-              + (f"; the branch holds its passing record of {before}, so none is written" if rebuild else ""), flush=True)
+              + (f"; {holder} holds its passing record of {before}, so none is written" if rebuild else "")
+              + (f". To have it in this branch, {bring(commit, theirs)}" if rebuild and theirs else ""), flush=True)
         if record["state"] != "passed":
             failed.append(name)
             stopped_at = tier
@@ -756,11 +800,14 @@ def not_text(commit: str, file: str) -> str:
     return f"its record cannot be read: {RECORDS}/{commit}/{file} is not UTF-8 text"
 
 
-def record_at(tip: str, commit: str, file: str, root: Path = REPO) -> tuple[dict | None, str]:
-    """(the newest record of this name, '') as the pushed commit holds it, or (None, why there is none)."""
+def record_at(tip: str | tuple[str, ...], commit: str, file: str, root: Path = REPO) -> tuple[dict | None, str]:
+    """(the newest record of this name, '') as the pushed commit holds it, or (None, why there is none). Of several
+    tips: the highest number of all, read from the first that holds it."""
     files = numbered(held(tip, commit, root), file)
     if not files:
         return None, NO_RECORD
+    if not isinstance(tip, str):
+        tip = next(one for one in tip if files[-1] in held(one, commit, root))
     try:
         shown = git("show", f"{tip}:{RECORDS}/{commit}/{files[-1]}", root=root)
     except UnicodeDecodeError:
@@ -774,7 +821,7 @@ def record_at(tip: str, commit: str, file: str, root: Path = REPO) -> tuple[dict
     return (record, "") if isinstance(record, dict) else (None, "its record cannot be read")
 
 
-def part_records(name: str, table: dict, older: dict | None, tip: str, commit: str, root: Path = REPO) -> tuple[dict[str, dict], list[Problem]]:
+def part_records(name: str, table: dict, older: dict | None, tip: str | tuple[str, ...], commit: str, root: Path = REPO) -> tuple[dict[str, dict], list[Problem]]:
     """The part records of a check without a whole record, by "K/N", and why they are not a full set that passes."""
     stems = (re.sub(rf"{AGAIN}$", "", file.removesuffix(".json")) for file in held(tip, commit, root) if file.endswith(".json"))
     files = list(dict.fromkeys(stem for stem in stems if stem.startswith(f"{name}.part-")))
