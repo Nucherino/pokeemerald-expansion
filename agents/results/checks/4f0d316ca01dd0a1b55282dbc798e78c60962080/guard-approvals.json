@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "4f0d316ca01dd0a1b55282dbc798e78c60962080",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Only the queue changed in three builders marked done and one ticket-build job BAL-050 added with the owner's standing yes copied word for word, two slots in use.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T20:11:11Z"
+}
