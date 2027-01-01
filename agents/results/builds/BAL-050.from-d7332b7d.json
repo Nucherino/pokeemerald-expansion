@@ -1,0 +1,53 @@
+{
+ "ticket": "BAL-050",
+ "slot": 1,
+ "from": "d7332b7d3ee4debb4ba2da8824319922ce86f07a",
+ "commit": "b7f79cb52d7d8365660d017286cda5725f685631",
+ "summary": "The fix round of BAL-050, moved onto d7332b7d3e: one commit, tests only, in tests/unit/monotype/items.c.\nIt adds the three tests the first review named: a sandstorm does not hurt Falinks; a Net Ball gets its bonus on Zangoose (and on Krabby as before); Porygon, Klink and Elgyem cannot be paralysed. No game file changed.\nThe 177 added moves, their list and the scripts' results are in the first report, agents/results/builds/BAL-050.from-a93f8e40.json, which is merged. The patch is the same as the one reviewed before the move.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "on the last commit; the ROM builds"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "on the last commit; Tests PASSED: 183, TOTAL: 183 (the log also prints ASSUME failed for base tests this work does not change)"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/items.c\"",
+   "exit_code": 0,
+   "result": "on the last commit; Tests PASSED: 9, TOTAL: 9"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/items.c\"",
+   "exit_code": 2,
+   "result": "failed on purpose, before the move, with the old types of Falinks, Zangoose, Porygon, Klink and Elgyem put back: the 3 new tests FAILED (and the Toxic Orb one, on Falinks)"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "b7f79cb52d7d8365660d017286cda5725f685631",
+  "fix_rounds": 1,
+  "findings": [
+   {
+    "finding": "should fix (first review): no test for sandstorm on Falinks, Net Ball on a new Bug line, paralysis immunity of a new Electric line.",
+    "must_fix": false,
+    "fixed": true
+   },
+   {
+    "finding": "note: the Krabby case of the Net Ball test passes with its old type too; it is the control for a Water type, as asked.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "note: the comment above the paralysis test in items.c says no type is immune to Glare by the type chart; Glare is a Normal move, and the game does not apply the chart to it against Ghosts.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No Net Ball case for Fomantis (one of the two Bug lines was asked). Not run: all of make check, the story check, any player or simulation. The ticket and its Log were not edited.",
+ "minutes": 29
+}
