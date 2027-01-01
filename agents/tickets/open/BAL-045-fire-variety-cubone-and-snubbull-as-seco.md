@@ -15,7 +15,7 @@ evidence: the variety plan of round ideas-1 (variety-plan-v2.md); agents/work/id
 depends_on: -
 paths: app/src/data/pokemon/species_info/*.h, app/src/data/pokemon/level_up_learnsets/gen_9.h, app/src/monotype/data/wild_lists.h, app/src/monotype/data/exchange.h, app/src/monotype/data/gym_tms.h, app/src/monotype/data/gym_advice.h, app/dev_scripts/monotype_exchange.py, app/dev_scripts/monotype_gym_tms.py, app/dev_scripts/monotype_gym_advice.py, tests/unit/monotype/, tests/unit/battle, docs/DESIGN.md
 assignee: coder-19
-reviewer: -
+reviewer: balance.reviewer-26
 tests: python3 app/dev_scripts/monotype_exchange.py; python3 app/dev_scripts/monotype_gym_tms.py; python3 app/dev_scripts/monotype_gym_advice.py; make check -j4; uv run tests/play/story_check.py -j 4
 tokens: 0
 ---
@@ -44,3 +44,6 @@ Every line named has its new type on every stage and form, the exceptions above 
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-19' (it was '-').
 - 2027-01-01, orchestrator: Built on a cloud machine of its own, side by side with the other variety tickets, on the owner's word of Jan 1, 2027; its state follows when its report is in.
+- 2027-01-01, coder-19: Built on a machine of its own (branch claude/build-slot-8, 721d2bb3, 84 minutes): Cubone and Marowak Ground/Fire (Flame Wheel 14, Fire Punch 34); Snubbull and Granbull Fairy/Fire (Fire Punch 30); Alolan Marowak untouched. Fire's exchange list gains Cubone and Snubbull (36 to 38 lines). To confirm: the exchange script took Alolan Marowak off Fire's list once Cubone had Fire, although Hoenn cannot evolve Cubone into it; the builder kept it by an exception in the script, with a test. Found, not fixed: Snubbull is a Fairy starter, so Fairy runs change too (new Water, Ground and Rock weaknesses), which the ticket does not name; the showcase's data may need making again.
+- 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-26' (it was '-').
+- 2027-01-01, balance.reviewer-26: verdict accept for commit 721d2bb3eb69a2350430ae9e2db9d7ec6975d2d5: The machine's reviewer: accept after 1 fix round (nothing failed if Alolan Marowak left Fire's exchange list; a test now requires it beside Cubone).

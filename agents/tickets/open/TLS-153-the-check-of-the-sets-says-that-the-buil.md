@@ -3,7 +3,7 @@ id: TLS-153
 team: tools
 owner_team: balance
 title: The check of the sets says that the build is missing
-status: approved
+status: implementing
 resume: -
 priority: low
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: The orchestrator, the audit of Dec 30: what QA, the reviewers and the 
 evidence: agents/results/audit-dec30/audit/leads.json, balance: BAL-F8 (confirmed); agents/results/audit-dec30/baseline/tests.md, section 5
 depends_on: -
 paths: agents/sim/check_sets.py, tests/tools_check.py, agents/config/test-routing.yaml
-assignee: -
+assignee: coder-23
 reviewer: -
 tests: python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
 tokens: 0
@@ -44,3 +44,5 @@ the table marks the check as one that needs the build. The check script is guard
 ## Log
 - 2026-12-30, the orchestrator: filed as proposed from audit-dec30-i.md.
 - 2026-12-30, orchestrator: proposed to approved. the owner's answer O27 of Dec 30 (the proposed tool fixes and documents that need no yes); its paths name no frozen surface of the audit (no game source, no fingerprinted simulator file, no calibration data, no saved game, no stored result, not .claude/settings.json). `agents/sim/check_sets.py` is a check's script, not one of the two simulator files the stored results hold a fingerprint of; it is guarded and may only ask more.
+- 2027-01-01, the orchestrator: assignee set to 'coder-23' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
