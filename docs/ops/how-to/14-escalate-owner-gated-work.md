@@ -133,10 +133,11 @@ Step 3, on Jan 1, 2027:
     until: "no end day"
 ```
 
-(A comment is cut at `...`.) This covers script-only checks alone, on five slots at once, with no end day. It
-covers no players, no simulator job on a cloud machine and no idle simulator work. The second three lines are the
-owner's standing yes for builders' machines (`spending.builders`), counted in the same five slots. A paid round the owner said yes
-to shows as an entry with a `round: NAME` line and its own kinds, machines and last moment (a `- ` stands before
+(A comment is cut at `...`.) The first `kinds`, `machines` and `until` are `spending.covers`: script-only
+checks alone, on five slots at once, with no end day. The second three are `spending.builders`, the owner's standing
+yes for builders' machines, which are sessions of a model and no check: counted in the same five slots, also with no
+end day. Neither covers players, a simulator job on a cloud machine or idle simulator work. A paid round the owner
+said yes to shows as an entry with a `round: NAME` line and its own kinds, machines and last moment (a `- ` stands before
 the entry's first key, whichever that is); none is recorded today. What the command prints is your checkout's copy;
 the players' check reads the one on `dev`.
 
