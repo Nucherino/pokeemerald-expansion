@@ -7,13 +7,13 @@ status: implementing
 resume: -
 priority: normal
 needs_owner: yes
-owner_yes: 2027-01-01: Yes update Mays advice [the owner's own words, Jan 1, 2027, about 18:00 UTC, in answer to: 'May the Oldale mentor's box for Ground change to match the new advice (for example "METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both."), or does it stay as it is?']
+owner_yes: 2027-01-01: Yes update Mays advice [the owner's own words, Jan 1, 2027, about 18:00 UTC, in answer to: 'May the Oldale mentor's box for Ground change to match the new advice (for example "METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both."), or does it stay as it is?'; recorded again after the path of the generated header was corrected, nothing else changed]
 size: small
 seen: 1
 found_by: orchestrator
 evidence: -
 depends_on: -
-paths: app/dev_scripts/monotype_mentor_text.py, app/dev_scripts/monotype_gym_advice.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/dialogue/, tests/unit/monotype/
+paths: app/dev_scripts/monotype_mentor_text.py, app/dev_scripts/monotype_gym_advice.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/
 assignee: coder-46
 reviewer: -
 tests: make check -j4 TESTS="Monotype"
@@ -48,3 +48,10 @@ The mentor script's own assertion (box against advice) passes without an excepti
 - 2027-01-01, the orchestrator: proposed to approved.
 - 2027-01-01, the orchestrator: assignee set to 'coder-46' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, the orchestrator: implementing to approved. The builder stopped: the paths name data/dialogue/, which does not exist; the generated header that holds the box is app/src/monotype/data/mentor_text.h
+- 2027-01-01, the orchestrator: the owner's yes taken back, approved to proposed: "2027-01-01: Yes update Mays advice [the owner's own words, Jan 1, 2027, about 18:00 UTC, in answer to: 'May the Oldale mentor's box for Ground change to match the new advice (for example "METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both."), or does it stay as it is?']". Reason: The paths are corrected: the ticket's own text says the generated header is made again by the script, and that header is app/src/monotype/data/mentor_text.h, not a folder data/dialogue/ (the orchestrator's mistake when the ticket was written). Nothing else changes; the owner's words are recorded again as they were.
+- 2027-01-01, the orchestrator: paths set to 'app/dev_scripts/monotype_mentor_text.py, app/dev_scripts/monotype_gym_advice.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/mentor_text.h, tests/unit/monotype/' (it was 'app/dev_scripts/monotype_mentor_text.py, app/dev_scripts/monotype_gym_advice.py, app/src/monotype/data/gym_advice.h, app/src/monotype/data/dialogue/, tests/unit/monotype/').
+- 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "Yes update Mays advice [the owner's own words, Jan 1, 2027, about 18:00 UTC, in answer to: 'May the Oldale mentor's box for Ground change to match the new advice (for example "METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both."), or does it stay as it is?'; recorded again after the path of the generated header was corrected, nothing else changed]"
+- 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-46: Built on a machine (slot 1, from 3104a193, 7 minutes) up to the generated header, and merged into the session branch: the Ground box in monotype_mentor_text.py ends 'METAL CLAW on DRILBUR, THIEF on SANDSHREW. POKe MART's got both.' (6 lines as before, none over 34); Ground's first row of gym_advice.h (Sandshrew: METAL CLAW to THIEF), the other 24 rows of the older drift kept as they were; a unit test in tests/unit/monotype/mentor.c (no TM advised before Roxanne for a move learnt by level by 12; fails with the old row). The mentor script's assertion passes for all 18 types with no exception. make check TESTS=Monotype 184 of 184; the mentor scene of the story check for GROUND clean; the builder looked at the box's picture on its machine (whole box, nothing cut off). The builder stopped before the header because the ticket's paths named a folder that does not exist; no reviewer read the work on the machine. To decide: Clay does not say that THIEF is not super effective, though the advice script's notes say the mentor does and some other Oldale boxes do; the words the owner was shown were used.
