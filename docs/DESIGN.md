@@ -84,10 +84,8 @@ the game still waits for the owner's yes.
   Ice: Sentret and Furret Normal/Ice, Raichu and its Megas Electric/Ice (both Altered Platinum's regional forms),
   Minun Electric/Ice (Dual-Type Emerald), Piplup's line Water/Ice (fans, and a hack; Empoleon loses Steel, so Steel
   has 33 families). Each has moves of its new type by level, as the STAB rule asks.
-- **Second Poison types** (the owner, Jan 1, 2027): Shelmet and Accelgor are Bug/Poison (Shelmet learns Acid Spray
-  at 20), Tangela and Tangrowth Grass/Poison (Acid Spray 14, Sludge Bomb 36). Tangela is a Poison pick from Badge 7
-  on. Shelmet comes from the exchange; it still evolves only with Karrablast in the party, which a Poison run can't
-  have, so Accelgor is out of that run's reach.
+- **A second Poison type** (the owner, Jan 1, 2027): Tangela and Tangrowth are Grass/Poison (Acid Spray 14, Sludge
+  Bomb 36). Tangela is a Poison pick from Badge 7 on.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.

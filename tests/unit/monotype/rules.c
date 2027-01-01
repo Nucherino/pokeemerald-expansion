@@ -360,8 +360,6 @@ static const struct
     enum Type type;
 } sSecondTypes[] =
 {
-    {SPECIES_SHELMET, TYPE_POISON},
-    {SPECIES_ACCELGOR, TYPE_POISON},
     {SPECIES_TANGELA, TYPE_POISON},
     {SPECIES_TANGROWTH, TYPE_POISON},
 };
