@@ -6,7 +6,7 @@ method in use is agents/sim/calibration/.
 ROUND.py defines TEAMS and SETS (either may be empty):
   TEAMS = {"ROXANNE_1": ("Potion", [("Geodude", 12, "Tackle/Rock Throw"), ("Vulpix @ Heat Rock", 26, "Ember", "Drought")]),
            "SIDNEY_1": (None, [("Absol @ Absolite", 50, "Night Slash", None, "EVs: 252 Atk / 252 Spe; Nature: Jolly")]),
-           "ROXANNE_SWAPS": (None, [...up to three pairs...])}
+           "ROXANNE_SWAPS": (None, [...up to four pairs...])}
   SETS = {"ROXANNE": ("FIGHTING STEEL", "FLYING", "WATER")}   # the types that face the 1st, 2nd and 3rd pair
 X_1 replaces the boss's own team (and its items), X_SWAPS the pairs listed after it in trainers.party; SETS
 rewrites the boss's row of sMonotypeBosses in app/src/monotype/data/bosses.h. IVs are uniform per boss (31 unless the gym table

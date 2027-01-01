@@ -44,6 +44,7 @@ CENTERS = ["OldaleTown", "RustboroCity", "SlateportCity", "MauvilleCity", "Lilyc
 MENTOR_SPOT = (9, 5)
 SCENE_BADGES = (0, 1, 2, 5, 6, 8)  # sSceneBadges, src/monotype/mentor.c
 VAR_MONOTYPE_MENTOR, VAR_MONOTYPE_TRIALS, VAR_REPEL_STEP_COUNT, VAR_PETALBURG_GYM_STATE = 0x4091, 0x409B, 0x4021, 0x4085
+VAR_BIRCH_LAB_STATE = 0x4084
 VAR_DAYS = 0x4040  # the day the daily events last ran for
 VAR_ABNORMAL_WEATHER_LOCATION, VAR_WEATHER_INSTITUTE_STATE = 0x4037, 0x40B3  # the storm's place: 0 none, 1-8 land, 9-16 sea
 VAR_SHOULD_END_ABNORMAL_WEATHER, STORM_ROUTE_118_WEST = 0x4039, 8
@@ -273,6 +274,7 @@ class Run:
         self.leaving = None  # the foe of the next fight leaves by itself: by this move of its own, or 0 by Emergency Exit
         self.heard, self.vs = [], False  # the texts of the last battle; was the VS screen up before it
         self.birch_said = ""             # Prof. Birch's words about the mentor, in the lab
+        self.birch_quests = ""           # ...and about QUESTS, right after
         info = self.emu.symbols["gMonotypeHarnessInfo"] - gba.ROM_START
         self.warp_destination = WARP_DESTINATION
         (self.vars_at, self.flags_at, self.badge_flag, self.object_size, self.coords_at,
@@ -526,6 +528,10 @@ class Run:
             said = self.emu.read(self.emu.symbols["gStringVar4"], 300).split(b"\xff")[0]
             if "friendofmine" in squash(decode(said)):  # Birch names the mentor (TXT-031): kept for mentor_introduced
                 self.birch_said = decode(said)
+            if "quests" in squash(decode(said)) and not self.birch_quests:  # TXT-038, also for mentor_introduced
+                self.birch_quests = decode(said)
+                self.emu.command("wait 70")  # the box types itself out
+                self.shot("lab-quests")
         self.press("B", 8, release=50)                                                 # B closes a repeat
         self.next_step("lab")
         # The type's legendary at Lv91, to the front of the party.
@@ -574,6 +580,34 @@ class Run:
         wanted = [f"friendofmine{squash(MENTOR_NAMES[self.type])}", f"{squash(self.type)}types", "oldaletown"]
         if not all(words in said for words in wanted):
             self.problems.append(f"lab: Prof. Birch did not introduce the mentor, he said {self.birch_said!r}")
+        # TXT-038: then where the quest log is, whoever the rival is.
+        gender_at = self.u32("gSaveBlock2Ptr") + 8  # playerGender, 0: a boy, whose rival is May
+        gender = self.emu.read(gender_at, 1)[0]
+        for rival, said in ((("May", "Brendan")[gender], self.birch_quests), (("Brendan", "May")[gender], self.lab_again(gender_at))):
+            if not all(words in squash(said) for words in ("profbirch", "quests", "nextstep")):
+                self.problems.append(f"lab, rival {rival}: Prof. Birch did not name QUESTS and its Next Step, he said {said!r}")
+
+    def lab_again(self, gender_at: int) -> str:
+        """The lab's starter scene once more, with the other rival: the box in which Prof. Birch names QUESTS."""
+        gender = self.emu.read(gender_at, 1)[0]
+        self.emu.write(gender_at, bytes([1 - gender]))
+        self.var(VAR_BIRCH_LAB_STATE, 2)
+        self.emu.write(self.emu.symbols["gStringVar4"], b"\xff")  # it still holds the first time's words
+        self.warp("LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB", (6, 5))
+        found = ""
+        for _ in range(60):
+            if self.var(VAR_BIRCH_LAB_STATE) == 3:  # set once the last box is closed
+                break
+            said = decode(self.emu.read(self.emu.symbols["gStringVar4"], 300))
+            if "quests" in squash(said) and not found:
+                found = said
+                self.emu.command("wait 70")
+                self.shot("lab-quests-other-rival")
+            self.press("B" if "nickname" in squash(said) else "A", release=50)  # B: no nickname, no naming screen
+        else:
+            self.problems.append("lab: the starter scene did not finish a second time")
+        self.emu.write(gender_at, bytes([gender]))
+        return found
 
     def late_mentor(self) -> None:
         """All eight Badges and no visit made: the mentor is at the last Center, with the passed visits' gifts."""

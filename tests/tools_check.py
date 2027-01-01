@@ -4,8 +4,8 @@
 The exit codes a script can trust (check_sets.py, fleet.sh check, screens.py, lag_survey.py), the names fleet.sh takes,
 that a start of the emulator that fails leaves none running, that no saved game of the players' is written over and what
 their keeper commits and pushes, that the players' scripts and screens.py stop when not told
-what to read, how the story check reads `--bosses`, worktree.sh's look at the build, what docs_check.py says of a
-document's commands, what evidence_check.py says of changed evidence, and that no tracked Python file imports the
+what to read, how the story check reads `--bosses`, worktree.sh's look at the build, which lines base_lines.py calls
+Emerald's, what docs_check.py says of a document's commands, what evidence_check.py says of changed evidence, and that no tracked Python file imports the
 simulator's file, which runs when it is imported. What would need the ROM or an emulator is stood in for."""
 import argparse
 import ast
@@ -2535,6 +2535,63 @@ class Worktree(Folder):
         self.build(60)
         git(self.main, "reflog", "expire", "--expire=all", "--all")
         self.assert_refused("nothing says which commit")
+
+
+class BaseLines(Folder):
+    """base_lines.py on a made-up map folder beside a made-up base folder."""
+
+    def run_on(self, *words: str) -> subprocess.CompletedProcess:
+        copy("agents/teams/base_lines.py", self.root)
+        write(self.root / "app/data/maps/Town/scripts.inc",
+              'Town_EventScript_Man::\n\tmsgbox Town_Text_Same, MSGBOX_NPC @ not Text_Comment\n\tmsgbox Town_Text_Changed\n'
+              '\tmsgbox Town_Text_Rewrapped\n\tmsgbox Text_Shared\n\ttypeline LINE_TOWN\n\tend\n\n'
+              'Town_Text_Same:\n\t.string "The sea is\\n"\n\t.string "calm.$"\n\n'
+              'Town_Text_Changed:\n\t.string "A new POKéMON!$"\n\n'
+              'Town_Text_Rewrapped:\n\t.string "Come back\\n"\n\t.string "soon.\\p"\n\t.string "Bye.$"\n')
+        write(self.root / "app/data/scripts/shared.inc", 'Text_Shared::\n\t.string "A GREEN thing.$"\n')
+        write(self.root / "app/data/text/match_call.inc", 'MatchCall_Text_Ours::\n\t.string "So gr\\n"\n\t.string "een.$"\n'
+              'MatchCall_Text_Call::\n\t.string "All green\\n"\n\t.string "here.$"\n')
+        write(self.root / "base/data/maps/Town/scripts.inc",
+              'Town_Text_Same:\n\t.string "The sea is\\n"\n\t.string "calm.$"\n\n'
+              'Town_Text_Changed:\n\t.string "A green POKéMON!$"\n\n'
+              'Town_Text_Rewrapped:\n\t.string "Come\\n"\n\t.string "back soon.\\lBye.$"\n')
+        write(self.root / "base/data/scripts/shared.inc", 'Text_Shared::\n\t.string "A GREEN thing.$"\n')
+        write(self.root / "base/data/text/match_call.inc", 'MatchCall_Text_Call::\n\t.string "All green here.$"\n')
+        return subprocess.run([sys.executable, "-I", "agents/teams/base_lines.py", *words], cwd=self.root,
+                              capture_output=True, text=True, encoding="utf-8")
+
+    def marks(self, said: str) -> dict[str, str]:
+        return {label: mark.strip() for mark, label in re.findall(r"^(.*?)app/data/\S+:\d+  (\w+)$", said, re.M)}
+
+    def test_emeralds_lines_and_the_hacks(self) -> None:
+        done = self.run_on("Town", "--words", "green", "--base", "base")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual(self.marks(done.stdout), {"Town_Text_Same": "Emerald's", "Town_Text_Changed": "the hack's",
+                                                   "Town_Text_Rewrapped": "Emerald's", "Text_Shared": "Emerald's",
+                                                   "MatchCall_Text_Call": "Emerald's"})
+        self.assertIn("-- 3 texts: 2 Emerald's, 1 the hack's\n", done.stdout)
+        self.assertIn("LINE_TOWN", done.stdout)
+        self.assertIn("named by its scripts, written elsewhere\nEmerald's  app/data/scripts/shared.inc:1  Text_Shared\n",
+                      done.stdout)  # --words finds it too: its mark alone does not show that the map's part is there
+        self.assertNotIn("has no map", done.stdout)
+
+    def test_a_map_the_base_does_not_have(self) -> None:
+        write(self.root / "app/data/maps/NewCave/scripts.inc", 'NewCave_Text_Sign:\n\t.string "A cave.$"\n')
+        done = self.run_on("NewCave", "--base", "base")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertIn("the base project has no map NewCave: it is a new map of the hack\n", done.stdout)
+
+    def test_no_base_marks_nothing(self) -> None:
+        done = self.run_on("Town")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertIn("cannot be told from the hack's", done.stdout)
+        self.assertEqual(set(self.marks(done.stdout).values()), {""})
+        self.assertIn("-- 3 texts\n", done.stdout)
+
+    def test_a_folder_that_is_not_the_base_is_refused(self) -> None:
+        for words in (("Town", "--base", "app/data"), ("Nowhere",), ()):
+            done = self.run_on(*words)
+            self.assertEqual((done.returncode, done.stdout), (2, ""), words)
 
 
 class DocumentCommands(Folder):

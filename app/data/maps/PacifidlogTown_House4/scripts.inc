@@ -29,13 +29,13 @@ PacifidlogTown_House4_EventScript_No::
 
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
 	.string "People were saying they saw a POKéMON\n"
-	.string "flying high above HOENN.\p"
-	.string "Is it flying around all the time?\n"
+	.string "roaming all over HOENN.\p"
+	.string "Is it roaming around all the time?\n"
 	.string "Doesn't it need to rest somewhere?$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
-	.string "A sky POKéMON!\n"
-	.string "A sky POKéMON!$"
+	.string "A rare POKéMON!\n"
+	.string "A rare POKéMON!$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
 	.string "Where did you come from?$"

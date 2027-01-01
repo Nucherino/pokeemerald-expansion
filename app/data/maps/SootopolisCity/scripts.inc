@@ -1655,7 +1655,7 @@ SootopolisCity_Text_GiganticPokemonFight:
 	.string "not much that we can do.$"
 
 SootopolisCity_Text_FearedWorstWhenPokemonFlewDown:
-	.string "When that third POKéMON flew down,\n"
+	.string "When that third POKéMON came down,\n"
 	.string "I feared the worst.$"
 
 SootopolisCity_Text_NightSkyFavoriteScenery:
@@ -1678,7 +1678,7 @@ SootopolisCity_Text_WeatherWentWild:
 
 SootopolisCity_Text_YouBroughtFlyingMon:
 	.string "Oh?\p"
-	.string "It was you who brought that flying\n"
+	.string "It was you who brought that third\n"
 	.string "POKéMON here?\p"
 	.string "Well, aren't you amazing!$"
 
