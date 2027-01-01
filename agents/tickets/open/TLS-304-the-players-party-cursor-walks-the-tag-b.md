@@ -3,7 +3,7 @@ id: TLS-304
 team: tools
 owner_team: engineering
 title: The players' party cursor walks the tag battle's new card screen
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: no
@@ -14,7 +14,7 @@ found_by: ui.reviewer
 evidence: agents/mcp/play/menus.py, party_cursor; the Log of UI-033, the reviewer's line
 depends_on: -
 paths: agents/mcp/play/menus.py, agents/mcp/README.md, tests/play/check_play.py, tests/tools_check.py
-assignee: -
+assignee: coder-9
 reviewer: -
 tests: python3 tests/tools_check.py; uv run tests/play/check_play.py
 tokens: 0
@@ -45,3 +45,5 @@ The test that fails without the change: a case in the tools' own check (tests/pl
 - 2027-01-01, the orchestrator: discovered to analyzed.
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: proposed to approved. a follow-up found at the review of UI-033; it changes no rule, so the orchestrator approves it
+- 2027-01-01, the orchestrator: assignee set to 'coder-9' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.
