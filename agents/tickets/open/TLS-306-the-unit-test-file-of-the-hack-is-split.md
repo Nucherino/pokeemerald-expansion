@@ -13,7 +13,7 @@ seen: 1
 found_by: orchestrator
 evidence: -
 depends_on: -
-paths: tests/unit/, tests/README.md, docs/WORKFLOWS.md, docs/ARCHITECTURE.md, app/README.md, CLAUDE.md, agents/config/test-routing.yaml, app/Makefile, tests/tools_check.py, tests/docs_check.py
+paths: tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py
 assignee: -
 reviewer: -
 tests: make -j4; make check -j4 with the list of test names before and after compared; python3 tests/docs_check.py; python3 tests/tools_check.py; python3 agents/orchestrator/check_config.py
@@ -45,3 +45,5 @@ make check -j4 runs exactly the tests it ran before the split: the same count of
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, to three options for faster development: "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward." And to the question of the number: "Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me""
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: paths set to 'tests/unit/, tests/README.md, docs/ARCHITECTURE.md, app/README.md, app/Makefile, tests/docs_check.py' (it was 'tests/unit/, tests/README.md, docs/WORKFLOWS.md, docs/ARCHITECTURE.md, app/README.md, CLAUDE.md, agents/config/test-routing.yaml, app/Makefile, tests/tools_check.py, tests/docs_check.py').
+- 2027-01-01, orchestrator: paths made shorter so that TLS-307 can be built beside it: docs/WORKFLOWS.md, CLAUDE.md, the routing table and tests/tools_check.py are left out (the guard already names tests/unit/**). The lines in documents outside the paths that name the file are written by the orchestrator at the merge.

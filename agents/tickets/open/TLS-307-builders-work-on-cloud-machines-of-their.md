@@ -3,7 +3,7 @@ id: TLS-307
 team: tools
 owner_team: engineering
 title: Builders work on cloud machines of their own, five at once from the pool the check machines use
-status: approved
+status: implementing
 resume: -
 priority: normal
 needs_owner: yes
@@ -12,9 +12,9 @@ size: hard
 seen: 1
 found_by: orchestrator
 evidence: -
-depends_on: TLS-306
+depends_on: -
 paths: agents/orchestrator/, agents/config/resources.yaml, agents/config/test-routing.yaml, .githooks/, agents/teams/README.md, docs/WORKFLOWS.md, docs/ops/, CLAUDE.md, agents/README.md, tests/tools_check.py, agents/results/rounds.md
-assignee: -
+assignee: senior-coder-1
 reviewer: -
 tests: python3 -m unittest discover -s agents/orchestrator/tests; python3 agents/orchestrator/check_config.py; python3 tests/tools_check.py; python3 tests/docs_check.py; one real run on one machine
 tokens: 0
@@ -46,3 +46,7 @@ The tests that fail without the change: in the orchestrator's tests, the queue r
 - 2027-01-01, the orchestrator: analyzed to proposed.
 - 2027-01-01, the orchestrator: the owner's yes of 2027-01-01 recorded: "The owner, Jan 1, 2027, to three options for faster development: "Option 2 seems ideal, we can also increase the number of builders if we are creating new cloud machines. Make it a standing yes standard for option 2 moving forward." And to the question of the number: "Yes, set the number to five builders at once, sharing the pool of five machines with the check machines, make this the standard going forward with a standing yes approval from me""
 - 2027-01-01, the orchestrator: proposed to approved.
+- 2027-01-01, the orchestrator: depends_on set to '-' (it was 'TLS-306').
+- 2027-01-01, orchestrator: depends_on taken out: the scripts do not need the split of TLS-306; only the first real run follows both. The two tickets share no path now.
+- 2027-01-01, the orchestrator: assignee set to 'senior-coder-1' (it was '-').
+- 2027-01-01, the orchestrator: approved to implementing.

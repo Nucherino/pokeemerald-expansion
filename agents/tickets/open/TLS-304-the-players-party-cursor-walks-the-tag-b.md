@@ -3,7 +3,7 @@ id: TLS-304
 team: tools
 owner_team: engineering
 title: The players' party cursor walks the tag battle's new card screen
-status: implementing
+status: review
 resume: -
 priority: normal
 needs_owner: no
@@ -15,7 +15,7 @@ evidence: agents/mcp/play/menus.py, party_cursor; the Log of UI-033, the reviewe
 depends_on: -
 paths: agents/mcp/play/menus.py, agents/mcp/README.md, tests/play/check_play.py, tests/tools_check.py
 assignee: coder-9
-reviewer: -
+reviewer: tools.reviewer
 tests: python3 tests/tools_check.py; uv run tests/play/check_play.py
 tokens: 0
 ---
@@ -47,3 +47,8 @@ The test that fails without the change: a case in the tools' own check (tests/pl
 - 2027-01-01, the orchestrator: proposed to approved. a follow-up found at the review of UI-033; it changes no rule, so the orchestrator approves it
 - 2027-01-01, the orchestrator: assignee set to 'coder-9' (it was '-').
 - 2027-01-01, the orchestrator: approved to implementing.
+- 2027-01-01, coder-9: built, commit 753649e2 on t/TLS-304: in the tag layout party_cursor presses LEFT on a partner's card (places 1, 4, 5), then walks DOWN as before; with one or two Pokemon of your own, where LEFT stays put on a row without a card, it presses UP first. The comment, the docstring and the README's line are put right. The test is in tests/tools_check.py (TagScreen, a stand-in for the game, and PartyCursor), for 3, 2 and 1 Pokemon.
+- 2027-01-01, the orchestrator: implementing to testing.
+- 2027-01-01, the orchestrator: reviewer set to 'tools.reviewer' (it was '-').
+- 2027-01-01, tools.reviewer: verdict accept for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: accept, for 753649e2. tools_check PartyCursor passes with the change and fails on the landing branch's menus.py (24 failures, for example: yours=3, start=1, target=0, the cursor stopped at 5); tools_check 257 OK (4 skipped); docs_check clean. No emulator was started by the reviewer.
+- 2027-01-01, the orchestrator: testing to review.
