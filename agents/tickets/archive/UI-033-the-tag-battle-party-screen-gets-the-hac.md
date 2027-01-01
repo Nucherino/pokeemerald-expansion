@@ -3,7 +3,7 @@ id: UI-033
 team: ui
 owner_team: art
 title: The tag-battle party screen gets the hack's cards
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/audit/ui-every-screen.md, finding 6 and "Does t
 depends_on: -
 paths: app/src/monotype/party_grid.c, app/src/party_menu.c, app/src/data/party_menu.h, app/dev_scripts/monotype_party_gfx.py, tests/unit/monotype.c, tests/play/screens.py, docs/DESIGN.md
 assignee: coder-8
-reviewer: ui.reviewer
+reviewer: merge.reviewer
 tests: make -j4; make check -j4; uv run tests/play/smoke.py; sheets of tests/play/screens.py looked at
 tokens: 0
 ---
@@ -46,6 +46,7 @@ The tests that fail without the change: in tests/unit/monotype.c the card layout
 Pictures of the tag-battle party screen with the longest names, one fainted Pok√©mon and one with a status, in four type colours, have been looked at.
 
 ## Decided
+2027-01-01: complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.
 
 
 ## Log
@@ -65,3 +66,6 @@ Pictures of the tag-battle party screen with the longest names, one fainted Pok√
 - 2027-01-01, the orchestrator: testing to review.
 - 2027-01-01, orchestrator: the header app/include/monotype_party_grid.h is outside the ticket's paths. It holds only the declarations of the three functions the ticket moves into party_grid.c, which is in the paths; the owner is told of it with the landing.
 - 2027-01-01, qa-release: verdict ready for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: QA of the batch at its tip: both tag screens have the six cards; the layout test and screens.py choose fail without the change; pictures in two types look right. Link and Battle Tower multi battles were not run. Report: agents/work/ideas-1/reviews/qa-batch11.md
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer' (it was 'ui.reviewer').
+- 2027-01-01, merge.reviewer: verdict accept for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: Review of the merged state QA checked (753649e29b): the change its first reviewer accepted is there whole and unaltered; every other hunk on the ticket's paths is another ticket's: unit tests of BAL-037, ANI-037 and ANI-036; in docs/DESIGN.md the merge's line on new Gyms and ANI-036's bullet. No merge between the accepted commit and this one has a combined hunk. Read only; no test was run for this word.
+- 2027-01-01, the orchestrator: review to complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.

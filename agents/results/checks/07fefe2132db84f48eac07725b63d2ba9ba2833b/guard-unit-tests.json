@@ -1,0 +1,11 @@
+{
+ "guard": "unit-tests",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "I read the diff of tests/unit/monotype.c and found new tests and two stricter edits to old ones (three more evolution items, the longest player name) with nothing removed or loosened; I did not run them.",
+ "paths": [
+  "tests/unit/monotype.c"
+ ],
+ "recorded": "2027-01-01T08:00:50Z"
+}

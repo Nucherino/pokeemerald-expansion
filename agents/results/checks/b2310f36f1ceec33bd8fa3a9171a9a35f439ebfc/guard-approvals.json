@@ -1,0 +1,11 @@
+{
+ "guard": "approvals",
+ "commit": "b2310f36f1ceec33bd8fa3a9171a9a35f439ebfc",
+ "state": "approved",
+ "by": "qa-release",
+ "why": "Checked that only the five story jobs of 682ddbd1 changed in the queue (four done, one stopped, owner yes, command, kind and commit untouched), that nothing is waiting, assigned or running, and that the new record and usage files hold no name, address or session id.",
+ "paths": [
+  "agents/orchestrator/queue.json"
+ ],
+ "recorded": "2027-01-01T09:20:00Z"
+}

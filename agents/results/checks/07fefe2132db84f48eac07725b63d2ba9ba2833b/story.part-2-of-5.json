@@ -1,0 +1,54 @@
+{
+ "check": "story",
+ "commit": "07fefe2132db84f48eac07725b63d2ba9ba2833b",
+ "state": "passed",
+ "why": "",
+ "command": [
+  "uv",
+  "run",
+  "tests/play/story_check.py",
+  "-j",
+  "4",
+  "DARK",
+  "FIRE",
+  "ICE",
+  "STEEL"
+ ],
+ "kind": "story-check",
+ "exit_code": 0,
+ "started": "2027-01-01T08:58:06Z",
+ "ended": "2027-01-01T09:18:41Z",
+ "seconds": 1234.9,
+ "tree_clean": true,
+ "rom_sha1": "b7b9354ab44eb519a60263e419f54dabb6e0e531",
+ "judged_on": [
+  "4/4 types clean in 1232s; sheets in tests/play/results/story/"
+ ],
+ "last_lines": [
+  "warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.",
+  "Installed 29 packages in 7ms",
+  "FIRE credits: 168s to THE END watched, 5.7s with START",
+  "STEEL credits: 168s to THE END watched, 5.7s with START",
+  "DARK credits: 168s to THE END watched, 5.7s with START",
+  "ICE credits: 168s to THE END watched, 5.7s with START",
+  "DARK played, 1224s: ['party: YVELTAL Lv95 HP 387/387 DARK/FLYING; SCRAFTY Lv55 HP 154/154 DARK/FIGHTING; DRAPION Lv58 HP 172/172 POISON/DARK; SHARPEDO Lv58 HP 172/172 WATER/DARK; GRENINJA Lv60 HP 181/181 WATER/DARK; (egg) DEINO']",
+  "FIRE played, 1224s: ['party: HO_OH Lv95 HP 345/345 FIRE/FLYING; COMBUSKEN Lv56 HP 146/146 FIRE/FIGHTING; TALONFLAME Lv59 HP 185/185 FIRE/FLYING; SCOVILLAIN Lv60 HP 172/172 GRASS/FIRE; SALAZZLE Lv60 HP 176/176 POISON/FIRE; (egg) LARVESTA']",
+  "ICE played, 1232s: ['party: KYUREM Lv95 HP 382/382 DRAGON/ICE; SEALEO Lv56 HP 189/189 ICE/WATER; GLACEON Lv60 HP 172/172 ICE; ABOMASNOW Lv58 HP 196/196 GRASS/ICE; AURORUS Lv60 HP 242/242 ROCK/ICE; (egg) ARCTOVISH']",
+  "STEEL played, 1232s: ['party: DIALGA Lv95 HP 333/333 STEEL/DRAGON; MAGNETON Lv56 HP 131/131 ELECTRIC/STEEL; KLEFKI Lv62 HP 168/168 STEEL/FAIRY; AGGRON Lv58 HP 172/172 STEEL/ROCK; METAGROSS Lv58 HP 184/184 STEEL/PSYCHIC; (egg) DURALUDON']",
+  "DARK      ok   party: YVELTAL Lv95 HP 387/387 DARK/FLYING; SCRAFTY Lv55 HP 154/154 DARK/FIGHTING; DRAPION Lv58 HP 172/172 POISON/DARK; SHARPEDO Lv58 HP 172/172 WATER/DARK; GRENINJA Lv60 HP 181/181 WATER/DARK; (egg) DEINO",
+  "FIRE      ok   party: HO_OH Lv95 HP 345/345 FIRE/FLYING; COMBUSKEN Lv56 HP 146/146 FIRE/FIGHTING; TALONFLAME Lv59 HP 185/185 FIRE/FLYING; SCOVILLAIN Lv60 HP 172/172 GRASS/FIRE; SALAZZLE Lv60 HP 176/176 POISON/FIRE; (egg) LARVESTA",
+  "ICE       ok   party: KYUREM Lv95 HP 382/382 DRAGON/ICE; SEALEO Lv56 HP 189/189 ICE/WATER; GLACEON Lv60 HP 172/172 ICE; ABOMASNOW Lv58 HP 196/196 GRASS/ICE; AURORUS Lv60 HP 242/242 ROCK/ICE; (egg) ARCTOVISH",
+  "STEEL     ok   party: DIALGA Lv95 HP 333/333 STEEL/DRAGON; MAGNETON Lv56 HP 131/131 ELECTRIC/STEEL; KLEFKI Lv62 HP 168/168 STEEL/FAIRY; AGGRON Lv58 HP 172/172 STEEL/ROCK; METAGROSS Lv58 HP 184/184 STEEL/PSYCHIC; (egg) DURALUDON",
+  "4/4 types clean in 1232s; sheets in tests/play/results/story/"
+ ],
+ "part": {
+  "k": 2,
+  "n": 5,
+  "words": [
+   "DARK",
+   "FIRE",
+   "ICE",
+   "STEEL"
+  ]
+ }
+}

@@ -8,6 +8,13 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 09:25 UTC. **The tenth landing is done** (`dev` at the merge commit `07fefe21`, its records after it). It
+  holds the eleven tickets named in the block below and the session's papers. Closed: all but ANI-036 and ANI-037, which
+  wait for the owner's ear. One check machine cut its job short with a ten-minute limit; its part ran here, and the briefs
+  now give the limit as a number (TLS-308). **Next, in this order:** TLS-306 and TLS-307 are built and accepted by their
+  reviewers and merged on the local branch `land/batch12` with the documents' lines for the split test folder; QA of that
+  batch is running; then its landing (the eleventh), then the trial of one builder machine with a small ticket, then five;
+  then BAL-035's 720 simulated fights through the queue.
 - Jan 1, 2027, 07:40 UTC. **The tenth landing is under way; two tool tickets are being built.** Since Dec 31 the owner chose
   direction B with story 1, "The Fourteen" (`agents/work/ideas-1/story-1-campaign-v3.md`; every answer of the owner is in
   `agents/work/ideas-1/ledger.md`), and said yes to twelve tickets of the improvements list and to nine of variety (BAL-038 to

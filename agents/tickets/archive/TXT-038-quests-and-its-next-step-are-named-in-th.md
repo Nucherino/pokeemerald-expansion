@@ -3,7 +3,7 @@ id: TXT-038
 team: text
 owner_team: player-experience
 title: QUESTS and its Next Step are named in the first hour
-status: review
+status: complete
 resume: -
 priority: normal
 needs_owner: yes
@@ -15,7 +15,7 @@ evidence: agents/results/ideas-1/audit/text-2-game-words.md, finding 1 (app/data
 depends_on: -
 paths: app/dev_scripts/monotype_boss_text.py, app/src/monotype/data/boss_text.h, app/include/constants/monotype_lines.h, app/data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc, tests/unit/monotype.c, tests/play/story_check.py, docs/STORY.md
 assignee: coder-5
-reviewer: text.reviewer
+reviewer: merge.reviewer
 tests: make -j4; make check -j4; the story check's step for the lab; python3 tests/docs_check.py
 tokens: 0
 ---
@@ -54,6 +54,7 @@ Cost of option 1: a small coder ticket. Risk: one more box in the opening. First
 - If the owner allows a play round whose tools hide the Next Step line, its players are counted: how many opened QUESTS before the first Badge.
 
 ## Decided
+2027-01-01: complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.
 
 
 ## Log
@@ -77,3 +78,6 @@ Cost of option 1: a small coder ticket. Risk: one more box in the opening. First
 - 2027-01-01, coder-5: second commit e6dedd22: the box reads as the owner chose. Generator, boss_text.h and docs/STORY.md changed; the test and the story check's step needed no change. make -j4 ok; Monotype tests 159 of 159 with the width test; docs_check and tools_check clean; the lab's scene of the story check for Fire and Water 2 of 2. The whole make check was not run again.
 - 2027-01-01, text.reviewer: verdict accept for commit e6dedd226a6dd6dcf491e41772393008a5c7fd43: accept, for e6dedd22. The generator's output matches; the text is exactly the owner's; STORY.md and the casing hold; only the ticket's paths changed. In a scratch copy the new test passes and fails without the script's line; the width test passes. The inspector looked at the new picture: both lines inside the frame, no fault found. Not run: the story check, the whole make check.
 - 2027-01-01, qa-release: verdict ready for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: QA of the batch at its tip: the box is the owner's words exactly, seen on the story sheets; its test passes; the scenes are clean for all 18 types. Report: agents/work/ideas-1/reviews/qa-batch11.md
+- 2027-01-01, the orchestrator: reviewer set to 'merge.reviewer' (it was 'text.reviewer').
+- 2027-01-01, merge.reviewer: verdict accept for commit 753649e29b53f0bd7a0a42ad12de308edf67011d: Review of the merged state QA checked (753649e29b): the change its first reviewer accepted is there whole and unaltered; every other hunk on the ticket's paths is another ticket's: the unit tests of BAL-037, ANI-036, ANI-037 and UI-033; ANI-037 in the story check; the merge's sentence in docs/STORY.md. No merge between the accepted commit and this one has a combined hunk. Read only; no test was run for this word.
+- 2027-01-01, the orchestrator: review to complete. On dev with the tenth landing (Jan 1, 2027, merge commit 07fefe21): accepted by its reviewer on its own branch, confirmed whole in the merged state by a second reviewer, found ready by QA at the batch's tip, every check of the push gate passed.
