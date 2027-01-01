@@ -1,0 +1,168 @@
+{
+ "ticket": "BAL-043",
+ "slot": 6,
+ "from": "0907331dd8f7b37c62d496044a7201a4bbd4b63f",
+ "commit": "3868ab15264b09780bd40570a9097fdd5d1b1098",
+ "summary": "Fomantis, Lurantis and its totem are Grass/Bug; Zangoose is Normal/Bug (four type lines in the species files). No move, slot or wild list changed: Bug players meet both lines in Hoenn's own tables (Routes 110 and 118; 119 and 120) and at the exchange. exchange.h was rerun; gym_tms.h came out unchanged; the retype changes no Gym advice. New test in tests/unit/monotype/rules.c under the name the ticket gives, seen to fail without the change. One bullet in docs/DESIGN.md. Bug counts 46 families (was 44) with a copy of the variety study's counting script. No choice for the owner came up.",
+ "checks": [
+  {
+   "command": "make -j4 (on the start commit, and again on the committed work)",
+   "exit_code": 0,
+   "result": "ROM built"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\" (the new test, before the retype)",
+   "exit_code": 2,
+   "result": "Tests FAILED: 1; test/monotype/rules.c:199: EXPECT_EQ(753, 0) failed (Fomantis); the expected failure without the change"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: every second type\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 1 of 1"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_exchange.py",
+   "exit_code": 0,
+   "result": "Bug gains Zangoose and Fomantis, later ranges shift; on the committed work the file stays unchanged"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_tms.py",
+   "exit_code": 0,
+   "result": "gym_tms.h unchanged"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py",
+   "exit_code": 0,
+   "result": "output identical to a run on the start commit; the committed gym_advice.h was kept"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/rules.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 17 of 17"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/exchange.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 9 of 9"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/wild.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 11 of 11"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/bosses.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 19 of 19"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/mentor.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 12 of 12"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/quests.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 8 of 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/trials.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 8 of 8"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/story.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 13 of 13"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/screens.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 10 of 10"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/boss_talk.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 16 of 16"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/feel.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 14 of 14"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/shops.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 7 of 7"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 12 of 12"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/monotype/sim_levers.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 7 of 7"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect/struggle.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 7 of 7"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ai/ai_doubles.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 58 of 64, 2 known failing, 3 to do, 1 assumption failed (line 416, about Charizard and Zapdos, none of this ticket's species); no failure"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/move_effect_secondary/dire_claw.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 4 of 4"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/toxic_boost.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 1 of 1"
+  },
+  {
+   "command": "make check -j4 TESTS=\"test/battle/ability/immunity.c\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 5 of 5"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 3 BUG NORMAL GRASS",
+   "exit_code": 0,
+   "result": "3/3 types clean"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "3868ab15264b09780bd40570a9097fdd5d1b1098",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "showcase/data.js is generated from species types and exchange.h, so the page does not list these lines under Bug until showcase_data.py is run (outside the ticket's paths; not run)",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "At the merge: other variety tickets may add a test of the same name, so their rows go into one table; exchange.h ranges shift, so resolve its conflicts by rerunning monotype_exchange.py",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket's log has no builder line about the advice rerun; the reviewer confirmed that leaving gym_advice.h unchanged is right",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Norman's rematch and the runs of Normal and Grass are not measured; the ticket puts that behind the owner's dated yes",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "The full make check (only the 19 test files and the new test above) and the full story check (only Bug, Normal, Grass) are left to the batch. No simulation: Norman's rematch and the Normal and Grass runs wait for the owner's dated yes. showcase/data.js not regenerated. For the batch: gym_advice.h already differed from its script's output on the start commit (35 lines changed by a rerun, which docs/DESIGN.md explains), and stays as committed; the average-catch sentence in docs/DESIGN.md ('39 families on average') should be recounted once all variety tickets are in.",
+ "minutes": 39
+}
