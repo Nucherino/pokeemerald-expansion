@@ -17,3 +17,19 @@ a script can make (a recolour, a moved anchor, a rebuilt sheet). Drawing new pix
 propose it as a wish with a reference and leave the drawing to the owner or an artist.
 
 **A fault's fix needs no yes. New or changed art does.**
+
+## Places to look for Pokémon and character sprites
+
+The owner named these on Jan 1, 2027, as places to look for other sprites of Pokémon and of people (the three new
+Gym Leaders of the longer game among them):
+
+- [The Cave of Dragonflies, sprite generator](https://www.dragonflycave.com/resources/sprite-generator/)
+- [The Spriters Resource, Pokémon](https://www.spriters-resource.com/browse/?name=Pokémon&sect=1)
+- [DeviantArt, the tag pokemonsprites](https://www.deviantart.com/tag/pokemonsprites)
+
+None of the three has been read by the team yet, and no piece's rights are verified. A page that can be seen is not
+a permission: before a piece is proposed for the game, its own page is read, its maker and terms go into the round's
+rights table (maker by the name they publish under, with the link; may it be changed, may it be passed on, what
+credit is asked), and the owner sees the piece as a picture and says yes. A piece whose terms cannot be found is
+used as a reference for a drawing of our own, never copied in.
+
