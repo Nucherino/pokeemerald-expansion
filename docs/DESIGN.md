@@ -63,7 +63,7 @@ the game still waits for the owner's yes.
   for Dragon, Fairy, Ice and Electric, with Druddigon, Swablu, Sentret and Klink, and four for Fire, with Numel and Torkoal), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
   (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 41 families of its type on average, from
-  34 (Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
+  35 (Ghost) to 59 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (Route 102's Normal and Dark Pokémon are immune to their only attacks).
 - **Every route has its own mix**: each place shows some of its stretch's kinds, three from
@@ -94,6 +94,13 @@ the game still waits for the owner's yes.
 - **Four more retypes for Dragon** (the owner, Jan 1, 2027; BAL-040): Dondozo and Clauncher's line Water/Dragon, Ekans's
   line Poison/Dragon, Tynamo's line and Mega Eelektross Electric/Dragon. Each stage learns two Dragon attacks by level.
   Dragon's wild lists gain Clauncher after Badge 4 and Dondozo after Badge 6; Ekans and Tynamo need no slot.
+- **Three lines give up a type to become part Dragon** (the owner, Jan 1, 2027; BAL-038): Aron, Lairon, Aggron and its
+  Mega Steel/Dragon (no longer Rock), with Dragon Tail at 15 and Dragon Claw at 34; Lapras and its Gigantamax Ice/Dragon
+  (no longer Water), with Dragon Breath at 15 and Dragon Pulse at 35; Tropius Grass/Dragon (no longer Flying), with Dragon
+  Breath at 15 before its Outrage at 46. Gyarados stays Water/Flying. Lapras left Water's wild list and stays in Ice's.
+  In the Leaders' teams Jumpluff stands in for Tropius (Winona, first fight and rematch) and Empoleon for Lapras (Juan's
+  pair against Dragon, both fights); Glacia keeps her Lapras. Aggron, Steel's second guardian, gets Iron Head
+  when its own moves leave it without a Steel attack. Dragon has 45 families with gifts, guardians and legendaries.
 - **Six Water lines are Water/Ice** (the owner, Jan 1, 2027): Remoraid, Buizel, Krabby (its Gigantamax too),
   Oshawott (Hisuian Samurott stays Water/Dark), Finizen (both Palafin forms) and Arrokuda, each stage with two Ice
   attacks by level. In Ice's lists Remoraid and Arrokuda are wild from Badge 2, Finizen from Badge 3 (all three when
@@ -248,7 +255,8 @@ the game still waits for the owner's yes.
   The level shifts by type, `sMonotypeSwaps` and everyone's level relief are as they were.
   The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again as a whole: it is what the
   measured teams followed. For the variety batch (Jan 1, 2027; BAL-039 to 041, 043 to 046) the script,
-  `app/dev_scripts/monotype_gym_advice.py`, made again the 17 rows that it changes. Ground before Roxanne, which it
+  `app/dev_scripts/monotype_gym_advice.py`, made again the 17 rows that it changes, and for BAL-038 ten more (eight types
+  before Winona, Water and Ice before Juan). Ground before Roxanne, which it
   changes too, was kept, because Oldale's hand-written box names it. The rows that had drifted from the script before
   that wait for BAL-048.
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the

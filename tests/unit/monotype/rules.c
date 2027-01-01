@@ -219,6 +219,14 @@ static const struct
     {SPECIES_EELEKTRIK,             TYPE_ELECTRIC, TYPE_DRAGON},
     {SPECIES_EELEKTROSS,            TYPE_ELECTRIC, TYPE_DRAGON},
     {SPECIES_EELEKTROSS_MEGA,       TYPE_ELECTRIC, TYPE_DRAGON},
+    // Dragon in place of a type they had (BAL-038)
+    {SPECIES_ARON,                  TYPE_STEEL,    TYPE_DRAGON}, // was part Rock
+    {SPECIES_LAIRON,                TYPE_STEEL,    TYPE_DRAGON},
+    {SPECIES_AGGRON,                TYPE_STEEL,    TYPE_DRAGON},
+    {SPECIES_AGGRON_MEGA,           TYPE_STEEL,    TYPE_DRAGON},
+    {SPECIES_LAPRAS,                TYPE_ICE,      TYPE_DRAGON}, // was part Water
+    {SPECIES_LAPRAS_GMAX,           TYPE_ICE,      TYPE_DRAGON},
+    {SPECIES_TROPIUS,               TYPE_GRASS,    TYPE_DRAGON}, // was part Flying
     // Ice (BAL-041)
     {SPECIES_REMORAID,              TYPE_WATER,    TYPE_ICE},
     {SPECIES_OCTILLERY,             TYPE_WATER,    TYPE_ICE},
