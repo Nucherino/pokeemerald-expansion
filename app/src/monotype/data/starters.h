@@ -26,7 +26,8 @@ const u16 gMonotypeStarters[NUMBER_OF_MON_TYPES][3] =
 };
 
 // The catchable species mixed into the grass before the first gym: two per type, and one or two more for the types that
-// were thin there (Fire, Ice, Dragon, Fairy). None shares a family with what the type's run is given (test: no family is
+// were thin there (Fire, Ice, Dragon, Fairy), and Klink for Electric.
+// None shares a family with what the type's run is given (test: no family is
 // given twice). The first two are also what the in-game trades ask for (GetMonotypeTrade).
 const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][MONOTYPE_EARLY_PICKS] =
 {
@@ -42,7 +43,7 @@ const u16 gMonotypeEarlyWildMons[NUMBER_OF_MON_TYPES][MONOTYPE_EARLY_PICKS] =
     [TYPE_FIRE]     = { SPECIES_VULPIX,     SPECIES_GROWLITHE,  SPECIES_NUMEL,      SPECIES_TORKOAL },
     [TYPE_WATER]    = { SPECIES_POLIWAG,    SPECIES_PSYDUCK },
     [TYPE_GRASS]    = { SPECIES_ODDISH,     SPECIES_BUDEW },
-    [TYPE_ELECTRIC] = { SPECIES_ELECTRIKE,  SPECIES_JOLTIK },
+    [TYPE_ELECTRIC] = { SPECIES_ELECTRIKE,  SPECIES_JOLTIK,     SPECIES_KLINK },
     [TYPE_PSYCHIC]  = { SPECIES_DROWZEE,    SPECIES_SPOINK },
     [TYPE_ICE]      = { SPECIES_VANILLITE,  SPECIES_CUBCHOO,    SPECIES_SENTRET },
     [TYPE_DRAGON]   = { SPECIES_GOOMY,      SPECIES_NOIBAT,     SPECIES_DRUDDIGON },

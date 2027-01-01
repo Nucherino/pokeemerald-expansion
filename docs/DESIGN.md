@@ -60,7 +60,7 @@ the game still waits for the owner's yes.
 
 ## Pokémon and moves
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116; three
-  for Dragon, Fairy and Ice, with Druddigon, Swablu and Sentret, and four for Fire, with Numel and Torkoal), and
+  for Dragon, Fairy, Ice and Electric, with Druddigon, Swablu, Sentret and Klink, and four for Fire, with Numel and Torkoal), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
   (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 39 families of its type on average, from
   30 (Ice and Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
@@ -88,6 +88,9 @@ the game still waits for the owner's yes.
   Normal/Bug (Norman's rematch fields one), with the Bug attacks they already learn by level. No wild list changed: a
   Bug player finds them in Hoenn's own grass (Routes 110 and 118 for Fomantis, 119 and 120 for Zangoose) and at the
   exchange.
+- **Electric variety** (the owner, Jan 1, 2027; BAL-046): the Porygon line is Normal/Electric, the Klink line
+  Steel/Electric, Elgyem and Beheeyem Psychic/Electric, each stage with two Electric attacks by level. Klink is an
+  early Electric catch and Porygon is in Electric's seventh stretch.
 - **About 100 reusable TMs**, sold by Badge count; a relearner with egg moves after Badge 3; Rock, Bug and Ice
   moves buffed (accuracy and power, listed in git history).
 - **Shinies** 1 in 4096, doubled for the player's type. Off-type Pokémon are twice as easy to catch.
@@ -219,6 +222,7 @@ the game still waits for the owner's yes.
   The level shifts by type, `sMonotypeSwaps` and everyone's level relief are as they were.
   The mentor's advice before a Gym (`app/src/monotype/data/gym_advice.h`) was not made again: it is what the measured
   teams followed. A rerun of `app/dev_scripts/monotype_gym_advice.py` now would read the new teams and change some of it.
+  One cell was made again since, Psychic's before Juan (BAL-046: Elgyem learns Thunderbolt by level now).
 - **Win targets (the owner, Dec 28): a band for each of 27 cells**, in `agents/sim/calibration/targets.json`: the
   matchup (strong, neutral, weak: a type 10 points or more above, within 9 of, or 10 or more below that boss's rate
   over all types) by the mentor's advice (all of it, some, none) by the party's median level against the boss's
