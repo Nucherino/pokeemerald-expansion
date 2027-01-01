@@ -8,6 +8,21 @@ done, and commit it with the work. The repository is public: no names, addresses
 **The session of Dec 31, 19:10 UTC onward (the new week) is at work on the prompt below.** Where it stands, newest first; the block under it is
 the state it started from.
 
+- Jan 1, 2027, 16:05 UTC. **The thirteenth landing is stopped: the story check fails for Dragon** on the joined
+  batch (17 types pass; the 19 other checks passed here; QA's word was ready). Nothing of the batch is on `dev`.
+  `dev` is at d3315534: it holds the queue's commit with the five story parts of candidate 7ea5e8ec (slots 6 to 10;
+  run, four passed, part 3 failed; their events are not recorded yet; the check machines' sessions are ended). The
+  checked merge commit was da6c7a90 (checkout `/home/user/wt/batch12`, branch `land/batch14`, its records not
+  committed). In the Dragon run the game sits in the party menu from the rival's scene in Lilycove on; a senior coder
+  is finding the cause in `/home/user/wt/variety` (fix only if the batch made the game wrong; the check is not
+  changed to pass). **Next:** with the cause known, a new candidate from `land/variety` and `origin/dev`, QA's word
+  on what changed, a new plan of five parts (`gate_parts.py plan ... --first-slot 6 --out` a new file name, because
+  slots 1 to 3 hold parked machines), and the landing. The session's machine was restarted once at 15:15 UTC:
+  files and checkouts stayed, running commands were lost. Tool tickets: TLS-153, TLS-160, TLS-194 (second try,
+  accepted), TLS-210, TLS-223, TLS-229, TLS-270, TLS-309 are in the session branch and wait for QA and a tools
+  landing; TLS-161 is blocked on the owner (two entries of the gate's table); its machine's session is open (slot 3).
+  The queue still shows build-tls-161, build-tls-223 and build-tls-229 as running: their `done` events wait until
+  `dev` may take a commit again (223 and 229 ended; their sessions are ended).
 - Jan 1, 2027, 13:54 UTC. **Seven variety tickets are joined and in the session branch** (137b041a; the joined
   branch is `land/variety`, checkout `/home/user/wt/variety`, ROM sha1 603f17ac): BAL-039, BAL-040, BAL-041, BAL-043,
   BAL-044 without its Mudbray line, BAL-045, BAL-046; with them TLS-270 and the clip tool TLS-309. The joiner's runs:
