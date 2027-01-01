@@ -1,0 +1,52 @@
+{
+ "ticket": "TXT-046",
+ "slot": 1,
+ "from": "3104a1930d4b2589ddeab252acc46253b0ee6d89",
+ "commit": "ebf8d6ee8bae85c833bff5a573bc871cdf5c7fd3",
+ "summary": "STOPPED, one step left for the orchestrator: app/src/monotype/data/mentor_text.h (the generated header that holds the box) is NOT in the ticket's paths (they name data/dialogue/, which does not exist), so it is not committed and the ROM of this commit still shows the old box. To finish: python3 app/dev_scripts/monotype_mentor_text.py > app/src/monotype/data/mentor_text.h (one line changes).\nCommitted: the Ground box in monotype_mentor_text.py now ends 'METAL CLAW on DRILBUR, THIEF on SANDSHREW. POK\u00e9 MART's got both.' (6 lines as before, none over 34); Ground's first row of gym_advice.h (Sandshrew: METAL CLAW to THIEF); a unit test in tests/unit/monotype/mentor.c (no TM advised before Roxanne for a move learnt by level by 12).\nThe 25 rows kept: the advice script was run, its output saved, gym_advice.h restored from git, and only Ground's first row written back; the script differs on 25 lines, that row among them, and the other 24 are as at COMMIT. The mentor script's assertion passes for all 18 types with no exception.\nBox picture, made with the header generated locally: tests/play/results/story/GROUND.png (not in git; this machine only). I looked at it: the whole Oldale box shows over its text pages, nothing cut off, the new sentence reads as written.\nTo decide: Clay does not say that THIEF is not super effective, though the advice script's notes say the mentor does so and some other Oldale boxes do; I used the words the owner was shown.",
+ "checks": [
+  {
+   "command": "make -j4 (at COMMIT)",
+   "exit_code": 0,
+   "result": "built"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_gym_advice.py (only Ground's first row kept)",
+   "exit_code": 0,
+   "result": "GROUND / ROCK: DRILBUR METAL_CLAW; ~SANDSHREW THIEF"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: before Roxanne\" (the old first row put back: the new test must fail)",
+   "exit_code": 2,
+   "result": "Tests FAILED: 1 of 1, mentor.c:432: EXPECT_NE(232, 232), as expected without the change"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\" (on the commit, mentor_text.h as at COMMIT)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 184, TOTAL: 184"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\" (with mentor_text.h made again, not committed)",
+   "exit_code": 0,
+   "result": "Tests PASSED: 184, TOTAL: 184"
+  },
+  {
+   "command": "python3 app/dev_scripts/monotype_mentor_text.py (on the commit)",
+   "exit_code": 0,
+   "result": "header printed, check_roxanne passed for every type; it differs from the committed header in the Ground box"
+  },
+  {
+   "command": "uv run tests/play/story_check.py --scenes m GROUND (ROM with mentor_text.h made again)",
+   "exit_code": 0,
+   "result": "1/1 types clean"
+  }
+ ],
+ "review": {
+  "verdict": "not-reviewed",
+  "commit": null,
+  "fix_rounds": 0,
+  "findings": []
+ },
+ "not_done": "Stopped at step 5: the ticket cannot be finished inside its paths (mentor_text.h is outside them), so step 7 was skipped and no reviewer read the work. The header is not regenerated in any commit. The box picture was looked at by the builder, not by an inspector. Whole make check and the other parts and types of the story check were not run.",
+ "minutes": 7
+}
