@@ -72,3 +72,4 @@ The changed lines have the new types on every stage, Mega and Gigantamax form an
 - 2027-01-01, the orchestrator: implementing to testing.
 - 2027-01-01, the orchestrator: reviewer set to 'balance.reviewer-30' (it was 'balance.reviewer-28').
 - 2027-01-01, the orchestrator: testing to review.
+- 2027-01-01, qa-release: verdict ready for commit 3104a1930d4b2589ddeab252acc46253b0ee6d89: QA at 3104a193 (agents/work/ideas-1/reviews/qa-variety15.md): ready. make exit 0; make check 6300 tests, 5862 passed, no FAILED; smoke 55/55; story check DRAGON STEEL GROUND 3/3 clean; types and claimed moves read from the built ROM. Not met and kept open: the simulator lines under 'Accepted when', where this ticket names them.
