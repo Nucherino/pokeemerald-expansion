@@ -62,8 +62,8 @@ the game still waits for the owner's yes.
 - **Three starters per type**, two early wild kinds per type (Routes 101 to 104, Petalburg Woods, Route 116; three
   for Dragon, Fairy, Ice and Electric, with Druddigon, Swablu, Sentret and Klink, and four for Fire, with Numel and Torkoal), and
   up to six kinds per type for each stretch between Gyms (`gMonotypeSegmentMons`), plus rares and an Egg
-  (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 40 families of its type on average, from
-  30 (Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
+  (`app/src/monotype/data/`; `tests/unit/monotype/` checks every table). A run can catch 41 families of its type on average, from
+  34 (Dragon) to 60 (Water), 15 of the stretches' kinds by Badge 4 (more choice, earlier; 29 and 8 before).
   Every starter can hurt the first forced trainers: Gastly has Smog and Abra, Hatenna and Solosis have Pound at level 1
   (Route 102's Normal and Dark Pokémon are immune to their only attacks).
 - **Every route has its own mix**: each place shows some of its stretch's kinds, three from
