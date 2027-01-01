@@ -1,0 +1,68 @@
+{
+ "ticket": "BUG-027",
+ "slot": 1,
+ "from": "48b15ac5e885e6f060a3233175e288efbb470197",
+ "commit": "ca13deda9cba5c421a72971b91a4b9453976a5be",
+ "summary": "Wattson: the first fight's spare swaps no longer apply to his rematch (PickMonotypeBossParty skips them; CountMonotypeBossPairs takes no spares off a rematch's list, so it counts 3 pairs, not 2). Against Ground, Grass and Dragon he sends Lanturn, Emolga, Ampharos, Raichu, Electivire, Manectric.\nFlannery: Coalossal (Sitrus Berry, Level 60, Flash Fire) stands for the second Magcargo of the pair against Steel, Ice, Bug and Grass; the game gives it Overheat, Stone Edge, Earthquake, Body Slam.\nThe two exceptions left the unit test; docs/DESIGN.md says who stands where.\nOf 414 boss-team rows (23 fights, 18 types, species, levels and moves) only those 7 differ.\nUnsure: how much harder Wattson's new six are (Raichu has Ice Beam) is not measured.",
+ "checks": [
+  {
+   "command": "make -j4",
+   "exit_code": 0,
+   "result": "ROM built, before the change and again with it"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: no Leader or Elite Four member sends two\" (new test, app/ put back to the old state)",
+   "exit_code": 2,
+   "result": "expected failure: bosses.c:225 EXPECT_EQ(587, 0), Emolga twice"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype: no Leader or Elite Four member sends two\" (new test, only trainers.party put back)",
+   "exit_code": 2,
+   "result": "expected failure: bosses.c:225 EXPECT_EQ(219, 0), Magcargo twice"
+  },
+  {
+   "command": "uv run agents/sim/boss_teams.py --moves <18 types> <the 23 fights of sMonotypeBosses, first fights and rematches> (before and after)",
+   "exit_code": 0,
+   "result": "7 of 414 rows differ: WATTSON_5 Dragon, Grass, Ground; FLANNERY_5 Bug, Grass, Ice, Steel. Species twice: 7 rows before, none after"
+  },
+  {
+   "command": "make check -j4 TESTS=\"Monotype\"",
+   "exit_code": 0,
+   "result": "Tests PASSED: 184, TOTAL: 184"
+  },
+  {
+   "command": "uv run tests/play/story_check.py -j 2 FIRE ELECTRIC",
+   "exit_code": 0,
+   "result": "2/2 types clean in 533s"
+  }
+ ],
+ "review": {
+  "verdict": "accept",
+  "commit": "ca13deda9cba5c421a72971b91a4b9453976a5be",
+  "fix_rounds": 0,
+  "findings": [
+   {
+    "finding": "app/src/monotype/monotype.c: the change to CountMonotypeBossPairs has no test. Only the simulator's boss_pair switch reads it; IsMonotypeGymRematch compares pointers, so the test build's copy of the teams is not recognised as a rematch.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "showcase/data.js (outside the ticket's paths) holds Flannery's old rematch team and needs making again when the change reaches dev.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "The ticket has no builder log line and its 'Expected outcome' section is empty.",
+    "must_fix": false,
+    "fixed": false
+   },
+   {
+    "finding": "Tool fault outside this ticket: mGBA does not start the harness for a worktree under /tmp (a dialog about a temporary directory); mcp_server.py only says 'harness.lua never answered'. TMPDIR set to a folder that does not contain the worktree gets round it. May deserve a tool ticket.",
+    "must_fix": false,
+    "fixed": false
+   }
+  ]
+ },
+ "not_done": "No rematch fight was played and no balance simulation run. Only the Monotype unit tests and the Fire and Electric story check were run, not the whole suite. The showcase data was not made again. The count of pairs for a rematch was read in the code, not run. No picture: no screen changes.",
+ "minutes": 93
+}
